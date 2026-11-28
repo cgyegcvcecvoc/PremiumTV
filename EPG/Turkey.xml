@@ -214,6 +214,12 @@
     <display-name>Ton TV (720p) [Not 24/7]</display-name>
     <icon src="https://i.imgur.com/f0Soeob.png" />
   </channel>
+  <channel id="premiumtv.turkey.trt_1">
+    <display-name>TRT 1</display-name>
+    <display-name>TRT 1 HD</display-name>
+    <display-name>444112</display-name>
+    <icon src="https://epg.pw/media/images/epg/2025/07/08/20250708022054532826_65.png" />
+  </channel>
   <channel id="TRT2.tr@SD">
     <display-name>TRT 2 (1440p) [Geo-blocked]</display-name>
     <display-name>TRT 2 HD</display-name>
@@ -300,15 +306,6 @@
     <display-name>ZA - ROK</display-name>
     <display-name>ROK.za</display-name>
     <icon src="https://iptv-epg.org/images/SxxSj-beW-OBeqXOig-yPYRUlGTH_E8yzt6N3CJUuNjnV2d5GA-qjonrB1-a0ufEmnDRf9iCmkj_ilvjRP-CSbM-JnTzR_9BpDKy3Jf00OUSYw" />
-  </channel>
-  <channel id="TRT1.tr@HD">
-    <display-name>TRT 1</display-name>
-    <display-name>TRT 1 HD</display-name>
-    <display-name>444112</display-name>
-    <display-name>TR - TRT1</display-name>
-    <display-name>TRT1.tr</display-name>
-    <display-name>TRT 1 (Backup 1)</display-name>
-    <icon src="https://epg.pw/media/images/epg/2025/07/08/20250708022054532826_65.png" />
   </channel>
   <channel id="AfroturkTV.tr@SD">
     <display-name>Afroturk TV (1080p)</display-name>
@@ -527,6 +524,10 @@
     <display-name>Dream Turk (720p)</display-name>
     <icon src="https://i.imgur.com/vJ8VaZi.png" />
   </channel>
+  <channel id="MedMuzik.tr@SD">
+    <display-name>Med Muzik (1080p)</display-name>
+    <icon src="https://i.imgur.com/gtUFmCD.png" />
+  </channel>
   <channel id="Number1Ask.tr@SD">
     <display-name>Number 1 Ask (720p)</display-name>
     <icon src="https://i.imgur.com/slwbux7.png" />
@@ -676,13 +677,6 @@
   <channel id="GrandCinema.tr@SD">
     <display-name>Grand Cinema</display-name>
   </channel>
-  <programme start="20261128080000 +0000" stop="20261128100000 +0000" channel="ASpor.tr@SD">
-    <title>Artı Futbol</title>
-    <date>20261128</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
   <programme start="20261128100000 +0000" stop="20261128110000 +0000" channel="ASpor.tr@SD">
     <title>Bir Zamanlar Futbol</title>
     <date>20261128</date>
@@ -886,12 +880,6 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261128090000 +0000" stop="20261128100000 +0000" channel="FBTV.tr@SD">
-    <title>Fenerin Maçı Var</title>
-  </programme>
-  <programme start="20261128100000 +0000" stop="20261128104500 +0000" channel="FBTV.tr@SD">
-    <title>Futbol: TFF U 16 Ligi</title>
-  </programme>
   <programme start="20261128104500 +0000" stop="20261128110000 +0000" channel="FBTV.tr@SD">
     <title>Söz Taraftarda</title>
   </programme>
@@ -1075,26 +1063,11 @@
   <programme start="20261130153000 +0000" stop="20261130160700 +0000" channel="FBTV.tr@SD">
     <title>Spor Okulları</title>
   </programme>
-  <programme start="20261128093000 +0000" stop="20261128094500 +0000" channel="CartoonNetwork.tr@SD">
-    <title>Mr. Bean</title>
+  <programme start="20261130160700 +0000" stop="20261130163000 +0000" channel="FBTV.tr@SD">
+    <title>Ana Haber</title>
   </programme>
-  <programme start="20261128094500 +0000" stop="20261128100000 +0000" channel="CartoonNetwork.tr@SD">
-    <title>Mr. Bean</title>
-  </programme>
-  <programme start="20261128100000 +0000" stop="20261128101500 +0000" channel="CartoonNetwork.tr@SD">
-    <title>Mr. Bean</title>
-  </programme>
-  <programme start="20261128101500 +0000" stop="20261128103000 +0000" channel="CartoonNetwork.tr@SD">
-    <title>Mr. Bean</title>
-  </programme>
-  <programme start="20261128103000 +0000" stop="20261128103500 +0000" channel="CartoonNetwork.tr@SD">
-    <title>Maşa ile Koca Ayı</title>
-  </programme>
-  <programme start="20261128103500 +0000" stop="20261128104500 +0000" channel="CartoonNetwork.tr@SD">
-    <title>Maşa ile Koca Ayı</title>
-  </programme>
-  <programme start="20261128104500 +0000" stop="20261128105000 +0000" channel="CartoonNetwork.tr@SD">
-    <title>Maşa ile Koca Ayı</title>
+  <programme start="20261130163000 +0000" stop="20261130170000 +0000" channel="FBTV.tr@SD">
+    <title>EuroLeague Analiz</title>
   </programme>
   <programme start="20261128105000 +0000" stop="20261128110000 +0000" channel="CartoonNetwork.tr@SD">
     <title>Maşa ile Koca Ayı</title>
@@ -1888,13 +1861,23 @@
   <programme start="20261130153000 +0000" stop="20261130154500 +0000" channel="CartoonNetwork.tr@SD">
     <title>Kucho Süper Sıradan Köpek</title>
   </programme>
-  <programme start="20261128074000 +0000" stop="20261128101000 +0000" channel="EuroD.tr@SD">
-    <title>Gelinim Mutfakta</title>
-    <desc>Gelinim Mutfakta Kanal D ekranlarında yayınlanan ve gelinler ile kayınvalideleri aynı mutfakta buluşturan keyifli bir yarışma programıdır. Gelinler gün boyunca en lezzetli yemekleri hazırlamak için büyük bir özen gösterirken, kayınvalideler tadım yaparak puanlarını verir. Yemeklerin kime ait olduğu bilinmediği için puanlama tamamen lezzete göre yapılır. Günlük rekabet haftanın sonunda büyük bir he</desc>
-    <date>20261128</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261130154500 +0000" stop="20261130160000 +0000" channel="CartoonNetwork.tr@SD">
+    <title>Kucho Süper Sıradan Köpek</title>
+  </programme>
+  <programme start="20261130160000 +0000" stop="20261130161500 +0000" channel="CartoonNetwork.tr@SD">
+    <title>Teen Titans Go!</title>
+  </programme>
+  <programme start="20261130161500 +0000" stop="20261130163000 +0000" channel="CartoonNetwork.tr@SD">
+    <title>Teen Titans Go!</title>
+  </programme>
+  <programme start="20261130163000 +0000" stop="20261130164000 +0000" channel="CartoonNetwork.tr@SD">
+    <title>Teen Titans Go!</title>
+  </programme>
+  <programme start="20261130164000 +0000" stop="20261130164500 +0000" channel="CartoonNetwork.tr@SD">
+    <title>Teen Titans Go!</title>
+  </programme>
+  <programme start="20261130164500 +0000" stop="20261130170000 +0000" channel="CartoonNetwork.tr@SD">
+    <title>Teen Titans Go!</title>
   </programme>
   <programme start="20261128101000 +0000" stop="20261128120000 +0000" channel="EuroD.tr@SD">
     <title>Üç Kız Kardeş</title>
@@ -2107,6 +2090,14 @@
   <programme start="20261130140000 +0000" stop="20261130160000 +0000" channel="EuroD.tr@SD">
     <title>Neler Oluyor Hayatta?</title>
     <desc>Neler Oluyor Hayatta Kanal Dnin sabah kuşağında yer alan ve hafta içi her gün canlı yayınlanan programlarından biridir. Yayında gündeme damga vuran olaylar, toplumu yakından ilgilendiren gelişmeler ve hayata dair merak edilen başlıklar işleniyor. Özel röportajlar ve dikkat çeken içeriklerle zenginleşen program, izleyiciye farklı bakış açıları sunuyor. Samimi dili ve sıcak anlatımıyla sabah saatler</desc>
+    <date>20261130</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261130160000 +0000" stop="20261130190000 +0000" channel="EuroD.tr@SD">
+    <title>Yaprak Dökümü</title>
+    <desc>Yaprak Dökümü güçlü ahlaki değerlere sahip Ali Rıza Bey ve ailesinin İstanbul'a taşınmasıyla başlayan çözülme sürecini konu alır. Bir haksızlığa boyun eğmeyerek görevinden istifa eden Ali Rıza Bey, çocuklarını doğru değerlerle yetiştirme çabasını büyük şehirde de sürdürmek ister. Ancak değişen toplumsal yapı, modern yaşamın cazibesi ve kuşaklar arası çatışmalar aile bireylerini farklı yönlere sürü</desc>
     <date>20261130</date>
     <audio>
       <stereo>stereo</stereo>
@@ -2420,23 +2411,156 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261128093000 +0000" stop="20261128101300 +0000" channel="TRT2.tr@SD">
-    <title>Kısa ve Öz</title>
+  <programme start="20261128101500 +0000" stop="20261128112000 +0000" channel="premiumtv.turkey.trt_1">
+    <title>Lingo Türkiye</title>
     <date>20261128</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261128101300 +0000" stop="20261128101500 +0000" channel="TRT2.tr@SD">
-    <title>İstiklal Marşı</title>
+  <programme start="20261128112000 +0000" stop="20261128145000 +0000" channel="premiumtv.turkey.trt_1">
+    <title>Yedi Güzel Adam</title>
     <date>20261128</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261128101500 +0000" stop="20261128103000 +0000" channel="TRT2.tr@SD">
-    <title>Eskiz</title>
+  <programme start="20261128145000 +0000" stop="20261128174000 +0000" channel="premiumtv.turkey.trt_1">
+    <title>Hayallerinin Peşinde</title>
     <date>20261128</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261128174000 +0000" stop="20261128225000 +0000" channel="premiumtv.turkey.trt_1">
+    <title>Dizi</title>
+    <date>20261128</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261128225000 +0000" stop="20261129000000 +0000" channel="premiumtv.turkey.trt_1">
+    <title>Turgay Başyayla ile Lezzetli Tavsiye</title>
+    <date>20261128</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261129000000 +0000" stop="20261129010000 +0000" channel="premiumtv.turkey.trt_1">
+    <title>Ana Haber</title>
+    <date>20261129</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261129010000 +0000" stop="20261129051500 +0000" channel="premiumtv.turkey.trt_1">
+    <title>Gönül Dağı</title>
+    <date>20261129</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261129051500 +0000" stop="20261129063000 +0000" channel="premiumtv.turkey.trt_1">
+    <title>Pelin Çift İle Gündem Ötesi</title>
+    <date>20261129</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261129063000 +0000" stop="20261129092000 +0000" channel="premiumtv.turkey.trt_1">
+    <title>Pelin Çift İle Gündem Ötesi Artı</title>
+    <date>20261129</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261129092000 +0000" stop="20261129115500 +0000" channel="premiumtv.turkey.trt_1">
+    <title>Dizi</title>
+    <date>20261129</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261129115500 +0000" stop="20261129164500 +0000" channel="premiumtv.turkey.trt_1">
+    <title>Yedi Güzel Adam</title>
+    <date>20261129</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261129164500 +0000" stop="20261129190000 +0000" channel="premiumtv.turkey.trt_1">
+    <title>Enine Boyuna</title>
+    <date>20261129</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261129190000 +0000" stop="20261129223000 +0000" channel="premiumtv.turkey.trt_1">
+    <title>Dizi</title>
+    <date>20261129</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261129223000 +0000" stop="20261130000000 +0000" channel="premiumtv.turkey.trt_1">
+    <title>Kod Adı Kırlangıç</title>
+    <date>20261129</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261130000000 +0000" stop="20261130010000 +0000" channel="premiumtv.turkey.trt_1">
+    <title>Ana Haber</title>
+    <date>20261130</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261130010000 +0000" stop="20261130051500 +0000" channel="premiumtv.turkey.trt_1">
+    <title>Teşkilat</title>
+    <date>20261130</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261130051500 +0000" stop="20261130063000 +0000" channel="premiumtv.turkey.trt_1">
+    <title>3'te 3</title>
+    <date>20261130</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261130063000 +0000" stop="20261130102000 +0000" channel="premiumtv.turkey.trt_1">
+    <title>Dizi</title>
+    <date>20261130</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261130102000 +0000" stop="20261130110500 +0000" channel="premiumtv.turkey.trt_1">
+    <title>Hayallerinin Peşinde</title>
+    <date>20261130</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261130110500 +0000" stop="20261130121500 +0000" channel="premiumtv.turkey.trt_1">
+    <title>Turgay Başyayla ile Lezzetli Tavsiye</title>
+    <date>20261130</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261130121500 +0000" stop="20261130153000 +0000" channel="premiumtv.turkey.trt_1">
+    <title>Kalk Gidelim</title>
+    <date>20261130</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261130153000 +0000" stop="20261201000000 +0000" channel="premiumtv.turkey.trt_1">
+    <title>Alişan ile Hayata Gülümse</title>
+    <date>20261130</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
@@ -2868,8 +2992,19 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261128092000 +0000" stop="20261128095500 +0000" channel="TRTBelgesel.tr">
-    <title>Ahtapotun Sırları</title>
+  <programme start="20261130160000 +0000" stop="20261130163000 +0000" channel="TRT2.tr@SD">
+    <title>İki Renk Yek Ahenk</title>
+    <date>20261130</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261130163000 +0000" stop="20261201000000 +0000" channel="TRT2.tr@SD">
+    <title>Sanatın Tabiatı</title>
+    <date>20261130</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
   <programme start="20261128095500 +0000" stop="20261128110500 +0000" channel="TRTBelgesel.tr">
     <title>Amadaı Yolculuğu</title>
@@ -3099,9 +3234,8 @@
   <programme start="20261130152500 +0000" stop="20261130162500 +0000" channel="TRTBelgesel.tr">
     <title>Yaşama Dönen Cennet</title>
   </programme>
-  <programme start="20261128090000 +0000" stop="20261128100000 +0000" channel="TRTHaber.tr@SD">
-    <title>Haber 12</title>
-    <new />
+  <programme start="20261130162500 +0000" stop="20261130170000 +0000" channel="TRTBelgesel.tr">
+    <title>Sıfır Atık</title>
   </programme>
   <programme start="20261128100000 +0000" stop="20261128110000 +0000" channel="TRTHaber.tr@SD">
     <title>Haber 13</title>
@@ -3292,8 +3426,12 @@
     <title>Günün İçinden</title>
     <new />
   </programme>
-  <programme start="20261128093000 +0000" stop="20261128103000 +0000" channel="TRTKurdi.tr@SD">
-    <title>Modern Doğu Masalları</title>
+  <programme start="20261130155500 +0000" stop="20261130160000 +0000" channel="TRTHaber.tr@SD">
+    <title>Piyasa Raporu</title>
+  </programme>
+  <programme start="20261130160000 +0000" stop="20261130170000 +0000" channel="TRTHaber.tr@SD">
+    <title>Sıcak Haber</title>
+    <new />
   </programme>
   <programme start="20261128103000 +0000" stop="20261128113000 +0000" channel="TRTKurdi.tr@SD">
     <title>Zazaca Nağmeler (Deyiri Zazaki)</title>
@@ -3457,14 +3595,8 @@
   <programme start="20261130150000 +0000" stop="20261130160000 +0000" channel="TRTKurdi.tr@SD">
     <title>Çerçeve (Vengê Welatî)</title>
   </programme>
-  <programme start="20261128091500 +0000" stop="20261128094500 +0000" channel="TRTTurk.tr@SD">
-    <title>Misafir Kapıda</title>
-  </programme>
-  <programme start="20261128094500 +0000" stop="20261128100000 +0000" channel="TRTTurk.tr@SD">
-    <title>Tarifsiz Lezzetler</title>
-  </programme>
-  <programme start="20261128100000 +0000" stop="20261128104500 +0000" channel="TRTTurk.tr@SD">
-    <title>İstanbul Stüdyosu</title>
+  <programme start="20261130160000 +0000" stop="20261130170000 +0000" channel="TRTKurdi.tr@SD">
+    <title>Ana Haber (Nûçeyên Sereke)</title>
   </programme>
   <programme start="20261128104500 +0000" stop="20261128110000 +0000" channel="TRTTurk.tr@SD">
     <title>Mikrofon Senin Romanya</title>
@@ -3666,12 +3798,6 @@
   </programme>
   <programme start="20261130035500 +0000" stop="20261201050000 +0000" channel="TRTTurk.tr@SD">
     <title>..........</title>
-  </programme>
-  <programme start="20261128093000 +0000" stop="20261128100000 +0000" channel="TVDen.tr@SD">
-    <title>Nachrichten</title>
-  </programme>
-  <programme start="20261128100000 +0000" stop="20261128103000 +0000" channel="TVDen.tr@SD">
-    <title>Nachrichten</title>
   </programme>
   <programme start="20261128103000 +0000" stop="20261128110000 +0000" channel="TVDen.tr@SD">
     <title>Nachrichten</title>
@@ -3988,8 +4114,14 @@
   <programme start="20261130153000 +0000" stop="20261130160000 +0000" channel="TVDen.tr@SD">
     <title>News Spezial</title>
   </programme>
-  <programme start="20261128090000 +0000" stop="20261128100000 +0000" channel="VavTV.tr@SD">
-    <title>Pergelin Ayağı</title>
+  <programme start="20261130160000 +0000" stop="20261130161500 +0000" channel="TVDen.tr@SD">
+    <title>Nachrichten</title>
+  </programme>
+  <programme start="20261130161500 +0000" stop="20261130163000 +0000" channel="TVDen.tr@SD">
+    <title>ntv Wirtschaft</title>
+  </programme>
+  <programme start="20261130163000 +0000" stop="20261130170000 +0000" channel="TVDen.tr@SD">
+    <title>News Spezial</title>
   </programme>
   <programme start="20261128100000 +0000" stop="20261128110000 +0000" channel="VavTV.tr@SD">
     <title>Mürekkep Damlaları</title>
@@ -4144,14 +4276,8 @@
   <programme start="20261130150000 +0000" stop="20261130160000 +0000" channel="VavTV.tr@SD">
     <title>Selçuklular Çağı</title>
   </programme>
-  <programme start="20261128091000 +0000" stop="20261128094500 +0000" channel="ZarokTV.tr@SD">
-    <title>Old Model</title>
-  </programme>
-  <programme start="20261128094500 +0000" stop="20261128102000 +0000" channel="ZarokTV.tr@SD">
-    <title>Old Model</title>
-  </programme>
-  <programme start="20261128102000 +0000" stop="20261128105000 +0000" channel="ZarokTV.tr@SD">
-    <title>Old Model</title>
+  <programme start="20261130160000 +0000" stop="20261130170000 +0000" channel="VavTV.tr@SD">
+    <title>Mevlid Belgeseli Özel Bölüm</title>
   </programme>
   <programme start="20261128105000 +0000" stop="20261128131000 +0000" channel="ZarokTV.tr@SD">
     <title>Atana</title>
@@ -4264,169 +4390,8 @@
   <programme start="20261130135000 +0000" stop="20261130155000 +0000" channel="ZarokTV.tr@SD">
     <title>Toxic Affairs</title>
   </programme>
-  <programme start="20261128074500 +0000" stop="20261128101500 +0000" channel="TRT1.tr@HD">
-    <title>Masumlar Apartmanı</title>
-    <date>20261128</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261128101500 +0000" stop="20261128112000 +0000" channel="TRT1.tr@HD">
-    <title>Lingo Türkiye</title>
-    <date>20261128</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261128112000 +0000" stop="20261128145000 +0000" channel="TRT1.tr@HD">
-    <title>Yedi Güzel Adam</title>
-    <date>20261128</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261128145000 +0000" stop="20261128174000 +0000" channel="TRT1.tr@HD">
-    <title>Hayallerinin Peşinde</title>
-    <date>20261128</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261128174000 +0000" stop="20261128225000 +0000" channel="TRT1.tr@HD">
-    <title>Dizi</title>
-    <date>20261128</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261128225000 +0000" stop="20261129000000 +0000" channel="TRT1.tr@HD">
-    <title>Turgay Başyayla ile Lezzetli Tavsiye</title>
-    <date>20261128</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261129000000 +0000" stop="20261129010000 +0000" channel="TRT1.tr@HD">
-    <title>Ana Haber</title>
-    <date>20261129</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261129010000 +0000" stop="20261129051500 +0000" channel="TRT1.tr@HD">
-    <title>Gönül Dağı</title>
-    <date>20261129</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261129051500 +0000" stop="20261129063000 +0000" channel="TRT1.tr@HD">
-    <title>Pelin Çift İle Gündem Ötesi</title>
-    <date>20261129</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261129063000 +0000" stop="20261129092000 +0000" channel="TRT1.tr@HD">
-    <title>Pelin Çift İle Gündem Ötesi Artı</title>
-    <date>20261129</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261129092000 +0000" stop="20261129115500 +0000" channel="TRT1.tr@HD">
-    <title>Dizi</title>
-    <date>20261129</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261129115500 +0000" stop="20261129164500 +0000" channel="TRT1.tr@HD">
-    <title>Yedi Güzel Adam</title>
-    <date>20261129</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261129164500 +0000" stop="20261129190000 +0000" channel="TRT1.tr@HD">
-    <title>Enine Boyuna</title>
-    <date>20261129</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261129190000 +0000" stop="20261129223000 +0000" channel="TRT1.tr@HD">
-    <title>Dizi</title>
-    <date>20261129</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261129223000 +0000" stop="20261130000000 +0000" channel="TRT1.tr@HD">
-    <title>Kod Adı Kırlangıç</title>
-    <date>20261129</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261130000000 +0000" stop="20261130010000 +0000" channel="TRT1.tr@HD">
-    <title>Ana Haber</title>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261130010000 +0000" stop="20261130051500 +0000" channel="TRT1.tr@HD">
-    <title>Teşkilat</title>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261130051500 +0000" stop="20261130063000 +0000" channel="TRT1.tr@HD">
-    <title>3'te 3</title>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261130063000 +0000" stop="20261130102000 +0000" channel="TRT1.tr@HD">
-    <title>Dizi</title>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261130102000 +0000" stop="20261130110500 +0000" channel="TRT1.tr@HD">
-    <title>Hayallerinin Peşinde</title>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261130110500 +0000" stop="20261130121500 +0000" channel="TRT1.tr@HD">
-    <title>Turgay Başyayla ile Lezzetli Tavsiye</title>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261130121500 +0000" stop="20261130153000 +0000" channel="TRT1.tr@HD">
-    <title>Kalk Gidelim</title>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261130153000 +0000" stop="20261201000000 +0000" channel="TRT1.tr@HD">
-    <title>Alişan ile Hayata Gülümse</title>
-    <date>20261130</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261128070000 +0000" stop="20261128100000 +0000" channel="ATV.tr@SD">
-    <title>Güneşin Doğduğu Yer</title>
+  <programme start="20261130155000 +0000" stop="20261130174000 +0000" channel="ZarokTV.tr@SD">
+    <title>Jude and Jessica</title>
   </programme>
   <programme start="20261128100000 +0000" stop="20261128130000 +0000" channel="ATV.tr@SD">
     <title>Var Mısın Yok Musun</title>
@@ -4501,8 +4466,9 @@
     <title>Esra Erol'da</title>
     <new />
   </programme>
-  <programme start="20261128064500 +0000" stop="20261128100000 +0000" channel="KanalD.tr@SD">
-    <title>Magazin D Cumartesi</title>
+  <programme start="20261130160000 +0000" stop="20261130170000 +0000" channel="ATV.tr@SD">
+    <title>ATV Ana Haber</title>
+    <new />
   </programme>
   <programme start="20261128100000 +0000" stop="20261128110000 +0000" channel="KanalD.tr@SD">
     <title>Arda'nın Mutfağı</title>
@@ -4582,95 +4548,45 @@
   <programme start="20261130134500 +0000" stop="20261130160000 +0000" channel="KanalD.tr@SD">
     <title>Üç Kız Kardeş</title>
   </programme>
-  <programme start="20261128090000 +0000" stop="20261128105500 +0000" channel="NOWTV.tr@SD">
-    <title>天地雄心</title>
-    <desc>被譽為十位未來領袖正在香港準備領取特別殊榮, 其中一人突然離奇身亡, 警方為保護所有未來領袖之安全, 特派精英保護, 華(劉德華)是香港電腦資訊總裁, 亦是本港三位未來領袖之一, 由警官秋生(黃秋生)作保護, 第二名未來領袖在嚴密保護下亦離奇死亡, 華決定調查真相。</desc>
+  <programme start="20261130160000 +0000" stop="20261130230000 +0000" channel="KanalD.tr@SD">
+    <title>Kanal D Ana Haber</title>
+    <new />
+  </programme>
+  <programme start="20261128093500 +0000" stop="20261128115500 +0000" channel="NOWTV.tr@SD">
+    <title>東極島</title>
+    <desc>改編自二次大戰中國漁民冒死營救英國戰俘事蹟。1942年, 在舟山附近海域, 一艘載滿英軍戰俘的日本貨輪被擊沉, 上千名英軍戰俘被日軍封鎖於船艙內。絕境之時, 東極島上的一群漁民毅然前來。他們憑藉骨子裡的善良、野性與血性, 在驚濤駭浪中, 為落難的戰俘打開一條生路。</desc>
     <date>20261128</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261128105500 +0000" stop="20261128123500 +0000" channel="NOWTV.tr@SD">
-    <title>殭屍醫生</title>
-    <desc>姜大聰是一個年青的外科醫生, 為人老實, 與做護士的女友阿美同事一間醫院內, 二人相識多年, 別人眼中二人已是形同夫婦。姜在一次到英國公幹時邂逅了愛麗絲, 姜在一夜風流後就回了香港, 姜不知道原來愛麗絲是一隻女殭屍, 自己被咬了也懵然不知。姜回港後生理與心理也起了變化, 原來他正在慢慢變成殭屍。此時愛麗絲也因為放走了姜大聰而被她的主人伯爵拷打, 要她把姜捉回。愛麗絲到了香港找姜, 姜知道自己也是殭屍十分驚恐, 後愛麗絲告知姜她此次到來其實是想令他變回真人。愛麗絲的出現令到姜身處於兩個女人中間, 他與阿美攪出重重誤會...</desc>
+  <programme start="20261128115500 +0000" stop="20261128140000 +0000" channel="NOWTV.tr@SD">
+    <title>竊聽風雲2</title>
+    <desc>羅敏生是香港五大華資證券商之一, 坊間公認的股神, 每日的晨早股市預測都吸引了萬千股民收看!2015年一個平常的早上, 羅敏生駕駛著超級跑車穿過繁華的金融街, 忽然發覺被一架面包車跟蹤, 他設法擺脫, 跑車失控撞毀, 羅敏生被送院急救!醒來時, 警官何智強到訪, 羅敏生還以為警方來追究交通事故責任, 想不到何智強來自保安科, 專責反恐工作!只見何智強取出儀器檢查了病房, 然後告知從羅敏生的跑車殘骸中找到幾具竊聽和監視儀器, 而這些工具都是軍用的。何智強對羅敏生展開調查, 懷疑他和境外不名來歷資金有關。然後發現證券行對面的一個舊樓單位出現一個神秘男人, 眾警急往追捕, 何智強更和這男人正面交鋒, 可男人身手不凡, 結果逃之夭夭!這男人叫阿祖, 他偷上一架老人院的復康巴士, 車上一眾老人看著這可疑男人, 笑容親切!巴士慢慢開回老人院去, 阿祖也慢慢走到一個房間, 探望他的母親, 並毫無掩飾地報</desc>
     <date>20261128</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261128123500 +0000" stop="20261128142000 +0000" channel="NOWTV.tr@SD">
-    <title>有情飲水飽</title>
-    <desc>馬須仁是個年輕有為的鑽石王老五, 但為人卻出奇的吝嗇, 跟隨他多年的女秘書也被他嚇跑了。女友將他的信用卡及銀行支票全部報失, 令他無法使用, 剛巧碰上幾天假期, 無法調動銀行裏的錢, 馬須仁突然之間變成了身無分文的「窮人」。一天, 馬須仁偶遇亞彩, 便在其面前大出洋相。亞彩是一個來自鄉間的樸實的女孩子, 她開始看不慣馬須仁, 以為他假裝扮成有錢人, 於是勸他要腳踏實地做人, 但慢慢的對其產生好感。馬須仁也漸漸對亞彩很有感覺, 為了追求她便令其下屬Tom和他一同假裝窮人, Tom卻看上了亞彩的好朋友哥羅芳, 於是正好各自都找到了中意的心上人...</desc>
+  <programme start="20261128140000 +0000" stop="20261128153500 +0000" channel="NOWTV.tr@SD">
+    <title>爆谷巨星匯：梁詠琪: 闔家辣</title>
+    <desc>新冠疫情爆發, 戲院、健身中心關閉, 食肆無晚市；很多打工仔「被no-pay」, 不過Coba 竟然發掘了一個商機!本為音樂節搞手的Coba因疫情關係被逼在家工作, 每日與家人困獸鬥；的士佬老豆Alan 冇工開終日無所事事撩交嗌, 媽咪Rita 日刴夜刴做辣椒醬, 人聲刀聲煩過唐三藏唸經聲!直至一次聽見朋友大讚媽咪的手工辣椒醬美味無窮, Coba便靈機一轉, 說服父母一起製作辣椒醬在網上平台出售「做老闆」!豈料, 疫情持續, 在家吃飯成為新常態, 辣椒醬生意越做越有, Coba 一家應接不暇。就連跳舞群組姑媽Wendy也在完成隔離後, 馬上加入幫手整辣椒醬!</desc>
     <date>20261128</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261128142000 +0000" stop="20261128160000 +0000" channel="NOWTV.tr@SD">
-    <title>發達先生</title>
-    <desc>玩具設計師羅友弟與女友兼同事阿麗分手, 偶遇少女阿貞。貞原是富家女, 性格刁蠻, 愛講大話, 騙友說自己是問題少女, 友執於正義, 決心助她重新做人。貞與友到快餐店當侍應, 貞父與跟班米高尋至, 見友竟使女兒性情大變, 能夠刻苦自立, 大喜過望, 不動聲色地離去。貞父收購了玩具公司, 並請友回來委以重任, 友與貞極感興奮, 但米高妒忌心起, 當眾揭露貞之身份, 更嘲笑友靠女人才可生存。友大受打擊, 頓覺被貞欺騙, 貞千方百計仍不能挽回二人感情, 貞知友有報復之心, 乃故意製造機會, 怎料友玩得過火, 二人關係更僵...</desc>
+  <programme start="20261128153500 +0000" stop="20261128155500 +0000" channel="NOWTV.tr@SD">
+    <title>爆谷製造</title>
+    <desc>《寒戰》系列強勢回歸!演員劉俊謙、王丹妮, 及導演梁樂民透露不為人知的《寒戰 1994》拍攝經歷!劉俊謙暢談拍攝飛車戲時, 與死亡擦身而過的驚險過程!王丹妮首次飾演社團龍頭, 花足三個月備戰動作戲, 自爆緊張有壓力!導演更分享戲中的富商綁架案, 取材自90年代的真實案件!</desc>
     <date>20261128</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261128160000 +0000" stop="20261128161600 +0000" channel="NOWTV.tr@SD">
-    <title>Now新聞報道[直播]</title>
-    <desc>即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
-    <date>20261128</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261128161600 +0000" stop="20261128163000 +0000" channel="NOWTV.tr@SD">
-    <title>杏林在線</title>
-    <desc>「杏林在線」精選醫學專題, 邀請醫生討論及分析各類型醫學報告。</desc>
-    <date>20261128</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261128163000 +0000" stop="20261128164600 +0000" channel="NOWTV.tr@SD">
-    <title>Now新聞報道</title>
-    <desc>即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
-    <date>20261128</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261128164600 +0000" stop="20261128170000 +0000" channel="NOWTV.tr@SD">
-    <title>杏林在線</title>
-    <desc>「杏林在線」精選醫學專題, 邀請醫生討論及分析各類型醫學報告。</desc>
-    <date>20261128</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261128170000 +0000" stop="20261128172400 +0000" channel="NOWTV.tr@SD">
-    <title>Now新聞報道[直播]</title>
-    <desc>即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
-    <date>20261128</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261128172400 +0000" stop="20261128173000 +0000" channel="NOWTV.tr@SD">
-    <title>氣象冷知識</title>
-    <date>20261128</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261128173000 +0000" stop="20261128175400 +0000" channel="NOWTV.tr@SD">
-    <title>Now新聞報道</title>
-    <desc>即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
-    <date>20261128</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261128175400 +0000" stop="20261128180000 +0000" channel="NOWTV.tr@SD">
-    <title>氣象冷知識</title>
+  <programme start="20261128155500 +0000" stop="20261128180000 +0000" channel="NOWTV.tr@SD">
+    <title>無間對決</title>
+    <desc>破案率奇高的廣域搜查隊隊長朴强允 (趙震雄 飾), 不但可以收取特別資金用作調查案件, 更過著奢華生活, 住豪宅、穿名牌西裝、揸名車, 財產來源不明。出身警察世家, 講求原則的警察新人崔民載 (崔宇植 飾) 被安排成為朴的隊員, 暗中調查朴的資金來源。 犯毒集團籌備推出新型毒品, 朴用激進搜查方式接近犯罪組織主腦, 警察紀律受到質疑。在調查過程中, 朴發現崔是負責監視自己的警察, 而崔也逐漸發現隱藏在朴背後警察組織的秘密。執法犯法是否一線之差......</desc>
     <date>20261128</date>
     <audio>
       <stereo>stereo</stereo>
@@ -5420,17 +5336,37 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261128091500 +0000" stop="20261128094500 +0000" channel="NTV.tr@SD">
-    <title>Göründüğü Gibi Değil</title>
+  <programme start="20261130160000 +0000" stop="20261130161600 +0000" channel="NOWTV.tr@SD">
+    <title>Now新聞報道[直播]</title>
+    <desc>即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
+    <date>20261130</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261128094500 +0000" stop="20261128095500 +0000" channel="NTV.tr@SD">
-    <title>Spor</title>
+  <programme start="20261130161600 +0000" stop="20261130163000 +0000" channel="NOWTV.tr@SD">
+    <title>杏林在線</title>
+    <desc>「杏林在線」精選醫學專題, 邀請醫生討論及分析各類型醫學報告。</desc>
+    <date>20261130</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261128095500 +0000" stop="20261128100000 +0000" channel="NTV.tr@SD">
-    <title>Hava Durumu</title>
+  <programme start="20261130163000 +0000" stop="20261130165000 +0000" channel="NOWTV.tr@SD">
+    <title>Now新聞報道</title>
+    <desc>即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
+    <date>20261130</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261128100000 +0000" stop="20261128105500 +0000" channel="NTV.tr@SD">
-    <title>Haber Bülteni</title>
+  <programme start="20261130165000 +0000" stop="20261130170000 +0000" channel="NOWTV.tr@SD">
+    <title>國際兩岸評論</title>
+    <desc>世界局勢風雲變幻, 兩岸四地互動頻繁, 每個動作息息相關。「國際兩岸評論」, 有不同專家由淺入深, 助你掌握發展脈絡, 解構大趨勢, 洞察新領域。</desc>
+    <date>20261130</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
   <programme start="20261128105500 +0000" stop="20261128110000 +0000" channel="NTV.tr@SD">
     <title>Hava Durumu</title>
@@ -5915,6 +5851,27 @@
   <programme start="20261130154000 +0000" stop="20261130154500 +0000" channel="NTV.tr@SD">
     <title>Uzman Bakışı</title>
   </programme>
+  <programme start="20261130154500 +0000" stop="20261130155500 +0000" channel="NTV.tr@SD">
+    <title>Spor</title>
+  </programme>
+  <programme start="20261130155500 +0000" stop="20261130160000 +0000" channel="NTV.tr@SD">
+    <title>Hava Durumu</title>
+  </programme>
+  <programme start="20261130160000 +0000" stop="20261130161000 +0000" channel="NTV.tr@SD">
+    <title>Akşam Haberleri</title>
+  </programme>
+  <programme start="20261130161000 +0000" stop="20261130161500 +0000" channel="NTV.tr@SD">
+    <title>Piyasalar</title>
+  </programme>
+  <programme start="20261130161500 +0000" stop="20261130165000 +0000" channel="NTV.tr@SD">
+    <title>Ceyda Düvenci İle Bambaşka Sohbetler</title>
+  </programme>
+  <programme start="20261130165000 +0000" stop="20261130165500 +0000" channel="NTV.tr@SD">
+    <title>Ana Haber Özet</title>
+  </programme>
+  <programme start="20261130165500 +0000" stop="20261130170000 +0000" channel="NTV.tr@SD">
+    <title>Hava Durumu</title>
+  </programme>
   <programme start="20261128080000 +0000" stop="20261128110000 +0000" channel="StarTV.tr@SD">
     <title>Başkalarının Hayatı</title>
   </programme>
@@ -5997,12 +5954,9 @@
   <programme start="20261130120000 +0000" stop="20261130160000 +0000" channel="StarTV.tr@SD">
     <title>Didem Arslan Yılmaz'la Vazgeçme</title>
   </programme>
-  <programme start="20261128084500 +0000" stop="20261128103000 +0000" channel="TRT3.tr@SD">
-    <title>Ümraniyespor – Manisa</title>
-    <date>20261128</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261130160000 +0000" stop="20261130170000 +0000" channel="StarTV.tr@SD">
+    <title>Star Haber</title>
+    <new />
   </programme>
   <programme start="20261128103000 +0000" stop="20261128115800 +0000" channel="TRT3.tr@SD">
     <title>Ceza Sahası</title>
@@ -6284,9 +6238,6 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261128090000 +0000" stop="20261128094500 +0000" channel="360.tr@SD">
-    <title>Ataman İle Devr-i Alem</title>
-  </programme>
   <programme start="20261128094500 +0000" stop="20261128124500 +0000" channel="360.tr@SD">
     <title>Seksenler</title>
   </programme>
@@ -6413,12 +6364,8 @@
   <programme start="20261130143000 +0000" stop="20261130160000 +0000" channel="360.tr@SD">
     <title>Seksenler</title>
   </programme>
-  <programme start="20261128080000 +0000" stop="20261128100000 +0000" channel="AHaber.tr@SD">
-    <title>Aklın Yolu</title>
-    <date>20261128</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261130160000 +0000" stop="20261130180000 +0000" channel="360.tr@SD">
+    <title>Ben Bilirim</title>
   </programme>
   <programme start="20261128100000 +0000" stop="20261128115500 +0000" channel="AHaber.tr@SD">
     <title>Ajans Hafta Sonu</title>
@@ -6678,24 +6625,6 @@
     <audio>
       <stereo>stereo</stereo>
     </audio>
-  </programme>
-  <programme start="20261128092500 +0000" stop="20261128095500 +0000" channel="FlashHaberTV.tr@SD">
-    <title>Yeşil Hat</title>
-  </programme>
-  <programme start="20261128095500 +0000" stop="20261128100000 +0000" channel="FlashHaberTV.tr@SD">
-    <title>Kuş Bakışı</title>
-  </programme>
-  <programme start="20261128100000 +0000" stop="20261128101500 +0000" channel="FlashHaberTV.tr@SD">
-    <title>Oto Flash</title>
-  </programme>
-  <programme start="20261128101500 +0000" stop="20261128103000 +0000" channel="FlashHaberTV.tr@SD">
-    <title>Kültür Sanat</title>
-  </programme>
-  <programme start="20261128103000 +0000" stop="20261128104500 +0000" channel="FlashHaberTV.tr@SD">
-    <title>Bushcraft Baycan</title>
-  </programme>
-  <programme start="20261128104500 +0000" stop="20261128105500 +0000" channel="FlashHaberTV.tr@SD">
-    <title>Memleket Sofrası</title>
   </programme>
   <programme start="20261128105500 +0000" stop="20261128110000 +0000" channel="FlashHaberTV.tr@SD">
     <title>Kısa Bir Mola</title>
@@ -7357,6 +7286,30 @@
   <programme start="20261130153000 +0000" stop="20261130154500 +0000" channel="FlashHaberTV.tr@SD">
     <title>Bushcraft Baycan</title>
   </programme>
+  <programme start="20261130154500 +0000" stop="20261130155500 +0000" channel="FlashHaberTV.tr@SD">
+    <title>Memleket Sofrası</title>
+  </programme>
+  <programme start="20261130155500 +0000" stop="20261130160000 +0000" channel="FlashHaberTV.tr@SD">
+    <title>Kısa Bir Mola</title>
+  </programme>
+  <programme start="20261130160000 +0000" stop="20261130161000 +0000" channel="FlashHaberTV.tr@SD">
+    <title>Savunma Vizyonu</title>
+  </programme>
+  <programme start="20261130161000 +0000" stop="20261130162500 +0000" channel="FlashHaberTV.tr@SD">
+    <title>Tekno Flash</title>
+  </programme>
+  <programme start="20261130162500 +0000" stop="20261130164000 +0000" channel="FlashHaberTV.tr@SD">
+    <title>Konsol</title>
+  </programme>
+  <programme start="20261130164000 +0000" stop="20261130165000 +0000" channel="FlashHaberTV.tr@SD">
+    <title>Kültür Hazineleri</title>
+  </programme>
+  <programme start="20261130165000 +0000" stop="20261130165500 +0000" channel="FlashHaberTV.tr@SD">
+    <title>İstanbul'un Selatin Camileri</title>
+  </programme>
+  <programme start="20261130165500 +0000" stop="20261130170000 +0000" channel="FlashHaberTV.tr@SD">
+    <title>Kuş Bakışı</title>
+  </programme>
   <programme start="20261128090000 +0000" stop="20261128120000 +0000" channel="HaberGlobal.tr@SD">
     <title>Haber Bülteni</title>
   </programme>
@@ -7435,6 +7388,9 @@
   <programme start="20261130140000 +0000" stop="20261130160000 +0000" channel="HaberGlobal.tr@SD">
     <title>Günün Nabzı</title>
   </programme>
+  <programme start="20261130160000 +0000" stop="20261130170000 +0000" channel="HaberGlobal.tr@SD">
+    <title>Ana Haber</title>
+  </programme>
   <programme start="20261128090000 +0000" stop="20261128120000 +0000" channel="HalkTV.tr@SD">
     <title>Halk Tv</title>
   </programme>
@@ -7497,15 +7453,6 @@
   </programme>
   <programme start="20261130150000 +0000" stop="20261130180000 +0000" channel="HalkTV.tr@SD">
     <title>Halk Tv</title>
-  </programme>
-  <programme start="20261128093000 +0000" stop="20261128100000 +0000" channel="TRTWorld.tr@SD">
-    <title>Just 2 Degrees</title>
-  </programme>
-  <programme start="20261128100000 +0000" stop="20261128103000 +0000" channel="TRTWorld.tr@SD">
-    <title>News</title>
-  </programme>
-  <programme start="20261128103000 +0000" stop="20261128104500 +0000" channel="TRTWorld.tr@SD">
-    <title>Debrief</title>
   </programme>
   <programme start="20261128104500 +0000" stop="20261128110000 +0000" channel="TRTWorld.tr@SD">
     <title>Newsfeed</title>
@@ -7831,8 +7778,8 @@
   <programme start="20261130153000 +0000" stop="20261130160000 +0000" channel="TRTWorld.tr@SD">
     <title>The Newsmakers</title>
   </programme>
-  <programme start="20261128090000 +0000" stop="20261128100000 +0000" channel="TurkHaberTV.tr@SD">
-    <title>Şeflerle Lezzet Sofrası</title>
+  <programme start="20261130160000 +0000" stop="20261130170000 +0000" channel="TRTWorld.tr@SD">
+    <title>Newshour</title>
   </programme>
   <programme start="20261128100000 +0000" stop="20261128110000 +0000" channel="TurkHaberTV.tr@SD">
     <title>Haber Bülteni</title>
@@ -7986,6 +7933,9 @@
   </programme>
   <programme start="20261130150000 +0000" stop="20261130160000 +0000" channel="TurkHaberTV.tr@SD">
     <title>Haber Bülteni</title>
+  </programme>
+  <programme start="20261130160000 +0000" stop="20261130170000 +0000" channel="TurkHaberTV.tr@SD">
+    <title>Ana Haber Bülteni</title>
   </programme>
   <programme start="20261128084500 +0000" stop="20261128120000 +0000" channel="Kanal7Avrupa.tr@SD">
     <title>Tekrar</title>
@@ -8197,95 +8147,41 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261128090000 +0000" stop="20261128105500 +0000" channel="NOW.tr@SD">
-    <title>天地雄心</title>
-    <desc>被譽為十位未來領袖正在香港準備領取特別殊榮, 其中一人突然離奇身亡, 警方為保護所有未來領袖之安全, 特派精英保護, 華(劉德華)是香港電腦資訊總裁, 亦是本港三位未來領袖之一, 由警官秋生(黃秋生)作保護, 第二名未來領袖在嚴密保護下亦離奇死亡, 華決定調查真相。</desc>
+  <programme start="20261128093500 +0000" stop="20261128115500 +0000" channel="NOW.tr@SD">
+    <title>東極島</title>
+    <desc>改編自二次大戰中國漁民冒死營救英國戰俘事蹟。1942年, 在舟山附近海域, 一艘載滿英軍戰俘的日本貨輪被擊沉, 上千名英軍戰俘被日軍封鎖於船艙內。絕境之時, 東極島上的一群漁民毅然前來。他們憑藉骨子裡的善良、野性與血性, 在驚濤駭浪中, 為落難的戰俘打開一條生路。</desc>
     <date>20261128</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261128105500 +0000" stop="20261128123500 +0000" channel="NOW.tr@SD">
-    <title>殭屍醫生</title>
-    <desc>姜大聰是一個年青的外科醫生, 為人老實, 與做護士的女友阿美同事一間醫院內, 二人相識多年, 別人眼中二人已是形同夫婦。姜在一次到英國公幹時邂逅了愛麗絲, 姜在一夜風流後就回了香港, 姜不知道原來愛麗絲是一隻女殭屍, 自己被咬了也懵然不知。姜回港後生理與心理也起了變化, 原來他正在慢慢變成殭屍。此時愛麗絲也因為放走了姜大聰而被她的主人伯爵拷打, 要她把姜捉回。愛麗絲到了香港找姜, 姜知道自己也是殭屍十分驚恐, 後愛麗絲告知姜她此次到來其實是想令他變回真人。愛麗絲的出現令到姜身處於兩個女人中間, 他與阿美攪出重重誤會...</desc>
+  <programme start="20261128115500 +0000" stop="20261128140000 +0000" channel="NOW.tr@SD">
+    <title>竊聽風雲2</title>
+    <desc>羅敏生是香港五大華資證券商之一, 坊間公認的股神, 每日的晨早股市預測都吸引了萬千股民收看!2015年一個平常的早上, 羅敏生駕駛著超級跑車穿過繁華的金融街, 忽然發覺被一架面包車跟蹤, 他設法擺脫, 跑車失控撞毀, 羅敏生被送院急救!醒來時, 警官何智強到訪, 羅敏生還以為警方來追究交通事故責任, 想不到何智強來自保安科, 專責反恐工作!只見何智強取出儀器檢查了病房, 然後告知從羅敏生的跑車殘骸中找到幾具竊聽和監視儀器, 而這些工具都是軍用的。何智強對羅敏生展開調查, 懷疑他和境外不名來歷資金有關。然後發現證券行對面的一個舊樓單位出現一個神秘男人, 眾警急往追捕, 何智強更和這男人正面交鋒, 可男人身手不凡, 結果逃之夭夭!這男人叫阿祖, 他偷上一架老人院的復康巴士, 車上一眾老人看著這可疑男人, 笑容親切!巴士慢慢開回老人院去, 阿祖也慢慢走到一個房間, 探望他的母親, 並毫無掩飾地報</desc>
     <date>20261128</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261128123500 +0000" stop="20261128142000 +0000" channel="NOW.tr@SD">
-    <title>有情飲水飽</title>
-    <desc>馬須仁是個年輕有為的鑽石王老五, 但為人卻出奇的吝嗇, 跟隨他多年的女秘書也被他嚇跑了。女友將他的信用卡及銀行支票全部報失, 令他無法使用, 剛巧碰上幾天假期, 無法調動銀行裏的錢, 馬須仁突然之間變成了身無分文的「窮人」。一天, 馬須仁偶遇亞彩, 便在其面前大出洋相。亞彩是一個來自鄉間的樸實的女孩子, 她開始看不慣馬須仁, 以為他假裝扮成有錢人, 於是勸他要腳踏實地做人, 但慢慢的對其產生好感。馬須仁也漸漸對亞彩很有感覺, 為了追求她便令其下屬Tom和他一同假裝窮人, Tom卻看上了亞彩的好朋友哥羅芳, 於是正好各自都找到了中意的心上人...</desc>
+  <programme start="20261128140000 +0000" stop="20261128153500 +0000" channel="NOW.tr@SD">
+    <title>爆谷巨星匯：梁詠琪: 闔家辣</title>
+    <desc>新冠疫情爆發, 戲院、健身中心關閉, 食肆無晚市；很多打工仔「被no-pay」, 不過Coba 竟然發掘了一個商機!本為音樂節搞手的Coba因疫情關係被逼在家工作, 每日與家人困獸鬥；的士佬老豆Alan 冇工開終日無所事事撩交嗌, 媽咪Rita 日刴夜刴做辣椒醬, 人聲刀聲煩過唐三藏唸經聲!直至一次聽見朋友大讚媽咪的手工辣椒醬美味無窮, Coba便靈機一轉, 說服父母一起製作辣椒醬在網上平台出售「做老闆」!豈料, 疫情持續, 在家吃飯成為新常態, 辣椒醬生意越做越有, Coba 一家應接不暇。就連跳舞群組姑媽Wendy也在完成隔離後, 馬上加入幫手整辣椒醬!</desc>
     <date>20261128</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261128142000 +0000" stop="20261128160000 +0000" channel="NOW.tr@SD">
-    <title>發達先生</title>
-    <desc>玩具設計師羅友弟與女友兼同事阿麗分手, 偶遇少女阿貞。貞原是富家女, 性格刁蠻, 愛講大話, 騙友說自己是問題少女, 友執於正義, 決心助她重新做人。貞與友到快餐店當侍應, 貞父與跟班米高尋至, 見友竟使女兒性情大變, 能夠刻苦自立, 大喜過望, 不動聲色地離去。貞父收購了玩具公司, 並請友回來委以重任, 友與貞極感興奮, 但米高妒忌心起, 當眾揭露貞之身份, 更嘲笑友靠女人才可生存。友大受打擊, 頓覺被貞欺騙, 貞千方百計仍不能挽回二人感情, 貞知友有報復之心, 乃故意製造機會, 怎料友玩得過火, 二人關係更僵...</desc>
+  <programme start="20261128153500 +0000" stop="20261128155500 +0000" channel="NOW.tr@SD">
+    <title>爆谷製造</title>
+    <desc>《寒戰》系列強勢回歸!演員劉俊謙、王丹妮, 及導演梁樂民透露不為人知的《寒戰 1994》拍攝經歷!劉俊謙暢談拍攝飛車戲時, 與死亡擦身而過的驚險過程!王丹妮首次飾演社團龍頭, 花足三個月備戰動作戲, 自爆緊張有壓力!導演更分享戲中的富商綁架案, 取材自90年代的真實案件!</desc>
     <date>20261128</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261128160000 +0000" stop="20261128161600 +0000" channel="NOW.tr@SD">
-    <title>Now新聞報道[直播]</title>
-    <desc>即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
-    <date>20261128</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261128161600 +0000" stop="20261128163000 +0000" channel="NOW.tr@SD">
-    <title>杏林在線</title>
-    <desc>「杏林在線」精選醫學專題, 邀請醫生討論及分析各類型醫學報告。</desc>
-    <date>20261128</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261128163000 +0000" stop="20261128164600 +0000" channel="NOW.tr@SD">
-    <title>Now新聞報道</title>
-    <desc>即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
-    <date>20261128</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261128164600 +0000" stop="20261128170000 +0000" channel="NOW.tr@SD">
-    <title>杏林在線</title>
-    <desc>「杏林在線」精選醫學專題, 邀請醫生討論及分析各類型醫學報告。</desc>
-    <date>20261128</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261128170000 +0000" stop="20261128172400 +0000" channel="NOW.tr@SD">
-    <title>Now新聞報道[直播]</title>
-    <desc>即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
-    <date>20261128</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261128172400 +0000" stop="20261128173000 +0000" channel="NOW.tr@SD">
-    <title>氣象冷知識</title>
-    <date>20261128</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261128173000 +0000" stop="20261128175400 +0000" channel="NOW.tr@SD">
-    <title>Now新聞報道</title>
-    <desc>即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
-    <date>20261128</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261128175400 +0000" stop="20261128180000 +0000" channel="NOW.tr@SD">
-    <title>氣象冷知識</title>
+  <programme start="20261128155500 +0000" stop="20261128180000 +0000" channel="NOW.tr@SD">
+    <title>無間對決</title>
+    <desc>破案率奇高的廣域搜查隊隊長朴强允 (趙震雄 飾), 不但可以收取特別資金用作調查案件, 更過著奢華生活, 住豪宅、穿名牌西裝、揸名車, 財產來源不明。出身警察世家, 講求原則的警察新人崔民載 (崔宇植 飾) 被安排成為朴的隊員, 暗中調查朴的資金來源。 犯毒集團籌備推出新型毒品, 朴用激進搜查方式接近犯罪組織主腦, 警察紀律受到質疑。在調查過程中, 朴發現崔是負責監視自己的警察, 而崔也逐漸發現隱藏在朴背後警察組織的秘密。執法犯法是否一線之差......</desc>
     <date>20261128</date>
     <audio>
       <stereo>stereo</stereo>
@@ -9035,11 +8931,37 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261128090000 +0000" stop="20261128100000 +0000" channel="DiyanetTV.tr@SD">
-    <title>Ailemizin Hekimi</title>
+  <programme start="20261130160000 +0000" stop="20261130161600 +0000" channel="NOW.tr@SD">
+    <title>Now新聞報道[直播]</title>
+    <desc>即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
+    <date>20261130</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261128100000 +0000" stop="20261128104500 +0000" channel="DiyanetTV.tr@SD">
-    <title>Cuma Sevinci Vaaz</title>
+  <programme start="20261130161600 +0000" stop="20261130163000 +0000" channel="NOW.tr@SD">
+    <title>杏林在線</title>
+    <desc>「杏林在線」精選醫學專題, 邀請醫生討論及分析各類型醫學報告。</desc>
+    <date>20261130</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261130163000 +0000" stop="20261130165000 +0000" channel="NOW.tr@SD">
+    <title>Now新聞報道</title>
+    <desc>即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
+    <date>20261130</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261130165000 +0000" stop="20261130170000 +0000" channel="NOW.tr@SD">
+    <title>國際兩岸評論</title>
+    <desc>世界局勢風雲變幻, 兩岸四地互動頻繁, 每個動作息息相關。「國際兩岸評論」, 有不同專家由淺入深, 助你掌握發展脈絡, 解構大趨勢, 洞察新領域。</desc>
+    <date>20261130</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
   <programme start="20261128104500 +0000" stop="20261128110000 +0000" channel="DiyanetTV.tr@SD">
     <title>Aşr-ı Şerif</title>
@@ -9327,6 +9249,12 @@
   <programme start="20261130153000 +0000" stop="20261130160000 +0000" channel="DiyanetTV.tr@SD">
     <title>Diyanet Ana Haber</title>
     <new />
+  </programme>
+  <programme start="20261130160000 +0000" stop="20261130163000 +0000" channel="DiyanetTV.tr@SD">
+    <title>Çocuk Edebiyatı</title>
+  </programme>
+  <programme start="20261130163000 +0000" stop="20261130170000 +0000" channel="DiyanetTV.tr@SD">
+    <title>Vefa Sokak</title>
   </programme>
   <programme start="20261128014500 +0000" stop="20261129000000 +0000" channel="MinikaGo.tr@SD">
     <title>Grosha Ve Mr B</title>
@@ -9920,8 +9848,20 @@
   <programme start="20261130153000 +0000" stop="20261130154500 +0000" channel="MinikaGo.tr@SD">
     <title>Dinoster</title>
   </programme>
-  <programme start="20261128093000 +0000" stop="20261128100000 +0000" channel="BloombergHT.tr@SD">
-    <title>Finansal Teknoloji</title>
+  <programme start="20261130154500 +0000" stop="20261130160000 +0000" channel="MinikaGo.tr@SD">
+    <title>Dinoster</title>
+  </programme>
+  <programme start="20261130160000 +0000" stop="20261130161500 +0000" channel="MinikaGo.tr@SD">
+    <title>Nado</title>
+  </programme>
+  <programme start="20261130161500 +0000" stop="20261130163000 +0000" channel="MinikaGo.tr@SD">
+    <title>Nado</title>
+  </programme>
+  <programme start="20261130163000 +0000" stop="20261130164500 +0000" channel="MinikaGo.tr@SD">
+    <title>Minik Arrıetty</title>
+  </programme>
+  <programme start="20261130164500 +0000" stop="20261130170000 +0000" channel="MinikaGo.tr@SD">
+    <title>Minik Arrıetty</title>
   </programme>
   <programme start="20261128100000 +0000" stop="20261128112500 +0000" channel="BloombergHT.tr@SD">
     <title>Tarih Keyfi</title>
@@ -10120,5 +10060,8 @@
   </programme>
   <programme start="20261130152000 +0000" stop="20261130160000 +0000" channel="BloombergHT.tr@SD">
     <title>Günden Kalanlar</title>
+  </programme>
+  <programme start="20261130160000 +0000" stop="20261130170000 +0000" channel="BloombergHT.tr@SD">
+    <title>60 Dakika</title>
   </programme>
 </tv>
