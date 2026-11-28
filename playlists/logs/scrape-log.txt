@@ -1,22 +1,22 @@
 ========================================================================================
 PREMIUMTV1 SCRAPER RUN LOG (.TXT)
 ========================================================================================
-Run ID:                  20261128T190045Z-3237
-Run Label:               6:23 AM recheck (recheck)
-Started (UTC):           2026-11-28T19:00:45Z
-Finished (UTC):          2026-11-28T19:09:16Z
-Local Time (New York):   2026-11-28 02:09 PM EST
-Duration:                511.43 seconds
+Run ID:                  20261128T215305Z-3005
+Run Label:               9:41 AM recheck (recheck)
+Started (UTC):           2026-11-28T21:53:05Z
+Finished (UTC):          2026-11-28T22:00:37Z
+Local Time (New York):   2026-11-28 05:00 PM EST
+Duration:                451.99 seconds
 Outcome Status:          WARNING
 Link Check Completed:    True
 Player Playlist Updated: YES
-Total Input Entries:     36302
-Total Unique URLs:       26068
-Confirmed Working:       16490
-Confirmed Dead:          3335
-Unverified:              6243
-Log Edits (vs PremiumTV_all.m3u): +788 added / -759 removed
-Countries Separated:     177 country playlists in playlists/countries/
+Total Input Entries:     36319
+Total Unique URLs:       26055
+Confirmed Working:       16807
+Confirmed Dead:          3065
+Unverified:              6183
+Log Edits (vs PremiumTV_all.m3u): +312 added / -325 removed
+Countries Separated:     176 country playlists in playlists/countries/
 A&E Working Channels:    191 / 251 unique links (playlists/AE_Channels.m3u)
 
 ----------------------------------------------------------------------------------------
@@ -28,30 +28,30 @@ local-channels             ok                     5        5        1        5  
 priority-channels          ok                    13       13       10       13        0        0
 ae-networks                ok                    51       51       18       47        1        3
 curated-channels           ok                     1        1        0        1        0        0
-aria                       ok                   235      223      223      155       16       52
-aria-plus                  ok                  2040     1983      335      418      272     1293
-doms9                      ok                  1007     1006      913      244      177      585
-doms9-events               ok                   879      878      826       86      220      572
-xtemus                     ok                   236      236        0       30      174       32
-iptv-org                   ok                 11568    11568     5585     8150     1250     2168
-free-tv                    ok                  2190     2166      968     1246      441      479
+aria                       ok                   235      223      223      154       16       53
+aria-plus                  ok                  2040     1983      335      441      286     1256
+doms9                      ok                  1025     1020      938      223       64      733
+doms9-events               ok                   856      851      851       68       63      720
+xtemus                     ok                   236      236        0       30       80      126
+iptv-org                   ok                 11568    11568     5583     8270     1250     2048
+free-tv                    ok                  2190     2166      968     1262      441      463
 eja-tv-feed                not_configured         0        0        0        0        0        0
 stepdaddylivehd-instance   not_configured         0        0        0        0        0        0
 dlive-sx-feed              not_configured         0        0        0        0        0        0
 pluto-us                   ok                   458      458        0        0        0      458
 aria-overseas              ok                    42       42       24       40        1        1
-vbskycn-iptv               ok                   318      316       12      290        2       24
+vbskycn-iptv               ok                   342      340       13      317        0       23
 m3upt                      ok                   159      159      113      137       18        4
-tdtchannels                ok                   576      576      255      402      100       74
-nexonic-iptv               ok                  4458     4458     3984     4018      256      184
-samsung-tv-plus            ok                  2669     2669       85     2292      198      179
-plex-live                  ok                  2187     2187        0      784      505      898
-roku-channel               ok                   259      259       27      258        1        0
+tdtchannels                ok                   576      576      252      406       97       73
+nexonic-iptv               ok                  4458     4458     3983     4037      249      172
+samsung-tv-plus            ok                  2669     2669       85     2295      198      176
+plex-live                  ok                  2187     2187        0      939      492      756
+roku-channel               ok                   259      259       27      256        3        0
 tubi-live                  ok                   176      176       13      173        0        3
-VIP-m3u-playlist           ok                   224      219      157      194       23        2
+VIP-m3u-playlist           ok                   222      217      156      195       22        0
 israel-tv-plus             ok                   270      267      151      187        1       79
 m3u                        ok                   853      848      277      678       86       83
-openstream                 ok                  5428     5428     3331     4905      448       75
+openstream                 ok                  5428     5428     3331     4922      439       67
 
 ----------------------------------------------------------------------------------------
 2. A&E AND A+E NETWORKS CHANNELS (191 WORKING / 251 UNIQUE)
@@ -251,45 +251,45 @@ openstream                 ok                  5428     5428     3331     4905  
   [DEAD: HTTP 404] [Canada] Dog the Bounty Hunter -> https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6729199a7f55143b23b66c4d/?X-Plex-Token=Qk93TUxdeRXF2NzzS-HQ
   [DEAD: quarantined: playlist only, HTTP 403 (failed the deep check 2x, last 2026-11-28T15:41:12Z)] [Canada] Duck Dynasty -> https://jmp2.uk/stvp-CA9000118M
   [DEAD: quarantined: playlist only, HTTP 403 (failed the deep check 2x, last 2026-11-28T15:41:12Z)] [Canada] The First 48 -> https://jmp2.uk/stvp-CA4700017S7
-  [DEAD: HTTP 404] [UK] 60 Days In Jail -> https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-6a2ab3dce6a243c85608e4b2/?X-Plex-Token=Qk93TUxdeRXF2NzzS-HQ
-  [DEAD: HTTP 404] [UK] Chaos on Cam -> https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-69dfefffb1533a88c65eac46/?X-Plex-Token=Qk93TUxdeRXF2NzzS-HQ
-  [DEAD: HTTP 404] [UK] Dog The Bounty Hunter -> https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-69ad89654f342aa128c21abc/?X-Plex-Token=Qk93TUxdeRXF2NzzS-HQ
-  [DEAD: HTTP 404] [UK] Duck Dynasty -> https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-69ad87a9e657bab5f7a9b7e4/?X-Plex-Token=Qk93TUxdeRXF2NzzS-HQ
-  [DEAD: HTTP 404] [UK] Hoarders -> https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-69b16dcb87340e48b7b7224b/?X-Plex-Token=Qk93TUxdeRXF2NzzS-HQ
-  [DEAD: HTTP 404] [UK] INSIDE CRIME -> https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-66c3d1abd263903b4c6d991e/?X-Plex-Token=Qk93TUxdeRXF2NzzS-HQ
-  [DEAD: HTTP 404] [UK] MYSTERY TV -> https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-66c3cd45d263903b4c6d991c/?X-Plex-Token=Qk93TUxdeRXF2NzzS-HQ
+  [DEAD: HTTP 404] [UK] The First 48 & Beyond -> https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-6abd525ba9d133322be5f943/?X-Plex-Token=Qk93TUxdeRXF2NzzS-HQ
   [DEAD: HTTP 404] [Australia] After the First 48 -> https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-6ad2667e5374a1e72d134626/?X-Plex-Token=Qk93TUxdeRXF2NzzS-HQ
   [DEAD: HTTP 404] [Australia] Crime 360 -> https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-6a2ebc83e11aec3ec320becc/?X-Plex-Token=Qk93TUxdeRXF2NzzS-HQ
-  [DEAD: HTTP 404] [Australia] Dog The Bounty Hunter -> https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-69ad8b244f342aa128c21abe/?X-Plex-Token=Qk93TUxdeRXF2NzzS-HQ
   [DEAD: HTTP 404] [Australia] Duck Dynasty -> https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-69ac3ea3e657bab5f7a9b7df/?X-Plex-Token=Qk93TUxdeRXF2NzzS-HQ
+  [DEAD: HTTP 404] [International] Crime 360 -> https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-6a2ebde0768abcd6b78052a9/?X-Plex-Token=Qk93TUxdeRXF2NzzS-HQ
+  [DEAD: HTTP 404] [International] Dog The Bounty Hunter -> https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-69ad8b244f342aa128c21abe/?X-Plex-Token=Qk93TUxdeRXF2NzzS-HQ
+  [DEAD: HTTP 404] [International] Duck Dynasty -> https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-69ac3ea3e657bab5f7a9b7df/?X-Plex-Token=Qk93TUxdeRXF2NzzS-HQ
   [DEAD: quarantined: playlist only, HTTP 403 (failed the deep check 2x, last 2026-11-28T15:41:12Z)] [Canada] Crime 360 Canada -> https://jmp2.uk/stvp-CA4700015P1
   [DEAD: HTTP 404] [International] ☆ Crime Investigation 🇺🇸 -> https://jmp2.uk/plu-5ea18cd42ee5410007e349dc.m3u8
+  [DEAD: HTTP 404] [Czechia] CS History -> https://sktv.mxnticek.eu/new/stream.php?ch=CS+History
   [DEAD: HTTP 404] [Canada] History 2 -> http://jabawalkies.club:8080/live/K1uWWBmaxJ/Xa1TFucw91/112783.ts
   [DEAD: HTTP 404] [USA] Lifetime -> http://41.205.93.154/LIFETIME/index.m3u8
   [DEAD: HTTP 404] [USA] Lifetime Movie Network -> http://23.237.104.106:8080/USA_LMN/index.m3u8
-  [DEAD: HTTP 404] [France] Love Crime & History -> https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-671ff65b29bcfe7b69d4fef7/?X-Plex-Token=Qk93TUxdeRXF2NzzS-HQ
   [UNVERIFIED: HTTP 502] [USA] A&E (1080p) -> https://cache0.wonvt.st/live/0c4r73315dt0we0fitn3j/master.m3u8
   [UNVERIFIED: HTTP 401] [International] ☆ Lifetime Holiday Movie Favorites 🇺🇸 (Backup 1) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/v2/stitch/hls/channel/63335b193583440007c859fb/master.m3u8?jwt=eyJhbGciOiJIUzI1NiIsImtpZCI6IjY2MTUzYmEyLTM0NGEtNDVhZC04Zjg2LWE2YzU5ODFkYWYyYyIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uSUQiOiIyNzM5ZjRmZC1lNmY2LTExZjEtODhjOC02YTRhMDQ3MWU2NTIiLCJjbGllbnRJUCI6IjE4NS4yMzYuMjAwLjE3MiIsImNpdHkiOiJMb3MgQW5nZWxlcyIsInBvc3RhbENvZGUiOiI5MDAxMSIsImNvdW50cnkiOiJVUyIsImRtYSI6ODAzLCJhY3RpdmVSZWdpb24iOiJVUyIsImRldmljZUxhdCI6MzQuMDA5OTk4MzIxNTMzMiwiZGV2aWNlTG9uIjotMTE4LjI2MDAwMjEzNjIzMDQ3LCJwcmVmZXJyZWRMYW5ndWFnZSI6Iml0IiwiZGV2aWNlVHlwZSI6IndlYiIsImRldmljZVZlcnNpb24iOiIxMjIuMC4wIiwiZGV2aWNlTWFrZSI6ImNocm9tZSIsImRldmljZU1vZGVsIjoid2ViIiwiYXBwTmFtZSI6IndlYiIsImFwcFZlcnNpb24iOiI4LjAuMC0xMTFiMmI5ZGMwMGJkMGJlYTkwMzBiMzA2NjIxNTllZDllN2M4YmM2IiwiY2xpZW50SUQiOiJmZWNmNDdmNS1kNjAwLTQxNmYtOThiOS02ZmE5ZTIzNDM1ZDMiLCJjbUF1ZGllbmNlSUQiOiIiLCJpc0NsaWVudEROVCI6ZmFsc2UsInVzZXJJRCI6IiIsImxvZ0xldmVsIjoiREVGQVVMVCIsInRpbWVab25lIjoiQW1lcmljYS9Mb3NfQW5nZWxlcyIsInNlcnZlclNpZGVBZHMiOmZhbHNlLCJlMmVCZWFjb25zIjpmYWxzZSwiZmVhdHVyZXMiOnsiYWRMb2FkIjp7ImNvaG9ydCI6IiJ9LCJtdWx0aUF1ZGlvIjp7ImVuYWJsZWQiOnRydWV9LCJtdWx0aVBvZEFkcyI6eyJjb2hvcnQiOiIiLCJlbmFibGVkIjp0cnVlfSwic2VhcmNoQVBJIjp7InF1ZXJ5VmVyc2lvbiI6Imh5YnJpZCJ9LCJzdGl0Y2hlckFkU2Vzc2lvbkV2ZW50Ijp7ImVuYWJsZWQiOnRydWV9LCJzdGl0Y2hlckRhc2hOZyI6eyJqaXRQYWNrIjoicmVwYWNrSml0LGRlY3J5cHQifSwic3RpdGNoZXJIbHNOZyI6eyJkZW11eGVkQXVkaW8iOiJqaXQifX0sImZtc1BhcmFtcyI6eyJmd1ZjSUQyIjoiZmVjZjQ3ZjUtZDYwMC00MTZmLTk4YjktNmZhOWUyMzQzNWQzIiwiZndWY0lEMkNvcHBhIjoiZmVjZjQ3ZjUtZDYwMC00MTZmLTk4YjktNmZhOWUyMzQzNWQzIiwiY3VzdG9tUGFyYW1zIjp7ImZtc19saXZlcmFtcF9pZGwiOiIiLCJmbXNfZW1haWxoYXNoIjoiIiwiZm1zX3N1YnNjcmliZXJpZCI6IiIsImZtc19pZmEiOiIiLCJmbXNfaWRmdiI6IiIsImZtc191c2VyaWQiOiJmZWNmNDdmNS1kNjAwLTQxNmYtOThiOS02ZmE5ZTIzNDM1ZDMiLCJmbXNfdmNpZDJ0eXBlIjoidXNlcmlkIiwiZm1zX3JhbXBfaWQiOiIiLCJmbXNfaGhfcmFtcF9pZCI6IiIsImZtc19iaWRpZHR5cGUiOiIiLCJfZndfM1BfVUlEIjoiIiwiZm1zX3J1bGVpZCI6IjEwMDAwLDEwMDA5In19LCJkcm0iOnsibmFtZSI6IndpZGV2aW5lIiwibGV2ZWwiOiJMMyJ9LCJzZXNzaW9uU3RhcnRUaW1lIjoxNzk1NDA4MDMxOTY0LCJpc3MiOiJib290LnBsdXRvLnR2Iiwic3ViIjoicHJpOnYxOnBsdXRvOmRldmljZXM6VVM6Wm1WalpqUTNaalV0WkRZd01DMDBNVFptTFRrNFlqa3RObVpoT1dVeU16UXpOV1F6IiwiYXVkIjoiKi5wbHV0by50diIsImV4cCI6MTc5NTQ5NDQzMiwiaWF0IjoxNzk1NDA4MDMyLCJqdGkiOiI1OWY5NzBiMS05YTNiLTQ3OTUtOGJkNi02YmJhYTJkYzc4ZDUifQ.Xa-_nDzWhWIuua8k0lFo8hHddKF78KtpOWqUvJid4n8&masterJWTPassthrough=true
   [UNVERIFIED: HTTP 429] [Canada] Duck Dynasty -> https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-67291bde7f55143b23b66c4f/?X-Plex-Token=Qk93TUxdeRXF2NzzS-HQ
   [UNVERIFIED: HTTP 429] [Canada] The First 48 -> https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-69b16d559ce2ee93be911d43/?X-Plex-Token=Qk93TUxdeRXF2NzzS-HQ
   [UNVERIFIED: HTTP 403] [Canada] Xtreme Outdoor -> https://jmp2.uk/stvp-CA470001245
-  [UNVERIFIED: HTTP 429] [UK] The First 48 & Beyond -> https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-6abd525ba9d133322be5f943/?X-Plex-Token=Qk93TUxdeRXF2NzzS-HQ
+  [UNVERIFIED: HTTP 429] [UK] 60 Days In Jail -> https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-6a2ab3dce6a243c85608e4b2/?X-Plex-Token=Qk93TUxdeRXF2NzzS-HQ
+  [UNVERIFIED: HTTP 429] [UK] Chaos on Cam -> https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-69dfefffb1533a88c65eac46/?X-Plex-Token=Qk93TUxdeRXF2NzzS-HQ
+  [UNVERIFIED: HTTP 429] [UK] Dog The Bounty Hunter -> https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-69ad89654f342aa128c21abc/?X-Plex-Token=Qk93TUxdeRXF2NzzS-HQ
+  [UNVERIFIED: HTTP 429] [UK] Duck Dynasty -> https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-69ad87a9e657bab5f7a9b7e4/?X-Plex-Token=Qk93TUxdeRXF2NzzS-HQ
+  [UNVERIFIED: HTTP 429] [UK] Hoarders -> https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-69b16dcb87340e48b7b7224b/?X-Plex-Token=Qk93TUxdeRXF2NzzS-HQ
+  [UNVERIFIED: HTTP 429] [UK] INSIDE CRIME -> https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-66c3d1abd263903b4c6d991e/?X-Plex-Token=Qk93TUxdeRXF2NzzS-HQ
+  [UNVERIFIED: HTTP 429] [UK] MYSTERY TV -> https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-66c3cd45d263903b4c6d991c/?X-Plex-Token=Qk93TUxdeRXF2NzzS-HQ
   [UNVERIFIED: gaierror] [USA] Duck Dynasty (1080p) -> https://amg00276-amg00276c2-rakuten-uk-3449.playouts.now.amagi.tv/playlist.m3u8
-  [UNVERIFIED: HTTP 429] [International] Crime 360 -> https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-6a2ebde0768abcd6b78052a9/?X-Plex-Token=Qk93TUxdeRXF2NzzS-HQ
-  [UNVERIFIED: HTTP 429] [International] Dog The Bounty Hunter -> https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-69ad8b244f342aa128c21abe/?X-Plex-Token=Qk93TUxdeRXF2NzzS-HQ
-  [UNVERIFIED: HTTP 429] [International] Duck Dynasty -> https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-69ac3ea3e657bab5f7a9b7df/?X-Plex-Token=Qk93TUxdeRXF2NzzS-HQ
+  [UNVERIFIED: HTTP 429] [Australia] Dog The Bounty Hunter -> https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-69ad8b244f342aa128c21abe/?X-Plex-Token=Qk93TUxdeRXF2NzzS-HQ
   [UNVERIFIED: TimeoutError] [USA] A&E Latin America (Feed 2) -> http://209.61.12.77:9000/play/a08l/index.m3u8
   [UNVERIFIED: TimeoutError] [USA] A&E (US East) -> http://23.239.31.26:8989/aande/index.m3u8
   [UNVERIFIED: HTTP 403] [Germany] BBC History -> https://jmp2.uk/stvp-DE2900003ED
   [UNVERIFIED: HTTP 401] [Canada] Crime and Investigation -> http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/44268.ts
   [UNVERIFIED: HTTP 503] [UK] Crime + Investigation CEE -> http://88.212.15.19/live/test_cai_hevc/playlist.m3u8
   [UNVERIFIED: TimeoutError] [Czechia] CS HISTORY -> http://185.236.230.212:9981/play/a0cm
-  [UNVERIFIED: TimeoutError] [Czechia] CS History -> https://sktv.mxnticek.eu/new/stream.php?ch=CS+History
-  [UNVERIFIED: TimeoutError] [Latin America] History -> http://209.61.12.77:9000/play/a09h/index.m3u8
+  [UNVERIFIED: OSError] [Latin America] History -> http://209.61.12.77:9000/play/a09h/index.m3u8
   [UNVERIFIED: HTTP 401] [Canada] History -> http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/44247.ts
   [UNVERIFIED: TimeoutError] [Hungary] History HD -> http://94.21.17.223:9981/stream/channelid/1920206436?profile=pass
-  [UNVERIFIED: TimeoutError] [Latin America] Lifetime -> http://181.78.4.250:8098/play/a091/index.m3u8
+  [UNVERIFIED: OSError] [Latin America] Lifetime -> http://181.78.4.250:8098/play/a091/index.m3u8
   [UNVERIFIED: HTTP 401] [Canada] Lifetime -> http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/21200.ts
+  [UNVERIFIED: HTTP 429] [France] Love Crime & History -> https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-671ff65b29bcfe7b69d4fef7/?X-Plex-Token=Qk93TUxdeRXF2NzzS-HQ
   [UNVERIFIED: HTTP 401] [International] Modern Marvels (Backup 2) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/v2/stitch/hls/channel/65775d29dfed030008cb3db2/master.m3u8?jwt=eyJhbGciOiJIUzI1NiIsImtpZCI6IjY2MTUzYmEyLTM0NGEtNDVhZC04Zjg2LWE2YzU5ODFkYWYyYyIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uSUQiOiIyNzM5ZjRmZC1lNmY2LTExZjEtODhjOC02YTRhMDQ3MWU2NTIiLCJjbGllbnRJUCI6IjE4NS4yMzYuMjAwLjE3MiIsImNpdHkiOiJMb3MgQW5nZWxlcyIsInBvc3RhbENvZGUiOiI5MDAxMSIsImNvdW50cnkiOiJVUyIsImRtYSI6ODAzLCJhY3RpdmVSZWdpb24iOiJVUyIsImRldmljZUxhdCI6MzQuMDA5OTk4MzIxNTMzMiwiZGV2aWNlTG9uIjotMTE4LjI2MDAwMjEzNjIzMDQ3LCJwcmVmZXJyZWRMYW5ndWFnZSI6Iml0IiwiZGV2aWNlVHlwZSI6IndlYiIsImRldmljZVZlcnNpb24iOiIxMjIuMC4wIiwiZGV2aWNlTWFrZSI6ImNocm9tZSIsImRldmljZU1vZGVsIjoid2ViIiwiYXBwTmFtZSI6IndlYiIsImFwcFZlcnNpb24iOiI4LjAuMC0xMTFiMmI5ZGMwMGJkMGJlYTkwMzBiMzA2NjIxNTllZDllN2M4YmM2IiwiY2xpZW50SUQiOiJmZWNmNDdmNS1kNjAwLTQxNmYtOThiOS02ZmE5ZTIzNDM1ZDMiLCJjbUF1ZGllbmNlSUQiOiIiLCJpc0NsaWVudEROVCI6ZmFsc2UsInVzZXJJRCI6IiIsImxvZ0xldmVsIjoiREVGQVVMVCIsInRpbWVab25lIjoiQW1lcmljYS9Mb3NfQW5nZWxlcyIsInNlcnZlclNpZGVBZHMiOmZhbHNlLCJlMmVCZWFjb25zIjpmYWxzZSwiZmVhdHVyZXMiOnsiYWRMb2FkIjp7ImNvaG9ydCI6IiJ9LCJtdWx0aUF1ZGlvIjp7ImVuYWJsZWQiOnRydWV9LCJtdWx0aVBvZEFkcyI6eyJjb2hvcnQiOiIiLCJlbmFibGVkIjp0cnVlfSwic2VhcmNoQVBJIjp7InF1ZXJ5VmVyc2lvbiI6Imh5YnJpZCJ9LCJzdGl0Y2hlckFkU2Vzc2lvbkV2ZW50Ijp7ImVuYWJsZWQiOnRydWV9LCJzdGl0Y2hlckRhc2hOZyI6eyJqaXRQYWNrIjoicmVwYWNrSml0LGRlY3J5cHQifSwic3RpdGNoZXJIbHNOZyI6eyJkZW11eGVkQXVkaW8iOiJqaXQifX0sImZtc1BhcmFtcyI6eyJmd1ZjSUQyIjoiZmVjZjQ3ZjUtZDYwMC00MTZmLTk4YjktNmZhOWUyMzQzNWQzIiwiZndWY0lEMkNvcHBhIjoiZmVjZjQ3ZjUtZDYwMC00MTZmLTk4YjktNmZhOWUyMzQzNWQzIiwiY3VzdG9tUGFyYW1zIjp7ImZtc19saXZlcmFtcF9pZGwiOiIiLCJmbXNfZW1haWxoYXNoIjoiIiwiZm1zX3N1YnNjcmliZXJpZCI6IiIsImZtc19pZmEiOiIiLCJmbXNfaWRmdiI6IiIsImZtc191c2VyaWQiOiJmZWNmNDdmNS1kNjAwLTQxNmYtOThiOS02ZmE5ZTIzNDM1ZDMiLCJmbXNfdmNpZDJ0eXBlIjoidXNlcmlkIiwiZm1zX3JhbXBfaWQiOiIiLCJmbXNfaGhfcmFtcF9pZCI6IiIsImZtc19iaWRpZHR5cGUiOiIiLCJfZndfM1BfVUlEIjoiIiwiZm1zX3J1bGVpZCI6IjEwMDAwLDEwMDA5In19LCJkcm0iOnsibmFtZSI6IndpZGV2aW5lIiwibGV2ZWwiOiJMMyJ9LCJzZXNzaW9uU3RhcnRUaW1lIjoxNzk1NDA4MDMxOTY0LCJpc3MiOiJib290LnBsdXRvLnR2Iiwic3ViIjoicHJpOnYxOnBsdXRvOmRldmljZXM6VVM6Wm1WalpqUTNaalV0WkRZd01DMDBNVFptTFRrNFlqa3RObVpoT1dVeU16UXpOV1F6IiwiYXVkIjoiKi5wbHV0by50diIsImV4cCI6MTc5NTQ5NDQzMiwiaWF0IjoxNzk1NDA4MDMyLCJqdGkiOiI1OWY5NzBiMS05YTNiLTQ3OTUtOGJkNi02YmJhYTJkYzc4ZDUifQ.Xa-_nDzWhWIuua8k0lFo8hHddKF78KtpOWqUvJid4n8&masterJWTPassthrough=true
   [UNVERIFIED: HTTP 401] [USA] Pluto TV History (Backup 4) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/v2/stitch/hls/channel/5a4d35dfa5c02e717a234f86/master.m3u8?jwt=eyJhbGciOiJIUzI1NiIsImtpZCI6IjY2MTUzYmEyLTM0NGEtNDVhZC04Zjg2LWE2YzU5ODFkYWYyYyIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uSUQiOiIyNzM5ZjRmZC1lNmY2LTExZjEtODhjOC02YTRhMDQ3MWU2NTIiLCJjbGllbnRJUCI6IjE4NS4yMzYuMjAwLjE3MiIsImNpdHkiOiJMb3MgQW5nZWxlcyIsInBvc3RhbENvZGUiOiI5MDAxMSIsImNvdW50cnkiOiJVUyIsImRtYSI6ODAzLCJhY3RpdmVSZWdpb24iOiJVUyIsImRldmljZUxhdCI6MzQuMDA5OTk4MzIxNTMzMiwiZGV2aWNlTG9uIjotMTE4LjI2MDAwMjEzNjIzMDQ3LCJwcmVmZXJyZWRMYW5ndWFnZSI6Iml0IiwiZGV2aWNlVHlwZSI6IndlYiIsImRldmljZVZlcnNpb24iOiIxMjIuMC4wIiwiZGV2aWNlTWFrZSI6ImNocm9tZSIsImRldmljZU1vZGVsIjoid2ViIiwiYXBwTmFtZSI6IndlYiIsImFwcFZlcnNpb24iOiI4LjAuMC0xMTFiMmI5ZGMwMGJkMGJlYTkwMzBiMzA2NjIxNTllZDllN2M4YmM2IiwiY2xpZW50SUQiOiJmZWNmNDdmNS1kNjAwLTQxNmYtOThiOS02ZmE5ZTIzNDM1ZDMiLCJjbUF1ZGllbmNlSUQiOiIiLCJpc0NsaWVudEROVCI6ZmFsc2UsInVzZXJJRCI6IiIsImxvZ0xldmVsIjoiREVGQVVMVCIsInRpbWVab25lIjoiQW1lcmljYS9Mb3NfQW5nZWxlcyIsInNlcnZlclNpZGVBZHMiOmZhbHNlLCJlMmVCZWFjb25zIjpmYWxzZSwiZmVhdHVyZXMiOnsiYWRMb2FkIjp7ImNvaG9ydCI6IiJ9LCJtdWx0aUF1ZGlvIjp7ImVuYWJsZWQiOnRydWV9LCJtdWx0aVBvZEFkcyI6eyJjb2hvcnQiOiIiLCJlbmFibGVkIjp0cnVlfSwic2VhcmNoQVBJIjp7InF1ZXJ5VmVyc2lvbiI6Imh5YnJpZCJ9LCJzdGl0Y2hlckFkU2Vzc2lvbkV2ZW50Ijp7ImVuYWJsZWQiOnRydWV9LCJzdGl0Y2hlckRhc2hOZyI6eyJqaXRQYWNrIjoicmVwYWNrSml0LGRlY3J5cHQifSwic3RpdGNoZXJIbHNOZyI6eyJkZW11eGVkQXVkaW8iOiJqaXQifX0sImZtc1BhcmFtcyI6eyJmd1ZjSUQyIjoiZmVjZjQ3ZjUtZDYwMC00MTZmLTk4YjktNmZhOWUyMzQzNWQzIiwiZndWY0lEMkNvcHBhIjoiZmVjZjQ3ZjUtZDYwMC00MTZmLTk4YjktNmZhOWUyMzQzNWQzIiwiY3VzdG9tUGFyYW1zIjp7ImZtc19saXZlcmFtcF9pZGwiOiIiLCJmbXNfZW1haWxoYXNoIjoiIiwiZm1zX3N1YnNjcmliZXJpZCI6IiIsImZtc19pZmEiOiIiLCJmbXNfaWRmdiI6IiIsImZtc191c2VyaWQiOiJmZWNmNDdmNS1kNjAwLTQxNmYtOThiOS02ZmE5ZTIzNDM1ZDMiLCJmbXNfdmNpZDJ0eXBlIjoidXNlcmlkIiwiZm1zX3JhbXBfaWQiOiIiLCJmbXNfaGhfcmFtcF9pZCI6IiIsImZtc19iaWRpZHR5cGUiOiIiLCJfZndfM1BfVUlEIjoiIiwiZm1zX3J1bGVpZCI6IjEwMDAwLDEwMDA5In19LCJkcm0iOnsibmFtZSI6IndpZGV2aW5lIiwibGV2ZWwiOiJMMyJ9LCJzZXNzaW9uU3RhcnRUaW1lIjoxNzk1NDA4MDMxOTY0LCJpc3MiOiJib290LnBsdXRvLnR2Iiwic3ViIjoicHJpOnYxOnBsdXRvOmRldmljZXM6VVM6Wm1WalpqUTNaalV0WkRZd01DMDBNVFptTFRrNFlqa3RObVpoT1dVeU16UXpOV1F6IiwiYXVkIjoiKi5wbHV0by50diIsImV4cCI6MTc5NTQ5NDQzMiwiaWF0IjoxNzk1NDA4MDMyLCJqdGkiOiI1OWY5NzBiMS05YTNiLTQ3OTUtOGJkNi02YmJhYTJkYzc4ZDUifQ.Xa-_nDzWhWIuua8k0lFo8hHddKF78KtpOWqUvJid4n8&masterJWTPassthrough=true
   [UNVERIFIED: gaierror] [International] ☆ The First 48 🇺🇸 -> https://d3ja4g4lkxnrni.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-gxn5naeo1b698/v1/ae_networks_first48_1/samsungheadend_us/latest/main/hls/playlist.m3u8
@@ -309,58 +309,58 @@ openstream                 ok                  5428     5428     3331     4905  
   [UNVERIFIED: HTTP 401] [USA] The First 48 (Backup 1) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/v2/stitch/hls/channel/6887aaade3703b7d42b64be8/master.m3u8?jwt=eyJhbGciOiJIUzI1NiIsImtpZCI6IjY2MTUzYmEyLTM0NGEtNDVhZC04Zjg2LWE2YzU5ODFkYWYyYyIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uSUQiOiIyNzM5ZjRmZC1lNmY2LTExZjEtODhjOC02YTRhMDQ3MWU2NTIiLCJjbGllbnRJUCI6IjE4NS4yMzYuMjAwLjE3MiIsImNpdHkiOiJMb3MgQW5nZWxlcyIsInBvc3RhbENvZGUiOiI5MDAxMSIsImNvdW50cnkiOiJVUyIsImRtYSI6ODAzLCJhY3RpdmVSZWdpb24iOiJVUyIsImRldmljZUxhdCI6MzQuMDA5OTk4MzIxNTMzMiwiZGV2aWNlTG9uIjotMTE4LjI2MDAwMjEzNjIzMDQ3LCJwcmVmZXJyZWRMYW5ndWFnZSI6Iml0IiwiZGV2aWNlVHlwZSI6IndlYiIsImRldmljZVZlcnNpb24iOiIxMjIuMC4wIiwiZGV2aWNlTWFrZSI6ImNocm9tZSIsImRldmljZU1vZGVsIjoid2ViIiwiYXBwTmFtZSI6IndlYiIsImFwcFZlcnNpb24iOiI4LjAuMC0xMTFiMmI5ZGMwMGJkMGJlYTkwMzBiMzA2NjIxNTllZDllN2M4YmM2IiwiY2xpZW50SUQiOiJmZWNmNDdmNS1kNjAwLTQxNmYtOThiOS02ZmE5ZTIzNDM1ZDMiLCJjbUF1ZGllbmNlSUQiOiIiLCJpc0NsaWVudEROVCI6ZmFsc2UsInVzZXJJRCI6IiIsImxvZ0xldmVsIjoiREVGQVVMVCIsInRpbWVab25lIjoiQW1lcmljYS9Mb3NfQW5nZWxlcyIsInNlcnZlclNpZGVBZHMiOmZhbHNlLCJlMmVCZWFjb25zIjpmYWxzZSwiZmVhdHVyZXMiOnsiYWRMb2FkIjp7ImNvaG9ydCI6IiJ9LCJtdWx0aUF1ZGlvIjp7ImVuYWJsZWQiOnRydWV9LCJtdWx0aVBvZEFkcyI6eyJjb2hvcnQiOiIiLCJlbmFibGVkIjp0cnVlfSwic2VhcmNoQVBJIjp7InF1ZXJ5VmVyc2lvbiI6Imh5YnJpZCJ9LCJzdGl0Y2hlckFkU2Vzc2lvbkV2ZW50Ijp7ImVuYWJsZWQiOnRydWV9LCJzdGl0Y2hlckRhc2hOZyI6eyJqaXRQYWNrIjoicmVwYWNrSml0LGRlY3J5cHQifSwic3RpdGNoZXJIbHNOZyI6eyJkZW11eGVkQXVkaW8iOiJqaXQifX0sImZtc1BhcmFtcyI6eyJmd1ZjSUQyIjoiZmVjZjQ3ZjUtZDYwMC00MTZmLTk4YjktNmZhOWUyMzQzNWQzIiwiZndWY0lEMkNvcHBhIjoiZmVjZjQ3ZjUtZDYwMC00MTZmLTk4YjktNmZhOWUyMzQzNWQzIiwiY3VzdG9tUGFyYW1zIjp7ImZtc19saXZlcmFtcF9pZGwiOiIiLCJmbXNfZW1haWxoYXNoIjoiIiwiZm1zX3N1YnNjcmliZXJpZCI6IiIsImZtc19pZmEiOiIiLCJmbXNfaWRmdiI6IiIsImZtc191c2VyaWQiOiJmZWNmNDdmNS1kNjAwLTQxNmYtOThiOS02ZmE5ZTIzNDM1ZDMiLCJmbXNfdmNpZDJ0eXBlIjoidXNlcmlkIiwiZm1zX3JhbXBfaWQiOiIiLCJmbXNfaGhfcmFtcF9pZCI6IiIsImZtc19iaWRpZHR5cGUiOiIiLCJfZndfM1BfVUlEIjoiIiwiZm1zX3J1bGVpZCI6IjEwMDAwLDEwMDA5In19LCJkcm0iOnsibmFtZSI6IndpZGV2aW5lIiwibGV2ZWwiOiJMMyJ9LCJzZXNzaW9uU3RhcnRUaW1lIjoxNzk1NDA4MDMxOTY0LCJpc3MiOiJib290LnBsdXRvLnR2Iiwic3ViIjoicHJpOnYxOnBsdXRvOmRldmljZXM6VVM6Wm1WalpqUTNaalV0WkRZd01DMDBNVFptTFRrNFlqa3RObVpoT1dVeU16UXpOV1F6IiwiYXVkIjoiKi5wbHV0by50diIsImV4cCI6MTc5NTQ5NDQzMiwiaWF0IjoxNzk1NDA4MDMyLCJqdGkiOiI1OWY5NzBiMS05YTNiLTQ3OTUtOGJkNi02YmJhYTJkYzc4ZDUifQ.Xa-_nDzWhWIuua8k0lFo8hHddKF78KtpOWqUvJid4n8&masterJWTPassthrough=true
 
 ----------------------------------------------------------------------------------------
-3. COUNTRY PLAYLISTS SUMMARY (177 COUNTRIES IN playlists/countries/)
+3. COUNTRY PLAYLISTS SUMMARY (176 COUNTRIES IN playlists/countries/)
 ----------------------------------------------------------------------------------------
 Country                               Working   Playlist Path
 --------------------------------------------------------------------------------
-USA                                      3890   playlists/countries/USA.m3u
-International                            2253   playlists/countries/International.m3u
-India                                    1225   playlists/countries/India.m3u
-UK                                        731   playlists/countries/UK.m3u
-Canada                                    723   playlists/countries/Canada.m3u
-Italy                                     718   playlists/countries/Italy.m3u
-France                                    610   playlists/countries/France.m3u
+USA                                      3871   playlists/countries/USA.m3u
+International                            2287   playlists/countries/International.m3u
+India                                    1227   playlists/countries/India.m3u
+UK                                        730   playlists/countries/UK.m3u
+Canada                                    727   playlists/countries/Canada.m3u
+Italy                                     719   playlists/countries/Italy.m3u
+France                                    613   playlists/countries/France.m3u
 Germany                                   558   playlists/countries/Germany.m3u
-Spain                                     521   playlists/countries/Spain.m3u
+Spain                                     525   playlists/countries/Spain.m3u
 Russia                                    441   playlists/countries/Russia.m3u
-Mexico                                    301   playlists/countries/Mexico.m3u
+Mexico                                    303   playlists/countries/Mexico.m3u
 Sweden                                    272   playlists/countries/Sweden.m3u
-South Korea                               247   playlists/countries/South_Korea.m3u
-Australia                                 222   playlists/countries/Australia.m3u
+South Korea                               249   playlists/countries/South_Korea.m3u
+Australia                                 225   playlists/countries/Australia.m3u
 Switzerland                               220   playlists/countries/Switzerland.m3u
-Dominican Republic                        215   playlists/countries/Dominican_Republic.m3u
-Romania                                   214   playlists/countries/Romania.m3u
+Dominican Republic                        218   playlists/countries/Dominican_Republic.m3u
+Romania                                   215   playlists/countries/Romania.m3u
 Poland                                    198   playlists/countries/Poland.m3u
 Austria                                   195   playlists/countries/Austria.m3u
-Chile                                     191   playlists/countries/Chile.m3u
+Chile                                     192   playlists/countries/Chile.m3u
 Brazil                                    180   playlists/countries/Brazil.m3u
-Peru                                      169   playlists/countries/Peru.m3u
+Peru                                      170   playlists/countries/Peru.m3u
 Hungary                                   164   playlists/countries/Hungary.m3u
-Turkey                                    161   playlists/countries/Turkey.m3u
-Argentina                                 159   playlists/countries/Argentina.m3u
+Turkey                                    160   playlists/countries/Turkey.m3u
+Argentina                                 157   playlists/countries/Argentina.m3u
 Netherlands                               157   playlists/countries/Netherlands.m3u
-Colombia                                  129   playlists/countries/Colombia.m3u
-Czechia                                   114   playlists/countries/Czechia.m3u
-Indonesia                                 114   playlists/countries/Indonesia.m3u
+Colombia                                  128   playlists/countries/Colombia.m3u
+Czechia                                   116   playlists/countries/Czechia.m3u
+Indonesia                                 113   playlists/countries/Indonesia.m3u
 China                                     111   playlists/countries/China.m3u
+Vietnam                                   101   playlists/countries/Vietnam.m3u
 Ukraine                                   100   playlists/countries/Ukraine.m3u
 Iran                                       97   playlists/countries/Iran.m3u
-Vietnam                                    94   playlists/countries/Vietnam.m3u
 Greece                                     90   playlists/countries/Greece.m3u
 Thailand                                   80   playlists/countries/Thailand.m3u
 Mongolia                                   78   playlists/countries/Mongolia.m3u
-Bolivia                                    72   playlists/countries/Bolivia.m3u
+Bolivia                                    70   playlists/countries/Bolivia.m3u
 Bulgaria                                   66   playlists/countries/Bulgaria.m3u
 Portugal                                   66   playlists/countries/Portugal.m3u
-Slovakia                                   64   playlists/countries/Slovakia.m3u
-Costa Rica                                 61   playlists/countries/Costa_Rica.m3u
-Iraq                                       61   playlists/countries/Iraq.m3u
+Slovakia                                   65   playlists/countries/Slovakia.m3u
+Costa Rica                                 62   playlists/countries/Costa_Rica.m3u
+Iraq                                       60   playlists/countries/Iraq.m3u
 Saudi Arabia                               58   playlists/countries/Saudi_Arabia.m3u
 Venezuela                                  53   playlists/countries/Venezuela.m3u
 Pakistan                                   52   playlists/countries/Pakistan.m3u
 Israel                                     49   playlists/countries/Israel.m3u
-Ecuador                                    48   playlists/countries/Ecuador.m3u
 Honduras                                   48   playlists/countries/Honduras.m3u
+Ecuador                                    47   playlists/countries/Ecuador.m3u
 United Arab Emirates                       47   playlists/countries/United_Arab_Emirates.m3u
 Paraguay                                   45   playlists/countries/Paraguay.m3u
 Belgium                                    38   playlists/countries/Belgium.m3u
@@ -369,8 +369,8 @@ Guatemala                                  36   playlists/countries/Guatemala.m3
 Singapore                                  36   playlists/countries/Singapore.m3u
 Finland                                    35   playlists/countries/Finland.m3u
 Kazakhstan                                 32   playlists/countries/Kazakhstan.m3u
-Serbia                                     32   playlists/countries/Serbia.m3u
 Nigeria                                    31   playlists/countries/Nigeria.m3u
+Serbia                                     31   playlists/countries/Serbia.m3u
 Belarus                                    30   playlists/countries/Belarus.m3u
 Uzbekistan                                 30   playlists/countries/Uzbekistan.m3u
 Puerto Rico                                29   playlists/countries/Puerto_Rico.m3u
@@ -380,10 +380,10 @@ Albania                                    23   playlists/countries/Albania.m3u
 Ireland                                    23   playlists/countries/Ireland.m3u
 Japan                                      23   playlists/countries/Japan.m3u
 Palestine                                  22   playlists/countries/Palestine.m3u
-Cambodia                                   21   playlists/countries/Cambodia.m3u
 Bangladesh                                 20   playlists/countries/Bangladesh.m3u
+Cambodia                                   20   playlists/countries/Cambodia.m3u
 Moldova                                    19   playlists/countries/Moldova.m3u
-North Macedonia                            19   playlists/countries/North_Macedonia.m3u
+North Macedonia                            18   playlists/countries/North_Macedonia.m3u
 Egypt                                      17   playlists/countries/Egypt.m3u
 Georgia                                    17   playlists/countries/Georgia.m3u
 South Africa                               17   playlists/countries/South_Africa.m3u
@@ -392,35 +392,35 @@ El Salvador                                16   playlists/countries/El_Salvador.
 Jordan                                     16   playlists/countries/Jordan.m3u
 Panama                                     16   playlists/countries/Panama.m3u
 Turkmenistan                               16   playlists/countries/Turkmenistan.m3u
-Croatia                                    15   playlists/countries/Croatia.m3u
 Uganda                                     15   playlists/countries/Uganda.m3u
 Arab World                                 14   playlists/countries/Arab_World.m3u
+Croatia                                    14   playlists/countries/Croatia.m3u
 Myanmar                                    14   playlists/countries/Myanmar.m3u
 Azerbaijan                                 13   playlists/countries/Azerbaijan.m3u
-Cameroon                                   13   playlists/countries/Cameroon.m3u
+Cyprus                                     13   playlists/countries/Cyprus.m3u
 Kuwait                                     13   playlists/countries/Kuwait.m3u
 Luxembourg                                 13   playlists/countries/Luxembourg.m3u
 Morocco                                    13   playlists/countries/Morocco.m3u
-Cyprus                                     12   playlists/countries/Cyprus.m3u
+Cameroon                                   12   playlists/countries/Cameroon.m3u
 Lithuania                                  12   playlists/countries/Lithuania.m3u
 Philippines                                12   playlists/countries/Philippines.m3u
 Guyana                                     11   playlists/countries/Guyana.m3u
 Rwanda                                     11   playlists/countries/Rwanda.m3u
 Syria                                      11   playlists/countries/Syria.m3u
 Afghanistan                                10   playlists/countries/Afghanistan.m3u
-Bosnia and Herzegovina                     10   playlists/countries/Bosnia_and_Herzegovina.m3u
 Ivory Coast                                10   playlists/countries/Ivory_Coast.m3u
 Nicaragua                                  10   playlists/countries/Nicaragua.m3u
+Bosnia and Herzegovina                      9   playlists/countries/Bosnia_and_Herzegovina.m3u
 Norway                                      9   playlists/countries/Norway.m3u
 Oman                                        9   playlists/countries/Oman.m3u
 Sri Lanka                                   9   playlists/countries/Sri_Lanka.m3u
 Aruba                                       8   playlists/countries/Aruba.m3u
+Ghana                                       8   playlists/countries/Ghana.m3u
 Kenya                                       8   playlists/countries/Kenya.m3u
 Laos                                        8   playlists/countries/Laos.m3u
 New Zealand                                 8   playlists/countries/New_Zealand.m3u
 Armenia                                     7   playlists/countries/Armenia.m3u
 Denmark                                     7   playlists/countries/Denmark.m3u
-Ghana                                       7   playlists/countries/Ghana.m3u
 Kosovo                                      7   playlists/countries/Kosovo.m3u
 Latvia                                      7   playlists/countries/Latvia.m3u
 Uruguay                                     7   playlists/countries/Uruguay.m3u
@@ -438,14 +438,15 @@ Jamaica                                     5   playlists/countries/Jamaica.m3u
 Libya                                       5   playlists/countries/Libya.m3u
 Maldives                                    5   playlists/countries/Maldives.m3u
 Martinique                                  5   playlists/countries/Martinique.m3u
-Mozambique                                  5   playlists/countries/Mozambique.m3u
 Sint Maarten                                5   playlists/countries/Sint_Maarten.m3u
 Slovenia                                    5   playlists/countries/Slovenia.m3u
 Algeria                                     4   playlists/countries/Algeria.m3u
 Caribbean Netherlands                       4   playlists/countries/Caribbean_Netherlands.m3u
 Cuba                                        4   playlists/countries/Cuba.m3u
 Iceland                                     4   playlists/countries/Iceland.m3u
+Malta                                       4   playlists/countries/Malta.m3u
 Montenegro                                  4   playlists/countries/Montenegro.m3u
+Mozambique                                  4   playlists/countries/Mozambique.m3u
 Nepal                                       4   playlists/countries/Nepal.m3u
 Somalia                                     4   playlists/countries/Somalia.m3u
 Tunisia                                     4   playlists/countries/Tunisia.m3u
@@ -454,13 +455,13 @@ Angola                                      3   playlists/countries/Angola.m3u
 Bahamas                                     3   playlists/countries/Bahamas.m3u
 Guinea                                      3   playlists/countries/Guinea.m3u
 Kyrgyzstan                                  3   playlists/countries/Kyrgyzstan.m3u
-Malta                                       3   playlists/countries/Malta.m3u
 Monaco                                      3   playlists/countries/Monaco.m3u
 North Korea                                 3   playlists/countries/North_Korea.m3u
 Republic of the Congo                       3   playlists/countries/Republic_of_the_Congo.m3u
 Saint Kitts and Nevis                       3   playlists/countries/Saint_Kitts_and_Nevis.m3u
 Tajikistan                                  3   playlists/countries/Tajikistan.m3u
 Tanzania                                    3   playlists/countries/Tanzania.m3u
+Yemen                                       3   playlists/countries/Yemen.m3u
 British Virgin Islands                      2   playlists/countries/British_Virgin_Islands.m3u
 Burundi                                     2   playlists/countries/Burundi.m3u
 Curacao                                     2   playlists/countries/Curacao.m3u
@@ -470,9 +471,7 @@ Niger                                       2   playlists/countries/Niger.m3u
 Saint Lucia                                 2   playlists/countries/Saint_Lucia.m3u
 Sudan                                       2   playlists/countries/Sudan.m3u
 Suriname                                    2   playlists/countries/Suriname.m3u
-Yemen                                       2   playlists/countries/Yemen.m3u
 Andorra                                     1   playlists/countries/Andorra.m3u
-Antigua and Barbuda                         1   playlists/countries/Antigua_and_Barbuda.m3u
 Barbados                                    1   playlists/countries/Barbados.m3u
 Belize                                      1   playlists/countries/Belize.m3u
 Burkina Faso                                1   playlists/countries/Burkina_Faso.m3u
@@ -495,145 +494,144 @@ Zimbabwe                                    1   playlists/countries/Zimbabwe.m3u
 4. LOG EDITS IN THIS RUN (ADDED & REMOVED CHANNELS)
 ----------------------------------------------------------------------------------------
 Baseline: PremiumTV_all.m3u
-Added:    +788 channels
-Removed:  -759 channels
+Added:    +312 channels
+Removed:  -325 channels
 
 Added Channels (sample):
-  + [USA] [NCAA American Football] Colorado Buffaloes vs UCF (FAWA) (source=doms9, group=Sports) -> http://193.47.62.41/hls/F888.m3u8
-  + [USA] [NCAA American Football] Florida International vs Sam Houston State (FAWA) (source=doms9, group=Sports) -> http://193.47.62.41/hls/F888A.m3u8
-  + [USA] [NCAA American Football] Georgia State Panthers vs Louisiana-Lafayette (FAWA) (source=doms9, group=Sports) -> http://193.47.62.41/hls/F888AA.m3u8
-  + [USA] [NCAA American Football] Iowa State vs Kansas State (FAWA) (source=doms9, group=Sports) -> http://193.47.62.41/hls/F888AAA.m3u8
-  + [USA] [NCAA American Football] James Madison vs Coastal Carolina (FAWA) (source=doms9, group=Sports) -> http://193.47.62.41/hls/F888AAAA.m3u8
-  + [USA] [NCAA American Football] Middle Tennessee St vs New Mexico State (FAWA) (source=doms9, group=Sports) -> http://193.47.62.41/hls/F888AAAAA.m3u8
-  + [USA] [NCAA American Football] Missouri State vs Liberty Flames (FAWA) (source=doms9, group=Sports) -> http://193.47.62.41/hls/F888AAAAAQ.m3u8
-  + [USA] [NCAA American Football] Rice vs Army (FAWA) (source=doms9, group=Sports) -> http://193.47.62.41/hls/F888AAAAAQQ.m3u8
-  + [USA] [Scottish Premiership] Motherwell vs Hibernian (FAWA) (source=doms9, group=Sports) -> http://193.47.62.41/hls/HTTTT.m3u8
-  + [USA] [Dutch Eredivisie] PSV vs GA Eagles (FAWA) (source=doms9, group=Sports) -> http://193.47.62.41/hls/HTTTTA.m3u8
-  + [USA] [NCAA American Football] East Carolina vs Florida Atlantic (FAWA) (source=doms9, group=Sports) -> http://193.47.62.41/hls/J555.m3u8
-  + [USA] [NCAA American Football] Louisiana-Monroe vs Marshall (FAWA) (source=doms9, group=Sports) -> http://193.47.62.41/hls/J555A.m3u8
-  + [USA] [NCAA American Football] Old Dominion vs Southern Miss (FAWA) (source=doms9, group=Sports) -> http://193.47.62.41/hls/J555AA.m3u8
-  + [USA] [NCAA American Football] Western Kentucky vs Kennesaw State (FAWA) (source=doms9, group=Sports) -> http://193.47.62.41/hls/J555AAA.m3u8
-  + [USA] [NCAA American Football] Ball State vs Central Michigan (FAWA) (source=doms9, group=Sports) -> http://193.47.62.41/hls/JPPP.m3u8
-  + [USA] [NCAA American Football] Charlotte vs Navy (FAWA) (source=doms9, group=Sports) -> http://193.47.62.41/hls/JPPPA.m3u8
-  + [USA] [NCAA American Football] Georgia Southern vs Louisiana Tech (FAWA) (source=doms9, group=Sports) -> http://193.47.62.41/hls/JPPPAA.m3u8
-  + [USA] [NCAA American Football] Kentucky vs Louisville (FAWA) (source=doms9, group=Sports) -> http://193.47.62.41/hls/JPPPAAA.m3u8
-  + [USA] [NCAA American Football] Miami FL vs Boston College (FAWA) (source=doms9, group=Sports) -> http://193.47.62.41/hls/JPPPAAAA.m3u8
-  + [USA] [NCAA American Football] North Carolina North vs Carolina State (FAWA) (source=doms9, group=Sports) -> http://193.47.62.41/hls/JPPPAAAAQ.m3u8
-  + [USA] [NCAA American Football] Ohio State vs Michigan (FAWA) (source=doms9, group=Sports) -> http://193.47.62.41/hls/JPPPAAAAQQ.m3u8
-  + [USA] [NCAA American Football] Syracuse vs Notre Dame (FAWA) (source=doms9, group=Sports) -> http://193.47.62.41/hls/JPPPAAAAQQQ.m3u8
-  + [USA] [NCAA American Football] Wyoming vs Connecticut (FAWA) (source=doms9, group=Sports) -> http://193.47.62.41/hls/JPPPAAAAQQQQ.m3u8
-  + [USA] [NCAA American Football] Northwestern vs Illinois (FAWA) (source=doms9, group=Sports) -> http://193.47.62.41/hls/JPPPAAAAQQQQQ.m3u8
-  + [USA] [NCAA American Football] Arkansas vs LSU (FAWA) (source=doms9, group=Sports) -> http://193.47.62.41/hls/JPPPAAAAQQQQQQ.m3u8
-  + [USA] [Pool] Pool Mosconi Cup 2026 (FAWA) (source=doms9, group=Sports) -> http://193.47.62.41/hls/KUUU.m3u8
-  + [USA] [Belgium Pro League] Cercle Brugge vs KV Mechelen (FAWA) (source=doms9, group=Sports) -> http://193.47.62.50/hls/FVFVFV.m3u8
-  + [USA] [MLS League] Charlotte vs Chicago Fire (FAWA) (source=doms9, group=Sports) -> http://193.47.62.50/hls/FVFVFVA.m3u8
-  + [USA] [Spanish Segunda Liga] Eibar vs Burgos CF (FAWA) (source=doms9, group=Sports) -> http://193.47.62.50/hls/FVFVFVAA.m3u8
-  + [USA] [Serbia Super Liga] Partizan vs Radnicki Nis (FAWA) (source=doms9, group=Sports) -> http://193.47.62.50/hls/FVFVFVAAA.m3u8
+  + [International] CCTV12 (source=vbskycn-iptv, group=International) -> http://124.165.251.82:85/tsfile/live/0012_1.m3u8?key=%5Bredacted%5D&playlive=1&authid=0
+  + [International] CHC电影 (source=vbskycn-iptv, group=Other) -> http://183.237.95.108:9901/tsfile/live/1008_1.m3u8?key=%5Bredacted%5D&playlive=0&authid=0
+  + [USA] [NCAA American Football] Arkansas State vs Troy (FAWA) (source=doms9, group=Sports) -> http://193.47.62.41/hls/A666.m3u8
+  + [USA] [NCAA American Football] Virginia Tech vs Virginia (FAWA) (source=doms9, group=Sports) -> http://193.47.62.41/hls/A666A.m3u8
+  + [USA] [Chile Liga de Primera] Coquimbo vs Limache (FAWA) (source=doms9, group=Sports) -> http://193.47.62.41/hls/FUUU.m3u8
+  + [USA] [NCAA American Football] Rutgers vs Michigan State (FAWA) (source=doms9, group=Sports) -> http://193.47.62.41/hls/FUUUQ.m3u8
+  + [USA] [Bolivia Division Profesional] Guabira vs Universitario de Vinto (FAWA) (source=doms9, group=Sports) -> http://193.47.62.41/hls/FUUUQQ.m3u8
+  + [USA] [CONCACAF Championship Women] Mexico W vs Haiti W (FAWA) (source=doms9, group=Sports) -> http://193.47.62.41/hls/FUUUQQQ.m3u8
+  + [USA] [MLS League] Philadelphia Union vs New England Revolution (FAWA) (source=doms9, group=Sports) -> http://193.47.62.41/hls/FUUUQQQQ.m3u8
+  + [USA] [Ecuador Liga Pro] Barcelona SC vs Aucas (FAWA) (source=doms9, group=Sports) -> http://193.47.62.41/hls/FUUUQQQQQ.m3u8
+  + [USA] [NCAA American Football] Bowling Green vs Massachusetts (FAWA) (source=doms9, group=Sports) -> http://193.47.62.41/hls/RIII.m3u8
+  + [USA] [NCAA American Football] Maryland vs Penn State (FAWA) (source=doms9, group=Sports) -> http://193.47.62.41/hls/RIIIa.m3u8
+  + [USA] [NCAA American Football] Northern Illinois vs UTEP (FAWA) (source=doms9, group=Sports) -> http://193.47.62.41/hls/RIIIaaa.m3u8
+  + [USA] [NCAA American Football] UCLA vs USC (FAWA) (source=doms9, group=Sports) -> http://193.47.62.41/hls/RIIIaaaa.m3u8
+  + [International] 奎屯哈萨克语 (source=vbskycn-iptv, group=Other) -> http://218.84.12.186:8002/hls/main/playlist.m3u8?zxinjd=
+  + [International] 音乐欣赏 (source=vbskycn-iptv, group=Other) -> http://61.221.215.25:8800/hls/49/index.m3u8
+  + [International] 浙江经济 (source=vbskycn-iptv, group=Other) -> http://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8
+  + [International] 之江纪录 (source=vbskycn-iptv, group=Other) -> http://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8
+  + [International] 浙江经济生活 (source=vbskycn-iptv, group=Other) -> http://ali-m-l.cztv.com/channels/lantian/channel03/1080p.m3u8
+  + [International] 浙江数码时代 (source=vbskycn-iptv, group=Other) -> http://ali-m-l.cztv.com/channels/lantian/channel12/720p.m3u8?zzhed=
+  + [International] 韩国EBS少儿 (source=vbskycn-iptv, group=International) -> http://ebsonairios.ebs.co.kr/ebsutablet500k/tablet500k/playlist.m3u8
+  + [International] 营山电视台 (source=vbskycn-iptv, group=Other) -> http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel4/playlist.m3u8?zsicd=
+  + [International] 缙云综合 (source=vbskycn-iptv, group=Other) -> http://l.cztvcloud.com/channels/lantian/SXjinyun1/720p.m3u8?zzhed=
+  + [International] 平湖民生休闲 (source=vbskycn-iptv, group=Other) -> http://l.cztvcloud.com/channels/lantian/SXpinghu2/720p.m3u8
+  + [International] 普陀电视台 (source=vbskycn-iptv, group=Other) -> http://l.cztvcloud.com/channels/lantian/SXputuo1/720p.m3u8
+  + [International] 嵊泗综合 (source=vbskycn-iptv, group=Other) -> http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8?zzhed=
+  + [International] 萧山生活 (source=vbskycn-iptv, group=Other) -> http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8?zzhed%3F=
+  + [International] 余姚新闻综合 (source=vbskycn-iptv, group=Other) -> http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8
+  + [International] 兵团五师双河新闻综合 (source=vbskycn-iptv, group=Other) -> http://liveout.btzx.com.cn/62ds9e/4nxdih.m3u8?fbl=
+  + [International] 泸县新闻综合 (source=vbskycn-iptv, group=Other) -> http://lxfile.lxxcb.cn/nmip-media/channellive/channel103799/playlist.m3u8
 
 Removed Channels (sample):
-  - [USA] [Saudi Premier League] Al Ettifaq vs Al Hilal (FAWA) (source=previous, group=Sports) -> http://193.47.62.41/hls/KFFF.m3u8
-  - [USA] [German Bundesliga] FC Koln vs Elversberg (FAWA) (source=previous, group=Sports) -> http://193.47.62.41/hls/KFFFQ.m3u8
-  - [USA] [German Bundesliga] Hamburger SV vs Bayern Munchen (FAWA) (source=previous, group=Sports) -> http://193.47.62.41/hls/KFFFQQ.m3u8
-  - [USA] [German Bundesliga] Mainz vs Union Berlin (FAWA) (source=previous, group=Sports) -> http://193.47.62.41/hls/KFFFQQQ.m3u8
-  - [USA] [German Bundesliga] Paderborn vs Schalke (FAWA) (source=previous, group=Sports) -> http://193.47.62.41/hls/KFFFQQQQ.m3u8
-  - [USA] [Serbia Super Liga] Zemun vs Radnicki 1923 (FAWA) (source=previous, group=Sports) -> http://193.47.62.41/hls/SASASAAQQQQQA.m3u8
-  - [USA] [Croatia 1 HNL] Lokomotiva Zagreb vs Slaven Belupo (FAWA) (source=previous, group=Sports) -> http://193.47.62.41/hls/TTTT.m3u8
-  - [USA] [Czech Chance Liga] Mlada Boleslav vs Sigma Olomouc (FAWA) (source=previous, group=Sports) -> http://193.47.62.41/hls/TTTTA.m3u8
-  - [USA] [Czech Chance Liga] Teplice vs Liberec (FAWA) (source=previous, group=Sports) -> http://193.47.62.41/hls/TTTTAA.m3u8
-  - [USA] [India ISL League] Chennaiyin vs Mumbai City (FAWA) (source=previous, group=Sports) -> http://193.47.62.41/hls/TTTTAAA.m3u8
-  - [USA] [Italy Serie A] Frosinone vs Parma 1 (FAWA) (source=previous, group=Sports) -> http://193.47.62.41/hls/TTTTAAAA.m3u8
-  - [USA] [Sweden Hockey SHL] Brynas vs Orebro (FAWA) (source=previous, group=Sports) -> http://193.47.62.41/hls/TTTTAAAAQ.m3u8
-  - [USA] [Sweden Hockey SHL] Malmo vs Djurgarden (FAWA) (source=previous, group=Sports) -> http://193.47.62.41/hls/TTTTAAAAQQ.m3u8
-  - [USA] [Sweden Hockey SHL] Skelleftea vs Farjestad (FAWA) (source=previous, group=Sports) -> http://193.47.62.41/hls/TTTTAAAAQQQ.m3u8
-  - [USA] [Sweden Hockey SHL] Timra vs Linkoping (FAWA) (source=previous, group=Sports) -> http://193.47.62.41/hls/TTTTAAAAQQQQ.m3u8
-  - [USA] [South Africa Betway Premiership] AmaZulu vs Milford FC (FAWA) (source=previous, group=Sports) -> http://193.47.62.41/hls/UPPPA.m3u8
-  - [USA] [Sweden Superettan] Norrby vs Lunds (FAWA) (source=previous, group=Sports) -> http://193.47.62.41/hls/UPPPAAAAA.m3u8
-  - [USA] [Slovenia Prva Liga] Bravo vs Aluminij (FAWA) (source=previous, group=Sports) -> http://193.47.62.41/hls/UPPPAAAAAQ.m3u8
-  - [USA] [Italy Serie B] Ascoli vs Entella (FAWA) (source=previous, group=Sports) -> http://193.47.62.41/hls/UPPPAAAAAQQ.m3u8
-  - [USA] [Italy Serie B] Carrarese vs Juve Stabia (FAWA) (source=previous, group=Sports) -> http://193.47.62.41/hls/UPPPAAAAAQQQ.m3u8
-  - [USA] [Italy Serie B] Empoli vs Verona (FAWA) (source=previous, group=Sports) -> http://193.47.62.41/hls/UPPPAAAAAQQQA.m3u8
-  - [USA] [Russia Premier League] Rubin Kazan vs Akron Togliatti (FAWA) (source=previous, group=Sports) -> http://193.47.62.41/hls/jrrr.m3u8
-  - [USA] [Uzbekistan Super League] Neftchi Fargona vs Dinamo Samarkand (FAWA) (source=previous, group=Sports) -> http://193.47.62.41/hls/jrrra.m3u8
-  - [USA] [Uzbekistan Super League] Qizilqum vs Pakhtakor (FAWA) (source=previous, group=Sports) -> http://193.47.62.41/hls/jrrraa.m3u8
-  - [USA] [Singapore Premier League] Balestier Khalsa vs Hougang (FAWA) (source=previous, group=Sports) -> http://193.47.62.41/hls/jrrraaa.m3u8
-  - [USA] [Turkey Lig 1] Bandirmaspor vs Batman Petrolspor (FAWA) (source=previous, group=Sports) -> http://193.47.62.41/hls/veeea.m3u8
-  - [USA] [Turkey Lig 1] Sivasspor vs Bodrumspor (FAWA) (source=previous, group=Sports) -> http://193.47.62.41/hls/veeeaa.m3u8
-  - [USA] [Bulgaria efbet League] Lokomotiv Plovdiv vs Spartak Varna (FAWA) (source=previous, group=Sports) -> http://193.47.62.41/hls/veeeaaa.m3u8
-  - [USA] [Portugal Liga 2] AFS vs Leixoes (FAWA) (source=previous, group=Sports) -> http://193.47.62.41/hls/veeeaaaq.m3u8
-  - [USA] [Thailand Thai league 1] Pattani vs Chiangrai Utd (FAWA) (source=previous, group=Sports) -> http://193.47.62.41/hls/veeeaaaqq.m3u8
+  - [International] 西藏卫视 (source=previous, group=Other) -> http://112.27.5.218:9901/tsfile/live/0111_1.m3u8?key=%5Bredacted%5D&playlive=1&authid=0
+  - [International] 江西卫视 (source=previous, group=Other) -> http://112.27.5.218:9901/tsfile/live/faacts/0138_1.m3u8?key=%5Bredacted%5D&playlive=1&authid=0
+  - [International] 陕西银龄 (source=previous, group=Other) -> http://112.46.105.20:8009/hls/20/index.m3u8
+  - [International] 山西卫视 (source=previous, group=Other) -> http://119.39.9.8:9901/tsfile/live/0118_1.m3u8
+  - [USA] [Golf LPGA] Golf LPGA Andalucia Costa del Sol (FAWA) (source=previous, group=Sports) -> http://193.47.62.41/hls/DEDEDEDEAA.m3u8
+  - [USA] [German 2 Bundesliga] Dynamo Dresden vs St Pauli (FAWA) (source=previous, group=Sports) -> http://193.47.62.41/hls/DEEE.m3u8
+  - [USA] [Vietnam V League] Hanoi FC vs Hong Linh Ha Tinh (FAWA) (source=previous, group=Sports) -> http://193.47.62.41/hls/DEEEA.m3u8
+  - [USA] [Saudi Premier League] Al Hazem vs Al Nassr 1 (FAWA) (source=previous, group=Sports) -> http://193.47.62.41/hls/DEEEAA.m3u8
+  - [USA] [Romania Superliga] FC Voluntari vs CFR Cluj (FAWA) (source=previous, group=Sports) -> http://193.47.62.41/hls/DEEEAAA.m3u8
+  - [USA] [Thailand Thai league 1] Lamphun Warrior vs Chonburi (FAWA) (source=previous, group=Sports) -> http://193.47.62.41/hls/DEEEAAAA.m3u8
+  - [USA] [Denmark Division 1] Koge vs Aarhus Fremad (FAWA) (source=previous, group=Sports) -> http://193.47.62.41/hls/DEEEAAAAA.m3u8
+  - [USA] [Italy Serie B] Vicenza vs Cesena (FAWA) (source=previous, group=Sports) -> http://193.47.62.41/hls/FFFFF.m3u8
+  - [USA] [Ligue 1 France] Angers vs Lens (FAWA) (source=previous, group=Sports) -> http://193.47.62.41/hls/FFFFFA.m3u8
+  - [USA] [Slovenia Prva Liga] Mura vs Maribor (FAWA) (source=previous, group=Sports) -> http://193.47.62.41/hls/FFFFFAA.m3u8
+  - [USA] [Poland Ekstraklasa] Slask Wroclaw vs GKS Katowice (FAWA) (source=previous, group=Sports) -> http://193.47.62.41/hls/FFFFFAAA.m3u8
+  - [USA] [Ecuador Liga Pro] U Catolica vs Ind del Valle (FAWA) (source=previous, group=Sports) -> http://193.47.62.41/hls/FFFFFAAAA.m3u8
+  - [USA] [MotoGP] MotoGP Grand Prix of Valencia (FAWA) (source=previous, group=Sports) -> http://193.47.62.41/hls/FRFRFRV.m3u8
+  - [USA] [Serbia Super Liga] Cukaricki vs Mladost (FAWA) (source=previous, group=Sports) -> http://193.47.62.41/hls/GYYY.m3u8
+  - [USA] [Norway Eliteserien] Bodo Glimt vs KFUM Oslo (FAWA) (source=previous, group=Sports) -> http://193.47.62.41/hls/GYYYA.m3u8
+  - [USA] [Bosnia and Herzegovina Premier League] Velez Mostar vs Zeljeznicar (FAWA) (source=previous, group=Sports) -> http://193.47.62.41/hls/GYYYAA.m3u8
+  - [USA] [Belgium Challenger Pro League] Club Brugge KV U23 vs Lierse (FAWA) (source=previous, group=Sports) -> http://193.47.62.41/hls/GYYYAAQ.m3u8
+  - [USA] [Belgium Challenger Pro League] Patro Eisden vs Gent U23 (FAWA) (source=previous, group=Sports) -> http://193.47.62.41/hls/GYYYAAQQ.m3u8
+  - [USA] [Greece Super League] Volos vs Asteras Tripolis (FAWA) (source=previous, group=Sports) -> http://193.47.62.41/hls/GYYYAAQQAAQ.m3u8
+  - [USA] [Greece Super League] Iraklis 1908 vs Panetolikos (FAWA) (source=previous, group=Sports) -> http://193.47.62.41/hls/GYYYAAQQAQ.m3u8
+  - [USA] [Belgium Pro League] Westerlo vs RAAL La Louviere (FAWA) (source=previous, group=Sports) -> http://193.47.62.41/hls/GYYYAAQQQ.m3u8
+  - [USA] [NCAA American Football] Charlotte vs Navy (FAWA) (source=previous, group=Sports) -> http://193.47.62.41/hls/JPPPA.m3u8
+  - [USA] [NCAA American Football] Wyoming vs Connecticut (FAWA) (source=previous, group=Sports) -> http://193.47.62.41/hls/JPPPAAAAQQQQ.m3u8
+  - [USA] [Sweden Superettan] Orebro vs Enkoping SK (FAWA) (source=previous, group=Sports) -> http://193.47.62.41/hls/KBBB.m3u8
+  - [USA] [Thailand Thai league 1] Rasisalai Utd vs Buriram (FAWA) (source=previous, group=Sports) -> http://193.47.62.41/hls/KBBBA.m3u8
+  - [USA] [Sweden Allsvenskan] Varberg vs Ostersund (FAWA) (source=previous, group=Sports) -> http://193.47.62.41/hls/KBBBAA.m3u8
 
 ----------------------------------------------------------------------------------------
 5. DIAGNOSTICS & RUN/SOURCE ISSUES
 ----------------------------------------------------------------------------------------
 Reason                                     Dead   Unverified   Guidance
 ----------------------------------------------------------------------------------------------------
-HTTP 403                                      0         2020   Access denied, authentication, referrer, or geo restrictions may be involved; verify the source headers and test from the intended region.
-HTTP 404                                   1881            0   The upstream path is missing or expired; check the source playlist and replace the URL if the publisher has a current one.
-TimeoutError                                  0         1522   Likely transient DNS, TLS, connection, or network trouble; compare the next run and test from another network.
-HTTP 429                                      0          921   The host rate-limited the check; this scraper now limits parallel requests per host and retries with Retry-After/backoff.
-HTTP 401                                      0          712   Access denied, authentication, referrer, or geo restrictions may be involved; verify the source headers and test from the intended region.
-gaierror                                      0          479   Likely transient DNS, TLS, connection, or network trouble; compare the next run and test from another network.
-html page, not a stream                     338            0   The URL returned a web page rather than media; the source may need a direct stream URL or player-specific redirect.
-ConnectionRefusedError                        0          265   Likely transient DNS, TLS, connection, or network trouble; compare the next run and test from another network.
+HTTP 403                                      0         1809   Access denied, authentication, referrer, or geo restrictions may be involved; verify the source headers and test from the intended region.
+HTTP 404                                   1710            0   The upstream path is missing or expired; check the source playlist and replace the URL if the publisher has a current one.
+TimeoutError                                  0         1313   Likely transient DNS, TLS, connection, or network trouble; compare the next run and test from another network.
+HTTP 429                                      0          881   The host rate-limited the check; this scraper now limits parallel requests per host and retries with Retry-After/backoff.
+gaierror                                      0          743   Likely transient DNS, TLS, connection, or network trouble; compare the next run and test from another network.
+HTTP 401                                      0          714   Access denied, authentication, referrer, or geo restrictions may be involved; verify the source headers and test from the intended region.
+ConnectionRefusedError                        0          264   Likely transient DNS, TLS, connection, or network trouble; compare the next run and test from another network.
+html page, not a stream                     245            0   The URL returned a web page rather than media; the source may need a direct stream URL or player-specific redirect.
 quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-11-28T15:41:12Z)      189            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
+OSError                                       0          147   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
 quarantined: variant HTTP 404 (failed the deep check 1x, last 2026-11-23T18:06:21Z)      139            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
 HTTP 400                                    110            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
 quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-11-23T18:06:21Z)      107            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
-HTTP 503                                      0           72   The upstream server or gateway returned a temporary error; review it on the next scheduled check before removing the source link.
+HTTP 503                                      0           75   The upstream server or gateway returned a temporary error; review it on the next scheduled check before removing the source link.
 SSLError                                      0           68   Likely transient DNS, TLS, connection, or network trouble; compare the next run and test from another network.
 quarantined: connection refused (failed the deep check 1x, last 2026-11-28T15:41:12Z)       50            0   Likely transient DNS, TLS, connection, or network trouble; compare the next run and test from another network.
-RemoteDisconnected                            0           38   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
-quarantined: HTTP 404 (failed the deep check 1x, last 2026-11-22T14:39:03Z)       38            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
+quarantined: HTTP 404 (failed the deep check 1x, last 2026-11-22T14:39:03Z)       37            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
 quarantined: variant HTTP 404 (failed the deep check 1x, last 2026-11-28T15:41:12Z)       36            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
-HTTP 458                                     35            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
+RemoteDisconnected                            0           33   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
+quarantined: HTTP 404 (failed the deep check 1x, last 2026-11-24T17:46:53Z)       32            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
+HTTP 458                                     30            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
+quarantined: HTTP 404 (failed the deep check 1x, last 2026-11-23T18:06:21Z)       30            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
 quarantined: playlist only, HTTP 404 (failed the deep check 1x, last 2026-11-23T18:06:21Z)       30            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
-quarantined: HTTP 404 (failed the deep check 1x, last 2026-11-24T17:46:53Z)       29            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
-quarantined: HTTP 404 (failed the deep check 1x, last 2026-11-23T18:06:21Z)       28            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
-OSError                                       0           27   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
+HTTP 502                                      0           28   The upstream server or gateway returned a temporary error; review it on the next scheduled check before removing the source link.
 HTTP 504                                      0           23   The upstream server or gateway returned a temporary error; review it on the next scheduled check before removing the source link.
-HTTP 502                                      0           22   The upstream server or gateway returned a temporary error; review it on the next scheduled check before removing the source link.
 quarantined: variant HTTP 400 (failed the deep check 1x, last 2026-11-28T15:41:12Z)       22            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
 quarantined: playlist only, HTTP 400 (failed the deep check 1x, last 2026-11-23T18:06:21Z)       19            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
 quarantined: playlist only, HTTP 400 (failed the deep check 1x, last 2026-11-28T15:41:12Z)       19            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
 quarantined: playlist only, HTTP 404 (failed the deep check 1x, last 2026-11-28T15:41:12Z)       18            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
 SSLEOFError                                   0           15   Likely transient DNS, TLS, connection, or network trouble; compare the next run and test from another network.
-empty response                               14            0   The server returned no stream data; check whether the source requires an active session or has expired.
+empty response                               15            0   The server returned no stream data; check whether the source requires an active session or has expired.
+HTTP 500                                      0           14   The upstream server or gateway returned a temporary error; review it on the next scheduled check before removing the source link.
 not probed: unsupported scheme rtmp           0           14   This scheme cannot be validated with HTTP; it is retained in the all-links playlist but is not advertised as confirmed working.
 quarantined: variant HTTP 403 (failed the deep check 1x, last 2026-11-23T18:06:21Z)       14            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
-quarantined: playlist only, HTTP 404 (failed the deep check 2x, last 2026-11-28T15:41:12Z)       12            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
+live-event gate: unreachable (HTTP 503)        0           12   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
 quarantined: variant HTTP 404 (failed the deep check 1x, last 2026-11-22T14:39:03Z)       12            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
-HTTP 451                                     11            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
+quarantined: HTTP 404 (failed the deep check 1x, last 2026-11-28T15:41:12Z)       11            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
 quarantined: playlist only, HTTP 403 (failed the deep check 2x, last 2026-11-28T15:41:12Z)       11            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
-HTTP 500                                      0           10   The upstream server or gateway returned a temporary error; review it on the next scheduled check before removing the source link.
+quarantined: playlist only, HTTP 404 (failed the deep check 2x, last 2026-11-28T15:41:12Z)       11            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
+HTTP 451                                     10            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
 quarantined: variant HTTP dns lookup failed (failed the deep check 1x, last 2026-11-23T18:06:21Z)       10            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
-quarantined: HTTP 404 (failed the deep check 1x, last 2026-11-28T15:41:12Z)        9            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
 quarantined: dns lookup failed (failed the deep check 1x, last 2026-11-22T14:39:03Z)        8            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
-HTTP 511                                      0            7   The upstream server or gateway returned a temporary error; review it on the next scheduled check before removing the source link.
 HTTP 530                                      0            7   The upstream server or gateway returned a temporary error; review it on the next scheduled check before removing the source link.
 invalid URL                                   7            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
-quarantined: HTTP 404 (failed the deep check 2x, last 2026-11-24T17:46:53Z)        7            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
 quarantined: playlist only, HTTP 403 (failed the deep check 2x, last 2026-11-24T17:46:53Z)        7            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
-HTTP 410                                      6            0   The upstream path is missing or expired; check the source playlist and replace the URL if the publisher has a current one.
 HTTP 444                                      6            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
+live-event gate: HTTP 404                     6            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
+quarantined: HTTP 404 (failed the deep check 2x, last 2026-11-22T14:39:03Z)        6            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
+quarantined: HTTP 404 (failed the deep check 2x, last 2026-11-24T17:46:53Z)        6            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
 quarantined: HTTP 404 (failed the deep check 2x, last 2026-11-28T15:41:12Z)        6            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
 quarantined: playlist only, HTTP 404 (failed the deep check 1x, last 2026-11-22T14:39:03Z)        6            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
 quarantined: playlist only, HTTP 404 (failed the deep check 1x, last 2026-11-24T17:46:53Z)        6            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
 quarantined: variant HTTP 404 (failed the deep check 1x, last 2026-11-24T17:46:53Z)        6            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
 ConnectionResetError                          0            5   Likely transient DNS, TLS, connection, or network trouble; compare the next run and test from another network.
+HTTP 511                                      0            5   The upstream server or gateway returned a temporary error; review it on the next scheduled check before removing the source link.
 HTTP 567                                      0            5   The upstream server or gateway returned a temporary error; review it on the next scheduled check before removing the source link.
-live-event gate: HTTP 404                     5            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
-quarantined: HTTP 404 (failed the deep check 2x, last 2026-11-22T14:39:03Z)        5            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
 quarantined: HTTP 404 (failed the deep check 2x, last 2026-11-23T18:06:21Z)        4            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
 quarantined: empty response (failed the deep check 1x, last 2026-11-28T15:41:12Z)        4            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
 quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-11-24T17:46:53Z)        4            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
 quarantined: playlist only, HTTP 404 (failed the deep check 2x, last 2026-11-23T18:06:21Z)        4            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
-quarantined: playlist only, dns lookup failed (failed the deep check 1x, last 2026-11-23T18:06:21Z)        4            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
 HTTP 521                                      0            3   The upstream server or gateway returned a temporary error; review it on the next scheduled check before removing the source link.
-live-event gate: unreachable (HTTP 503)        0            3   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
 quarantined: connection refused (failed the deep check 1x, last 2026-11-22T14:39:03Z)        3            0   Likely transient DNS, TLS, connection, or network trouble; compare the next run and test from another network.
 quarantined: dns lookup failed (failed the deep check 1x, last 2026-11-28T15:41:12Z)        3            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
 quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-11-22T14:39:03Z)        3            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
 quarantined: variant HTTP 400 (failed the deep check 1x, last 2026-11-23T18:06:21Z)        3            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
+HTTP 410                                      2            0   The upstream path is missing or expired; check the source playlist and replace the URL if the publisher has a current one.
 HTTP 523                                      0            2   The upstream server or gateway returned a temporary error; review it on the next scheduled check before removing the source link.
 quarantined: dns lookup failed (failed the deep check 1x, last 2026-11-24T17:46:53Z)        2            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
 quarantined: html page, not a stream (failed the deep check 1x, last 2026-11-23T18:06:21Z)        2            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
@@ -650,6 +648,7 @@ HTTP 407                                      1            0   Inspect the chann
 HTTP 421                                      1            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
 HTTP 509                                      0            1   The upstream server or gateway returned a temporary error; review it on the next scheduled check before removing the source link.
 HTTP 574                                      0            1   The upstream server or gateway returned a temporary error; review it on the next scheduled check before removing the source link.
+live-event gate: offline (html page, not a stream)        1            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
 not probed: unsupported scheme srt            0            1   This scheme cannot be validated with HTTP; it is retained in the all-links playlist but is not advertised as confirmed working.
 quarantined: HTTP 400 (failed the deep check 2x, last 2026-11-23T18:06:21Z)        1            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
 quarantined: connection refused (failed the deep check 1x, last 2026-11-23T18:06:21Z)        1            0   Likely transient DNS, TLS, connection, or network trouble; compare the next run and test from another network.
@@ -678,10 +677,11 @@ quarantined: variant HTTP 410 (failed the deep check 1x, last 2026-11-23T18:06:2
 quarantined: variant HTTP 422 (failed the deep check 2x, last 2026-11-24T17:46:53Z)        1            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
 
 Run / Source Issues:
-  * Reference check 'StepDaddyLiveHD' failed: GET https://api.github.com/repos/gookie-dev/StepDaddyLiveHD failed: HTTP Error 404: Not Found
+  * Reference check 'StepDaddyLiveHD' failed: GET https://api.github.com/repos/gookie-dev/StepDaddyLiveHD failed: HTTP Error 403: rate limit exceeded
   * Reference check 'dlive.sx' failed: GET https://dlive.sx/24-7-channels.php failed: <urlopen error [Errno -2] Name or service not known>
+  * Reference check 'Easy-Web-TV-M3u8' failed: GET https://api.github.com/repos/zhangboheng/Easy-Web-TV-M3u8 failed: HTTP Error 403: rate limit exceeded
   * Reference check 'pflix' failed: GET https://pflix.net/live failed: HTTP Error 403: Forbidden
-  * Live-event gate refused 6 fixture(s) with no working feed.
-  * 6243 links could not be confirmed after retries (see unverified details).
-  * 3335 links returned a confirmed failure (see dead details).
-  * This run started +7h 38m after its scheduled time (2026-11-28T11:23:00Z); GitHub's scheduler delayed it. The schedule guard (.github/workflows/schedule-guard.yml) now catches up on delayed or dropped slots.
+  * Live-event gate refused 5 fixture(s) with no working feed.
+  * 6183 links could not be confirmed after retries (see unverified details).
+  * 3065 links returned a confirmed failure (see dead details).
+  * This run started +7h 12m after its scheduled time (2026-11-28T14:41:00Z); GitHub's scheduler delayed it. The schedule guard (.github/workflows/schedule-guard.yml) now catches up on delayed or dropped slots.
