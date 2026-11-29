@@ -81,6 +81,40 @@ class DecisionTests(unittest.TestCase):
         self.assertTrue(outcome["resolved"])
         self.assertIn("published feed", outcome["reason"])
 
+    def test_a_session_fault_is_not_closed_by_the_same_feed(self):
+        url = "http://a.test/live.m3u8"
+        feeds = [scraper.Channel(name="Big Ten Network", url=url, source="pub")]
+        probe = lambda channel: {"status": "working", "reason": "hls, 2 s"}
+        outcome = report_intake.evaluate(
+            {
+                "channel": "Big Ten Network",
+                "url": url,
+                "error": "The stream stopped after ten minutes of watching",
+            },
+            feeds,
+            probe,
+        )
+        self.assertFalse(outcome["resolved"])
+        self.assertIn("second source", outcome["reason"])
+
+    def test_a_session_fault_is_closed_by_a_replacement_feed(self):
+        feeds = [
+            scraper.Channel(name="Big Ten Network", url="http://a.test/live.m3u8", source="pub"),
+            scraper.Channel(name="Big Ten Network", url="http://b.test/live.m3u8", source="pub"),
+        ]
+        probe = lambda channel: {"status": "working", "reason": "hls, segment ok"}
+        outcome = report_intake.evaluate(
+            {
+                "channel": "Big Ten Network",
+                "url": "http://a.test/live.m3u8",
+                "error": "stopped after 10 minutes",
+            },
+            feeds,
+            probe,
+        )
+        self.assertTrue(outcome["resolved"])
+        self.assertEqual(outcome["evidence"][-1]["url"], "http://b.test/live.m3u8")
+
     def test_dead_published_feeds_leave_the_report_open(self):
         feeds = [scraper.Channel(name="Big Ten Network", url="http://a.test/live.m3u8", source="pub")]
         probe = lambda channel: {"status": "offline", "reason": "HTTP 404"}

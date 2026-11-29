@@ -34,6 +34,12 @@ playlist, deep-probes every feed (HLS variant plus a real media segment) and:
 - labels it `needs-source` and leaves it open when none does, so the next
   scrape or channel hunt can fill the gap.
 
+A report that says the feed **stops mid-session** ("after ten minutes", a
+freeze, a timeout) is only closed by a *different* published feed that plays.
+The same URL answering a five-second probe does not prove anything about a
+long session; the issue stays open with `needs-source` until a replacement
+arrives, which is exactly the Big Ten Network case.
+
 That is the whole loop: report → one issue → scraper fixes the playlist →
 intake verifies and closes → the report button will not ask again.
 

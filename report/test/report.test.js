@@ -78,6 +78,9 @@ test('a report files one issue with the channel and the feed', async () => {
   assert.match(github.state[0].title, /Big Ten Network/);
   assert.match(github.state[0].body, /The stream stopped after ten minutes/);
   assert.match(github.state[0].body, /premiumtv-fingerprint:/);
+  // The hidden block carries the player's message so the intake can tell a
+  // mid-session stop from a feed that never played.
+  assert.match(github.state[0].body, /"error":"The stream stopped after ten minutes"/);
   // The token must never reach the issue.
   assert.doesNotMatch(github.state[0].body, /test-token/);
 });

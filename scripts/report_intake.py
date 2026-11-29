@@ -49,6 +49,15 @@ API = "https://api.github.com"
 BLOCK = re.compile(r"<!--\s*premiumtv-report\s*(\{.*?\})\s*-->", re.DOTALL)
 NON_ALNUM = re.compile(r"[^a-z0-9]+")
 
+# A report that describes a feed dying after a while is not proven fixed by a
+# short probe of the same URL. The player already watched it fail; the intake
+# keeps those issues open until a *different* published feed answers.
+SESSION_FAULT = re.compile(
+    r"(stall|stopp|froze|frozen|freeze|after \d+ ?min|minutes|buffer|timed out|timeout|"
+    r"cuts? out|dropped|drop out|ended|no signal)",
+    re.IGNORECASE,
+)
+
 LABELS = {
     REPORT_LABEL: ("1d76db", "A channel or feed reported from the PremiumTV player"),
     NEEDS_LABEL: ("d93f0b", "Reported feed is dead; a working source is needed"),
@@ -100,6 +109,7 @@ def parse_report_body(body: str) -> dict | None:
         "channel": channel,
         "group": str(report.get("group") or ""),
         "url": str(report.get("url") or ""),
+        "error": str(report.get("error") or ""),
         "server": str(report.get("server") or ""),
         "platform": str(report.get("platform") or ""),
         "app": str(report.get("app") or ""),
@@ -127,27 +137,37 @@ def evaluate(report: dict, feeds: list[scraper.Channel], probe) -> dict:
 
     ``probe`` is injected so the decision is testable without a network: it
     takes a Channel and returns a ``link_check.verify_link`` result dict.
+
+    A session-length fault ("it stops after ten minutes") is only resolved by
+    a *different* published feed that plays. The same URL answering a five
+    second probe says nothing about the failure the viewer actually saw.
     """
+    reported_url = (report.get("url") or "").strip()
+    session_fault = bool(SESSION_FAULT.search(report.get("error") or ""))
     evidence = []
+    same_feed_plays = False
     for feed in feeds:
         result = probe(feed)
         status = str(result.get("status") or "unknown")
         evidence.append({"url": feed.url, "name": feed.name, "status": status, "reason": result.get("reason", "")})
-        if status == "working":
-            return {"resolved": True, "evidence": evidence, "reason": "a published feed plays"}
-    if not feeds and report.get("url"):
+        if status != "working":
+            continue
+        if session_fault and reported_url and feed.url.strip() == reported_url:
+            same_feed_plays = True
+            continue
+        return {"resolved": True, "evidence": evidence, "reason": "a published feed plays"}
+    if not feeds and reported_url:
         result = probe(reported_feed(report))
         status = str(result.get("status") or "unknown")
         evidence.append(
-            {"url": report["url"], "name": report["channel"], "status": status, "reason": result.get("reason", "")}
+            {"url": reported_url, "name": report["channel"], "status": status, "reason": result.get("reason", "")}
         )
-        if status == "working":
+        if status == "working" and not session_fault:
             return {"resolved": True, "evidence": evidence, "reason": "the reported feed plays again"}
-    return {
-        "resolved": False,
-        "evidence": evidence,
-        "reason": "no published feed plays yet" if feeds else "the channel has no published feed yet",
-    }
+    reason = "no published feed plays yet" if feeds else "the channel has no published feed yet"
+    if same_feed_plays:
+        reason = "the same feed still drops mid-session; a second source is needed"
+    return {"resolved": False, "evidence": evidence, "reason": reason}
 
 
 # --------------------------------------------------------------------------- #

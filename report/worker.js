@@ -141,6 +141,9 @@ function buildIssueBody(report, fingerprint) {
       channel: report.channel,
       group: report.group,
       url: report.url,
+      // The intake uses this to tell "will not play" from "stops after ten
+      // minutes": a one-second probe must not close a session-length fault.
+      error: report.error,
       server: report.server,
       app: report.appVersion,
       platform: report.platform,
