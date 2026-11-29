@@ -48,6 +48,9 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.focus.onFocusChanged
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.RectangleShape
+import androidx.compose.ui.input.key.KeyEventType
+import androidx.compose.ui.input.key.onPreviewKeyEvent
+import androidx.compose.ui.input.key.type
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
@@ -132,6 +135,17 @@ internal fun formatPlaybackClock(ms: Long): String {
 
 private const val TAG = "PremiumTV"
 private const val VOD_RESUME_PREFS = "premiumtv_vod_positions"
+
+/**
+ * How long the full-screen information overlay stays up on its own (1.1.29).
+ *
+ * It is an identity card for the channel that just opened, not a permanent
+ * frame around the picture: it covers score bugs and other on-screen graphics
+ * (the same complaint that removed the bottom buttons in 1.1.4). Ten seconds
+ * is enough to read the channel, the programme and its description; after
+ * that it leaves the picture alone and any remote key brings it back.
+ */
+private const val INFO_OVERLAY_VISIBLE_MS = 10_000L
 
 private fun loadSavedVodPositionMs(context: Context, id: String): Long {
     if (!id.startsWith("vod-")) return 0L
@@ -237,6 +251,24 @@ fun PlayerScreen(
     var positionMs by remember(channel.url) { mutableLongStateOf(0L) }
     var durationMs by remember(channel.url) { mutableLongStateOf(0L) }
     var boundAudioTracks by remember(channel.url) { mutableStateOf<List<BoundAudioTrack>>(emptyList()) }
+
+    // 1.1.29 overlay recall. The information overlay used to be composed for
+    // the whole session: it could never be dismissed, and once a viewer left
+    // it behind (or docked the player) nothing brought it back on the big
+    // screen. Now it appears when a channel opens, hides itself after
+    // [INFO_OVERLAY_VISIBLE_MS], and is restored by any remote key or by the
+    // ⓘ Info button - never by leaving and reopening the channel.
+    var infoVisible by remember(channel.url) { mutableStateOf(true) }
+    // A feed switch, an audio change or an error is something the viewer has to
+    // read, so those reopen the overlay and restart its timer.
+    LaunchedEffect(switchNotice, audioNotice) {
+        if (errorMessage == null) infoVisible = true
+    }
+    LaunchedEffect(infoVisible, channel.url, errorMessage) {
+        if (!infoVisible || errorMessage != null) return@LaunchedEffect
+        kotlinx.coroutines.delay(INFO_OVERLAY_VISIBLE_MS)
+        infoVisible = false
+    }
 
     // ONE ExoPlayer for the whole screen, configured with:
     // - EXTENSION_RENDERER_MODE_ON + decoder fallback so bundled FFmpeg decodes
@@ -627,7 +659,14 @@ fun PlayerScreen(
         ?: boundAudioTracks.firstOrNull()?.candidate?.label
 
     Surface(
-        modifier = Modifier.fillMaxSize(),
+        modifier = Modifier
+            .fillMaxSize()
+            // Any key press recalls the overlay, and the key still reaches the
+            // control it was meant for (false = not consumed).
+            .onPreviewKeyEvent { event ->
+                if (expanded && event.type == KeyEventType.KeyDown) infoVisible = true
+                false
+            },
         shape = if (expanded) RectangleShape else RoundedCornerShape(16.dp),
         color = if (expanded) Color.Black else Color(0xFF0B1017),
         border = if (expanded) null else BorderStroke(1.dp, PanelStroke),
@@ -676,6 +715,8 @@ fun PlayerScreen(
                         errorMessage = errorMessage,
                         switchNotice = switchNotice,
                         audioNotice = audioNotice,
+                        infoVisible = infoVisible,
+                        onToggleInfo = { infoVisible = !infoVisible },
                         isMuted = isMuted,
                         audioTrackCount = boundAudioTracks.size,
                         activeAudioLabel = activeAudioLabel,
@@ -1063,6 +1104,8 @@ private fun BoxScope.BigScreenChrome(
     errorMessage: String?,
     switchNotice: String?,
     audioNotice: String?,
+    infoVisible: Boolean,
+    onToggleInfo: () -> Unit,
     isMuted: Boolean,
     audioTrackCount: Int,
     activeAudioLabel: String?,
@@ -1071,72 +1114,20 @@ private fun BoxScope.BigScreenChrome(
     onRetryAll: () -> Unit,
     onClose: () -> Unit,
 ) {
-    val currentProgramme = nowPlaying(programmes, now)
-    Column(
-        modifier = Modifier
-            .align(Alignment.TopStart)
-            .padding(start = 32.dp, top = 24.dp, end = 32.dp),
-    ) {
-        Text(
-            text = channel.name,
-            style = MaterialTheme.typography.headlineSmall,
-            color = Color.White,
-            fontWeight = FontWeight.Bold,
-            maxLines = 1,
-            overflow = TextOverflow.Ellipsis,
+    // 1.1.29: the card is on demand. The ⓘ Info button and any remote key put
+    // it back; it removes itself after ten seconds otherwise, so the picture
+    // keeps the screen it was bought for.
+    if (infoVisible) {
+        ChannelInfoCard(
+            modifier = Modifier.align(Alignment.TopStart),
+            channel = channel,
+            currentProgramme = nowPlaying(programmes, now),
+            upcoming = nextUp(programmes, now),
+            playlistSize = playlistSize,
+            serverIndex = serverIndex,
+            backupsUsed = backupsUsed,
+            audioNotice = audioNotice,
         )
-        if (playlistSize > 1) {
-            Spacer(modifier = Modifier.height(4.dp))
-            Text(
-                text = serverStatusLine(serverIndex, playlistSize, true),
-                style = MaterialTheme.typography.labelSmall,
-                color = PremiumGold,
-            )
-            if (backupsUsed > 0) {
-                Text(
-                    text = "Automatic backup moved you $backupsUsed× this session",
-                    style = MaterialTheme.typography.labelSmall,
-                    color = FocusRing,
-                )
-            }
-        }
-        if (audioNotice != null) {
-            Spacer(modifier = Modifier.height(4.dp))
-            Text(
-                text = audioNotice,
-                style = MaterialTheme.typography.labelSmall,
-                color = FocusRing,
-            )
-        }
-        if (currentProgramme != null) {
-            Spacer(modifier = Modifier.height(4.dp))
-            Text(
-                text = "Now · ${currentProgramme.title}",
-                style = MaterialTheme.typography.bodyMedium,
-                color = PremiumGold,
-                maxLines = 1,
-                overflow = TextOverflow.Ellipsis,
-            )
-            if (currentProgramme.desc.isNotBlank()) {
-                Spacer(modifier = Modifier.height(4.dp))
-                Text(
-                    text = currentProgramme.desc,
-                    style = MaterialTheme.typography.bodySmall,
-                    color = MutedText,
-                    maxLines = 2,
-                    overflow = TextOverflow.Ellipsis,
-                    modifier = Modifier.fillMaxWidth(0.55f),
-                )
-            }
-        }
-        if (channel.group.isNotBlank()) {
-            Spacer(modifier = Modifier.height(4.dp))
-            Text(
-                text = channel.group,
-                style = MaterialTheme.typography.labelSmall,
-                color = MutedText,
-            )
-        }
     }
 
     if (errorMessage != null) {
@@ -1214,6 +1205,9 @@ private fun BoxScope.BigScreenChrome(
             .padding(end = 32.dp, top = 24.dp),
         horizontalArrangement = Arrangement.spacedBy(10.dp),
     ) {
+        // The overlay's one permanent control: reachable by remote in every
+        // state, so the channel card is never "gone until you leave".
+        FocusButton("ⓘ Info") { onToggleInfo() }
         FocusButton(if (isMuted) "🔇 Unmute" else "🔊 Mute") { onToggleMute() }
         if (audioTrackCount > 1) {
             val label = activeAudioLabel?.take(12) ?: "Audio"
@@ -1229,6 +1223,105 @@ private fun BoxScope.BigScreenChrome(
             .align(Alignment.BottomStart)
             .padding(start = 32.dp, bottom = 20.dp),
     )
+}
+
+/**
+ * The full-screen player's information card: which channel this is, which
+ * server carries it, what is on now, what follows, and any audio warning [1.1.29].
+ *
+ * It is its own composable so the overlay can be shown and hidden without
+ * touching the player, the error card or the controls: hiding it here cannot
+ * hide a failure message or a button.
+ */
+@Composable
+private fun ChannelInfoCard(
+    modifier: Modifier = Modifier,
+    channel: Channel,
+    currentProgramme: Programme?,
+    upcoming: Programme?,
+    playlistSize: Int,
+    serverIndex: Int,
+    backupsUsed: Int,
+    audioNotice: String?,
+) {
+    // "CH 12 · Sports" when the playlist publishes a number for the channel,
+    // the category alone when it does not. The number is what the remote's
+    // quick tune accepts, so showing it closes that loop.
+    val tuning = listOfNotNull(
+        channel.chno.trim().takeIf { it.isNotBlank() }?.let { "CH $it" },
+        channel.group.trim().takeIf { it.isNotBlank() },
+    ).joinToString(" · ")
+    Column(
+        modifier = modifier.padding(start = 32.dp, top = 24.dp, end = 32.dp),
+        verticalArrangement = Arrangement.spacedBy(4.dp),
+    ) {
+        Text(
+            text = channel.name,
+            style = MaterialTheme.typography.headlineSmall,
+            color = Color.White,
+            fontWeight = FontWeight.Bold,
+            maxLines = 1,
+            overflow = TextOverflow.Ellipsis,
+        )
+        if (tuning.isNotBlank()) {
+            Text(
+                text = tuning,
+                style = MaterialTheme.typography.labelSmall,
+                color = MutedText,
+            )
+        }
+        if (playlistSize > 1) {
+            Text(
+                text = serverStatusLine(serverIndex, playlistSize, true),
+                style = MaterialTheme.typography.labelSmall,
+                color = PremiumGold,
+            )
+            if (backupsUsed > 0) {
+                Text(
+                    text = "Automatic backup moved you $backupsUsed× this session",
+                    style = MaterialTheme.typography.labelSmall,
+                    color = FocusRing,
+                )
+            }
+        }
+        if (audioNotice != null) {
+            Text(
+                text = audioNotice,
+                style = MaterialTheme.typography.labelSmall,
+                color = FocusRing,
+            )
+        }
+        if (currentProgramme != null) {
+            Text(
+                text = "Now · ${currentProgramme.title}",
+                style = MaterialTheme.typography.bodyMedium,
+                color = PremiumGold,
+                maxLines = 1,
+                overflow = TextOverflow.Ellipsis,
+            )
+            if (currentProgramme.desc.isNotBlank()) {
+                Text(
+                    text = currentProgramme.desc,
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MutedText,
+                    maxLines = 2,
+                    overflow = TextOverflow.Ellipsis,
+                    modifier = Modifier.fillMaxWidth(0.55f),
+                )
+            }
+        }
+        // The macOS player has shown "next" since 1.0.5; the full-screen
+        // Android card was the one surface that only said what was on now.
+        if (upcoming != null && upcoming.start != currentProgramme?.start) {
+            Text(
+                text = "Next · ${upcoming.title} · ${formatClock(upcoming.start)}",
+                style = MaterialTheme.typography.labelSmall,
+                color = MutedText,
+                maxLines = 1,
+                overflow = TextOverflow.Ellipsis,
+            )
+        }
+    }
 }
 
 /**

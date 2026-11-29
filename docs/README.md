@@ -8,7 +8,7 @@ server, no build step — published with GitHub Pages.
 
 ## What the page does
 
-- **Download the apps.** The latest complete Stable release (currently **1.1.28** — one-click reports and steadier feeds, on Android TV, macOS, Linux and web). Every asset (Android APK, macOS .dmg/.pkg for Intel and Apple Silicon, Linux AppImage/.deb/tarball), file sizes, SHA-256 checksums and install help — all linking at the GitHub release assets. The build is promoted only after its APK and all four Mac installers are published, so the page never replaces working downloads with empty links. Retired preview builds are never listed.
+- **Download the apps.** The latest complete Stable release (currently **1.1.29** — player info on demand, on Android TV, macOS, Linux and web). Every asset (Android APK, macOS .dmg/.pkg for Intel and Apple Silicon, Linux AppImage/.deb/tarball), file sizes, SHA-256 checksums and install help — all linking at the GitHub release assets. The build is promoted only after its APK and all four Mac installers are published, so the page never replaces working downloads with empty links. Retired preview builds are never listed.
 - **The best working M3U for your country.** The page detects the visitor's
   country in their browser (ipwho.is / ipapi.co / country.is — nothing is sent
   to us), preselects it, and offers the country's confirmed-working playlist:
@@ -26,13 +26,13 @@ server, no build step — published with GitHub Pages.
   to. The page also re-fetches `docs/data/changelog.json` from the repository
   and picks up entries added after the page was deployed.
 
-## Current stable: 1.1.28
+## Current stable: 1.1.29
 
-1.1.28 files the GitHub issue from the player itself, deduplicates one issue per feed, and closes it once a published feed plays again. A frozen live feed is re-opened at the live edge, WGAL now publishes its clean signed station feed first, and the priority hunt re-verified 14 links. Full notes: [`release-notes-1.1.28.md`](../release-notes-1.1.28.md).
+1.1.29 makes the full-screen channel card on demand: it is shown when a channel opens, hides itself after ten seconds so it stops covering the picture, and comes back on any remote key or the new **ⓘ Info** button. The card also names the channel number and the programme that follows. Only the Android full-screen player changed. Full notes: [`release-notes-1.1.29.md`](../release-notes-1.1.29.md).
 
-It installs in place over every earlier build: Android `101270000` is above
+It installs in place over every earlier build: Android `101290000` is above
 every released versionCode, and the Mac DMG replaces the old copy. Builds from
-1.1.0 on (and every 1.0.4–1.0.9 build through their own updater) find 1.1.27 in
+1.1.0 on (and every 1.0.4–1.0.9 build through their own updater) find 1.1.29 in
 **Settings → App updates**; the downloaded installer is checksum-verified before
 it is opened.
 

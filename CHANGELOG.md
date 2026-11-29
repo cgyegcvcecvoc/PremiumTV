@@ -10,6 +10,15 @@ This GitHub file is the short index. The detailed Doc and the append-only [`play
 > [Atom feed](https://cgyegcvcecvoc.github.io/PremiumTV/data/feed.xml) show it.
 > If the site does not show a change, the generator was not re-run.
 
+## 2026-11-29 — Version 1.1.29: Player info on demand
+
+- **The full-screen channel card no longer owns the screen.** Android's player composed the channel name, server, programme and description for the whole session, so it covered score bugs and other on-screen graphics and could not be dismissed — the same complaint 1.1.4 answered for the bottom buttons. It now appears when a channel opens, hides itself after ten seconds, and leaves the picture alone.
+- **The card was unreachable once it was gone.** Nothing in the playing screen could call it back, so the only way to read it again was to close the channel and reopen it (or dock the side player). A new **ⓘ Info** button in the top-right control row shows and hides it at any time, and any remote key press reopens it and restarts the ten-second timer. A feed switch, an audio change or an error still reopens it — and those notices are never hidden with it.
+- **The card now carries what the other clients already show.** It names the channel number exactly as the remote's quick tune accepts it (`CH 12 · Sports`) and adds the programme that follows (`Next · … · 9:00 PM`), which the macOS player has shown under the picture since 1.0.5 and the Android card never did.
+- **Only the Android full-screen player changed.** The docked side panel, the error card, the transport and the macOS and web players keep their layouts; the card is a separate `ChannelInfoCard` composable, so hiding it can never hide a failure message or a control. `tests/test_release_1129.py` pins the timer, both recall paths and that split.
+- **1.1.28 was re-verified before this cut.** `python -m unittest discover -s tests` (906 tests), `node --test test/*.test.js` in `macos/app` (173) and `node --test test/*.test.cjs` in `web` (48) pass, and `python scripts/version_sync.py --check` is clean on the 1.1.28 tree.
+- **Released as 1.1.29** (Android `versionCode 101290000`, macOS `1.1.29`).
+
 ## 2026-11-29 — Version 1.1.28: One-click reports, steadier feeds
 
 - **Report problem files the issue itself.** The error card no longer opens a prefilled GitHub page. Android, macOS and the web player POST the channel, category, server position, feed URL, player message, app version and platform to the deployed report worker, which creates the GitHub issue with a repository token held server-side. Nothing is sent unless the viewer presses the button, and no GitHub account, tab or Submit press is involved. The endpoint, its secret and its limits are in [`report/README.md`](report/README.md).
