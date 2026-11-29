@@ -614,48 +614,34 @@ def channel_card_marker(texts, nodes):
     return next((text for text in texts if text.startswith(CARD_HINT)), None)
 
 
-def focused_label(nodes):
-    """The label of the button the remote's focus is on.
+def reach_transport_row():
+    """Puts the remote's focus on the row's Play/Pause, proved by pausing.
 
-    uiautomator writes one pre-order list, so a focused view is followed by its
-    own children: read their text up to the next focusable view. Compose puts a
-    button's label in a child TextView, which is why the focused node itself is
-    usually empty.
-    """
-    for index, node in enumerate(nodes):
-        if node.get("focused") != "true":
-            continue
-        own = (node.get("text") or "").strip()
-        if own:
-            return own
-        for child in nodes[index + 1:]:
-            if child.get("focusable") == "true":
-                break
-            text = (child.get("text") or "").strip()
-            if text:
-                return text
-    return ""
-
-
-def focus_with_remote(label, rows=3, steps=6):
-    """Walks the remote's focus onto a control, the way a viewer does.
-
-    The gate used to reach every button by tapping its centre, which never
+    The gate used to reach every control by tapping its centre, which never
     travels the key path through PlayerScreen's preview handler - exactly where
     1.1.31's ⓘ Info defect lived, because a remote's OK reaches that handler
-    before the focused button's action. Down enters a control row and right
-    walks it; the row repeats if the focus wraps.
+    before the focused button's action.
+
+    uiautomator does not report Compose's input focus (it keeps naming the
+    player surface), so the walk is proved by its effect instead: UP and DOWN
+    are the two ways out of the picture, LEFT clamps at the row's first control
+    - Play/Pause on a live channel - and OK there pauses the stream. The label
+    is the evidence: a press that changes nothing has not reached the row.
     """
-    for row in range(1, rows + 1):
-        key("KEYCODE_DPAD_DOWN")
-        for step in range(steps):
-            _, nodes = require_ui(f"the remote's focus looking for '{label}'")
-            found = focused_label(nodes)
-            if found == label:
-                progress(f"remote focus reached '{label}' (row {row}, press {step + 1})")
-                return True
-            key("KEYCODE_DPAD_RIGHT")
-        progress(f"row {row} did not hold '{label}' (focus was on '{found}')")
+    pauses = lambda texts, nodes: "▶ Play" in texts or None  # noqa: E731
+    resumes = lambda texts, nodes: "❚❚ Pause" in texts or None  # noqa: E731
+    for direction in ("KEYCODE_DPAD_UP", "KEYCODE_DPAD_DOWN"):
+        key(direction)
+        key("KEYCODE_DPAD_LEFT", 4)
+        key("KEYCODE_DPAD_CENTER")
+        if not poll_ui(pauses, 8, "the transport row"):
+            continue
+        progress(f"remote focus reached Play/Pause via {direction}")
+        key("KEYCODE_DPAD_CENTER")  # resume; the walk continues from Pause
+        if not poll_ui(resumes, 8, "play resuming"):
+            diagnose("the stream did not resume after the focus probe")
+            raise RuntimeError("the stream did not resume after the focus probe")
+        return True
     return False
 
 
@@ -744,11 +730,18 @@ def exercise_channel_card(context):
         raise RuntimeError("the channel card never hid on its own")
     progress(f"channel card hid on its own ({context})")
 
-    if not focus_with_remote(CARD_BUTTON):
-        diagnose(f"the remote's focus never reached '{CARD_BUTTON}' ({context}). "
+    if not reach_transport_row():
+        diagnose(f"the remote's UP/DOWN walk never reached the transport row, so "
+                 f"'{CARD_BUTTON}' could not be focused ({context}). "
                  f"Texts: {sorted(set(texts))[:40]}")
         raise RuntimeError(f"could not focus '{CARD_BUTTON}' with the remote")
-    progress(f"'{CARD_BUTTON}' is focused; pressing the remote's OK")
+
+    # The row reads Play/Pause, [VOD skips], ⓘ Info, Mute, [Audio]: one press
+    # right of the control the probe just proved is the Info button.
+    steps_right = 3 if any(text == "10s ↻" for text in texts) else 1
+    key("KEYCODE_DPAD_RIGHT", steps_right)
+    progress(f"'{CARD_BUTTON}' is focused ({steps_right} press(es) right of Pause); "
+             f"pressing the remote's OK")
 
     # Every key press above recalled the card, so wait out most of its window
     # before the OK: on the 1.1.29 clock that press hides the card almost
@@ -756,10 +749,17 @@ def exercise_channel_card(context):
     time.sleep(CARD_HIDE_SECONDS - 2)
     key("KEYCODE_DPAD_CENTER")
     _, nodes = require_ui(f"the card after OK on '{CARD_BUTTON}' ({context})")
-    if not channel_card_marker(texts_of(nodes), nodes):
+    after = texts_of(nodes)
+    if not channel_card_marker(after, nodes):
         diagnose(f"OK on '{CARD_BUTTON}' did not show the channel card ({context}): the "
                  f"button toggled it off again")
         raise RuntimeError("the ⓘ Info button hid the channel card")
+    if "▶ Play" in after or any(text.startswith("🔇") for text in after):
+        # The OK paused or muted instead: the walk was one control off, and the
+        # card below is up from the key press rather than from the button.
+        diagnose(f"OK landed on another transport control, not '{CARD_BUTTON}' "
+                 f"({context})")
+        raise RuntimeError(f"OK did not reach '{CARD_BUTTON}'")
     progress(f"'ⓘ Info' showed the card with the remote's OK ({context})")
 
     time.sleep(CARD_RESTART_MARGIN_SECONDS)

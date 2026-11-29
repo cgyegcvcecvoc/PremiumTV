@@ -52,14 +52,16 @@ class ChannelCardGateTests(unittest.TestCase):
         self.progress: list[str] = []
         self.polled: list[str] = []
 
+        def press(code, times=1):
+            self.presses.extend([code] * times)
+
         patches = [
-            mock.patch.object(self.gate, "key", side_effect=self.presses.append),
+            mock.patch.object(self.gate, "key", side_effect=press),
             mock.patch.object(self.gate.time, "sleep", side_effect=self.sleeps.append),
             mock.patch.object(self.gate, "screenshot", side_effect=self.screenshots.append),
             mock.patch.object(self.gate, "progress", side_effect=self.progress.append),
             mock.patch.object(self.gate, "diagnose", side_effect=self.diagnosed.append),
             mock.patch.object(self.gate, "poll_ui", side_effect=self._poll),
-            mock.patch.object(self.gate, "focus_with_remote", return_value=True),
         ]
         for patch in patches:
             patch.start()
@@ -67,7 +69,16 @@ class ChannelCardGateTests(unittest.TestCase):
 
     def _poll(self, check, seconds, label=""):
         self.polled.append(label)
-        return ["the card is gone"]
+        return [label or "seen"]
+
+    WALK_TO_INFO = [
+        "KEYCODE_DPAD_UP",
+        "KEYCODE_DPAD_LEFT", "KEYCODE_DPAD_LEFT", "KEYCODE_DPAD_LEFT", "KEYCODE_DPAD_LEFT",
+        "KEYCODE_DPAD_CENTER",   # pauses: proof the focus reached Play/Pause
+        "KEYCODE_DPAD_CENTER",   # resumes
+        "KEYCODE_DPAD_RIGHT",    # ⓘ Info is the next control
+        "KEYCODE_DPAD_CENTER",   # the remote's OK on the Info button
+    ]
 
     def device(self, *dumps):
         return mock.patch.object(self.gate, "require_ui",
@@ -77,12 +88,14 @@ class ChannelCardGateTests(unittest.TestCase):
         with self.device(PLAYING, WITH_CARD, WITH_CARD):
             self.gate.exercise_channel_card("channel 'ACC'")
 
-        self.assertEqual(self.presses, ["KEYCODE_DPAD_CENTER"],
-                         "the card must be recalled with the remote's OK, not a tap")
+        self.assertEqual(self.presses, self.WALK_TO_INFO,
+                         "the card must be recalled with the remote's OK on ⓘ Info")
         self.assertIn(self.gate.CARD_HIDE_SECONDS - 2, self.sleeps,
                       "the OK must come near the old deadline to prove the restart")
         self.assertIn(self.gate.CARD_RESTART_MARGIN_SECONDS, self.sleeps)
-        self.assertEqual(len(self.polled), 2, "watch it hide once, then hide again")
+        self.assertEqual(self.polled,
+                         ["the card auto-hiding", "the transport row", "play resuming",
+                          "the recalled card hiding again"])
         self.assertIn("android-player-info.png", self.screenshots)
         self.assertEqual(self.diagnosed, [])
         self.assertTrue(any(line.startswith("CARD PASS") for line in self.progress))
@@ -94,12 +107,39 @@ class ChannelCardGateTests(unittest.TestCase):
         self.assertTrue(any("toggled it off" in line for line in self.diagnosed),
                         self.diagnosed)
 
+    def test_an_ok_that_lands_on_another_control_fails_the_gate(self):
+        # Paused instead of recalled: the walk was one control off, and the card
+        # would be up from the key press rather than from the button.
+        paused = WITH_CARD[:] + [node("▶ Play", focusable="true")]
+        with self.device(PLAYING, paused):
+            with self.assertRaises(RuntimeError):
+                self.gate.exercise_channel_card("channel 'ACC'")
+        self.assertTrue(any("another transport control" in line for line in self.diagnosed),
+                        self.diagnosed)
+
     def test_a_card_that_loses_its_ten_seconds_fails_the_gate(self):
         with self.device(PLAYING, WITH_CARD, PLAYING):  # recalled, then gone early
             with self.assertRaises(RuntimeError):
                 self.gate.exercise_channel_card("channel 'ACC'")
         self.assertTrue(any("did not restart" in line for line in self.diagnosed),
                         self.diagnosed)
+
+    def test_up_is_tried_before_down_when_the_row_does_not_take_the_focus(self):
+        gate_polls = iter([["hidden"], None, ["seen"], ["seen"], ["seen"]])
+        with mock.patch.object(self.gate, "poll_ui", side_effect=lambda *a, **k: next(gate_polls)):
+            with self.device(PLAYING, WITH_CARD, WITH_CARD):
+                self.gate.exercise_channel_card("channel 'ACC'")
+        self.assertEqual(self.presses, [
+            "KEYCODE_DPAD_UP",
+            "KEYCODE_DPAD_LEFT", "KEYCODE_DPAD_LEFT", "KEYCODE_DPAD_LEFT", "KEYCODE_DPAD_LEFT",
+            "KEYCODE_DPAD_CENTER",
+            "KEYCODE_DPAD_DOWN",
+            "KEYCODE_DPAD_LEFT", "KEYCODE_DPAD_LEFT", "KEYCODE_DPAD_LEFT", "KEYCODE_DPAD_LEFT",
+            "KEYCODE_DPAD_CENTER",
+            "KEYCODE_DPAD_CENTER",
+            "KEYCODE_DPAD_RIGHT",
+            "KEYCODE_DPAD_CENTER",
+        ])
 
     def test_a_dead_channel_skips_the_clock_instead_of_failing(self):
         with self.device(DEAD_STREAM):
@@ -109,33 +149,30 @@ class ChannelCardGateTests(unittest.TestCase):
         self.assertTrue(any("skipped" in line for line in self.progress))
 
 
-class RemoteFocusTests(unittest.TestCase):
-    def setUp(self):
-        self.gate = load_gate()
-
-    def test_the_focused_button_is_read_from_its_label_child(self):
-        # Compose focuses the clickable view; its label is the child TextView.
-        nodes = [node(focused="true", focusable="true"),
-                 node("ⓘ Info"),
-                 node(focusable="true")]
-        self.assertEqual(self.gate.focused_label(nodes), "ⓘ Info")
-
-    def test_nothing_focused_is_an_empty_label(self):
-        self.assertEqual(self.gate.focused_label([node("ⓘ Info")]), "")
-
-    def test_the_walk_enters_a_row_and_steps_right_until_the_button(self):
-        dumps = [
-            [node(focused="true", focusable="true"), node("❚❚ Pause"), node(focusable="true")],
-            [node(focusable="true"), node(focused="true", focusable="true"),
-             node("ⓘ Info"), node(focusable="true")],
-        ]
+class TransportWalkTests(unittest.TestCase):
+    def test_the_walk_proves_the_row_by_pausing(self):
+        gate = load_gate()
         presses: list[str] = []
-        with mock.patch.object(self.gate, "key", side_effect=presses.append), \
-                mock.patch.object(self.gate, "progress"), \
-                mock.patch.object(self.gate, "require_ui",
-                                  side_effect=[("", nodes) for nodes in dumps]):
-            self.assertTrue(self.gate.focus_with_remote("ⓘ Info"))
-        self.assertEqual(presses, ["KEYCODE_DPAD_DOWN", "KEYCODE_DPAD_RIGHT"])
+        polls: list[str] = []
+
+        def press(code, times=1):
+            presses.extend([code] * times)
+
+        with mock.patch.object(gate, "key", side_effect=press), \
+                mock.patch.object(gate, "progress"), \
+                mock.patch.object(gate, "poll_ui",
+                                  side_effect=lambda check, seconds, label="": polls.append(label) or ["ok"]):
+            self.assertTrue(gate.reach_transport_row())
+        self.assertEqual(presses[:6], ["KEYCODE_DPAD_UP"] +
+                         ["KEYCODE_DPAD_LEFT"] * 4 + ["KEYCODE_DPAD_CENTER"])
+        self.assertEqual(polls, ["the transport row", "play resuming"])
+
+    def test_the_walk_fails_when_neither_direction_reaches_the_row(self):
+        gate = load_gate()
+        with mock.patch.object(gate, "key"), \
+                mock.patch.object(gate, "progress"), \
+                mock.patch.object(gate, "poll_ui", return_value=None):
+            self.assertFalse(gate.reach_transport_row())
 
 
 class GateWiringTests(unittest.TestCase):
@@ -148,6 +185,7 @@ class GateWiringTests(unittest.TestCase):
                         body.index("tucking it back"))
         card = gate.split("def exercise_channel_card(", 1)[1].split("\ndef ", 1)[0]
         self.assertIn('key("KEYCODE_DPAD_CENTER")', card)
+        self.assertIn("reach_transport_row()", card)
         self.assertIn("channel_card_marker", card)
 
     def test_the_card_marker_matches_the_card_only(self):
