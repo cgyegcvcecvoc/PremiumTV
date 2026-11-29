@@ -1,11 +1,16 @@
-2026-11-29 16:14:46.761 PremiumTV Helper[5234:19097] XPC error for connection com.apple.backupd.sandbox.xpc: Connection invalid
-2026-11-29 16:14:46.761 PremiumTV Helper[5234:19096] XPC error for connection com.apple.backupd.sandbox.xpc: Connection invalid
-2026-11-29 16:14:46.782 PremiumTV Helper[5234:19096] XPC error for connection com.apple.backupd.sandbox.xpc: Connection invalid
-2026-11-29 16:14:46.831 PremiumTV Helper[5234:19092] XPC error for connection com.apple.backupd.sandbox.xpc: Connection invalid
-2026-11-29 16:14:46.834 PremiumTV Helper[5234:19092] XPC error for connection com.apple.backupd.sandbox.xpc: Connection invalid
-2026-11-29 16:14:46.836 PremiumTV Helper[5234:19092] XPC error for connection com.apple.backupd.sandbox.xpc: Connection invalid
+2026-11-29 15:36:10.483 PremiumTV Helper[6273:20829] XPC error for connection com.apple.backupd.sandbox.xpc: Connection invalid
+2026-11-29 15:36:10.483 PremiumTV Helper[6273:20830] XPC error for connection com.apple.backupd.sandbox.xpc: Connection invalid
+2026-11-29 15:36:10.483 PremiumTV Helper[6273:20825] XPC error for connection com.apple.backupd.sandbox.xpc: Connection invalid
+2026-11-29 15:36:10.505 PremiumTV Helper[6273:20829] XPC error for connection com.apple.backupd.sandbox.xpc: Connection invalid
+2026-11-29 15:36:10.505 PremiumTV Helper[6273:20825] XPC error for connection com.apple.backupd.sandbox.xpc: Connection invalid
+2026-11-29 15:36:10.511 PremiumTV Helper[6273:20825] XPC error for connection com.apple.backupd.sandbox.xpc: Connection invalid
 PLAYER SMOKE: clicking the first channel card
 PLAYER SMOKE: player open for '30A Golf Kingdom (720p)', letting the stream machinery run
 PLAYER SMOKE: settled state {"hidden":false,"spinning":true,"errorShown":false,"errorText":"","readyState":0,"rendererAlive":true}; walking the side player
-PLAYER SMOKE PASS: opened '30A Golf Kingdom (720p)', stream machinery sane, side-player flip and close all survived
-PACKAGED SMOKE PASS: 3831 channels, bridge, players, refresh, reset and the guide list
+PLAYER SMOKE STATE AT FAILURE: {"playerHidden":false,"name":"30A Golf Kingdom (720p)","spinner":true,"error":false,"mini":false,"cards":240}
+Error: renderer did not answer within 30s: !document.getElementById('player').classList.contains('mini')
+    at /Users/runner/work/PremiumTV/PremiumTV/macos/app/dist/mac/PremiumTV.app/Contents/Resources/app.asar/src/main/smoke-test.js:23:15
+    at async waitFor (/Users/runner/work/PremiumTV/PremiumTV/macos/app/dist/mac/PremiumTV.app/Contents/Resources/app.asar/src/main/smoke-test.js:30:11)
+    at async checkPlayer (/Users/runner/work/PremiumTV/PremiumTV/macos/app/dist/mac/PremiumTV.app/Contents/Resources/app.asar/src/main/smoke-test.js:130:3)
+    at async smokeTest (/Users/runner/work/PremiumTV/PremiumTV/macos/app/dist/mac/PremiumTV.app/Contents/Resources/app.asar/src/main/smoke-test.js:71:5)
+    at async /Users/runner/work/PremiumTV/PremiumTV/macos/app/dist/mac/PremiumTV.app/Contents/Resources/app.asar/src/main/main.js:229:9
