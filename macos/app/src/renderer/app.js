@@ -201,6 +201,37 @@
   let deadFeeds = health ? health.load(window.localStorage) : new Set();
   // Bounded in-place reconnects already spent on each feed (web shares this).
   let feedRetries = new Map();
+  // Structured playback context for the report button, tracked per feed. A
+  // reconnect re-enters the player and resets its own counters, so keep the
+  // maximum here across in-place retries as well.
+  let reportContext = {
+    sourceUrl: "",
+    faultKind: "unknown",
+    playedSeconds: 0,
+    stallCount: 0,
+    recoveryPath: "direct",
+  };
+  function reportStep(step) {
+    const steps = String(reportContext.recoveryPath || "direct").split("+").filter(Boolean);
+    if (steps[steps.length - 1] !== step) steps.push(step);
+    reportContext.recoveryPath = steps.join("+");
+  }
+  function rememberPlayerContext() {
+    const context = window.PremiumPlayer.playbackContext
+      ? window.PremiumPlayer.playbackContext()
+      : {};
+    reportContext.playedSeconds = Math.max(
+      reportContext.playedSeconds,
+      Number(context.playedSeconds) || 0,
+    );
+    reportContext.stallCount = Math.max(
+      reportContext.stallCount,
+      Number(context.stallCount) || 0,
+    );
+    if (context.faultKind && context.faultKind !== "transient") {
+      reportContext.faultKind = context.faultKind;
+    }
+  }
   // 1.1.7 local channels: the viewer's area (location, ZIP, state or country),
   // stored on this machine and matched against the bundled station directory.
   const local = window.PremiumLocalChannels;
@@ -2341,6 +2372,13 @@
       : list;
     playQueueIndex = Math.max(0, playQueue.findIndex((item) => item.url === channel.url));
     feedRetries = new Map();
+    reportContext = {
+      sourceUrl: channel.url,
+      faultKind: "unknown",
+      playedSeconds: 0,
+      stallCount: 0,
+      recoveryPath: playQueueIndex > 0 ? "server" : "direct",
+    };
     audioSilentHopUsed = false;
     vodResumeAppliedForId = '';
     if (els.playerAudioBadge) els.playerAudioBadge.hidden = true;
@@ -2444,6 +2482,18 @@
   async function playCurrentServer(displayName) {
     const channel = playQueue[playQueueIndex];
     if (!channel) return;
+    if (reportContext.sourceUrl !== channel.url) {
+      // A server walk keeps the session's stall count; the fault kind and
+      // played time describe the feed now on screen.
+      const stalls = reportContext.stallCount;
+      reportContext = {
+        sourceUrl: channel.url,
+        faultKind: "unknown",
+        playedSeconds: 0,
+        stallCount: stalls,
+        recoveryPath: playQueueIndex > 0 ? "server" : "direct",
+      };
+    }
     // A fresh play() of this feed (manual switch, reopen) starts with a fresh
     // reconnect budget; player.retry() does not pass through here.
     feedRetries.delete(channel.url);
@@ -2475,12 +2525,22 @@
         // A dropped segment or slow CDN edge gets a bounded reconnect on the
         // same feed before this channel's backup server is spent. Permanent
         // faults (404, DRM, unsupported format) walk on immediately.
+        rememberPlayerContext();
+        reportContext.faultKind = !fault || fault === "stall"
+          ? "stall"
+          : recovery
+            ? recovery.classifyFault(fault)
+            : "transient";
+        if (reportContext.faultKind === "stall") {
+          reportContext.stallCount = Math.max(1, reportContext.stallCount);
+        }
         const used = feedRetries.get(channel.url) || 0;
         const decision = recovery
           ? recovery.decideRecovery(recovery.classifyFault(fault), used, playQueueIndex > 0)
           : { retryInPlace: false, notice: '' };
         if (decision.retryInPlace) {
           feedRetries.set(channel.url, used + 1);
+          reportStep("retry");
           els.statusText.textContent = decision.notice || 'Reconnecting to this feed…';
           window.PremiumPlayer.retry();
           return;
@@ -2645,12 +2705,17 @@
       button.disabled = true;
       button.textContent = 'Sending…';
       try {
+        rememberPlayerContext();
         const result = await window.PremiumReport.submit({
           channel: channel.name,
           group: channel.group,
           url: channel.embed || channel.url || '',
           serverIndex: playQueueIndex,
           serverCount: playQueue.length,
+          faultKind: reportContext.faultKind,
+          playedSeconds: reportContext.playedSeconds,
+          stallCount: reportContext.stallCount,
+          recoveryPath: reportContext.recoveryPath,
           error: els.playerErrorText ? els.playerErrorText.textContent : '',
           appVersion: `PremiumTV macOS ${(appInfo && appInfo.version) || 'unknown'}`,
           platform: `${navigator.platform || 'macOS'} · ${navigator.userAgent || ''}`,

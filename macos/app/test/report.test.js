@@ -34,6 +34,39 @@ test('a report payload names the channel, the feed and the player message', () =
   assert.equal(body.error, 'HTTP 403 from the media segment');
   assert.equal(body.appVersion, 'Android 1.1.24');
   assert.equal(body.platform, 'Android 14');
+  assert.equal(body.faultKind, 'unknown');
+  assert.equal(body.playedSeconds, 0);
+  assert.equal(body.stallCount, 0);
+});
+
+test('a report carries structured playback context', () => {
+  const report = loadReport();
+  const body = report.payload({
+    channel: 'Big Ten Network',
+    faultKind: 'STALL',
+    playedSeconds: 901.9,
+    stallCount: 4,
+    recoveryPath: 'direct+retry',
+  });
+  assert.equal(body.faultKind, 'stall');
+  assert.equal(body.playedSeconds, 901);
+  assert.equal(body.stallCount, 4);
+  assert.equal(body.recoveryPath, 'direct+retry');
+});
+
+test('structured playback context is bounded before it leaves the app', () => {
+  const report = loadReport();
+  const body = report.payload({
+    channel: 'C',
+    faultKind: 'x'.repeat(40),
+    playedSeconds: -12,
+    stallCount: 10000,
+    recoveryPath: 'r'.repeat(400),
+  });
+  assert.ok(body.faultKind.length <= 24);
+  assert.equal(body.playedSeconds, 0);
+  assert.equal(body.stallCount, 9999);
+  assert.ok(body.recoveryPath.length <= 160);
 });
 
 test('a report payload bounds fields and strips control characters', () => {

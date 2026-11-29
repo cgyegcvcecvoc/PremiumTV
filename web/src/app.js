@@ -20,6 +20,41 @@
   let attempted = new Set();
   // Bounded in-place reconnects spent on each feed (shared policy with macOS).
   let feedRetries = new Map();
+  // Structured playback context sent with a report. It follows the current
+  // feed, not the whole channel: when the server walk moves on, the old feed's
+  // fault and stall count must not describe the new one.
+  let reportContext = null;
+  let pendingRecoveryPath = "";
+  function newReportContext(sourceUrl, recoveryPath) {
+    return {
+      sourceUrl: sourceUrl || "",
+      faultKind: "unknown",
+      playedSeconds: 0,
+      stallCount: 0,
+      recoveryPath: recoveryPath || "direct",
+    };
+  }
+  function addRecoveryStep(step, pathOnly) {
+    if (!reportContext) return;
+    const steps = String(reportContext.recoveryPath || "direct").split("+").filter(Boolean);
+    if (pathOnly) {
+      reportContext.recoveryPath = pathOnly;
+      return;
+    }
+    if (steps[steps.length - 1] !== step) steps.push(step);
+    reportContext.recoveryPath = steps.join("+");
+  }
+  function rememberPlayback(info) {
+    if (!reportContext) return;
+    if (info && info.stall) {
+      reportContext.stallCount = Math.max(reportContext.stallCount, Number(info.stallCount) || 0);
+      reportContext.faultKind = "stall";
+    }
+    const at = Number(player.element && player.element.currentTime);
+    if (Number.isFinite(at) && at > reportContext.playedSeconds) {
+      reportContext.playedSeconds = Math.floor(at);
+    }
+  }
   // The same market-aware local-channel logic the native apps use, copied in
   // unchanged at build time (shared/local-channels.js).
   const local = window.PremiumLocalChannels;
@@ -832,6 +867,8 @@
     attempted = new Set();
     feedRetries = new Map();
     relayRescues = 0;
+    reportContext = newReportContext(channel.url);
+    pendingRecoveryPath = "";
     $("player").hidden = false;
     $("player-error").hidden = true;
     document.body.classList.add("has-mini-player");
@@ -917,6 +954,17 @@
     if (!queue.length) return;
     const source = queue[serverIndex];
     current = source;
+    if (!reportContext || reportContext.sourceUrl !== source.url) {
+      // A server walk keeps the session's stall count; the fault kind and
+      // played time describe the feed now on screen.
+      const stalls = reportContext ? reportContext.stallCount : 0;
+      reportContext = newReportContext(source.url, pendingRecoveryPath || "direct");
+      reportContext.stallCount = stalls;
+      pendingRecoveryPath = "";
+    } else if (pendingRecoveryPath) {
+      reportContext.recoveryPath = pendingRecoveryPath;
+      pendingRecoveryPath = "";
+    }
     const serial = ++playerSerial;
     lastProgressSave = 0;
     $("player-error").hidden = true;
@@ -968,7 +1016,12 @@
     }
     if (serial !== playerSerial) return;
     if (via === "direct") attempted.add(directKey);
-    if (via === "relay") relayRescues += 1;
+    if (via === "relay") {
+      relayRescues += 1;
+      // Direct then relay is a recovery path; a feed that can only play through
+      // the relay from the first attempt is simply "relay".
+      addRecoveryStep("relay", attempted.has(directKey) ? "" : "relay");
+    }
     // Say which of the three situations this is. The relay note must be visible
     // even for an otherwise unremarkable HTTPS feed, because the relay may have
     // been the rescue for a direct attempt that failed.
@@ -986,6 +1039,14 @@
     player.play(playUrl, source.url, source, {
       onFatal: (fault) => {
         if (serial !== playerSerial) return; // a callback from a replaced feed
+        reportContext.faultKind = !fault || fault === "stall"
+          ? "stall"
+          : recovery
+            ? recovery.classifyFault(fault)
+            : "transient";
+        if (reportContext.faultKind === "stall") {
+          reportContext.stallCount = Math.max(1, reportContext.stallCount);
+        }
         // A direct attempt that failed is exactly what a relay exists for.
         if (plan.available && via === "direct" && !attempted.has(relayKey)) {
           toast("Direct playback failed. Trying the PremiumTV relay…");
@@ -1001,6 +1062,7 @@
           : { retryInPlace: false, notice: "" };
         if (decision.retryInPlace) {
           feedRetries.set(source.url, used + 1);
+          addRecoveryStep("retry");
           toast(decision.notice || "Reconnecting to this feed…");
           player.retry();
           return;
@@ -1009,6 +1071,7 @@
       },
       onState: (info) => {
         if (serial !== playerSerial) return; // a callback from a replaced feed
+        rememberPlayback(info);
         if (info.started) {
           // Do not clear the retry budget here: a successful reconnect also
           // emits started, and clearing it would retry a feed that freezes
@@ -1031,6 +1094,12 @@
       },
       onProgress: (seconds, duration) => {
         if (serial !== playerSerial) return; // a callback from a replaced feed
+        if (reportContext) {
+          reportContext.playedSeconds = Math.max(
+            reportContext.playedSeconds,
+            Math.floor(Number(seconds) || 0),
+          );
+        }
         if (current && current.vod && Date.now() - lastProgressSave > 4000) {
           S.savePosition(current.id, seconds, duration);
           lastProgressSave = Date.now();
@@ -1063,6 +1132,7 @@
       return;
     }
     serverIndex = P.nextServerIndex(serverIndex, queue.length, 1);
+    pendingRecoveryPath = auto ? "server" : "manual";
     if (auto) toast(`Trying server ${serverIndex + 1} of ${queue.length}…`);
     playServer();
   }
@@ -1204,6 +1274,7 @@
     $("player").hidden = true;
     current = null;
     queue = [];
+    reportContext = null;
     expanded = false;
     document.body.classList.remove("player-expanded", "has-mini-player");
     if (document.fullscreenElement) document.exitFullscreen().catch(() => {});
@@ -1412,18 +1483,21 @@
   $("player-prev").onclick = () => {
     saveCurrentProgress();
     serverIndex = P.nextServerIndex(serverIndex, queue.length, -1);
+    pendingRecoveryPath = "manual";
     playServer();
   };
   $("player-next").onclick = $("player-next-error").onclick = () =>
     advanceServer(false);
   $("player-retry").onclick = () => {
     $("player-error").hidden = true;
+    addRecoveryStep("retry");
     playServer();
   };
   // A report goes straight to the PremiumTV report service, which files the
   // GitHub issue for the viewer. No GitHub tab, no sign-in, no Submit button.
   $("player-report").onclick = async () => {
     if (!current || !window.PremiumReport) return;
+    rememberPlayback();
     const button = $("player-report");
     const label = button.textContent;
     button.disabled = true;
@@ -1435,6 +1509,10 @@
         url: current.embed || current.url || "",
         serverIndex,
         serverCount: queue.length,
+        faultKind: reportContext ? reportContext.faultKind : "unknown",
+        playedSeconds: reportContext ? reportContext.playedSeconds : 0,
+        stallCount: reportContext ? reportContext.stallCount : 0,
+        recoveryPath: reportContext ? reportContext.recoveryPath : "unknown",
         error: $("player-error-text").textContent,
         appVersion:
           "PremiumTV Web " +

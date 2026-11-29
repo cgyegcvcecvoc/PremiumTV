@@ -16,6 +16,10 @@ import java.util.Locale
 object ChannelReport {
     const val REPORT_ENDPOINT = "https://premiumtv-reports-ceecjc.freebuff.site/report"
     private const val MAX_URL = 1200
+    private const val MAX_FAULT = 24
+    private const val MAX_RECOVERY = 160
+    private const val MAX_PLAYED_SECONDS = 86400
+    private const val MAX_STALLS = 9999
 
     /** What the service answered, plus the line the button shows. */
     data class ReportResult(val status: String, val message: String)
@@ -54,6 +58,10 @@ object ChannelReport {
         error: String = "",
         appVersion: String = "unknown build",
         platform: String = "Android",
+        faultKind: String = "unknown",
+        playedSeconds: Int = 0,
+        stallCount: Int = 0,
+        recoveryPath: String = "unknown",
     ): String {
         val fields = listOf(
             "channel" to text(channelName, 120),
@@ -62,11 +70,17 @@ object ChannelReport {
             "error" to text(error, 1000),
             "appVersion" to text(appVersion, 100),
             "platform" to text(platform, 250),
+            // Older report workers ignore these; the intake falls back to the
+            // error text when faultKind is unknown.
+            "faultKind" to text(faultKind.ifBlank { "unknown" }, MAX_FAULT).lowercase(Locale.US),
+            "recoveryPath" to text(recoveryPath.ifBlank { "unknown" }, MAX_RECOVERY),
         )
         val entries = fields.map { (key, value) -> jsonString(key) + ":" + jsonString(value) }
         val body = entries.joinToString(",") +
             ",\"serverIndex\":" + serverIndex.coerceAtLeast(0) +
-            ",\"serverCount\":" + serverCount.coerceAtLeast(1)
+            ",\"serverCount\":" + serverCount.coerceAtLeast(1) +
+            ",\"playedSeconds\":" + playedSeconds.coerceIn(0, MAX_PLAYED_SECONDS) +
+            ",\"stallCount\":" + stallCount.coerceIn(0, MAX_STALLS)
         return "{$body}"
     }
 
@@ -111,6 +125,10 @@ object ChannelReport {
         error: String = "",
         appVersion: String = "unknown build",
         platform: String = "Android",
+        faultKind: String = "unknown",
+        playedSeconds: Int = 0,
+        stallCount: Int = 0,
+        recoveryPath: String = "unknown",
         timeoutMs: Int = 15000,
     ): ReportResult {
         val body = payload(
@@ -122,6 +140,10 @@ object ChannelReport {
             error = error,
             appVersion = appVersion,
             platform = platform,
+            faultKind = faultKind,
+            playedSeconds = playedSeconds,
+            stallCount = stallCount,
+            recoveryPath = recoveryPath,
         )
         val connection = try {
             URL(REPORT_ENDPOINT).openConnection() as HttpURLConnection

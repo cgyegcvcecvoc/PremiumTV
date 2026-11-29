@@ -162,6 +162,16 @@ function loadApp() {
     return Promise.reject(new Error("not found"));
   };
 
+  const reportCalls = [];
+  const report = {
+    submit: async (info) => {
+      reportCalls.push(info);
+      return { status: "created" };
+    },
+    statusMessage: () => "Report sent — thank you.",
+    failureMessage: () => "Could not send the report.",
+  };
+
   const player = {
     element: makeNode("video"),
     calls: [],
@@ -212,6 +222,7 @@ function loadApp() {
     },
     isSecureContext: false,
     PremiumPlayer: player,
+    PremiumReport: report,
     PremiumLiveClock: {
       loadChoice() {
         return "";
@@ -245,7 +256,7 @@ function loadApp() {
     { filename: "app.js" },
   );
 
-  return { document, player, channel };
+  return { document, player, channel, reportCalls };
 }
 
 async function settle() {
@@ -253,6 +264,33 @@ async function settle() {
     await new Promise((resolve) => setImmediate(resolve));
   }
 }
+
+test("a web report carries the current feed's playback context", async () => {
+  const { document, player, channel, reportCalls } = loadApp();
+  await settle();
+  const button = {
+    dataset: { channel: channel.url },
+    hasAttribute() {
+      return false;
+    },
+  };
+  for (const listener of document._listeners.click || []) {
+    listener({ target: { closest: () => button } });
+  }
+  assert.ok(player.handlers, "the app attached player callbacks");
+
+  player.element.currentTime = 42;
+  player.handlers.onProgress(42, 0);
+  player.handlers.onState({ stall: true, stallCount: 2 });
+  player.handlers.onFatal("stall");
+
+  await document.getElementById("player-report").onclick();
+  assert.equal(reportCalls.length, 1, "the report button sent one report");
+  assert.equal(reportCalls[0].faultKind, "stall");
+  assert.equal(reportCalls[0].playedSeconds, 42);
+  assert.equal(reportCalls[0].stallCount, 2);
+  assert.equal(reportCalls[0].recoveryPath, "direct+retry");
+});
 
 test("a reconnect cannot reset the per-feed retry budget", async () => {
   const { document, player, channel } = loadApp();

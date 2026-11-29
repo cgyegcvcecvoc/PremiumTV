@@ -19,6 +19,10 @@
   const MAX_CHANNEL = 120;
   const MAX_GROUP = 80;
   const MAX_ERROR = 1000;
+  const MAX_FAULT = 24;
+  const MAX_RECOVERY = 160;
+  const MAX_PLAYED_SECONDS = 86400;
+  const MAX_STALLS = 9999;
 
   function text(value, limit) {
     const cleaned = String(value == null ? '' : value)
@@ -28,6 +32,11 @@
       .replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f\u007f]/g, '')
       .trim();
     return cleaned.length > limit ? cleaned.slice(0, Math.max(0, limit - 1)) + '…' : cleaned;
+  }
+
+  function count(value, maximum) {
+    const number = Number(value);
+    return Number.isFinite(number) ? Math.min(maximum, Math.max(0, Math.floor(number))) : 0;
   }
 
   /** The JSON body the report service expects. */
@@ -42,6 +51,12 @@
       platform: text(details.platform, 250),
       serverIndex: Number(details.serverIndex) || 0,
       serverCount: Number(details.serverCount) || 1,
+      // Structured playback context. Older workers ignore these fields; the
+      // intake still falls back to the error text when faultKind is unknown.
+      faultKind: text(details.faultKind || 'unknown', MAX_FAULT).toLowerCase(),
+      playedSeconds: count(details.playedSeconds, MAX_PLAYED_SECONDS),
+      stallCount: count(details.stallCount, MAX_STALLS),
+      recoveryPath: text(details.recoveryPath || 'unknown', MAX_RECOVERY),
     };
   }
 

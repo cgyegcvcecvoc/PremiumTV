@@ -33,6 +33,7 @@
   let started = false,
     manualPaused = false,
     mediaRecoveries = 0,
+    stallCount = 0,
     triedAudio = new Set();
   let currentStrategy = "",
       pendingGesture = false;
@@ -96,7 +97,9 @@
       }
       if (!lastMediaAt) lastMediaAt = now;
       if (now - lastMediaAt >= 12000) {
-        lastFault = "transient";
+        stallCount += 1;
+        lastFault = "stall";
+        emit({ stall: true, stallCount });
         nextStrategy();
         return;
       }
@@ -229,7 +232,16 @@
         !pendingGesture &&
         (!started || (video.readyState < 3 && !video.paused))
       ) {
-        lastFault = "transient"; // a stall is a dropped connection, not a dead feed
+        // A feed that had already played and then stopped advancing is a
+        // stall; it is still transient for recovery, but the report should
+        // carry the distinction. Initial-load failures stay transient.
+        if (started) {
+          stallCount += 1;
+          lastFault = "stall";
+          emit({ stall: true, stallCount });
+        } else {
+          lastFault = "transient";
+        }
         nextStrategy();
       }
     }, channel && !channel.vod ? 12000 : 20000);
@@ -539,6 +551,7 @@
       manualPaused = false;
       pendingGesture = false;
       mediaRecoveries = 0;
+      stallCount = 0;
       triedAudio = new Set();
       attempt = 0;
       strategies = plan(hint, appleDevice(), nativeHls(), mse());
@@ -563,6 +576,7 @@
       started = false;
       manualPaused = false;
       pendingGesture = false;
+      stallCount = 0;
       fatalHandler = stateHandler = progressHandler = null;
       lastHandlers = null;
       lastFault = "transient";

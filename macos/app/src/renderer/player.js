@@ -52,6 +52,8 @@ window.PremiumPlayer = (function () {
   let stallTime = 0;
   let stallAt = 0;
   let stallRecoveries = 0;
+  let playedSeconds = 0;
+  let preservingPlayedSeconds = false;
   let triedAudioTracks = new Set();
   let triedAltLevel = false;
   let silentReported = false;
@@ -459,10 +461,11 @@ window.PremiumPlayer = (function () {
       // then hand the channel to its next server (or show the honest error).
       stallRecoveries += 1;
       if (stallRecoveries > 3) {
+        lastFault = 'stall';
         if (onFatal) {
           const handler = onFatal;
           onFatal = null;
-          handler('transient');
+          handler('stall');
         } else {
           showError('The stream stopped and could not be reconnected.');
         }
@@ -601,6 +604,10 @@ window.PremiumPlayer = (function () {
     armPlaybackTimer(sessionCounter);
   });
   video.addEventListener('volumechange', () => emitAudioState());
+  video.addEventListener('timeupdate', () => {
+    const at = Number(video.currentTime);
+    if (Number.isFinite(at) && at > playedSeconds) playedSeconds = at;
+  });
   video.addEventListener('error', () => {
     if (hls || mpegtsPlayer) return; // those players report their own errors
     lastFault = classifyFault(video.error || { message: 'media element error' });
@@ -618,6 +625,7 @@ window.PremiumPlayer = (function () {
       teardown();
       sessionCounter += 1;
       stallRecoveries = 0;
+      if (!preservingPlayedSeconds) playedSeconds = 0;
       triedAudioTracks = new Set();
       triedAltLevel = false;
       silentReported = false;
@@ -652,6 +660,7 @@ window.PremiumPlayer = (function () {
       triedAltLevel = false;
       silentReported = false;
       stallRecoveries = 0;
+      playedSeconds = 0;
       onFatal = null;
       lastHandlers = {};
       lastFault = 'transient';
@@ -663,7 +672,15 @@ window.PremiumPlayer = (function () {
     retry() {
       // Re-enter play() with the original handlers: a bounded reconnect must
       // still be able to hand the channel to its next server if it fails again.
-      if (currentUrl) this.play(currentUrl, sourceHint, lastHandlers || {});
+      // Keep the played-time high-water mark across the reconnect; a report
+      // after a recovered stall should include the earlier watching time.
+      if (!currentUrl) return;
+      preservingPlayedSeconds = true;
+      try {
+        this.play(currentUrl, sourceHint, lastHandlers || {});
+      } finally {
+        preservingPlayedSeconds = false;
+      }
     },
 
     /** Show the final error card; the app calls this when its server list ran out. */
@@ -750,6 +767,20 @@ window.PremiumPlayer = (function () {
     },
 
     isAudioCodecSupported,
+
+    /**
+     * Structured playback context for a report: what failed, how long this
+     * feed played and how many times the stall watchdog had to reconnect it.
+     */
+    playbackContext() {
+      const at = Number(video.currentTime);
+      if (Number.isFinite(at) && at > playedSeconds) playedSeconds = at;
+      return {
+        faultKind: lastFault === 'stall' ? 'stall' : lastFault,
+        playedSeconds: Math.max(0, Math.floor(playedSeconds)),
+        stallCount: stallRecoveries,
+      };
+    },
 
     get element() {
       return video;

@@ -16,7 +16,10 @@ and the worker creates the issue with the repository's own token.
 ## What one report does
 
 1. The app sends one JSON body: channel, category, stream URL, server position
-   (`2 of 3`), the player's own message, app version, platform.
+   (`2 of 3`), the player's own message, app version, platform, and structured
+   playback context (`faultKind`, `playedSeconds`, `stallCount`,
+   `recoveryPath`). Older clients omit the context; the intake then falls back
+   to the message text.
 2. The worker fingerprints the report by **channel + feed host and path**.
    Rotating query strings (tokens, ad ids) do not create a new problem, and
    they are dropped from the public issue: only the scheme, host and path are
@@ -33,15 +36,28 @@ and the worker creates the issue with the repository's own token.
    and a hidden machine-readable block.
 
 The intake job reads that block, looks the channel up in the **published**
-playlist, deep-probes every feed (HLS variant plus a real media segment) and:
+playlist, deep-probes its feeds (HLS variant plus a real media segment) and:
 
 - closes the issue with `verified-working` when a published feed plays, and
   removes a stale `needs-source`;
+- keeps a browser, geo, codec or DRM report open even when a published feed
+  plays in the GitHub runner: the runner is not the viewer's browser, region,
+  codec set or DRM environment;
 - labels it `needs-source` (removing a stale `verified-working`) and leaves it
   open when none does, so the next scrape or channel hunt can fill the gap.
 
+Each run examines the newest open reports first, up to `--limit` (50 by
+default). A report is deferred without changing its labels when it has more
+feeds than `--max-feeds` (8) or when the run reaches `--max-probes` (120) or
+`--time-budget` (600 seconds) of deep probes. Deferring is deliberate: an
+unchecked feed could still be the working one, so it must not be marked
+`needs-source`. The workflow reports the deferred count in its summary.
+
 A report that says the feed **stops mid-session** ("after ten minutes", a
-freeze, a timeout) is only closed by a *different* published feed that plays.
+freeze, a timeout, or a structured `stall`/non-zero `stallCount`) is only
+closed by a *different* published feed that plays. Browser reports (`PremiumTV
+Web` or a browser user-agent) and geo, codec or DRM faults are never closed by
+a runner probe, even when that probe plays a replacement feed.
 The same URL answering a five-second probe does not prove anything about a
 long session; the issue stays open with `needs-source` until a replacement
 arrives, which is exactly the Big Ten Network case.
@@ -63,7 +79,8 @@ Set the token in **Sites → PremiumTV reports → Secrets → Production**
 (`GITHUB_TOKEN`). It is read by the worker at run time and never sent to a
 client, written to an issue, logged, or committed. Until it is set:
 
-- `GET /healthz` answers `{"ok":true,"configured":false}`;
+- `GET /healthz` answers `503` with
+  `{"ok":false,"ready":false,"configured":false,"github":"not-configured","version":"1.0.1"}`;
 - `POST /report` answers `503` with `reporting is not configured`;
 - the apps show **“Reporting is not set up yet.”** and send nothing.
 
@@ -87,7 +104,13 @@ The checked-in Sites deployment is:
 1. create/choose the **PremiumTV reports** site;
 2. deploy `report/deploy.json` to production;
 3. add `GITHUB_TOKEN` under Sites → Secrets;
-4. open `/healthz` and confirm `"configured":true`.
+4. open `/healthz` and confirm `"github":"ready"` and the deployed `"version"`.
+
+The health check is authenticated: it calls `GET /repos/{owner}/{repo}` with
+the configured token. A missing, expired or revoked token, or one that cannot
+see the repository, answers `503` with `"configured":false` and a `github`
+reason (`not-configured`, `unauthorized`, `not-found`, `unavailable` or
+`unreachable`) instead of looking healthy because a secret exists.
 
 Redeploy the worker after changing `worker.js`; the issue history and the
 labels survive, and the endpoint URL does not change.
@@ -104,9 +127,10 @@ python3 -m unittest tests.test_report_intake # block parsing and closure rules
 
 - The token is server-side only. The app's request contains exactly what the
   player already displayed to the viewer.
-- A reported stream URL is published without its query string, so signed
-  tokens and per-viewer parameters never become part of an issue. The intake
-  comments likewise publish the host and path, not the playlist's query.
+- A reported stream URL, and any URL quoted in a player error, is published
+  without its query string, so signed tokens and per-viewer parameters never
+  become part of an issue. The intake comments likewise publish the host and
+  path, not the playlist's query.
 - Requests are capped at 8 KB; every field is trimmed, stripped of control
   characters and length-bounded, and the issue is escaped as Markdown.
 - Per-IP rate limiting (6/hour) is best effort inside one isolate. Add a

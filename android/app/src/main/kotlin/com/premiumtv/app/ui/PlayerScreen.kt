@@ -223,6 +223,18 @@ fun PlayerScreen(
     var audioNotice by remember(channel.url) { mutableStateOf<String?>(null) }
     var buffering by remember(channel.url) { mutableStateOf(true) }
     var backupsUsed by remember(channel.url) { mutableIntStateOf(0) }
+    // Structured context for the report button. These survive in-place retries
+    // and server hops so a report describes the whole viewing session.
+    var reportFaultKind by remember(channel.url) { mutableStateOf("unknown") }
+    var reportStallCount by remember(channel.url) { mutableIntStateOf(0) }
+    var reportRecoveryPath by remember(channel.url) { mutableStateOf("direct") }
+    var playbackStartedAt by remember(channel.url) { mutableLongStateOf(0L) }
+    fun recoveryStep(step: String) {
+        val steps = reportRecoveryPath.split("+").filter { it.isNotBlank() }
+        if (steps.lastOrNull() != step) {
+            reportRecoveryPath = (steps + step).joinToString("+")
+        }
+    }
     var audioFallbackUsed by remember(channel.url) { mutableStateOf(false) }
     var vodResumeApplied by remember(channel.url) { mutableStateOf(false) }
     // In-place retries already spent on each feed of this channel, keyed by
@@ -312,6 +324,7 @@ fun PlayerScreen(
                 if (mediaSource == null) {
                     buffering = false
                     switchNotice = null
+                    reportFaultKind = "permanent"
                     errorMessage = "This feed has no usable stream URL. Try another server or channel."
                 } else {
                     player.setMediaSource(mediaSource)
@@ -321,12 +334,14 @@ fun PlayerScreen(
                 Log.w(TAG, "The feed's media source could not be built", error)
                 buffering = false
                 switchNotice = null
+                reportFaultKind = "permanent"
                 errorMessage = "This feed could not be opened (${error.javaClass.simpleName}). " +
                     "Try another server or channel."
             } catch (outOfMemory: OutOfMemoryError) {
                 Log.e(TAG, "Opening this feed needed more memory than this device allows", outOfMemory)
                 buffering = false
                 switchNotice = null
+                reportFaultKind = "permanent"
                 errorMessage = "This device ran out of memory opening this feed. Try another channel."
             }
         }
@@ -377,8 +392,11 @@ fun PlayerScreen(
         kotlinx.coroutines.delay(if (isVodItem) 25_000L else 12_000L)
         if (!buffering || errorMessage != null) return@LaunchedEffect
         val retriesForFeed = feedRetries[serverIndex] ?: 0
+        reportStallCount += 1
+        reportFaultKind = "stall"
         if (retriesForFeed < 1) {
             feedRetries[serverIndex] = retriesForFeed + 1
+            recoveryStep("retry")
             switchNotice = "This feed is taking too long — reconnecting…"
             startFeed(feedAt(serverIndex))
             return@LaunchedEffect
@@ -387,6 +405,7 @@ fun PlayerScreen(
         if (next != null) {
             backupsUsed += 1
             serverIndex = next
+            reportRecoveryPath = "server"
             switchNotice = serverSwitchNotice(ServerSwitchReason.Stalled, next, playlist.size)
         } else {
             // The walk is over (or there never was anywhere to walk).
@@ -448,8 +467,14 @@ fun PlayerScreen(
                     alreadyRetried = retriesForFeed,
                     attemptedServerSwitch = backupsUsed > 0,
                 )
+                reportFaultKind = when (decision.fault) {
+                    PlaybackFault.Transient -> "transient"
+                    PlaybackFault.Media -> "media"
+                    PlaybackFault.Permanent -> "permanent"
+                }
                 if (decision.retryInPlace) {
                     feedRetries[serverIndex] = retriesForFeed + 1
+                    recoveryStep("retry")
                     switchNotice = decision.notice
                     // Re-prepare the same feed: that rebuilds the sample
                     // pipeline and re-opens the HTTP connection, which is what
@@ -465,6 +490,7 @@ fun PlayerScreen(
                 if (next != null) {
                     backupsUsed += 1
                     serverIndex = next
+                    reportRecoveryPath = "server"
                     switchNotice = serverSwitchNotice(ServerSwitchReason.Failed, next, playlist.size)
                 } else {
                     switchNotice = null
@@ -478,6 +504,7 @@ fun PlayerScreen(
             override fun onPlaybackStateChanged(playbackState: Int) {
                 buffering = playbackState == Player.STATE_BUFFERING
                 if (playbackState == Player.STATE_READY) {
+                    if (playbackStartedAt <= 0L) playbackStartedAt = System.currentTimeMillis()
                     errorMessage = null
                     switchNotice = null
                     if (isVodItem && !vodResumeApplied) {
@@ -498,6 +525,9 @@ fun PlayerScreen(
 
             override fun onIsPlayingChanged(playingNow: Boolean) {
                 isPlaying = playingNow
+                if (playingNow && playbackStartedAt <= 0L) {
+                    playbackStartedAt = System.currentTimeMillis()
+                }
             }
 
             override fun onTracksChanged(tracks: Tracks) {
@@ -611,6 +641,7 @@ fun PlayerScreen(
         buffering = true
         val next = nextServerIndex(serverIndex, playlist.size, delta)
         serverIndex = next
+        reportRecoveryPath = "manual"
         switchNotice = serverSwitchNotice(ServerSwitchReason.Manual, next, playlist.size)
     }
 
@@ -672,6 +703,10 @@ fun PlayerScreen(
                         playlistSize = playlist.size,
                         serverIndex = serverIndex,
                         backupsUsed = backupsUsed,
+                        reportFaultKind = reportFaultKind,
+                        reportPlaybackStartedAt = playbackStartedAt,
+                        reportStallCount = reportStallCount,
+                        reportRecoveryPath = reportRecoveryPath,
                         buffering = buffering,
                         errorMessage = errorMessage,
                         switchNotice = switchNotice,
@@ -685,6 +720,7 @@ fun PlayerScreen(
                             errorMessage = null
                             buffering = true
                             serverIndex = nextServerIndex(serverIndex, playlist.size, 1)
+                            reportRecoveryPath = "server"
                         },
                         onClose = onClose,
                     )
@@ -706,6 +742,10 @@ fun PlayerScreen(
                     serverIndex = serverIndex,
                     playlistSize = playlist.size,
                     backupsUsed = backupsUsed,
+                    reportFaultKind = reportFaultKind,
+                    reportPlaybackStartedAt = playbackStartedAt,
+                    reportStallCount = reportStallCount,
+                    reportRecoveryPath = reportRecoveryPath,
                     switchNotice = switchNotice,
                     audioNotice = audioNotice,
                     errorMessage = errorMessage,
@@ -742,6 +782,10 @@ private fun ReportProblemButton(
     serverIndex: Int,
     playlistSize: Int,
     errorMessage: String?,
+    faultKind: String = "unknown",
+    playbackStartedAt: Long = 0L,
+    stallCount: Int = 0,
+    recoveryPath: String = "unknown",
 ) {
     val context = LocalContext.current
     FocusButton("Report problem") {
@@ -749,6 +793,15 @@ private fun ReportProblemButton(
         val group = channel.group
         val stream = channel.url
         val message = errorMessage.orEmpty()
+        // Compute at press time: a live player may not recompose while it is
+        // simply playing, so a value captured during composition would stay 0.
+        val playedSeconds = if (playbackStartedAt > 0L) {
+            ((System.currentTimeMillis() - playbackStartedAt) / 1000L)
+                .coerceIn(0L, 86_400L)
+                .toInt()
+        } else {
+            0
+        }
         // The POST is blocking, so it runs off the UI thread; the result comes
         // back as one short toast.
         Thread {
@@ -761,6 +814,10 @@ private fun ReportProblemButton(
                 error = message,
                 appVersion = "PremiumTV Android ${BuildConfig.VERSION_NAME}",
                 platform = "Android ${android.os.Build.VERSION.RELEASE}",
+                faultKind = faultKind,
+                playedSeconds = playedSeconds,
+                stallCount = stallCount,
+                recoveryPath = recoveryPath,
             )
             Handler(Looper.getMainLooper()).post {
                 Toast.makeText(context, result.message, Toast.LENGTH_LONG).show()
@@ -836,6 +893,10 @@ private fun SidePanelDetails(
     serverIndex: Int,
     playlistSize: Int,
     backupsUsed: Int,
+    reportFaultKind: String,
+    reportPlaybackStartedAt: Long,
+    reportStallCount: Int,
+    reportRecoveryPath: String,
     switchNotice: String?,
     audioNotice: String?,
     errorMessage: String?,
@@ -941,7 +1002,16 @@ private fun SidePanelDetails(
             )
             if (errorMessage != null) {
                 Spacer(modifier = Modifier.height(8.dp))
-                ReportProblemButton(channel, serverIndex, playlistSize, errorMessage)
+                ReportProblemButton(
+                    channel,
+                    serverIndex,
+                    playlistSize,
+                    errorMessage,
+                    faultKind = reportFaultKind,
+                    playbackStartedAt = reportPlaybackStartedAt,
+                    stallCount = reportStallCount,
+                    recoveryPath = reportRecoveryPath,
+                )
             }
         }
 
@@ -1059,6 +1129,10 @@ private fun BoxScope.BigScreenChrome(
     playlistSize: Int,
     serverIndex: Int,
     backupsUsed: Int,
+    reportFaultKind: String,
+    reportPlaybackStartedAt: Long,
+    reportStallCount: Int,
+    reportRecoveryPath: String,
     buffering: Boolean,
     errorMessage: String?,
     switchNotice: String?,
@@ -1175,7 +1249,16 @@ private fun BoxScope.BigScreenChrome(
                 Row {
                     FocusButton("Back to channels") { onClose() }
                     Spacer(modifier = Modifier.width(16.dp))
-                    ReportProblemButton(channel, serverIndex, playlistSize, errorMessage)
+                    ReportProblemButton(
+                        channel,
+                        serverIndex,
+                        playlistSize,
+                        errorMessage,
+                        faultKind = reportFaultKind,
+                        playbackStartedAt = reportPlaybackStartedAt,
+                        stallCount = reportStallCount,
+                        recoveryPath = reportRecoveryPath,
+                    )
                     if (playlistSize > 1) {
                         Spacer(modifier = Modifier.width(16.dp))
                         FocusButton("Try the servers again") { onRetryAll() }

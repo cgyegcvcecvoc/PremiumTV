@@ -18,6 +18,10 @@ class ChannelReportTest {
             error = "Stopped after ten minutes",
             appVersion = "PremiumTV Android 1.1.28",
             platform = "Android 14",
+            faultKind = "stall",
+            playedSeconds = 640,
+            stallCount = 2,
+            recoveryPath = "direct+retry",
         )
         assertTrue(body.startsWith("{"))
         assertTrue(body.contains("\"channel\":\"Big Ten Network\""))
@@ -25,6 +29,25 @@ class ChannelReportTest {
         assertTrue(body.contains("\"serverIndex\":1"))
         assertTrue(body.contains("\"serverCount\":3"))
         assertTrue(body.contains("Stopped after ten minutes"))
+        assertTrue(body.contains("\"faultKind\":\"stall\""))
+        assertTrue(body.contains("\"playedSeconds\":640"))
+        assertTrue(body.contains("\"stallCount\":2"))
+        assertTrue(body.contains("\"recoveryPath\":\"direct+retry\""))
+    }
+
+    @Test
+    fun `structured playback context is bounded`() {
+        val body = ChannelReport.payload(
+            channelName = "News",
+            faultKind = "f".repeat(40),
+            playedSeconds = -5,
+            stallCount = 50_000,
+            recoveryPath = "r".repeat(400),
+        )
+        assertTrue(body.contains("\"faultKind\":\"" + "f".repeat(23) + "…\""))
+        assertTrue(body.contains("\"playedSeconds\":0"))
+        assertTrue(body.contains("\"stallCount\":9999"))
+        assertTrue(body.length < 7000)
     }
 
     @Test

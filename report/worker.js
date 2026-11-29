@@ -26,6 +26,7 @@
 const DEFAULT_REPO = 'cgyegcvcecvoc/PremiumTV';
 const ISSUE_LABEL = 'channel-report';
 const SCHEMA = 1;
+const WORKER_VERSION = '1.0.1';
 const MAX_BODY_BYTES = 8192;
 const MAX_CHANNEL = 120;
 const MAX_GROUP = 80;
@@ -33,6 +34,10 @@ const MAX_URL = 1200;
 const MAX_ERROR = 1000;
 const MAX_VERSION = 100;
 const MAX_PLATFORM = 250;
+const MAX_FAULT = 24;
+const MAX_RECOVERY = 160;
+const MAX_PLAYED_SECONDS = 86400;
+const MAX_STALLS = 9999;
 const MAX_TITLE = 140;
 const RATE_WINDOW_MS = 60 * 60 * 1000;
 const RATE_MAX_PER_IP = 6;
@@ -47,6 +52,11 @@ function text(value, limit) {
     .replace(CONTROL, '')
     .trim();
   return cleaned.length > limit ? cleaned.slice(0, Math.max(0, limit - 1)) + '…' : cleaned;
+}
+
+function boundedCount(value, maximum) {
+  const number = Number(value);
+  return Number.isFinite(number) ? Math.min(maximum, Math.max(0, Math.floor(number))) : 0;
 }
 
 /** "2 of 3" for a valid position; "unknown" when the caller has no walk. */
@@ -74,6 +84,17 @@ function publicUrl(rawUrl) {
   }
 }
 
+const URL_IN_TEXT = /\bhttps?:\/\/[^\s<>"']+/gi;
+
+/**
+ * A player's free-form error can quote the signed URL it was opening. Public
+ * issues must keep the useful `scheme://host/path`, never the query string
+ * that carries tokens, signatures or per-viewer ids.
+ */
+function redactErrorUrls(value) {
+  return text(value, MAX_ERROR).replace(URL_IN_TEXT, (raw) => publicUrl(raw));
+}
+
 function normalizePayload(raw) {
   const info = raw && typeof raw === 'object' ? raw : {};
   const channel = text(info.channel || info.name, MAX_CHANNEL);
@@ -83,10 +104,16 @@ function normalizePayload(raw) {
     channel,
     group: text(info.group, MAX_GROUP),
     url: publicUrl(info.url || info.stream),
-    error: text(info.error, MAX_ERROR),
+    error: redactErrorUrls(info.error),
     appVersion: text(info.appVersion, MAX_VERSION),
     platform: text(info.platform, MAX_PLATFORM),
     server: serverPosition(info.serverIndex, info.serverCount),
+    // Structured playback context from the players. Missing fields from older
+    // builds stay empty/zero so the intake's SESSION_FAULT regex still works.
+    faultKind: text(info.faultKind, MAX_FAULT).toLowerCase() || 'unknown',
+    playedSeconds: boundedCount(info.playedSeconds, MAX_PLAYED_SECONDS),
+    stallCount: boundedCount(info.stallCount, MAX_STALLS),
+    recoveryPath: text(info.recoveryPath, MAX_RECOVERY) || 'unknown',
     reportedAt: new Date().toISOString(),
   };
 }
@@ -136,6 +163,14 @@ function buildIssueBody(report, fingerprint) {
   ];
   if (report.group) lines.push(`**Category:** ${report.group}`);
   lines.push(`**Server:** ${report.server}`);
+  if (report.faultKind && report.faultKind !== 'unknown') {
+    lines.push(`**Fault:** ${report.faultKind}`);
+  }
+  if (report.playedSeconds > 0) lines.push(`**Played:** ${report.playedSeconds}s`);
+  if (report.stallCount > 0) lines.push(`**Stalls:** ${report.stallCount}`);
+  if (report.recoveryPath && report.recoveryPath !== 'unknown') {
+    lines.push(`**Recovery:** ${report.recoveryPath}`);
+  }
   if (report.url) lines.push(`**Stream:** ${report.url}`);
   // A player message can contain "-->". Escape '>' inside the JSON so it
   // cannot close the HTML comment early; json.loads decodes it back.
@@ -149,6 +184,10 @@ function buildIssueBody(report, fingerprint) {
     // minutes": a one-second probe must not close a session-length fault.
     error: report.error,
     server: report.server,
+    faultKind: report.faultKind,
+    playedSeconds: report.playedSeconds,
+    stallCount: report.stallCount,
+    recoveryPath: report.recoveryPath,
     app: report.appVersion,
     platform: report.platform,
     reported: report.reportedAt,
@@ -198,7 +237,7 @@ async function github(env, method, path, body) {
     headers: {
       authorization: `Bearer ${env.GITHUB_TOKEN}`,
       accept: 'application/vnd.github+json',
-      'user-agent': 'PremiumTV-Report/1.0 (+https://github.com/cgyegcvcecvoc/PremiumTV)',
+      'user-agent': `PremiumTV-Report/${WORKER_VERSION} (+https://github.com/cgyegcvcecvoc/PremiumTV)`,
       'x-github-api-version': '2022-11-28',
       'content-type': 'application/json',
     },
@@ -206,6 +245,29 @@ async function github(env, method, path, body) {
   });
   const payload = await response.json().catch(() => null);
   return { ok: response.ok, status: response.status, payload };
+}
+
+/**
+ * A token can be present and still be expired, revoked, or unable to see the
+ * repository (for example after a secret rotation). Readiness is the result of
+ * an authenticated GitHub request, not the presence of the secret. The repo
+ * endpoint is the cheapest check that covers both the credential and access.
+ */
+async function githubReadiness(env, repo) {
+  if (!env || !env.GITHUB_TOKEN) {
+    return { ready: false, status: 'not-configured' };
+  }
+  try {
+    const result = await github(env, 'GET', `/repos/${repo}`);
+    if (result.ok) return { ready: true, status: 'ready' };
+    if (result.status === 401 || result.status === 403) {
+      return { ready: false, status: 'unauthorized' };
+    }
+    if (result.status === 404) return { ready: false, status: 'not-found' };
+    return { ready: false, status: 'unavailable' };
+  } catch (_) {
+    return { ready: false, status: 'unreachable' };
+  }
 }
 
 /**
@@ -381,7 +443,20 @@ export default {
       });
     }
     if (url.pathname === '/healthz') {
-      return json({ ok: true, configured: Boolean(env && env.GITHUB_TOKEN) });
+      const repo = ((env && env.GITHUB_REPO) || '').trim() || DEFAULT_REPO;
+      const github = await githubReadiness(env, repo);
+      return json(
+        {
+          ok: github.ready,
+          ready: github.ready,
+          // Kept for the previous /healthz consumers, but now means a working
+          // credential and repository, not merely that a secret exists.
+          configured: github.ready,
+          github: github.status,
+          version: WORKER_VERSION,
+        },
+        github.ready ? 200 : 503,
+      );
     }
     if (url.pathname !== '/report') return json({ ok: false, error: 'not found' }, 404);
     if (request.method !== 'POST') return json({ ok: false, error: 'use POST' }, 405);
@@ -397,4 +472,4 @@ export default {
   },
 };
 
-export { normalizePayload, fingerprintFor, buildIssueBody, issueTitle, findExisting, feedIdentity, publicUrl, serverPosition };
+export { WORKER_VERSION, normalizePayload, fingerprintFor, buildIssueBody, issueTitle, findExisting, feedIdentity, publicUrl, serverPosition };

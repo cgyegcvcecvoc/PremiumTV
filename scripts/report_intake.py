@@ -10,6 +10,8 @@ run it:
 3. looks the channel up in the *published* playlist and deep-probes its feeds
    (and, if needed, the URL the viewer reported);
 4. closes the issue once a published feed plays, adding ``verified-working``;
+   a browser, geo, codec or DRM report stays open even when the GitHub runner
+   can play the feed, because the runner is not the viewer;
 5. otherwise labels it ``needs-source`` and leaves it open for the next scrape
    or channel hunt to fill in.
 
@@ -18,7 +20,7 @@ publishes the replacement feeds; this job is what tells the viewer it is fixed.
 
     python scripts/report_intake.py                    # report only (no writes)
     python scripts/report_intake.py --apply            # comment, label, close
-    python scripts/report_intake.py --apply --limit 25
+    python scripts/report_intake.py --apply --limit 25 --max-feeds 8 --max-probes 120 --time-budget 600
 
 ``GITHUB_TOKEN`` (or ``GH_TOKEN``) is required for the API; in Actions the
 built-in token is enough. ``GITHUB_REPOSITORY`` defaults to this repository.
@@ -30,6 +32,7 @@ import json
 import os
 import re
 import sys
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -57,11 +60,47 @@ SESSION_FAULT = re.compile(
     re.IGNORECASE,
 )
 
+# A GitHub runner is not the viewer. A successful runner probe cannot prove a
+# browser-only failure, a country/region restriction, a codec the viewer's box
+# lacks, or a DRM refusal is fixed. Keep those reports open even when the
+# runner can play the same feed.
+BROWSER_HINTS = re.compile(
+    r"\b(?:browser|web|mozilla|chrome|chromium|safari|firefox|edg|opr|"
+    r"applewebkit|gecko|headlesschrome|premiumtv web)\b",
+    re.IGNORECASE,
+)
+BROWSER_FAULT = re.compile(
+    r"\b(?:browser|cors|mixed content|autoplay|media source|mse|native app)\b",
+    re.IGNORECASE,
+)
+GEO_FAULT = re.compile(
+    r"\b(?:geo(?:-?block(?:ed|ing)?)?|geoblock|geographic|blackout|country|"
+    r"region|territory|location|outside|not available)\b",
+    re.IGNORECASE,
+)
+CODEC_FAULT = re.compile(
+    r"\b(?:codec|decode|decoder|demux|mux|unsupported|not supported|format|"
+    r"mime|ac-?3|eac-?3|ec-?3|dts|hevc|h\.?265|av1|media source|mse)\b",
+    re.IGNORECASE,
+)
+DRM_FAULT = re.compile(
+    r"\b(?:drm|widevine|fairplay|playready|encrypted|encryption|license|"
+    r"licence|key system|keyload|protected)\b",
+    re.IGNORECASE,
+)
+
 LABELS = {
     REPORT_LABEL: ("1d76db", "A channel or feed reported from the PremiumTV player"),
     NEEDS_LABEL: ("d93f0b", "Reported feed is dead; a working source is needed"),
     FIXED_LABEL: ("0e8a16", "A published feed was verified working after the report"),
 }
+
+# A run is a bounded sampling of the open reports, not an unbounded crawl of
+# every feed. These defaults leave ample room under the workflow's 20-minute
+# timeout even when a feed takes the full 12 seconds for each sub-request.
+DEFAULT_MAX_FEEDS = 8
+DEFAULT_MAX_PROBES = 120
+DEFAULT_TIME_BUDGET = 600.0
 
 
 def log(message: str) -> None:
@@ -106,6 +145,14 @@ def public_url(url: str) -> str:
     return urllib.parse.urlunsplit((parsed.scheme, netloc, parsed.path, "", ""))
 
 
+def _bounded_int(value, maximum: int) -> int:
+    try:
+        number = int(value)
+    except (TypeError, ValueError):
+        return 0
+    return min(maximum, max(0, number))
+
+
 def parse_report_body(body: str) -> dict | None:
     """Read the block the report service writes; ignore anything malformed.
 
@@ -132,6 +179,10 @@ def parse_report_body(body: str) -> dict | None:
         "url": str(report.get("url") or ""),
         "error": str(report.get("error") or ""),
         "server": str(report.get("server") or ""),
+        "faultKind": str(report.get("faultKind") or "").strip().lower(),
+        "playedSeconds": _bounded_int(report.get("playedSeconds"), 86400),
+        "stallCount": _bounded_int(report.get("stallCount"), 9999),
+        "recoveryPath": str(report.get("recoveryPath") or "").strip(),
         "platform": str(report.get("platform") or ""),
         "app": str(report.get("app") or ""),
         "reported": str(report.get("reported") or ""),
@@ -191,7 +242,98 @@ def reported_feed(report: dict) -> scraper.Channel:
     )
 
 
-def evaluate(report: dict, feeds: list[scraper.Channel], probe) -> dict:
+class ProbeLimit(RuntimeError):
+    """A bounded probe run stopped before it could decide the report safely."""
+
+
+class ReportProbeLimit(ProbeLimit):
+    """One report has more feeds than this run's per-report probe cap."""
+
+
+class RunProbeLimit(ProbeLimit):
+    """The whole intake run has spent its probe or time budget."""
+
+
+class ProbeBudget:
+    """Count and time-box the deep probes made by one intake run.
+
+    The deadline is checked before each probe. A probe already in flight can
+    still take its own network timeout, but the next one will not start once a
+    budget is exhausted.
+    """
+
+    def __init__(self, max_probes: int = 0, deadline: float | None = None):
+        self.max_probes = max_probes if max_probes and max_probes > 0 else None
+        self.deadline = deadline
+        self.used = 0
+
+    def run(self, operation):
+        if self.max_probes is not None and self.used >= self.max_probes:
+            raise RunProbeLimit(f"probe budget of {self.max_probes} is exhausted")
+        if self.deadline is not None and time.monotonic() >= self.deadline:
+            raise RunProbeLimit("probe time budget is exhausted")
+        self.used += 1
+        return operation()
+
+
+def viewer_platform(report: dict) -> str:
+    """The player platform, without mistaking a desktop app's webview for a browser."""
+    app = str(report.get("app") or "").lower()
+    platform = str(report.get("platform") or "")
+    if "premiumtv web" in app:
+        return "browser"
+    if "premiumtv android" in app:
+        return "android"
+    if "premiumtv macos" in app or "premiumtv mac" in app:
+        return "macos"
+    if BROWSER_HINTS.search(platform):
+        return "browser"
+    lowered = platform.lower()
+    for name in ("android", "ios", "iphone", "ipad", "macos", "mac os", "macintosh", "windows", "linux"):
+        if name in lowered:
+            return name
+    return "unknown"
+
+
+def viewer_specific_reasons(report: dict) -> list[str]:
+    """Why a runner probe cannot decide this report, in stable detail labels."""
+    reasons = []
+    if viewer_platform(report) == "browser":
+        reasons.append("browser")
+    fault = str(report.get("faultKind") or "").strip().lower()
+    message = f"{report.get('error') or ''} {fault}"
+    if GEO_FAULT.search(message):
+        reasons.append("geo")
+    # A media fault is a decoder/codec failure on the viewer's device, even if
+    # the player did not preserve the codec name in its message.
+    if fault == "media" or CODEC_FAULT.search(message):
+        reasons.append("codec")
+    if DRM_FAULT.search(message):
+        reasons.append("drm")
+    if BROWSER_FAULT.search(message) and "browser" not in reasons:
+        reasons.append("browser")
+    return list(dict.fromkeys(reasons))
+
+
+def report_context_lines(report: dict) -> list[str]:
+    """The structured context the players sent, for the issue comments."""
+    lines = []
+    fault = str(report.get("faultKind") or "").strip().lower()
+    if fault and fault != "unknown":
+        lines.append(f"- Fault: `{fault}`")
+    played = _bounded_int(report.get("playedSeconds"), 86400)
+    if played:
+        lines.append(f"- Played before the report: {played}s")
+    stalls = _bounded_int(report.get("stallCount"), 9999)
+    if stalls:
+        lines.append(f"- Stalls: {stalls}")
+    recovery = str(report.get("recoveryPath") or "").strip()
+    if recovery and recovery != "unknown":
+        lines.append(f"- Recovery path: `{recovery}`")
+    return lines
+
+
+def evaluate(report: dict, feeds: list[scraper.Channel], probe, max_feeds: int | None = None) -> dict:
     """Decide whether the report is fixed.
 
     ``probe`` is injected so the decision is testable without a network: it
@@ -200,14 +342,47 @@ def evaluate(report: dict, feeds: list[scraper.Channel], probe) -> dict:
     A session-length fault ("it stops after ten minutes") is only resolved by
     a *different* published feed that plays. The same URL answering a five
     second probe says nothing about the failure the viewer actually saw.
+    A browser, geo, codec or DRM fault is viewer-specific: even a different
+    feed playing on the GitHub runner cannot prove it is fixed.
+
+    ``max_feeds`` bounds the work for one report. If the channel has more
+    feeds than the limit and none of the checked feeds proves a fix, the caller
+    receives ``ReportProbeLimit`` instead of incorrectly labeling the report as
+    needing a source; an unchecked feed may still be the working one.
     """
     reported_url = (report.get("url") or "").strip()
     reported_identity = feed_identity(reported_url)
-    session_fault = bool(SESSION_FAULT.search(report.get("error") or ""))
+    fault_kind = str(report.get("faultKind") or "").strip().lower()
+    stall_count = _bounded_int(report.get("stallCount"), 9999)
+    viewer_reasons = viewer_specific_reasons(report)
+    viewer_probe_works = False
+    # Structured context wins when a player sent it. The regex remains the
+    # fallback for older reports and for a build that could only capture error
+    # text. A recorded stall is session evidence even when the final fatal
+    # error itself reads like a generic network failure.
+    if fault_kind in {"stall", "session"}:
+        session_fault = True
+    elif fault_kind in {"transient", "media", "permanent"}:
+        # A feed that stalled earlier in the session still needs a second
+        # source even when its final fatal error looks like a normal network
+        # fault.
+        session_fault = stall_count > 0
+    else:
+        session_fault = bool(SESSION_FAULT.search(report.get("error") or "")) or stall_count > 0
     evidence = []
     same_feed_plays = False
+    limit = max_feeds if max_feeds and max_feeds > 0 else None
+    probed = 0
+
+    def probe_one(feed):
+        nonlocal probed
+        if limit is not None and probed >= limit:
+            raise ReportProbeLimit(f"probe limit of {limit} feeds reached for this report")
+        probed += 1
+        return probe(feed)
+
     for feed in feeds:
-        result = probe(feed)
+        result = probe_one(feed)
         status = str(result.get("status") or "unknown")
         evidence.append(
             {
@@ -219,12 +394,25 @@ def evaluate(report: dict, feeds: list[scraper.Channel], probe) -> dict:
         )
         if status != "working":
             continue
+        # A runner playing this feed does not reproduce a browser, region,
+        # codec or DRM failure on the viewer's device.
+        if viewer_reasons:
+            viewer_probe_works = True
+            continue
         if session_fault and reported_identity and feed_identity(feed.url) == reported_identity:
             same_feed_plays = True
             continue
-        return {"resolved": True, "evidence": evidence, "reason": "a published feed plays"}
+        return {
+            "resolved": True,
+            "viewerSpecific": False,
+            "viewerReasons": [],
+            "evidence": evidence,
+            "reason": "a published feed plays",
+        }
+    if limit is not None and len(feeds) > limit:
+        raise ReportProbeLimit(f"probe limit of {limit} feeds reached for this report")
     if not feeds and reported_url:
-        result = probe(reported_feed(report))
+        result = probe_one(reported_feed(report))
         status = str(result.get("status") or "unknown")
         evidence.append(
             {
@@ -234,12 +422,38 @@ def evaluate(report: dict, feeds: list[scraper.Channel], probe) -> dict:
                 "reason": result.get("reason", ""),
             }
         )
-        if status == "working" and not session_fault:
-            return {"resolved": True, "evidence": evidence, "reason": "the reported feed plays again"}
+        if status == "working" and viewer_reasons:
+            viewer_probe_works = True
+        elif status == "working" and not session_fault:
+            return {
+                "resolved": True,
+                "viewerSpecific": False,
+                "viewerReasons": [],
+                "evidence": evidence,
+                "reason": "the reported feed plays again",
+            }
+    if viewer_probe_works:
+        detail = ", ".join(viewer_reasons)
+        return {
+            "resolved": False,
+            "viewerSpecific": True,
+            "viewerReasons": viewer_reasons,
+            "evidence": evidence,
+            "reason": (
+                "the feed plays in the GitHub runner, but the reported failure is "
+                f"viewer-specific ({detail}); a runner probe cannot verify it"
+            ),
+        }
     reason = "no published feed plays yet" if feeds else "the channel has no published feed yet"
     if same_feed_plays:
         reason = "the same feed still drops mid-session; a second source is needed"
-    return {"resolved": False, "evidence": evidence, "reason": reason}
+    return {
+        "resolved": False,
+        "viewerSpecific": False,
+        "viewerReasons": viewer_reasons,
+        "evidence": evidence,
+        "reason": reason,
+    }
 
 
 # --------------------------------------------------------------------------- #
@@ -291,10 +505,31 @@ def unique_issues(groups: list[list[dict]]) -> list[dict]:
     return merged
 
 
+def newest_first(issues: list[dict]) -> list[dict]:
+    """Order report issues by newest first, even if an API ignores direction."""
+    def key(issue: dict):
+        try:
+            number = int(issue.get("number") or 0)
+        except (TypeError, ValueError):
+            number = 0
+        return (number, str(issue.get("created_at") or ""))
+
+    return sorted(issues, key=key, reverse=True)
+
+
 def list_open_reports(repo: str, limit: int) -> list[dict]:
+    """Return at most ``limit`` open reports, newest first.
+
+    The limit is a work budget for this run, not an API page size. Both the
+    labelled list and the title search are requested newest-first, then merged
+    and capped, so a newer report cannot sit behind a page of older ones.
+    """
+    if limit <= 0:
+        return []
+    per_page = min(limit, 100)
     ok, payload = api(
         "GET",
-        f"/repos/{repo}/issues?labels={REPORT_LABEL}&state=open&per_page={max(1, min(limit, 100))}&sort=created",
+        f"/repos/{repo}/issues?labels={REPORT_LABEL}&state=open&per_page={per_page}&sort=created&direction=desc",
         repo=repo,
     )
     labelled = payload if ok and isinstance(payload, list) else []
@@ -305,12 +540,18 @@ def list_open_reports(repo: str, limit: int) -> list[dict]:
     # worker could create the label. The title search catches it, so it is
     # still verified, labelled and closed instead of being invisible.
     query = urllib.parse.quote(f'repo:{repo} is:issue is:open in:title "[Channel report]"')
-    found_ok, found = api("GET", f"/search/issues?q={query}&per_page={max(1, min(limit, 100))}", repo=repo)
+    found_ok, found = api(
+        "GET",
+        f"/search/issues?q={query}&per_page={per_page}&sort=created&order=desc",
+        repo=repo,
+    )
     titled = found.get("items", []) if found_ok and isinstance(found, dict) else []
     if found_ok and not isinstance(found, dict):
         log(f"Could not search report titles: {found}")
 
-    return unique_issues([labelled, titled])
+    # GitHub may return an older search result despite the sort request; the
+    # local ordering makes the priority independent of API quirks.
+    return newest_first(unique_issues([labelled, titled]))[:limit]
 
 
 def ensure_label(repo: str, name: str) -> None:
@@ -371,8 +612,26 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--apply", action="store_true", help="comment, label and close issues (default: report only)")
     parser.add_argument("--repo", default=os.environ.get("GITHUB_REPOSITORY") or DEFAULT_REPO)
     parser.add_argument("--playlist", default=str(DEFAULT_PLAYLIST))
-    parser.add_argument("--limit", type=int, default=50)
+    parser.add_argument("--limit", type=int, default=50, help="maximum open reports to examine (newest first)")
     parser.add_argument("--timeout", type=float, default=12.0)
+    parser.add_argument(
+        "--max-feeds",
+        type=int,
+        default=DEFAULT_MAX_FEEDS,
+        help="maximum feeds probed for one report, 0 disables the per-report cap",
+    )
+    parser.add_argument(
+        "--max-probes",
+        type=int,
+        default=DEFAULT_MAX_PROBES,
+        help="maximum deep probes in one run, 0 disables the global cap",
+    )
+    parser.add_argument(
+        "--time-budget",
+        type=float,
+        default=DEFAULT_TIME_BUDGET,
+        help="wall-clock seconds allowed for deep probes, 0 disables the deadline",
+    )
     parser.add_argument("--json-out", default="", help="write the run summary here")
     args = parser.parse_args(argv)
 
@@ -388,31 +647,58 @@ def main(argv: list[str] | None = None) -> int:
     channels, _ = scraper.parse_m3u(playlist_text, "published")
 
     issues = list_open_reports(args.repo, args.limit)
-    log(f"{len(issues)} open channel report(s)")
-    summary = {"checked": 0, "resolved": 0, "closed": 0, "open": 0, "skipped": 0, "issues": []}
+    log(f"{len(issues)} open channel report(s), newest first")
+    summary = {
+        "checked": 0,
+        "resolved": 0,
+        "closed": 0,
+        "open": 0,
+        "skipped": 0,
+        "deferred": 0,
+        "issues": [],
+    }
+    deadline = time.monotonic() + args.time_budget if args.time_budget > 0 else None
+    budget = ProbeBudget(args.max_probes, deadline)
 
     def probe(channel: scraper.Channel) -> dict:
-        return link_check.verify_link(channel, timeout=args.timeout, retries=0, deep=True)
+        return budget.run(
+            lambda: link_check.verify_link(channel, timeout=args.timeout, retries=0, deep=True)
+        )
 
-    for issue in issues:
+    for position, issue in enumerate(issues):
         number = int(issue.get("number") or 0)
         report = parse_report_body(str(issue.get("body") or ""))
         if not number or not report:
             summary["skipped"] += 1
             log(f"#{number}: no machine-readable report block; skipped")
             continue
-        summary["checked"] += 1
         feeds = matching_feeds(channels, report["channel"])
-        outcome = evaluate(report, feeds, probe)
+        try:
+            outcome = evaluate(report, feeds, probe, max_feeds=args.max_feeds)
+        except ReportProbeLimit as error:
+            summary["deferred"] += 1
+            log(f"#{number} {report['channel']}: deferred — {error}")
+            continue
+        except RunProbeLimit as error:
+            remaining = len(issues) - position
+            summary["deferred"] += remaining
+            log(f"deferred {remaining} report(s) — {error}")
+            break
+        summary["checked"] += 1
         entry = {
             "issue": number,
             "channel": report["channel"],
+            "faultKind": report.get("faultKind") or "unknown",
+            "playedSeconds": report.get("playedSeconds") or 0,
+            "stallCount": report.get("stallCount") or 0,
+            "recoveryPath": report.get("recoveryPath") or "unknown",
             "resolved": outcome["resolved"],
             "reason": outcome["reason"],
             "evidence": outcome["evidence"],
         }
         summary["issues"].append(entry)
         labels = issue_labels(issue)
+        report_context = report_context_lines(report)
         log(f"#{number} {report['channel']}: {'fixed' if outcome['resolved'] else 'still broken'} — {outcome['reason']}")
 
         if not args.apply:
@@ -454,6 +740,8 @@ def main(argv: list[str] | None = None) -> int:
                         f"**{report['channel']}** now has a feed that played end to end "
                         "(HLS variant plus a real media segment).",
                         "",
+                        *report_context,
+                        *([""] if report_context else []),
                         *evidence_lines(outcome["evidence"]),
                         "",
                         footer,
@@ -479,6 +767,8 @@ def main(argv: list[str] | None = None) -> int:
                             "",
                             f"**{report['channel']}** — {outcome['reason']}",
                             "",
+                            *report_context,
+                            *([""] if report_context else []),
                             *evidence_lines(outcome["evidence"]),
                             "",
                             "_This issue stays open; the next scrape or channel hunt adds a verified feed, and this job closes it once one plays._",

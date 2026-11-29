@@ -147,7 +147,7 @@ test("a mid-show stall reaches the app's fatal handler instead of re-arming fore
   clock = 16000;
   fire(4000);
 
-  assert.equal(fatal, "transient", "the stalled feed exhausts its strategies and fails");
+  assert.equal(fatal, "stall", "the stalled feed exhausts its strategies and reports a stall");
 });
 
 test("every exhausted server is remembered and healthy feeds lead the next walk", () => {

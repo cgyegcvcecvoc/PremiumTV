@@ -50,7 +50,9 @@ jobs:
           set -euo pipefail
           args=()
           if [ "$APPLY" = "true" ]; then args+=(--apply); fi
-          python3 scripts/report_intake.py "${args[@]}" --json-out report-intake.json
+          python3 scripts/report_intake.py "${args[@]}" \
+            --max-probes 120 --max-feeds 8 --time-budget 600 \
+            --json-out report-intake.json
           {
             echo "### Channel report intake"
             echo ""
@@ -62,6 +64,7 @@ jobs:
             print(f"- closed: **{data['closed']}**")
             print(f"- still open: **{data['open']}**")
             print(f"- skipped (no report block): **{data['skipped']}**")
+            print(f"- deferred by probe budget: **{data.get('deferred', 0)}**")
             for item in data["issues"]:
                 state = "fixed" if item["resolved"] else "open"
                 print(f"- #{item['issue']} {item['channel']}: {state} — {item['reason']}")

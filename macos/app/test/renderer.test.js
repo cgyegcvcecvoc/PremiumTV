@@ -102,6 +102,17 @@ test('the Live Events tab lists games by sport and opens them with every server'
   assert.match(js, /openPlayer\(event\.servers\[0\], event\.servers\)/);
 });
 
+test('the macOS report button forwards the player playback context', () => {
+  const js = fs.readFileSync(path.join(renderer, 'app.js'), 'utf8');
+  const player = fs.readFileSync(path.join(renderer, 'player.js'), 'utf8');
+  assert.match(js, /faultKind: reportContext\.faultKind/);
+  assert.match(js, /playedSeconds: reportContext\.playedSeconds/);
+  assert.match(js, /stallCount: reportContext\.stallCount/);
+  assert.match(js, /recoveryPath: reportContext\.recoveryPath/);
+  assert.match(js, /rememberPlayerContext\(\);/);
+  assert.match(player, /playbackContext\(\) \{/);
+});
+
 test('a dead feed hands over to the next server before the error card appears', () => {
   const js = fs.readFileSync(path.join(renderer, 'app.js'), 'utf8');
   const player = fs.readFileSync(path.join(renderer, 'player.js'), 'utf8');
@@ -178,6 +189,7 @@ test('a mid-show stall is retried three times and then hands off to the next ser
   const timers = [];
   let clock = 0;
   let hlsCount = 0;
+  let fatalFault = null;
   const video = {
     paused: false,
     ended: false,
@@ -238,7 +250,12 @@ test('a mid-show stall is retried three times and then hands off to the next ser
   sandbox.window.PremiumPlayer.play(
     'http://127.0.0.1:1234/p/stalled',
     'https://example.org/stalled.m3u8',
-    { onFatal: () => calls.push('fatal') },
+    {
+      onFatal: (fault) => {
+        fatalFault = fault;
+        calls.push('fatal');
+      },
+    },
   );
   listeners.playing();
 
@@ -251,7 +268,12 @@ test('a mid-show stall is retried three times and then hands off to the next ser
   }
 
   assert.ok(calls.includes('fatal'), 'the fourth stall asks the app for the next server');
+  assert.equal(fatalFault, 'stall', 'the fatal fault names the stall for the report');
   assert.equal(hlsCount, 4, 'three in-place restarts, then no fourth attempt');
+  const context = sandbox.window.PremiumPlayer.playbackContext();
+  assert.equal(context.faultKind, 'stall');
+  assert.equal(context.stallCount, 4);
+  assert.ok(context.playedSeconds >= 10, 'played time comes from the media element');
 });
 
 test('1.0.8: the sidebar sorts categories and a category page sorts its channels', () => {

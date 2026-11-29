@@ -38,8 +38,19 @@ function fakeGithub(issues = [], options = {}) {
     const target = new URL(String(url));
     const method = init.method || 'GET';
     const body = init.body ? JSON.parse(init.body) : null;
-    calls.push({ method, path: target.pathname, search: target.search, body });
+    calls.push({
+      method,
+      path: target.pathname,
+      search: target.search,
+      body,
+      authorization: init.headers ? init.headers.authorization : null,
+    });
     const reply = (status, payload) => new Response(JSON.stringify(payload), { status });
+    if (/^\/repos\/[^/]+\/[^/]+$/.test(target.pathname) && method === 'GET') {
+      if (options.repoThrows) throw new Error('github unavailable');
+      if (options.repoStatus) return reply(options.repoStatus, { message: 'repository check failed' });
+      return reply(200, { full_name: 'acme/app' });
+    }
     if (target.pathname.endsWith('/issues') && method === 'GET') {
       if (options.failList) return reply(500, { message: 'list failed' });
       const perPage = Number(target.searchParams.get('per_page') || 30);
@@ -116,6 +127,24 @@ test('a report files one issue with the channel and the feed', async () => {
   assert.doesNotMatch(github.state[0].body, /test-token/);
   assert.doesNotMatch(github.state[0].body, /token=rotating/);
   assert.match(github.state[0].body, /http:\/\/23\.237\.104\.106:8080\/USA_BTN\/index\.m3u8/);
+});
+
+test('a signed URL in a player error is redacted before the issue is public', async () => {
+  const worker = await load();
+  const github = fakeGithub();
+  const secret = 'signed-secret-123';
+  const signed = `https://cdn.example.test/live/master.m3u8?token=${secret}&expires=1999999999&signature=abc`;
+  const response = await worker.default.fetch(
+    request({
+      ...report,
+      error: `HTTP 403 while opening ${signed} from the provider`,
+    }),
+    { GITHUB_TOKEN: 't', GITHUB_REPO: 'acme/app' },
+  );
+  assert.equal((await response.json()).status, 'created');
+  const body = github.state[0].body;
+  assert.match(body, /HTTP 403 while opening https:\/\/cdn\.example\.test\/live\/master\.m3u8/);
+  assert.doesNotMatch(body, /signed-secret-123|token=|expires=|signature=/);
 });
 
 test('the first report creates the missing label and keeps it on the issue', async () => {
@@ -287,6 +316,43 @@ test('a closed report is not reopened inside the window', async () => {
   assert.equal(github.state.length, 1);
 });
 
+test('structured playback context reaches the issue and its hidden block', async () => {
+  const worker = await load();
+  const github = fakeGithub();
+  const response = await worker.default.fetch(
+    request({
+      ...report,
+      faultKind: 'STALL',
+      playedSeconds: 640.7,
+      stallCount: 3,
+      recoveryPath: 'direct+retry',
+    }),
+    { GITHUB_TOKEN: 't', GITHUB_REPO: 'acme/app' },
+  );
+  assert.equal((await response.json()).status, 'created');
+  const body = github.state[0].body;
+  assert.match(body, /\*\*Fault:\*\* stall/);
+  assert.match(body, /\*\*Played:\*\* 640s/);
+  assert.match(body, /\*\*Stalls:\*\* 3/);
+  assert.match(body, /\*\*Recovery:\*\* direct\+retry/);
+  assert.match(body, /"faultKind":"stall"/);
+  assert.match(body, /"playedSeconds":640/);
+  assert.match(body, /"stallCount":3/);
+  assert.match(body, /"recoveryPath":"direct\+retry"/);
+});
+
+test('an older report without playback context stays compatible', async () => {
+  const worker = await load();
+  const parsed = worker.normalizePayload({ channel: 'Old client', error: 'Stopped after ten minutes' });
+  assert.equal(parsed.faultKind, 'unknown');
+  assert.equal(parsed.playedSeconds, 0);
+  assert.equal(parsed.stallCount, 0);
+  assert.equal(parsed.recoveryPath, 'unknown');
+  const body = worker.buildIssueBody(parsed, 'abc');
+  assert.doesNotMatch(body, /\*\*Fault:\*\*/);
+  assert.match(body, /"faultKind":"unknown"/);
+});
+
 test('a channel name is required and the payload is bounded', async () => {
   const worker = await load();
   fakeGithub();
@@ -344,7 +410,61 @@ test('an unconfigured service says so instead of failing silently', async () => 
   const response = await worker.default.fetch(request(report), {});
   assert.equal(response.status, 503);
   const health = await worker.default.fetch(new Request('https://reports.test/healthz'), {});
-  assert.equal((await health.json()).configured, false);
-  const configured = await worker.default.fetch(new Request('https://reports.test/healthz'), { GITHUB_TOKEN: 't' });
-  assert.equal((await configured.json()).configured, true);
+  assert.equal(health.status, 503);
+  const body = await health.json();
+  assert.equal(body.ok, false);
+  assert.equal(body.ready, false);
+  assert.equal(body.configured, false);
+  assert.equal(body.github, 'not-configured');
+  assert.equal(body.version, worker.WORKER_VERSION);
+});
+
+test('health checks a GitHub token instead of trusting its presence', async () => {
+  const worker = await load();
+  const github = fakeGithub();
+  const response = await worker.default.fetch(
+    new Request('https://reports.test/healthz'),
+    { GITHUB_TOKEN: 't', GITHUB_REPO: 'acme/app' },
+  );
+  assert.equal(response.status, 200);
+  const body = await response.json();
+  assert.equal(body.ok, true);
+  assert.equal(body.ready, true);
+  assert.equal(body.configured, true);
+  assert.equal(body.github, 'ready');
+  assert.equal(body.version, worker.WORKER_VERSION);
+  assert.ok(github.calls.some((call) => call.path === '/repos/acme/app' && call.method === 'GET'));
+  const check = github.calls.find((call) => call.path === '/repos/acme/app' && call.method === 'GET');
+  assert.equal(check.authorization, 'Bearer t');
+});
+
+test('health refuses an expired or revoked GitHub token', async () => {
+  const worker = await load();
+  for (const status of [401, 403]) {
+    fakeGithub([], { repoStatus: status });
+    const response = await worker.default.fetch(
+      new Request('https://reports.test/healthz'),
+      { GITHUB_TOKEN: 'expired', GITHUB_REPO: 'acme/app' },
+    );
+    assert.equal(response.status, 503);
+    const body = await response.json();
+    assert.equal(body.ok, false);
+    assert.equal(body.ready, false);
+    assert.equal(body.configured, false);
+    assert.equal(body.github, 'unauthorized');
+  }
+});
+
+test('health distinguishes an unreachable GitHub from a bad token', async () => {
+  const worker = await load();
+  fakeGithub([], { repoThrows: true });
+  const response = await worker.default.fetch(
+    new Request('https://reports.test/healthz'),
+    { GITHUB_TOKEN: 't', GITHUB_REPO: 'acme/app' },
+  );
+  assert.equal(response.status, 503);
+  const body = await response.json();
+  assert.equal(body.ok, false);
+  assert.equal(body.github, 'unreachable');
+  assert.equal(body.version, worker.WORKER_VERSION);
 });
