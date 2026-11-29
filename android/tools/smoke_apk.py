@@ -715,13 +715,20 @@ def exercise_channel_card(context):
     in place, so a card recalled late vanished at once. This presses the keys a
     viewer presses and watches the card through both.
     """
+    def dead(texts):
+        # A stream that ran out of feeds pins the card to its error card on
+        # purpose: there is no ten-second clock to judge, so a feed dying in
+        # the middle of this check means the clock was never on trial.
+        return any("This stream is not playing" in text
+                   or "servers for this channel were tried" in text for text in texts)
+
+    def skip(reason):
+        progress(f"channel card check skipped ({context}): {reason}")
+
     _, nodes = require_ui(f"the channel card on the big screen ({context})")
     texts = texts_of(nodes)
-    if any("This stream is not playing" in text
-           or "servers for this channel were tried" in text for text in texts):
-        # A dead channel keeps the card up on purpose, so there is no clock to
-        # watch; the rest of the player walk still runs.
-        progress(f"channel card check skipped ({context}): the stream is on its error card")
+    if dead(texts):
+        skip("the stream is on its error card")
         return
 
     def hidden(texts, nodes):
@@ -750,6 +757,12 @@ def exercise_channel_card(context):
     # before the OK: on the 1.1.29 clock that press hides the card almost
     # immediately instead of giving it ten seconds more.
     time.sleep(CARD_HIDE_SECONDS - 2)
+    _, nodes = require_ui(f"the player just before the OK ({context})")
+    if dead(texts_of(nodes)):
+        # The feed died during the wait: the next OK would land on the error
+        # card's buttons, not on ⓘ Info.
+        skip("the stream failed before the OK press")
+        return
     key("KEYCODE_DPAD_CENTER")
     _, nodes = require_ui(f"the card after OK on '{CARD_BUTTON}' ({context})")
     after = texts_of(nodes)
@@ -757,6 +770,9 @@ def exercise_channel_card(context):
         diagnose(f"OK on '{CARD_BUTTON}' did not show the channel card ({context}): the "
                  f"button toggled it off again")
         raise RuntimeError("the ⓘ Info button hid the channel card")
+    if dead(after):
+        skip("the stream failed while the card was up")
+        return
     if "▶ Play" in after or any(text.startswith("🔇") for text in after):
         # The OK paused or muted instead: the walk was one control off, and the
         # card below is up from the key press rather than from the button.
@@ -767,6 +783,9 @@ def exercise_channel_card(context):
 
     time.sleep(CARD_RESTART_MARGIN_SECONDS)
     _, nodes = require_ui(f"the recalled card a few seconds later ({context})")
+    if dead(texts_of(nodes)):
+        skip("the stream failed inside the card's ten seconds")
+        return
     if not channel_card_marker(texts_of(nodes), nodes):
         diagnose(f"the recalled channel card was gone {CARD_RESTART_MARGIN_SECONDS} "
                  f"seconds after the OK press ({context}): the recall did not restart "
@@ -774,7 +793,14 @@ def exercise_channel_card(context):
         raise RuntimeError("the recalled channel card did not get its full ten seconds")
     screenshot("android-player-info.png")
 
-    if not poll_ui(hidden, CARD_HIDE_SECONDS + 8, "the recalled card hiding again"):
+    def hidden_or_dead(texts, nodes):
+        return "dead" if dead(texts) else hidden(texts, nodes)
+
+    outcome = poll_ui(hidden_or_dead, CARD_HIDE_SECONDS + 8, "the recalled card hiding again")
+    if outcome == "dead":
+        skip("the stream failed before the card's ten seconds were up")
+        return
+    if not outcome:
         diagnose(f"the recalled channel card did not hide within {CARD_HIDE_SECONDS + 8} "
                  f"seconds of the OK press ({context})")
         raise RuntimeError("the recalled channel card never hid")

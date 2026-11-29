@@ -85,7 +85,7 @@ class ChannelCardGateTests(unittest.TestCase):
                                  side_effect=[("", nodes) for nodes in dumps])
 
     def test_ok_on_the_info_button_shows_the_card_and_it_hides_again(self):
-        with self.device(PLAYING, WITH_CARD, WITH_CARD):
+        with self.device(PLAYING, WITH_CARD, WITH_CARD, WITH_CARD):
             self.gate.exercise_channel_card("channel 'ACC'")
 
         self.assertEqual(self.presses, self.WALK_TO_INFO,
@@ -101,7 +101,7 @@ class ChannelCardGateTests(unittest.TestCase):
         self.assertTrue(any(line.startswith("CARD PASS") for line in self.progress))
 
     def test_a_button_that_hides_the_card_fails_the_gate(self):
-        with self.device(PLAYING, PLAYING):  # OK left no card on screen
+        with self.device(PLAYING, WITH_CARD, PLAYING):  # OK left no card on screen
             with self.assertRaises(RuntimeError):
                 self.gate.exercise_channel_card("channel 'ACC'")
         self.assertTrue(any("toggled it off" in line for line in self.diagnosed),
@@ -111,14 +111,14 @@ class ChannelCardGateTests(unittest.TestCase):
         # Paused instead of recalled: the walk was one control off, and the card
         # would be up from the key press rather than from the button.
         paused = WITH_CARD[:] + [node("▶ Play", focusable="true")]
-        with self.device(PLAYING, paused):
+        with self.device(PLAYING, WITH_CARD, paused):
             with self.assertRaises(RuntimeError):
                 self.gate.exercise_channel_card("channel 'ACC'")
         self.assertTrue(any("another transport control" in line for line in self.diagnosed),
                         self.diagnosed)
 
     def test_a_card_that_loses_its_ten_seconds_fails_the_gate(self):
-        with self.device(PLAYING, WITH_CARD, PLAYING):  # recalled, then gone early
+        with self.device(PLAYING, WITH_CARD, WITH_CARD, PLAYING):  # recalled, then gone early
             with self.assertRaises(RuntimeError):
                 self.gate.exercise_channel_card("channel 'ACC'")
         self.assertTrue(any("did not restart" in line for line in self.diagnosed),
@@ -127,7 +127,7 @@ class ChannelCardGateTests(unittest.TestCase):
     def test_up_is_tried_before_down_when_the_row_does_not_take_the_focus(self):
         gate_polls = iter([["hidden"], None, ["seen"], ["seen"], ["seen"]])
         with mock.patch.object(self.gate, "poll_ui", side_effect=lambda *a, **k: next(gate_polls)):
-            with self.device(PLAYING, WITH_CARD, WITH_CARD):
+            with self.device(PLAYING, WITH_CARD, WITH_CARD, WITH_CARD):
                 self.gate.exercise_channel_card("channel 'ACC'")
         self.assertEqual(self.presses, [
             "KEYCODE_DPAD_UP",
@@ -147,6 +147,28 @@ class ChannelCardGateTests(unittest.TestCase):
         self.assertEqual(self.presses, [])
         self.assertEqual(self.polled, [])
         self.assertTrue(any("skipped" in line for line in self.progress))
+
+    def test_a_feed_that_dies_mid_check_skips_instead_of_failing(self):
+        # The error card pins the channel card on purpose, so a dead feed is not
+        # a lost ten seconds: the walk has to say so rather than go red.
+        died = WITH_CARD + [node("This stream is not playing")]
+        with self.device(PLAYING, WITH_CARD, died):
+            self.gate.exercise_channel_card("channel 'ACC'")
+        self.assertEqual(self.diagnosed, [])
+        self.assertTrue(any("stream failed" in line for line in self.progress),
+                        self.progress)
+
+    def test_a_feed_that_dies_before_the_ok_never_presses_it(self):
+        died = PLAYING + [node("This stream is not playing")]
+        with self.device(PLAYING, died):
+            self.gate.exercise_channel_card("channel 'ACC'")
+        # The walk stopped with the focus on ⓘ Info: the two OKs are the pause
+        # probe and its resume, and the third one - the card's recall - never came.
+        self.assertEqual(self.presses.count("KEYCODE_DPAD_CENTER"), 2, self.presses)
+        self.assertEqual(self.presses[-1], "KEYCODE_DPAD_RIGHT")
+        self.assertEqual(self.diagnosed, [])
+        self.assertTrue(any("failed before the OK press" in line for line in self.progress),
+                        self.progress)
 
 
 class TransportWalkTests(unittest.TestCase):
