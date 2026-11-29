@@ -595,6 +595,70 @@ def big_screen_marker(texts, nodes):
     return next((text for text in texts if text == "ⓘ Info"), None)
 
 
+# 1.1.31 card gate. The card hides itself ten seconds after the last recall
+# (PlayerScreen's INFO_OVERLAY_VISIBLE_MS); the waits below add room for a slow
+# dump. The OK press arrives with the card deliberately left alone for most of
+# that window, so the check proves the recall restarted the clock instead of the
+# card just happening to still be inside its first ten seconds.
+CARD_HIDE_SECONDS = 10
+CARD_RESTART_MARGIN_SECONDS = 4
+CARD_BUTTON = "ⓘ Info"
+# The card's last line. Nothing else in the app draws it, so its presence is
+# what "the channel card is up" means to the gate; a prefix match survives the
+# line wrapping or gaining a word.
+CARD_HINT = "Back tucks this"
+
+
+def channel_card_marker(texts, nodes):
+    """The on-demand channel card: only its last line carries the Back hint."""
+    return next((text for text in texts if text.startswith(CARD_HINT)), None)
+
+
+def focused_label(nodes):
+    """The label of the button the remote's focus is on.
+
+    uiautomator writes one pre-order list, so a focused view is followed by its
+    own children: read their text up to the next focusable view. Compose puts a
+    button's label in a child TextView, which is why the focused node itself is
+    usually empty.
+    """
+    for index, node in enumerate(nodes):
+        if node.get("focused") != "true":
+            continue
+        own = (node.get("text") or "").strip()
+        if own:
+            return own
+        for child in nodes[index + 1:]:
+            if child.get("focusable") == "true":
+                break
+            text = (child.get("text") or "").strip()
+            if text:
+                return text
+    return ""
+
+
+def focus_with_remote(label, rows=3, steps=6):
+    """Walks the remote's focus onto a control, the way a viewer does.
+
+    The gate used to reach every button by tapping its centre, which never
+    travels the key path through PlayerScreen's preview handler - exactly where
+    1.1.31's ⓘ Info defect lived, because a remote's OK reaches that handler
+    before the focused button's action. Down enters a control row and right
+    walks it; the row repeats if the focus wraps.
+    """
+    for row in range(1, rows + 1):
+        key("KEYCODE_DPAD_DOWN")
+        for step in range(steps):
+            _, nodes = require_ui(f"the remote's focus looking for '{label}'")
+            found = focused_label(nodes)
+            if found == label:
+                progress(f"remote focus reached '{label}' (row {row}, press {step + 1})")
+                return True
+            key("KEYCODE_DPAD_RIGHT")
+        progress(f"row {row} did not hold '{label}' (focus was on '{found}')")
+    return False
+
+
 def first_visible_channel(texts, candidates):
     """The first candidate whose card title is visible on screen.
 
@@ -650,6 +714,69 @@ def press_back_until_dock_closed(context):
         progress(f"the update popup took the Back press ({context}); pressing again")
         key("KEYCODE_BACK")
     wait_alive(dock_closed, f"the closed side player ({context})")
+
+
+def exercise_channel_card(context):
+    """Proves the ⓘ Info button and its ten seconds through real remote keys.
+
+    1.1.31 fixed two defects on this card, and neither is visible to a tap: a
+    remote's OK lands on the player's preview key handler before the focused
+    button, so the key press recalled the card and the button's own toggle then
+    hid it; and a recall that did not change infoVisible left the old deadline
+    in place, so a card recalled late vanished at once. This presses the keys a
+    viewer presses and watches the card through both.
+    """
+    _, nodes = require_ui(f"the channel card on the big screen ({context})")
+    texts = texts_of(nodes)
+    if any("This stream is not playing" in text
+           or "servers for this channel were tried" in text for text in texts):
+        # A dead channel keeps the card up on purpose, so there is no clock to
+        # watch; the rest of the player walk still runs.
+        progress(f"channel card check skipped ({context}): the stream is on its error card")
+        return
+
+    def hidden(texts, nodes):
+        return None if channel_card_marker(texts, nodes) else texts
+
+    if not poll_ui(hidden, CARD_HIDE_SECONDS + 8, "the card auto-hiding"):
+        diagnose(f"the channel card was still up {CARD_HIDE_SECONDS + 8} seconds after "
+                 f"the channel opened ({context}). Texts: {sorted(set(texts))[:40]}")
+        raise RuntimeError("the channel card never hid on its own")
+    progress(f"channel card hid on its own ({context})")
+
+    if not focus_with_remote(CARD_BUTTON):
+        diagnose(f"the remote's focus never reached '{CARD_BUTTON}' ({context}). "
+                 f"Texts: {sorted(set(texts))[:40]}")
+        raise RuntimeError(f"could not focus '{CARD_BUTTON}' with the remote")
+    progress(f"'{CARD_BUTTON}' is focused; pressing the remote's OK")
+
+    # Every key press above recalled the card, so wait out most of its window
+    # before the OK: on the 1.1.29 clock that press hides the card almost
+    # immediately instead of giving it ten seconds more.
+    time.sleep(CARD_HIDE_SECONDS - 2)
+    key("KEYCODE_DPAD_CENTER")
+    _, nodes = require_ui(f"the card after OK on '{CARD_BUTTON}' ({context})")
+    if not channel_card_marker(texts_of(nodes), nodes):
+        diagnose(f"OK on '{CARD_BUTTON}' did not show the channel card ({context}): the "
+                 f"button toggled it off again")
+        raise RuntimeError("the ⓘ Info button hid the channel card")
+    progress(f"'ⓘ Info' showed the card with the remote's OK ({context})")
+
+    time.sleep(CARD_RESTART_MARGIN_SECONDS)
+    _, nodes = require_ui(f"the recalled card a few seconds later ({context})")
+    if not channel_card_marker(texts_of(nodes), nodes):
+        diagnose(f"the recalled channel card was gone {CARD_RESTART_MARGIN_SECONDS} "
+                 f"seconds after the OK press ({context}): the recall did not restart "
+                 f"its {CARD_HIDE_SECONDS} seconds")
+        raise RuntimeError("the recalled channel card did not get its full ten seconds")
+    screenshot("android-player-info.png")
+
+    if not poll_ui(hidden, CARD_HIDE_SECONDS + 8, "the recalled card hiding again"):
+        diagnose(f"the recalled channel card did not hide within {CARD_HIDE_SECONDS + 8} "
+                 f"seconds of the OK press ({context})")
+        raise RuntimeError("the recalled channel card never hid")
+    progress(f"CARD PASS: ⓘ Info showed the card on the remote and it hid again "
+             f"{CARD_HIDE_SECONDS} seconds later ({context})")
 
 
 def exercise_player_transitions(meta, context):
@@ -709,6 +836,7 @@ def exercise_player_transitions(meta, context):
         diagnose(f"the app died growing the side player ({context})")
         raise RuntimeError("app process died growing the side player")
     screenshot("android-player.png")
+    exercise_channel_card(context)
     progress(f"big screen composed ({context}); tucking it back")
 
     # Back tucks the big screen into the dock again, and Back in the dock closes
