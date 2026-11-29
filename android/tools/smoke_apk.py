@@ -587,12 +587,12 @@ def side_card_marker(texts, nodes):
 
 
 def big_screen_marker(texts, nodes):
-    """The full-screen player: 1.1.4 removed its bottom buttons, so the gate
-    reads the Back hint pinned along the bottom instead. The docked layout's
-    own hint ("OK on the picture for full screen ...") never contains this
-    line, and the big screen composes it in every state - playing, buffering
-    and the error card alike."""
-    return next((text for text in texts if "Press Back to tuck this into the side player" in text), None)
+    """The full-screen player: only the big screen composes "ⓘ Info" (the dock
+    says "⤢ Big screen" instead), and it is there in every state - playing,
+    buffering and the error card alike. It replaced the permanent Back hint,
+    which sat over the stream for the whole session and is no longer composed;
+    Back is now described in the on-demand channel card."""
+    return next((text for text in texts if text == "ⓘ Info"), None)
 
 
 def first_visible_channel(texts, candidates):

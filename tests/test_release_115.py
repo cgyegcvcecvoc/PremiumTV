@@ -90,7 +90,9 @@ class RemoteResponsiveness115Tests(unittest.TestCase):
         self.assertIn("KEYCODE_DPAD_RIGHT", home)
         self.assertIn("CHANNEL_NUMBER_ENTRY_DELAY_MS", home)
         self.assertIn("findChannelByNumber(currentChannels.value, number)", home)
-        self.assertIn("Press OK to tune now, or wait a moment", home)
+        # 1.1.30 moved the entry card into ChannelNumberOverlay.kt so the
+        # full-screen player shows the same tuner; the hint moved with it.
+        self.assertIn("Press OK to tune now, or wait a moment", text(UI / "ChannelNumberOverlay.kt"))
         self.assertIn("Search · remote digits tune", home)
         self.assertIn("KeyEvent.KEYCODE_9", tuner)
         self.assertIn("KeyEvent.KEYCODE_PERIOD", tuner)

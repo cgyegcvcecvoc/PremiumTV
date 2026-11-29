@@ -8,7 +8,7 @@ server, no build step — published with GitHub Pages.
 
 ## What the page does
 
-- **Download the apps.** The latest complete Stable release (currently **1.1.29** — player info on demand, on Android TV, macOS, Linux and web). Every asset (Android APK, macOS .dmg/.pkg for Intel and Apple Silicon, Linux AppImage/.deb/tarball), file sizes, SHA-256 checksums and install help — all linking at the GitHub release assets. The build is promoted only after its APK and all four Mac installers are published, so the page never replaces working downloads with empty links. Retired preview builds are never listed.
+- **Download the apps.** The latest complete Stable release (currently **1.1.30** — channel surfing, on Android TV, macOS, Linux and web). Every asset (Android APK, macOS .dmg/.pkg for Intel and Apple Silicon, Linux AppImage/.deb/tarball), file sizes, SHA-256 checksums and install help — all linking at the GitHub release assets. The build is promoted only after its APK and all four Mac installers are published, so the page never replaces working downloads with empty links. Retired preview builds are never listed.
 - **The best working M3U for your country.** The page detects the visitor's
   country in their browser (ipwho.is / ipapi.co / country.is — nothing is sent
   to us), preselects it, and offers the country's confirmed-working playlist:
@@ -26,13 +26,13 @@ server, no build step — published with GitHub Pages.
   to. The page also re-fetches `docs/data/changelog.json` from the repository
   and picks up entries added after the page was deployed.
 
-## Current stable: 1.1.29
+## Current stable: 1.1.30
 
-1.1.29 makes the full-screen channel card on demand: it is shown when a channel opens, hides itself after ten seconds so it stops covering the picture, and comes back on any remote key or the new **ⓘ Info** button. The card also names the channel number and the programme that follows. Only the Android full-screen player changed. Full notes: [`release-notes-1.1.29.md`](../release-notes-1.1.29.md).
+1.1.30 lets the remote change channels without leaving the picture: **CH+** and **CH−** walk the list you were browsing, and the number keys tune straight to a channel through the browser's own tuner. Every surf or tune is confirmed by the channel card, which then leaves the picture alone. Only the Android full-screen player changed. Full notes: [`release-notes-1.1.30.md`](../release-notes-1.1.30.md).
 
-It installs in place over every earlier build: Android `101290000` is above
+It installs in place over every earlier build: Android `101300000` is above
 every released versionCode, and the Mac DMG replaces the old copy. Builds from
-1.1.0 on (and every 1.0.4–1.0.9 build through their own updater) find 1.1.29 in
+1.1.0 on (and every 1.0.4–1.0.9 build through their own updater) find 1.1.30 in
 **Settings → App updates**; the downloaded installer is checksum-verified before
 it is opened.
 

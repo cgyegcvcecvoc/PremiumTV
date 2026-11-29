@@ -110,36 +110,12 @@ jobs:
           TAG: ${{ github.event.release.tag_name }}
         run: |
           set -uo pipefail
-          version="${TAG#v}"
-          mac=$(python3 scripts/release_version.py --macos "$version" 2>/dev/null || printf '%s' "$version")
-          required="PremiumTV-$version-debug.apk"
-          for arch in arm64 x64; do
-            for ext in dmg pkg; do
-              required="$required PremiumTV-$mac-mac-$arch.$ext"
-            done
-          done
-          deadline=$((SECONDS + 2700))
-          while :; do
-            assets=$(gh api "repos/$GITHUB_REPOSITORY/releases/tags/$TAG" \
-              --jq '[.assets[].name] | join(" ")' 2>/dev/null || true)
-            missing=""
-            for want in $required; do
-              case " $assets " in
-                *" $want "*) ;;
-                *) missing="$missing $want" ;;
-              esac
-            done
-            if [ -z "$missing" ]; then
-              echo "Every installer for $TAG is attached."
-              break
-            fi
-            if [ "$SECONDS" -ge "$deadline" ]; then
-              echo "::warning::Still waiting for:$missing - redeploying with the newest complete release."
-              break
-            fi
-            echo "Waiting for:$missing"
-            sleep 60
-          done
+          # The same definition of "complete" the publish workflow and the
+          # scheduled check use; a warning here keeps the release visible on
+          # the previous complete version instead of publishing a bare one.
+          if ! python3 scripts/verify_release_assets.py --tag "$TAG" --wait 2700; then
+            echo "::warning::Still waiting for some of $TAG's installers - redeploying with the newest complete release."
+          fi
 
       - name: Ask the main-branch site deploy to pick up the new release
         env:

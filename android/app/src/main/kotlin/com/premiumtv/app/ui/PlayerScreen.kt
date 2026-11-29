@@ -6,11 +6,13 @@ import android.net.Uri
 import android.os.Handler
 import android.os.Looper
 import android.util.Log
+import android.view.KeyEvent as NativeKey
 import android.widget.Toast
 import androidx.activity.compose.BackHandler
 import androidx.annotation.OptIn
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
+import androidx.compose.foundation.focusable
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -45,6 +47,8 @@ import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.focus.FocusRequester
+import androidx.compose.ui.focus.focusRequester
 import androidx.compose.ui.focus.onFocusChanged
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.RectangleShape
@@ -194,6 +198,10 @@ fun PlayerScreen(
     onExpand: () -> Unit = {},
     onMinimize: () -> Unit = {},
     onClose: () -> Unit,
+    // 1.1.30 channel surfing: the list the viewer was browsing, and the one
+    // callback that opens another channel without leaving the player.
+    surfChannels: List<Channel> = emptyList(),
+    onSurf: (Channel) -> Unit = {},
     isFavorite: Boolean = false,
     onToggleFavorite: () -> Unit = {},
     deadUrls: Set<String> = emptySet(),
@@ -268,6 +276,49 @@ fun PlayerScreen(
         if (!infoVisible || errorMessage != null) return@LaunchedEffect
         kotlinx.coroutines.delay(INFO_OVERLAY_VISIBLE_MS)
         infoVisible = false
+    }
+
+    // 1.1.30 channel surfing. A remote's CH+ / CH- keys walk [surfChannels] -
+    // the category, shelf or search result the viewer was looking at when they
+    // opened this channel - and its number keys tune by channel number through
+    // the same [findChannelByNumber] the browser's tuner uses. Every result is
+    // confirmed by the information card, which names the channel now playing;
+    // the entry itself shows in the shared [ChannelNumberOverlay].
+    var numberEntry by remember(channel.url) { mutableStateOf("") }
+    var tuneMessage by remember { mutableStateOf<String?>(null) }
+
+    fun surf(delta: Int): Boolean {
+        val target = channelSurfTarget(surfChannels, channel.url, delta) ?: return false
+        numberEntry = ""
+        tuneMessage = null
+        onSurf(target)
+        return true
+    }
+
+    fun tuneToChannelNumber(entered: String) {
+        if (entered.isBlank()) return
+        numberEntry = ""
+        val target = findChannelByNumber(surfChannels, entered)
+        tuneMessage = when {
+            target == null -> "No channel ${entered.trim()}"
+            target.url == channel.url -> "Already on ${entered.trim()}"
+            else -> "Tuning to ${entered.trim()} · ${target.name}"
+        }
+        if (target != null && target.url != channel.url) onSurf(target)
+        infoVisible = true
+    }
+
+    // Multi-digit numbers: wait for the last digit, exactly as the browser's
+    // tuner does, so "1" then "2" tunes to 12 rather than to 1 and then 2.
+    LaunchedEffect(numberEntry, channel.url) {
+        if (numberEntry.isBlank()) return@LaunchedEffect
+        kotlinx.coroutines.delay(CHANNEL_NUMBER_ENTRY_DELAY_MS)
+        tuneToChannelNumber(numberEntry)
+    }
+    LaunchedEffect(tuneMessage) {
+        if (tuneMessage == null) return@LaunchedEffect
+        kotlinx.coroutines.delay(1_500L)
+        tuneMessage = null
     }
 
     // ONE ExoPlayer for the whole screen, configured with:
@@ -646,25 +697,82 @@ fun PlayerScreen(
         switchNotice = serverSwitchNotice(ServerSwitchReason.Manual, next, playlist.size)
     }
 
-    // Back rides the same ladder as the layout, exactly as the hints under both
-    // layouts promise: on the big screen it tucks the channel into the docked
-    // side player, and in the dock it closes the panel and hands the browser
-    // back. 1.1.2 opens channels docked, so the closing press is now the same
-    // one the viewer makes first - without a handler for it, Back left the app.
+    // Back rides the same ladder as the layout, exactly as the card's line on
+    // the big screen and the hint under the docked layout say: on the big
+    // screen it tucks the channel into the docked side player, and in the dock
+    // it closes the panel and hands the browser back. 1.1.2 opens channels
+    // docked, so the closing press is the same one the viewer makes first -
+    // without a handler for it, Back left the app. Half-typed channel numbers
+    // are cancelled first, so Back never closes a player the viewer was only
+    // trying to type into.
     BackHandler(enabled = true) {
-        if (expanded) onMinimize() else onClose()
+        if (numberEntry.isNotBlank()) {
+            numberEntry = ""
+            tuneMessage = null
+        } else if (expanded) onMinimize() else onClose()
     }
 
     val activeAudioLabel = boundAudioTracks.firstOrNull { it.candidate.selected }?.candidate?.label
         ?: boundAudioTracks.firstOrNull()?.candidate?.label
 
+    // The remote's keys are delivered to the focused subtree, so a full-screen
+    // player has to own the focus: a channel card in the browser behind it
+    // would otherwise keep it and CH+ / the number pad would go nowhere.
+    // Taken when the player grows to full screen and when it changes channel;
+    // DPAD then moves to the buttons as usual.
+    val playerFocus = remember { FocusRequester() }
+    LaunchedEffect(expanded, channel.url) {
+        if (expanded) playerFocus.requestFocusSafely()
+    }
+
     Surface(
         modifier = Modifier
             .fillMaxSize()
+            .focusRequester(playerFocus)
+            .focusable()
             // Any key press recalls the overlay, and the key still reaches the
-            // control it was meant for (false = not consumed).
+            // control it was meant for (false = not consumed) - except the
+            // channel keys and the number pad, which are the player's own and
+            // are consumed so they cannot also click a focused button.
             .onPreviewKeyEvent { event ->
-                if (expanded && event.type == KeyEventType.KeyDown) infoVisible = true
+                if (!expanded) return@onPreviewKeyEvent false
+                val native = event.nativeKeyEvent
+                val down = native.action == NativeKey.ACTION_DOWN
+                if (event.type == KeyEventType.KeyDown) infoVisible = true
+                if (down) {
+                    when (native.keyCode) {
+                        NativeKey.KEYCODE_CHANNEL_UP -> if (surf(1)) return@onPreviewKeyEvent true
+                        NativeKey.KEYCODE_CHANNEL_DOWN -> if (surf(-1)) return@onPreviewKeyEvent true
+                    }
+                }
+                val character = channelNumberCharacterForKey(native.keyCode)
+                if (character != null) {
+                    if (down && native.repeatCount == 0) {
+                        when {
+                            character in '0'..'9' &&
+                                numberEntry.count { it in '0'..'9' } < CHANNEL_NUMBER_MAX_DIGITS ->
+                                numberEntry += character
+                            character == '.' && numberEntry.isNotBlank() && '.' !in numberEntry ->
+                                numberEntry += character
+                        }
+                        tuneMessage = null
+                    }
+                    return@onPreviewKeyEvent true
+                }
+                if (down && numberEntry.isNotBlank()) {
+                    val tuneKey = native.keyCode == NativeKey.KEYCODE_DPAD_CENTER ||
+                        native.keyCode == NativeKey.KEYCODE_ENTER ||
+                        native.keyCode == NativeKey.KEYCODE_NUMPAD_ENTER
+                    if (tuneKey) {
+                        tuneToChannelNumber(numberEntry)
+                        return@onPreviewKeyEvent true
+                    }
+                    val navigationKey = native.keyCode == NativeKey.KEYCODE_DPAD_UP ||
+                        native.keyCode == NativeKey.KEYCODE_DPAD_DOWN ||
+                        native.keyCode == NativeKey.KEYCODE_DPAD_LEFT ||
+                        native.keyCode == NativeKey.KEYCODE_DPAD_RIGHT
+                    if (navigationKey) numberEntry = ""
+                }
                 false
             },
         shape = if (expanded) RectangleShape else RoundedCornerShape(16.dp),
@@ -692,14 +800,20 @@ fun PlayerScreen(
                     factory = { ctx ->
                         PlayerView(ctx).also { view ->
                             view.player = player
-                            view.useController = expanded
-                            view.controllerShowTimeoutMs = 5000
+                            // One controller owns the picture. Media3's built-in
+                            // controller drew its own play/pause (and a second
+                            // scrubber on a VOD) on top of the Compose row, and
+                            // a remote's OK press could land on either. The
+                            // Compose chrome below is the only control layer;
+                            // the view takes no focus, so DPAD reaches it and
+                            // Back still reaches the BackHandler.
+                            view.useController = false
+                            view.isFocusable = false
                             view.setBackgroundColor(android.graphics.Color.BLACK)
                         }
                     },
                     update = { view ->
                         if (view.player !== player) view.player = player
-                        view.useController = expanded
                     },
                 )
 
@@ -717,9 +831,13 @@ fun PlayerScreen(
                         audioNotice = audioNotice,
                         infoVisible = infoVisible,
                         onToggleInfo = { infoVisible = !infoVisible },
+                        isPlaying = isPlaying,
+                        isVodItem = isVodItem,
                         isMuted = isMuted,
                         audioTrackCount = boundAudioTracks.size,
                         activeAudioLabel = activeAudioLabel,
+                        onTogglePlayPause = togglePlayPause,
+                        onSkipByMs = skipByMs,
                         onToggleMute = toggleMute,
                         onCycleAudioTrack = cycleAudioTrack,
                         onRetryAll = {
@@ -729,6 +847,18 @@ fun PlayerScreen(
                         },
                         onClose = onClose,
                     )
+                    // The tuner's own overlay, shared with the browser, sits
+                    // over the picture while digits are being entered and
+                    // while the one-line result is shown.
+                    if (numberEntry.isNotBlank() || tuneMessage != null) {
+                        ChannelNumberOverlay(
+                            number = numberEntry,
+                            message = tuneMessage,
+                            modifier = Modifier
+                                .align(Alignment.BottomEnd)
+                                .padding(end = 28.dp, bottom = 28.dp),
+                        )
+                    }
                 } else {
                     SidePlayerPicture(
                         buffering = buffering,
@@ -1106,9 +1236,13 @@ private fun BoxScope.BigScreenChrome(
     audioNotice: String?,
     infoVisible: Boolean,
     onToggleInfo: () -> Unit,
+    isPlaying: Boolean,
+    isVodItem: Boolean,
     isMuted: Boolean,
     audioTrackCount: Int,
     activeAudioLabel: String?,
+    onTogglePlayPause: () -> Unit,
+    onSkipByMs: (Long) -> Unit,
     onToggleMute: () -> Unit,
     onCycleAudioTrack: () -> Unit,
     onRetryAll: () -> Unit,
@@ -1205,6 +1339,14 @@ private fun BoxScope.BigScreenChrome(
             .padding(end = 32.dp, top = 24.dp),
         horizontalArrangement = Arrangement.spacedBy(10.dp),
     ) {
+        // The transport Media3's controller used to provide, in the one control
+        // layer that is left. Labels match the docked bar's, so the same words
+        // mean the same thing in both layouts.
+        FocusButton(if (isPlaying) "❚❚ Pause" else "▶ Play") { onTogglePlayPause() }
+        if (isVodItem) {
+            FocusButton("↺ 10s") { onSkipByMs(-10_000L) }
+            FocusButton("10s ↻") { onSkipByMs(10_000L) }
+        }
         // The overlay's one permanent control: reachable by remote in every
         // state, so the channel card is never "gone until you leave".
         FocusButton("ⓘ Info") { onToggleInfo() }
@@ -1214,15 +1356,6 @@ private fun BoxScope.BigScreenChrome(
             FocusButton("🔊 $label ($audioTrackCount)") { onCycleAudioTrack() }
         }
     }
-
-    Text(
-        text = "Press Back to tuck this into the side player — it keeps playing while you browse",
-        style = MaterialTheme.typography.labelSmall,
-        color = MutedText,
-        modifier = Modifier
-            .align(Alignment.BottomStart)
-            .padding(start = 32.dp, bottom = 20.dp),
-    )
 }
 
 /**
@@ -1321,6 +1454,16 @@ private fun ChannelInfoCard(
                 overflow = TextOverflow.Ellipsis,
             )
         }
+        // Back tucks the channel into the docked side player, and the picture
+        // no longer carries a permanent line saying so - that line sat over the
+        // stream for the whole session. The instruction lives in this card
+        // instead: it is shown when a channel opens, brought back by any remote
+        // key or the ⓘ Info button, and gone from the picture after ten seconds.
+        Text(
+            text = "Back tucks this into the side player · it keeps playing",
+            style = MaterialTheme.typography.labelSmall,
+            color = MutedText,
+        )
     }
 }
 

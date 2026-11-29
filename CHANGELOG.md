@@ -10,6 +10,28 @@ This GitHub file is the short index. The detailed Doc and the append-only [`play
 > [Atom feed](https://cgyegcvcecvoc.github.io/PremiumTV/data/feed.xml) show it.
 > If the site does not show a change, the generator was not re-run.
 
+## 2026-11-29 — Version 1.1.30: Channel surfing
+
+- **The full-screen player can change channel.** A remote's CH+ and CH− keys walk the list the viewer was browsing — the category, personal shelf or search results they opened the channel from — wrapping at both ends so neither key goes dead. `channelSurfTarget` in `ChannelSurfing.kt` is the one rule, and a channel published twice is skipped instead of stalling the key.
+- **The number keys tune, through the browser's own tuner.** Digits type into the shared `ChannelNumberOverlay` (the same "TUNE TO CHANNEL" card the browser shows), auto-tune after the same 900 ms pause so 1 then 2 means 12, tune immediately on OK, and cancel on a DPAD move or Back. Lookup is `findChannelByNumber`, not a second implementation.
+- **Every surf or tune is confirmed by the channel card**, which names the channel now playing and then removes itself after ten seconds as in 1.1.29. "No channel 99" and "Already on 12" stay in the entry overlay rather than claiming a change that did not happen.
+- **Surfing replaces the channel in place.** `AppRoot` swaps the playing channel and keeps the layout — full screen stays full screen, the dock stays docked — and records the new channel under Recently watched. A full-screen player now takes the focus when it grows, so the remote's keys reach it instead of a card in the browser behind it.
+- **Released as 1.1.30** (Android `versionCode 101300000`, macOS `1.1.30`).
+
+## 2026-11-29 — One control layer, and Back leaves the picture
+
+- **Media3's controller is off, so nothing doubles up.** The full-screen player had both Media3's built-in controller and the Compose chrome bound to the same view, so a key press could raise a second play/pause and scrubber over the first. The Compose row is now the only control layer, and the view takes no focus, so DPAD reaches those buttons instead of being swallowed by a controller that would never show.
+- **The transport Media3 used to draw moved into that row.** Play/pause is always there, and a VOD gets the same ↺ 10s / 10s ↻ skips as the docked bar, with identical labels in both layouts. Mute, the audio-track switcher and ⓘ Info keep their places.
+- **The permanent Back hint is gone from the picture.** The line "Press Back to tuck this into the side player" sat along the bottom of every full-screen stream for the whole session. Back is now the last line of the on-demand channel card — shown when a channel opens, recalled by any remote key or ⓘ Info, and gone from the picture after ten seconds — so the behaviour is still explained without text covering the video.
+- **The emulator smoke gate marks full screen by the ⓘ Info button**, which is composed in every full-screen state and in neither docked one, instead of by the hint that no longer exists.
+
+## 2026-11-29 — A release with no installers cannot go quiet
+
+- **Publishing now refreshes the download page and checks it.** The publish workflow waited for the APK and the four Mac installers, then asked Pages to redeploy and stopped there — so when 1.1.29's assets arrived after the push-triggered deploy, the site kept advertising 1.1.28 until the deploy was run by hand. It now reads the live `data/site.json` back until it names the new version, asks for a second deploy if the first was cancelled, and fails the job instead of leaving a stale page behind.
+- **One definition of a complete release, and it is tested.** `scripts/verify_release_assets.py` names the expected set exactly: `PremiumTV-<version>-debug.apk`, both Mac formats for both architectures, `SHA256SUMS-{android,macos}.txt` and `BUILD-SOURCE-{android,macos}.txt`, with a four-part release borrowing its compatibility alias's Mac files. A draft, a zero-byte upload or a missing file is reported by name; Linux is a note, never a failure.
+- **A bare release now fails a run instead of waiting to be noticed.** `.github/workflows/release-verify.yml` runs the check after every Android, macOS and Linux build and once a day, fails with the missing names, and opens (or updates) an issue titled `Release v… is missing installers`; it closes that issue once the set is complete. The release guard still checks ordering only — this checks completeness.
+- **The Pages release job and the publish workflow share the check.** Neither keeps its own copy of the required file names, and `docs/RELEASING.md` documents the one script, the live-page confirmation and the daily check.
+
 ## 2026-11-29 — Version 1.1.29: Player info on demand
 
 - **The full-screen channel card no longer owns the screen.** Android's player composed the channel name, server, programme and description for the whole session, so it covered score bugs and other on-screen graphics and could not be dismissed — the same complaint 1.1.4 answered for the bottom buttons. It now appears when a channel opens, hides itself after ten seconds, and leaves the picture alone.

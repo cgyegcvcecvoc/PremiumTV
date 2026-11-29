@@ -122,12 +122,16 @@ class LinuxBuildTests(unittest.TestCase):
         self.assertIn("gh release upload", workflow)
 
     def test_the_publish_workflow_starts_linux_but_does_not_wait_for_it(self):
+        import verify_release_assets  # noqa: E402
+
         publish = text(".github/workflows/publish-release.yml")
         self.assertIn("gh workflow run linux-build.yml --ref \"$TAG\" -f channel=stable", publish)
-        # The required list stays Android + macOS: a Linux build that fails must
-        # not hold the APK and the Mac disk images hostage.
-        required = publish[publish.index("required=("):publish.index("deadline=")]
-        self.assertNotIn("AppImage", required)
+        # The expected set stays Android + macOS: a Linux build that fails must
+        # not hold the APK and the Mac disk images hostage. It is defined once,
+        # in the verifier, so check that definition rather than the YAML.
+        required = verify_release_assets.required_assets("1.1.18")
+        self.assertNotIn("AppImage", " ".join(required))
+        self.assertIn("AppImage", " ".join(verify_release_assets.optional_linux_assets("1.1.18")))
         self.assertIn("Linux installers still pending", publish)
 
     def test_the_hub_and_the_download_site_offer_the_linux_build(self):

@@ -24,7 +24,9 @@ bump:
    an installed app see the version: the in-app update centre only offers a
    published, non-draft, non-prerelease release that is numerically above the
    installed build and has that platform's installer attached.
-6. Record the publication (see “After publication” at the end).
+6. Wait for the publish run to finish: it waits for the installers, refreshes
+   the download site and confirms the live page promotes the new version.
+7. Record the publication (see “After publication” at the end).
 
 No question back to the user is needed for any of those steps. The name, the
 number and the notes all come from the rules below.
@@ -36,7 +38,8 @@ and guide fetches, confined local files, pinned macOS player libraries, and
 discovery that will not promote this repository. The next release is the next
 patch and its own theme (`python scripts/new_version.py --next` prints both);
 the standard themes this tooling already knows are `local-channels`, `a-and-e`,
-`version-scheme`, `resilient-playback` and `hardened-sources`.
+`version-scheme`, `resilient-playback`, `hardened-sources` and
+`channel-surfing`.
 
 ## The naming system
 
@@ -114,6 +117,36 @@ numerically above the installed version, and whose installer for that platform
 is already attached. Once published, the next daily check — or pressing
 **Check for update** — shows it, downloads once, verifies the SHA-256 file and
 installs it.
+
+## A release without installers cannot stay quiet
+
+`scripts/verify_release_assets.py` is the one definition of a complete release:
+the APK, both Mac formats for both architectures, their `SHA256SUMS-*.txt` and
+their `BUILD-SOURCE-*.txt` files. Linux is reported as a note, never required,
+because its build is not waited for.
+
+```bash
+python scripts/verify_release_assets.py --version 1.1.29   # the live release
+python scripts/verify_release_assets.py --latest --json    # newest stable, machine-readable
+python scripts/verify_release_assets.py --tag v1.1.29 --wait 3900
+```
+
+Three things use it, so “requested a deploy” and “the release page exists” are
+never mistaken for “there is something to install”:
+
+- **The publish workflow waits with it**, then asks for the Pages deploy and
+  reads the live `docs/data/site.json` back until the download page names the
+  new version — twice, then fails. 1.1.29's assets arrived after the
+  push-triggered deploy, so the site advertised 1.1.28 until the deploy was run
+  by hand; that window is the failure this closes.
+- **The Pages release job** uses the same check before redeploying, and falls
+  back to the newest complete release with a warning instead of publishing a
+  bare tag.
+- **`release-verify.yml` runs it after every installer build and once a day**,
+  fails with the missing file names and opens (or updates) an issue, so a bare
+  release is reported instead of waiting to be noticed.
+
+The release guard only checks *ordering*; this checks *completeness*.
 
 ## After publication
 

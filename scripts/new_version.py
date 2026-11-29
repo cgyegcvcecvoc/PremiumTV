@@ -54,6 +54,7 @@ KNOWN_RELEASE_NAMES = {
     "version-scheme": "Named releases",
     "resilient-playback": "Resilient playback",
     "hardened-sources": "Hardened sources",
+    "channel-surfing": "Channel surfing",
 }
 
 # Standard one-line notes for the features whose wording must not drift.
@@ -75,6 +76,11 @@ STANDARD_NOTES = {
     "hardened-sources": (
         "Source playlist and guide fetches verify TLS; only live stream probes allow broken certificates.",
         "Configured source URLs must be http(s) without credentials; relative local files stay in-repo.",
+    ),
+    "channel-surfing": (
+        "CH+ and CH− change channel inside full screen, in the order you were browsing.",
+        "The remote's number keys tune straight to a channel, using the browser's own tuner.",
+        "Every surf or tune is confirmed by the channel card, which then leaves the picture.",
     ),
 }
 

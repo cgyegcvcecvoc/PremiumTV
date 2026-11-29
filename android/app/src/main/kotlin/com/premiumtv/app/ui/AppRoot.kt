@@ -72,6 +72,12 @@ fun AppRoot(viewModel: TvViewModel = viewModel()) {
     // The side player: a channel keeps playing in the docked right-hand panel
     // while the category rail and channel list stay usable.
     var sidePlayer by rememberSaveable { mutableStateOf(false) }
+    // 1.1.30 channel surfing: the list the Channels tab was showing when a
+    // channel opened. CH+ / CH- inside the player walk this list, so the keys
+    // follow the category, shelf or search the viewer is actually browsing.
+    // The library is the fallback when nothing was browsed (the guide, the
+    // events tab, or a channel reopened at launch).
+    var browsingChannels by remember { mutableStateOf<List<Channel>>(emptyList()) }
     // Recently watched + Favorites (1.0.6), persisted per device.
     val appContext = LocalContext.current.applicationContext
     val setupPrefs = remember(appContext) { appContext.getSharedPreferences("premiumtv_setup", android.content.Context.MODE_PRIVATE) }
@@ -273,6 +279,7 @@ fun AppRoot(viewModel: TvViewModel = viewModel()) {
                                     health.clear()
                                     deadUrls = emptySet()
                                 },
+                                onBrowsingChannels = { browsingChannels = it },
                                 onSelect = { channel ->
                                     // Opening a channel files it under Recently watched.
                                     shelves.recordRecent(channel.url)
@@ -358,6 +365,17 @@ fun AppRoot(viewModel: TvViewModel = viewModel()) {
                             isFavorite = channel.url in favoriteKeys,
                             onToggleFavorite = { toggleFavorite(channel) },
                             deadUrls = deadUrls,
+                            surfChannels = browsingChannels.ifEmpty { current.library.channels },
+                            // Surfing replaces the playing channel in place, so
+                            // the layout stays as it is: full screen stays full
+                            // screen, the dock stays docked.
+                            onSurf = { next ->
+                                shelves.recordRecent(next.url)
+                                recentKeys = shelves.recentKeys()
+                                val nextServers = channelIndex?.serversFor(next)
+                                    ?: serversFor(next, current.library.channels)
+                                playing = next to nextServers
+                            },
                             onFeedFailed = recordFeedFailure,
                             onChannelDead = recordFeedFailure,
                         )

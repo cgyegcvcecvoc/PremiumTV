@@ -8,11 +8,16 @@ class ReleaseDispatchTest(unittest.TestCase):
         self.assertIn('actions: write', workflow)
         self.assertIn('gh workflow run android-build.yml --ref "$TAG"', workflow)
         self.assertIn('gh workflow run macos-build.yml --ref "$TAG"', workflow)
-        self.assertIn('PremiumTV-$VERSION-debug.apk', workflow)
-        self.assertIn('for arch in arm64 x64', workflow)
-        self.assertIn('for ext in dmg pkg', workflow)
-        self.assertIn('gh workflow run pages.yml --ref main', workflow)
-        self.assertLess(workflow.index('if [ "${#missing[@]}" -eq 0 ]'), workflow.index('gh workflow run pages.yml --ref main'))
+        # The expected installer set is defined once, in the tested verifier
+        # (tests/test_verify_release_assets.py), and the site refresh happens
+        # only after it reports the release complete.
+        wait = workflow.index('scripts/verify_release_assets.py --tag "$TAG" --wait')
+        dispatch = workflow.index('gh workflow run pages.yml --ref main')
+        self.assertLess(wait, dispatch)
+        # A requested redeploy is not a refreshed page: the live data has to
+        # name the release, with a second attempt before the job fails.
+        self.assertIn('if promotes_version; then', workflow)
+        self.assertIn('for attempt in 1 2', workflow)
 
 
 if __name__ == '__main__':

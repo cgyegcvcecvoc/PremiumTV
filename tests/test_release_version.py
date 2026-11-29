@@ -309,9 +309,9 @@ class ReleasePublicationTests(unittest.TestCase):
     def test_the_site_waits_for_the_installers_before_promoting(self):
         text = (ROOT / ".github" / "workflows" / "pages.yml").read_text(encoding="utf-8")
         self.assertIn("Wait for this release's installers", text)
-        self.assertIn("PremiumTV-$version-debug.apk", text)
-        self.assertIn("PremiumTV-$mac-mac-$arch.$ext", text)
-        self.assertIn("release_version.py --macos", text)
+        # The expected file names live in one tested script now, so the site
+        # waits with it instead of keeping a second copy of the list.
+        self.assertIn('scripts/verify_release_assets.py --tag "$TAG" --wait', text)
         self.assertLess(text.index("Wait for this release's installers"),
                         text.index("gh workflow run pages.yml"),
                         "the wait has to finish before the redeploy is asked for")

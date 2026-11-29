@@ -159,6 +159,10 @@ internal fun HomeScreen(
     favoriteUrls: Set<String> = emptySet(),
     onToggleFavorite: (Channel) -> Unit = {},
     onSelect: (Channel) -> Unit,
+    // 1.1.30: the list the Channels tab is showing, so CH+ / CH- inside the
+    // player walk what the viewer was browsing (AppRoot falls back to the
+    // whole library when nothing was browsed, e.g. after the guide).
+    onBrowsingChannels: (List<Channel>) -> Unit = {},
     onForceRefresh: () -> Unit,
     onReset: () -> Unit,
     onCheckForUpdate: () -> Unit,
@@ -353,6 +357,7 @@ internal fun HomeScreen(
                 favoriteUrls, onToggleFavorite, playerDocked, selectedCategory, onCategoryChange,
                 localChannels = localChannels, localLabel = localLabel, localMarkets = localMarkets,
                 onEditLocalChannels = onEditLocalChannels,
+                onBrowsingChannels = onBrowsingChannels,
             )
             HomeTab.Events -> EventsScreen(
                 sections = liveSections,
@@ -420,6 +425,7 @@ private fun CategoriesScreen(
     localLabel: String = "",
     localMarkets: List<String> = emptyList(),
     onEditLocalChannels: () -> Unit = {},
+    onBrowsingChannels: (List<Channel>) -> Unit = {},
 ) {
     // A null selection is the category landing page. All channels is an
     // explicit selection, so Back always has a predictable destination.
@@ -589,6 +595,9 @@ private fun CategoriesScreen(
                     val found = matches
                     if (found != null) {
                         Column(modifier = Modifier.weight(1f).fillMaxHeight()) {
+                            // 1.1.30: surf through the search results, in the
+                            // order they are shown, once a channel is open.
+                            LaunchedEffect(found) { onBrowsingChannels(found) }
                             MiniAction("◀ All categories") { query = ""; onCategoryChange(null) }
                             PaneHeader(
                                 title = "${found.size} channels match “$trimmed”",
@@ -635,6 +644,9 @@ private fun CategoriesScreen(
                             else -> selectedCategory.orEmpty()
                         }
                         Column(modifier = Modifier.weight(1f).fillMaxHeight()) {
+                            // The category or shelf on screen is the list CH+
+                            // and CH- walk while this channel is playing.
+                            LaunchedEffect(visible) { onBrowsingChannels(visible) }
                             MiniAction("◀ All categories") { query = ""; onCategoryChange(null) }
                             PaneHeader(
                                 title = title,
@@ -679,55 +691,6 @@ private fun CategoriesScreen(
                     modifier = Modifier
                         .align(Alignment.BottomEnd)
                         .padding(end = SCREEN_GUTTER, bottom = SCREEN_GUTTER),
-                )
-            }
-        }
-    }
-}
-
-@Composable
-private fun ChannelNumberOverlay(
-    number: String,
-    message: String?,
-    modifier: Modifier = Modifier,
-) {
-    val notFound = message?.startsWith("No channel") == true
-    Surface(
-        modifier = modifier.widthIn(max = 420.dp),
-        shape = RoundedCornerShape(14.dp),
-        color = Color(0xF0141C26),
-        border = BorderStroke(
-            1.dp,
-            if (notFound) Color(0xFFFF8A80) else FocusRing.copy(alpha = 0.85f),
-        ),
-    ) {
-        Column(
-            modifier = Modifier.padding(horizontal = 18.dp, vertical = 12.dp),
-            verticalArrangement = Arrangement.spacedBy(3.dp),
-        ) {
-            Text(
-                text = when {
-                    notFound -> "CHANNEL NOT FOUND"
-                    message != null -> "TUNING"
-                    else -> "TUNE TO CHANNEL"
-                },
-                style = MaterialTheme.typography.labelSmall,
-                color = if (notFound) Color(0xFFFF8A80) else PremiumGold,
-                fontWeight = FontWeight.Bold,
-                letterSpacing = 1.sp,
-            )
-            Text(
-                text = message ?: number,
-                style = MaterialTheme.typography.titleMedium,
-                color = Color.White,
-                maxLines = 1,
-                overflow = TextOverflow.Ellipsis,
-            )
-            if (message == null) {
-                Text(
-                    text = "Press OK to tune now, or wait a moment",
-                    style = MaterialTheme.typography.labelSmall,
-                    color = MutedText,
                 )
             }
         }

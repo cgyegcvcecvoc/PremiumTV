@@ -7,6 +7,27 @@
   <updated>2026-11-29T12:00:00Z</updated>
   <subtitle>Every change recorded in the PremiumTV repository: playlist fixes, app releases, and site updates.</subtitle>
   <entry>
+    <title>Version 1.1.30: Channel surfing</title>
+    <id>urn:premiumtv1:changelog:2026-11-29:version-1-1-30-channel-surfing</id>
+    <link href="https://github.com/cgyegcvcecvoc/PremiumTV/blob/main/CHANGELOG.md"/>
+    <updated>2026-11-29T12:00:00Z</updated>
+    <summary>**The full-screen player can change channel.** A remote's CH+ and CH− keys walk the list the viewer was browsing — the category, personal shelf or search results they opened the channel from — wrapping at both ends so neither key goes dead. `channelSurfTarget` in `ChannelSurfing.kt` is the one rule, and a channel published twice is skipped instead of stalling the key. **The number keys tune, through the browser's own tuner.** Digits type into the shared `ChannelNumberOverlay` (the same "TUNE TO CHANNEL" card the browser shows), auto-tune after the same 900 ms pause so 1 then 2 means 12, tune i</summary>
+  </entry>
+  <entry>
+    <title>One control layer, and Back leaves the picture</title>
+    <id>urn:premiumtv1:changelog:2026-11-29:one-control-layer-and-back-leaves-the-picture</id>
+    <link href="https://github.com/cgyegcvcecvoc/PremiumTV/blob/main/CHANGELOG.md"/>
+    <updated>2026-11-29T12:00:00Z</updated>
+    <summary>**Media3's controller is off, so nothing doubles up.** The full-screen player had both Media3's built-in controller and the Compose chrome bound to the same view, so a key press could raise a second play/pause and scrubber over the first. The Compose row is now the only control layer, and the view takes no focus, so DPAD reaches those buttons instead of being swallowed by a controller that would never show. **The transport Media3 used to draw moved into that row.** Play/pause is always there, and a VOD gets the same ↺ 10s / 10s ↻ skips as the docked bar, with identical labels in both layouts. </summary>
+  </entry>
+  <entry>
+    <title>A release with no installers cannot go quiet</title>
+    <id>urn:premiumtv1:changelog:2026-11-29:a-release-with-no-installers-cannot-go-quiet</id>
+    <link href="https://github.com/cgyegcvcecvoc/PremiumTV/blob/main/CHANGELOG.md"/>
+    <updated>2026-11-29T12:00:00Z</updated>
+    <summary>**Publishing now refreshes the download page and checks it.** The publish workflow waited for the APK and the four Mac installers, then asked Pages to redeploy and stopped there — so when 1.1.29's assets arrived after the push-triggered deploy, the site kept advertising 1.1.28 until the deploy was run by hand. It now reads the live `data/site.json` back until it names the new version, asks for a second deploy if the first was cancelled, and fails the job instead of leaving a stale page behind. **One definition of a complete release, and it is tested.** `scripts/verify_release_assets.py` names </summary>
+  </entry>
+  <entry>
     <title>Version 1.1.29: Player info on demand</title>
     <id>urn:premiumtv1:changelog:2026-11-29:version-1-1-29-player-info-on-demand</id>
     <link href="https://github.com/cgyegcvcecvoc/PremiumTV/blob/main/CHANGELOG.md"/>

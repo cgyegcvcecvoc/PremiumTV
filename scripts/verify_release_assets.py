@@ -1,0 +1,323 @@
+#!/usr/bin/env python3
+"""Verify that a release carries the full installer set its builds promise.
+
+The download site only promotes a release once its APK and four Mac installers
+exist (``latest_complete_stable_release`` in ``scripts/build_site_data.py``),
+and the in-app updaters only offer a release whose installer for their platform
+is attached. Two releases were published *bare* - a tag, a title and notes, but
+no APK and no disk images - and nothing failed: the tag looked published, the
+site kept advertising the previous version, and only someone looking at the
+release page noticed. This script is the one definition of "complete":
+
+    PremiumTV-<version>-debug.apk
+    PremiumTV-<mac>-mac-arm64.dmg      PremiumTV-<mac>-mac-arm64.pkg
+    PremiumTV-<mac>-mac-x64.dmg        PremiumTV-<mac>-mac-x64.pkg
+    SHA256SUMS-android.txt             SHA256SUMS-macos.txt
+    BUILD-SOURCE-android.txt           BUILD-SOURCE-macos.txt
+
+``<mac>`` is the three-part version the Mac build can carry
+(``release_version.macos_version``), so a historical four-part release is
+checked against the compatibility-alias release that holds its Mac files.
+
+Linux is deliberately optional: the publish workflow starts
+``linux-build.yml`` but does not wait for it, because a Linux failure must not
+hold the APK and the disk images hostage. ``optional_linux_assets()`` reports
+the Linux files it has not seen as a note, never as a failure.
+
+Usage::
+
+    python3 scripts/verify_release_assets.py --version 1.1.29
+    python3 scripts/verify_release_assets.py --tag v1.1.29 --releases releases.json
+    python3 scripts/verify_release_assets.py --latest --json
+    python3 scripts/verify_release_assets.py --tag v1.1.29 --wait 3900 --interval 60
+
+Exit code 0 when the set is complete, 1 when it is not (including a ``--wait``
+that reaches its deadline). ``--json`` prints the report instead of prose.
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import os
+import sys
+import time
+import urllib.error
+import urllib.request
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "scripts"))
+import release_version  # noqa: E402
+
+OWNER = "cgyegcvcecvoc"
+REPO = "PremiumTV"
+RELEASES_URL = f"https://api.github.com/repos/{OWNER}/{REPO}/releases?per_page=100"
+USER_AGENT = "PremiumTV-release-asset-verifier/1.0"
+
+
+def tag_of(release: dict) -> str:
+    return str(
+        release.get("tag")
+        or release.get("tag_name")
+        or release.get("tagName")
+        or ""
+    )
+
+
+def is_published(release: dict) -> bool:
+    """A draft or a pre-release is invisible to the site and to both updaters."""
+    draft = release.get("draft", release.get("isDraft"))
+    prerelease = release.get("prerelease", release.get("isPrerelease"))
+    return not draft and not prerelease
+
+
+def assets_of(release: dict) -> dict[str, dict]:
+    return {
+        str(asset.get("name") or ""): asset
+        for asset in release.get("assets") or []
+        if isinstance(asset, dict)
+    }
+
+
+def required_assets(version: str) -> list[str]:
+    """Every file a complete release must carry, in publishing order."""
+    mac = release_version.macos_version(version) or version
+    names = [f"PremiumTV-{version}-debug.apk"]
+    for arch in ("arm64", "x64"):
+        for ext in ("dmg", "pkg"):
+            names.append(f"PremiumTV-{mac}-mac-{arch}.{ext}")
+    names += [
+        "SHA256SUMS-android.txt",
+        "SHA256SUMS-macos.txt",
+        "BUILD-SOURCE-android.txt",
+        "BUILD-SOURCE-macos.txt",
+    ]
+    return names
+
+
+def optional_linux_assets(version: str) -> list[str]:
+    """The Linux set, attached by a build the publish workflow does not wait for."""
+    names = [
+        f"PremiumTV-{version}-linux-{arch}.{ext}"
+        for arch in ("x64", "arm64")
+        for ext in ("AppImage", "deb")
+    ]
+    names.append(f"PremiumTV-{version}-linux-x64.tar.xz")
+    names += ["SHA256SUMS-linux.txt", "BUILD-SOURCE-linux.txt"]
+    return names
+
+
+def newest_stable_version(releases: list[dict]) -> str | None:
+    best: str | None = None
+    for release in releases:
+        if not is_published(release):
+            continue
+        version = release_version.normalize_version(tag_of(release))
+        if version is None:
+            continue
+        if best is None or release_version.compare_versions(version, best) == 1:
+            best = version
+    return best
+
+
+def verify(releases: list[dict], version: str, *, require_linux: bool = False) -> dict:
+    """Report whether ``version`` carries every required file.
+
+    The return value is JSON-serialisable on purpose: the workflows print it
+    with ``--json`` and read the same keys the tests assert on.
+    """
+    tag = f"v{version}"
+    release = next((r for r in releases if tag_of(r) == tag), None)
+    report: dict = {
+        "tag": tag,
+        "version": version,
+        "url": "",
+        "complete": False,
+        "present": [],
+        "missing": [],
+        "empty": [],
+        "linux_missing": [],
+        "problems": [],
+    }
+
+    if release is None:
+        report["problems"].append(f"{tag} is not a published release")
+        report["missing"] = required_assets(version)
+        report["linux_missing"] = optional_linux_assets(version)
+        return report
+
+    report["url"] = str(
+        release.get("html_url")
+        or f"https://github.com/{OWNER}/{REPO}/releases/tag/{tag}"
+    )
+    if not is_published(release):
+        report["problems"].append(
+            f"{tag} is a draft or pre-release; the download page and both updaters ignore it"
+        )
+
+    available = assets_of(release)
+    # A four-part release keeps its Mac installers on the compatibility alias,
+    # so a complete canonical release may borrow that release's files.
+    mac = release_version.macos_version(version)
+    if mac and mac != version:
+        alias = next((r for r in releases if tag_of(r) == f"v{mac}"), None)
+        for name, asset in assets_of(alias or {}).items():
+            available.setdefault(name, asset)
+
+    for name in required_assets(version):
+        asset = available.get(name)
+        if asset is None:
+            report["missing"].append(name)
+            continue
+        if int(asset.get("size") or 0) <= 0:
+            report["empty"].append(name)
+            continue
+        state = str(asset.get("state") or "uploaded")
+        if state != "uploaded":
+            report["problems"].append(f"{name} is {state}, not fully uploaded")
+            continue
+        report["present"].append(name)
+
+    if report["missing"]:
+        report["problems"].append(
+            f"{len(report['missing'])} required file(s) are not attached: "
+            + ", ".join(report["missing"])
+        )
+    if report["empty"]:
+        report["problems"].append(
+            "attached but empty: " + ", ".join(report["empty"])
+        )
+
+    report["linux_missing"] = [
+        name for name in optional_linux_assets(version) if name not in available
+    ]
+    if require_linux and report["linux_missing"]:
+        report["problems"].append(
+            f"{len(report['linux_missing'])} Linux file(s) are not attached: "
+            + ", ".join(report["linux_missing"])
+        )
+
+    report["complete"] = not report["problems"]
+    return report
+
+
+def load_releases_file(path: str | Path) -> list[dict]:
+    """Read a release list (REST or ``gh release list``) or a single release."""
+    data = json.loads(Path(path).read_text(encoding="utf-8"))
+    if isinstance(data, dict):
+        data = [data]
+    if not isinstance(data, list):
+        raise ValueError(f"{path} does not hold a release or a list of releases")
+    return [release for release in data if isinstance(release, dict)]
+
+
+def fetch_releases(token: str | None = None) -> list[dict]:
+    headers = {"User-Agent": USER_AGENT, "Accept": "application/vnd.github+json"}
+    if token:
+        headers["Authorization"] = f"Bearer {token}"
+    request = urllib.request.Request(RELEASES_URL, headers=headers)
+    with urllib.request.urlopen(request, timeout=60) as response:
+        data = json.load(response)
+    if not isinstance(data, list):
+        raise ValueError("the GitHub releases API did not return a list")
+    return [release for release in data if isinstance(release, dict)]
+
+
+def wait_for_complete(loader, version: str, seconds: int, interval: int,
+                      *, require_linux: bool = False, log=print) -> dict:
+    """Poll [loader] until [version] is complete or [seconds] have passed."""
+    deadline = time.monotonic() + max(0, seconds)
+    while True:
+        report = verify(loader(), version, require_linux=require_linux)
+        if report["complete"]:
+            return report
+        remaining = deadline - time.monotonic()
+        if remaining <= 0:
+            return report
+        gaps = report["missing"] + report["empty"]
+        log(f"waiting for {report['tag']}: {', '.join(gaps) or 'release metadata'}")
+        time.sleep(min(interval, remaining))
+
+
+def _problem(message: str) -> None:
+    # Actions only surfaces "::error::" lines as annotations on the run, which
+    # is how a bare release reaches someone who is not reading the raw log.
+    prefix = "::error::" if os.environ.get("GITHUB_ACTIONS") == "true" else "FAIL: "
+    print(f"{prefix}{message}", file=sys.stderr)
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    parser.add_argument("--version", help="version to verify (default: VERSION file)")
+    parser.add_argument("--tag", help="release tag to verify, e.g. v1.1.29")
+    parser.add_argument("--latest", action="store_true",
+                        help="verify the newest published stable release")
+    parser.add_argument("--releases", metavar="FILE",
+                        help="read a release list from FILE instead of the GitHub API")
+    parser.add_argument("--wait", type=int, default=0, metavar="SECONDS",
+                        help="poll until the set is complete (0 checks once)")
+    parser.add_argument("--interval", type=int, default=60, metavar="SECONDS",
+                        help="seconds between --wait polls (default 60)")
+    parser.add_argument("--require-linux", action="store_true",
+                        help="treat the Linux installers as required")
+    parser.add_argument("--json", action="store_true", help="print the report as JSON")
+    args = parser.parse_args(argv)
+
+    token = os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN")
+    if args.releases:
+        def loader() -> list[dict]:
+            return load_releases_file(args.releases)
+    else:
+        def loader() -> list[dict]:
+            return fetch_releases(token)
+
+    try:
+        releases = loader()
+    except (OSError, ValueError, urllib.error.URLError) as error:
+        print(f"error: could not read the release list: {error}", file=sys.stderr)
+        return 1
+
+    if args.latest:
+        version = newest_stable_version(releases)
+        if version is None:
+            print("error: no published stable release to verify", file=sys.stderr)
+            return 1
+    else:
+        version = args.version or (args.tag or "").lstrip("v") or None
+        if version is None:
+            try:
+                version = release_version.current_version()
+            except ValueError as error:
+                print(f"error: {error}", file=sys.stderr)
+                return 1
+        normalized = release_version.normalize_version(version)
+        if normalized is None:
+            print(f"error: {version!r} is not a PremiumTV version", file=sys.stderr)
+            return 1
+        version = normalized
+
+    if args.wait > 0:
+        report = wait_for_complete(loader, version, args.wait, max(1, args.interval),
+                                   require_linux=args.require_linux,
+                                   log=print)
+    else:
+        report = verify(releases, version, require_linux=args.require_linux)
+
+    if args.json:
+        print(json.dumps(report, indent=2, sort_keys=True))
+    else:
+        count = len(report["present"])
+        if report["complete"]:
+            print(f"OK: {report['tag']} carries its full installer set ({count} files).")
+        else:
+            _problem(f"{report['tag']} does not carry its full installer set.")
+            for problem in report["problems"]:
+                _problem(problem)
+        if report["linux_missing"]:
+            print(f"NOTE: Linux installers still pending: {', '.join(report['linux_missing'])}")
+
+    return 0 if report["complete"] else 1
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

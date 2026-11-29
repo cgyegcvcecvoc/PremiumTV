@@ -56,7 +56,11 @@ class PlayerInfoOverlay1129Tests(unittest.TestCase):
         card_body = card.split("\n}\n", 1)[0]
         for must_stay_out in ("errorMessage", "switchNotice", "buffering", "FocusButton"):
             self.assertNotIn(must_stay_out, card_body)
-        self.assertIn('text = "Press Back to tuck this into the side player', body)
+        # The Back instruction no longer sits on the picture for the whole
+        # session; it is the last line of the card, which hides itself.
+        self.assertNotIn("Press Back", body)
+        self.assertIn(
+            'text = "Back tucks this into the side player · it keeps playing"', card_body)
         self.assertIn("if (errorMessage != null) {", body)
 
     def test_the_card_shows_the_channel_number_and_what_follows(self):

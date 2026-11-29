@@ -1,0 +1,151 @@
+name: Verify a release is complete
+
+# A published release that is missing its installers is invisible: the tag and
+# the notes exist, GitHub shows nothing wrong, the download site quietly keeps
+# the previous complete release live, and both in-app updaters skip it. 1.1.14
+# and 1.1.15 shipped that way, and 1.1.29's site stayed on 1.1.28 until someone
+# re-ran the deploy by hand.
+#
+# scripts/verify_release_assets.py is the one definition of the expected set
+# (APK, both Mac formats for both architectures, their checksums and their
+# BUILD-SOURCE files; Linux reported but optional). The publish workflow waits
+# with it and the Pages redeploy uses it too. This workflow runs it after every
+# installer build and once a day, fails with the missing file names, and opens
+# an issue so the gap does not depend on someone reading a log.
+
+on:
+  schedule:
+    # 06:41 New York time, off the hour like the repository's other schedules.
+    - cron: "41 6 * * *"
+      timezone: "America/New_York"
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Version to check; leave blank for the newest published stable release"
+        type: string
+        default: ""
+        required: false
+  workflow_run:
+    workflows:
+      - Build PremiumTV Android APK
+      - Build PremiumTV macOS DMG + PKG
+      - Build PremiumTV Linux AppImage + DEB
+    types: [completed]
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: release-verify
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    name: Check the release's installer set
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v5
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Run the verifier's tests
+        run: python -m unittest discover -s tests -p "test_verify_release_assets.py" -v
+
+      - name: Verify the installer set
+        id: verify
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION_INPUT: ${{ inputs.version }}
+        run: |
+          set -uo pipefail
+          args=(--json)
+          if [ -n "${VERSION_INPUT:-}" ]; then
+            args+=(--version "$VERSION_INPUT")
+          else
+            args+=(--latest)
+          fi
+          status=0
+          python3 scripts/verify_release_assets.py "${args[@]}" \
+            > "$RUNNER_TEMP/release-assets.json" || status=$?
+          tag=$(python3 -c 'import json, os, sys; report = json.load(open(sys.argv[1], encoding="utf-8")); print(report["tag"])' \
+            "$RUNNER_TEMP/release-assets.json" 2>/dev/null || true)
+          echo "tag=$tag" >> "$GITHUB_OUTPUT"
+          python3 - "$RUNNER_TEMP/release-assets.json" >> "$GITHUB_STEP_SUMMARY" <<'PY'
+          import json
+          import sys
+
+          report = json.load(open(sys.argv[1], encoding="utf-8"))
+          if report["complete"]:
+              print(f"### {report['tag']} carries its full installer set")
+              print(f"* Required files attached: {len(report['present'])}")
+          else:
+              print(f"### {report['tag']} is missing installers")
+              for problem in report["problems"]:
+                  print(f"* {problem}")
+          if report["linux_missing"]:
+              print("* Linux installers still pending: " + ", ".join(report["linux_missing"]))
+          else:
+              print("* Linux installers attached.")
+          PY
+          exit "$status"
+
+      - name: File an issue for a release that cannot be installed
+        if: failure() && steps.verify.outputs.tag != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ steps.verify.outputs.tag }}
+        run: |
+          set -euo pipefail
+          title="Release $TAG is missing installers"
+          {
+            echo "The published release [$TAG]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/releases/tag/$TAG)"
+            echo "does not carry the full installer set its platform builds promise."
+            echo
+            python3 - "$RUNNER_TEMP/release-assets.json" <<'PY'
+          import json
+          import sys
+
+          report = json.load(open(sys.argv[1], encoding="utf-8"))
+          for problem in report["problems"]:
+              print(f"- {problem}")
+          PY
+            echo
+            echo "The download site keeps the newest complete release live and both in-app"
+            echo "updaters skip this release, so nobody is offered a broken download - but the"
+            echo "tag itself cannot be installed. Re-run the installer builds at \`$TAG\`"
+            echo "(Actions -> the build workflow -> Run workflow, ref \`$TAG\`), or use"
+            echo "Publish a release with \`attach_macos_run_id\`. This check runs after every"
+            echo "installer build and once a day; close this issue once it passes."
+            echo
+            echo "Run: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+          } > "$RUNNER_TEMP/issue.md"
+          existing=$(gh issue list --state open --limit 100 \
+            --search "in:title \"$title\"" --json number,title \
+            --jq ".[] | select(.title == \"$title\") | .number" | head -n1)
+          if [ -n "$existing" ]; then
+            gh issue comment "$existing" --body-file "$RUNNER_TEMP/issue.md"
+          else
+            gh issue create --title "$title" --body-file "$RUNNER_TEMP/issue.md"
+          fi
+
+      - name: Close the issue once the release is complete
+        if: success() && steps.verify.outputs.tag != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ steps.verify.outputs.tag }}
+        run: |
+          set -euo pipefail
+          title="Release $TAG is missing installers"
+          numbers=$(gh issue list --state open --limit 100 \
+            --search "in:title \"$title\"" --json number,title \
+            --jq ".[] | select(.title == \"$title\") | .number")
+          for number in $numbers; do
+            gh issue close "$number" \
+              --comment "Every required installer for $TAG is attached now, so the check passes."
+          done
