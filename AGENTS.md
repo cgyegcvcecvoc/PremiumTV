@@ -62,6 +62,20 @@ python scripts/build_categories.py
 python -m unittest tests.test_categorize
 ```
 
+## Channel reports
+
+The player's **Report problem** button posts to `report/worker.js` (deployed at
+`https://premiumtv-reports-ceecjc.freebuff.site`), which files the GitHub issue
+for the viewer with `GITHUB_TOKEN` held as a Sites secret. The worker
+fingerprints channel + feed host/path, so rotating tokens never open a second
+issue, and a closed report suppresses a new one for 30 days.
+`scripts/report_intake.py` (`.github/workflows/channel-reports.yml`) is the
+reader: it deep-probes the published feeds, closes the issue with
+`verified-working` when one plays, and labels `needs-source` otherwise. Never
+move the token into a client, a playlist, a release note or this repository.
+Tests: `node --test report/test/report.test.js` and
+`python -m unittest tests.test_report_intake`.
+
 ## Checks
 
 - Python: `python -m unittest discover -s tests`

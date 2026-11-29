@@ -1,0 +1,68 @@
+name: Channel reports
+
+# The PremiumTV report service files one issue per broken feed. This job is the
+# reader: it re-checks the channel's published feeds, closes the issue when one
+# plays, and labels it needs-source when none does so the next scrape or
+# channel hunt can fill the gap. Closing is what removes the issue from the
+# viewer's open-reports view and stops a repeat report from filing anything new.
+#
+# It writes only issues and labels in its own repository; the playlist itself
+# is still published by the data workflows.
+
+on:
+  schedule:
+    # Six times a day, off the scrape's own quarter-hours so it reads a settled
+    # published playlist.
+    - cron: "17 1,5,9,13,17,21 * * *"
+  workflow_dispatch:
+    inputs:
+      apply:
+        description: "Comment, label and close issues (uncheck for a dry run)"
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: channel-reports
+  cancel-in-progress: false
+
+jobs:
+  intake:
+    name: Verify reports and close fixed ones
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Re-check reported channels against the published playlist
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          APPLY: ${{ github.event_name == 'workflow_dispatch' && inputs.apply || github.event_name == 'schedule' }}
+        run: |
+          set -euo pipefail
+          args=()
+          if [ "$APPLY" = "true" ]; then args+=(--apply); fi
+          python3 scripts/report_intake.py "${args[@]}" --json-out report-intake.json
+          {
+            echo "### Channel report intake"
+            echo ""
+            python3 - <<'PY'
+            import json
+            data = json.load(open("report-intake.json"))
+            print(f"- checked: **{data['checked']}**")
+            print(f"- fixed and closed: **{data['resolved']}**")
+            print(f"- still open: **{data['open']}**")
+            print(f"- skipped (no report block): **{data['skipped']}**")
+            for item in data["issues"]:
+                state = "fixed" if item["resolved"] else "open"
+                print(f"- #{item['issue']} {item['channel']}: {state} — {item['reason']}")
+            PY
+          } >> "$GITHUB_STEP_SUMMARY"

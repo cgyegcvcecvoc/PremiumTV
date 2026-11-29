@@ -44,6 +44,7 @@ on:
       - "macos/app/package.json"
       - "macos/app/package-lock.json"
       - "relay/**"
+      - "report/**"
       - "web/**"
       - "macos/app/src/**"
       - "macos/app/test/**"
@@ -107,6 +108,10 @@ jobs:
       - name: Test the blocked-feed relay
         # No dependencies to install: relay/ is deliberately stdlib-only.
         run: node --test relay/test/relay.test.js
+
+      - name: Test the channel-report service
+        # Fake GitHub API; no account, token or deployment is involved.
+        run: node --test report/test/report.test.js
 
       - name: Install and test the web player
         working-directory: web

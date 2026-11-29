@@ -8,7 +8,7 @@ server, no build step — published with GitHub Pages.
 
 ## What the page does
 
-- **Download the apps.** The latest complete Stable release (currently **1.1.27** — honest releases and steadier sources, on Android TV, macOS, Linux and web). Every asset (Android APK, macOS .dmg/.pkg for Intel and Apple Silicon, Linux AppImage/.deb/tarball), file sizes, SHA-256 checksums and install help — all linking at the GitHub release assets. The build is promoted only after its APK and all four Mac installers are published, so the page never replaces working downloads with empty links. Retired preview builds are never listed.
+- **Download the apps.** The latest complete Stable release (currently **1.1.28** — one-click reports and steadier feeds, on Android TV, macOS, Linux and web). Every asset (Android APK, macOS .dmg/.pkg for Intel and Apple Silicon, Linux AppImage/.deb/tarball), file sizes, SHA-256 checksums and install help — all linking at the GitHub release assets. The build is promoted only after its APK and all four Mac installers are published, so the page never replaces working downloads with empty links. Retired preview builds are never listed.
 - **The best working M3U for your country.** The page detects the visitor's
   country in their browser (ipwho.is / ipapi.co / country.is — nothing is sent
   to us), preselects it, and offers the country's confirmed-working playlist:
@@ -26,9 +26,9 @@ server, no build step — published with GitHub Pages.
   to. The page also re-fetches `docs/data/changelog.json` from the repository
   and picks up entries added after the page was deployed.
 
-## Current stable: 1.1.27
+## Current stable: 1.1.28
 
-1.1.27 verifies every live-event feed before its fixture reaches the app schedule. A fixture with no working feed is refused entirely, the USA and category playlists stay in step with the gate, and the app schedule now includes competitions whose names contain a comma. Full notes: [`release-notes-1.1.27.md`](../release-notes-1.1.27.md).
+1.1.28 files the GitHub issue from the player itself, deduplicates one issue per feed, and closes it once a published feed plays again. A frozen live feed is re-opened at the live edge, WGAL now publishes its clean signed station feed first, and the priority hunt re-verified 14 links. Full notes: [`release-notes-1.1.28.md`](../release-notes-1.1.28.md).
 
 It installs in place over every earlier build: Android `101270000` is above
 every released versionCode, and the Mac DMG replaces the old copy. Builds from
@@ -43,11 +43,12 @@ installs over it in place.
 
 ### Previous release: 1.1.24
 
-1.1.24 adds broken-feed reports: the player error card opens a prefilled GitHub
-issue with the channel, server position, URL, app version and platform, and
-`playlists/HEALTH.txt` names the failing servers and channels rather than only
-totals. It also files BBC America under Entertainment. Full notes:
-[`release-notes-1.1.24.md`](../release-notes-1.1.24.md).
+1.1.24 added broken-feed reports. From 1.1.28 **Report problem** files the
+GitHub issue itself: the app posts the channel, server position, URL, app
+version and platform to the small report service, which deduplicates the feed
+and closes the issue once the published playlist carries a working feed again.
+No GitHub tab, sign-in or Submit press; see [`report/`](../report/README.md).
+Full notes: [`release-notes-1.1.24.md`](../release-notes-1.1.24.md).
 
 The **1.1.x Encore preview is retired**. That preview's release, installers and
 download links were removed; any old link goes to

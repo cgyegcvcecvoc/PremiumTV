@@ -714,7 +714,7 @@
       <div class="panel"><h2>Local channels</h2><p>${esc(localSummary())}</p><p class="small muted">Station names come from the published directory; a location fix only picks the nearest published market. The answer is stored in this browser and is never uploaded.</p><div class="button-row"><button id="settings-local" class="button quiet">${local && local.hasSelection(localSelection) ? "Change my area" : "Set my area"}</button></div></div>
       <div class="panel"><h2>Playback &amp; personal library</h2><div class="settings-row"><div><strong>Sleep timer</strong><p id="sleep-description">${sleepDeadline > Date.now() ? "Stops playback in " + S.sleepLabel(S.sleepRemaining(sleepDeadline, Date.now())) : "Stop playback after 30, 60 or 90 minutes."}</p></div><select id="sleep-timer" aria-label="Sleep timer"><option value="0">Off</option><option value="30">30 minutes</option><option value="60">1 hour</option><option value="90">1 hour 30 minutes</option></select></div><div class="settings-row"><div><strong>Hidden channels</strong><p>Feeds that fail on every server are hidden on this browser for seven days.</p></div><button id="restore-hidden" class="button quiet" ${dead.size ? "" : "disabled"}>Restore ${dead.size} hidden</button></div><div class="settings-row"><div><strong>Favorites &amp; history</strong><p>${favorites.length} favorites · ${recents.length} recently watched. Stored only in this browser.</p></div><button id="clear-personal" class="button quiet danger">Clear personal data</button></div></div>
       <div class="panel"><h2>Made for the browser</h2><p>No installation required. iPhone and iPad use native HLS playback; Chrome, Edge and Firefox use Media Source Extensions when available. Films use native MP4 playback.</p><div class="info-strip"><span>${icon("info")}</span><p>Some provider feeds need custom headers, block cross-origin requests, use HTTP, or carry AC-3/DTS audio your browser cannot decode. The native apps can handle more of these cases. The web player tries backups and explains failures instead of bypassing browser security.</p></div><div class="button-row"><a class="button quiet" href="data/PremiumTV.m3u" download>Download M3U</a><a class="button quiet" href="../#apps">Get the native apps ↗</a><button id="reload-app" class="button quiet">Reload web app</button></div></div>
-      <details class="panel"><summary>Library sources &amp; privacy</summary><dl class="settings-meta"><dt>Playlist</dt><dd>${esc(meta.playlist || "playlists/live/USA.m3u")}</dd><dt>Guide</dt><dd>${esc(meta.guide || "EPG/USA.xml")}</dd><dt>Web build</dt><dd>${esc(meta.build_id || "loading")}</dd><dt>Last library load</dt><dd>${lastRefresh ? esc(new Date(lastRefresh).toLocaleString()) : "Not loaded"}</dd><dt>Storage</dt><dd>${S.persistent ? "Available on this browser" : "Session only — browser storage is blocked"}</dd><dt>Account / analytics</dt><dd>None. No sign-in, tracking, or uploaded viewing history.</dd><dt>Third-party requests</dt><dd>Channel logos, stream providers and Internet Archive receive normal network requests when you browse or play. No viewing data is sent to PremiumTV.</dd></dl><p>The offline cache contains the public app and library, not live video. Clear personal data above to reset favorites, history and resume positions.</p></details>`;
+      <details class="panel"><summary>Library sources &amp; privacy</summary><dl class="settings-meta"><dt>Playlist</dt><dd>${esc(meta.playlist || "playlists/live/USA.m3u")}</dd><dt>Guide</dt><dd>${esc(meta.guide || "EPG/USA.xml")}</dd><dt>Web build</dt><dd>${esc(meta.build_id || "loading")}</dd><dt>Last library load</dt><dd>${lastRefresh ? esc(new Date(lastRefresh).toLocaleString()) : "Not loaded"}</dd><dt>Storage</dt><dd>${S.persistent ? "Available on this browser" : "Session only — browser storage is blocked"}</dd><dt>Account / analytics</dt><dd>No account and no analytics. Pressing <strong>Report problem</strong> sends that one channel, feed, app version and platform to the PremiumTV report service, which files the GitHub issue for you.</dd><dt>Third-party requests</dt><dd>Channel logos, stream providers and Internet Archive receive normal network requests when you browse or play. No viewing data leaves the player unless you press Report problem.</dd></dl><p>The offline cache contains the public app and library, not live video. Clear personal data above to reset favorites, history and resume positions.</p></details>`;
     $("force-refresh").onclick = () => loadLibrary(true);
     const settingsLocal = $("settings-local");
     if (settingsLocal)
@@ -1420,28 +1420,43 @@
     $("player-error").hidden = true;
     playServer();
   };
-  // A report is a prefilled GitHub issue the viewer chooses to submit. The app
-  // has no report server and never posts anything by itself.
-  $("player-report").onclick = () => {
+  // A report goes straight to the PremiumTV report service, which files the
+  // GitHub issue for the viewer. No GitHub tab, no sign-in, no Submit button.
+  $("player-report").onclick = async () => {
     if (!current || !window.PremiumReport) return;
-    const target = current.embed || current.url || "";
-    const url = window.PremiumReport.issueUrl({
-      channel: current.name,
-      group: current.group,
-      url: target,
-      serverIndex,
-      serverCount: queue.length,
-      error: $("player-error-text").textContent,
-      appVersion:
-        "PremiumTV Web " +
-        (library.meta.web_version || "0.1.0") +
-        " (library " +
-        (library.meta.version || "unknown") +
-        ")",
-      platform: navigator.userAgent,
-    });
-    window.open(url, "_blank", "noopener,noreferrer");
-    toast("Opening a prefilled GitHub report…");
+    const button = $("player-report");
+    const label = button.textContent;
+    button.disabled = true;
+    button.textContent = "Sending…";
+    try {
+      const result = await window.PremiumReport.submit({
+        channel: current.name,
+        group: current.group,
+        url: current.embed || current.url || "",
+        serverIndex,
+        serverCount: queue.length,
+        error: $("player-error-text").textContent,
+        appVersion:
+          "PremiumTV Web " +
+          (library.meta.web_version || "0.1.0") +
+          " (library " +
+          (library.meta.version || "unknown") +
+          ")",
+        platform: navigator.userAgent,
+      });
+      const message = window.PremiumReport.statusMessage(result);
+      button.textContent = message;
+      toast(message);
+    } catch (error) {
+      const message = window.PremiumReport.failureMessage(error);
+      button.textContent = message;
+      toast(message);
+    } finally {
+      window.setTimeout(() => {
+        button.disabled = false;
+        button.textContent = label;
+      }, 6000);
+    }
   };
   $("player-favorite").onclick = () => toggleFavorite(P.keyFor(current));
   $("player-minimize").onclick = () =>

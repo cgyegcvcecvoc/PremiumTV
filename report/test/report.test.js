@@ -1,0 +1,154 @@
+'use strict';
+
+// The report worker is a Cloudflare module; these tests exercise the pure
+// pieces and the fetch handler against a fake GitHub API, with no account and
+// no network.
+
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const path = require('node:path');
+const { pathToFileURL } = require('node:url');
+
+const source = path.join(__dirname, '..', 'worker.js');
+
+async function load() {
+  return import(pathToFileURL(source).href);
+}
+
+function request(body, headers = {}) {
+  return new Request('https://reports.test/report', {
+    method: 'POST',
+    headers: { 'content-type': 'application/json', 'cf-connecting-ip': '203.0.113.9', ...headers },
+    body: typeof body === 'string' ? body : JSON.stringify(body),
+  });
+}
+
+/** A small in-memory stand-in for the GitHub issues API. */
+function fakeGithub(issues = []) {
+  const calls = [];
+  const state = issues.map((issue) => ({ ...issue }));
+  globalThis.fetch = async (url, init = {}) => {
+    const target = new URL(String(url));
+    const method = init.method || 'GET';
+    const body = init.body ? JSON.parse(init.body) : null;
+    calls.push({ method, path: target.pathname, search: target.search, body });
+    const reply = (status, payload) => new Response(JSON.stringify(payload), { status });
+    if (target.pathname.endsWith('/issues') && method === 'GET') return reply(200, state);
+    if (target.pathname.endsWith('/issues') && method === 'POST') {
+      const created = {
+        number: 900 + state.length,
+        state: 'open',
+        html_url: `https://github.com/acme/app/issues/${900 + state.length}`,
+        body: body.body,
+        updated_at: new Date().toISOString(),
+        ...body,
+      };
+      state.push(created);
+      return reply(201, created);
+    }
+    if (target.pathname.endsWith('/comments')) return reply(201, { id: 1 });
+    if (target.pathname.endsWith('/labels')) return reply(201, { name: 'channel-report' });
+    return reply(404, { message: 'not found' });
+  };
+  return { calls, state };
+}
+
+const report = {
+  channel: 'Big Ten Network',
+  group: 'Sports',
+  url: 'http://23.237.104.106:8080/USA_BTN/index.m3u8?token=rotating',
+  serverIndex: 0,
+  serverCount: 2,
+  error: 'The stream stopped after ten minutes',
+  appVersion: 'PremiumTV macOS 1.1.28',
+  platform: 'macOS 15',
+};
+
+test('a report files one issue with the channel and the feed', async () => {
+  const worker = await load();
+  const github = fakeGithub();
+  const response = await worker.default.fetch(request(report), {
+    GITHUB_TOKEN: 'test-token',
+    GITHUB_REPO: 'acme/app',
+  });
+  const body = await response.json();
+  assert.equal(response.status, 200);
+  assert.equal(body.status, 'created');
+  assert.equal(github.state.length, 1);
+  assert.match(github.state[0].title, /Big Ten Network/);
+  assert.match(github.state[0].body, /The stream stopped after ten minutes/);
+  assert.match(github.state[0].body, /premiumtv-fingerprint:/);
+  // The token must never reach the issue.
+  assert.doesNotMatch(github.state[0].body, /test-token/);
+});
+
+test('a second report for the same feed reuses the open issue', async () => {
+  const worker = await load();
+  const github = fakeGithub();
+  const env = { GITHUB_TOKEN: 't', GITHUB_REPO: 'acme/app' };
+  await worker.default.fetch(request(report), env);
+  const second = await worker.default.fetch(
+    request({ ...report, url: 'http://23.237.104.106:8080/USA_BTN/index.m3u8?token=other', platform: 'Android 14' }),
+    env,
+  );
+  const body = await second.json();
+  assert.equal(body.status, 'duplicate');
+  assert.equal(github.state.length, 1);
+});
+
+test('a closed report is not reopened inside the window', async () => {
+  const worker = await load();
+  const marker = await worker.fingerprintFor(
+    worker.normalizePayload(report),
+    'acme/app',
+  );
+  const github = fakeGithub([
+    {
+      number: 17,
+      state: 'closed',
+      html_url: 'https://github.com/acme/app/issues/17',
+      closed_at: new Date().toISOString(),
+      body: `x\n<!-- premiumtv-fingerprint:${marker} -->`,
+      updated_at: new Date().toISOString(),
+    },
+  ]);
+  const response = await worker.default.fetch(request(report), { GITHUB_TOKEN: 't', GITHUB_REPO: 'acme/app' });
+  const body = await response.json();
+  assert.equal(body.status, 'resolved');
+  assert.equal(body.issue, 17);
+  assert.equal(github.state.length, 1);
+});
+
+test('a channel name is required and the payload is bounded', async () => {
+  const worker = await load();
+  fakeGithub();
+  const bad = await worker.default.fetch(request({ channel: '   ' }), { GITHUB_TOKEN: 't', GITHUB_REPO: 'acme/app' });
+  assert.equal(bad.status, 400);
+  const parsed = worker.normalizePayload({ channel: 'A'.repeat(500), error: 'x'.repeat(5000) });
+  assert.ok(parsed.channel.length <= 120);
+  assert.ok(parsed.error.length <= 1000);
+  assert.doesNotMatch(worker.buildIssueBody(parsed, 'abc'), /\u0000/);
+});
+
+test('the feed fingerprint ignores rotating query strings', async () => {
+  const worker = await load();
+  const one = await worker.fingerprintFor(worker.normalizePayload(report), 'acme/app');
+  const two = await worker.fingerprintFor(
+    worker.normalizePayload({ ...report, url: 'http://23.237.104.106:8080/USA_BTN/index.m3u8?token=different' }),
+    'acme/app',
+  );
+  assert.equal(one, two);
+  const three = await worker.fingerprintFor(
+    worker.normalizePayload({ ...report, url: 'http://other.example:8080/USA_BTN/index.m3u8' }),
+    'acme/app',
+  );
+  assert.notEqual(one, three);
+});
+
+test('an unconfigured service says so instead of failing silently', async () => {
+  const worker = await load();
+  const response = await worker.default.fetch(request(report), {});
+  assert.equal(response.status, 503);
+  const health = await worker.default.fetch(new Request('https://reports.test/healthz'), {});
+  assert.equal((await health.json()).configured, false);
+});

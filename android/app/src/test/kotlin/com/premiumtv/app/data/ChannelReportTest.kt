@@ -50,6 +50,40 @@ class ChannelReportTest {
     }
 
     @Test
+    fun `a report payload carries the same fields as the other apps`() {
+        val body = ChannelReport.payload(
+            channelName = "Big Ten Network",
+            group = "Sports",
+            streamUrl = "http://example.test/live/index.m3u8?token=abc",
+            serverIndex = 1,
+            serverCount = 3,
+            error = "Stopped after ten minutes",
+            appVersion = "PremiumTV Android 1.1.28",
+            platform = "Android 14",
+        )
+        assertTrue(body.startsWith("{"))
+        assertTrue(body.contains("\"channel\":\"Big Ten Network\""))
+        assertTrue(body.contains("\"serverIndex\":1"))
+        assertTrue(body.contains("\"serverCount\":3"))
+        assertTrue(body.contains("Stopped after ten minutes"))
+        assertTrue(!body.contains("\u0000"))
+    }
+
+    @Test
+    fun `the service answer becomes one short line`() {
+        assertEquals(
+            ChannelReport.ReportResult("created", "Report sent — thank you."),
+            ChannelReport.parseResult(200, "{\"ok\":true,\"status\":\"created\"}"),
+        )
+        assertEquals(
+            ChannelReport.ReportResult("duplicate", "Already reported; your sighting was added."),
+            ChannelReport.parseResult(200, "{\"status\":\"duplicate\"}"),
+        )
+        assertTrue(ChannelReport.parseResult(503, "{}").message.contains("not set up"))
+        assertTrue(ChannelReport.parseResult(500, "{}").message.contains("Could not send"))
+    }
+
+    @Test
     fun `server positions are bounded and never report zero`() {
         assertEquals("unknown", ChannelReport.serverPosition(0, 0))
         assertEquals("1 of 1", ChannelReport.serverPosition(0, 1))

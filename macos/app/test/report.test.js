@@ -51,6 +51,51 @@ test('a report without optional context stays useful and bounded', () => {
   assert.equal(report.serverPosition(0, 1), '1 of 1');
 });
 
+test('a report is posted to the report service, not to GitHub', async () => {
+  const report = loadReport();
+  const calls = [];
+  const result = await report.submit(
+    {
+      channel: 'Big Ten Network',
+      group: 'Sports',
+      url: 'http://example.test/USA_BTN/index.m3u8?token=abc',
+      serverIndex: 0,
+      serverCount: 2,
+      error: 'Stopped after ten minutes',
+      appVersion: 'PremiumTV macOS 1.1.28',
+      platform: 'macOS 15',
+    },
+    {
+      fetch: async (url, init) => {
+        calls.push({ url, init });
+        return new Response(JSON.stringify({ ok: true, status: 'created', issue: 7 }), { status: 200 });
+      },
+    },
+  );
+  assert.equal(result.status, 'created');
+  assert.equal(calls.length, 1);
+  assert.equal(calls[0].url, report.REPORT_ENDPOINT);
+  assert.equal(calls[0].init.method, 'POST');
+  const body = JSON.parse(calls[0].init.body);
+  assert.equal(body.channel, 'Big Ten Network');
+  assert.equal(body.serverIndex, 0);
+  assert.equal(body.serverCount, 2);
+  assert.equal(report.statusMessage(result), 'Report sent — thank you.');
+});
+
+test('a failed report says so instead of opening a browser', async () => {
+  const report = loadReport();
+  await assert.rejects(
+    report.submit(
+      { channel: 'WGAL' },
+      { fetch: async () => new Response(JSON.stringify({ ok: false, error: 'too many reports' }), { status: 429 }) },
+    ),
+    /too many reports/,
+  );
+  assert.match(report.failureMessage({ message: 'too many reports' }), /Too many/);
+  assert.match(report.failureMessage(new Error('reporting is not configured')), /not set up/);
+});
+
 test('control characters and an oversized URL cannot break the form', () => {
   const report = loadReport();
   const url = new URL(

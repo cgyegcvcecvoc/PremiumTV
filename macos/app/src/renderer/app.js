@@ -2634,23 +2634,36 @@
   if (els.playerNextServer) els.playerNextServer.addEventListener('click', () => switchServer(1));
   if (els.playerFavorite) els.playerFavorite.addEventListener('click', toggleFavorite);
   els.playerRetry.addEventListener('click', () => window.PremiumPlayer.retry());
-  // A report is a prefilled GitHub issue; nothing is sent until the viewer
-  // presses Submit on GitHub. The same builder serves the web player.
+  // A report goes straight to the PremiumTV report service, which files the
+  // GitHub issue with the repository's token. The viewer never leaves the app.
   if (els.playerReport) {
-    els.playerReport.addEventListener('click', () => {
+    els.playerReport.addEventListener('click', async () => {
       const channel = currentChannel();
       if (!channel || !window.PremiumReport) return;
-      const url = window.PremiumReport.issueUrl({
-        channel: channel.name,
-        group: channel.group,
-        url: channel.embed || channel.url || '',
-        serverIndex: playQueueIndex,
-        serverCount: playQueue.length,
-        error: els.playerErrorText ? els.playerErrorText.textContent : '',
-        appVersion: `PremiumTV macOS ${(appInfo && appInfo.version) || 'unknown'}`,
-        platform: `${navigator.platform || 'macOS'} · ${navigator.userAgent || ''}`,
-      });
-      Promise.resolve(api.openExternal(url)).catch(() => {});
+      const button = els.playerReport;
+      const label = button.textContent;
+      button.disabled = true;
+      button.textContent = 'Sending…';
+      try {
+        const result = await window.PremiumReport.submit({
+          channel: channel.name,
+          group: channel.group,
+          url: channel.embed || channel.url || '',
+          serverIndex: playQueueIndex,
+          serverCount: playQueue.length,
+          error: els.playerErrorText ? els.playerErrorText.textContent : '',
+          appVersion: `PremiumTV macOS ${(appInfo && appInfo.version) || 'unknown'}`,
+          platform: `${navigator.platform || 'macOS'} · ${navigator.userAgent || ''}`,
+        });
+        button.textContent = window.PremiumReport.statusMessage(result);
+      } catch (error) {
+        button.textContent = window.PremiumReport.failureMessage(error);
+      } finally {
+        window.setTimeout(() => {
+          button.disabled = false;
+          button.textContent = label;
+        }, 6000);
+      }
     });
   }
 

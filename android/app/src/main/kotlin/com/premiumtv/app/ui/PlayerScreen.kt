@@ -3,7 +3,10 @@ package com.premiumtv.app.ui
 import android.content.Context
 import android.content.Intent
 import android.net.Uri
+import android.os.Handler
+import android.os.Looper
 import android.util.Log
+import android.widget.Toast
 import androidx.activity.compose.BackHandler
 import androidx.annotation.OptIn
 import androidx.compose.foundation.BorderStroke
@@ -729,8 +732,9 @@ fun PlayerScreen(
 }
 
 /**
- * Opens a prefilled GitHub issue for the feed that would not play. Nothing is
- * sent by the app: the viewer reviews the form and presses Submit on GitHub.
+ * Sends a report for the feed that would not play to the PremiumTV report
+ * service. The service files the GitHub issue with the repository's token, so
+ * the viewer stays in the player: no browser, no sign-in, no Submit button.
  */
 @Composable
 private fun ReportProblemButton(
@@ -741,19 +745,27 @@ private fun ReportProblemButton(
 ) {
     val context = LocalContext.current
     FocusButton("Report problem") {
-        val url = ChannelReport.issueUrl(
-            channelName = channel.name,
-            group = channel.group,
-            streamUrl = channel.url,
-            serverIndex = serverIndex,
-            serverCount = playlistSize,
-            error = errorMessage.orEmpty(),
-            appVersion = "PremiumTV Android ${BuildConfig.VERSION_NAME}",
-            platform = "Android ${android.os.Build.VERSION.RELEASE}",
-        )
-        runCatching {
-            context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(url)))
-        }
+        val name = channel.name
+        val group = channel.group
+        val stream = channel.url
+        val message = errorMessage.orEmpty()
+        // The POST is blocking, so it runs off the UI thread; the result comes
+        // back as one short toast.
+        Thread {
+            val result = ChannelReport.submit(
+                channelName = name,
+                group = group,
+                streamUrl = stream,
+                serverIndex = serverIndex,
+                serverCount = playlistSize,
+                error = message,
+                appVersion = "PremiumTV Android ${BuildConfig.VERSION_NAME}",
+                platform = "Android ${android.os.Build.VERSION.RELEASE}",
+            )
+            Handler(Looper.getMainLooper()).post {
+                Toast.makeText(context, result.message, Toast.LENGTH_LONG).show()
+            }
+        }.start()
     }
 }
 

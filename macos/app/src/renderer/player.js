@@ -45,6 +45,13 @@ window.PremiumPlayer = (function () {
   let sessionCounter = 0;
   let watchdogTimer = null;
   let playbackTimer = null;
+  // Mid-show stall detection: a live feed can freeze while the element still
+  // reports readyState 4. Without this, a long Big Ten Network session ended on
+  // a frozen frame because nothing had failed and nothing had advanced.
+  let stallTimer = null;
+  let stallTime = 0;
+  let stallAt = 0;
+  let stallRecoveries = 0;
   let triedAudioTracks = new Set();
   let triedAltLevel = false;
   let silentReported = false;
@@ -418,11 +425,76 @@ window.PremiumPlayer = (function () {
     else playNative();
   }
 
+  function armStallWatchdog(sessionId) {
+    if (!scheduleTimer) return;
+    if (stallTimer) cancelTimer(stallTimer);
+    stallTime = typeof video.currentTime === 'number' ? video.currentTime : 0;
+    stallAt = Date.now();
+    stallTimer = scheduleTimer(() => {
+      stallTimer = null;
+      if (sessionId !== sessionCounter) return;
+      if (video.paused || video.ended || !video.readyState) {
+        armStallWatchdog(sessionId);
+        return;
+      }
+      const now = Date.now();
+      const at = typeof video.currentTime === 'number' ? video.currentTime : 0;
+      if (at > stallTime + 0.5) {
+        stallTime = at;
+        stallAt = now;
+        armStallWatchdog(sessionId);
+        return;
+      }
+      if (now - stallAt < 12000) {
+        armStallWatchdog(sessionId);
+        return;
+      }
+      // A dropped session, not a pause: re-open at the live edge. Three tries,
+      // then hand the channel to its next server (or show the honest error).
+      stallRecoveries += 1;
+      if (stallRecoveries > 3) {
+        if (onFatal) {
+          const handler = onFatal;
+          onFatal = null;
+          handler('transient');
+        } else {
+          showError('The stream stopped and could not be reconnected.');
+        }
+        return;
+      }
+      lastFault = 'transient';
+      restartPlayback();
+    }, 4000);
+  }
+
+  function restartPlayback() {
+    teardown();
+    sessionCounter += 1;
+    attempts = strategiesFor(sourceHint || currentUrl);
+    index = 0;
+    activeStrategy = '';
+    triedAudioTracks = new Set();
+    triedAltLevel = false;
+    silentReported = false;
+    clearError();
+    showSpinner(true);
+    emitAudioState();
+    if (!attempts.length) {
+      showError('No player is available for this stream format.');
+      return;
+    }
+    tryNext();
+  }
+
   function onPlaying() {
     clearPlaybackTimer();
     showSpinner(false);
     clearError();
     emitAudioState();
+    stallRecoveries = 0;
+    // The stall check first: the audio watchdog is the timer the audio tests
+    // and the track-recovery UI expect to fire next.
+    armStallWatchdog(sessionCounter);
     armAudioWatchdog(sessionCounter);
   }
 
@@ -562,6 +634,7 @@ window.PremiumPlayer = (function () {
       triedAudioTracks = new Set();
       triedAltLevel = false;
       silentReported = false;
+      stallRecoveries = 0;
       onFatal = null;
       lastHandlers = {};
       lastFault = 'transient';

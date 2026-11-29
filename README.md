@@ -86,17 +86,17 @@ the same data scope and version policy:
 
 | Channel | Version | Library | Release status |
 |---|---|---|---|
-| **Stable release** | **1.1.27** (Android `versionCode 101270000`) | USA lineup + USA guide | Verified live events: every live-event feed is deep-probed, refused fixtures are withheld, and the app schedule matches the gated lineup ([notes](release-notes-1.1.27.md)). |
-| Superseded | **1.1.26** (`101260000`), **1.1.25** (`101250000`, pre-release), **1.1.24** (`101240000`), **1.1.23** (`101230000`), **1.1.22** (`101220000`), **1.1.21** (`101210000`), **1.1.20** (`101200000`), **1.1.19** (`101190000`), **1.1.18** (`101180000`), **1.1.17** (`101170000`), **1.1.16** (`101160000`), **1.1.15** (`101150000`), **1.1.14** (`101140000`), **1.1.12** (`101120000`), **1.1.11** (`101110000`), **1.1.10** (`101100000`), **1.1.7** (`101070000`), **1.1.6** (`101060000`), **1.1.5** (`101050000`), **1.1.4** (`101040000`), **1.1.3** (`101030000`), **1.1.2** (`101020000`), **1.1.1** (`101010000`), **1.1.0** (`101000000`), **1.0.9** (`100090000`) | USA lineup + USA guide | Settings → App updates finds 1.1.27. |
+| **Stable release** | **1.1.28** (Android `versionCode 101280000`) | USA lineup + USA guide | One-click reports file and close their own GitHub issues, and a frozen live feed re-opens at the live edge ([notes](release-notes-1.1.28.md)). |
+| Superseded | **1.1.27** (`101270000`), **1.1.26** (`101260000`), **1.1.25** (`101250000`, pre-release), **1.1.24** (`101240000`), **1.1.23** (`101230000`), **1.1.22** (`101220000`), **1.1.21** (`101210000`), **1.1.20** (`101200000`), **1.1.19** (`101190000`), **1.1.18** (`101180000`), **1.1.17** (`101170000`), **1.1.16** (`101160000`), **1.1.15** (`101150000`), **1.1.14** (`101140000`), **1.1.12** (`101120000`), **1.1.11** (`101110000`), **1.1.10** (`101100000`), **1.1.7** (`101070000`), **1.1.6** (`101060000`), **1.1.5** (`101050000`), **1.1.4** (`101040000`), **1.1.3** (`101030000`), **1.1.2** (`101020000`), **1.1.1** (`101010000`), **1.1.0** (`101000000`), **1.0.9** (`100090000`) | USA lineup + USA guide | Settings → App updates finds 1.1.27. |
 | Superseded ⚠️ | **1.0.8 V1 Patch** `1.0.8.1` (`100080001`) and **1.0.8** (`100080000`) | USA lineup + USA guide | **Can freeze on black or crash when opening a channel — update now.** These builds show an extreme update popup on launch |
 | Archived stable | 1.0.4 / 1.0.5 / 1.0.6 / 1.0.6.1 / 1.0.7 | USA lineup + USA guide | Older builds warn to update; support for builds below 1.1.19 ends Dec 21, 2026 |
 
-The old **1.1.x Encore preview channel is retired**, and 1.1.27 is the stable
+The old **1.1.x Encore preview channel is retired**, and 1.1.28 is the stable
 release. The deleted preview still shows a **BUILD RETIRED** notice and is
 routed to the [blocked-build page](docs/blocked/index.html). A device still on
 the retired preview must install the current release **by hand once**: the
 preview's name equals a stable release, so the in-app updater cannot see it as
-newer. Android accepts 1.1.27 over the preview (`101270000` > `100010001`) and
+newer. Android accepts 1.1.28 over the preview (`101280000` > `100010001`) and
 the Mac DMG replaces the preview copy; every build from 1.1.0 on updates itself
 normally.
 
@@ -257,7 +257,7 @@ Intel and Apple Silicon.
 | Item | Where |
 |---|---|
 | Project and build docs | [`macos/`](macos/README.md) |
-| Stable target | `1.1.27` — USA lineup; every 1.0.4+ build installs it from Settings → App updates |
+| Stable target | `1.1.28` — USA lineup; every 1.0.4+ build installs it from Settings → App updates |
 | Build workflow | [`.github/workflows/macos-build.yml`](.github/workflows/macos-build.yml) |
 
 The macOS regression suite covers startup data delivery, the cable-style guide
@@ -276,7 +276,7 @@ Google TV, Fire TV stick, tablet and phone.
 | Item | Where |
 |---|---|
 | Project and build docs | [`android/`](android/README.md) |
-| Stable build target | `1.1.27` (`versionCode 101270000`) — USA library |
+| Stable build target | `1.1.28` (`versionCode 101280000`) — USA library |
 | Build workflow | [`.github/workflows/android-build.yml`](.github/workflows/android-build.yml) |
 
 The stable build bundles the USA playlist and guide. Both are built from curated
@@ -317,9 +317,20 @@ still receives a real crash but the next bug report has something to go on. A
 published `http-origin` is normalised to the scheme+host+port tuple a CDN
 expects, matching the Mac app.
 
-**1.1.27 is the current stable release** (`versionCode 101270000`, USA scope).
+**Report problem files the issue itself (1.1.28).** The error card no longer
+opens a prefilled GitHub page: the app posts the channel, category, server
+position, feed URL, player message, app version and platform to the
+[PremiumTV report service](report/README.md), which files one issue per broken
+feed with the repository's token. Repeated reports add a sighting to the open
+issue instead of filing another, and a feed closed by the fix is not reported
+again for 30 days. The intake job re-checks every reported channel against the
+published playlist and closes the issue once a feed plays — so a fixed channel
+disappears from the open list without the viewer doing anything. No GitHub
+account, tab or Submit press is involved at any point.
+
+**1.1.28 is the current stable release** (`versionCode 101280000`, USA scope).
 1.0.4 was the last version that needed a manual download: every later build
-upgrades from Settings → App updates, and 1.1.27 installs over 1.0.8, 1.0.8.1
+upgrades from Settings → App updates, and 1.1.28 installs over 1.0.8, 1.0.8.1
 and the retired 1.1.x previews as well. (One exception: an installed 1.0.8.1
 still reads "1.0.9" as another name for itself, so its in-app check can miss
 this release — install the APK by hand; it upgrades in place.) A release is

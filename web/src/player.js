@@ -21,6 +21,12 @@
     url = "",
     hint = "",
     channel = null;
+  // Mid-show stall detection. A live feed can freeze with readyState 4 (the
+  // buffer is full but nothing new arrives), which the initial-load watchdog
+  // never sees. A long Big Ten Network session used to end exactly that way.
+  let stallTimer = null,
+    lastMediaTime = 0,
+    lastMediaAt = 0;
   let fatalHandler = null,
     stateHandler = null,
     progressHandler = null;
@@ -62,7 +68,40 @@
   function clearTimers() {
     clearTimeout(watchdog);
     clearTimeout(audioWatchdog);
-    watchdog = audioWatchdog = null;
+    clearTimeout(stallTimer);
+    watchdog = audioWatchdog = stallTimer = null;
+  }
+  /**
+   * Re-open a live feed that stopped advancing while it was still "playing".
+   * 12 s without a second of progress is a dropped session, not a pause; the
+   * playlist is reloaded at the live edge instead of leaving a frozen frame.
+   */
+  function armStallWatchdog(id) {
+    clearTimeout(stallTimer);
+    if (manualPaused || pendingGesture || !started) return;
+    stallTimer = setTimeout(() => {
+      stallTimer = null;
+      if (id !== session || manualPaused || pendingGesture) return;
+      if (video.paused || video.ended || !video.readyState) {
+        armStallWatchdog(id);
+        return;
+      }
+      const now = Date.now();
+      const at = Number(video.currentTime) || 0;
+      if (at > lastMediaTime + 0.5) {
+        lastMediaTime = at;
+        lastMediaAt = now;
+        armStallWatchdog(id);
+        return;
+      }
+      if (!lastMediaAt) lastMediaAt = now;
+      if (now - lastMediaAt >= 12000) {
+        lastFault = "transient";
+        nextStrategy();
+        return;
+      }
+      armStallWatchdog(id);
+    }, 4000);
   }
   function teardown() {
     clearTimers();
@@ -306,12 +345,15 @@
     if (!started) emit({ started: true });
     started = true;
     pendingGesture = false;
+    lastMediaTime = Number(video.currentTime) || 0;
+    lastMediaAt = Date.now();
     clearTimers();
     loading.hidden = true;
     gesture.hidden = true;
     errorBox.hidden = true;
     emit();
     monitorAudio(session);
+    armStallWatchdog(session);
   }
   async function run(strategy) {
     const id = session;
