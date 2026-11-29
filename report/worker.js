@@ -221,10 +221,26 @@ async function createIssue(env, repo, report, fingerprint) {
   };
   let result = await github(env, 'POST', `/repos/${repo}/issues`, body);
   if (result.status === 422) {
-    // A fresh repository may not have the label yet; file the issue anyway and
-    // create the label for the next report.
+    // A fresh repository may not have the label yet. Create it and retry WITH
+    // the label: the intake and the duplicate search both key on it, so an
+    // unlabelled issue would never be read or deduplicated.
     await ensureLabel(env, repo);
-    result = await github(env, 'POST', `/repos/${repo}/issues`, { title: body.title, body: body.body });
+    result = await github(env, 'POST', `/repos/${repo}/issues`, body);
+    if (!result.ok) {
+      // Last resort for a repository that refuses labels entirely; the intake
+      // also searches the title, so the report is still read.
+      result = await github(env, 'POST', `/repos/${repo}/issues`, { title: body.title, body: body.body });
+    }
+  }
+  // Some repositories silently drop unknown labels instead of answering 422.
+  // Add it explicitly so the intake and the dedupe query can find the issue.
+  const applied = result.ok && result.payload && Array.isArray(result.payload.labels)
+    ? result.payload.labels
+    : null;
+  if (applied && applied.length === 0) {
+    await ensureLabel(env, repo);
+    await github(env, 'POST', `/repos/${repo}/issues/${result.payload.number}/labels`, { labels: [ISSUE_LABEL] });
+    result.payload.labels = [{ name: ISSUE_LABEL }];
   }
   return result;
 }

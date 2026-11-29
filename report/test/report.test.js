@@ -15,18 +15,25 @@ async function load() {
   return import(pathToFileURL(source).href);
 }
 
+let requestSeq = 0;
+
 function request(body, headers = {}) {
+  // A distinct caller per request: the worker's per-IP rate limit is real, and
+  // a shared address would make the sixth test answer 429 instead of its own
+  // status.
+  requestSeq += 1;
   return new Request('https://reports.test/report', {
     method: 'POST',
-    headers: { 'content-type': 'application/json', 'cf-connecting-ip': '203.0.113.9', ...headers },
+    headers: { 'content-type': 'application/json', 'cf-connecting-ip': `203.0.113.${requestSeq}`, ...headers },
     body: typeof body === 'string' ? body : JSON.stringify(body),
   });
 }
 
 /** A small in-memory stand-in for the GitHub issues API. */
-function fakeGithub(issues = []) {
+function fakeGithub(issues = [], options = {}) {
   const calls = [];
   const state = issues.map((issue) => ({ ...issue }));
+  let labelExists = options.labelExists !== false;
   globalThis.fetch = async (url, init = {}) => {
     const target = new URL(String(url));
     const method = init.method || 'GET';
@@ -35,6 +42,10 @@ function fakeGithub(issues = []) {
     const reply = (status, payload) => new Response(JSON.stringify(payload), { status });
     if (target.pathname.endsWith('/issues') && method === 'GET') return reply(200, state);
     if (target.pathname.endsWith('/issues') && method === 'POST') {
+      if (Array.isArray(body.labels) && body.labels.length && !labelExists) {
+        return reply(422, { message: 'Validation Failed: label does not exist' });
+      }
+      if (Array.isArray(body.labels) && body.labels.length) labelExists = true;
       const created = {
         number: 900 + state.length,
         state: 'open',
@@ -47,7 +58,10 @@ function fakeGithub(issues = []) {
       return reply(201, created);
     }
     if (target.pathname.endsWith('/comments')) return reply(201, { id: 1 });
-    if (target.pathname.endsWith('/labels')) return reply(201, { name: 'channel-report' });
+    if (target.pathname.endsWith('/labels')) {
+      labelExists = true;
+      return reply(201, { name: 'channel-report' });
+    }
     return reply(404, { message: 'not found' });
   };
   return { calls, state };
@@ -83,6 +97,16 @@ test('a report files one issue with the channel and the feed', async () => {
   assert.match(github.state[0].body, /"error":"The stream stopped after ten minutes"/);
   // The token must never reach the issue.
   assert.doesNotMatch(github.state[0].body, /test-token/);
+});
+
+test('the first report creates the missing label and keeps it on the issue', async () => {
+  const worker = await load();
+  const github = fakeGithub([], { labelExists: false });
+  const response = await worker.default.fetch(request(report), { GITHUB_TOKEN: 't', GITHUB_REPO: 'acme/app' });
+  assert.equal((await response.json()).status, 'created');
+  assert.equal(github.state.length, 1);
+  assert.deepEqual(github.state[0].labels, ['channel-report']);
+  assert.ok(github.calls.some((call) => call.path.endsWith('/labels') && call.method === 'POST'));
 });
 
 test('a second report for the same feed reuses the open issue', async () => {

@@ -205,16 +205,40 @@ def api(method: str, path: str, body: dict | None = None, repo: str = DEFAULT_RE
         return False, {"message": str(error)}
 
 
+def unique_issues(groups: list[list[dict]]) -> list[dict]:
+    """Merge issue lists by number, keeping the first copy of each."""
+    seen: set[int] = set()
+    merged: list[dict] = []
+    for group in groups:
+        for issue in group:
+            number = int(issue.get("number") or 0)
+            if not number or number in seen or "pull_request" in issue:
+                continue
+            seen.add(number)
+            merged.append(issue)
+    return merged
+
+
 def list_open_reports(repo: str, limit: int) -> list[dict]:
     ok, payload = api(
         "GET",
         f"/repos/{repo}/issues?labels={REPORT_LABEL}&state=open&per_page={max(1, min(limit, 100))}&sort=created",
         repo=repo,
     )
-    if not ok or not isinstance(payload, list):
-        log(f"Could not list reports: {payload}")
-        return []
-    return [issue for issue in payload if isinstance(issue, dict) and "pull_request" not in issue]
+    labelled = payload if ok and isinstance(payload, list) else []
+    if not ok:
+        log(f"Could not list labelled reports: {payload}")
+
+    # A first report on a fresh repository may have been filed before the
+    # worker could create the label. The title search catches it, so it is
+    # still verified, labelled and closed instead of being invisible.
+    query = urllib.parse.quote(f'repo:{repo} is:issue is:open in:title "[Channel report]"')
+    found_ok, found = api("GET", f"/search/issues?q={query}&per_page={max(1, min(limit, 100))}", repo=repo)
+    titled = found.get("items", []) if found_ok and isinstance(found, dict) else []
+    if found_ok and not isinstance(found, dict):
+        log(f"Could not search report titles: {found}")
+
+    return unique_issues([labelled, titled])
 
 
 def ensure_label(repo: str, name: str) -> None:

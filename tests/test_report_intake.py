@@ -65,6 +65,16 @@ class ReportBlockTests(unittest.TestCase):
         self.assertFalse(report_intake.same_channel("CBS", "CBS 21 (WHP) - Harrisburg PA (720p)"))
         self.assertFalse(report_intake.same_channel("WGAL", "WHP 21 (CBS)"))
 
+    def test_labelled_and_title_searched_reports_merge_once(self):
+        merged = report_intake.unique_issues(
+            [
+                [{"number": 12}, {"number": 13}],
+                [{"number": 13}, {"number": 14, "pull_request": {}}],
+                [{"number": 15}],
+            ]
+        )
+        self.assertEqual([issue["number"] for issue in merged], [12, 13, 15])
+
     def test_published_feeds_are_found_by_channel_name(self):
         feeds = report_intake.published_feeds(PLAYLIST, "Big Ten Network")
         self.assertEqual(len(feeds), 1)
