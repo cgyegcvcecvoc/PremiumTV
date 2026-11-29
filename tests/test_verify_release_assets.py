@@ -163,6 +163,24 @@ class CommandLineTests(unittest.TestCase):
         self.assertIn("FAIL:", result.stderr)
         self.assertIn("PremiumTV-1.1.29-mac-arm64.dmg", result.stderr)
 
+    def test_json_output_stays_parseable_while_it_waits(self):
+        """--wait progress goes to stderr, never into the JSON on stdout.
+
+        1.1.30's publish job redirected `--json` into release-assets.json; the
+        APK and Mac installers took eight minutes, the "waiting for ..." lines
+        went into the same file, and the summary step died on json.load() after
+        the release was already published.
+        """
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "releases.json"
+            path.write_text(json.dumps([release("1.1.29", names=[])]), encoding="utf-8")
+            result = self.run_cli("--tag", "v1.1.29", "--releases", str(path),
+                                  "--json", "--wait", "1", "--interval", "1")
+        self.assertEqual(result.returncode, 1, result.stdout + result.stderr)
+        report = json.loads(result.stdout)  # would raise on a stray log line
+        self.assertFalse(report["complete"])
+        self.assertIn("waiting for v1.1.29", result.stderr)
+
     def test_a_complete_release_exits_zero_and_json_matches_its_verdict(self):
         with tempfile.TemporaryDirectory() as tmp:
             path = Path(tmp) / "releases.json"

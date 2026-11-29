@@ -296,10 +296,20 @@ def main(argv: list[str] | None = None) -> int:
             return 1
         version = normalized
 
+    # --json writes the report to stdout, and the publish workflow redirects
+    # stdout into a file it then json.load()s. Waiting progress therefore goes
+    # to stderr: when 1.1.30's pod took eight minutes to attach the APK and the
+    # Mac installers, the "waiting for ..." lines landed in front of the JSON
+    # and the publish job failed after the release was already complete.
+    progress = print
+    if args.json:
+        def progress(message: str) -> None:
+            print(message, file=sys.stderr)
+
     if args.wait > 0:
         report = wait_for_complete(loader, version, args.wait, max(1, args.interval),
                                    require_linux=args.require_linux,
-                                   log=print)
+                                   log=progress)
     else:
         report = verify(releases, version, require_linux=args.require_linux)
 
