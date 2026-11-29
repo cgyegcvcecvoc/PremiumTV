@@ -6,7 +6,7 @@
   </channel>
   <channel id="ESPNPremium.ar@SD">
     <display-name>ESPN Premium</display-name>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/1200px-ESPN_wordmark.svg.png" />
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/ESPN_Premium_logo.svg/960px-ESPN_Premium_logo.svg.png" />
   </channel>
   <channel id="FoxSports.ar@HD">
     <display-name>Fox Sports HD</display-name>
@@ -25,7 +25,6 @@
     <display-name>TyC Sports (1080p)</display-name>
     <display-name>TyC Sports HD [AR]</display-name>
     <display-name>431630</display-name>
-    <display-name>TyC Sports USA</display-name>
     <icon src="https://epg.pw/media/images/epg/2025/05/17/20250517022848827833_23.png" />
   </channel>
   <channel id="TyCSports.ar">
@@ -171,10 +170,6 @@
     <display-name>Canal 4 San Juan (576p)</display-name>
     <icon src="https://i.imgur.com/MsCnwRA.png" />
   </channel>
-  <channel id="Canal5TVChepes.ar@SD">
-    <display-name>Canal 5 TV Chepes</display-name>
-    <icon src="https://i.imgur.com/AzEqroq.png" />
-  </channel>
   <channel id="Canal7Salta.ar@SD">
     <display-name>Canal 7 Salta (1080p)</display-name>
     <display-name>Canal 7 Salta (Backup 1)</display-name>
@@ -227,6 +222,10 @@
   <channel id="ElTreceInternacionalLatinAmerica.ar@SD">
     <display-name>El Trece Internacional Latin America</display-name>
     <icon src="https://i.imgur.com/Vo6prbh.png" />
+  </channel>
+  <channel id="MisionesCuatro.ar@SD">
+    <display-name>Misiones Cuatro</display-name>
+    <icon src="https://i.imgur.com/HXRpRlK.png" />
   </channel>
   <channel id="NGFederal.ar@SD">
     <display-name>NG Federal (720p)</display-name>
@@ -733,13 +732,6 @@
   <programme start="20261201180000 +0000" stop="20261201200000 +0000" channel="FoxSports.ar@HD">
     <title>Siga, siga</title>
   </programme>
-  <programme start="20261129120000 +0000" stop="20261129133000 +0000" channel="TyCSports.ar@SD">
-    <title>Alan Crenz – Jonathan Mena / Marco García – Víctor López Galaz</title>
-    <date>20261129</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
   <programme start="20261129133000 +0000" stop="20261129143000 +0000" channel="TyCSports.ar@SD">
     <title>Boxeo de primera: Preliminares</title>
     <date>20261129</date>
@@ -837,9 +829,6 @@
     <audio>
       <stereo>stereo</stereo>
     </audio>
-  </programme>
-  <programme start="20261129110000 +0000" stop="20261129130000 +0000" channel="TyCSports.ar">
-    <title>Carburando categorías</title>
   </programme>
   <programme start="20261129130000 +0000" stop="20261130010000 +0000" channel="TyCSports.ar">
     <title>TyC Sports</title>
@@ -943,11 +932,8 @@
   <programme start="20261201170000 +0000" stop="20261201190000 +0000" channel="TyCSports.ar">
     <title>Líbero</title>
   </programme>
-  <programme start="20261129123000 +0000" stop="20261129130000 +0000" channel="ElGourmet.ar@Panregional">
-    <title>Infomerciales</title>
-  </programme>
-  <programme start="20261129130000 +0000" stop="20261129133000 +0000" channel="ElGourmet.ar@Panregional">
-    <title>Las ensaladas de Julieta</title>
+  <programme start="20261201190000 +0000" stop="20261201220000 +0000" channel="TyCSports.ar">
+    <title>Sportia</title>
   </programme>
   <programme start="20261129133000 +0000" stop="20261129140000 +0000" channel="ElGourmet.ar@Panregional">
     <title>Productos artesanos</title>
@@ -1258,11 +1244,11 @@
   <programme start="20261201183000 +0000" stop="20261201190000 +0000" channel="ElGourmet.ar@Panregional">
     <title>La Navidad con El Gourmet</title>
   </programme>
-  <programme start="20261129123000 +0000" stop="20261129130000 +0000" channel="ElGourmet.ar@South">
-    <title>Infomerciales</title>
+  <programme start="20261201190000 +0000" stop="20261201193000 +0000" channel="ElGourmet.ar@Panregional">
+    <title>Las tartas de Ximena</title>
   </programme>
-  <programme start="20261129130000 +0000" stop="20261129133000 +0000" channel="ElGourmet.ar@South">
-    <title>Las ensaladas de Julieta</title>
+  <programme start="20261201193000 +0000" stop="20261201200000 +0000" channel="ElGourmet.ar@Panregional">
+    <title>Productos españoles</title>
   </programme>
   <programme start="20261129133000 +0000" stop="20261129140000 +0000" channel="ElGourmet.ar@South">
     <title>Productos artesanos</title>
@@ -1573,11 +1559,11 @@
   <programme start="20261201183000 +0000" stop="20261201190000 +0000" channel="ElGourmet.ar@South">
     <title>La Navidad con El Gourmet</title>
   </programme>
-  <programme start="20261129120000 +0000" stop="20261129130000 +0000" channel="AmericaTV.ar@SD">
-    <title>Ambiente y medio</title>
+  <programme start="20261201190000 +0000" stop="20261201193000 +0000" channel="ElGourmet.ar@South">
+    <title>Las tartas de Ximena</title>
   </programme>
-  <programme start="20261129130000 +0000" stop="20261129133000 +0000" channel="AmericaTV.ar@SD">
-    <title>Pedalearg</title>
+  <programme start="20261201193000 +0000" stop="20261201200000 +0000" channel="ElGourmet.ar@South">
+    <title>Productos españoles</title>
   </programme>
   <programme start="20261129133000 +0000" stop="20261129140000 +0000" channel="AmericaTV.ar@SD">
     <title>Re! Te paso ubicación</title>
@@ -1693,15 +1679,18 @@
   <programme start="20261201180000 +0000" stop="20261201193000 +0000" channel="AmericaTV.ar@SD">
     <title>El diario de Mariana</title>
   </programme>
-  <programme start="20261129103000 +0000" stop="20261129130000 +0000" channel="Canal21TV.ar@SD">
-    <title>Fin des programmes</title>
+  <programme start="20261201193000 +0000" stop="20261201204500 +0000" channel="AmericaTV.ar@SD">
+    <title>Primicias YA</title>
+  </programme>
+  <programme start="20261129120000 +0000" stop="20261129140000 +0000" channel="Canal21TV.ar@SD">
+    <title>Igreja Universal do Reino de Deus</title>
     <date>20261129</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261129130000 +0000" stop="20261129150000 +0000" channel="Canal21TV.ar@SD">
-    <title>Programme non communiqué</title>
+  <programme start="20261129140000 +0000" stop="20261129150000 +0000" channel="Canal21TV.ar@SD">
+    <title>+info</title>
     <date>20261129</date>
     <audio>
       <stereo>stereo</stereo>
@@ -2082,8 +2071,8 @@
   <programme start="20261201180000 +0000" stop="20261201190000 +0000" channel="CiudadMagazine.ar@SD">
     <title>Mi camino es amarte</title>
   </programme>
-  <programme start="20261129120000 +0000" stop="20261129133000 +0000" channel="Telemax.ar@SD">
-    <title>Rodando por Argentina</title>
+  <programme start="20261201190000 +0000" stop="20261201200000 +0000" channel="CiudadMagazine.ar@SD">
+    <title>La familia Ingalls</title>
   </programme>
   <programme start="20261129133000 +0000" stop="20261129140000 +0000" channel="Telemax.ar@SD">
     <title>Turismo Argentina</title>
@@ -2252,9 +2241,6 @@
   </programme>
   <programme start="20261201180000 +0000" stop="20261201210000 +0000" channel="ArgentinisimaSatelital.ar@SD">
     <title>Argentinisima satelital</title>
-  </programme>
-  <programme start="20261129120000 +0000" stop="20261129130000 +0000" channel="ElNueve.ar@SD">
-    <title>Argentina por argentinos</title>
   </programme>
   <programme start="20261129130000 +0000" stop="20261129180000 +0000" channel="ElNueve.ar@SD">
     <title>Carreras - Automovilismo Argentino</title>
@@ -2457,8 +2443,8 @@
   <programme start="20261201173000 +0000" stop="20261201191500 +0000" channel="ElTrece.ar@SD">
     <title>La cocina rebelde</title>
   </programme>
-  <programme start="20261129113000 +0000" stop="20261129133500 +0000" channel="EuropaEuropa.ar@SD">
-    <title>El niño escondido</title>
+  <programme start="20261201191500 +0000" stop="20261201211500 +0000" channel="ElTrece.ar@SD">
+    <title>Cuestión de peso</title>
   </programme>
   <programme start="20261129133500 +0000" stop="20261129153000 +0000" channel="EuropaEuropa.ar@SD">
     <title>La cornisa</title>
@@ -2550,11 +2536,8 @@
   <programme start="20261201170500 +0000" stop="20261201191000 +0000" channel="EuropaEuropa.ar@SD">
     <title>Cuando Hitler robó el conejo rosa</title>
   </programme>
-  <programme start="20261129113000 +0000" stop="20261129130000 +0000" channel="NETTV.ar@SD">
-    <title>Emprendidos</title>
-  </programme>
-  <programme start="20261129130000 +0000" stop="20261129133000 +0000" channel="NETTV.ar@SD">
-    <title>Jubilate en vivo</title>
+  <programme start="20261201191000 +0000" stop="20261201211500 +0000" channel="EuropaEuropa.ar@SD">
+    <title>Corazones hambrientos</title>
   </programme>
   <programme start="20261129133000 +0000" stop="20261129140000 +0000" channel="NETTV.ar@SD">
     <title>Scouting para un cambio TV</title>
@@ -2673,8 +2656,8 @@
   <programme start="20261201173000 +0000" stop="20261201190000 +0000" channel="NETTV.ar@SD">
     <title>Entrometidos</title>
   </programme>
-  <programme start="20261129102800 +0000" stop="20261129125500 +0000" channel="Space.ar@Panregional">
-    <title>El sorprendente Hombre Araña</title>
+  <programme start="20261201190000 +0000" stop="20261201200000 +0000" channel="NETTV.ar@SD">
+    <title>La piloto</title>
   </programme>
   <programme start="20261129125500 +0000" stop="20261129145100 +0000" channel="Space.ar@Panregional">
     <title>El Grinch</title>
@@ -2757,6 +2740,9 @@
   <programme start="20261201165700 +0000" stop="20261201185900 +0000" channel="Space.ar@Panregional">
     <title>Rendirse jamás</title>
   </programme>
+  <programme start="20261201185900 +0000" stop="20261201205200 +0000" channel="Space.ar@Panregional">
+    <title>Rendirse jamás 2: Combate final</title>
+  </programme>
   <programme start="20261129090000 +0000" stop="20261129140000 +0000" channel="247CanaldeNoticias.ar@SD">
     <title>Entre espuelas y guitarras</title>
   </programme>
@@ -2811,8 +2797,8 @@
   <programme start="20261201170000 +0000" stop="20261201190000 +0000" channel="247CanaldeNoticias.ar@SD">
     <title>Tardes de primera</title>
   </programme>
-  <programme start="20261129110000 +0000" stop="20261129130000 +0000" channel="Canal26.ar@SD">
-    <title>Fin de semana</title>
+  <programme start="20261201190000 +0000" stop="20261201210000 +0000" channel="247CanaldeNoticias.ar@SD">
+    <title>Entretiempo</title>
   </programme>
   <programme start="20261129130000 +0000" stop="20261129160000 +0000" channel="Canal26.ar@SD">
     <title>El diario del domingo</title>
@@ -2897,5 +2883,8 @@
   </programme>
   <programme start="20261201170000 +0000" stop="20261201190000 +0000" channel="Canal26.ar@SD">
     <title>La tarde</title>
+  </programme>
+  <programme start="20261201190000 +0000" stop="20261201210000 +0000" channel="Canal26.ar@SD">
+    <title>26 directo</title>
   </programme>
 </tv>
