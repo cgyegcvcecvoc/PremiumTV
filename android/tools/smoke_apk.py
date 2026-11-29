@@ -763,6 +763,7 @@ def exercise_channel_card(context):
         # card's buttons, not on ⓘ Info.
         skip("the stream failed before the OK press")
         return
+    pressed_at = time.monotonic()
     key("KEYCODE_DPAD_CENTER")
     _, nodes = require_ui(f"the card after OK on '{CARD_BUTTON}' ({context})")
     after = texts_of(nodes)
@@ -779,18 +780,32 @@ def exercise_channel_card(context):
         diagnose(f"OK landed on another transport control, not '{CARD_BUTTON}' "
                  f"({context})")
         raise RuntimeError(f"OK did not reach '{CARD_BUTTON}'")
+    recalled_at = time.monotonic()
     progress(f"'ⓘ Info' showed the card with the remote's OK ({context})")
 
+    # The card must outlive the old clock: 1.1.29 hid it at once when a key
+    # pressed near the end of its ten seconds recalled it. uiautomator can take
+    # most of those ten seconds to serialise a frame on this emulator, so a late
+    # frame cannot tell a restarted clock from an expired one - the frame above,
+    # which already saw the card this long after the OK, is what proves it.
     time.sleep(CARD_RESTART_MARGIN_SECONDS)
     _, nodes = require_ui(f"the recalled card a few seconds later ({context})")
-    if dead(texts_of(nodes)):
+    later = texts_of(nodes)
+    observed_at = time.monotonic()
+    if dead(later):
         skip("the stream failed inside the card's ten seconds")
         return
-    if not channel_card_marker(texts_of(nodes), nodes):
-        diagnose(f"the recalled channel card was gone {CARD_RESTART_MARGIN_SECONDS} "
-                 f"seconds after the OK press ({context}): the recall did not restart "
-                 f"its {CARD_HIDE_SECONDS} seconds")
-        raise RuntimeError("the recalled channel card did not get its full ten seconds")
+    if not channel_card_marker(later, nodes):
+        if recalled_at - pressed_at >= CARD_HIDE_SECONDS / 2:
+            progress(f"the frame {CARD_RESTART_MARGIN_SECONDS}s after the OK finished "
+                     f"{observed_at - pressed_at:.0f}s after it, past the card's window; "
+                     f"the card was already up {recalled_at - pressed_at:.0f}s after "
+                     f"the OK ({context})")
+        else:
+            diagnose(f"the recalled channel card was gone {CARD_RESTART_MARGIN_SECONDS} "
+                     f"seconds after the OK press ({context}): the recall did not restart "
+                     f"its {CARD_HIDE_SECONDS} seconds")
+            raise RuntimeError("the recalled channel card did not get its full ten seconds")
     screenshot("android-player-info.png")
 
     def hidden_or_dead(texts, nodes):

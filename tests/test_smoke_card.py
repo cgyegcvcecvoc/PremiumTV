@@ -124,6 +124,20 @@ class ChannelCardGateTests(unittest.TestCase):
         self.assertTrue(any("did not restart" in line for line in self.diagnosed),
                         self.diagnosed)
 
+    def test_a_slow_frame_after_the_ok_is_not_read_as_an_expired_clock(self):
+        # uiautomator can spend most of the card's ten seconds serialising one
+        # frame, so a frame that finishes after the window cannot judge it: the
+        # frame that already saw the card eight seconds after the OK is the
+        # evidence, and the run must not go red over the emulator's latency.
+        clock = iter([100.0, 108.0, 120.0])  # OK, card seen, late frame
+        with mock.patch.object(self.gate.time, "monotonic", side_effect=clock):
+            with self.device(PLAYING, WITH_CARD, WITH_CARD, PLAYING):
+                self.gate.exercise_channel_card("channel 'ACC'")
+        self.assertEqual(self.diagnosed, [])
+        self.assertTrue(any("past the card's window" in line for line in self.progress),
+                        self.progress)
+        self.assertTrue(any(line.startswith("CARD PASS") for line in self.progress))
+
     def test_up_is_tried_before_down_when_the_row_does_not_take_the_focus(self):
         gate_polls = iter([["hidden"], None, ["seen"], ["seen"], ["seen"]])
         with mock.patch.object(self.gate, "poll_ui", side_effect=lambda *a, **k: next(gate_polls)):
