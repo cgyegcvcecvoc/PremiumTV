@@ -34,25 +34,19 @@
   • loaded configuration  file=/Users/runner/work/PremiumTV/PremiumTV/macos/app/electron-builder.yml
   • building        target=pkg arch=arm64 file=dist/PremiumTV-1.1.28-mac-arm64.pkg
   • skipped macOS notarization  reason=`notarize` options were unable to be generated
-2026-11-29 14:54:06.377 PremiumTV Helper[5632:20415] XPC error for connection com.apple.backupd.sandbox.xpc: Connection invalid
-2026-11-29 14:54:06.377 PremiumTV Helper[5632:20417] XPC error for connection com.apple.backupd.sandbox.xpc: Connection invalid
-2026-11-29 14:54:06.407 PremiumTV Helper[5632:20415] XPC error for connection com.apple.backupd.sandbox.xpc: Connection invalid
-2026-11-29 14:54:06.544 PremiumTV Helper[5632:20411] XPC error for connection com.apple.backupd.sandbox.xpc: Connection invalid
-2026-11-29 14:54:06.567 PremiumTV Helper[5632:20411] XPC error for connection com.apple.backupd.sandbox.xpc: Connection invalid
-2026-11-29 14:54:06.570 PremiumTV Helper[5632:20411] XPC error for connection com.apple.backupd.sandbox.xpc: Connection invalid
+2026-11-29 15:36:10.483 PremiumTV Helper[6273:20829] XPC error for connection com.apple.backupd.sandbox.xpc: Connection invalid
+2026-11-29 15:36:10.483 PremiumTV Helper[6273:20830] XPC error for connection com.apple.backupd.sandbox.xpc: Connection invalid
+2026-11-29 15:36:10.483 PremiumTV Helper[6273:20825] XPC error for connection com.apple.backupd.sandbox.xpc: Connection invalid
+2026-11-29 15:36:10.505 PremiumTV Helper[6273:20829] XPC error for connection com.apple.backupd.sandbox.xpc: Connection invalid
+2026-11-29 15:36:10.505 PremiumTV Helper[6273:20825] XPC error for connection com.apple.backupd.sandbox.xpc: Connection invalid
+2026-11-29 15:36:10.511 PremiumTV Helper[6273:20825] XPC error for connection com.apple.backupd.sandbox.xpc: Connection invalid
 PLAYER SMOKE: clicking the first channel card
 PLAYER SMOKE: player open for '30A Golf Kingdom (720p)', letting the stream machinery run
 PLAYER SMOKE: settled state {"hidden":false,"spinning":true,"errorShown":false,"errorText":"","readyState":0,"rendererAlive":true}; walking the side player
-PLAYER SMOKE PASS: opened '30A Golf Kingdom (720p)', stream machinery sane, side-player flip and close all survived
-PACKAGED SMOKE PASS: 3845 channels, bridge, players, refresh, reset and the guide list
-2026-11-29 14:55:47.447 PremiumTV Helper[7897:26266] XPC error for connection com.apple.backupd.sandbox.xpc: Connection invalid
-2026-11-29 14:55:47.447 PremiumTV Helper[7897:26261] XPC error for connection com.apple.backupd.sandbox.xpc: Connection invalid
-2026-11-29 14:55:47.452 PremiumTV Helper[7897:26267] XPC error for connection com.apple.backupd.sandbox.xpc: Connection invalid
-2026-11-29 14:55:47.455 PremiumTV Helper[7897:26261] XPC error for connection com.apple.backupd.sandbox.xpc: Connection invalid
-2026-11-29 14:55:47.455 PremiumTV Helper[7897:26267] XPC error for connection com.apple.backupd.sandbox.xpc: Connection invalid
-2026-11-29 14:55:47.461 PremiumTV Helper[7897:26267] XPC error for connection com.apple.backupd.sandbox.xpc: Connection invalid
-PLAYER SMOKE: clicking the first channel card
-PLAYER SMOKE: player open for '30A Golf Kingdom (720p)', letting the stream machinery run
-PLAYER SMOKE: settled state {"hidden":false,"spinning":true,"errorShown":false,"errorText":"","readyState":1,"rendererAlive":true}; walking the side player
-PLAYER SMOKE PASS: opened '30A Golf Kingdom (720p)', stream machinery sane, side-player flip and close all survived
-PACKAGED SMOKE PASS: 3845 channels, bridge, players, refresh, reset and the guide list
+PLAYER SMOKE STATE AT FAILURE: {"playerHidden":false,"name":"30A Golf Kingdom (720p)","spinner":true,"error":false,"mini":false,"cards":240}
+Error: renderer did not answer within 30s: !document.getElementById('player').classList.contains('mini')
+    at /Users/runner/work/PremiumTV/PremiumTV/macos/app/dist/mac/PremiumTV.app/Contents/Resources/app.asar/src/main/smoke-test.js:23:15
+    at async waitFor (/Users/runner/work/PremiumTV/PremiumTV/macos/app/dist/mac/PremiumTV.app/Contents/Resources/app.asar/src/main/smoke-test.js:30:11)
+    at async checkPlayer (/Users/runner/work/PremiumTV/PremiumTV/macos/app/dist/mac/PremiumTV.app/Contents/Resources/app.asar/src/main/smoke-test.js:130:3)
+    at async smokeTest (/Users/runner/work/PremiumTV/PremiumTV/macos/app/dist/mac/PremiumTV.app/Contents/Resources/app.asar/src/main/smoke-test.js:71:5)
+    at async /Users/runner/work/PremiumTV/PremiumTV/macos/app/dist/mac/PremiumTV.app/Contents/Resources/app.asar/src/main/main.js:229:9
