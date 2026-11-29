@@ -13,8 +13,8 @@
   • building        target=DMG arch=x64 file=dist/PremiumTV-1.1.28-mac-x64.dmg
   • executing @electron/rebuild  electronVersion=43.8.7 arch=arm64 buildFromSource=false workspaceRoot=/Users/runner/work/PremiumTV/PremiumTV/macos/app projectDir=./ appDir=./
   • installing native dependencies  arch=arm64
-  • downloaded      label=7zip-darwin-arm64.tar.gz progress=100%
   • downloaded      label=dmgbuild-bundle-arm64-75c8a6c.tar.gz progress=100%
+  • downloaded      label=7zip-darwin-arm64.tar.gz progress=100%
   • completed installing native dependencies
   • packaging       platform=darwin arch=arm64 electron=43.8.7 appOutDir=dist/mac-arm64
   • downloaded      label=electron progress=100%
@@ -34,25 +34,25 @@
   • loaded configuration  file=/Users/runner/work/PremiumTV/PremiumTV/macos/app/electron-builder.yml
   • building        target=pkg arch=arm64 file=dist/PremiumTV-1.1.28-mac-arm64.pkg
   • skipped macOS notarization  reason=`notarize` options were unable to be generated
-2026-11-29 14:54:06.377 PremiumTV Helper[5632:20415] XPC error for connection com.apple.backupd.sandbox.xpc: Connection invalid
-2026-11-29 14:54:06.377 PremiumTV Helper[5632:20417] XPC error for connection com.apple.backupd.sandbox.xpc: Connection invalid
-2026-11-29 14:54:06.407 PremiumTV Helper[5632:20415] XPC error for connection com.apple.backupd.sandbox.xpc: Connection invalid
-2026-11-29 14:54:06.544 PremiumTV Helper[5632:20411] XPC error for connection com.apple.backupd.sandbox.xpc: Connection invalid
-2026-11-29 14:54:06.567 PremiumTV Helper[5632:20411] XPC error for connection com.apple.backupd.sandbox.xpc: Connection invalid
-2026-11-29 14:54:06.570 PremiumTV Helper[5632:20411] XPC error for connection com.apple.backupd.sandbox.xpc: Connection invalid
+2026-11-29 16:14:46.761 PremiumTV Helper[5234:19097] XPC error for connection com.apple.backupd.sandbox.xpc: Connection invalid
+2026-11-29 16:14:46.761 PremiumTV Helper[5234:19096] XPC error for connection com.apple.backupd.sandbox.xpc: Connection invalid
+2026-11-29 16:14:46.782 PremiumTV Helper[5234:19096] XPC error for connection com.apple.backupd.sandbox.xpc: Connection invalid
+2026-11-29 16:14:46.831 PremiumTV Helper[5234:19092] XPC error for connection com.apple.backupd.sandbox.xpc: Connection invalid
+2026-11-29 16:14:46.834 PremiumTV Helper[5234:19092] XPC error for connection com.apple.backupd.sandbox.xpc: Connection invalid
+2026-11-29 16:14:46.836 PremiumTV Helper[5234:19092] XPC error for connection com.apple.backupd.sandbox.xpc: Connection invalid
 PLAYER SMOKE: clicking the first channel card
 PLAYER SMOKE: player open for '30A Golf Kingdom (720p)', letting the stream machinery run
 PLAYER SMOKE: settled state {"hidden":false,"spinning":true,"errorShown":false,"errorText":"","readyState":0,"rendererAlive":true}; walking the side player
 PLAYER SMOKE PASS: opened '30A Golf Kingdom (720p)', stream machinery sane, side-player flip and close all survived
-PACKAGED SMOKE PASS: 3845 channels, bridge, players, refresh, reset and the guide list
-2026-11-29 14:55:47.447 PremiumTV Helper[7897:26266] XPC error for connection com.apple.backupd.sandbox.xpc: Connection invalid
-2026-11-29 14:55:47.447 PremiumTV Helper[7897:26261] XPC error for connection com.apple.backupd.sandbox.xpc: Connection invalid
-2026-11-29 14:55:47.452 PremiumTV Helper[7897:26267] XPC error for connection com.apple.backupd.sandbox.xpc: Connection invalid
-2026-11-29 14:55:47.455 PremiumTV Helper[7897:26261] XPC error for connection com.apple.backupd.sandbox.xpc: Connection invalid
-2026-11-29 14:55:47.455 PremiumTV Helper[7897:26267] XPC error for connection com.apple.backupd.sandbox.xpc: Connection invalid
-2026-11-29 14:55:47.461 PremiumTV Helper[7897:26267] XPC error for connection com.apple.backupd.sandbox.xpc: Connection invalid
+PACKAGED SMOKE PASS: 3831 channels, bridge, players, refresh, reset and the guide list
+2026-11-29 16:16:17.911 PremiumTV Helper[6889:24121] XPC error for connection com.apple.backupd.sandbox.xpc: Connection invalid
+2026-11-29 16:16:17.911 PremiumTV Helper[6889:24126] XPC error for connection com.apple.backupd.sandbox.xpc: Connection invalid
+2026-11-29 16:16:17.911 PremiumTV Helper[6889:24125] XPC error for connection com.apple.backupd.sandbox.xpc: Connection invalid
+2026-11-29 16:16:17.917 PremiumTV Helper[6889:24125] XPC error for connection com.apple.backupd.sandbox.xpc: Connection invalid
+2026-11-29 16:16:17.917 PremiumTV Helper[6889:24121] XPC error for connection com.apple.backupd.sandbox.xpc: Connection invalid
+2026-11-29 16:16:17.920 PremiumTV Helper[6889:24121] XPC error for connection com.apple.backupd.sandbox.xpc: Connection invalid
 PLAYER SMOKE: clicking the first channel card
 PLAYER SMOKE: player open for '30A Golf Kingdom (720p)', letting the stream machinery run
-PLAYER SMOKE: settled state {"hidden":false,"spinning":true,"errorShown":false,"errorText":"","readyState":1,"rendererAlive":true}; walking the side player
+PLAYER SMOKE: settled state {"hidden":false,"spinning":true,"errorShown":false,"errorText":"","readyState":0,"rendererAlive":true}; walking the side player
 PLAYER SMOKE PASS: opened '30A Golf Kingdom (720p)', stream machinery sane, side-player flip and close all survived
-PACKAGED SMOKE PASS: 3845 channels, bridge, players, refresh, reset and the guide list
+PACKAGED SMOKE PASS: 3831 channels, bridge, players, refresh, reset and the guide list
