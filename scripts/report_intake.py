@@ -46,8 +46,7 @@ REPORT_LABEL = "channel-report"
 NEEDS_LABEL = "needs-source"
 FIXED_LABEL = "verified-working"
 API = "https://api.github.com"
-BLOCK = re.compile(r"<!--\s*premiumtv-report\s*(\{.*?\})\s*-->", re.DOTALL)
-NON_ALNUM = re.compile(r"[^a-z0-9]+")
+TOKEN = re.compile(r"[a-z0-9]+")
 
 # A report that describes a feed dying after a while is not proven fixed by a
 # short probe of the same URL. The player already watched it fail; the intake
@@ -69,42 +68,64 @@ def log(message: str) -> None:
     print(message, flush=True)
 
 
-def normalize(value: str) -> str:
-    return NON_ALNUM.sub("", (value or "").lower())
+def channel_tokens(value: str) -> list[str]:
+    return TOKEN.findall((value or "").lower())
 
 
-def same_channel(reported: str, published: str) -> bool:
-    """Whether a published entry is the channel the viewer reported.
+def normalized_name(value: str) -> str:
+    return "".join(channel_tokens(value))
 
-    Exact normalized names always match. A prefix matches as well, because the
-    playlist names local stations with their market ("WGAL 8 (NBC) - Lancaster
-    PA (720p)") while a viewer reports just "WGAL". The four-character floor
-    keeps "CBS" from matching every CBS affiliate.
-    """
-    left, right = normalize(reported), normalize(published)
-    if not left or not right:
-        return False
-    if left == right:
-        return True
-    if len(left) < 4:
-        return False
-    return right.startswith(left) or left.startswith(right)
+
+def _split_url(url: str):
+    try:
+        parsed = urllib.parse.urlsplit((url or "").strip())
+    except ValueError:
+        return None
+    if not parsed.scheme or not parsed.netloc:
+        return None
+    return parsed
+
+
+def feed_identity(url: str) -> str:
+    """The stable part of a feed URL: host, port and path, never the query."""
+    value = (url or "").strip()
+    parsed = _split_url(value)
+    if parsed is None:
+        return value.split("?", 1)[0].split("#", 1)[0].strip().lower()
+    netloc = parsed.netloc.rsplit("@", 1)[-1].lower()
+    return f"{netloc}{parsed.path.rstrip('/')}"
+
+
+def public_url(url: str) -> str:
+    """A feed URL safe to put in a public issue comment."""
+    value = (url or "").strip()
+    parsed = _split_url(value)
+    if parsed is None:
+        return value.split("?", 1)[0].split("#", 1)[0]
+    netloc = parsed.netloc.rsplit("@", 1)[-1]
+    return urllib.parse.urlunsplit((parsed.scheme, netloc, parsed.path, "", ""))
 
 
 def parse_report_body(body: str) -> dict | None:
-    """Read the block the report service writes; ignore anything malformed."""
-    match = BLOCK.search(body or "")
-    if not match:
-        return None
-    try:
-        report = json.loads(match.group(1))
-    except json.JSONDecodeError:
-        return None
-    if not isinstance(report, dict):
+    """Read the block the report service writes; ignore anything malformed.
+
+    The JSON decoder reads one object and ignores the closing comment, so a
+    player message containing braces or ``-->`` cannot truncate the block.
+    """
+    text = body or ""
+    for marker in reversed(list(re.finditer(r"<!--\s*premiumtv-report", text))):
+        start = text.find("{", marker.end())
+        if start < 0:
+            continue
+        try:
+            report, _ = json.JSONDecoder().raw_decode(text[start:])
+        except json.JSONDecodeError:
+            continue
+        if isinstance(report, dict) and str(report.get("channel") or "").strip():
+            break
+    else:
         return None
     channel = str(report.get("channel") or "").strip()
-    if not channel:
-        return None
     return {
         "channel": channel,
         "group": str(report.get("group") or ""),
@@ -118,9 +139,47 @@ def parse_report_body(body: str) -> dict | None:
     }
 
 
+def matching_feeds(channels: list[scraper.Channel], channel: str) -> list[scraper.Channel]:
+    """Published entries for a reported channel, by exact identity only.
+
+    The display name and ``tvg-name`` are compared, plus the call sign after
+    ``@`` in ``tvg-id`` (so a report for "WGAL" finds "NBC.us@WGAL" even when
+    the display name is "WGAL 8 (NBC) - Lancaster PA (720p)"). There is no
+    prefix guessing: "ESPN" must never close an ESPN2 report.
+    """
+    wanted = normalized_name(channel)
+    if not wanted:
+        return []
+    exact = []
+    for item in channels:
+        attrs = item.attrs or {}
+        tvg_id = str(attrs.get("tvg-id") or "")
+        call_sign = tvg_id.rsplit("@", 1)[-1] if "@" in tvg_id else ""
+        names = [item.name, str(attrs.get("tvg-name") or ""), call_sign]
+        if any(normalized_name(name) == wanted for name in names):
+            exact.append(item)
+    if not exact:
+        return []
+    # The guide id also identifies a channel's backup feeds, whose display
+    # name may carry "(Backup 1)" while ESPN2 carries a different id.
+    ids = {
+        str((item.attrs or {}).get("tvg-id") or "").strip()
+        for item in exact
+    }
+    ids.discard("")
+    if not ids:
+        return exact
+    return [
+        item
+        for item in channels
+        if item in exact
+        or str((item.attrs or {}).get("tvg-id") or "").strip() in ids
+    ]
+
+
 def published_feeds(playlist_text: str, channel: str, source: str = "published") -> list[scraper.Channel]:
     channels, _ = scraper.parse_m3u(playlist_text, source)
-    return [item for item in channels if same_channel(channel, item.name)]
+    return matching_feeds(channels, channel)
 
 
 def reported_feed(report: dict) -> scraper.Channel:
@@ -143,16 +202,24 @@ def evaluate(report: dict, feeds: list[scraper.Channel], probe) -> dict:
     second probe says nothing about the failure the viewer actually saw.
     """
     reported_url = (report.get("url") or "").strip()
+    reported_identity = feed_identity(reported_url)
     session_fault = bool(SESSION_FAULT.search(report.get("error") or ""))
     evidence = []
     same_feed_plays = False
     for feed in feeds:
         result = probe(feed)
         status = str(result.get("status") or "unknown")
-        evidence.append({"url": feed.url, "name": feed.name, "status": status, "reason": result.get("reason", "")})
+        evidence.append(
+            {
+                "url": public_url(feed.url),
+                "name": feed.name,
+                "status": status,
+                "reason": result.get("reason", ""),
+            }
+        )
         if status != "working":
             continue
-        if session_fault and reported_url and feed.url.strip() == reported_url:
+        if session_fault and reported_identity and feed_identity(feed.url) == reported_identity:
             same_feed_plays = True
             continue
         return {"resolved": True, "evidence": evidence, "reason": "a published feed plays"}
@@ -160,7 +227,12 @@ def evaluate(report: dict, feeds: list[scraper.Channel], probe) -> dict:
         result = probe(reported_feed(report))
         status = str(result.get("status") or "unknown")
         evidence.append(
-            {"url": reported_url, "name": report["channel"], "status": status, "reason": result.get("reason", "")}
+            {
+                "url": public_url(reported_url),
+                "name": report["channel"],
+                "status": status,
+                "reason": result.get("reason", ""),
+            }
         )
         if status == "working" and not session_fault:
             return {"resolved": True, "evidence": evidence, "reason": "the reported feed plays again"}
@@ -246,19 +318,38 @@ def ensure_label(repo: str, name: str) -> None:
     api("POST", f"/repos/{repo}/labels", {"name": name, "color": color, "description": description}, repo=repo)
 
 
-def add_label(repo: str, number: int, name: str) -> None:
+def add_label(repo: str, number: int, name: str) -> bool:
     ok, _ = api("POST", f"/repos/{repo}/issues/{number}/labels", {"labels": [name]}, repo=repo)
     if not ok:
         ensure_label(repo, name)
-        api("POST", f"/repos/{repo}/issues/{number}/labels", {"labels": [name]}, repo=repo)
+        ok, _ = api("POST", f"/repos/{repo}/issues/{number}/labels", {"labels": [name]}, repo=repo)
+    return ok
 
 
-def comment(repo: str, number: int, body: str) -> None:
-    api("POST", f"/repos/{repo}/issues/{number}/comments", {"body": body}, repo=repo)
+def remove_label(repo: str, number: int, name: str) -> bool:
+    ok, _ = api(
+        "DELETE",
+        f"/repos/{repo}/issues/{number}/labels/{urllib.parse.quote(name, safe='')}",
+        repo=repo,
+    )
+    return ok
 
 
-def close_issue(repo: str, number: int) -> None:
-    api("PATCH", f"/repos/{repo}/issues/{number}", {"state": "closed", "state_reason": "completed"}, repo=repo)
+def comment(repo: str, number: int, body: str) -> bool:
+    ok, _ = api("POST", f"/repos/{repo}/issues/{number}/comments", {"body": body}, repo=repo)
+    return ok
+
+
+def close_issue(repo: str, number: int) -> bool:
+    ok, _ = api(
+        "PATCH",
+        f"/repos/{repo}/issues/{number}",
+        {"state": "closed", "state_reason": "completed"},
+        repo=repo,
+    )
+    if not ok:
+        log(f"#{number}: GitHub did not close the issue; the next run will retry")
+    return ok
 
 
 def issue_labels(issue: dict) -> set[str]:
@@ -294,6 +385,7 @@ def main(argv: list[str] | None = None) -> int:
     except OSError as error:
         log(f"Could not read {playlist}: {error}")
         return 2
+    channels, _ = scraper.parse_m3u(playlist_text, "published")
 
     issues = list_open_reports(args.repo, args.limit)
     log(f"{len(issues)} open channel report(s)")
@@ -310,7 +402,7 @@ def main(argv: list[str] | None = None) -> int:
             log(f"#{number}: no machine-readable report block; skipped")
             continue
         summary["checked"] += 1
-        feeds = published_feeds(playlist_text, report["channel"])
+        feeds = matching_feeds(channels, report["channel"])
         outcome = evaluate(report, feeds, probe)
         entry = {
             "issue": number,
@@ -327,11 +419,30 @@ def main(argv: list[str] | None = None) -> int:
             summary["resolved" if outcome["resolved"] else "open"] += 1
             continue
 
+        # A report found by the title search may predate the label. Add it so
+        # the next run's label query and the worker's duplicate search see it.
+        if REPORT_LABEL not in labels:
+            if add_label(args.repo, number, REPORT_LABEL):
+                labels.add(REPORT_LABEL)
+            else:
+                log(f"#{number}: could not add the {REPORT_LABEL} label")
+
         if outcome["resolved"]:
             summary["resolved"] += 1
+            if NEEDS_LABEL in labels and not remove_label(args.repo, number, NEEDS_LABEL):
+                log(f"#{number}: could not remove the stale {NEEDS_LABEL} label")
             if FIXED_LABEL not in labels:
-                add_label(args.repo, number, FIXED_LABEL)
-            comment(
+                if add_label(args.repo, number, FIXED_LABEL):
+                    labels.add(FIXED_LABEL)
+                else:
+                    log(f"#{number}: could not add the {FIXED_LABEL} label")
+            closed = close_issue(args.repo, number)
+            footer = (
+                f"_Checked {playlist.name} automatically. Closing — the viewer does not need to report this again._"
+                if closed
+                else f"_Checked {playlist.name} automatically. The close request failed; the next run will retry._"
+            )
+            if not comment(
                 args.repo,
                 number,
                 "\n".join(
@@ -343,16 +454,21 @@ def main(argv: list[str] | None = None) -> int:
                         "",
                         *evidence_lines(outcome["evidence"]),
                         "",
-                        f"_Checked {playlist.name} automatically. Closing — the viewer does not need to report this again._",
+                        footer,
                     ]
                 ),
-            )
-            close_issue(args.repo, number)
+            ):
+                log(f"#{number}: could not comment on the fix")
         else:
             summary["open"] += 1
+            if FIXED_LABEL in labels and not remove_label(args.repo, number, FIXED_LABEL):
+                log(f"#{number}: could not remove the stale {FIXED_LABEL} label")
             if NEEDS_LABEL not in labels:
-                add_label(args.repo, number, NEEDS_LABEL)
-                comment(
+                if add_label(args.repo, number, NEEDS_LABEL):
+                    labels.add(NEEDS_LABEL)
+                else:
+                    log(f"#{number}: could not add the {NEEDS_LABEL} label")
+                if not comment(
                     args.repo,
                     number,
                     "\n".join(
@@ -366,7 +482,8 @@ def main(argv: list[str] | None = None) -> int:
                             "_This issue stays open; the next scrape or channel hunt adds a verified feed, and this job closes it once one plays._",
                         ]
                     ),
-                )
+                ):
+                    log(f"#{number}: could not comment on the missing source")
 
     log(json.dumps({k: v for k, v in summary.items() if k != "issues"}, sort_keys=True))
     if args.json_out:

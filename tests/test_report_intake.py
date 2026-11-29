@@ -12,7 +12,20 @@ import report_intake  # noqa: E402
 import scraper  # noqa: E402
 
 
-def body(channel="Big Ten Network", url="http://23.237.104.106:8080/USA_BTN/index.m3u8"):
+def body(channel="Big Ten Network", url="http://23.237.104.106:8080/USA_BTN/index.m3u8", error=""):
+    report = {
+        "schema": 1,
+        "fingerprint": "abc123",
+        "channel": channel,
+        "group": "Sports",
+        "url": url,
+        "server": "1 of 2",
+        "app": "PremiumTV Android 1.1.28",
+        "platform": "Android 14",
+        "reported": "2026-11-29T14:00:00Z",
+    }
+    if error:
+        report["error"] = error
     return "\n".join(
         [
             "### Channel report",
@@ -20,19 +33,7 @@ def body(channel="Big Ten Network", url="http://23.237.104.106:8080/USA_BTN/inde
             f"**Channel:** {channel}",
             "",
             "<!-- premiumtv-report",
-            json.dumps(
-                {
-                    "schema": 1,
-                    "fingerprint": "abc123",
-                    "channel": channel,
-                    "group": "Sports",
-                    "url": url,
-                    "server": "1 of 2",
-                    "app": "PremiumTV Android 1.1.28",
-                    "platform": "Android 14",
-                    "reported": "2026-11-29T14:00:00Z",
-                }
-            ),
+            json.dumps(report),
             "-->",
         ]
     )
@@ -41,10 +42,28 @@ def body(channel="Big Ten Network", url="http://23.237.104.106:8080/USA_BTN/inde
 PLAYLIST = """#EXTM3U
 #EXTINF:-1 tvg-id="Big.Ten.Network.HD.us2" group-title="Sports",Big Ten Network
 http://23.237.104.106:8080/USA_BTN/index.m3u8
-#EXTINF:-1 tvg-id="NBC.us@WGAL" group-title="NBC",WGAL 8 (NBC) - Lancaster PA (720p)
+#EXTINF:-1 tvg-id="NBC.us@WGAL" tvg-name="WGAL" group-title="NBC",WGAL 8 (NBC) - Lancaster PA (720p)
 https://example.test/wgal.m3u8
 #EXTINF:-1 tvg-id="CBS.us@WHP" group-title="CBS",CBS 21 (WHP) - Harrisburg PA (720p)
 https://example.test/whp.m3u8
+"""
+
+ESPN_SIBLINGS = """#EXTM3U
+#EXTINF:-1 tvg-id="ESPN2.HD.us2" tvg-name="ESPN2" group-title="Sports",ESPN2
+https://example.test/espn2.m3u8
+#EXTINF:-1 tvg-id="ESPN2LatinAmerica.us@Colombia" tvg-name="ESPN 2 Latin America" group-title="Sports",ESPN 2 Latin America Colombia (1080p)
+https://example.test/espn2-latam.m3u8
+"""
+
+ESPN_PLAYLIST = """#EXTM3U
+#EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN" group-title="Sports",ESPN
+https://example.test/espn.m3u8
+#EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN Backup" group-title="Sports Backups",ESPN (Backup 1)
+https://example.test/espn-backup.m3u8
+#EXTINF:-1 tvg-id="ESPN2.HD.us2" tvg-name="ESPN2" group-title="Sports",ESPN2
+https://example.test/espn2.m3u8
+#EXTINF:-1 tvg-id="ESPN2LatinAmerica.us@Colombia" tvg-name="ESPN 2 Latin America" group-title="Sports",ESPN 2 Latin America Colombia (1080p)
+https://example.test/espn2-latam.m3u8
 """
 
 
@@ -59,11 +78,37 @@ class ReportBlockTests(unittest.TestCase):
         self.assertIsNone(report_intake.parse_report_body("### nothing here"))
         self.assertIsNone(report_intake.parse_report_body("<!-- premiumtv-report {bad json} -->"))
 
-    def test_a_published_local_station_matches_its_short_name(self):
-        self.assertTrue(report_intake.same_channel("WGAL", "WGAL 8 (NBC) - Lancaster PA (720p)"))
-        self.assertTrue(report_intake.same_channel("Big Ten Network", "Big Ten Network"))
-        self.assertFalse(report_intake.same_channel("CBS", "CBS 21 (WHP) - Harrisburg PA (720p)"))
-        self.assertFalse(report_intake.same_channel("WGAL", "WHP 21 (CBS)"))
+    def test_reads_a_block_with_a_brace_comment_or_marker_inside_a_string(self):
+        message = "the player said <!-- premiumtv-report {not json} } then { --> done"
+        report = report_intake.parse_report_body(body(error=message))
+        self.assertEqual(report["error"], message)
+
+    def test_a_reported_call_sign_finds_its_local_station(self):
+        feeds = report_intake.published_feeds(PLAYLIST, "WGAL")
+        self.assertEqual(len(feeds), 1)
+        self.assertIn("WGAL", feeds[0].name)
+        self.assertEqual(report_intake.published_feeds(PLAYLIST, "Not A Channel"), [])
+
+    def test_a_short_name_does_not_match_its_numeric_sibling(self):
+        self.assertEqual(report_intake.published_feeds(ESPN_SIBLINGS, "ESPN"), [])
+        feeds = report_intake.published_feeds(ESPN_SIBLINGS, "ESPN2")
+        self.assertEqual([feed.name for feed in feeds], ["ESPN2"])
+
+    def test_an_exact_name_also_returns_its_guide_id_backups(self):
+        feeds = report_intake.published_feeds(ESPN_PLAYLIST, "ESPN")
+        self.assertEqual([feed.name for feed in feeds], ["ESPN", "ESPN (Backup 1)"])
+
+    def test_feed_identity_ignores_a_rotated_token(self):
+        one = "https://cdn.test/live/usa_btn.m3u8?token=old"
+        two = "https://cdn.test/live/usa_btn.m3u8?token=new"
+        self.assertEqual(report_intake.feed_identity(one), report_intake.feed_identity(two))
+        self.assertEqual(report_intake.feed_identity(one), "cdn.test/live/usa_btn.m3u8")
+
+    def test_public_url_drops_the_query(self):
+        self.assertEqual(
+            report_intake.public_url("https://cdn.test/live.m3u8?token=secret#frag"),
+            "https://cdn.test/live.m3u8",
+        )
 
     def test_labelled_and_title_searched_reports_merge_once(self):
         merged = report_intake.unique_issues(
@@ -106,6 +151,40 @@ class DecisionTests(unittest.TestCase):
         )
         self.assertFalse(outcome["resolved"])
         self.assertIn("second source", outcome["reason"])
+
+    def test_a_rotated_token_on_the_same_feed_is_still_the_same_feed(self):
+        feeds = [
+            scraper.Channel(
+                name="Big Ten Network",
+                url="http://a.test/live.m3u8?token=new",
+                source="pub",
+            )
+        ]
+        probe = lambda channel: {"status": "working", "reason": "hls, 2 s"}
+        outcome = report_intake.evaluate(
+            {
+                "channel": "Big Ten Network",
+                "url": "http://a.test/live.m3u8?token=old",
+                "error": "The stream stopped after ten minutes of watching",
+            },
+            feeds,
+            probe,
+        )
+        self.assertFalse(outcome["resolved"])
+        self.assertIn("second source", outcome["reason"])
+
+    def test_evidence_urls_do_not_publish_feed_tokens(self):
+        feeds = [
+            scraper.Channel(
+                name="Big Ten Network",
+                url="https://cdn.test/live.m3u8?token=secret",
+                source="pub",
+            )
+        ]
+        probe = lambda channel: {"status": "offline", "reason": "HTTP 404"}
+        outcome = report_intake.evaluate({"channel": "Big Ten Network", "url": ""}, feeds, probe)
+        self.assertEqual(outcome["evidence"][0]["url"], "https://cdn.test/live.m3u8")
+        self.assertNotIn("secret", json.dumps(outcome))
 
     def test_a_session_fault_is_closed_by_a_replacement_feed(self):
         feeds = [

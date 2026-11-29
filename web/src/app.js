@@ -1010,9 +1010,9 @@
       onState: (info) => {
         if (serial !== playerSerial) return; // a callback from a replaced feed
         if (info.started) {
-          // A feed that reached the screen has recovered; give it a fresh
-          // budget for a later mid-show fault.
-          if (current) feedRetries.delete(current.url);
+          // Do not clear the retry budget here: a successful reconnect also
+          // emits started, and clearing it would retry a feed that freezes
+          // every few minutes forever. openPlayer() starts a fresh budget.
           if (current && !current.vod && dead.has(current.url)) {
             dead = health.forget(S.storage, current.url);
             renderChannels();

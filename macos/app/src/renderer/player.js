@@ -198,6 +198,11 @@ window.PremiumPlayer = (function () {
     playbackTimer = null;
   }
 
+  function clearStallTimer() {
+    if (stallTimer && cancelTimer) cancelTimer(stallTimer);
+    stallTimer = null;
+  }
+
   /**
    * A dead extensionless stream can leave Chromium in `waiting` forever without
    * emitting an error. Give every playback strategy a finite chance, then move
@@ -347,6 +352,8 @@ window.PremiumPlayer = (function () {
   }
 
   function showError(message) {
+    clearStallTimer();
+    clearPlaybackTimer();
     showSpinner(false);
     errorText.textContent = message;
     errorBox.hidden = false;
@@ -359,6 +366,7 @@ window.PremiumPlayer = (function () {
   function teardown() {
     clearWatchdog();
     clearPlaybackTimer();
+    clearStallTimer();
     if (hls) {
       try {
         hls.destroy();
@@ -425,16 +433,14 @@ window.PremiumPlayer = (function () {
     else playNative();
   }
 
-  function armStallWatchdog(sessionId) {
+  function scheduleStallCheck(sessionId) {
     if (!scheduleTimer) return;
-    if (stallTimer) cancelTimer(stallTimer);
-    stallTime = typeof video.currentTime === 'number' ? video.currentTime : 0;
-    stallAt = Date.now();
     stallTimer = scheduleTimer(() => {
       stallTimer = null;
       if (sessionId !== sessionCounter) return;
-      if (video.paused || video.ended || !video.readyState) {
-        armStallWatchdog(sessionId);
+      if (video.paused || video.ended) {
+        // Do not reset the deadline on a pause; onPlaying arms a fresh one.
+        scheduleStallCheck(sessionId);
         return;
       }
       const now = Date.now();
@@ -442,11 +448,11 @@ window.PremiumPlayer = (function () {
       if (at > stallTime + 0.5) {
         stallTime = at;
         stallAt = now;
-        armStallWatchdog(sessionId);
+        scheduleStallCheck(sessionId);
         return;
       }
       if (now - stallAt < 12000) {
-        armStallWatchdog(sessionId);
+        scheduleStallCheck(sessionId);
         return;
       }
       // A dropped session, not a pause: re-open at the live edge. Three tries,
@@ -465,6 +471,14 @@ window.PremiumPlayer = (function () {
       lastFault = 'transient';
       restartPlayback();
     }, 4000);
+  }
+
+  function armStallWatchdog(sessionId) {
+    if (!scheduleTimer) return;
+    clearStallTimer();
+    stallTime = typeof video.currentTime === 'number' ? video.currentTime : 0;
+    stallAt = Date.now();
+    scheduleStallCheck(sessionId);
   }
 
   function restartPlayback() {
@@ -491,7 +505,9 @@ window.PremiumPlayer = (function () {
     showSpinner(false);
     clearError();
     emitAudioState();
-    stallRecoveries = 0;
+    // Keep stallRecoveries across an in-place restart; play() starts a new
+    // budget for a new server. Otherwise every restart reset the count and a
+    // feed that freezes every few minutes restarted forever.
     // The stall check first: the audio watchdog is the timer the audio tests
     // and the track-recovery UI expect to fire next.
     armStallWatchdog(sessionCounter);
@@ -601,6 +617,7 @@ window.PremiumPlayer = (function () {
     play(url, originalUrl = '', handlers = {}) {
       teardown();
       sessionCounter += 1;
+      stallRecoveries = 0;
       triedAudioTracks = new Set();
       triedAltLevel = false;
       silentReported = false;

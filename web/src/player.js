@@ -82,7 +82,7 @@
     stallTimer = setTimeout(() => {
       stallTimer = null;
       if (id !== session || manualPaused || pendingGesture) return;
-      if (video.paused || video.ended || !video.readyState) {
+      if (video.paused || video.ended) {
         armStallWatchdog(id);
         return;
       }

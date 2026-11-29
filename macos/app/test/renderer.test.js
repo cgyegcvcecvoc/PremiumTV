@@ -171,6 +171,89 @@ test('a stream that stalls without an error advances to the next playback strate
   assert.ok(calls.includes('native'), 'the player advances instead of spinning forever');
 });
 
+test('a mid-show stall is retried three times and then hands off to the next server', () => {
+  const code = fs.readFileSync(path.join(renderer, 'player.js'), 'utf8');
+  const listeners = {};
+  const calls = [];
+  const timers = [];
+  let clock = 0;
+  let hlsCount = 0;
+  const video = {
+    paused: false,
+    ended: false,
+    muted: false,
+    volume: 1,
+    currentTime: 10,
+    readyState: 4,
+    pause() { calls.push('pause'); },
+    removeAttribute() {},
+    load() {},
+    addEventListener(name, fn) { listeners[name] = fn; },
+    play() { calls.push('native'); return Promise.resolve(); },
+  };
+  const elements = {
+    video,
+    'player-spinner': { hidden: true },
+    'player-error': { hidden: true },
+    'player-error-text': { textContent: '' },
+  };
+  class Hls {
+    static isSupported() { return true; }
+    static Events = { ERROR: 'error', MANIFEST_PARSED: 'manifest' };
+    static ErrorTypes = { NETWORK_ERROR: 'network', MEDIA_ERROR: 'media' };
+    constructor() {
+      hlsCount += 1;
+      this.levels = [];
+      this.audioTracks = [];
+    }
+    on() {}
+    loadSource() { calls.push('hls'); }
+    attachMedia() {}
+    destroy() { calls.push('destroy-hls'); }
+  }
+  const sandbox = {
+    window: { Hls, mpegts: { isSupported: () => false } },
+    document: { getElementById: (id) => elements[id] },
+    setTimeout: (fn, delay) => {
+      const timer = { fn, delay, cancelled: false, fired: false };
+      timers.push(timer);
+      return timers.length;
+    },
+    clearTimeout: (id) => {
+      if (timers[id - 1]) timers[id - 1].cancelled = true;
+    },
+    Date: { now: () => clock },
+  };
+  vm.runInNewContext(code, sandbox);
+
+  function fire(delay) {
+    const timer = [...timers].reverse().find(
+      (item) => item.delay === delay && !item.cancelled && !item.fired,
+    );
+    assert.ok(timer, `no active ${delay}ms timer`);
+    timer.fired = true;
+    timer.fn();
+  }
+
+  sandbox.window.PremiumPlayer.play(
+    'http://127.0.0.1:1234/p/stalled',
+    'https://example.org/stalled.m3u8',
+    { onFatal: () => calls.push('fatal') },
+  );
+  listeners.playing();
+
+  for (let attempt = 1; attempt <= 4; attempt += 1) {
+    for (let tick = 1; tick <= 3; tick += 1) {
+      clock = (attempt - 1) * 12000 + tick * 4000;
+      fire(4000);
+    }
+    if (attempt <= 3) listeners.playing();
+  }
+
+  assert.ok(calls.includes('fatal'), 'the fourth stall asks the app for the next server');
+  assert.equal(hlsCount, 4, 'three in-place restarts, then no fourth attempt');
+});
+
 test('1.0.8: the sidebar sorts categories and a category page sorts its channels', () => {
   const html = fs.readFileSync(path.join(renderer, 'index.html'), 'utf8');
   const js = fs.readFileSync(path.join(renderer, 'app.js'), 'utf8');

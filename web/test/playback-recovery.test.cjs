@@ -55,6 +55,14 @@ test("a failed feed is classified and a retry keeps its fatal handler", () => {
   assert.match(player, /this\.play\(url, hint, channel, lastHandlers \|\| \{\}\);/);
 });
 
+test("a reconnect does not reset the per-feed retry budget", () => {
+  const app = fs.readFileSync(path.join(WEB, "src/app.js"), "utf8");
+  // A successful reconnect emits `started` too. Clearing the budget there
+  // makes a feed that freezes every few minutes retry forever.
+  assert.doesNotMatch(app, /feedRetries\.delete\(current\.url\)/);
+  assert.match(app, /feedRetries = new Map\(\);/);
+});
+
 test("an async relay rescue cannot overwrite a newer player choice", () => {
   const app = fs.readFileSync(path.join(WEB, "src/app.js"), "utf8");
   assert.match(app, /const serial = \+\+playerSerial;/);

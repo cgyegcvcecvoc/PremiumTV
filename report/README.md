@@ -18,9 +18,14 @@ and the worker creates the issue with the repository's own token.
 1. The app sends one JSON body: channel, category, stream URL, server position
    (`2 of 3`), the player's own message, app version, platform.
 2. The worker fingerprints the report by **channel + feed host and path**.
-   Rotating query strings (tokens, ad ids) do not create a new problem.
+   Rotating query strings (tokens, ad ids) do not create a new problem, and
+   they are dropped from the public issue: only the scheme, host and path are
+   published.
 3. If an open issue with that fingerprint exists, the worker records the extra
    sighting as a comment (at most once a day) instead of filing a second issue.
+   It reads every page of labelled issues, so an older open report is not
+   missed; if GitHub cannot be listed, the worker returns an error instead of
+   filing a duplicate.
 4. If the matching issue was **closed by the fix**, the worker answers
    `resolved` and files nothing for `REPORT_REOPEN_DAYS` (30 by default). The
    viewer never has to report a channel that was already fixed.
@@ -30,9 +35,10 @@ and the worker creates the issue with the repository's own token.
 The intake job reads that block, looks the channel up in the **published**
 playlist, deep-probes every feed (HLS variant plus a real media segment) and:
 
-- closes the issue with `verified-working` when a published feed plays;
-- labels it `needs-source` and leaves it open when none does, so the next
-  scrape or channel hunt can fill the gap.
+- closes the issue with `verified-working` when a published feed plays, and
+  removes a stale `needs-source`;
+- labels it `needs-source` (removing a stale `verified-working`) and leaves it
+  open when none does, so the next scrape or channel hunt can fill the gap.
 
 A report that says the feed **stops mid-session** ("after ten minutes", a
 freeze, a timeout) is only closed by a *different* published feed that plays.
@@ -98,6 +104,9 @@ python3 -m unittest tests.test_report_intake # block parsing and closure rules
 
 - The token is server-side only. The app's request contains exactly what the
   player already displayed to the viewer.
+- A reported stream URL is published without its query string, so signed
+  tokens and per-viewer parameters never become part of an issue. The intake
+  comments likewise publish the host and path, not the playlist's query.
 - Requests are capped at 8 KB; every field is trimmed, stripped of control
   characters and length-bounded, and the issue is escaped as Markdown.
 - Per-IP rate limiting (6/hour) is best effort inside one isolate. Add a

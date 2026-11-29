@@ -58,6 +58,22 @@ function serverPosition(index, count) {
   return `${current} of ${total}`;
 }
 
+/**
+ * The URL safe to publish in an issue. Query strings carry signed tokens and
+ * per-viewer ids, so they are dropped; the path still identifies the feed for
+ * a person and for the intake, whose fingerprint ignores the query anyway.
+ */
+function publicUrl(rawUrl) {
+  const value = text(rawUrl, MAX_URL).replace(/\s+/g, '');
+  if (!value) return '';
+  try {
+    const url = new URL(value);
+    return `${url.protocol}//${url.host}${url.pathname}`.slice(0, MAX_URL);
+  } catch (_) {
+    return value.split('?')[0].split('#')[0].slice(0, MAX_URL);
+  }
+}
+
 function normalizePayload(raw) {
   const info = raw && typeof raw === 'object' ? raw : {};
   const channel = text(info.channel || info.name, MAX_CHANNEL);
@@ -66,7 +82,7 @@ function normalizePayload(raw) {
     schema: SCHEMA,
     channel,
     group: text(info.group, MAX_GROUP),
-    url: text(info.url || info.stream, MAX_URL),
+    url: publicUrl(info.url || info.stream),
     error: text(info.error, MAX_ERROR),
     appVersion: text(info.appVersion, MAX_VERSION),
     platform: text(info.platform, MAX_PLATFORM),
@@ -121,6 +137,22 @@ function buildIssueBody(report, fingerprint) {
   if (report.group) lines.push(`**Category:** ${report.group}`);
   lines.push(`**Server:** ${report.server}`);
   if (report.url) lines.push(`**Stream:** ${report.url}`);
+  // A player message can contain "-->". Escape '>' inside the JSON so it
+  // cannot close the HTML comment early; json.loads decodes it back.
+  const hidden = JSON.stringify({
+    schema: report.schema,
+    fingerprint,
+    channel: report.channel,
+    group: report.group,
+    url: report.url,
+    // The intake uses this to tell "will not play" from "stops after ten
+    // minutes": a one-second probe must not close a session-length fault.
+    error: report.error,
+    server: report.server,
+    app: report.appVersion,
+    platform: report.platform,
+    reported: report.reportedAt,
+  }).replace(/>/g, '\\u003e');
   lines.push(
     '',
     '**What the player reported:**',
@@ -135,20 +167,7 @@ function buildIssueBody(report, fingerprint) {
     '',
     markerFor(fingerprint),
     '<!-- premiumtv-report',
-    JSON.stringify({
-      schema: report.schema,
-      fingerprint,
-      channel: report.channel,
-      group: report.group,
-      url: report.url,
-      // The intake uses this to tell "will not play" from "stops after ten
-      // minutes": a one-second probe must not close a session-length fault.
-      error: report.error,
-      server: report.server,
-      app: report.appVersion,
-      platform: report.platform,
-      reported: report.reportedAt,
-    }),
+    hidden,
     '-->',
   );
   return lines.join('\n');
@@ -189,20 +208,39 @@ async function github(env, method, path, body) {
   return { ok: response.ok, status: response.status, payload };
 }
 
-/** Issues (not pull requests) carrying this report, newest first. */
+/**
+ * Issues (not pull requests) carrying this report, newest first. All pages
+ * (up to 1,000 reports) are read: a busy repository can have more than 100
+ * reports, and stopping at the first page would miss an older open issue and
+ * file a duplicate. A failed
+ * list is not an empty list: the caller must not create a report it could not
+ * deduplicate.
+ */
 async function listReports(env, repo) {
-  const { ok, payload } = await github(
-    env,
-    'GET',
-    `/repos/${repo}/issues?labels=${encodeURIComponent(ISSUE_LABEL)}&state=all&per_page=100&sort=created&direction=desc`,
-  );
-  if (!ok || !Array.isArray(payload)) return [];
-  return payload.filter((issue) => issue && !issue.pull_request);
+  const found = [];
+  for (let page = 1; page <= 10; page += 1) {
+    const { ok, payload } = await github(
+      env,
+      'GET',
+      `/repos/${repo}/issues?labels=${encodeURIComponent(ISSUE_LABEL)}&state=all&per_page=100&sort=created&direction=desc&page=${page}`,
+    );
+    if (!ok || !Array.isArray(payload)) return null;
+    found.push(...payload.filter((issue) => issue && !issue.pull_request));
+    if (payload.length < 100) break;
+  }
+  return found;
 }
 
 function findExisting(issues, fingerprint) {
   const marker = markerFor(fingerprint);
-  return issues.find((issue) => typeof issue.body === 'string' && (issue.body.includes(marker) || issue.body.includes(`"fingerprint":"${fingerprint}"`)));
+  const matches = issues.filter(
+    (issue) =>
+      typeof issue.body === 'string' &&
+      (issue.body.includes(marker) || issue.body.includes(`"fingerprint":"${fingerprint}"`)),
+  );
+  // If an older duplicate was left open, keep reporting against it instead of
+  // treating a newer closed copy as proof that the feed was fixed.
+  return matches.find((issue) => String(issue.state || '').toLowerCase() === 'open') || matches[0];
 }
 
 async function ensureLabel(env, repo) {
@@ -233,14 +271,22 @@ async function createIssue(env, repo, report, fingerprint) {
     }
   }
   // Some repositories silently drop unknown labels instead of answering 422.
-  // Add it explicitly so the intake and the dedupe query can find the issue.
+  // Add it explicitly so the intake and the dedupe query can find the issue,
+  // even when the response carries some other default label.
   const applied = result.ok && result.payload && Array.isArray(result.payload.labels)
     ? result.payload.labels
-    : null;
-  if (applied && applied.length === 0) {
+    : [];
+  const number = result.ok && result.payload ? Number(result.payload.number) : 0;
+  const hasReportLabel = applied.some((label) => label && label.name === ISSUE_LABEL);
+  if (result.ok && Number.isFinite(number) && !hasReportLabel) {
     await ensureLabel(env, repo);
-    await github(env, 'POST', `/repos/${repo}/issues/${result.payload.number}/labels`, { labels: [ISSUE_LABEL] });
-    result.payload.labels = [{ name: ISSUE_LABEL }];
+    const labelled = await github(
+      env,
+      'POST',
+      `/repos/${repo}/issues/${number}/labels`,
+      { labels: [ISSUE_LABEL] },
+    );
+    if (labelled.ok) result.payload.labels = [...applied, { name: ISSUE_LABEL }];
   }
   return result;
 }
@@ -274,13 +320,15 @@ async function handleReport(request, env) {
   if (!env || !env.GITHUB_TOKEN) {
     return json({ ok: false, error: 'reporting is not configured (GITHUB_TOKEN is missing)' }, 503);
   }
-  const repo = (env.GITHUB_REPO || DEFAULT_REPO).trim();
+  const repo = (env.GITHUB_REPO || '').trim() || DEFAULT_REPO;
   const length = Number(request.headers.get('content-length') || 0);
   if (length > MAX_BODY_BYTES) return json({ ok: false, error: 'report is too large' }, 413);
 
   let raw;
   try {
-    raw = await request.json();
+    const rawText = await request.text();
+    if (rawText.length > MAX_BODY_BYTES) return json({ ok: false, error: 'report is too large' }, 413);
+    raw = JSON.parse(rawText);
   } catch (_) {
     return json({ ok: false, error: 'report must be JSON' }, 400);
   }
@@ -288,7 +336,11 @@ async function handleReport(request, env) {
   if (!report) return json({ ok: false, error: 'a channel name is required' }, 400);
 
   const fingerprint = await fingerprintFor(report, repo);
-  const existing = findExisting(await listReports(env, repo), fingerprint);
+  const issues = await listReports(env, repo);
+  if (issues === null) {
+    return json({ ok: false, error: 'could not check existing reports' }, 502);
+  }
+  const existing = findExisting(issues, fingerprint);
   if (existing) {
     const state = String(existing.state || '').toLowerCase();
     if (state === 'open') {
@@ -296,7 +348,9 @@ async function handleReport(request, env) {
       return json({ ok: true, status: 'duplicate', issue: existing.number, url: existing.html_url });
     }
     const closedAt = Date.parse(existing.closed_at || '');
-    const windowDays = Number(env.REPORT_REOPEN_DAYS || 30);
+    const rawDays = env.REPORT_REOPEN_DAYS;
+    const configuredDays = rawDays == null || String(rawDays).trim() === '' ? NaN : Number(rawDays);
+    const windowDays = Number.isFinite(configuredDays) && configuredDays >= 0 ? configuredDays : 30;
     const recent = Number.isFinite(closedAt) && Date.now() - closedAt < windowDays * 86400000;
     if (recent) {
       return json({ ok: true, status: 'resolved', issue: existing.number, url: existing.html_url });
@@ -316,7 +370,16 @@ async function handleReport(request, env) {
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
-    if (request.method === 'OPTIONS') return json({ ok: true }, 204);
+    if (request.method === 'OPTIONS') {
+      return new Response(null, {
+        status: 204,
+        headers: {
+          'access-control-allow-origin': '*',
+          'access-control-allow-headers': 'content-type',
+          'access-control-allow-methods': 'POST, OPTIONS',
+        },
+      });
+    }
     if (url.pathname === '/healthz') {
       return json({ ok: true, configured: Boolean(env && env.GITHUB_TOKEN) });
     }
@@ -334,4 +397,4 @@ export default {
   },
 };
 
-export { normalizePayload, fingerprintFor, buildIssueBody, issueTitle, findExisting, feedIdentity, serverPosition };
+export { normalizePayload, fingerprintFor, buildIssueBody, issueTitle, findExisting, feedIdentity, publicUrl, serverPosition };
