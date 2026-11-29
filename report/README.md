@@ -39,12 +39,15 @@ The intake job reads that block, looks the channel up in the **published**
 playlist, deep-probes its feeds (HLS variant plus a real media segment) and:
 
 - closes the issue with `verified-working` when a published feed plays, and
-  removes a stale `needs-source`;
-- keeps a browser, geo, codec or DRM report open even when a published feed
-  plays in the GitHub runner: the runner is not the viewer's browser, region,
-  codec set or DRM environment;
-- labels it `needs-source` (removing a stale `verified-working`) and leaves it
-  open when none does, so the next scrape or channel hunt can fill the gap.
+  removes a stale `needs-source` or `viewer-verification`;
+- keeps a browser, geo, codec or DRM report open even when a feed plays in
+  the GitHub runner: the runner is not the viewer's browser, region,
+  codec set or DRM environment. It labels that state `viewer-verification`,
+  removes a stale `needs-source`, and explains that the runner played the feed
+  rather than claiming a source is missing;
+- labels it `needs-source` (removing a stale `verified-working` or
+  `viewer-verification`) and leaves it open when no feed plays and the report
+  is not viewer-specific, so the next scrape or channel hunt can fill the gap.
 
 Each run examines the newest open reports first, up to `--limit` (50 by
 default). A report is deferred without changing its labels when it has more
@@ -57,10 +60,11 @@ A report that says the feed **stops mid-session** ("after ten minutes", a
 freeze, a timeout, or a structured `stall`/non-zero `stallCount`) is only
 closed by a *different* published feed that plays. Browser reports (`PremiumTV
 Web` or a browser user-agent) and geo, codec or DRM faults are never closed by
-a runner probe, even when that probe plays a replacement feed.
+a runner probe, even when that probe plays a replacement feed; they carry
+`viewer-verification` instead of `needs-source`.
 The same URL answering a five-second probe does not prove anything about a
-long session; the issue stays open with `needs-source` until a replacement
-arrives, which is exactly the Big Ten Network case.
+long session; a session-only issue stays open with `needs-source` until a
+replacement arrives, which is exactly the Big Ten Network case.
 
 That is the whole loop: report → one issue → scraper fixes the playlist →
 intake verifies and closes → the report button will not ask again.

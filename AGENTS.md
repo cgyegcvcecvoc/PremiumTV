@@ -71,7 +71,10 @@ fingerprints channel + feed host/path, so rotating tokens never open a second
 issue, and a closed report suppresses a new one for 30 days.
 `scripts/report_intake.py` (`.github/workflows/channel-reports.yml`) is the
 reader: it deep-probes the published feeds, closes the issue with
-`verified-working` when one plays, and labels `needs-source` otherwise. Never
+`verified-working` when one plays, labels `viewer-verification` when the
+runner plays but the report depends on the viewer's browser, region, codec set
+or DRM environment, and labels `needs-source` only when no feed plays and the
+report is not viewer-specific. Never
 move the token into a client, a playlist, a release note or this repository.
 Tests: `node --test report/test/report.test.js` and
 `python -m unittest tests.test_report_intake`.

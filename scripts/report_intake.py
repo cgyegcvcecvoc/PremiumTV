@@ -10,8 +10,9 @@ run it:
 3. looks the channel up in the *published* playlist and deep-probes its feeds
    (and, if needed, the URL the viewer reported);
 4. closes the issue once a published feed plays, adding ``verified-working``;
-   a browser, geo, codec or DRM report stays open even when the GitHub runner
-   can play the feed, because the runner is not the viewer;
+   a browser, geo, codec or DRM report stays open with ``viewer-verification``
+   even when the GitHub runner can play the feed, because the runner is not the
+   viewer;
 5. otherwise labels it ``needs-source`` and leaves it open for the next scrape
    or channel hunt to fill in.
 
@@ -48,6 +49,7 @@ DEFAULT_REPO = "cgyegcvcecvoc/PremiumTV"
 REPORT_LABEL = "channel-report"
 NEEDS_LABEL = "needs-source"
 FIXED_LABEL = "verified-working"
+VIEWER_LABEL = "viewer-verification"
 API = "https://api.github.com"
 TOKEN = re.compile(r"[a-z0-9]+")
 
@@ -93,6 +95,7 @@ LABELS = {
     REPORT_LABEL: ("1d76db", "A channel or feed reported from the PremiumTV player"),
     NEEDS_LABEL: ("d93f0b", "Reported feed is dead; a working source is needed"),
     FIXED_LABEL: ("0e8a16", "A published feed was verified working after the report"),
+    VIEWER_LABEL: ("fbca04", "The runner played the feed; only viewer-side verification can confirm the report"),
 }
 
 # A run is a bounded sampling of the open reports, not an unbounded crawl of
@@ -693,13 +696,19 @@ def main(argv: list[str] | None = None) -> int:
             "stallCount": report.get("stallCount") or 0,
             "recoveryPath": report.get("recoveryPath") or "unknown",
             "resolved": outcome["resolved"],
+            "viewerSpecific": bool(outcome["viewerSpecific"]),
             "reason": outcome["reason"],
             "evidence": outcome["evidence"],
         }
         summary["issues"].append(entry)
         labels = issue_labels(issue)
         report_context = report_context_lines(report)
-        log(f"#{number} {report['channel']}: {'fixed' if outcome['resolved'] else 'still broken'} — {outcome['reason']}")
+        state = (
+            "fixed"
+            if outcome["resolved"]
+            else ("needs viewer verification" if outcome["viewerSpecific"] else "still broken")
+        )
+        log(f"#{number} {report['channel']}: {state} — {outcome['reason']}")
 
         if not args.apply:
             summary["resolved" if outcome["resolved"] else "open"] += 1
@@ -715,8 +724,9 @@ def main(argv: list[str] | None = None) -> int:
 
         if outcome["resolved"]:
             summary["resolved"] += 1
-            if NEEDS_LABEL in labels and not remove_label(args.repo, number, NEEDS_LABEL):
-                log(f"#{number}: could not remove the stale {NEEDS_LABEL} label")
+            for stale in (NEEDS_LABEL, VIEWER_LABEL):
+                if stale in labels and not remove_label(args.repo, number, stale):
+                    log(f"#{number}: could not remove the stale {stale} label")
             if FIXED_LABEL not in labels:
                 if add_label(args.repo, number, FIXED_LABEL):
                     labels.add(FIXED_LABEL)
@@ -753,29 +763,76 @@ def main(argv: list[str] | None = None) -> int:
             summary["open"] += 1
             if FIXED_LABEL in labels and not remove_label(args.repo, number, FIXED_LABEL):
                 log(f"#{number}: could not remove the stale {FIXED_LABEL} label")
-            if NEEDS_LABEL not in labels:
-                if add_label(args.repo, number, NEEDS_LABEL):
-                    labels.add(NEEDS_LABEL)
-                else:
-                    log(f"#{number}: could not add the {NEEDS_LABEL} label")
-                if not comment(
-                    args.repo,
-                    number,
-                    "\n".join(
-                        [
-                            "### Waiting for a working source",
-                            "",
-                            f"**{report['channel']}** — {outcome['reason']}",
-                            "",
-                            *report_context,
-                            *([""] if report_context else []),
-                            *evidence_lines(outcome["evidence"]),
-                            "",
-                            "_This issue stays open; the next scrape or channel hunt adds a verified feed, and this job closes it once one plays._",
-                        ]
-                    ),
-                ):
-                    log(f"#{number}: could not comment on the missing source")
+            if outcome["viewerSpecific"]:
+                # The runner played a published feed, so there is no missing
+                # source to hunt. Keep the durable state honest and explain
+                # why a green runner probe cannot close the report.
+                has_stale_needs = NEEDS_LABEL in labels
+                removed_needs = False
+                if has_stale_needs:
+                    if remove_label(args.repo, number, NEEDS_LABEL):
+                        labels.discard(NEEDS_LABEL)
+                        removed_needs = True
+                    else:
+                        log(f"#{number}: could not remove the stale {NEEDS_LABEL} label")
+                added_viewer = False
+                if VIEWER_LABEL not in labels:
+                    if add_label(args.repo, number, VIEWER_LABEL):
+                        labels.add(VIEWER_LABEL)
+                        added_viewer = True
+                    else:
+                        log(f"#{number}: could not add the {VIEWER_LABEL} label")
+                if added_viewer or removed_needs:
+                    if not comment(
+                        args.repo,
+                        number,
+                        "\n".join(
+                            [
+                                "### Needs viewer verification",
+                                "",
+                                f"**{report['channel']}** — {outcome['reason']}",
+                                "",
+                                "The runner probe played a feed, so this is not "
+                                "waiting for a replacement source. The failure depends on the "
+                                "viewer's browser, region, codec set or DRM environment, which "
+                                "the runner cannot reproduce.",
+                                "",
+                                *report_context,
+                                *([""] if report_context else []),
+                                *evidence_lines(outcome["evidence"]),
+                                "",
+                                "_This issue stays open for viewer-side confirmation on the "
+                                "affected setup; a new report adds a sighting._",
+                            ]
+                        ),
+                    ):
+                        log(f"#{number}: could not comment on viewer verification")
+            else:
+                if VIEWER_LABEL in labels and not remove_label(args.repo, number, VIEWER_LABEL):
+                    log(f"#{number}: could not remove the stale {VIEWER_LABEL} label")
+                if NEEDS_LABEL not in labels:
+                    if add_label(args.repo, number, NEEDS_LABEL):
+                        labels.add(NEEDS_LABEL)
+                    else:
+                        log(f"#{number}: could not add the {NEEDS_LABEL} label")
+                    if not comment(
+                        args.repo,
+                        number,
+                        "\n".join(
+                            [
+                                "### Waiting for a working source",
+                                "",
+                                f"**{report['channel']}** — {outcome['reason']}",
+                                "",
+                                *report_context,
+                                *([""] if report_context else []),
+                                *evidence_lines(outcome["evidence"]),
+                                "",
+                                "_This issue stays open; the next scrape or channel hunt adds a verified feed, and this job closes it once one plays._",
+                            ]
+                        ),
+                    ):
+                        log(f"#{number}: could not comment on the missing source")
 
     log(json.dumps({k: v for k, v in summary.items() if k != "issues"}, sort_keys=True))
     if args.json_out:

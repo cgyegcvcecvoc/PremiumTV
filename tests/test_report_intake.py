@@ -274,6 +274,85 @@ class ApplyTests(unittest.TestCase):
                 "a runner probe must not close a viewer-specific report",
             )
 
+    def test_a_viewer_specific_report_is_not_labeled_as_needing_a_source(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            playlist = Path(tmp) / "playlist.m3u"
+            playlist.write_text(PLAYLIST, encoding="utf-8")
+            out = Path(tmp) / "summary.json"
+            issue = {
+                "number": 7,
+                "body": body(
+                    url="http://23.237.104.106:8080/USA_BTN/index.m3u8",
+                    app="PremiumTV Web 0.1.0",
+                    platform="Mozilla/5.0 Chrome/120.0 Safari/537.36",
+                    faultKind="permanent",
+                    error="The provider refuses this browser",
+                ),
+                "labels": [
+                    {"name": report_intake.REPORT_LABEL},
+                    {"name": report_intake.NEEDS_LABEL},
+                ],
+            }
+            calls = []
+
+            def fake_api(method, path, data=None, repo=None):
+                calls.append((method, path, data))
+                return True, {}
+
+            with mock.patch.object(report_intake, "token", return_value="t"), mock.patch.object(
+                report_intake, "list_open_reports", return_value=[issue]
+            ), mock.patch.object(
+                report_intake.link_check,
+                "verify_link",
+                return_value={"status": "working", "reason": "hls, segment ok"},
+            ), mock.patch.object(report_intake, "api", side_effect=fake_api):
+                self.assertEqual(
+                    report_intake.main(
+                        ["--apply", "--playlist", str(playlist), "--json-out", str(out)]
+                    ),
+                    0,
+                )
+
+            summary = json.loads(out.read_text(encoding="utf-8"))
+            self.assertEqual(summary["closed"], 0)
+            self.assertEqual(summary["open"], 1)
+            self.assertTrue(summary["issues"][0]["viewerSpecific"])
+            self.assertTrue(
+                any(
+                    method == "DELETE" and path.endswith("/labels/needs-source")
+                    for method, path, _ in calls
+                ),
+                "the stale needs-source label must be removed",
+            )
+            self.assertTrue(
+                any(
+                    method == "POST"
+                    and path.endswith("/issues/7/labels")
+                    and report_intake.VIEWER_LABEL in (data or {}).get("labels", [])
+                    for method, path, data in calls
+                ),
+                "the issue must carry the viewer-verification state",
+            )
+            self.assertFalse(
+                any(
+                    method == "POST"
+                    and path.endswith("/issues/7/labels")
+                    and report_intake.NEEDS_LABEL in (data or {}).get("labels", [])
+                    for method, path, data in calls
+                ),
+                "a viewer-specific report must not be relabeled needs-source",
+            )
+            comments = [
+                (data or {}).get("body", "")
+                for method, path, data in calls
+                if method == "POST" and path.endswith("/comments")
+            ]
+            self.assertTrue(comments)
+            self.assertIn("Needs viewer verification", comments[0])
+            self.assertIn("not waiting for a replacement source", comments[0])
+            self.assertNotIn("Waiting for a working source", comments[0])
+            self.assertFalse(any(method == "PATCH" for method, _, _ in calls))
+
     def test_probe_budget_defers_the_remaining_reports_without_labeling_them(self):
         with tempfile.TemporaryDirectory() as tmp:
             playlist = Path(tmp) / "playlist.m3u"

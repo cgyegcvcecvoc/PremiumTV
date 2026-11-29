@@ -2,9 +2,12 @@ name: Channel reports
 
 # The PremiumTV report service files one issue per broken feed. This job is the
 # reader: it re-checks the channel's published feeds, closes the issue when one
-# plays, and labels it needs-source when none does so the next scrape or
-# channel hunt can fill the gap. Closing is what removes the issue from the
-# viewer's open-reports view and stops a repeat report from filing anything new.
+# plays, and labels it needs-source when no feed plays so the next scrape or
+# channel hunt can fill the gap. A viewer-specific report stays open with
+# viewer-verification even when the runner can play the feed, because a runner
+# probe cannot reproduce the viewer's browser, region, codec set or DRM
+# environment. Closing is what removes the issue from the viewer's open-reports
+# view and stops a repeat report from filing anything new.
 #
 # It writes only issues and labels in its own repository; the playlist itself
 # is still published by the data workflows.
@@ -66,7 +69,11 @@ jobs:
             print(f"- skipped (no report block): **{data['skipped']}**")
             print(f"- deferred by probe budget: **{data.get('deferred', 0)}**")
             for item in data["issues"]:
-                state = "fixed" if item["resolved"] else "open"
+                state = (
+                    "fixed"
+                    if item["resolved"]
+                    else ("viewer-verification" if item.get("viewerSpecific") else "open")
+                )
                 print(f"- #{item['issue']} {item['channel']}: {state} — {item['reason']}")
             PY
           } >> "$GITHUB_STEP_SUMMARY"
