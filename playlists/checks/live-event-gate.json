@@ -1,91 +1,375 @@
 {
   "schema": 1,
-  "generated_utc": "2026-11-28T15:41:38Z",
-  "entries": 7,
-  "fixtures": 3,
-  "non_fixture_entries": 3,
-  "non_fixture_working": 3,
-  "non_fixture_dropped": 0,
-  "working_entries": 7,
-  "published_entries": 7,
-  "published_fixtures": 3,
-  "refused_fixtures": 0,
-  "dropped_entries": 0,
+  "generated_utc": "2026-11-29T15:21:59Z",
+  "entries": 23,
+  "fixtures": 13,
+  "non_fixture_entries": 10,
+  "non_fixture_working": 9,
+  "non_fixture_dropped": 1,
+  "working_entries": 9,
+  "published_entries": 9,
+  "published_fixtures": 0,
+  "refused_fixtures": 13,
+  "dropped_entries": 14,
   "dropped_403": 0,
-  "dropped_404": 0,
-  "dropped_other": 0,
+  "dropped_404": 1,
+  "dropped_other": 13,
+  "dropped_retired": 0,
   "status_counts": {
-    "working": 7
+    "offline": 14,
+    "working": 9
   },
-  "refused": [],
+  "refused": [
+    {
+      "key": "nhlhockey|carolinahurricanes|ottawasenators",
+      "title": "Carolina Hurricanes vs. Ottawa Senators",
+      "sport": "NHL Hockey",
+      "entries": 1
+    },
+    {
+      "key": "nhlhockey|coloradoavalanche|sanjosesharks",
+      "title": "Colorado Avalanche vs. San Jose Sharks",
+      "sport": "NHL Hockey",
+      "entries": 1
+    },
+    {
+      "key": "nhlhockey|dallasstars|utahmammoth",
+      "title": "Dallas Stars vs. Utah Mammoth",
+      "sport": "NHL Hockey",
+      "entries": 1
+    },
+    {
+      "key": "nhlhockey|detroitredwings|nashvillepredators",
+      "title": "Detroit Red Wings vs. Nashville Predators",
+      "sport": "NHL Hockey",
+      "entries": 1
+    },
+    {
+      "key": "nhlhockey|floridapanthers|tampabaylightning",
+      "title": "Florida Panthers vs. Tampa Bay Lightning",
+      "sport": "NHL Hockey",
+      "entries": 1
+    },
+    {
+      "key": "nhlhockey|anaheimducks|losangeleskings",
+      "title": "Los Angeles Kings vs. Anaheim Ducks",
+      "sport": "NHL Hockey",
+      "entries": 1
+    },
+    {
+      "key": "nhlhockey|newjerseydevils|winnipegjets",
+      "title": "New Jersey Devils vs. Winnipeg Jets",
+      "sport": "NHL Hockey",
+      "entries": 1
+    },
+    {
+      "key": "nhlhockey|calgaryflames|newyorkrangers",
+      "title": "New York Rangers vs. Calgary Flames",
+      "sport": "NHL Hockey",
+      "entries": 1
+    },
+    {
+      "key": "nhlhockey|newyorkislanders|philadelphiaflyers",
+      "title": "Philadelphia Flyers vs. New York Islanders",
+      "sport": "NHL Hockey",
+      "entries": 1
+    },
+    {
+      "key": "nhlhockey|pittsburghpenguins|torontomapleleafs",
+      "title": "Pittsburgh Penguins vs. Toronto Maple Leafs",
+      "sport": "NHL Hockey",
+      "entries": 1
+    },
+    {
+      "key": "nhlhockey|edmontonoilers|seattlekraken",
+      "title": "Seattle Kraken vs. Edmonton Oilers",
+      "sport": "NHL Hockey",
+      "entries": 1
+    },
+    {
+      "key": "nhlhockey|stlouisblues|washingtoncapitals",
+      "title": "St Louis Blues vs. Washington Capitals",
+      "sport": "NHL Hockey",
+      "entries": 1
+    },
+    {
+      "key": "nhlhockey|montrealcanadiens|vegasgoldenknights",
+      "title": "Vegas Golden Knights vs. Montreal Canadiens",
+      "sport": "NHL Hockey",
+      "entries": 1
+    }
+  ],
   "fixtures_detail": [
     {
-      "key": "esp2|fcandorra|laspalmas",
-      "title": "FC Andorra vs. Las Palmas",
-      "sport": "ESP 2",
+      "key": "nhlhockey|carolinahurricanes|ottawasenators",
+      "title": "Carolina Hurricanes vs. Ottawa Senators",
+      "sport": "NHL Hockey",
       "entries": 1,
-      "working": 1,
-      "refused": false,
+      "working": 0,
+      "refused": true,
       "feeds": [
         {
-          "name": "[ESP 2] FC Andorra vs Las Palmas | English (STRMGATE)",
-          "url": "https://edge.candyshop.st/live3/tv401883101/index.m3u8?st=9DQNyDdcm3VplNJErylnlA&e=1795881618",
-          "status": "working",
-          "outcome": "working",
+          "name": "[NHL Hockey] Carolina Hurricanes vs Ottawa Senators (FAWA)",
+          "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/c76427e6-1cc4-491f-bce3-e2f83e0c582b/master.m3u8",
+          "sha256": "e0e439260e5f3604fd1f697c46d54caa90a502ad3a882593a91cd639e8cc0106",
+          "status": "offline",
+          "outcome": "dropped_other",
           "http_status": 200,
-          "reason": "hls, segment ok (65536 bytes)",
-          "segment_ok": true,
-          "kind": "hls-media"
+          "reason": "empty HLS playlist",
+          "segment_ok": null,
+          "kind": "empty HLS playlist"
         }
       ]
     },
     {
-      "key": "soccer|rayovallecano|realbetis",
-      "title": "Rayo Vallecano vs. Real Betis",
-      "sport": "Soccer",
-      "entries": 2,
-      "working": 2,
-      "refused": false,
+      "key": "nhlhockey|coloradoavalanche|sanjosesharks",
+      "title": "Colorado Avalanche vs. San Jose Sharks",
+      "sport": "NHL Hockey",
+      "entries": 1,
+      "working": 0,
+      "refused": true,
       "feeds": [
         {
-          "name": "[La Liga] Rayo Vallecano vs Real Betis | English (STRMGATE)",
-          "url": "https://edge1.candyshop.st/live3/tv401882796/index.m3u8?st=V8mgTXQqTGq8eAA9CjWoKg&e=1795881617",
-          "status": "working",
-          "outcome": "working",
+          "name": "[NHL Hockey] Colorado Avalanche vs San Jose Sharks (FAWA)",
+          "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/a9fd3299-b15a-4311-9909-4af3f6271a6a/master.m3u8",
+          "sha256": "f4cc60909d10f91111dc64f43c41946af55126b5fbeba1cd1bd11a7a84de329e",
+          "status": "offline",
+          "outcome": "dropped_other",
           "http_status": 200,
-          "reason": "hls, segment ok (65536 bytes)",
-          "segment_ok": true,
-          "kind": "hls-media"
-        },
-        {
-          "name": "[Spanish La Liga] Real Betis vs Rayo Vallecano 1 (FAWA)",
-          "url": "http://193.47.62.41/hls/R777AAAAA.m3u8",
-          "status": "working",
-          "outcome": "working",
-          "http_status": 200,
-          "reason": "hls, segment ok (65536 bytes)",
-          "segment_ok": true,
-          "kind": "hls-media"
+          "reason": "empty HLS playlist",
+          "segment_ok": null,
+          "kind": "empty HLS playlist"
         }
       ]
     },
     {
-      "key": "rugbynationschampionship|japan|wales",
-      "title": "Wales vs. Japan",
-      "sport": "Rugby Nations Championship",
+      "key": "nhlhockey|dallasstars|utahmammoth",
+      "title": "Dallas Stars vs. Utah Mammoth",
+      "sport": "NHL Hockey",
       "entries": 1,
-      "working": 1,
-      "refused": false,
+      "working": 0,
+      "refused": true,
       "feeds": [
         {
-          "name": "[Rugby Nations Championship] Wales vs Japan (FAWA)",
-          "url": "http://193.47.62.44/hls/R777AAAAAA.m3u8",
-          "status": "working",
-          "outcome": "working",
+          "name": "[NHL Hockey] Dallas Stars vs Utah Mammoth (FAWA)",
+          "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/3687f96d-b491-4fbc-95c7-d71e3561339b/master.m3u8",
+          "sha256": "bfb03102eb9463ea97f7e7192969e7afc101af4defe2de6d3163673a3adb4930",
+          "status": "offline",
+          "outcome": "dropped_other",
           "http_status": 200,
-          "reason": "hls, segment ok (65536 bytes)",
-          "segment_ok": true,
-          "kind": "hls-media"
+          "reason": "empty HLS playlist",
+          "segment_ok": null,
+          "kind": "empty HLS playlist"
+        }
+      ]
+    },
+    {
+      "key": "nhlhockey|detroitredwings|nashvillepredators",
+      "title": "Detroit Red Wings vs. Nashville Predators",
+      "sport": "NHL Hockey",
+      "entries": 1,
+      "working": 0,
+      "refused": true,
+      "feeds": [
+        {
+          "name": "[NHL Hockey] Detroit Red Wings vs Nashville Predators (FAWA)",
+          "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/23fd0b8c-08b9-4766-9a1d-182e3e3e3964/master.m3u8",
+          "sha256": "309767b9cb6884b0c6ce768ccc150648b573a602feb86833139160259e661a68",
+          "status": "offline",
+          "outcome": "dropped_other",
+          "http_status": 200,
+          "reason": "empty HLS playlist",
+          "segment_ok": null,
+          "kind": "empty HLS playlist"
+        }
+      ]
+    },
+    {
+      "key": "nhlhockey|floridapanthers|tampabaylightning",
+      "title": "Florida Panthers vs. Tampa Bay Lightning",
+      "sport": "NHL Hockey",
+      "entries": 1,
+      "working": 0,
+      "refused": true,
+      "feeds": [
+        {
+          "name": "[NHL Hockey] Florida Panthers vs Tampa Bay Lightning (FAWA)",
+          "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/3eb4fde6-a658-47ad-bbb1-17150c6c402d/master.m3u8",
+          "sha256": "b72be191de6e40d575a544a549d96b4ab46f64e40d63b2b64e04d578e48bbec4",
+          "status": "offline",
+          "outcome": "dropped_other",
+          "http_status": 200,
+          "reason": "empty HLS playlist",
+          "segment_ok": null,
+          "kind": "empty HLS playlist"
+        }
+      ]
+    },
+    {
+      "key": "nhlhockey|anaheimducks|losangeleskings",
+      "title": "Los Angeles Kings vs. Anaheim Ducks",
+      "sport": "NHL Hockey",
+      "entries": 1,
+      "working": 0,
+      "refused": true,
+      "feeds": [
+        {
+          "name": "[NHL Hockey] Los Angeles Kings vs Anaheim Ducks (FAWA)",
+          "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/ccb3e308-ee9f-44b1-af34-a644fa18a923/master.m3u8",
+          "sha256": "080670667a4c1cfd08fa8dc13a4cefb59dbf04c6854c05974e32a63469adc526",
+          "status": "offline",
+          "outcome": "dropped_other",
+          "http_status": 200,
+          "reason": "empty HLS playlist",
+          "segment_ok": null,
+          "kind": "empty HLS playlist"
+        }
+      ]
+    },
+    {
+      "key": "nhlhockey|newjerseydevils|winnipegjets",
+      "title": "New Jersey Devils vs. Winnipeg Jets",
+      "sport": "NHL Hockey",
+      "entries": 1,
+      "working": 0,
+      "refused": true,
+      "feeds": [
+        {
+          "name": "[NHL Hockey] New Jersey Devils vs Winnipeg Jets (FAWA)",
+          "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/ac8241ba-36c3-46f9-a15d-ec1c53279838/master.m3u8",
+          "sha256": "9aa8814f88d418a300cf850405bb25716b6715e3a58c1dd7385e7d00fd23961b",
+          "status": "offline",
+          "outcome": "dropped_other",
+          "http_status": 200,
+          "reason": "empty HLS playlist",
+          "segment_ok": null,
+          "kind": "empty HLS playlist"
+        }
+      ]
+    },
+    {
+      "key": "nhlhockey|calgaryflames|newyorkrangers",
+      "title": "New York Rangers vs. Calgary Flames",
+      "sport": "NHL Hockey",
+      "entries": 1,
+      "working": 0,
+      "refused": true,
+      "feeds": [
+        {
+          "name": "[NHL Hockey] New York Rangers vs Calgary Flames (FAWA)",
+          "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/b49e4cb6-5473-4b7e-8f22-d10f6f45c4cd/master.m3u8",
+          "sha256": "ebe1f4ab1db53a5c80ddafce46f9d476aae523b6597f8741f674b7cf80cf7093",
+          "status": "offline",
+          "outcome": "dropped_other",
+          "http_status": 200,
+          "reason": "empty HLS playlist",
+          "segment_ok": null,
+          "kind": "empty HLS playlist"
+        }
+      ]
+    },
+    {
+      "key": "nhlhockey|newyorkislanders|philadelphiaflyers",
+      "title": "Philadelphia Flyers vs. New York Islanders",
+      "sport": "NHL Hockey",
+      "entries": 1,
+      "working": 0,
+      "refused": true,
+      "feeds": [
+        {
+          "name": "[NHL Hockey] Philadelphia Flyers vs New York Islanders (FAWA)",
+          "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/b4ef73f0-89a9-49e9-9525-2b0754b09f7c/master.m3u8",
+          "sha256": "eb12e1fd38994354ac240c17672b3e8cc80f8a723f5a1985e8a5ec22ed0d428c",
+          "status": "offline",
+          "outcome": "dropped_other",
+          "http_status": 200,
+          "reason": "empty HLS playlist",
+          "segment_ok": null,
+          "kind": "empty HLS playlist"
+        }
+      ]
+    },
+    {
+      "key": "nhlhockey|pittsburghpenguins|torontomapleleafs",
+      "title": "Pittsburgh Penguins vs. Toronto Maple Leafs",
+      "sport": "NHL Hockey",
+      "entries": 1,
+      "working": 0,
+      "refused": true,
+      "feeds": [
+        {
+          "name": "[NHL Hockey] Pittsburgh Penguins vs Toronto Maple Leafs (FAWA)",
+          "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/51fed36f-3c8e-4c36-908c-2a34bcc1a88b/master.m3u8",
+          "sha256": "f9732b4751940b58da7f66878bc24060c6735928768bb2ca1f83fa1bedf0bf64",
+          "status": "offline",
+          "outcome": "dropped_other",
+          "http_status": 200,
+          "reason": "empty HLS playlist",
+          "segment_ok": null,
+          "kind": "empty HLS playlist"
+        }
+      ]
+    },
+    {
+      "key": "nhlhockey|edmontonoilers|seattlekraken",
+      "title": "Seattle Kraken vs. Edmonton Oilers",
+      "sport": "NHL Hockey",
+      "entries": 1,
+      "working": 0,
+      "refused": true,
+      "feeds": [
+        {
+          "name": "[NHL Hockey] Seattle Kraken vs Edmonton Oilers (FAWA)",
+          "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/00ca0f63-f246-49d7-ae70-ee4d7ea1f816/master.m3u8",
+          "sha256": "66ac83b012780db9dfeeb451c6b361bf5b55cab83cbc8edfe8988da094eed3a2",
+          "status": "offline",
+          "outcome": "dropped_other",
+          "http_status": 200,
+          "reason": "empty HLS playlist",
+          "segment_ok": null,
+          "kind": "empty HLS playlist"
+        }
+      ]
+    },
+    {
+      "key": "nhlhockey|stlouisblues|washingtoncapitals",
+      "title": "St Louis Blues vs. Washington Capitals",
+      "sport": "NHL Hockey",
+      "entries": 1,
+      "working": 0,
+      "refused": true,
+      "feeds": [
+        {
+          "name": "[NHL Hockey] St Louis Blues vs Washington Capitals (FAWA)",
+          "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/4416c2f6-130d-4624-badc-0bd44cf8919f/master.m3u8",
+          "sha256": "215cdd3cbd3e5ad913d286638e051d63f598c904a8e20272b08479b6f44eee0b",
+          "status": "offline",
+          "outcome": "dropped_other",
+          "http_status": 200,
+          "reason": "empty HLS playlist",
+          "segment_ok": null,
+          "kind": "empty HLS playlist"
+        }
+      ]
+    },
+    {
+      "key": "nhlhockey|montrealcanadiens|vegasgoldenknights",
+      "title": "Vegas Golden Knights vs. Montreal Canadiens",
+      "sport": "NHL Hockey",
+      "entries": 1,
+      "working": 0,
+      "refused": true,
+      "feeds": [
+        {
+          "name": "[NHL Hockey] Vegas Golden Knights vs Montreal Canadiens (FAWA)",
+          "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/d79e15e1-72c9-4276-a3d0-0f3bd7ce9e96/master.m3u8",
+          "sha256": "17e08cb9718af4643b020b09eb6465f73f8c39a1968ffcb0c1bf0bb38fcc383c",
+          "status": "offline",
+          "outcome": "dropped_other",
+          "http_status": 200,
+          "reason": "empty HLS playlist",
+          "segment_ok": null,
+          "kind": "empty HLS playlist"
         }
       ]
     }
@@ -94,6 +378,7 @@
     {
       "name": "[Darts] Darts Players Championship Finals (FAWA)",
       "url": "http://193.47.62.55/hls/TFFF.m3u8",
+      "sha256": "bf410bc499e5319ca43f4ce9eb9edfbea34b335245a659a6e1e49a5f5bfbf2c8",
       "status": "working",
       "outcome": "working",
       "http_status": 200,
@@ -104,6 +389,7 @@
     {
       "name": "[Formula 1] Formula 1 2026 - Qatar GP (iSTRMEAST)",
       "url": "https://chatgpt.hereisman.net/playlist/61118/load-playlist-multi",
+      "sha256": "d920276e56ff71cab490ba511a71c035496a11e0809c111df44101383a4bab08",
       "status": "working",
       "outcome": "working",
       "http_status": 200,
@@ -112,8 +398,86 @@
       "kind": "hls-variant (12000 kbps)"
     },
     {
-      "name": "[Golf LPGA] Golf LPGA Andalucia Costa del Sol (FAWA)",
+      "name": "[Golf PGA] Golf BMW Australian PGA Championship (FAWA)",
       "url": "http://193.47.62.41/hls/DEDEDEDEAA.m3u8",
+      "sha256": "8c848596e5a208bdb46cfd9155230f63f108f5d26617ef6a8cb4da08607b490c",
+      "status": "offline",
+      "outcome": "dropped_404",
+      "http_status": 404,
+      "reason": "HTTP 404",
+      "segment_ok": null,
+      "kind": ""
+    },
+    {
+      "name": "[NBA] Indiana Pacers at Chicago Bulls (SPRTSPASS)",
+      "url": "https://beaverbyte.s3.eu-west-2.amazonaws.com/bulls.m3u8",
+      "sha256": "11ffd70402a8af29c316729fc034ff8b6a0280e829518cca30663af0c45b4130",
+      "status": "working",
+      "outcome": "working",
+      "http_status": 200,
+      "reason": "hls, segment ok (65536 bytes)",
+      "segment_ok": true,
+      "kind": "hls-variant (8571 kbps)"
+    },
+    {
+      "name": "[NBA] Oklahoma City Thunder at Milwaukee Bucks (SPRTSPASS)",
+      "url": "https://beaverbyte.s3.eu-west-2.amazonaws.com/thunder.m3u8",
+      "sha256": "79863e07ac8fe81ece1e992d1907da1a33d21b978b277390b96bb5b80dcf5cdf",
+      "status": "working",
+      "outcome": "working",
+      "http_status": 200,
+      "reason": "hls, segment ok (65536 bytes)",
+      "segment_ok": true,
+      "kind": "hls-variant (8571 kbps)"
+    },
+    {
+      "name": "[NBA] Orlando Magic at Washington Wizards (SPRTSPASS)",
+      "url": "https://beaverbyte.s3.eu-west-2.amazonaws.com/magic.m3u8",
+      "sha256": "f3b10638485df38df026b61caab68c411a759c5af25b5af3af1cd90095194acb",
+      "status": "working",
+      "outcome": "working",
+      "http_status": 200,
+      "reason": "hls, segment ok (65536 bytes)",
+      "segment_ok": true,
+      "kind": "hls-variant (8571 kbps)"
+    },
+    {
+      "name": "[NBA] Philadelphia 76ers at Houston Rockets (SPRTSPASS)",
+      "url": "https://beaverbyte.s3.eu-west-2.amazonaws.com/76ers.m3u8",
+      "sha256": "a11145e5beb039c6d48ac486486d4c24cf8b0e6d4162f359d219f04795cad7c0",
+      "status": "working",
+      "outcome": "working",
+      "http_status": 200,
+      "reason": "hls, segment ok (65536 bytes)",
+      "segment_ok": true,
+      "kind": "hls-variant (8571 kbps)"
+    },
+    {
+      "name": "[NFL] NFL Network (iSTRMEAST)",
+      "url": "https://chatgpt.hereisman.net/playlist/54923/load-playlist",
+      "sha256": "f408fe2bba1681ec59808e84c870cf11cf66abc209b9da255f11ea12bfb929e1",
+      "status": "working",
+      "outcome": "working",
+      "http_status": 200,
+      "reason": "hls, segment ok (65536 bytes)",
+      "segment_ok": true,
+      "kind": "hls-variant (4000 kbps)"
+    },
+    {
+      "name": "[Snooker] Snooker UK Championshipe 1 (FAWA)",
+      "url": "http://193.47.62.41/hls/SASASAAQQ.m3u8",
+      "sha256": "75fe7fb9565d9ffe9ad85949fa5c8a1c01b478f549830d2af68628c42ded9dc6",
+      "status": "working",
+      "outcome": "working",
+      "http_status": 200,
+      "reason": "hls, segment ok (65536 bytes)",
+      "segment_ok": true,
+      "kind": "hls-media"
+    },
+    {
+      "name": "[Snooker] Snooker UK Championshipe 2 (FAWA)",
+      "url": "http://193.47.62.41/hls/SASASAAQ.m3u8",
+      "sha256": "f85e8571d61b42ee66479d19e43b3f7b4d848207e07c603db995f087f9619a0c",
       "status": "working",
       "outcome": "working",
       "http_status": 200,
@@ -122,9 +486,44 @@
       "kind": "hls-media"
     }
   ],
-  "dropped_event_url_sha256": [],
-  "playlist_entries": 17387,
-  "playlist": "playlists/PremiumTV.m3u",
+  "dropped_event_url_sha256": [
+    "080670667a4c1cfd08fa8dc13a4cefb59dbf04c6854c05974e32a63469adc526",
+    "17e08cb9718af4643b020b09eb6465f73f8c39a1968ffcb0c1bf0bb38fcc383c",
+    "215cdd3cbd3e5ad913d286638e051d63f598c904a8e20272b08479b6f44eee0b",
+    "309767b9cb6884b0c6ce768ccc150648b573a602feb86833139160259e661a68",
+    "66ac83b012780db9dfeeb451c6b361bf5b55cab83cbc8edfe8988da094eed3a2",
+    "8c848596e5a208bdb46cfd9155230f63f108f5d26617ef6a8cb4da08607b490c",
+    "9aa8814f88d418a300cf850405bb25716b6715e3a58c1dd7385e7d00fd23961b",
+    "b72be191de6e40d575a544a549d96b4ab46f64e40d63b2b64e04d578e48bbec4",
+    "bfb03102eb9463ea97f7e7192969e7afc101af4defe2de6d3163673a3adb4930",
+    "e0e439260e5f3604fd1f697c46d54caa90a502ad3a882593a91cd639e8cc0106",
+    "eb12e1fd38994354ac240c17672b3e8cc80f8a723f5a1985e8a5ec22ed0d428c",
+    "ebe1f4ab1db53a5c80ddafce46f9d476aae523b6597f8741f674b7cf80cf7093",
+    "f4cc60909d10f91111dc64f43c41946af55126b5fbeba1cd1bd11a7a84de329e",
+    "f9732b4751940b58da7f66878bc24060c6735928768bb2ca1f83fa1bedf0bf64"
+  ],
+  "retired_event_url_sha256": [],
+  "newly_retired_event_url_sha256": [
+    "8c848596e5a208bdb46cfd9155230f63f108f5d26617ef6a8cb4da08607b490c"
+  ],
+  "playlist_entries": 17210,
+  "playlist": "/workspace/chats/0d7f1c913e0d75c420e80cb0/playlists/PremiumTV.m3u",
   "applied": true,
-  "derived": []
+  "derived": [
+    {
+      "file": "playlists/categories/Sports.m3u",
+      "removed": 14,
+      "entries": 658
+    },
+    {
+      "file": "playlists/countries/USA.m3u",
+      "removed": 14,
+      "entries": 3831
+    },
+    {
+      "file": "playlists/live/USA.m3u",
+      "removed": 14,
+      "entries": 3831
+    }
+  ]
 }

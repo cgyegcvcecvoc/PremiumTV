@@ -12,7 +12,7 @@ window.SITE_DATA = {
   "changelog_doc": "https://docs.google.com/document/d/1anjXfhv6qXz9ZsSldHBMqsfDt8d44W8N_ayqYAloeNM/edit?usp=drivesdk"
  },
  "stats": {
-  "confirmed_channels": 17224,
+  "confirmed_channels": 17210,
   "unique_links": 25834,
   "countries": 177,
   "last_run_utc": "2026-11-29 13:46 UTC",
@@ -23,7 +23,7 @@ window.SITE_DATA = {
    "name": "PremiumTV.m3u",
    "description": "Every confirmed-working channel, grouped by category.",
    "url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/PremiumTV.m3u",
-   "count": 17224
+   "count": 17210
   },
   "priority": {
    "name": "Priority_Channels.m3u",
@@ -35,7 +35,7 @@ window.SITE_DATA = {
    "name": "categories/USA.m3u",
    "description": "Every US channel in category order.",
    "url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/USA.m3u",
-   "count": 3845
+   "count": 3831
   },
   "ae": {
    "name": "AE_Channels.m3u",
@@ -368,7 +368,7 @@ window.SITE_DATA = {
    "name": "United States",
    "iso2": "US",
    "region": false,
-   "count": 3845,
+   "count": 3831,
    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/live/USA.m3u",
    "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/USA.xml",
    "epg_present": true
@@ -2135,8 +2135,8 @@ window.SITE_DATA = {
   }
  ],
  "lineup": {
-  "entries": 17224,
-  "unique_channels": 13886,
+  "entries": 17210,
+  "unique_channels": 13872,
   "backup_feeds": 3338,
   "channels_with_backups": 1970,
   "categories": 96,
@@ -2149,7 +2149,7 @@ window.SITE_DATA = {
    "480p": 305,
    "lower": 223,
    "generic_hd_sd": 0,
-   "unlabelled": 7054
+   "unlabelled": 7040
   },
   "hd_channels": 5623,
   "featured": [
@@ -2247,7 +2247,7 @@ window.SITE_DATA = {
   "groups": [
    {
     "name": "Sports",
-    "channels": 672,
+    "channels": 658,
     "backups": 212,
     "samples": [
      "ESPN",

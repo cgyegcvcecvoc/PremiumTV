@@ -1,7 +1,7 @@
 # Category and guide audit
 
-- **Rebuilt:** 2026-11-29 14:41 UTC (2026-11-29 09:41 AM EST)
-- **Channels in the main playlist:** 3846
+- **Rebuilt:** 2026-11-29 15:23 UTC (2026-11-29 10:23 AM EST)
+- **Channels in the main playlist:** 3832
 - **Channels in the category files:** 0 (groups smaller than 3 stay in the main playlist only)
 - **With guide data:** 0 (0%)
 - **Categories:** 0 groups (0 backup groups)
@@ -15,14 +15,14 @@
 
 | Playlist | Channels | Groups | Backups |
 |---|---:|---:|---:|
-| [`USA.m3u`](../live/USA.m3u) | 3845 | 79 | 1277 |
-| [`USA.m3u`](../countries/USA.m3u) | 3846 | 80 | 1277 |
+| [`USA.m3u`](../live/USA.m3u) | 3831 | 79 | 1277 |
+| [`USA.m3u`](../countries/USA.m3u) | 3832 | 80 | 1277 |
 
 ## Guide matching
 
 | Match | Channels |
 |---|---:|
-| already declared in the guide | 7690 (100.0%) |
+| already declared in the guide | 7662 (100.0%) |
 | no guide entry (upstream publishes no schedule for it) | 1 (0.0%) |
 
 ## Channels with no schedule yet

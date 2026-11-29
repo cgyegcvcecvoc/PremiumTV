@@ -392,7 +392,14 @@ def looks_like_media(body: bytes, content_type: str) -> tuple[bool, str]:
     if b"ftyp" in head:
         return True, "fmp4 fragment"
     if head.startswith(b"#EXTM3U") or head.startswith(b"#EXT"):
-        return True, "hls playlist"
+        # A bare #EXTM3U header is not a stream.  Providers leave a 25-byte
+        # "#EXTM3U\n#EXT-X-VERSION:3" shell up between events; calling that
+        # working is how finished games stayed in the playlist with a green
+        # check.  It needs a variant or a real segment to count.
+        text = body[:65536].decode("utf-8", "ignore")
+        if HLS_MASTER_RE.search(text) or "#EXTINF" in text:
+            return True, "hls playlist"
+        return False, "empty HLS playlist"
     if MPD_RE.search(body[:4096].decode("utf-8", "ignore")):
         return True, "dash manifest"
     if any(marker in content_type for marker in STREAM_MEDIA_TYPES):
@@ -535,7 +542,14 @@ def verify_link(channel: scraper.Channel, timeout: float, retries: int, deep: bo
                         return result
                     result.update(status="working", reason=f"hls, {probe['detail']}")
                     return result
-            result.update(status="working", reason="hls playlist")
+            if deep:
+                # The deep probe followed the master and found nothing playable
+                # behind it (an empty variant or no variant at all).
+                result.update(status="offline", reason="empty HLS playlist")
+            else:
+                # A shallow check only proves the server answered; keep that
+                # contract for channel checks, which is not a playability claim.
+                result.update(status="working", reason="hls playlist")
             return result
 
         if HLS_MEDIA_RE.search(text) or (text.startswith("#EXTM3U") and "#EXTINF" in text):

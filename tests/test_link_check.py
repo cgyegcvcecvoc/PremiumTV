@@ -69,6 +69,14 @@ class Handler(BaseHTTPRequestHandler):
             self._send(200, MASTER_DEAD_VARIANT.encode())
         elif path == "/direct.ts":
             self._send(200, TS_SEGMENT, "video/mp2t")
+        elif path == "/shell.m3u8":
+            # What providers leave up between events: a header with no variants
+            # and no segments.
+            self._send(200, b"#EXTM3U\n#EXT-X-VERSION:3\n")
+        elif path == "/shellmaster.m3u8":
+            self._send(200, b"#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=4000000\nshellv.m3u8\n")
+        elif path == "/shellv.m3u8":
+            self._send(200, b"#EXTM3U\n#EXT-X-VERSION:3\n")
         elif path == "/page.m3u8":
             self._send(200, b"<html><body>not a stream</body></html>", "text/html")
         elif path == "/blocked.m3u8":
@@ -304,6 +312,16 @@ class LinkCheckTest(unittest.TestCase):
     def test_empty_body_is_offline(self):
         result = self.check(f"{self.base}/stub.m3u8")
         self.assertEqual(result["status"], "offline")
+
+    def test_bare_hls_shell_is_offline(self):
+        result = self.check(f"{self.base}/shell.m3u8")
+        self.assertEqual(result["status"], "offline")
+        self.assertIn("empty HLS", result["reason"])
+
+    def test_master_with_an_empty_variant_is_offline(self):
+        result = self.check(f"{self.base}/shellmaster.m3u8")
+        self.assertEqual(result["status"], "offline")
+        self.assertIn("empty HLS", result["reason"])
 
     def test_403_is_blocked_not_offline(self):
         result = self.check(f"{self.base}/blocked.m3u8")
