@@ -38,8 +38,9 @@ and guide fetches, confined local files, pinned macOS player libraries, and
 discovery that will not promote this repository. The next release is the next
 patch and its own theme (`python scripts/new_version.py --next` prints both);
 the standard themes this tooling already knows are `local-channels`, `a-and-e`,
-`version-scheme`, `resilient-playback`, `hardened-sources` and
-`channel-surfing`.
+`version-scheme`, `resilient-playback`, `hardened-sources`,
+`channel-surfing` and `player-info` (the 1.1.29 name, reused by a fix to that
+card).
 
 ## The naming system
 

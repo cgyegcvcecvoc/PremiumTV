@@ -267,12 +267,28 @@ fun PlayerScreen(
     // [INFO_OVERLAY_VISIBLE_MS], and is restored by any remote key or by the
     // ⓘ Info button - never by leaving and reopening the channel.
     var infoVisible by remember(channel.url) { mutableStateOf(true) }
+    // 1.1.31: a recall counter. Setting `infoVisible = true` is not a state
+    // change when the card is already up, so the auto-hide timer below kept its
+    // original deadline and a card recalled at second nine vanished a second
+    // later. Every recall bumps this instead, and the timer keys on it.
+    var infoRecalls by remember(channel.url) { mutableStateOf(0) }
+
+    // The one way the card is put back: show it, and give it its full ten
+    // seconds again. Used by every remote key, the ⓘ Info button, a tune and
+    // the notices - never by toggling, because the key press that activates
+    // the ⓘ Info button has already recalled the card, and a toggle then hid
+    // the card the viewer just asked to see.
+    fun recallInfo() {
+        infoVisible = true
+        infoRecalls++
+    }
+
     // A feed switch, an audio change or an error is something the viewer has to
     // read, so those reopen the overlay and restart its timer.
     LaunchedEffect(switchNotice, audioNotice) {
-        if (errorMessage == null) infoVisible = true
+        if (errorMessage == null) recallInfo()
     }
-    LaunchedEffect(infoVisible, channel.url, errorMessage) {
+    LaunchedEffect(infoVisible, infoRecalls, channel.url, errorMessage) {
         if (!infoVisible || errorMessage != null) return@LaunchedEffect
         kotlinx.coroutines.delay(INFO_OVERLAY_VISIBLE_MS)
         infoVisible = false
@@ -305,7 +321,7 @@ fun PlayerScreen(
             else -> "Tuning to ${entered.trim()} · ${target.name}"
         }
         if (target != null && target.url != channel.url) onSurf(target)
-        infoVisible = true
+        recallInfo()
     }
 
     // Multi-digit numbers: wait for the last digit, exactly as the browser's
@@ -738,7 +754,7 @@ fun PlayerScreen(
                 if (!expanded) return@onPreviewKeyEvent false
                 val native = event.nativeKeyEvent
                 val down = native.action == NativeKey.ACTION_DOWN
-                if (event.type == KeyEventType.KeyDown) infoVisible = true
+                if (event.type == KeyEventType.KeyDown) recallInfo()
                 if (down) {
                     when (native.keyCode) {
                         NativeKey.KEYCODE_CHANNEL_UP -> if (surf(1)) return@onPreviewKeyEvent true
@@ -830,7 +846,7 @@ fun PlayerScreen(
                         switchNotice = switchNotice,
                         audioNotice = audioNotice,
                         infoVisible = infoVisible,
-                        onToggleInfo = { infoVisible = !infoVisible },
+                        onRecallInfo = { recallInfo() },
                         isPlaying = isPlaying,
                         isVodItem = isVodItem,
                         isMuted = isMuted,
@@ -1235,7 +1251,7 @@ private fun BoxScope.BigScreenChrome(
     switchNotice: String?,
     audioNotice: String?,
     infoVisible: Boolean,
-    onToggleInfo: () -> Unit,
+    onRecallInfo: () -> Unit,
     isPlaying: Boolean,
     isVodItem: Boolean,
     isMuted: Boolean,
@@ -1249,8 +1265,9 @@ private fun BoxScope.BigScreenChrome(
     onClose: () -> Unit,
 ) {
     // 1.1.29: the card is on demand. The ⓘ Info button and any remote key put
-    // it back; it removes itself after ten seconds otherwise, so the picture
-    // keeps the screen it was bought for.
+    // it back; it removes itself ten seconds after the last such ask (1.1.31
+    // restarts that clock on every recall), so the picture keeps the screen it
+    // was bought for.
     if (infoVisible) {
         ChannelInfoCard(
             modifier = Modifier.align(Alignment.TopStart),
@@ -1349,7 +1366,7 @@ private fun BoxScope.BigScreenChrome(
         }
         // The overlay's one permanent control: reachable by remote in every
         // state, so the channel card is never "gone until you leave".
-        FocusButton("ⓘ Info") { onToggleInfo() }
+        FocusButton("ⓘ Info") { onRecallInfo() }
         FocusButton(if (isMuted) "🔇 Unmute" else "🔊 Mute") { onToggleMute() }
         if (audioTrackCount > 1) {
             val label = activeAudioLabel?.take(12) ?: "Audio"

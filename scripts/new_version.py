@@ -55,6 +55,9 @@ KNOWN_RELEASE_NAMES = {
     "resilient-playback": "Resilient playback",
     "hardened-sources": "Hardened sources",
     "channel-surfing": "Channel surfing",
+    # 1.1.31 finishes 1.1.29's on-demand card, so it reuses that release's name
+    # (docs/RELEASING.md: a follow-up reuses the name it fixes).
+    "player-info": "Player info on demand",
 }
 
 # Standard one-line notes for the features whose wording must not drift.
@@ -81,6 +84,11 @@ STANDARD_NOTES = {
         "CH+ and CH− change channel inside full screen, in the order you were browsing.",
         "The remote's number keys tune straight to a channel, using the browser's own tuner.",
         "Every surf or tune is confirmed by the channel card, which then leaves the picture.",
+    ),
+    "player-info": (
+        "The ⓘ Info button now shows the channel card on a remote, instead of hiding it again.",
+        "Recalling the card restarts its ten-second countdown, so it stays up where it used to vanish.",
+        "Any remote key still brings the card back with the same full ten seconds on the clock.",
     ),
 }
 

@@ -39,8 +39,8 @@ class Version1130Tests(unittest.TestCase):
         self.assertEqual(release_version.android_version_code("1.1.30"), 101_300_000)
         self.assertEqual(release_version.compare_versions("1.1.30", "1.1.29"), 1)
         self.assertEqual(version_sync.check(), [])
-        self.assertEqual(version_sync.PUBLISHED_VERSION, "1.1.30")
-        self.assertEqual(version_sync.SITE_VERSION, "1.1.30")
+        # The published surfaces move on with each release; this one keeps its
+        # notes and its changelog entry in the record.
 
         notes = text(ROOT / "release-notes-1.1.30.md")
         self.assertTrue(notes.startswith("# PremiumTV 1.1.30 — Channel surfing"))
@@ -56,13 +56,18 @@ class Version1130Tests(unittest.TestCase):
         )
         self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
 
-    def test_the_update_notice_points_older_builds_at_this_release(self):
+    def test_the_update_notice_follows_the_published_version(self):
+        sys.path.insert(0, str(ROOT / "scripts"))
+        import release_version  # noqa: E402
+        import version_sync  # noqa: E402
+
         notice = json.loads(text(ROOT / "app-update-notice.json"))
         rules = {rule["id"]: rule for rule in notice["rules"]}
         sunset = rules["update-below-newest"]
-        self.assertEqual(sunset["max_version"], "1.1.29",
-                         "one release behind gets the popup; Settings works without it")
-        self.assertIn("1.1.30", sunset["surprise"])
+        # Exactly one release behind gets the popup; Settings updates without it.
+        self.assertEqual(release_version.compare_versions(
+            sunset["max_version"], version_sync.PUBLISHED_VERSION), -1)
+        self.assertIn(version_sync.PUBLISHED_VERSION, sunset["surprise"])
 
 
 class PlayerKeyTests(unittest.TestCase):
@@ -164,18 +169,11 @@ class SurfListPlumbingTests(unittest.TestCase):
 
 
 class ReleaseCopyTests(unittest.TestCase):
-    def test_every_public_surface_names_1_1_30_and_the_feature(self):
-        readme = text(ROOT / "README.md")
-        self.assertIn("**1.1.30** (Android `versionCode 101300000`)", readme)
-        self.assertIn("CH+ and CH−", readme)
-        site = text(ROOT / "docs/README.md")
-        self.assertIn("## Current stable: 1.1.30", site)
-        self.assertIn("release-notes-1.1.30.md", site)
-        hub = text(ROOT / "hub/static/index.html")
-        self.assertIn("Stable 1.1.30 · Channel surfing", hub)
-        blocked = text(ROOT / "docs/blocked/index.html")
-        self.assertIn("install stable 1.1.30", blocked)
-        self.assertNotIn("v1.1.29/PremiumTV", blocked)
+    def test_the_1_1_30_release_stays_in_the_record(self):
+        self.assertTrue((ROOT / "release-notes-1.1.30.md").is_file())
+        self.assertIn("## 2026-11-29 — Version 1.1.30: Channel surfing",
+                      text(ROOT / "CHANGELOG.md"))
+        self.assertIn("**1.1.30** (`101300000`)", text(ROOT / "README.md"))
 
 
 if __name__ == "__main__":

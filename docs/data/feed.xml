@@ -7,6 +7,13 @@
   <updated>2026-11-29T12:00:00Z</updated>
   <subtitle>Every change recorded in the PremiumTV repository: playlist fixes, app releases, and site updates.</subtitle>
   <entry>
+    <title>Version 1.1.31: Player info on demand</title>
+    <id>urn:premiumtv1:changelog:2026-11-29:version-1-1-31-player-info-on-demand</id>
+    <link href="https://github.com/cgyegcvcecvoc/PremiumTV/blob/main/CHANGELOG.md"/>
+    <updated>2026-11-29T12:00:00Z</updated>
+    <summary>**The ⓘ Info button shows the card again.** A remote's OK press on the button arrives as a key press first, and the key-press recall had already put the card up; the button's own action then flipped it back down. It now recalls — show the card, never hide it — so the one button a viewer presses to read the channel cannot do the opposite of its label. **A recall restarts the ten-second countdown.** `infoVisible = true` is not a state change when the card is already up, so `LaunchedEffect(infoVisible, …)` never re-ran and the deadline stayed where it was: recall at second nine and the card vanis</summary>
+  </entry>
+  <entry>
     <title>Version 1.1.30: Channel surfing</title>
     <id>urn:premiumtv1:changelog:2026-11-29:version-1-1-30-channel-surfing</id>
     <link href="https://github.com/cgyegcvcecvoc/PremiumTV/blob/main/CHANGELOG.md"/>

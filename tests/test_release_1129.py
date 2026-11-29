@@ -34,12 +34,16 @@ class PlayerInfoOverlay1129Tests(unittest.TestCase):
         self.assertRegex(
             self.player, r"delay\(INFO_OVERLAY_VISIBLE_MS\)\s*\n\s*infoVisible = false"
         )
-        self.assertIn("event.type == KeyEventType.KeyDown) infoVisible = true", self.player)
+        # 1.1.31: a key press recalls through the one helper, which restarts
+        # the hide timer instead of leaving its old deadline in place.
+        self.assertIn("event.type == KeyEventType.KeyDown) recallInfo()", self.player)
         self.assertIn("import androidx.compose.ui.input.key.onPreviewKeyEvent", self.player)
 
     def test_the_info_button_recalls_the_card_without_leaving_the_player(self):
-        self.assertIn('FocusButton("ⓘ Info") { onToggleInfo() }', self.player)
-        self.assertIn("onToggleInfo = { infoVisible = !infoVisible }", self.player)
+        self.assertIn('FocusButton("ⓘ Info") { onRecallInfo() }', self.player)
+        # 1.1.31: recall, never toggle. The key press that activates the button
+        # has already recalled the card, so a toggle hid what was asked for.
+        self.assertIn("onRecallInfo = { recallInfo() }", self.player)
         # One button, one call site: a second one would mean two overlays or a
         # control that toggles nothing the viewer can see.
         self.assertEqual(self.player.count('FocusButton("ⓘ Info")'), 1)

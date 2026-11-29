@@ -75,8 +75,8 @@ class SingleControlLayerTests(unittest.TestCase):
         self.assertIn(
             'text = "Back tucks this into the side player · it keeps playing"', card)
         # The card is recallable, so the instruction can be read again at will.
-        self.assertIn("onToggleInfo = { infoVisible = !infoVisible }", self.player)
-        self.assertIn("event.type == KeyEventType.KeyDown) infoVisible = true", self.player)
+        self.assertIn("onRecallInfo = { recallInfo() }", self.player)
+        self.assertIn("event.type == KeyEventType.KeyDown) recallInfo()", self.player)
 
 
 class SmokeGateMarkerTests(unittest.TestCase):

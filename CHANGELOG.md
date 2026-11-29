@@ -10,6 +10,13 @@ This GitHub file is the short index. The detailed Doc and the append-only [`play
 > [Atom feed](https://cgyegcvcecvoc.github.io/PremiumTV/data/feed.xml) show it.
 > If the site does not show a change, the generator was not re-run.
 
+## 2026-11-29 — Version 1.1.31: Player info on demand
+
+- **The ⓘ Info button shows the card again.** A remote's OK press on the button arrives as a key press first, and the key-press recall had already put the card up; the button's own action then flipped it back down. It now recalls — show the card, never hide it — so the one button a viewer presses to read the channel cannot do the opposite of its label.
+- **A recall restarts the ten-second countdown.** `infoVisible = true` is not a state change when the card is already up, so `LaunchedEffect(infoVisible, …)` never re-ran and the deadline stayed where it was: recall at second nine and the card vanished a second later. Every recall now bumps `infoRecalls`, which the timer keys on, so the card gets its full ten seconds after the last ask — from a key, the button, a tune or a feed-switch notice.
+- **One recall path.** `recallInfo()` is the only place the card is shown, so the button, the keys, the tuner and the notices cannot drift apart again. `ChannelSurfingTest` and the new `tests/test_release_1131.py` pin both defects.
+- **Released as 1.1.31** (Android `versionCode 101310000`, macOS `1.1.31`).
+
 ## 2026-11-29 — Version 1.1.30: Channel surfing
 
 - **The full-screen player can change channel.** A remote's CH+ and CH− keys walk the list the viewer was browsing — the category, personal shelf or search results they opened the channel from — wrapping at both ends so neither key goes dead. `channelSurfTarget` in `ChannelSurfing.kt` is the one rule, and a channel published twice is skipped instead of stalling the key.
