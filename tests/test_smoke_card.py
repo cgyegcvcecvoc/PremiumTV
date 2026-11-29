@@ -175,6 +175,26 @@ class TransportWalkTests(unittest.TestCase):
             self.assertFalse(gate.reach_transport_row())
 
 
+class DockBackTests(unittest.TestCase):
+    def test_the_glyph_only_dock_still_counts(self):
+        # A stream that ran out of servers shrinks the dock's grow button to
+        # the bare glyph; the picture is still docked and Back still climbs.
+        gate = load_gate()
+        self.assertTrue(gate.side_card_marker(["⤢"], []))
+        self.assertTrue(gate.side_card_marker(["⤢ Big screen"], []))
+        self.assertIsNone(gate.side_card_marker(["3899 channels"], []))
+
+    def test_back_is_retried_and_may_land_straight_in_the_browser(self):
+        # The card check leaves a control focused and the feed is switching
+        # servers, so a single lost Back must not fail the whole walk.
+        gate = GATE_PATH.read_text(encoding="utf-8")
+        body = gate.split("def exercise_player_transitions(meta, context):", 1)[1]
+        body = body.split("\ndef ", 1)[0]
+        self.assertIn("for attempt in range(2):", body)
+        self.assertIn("browser_back", body)
+        self.assertIn("side_card_marker(texts_of(nodes), nodes)", body)
+
+
 class GateWiringTests(unittest.TestCase):
     def test_the_big_screen_walk_runs_the_card_check_on_the_remote(self):
         gate = GATE_PATH.read_text(encoding="utf-8")

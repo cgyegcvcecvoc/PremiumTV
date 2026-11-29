@@ -543,8 +543,7 @@ def close_side_player():
         _, nodes = require_ui("closing the side player")
     except (subprocess.SubprocessError, ET.ParseError):
         return
-    texts = texts_of(nodes)
-    if any(text == "⤢ Big screen" for text in texts):
+    if side_card_marker(texts_of(nodes), nodes):
         tap_text(nodes, lambda text: text == "✕ Close", "side player close")
         time.sleep(1.5)
 
@@ -582,8 +581,12 @@ def poll_ui(check, seconds, label="the UI poll"):
 
 
 def side_card_marker(texts, nodes):
-    """The docked side player: only its layout carries "⤢ Big screen"."""
-    return next((text for text in texts if text == "⤢ Big screen"), None)
+    """The docked side player, in both spellings of its grow button.
+
+    A stream that ran out of servers shrinks that button to the bare glyph; the
+    picture is still docked, so the key path's climb still has to find it.
+    """
+    return next((text for text in texts if text in ("⤢ Big screen", "⤢")), None)
 
 
 def big_screen_marker(texts, nodes):
@@ -667,7 +670,7 @@ def first_visible_channel(texts, candidates):
 
 def dock_closed(texts, nodes):
     """No docked panel on screen any more."""
-    return None if any(text == "⤢ Big screen" for text in texts) else texts
+    return None if side_card_marker(texts, nodes) else texts
 
 
 def tap_tab(label):
@@ -839,22 +842,40 @@ def exercise_player_transitions(meta, context):
     exercise_channel_card(context)
     progress(f"big screen composed ({context}); tucking it back")
 
-    # Back tucks the big screen into the dock again, and Back in the dock closes
-    # the panel and hands the browser back. The dock's own hint promises that;
-    # with nothing listening for the key it used to leave the app instead.
-    key("KEYCODE_BACK")
-    wait_alive(side_card_marker, f"the side player again ({context})")
-    press_back_until_dock_closed(context)
-    close_side_player()
-    progress(f"side player closed on Back ({context})")
-
     def browser_back(texts, nodes):
         # Any "<n> channels" header, not the bundled count: the app may have
         # refreshed its library from the live feed while the player was up
         # (the emulator has internet), and the newer count is just as much
         # "the browser is back" as the baked one.
         return any(re.search(r"\b\d+ channels\b", text) for text in texts) \
-            and not any(text == "⤢ Big screen" for text in texts)
+            and not side_card_marker(texts, nodes)
+
+    def picture_down(texts, nodes):
+        return side_card_marker(texts, nodes) or browser_back(texts, nodes)
+
+    # Back tucks the big screen into the dock again, and Back in the dock closes
+    # the panel and hands the browser back. The dock's own hint promises that;
+    # with nothing listening for the key it used to leave the app instead. The
+    # card check just left a control focused and the feed is changing servers,
+    # so one lost press is retried before the walk gives up on the key.
+    for attempt in range(2):
+        key("KEYCODE_BACK")
+        if poll_ui(picture_down, 20, f"Back tucking the picture ({context})"):
+            break
+        if attempt == 0:
+            progress(f"the first Back did not take on the big screen ({context}); "
+                     "pressing it again")
+    else:
+        diagnose(f"Back did not tuck the picture into the dock or close it ({context})")
+        raise RuntimeError("Back did not tuck the picture")
+
+    _, nodes = require_ui(f"the picture after Back ({context})")
+    if side_card_marker(texts_of(nodes), nodes):
+        press_back_until_dock_closed(context)
+        close_side_player()
+        progress(f"side player closed on Back ({context})")
+    else:
+        progress(f"the picture closed straight to the browser on Back ({context})")
 
     wait_alive(browser_back, f"the browser after closing the player ({context})")
     if not process_alive():
