@@ -2,11 +2,7 @@ package com.premiumtv.app.data
 
 import java.net.HttpURLConnection
 import java.net.URL
-import java.net.URLEncoder
-import java.text.SimpleDateFormat
-import java.util.Date
 import java.util.Locale
-import java.util.TimeZone
 
 /**
  * Sends a channel report to the PremiumTV report service, which files the
@@ -16,14 +12,9 @@ import java.util.TimeZone
  * The service deduplicates by channel and feed, so a repeated report adds a
  * sighting to the one open issue; after the fix closes it, the same feed is not
  * filed again. macOS and web use the same payload shape from report.js.
- *
- * [issueUrl] is kept as the old prefilled-form builder and as a fallback for
- * tests; it is no longer what the button opens.
  */
 object ChannelReport {
-    const val ISSUE_URL = "https://github.com/cgyegcvcecvoc/PremiumTV/issues/new"
     const val REPORT_ENDPOINT = "https://premiumtv-reports-ceecjc.freebuff.site/report"
-    private const val MAX_BODY = 4200
     private const val MAX_URL = 1200
 
     /** What the service answered, plus the line the button shows. */
@@ -34,21 +25,6 @@ object ChannelReport {
             .replace(Regex("[\\u0000-\\u0008\\u000B\\u000C\\u000E-\\u001F\\u007F]"), "")
             .trim()
         return if (cleaned.length > limit) cleaned.take(limit - 1) + "…" else cleaned
-    }
-
-    /** "2 of 3" for a valid position; "unknown" when the walk has no size. */
-    fun serverPosition(index: Int, count: Int): String {
-        if (count < 1) return "unknown"
-        val current = index.coerceIn(0, count - 1) + 1
-        return "$current of $count"
-    }
-
-    private fun encode(value: String): String = URLEncoder.encode(value, "UTF-8")
-
-    private fun timestamp(): String {
-        val format = SimpleDateFormat("yyyy-MM-dd'T'HH:mm:ss'Z'", Locale.US)
-        format.timeZone = TimeZone.getTimeZone("UTC")
-        return format.format(Date())
     }
 
     private fun jsonString(value: String): String {
@@ -169,56 +145,5 @@ object ChannelReport {
         } finally {
             connection.disconnect()
         }
-    }
-
-    /**
-     * Build the old prefilled issue URL. Only the channel name is required;
-     * every other field is optional so a caller with less context still
-     * produces a useful form.
-     */
-    fun issueUrl(
-        channelName: String,
-        group: String = "",
-        streamUrl: String = "",
-        serverIndex: Int = 0,
-        serverCount: Int = 1,
-        error: String = "",
-        appVersion: String = "unknown build",
-        platform: String = "Android",
-        reportedAt: String = timestamp(),
-    ): String {
-        val channel = text(channelName, 90).ifBlank { "Unknown channel" }
-        val category = text(group, 60)
-        val stream = text(streamUrl, MAX_URL)
-        val message = text(error, 900).ifBlank { "The feed did not play." }
-        val version = text(appVersion, 90).ifBlank { "unknown build" }
-        val device = text(platform, 220).ifBlank { "Android" }
-        val server = serverPosition(serverIndex, serverCount)
-        val title = "[Channel report] $channel — server $server will not play"
-
-        val lines = mutableListOf(
-            "### Channel report",
-            "",
-            "**Channel:** $channel",
-        )
-        if (category.isNotBlank()) lines += "**Category:** $category"
-        lines += "**Server:** $server"
-        if (stream.isNotBlank()) lines += "**Stream:** $stream"
-        lines += listOf(
-            "",
-            "**What the player reported:**",
-            "",
-            "> " + message.replace("\n", "\n> "),
-            "",
-            "**App:** $version",
-            "**Platform:** $device",
-            "**Reported:** $reportedAt",
-            "",
-            "_Opened from PremiumTV._",
-        )
-
-        var body = lines.joinToString("\n")
-        if (body.length > MAX_BODY) body = body.take(MAX_BODY - 40) + "\n\n_Report shortened._"
-        return "$ISSUE_URL?title=${encode(title)}&body=${encode(body)}"
     }
 }

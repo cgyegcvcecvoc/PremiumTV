@@ -58,7 +58,8 @@ jobs:
             import json
             data = json.load(open("report-intake.json"))
             print(f"- checked: **{data['checked']}**")
-            print(f"- fixed and closed: **{data['resolved']}**")
+            print(f"- fixed: **{data['resolved']}**")
+            print(f"- closed: **{data['closed']}**")
             print(f"- still open: **{data['open']}**")
             print(f"- skipped (no report block): **{data['skipped']}**")
             for item in data["issues"]:

@@ -70,7 +70,7 @@ function publicUrl(rawUrl) {
     const url = new URL(value);
     return `${url.protocol}//${url.host}${url.pathname}`.slice(0, MAX_URL);
   } catch (_) {
-    return value.split('?')[0].split('#')[0].slice(0, MAX_URL);
+    return value.split(/[?#]/)[0].slice(0, MAX_URL);
   }
 }
 
@@ -105,7 +105,7 @@ function feedIdentity(rawUrl) {
     const path = url.pathname.replace(/\/+$/, '');
     return `${host}${path}`;
   } catch (_) {
-    return value.split('?')[0].slice(0, MAX_URL);
+    return value.split(/[?#]/)[0].slice(0, MAX_URL);
   }
 }
 

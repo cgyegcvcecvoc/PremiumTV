@@ -2,8 +2,10 @@
 
 import json
 import sys
+import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
@@ -128,6 +130,47 @@ class ReportBlockTests(unittest.TestCase):
         self.assertEqual(report_intake.published_feeds(PLAYLIST, "Not A Channel"), [])
 
 
+class ApplyTests(unittest.TestCase):
+    def test_a_failed_close_is_reported_instead_of_claiming_success(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            playlist = Path(tmp) / "playlist.m3u"
+            playlist.write_text(PLAYLIST, encoding="utf-8")
+            out = Path(tmp) / "summary.json"
+            issue = {
+                "number": 7,
+                "body": body(url="http://23.237.104.106:8080/USA_BTN/index.m3u8"),
+                "labels": [{"name": report_intake.REPORT_LABEL}, {"name": report_intake.NEEDS_LABEL}],
+            }
+            calls = []
+
+            def fake_api(method, path, data=None, repo=None):
+                calls.append((method, path, data))
+                if method == "PATCH":
+                    return False, {}
+                return True, {}
+
+            with mock.patch.object(report_intake, "token", return_value="t"), mock.patch.object(
+                report_intake, "list_open_reports", return_value=[issue]
+            ), mock.patch.object(
+                report_intake.link_check,
+                "verify_link",
+                return_value={"status": "working", "reason": "hls, segment ok"},
+            ), mock.patch.object(report_intake, "api", side_effect=fake_api):
+                self.assertEqual(
+                    report_intake.main(
+                        ["--apply", "--playlist", str(playlist), "--json-out", str(out)]
+                    ),
+                    0,
+                )
+
+            summary = json.loads(out.read_text(encoding="utf-8"))
+            self.assertEqual(summary["resolved"], 1)
+            self.assertEqual(summary["closed"], 0)
+            self.assertTrue(any(method == "PATCH" for method, _, _ in calls))
+            comments = [data for method, path, data in calls if method == "POST" and path.endswith("/comments")]
+            self.assertTrue(any("close request failed" in (data or {}).get("body", "") for data in comments))
+
+
 class DecisionTests(unittest.TestCase):
     def test_a_working_published_feed_resolves_the_report(self):
         feeds = [scraper.Channel(name="Big Ten Network", url="http://a.test/live.m3u8", source="pub")]
@@ -145,6 +188,22 @@ class DecisionTests(unittest.TestCase):
                 "channel": "Big Ten Network",
                 "url": url,
                 "error": "The stream stopped after ten minutes of watching",
+            },
+            feeds,
+            probe,
+        )
+        self.assertFalse(outcome["resolved"])
+        self.assertIn("second source", outcome["reason"])
+
+    def test_a_stream_that_freezes_mid_show_is_a_session_fault(self):
+        url = "http://a.test/live.m3u8"
+        feeds = [scraper.Channel(name="Big Ten Network", url=url, source="pub")]
+        probe = lambda channel: {"status": "working", "reason": "hls, 2 s"}
+        outcome = report_intake.evaluate(
+            {
+                "channel": "Big Ten Network",
+                "url": url,
+                "error": "The stream freezes after ten minutes of watching",
             },
             feeds,
             probe,
@@ -186,6 +245,17 @@ class DecisionTests(unittest.TestCase):
         self.assertEqual(outcome["evidence"][0]["url"], "https://cdn.test/live.m3u8")
         self.assertNotIn("secret", json.dumps(outcome))
 
+    def test_a_word_that_contains_a_session_word_is_not_a_session_fault(self):
+        feeds = [scraper.Channel(name="Big Ten Network", url="http://a.test/live.m3u8", source="pub")]
+        probe = lambda channel: {"status": "working", "reason": "hls, segment ok"}
+        for message in ("install failed on this box", "weekend feed failed"):
+            outcome = report_intake.evaluate(
+                {"channel": "Big Ten Network", "url": "http://a.test/live.m3u8", "error": message},
+                feeds,
+                probe,
+            )
+            self.assertTrue(outcome["resolved"], message)
+
     def test_a_session_fault_is_closed_by_a_replacement_feed(self):
         feeds = [
             scraper.Channel(name="Big Ten Network", url="http://a.test/live.m3u8", source="pub"),
@@ -196,7 +266,7 @@ class DecisionTests(unittest.TestCase):
             {
                 "channel": "Big Ten Network",
                 "url": "http://a.test/live.m3u8",
-                "error": "stopped after 10 minutes",
+                "error": "after 10 minutes the feed went dark",
             },
             feeds,
             probe,

@@ -52,8 +52,8 @@ TOKEN = re.compile(r"[a-z0-9]+")
 # short probe of the same URL. The player already watched it fail; the intake
 # keeps those issues open until a *different* published feed answers.
 SESSION_FAULT = re.compile(
-    r"(stall|stopp|froze|frozen|freeze|after \d+ ?min|minutes|buffer|timed out|timeout|"
-    r"cuts? out|dropped|drop out|ended|no signal)",
+    r"\b(?:stall\w*|stop\w*|froz\w*|freez\w*|buffer\w*|timed out|timeout|"
+    r"cut\w* out|drop\w*|ended|no signal)\b|\bafter \d+ ?min(?:ute)?s?\b",
     re.IGNORECASE,
 )
 
@@ -389,7 +389,7 @@ def main(argv: list[str] | None = None) -> int:
 
     issues = list_open_reports(args.repo, args.limit)
     log(f"{len(issues)} open channel report(s)")
-    summary = {"checked": 0, "resolved": 0, "open": 0, "skipped": 0, "issues": []}
+    summary = {"checked": 0, "resolved": 0, "closed": 0, "open": 0, "skipped": 0, "issues": []}
 
     def probe(channel: scraper.Channel) -> dict:
         return link_check.verify_link(channel, timeout=args.timeout, retries=0, deep=True)
@@ -437,6 +437,8 @@ def main(argv: list[str] | None = None) -> int:
                 else:
                     log(f"#{number}: could not add the {FIXED_LABEL} label")
             closed = close_issue(args.repo, number)
+            if closed:
+                summary["closed"] += 1
             footer = (
                 f"_Checked {playlist.name} automatically. Closing — the viewer does not need to report this again._"
                 if closed

@@ -14,41 +14,41 @@ function loadReport() {
   return window.PremiumReport;
 }
 
-test('a report names the channel, the feed and the player message', () => {
+test('a report payload names the channel, the feed and the player message', () => {
   const report = loadReport();
-  const url = new URL(
-    report.issueUrl({
-      channel: 'BBC America',
-      group: 'Entertainment',
-      url: 'http://example.test/live/index.m3u8?token=abc',
-      serverIndex: 1,
-      serverCount: 3,
-      error: 'HTTP 403 from the media segment',
-      appVersion: 'Android 1.1.24',
-      platform: 'Android 14',
-    }),
-  );
-  assert.equal(url.origin, 'https://github.com');
-  assert.equal(url.pathname, '/cgyegcvcecvoc/PremiumTV/issues/new');
-  assert.match(url.searchParams.get('title'), /BBC America/);
-  assert.match(url.searchParams.get('title'), /server 2 of 3/);
-  const body = url.searchParams.get('body');
-  assert.match(body, /\*\*Channel:\*\* BBC America/);
-  assert.match(body, /\*\*Category:\*\* Entertainment/);
-  assert.match(body, /example\.test\/live/);
-  assert.match(body, /HTTP 403 from the media segment/);
-  assert.match(body, /Android 1\.1\.24/);
-  assert.match(body, /### Channel report\n\n\*\*Channel:\*\*/);
-  assert.match(body, /\n\n\*\*What the player reported:\*\*/);
+  const body = report.payload({
+    channel: 'BBC America',
+    group: 'Entertainment',
+    url: 'http://example.test/live/index.m3u8?token=abc',
+    serverIndex: 1,
+    serverCount: 3,
+    error: 'HTTP 403 from the media segment',
+    appVersion: 'Android 1.1.24',
+    platform: 'Android 14',
+  });
+  assert.equal(body.channel, 'BBC America');
+  assert.equal(body.group, 'Entertainment');
+  assert.equal(body.url, 'http://example.test/live/index.m3u8?token=abc');
+  assert.equal(body.serverIndex, 1);
+  assert.equal(body.serverCount, 3);
+  assert.equal(body.error, 'HTTP 403 from the media segment');
+  assert.equal(body.appVersion, 'Android 1.1.24');
+  assert.equal(body.platform, 'Android 14');
 });
 
-test('a report without optional context stays useful and bounded', () => {
+test('a report payload bounds fields and strips control characters', () => {
   const report = loadReport();
-  const url = new URL(report.issueUrl({ name: 'A very long channel name ' + 'x'.repeat(200) }));
-  assert.match(url.searchParams.get('title'), /Unknown channel|very long channel/);
-  assert.ok(url.searchParams.get('body').length < 4300);
-  assert.equal(report.serverPosition(undefined, undefined), 'unknown');
-  assert.equal(report.serverPosition(0, 1), '1 of 1');
+  const body = report.payload({
+    channel: 'News\u0007 Channel',
+    group: 'x'.repeat(200),
+    url: 'https://example.test/' + 'a'.repeat(5000),
+    error: 'bad\u0000news',
+  });
+  assert.ok(body.channel.length <= 120);
+  assert.ok(body.group.length <= 80);
+  assert.ok(body.url.length <= 1200);
+  assert.ok(body.error.length <= 1000);
+  assert.doesNotMatch(JSON.stringify(body), /[\u0000\u0007]/);
 });
 
 test('a report is posted to the report service, not to GitHub', async () => {
@@ -81,9 +81,24 @@ test('a report is posted to the report service, not to GitHub', async () => {
   assert.equal(body.serverIndex, 0);
   assert.equal(body.serverCount, 2);
   assert.equal(report.statusMessage(result), 'Report sent — thank you.');
+  assert.equal(report.statusMessage({ status: 'duplicate' }), 'Already reported; your sighting was added.');
+  assert.equal(report.statusMessage({ status: 'resolved' }), 'This one is already fixed.');
 });
 
-test('a failed report says so instead of opening a browser', async () => {
+test('a report without a channel is rejected before a request is made', async () => {
+  const report = loadReport();
+  let called = false;
+  await assert.rejects(
+    report.submit(
+      { channel: '   ' },
+      { fetch: async () => { called = true; return new Response('{}'); } },
+    ),
+    /channel name is required/,
+  );
+  assert.equal(called, false);
+});
+
+test('a failed report says so instead of pretending it sent', async () => {
   const report = loadReport();
   await assert.rejects(
     report.submit(
@@ -94,17 +109,4 @@ test('a failed report says so instead of opening a browser', async () => {
   );
   assert.match(report.failureMessage({ message: 'too many reports' }), /Too many/);
   assert.match(report.failureMessage(new Error('reporting is not configured')), /not set up/);
-});
-
-test('control characters and an oversized URL cannot break the form', () => {
-  const report = loadReport();
-  const url = new URL(
-    report.issueUrl({
-      channel: 'News\u0007 Channel',
-      url: 'https://example.test/' + 'a'.repeat(5000),
-      error: 'bad\u0000news',
-    }),
-  );
-  assert.ok(!url.searchParams.get('body').includes('\u0007'));
-  assert.ok(url.searchParams.get('body').length < 4300);
 });

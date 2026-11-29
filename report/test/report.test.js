@@ -47,6 +47,7 @@ function fakeGithub(issues = [], options = {}) {
       return reply(200, state.slice((page - 1) * perPage, page * perPage));
     }
     if (target.pathname.endsWith('/issues') && method === 'POST') {
+      if (options.failCreate) return reply(500, { message: 'create failed' });
       if (Array.isArray(body.labels) && body.labels.length && !labelExists) {
         return reply(422, { message: 'Validation Failed: label does not exist' });
       }
@@ -194,6 +195,17 @@ test('a failed issue list does not create a duplicate report', async () => {
   assert.equal(github.state.length, 0);
 });
 
+test('a failed issue creation is reported as a failure', async () => {
+  const worker = await load();
+  const github = fakeGithub([], { failCreate: true });
+  const response = await worker.default.fetch(request(report), {
+    GITHUB_TOKEN: 't',
+    GITHUB_REPO: 'acme/app',
+  });
+  assert.equal(response.status, 502);
+  assert.equal(github.state.length, 0);
+});
+
 test('an open duplicate wins over a newer closed copy', async () => {
   const worker = await load();
   const marker = await worker.fingerprintFor(worker.normalizePayload(report), 'acme/app');
@@ -265,6 +277,14 @@ test('a closed report is not reopened inside the window', async () => {
   });
   assert.equal((await emptyWindow.json()).status, 'resolved');
   assert.equal(github.state.length, 1);
+
+  const whitespaceWindow = await worker.default.fetch(request(report), {
+    GITHUB_TOKEN: 't',
+    GITHUB_REPO: 'acme/app',
+    REPORT_REOPEN_DAYS: '   ',
+  });
+  assert.equal((await whitespaceWindow.json()).status, 'resolved');
+  assert.equal(github.state.length, 1);
 });
 
 test('a channel name is required and the payload is bounded', async () => {
@@ -285,6 +305,12 @@ test('a comment terminator in the player message cannot break the hidden block',
   assert.match(body, /stop --\\u003e now/);
   const hidden = body.slice(body.indexOf('<!-- premiumtv-report'));
   assert.equal(hidden.split('-->').length, 2, 'only the real closing marker remains');
+});
+
+test('a malformed URL still loses its fragment and query', async () => {
+  const worker = await load();
+  assert.doesNotMatch(worker.publicUrl('not a url?token=secret#frag'), /secret|#/);
+  assert.doesNotMatch(worker.feedIdentity('not a url?token=secret#frag'), /secret|#/);
 });
 
 test('the feed fingerprint ignores rotating query strings', async () => {
@@ -319,4 +345,6 @@ test('an unconfigured service says so instead of failing silently', async () => 
   assert.equal(response.status, 503);
   const health = await worker.default.fetch(new Request('https://reports.test/healthz'), {});
   assert.equal((await health.json()).configured, false);
+  const configured = await worker.default.fetch(new Request('https://reports.test/healthz'), { GITHUB_TOKEN: 't' });
+  assert.equal((await configured.json()).configured, true);
 });

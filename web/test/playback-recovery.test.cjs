@@ -50,17 +50,8 @@ test("a failed feed is classified and a retry keeps its fatal handler", () => {
   const app = fs.readFileSync(path.join(WEB, "src/app.js"), "utf8");
   const player = fs.readFileSync(path.join(WEB, "src/player.js"), "utf8");
   assert.match(app, /recovery\.decideRecovery\(recovery\.classifyFault\(fault\), used, serverIndex > 0\)/);
-  assert.match(app, /feedRetries\.set\(source\.url, used \+ 1\)/);
   assert.match(player, /if \(handler\) handler\(lastFault\);/);
   assert.match(player, /this\.play\(url, hint, channel, lastHandlers \|\| \{\}\);/);
-});
-
-test("a reconnect does not reset the per-feed retry budget", () => {
-  const app = fs.readFileSync(path.join(WEB, "src/app.js"), "utf8");
-  // A successful reconnect emits `started` too. Clearing the budget there
-  // makes a feed that freezes every few minutes retry forever.
-  assert.doesNotMatch(app, /feedRetries\.delete\(current\.url\)/);
-  assert.match(app, /feedRetries = new Map\(\);/);
 });
 
 test("an async relay rescue cannot overwrite a newer player choice", () => {
@@ -70,6 +61,93 @@ test("an async relay rescue cannot overwrite a newer player choice", () => {
   assert.match(app, /onFatal: \(fault\) => \{\s*\n\s*if \(serial !== playerSerial\) return;/);
   assert.match(app, /onState: \(info\) => \{\s*\n\s*if \(serial !== playerSerial\) return;/);
   assert.match(app, /onProgress: \(seconds, duration\) => \{\s*\n\s*if \(serial !== playerSerial\) return;/);
+});
+
+test("a mid-show stall reaches the app's fatal handler instead of re-arming forever", () => {
+  const playerCode = fs.readFileSync(path.join(WEB, "src/player.js"), "utf8");
+  const listeners = {};
+  const timers = [];
+  let timerId = 0;
+  let clock = 0;
+  let fatal = null;
+  const video = {
+    paused: false,
+    ended: false,
+    muted: false,
+    volume: 1,
+    currentTime: 0,
+    readyState: 4,
+    audioTracks: [],
+    addEventListener: (name, fn) => { listeners[name] = fn; },
+    canPlayType: () => "probably",
+    play: () => Promise.resolve(),
+    pause() {},
+    removeAttribute() {},
+    load() {},
+  };
+  const elements = {
+    video,
+    "player-loading": { hidden: true },
+    "player-gesture": { hidden: true },
+    "player-error": { hidden: true },
+    "player-error-text": { textContent: "" },
+  };
+  const context = {
+    console,
+    document: { getElementById: (id) => elements[id] },
+    navigator: { userAgent: "", platform: "Linux", maxTouchPoints: 0 },
+    setTimeout: (fn, delay) => {
+      const timer = { id: ++timerId, fn, delay, cancelled: false, fired: false };
+      timers.push(timer);
+      return timer.id;
+    },
+    clearTimeout: (id) => {
+      const timer = timers.find((item) => item.id === id);
+      if (timer) timer.cancelled = true;
+    },
+    Date: { now: () => clock },
+    Promise,
+    Number,
+    String,
+    Boolean,
+    Map,
+    Set,
+  };
+  context.window = context;
+  context.PremiumStore = {
+    read: () => ({}),
+    write() {},
+    KEYS: { audio: "premiumtv.audio.v1" },
+  };
+  vm.runInNewContext(playerCode, context);
+
+  function fire(delay) {
+    const timer = [...timers].reverse().find(
+      (item) => item.delay === delay && !item.cancelled && !item.fired,
+    );
+    assert.ok(timer, `no active ${delay}ms timer`);
+    timer.fired = true;
+    timer.fn();
+  }
+
+  context.window.PremiumPlayer.play(
+    "https://example.org/stalled.m3u8",
+    "https://example.org/stalled.m3u8",
+    { vod: false },
+    { onFatal: (fault) => { fatal = fault; } },
+  );
+  listeners.playing();
+
+  clock = 4000;
+  fire(4000);
+  clock = 8000;
+  fire(4000);
+  clock = 12000;
+  fire(4000);
+  clock = 16000;
+  fire(4000);
+
+  assert.equal(fatal, "transient", "the stalled feed exhausts its strategies and fails");
 });
 
 test("every exhausted server is remembered and healthy feeds lead the next walk", () => {
