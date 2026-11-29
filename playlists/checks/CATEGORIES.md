@@ -1,24 +1,24 @@
 # Category and guide audit
 
-- **Rebuilt:** 2026-11-29 02:45 UTC (2026-11-28 09:45 PM EST)
-- **Channels in the main playlist:** 18062
-- **Channels in the category files:** 18011 (groups smaller than 3 stay in the main playlist only)
-- **With guide data:** 4914 (27.3%)
+- **Rebuilt:** 2026-11-29 08:58 UTC (2026-11-29 03:58 AM EST)
+- **Channels in the main playlist:** 17994
+- **Channels in the category files:** 17945 (groups smaller than 3 stay in the main playlist only)
+- **With guide data:** 4839 (27.0%)
 - **Categories:** 132 groups (53 backup groups)
 
 ## Published category order
 
 | # | Category | Channels | With guide |
 |---|---|---:|---:|
-| 1 | Sports | 814 | 340 |
-| 2 | Sports Backups | 225 | 146 |
-| 3 | Lifestyle | 621 | 204 |
+| 1 | Sports | 748 | 270 |
+| 2 | Sports Backups | 224 | 146 |
+| 3 | Lifestyle | 619 | 206 |
 | 4 | Lifestyle Backups | 208 | 129 |
 | 5 | Fox Channels | 51 | 11 |
 | 6 | Fox Channels Backups | 12 | 12 |
 | 7 | CBS | 46 | 20 |
 | 8 | CBS Backups | 33 | 33 |
-| 9 | NBC | 87 | 34 |
+| 9 | NBC | 87 | 33 |
 | 10 | NBC Backups | 30 | 21 |
 | 11 | NBC Sports Channels | 7 | 6 |
 | 12 | NBC Sports Channels Backups | 4 | 4 |
@@ -28,62 +28,62 @@
 | 16 | PBS Backups | 21 | 11 |
 | 17 | Game Shows | 40 | 26 |
 | 18 | Game Shows Backups | 49 | 45 |
-| 19 | International | 2999 | 397 |
-| 20 | International Backups | 461 | 136 |
-| 21 | Music | 990 | 200 |
-| 22 | Music Backups | 206 | 119 |
-| 23 | News | 985 | 267 |
-| 24 | News Backups | 401 | 242 |
+| 19 | International | 3020 | 399 |
+| 20 | International Backups | 469 | 138 |
+| 21 | News | 987 | 264 |
+| 22 | News Backups | 399 | 239 |
+| 23 | Music | 984 | 201 |
+| 24 | Music Backups | 208 | 119 |
 | 25 | Movies | 958 | 237 |
 | 26 | Movies Backups | 260 | 164 |
-| 27 | Entertainment | 780 | 188 |
-| 28 | Entertainment Backups | 238 | 132 |
-| 29 | Religious | 621 | 67 |
-| 30 | Religious Backups | 74 | 23 |
-| 31 | United States | 552 | 255 |
-| 32 | United States Backups | 89 | 47 |
-| 33 | Europe | 408 | 69 |
+| 27 | Entertainment | 777 | 187 |
+| 28 | Entertainment Backups | 235 | 130 |
+| 29 | Religious | 622 | 67 |
+| 30 | Religious Backups | 72 | 22 |
+| 31 | United States | 553 | 255 |
+| 32 | United States Backups | 86 | 47 |
+| 33 | Europe | 408 | 71 |
 | 34 | Europe Backups | 7 | 3 |
 | 35 | Documentary | 406 | 125 |
 | 36 | Documentary Backups | 131 | 66 |
-| 37 | Canada | 347 | 27 |
-| 38 | Canada Backups | 69 | 11 |
-| 39 | Kids | 327 | 95 |
+| 37 | Canada | 350 | 25 |
+| 38 | Canada Backups | 71 | 11 |
+| 39 | Kids | 328 | 94 |
 | 40 | Kids Backups | 114 | 64 |
-| 41 | Asia | 291 | 68 |
+| 41 | Asia | 291 | 67 |
 | 42 | Asia Backups | 5 | 0 |
-| 43 | United Kingdom | 284 | 11 |
+| 43 | United Kingdom | 289 | 12 |
 | 44 | United Kingdom Backups | 43 | 7 |
-| 45 | Series | 262 | 66 |
+| 45 | Series | 260 | 66 |
 | 46 | Series Backups | 191 | 140 |
-| 47 | South America | 246 | 13 |
-| 48 | South America Backups | 6 | 0 |
-| 49 | India | 159 | 36 |
-| 50 | India Backups | 30 | 13 |
+| 47 | South America | 236 | 13 |
+| 48 | South America Backups | 5 | 0 |
+| 49 | India | 160 | 36 |
+| 50 | India Backups | 31 | 14 |
 | 51 | Australia | 156 | 4 |
-| 52 | North America | 152 | 5 |
+| 52 | North America | 150 | 5 |
 | 53 | North America Backups | 4 | 0 |
 | 54 | A&E Networks | 126 | 54 |
-| 55 | A&E Networks Backups | 83 | 45 |
+| 55 | A&E Networks Backups | 82 | 45 |
 | 56 | Education | 126 | 11 |
 | 57 | Education Backups | 15 | 2 |
 | 58 | Culture | 119 | 11 |
 | 59 | Culture Backups | 8 | 4 |
-| 60 | Comedy | 115 | 27 |
+| 60 | Comedy | 114 | 27 |
 | 61 | Comedy Backups | 58 | 30 |
 | 62 | NZ | 112 | 0 |
 | 63 | NZ Backups | 28 | 0 |
-| 64 | Legislative | 110 | 8 |
+| 64 | Legislative | 109 | 8 |
 | 65 | Legislative Backups | 4 | 1 |
-| 66 | Business | 77 | 21 |
+| 66 | Business | 76 | 20 |
 | 67 | Business Backups | 25 | 20 |
-| 68 | Andalucía | 52 | 0 |
+| 68 | Andalucía | 53 | 0 |
 | 69 | Andalucía Backups | 4 | 0 |
 | 70 | Classic TV | 51 | 15 |
 | 71 | Classic TV Backups | 27 | 24 |
-| 72 | Fast Tubi | 29 | 29 |
-| 73 | Family | 28 | 15 |
-| 74 | Family Backups | 7 | 5 |
+| 72 | Family | 29 | 15 |
+| 73 | Family Backups | 7 | 5 |
+| 74 | Fast Tubi | 29 | 29 |
 | 75 | Africa | 26 | 1 |
 | 76 | Cataluña | 24 | 0 |
 | 77 | En Español | 20 | 19 |
@@ -107,10 +107,10 @@
 | 95 | País Vasco | 9 | 0 |
 | 96 | Galicia | 8 | 1 |
 | 97 | Galicia Backups | 5 | 1 |
-| 98 | Religiosos | 8 | 1 |
-| 99 | Canarias | 7 | 0 |
-| 100 | Canarias Backups | 4 | 0 |
-| 101 | Infantiles | 7 | 0 |
+| 98 | Canarias | 7 | 0 |
+| 99 | Canarias Backups | 4 | 0 |
+| 100 | Infantiles | 7 | 0 |
+| 101 | Religiosos | 7 | 1 |
 | 102 | True Crime | 7 | 6 |
 | 103 | True Crime Backups | 7 | 5 |
 | 104 | Tv Celebrities | 7 | 3 |
@@ -132,7 +132,7 @@
 | 120 | Tv Paranormal | 4 | 0 |
 | 121 | Animals & Nature | 3 | 1 |
 | 122 | Eventuales | 3 | 0 |
-| 123 | Eventuales Backups | 6 | 0 |
+| 123 | Eventuales Backups | 4 | 0 |
 | 124 | Extremadura | 3 | 0 |
 | 125 | Global TV | 3 | 1 |
 | 126 | Int. África | 3 | 0 |
@@ -140,25 +140,24 @@
 | 128 | R. de Murcia | 3 | 0 |
 | 129 | Relax | 3 | 1 |
 | 130 | Romance | 3 | 0 |
-| 131 | Other | 453 | 9 |
+| 131 | Other | 447 | 9 |
 | 132 | Other Backups | 73 | 0 |
 
 ## Files rewritten
 
 | Playlist | Channels | Groups | Backups |
 |---|---:|---:|---:|
-| [`PremiumTV.m3u`](../PremiumTV.m3u) | 18062 | 168 | 3455 |
+| [`PremiumTV.m3u`](../PremiumTV.m3u) | 17994 | 167 | 3451 |
 | [`Priority_Channels.m3u`](../Priority_Channels.m3u) | 13 | 6 | 3 |
 
 ## Guide matching
 
 | Match | Channels |
 |---|---:|
-| already declared in the guide | 17987 (99.5%) |
-| matched on the base id (feed qualifier dropped) | 6 (0.0%) |
-| matched on the display name | 7 (0.0%) |
-| matched on a looser spelling of the name | 3 (0.0%) |
-| no guide entry (upstream publishes no schedule for it) | 72 (0.4%) |
+| already declared in the guide | 17892 (99.4%) |
+| matched on the base id (feed qualifier dropped) | 4 (0.0%) |
+| matched on the display name | 12 (0.1%) |
+| no guide entry (upstream publishes no schedule for it) | 99 (0.5%) |
 
 ## Channels with no schedule yet
 
@@ -172,13 +171,13 @@ just have nothing to show until an upstream guide picks them up:
 - 5Plus (1080p) (`5Plus.il@SD`)
 - A Sports (`premiumtv.pakistan.a_sports`)
 - ACI Sport TV SD (1080p) (`ACISportTV.it@SD`)
-- ACL Cornhole TV (1080p) (`ACLCornholeTV.us@SD`)
 - ADO TV (720p) (`ADOTV.bj@SD`)
 - Adventure Sports TV (`ITBC400005TF`)
 - Adventure Sports TV (1080p) (`AdventureSportsTV.us@SD`)
 - Africa 24 Sport (1080p) (`Africa24Sport.fr@SD`)
 - Al Iraqia Sport (720p) (`AlIraqiaSport.iq@SD`)
 - AntenaPlay Events (576p) [Not 24/7] (`AntenaPlayEvents.ro@SD`)
+- AntenaSport (`AntenaSport.ro@SD`)
 - Arena Sport 1 (`ArenaSport1.sk@SD`)
 - Arena Sport 2 (`ArenaSport2.sk@SD`)
 
