@@ -107,9 +107,11 @@ class PlayerKeyTests(unittest.TestCase):
         self.assertIn("NativeKey.KEYCODE_NUMPAD_ENTER", self.player)
         self.assertIn("tuneToChannelNumber(numberEntry)", self.player)
         self.assertIn("if (navigationKey) numberEntry = \"\"", self.player)
-        # Back cancels half-typed digits before it closes anything.
-        back = self.player.split("BackHandler(enabled = true) {", 1)[1]
+        # Back cancels half-typed digits before it closes anything, on both
+        # paths that can deliver it.
+        back = self.player.split("fun handleBack() {", 1)[1].split("\n    }", 1)[0]
         self.assertLess(back.index("numberEntry.isNotBlank()"), back.index("onMinimize()"))
+        self.assertIn("BackHandler(enabled = true) { handleBack() }", self.player)
 
     def test_the_card_confirms_a_change_and_failures_do_not_claim_one(self):
         self.assertIn('"No channel ${entered.trim()}"', self.player)

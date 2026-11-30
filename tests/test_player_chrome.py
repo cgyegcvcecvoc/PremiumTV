@@ -70,6 +70,25 @@ class SingleControlLayerTests(unittest.TestCase):
         self.assertIn("if (infoVisible) {", body)
         self.assertIn("if (errorMessage != null) {", body)
 
+    def test_back_is_handled_on_the_key_path_before_focus_can_spend_it(self):
+        # On Android TV the focused control takes the Back key first and Compose
+        # clears that focus with it, so a lone BackHandler made the viewer press
+        # Back twice - once to drop the focus off ⓘ Info, once to tuck the
+        # picture. The player now takes Back in its own preview handler and
+        # consumes both halves, so the ladder runs once, from the key path.
+        handler = self.player.split(".onPreviewKeyEvent { event ->", 1)[1]
+        handler = handler.split("if (event.type == KeyEventType.KeyDown) recallInfo()", 1)[0]
+        self.assertIn("native.keyCode == NativeKey.KEYCODE_BACK", handler)
+        self.assertLess(handler.index("NativeKey.KEYCODE_BACK"),
+                        handler.index("if (!expanded) return@onPreviewKeyEvent false"))
+        self.assertIn("if (event.type == KeyEventType.KeyUp) handleBack()", handler)
+        self.assertIn("return@onPreviewKeyEvent true", handler)
+        # The dispatcher keeps the ladder for a Back that is not a key event.
+        self.assertIn("BackHandler(enabled = true) { handleBack() }", self.player)
+        # One ladder, not two copies of it.
+        self.assertEqual(self.player.count("fun handleBack() {"), 1)
+        self.assertEqual(self.player.count("else if (expanded) onMinimize() else onClose()"), 1)
+
     def test_back_stays_discoverable_in_the_card(self):
         card = self.player.split("private fun ChannelInfoCard(", 1)[1]
         self.assertIn(

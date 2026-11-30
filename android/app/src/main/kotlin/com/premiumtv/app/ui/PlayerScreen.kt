@@ -721,12 +721,22 @@ fun PlayerScreen(
     // without a handler for it, Back left the app. Half-typed channel numbers
     // are cancelled first, so Back never closes a player the viewer was only
     // trying to type into.
-    BackHandler(enabled = true) {
+    fun handleBack() {
         if (numberEntry.isNotBlank()) {
             numberEntry = ""
             tuneMessage = null
         } else if (expanded) onMinimize() else onClose()
     }
+
+    // Two ways in, one ladder. The dispatcher below is the system's path: a
+    // gesture, or a Back that arrives while none of the player's controls has
+    // focus. The key path in the player's own preview handler is the one a
+    // viewer actually uses, because on Android TV a focused control takes the
+    // Back key first and Compose spends that press clearing its focus: with a
+    // button focused, the first press only dropped the focus and the picture
+    // stayed full screen, and the second press tucked it. The emulator gate
+    // caught exactly that after the ⓘ Info OK.
+    BackHandler(enabled = true) { handleBack() }
 
     val activeAudioLabel = boundAudioTracks.firstOrNull { it.candidate.selected }?.candidate?.label
         ?: boundAudioTracks.firstOrNull()?.candidate?.label
@@ -747,12 +757,21 @@ fun PlayerScreen(
             .focusRequester(playerFocus)
             .focusable()
             // Any key press recalls the overlay, and the key still reaches the
-            // control it was meant for (false = not consumed) - except the
-            // channel keys and the number pad, which are the player's own and
-            // are consumed so they cannot also click a focused button.
+            // control it was meant for (false = not consumed) - except Back,
+            // the channel keys and the number pad, which are the player's own
+            // and are consumed so they cannot also click a focused button.
             .onPreviewKeyEvent { event ->
-                if (!expanded) return@onPreviewKeyEvent false
                 val native = event.nativeKeyEvent
+                // Back is taken here, before the focus system can spend the
+                // press on clearing the focused control's focus (which left a
+                // remote's first Back doing nothing at all). Consuming both
+                // halves also keeps the dispatcher's BackHandler from running
+                // the same ladder a second time.
+                if (native.keyCode == NativeKey.KEYCODE_BACK) {
+                    if (event.type == KeyEventType.KeyUp) handleBack()
+                    return@onPreviewKeyEvent true
+                }
+                if (!expanded) return@onPreviewKeyEvent false
                 val down = native.action == NativeKey.ACTION_DOWN
                 if (event.type == KeyEventType.KeyDown) recallInfo()
                 if (down) {
