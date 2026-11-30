@@ -222,11 +222,16 @@ class DockBackTests(unittest.TestCase):
 
     def test_back_is_retried_and_may_land_straight_in_the_browser(self):
         # The card check leaves a control focused and the feed is switching
-        # servers, so a single lost Back must not fail the whole walk.
+        # servers, so a single lost Back must not fail the whole walk - but the
+        # gate has to say whether the app saw the key at all, because a key the
+        # app never received is the emulator's input, not a player defect.
         gate = GATE_PATH.read_text(encoding="utf-8")
         body = gate.split("def exercise_player_transitions(meta, context):", 1)[1]
         body = body.split("\ndef ", 1)[0]
-        self.assertIn("for attempt in range(2):", body)
+        self.assertIn("the frame right after Back", body)
+        self.assertIn("the app saw the ", body)
+        self.assertIn("key (the card was recalled)", body)
+        self.assertIn("wait_alive(picture_down", body)
         self.assertIn("browser_back", body)
         self.assertIn("side_card_marker(texts_of(nodes), nodes)", body)
 

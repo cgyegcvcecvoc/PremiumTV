@@ -896,19 +896,21 @@ def exercise_player_transitions(meta, context):
 
     # Back tucks the big screen into the dock again, and Back in the dock closes
     # the panel and hands the browser back. The dock's own hint promises that;
-    # with nothing listening for the key it used to leave the app instead. The
-    # card check just left a control focused and the feed is changing servers,
-    # so one lost press is retried before the walk gives up on the key.
-    for attempt in range(2):
+    # with nothing listening for the key it used to leave the app instead.
+    key("KEYCODE_BACK")
+    # One frame right after the press answers "did the app see this key at all?".
+    # Every remote key recalls the card, so a card that came back means Compose
+    # got the Back and the player's dismiss ladder did not run, while a frame
+    # with no card means the press never reached the app: an app defect or the
+    # emulator's input, and the two need different fixes.
+    _, probe_nodes = require_ui(f"the frame right after Back ({context})")
+    probe_texts = texts_of(probe_nodes)
+    if not picture_down(probe_texts, probe_nodes):
+        recalled = bool(channel_card_marker(probe_texts, probe_nodes))
+        progress(f"the first Back left the picture up ({context}); the app saw the "
+                 f"key (the card was recalled): {recalled}; pressing it again")
         key("KEYCODE_BACK")
-        if poll_ui(picture_down, 20, f"Back tucking the picture ({context})"):
-            break
-        if attempt == 0:
-            progress(f"the first Back did not take on the big screen ({context}); "
-                     "pressing it again")
-    else:
-        diagnose(f"Back did not tuck the picture into the dock or close it ({context})")
-        raise RuntimeError("Back did not tuck the picture")
+        wait_alive(picture_down, f"Back tucking the picture ({context})")
 
     _, nodes = require_ui(f"the picture after Back ({context})")
     if side_card_marker(texts_of(nodes), nodes):
