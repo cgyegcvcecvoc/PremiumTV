@@ -85,6 +85,7 @@ class ChannelCardGateTests(unittest.TestCase):
                                  side_effect=[("", nodes) for nodes in dumps])
 
     def test_ok_on_the_info_button_shows_the_card_and_it_hides_again(self):
+        # initial card, just before the OK, right after it, and the margin frame
         with self.device(PLAYING, WITH_CARD, WITH_CARD, WITH_CARD):
             self.gate.exercise_channel_card("channel 'ACC'")
 
@@ -124,18 +125,39 @@ class ChannelCardGateTests(unittest.TestCase):
         self.assertTrue(any("did not restart" in line for line in self.diagnosed),
                         self.diagnosed)
 
-    def test_a_slow_frame_after_the_ok_is_not_read_as_an_expired_clock(self):
-        # uiautomator can spend most of the card's ten seconds serialising one
-        # frame, so a frame that finishes after the window cannot judge it: the
-        # frame that already saw the card eight seconds after the OK is the
-        # evidence, and the run must not go red over the emulator's latency.
-        clock = iter([100.0, 108.0, 120.0])  # OK, card seen, late frame
+    def test_a_frame_that_already_saw_the_card_late_is_the_proof(self):
+        # A single uiautomator dump can take most of the card's ten seconds on
+        # this emulator, so the frame after the OK can be the proof that the
+        # clock restarted: no second frame and no extra wait are needed.
+        clock = iter([100.0, 108.0])  # the OK, then the card eight seconds later
+        with mock.patch.object(self.gate.time, "monotonic", side_effect=clock):
+            with self.device(PLAYING, WITH_CARD, WITH_CARD):
+                self.gate.exercise_channel_card("channel 'ACC'")
+        self.assertEqual(self.diagnosed, [])
+        self.assertNotIn(self.gate.CARD_RESTART_MARGIN_SECONDS, self.sleeps)
+        self.assertTrue(any(line.startswith("CARD PASS") for line in self.progress))
+
+    def test_a_quick_frame_then_a_gone_card_inside_the_window_fails_the_gate(self):
+        # The frame after the OK came back too fast to prove the restart, and
+        # the next frame found no card while the window was still open: the
+        # recall did not restart the clock.
+        clock = iter([100.0, 101.0, 106.0])
+        with mock.patch.object(self.gate.time, "monotonic", side_effect=clock):
+            with self.device(PLAYING, WITH_CARD, WITH_CARD, PLAYING):
+                with self.assertRaises(RuntimeError):
+                    self.gate.exercise_channel_card("channel 'ACC'")
+        self.assertTrue(any("did not restart" in line for line in self.diagnosed),
+                        self.diagnosed)
+
+    def test_a_frame_that_only_finished_after_the_window_cannot_convict(self):
+        # uiautomator can spend the whole ten seconds serialising one frame, and
+        # a late frame that finds no card cannot tell the restarted clock from
+        # the old one - so it is not evidence and the run is not made red.
+        clock = iter([100.0, 101.0, 118.0])
         with mock.patch.object(self.gate.time, "monotonic", side_effect=clock):
             with self.device(PLAYING, WITH_CARD, WITH_CARD, PLAYING):
                 self.gate.exercise_channel_card("channel 'ACC'")
         self.assertEqual(self.diagnosed, [])
-        self.assertTrue(any("past the card's window" in line for line in self.progress),
-                        self.progress)
         self.assertTrue(any(line.startswith("CARD PASS") for line in self.progress))
 
     def test_up_is_tried_before_down_when_the_row_does_not_take_the_focus(self):
@@ -161,6 +183,17 @@ class ChannelCardGateTests(unittest.TestCase):
         self.assertEqual(self.presses, [])
         self.assertEqual(self.polled, [])
         self.assertTrue(any("skipped" in line for line in self.progress))
+
+    def test_a_feed_that_dies_before_the_card_hides_skips_instead_of_failing(self):
+        # The error card pins the channel card on purpose, so a stream that dies
+        # on its own during the first ten seconds is not a card that lost its
+        # clock; the walk must say so rather than go red.
+        with mock.patch.object(self.gate, "poll_ui", return_value="dead"):
+            with self.device(PLAYING):
+                self.gate.exercise_channel_card("channel 'ACC'")
+        self.assertEqual(self.presses, [])
+        self.assertTrue(any("failed before the card hid" in line for line in self.progress),
+                        self.progress)
 
     def test_a_feed_that_dies_mid_check_skips_instead_of_failing(self):
         # The error card pins the channel card on purpose, so a dead feed is not
@@ -212,6 +245,14 @@ class TransportWalkTests(unittest.TestCase):
 
 
 class DockBackTests(unittest.TestCase):
+    def test_the_guide_closes_the_dock_with_the_shared_step(self):
+        # One place presses Back to close the dock, so the guide's Back and the
+        # player walk's cannot drift apart on it.
+        guide = GATE_PATH.read_text(encoding="utf-8").split(
+            "def check_guide(meta, names):", 1)[1].split("\ndef ", 1)[0]
+        self.assertIn('press_back_until_dock_closed("the guide")', guide)
+        self.assertNotIn("wait_for(dock_closed", guide)
+
     def test_the_glyph_only_dock_still_counts(self):
         # A stream that ran out of servers shrinks the dock's grow button to
         # the bare glyph; the picture is still docked and Back still climbs.
@@ -220,20 +261,52 @@ class DockBackTests(unittest.TestCase):
         self.assertTrue(gate.side_card_marker(["⤢ Big screen"], []))
         self.assertIsNone(gate.side_card_marker(["3899 channels"], []))
 
-    def test_back_is_retried_and_may_land_straight_in_the_browser(self):
-        # The card check leaves a control focused and the feed is switching
-        # servers, so a single lost Back must not fail the whole walk - but the
-        # gate has to say whether the app saw the key at all, because a key the
-        # app never received is the emulator's input, not a player defect.
-        gate = GATE_PATH.read_text(encoding="utf-8")
-        body = gate.split("def exercise_player_transitions(meta, context):", 1)[1]
-        body = body.split("\ndef ", 1)[0]
-        self.assertIn("the frame right after Back", body)
-        self.assertIn("the app saw the ", body)
-        self.assertIn("key (the card was recalled)", body)
-        self.assertIn("wait_alive(picture_down", body)
-        self.assertIn("browser_back", body)
-        self.assertIn("side_card_marker(texts_of(nodes), nodes)", body)
+class TuckBackTests(unittest.TestCase):
+    """One Back press tucks the picture; a press that leaves it up fails."""
+
+    def setUp(self):
+        self.gate = load_gate()
+        self.presses: list[str] = []
+        self.diagnosed: list[str] = []
+
+        def press(code, times=1):
+            self.presses.extend([code] * times)
+
+        patches = [
+            mock.patch.object(self.gate, "key", side_effect=press),
+            mock.patch.object(self.gate, "diagnose", side_effect=self.diagnosed.append),
+            mock.patch.object(self.gate, "progress", side_effect=lambda line: None),
+            mock.patch.object(self.gate, "process_alive", return_value=True),
+        ]
+        for patch in patches:
+            patch.start()
+            self.addCleanup(patch.stop)
+
+    def test_one_back_press_tucks_the_picture(self):
+        with mock.patch.object(self.gate, "poll_ui", return_value="⤢ Big screen"):
+            self.gate.tuck_picture_back("channel 'ACC'")
+        self.assertEqual(self.presses, ["KEYCODE_BACK"])
+        self.assertEqual(self.diagnosed, [])
+
+    def test_a_back_that_leaves_the_picture_up_fails_without_a_retry(self):
+        # The second press is the one that worked while the defect shipped, so a
+        # retry here would have let that regression pass; one press must be
+        # enough and a press that is not is red.
+        with mock.patch.object(self.gate, "poll_ui", return_value=None), \
+                mock.patch.object(self.gate, "require_ui", return_value=("", PLAYING)):
+            with self.assertRaises(RuntimeError):
+                self.gate.tuck_picture_back("channel 'ACC'")
+        self.assertEqual(self.presses, ["KEYCODE_BACK"])
+        self.assertTrue(any("does not press Back twice" in line for line in self.diagnosed),
+                        self.diagnosed)
+
+    def test_a_crash_on_the_back_press_is_reported_as_a_crash(self):
+        with mock.patch.object(self.gate, "poll_ui", return_value=None), \
+                mock.patch.object(self.gate, "process_alive", return_value=False):
+            with self.assertRaises(RuntimeError):
+                self.gate.tuck_picture_back("channel 'ACC'")
+        self.assertTrue(any("died on the Back" in line for line in self.diagnosed),
+                        self.diagnosed)
 
 
 class GateWiringTests(unittest.TestCase):
@@ -242,6 +315,7 @@ class GateWiringTests(unittest.TestCase):
         walk = gate.split("def exercise_player_transitions(meta, context):", 1)[1]
         body = walk.split("\ndef ", 1)[0]
         self.assertIn("exercise_channel_card(context)", body)
+        self.assertIn("tuck_picture_back(context)", body)
         self.assertLess(body.index("exercise_channel_card(context)"),
                         body.index("tucking it back"))
         card = gate.split("def exercise_channel_card(", 1)[1].split("\ndef ", 1)[0]

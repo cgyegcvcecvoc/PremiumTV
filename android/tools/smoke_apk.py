@@ -32,6 +32,11 @@ how the 1.0.8/1.0.8.1 crash-on-watch shipped with every check green; if the
 process dies anywhere in this stretch, the crash buffer lands in
 build-out/smoke-log.txt with the stack trace.
 
+The run ends on the browser's own Back: with a category open and a channel card
+focused by the remote, one press must clear the category. It is the same
+focused-press rule the player's Back follows, so a regression there cannot pass
+while the player's ladder still works.
+
 On failure the logcat tail and the last UI dump are written to
 build-out/smoke-log.txt. Actions logs live behind a host some sandboxes cannot
 reach, and for branch builds build-out/ is committed back to the branch, which
@@ -331,10 +336,6 @@ LOCAL_PROMPT_TITLES = {"WHERE DO YOU WATCH FROM?", "LOCAL CHANNELS"}
 # the gate.
 DEFAULT_DISMISS_LABELS = {"Not now", "Later", "Remind me next time", "Dismiss"}
 _notice_seen = False
-# Counted so the player walk can tell a Back press the popup stole (the dialog
-# window takes the key before the dock's handler sees it) from a dock that
-# genuinely ignores Back.
-_notice_dismissals = 0
 
 
 def notice_dismiss_labels():
@@ -389,7 +390,7 @@ def dismiss_update_notice(texts, nodes):
     the emulator's key event can land before the dialog window takes focus, and
     the dialog then simply stays up.
     """
-    global _notice_seen, _notice_dismissals
+    global _notice_seen
     if not any(text.strip().upper() in NOTICE_EYEBROWS for text in texts):
         return False
     if not _notice_seen:
@@ -412,7 +413,6 @@ def dismiss_update_notice(texts, nodes):
     else:
         key("KEYCODE_BACK")  # the remote's own dismissal
     time.sleep(1.5)
-    _notice_dismissals += 1
     return True
 
 
@@ -464,8 +464,7 @@ def check_guide(meta, names):
     key("KEYCODE_DPAD_CENTER")
     wait_alive(side_card_marker, "the side player after OK in the guide")
     wait_for(grid, "the guide still on screen beside the side player")
-    key("KEYCODE_BACK")
-    wait_for(dock_closed, "the side player to close on Back")
+    press_back_until_dock_closed("the guide")
     wait_for(grid, "the guide again after Back from the side player")
     close_side_player()
     progress("GUIDE PASS (player): OK opened the docked channel and Back closed it")
@@ -475,6 +474,13 @@ def check_guide(meta, names):
 # after a channel is tapped. Far shorter than the guide deadline: the player
 # screen composes immediately, and on a crash the dead process is the answer.
 PLAYER_DEADLINE_SECONDS = 90
+# How long the big screen may take to tuck into the dock after Back. It is one
+# recomposition; the extra room is for this emulator's slow uiautomator frames.
+BACK_TUCK_SECONDS = 15
+# How long the browser may take to answer a key: opening a category or clearing
+# it is one recomposition, but one uiautomator dump can take most of this long,
+# so the wait leaves room for two frames plus the dock composing over it.
+BROWSER_KEY_SECONDS = 20
 
 
 def process_alive():
@@ -604,6 +610,8 @@ def big_screen_marker(texts, nodes):
 # that window, so the check proves the recall restarted the clock instead of the
 # card just happening to still be inside its first ten seconds.
 CARD_HIDE_SECONDS = 10
+# A frame that still shows the card this long after the OK proves the recall
+# restarted the clock: the old one had about two seconds left when the OK came.
 CARD_RESTART_MARGIN_SECONDS = 4
 CARD_BUTTON = "ⓘ Info"
 # The card's last line. Nothing else in the app draws it, so its presence is
@@ -684,25 +692,60 @@ def tap_tab(label):
 
 
 def press_back_until_dock_closed(context):
-    """Close the docked panel with Back, allowing for one stolen press.
+    """Close the docked panel with one Back, the key its own hint promises.
 
-    The dock's own hint promises that Back closes it. The only thing that may
-    legitimately take that press first is the update popup: it is a dialog
-    window, so it consumes the key before the panel's handler sees it. 1.1.2 no
-    longer shows one over a playing channel (AppRoot), but a popup that was
-    already up - or a build that predates the fix - would otherwise look like a
-    dock that ignores Back, which is exactly the failure this gate has to
-    report honestly. So: one press, a short quiet wait, and a second press only
-    when the popup was seen taking the key in between.
+    The old second press, for the update popup stealing the key, could never
+    happen: the popup is a dialog window that no longer appears over a playing
+    channel (AppRoot), and nothing dismissed one between the press and the
+    wait. One press lets the wait report a dock that ignores Back.
     """
     key("KEYCODE_BACK")
-    stolen_at = _notice_dismissals
-    if poll_ui(dock_closed, 15):
-        return
-    if _notice_dismissals > stolen_at:
-        progress(f"the update popup took the Back press ({context}); pressing again")
-        key("KEYCODE_BACK")
     wait_alive(dock_closed, f"the closed side player ({context})")
+
+
+def browser_status(texts):
+    """Any "<n> channels" header, not the bundled count.
+
+    The app may have refreshed its library from the live feed while the player
+    was up (the emulator has internet), and the newer count is just as much "the
+    browser" as the baked one.
+    """
+    return any(re.search(r"\b\d+ channels\b", text) for text in texts)
+
+
+def browser_back(texts, nodes):
+    """The browser is back: a channel count, and no docked panel over it."""
+    return browser_status(texts) and not side_card_marker(texts, nodes)
+
+
+def picture_left(texts, nodes):
+    """The big screen has given way to the dock or to the browser behind it."""
+    return side_card_marker(texts, nodes) or browser_status(texts)
+
+
+def tuck_picture_back(context):
+    """Back must tuck the big screen on the first press - the gate never retries.
+
+    1.1.31's player takes Back on its own key path (PlayerScreen), so a focused
+    control cannot spend the press clearing its focus. The gate used to press
+    again when the picture stayed up, which is exactly how a regression of that
+    defect would pass: the second press was the one that worked. A press that
+    leaves the picture up is a failure now, and says so.
+    """
+    key("KEYCODE_BACK")
+    if poll_ui(picture_left, BACK_TUCK_SECONDS, f"the tuck after one Back ({context})"):
+        return
+    if not process_alive():
+        diagnose(f"the app died on the Back that should have tucked the picture ({context})")
+        raise RuntimeError("app process died on Back")
+    _, nodes = require_ui(f"the picture still up after one Back ({context})")
+    texts = texts_of(nodes)
+    diagnose(f"one Back press left the picture up ({context}): the full-screen player "
+             f"is still there {BACK_TUCK_SECONDS} seconds later, so the press did not "
+             f"run the player's Back ladder. The gate does not press Back twice - the "
+             f"second press is the one that worked when this shipped - so this is a "
+             f"failure. Texts: {sorted(set(texts))[:40]}")
+    raise RuntimeError("one Back press did not tuck the picture")
 
 
 def exercise_channel_card(context):
@@ -725,16 +768,23 @@ def exercise_channel_card(context):
     def skip(reason):
         progress(f"channel card check skipped ({context}): {reason}")
 
+    def hidden(texts, nodes):
+        return None if channel_card_marker(texts, nodes) else texts
+
+    def hidden_or_dead(texts, nodes):
+        return "dead" if dead(texts) else hidden(texts, nodes)
+
     _, nodes = require_ui(f"the channel card on the big screen ({context})")
     texts = texts_of(nodes)
     if dead(texts):
         skip("the stream is on its error card")
         return
 
-    def hidden(texts, nodes):
-        return None if channel_card_marker(texts, nodes) else texts
-
-    if not poll_ui(hidden, CARD_HIDE_SECONDS + 8, "the card auto-hiding"):
+    outcome = poll_ui(hidden_or_dead, CARD_HIDE_SECONDS + 8, "the card auto-hiding")
+    if outcome == "dead":
+        skip("the stream failed before the card hid")
+        return
+    if not outcome:
         diagnose(f"the channel card was still up {CARD_HIDE_SECONDS + 8} seconds after "
                  f"the channel opened ({context}). Texts: {sorted(set(texts))[:40]}")
         raise RuntimeError("the channel card never hid on its own")
@@ -784,32 +834,26 @@ def exercise_channel_card(context):
     progress(f"'ⓘ Info' showed the card with the remote's OK ({context})")
 
     # The card must outlive the old clock: 1.1.29 hid it at once when a key
-    # pressed near the end of its ten seconds recalled it. uiautomator can take
-    # most of those ten seconds to serialise a frame on this emulator, so a late
-    # frame cannot tell a restarted clock from an expired one - the frame above,
-    # which already saw the card this long after the OK, is what proves it.
-    time.sleep(CARD_RESTART_MARGIN_SECONDS)
-    _, nodes = require_ui(f"the recalled card a few seconds later ({context})")
-    later = texts_of(nodes)
-    observed_at = time.monotonic()
-    if dead(later):
-        skip("the stream failed inside the card's ten seconds")
-        return
-    if not channel_card_marker(later, nodes):
-        if recalled_at - pressed_at >= CARD_HIDE_SECONDS / 2:
-            progress(f"the frame {CARD_RESTART_MARGIN_SECONDS}s after the OK finished "
-                     f"{observed_at - pressed_at:.0f}s after it, past the card's window; "
-                     f"the card was already up {recalled_at - pressed_at:.0f}s after "
-                     f"the OK ({context})")
-        else:
-            diagnose(f"the recalled channel card was gone {CARD_RESTART_MARGIN_SECONDS} "
-                     f"seconds after the OK press ({context}): the recall did not restart "
-                     f"its {CARD_HIDE_SECONDS} seconds")
+    # pressed near the end of its ten seconds recalled it. A frame that still
+    # saw the card CARD_RESTART_MARGIN_SECONDS after the OK proves the restart,
+    # and one uiautomator dump can take most of the ten seconds here, so that
+    # frame is often proof by itself; ask again only when it came back too
+    # quickly, and never convict the app on a frame that only finished after
+    # the window had run out.
+    if recalled_at - pressed_at < CARD_RESTART_MARGIN_SECONDS:
+        time.sleep(CARD_RESTART_MARGIN_SECONDS)
+        _, nodes = require_ui(f"the recalled card a few seconds later ({context})")
+        later = texts_of(nodes)
+        if dead(later):
+            skip("the stream failed inside the card's ten seconds")
+            return
+        gone_at = time.monotonic()
+        if not channel_card_marker(later, nodes) and gone_at - pressed_at < CARD_HIDE_SECONDS:
+            diagnose(f"the recalled channel card was gone {gone_at - pressed_at:.0f}s "
+                     f"after the OK press ({context}): the recall did not restart its "
+                     f"{CARD_HIDE_SECONDS} seconds")
             raise RuntimeError("the recalled channel card did not get its full ten seconds")
     screenshot("android-player-info.png")
-
-    def hidden_or_dead(texts, nodes):
-        return "dead" if dead(texts) else hidden(texts, nodes)
 
     outcome = poll_ui(hidden_or_dead, CARD_HIDE_SECONDS + 8, "the recalled card hiding again")
     if outcome == "dead":
@@ -883,34 +927,10 @@ def exercise_player_transitions(meta, context):
     exercise_channel_card(context)
     progress(f"big screen composed ({context}); tucking it back")
 
-    def browser_back(texts, nodes):
-        # Any "<n> channels" header, not the bundled count: the app may have
-        # refreshed its library from the live feed while the player was up
-        # (the emulator has internet), and the newer count is just as much
-        # "the browser is back" as the baked one.
-        return any(re.search(r"\b\d+ channels\b", text) for text in texts) \
-            and not side_card_marker(texts, nodes)
-
-    def picture_down(texts, nodes):
-        return side_card_marker(texts, nodes) or browser_back(texts, nodes)
-
     # Back tucks the big screen into the dock again, and Back in the dock closes
     # the panel and hands the browser back. The dock's own hint promises that;
     # with nothing listening for the key it used to leave the app instead.
-    key("KEYCODE_BACK")
-    # One frame right after the press answers "did the app see this key at all?".
-    # Every remote key recalls the card, so a card that came back means Compose
-    # got the Back and the player's dismiss ladder did not run, while a frame
-    # with no card means the press never reached the app: an app defect or the
-    # emulator's input, and the two need different fixes.
-    _, probe_nodes = require_ui(f"the frame right after Back ({context})")
-    probe_texts = texts_of(probe_nodes)
-    if not picture_down(probe_texts, probe_nodes):
-        recalled = bool(channel_card_marker(probe_texts, probe_nodes))
-        progress(f"the first Back left the picture up ({context}); the app saw the "
-                 f"key (the card was recalled): {recalled}; pressing it again")
-        key("KEYCODE_BACK")
-        wait_alive(picture_down, f"Back tucking the picture ({context})")
+    tuck_picture_back(context)
 
     _, nodes = require_ui(f"the picture after Back ({context})")
     if side_card_marker(texts_of(nodes), nodes):
@@ -924,6 +944,89 @@ def exercise_player_transitions(meta, context):
     if not process_alive():
         diagnose(f"the app died on the way back from the player ({context})")
         raise RuntimeError("app process died leaving the player")
+
+
+def category_open_marker(texts, nodes):
+    """A category is open in the pane: its 'back to all categories' chip."""
+    return next((text for text in texts if text == "◀ All categories"), None)
+
+
+def category_landing(texts, nodes):
+    """The category landing page: the rail, with no category open beside it."""
+    if category_open_marker(texts, nodes):
+        return None
+    return next((text for text in texts if text == "CATEGORIES"), None)
+
+
+def exercise_browser_back(context):
+    """One Back press clears the open category, from a focused channel card.
+
+    The browser's Back is a BackHandler plus a key-path branch (HomeScreen), for
+    the same reason as the player's: on Android TV a focused control can spend
+    the press clearing its focus. Only a real key with a control focused reaches
+    that branch, so this opens a category, walks the D-pad onto a card and
+    presses Back once. It never presses twice - the second press is the one that
+    worked while the defect shipped.
+
+    uiautomator cannot report Compose focus, so the walk is proved by its
+    effect: OK on the focused card opens it in the docked player, which is the
+    only thing a card does. The dock is then closed with its own button, a tap
+    that leaves the browser's focus alone, so the Back below is the only one
+    after the card took it.
+    """
+    tap_tab("Channels")
+
+    # The cold launch leaves "All channels" open, so this is usually a check.
+    if not poll_ui(category_open_marker, BROWSER_KEY_SECONDS, f"the open category ({context})"):
+        _, nodes = require_ui(f"the category landing page ({context})")
+        if not tap_text(nodes, lambda text: text == "All channels", "All channels"):
+            diagnose(f"the Channels tab showed neither an open category nor its 'All channels' "
+                     f"row ({context}). Texts: {sorted(set(texts_of(nodes)))[:40]}")
+            raise RuntimeError("could not select a category")
+        wait_alive(category_open_marker, f"the opened category ({context})")
+
+    # Tabs -> search -> the pane's two chips -> the grid. One extra stop covers a
+    # walk that began a row higher; OK on the sort chip only cycles the sort, so
+    # a first press that stopped short costs nothing.
+    key("KEYCODE_DPAD_DOWN", 4)
+    key("KEYCODE_DPAD_CENTER")
+    if not poll_ui(side_card_marker, BROWSER_KEY_SECONDS, f"the card the walk focused ({context})"):
+        key("KEYCODE_DPAD_DOWN")
+        key("KEYCODE_DPAD_CENTER")
+        if not poll_ui(side_card_marker, BROWSER_KEY_SECONDS,
+                       f"the card the walk focused ({context})"):
+            _, nodes = require_ui(f"the browser after the D-pad walk ({context})")
+            diagnose(f"the remote's D-pad walk never opened a channel card ({context}), so the "
+                     f"browser's Back could not be tried from a focused card. The dock's marker "
+                     f"was never seen after OK. Texts: {sorted(set(texts_of(nodes)))[:40]}")
+            raise RuntimeError("could not focus a channel card with the remote")
+    progress(f"remote focus reached a channel card ({context})")
+
+    # Leave the dock by its own button: a tap does not move Compose focus, so the
+    # card keeps it and the Back below is the one a viewer's press makes.
+    close_side_player()
+
+    def open_category_in_browser(texts, nodes):
+        return category_open_marker(texts, nodes) and browser_back(texts, nodes)
+
+    wait_alive(open_category_in_browser,
+               f"the open category on the browser after the dock ({context})")
+
+    key("KEYCODE_BACK")
+    if not poll_ui(category_landing, BROWSER_KEY_SECONDS,
+                   f"the category clearing on one Back ({context})"):
+        if not process_alive():
+            diagnose(f"the app died on the Back that should have cleared the category ({context})")
+            raise RuntimeError("app process died on Back")
+        _, nodes = require_ui(f"the category still open after one Back ({context})")
+        diagnose(f"one Back press left the category open ({context}): its '◀ All categories' "
+                 f"chip is still on screen {BROWSER_KEY_SECONDS} seconds later, so the press "
+                 f"did not run the browser's Back ladder. The gate does not press Back twice - "
+                 f"the second press is the one that worked while this shipped. "
+                 f"Texts: {sorted(set(texts_of(nodes)))[:40]}")
+        raise RuntimeError("one Back press did not clear the category")
+    progress(f"BROWSER BACK PASS: one Back press cleared the category from a focused card "
+             f"({context})")
 
 
 def check_player(meta, channels):
@@ -1066,6 +1169,7 @@ def main(argv=None):
                         check_guide(meta, names)
                         check_player(meta, channels)
                         check_live_event(meta, channels)
+                        exercise_browser_back("the Channels tab")
                     except Exception as error:  # noqa: BLE001 - always leave a diagnosable log
                         import traceback
                         # A gate failure writes a fresh smoke-log via diagnose();
