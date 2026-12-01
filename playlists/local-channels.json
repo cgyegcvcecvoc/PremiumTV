@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generated_utc": "2026-11-29T14:41:07Z",
+  "generated_utc": "2026-12-01T23:05:34Z",
   "source": "playlists/live/USA.m3u",
   "reference": [
     "data/local-markets/us-tv-markets.csv",
@@ -184,9 +184,7 @@
           "chno": "",
           "logo": "https://i.imgur.com/pvXZ8DX.png",
           "url": "https://amg01438-amg01438c3-vizio-us-10813.playouts.now.amagi.tv/playlist.m3u8",
-          "backup_urls": [
-            "https://aegis-cloudfront-1.tubi.video/a53514a7-f2aa-4d34-802e-c2b5594fc0d7/playlist.m3u8"
-          ]
+          "backup_urls": []
         },
         {
           "callsign": "KOLD",
@@ -290,6 +288,27 @@
           "backup_urls": [
             "https://amg00488-foxdigital-fox11losangeleskttv-vizious-a7b8z.amagi.tv/playlist/amg00488-foxdigital-fox11losangeleskttv-vizious/playlist.m3u8"
           ]
+        }
+      ]
+    },
+    {
+      "id": "USLCB",
+      "city": "Lucerne Valley",
+      "state": "CA",
+      "state_name": "California",
+      "latitude": 34.447,
+      "longitude": -116.9189,
+      "stations": [
+        {
+          "callsign": "KVVB",
+          "city": "Lucerne Valley",
+          "network": "",
+          "name": "Youtoo America KVVB-LD (1080p) [Not 24/7]",
+          "channel_id": "YoutooAmerica.us@KVVBLD",
+          "chno": "",
+          "logo": "https://i.imgur.com/IXC8PXf.png",
+          "url": "https://2-fss-2.streamhoster.com/pl_138/amlst:201950-1309230/playlist.m3u8",
+          "backup_urls": []
         }
       ]
     },
@@ -749,6 +768,17 @@
           "backup_urls": [
             "https://streaming-live-fcdn.api.prd.univisionnow.com/wltv/wltv.isml/hls/wltv.m3u8"
           ]
+        },
+        {
+          "callsign": "WPLG",
+          "city": "Miami",
+          "network": "",
+          "name": "WPLG 10.1 (720p)",
+          "channel_id": "WPLG101.us@HD",
+          "chno": "",
+          "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/WPLG_Local_10_%282014%2C_without_ABC_logo%29.svg/500px-WPLG_Local_10_%282014%2C_without_ABC_logo%29.svg.png",
+          "url": "https://pubads.g.doubleclick.net/ssai/event/tQD6w9OJQVOobcyV3Dammw/master.m3u8",
+          "backup_urls": []
         },
         {
           "callsign": "WTVJ",
@@ -2853,7 +2883,9 @@
           "chno": "",
           "logo": "https://i.imgur.com/pvXZ8DX.png",
           "url": "https://d3svnrf3rmq619.cloudfront.net/krgv-live/smil:krgv-live.smil/playlist.m3u8",
-          "backup_urls": []
+          "backup_urls": [
+            "https://d3svnrf3rmq619.cloudfront.net/krgv-live/smil:krgv-somos.smil/playlist.m3u8"
+          ]
         }
       ]
     },
@@ -3056,9 +3088,7 @@
           "chno": "",
           "logo": "https://i.imgur.com/nxY84W5.png",
           "url": "https://amg01438-amg01438c40-vizio-us-10892.playouts.now.amagi.tv/playlist.m3u8",
-          "backup_urls": [
-            "https://aegis-cloudfront-1.tubi.video/d4d923f2-17de-4371-b86d-43490499bcdb/playlist.m3u8"
-          ]
+          "backup_urls": []
         }
       ]
     }
@@ -3101,6 +3131,7 @@
       "markets": [
         "USBFL",
         "USLAX",
+        "USLCB",
         "USOAK",
         "USONT",
         "USRAL",
@@ -9671,7 +9702,7 @@
     {
       "prefix": "923",
       "state": "CA",
-      "market": "USSBT",
+      "market": "USLCB",
       "latitude": 34.473,
       "longitude": -117.004
     },
@@ -10217,6 +10248,15 @@
       "longitude": -118.2813
     },
     {
+      "city": "Lucerne Valley",
+      "state": "CA",
+      "state_name": "California",
+      "market": "USLCB",
+      "stations": 1,
+      "latitude": 34.447,
+      "longitude": -116.9189
+    },
+    {
       "city": "Oakland",
       "state": "CA",
       "state_name": "California",
@@ -10392,7 +10432,7 @@
       "state": "FL",
       "state_name": "Florida",
       "market": "USMIA",
-      "stations": 2,
+      "stations": 3,
       "latitude": 25.769,
       "longitude": -80.2586
     },
@@ -11198,6 +11238,6 @@
       "longitude": -87.9529
     }
   ],
-  "market_count": 116,
-  "station_count": 161
+  "market_count": 117,
+  "station_count": 163
 }

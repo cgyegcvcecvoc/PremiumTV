@@ -8077,3 +8077,85 @@ ISSUES / ERRORS:
   * 3156 links returned a confirmed failure (see dead details).
   * This run started +7h 15m after its scheduled time (2026-11-29T14:41:00Z); GitHub's scheduler delayed it. The schedule guard (.github/workflows/schedule-guard.yml) now catches up on delayed or dropped slots.
 
+========================================================================================
+RUN ID:       20261201T225605Z-3025
+TIMESTAMP:    2026-12-01 06:03 PM EST (2026-12-01T22:56:05Z -> 2026-12-01T23:03:25Z)
+LABEL / TYPE: 11:29 PM overnight recheck [recheck]
+STATUS:       WARNING (checked=True, duration=440.24s)
+PLAYLISTS:    working=16848 / unique=26414 (dead=2580, unverified=6986)
+COUNTRIES:    180 country playlists updated in playlists/countries/
+A&E CHANNELS: 188 working / 242 unique (playlists/AE_Channels.m3u)
+LOG EDITS:    +3173 channels added / -2802 channels removed (baseline: PremiumTV_all.m3u)
+ADDED CHANNELS (SAMPLE):
+  + [Japan] CNNj (1080p) (iptv-org) -> http://103.255.250.188:5002/cs16.m3u8?channel=zhongying&gid=cs16&token=%5Bredacted%5D
+  + [Bulgaria] TV Shumen (iptv-org) -> http://109.104.223.124/hls/stream1.m3u8
+  + [International] 辽宁影视剧 (vbskycn-iptv) -> http://120.76.248.139/live/bfgd/4200000070.m3u8
+  + [International] 辽宁生活 (vbskycn-iptv) -> http://120.76.248.139/live/bfgd/4200000073.m3u8
+  + [International] 辽宁教育青少 (vbskycn-iptv) -> http://120.76.248.139/live/bfgd/4200000075.m3u8
+  + [International] 辽宁经济 (vbskycn-iptv) -> http://120.76.248.139/live/bfgd/4200000076.m3u8
+  + [International] 辽宁公共 (vbskycn-iptv) -> http://120.76.248.139/live/bfgd/4200000077.m3u8
+  + [International] 北京卫视 (vbskycn-iptv) -> http://120.76.248.139/live/bfgd/4200000083.m3u8
+  + [International] 山东卫视 (vbskycn-iptv) -> http://120.76.248.139/live/bfgd/4200000099.m3u8
+  + [International] 深圳卫视 (vbskycn-iptv) -> http://120.76.248.139/live/bfgd/4200000100.m3u8
+  + [International] 湖北卫视 (vbskycn-iptv) -> http://120.76.248.139/live/bfgd/4200000102.m3u8
+  + [International] 河北卫视 (vbskycn-iptv) -> http://120.76.248.139/live/bfgd/4200000108.m3u8
+  + [International] 青海卫视 (vbskycn-iptv) -> http://120.76.248.139/live/bfgd/4200000111.m3u8
+  + [International] 纪实科教 (vbskycn-iptv) -> http://120.76.248.139/live/bfgd/4200000113.m3u8
+  + [International] 广西卫视 (vbskycn-iptv) -> http://120.76.248.139/live/bfgd/4200000116.m3u8
+  + [International] 宁夏卫视 (vbskycn-iptv) -> http://120.76.248.139/live/bfgd/4200000118.m3u8
+  + [International] 甘肃卫视 (vbskycn-iptv) -> http://120.76.248.139/live/bfgd/4200000119.m3u8
+  + [International] 西藏卫视 (vbskycn-iptv) -> http://120.76.248.139/live/bfgd/4200000121.m3u8
+  + [International] 农林卫视 (vbskycn-iptv) -> http://120.76.248.139/live/bfgd/4200000122.m3u8
+  + [International] CCTV15 (vbskycn-iptv) -> http://120.76.248.139/live/bfgd/4200000133.m3u8
+  + [International] CETV1 (vbskycn-iptv) -> http://120.76.248.139/live/bfgd/4200000135.m3u8
+  + [International] 环球旅游 (vbskycn-iptv) -> http://120.76.248.139/live/bfgd/4200000147.m3u8
+  + [International] 中华特产 (vbskycn-iptv) -> http://120.76.248.139/live/bfgd/4200000158.m3u8
+  + [International] 重庆汽摩 (vbskycn-iptv) -> http://120.76.248.139/live/bfgd/4200000168.m3u8
+  + [International] CCTV17 (vbskycn-iptv) -> http://120.76.248.139/live/bfgd/4200000204.m3u8
+  + [International] 四海钓鱼 (vbskycn-iptv) -> http://120.76.248.139/live/bfgd/4200000229.m3u8
+  + [International] CCTV5+ (vbskycn-iptv) -> http://120.76.248.139/live/bfgd/4200000246.m3u8
+  + [International] 新视觉 (vbskycn-iptv) -> http://120.76.248.139/live/bfgd/4200000249.m3u8
+  + [International] 朝阳新闻综合 (vbskycn-iptv) -> http://120.76.248.139/live/bfgd/4200000282.m3u8
+  + [International] 海南卫视 (vbskycn-iptv) -> http://120.76.248.139/live/bfgd/4200000473.m3u8
+REMOVED CHANNELS (SAMPLE):
+  - [India] Zee Bangla (1080p) (previous) -> http://103.16.24.4:8083/10.m3u8
+  - [India] Colors Bangla (1080p) (previous) -> http://103.16.24.4:8083/12.m3u8
+  - [India] Sony Sports Ten 2 (1080p) (previous) -> http://103.16.24.4:8083/6.m3u8
+  - [India] Shiksha TV (720p) (previous) -> http://103.89.46.106:8080/hls/shikshatvhd/index.m3u8
+  - [International] 西藏卫视 (previous) -> http://112.27.5.218:9901/tsfile/live/0111_1.m3u8?key=%5Bredacted%5D&playlive=1&authid=0
+  - [International] 江西卫视 (previous) -> http://112.27.5.218:9901/tsfile/live/faacts/0138_1.m3u8?key=%5Bredacted%5D&playlive=1&authid=0
+  - [International] 陕西都市青春 (previous) -> http://112.46.105.20:8009/hls/19/index.m3u8
+  - [International] 陕西银龄 (previous) -> http://112.46.105.20:8009/hls/20/index.m3u8
+  - [International] 陕西秦腔 (previous) -> http://112.46.105.20:8009/hls/22/index.m3u8
+  - [International] CCTV8 (previous) -> http://124.165.251.82:85/tsfile/live/0008_1.m3u8?key=%5Bredacted%5D&playlive=1&authid=0
+  - [International] CCTV12 (previous) -> http://124.165.251.82:85/tsfile/live/0012_1.m3u8?key=%5Bredacted%5D&playlive=1&authid=0
+  - [USA] DHE (1080p) (previous) -> http://15.204.246.24:8080/DHEHD/index.m3u8
+  - [India] Republic Bharat (576p) (previous) -> http://163.61.226.31:9981/stream/channelid/1090287783?profile=pass
+  - [India] Star Utsav Movies (576p) (previous) -> http://163.61.226.31:9981/stream/channelid/1225596390?profile=pass
+  - [India] Goldmines Movies (576p) (previous) -> http://163.61.226.31:9981/stream/channelid/1393052638?profile=pass
+  - [India] Goldmines Bollywood (576p) (previous) -> http://163.61.226.31:9981/stream/channelid/1436412639?profile=pass
+  - [India] Sony Pal (576p) (previous) -> http://163.61.226.31:9981/stream/channelid/1571254341?profile=pass
+  - [India] Unique TV (576p) (previous) -> http://163.61.226.31:9981/stream/channelid/1687023184?profile=pass
+  - [India] Colors Cineplex Bollywood (576p) (previous) -> http://163.61.226.31:9981/stream/channelid/1709941389?profile=pass
+  - [India] Sony Wah (576p) (previous) -> http://163.61.226.31:9981/stream/channelid/1743466790?profile=pass
+  - [India] DD National (576p) (previous) -> http://163.61.226.31:9981/stream/channelid/1991369999?profile=pass
+  - [India] Colors Cineplex Superhits (576p) (previous) -> http://163.61.226.31:9981/stream/channelid/2039746374?profile=pass
+  - [India] DD Punjabi (576p) (previous) -> http://163.61.226.31:9981/stream/channelid/2094424586?profile=pass
+  - [India] Colors Rishtey (576p) (previous) -> http://163.61.226.31:9981/stream/channelid/297962113?profile=pass
+  - [India] Q TV (576p) (previous) -> http://163.61.226.31:9981/stream/channelid/359164420?profile=pass
+  - [India] FashionTV (India) (576p) (previous) -> http://163.61.226.31:9981/stream/channelid/448803688?profile=pass
+  - [India] Manoranjan Movies (576p) (previous) -> http://163.61.226.31:9981/stream/channelid/509213855?profile=pass
+  - [India] Aastha (576p) (previous) -> http://163.61.226.31:9981/stream/channelid/565086134?profile=pass
+  - [India] Goldmines (576p) (previous) -> http://163.61.226.31:9981/stream/channelid/863672695?profile=pass
+  - [India] Star Utsav (576p) (previous) -> http://163.61.226.31:9981/stream/channelid/894286890?profile=pass
+ISSUES / ERRORS:
+  * Reference check 'StepDaddyLiveHD' failed: GET https://api.github.com/repos/gookie-dev/StepDaddyLiveHD failed: HTTP Error 403: rate limit exceeded
+  * Reference check 'dlive.sx' failed: GET https://dlive.sx/24-7-channels.php failed: <urlopen error [Errno -2] Name or service not known>
+  * Reference check 'Easy-Web-TV-M3u8' failed: GET https://api.github.com/repos/zhangboheng/Easy-Web-TV-M3u8 failed: HTTP Error 403: rate limit exceeded
+  * Reference check 'pflix' failed: GET https://pflix.net/live failed: HTTP Error 403: Forbidden
+  * [doms9-events] fetch/parse failed: suspicious source shrink: 846 cached entries -> 333 fetched; using previous cache (accept an intentional shrink with --accept-source-shrink or allow_large_shrink)
+  * Live-event gate refused 5 fixture(s) with no working feed.
+  * 6986 links could not be confirmed after retries (see unverified details).
+  * 2580 links returned a confirmed failure (see dead details).
+  * This run started +18h 27m after its scheduled time (2026-12-01T04:29:00Z); GitHub's scheduler delayed it. The schedule guard (.github/workflows/schedule-guard.yml) now catches up on delayed or dropped slots.
+
