@@ -86,7 +86,10 @@ class RemoteResponsiveness115Tests(unittest.TestCase):
         self.assertIn("onEditingChanged = { searchEditing = it }", home)
         self.assertIn("fun changeEditing(value: Boolean)", home)
         self.assertIn("BackHandler(enabled = editing)", home)
-        self.assertIn("BackHandler(enabled = channelNumber.isNotBlank()", home)
+        # 1.1.31+: one ladder behind both the dispatcher and the browser's own
+        # key path; it still answers for a typed number first.
+        self.assertIn("val backEnabled = channelNumber.isNotBlank() ||", home)
+        self.assertIn("BackHandler(enabled = backEnabled) { handleBack() }", home)
         self.assertIn("KEYCODE_DPAD_RIGHT", home)
         self.assertIn("CHANNEL_NUMBER_ENTRY_DELAY_MS", home)
         self.assertIn("findChannelByNumber(currentChannels.value, number)", home)

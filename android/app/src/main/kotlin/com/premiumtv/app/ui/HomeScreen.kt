@@ -191,10 +191,18 @@ internal fun HomeScreen(
     onCancelSleepTimer: () -> Unit = {},
 ) {
     // Back leaves the Guide or Settings for Channels before it leaves the app,
-    // the way a cable box's Back/Exit closes its guide.
-    BackHandler(enabled = tab != HomeTab.Channels && !playerDocked) {
+    // the way a cable box's Back/Exit closes its guide. One ladder, two ways in:
+    // the dispatcher (a gesture, or a Back that arrives with nothing focused)
+    // and the key path in the preview handler below, which is the press a remote
+    // actually makes with a tab or a Settings button focused. On Android TV that
+    // focused control takes the Back key first and Compose spends it clearing
+    // focus, so a lone BackHandler only left the tab on the second press (the
+    // same defect PlayerScreen fixes for the player's controls).
+    fun handleTabBack() {
         onTabChange(HomeTab.Channels)
     }
+    val tabBackEnabled = tab != HomeTab.Channels && !playerDocked
+    BackHandler(enabled = tabBackEnabled) { handleTabBack() }
 
     Column(
         modifier = Modifier
@@ -205,13 +213,20 @@ internal fun HomeScreen(
             // stays full-bleed; only the browser respects the safe area.
             .windowInsetsPadding(WindowInsets.safeDrawing)
             .onPreviewKeyEvent { event ->
-                // The GUIDE button on a TV remote opens the guide from anywhere.
                 val native = event.nativeKeyEvent
-                if (native.keyCode == NativeKey.KEYCODE_GUIDE) {
-                    if (native.action == NativeKey.ACTION_UP) onTabChange(HomeTab.Guide)
-                    true
-                } else {
-                    false
+                when {
+                    // The GUIDE button on a TV remote opens the guide from anywhere.
+                    native.keyCode == NativeKey.KEYCODE_GUIDE -> {
+                        if (native.action == NativeKey.ACTION_UP) onTabChange(HomeTab.Guide)
+                        true
+                    }
+                    // Consuming both halves keeps the focus system from spending
+                    // the press and the dispatcher from running the ladder twice.
+                    native.keyCode == NativeKey.KEYCODE_BACK && tabBackEnabled -> {
+                        if (native.action == NativeKey.ACTION_UP) handleTabBack()
+                        true
+                    }
+                    else -> false
                 }
             },
     ) {
@@ -478,15 +493,32 @@ private fun CategoriesScreen(
         }
     }
 
-    BackHandler(enabled = channelNumber.isNotBlank() || ((selectedCategory != null || query.isNotBlank()) && !playerDocked)) {
+    // Leaving a category or a search: Back's second step and the pane's
+    // "◀ All categories" chip both run this, so it is defined once.
+    fun backToCategories() {
+        query = ""
+        onCategoryChange(null)
+    }
+
+    // One ladder, two ways in: the dispatcher (a gesture, or a Back that arrives
+    // with nothing focused) and the key path in the preview handler below, which
+    // is the press a viewer makes with a channel card focused. On Android TV
+    // that focused control takes the Back key first and Compose spends it
+    // clearing focus, so a lone BackHandler only cleared the category on the
+    // second press - the defect PlayerScreen fixed for the player's controls.
+    // A half-typed channel number is cancelled first, so Back never leaves a
+    // category the viewer was only trying to type into.
+    fun handleBack() {
         if (channelNumber.isNotBlank()) {
             channelNumber = ""
             channelNumberMessage = null
         } else {
-            query = ""
-            onCategoryChange(null)
+            backToCategories()
         }
     }
+    val backEnabled = channelNumber.isNotBlank() ||
+        ((selectedCategory != null || query.isNotBlank()) && !playerDocked)
+    BackHandler(enabled = backEnabled) { handleBack() }
 
     // Search is library-wide: a remote's on-screen keyboard is painful enough
     // without having to be in the right category first.
@@ -520,7 +552,15 @@ private fun CategoriesScreen(
                     if (native.action == NativeKey.ACTION_UP) consumeSelectUntilUp = false
                     return@onPreviewKeyEvent true
                 }
+                // An editing search owns Back (the field's own handler below
+                // closes it), so the browser's ladder stands aside for it.
                 if (searchEditing) return@onPreviewKeyEvent false
+                // The browser's Back, on the key path: same ladder, taken before
+                // the focused card's focus can spend the press.
+                if (native.keyCode == NativeKey.KEYCODE_BACK && backEnabled) {
+                    if (native.action == NativeKey.ACTION_UP) handleBack()
+                    return@onPreviewKeyEvent true
+                }
                 val navigationKey = native.keyCode == NativeKey.KEYCODE_DPAD_UP ||
                     native.keyCode == NativeKey.KEYCODE_DPAD_DOWN ||
                     native.keyCode == NativeKey.KEYCODE_DPAD_LEFT ||
@@ -598,7 +638,7 @@ private fun CategoriesScreen(
                             // 1.1.30: surf through the search results, in the
                             // order they are shown, once a channel is open.
                             LaunchedEffect(found) { onBrowsingChannels(found) }
-                            MiniAction("◀ All categories") { query = ""; onCategoryChange(null) }
+                            MiniAction("◀ All categories") { backToCategories() }
                             PaneHeader(
                                 title = "${found.size} channels match “$trimmed”",
                                 subtitle = "Searching every category",
@@ -647,7 +687,7 @@ private fun CategoriesScreen(
                             // The category or shelf on screen is the list CH+
                             // and CH- walk while this channel is playing.
                             LaunchedEffect(visible) { onBrowsingChannels(visible) }
-                            MiniAction("◀ All categories") { query = ""; onCategoryChange(null) }
+                            MiniAction("◀ All categories") { backToCategories() }
                             PaneHeader(
                                 title = title,
                                 subtitle = "${visible.size} channels" +
@@ -1022,15 +1062,25 @@ private fun ChannelSearchField(
             if (editFocus.requestFocusSafely()) keyboard?.show()
         }
     }
-    BackHandler(enabled = editing) {
+    // Closing search is a ladder too, and it needs both ways in for the same
+    // reason as the browser's: with the field focused (or editing), a remote's
+    // Back is taken by the focus system before the BackHandler sees it.
+    fun closeEditing() {
         keyboard?.hide()
         changeEditing(false)
         focusManager.clearFocus()
     }
+    BackHandler(enabled = editing) { closeEditing() }
     Surface(
         modifier = modifier
             .height(48.dp)
             .onFocusChanged { focused = it.isFocused }
+            .onPreviewKeyEvent { event ->
+                val native = event.nativeKeyEvent
+                if (!editing || native.keyCode != NativeKey.KEYCODE_BACK) return@onPreviewKeyEvent false
+                if (native.action == NativeKey.ACTION_UP) closeEditing()
+                true
+            }
             // Activation is a click/OK only: focus (the TV "hover") highlights
             // the field but must not open the keyboard or start a search.
             .then(if (editing) Modifier else Modifier.tvClickable { changeEditing(true) })
@@ -1068,11 +1118,7 @@ private fun ChannelSearchField(
                         cursorBrush = SolidColor(PremiumGold),
                         keyboardOptions = KeyboardOptions(imeAction = ImeAction.Search),
                         keyboardActions = KeyboardActions(
-                            onSearch = {
-                                changeEditing(false)
-                                keyboard?.hide()
-                                focusManager.clearFocus()
-                            },
+                            onSearch = { closeEditing() },
                         ),
                         modifier = Modifier
                             .fillMaxWidth()
