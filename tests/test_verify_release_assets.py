@@ -9,6 +9,7 @@ makes such a release fail a run instead of waiting to be noticed.
 from __future__ import annotations
 
 import json
+import os
 import subprocess
 import sys
 import tempfile
@@ -147,21 +148,35 @@ class VerifyTests(unittest.TestCase):
 
 
 class CommandLineTests(unittest.TestCase):
-    def run_cli(self, *args: str) -> subprocess.CompletedProcess:
+    def run_cli(self, *args: str, env: dict | None = None) -> subprocess.CompletedProcess:
         return subprocess.run(
             [sys.executable, str(ROOT / "scripts" / "verify_release_assets.py"), *args],
-            cwd=ROOT, capture_output=True, text=True, timeout=120,
+            cwd=ROOT, capture_output=True, text=True, timeout=120, env=env,
         )
 
     def test_a_bare_release_exits_one_and_says_what_is_missing(self):
+        # The prefix depends on where it runs: a plain "FAIL:" outside Actions,
+        # an "::error::" annotation inside it (see the next test). Pin the plain
+        # one here instead of inheriting the runner's variable.
+        env = {key: value for key, value in os.environ.items() if key != "GITHUB_ACTIONS"}
         with tempfile.TemporaryDirectory() as tmp:
             path = Path(tmp) / "releases.json"
             path.write_text(json.dumps([release("1.1.29", names=["PremiumTV-1.1.29-debug.apk"])]),
                             encoding="utf-8")
-            result = self.run_cli("--version", "1.1.29", "--releases", str(path))
+            result = self.run_cli("--version", "1.1.29", "--releases", str(path), env=env)
         self.assertEqual(result.returncode, 1, result.stdout + result.stderr)
         self.assertIn("FAIL:", result.stderr)
         self.assertIn("PremiumTV-1.1.29-mac-arm64.dmg", result.stderr)
+
+    def test_actions_turns_the_failure_into_an_annotation(self):
+        env = {**os.environ, "GITHUB_ACTIONS": "true"}
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "releases.json"
+            path.write_text(json.dumps([release("1.1.29", names=[])]), encoding="utf-8")
+            result = self.run_cli("--version", "1.1.29", "--releases", str(path), env=env)
+        self.assertEqual(result.returncode, 1, result.stdout + result.stderr)
+        self.assertIn("::error::", result.stderr)
+        self.assertNotIn("FAIL:", result.stderr)
 
     def test_json_output_stays_parseable_while_it_waits(self):
         """--wait progress goes to stderr, never into the JSON on stdout.
