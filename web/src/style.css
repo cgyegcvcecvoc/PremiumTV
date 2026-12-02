@@ -2254,6 +2254,11 @@ html.christmas body {
   content-visibility: auto;
   contain-intrinsic-size: auto 66px;
 }
+/* A row with a current listing also draws the 3px progress bar and its 9px
+   gap, so it needs 12px more than the rows above it. */
+.guide-channel.has-now {
+  contain-intrinsic-size: auto 78px;
+}
 /* The 680px block above shrinks the logo to 105px, the text block to 11px and
    category cards to 15/12 padding with a 100px minimum, so phones need the
    smaller inner sizes or the grid still jumps the other way. */
@@ -2266,5 +2271,8 @@ html.christmas body {
   }
   .guide-channel {
     contain-intrinsic-size: auto 58px;
+  }
+  .guide-channel.has-now {
+    contain-intrinsic-size: auto 70px;
   }
 }

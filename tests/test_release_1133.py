@@ -113,11 +113,15 @@ class Release1133Tests(unittest.TestCase):
         self.assertIn(".channel-card {\n  content-visibility: auto;\n  contain-intrinsic-size: auto 184px;", css)
         self.assertIn(".category-card {\n  content-visibility: auto;\n  contain-intrinsic-size: auto 63px;", css)
         self.assertIn(".guide-channel {\n  content-visibility: auto;\n  contain-intrinsic-size: auto 66px;", css)
+        # Rows with a live progress bar draw 12px more than the rest.
+        self.assertIn(".guide-channel.has-now {\n  contain-intrinsic-size: auto 78px;\n}", css)
+        self.assertIn('guide-channel${now ? " has-now" : ""}', text("web/src/app.js"))
         # The ≤680px layout shrinks the same cards, so the estimate follows it.
         mobile = css.split("@media (max-width: 680px)")[-1]
         self.assertIn("contain-intrinsic-size: auto 164px;", mobile)
         self.assertIn("contain-intrinsic-size: auto 76px;", mobile)
         self.assertIn("contain-intrinsic-size: auto 58px;", mobile)
+        self.assertIn("contain-intrinsic-size: auto 70px;", mobile)
         self.assertNotIn("contain-intrinsic-size: auto 130px;", css)
         # The retired Movies tab's rules went with the tab.
         for selector in (".movie-card {", ".movie-grid {", ".movie-poster {", ".movie-kind {"):

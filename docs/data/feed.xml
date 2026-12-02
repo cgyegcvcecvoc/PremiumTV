@@ -11,7 +11,7 @@
     <id>urn:premiumtv1:changelog:2026-12-02:version-1-1-33-holiday-polish</id>
     <link href="https://github.com/cgyegcvcecvoc/PremiumTV/blob/main/CHANGELOG.md"/>
     <updated>2026-12-02T12:00:00Z</updated>
-    <summary>**The web loading bar works on every library load again.** 1.1.32 hid `#library-progress` after the first successful load and never un-hid it, so every later Refresh — the toolbar button, the retry card and the live-events refresh — advanced a bar nobody could see. It also hid the element in the same frame as the 100% update, so the completion stage never painted. `progress()` now reveals the bar, and `finishProgress()` holds 100% for one 250 ms transition before hiding it; a failed load still abandons it without claiming completion. **Long grids reserve each card's real height.** 1.1.32 appli</summary>
+    <summary>**The web loading bar works on every library load again.** 1.1.32 hid `#library-progress` after the first successful load and never un-hid it, so every later Refresh — the toolbar button, the retry card and the live-events refresh — advanced a bar nobody could see. It also hid the element in the same frame as the 100% update, so the completion stage never painted. `progress()` now reveals the bar, and `finishProgress()` holds 100% for 420 ms (the 250 ms transition plus a buffer) before hiding it; a failed load still abandons it without claiming completion. **Long grids reserve each card's real</summary>
   </entry>
   <entry>
     <title>Version 1.1.32: Holiday polish</title>

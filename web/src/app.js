@@ -713,7 +713,7 @@
           const pct = now
             ? Math.max(0, Math.min(100, ((at - now.s) / (now.e - now.s)) * 100))
             : 0;
-          return `<article class="guide-channel"><div class="guide-logo">${icon(channel.group)}${/^https:\/\//.test(channel.logo || "") ? `<img src="${esc(channel.logo)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : ""}</div><div class="guide-content"><h3>${esc(channel.name)}</h3><p>${esc(now ? now.t : "No current listing")}</p>${now ? `<div class="guide-progress"><span style="width:${pct}%"></span></div>` : ""}<p class="guide-next">${next ? "Next · " + clock(next.s) + " · " + esc(next.t) : "Nothing next listed"}</p></div><span class="guide-time">${now ? clock(now.s) + " – " + clock(now.e) : ""}</span><button class="button quiet small" data-channel="${esc(P.keyFor(channel))}" aria-label="Watch ${esc(channel.name)}">▶ Watch</button></article>`;
+          return `<article class="guide-channel${now ? " has-now" : ""}"><div class="guide-logo">${icon(channel.group)}${/^https:\/\//.test(channel.logo || "") ? `<img src="${esc(channel.logo)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : ""}</div><div class="guide-content"><h3>${esc(channel.name)}</h3><p>${esc(now ? now.t : "No current listing")}</p>${now ? `<div class="guide-progress"><span style="width:${pct}%"></span></div>` : ""}<p class="guide-next">${next ? "Next · " + clock(next.s) + " · " + esc(next.t) : "Nothing next listed"}</p></div><span class="guide-time">${now ? clock(now.s) + " – " + clock(now.e) : ""}</span><button class="button quiet small" data-channel="${esc(P.keyFor(channel))}" aria-label="Watch ${esc(channel.name)}">▶ Watch</button></article>`;
         })
         .join("");
     } else {

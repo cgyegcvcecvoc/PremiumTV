@@ -37,8 +37,8 @@ every released versionCode, and the Mac DMG replaces the old copy. Builds from
 it is opened.
 
 **1.1.25 is not an app version.** Its release page carries only build-source and
-checksum files — no APK and no Mac installer — and describes a Spotify preview
-this repository does not contain. The download page and the in-app updater skip
+checksum files — no APK and no Mac installer — and originally described a
+Spotify preview this repository does not contain. The download page and the in-app updater skip
 it, and its Movies & Shows release note now waits in
 [the 1.2.x plan](PLANNED-1.2.md), unnamed until that release is cut. 1.1.26 was
 the next full stable release.

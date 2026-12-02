@@ -102,7 +102,7 @@ normally.
 
 **1.1.25 is not an app version.** Its GitHub release is a pre-release that
 carries no APK and no Mac installer (only `BUILD-SOURCE-*` and `SHA256SUMS-*`
-files) and describes a Spotify preview this repository does not contain, so
+files) and originally described a Spotify preview this repository does not contain, so
 nothing may claim an official 1.1.25 build. Its 1.1.25 release-notes file is
 gone and the Movies & Shows note now waits in
 [`docs/PLANNED-1.2.md`](docs/PLANNED-1.2.md) for a 1.2 release, whose number and
