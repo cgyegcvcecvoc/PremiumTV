@@ -8240,3 +8240,83 @@ ISSUES / ERRORS:
   * 3303 links returned a confirmed failure (see dead details).
   * This run started +21h 35m after its scheduled time (2026-12-01T08:07:00Z); GitHub's scheduler delayed it. The schedule guard (.github/workflows/schedule-guard.yml) now catches up on delayed or dropped slots.
 
+========================================================================================
+RUN ID:       20261202T071903Z-3250
+TIMESTAMP:    2026-12-02 02:27 AM EST (2026-12-02T07:19:03Z -> 2026-12-02T07:27:56Z)
+LABEL / TYPE: monthly discovery integration scrape [monthly_discovery]
+STATUS:       WARNING (checked=True, duration=532.98s)
+PLAYLISTS:    working=17323 / unique=27330 (dead=3240, unverified=6767)
+COUNTRIES:    177 country playlists updated in playlists/countries/
+A&E CHANNELS: 195 working / 248 unique (playlists/AE_Channels.m3u)
+LOG EDITS:    +1068 channels added / -63 channels removed (baseline: PremiumTV_all.m3u)
+ADDED CHANNELS (SAMPLE):
+  + [India] Colors Bangla Cinema (BDIX-IPTV) -> http://103.114.11.37:8081/Colors-bangla-cinema/tracks-v1a1/mono.m3u8?token=%5Bredacted%5D
+  + [India] Star Sports Select 1 (BDIX-IPTV) -> http://103.114.11.37:8081/Star-select-1/index.m3u8?token=%5Bredacted%5D
+  + [India] Star Sports Select 2 (BDIX-IPTV) -> http://103.114.11.37:8081/Star-select-2/index.m3u8?token=%5Bredacted%5D
+  + [India] Star Sports 1 (BDIX-IPTV) -> http://103.114.11.37:8081/Star-sports-1/index.m3u8?token=%5Bredacted%5D
+  + [Bangladesh] Maasranga TV (BDIX-IPTV) -> http://103.118.76.228/MAASRANGA-TVtest/index.m3u8
+  + [India] Zee Bangla (BDIX-IPTV) -> http://103.16.24.4:8083/10.m3u8
+  + [India] Colors Bangla (BDIX-IPTV) -> http://103.16.24.4:8083/12.m3u8
+  + [Pakistan] PTV Sports (BDIX-IPTV) -> http://103.16.24.4:8083/4.m3u8
+  + [Bangladesh] Amar Bangla (BDIX-IPTV) -> http://103.172.152.218:8086/0.ts
+  + [India] 9XM (BDIX-IPTV) -> http://103.175.73.12:8080/live/155/155_0.m3u8
+  + [India] B4U Music (BDIX-IPTV) -> http://103.175.73.12:8080/live/157/157_0.m3u8
+  + [India] B4U Music (BDIX-IPTV) -> http://103.175.73.12:8080/live/157/master.m3u8
+  + [India] Music India (BDIX-IPTV) -> http://103.175.73.12:8080/live/158/158_0.m3u8
+  + [India] E24 (BDIX-IPTV) -> http://103.175.73.12:8080/live/159/159_0.m3u8
+  + [India] DD Bangla (BDIX-IPTV) -> http://103.175.73.12:8080/live/197/197_0.m3u8
+  + [India] R Plus Gold (BDIX-IPTV) -> http://103.175.73.12:8080/live/198/198_0.m3u8
+  + [India] Anmol TV (BDIX-IPTV) -> http://103.175.73.12:8080/live/256/256_0.m3u8
+  + [India] Manoranjan Prime (BDIX-IPTV) -> http://103.175.73.12:8080/live/345/345_0.m3u8
+  + [India] Dhoom Music (BDIX-IPTV) -> http://103.175.73.12:8080/live/378/378_0.m3u8
+  + [India] Sangeet Bangla (BDIX-IPTV) -> http://103.175.73.12:8080/live/379/379_0.m3u8
+  + [India] Ruposhi Bangla (BDIX-IPTV) -> http://103.175.73.12:8080/live/664/664_0.m3u8
+  + [India] FGN Channel (BDIX-IPTV) -> http://103.175.73.12:8080/live/856/856_0.m3u8
+  + [India] SNB Cinema (BDIX-IPTV) -> http://103.182.83.246/hls/snbcinema.m3u8
+  + [India] JTV Bangla (BDIX-IPTV) -> http://103.67.97.45:81/0.ts
+  + [India] JTV Classic (BDIX-IPTV) -> http://103.67.97.46/0.ts
+  + [India] Amar Bangla (BDIX-IPTV) -> http://115.187.41.216:8080/hls/amarbangla/index.m3u8
+  + [India] Amar Bangla Digital (BDIX-IPTV) -> http://115.187.41.216:8080/hls/amardigital/index.m3u8
+  + [India] Mon Bangla (BDIX-IPTV) -> http://115.187.41.216:8080/hls/montvbangla/2_1/index.m3u8
+  + [India] Mon Bangla (BDIX-IPTV) -> http://115.187.41.216:8080/hls/montvbangla/index.m3u8
+  + [India] Salam Bangla (BDIX-IPTV) -> http://115.187.41.216:8080/hls/salambangla/index.m3u8
+REMOVED CHANNELS (SAMPLE):
+  - [UK] TNT Sports 1 (previous) -> http://37.49.224.5/stream/1/index.m3u8
+  - [UK] Animal Planet (United Kingdom) (previous) -> http://37.49.224.5/stream/10/index.m3u8
+  - [UK] Discovery Channel (United Kingdom) (previous) -> http://37.49.224.5/stream/11/index.m3u8
+  - [UK] Discovery History (previous) -> http://37.49.224.5/stream/12/index.m3u8
+  - [UK] Discovery Turbo (United Kingdom) (previous) -> http://37.49.224.5/stream/13/index.m3u8
+  - [UK] TNT Sports 2 (previous) -> http://37.49.224.5/stream/2/index.m3u8
+  - [UK] TNT Sports 3 (previous) -> http://37.49.224.5/stream/3/index.m3u8
+  - [UK] Really (previous) -> http://37.49.224.5/stream/36/index.m3u8
+  - [UK] TNT Sports 4 (previous) -> http://37.49.224.5/stream/4/index.m3u8
+  - [New Zealand] Sky Sport 1 (previous) -> http://37.49.224.5/stream/44/index.m3u8
+  - [New Zealand] Sky Sport 2 (previous) -> http://37.49.224.5/stream/45/index.m3u8
+  - [New Zealand] Sky Sport 3 (previous) -> http://37.49.224.5/stream/46/index.m3u8
+  - [New Zealand] Sky Sport 7 (previous) -> http://37.49.224.5/stream/50/index.m3u8
+  - [New Zealand] Sky Sport 4 (previous) -> http://37.49.224.5/stream/51/index.m3u8
+  - [New Zealand] Sky Sport 9 (previous) -> http://37.49.224.5/stream/52/index.m3u8
+  - [New Zealand] Sky Sport Select (previous) -> http://37.49.224.5/stream/53/index.m3u8
+  - [New Zealand] Sky Sport 8 (previous) -> http://37.49.224.5/stream/70/index.m3u8
+  - [UK] Discovery Science Europe UK (previous) -> http://37.49.224.5/stream/9/index.m3u8
+  - [Belarus] Bug-TV (1080p) (previous) -> http://46.53.200.153:7777/play/Bug_TV_HD/index.m3u8
+  - [Russia] Europa Plus TV Belarus (576p) (previous) -> http://46.53.200.153:7777/play/EuropaPlus/index.m3u8
+  - [Russia] Live Music Channel HD (1080p) (previous) -> http://46.53.200.153:7777/play/Live_music_channel/index.m3u8
+  - [Russia] Nash Kinopokaz HD (576p) (previous) -> http://46.53.200.153:7777/play/SRT_Nash_kinopokaz/index.m3u8
+  - [Russia] Saphire (1080p) (previous) -> http://46.53.200.153:7777/play/Sapfir_HD/index.m3u8
+  - [Russia] Shanson TV SD (576p) (previous) -> http://46.53.200.153:7777/play/Shanson_TV/index.m3u8
+  - [Russia] TV 21 International (576p) (previous) -> http://46.53.200.153:7777/play/TV-21M/index.m3u8
+  - [Russia] viju TV1000 (576p) (previous) -> http://46.53.200.153:7777/play/TV_1000/index.m3u8
+  - [Russia] viju TV1000 novella HD (1080p) (previous) -> http://46.53.200.153:7777/play/VIJU_TV_1000_novella/index.m3u8
+  - [Russia] viju+ Comedy HD (1080p) (previous) -> http://46.53.200.153:7777/play/Viju_Comedy_HD/index.m3u8
+  - [Russia] viju TV1000 romantica HD (1080p) (previous) -> http://46.53.200.153:7777/play/Viju_Drama/index.m3u8
+  - [Russia] viju+ Megahit HD (1080p) (previous) -> http://46.53.200.153:7777/play/Viju_Megahit_HD/index.m3u8
+ISSUES / ERRORS:
+  * Reference check 'StepDaddyLiveHD' failed: GET https://api.github.com/repos/gookie-dev/StepDaddyLiveHD failed: HTTP Error 404: Not Found
+  * Reference check 'dlive.sx' failed: GET https://dlive.sx/24-7-channels.php failed: <urlopen error [Errno -2] Name or service not known>
+  * Reference check 'pflix' failed: GET https://pflix.net/live failed: HTTP Error 403: Forbidden
+  * [doms9-events] fetch/parse failed: suspicious source shrink: 846 cached entries -> 345 fetched; using previous cache (accept an intentional shrink with --accept-source-shrink or allow_large_shrink)
+  * Live-event gate refused 12 fixture(s) with no working feed.
+  * 6767 links could not be confirmed after retries (see unverified details).
+  * 3240 links returned a confirmed failure (see dead details).
+

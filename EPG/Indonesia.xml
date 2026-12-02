@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <tv generator-info-name="PremiumTV epg_build.py" generator-info-url="https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Indonesia.xml">
-  <channel id="TVRISport.id@SD">
-    <display-name>TVRI Sport (720p)</display-name>
+  <channel id="custom.tvrisport">
+    <display-name>TVRI Sport</display-name>
+    <icon src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tvri-sport.png" />
   </channel>
   <channel id="DensFoodChannel.id@SD">
     <display-name>Dens Food Channel [Not 24/7]</display-name>
@@ -47,9 +48,6 @@
   <channel id="EfarinaTV.id@SD">
     <display-name>Efarina TV (720p)</display-name>
     <icon src="https://i.imgur.com/iYTimXh.png" />
-  </channel>
-  <channel id="IzzahTV.id@SD">
-    <display-name>Izzah TV (480p)</display-name>
   </channel>
   <channel id="JawaPosTV.id@Jakarta">
     <display-name>Jawa Pos TV Jakarta (720p)</display-name>
@@ -166,6 +164,10 @@
   <channel id="StaraTV.id@Parahyangan">
     <display-name>Stara TV Parahyangan (720p)</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/9/91/Stara_TV_Sumedang_fix.png" />
+  </channel>
+  <channel id="SurauTV.id@SD">
+    <display-name>Surau TV</display-name>
+    <icon src="https://i.imgur.com/CKoxcWL.png" />
   </channel>
   <channel id="TransTV.id@HD">
     <display-name>Trans TV HD (720p)</display-name>
@@ -498,6 +500,10 @@
     <display-name>I Am Channel (576p)</display-name>
     <icon src="https://i.imgur.com/Gg6OcGT.png" />
   </channel>
+  <channel id="IzzahTV.id@SD">
+    <display-name>Izzah TV</display-name>
+    <icon src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/izzah-tv-e578af7094d088aeb7f1.png" />
+  </channel>
   <channel id="MadaniTV.id@SD">
     <display-name>Madani TV (720p)</display-name>
     <icon src="https://i.imgur.com/8aonQ0v.png" />
@@ -522,6 +528,20 @@
     <display-name>Suara Surabaya Visual Radio (720p)</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/id/f/f8/Suara_Surabaya.svg" />
   </channel>
+  <channel id="BNChannel.id@SD">
+    <display-name>BN Channel (720p)</display-name>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/BN_Channel.png/960px-BN_Channel.png" />
+  </channel>
+  <channel id="BTV.id@SD">
+    <display-name>BTV (Indonesia) (1080p)</display-name>
+    <display-name>BTV</display-name>
+    <display-name>524029</display-name>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/BTV_%28Indonesia%29_logo_%282025%29.svg/960px-BTV_%28Indonesia%29_logo_%282025%29.svg.png" />
+  </channel>
+  <channel id="CNNIndonesia.id@SD">
+    <display-name>like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="News" tvg-country="ID",CNN Indonesia</display-name>
+    <icon src="https://i.imgur.com/l0JyOrm.png" />
+  </channel>
   <channel id="FicomChannel.id@SD">
     <display-name>Ficom Channel (720p)</display-name>
     <icon src="https://i.imgur.com/KMEf0Cc.png" />
@@ -543,16 +563,6 @@
     <display-name>VTV (Indonesia) HD (1080p)</display-name>
     <icon src="https://i.postimg.cc/cJRJr3BR/2560px-VTV-Indonesia-White-2023-svg.png" />
   </channel>
-  <channel id="BTV.id@SD">
-    <display-name>BTV (Indonesia) (1080p)</display-name>
-    <display-name>BTV</display-name>
-    <display-name>524029</display-name>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/BTV_%28Indonesia%29_logo_%282025%29.svg/960px-BTV_%28Indonesia%29_logo_%282025%29.svg.png" />
-  </channel>
-  <channel id="CNNIndonesia.id@SD">
-    <display-name>like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="News" tvg-country="ID",CNN Indonesia</display-name>
-    <icon src="https://i.imgur.com/l0JyOrm.png" />
-  </channel>
   <channel id="TheIndonesiaChannel.id@SD">
     <display-name>The Indonesia Channel (1080p)</display-name>
     <display-name>The Indonesia Channel (免費)</display-name>
@@ -563,13 +573,10 @@
     <display-name>Rinjani TV</display-name>
     <icon src="https://lombokindustries.com/assunnah/zone/img/rinjanitv.png" />
   </channel>
-  <programme start="20261202001500 +0000" stop="20261202010000 +0000" channel="TransTV.id@HD">
-    <title>Bioskop Trans TV</title>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
+  <channel id="My Cinema">
+    <display-name>My Cinema</display-name>
+    <icon src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/my-cinema.png" />
+  </channel>
   <programme start="20261202010000 +0000" stop="20261202021500 +0000" channel="TransTV.id@HD">
     <title>CNN Indonesia Connected</title>
     <date>20261202</date>
@@ -857,8 +864,12 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261201233000 +0000" stop="20261202003000 +0000" channel="Trans7.id@HD">
-    <title>Spotlite</title>
+  <programme start="20261204060000 +0000" stop="20261204073000 +0000" channel="TransTV.id@HD">
+    <title>Islam Itu Indah</title>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
   <programme start="20261202003000 +0000" stop="20261202013000 +0000" channel="Trans7.id@HD">
     <title>Selebrita Pagi</title>
@@ -1061,12 +1072,11 @@
   <programme start="20261204054500 +0000" stop="20261204063000 +0000" channel="Trans7.id@HD">
     <title>Bocah Petualang</title>
   </programme>
-  <programme start="20261202003000 +0000" stop="20261202010000 +0000" channel="tvOne.id@HD">
-    <title>tvOne</title>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261204063000 +0000" stop="20261204071500 +0000" channel="Trans7.id@HD">
+    <title>Kepo</title>
+  </programme>
+  <programme start="20261204071500 +0000" stop="20261204074500 +0000" channel="Trans7.id@HD">
+    <title>Redaksi</title>
   </programme>
   <programme start="20261202010000 +0000" stop="20261202023000 +0000" channel="tvOne.id@HD">
     <title>tvOne</title>
@@ -1411,11 +1421,12 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261201230000 +0000" stop="20261202000000 +0000" channel="TVRI.id@Aceh">
-    <title>TVRI</title>
-  </programme>
-  <programme start="20261202000000 +0000" stop="20261202010000 +0000" channel="TVRI.id@Aceh">
-    <title>TVRI</title>
+  <programme start="20261204070000 +0000" stop="20261204073000 +0000" channel="tvOne.id@HD">
+    <title>tvOne</title>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
   <programme start="20261202010000 +0000" stop="20261202020000 +0000" channel="TVRI.id@Aceh">
     <title>TVRI</title>
@@ -1657,10 +1668,13 @@
   <programme start="20261204050000 +0000" stop="20261204060000 +0000" channel="TVRI.id@Aceh">
     <title>TVRI</title>
   </programme>
-  <programme start="20261201230000 +0000" stop="20261202000000 +0000" channel="TVRI.id@Bali">
+  <programme start="20261204060000 +0000" stop="20261204070000 +0000" channel="TVRI.id@Aceh">
     <title>TVRI</title>
   </programme>
-  <programme start="20261202000000 +0000" stop="20261202010000 +0000" channel="TVRI.id@Bali">
+  <programme start="20261204070000 +0000" stop="20261204070300 +0000" channel="TVRI.id@Aceh">
+    <title>TVRI</title>
+  </programme>
+  <programme start="20261204070300 +0000" stop="20261204080000 +0000" channel="TVRI.id@Aceh">
     <title>TVRI</title>
   </programme>
   <programme start="20261202010000 +0000" stop="20261202020000 +0000" channel="TVRI.id@Bali">
@@ -1903,10 +1917,13 @@
   <programme start="20261204050000 +0000" stop="20261204060000 +0000" channel="TVRI.id@Bali">
     <title>TVRI</title>
   </programme>
-  <programme start="20261201230000 +0000" stop="20261202000000 +0000" channel="TVRI.id@BangkaBelitung">
+  <programme start="20261204060000 +0000" stop="20261204070000 +0000" channel="TVRI.id@Bali">
     <title>TVRI</title>
   </programme>
-  <programme start="20261202000000 +0000" stop="20261202010000 +0000" channel="TVRI.id@BangkaBelitung">
+  <programme start="20261204070000 +0000" stop="20261204070300 +0000" channel="TVRI.id@Bali">
+    <title>TVRI</title>
+  </programme>
+  <programme start="20261204070300 +0000" stop="20261204080000 +0000" channel="TVRI.id@Bali">
     <title>TVRI</title>
   </programme>
   <programme start="20261202010000 +0000" stop="20261202020000 +0000" channel="TVRI.id@BangkaBelitung">
@@ -2149,10 +2166,13 @@
   <programme start="20261204050000 +0000" stop="20261204060000 +0000" channel="TVRI.id@BangkaBelitung">
     <title>TVRI</title>
   </programme>
-  <programme start="20261201230000 +0000" stop="20261202000000 +0000" channel="TVRI.id@Bengkulu">
+  <programme start="20261204060000 +0000" stop="20261204070000 +0000" channel="TVRI.id@BangkaBelitung">
     <title>TVRI</title>
   </programme>
-  <programme start="20261202000000 +0000" stop="20261202010000 +0000" channel="TVRI.id@Bengkulu">
+  <programme start="20261204070000 +0000" stop="20261204070300 +0000" channel="TVRI.id@BangkaBelitung">
+    <title>TVRI</title>
+  </programme>
+  <programme start="20261204070300 +0000" stop="20261204080000 +0000" channel="TVRI.id@BangkaBelitung">
     <title>TVRI</title>
   </programme>
   <programme start="20261202010000 +0000" stop="20261202020000 +0000" channel="TVRI.id@Bengkulu">
@@ -2395,10 +2415,13 @@
   <programme start="20261204050000 +0000" stop="20261204060000 +0000" channel="TVRI.id@Bengkulu">
     <title>TVRI</title>
   </programme>
-  <programme start="20261201230000 +0000" stop="20261202000000 +0000" channel="TVRI.id@CentralJava">
+  <programme start="20261204060000 +0000" stop="20261204070000 +0000" channel="TVRI.id@Bengkulu">
     <title>TVRI</title>
   </programme>
-  <programme start="20261202000000 +0000" stop="20261202010000 +0000" channel="TVRI.id@CentralJava">
+  <programme start="20261204070000 +0000" stop="20261204070300 +0000" channel="TVRI.id@Bengkulu">
+    <title>TVRI</title>
+  </programme>
+  <programme start="20261204070300 +0000" stop="20261204080000 +0000" channel="TVRI.id@Bengkulu">
     <title>TVRI</title>
   </programme>
   <programme start="20261202010000 +0000" stop="20261202020000 +0000" channel="TVRI.id@CentralJava">
@@ -2641,10 +2664,13 @@
   <programme start="20261204050000 +0000" stop="20261204060000 +0000" channel="TVRI.id@CentralJava">
     <title>TVRI</title>
   </programme>
-  <programme start="20261201230000 +0000" stop="20261202000000 +0000" channel="TVRI.id@CentralKalimantan">
+  <programme start="20261204060000 +0000" stop="20261204070000 +0000" channel="TVRI.id@CentralJava">
     <title>TVRI</title>
   </programme>
-  <programme start="20261202000000 +0000" stop="20261202010000 +0000" channel="TVRI.id@CentralKalimantan">
+  <programme start="20261204070000 +0000" stop="20261204070300 +0000" channel="TVRI.id@CentralJava">
+    <title>TVRI</title>
+  </programme>
+  <programme start="20261204070300 +0000" stop="20261204080000 +0000" channel="TVRI.id@CentralJava">
     <title>TVRI</title>
   </programme>
   <programme start="20261202010000 +0000" stop="20261202020000 +0000" channel="TVRI.id@CentralKalimantan">
@@ -2887,10 +2913,13 @@
   <programme start="20261204050000 +0000" stop="20261204060000 +0000" channel="TVRI.id@CentralKalimantan">
     <title>TVRI</title>
   </programme>
-  <programme start="20261201230000 +0000" stop="20261202000000 +0000" channel="TVRI.id@CentralSulawesi">
+  <programme start="20261204060000 +0000" stop="20261204070000 +0000" channel="TVRI.id@CentralKalimantan">
     <title>TVRI</title>
   </programme>
-  <programme start="20261202000000 +0000" stop="20261202010000 +0000" channel="TVRI.id@CentralSulawesi">
+  <programme start="20261204070000 +0000" stop="20261204070300 +0000" channel="TVRI.id@CentralKalimantan">
+    <title>TVRI</title>
+  </programme>
+  <programme start="20261204070300 +0000" stop="20261204080000 +0000" channel="TVRI.id@CentralKalimantan">
     <title>TVRI</title>
   </programme>
   <programme start="20261202010000 +0000" stop="20261202020000 +0000" channel="TVRI.id@CentralSulawesi">
@@ -3133,10 +3162,13 @@
   <programme start="20261204050000 +0000" stop="20261204060000 +0000" channel="TVRI.id@CentralSulawesi">
     <title>TVRI</title>
   </programme>
-  <programme start="20261201230000 +0000" stop="20261202000000 +0000" channel="TVRI.id@EastJava">
+  <programme start="20261204060000 +0000" stop="20261204070000 +0000" channel="TVRI.id@CentralSulawesi">
     <title>TVRI</title>
   </programme>
-  <programme start="20261202000000 +0000" stop="20261202010000 +0000" channel="TVRI.id@EastJava">
+  <programme start="20261204070000 +0000" stop="20261204070300 +0000" channel="TVRI.id@CentralSulawesi">
+    <title>TVRI</title>
+  </programme>
+  <programme start="20261204070300 +0000" stop="20261204080000 +0000" channel="TVRI.id@CentralSulawesi">
     <title>TVRI</title>
   </programme>
   <programme start="20261202010000 +0000" stop="20261202020000 +0000" channel="TVRI.id@EastJava">
@@ -3379,10 +3411,13 @@
   <programme start="20261204050000 +0000" stop="20261204060000 +0000" channel="TVRI.id@EastJava">
     <title>TVRI</title>
   </programme>
-  <programme start="20261201230000 +0000" stop="20261202000000 +0000" channel="TVRI.id@EastKalimantan">
+  <programme start="20261204060000 +0000" stop="20261204070000 +0000" channel="TVRI.id@EastJava">
     <title>TVRI</title>
   </programme>
-  <programme start="20261202000000 +0000" stop="20261202010000 +0000" channel="TVRI.id@EastKalimantan">
+  <programme start="20261204070000 +0000" stop="20261204070300 +0000" channel="TVRI.id@EastJava">
+    <title>TVRI</title>
+  </programme>
+  <programme start="20261204070300 +0000" stop="20261204080000 +0000" channel="TVRI.id@EastJava">
     <title>TVRI</title>
   </programme>
   <programme start="20261202010000 +0000" stop="20261202020000 +0000" channel="TVRI.id@EastKalimantan">
@@ -3625,10 +3660,13 @@
   <programme start="20261204050000 +0000" stop="20261204060000 +0000" channel="TVRI.id@EastKalimantan">
     <title>TVRI</title>
   </programme>
-  <programme start="20261201230000 +0000" stop="20261202000000 +0000" channel="TVRI.id@EastNusaTenggara">
+  <programme start="20261204060000 +0000" stop="20261204070000 +0000" channel="TVRI.id@EastKalimantan">
     <title>TVRI</title>
   </programme>
-  <programme start="20261202000000 +0000" stop="20261202010000 +0000" channel="TVRI.id@EastNusaTenggara">
+  <programme start="20261204070000 +0000" stop="20261204070300 +0000" channel="TVRI.id@EastKalimantan">
+    <title>TVRI</title>
+  </programme>
+  <programme start="20261204070300 +0000" stop="20261204080000 +0000" channel="TVRI.id@EastKalimantan">
     <title>TVRI</title>
   </programme>
   <programme start="20261202010000 +0000" stop="20261202020000 +0000" channel="TVRI.id@EastNusaTenggara">
@@ -3871,10 +3909,13 @@
   <programme start="20261204050000 +0000" stop="20261204060000 +0000" channel="TVRI.id@EastNusaTenggara">
     <title>TVRI</title>
   </programme>
-  <programme start="20261201230000 +0000" stop="20261202000000 +0000" channel="TVRI.id@Gorontalo">
+  <programme start="20261204060000 +0000" stop="20261204070000 +0000" channel="TVRI.id@EastNusaTenggara">
     <title>TVRI</title>
   </programme>
-  <programme start="20261202000000 +0000" stop="20261202010000 +0000" channel="TVRI.id@Gorontalo">
+  <programme start="20261204070000 +0000" stop="20261204070300 +0000" channel="TVRI.id@EastNusaTenggara">
+    <title>TVRI</title>
+  </programme>
+  <programme start="20261204070300 +0000" stop="20261204080000 +0000" channel="TVRI.id@EastNusaTenggara">
     <title>TVRI</title>
   </programme>
   <programme start="20261202010000 +0000" stop="20261202020000 +0000" channel="TVRI.id@Gorontalo">
@@ -4117,32 +4158,14 @@
   <programme start="20261204050000 +0000" stop="20261204060000 +0000" channel="TVRI.id@Gorontalo">
     <title>TVRI</title>
   </programme>
-  <programme start="20261201230000 +0000" stop="20261202000000 +0000" channel="TVRI.id@HD">
+  <programme start="20261204060000 +0000" stop="20261204070000 +0000" channel="TVRI.id@Gorontalo">
     <title>TVRI</title>
   </programme>
-  <programme start="20261202000000 +0000" stop="20261202004000 +0000" channel="TVRI.id@HD">
-    <title>Drag de România mea!</title>
-    <desc>Ediţie specială de 1 Decembrie Invitati: Mariana Anghel, Nicolae Furdui Iancu, Tudor Furdui Iancu, Veta Biris, Adriana Irimies, Alexandra Chira Prezintă Paul Surugiu-Fuego Jurnalişti: Adina Toderaşcu, Andreea Baciu Producător Codruţa Prunariu</desc>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261204070000 +0000" stop="20261204070300 +0000" channel="TVRI.id@Gorontalo">
+    <title>TVRI</title>
   </programme>
-  <programme start="20261202004000 +0000" stop="20261202005000 +0000" channel="TVRI.id@HD">
-    <title>Nepieritorii</title>
-    <desc>Episodul 7: Ionel Albu Programul «Tezaure Umane Vii» este o inițiativă UNESCO menită să identifice, recunoască și protejeze meșterii și creatorii populari care dețin și transmit mai departe cunoștințe, abilități și tehnici tradiționale pe cale de dispariție In total sunt peste 100 de persoane care detin acest titlu. O parte dintre detinatorii acestui titlu nu mai traiesc, iar multi dintre ei sunt</desc>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261202005000 +0000" stop="20261202010000 +0000" channel="TVRI.id@HD">
-    <title>Prezenţe româneşti</title>
-    <desc>Radu şi Liliana Crăciun</desc>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261204070300 +0000" stop="20261204080000 +0000" channel="TVRI.id@Gorontalo">
+    <title>TVRI</title>
   </programme>
   <programme start="20261202010000 +0000" stop="20261202015500 +0000" channel="TVRI.id@HD">
     <title>⋗ Telejurnal</title>
@@ -4731,12 +4754,6 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261201230000 +0000" stop="20261202000000 +0000" channel="TVRI.id@Jakarta">
-    <title>TVRI</title>
-  </programme>
-  <programme start="20261202000000 +0000" stop="20261202010000 +0000" channel="TVRI.id@Jakarta">
-    <title>TVRI</title>
-  </programme>
   <programme start="20261202010000 +0000" stop="20261202020000 +0000" channel="TVRI.id@Jakarta">
     <title>TVRI</title>
   </programme>
@@ -4977,10 +4994,13 @@
   <programme start="20261204050000 +0000" stop="20261204060000 +0000" channel="TVRI.id@Jakarta">
     <title>TVRI</title>
   </programme>
-  <programme start="20261201230000 +0000" stop="20261202000000 +0000" channel="TVRI.id@Jambi">
+  <programme start="20261204060000 +0000" stop="20261204070000 +0000" channel="TVRI.id@Jakarta">
     <title>TVRI</title>
   </programme>
-  <programme start="20261202000000 +0000" stop="20261202010000 +0000" channel="TVRI.id@Jambi">
+  <programme start="20261204070000 +0000" stop="20261204070300 +0000" channel="TVRI.id@Jakarta">
+    <title>TVRI</title>
+  </programme>
+  <programme start="20261204070300 +0000" stop="20261204080000 +0000" channel="TVRI.id@Jakarta">
     <title>TVRI</title>
   </programme>
   <programme start="20261202010000 +0000" stop="20261202020000 +0000" channel="TVRI.id@Jambi">
@@ -5223,10 +5243,13 @@
   <programme start="20261204050000 +0000" stop="20261204060000 +0000" channel="TVRI.id@Jambi">
     <title>TVRI</title>
   </programme>
-  <programme start="20261201230000 +0000" stop="20261202000000 +0000" channel="TVRI.id@Lampung">
+  <programme start="20261204060000 +0000" stop="20261204070000 +0000" channel="TVRI.id@Jambi">
     <title>TVRI</title>
   </programme>
-  <programme start="20261202000000 +0000" stop="20261202010000 +0000" channel="TVRI.id@Lampung">
+  <programme start="20261204070000 +0000" stop="20261204070300 +0000" channel="TVRI.id@Jambi">
+    <title>TVRI</title>
+  </programme>
+  <programme start="20261204070300 +0000" stop="20261204080000 +0000" channel="TVRI.id@Jambi">
     <title>TVRI</title>
   </programme>
   <programme start="20261202010000 +0000" stop="20261202020000 +0000" channel="TVRI.id@Lampung">
@@ -5469,10 +5492,13 @@
   <programme start="20261204050000 +0000" stop="20261204060000 +0000" channel="TVRI.id@Lampung">
     <title>TVRI</title>
   </programme>
-  <programme start="20261201230000 +0000" stop="20261202000000 +0000" channel="TVRI.id@Maluku">
+  <programme start="20261204060000 +0000" stop="20261204070000 +0000" channel="TVRI.id@Lampung">
     <title>TVRI</title>
   </programme>
-  <programme start="20261202000000 +0000" stop="20261202010000 +0000" channel="TVRI.id@Maluku">
+  <programme start="20261204070000 +0000" stop="20261204070300 +0000" channel="TVRI.id@Lampung">
+    <title>TVRI</title>
+  </programme>
+  <programme start="20261204070300 +0000" stop="20261204080000 +0000" channel="TVRI.id@Lampung">
     <title>TVRI</title>
   </programme>
   <programme start="20261202010000 +0000" stop="20261202020000 +0000" channel="TVRI.id@Maluku">
@@ -5715,10 +5741,13 @@
   <programme start="20261204050000 +0000" stop="20261204060000 +0000" channel="TVRI.id@Maluku">
     <title>TVRI</title>
   </programme>
-  <programme start="20261201230000 +0000" stop="20261202000000 +0000" channel="TVRI.id@NorthSulawesi">
+  <programme start="20261204060000 +0000" stop="20261204070000 +0000" channel="TVRI.id@Maluku">
     <title>TVRI</title>
   </programme>
-  <programme start="20261202000000 +0000" stop="20261202010000 +0000" channel="TVRI.id@NorthSulawesi">
+  <programme start="20261204070000 +0000" stop="20261204070300 +0000" channel="TVRI.id@Maluku">
+    <title>TVRI</title>
+  </programme>
+  <programme start="20261204070300 +0000" stop="20261204080000 +0000" channel="TVRI.id@Maluku">
     <title>TVRI</title>
   </programme>
   <programme start="20261202010000 +0000" stop="20261202020000 +0000" channel="TVRI.id@NorthSulawesi">
@@ -5961,10 +5990,13 @@
   <programme start="20261204050000 +0000" stop="20261204060000 +0000" channel="TVRI.id@NorthSulawesi">
     <title>TVRI</title>
   </programme>
-  <programme start="20261201230000 +0000" stop="20261202000000 +0000" channel="TVRI.id@NorthSumatra">
+  <programme start="20261204060000 +0000" stop="20261204070000 +0000" channel="TVRI.id@NorthSulawesi">
     <title>TVRI</title>
   </programme>
-  <programme start="20261202000000 +0000" stop="20261202010000 +0000" channel="TVRI.id@NorthSumatra">
+  <programme start="20261204070000 +0000" stop="20261204070300 +0000" channel="TVRI.id@NorthSulawesi">
+    <title>TVRI</title>
+  </programme>
+  <programme start="20261204070300 +0000" stop="20261204080000 +0000" channel="TVRI.id@NorthSulawesi">
     <title>TVRI</title>
   </programme>
   <programme start="20261202010000 +0000" stop="20261202020000 +0000" channel="TVRI.id@NorthSumatra">
@@ -6207,10 +6239,13 @@
   <programme start="20261204050000 +0000" stop="20261204060000 +0000" channel="TVRI.id@NorthSumatra">
     <title>TVRI</title>
   </programme>
-  <programme start="20261201230000 +0000" stop="20261202000000 +0000" channel="TVRI.id@Papua">
+  <programme start="20261204060000 +0000" stop="20261204070000 +0000" channel="TVRI.id@NorthSumatra">
     <title>TVRI</title>
   </programme>
-  <programme start="20261202000000 +0000" stop="20261202010000 +0000" channel="TVRI.id@Papua">
+  <programme start="20261204070000 +0000" stop="20261204070300 +0000" channel="TVRI.id@NorthSumatra">
+    <title>TVRI</title>
+  </programme>
+  <programme start="20261204070300 +0000" stop="20261204080000 +0000" channel="TVRI.id@NorthSumatra">
     <title>TVRI</title>
   </programme>
   <programme start="20261202010000 +0000" stop="20261202020000 +0000" channel="TVRI.id@Papua">
@@ -6453,10 +6488,13 @@
   <programme start="20261204050000 +0000" stop="20261204060000 +0000" channel="TVRI.id@Papua">
     <title>TVRI</title>
   </programme>
-  <programme start="20261201230000 +0000" stop="20261202000000 +0000" channel="TVRI.id@Riau">
+  <programme start="20261204060000 +0000" stop="20261204070000 +0000" channel="TVRI.id@Papua">
     <title>TVRI</title>
   </programme>
-  <programme start="20261202000000 +0000" stop="20261202010000 +0000" channel="TVRI.id@Riau">
+  <programme start="20261204070000 +0000" stop="20261204070300 +0000" channel="TVRI.id@Papua">
+    <title>TVRI</title>
+  </programme>
+  <programme start="20261204070300 +0000" stop="20261204080000 +0000" channel="TVRI.id@Papua">
     <title>TVRI</title>
   </programme>
   <programme start="20261202010000 +0000" stop="20261202020000 +0000" channel="TVRI.id@Riau">
@@ -6699,10 +6737,13 @@
   <programme start="20261204050000 +0000" stop="20261204060000 +0000" channel="TVRI.id@Riau">
     <title>TVRI</title>
   </programme>
-  <programme start="20261201230000 +0000" stop="20261202000000 +0000" channel="TVRI.id@SouthKalimantan">
+  <programme start="20261204060000 +0000" stop="20261204070000 +0000" channel="TVRI.id@Riau">
     <title>TVRI</title>
   </programme>
-  <programme start="20261202000000 +0000" stop="20261202010000 +0000" channel="TVRI.id@SouthKalimantan">
+  <programme start="20261204070000 +0000" stop="20261204070300 +0000" channel="TVRI.id@Riau">
+    <title>TVRI</title>
+  </programme>
+  <programme start="20261204070300 +0000" stop="20261204080000 +0000" channel="TVRI.id@Riau">
     <title>TVRI</title>
   </programme>
   <programme start="20261202010000 +0000" stop="20261202020000 +0000" channel="TVRI.id@SouthKalimantan">
@@ -6945,10 +6986,13 @@
   <programme start="20261204050000 +0000" stop="20261204060000 +0000" channel="TVRI.id@SouthKalimantan">
     <title>TVRI</title>
   </programme>
-  <programme start="20261201230000 +0000" stop="20261202000000 +0000" channel="TVRI.id@SouthSulawesi">
+  <programme start="20261204060000 +0000" stop="20261204070000 +0000" channel="TVRI.id@SouthKalimantan">
     <title>TVRI</title>
   </programme>
-  <programme start="20261202000000 +0000" stop="20261202010000 +0000" channel="TVRI.id@SouthSulawesi">
+  <programme start="20261204070000 +0000" stop="20261204070300 +0000" channel="TVRI.id@SouthKalimantan">
+    <title>TVRI</title>
+  </programme>
+  <programme start="20261204070300 +0000" stop="20261204080000 +0000" channel="TVRI.id@SouthKalimantan">
     <title>TVRI</title>
   </programme>
   <programme start="20261202010000 +0000" stop="20261202020000 +0000" channel="TVRI.id@SouthSulawesi">
@@ -7191,10 +7235,13 @@
   <programme start="20261204050000 +0000" stop="20261204060000 +0000" channel="TVRI.id@SouthSulawesi">
     <title>TVRI</title>
   </programme>
-  <programme start="20261201230000 +0000" stop="20261202000000 +0000" channel="TVRI.id@SouthSumatra">
+  <programme start="20261204060000 +0000" stop="20261204070000 +0000" channel="TVRI.id@SouthSulawesi">
     <title>TVRI</title>
   </programme>
-  <programme start="20261202000000 +0000" stop="20261202010000 +0000" channel="TVRI.id@SouthSumatra">
+  <programme start="20261204070000 +0000" stop="20261204070300 +0000" channel="TVRI.id@SouthSulawesi">
+    <title>TVRI</title>
+  </programme>
+  <programme start="20261204070300 +0000" stop="20261204080000 +0000" channel="TVRI.id@SouthSulawesi">
     <title>TVRI</title>
   </programme>
   <programme start="20261202010000 +0000" stop="20261202020000 +0000" channel="TVRI.id@SouthSumatra">
@@ -7437,10 +7484,13 @@
   <programme start="20261204050000 +0000" stop="20261204060000 +0000" channel="TVRI.id@SouthSumatra">
     <title>TVRI</title>
   </programme>
-  <programme start="20261201230000 +0000" stop="20261202000000 +0000" channel="TVRI.id@SoutheastSulawesi">
+  <programme start="20261204060000 +0000" stop="20261204070000 +0000" channel="TVRI.id@SouthSumatra">
     <title>TVRI</title>
   </programme>
-  <programme start="20261202000000 +0000" stop="20261202010000 +0000" channel="TVRI.id@SoutheastSulawesi">
+  <programme start="20261204070000 +0000" stop="20261204070300 +0000" channel="TVRI.id@SouthSumatra">
+    <title>TVRI</title>
+  </programme>
+  <programme start="20261204070300 +0000" stop="20261204080000 +0000" channel="TVRI.id@SouthSumatra">
     <title>TVRI</title>
   </programme>
   <programme start="20261202010000 +0000" stop="20261202020000 +0000" channel="TVRI.id@SoutheastSulawesi">
@@ -7683,10 +7733,13 @@
   <programme start="20261204050000 +0000" stop="20261204060000 +0000" channel="TVRI.id@SoutheastSulawesi">
     <title>TVRI</title>
   </programme>
-  <programme start="20261201230000 +0000" stop="20261202000000 +0000" channel="TVRI.id@WestJava">
+  <programme start="20261204060000 +0000" stop="20261204070000 +0000" channel="TVRI.id@SoutheastSulawesi">
     <title>TVRI</title>
   </programme>
-  <programme start="20261202000000 +0000" stop="20261202010000 +0000" channel="TVRI.id@WestJava">
+  <programme start="20261204070000 +0000" stop="20261204070300 +0000" channel="TVRI.id@SoutheastSulawesi">
+    <title>TVRI</title>
+  </programme>
+  <programme start="20261204070300 +0000" stop="20261204080000 +0000" channel="TVRI.id@SoutheastSulawesi">
     <title>TVRI</title>
   </programme>
   <programme start="20261202010000 +0000" stop="20261202020000 +0000" channel="TVRI.id@WestJava">
@@ -7929,10 +7982,13 @@
   <programme start="20261204050000 +0000" stop="20261204060000 +0000" channel="TVRI.id@WestJava">
     <title>TVRI</title>
   </programme>
-  <programme start="20261201230000 +0000" stop="20261202000000 +0000" channel="TVRI.id@WestKalimantan">
+  <programme start="20261204060000 +0000" stop="20261204070000 +0000" channel="TVRI.id@WestJava">
     <title>TVRI</title>
   </programme>
-  <programme start="20261202000000 +0000" stop="20261202010000 +0000" channel="TVRI.id@WestKalimantan">
+  <programme start="20261204070000 +0000" stop="20261204070300 +0000" channel="TVRI.id@WestJava">
+    <title>TVRI</title>
+  </programme>
+  <programme start="20261204070300 +0000" stop="20261204080000 +0000" channel="TVRI.id@WestJava">
     <title>TVRI</title>
   </programme>
   <programme start="20261202010000 +0000" stop="20261202020000 +0000" channel="TVRI.id@WestKalimantan">
@@ -8175,10 +8231,13 @@
   <programme start="20261204050000 +0000" stop="20261204060000 +0000" channel="TVRI.id@WestKalimantan">
     <title>TVRI</title>
   </programme>
-  <programme start="20261201230000 +0000" stop="20261202000000 +0000" channel="TVRI.id@WestNusaTenggara">
+  <programme start="20261204060000 +0000" stop="20261204070000 +0000" channel="TVRI.id@WestKalimantan">
     <title>TVRI</title>
   </programme>
-  <programme start="20261202000000 +0000" stop="20261202010000 +0000" channel="TVRI.id@WestNusaTenggara">
+  <programme start="20261204070000 +0000" stop="20261204070300 +0000" channel="TVRI.id@WestKalimantan">
+    <title>TVRI</title>
+  </programme>
+  <programme start="20261204070300 +0000" stop="20261204080000 +0000" channel="TVRI.id@WestKalimantan">
     <title>TVRI</title>
   </programme>
   <programme start="20261202010000 +0000" stop="20261202020000 +0000" channel="TVRI.id@WestNusaTenggara">
@@ -8421,10 +8480,13 @@
   <programme start="20261204050000 +0000" stop="20261204060000 +0000" channel="TVRI.id@WestNusaTenggara">
     <title>TVRI</title>
   </programme>
-  <programme start="20261201230000 +0000" stop="20261202000000 +0000" channel="TVRI.id@WestPapua">
+  <programme start="20261204060000 +0000" stop="20261204070000 +0000" channel="TVRI.id@WestNusaTenggara">
     <title>TVRI</title>
   </programme>
-  <programme start="20261202000000 +0000" stop="20261202010000 +0000" channel="TVRI.id@WestPapua">
+  <programme start="20261204070000 +0000" stop="20261204070300 +0000" channel="TVRI.id@WestNusaTenggara">
+    <title>TVRI</title>
+  </programme>
+  <programme start="20261204070300 +0000" stop="20261204080000 +0000" channel="TVRI.id@WestNusaTenggara">
     <title>TVRI</title>
   </programme>
   <programme start="20261202010000 +0000" stop="20261202020000 +0000" channel="TVRI.id@WestPapua">
@@ -8667,10 +8729,13 @@
   <programme start="20261204050000 +0000" stop="20261204060000 +0000" channel="TVRI.id@WestPapua">
     <title>TVRI</title>
   </programme>
-  <programme start="20261201230000 +0000" stop="20261202000000 +0000" channel="TVRI.id@WestSulawesi">
+  <programme start="20261204060000 +0000" stop="20261204070000 +0000" channel="TVRI.id@WestPapua">
     <title>TVRI</title>
   </programme>
-  <programme start="20261202000000 +0000" stop="20261202010000 +0000" channel="TVRI.id@WestSulawesi">
+  <programme start="20261204070000 +0000" stop="20261204070300 +0000" channel="TVRI.id@WestPapua">
+    <title>TVRI</title>
+  </programme>
+  <programme start="20261204070300 +0000" stop="20261204080000 +0000" channel="TVRI.id@WestPapua">
     <title>TVRI</title>
   </programme>
   <programme start="20261202010000 +0000" stop="20261202020000 +0000" channel="TVRI.id@WestSulawesi">
@@ -8913,10 +8978,13 @@
   <programme start="20261204050000 +0000" stop="20261204060000 +0000" channel="TVRI.id@WestSulawesi">
     <title>TVRI</title>
   </programme>
-  <programme start="20261201230000 +0000" stop="20261202000000 +0000" channel="TVRI.id@WestSumatra">
+  <programme start="20261204060000 +0000" stop="20261204070000 +0000" channel="TVRI.id@WestSulawesi">
     <title>TVRI</title>
   </programme>
-  <programme start="20261202000000 +0000" stop="20261202010000 +0000" channel="TVRI.id@WestSumatra">
+  <programme start="20261204070000 +0000" stop="20261204070300 +0000" channel="TVRI.id@WestSulawesi">
+    <title>TVRI</title>
+  </programme>
+  <programme start="20261204070300 +0000" stop="20261204080000 +0000" channel="TVRI.id@WestSulawesi">
     <title>TVRI</title>
   </programme>
   <programme start="20261202010000 +0000" stop="20261202020000 +0000" channel="TVRI.id@WestSumatra">
@@ -9159,10 +9227,13 @@
   <programme start="20261204050000 +0000" stop="20261204060000 +0000" channel="TVRI.id@WestSumatra">
     <title>TVRI</title>
   </programme>
-  <programme start="20261201230000 +0000" stop="20261202000000 +0000" channel="TVRI.id@Yogyakarta">
+  <programme start="20261204060000 +0000" stop="20261204070000 +0000" channel="TVRI.id@WestSumatra">
     <title>TVRI</title>
   </programme>
-  <programme start="20261202000000 +0000" stop="20261202010000 +0000" channel="TVRI.id@Yogyakarta">
+  <programme start="20261204070000 +0000" stop="20261204070300 +0000" channel="TVRI.id@WestSumatra">
+    <title>TVRI</title>
+  </programme>
+  <programme start="20261204070300 +0000" stop="20261204080000 +0000" channel="TVRI.id@WestSumatra">
     <title>TVRI</title>
   </programme>
   <programme start="20261202010000 +0000" stop="20261202020000 +0000" channel="TVRI.id@Yogyakarta">
@@ -9405,21 +9476,14 @@
   <programme start="20261204050000 +0000" stop="20261204060000 +0000" channel="TVRI.id@Yogyakarta">
     <title>TVRI</title>
   </programme>
-  <programme start="20261202000000 +0000" stop="20261202003000 +0000" channel="GarudaTV.id@SD">
-    <title>Sport 8</title>
-    <desc>SPORT8 adalah program berita olahraga GarudaTV yang menghadirkan liputan terkini dan terpercaya dari berbagai cabang olahraga, baik nasional maupun internasional.</desc>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261204060000 +0000" stop="20261204070000 +0000" channel="TVRI.id@Yogyakarta">
+    <title>TVRI</title>
   </programme>
-  <programme start="20261202003000 +0000" stop="20261202010000 +0000" channel="GarudaTV.id@SD">
-    <title>Dibalik Senjata</title>
-    <desc>Dibalik Senjata adalah program informatif dan edukatif yang mengulas berbagai perkembangan, kekuatan, teknologi, dan strategi militer dari berbagai negara di Indonesia. Disajikan dengan pendekatan visual modern dan narasi yang mudah dipahami, program ini mengajak penonton untuk memahami dinamika militer global, baik dari sisi teknologi senjata, taktik perang, dan struktur angkatan bersenjata.</desc>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261204070000 +0000" stop="20261204070300 +0000" channel="TVRI.id@Yogyakarta">
+    <title>TVRI</title>
+  </programme>
+  <programme start="20261204070300 +0000" stop="20261204080000 +0000" channel="TVRI.id@Yogyakarta">
+    <title>TVRI</title>
   </programme>
   <programme start="20261202010000 +0000" stop="20261202020000 +0000" channel="GarudaTV.id@SD">
     <title>Xtra Show</title>
@@ -9981,6 +10045,22 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
+  <programme start="20261204060000 +0000" stop="20261204070000 +0000" channel="GarudaTV.id@SD">
+    <title>Harmoni Indonesia</title>
+    <desc>Harmoni Indonesia merupakan progarm religis yang membahas tentang makna kehidupan sehari-hari dalam kehidupan bermasyarakat yang disampaikan dengan mengaitkan konteks islami.</desc>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261204070000 +0000" stop="20261204080000 +0000" channel="GarudaTV.id@SD">
+    <title>Laporan 8 Pagi</title>
+    <desc>Program berita unggulan yang menjadi sumber utama informasi bagi pemirsa setiap pagi di GarudaTV. Dengan slot tayang pada pagi hari, program ini merangkum berita terkini dari berbagai sektor, seperti politik, ekonomi, sosial, teknologi, dan lainnya. Laporan 8 Pagi menawarkan liputan yang beragam dan komprehensif mengenai berbagai topik yang relevan dalam kehidupan sehari-hari.</desc>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
   <programme start="20261202000000 +0000" stop="20261202021400 +0000" channel="Moji.id@SD">
     <title>VNL 2026</title>
     <date>20261202</date>
@@ -10325,10 +10405,18 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261202000000 +0000" stop="20261202010000 +0000" channel="NusantaraTV.id@SD">
-    <title>NTV Headlines</title>
-    <desc>Program news buletin yang menyajikan berita-berita utama yang terjadi sepanjang hari, dirangkum secara akurat berdasarkan dampak, urgensi dan relevansinya bagi publik. Program ini hadir dengan pilihan baru, memberikan perspektif yang ringkas, jelas dan mudah untuk disimak pemirsa di ujung hari.</desc>
-    <date>20261202</date>
+  <programme start="20261204060000 +0000" stop="20261204071500 +0000" channel="Moji.id@SD">
+    <title>Moji Sport</title>
+    <desc>MOJI SPORT.</desc>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261204071500 +0000" stop="20261204080000 +0000" channel="Moji.id@SD">
+    <title>Liputan 6 Pagi Moji</title>
+    <desc>LIPUTAN 6 PAGI MOJI.</desc>
+    <date>20261204</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
@@ -10765,9 +10853,18 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261202000000 +0000" stop="20261202010000 +0000" channel="DAAITV.id@SD">
-    <title>Halo Indonesia</title>
-    <date>20261202</date>
+  <programme start="20261204063000 +0000" stop="20261204070000 +0000" channel="NusantaraTV.id@SD">
+    <title>NTV Crime</title>
+    <desc>Menyajikan informasi kriminal terkini dari seluruh penjuru tanah air dan fakta yang aktual dibalik peristiwa kriminal.</desc>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261204070000 +0000" stop="20261204083000 +0000" channel="NusantaraTV.id@SD">
+    <title>NTV Morning</title>
+    <desc>Sumber informasi yang bisa diakses masyarakat setiap pagi sebelum memulai aktivitas. Menyajikan rangkuman berita utama dari kemarin hingga dini hari.</desc>
+    <date>20261204</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
@@ -11248,18 +11345,618 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261202000000 +0000" stop="20261202002000 +0000" channel="KidsTV.id@SD">
-    <title>м/ф Карли – искательница приключений. Ключ к спасению</title>
-    <desc>Героям предстоит увлекательное приключение, полное испытаний, веселья и неожиданных открытий. Чтобы достичь своей цели, ребятам надо быть осторожными и опасаться хитрой Линг Лань и ее помощников. Смогут ли Карли и ее спутники найти лекарство для ее папы? Реж: Линь Юнчан. В ролях: Чжан Мин, Ли Ваньяо, Мю Инъин. Китай, 2025</desc>
+  <programme start="20261204063000 +0000" stop="20261204070000 +0000" channel="DAAITV.id@SD">
+    <title>Music Video \u0026 Galeri Hijau</title>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261204070000 +0000" stop="20261204071500 +0000" channel="DAAITV.id@SD">
+    <title>DAAI Inspirasi</title>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261204071500 +0000" stop="20261204073000 +0000" channel="DAAITV.id@SD">
+    <title>Lentera Kehidupan</title>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261202010000 +0000" stop="20261202014500 +0000" channel="BTV.id@SD">
+    <title>Supercar Championship</title>
     <date>20261202</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261202002000 +0000" stop="20261202002500 +0000" channel="KidsTV.id@SD">
-    <title>м/ф Развлечеба ┊ 334</title>
-    <desc>Учеба с интересом и с удовольствием, когда каждый школьный предмет – любимый, а каждый мини-урок превращается в веселую игру. Ученый рыжий кот Кубокот приглашает ребят в мир знаний, который уже не захочется покидать. С таким учителем и другом не соскучишься: в доступной игровой форме, легко и красочно Кубокот объясняет программу младших классов. Каждый короткий выпуск мультсериала посвящен одной т</desc>
+  <programme start="20261202014500 +0000" stop="20261202022700 +0000" channel="BTV.id@SD">
+    <title>TCR World Tour</title>
     <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261202022700 +0000" stop="20261202023000 +0000" channel="BTV.id@SD">
+    <title>Tanah Airku</title>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261202023000 +0000" stop="20261202030000 +0000" channel="BTV.id@SD">
+    <title>Saksi Mata</title>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261202030000 +0000" stop="20261202033000 +0000" channel="BTV.id@SD">
+    <title>Indonesia Update: Ekspos</title>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261202033000 +0000" stop="20261202040000 +0000" channel="BTV.id@SD">
+    <title>Berita Kriminal</title>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261202040000 +0000" stop="20261202043000 +0000" channel="BTV.id@SD">
+    <title>Berita Satu Sore</title>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261202043000 +0000" stop="20261202050000 +0000" channel="BTV.id@SD">
+    <title>Berita Satu Malam</title>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261202050000 +0000" stop="20261202053000 +0000" channel="BTV.id@SD">
+    <title>Berita Satu Utama</title>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261202053000 +0000" stop="20261202060000 +0000" channel="BTV.id@SD">
+    <title>Spot On</title>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261202060000 +0000" stop="20261202070000 +0000" channel="BTV.id@SD">
+    <title>Berita Satu Pagi</title>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261202070000 +0000" stop="20261202070300 +0000" channel="BTV.id@SD">
+    <title>Indonesia Raya</title>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261202070300 +0000" stop="20261202083000 +0000" channel="BTV.id@SD">
+    <title>Jalan Dakwah</title>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261202083000 +0000" stop="20261202090000 +0000" channel="BTV.id@SD">
+    <title>Pecah Telur</title>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261202090000 +0000" stop="20261202090500 +0000" channel="BTV.id@SD">
+    <title>Berita Satu Terkini</title>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261202090500 +0000" stop="20261202091500 +0000" channel="BTV.id@SD">
+    <title>Pecah Telur</title>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261202091500 +0000" stop="20261202094500 +0000" channel="BTV.id@SD">
+    <title>Kuyliner</title>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261202094500 +0000" stop="20261202100000 +0000" channel="BTV.id@SD">
+    <title>Masak Ala Devina Hermawan</title>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261202100000 +0000" stop="20261202100500 +0000" channel="BTV.id@SD">
+    <title>Berita Satu Terkini</title>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261202100500 +0000" stop="20261202103000 +0000" channel="BTV.id@SD">
+    <title>Masak Ala Devina Hermawan</title>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261202103000 +0000" stop="20261202110000 +0000" channel="BTV.id@SD">
+    <title>Investor Market Today</title>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261202110000 +0000" stop="20261202113000 +0000" channel="BTV.id@SD">
+    <title>Jendela Nusantara</title>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261202113000 +0000" stop="20261202120000 +0000" channel="BTV.id@SD">
+    <title>Indonesia Update Dari Nol</title>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261202120000 +0000" stop="20261202130000 +0000" channel="BTV.id@SD">
+    <title>Berita Satu Siang</title>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261202130000 +0000" stop="20261202130500 +0000" channel="BTV.id@SD">
+    <title>Berita Satu Terkini</title>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261202130500 +0000" stop="20261202133000 +0000" channel="BTV.id@SD">
+    <title>Berita Satu Siang</title>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261202133000 +0000" stop="20261202143000 +0000" channel="BTV.id@SD">
+    <title>Jalan Dakwah</title>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261202143000 +0000" stop="20261202153000 +0000" channel="BTV.id@SD">
+    <title>Pecah Telur</title>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261202153000 +0000" stop="20261202160000 +0000" channel="BTV.id@SD">
+    <title>Jendela Dunia</title>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261202160000 +0000" stop="20261202163000 +0000" channel="BTV.id@SD">
+    <title>Berita Kriminal</title>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261202163000 +0000" stop="20261202170000 +0000" channel="BTV.id@SD">
+    <title>Berita Satu Sore</title>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261202170000 +0000" stop="20261202170500 +0000" channel="BTV.id@SD">
+    <title>Berita Satu Terkini</title>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261202170500 +0000" stop="20261202180000 +0000" channel="BTV.id@SD">
+    <title>Berita Satu Sore</title>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261202180000 +0000" stop="20261202183000 +0000" channel="BTV.id@SD">
+    <title>Berita Merah Putih</title>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261202183000 +0000" stop="20261202200000 +0000" channel="BTV.id@SD">
+    <title>Berita Satu Utama</title>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261202200000 +0000" stop="20261202210000 +0000" channel="BTV.id@SD">
+    <title>Berita Satu Malam</title>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261202210000 +0000" stop="20261202220000 +0000" channel="BTV.id@SD">
+    <title>Jendela Dunia</title>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261202220000 +0000" stop="20261202230000 +0000" channel="BTV.id@SD">
+    <title>Berita Satu Utama</title>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261202230000 +0000" stop="20261203000000 +0000" channel="BTV.id@SD">
+    <title>Berita Satu Malam</title>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203000000 +0000" stop="20261203010000 +0000" channel="BTV.id@SD">
+    <title>Mitos Tengah Malam</title>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203010000 +0000" stop="20261203014500 +0000" channel="BTV.id@SD">
+    <title>Supercar Championship</title>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203014500 +0000" stop="20261203022700 +0000" channel="BTV.id@SD">
+    <title>TCR World Tour</title>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203022700 +0000" stop="20261203023000 +0000" channel="BTV.id@SD">
+    <title>Tanah Airku</title>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203023000 +0000" stop="20261203030000 +0000" channel="BTV.id@SD">
+    <title>Saksi Mata</title>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203030000 +0000" stop="20261203033000 +0000" channel="BTV.id@SD">
+    <title>Indonesia Update: Ekspos</title>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203033000 +0000" stop="20261203040000 +0000" channel="BTV.id@SD">
+    <title>Berita Kriminal</title>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203040000 +0000" stop="20261203043000 +0000" channel="BTV.id@SD">
+    <title>Berita Satu Sore</title>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203043000 +0000" stop="20261203050000 +0000" channel="BTV.id@SD">
+    <title>Berita Satu Malam</title>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203050000 +0000" stop="20261203053000 +0000" channel="BTV.id@SD">
+    <title>Berita Satu Utama</title>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203053000 +0000" stop="20261203060000 +0000" channel="BTV.id@SD">
+    <title>Spot On</title>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203060000 +0000" stop="20261203070000 +0000" channel="BTV.id@SD">
+    <title>Berita Satu Pagi</title>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203070000 +0000" stop="20261203070300 +0000" channel="BTV.id@SD">
+    <title>Indonesia Raya</title>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203070300 +0000" stop="20261203083000 +0000" channel="BTV.id@SD">
+    <title>Jalan Dakwah</title>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203083000 +0000" stop="20261203090000 +0000" channel="BTV.id@SD">
+    <title>Pecah Telur</title>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203090000 +0000" stop="20261203090500 +0000" channel="BTV.id@SD">
+    <title>Berita Satu Terkini</title>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203090500 +0000" stop="20261203091500 +0000" channel="BTV.id@SD">
+    <title>Pecah Telur</title>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203091500 +0000" stop="20261203094500 +0000" channel="BTV.id@SD">
+    <title>Kuyliner</title>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203094500 +0000" stop="20261203100000 +0000" channel="BTV.id@SD">
+    <title>Masak Ala Devina Hermawan</title>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203100000 +0000" stop="20261203100500 +0000" channel="BTV.id@SD">
+    <title>Berita Satu Terkini</title>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203100500 +0000" stop="20261203103000 +0000" channel="BTV.id@SD">
+    <title>Masak Ala Devina Hermawan</title>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203103000 +0000" stop="20261203110000 +0000" channel="BTV.id@SD">
+    <title>Investor Market Today</title>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203110000 +0000" stop="20261203113000 +0000" channel="BTV.id@SD">
+    <title>Jendela Nusantara</title>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203113000 +0000" stop="20261203120000 +0000" channel="BTV.id@SD">
+    <title>Indonesia Update: Ototekno</title>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203120000 +0000" stop="20261203130000 +0000" channel="BTV.id@SD">
+    <title>Berita Satu Siang</title>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203130000 +0000" stop="20261203130500 +0000" channel="BTV.id@SD">
+    <title>Berita Satu Terkini</title>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203130500 +0000" stop="20261203133000 +0000" channel="BTV.id@SD">
+    <title>Berita Satu Siang</title>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203133000 +0000" stop="20261203143000 +0000" channel="BTV.id@SD">
+    <title>Jalan Dakwah</title>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203143000 +0000" stop="20261203153000 +0000" channel="BTV.id@SD">
+    <title>Pecah Telur</title>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203153000 +0000" stop="20261203160000 +0000" channel="BTV.id@SD">
+    <title>Jendela Dunia</title>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203160000 +0000" stop="20261203163000 +0000" channel="BTV.id@SD">
+    <title>Berita Kriminal</title>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203163000 +0000" stop="20261203170000 +0000" channel="BTV.id@SD">
+    <title>Berita Satu Sore</title>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203170000 +0000" stop="20261203170500 +0000" channel="BTV.id@SD">
+    <title>Berita Satu Terkini</title>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203170500 +0000" stop="20261203180000 +0000" channel="BTV.id@SD">
+    <title>Berita Satu Sore</title>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203180000 +0000" stop="20261203183000 +0000" channel="BTV.id@SD">
+    <title>Berita Merah Putih</title>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203183000 +0000" stop="20261203200000 +0000" channel="BTV.id@SD">
+    <title>Berita Satu Utama</title>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203200000 +0000" stop="20261203210000 +0000" channel="BTV.id@SD">
+    <title>Berita Satu Malam</title>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203210000 +0000" stop="20261203220000 +0000" channel="BTV.id@SD">
+    <title>Jendela Dunia</title>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203220000 +0000" stop="20261203230000 +0000" channel="BTV.id@SD">
+    <title>Berita Satu Utama</title>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203230000 +0000" stop="20261204000000 +0000" channel="BTV.id@SD">
+    <title>Berita Satu Malam</title>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261204000000 +0000" stop="20261204010000 +0000" channel="BTV.id@SD">
+    <title>Mitos Tengah Malam</title>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261204010000 +0000" stop="20261204010300 +0000" channel="BTV.id@SD">
+    <title>Tanah Airku</title>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261204050000 +0000" stop="20261204060000 +0000" channel="BTV.id@SD">
+    <title>Berita Satu Utama</title>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261204060000 +0000" stop="20261204070000 +0000" channel="BTV.id@SD">
+    <title>Berita Satu Pagi</title>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261204070000 +0000" stop="20261204070300 +0000" channel="BTV.id@SD">
+    <title>Indonesia Raya</title>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261204070300 +0000" stop="20261204083000 +0000" channel="BTV.id@SD">
+    <title>Jalan Dakwah</title>
+    <date>20261204</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
@@ -12035,587 +12732,6 @@
   <programme start="20261204022500 +0000" stop="20261205000000 +0000" channel="KidsTV.id@SD">
     <title>м/ф Зак Шторм</title>
     <desc>Зак – обычный подросток, который обожает кататься на серфе и снимать свои самые классные трюки на камеру мобильного телефона. Однажды, оседлав очередную волну, Зак попадает в шторм, который уносит его в таинственный мир Бермудского треугольника, населенного пиратами, привидениями и другими удивительными существами. Теперь Заку предстоит стать капитаном волшебного корабля и сразиться с могущественн</desc>
-    <date>20261204</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261202000000 +0000" stop="20261202010000 +0000" channel="BTV.id@SD">
-    <title>Mitos Tengah Malam</title>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261202010000 +0000" stop="20261202014500 +0000" channel="BTV.id@SD">
-    <title>Supercar Championship</title>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261202014500 +0000" stop="20261202022700 +0000" channel="BTV.id@SD">
-    <title>TCR World Tour</title>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261202022700 +0000" stop="20261202023000 +0000" channel="BTV.id@SD">
-    <title>Tanah Airku</title>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261202023000 +0000" stop="20261202030000 +0000" channel="BTV.id@SD">
-    <title>Saksi Mata</title>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261202030000 +0000" stop="20261202033000 +0000" channel="BTV.id@SD">
-    <title>Indonesia Update: Ekspos</title>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261202033000 +0000" stop="20261202040000 +0000" channel="BTV.id@SD">
-    <title>Berita Kriminal</title>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261202040000 +0000" stop="20261202043000 +0000" channel="BTV.id@SD">
-    <title>Berita Satu Sore</title>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261202043000 +0000" stop="20261202050000 +0000" channel="BTV.id@SD">
-    <title>Berita Satu Malam</title>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261202050000 +0000" stop="20261202053000 +0000" channel="BTV.id@SD">
-    <title>Berita Satu Utama</title>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261202053000 +0000" stop="20261202060000 +0000" channel="BTV.id@SD">
-    <title>Spot On</title>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261202060000 +0000" stop="20261202070000 +0000" channel="BTV.id@SD">
-    <title>Berita Satu Pagi</title>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261202070000 +0000" stop="20261202070300 +0000" channel="BTV.id@SD">
-    <title>Indonesia Raya</title>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261202070300 +0000" stop="20261202083000 +0000" channel="BTV.id@SD">
-    <title>Jalan Dakwah</title>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261202083000 +0000" stop="20261202090000 +0000" channel="BTV.id@SD">
-    <title>Pecah Telur</title>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261202090000 +0000" stop="20261202090500 +0000" channel="BTV.id@SD">
-    <title>Berita Satu Terkini</title>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261202090500 +0000" stop="20261202091500 +0000" channel="BTV.id@SD">
-    <title>Pecah Telur</title>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261202091500 +0000" stop="20261202094500 +0000" channel="BTV.id@SD">
-    <title>Kuyliner</title>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261202094500 +0000" stop="20261202100000 +0000" channel="BTV.id@SD">
-    <title>Masak Ala Devina Hermawan</title>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261202100000 +0000" stop="20261202100500 +0000" channel="BTV.id@SD">
-    <title>Berita Satu Terkini</title>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261202100500 +0000" stop="20261202103000 +0000" channel="BTV.id@SD">
-    <title>Masak Ala Devina Hermawan</title>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261202103000 +0000" stop="20261202110000 +0000" channel="BTV.id@SD">
-    <title>Investor Market Today</title>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261202110000 +0000" stop="20261202113000 +0000" channel="BTV.id@SD">
-    <title>Jendela Nusantara</title>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261202113000 +0000" stop="20261202120000 +0000" channel="BTV.id@SD">
-    <title>Indonesia Update Dari Nol</title>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261202120000 +0000" stop="20261202130000 +0000" channel="BTV.id@SD">
-    <title>Berita Satu Siang</title>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261202130000 +0000" stop="20261202130500 +0000" channel="BTV.id@SD">
-    <title>Berita Satu Terkini</title>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261202130500 +0000" stop="20261202133000 +0000" channel="BTV.id@SD">
-    <title>Berita Satu Siang</title>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261202133000 +0000" stop="20261202143000 +0000" channel="BTV.id@SD">
-    <title>Jalan Dakwah</title>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261202143000 +0000" stop="20261202153000 +0000" channel="BTV.id@SD">
-    <title>Pecah Telur</title>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261202153000 +0000" stop="20261202160000 +0000" channel="BTV.id@SD">
-    <title>Jendela Dunia</title>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261202160000 +0000" stop="20261202163000 +0000" channel="BTV.id@SD">
-    <title>Berita Kriminal</title>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261202163000 +0000" stop="20261202170000 +0000" channel="BTV.id@SD">
-    <title>Berita Satu Sore</title>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261202170000 +0000" stop="20261202170500 +0000" channel="BTV.id@SD">
-    <title>Berita Satu Terkini</title>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261202170500 +0000" stop="20261202180000 +0000" channel="BTV.id@SD">
-    <title>Berita Satu Sore</title>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261202180000 +0000" stop="20261202183000 +0000" channel="BTV.id@SD">
-    <title>Berita Merah Putih</title>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261202183000 +0000" stop="20261202200000 +0000" channel="BTV.id@SD">
-    <title>Berita Satu Utama</title>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261202200000 +0000" stop="20261202210000 +0000" channel="BTV.id@SD">
-    <title>Berita Satu Malam</title>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261202210000 +0000" stop="20261202220000 +0000" channel="BTV.id@SD">
-    <title>Jendela Dunia</title>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261202220000 +0000" stop="20261202230000 +0000" channel="BTV.id@SD">
-    <title>Berita Satu Utama</title>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261202230000 +0000" stop="20261203000000 +0000" channel="BTV.id@SD">
-    <title>Berita Satu Malam</title>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261203000000 +0000" stop="20261203010000 +0000" channel="BTV.id@SD">
-    <title>Mitos Tengah Malam</title>
-    <date>20261203</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261203010000 +0000" stop="20261203014500 +0000" channel="BTV.id@SD">
-    <title>Supercar Championship</title>
-    <date>20261203</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261203014500 +0000" stop="20261203022700 +0000" channel="BTV.id@SD">
-    <title>TCR World Tour</title>
-    <date>20261203</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261203022700 +0000" stop="20261203023000 +0000" channel="BTV.id@SD">
-    <title>Tanah Airku</title>
-    <date>20261203</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261203023000 +0000" stop="20261203030000 +0000" channel="BTV.id@SD">
-    <title>Saksi Mata</title>
-    <date>20261203</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261203030000 +0000" stop="20261203033000 +0000" channel="BTV.id@SD">
-    <title>Indonesia Update: Ekspos</title>
-    <date>20261203</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261203033000 +0000" stop="20261203040000 +0000" channel="BTV.id@SD">
-    <title>Berita Kriminal</title>
-    <date>20261203</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261203040000 +0000" stop="20261203043000 +0000" channel="BTV.id@SD">
-    <title>Berita Satu Sore</title>
-    <date>20261203</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261203043000 +0000" stop="20261203050000 +0000" channel="BTV.id@SD">
-    <title>Berita Satu Malam</title>
-    <date>20261203</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261203050000 +0000" stop="20261203053000 +0000" channel="BTV.id@SD">
-    <title>Berita Satu Utama</title>
-    <date>20261203</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261203053000 +0000" stop="20261203060000 +0000" channel="BTV.id@SD">
-    <title>Spot On</title>
-    <date>20261203</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261203060000 +0000" stop="20261203070000 +0000" channel="BTV.id@SD">
-    <title>Berita Satu Pagi</title>
-    <date>20261203</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261203070000 +0000" stop="20261203070300 +0000" channel="BTV.id@SD">
-    <title>Indonesia Raya</title>
-    <date>20261203</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261203070300 +0000" stop="20261203083000 +0000" channel="BTV.id@SD">
-    <title>Jalan Dakwah</title>
-    <date>20261203</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261203083000 +0000" stop="20261203090000 +0000" channel="BTV.id@SD">
-    <title>Pecah Telur</title>
-    <date>20261203</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261203090000 +0000" stop="20261203090500 +0000" channel="BTV.id@SD">
-    <title>Berita Satu Terkini</title>
-    <date>20261203</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261203090500 +0000" stop="20261203091500 +0000" channel="BTV.id@SD">
-    <title>Pecah Telur</title>
-    <date>20261203</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261203091500 +0000" stop="20261203094500 +0000" channel="BTV.id@SD">
-    <title>Kuyliner</title>
-    <date>20261203</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261203094500 +0000" stop="20261203100000 +0000" channel="BTV.id@SD">
-    <title>Masak Ala Devina Hermawan</title>
-    <date>20261203</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261203100000 +0000" stop="20261203100500 +0000" channel="BTV.id@SD">
-    <title>Berita Satu Terkini</title>
-    <date>20261203</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261203100500 +0000" stop="20261203103000 +0000" channel="BTV.id@SD">
-    <title>Masak Ala Devina Hermawan</title>
-    <date>20261203</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261203103000 +0000" stop="20261203110000 +0000" channel="BTV.id@SD">
-    <title>Investor Market Today</title>
-    <date>20261203</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261203110000 +0000" stop="20261203113000 +0000" channel="BTV.id@SD">
-    <title>Jendela Nusantara</title>
-    <date>20261203</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261203113000 +0000" stop="20261203120000 +0000" channel="BTV.id@SD">
-    <title>Indonesia Update: Ototekno</title>
-    <date>20261203</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261203120000 +0000" stop="20261203130000 +0000" channel="BTV.id@SD">
-    <title>Berita Satu Siang</title>
-    <date>20261203</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261203130000 +0000" stop="20261203130500 +0000" channel="BTV.id@SD">
-    <title>Berita Satu Terkini</title>
-    <date>20261203</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261203130500 +0000" stop="20261203133000 +0000" channel="BTV.id@SD">
-    <title>Berita Satu Siang</title>
-    <date>20261203</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261203133000 +0000" stop="20261203143000 +0000" channel="BTV.id@SD">
-    <title>Jalan Dakwah</title>
-    <date>20261203</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261203143000 +0000" stop="20261203153000 +0000" channel="BTV.id@SD">
-    <title>Pecah Telur</title>
-    <date>20261203</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261203153000 +0000" stop="20261203160000 +0000" channel="BTV.id@SD">
-    <title>Jendela Dunia</title>
-    <date>20261203</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261203160000 +0000" stop="20261203163000 +0000" channel="BTV.id@SD">
-    <title>Berita Kriminal</title>
-    <date>20261203</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261203163000 +0000" stop="20261203170000 +0000" channel="BTV.id@SD">
-    <title>Berita Satu Sore</title>
-    <date>20261203</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261203170000 +0000" stop="20261203170500 +0000" channel="BTV.id@SD">
-    <title>Berita Satu Terkini</title>
-    <date>20261203</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261203170500 +0000" stop="20261203180000 +0000" channel="BTV.id@SD">
-    <title>Berita Satu Sore</title>
-    <date>20261203</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261203180000 +0000" stop="20261203183000 +0000" channel="BTV.id@SD">
-    <title>Berita Merah Putih</title>
-    <date>20261203</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261203183000 +0000" stop="20261203200000 +0000" channel="BTV.id@SD">
-    <title>Berita Satu Utama</title>
-    <date>20261203</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261203200000 +0000" stop="20261203210000 +0000" channel="BTV.id@SD">
-    <title>Berita Satu Malam</title>
-    <date>20261203</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261203210000 +0000" stop="20261203220000 +0000" channel="BTV.id@SD">
-    <title>Jendela Dunia</title>
-    <date>20261203</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261203220000 +0000" stop="20261203230000 +0000" channel="BTV.id@SD">
-    <title>Berita Satu Utama</title>
-    <date>20261203</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261203230000 +0000" stop="20261204000000 +0000" channel="BTV.id@SD">
-    <title>Berita Satu Malam</title>
-    <date>20261203</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261204000000 +0000" stop="20261204010000 +0000" channel="BTV.id@SD">
-    <title>Mitos Tengah Malam</title>
-    <date>20261204</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261204010000 +0000" stop="20261204010300 +0000" channel="BTV.id@SD">
-    <title>Tanah Airku</title>
-    <date>20261204</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261204050000 +0000" stop="20261204060000 +0000" channel="BTV.id@SD">
-    <title>Berita Satu Utama</title>
     <date>20261204</date>
     <audio>
       <stereo>stereo</stereo>

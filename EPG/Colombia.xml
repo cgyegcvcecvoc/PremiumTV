@@ -1,14 +1,33 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <tv generator-info-name="PremiumTV epg_build.py" generator-info-url="https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Colombia.xml">
+  <channel id="ESPNCO.sports">
+    <display-name>ESPN CO</display-name>
+    <icon src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/espn.png" />
+  </channel>
+  <channel id="custom.espncolombia">
+    <display-name>ESPN Colombia</display-name>
+    <icon src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/espn-latin-america-colombia-e2f56d64d47335b5a64f.png" />
+  </channel>
   <channel id="WinPlusFutbol.co@SD">
     <display-name>Win+ Futbol (1080p)</display-name>
     <icon src="https://i.imgur.com/0UN87vB.png" />
+  </channel>
+  <channel id="WinSport.sports">
+    <display-name>Win+ Sport</display-name>
+    <icon src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/win-plus-sport-2572a553db0144fba4e9.png" />
   </channel>
   <channel id="WinSports.co@SD">
     <display-name>Win Sports</display-name>
     <display-name>CO - Win Sports</display-name>
     <display-name>WinSports.co</display-name>
+    <display-name>Win Sports (Backup 1)</display-name>
+    <display-name>Win Sports (Backup 2)</display-name>
+    <display-name>Win Sports (Backup 3)</display-name>
     <icon src="https://iptv-epg.org/images/qf8cCzX6Y-6eozUTeTAaClLULP9LQ0YY1PXsGIfSyHWhX0dnMm8BiGy0XCEqcSfyIZEuO-w89daoFj_0gxBkbd6TKotuYBEl1KvgsocLxfwb1a51" />
+  </channel>
+  <channel id="WinSports2.sports">
+    <display-name>Win Sports 2</display-name>
+    <icon src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/win-sports-632d301f5a.png" />
   </channel>
   <channel id="ElMundodelCampo.co@SD">
     <display-name>El Mundo del Campo (1080p)</display-name>
@@ -126,10 +145,6 @@
   <channel id="MasNorteTV.co@SD">
     <display-name>Mas Norte TV [Not 24/7]</display-name>
     <icon src="https://i.imgur.com/NmsWlj6.jpeg" />
-  </channel>
-  <channel id="premiumtv.colombia.mimusica_popular">
-    <display-name>Mimusica Popular</display-name>
-    <icon src="https://www.latingroup.us/images/logommpo.png" />
   </channel>
   <channel id="premiumtv.colombia.mitv_canal_20">
     <display-name>MiTv Canal 20</display-name>
@@ -399,9 +414,8 @@
     <icon src="https://i.imgur.com/RuQDwTt.jpeg" />
   </channel>
   <channel id="RCNMas.co@SD">
-    <display-name>RCN Más</display-name>
     <display-name>RCN Mas (1080p)</display-name>
-    <icon src="https://provider-static.plex.tv/epg/cms/production/114ff770-db66-459b-bc19-3ef4bfffe712/rcn-mas.png" />
+    <icon src="https://i.imgur.com/MJzuRAN.png" />
   </channel>
   <channel id="RCNNovelas.co@SD">
     <display-name>RCN Novelas (1080p)</display-name>
@@ -455,16 +469,6 @@
     <display-name>NTN24 (Backup 1)</display-name>
     <icon src="https://iptv-epg.org/images/YNimUE65GCbsxvnJGzjK59E686DMN2xY71H5MTf6t2tEumfTv4zRhkxlglpIlPV3vhdJ0NFR5uwAl92Ar4rvMQj6S2E7gfEV4bSJK8k3Oc4" />
   </channel>
-  <channel id="Eduvision.co@SD">
-    <display-name>Eduvision (1080p)</display-name>
-    <icon src="https://i.imgur.com/ppBdqel.png" />
-  </channel>
-  <channel id="Zoom.co@SD">
-    <display-name>Zoom (Colombia) (1080p)</display-name>
-    <display-name>CO - Zoom</display-name>
-    <display-name>Zoom.co</display-name>
-    <icon src="https://iptv-epg.org/images/Rzh6q_gLZt0XagLjGcVuzsoFnMhVkug3W_I7bGQm8N0ZmWSsNgpytJRtY0W5-avExSTKzbFoY0Ro6ir4Vzc4v8THdhLFcBjIvqzHDpv_tg" />
-  </channel>
   <channel id="CanalCineDios.co@SD">
     <display-name>Canal Cine Dios</display-name>
     <icon src="https://i.imgur.com/S4xqZgV.png" />
@@ -485,6 +489,10 @@
     <display-name>Origen Channel (1080p) [Geo-blocked]</display-name>
     <icon src="https://i.imgur.com/QI3b4HI.png" />
   </channel>
+  <channel id="Eduvision.co@SD">
+    <display-name>Eduvision (1080p)</display-name>
+    <icon src="https://i.imgur.com/ppBdqel.png" />
+  </channel>
   <channel id="MCITelevision.co@SD">
     <display-name>MCI Television (1080p)</display-name>
     <icon src="https://pbs.twimg.com/profile_images/1836009952420274177/FfYonU6r_400x400.jpg" />
@@ -501,14 +509,6 @@
     <display-name>Canal Congreso (Backup 1)</display-name>
     <icon src="https://i.imgur.com/erJDwtY.jpeg" />
   </channel>
-  <programme start="20261202000000 +0000" stop="20261202003000 +0000" channel="HogarTV.co@SD">
-    <title>Los Pasteles de OSS</title>
-    <desc>Un paseo por el mundo mágico, con las mejores recetas y secretos de pastelería, junto al reconocido Osiris Barbosa.</desc>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
   <programme start="20261202003000 +0000" stop="20261202013000 +0000" channel="HogarTV.co@SD">
     <title>Documentos TV</title>
     <desc>Un programa que trata sobre temas de actualidad y los procesos sociales e históricos en profundidad. Un espacio privilegiado para los documentales que no cambiaron después del cambio de periodismo.</desc>
@@ -1253,71 +1253,21 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261201234000 +0000" stop="20261202003000 +0000" channel="Telemundo.co">
-    <title>Caso cerrado</title>
-    <sub-title>Psicópata o profesional; La terraplanista</sub-title>
-    <desc>Ana es psicóloga y demanda a la paciente que le hizo perder su licencia profesional. María pide la custodia de su hijo y 20 mil dólares, porque su exesposo lo afecta con ideas de terraplanismo.</desc>
-    <category lang="es">Series</category>
-    <category lang="es">Reality</category>
-    <category lang="es">Law</category>
-    <category lang="es">Public affairs</category>
-    <category lang="es">Community</category>
-    <episode-num system="onscreen">E301</episode-num>
-    <credits>
-      <director>Tony Salup</director>
-      <actor>Ana María Polo</actor>
-    </credits>
-    <date>2020</date>
-    <icon src="http://dtil.tmsimg.com/assets/p217714_b_h8_ak.jpg?w=960&amp;h=540" />
-    <previously-shown />
-    <rating system="Instituto de Cinematografía y de las Artes Visuales">
-      <value>16</value>
-    </rating>
-    <rating system="USA Parental Rating">
-      <value>TV14</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>PG</value>
-    </rating>
-    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
-      <value>14</value>
-    </rating>
-    <rating system="Dirección General de Radio, Televisión y Cinematografía">
-      <value>B15</value>
-    </rating>
+  <programme start="20261204060000 +0000" stop="20261204063000 +0000" channel="HogarTV.co@SD">
+    <title>Armonizando Tu Vida</title>
+    <desc>Simón Heyllerk muestra y enseña diferentes técnicas para armonizar el hogar y tu vida. Conocimientos de Feng Shui y espiritualidad aplicada a la vida.</desc>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261202003000 +0000" stop="20261202012000 +0000" channel="Telemundo.co">
-    <title>Caso cerrado</title>
-    <sub-title>El perro; Beso de payaso</sub-title>
-    <desc>El novio de Laura le cuidaba la mascota, el animal ingiere cocaína y aparece muerto. Andrés le practica sexo oral a su mujer durante la menstruación, le causa lesiones físicas y psicológicas.</desc>
-    <category lang="es">Series</category>
-    <category lang="es">Reality</category>
-    <category lang="es">Law</category>
-    <category lang="es">Public affairs</category>
-    <category lang="es">Community</category>
-    <episode-num system="onscreen">E302</episode-num>
-    <credits>
-      <director>Tony Salup</director>
-      <actor>Ana María Polo</actor>
-    </credits>
-    <date>2026</date>
-    <icon src="http://dtil.tmsimg.com/assets/p217714_b_h8_ak.jpg?w=960&amp;h=540" />
-    <previously-shown />
-    <rating system="Consejo Nacional de Televisión">
-      <value>R</value>
-    </rating>
-    <rating system="USA Parental Rating">
-      <value>TV14</value>
-    </rating>
-    <rating system="Canadian Parental Rating">
-      <value>PG</value>
-    </rating>
-    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
-      <value>14</value>
-    </rating>
-    <rating system="Dirección General de Radio, Televisión y Cinematografía">
-      <value>B15</value>
-    </rating>
+  <programme start="20261204063000 +0000" stop="20261204073000 +0000" channel="HogarTV.co@SD">
+    <title>Salud y Belleza</title>
+    <desc>Todos los consejos y herramientas para cuidar la salud y la belleza.</desc>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
   <programme start="20261202012000 +0000" stop="20261202021000 +0000" channel="Telemundo.co">
     <title>Caso cerrado</title>
@@ -3026,13 +2976,72 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261202000000 +0000" stop="20261202010000 +0000" channel="CitytvBogota.co@SD">
-    <title>The Price Is Right</title>
-    <desc>Television's longest-running game show, featuring host Drew Carey, where audience members try to win cash and prizes.</desc>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261204055000 +0000" stop="20261204064000 +0000" channel="Telemundo.co">
+    <title>Enemigo íntimo</title>
+    <sub-title>Tras la pista del soplón</sub-title>
+    <desc>Don Jesús se enfoca en descubrir quién delata los movimientos de Los Zopilotes y tiene un plan para atraparlo. Roxana se entera del próximo encuentro y piensa en arruinarles la fiesta.</desc>
+    <category lang="es">Series</category>
+    <category lang="es">Soap</category>
+    <category lang="es">Romance</category>
+    <category lang="es">Drama</category>
+    <episode-num system="onscreen">S2 E32</episode-num>
+    <credits>
+      <director>Walter Dohener</director>
+      <director>Danny Gavidia</director>
+      <director>Felipe Aguilar</director>
+      <actor>Fernanda Castillo</actor>
+      <actor>Raúl Méndez</actor>
+      <actor>Matías Novoa</actor>
+    </credits>
+    <date>2020</date>
+    <icon src="http://dtil.tmsimg.com/assets/p15037493_b_h8_ac.jpg?w=960&amp;h=540" />
+    <previously-shown />
+    <rating system="USA Parental Rating">
+      <value>TV14</value>
+    </rating>
+    <rating system="Dirección General de Radio, Televisión y Cinematografía">
+      <value>B15</value>
+    </rating>
+    <rating system="Canadian Parental Rating">
+      <value>18+</value>
+    </rating>
+    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
+      <value>16</value>
+    </rating>
+  </programme>
+  <programme start="20261204064000 +0000" stop="20261204073000 +0000" channel="Telemundo.co">
+    <title>La Doña</title>
+    <sub-title>Pistas del crimen</sub-title>
+    <desc>Saúl y Lopecito revisan vídeos en el backup del disco de vigilancia de la naviera y ven a Altagracia con Miguel Preciado.</desc>
+    <category lang="es">Series</category>
+    <category lang="es">Soap</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Romance</category>
+    <episode-num system="onscreen">S1 E23</episode-num>
+    <credits>
+      <director>Carlos Villegas</director>
+      <actor>Aracely Arámbula</actor>
+      <actor>David Chocarro</actor>
+      <actor>Danna Paola</actor>
+    </credits>
+    <date>2016</date>
+    <icon src="http://dtil.tmsimg.com/assets/p13438024_b_h8_ah.jpg?w=960&amp;h=540" />
+    <previously-shown />
+    <rating system="USA Parental Rating">
+      <value>TV14</value>
+    </rating>
+    <rating system="Canadian Parental Rating">
+      <value>14+</value>
+    </rating>
+    <rating system="Régie du cinéma">
+      <value>13+</value>
+    </rating>
+    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
+      <value>16</value>
+    </rating>
+    <rating system="Dirección General de Radio, Televisión y Cinematografía">
+      <value>B15</value>
+    </rating>
   </programme>
   <programme start="20261202010000 +0000" stop="20261202013000 +0000" channel="CitytvBogota.co@SD">
     <title>Adam's Law</title>
@@ -3562,6 +3571,22 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
+  <programme start="20261204060000 +0000" stop="20261204070000 +0000" channel="CitytvBogota.co@SD">
+    <title>CityNews at 5 Toronto</title>
+    <desc>Coverage of the day's top news stories.</desc>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261204070000 +0000" stop="20261204080000 +0000" channel="CitytvBogota.co@SD">
+    <title>CityNews at 6 Toronto</title>
+    <desc>Coverage of the day's top news stories.</desc>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
   <programme start="20261202010000 +0000" stop="20261202013000 +0000" channel="NuestraTeleInternacional.co@SD">
     <title>Buen día, Colombia</title>
     <desc>Un espacio donde se abordan temas de interés. Además, se incluyen entrevistas y grandes invitados para que el público pueda hacer a un lado sus preocupaciones.</desc>
@@ -3999,72 +4024,18 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261202000100 +0000" stop="20261202000400 +0000" channel="OasisTV.co@SD">
-    <title>м/ф Смешарики Азбука цифровой грамотности 01 Аватарка</title>
-    <date>20261202</date>
+  <programme start="20261204060000 +0000" stop="20261204070000 +0000" channel="NuestraTeleInternacional.co@SD">
+    <title>Garzón vive</title>
+    <desc>La increíble historia de un hombre increíble. De origen humilde y futuro poco promisorio, Jaime Garzón terminó poniendo a sus pies a todo un país. Y todo gracias a su inteligencia, a su prodigioso talento para imitar y a su agudo sentido del humor.</desc>
+    <date>20261204</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261202000400 +0000" stop="20261202000700 +0000" channel="OasisTV.co@SD">
-    <title>м/ф Смешарики Азбука цифровой грамотности 02 Спящая красавица</title>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261202000700 +0000" stop="20261202001000 +0000" channel="OasisTV.co@SD">
-    <title>м/ф Смешарики Азбука цифровой грамотности 03 Дракон</title>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261202001000 +0000" stop="20261202001300 +0000" channel="OasisTV.co@SD">
-    <title>м/ф Смешарики Азбука цифровой грамотности 04 Вредители</title>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261202001300 +0000" stop="20261202001600 +0000" channel="OasisTV.co@SD">
-    <title>м/ф Смешарики Азбука цифровой грамотности 05 На крючке</title>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261202001600 +0000" stop="20261202001900 +0000" channel="OasisTV.co@SD">
-    <title>м/ф Смешарики Азбука цифровой грамотности 06 Джекпот</title>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261202001900 +0000" stop="20261202002200 +0000" channel="OasisTV.co@SD">
-    <title>м/ф Смешарики Азбука цифровой грамотности 07 Как Пушкин</title>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261202002200 +0000" stop="20261202002300 +0000" channel="OasisTV.co@SD">
-    <title>м/ф Смешарики Азбука чтения 01 Читать всегда – читать везде!</title>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261202002300 +0000" stop="20261202002400 +0000" channel="OasisTV.co@SD">
-    <title>м/ф Смешарики Азбука чтения 03 Любишь книгу – больше знаешь</title>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261202002400 +0000" stop="20261202002500 +0000" channel="OasisTV.co@SD">
-    <title>м/ф Смешарики Азбука чтения 04 Чтение расширяет горизонты</title>
-    <date>20261202</date>
+  <programme start="20261204070000 +0000" stop="20261204090000 +0000" channel="NuestraTeleInternacional.co@SD">
+    <title>Noticias RCN</title>
+    <desc>Un espacio para encontrar contenidos de opinión, análisis y debate. Toda la información originada desde el lugar de la noticia.</desc>
+    <date>20261204</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
@@ -4394,24 +4365,6 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261201230000 +0000" stop="20261202000000 +0000" channel="NoticiasRCN.co@SD">
-    <title>Noticias RCN</title>
-    <desc>Todos los sucesos actuales de política, clima, negocios, análisis y los últimos acontecimientos.</desc>
-    <category lang="es">En Español</category>
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <date>20141213</date>
-    <rating><value>TV-14</value></rating>
-  </programme>
-  <programme start="20261202000000 +0000" stop="20261202010000 +0000" channel="NoticiasRCN.co@SD">
-    <title>El informativo</title>
-    <desc>Las noticias de América Latina y el mundo, con los puntos de vista de expertos, analistas y corresponsales.</desc>
-    <category lang="es">En Español</category>
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <date>20081109</date>
-    <rating><value>TV-14</value></rating>
-  </programme>
   <programme start="20261202010000 +0000" stop="20261202020000 +0000" channel="NoticiasRCN.co@SD">
     <title>Noticias RCN</title>
     <desc>Todos los sucesos actuales de política, clima, negocios, análisis y los últimos acontecimientos.</desc>
@@ -4436,7 +4389,7 @@
     <category lang="es">En Español</category>
     <episode-num system="xmltv_ns">0.0.0/1</episode-num>
     <episode-num system="onscreen">S01E01</episode-num>
-    <date>20261101</date>
+    <date>20261201</date>
     <rating><value>TV-14</value></rating>
   </programme>
   <programme start="20261202043000 +0000" stop="20261202050000 +0000" channel="NoticiasRCN.co@SD">
@@ -4492,7 +4445,7 @@
     <category lang="es">En Español</category>
     <episode-num system="xmltv_ns">0.0.0/1</episode-num>
     <episode-num system="onscreen">S01E01</episode-num>
-    <date>20261101</date>
+    <date>20261201</date>
     <rating><value>TV-14</value></rating>
   </programme>
   <programme start="20261202100000 +0000" stop="20261202103000 +0000" channel="NoticiasRCN.co@SD">
@@ -4604,6 +4557,215 @@
     <rating><value>TV-14</value></rating>
   </programme>
   <programme start="20261202230000 +0000" stop="20261203000000 +0000" channel="NoticiasRCN.co@SD">
+    <title>Noticias RCN</title>
+    <desc>Todos los sucesos actuales de política, clima, negocios, análisis y los últimos acontecimientos.</desc>
+    <category lang="es">En Español</category>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <date>20141213</date>
+    <rating><value>TV-14</value></rating>
+  </programme>
+  <programme start="20261203000000 +0000" stop="20261203010000 +0000" channel="NoticiasRCN.co@SD">
+    <title>El informativo</title>
+    <desc>Las noticias de América Latina y el mundo, con los puntos de vista de expertos, analistas y corresponsales.</desc>
+    <category lang="es">En Español</category>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <date>20081109</date>
+    <rating><value>TV-14</value></rating>
+  </programme>
+  <programme start="20261203010000 +0000" stop="20261203020000 +0000" channel="NoticiasRCN.co@SD">
+    <title>Noticias RCN</title>
+    <desc>Todos los sucesos actuales de política, clima, negocios, análisis y los últimos acontecimientos.</desc>
+    <category lang="es">En Español</category>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <date>20141213</date>
+    <rating><value>TV-14</value></rating>
+  </programme>
+  <programme start="20261203020000 +0000" stop="20261203030000 +0000" channel="NoticiasRCN.co@SD">
+    <title>El informativo</title>
+    <desc>Las noticias de América Latina y el mundo, con los puntos de vista de expertos, analistas y corresponsales.</desc>
+    <category lang="es">En Español</category>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <date>20081109</date>
+    <rating><value>TV-14</value></rating>
+  </programme>
+  <programme start="20261203030000 +0000" stop="20261203043000 +0000" channel="NoticiasRCN.co@SD">
+    <title>La FM Más fútbol</title>
+    <desc>Un resumen del programa más escuchado de la radio con toda la actualidad del deporte, análisis, debate y el mejor entretenimiento.</desc>
+    <category lang="es">En Español</category>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <date>20261201</date>
+    <rating><value>TV-14</value></rating>
+  </programme>
+  <programme start="20261203043000 +0000" stop="20261203050000 +0000" channel="NoticiasRCN.co@SD">
+    <title>Deportistas de lujo</title>
+    <sub-title>Episode 1</sub-title>
+    <desc>Programa enfocado en conocer más detalladamente a los protagonistas que se destacan en las diferentes disciplinas deportivas.</desc>
+    <category lang="es">En Español</category>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <date>20220220</date>
+    <rating><value>TV-14</value></rating>
+  </programme>
+  <programme start="20261203050000 +0000" stop="20261203060000 +0000" channel="NoticiasRCN.co@SD">
+    <title>El informativo</title>
+    <desc>Las noticias de América Latina y el mundo, con los puntos de vista de expertos, analistas y corresponsales.</desc>
+    <category lang="es">En Español</category>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <date>20081109</date>
+    <rating><value>TV-14</value></rating>
+  </programme>
+  <programme start="20261203060000 +0000" stop="20261203070000 +0000" channel="NoticiasRCN.co@SD">
+    <title>Noticias RCN</title>
+    <desc>Todos los sucesos actuales de política, clima, negocios, análisis y los últimos acontecimientos.</desc>
+    <category lang="es">En Español</category>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <date>20141213</date>
+    <rating><value>TV-14</value></rating>
+  </programme>
+  <programme start="20261203070000 +0000" stop="20261203080000 +0000" channel="NoticiasRCN.co@SD">
+    <title>El informativo</title>
+    <desc>Las noticias de América Latina y el mundo, con los puntos de vista de expertos, analistas y corresponsales.</desc>
+    <category lang="es">En Español</category>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <date>20081109</date>
+    <rating><value>TV-14</value></rating>
+  </programme>
+  <programme start="20261203080000 +0000" stop="20261203083000 +0000" channel="NoticiasRCN.co@SD">
+    <title>Deportistas de lujo</title>
+    <sub-title>Episode 1</sub-title>
+    <desc>Programa enfocado en conocer más detalladamente a los protagonistas que se destacan en las diferentes disciplinas deportivas.</desc>
+    <category lang="es">En Español</category>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <date>20220220</date>
+    <rating><value>TV-14</value></rating>
+  </programme>
+  <programme start="20261203083000 +0000" stop="20261203100000 +0000" channel="NoticiasRCN.co@SD">
+    <title>La FM Más fútbol</title>
+    <desc>Un resumen del programa más escuchado de la radio con toda la actualidad del deporte, análisis, debate y el mejor entretenimiento.</desc>
+    <category lang="es">En Español</category>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <date>20261201</date>
+    <rating><value>TV-14</value></rating>
+  </programme>
+  <programme start="20261203100000 +0000" stop="20261203103000 +0000" channel="NoticiasRCN.co@SD">
+    <title>La FM de RCN</title>
+    <desc>Un noticiero con el más completo análisis de la información de Colombia y el mundo.</desc>
+    <category lang="es">En Español</category>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <date>20231002</date>
+    <rating><value>TV-14</value></rating>
+  </programme>
+  <programme start="20261203103000 +0000" stop="20261203110000 +0000" channel="NoticiasRCN.co@SD">
+    <title>El informativo</title>
+    <desc>Las noticias de América Latina y el mundo, con los puntos de vista de expertos, analistas y corresponsales.</desc>
+    <category lang="es">En Español</category>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <date>20081109</date>
+    <rating><value>TV-14</value></rating>
+  </programme>
+  <programme start="20261203110000 +0000" stop="20261203120000 +0000" channel="NoticiasRCN.co@SD">
+    <title>Noticias RCN</title>
+    <desc>Un espacio para encontrar contenidos de opinión, análisis y debate. Toda la información originada desde el lugar de la noticia.</desc>
+    <category lang="es">En Español</category>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <date>19991213</date>
+    <rating><value>TV-14</value></rating>
+  </programme>
+  <programme start="20261203120000 +0000" stop="20261203130000 +0000" channel="NoticiasRCN.co@SD">
+    <title>La FM de RCN</title>
+    <desc>Un noticiero con el más completo análisis de la información de Colombia y el mundo.</desc>
+    <category lang="es">En Español</category>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <date>20231002</date>
+    <rating><value>TV-14</value></rating>
+  </programme>
+  <programme start="20261203130000 +0000" stop="20261203140000 +0000" channel="NoticiasRCN.co@SD">
+    <title>Noticias RCN</title>
+    <desc>Todos los sucesos actuales de política, clima, negocios, análisis y los últimos acontecimientos.</desc>
+    <category lang="es">En Español</category>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <date>20141213</date>
+    <rating><value>TV-14</value></rating>
+  </programme>
+  <programme start="20261203140000 +0000" stop="20261203150000 +0000" channel="NoticiasRCN.co@SD">
+    <title>El informativo</title>
+    <desc>Las noticias de América Latina y el mundo, con los puntos de vista de expertos, analistas y corresponsales.</desc>
+    <category lang="es">En Español</category>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <date>20081109</date>
+    <rating><value>TV-14</value></rating>
+  </programme>
+  <programme start="20261203150000 +0000" stop="20261203160000 +0000" channel="NoticiasRCN.co@SD">
+    <title>Noticias RCN</title>
+    <desc>Todos los sucesos actuales de política, clima, negocios, análisis y los últimos acontecimientos.</desc>
+    <category lang="es">En Español</category>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <date>20141213</date>
+    <rating><value>TV-14</value></rating>
+  </programme>
+  <programme start="20261203160000 +0000" stop="20261203180000 +0000" channel="NoticiasRCN.co@SD">
+    <title>La mañana</title>
+    <desc>Noticias de actualidad con temas que marcan la agenda informativa en América y el mundo todos los días.</desc>
+    <category lang="es">En Español</category>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <date>20081110</date>
+    <rating><value>TV-14</value></rating>
+  </programme>
+  <programme start="20261203180000 +0000" stop="20261203200000 +0000" channel="NoticiasRCN.co@SD">
+    <title>Noticias RCN</title>
+    <desc>Todos los sucesos actuales de política, clima, negocios, análisis y los últimos acontecimientos.</desc>
+    <category lang="es">En Español</category>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <date>20141213</date>
+    <rating><value>TV-14</value></rating>
+  </programme>
+  <programme start="20261203200000 +0000" stop="20261203210000 +0000" channel="NoticiasRCN.co@SD">
+    <title>El informativo</title>
+    <desc>Las noticias de América Latina y el mundo, con los puntos de vista de expertos, analistas y corresponsales.</desc>
+    <category lang="es">En Español</category>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <date>20081109</date>
+    <rating><value>TV-14</value></rating>
+  </programme>
+  <programme start="20261203210000 +0000" stop="20261203220000 +0000" channel="NoticiasRCN.co@SD">
+    <title>Noticias RCN</title>
+    <desc>Todos los sucesos actuales de política, clima, negocios, análisis y los últimos acontecimientos.</desc>
+    <category lang="es">En Español</category>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <date>20141213</date>
+    <rating><value>TV-14</value></rating>
+  </programme>
+  <programme start="20261203220000 +0000" stop="20261203230000 +0000" channel="NoticiasRCN.co@SD">
+    <title>El informativo</title>
+    <desc>Las noticias de América Latina y el mundo, con los puntos de vista de expertos, analistas y corresponsales.</desc>
+    <category lang="es">En Español</category>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <date>20081109</date>
+    <rating><value>TV-14</value></rating>
+  </programme>
+  <programme start="20261203230000 +0000" stop="20261204000000 +0000" channel="NoticiasRCN.co@SD">
     <title>Noticias RCN</title>
     <desc>Todos los sucesos actuales de política, clima, negocios, análisis y los últimos acontecimientos.</desc>
     <category lang="es">En Español</category>
@@ -4945,6 +5107,14 @@
   <programme start="20261204050000 +0000" stop="20261204070000 +0000" channel="NTN24.co@SD">
     <title>Live: La tarde</title>
     <desc>Análisis y debate sobre las noticias más relevantes de la región y el mundo.</desc>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261204070000 +0000" stop="20261204080000 +0000" channel="NTN24.co@SD">
+    <title>Live: La noche</title>
+    <desc>Un espacio en el que el periodismo serio, responsable y honesto, presenta debates sobre los temas más importantes del país y del mundo desde diferentes puntos de vista, así el televidente podrá sacar sus propias conclusiones.</desc>
     <date>20261204</date>
     <audio>
       <stereo>stereo</stereo>

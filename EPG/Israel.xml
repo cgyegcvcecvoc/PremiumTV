@@ -41,6 +41,10 @@
     <display-name>5STARS.il</display-name>
     <icon src="https://iptv-epg.org/images/2zvFwPyJkT7vimUtsp_t3Qxd-vWR77c6W1sXb9sdSiXpqfynYZSBGAq9edpfHLb2_mVvDCLmcIOZwDBr0RxacYIKO2njq0LnWJT38zHRew" />
   </channel>
+  <channel id="five.stars.sports.com@five.stars.sports">
+    <display-name>Five Stars Sports</display-name>
+    <icon src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/five-stars-sports.png" />
+  </channel>
   <channel id="One2.il@SD">
     <display-name>One 2 (1080p)</display-name>
     <display-name>ONE2</display-name>
@@ -48,6 +52,12 @@
     <display-name>IL - ONE2</display-name>
     <display-name>ONE2.il</display-name>
     <icon src="https://epg.pw/media/images/epg/2026/11/06/20261106021741963141_96.png" />
+  </channel>
+  <channel id="custom.sport5">
+    <display-name>Sport5</display-name>
+    <display-name>Sport TV 5 [PT]</display-name>
+    <display-name>408040</display-name>
+    <icon src="https://epg.pw/media/images/epg/2024/12/31/20241231021935900572_14.png" />
   </channel>
   <channel id="RealityChannel.il@SD">
     <display-name>Reality Channel</display-name>
@@ -130,12 +140,7 @@
   </channel>
   <channel id="Channel9.il@SD">
     <display-name>Channel 9 (Israel) (1080p)</display-name>
-    <display-name>Channel 9</display-name>
-    <display-name>3501</display-name>
-    <display-name>Channel 9 (Norther Rivers)</display-name>
-    <display-name>451223</display-name>
-    <display-name>Channel 9 (Newcastle)</display-name>
-    <icon src="https://epg.pw/media/images/epg/2024/06/09/20240609084152843836_25.png" />
+    <icon src="https://i.imgur.com/pttM3KQ.png" />
   </channel>
   <channel id="i24NEWSArabic.il@SD">
     <display-name>i24NEWS Arabic (1080p)</display-name>
@@ -202,9 +207,6 @@
     <display-name>Viva Telenovelas (1080p)</display-name>
     <icon src="https://static.g-cdn.app/streams/viva-il.png" />
   </channel>
-  <programme start="20261201230000 +0000" stop="20261202003000 +0000" channel="5Gold.il@SD">
-    <title>סיאטל - מינסוטה, 97/8, מ. 5</title>
-  </programme>
   <programme start="20261202003000 +0000" stop="20261202024000 +0000" channel="5Gold.il@SD">
     <title>מיטב קרבות ה-UFC</title>
   </programme>
@@ -364,11 +366,14 @@
   <programme start="20261204053000 +0000" stop="20261204060000 +0000" channel="5Gold.il@SD">
     <title>גיבורים לנצח</title>
   </programme>
-  <programme start="20261201231000 +0000" stop="20261201235000 +0000" channel="5Sport4K.il@SD">
-    <title>ה. פ''ת - מ. פ''ת</title>
+  <programme start="20261204060000 +0000" stop="20261204063000 +0000" channel="5Gold.il@SD">
+    <title>גיבורים לנצח</title>
   </programme>
-  <programme start="20261201235000 +0000" stop="20261202003500 +0000" channel="5Sport4K.il@SD">
-    <title>ה. חיפה - ע. טבריה</title>
+  <programme start="20261204063000 +0000" stop="20261204070000 +0000" channel="5Gold.il@SD">
+    <title>סרטים אולימפיים</title>
+  </programme>
+  <programme start="20261204070000 +0000" stop="20261204073000 +0000" channel="5Gold.il@SD">
+    <title>סרטים אולימפיים</title>
   </programme>
   <programme start="20261202003500 +0000" stop="20261202030000 +0000" channel="5Sport4K.il@SD">
     <title>פורמולה 1</title>
@@ -478,8 +483,11 @@
   <programme start="20261204040000 +0000" stop="20261204062500 +0000" channel="5Sport4K.il@SD">
     <title>פורמולה 1</title>
   </programme>
-  <programme start="20261201224500 +0000" stop="20261202010500 +0000" channel="5Stars.il@SD">
-    <title>קליבלנד - לאס וגאס</title>
+  <programme start="20261204062500 +0000" stop="20261204071000 +0000" channel="5Sport4K.il@SD">
+    <title>ה. פ''ת - מ. פ''ת</title>
+  </programme>
+  <programme start="20261204071000 +0000" stop="20261204093500 +0000" channel="5Sport4K.il@SD">
+    <title>פורמולה 1</title>
   </programme>
   <programme start="20261202010500 +0000" stop="20261202024000 +0000" channel="5Stars.il@SD">
     <title>קלוז' - אל. רמלה</title>
@@ -574,8 +582,8 @@
   <programme start="20261204050500 +0000" stop="20261204064000 +0000" channel="5Stars.il@SD">
     <title>אנדולו אפס - ולנסיה</title>
   </programme>
-  <programme start="20261201234000 +0000" stop="20261202000500 +0000" channel="One2.il@SD">
-    <title>המיטב בסרייה A</title>
+  <programme start="20261204064000 +0000" stop="20261204081500 +0000" channel="5Stars.il@SD">
+    <title>פנרבחצ'ה - הכוכב האדום</title>
   </programme>
   <programme start="20261202000600 +0000" stop="20261202015100 +0000" channel="One2.il@SD">
     <title>Сассуоло – Наполи</title>
@@ -921,6 +929,125 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
+  <programme start="20261202025900 +0000" stop="20261202055900 +0000" channel="custom.sport5">
+    <title>Fora de Horas: Sem Transmissão</title>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261202055900 +0000" stop="20261202085900 +0000" channel="custom.sport5">
+    <title>Fora de Horas: Sem Transmissão</title>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261202085900 +0000" stop="20261202115900 +0000" channel="custom.sport5">
+    <title>Fora de Horas: Sem Transmissão</title>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261202115900 +0000" stop="20261202145900 +0000" channel="custom.sport5">
+    <title>Fora de Horas: Sem Transmissão</title>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261202145900 +0000" stop="20261202175900 +0000" channel="custom.sport5">
+    <title>Fora de Horas: Sem Transmissão</title>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261202175900 +0000" stop="20261202205900 +0000" channel="custom.sport5">
+    <title>Fora de Horas: Sem Transmissão</title>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261202205900 +0000" stop="20261202235900 +0000" channel="custom.sport5">
+    <title>Fora de Horas: Sem Transmissão</title>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261202235900 +0000" stop="20261203025900 +0000" channel="custom.sport5">
+    <title>Fora de Horas: Sem Transmissão</title>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203025900 +0000" stop="20261203055900 +0000" channel="custom.sport5">
+    <title>Fora de Horas: Sem Transmissão</title>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203055900 +0000" stop="20261203085900 +0000" channel="custom.sport5">
+    <title>Fora de Horas: Sem Transmissão</title>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203085900 +0000" stop="20261203115900 +0000" channel="custom.sport5">
+    <title>Fora de Horas: Sem Transmissão</title>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203115900 +0000" stop="20261203145900 +0000" channel="custom.sport5">
+    <title>Fora de Horas: Sem Transmissão</title>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203145900 +0000" stop="20261203175900 +0000" channel="custom.sport5">
+    <title>Fora de Horas: Sem Transmissão</title>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203175900 +0000" stop="20261203205900 +0000" channel="custom.sport5">
+    <title>Fora de Horas: Sem Transmissão</title>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203205900 +0000" stop="20261203235900 +0000" channel="custom.sport5">
+    <title>Fora de Horas: Sem Transmissão</title>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203235900 +0000" stop="20261204025900 +0000" channel="custom.sport5">
+    <title>Fora de Horas: Sem Transmissão</title>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261204025900 +0000" stop="20261205000000 +0000" channel="custom.sport5">
+    <title>Fora de Horas: Sem Transmissão</title>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
   <programme start="20261202020000 +0000" stop="20261202050000 +0000" channel="TheIsraeliNetwork.il@SD">
     <title>Programmes télévisés israéliens</title>
     <date>20261202</date>
@@ -1032,12 +1159,6 @@
     <audio>
       <stereo>stereo</stereo>
     </audio>
-  </programme>
-  <programme start="20261201231500 +0000" stop="20261202000500 +0000" channel="One.il@SD">
-    <title>אליפות העולם בפוקר 2025</title>
-  </programme>
-  <programme start="20261202000500 +0000" stop="20261202002000 +0000" channel="One.il@SD">
-    <title>את. מדריד - ברצלונה - תקציר מורחב</title>
   </programme>
   <programme start="20261202002000 +0000" stop="20261202023500 +0000" channel="One.il@SD">
     <title>רייס - טמפל</title>
@@ -1195,436 +1316,10 @@
   <programme start="20261204052000 +0000" stop="20261204060000 +0000" channel="One.il@SD">
     <title>המיטב בלה ליגה</title>
   </programme>
-  <programme start="20261202000000 +0000" stop="20261202003000 +0000" channel="Channel9.il@SD">
-    <title>TV Shop - Home Shopping</title>
-    <desc>Home shopping programme.</desc>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261204060000 +0000" stop="20261204065500 +0000" channel="One.il@SD">
+    <title>ברלוסקוני: קללת הניצחון</title>
   </programme>
-  <programme start="20261202003000 +0000" stop="20261202010000 +0000" channel="Channel9.il@SD">
-    <title>TV Shop - Home Shopping</title>
-    <desc>Home shopping programme.</desc>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261202010000 +0000" stop="20261202013000 +0000" channel="Channel9.il@SD">
-    <title>Skippy</title>
-    <desc>Sir Adrian Gillespie is entering a horse in the Corinthian Handicap, which is for amateur jockeys. He asks Mark if he would like to ride and he accepts.</desc>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261202013000 +0000" stop="20261202020000 +0000" channel="Channel9.il@SD">
-    <title>A Current Affair</title>
-    <desc>A Current Affair covers the realms of politics, crime, human rights, science, technology, celebrities and entertainment - all investigated by a dedicated team.</desc>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261202020000 +0000" stop="20261202023000 +0000" channel="Channel9.il@SD">
-    <title>Today Early News</title>
-    <desc>Today Early News with up to date news from Australia and around the world as well as the latest in sport and weather.</desc>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261202023000 +0000" stop="20261202060000 +0000" channel="Channel9.il@SD">
-    <title>Today</title>
-    <desc>Join Sylvia Jeffreys and Tom Steinfort along with the TODAY team as they bring you the latest in news, current affairs, sports, politics, entertainment, fashion, health and lifestyle.</desc>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261202060000 +0000" stop="20261202083000 +0000" channel="Channel9.il@SD">
-    <title>Today Extra Summer</title>
-    <desc>Join us for Today Extra Summer – an exciting mix of highlights from the year in review. Includes the best celebrity interviews, cooking with Australia's top chefs, music performances, the latest in fashion &amp; more.</desc>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261202083000 +0000" stop="20261202090000 +0000" channel="Channel9.il@SD">
-    <title>9News Morning</title>
-    <desc>Join 9News for up to the minute news on local and international news including sport and weather.</desc>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261202090000 +0000" stop="20261202100000 +0000" channel="Channel9.il@SD">
-    <title>Topknotz - Wild On Water</title>
-    <desc>In Fiji, a high-speed donut ride ends when Tom has a panic attack. The crew heads to Queenstown for a thrilling jetboat river ride. After causing chaos on the Carnival Splendor, the team sails the Mamanuca Islands where Miguel cooks.</desc>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261202100000 +0000" stop="20261202110000 +0000" channel="Channel9.il@SD">
-    <title>Topknotz - Wild On Water</title>
-    <desc>The crew tackles New Zealand's treacherous Kawarau River rafting, losing Denyer overboard. Rob and Tom meet top sailors at the SailGP. The crew accepts a 1980's dance-off challenge on a cruise ship. Finally, Rob is mentored by Ky Hurst.</desc>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261202110000 +0000" stop="20261202120000 +0000" channel="Channel9.il@SD">
-    <title>Pointless</title>
-    <desc>Gaming and kids' TV feature for today's players as Alexander and Gethin Jones join forces.</desc>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261202120000 +0000" stop="20261202130000 +0000" channel="Channel9.il@SD">
-    <title>Tipping Point</title>
-    <desc>Rob, Reni and Ivor compete as Ben Shephard hosts.</desc>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261202130000 +0000" stop="20261202140000 +0000" channel="Channel9.il@SD">
-    <title>9News Afternoon</title>
-    <desc>9News Afternoon, live and local with the latest news across Australia and around the world including sport and weather.</desc>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261202140000 +0000" stop="20261202150000 +0000" channel="Channel9.il@SD">
-    <title>Tipping Point Australia</title>
-    <desc>Tipping Point Australia will push contestants' luck to the very edge. Three contestants will go head to head against the mesmerising machine with one lucky contestant playing for the Jackpot. Hosted by Todd Woodbridge.</desc>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261202150000 +0000" stop="20261202160000 +0000" channel="Channel9.il@SD">
-    <title>9News</title>
-    <desc>Join 9News for the latest in news and events that affect you in your local city, as well as news from across Australia and the world.</desc>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261202160000 +0000" stop="20261202163000 +0000" channel="Channel9.il@SD">
-    <title>A Current Affair</title>
-    <desc>A Current Affair covers the realms of politics, crime, human rights, science, technology, celebrities and entertainment - all investigated by a dedicated team.</desc>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261202163000 +0000" stop="20261202173000 +0000" channel="Channel9.il@SD">
-    <title>Taronga: Who's Who In The Zoo</title>
-    <desc>Rhino Sentwali's dental exam turns critical after an IV failure, heartbreak strikes when elephant Anjalee's stalled labour ends in a stillbirth, and Sydney vets assess Tasmanian devil Regina for feared facial tumours.</desc>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261202173000 +0000" stop="20261202184000 +0000" channel="Channel9.il@SD">
-    <title>Budget Battlers</title>
-    <desc>For Asti and Milo, every unfinished job around the house is a weight to carry. The Battlers lighten the load and help them finally feel at home.</desc>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261202184000 +0000" stop="20261202195500 +0000" channel="Channel9.il@SD">
-    <title>Love Island: Australia</title>
-    <desc>Emotions are running high, and the Hotel Amor bombs are scouting their options amidst the fallout. With lots of tension and lots of tears, one Islander decides to leave the Villa.</desc>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261202195500 +0000" stop="20261202204500 +0000" channel="Channel9.il@SD">
-    <title>Croc Country</title>
-    <desc>Godzilla, a 4.3m icon croc, arrives at his new home. As work continues on the farm, the longest wet season in recent history is posing a challenge. With the paddocks waterlogged, Jesse saddles up to move his cattle to higher ground.</desc>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261202204500 +0000" stop="20261202213500 +0000" channel="Channel9.il@SD">
-    <title>Sight Unseen</title>
-    <desc>After losing her vision and being forced to quit her job, detective Tess Avery is haunted by the cases she left behind, until she meets an unusual seeing eye guide.</desc>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261202213500 +0000" stop="20261202223000 +0000" channel="Channel9.il@SD">
-    <title>Tipping Point</title>
-    <desc>Rob, Reni and Ivor compete as Ben Shephard hosts.</desc>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261202223000 +0000" stop="20261202230000 +0000" channel="Channel9.il@SD">
-    <title>TV Shop - Home Shopping</title>
-    <desc>Home shopping programme.</desc>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261202230000 +0000" stop="20261202233000 +0000" channel="Channel9.il@SD">
-    <title>TV Shop - Home Shopping</title>
-    <desc>Home shopping programme.</desc>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261202233000 +0000" stop="20261203000000 +0000" channel="Channel9.il@SD">
-    <title>Global Shop</title>
-    <desc>Home shopping programme.</desc>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261203000000 +0000" stop="20261203003000 +0000" channel="Channel9.il@SD">
-    <title>TV Shop - Home Shopping</title>
-    <desc>Home shopping programme.</desc>
-    <date>20261203</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261203003000 +0000" stop="20261203010000 +0000" channel="Channel9.il@SD">
-    <title>TV Shop - Home Shopping</title>
-    <desc>Home shopping programme.</desc>
-    <date>20261203</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261203010000 +0000" stop="20261203013000 +0000" channel="Channel9.il@SD">
-    <title>Skippy</title>
-    <desc>Sonny wins a trip for himself and a friend to Luna Park in a newspaper competition.</desc>
-    <date>20261203</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261203013000 +0000" stop="20261203020000 +0000" channel="Channel9.il@SD">
-    <title>A Current Affair</title>
-    <desc>A Current Affair covers the realms of politics, crime, human rights, science, technology, celebrities and entertainment - all investigated by a dedicated team.</desc>
-    <date>20261203</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261203020000 +0000" stop="20261203023000 +0000" channel="Channel9.il@SD">
-    <title>Today Early News</title>
-    <desc>Today Early News with up to date news from Australia and around the world as well as the latest in sport and weather.</desc>
-    <date>20261203</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261203023000 +0000" stop="20261203060000 +0000" channel="Channel9.il@SD">
-    <title>Today</title>
-    <desc>Join Sylvia Jeffreys and Tom Steinfort along with the TODAY team as they bring you the latest in news, current affairs, sports, politics, entertainment, fashion, health and lifestyle.</desc>
-    <date>20261203</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261203060000 +0000" stop="20261203083000 +0000" channel="Channel9.il@SD">
-    <title>Today Extra Summer</title>
-    <desc>Join us for Today Extra Summer – an exciting mix of highlights from the year in review. Includes the best celebrity interviews, cooking with Australia's top chefs, music performances, the latest in fashion &amp; more.</desc>
-    <date>20261203</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261203083000 +0000" stop="20261203090000 +0000" channel="Channel9.il@SD">
-    <title>9News Morning</title>
-    <desc>Join 9News for up to the minute news on local and international news including sport and weather.</desc>
-    <date>20261203</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261203090000 +0000" stop="20261203120000 +0000" channel="Channel9.il@SD">
-    <title>Australian Open</title>
-    <desc>WWOS Presents The 2026 Australian Open Golf from Kingston Heath Golf Club featuring Rory McIlroy, Cam Smith, Adam Scott, Min Woo Lee and Marc Leishman. Live play from 7:00AM AEDT.</desc>
-    <date>20261203</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261203120000 +0000" stop="20261203130000 +0000" channel="Channel9.il@SD">
-    <title>Tipping Point</title>
-    <desc>John, Nicky, and Matt are pitted against a mesmerising machine. There are mystery prizes and a jaw-dropping jackpot up for grabs for any player with the skill and strategy to see off their human rivals and conquer the machine.</desc>
-    <date>20261203</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261203130000 +0000" stop="20261203140000 +0000" channel="Channel9.il@SD">
-    <title>9News Afternoon</title>
-    <desc>9News Afternoon, live and local with the latest news across Australia and around the world including sport and weather.</desc>
-    <date>20261203</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261203140000 +0000" stop="20261203150000 +0000" channel="Channel9.il@SD">
-    <title>Tipping Point Australia</title>
-    <desc>Tipping Point Australia will push contestants' luck to the very edge. Three contestants will go head to head against the mesmerising machine with one lucky contestant playing for the Jackpot. Hosted by Todd Woodbridge.</desc>
-    <date>20261203</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261203150000 +0000" stop="20261203160000 +0000" channel="Channel9.il@SD">
-    <title>9News</title>
-    <desc>Join 9News for the latest in news and events that affect you in your local city, as well as news from across Australia and the world.</desc>
-    <date>20261203</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261203160000 +0000" stop="20261203163000 +0000" channel="Channel9.il@SD">
-    <title>A Current Affair</title>
-    <desc>A Current Affair covers the realms of politics, crime, human rights, science, technology, celebrities and entertainment - all investigated by a dedicated team.</desc>
-    <date>20261203</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261203163000 +0000" stop="20261203173000 +0000" channel="Channel9.il@SD">
-    <title>Great Getaways</title>
-    <desc>This week on Great Getaways; taking a culinary tour of Athens, powering up at Super Nintendo World at Universal Studios, recharging at a yoga retreat in Far North Queensland plus exploring Antarctica.</desc>
-    <date>20261203</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261203173000 +0000" stop="20261203183000 +0000" channel="Channel9.il@SD">
-    <title>Paramedics</title>
-    <desc>In a night of carnage on Perth roads, Dimi and Ven are called to the victims of a high-speed police chase. Ruby and Sarah come to the rescue of a motorcycle rider in agony with a suspected punctured lung.</desc>
-    <date>20261203</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261203183000 +0000" stop="20261203195000 +0000" channel="Channel9.il@SD">
-    <title>Love Island: Australia</title>
-    <desc>There's a noticeable lack of love in the Love Island Villa. The Islanders are divided, and just as tensions reach boiling point, Sophie is back to announce a double dumping!</desc>
-    <date>20261203</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261203195000 +0000" stop="20261203204500 +0000" channel="Channel9.il@SD">
-    <title>Pretty Hard Cases</title>
-    <desc>Kelly follows a tip from unofficial informant Lakyn on Stockwood dealer Cisco, while Sam sets her sights on the gang’s supply chain.</desc>
-    <date>20261203</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261203204500 +0000" stop="20261203213500 +0000" channel="Channel9.il@SD">
-    <title>Tipping Point</title>
-    <desc>John, Nicky, and Matt are pitted against a mesmerising machine. There are mystery prizes and a jaw-dropping jackpot up for grabs for any player with the skill and strategy to see off their human rivals and conquer the machine.</desc>
-    <date>20261203</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261203213500 +0000" stop="20261203223000 +0000" channel="Channel9.il@SD">
-    <title>Pointless</title>
-    <desc>Gethin Jones joins Alexander Armstrong and eight contestants vying for a Pointless trophy.</desc>
-    <date>20261203</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261203223000 +0000" stop="20261203230000 +0000" channel="Channel9.il@SD">
-    <title>TV Shop - Home Shopping</title>
-    <desc>Home shopping programme.</desc>
-    <date>20261203</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261203230000 +0000" stop="20261203233000 +0000" channel="Channel9.il@SD">
-    <title>TV Shop - Home Shopping</title>
-    <desc>Home shopping programme.</desc>
-    <date>20261203</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261203233000 +0000" stop="20261204000000 +0000" channel="Channel9.il@SD">
-    <title>Global Shop</title>
-    <desc>Home shopping programme.</desc>
-    <date>20261203</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261204000000 +0000" stop="20261204003000 +0000" channel="Channel9.il@SD">
-    <title>TV Shop - Home Shopping</title>
-    <desc>Home shopping programme.</desc>
-    <date>20261204</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261204003000 +0000" stop="20261204010000 +0000" channel="Channel9.il@SD">
-    <title>TV Shop - Home Shopping</title>
-    <desc>Home shopping programme.</desc>
-    <date>20261204</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261204010000 +0000" stop="20261204013000 +0000" channel="Channel9.il@SD">
-    <title>Skippy</title>
-    <desc>Two high-altitude hot-air balloonists bail out over the Waratah National Park. With the pair at Ranger Headquarters, Sonny and Skippy find the balloon and manage to get airborne.</desc>
-    <date>20261204</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261204013000 +0000" stop="20261204020000 +0000" channel="Channel9.il@SD">
-    <title>A Current Affair</title>
-    <desc>A Current Affair covers the realms of politics, crime, human rights, science, technology, celebrities and entertainment - all investigated by a dedicated team.</desc>
-    <date>20261204</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261204020000 +0000" stop="20261204023000 +0000" channel="Channel9.il@SD">
-    <title>Today Early News</title>
-    <desc>Today Early News with up to date news from Australia and around the world as well as the latest in sport and weather.</desc>
-    <date>20261204</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261204023000 +0000" stop="20261204060000 +0000" channel="Channel9.il@SD">
-    <title>Today</title>
-    <desc>Join Sylvia Jeffreys and Tom Steinfort along with the TODAY team as they bring you the latest in news, current affairs, sports, politics, entertainment, fashion, health and lifestyle.</desc>
-    <date>20261204</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261204065500 +0000" stop="20261204075000 +0000" channel="One.il@SD">
+    <title>ברלוסקוני: קללת הניצחון</title>
   </programme>
 </tv>

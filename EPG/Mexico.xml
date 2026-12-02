@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <tv generator-info-name="PremiumTV epg_build.py" generator-info-url="https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Mexico.xml">
+  <channel id="M-Sports">
+    <display-name>AYM Sports</display-name>
+    <icon src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/m-sports.png" />
+  </channel>
   <channel id="premiumtv.mexico.azteca_deportes">
     <display-name>Azteca Deportes</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Aztecadeporteslogo.png/250px-Aztecadeporteslogo.png" />
@@ -41,6 +45,10 @@
     <display-name>Racing America</display-name>
     <icon src="https://provider-static.plex.tv/epg/cms/production/58d6bf78-1acf-4d3e-8e82-fdf0f7b5137a/Plex_Logo_Light_1500x1000_-_Jillian_Schwartz.png" />
   </channel>
+  <channel id="custom.skysportlaliga">
+    <display-name>Sky Sport LaLiga</display-name>
+    <icon src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sky-sports-8cf9998ce00b62692a58.png" />
+  </channel>
   <channel id="SkySports1.mx@SD">
     <display-name>Sky Sports 1 (1080p)</display-name>
     <display-name>Sky Sports 1 UHD [UK]</display-name>
@@ -60,6 +68,10 @@
   <channel id="608049aefa2b8ae93c2c3a63-606605549dbfca002d2ae873">
     <display-name>TNA Wrestling Channel</display-name>
     <icon src="https://provider-static.plex.tv/epg/cms/production/5d4f68c3-82af-45e7-b2c4-39aff69f3ce0/TNAWrestling_Plex_LogoforDarkBG_1500x1000_-_Alex_TushinghamRDX.png" />
+  </channel>
+  <channel id="custom.tudnmx">
+    <display-name>TUDN MX</display-name>
+    <icon src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tudn-mx-ef81b44e4bdc20615179.png" />
   </channel>
   <channel id="608049aefa2b8ae93c2c3a63-66ccac69fdf9cd3a568ef135">
     <display-name>UFC</display-name>
@@ -1219,13 +1231,6 @@
     <display-name>María Visión España y México (Backup 1)</display-name>
     <icon src="https://graph.facebook.com/mariavision/picture?width=200&amp;height=200" />
   </channel>
-  <programme start="20261202000000 +0000" stop="20261202010000 +0000" channel="SkySports1.mx@SD">
-    <title>This is Ultra HD</title>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
   <programme start="20261202010000 +0000" stop="20261202020000 +0000" channel="SkySports1.mx@SD">
     <title>This is Ultra HD</title>
     <date>20261202</date>
@@ -1333,9 +1338,6 @@
     <audio>
       <stereo>stereo</stereo>
     </audio>
-  </programme>
-  <programme start="20261201230000 +0000" stop="20261202000000 +0000" channel="Azteca7.mx@SD">
-    <title>Dragon Ball Z</title>
   </programme>
   <programme start="20261202000000 +0000" stop="20261202013000 +0000" channel="Azteca7.mx@SD">
     <title>Malcolm</title>
@@ -1457,7 +1459,10 @@
   <programme start="20261203043000 +0000" stop="20261203053000 +0000" channel="Azteca7.mx@SD">
     <title>9-1-1</title>
   </programme>
-  <programme start="20261203053000 +0000" stop="20261203063000 +0000" channel="Azteca7.mx@SD">
+  <programme start="20261203053000 +0000" stop="20261203060000 +0000" channel="Azteca7.mx@SD">
+    <title>Travesuras de amor</title>
+  </programme>
+  <programme start="20261203060000 +0000" stop="20261203063000 +0000" channel="Azteca7.mx@SD">
     <title>Travesuras de amor</title>
   </programme>
   <programme start="20261203063000 +0000" stop="20261203070000 +0000" channel="Azteca7.mx@SD">
@@ -1565,6 +1570,12 @@
   <programme start="20261204053000 +0000" stop="20261204063000 +0000" channel="Azteca7.mx@SD">
     <title>Travesuras de amor</title>
   </programme>
+  <programme start="20261204063000 +0000" stop="20261204070000 +0000" channel="Azteca7.mx@SD">
+    <title>Inova</title>
+  </programme>
+  <programme start="20261204070000 +0000" stop="20261204073000 +0000" channel="Azteca7.mx@SD">
+    <title>Inova</title>
+  </programme>
   <programme start="20261202010000 +0000" stop="20261202070000 +0000" channel="premiumtv.mexico.canal_5">
     <title>Vivez en direct les évènements de CANAL+</title>
     <date>20261202</date>
@@ -1649,18 +1660,6 @@
     <audio>
       <stereo>stereo</stereo>
     </audio>
-  </programme>
-  <programme start="20261201233000 +0000" stop="20261202000000 +0000" channel="CanalOnce.mx@HD">
-    <title>31 minutos</title>
-  </programme>
-  <programme start="20261202000000 +0000" stop="20261202000300 +0000" channel="CanalOnce.mx@HD">
-    <title>Once Noticias</title>
-  </programme>
-  <programme start="20261202000300 +0000" stop="20261202003000 +0000" channel="CanalOnce.mx@HD">
-    <title>Quén era David Alfaro</title>
-  </programme>
-  <programme start="20261202003000 +0000" stop="20261202010000 +0000" channel="CanalOnce.mx@HD">
-    <title>Crónicas de barrio</title>
   </programme>
   <programme start="20261202010000 +0000" stop="20261202020000 +0000" channel="CanalOnce.mx@HD">
     <title>TAP: Taller de actores profesionales</title>
@@ -1866,29 +1865,20 @@
   <programme start="20261204050000 +0000" stop="20261204060000 +0000" channel="CanalOnce.mx@HD">
     <title>Jazzero nacional</title>
   </programme>
-  <programme start="20261201221500 +0000" stop="20261202003000 +0000" channel="608049aefa2b8ae93c2c3a63-64e6e46f27a915f9b5184e9a">
-    <title>A la mala</title>
-    <sub-title>A la mala</sub-title>
-    <desc>En esta brillante comedia, una bella actriz perseverante (Aislinn Derbez) es contratada para coquetear y luego abandonar a un apuesto ex productor, pero se termina enamorando de él.</desc>
-    <category lang="es">Comedy</category>
-    <category lang="es">Romantic Comedies</category>
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <date>00010101</date>
-    <icon src="https://images.pluto.tv/series/65fae912038f370013e67e9e/tile_1780348682110.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating><value>PG-13</value></rating>
+  <programme start="20261204060000 +0000" stop="20261204060200 +0000" channel="CanalOnce.mx@HD">
+    <title>Himno nacional</title>
   </programme>
-  <programme start="20261202003000 +0000" stop="20261202030000 +0000" channel="608049aefa2b8ae93c2c3a63-64e6e46f27a915f9b5184e9a">
-    <title>La vida precoz y breve de Sabina Rivas</title>
-    <sub-title>La vida precoz y breve de Sabina Rivas</sub-title>
-    <desc>Sabina, joven hondureña que trabajaba en un burdel, es deportada. Al cruzar la frontera nuevamente se convierte en testigo y víctima del tráfico de esclavas sexuales.</desc>
-    <category lang="es">Drama</category>
-    <category lang="es">Independent Drama</category>
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <date>00010101</date>
-    <icon src="https://images.pluto.tv/series/6a0636684a77e2cd15db8fa0/tile_1782320402575.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating><value>TV-MA</value></rating>
+  <programme start="20261204060200 +0000" stop="20261204073000 +0000" channel="CanalOnce.mx@HD">
+    <title>Cupido pierde a Paquita</title>
+  </programme>
+  <programme start="20261202000000 +0000" stop="20261202030000 +0000" channel="608049aefa2b8ae93c2c3a63-64e6e46f27a915f9b5184e9a">
+    <title>Cine en español</title>
+    <sub-title>Cine en español</sub-title>
+    <desc>no info available</desc>
+    <category lang="es">no info available</category>
+    <date>20261202</date>
+    <icon src="https://images.pluto.tv/channels/5cf96b1c4f1ca3f0629f4bf0/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600" />
+    <rating><value>no rating</value></rating>
   </programme>
   <programme start="20261202030000 +0000" stop="20261202051500 +0000" channel="608049aefa2b8ae93c2c3a63-64e6e46f27a915f9b5184e9a">
     <title>Qué pena tu vida</title>
@@ -1896,11 +1886,8 @@
     <desc>Un hombre inseguro y con el corazón roto, trata de recuperar a su último amor con la ayuda de su amigo fiel, tomando un camino de malas decisiones que lo llevan a comprenderse a sí mismo y a los demás.</desc>
     <category lang="es">Comedy</category>
     <category lang="es">Romantic Comedies</category>
-    <category>Movie</category>
-    <category>Romantic comedy</category>
     <episode-num system="xmltv_ns">0.0.0/1</episode-num>
     <episode-num system="onscreen">S01E01</episode-num>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
     <date>00010101</date>
     <icon src="https://images.pluto.tv/series/667c55b88ea0be001363a0f3/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     <rating><value>PG-13</value></rating>
@@ -1920,18 +1907,184 @@
     <icon src="https://images.pluto.tv/series/65fae912038f370013e67e9e/tile_1780348682110.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     <rating><value>PG-13</value></rating>
   </programme>
-  <programme start="20261202073000 +0000" stop="20261204233000 +0000" channel="608049aefa2b8ae93c2c3a63-64e6e46f27a915f9b5184e9a">
+  <programme start="20261202073000 +0000" stop="20261202093000 +0000" channel="608049aefa2b8ae93c2c3a63-64e6e46f27a915f9b5184e9a">
+    <title>Canela (LAS)</title>
+    <sub-title>Canela (LAS)</sub-title>
+    <desc>Restaurant owner Tere has fallen into a state of depression after the tragic death of her daughter. With her eatery facing crisis, granddaughter Maria steps in to help Tere rediscover her love of good food and save the business from disarray.</desc>
+    <category lang="es">Children &amp; Family</category>
+    <category lang="es">Family Comedies</category>
+    <category>Comedy</category>
+    <category>Movie</category>
+    <category>Children</category>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <episode-num system="original-air-date">20130412000000 +0000</episode-num>
+    <credits><actor>Isabel Yudice</actor><actor>Ana Martin</actor><actor>Norma Angelica</actor><actor>Carlos Cobos</actor><actor>Gabriela Canudas</actor><actor>Guillermo Larrea</actor><actor>Monica Dionne</actor><actor>Shaula Vega</actor><actor>Johanna Murillo</actor><actor>Erick Cañete</actor></credits>
+    <date>20130412</date>
+    <icon src="https://images.pluto.tv/series/5e8b6c23141aba001ac56d79/tile_1792687323052.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating><value>TV-PG</value></rating>
+  </programme>
+  <programme start="20261202093000 +0000" stop="20261202104500 +0000" channel="608049aefa2b8ae93c2c3a63-64e6e46f27a915f9b5184e9a">
+    <title>La vida útil</title>
+    <sub-title>La vida útil</sub-title>
+    <desc>Un empleado de cine se ajusta a su nueva vida después de que el cine en el que trabajó por más de 25 años se ve obligado a cerrar. Subtitulada.</desc>
+    <category lang="es">Comedy</category>
+    <category lang="es">Foreign Comedies</category>
+    <category>Movie</category>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <episode-num system="original-air-date">20100813000000 +0000</episode-num>
+    <credits><actor>Jorge Jellinek</actor><actor>Manuel Martinez Carril</actor><actor>Paola Venditto</actor></credits>
+    <date>20100813</date>
+    <icon src="https://images.pluto.tv/series/5c3cec974d28021518b3e985/tile_1760367612910.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating><value>R</value></rating>
+  </programme>
+  <programme start="20261202104500 +0000" stop="20261202123000 +0000" channel="608049aefa2b8ae93c2c3a63-64e6e46f27a915f9b5184e9a">
+    <title>El Rey de Monterrey</title>
+    <sub-title>El Rey de Monterrey</sub-title>
+    <desc>Capulina y su novia, la sirvienta en una casa rica deciden dar un paseo usando el automovil de los patrones. Una banda de roba coches les roban el auto. Capulina y su novia tienen que recuperar el auto antes de que sus patrones se enteren.</desc>
+    <category lang="es">Comedy</category>
+    <category lang="es">Foreign Comedies</category>
+    <category>Movie</category>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <episode-num system="original-air-date">19811016000000 +0000</episode-num>
+    <credits><actor>Gaspar Henaine</actor><actor>Rosalba Brambila</actor><actor>Aurelio Perez “Chory”</actor><actor>Federico Falcon</actor></credits>
+    <date>19811016</date>
+    <icon src="https://images.pluto.tv/series/5e5d5de26bcaef001bb18659/tile_1793733844016.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating><value>TV-G</value></rating>
+  </programme>
+  <programme start="20261202123000 +0000" stop="20261202143000 +0000" channel="608049aefa2b8ae93c2c3a63-64e6e46f27a915f9b5184e9a">
+    <title>Cuidado con el amor</title>
+    <sub-title>Cuidado con el amor</sub-title>
+    <desc>Pedro, con la ayuda de dos mejores amigos de su padre busca un tesoro enterrado en una hacienda colonial. Elsa y su madre quieren impedirlo. Al fin el amor interviene y Pedro y Elsa comparten la fortuna y su felicidad.</desc>
+    <category lang="es">Romance</category>
+    <category lang="es">Romance Classics</category>
+    <category>Movie</category>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <episode-num system="original-air-date">19541208000000 +0000</episode-num>
+    <credits><actor>Elsa Aguirre</actor><actor>Pedro Infante</actor></credits>
+    <date>19541208</date>
+    <icon src="https://images.pluto.tv/series/5e583c445c7c10001a6002a5/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating><value>TV-G</value></rating>
+  </programme>
+  <programme start="20261202143000 +0000" stop="20261202163000 +0000" channel="608049aefa2b8ae93c2c3a63-64e6e46f27a915f9b5184e9a">
+    <title>Besos de Azúcar</title>
+    <sub-title>Besos de Azúcar</sub-title>
+    <desc>Nacho es un niño que intenta sobrevivir los primeros años de su adolescencia como refugiado bailando en una máquina. Su vida cambia drásticamente cuando conoce a Mayra.</desc>
+    <category lang="es">Drama</category>
+    <category lang="es">Foreign Drama</category>
+    <category>Movie</category>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <date>00010101</date>
+    <icon src="https://images.pluto.tv/series/654552a83e6938001ac90d63/tile_1756300091511.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating><value>TV-14</value></rating>
+  </programme>
+  <programme start="20261202163000 +0000" stop="20261202183000 +0000" channel="608049aefa2b8ae93c2c3a63-64e6e46f27a915f9b5184e9a">
+    <title>Canela (LAS)</title>
+    <sub-title>Canela (LAS)</sub-title>
+    <desc>Restaurant owner Tere has fallen into a state of depression after the tragic death of her daughter. With her eatery facing crisis, granddaughter Maria steps in to help Tere rediscover her love of good food and save the business from disarray.</desc>
+    <category lang="es">Children &amp; Family</category>
+    <category lang="es">Family Comedies</category>
+    <category>Comedy</category>
+    <category>Movie</category>
+    <category>Children</category>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <episode-num system="original-air-date">20130412000000 +0000</episode-num>
+    <credits><actor>Isabel Yudice</actor><actor>Ana Martin</actor><actor>Norma Angelica</actor><actor>Carlos Cobos</actor><actor>Gabriela Canudas</actor><actor>Guillermo Larrea</actor><actor>Monica Dionne</actor><actor>Shaula Vega</actor><actor>Johanna Murillo</actor><actor>Erick Cañete</actor></credits>
+    <date>20130412</date>
+    <icon src="https://images.pluto.tv/series/5e8b6c23141aba001ac56d79/tile_1792687323052.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating><value>TV-PG</value></rating>
+  </programme>
+  <programme start="20261202183000 +0000" stop="20261202203000 +0000" channel="608049aefa2b8ae93c2c3a63-64e6e46f27a915f9b5184e9a">
+    <title>Una mujer sin filtro</title>
+    <sub-title>Una mujer sin filtro</sub-title>
+    <desc>Paz, una amable mujer, permitió que todos alrededor de ella la trataran como si no fuera nada, manteniendo el silencio para no herir ningún sentimiento. Hasta que un día, un fenómeno fuerza su cabeza a expresar lo que siente.</desc>
+    <category lang="es">Comedy</category>
+    <category lang="es">Latino Comedies</category>
+    <category>Movie</category>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <date>00010101</date>
+    <icon src="https://images.pluto.tv/series/667d8851de235800130a7aa2/tile_1779475682274.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating><value>R</value></rating>
+  </programme>
+  <programme start="20261202203000 +0000" stop="20261202224500 +0000" channel="608049aefa2b8ae93c2c3a63-64e6e46f27a915f9b5184e9a">
+    <title>A la mala</title>
+    <sub-title>A la mala</sub-title>
+    <desc>En esta brillante comedia, una bella actriz perseverante (Aislinn Derbez) es contratada para coquetear y luego abandonar a un apuesto ex productor, pero se termina enamorando de él.</desc>
+    <category lang="es">Comedy</category>
+    <category lang="es">Romantic Comedies</category>
+    <category>Movie</category>
+    <category>Romantic comedy</category>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <date>00010101</date>
+    <icon src="https://images.pluto.tv/series/65fae912038f370013e67e9e/tile_1780348682110.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating><value>PG-13</value></rating>
+  </programme>
+  <programme start="20261202224500 +0000" stop="20261203010000 +0000" channel="608049aefa2b8ae93c2c3a63-64e6e46f27a915f9b5184e9a">
+    <title>Hazlo como hombre</title>
+    <sub-title>Hazlo como hombre</sub-title>
+    <desc>Mauricio Ochmann y Aislinn Derbez protagonizan esta divertidísima comedia sobre un hombre cuyo mundo se pone patas arriba cuando su mejor amigo - y futuro cuñado - le anuncia que es gay.</desc>
+    <category lang="es">Comedy</category>
+    <category lang="es">Latino Comedies</category>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <date>00010101</date>
+    <icon src="https://images.pluto.tv/series/66ec82c0a0ed47001332cc66/tile_1792779127593.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating><value>R</value></rating>
+  </programme>
+  <programme start="20261203010000 +0000" stop="20261203030000 +0000" channel="608049aefa2b8ae93c2c3a63-64e6e46f27a915f9b5184e9a">
+    <title>Una mujer sin filtro</title>
+    <sub-title>Una mujer sin filtro</sub-title>
+    <desc>Paz, una amable mujer, permitió que todos alrededor de ella la trataran como si no fuera nada, manteniendo el silencio para no herir ningún sentimiento. Hasta que un día, un fenómeno fuerza su cabeza a expresar lo que siente.</desc>
+    <category lang="es">Comedy</category>
+    <category lang="es">Latino Comedies</category>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <date>00010101</date>
+    <icon src="https://images.pluto.tv/series/667d8851de235800130a7aa2/tile_1779475682274.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating><value>R</value></rating>
+  </programme>
+  <programme start="20261203030000 +0000" stop="20261203051500 +0000" channel="608049aefa2b8ae93c2c3a63-64e6e46f27a915f9b5184e9a">
+    <title>A la mala</title>
+    <sub-title>A la mala</sub-title>
+    <desc>En esta brillante comedia, una bella actriz perseverante (Aislinn Derbez) es contratada para coquetear y luego abandonar a un apuesto ex productor, pero se termina enamorando de él.</desc>
+    <category lang="es">Comedy</category>
+    <category lang="es">Romantic Comedies</category>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <date>00010101</date>
+    <icon src="https://images.pluto.tv/series/65fae912038f370013e67e9e/tile_1780348682110.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating><value>PG-13</value></rating>
+  </programme>
+  <programme start="20261203051500 +0000" stop="20261203073000 +0000" channel="608049aefa2b8ae93c2c3a63-64e6e46f27a915f9b5184e9a">
+    <title>Hazlo como hombre</title>
+    <sub-title>Hazlo como hombre</sub-title>
+    <desc>Mauricio Ochmann y Aislinn Derbez protagonizan esta divertidísima comedia sobre un hombre cuyo mundo se pone patas arriba cuando su mejor amigo - y futuro cuñado - le anuncia que es gay.</desc>
+    <category lang="es">Comedy</category>
+    <category lang="es">Latino Comedies</category>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <date>00010101</date>
+    <icon src="https://images.pluto.tv/series/66ec82c0a0ed47001332cc66/tile_1792779127593.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating><value>R</value></rating>
+  </programme>
+  <programme start="20261203073000 +0000" stop="20261205233000 +0000" channel="608049aefa2b8ae93c2c3a63-64e6e46f27a915f9b5184e9a">
     <title>Cine en español</title>
     <sub-title>Cine en español</sub-title>
     <desc>no info available</desc>
     <category lang="es">no info available</category>
-    <date>20261201</date>
+    <date>20261202</date>
     <icon src="https://images.pluto.tv/channels/5cf96b1c4f1ca3f0629f4bf0/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600" />
     <rating><value>no rating</value></rating>
-  </programme>
-  <programme start="20261201230000 +0000" stop="20261202005211 +0000" channel="608049aefa2b8ae93c2c3a63-67db0a3892cb453db28ab020">
-    <title>Christmas In Canaan</title>
-    <desc>Una amistad imposible florece entre dos niños de 10 años de diferentes antecedentes culturas durante los tiempos racistas de Texas rural en 1964.</desc>
   </programme>
   <programme start="20261202005211 +0000" stop="20261202025525 +0000" channel="608049aefa2b8ae93c2c3a63-67db0a3892cb453db28ab020">
     <title>The Christmas Gift</title>
@@ -1985,8 +2138,57 @@
     <title>Annie Claus Is Coming To Town</title>
     <desc>Annie Claus, la hija de Santa, viaja a Los Ángeles y descubre el hombre que ella realmente ama.</desc>
   </programme>
-  <programme start="20261201224900 +0000" stop="20261202003800 +0000" channel="Golden.mx@Panregional">
-    <title>Socias por accidente</title>
+  <programme start="20261203004858 +0000" stop="20261203025414 +0000" channel="608049aefa2b8ae93c2c3a63-67db0a3892cb453db28ab020">
+    <title>Dial S For Santa</title>
+    <desc>Una investigadora de seguros trabaja con un jefe de policía para resolver una serie de robos en su ciudad natal.</desc>
+  </programme>
+  <programme start="20261203025414 +0000" stop="20261203050000 +0000" channel="608049aefa2b8ae93c2c3a63-67db0a3892cb453db28ab020">
+    <title>What I Did For Love</title>
+    <desc>Un abogado citadino (Jeremy London) enfrenta al jurado más difícil cuando acompaña a su campirana novia (Dorie Barton) a casa de sus padres en Navidad.</desc>
+  </programme>
+  <programme start="20261203050000 +0000" stop="20261203064608 +0000" channel="608049aefa2b8ae93c2c3a63-67db0a3892cb453db28ab020">
+    <title>Hidden Places</title>
+    <desc>Un misterioso extraño y una tía excéntrica, ayudan a una joven viuda y a sus hijos a quedarse con su casa.</desc>
+  </programme>
+  <programme start="20261203064608 +0000" stop="20261203083503 +0000" channel="608049aefa2b8ae93c2c3a63-67db0a3892cb453db28ab020">
+    <title>Meet The Santas</title>
+    <desc>En esta secuela de Single Santa busca a Mrs. Claus, Nick viaja con Beth a su ciudad natal en el sur, a conocer a su aristrocratica madre, cuando los padres de Nick aparecen, las familias chocan hasta que la magia de Navidad.</desc>
+  </programme>
+  <programme start="20261203083503 +0000" stop="20261203102307 +0000" channel="608049aefa2b8ae93c2c3a63-67db0a3892cb453db28ab020">
+    <title>Vickery's Wild Ride</title>
+    <desc>Tras heredar una cabaña en el bosque, una típica familia moderna, encuentra el significado de la familia.</desc>
+  </programme>
+  <programme start="20261203102307 +0000" stop="20261203121001 +0000" channel="608049aefa2b8ae93c2c3a63-67db0a3892cb453db28ab020">
+    <title>Bound By A Secret</title>
+    <desc>Una exitosa protagonista de telenovelas regresa al pueblito donde pasó su juventud, junto a su mejor amiga.</desc>
+  </programme>
+  <programme start="20261203121001 +0000" stop="20261203135420 +0000" channel="608049aefa2b8ae93c2c3a63-67db0a3892cb453db28ab020">
+    <title>Mr. Write</title>
+    <desc>La editora Dori conoce a su ídolo, el escritor romántico Michael, quién no cree en el verdadero amor.</desc>
+  </programme>
+  <programme start="20261203135420 +0000" stop="20261203153639 +0000" channel="608049aefa2b8ae93c2c3a63-67db0a3892cb453db28ab020">
+    <title>When Duty Calls</title>
+    <desc>Ellie y Martín son dos recién casados que han perdido sus respectivos trabajos y tienen que irse a vivir a casa de los padres de ella.</desc>
+  </programme>
+  <programme start="20261203153639 +0000" stop="20261203172209 +0000" channel="608049aefa2b8ae93c2c3a63-67db0a3892cb453db28ab020">
+    <title>The Christmas Pageant</title>
+    <desc>Después de ser despedida, una directora teatral de Broadway se ve obligada a dirigir una obra de Navidad.</desc>
+  </programme>
+  <programme start="20261203172209 +0000" stop="20261203191048 +0000" channel="608049aefa2b8ae93c2c3a63-67db0a3892cb453db28ab020">
+    <title>Win, Lose or Love</title>
+    <desc>El amor lo conquista todo cuando la hija de un ranchero lleva a su novio a casa para la Navidad.</desc>
+  </programme>
+  <programme start="20261203191048 +0000" stop="20261203205835 +0000" channel="608049aefa2b8ae93c2c3a63-67db0a3892cb453db28ab020">
+    <title>Puppy Love</title>
+    <desc>Una joven madre soltera se muda a un nuevo pueblo con su hija y decide sorprenderla adoptando a un perro.</desc>
+  </programme>
+  <programme start="20261203205835 +0000" stop="20261203230000 +0000" channel="608049aefa2b8ae93c2c3a63-67db0a3892cb453db28ab020">
+    <title>A Moving Romance</title>
+    <desc>Emily hereda la empresa de su familia y empieza el conflicto con el gerente Scott, quién esperaba liderarla.</desc>
+  </programme>
+  <programme start="20261203230000 +0000" stop="20261204003145 +0000" channel="608049aefa2b8ae93c2c3a63-67db0a3892cb453db28ab020">
+    <title>Help For The Holidays</title>
+    <desc>Santa envía a su duende favorito a Los Ángeles para ayudar a una familia a redescubrir su espíritu navideño.</desc>
   </programme>
   <programme start="20261202003800 +0000" stop="20261202023000 +0000" channel="Golden.mx@Panregional">
     <title>¿Quieres ser mi hijo?</title>
@@ -2069,8 +2271,8 @@
   <programme start="20261204050400 +0000" stop="20261204070100 +0000" channel="Golden.mx@Panregional">
     <title>Contagio</title>
   </programme>
-  <programme start="20261201222100 +0000" stop="20261202000600 +0000" channel="GoldenPlus.mx@SD">
-    <title>¡Porque lo digo yo!</title>
+  <programme start="20261204070100 +0000" stop="20261204090500 +0000" channel="Golden.mx@Panregional">
+    <title>Nada es lo que parece</title>
   </programme>
   <programme start="20261202000600 +0000" stop="20261202020000 +0000" channel="GoldenPlus.mx@SD">
     <title>El Día de la Unión</title>
@@ -2156,13 +2358,8 @@
   <programme start="20261204053400 +0000" stop="20261204070500 +0000" channel="GoldenPlus.mx@SD">
     <title>El Contra ataque</title>
   </programme>
-  <programme start="20261202000000 +0000" stop="20261202010000 +0000" channel="premiumtv.mexico.hola_tv">
-    <title>La hora Hola</title>
-    <desc>Entrevistas exclusivas con los artistas del momento, glamour, moda, lujo sobre la farándula internacional y la realeza.</desc>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261204070500 +0000" stop="20261204085900 +0000" channel="GoldenPlus.mx@SD">
+    <title>Historia policial</title>
   </programme>
   <programme start="20261202010000 +0000" stop="20261202020000 +0000" channel="premiumtv.mexico.hola_tv">
     <title>Moda</title>
@@ -2732,11 +2929,29 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261201230000 +0000" stop="20261202000000 +0000" channel="TeleFormula.mx@SD">
-    <title>La Fórmula es</title>
+  <programme start="20261204060000 +0000" stop="20261204063000 +0000" channel="premiumtv.mexico.hola_tv">
+    <title>Top de estilo</title>
+    <desc>Un análisis detallado del estilo de las grandes estrellas del espectáculo en un recorrido por las alfombras rojas, los estrenos y los eventos más exclusivos.</desc>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261202000000 +0000" stop="20261202010000 +0000" channel="TeleFormula.mx@SD">
-    <title>José Cárdenas informa</title>
+  <programme start="20261204063000 +0000" stop="20261204070000 +0000" channel="premiumtv.mexico.hola_tv">
+    <title>Espléndida</title>
+    <desc>Un espacio en el que se brindan consejos de salud, belleza y bienestar. Además, se recuerdan los logros históricos de mujeres.</desc>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261204070000 +0000" stop="20261204073000 +0000" channel="premiumtv.mexico.hola_tv">
+    <title>Happy &amp; Zen</title>
+    <desc>Sentirse bien mental y físicamente ahora se ha convertido en una prioridad para muchos.</desc>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
   <programme start="20261202010000 +0000" stop="20261202020000 +0000" channel="TeleFormula.mx@SD">
     <title>Formula Noticias Juan Becerra</title>
@@ -2879,9 +3094,8 @@
   <programme start="20261204050000 +0000" stop="20261204060000 +0000" channel="TeleFormula.mx@SD">
     <title>Orfeon TV Presenta</title>
   </programme>
-  <programme start="20261201231200 +0000" stop="20261202010200 +0000" channel="608049aefa2b8ae93c2c3a63-644c446d7472b186783f359e">
-    <title>Entre Piernas</title>
-    <desc>Una pareja que busca añadir un poco de intimidad a su matrimonio debe luchar para salvar su relación después de que ambos comienzan a desviarse.</desc>
+  <programme start="20261204060000 +0000" stop="20261204073000 +0000" channel="TeleFormula.mx@SD">
+    <title>Todo para la Mujer con Maxine</title>
   </programme>
   <programme start="20261202010200 +0000" stop="20261202031100 +0000" channel="608049aefa2b8ae93c2c3a63-644c446d7472b186783f359e">
     <title>Tres Peligrosos Compadres</title>
@@ -2934,22 +3148,6 @@
   <programme start="20261202232400 +0000" stop="20261203011200 +0000" channel="608049aefa2b8ae93c2c3a63-644c446d7472b186783f359e">
     <title>El regreso de la Suburban dorada</title>
     <desc>Un ex policía judicial, un ex agente secreto y un ex narcotraficante buscan venganza contra un comandante convertido en narcotraficante.</desc>
-  </programme>
-  <programme start="20261202000000 +0000" stop="20261202003000 +0000" channel="premiumtv.mexico.video_rola">
-    <title>Música para tus ojos</title>
-    <desc>Un programa que muestra los videos musicales de los artistas favoritos del momento.</desc>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261202003000 +0000" stop="20261202010000 +0000" channel="premiumtv.mexico.video_rola">
-    <title>Música para tus ojos</title>
-    <desc>Un programa que muestra los videos musicales de los artistas favoritos del momento.</desc>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
   </programme>
   <programme start="20261202010000 +0000" stop="20261202013000 +0000" channel="premiumtv.mexico.video_rola">
     <title>La regadera</title>
@@ -3628,6 +3826,21 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
+  <programme start="20261204060000 +0000" stop="20261204070000 +0000" channel="premiumtv.mexico.video_rola">
+    <title>Video Rola en vivo</title>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261204070000 +0000" stop="20261204073000 +0000" channel="premiumtv.mexico.video_rola">
+    <title>La entrevista</title>
+    <desc>Los artistas populares platican sobre sus planes, videos nuevos, conciertos y todo lo que circula su carrera.</desc>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
   <programme start="20261202000000 +0000" stop="20261202030000 +0000" channel="XHIJTDT.mx@SD">
     <title>El Cafecito de la Mañana</title>
     <desc>Un magacín con entretenida información, temas de actualidad de interés público, reportajes, entrevistas, mucha diversión y más.</desc>
@@ -4018,17 +4231,10 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261202000000 +0000" stop="20261202004500 +0000" channel="RTG.mx@SD">
-    <title>Петербургская мозаика. Страницы истории</title>
-    <desc>В начале 19 века в Санкт-Петербурге началось строительство Исаакиевского собора. В храме планировалось создать грандиозное собрание монументальной живописи. Поэтому для оформления интерьера приглашались лучшие художники того времени. Но уже через несколько лет мастера, работавшие над росписями собора, столкнулись с серьезной проблемой. Из-за перепада температур, высокой влажности и отсутствия вент</desc>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261202004500 +0000" stop="20261202010000 +0000" channel="RTG.mx@SD">
-    <title>RTG TV TOP10 Архитектурный образ эпохи. Туристические маршруты</title>
-    <date>20261202</date>
+  <programme start="20261204060000 +0000" stop="20261204080000 +0000" channel="XHIJTDT.mx@SD">
+    <title>Macanazo informativo</title>
+    <desc>Noticiario de dato duro con actitud irreverente. Un espacio que mezcla información política y social con entretenimiento, cultura, deportes y humor ácido.</desc>
+    <date>20261204</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
@@ -4803,15 +5009,95 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261201222000 +0000" stop="20261201235000 +0000" channel="CineLatino.mx@SD">
-    <title>Locuras de amor</title>
+  <programme start="20261202012000 +0000" stop="20261202030000 +0000" channel="CineLatino.mx@SD">
+    <title>Brindis mortal</title>
   </programme>
-  <programme start="20261201235000 +0000" stop="20261202012000 +0000" channel="CineLatino.mx@SD">
-    <title>Quinto piso</title>
+  <programme start="20261202030000 +0000" stop="20261202043500 +0000" channel="CineLatino.mx@SD">
+    <title>Noche de alacranes</title>
   </programme>
-  <programme start="20261201225200 +0000" stop="20261202005000 +0000" channel="Filmex.mx@SD">
-    <title>El Color de Nuestra Piel</title>
-    <desc>Una familia tiene un hijo rubio al que consiente y otro moreno que se siente desplazado aunque es bueno y trabajador.</desc>
+  <programme start="20261202043500 +0000" stop="20261202060000 +0000" channel="CineLatino.mx@SD">
+    <title>La suburban de las monjas</title>
+  </programme>
+  <programme start="20261202060000 +0000" stop="20261202073000 +0000" channel="CineLatino.mx@SD">
+    <title>Crónicas de un tiroteo Confesión de un pandillero</title>
+  </programme>
+  <programme start="20261202073000 +0000" stop="20261202093000 +0000" channel="CineLatino.mx@SD">
+    <title>Marcelo</title>
+  </programme>
+  <programme start="20261202093000 +0000" stop="20261202105500 +0000" channel="CineLatino.mx@SD">
+    <title>La suburban de las monjas</title>
+  </programme>
+  <programme start="20261202105500 +0000" stop="20261202120000 +0000" channel="CineLatino.mx@SD">
+    <title>Chicas bien</title>
+  </programme>
+  <programme start="20261202120000 +0000" stop="20261202134000 +0000" channel="CineLatino.mx@SD">
+    <title>El precio del sueño americano</title>
+  </programme>
+  <programme start="20261202134000 +0000" stop="20261202154500 +0000" channel="CineLatino.mx@SD">
+    <title>Amar a morir</title>
+  </programme>
+  <programme start="20261202154500 +0000" stop="20261202172500 +0000" channel="CineLatino.mx@SD">
+    <title>Luis</title>
+  </programme>
+  <programme start="20261202172500 +0000" stop="20261202191000 +0000" channel="CineLatino.mx@SD">
+    <title>Morir soñando</title>
+  </programme>
+  <programme start="20261202191000 +0000" stop="20261202203500 +0000" channel="CineLatino.mx@SD">
+    <title>La jaula</title>
+  </programme>
+  <programme start="20261202203500 +0000" stop="20261202220000 +0000" channel="CineLatino.mx@SD">
+    <title>Basta!</title>
+  </programme>
+  <programme start="20261202220000 +0000" stop="20261202232500 +0000" channel="CineLatino.mx@SD">
+    <title>Afuera del tiempo</title>
+  </programme>
+  <programme start="20261202232500 +0000" stop="20261203005500 +0000" channel="CineLatino.mx@SD">
+    <title>Sin condón</title>
+  </programme>
+  <programme start="20261203005500 +0000" stop="20261203030000 +0000" channel="CineLatino.mx@SD">
+    <title>Amar a morir</title>
+  </programme>
+  <programme start="20261203030000 +0000" stop="20261203044000 +0000" channel="CineLatino.mx@SD">
+    <title>Plan B</title>
+  </programme>
+  <programme start="20261203044000 +0000" stop="20261203064500 +0000" channel="CineLatino.mx@SD">
+    <title>Un ángel en peligro</title>
+  </programme>
+  <programme start="20261203064500 +0000" stop="20261203081000 +0000" channel="CineLatino.mx@SD">
+    <title>Pimp Bullies Víctimas de un Prostíbulo</title>
+  </programme>
+  <programme start="20261203081000 +0000" stop="20261203093000 +0000" channel="CineLatino.mx@SD">
+    <title>La jaula</title>
+  </programme>
+  <programme start="20261203093000 +0000" stop="20261203111000 +0000" channel="CineLatino.mx@SD">
+    <title>Plan B</title>
+  </programme>
+  <programme start="20261203111000 +0000" stop="20261203113500 +0000" channel="CineLatino.mx@SD">
+    <title>Inmigrantes</title>
+  </programme>
+  <programme start="20261203113500 +0000" stop="20261203120000 +0000" channel="CineLatino.mx@SD">
+    <title>Inmigrantes</title>
+  </programme>
+  <programme start="20261203120000 +0000" stop="20261203133000 +0000" channel="CineLatino.mx@SD">
+    <title>Los jornaleros</title>
+  </programme>
+  <programme start="20261203133000 +0000" stop="20261203150500 +0000" channel="CineLatino.mx@SD">
+    <title>La última gira</title>
+  </programme>
+  <programme start="20261203150500 +0000" stop="20261203164500 +0000" channel="CineLatino.mx@SD">
+    <title>Dos compadres y una yola</title>
+  </programme>
+  <programme start="20261203164500 +0000" stop="20261203183000 +0000" channel="CineLatino.mx@SD">
+    <title>Un Macho de Mujer</title>
+  </programme>
+  <programme start="20261203183000 +0000" stop="20261203200500 +0000" channel="CineLatino.mx@SD">
+    <title>Al fin y al cabo</title>
+  </programme>
+  <programme start="20261203200500 +0000" stop="20261203220500 +0000" channel="CineLatino.mx@SD">
+    <title>Amores de película</title>
+  </programme>
+  <programme start="20261203220500 +0000" stop="20261204001000 +0000" channel="CineLatino.mx@SD">
+    <title>Café con sabor a mi tierra</title>
   </programme>
   <programme start="20261202005000 +0000" stop="20261202022400 +0000" channel="Filmex.mx@SD">
     <title>Gladiadores del infierno</title>
@@ -4865,9 +5151,57 @@
     <title>El pistolero fantasma</title>
     <desc>Un alguacil es asesinado por unos criminales en dos ocasiones, pero es reenviado a la Tierra para enfrentarlos.</desc>
   </programme>
-  <programme start="20261201224500 +0000" stop="20261202004500 +0000" channel="FilmexClasico.mx@SD">
-    <title>El Barro Humano</title>
-    <desc>Un hombre ha herido a su esposa y en el juicio se niega a defenderse, esto obliga a reconstruir los hechos con testigos.</desc>
+  <programme start="20261203002600 +0000" stop="20261203015800 +0000" channel="Filmex.mx@SD">
+    <title>El bárbaro del ritmo</title>
+    <desc>Un joven es elegido para tocar música cubana en una película y durante la filmación descubre sus propios talentos.</desc>
+  </programme>
+  <programme start="20261203015800 +0000" stop="20261203033400 +0000" channel="Filmex.mx@SD">
+    <title>La venganza de un matón</title>
+    <desc>María, una bailarina de salón, conoce a Ted y se enamoran. Ella queda embarazada, pero Ted sufre un accidente donde pierde la memoria y queda muy herido. Cuatro años después de su recuperación, va en busca de María.</desc>
+  </programme>
+  <programme start="20261203033400 +0000" stop="20261203052400 +0000" channel="Filmex.mx@SD">
+    <title>Pepenadores de acá</title>
+    <desc>A pesar de ser inocente, un vendedor ambulante cree que lo buscan por asesinato, así que se esconde entre los recolectores en el basurero de la ciudad.</desc>
+  </programme>
+  <programme start="20261203052400 +0000" stop="20261203070400 +0000" channel="Filmex.mx@SD">
+    <title>Enfrentamiento</title>
+    <desc>Dos reos se dan cuenta de que fueron víctimas de la misma familia de mafiosos en busca de venganza.</desc>
+  </programme>
+  <programme start="20261203070400 +0000" stop="20261203085600 +0000" channel="Filmex.mx@SD">
+    <title>Toda la vida</title>
+    <desc>Tres amigos, dos de ellos casados, deciden obtener un poco de diversión, pero las esposas no lo permitirán.</desc>
+  </programme>
+  <programme start="20261203085600 +0000" stop="20261203120200 +0000" channel="Filmex.mx@SD">
+    <title>El superman... dilon</title>
+    <desc>Un hombre es humillado y explotado por su mujer y su suegra, que lo obligan a hacer el quehacer de la casa, pero en las fiestas de su oficina cambia de personalidad.</desc>
+  </programme>
+  <programme start="20261203120200 +0000" stop="20261203134900 +0000" channel="Filmex.mx@SD">
+    <title>Aventuras de un caballo blanco y un niño</title>
+    <desc>Un niño y un caballo blanco son perseguidos por una banda de bandoleros, quienes quieren apoderarse de su oro escondido.</desc>
+  </programme>
+  <programme start="20261203134900 +0000" stop="20261203154600 +0000" channel="Filmex.mx@SD">
+    <title>Guantanamera</title>
+    <desc>Una mujer viaja a Cuba y encuentra de nuevo a su viejo novio de la infancia, quien está casado con una mujer infiel.</desc>
+  </programme>
+  <programme start="20261203154600 +0000" stop="20261203173700 +0000" channel="Filmex.mx@SD">
+    <title>Las aventuras de Juliancito</title>
+    <desc>Juliancito y su amigo están hartos del trato de sus papás, por lo que deciden irse a vivir a una isla y hacer creer a sus familias que están muertos para darles una lección.</desc>
+  </programme>
+  <programme start="20261203173700 +0000" stop="20261203192000 +0000" channel="Filmex.mx@SD">
+    <title>Los corrompidos</title>
+    <desc>En un gran hotel hay de todo, una telefonista ninfómana, un recepcionista jugador y un elevadorista inescrupuloso.</desc>
+  </programme>
+  <programme start="20261203192000 +0000" stop="20261203210700 +0000" channel="Filmex.mx@SD">
+    <title>Romance en Puerto Rico</title>
+    <desc>Una joven escapa como polizón en un barco que viaja a Puerto Rico para no casarse con un millonario.</desc>
+  </programme>
+  <programme start="20261203210700 +0000" stop="20261203225400 +0000" channel="Filmex.mx@SD">
+    <title>Santa Claus</title>
+    <desc>Santa y el mago Merlín se unen para frustrar los planes del diablo de extender la tentación entre los niños del mundo.</desc>
+  </programme>
+  <programme start="20261203225400 +0000" stop="20261204010500 +0000" channel="Filmex.mx@SD">
+    <title>Tiempo de lobos</title>
+    <desc>Los dos hijos de un campesino vuelven de trabajar como braceros y él les reprocha que no le ayuden en el campo.</desc>
   </programme>
   <programme start="20261202004500 +0000" stop="20261202023700 +0000" channel="FilmexClasico.mx@SD">
     <title>Suicídate mi amor</title>
@@ -4921,8 +5255,61 @@
     <title>La tijera de oro</title>
     <desc>Tin Tan, además de ser peluquero, fabrica aparatos eléctricos, entrena boxeadores y hace otras cosas más.</desc>
   </programme>
-  <programme start="20261201232400 +0000" stop="20261202010900 +0000" channel="GoldenPremier2.mx@SD">
-    <title>No Manches Frida 2</title>
+  <programme start="20261203003700 +0000" stop="20261203022500 +0000" channel="FilmexClasico.mx@SD">
+    <title>Un par a todo dar</title>
+    <desc>Dos amigos viajan al pueblo natal de uno de ellos tras haber comprado un terreno que resulta ser el cementerio.</desc>
+  </programme>
+  <programme start="20261203022500 +0000" stop="20261203043700 +0000" channel="FilmexClasico.mx@SD">
+    <title>El túnel seis</title>
+    <desc>Durante la construcción de un túnel para el ferrocarril, unos obreros quedan atrapados tras una fuerte explosión.</desc>
+  </programme>
+  <programme start="20261203043700 +0000" stop="20261203062600 +0000" channel="FilmexClasico.mx@SD">
+    <title>Ruletero a toda marcha</title>
+    <desc>En busca de ganar un poco de dinero, un provinciano se va a la capital a trabajar de taxista, pero todo se complica.</desc>
+  </programme>
+  <programme start="20261203062600 +0000" stop="20261203081700 +0000" channel="FilmexClasico.mx@SD">
+    <title>Ojos de juventud</title>
+    <desc>Historia de amor entre un hombre y una ladrona y su matrimonio, tras el cual ella lo engaña.</desc>
+  </programme>
+  <programme start="20261203081700 +0000" stop="20261203100700 +0000" channel="FilmexClasico.mx@SD">
+    <title>El beisbolista fenómeno</title>
+    <desc>Un excelente beisbolista muere y supuestamente su espíritu entra en un vagabundo que empieza a jugar como todo un profesional.</desc>
+  </programme>
+  <programme start="20261203100700 +0000" stop="20261203120200 +0000" channel="FilmexClasico.mx@SD">
+    <title>Extraña Cita</title>
+    <desc>Una bella joven trata de vengarse de la muerte de su padre y sufre humillaciones mientras lo hace.</desc>
+  </programme>
+  <programme start="20261203120200 +0000" stop="20261203133900 +0000" channel="FilmexClasico.mx@SD">
+    <title>Nosotras las sirvientas</title>
+    <desc>Un joven atropella a una campesina recién llegada a la ciudad. Lleno de culpa, busca recompensarla al ofrecerle un trabajo como sirvienta.</desc>
+  </programme>
+  <programme start="20261203133900 +0000" stop="20261203150400 +0000" channel="FilmexClasico.mx@SD">
+    <title>La diligencia de la muerte</title>
+    <desc>Unos villanos asaltan una diligencia y el encargado de matar al cochero solo finge hacerlo y lo esconde en una cueva.</desc>
+  </programme>
+  <programme start="20261203150400 +0000" stop="20261203171100 +0000" channel="FilmexClasico.mx@SD">
+    <title>La rosa blanca</title>
+    <desc>Una producción cubana en homenaje al apóstol José Martí.</desc>
+  </programme>
+  <programme start="20261203171100 +0000" stop="20261203185300 +0000" channel="FilmexClasico.mx@SD">
+    <title>La Epopeya del Camino</title>
+    <desc>La historia de unos campesinos y el largo viaje en burros para mejorar sus vidas.</desc>
+  </programme>
+  <programme start="20261203185300 +0000" stop="20261203202200 +0000" channel="FilmexClasico.mx@SD">
+    <title>Los resbalosos</title>
+    <desc>Dos amigos que trabajan en el mismo lugar cortejan a todas las compañeras y a las clientas del negocio.</desc>
+  </programme>
+  <programme start="20261203202200 +0000" stop="20261203215200 +0000" channel="FilmexClasico.mx@SD">
+    <title>El señor gobernador</title>
+    <desc>Un humilde peón llega a ser gobernador y ayuda a los pobres, pero sus métodos son criticados y quieren derrocarlo.</desc>
+  </programme>
+  <programme start="20261203215200 +0000" stop="20261203231900 +0000" channel="FilmexClasico.mx@SD">
+    <title>Tuya Para Siempre</title>
+    <desc>La modelo de un pintor es seducida por un hombre que se va a Europa y ella se casa, pero enviuda y se hacen amantes.</desc>
+  </programme>
+  <programme start="20261203231900 +0000" stop="20261204013000 +0000" channel="FilmexClasico.mx@SD">
+    <title>Casa de vecindad</title>
+    <desc>En una vecindad varias personas tienen relaciones extramaritales y se desencadenan chismes entre todas las familias.</desc>
   </programme>
   <programme start="20261202010900 +0000" stop="20261202024800 +0000" channel="GoldenPremier2.mx@SD">
     <title>¡Qué despadre!</title>
@@ -5017,13 +5404,8 @@
   <programme start="20261204035900 +0000" stop="20261204060000 +0000" channel="GoldenPremier2.mx@SD">
     <title>Poderoso Victoria</title>
   </programme>
-  <programme start="20261202000000 +0000" stop="20261202003000 +0000" channel="Bandamax.mx@SD">
-    <title>Mi versión en Bandamax</title>
-    <desc>Los mejores videos del género del regional mexicano.</desc>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261204060000 +0000" stop="20261204074500 +0000" channel="GoldenPremier2.mx@SD">
+    <title>Cantinflas</title>
   </programme>
   <programme start="20261202003000 +0000" stop="20261202020000 +0000" channel="Bandamax.mx@SD">
     <title>Banda y Max</title>
@@ -5513,14 +5895,21 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261201233000 +0000" stop="20261202000000 +0000" channel="TeleHit.mx@SD">
-    <title>PlayHit</title>
+  <programme start="20261204060000 +0000" stop="20261204070000 +0000" channel="Bandamax.mx@SD">
+    <title>Bandamáximo dolor</title>
+    <desc>Una selección de videos para ayudar a quitar el mal de amores.</desc>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261202000000 +0000" stop="20261202003000 +0000" channel="TeleHit.mx@SD">
-    <title>Qué News Telehit</title>
-  </programme>
-  <programme start="20261202003000 +0000" stop="20261202005500 +0000" channel="TeleHit.mx@SD">
-    <title>Mood: Perreo</title>
+  <programme start="20261204070000 +0000" stop="20261204083000 +0000" channel="Bandamax.mx@SD">
+    <title>Las Más Sonadas</title>
+    <desc>Compilado de las bandas y éxitos más sonados en México.</desc>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
   <programme start="20261202005500 +0000" stop="20261202015000 +0000" channel="TeleHit.mx@SD">
     <title>Rocool-A</title>
@@ -5732,11 +6121,14 @@
   <programme start="20261204053000 +0000" stop="20261204060000 +0000" channel="TeleHit.mx@SD">
     <title>PlayHit</title>
   </programme>
-  <programme start="20261201230000 +0000" stop="20261202000000 +0000" channel="ADN40.mx@SD">
-    <title>ADN noticias con Otoniel Martínez</title>
+  <programme start="20261204060000 +0000" stop="20261204062500 +0000" channel="TeleHit.mx@SD">
+    <title>Qué News Telehit</title>
   </programme>
-  <programme start="20261202000000 +0000" stop="20261202010000 +0000" channel="ADN40.mx@SD">
-    <title>ADN Noticias con Brenda Peña</title>
+  <programme start="20261204062500 +0000" stop="20261204072000 +0000" channel="TeleHit.mx@SD">
+    <title>Double Play</title>
+  </programme>
+  <programme start="20261204072000 +0000" stop="20261204081500 +0000" channel="TeleHit.mx@SD">
+    <title>Rocool-A</title>
   </programme>
   <programme start="20261202010000 +0000" stop="20261202020000 +0000" channel="ADN40.mx@SD">
     <title>Ciudad desnuda con Viridiana Hernández y Silvana Rebolledo</title>
@@ -5969,6 +6361,18 @@
   <programme start="20261204053000 +0000" stop="20261204060000 +0000" channel="ADN40.mx@SD">
     <title>GPI con Hannia Novell</title>
   </programme>
+  <programme start="20261204060000 +0000" stop="20261204060200 +0000" channel="ADN40.mx@SD">
+    <title>Himno nacional</title>
+  </programme>
+  <programme start="20261204060200 +0000" stop="20261204063000 +0000" channel="ADN40.mx@SD">
+    <title>Desde las cámaras</title>
+  </programme>
+  <programme start="20261204063000 +0000" stop="20261204070000 +0000" channel="ADN40.mx@SD">
+    <title>Inova</title>
+  </programme>
+  <programme start="20261204070000 +0000" stop="20261204073000 +0000" channel="ADN40.mx@SD">
+    <title>Inova</title>
+  </programme>
   <programme start="20261201220000 +0000" stop="20261202013000 +0000" channel="JusticiaTV.mx@SD">
     <title>El pleno</title>
   </programme>
@@ -6009,23 +6413,23 @@
     <title>De ma�ana Plural</title>
   </programme>
   <programme start="20261202150000 +0000" stop="20261202153000 +0000" channel="JusticiaTV.mx@SD">
-    <title>Noticiero cient�fico y cultural iberoamericano</title>
+    <title>Escuela judicial</title>
   </programme>
   <programme start="20261202153000 +0000" stop="20261202160000 +0000" channel="JusticiaTV.mx@SD">
-    <title>A una sola voz</title>
+    <title>Los hijos del Lazareto</title>
   </programme>
   <programme start="20261202160000 +0000" stop="20261202193000 +0000" channel="JusticiaTV.mx@SD">
     <title>El pleno</title>
     <new />
   </programme>
   <programme start="20261202193000 +0000" stop="20261202200000 +0000" channel="JusticiaTV.mx@SD">
-    <title>�Dulce o salado?</title>
+    <title>Cocina migrante</title>
   </programme>
   <programme start="20261202200000 +0000" stop="20261202203000 +0000" channel="JusticiaTV.mx@SD">
-    <title>Ant�rtida, desaf�o polar</title>
+    <title>Protectores de vida</title>
   </programme>
   <programme start="20261202203000 +0000" stop="20261202210000 +0000" channel="JusticiaTV.mx@SD">
-    <title>Me voy pal norte</title>
+    <title>Tejiendo tradiciones</title>
   </programme>
   <programme start="20261202210000 +0000" stop="20261202213000 +0000" channel="JusticiaTV.mx@SD">
     <title>Plural de la tarde</title>
@@ -6040,40 +6444,92 @@
     <title>La palabra justa</title>
   </programme>
   <programme start="20261203020000 +0000" stop="20261203023000 +0000" channel="JusticiaTV.mx@SD">
-    <title>A una sola voz</title>
+    <title>Los hijos del Lazareto</title>
   </programme>
-  <programme start="20261203023000 +0000" stop="20261203030000 +0000" channel="JusticiaTV.mx@SD">
-    <title>Tukuru</title>
-  </programme>
-  <programme start="20261203030000 +0000" stop="20261203033000 +0000" channel="JusticiaTV.mx@SD">
-    <title>Me voy pal norte</title>
+  <programme start="20261203023000 +0000" stop="20261203033000 +0000" channel="JusticiaTV.mx@SD">
+    <title>Cartas para la libertad</title>
   </programme>
   <programme start="20261203033000 +0000" stop="20261203040000 +0000" channel="JusticiaTV.mx@SD">
-    <title>Soy visible</title>
+    <title>VIH, estigma y prevención</title>
   </programme>
   <programme start="20261203040000 +0000" stop="20261203043000 +0000" channel="JusticiaTV.mx@SD">
-    <title>Voces acorazadas</title>
+    <title>Justicia en otras lenguas</title>
   </programme>
   <programme start="20261203043000 +0000" stop="20261203043500 +0000" channel="JusticiaTV.mx@SD">
     <title>Nocturno Plural</title>
   </programme>
-  <programme start="20261203043500 +0000" stop="20261203063000 +0000" channel="JusticiaTV.mx@SD">
-    <title>En son de paz</title>
+  <programme start="20261203043500 +0000" stop="20261203053000 +0000" channel="JusticiaTV.mx@SD">
+    <title>Melchor Ocampo. Una vida</title>
+  </programme>
+  <programme start="20261203053000 +0000" stop="20261203063000 +0000" channel="JusticiaTV.mx@SD">
+    <title>Monsiváis y sus causas</title>
   </programme>
   <programme start="20261203063000 +0000" stop="20261203130000 +0000" channel="JusticiaTV.mx@SD">
     <title>Fin de transmisi�n</title>
   </programme>
   <programme start="20261203130000 +0000" stop="20261203133000 +0000" channel="JusticiaTV.mx@SD">
-    <title>Protectores de vida</title>
+    <title>Historias de mentes</title>
   </programme>
   <programme start="20261203133000 +0000" stop="20261203140000 +0000" channel="JusticiaTV.mx@SD">
-    <title>Fuerza latina</title>
+    <title>¡Aquí estoy!</title>
   </programme>
-  <programme start="20261201230000 +0000" stop="20261202000000 +0000" channel="NationalGeographic.mx@SD">
-    <title>Secreto en los océanos</title>
+  <programme start="20261203140000 +0000" stop="20261203150000 +0000" channel="JusticiaTV.mx@SD">
+    <title>De ma�ana Plural</title>
   </programme>
-  <programme start="20261202000000 +0000" stop="20261202005900 +0000" channel="NationalGeographic.mx@SD">
-    <title>Ciudades perdidas con Albert Lin</title>
+  <programme start="20261203150000 +0000" stop="20261203153000 +0000" channel="JusticiaTV.mx@SD">
+    <title>Escuela judicial</title>
+  </programme>
+  <programme start="20261203153000 +0000" stop="20261203160000 +0000" channel="JusticiaTV.mx@SD">
+    <title>Los hijos del Lazareto</title>
+  </programme>
+  <programme start="20261203160000 +0000" stop="20261203193000 +0000" channel="JusticiaTV.mx@SD">
+    <title>El pleno</title>
+    <new />
+  </programme>
+  <programme start="20261203193000 +0000" stop="20261203200000 +0000" channel="JusticiaTV.mx@SD">
+    <title>Cocina migrante</title>
+  </programme>
+  <programme start="20261203200000 +0000" stop="20261203203000 +0000" channel="JusticiaTV.mx@SD">
+    <title>Protectores de vida</title>
+  </programme>
+  <programme start="20261203203000 +0000" stop="20261203210000 +0000" channel="JusticiaTV.mx@SD">
+    <title>Tejiendo tradiciones</title>
+  </programme>
+  <programme start="20261203210000 +0000" stop="20261203213000 +0000" channel="JusticiaTV.mx@SD">
+    <title>Plural de la tarde</title>
+  </programme>
+  <programme start="20261203213000 +0000" stop="20261203220000 +0000" channel="JusticiaTV.mx@SD">
+    <title>Patrimonio de la humanidad</title>
+  </programme>
+  <programme start="20261203220000 +0000" stop="20261204013000 +0000" channel="JusticiaTV.mx@SD">
+    <title>El pleno</title>
+  </programme>
+  <programme start="20261204013000 +0000" stop="20261204020000 +0000" channel="JusticiaTV.mx@SD">
+    <title>La palabra justa</title>
+  </programme>
+  <programme start="20261204020000 +0000" stop="20261204023000 +0000" channel="JusticiaTV.mx@SD">
+    <title>Los hijos del Lazareto</title>
+  </programme>
+  <programme start="20261204023000 +0000" stop="20261204033000 +0000" channel="JusticiaTV.mx@SD">
+    <title>Cartas para la libertad</title>
+  </programme>
+  <programme start="20261204033000 +0000" stop="20261204040000 +0000" channel="JusticiaTV.mx@SD">
+    <title>VIH, estigma y prevenci�n</title>
+  </programme>
+  <programme start="20261204040000 +0000" stop="20261204043000 +0000" channel="JusticiaTV.mx@SD">
+    <title>Justicia en otras lenguas</title>
+  </programme>
+  <programme start="20261204043000 +0000" stop="20261204043500 +0000" channel="JusticiaTV.mx@SD">
+    <title>Nocturno Plural</title>
+  </programme>
+  <programme start="20261204043500 +0000" stop="20261204053000 +0000" channel="JusticiaTV.mx@SD">
+    <title>Melchor Ocampo. Una vida</title>
+  </programme>
+  <programme start="20261204053000 +0000" stop="20261204063000 +0000" channel="JusticiaTV.mx@SD">
+    <title>Monsiv�is y sus causas</title>
+  </programme>
+  <programme start="20261204063000 +0000" stop="20261204130000 +0000" channel="JusticiaTV.mx@SD">
+    <title>Fin de transmisi�n</title>
   </programme>
   <programme start="20261202005900 +0000" stop="20261202020000 +0000" channel="NationalGeographic.mx@SD">
     <title>Tesoros perdidos de Egipto</title>
@@ -6242,5 +6698,11 @@
   </programme>
   <programme start="20261204050000 +0000" stop="20261204060000 +0000" channel="NationalGeographic.mx@SD">
     <title>Los mejores trenes de la historia</title>
+  </programme>
+  <programme start="20261204060000 +0000" stop="20261204070000 +0000" channel="NationalGeographic.mx@SD">
+    <title>Gordon Ramsay: sabores extremos</title>
+  </programme>
+  <programme start="20261204070000 +0000" stop="20261204080000 +0000" channel="NationalGeographic.mx@SD">
+    <title>Salvajemente famosos: el desafìo</title>
   </programme>
 </tv>
