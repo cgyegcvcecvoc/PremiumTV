@@ -145,10 +145,36 @@
       $("toast").hidden = true;
     }, 4500);
   }
+  // 1.1.33: the bar belongs to every library load, not just the first one.
+  // 1.1.32 hid it after the first success and never un-hid it, so Refresh
+  // advanced an invisible bar; it also hid the element in the same frame as
+  // the 100% update, so the completion stage never painted. It now appears on
+  // every load and stays for one transition after reaching 100%.
+  let progressHideTimer;
   function progress(percent, label) {
-    $("library-progress").setAttribute("aria-valuenow", String(percent));
-    $("library-progress").firstElementChild.style.width = percent + "%";
+    const bar = $("library-progress");
+    if (!bar) return;
+    clearTimeout(progressHideTimer);
+    bar.hidden = false;
+    bar.setAttribute("aria-valuenow", String(percent));
+    bar.firstElementChild.style.width = percent + "%";
     $("connection-status").textContent = label;
+  }
+  function finishProgress(label) {
+    progress(100, label);
+    const bar = $("library-progress");
+    clearTimeout(progressHideTimer);
+    progressHideTimer = setTimeout(() => {
+      bar.hidden = true;
+      bar.firstElementChild.style.width = "0%";
+    }, 420);
+  }
+  function abandonProgress() {
+    clearTimeout(progressHideTimer);
+    const bar = $("library-progress");
+    if (!bar) return;
+    bar.hidden = true;
+    bar.firstElementChild.style.width = "0%";
   }
   async function json(path, force) {
     const response = await fetch(path, {
@@ -200,8 +226,7 @@
       $("channels-subtitle").textContent =
         `${number(channels.length)} channel feeds · ${groups.length} categories · Your favorites, guide and classics, without an install.`;
       $("footer-version").textContent = "· " + meta.web_version;
-      progress(100, navigator.onLine ? "Library ready" : "Offline library");
-      $("library-progress").hidden = true;
+      finishProgress(navigator.onLine ? "Library ready" : "Offline library");
       lastRefresh = Date.now();
       lastRefreshMessage = `Web library loaded: ${number(channels.length)} feeds, ${groups.length} categories.`;
       if (force) toast("Library refreshed. Your favorites are kept.");
@@ -212,7 +237,7 @@
       $("connection-status").textContent = library.channels.length
         ? "Using cached library"
         : "Library unavailable";
-      $("library-progress").hidden = true;
+      abandonProgress();
       if (!library.channels.length) {
         $("channels-subtitle").textContent = "The library could not load.";
         $("channel-grid").innerHTML =

@@ -8,11 +8,11 @@ and Apple Silicon.
 
 The release workflow prepares one published channel:
 
-- **1.1.32 stable build (default):** USA playlist + USA guide. It opens to categories, with optional local viewer setup and a TV-only app icon. It keeps the docked side player, built-in transport, mute and audio-track controls. A channel opens
+- **1.1.33 stable build (default):** USA playlist + USA guide. It opens to categories, with optional local viewer setup and a TV-only app icon. It keeps the docked side player, built-in transport, mute and audio-track controls. A channel opens
   in the docked side player with built-in transport, mute and audio-track
   controls and one click on the picture grows it to the full window, stream
   audio recovery handles separated HLS audio renditions and silent tracks, and
-  the startup screen shows a moving gold loading bar and the motto “Good TV, quietly ready.” The **Movies & Shows** tab was removed in 1.1.25: the window
+  the startup screen shows a moving gold loading bar and the motto “Good TV, quietly ready.” The **Movies & Shows** tab is gone from the tree, its release note waiting in [`docs/PLANNED-1.2.md`](../docs/PLANNED-1.2.md) for the 1.2.x line: the window
   has four sections — Channels, Live Events, Guide and Settings — and the
   on-demand catalogue stays bundled and unrendered.
 - **1.0.9 (superseded):** USA playlist + USA guide,
@@ -33,7 +33,7 @@ The release workflow prepares one published channel:
   sees a blocked-build notice and is sent to
   [`docs/blocked/`](../docs/blocked/index.html).
 
-The current stable download is `v1.1.32`. (Historically, `v1.0.8.1` — shown as
+The current stable download is `v1.1.33`. (Historically, `v1.0.8.1` — shown as
 **1.0.8 V1 Patch** — was packaged as `1.0.9` on macOS and briefly published as a
 same-code alias release so the three-part updater in 1.0.4–1.0.6 could find it;
 the fixed 1.0.9 replaced that build, so a Mac already reporting 1.0.9 should

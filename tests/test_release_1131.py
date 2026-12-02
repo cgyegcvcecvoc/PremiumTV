@@ -109,10 +109,12 @@ class Release1131Tests(unittest.TestCase):
         import version_sync  # noqa: E402
 
         self.assertEqual(release_version.android_version_code("1.1.31"), 101_310_000)
-        # The current-version surfaces moved to 1.1.32 and are pinned by
-        # test_release_1132.py; 1.1.31's notes and changelog entry are
-        # historical and stay pinned here forever.
-        self.assertEqual(version_sync.PUBLISHED_VERSION, "1.1.32")
+        # 1.1.31's notes and changelog entry are historical and stay pinned
+        # here forever. The published target is not: it must simply agree with
+        # VERSION (and with every surface check()) on this release commit, so a
+        # later cut does not have to edit this historical test again.
+        self.assertEqual(version_sync.PUBLISHED_VERSION, release_version.current_version())
+        self.assertEqual(version_sync.check(), [])
 
         notes = text(ROOT / "release-notes-1.1.31.md")
         self.assertTrue(notes.startswith("# PremiumTV 1.1.31 — Player info on demand"))

@@ -1016,79 +1016,6 @@ main {
   font-size: 13px;
   line-height: 1.6;
 }
-.movie-grid {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 22px 16px;
-}
-.movie-card {
-  min-width: 0;
-}
-.movie-poster {
-  height: 250px;
-  position: relative;
-  background: var(--raised);
-  border: 1px solid var(--line);
-  border-radius: 10px;
-  overflow: hidden;
-  display: block;
-  width: 100%;
-  padding: 0;
-}
-.movie-poster img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-.movie-poster > .ph-icon {
-  position: absolute;
-  left: calc(50% - 25px);
-  top: calc(50% - 25px);
-  width: 50px;
-  height: 50px;
-  color: #8b929b;
-}
-.movie-poster img {
-  position: relative;
-  z-index: 1;
-}
-.movie-poster:after {
-  content: "▶";
-  position: absolute;
-  inset: 0;
-  display: grid;
-  place-items: center;
-  background: #0004;
-  color: white;
-  font-size: 28px;
-  opacity: 0;
-  z-index: 2;
-  transition: opacity 0.15s;
-}
-.movie-poster:hover:after {
-  opacity: 1;
-}
-.movie-kind {
-  position: absolute;
-  left: 10px;
-  top: 10px;
-  background: #141619e6;
-  padding: 3px 7px;
-  border-radius: 4px;
-  font-size: 9px;
-  color: var(--gold);
-  z-index: 3;
-  letter-spacing: 0.8px;
-}
-.movie-card h3 {
-  font-size: 13px;
-  margin: 12px 0 3px;
-}
-.movie-card p {
-  font-size: 11px;
-  color: var(--muted);
-  margin: 0;
-}
 .resume-track {
   height: 3px;
   background: #454137;
@@ -1686,9 +1613,6 @@ body.player-expanded {
   .channel-grid {
     grid-template-columns: repeat(5, minmax(0, 1fr));
   }
-  .movie-grid {
-    grid-template-columns: repeat(5, minmax(0, 1fr));
-  }
 }
 @media (max-width: 1200px) {
   :root {
@@ -1701,9 +1625,6 @@ body.player-expanded {
     margin: -30px -26px 30px;
   }
   .channel-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-  .movie-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
   .event-grid {
@@ -1757,12 +1678,6 @@ body.player-expanded {
   }
   .channel-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-  .movie-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-  .movie-poster {
-    height: 205px;
   }
   .page-heading {
     align-items: flex-start;
@@ -2032,19 +1947,6 @@ body.player-expanded {
     font-size: 11px;
     padding: 13px;
   }
-  .movie-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 20px 12px;
-  }
-  .movie-poster {
-    height: 230px;
-  }
-  .movie-card h3 {
-    font-size: 12px;
-  }
-  .movie-card p {
-    font-size: 10px;
-  }
   .segmented button {
     font-size: 11px;
     padding: 7px 11px;
@@ -2196,9 +2098,6 @@ body.player-expanded {
   .web-label {
     display: none;
   }
-  .movie-poster {
-    height: 205px;
-  }
   .nav-item {
     font-size: 8px;
   }
@@ -2330,11 +2229,25 @@ html.christmas body {
 /* --------------------------- 1.1.32: cheaper scrolling & browsing
    Long grids skip layout/paint until near the viewport, so tab changes and
    scrolls stay smooth on modest hardware. Same rule the macOS renderer has
-   carried since 1.0.6. */
-.channel-card,
-.movie-card,
-.guide-channel,
+   carried since 1.0.6.
+
+   1.1.33: one 130px estimate cannot describe three different cards. A channel
+   card is a 116px logo plus a 13/15px text block (about 187px), a category
+   card is its 105px min-height, and a guide row is about 98px. Until a card
+   has been seen the browser used 130px for all of them, so a long grid's
+   scroll height grew by ~57px per channel card as they rendered and the
+   scrollbar jumped. Each selector now reserves its own height; `auto` keeps
+   the real height once the card has been rendered. The retired Movies tab's
+   .movie-card rule is gone with the tab. */
+.channel-card {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 187px;
+}
 .category-card {
   content-visibility: auto;
-  contain-intrinsic-size: auto 130px;
+  contain-intrinsic-size: auto 107px;
+}
+.guide-channel {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 98px;
 }

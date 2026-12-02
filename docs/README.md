@@ -8,7 +8,7 @@ server, no build step — published with GitHub Pages.
 
 ## What the page does
 
-- **Download the apps.** The latest complete Stable release (currently **1.1.32** — snappier long lists, honest loading stages, a temporary Christmas look, on Android TV, macOS, Linux and web). Every asset (Android APK, macOS .dmg/.pkg for Intel and Apple Silicon, Linux AppImage/.deb/tarball), file sizes, SHA-256 checksums and install help — all linking at the GitHub release assets. The build is promoted only after its APK and all four Mac installers are published, so the page never replaces working downloads with empty links. Retired preview builds are never listed.
+- **Download the apps.** The latest complete Stable release (currently **1.1.33** — the loading bar on every load, steady scrolling in long grids, and the holiday look, on Android TV, macOS, Linux and web). Every asset (Android APK, macOS .dmg/.pkg for Intel and Apple Silicon, Linux AppImage/.deb/tarball), file sizes, SHA-256 checksums and install help — all linking at the GitHub release assets. The build is promoted only after its APK and all four Mac installers are published, so the page never replaces working downloads with empty links. Retired preview builds are never listed.
 - **The best working M3U for your country.** The page detects the visitor's
   country in their browser (ipwho.is / ipapi.co / country.is — nothing is sent
   to us), preselects it, and offers the country's confirmed-working playlist:
@@ -26,20 +26,22 @@ server, no build step — published with GitHub Pages.
   to. The page also re-fetches `docs/data/changelog.json` from the repository
   and picks up entries added after the page was deployed.
 
-## Current stable: 1.1.32
+## Current stable: 1.1.33
 
-1.1.32 is Holiday polish: long channel lists browse and switch snappier (off-screen cards skip layout until they near the viewport), the web loading bar reports real stages instead of sitting at ten percent, and every app carries a temporary Christmas look — deep pine surfaces, holly red accents — that removes itself after 6 January. The iptv-org and discovery source backups were repointed at the addresses that actually publish. Full notes: [`release-notes-1.1.32.md`](../release-notes-1.1.32.md).
+1.1.33 is Holiday polish too: the web loading bar now appears on every library load (not only the first) and shows its completion stage, long grids reserve each card's real height so scrolling stops jumping while cards render, and Android's loading screen no longer rebuilds a calendar on every animation frame. The holiday look and the repointed source backups from 1.1.32 are unchanged. Full notes: [`release-notes-1.1.33.md`](../release-notes-1.1.33.md).
 
-It installs in place over every earlier build: Android `101310000` is above
+It installs in place over every earlier build: Android `101320000` is above
 every released versionCode, and the Mac DMG replaces the old copy. Builds from
-1.1.0 on (and every 1.0.4–1.0.9 build through their own updater) find 1.1.32 in
+1.1.0 on (and every 1.0.4–1.0.9 build through their own updater) find 1.1.33 in
 **Settings → App updates**; the downloaded installer is checksum-verified before
 it is opened.
 
-**1.1.25 is a pre-release, not this stable line.** Its release page describes a
-Spotify preview while this tree's 1.1.25 retired the Movies & Shows tab, so the
-download page and the in-app updater both skip it. 1.1.27 supersedes it and
-installs over it in place.
+**1.1.25 is not an app version.** Its release page carries only build-source and
+checksum files — no APK and no Mac installer — and describes a Spotify preview
+this repository does not contain. The download page and the in-app updater skip
+it, and its Movies & Shows release note now waits in
+[the 1.2.x plan](PLANNED-1.2.md), unnamed until that release is cut. 1.1.26 was
+the next full stable release.
 
 ### Previous release: 1.1.24
 
@@ -53,10 +55,9 @@ Full notes: [`release-notes-1.1.24.md`](../release-notes-1.1.24.md).
 The **1.1.x Encore preview is retired**. That preview's release, installers and
 download links were removed; any old link goes to
 [`blocked/`](blocked/index.html), which now points at the current stable release
-and explains how to replace the preview without uninstalling on Android. **The
-`1.1.0` and `1.1.1` names are ordinary stable releases** — the deleted preview
+and explains how to replace the preview without uninstalling on Android. **The `1.1.0` and `1.1.1` names are ordinary stable releases** — the deleted preview
 shared those names, and the project promoted them back, so a device on either is
-on a supported build and simply updates to 1.1.27 in-app. The Netlify Drop hub
+on a supported build and simply updates to 1.1.33 in-app. The Netlify Drop hub
 under `hub/` uses the same complete-release gate and never renders a preview
 card. Rebuild and re-upload its export to refresh an existing Netlify
 deployment.

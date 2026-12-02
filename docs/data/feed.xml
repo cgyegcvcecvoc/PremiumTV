@@ -4,8 +4,15 @@
   <id>https://cgyegcvcecvoc.github.io/PremiumTV/data/feed.xml</id>
   <link rel="self" href="https://cgyegcvcecvoc.github.io/PremiumTV/data/feed.xml"/>
   <link rel="alternate" href="https://github.com/cgyegcvcecvoc/PremiumTV/blob/main/CHANGELOG.md"/>
-  <updated>2026-12-01T12:00:00Z</updated>
+  <updated>2026-12-02T12:00:00Z</updated>
   <subtitle>Every change recorded in the PremiumTV repository: playlist fixes, app releases, and site updates.</subtitle>
+  <entry>
+    <title>Version 1.1.33: Holiday polish</title>
+    <id>urn:premiumtv1:changelog:2026-12-02:version-1-1-33-holiday-polish</id>
+    <link href="https://github.com/cgyegcvcecvoc/PremiumTV/blob/main/CHANGELOG.md"/>
+    <updated>2026-12-02T12:00:00Z</updated>
+    <summary>**The web loading bar works on every library load again.** 1.1.32 hid `#library-progress` after the first successful load and never un-hid it, so every later Refresh — the toolbar button, the retry card and the live-events refresh — advanced a bar nobody could see. It also hid the element in the same frame as the 100% update, so the completion stage never painted. `progress()` now reveals the bar, and `finishProgress()` holds 100% for one 250 ms transition before hiding it; a failed load still abandons it without claiming completion. **Long grids reserve each card's real height.** 1.1.32 appli</summary>
+  </entry>
   <entry>
     <title>Version 1.1.32: Holiday polish</title>
     <id>urn:premiumtv1:changelog:2026-12-01:version-1-1-32-holiday-polish</id>
@@ -70,11 +77,11 @@
     <summary>**The release pages are honest again.** `docs/data/releases.src.json` was stuck at `v1.1.24` — it had no entry for 1.1.25 at all — so the download page and its stable card described an older release than the repository. It is refreshed from GitHub's release API, and the site test now asserts the invariant that matters: the promoted card is the newest **complete published stable** release, and is never a pre-release or a draft. The older-releases list is now sorted by semantic version instead of text, so `v1.1.23` sits above `v1.1.7` instead of below it. The change-log Atom feed's entry ids are</summary>
   </entry>
   <entry>
-    <title>Version 1.1.25: Movies tab retired</title>
-    <id>urn:premiumtv1:changelog:2026-11-26:version-1-1-25-movies-tab-retired</id>
+    <title>Movies tab retired (moved to the 1.2.x queue)</title>
+    <id>urn:premiumtv1:changelog:2026-11-26:movies-tab-retired-moved-to-the-1-2-x-queue</id>
     <link href="https://github.com/cgyegcvcecvoc/PremiumTV/blob/main/CHANGELOG.md"/>
     <updated>2026-11-26T12:00:00Z</updated>
-    <summary>**The Movies &amp; Shows tab is gone from the web player, macOS and Android.** The navigation is now four sections everywhere — Channels, Live Events, TV guide and Settings — and nothing in any client offers an on-demand shelf. **The tab was removed, not hidden.** The web player loses `#tab-movies`, its `#view-movies` section, the shelf renderer, the movie search and genre filters and the `data/vod.json` request; the macOS renderer loses the same section, `renderMovies`, `watchVod`, the shelf filter state and the `meta.vod_catalog` load; Android loses `HomeTab.Movies`, its chip, the `VodShelfS</summary>
+    <summary>**1.1.25 is not an app version.** The `v1.1.25` GitHub release is a pre-release with no APK and no Mac installer, so this note never described an installable build. Its release-notes file is removed and the text below waits in [`docs/PLANNED-1.2.md`](docs/PLANNED-1.2.md) for a 1.2 release, whose number and name are derived when it is cut. **The Movies &amp; Shows tab is gone from the web player, macOS and Android.** The navigation is now four sections everywhere — Channels, Live Events, TV guide and Settings — and nothing in any client offers an on-demand shelf. **The tab was removed, not hidd</summary>
   </entry>
   <entry>
     <title>Version 1.1.24 published: Broken-feed reports</title>

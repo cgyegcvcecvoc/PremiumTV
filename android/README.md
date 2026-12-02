@@ -1,11 +1,12 @@
 # PremiumTV — Android TV app
 
 A leanback-first Android app that carries this repository's channel list and
-TV guide inside the APK. The default build target is **1.1.32**
-(`versionCode` `101320000`) with the USA lineup: a channel opens in the docked
+TV guide inside the APK. The default build target is **1.1.33**
+(`versionCode` `101330000`) with the USA lineup: a channel opens in the docked
 side player with built-in transport and audio-track controls and one press on
 the picture goes full screen, four tabs (Channels, Live Events, Guide and
-Settings — the **Movies & Shows** tab was removed in 1.1.25), FFmpeg broadcast
+Settings — the **Movies & Shows** tab is gone, its release note waiting for
+[`docs/PLANNED-1.2.md`](../docs/PLANNED-1.2.md)), FFmpeg broadcast
 audio decoding (`AC-3`, `E-AC-3`, `DTS`, `MP2`), a calmer real-progress startup
 screen, channel search, category placeholder logos, a **Live Events** tab grouped
 by sport with team crests and kickoff countdowns, automatic multi-server
@@ -183,9 +184,9 @@ bundled lineup and Guide show immediately.
 The bundle is generated from the repository, so build it first:
 
 ```bash
-# Build target (USA, 1.1.32, versionCode 101320000)
-python3 tools/build_bundle.py --scope usa --version 1.1.32
-./gradlew -PpremiumTvVersion=1.1.32 -PpremiumTvVersionCode=101320000 assembleDebug
+# Build target (USA, 1.1.33, versionCode 101330000)
+python3 tools/build_bundle.py --scope usa --version 1.1.33
+./gradlew -PpremiumTvVersion=1.1.33 -PpremiumTvVersionCode=101330000 assembleDebug
 ```
 
 `app/src/main/assets/bundle/` is gitignored: it is derived data and would go
@@ -300,8 +301,8 @@ Physical TV and upstream playback checks remain manual.
 
 ### Stable build publication
 
-Ordinary pushes and manual builds default to `1.1.32`
-(Android code 101320000). The V-patch/compatibility-alias scheme is retired:
+Ordinary pushes and manual builds default to `1.1.33`
+(Android code 101330000). The V-patch/compatibility-alias scheme is retired:
 publish one three-part release and no twin. (Historically, `1.0.7` was the
 alias of `1.0.6.1`, and `1.0.9` briefly of `1.0.8.1`; the alias mapping for
 1.0.7 remains in the policy so those tags still resolve.)

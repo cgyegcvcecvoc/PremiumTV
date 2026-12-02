@@ -26,8 +26,10 @@ class Release1132Tests(unittest.TestCase):
         import version_sync  # noqa: E402
 
         self.assertEqual(release_version.android_version_code("1.1.32"), 101_320_000)
-        self.assertEqual(version_sync.PUBLISHED_VERSION, "1.1.32")
-        self.assertEqual(version_sync.SITE_VERSION, "1.1.32")
+        # The current-version surfaces moved to 1.1.33 and are pinned by
+        # test_release_1133.py; 1.1.32's notes and changelog entry stay here.
+        self.assertEqual(version_sync.PUBLISHED_VERSION, "1.1.33")
+        self.assertEqual(version_sync.SITE_VERSION, "1.1.33")
         self.assertEqual(version_sync.check(), [])
 
         notes = text("release-notes-1.1.32.md")
@@ -43,27 +45,8 @@ class Release1132Tests(unittest.TestCase):
         )
         self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
 
-    def test_the_update_notice_moves_one_release_behind(self):
-        sys.path.insert(0, str(ROOT / "scripts"))
-        import release_version  # noqa: E402
-
-        sunset = notice_rules()["update-below-newest"]
-        self.assertEqual(sunset["max_version"], "1.1.31")
-        parts = release_version.parse_version(sunset["max_version"])
-        current = release_version.parse_version("1.1.32")
-        # must cover every build below the current release and sit exactly one
-        # patch behind it (a minor/major bump has no single predecessor)
-        self.assertEqual(current[:2], parts[:2])
-        self.assertEqual(current[2] - parts[2], 1)
-        self.assertIn("1.1.32", sunset["surprise"])
-
-    def test_the_public_surfaces_name_the_new_release(self):
-        self.assertIn("**1.1.32** (Android `versionCode 101320000`)", text("README.md"))
-        self.assertIn("## Current stable: 1.1.32", text("docs/README.md"))
-        self.assertIn("Stable 1.1.32 · Holiday polish", text("hub/static/index.html"))
-        self.assertNotIn("v1.1.31/PremiumTV-1.1.32", text("docs/blocked/index.html"))
-        self.assertIn("releases/download/v1.1.32/PremiumTV-1.1.32-debug.apk",
-                      text("docs/blocked/index.html"))
+    # The "one release behind" notice and the current-release surface checks
+    # moved to tests/test_release_1133.py with the 1.1.33 cut.
 
     def test_m3upt_keeps_official_groups_and_excludes_the_replay_panels(self):
         config = json.loads(text("sources.json"))

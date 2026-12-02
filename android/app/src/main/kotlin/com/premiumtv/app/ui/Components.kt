@@ -441,6 +441,8 @@ fun BrandLogo(modifier: Modifier = Modifier) {
  * needs; the line is driven by the loader's own stages instead of a decorative
  * loop.
  */
+private val ChristmasBaubleColors = listOf(Color(0xFFD6453D), PremiumGold, Color(0xFF3FA06E))
+
 /**
  * The temporary Christmas accent (1.1.32): a static row of holly and gold
  * baubles - three drawn dots, no animation - shown under the motto while the
@@ -453,8 +455,9 @@ private fun ChristmasBaubles(modifier: Modifier = Modifier) {
         horizontalArrangement = Arrangement.spacedBy(14.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
-        val colors = listOf(Color(0xFFD6453D), PremiumGold, Color(0xFF3FA06E))
-        for (color in colors) {
+        // One list for every composition: the baubles are three fixed dots and
+        // the loading screen recomposes for each animation frame.
+        for (color in ChristmasBaubleColors) {
             Canvas(modifier = Modifier.size(10.dp)) {
                 drawCircle(color = color, radius = size.minDimension / 2f)
             }
@@ -466,7 +469,10 @@ private fun ChristmasBaubles(modifier: Modifier = Modifier) {
 fun LoadingScreen(title: String, detail: String, progress: Float? = null) {
     // The determinate bar follows real loader stages. There is no background
     // shimmer ticker while the library is parsing on slower TV hardware.
-    val christmas = christmasSeason()
+    // 1.1.33: read the clock once, not on every animation frame. 1.1.32 built
+    // a Calendar on each of the bar's ~220ms of recompositions, during the
+    // one moment the app is already busy parsing the library on a TV box.
+    val christmas = remember { christmasSeason() }
     val rawTarget = (progress ?: 0.10f).coerceIn(0.06f, 1f)
     val fraction by animateFloatAsState(
         targetValue = rawTarget,
@@ -502,7 +508,7 @@ fun LoadingScreen(title: String, detail: String, progress: Float? = null) {
                 letterSpacing = 4.sp,
             )
             Text(
-                text = if (christmas) "Good TV, quietly ready.  Season's greetings." else "Good TV, quietly ready.",
+                text = if (christmas) "Good TV, quietly ready.  Season’s greetings." else "Good TV, quietly ready.",
                 style = MaterialTheme.typography.labelMedium,
                 color = MutedText,
                 letterSpacing = 2.sp,

@@ -71,7 +71,7 @@ https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/Premium
 | [`playlists/checks/EPG-BUILD.md`](playlists/checks/EPG-BUILD.md) | Guide build report: verified source guides, per-country channel/programme coverage, XML sizes and validation results. |
 | [`playlists/checks/CHANNEL-HUNT.md`](playlists/checks/CHANNEL-HUNT.md) | Priority-channel hunt: every candidate found for Nickelodeon, NickToons, MeTV and MeTV Toons, and which ones actually played. |
 | [`playlists/Priority_Channels.m3u`](playlists/Priority_Channels.m3u) | Ready-to-load playlist with only the verified priority channels (Nickelodeon, NickToons, MeTV, MeTV Toons, NFL Network, NFL RedZone) and the same guides as the main playlist. |
-| [`playlists/vod/`](playlists/vod/EMBEDS.md) | **On-demand catalogue (no tab):** 21 public-domain films and classic TV episodes, each published with an HTML embed (an iframe player) plus a direct MP4 fallback, and bundled for the clients. The Movies & Shows tab was removed in 1.1.25; the catalogue, its `embed-sources.json` providers and `python3 scripts/vod_shelf.py --pause` remain so it can be surfaced again. Separate from the M3U and the guide. |
+| [`playlists/vod/`](playlists/vod/EMBEDS.md) | **On-demand catalogue (no tab):** 21 public-domain films and classic TV episodes, each published with an HTML embed (an iframe player) plus a direct MP4 fallback, and bundled for the clients. The Movies & Shows tab was removed from the tree; its release note waits for the 1.2.x line in [`docs/PLANNED-1.2.md`](docs/PLANNED-1.2.md), and the catalogue, its `embed-sources.json` providers and `python3 scripts/vod_shelf.py --pause` remain so it can be surfaced again. Separate from the M3U and the guide. |
 | [`playlists/run-history.jsonl`](playlists/run-history.jsonl) | Append-only, one-record-per-run history for regular checks, rechecks, final checks, and manual runs. |
 | [`playlists/discovery/REPORT.md`](playlists/discovery/REPORT.md) | Latest monthly new-channel hunt: candidates, scores, verdicts, and promotions. |
 | [`playlists/discovery/approved-sources.json`](playlists/discovery/approved-sources.json) | Sources vetted by monthly discovery and merged into the next regular scrape. |
@@ -86,26 +86,27 @@ the same data scope and version policy:
 
 | Channel | Version | Library | Release status |
 |---|---|---|---|
-| **Stable release** | **1.1.32** (Android `versionCode 101320000`) | USA lineup + USA guide | Long lists browse snappier, loading bars report real stages, and a temporary Christmas look lands in every app through 6 January ([notes](release-notes-1.1.32.md)). |
-| Superseded | **1.1.31** (`101310000`), **1.1.30** (`101300000`), **1.1.29** (`101290000`), **1.1.28** (`101280000`), **1.1.27** (`101270000`), **1.1.26** (`101260000`), **1.1.25** (`101250000`, pre-release), **1.1.24** (`101240000`), **1.1.23** (`101230000`), **1.1.22** (`101220000`), **1.1.21** (`101210000`), **1.1.20** (`101200000`), **1.1.19** (`101190000`), **1.1.18** (`101180000`), **1.1.17** (`101170000`), **1.1.16** (`101160000`), **1.1.15** (`101150000`), **1.1.14** (`101140000`), **1.1.12** (`101120000`), **1.1.11** (`101110000`), **1.1.10** (`101100000`), **1.1.7** (`101070000`), **1.1.6** (`101060000`), **1.1.5** (`101050000`), **1.1.4** (`101040000`), **1.1.3** (`101030000`), **1.1.2** (`101020000`), **1.1.1** (`101010000`), **1.1.0** (`101000000`), **1.0.9** (`100090000`) | USA lineup + USA guide | Settings → App updates finds 1.1.32. |
+| **Stable release** | **1.1.33** (Android `versionCode 101330000`) | USA lineup + USA guide | The loading bar shows real stages on every refresh, long grids reserve each card's height, and the holiday look runs through 6 January ([notes](release-notes-1.1.33.md)). |
+| Superseded | **1.1.32** (`101320000`), **1.1.31** (`101310000`), **1.1.30** (`101300000`), **1.1.29** (`101290000`), **1.1.28** (`101280000`), **1.1.27** (`101270000`), **1.1.26** (`101260000`), **1.1.24** (`101240000`), **1.1.23** (`101230000`), **1.1.22** (`101220000`), **1.1.21** (`101210000`), **1.1.20** (`101200000`), **1.1.19** (`101190000`), **1.1.18** (`101180000`), **1.1.17** (`101170000`), **1.1.16** (`101160000`), **1.1.15** (`101150000`), **1.1.14** (`101140000`), **1.1.12** (`101120000`), **1.1.11** (`101110000`), **1.1.10** (`101100000`), **1.1.7** (`101070000`), **1.1.6** (`101060000`), **1.1.5** (`101050000`), **1.1.4** (`101040000`), **1.1.3** (`101030000`), **1.1.2** (`101020000`), **1.1.1** (`101010000`), **1.1.0** (`101000000`), **1.0.9** (`100090000`) | USA lineup + USA guide | Settings → App updates finds 1.1.33. |
 | Superseded ⚠️ | **1.0.8 V1 Patch** `1.0.8.1` (`100080001`) and **1.0.8** (`100080000`) | USA lineup + USA guide | **Can freeze on black or crash when opening a channel — update now.** These builds show an extreme update popup on launch |
 | Archived stable | 1.0.4 / 1.0.5 / 1.0.6 / 1.0.6.1 / 1.0.7 | USA lineup + USA guide | Older builds warn to update; support for builds below 1.1.19 ends Dec 21, 2026 |
 
-The old **1.1.x Encore preview channel is retired**, and 1.1.32 is the stable
+The old **1.1.x Encore preview channel is retired**, and 1.1.33 is the stable
 release. The deleted preview still shows a **BUILD RETIRED** notice and is
 routed to the [blocked-build page](docs/blocked/index.html). A device still on
 the retired preview must install the current release **by hand once**: the
 preview's name equals a stable release, so the in-app updater cannot see it as
-newer. Android accepts 1.1.32 over the preview (`101320000` > `100010001`) and
+newer. Android accepts 1.1.33 over the preview (`101330000` > `100010001`) and
 the Mac DMG replaces the preview copy; every build from 1.1.0 on updates itself
 normally.
 
-**1.1.25 was published as a pre-release with a different feature set.** Its
-release page describes a Spotify preview, while this tree's 1.1.25 build retired
-the Movies & Shows tab; the version number therefore cannot be offered by the
-download page or the in-app updater. **1.1.26 supersedes it** as the next full
-stable release, and a device that installed the 1.1.25 pre-release upgrades in
-place (`101260000` > `101250000`).
+**1.1.25 is not an app version.** Its GitHub release is a pre-release that
+carries no APK and no Mac installer (only `BUILD-SOURCE-*` and `SHA256SUMS-*`
+files) and describes a Spotify preview this repository does not contain, so
+nothing may claim an official 1.1.25 build. Its 1.1.25 release-notes file is
+gone and the Movies & Shows note now waits in
+[`docs/PLANNED-1.2.md`](docs/PLANNED-1.2.md) for a 1.2 release, whose number and
+name are derived when it is cut. 1.1.26 was the next full stable release.
 
 ### What 1.1.3 adds
 
@@ -257,7 +258,7 @@ Intel and Apple Silicon.
 | Item | Where |
 |---|---|
 | Project and build docs | [`macos/`](macos/README.md) |
-| Stable target | `1.1.32` — USA lineup; every 1.0.4+ build installs it from Settings → App updates |
+| Stable target | `1.1.33` — USA lineup; every 1.0.4+ build installs it from Settings → App updates |
 | Build workflow | [`.github/workflows/macos-build.yml`](.github/workflows/macos-build.yml) |
 
 The macOS regression suite covers startup data delivery, the cable-style guide
@@ -328,7 +329,7 @@ published playlist and closes the issue once a feed plays — so a fixed channel
 disappears from the open list without the viewer doing anything. No GitHub
 account, tab or Submit press is involved at any point.
 
-**1.1.32 is the current stable release** (`versionCode 101320000`, USA scope).
+**1.1.33 is the current stable release** (`versionCode 101330000`, USA scope).
 1.0.4 was the last version that needed a manual download: every later build
 upgrades from Settings → App updates, and 1.1.32 installs over 1.0.8, 1.0.8.1
 and the retired 1.1.x previews as well. (One exception: an installed 1.0.8.1
