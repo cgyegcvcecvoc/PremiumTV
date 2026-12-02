@@ -35,8 +35,8 @@ import sys
 from pathlib import Path
 
 # The app release and the static download-site copy are checked separately.
-PUBLISHED_VERSION = "1.1.31"
-SITE_VERSION = "1.1.31"
+PUBLISHED_VERSION = "1.1.32"
+SITE_VERSION = "1.1.32"
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))

@@ -2297,3 +2297,44 @@ body.player-expanded {
 .provider-options li { flex: 1 1 230px; min-width: 0; }
 .provider-options a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
 .provider-options small { display: block; margin-top: 0.25rem; }
+
+/* --------------------------- 1.1.32: the temporary Christmas look
+   Date-gated from app.js (1 December – 6 January, viewer's local date).
+   Deep pine surfaces, holly red for the play marks, evergreen glow on the
+   player chrome. The gold stays the brand. Remove this block with the
+   markChristmasSeason() block in app.js. Nothing here animates. */
+html.christmas {
+  --bg: #0e1a12;
+  --surface: #16241b;
+  --raised: #1c2d22;
+  --line: #2c4535;
+  --gold: #f2c96b;
+  --gold-soft: #3a3320;
+  --green: #9be0b4;
+  --red: #ff8f86;
+}
+html.christmas .web-label {
+  background: #a83226;
+  color: #ffe9e0;
+  border-color: #d6453d;
+}
+html.christmas .notice-banner {
+  border-color: rgba(210, 90, 74, 0.45);
+}
+html.christmas body {
+  background: radial-gradient(1100px 520px at 50% -8%, rgba(214, 69, 61, 0.12), transparent 62%),
+    radial-gradient(900px 480px at 50% 112%, rgba(63, 160, 110, 0.12), transparent 62%),
+    var(--bg);
+}
+
+/* --------------------------- 1.1.32: cheaper scrolling & browsing
+   Long grids skip layout/paint until near the viewport, so tab changes and
+   scrolls stay smooth on modest hardware. Same rule the macOS renderer has
+   carried since 1.0.6. */
+.channel-card,
+.movie-card,
+.guide-channel,
+.category-card {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 130px;
+}

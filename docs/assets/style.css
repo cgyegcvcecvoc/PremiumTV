@@ -365,3 +365,17 @@ input[type="search"]:focus, select:focus { outline: 2px solid var(--accent); out
   .playlist-count { text-align: left; }
   .asset-actions { margin-left: 0; width: 100%; }
 }
+
+/* 1.1.32: the temporary Christmas ribbon — shown 1 Dec – 6 Jan by the
+   inline date check on each page; remove the ribbon, the script and this
+   block together. */
+.holiday-ribbon {
+  background: linear-gradient(90deg, #a83226 0%, #c94f43 50%, #a83226 100%);
+  color: #ffe9e0;
+  text-align: center;
+  font-size: 12.5px;
+  letter-spacing: 0.3px;
+  padding: 7px 16px;
+  border-bottom: 2px solid #3fa06e;
+}
+.holiday-ribbon strong { color: #ffd966; font-weight: 700; }
