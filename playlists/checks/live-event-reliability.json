@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generated_utc": "2026-12-02T14:50:29Z",
+  "generated_utc": "2026-12-02T17:09:25Z",
   "playlist": "playlists/PremiumTV.m3u",
-  "scrape_run_id": "20261202T144128Z-3018",
+  "scrape_run_id": "20261202T170054Z-3228",
   "health_check_completed": true,
   "exact_url_evidence_available": true,
   "policy": {
@@ -13,51 +13,10 @@
     "minimum_origin_families": 2,
     "duplicate_urls_count_once": true
   },
-  "fixture_count": 6,
+  "fixture_count": 13,
   "compliant_count": 0,
-  "deficit_count": 6,
+  "deficit_count": 13,
   "fixtures": [
-    {
-      "sport": "Cricket T20",
-      "league": "Cricket T20",
-      "home": "Australia",
-      "away": "England",
-      "title": "Australia vs. England",
-      "key": "crickett20|australia|england",
-      "feed_count": 1,
-      "confirmed_feed_count": 1,
-      "confirmed_primary_count": 1,
-      "confirmed_backup_count": 0,
-      "primary_ready": false,
-      "backup_ready": false,
-      "origin_families": [
-        "193.47.62.41"
-      ],
-      "providers": [
-        "FAWA"
-      ],
-      "ingest_sources": [
-        "doms9"
-      ],
-      "policy_met": false,
-      "deficits": [
-        "needs 1 more confirmed primary feed(s)",
-        "needs 1 more confirmed dedicated backup feed(s)",
-        "needs 1 more independent origin family/families"
-      ],
-      "feeds": [
-        {
-          "fingerprint": "bfa96f6c4d84",
-          "role": "primary",
-          "status": "reachable",
-          "provider": "FAWA",
-          "origin_family": "193.47.62.41",
-          "ingest_sources": [
-            "doms9"
-          ]
-        }
-      ]
-    },
     {
       "sport": "Serbia Cup",
       "league": "Serbia Cup",
@@ -101,11 +60,134 @@
     },
     {
       "sport": "Soccer",
-      "league": "Denmark SuperLiga",
-      "home": "Brabrand",
-      "away": "Aarhus",
-      "title": "Brabrand vs. Aarhus",
-      "key": "soccer|aarhus|brabrand",
+      "league": "Greece Cup",
+      "home": "AEK Athens",
+      "away": "Asteras Tripolis",
+      "title": "AEK Athens vs. Asteras Tripolis",
+      "key": "soccer|aekathens|asterastripolis",
+      "feed_count": 1,
+      "confirmed_feed_count": 1,
+      "confirmed_primary_count": 1,
+      "confirmed_backup_count": 0,
+      "primary_ready": false,
+      "backup_ready": false,
+      "origin_families": [
+        "193.47.62.50"
+      ],
+      "providers": [
+        "FAWA"
+      ],
+      "ingest_sources": [
+        "doms9"
+      ],
+      "policy_met": false,
+      "deficits": [
+        "needs 1 more confirmed primary feed(s)",
+        "needs 1 more confirmed dedicated backup feed(s)",
+        "needs 1 more independent origin family/families"
+      ],
+      "feeds": [
+        {
+          "fingerprint": "635cc2cea7e1",
+          "role": "primary",
+          "status": "reachable",
+          "provider": "FAWA",
+          "origin_family": "193.47.62.50",
+          "ingest_sources": [
+            "doms9"
+          ]
+        }
+      ]
+    },
+    {
+      "sport": "Soccer",
+      "league": "Cyprus League",
+      "home": "Apollon",
+      "away": "Omonia Aradippou",
+      "title": "Apollon vs. Omonia Aradippou",
+      "key": "soccer|apollon|omoniaaradippou",
+      "feed_count": 1,
+      "confirmed_feed_count": 1,
+      "confirmed_primary_count": 1,
+      "confirmed_backup_count": 0,
+      "primary_ready": false,
+      "backup_ready": false,
+      "origin_families": [
+        "193.47.62.44"
+      ],
+      "providers": [
+        "FAWA"
+      ],
+      "ingest_sources": [
+        "doms9"
+      ],
+      "policy_met": false,
+      "deficits": [
+        "needs 1 more confirmed primary feed(s)",
+        "needs 1 more confirmed dedicated backup feed(s)",
+        "needs 1 more independent origin family/families"
+      ],
+      "feeds": [
+        {
+          "fingerprint": "b89c684108cf",
+          "role": "primary",
+          "status": "reachable",
+          "provider": "FAWA",
+          "origin_family": "193.47.62.44",
+          "ingest_sources": [
+            "doms9"
+          ]
+        }
+      ]
+    },
+    {
+      "sport": "Soccer",
+      "league": "German DFB Pokal",
+      "home": "Bayer Leverkusen",
+      "away": "RB Leipzig",
+      "title": "Bayer Leverkusen vs. RB Leipzig",
+      "key": "soccer|bayerleverkusen|rbleipzig",
+      "feed_count": 1,
+      "confirmed_feed_count": 1,
+      "confirmed_primary_count": 1,
+      "confirmed_backup_count": 0,
+      "primary_ready": false,
+      "backup_ready": false,
+      "origin_families": [
+        "193.47.62.50"
+      ],
+      "providers": [
+        "FAWA"
+      ],
+      "ingest_sources": [
+        "doms9"
+      ],
+      "policy_met": false,
+      "deficits": [
+        "needs 1 more confirmed primary feed(s)",
+        "needs 1 more confirmed dedicated backup feed(s)",
+        "needs 1 more independent origin family/families"
+      ],
+      "feeds": [
+        {
+          "fingerprint": "a69f5db1ef83",
+          "role": "primary",
+          "status": "reachable",
+          "provider": "FAWA",
+          "origin_family": "193.47.62.50",
+          "ingest_sources": [
+            "doms9"
+          ]
+        }
+      ]
+    },
+    {
+      "sport": "Soccer",
+      "league": "Egypt Premier League",
+      "home": "El Gouna",
+      "away": "Enppi",
+      "title": "El Gouna vs. Enppi",
+      "key": "soccer|elgouna|enppi",
       "feed_count": 1,
       "confirmed_feed_count": 1,
       "confirmed_primary_count": 1,
@@ -129,7 +211,7 @@
       ],
       "feeds": [
         {
-          "fingerprint": "828c6604e3f6",
+          "fingerprint": "f158be525bf7",
           "role": "primary",
           "status": "reachable",
           "provider": "FAWA",
@@ -142,11 +224,11 @@
     },
     {
       "sport": "Soccer",
-      "league": "AFC Champions League",
-      "home": "Port FC",
-      "away": "Kashima Antlers",
-      "title": "Port FC vs. Kashima Antlers",
-      "key": "soccer|kashimaantlers|portfc",
+      "league": "German DFB Pokal",
+      "home": "FC Kaiserslautern",
+      "away": "Freiburg",
+      "title": "FC Kaiserslautern vs. Freiburg",
+      "key": "soccer|fckaiserslautern|freiburg",
       "feed_count": 1,
       "confirmed_feed_count": 1,
       "confirmed_primary_count": 1,
@@ -154,7 +236,7 @@
       "primary_ready": false,
       "backup_ready": false,
       "origin_families": [
-        "193.47.62.41"
+        "193.47.62.50"
       ],
       "providers": [
         "FAWA"
@@ -170,11 +252,11 @@
       ],
       "feeds": [
         {
-          "fingerprint": "ae913874ad07",
+          "fingerprint": "12face7fac24",
           "role": "primary",
           "status": "reachable",
           "provider": "FAWA",
-          "origin_family": "193.47.62.41",
+          "origin_family": "193.47.62.50",
           "ingest_sources": [
             "doms9"
           ]
@@ -183,11 +265,11 @@
     },
     {
       "sport": "Soccer",
-      "league": "Croatia Cup",
-      "home": "Slavonija Pozega",
-      "away": "Hajduk Split",
-      "title": "Slavonija Pozega vs. Hajduk Split",
-      "key": "soccer|hajduksplit|slavonijapozega",
+      "league": "Greece Cup",
+      "home": "Kalamata",
+      "away": "PAOK",
+      "title": "Kalamata vs. PAOK",
+      "key": "soccer|kalamata|paok",
       "feed_count": 1,
       "confirmed_feed_count": 1,
       "confirmed_primary_count": 1,
@@ -195,7 +277,7 @@
       "primary_ready": false,
       "backup_ready": false,
       "origin_families": [
-        "193.47.62.41"
+        "193.47.62.59"
       ],
       "providers": [
         "FAWA"
@@ -211,11 +293,93 @@
       ],
       "feeds": [
         {
-          "fingerprint": "635207894251",
+          "fingerprint": "7ad4b16f403a",
           "role": "primary",
           "status": "reachable",
           "provider": "FAWA",
-          "origin_family": "193.47.62.41",
+          "origin_family": "193.47.62.59",
+          "ingest_sources": [
+            "doms9"
+          ]
+        }
+      ]
+    },
+    {
+      "sport": "Soccer",
+      "league": "Cyprus League",
+      "home": "Karmiotissa",
+      "away": "APOEL",
+      "title": "Karmiotissa vs. APOEL",
+      "key": "soccer|apoel|karmiotissa",
+      "feed_count": 1,
+      "confirmed_feed_count": 1,
+      "confirmed_primary_count": 1,
+      "confirmed_backup_count": 0,
+      "primary_ready": false,
+      "backup_ready": false,
+      "origin_families": [
+        "193.47.62.44"
+      ],
+      "providers": [
+        "FAWA"
+      ],
+      "ingest_sources": [
+        "doms9"
+      ],
+      "policy_met": false,
+      "deficits": [
+        "needs 1 more confirmed primary feed(s)",
+        "needs 1 more confirmed dedicated backup feed(s)",
+        "needs 1 more independent origin family/families"
+      ],
+      "feeds": [
+        {
+          "fingerprint": "d2f99527b1d8",
+          "role": "primary",
+          "status": "reachable",
+          "provider": "FAWA",
+          "origin_family": "193.47.62.44",
+          "ingest_sources": [
+            "doms9"
+          ]
+        }
+      ]
+    },
+    {
+      "sport": "Soccer",
+      "league": "Czech Chance Liga",
+      "home": "Liberec",
+      "away": "Ostrava",
+      "title": "Liberec vs. Ostrava",
+      "key": "soccer|liberec|ostrava",
+      "feed_count": 1,
+      "confirmed_feed_count": 1,
+      "confirmed_primary_count": 1,
+      "confirmed_backup_count": 0,
+      "primary_ready": false,
+      "backup_ready": false,
+      "origin_families": [
+        "193.47.62.50"
+      ],
+      "providers": [
+        "FAWA"
+      ],
+      "ingest_sources": [
+        "doms9"
+      ],
+      "policy_met": false,
+      "deficits": [
+        "needs 1 more confirmed primary feed(s)",
+        "needs 1 more confirmed dedicated backup feed(s)",
+        "needs 1 more independent origin family/families"
+      ],
+      "feeds": [
+        {
+          "fingerprint": "949ab631d8be",
+          "role": "primary",
+          "status": "reachable",
+          "provider": "FAWA",
+          "origin_family": "193.47.62.50",
           "ingest_sources": [
             "doms9"
           ]
@@ -225,10 +389,133 @@
     {
       "sport": "Soccer",
       "league": "Poland Cup",
-      "home": "Tychy",
-      "away": "Chrobry Glogow",
-      "title": "Tychy vs. Chrobry Glogow",
-      "key": "soccer|chrobryglogow|tychy",
+      "home": "Odra Opole",
+      "away": "Ruch Chorzow",
+      "title": "Odra Opole vs. Ruch Chorzow",
+      "key": "soccer|odraopole|ruchchorzow",
+      "feed_count": 1,
+      "confirmed_feed_count": 1,
+      "confirmed_primary_count": 1,
+      "confirmed_backup_count": 0,
+      "primary_ready": false,
+      "backup_ready": false,
+      "origin_families": [
+        "193.47.62.50"
+      ],
+      "providers": [
+        "FAWA"
+      ],
+      "ingest_sources": [
+        "doms9"
+      ],
+      "policy_met": false,
+      "deficits": [
+        "needs 1 more confirmed primary feed(s)",
+        "needs 1 more confirmed dedicated backup feed(s)",
+        "needs 1 more independent origin family/families"
+      ],
+      "feeds": [
+        {
+          "fingerprint": "bc9fec871497",
+          "role": "primary",
+          "status": "reachable",
+          "provider": "FAWA",
+          "origin_family": "193.47.62.50",
+          "ingest_sources": [
+            "doms9"
+          ]
+        }
+      ]
+    },
+    {
+      "sport": "Soccer",
+      "league": "Cyprus League",
+      "home": "Ol Nicosia",
+      "away": "Anorthosis",
+      "title": "Ol Nicosia vs. Anorthosis",
+      "key": "soccer|anorthosis|olnicosia",
+      "feed_count": 1,
+      "confirmed_feed_count": 1,
+      "confirmed_primary_count": 1,
+      "confirmed_backup_count": 0,
+      "primary_ready": false,
+      "backup_ready": false,
+      "origin_families": [
+        "193.47.62.44"
+      ],
+      "providers": [
+        "FAWA"
+      ],
+      "ingest_sources": [
+        "doms9"
+      ],
+      "policy_met": false,
+      "deficits": [
+        "needs 1 more confirmed primary feed(s)",
+        "needs 1 more confirmed dedicated backup feed(s)",
+        "needs 1 more independent origin family/families"
+      ],
+      "feeds": [
+        {
+          "fingerprint": "a44807a0f0ec",
+          "role": "primary",
+          "status": "reachable",
+          "provider": "FAWA",
+          "origin_family": "193.47.62.44",
+          "ingest_sources": [
+            "doms9"
+          ]
+        }
+      ]
+    },
+    {
+      "sport": "Soccer",
+      "league": "Greece Cup",
+      "home": "Olympiacos",
+      "away": "Panathinaikos",
+      "title": "Olympiacos vs. Panathinaikos",
+      "key": "soccer|olympiacos|panathinaikos",
+      "feed_count": 1,
+      "confirmed_feed_count": 1,
+      "confirmed_primary_count": 1,
+      "confirmed_backup_count": 0,
+      "primary_ready": false,
+      "backup_ready": false,
+      "origin_families": [
+        "193.47.62.55"
+      ],
+      "providers": [
+        "FAWA"
+      ],
+      "ingest_sources": [
+        "doms9"
+      ],
+      "policy_met": false,
+      "deficits": [
+        "needs 1 more confirmed primary feed(s)",
+        "needs 1 more confirmed dedicated backup feed(s)",
+        "needs 1 more independent origin family/families"
+      ],
+      "feeds": [
+        {
+          "fingerprint": "aa391e27a756",
+          "role": "primary",
+          "status": "reachable",
+          "provider": "FAWA",
+          "origin_family": "193.47.62.55",
+          "ingest_sources": [
+            "doms9"
+          ]
+        }
+      ]
+    },
+    {
+      "sport": "Soccer",
+      "league": "Czech MOL Cup",
+      "home": "Zlin",
+      "away": "Plzen",
+      "title": "Zlin vs. Plzen",
+      "key": "soccer|plzen|zlin",
       "feed_count": 1,
       "confirmed_feed_count": 1,
       "confirmed_primary_count": 1,
@@ -252,7 +539,7 @@
       ],
       "feeds": [
         {
-          "fingerprint": "c5275b5731c8",
+          "fingerprint": "60e5671e0a8e",
           "role": "primary",
           "status": "reachable",
           "provider": "FAWA",
