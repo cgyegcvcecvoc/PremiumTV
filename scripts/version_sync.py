@@ -244,6 +244,11 @@ def check() -> list[str]:
         [f"**Stable release** | **{published}**", f"versionCode {published_code}"],
         "README release table",
     )
+    _require_text(
+        problems, readme_path,
+        [f"| Stable build target | `{version}` (`versionCode {code}`) — USA library |"],
+        "README stable build target",
+    )
     problems.extend(stable_release_claim_problems(_read(readme_path), published))
     _require_text(
         problems, ROOT / "android" / "README.md",
@@ -273,7 +278,7 @@ def check() -> list[str]:
     _require_text(
         problems, ROOT / "docs" / "README.md",
         [f"## Current stable: {site}", f"currently **{site}**",
-         f"release-notes-{site}.md"],
+         f"Android `{site_code}` is above", f"release-notes-{site}.md"],
         "download-site README",
     )
     _require_text(

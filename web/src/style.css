@@ -2232,22 +2232,39 @@ html.christmas body {
    carried since 1.0.6.
 
    1.1.33: one 130px estimate cannot describe three different cards. A channel
-   card is a 116px logo plus a 13/15px text block (about 187px), a category
-   card is its 105px min-height, and a guide row is about 98px. Until a card
-   has been seen the browser used 130px for all of them, so a long grid's
-   scroll height grew by ~57px per channel card as they rendered and the
-   scrollbar jumped. Each selector now reserves its own height; `auto` keeps
-   the real height once the card has been rendered. The retired Movies tab's
-   .movie-card rule is gone with the tab. */
+   card is a 116px logo plus a 13/15px text block (184px of content), a
+   category card is its 105px min-height (63px of content inside 20px
+   padding), and a guide row is about 66px of content. Until a card has been
+   seen the browser used 130px for all of them, so a long grid's scroll height
+   grew by ~54px per channel card as they rendered and the scrollbar jumped.
+
+   `contain-intrinsic-size` sets the *inner* size, so each value below is that
+   content height; the browser adds the card's own padding and border. `auto`
+   keeps the real height once the card has been rendered. The retired Movies
+   tab's .movie-card rule is gone with the tab. */
 .channel-card {
   content-visibility: auto;
-  contain-intrinsic-size: auto 187px;
+  contain-intrinsic-size: auto 184px;
 }
 .category-card {
   content-visibility: auto;
-  contain-intrinsic-size: auto 107px;
+  contain-intrinsic-size: auto 63px;
 }
 .guide-channel {
   content-visibility: auto;
-  contain-intrinsic-size: auto 98px;
+  contain-intrinsic-size: auto 66px;
+}
+/* The 680px block above shrinks the logo to 105px, the text block to 11px and
+   category cards to 15/12 padding with a 100px minimum, so phones need the
+   smaller inner sizes or the grid still jumps the other way. */
+@media (max-width: 680px) {
+  .channel-card {
+    contain-intrinsic-size: auto 164px;
+  }
+  .category-card {
+    contain-intrinsic-size: auto 76px;
+  }
+  .guide-channel {
+    contain-intrinsic-size: auto 58px;
+  }
 }

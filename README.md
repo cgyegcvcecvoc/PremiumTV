@@ -277,7 +277,7 @@ Google TV, Fire TV stick, tablet and phone.
 | Item | Where |
 |---|---|
 | Project and build docs | [`android/`](android/README.md) |
-| Stable build target | `1.1.32` (`versionCode 101320000`) — USA library |
+| Stable build target | `1.1.33` (`versionCode 101330000`) — USA library |
 | Build workflow | [`.github/workflows/android-build.yml`](.github/workflows/android-build.yml) |
 
 The stable build bundles the USA playlist and guide. Both are built from curated
@@ -331,7 +331,7 @@ account, tab or Submit press is involved at any point.
 
 **1.1.33 is the current stable release** (`versionCode 101330000`, USA scope).
 1.0.4 was the last version that needed a manual download: every later build
-upgrades from Settings → App updates, and 1.1.32 installs over 1.0.8, 1.0.8.1
+upgrades from Settings → App updates, and 1.1.33 installs over 1.0.8, 1.0.8.1
 and the retired 1.1.x previews as well. (One exception: an installed 1.0.8.1
 still reads "1.0.9" as another name for itself, so its in-app check can miss
 this release — install the APK by hand; it upgrades in place.) A release is

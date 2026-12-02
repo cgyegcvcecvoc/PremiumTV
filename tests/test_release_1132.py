@@ -26,10 +26,11 @@ class Release1132Tests(unittest.TestCase):
         import version_sync  # noqa: E402
 
         self.assertEqual(release_version.android_version_code("1.1.32"), 101_320_000)
-        # The current-version surfaces moved to 1.1.33 and are pinned by
-        # test_release_1133.py; 1.1.32's notes and changelog entry stay here.
-        self.assertEqual(version_sync.PUBLISHED_VERSION, "1.1.33")
-        self.assertEqual(version_sync.SITE_VERSION, "1.1.33")
+        # The current-version surfaces moved past 1.1.32 and are pinned by
+        # test_release_1133.py; 1.1.32's notes and changelog entry stay here,
+        # and these two invariants need no edit at the next cut.
+        self.assertEqual(version_sync.PUBLISHED_VERSION, release_version.current_version())
+        self.assertEqual(version_sync.SITE_VERSION, release_version.current_version())
         self.assertEqual(version_sync.check(), [])
 
         notes = text("release-notes-1.1.32.md")

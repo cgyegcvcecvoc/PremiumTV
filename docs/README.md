@@ -30,7 +30,7 @@ server, no build step — published with GitHub Pages.
 
 1.1.33 is Holiday polish too: the web loading bar now appears on every library load (not only the first) and shows its completion stage, long grids reserve each card's real height so scrolling stops jumping while cards render, and Android's loading screen no longer rebuilds a calendar on every animation frame. The holiday look and the repointed source backups from 1.1.32 are unchanged. Full notes: [`release-notes-1.1.33.md`](../release-notes-1.1.33.md).
 
-It installs in place over every earlier build: Android `101320000` is above
+It installs in place over every earlier build: Android `101330000` is above
 every released versionCode, and the Mac DMG replaces the old copy. Builds from
 1.1.0 on (and every 1.0.4–1.0.9 build through their own updater) find 1.1.33 in
 **Settings → App updates**; the downloaded installer is checksum-verified before

@@ -108,9 +108,17 @@ class Release1133Tests(unittest.TestCase):
 
     def test_content_visibility_uses_each_cards_own_height(self):
         css = text("web/src/style.css")
-        self.assertIn(".channel-card {\n  content-visibility: auto;\n  contain-intrinsic-size: auto 187px;", css)
-        self.assertIn(".category-card {\n  content-visibility: auto;\n  contain-intrinsic-size: auto 107px;", css)
-        self.assertIn(".guide-channel {\n  content-visibility: auto;\n  contain-intrinsic-size: auto 98px;", css)
+        # contain-intrinsic-size is an inner size: the card's padding and
+        # border are added on top, so these are content heights, not totals.
+        self.assertIn(".channel-card {\n  content-visibility: auto;\n  contain-intrinsic-size: auto 184px;", css)
+        self.assertIn(".category-card {\n  content-visibility: auto;\n  contain-intrinsic-size: auto 63px;", css)
+        self.assertIn(".guide-channel {\n  content-visibility: auto;\n  contain-intrinsic-size: auto 66px;", css)
+        # The ≤680px layout shrinks the same cards, so the estimate follows it.
+        mobile = css.split("@media (max-width: 680px)")[-1]
+        self.assertIn("contain-intrinsic-size: auto 164px;", mobile)
+        self.assertIn("contain-intrinsic-size: auto 76px;", mobile)
+        self.assertIn("contain-intrinsic-size: auto 58px;", mobile)
+        self.assertNotIn("contain-intrinsic-size: auto 130px;", css)
         # The retired Movies tab's rules went with the tab.
         for selector in (".movie-card {", ".movie-grid {", ".movie-poster {", ".movie-kind {"):
             self.assertNotIn(selector, css)

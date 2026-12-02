@@ -163,6 +163,7 @@
   function finishProgress(label) {
     progress(100, label);
     const bar = $("library-progress");
+    if (!bar) return;
     clearTimeout(progressHideTimer);
     progressHideTimer = setTimeout(() => {
       bar.hidden = true;
