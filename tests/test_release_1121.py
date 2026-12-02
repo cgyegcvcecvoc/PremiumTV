@@ -87,14 +87,21 @@ class SourceDirectoryTests(unittest.TestCase):
                 self.assertRegex(source["note"], r"\d")
                 self.assertIn("2026-11-25", source["note"])
 
-    def test_the_mixed_portuguese_source_contributes_only_television(self):
+    def test_the_mixed_portuguese_source_keeps_official_groups_and_drops_replay_panels(self):
         config = json.loads(text("sources.json"))
         by_name = {source["name"]: source for source in config["sources"]}
-        self.assertEqual(by_name["m3upt"]["include_groups"], ["TV"])
+        # 1.1.32: M3UPT now contributes its official TV, radio and beach-cam
+        # groups (and the RTP documentary strands). The dated replay-panel
+        # groups (PCNELID, Eixo do Mal, IEGCQT - 494 entries measured
+        # 2026-11-30) and the DRM test cards stay out.
+        self.assertEqual(by_name["m3upt"]["exclude_groups"],
+                         ["PCNELID", "Eixo do Mal", "IEGCQT", "DRM test"])
+        self.assertNotIn("include_groups", by_name["m3upt"])
         # The other two are single-purpose lists: no group filter is needed, and
         # adding one with no evidence would silently shrink them.
         for name in ("tdtchannels", "nexonic-iptv"):
             self.assertNotIn("include_groups", by_name[name])
+            self.assertNotIn("exclude_groups", by_name[name])
 
     def test_the_rejected_providers_are_recorded_with_a_reason(self):
         doc = text("docs/SOURCE-HUNT-2026-11-25.md")

@@ -37,6 +37,19 @@ val CardBackgroundFocused = Color(0xFF1C2530)
 val MutedText = Color(0xFF9FB0C4)
 val PanelStroke = Color(0x22FFFFFF)
 
+/**
+ * The temporary Christmas look (1.1.32): on from 1 December through
+ * 6 January (viewer's local date). The Compose palette is compile-time, so
+ * the seasonal touch lives in the screens that can carry one, not in a
+ * second theme. Remove this with the rest of the Christmas code.
+ */
+fun christmasSeason(): Boolean {
+    val now = java.util.Calendar.getInstance()
+    val month = now.get(java.util.Calendar.MONTH) // 0-based
+    val day = now.get(java.util.Calendar.DAY_OF_MONTH)
+    return month == 11 || (month == 0 && day <= 6)
+}
+
 private val TvColors = darkColorScheme(
     primary = PremiumGold,
     onPrimary = Color(0xFF12160B),

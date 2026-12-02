@@ -150,18 +150,18 @@
       "type": "m3u",
       "enabled": true,
       "url": "https://iptv-org.github.io/iptv/index.m3u",
-      "note": "Public worldwide channel index from iptv-org/iptv, with the raw file as a trusted fallback for the Pages address.",
+      "note": "Public worldwide channel index from iptv-org/iptv, published as the index.m3u Pages file. The repository keeps that file on the gh-pages branch (it is what Pages serves); there is no index.m3u on master, so every master-based fallback was dead.",
       "github": {
         "repo": "iptv-org/iptv",
         "path": "index.m3u",
-        "ref": "master"
+        "ref": "gh-pages"
       },
       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/iptv-org/iptv@master/index.m3u",
-        "https://raw.gitmirror.com/iptv-org/iptv/master/index.m3u",
-        "https://raw.githubusercontent.com/iptv-org/iptv/master/index.m3u"
+        "https://cdn.jsdelivr.net/gh/iptv-org/iptv@gh-pages/index.m3u",
+        "https://raw.gitmirror.com/iptv-org/iptv/gh-pages/index.m3u",
+        "https://raw.githubusercontent.com/iptv-org/iptv/gh-pages/index.m3u"
       ],
-      "mirror_note": "The same index, reached through GitHub Pages first and then through jsDelivr, raw.gitmirror.com and the raw file itself. Pages is the primary because it is the address iptv-org publishes; the others are the backups the 1.1.20 mirror rule uses when it does not answer."
+      "mirror_note": "The same index, reached through GitHub Pages first and then through jsDelivr, raw.gitmirror.com and the raw file itself. All of them read the gh-pages branch, which is where iptv-org actually publishes index.m3u. Pages is the primary because it is the address iptv-org publishes; the others are the backups the 1.1.20 mirror rule uses when it does not answer."
     },
     {
       "name": "free-tv",
@@ -266,10 +266,13 @@
         "https://cdn.jsdelivr.net/gh/LITUATUI/M3UPT@main/M3U/M3UPT.m3u"
       ],
       "mirror_note": "The identical file is reached from its own site, jsDelivr and raw.githubusercontent.com: a run that used a backup address says so in its report.",
-      "include_groups": [
-        "TV"
-      ],
-      "note": "M3UPT (m3upt.com/iptv) - the free Portuguese playlist of public, official streams, found in the iptv-org awesome-iptv Providers discussions (hunt of 2026-11-25). The same file also carries radio, beach cameras, podcast episodes and six DRM test cards, so include_groups keeps only its TV group: measured that day, 159 entries, 154 HTTPS, 71 URLs new to this corpus and 115 tvg-ids it does not carry (.pt public broadcasters - RTP 1/2/Noticias/Memoria/Acores/Madeira/Africa/Mundo, SIC, SIC Noticias, TVI, CNN Portugal). Its header advertises two XMLTV guides and several streams need the Referer/Origin lines the file ships; the scraper already sends both."
+      "note": "M3UPT (m3upt.com/iptv) - the free Portuguese playlist of public, official streams, found in the iptv-org awesome-iptv Providers discussions (hunt of 2026-11-25). It also carries weekly replay groups (PCNELID, Eixo do Mal, IEGCQT - dated series/TV replays, 494 entries measured 2026-11-30) and a DRM test group; exclude_groups keeps those out. What it ingests: TV (official broadcaster streams), Rádios (85 official stations), Beachcam (194 public coastal cams) and the RTP documentary strands O Planeta Vivo and 100 ou Mais. Measured 2026-11-30: TV 159 (3 not in corpus), Beachcam 194, Rádios 85, O Planeta Vivo 6, 100 ou Mais 3. Its header advertises two XMLTV guides and several streams need the Referer/Origin lines the file ships; the scraper already sends both.",
+      "exclude_groups": [
+        "PCNELID",
+        "Eixo do Mal",
+        "IEGCQT",
+        "DRM test"
+      ]
     },
     {
       "name": "tdtchannels",

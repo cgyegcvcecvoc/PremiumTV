@@ -408,9 +408,11 @@ class ScraperIntegrationTest(unittest.TestCase):
     def test_mixed_sources_declare_their_filter_and_mirrors(self):
         config = json.loads((Path(__file__).resolve().parents[1] / "sources.json").read_text())
         by_name = {source["name"]: source for source in config["sources"]}
-        # M3UPT mixes TV with radio, cameras and podcast episodes; only its TV
-        # group belongs in a television playlist.
-        self.assertEqual(by_name["m3upt"]["include_groups"], ["TV"])
+        # M3UPT keeps its official groups; the dated replay-panel groups and
+        # the DRM test cards are excluded (measured 2026-11-30).
+        self.assertEqual(by_name["m3upt"]["exclude_groups"],
+                         ["PCNELID", "Eixo do Mal", "IEGCQT", "DRM test"])
+        self.assertNotIn("include_groups", by_name["m3upt"])
         for name in ("m3upt", "tdtchannels", "nexonic-iptv"):
             with self.subTest(name=name):
                 source = by_name[name]

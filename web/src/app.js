@@ -2,6 +2,18 @@
  * category policies as the native renderer are copied unchanged at build time. */
 (function () {
   "use strict";
+(function markChristmasSeason() {
+  // 1.1.32: the temporary Christmas look. On from 1 December through
+  // 6 January (viewer's local date); every other day of the year this is a
+  // single class check and nothing else. Remove this block with the CSS.
+  const now = new Date();
+  const month = now.getMonth();
+  if (month === 11 || (month === 0 && now.getDate() <= 6)) {
+    document.documentElement.classList.add('christmas');
+    const meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.content = '#0e1a12';
+  }
+})();
   const $ = (id) => document.getElementById(id);
   const store = window.PremiumStore,
     personal = window.PremiumPersonal,
@@ -152,12 +164,17 @@
     state.refreshing = true;
     renderSettings();
     try {
+      // Stage-based splash: the bar tracks real stages (meta, channels+groups,
+      // guide) instead of sitting at ten per cent until the library lands.
+      progress(15, "Reading your library…");
       const meta = await json("data/meta.json", force);
+      progress(40, "Loading channels…");
       const version = "?v=" + encodeURIComponent(meta.build_id || "");
       const [channels, groups] = await Promise.all([
         json("data/channels.json" + version, force),
         json("data/groups.json" + version, force),
       ]);
+      progress(75, "Opening your channels…");
       // The local-channel directory is optional: an older deploy without it
       // simply has no local shelf, it does not fail the library load.
       localDirectory = await json("data/local-channels.json" + version, force).catch(

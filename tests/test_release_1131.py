@@ -109,9 +109,10 @@ class Release1131Tests(unittest.TestCase):
         import version_sync  # noqa: E402
 
         self.assertEqual(release_version.android_version_code("1.1.31"), 101_310_000)
-        self.assertEqual(version_sync.check(), [])
-        self.assertEqual(version_sync.PUBLISHED_VERSION, "1.1.31")
-        self.assertEqual(version_sync.SITE_VERSION, "1.1.31")
+        # The current-version surfaces moved to 1.1.32 and are pinned by
+        # test_release_1132.py; 1.1.31's notes and changelog entry are
+        # historical and stay pinned here forever.
+        self.assertEqual(version_sync.PUBLISHED_VERSION, "1.1.32")
 
         notes = text(ROOT / "release-notes-1.1.31.md")
         self.assertTrue(notes.startswith("# PremiumTV 1.1.31 — Player info on demand"))
@@ -126,18 +127,8 @@ class Release1131Tests(unittest.TestCase):
         )
         self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
 
-    def test_the_update_notice_moves_one_release_behind(self):
-        notice = json.loads(text(ROOT / "app-update-notice.json"))
-        rules = {rule["id"]: rule for rule in notice["rules"]}
-        sunset = rules["update-below-newest"]
-        self.assertEqual(sunset["max_version"], "1.1.30")
-        self.assertIn("1.1.31", sunset["surprise"])
-
-    def test_the_public_surfaces_name_the_new_release(self):
-        self.assertIn("**1.1.31** (Android `versionCode 101310000`)", text(ROOT / "README.md"))
-        self.assertIn("## Current stable: 1.1.31", text(ROOT / "docs/README.md"))
-        self.assertIn("Stable 1.1.31 · Player info on demand", text(ROOT / "hub/static/index.html"))
-        self.assertNotIn("v1.1.30/PremiumTV", text(ROOT / "docs/blocked/index.html"))
+    # The "one release behind" notice and the current-release surface checks
+    # moved to tests/test_release_1132.py with the 1.1.32 cut.
 
 
 if __name__ == "__main__":

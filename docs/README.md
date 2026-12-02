@@ -8,7 +8,7 @@ server, no build step — published with GitHub Pages.
 
 ## What the page does
 
-- **Download the apps.** The latest complete Stable release (currently **1.1.31** — player info on demand, on Android TV, macOS, Linux and web). Every asset (Android APK, macOS .dmg/.pkg for Intel and Apple Silicon, Linux AppImage/.deb/tarball), file sizes, SHA-256 checksums and install help — all linking at the GitHub release assets. The build is promoted only after its APK and all four Mac installers are published, so the page never replaces working downloads with empty links. Retired preview builds are never listed.
+- **Download the apps.** The latest complete Stable release (currently **1.1.32** — snappier long lists, honest loading stages, a temporary Christmas look, on Android TV, macOS, Linux and web). Every asset (Android APK, macOS .dmg/.pkg for Intel and Apple Silicon, Linux AppImage/.deb/tarball), file sizes, SHA-256 checksums and install help — all linking at the GitHub release assets. The build is promoted only after its APK and all four Mac installers are published, so the page never replaces working downloads with empty links. Retired preview builds are never listed.
 - **The best working M3U for your country.** The page detects the visitor's
   country in their browser (ipwho.is / ipapi.co / country.is — nothing is sent
   to us), preselects it, and offers the country's confirmed-working playlist:
@@ -26,13 +26,13 @@ server, no build step — published with GitHub Pages.
   to. The page also re-fetches `docs/data/changelog.json` from the repository
   and picks up entries added after the page was deployed.
 
-## Current stable: 1.1.31
+## Current stable: 1.1.32
 
-1.1.31 finishes the on-demand channel card: the **ⓘ Info** button now shows it on a remote instead of hiding it again, and every recall — that button or any remote key — restarts its ten seconds, so the card no longer disappears moments after it was asked for. Only the Android full-screen player changed. Full notes: [`release-notes-1.1.31.md`](../release-notes-1.1.31.md).
+1.1.32 is Holiday polish: long channel lists browse and switch snappier (off-screen cards skip layout until they near the viewport), the web loading bar reports real stages instead of sitting at ten percent, and every app carries a temporary Christmas look — deep pine surfaces, holly red accents — that removes itself after 6 January. The iptv-org and discovery source backups were repointed at the addresses that actually publish. Full notes: [`release-notes-1.1.32.md`](../release-notes-1.1.32.md).
 
 It installs in place over every earlier build: Android `101310000` is above
 every released versionCode, and the Mac DMG replaces the old copy. Builds from
-1.1.0 on (and every 1.0.4–1.0.9 build through their own updater) find 1.1.31 in
+1.1.0 on (and every 1.0.4–1.0.9 build through their own updater) find 1.1.32 in
 **Settings → App updates**; the downloaded installer is checksum-verified before
 it is opened.
 

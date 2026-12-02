@@ -441,10 +441,32 @@ fun BrandLogo(modifier: Modifier = Modifier) {
  * needs; the line is driven by the loader's own stages instead of a decorative
  * loop.
  */
+/**
+ * The temporary Christmas accent (1.1.32): a static row of holly and gold
+ * baubles - three drawn dots, no animation - shown under the motto while the
+ * season lasts. Drawn, not an emoji, so it renders the same on every TV.
+ */
+@Composable
+private fun ChristmasBaubles(modifier: Modifier = Modifier) {
+    Row(
+        modifier = modifier,
+        horizontalArrangement = Arrangement.spacedBy(14.dp),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        val colors = listOf(Color(0xFFD6453D), PremiumGold, Color(0xFF3FA06E))
+        for (color in colors) {
+            Canvas(modifier = Modifier.size(10.dp)) {
+                drawCircle(color = color, radius = size.minDimension / 2f)
+            }
+        }
+    }
+}
+
 @Composable
 fun LoadingScreen(title: String, detail: String, progress: Float? = null) {
     // The determinate bar follows real loader stages. There is no background
     // shimmer ticker while the library is parsing on slower TV hardware.
+    val christmas = christmasSeason()
     val rawTarget = (progress ?: 0.10f).coerceIn(0.06f, 1f)
     val fraction by animateFloatAsState(
         targetValue = rawTarget,
@@ -456,7 +478,11 @@ fun LoadingScreen(title: String, detail: String, progress: Float? = null) {
             .fillMaxSize()
             .background(
                 Brush.verticalGradient(
-                    colors = listOf(Color(0xFF070A0F), Color(0xFF0C1320), Color(0xFF070A0F)),
+                    colors = if (christmas) {
+                        listOf(Color(0xFF081410), Color(0xFF122619), Color(0xFF081410))
+                    } else {
+                        listOf(Color(0xFF070A0F), Color(0xFF0C1320), Color(0xFF070A0F))
+                    },
                 ),
             ),
     ) {
@@ -476,11 +502,12 @@ fun LoadingScreen(title: String, detail: String, progress: Float? = null) {
                 letterSpacing = 4.sp,
             )
             Text(
-                text = "Good TV, quietly ready.",
+                text = if (christmas) "Good TV, quietly ready.  Season's greetings." else "Good TV, quietly ready.",
                 style = MaterialTheme.typography.labelMedium,
                 color = MutedText,
                 letterSpacing = 2.sp,
             )
+            if (christmas) ChristmasBaubles()
             Spacer(modifier = Modifier.height(14.dp))
             // Determinate gold bar: the fill tracks the loader's real
             // stages and has no continuously invalidated decorative layer.
