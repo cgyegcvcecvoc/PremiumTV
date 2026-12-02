@@ -560,7 +560,7 @@
       $("channel-grid").innerHTML = S.sortGroups(groups, state.sort)
         .map(
           (group) =>
-            `<button class="category-card" data-category="${esc(group.name)}"><span class="category-art">${icon(group.name)}</span><span><h3>${esc(group.name.replace(/_/g, " "))}</h3><p>${number(group.count)} channels</p></span><span class="category-arrow" aria-hidden="true">›</span></button>`,
+            `<button class="category-card" data-category="${esc(group.name)}"><span class="category-art">${icon(group.name)}</span><span class="category-text"><h3>${esc(group.name.replace(/_/g, " "))}</h3><p>${number(group.count)} channels</p></span><span class="category-arrow" aria-hidden="true">›</span></button>`,
         )
         .join("");
     } else {

@@ -544,11 +544,17 @@ main {
   background: #293433;
   color: #a0c8be;
 }
+.category-text {
+  flex: 1;
+  min-width: 0;
+}
 .category-card h3 {
   margin: 0 0 4px;
   font-size: 14px;
   font-weight: 600;
-  overflow-wrap: anywhere;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 .category-card p {
   margin: 0;
@@ -1054,6 +1060,14 @@ main {
   flex: 1;
   min-width: 0;
 }
+/* A guide row reserves one fixed height while off-screen, so every line that
+   can vary in length is clamped instead of wrapping to a second line. */
+.guide-content h3,
+.guide-content p {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
 .guide-content h3 {
   font-size: 12px;
   margin: 0 0 5px;
@@ -1067,6 +1081,9 @@ main {
   font-size: 11px;
   color: var(--muted);
   margin-top: 5px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 .guide-progress {
   height: 3px;

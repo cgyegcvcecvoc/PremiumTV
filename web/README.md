@@ -87,7 +87,8 @@ Application/data URLs carry a content build ID. The service worker caches only s
 ## Tests and artifacts
 
 - `npm test`: storage/sorting/search/resume/sleep/validation, diagnostics, shared native policies, iOS playback strategy selection and static-server gzip/range/path safety.
-- `npm run test:browser`: desktop Chromium and iPhone-sized touch emulation by default; `WEBKIT_TESTS=1` adds real Playwright WebKit. Tests cover player mode changes, personal shelves, guide/live listings, offline reload, diagnostics and honest provider failures.
+- `npm run test:browser`: desktop Chromium and iPhone-sized touch emulation by default; `WEBKIT_TESTS=1` adds real Playwright WebKit. Tests cover player mode changes, personal shelves, guide/live listings, offline reload, diagnostics, honest provider failures, and the height each card reserves while off-screen at 360, 700, 1000 and 1400 pixels.
+- `npm run test:browser:install`: install Playwright's headless Chromium for the local browser suite. CI installs the system Chrome/WebKit packages itself with `npx playwright install --with-deps`.
 - `tests/test_web.py` in the repository's Python suite: offline source/export isolation and native-release separation checks.
 - `CHROMIUM_PATH` can point Playwright at a preinstalled compatible Chromium binary; normal CI installs its own engines.
 
