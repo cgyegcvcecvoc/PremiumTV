@@ -2154,16 +2154,6 @@ window.SITE_DATA = {
    "epg_present": true
   },
   {
-   "slug": "Mauritania",
-   "name": "Mauritania",
-   "iso2": null,
-   "region": true,
-   "count": 1,
-   "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Mauritania.m3u",
-   "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Mauritania.xml",
-   "epg_present": true
-  },
-  {
    "slug": "Vatican_City",
    "name": "Vatican City",
    "iso2": null,
@@ -3483,8 +3473,8 @@ window.SITE_DATA = {
      "Criminal Minds",
      "Universal Action"
     ],
-    "file": "categories/All/Drama.m3u",
-    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/Drama.m3u"
+    "file": "",
+    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/PremiumTV.m3u"
    },
    {
     "name": "Educational",
@@ -3505,8 +3495,8 @@ window.SITE_DATA = {
      "+24",
      "¡HOLA! Play"
     ],
-    "file": "categories/All/Eventuales.m3u",
-    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/Eventuales.m3u"
+    "file": "",
+    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/PremiumTV.m3u"
    },
    {
     "name": "Illes Balears",
@@ -3527,8 +3517,8 @@ window.SITE_DATA = {
      "Stargate",
      "Universal Monsters"
     ],
-    "file": "categories/All/Sci_Fi.m3u",
-    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/Sci_Fi.m3u"
+    "file": "",
+    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/PremiumTV.m3u"
    },
    {
     "name": "Westerns",
@@ -3538,8 +3528,8 @@ window.SITE_DATA = {
      "Little House on the Prairie",
      "The Lone Ranger"
     ],
-    "file": "categories/All/Westerns.m3u",
-    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/Westerns.m3u"
+    "file": "",
+    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/PremiumTV.m3u"
    },
    {
     "name": "Art",
@@ -3678,8 +3668,8 @@ window.SITE_DATA = {
     "samples": [
      "American Crimes"
     ],
-    "file": "categories/All/True_Crime.m3u",
-    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/True_Crime.m3u"
+    "file": "",
+    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/PremiumTV.m3u"
    },
    {
     "name": "Tv Shows",
