@@ -8159,3 +8159,84 @@ ISSUES / ERRORS:
   * 2580 links returned a confirmed failure (see dead details).
   * This run started +18h 27m after its scheduled time (2026-12-01T04:29:00Z); GitHub's scheduler delayed it. The schedule guard (.github/workflows/schedule-guard.yml) now catches up on delayed or dropped slots.
 
+========================================================================================
+RUN ID:       20261202T054159Z-3004
+TIMESTAMP:    2026-12-02 12:49 AM EST (2026-12-02T05:41:59Z -> 2026-12-02T05:49:35Z)
+LABEL / TYPE: 3:07 AM daily scrape [regular_check]
+STATUS:       WARNING (checked=True, duration=456.49s)
+PLAYLISTS:    working=16598 / unique=26325 (dead=3303, unverified=6424)
+COUNTRIES:    177 country playlists updated in playlists/countries/
+A&E CHANNELS: 187 working / 240 unique (playlists/AE_Channels.m3u)
+LOG EDITS:    +454 channels added / -543 channels removed (baseline: PremiumTV_all.m3u)
+ADDED CHANNELS (SAMPLE):
+  + [International] 西藏卫视 (vbskycn-iptv) -> http://112.27.5.218:9901/tsfile/live/0111_1.m3u8?key=%5Bredacted%5D&playlive=1&authid=0
+  + [Ukraine] PravdaTUT Lviv (iptv-org) -> http://138.201.201.47//playlist.php?id=pravda_lviv
+  + [El Salvador] SV+ (720p) (iptv-org) -> http://186.33.26.18:8000/play/a0qx/index.m3u8
+  + [USA] [Bolivia Division Profesional] Real Potosi vs Universitario de Vinto (FAWA) (doms9) -> http://193.47.62.41/hls/QUUUAAQ.m3u8
+  + [USA] [Colombia Primera A] America De Cali vs Millonarios (FAWA) (doms9) -> http://193.47.62.41/hls/QUUUAAQQ.m3u8
+  + [USA] [CONCACAF Championship Women] USA W vs Jamaica W (FAWA) (doms9) -> http://193.47.62.41/hls/QUUUAAQQAA.m3u8
+  + [USA] [WWE Wrestling] WWE NXT (FAWA) (doms9) -> http://193.47.62.41/hls/TGGGAA.m3u8
+  + [USA] [NBA Basketball] Cleveland Cavaliers vs Indiana Pacers 1 (FAWA) (doms9) -> http://193.47.62.44/hls/KIKIKI.m3u8
+  + [USA] [NBA Basketball] Houston Rockets vs Toronto Raptors 1 (FAWA) (doms9) -> http://193.47.62.44/hls/KIKIKIQ.m3u8
+  + [USA] [NBA Basketball] Miami Heat vs Atlanta Hawks 1 (FAWA) (doms9) -> http://193.47.62.50/hls/KIKIKIQQQQ.m3u8
+  + [USA] [NBA Basketball] Golden State Warriors vs Utah Jazz 1 (FAWA) (doms9) -> http://193.47.62.50/hls/KIKIKIQQQQQ.m3u8
+  + [USA] [NBA Basketball] Chicago Bulls vs New York Knicks 1 (FAWA) (doms9) -> http://193.47.62.55/hls/KIKIKIQQQQQQ.m3u8
+  + [USA] [NBA Basketball] Portland Trail Blazers vs Minnesota Timberwolves 1 (FAWA) (doms9) -> http://193.47.62.55/hls/KIKIKIQQQQQQA.m3u8
+  + [USA] [NBA Basketball] Philadelphia 76ers vs Memphis Grizzlies 1 (FAWA) (doms9) -> http://193.47.62.59/hls/KIKIKIQQ.m3u8
+  + [USA] [NBA Basketball] Phoenix Suns vs Los Angeles Clippers 1 (FAWA) (doms9) -> http://193.47.62.59/hls/KIKIKIQQQ.m3u8
+  + [USA] Concert Channel (720p) (iptv-org) -> http://45.167.1.138:8000/play/a04i
+  + [Romania] PRO TV International (576p) (iptv-org) -> http://85.14.32.26:8800/udp/239.100.10.209:5000
+  + [Romania] Pro Arena HD (1080p) (iptv-org) -> http://91.235.165.117:8001/play/a082/index.m3u8
+  + [Romania] Digi 4K (2160p) (iptv-org) -> http://92.5.166.217:3000/direct/2467663593
+  + [International] 浙江经视 (vbskycn-iptv) -> http://ali-m-l.cztv.com/channels/lantian/channel003/720p.m3u8
+  + [International] 浙江新闻 (vbskycn-iptv) -> http://ali-m-l.cztv.com/channels/lantian/channel007/720p.m3u8
+  + [International] 浙江卫视 (vbskycn-iptv) -> http://ali-m-l.cztv.com:80/channels/lantian/channel001/1080p.m3u8
+  + [Spain] Boing (Spain) (iptv-org) -> http://digisat.ddns.net:4022/udp/239.0.5.177:8208
+  + [International] CGTN (vbskycn-iptv) -> http://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8
+  + [International] 洞头综合 (vbskycn-iptv) -> http://l.cztvcloud.com/channels/lantian/SXdongtou1/720p.m3u8?zzhed%3F=
+  + [International] 开化国家公园 (vbskycn-iptv) -> http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8
+  + [International] 平湖民生休闲 (vbskycn-iptv) -> http://l.cztvcloud.com/channels/lantian/SXpinghu2/720p.m3u8?zzhed=
+  + [International] 庆元综合 (vbskycn-iptv) -> http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8?zzhed%3F=
+  + [International] 松阳综合 (vbskycn-iptv) -> http://l.cztvcloud.com/channels/lantian/SXsongyang1/720p.m3u8
+  + [International] 文成综合 (vbskycn-iptv) -> http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8?zzhed=
+REMOVED CHANNELS (SAMPLE):
+  - [Germany] Disney Channel (Germany) HD (previous) -> http://109.85.181.77:9981/stream/channelid/652495718?profile=pass
+  - [International] 辽宁影视剧 (previous) -> http://120.76.248.139/live/bfgd/4200000070.m3u8
+  - [International] 辽宁生活 (previous) -> http://120.76.248.139/live/bfgd/4200000073.m3u8
+  - [International] 辽宁教育青少 (previous) -> http://120.76.248.139/live/bfgd/4200000075.m3u8
+  - [International] 辽宁经济 (previous) -> http://120.76.248.139/live/bfgd/4200000076.m3u8
+  - [International] 辽宁公共 (previous) -> http://120.76.248.139/live/bfgd/4200000077.m3u8
+  - [International] 北京卫视 (previous) -> http://120.76.248.139/live/bfgd/4200000083.m3u8
+  - [International] 山东卫视 (previous) -> http://120.76.248.139/live/bfgd/4200000099.m3u8
+  - [International] 深圳卫视 (previous) -> http://120.76.248.139/live/bfgd/4200000100.m3u8
+  - [International] 湖北卫视 (previous) -> http://120.76.248.139/live/bfgd/4200000102.m3u8
+  - [International] 河北卫视 (previous) -> http://120.76.248.139/live/bfgd/4200000108.m3u8
+  - [International] 青海卫视 (previous) -> http://120.76.248.139/live/bfgd/4200000111.m3u8
+  - [International] 纪实科教 (previous) -> http://120.76.248.139/live/bfgd/4200000113.m3u8
+  - [International] 广西卫视 (previous) -> http://120.76.248.139/live/bfgd/4200000116.m3u8
+  - [International] 宁夏卫视 (previous) -> http://120.76.248.139/live/bfgd/4200000118.m3u8
+  - [International] 甘肃卫视 (previous) -> http://120.76.248.139/live/bfgd/4200000119.m3u8
+  - [International] 西藏卫视 (previous) -> http://120.76.248.139/live/bfgd/4200000121.m3u8
+  - [International] 农林卫视 (previous) -> http://120.76.248.139/live/bfgd/4200000122.m3u8
+  - [International] CCTV15 (previous) -> http://120.76.248.139/live/bfgd/4200000133.m3u8
+  - [International] CETV1 (previous) -> http://120.76.248.139/live/bfgd/4200000135.m3u8
+  - [International] 环球旅游 (previous) -> http://120.76.248.139/live/bfgd/4200000147.m3u8
+  - [International] 中华特产 (previous) -> http://120.76.248.139/live/bfgd/4200000158.m3u8
+  - [International] 重庆汽摩 (previous) -> http://120.76.248.139/live/bfgd/4200000168.m3u8
+  - [International] CCTV17 (previous) -> http://120.76.248.139/live/bfgd/4200000204.m3u8
+  - [International] 四海钓鱼 (previous) -> http://120.76.248.139/live/bfgd/4200000229.m3u8
+  - [International] CCTV5+ (previous) -> http://120.76.248.139/live/bfgd/4200000246.m3u8
+  - [International] 新视觉 (previous) -> http://120.76.248.139/live/bfgd/4200000249.m3u8
+  - [International] 朝阳新闻综合 (previous) -> http://120.76.248.139/live/bfgd/4200000282.m3u8
+  - [International] 海南卫视 (previous) -> http://120.76.248.139/live/bfgd/4200000473.m3u8
+  - [International] 云南卫视 (previous) -> http://120.76.248.139/live/bfgd/4200000482.m3u8
+ISSUES / ERRORS:
+  * Reference check 'StepDaddyLiveHD' failed: GET https://api.github.com/repos/gookie-dev/StepDaddyLiveHD failed: HTTP Error 404: Not Found
+  * Reference check 'dlive.sx' failed: GET https://dlive.sx/24-7-channels.php failed: <urlopen error [Errno -2] Name or service not known>
+  * Reference check 'pflix' failed: GET https://pflix.net/live failed: HTTP Error 403: Forbidden
+  * [doms9-events] fetch/parse failed: suspicious source shrink: 846 cached entries -> 345 fetched; using previous cache (accept an intentional shrink with --accept-source-shrink or allow_large_shrink)
+  * Live-event gate refused 7 fixture(s) with no working feed.
+  * 6424 links could not be confirmed after retries (see unverified details).
+  * 3303 links returned a confirmed failure (see dead details).
+  * This run started +21h 35m after its scheduled time (2026-12-01T08:07:00Z); GitHub's scheduler delayed it. The schedule guard (.github/workflows/schedule-guard.yml) now catches up on delayed or dropped slots.
+

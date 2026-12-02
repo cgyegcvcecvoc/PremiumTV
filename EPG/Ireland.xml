@@ -42,6 +42,12 @@
     <display-name>RTÉ One +1</display-name>
     <icon src="https://static.wikia.nocookie.net/logopedia/images/e/e4/RT%C3%89_One_2014.svg/revision/latest?cb=20210310103914" />
   </channel>
+  <channel id="RTE2.ie">
+    <display-name>RTÉ2</display-name>
+    <display-name>IE - RTÉ2</display-name>
+    <display-name>RTE2.ie</display-name>
+    <icon src="https://iptv-epg.org/images/_63OIzKK2ED-bX2LOPvI_A1u0IJtktNPESuGilGYHV8HHTqpaenUAjmE7n0Mw8_Y0ljLcD5wQ1KNuLP67a-Ng3o_iuH-YUox6Q" />
+  </channel>
   <channel id="premiumtv.ireland.rte2_1">
     <display-name>RTÉ2 +1</display-name>
     <icon src="https://static.wikia.nocookie.net/logopedia/images/e/e0/RT%C3%892.svg/revision/latest?cb=20220529161203" />
@@ -87,10 +93,6 @@
     <display-name>564541</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/en/thumb/c/c5/Virgin_Media_Two_logo_2018.svg/250px-Virgin_Media_Two_logo_2018.svg.png" />
   </channel>
-  <channel id="premiumtv.ireland.rte2">
-    <display-name>RTÉ2 (Backup 1)</display-name>
-    <icon src="https://static.wikia.nocookie.net/logopedia/images/e/e0/RT%C3%892.svg/revision/latest?cb=20220529161203" />
-  </channel>
   <channel id="premiumtv.ireland.rte_news">
     <display-name>RTÉ News</display-name>
     <display-name>RT News</display-name>
@@ -108,10 +110,6 @@
     <display-name>RTEjr.ie</display-name>
     <icon src="https://iptv-epg.org/images/Lr05ypSqKSm716MaZ5hZMzhFXaedVAtXeewqoZqHh0Mgm8FAh7jdrgFdHpw3f6de23DwmKQuFl6FeenniY_kzImCDik6ef6vD10" />
   </channel>
-  <channel id="premiumtv.ireland.rte_kids_jr">
-    <display-name>RTÈ Kids Jr</display-name>
-    <icon src="https://upload.wikimedia.org/wikipedia/en/thumb/d/d9/RT%C3%89_KIDSjr.svg/1280px-RT%C3%89_KIDSjr.svg.png" />
-  </channel>
   <channel id="classichits.ie">
     <display-name>Classic Hits</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/3/31/Classichits2023.jpg" />
@@ -120,13 +118,6 @@
     <display-name>Radio Nova</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/en/a/a1/Nova-web1-228x150.jpg" />
   </channel>
-  <programme start="20261201202019 +0000" stop="20261201232400 +0000" channel="F1Channel.ie@US">
-    <title>2014 Singapore Grand Prix</title>
-    <desc>2014 Singapore Grand Prix</desc>
-    <category lang="en">Sports</category>
-    <date>20260615</date>
-    <rating><value>TV-14</value></rating>
-  </programme>
   <programme start="20261201232400 +0000" stop="20261202004422 +0000" channel="F1Channel.ie@US">
     <title>Pre-Race Show - Las Vegas</title>
     <desc>F1 Live brings you all the build-up to the Grand Prix</desc>
@@ -550,6 +541,14 @@
   <programme start="20261204020000 +0000" stop="20261204030000 +0000" channel="SkySportsNews.ie@SD">
     <title>⋗ The Premier League Show</title>
     <desc>Your essential daily guide to the Premier League. With exclusive interviews, topical debate and the latest news from all 20 top-flight clubs</desc>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261204030000 +0000" stop="20261205000000 +0000" channel="SkySportsNews.ie@SD">
+    <title>⋗ Sports Centre</title>
+    <desc>Round-up of the sports news with live analysis and comments, plus extended interviews with the headline makers</desc>
     <date>20261204</date>
     <audio>
       <stereo>stereo</stereo>
@@ -1026,23 +1025,305 @@
   <programme start="20261203195000 +0000" stop="20261204035000 +0000" channel="Cula4.ie@SD">
     <title>Cúla 4 ar ais 6 am</title>
   </programme>
-  <programme start="20261201200000 +0000" stop="20261201203000 +0000" channel="TG4.ie@SD">
-    <title>7 Lá</title>
+  <programme start="20261204035000 +0000" stop="20261204060000 +0000" channel="Cula4.ie@SD">
+    <title>Cúla 4 ar ais 6 am</title>
   </programme>
-  <programme start="20261201203000 +0000" stop="20261201210000 +0000" channel="TG4.ie@SD">
-    <title>Ros na Rún</title>
+  <programme start="20261201232500 +0000" stop="20261202000000 +0000" channel="RTE2.ie">
+    <title>Am I Being Unreasonable?</title>
   </programme>
-  <programme start="20261201210000 +0000" stop="20261201213000 +0000" channel="TG4.ie@SD">
-    <title>An Deis</title>
+  <programme start="20261202000000 +0000" stop="20261202010500 +0000" channel="RTE2.ie">
+    <title>Raised by the Village</title>
   </programme>
-  <programme start="20261201213000 +0000" stop="20261201222500 +0000" channel="TG4.ie@SD">
-    <title>CRÁ</title>
+  <programme start="20261202010500 +0000" stop="20261202020500 +0000" channel="RTE2.ie">
+    <title>Home Rescue: The Big Fix</title>
   </programme>
-  <programme start="20261201222500 +0000" stop="20261201232000 +0000" channel="TG4.ie@SD">
-    <title>No Tears</title>
+  <programme start="20261202020500 +0000" stop="20261202030000 +0000" channel="RTE2.ie">
+    <title>Build Your Own Home</title>
   </programme>
-  <programme start="20261201232000 +0000" stop="20261201234800 +0000" channel="TG4.ie@SD">
-    <title>Ros na Rún</title>
+  <programme start="20261202030000 +0000" stop="20261202032500 +0000" channel="RTE2.ie">
+    <title>Imelda May - Amhráin na nGael</title>
+  </programme>
+  <programme start="20261202032500 +0000" stop="20261202035500 +0000" channel="RTE2.ie">
+    <title>The End of the World with Beanz</title>
+  </programme>
+  <programme start="20261202035500 +0000" stop="20261202044500 +0000" channel="RTE2.ie">
+    <title>From that Small Island</title>
+  </programme>
+  <programme start="20261202044500 +0000" stop="20261202051000 +0000" channel="RTE2.ie">
+    <title>Heat My Home</title>
+  </programme>
+  <programme start="20261202051000 +0000" stop="20261202060000 +0000" channel="RTE2.ie">
+    <title>The Best Place To Be</title>
+  </programme>
+  <programme start="20261202060000 +0000" stop="20261202074500 +0000" channel="RTE2.ie">
+    <title>Euronews</title>
+  </programme>
+  <programme start="20261202074500 +0000" stop="20261202075500 +0000" channel="RTE2.ie">
+    <title>News2Day</title>
+  </programme>
+  <programme start="20261202075500 +0000" stop="20261202083000 +0000" channel="RTE2.ie">
+    <title>New Wave: Irelands Young Surfers</title>
+  </programme>
+  <programme start="20261202083000 +0000" stop="20261202090000 +0000" channel="RTE2.ie">
+    <title>A Kind of Spark</title>
+  </programme>
+  <programme start="20261202090000 +0000" stop="20261202091500 +0000" channel="RTE2.ie">
+    <title>Tír na nÓg</title>
+  </programme>
+  <programme start="20261202091500 +0000" stop="20261202092000 +0000" channel="RTE2.ie">
+    <title>Peppa Muc</title>
+  </programme>
+  <programme start="20261202092000 +0000" stop="20261202092500 +0000" channel="RTE2.ie">
+    <title>Peppa Muc</title>
+  </programme>
+  <programme start="20261202092500 +0000" stop="20261202093000 +0000" channel="RTE2.ie">
+    <title>Peppa Muc</title>
+  </programme>
+  <programme start="20261202093000 +0000" stop="20261202094000 +0000" channel="RTE2.ie">
+    <title>Breacaí</title>
+  </programme>
+  <programme start="20261202094000 +0000" stop="20261202095000 +0000" channel="RTE2.ie">
+    <title>Puffin Rock As Gaeilge</title>
+  </programme>
+  <programme start="20261202095000 +0000" stop="20261202100000 +0000" channel="RTE2.ie">
+    <title>Puffin Rock As Gaeilge</title>
+  </programme>
+  <programme start="20261202100000 +0000" stop="20261202101000 +0000" channel="RTE2.ie">
+    <title>Tomás agus a Chairde</title>
+  </programme>
+  <programme start="20261202101000 +0000" stop="20261202102500 +0000" channel="RTE2.ie">
+    <title>Dizzy Deliveries</title>
+  </programme>
+  <programme start="20261202102500 +0000" stop="20261202103500 +0000" channel="RTE2.ie">
+    <title>Daniel Tiger's Neighbourhood</title>
+  </programme>
+  <programme start="20261202103500 +0000" stop="20261202105000 +0000" channel="RTE2.ie">
+    <title>Daniel Tiger's Neighbourhood</title>
+  </programme>
+  <programme start="20261202105000 +0000" stop="20261202110500 +0000" channel="RTE2.ie">
+    <title>Let's Find Out</title>
+  </programme>
+  <programme start="20261202110500 +0000" stop="20261202113500 +0000" channel="RTE2.ie">
+    <title>Playtime Towers</title>
+  </programme>
+  <programme start="20261202113500 +0000" stop="20261202114500 +0000" channel="RTE2.ie">
+    <title>Hey Fuzzy Yellow</title>
+  </programme>
+  <programme start="20261202114500 +0000" stop="20261202120000 +0000" channel="RTE2.ie">
+    <title>Go Jetters</title>
+  </programme>
+  <programme start="20261202120000 +0000" stop="20261202122500 +0000" channel="RTE2.ie">
+    <title>A Kind of Spark</title>
+  </programme>
+  <programme start="20261202122500 +0000" stop="20261202130000 +0000" channel="RTE2.ie">
+    <title>The Sarah Jane Adventures</title>
+  </programme>
+  <programme start="20261202130000 +0000" stop="20261202130500 +0000" channel="RTE2.ie">
+    <title>Storybud</title>
+  </programme>
+  <programme start="20261202130500 +0000" stop="20261202132500 +0000" channel="RTE2.ie">
+    <title>Holt</title>
+  </programme>
+  <programme start="20261202132500 +0000" stop="20261202135500 +0000" channel="RTE2.ie">
+    <title>Jamie Johnson</title>
+  </programme>
+  <programme start="20261202135500 +0000" stop="20261202141000 +0000" channel="RTE2.ie">
+    <title>Open Season: Call of Nature</title>
+  </programme>
+  <programme start="20261202141000 +0000" stop="20261202142500 +0000" channel="RTE2.ie">
+    <title>Open Season: Call of Nature</title>
+  </programme>
+  <programme start="20261202142500 +0000" stop="20261202145500 +0000" channel="RTE2.ie">
+    <title>Secret Life of Boys</title>
+  </programme>
+  <programme start="20261202145500 +0000" stop="20261202152000 +0000" channel="RTE2.ie">
+    <title>Secret Life of Boys</title>
+  </programme>
+  <programme start="20261202152000 +0000" stop="20261202155000 +0000" channel="RTE2.ie">
+    <title>Home Sweet Rome!</title>
+  </programme>
+  <programme start="20261202155000 +0000" stop="20261202162000 +0000" channel="RTE2.ie">
+    <title>New Wave: Irelands Young Surfers</title>
+  </programme>
+  <programme start="20261202162000 +0000" stop="20261202163000 +0000" channel="RTE2.ie">
+    <title>News2Day</title>
+  </programme>
+  <programme start="20261202163000 +0000" stop="20261202170000 +0000" channel="RTE2.ie">
+    <title>The Simpsons</title>
+  </programme>
+  <programme start="20261202170000 +0000" stop="20261202173000 +0000" channel="RTE2.ie">
+    <title>Young Sheldon</title>
+  </programme>
+  <programme start="20261202173000 +0000" stop="20261202180000 +0000" channel="RTE2.ie">
+    <title>The Big Bang Theory</title>
+  </programme>
+  <programme start="20261202180000 +0000" stop="20261202183000 +0000" channel="RTE2.ie">
+    <title>Shortland Street</title>
+  </programme>
+  <programme start="20261202183000 +0000" stop="20261202190000 +0000" channel="RTE2.ie">
+    <title>The Shelter: Animal SOS</title>
+  </programme>
+  <programme start="20261202190000 +0000" stop="20261202200000 +0000" channel="RTE2.ie">
+    <title>Unwrapped: The Toy Show Appeal</title>
+  </programme>
+  <programme start="20261202200000 +0000" stop="20261202210000 +0000" channel="RTE2.ie">
+    <title>From that Small Island</title>
+  </programme>
+  <programme start="20261202210000 +0000" stop="20261202224500 +0000" channel="RTE2.ie">
+    <title>The Wedding Singer</title>
+  </programme>
+  <programme start="20261202224500 +0000" stop="20261202234000 +0000" channel="RTE2.ie">
+    <title>Sport vs Money</title>
+  </programme>
+  <programme start="20261202234000 +0000" stop="20261203005500 +0000" channel="RTE2.ie">
+    <title>The Traitors: Australia</title>
+  </programme>
+  <programme start="20261203005500 +0000" stop="20261203014500 +0000" channel="RTE2.ie">
+    <title>NCIS</title>
+  </programme>
+  <programme start="20261203014500 +0000" stop="20261203024000 +0000" channel="RTE2.ie">
+    <title>Grey's Anatomy</title>
+  </programme>
+  <programme start="20261203024000 +0000" stop="20261203060000 +0000" channel="RTE2.ie">
+    <title>Euronews</title>
+  </programme>
+  <programme start="20261203060000 +0000" stop="20261203074500 +0000" channel="RTE2.ie">
+    <title>Euronews</title>
+  </programme>
+  <programme start="20261203074500 +0000" stop="20261203075500 +0000" channel="RTE2.ie">
+    <title>News2Day</title>
+  </programme>
+  <programme start="20261203075500 +0000" stop="20261203083000 +0000" channel="RTE2.ie">
+    <title>Louise Lives Large</title>
+  </programme>
+  <programme start="20261203083000 +0000" stop="20261203090000 +0000" channel="RTE2.ie">
+    <title>A Kind of Spark</title>
+  </programme>
+  <programme start="20261203090000 +0000" stop="20261203091500 +0000" channel="RTE2.ie">
+    <title>Tír na nÓg</title>
+  </programme>
+  <programme start="20261203091500 +0000" stop="20261203092000 +0000" channel="RTE2.ie">
+    <title>Peppa Muc</title>
+  </programme>
+  <programme start="20261203092000 +0000" stop="20261203092500 +0000" channel="RTE2.ie">
+    <title>Peppa Muc</title>
+  </programme>
+  <programme start="20261203092500 +0000" stop="20261203093000 +0000" channel="RTE2.ie">
+    <title>Peppa Muc</title>
+  </programme>
+  <programme start="20261203093000 +0000" stop="20261203094000 +0000" channel="RTE2.ie">
+    <title>Breacaí</title>
+  </programme>
+  <programme start="20261203094000 +0000" stop="20261203095000 +0000" channel="RTE2.ie">
+    <title>Puffin Rock As Gaeilge</title>
+  </programme>
+  <programme start="20261203095000 +0000" stop="20261203100000 +0000" channel="RTE2.ie">
+    <title>Puffin Rock As Gaeilge</title>
+  </programme>
+  <programme start="20261203100000 +0000" stop="20261203101000 +0000" channel="RTE2.ie">
+    <title>Tomás agus a Chairde</title>
+  </programme>
+  <programme start="20261203101000 +0000" stop="20261203102500 +0000" channel="RTE2.ie">
+    <title>Dizzy Deliveries</title>
+  </programme>
+  <programme start="20261203102500 +0000" stop="20261203103500 +0000" channel="RTE2.ie">
+    <title>Daniel Tiger's Neighbourhood</title>
+  </programme>
+  <programme start="20261203103500 +0000" stop="20261203105000 +0000" channel="RTE2.ie">
+    <title>Daniel Tiger's Neighbourhood</title>
+  </programme>
+  <programme start="20261203105000 +0000" stop="20261203110500 +0000" channel="RTE2.ie">
+    <title>Let's Find Out</title>
+  </programme>
+  <programme start="20261203110500 +0000" stop="20261203113500 +0000" channel="RTE2.ie">
+    <title>Playtime Towers</title>
+  </programme>
+  <programme start="20261203113500 +0000" stop="20261203114500 +0000" channel="RTE2.ie">
+    <title>Hey Fuzzy Yellow</title>
+  </programme>
+  <programme start="20261203114500 +0000" stop="20261203120000 +0000" channel="RTE2.ie">
+    <title>Go Jetters</title>
+  </programme>
+  <programme start="20261203120000 +0000" stop="20261203122500 +0000" channel="RTE2.ie">
+    <title>A Kind of Spark</title>
+  </programme>
+  <programme start="20261203122500 +0000" stop="20261203130000 +0000" channel="RTE2.ie">
+    <title>The Sarah Jane Adventures</title>
+  </programme>
+  <programme start="20261203130000 +0000" stop="20261203130500 +0000" channel="RTE2.ie">
+    <title>Storybud</title>
+  </programme>
+  <programme start="20261203130500 +0000" stop="20261203132000 +0000" channel="RTE2.ie">
+    <title>Holt</title>
+  </programme>
+  <programme start="20261203132000 +0000" stop="20261203135500 +0000" channel="RTE2.ie">
+    <title>Jamie Johnson</title>
+  </programme>
+  <programme start="20261203135500 +0000" stop="20261203141000 +0000" channel="RTE2.ie">
+    <title>Open Season: Call of Nature</title>
+  </programme>
+  <programme start="20261203141000 +0000" stop="20261203142500 +0000" channel="RTE2.ie">
+    <title>Open Season: Call of Nature</title>
+  </programme>
+  <programme start="20261203142500 +0000" stop="20261203145500 +0000" channel="RTE2.ie">
+    <title>Secret Life of Boys</title>
+  </programme>
+  <programme start="20261203145500 +0000" stop="20261203152000 +0000" channel="RTE2.ie">
+    <title>Secret Life of Boys</title>
+  </programme>
+  <programme start="20261203152000 +0000" stop="20261203155000 +0000" channel="RTE2.ie">
+    <title>Home Sweet Rome!</title>
+  </programme>
+  <programme start="20261203155000 +0000" stop="20261203162000 +0000" channel="RTE2.ie">
+    <title>New Wave: Irelands Young Surfers</title>
+  </programme>
+  <programme start="20261203162000 +0000" stop="20261203163000 +0000" channel="RTE2.ie">
+    <title>News2Day</title>
+  </programme>
+  <programme start="20261203163000 +0000" stop="20261203170000 +0000" channel="RTE2.ie">
+    <title>The Simpsons</title>
+  </programme>
+  <programme start="20261203170000 +0000" stop="20261203173000 +0000" channel="RTE2.ie">
+    <title>Young Sheldon</title>
+  </programme>
+  <programme start="20261203173000 +0000" stop="20261203180000 +0000" channel="RTE2.ie">
+    <title>The Big Bang Theory</title>
+  </programme>
+  <programme start="20261203180000 +0000" stop="20261203183000 +0000" channel="RTE2.ie">
+    <title>Shortland Street</title>
+  </programme>
+  <programme start="20261203183000 +0000" stop="20261203190000 +0000" channel="RTE2.ie">
+    <title>The Shelter: Animal SOS</title>
+  </programme>
+  <programme start="20261203190000 +0000" stop="20261203200000 +0000" channel="RTE2.ie">
+    <title>Build Your Own Home</title>
+  </programme>
+  <programme start="20261203200000 +0000" stop="20261203210000 +0000" channel="RTE2.ie">
+    <title>Grand Designs</title>
+  </programme>
+  <programme start="20261203210000 +0000" stop="20261203213500 +0000" channel="RTE2.ie">
+    <title>Amandaland</title>
+  </programme>
+  <programme start="20261203213500 +0000" stop="20261203221000 +0000" channel="RTE2.ie">
+    <title>The Young Offenders</title>
+  </programme>
+  <programme start="20261203221000 +0000" stop="20261203224500 +0000" channel="RTE2.ie">
+    <title>Derry Girls</title>
+  </programme>
+  <programme start="20261203224500 +0000" stop="20261203231500 +0000" channel="RTE2.ie">
+    <title>No Worries If Not!</title>
+  </programme>
+  <programme start="20261203231500 +0000" stop="20261204002500 +0000" channel="RTE2.ie">
+    <title>The Old Man</title>
+  </programme>
+  <programme start="20261204002500 +0000" stop="20261204012500 +0000" channel="RTE2.ie">
+    <title>The Traitors: Australia</title>
+  </programme>
+  <programme start="20261204012500 +0000" stop="20261204022500 +0000" channel="RTE2.ie">
+    <title>The Hunting Wives</title>
+  </programme>
+  <programme start="20261204022500 +0000" stop="20261204060000 +0000" channel="RTE2.ie">
+    <title>Euronews</title>
   </programme>
   <programme start="20261201234800 +0000" stop="20261201235000 +0000" channel="TG4.ie@SD">
     <title>An Aimsir Láithreach</title>
@@ -1485,6 +1766,24 @@
   <programme start="20261204020000 +0000" stop="20261204023000 +0000" channel="TG4.ie@SD">
     <title>Nuacht TG4</title>
   </programme>
+  <programme start="20261204023000 +0000" stop="20261204030000 +0000" channel="TG4.ie@SD">
+    <title>Sonas</title>
+  </programme>
+  <programme start="20261204030000 +0000" stop="20261204035500 +0000" channel="TG4.ie@SD">
+    <title>Hola Hector</title>
+  </programme>
+  <programme start="20261204035500 +0000" stop="20261204042000 +0000" channel="TG4.ie@SD">
+    <title>Pobal Chois Fharraige</title>
+  </programme>
+  <programme start="20261204042000 +0000" stop="20261204045000 +0000" channel="TG4.ie@SD">
+    <title>Wwoofáil</title>
+  </programme>
+  <programme start="20261204045000 +0000" stop="20261204053000 +0000" channel="TG4.ie@SD">
+    <title>France 24</title>
+  </programme>
+  <programme start="20261204053000 +0000" stop="20261204060000 +0000" channel="TG4.ie@SD">
+    <title>France 24</title>
+  </programme>
   <programme start="20261202000500 +0000" stop="20261202010000 +0000" channel="premiumtv.ireland.virgin_media_four">
     <title>The Hotel Inspector</title>
     <desc>Alex Polizzi visits a lodge in Dorset whose owners have seen a steady decline in bookings since they stopped letting it for profitable functions.</desc>
@@ -1878,6 +2177,46 @@
   <programme start="20261204020000 +0000" stop="20261204023000 +0000" channel="premiumtv.ireland.virgin_media_four">
     <title>Don't Look Back in Anger</title>
     <desc>Archive news documentary chronicling the highs and lows of 2022 and all the chaos in between.</desc>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261204023000 +0000" stop="20261204030000 +0000" channel="premiumtv.ireland.virgin_media_four">
+    <title>Don't Look Back in Anger</title>
+    <desc>Archive news documentary chronicling the highs and lows of 2023 and all the chaos in-between.</desc>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261204030000 +0000" stop="20261204040000 +0000" channel="premiumtv.ireland.virgin_media_four">
+    <title>Cooking with the Stars</title>
+    <desc>Peter Andre, Jason Watkins and Indiyah Polack attempt to create the perfect British dish. Presented by Emma Willis and Tom Allen.</desc>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261204040000 +0000" stop="20261204043000 +0000" channel="premiumtv.ireland.virgin_media_four">
+    <title>Judge Judy</title>
+    <desc>Real-life small-claims cases on issues affecting family life, presided over by outspoken former New York judge Judy Sheindlin.</desc>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261204043000 +0000" stop="20261204050000 +0000" channel="premiumtv.ireland.virgin_media_four">
+    <title>Judge Judy</title>
+    <desc>Real-life small-claims cases on issues affecting family life, presided over by outspoken former New York judge Judy Sheindlin.</desc>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261204050000 +0000" stop="20261204060500 +0000" channel="premiumtv.ireland.virgin_media_four">
+    <title>The Chase</title>
+    <desc>Bradley Walsh presents as Trevor from Manchester, Gail from West Yorkshire, Harry from Plymouth and Maddy from Gloucester take on one of the ruthless Chasers.</desc>
     <date>20261204</date>
     <audio>
       <stereo>stereo</stereo>
@@ -2305,6 +2644,54 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
+  <programme start="20261204030000 +0000" stop="20261204032500 +0000" channel="premiumtv.ireland.virgin_media_one">
+    <title>News at 7</title>
+    <desc>The latest national and international news stories from the Virgin Media News team.</desc>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261204032500 +0000" stop="20261204033000 +0000" channel="premiumtv.ireland.virgin_media_one">
+    <title>Weather at 7</title>
+    <desc>Weather at 7 on Virgin Media.</desc>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261204033000 +0000" stop="20261204040000 +0000" channel="premiumtv.ireland.virgin_media_one">
+    <title>Friends</title>
+    <desc>The pals pay their last respects at the funeral of Ross and Monica's grandmother, and Chandler is disturbed to discover his colleagues all assume he is gay.</desc>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261204040000 +0000" stop="20261204043000 +0000" channel="premiumtv.ireland.virgin_media_one">
+    <title>Emmerdale</title>
+    <desc>Marlon and Paddy attempt to sabotage Kev and chaos soon erupts, while Sarah accepts prescription sleeping pills from Pollard.</desc>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261204043000 +0000" stop="20261204050000 +0000" channel="premiumtv.ireland.virgin_media_one">
+    <title>Coronation Street</title>
+    <desc>Lucy panics upon hearing Christina on the phone, Betsy implores Brody to team up with Carla, Shona decides to wash her hands of Jodie, and Hope has a birthday demand for Sam.</desc>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261204050000 +0000" stop="20261204063500 +0000" channel="premiumtv.ireland.virgin_media_one">
+    <title>I'm a Celebrity Get Me Out of Here!</title>
+    <desc>Ant and Dec assess the latest developments in camp as pressure builds on celebrities hoping to reach the final.</desc>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
   <programme start="20261202002500 +0000" stop="20261202005500 +0000" channel="premiumtv.ireland.virgin_media_three">
     <title>Don't Look Back in Anger</title>
     <desc>A look back at the stories making the headlines in 1999, set to a soundtrack of music from the year.</desc>
@@ -2650,6 +3037,22 @@
   <programme start="20261204015500 +0000" stop="20261204035500 +0000" channel="premiumtv.ireland.virgin_media_three">
     <title>Lewis</title>
     <desc>The lead actor in a student Shakespeare production is murdered during the performance - and Lewis and Hathaway are struck by the lack of grief among the cast and crew.</desc>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261204035500 +0000" stop="20261204050000 +0000" channel="premiumtv.ireland.virgin_media_three">
+    <title>Heartbeat</title>
+    <desc>Sergeant Dennis Merton arrives in Ashfordly and soon gets embroiled in a CID stakeout - but Ventress's shady past threatens the operation. Meanwhile, Vernon meets his match.</desc>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261204050000 +0000" stop="20261204060000 +0000" channel="premiumtv.ireland.virgin_media_three">
+    <title>ER</title>
+    <desc>Romance blossoms between Greene and Lewis, despite their new superior's attempts to ensure the staff stick to a strict code of conduct. Drama, starring Anthony Edwards.</desc>
     <date>20261204</date>
     <audio>
       <stereo>stereo</stereo>
@@ -3056,6 +3459,30 @@
   <programme start="20261204020000 +0000" stop="20261204030000 +0000" channel="premiumtv.ireland.virgin_media_two">
     <title>The Chase</title>
     <desc>Bradley Walsh presents as Nick from Bishop Auckland, Kirstie from Ware, Ali from Manchester and Gwen from Swansea work as a team to take on one of the ruthless Chasers.</desc>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261204030000 +0000" stop="20261204040000 +0000" channel="premiumtv.ireland.virgin_media_two">
+    <title>The Chase</title>
+    <desc>Bradley Walsh presents as Phil from St Helens, Richard from Wolverhampton, Vicky from Northwich and Samantha from Houghton-le-Spring take on one of the ruthless Chasers.</desc>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261204040000 +0000" stop="20261204050000 +0000" channel="premiumtv.ireland.virgin_media_two">
+    <title>NFL Overtime</title>
+    <desc>Michael McQuaid and Mark Hogan present sharp NFL debate, bold predictions and the stories Irish fans are talking about.</desc>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261204050000 +0000" stop="20261204060000 +0000" channel="premiumtv.ireland.virgin_media_two">
+    <title>The Graham Norton Show</title>
+    <desc>Hollywood legend Robert De Niro, comedy great Ben Stiller, Oscar winner Michelle Yeoh and top chef Jamie Oliver join Graham on his sofa. With music from Take That.</desc>
     <date>20261204</date>
     <audio>
       <stereo>stereo</stereo>
@@ -3864,6 +4291,30 @@
   <programme start="20261204020000 +0000" stop="20261204023000 +0000" channel="premiumtv.ireland.rte_news">
     <title>News</title>
     <desc>RT news, interviews and shows available as podcasts you can download for free. Our coverage focuses on international headlines, giving an innovative angle set to challenge viewers worldwide</desc>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261204023000 +0000" stop="20261204030000 +0000" channel="premiumtv.ireland.rte_news">
+    <title>Sanchez Effect</title>
+    <desc>Sanchez Effect is a journalistic rebellion. RT’s flagship program is led by Rick Sanchez, the Emmy and Peabody Award-winning newsman who’s made a career out of defying the status quo. «When only one side of a story is permitted, that’s when I push harder. If Moscow is deemed off-limits, it’s precisely where I want to be. Because more often than not, truth resides in the places we’re told not to lo</desc>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261204030000 +0000" stop="20261204033000 +0000" channel="premiumtv.ireland.rte_news">
+    <title>News</title>
+    <desc>RT news, interviews and shows available as podcasts you can download for free. Our coverage focuses on international headlines, giving an innovative angle set to challenge viewers worldwide</desc>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261204033000 +0000" stop="20261205000000 +0000" channel="premiumtv.ireland.rte_news">
+    <title>India, Russia and the World</title>
+    <desc>A weekly podcast and a deep dive into the most pressing global issues through the lens of India and Russia. Two civilizational powers. The world’s largest democracy, India, and the world’s largest nation, Russia – like chess pieces navigating a shifting global board. Hosted by Runjhun Sharma, head of news at RT India, the show draws on her years of covering foreign policy from New Delhi, Moscow, a</desc>
     <date>20261204</date>
     <audio>
       <stereo>stereo</stereo>
