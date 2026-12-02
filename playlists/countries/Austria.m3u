@@ -1,10 +1,12 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Austria.xml"
-# Austria working channels (197) - updated 2026-11-29 21:56 UTC (2026-11-29 04:56 PM EST) - 9:41 AM recheck
+# Austria working channels (197) - updated 2026-12-02 07:19 UTC (2026-12-02 02:19 AM EST) - monthly discovery integration scrape
 #EXTINF:-1 channel-id="ATAJ0500458A-at" tvg-id="ATAJ0500458A" tvg-chno="4664" tvg-name="auto motor und sport" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATAJ0500458A_20250107T022014SQUARE.png" group-title="Sports" tvg-country="AT",auto motor und sport
 https://jmp2.uk/stvp-ATAJ0500458A
+#EXTINF:-1 tvg-id="CanalPlusGolf.at@SD" tvg-logo="https://www.canalplus.at/media/spthn43t/bild.png" group-title="Sports" tvg-country="AT",Canal+ Golf
+https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=126394448
 #EXTINF:-1 channel-id="ATBA3300007PT-at" tvg-id="ATBA3300007PT" tvg-chno="4639" tvg-name="FIFA+" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATBA3300007PT_20250513T005116SQUARE.png" group-title="Sports" tvg-country="AT",FIFA+
 https://jmp2.uk/stvp-ATBA3300007PT
-#EXTINF:-1 tvg-id="FS1Salzburg.at@SD" tvg-logo="https://i.imgur.com/74gMaPK.png" group-title="Sports" tvg-country="AT",FS1 Salzburg (720p) [Not 24/7]
+#EXTINF:-1 tvg-id="FS1Salzburg.at@SD" tvg-logo="https://i.imgur.com/74gMaPK.png" group-title="Sports" tvg-name="FS1 Salzburg" tvg-chno="764" channel-id="custom.fs1salzburg" tvg-country="AT" tvg-language="deu",FS1 Salzburg (720p) [Not 24/7]
 http://stream.fs1.tv:8080/hls/webstream.m3u8
 #EXTINF:-1 channel-id="ATBD2600009FE-at" tvg-id="ATBD2600009FE" tvg-chno="4607" tvg-name="More than Sports TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATBD2600009FE_20250107T022144SQUARE.png" group-title="Sports" tvg-country="AT",More than Sports TV
 https://jmp2.uk/stvp-ATBD2600009FE
@@ -30,11 +32,13 @@ https://1a3566cb46914c5499fbc86fbc4ac87e.mediatailor.us-west-2.amazonaws.com/v1/
 https://0b73ace69ebb45eaa249bb87837cb958.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-644-WORBUSENFAST-LG_US/644/lgtv/hls/master/playlist.m3u8
 #EXTINF:-1 channel-id="ATBA3300010PU-at" tvg-id="ATBA3300010PU" tvg-chno="4673" tvg-name="Strongman Champions League" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATBA3300010PU_20250107T022226SQUARE.png" group-title="Sports" tvg-country="AT",Strongman Champions League
 https://jmp2.uk/stvp-ATBA3300010PU
-#EXTINF:-1 channel-id="ATBA2200008XN-at" tvg-id="ATBA2200008XN" tvg-chno="4605" tvg-name="Tennis Channel" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATBA2200008XN_20251125T100519SQUARE.png" group-title="Sports" tvg-country="AT",Tennis Channel
+#EXTINF:-1 channel-id="ATBA2200008XN-at" tvg-id="ATBA2200008XN" tvg-chno="4605" tvg-name="Tennis Channel" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATBA2200008XN_20261201T052046SQUARE.png" group-title="Sports" tvg-country="AT",Tennis Channel
 https://jmp2.uk/stvp-ATBA2200008XN
 #EXTINF:-1 tvg-id="FS1Salzburg.at@SD" tvg-name="FS1 Salzburg" tvg-country="AT" tvg-language="German" group-title="Sports Backups" tvg-logo="https://i.imgur.com/74gMaPK.png",FS1 Salzburg (Backup 1)
 https://stream.fs1.tv/hls/webstream.m3u8
-#EXTINF:-1 channel-id="ATBD1500003ES-at" tvg-id="RedBullTV.at@EUMENA" tvg-chno="4609" tvg-name="Red Bull TV" tvg-logo="https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png" group-title="Sports Backups" tvg-country="AT",Red Bull TV (Backup 1)
+#EXTINF:-1 tvg-id="RedBullTV.at@EUMENA" tvg-name="Red Bull TV" tvg-logo="https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png" tvg-chno="776" channel-id="custom.redbulltv" tvg-country="AT" tvg-language="eng" group-title="Sports Backups" cuid="1760" group-logo="https://cdn-icons-png.freepik.com/512/5971/5971575.png",Red Bull TV (Backup 1)
+http://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_3360.m3u8
+#EXTINF:-1 channel-id="ATBD1500003ES-at" tvg-id="RedBullTV.at@EUMENA" tvg-chno="4609" tvg-name="Red Bull TV" tvg-logo="https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png" group-title="Sports Backups" tvg-country="AT",Red Bull TV (Backup 2)
 https://jmp2.uk/stvp-ATBD1500003ES
 #EXTINF:-1 tvg-id="RedBullTV.at@DE" tvg-name="Red Bull TV (DE)" tvg-country="AT" tvg-language="German" tvg-logo="https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png" group-title="Sports Backups" x-tier="community" x-status="verified" x-quality="1080p",Red Bull TV DE (Backup 1)
 https://769a97d9.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X1JlZEJ1bGxUVl9ITFM/playlist.m3u8
@@ -114,7 +118,7 @@ https://jmp2.uk/stvp-AT4400003Z1
 https://jmp2.uk/stvp-ATBA1500012BI
 #EXTINF:-1 channel-id="ATAJ32000027V-at" tvg-id="ATAJ32000027V" tvg-chno="4170" tvg-name="FailArmy" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATAJ32000027V_20260210T035537SQUARE.png" group-title="International" tvg-country="AT",FailArmy
 https://jmp2.uk/stvp-ATAJ32000027V
-#EXTINF:-1 channel-id="AT2000011A3-at" tvg-id="AT2000011A3" tvg-chno="4766" tvg-name="Fall Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT2000011A3_20261006T033642SQUARE.png" group-title="International" tvg-country="AT",Fall Vibes
+#EXTINF:-1 channel-id="AT2000011A3-at" tvg-id="AT2000011A3" tvg-chno="4766" tvg-name="Fall Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT2000011A3_20261201T052039SQUARE.png" group-title="International" tvg-country="AT",Fall Vibes
 https://jmp2.uk/stvp-AT2000011A3
 #EXTINF:-1 channel-id="ATBA1500010H3-at" tvg-id="ATBA1500010H3" tvg-chno="4950" tvg-name="Fantasja" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATBA1500010H3_20250107T021637SQUARE.png" group-title="International" tvg-country="AT",Fantasja
 https://jmp2.uk/stvp-ATBA1500010H3
@@ -244,8 +248,6 @@ https://jmp2.uk/stvp-AT800002IP
 https://jmp2.uk/stvp-ATAJ0500445A
 #EXTINF:-1 channel-id="ATBA3300009MF-at" tvg-id="ATBA3300009MF" tvg-chno="4425" tvg-name="SPIEGEL TV Konflikte" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATBA3300009MF_20250107T022441SQUARE.png" group-title="International" tvg-country="AT",SPIEGEL TV Konflikte
 https://jmp2.uk/stvp-ATBA3300009MF
-#EXTINF:-1 channel-id="ATAJ0500433A-at" tvg-id="ATAJ0500433A" tvg-chno="4611" tvg-name="Sportdigital Free" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATAJ0500433A_20250527T015549SQUARE.png" group-title="International" tvg-country="AT",Sportdigital Free
-https://jmp2.uk/stvp-ATAJ0500433A
 #EXTINF:-1 channel-id="AT28000027U-at" tvg-id="AT28000027U" tvg-chno="4526" tvg-name="Stadt Land Kunst" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT28000027U_20261006T033656SQUARE.png" group-title="International" tvg-country="AT",Stadt Land Kunst
 https://jmp2.uk/stvp-AT28000027U
 #EXTINF:-1 tvg-id="SteiermarkTV.at@SD" tvg-logo="https://i.imgur.com/AJrUPze.png" group-title="International" tvg-name="Steiermark TV" tvg-country="AT" tvg-language="German" x-tier="community" x-status="verified" x-quality="1080p",Steiermark TV (1080p)
@@ -312,20 +314,6 @@ https://jmp2.uk/stvp-ATBA3300006WH
 https://jmp2.uk/stvp-AT1400001YL
 #EXTINF:-1 channel-id="AT22000037P-at" tvg-id="N24DokuAustria.at@SD" tvg-chno="4415" tvg-name="N24 Doku" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT22000037P_20260428T031415SQUARE.png" group-title="International Backups" tvg-country="AT",N24 Doku (Backup 1)
 https://jmp2.uk/stvp-AT22000037P
-#EXTINF:-1 channel-id="AT2800001N5-at" tvg-id="AT2800001N5" tvg-chno="4081" tvg-name="Big Brother Classics" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT2800001N5_20250923T010033SQUARE.png" group-title="Movies" tvg-country="AT",Big Brother Classics
-https://jmp2.uk/stvp-AT2800001N5
-#EXTINF:-1 channel-id="ATBD2600010EC-at" tvg-id="ATBD2600010EC" tvg-chno="4662" tvg-name="Motorvision Classic" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATBD2600010EC_20250107T022149SQUARE.png" group-title="Movies" tvg-country="AT",Motorvision Classic
-https://jmp2.uk/stvp-ATBD2600010EC
-#EXTINF:-1 channel-id="ATBA3300021BW-at" tvg-id="ATBA3300021BW" tvg-chno="4876" tvg-name="MyTime Movie Network" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATBA3300021BW_20260127T040711SQUARE.png" group-title="Movies" tvg-country="AT",MyTime Movie Network
-https://jmp2.uk/stvp-ATBA3300021BW
-#EXTINF:-1 channel-id="ATAK3504514A-at" tvg-id="ATAK3504514A" tvg-chno="4961" tvg-name="Pluto TV Movies" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATAK3504514A_20250107T021832SQUARE.png" group-title="Movies" tvg-country="AT",Pluto TV Movies
-https://jmp2.uk/stvp-ATAK3504514A
-#EXTINF:-1 tvg-id="ServusTV.at@SD" tvg-logo="https://i.imgur.com/6W637Gn.png" group-title="Movies" tvg-country="AT",ServusTV (576p)
-https://s6.hopslan.com/servuz1/index.m3u8
-#EXTINF:-1 channel-id="AT430000288-at" tvg-id="AT430000288" tvg-chno="4894" tvg-name="Sparkle Movies" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT430000288_20251125T100543SQUARE.png" group-title="Movies" tvg-country="AT",Sparkle Movies
-https://jmp2.uk/stvp-AT430000288
-#EXTINF:-1 channel-id="ATBA3300023X4-at" tvg-id="ATBA3300023X4" tvg-chno="4872" tvg-name="wedo movies" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATBA3300023X4_20250107T022022SQUARE.png" group-title="Movies" tvg-country="AT",wedo movies
-https://jmp2.uk/stvp-ATBA3300023X4
 #EXTINF:-1 channel-id="AT260000634-at" tvg-id="AT260000634" tvg-chno="4308" tvg-name="Crime Serien - Rakuten TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT260000634_20260707T045340SQUARE.png" group-title="Documentary" tvg-country="AT",Crime Serien - Rakuten TV
 https://jmp2.uk/stvp-AT260000634
 #EXTINF:-1 channel-id="AT4500001S1-at" tvg-id="AT4500001S1" tvg-chno="4302" tvg-name="Crime Time" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT4500001S1_20250624T021033SQUARE.png" group-title="Documentary" tvg-country="AT",Crime Time
@@ -338,6 +326,18 @@ https://jmp2.uk/stvp-ATAK3504503A
 https://jmp2.uk/stvp-AT900005FB
 #EXTINF:-1 channel-id="ATBD2700001KY-at" tvg-id="ATBD2700001KY" tvg-chno="4492" tvg-name="Terra Mater WILD" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATBD2700001KY_20250107T022229SQUARE.png" group-title="Documentary" tvg-country="AT",Terra Mater WILD
 https://jmp2.uk/stvp-ATBD2700001KY
+#EXTINF:-1 channel-id="AT2800001N5-at" tvg-id="AT2800001N5" tvg-chno="4081" tvg-name="Big Brother Classics" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT2800001N5_20250923T010033SQUARE.png" group-title="Movies" tvg-country="AT",Big Brother Classics
+https://jmp2.uk/stvp-AT2800001N5
+#EXTINF:-1 channel-id="ATBD2600010EC-at" tvg-id="ATBD2600010EC" tvg-chno="4662" tvg-name="Motorvision Classic" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATBD2600010EC_20250107T022149SQUARE.png" group-title="Movies" tvg-country="AT",Motorvision Classic
+https://jmp2.uk/stvp-ATBD2600010EC
+#EXTINF:-1 channel-id="ATBA3300021BW-at" tvg-id="ATBA3300021BW" tvg-chno="4876" tvg-name="MyTime Movie Network" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATBA3300021BW_20260127T040711SQUARE.png" group-title="Movies" tvg-country="AT",MyTime Movie Network
+https://jmp2.uk/stvp-ATBA3300021BW
+#EXTINF:-1 channel-id="ATAK3504514A-at" tvg-id="ATAK3504514A" tvg-chno="4961" tvg-name="Pluto TV Movies" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATAK3504514A_20250107T021832SQUARE.png" group-title="Movies" tvg-country="AT",Pluto TV Movies
+https://jmp2.uk/stvp-ATAK3504514A
+#EXTINF:-1 channel-id="AT430000288-at" tvg-id="AT430000288" tvg-chno="4894" tvg-name="Sparkle Movies" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT430000288_20251125T100543SQUARE.png" group-title="Movies" tvg-country="AT",Sparkle Movies
+https://jmp2.uk/stvp-AT430000288
+#EXTINF:-1 channel-id="ATBA3300023X4-at" tvg-id="ATBA3300023X4" tvg-chno="4872" tvg-name="wedo movies" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATBA3300023X4_20250107T022022SQUARE.png" group-title="Movies" tvg-country="AT",wedo movies
+https://jmp2.uk/stvp-ATBA3300023X4
 #EXTINF:-1 tvg-id="AntenneKaernten.at@SD" tvg-logo="https://i.imgur.com/nUKFDsb.jpeg" group-title="Music" tvg-name="Antenne Kaernten" tvg-country="AT" tvg-language="German" x-tier="community" x-status="verified" x-quality="720p",Antenne Kaernten (720p)
 https://60efd7a2b4d02.streamlock.net/a_kaernten/ngrp:livestream_all/playlist.m3u8
 #EXTINF:-1 tvg-id="AntenneSteiermark.at@SD" tvg-logo="https://i.imgur.com/qnappvd.jpeg" group-title="Music" tvg-name="Antenne Steiermark" tvg-country="AT" tvg-language="German" x-tier="community" x-status="verified" x-quality="720p",Antenne Steiermark (720p)

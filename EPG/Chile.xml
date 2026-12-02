@@ -2,13 +2,19 @@
 <tv generator-info-name="PremiumTV epg_build.py" generator-info-url="https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Chile.xml">
   <channel id="CRTV.cl@SD">
     <display-name>CRTV (Chile) (720p)</display-name>
+    <display-name>CRTV</display-name>
+    <display-name>568372</display-name>
     <icon src="https://i2.paste.pics/bf68b159547597c39574aec9dd7c626a.png" />
   </channel>
-  <channel id="TNTSports.cl@SD">
-    <display-name>TNT Sports (Chile) (480p)</display-name>
-    <display-name>CL - TNT Sports</display-name>
-    <display-name>TNTSports.cl</display-name>
-    <icon src="https://iptv-epg.org/images/etT2l4HCOmxaUQ5FOqoaXYYdBJZ4H3NwRV_FHRzOt2gZWCbPV1L_6UGKd4odWVpUNe0zYaSki5UaWTa2F7PNOFKYEG5GCTJiI2vWucTrEjyC" />
+  <channel id="custom.espnpremiumchile">
+    <display-name>ESPN Premium Chile</display-name>
+    <icon src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/espn.png" />
+  </channel>
+  <channel id="custom.tntsportspremium">
+    <display-name>TNT Sports Premium</display-name>
+    <display-name>TNT Sports Premium HD [AR]</display-name>
+    <display-name>431608</display-name>
+    <icon src="https://epg.pw/media/images/epg/2025/05/17/20250517020553646570_49.png" />
   </channel>
   <channel id="TNTSportsPremium.cl@ArgentinaHD">
     <display-name>TNT Sports Premium ArgentinaHD (1080p)</display-name>
@@ -19,6 +25,10 @@
   <channel id="TurfMovil.cl@SD">
     <display-name>Turf Movil (720p)</display-name>
     <icon src="https://i.imgur.com/TwIe4lK.png" />
+  </channel>
+  <channel id="custom.vaxsport">
+    <display-name>Vía X Sport</display-name>
+    <icon src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/x-sport.png" />
   </channel>
   <channel id="AgriculturaTV.cl@SD">
     <display-name>Agricultura TV (1080p)</display-name>
@@ -47,10 +57,6 @@
   <channel id="AntofagastaTV.cl@SD">
     <display-name>Antofagasta TV (1080p)</display-name>
     <icon src="https://i.imgur.com/XIQr0fs.png" />
-  </channel>
-  <channel id="AysenTV.cl@SD">
-    <display-name>Aysen TV (720p)</display-name>
-    <icon src="https://i.imgur.com/DmdBf9S.png" />
   </channel>
   <channel id="BioBioTV.cl@SD">
     <display-name>Bio Bio TV (1080p)</display-name>
@@ -155,16 +161,13 @@
     <display-name>La Comarca TV (720p)</display-name>
     <icon src="https://cdn.m3u.cl/logo/1698_La_Comarca_TV.png" />
   </channel>
+  <channel id="premiumtv.chile.la_red">
+    <display-name>La Red</display-name>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/La_Red_Logotipo_2021.svg/1200px-La_Red_Logotipo_2021.svg.png" />
+  </channel>
   <channel id="premiumtv.chile.la_red_2">
     <display-name>La Red 2</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/La_Red_Logotipo_2021.svg/1200px-La_Red_Logotipo_2021.svg.png" />
-  </channel>
-  <channel id="LaRed.cl@SD">
-    <display-name>La Red (720p)</display-name>
-    <display-name>CL - La Red</display-name>
-    <display-name>LaRed.cl</display-name>
-    <display-name>La Red (Backup 1)</display-name>
-    <icon src="https://iptv-epg.org/images/-fj9SLlX9-HlWIE_f4xvGFc3sZDo4G4DECdxCvWSyRPTl9mavQcWnnsRRvux5ylYDqjmgFlZlC3zsj4cl1vz-zqQ_U1TCq90KxBrB90" />
   </channel>
   <channel id="MargaMargaTV.cl@SD">
     <display-name>Marga Marga TV (720p)</display-name>
@@ -202,10 +205,6 @@
   <channel id="RTCTelevision.cl@SD">
     <display-name>RTC Television (1080p)</display-name>
     <icon src="https://i.imgur.com/w91IBj7.png" />
-  </channel>
-  <channel id="SanNicolasTV.cl@SD">
-    <display-name>San Nicolas TV (720p)</display-name>
-    <icon src="https://i.imgur.com/z94YCpH.png" />
   </channel>
   <channel id="SantaMariaTelevision.cl@SD">
     <display-name>Santa Maria Television (720p) [Not 24/7]</display-name>
@@ -245,9 +244,9 @@
     <display-name>TV+ (1080p)</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/TV%2B_%282018%29.png/960px-TV%2B_%282018%29.png" />
   </channel>
-  <channel id="TV5Linares.cl@SD">
-    <display-name>TV5 Linares (720p)</display-name>
-    <icon src="https://i.imgur.com/PNKlJBj.png" />
+  <channel id="TVUCT.cl@SD">
+    <display-name>TV UCT (1080p)</display-name>
+    <icon src="https://i.imgur.com/tpI0WQH.png" />
   </channel>
   <channel id="premiumtv.chile.tvn">
     <display-name>TVN</display-name>
@@ -345,10 +344,6 @@
     <display-name>Radio America TV (Backup 1)</display-name>
     <icon src="https://i.imgur.com/8DXWU8z.png" />
   </channel>
-  <channel id="RadioAncoaTV.cl@SD">
-    <display-name>Radio Ancoa TV (720p)</display-name>
-    <icon src="https://cdn.m3u.cl/logo/406_Radio_Ancoa_TV.png" />
-  </channel>
   <channel id="RadioArmoniaTV.cl@SD">
     <display-name>Radio Armonia TV (720p)</display-name>
     <icon src="https://i.imgur.com/puWBnP3.png" />
@@ -377,13 +372,13 @@
     <display-name>Radio Fantasia TV (720p)</display-name>
     <icon src="https://cdn.m3u.cl/logo/389_Radio_Fantasia_TV.png" />
   </channel>
+  <channel id="RadioFrecuenciaUno.cl@SD">
+    <display-name>Radio Frecuencia Uno (720p)</display-name>
+    <icon src="https://cdn.m3u.cl/logo/1646_Radio_Frecuencia_Uno.png" />
+  </channel>
   <channel id="RadioLaSerenaTV.cl@SD">
     <display-name>Radio La Serena TV (720p)</display-name>
     <icon src="https://i.imgur.com/65ftM3v.png" />
-  </channel>
-  <channel id="RadioNuble.cl@SD">
-    <display-name>Radio Nuble (720p)</display-name>
-    <icon src="https://cdn.m3u.cl/logo/870_Radio_Nuble.png" />
   </channel>
   <channel id="RadioPanoramica.cl@SD">
     <display-name>Radio Panoramica (720p)</display-name>
@@ -414,6 +409,10 @@
     <display-name>Radio UNIACC (720p)</display-name>
     <icon src="https://cdn.m3u.cl/logo/1744_Radio_UNIACC.png" />
   </channel>
+  <channel id="RadioUniversal.cl@SD">
+    <display-name>Radio Universal (720p)</display-name>
+    <icon src="https://cdn.m3u.cl/logo/390_Radio_Universal.png" />
+  </channel>
   <channel id="RadioUSACH.cl@SD">
     <display-name>Radio USACH (720p)</display-name>
     <icon src="https://static.mytuner.mobi/media/tvos_radios/997/radio-udesantiago.75310738.jpg" />
@@ -434,6 +433,10 @@
     <display-name>Ritoque TV (720p)</display-name>
     <display-name>Ritoque TV (Backup 1)</display-name>
     <icon src="https://i.imgur.com/nTVJcFA.png" />
+  </channel>
+  <channel id="SaborTV.cl@SD">
+    <display-name>Sabor TV (720p)</display-name>
+    <icon src="https://cdn.m3u.cl/logo/416_Sabor_TV.png" />
   </channel>
   <channel id="SensacionCosta.cl@SD">
     <display-name>Sensacion Costa (1080p)</display-name>
@@ -459,6 +462,14 @@
   <channel id="CanalClaro.cl@SD">
     <display-name>Canal Claro (720p)</display-name>
   </channel>
+  <channel id="CanalLatino54.cl@SD">
+    <display-name>Canal Latino 54 (360p)</display-name>
+    <icon src="https://i.imgur.com/mKUQoX7.png" />
+  </channel>
+  <channel id="CanalSurvisionAlerce.cl@SD">
+    <display-name>Canal Survision Alerce (720p)</display-name>
+    <icon src="https://i.imgur.com/FknQYSp.png" />
+  </channel>
   <channel id="CentralTV.cl@SD">
     <display-name>Central TV (Chile) (720p)</display-name>
     <icon src="https://cdn.m3u.cl/logo/1706_Central_TV.png" />
@@ -466,8 +477,8 @@
   <channel id="ClubTV.cl@SD">
     <display-name>Club TV (720p)</display-name>
     <display-name>Club</display-name>
-    <display-name>587248</display-name>
-    <icon src="https://epg.pw/media/images/epg/2026/12/01/20261201040739872970_16.php" />
+    <display-name>587659</display-name>
+    <icon src="https://epg.pw/media/images/epg/2026/12/02/20261202040708651593_70.php" />
   </channel>
   <channel id="ElRadar.cl@SD">
     <display-name>El Radar (720p)</display-name>
@@ -485,6 +496,10 @@
     <display-name>Islita TV (1080p)</display-name>
     <icon src="https://i.imgur.com/YGLbCeC.png" />
   </channel>
+  <channel id="JuntosTV.cl@SD">
+    <display-name>Juntos TV (Chile) (720p)</display-name>
+    <icon src="https://i.imgur.com/U62q2eM.png" />
+  </channel>
   <channel id="LaChilenaTV.cl@SD">
     <display-name>La Chilena TV</display-name>
     <icon src="https://i.imgur.com/GHJkxaB.png" />
@@ -492,6 +507,10 @@
   <channel id="LaMetroTV.cl@SD">
     <display-name>La Metro TV (1080p)</display-name>
     <icon src="https://i.imgur.com/0aoI5Zd.jpeg" />
+  </channel>
+  <channel id="LaPopularTV.cl@SD">
+    <display-name>La Popular TV (720p)</display-name>
+    <icon src="https://i.imgur.com/AWdgMCC.png" />
   </channel>
   <channel id="LilaTVPencahue.cl@SD">
     <display-name>Lila TV Pencahue (720p)</display-name>
@@ -505,13 +524,13 @@
     <display-name>Mundos Lacustres TV (720p)</display-name>
     <icon src="https://i.imgur.com/5xKtvnD.jpeg" />
   </channel>
+  <channel id="OliTV.cl@SD">
+    <display-name>Oli TV (Chile) (1080p)</display-name>
+    <icon src="https://i.imgur.com/2emMRvf.jpeg" />
+  </channel>
   <channel id="OsornoTV.cl@SD">
     <display-name>Osorno TV (1080p)</display-name>
     <icon src="https://i.imgur.com/0ELjva6.png" />
-  </channel>
-  <channel id="PolarTV.cl@SD">
-    <display-name>Polar TV (Chile) (1080p)</display-name>
-    <icon src="https://i.imgur.com/4exfvPt.png" />
   </channel>
   <channel id="PrimitivosTV.cl@SD">
     <display-name>Primitivos TV (720p)</display-name>
@@ -563,9 +582,49 @@
     <display-name>ZonaLatina.cl</display-name>
     <icon src="https://iptv-epg.org/images/3alGHmRpqCSmiDwpe8cSGtCprmUQQT6H4kjiNzzFQIAiQfpPSq8GxIUDYFadOkxCac6ehHbOoPiDFhKiGRg38Dlf5EhwW9Fvr9a3AtfjplQwkg" />
   </channel>
-  <channel id="13Realities.cl@SD">
-    <display-name>13 Realities (1080p)</display-name>
-    <icon src="https://i.imgur.com/m0SuwMU.png" />
+  <channel id="ADNTV.cl@SD">
+    <display-name>ADN TV (720p)</display-name>
+    <icon src="https://i.imgur.com/AVfTwNw.png" />
+  </channel>
+  <channel id="AtacamaNoticias.cl@SD">
+    <display-name>Atacama Noticias (720p) [Not 24/7]</display-name>
+    <icon src="https://i.imgur.com/Avx4Ecf.png" />
+  </channel>
+  <channel id="Contivision.cl@SD">
+    <display-name>Contivision (720p)</display-name>
+    <icon src="https://i.imgur.com/Lz2OlKf.png" />
+  </channel>
+  <channel id="ElCentroTV.cl@SD">
+    <display-name>El Centro TV (720p)</display-name>
+    <icon src="https://i.imgur.com/2KqGHvA.png" />
+  </channel>
+  <channel id="ElPinguinoTV.cl@SD">
+    <display-name>El Pinguino TV (720p)</display-name>
+    <icon src="https://i.imgur.com/ikEs9b8.png" />
+  </channel>
+  <channel id="MeganoticiasAhora.cl@SD">
+    <display-name>Meganoticias Ahora (1080p)</display-name>
+    <icon src="https://i.imgur.com/JCVEqTc.png" />
+  </channel>
+  <channel id="NCTV.cl@SD">
+    <display-name>NCTV (1080p)</display-name>
+    <icon src="https://i.imgur.com/oo5vDBv.png" />
+  </channel>
+  <channel id="PuranoticiaTV.cl@SD">
+    <display-name>Puranoticia TV (720p)</display-name>
+    <icon src="https://i.imgur.com/NklUi6Y.png" />
+  </channel>
+  <channel id="T13EnVivo.cl@SD">
+    <display-name>T13 En Vivo (1080p)</display-name>
+    <icon src="https://i.imgur.com/2Vlkl2x.png" />
+  </channel>
+  <channel id="Turno.cl@SD">
+    <display-name>Turno (720p)</display-name>
+    <icon src="https://i.imgur.com/XuSeHBt.png" />
+  </channel>
+  <channel id="CanalChilote.cl@SD">
+    <display-name>Canal Chilote (720p)</display-name>
+    <icon src="https://i.imgur.com/mdYIKyt.png" />
   </channel>
   <channel id="ElCanalFeliz.cl@SD">
     <display-name>El Canal Feliz (720p)</display-name>
@@ -595,39 +654,6 @@
     <display-name>Nada Es Imposible TV</display-name>
     <icon src="https://i.imgur.com/cGNgvOD.png" />
   </channel>
-  <channel id="ADNTV.cl@SD">
-    <display-name>ADN TV (720p)</display-name>
-    <icon src="https://i.imgur.com/AVfTwNw.png" />
-  </channel>
-  <channel id="AtacamaNoticias.cl@SD">
-    <display-name>Atacama Noticias (720p) [Not 24/7]</display-name>
-    <icon src="https://i.imgur.com/Avx4Ecf.png" />
-  </channel>
-  <channel id="Contivision.cl@SD">
-    <display-name>Contivision (720p)</display-name>
-    <icon src="https://i.imgur.com/Lz2OlKf.png" />
-  </channel>
-  <channel id="ElPinguinoTV.cl@SD">
-    <display-name>El Pinguino TV (720p)</display-name>
-    <icon src="https://i.imgur.com/ikEs9b8.png" />
-  </channel>
-  <channel id="MeganoticiasAhora.cl@SD">
-    <display-name>Meganoticias Ahora (1080p)</display-name>
-    <icon src="https://i.imgur.com/JCVEqTc.png" />
-  </channel>
-  <channel id="NCTV.cl@SD">
-    <display-name>NCTV (1080p)</display-name>
-    <icon src="https://i.imgur.com/oo5vDBv.png" />
-  </channel>
-  <channel id="PuranoticiaTV.cl@SD">
-    <display-name>Puranoticia TV (720p)</display-name>
-    <icon src="https://i.imgur.com/NklUi6Y.png" />
-  </channel>
-  <channel id="T13EnVivo.cl@SD">
-    <display-name>T13 En Vivo (1080p)</display-name>
-    <display-name>T13 En Vivo (Backup 1)</display-name>
-    <icon src="https://i.imgur.com/2Vlkl2x.png" />
-  </channel>
   <channel id="151BPB.cl@SD">
     <display-name>15.1 BPB (720p)</display-name>
     <icon src="https://i.imgur.com/hyxkJYV.png" />
@@ -645,10 +671,6 @@
     <display-name>Fortaleza TV (1080p)</display-name>
     <icon src="https://i.imgur.com/BJpop5n.png" />
   </channel>
-  <channel id="ISATV.cl@SD">
-    <display-name>ISA TV (1080p)</display-name>
-    <icon src="https://i.imgur.com/24qGdyn.jpeg" />
-  </channel>
   <channel id="MTNATV.cl@SD">
     <display-name>MTNA TV</display-name>
     <icon src="https://i.imgur.com/v7SA92F.png" />
@@ -661,16 +683,16 @@
     <display-name>Televida (Chile) (1080p)</display-name>
     <icon src="https://i.imgur.com/bmNA8hq.png" />
   </channel>
+  <channel id="TNE.cl@SD">
+    <display-name>TNE (720p) [Not 24/7]</display-name>
+    <icon src="https://i.imgur.com/8QbvXva.png" />
+  </channel>
   <channel id="13C.cl@SD">
     <display-name>13C (1080p)</display-name>
     <display-name>CL - 13C</display-name>
     <display-name>13C.cl</display-name>
     <display-name>13C (Backup 1)</display-name>
     <icon src="https://iptv-epg.org/images/u-apGO4FyfunNeaqWOE89Irll0EnMU7Ska7YMvVzVSjq6WfvTD1ivF8-hY4UKxhfnX-7LqLutK-unz7DVunUp5C0adiiTFptkui3" />
-  </channel>
-  <channel id="ChiloeRed25.cl@SD">
-    <display-name>Chiloe Red 25 (720p)</display-name>
-    <icon src="https://i.imgur.com/3tqrImm.png" />
   </channel>
   <channel id="HolvoetTV.cl@SD">
     <display-name>Holvoet TV (720p) [Not 24/7]</display-name>
@@ -735,4 +757,563 @@
     <display-name>TVN3 (1080p) [Geo-blocked]</display-name>
     <icon src="https://i.imgur.com/9LEiQPJ.png" />
   </channel>
+  <channel id="13Kids.cl@SD">
+    <display-name>13 Kids (1080p)</display-name>
+    <icon src="https://i.imgur.com/8WJUbSD.png" />
+  </channel>
+  <programme start="20261202020000 +0000" stop="20261202023000 +0000" channel="CRTV.cl@SD">
+    <title>Family Love</title>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261202023000 +0000" stop="20261202030000 +0000" channel="CRTV.cl@SD">
+    <title>The 7:30 News</title>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261202030000 +0000" stop="20261202033000 +0000" channel="CRTV.cl@SD">
+    <title>Magazine des régions</title>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261202033000 +0000" stop="20261202041000 +0000" channel="CRTV.cl@SD">
+    <title>Journal télévisé en français</title>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261202041000 +0000" stop="20261202061000 +0000" channel="CRTV.cl@SD">
+    <title>C'politique / Par ici l'économie / News Inside Out / Women on the Move</title>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261202061000 +0000" stop="20261202063600 +0000" channel="CRTV.cl@SD">
+    <title>Globe Watch</title>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261202063600 +0000" stop="20261202070000 +0000" channel="CRTV.cl@SD">
+    <title>Magazine des régions</title>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261202070000 +0000" stop="20261202130000 +0000" channel="CRTV.cl@SD">
+    <title>Journal télévisé bilingue</title>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261202130000 +0000" stop="20261202160000 +0000" channel="CRTV.cl@SD">
+    <title>Cameroun Feeling</title>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261202160000 +0000" stop="20261202163000 +0000" channel="CRTV.cl@SD">
+    <title>12 cas</title>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261202163000 +0000" stop="20261202170000 +0000" channel="CRTV.cl@SD">
+    <title>Family Love</title>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261202170000 +0000" stop="20261202173000 +0000" channel="CRTV.cl@SD">
+    <title>Magazine des régions</title>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261202173000 +0000" stop="20261202180000 +0000" channel="CRTV.cl@SD">
+    <title>Magazine des régions</title>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261202180000 +0000" stop="20261202183000 +0000" channel="CRTV.cl@SD">
+    <title>Magazine DATV</title>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261202183000 +0000" stop="20261202190000 +0000" channel="CRTV.cl@SD">
+    <title>Clip Box</title>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261202190000 +0000" stop="20261202193000 +0000" channel="CRTV.cl@SD">
+    <title>Journal télévisé bilingue</title>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261202193000 +0000" stop="20261202203000 +0000" channel="CRTV.cl@SD">
+    <title>Midi Life</title>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261202203000 +0000" stop="20261202213000 +0000" channel="CRTV.cl@SD">
+    <title>Ex de ma vie</title>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261202213000 +0000" stop="20261202223000 +0000" channel="CRTV.cl@SD">
+    <title>Carton rouge</title>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261202223000 +0000" stop="20261202230000 +0000" channel="CRTV.cl@SD">
+    <title>Magazine des régions</title>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261202230000 +0000" stop="20261202233000 +0000" channel="CRTV.cl@SD">
+    <title>TECH 237</title>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261202233000 +0000" stop="20261203003000 +0000" channel="CRTV.cl@SD">
+    <title>After work</title>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203003000 +0000" stop="20261203010000 +0000" channel="CRTV.cl@SD">
+    <title>Baobab</title>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203010000 +0000" stop="20261203013000 +0000" channel="CRTV.cl@SD">
+    <title>Focus des régions</title>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203013000 +0000" stop="20261203020000 +0000" channel="CRTV.cl@SD">
+    <title>12 cas</title>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203020000 +0000" stop="20261203023000 +0000" channel="CRTV.cl@SD">
+    <title>Family Love</title>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203023000 +0000" stop="20261203030000 +0000" channel="CRTV.cl@SD">
+    <title>The 7:30 News</title>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203030000 +0000" stop="20261203033000 +0000" channel="CRTV.cl@SD">
+    <title>Magazine des régions</title>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203033000 +0000" stop="20261203041500 +0000" channel="CRTV.cl@SD">
+    <title>Journal télévisé en français</title>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203041500 +0000" stop="20261203051500 +0000" channel="CRTV.cl@SD">
+    <title>Et si on en parlait</title>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203051500 +0000" stop="20261203061500 +0000" channel="CRTV.cl@SD">
+    <title>Grand doc</title>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203061500 +0000" stop="20261203063000 +0000" channel="CRTV.cl@SD">
+    <title>Magazine des régions</title>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203063000 +0000" stop="20261203070000 +0000" channel="CRTV.cl@SD">
+    <title>Séries</title>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203070000 +0000" stop="20261203130000 +0000" channel="CRTV.cl@SD">
+    <title>Journal télévisé bilingue</title>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203130000 +0000" stop="20261203160000 +0000" channel="CRTV.cl@SD">
+    <title>Cameroun Feeling</title>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203160000 +0000" stop="20261203163000 +0000" channel="CRTV.cl@SD">
+    <title>12 cas</title>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203163000 +0000" stop="20261203170000 +0000" channel="CRTV.cl@SD">
+    <title>Family Love</title>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203170000 +0000" stop="20261203173000 +0000" channel="CRTV.cl@SD">
+    <title>TECH 237</title>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203173000 +0000" stop="20261203174300 +0000" channel="CRTV.cl@SD">
+    <title>Notre santé</title>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203174300 +0000" stop="20261203180000 +0000" channel="CRTV.cl@SD">
+    <title>Des gens comme nous</title>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203180000 +0000" stop="20261203183000 +0000" channel="CRTV.cl@SD">
+    <title>Magazine des régions</title>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203183000 +0000" stop="20261203190000 +0000" channel="CRTV.cl@SD">
+    <title>Clip Box</title>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203190000 +0000" stop="20261203193000 +0000" channel="CRTV.cl@SD">
+    <title>Journal télévisé bilingue</title>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203193000 +0000" stop="20261203203000 +0000" channel="CRTV.cl@SD">
+    <title>Midi Life</title>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203203000 +0000" stop="20261203213000 +0000" channel="CRTV.cl@SD">
+    <title>Ex de ma vie</title>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203213000 +0000" stop="20261203223000 +0000" channel="CRTV.cl@SD">
+    <title>Magazine des régions</title>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203223000 +0000" stop="20261203230000 +0000" channel="CRTV.cl@SD">
+    <title>Magazine des régions</title>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203230000 +0000" stop="20261203233000 +0000" channel="CRTV.cl@SD">
+    <title>Magazine des régions</title>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203233000 +0000" stop="20261204003000 +0000" channel="CRTV.cl@SD">
+    <title>After work</title>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261204003000 +0000" stop="20261204010000 +0000" channel="CRTV.cl@SD">
+    <title>Magazine des régions</title>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261204010000 +0000" stop="20261204013000 +0000" channel="CRTV.cl@SD">
+    <title>Focus des régions</title>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261204013000 +0000" stop="20261204020000 +0000" channel="CRTV.cl@SD">
+    <title>12 cas</title>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261204020000 +0000" stop="20261204023000 +0000" channel="CRTV.cl@SD">
+    <title>Family Love</title>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261204023000 +0000" stop="20261204030000 +0000" channel="CRTV.cl@SD">
+    <title>The 7:30 News</title>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261204030000 +0000" stop="20261204033000 +0000" channel="CRTV.cl@SD">
+    <title>Magazine des régions</title>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261204033000 +0000" stop="20261204041000 +0000" channel="CRTV.cl@SD">
+    <title>Journal télévisé en français</title>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261204041000 +0000" stop="20261204043600 +0000" channel="CRTV.cl@SD">
+    <title>Le temps du Parlement</title>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261204043600 +0000" stop="20261204053600 +0000" channel="CRTV.cl@SD">
+    <title>Question économique</title>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261204053600 +0000" stop="20261204062800 +0000" channel="CRTV.cl@SD">
+    <title>Magazine des régions</title>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261204062800 +0000" stop="20261204070000 +0000" channel="CRTV.cl@SD">
+    <title>Séries</title>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261204070000 +0000" stop="20261205000000 +0000" channel="CRTV.cl@SD">
+    <title>Journal télévisé bilingue</title>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261202010000 +0000" stop="20261202023000 +0000" channel="custom.tntsportspremium">
+    <title>TNT Data Sports – Primera edición</title>
+    <desc>La mejor información del fútbol argentino, las ligas internacionales, todas los disciplinas y las primicias del mundo del deporte</desc>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261202023000 +0000" stop="20261202040000 +0000" channel="custom.tntsportspremium">
+    <title>Magazine CONMEBOL Sudamericana</title>
+    <desc>Mira todos los detalles sobre los partidos de fútbol que son parte de la CONMEBOL Sudamericana 2026</desc>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261202040000 +0000" stop="20261202060000 +0000" channel="custom.tntsportspremium">
+    <title>TNT Fútbol</title>
+    <desc>Un espacio ideal para los amantes del fútbol. Análisis detallados, entrevistas exclusivas, debate apasionado y la mejor cobertura de los partidos</desc>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261202060000 +0000" stop="20261202100000 +0000" channel="custom.tntsportspremium">
+    <title>#NoEsParaTanto</title>
+    <desc>Programa en el que se habla de fútbol y de otras cosas también. Información, móvil en la calle, risas y mucho más</desc>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261202100000 +0000" stop="20261202163000 +0000" channel="custom.tntsportspremium">
+    <title>TNT Data Sports – Segunda edición</title>
+    <desc>El más pormenorizado análisis deportivo, con imágenes al instante de lo que ocurre en el mundo, con el foco puesto en las estadísticas y con datos que permiten comprender los hechos</desc>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261202163000 +0000" stop="20261202170000 +0000" channel="custom.tntsportspremium">
+    <title>FIFA World Cup Unseen</title>
+    <desc>Una mirada inédita al Mundial 2026, con imágenes exclusivas, momentos detrás de escena y todo lo que no se vio durante la competencia</desc>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261202170000 +0000" stop="20261202230000 +0000" channel="custom.tntsportspremium">
+    <title>TNT Gol fem</title>
+    <desc>Ángela conversa con futbolistas de diversos clubes, explorando sus trayectorias, desafíos y sueños. Estas entrevistas ofrecen una visión íntima del recorrido de las jugadoras, desde sus inicios hasta su consolidación en el profesionalismo</desc>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261202230000 +0000" stop="20261203010000 +0000" channel="custom.tntsportspremium">
+    <title>Pelota parada</title>
+    <desc>Somos un equipo que sale a la cancha todos los mediodías para acercarte el análisis de cada fecha del fútbol argentino. Paramos la pelota y opinamos con criterio. Con entrevistas, móviles y columnistas</desc>
+    <date>20261202</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203010000 +0000" stop="20261203040000 +0000" channel="custom.tntsportspremium">
+    <title>TNT Data Sports – Primera edición</title>
+    <desc>La mejor información del fútbol argentino, las ligas internacionales, todas los disciplinas y las primicias del mundo del deporte</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203040000 +0000" stop="20261203060000 +0000" channel="custom.tntsportspremium">
+    <title>TNT Fútbol</title>
+    <desc>Un espacio ideal para los amantes del fútbol. Análisis detallados, entrevistas exclusivas, debate apasionado y la mejor cobertura de los partidos</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203060000 +0000" stop="20261203100000 +0000" channel="custom.tntsportspremium">
+    <title>#NoEsParaTanto</title>
+    <desc>Programa en el que se habla de fútbol y de otras cosas también. Información, móvil en la calle, risas y mucho más</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203100000 +0000" stop="20261203163000 +0000" channel="custom.tntsportspremium">
+    <title>TNT Data Sports – Segunda edición</title>
+    <desc>El más pormenorizado análisis deportivo, con imágenes al instante de lo que ocurre en el mundo, con el foco puesto en las estadísticas y con datos que permiten comprender los hechos</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203163000 +0000" stop="20261203170000 +0000" channel="custom.tntsportspremium">
+    <title>FIFA World Cup Unseen</title>
+    <desc>Una mirada inédita al Mundial 2026, con imágenes exclusivas, momentos detrás de escena y todo lo que no se vio durante la competencia</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203170000 +0000" stop="20261203230000 +0000" channel="custom.tntsportspremium">
+    <title>TNT Gol fem</title>
+    <desc>Ángela conversa con futbolistas de diversos clubes, explorando sus trayectorias, desafíos y sueños. Estas entrevistas ofrecen una visión íntima del recorrido de las jugadoras, desde sus inicios hasta su consolidación en el profesionalismo</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261203230000 +0000" stop="20261204010000 +0000" channel="custom.tntsportspremium">
+    <title>Pelota parada</title>
+    <desc>Somos un equipo que sale a la cancha todos los mediodías para acercarte el análisis de cada fecha del fútbol argentino. Paramos la pelota y opinamos con criterio. Con entrevistas, móviles y columnistas</desc>
+    <date>20261203</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261204010000 +0000" stop="20261205000000 +0000" channel="custom.tntsportspremium">
+    <title>TNT Data Sports – Primera edición</title>
+    <desc>La mejor información del fútbol argentino, las ligas internacionales, todas los disciplinas y las primicias del mundo del deporte</desc>
+    <date>20261204</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
 </tv>

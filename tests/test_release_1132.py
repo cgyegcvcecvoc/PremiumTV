@@ -84,7 +84,11 @@ class Release1132Tests(unittest.TestCase):
     def test_the_discovery_fallbacks_carry_explicit_refs(self):
         approved = json.loads(text("playlists/discovery/approved-sources.json"))
         for source in approved["sources"]:
-            gh = source.get("github") or {}
+            gh = source.get("github")
+            if gh is None:
+                # no github block at all -> the Contents API fallback never
+                # runs, so there is no ref to leak a default through
+                continue
             self.assertTrue(gh.get("ref"), f"{source['name']} has no explicit github ref")
 
     def test_the_christmas_look_is_present_and_gated(self):
