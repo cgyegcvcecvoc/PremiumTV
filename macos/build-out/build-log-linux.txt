@@ -1,4 +1,4 @@
-  • electron-builder  version=26.18.1 os=7.0.0-1020-azure
+  • electron-builder  version=26.18.1 os=7.0.0-1018-aws
   • loaded configuration  file=/home/runner/work/PremiumTV/PremiumTV/macos/app/electron-builder.yml
   • executing @electron/rebuild  electronVersion=43.8.7 arch=x64 buildFromSource=false workspaceRoot=/home/runner/work/PremiumTV/PremiumTV/macos/app projectDir=./ appDir=./
   • installing native dependencies  arch=x64
@@ -7,22 +7,22 @@
   • downloaded      label=electron progress=100%
   • downloaded electron zip extracted successfully  output=/home/runner/work/PremiumTV/PremiumTV/macos/app/dist/linux-unpacked
   • searching for node modules  pm=npm searchDir=/home/runner/work/PremiumTV/PremiumTV/macos/app
-  • building        target=deb arch=x64 file=dist/PremiumTV-1.1.33-linux-amd64.deb
+  • building        target=deb arch=x64 file=dist/PremiumTV-1.1.34-linux-amd64.deb
   • adding autoupdate files for: deb  resourceDir=dist/linux-unpacked/resources
   • executing @electron/rebuild  electronVersion=43.8.7 arch=arm64 buildFromSource=false workspaceRoot=/home/runner/work/PremiumTV/PremiumTV/macos/app projectDir=./ appDir=./
   • installing native dependencies  arch=arm64
   • electron uses desktopName as app_id / WM_CLASS for window association. Without it desktop environments may not link running windows to this .desktop entry. Set desktopName in package.json and linux.syncDesktopName: true to fix.  reason=desktopName is not set in package.json docs=https://www.electron.build/linux#window-association-desktopname--syncdesktopname
   • downloaded      label=fpm-1.17.0-ruby-3.4.3-linux-amd64.7z progress=100%
+  • downloaded      label=7zip-linux-x64.tar.gz progress=100%
   • completed installing native dependencies
   • packaging       platform=linux arch=arm64 electron=43.8.7 appOutDir=dist/linux-arm64-unpacked
   • downloaded      label=electron progress=100%
-  • downloaded      label=7zip-linux-x64.tar.gz progress=100%
   • downloaded electron zip extracted successfully  output=/home/runner/work/PremiumTV/PremiumTV/macos/app/dist/linux-arm64-unpacked
   • searching for node modules  pm=npm searchDir=/home/runner/work/PremiumTV/PremiumTV/macos/app
-  • building        target=deb arch=arm64 file=dist/PremiumTV-1.1.33-linux-arm64.deb
+  • building        target=deb arch=arm64 file=dist/PremiumTV-1.1.34-linux-arm64.deb
   • adding autoupdate files for: deb  resourceDir=dist/linux-arm64-unpacked/resources
   • electron uses desktopName as app_id / WM_CLASS for window association. Without it desktop environments may not link running windows to this .desktop entry. Set desktopName in package.json and linux.syncDesktopName: true to fix.  reason=desktopName is not set in package.json docs=https://www.electron.build/linux#window-association-desktopname--syncdesktopname
-  • electron-builder  version=26.18.1 os=7.0.0-1020-azure
+  • electron-builder  version=26.18.1 os=7.0.0-1018-aws
   • loaded configuration  file=/home/runner/work/PremiumTV/PremiumTV/macos/app/electron-builder.yml
   • executing @electron/rebuild  electronVersion=43.8.7 arch=x64 buildFromSource=false workspaceRoot=/home/runner/work/PremiumTV/PremiumTV/macos/app projectDir=./ appDir=./
   • installing native dependencies  arch=x64
@@ -31,8 +31,8 @@
   • downloaded      label=electron progress=100%
   • downloaded electron zip extracted successfully  output=/home/runner/work/PremiumTV/PremiumTV/macos/app/dist/linux-unpacked
   • searching for node modules  pm=npm searchDir=/home/runner/work/PremiumTV/PremiumTV/macos/app
-  • building        target=tar.xz arch=x64 file=dist/PremiumTV-1.1.33-linux-x64.tar.xz
-  • electron-builder  version=26.18.1 os=7.0.0-1020-azure
+  • building        target=tar.xz arch=x64 file=dist/PremiumTV-1.1.34-linux-x64.tar.xz
+  • electron-builder  version=26.18.1 os=7.0.0-1018-aws
   • loaded configuration  file=/home/runner/work/PremiumTV/PremiumTV/macos/app/electron-builder.yml
   • executing @electron/rebuild  electronVersion=43.8.7 arch=x64 buildFromSource=false workspaceRoot=/home/runner/work/PremiumTV/PremiumTV/macos/app projectDir=./ appDir=./
   • installing native dependencies  arch=x64
@@ -41,79 +41,79 @@
   • downloaded      label=electron progress=100%
   • downloaded electron zip extracted successfully  output=/home/runner/work/PremiumTV/PremiumTV/macos/app/dist/linux-unpacked
   • searching for node modules  pm=npm searchDir=/home/runner/work/PremiumTV/PremiumTV/macos/app
-  • building        target=AppImage arch=x64 file=dist/PremiumTV-1.1.33-linux-x86_64.AppImage
+  • building        target=AppImage arch=x64 file=dist/PremiumTV-1.1.34-linux-x86_64.AppImage
   • electron uses desktopName as app_id / WM_CLASS for window association. Without it desktop environments may not link running windows to this .desktop entry. Set desktopName in package.json and linux.syncDesktopName: true to fix.  reason=desktopName is not set in package.json docs=https://www.electron.build/linux#window-association-desktopname--syncdesktopname
   • executing @electron/rebuild  electronVersion=43.8.7 arch=arm64 buildFromSource=false workspaceRoot=/home/runner/work/PremiumTV/PremiumTV/macos/app projectDir=./ appDir=./
   • installing native dependencies  arch=arm64
-  • downloaded      label=appimage-12.0.1.7z progress=100%
   • completed installing native dependencies
   • packaging       platform=linux arch=arm64 electron=43.8.7 appOutDir=dist/linux-arm64-unpacked
   • downloaded      label=electron progress=100%
+  • downloaded      label=appimage-12.0.1.7z progress=100%
+  • building embedded block map  file=dist/PremiumTV-1.1.34-linux-x86_64.AppImage
   • downloaded electron zip extracted successfully  output=/home/runner/work/PremiumTV/PremiumTV/macos/app/dist/linux-arm64-unpacked
   • searching for node modules  pm=npm searchDir=/home/runner/work/PremiumTV/PremiumTV/macos/app
-  • building embedded block map  file=dist/PremiumTV-1.1.33-linux-x86_64.AppImage
-  • building        target=AppImage arch=arm64 file=dist/PremiumTV-1.1.33-linux-arm64.AppImage
-  • building embedded block map  file=dist/PremiumTV-1.1.33-linux-arm64.AppImage
+  • building        target=AppImage arch=arm64 file=dist/PremiumTV-1.1.34-linux-arm64.AppImage
+  • building embedded block map  file=dist/PremiumTV-1.1.34-linux-arm64.AppImage
 --- verify: dist/ ---
-total 573888
-drwxr-xr-x 4 runner runner      4096 Dec  2 21:22 .
-drwxr-xr-x 9 runner runner      4096 Dec  2 21:19 ..
--rwxr-xr-x 1 runner runner 142531835 Dec  2 21:22 PremiumTV-1.1.33-linux-arm64.AppImage
--rw-r--r-- 1 runner runner 103229696 Dec  2 21:20 PremiumTV-1.1.33-linux-arm64.deb
--rwxr-xr-x 1 runner runner 141407710 Dec  2 21:22 PremiumTV-1.1.33-linux-x64.AppImage
--rw-r--r-- 1 runner runner 108277108 Dec  2 21:20 PremiumTV-1.1.33-linux-x64.deb
--rw-r--r-- 1 runner runner  92168292 Dec  2 21:22 PremiumTV-1.1.33-linux-x64.tar.xz
--rw-r--r-- 1 runner runner      1676 Dec  2 21:22 builder-debug.yml
--rw-r--r-- 1 runner runner       397 Dec  2 21:22 latest-linux-arm64.yml
--rw-r--r-- 1 runner runner       399 Dec  2 21:22 latest-linux.yml
-drwxr-xr-x 4 runner runner      4096 Dec  2 21:22 linux-arm64-unpacked
-drwxr-xr-x 4 runner runner      4096 Dec  2 21:22 linux-unpacked
+total 573472
+drwxr-xr-x 4 runner runner      4096 Dec  2 22:04 .
+drwxr-xr-x 9 runner runner      4096 Dec  2 22:01 ..
+-rwxr-xr-x 1 runner runner 142482579 Dec  2 22:04 PremiumTV-1.1.34-linux-arm64.AppImage
+-rw-r--r-- 1 runner runner 103080144 Dec  2 22:02 PremiumTV-1.1.34-linux-arm64.deb
+-rwxr-xr-x 1 runner runner 141362525 Dec  2 22:04 PremiumTV-1.1.34-linux-x64.AppImage
+-rw-r--r-- 1 runner runner 108142220 Dec  2 22:02 PremiumTV-1.1.34-linux-x64.deb
+-rw-r--r-- 1 runner runner  92122180 Dec  2 22:04 PremiumTV-1.1.34-linux-x64.tar.xz
+-rw-r--r-- 1 runner runner      1676 Dec  2 22:04 builder-debug.yml
+-rw-r--r-- 1 runner runner       397 Dec  2 22:04 latest-linux-arm64.yml
+-rw-r--r-- 1 runner runner       399 Dec  2 22:04 latest-linux.yml
+drwxr-xr-x 4 runner runner      4096 Dec  2 22:04 linux-arm64-unpacked
+drwxr-xr-x 4 runner runner      4096 Dec  2 22:04 linux-unpacked
 --- verify: dist/linux-unpacked ---
 total 276320
-drwxr-xr-x 4 runner runner      4096 Dec  2 21:22 .
-drwxr-xr-x 4 runner runner      4096 Dec  2 21:22 ..
--rw-r--r-- 1 runner runner      1096 Dec  2 21:22 LICENSE.electron.txt
--rw-r--r-- 1 runner runner  19956022 Dec  2 21:22 LICENSES.chromium.html
--rwxr-xr-x 1 runner runner     15232 Dec  2 21:22 chrome-sandbox
--rw-r--r-- 1 runner runner    120323 Dec  2 21:22 chrome_100_percent.pak
--rw-r--r-- 1 runner runner    198640 Dec  2 21:22 chrome_200_percent.pak
--rwxr-xr-x 1 runner runner   1877584 Dec  2 21:22 chrome_crashpad_handler
--rw-r--r-- 1 runner runner  10824576 Dec  2 21:22 icudtl.dat
--rwxr-xr-x 1 runner runner    260072 Dec  2 21:22 libEGL.so
--rwxr-xr-x 1 runner runner   6482896 Dec  2 21:22 libGLESv2.so
--rwxr-xr-x 1 runner runner   2731736 Dec  2 21:22 libffmpeg.so
--rwxr-xr-x 1 runner runner   4652152 Dec  2 21:22 libvk_swiftshader.so
--rwxr-xr-x 1 runner runner   2485152 Dec  2 21:22 libvulkan.so.1
-drwxr-xr-x 2 runner runner      4096 Dec  2 21:22 locales
--rwxr-xr-x 1 runner runner 224767224 Dec  2 21:22 premiumtv
-drwxr-xr-x 3 runner runner      4096 Dec  2 21:22 resources
--rw-r--r-- 1 runner runner   7422300 Dec  2 21:22 resources.pak
--rw-r--r-- 1 runner runner    365744 Dec  2 21:22 snapshot_blob.bin
--rw-r--r-- 1 runner runner    740304 Dec  2 21:22 v8_context_snapshot.bin
--rw-r--r-- 1 runner runner       107 Dec  2 21:22 vk_swiftshader_icd.json
+drwxr-xr-x 4 runner runner      4096 Dec  2 22:04 .
+drwxr-xr-x 4 runner runner      4096 Dec  2 22:04 ..
+-rw-r--r-- 1 runner runner      1096 Dec  2 22:04 LICENSE.electron.txt
+-rw-r--r-- 1 runner runner  19956022 Dec  2 22:04 LICENSES.chromium.html
+-rwxr-xr-x 1 runner runner     15232 Dec  2 22:04 chrome-sandbox
+-rw-r--r-- 1 runner runner    120323 Dec  2 22:04 chrome_100_percent.pak
+-rw-r--r-- 1 runner runner    198640 Dec  2 22:04 chrome_200_percent.pak
+-rwxr-xr-x 1 runner runner   1877584 Dec  2 22:04 chrome_crashpad_handler
+-rw-r--r-- 1 runner runner  10824576 Dec  2 22:04 icudtl.dat
+-rwxr-xr-x 1 runner runner    260072 Dec  2 22:04 libEGL.so
+-rwxr-xr-x 1 runner runner   6482896 Dec  2 22:04 libGLESv2.so
+-rwxr-xr-x 1 runner runner   2731736 Dec  2 22:04 libffmpeg.so
+-rwxr-xr-x 1 runner runner   4652152 Dec  2 22:04 libvk_swiftshader.so
+-rwxr-xr-x 1 runner runner   2485152 Dec  2 22:04 libvulkan.so.1
+drwxr-xr-x 2 runner runner      4096 Dec  2 22:04 locales
+-rwxr-xr-x 1 runner runner 224767224 Dec  2 22:04 premiumtv
+drwxr-xr-x 3 runner runner      4096 Dec  2 22:04 resources
+-rw-r--r-- 1 runner runner   7422300 Dec  2 22:04 resources.pak
+-rw-r--r-- 1 runner runner    365744 Dec  2 22:04 snapshot_blob.bin
+-rw-r--r-- 1 runner runner    740304 Dec  2 22:04 v8_context_snapshot.bin
+-rw-r--r-- 1 runner runner       107 Dec  2 22:04 vk_swiftshader_icd.json
 --- verify: resources ---
 total 37036
-drwxr-xr-x 3 runner runner     4096 Dec  2 21:22 .
-drwxr-xr-x 4 runner runner     4096 Dec  2 21:22 ..
--rw-r--r-- 1 runner runner       93 Dec  2 21:22 app-update.yml
--rw-r--r-- 1 runner runner 37906056 Dec  2 21:22 app.asar
-drwxr-xr-x 2 runner runner     4096 Dec  2 21:22 bundle
+drwxr-xr-x 3 runner runner     4096 Dec  2 22:04 .
+drwxr-xr-x 4 runner runner     4096 Dec  2 22:04 ..
+-rw-r--r-- 1 runner runner       93 Dec  2 22:04 app-update.yml
+-rw-r--r-- 1 runner runner 37906699 Dec  2 22:04 app.asar
+drwxr-xr-x 2 runner runner     4096 Dec  2 22:04 bundle
 ok: dist/linux-unpacked/resources/bundle/channels.jsonl
 ok: dist/linux-unpacked/resources/bundle/meta.json
 ok: dist/linux-unpacked/resources/app.asar
 ok: executable dist/linux-unpacked/premiumtv
-ok: PremiumTV-1.1.33-linux-x64.AppImage (141407710 bytes)
-ok: PremiumTV-1.1.33-linux-arm64.AppImage (142531835 bytes)
-ok: PremiumTV-1.1.33-linux-x64.deb (108277108 bytes)
-ok: PremiumTV-1.1.33-linux-arm64.deb (103229696 bytes)
-ok: PremiumTV-1.1.33-linux-x64.tar.xz (92168292 bytes)
-ok: bundle meta 1.1.33 with 3768 channels
-[3623:1202/212308.209476:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
-[3623:1202/212308.234030:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
-[3623:1202/212308.245806:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
-[3623:1202/212308.253584:ERROR:dbus/object_proxy.cc:589] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: 
-[3623:1202/212308.253847:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
-[3623:1202/212308.259237:ERROR:dbus/object_proxy.cc:589] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: 
+ok: PremiumTV-1.1.34-linux-x64.AppImage (141362525 bytes)
+ok: PremiumTV-1.1.34-linux-arm64.AppImage (142482579 bytes)
+ok: PremiumTV-1.1.34-linux-x64.deb (108142220 bytes)
+ok: PremiumTV-1.1.34-linux-arm64.deb (103080144 bytes)
+ok: PremiumTV-1.1.34-linux-x64.tar.xz (92122180 bytes)
+ok: bundle meta 1.1.34 with 3768 channels
+[3635:1202/220501.847196:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[3635:1202/220501.868007:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[3635:1202/220501.880409:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[3635:1202/220501.884973:ERROR:dbus/object_proxy.cc:589] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: 
+[3635:1202/220501.885847:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[3635:1202/220501.888433:ERROR:dbus/object_proxy.cc:589] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: 
 PLAYER SMOKE: clicking the first channel card
 PLAYER SMOKE: player open for '30A Golf Kingdom (720p)', letting the stream machinery run
 ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
@@ -124,7 +124,7 @@ ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
 ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
 ALSA lib conf.c:5731:(snd_config_expand) Evaluate error: No such file or directory
 ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM default
-[3694:1202/212312.181333:ERROR:media/audio/alsa/alsa_util.cc:204] PcmOpen: default,No such file or directory
+[3705:1202/220505.065004:ERROR:media/audio/alsa/alsa_util.cc:204] PcmOpen: default,No such file or directory
 ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
 ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
 ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
@@ -133,29 +133,29 @@ ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
 ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
 ALSA lib conf.c:5731:(snd_config_expand) Evaluate error: No such file or directory
 ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM default
-[3694:1202/212312.181422:ERROR:media/audio/alsa/alsa_util.cc:204] PcmOpen: plug:default,No such file or directory
-[3623:1202/212312.353660:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
-[3623:1202/212312.353697:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
-[3623:1202/212312.353704:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
-[3623:1202/212312.353710:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
-[3623:1202/212312.353718:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
-[3623:1202/212312.353724:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
-[3623:1202/212312.353729:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
-[3623:1202/212312.353735:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
-[3623:1202/212312.353754:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
-[3623:1202/212312.353760:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
-[3623:1202/212312.353765:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
-[3623:1202/212312.353770:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
-[3623:1202/212312.353776:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
-[3623:1202/212312.353781:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
-[3623:1202/212312.353787:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
-[3623:1202/212312.353954:ERROR:dbus/object_proxy.cc:589] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: 
-[3623:1202/212312.355892:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
-[3623:1202/212312.356881:ERROR:dbus/object_proxy.cc:589] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: 
-[3623:1202/212312.385337:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
-[3623:1202/212312.385428:ERROR:dbus/object_proxy.cc:589] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: 
-[3623:1202/212312.385471:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
-[3623:1202/212312.385499:ERROR:dbus/object_proxy.cc:589] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: 
+[3705:1202/220505.065511:ERROR:media/audio/alsa/alsa_util.cc:204] PcmOpen: plug:default,No such file or directory
+[3635:1202/220505.233475:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[3635:1202/220505.233505:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[3635:1202/220505.233511:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[3635:1202/220505.233515:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[3635:1202/220505.233596:ERROR:dbus/object_proxy.cc:589] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: 
+[3635:1202/220505.235826:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[3635:1202/220505.235845:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[3635:1202/220505.235849:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[3635:1202/220505.235860:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[3635:1202/220505.235864:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[3635:1202/220505.235868:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[3635:1202/220505.235872:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[3635:1202/220505.235875:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[3635:1202/220505.235879:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[3635:1202/220505.235882:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[3635:1202/220505.235885:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[3635:1202/220505.235889:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[3635:1202/220505.236580:ERROR:dbus/object_proxy.cc:589] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: 
+[3635:1202/220505.271839:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[3635:1202/220505.273760:ERROR:dbus/object_proxy.cc:589] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: 
+[3635:1202/220505.273840:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[3635:1202/220505.273876:ERROR:dbus/object_proxy.cc:589] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: 
 PLAYER SMOKE: settled state {"hidden":false,"spinning":false,"errorShown":false,"errorText":"","readyState":4,"rendererAlive":true}; walking the side player
 PLAYER SMOKE PASS: opened '30A Golf Kingdom (720p)', stream machinery sane, side-player flip and close all survived
 PACKAGED SMOKE PASS: 3768 channels, bridge, players, refresh, reset and the guide list
