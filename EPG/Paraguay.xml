@@ -2,19 +2,19 @@
 <tv generator-info-name="PremiumTV epg_build.py" generator-info-url="https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Paraguay.xml">
   <channel id="TIGOSPORTS.sports">
     <display-name>TIGO SPORTS</display-name>
-    <icon src="logos/tigo-sports-paraguay-35a2af98a0.png" />
+    <icon src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tigo-sports-paraguay-35a2af98a0.png" />
   </channel>
   <channel id="CanalGuapa.py@SD">
     <display-name>Canal Guapa (1080p)</display-name>
     <icon src="https://canalguapa.tv/guapa-isologo.png" />
   </channel>
+  <channel id="RedInteriorTV.py@SD">
+    <display-name>Red Interior TV</display-name>
+    <icon src="https://i.imgur.com/z89GLCw.png" />
+  </channel>
   <channel id="CADTV.py@SD">
     <display-name>CAD TV</display-name>
     <icon src="https://i.imgur.com/lafmmRa.jpeg" />
-  </channel>
-  <channel id="Canal8CCProducciones.py@SD">
-    <display-name>Canal 8 C&amp;C Producciones</display-name>
-    <icon src="https://i.imgur.com/SVj5fjg.jpg" />
   </channel>
   <channel id="Gen.py@SD">
     <display-name>Gen (480p)</display-name>
@@ -28,6 +28,10 @@
     <display-name>PY - Paravisión</display-name>
     <display-name>Paravision.py</display-name>
     <icon src="https://iptv-epg.org/images/EQx82iwBuVQyj5JG_sbHHeDZFgqkrRBSt7xEr8gnl0Frsgp5l28hvhJFkHMkyrAl7VLUpnwnuCUdlAudlRRUaFv3i4c0jmVpS6cJgKLhKzlDk9RMkw" />
+  </channel>
+  <channel id="RBTV.py@SD">
+    <display-name>RB TV (1080p)</display-name>
+    <icon src="https://i.imgur.com/EMFAFX0.png" />
   </channel>
   <channel id="RedDigital.py@SD">
     <display-name>Red Digital (1080p) [Not 24/7]</display-name>
@@ -79,13 +83,13 @@
     <display-name>Radio Guaira TV</display-name>
     <icon src="https://i.imgur.com/kLanG1t.jpeg" />
   </channel>
-  <channel id="RadioSanCristobal887FM.py@SD">
-    <display-name>Radio San Cristobal 88.7 FM</display-name>
-    <icon src="https://i.imgur.com/zaJhBdj.png" />
-  </channel>
   <channel id="RadioTVElArcadelPacto.py@SD">
     <display-name>Radio TV El Arca del Pacto (1080p)</display-name>
     <icon src="https://i.imgur.com/Oq0i3Rb.png" />
+  </channel>
+  <channel id="Tropicalia939FM.py@SD">
+    <display-name>Tropicalia 93.9 FM</display-name>
+    <icon src="https://i.imgur.com/oMML5Ue.png" />
   </channel>
   <channel id="VenusMedia.py@SD">
     <display-name>Venus Media (1080p)</display-name>
@@ -162,6 +166,10 @@
     <display-name>GO TV (720p)</display-name>
     <icon src="https://i.ibb.co/jkvYVyz/Captura.png" />
   </channel>
+  <channel id="OasisTV.py@SD">
+    <display-name>Oasis TV (Paraguay) (720p)</display-name>
+    <icon src="https://i.imgur.com/u9umNKp.jpeg" />
+  </channel>
   <channel id="CaritasTV.py@SD">
     <display-name>Caritas TV (1080p)</display-name>
     <icon src="https://i.ibb.co/rwkpQx6/unnamed-2.png" />
@@ -174,6 +182,14 @@
     <display-name>RCC TV (1080p) [Not 24/7]</display-name>
     <icon src="https://i.imgur.com/sd9iOIh.png" />
   </channel>
+  <channel id="5DiasTV.py@SD">
+    <display-name>5Dias TV</display-name>
+    <icon src="https://i.imgur.com/AX25tmv.png" />
+  </channel>
+  <channel id="CanalPro.py@SD">
+    <display-name>Canal Pro</display-name>
+    <icon src="https://i.imgur.com/h7qelDq.png" />
+  </channel>
   <channel id="SenadoTV.py@SD">
     <display-name>Senado TV (576p)</display-name>
     <icon src="https://i.imgur.com/LzgODUS.png" />
@@ -181,10 +197,6 @@
   <channel id="TVCamara.py@SD">
     <display-name>TV Camara (Paraguay) (1080p)</display-name>
     <icon src="https://i.imgur.com/8Jl0h8F.jpeg" />
-  </channel>
-  <channel id="CanalPro.py@SD">
-    <display-name>Canal Pro</display-name>
-    <icon src="https://i.imgur.com/h7qelDq.png" />
   </channel>
   <channel id="CosmosTV.py@SD">
     <display-name>Cosmos TV (720p)</display-name>
@@ -201,9 +213,6 @@
     <display-name>TRECE (Backup 1)</display-name>
     <icon src="https://graph.facebook.com/TRECEtves/picture?width=200&amp;height=200" />
   </channel>
-  <programme start="20261202093000 +0000" stop="20261202120000 +0000" channel="Paravision.py@SD">
-    <title>Los caballeros del Zodíaco</title>
-  </programme>
   <programme start="20261202120000 +0000" stop="20261202170000 +0000" channel="Paravision.py@SD">
     <title>Combate</title>
   </programme>
@@ -288,14 +297,20 @@
   <programme start="20261204170000 +0000" stop="20261204180000 +0000" channel="Paravision.py@SD">
     <title>Lois y Clark: Las nuevas aventuras de Superman</title>
   </programme>
-  <programme start="20261202111500 +0000" stop="20261202120000 +0000" channel="Telefuturo.py@SD">
-    <title>Día a día</title>
+  <programme start="20261204180000 +0000" stop="20261204190000 +0000" channel="Paravision.py@SD">
+    <title>La Mujer Maravilla</title>
   </programme>
-  <programme start="20261202120000 +0000" stop="20261202143000 +0000" channel="Telefuturo.py@SD">
-    <title>Vive la vida</title>
+  <programme start="20261204190000 +0000" stop="20261204200000 +0000" channel="Paravision.py@SD">
+    <title>Los Picapiedra</title>
   </programme>
-  <programme start="20261202143000 +0000" stop="20261202163000 +0000" channel="Telefuturo.py@SD">
-    <title>Meridiano informativo</title>
+  <programme start="20261204200000 +0000" stop="20261204210000 +0000" channel="Paravision.py@SD">
+    <title>Los ángeles de Charlie</title>
+  </programme>
+  <programme start="20261204210000 +0000" stop="20261204220000 +0000" channel="Paravision.py@SD">
+    <title>El hombre nuclear</title>
+  </programme>
+  <programme start="20261204220000 +0000" stop="20261204230000 +0000" channel="Paravision.py@SD">
+    <title>Novenario desde Caacupé</title>
   </programme>
   <programme start="20261202163000 +0000" stop="20261202180000 +0000" channel="Telefuturo.py@SD">
     <title>Todo por mi familia</title>
@@ -384,14 +399,17 @@
   <programme start="20261204163000 +0000" stop="20261204180000 +0000" channel="Telefuturo.py@SD">
     <title>Todo por mi familia</title>
   </programme>
-  <programme start="20261202110000 +0000" stop="20261202140000 +0000" channel="ParaguayTV.py@SD">
-    <title>La mañana nacional</title>
+  <programme start="20261204180000 +0000" stop="20261204193000 +0000" channel="Telefuturo.py@SD">
+    <title>Vive la tarde</title>
   </programme>
-  <programme start="20261202140000 +0000" stop="20261202150000 +0000" channel="ParaguayTV.py@SD">
-    <title>Marandu</title>
+  <programme start="20261204193000 +0000" stop="20261204203500 +0000" channel="Telefuturo.py@SD">
+    <title>Leylifer</title>
   </programme>
-  <programme start="20261202150000 +0000" stop="20261202160000 +0000" channel="ParaguayTV.py@SD">
-    <title>Ovación deportiva</title>
+  <programme start="20261204203500 +0000" stop="20261204220000 +0000" channel="Telefuturo.py@SD">
+    <title>Calle 7</title>
+  </programme>
+  <programme start="20261204220000 +0000" stop="20261204234500 +0000" channel="Telefuturo.py@SD">
+    <title>Telediario</title>
   </programme>
   <programme start="20261202160000 +0000" stop="20261202170000 +0000" channel="ParaguayTV.py@SD">
     <title>Paraguay 920</title>
@@ -516,20 +534,23 @@
   <programme start="20261204170000 +0000" stop="20261204180000 +0000" channel="ParaguayTV.py@SD">
     <title>Curiosidades</title>
   </programme>
-  <programme start="20261202110000 +0000" stop="20261202133000 +0000" channel="Unicanal.py@SD">
-    <title>Será un gran día</title>
+  <programme start="20261204180000 +0000" stop="20261204190000 +0000" channel="ParaguayTV.py@SD">
+    <title>Aula 920</title>
   </programme>
-  <programme start="20261202133000 +0000" stop="20261202141500 +0000" channel="Unicanal.py@SD">
-    <title>Deportes Unicanal</title>
+  <programme start="20261204190000 +0000" stop="20261204200000 +0000" channel="ParaguayTV.py@SD">
+    <title>El payaso Plim Plim: un héroe del corazón</title>
   </programme>
-  <programme start="20261202141500 +0000" stop="20261202143000 +0000" channel="Unicanal.py@SD">
-    <title>Vero Vega presenta</title>
+  <programme start="20261204200000 +0000" stop="20261204210000 +0000" channel="ParaguayTV.py@SD">
+    <title>Magarte</title>
   </programme>
-  <programme start="20261202143000 +0000" stop="20261202160000 +0000" channel="Unicanal.py@SD">
-    <title>Noticiero unicanal</title>
+  <programme start="20261204210000 +0000" stop="20261204213000 +0000" channel="ParaguayTV.py@SD">
+    <title>Paraguay deportivo</title>
   </programme>
-  <programme start="20261202160000 +0000" stop="20261202163000 +0000" channel="Unicanal.py@SD">
-    <title>Unitech</title>
+  <programme start="20261204213000 +0000" stop="20261204220000 +0000" channel="ParaguayTV.py@SD">
+    <title>Paraguay deportivo</title>
+  </programme>
+  <programme start="20261204220000 +0000" stop="20261204230000 +0000" channel="ParaguayTV.py@SD">
+    <title>Paraguay noticias - Edición central</title>
   </programme>
   <programme start="20261202163000 +0000" stop="20261202170000 +0000" channel="Unicanal.py@SD">
     <title>De la claqueta</title>
@@ -681,93 +702,20 @@
   <programme start="20261204173000 +0000" stop="20261204180000 +0000" channel="Unicanal.py@SD">
     <title>Infomerciales</title>
   </programme>
-  <programme start="20261202110200 +0000" stop="20261202120500 +0000" channel="NextHD.py@SD">
-    <title>Мультфильмы</title>
-    <desc>Мультгерои приглашают детей в увлекательные приключения, наполненные радостью и волшебством. А для взрослых – это возможность вновь ощутить радость, следуя за героями в их захватывающих приключениях и головокружительных трюках</desc>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261204180000 +0000" stop="20261204190000 +0000" channel="Unicanal.py@SD">
+    <title>Vero Vega presenta</title>
   </programme>
-  <programme start="20261202120500 +0000" stop="20261202130000 +0000" channel="NextHD.py@SD">
-    <title>Василий Ливанов. Я умею держать удар</title>
-    <desc>Актер, писатель, сценарист, режиссер, художник – Василий Ливанов талантлив во всем. В фильме рассказывается о его необычной творческой судьбе. Со своей женой Еленой, известным художником – мультипликатором, он прожил 45 лет. Серьезным испытанием для семьи стала трагедия, случившаяся со старшим сыном Борисом. Сегодня семья вместе. Впервые в фильме об отце будут говорить сыновья – Николай и Борис, ж</desc>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261204190000 +0000" stop="20261204200000 +0000" channel="Unicanal.py@SD">
+    <title>Noticiero internacional</title>
   </programme>
-  <programme start="20261202130000 +0000" stop="20261202140000 +0000" channel="NextHD.py@SD">
-    <title>Владимир Гуляев. Такси на Дубровку</title>
-    <desc>Знаменитая погоня из фильма «Бриллиантовая рука» хорошо известна нескольким поколениям зрителей. С боевого вертолета МИ-8 за незадачливыми контрабандистами ведет наблюдение с воздуха лейтенант Володя. Именно эта роль стала визитной карточкой актера Владимира Гуляева. Но никто из зрителей не догадывался, что именно небо было его стихией с детства. В годы войны штурмовик Владимир Гуляев наводил ужас</desc>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261204200000 +0000" stop="20261204213000 +0000" channel="Unicanal.py@SD">
+    <title>Unicanal en vivo</title>
   </programme>
-  <programme start="20261202140000 +0000" stop="20261202141000 +0000" channel="NextHD.py@SD">
-    <title>Ежедневник на русском языке</title>
-    <desc>Мы ежедневно приносим вам свежие репортажи с мест событий, чтобы вы были в курсе всего, что происходит рядом с вами. Эксклюзивные интервью, яркие моменты местной жизни, культурные мероприятия и спортивные достижения – все это ждет вас в нашем эфире. Россия</desc>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261204213000 +0000" stop="20261204220000 +0000" channel="Unicanal.py@SD">
+    <title>Enlaces</title>
   </programme>
-  <programme start="20261202141000 +0000" stop="20261202141500 +0000" channel="NextHD.py@SD">
-    <title>Погода в Нефтекамске</title>
-    <desc>Узнайте все подробности о погоде в вашем регионе и по всей стране! В нашем прогнозе мы расскажем о текущих погодных условиях, а также поделимся прогнозами на ближайшие дни. Будь то солнечный день, дождливая неделя или снежная метель – мы всегда готовы держать вас в курсе того, какая погода ожидает впереди. Россия</desc>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261202141500 +0000" stop="20261202142500 +0000" channel="NextHD.py@SD">
-    <title>Новости Краснокамского района</title>
-    <desc>Мы ежедневно приносим вам свежие репортажи с мест событий, чтобы вы были в курсе всего, что происходит рядом с вами. Эксклюзивные интервью, яркие моменты местной жизни, культурные мероприятия и спортивные достижения – все это ждет вас в нашем эфире. Россия</desc>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261202142500 +0000" stop="20261202152500 +0000" channel="NextHD.py@SD">
-    <title>Врач от Бога. Святитель Лука Крымский</title>
-    <desc>Этого святого считают своим жители нескольких десятков регионов нашей страны. Профессор медицины, выдающийся хирург, архиепископ Лука Крымский оставил свой след почти в 20-ти городах и селах только России. Это первый фильм, который вобрал в себя всю грандиозную биографию святого: мы побываем в местах его служения, расскажем уникальные истории исцеления людей, побываем в местах ссылки святого, где</desc>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261202152500 +0000" stop="20261202160000 +0000" channel="NextHD.py@SD">
-    <title>Мультфильмы</title>
-    <desc>Мультгерои приглашают детей в увлекательные приключения, наполненные радостью и волшебством. А для взрослых – это возможность вновь ощутить радость, следуя за героями в их захватывающих приключениях и головокружительных трюках</desc>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261202160000 +0000" stop="20261202161000 +0000" channel="NextHD.py@SD">
-    <title>Ежедневник на русском языке</title>
-    <desc>Мы ежедневно приносим вам свежие репортажи с мест событий, чтобы вы были в курсе всего, что происходит рядом с вами. Эксклюзивные интервью, яркие моменты местной жизни, культурные мероприятия и спортивные достижения – все это ждет вас в нашем эфире. Россия</desc>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261202161000 +0000" stop="20261202161400 +0000" channel="NextHD.py@SD">
-    <title>Погода в Нефтекамске</title>
-    <desc>Узнайте все подробности о погоде в вашем регионе и по всей стране! В нашем прогнозе мы расскажем о текущих погодных условиях, а также поделимся прогнозами на ближайшие дни. Будь то солнечный день, дождливая неделя или снежная метель – мы всегда готовы держать вас в курсе того, какая погода ожидает впереди. Россия</desc>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261202161400 +0000" stop="20261202162400 +0000" channel="NextHD.py@SD">
-    <title>Новости Краснокамского района</title>
-    <desc>Мы ежедневно приносим вам свежие репортажи с мест событий, чтобы вы были в курсе всего, что происходит рядом с вами. Эксклюзивные интервью, яркие моменты местной жизни, культурные мероприятия и спортивные достижения – все это ждет вас в нашем эфире. Россия</desc>
-    <date>20261202</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261204220000 +0000" stop="20261204233000 +0000" channel="Unicanal.py@SD">
+    <title>Noticiero central</title>
   </programme>
   <programme start="20261202162400 +0000" stop="20261202170000 +0000" channel="NextHD.py@SD">
     <title>д/с Люди РФ</title>
