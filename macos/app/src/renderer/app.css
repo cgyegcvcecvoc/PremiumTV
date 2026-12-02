@@ -1031,7 +1031,16 @@ code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 11.5px
 /* Cheaper clicking around: off-screen cards skip layout/paint until near the
    viewport, and hover no longer lifts cards (transform + shadow repaints were
    a visible stutter on long grids). Border/background still mark the hover. */
-.card, .guide-row, .event-card { content-visibility: auto; contain-intrinsic-size: auto 140px; }
+/* 1.1.34: `contain-intrinsic-size` is an inner size, so the browser adds each
+   card's padding and border to it. One 140px value therefore described none
+   of these three layouts: a card is 122-146px tall (96-120px inside its 12px
+   padding), a guide row 87px (61px, or 72px with the live progress bar), and
+   an event card's 130px minimum is 104px of content. */
+.card { content-visibility: auto; contain-intrinsic-size: auto 108px; }
+.guide-row { content-visibility: auto; contain-intrinsic-size: auto 61px; }
+.guide-row.has-now { contain-intrinsic-size: auto 72px; }
+/* Event grids are short: skipping their paint saves little and the cards vary
+   with the fixture, so they stay uncontained. */
 .card:hover { transform: none; box-shadow: none; }
 @media (prefers-reduced-motion: reduce) {
   .card, .guide-row, .btn, .tab, .cat { transition: none; }

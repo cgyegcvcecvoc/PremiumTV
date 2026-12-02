@@ -734,7 +734,7 @@
     const fragment = document.createDocumentFragment();
     for (const row of rows) {
       const item = document.createElement('div');
-      item.className = 'guide-row';
+      item.className = row.current ? 'guide-row has-now' : 'guide-row';
       item.tabIndex = 0;
       item.setAttribute('role', 'button');
 

@@ -2259,6 +2259,13 @@ html.christmas body {
 .guide-channel.has-now {
   contain-intrinsic-size: auto 78px;
 }
+/* Between 681 and 1200px the category card keeps 17px padding over its 105px
+   minimum, so its inner height is 69px rather than the desktop 63px. */
+@media (max-width: 1200px) and (min-width: 681px) {
+  .category-card {
+    contain-intrinsic-size: auto 69px;
+  }
+}
 /* The 680px block above shrinks the logo to 105px, the text block to 11px and
    category cards to 15/12 padding with a 100px minimum, so phones need the
    smaller inner sizes or the grid still jumps the other way. */

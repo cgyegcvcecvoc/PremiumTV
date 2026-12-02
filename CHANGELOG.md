@@ -10,6 +10,12 @@ This GitHub file is the short index. The detailed Doc and the append-only [`play
 > [Atom feed](https://cgyegcvcecvoc.github.io/PremiumTV/data/feed.xml) show it.
 > If the site does not show a change, the generator was not re-run.
 
+## 2026-12-02 — Version 1.1.34: Holiday polish
+
+- **The Mac app gets the same steady guide scrolling.** Its renderer still carried one `contain-intrinsic-size: auto 140px` for channel cards, guide rows and event cards; because that property reserves an inner size, a guide row reserved about 166px for roughly 98px of card. Cards now reserve their own content heights — 108px, 61px, and 72px for a guide row with the live progress bar — and event grids, which are short, no longer use `content-visibility` at all.
+- **Web category cards keep their height between 681 and 1200 pixels.** That breakpoint adds 17px padding over the 105px minimum, so the inner estimate is 69px there, not the 63px desktop value.
+- **Everything from 1.1.33 is included.** The loading bar shows its stages on every refresh, web channel and category cards reserve their real heights, web guide rows count the live progress bar, and Android reads the calendar once per loading screen.
+
 ## 2026-12-02 — Version 1.1.33: Holiday polish
 
 - **The web loading bar works on every library load again.** 1.1.32 hid `#library-progress` after the first successful load and never un-hid it, so every later Refresh — the toolbar button, the retry card and the live-events refresh — advanced a bar nobody could see. It also hid the element in the same frame as the 100% update, so the completion stage never painted. `progress()` now reveals the bar, and `finishProgress()` holds 100% for 420 ms (the 250 ms transition plus a buffer) before hiding it; a failed load still abandons it without claiming completion.

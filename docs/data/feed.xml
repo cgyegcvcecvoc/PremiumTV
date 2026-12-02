@@ -7,6 +7,13 @@
   <updated>2026-12-02T12:00:00Z</updated>
   <subtitle>Every change recorded in the PremiumTV repository: playlist fixes, app releases, and site updates.</subtitle>
   <entry>
+    <title>Version 1.1.34: Holiday polish</title>
+    <id>urn:premiumtv1:changelog:2026-12-02:version-1-1-34-holiday-polish</id>
+    <link href="https://github.com/cgyegcvcecvoc/PremiumTV/blob/main/CHANGELOG.md"/>
+    <updated>2026-12-02T12:00:00Z</updated>
+    <summary>**The Mac app gets the same steady guide scrolling.** Its renderer still carried one `contain-intrinsic-size: auto 140px` for channel cards, guide rows and event cards; because that property reserves an inner size, a guide row reserved about 166px for roughly 98px of card. Cards now reserve their own content heights — 108px, 61px, and 72px for a guide row with the live progress bar — and event grids, which are short, no longer use `content-visibility` at all. **Web category cards keep their height between 681 and 1200 pixels.** That breakpoint adds 17px padding over the 105px minimum, so the i</summary>
+  </entry>
+  <entry>
     <title>Version 1.1.33: Holiday polish</title>
     <id>urn:premiumtv1:changelog:2026-12-02:version-1-1-33-holiday-polish</id>
     <link href="https://github.com/cgyegcvcecvoc/PremiumTV/blob/main/CHANGELOG.md"/>
