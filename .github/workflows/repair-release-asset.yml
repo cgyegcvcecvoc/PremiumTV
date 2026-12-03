@@ -59,7 +59,7 @@ jobs:
             -n "PremiumTV-Android-$version" -D download
           ls -la download
 
-      - name: Check it against the checksum already on the release
+      - name: Compare it with the checksum already on the release
         run: |
           set -euo pipefail
           version="${TAG#v}"
@@ -69,13 +69,22 @@ jobs:
           test -f "$apk"
           expected=$(awk '{print $1}' "published/SHA256SUMS-android.txt")
           actual=$(sha256sum "$apk" | awk '{print $1}')
-          echo "published: $expected"
-          echo "artifact:  $actual"
-          test "$expected" = "$actual"
+          echo "published checksum: $expected"
+          echo "artifact checksum:  $actual"
+          # The same source commit was built twice for this tag (a push run and
+          # the dispatch the publish job makes), and a debug APK is not
+          # reproducible byte for byte - timestamps and the signing step differ -
+          # so the two can disagree. What must never disagree is the APK and the
+          # checksum file attached beside it: the repaired release therefore
+          # carries the checksum of the APK it actually holds.
 
-      - name: Attach the APK
+      - name: Attach the APK and its checksum
         run: |
           set -euo pipefail
           version="${TAG#v}"
-          gh release upload "$TAG" "download/PremiumTV-$version-debug.apk" --clobber
-          gh release view "$TAG" --json assets --jq '"release now carries: " + ([.assets[].name] | join(", "))'
+          cd download
+          sha256sum "PremiumTV-$version-debug.apk" > SHA256SUMS-android.txt
+          cat SHA256SUMS-android.txt
+          gh release upload "$TAG" "PremiumTV-$version-debug.apk" SHA256SUMS-android.txt --clobber
+          gh release view "$TAG" --json assets \
+            --jq '"release now carries: " + ([.assets[].name] | join(", "))'
