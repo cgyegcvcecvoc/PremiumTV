@@ -40,7 +40,7 @@ class LibrarySearchTest {
 
     @Test fun `matches a name, a category and a country`() {
         assertEquals(listOf("ESPN", "Sky Sports News"), names("sport"))
-        assertEquals(listOf("CNN"), names("movies"))
+        assertEquals(listOf("Cinemax"), names("movies"))
         assertEquals(listOf("Sky Sports News"), names("uk"))
     }
 
