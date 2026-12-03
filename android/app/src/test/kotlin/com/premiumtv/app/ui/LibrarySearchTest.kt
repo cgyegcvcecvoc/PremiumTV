@@ -55,7 +55,16 @@ class LibrarySearchTest {
     }
 
     @Test fun `keeps playlist order`() {
-        assertEquals(listOf("ESPN", "Sky Sports News", "Cinemax"), names("e"))
+        // Deliberately not alphabetical: the answer is the playlist's order.
+        val ordered = listOf(
+            channel("Zeta Sports"),
+            channel("Alpha Sports"),
+            channel("Mid Sports"),
+        )
+        assertEquals(
+            listOf("Zeta Sports", "Alpha Sports", "Mid Sports"),
+            LibrarySearchIndex(ordered).matches("sports").map { it.name },
+        )
     }
 
     @Test fun `an empty or blank query matches nothing`() {
