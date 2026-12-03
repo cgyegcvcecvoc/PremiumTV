@@ -82,16 +82,16 @@ jobs:
         run: |
           set -uo pipefail
           version="${TAG#v}"
-          cd download
-          sha256sum "PremiumTV-$version-debug.apk" > SHA256SUMS-android.txt
-          cat SHA256SUMS-android.txt
-          if ! output=$(gh release upload "$TAG" "PremiumTV-$version-debug.apk" \
-               SHA256SUMS-android.txt --clobber 2>&1); then
-            # Annotations are readable from outside the runner, unlike the job
-            # log, so the real error is put where it can be seen.
+          # Not inside download/: gh resolves the repository from the checkout,
+          # and a directory without .git fails that lookup.
+          apk="download/PremiumTV-$version-debug.apk"
+          (cd download && sha256sum "PremiumTV-$version-debug.apk" > SHA256SUMS-android.txt)
+          cat "download/SHA256SUMS-android.txt"
+          output=$(gh release upload "$TAG" --repo "$GITHUB_REPOSITORY" \
+            "$apk" download/SHA256SUMS-android.txt --clobber 2>&1) || {
             first=$(printf '%s' "$output" | tr '\n' ' ' | cut -c1-900)
             echo "::error title=repair-upload::$first"
             exit 1
-          fi
-          gh release view "$TAG" --json assets \
+          }
+          gh release view "$TAG" --repo "$GITHUB_REPOSITORY" --json assets \
             --jq '"release now carries: " + ([.assets[].name] | join(", "))'
