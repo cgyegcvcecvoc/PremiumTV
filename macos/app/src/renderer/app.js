@@ -553,17 +553,43 @@
     if (ui.category === RECENT_CATEGORY) return personal.resolve(recentKeys, all);
     if (ui.category === FAVORITE_CATEGORY) return personal.resolve(favoriteKeys, all);
     const channels = ui.category === LOCAL_CATEGORY ? localChannels() : all;
-    const query = ui.query.trim().toLowerCase();
+    const needle = foldedQuery();
     const filtered = channels.filter((channel) => {
       if (ui.category && ui.category !== LOCAL_CATEGORY && channel.group !== ui.category) return false;
-      if (!query) return true;
-      return (
-        channel.name.toLowerCase().includes(query) ||
-        channel.group.toLowerCase().includes(query) ||
-        (channel.country || '').toLowerCase().includes(query)
-      );
+      if (!needle) return true;
+      return channelMatchesQuery(channel, needle);
     });
     return sortedChannels(filtered);
+  }
+
+  /**
+   * 1.1.35: the search field's text, folded once per render instead of once
+   * per channel. `visibleChannels()` also runs from the scroll pager, so the
+   * viewer's phone-sized lineup used to rebuild two lower-case strings for
+   * every channel each time a page loaded.
+   */
+  function foldedQuery() {
+    return ui.query.trim().toLowerCase();
+  }
+
+  /**
+   * One channel's searchable text, folded once and cached for its lifetime.
+   * The newline, not a space, joins the fields: a query can then match inside
+   * one of them but never across the end of one and the start of the next.
+   */
+  const searchableTexts = new WeakMap();
+  function searchableText(channel) {
+    let text = searchableTexts.get(channel);
+    if (text === undefined) {
+      text = `${channel.name}\n${channel.group}\n${channel.country || ''}`.toLowerCase();
+      searchableTexts.set(channel, text);
+    }
+    return text;
+  }
+
+  /** A channel matches when its folded text contains every word of [needle]. */
+  function channelMatchesQuery(channel, needle) {
+    return searchableText(channel).includes(needle);
   }
 
   function channelCard(channel) {
@@ -1021,9 +1047,7 @@
     const programmes = guide.filter((programme) => programme.e > start && programme.s < end);
     if (!programmes.length) return null;
     if (query) {
-      const channelMatches = channel.name.toLowerCase().includes(query) ||
-        channel.group.toLowerCase().includes(query) ||
-        (channel.country || '').toLowerCase().includes(query);
+      const channelMatches = channelMatchesQuery(channel, query);
       const programmeMatches = programmes.some((programme) =>
         programme.t.toLowerCase().includes(query) || (programme.g || '').toLowerCase().includes(query),
       );

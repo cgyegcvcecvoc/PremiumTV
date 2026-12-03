@@ -71,7 +71,10 @@
     localLocating = false;
   let events = [],
     eventIndex = new Map(),
-    programmeIndex = new Map();
+    programmeIndex = new Map(),
+    // 1.1.35: the searchable text of every channel, folded once per library
+    // load instead of once per channel per keystroke (see S.searchIndex).
+    channelSearch = S.searchIndex([]);
   let favorites = P.load(S.storage, P.FAVORITES_KEY),
     recents = P.load(S.storage, P.RECENTS_KEY);
   let dead = health.load(S.storage),
@@ -218,6 +221,7 @@
         guideError: "",
       };
       programmeIndex = new Map();
+      channelSearch = S.searchIndex(channels);
       guidePromise = null;
       bugReport = null;
       recents = P.resolve(recents, channels).map(P.keyFor);
@@ -529,7 +533,7 @@
     if (state.category)
       channels = channels.filter((c) => c.group === state.category);
     if (state.query)
-      channels = channels.filter((c) => S.matches(c, state.query));
+      channels = channels.filter((c) => channelSearch.matches(c, state.query));
     const browsing = !state.category && !state.shelf && !state.query;
     $("channels-heading").textContent =
       state.shelf === "favorites"

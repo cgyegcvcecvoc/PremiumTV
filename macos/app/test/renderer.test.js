@@ -360,3 +360,21 @@ test('1.1.3: HLS playback prefers supported AAC over undecodable AC-3 and recove
   assert.equal(sandbox.window.PremiumPlayer.toggleMute(), true);
   assert.equal(sandbox.window.PremiumPlayer.toggleMute(), false);
 });
+
+test('1.1.35: the channel search folds each channel once, not once per keystroke', () => {
+  const js = fs.readFileSync(path.join(renderer, 'app.js'), 'utf8');
+
+  // The folded text is cached per channel and reused by the filter...
+  assert.match(js, /const searchableTexts = new WeakMap\(\);/);
+  assert.match(js, /function searchableText\(channel\)/);
+  assert.match(js, /function channelMatchesQuery\(channel, needle\)/);
+  assert.match(js, /const needle = foldedQuery\(\);/);
+  assert.match(js, /return channelMatchesQuery\(channel, needle\);/);
+  // ...and the old per-channel, per-keystroke lower-casing is gone.
+  assert.ok(!/const query = ui\.query\.trim\(\)\.toLowerCase\(\);\n    const filtered/.test(js));
+  assert.ok(!/return \(\n\s*channel\.name\.toLowerCase\(\)\.includes\(query\)/.test(js));
+
+  // The same answer, with the fields joined by newlines so a query cannot be
+  // stitched together out of the end of one field and the start of the next.
+  assert.match(js, /`\$\{channel\.name\}\\n\$\{channel\.group\}\\n\$\{channel\.country \|\| ''\}`\.toLowerCase\(\)/);
+});

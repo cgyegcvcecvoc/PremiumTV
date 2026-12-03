@@ -86,17 +86,17 @@ the same data scope and version policy:
 
 | Channel | Version | Library | Release status |
 |---|---|---|---|
-| **Stable release** | **1.1.34** (Android `versionCode 101340000`) | USA lineup + USA guide | Mac guide lists reserve each row's height, web cards hold theirs at every width, and the holiday look runs through 6 January ([notes](release-notes-1.1.34.md)). |
-| Superseded | **1.1.33** (`101330000`), **1.1.32** (`101320000`), **1.1.31** (`101310000`), **1.1.30** (`101300000`), **1.1.29** (`101290000`), **1.1.28** (`101280000`), **1.1.27** (`101270000`), **1.1.26** (`101260000`), **1.1.24** (`101240000`), **1.1.23** (`101230000`), **1.1.22** (`101220000`), **1.1.21** (`101210000`), **1.1.20** (`101200000`), **1.1.19** (`101190000`), **1.1.18** (`101180000`), **1.1.17** (`101170000`), **1.1.16** (`101160000`), **1.1.15** (`101150000`), **1.1.14** (`101140000`), **1.1.12** (`101120000`), **1.1.11** (`101110000`), **1.1.10** (`101100000`), **1.1.7** (`101070000`), **1.1.6** (`101060000`), **1.1.5** (`101050000`), **1.1.4** (`101040000`), **1.1.3** (`101030000`), **1.1.2** (`101020000`), **1.1.1** (`101010000`), **1.1.0** (`101000000`), **1.0.9** (`100090000`) | USA lineup + USA guide | Settings → App updates finds 1.1.34. |
+| **Stable release** | **1.1.35** (Android `versionCode 101350000`) | USA lineup + USA guide | Android, macOS and the web player fold each channel's text once per library load, so typing in the search field no longer rebuilds the whole library per keystroke ([notes](release-notes-1.1.35.md)). |
+| Superseded | **1.1.34** (`101340000`), **1.1.33** (`101330000`), **1.1.32** (`101320000`), **1.1.31** (`101310000`), **1.1.30** (`101300000`), **1.1.29** (`101290000`), **1.1.28** (`101280000`), **1.1.27** (`101270000`), **1.1.26** (`101260000`), **1.1.24** (`101240000`), **1.1.23** (`101230000`), **1.1.22** (`101220000`), **1.1.21** (`101210000`), **1.1.20** (`101200000`), **1.1.19** (`101190000`), **1.1.18** (`101180000`), **1.1.17** (`101170000`), **1.1.16** (`101160000`), **1.1.15** (`101150000`), **1.1.14** (`101140000`), **1.1.12** (`101120000`), **1.1.11** (`101110000`), **1.1.10** (`101100000`), **1.1.7** (`101070000`), **1.1.6** (`101060000`), **1.1.5** (`101050000`), **1.1.4** (`101040000`), **1.1.3** (`101030000`), **1.1.2** (`101020000`), **1.1.1** (`101010000`), **1.1.0** (`101000000`), **1.0.9** (`100090000`) | USA lineup + USA guide | Settings → App updates finds 1.1.35. |
 | Superseded ⚠️ | **1.0.8 V1 Patch** `1.0.8.1` (`100080001`) and **1.0.8** (`100080000`) | USA lineup + USA guide | **Can freeze on black or crash when opening a channel — update now.** These builds show an extreme update popup on launch |
 | Archived stable | 1.0.4 / 1.0.5 / 1.0.6 / 1.0.6.1 / 1.0.7 | USA lineup + USA guide | Older builds warn to update; support for builds below 1.1.19 ends Dec 21, 2026 |
 
-The old **1.1.x Encore preview channel is retired**, and 1.1.34 is the stable
+The old **1.1.x Encore preview channel is retired**, and 1.1.35 is the stable
 release. The deleted preview still shows a **BUILD RETIRED** notice and is
 routed to the [blocked-build page](docs/blocked/index.html). A device still on
 the retired preview must install the current release **by hand once**: the
 preview's name equals a stable release, so the in-app updater cannot see it as
-newer. Android accepts 1.1.34 over the preview (`101340000` > `100010001`) and
+newer. Android accepts 1.1.35 over the preview (`101350000` > `100010001`) and
 the Mac DMG replaces the preview copy; every build from 1.1.0 on updates itself
 normally.
 
@@ -258,7 +258,7 @@ Intel and Apple Silicon.
 | Item | Where |
 |---|---|
 | Project and build docs | [`macos/`](macos/README.md) |
-| Stable target | `1.1.34` — USA lineup; every 1.0.4+ build installs it from Settings → App updates |
+| Stable target | `1.1.35` — USA lineup; every 1.0.4+ build installs it from Settings → App updates |
 | Build workflow | [`.github/workflows/macos-build.yml`](.github/workflows/macos-build.yml) |
 
 The macOS regression suite covers startup data delivery, the cable-style guide
@@ -277,7 +277,7 @@ Google TV, Fire TV stick, tablet and phone.
 | Item | Where |
 |---|---|
 | Project and build docs | [`android/`](android/README.md) |
-| Stable build target | `1.1.34` (`versionCode 101340000`) — USA library |
+| Stable build target | `1.1.35` (`versionCode 101350000`) — USA library |
 | Build workflow | [`.github/workflows/android-build.yml`](.github/workflows/android-build.yml) |
 
 The stable build bundles the USA playlist and guide. Both are built from curated
@@ -329,9 +329,9 @@ published playlist and closes the issue once a feed plays — so a fixed channel
 disappears from the open list without the viewer doing anything. No GitHub
 account, tab or Submit press is involved at any point.
 
-**1.1.34 is the current stable release** (`versionCode 101340000`, USA scope).
+**1.1.35 is the current stable release** (`versionCode 101350000`, USA scope).
 1.0.4 was the last version that needed a manual download: every later build
-upgrades from Settings → App updates, and 1.1.34 installs over 1.0.8, 1.0.8.1
+upgrades from Settings → App updates, and 1.1.35 installs over 1.0.8, 1.0.8.1
 and the retired 1.1.x previews as well. (One exception: an installed 1.0.8.1
 still reads "1.0.9" as another name for itself, so its in-app check can miss
 this release — install the APK by hand; it upgrades in place.) A release is
@@ -480,23 +480,30 @@ Two properties make the shelf safe to hand to a player:
   smaller than three channels keep no file of their own — they stay in the parent playlist,
   where nothing is lost.
 
-### Local channels (Lancaster / Harrisburg, PA)
+### Local channels (Susquehanna Valley, PA)
 
 [`playlists/sources/local-channels.m3u`](playlists/sources/local-channels.m3u) is a curated source for the
-Susquehanna Valley market, so the local stations are published in `PremiumTV.m3u` and
-`playlists/countries/USA.m3u` like any other channel and re-checked on every scrape:
+Lancaster / Harrisburg / Lebanon / York market, with WTXF serving the next market east. Its stations are
+published in `PremiumTV.m3u` and `playlists/countries/USA.m3u` like any other channel and re-checked on
+every scrape:
 
 | Channel | Market | Feed |
 |---|---|---|
-| WGAL 8 (NBC) | Lancaster, PA | public Tubi feed |
-| CBS 21 (WHP) | Harrisburg, PA | public Stirr feed |
-| Fox 29 (WTXF) | Philadelphia, PA | Fox's public FAST feed |
-| NBC 6 (WJAC) | Johnstown, PA | public Stirr feed |
+| WGAL 8 (NBC) | Lancaster, PA | Hearst/Uplynk primary; Local Now backup |
+| CBS 21 (WHP) | Harrisburg, PA | Sinclair live distribution |
+| FOX 43 (WPMT) | York, PA | Tegna One live feed |
+| Fox 29 (WTXF) | Philadelphia, PA (next market east) | Amagi |
 
-WHTM 27 (ABC) and WPMT 43 (Fox) are the market's other stations, but they publish no free 24/7 stream —
-abc27 and fox43 stream newscasts only inside their own sites and apps — so they are not listed. Add a line
-to the file and the next scrape publishes and checks it; a feed that stops answering is dropped
-automatically.
+WGAL's Hearst/Uplynk endpoint is the station feed. Its Local Now backup schedules recent newscasts
+between live hours, so the backup may replay rather than follow a live News 8 broadcast. Tubi has a
+separate [WGAL Very Lancaster 8 listing](https://tubitv.com/live/603917), but that listing is not the
+manifest configured in this M3U and does not by itself establish a continuous live simulcast; see the
+[2026-12-03 source audit](docs/SOURCE-AUDIT-2026-12-03.md).
+
+WHTM 27.1 (ABC) and WITF 33.1 (PBS) remain deliberately absent: ABC27 issues short-lived playback
+tokens, and WITF's live stream is DRM-protected, so neither currently provides a reusable static M3U
+URL (see the notes in the source file). Add a line to the file and the next scrape publishes and checks
+it; a feed that stops answering is dropped automatically.
 
 Each report compares the newly discovered links with the previous all-links playlist and records added/removed counts. A failed source refresh or a link-check run below the minimum working ratio is recorded, but does not replace the last good `PremiumTV.m3u`.
 
@@ -563,13 +570,13 @@ of them (`playlists/checks/EPG-CHECK.md`), the merge matches them to playlist ch
 display name — fanning a schedule out to same-country backup feeds of one station — and the merged
 guide is the only one advertised to players, so no player ever downloads the raw upstream files.
 
-**Local stations are treated conservatively.** The curated Lancaster/Harrisburg/Johnstown/Philadelphia
+**Local stations are treated conservatively.** The curated Susquehanna Valley and nearby Philadelphia
 feeds are in the USA playlist and are link-checked with the rest. A generic national `NBC.us` guide
-is not copied onto WGAL and WJAC just because they share a network; the source must identify the
-local affiliate or have a unique station-name match. When no public station-level listing is
-available, the channel remains in the M3U and XMLTV channel catalogue but correctly has no fabricated
-programme data. See [`playlists/sources/local-channels.m3u`](playlists/sources/local-channels.m3u) and
-the per-country build table in [`playlists/checks/EPG-BUILD.md`](playlists/checks/EPG-BUILD.md).
+is not copied onto WGAL just because it shares a network; the source must identify the local affiliate
+or have a unique station-name match. When no public station-level listing is available, the channel
+remains in the M3U and XMLTV channel catalogue but correctly has no fabricated programme data. See
+[`playlists/sources/local-channels.m3u`](playlists/sources/local-channels.m3u) and the per-country build
+table in [`playlists/checks/EPG-BUILD.md`](playlists/checks/EPG-BUILD.md).
 
 When upstream EPG feeds are temporarily unreachable, the builder keeps the last good all-library
 XMLTV in place and may reuse a successfully published, previously verified guide for country outputs
@@ -943,7 +950,7 @@ Playlist sources are configured in [`sources.json`](sources.json). Active M3U/W3
 
 | Source | Format | Integration |
 |---|---|---|
-| [`local-channels`](playlists/sources/local-channels.m3u) | M3U | Curated local channels for the Lancaster / Harrisburg / Lebanon / York market (`WGAL 8`, `CBS 21 (WHP)`, `Fox 29 (WTXF)`, `NBC 6 (WJAC)`); enabled and re-checked on every scrape. |
+| [`local-channels`](playlists/sources/local-channels.m3u) | M3U | Curated local channels for the Lancaster / Harrisburg / Lebanon / York market (`WGAL 8`, `CBS 21 (WHP)`, `FOX 43 (WPMT)`, `Fox 29 (WTXF)`; WTXF is the next market east); enabled and re-checked on every scrape. |
 | [`ae-networks`](playlists/sources/ae-networks.m3u) | M3U | Curated A&E and A+E Networks linear & FAST M3U8 streams (`A&E`, `A&E Crime 360`, `The First 48`, `Storage Wars`, `Cold Case Files`, `60 Days In`, `Hoarders`, `Intervention`, `Dog the Bounty Hunter`, `Duck Dynasty`, `Home.Made.Nation`, `Crime + Investigation`, etc.); enabled. |
 | [aria](https://github.com/aria-tv/aria/blob/main/aria.m3u) | M3U | Direct raw playlist; enabled. |
 | [doms9/iptv](https://github.com/doms9/iptv) | M3U8 | `M3U8/TV.m3u8`; enabled. |

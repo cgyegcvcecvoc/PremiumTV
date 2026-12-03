@@ -521,19 +521,12 @@ private fun CategoriesScreen(
     BackHandler(enabled = backEnabled) { handleBack() }
 
     // Search is library-wide: a remote's on-screen keyboard is painful enough
-    // without having to be in the right category first.
-    val matches = remember(library.channels, trimmed) {
-        if (trimmed.isEmpty()) {
-            null
-        } else {
-            val needle = trimmed.lowercase()
-            library.channels.filter { channel ->
-                channel.name.lowercase().contains(needle) ||
-                    channel.group.lowercase().contains(needle) ||
-                    channel.country.lowercase().contains(needle) ||
-                    channel.chno == trimmed
-            }
-        }
+    // without having to be in the right category first. The lower-cased text of
+    // every channel is built once with the library (LibrarySearch.kt), not three
+    // strings per channel on every keystroke.
+    val searchIndex = remember(library.channels) { LibrarySearchIndex(library.channels) }
+    val matches = remember(searchIndex, trimmed) {
+        if (trimmed.isEmpty()) null else searchIndex.matches(trimmed)
     }
 
     Column(
