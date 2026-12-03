@@ -1,6 +1,6 @@
 # Playlist and guide verification
 
-- **Generated:** 2026-12-03T20:54:34+00:00 UTC
+- **Generated:** 2026-12-03T12:58:52+00:00 UTC
 - **Playlists checked:** 180 (39710 entries)
 - **Playlists with problems:** 0
 - **Playlists with guide-coverage notes:** 80
@@ -13,9 +13,9 @@
 
 | Playlist | Entries | Groups in use | Out of order | Groups to normalise | Header guides | Dead links | EPG ids declared | EPG ids with listings |
 |---|---:|---|---:|---:|---:|---:|---:|---:|
-| `playlists/PremiumTV.m3u` | 17759 | Sports, Lifestyle, Fox Channels, CBS, NBC, NBC Sports Channels, Cartoons, PBS, Game Shows, International, Music, News, Movies, Entertainment, Religious, United States, Documentary, Europe, Kids, Asia, Series, South America, United Kingdom, Canada, North America, Beachcam, Australia, India, A&E Networks, Education, Culture, Legislative, Comedy, Business, Backup, Classic TV, Andalucía, Fast Tubi, Au, Family, Africa, C. Valenciana, Cataluña, Musicales, Aria Web Channels, UK, Nz, Int. América, Weather, Indian Bangla, DLTV, Int. Europa, País Vasco, Canarias, Galicia, Pakistani, Crime, Infantiles, Religiosos, C. de Madrid, Int. Otros, Generalistas, Tv Celebrities, Cantabria, Castilla-La Mancha, Tv Paranormal, 100 ou Mais, Animals, Animals & Nature, En Español, Extremadura, Global TV, Int. Asia, Int. África, Online TV, R. de Murcia, Relax, Romance, Rádios, Animals + Nature, Bonaire, C. Foral de Navarra, Crime Drama, Drama, Educational, Eventuales, Illes Balears, Review, Sci-Fi, Westerns, Adelaide, Art, Bowling, Card Games, Castilla y León, Democratic Republic of the Congo, Environment, Gaming & Tech, La Rioja, Melbourne, Oceania, Paranormal, Sydney, Tv Shows, Other, Other Backups, Europe Backups, Backup Backups, United Kingdom Backups, Au Backups, International Backups | 0 | 0 | 3 | 0 | 13991/13991 (100.0%) | 3102 (22.2%) |
+| `playlists/PremiumTV.m3u` | 17759 | Sports, Lifestyle, Fox Channels, CBS, NBC, NBC Sports Channels, Cartoons, PBS, Game Shows, International, Music, News, Movies, Entertainment, Religious, United States, Documentary, Europe, Kids, Asia, Series, South America, United Kingdom, Canada, North America, Beachcam, Australia, India, A&E Networks, Education, Culture, Legislative, Comedy, Business, Backup, Classic TV, Andalucía, Fast Tubi, Au, Family, Africa, C. Valenciana, Cataluña, Musicales, Aria Web Channels, UK, Nz, Int. América, Weather, Indian Bangla, DLTV, Int. Europa, País Vasco, Canarias, Galicia, Pakistani, Crime, Infantiles, Religiosos, C. de Madrid, Int. Otros, Generalistas, Tv Celebrities, Cantabria, Castilla-La Mancha, Tv Paranormal, 100 ou Mais, Animals, Animals & Nature, En Español, Extremadura, Global TV, Int. Asia, Int. África, Online TV, R. de Murcia, Relax, Romance, Rádios, Animals + Nature, Bonaire, C. Foral de Navarra, Crime Drama, Drama, Educational, Eventuales, Illes Balears, Review, Sci-Fi, Westerns, Adelaide, Art, Bowling, Card Games, Castilla y León, Democratic Republic of the Congo, Environment, Gaming & Tech, La Rioja, Melbourne, Oceania, Paranormal, Sydney, Tv Shows, Other, Other Backups, Europe Backups, Backup Backups, United Kingdom Backups, Au Backups, International Backups | 0 | 0 | 3 | 0 | 13991/13991 (100.0%) | 3100 (22.2%) |
 | `playlists/AE_Channels.m3u` | 204 | A&E Networks | 0 | 0 | 3 | 0 | 124/124 (100.0%) | 60 (48.4%) |
-| `playlists/Priority_Channels.m3u` | 18 | Sports, Cartoons, Kids, Backup, International, MeTV | 0 | 0 | 3 | 0 | 12/15 (80.0%) | 7 (46.7%) |
+| `playlists/Priority_Channels.m3u` | 18 | Sports, Cartoons, Kids, Backup, International, MeTV | 0 | 0 | 3 | 0 | 15/15 (100.0%) | 9 (60.0%) |
 | `playlists/countries/Afghanistan.m3u` | 11 | International, Education, Entertainment, Movies, Music, News, Religious | 0 | 0 | 1 | 0 | 11/11 (100.0%) | 0 (0.0%) |
 | `playlists/countries/Albania.m3u` | 24 | International, News, Europe, Kids, Movies, Music | 0 | 0 | 1 | 0 | 23/23 (100.0%) | 3 (13.0%) |
 | `playlists/countries/Algeria.m3u` | 4 | Africa, Kids, News, Religious | 0 | 0 | 1 | 0 | 4/4 (100.0%) | 0 (0.0%) |
@@ -23,7 +23,7 @@
 | `playlists/countries/Angola.m3u` | 2 | Music, Religious | 0 | 0 | 1 | 0 | 2/2 (100.0%) | 0 (0.0%) |
 | `playlists/countries/Antigua_and_Barbuda.m3u` | 1 | International | 0 | 0 | 1 | 0 | 1/1 (100.0%) | 0 (0.0%) |
 | `playlists/countries/Arab_World.m3u` | 14 | International, Entertainment, Kids, Movies | 0 | 0 | 1 | 0 | 14/14 (100.0%) | 0 (0.0%) |
-| `playlists/countries/Argentina.m3u` | 166 | Sports, Lifestyle, Cartoons, South America, International, Music, News, Entertainment, Kids, Religious, Culture, Movies, Classic TV, Education | 0 | 0 | 1 | 0 | 158/158 (100.0%) | 3 (1.9%) |
+| `playlists/countries/Argentina.m3u` | 166 | Sports, Lifestyle, Cartoons, South America, International, Music, News, Entertainment, Kids, Religious, Culture, Movies, Classic TV, Education | 0 | 0 | 1 | 0 | 158/158 (100.0%) | 1 (0.6%) |
 | `playlists/countries/Armenia.m3u` | 6 | Sports, International, Asia, News | 0 | 0 | 1 | 0 | 5/5 (100.0%) | 2 (40.0%) |
 | `playlists/countries/Aruba.m3u` | 9 | Lifestyle, Music, International, Culture | 0 | 0 | 1 | 0 | 9/9 (100.0%) | 0 (0.0%) |
 | `playlists/countries/Australia.m3u` | 202 | Sports, Lifestyle, Cartoons, Australia, News, Music, Documentary, Movies, Kids, Religious, Weather, Adelaide, Business, Entertainment, International | 0 | 0 | 1 | 0 | 194/194 (100.0%) | 17 (8.8%) |
