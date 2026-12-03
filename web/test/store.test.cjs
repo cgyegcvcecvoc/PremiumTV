@@ -18,6 +18,31 @@ test("search normalizes accents and matches name, country, category and number",
   assert.equal(store.matches(channel, "movies classics"), true);
   assert.equal(store.matches(channel, "weather"), false);
 });
+test("the search index answers exactly what matches() answers", () => {
+  // 1.1.35: the browser folds each channel's text once per library load
+  // instead of once per channel per keystroke. The answers must not change.
+  const channels = [
+    { id: "a", name: "☆ Cinéma Classics", country: "FR", group: "Movies", chno: "42" },
+    { id: "b", name: "Sky Sports News", country: "UK", group: "Sports", chno: "12" },
+    { id: "c", name: "CNN", country: "US", group: "News", chno: "21" },
+  ];
+  const index = store.searchIndex(channels);
+  for (const query of ["cinema", "cinema fr 42", "sports", "news", "12", "weather", "  CNN  "]) {
+    assert.deepEqual(
+      index.find(query).map((channel) => channel.id),
+      channels.filter((channel) => store.matches(channel, query)).map((channel) => channel.id),
+      query,
+    );
+    for (const channel of channels) {
+      assert.equal(index.matches(channel, query), store.matches(channel, query), query);
+    }
+  }
+  // An empty query matches nothing, exactly as the renderer's filter did.
+  assert.deepEqual(index.find(""), []);
+  assert.deepEqual(index.find("   "), []);
+  assert.equal(index.matches(channels[0], ""), false);
+  assert.deepEqual(store.searchIndex([]).find("news"), []);
+});
 test("sorting never mutates the published library", () => {
   const channels = [
     { name: "Z", chno: "1" },

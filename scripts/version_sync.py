@@ -35,8 +35,8 @@ import sys
 from pathlib import Path
 
 # The app release and the static download-site copy are checked separately.
-PUBLISHED_VERSION = "1.1.34"
-SITE_VERSION = "1.1.34"
+PUBLISHED_VERSION = "1.1.35"
+SITE_VERSION = "1.1.35"
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
@@ -252,7 +252,13 @@ def check() -> list[str]:
     problems.extend(stable_release_claim_problems(_read(readme_path), published))
     _require_text(
         problems, ROOT / "android" / "README.md",
-        [f"**{version}**", f"`{code}`"],
+        # 1.1.34's Android README still called the shipped bundle a "1.1.6 build
+        # target", so the page told a reader the app was seven minor versions
+        # behind even though every machine-read surface was current. Pin the two
+        # sentences a person actually reads.
+        [f"**{version}**", f"`{code}`",
+         f"**{version} build target (default)**",
+         f"The {version} build opens on categories"],
         "Android README build target",
     )
     _require_text(

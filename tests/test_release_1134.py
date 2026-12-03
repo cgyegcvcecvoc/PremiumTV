@@ -9,7 +9,6 @@ grows but the minimum height does not.
 
 from __future__ import annotations
 
-import json
 import subprocess
 import sys
 import unittest
@@ -22,10 +21,6 @@ def text(rel: str) -> str:
     return (ROOT / rel).read_text(encoding="utf-8")
 
 
-def notice_rules():
-    return {rule["id"]: rule for rule in json.loads(text("app-update-notice.json"))["rules"]}
-
-
 class Release1134Tests(unittest.TestCase):
     def test_the_release_is_synced_across_every_surface(self):
         sys.path.insert(0, str(ROOT / "scripts"))
@@ -33,6 +28,8 @@ class Release1134Tests(unittest.TestCase):
         import version_sync  # noqa: E402
 
         self.assertEqual(release_version.android_version_code("1.1.34"), 101_340_000)
+        # The current-version surfaces moved to 1.1.35 and are pinned by
+        # test_release_1135.py; these invariants need no edit at the next cut.
         self.assertEqual(version_sync.PUBLISHED_VERSION, release_version.current_version())
         self.assertEqual(version_sync.SITE_VERSION, release_version.current_version())
         self.assertEqual(version_sync.check(), [])
@@ -50,27 +47,8 @@ class Release1134Tests(unittest.TestCase):
         )
         self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
 
-    def test_the_update_notice_moves_one_release_behind(self):
-        sys.path.insert(0, str(ROOT / "scripts"))
-        import release_version  # noqa: E402
-
-        sunset = notice_rules()["update-below-newest"]
-        self.assertEqual(sunset["max_version"], "1.1.33")
-        parts = release_version.parse_version(sunset["max_version"])
-        current = release_version.parse_version("1.1.34")
-        # must cover every build below the current release and sit exactly one
-        # patch behind it (a minor/major bump has no single predecessor)
-        self.assertEqual(current[:2], parts[:2])
-        self.assertEqual(current[2] - parts[2], 1)
-        self.assertIn("1.1.34", sunset["surprise"])
-
-    def test_the_public_surfaces_name_the_new_release(self):
-        self.assertIn("**1.1.34** (Android `versionCode 101340000`)", text("README.md"))
-        self.assertIn("## Current stable: 1.1.34", text("docs/README.md"))
-        self.assertIn("Stable 1.1.34 · Holiday polish", text("hub/static/index.html"))
-        self.assertNotIn("v1.1.33/PremiumTV-1.1.34", text("docs/blocked/index.html"))
-        self.assertIn("releases/download/v1.1.34/PremiumTV-1.1.34-debug.apk",
-                      text("docs/blocked/index.html"))
+    # The "one release behind" notice and the current-release surface checks
+    # moved to tests/test_release_1135.py with the 1.1.35 cut.
 
     def test_the_mac_renderer_reserves_each_cards_inner_height(self):
         css = text("macos/app/src/renderer/app.css")

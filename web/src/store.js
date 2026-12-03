@@ -62,8 +62,8 @@
       .toLowerCase()
       .trim();
   }
-  function matches(channel, query) {
-    const text = normalize(
+  function searchableText(channel) {
+    return normalize(
       [
         channel.name,
         channel.group,
@@ -72,10 +72,50 @@
         channel.id,
       ].join(" "),
     );
+  }
+  function matches(channel, query) {
+    const text = searchableText(channel);
     return normalize(query)
       .split(/\s+/)
       .filter(Boolean)
       .every((word) => text.includes(word));
+  }
+  /**
+   * 1.1.35: the same answer as matches(), without folding every channel again
+   * on every keystroke. The old filter normalized all five fields of each
+   * channel per keystroke - about 20,000 string operations per letter on the
+   * published USA line-up, on the thread that also repaints the grid. The text
+   * is now folded once per library load; a keystroke only normalizes the query
+   * once and tests each channel's folded text.
+   */
+  function searchIndex(channels) {
+    const list = Array.isArray(channels) ? channels : [];
+    const text = new Map();
+    for (const channel of list) {
+      if (channel && !text.has(channel)) text.set(channel, searchableText(channel));
+    }
+    const wordsOf = (query) =>
+      normalize(query)
+        .split(/\s+/)
+        .filter(Boolean);
+    return {
+      /** True when [channel] matches every word of [query]. */
+      matches(channel, query) {
+        const words = wordsOf(query);
+        if (!words.length) return false;
+        const hay = text.get(channel);
+        return hay !== undefined && words.every((word) => hay.includes(word));
+      },
+      /** The channels of the indexed list that match [query], in its order. */
+      find(query) {
+        const words = wordsOf(query);
+        if (!words.length) return [];
+        return list.filter((channel) => {
+          const hay = text.get(channel);
+          return hay !== undefined && words.every((word) => hay.includes(word));
+        });
+      },
+    };
   }
   function sortChannels(channels, order) {
     const result = channels.slice();
@@ -178,6 +218,7 @@
     write,
     normalize,
     matches,
+    searchIndex,
     sortChannels,
     sortGroups,
     positions,

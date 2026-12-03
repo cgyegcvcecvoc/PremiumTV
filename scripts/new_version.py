@@ -188,6 +188,13 @@ def update_readmes(old: str, version: str) -> list[str]:
          f"-PpremiumTvVersion={version} -PpremiumTvVersionCode={code}"),
         (f"manual builds default to `{old}`", f"manual builds default to `{version}`"),
         (f"(Android code {old_code})", f"(Android code {code})"),
+        # The Android README's two prose surfaces: the build-target row and the
+        # sentence above the table. Both went stale at 1.1.7 (they still said
+        # 1.1.6 at 1.1.34) because nothing rewrote them, so version_sync now
+        # checks them and this rewrites them.
+        (f"**{old} build target (default)**", f"**{version} build target (default)**"),
+        (f"The {old} build opens on categories",
+         f"The {version} build opens on categories"),
     ]
     for needle, replacement in replacements:
         if needle in text:
