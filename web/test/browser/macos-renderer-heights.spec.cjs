@@ -4,25 +4,28 @@ const path = require("node:path");
 const { test, expect } = require("@playwright/test");
 
 /*
- * The macOS renderer's tests can only check that app.css still says
- * `contain-intrinsic-size: auto 108px`; they cannot tell whether 108px still
- * describes the card the renderer builds. This boots the real renderer - its
- * own index.html, app.css and app.js - behind a small bridge stub and compares
- * the height each off-screen card or guide row reserves with the height it
- * takes once its contents are rendered.
+ * tests/test_release_1134.py can only assert that app.css still says
+ * `contain-intrinsic-size: auto 108px`; nothing there can tell whether 108px
+ * still describes the card the renderer builds. This boots the real renderer -
+ * its own index.html, app.css and app.js - behind a small bridge stub and
+ * compares the height each off-screen card or guide row reserves with the
+ * height it takes once its contents are rendered.
  *
  * 108/61/72 are inner estimates, so 12px padding and a 1px border reserve
  * 134/87/98. The app has already laid its cards out, and `auto` has remembered
  * their real height by now, so each probe clones the renderer's own node into an
  * off-screen host: a fresh clone has no remembered size and its first rect has
  * to come from the estimate, exactly like a card the viewer has not scrolled to.
+ *
+ * The numbers are a Chromium contract - the app ships in Electron - so the
+ * phone projects, WebKit's included, skip this spec.
  */
 
 // The padding and border `contain-intrinsic-size` does not include.
 const BOX = 26;
 // Rendered heights land 3-4px short of the estimates here (131/134, 83/87,
-// 94/98), so this leaves room for font-metric drift while a changed estimate,
-// which moves the gap by at least 10px, still fails.
+// 94/98). The exact check above owns the estimates; this one absorbs font and
+// line-height drift, with 2px to spare.
 const TOLERANCE = 6;
 
 const RENDERER = path.join(__dirname, "../../../macos/app/src/renderer");
