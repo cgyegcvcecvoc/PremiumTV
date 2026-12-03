@@ -85,9 +85,12 @@ jobs:
           cd download
           sha256sum "PremiumTV-$version-debug.apk" > SHA256SUMS-android.txt
           cat SHA256SUMS-android.txt
-          if ! gh release upload "$TAG" "PremiumTV-$version-debug.apk" \
-               SHA256SUMS-android.txt --clobber 2>&1 | tee upload.log; then
-            echo "::error::upload failed"
+          if ! output=$(gh release upload "$TAG" "PremiumTV-$version-debug.apk" \
+               SHA256SUMS-android.txt --clobber 2>&1); then
+            # Annotations are readable from outside the runner, unlike the job
+            # log, so the real error is put where it can be seen.
+            first=$(printf '%s' "$output" | tr '\n' ' ' | cut -c1-900)
+            echo "::error title=repair-upload::$first"
             exit 1
           fi
           gh release view "$TAG" --json assets \
