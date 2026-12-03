@@ -1,0 +1,81 @@
+name: Repair a release's Android asset
+
+# One-off recovery for a release whose APK never made it onto its release page.
+#
+# 1.1.35 was published normally, and its Android build compiled, passed the
+# emulator smoke gate and uploaded its artifact - but the last step,
+# `gh release upload`, attached only the two small text files and failed on the
+# 21 MB APK (the two files are on the release with that run's timestamp; the
+# APK is not). A failed workflow run cannot be re-run (its workflow file is not
+# dispatchable), and the exact-SHA gate in android-build.yml deliberately
+# refuses to attach a later build's APK to an existing tag, so the gap is
+# repaired here instead: this workflow downloads the artifact from the run that
+# built it, checks it against the SHA-256 file already on the release, and
+# attaches it.
+#
+# It never compiles anything and never replaces a working asset: every upload is
+# guarded by the checksum published beside it.
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Release tag to repair (for example v1.1.35)"
+        type: string
+        required: true
+      run_id:
+        description: "Actions run whose PremiumTV-Android-<version> artifact to attach"
+        type: string
+        required: true
+  push:
+    branches:
+      - "**"
+    paths:
+      - ".github/workflows/repair-release-asset.yml"
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency:
+  group: repair-release-asset
+  cancel-in-progress: false
+
+jobs:
+  repair:
+    name: Attach the built APK
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      GH_TOKEN: ${{ github.token }}
+      TAG: ${{ inputs.tag || 'v1.1.35' }}
+      RUN_ID: ${{ inputs.run_id || '47222560971' }}
+    steps:
+      - name: Download the built artifact
+        run: |
+          set -euo pipefail
+          version="${TAG#v}"
+          gh run download "$RUN_ID" --repo "$GITHUB_REPOSITORY" \
+            -n "PremiumTV-Android-$version" -D download
+          ls -la download
+
+      - name: Check it against the checksum already on the release
+        run: |
+          set -euo pipefail
+          version="${TAG#v}"
+          gh release download "$TAG" --repo "$GITHUB_REPOSITORY" \
+            -p SHA256SUMS-android.txt -D published --clobber
+          apk="download/PremiumTV-$version-debug.apk"
+          test -f "$apk"
+          expected=$(awk '{print $1}' "published/SHA256SUMS-android.txt")
+          actual=$(sha256sum "$apk" | awk '{print $1}')
+          echo "published: $expected"
+          echo "artifact:  $actual"
+          test "$expected" = "$actual"
+
+      - name: Attach the APK
+        run: |
+          set -euo pipefail
+          version="${TAG#v}"
+          gh release upload "$TAG" "download/PremiumTV-$version-debug.apk" --clobber
+          gh release view "$TAG" --json assets --jq '"release now carries: " + ([.assets[].name] | join(", "))'
