@@ -80,11 +80,15 @@ jobs:
 
       - name: Attach the APK and its checksum
         run: |
-          set -euo pipefail
+          set -uo pipefail
           version="${TAG#v}"
           cd download
           sha256sum "PremiumTV-$version-debug.apk" > SHA256SUMS-android.txt
           cat SHA256SUMS-android.txt
-          gh release upload "$TAG" "PremiumTV-$version-debug.apk" SHA256SUMS-android.txt --clobber
+          if ! gh release upload "$TAG" "PremiumTV-$version-debug.apk" \
+               SHA256SUMS-android.txt --clobber 2>&1 | tee upload.log; then
+            echo "::error::upload failed"
+            exit 1
+          fi
           gh release view "$TAG" --json assets \
             --jq '"release now carries: " + ([.assets[].name] | join(", "))'
