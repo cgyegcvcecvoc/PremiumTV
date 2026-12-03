@@ -1,0 +1,208 @@
+"use strict";
+const fs = require("node:fs");
+const path = require("node:path");
+const { test, expect } = require("@playwright/test");
+
+/*
+ * The macOS renderer's tests can only check that app.css still says
+ * `contain-intrinsic-size: auto 108px`; they cannot tell whether 108px still
+ * describes the card the renderer builds. This boots the real renderer - its
+ * own index.html, app.css and app.js - behind a small bridge stub and compares
+ * the height each off-screen card or guide row reserves with the height it
+ * takes once its contents are rendered.
+ *
+ * 108/61/72 are inner estimates, so 12px padding and a 1px border reserve
+ * 134/87/98. The app has already laid its cards out, and `auto` has remembered
+ * their real height by now, so each probe clones the renderer's own node into an
+ * off-screen host: a fresh clone has no remembered size and its first rect has
+ * to come from the estimate, exactly like a card the viewer has not scrolled to.
+ */
+
+const RENDERER = path.join(__dirname, "../../../macos/app/src/renderer");
+const ORIGIN = "http://premiumtv.test";
+// Long enough that a card name fills its two-line clamp and a guide row wraps.
+const LONG_TITLE =
+  "International News and Current Affairs from the Worldwide Bureau, with reports from every region and a full round-up of the day's events";
+
+const CARD = {
+  name: "channel card",
+  selector: "#channels-grid .card:has(.card-now:not(.live))",
+  estimate: 108,
+  reserved: 134,
+};
+const ROW = {
+  name: "guide row",
+  selector: "#guide-list .guide-row:not(.has-now)",
+  estimate: 61,
+  reserved: 87,
+};
+const ROW_NOW = {
+  name: "guide row with a live progress bar",
+  selector: "#guide-list .guide-row.has-now",
+  estimate: 72,
+  reserved: 98,
+};
+
+/*
+ * Six channels with something on now and six with only a future listing: the
+ * first give a live card and a `has-now` guide row, the second a card that says
+ * nothing is listed and a plain guide row.
+ */
+function library() {
+  const now = Math.floor(Date.now() / 1000);
+  const channels = [];
+  const programmes = [];
+  for (let index = 0; index < 12; index += 1) {
+    const live = index < 6;
+    const group = live ? "News" : "Sports";
+    const id = `height-probe-${index}`;
+    channels.push({
+      id,
+      name: `${group} ${index + 1} — ${LONG_TITLE}`,
+      group,
+      url: `https://example.invalid/${id}.m3u8`,
+      country: "USA",
+    });
+    if (live) {
+      programmes.push({ c: id, s: now - 1800, e: now + 1800, t: "News Hour" });
+    }
+    programmes.push({ c: id, s: now + 1800, e: now + 5400, t: LONG_TITLE });
+  }
+  return {
+    state: { phase: "ready", message: "Library ready" },
+    info: {},
+    library: {
+      channels,
+      groups: [
+        { name: "News", count: 6 },
+        { name: "Sports", count: 6 },
+      ],
+      programmes,
+      meta: {},
+    },
+  };
+}
+
+test.beforeEach(async ({ page }) => {
+  const data = library();
+  // The renderer's own files, served from disk: this is the real app rather
+  // than a stand-in for it.
+  await page.route(`${ORIGIN}/**`, (route) => {
+    const { pathname } = new URL(route.request().url());
+    if (pathname.startsWith("/vendor/")) {
+      // hls.js and mpegts.js arrive when the .app is packaged; nothing on the
+      // path under test plays a stream.
+      return route.fulfill({
+        status: 200,
+        contentType: "application/javascript",
+        body: "",
+      });
+    }
+    const file = path.join(
+      RENDERER,
+      pathname === "/" ? "index.html" : pathname.slice(1),
+    );
+    if (!fs.existsSync(file)) return route.fulfill({ status: 404, body: "" });
+    const contentType = file.endsWith(".html")
+      ? "text/html"
+      : file.endsWith(".css")
+        ? "text/css"
+        : "application/javascript";
+    return route.fulfill({
+      status: 200,
+      contentType,
+      body: fs.readFileSync(file),
+    });
+  });
+
+  await page.addInitScript((snapshot) => {
+    // Answer the setup and location questions once, so neither overlay covers
+    // the grid the probe clicks through.
+    window.localStorage.setItem(
+      "premiumtv.setup.v1",
+      JSON.stringify({ name: "Height probe" }),
+    );
+    window.localStorage.setItem("premiumtv.local.asked.v1", "1");
+    // Only the bridge calls on the boot and render path; the renderer guards
+    // every other one with `typeof`.
+    window.premiumtv = {
+      getSnapshot: () => Promise.resolve(snapshot),
+      getAppInfo: () => Promise.resolve({ version: "1.1.34" }),
+      onState() {},
+      onInfo() {},
+      onProgress() {},
+      onSelectTab() {},
+    };
+  }, data);
+});
+
+/*
+ * Reads each probe's height twice: as the browser reserves it off-screen, then
+ * with `content-visibility` turned off so its contents render.
+ */
+async function measure(page, probes) {
+  return page.evaluate(async (specs) => {
+    // Let the renderer finish laying out the cards it just built.
+    await new Promise((resolve) =>
+      requestAnimationFrame(() => requestAnimationFrame(resolve)),
+    );
+    return specs.map(({ selector }) => {
+      const source = document.querySelector(selector);
+      if (!source) throw new Error(`the renderer rendered no ${selector}`);
+      const host = document.createElement("div");
+      host.style.cssText = `position:absolute;left:0;top:${innerHeight + 3000}px;width:${source.getBoundingClientRect().width}px;`;
+      const clone = source.cloneNode(true);
+      host.append(clone);
+      document.body.append(host);
+      // Read the computed style now: it is live, and the clone is detached below.
+      const contentVisibility = getComputedStyle(clone).contentVisibility;
+      const reserved = clone.getBoundingClientRect().height;
+      // Override only for the measurement: this renders the skipped contents.
+      clone.style.contentVisibility = "visible";
+      const rendered = clone.getBoundingClientRect().height;
+      host.remove();
+      return { contentVisibility, reserved, rendered };
+    });
+  }, probes);
+}
+
+function expectReserved(probe, { contentVisibility, reserved, rendered }) {
+  expect(contentVisibility, `${probe.name} is skipped off-screen`).toBe("auto");
+  expect(
+    Math.round(reserved),
+    `${probe.name} reserves its ${probe.estimate}px estimate plus padding and border`,
+  ).toBe(probe.reserved);
+  expect(rendered, `${probe.name} has a rendered height`).toBeGreaterThan(0);
+  // Line-height math is fractional and the guide rows land a few pixels short of
+  // their estimate; 5px covers that without hiding a real change.
+  expect(
+    Math.abs(reserved - rendered),
+    `${probe.name} reserves ${reserved}px but renders ${rendered}px`,
+  ).toBeLessThanOrEqual(5);
+}
+
+test("macOS renderer reserves the real card and guide-row heights", async ({
+  page,
+  isMobile,
+}) => {
+  test.skip(
+    isMobile,
+    "the height contract is a CSS contract, not a device matrix",
+  );
+  await page.setViewportSize({ width: 1280, height: 900 });
+  await page.goto(`${ORIGIN}/index.html`);
+  await expect(page.locator("#splash")).toHaveClass(/done/, {
+    timeout: 15000,
+  });
+
+  await page.locator("#channels-grid .category-tile").first().click();
+  await expect(page.locator(CARD.selector).first()).toBeVisible();
+  const [card] = await measure(page, [CARD]);
+  expectReserved(CARD, card);
+
+  await page.locator('[data-tab="guide"]').click();
+  await expect(page.locator(ROW_NOW.selector).first()).toBeVisible();
+  const [row, rowNow] = await measure(page, [ROW, ROW_NOW]);
+  expectReserved(ROW, row);
+  expectReserved(ROW_NOW, rowNow);
+});
