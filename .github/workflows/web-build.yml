@@ -7,13 +7,9 @@ on:
   pull_request:
     paths:
       - "web/**"
-      - "macos/app/src/renderer/app.css"
-      - "macos/app/src/renderer/app.js"
-      - "macos/app/src/renderer/index.html"
-      - "macos/app/src/renderer/category-icons.js"
-      - "macos/app/src/renderer/live-events.js"
-      - "macos/app/src/renderer/personal.js"
-      - "macos/app/src/renderer/health.js"
+      # The browser tests boot the macOS renderer's own shell, scripts and
+      # stylesheet, so any renderer file can change what they see.
+      - "macos/app/src/renderer/**"
       - "android/tools/build_bundle.py"
       - "playlists/live/**"
       - "playlists/vod/**"
@@ -30,9 +26,7 @@ on:
     tags-ignore: ["**"]
     paths:
       - "web/**"
-      - "macos/app/src/renderer/app.css"
-      - "macos/app/src/renderer/app.js"
-      - "macos/app/src/renderer/index.html"
+      - "macos/app/src/renderer/**"
       - ".github/workflows/web-build.yml"
   workflow_run:
     workflows:

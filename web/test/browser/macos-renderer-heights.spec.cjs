@@ -18,6 +18,13 @@ const { test, expect } = require("@playwright/test");
  * to come from the estimate, exactly like a card the viewer has not scrolled to.
  */
 
+// The padding and border `contain-intrinsic-size` does not include.
+const BOX = 26;
+// Rendered heights land 3-4px short of the estimates here (131/134, 83/87,
+// 94/98), so this leaves room for font-metric drift while a changed estimate,
+// which moves the gap by at least 10px, still fails.
+const TOLERANCE = 6;
+
 const RENDERER = path.join(__dirname, "../../../macos/app/src/renderer");
 const ORIGIN = "http://premiumtv.test";
 // Long enough that a card name fills its two-line clamp and a guide row wraps.
@@ -28,38 +35,35 @@ const CARD = {
   name: "channel card",
   selector: "#channels-grid .card:has(.card-now:not(.live))",
   estimate: 108,
-  reserved: 134,
 };
 const ROW = {
   name: "guide row",
   selector: "#guide-list .guide-row:not(.has-now)",
   estimate: 61,
-  reserved: 87,
 };
 const ROW_NOW = {
   name: "guide row with a live progress bar",
   selector: "#guide-list .guide-row.has-now",
   estimate: 72,
-  reserved: 98,
 };
 
 /*
- * Six channels with something on now and six with only a future listing: the
- * first give a live card and a `has-now` guide row, the second a card that says
- * nothing is listed and a plain guide row.
+ * One channel with something on now and one with only a future listing: between
+ * them they produce all four nodes under test - a live card, a card that says
+ * nothing is listed, a `has-now` guide row and a plain one. The grid sizes its
+ * columns, so two channels sit at the same width as a full library.
  */
 function library() {
   const now = Math.floor(Date.now() / 1000);
   const channels = [];
   const programmes = [];
-  for (let index = 0; index < 12; index += 1) {
-    const live = index < 6;
-    const group = live ? "News" : "Sports";
+  for (let index = 0; index < 2; index += 1) {
+    const live = index === 0;
     const id = `height-probe-${index}`;
     channels.push({
       id,
-      name: `${group} ${index + 1} — ${LONG_TITLE}`,
-      group,
+      name: `News ${index + 1} — ${LONG_TITLE}`,
+      group: "News",
       url: `https://example.invalid/${id}.m3u8`,
       country: "USA",
     });
@@ -73,10 +77,7 @@ function library() {
     info: {},
     library: {
       channels,
-      groups: [
-        { name: "News", count: 6 },
-        { name: "Sports", count: 6 },
-      ],
+      groups: [{ name: "News", count: 2 }],
       programmes,
       meta: {},
     },
@@ -170,15 +171,12 @@ function expectReserved(probe, { contentVisibility, reserved, rendered }) {
   expect(contentVisibility, `${probe.name} is skipped off-screen`).toBe("auto");
   expect(
     Math.round(reserved),
-    `${probe.name} reserves its ${probe.estimate}px estimate plus padding and border`,
-  ).toBe(probe.reserved);
-  expect(rendered, `${probe.name} has a rendered height`).toBeGreaterThan(0);
-  // Line-height math is fractional and the guide rows land a few pixels short of
-  // their estimate; 5px covers that without hiding a real change.
+    `${probe.name} reserves its ${probe.estimate}px estimate plus ${BOX}px of padding and border`,
+  ).toBe(probe.estimate + BOX);
   expect(
     Math.abs(reserved - rendered),
     `${probe.name} reserves ${reserved}px but renders ${rendered}px`,
-  ).toBeLessThanOrEqual(5);
+  ).toBeLessThanOrEqual(TOLERANCE);
 }
 
 test("macOS renderer reserves the real card and guide-row heights", async ({
@@ -195,6 +193,9 @@ test("macOS renderer reserves the real card and guide-row heights", async ({
     timeout: 15000,
   });
 
+  // Measure the card while the Channels tab is showing: the clone copies the
+  // grid's column width, and a card cloned from the hidden grid has none, wraps
+  // every word and measures 146px.
   await page.locator("#channels-grid .category-tile").first().click();
   await expect(page.locator(CARD.selector).first()).toBeVisible();
   const [card] = await measure(page, [CARD]);
