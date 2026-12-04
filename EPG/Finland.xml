@@ -80,6 +80,7 @@
     <display-name>Yle TV1 (1080p) [Not 24/7]</display-name>
     <display-name>FI - Yle TV1</display-name>
     <display-name>YleTV1.fi</display-name>
+    <display-name>Yle TV1 (Backup 1)</display-name>
     <icon src="https://iptv-epg.org/images/un1iSydc2z7lZZ5tGNVCcJ5-h91xMrniJMu5wgjnGonwBpH349pWRtd-0T_XyqqewBQ3akXcLVNc3lONVFbnLu08MCTf2wHG-DkF6M6hphM" />
   </channel>
   <channel id="YleTV2.fi@SD">
@@ -88,6 +89,19 @@
     <display-name>YleTV2.fi</display-name>
     <display-name>Yle TV2 (Backup 1)</display-name>
     <icon src="https://iptv-epg.org/images/rNkvtPq5uFo1QR2xbzGU1AVVo8WafTQwwenkmJ4tsfaQzgivn_j8Nil8CObkPfx16rjszzDkfhJ5RjdYEc_isjWgjkUIrB0DXyNPj1pAJek" />
+  </channel>
+  <channel id="JRTVJarviradio.fi@SD">
+    <display-name>JRTV Jarviradio (720p)</display-name>
+    <icon src="https://jarviradio.fi/jrtv2/wp-content/uploads/2022/01/jrtv1.jpg" />
+  </channel>
+  <channel id="MTVSub.fi@SD">
+    <display-name>MTV Sub</display-name>
+    <display-name>MTV Sub (Backup 1)</display-name>
+    <icon src="https://i.imgur.com/rmV8LO1.png" />
+  </channel>
+  <channel id="MTVUutiset.fi">
+    <display-name>MTV Uutiset Live</display-name>
+    <icon src="https://i.imgur.com/IyB6mIb.png" />
   </channel>
   <channel id="HimlenTV7.fi@SD">
     <display-name>Himlen TV7 (720p)</display-name>
@@ -103,14 +117,6 @@
     <display-name>Taivas TV7 (Backup 1)</display-name>
     <icon src="https://i.imgur.com/JyJNiXy.png" />
   </channel>
-  <channel id="JRTVJarviradio.fi@SD">
-    <display-name>JRTV Jarviradio (720p)</display-name>
-    <icon src="https://jarviradio.fi/jrtv2/wp-content/uploads/2022/01/jrtv1.jpg" />
-  </channel>
-  <channel id="MTVUutiset.fi">
-    <display-name>MTV Uutiset Live</display-name>
-    <icon src="https://i.imgur.com/IyB6mIb.png" />
-  </channel>
   <channel id="Hero.fi@SD">
     <display-name>Hero (720p) [Not 24/7]</display-name>
     <display-name>FI - Hero</display-name>
@@ -122,9 +128,6 @@
     <display-name>Nopola News (1080p) [Not 24/7]</display-name>
     <icon src="https://i.imgur.com/vDoQaGl.png" />
   </channel>
-  <programme start="20261204120000 +0000" stop="20261204133000 +0000" channel="Jim.fi@SD">
-    <title>Farmi Suomi</title>
-  </programme>
   <programme start="20261204133000 +0000" stop="20261204150000 +0000" channel="Jim.fi@SD">
     <title>Farmi Suomi</title>
   </programme>
@@ -439,6 +442,9 @@
     <title>Syke</title>
   </programme>
   <programme start="20261206190500 +0000" stop="20261206193500 +0000" channel="Liv.fi@SD">
+    <title>Syke</title>
+  </programme>
+  <programme start="20261206193500 +0000" stop="20261206201000 +0000" channel="Liv.fi@SD">
     <title>Syke</title>
   </programme>
   <programme start="20261204130000 +0000" stop="20261204140000 +0000" channel="MTV3.fi@SD">
@@ -871,9 +877,6 @@
   <programme start="20261206191000 +0000" stop="20261206205500 +0000" channel="Nelonen.fi@SD">
     <title>Amazing Race Suomi</title>
   </programme>
-  <programme start="20261204115500 +0000" stop="20261204135500 +0000" channel="TV5.fi">
-    <title>Christmas in Notting Hill</title>
-  </programme>
   <programme start="20261204135500 +0000" stop="20261204150000 +0000" channel="TV5.fi">
     <title>Salvage Hunters: The Restorers Christmas Special</title>
   </programme>
@@ -1006,9 +1009,6 @@
   </programme>
   <programme start="20261206190000 +0000" stop="20261206232500 +0000" channel="TV5.fi">
     <title>The Lord of the Rings: The Return of the King</title>
-  </programme>
-  <programme start="20261204130000 +0000" stop="20261204135500 +0000" channel="YleTeemaFem.fi@SD">
-    <title>La Promesa - Salaisuuksien kartano</title>
   </programme>
   <programme start="20261204135500 +0000" stop="20261204140000 +0000" channel="YleTeemaFem.fi@SD">
     <title>Ruotsalaiset designklassikot</title>
@@ -1217,11 +1217,8 @@
   <programme start="20261206190000 +0000" stop="20261206195100 +0000" channel="YleTeemaFem.fi@SD">
     <title>Per ja Marie - Roxetten tarina</title>
   </programme>
-  <programme start="20261204130000 +0000" stop="20261204135100 +0000" channel="YleTV1.fi@SD">
-    <title>Victorian sydän</title>
-  </programme>
-  <programme start="20261204135100 +0000" stop="20261204135500 +0000" channel="YleTV1.fi@SD">
-    <title>Exploring Earth</title>
+  <programme start="20261206195100 +0000" stop="20261206210100 +0000" channel="YleTeemaFem.fi@SD">
+    <title>Harparskoglinja - Länsirintama Neuvostoliittoon</title>
   </programme>
   <programme start="20261204135500 +0000" stop="20261204143500 +0000" channel="YleTV1.fi@SD">
     <title>A-studio</title>
@@ -1806,8 +1803,8 @@
   <programme start="20261206190000 +0000" stop="20261206194500 +0000" channel="YleTV2.fi@SD">
     <title>Dangerous Play</title>
   </programme>
-  <programme start="20261204100000 +0000" stop="20261204133000 +0000" channel="Hero.fi@SD">
-    <title>Airing Break</title>
+  <programme start="20261206194500 +0000" stop="20261206203000 +0000" channel="YleTV2.fi@SD">
+    <title>Ihmeiden äärellä</title>
   </programme>
   <programme start="20261204133000 +0000" stop="20261204141500 +0000" channel="Hero.fi@SD">
     <title>Grillit tulessa</title>
