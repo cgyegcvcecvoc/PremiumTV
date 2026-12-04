@@ -12,7 +12,7 @@
         "path": "playlists/sources/local-channels.m3u",
         "ref": "main"
       },
-      "note": "Curated local channels for the Lancaster / Harrisburg / Lebanon / York market (Susquehanna Valley, PA): WGAL 8 (NBC, Lancaster), CBS 21 (WHP, Harrisburg), FOX 43 (WPMT, York) and Fox 29 (WTXF, Philadelphia). Re-checked on every scrape like any other source."
+      "note": "Curated local channels for the Lancaster / Harrisburg / Lebanon / York market (Susquehanna Valley, PA): WGAL 8 (NBC, Lancaster), CBS 21 (WHP, Harrisburg), FOX 43 (WPMT, York) and Fox 29 (WTXF, Philadelphia). WGAL now leads with its own unsigned Uplynk live channel (no expiry), backed by the Hearst/Uplynk syndication address and Local Now. Re-checked on every scrape like any other source."
     },
     {
       "name": "priority-channels",
@@ -369,6 +369,44 @@
       ],
       "mirror_note": "The identical file is fetched from jsDelivr and raw.gitmirror.com when raw.githubusercontent.com does not answer; a run that used a backup address says so in its report.",
       "note": "Tubi live TV, the highlighted free provider whose feeds are the most direct of the four. Measured 2026-11-25: 176 entries, every one an HTTPS manifest on live-manifest.production-public.tubi.io rather than a redirector, 163 of them new to the corpus. All 176 tvg-ids match the Tubi guide now listed in epg_sources.fixed, so the lineup gets programme data. First checked run (2026-11-25): 173 of 176 working, 3 unverified."
+    },
+    {
+      "name": "localnow",
+      "type": "m3u",
+      "enabled": true,
+      "url": "https://www.apsattv.com/localnow.m3u",
+      "mirrors": [
+        "https://apsattv.com/localnow.m3u"
+      ],
+      "mirror_note": "The same file is reached without the www host when the first address does not answer; a run that used a backup address says so in its report.",
+      "note": "Local Now's full FAST lineup as one regenerated playlist (apsattv.com, the open multi-provider directory that also publishes LG, Vizio, Xumo, TCL and Whale TV+ lists; its 2026-11-16 update added almost 100 channels). Measured 2026-12-04: 542 entries, all HTTPS, 371 channel names no published playlist carried, and 8 of 8 deep-probed feeds produced media. It carries the Very Local hyperlocal stations, including Very Pennsylvania by WGAL and WPMT FOX43, so the local source gains a second provider instead of a second hand-written URL. Addresses carry a fresh signing and advertising block per request, so this file is re-read every run rather than compared by URL."
+    },
+    {
+      "name": "vizio-watchfree",
+      "type": "m3u",
+      "enabled": true,
+      "url": "https://www.apsattv.com/vizio.m3u",
+      "mirrors": [
+        "https://apsattv.com/vizio.m3u"
+      ],
+      "mirror_note": "The same file is reached without the www host when the first address does not answer; a run that used a backup address says so in its report.",
+      "note": "Vizio WatchFree+, the one large free provider this repository did not carry, from the same apsattv directory as the Local Now list. Measured 2026-12-04: 482 entries across 23 of Vizio's own groups, 124 channel names no published playlist carried, and 8 of 8 deep-probed feeds produced media. Its addresses keep Vizio's percent-encoded ad macros (%7bADID%7d, %7bUSPRIVACY%7d); they are passed through unchanged because the manifest answers with them present and the provider's own player substitutes them. The lineup is US local news plus Vizio's FAST channels, which no other configured source reaches."
+    },
+    {
+      "name": "lg-channels",
+      "type": "m3u",
+      "enabled": true,
+      "url": "https://raw.githubusercontent.com/BuddyChewChew/lg-playlist-generator/main/lg_channels_us.m3u",
+      "github": {
+        "repo": "BuddyChewChew/lg-playlist-generator",
+        "path": "lg_channels_us.m3u",
+        "ref": "main"
+      },
+      "mirrors": [
+        "https://cdn.jsdelivr.net/gh/BuddyChewChew/lg-playlist-generator@main/lg_channels_us.m3u"
+      ],
+      "mirror_note": "The identical file is fetched from jsDelivr when raw.githubusercontent.com does not answer; a run that used a backup address says so in its report.",
+      "note": "LG Channels US, generated from LG's own channel API by BuddyChewChew/lg-playlist-generator and rebuilt every six hours. Measured 2026-12-04: 200 entries in 18 groups, 34 channel names no published playlist carried, and 8 of 8 deep-probed feeds produced media. The project also publishes a matching XMLTV guide (lg_channels_us.xml, 200 channels), now listed in epg_sources.fixed, so this is the first provider source whose guide comes from the same generator as its playlist."
     }
   ],
   "priority_channels": {
@@ -712,6 +750,12 @@
         "url": "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/SamsungTVPlus/us.xml.gz",
         "enabled": true,
         "note": "matthuisman's regenerated Samsung TV Plus US guide: 594 channels. It matches Samsung ids already inside the published lineup (88 of them on 2026-11-21), which no other curated guide covered."
+      },
+      {
+        "name": "LG Channels US (lg-playlist-generator)",
+        "url": "https://raw.githubusercontent.com/BuddyChewChew/lg-playlist-generator/main/lg_channels_us.xml",
+        "enabled": true,
+        "note": "The guide published by the same project that generates the lg-channels playlist, rebuilt every six hours from LG's API. Checked 2026-12-04: 200 channels and 1,895 programmes, and every channel id matches the tvg-ids in lg_channels_us.m3u, so the LG lineup arrives with listings instead of an empty guide row."
       }
     ],
     "per_country": [

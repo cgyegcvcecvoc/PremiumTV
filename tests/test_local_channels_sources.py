@@ -1,11 +1,13 @@
 """Offline checks on the curated local-channel sources.
 
-These pin the two audit fixes of 2026-11-25:
+These pin the two audit fixes of 2026-11-25, extended by the 2026-12-04 audit:
 
-* WGAL has a second server. Its syndication feed answered HTTP 504 for five
-  hours while the Local Now (Amagi) door of the same Hearst asset answered 200,
-  so the curated source carries both and the scraper must treat them as one
-  channel with a backup - not two channels in the NBC group.
+* WGAL has three doors. Its syndication feed answered HTTP 504 for five hours
+  while the Local Now (Amagi) door of the same Hearst asset answered 200, so
+  the curated source carried both. The 2026-12-04 audit added the station's own
+  unsigned Uplynk live channel (taken from wgal.com/nowcast) as the leading
+  door. The scraper must treat all three as one channel with backups - not
+  three channels in the NBC group - and the unsigned station feed must lead.
 * The A+E Crime 360 doors (LG, Vizio, Xumo, Pluto) are one channel. They all
   carry the same guide id in the curated source so the country split cannot
   scatter them across categories, and the Canadian network feed stays separate.
@@ -28,27 +30,35 @@ def read_source(relative: str) -> list:
 
 class LocalChannelsSourceTest(unittest.TestCase):
 
-    def test_wgal_has_two_distinct_servers(self):
+    def test_wgal_has_three_distinct_servers(self):
         channels = [c for c in read_source("playlists/sources/local-channels.m3u")
                     if "wgal" in c.name.lower()]
-        self.assertEqual(len(channels), 2, [c.name for c in channels])
-        self.assertEqual(len({c.url for c in channels}), 2)
-        # One Uplynk/CloudFront door and one Local Now/Amagi door.
+        self.assertEqual(len(channels), 3, [c.name for c in channels])
+        self.assertEqual(len({c.url for c in channels}), 3)
+        # The station's own unsigned Uplynk channel, the signed syndication
+        # door, and the Local Now/Amagi door.
         hosts = " ".join(c.url for c in channels)
+        self.assertIn("content.uplynk.com/channel/", hosts)
         self.assertIn("cloudfront.net", hosts)
         self.assertIn("localnow.api.cms.amdvids.com", hosts)
 
-    def test_wgal_doors_become_one_channel_with_a_backup(self):
+    def test_wgal_doors_become_one_channel_with_two_backups(self):
         channels = [c for c in read_source("playlists/sources/local-channels.m3u")
                     if "wgal" in c.name.lower()]
         primary, backups = categorize.split_primary_backups(channels)
         self.assertEqual(len(primary), 1)
-        self.assertEqual(len(backups), 1)
+        self.assertEqual(len(backups), 2)
         self.assertEqual(primary[0].attrs["group-title"], "NBC")
-        self.assertEqual(backups[0].attrs["group-title"], "NBC Backups")
-        # The backup inherits the primary's guide id, so the schedule survives
+        # The unsigned station feed leads; the signed syndication door and the
+        # Local Now loop sit behind it, best first.
+        self.assertIn("content.uplynk.com/channel/", primary[0].url)
+        self.assertTrue(backups[0].url.startswith(
+            "https://d2b9k7mmyhvjw4.cloudfront.net/v1/master/7b67fbda7ab859400a821e9aa0deda20ab7ca3d2/"))
+        self.assertIn("localnow.api.cms.amdvids.com", backups[1].url)
+        self.assertTrue(all(c.attrs["group-title"] == "NBC Backups" for c in backups))
+        # Every backup inherits the primary's guide id, so the schedule survives
         # the hop in a player.
-        self.assertEqual(backups[0].attrs["tvg-id"], "NBC.us@WGAL")
+        self.assertEqual({c.attrs["tvg-id"] for c in backups}, {"NBC.us@WGAL"})
 
     def test_local_now_provider_tag_is_recognised_in_brackets(self):
         self.assertEqual(

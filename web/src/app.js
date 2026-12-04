@@ -92,6 +92,7 @@
   let toastTimer,
     searchTimer,
     guidePromise = null,
+    sharedOpened = false,
     renderToken = 0;
   const collator = new Intl.Collator(undefined, {
     numeric: true,
@@ -236,6 +237,7 @@
       lastRefreshMessage = `Web library loaded: ${number(channels.length)} feeds, ${groups.length} categories.`;
       if (force) toast("Library refreshed. Your favorites are kept.");
       ensureGuide().catch(() => {});
+      openSharedChannel();
     } catch (error) {
       lastRefreshMessage =
         error.message + " The previous usable library is kept.";
@@ -1285,6 +1287,26 @@
     const channel = library.channels.find((c) => P.keyFor(c) === key);
     if (channel) openPlayer(channel);
   }
+  /**
+   * Open the channel named by `?channel=` once the library is in memory.
+   * A shared link is a normal page load with one extra query parameter; an
+   * unknown key is reported instead of silently landing on the channel list.
+   */
+  function openSharedChannel() {
+    if (sharedOpened) return;
+    const wanted = S.channelParam(location.search);
+    if (!wanted) return;
+    sharedOpened = true;
+    const channel = library.channels.find(
+      (c) => c.id === wanted || P.keyFor(c) === wanted,
+    );
+    if (!channel) {
+      toast("That shared channel is not in this library.");
+      return;
+    }
+    setTab("channels", false);
+    openPlayer(channel);
+  }
   async function installApp() {
     if (installPrompt) {
       try {
@@ -1503,6 +1525,23 @@
         button.disabled = false;
         button.textContent = label;
       }, 6000);
+    }
+  };
+  // A channel link is this edition's own affordance: the native apps install a
+  // channel, the browser can hand someone the exact channel it is playing.
+  $("player-share").onclick = async () => {
+    if (!current) return;
+    const key = current.id || P.keyFor(current);
+    const link = S.channelLink(location.href, key);
+    if (!link) {
+      toast("This channel cannot be linked.");
+      return;
+    }
+    try {
+      await navigator.clipboard.writeText(link);
+      toast(`Link copied. Opening it starts on ${current.name}.`);
+    } catch (_) {
+      window.prompt("Copy this channel link", link);
     }
   };
   $("player-favorite").onclick = () => toggleFavorite(P.keyFor(current));

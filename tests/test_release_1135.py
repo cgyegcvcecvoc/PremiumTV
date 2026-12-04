@@ -61,28 +61,39 @@ class Release1135Tests(unittest.TestCase):
         import release_version  # noqa: E402
 
         sunset = notice_rules()["update-below-newest"]
-        self.assertEqual(sunset["max_version"], "1.1.34")
         parts = release_version.parse_version(sunset["max_version"])
-        current = release_version.parse_version("1.1.35")
+        current_text = release_version.current_version()
+        current = release_version.parse_version(current_text)
         # must cover every build below the current release and sit exactly one
         # patch behind it (a minor/major bump has no single predecessor)
         self.assertEqual(current[:2], parts[:2])
         self.assertEqual(current[2] - parts[2], 1)
-        self.assertIn("1.1.35", sunset["surprise"])
+        self.assertIn(current_text, sunset["surprise"])
 
     def test_the_public_surfaces_name_the_new_release(self):
-        self.assertIn("**1.1.35** (Android `versionCode 101350000`)", text("README.md"))
-        self.assertIn("## Current stable: 1.1.35", text("docs/README.md"))
-        self.assertIn("Stable 1.1.35 · Faster library search", text("hub/static/index.html"))
-        self.assertIn("releases/download/v1.1.35/PremiumTV-1.1.35-debug.apk",
+        # These surfaces move with every release; pin them to VERSION so the
+        # check keeps working instead of only passing during 1.1.35.
+        sys.path.insert(0, str(ROOT / "scripts"))
+        import release_version  # noqa: E402
+
+        current = release_version.current_version()
+        code = release_version.android_version_code(current)
+        self.assertIn(f"**{current}** (Android `versionCode {code}`)", text("README.md"))
+        self.assertIn(f"## Current stable: {current}", text("docs/README.md"))
+        self.assertIn(f"Stable {current}", text("hub/static/index.html"))
+        self.assertIn(f"releases/download/v{current}/PremiumTV-{current}-debug.apk",
                       text("docs/blocked/index.html"))
-        self.assertIn("current stable release is **1.1.35**", text("docs/UPDATES.md"))
-        self.assertIn("The current stable download is `v1.1.35`.", text("macos/README.md"))
+        self.assertIn(f"current stable release is **{current}**", text("docs/UPDATES.md"))
+        self.assertIn(f"The current stable download is `v{current}`.", text("macos/README.md"))
 
     def test_the_android_readme_names_the_build_it_ships(self):
+        sys.path.insert(0, str(ROOT / "scripts"))
+        import release_version  # noqa: E402
+
+        current = release_version.current_version()
         page = text("android/README.md")
-        self.assertIn("**1.1.35 build target (default)**", page)
-        self.assertIn("The 1.1.35 build opens on categories", page)
+        self.assertIn(f"**{current} build target (default)**", page)
+        self.assertIn(f"The {current} build opens on categories", page)
         # The defect this release documents: the page claimed the shipped
         # bundle was 1.1.6 while every machine-read surface said 1.1.34.
         self.assertNotIn("1.1.6 build target", page)
