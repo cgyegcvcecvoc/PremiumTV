@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Mexico.xml"
-# Mexico working channels (310) - updated 2026-12-04 10:49 UTC (2026-12-04 05:49 AM EST) - 4:41 PM final check
+# Mexico working channels (319) - updated 2026-12-04 21:29 UTC (2026-12-04 04:29 PM EST) - manual re-scrape (run-scrape.txt)
 #EXTINF:-1 tvg-id="M-Sports" tvg-name="AYM Sports" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/m-sports.png" tvg-chno="446" channel-id="M-Sports" tvg-country="MX" tvg-language="spa" group-title="Sports",AYM Sports
 https://aym-as.otteravision.com/aym/as/as_1080p.m3u8
 #EXTINF:-1 tvg-id="premiumtv.mexico.azteca_deportes" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Aztecadeporteslogo.png/250px-Aztecadeporteslogo.png" group-title="Sports" tvg-status="unstable" tvg-country="MX",Azteca Deportes
@@ -40,7 +40,7 @@ https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-630fa9e577ec
 https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-68b9f334fc12601028c5651e/?X-Plex-Token=9KLQ-85tNAcS-Ga6sTcj
 #EXTINF:-1 channel-id="608049aefa2b8ae93c2c3a63-652875586425fdb1f32d2169" tvg-id="608049aefa2b8ae93c2c3a63-652875586425fdb1f32d2169" tvg-chno="" tvg-name="World Surf League 24/7" tvg-logo="https://provider-static.plex.tv/epg/cms/production/b4cf623f-e45e-4706-ba5c-fdf92a9e1e44/WSL_WHITE_LOGO.png" group-title="Sports" tvg-country="MX",World Surf League 24/7
 https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-652875586425fdb1f32d2169/?X-Plex-Token=9KLQ-85tNAcS-Ga6sTcj
-#EXTINF:-1 channel-id="608049aefa2b8ae93c2c3a63-688d3402a6fe30698ab42007" tvg-id="ITVDeportes.mx@SD" tvg-chno="" tvg-name="ITV Deportes" tvg-logo="https://iili.io/J1kV1Bn.png" group-title="Sports Backups" tvg-country="MX",ITV Deportes (Backup 2)
+#EXTINF:-1 channel-id="608049aefa2b8ae93c2c3a63-688d3402a6fe30698ab42007" tvg-id="ITVDeportes.mx@SD" tvg-chno="" tvg-name="ITV Deportes" tvg-logo="https://iili.io/J1kV1Bn.png" group-title="Sports Backups" tvg-country="MX",ITV Deportes (Backup 3)
 https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-688d3402a6fe30698ab42007/?X-Plex-Token=9KLQ-85tNAcS-Ga6sTcj
 #EXTINF:-1 tvg-id="DiscoveryHomeHealthLatinAmerica.mx@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Discovery_H%26H_Logo_2022.webp/960px-Discovery_H%26H_Logo_2022.webp.png" group-title="Lifestyle" tvg-country="MX",Discovery Home & Health Latin America (1080p)
 https://cdnbarinas.tvzamora.com/homehealth/index.m3u8
@@ -194,12 +194,18 @@ https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-6018913fa151
 https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-621674502c2627c068e73ada/?X-Plex-Token=9KLQ-85tNAcS-Ga6sTcj
 #EXTINF:-1 channel-id="608049aefa2b8ae93c2c3a63-5eea605474085f0040ddc76d" tvg-id="608049aefa2b8ae93c2c3a63-5eea605474085f0040ddc76d" tvg-chno="" tvg-name="Glewed TV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/d6025660-0b4a-4851-a805-4c61545642f9/glewed-tv.png" group-title="International" tvg-country="MX",Glewed TV
 https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-5eea605474085f0040ddc76d/?X-Plex-Token=9KLQ-85tNAcS-Ga6sTcj
-#EXTINF:-1 tvg-id="Golden.mx@Panregional" tvg-name="Golden" tvg-country="MX" tvg-language="Spanish" tvg-logo="https://i.imgur.com/NNd1lYl.png" group-title="International" x-tier="community" x-status="verified" x-quality="sd",Golden
-https://rpn.bozztv.com/gusa/gusa-goldentv/index.m3u8
+#EXTINF:-1 tvg-id="Golden.mx@Panregional" tvg-logo="https://i.imgur.com/NNd1lYl.png" group-title="International" tvg-country="MX",Golden (1080p)
+http://15.204.196.147:22880/RECEPCION-GOLDEN_LAT-FHD/video.m3u8
 #EXTINF:-1 tvg-id="GoldenPlus.mx@SD" tvg-logo="https://i.imgur.com/OOEkyM2.png" group-title="International" tvg-country="MX",Golden Plus (1080p)
 http://45.5.118.152:8000/play/a03p/index.m3u8
 #EXTINF:-1 channel-id="608049aefa2b8ae93c2c3a63-63489eff90b96ef5e0eb3282" tvg-id="608049aefa2b8ae93c2c3a63-63489eff90b96ef5e0eb3282" tvg-chno="" tvg-name="Grjngo - Películas Del Oeste" tvg-logo="https://provider-static.plex.tv/epg/cms/production/76964e60-8756-4551-8748-dbd7852bd0bd/Grjngo-Westernfilme_logo_light_-_Toni_Newesil__1_.png" group-title="International" tvg-country="MX",Grjngo - Películas Del Oeste
 https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-63489eff90b96ef5e0eb3282/?X-Plex-Token=9KLQ-85tNAcS-Ga6sTcj
+#EXTINF:-1 channel-id="608049aefa2b8ae93c2c3a63-5f8746eabd529300418246d9" tvg-id="608049aefa2b8ae93c2c3a63-5f8746eabd529300418246d9" tvg-chno="" tvg-name="GUSTOTV" tvg-logo="https://provider-static.plex.tv/d/epg/channels/logos/gracenote/dab1a7cb1336ecbd21e804d506b3ba61.png" group-title="International" tvg-country="MX",GUSTOTV
+https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-5f8746eabd529300418246d9/?X-Plex-Token=9KLQ-85tNAcS-Ga6sTcj
+#EXTINF:-1 channel-id="608049aefa2b8ae93c2c3a63-5fd115bdb7ef8d002dcf1820" tvg-id="608049aefa2b8ae93c2c3a63-5fd115bdb7ef8d002dcf1820" tvg-chno="" tvg-name="Hard Knocks" tvg-logo="https://provider-static.plex.tv/epg/images/ott_channels/logos/hardknocks_logo_dark.png" group-title="International" tvg-country="MX",Hard Knocks
+https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-5fd115bdb7ef8d002dcf1820/?X-Plex-Token=9KLQ-85tNAcS-Ga6sTcj
+#EXTINF:-1 channel-id="608049aefa2b8ae93c2c3a63-61aaa014784a2161d3caf7fd" tvg-id="608049aefa2b8ae93c2c3a63-61aaa014784a2161d3caf7fd" tvg-chno="" tvg-name="Hit List" tvg-logo="https://provider-static.plex.tv/epg/cms/production/d6d559f3-6a3d-4ce0-839e-55681e4a7928/Hit_List.png" group-title="International" tvg-country="MX",Hit List
+https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-61aaa014784a2161d3caf7fd/?X-Plex-Token=9KLQ-85tNAcS-Ga6sTcj
 #EXTINF:-1 tvg-id="premiumtv.mexico.hola_tv" tvg-logo="https://static.wikia.nocookie.net/tvfanon6528/images/b/b3/Hola%21_TV_%282013-.n.v.%29.png/revision/latest/scale-to-width-down/1200?cb=20180625185455" group-title="International" tvg-status="unstable" tvg-country="MX",Hola TV
 http://38.59.135.250:8001/play/a0db/index.m3u8
 #EXTINF:-1 channel-id="608049aefa2b8ae93c2c3a63-6582a1316b91be4547aa153c" tvg-id="608049aefa2b8ae93c2c3a63-6582a1316b91be4547aa153c" tvg-chno="" tvg-name="Hot Ones" tvg-logo="https://provider-static.plex.tv/epg/cms/production/5f489abb-a71e-425f-b276-16d6614f6601/FilmRiseHotOnes_Logo_Color.png" group-title="International" tvg-country="MX",Hot Ones
@@ -420,6 +426,8 @@ https://5ca9af4645e15.streamlock.net/rtv/videortv/playlist.m3u8
 https://5e50264bd6766.streamlock.net/canal44/videocanal44/playlist.m3u8
 #EXTINF:-1 tvg-id="XHTTGTDT.mx@SD" tvg-logo="https://i.imgur.com/dw6puHC.png" group-title="International" tvg-name="XHTTG-TDT" tvg-country="MX" tvg-language="Spanish" x-tier="community" x-status="verified" x-quality="720p",XHTTG-TDT (720p)
 https://5ca9af4645e15.streamlock.net/chiapas/videochiapas/playlist.m3u8
+#EXTINF:-1 channel-id="608049aefa2b8ae93c2c3a63-62ee72cc271f393d2d9f7098" tvg-id="608049aefa2b8ae93c2c3a63-62ee72cc271f393d2d9f7098" tvg-chno="" tvg-name="Y2K" tvg-logo="https://provider-static.plex.tv/epg/cms/production/ca8ce15a-6f58-4602-9d8c-d66bb894d7a2/Y2K.png" group-title="International" tvg-country="MX",Y2K
+https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-62ee72cc271f393d2d9f7098/?X-Plex-Token=9KLQ-85tNAcS-Ga6sTcj
 #EXTINF:-1 tvg-id="Azteca7.mx@SD" tvg-logo="https://i.imgur.com/UtFXjIn.png" group-title="International Backups" tvg-status="unstable" tvg-country="MX",Azteca 7 (Backup 1)
 http://38.59.135.250:8001/play/a0fm/index.m3u8
 #EXTINF:-1 cuid="122" tvg-name="Azteca Corazon 🇲🇽" tvg-id="premiumtv.mexico.azteca_corazon" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/TV_Azteca_Coraz%C3%B3n_logo.svg/3840px-TV_Azteca_Coraz%C3%B3n_logo.svg.png" group-logo="https://cdn-icons-png.freepik.com/512/2112/2112926.png" group-title="International Backups" tvg-country="MX",Azteca Corazon (Backup 1)
@@ -428,6 +436,8 @@ https://azt-cz.otteravision.com/azt/cz/cz_720p_high.m3u8
 https://5fc584f3f19c9.streamlock.net/canal22/videocanal22/chunklist_w770096741.m3u8
 #EXTINF:-1 tvg-name="Canal Once" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2b/Canal_Once_logo_2025.png" tvg-id="CanalOnce.mx@HD" tvg-chno="10" tvg-country="MX" group-title="International Backups",Canal Once (Backup 1)
 https://vivo.canaloncelive.tv/secureoncedos/oncedigital/playlist.m3u8
+#EXTINF:-1 tvg-id="Golden.mx@Panregional" tvg-name="Golden" tvg-country="MX" tvg-language="Spanish" tvg-logo="https://i.imgur.com/NNd1lYl.png" group-title="International Backups" x-tier="community" x-status="verified" x-quality="sd",Golden (Backup 1)
+https://rpn.bozztv.com/gusa/gusa-goldentv/index.m3u8
 #EXTINF:-1 cuid="429" tvg-name="Imagen TV+ 🇲🇽" tvg-id="ImagenTV.mx@SD" tvg-logo="https://i.imgur.com/lKrRvtS.png" group-logo="https://cdn-icons-png.freepik.com/256/8020/8020259.png" group-title="International Backups",Imagen TV (Backup 1)
 https://jmp2.uk/plu-64e35aff6b1fdb0008ea8441.m3u8
 #EXTINF:-1 tvg-id="LasEstrellasLatinAmerica.mx@SD" tvg-name="Las Estrellas Latin America" tvg-country="MX" tvg-language="Spanish" tvg-logo="https://i.imgur.com/g5ShxZ7.png" group-title="International Backups" x-tier="community" x-status="verified" x-quality="1080p",Las Estrellas Latin America (Backup 1)
@@ -442,6 +452,8 @@ https://5f1af61612fb5.streamlock.net/tv4/videotv4/playlist.m3u8
 https://s5.mexside.net:1936/lsac/lsac/playlist.m3u8
 #EXTINF:-1 tvg-id="B15Zacatecas.mx@SD" tvg-logo="https://i.imgur.com/kaUhEQy.png" group-title="North America" tvg-country="MX",B15 Zacatecas (1080p)
 https://s5.mexside.net:1936/envio2/envio2/playlist.m3u8
+#EXTINF:-1 tvg-id="Canal10Durango.mx@SD" tvg-logo="https://i.imgur.com/H34quHQ.png" group-title="North America" tvg-country="MX",Canal 10 Durango (1080p)
+https://5e50264bd6766.streamlock.net/canal10durango/videocanal10durango/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal22Nacional.mx@SD" tvg-logo="https://i.imgur.com/6qiYvhe.png" group-title="North America" tvg-country="MX",Canal 22 Nacional (720p) [Geo-blocked]
 https://5fc584f3f19c9.streamlock.net/canal22/smil:canal22.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal26.mx@SD" tvg-country="MX" group-title="North America",Canal 26 Aguascalientes (1080p)
@@ -493,6 +505,8 @@ http://168.196.127.137:6001/play/a08o/index.m3u8
 http://45.171.64.30:6060/play/a039/index.m3u8
 #EXTINF:-1 channel-id="608049aefa2b8ae93c2c3a63-61aaa0cc784a2161d3caf7ff" tvg-id="608049aefa2b8ae93c2c3a63-61aaa0cc784a2161d3caf7ff" tvg-chno="" tvg-name="Classic Rock" tvg-logo="https://provider-static.plex.tv/epg/cms/production/393a107b-669d-4e64-9b1f-6fc06e5b858b/Classic_ROCK.png" group-title="Movies" tvg-country="MX",Classic Rock
 https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-61aaa0cc784a2161d3caf7ff/?X-Plex-Token=9KLQ-85tNAcS-Ga6sTcj
+#EXTINF:-1 tvg-id="DePeliculaLatinAmerica.mx@SD" tvg-logo="https://i.imgur.com/aksM8pa.png" group-title="Movies" tvg-country="MX",De Pelicula Latin America (1080p)
+http://15.204.196.147:22880/RECEPCION-DPELICULA-LATAM-FHD/video.m3u8
 #EXTINF:-1 tvg-id="Filmex.mx@SD" tvg-logo="https://i.imgur.com/Hiz2OyC.png" group-title="Movies" tvg-name="Filmex" tvg-country="MX" tvg-language="Spanish" x-tier="community" x-status="verified" x-quality="1080p",Filmex (1080p) [Geo-blocked]
 https://filmex-filmex-xumo.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="FilmexClasico.mx@SD" tvg-logo="https://i.imgur.com/D3dj4mv.png" group-title="Movies" tvg-name="Filmex Clasico" tvg-country="MX" tvg-language="Spanish" x-tier="community" x-status="verified" x-quality="1080p",Filmex Clasico (1080p) [Geo-blocked]
@@ -581,6 +595,8 @@ https://jmp2.uk/plu-652e922db4b047000825f975.m3u8
 https://srspsn2.live/live/livestream.m3u8
 #EXTINF:-1 tvg-id="ILCECanal15SummaSaberes.mx@SD" tvg-logo="https://i.imgur.com/r7czgOc.png" group-title="Education" tvg-country="MX",ILCE Canal 15 Summa Saberes (720p)
 https://live-ilce.ovp-vivaro.digital/ovp-origin-abr/ngrp:6359ef999f3fb_all/playlist.m3u8
+#EXTINF:-1 tvg-id="TeleUV.mx@SD" tvg-logo="https://i.imgur.com/8MdUH69.jpeg" group-title="Education" tvg-country="MX",Tele UV [Not 24/7]
+https://58fe359775f31.streamlock.net/tvuv/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="TVUG.mx@SD" tvg-logo="https://i.imgur.com/pxkDpTU.jpeg" group-title="Education" tvg-name="TV UG" tvg-country="MX" tvg-language="Spanish" x-tier="community" x-status="verified" x-quality="1080p",TV UG (1080p) [Not 24/7]
 https://5ca3e84a76d30.streamlock.net/universidadgto/videouniversidadgto/playlist.m3u8
 #EXTINF:-1 tvg-id="UnisonTV.mx@SD" tvg-logo="https://i.imgur.com/7ixWRId.png" group-title="Education" tvg-country="MX",Unison TV (1080p) [Not 24/7]
@@ -615,6 +631,8 @@ http://138.121.15.230:9002/TELENOVELAS/index.m3u8
 http://167.249.23.102:8000/play/a0g8/index.m3u8
 #EXTINF:-1 channel-id="608049aefa2b8ae93c2c3a63-5f170f01b898490041b49dd1" tvg-id="608049aefa2b8ae93c2c3a63-5f170f01b898490041b49dd1" tvg-chno="" tvg-name="Yahoo Finance" tvg-logo="https://provider-static.plex.tv/epg/images/ott_channels/logos/yahoo-finance.png" group-title="Business" tvg-country="MX",Yahoo Finance
 https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-5f170f01b898490041b49dd1/?X-Plex-Token=9KLQ-85tNAcS-Ga6sTcj
+#EXTINF:-1 tvg-id="DistritoComedia.mx@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/DistritoComediaLOGO2018.png/960px-DistritoComediaLOGO2018.png" group-title="Comedy" tvg-country="MX",Distrito Comedia (1080p)
+http://15.204.142.109:22880/TELEVISA-PROVEEDOR-DISTRITO-COMEDIA/index.m3u8
 #EXTINF:-1 tvg-id="ElChavoTV.mx@HD" tvg-logo="https://gia.tv/streams/pptv/211465.png" group-title="Kids" tvg-name="El Chavo TV" tvg-country="MX" tvg-language="Spanish" x-tier="community" x-status="verified" x-quality="720p",El Chavo TV (720p)
 https://183.giatvcdn.com/giatvplayout7/giatv-211465/playlist.m3u8
 #EXTINF:-1 tvg-id="WeatherSpy.mx@SD" tvg-logo="https://i.imgur.com/KIEKOt1.png" group-title="Weather" tvg-name="WeatherSpy" tvg-country="MX" tvg-language="Spanish" x-tier="community" x-status="verified" x-quality="720p",WeatherSpy (Mexico) (720p)
