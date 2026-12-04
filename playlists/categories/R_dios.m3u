@@ -1,8 +1,20 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/PremiumTV.xml,https://raw.githubusercontent.com/doms9/iptv/refs/heads/default/M3U8/TV.xml,https://epg.kanya.io/us/guide.xml.gz"
-# Rádios - 3 channels - rebuilt 2026-12-03 04:15 UTC (2026-12-02 11:15 PM EST)
+# Rádios - 6 channels - rebuilt 2026-12-04 02:09 UTC (2026-12-03 09:09 PM EST)
 #EXTINF:-1 radio="true" group-title="Rádios" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/avfm-logo-horizontal.png" tvg-id="premiumtv.international.avfm",AVFM
 https://uk2.streamingpulse.com/ssl/radioavfm
 #EXTINF:-1 radio="true" group-title="Rádios" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/logo-BATIDAFM-white.png" tvg-id="premiumtv.international.batida_fm",batida.fm
 https://stream-hls.bauermedia.pt/batidafm.aac/playlist.m3u8
 #EXTINF:-1 radio="true" group-title="Rádios" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/logo.png" tvg-id="premiumtv.international.marcoense_fm",Marcoense FM
 http://137.74.160.250:8000/;stream/1
+#EXTINF:-1 radio="true" group-title="Rádios" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Antena1-Açores.png" tvg-id="premiumtv.international.rtp_antena_1_acores",RTP Antena 1 Açores
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:161.0) Gecko/20100101 Firefox/161.0"
+#EXTVLCOPT:http-origin=https://www.rtp.pt
+https://streaming-live.rtp.pt/liveradio/antena1acores80a/playlist.m3u8
+#EXTINF:-1 radio="true" group-title="Rádios" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Antena1-Madeira.png" tvg-id="premiumtv.international.rtp_antena_1_madeira",RTP Antena 1 Madeira
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:161.0) Gecko/20100101 Firefox/161.0"
+#EXTVLCOPT:http-origin=https://www.rtp.pt
+https://streaming-live.rtp.pt/liveradio/antena1madeira80a/playlist.m3u8
+#EXTINF:-1 radio="true" group-title="Rádios" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Antena3-Madeira.png" tvg-id="premiumtv.international.rtp_antena_3_madeira",RTP Antena 3 Madeira
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:161.0) Gecko/20100101 Firefox/161.0"
+#EXTVLCOPT:http-origin=https://www.rtp.pt
+https://streaming-live.rtp.pt/liveradio/antena3madeira80a/playlist.m3u8

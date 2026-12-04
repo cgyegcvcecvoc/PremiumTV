@@ -8727,3 +8727,85 @@ ISSUES / ERRORS:
   * 3019 links returned a confirmed failure (see dead details).
   * This run started +23h 36m after its scheduled time (2026-12-02T04:29:00Z); GitHub's scheduler delayed it. The schedule guard (.github/workflows/schedule-guard.yml) now catches up on delayed or dropped slots.
 
+========================================================================================
+RUN ID:       20261204T020110Z-3048
+TIMESTAMP:    2026-12-03 09:09 PM EST (2026-12-04T02:01:10Z -> 2026-12-04T02:09:52Z)
+LABEL / TYPE: 8:17 PM recheck [recheck]
+STATUS:       WARNING (checked=True, duration=521.22s)
+PLAYLISTS:    working=17864 / unique=27534 (dead=3275, unverified=6395)
+COUNTRIES:    177 country playlists updated in playlists/countries/
+A&E CHANNELS: 205 working / 269 unique (playlists/AE_Channels.m3u)
+LOG EDITS:    +430 channels added / -539 channels removed (baseline: PremiumTV_all.m3u)
+ADDED CHANNELS (SAMPLE):
+  + [International] 江西卫视 (vbskycn-iptv) -> http://112.27.5.218:9901/tsfile/live/faacts/0138_1.m3u8?key=%5Bredacted%5D&playlive=1&authid=0
+  + [Ukraine] Viasat Kino Action (iptv-org) -> http://138.201.201.47/playlist.php?id=viasat_action
+  + [Ukraine] Viasat Kino Comedy (iptv-org) -> http://138.201.201.47/playlist.php?id=viasat_comedy
+  + [Ukraine] Viasat Kino (Ukraine) (iptv-org) -> http://138.201.201.47/playlist.php?id=viasat_kino
+  + [Ukraine] Viasat Kino World (iptv-org) -> http://138.201.201.47/playlist.php?id=viasat_world
+  + [Spain] Antena 3 Internacional (1080p) (iptv-org) -> http://138.59.177.78:9999/play/a08q/index.m3u8
+  + [International] CHC电影 (vbskycn-iptv) -> http://183.237.95.108:9901/tsfile/live/1008_1.m3u8?key=%5Bredacted%5D&playlive=0&authid=0
+  + [Russia] Kinoman (576p) (iptv-org) -> http://185.121.1.163:8083/Kinoman/index.m3u8
+  + [Mexico] FOX (1080p) (iptv-org) -> http://186.33.57.100:8000/play/a1t9/index.m3u8
+  + [Panama] TVMax (1080p) (iptv-org) -> http://186.33.57.100:8000/play/a27a/index.m3u8
+  + [Mexico] FOX Central Guatemala (1080p) (iptv-org) -> http://186.33.57.100:8000/play/a2on/index.m3u8
+  + [Mexico] FOX Central ElSalvador (1080p) (iptv-org) -> http://186.33.57.100:8000/play/a2po/index.m3u8
+  + [Mexico] FOX Central Nicaragua (1080p) (iptv-org) -> http://186.33.57.100:8000/play/a2r5/index.m3u8
+  + [USA] [Chile Copa] Coquimbo vs U De Chile (FAWA) (doms9) -> http://193.47.62.41/hls/GG888AQQQ.m3u8
+  + [USA] [Paraguay Copa] Rubio Nu vs Cerro Porteno (FAWA) (doms9) -> http://193.47.62.41/hls/GG888AQQQQ.m3u8
+  + [USA] [Handball EHF Euro Women] Hungary W vs Montenegro W (FAWA) (doms9) -> http://193.47.62.41/hls/GG888AQQQQa.m3u8
+  + [USA] [Denmark Cup] Lyngby vs Nordsjaelland (FAWA) (doms9) -> http://193.47.62.41/hls/KIKIKI.m3u8
+  + [USA] [Dutch KNVB Beker] Roda JC vs RKAV Volendam (FAWA) (doms9) -> http://193.47.62.41/hls/KIKIKIA.m3u8
+  + [USA] [Basketball Euroleague] Bayern Munchen vs Paris (FAWA) (doms9) -> http://193.47.62.41/hls/KIKIKIAA.m3u8
+  + [USA] [Swiss Cup] Xamax vs Servette (FAWA) (doms9) -> http://193.47.62.41/hls/KIKIKIAAQ.m3u8
+  + [USA] [France Ligue 3] Caen vs Cannes (FAWA) (doms9) -> http://193.47.62.41/hls/KIKIKIAAQQ.m3u8
+  + [USA] [Uruguay Liga AUF] Liverpool M vs Penarol (FAWA) (doms9) -> http://193.47.62.41/hls/MPMPMP.m3u8
+  + [USA] [Bolivia Division Profesional] Aurora vs Independiente (FAWA) (doms9) -> http://193.47.62.41/hls/MPMPMPA.m3u8
+  + [USA] [Mexico Liga MX] Monterrey vs Guadalajara Chivas (FAWA) (doms9) -> http://193.47.62.41/hls/MPMPMPAA.m3u8
+  + [USA] [NBA Basketball] Miami Heat vs Washington Wizards (FAWA) (doms9) -> http://193.47.62.41/hls/MPMPMPAAQ.m3u8
+  + [USA] [NBA Basketball] Chicago Bulls vs Cleveland Cavaliers (FAWA) (doms9) -> http://193.47.62.41/hls/MPMPMPAAQQ.m3u8
+  + [USA] [NBA Basketball] Portland Trail Blazers vs Utah Jazz (FAWA) (doms9) -> http://193.47.62.41/hls/MPMPMPAAQQQ.m3u8
+  + [USA] [Snooker] Snooker UK Championshipe 1 (FAWA) (doms9) -> http://193.47.62.41/hls/SASASAAQQ.m3u8
+  + [USA] [Basketball Euroleague] Hapoel Tel Aviv vs Olimpia Milano (FAWA) (doms9) -> http://193.47.62.41/hls/htttAA.m3u8
+  + [USA] [Bolivia Division Profesional] SA Bulo Bulo vs GV San Jose (FAWA) (doms9) -> http://193.47.62.41/hls/htttAAA.m3u8
+REMOVED CHANNELS (SAMPLE):
+  - [International] 西藏卫视 (previous) -> http://112.27.5.218:9901/tsfile/live/0111_1.m3u8?key=%5Bredacted%5D&playlive=1&authid=0
+  - [USA] Animal Planet Latin America HD (720p) [Geo-blocked] (previous) -> http://15.204.246.24:8080/AnimalPlanetHD/index.m3u8
+  - [USA] HBO Pop Latin America (1080p) [Geo-blocked] (previous) -> http://15.204.246.24:8080/HBOPOPHD/index.m3u8
+  - [USA] Warner Channel (720p) (previous) -> http://181.78.197.59:8000/play/a07s/index.m3u8
+  - [USA] HBO Xtreme Latin America (previous) -> http://181.78.61.202:8000/play/a02a
+  - [International] 铜梁综合 (previous) -> http://183.64.174.171:40123/ch1.m3u8?zzhongqd=
+  - [USA] [AEW Wrestling] AEW Dynamite (FAWA) (previous) -> http://193.47.62.41/hls/DKKK.m3u8
+  - [USA] [Paraguay Copa] Recoleta vs Sp Luqueno (FAWA) (previous) -> http://193.47.62.41/hls/GYYY.m3u8
+  - [USA] [Chile Copa] OHiggins vs Colo Colo (FAWA) (previous) -> http://193.47.62.41/hls/GYYYA.m3u8
+  - [USA] [Bolivia Division Profesional] The Strongest vs Nacional Potosi (FAWA) (previous) -> http://193.47.62.41/hls/GYYYAA.m3u8
+  - [USA] [Colombia Primera A] Atl Nacional vs Santa Fe (FAWA) (previous) -> http://193.47.62.41/hls/GYYYAAAA.m3u8
+  - [USA] [CONCACAF Central American Cup] Cartagines vs Alajuelense (FAWA) (previous) -> http://193.47.62.41/hls/RIIIA.m3u8
+  - [USA] [MLS League] St Louis City vs Los Angeles FC (FAWA) (previous) -> http://193.47.62.41/hls/RIIIAA.m3u8
+  - [USA] [Mexico Liga MX] Toluca vs Cruz Azul (FAWA) (previous) -> http://193.47.62.41/hls/RIIIAAA.m3u8
+  - [USA] [MLS League] San Jose Earthquakes vs Houston Dynamo (FAWA) (previous) -> http://193.47.62.41/hls/RIIIAAAA.m3u8
+  - [USA] [CONCACAF Championship Women] Panama W vs Haiti W (FAWA) (previous) -> http://193.47.62.41/hls/afff.m3u8
+  - [USA] [NBA Basketball] Dallas Mavericks vs Orlando Magic 1 (FAWA) (previous) -> http://193.47.62.44/hls/YMMMA.m3u8
+  - [USA] [NBA Basketball] San Antonio Spurs vs Toronto Raptors 1 (FAWA) (previous) -> http://193.47.62.44/hls/YMMMAA.m3u8
+  - [USA] [NBA Basketball] New Orleans Pelicans vs Los Angeles Lakers 1 (FAWA) (previous) -> http://193.47.62.50/hls/YMMMAAAAAQQ.m3u8
+  - [USA] [NBA Basketball] Los Angeles Clippers vs Minnesota Timberwolves 1 (FAWA) (previous) -> http://193.47.62.50/hls/YMMMAAAAAQQQ.m3u8
+  - [USA] [NBA Basketball] Atlanta Hawks vs Indiana Pacers (FAWA) (previous) -> http://193.47.62.55/hls/GIIII.m3u8
+  - [USA] [NBA Basketball] Oklahoma City Thunder vs Brooklyn Nets 1 (FAWA) (previous) -> http://193.47.62.55/hls/GIIIIQ.m3u8
+  - [USA] [NBA Basketball] Milwaukee Bucks vs New York Knicks 1 (FAWA) (previous) -> http://193.47.62.59/hls/YMMMAAAA.m3u8
+  - [USA] [NBA Basketball] Phoenix Suns vs Sacramento Kings 1 (FAWA) (previous) -> http://193.47.62.59/hls/YMMMAAAAA.m3u8
+  - [USA] Cartoon Network Latin America South Pacific (576p) (previous) -> http://45.167.1.138:8000/play/a00w
+  - [USA] Discovery Science Latin America (720p) (previous) -> http://45.171.64.30:6060/play/a007/index.m3u8
+  - [Argentina] El Trece Internacional Latin America (previous) -> http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/23.m3u8
+  - [India] Vision Punjab (previous) -> http://a-edge.bliscdn.com/VisionPunjabHD/tracks-v1a1/mono.m3u8
+  - [International] 浙江国际 (previous) -> http://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8
+  - [International] 之江纪录 (previous) -> http://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8
+ISSUES / ERRORS:
+  * Reference check 'StepDaddyLiveHD' failed: GET https://api.github.com/repos/gookie-dev/StepDaddyLiveHD failed: HTTP Error 403: rate limit exceeded
+  * Reference check 'dlive.sx' failed: GET https://dlive.sx/24-7-channels.php failed: <urlopen error [Errno -2] Name or service not known>
+  * Reference check 'Easy-Web-TV-M3u8' failed: GET https://api.github.com/repos/zhangboheng/Easy-Web-TV-M3u8 failed: HTTP Error 403: rate limit exceeded
+  * Reference check 'pflix' failed: GET https://pflix.net/live failed: HTTP Error 403: Forbidden
+  * [m3u] fetch/parse failed: GET https://api.github.com/repos/iprtl/m3u/contents/Pluto.m3u?ref=live failed: HTTP Error 403: rate limit exceeded
+  * Live-event gate refused 4 fixture(s) with no working feed.
+  * 6395 links could not be confirmed after retries (see unverified details).
+  * 3275 links returned a confirmed failure (see dead details).
+  * This run started +44m after its scheduled time (2026-12-04T01:17:00Z); GitHub's scheduler delayed it. The schedule guard (.github/workflows/schedule-guard.yml) now catches up on delayed or dropped slots.
+
