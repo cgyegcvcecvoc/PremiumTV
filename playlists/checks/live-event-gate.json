@@ -1,130 +1,26 @@
 {
   "schema": 1,
-  "generated_utc": "2026-12-03T07:17:28Z",
-  "entries": 7,
-  "fixtures": 4,
-  "non_fixture_entries": 3,
-  "non_fixture_working": 3,
+  "generated_utc": "2026-12-04T14:59:17Z",
+  "entries": 1,
+  "fixtures": 0,
+  "non_fixture_entries": 1,
+  "non_fixture_working": 1,
   "non_fixture_dropped": 0,
-  "working_entries": 6,
-  "published_entries": 6,
-  "published_fixtures": 3,
-  "refused_fixtures": 1,
-  "dropped_entries": 1,
-  "dropped_403": 1,
+  "working_entries": 1,
+  "published_entries": 1,
+  "published_fixtures": 0,
+  "refused_fixtures": 0,
+  "dropped_entries": 0,
+  "dropped_403": 0,
   "dropped_404": 0,
   "dropped_other": 0,
   "dropped_retired": 0,
   "status_counts": {
-    "blocked": 1,
-    "working": 6
+    "working": 1
   },
-  "refused": [
-    {
-      "key": "nbabasketball|clippers|timberwolves",
-      "title": "Timberwolves vs. Clippers",
-      "sport": "NBA Basketball",
-      "entries": 1
-    }
-  ],
-  "fixtures_detail": [
-    {
-      "key": "soccer|atlnacional|santafe",
-      "title": "Atl Nacional vs. Santa Fe",
-      "sport": "Soccer",
-      "entries": 1,
-      "working": 1,
-      "refused": false,
-      "feeds": [
-        {
-          "name": "[Colombia Primera A] Atl Nacional vs Santa Fe (FAWA)",
-          "url": "http://193.47.62.41/hls/GYYYAAAA.m3u8",
-          "sha256": "7b874907feffb95c83ff71e0c402603f076b68046763b34ae50feac5c50ff625",
-          "status": "working",
-          "outcome": "working",
-          "http_status": 200,
-          "reason": "hls, segment ok (65536 bytes)",
-          "segment_ok": true,
-          "kind": "hls-media"
-        }
-      ]
-    },
-    {
-      "key": "nbabasketball|losangelesclippers|minnesotatimberwolves",
-      "title": "Los Angeles Clippers vs. Minnesota Timberwolves",
-      "sport": "NBA Basketball",
-      "entries": 1,
-      "working": 1,
-      "refused": false,
-      "feeds": [
-        {
-          "name": "[NBA Basketball] Los Angeles Clippers vs Minnesota Timberwolves 2 (FAWA)",
-          "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/5edda1ab-c340-4101-b761-c89f2d08bc75/master.m3u8",
-          "sha256": "a560256265da8f574b19b534de2210f136035be4674739496b2722a6573bd67f",
-          "status": "working",
-          "outcome": "working",
-          "http_status": 200,
-          "reason": "hls, segment ok (65536 bytes)",
-          "segment_ok": true,
-          "kind": "hls-variant (3283 kbps)"
-        }
-      ]
-    },
-    {
-      "key": "nbabasketball|sanantoniospurs|torontoraptors",
-      "title": "San Antonio Spurs vs. Toronto Raptors",
-      "sport": "NBA Basketball",
-      "entries": 1,
-      "working": 1,
-      "refused": false,
-      "feeds": [
-        {
-          "name": "[NBA Basketball] San Antonio Spurs vs Toronto Raptors 1 (FAWA)",
-          "url": "http://193.47.62.44/hls/YMMMAA.m3u8",
-          "sha256": "cc678ef39ce989e65c034a5c41f6e1dacd1cf77aeb2f0db7d467ffe081b19706",
-          "status": "working",
-          "outcome": "working",
-          "http_status": 200,
-          "reason": "hls, segment ok (65536 bytes)",
-          "segment_ok": true,
-          "kind": "hls-media"
-        }
-      ]
-    },
-    {
-      "key": "nbabasketball|clippers|timberwolves",
-      "title": "Timberwolves vs. Clippers",
-      "sport": "NBA Basketball",
-      "entries": 1,
-      "working": 0,
-      "refused": true,
-      "feeds": [
-        {
-          "name": "[NBA] Timberwolves vs Clippers | Main Feed (FUTBOLX)",
-          "url": "https://tf.futbol-tv.online/timb/index.m3u8?token=%5Bredacted%5D&remote=no_check_ip",
-          "sha256": "6be6119c5493b03aaab5a77e7990a5fe2f54c6d63be082971a5395f062c1e9cf",
-          "status": "blocked",
-          "outcome": "dropped_403",
-          "http_status": 403,
-          "reason": "HTTP 403 (auth or geo-block)",
-          "segment_ok": null,
-          "kind": ""
-        }
-      ]
-    }
-  ],
+  "refused": [],
+  "fixtures_detail": [],
   "singleton_feeds": [
-    {
-      "name": "[AEW Wrestling] AEW Dynamite (FAWA)",
-      "url": "http://193.47.62.41/hls/DKKK.m3u8",
-      "sha256": "49c28ca74fa3dede76342656e269dc8bc25203e92c86f5510d4410a1459cdda3",
-      "status": "working",
-      "outcome": "working",
-      "http_status": 200,
-      "reason": "hls, segment ok (65536 bytes)",
-      "segment_ok": true,
-      "kind": "hls-media"
-    },
     {
       "name": "[Golf] Golf Australian Open (FAWA)",
       "url": "http://193.47.62.41/hls/afffa.m3u8",
@@ -135,39 +31,13 @@
       "reason": "hls, segment ok (65536 bytes)",
       "segment_ok": true,
       "kind": "hls-media"
-    },
-    {
-      "name": "[NBA] Minnesota Timberwolves at LA Clippers (SPRTSPASS)",
-      "url": "https://stonenode.s3.eu-north-1.amazonaws.com/wolves.m3u8",
-      "sha256": "44b54adc01026814a1a0ccfcada4168f502f45258bce3c963a3cd2937ed77724",
-      "status": "working",
-      "outcome": "working",
-      "http_status": 200,
-      "reason": "hls, segment ok (65536 bytes)",
-      "segment_ok": true,
-      "kind": "hls-variant (8571 kbps)"
     }
   ],
-  "dropped_event_url_sha256": [
-    "6be6119c5493b03aaab5a77e7990a5fe2f54c6d63be082971a5395f062c1e9cf"
-  ],
+  "dropped_event_url_sha256": [],
   "retired_event_url_sha256": [],
-  "newly_retired_event_url_sha256": [
-    "6be6119c5493b03aaab5a77e7990a5fe2f54c6d63be082971a5395f062c1e9cf"
-  ],
-  "playlist_entries": 17759,
+  "newly_retired_event_url_sha256": [],
+  "playlist_entries": 18649,
   "playlist": "playlists/PremiumTV.m3u",
   "applied": true,
-  "derived": [
-    {
-      "file": "playlists/countries/USA.m3u",
-      "removed": 1,
-      "entries": 3940
-    },
-    {
-      "file": "playlists/live/USA.m3u",
-      "removed": 1,
-      "entries": 3991
-    }
-  ]
+  "derived": []
 }
