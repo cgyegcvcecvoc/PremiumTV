@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Portugal.xml"
-# Portugal working channels (65) - updated 2026-12-04 02:01 UTC (2026-12-03 09:01 PM EST) - 8:17 PM recheck
+# Portugal working channels (65) - updated 2026-12-04 05:26 UTC (2026-12-04 12:26 AM EST) - 11:29 PM overnight recheck
 #EXTINF:-1 tvg-id="FUELTV.pt@EMEA" tvg-logo="https://i.imgur.com/I8mviBy.png" group-title="Sports" x-top-first="1" tvg-name="ספורט אקסטרים (FUEL TV)" tvg-chno="572" tvg-country="PT",FUEL TV (1080p)
 https://amg01074-fueltv-fueltvemeaen-rakuten-b6j62.amagi.tv/hls/amagi_hls_data_rakutenAA-fueltvemeaen/CDN/master.m3u8
 #EXTINF:-1 tvg-id="FUELTV.pt@AU" tvg-logo="https://i.imgur.com/I8mviBy.png" group-title="Sports" tvg-name="Fuel TV" tvg-chno="524" channel-id="custom.fueltv" tvg-country="PT" tvg-language="eng",FUEL TV AU (1080p)
@@ -84,7 +84,8 @@ https://pull-live-156-1.global.ssl.fastly.net/pc5865dc25400thmb-ea6bf03b14fa318f
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:161.0) Gecko/20100101 Firefox/161.0"
 #EXTVLCOPT:http-origin=https://www.rtp.pt
 #EXTVLCOPT:http-referrer=https://www.rtp.pt/play/direto/rtpacores
-https://streaming-live.rtp.pt/liverepeater/rtpacoresHD.smil/playlist.m3u8
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|361dcf6c7722365988b3dc92032a668c:b94b292f59fbc04d3bad05116341259c
+https://streaming-live.rtp.pt/liverepeater/rtpacoresHD.smil/manifest.mpd
 #EXTINF:-1 tvg-id="RTPMundo.pt@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/RTP_Mundo.svg/1920px-RTP_Mundo.svg.png" group-title="International" tvg-country="PT",RTP Mundo (576p)
 https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/rtp_internacional/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="International" tvg-id="SIC.pt" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/SIC.pt.png" tvg-country="PT",SIC
