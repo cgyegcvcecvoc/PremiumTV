@@ -772,10 +772,13 @@ def classify(name: str, group: str = "", tvg_id: str = "", url: str = "",
         if LIFESTYLE.search(group_text):
             return "Lifestyle"
 
-    # 4. The inherited group, when it says something else useful.
+    # 4. The inherited group, when it says something else useful. A
+    #    "<group> Backups" label is this module's own companion shelf, not a
+    #    genre, so an entry that still carries one goes on the base category
+    #    rather than starting a "... Backups Backups" group.
     normalized = normalize_group(group)
     if normalized:
-        return normalized
+        return base_category(normalized)
 
     # 5. What the other indexes that publish this channel call it.
     vote = lookup_group_vote(name)
@@ -812,18 +815,30 @@ def clean_display_name(name: str) -> str:
 def identity_name(name: str) -> str:
     """The name two entries must share to be the same channel.
 
-    ``clean_display_name`` drops tags, but a title with no Latin letters
-    (Chinese, Korean, Cyrillic) can clean down to nothing. An empty key would
-    merge every such title into one "channel" - 341 published entries across
-    271 Chinese ones were being folded together that way - so an empty result
-    falls back to the raw name, which those entries still spell differently.
+    ``clean_display_name`` drops the quality, provider and ``(Backup N)`` tags,
+    which is what lets a published spare rejoin its primary on the next rebuild.
+    A title with no Latin letters (Chinese, Korean, Cyrillic) cleans down to a
+    non-empty name whose ``norm_key`` is empty; identity keeps those letters
+    through [identity_key] instead of falling back to the raw text, because the
+    raw text still carries the ``(Backup N)`` tag that was just removed. A name
+    that cleans down to nothing at all (blank, emoji only) keeps its raw
+    spelling and is given a key of its own by the caller.
     """
-    cleaned = clean_display_name(name)
-    if norm_key(cleaned):
-        return cleaned
-    # The raw name may be blank or nothing but emoji; return that and let the
-    # caller's empty-key guard keep the entry on its own.
-    return (name or "").strip()
+    cleaned = clean_display_name(name).strip()
+    return cleaned or (name or "").strip()
+
+
+def identity_key(text: str) -> str:
+    """Squeeze a display name for comparison, keeping every script's letters.
+
+    ``norm_key`` keeps only ASCII letters and digits, so "КФУ ТВ" and
+    "КФУ ТВ (Backup 1)" both key to "" - and the published backup was treated
+    as a new channel that happened to share a name: it was promoted to a
+    primary of its own, renumbered, and left a duplicate "(Backup 1)" beside a
+    non-continuous run of numbers. Identity drops spacing and punctuation but
+    keeps the letters, so a spare rejoins its primary in any script.
+    """
+    return re.sub(r"[\W_]+", "", (text or "").casefold())
 
 
 def quality_score(name: str) -> int:
@@ -1041,7 +1056,7 @@ def identity_groups(channels: list) -> list[list]:
     """
     by_name: dict[str, list] = collections.defaultdict(list)
     for channel in channels:
-        name_key = norm_key(identity_name(_get(channel, "name")))
+        name_key = identity_key(identity_name(_get(channel, "name")))
         if not name_key:
             # Nothing to compare: the entry stays its own channel rather than
             # joining every other nameless entry.
@@ -1122,6 +1137,11 @@ def split_primary_backups(channels: list, max_backups: int = 0) -> tuple[list, l
         # genuinely better new feed can take the primary slot.
         members = sorted(members, key=_member_sort_key)
         main = members[0]
+        # A tagged spare only leads its group when the untagged primary left the
+        # playlist. It has to be published under the channel's own name, or the
+        # number it still carries collides with the first spare numbered below.
+        if _BACKUP_TAG.search(_get(main, "name")):
+            main.name = clean_display_name(_get(main, "name"))
         main_category = category_of(main) or classify(
             _get(main, "name"), main.attrs.get("group-title", ""),
             main.attrs.get("tvg-id", ""), _get(main, "url"), country_of(main))

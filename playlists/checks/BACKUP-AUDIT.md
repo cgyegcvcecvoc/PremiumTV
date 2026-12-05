@@ -1,21 +1,21 @@
 # Backup and channel integrity audit
 
-- **Generated:** 2026-12-04T21:39:17Z
+- **Generated:** 2026-12-05T14:51:10Z
 - **Playlist:** `playlists/PremiumTV.m3u`
-- **Entries:** 20,256 — **15,794 unique channels**, **4,462 backup feeds**
-- **Channels with at least one backup:** 2,357
+- **Entries:** 20,256 — **15,785 unique channels**, **4,471 backup feeds**
+- **Channels with at least one backup:** 2,365
 - **Duplicate stream URLs:** 0
-- **Duplicate backup names:** 2
+- **Duplicate backup names:** 0
 - **Backup feeds without a primary channel:** 0
-- **Missing `tvg-id`:** 0 — **missing logo:** 1249
+- **Missing `tvg-id`:** 0 — **missing logo:** 1246
 - **Guides in the main header:** 3 (own guide + fallbacks)
-- **Category files checked:** 145
+- **Category files checked:** 144
 
 ## Quality labels in `PremiumTV.m3u`
 
 | Label | Channels |
 |---|---:|
-| unlabelled | 9,072 |
+| unlabelled | 9,063 |
 | 1080p | 3,058 |
 | 720p | 2,472 |
 | 576p | 623 |
@@ -137,8 +137,7 @@
 | `Entertainment.m3u` | Entertainment | 814 | 0 | yes | 0 | yes |
 | `Entertainment_Backups.m3u` | Entertainment Backups | 0 | 321 | yes | 0 | yes |
 | `Europe.m3u` | Europe | 411 | 0 | yes | 0 | yes |
-| `Europe_Backups.m3u` | Europe Backups | 0 | 9 | yes | 0 | yes |
-| `Eventuales_Backups.m3u` | Eventuales Backups | 0 | 4 | yes | 0 | yes |
+| `Europe_Backups.m3u` | Europe Backups | 0 | 14 | yes | 0 | yes |
 | `Extremadura.m3u` | Extremadura | 3 | 0 | yes | 0 | yes |
 | `Family.m3u` | Family | 30 | 0 | yes | 0 | yes |
 | `Family_Backups.m3u` | Family Backups | 0 | 15 | yes | 0 | yes |
@@ -163,8 +162,8 @@
 | `Int_Europa_Backups.m3u` | Int. Europa Backups | 0 | 3 | yes | 0 | yes |
 | `Int_Otros.m3u` | Int. Otros | 6 | 0 | yes | 0 | yes |
 | `Int_frica.m3u` | Int. África | 3 | 0 | yes | 0 | yes |
-| `International.m3u` | International | 3,051 | 0 | yes | 0 | yes |
-| `International_Backups.m3u` | International Backups | 0 | 484 | yes | 0 | yes |
+| `International.m3u` | International | 3,050 | 0 | yes | 0 | yes |
+| `International_Backups.m3u` | International Backups | 0 | 485 | yes | 0 | yes |
 | `Kids.m3u` | Kids | 334 | 0 | yes | 0 | yes |
 | `Kids_Backups.m3u` | Kids Backups | 0 | 125 | yes | 0 | yes |
 | `L_N_More_Cities.m3u` | LᴏᴄᴀʟNᴏᴡ: More Cities | 130 | 0 | yes | 0 | yes |
@@ -187,14 +186,14 @@
 | `NZ.m3u` | NZ | 90 | 0 | yes | 0 | yes |
 | `NZ_Backups.m3u` | NZ Backups | 0 | 37 | yes | 0 | yes |
 | `News.m3u` | News | 1,133 | 0 | yes | 0 | yes |
-| `News_Backups.m3u` | News Backups | 0 | 447 | yes | 0 | yes |
+| `News_Backups.m3u` | News Backups | 0 | 451 | yes | 0 | yes |
 | `North_America.m3u` | North America | 166 | 0 | yes | 0 | yes |
 | `North_America_Backups.m3u` | North America Backups | 0 | 5 | yes | 0 | yes |
 | `Nz.m3u` | Nz | 13 | 0 | yes | 0 | yes |
 | `Online_TV.m3u` | Online TV | 4 | 0 | yes | 0 | yes |
 | `Online_TV_Backups.m3u` | Online TV Backups | 0 | 6 | yes | 0 | yes |
-| `Other.m3u` | Other | 427 | 0 | yes | 0 | yes |
-| `Other_Backups.m3u` | Other Backups | 0 | 74 | yes | 0 | yes |
+| `Other.m3u` | Other | 421 | 0 | yes | 0 | yes |
+| `Other_Backups.m3u` | Other Backups | 0 | 79 | yes | 0 | yes |
 | `PBS.m3u` | PBS | 41 | 0 | yes | 0 | yes |
 | `PBS_Backups.m3u` | PBS Backups | 0 | 32 | yes | 0 | yes |
 | `Pa_s_Vasco.m3u` | País Vasco | 9 | 0 | yes | 0 | yes |
@@ -212,8 +211,8 @@
 | `Series_Backups.m3u` | Series Backups | 0 | 223 | yes | 0 | yes |
 | `South_America.m3u` | South America | 244 | 0 | yes | 0 | yes |
 | `South_America_Backups.m3u` | South America Backups | 0 | 5 | yes | 0 | yes |
-| `Sports.m3u` | Sports | 856 | 0 | yes | 0 | yes |
-| `Sports_Backups.m3u` | Sports Backups | 0 | 356 | yes | 0 | yes |
+| `Sports.m3u` | Sports | 855 | 0 | yes | 0 | yes |
+| `Sports_Backups.m3u` | Sports Backups | 0 | 357 | yes | 0 | yes |
 | `Tv_Celebrities.m3u` | Tv Celebrities | 5 | 0 | yes | 0 | yes |
 | `UK.m3u` | UK | 14 | 0 | yes | 0 | yes |
 | `United_Kingdom.m3u` | United Kingdom | 279 | 0 | yes | 0 | yes |
@@ -226,9 +225,8 @@
 
 ## Problems
 
-- 2 backup name(s) are not unique
-- 3 channel(s) have non-continuous backup numbers
+None: every backup name is unique, every backup has its primary channel, backup numbers are continuous, and every category file matches the published playlist entry for entry.
 
 ## Notes
 
-- 1249 channel(s) have no logo
+- 1246 channel(s) have no logo

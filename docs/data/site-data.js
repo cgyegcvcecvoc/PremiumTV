@@ -2184,9 +2184,9 @@ window.SITE_DATA = {
  ],
  "lineup": {
   "entries": 20256,
-  "unique_channels": 15794,
-  "backup_feeds": 4462,
-  "channels_with_backups": 2357,
+  "unique_channels": 15785,
+  "backup_feeds": 4471,
+  "channels_with_backups": 2365,
   "categories": 122,
   "countries": 177,
   "qualities": {
@@ -2197,7 +2197,7 @@ window.SITE_DATA = {
    "480p": 291,
    "lower": 217,
    "generic_hd_sd": 0,
-   "unlabelled": 9072
+   "unlabelled": 9063
   },
   "hd_channels": 5569,
   "featured": [
@@ -2295,8 +2295,8 @@ window.SITE_DATA = {
   "groups": [
    {
     "name": "Sports",
-    "channels": 856,
-    "backups": 356,
+    "channels": 855,
+    "backups": 357,
     "samples": [
      "ESPN",
      "NFL Network",
@@ -2430,8 +2430,8 @@ window.SITE_DATA = {
    },
    {
     "name": "International",
-    "channels": 3051,
-    "backups": 484,
+    "channels": 3050,
+    "backups": 485,
     "samples": [
      "Суспільне Суми Ⓢ",
      "Суспільне Хмельницький Ⓢ",
@@ -2446,7 +2446,7 @@ window.SITE_DATA = {
    {
     "name": "News",
     "channels": 1133,
-    "backups": 447,
+    "backups": 451,
     "samples": [
      "CNN",
      "Sky News",
@@ -2551,7 +2551,7 @@ window.SITE_DATA = {
    {
     "name": "Europe",
     "channels": 411,
-    "backups": 9,
+    "backups": 14,
     "samples": [
      "ЕГЭ ТВ",
      "Красная линия",
@@ -3570,17 +3570,6 @@ window.SITE_DATA = {
     "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/PremiumTV.m3u"
    },
    {
-    "name": "Eventuales",
-    "channels": 2,
-    "backups": 4,
-    "samples": [
-     "+24",
-     "¡HOLA! Play"
-    ],
-    "file": "",
-    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/PremiumTV.m3u"
-   },
-   {
     "name": "FEATURED",
     "channels": 2,
     "backups": 0,
@@ -3734,6 +3723,16 @@ window.SITE_DATA = {
     "backups": 1,
     "samples": [
      "EarthDay 365"
+    ],
+    "file": "",
+    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/PremiumTV.m3u"
+   },
+   {
+    "name": "Eventuales",
+    "channels": 1,
+    "backups": 1,
+    "samples": [
+     "¡HOLA! Play"
     ],
     "file": "",
     "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/PremiumTV.m3u"
@@ -3900,8 +3899,8 @@ window.SITE_DATA = {
    },
    {
     "name": "Other",
-    "channels": 427,
-    "backups": 74,
+    "channels": 421,
+    "backups": 79,
     "samples": [
      "江西卫视",
      "金川新闻综合",

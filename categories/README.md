@@ -1,6 +1,6 @@
 # Category shelf
 
-- **Shelf rebuilt:** 2026-12-04 21:39 UTC (2026-12-04 04:39 PM EST) — _manual re-scrape (run-scrape.txt)_
+- **Shelf rebuilt:** 2026-12-05 14:51 UTC (2026-12-05 09:51 AM EST) — _backup audit repair_
 - **Sources:** [`playlists/PremiumTV.m3u`](../playlists/PremiumTV.m3u) for `All/`, [`playlists/live/USA.m3u`](../playlists/live/USA.m3u) for `USA.m3u` and `USA/`
 - **Order:** Sports -> Lifestyle -> Fox Channels -> CBS -> NBC -> NBC Sports Channels -> Cartoons -> PBS -> Game Shows (each followed by its own Backups group), then the long tail by size, `Other` last — the published order from `scripts/categorize.py`.
 - **One entry per channel:** a channel's spare feeds sit right after it in its `<category> Backups` group, best quality first.
@@ -86,8 +86,8 @@ One file per category for the whole library (US channels first inside a category
 
 | # | Category | Channels | Playlist |
 |---|---|---:|---|
-| 1 | Sports | 856 | [`Sports.m3u`](All/Sports.m3u) |
-| 2 | Sports Backups | 356 | [`Sports_Backups.m3u`](All/Sports_Backups.m3u) |
+| 1 | Sports | 855 | [`Sports.m3u`](All/Sports.m3u) |
+| 2 | Sports Backups | 357 | [`Sports_Backups.m3u`](All/Sports_Backups.m3u) |
 | 3 | Lifestyle | 667 | [`Lifestyle.m3u`](All/Lifestyle.m3u) |
 | 4 | Lifestyle Backups | 269 | [`Lifestyle_Backups.m3u`](All/Lifestyle_Backups.m3u) |
 | 5 | Fox Channels | 110 | [`Fox_Channels.m3u`](All/Fox_Channels.m3u) |
@@ -104,10 +104,10 @@ One file per category for the whole library (US channels first inside a category
 | 16 | PBS Backups | 32 | [`PBS_Backups.m3u`](All/PBS_Backups.m3u) |
 | 17 | Game Shows | 40 | [`Game_Shows.m3u`](All/Game_Shows.m3u) |
 | 18 | Game Shows Backups | 47 | [`Game_Shows_Backups.m3u`](All/Game_Shows_Backups.m3u) |
-| 19 | International | 3051 | [`International.m3u`](All/International.m3u) |
-| 20 | International Backups | 484 | [`International_Backups.m3u`](All/International_Backups.m3u) |
+| 19 | International | 3050 | [`International.m3u`](All/International.m3u) |
+| 20 | International Backups | 485 | [`International_Backups.m3u`](All/International_Backups.m3u) |
 | 21 | News | 1133 | [`News.m3u`](All/News.m3u) |
-| 22 | News Backups | 447 | [`News_Backups.m3u`](All/News_Backups.m3u) |
+| 22 | News Backups | 451 | [`News_Backups.m3u`](All/News_Backups.m3u) |
 | 23 | Music | 1070 | [`Music.m3u`](All/Music.m3u) |
 | 24 | Music Backups | 275 | [`Music_Backups.m3u`](All/Music_Backups.m3u) |
 | 25 | Movies | 1007 | [`Movies.m3u`](All/Movies.m3u) |
@@ -121,7 +121,7 @@ One file per category for the whole library (US channels first inside a category
 | 33 | Documentary | 431 | [`Documentary.m3u`](All/Documentary.m3u) |
 | 34 | Documentary Backups | 189 | [`Documentary_Backups.m3u`](All/Documentary_Backups.m3u) |
 | 35 | Europe | 411 | [`Europe.m3u`](All/Europe.m3u) |
-| 36 | Europe Backups | 9 | [`Europe_Backups.m3u`](All/Europe_Backups.m3u) |
+| 36 | Europe Backups | 14 | [`Europe_Backups.m3u`](All/Europe_Backups.m3u) |
 | 37 | Kids | 334 | [`Kids.m3u`](All/Kids.m3u) |
 | 38 | Kids Backups | 125 | [`Kids_Backups.m3u`](All/Kids_Backups.m3u) |
 | 39 | Canada | 330 | [`Canada.m3u`](All/Canada.m3u) |
@@ -225,12 +225,11 @@ One file per category for the whole library (US channels first inside a category
 | 137 | Relax | 3 | [`Relax.m3u`](All/Relax.m3u) |
 | 138 | Romance | 3 | [`Romance.m3u`](All/Romance.m3u) |
 | 139 | Animals + Nature Backups | 4 | [`Animals_Nature_Backups.m3u`](All/Animals_Nature_Backups.m3u) |
-| 140 | Eventuales Backups | 4 | [`Eventuales_Backups.m3u`](All/Eventuales_Backups.m3u) |
-| 141 | Sci-Fi Backups | 4 | [`Sci_Fi_Backups.m3u`](All/Sci_Fi_Backups.m3u) |
-| 142 | Westerns Backups | 4 | [`Westerns_Backups.m3u`](All/Westerns_Backups.m3u) |
-| 143 | INSPIRATION + FAITH Backups | 3 | [`INSPIRATION_FAITH_Backups.m3u`](All/INSPIRATION_FAITH_Backups.m3u) |
-| 144 | Other | 427 | [`Other.m3u`](All/Other.m3u) |
-| 145 | Other Backups | 74 | [`Other_Backups.m3u`](All/Other_Backups.m3u) |
+| 140 | Sci-Fi Backups | 4 | [`Sci_Fi_Backups.m3u`](All/Sci_Fi_Backups.m3u) |
+| 141 | Westerns Backups | 4 | [`Westerns_Backups.m3u`](All/Westerns_Backups.m3u) |
+| 142 | INSPIRATION + FAITH Backups | 3 | [`INSPIRATION_FAITH_Backups.m3u`](All/INSPIRATION_FAITH_Backups.m3u) |
+| 143 | Other | 421 | [`Other.m3u`](All/Other.m3u) |
+| 144 | Other Backups | 79 | [`Other_Backups.m3u`](All/Other_Backups.m3u) |
 
 Groups smaller than 3 channels keep no file of their own; they stay in `playlists/PremiumTV.m3u`.
 
