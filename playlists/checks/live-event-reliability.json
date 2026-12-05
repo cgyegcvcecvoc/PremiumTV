@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generated_utc": "2026-12-05T00:26:28Z",
+  "generated_utc": "2026-12-05T03:14:09Z",
   "playlist": "playlists/PremiumTV.m3u",
-  "scrape_run_id": "20261205T001805Z-3017",
+  "scrape_run_id": "20261205T030406Z-3217",
   "health_check_completed": true,
   "exact_url_evidence_available": true,
   "policy": {
@@ -13,10 +13,139 @@
     "minimum_origin_families": 2,
     "duplicate_urls_count_once": true
   },
-  "fixture_count": 12,
-  "compliant_count": 1,
-  "deficit_count": 11,
+  "fixture_count": 17,
+  "compliant_count": 3,
+  "deficit_count": 14,
   "fixtures": [
+    {
+      "sport": "BKFC Fight Night",
+      "league": "BKFC Fight Night",
+      "home": "BKFC Fight Night : Pague",
+      "away": "Richman",
+      "title": "BKFC Fight Night : Pague vs. Richman",
+      "key": "bkfcfightnight|bkfcfightnightpague|richman",
+      "feed_count": 1,
+      "confirmed_feed_count": 1,
+      "confirmed_primary_count": 1,
+      "confirmed_backup_count": 0,
+      "primary_ready": false,
+      "backup_ready": false,
+      "origin_families": [
+        "193.47.62.41"
+      ],
+      "providers": [
+        "FAWA"
+      ],
+      "ingest_sources": [
+        "doms9",
+        "doms9-events"
+      ],
+      "policy_met": false,
+      "deficits": [
+        "needs 1 more confirmed primary feed(s)",
+        "needs 1 more confirmed dedicated backup feed(s)",
+        "needs 1 more independent origin family/families"
+      ],
+      "feeds": [
+        {
+          "fingerprint": "ec668beb0ca5",
+          "role": "primary",
+          "status": "reachable",
+          "provider": "FAWA",
+          "origin_family": "193.47.62.41",
+          "ingest_sources": [
+            "doms9",
+            "doms9-events"
+          ]
+        }
+      ]
+    },
+    {
+      "sport": "Boxing",
+      "league": "Boxing",
+      "home": "BKFC Fight Night: Pague",
+      "away": "Richman",
+      "title": "BKFC Fight Night: Pague vs. Richman",
+      "key": "boxing|bkfcfightnightpague|richman",
+      "feed_count": 1,
+      "confirmed_feed_count": 1,
+      "confirmed_primary_count": 1,
+      "confirmed_backup_count": 0,
+      "primary_ready": false,
+      "backup_ready": false,
+      "origin_families": [
+        "hereisman.net"
+      ],
+      "providers": [
+        "ISTRMEAST"
+      ],
+      "ingest_sources": [
+        "doms9",
+        "doms9-events"
+      ],
+      "policy_met": false,
+      "deficits": [
+        "needs 1 more confirmed primary feed(s)",
+        "needs 1 more confirmed dedicated backup feed(s)",
+        "needs 1 more independent origin family/families"
+      ],
+      "feeds": [
+        {
+          "fingerprint": "1ccf05f53419",
+          "role": "primary",
+          "status": "reachable",
+          "provider": "ISTRMEAST",
+          "origin_family": "hereisman.net",
+          "ingest_sources": [
+            "doms9",
+            "doms9-events"
+          ]
+        }
+      ]
+    },
+    {
+      "sport": "College Football",
+      "league": "CFB",
+      "home": "Boise St",
+      "away": "San Diego St.",
+      "title": "Boise St vs. San Diego St.",
+      "key": "collegefootball|boisest|sandiegost",
+      "feed_count": 1,
+      "confirmed_feed_count": 1,
+      "confirmed_primary_count": 1,
+      "confirmed_backup_count": 0,
+      "primary_ready": false,
+      "backup_ready": false,
+      "origin_families": [
+        "hereisman.net"
+      ],
+      "providers": [
+        "ISTRMEAST"
+      ],
+      "ingest_sources": [
+        "doms9",
+        "doms9-events"
+      ],
+      "policy_met": false,
+      "deficits": [
+        "needs 1 more confirmed primary feed(s)",
+        "needs 1 more confirmed dedicated backup feed(s)",
+        "needs 1 more independent origin family/families"
+      ],
+      "feeds": [
+        {
+          "fingerprint": "7d4d2de5b04c",
+          "role": "primary",
+          "status": "reachable",
+          "provider": "ISTRMEAST",
+          "origin_family": "hereisman.net",
+          "ingest_sources": [
+            "doms9",
+            "doms9-events"
+          ]
+        }
+      ]
+    },
     {
       "sport": "College Football",
       "league": "NCAA American Football",
@@ -106,10 +235,10 @@
     {
       "sport": "College Football",
       "league": "CFB",
-      "home": "Liberty Flames",
-      "away": "Jacksonville State",
-      "title": "Liberty Flames vs. Jacksonville State",
-      "key": "collegefootball|jacksonvillestate|libertyflames",
+      "home": "New Mexico",
+      "away": "North Dakota State",
+      "title": "New Mexico vs. North Dakota State",
+      "key": "collegefootball|newmexico|northdakotastate",
       "feed_count": 2,
       "confirmed_feed_count": 2,
       "confirmed_primary_count": 2,
@@ -117,7 +246,7 @@
       "primary_ready": true,
       "backup_ready": false,
       "origin_families": [
-        "193.47.62.41",
+        "193.47.62.50",
         "hereisman.net"
       ],
       "providers": [
@@ -134,7 +263,7 @@
       ],
       "feeds": [
         {
-          "fingerprint": "32ecc2708708",
+          "fingerprint": "9d90baba4288",
           "role": "primary",
           "status": "reachable",
           "provider": "ISTRMEAST",
@@ -144,49 +273,6 @@
             "doms9-events"
           ]
         },
-        {
-          "fingerprint": "48c8e7ad0803",
-          "role": "primary",
-          "status": "reachable",
-          "provider": "FAWA",
-          "origin_family": "193.47.62.41",
-          "ingest_sources": [
-            "doms9",
-            "doms9-events"
-          ]
-        }
-      ]
-    },
-    {
-      "sport": "College Football",
-      "league": "NCAA American Football",
-      "home": "New Mexico",
-      "away": "North Dakota State",
-      "title": "New Mexico vs. North Dakota State",
-      "key": "collegefootball|newmexico|northdakotastate",
-      "feed_count": 1,
-      "confirmed_feed_count": 1,
-      "confirmed_primary_count": 1,
-      "confirmed_backup_count": 0,
-      "primary_ready": false,
-      "backup_ready": false,
-      "origin_families": [
-        "193.47.62.50"
-      ],
-      "providers": [
-        "FAWA"
-      ],
-      "ingest_sources": [
-        "doms9",
-        "doms9-events"
-      ],
-      "policy_met": false,
-      "deficits": [
-        "needs 1 more confirmed primary feed(s)",
-        "needs 1 more confirmed dedicated backup feed(s)",
-        "needs 1 more independent origin family/families"
-      ],
-      "feeds": [
         {
           "fingerprint": "58ecfa43807a",
           "role": "primary",
@@ -203,10 +289,10 @@
     {
       "sport": "College Football",
       "league": "NCAA Men",
-      "home": "Niagara",
-      "away": "Mount St Mary's",
-      "title": "Niagara vs. Mount St Mary's",
-      "key": "collegefootball|mountstmarys|niagara",
+      "home": "Norfolk St.",
+      "away": "Florida A&M",
+      "title": "Norfolk St. vs. Florida A&M",
+      "key": "collegefootball|floridaam|norfolkst",
       "feed_count": 1,
       "confirmed_feed_count": 1,
       "confirmed_primary_count": 1,
@@ -231,7 +317,7 @@
       ],
       "feeds": [
         {
-          "fingerprint": "89ded4212cc6",
+          "fingerprint": "8fb20ea08ed4",
           "role": "primary",
           "status": "reachable",
           "provider": "ISTRMEAST",
@@ -245,65 +331,24 @@
     },
     {
       "sport": "College Football",
-      "league": "NCAA Men",
-      "home": "Tennessee Tigers",
-      "away": "Grambling St.",
-      "title": "Tennessee Tigers vs. Grambling St.",
-      "key": "collegefootball|gramblingst|tennesseetigers",
-      "feed_count": 1,
-      "confirmed_feed_count": 1,
-      "confirmed_primary_count": 1,
-      "confirmed_backup_count": 0,
-      "primary_ready": false,
-      "backup_ready": false,
-      "origin_families": [
-        "hereisman.net"
-      ],
-      "providers": [
-        "ISTRMEAST"
-      ],
-      "ingest_sources": [
-        "doms9",
-        "doms9-events"
-      ],
-      "policy_met": false,
-      "deficits": [
-        "needs 1 more confirmed primary feed(s)",
-        "needs 1 more confirmed dedicated backup feed(s)",
-        "needs 1 more independent origin family/families"
-      ],
-      "feeds": [
-        {
-          "fingerprint": "535b3f666054",
-          "role": "primary",
-          "status": "reachable",
-          "provider": "ISTRMEAST",
-          "origin_family": "hereisman.net",
-          "ingest_sources": [
-            "doms9",
-            "doms9-events"
-          ]
-        }
-      ]
-    },
-    {
-      "sport": "College Football",
-      "league": "NCAA American Football",
+      "league": "CFB",
       "home": "Utah",
       "away": "Texas Tech",
       "title": "Utah vs. Texas Tech",
       "key": "collegefootball|texastech|utah",
-      "feed_count": 1,
-      "confirmed_feed_count": 1,
-      "confirmed_primary_count": 1,
+      "feed_count": 2,
+      "confirmed_feed_count": 2,
+      "confirmed_primary_count": 2,
       "confirmed_backup_count": 0,
-      "primary_ready": false,
+      "primary_ready": true,
       "backup_ready": false,
       "origin_families": [
-        "193.47.62.59"
+        "193.47.62.59",
+        "hereisman.net"
       ],
       "providers": [
-        "FAWA"
+        "FAWA",
+        "ISTRMEAST"
       ],
       "ingest_sources": [
         "doms9",
@@ -311,11 +356,20 @@
       ],
       "policy_met": false,
       "deficits": [
-        "needs 1 more confirmed primary feed(s)",
-        "needs 1 more confirmed dedicated backup feed(s)",
-        "needs 1 more independent origin family/families"
+        "needs 1 more confirmed dedicated backup feed(s)"
       ],
       "feeds": [
+        {
+          "fingerprint": "558e3376e41d",
+          "role": "primary",
+          "status": "reachable",
+          "provider": "ISTRMEAST",
+          "origin_family": "hereisman.net",
+          "ingest_sources": [
+            "doms9",
+            "doms9-events"
+          ]
+        },
         {
           "fingerprint": "9725f1c31099",
           "role": "primary",
@@ -375,23 +429,25 @@
     {
       "sport": "NBA Basketball",
       "league": "NBA Basketball",
-      "home": "Atlanta Hawks",
-      "away": "Philadelphia 76ers",
-      "title": "Atlanta Hawks vs. Philadelphia 76ers",
-      "key": "nbabasketball|atlantahawks|philadelphia76ers",
-      "feed_count": 3,
-      "confirmed_feed_count": 3,
+      "home": "Dallas Mavericks",
+      "away": "San Antonio Spurs",
+      "title": "Dallas Mavericks vs. San Antonio Spurs",
+      "key": "nbabasketball|dallasmavericks|sanantoniospurs",
+      "feed_count": 4,
+      "confirmed_feed_count": 4,
       "confirmed_primary_count": 2,
-      "confirmed_backup_count": 1,
+      "confirmed_backup_count": 2,
       "primary_ready": true,
       "backup_ready": true,
       "origin_families": [
         "193.47.62.55",
         "candyshop.st",
+        "hereisman.net",
         "kdptepw.cn"
       ],
       "providers": [
         "FAWA",
+        "ISTRMEAST",
         "STRMGATE"
       ],
       "ingest_sources": [
@@ -402,7 +458,7 @@
       "deficits": [],
       "feeds": [
         {
-          "fingerprint": "9b6b6168c3c3",
+          "fingerprint": "0bc3d0f2c5aa",
           "role": "primary",
           "status": "reachable",
           "provider": "FAWA",
@@ -413,7 +469,7 @@
           ]
         },
         {
-          "fingerprint": "44ac73014e6f",
+          "fingerprint": "115b888db3f7",
           "role": "primary",
           "status": "reachable",
           "provider": "FAWA",
@@ -424,7 +480,18 @@
           ]
         },
         {
-          "fingerprint": "7fb9222fd99f",
+          "fingerprint": "97b698140304",
+          "role": "backup",
+          "status": "reachable",
+          "provider": "ISTRMEAST",
+          "origin_family": "hereisman.net",
+          "ingest_sources": [
+            "doms9",
+            "doms9-events"
+          ]
+        },
+        {
+          "fingerprint": "089079e4a30a",
           "role": "backup",
           "status": "reachable",
           "provider": "STRMGATE",
@@ -437,12 +504,12 @@
       ]
     },
     {
-      "sport": "NHL Hockey",
-      "league": "NHL",
-      "home": "San Jose Sharks",
-      "away": "New York Islanders",
-      "title": "San Jose Sharks vs. New York Islanders",
-      "key": "nhlhockey|newyorkislanders|sanjosesharks",
+      "sport": "NBA Basketball",
+      "league": "NBA",
+      "home": "Philadelphia 76ers",
+      "away": "Atlanta Hawks",
+      "title": "Philadelphia 76ers vs. Atlanta Hawks",
+      "key": "nbabasketball|atlantahawks|philadelphia76ers",
       "feed_count": 1,
       "confirmed_feed_count": 1,
       "confirmed_primary_count": 1,
@@ -467,7 +534,7 @@
       ],
       "feeds": [
         {
-          "fingerprint": "09fdbccafd04",
+          "fingerprint": "9bcdc72348b1",
           "role": "primary",
           "status": "reachable",
           "provider": "STRMGATE",
@@ -480,12 +547,12 @@
       ]
     },
     {
-      "sport": "Paraguay Copa de Primera",
-      "league": "Paraguay Copa de Primera",
-      "home": "Guarani",
-      "away": "Sportivo Trinidense",
-      "title": "Guarani vs. Sportivo Trinidense",
-      "key": "paraguaycopadeprimera|guarani|sportivotrinidense",
+      "sport": "NBA Basketball",
+      "league": "NBA",
+      "home": "Spurs",
+      "away": "Mavericks",
+      "title": "Spurs vs. Mavericks",
+      "key": "nbabasketball|mavericks|spurs",
       "feed_count": 1,
       "confirmed_feed_count": 1,
       "confirmed_primary_count": 1,
@@ -493,10 +560,10 @@
       "primary_ready": false,
       "backup_ready": false,
       "origin_families": [
-        "193.47.62.41"
+        "futbol-tv.online"
       ],
       "providers": [
-        "FAWA"
+        "FUTBOLX"
       ],
       "ingest_sources": [
         "doms9",
@@ -510,11 +577,249 @@
       ],
       "feeds": [
         {
-          "fingerprint": "54d0bd9fc3f2",
+          "fingerprint": "85287c95e8ab",
+          "role": "primary",
+          "status": "reachable",
+          "provider": "FUTBOLX",
+          "origin_family": "futbol-tv.online",
+          "ingest_sources": [
+            "doms9",
+            "doms9-events"
+          ]
+        }
+      ]
+    },
+    {
+      "sport": "NHL Hockey",
+      "league": "NHL Hockey",
+      "home": "Anaheim Ducks",
+      "away": "Seattle Kraken",
+      "title": "Anaheim Ducks vs. Seattle Kraken",
+      "key": "nhlhockey|anaheimducks|seattlekraken",
+      "feed_count": 2,
+      "confirmed_feed_count": 2,
+      "confirmed_primary_count": 2,
+      "confirmed_backup_count": 0,
+      "primary_ready": true,
+      "backup_ready": false,
+      "origin_families": [
+        "candyshop.st",
+        "kinescopecdn.net"
+      ],
+      "providers": [
+        "FAWA",
+        "STRMGATE"
+      ],
+      "ingest_sources": [
+        "doms9",
+        "doms9-events"
+      ],
+      "policy_met": false,
+      "deficits": [
+        "needs 1 more confirmed dedicated backup feed(s)"
+      ],
+      "feeds": [
+        {
+          "fingerprint": "23b26b98bd4e",
           "role": "primary",
           "status": "reachable",
           "provider": "FAWA",
-          "origin_family": "193.47.62.41",
+          "origin_family": "kinescopecdn.net",
+          "ingest_sources": [
+            "doms9",
+            "doms9-events"
+          ]
+        },
+        {
+          "fingerprint": "8eb267f7a164",
+          "role": "primary",
+          "status": "reachable",
+          "provider": "STRMGATE",
+          "origin_family": "candyshop.st",
+          "ingest_sources": [
+            "doms9",
+            "doms9-events"
+          ]
+        }
+      ]
+    },
+    {
+      "sport": "NHL Hockey",
+      "league": "NHL",
+      "home": "Buffalo Sabres",
+      "away": "Vancouver Canucks",
+      "title": "Buffalo Sabres vs. Vancouver Canucks",
+      "key": "nhlhockey|buffalosabres|vancouvercanucks",
+      "feed_count": 3,
+      "confirmed_feed_count": 3,
+      "confirmed_primary_count": 2,
+      "confirmed_backup_count": 1,
+      "primary_ready": true,
+      "backup_ready": true,
+      "origin_families": [
+        "candyshop.st",
+        "hereisman.net",
+        "kinescopecdn.net"
+      ],
+      "providers": [
+        "FAWA",
+        "ISTRMEAST",
+        "STRMGATE"
+      ],
+      "ingest_sources": [
+        "doms9",
+        "doms9-events"
+      ],
+      "policy_met": true,
+      "deficits": [],
+      "feeds": [
+        {
+          "fingerprint": "1e0b09693b5b",
+          "role": "primary",
+          "status": "reachable",
+          "provider": "STRMGATE",
+          "origin_family": "candyshop.st",
+          "ingest_sources": [
+            "doms9",
+            "doms9-events"
+          ]
+        },
+        {
+          "fingerprint": "9392f2d01401",
+          "role": "primary",
+          "status": "reachable",
+          "provider": "FAWA",
+          "origin_family": "kinescopecdn.net",
+          "ingest_sources": [
+            "doms9",
+            "doms9-events"
+          ]
+        },
+        {
+          "fingerprint": "5c815afcb366",
+          "role": "backup",
+          "status": "reachable",
+          "provider": "ISTRMEAST",
+          "origin_family": "hereisman.net",
+          "ingest_sources": [
+            "doms9",
+            "doms9-events"
+          ]
+        }
+      ]
+    },
+    {
+      "sport": "NHL Hockey",
+      "league": "NHL",
+      "home": "Chicago Blackhawks",
+      "away": "St. Louis Blues",
+      "title": "Chicago Blackhawks vs. St. Louis Blues",
+      "key": "nhlhockey|chicagoblackhawks|stlouisblues",
+      "feed_count": 3,
+      "confirmed_feed_count": 3,
+      "confirmed_primary_count": 2,
+      "confirmed_backup_count": 1,
+      "primary_ready": true,
+      "backup_ready": true,
+      "origin_families": [
+        "candyshop.st",
+        "hereisman.net",
+        "kinescopecdn.net"
+      ],
+      "providers": [
+        "FAWA",
+        "ISTRMEAST",
+        "STRMGATE"
+      ],
+      "ingest_sources": [
+        "doms9",
+        "doms9-events"
+      ],
+      "policy_met": true,
+      "deficits": [],
+      "feeds": [
+        {
+          "fingerprint": "4947e15c360e",
+          "role": "primary",
+          "status": "reachable",
+          "provider": "STRMGATE",
+          "origin_family": "candyshop.st",
+          "ingest_sources": [
+            "doms9",
+            "doms9-events"
+          ]
+        },
+        {
+          "fingerprint": "5bbe5e39c712",
+          "role": "primary",
+          "status": "reachable",
+          "provider": "FAWA",
+          "origin_family": "kinescopecdn.net",
+          "ingest_sources": [
+            "doms9",
+            "doms9-events"
+          ]
+        },
+        {
+          "fingerprint": "9737b809e2ed",
+          "role": "backup",
+          "status": "reachable",
+          "provider": "ISTRMEAST",
+          "origin_family": "hereisman.net",
+          "ingest_sources": [
+            "doms9",
+            "doms9-events"
+          ]
+        }
+      ]
+    },
+    {
+      "sport": "NHL Hockey",
+      "league": "NHL Hockey",
+      "home": "New York Islanders",
+      "away": "San Jose Sharks",
+      "title": "New York Islanders vs. San Jose Sharks",
+      "key": "nhlhockey|newyorkislanders|sanjosesharks",
+      "feed_count": 2,
+      "confirmed_feed_count": 2,
+      "confirmed_primary_count": 2,
+      "confirmed_backup_count": 0,
+      "primary_ready": true,
+      "backup_ready": false,
+      "origin_families": [
+        "candyshop.st",
+        "kinescopecdn.net"
+      ],
+      "providers": [
+        "FAWA",
+        "STRMGATE"
+      ],
+      "ingest_sources": [
+        "doms9",
+        "doms9-events"
+      ],
+      "policy_met": false,
+      "deficits": [
+        "needs 1 more confirmed dedicated backup feed(s)"
+      ],
+      "feeds": [
+        {
+          "fingerprint": "3d487b4b98e9",
+          "role": "primary",
+          "status": "reachable",
+          "provider": "FAWA",
+          "origin_family": "kinescopecdn.net",
+          "ingest_sources": [
+            "doms9",
+            "doms9-events"
+          ]
+        },
+        {
+          "fingerprint": "0a5927141ac4",
+          "role": "primary",
+          "status": "reachable",
+          "provider": "STRMGATE",
+          "origin_family": "candyshop.st",
           "ingest_sources": [
             "doms9",
             "doms9-events"

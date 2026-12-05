@@ -1,20 +1,20 @@
 # Category and guide audit
 
-- **Rebuilt:** 2026-12-05 00:26 UTC (2026-12-04 07:26 PM EST)
-- **Channels in the main playlist:** 19092
-- **Channels in the category files:** 19026 (groups smaller than 3 stay in the main playlist only)
-- **With guide data:** 5281 (27.8%)
+- **Rebuilt:** 2026-12-05 03:14 UTC (2026-12-04 10:14 PM EST)
+- **Channels in the main playlist:** 19028
+- **Channels in the category files:** 18962 (groups smaller than 3 stay in the main playlist only)
+- **With guide data:** 5284 (27.9%)
 - **Categories:** 134 groups (54 backup groups)
 
 ## Published category order
 
 | # | Category | Channels | With guide |
 |---|---|---:|---:|
-| 1 | Sports | 805 | 279 |
-| 2 | Sports Backups | 295 | 190 |
-| 3 | Lifestyle | 626 | 206 |
+| 1 | Sports | 817 | 305 |
+| 2 | Sports Backups | 294 | 189 |
+| 3 | Lifestyle | 625 | 206 |
 | 4 | Lifestyle Backups | 187 | 133 |
-| 5 | Fox Channels | 55 | 16 |
+| 5 | Fox Channels | 55 | 14 |
 | 6 | Fox Channels Backups | 12 | 12 |
 | 7 | CBS | 46 | 19 |
 | 8 | CBS Backups | 15 | 15 |
@@ -22,56 +22,56 @@
 | 10 | NBC Backups | 31 | 26 |
 | 11 | NBC Sports Channels | 8 | 6 |
 | 12 | NBC Sports Channels Backups | 5 | 5 |
-| 13 | Cartoons | 223 | 51 |
+| 13 | Cartoons | 219 | 49 |
 | 14 | Cartoons Backups | 71 | 35 |
-| 15 | PBS | 42 | 18 |
-| 16 | PBS Backups | 22 | 18 |
+| 15 | PBS | 42 | 19 |
+| 16 | PBS Backups | 23 | 19 |
 | 17 | Game Shows | 32 | 15 |
 | 18 | Game Shows Backups | 37 | 33 |
-| 19 | International | 2875 | 374 |
-| 20 | International Backups | 450 | 130 |
-| 21 | Music | 1054 | 200 |
-| 22 | Music Backups | 251 | 141 |
-| 23 | News | 995 | 269 |
+| 19 | International | 2845 | 367 |
+| 20 | International Backups | 444 | 126 |
+| 21 | Music | 1049 | 199 |
+| 22 | Music Backups | 250 | 139 |
+| 23 | News | 993 | 270 |
 | 24 | News Backups | 361 | 209 |
-| 25 | Movies | 988 | 265 |
-| 26 | Movies Backups | 311 | 191 |
-| 27 | United States | 816 | 343 |
-| 28 | United States Backups | 260 | 177 |
-| 29 | Entertainment | 793 | 184 |
-| 30 | Entertainment Backups | 278 | 143 |
-| 31 | Religious | 626 | 73 |
-| 32 | Religious Backups | 79 | 20 |
-| 33 | Europe | 440 | 73 |
+| 25 | Movies | 988 | 266 |
+| 26 | Movies Backups | 307 | 188 |
+| 27 | United States | 817 | 343 |
+| 28 | United States Backups | 259 | 176 |
+| 29 | Entertainment | 792 | 186 |
+| 30 | Entertainment Backups | 279 | 144 |
+| 31 | Religious | 624 | 72 |
+| 32 | Religious Backups | 79 | 21 |
+| 33 | Europe | 438 | 74 |
 | 34 | Europe Backups | 14 | 4 |
-| 35 | Documentary | 426 | 141 |
+| 35 | Documentary | 426 | 142 |
 | 36 | Documentary Backups | 143 | 94 |
-| 37 | Asia | 342 | 81 |
-| 38 | Asia Backups | 13 | 2 |
-| 39 | Canada | 340 | 32 |
-| 40 | Canada Backups | 63 | 20 |
-| 41 | Kids | 330 | 92 |
+| 37 | Canada | 340 | 33 |
+| 38 | Canada Backups | 64 | 21 |
+| 39 | Asia | 333 | 74 |
+| 40 | Asia Backups | 13 | 2 |
+| 41 | Kids | 329 | 93 |
 | 42 | Kids Backups | 112 | 61 |
-| 43 | South America | 311 | 12 |
-| 44 | South America Backups | 9 | 0 |
+| 43 | South America | 312 | 11 |
+| 44 | South America Backups | 10 | 0 |
 | 45 | United Kingdom | 279 | 10 |
 | 46 | United Kingdom Backups | 35 | 9 |
-| 47 | Series | 244 | 81 |
+| 47 | Series | 244 | 80 |
 | 48 | Series Backups | 195 | 153 |
-| 49 | North America | 202 | 9 |
+| 49 | North America | 199 | 9 |
 | 50 | North America Backups | 6 | 0 |
-| 51 | Beachcam | 157 | 0 |
-| 52 | Australia | 155 | 5 |
+| 51 | Beachcam | 156 | 0 |
+| 52 | Australia | 155 | 4 |
 | 53 | Australia Backups | 4 | 1 |
-| 54 | A&E Networks | 134 | 62 |
-| 55 | A&E Networks Backups | 94 | 68 |
-| 56 | Education | 125 | 12 |
-| 57 | Education Backups | 15 | 2 |
-| 58 | India | 124 | 19 |
+| 54 | A&E Networks | 134 | 60 |
+| 55 | A&E Networks Backups | 94 | 67 |
+| 56 | Education | 124 | 13 |
+| 57 | Education Backups | 15 | 3 |
+| 58 | India | 123 | 19 |
 | 59 | India Backups | 16 | 8 |
-| 60 | NZ | 122 | 1 |
+| 60 | NZ | 122 | 0 |
 | 61 | NZ Backups | 42 | 0 |
-| 62 | Culture | 120 | 9 |
+| 62 | Culture | 118 | 9 |
 | 63 | Culture Backups | 9 | 3 |
 | 64 | Legislative | 112 | 7 |
 | 65 | Legislative Backups | 3 | 1 |
@@ -80,16 +80,16 @@
 | 68 | Fast Tubi | 87 | 87 |
 | 69 | Business | 72 | 26 |
 | 70 | Business Backups | 28 | 23 |
-| 71 | Backup | 56 | 18 |
-| 72 | Backup Backups | 98 | 28 |
+| 71 | Backup | 55 | 18 |
+| 72 | Backup Backups | 97 | 28 |
 | 73 | Classic TV | 47 | 12 |
 | 74 | Classic TV Backups | 17 | 14 |
 | 75 | Andalucía | 43 | 0 |
 | 76 | Andalucía Backups | 4 | 0 |
-| 77 | Africa | 34 | 2 |
+| 77 | Africa | 33 | 2 |
 | 78 | Au | 32 | 20 |
 | 79 | Au Backups | 11 | 9 |
-| 80 | Family | 29 | 15 |
+| 80 | Family | 28 | 15 |
 | 81 | Family Backups | 10 | 8 |
 | 82 | C. Valenciana | 15 | 0 |
 | 83 | Cataluña | 15 | 0 |
@@ -149,18 +149,18 @@
 
 | Playlist | Channels | Groups | Backups |
 |---|---:|---:|---:|
-| [`PremiumTV.m3u`](../PremiumTV.m3u) | 19092 | 177 | 3820 |
+| [`PremiumTV.m3u`](../PremiumTV.m3u) | 19028 | 177 | 3810 |
 | [`Priority_Channels.m3u`](../Priority_Channels.m3u) | 18 | 8 | 4 |
 
 ## Guide matching
 
 | Match | Channels |
 |---|---:|
-| already declared in the guide | 18919 (99.0%) |
-| matched on the base id (feed qualifier dropped) | 14 (0.1%) |
-| matched on the display name | 27 (0.1%) |
-| matched on a looser spelling of the name | 8 (0.0%) |
-| no guide entry (upstream publishes no schedule for it) | 142 (0.7%) |
+| already declared in the guide | 19008 (99.8%) |
+| matched on the base id (feed qualifier dropped) | 1 (0.0%) |
+| matched on the display name | 7 (0.0%) |
+| matched on a looser spelling of the name | 1 (0.0%) |
+| no guide entry (upstream publishes no schedule for it) | 29 (0.2%) |
 
 ## Channels with no schedule yet
 
@@ -181,8 +181,8 @@ just have nothing to show until an upstream guide picks them up:
 - Adventure Sports TV (`ITBC400005TF`)
 - Africa 24 Sport (1080p) (`Africa24Sport.fr@SD`)
 - Al Iraqia Sport (720p) (`AlIraqiaSport.iq@SD`)
+- Altitude Sports (`Altitude.Sports.us2`)
 - AntenaPlay Events (576p) [Not 24/7] (`AntenaPlayEvents.ro@SD`)
-- Arena Sport 1 (`ArenaSport1.sk@SD`)
 
 Generated by `scripts/rebuild_playlists.py`. Run it after a scrape, or let the
 daily workflow do it - the scraper calls the same `categorize` module, so a
