@@ -102,13 +102,6 @@
     <display-name>NEA</display-name>
     <icon src="https://i.imgur.com/nvNW8G7.png" />
   </channel>
-  <channel id="OneChannel.gr@HD">
-    <display-name>One Channel (1080p) [Geo-blocked]</display-name>
-    <display-name>GR - ONE Channel</display-name>
-    <display-name>ONEChannel.gr</display-name>
-    <display-name>One Channel (Backup 1)</display-name>
-    <icon src="https://iptv-epg.org/images/mQI-jQ2JT4ta-FnJXnKzbu1R9I_TKcsG9JXxXnMK8lhzHO0Ayonh1qxXTkQvZr_flTvZf0zoYsOufBR55yf33IdYa8iSkRn7uIDmRTMUbiSLtHk" />
-  </channel>
   <channel id="pellatv.gr">
     <display-name>Pella</display-name>
     <icon src="https://i.imgur.com/pwUkkGL.jpeg" />
@@ -124,6 +117,7 @@
   </channel>
   <channel id="StarChannel.gr">
     <display-name>Star</display-name>
+    <display-name>Star TV</display-name>
     <icon src="https://i.imgur.com/Hp0stVQ.png" />
   </channel>
   <channel id="SyrosTV1.gr@SD">
@@ -264,9 +258,14 @@
     <display-name>Egnatia TV (576p)</display-name>
     <icon src="https://i.imgur.com/zuyYIca.png" />
   </channel>
+  <channel id="ERTNews.gr">
+    <display-name>ERT News</display-name>
+    <icon src="https://i.imgur.com/saIGLvr.png" />
+  </channel>
   <channel id="ERTNews.gr@HD">
+    <display-name>ERT News</display-name>
     <display-name>ERT News HD (1080p)</display-name>
-    <icon src="https://i.imgur.com/HXbsPfB.png" />
+    <icon src="https://i.imgur.com/saIGLvr.png" />
   </channel>
   <channel id="EuroTV.gr@SD">
     <display-name>Euro TV (Greece) (480p)</display-name>
@@ -334,13 +333,19 @@
     <display-name>Real Music TV (720p)</display-name>
     <icon src="https://i.ibb.co/0t1KZR0/331060270-1228498987772287-4242923007504860527-n.jpg" />
   </channel>
+  <channel id="OneChannel.gr@HD">
+    <display-name>One Channel (1080p) [Geo-blocked]</display-name>
+    <display-name>GR - ONE Channel</display-name>
+    <display-name>ONEChannel.gr</display-name>
+    <display-name>One Channel (Backup 1)</display-name>
+    <icon src="https://iptv-epg.org/images/mQI-jQ2JT4ta-FnJXnKzbu1R9I_TKcsG9JXxXnMK8lhzHO0Ayonh1qxXTkQvZr_flTvZf0zoYsOufBR55yf33IdYa8iSkRn7uIDmRTMUbiSLtHk" />
+  </channel>
   <channel id="StarChannel.gr@SD">
     <display-name>Star Channel (Greece) (1080p)</display-name>
     <icon src="https://i.imgur.com/6NUpxhr.png" />
   </channel>
   <channel id="StarChannelInternational.gr@HD">
     <display-name>Star Channel International (720p)</display-name>
-    <display-name>Star Channel International (Backup 1)</display-name>
     <icon src="https://i.imgur.com/6NUpxhr.png" />
   </channel>
   <channel id="VerginaTV.gr@SD">
@@ -646,11 +651,26 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261204153000 +0000" stop="20261204163000 +0000" channel="ENAChannel.gr@SD">
-    <title>Παρέα με την Κυρία Στέλλα</title>
+  <programme start="20261206223000 +0000" stop="20261206231500 +0000" channel="AlphaTV.gr@SD">
+    <title>Tromeroi Goneis</title>
+    <date>20261206</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261204163000 +0000" stop="20261204173000 +0000" channel="ENAChannel.gr@SD">
-    <title>Όλγα On Air</title>
+  <programme start="20261206231500 +0000" stop="20261207000000 +0000" channel="AlphaTV.gr@SD">
+    <title>Oikogeneiakes Istories</title>
+    <date>20261206</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261207000000 +0000" stop="20261207004500 +0000" channel="AlphaTV.gr@SD">
+    <title>MHN Arhizeis Th Mourmoura</title>
+    <date>20261207</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
   <programme start="20261204173000 +0000" stop="20261204183000 +0000" channel="ENAChannel.gr@SD">
     <title>Ena Live News</title>
@@ -766,11 +786,11 @@
   <programme start="20261206213000 +0000" stop="20261206223000 +0000" channel="ENAChannel.gr@SD">
     <title>Ιστορικά Γεγονότα</title>
   </programme>
-  <programme start="20261204160000 +0000" stop="20261204170000 +0000" channel="ioniantv.gr">
-    <title>Metropolis</title>
+  <programme start="20261206223000 +0000" stop="20261206233000 +0000" channel="ENAChannel.gr@SD">
+    <title>Δελτίο Ειδήσεων</title>
   </programme>
-  <programme start="20261204170000 +0000" stop="20261204180000 +0000" channel="ioniantv.gr">
-    <title>Εντός Αρκαδίας</title>
+  <programme start="20261206233000 +0000" stop="20261207003000 +0000" channel="ENAChannel.gr@SD">
+    <title>Όλο Υγεία</title>
   </programme>
   <programme start="20261204180000 +0000" stop="20261204190000 +0000" channel="ioniantv.gr">
     <title>Δελτίο Ειδήσεων</title>
@@ -916,152 +936,11 @@
   <programme start="20261206220000 +0000" stop="20261206230000 +0000" channel="ioniantv.gr">
     <title>Πας Μαγειρεύοντας</title>
   </programme>
-  <programme start="20261204160000 +0000" stop="20261204170000 +0000" channel="OneChannel.gr@HD">
-    <title>One News</title>
+  <programme start="20261206230000 +0000" stop="20261207000000 +0000" channel="ioniantv.gr">
+    <title>Δελτίο Ειδήσεων (Ε)</title>
   </programme>
-  <programme start="20261204170000 +0000" stop="20261204183000 +0000" channel="OneChannel.gr@HD">
-    <title>Εδώ</title>
-  </programme>
-  <programme start="20261204183000 +0000" stop="20261204200000 +0000" channel="OneChannel.gr@HD">
-    <title>Tonight</title>
-  </programme>
-  <programme start="20261204200000 +0000" stop="20261204210000 +0000" channel="OneChannel.gr@HD">
-    <title>One Time</title>
-  </programme>
-  <programme start="20261204210000 +0000" stop="20261204220000 +0000" channel="OneChannel.gr@HD">
-    <title>Με τον Ρένο</title>
-  </programme>
-  <programme start="20261204220000 +0000" stop="20261204233000 +0000" channel="OneChannel.gr@HD">
-    <title>Εδώ</title>
-  </programme>
-  <programme start="20261204233000 +0000" stop="20261205010000 +0000" channel="OneChannel.gr@HD">
-    <title>Tonight</title>
-  </programme>
-  <programme start="20261205010000 +0000" stop="20261205020000 +0000" channel="OneChannel.gr@HD">
-    <title>One Time</title>
-  </programme>
-  <programme start="20261205020000 +0000" stop="20261205033000 +0000" channel="OneChannel.gr@HD">
-    <title>Εδώ</title>
-  </programme>
-  <programme start="20261205033000 +0000" stop="20261205040000 +0000" channel="OneChannel.gr@HD">
-    <title>Italiana Magazine</title>
-  </programme>
-  <programme start="20261205040000 +0000" stop="20261205050000 +0000" channel="OneChannel.gr@HD">
-    <title>Travel Guide</title>
-  </programme>
-  <programme start="20261205050000 +0000" stop="20261205060000 +0000" channel="OneChannel.gr@HD">
-    <title>Dr. Cook</title>
-  </programme>
-  <programme start="20261205060000 +0000" stop="20261205070000 +0000" channel="OneChannel.gr@HD">
-    <title>Food and the City</title>
-  </programme>
-  <programme start="20261205070000 +0000" stop="20261205080000 +0000" channel="OneChannel.gr@HD">
-    <title>Travel Guide</title>
-  </programme>
-  <programme start="20261205080000 +0000" stop="20261205090000 +0000" channel="OneChannel.gr@HD">
-    <title>Τηλεπωλήσεις</title>
-  </programme>
-  <programme start="20261205090000 +0000" stop="20261205100000 +0000" channel="OneChannel.gr@HD">
-    <title>Τηλεπωλήσεις</title>
-  </programme>
-  <programme start="20261205100000 +0000" stop="20261205110000 +0000" channel="OneChannel.gr@HD">
-    <title>Τηλεπωλήσεις</title>
-  </programme>
-  <programme start="20261205110000 +0000" stop="20261205120000 +0000" channel="OneChannel.gr@HD">
-    <title>Τηλεπωλήσεις</title>
-  </programme>
-  <programme start="20261205120000 +0000" stop="20261205130000 +0000" channel="OneChannel.gr@HD">
-    <title>Τηλεπωλήσεις</title>
-  </programme>
-  <programme start="20261205130000 +0000" stop="20261205150000 +0000" channel="OneChannel.gr@HD">
-    <title>Telemarketing Τσαγκαράκης</title>
-  </programme>
-  <programme start="20261205150000 +0000" stop="20261205160000 +0000" channel="OneChannel.gr@HD">
-    <title>Τηλεπωλήσεις</title>
-  </programme>
-  <programme start="20261205160000 +0000" stop="20261205170000 +0000" channel="OneChannel.gr@HD">
-    <title>One News</title>
-  </programme>
-  <programme start="20261205170000 +0000" stop="20261205175000 +0000" channel="OneChannel.gr@HD">
-    <title>Business Monitor</title>
-  </programme>
-  <programme start="20261205175000 +0000" stop="20261205183000 +0000" channel="OneChannel.gr@HD">
-    <title>Από τον Εβρο έως τη Σητεία</title>
-  </programme>
-  <programme start="20261205183000 +0000" stop="20261205200000 +0000" channel="OneChannel.gr@HD">
-    <title>Tonight</title>
-  </programme>
-  <programme start="20261205200000 +0000" stop="20261205210000 +0000" channel="OneChannel.gr@HD">
-    <title>Ενα Εκατομμύριο Yen</title>
-  </programme>
-  <programme start="20261205210000 +0000" stop="20261205223000 +0000" channel="OneChannel.gr@HD">
-    <title>Ελα και θα Δεις</title>
-  </programme>
-  <programme start="20261205223000 +0000" stop="20261206013000 +0000" channel="OneChannel.gr@HD">
-    <title>One Review</title>
-  </programme>
-  <programme start="20261206013000 +0000" stop="20261206030000 +0000" channel="OneChannel.gr@HD">
-    <title>Tonight</title>
-  </programme>
-  <programme start="20261206030000 +0000" stop="20261206040000 +0000" channel="OneChannel.gr@HD">
-    <title>Italiana Magazine</title>
-  </programme>
-  <programme start="20261206040000 +0000" stop="20261206050000 +0000" channel="OneChannel.gr@HD">
-    <title>Travel Guide</title>
-  </programme>
-  <programme start="20261206050000 +0000" stop="20261206060000 +0000" channel="OneChannel.gr@HD">
-    <title>Dr. Cook</title>
-  </programme>
-  <programme start="20261206060000 +0000" stop="20261206070000 +0000" channel="OneChannel.gr@HD">
-    <title>Food and the City</title>
-  </programme>
-  <programme start="20261206070000 +0000" stop="20261206080000 +0000" channel="OneChannel.gr@HD">
-    <title>Travel Guide</title>
-  </programme>
-  <programme start="20261206080000 +0000" stop="20261206090000 +0000" channel="OneChannel.gr@HD">
-    <title>Τηλεπωλήσεις</title>
-  </programme>
-  <programme start="20261206090000 +0000" stop="20261206100000 +0000" channel="OneChannel.gr@HD">
-    <title>Τηλεπωλήσεις</title>
-  </programme>
-  <programme start="20261206100000 +0000" stop="20261206110000 +0000" channel="OneChannel.gr@HD">
-    <title>Τηλεπωλήσεις</title>
-  </programme>
-  <programme start="20261206110000 +0000" stop="20261206120000 +0000" channel="OneChannel.gr@HD">
-    <title>Τηλεπωλήσεις</title>
-  </programme>
-  <programme start="20261206120000 +0000" stop="20261206130000 +0000" channel="OneChannel.gr@HD">
-    <title>Τηλεπωλήσεις</title>
-  </programme>
-  <programme start="20261206130000 +0000" stop="20261206150000 +0000" channel="OneChannel.gr@HD">
-    <title>Telemarketing Τσαγκαράκης</title>
-  </programme>
-  <programme start="20261206150000 +0000" stop="20261206160000 +0000" channel="OneChannel.gr@HD">
-    <title>Τηλεπωλήσεις</title>
-  </programme>
-  <programme start="20261206160000 +0000" stop="20261206170000 +0000" channel="OneChannel.gr@HD">
-    <title>One News</title>
-  </programme>
-  <programme start="20261206170000 +0000" stop="20261206175000 +0000" channel="OneChannel.gr@HD">
-    <title>Business Monitor</title>
-  </programme>
-  <programme start="20261206175000 +0000" stop="20261206183000 +0000" channel="OneChannel.gr@HD">
-    <title>Από τον Εβρο έως τη Σητεία</title>
-  </programme>
-  <programme start="20261206183000 +0000" stop="20261206200000 +0000" channel="OneChannel.gr@HD">
-    <title>Tonight</title>
-  </programme>
-  <programme start="20261206200000 +0000" stop="20261206210000 +0000" channel="OneChannel.gr@HD">
-    <title>Ενα Εκατομμύριο Yen</title>
-  </programme>
-  <programme start="20261206210000 +0000" stop="20261206223000 +0000" channel="OneChannel.gr@HD">
-    <title>Ελα και θα Δεις</title>
-  </programme>
-  <programme start="20261204155000 +0000" stop="20261204165000 +0000" channel="KontraChannel.gr@SD">
-    <title>Filathlos Live</title>
-  </programme>
-  <programme start="20261204165000 +0000" stop="20261204175000 +0000" channel="KontraChannel.gr@SD">
-    <title>Kontra View</title>
+  <programme start="20261207000000 +0000" stop="20261207010000 +0000" channel="ioniantv.gr">
+    <title>Η Αλλη Αποψη (Ε)</title>
   </programme>
   <programme start="20261204175000 +0000" stop="20261204190000 +0000" channel="KontraChannel.gr@SD">
     <title>Κεντρικό Δελτίο Ειδήσεων - Kontra News</title>
@@ -1147,17 +1026,12 @@
   <programme start="20261206220000 +0000" stop="20261206230000 +0000" channel="KontraChannel.gr@SD">
     <title>"Θάνος" Συνοικέσια</title>
   </programme>
-  <programme start="20261204160000 +0000" stop="20261204170000 +0000" channel="TV100.gr@SD">
-    <title>[無料]☆ゴジや！まいどおおきにリクエスト ミュージック・ジャパンTV</title>
-    <desc>あなたの見たいミュージックビデオをお送りするリクエスト番組！ 話題の楽曲、懐かしい楽曲、ゴジやおすすめ曲など、たっぷりオンエア！ www.mjtv.jp</desc>
-    <date>20261204</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261206230000 +0000" stop="20261207040000 +0000" channel="KontraChannel.gr@SD">
+    <title>Kontra Shopping Zone</title>
   </programme>
-  <programme start="20261204170000 +0000" stop="20261204180000 +0000" channel="TV100.gr@SD">
-    <title>[無料]☆ゴジや！まいどおおきにリクエスト ミュージック・ジャパンTV</title>
-    <desc>あなたの見たいミュージックビデオをお送りするリクエスト番組！ 話題の楽曲、懐かしい楽曲、ゴジやおすすめ曲など、たっぷりオンエア！ www.mjtv.jp</desc>
+  <programme start="20261204165900 +0000" stop="20261204183100 +0000" channel="TV100.gr@SD">
+    <title>т/с Екатерина ┊ 3</title>
+    <desc>Врагам не удаётся отравить Фредерику. Императрица Елизавета назначает дату венчания, а также даёт своей будущей невестке новое имя: теперь нет Фредерики, а есть Екатерина. Екатерина счастлива, она влюблена в своего будущего мужа и не замечает того, что над ней и её матерью нависла угроза. Иоганна весела и цинична: никто ещё из их рода ни выходил замуж по любви. «Значит, я буду первой!»: заявляет Е</desc>
     <date>20261204</date>
     <audio>
       <stereo>stereo</stereo>
@@ -1597,8 +1471,12 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261204160000 +0000" stop="20261204180000 +0000" channel="PanikTV.gr@SD">
-    <title>PANIK Afternoon</title>
+  <programme start="20261206230000 +0000" stop="20261207030000 +0000" channel="AlertTV.gr@SD">
+    <title>Alert</title>
+    <date>20261206</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
   <programme start="20261204180000 +0000" stop="20261204200000 +0000" channel="PanikTV.gr@SD">
     <title>PANIK Hits</title>
@@ -1663,17 +1541,146 @@
   <programme start="20261206220000 +0000" stop="20261207010000 +0000" channel="PanikTV.gr@SD">
     <title>After Hours Hits</title>
   </programme>
-  <programme start="20261204153000 +0000" stop="20261204163000 +0000" channel="Action24.gr@SD">
-    <title>Θα Φας Καλά</title>
+  <programme start="20261204170000 +0000" stop="20261204183000 +0000" channel="OneChannel.gr@HD">
+    <title>Εδώ</title>
   </programme>
-  <programme start="20261204163000 +0000" stop="20261204165000 +0000" channel="Action24.gr@SD">
-    <title>Εκτός Γηπέδου</title>
+  <programme start="20261204183000 +0000" stop="20261204200000 +0000" channel="OneChannel.gr@HD">
+    <title>Tonight</title>
   </programme>
-  <programme start="20261204165000 +0000" stop="20261204175000 +0000" channel="Action24.gr@SD">
-    <title>Βραδινό Δελτίο Ειδήσεων</title>
+  <programme start="20261204200000 +0000" stop="20261204210000 +0000" channel="OneChannel.gr@HD">
+    <title>One Time</title>
   </programme>
-  <programme start="20261204175000 +0000" stop="20261204180000 +0000" channel="Action24.gr@SD">
-    <title>Δελτίο Καιρού</title>
+  <programme start="20261204210000 +0000" stop="20261204220000 +0000" channel="OneChannel.gr@HD">
+    <title>Με τον Ρένο</title>
+  </programme>
+  <programme start="20261204220000 +0000" stop="20261204233000 +0000" channel="OneChannel.gr@HD">
+    <title>Εδώ</title>
+  </programme>
+  <programme start="20261204233000 +0000" stop="20261205010000 +0000" channel="OneChannel.gr@HD">
+    <title>Tonight</title>
+  </programme>
+  <programme start="20261205010000 +0000" stop="20261205020000 +0000" channel="OneChannel.gr@HD">
+    <title>One Time</title>
+  </programme>
+  <programme start="20261205020000 +0000" stop="20261205033000 +0000" channel="OneChannel.gr@HD">
+    <title>Εδώ</title>
+  </programme>
+  <programme start="20261205033000 +0000" stop="20261205040000 +0000" channel="OneChannel.gr@HD">
+    <title>Italiana Magazine</title>
+  </programme>
+  <programme start="20261205040000 +0000" stop="20261205050000 +0000" channel="OneChannel.gr@HD">
+    <title>Travel Guide</title>
+  </programme>
+  <programme start="20261205050000 +0000" stop="20261205060000 +0000" channel="OneChannel.gr@HD">
+    <title>Dr. Cook</title>
+  </programme>
+  <programme start="20261205060000 +0000" stop="20261205070000 +0000" channel="OneChannel.gr@HD">
+    <title>Food and the City</title>
+  </programme>
+  <programme start="20261205070000 +0000" stop="20261205080000 +0000" channel="OneChannel.gr@HD">
+    <title>Travel Guide</title>
+  </programme>
+  <programme start="20261205080000 +0000" stop="20261205090000 +0000" channel="OneChannel.gr@HD">
+    <title>Τηλεπωλήσεις</title>
+  </programme>
+  <programme start="20261205090000 +0000" stop="20261205100000 +0000" channel="OneChannel.gr@HD">
+    <title>Τηλεπωλήσεις</title>
+  </programme>
+  <programme start="20261205100000 +0000" stop="20261205110000 +0000" channel="OneChannel.gr@HD">
+    <title>Τηλεπωλήσεις</title>
+  </programme>
+  <programme start="20261205110000 +0000" stop="20261205120000 +0000" channel="OneChannel.gr@HD">
+    <title>Τηλεπωλήσεις</title>
+  </programme>
+  <programme start="20261205120000 +0000" stop="20261205130000 +0000" channel="OneChannel.gr@HD">
+    <title>Τηλεπωλήσεις</title>
+  </programme>
+  <programme start="20261205130000 +0000" stop="20261205150000 +0000" channel="OneChannel.gr@HD">
+    <title>Telemarketing Τσαγκαράκης</title>
+  </programme>
+  <programme start="20261205150000 +0000" stop="20261205160000 +0000" channel="OneChannel.gr@HD">
+    <title>Τηλεπωλήσεις</title>
+  </programme>
+  <programme start="20261205160000 +0000" stop="20261205170000 +0000" channel="OneChannel.gr@HD">
+    <title>One News</title>
+  </programme>
+  <programme start="20261205170000 +0000" stop="20261205175000 +0000" channel="OneChannel.gr@HD">
+    <title>Business Monitor</title>
+  </programme>
+  <programme start="20261205175000 +0000" stop="20261205183000 +0000" channel="OneChannel.gr@HD">
+    <title>Από τον Εβρο έως τη Σητεία</title>
+  </programme>
+  <programme start="20261205183000 +0000" stop="20261205200000 +0000" channel="OneChannel.gr@HD">
+    <title>Tonight</title>
+  </programme>
+  <programme start="20261205200000 +0000" stop="20261205210000 +0000" channel="OneChannel.gr@HD">
+    <title>Ενα Εκατομμύριο Yen</title>
+  </programme>
+  <programme start="20261205210000 +0000" stop="20261205223000 +0000" channel="OneChannel.gr@HD">
+    <title>Ελα και θα Δεις</title>
+  </programme>
+  <programme start="20261205223000 +0000" stop="20261206013000 +0000" channel="OneChannel.gr@HD">
+    <title>One Review</title>
+  </programme>
+  <programme start="20261206013000 +0000" stop="20261206030000 +0000" channel="OneChannel.gr@HD">
+    <title>Tonight</title>
+  </programme>
+  <programme start="20261206030000 +0000" stop="20261206040000 +0000" channel="OneChannel.gr@HD">
+    <title>Italiana Magazine</title>
+  </programme>
+  <programme start="20261206040000 +0000" stop="20261206050000 +0000" channel="OneChannel.gr@HD">
+    <title>Travel Guide</title>
+  </programme>
+  <programme start="20261206050000 +0000" stop="20261206060000 +0000" channel="OneChannel.gr@HD">
+    <title>Dr. Cook</title>
+  </programme>
+  <programme start="20261206060000 +0000" stop="20261206070000 +0000" channel="OneChannel.gr@HD">
+    <title>Food and the City</title>
+  </programme>
+  <programme start="20261206070000 +0000" stop="20261206080000 +0000" channel="OneChannel.gr@HD">
+    <title>Travel Guide</title>
+  </programme>
+  <programme start="20261206080000 +0000" stop="20261206090000 +0000" channel="OneChannel.gr@HD">
+    <title>Τηλεπωλήσεις</title>
+  </programme>
+  <programme start="20261206090000 +0000" stop="20261206100000 +0000" channel="OneChannel.gr@HD">
+    <title>Τηλεπωλήσεις</title>
+  </programme>
+  <programme start="20261206100000 +0000" stop="20261206110000 +0000" channel="OneChannel.gr@HD">
+    <title>Τηλεπωλήσεις</title>
+  </programme>
+  <programme start="20261206110000 +0000" stop="20261206120000 +0000" channel="OneChannel.gr@HD">
+    <title>Τηλεπωλήσεις</title>
+  </programme>
+  <programme start="20261206120000 +0000" stop="20261206130000 +0000" channel="OneChannel.gr@HD">
+    <title>Τηλεπωλήσεις</title>
+  </programme>
+  <programme start="20261206130000 +0000" stop="20261206150000 +0000" channel="OneChannel.gr@HD">
+    <title>Telemarketing Τσαγκαράκης</title>
+  </programme>
+  <programme start="20261206150000 +0000" stop="20261206160000 +0000" channel="OneChannel.gr@HD">
+    <title>Τηλεπωλήσεις</title>
+  </programme>
+  <programme start="20261206160000 +0000" stop="20261206170000 +0000" channel="OneChannel.gr@HD">
+    <title>One News</title>
+  </programme>
+  <programme start="20261206170000 +0000" stop="20261206175000 +0000" channel="OneChannel.gr@HD">
+    <title>Business Monitor</title>
+  </programme>
+  <programme start="20261206175000 +0000" stop="20261206183000 +0000" channel="OneChannel.gr@HD">
+    <title>Από τον Εβρο έως τη Σητεία</title>
+  </programme>
+  <programme start="20261206183000 +0000" stop="20261206200000 +0000" channel="OneChannel.gr@HD">
+    <title>Tonight</title>
+  </programme>
+  <programme start="20261206200000 +0000" stop="20261206210000 +0000" channel="OneChannel.gr@HD">
+    <title>Ενα Εκατομμύριο Yen</title>
+  </programme>
+  <programme start="20261206210000 +0000" stop="20261206223000 +0000" channel="OneChannel.gr@HD">
+    <title>Ελα και θα Δεις</title>
+  </programme>
+  <programme start="20261206223000 +0000" stop="20261207013000 +0000" channel="OneChannel.gr@HD">
+    <title>One Review</title>
   </programme>
   <programme start="20261204180000 +0000" stop="20261204200000 +0000" channel="Action24.gr@SD">
     <title>Επόμενη Κίνηση</title>
@@ -1773,5 +1780,8 @@
   </programme>
   <programme start="20261206215000 +0000" stop="20261207000000 +0000" channel="Action24.gr@SD">
     <title>Ρίβερ Πλέϊτ - Ιντεπεντιέντε (Z)</title>
+  </programme>
+  <programme start="20261207000000 +0000" stop="20261207010000 +0000" channel="Action24.gr@SD">
+    <title>Χωρίς Χάρτη</title>
   </programme>
 </tv>
