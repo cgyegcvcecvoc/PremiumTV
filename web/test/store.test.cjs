@@ -7,6 +7,25 @@ const vm = require("node:vm");
 const store = require("../src/store.js");
 const diagnostics = require("../src/diagnostics.js");
 
+test("a channel link round-trips through the query string", () => {
+  const link = store.channelLink("https://example.test/web/?v=1#channels", "NBC.us@WGAL");
+  assert.equal(link, "https://example.test/web/?v=1&channel=NBC.us%40WGAL#channels");
+  assert.equal(store.channelParam(new URL(link).search), "NBC.us@WGAL");
+});
+
+test("a channel link replaces an earlier channel and keeps the hash", () => {
+  const link = store.channelLink("https://example.test/?channel=old#guide", "new key");
+  assert.equal(link, "https://example.test/?channel=new+key#guide");
+  assert.equal(store.channelParam(new URL(link).search), "new key");
+});
+
+test("no channel parameter is not an empty channel", () => {
+  assert.equal(store.channelParam(""), "");
+  assert.equal(store.channelParam("?channel="), "");
+  assert.equal(store.channelParam("?v=1"), "");
+  assert.equal(store.channelLink("https://example.test/", ""), "");
+});
+
 test("search normalizes accents and matches name, country, category and number", () => {
   const channel = {
     name: "☆ Cinéma Classics",

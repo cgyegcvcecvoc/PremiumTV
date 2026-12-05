@@ -1,6 +1,6 @@
 # PremiumTV Web
 
-**Your browser. Your television.** An independent static web edition of PremiumTV, not an Android/macOS release. Its own package version starts at `0.1.0`; the repository's native `VERSION` and release/tag/updater machinery are untouched.
+**Your browser. Your television.** An independent static web edition of PremiumTV, not an Android/macOS release. Its own package version (`0.2.0`) moves independently of the repository's native `VERSION` and release/tag/updater machinery.
 
 ## Run locally
 
@@ -22,6 +22,7 @@ The preview server binds `0.0.0.0` for the Arena proxy. All browser asset/data U
 
 ## What is included
 
+- **Shareable channel links (web 0.2.0).** A **Share** button in the player copies an address with `?channel=<id>`. Opening that address loads the library and starts the same channel; an unknown key says so instead of guessing. A channel link never selects a stream server, never carries viewing history and never leaves the browser unless the viewer presses Share. This is the web edition's equivalent of installing a channel.
 - **Local channels by location (1.1.11).** The channels page carries a *Your local stations* panel: share a location, or type a ZIP code, pick a state, a city or a country, and the published local stations for that market appear as buttons that play like any other channel. It uses the same bundled `data/local-channels.json` and the same shared `shared/local-channels.js` logic as the native apps — a location fix only selects the nearest *published* market, and the answer stays in this browser. Declining the browser's location prompt is a normal path: a ZIP, a state or a city resolves the market too, and the panel says plainly when a market has no published station yet.
 - Collapsible official viewing links for local news, public programming and sports; these open provider sites, not in-player feeds or automatic backups. Provider availability, subscriptions and blackout rules vary.
 - The current checked USA channel library and published category order; category pages, search across name/category/country/channel number, sorting and incremental rendering (60 channel cards at a time).

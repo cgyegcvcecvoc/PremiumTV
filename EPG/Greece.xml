@@ -72,6 +72,12 @@
     <display-name>EpirusTV1.gr</display-name>
     <icon src="https://iptv-epg.org/images/gsxmkKjR-TlabtdfNTgfF5WJ5ogr69pM_Ak7dCseX1_rtwm5bKi5h1lyepDRDFbUrbWpITXKbiKFtxMjSZY3zJbPnMC-Vdx3_zaTdORlYOGebA" />
   </channel>
+  <channel id="ERTWorld.gr">
+    <display-name>ERT Cosmos</display-name>
+    <display-name>GR - ERT WORLD</display-name>
+    <display-name>ERTWORLD.gr</display-name>
+    <icon src="https://iptv-epg.org/images/3z4WaNrSddBxC3qppsJn0HjvpDuc_lj4m7wfv0ie5XNsAv5n9RdLN_zN7F8YEF6cx_MheR1rCi_yXMhiOepj97g2AB9S4r9OwC5kK_fUsRqn" />
+  </channel>
   <channel id="ioniantv.gr">
     <display-name>Ionian Channel</display-name>
     <display-name>GR - Ionian TV</display-name>
@@ -124,6 +130,7 @@
   </channel>
   <channel id="StarChannel.gr">
     <display-name>Star</display-name>
+    <display-name>Star TV</display-name>
     <icon src="https://i.imgur.com/Hp0stVQ.png" />
   </channel>
   <channel id="SyrosTV1.gr@SD">
@@ -154,6 +161,10 @@
   <channel id="ZouglaTV.gr@HD">
     <display-name>Zougla TV</display-name>
     <icon src="https://i.imgur.com/AmW9d6H.jpg" />
+  </channel>
+  <channel id="AeolosTV.gr@SD">
+    <display-name>Aeolos TV (1080p)</display-name>
+    <icon src="https://i.imgur.com/4G9VvUg.png" />
   </channel>
   <channel id="AigaioTV.gr@SD">
     <display-name>Aigaio TV (720p)</display-name>
@@ -266,6 +277,7 @@
   </channel>
   <channel id="ERTNews.gr">
     <display-name>ERT News</display-name>
+    <display-name>ERT News HD (1080p)</display-name>
     <icon src="https://i.imgur.com/saIGLvr.png" />
   </channel>
   <channel id="ERTNews.gr@HD">
@@ -379,6 +391,29 @@
     <display-name>4E (Backup 1)</display-name>
     <icon src="https://i.imgur.com/Na0UCV7.png" />
   </channel>
+  <programme start="20261205090000 +0000" stop="20261205100000 +0000" channel="AlphaTV.gr@SD">
+    <title>Fonoi Sto Kampanario</title>
+    <desc>The discovery of a corpse in a monastery makes the nuns look suspicious; the investigation falls to officer Miltiadis Sofianos, who attempts to atone for the mistake that destroys him.</desc>
+    <date>20261205</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261205100000 +0000" stop="20261205110000 +0000" channel="AlphaTV.gr@SD">
+    <title>Fonoi Sto Kampanario</title>
+    <desc>The discovery of a corpse in a monastery makes the nuns look suspicious; the investigation falls to officer Miltiadis Sofianos, who attempts to atone for the mistake that destroys him.</desc>
+    <date>20261205</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261205110000 +0000" stop="20261205120000 +0000" channel="AlphaTV.gr@SD">
+    <title>Afti I Nyhta Menei</title>
+    <date>20261205</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
   <programme start="20261205120000 +0000" stop="20261205130000 +0000" channel="AlphaTV.gr@SD">
     <title>Mpampa S' Agapw</title>
     <date>20261205</date>
@@ -622,12 +657,14 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261207160000 +0000" stop="20261207190000 +0000" channel="AlphaTV.gr@SD">
-    <title>Super Katerina</title>
-    <date>20261207</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261205060000 +0000" stop="20261205100000 +0000" channel="ENAChannel.gr@SD">
+    <title>Smart Shop</title>
+  </programme>
+  <programme start="20261205100000 +0000" stop="20261205120000 +0000" channel="ENAChannel.gr@SD">
+    <title>Πρώτο Θέμα</title>
+  </programme>
+  <programme start="20261205120000 +0000" stop="20261205123000 +0000" channel="ENAChannel.gr@SD">
+    <title>Δελτίο Ειδήσεων</title>
   </programme>
   <programme start="20261205123000 +0000" stop="20261205143000 +0000" channel="ENAChannel.gr@SD">
     <title>Όλγα On Air</title>
@@ -746,17 +783,153 @@
   <programme start="20261207143000 +0000" stop="20261207153000 +0000" channel="ENAChannel.gr@SD">
     <title>Δελτίο Ειδήσεων</title>
   </programme>
-  <programme start="20261207153000 +0000" stop="20261207163000 +0000" channel="ENAChannel.gr@SD">
-    <title>Παρέα με την Κυρία Στέλλα</title>
+  <programme start="20261205090000 +0000" stop="20261205100000 +0000" channel="ERTWorld.gr">
+    <title>Εποχές και Συγγραφείς (Ε)</title>
   </programme>
-  <programme start="20261207163000 +0000" stop="20261207173000 +0000" channel="ENAChannel.gr@SD">
-    <title>Όλγα On Air</title>
+  <programme start="20261205100000 +0000" stop="20261205110000 +0000" channel="ERTWorld.gr">
+    <title>Ειδήσεις - Αθλητικά - Καιρός</title>
   </programme>
-  <programme start="20261207173000 +0000" stop="20261207183000 +0000" channel="ENAChannel.gr@SD">
-    <title>Ena Live News</title>
+  <programme start="20261205110000 +0000" stop="20261205130000 +0000" channel="ERTWorld.gr">
+    <title>Ποδόσφαιρο: Ελλάς Σύρου - Αστέρας Τρίπολης Β</title>
+    <live />
   </programme>
-  <programme start="20261207183000 +0000" stop="20261207193000 +0000" channel="ENAChannel.gr@SD">
-    <title>Δελτίο Ειδήσεων</title>
+  <programme start="20261205130000 +0000" stop="20261205140000 +0000" channel="ERTWorld.gr">
+    <title>Ειδήσεις - Αθλητικά - Καιρός</title>
+  </programme>
+  <programme start="20261205140000 +0000" stop="20261205154500 +0000" channel="ERTWorld.gr">
+    <title>Με τη Λάμψη στα Μάτια</title>
+  </programme>
+  <programme start="20261205154500 +0000" stop="20261205160000 +0000" channel="ERTWorld.gr">
+    <title>Μικρές Ιστορίες</title>
+  </programme>
+  <programme start="20261205160000 +0000" stop="20261205170000 +0000" channel="ERTWorld.gr">
+    <title>Κεντρικό Δελτίο Ειδήσεων - Αθλητικά - Καιρός</title>
+  </programme>
+  <programme start="20261205170000 +0000" stop="20261205180000 +0000" channel="ERTWorld.gr">
+    <title>Χαμένη Άνοιξη</title>
+  </programme>
+  <programme start="20261205180000 +0000" stop="20261205190000 +0000" channel="ERTWorld.gr">
+    <title>Λωξάντρα</title>
+  </programme>
+  <programme start="20261205190000 +0000" stop="20261205200000 +0000" channel="ERTWorld.gr">
+    <title>Ειδήσεις - Αθλητικά - Καιρός</title>
+  </programme>
+  <programme start="20261205200000 +0000" stop="20261205220000 +0000" channel="ERTWorld.gr">
+    <title>Ζάκρος</title>
+  </programme>
+  <programme start="20261205220000 +0000" stop="20261205230000 +0000" channel="ERTWorld.gr">
+    <title>Ώρα Χορού (Ε)</title>
+  </programme>
+  <programme start="20261205230000 +0000" stop="20261206000000 +0000" channel="ERTWorld.gr">
+    <title>Η Ζωή Αλλιώς</title>
+  </programme>
+  <programme start="20261206000000 +0000" stop="20261206020000 +0000" channel="ERTWorld.gr">
+    <title>Ρίζες Abroad (Ε)</title>
+  </programme>
+  <programme start="20261206020000 +0000" stop="20261206030000 +0000" channel="ERTWorld.gr">
+    <title>Ειδήσεις - Αθλητικά - Καιρός</title>
+  </programme>
+  <programme start="20261206030000 +0000" stop="20261206060000 +0000" channel="ERTWorld.gr">
+    <title>#Παρέα</title>
+  </programme>
+  <programme start="20261206060000 +0000" stop="20261206090000 +0000" channel="ERTWorld.gr">
+    <title>Πολυαρχιερατική Θεία Λειτουργία</title>
+    <new />
+  </programme>
+  <programme start="20261206090000 +0000" stop="20261206100000 +0000" channel="ERTWorld.gr">
+    <title>Παρασκήνιο</title>
+  </programme>
+  <programme start="20261206100000 +0000" stop="20261206104500 +0000" channel="ERTWorld.gr">
+    <title>Ειδήσεις - Αθλητικά - Καιρός</title>
+  </programme>
+  <programme start="20261206104500 +0000" stop="20261206123000 +0000" channel="ERTWorld.gr">
+    <title>Ποδόσφαιρο: Νίκη Βόλου - Μαρκό</title>
+    <live />
+  </programme>
+  <programme start="20261206123000 +0000" stop="20261206130000 +0000" channel="ERTWorld.gr">
+    <title>Βότανα, Καρποί της Γης</title>
+  </programme>
+  <programme start="20261206130000 +0000" stop="20261206140000 +0000" channel="ERTWorld.gr">
+    <title>Ειδήσεις - Αθλητικά - Καιρός</title>
+  </programme>
+  <programme start="20261206140000 +0000" stop="20261206153000 +0000" channel="ERTWorld.gr">
+    <title>Αντιγόνη</title>
+  </programme>
+  <programme start="20261206153000 +0000" stop="20261206160000 +0000" channel="ERTWorld.gr">
+    <title>Μικρές Ιστορίες</title>
+  </programme>
+  <programme start="20261206160000 +0000" stop="20261206170000 +0000" channel="ERTWorld.gr">
+    <title>Κεντρικό Δελτίο Ειδήσεων - Αθλητικά - Καιρός</title>
+  </programme>
+  <programme start="20261206170000 +0000" stop="20261206180000 +0000" channel="ERTWorld.gr">
+    <title>Χαμένη Άνοιξη</title>
+  </programme>
+  <programme start="20261206180000 +0000" stop="20261206190000 +0000" channel="ERTWorld.gr">
+    <title>Λωξάντρα</title>
+  </programme>
+  <programme start="20261206190000 +0000" stop="20261206200000 +0000" channel="ERTWorld.gr">
+    <title>Ειδήσεις - Αθλητικά - Καιρός</title>
+  </programme>
+  <programme start="20261206200000 +0000" stop="20261206210000 +0000" channel="ERTWorld.gr">
+    <title>Τα Χρόνια της Αθωότητας</title>
+  </programme>
+  <programme start="20261206210000 +0000" stop="20261206233000 +0000" channel="ERTWorld.gr">
+    <title>Αθλητική Κυριακή</title>
+    <new />
+  </programme>
+  <programme start="20261206233000 +0000" stop="20261207010000 +0000" channel="ERTWorld.gr">
+    <title>Κυριακή στο Χωριό Ξανά</title>
+  </programme>
+  <programme start="20261207010000 +0000" stop="20261207013000 +0000" channel="ERTWorld.gr">
+    <title>Από Πέτρα και Χρόνο (Ε)</title>
+  </programme>
+  <programme start="20261207013000 +0000" stop="20261207020000 +0000" channel="ERTWorld.gr">
+    <title>Βότανα, Καρποί της Γης (Ε)</title>
+  </programme>
+  <programme start="20261207020000 +0000" stop="20261207030000 +0000" channel="ERTWorld.gr">
+    <title>Ειδήσεις - Αθλητικά - Καιρός</title>
+  </programme>
+  <programme start="20261207030000 +0000" stop="20261207070000 +0000" channel="ERTWorld.gr">
+    <title>Συνδέσεις</title>
+  </programme>
+  <programme start="20261207070000 +0000" stop="20261207080000 +0000" channel="ERTWorld.gr">
+    <title>Ειδήσεις - Αθλητικά - Καιρός</title>
+  </programme>
+  <programme start="20261207080000 +0000" stop="20261207090000 +0000" channel="ERTWorld.gr">
+    <title>Επικίνδυνες</title>
+  </programme>
+  <programme start="20261207090000 +0000" stop="20261207100000 +0000" channel="ERTWorld.gr">
+    <title>Διασπορά - Παροικίες - Ευεργεσία: Από το Εγώ στο Εμείς (Ε)</title>
+  </programme>
+  <programme start="20261207100000 +0000" stop="20261207110000 +0000" channel="ERTWorld.gr">
+    <title>Ειδήσεις - Αθλητικά - Καιρός</title>
+  </programme>
+  <programme start="20261207110000 +0000" stop="20261207120000 +0000" channel="ERTWorld.gr">
+    <title>Άγρια Ελλάδα (Ε)</title>
+  </programme>
+  <programme start="20261207120000 +0000" stop="20261207130000 +0000" channel="ERTWorld.gr">
+    <title>Τα Μυστικά της Μουσικής (Ε)</title>
+  </programme>
+  <programme start="20261207130000 +0000" stop="20261207140000 +0000" channel="ERTWorld.gr">
+    <title>Ειδήσεις - Αθλητικά - Καιρός</title>
+  </programme>
+  <programme start="20261207140000 +0000" stop="20261207150000 +0000" channel="ERTWorld.gr">
+    <title>Μόνη εξ Αμελείας (Ε)</title>
+  </programme>
+  <programme start="20261207150000 +0000" stop="20261207160000 +0000" channel="ERTWorld.gr">
+    <title>ΠΟΠ Μαγειρική</title>
+  </programme>
+  <programme start="20261205090000 +0000" stop="20261205100000 +0000" channel="ioniantv.gr">
+    <title>Golden Series</title>
+  </programme>
+  <programme start="20261205100000 +0000" stop="20261205110000 +0000" channel="ioniantv.gr">
+    <title>Προσεγγίσεις στην Κορινθία</title>
+  </programme>
+  <programme start="20261205110000 +0000" stop="20261205113000 +0000" channel="ioniantv.gr">
+    <title>Μία Ενημέρωση</title>
+  </programme>
+  <programme start="20261205113000 +0000" stop="20261205120000 +0000" channel="ioniantv.gr">
+    <title>Yummie Yummie</title>
   </programme>
   <programme start="20261205120000 +0000" stop="20261205130000 +0000" channel="ioniantv.gr">
     <title>Ιστορίες Γηπέδων</title>
@@ -896,14 +1069,14 @@
   <programme start="20261207150000 +0000" stop="20261207160000 +0000" channel="ioniantv.gr">
     <title>Προσεγγίσεις στην Κορινθία</title>
   </programme>
-  <programme start="20261207160000 +0000" stop="20261207170000 +0000" channel="ioniantv.gr">
-    <title>Metropolis</title>
+  <programme start="20261205090000 +0000" stop="20261205100000 +0000" channel="OneChannel.gr@HD">
+    <title>Τηλεπωλήσεις</title>
   </programme>
-  <programme start="20261207170000 +0000" stop="20261207180000 +0000" channel="ioniantv.gr">
-    <title>Travel Guide</title>
+  <programme start="20261205100000 +0000" stop="20261205110000 +0000" channel="OneChannel.gr@HD">
+    <title>Τηλεπωλήσεις</title>
   </programme>
-  <programme start="20261207180000 +0000" stop="20261207190000 +0000" channel="ioniantv.gr">
-    <title>Δελτίο Ειδήσεων</title>
+  <programme start="20261205110000 +0000" stop="20261205120000 +0000" channel="OneChannel.gr@HD">
+    <title>Τηλεπωλήσεις</title>
   </programme>
   <programme start="20261205120000 +0000" stop="20261205130000 +0000" channel="OneChannel.gr@HD">
     <title>Τηλεπωλήσεις</title>
@@ -1031,15 +1204,6 @@
   <programme start="20261207150000 +0000" stop="20261207160000 +0000" channel="OneChannel.gr@HD">
     <title>Travel Guide</title>
   </programme>
-  <programme start="20261207160000 +0000" stop="20261207170000 +0000" channel="OneChannel.gr@HD">
-    <title>One News</title>
-  </programme>
-  <programme start="20261207170000 +0000" stop="20261207183000 +0000" channel="OneChannel.gr@HD">
-    <title>Αλλιώς</title>
-  </programme>
-  <programme start="20261207183000 +0000" stop="20261207200000 +0000" channel="OneChannel.gr@HD">
-    <title>Talk</title>
-  </programme>
   <programme start="20261205090000 +0000" stop="20261205140000 +0000" channel="KontraChannel.gr@SD">
     <title>Kontra Shopping Zone</title>
   </programme>
@@ -1115,14 +1279,13 @@
   <programme start="20261207140000 +0000" stop="20261207155000 +0000" channel="KontraChannel.gr@SD">
     <title>Kontra Shopping Zone</title>
   </programme>
-  <programme start="20261207155000 +0000" stop="20261207165000 +0000" channel="KontraChannel.gr@SD">
-    <title>Filathlos Live</title>
-  </programme>
-  <programme start="20261207165000 +0000" stop="20261207175000 +0000" channel="KontraChannel.gr@SD">
-    <title>Kontra View</title>
-  </programme>
-  <programme start="20261207175000 +0000" stop="20261207190000 +0000" channel="KontraChannel.gr@SD">
-    <title>Κεντρικό Δελτίο Ειδήσεων - Kontra News</title>
+  <programme start="20261205090000 +0000" stop="20261205110000 +0000" channel="TV100.gr@SD">
+    <title>☆最新！カウントダウン TOP20</title>
+    <desc>ミュージック・ジャパンTVがお届けするオリジナル最強ランキング！ヒット曲まるわかり！！ www.mjtv.jp</desc>
+    <date>20261205</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
   <programme start="20261205123000 +0000" stop="20261205130000 +0000" channel="TV100.gr@SD">
     <title>新譜紹介 New Order</title>
@@ -1396,34 +1559,9 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261207170000 +0000" stop="20261207173000 +0000" channel="TV100.gr@SD">
-    <title>水樹奈々 スペシャル</title>
-    <desc>水樹奈々のミュージックビデオ特集！ www.mjtv.jp</desc>
-    <date>20261207</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261207173000 +0000" stop="20261207180000 +0000" channel="TV100.gr@SD">
-    <title>情報番組</title>
-    <desc>さまざまな情報をお届けします！</desc>
-    <date>20261207</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261207180000 +0000" stop="20261207184000 +0000" channel="TV100.gr@SD">
-    <title>Da-iCE スペシャル</title>
-    <desc>Da-iCEのミュージックビデオ特集！ www.mjtv.jp</desc>
-    <date>20261207</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261207184000 +0000" stop="20261207190000 +0000" channel="TV100.gr@SD">
-    <title>Mコレぷち #12</title>
-    <desc>つけっぱなしで楽しめちゃうMコレのぷちサイズ番組！ www.mjtv.jp</desc>
-    <date>20261207</date>
+  <programme start="20261205070000 +0000" stop="20261205110000 +0000" channel="AlertTV.gr@SD">
+    <title>Alert</title>
+    <date>20261205</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
@@ -1526,6 +1664,9 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
+  <programme start="20261205080000 +0000" stop="20261205100000 +0000" channel="PanikTV.gr@SD">
+    <title>PANIK Hits</title>
+  </programme>
   <programme start="20261205100000 +0000" stop="20261205140000 +0000" channel="PanikTV.gr@SD">
     <title>All New</title>
   </programme>
@@ -1586,11 +1727,11 @@
   <programme start="20261207140000 +0000" stop="20261207160000 +0000" channel="PanikTV.gr@SD">
     <title>Viral Hits</title>
   </programme>
-  <programme start="20261207160000 +0000" stop="20261207180000 +0000" channel="PanikTV.gr@SD">
-    <title>PANIK Afternoon</title>
+  <programme start="20261205090000 +0000" stop="20261205110000 +0000" channel="Action24.gr@SD">
+    <title>Αινμπο: Πριγκίπισσα του Αμαζονίου</title>
   </programme>
-  <programme start="20261207180000 +0000" stop="20261207200000 +0000" channel="PanikTV.gr@SD">
-    <title>PANIK Hits</title>
+  <programme start="20261205110000 +0000" stop="20261205120000 +0000" channel="Action24.gr@SD">
+    <title>Μεσημεριανό Δελτίο Ειδήσεων</title>
   </programme>
   <programme start="20261205120000 +0000" stop="20261205140000 +0000" channel="Action24.gr@SD">
     <title>Η Μία και εγώ: Η Ταινία</title>
@@ -1687,20 +1828,5 @@
   </programme>
   <programme start="20261207150000 +0000" stop="20261207153000 +0000" channel="Action24.gr@SD">
     <title>Χωρίς Χάρτη</title>
-  </programme>
-  <programme start="20261207153000 +0000" stop="20261207163000 +0000" channel="Action24.gr@SD">
-    <title>Θα Φας Καλά</title>
-  </programme>
-  <programme start="20261207163000 +0000" stop="20261207165000 +0000" channel="Action24.gr@SD">
-    <title>Εκτός Γηπέδου</title>
-  </programme>
-  <programme start="20261207165000 +0000" stop="20261207175000 +0000" channel="Action24.gr@SD">
-    <title>Βραδινό Δελτίο Ειδήσεων</title>
-  </programme>
-  <programme start="20261207175000 +0000" stop="20261207180000 +0000" channel="Action24.gr@SD">
-    <title>Δελτίο Καιρού</title>
-  </programme>
-  <programme start="20261207180000 +0000" stop="20261207200000 +0000" channel="Action24.gr@SD">
-    <title>Επόμενη Κίνηση</title>
   </programme>
 </tv>

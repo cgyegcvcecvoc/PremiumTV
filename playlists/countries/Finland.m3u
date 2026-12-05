@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Finland.xml"
-# Finland working channels (40) - updated 2026-12-05 13:34 UTC (2026-12-05 08:34 AM EST) - 11:29 PM overnight recheck
+# Finland working channels (41) - updated 2026-12-05 14:54 UTC (2026-12-05 09:54 AM EST) - manual re-scrape (run-scrape.txt)
 #EXTINF:-1 tvg-name="TLC Finland" tvg-logo="https://i.imgur.com/0d5hP3A.png" tvg-id="TLCFinland.fi" tvg-chno="11" tvg-country="FI" group-title="Lifestyle",TLC Finland
 https://live-fi.tvkaista.net/tlc/live.m3u8?src=freetv
 #EXTINF:-1 tvg-name="Alfa" tvg-logo="https://upload.wikimedia.org/wikipedia/fi/9/93/IRR-TV-1.png" tvg-id="IRRTV.fi" tvg-chno="17" tvg-country="FI" group-title="International",Alfa Ⓢ
@@ -62,7 +62,9 @@ https://live-fi.tvkaista.net/sub/live.m3u8
 https://live.streaming.a2d.tv/content/channels/uutiset/cmaf.m3u8
 #EXTINF:-1 tvg-name="MTV Ava" tvg-logo="https://i.imgur.com/WxNCiAk.png" tvg-id="MTVAva.fi@SD" tvg-chno="13" tvg-country="FI" group-title="Music Backups",MTV Ava (Backup 1)
 https://live-fi.tvkaista.net/ava/live.m3u8?src=freetv
-#EXTINF:-1 tvg-name="MTV Sub" tvg-logo="https://i.imgur.com/rmV8LO1.png" tvg-id="MTVSub.fi@SD" tvg-chno="6" tvg-country="FI" group-title="Music Backups",MTV Sub (Backup 1)
+#EXTINF:-1 tvg-id="MTVSub.fi@SD" tvg-logo="https://i.imgur.com/rmV8LO1.png" group-title="Music Backups" tvg-status="stable" tvg-country="FI",MTV Sub (Backup 1)
+https://live-fi.tvkaista.net/sub/live.m3u8?hd=true
+#EXTINF:-1 tvg-name="MTV Sub" tvg-logo="https://i.imgur.com/rmV8LO1.png" tvg-id="MTVSub.fi@SD" tvg-chno="6" tvg-country="FI" group-title="Music Backups",MTV Sub (Backup 2)
 https://live-fi.tvkaista.net/sub/live.m3u8?src=freetv
 #EXTINF:-1 tvg-id="HimlenTV7.fi@SD" tvg-logo="https://i.imgur.com/k8a7KNn.png" group-title="Religious" tvg-name="Himlen TV7" tvg-country="FI" tvg-language="Swedish" x-tier="community" x-status="verified" x-quality="1080p",Himlen TV7 (720p)
 https://vod.tv7.fi/tv7-se/smil:tv7-se.smil/playlist.m3u8

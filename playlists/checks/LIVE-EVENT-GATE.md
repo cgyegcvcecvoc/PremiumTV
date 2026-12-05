@@ -1,42 +1,40 @@
 # Live-event pre-publish gate
 
 - **Playlist:** `playlists/PremiumTV.m3u`
-- **Run:** 2026-12-05T15:48:56Z
-- **Entries / fixtures:** 6 / 3
-- **Working:** 4
+- **Run:** 2026-12-03T07:17:28Z
+- **Entries / fixtures:** 7 / 4
+- **Working:** 6
 - **Non-matchup event feeds:** 3 (3 working)
-- **Dropped:** 2 (403: 0, 404/410: 2, other: 0, retired: 0)
-- **Publishable fixtures:** 1
-- **Refused fixtures (no working feed):** 2
+- **Dropped:** 1 (403: 1, 404/410: 0, other: 0, retired: 0)
+- **Publishable fixtures:** 3
+- **Refused fixtures (no working feed):** 1
 
 ## Refused fixtures
 
 | Fixture | Sport | Entries |
 |---|---|---:|
-| Deportivo vs. Racing Santander | Soccer | 1 |
-| Alanyaspor vs. Amed SFK | TUR 1 | 1 |
+| Timberwolves vs. Clippers | NBA Basketball | 1 |
 
 ## Dropped fixture entries
 
 | Fixture | Feed | Outcome | HTTP | Reason |
 |---|---|---|---:|---|
-| Deportivo vs. Racing Santander | [La Liga] Deportivo vs Racing Santander \| English (STRMGATE) | dropped_404 | 404 | HTTP 404 |
-| Alanyaspor vs. Amed SFK | [TUR 1] Alanyaspor vs Amed SFK \| English (STRMGATE) | dropped_404 | 404 | HTTP 404 |
+| Timberwolves vs. Clippers | [NBA] Timberwolves vs Clippers \| Main Feed (FUTBOLX) | dropped_403 | 403 | HTTP 403 (auth or geo-block) |
 
 ## Non-matchup event feeds
 
 | Feed | Outcome | HTTP | Reason |
 |---|---|---:|---|
-| [Formula 1] Formula 1 2026 - United Arab Emirates GP (iSTRMEAST) | working | 200 | hls, segment ok (65536 bytes) |
-| [Formula 1 GP] Formula 1 GP Abudhabi 1 (FAWA) | working | 200 | hls, segment ok (65536 bytes) |
-| [Golf] Nedbank Golf Challenge (FAWA) | working | 200 | hls, segment ok (65536 bytes) |
+| [AEW Wrestling] AEW Dynamite (FAWA) | working | 200 | hls, segment ok (65536 bytes) |
+| [Golf] Golf Australian Open (FAWA) | working | 200 | hls, segment ok (65536 bytes) |
+| [NBA] Minnesota Timberwolves at LA Clippers (SPRTSPASS) | working | 200 | hls, segment ok (65536 bytes) |
 
 ## Derived playlists synchronized
 
 | Playlist | Removed | Entries left |
 |---|---:|---:|
-| playlists/countries/USA.m3u | 2 | 4055 |
-| playlists/live/USA.m3u | 2 | 4100 |
+| playlists/countries/USA.m3u | 1 | 3940 |
+| playlists/live/USA.m3u | 1 | 3991 |
 
 ## Interpretation
 

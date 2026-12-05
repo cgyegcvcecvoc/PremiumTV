@@ -72,12 +72,12 @@
       </p>
 
       <div class="release-polish">
-        <h3>Stable 1.1.35 · Faster library search</h3>
+        <h3>Stable 1.1.36 · Live WGAL and source audit</h3>
         <!-- Samsung TV Plus, Plex, The Roku Channel and Tubi joined with it. -->
         <p>The app updates itself: <b>Settings → App updates</b> checks GitHub, downloads the
           new installer once, verifies its SHA-256 checksum and opens the platform installer.</p>
-        <p>1.1.35 is a search-speed release: Android, macOS and the web player fold each channel's text once when the library loads instead of once per channel per keystroke, so typing in the search field stays responsive on a TV stick. It matches exactly what it matched before — name, category, country and channel number. The holiday look through 6 January is unchanged.</p>
-        <p class="meta">Android: 1.1.35 uses code 101350000, above every published release,
+        <p>1.1.36 makes the source list answer for itself: WGAL 8's source prefers its own unsigned live channel (the published playlist and the builds after it pick that up on the next scrape), Local Now, Vizio WatchFree+ and LG Channels join as measured sources, and <code>scripts/source_audit.py</code> reports what each source contributes that no sibling does. The web player can share a channel link. The holiday look through 6 January is unchanged.</p>
+        <p class="meta">Android: 1.1.36 uses code 101360000, above every published release,
           so every installed build finds it in its updater. Only published full releases
           above the installed version are offered.</p>
       </div>

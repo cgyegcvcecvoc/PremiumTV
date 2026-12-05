@@ -266,6 +266,47 @@ class BackupTest(unittest.TestCase):
         self.assertEqual([item.name for item in backups],
                          ["World Poker Tour (Backup 1)", "World Poker Tour (Backup 2)"])
 
+    def test_published_backups_rejoin_a_non_latin_primary(self):
+        # Regression from the 2026-12-04 scrape: every rebuild republished the
+        # same fault. A Cyrillic or Chinese title has no ASCII identity key, so
+        # "<name> (Backup 1)" was read as a channel of its own, promoted to a
+        # primary and renumbered - two streams published as "КФУ ТВ (Backup 1)"
+        # and a channel whose spares ran from 3 to 10.
+        channels = [
+            channel("КФУ ТВ (1080p) [Not 24/7]", "Europe", "UniverTV.ru@SD", "http://a/1", "RU"),
+            channel("КФУ ТВ (Backup 1)", "Europe Backups", "UniverTV.ru@SD", "http://a/2", ""),
+            channel("КФУ ТВ (Backup 1)", "Europe Backups Backups", "UniverTV.ru@SD",
+                    "http://a/3", ""),
+            channel("白山新闻综合 [Geo-blocked]", "Other",
+                    "premiumtv.international.geo_blocked", "http://c/1", ""),
+            channel("白山新闻综合 (Backup 3)", "Other Backups",
+                    "premiumtv.international.geo_blocked", "http://c/2", ""),
+            channel("白山新闻综合 (Backup 4)", "Other Backups",
+                    "premiumtv.international.geo_blocked", "http://c/3", ""),
+        ]
+        primary, backups = categorize.split_primary_backups(channels)
+        self.assertEqual([item.url for item in primary], ["http://a/1", "http://c/1"])
+        names = [item.name for item in backups]
+        self.assertEqual(names, ["КФУ ТВ (Backup 1)", "КФУ ТВ (Backup 2)",
+                                 "白山新闻综合 (Backup 1)", "白山新闻综合 (Backup 2)"])
+        self.assertEqual(len(names), len(set(names)))
+        self.assertTrue(all(not item.attrs["group-title"].endswith(" Backups Backups")
+                            for item in primary + backups))
+
+    def test_a_promoted_spare_loses_its_number(self):
+        # The untagged primary left the playlist. The surviving spare leads the
+        # channel and must not keep the number the first spare now uses.
+        channels = [
+            channel("КФУ ТВ (Backup 1)", "Europe Backups", "UniverTV.ru@SD", "http://a/2", "RU"),
+            channel("КФУ ТВ (Backup 2)", "Europe Backups", "UniverTV.ru@SD", "http://a/3", "RU"),
+        ]
+        primary, backups = categorize.split_primary_backups(channels)
+        self.assertEqual([item.name for item in primary], ["КФУ ТВ"])
+        self.assertEqual([item.name for item in backups], ["КФУ ТВ (Backup 1)"])
+
+    def test_an_inherited_backups_label_is_not_a_category(self):
+        self.assertEqual(categorize.classify("Unknown Feed", "Europe Backups"), "Europe")
+
 
 class ProviderDedupTest(unittest.TestCase):
     """TV-network copies of one channel become one channel plus backups."""

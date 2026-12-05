@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/USA.xml"
-# USA - Music Backups (47 channels) - rebuilt 2026-12-05 15:50 UTC (2026-12-05 10:50 AM EST) - nightly deep link check
+# USA - Music Backups (53 channels) - rebuilt 2026-12-05 15:03 UTC (2026-12-05 10:03 AM EST) - manual re-scrape (run-scrape.txt)
 #EXTINF:-1 tvg-chno="12" tvg-id="AXSTV.us@SD" tvg-name="AXS TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/AXS_TV_logo.svg/960px-AXS_TV_logo.svg.png" group-title="Music Backups" tvg-country="US",AXS TV (Backup 1)
 https://tvsen6.aynaott.com/axs/index.m3u8
 #EXTINF:-1 tvg-id="CaliforniaMusicChannel.us@SD" tvg-name="California Music Channel" tvg-country="US" tvg-language="English" tvg-logo="https://i.imgur.com/FyNot5W.png" group-title="Music Backups" x-tier="community" x-status="verified" x-quality="1080p",California Music Channel (Backup 1)
@@ -28,8 +28,6 @@ http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5d
 http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5db6a697d5f34a000934cd13/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=bc848fc2-4b91-11ef-8a44-83c5e90e038f&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=6b601ebc-3043-4af9-9122-f211b82c8385
 #EXTINF:-1 tvg-id="MTVDating.us@Canada" tvg-logo="https://images.pluto.tv/channels/6851bb3426beced4f2f67ee6/colorLogoPNG_1750686926779.png" group-title="Music Backups" tvg-country="US",MTV Dating (Backup 1)
 https://jmp2.uk/plu-6851bb3426beced4f2f67ee6.m3u8
-#EXTINF:-1 tvg-id="MTVenEspanol.us@SD" tvg-logo="https://i.imgur.com/vQWWfyW.png" group-title="Music Backups" tvg-country="US",MTV en Español (Backup 1)
-https://jmp2.uk/plu-5cf96d351652631e36d4331f.m3u8
 #EXTINF:-1 tvg-id="MTVFlowLatino.us@SD" group-title="Music Backups" tvg-logo="https://images.pluto.tv/channels/62b218fc511d4b00070ddc0c/colorLogoPNG.png",MTV Flow Latino (Backup 1)
 http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5d3609cd6a6c78d7672f2a81/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2a29f0-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=85a85ad1-7bde-49e4-8ce9-39bcfed2588f
 #EXTINF:-1 tvg-id="MTVLatinAmerica.us@Panregional" tvg-name="MTV Latin America" tvg-country="US" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png" group-title="Music Backups" x-tier="community" x-status="verified" x-quality="720p",MTV Latin America (Backup 1)
@@ -60,22 +58,34 @@ http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/65
 http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5caf32c2a5068259a32320fc/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=84ae2b52-4b92-11ef-aece-533610f1ea34&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=ea57af13-cdf9-4796-a6ce-aa2f1ce34fcf
 #EXTINF:-1 tvg-id="MTVTheShores.us@Austria" group-title="Music Backups" tvg-logo="",MTV The Shores (Backup 2)
 http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5caf32c2a5068259a32320fc/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=bc84dde3-4b91-11ef-8a44-83c5e90e038f&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=9ebf4a00-03a2-4884-b769-2f03ec98826a
+#EXTINF:-1 channel-id="mjh-10-mtv-the-shores" tvg-id="MTVTheShores.us@Austria" tvg-logo="https://10.com.au/ip/s3/2023/07/11/3901f5c4522a0c36cfed8630ab781a5e-1248401.png?image-profile=logo" group-title="Music Backups",MTV The Shores (Backup 3)
+#EXTVLCOPT:http-user-agent=otg/1.5.1 (AppleTv Apple TV 4; tvOS16.0; appletv.client) libcurl/7.58.0 OpenSSL/1.0.2o zlib/1.2.11 clib/1.8.56
+#EXTVLCOPT:http-referrer=
+https://i.mjh.nz/.r/10-mtv-the-shores.m3u8
 #EXTINF:-1 tvg-id="PlutoTVMTVLatino.us@SD" tvg-country="US" group-title="Music Backups" tvg-logo="",Pluto TV MTV Latino (Backup 1)
 https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/5cf96d351652631e36d4331f/master.m3u8?advertisingId=channel&appName=rokuchannel&appVersion=1.0&bmodel=bm1&channel_id=channel&content=channel&content_rating=ROKU_ADS_CONTENT_RATING&content_type=livefeed&coppa=false&deviceDNT=1&deviceId=channel&deviceMake=rokuChannel&deviceModel=web&deviceType=rokuChannel&deviceVersion=1.0&embedPartner=rokuChannel&genre=ROKU_ADS_CONTENT_GENRE&is_lat=1&platform=web&rdid=channel&studio_id=viacom&tags=ROKU_CONTENT_TAGS
+#EXTINF:-1 channel-id="US4700005EA-us" tvg-id="premiumtv.international.stingray_country_greats" tvg-chno="4478" tvg-name="Stingray Country Greats" tvg-logo="https://images.vizio.com/v4/btv/1/1731001302/1/267/150/0.jpg" group-title="Music Backups" tvg-country="US",Stingray Country Greats (Backup 1)
+https://jmp2.uk/stvp-US4700005EA
+#EXTINF:-1 tvg-id="TheCountryNetwork.us@SD" tvg-name="The Country Network" tvg-logo="https://upload.wikimedia.org/wikipedia/en/d/dd/The_Country_Network_Logo.png" group-title="Music Backups",The Country Network (Backup 1)
+https://amg00600-tcn-amg00600c1-lg-us-929.playouts.now.amagi.tv/playlist/amg00600-thecountrynetworkfast-thecountrynetwork-lgus/playlist.m3u8
 #EXTINF:-1 channel-id="USBB4400015F5-us" tvg-id="Vevo2K.us@SD" tvg-chno="4397" tvg-name="Vevo 2K" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB4400015F5_20260303T094214SQUARE.png" group-title="Music Backups" tvg-country="US",Vevo 2K (Backup 1)
 https://jmp2.uk/stvp-USBB4400015F5
 #EXTINF:-1 channel-id="USBD300011KQ-us" tvg-id="Vevo70s.us@SD" tvg-chno="4388" tvg-name="Vevo '70s" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD300011KQ_20260303T094202SQUARE.png" group-title="Music Backups" tvg-country="US",Vevo '70s (Backup 1)
 https://jmp2.uk/stvp-USBD300011KQ
-#EXTINF:-1 cuid="1848" tvg-name="Vevo 80s" tvg-id="Vevo80s.us@SD" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD300012YC_20241112T001815SQUARE.png" group-logo="https://cdn-icons-png.freepik.com/512/18305/18305496.png" group-title="Music Backups",Vevo '80s (Backup 1)
+#EXTINF:-1 tvg-logo="https://images.vizio.com/v4/btv/1/1645374119/1/267/150/0.jpg" group-title="Music Backups" cuid="1848" tvg-name="Vevo 80s" tvg-id="Vevo80s.us@SD" group-logo="https://cdn-icons-png.freepik.com/512/18305/18305496.png",Vevo '80s (Backup 1)
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00056-vevotv-vevo80s-vizious/playlist.m3u8?did=%7bADID%7d&us_privacy=%7bUSPRIVACY%7d&ifa_type=%7bIFATYPE%7d&lmt=%7bLMT%7d&app_name=%7bAPP_NAME%7d&app_bundle=%7bAPP_BUNDLE%7d&app_store_url=%7bAPP_STORE_URL%7d&url=%7bDOMAIN%7d&dnt=%7bDNT%7d&coppa=%7bCOPPA%7d&device_make=%7bDEVICE_MAKE%7d&w=%7bWIDTH%7d&h=%7bHEIGHT%7d&skip=%7bSKIPPABLE%7d&vizdartoken=eyJhdWQiOiI5MyIsIndmcGNpZCI6Mzk5OTIwMDYyN30
 #EXTINF:-1 channel-id="USBD300012YC-us" tvg-id="Vevo80s.us@SD" tvg-chno="4391" tvg-name="Vevo '80s" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD300012YC_20260303T094205SQUARE.png" group-title="Music Backups" tvg-country="US",Vevo '80s (Backup 2)
 https://jmp2.uk/stvp-USBD300012YC
-#EXTINF:-1 channel-id="USBD3000133M-us" tvg-id="Vevo90s.us@SD" tvg-chno="4394" tvg-name="Vevo '90s" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3000133M_20260303T094208SQUARE.png" group-title="Music Backups" cuid="1849" group-logo="https://cdn-icons-png.freepik.com/512/18305/18305496.png" tvg-country="US",Vevo '90s (Backup 1)
+#EXTINF:-1 tvg-logo="https://images.vizio.com/v4/btv/1/1645375469/1/267/150/0.jpg" group-title="Music Backups" tvg-id="Vevo90s.us@SD",Vevo '90s (Backup 1)
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00056-vevotv-vevo90s-vizious/playlist.m3u8?did=%7bADID%7d&us_privacy=%7bUSPRIVACY%7d&ifa_type=%7bIFATYPE%7d&lmt=%7bLMT%7d&app_name=%7bAPP_NAME%7d&app_bundle=%7bAPP_BUNDLE%7d&app_store_url=%7bAPP_STORE_URL%7d&url=%7bDOMAIN%7d&dnt=%7bDNT%7d&coppa=%7bCOPPA%7d&device_make=%7bDEVICE_MAKE%7d&w=%7bWIDTH%7d&h=%7bHEIGHT%7d&skip=%7bSKIPPABLE%7d&vizdartoken=eyJhdWQiOiI5MyIsIndmcGNpZCI6Mzk5OTIwMDYyOH0
+#EXTINF:-1 channel-id="USBD3000133M-us" tvg-id="Vevo90s.us@SD" tvg-chno="4394" tvg-name="Vevo '90s" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3000133M_20260303T094208SQUARE.png" group-title="Music Backups" cuid="1849" group-logo="https://cdn-icons-png.freepik.com/512/18305/18305496.png" tvg-country="US",Vevo '90s (Backup 2)
 https://jmp2.uk/stvp-USBD3000133M
 #EXTINF:-1 tvg-id="VevoCountry.us@SD" tvg-logo="https://images.pluto.tv/channels/5da0d75e84830900098a1ea0/featuredImage.jpg" group-title="Music Backups" tvg-country="US",Vevo Country (Backup 1)
 https://jmp2.uk/plu-5da0d75e84830900098a1ea0.m3u8
 #EXTINF:-1 channel-id="USBC3600001RQ-us" tvg-id="VevoCountry.us@SD" tvg-chno="4415" tvg-name="Vevo Country" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC3600001RQ_20261106T175053SQUARE.png" group-title="Music Backups" tvg-country="US",Vevo Country (Backup 2)
 https://jmp2.uk/stvp-USBC3600001RQ
+#EXTINF:-1 channel-id="USBC3600002EK-us" tvg-id="premiumtv.international.vevo_hip_hop" tvg-chno="4409" tvg-name="Vevo Hip-Hop" tvg-logo="https://images.vizio.com/v4/btv/1/1645377889/1/267/150/0.jpg" group-title="Music Backups" tvg-country="US",Vevo Hip-Hop (Backup 1)
+https://jmp2.uk/stvp-USBC3600002EK
 #EXTINF:-1 channel-id="USBC3600015GF-us" tvg-id="VevoLatino.us@SD" tvg-chno="4406" tvg-name="Vevo Latino" tvg-logo="https://i.imgur.com/D7SwmuB.png" group-title="Music Backups" tvg-country="US",Vevo Latino (Backup 1)
 https://jmp2.uk/stvp-USBC3600015GF
 #EXTINF:-1 tvg-id="VevoPop.us@SD" tvg-country="US" group-title="Music Backups" tvg-logo="https://i.imgur.com/dZHktKR.png",Vevo Pop (Backup 2)
@@ -86,10 +96,14 @@ https://d2n3779oy6efpi.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 https://jmp2.uk/stvp-USBC3600008WY
 #EXTINF:-1 tvg-id="VevoRB.us@SD" tvg-country="US" group-title="Music Backups" tvg-logo="",Vevo R&B (Backup 1)
 http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/65a6d8e13af63d0008278715/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2ce914-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=b303005a-9948-4dcf-9591-1e047fa47b4d
-#EXTINF:-1 channel-id="USBC3900009K5-us" tvg-id="VevoRB.us@SD" tvg-chno="4412" tvg-name="Vevo R&B" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC3900009K5_20260421T141834SQUARE.png" group-title="Music Backups" tvg-country="US",Vevo R&B (Backup 2)
+#EXTINF:-1 tvg-logo="https://images.vizio.com/v4/btv/1/1645381339/1/267/150/0.jpg" group-title="Music Backups" tvg-id="VevoRB.us@SD",Vevo R&B (Backup 2)
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00056-vevotv-vevornb-vizious/playlist.m3u8?did=%7bADID%7d&us_privacy=%7bUSPRIVACY%7d&ifa_type=%7bIFATYPE%7d&lmt=%7bLMT%7d&app_name=%7bAPP_NAME%7d&app_bundle=%7bAPP_BUNDLE%7d&app_store_url=%7bAPP_STORE_URL%7d&url=%7bDOMAIN%7d&dnt=%7bDNT%7d&coppa=%7bCOPPA%7d&device_make=%7bDEVICE_MAKE%7d&w=%7bWIDTH%7d&h=%7bHEIGHT%7d&skip=%7bSKIPPABLE%7d&vizdartoken=eyJhdWQiOiI5MyIsIndmcGNpZCI6Mzk5OTIwMDYzMH0
+#EXTINF:-1 channel-id="USBC3900009K5-us" tvg-id="VevoRB.us@SD" tvg-chno="4412" tvg-name="Vevo R&B" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC3900009K5_20260421T141834SQUARE.png" group-title="Music Backups" tvg-country="US",Vevo R&B (Backup 3)
 https://jmp2.uk/stvp-USBC3900009K5
 #EXTINF:-1 tvg-id="VevoTrueSchoolHipHop.us@SD" tvg-logo="https://i.imgur.com/owUXUih.png" group-title="Music Backups" tvg-country="US",Vevo True School Hip-Hop (Backup 1)
 https://jmp2.uk/plu-61d4c2817a823d00070ba53e.m3u8
+#EXTINF:-1 channel-id="US46000072L-us" tvg-id="premiumtv.international.xite_christian_hits" tvg-chno="4335" tvg-name="XITE Christian Hits" tvg-logo="https://images.vizio.com/v4/btv/1/1736245598/1/267/150/0.jpg" group-title="Music Backups" tvg-country="US",XITE Christian Hits (Backup 1)
+https://jmp2.uk/stvp-US46000072L
 #EXTINF:-1 tvg-id="YoMTV.us@SD" tvg-country="US" group-title="Music Backups" tvg-logo="https://images.pluto.tv/channels/654102ed770cf1000866c307/colorLogoPNG.png",Yo! MTV (Backup 1)
 http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5d14fc31252d35decbc4080b/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2d3737-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=32448355-0e6b-41d6-91ca-4bad8ef8310d
 #EXTINF:-1 tvg-id="YoMTV.us@SD" tvg-country="US" group-title="Music Backups" tvg-logo="https://images.pluto.tv/channels/654102ed770cf1000866c307/colorLogoPNG.png",Yo! MTV (Backup 2)

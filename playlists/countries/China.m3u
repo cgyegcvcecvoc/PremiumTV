@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/China.xml"
-# China working channels (115) - updated 2026-12-05 13:34 UTC (2026-12-05 08:34 AM EST) - 11:29 PM overnight recheck
+# China working channels (111) - updated 2026-12-05 14:54 UTC (2026-12-05 09:54 AM EST) - manual re-scrape (run-scrape.txt)
 #EXTINF:-1 tvg-id="CCTVBilliards.cn@HD" tvg-logo="https://i.imgur.com/WK3keM9.png" group-title="Sports" tvg-country="CN",CCTV-Billiards (1080p)
 http://38.75.136.137:98/gslb/dsdqpub/ystq.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="CCTVGolfTennis.cn@HD" tvg-logo="https://i.imgur.com/iqJJTmH.png" group-title="Sports" tvg-country="CN",CCTV-Golf & Tennis (1080p)
@@ -38,6 +38,8 @@ https://dash2.antik.sk/live/test_cctv_tizen/playlist.m3u8
 https://cdnbarinas.tvzamora.com/cctv/index.m3u8
 #EXTINF:-1 tvg-id="CCTV4Europe.cn@SD" tvg-logo="https://i.imgur.com/HGLFdfk.png" group-title="International" tvg-name="CCTV-4 Europe" tvg-country="CN" tvg-language="Chinese;English" x-tier="community" x-status="verified" x-quality="720p",CCTV-4 Europe
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="CCTV-9 纪录" tvg-logo="https://i.imgur.com/Ruyzhu5.png" tvg-id="CCTV9.cn" tvg-chno="10" tvg-country="CN" group-title="International",CCTV-9 纪录
+http://74.91.26.218:82/live/cctv9hd.m3u8
 #EXTINF:-1 group-title="International" tvg-id="CGTNFrancais.cn" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/CGTNFrancais.cn.png" tvg-country="CN",CGTN Français
 https://amg01314-cgtn-amg01314c2-rakuten-us-1319.playouts.now.amagi.tv/cgtn-fr-rakuten/playlist.m3u8
 #EXTINF:-1 tvg-id="GuangdongSatelliteTV.cn@SD" tvg-logo="https://parco-zh.github.io/demo/guangdong.jpg" group-title="International" tvg-name="Guangdong Satellite TV" tvg-country="CN" tvg-language="Chinese" x-tier="community" x-status="verified" x-quality="sd",Guangdong Satellite TV
@@ -115,19 +117,11 @@ http://video10.qtv.com.cn/drm/qtv1at/manifest.m3u8
 http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8
 #EXTINF:-1 tvg-id="CGTNArabic.cn@SD" tvg-country="CN" group-title="News Backups" tvg-logo="https://i.imgur.com/AkFFrS7.png",CGTN Arabic (Backup 1)
 https://dash3.antik.sk/live/test_cgtn_arb_tizen/playlist.m3u8
-#EXTINF:-1 tvg-name="CGTN法语" tvg-id="CGTN.cn@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/CGTN.svg/960px-CGTN.svg.png" group-title="News Backups",CGTN (Backup 1)
-http://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd.m3u8
-#EXTINF:-1 tvg-name="CGTN" tvg-id="CGTN.cn@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/CGTN.svg/960px-CGTN.svg.png" group-title="News Backups",CGTN (Backup 2)
+#EXTINF:-1 tvg-name="CGTN" tvg-id="CGTN.cn@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/CGTN.svg/960px-CGTN.svg.png" group-title="News Backups",CGTN (Backup 1)
 https://0472.org/hls/cgtn.m3u8
-#EXTINF:-1 tvg-name="CGTN阿语" tvg-id="CGTN.cn@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/CGTN.svg/960px-CGTN.svg.png" group-title="News Backups",CGTN (Backup 3)
-https://0472.org/hls/cgtna.m3u8
-#EXTINF:-1 tvg-name="CGTN纪录" tvg-id="CGTN.cn@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/CGTN.svg/960px-CGTN.svg.png" group-title="News Backups",CGTN (Backup 4)
-https://0472.org/hls/cgtnd.m3u8
-#EXTINF:-1 tvg-name="CGTN西语" tvg-id="CGTN.cn@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/CGTN.svg/960px-CGTN.svg.png" group-title="News Backups",CGTN (Backup 5)
-https://0472.org/hls/cgtnx.m3u8
-#EXTINF:-1 tvg-id="CGTN.cn@SD" tvg-country="CN" group-title="News Backups" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/CGTN.svg/960px-CGTN.svg.png",CGTN (Backup 6)
+#EXTINF:-1 tvg-id="CGTN.cn@SD" tvg-country="CN" group-title="News Backups" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/CGTN.svg/960px-CGTN.svg.png",CGTN (Backup 2)
 https://dash4.antik.sk/live/test_cgtn/playlist.m3u8
-#EXTINF:-1 group-title="News Backups" tvg-id="CGTN.cn@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/CGTN.svg/960px-CGTN.svg.png" tvg-name="CGTN News English FHD" tvg-chno="201" tvg-country="CN",CGTN (Backup 7)
+#EXTINF:-1 group-title="News Backups" tvg-id="CGTN.cn@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/CGTN.svg/960px-CGTN.svg.png" tvg-name="CGTN News English FHD" tvg-chno="201" tvg-country="CN",CGTN (Backup 3)
 https://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8
 #EXTINF:-1 tvg-id="CGTNFrench.cn@SD" tvg-country="CN" group-title="News Backups" tvg-logo="https://i.imgur.com/BwhledK.png",CGTN French (Backup 1)
 https://dash4.antik.sk/live/test_cgtn_fra_tizen/playlist.m3u8
@@ -191,8 +185,6 @@ http://38.75.136.137:98/gslb/dsdqpub/gfjs.m3u8?auth=testpub
 https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8
 #EXTINF:-1 tvg-logo="https://graph.facebook.com/ChinaGlobalTVNetwork/picture?width=200&height=200" group-title="Documentary" tvg-name="CGTN Documentary China" tvg-id="CGTNDocumentary.cn@SD" tvg-country="CN" tvg-language="English",CGTN Documentary China EN
 https://english-livebkali.cgtn.com/live/doccgtn.m3u8
-#EXTINF:-1 tvg-name="CCTV-9 纪录" tvg-logo="https://i.imgur.com/3tivvMm.png" tvg-id="CCTV9.cn@SD" tvg-chno="10" tvg-country="CN" group-title="Documentary Backups",CCTV-9 (Backup 1)
-http://74.91.26.218:82/live/cctv9hd.m3u8
 #EXTINF:-1 tvg-id="CGTNDocumentary.cn@SD" tvg-country="CN" group-title="Documentary Backups" tvg-logo="https://i.imgur.com/JHv0WxM.png",CGTN Documentary (Backup 1)
 https://dash3.antik.sk/live/test_cgtn_doc/playlist.m3u8
 #EXTINF:-1 tvg-id="CGTNDocumentary.cn@SD" tvg-name="CGTN Documentary" tvg-logo="https://i.imgur.com/JHv0WxM.png" tvg-chno="860" channel-id="CGTNDocumentary.cn" tvg-country="CN" tvg-language="eng" group-title="Documentary Backups",CGTN Documentary (Backup 2)

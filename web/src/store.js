@@ -211,6 +211,33 @@
       throw new Error("The category list is invalid.");
     return true;
   }
+  /**
+   * The channel key in a shareable address (`?channel=...`), or "".
+   * The web library uses no router, so one query parameter is the whole
+   * mechanism: it survives reloads, is copyable, and never disturbs the hash
+   * tabs ("#channels", "#guide").
+   */
+  function channelParam(search) {
+    try {
+      const value = new URLSearchParams(search || "").get("channel");
+      return value ? value.trim() : "";
+    } catch (_) {
+      return "";
+    }
+  }
+
+  /** A copyable address for one channel, built from the current page address. */
+  function channelLink(base, key) {
+    const wanted = String(key == null ? "" : key).trim();
+    if (!wanted) return "";
+    try {
+      const url = new URL(base);
+      url.searchParams.set("channel", wanted);
+      return url.href;
+    } catch (_) {
+      return "";
+    }
+  }
   const api = {
     KEYS,
     storage,
@@ -227,6 +254,8 @@
     sleepRemaining,
     sleepLabel,
     validateLibrary,
+    channelParam,
+    channelLink,
     get persistent() {
       return persistent;
     },

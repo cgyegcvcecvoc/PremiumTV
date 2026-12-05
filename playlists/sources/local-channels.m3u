@@ -3,7 +3,7 @@
 # (the Susquehanna Valley in south-central Pennsylvania) - the stations an
 # antenna in Lancaster actually receives over the air:
 #
-#   WGAL 8.1  NBC  Lancaster      Hearst/Uplynk syndication (720p) + Local Now (720p)
+#   WGAL 8.1  NBC  Lancaster      Uplynk live channel (720p) + syndication + Local Now
 #   WHP  21.1 CBS  Harrisburg     Sinclair live distribution (720p)
 #   WPMT 43.1 FOX  York           Tegna One live (1080p)
 #   WTXF 29   FOX  Philadelphia   Amagi (720p), the next market east
@@ -15,18 +15,23 @@
 # (static.drm.pbs.org). A playlist cannot refresh either token, so adding them
 # would publish a link that is dead before the next scrape. Verified 2026-11-25.
 #
-# WGAL carries two doors because its syndication feed is not always up. The
-# Uplynk/CloudFront address is the station's own live feed: it answers 200 for
-# the full 720p ladder with just its four signing parameters, so the published
-# URL is now the clean signed form. The advertising parameters the original
-# scrape carried (an old IP, an unrelated Local Now page URL) are not needed
-# for video and only made the URL brittle.
-# The Local Now (Amagi) address of the same Hearst asset (90f3abbf...) is the
-# backup. That hyperlocal channel schedules recent newscasts between live
-# hours, so it is deliberately second: a player that falls back must not look
-# like the station is replaying; the station feed is the one that follows the
-# live newscast. Both share the guide id, so the schedule survives the hop.
-# The scraper keeps one as the channel and the other as "NBC Backups".
+# WGAL carries three doors. The first is the station's own Uplynk live channel,
+# read from the player on wgal.com/nowcast on 2026-12-04. It has no signature
+# and no expiry: a 20-second re-read advanced the media sequence 0 -> 4 and
+# served a fresh 1.4 MB segment, so it is a live linear feed rather than a
+# stored replay. Between newscasts the station itself runs its NOWCAST loop -
+# that is the station's schedule, not a PremiumTV fallback.
+# The second door is the Hearst/Uplynk syndication address: the same station
+# feed through the provider that supplies affiliate sites, signed until 2035.
+# The advertising parameters the original scrape carried (an old IP, an
+# unrelated Local Now page URL) are not needed for video and only made the URL
+# brittle.
+# The third is the Local Now (Amagi) address of the same Hearst asset
+# (90f3abbf...). That hyperlocal channel schedules recent newscasts between
+# live hours, so it is deliberately last: a player that falls back must not
+# look like the station is replaying while the station feed is live. All three
+# share the guide id, so the schedule survives the hop. The scraper keeps the
+# first as the channel and the other two as "NBC Backups".
 # Local Now's stitcher returns HTTP 400 unless its advertising parameters
 # travel with the request, so that address is kept whole - it is long, and it
 # is the only form that plays.
@@ -40,6 +45,8 @@
 # guide build (EPG/PremiumTV.xml) matches against the upstream guides.
 #EXTINF:-1 tvg-chno="29" tvg-country="US" tvg-id="Fox.us@WTXFTV" tvg-name="WTXF-TV" group-title="Fox Channels",Fox 29 (WTXF) - Philadelphia PA (1080p)
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-fox29philadelphiawtx-vizious/playlist.m3u8
+#EXTINF:-1 tvg-chno="8" tvg-country="US" tvg-id="NBC.us@WGAL" tvg-name="WGAL" tvg-logo="https://i.imgur.com/nxY84W5.png" group-title="NBC",WGAL 8 (NBC) - Lancaster PA (720p)
+https://content.uplynk.com/channel/f5877ccccf92471fb30e7c8dbfff9b36.m3u8
 #EXTINF:-1 tvg-chno="8" tvg-country="US" tvg-id="NBC.us@WGAL" tvg-name="WGAL" tvg-logo="https://i.imgur.com/nxY84W5.png" group-title="NBC",WGAL 8 (NBC) - Lancaster PA (720p)
 https://d2b9k7mmyhvjw4.cloudfront.net/v1/master/7b67fbda7ab859400a821e9aa0deda20ab7ca3d2/wgalLive-v2/90f3abbfb17a4b6eba96038b1d4bd051/master.m3u8?Expires=4854278400&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9zeW5kaWNhdGlvbi1hdXNlMS5jZi5jZG4udXBseW5rLmNvbS85MGYzYWJiZmIxN2E0YjZlYmE5NjAzOGIxZDRiZDA1MS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjo0ODU0Mjc4NDAwfX19XX0=&Signature=GH3a3Iz~ObieDeswS-rblKhE7rb5kICPXlOXq4VdRYdZNFEx4s4LTEm9X0HzShHgs4nrmvjJyJiZWYWKlJ609XS931GHrlzoZLbCJD9mjpbHWAfO0VppXz-AzhKHYSh1Y-yEgI2V~4v01wZJWdCsNK5bPER2fI3ENLFL0FRh4m8enYHC4GGJdqZ8a~mymVRTugSf54NTxfS4vHSc4pZB0tANkYkUjkGB5jcMjbKthNNFtrKhM0Z8NN9uMCOrut28pAXMoGYG9K2qZAn6EFe-k~xZcyHVAnYFhDI1oBiLiMojRLyEa2j5V~tl7TPJOEtbjtQ9iuG0QTuPdAINu5FRjg__&Key-Pair-Id=K1BEGSWP8YSEGF
 #EXTINF:-1 tvg-chno="8" tvg-country="US" tvg-id="NBC.us@WGAL" tvg-name="WGAL" tvg-logo="https://i.imgur.com/nxY84W5.png" group-title="NBC",WGAL 8 (NBC) - Lancaster PA (720p) [Local Now]
