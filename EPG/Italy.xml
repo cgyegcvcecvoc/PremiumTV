@@ -162,10 +162,6 @@
     <display-name>Hell's Kitchen</display-name>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IT3900003FE_20250211T014001SQUARE.png" />
   </channel>
-  <channel id="IT900003FU">
-    <display-name>HGTV</display-name>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IT900003FU_20260622T101547SQUARE.png" />
-  </channel>
   <channel id="HGTV.it@SD">
     <display-name>HGTV (Italy) (1080p)</display-name>
     <display-name>IT - HGTV</display-name>
@@ -182,6 +178,7 @@
     <display-name>ItalianFishingTV.it</display-name>
     <display-name>Italian Fishing TV (Backup 1)</display-name>
     <display-name>Italian Fishing TV (Backup 2)</display-name>
+    <display-name>Italian Fishing TV (Backup 3)</display-name>
     <icon src="https://iptv-epg.org/images/-E6e17qcnxQ8amEqxk5pQIjxG9ONmu9cHyXD-uB6VHskjZuExO6w2R93cYZr94x8A_6CtFlYTuH3LqZKXtvpJuQV3t-PjMQG9nWC9wElq8sp-q1pDBiz1A" />
   </channel>
   <channel id="LazioStyleChannel.it@HD">
@@ -450,6 +447,10 @@
   <channel id="ITBD3200001VR">
     <display-name>Christmas Time</display-name>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ITBD3200001VR_20261117T042327SQUARE.png" />
+  </channel>
+  <channel id="IT4100005WD">
+    <display-name>Christmas Vibes</display-name>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IT4100005WD_20261201T054004SQUARE.png" />
   </channel>
   <channel id="IT3800001XM">
     <display-name>Cine Natale</display-name>
@@ -1173,10 +1174,6 @@
   <channel id="IT4500001L4">
     <display-name>Squadra Speciale Cobra 11</display-name>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IT4500001L4_20251202T002731SQUARE.png" />
-  </channel>
-  <channel id="Stereo5TV.it@SD">
-    <display-name>Stereo 5 TV (720p)</display-name>
-    <icon src="https://i.imgur.com/sCDcYFW.png" />
   </channel>
   <channel id="premiumtv.italy.stiletv">
     <display-name>Stiletv</display-name>
@@ -2875,9 +2872,6 @@
     <display-name>Super TV (Italy) (720p)</display-name>
     <icon src="https://i.imgur.com/hxF3yhw.png" />
   </channel>
-  <programme start="20261205160000 +0000" stop="20261205170000 +0000" channel="HorseTV.it@SD">
-    <title>Jumping International Bordeaux 2020</title>
-  </programme>
   <programme start="20261205170000 +0000" stop="20261205180000 +0000" channel="HorseTV.it@SD">
     <title>Event Rider Masters 2019</title>
   </programme>
@@ -3073,6 +3067,12 @@
   <programme start="20261207220000 +0000" stop="20261207223000 +0000" channel="HorseTV.it@SD">
     <title>FEI Equestrian World 1</title>
   </programme>
+  <programme start="20261207223000 +0000" stop="20261207230000 +0000" channel="HorseTV.it@SD">
+    <title>FEI Equestrian World 1</title>
+  </programme>
+  <programme start="20261207230000 +0000" stop="20261208000000 +0000" channel="HorseTV.it@SD">
+    <title>Jumping International Bordeaux 2020</title>
+  </programme>
   <programme start="20261205120000 +0000" stop="20261205180000 +0000" channel="InterTV.it@SD">
     <title>Inter Tv</title>
   </programme>
@@ -3262,6 +3262,12 @@
   <programme start="20261207210000 +0000" stop="20261207230000 +0000" channel="InterTV.it@SD">
     <title>Stella Rossa-Inter 80/81</title>
   </programme>
+  <programme start="20261207230000 +0000" stop="20261207233000 +0000" channel="InterTV.it@SD">
+    <title>Brothers of the world - Uruguay</title>
+  </programme>
+  <programme start="20261207233000 +0000" stop="20261208013000 +0000" channel="InterTV.it@SD">
+    <title>Inter-Stoccarda UCL 26/27</title>
+  </programme>
   <programme start="20261205073500 +0000" stop="20261206000000 +0000" channel="MilanTV.it@SD">
     <title>Ac Milan – 2026/2027</title>
     <desc>Il Milan e in campo e il Club Channel rossonero segue la squadra con cuore e passione</desc>
@@ -3296,13 +3302,6 @@
   </programme>
   <programme start="20261206220000 +0000" stop="20261206233500 +0000" channel="MilanTV.it@SD">
     <title>Conferenza CEO 26/27</title>
-  </programme>
-  <programme start="20261205150000 +0000" stop="20261205170000 +0000" channel="RaiSport.it">
-    <title>World Aquatics Pechino 2026. Mondiali Nuoto (25m) – Batterie 5a G.Ta</title>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
   </programme>
   <programme start="20261205170000 +0000" stop="20261205174500 +0000" channel="RaiSport.it">
     <title>Sportabilia</title>
@@ -3459,33 +3458,20 @@
   <programme start="20261207215000 +0000" stop="20261207222000 +0000" channel="RaiSport.it">
     <title>Orienteering</title>
   </programme>
-  <programme start="20261205154500 +0000" stop="20261205163000 +0000" channel="SkySportF1.it@SD">
-    <title>Isola di Yas: Qualifiche 2026 ┊ 58</title>
-    <desc>S2026 E58 Dallo Yas Marina Circuit di Abu Dhabi, Emirati Arabi Uniti</desc>
+  <programme start="20261207222000 +0000" stop="20261208003000 +0000" channel="RaiSport.it">
+    <title>Come pesci nell'acqua</title>
+  </programme>
+  <programme start="20261205160000 +0000" stop="20261205180000 +0000" channel="SkySportF1.it@SD">
+    <title>Formel 1 – Rennen – GP Katar</title>
+    <desc>(Formula 1 Qatar Airways Qatar Grand Prix). Wird es Max Verstappen erneut gelingen, den ersten Platz zu erringen? Der Niederländer triumphierte im vergangenen Jahr in Katar vor Oscar… Q, Formel 1</desc>
     <date>20261205</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261205163000 +0000" stop="20261205174000 +0000" channel="SkySportF1.it@SD">
-    <title>GP Abu Dhabi: Prove libere 2 2026 ┊ 117</title>
-    <desc>S2026 E117 Seconda sessione di prove sulla pista di Yas Marina: 60 minuti per provare sia il giro da qualifica che il passo gara. Telecronaca di Carlo Vanzini, Ivan Capelli e Roberto Chinchero</desc>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261205174000 +0000" stop="20261205174500 +0000" channel="SkySportF1.it@SD">
-    <title>F1 Paddock ⋗ Show</title>
-    <desc>La sintesi dei temi principali della giornata con le voci dei protagonisti. Conduce Davide Camicioli</desc>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261205174500 +0000" stop="20261205181500 +0000" channel="SkySportF1.it@SD">
-    <title>F1 Paddock ⋗ Show</title>
-    <desc>La sintesi dei temi principali della giornata con le voci dei protagonisti. Conduce Davide Camicioli</desc>
+  <programme start="20261205180000 +0000" stop="20261205181500 +0000" channel="SkySportF1.it@SD">
+    <title>Chasing the Dream 8 ┊ 15</title>
+    <desc>(F2 Chasing the Dream). In dieser Doku wird gezeigt, wie schwer es F2-Rennfahrer haben, um es in die Formel 1 zu schaffen. GB, Sportdoku</desc>
     <date>20261205</date>
     <audio>
       <stereo>stereo</stereo>
@@ -3867,15 +3853,6 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261205153000 +0000" stop="20261205163000 +0000" channel="CacciaePesca.it@SD">
-    <title>A pesca con i campioni 1 - Stag. 1 Ep. 2</title>
-  </programme>
-  <programme start="20261205163000 +0000" stop="20261205170000 +0000" channel="CacciaePesca.it@SD">
-    <title>In mare dalla riva 2</title>
-  </programme>
-  <programme start="20261205170000 +0000" stop="20261205173000 +0000" channel="CacciaePesca.it@SD">
-    <title>Lenze tese con Mauro Pitorri 2</title>
-  </programme>
   <programme start="20261205173000 +0000" stop="20261205180000 +0000" channel="CacciaePesca.it@SD">
     <title>Speciale Isola delle formiche 1</title>
   </programme>
@@ -4188,17 +4165,14 @@
   <programme start="20261207220000 +0000" stop="20261207221500 +0000" channel="CacciaePesca.it@SD">
     <title>Esame di caccia 1</title>
   </programme>
-  <programme start="20261205154000 +0000" stop="20261205161000 +0000" channel="DMAX.it@SD">
-    <title>Mr. Oro: tutto ha un prezzo</title>
+  <programme start="20261207221500 +0000" stop="20261207223000 +0000" channel="CacciaePesca.it@SD">
+    <title>Esame di caccia 1</title>
   </programme>
-  <programme start="20261205161000 +0000" stop="20261205164000 +0000" channel="DMAX.it@SD">
-    <title>Mr. Oro: tutto ha un prezzo</title>
+  <programme start="20261207223000 +0000" stop="20261207230000 +0000" channel="CacciaePesca.it@SD">
+    <title>A pesca con i campioni 1 - Stag. 1 Ep. 2</title>
   </programme>
-  <programme start="20261205164000 +0000" stop="20261205171000 +0000" channel="DMAX.it@SD">
-    <title>Mr. Oro: tutto ha un prezzo</title>
-  </programme>
-  <programme start="20261205171000 +0000" stop="20261205174000 +0000" channel="DMAX.it@SD">
-    <title>Mr. Oro: tutto ha un prezzo</title>
+  <programme start="20261207230000 +0000" stop="20261208000000 +0000" channel="CacciaePesca.it@SD">
+    <title>Nuove cronache di pesca in apnea 1</title>
   </programme>
   <programme start="20261205174000 +0000" stop="20261205192500 +0000" channel="DMAX.it@SD">
     <title>Affari col botto</title>
@@ -4374,17 +4348,8 @@
   <programme start="20261207204500 +0000" stop="20261207223000 +0000" channel="DMAX.it@SD">
     <title>Predatori di gemme</title>
   </programme>
-  <programme start="20261205154000 +0000" stop="20261205161000 +0000" channel="DMAX.it@HD">
-    <title>Mr. Oro: tutto ha un prezzo</title>
-  </programme>
-  <programme start="20261205161000 +0000" stop="20261205164000 +0000" channel="DMAX.it@HD">
-    <title>Mr. Oro: tutto ha un prezzo</title>
-  </programme>
-  <programme start="20261205164000 +0000" stop="20261205171000 +0000" channel="DMAX.it@HD">
-    <title>Mr. Oro: tutto ha un prezzo</title>
-  </programme>
-  <programme start="20261205171000 +0000" stop="20261205174000 +0000" channel="DMAX.it@HD">
-    <title>Mr. Oro: tutto ha un prezzo</title>
+  <programme start="20261207223000 +0000" stop="20261208002500 +0000" channel="DMAX.it@SD">
+    <title>Vado a vivere nel bosco: SOS</title>
   </programme>
   <programme start="20261205174000 +0000" stop="20261205192500 +0000" channel="DMAX.it@HD">
     <title>Affari col botto</title>
@@ -4560,14 +4525,8 @@
   <programme start="20261207204500 +0000" stop="20261207223000 +0000" channel="DMAX.it@HD">
     <title>Predatori di gemme</title>
   </programme>
-  <programme start="20261205152500 +0000" stop="20261205161000 +0000" channel="FoodNetwork.it@SD">
-    <title>Giusina in cucina: La Sicilia a tavola</title>
-  </programme>
-  <programme start="20261205161000 +0000" stop="20261205165500 +0000" channel="FoodNetwork.it@SD">
-    <title>Giusina in cucina: La Sicilia a tavola</title>
-  </programme>
-  <programme start="20261205165500 +0000" stop="20261205173000 +0000" channel="FoodNetwork.it@SD">
-    <title>La casa di Nonna Lalla</title>
+  <programme start="20261207223000 +0000" stop="20261208002500 +0000" channel="DMAX.it@HD">
+    <title>Vado a vivere nel bosco: SOS</title>
   </programme>
   <programme start="20261205173000 +0000" stop="20261205180500 +0000" channel="FoodNetwork.it@SD">
     <title>La casa di Nonna Lalla</title>
@@ -4845,8 +4804,11 @@
   <programme start="20261207220500 +0000" stop="20261207230000 +0000" channel="FoodNetwork.it@SD">
     <title>Giusina in cucina</title>
   </programme>
-  <programme start="20261205154500 +0000" stop="20261205165000 +0000" channel="HGTV.it@SD">
-    <title>Casa su misura</title>
+  <programme start="20261207230000 +0000" stop="20261207234000 +0000" channel="FoodNetwork.it@SD">
+    <title>Giusina in cucina: La Sicilia a tavola</title>
+  </programme>
+  <programme start="20261207234000 +0000" stop="20261208002500 +0000" channel="FoodNetwork.it@SD">
+    <title>Giusina in cucina: La Sicilia a tavola</title>
   </programme>
   <programme start="20261205165000 +0000" stop="20261205175000 +0000" channel="HGTV.it@SD">
     <title>Casa su misura</title>
@@ -5025,17 +4987,11 @@
   <programme start="20261207215500 +0000" stop="20261207225000 +0000" channel="HGTV.it@SD">
     <title>Un castello a sorpresa</title>
   </programme>
-  <programme start="20261205160000 +0000" stop="20261205161000 +0000" channel="ClassCNBC.it@SD">
-    <title>Speciale The Floor</title>
+  <programme start="20261207225000 +0000" stop="20261207230000 +0000" channel="HGTV.it@SD">
+    <title>Che affare! Con Tarek</title>
   </programme>
-  <programme start="20261205161000 +0000" stop="20261205162300 +0000" channel="ClassCNBC.it@SD">
-    <title>Speciale Jensen Huang</title>
-  </programme>
-  <programme start="20261205162300 +0000" stop="20261205171800 +0000" channel="ClassCNBC.it@SD">
-    <title>Speciale Jensen Huang</title>
-  </programme>
-  <programme start="20261205171800 +0000" stop="20261205173000 +0000" channel="ClassCNBC.it@SD">
-    <title>Speciale Jensen Huang</title>
+  <programme start="20261207230000 +0000" stop="20261207235500 +0000" channel="HGTV.it@SD">
+    <title>Che affare! Con Tarek</title>
   </programme>
   <programme start="20261205173000 +0000" stop="20261205174400 +0000" channel="ClassCNBC.it@SD">
     <title>Speciale Jensen Huang</title>
@@ -5294,14 +5250,6 @@
   </programme>
   <programme start="20261207220000 +0000" stop="20261208060000 +0000" channel="ClassCNBC.it@SD">
     <title>La giornata di Class CNBC</title>
-  </programme>
-  <programme start="20261205160000 +0000" stop="20261205170000 +0000" channel="Cartoonito.it@HD">
-    <title>Fireman Sam</title>
-    <desc>Be it a lost kite or cat, Sam and his team of Elvis, Station Officer Steele and Jupiter, their big fire engine, are always on hand to save the day.</desc>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
   </programme>
   <programme start="20261205170000 +0000" stop="20261205180000 +0000" channel="Cartoonito.it@HD">
     <title>Fireman Sam: Elvis</title>
@@ -5945,12 +5893,6 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261205160000 +0000" stop="20261205163000 +0000" channel="AlmaTV.it">
-    <title>Andata e ritorno</title>
-  </programme>
-  <programme start="20261205163000 +0000" stop="20261205170000 +0000" channel="AlmaTV.it">
-    <title>Il mondo in tavola</title>
-  </programme>
   <programme start="20261205170000 +0000" stop="20261205180000 +0000" channel="AlmaTV.it">
     <title>Time Watch: Viaggio nel tempo</title>
   </programme>
@@ -6185,21 +6127,8 @@
   <programme start="20261207220000 +0000" stop="20261207223000 +0000" channel="AlmaTV.it">
     <title>I sapori del sole</title>
   </programme>
-  <programme start="20261205154000 +0000" stop="20261205163500 +0000" channel="IT2900003UK">
-    <title>Routes hors limites ┊ 3 D'arrache-pied</title>
-    <desc>Dave et Alyssa descendent dans une mine pour récupérer un équipement rare, laissant Angela seule pour s'occuper d'une autre opération de dépannage difficile</desc>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261205163500 +0000" stop="20261205173000 +0000" channel="IT2900003UK">
-    <title>Routes hors limites ┊ 4 Transgresser les règles</title>
-    <desc>Big Donny use de ses relations pour débaucher Angela d'un travail pour Dave, et surprend Dale avec une mission concernant une mitrailleuse ancienne</desc>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261207223000 +0000" stop="20261208050000 +0000" channel="AlmaTV.it">
+    <title>L'eccellenza del gusto: Gelatieri in sfida</title>
   </programme>
   <programme start="20261205173000 +0000" stop="20261205182500 +0000" channel="IT2900003UK">
     <title>Routes hors limites ┊ 5 Au bout du monde</title>
@@ -6303,14 +6232,6 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261205080000 +0000" stop="20261205170000 +0000" channel="DeejayTV.it@SD">
-    <title>La musica di Radio Deejay</title>
-    <desc>I videoclip piu' belli, 100% Radio Deejay</desc>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
   <programme start="20261205170000 +0000" stop="20261205190000 +0000" channel="DeejayTV.it@SD">
     <title>Playlist Radio Linetti</title>
     <date>20261205</date>
@@ -6402,15 +6323,6 @@
     <audio>
       <stereo>stereo</stereo>
     </audio>
-  </programme>
-  <programme start="20261205160500 +0000" stop="20261205163500 +0000" channel="GamberoRosso.it">
-    <title>L'appartam3nto</title>
-  </programme>
-  <programme start="20261205163500 +0000" stop="20261205170500 +0000" channel="GamberoRosso.it">
-    <title>Il gusto di Igles - I castelli</title>
-  </programme>
-  <programme start="20261205170500 +0000" stop="20261205173500 +0000" channel="GamberoRosso.it">
-    <title>Le grandi famiglie del vino</title>
   </programme>
   <programme start="20261205173500 +0000" stop="20261205180000 +0000" channel="GamberoRosso.it">
     <title>Con le mani in pasta</title>
@@ -6739,6 +6651,12 @@
   <programme start="20261207220500 +0000" stop="20261207223500 +0000" channel="GamberoRosso.it">
     <title>Il gusto di Igles - Le origini</title>
   </programme>
+  <programme start="20261207230500 +0000" stop="20261207233500 +0000" channel="GamberoRosso.it">
+    <title>Max cucina le Feste</title>
+  </programme>
+  <programme start="20261207233500 +0000" stop="20261208000500 +0000" channel="GamberoRosso.it">
+    <title>Wild Tomei</title>
+  </programme>
   <programme start="20261205154000 +0000" stop="20261205175200 +0000" channel="MediasetExtra.it@SD">
     <title>Zelig - editing</title>
     <new />
@@ -6931,9 +6849,6 @@
     <title>Le Iene presentano: Il Verdetto</title>
     <new />
   </programme>
-  <programme start="20261205151000 +0000" stop="20261205173000 +0000" channel="Nove.it@SD">
-    <title>Only Fun - Comico Show</title>
-  </programme>
   <programme start="20261205173000 +0000" stop="20261205191000 +0000" channel="Nove.it@SD">
     <title>Little Big Italy</title>
   </programme>
@@ -7081,11 +6996,8 @@
   <programme start="20261207203000 +0000" stop="20261207222500 +0000" channel="Nove.it@SD">
     <title>Little Big Italy</title>
   </programme>
-  <programme start="20261205150000 +0000" stop="20261205170000 +0000" channel="RadioItaliaTV.it">
-    <title>Radio Italia new</title>
-  </programme>
-  <programme start="20261205170000 +0000" stop="20261205172000 +0000" channel="RadioItaliaTV.it">
-    <title>Radio Italia Music Week</title>
+  <programme start="20261207222500 +0000" stop="20261208000000 +0000" channel="Nove.it@SD">
+    <title>Little Big Italy</title>
   </programme>
   <programme start="20261205172000 +0000" stop="20261205210000 +0000" channel="RadioItaliaTV.it">
     <title>Radio Italia hit</title>
@@ -7150,8 +7062,11 @@
   <programme start="20261207203000 +0000" stop="20261207230000 +0000" channel="RadioItaliaTV.it">
     <title>Radio Italia top</title>
   </programme>
-  <programme start="20261205160500 +0000" stop="20261205174000 +0000" channel="Rai1.it@SD">
-    <title>Ciao Maschio (St. 8)</title>
+  <programme start="20261207230000 +0000" stop="20261207232000 +0000" channel="RadioItaliaTV.it">
+    <title>La classifica italiana</title>
+  </programme>
+  <programme start="20261207232000 +0000" stop="20261208040000 +0000" channel="RadioItaliaTV.it">
+    <title>La notte con Radio Italia</title>
   </programme>
   <programme start="20261205174000 +0000" stop="20261205190000 +0000" channel="Rai1.it@SD">
     <title>L'Eredità</title>
@@ -7345,20 +7260,14 @@
   <programme start="20261207203000 +0000" stop="20261207224000 +0000" channel="Rai1.it@SD">
     <title>Maria Callas</title>
   </programme>
-  <programme start="20261205154000 +0000" stop="20261205162300 +0000" channel="Rai2.it@SD">
-    <title>Il Meglio Di Radio2 Social Club</title>
-    <desc>Musica, libri, film, podcast e spettacoli teatrali: una selezione dei momenti più significativi della settimana avvenuti al tavolo di Radio2 Social Club</desc>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261207224000 +0000" stop="20261207225500 +0000" channel="Rai1.it@SD">
+    <title>XXI Secolo</title>
   </programme>
-  <programme start="20261205162300 +0000" stop="20261205163000 +0000" channel="Rai2.it@SD">
-    <title>Meteo 2</title>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261207225500 +0000" stop="20261207230000 +0000" channel="Rai1.it@SD">
+    <title>Tg1</title>
+  </programme>
+  <programme start="20261207230000 +0000" stop="20261208001000 +0000" channel="Rai1.it@SD">
+    <title>XXI Secolo</title>
   </programme>
   <programme start="20261205163000 +0000" stop="20261205200000 +0000" channel="Rai2.it@SD">
     <title>RaiSport Live Weekend</title>
@@ -7550,30 +7459,6 @@
   </programme>
   <programme start="20261207050000 +0000" stop="20261208001500 +0000" channel="Rai2.it@SD">
     <title>Radio2 Social Club</title>
-  </programme>
-  <programme start="20261205153000 +0000" stop="20261205170000 +0000" channel="Rai3.it@HD">
-    <title>Mi Manda RaiTre Presenta</title>
-    <desc>Federico Ruffo approfondisce il tema degli additivi alimentari e del loro impatto sulla salute, tra ingredienti ed etichette. Spazio poi alle inchieste sui ristoranti abusivi e sui centri estetici low cost, tra irregolarità e rischi per i consumatori. La testimonianza dei familiari di Paolo Pasqualini, morto dopo l'aggressione di due rottweiler, riapre il dibattito sulla pericolosità dei cani e su</desc>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261205170000 +0000" stop="20261205170500 +0000" channel="Rai3.it@HD">
-    <title>Gli Imperdibili</title>
-    <desc>Backstage, anteprime, eventi e curiosità dentro lo schermo. È il programma che offre informazione e approfondimento sulla programmazione dei canali che compongono il bouquet RAI</desc>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261205170500 +0000" stop="20261205174000 +0000" channel="Rai3.it@HD">
-    <title>Punto Europa</title>
-    <desc>I lavori del Parlamento Europeo, tra Strasburgo e Bruxelles. L'impegno dei parlamentari italiani. L'influenza dell'Unione Europea sulla vita degli Stati membri e dei cittadini</desc>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
   </programme>
   <programme start="20261205174000 +0000" stop="20261205175500 +0000" channel="Rai3.it@HD">
     <title>TGR Amici Animali</title>
@@ -7914,21 +7799,8 @@
   <programme start="20261207201500 +0000" stop="20261207230000 +0000" channel="Rai3.it@HD">
     <title>Lo stato delle cose</title>
   </programme>
-  <programme start="20261205155200 +0000" stop="20261205163600 +0000" channel="Rai4.it@SD">
-    <title>Senza traccia 7 ┊ 8</title>
-    <desc>La serie segue le avventure di un'Unità Persone Scomparse dell'FBI a New York City</desc>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261205163600 +0000" stop="20261205171500 +0000" channel="Rai4.it@SD">
-    <title>Senza traccia 7 ┊ 9</title>
-    <desc>La serie segue le avventure di un'Unità Persone Scomparse dell'FBI a New York City</desc>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261207230000 +0000" stop="20261208000000 +0000" channel="Rai3.it@HD">
+    <title>Tg3 Linea Notte</title>
   </programme>
   <programme start="20261205171500 +0000" stop="20261205175900 +0000" channel="Rai4.it@SD">
     <title>Hudson &amp; Rex 4 ┊ 15</title>
@@ -8176,21 +8048,11 @@
   <programme start="20261207215100 +0000" stop="20261207233500 +0000" channel="Rai4.it@SD">
     <title>Predator 2</title>
   </programme>
-  <programme start="20261205151700 +0000" stop="20261205172100 +0000" channel="Rai5.it@SD">
-    <title>Andrea ChéNier (Teatro Alla Scala, 2017)</title>
-    <desc>Dal Teatro alla Scala Andrea Chenier di Umberto Giordano nell'allestimento firmato da Mario Martone. Sul podio il M° Riccardo Chailly, protagonisti sul palco Yusif Eyvazov, Anna Netrebko, Luca Salsi, Annalisa Stroppa e Mariana Pentcheva. Regia tv a cura di Patrizia Carmine</desc>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261207233500 +0000" stop="20261207233800 +0000" channel="Rai4.it@SD">
+    <title>Appuntamento al cinema</title>
   </programme>
-  <programme start="20261205172100 +0000" stop="20261205172600 +0000" channel="Rai5.it@SD">
-    <title>ANICA APPUNTAMENTO AL CINEMA</title>
-    <desc>Rubrica per la promozione della cultura cinematografica in Italia. – 2026 ITA</desc>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261207233800 +0000" stop="20261208013200 +0000" channel="Rai4.it@SD">
+    <title>Omen - L’origine del presagio</title>
   </programme>
   <programme start="20261205172600 +0000" stop="20261205175600 +0000" channel="Rai5.it@SD">
     <title>Saperi E Sapori</title>
@@ -8465,41 +8327,8 @@
   <programme start="20261207202200 +0000" stop="20261207221300 +0000" channel="Rai5.it@SD">
     <title>La notte del 12</title>
   </programme>
-  <programme start="20261205154500 +0000" stop="20261205161000 +0000" channel="RaiGulp.it">
-    <title>Mermaid Magic</title>
-  </programme>
-  <programme start="20261205161000 +0000" stop="20261205161500 +0000" channel="RaiGulp.it">
-    <title>Prova a non ridere</title>
-  </programme>
-  <programme start="20261205161500 +0000" stop="20261205162500 +0000" channel="RaiGulp.it">
-    <title>Prova a non ridere</title>
-  </programme>
-  <programme start="20261205162500 +0000" stop="20261205163500 +0000" channel="RaiGulp.it">
-    <title>Prova a non ridere</title>
-  </programme>
-  <programme start="20261205163500 +0000" stop="20261205164000 +0000" channel="RaiGulp.it">
-    <title>Rabbids Invasion</title>
-  </programme>
-  <programme start="20261205164000 +0000" stop="20261205165000 +0000" channel="RaiGulp.it">
-    <title>Rabbids Invasion</title>
-  </programme>
-  <programme start="20261205165000 +0000" stop="20261205165500 +0000" channel="RaiGulp.it">
-    <title>Rabbids Invasion</title>
-  </programme>
-  <programme start="20261205165500 +0000" stop="20261205170500 +0000" channel="RaiGulp.it">
-    <title>Rabbids Invasion</title>
-  </programme>
-  <programme start="20261205170500 +0000" stop="20261205171000 +0000" channel="RaiGulp.it">
-    <title>Rabbids Invasion</title>
-  </programme>
-  <programme start="20261205171000 +0000" stop="20261205172000 +0000" channel="RaiGulp.it">
-    <title>Rabbids Invasion</title>
-  </programme>
-  <programme start="20261205172000 +0000" stop="20261205173000 +0000" channel="RaiGulp.it">
-    <title>Underdog e i Canine Defenders</title>
-  </programme>
-  <programme start="20261205173000 +0000" stop="20261205174000 +0000" channel="RaiGulp.it">
-    <title>Underdog e i Canine Defenders</title>
+  <programme start="20261207221300 +0000" stop="20261208002100 +0000" channel="Rai5.it@SD">
+    <title>Black Box - La scatola nera</title>
   </programme>
   <programme start="20261205174000 +0000" stop="20261205175000 +0000" channel="RaiGulp.it">
     <title>Underdog e i Canine Defenders</title>
@@ -9107,29 +8936,17 @@
   <programme start="20261207214500 +0000" stop="20261207221000 +0000" channel="RaiGulp.it">
     <title>Super Spike Ball</title>
   </programme>
-  <programme start="20261205160500 +0000" stop="20261205163000 +0000" channel="RaiPremium.it@SD">
-    <title>Un posto al sole</title>
-    <desc>Le storie e le intricate vicende degli abitanti di un condominio, Palazzo Paladini, situato sulla collina partenopea di Posillipo, stretta tra il luccicante mare di Napoli e il Vesuvio.</desc>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261207221000 +0000" stop="20261207222000 +0000" channel="RaiGulp.it">
+    <title>La Compagnia dei Celestini</title>
   </programme>
-  <programme start="20261205163000 +0000" stop="20261205165500 +0000" channel="RaiPremium.it@SD">
-    <title>Un posto al sole</title>
-    <desc>Le storie e le intricate vicende degli abitanti di un condominio, Palazzo Paladini, situato sulla collina partenopea di Posillipo, stretta tra il luccicante mare di Napoli e il Vesuvio.</desc>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261207222000 +0000" stop="20261207230000 +0000" channel="RaiGulp.it">
+    <title>La Compagnia dei Celestini</title>
   </programme>
-  <programme start="20261205165500 +0000" stop="20261205171500 +0000" channel="RaiPremium.it@SD">
-    <title>Un posto al sole</title>
-    <desc>Le storie e le intricate vicende degli abitanti di un condominio, Palazzo Paladini, situato sulla collina partenopea di Posillipo, stretta tra il luccicante mare di Napoli e il Vesuvio.</desc>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261207230000 +0000" stop="20261207231000 +0000" channel="RaiGulp.it">
+    <title>Spike Team</title>
+  </programme>
+  <programme start="20261207231000 +0000" stop="20261207235000 +0000" channel="RaiGulp.it">
+    <title>Spike Team</title>
   </programme>
   <programme start="20261205171500 +0000" stop="20261205180000 +0000" channel="RaiPremium.it@SD">
     <title>Il paradiso delle signore</title>
@@ -9479,20 +9296,6 @@
     <title>L'amore non basta</title>
     <desc>La movimentata storia d'amore tra Carola, proprietaria di una libreria nel centro di Roma, e Mario, che gestisce un banco di frutta e verdura in un mercato rionale.</desc>
     <date>20261207</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261205160500 +0000" stop="20261205164500 +0000" channel="RaiStoria.it@SD">
-    <title>Passato e presente</title>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261205164500 +0000" stop="20261205173000 +0000" channel="RaiStoria.it@SD">
-    <title>Illuminate</title>
-    <date>20261205</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
@@ -9945,22 +9748,6 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261205154500 +0000" stop="20261205164000 +0000" channel="premiumtv.italy.sky_atlantic">
-    <title>Mary &amp; George ┊ 5</title>
-    <desc>Die Goldene Stadt. England ist in Schwierigkeiten, weil Sir Walter Raleigh spanische Truppen in Südamerika angegriffen hat. Als diplomatischer Neuling am englischen Hof gerät George zwischen die Fronten. Julianne Moore, Nicholas Galitzine, Tony Curran, Nicola Walker, Niamh Algar. GB, 2024, Dramaserie</desc>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261205164000 +0000" stop="20261205174000 +0000" channel="premiumtv.italy.sky_atlantic">
-    <title>Mary &amp; George ┊ 6</title>
-    <desc>Die Königin ist tot. Durch die Intrigen seiner Mutter wird George Villiers zum einflussreichen Liebhaber von König James I. von England. Julianne Moore, Nicholas Galitzine, Tony Curran, Nicola Walker, Niamh Algar. GB, 2024, Dramaserie</desc>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
   <programme start="20261205174000 +0000" stop="20261205184000 +0000" channel="premiumtv.italy.sky_atlantic">
     <title>Mary &amp; George ┊ 7</title>
     <desc>Krieg. George reist mit Prinz Charles nach Madrid, um dort um die Hand der Infantin zu werben. Indessen gelingt es Mary in London, zur engen Vertrauten des mittlerweile schwer kranken Königs aufzusteigen. Julianne Moore, Nicholas Galitzine, Tony Curran, Nicola Walker, Niamh Algar. GB, 2024, Dramaserie</desc>
@@ -10121,13 +9908,6 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261205160000 +0000" stop="20261205173000 +0000" channel="IT1000002TG">
-    <title>Play weekend</title>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
   <programme start="20261205173000 +0000" stop="20261205193000 +0000" channel="IT1000002TG">
     <title>Campionato Primavera Fiorentina-Cagliari</title>
     <date>20261205</date>
@@ -10192,9 +9972,6 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261205160000 +0000" stop="20261205170000 +0000" channel="Sportitalia.it">
-    <title>SoloCalcio (diretta)</title>
-  </programme>
   <programme start="20261205170000 +0000" stop="20261205190000 +0000" channel="Sportitalia.it">
     <title>Live match Serie A (diretta)</title>
   </programme>
@@ -10249,14 +10026,6 @@
   <programme start="20261206040000 +0000" stop="20261207000000 +0000" channel="IT800003V4">
     <title>United cup 2026 – Fritz vs Munar. United Cup</title>
     <date>20261206</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261205150000 +0000" stop="20261205170000 +0000" channel="premiumtv.italy.supertv">
-    <title>Маданият</title>
-    <desc>Кыргызстандын маданий турмушу, улуттук өнөрү жана тарыхый мурасы тууралуу баяндалган репортаждар көрүүчүлөрдү чыгармачыл инсандар, баалуу эстеликтер жана коомдун руханий дүйнөсү менен тааныштырат</desc>
-    <date>20261205</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
@@ -10397,9 +10166,6 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261205145500 +0000" stop="20261205164500 +0000" channel="RaiMovie.it@HD">
-    <title>Air</title>
-  </programme>
   <programme start="20261205164500 +0000" stop="20261205183000 +0000" channel="RaiMovie.it@HD">
     <title>Io che amo solo te</title>
   </programme>
@@ -10492,6 +10258,9 @@
   </programme>
   <programme start="20261207201000 +0000" stop="20261207221000 +0000" channel="RaiMovie.it@HD">
     <title>Passione ribelle</title>
+  </programme>
+  <programme start="20261207221000 +0000" stop="20261208002000 +0000" channel="RaiMovie.it@HD">
+    <title>The Missing</title>
   </programme>
   <programme start="20261205130000 +0000" stop="20261205190000 +0000" channel="ITBA2200008IM">
     <title>La migliore musica italiana</title>
@@ -10612,9 +10381,6 @@
     <audio>
       <stereo>stereo</stereo>
     </audio>
-  </programme>
-  <programme start="20261205050000 +0000" stop="20261205170000 +0000" channel="RadioItaliaTrendTV.it">
-    <title>Radio Italia Live</title>
   </programme>
   <programme start="20261205170000 +0000" stop="20261206050000 +0000" channel="RadioItaliaTrendTV.it">
     <title>Radio Italia Live</title>
@@ -10769,8 +10535,8 @@
   <programme start="20261207214500 +0000" stop="20261207230000 +0000" channel="RadioNorbaTV.it@SD">
     <title>il Primo Pomeriggio</title>
   </programme>
-  <programme start="20261205160000 +0000" stop="20261205170000 +0000" channel="Radiofreccia.it@SD">
-    <title>Note di stile</title>
+  <programme start="20261207230000 +0000" stop="20261208000000 +0000" channel="RadioNorbaTV.it@SD">
+    <title>NOTTURNO</title>
   </programme>
   <programme start="20261205170000 +0000" stop="20261205200000 +0000" channel="Radiofreccia.it@SD">
     <title>Rebel yell</title>
@@ -10819,6 +10585,9 @@
   </programme>
   <programme start="20261207200000 +0000" stop="20261207230000 +0000" channel="Radiofreccia.it@SD">
     <title>L'ultima luna</title>
+  </programme>
+  <programme start="20261207230000 +0000" stop="20261208050000 +0000" channel="Radiofreccia.it@SD">
+    <title>Una freccia nel buio</title>
   </programme>
   <programme start="20261205140000 +0000" stop="20261205180000 +0000" channel="VirginRadioTV.it">
     <title>Stu Elmore</title>
@@ -10939,18 +10708,6 @@
     <audio>
       <stereo>stereo</stereo>
     </audio>
-  </programme>
-  <programme start="20261205153600 +0000" stop="20261205162600 +0000" channel="Italia1.it@HD">
-    <title>The Equalizer</title>
-    <new />
-  </programme>
-  <programme start="20261205162600 +0000" stop="20261205172100 +0000" channel="Italia1.it@HD">
-    <title>The Equalizer</title>
-    <new />
-  </programme>
-  <programme start="20261205172100 +0000" stop="20261205173000 +0000" channel="Italia1.it@HD">
-    <title>Studio Aperto Live</title>
-    <new />
   </programme>
   <programme start="20261205173000 +0000" stop="20261205175600 +0000" channel="Italia1.it@HD">
     <title>Studio Aperto</title>
@@ -11240,8 +10997,9 @@
     <title>Black Site - La tana del lupo</title>
     <new />
   </programme>
-  <programme start="20261205144500 +0000" stop="20261205170000 +0000" channel="LA7.it@HD">
-    <title>Tutti gli uomini del Presidente</title>
+  <programme start="20261207221400 +0000" stop="20261208000900 +0000" channel="Italia1.it@HD">
+    <title>From Paris With Love</title>
+    <new />
   </programme>
   <programme start="20261205170000 +0000" stop="20261205180000 +0000" channel="LA7.it@HD">
     <title>L'Europa vista dall'alto</title>
@@ -11456,9 +11214,6 @@
   <programme start="20261207220500 +0000" stop="20261208001500 +0000" channel="LA7.it@HD">
     <title>Perfect Stranger</title>
   </programme>
-  <programme start="20261205160500 +0000" stop="20261205174000 +0000" channel="Rai1.it@HD">
-    <title>Ciao Maschio (St. 8)</title>
-  </programme>
   <programme start="20261205174000 +0000" stop="20261205190000 +0000" channel="Rai1.it@HD">
     <title>L'Eredità</title>
   </programme>
@@ -11650,6 +11405,15 @@
   </programme>
   <programme start="20261207203000 +0000" stop="20261207224000 +0000" channel="Rai1.it@HD">
     <title>Maria Callas</title>
+  </programme>
+  <programme start="20261207224000 +0000" stop="20261207225500 +0000" channel="Rai1.it@HD">
+    <title>XXI Secolo</title>
+  </programme>
+  <programme start="20261207225500 +0000" stop="20261207230000 +0000" channel="Rai1.it@HD">
+    <title>Tg1</title>
+  </programme>
+  <programme start="20261207230000 +0000" stop="20261208001000 +0000" channel="Rai1.it@HD">
+    <title>XXI Secolo</title>
   </programme>
   <programme start="20261205160000 +0000" stop="20261205180000 +0000" channel="Rai3.it@FriuliVeneziaGiulia">
     <title>Report</title>
@@ -11876,6 +11640,9 @@
   <programme start="20261207201500 +0000" stop="20261207230000 +0000" channel="Rai3.it@FriuliVeneziaGiulia">
     <title>Lo stato delle cose</title>
   </programme>
+  <programme start="20261207230000 +0000" stop="20261208000000 +0000" channel="Rai3.it@FriuliVeneziaGiulia">
+    <title>Tg3 Linea Notte</title>
+  </programme>
   <programme start="20261205160000 +0000" stop="20261205180000 +0000" channel="Rai3.it@TrentinoAltoAdigeBolzano">
     <title>Report</title>
   </programme>
@@ -12100,6 +11867,9 @@
   </programme>
   <programme start="20261207201500 +0000" stop="20261207230000 +0000" channel="Rai3.it@TrentinoAltoAdigeBolzano">
     <title>Lo stato delle cose</title>
+  </programme>
+  <programme start="20261207230000 +0000" stop="20261208000000 +0000" channel="Rai3.it@TrentinoAltoAdigeBolzano">
+    <title>Tg3 Linea Notte</title>
   </programme>
   <programme start="20261205160000 +0000" stop="20261205180000 +0000" channel="Rai3.it@TrentinoAltoAdigeTrento">
     <title>Report</title>
@@ -12326,6 +12096,9 @@
   <programme start="20261207201500 +0000" stop="20261207230000 +0000" channel="Rai3.it@TrentinoAltoAdigeTrento">
     <title>Lo stato delle cose</title>
   </programme>
+  <programme start="20261207230000 +0000" stop="20261208000000 +0000" channel="Rai3.it@TrentinoAltoAdigeTrento">
+    <title>Tg3 Linea Notte</title>
+  </programme>
   <programme start="20261205153000 +0000" stop="20261205175800 +0000" channel="Rete4.it@HD">
     <title>Tutto puo' succedere</title>
     <new />
@@ -12522,9 +12295,6 @@
     <title>Quarta Repubblica</title>
     <new />
   </programme>
-  <programme start="20261205160000 +0000" stop="20261205162500 +0000" channel="TV8.it@SD">
-    <title>F1 Paddock Live Pre Qualifiche</title>
-  </programme>
   <programme start="20261205162500 +0000" stop="20261205175000 +0000" channel="TV8.it@SD">
     <title>GP Abu Dhabi: Qualifiche</title>
   </programme>
@@ -12700,26 +12470,11 @@
   <programme start="20261207205000 +0000" stop="20261207231000 +0000" channel="TV8.it@SD">
     <title>GialappaShow 1^TV</title>
   </programme>
-  <programme start="20261205154500 +0000" stop="20261205161500 +0000" channel="TGCom24.it@SD">
-    <title>News</title>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261207231000 +0000" stop="20261207232500 +0000" channel="TV8.it@SD">
+    <title>Gialappashow - Anteprima</title>
   </programme>
-  <programme start="20261205161500 +0000" stop="20261205164500 +0000" channel="TGCom24.it@SD">
-    <title>News</title>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261205164500 +0000" stop="20261205171500 +0000" channel="TGCom24.it@SD">
-    <title>News</title>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261207232500 +0000" stop="20261208014500 +0000" channel="TV8.it@SD">
+    <title>GialappaShow</title>
   </programme>
   <programme start="20261205171500 +0000" stop="20261205174500 +0000" channel="TGCom24.it@SD">
     <title>News</title>
@@ -13091,26 +12846,6 @@
     <audio>
       <stereo>stereo</stereo>
     </audio>
-  </programme>
-  <programme start="20261205155000 +0000" stop="20261205161500 +0000" channel="Boing.it@HD">
-    <title>Armorsaurs</title>
-    <new />
-  </programme>
-  <programme start="20261205161500 +0000" stop="20261205162500 +0000" channel="Boing.it@HD">
-    <title>Teen Titans Go!</title>
-    <new />
-  </programme>
-  <programme start="20261205162500 +0000" stop="20261205164000 +0000" channel="Boing.it@HD">
-    <title>Teen Titans Go!</title>
-    <new />
-  </programme>
-  <programme start="20261205164000 +0000" stop="20261205165000 +0000" channel="Boing.it@HD">
-    <title>Teen Titans Go!</title>
-    <new />
-  </programme>
-  <programme start="20261205165000 +0000" stop="20261205171000 +0000" channel="Boing.it@HD">
-    <title>Teen Titans Go!</title>
-    <new />
   </programme>
   <programme start="20261205171000 +0000" stop="20261205184000 +0000" channel="Boing.it@HD">
     <title>Teen Titans Go! Vs Teen Titans</title>
@@ -13944,20 +13679,29 @@
     <title>Jurassic World:Teoria del caos</title>
     <new />
   </programme>
-  <programme start="20261205160000 +0000" stop="20261205162500 +0000" channel="NickJr.it@SD">
-    <title>Mister Coccodrillo</title>
+  <programme start="20261207221500 +0000" stop="20261207222500 +0000" channel="Boing.it@HD">
+    <title>Lo straordinario mondo di Gumball</title>
+    <new />
   </programme>
-  <programme start="20261205162500 +0000" stop="20261205164000 +0000" channel="NickJr.it@SD">
-    <title>Mister Coccodrillo</title>
+  <programme start="20261207222500 +0000" stop="20261207224500 +0000" channel="Boing.it@HD">
+    <title>Lo straordinario mondo di Gumball</title>
+    <new />
   </programme>
-  <programme start="20261205164000 +0000" stop="20261205170500 +0000" channel="NickJr.it@SD">
-    <title>Barbapapa' - Una Grande Famiglia Felice</title>
+  <programme start="20261207224500 +0000" stop="20261207225500 +0000" channel="Boing.it@HD">
+    <title>Lo straordinario mondo di Gumball</title>
+    <new />
   </programme>
-  <programme start="20261205170500 +0000" stop="20261205172500 +0000" channel="NickJr.it@SD">
-    <title>Rubble &amp; Crew</title>
+  <programme start="20261207225500 +0000" stop="20261207230500 +0000" channel="Boing.it@HD">
+    <title>Lo straordinario mondo di Gumball</title>
+    <new />
   </programme>
-  <programme start="20261205172500 +0000" stop="20261205174000 +0000" channel="NickJr.it@SD">
-    <title>Rubble &amp; Crew</title>
+  <programme start="20261207230500 +0000" stop="20261207232000 +0000" channel="Boing.it@HD">
+    <title>Lo straordinario mondo di Gumball</title>
+    <new />
+  </programme>
+  <programme start="20261207232000 +0000" stop="20261207234500 +0000" channel="Boing.it@HD">
+    <title>Dragon Ball Super</title>
+    <new />
   </programme>
   <programme start="20261205174000 +0000" stop="20261205180000 +0000" channel="NickJr.it@SD">
     <title>Paw Patrol</title>
@@ -14388,44 +14132,20 @@
   <programme start="20261207214500 +0000" stop="20261207221000 +0000" channel="NickJr.it@SD">
     <title>Tim Rex nello Spazio</title>
   </programme>
-  <programme start="20261205160000 +0000" stop="20261205163000 +0000" channel="RaiYoyo.it@SD">
-    <title>La posta di YoYo</title>
+  <programme start="20261207221000 +0000" stop="20261207223500 +0000" channel="NickJr.it@SD">
+    <title>Tim Rex nello Spazio</title>
   </programme>
-  <programme start="20261205163000 +0000" stop="20261205163500 +0000" channel="RaiYoyo.it@SD">
-    <title>È un Azzurro Albero</title>
+  <programme start="20261207223500 +0000" stop="20261207230000 +0000" channel="NickJr.it@SD">
+    <title>Mister Coccodrillo</title>
   </programme>
-  <programme start="20261205163500 +0000" stop="20261205164000 +0000" channel="RaiYoyo.it@SD">
-    <title>È un Azzurro Albero</title>
+  <programme start="20261207230000 +0000" stop="20261207232500 +0000" channel="NickJr.it@SD">
+    <title>Mister Coccodrillo</title>
   </programme>
-  <programme start="20261205164000 +0000" stop="20261205164500 +0000" channel="RaiYoyo.it@SD">
-    <title>Peppa Pig</title>
+  <programme start="20261207232500 +0000" stop="20261207233500 +0000" channel="NickJr.it@SD">
+    <title>Il piccolo regno di Ben e Holly 1 - Stag. 1 Ep. 24 - Il bruco Betty</title>
   </programme>
-  <programme start="20261205164500 +0000" stop="20261205165000 +0000" channel="RaiYoyo.it@SD">
-    <title>Peppa Pig</title>
-  </programme>
-  <programme start="20261205165000 +0000" stop="20261205165500 +0000" channel="RaiYoyo.it@SD">
-    <title>Peppa Pig</title>
-  </programme>
-  <programme start="20261205165500 +0000" stop="20261205170000 +0000" channel="RaiYoyo.it@SD">
-    <title>Peppa Pig</title>
-  </programme>
-  <programme start="20261205170000 +0000" stop="20261205170500 +0000" channel="RaiYoyo.it@SD">
-    <title>Peppa Pig</title>
-  </programme>
-  <programme start="20261205170500 +0000" stop="20261205171000 +0000" channel="RaiYoyo.it@SD">
-    <title>Peppa Pig</title>
-  </programme>
-  <programme start="20261205171000 +0000" stop="20261205172000 +0000" channel="RaiYoyo.it@SD">
-    <title>Peppa Pig</title>
-  </programme>
-  <programme start="20261205172000 +0000" stop="20261205172500 +0000" channel="RaiYoyo.it@SD">
-    <title>Carletto</title>
-  </programme>
-  <programme start="20261205172500 +0000" stop="20261205173000 +0000" channel="RaiYoyo.it@SD">
-    <title>Carletto</title>
-  </programme>
-  <programme start="20261205173000 +0000" stop="20261205174000 +0000" channel="RaiYoyo.it@SD">
-    <title>Carletto</title>
+  <programme start="20261207233500 +0000" stop="20261207234500 +0000" channel="NickJr.it@SD">
+    <title>Il piccolo regno di Ben e Holly</title>
   </programme>
   <programme start="20261205174000 +0000" stop="20261205175000 +0000" channel="RaiYoyo.it@SD">
     <title>Gigantosaurus</title>
@@ -15537,14 +15257,50 @@
   <programme start="20261207220500 +0000" stop="20261207221000 +0000" channel="RaiYoyo.it@SD">
     <title>One Love</title>
   </programme>
-  <programme start="20261205154700 +0000" stop="20261205161500 +0000" channel="Super.it@SD">
-    <title>Miraculous - Le storie di Ladybug e Chat</title>
+  <programme start="20261207221000 +0000" stop="20261207222000 +0000" channel="RaiYoyo.it@SD">
+    <title>One Love</title>
   </programme>
-  <programme start="20261205161500 +0000" stop="20261205164500 +0000" channel="Super.it@SD">
-    <title>Miraculous - Le storie di Ladybug e Chat</title>
+  <programme start="20261207222000 +0000" stop="20261207222500 +0000" channel="RaiYoyo.it@SD">
+    <title>Dixiland</title>
   </programme>
-  <programme start="20261205164500 +0000" stop="20261205171600 +0000" channel="Super.it@SD">
-    <title>Miraculous - Le storie di Ladybug e Chat</title>
+  <programme start="20261207222500 +0000" stop="20261207223000 +0000" channel="RaiYoyo.it@SD">
+    <title>Dixiland</title>
+  </programme>
+  <programme start="20261207223000 +0000" stop="20261207223500 +0000" channel="RaiYoyo.it@SD">
+    <title>Dixiland</title>
+  </programme>
+  <programme start="20261207223500 +0000" stop="20261207224000 +0000" channel="RaiYoyo.it@SD">
+    <title>Dixiland</title>
+  </programme>
+  <programme start="20261207224000 +0000" stop="20261207224500 +0000" channel="RaiYoyo.it@SD">
+    <title>Dixiland</title>
+  </programme>
+  <programme start="20261207224500 +0000" stop="20261207225000 +0000" channel="RaiYoyo.it@SD">
+    <title>Molang</title>
+  </programme>
+  <programme start="20261207225000 +0000" stop="20261207225500 +0000" channel="RaiYoyo.it@SD">
+    <title>Molang</title>
+  </programme>
+  <programme start="20261207225500 +0000" stop="20261207230000 +0000" channel="RaiYoyo.it@SD">
+    <title>Molang</title>
+  </programme>
+  <programme start="20261207230000 +0000" stop="20261207230500 +0000" channel="RaiYoyo.it@SD">
+    <title>Molang</title>
+  </programme>
+  <programme start="20261207230500 +0000" stop="20261207231000 +0000" channel="RaiYoyo.it@SD">
+    <title>Molang</title>
+  </programme>
+  <programme start="20261207231000 +0000" stop="20261207231500 +0000" channel="RaiYoyo.it@SD">
+    <title>Molang</title>
+  </programme>
+  <programme start="20261207231500 +0000" stop="20261207232500 +0000" channel="RaiYoyo.it@SD">
+    <title>Piripinguini</title>
+  </programme>
+  <programme start="20261207232500 +0000" stop="20261207233500 +0000" channel="RaiYoyo.it@SD">
+    <title>Piripinguini</title>
+  </programme>
+  <programme start="20261207233500 +0000" stop="20261207234500 +0000" channel="RaiYoyo.it@SD">
+    <title>Piripinguini</title>
   </programme>
   <programme start="20261205171600 +0000" stop="20261205174600 +0000" channel="Super.it@SD">
     <title>iCarly</title>
@@ -15903,13 +15659,14 @@
   <programme start="20261207220500 +0000" stop="20261207223200 +0000" channel="Super.it@SD">
     <title>Camilla Store</title>
   </programme>
-  <programme start="20261205160000 +0000" stop="20261205170000 +0000" channel="IT31000026G">
-    <title>Monsters Inside Me</title>
-    <sub-title>The Lies Our Bodies Tell</sub-title>
-    <desc>A young mechanic faces surgery for what appears to be liver cancer. A reptile expert survives a crocodile encounter, only to suffer organ failure. A college athlete battles recurring illness as doctor</desc>
-    <category lang="en">Documentary</category>
-    <episode-num system="xmltv_ns">0.3.0/1</episode-num>
-    <episode-num system="onscreen">S01E04</episode-num>
+  <programme start="20261207223200 +0000" stop="20261207230100 +0000" channel="Super.it@SD">
+    <title>Camilla Store</title>
+  </programme>
+  <programme start="20261207230100 +0000" stop="20261207232300 +0000" channel="Super.it@SD">
+    <title>Street Of Magic</title>
+  </programme>
+  <programme start="20261207232300 +0000" stop="20261207234500 +0000" channel="Super.it@SD">
+    <title>Street Of Magic</title>
   </programme>
   <programme start="20261205170000 +0000" stop="20261205180000 +0000" channel="IT31000026G">
     <title>Expedition X</title>
@@ -16227,14 +15984,6 @@
     <title>Port Control: Spain</title>
     <desc>A look at the daily challenges of the hard-working men and women in charge of the operations at some of the busiest harbours in Spain.</desc>
     <date>20261207</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261205154900 +0000" stop="20261205171200 +0000" channel="Canale5.it@HD">
-    <title>Dynasties: L'avventura della vita</title>
-    <desc>Le grandi famiglie ci appassionano da sempre perche' nelle loro storie c'e' tutto: gloria, intrighi e cadute rovinose. Entriamo nel mondo degli Sforza, dei Medici e dei Farnese con Claudia Benassi. (Senderinfo).</desc>
-    <date>20261205</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
@@ -16798,14 +16547,13 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261205154500 +0000" stop="20261205161000 +0000" channel="ComedyCentral.it@SD">
-    <title>Most Ridiculous</title>
-  </programme>
-  <programme start="20261205161000 +0000" stop="20261205163500 +0000" channel="ComedyCentral.it@SD">
-    <title>Most Ridiculous</title>
-  </programme>
-  <programme start="20261205163500 +0000" stop="20261205165500 +0000" channel="ComedyCentral.it@SD">
-    <title>Most Ridiculous</title>
+  <programme start="20261207224700 +0000" stop="20261207234500 +0000" channel="Canale5.it@HD">
+    <title>Tutto per la mia famiglia</title>
+    <desc>Gozde riferisce ad Ayla e Nebahat che Akif non e' in bancarotta: l'uomo, infatti, ha intestato i propri beni alla loro azienda di creme, su cui ha mantenuto il potere di firma. (Senderinfo).</desc>
+    <date>20261207</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
   <programme start="20261205165500 +0000" stop="20261205183000 +0000" channel="ComedyCentral.it@SD">
     <title>Maurizio Battista: Nato il 29 Giugno</title>
@@ -17089,8 +16837,17 @@
   <programme start="20261207195000 +0000" stop="20261207221000 +0000" channel="ComedyCentral.it@SD">
     <title>Maurizio Battista Show</title>
   </programme>
-  <programme start="20261205141500 +0000" stop="20261205161500 +0000" channel="Giallo.it@SD">
-    <title>Vera</title>
+  <programme start="20261207221000 +0000" stop="20261207223000 +0000" channel="ComedyCentral.it@SD">
+    <title>South Park</title>
+  </programme>
+  <programme start="20261207223000 +0000" stop="20261207230000 +0000" channel="ComedyCentral.it@SD">
+    <title>South Park</title>
+  </programme>
+  <programme start="20261207230000 +0000" stop="20261207232500 +0000" channel="ComedyCentral.it@SD">
+    <title>Stand Up Comedy</title>
+  </programme>
+  <programme start="20261207232500 +0000" stop="20261207234500 +0000" channel="ComedyCentral.it@SD">
+    <title>Stand Up Comedy</title>
   </programme>
   <programme start="20261205161500 +0000" stop="20261205181500 +0000" channel="Giallo.it@SD">
     <title>Il giovane ispettore Morse</title>
@@ -17221,17 +16978,12 @@
   <programme start="20261207211000 +0000" stop="20261207221000 +0000" channel="Giallo.it@SD">
     <title>Delitti e misteri a Gibsons</title>
   </programme>
-  <programme start="20261205120000 +0000" stop="20261205170000 +0000" channel="GoldTV.it@SD">
-    <title>Early Morning Gold</title>
-    <desc>Start the day with All Time Classics on Gold Radio.</desc>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261207221000 +0000" stop="20261208000500 +0000" channel="Giallo.it@SD">
+    <title>Vera</title>
   </programme>
-  <programme start="20261205170000 +0000" stop="20261205200000 +0000" channel="GoldTV.it@SD">
-    <title>Simon Rimmer</title>
-    <desc>Simon Rimmer wakes you up with All Time Classics on Saturday mornings, from 9am to 12pm.</desc>
+  <programme start="20261205160000 +0000" stop="20261205200000 +0000" channel="GoldTV.it@SD">
+    <title>Gold Radio Through the Night</title>
+    <desc>All Time Classics through the night on Gold Radio.</desc>
     <date>20261205</date>
     <audio>
       <stereo>stereo</stereo>
@@ -17412,18 +17164,6 @@
     <audio>
       <stereo>stereo</stereo>
     </audio>
-  </programme>
-  <programme start="20261205155500 +0000" stop="20261205162100 +0000" channel="Italia2.it@SD">
-    <title>Dragon Ball GT</title>
-    <new />
-  </programme>
-  <programme start="20261205162100 +0000" stop="20261205165100 +0000" channel="Italia2.it@SD">
-    <title>Dragon Ball GT</title>
-    <new />
-  </programme>
-  <programme start="20261205165100 +0000" stop="20261205172000 +0000" channel="Italia2.it@SD">
-    <title>Dragon Ball GT</title>
-    <new />
   </programme>
   <programme start="20261205172000 +0000" stop="20261205175000 +0000" channel="Italia2.it@SD">
     <title>Dragon Ball GT</title>
@@ -17821,8 +17561,17 @@
     <title>THE BIG BANG THEORY</title>
     <new />
   </programme>
-  <programme start="20261205150500 +0000" stop="20261205163000 +0000" channel="TV2000.it@SD">
-    <title>Terra nostra</title>
+  <programme start="20261207223200 +0000" stop="20261207225700 +0000" channel="Italia2.it@SD">
+    <title>THE BIG BANG THEORY</title>
+    <new />
+  </programme>
+  <programme start="20261207225700 +0000" stop="20261207232300 +0000" channel="Italia2.it@SD">
+    <title>THE BIG BANG THEORY</title>
+    <new />
+  </programme>
+  <programme start="20261207232300 +0000" stop="20261207235200 +0000" channel="Italia2.it@SD">
+    <title>THE BIG BANG THEORY</title>
+    <new />
   </programme>
   <programme start="20261205163000 +0000" stop="20261205180000 +0000" channel="TV2000.it@SD">
     <title>Concerto con i poveri</title>
@@ -18067,14 +17816,14 @@
   <programme start="20261207211000 +0000" stop="20261207225000 +0000" channel="TV2000.it@SD">
     <title>Il miracolo di Fatima</title>
   </programme>
-  <programme start="20261205160500 +0000" stop="20261205163000 +0000" channel="RaiScuola.it@SD">
-    <title>I mestieri di Mirko</title>
+  <programme start="20261207225000 +0000" stop="20261207231000 +0000" channel="TV2000.it@SD">
+    <title>INDAGINE AI CONFINI DEL SACRO</title>
   </programme>
-  <programme start="20261205163000 +0000" stop="20261205172000 +0000" channel="RaiScuola.it@SD">
-    <title>Linea Blu</title>
+  <programme start="20261207231000 +0000" stop="20261207233000 +0000" channel="TV2000.it@SD">
+    <title>LA COMPIETA PREGHIERA DELLA SERA 2023</title>
   </programme>
-  <programme start="20261205172000 +0000" stop="20261205174000 +0000" channel="RaiScuola.it@SD">
-    <title>Viaggio in Italia</title>
+  <programme start="20261207233000 +0000" stop="20261208000500 +0000" channel="TV2000.it@SD">
+    <title>SANTO ROSARIO DALLA BASILICA PAPALE DI SANTA MARIA MAGGIORE IN ROMA</title>
   </programme>
   <programme start="20261205174000 +0000" stop="20261205182500 +0000" channel="RaiScuola.it@SD">
     <title>Musica Mia</title>
@@ -18333,5 +18082,11 @@
   </programme>
   <programme start="20261207220000 +0000" stop="20261207230000 +0000" channel="RaiScuola.it@SD">
     <title>Ciclo Amarcord</title>
+  </programme>
+  <programme start="20261207230000 +0000" stop="20261207232500 +0000" channel="RaiScuola.it@SD">
+    <title>Linea Verde Illumina Sport e Salute</title>
+  </programme>
+  <programme start="20261207232500 +0000" stop="20261207234500 +0000" channel="RaiScuola.it@SD">
+    <title>Generazione Bellezza</title>
   </programme>
 </tv>
