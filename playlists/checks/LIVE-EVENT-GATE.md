@@ -1,21 +1,42 @@
 # Live-event pre-publish gate
 
 - **Playlist:** `playlists/PremiumTV.m3u`
-- **Run:** 2026-12-04T14:59:17Z
-- **Entries / fixtures:** 1 / 0
-- **Working:** 1
-- **Non-matchup event feeds:** 1 (1 working)
-- **Dropped:** 0 (403: 0, 404/410: 0, other: 0, retired: 0)
-- **Publishable fixtures:** 0
-- **Refused fixtures (no working feed):** 0
+- **Run:** 2026-12-05T15:48:56Z
+- **Entries / fixtures:** 6 / 3
+- **Working:** 4
+- **Non-matchup event feeds:** 3 (3 working)
+- **Dropped:** 2 (403: 0, 404/410: 2, other: 0, retired: 0)
+- **Publishable fixtures:** 1
+- **Refused fixtures (no working feed):** 2
+
+## Refused fixtures
+
+| Fixture | Sport | Entries |
+|---|---|---:|
+| Deportivo vs. Racing Santander | Soccer | 1 |
+| Alanyaspor vs. Amed SFK | TUR 1 | 1 |
+
+## Dropped fixture entries
+
+| Fixture | Feed | Outcome | HTTP | Reason |
+|---|---|---|---:|---|
+| Deportivo vs. Racing Santander | [La Liga] Deportivo vs Racing Santander \| English (STRMGATE) | dropped_404 | 404 | HTTP 404 |
+| Alanyaspor vs. Amed SFK | [TUR 1] Alanyaspor vs Amed SFK \| English (STRMGATE) | dropped_404 | 404 | HTTP 404 |
 
 ## Non-matchup event feeds
 
 | Feed | Outcome | HTTP | Reason |
 |---|---|---:|---|
-| [Golf] Golf Australian Open (FAWA) | working | 200 | hls, segment ok (65536 bytes) |
+| [Formula 1] Formula 1 2026 - United Arab Emirates GP (iSTRMEAST) | working | 200 | hls, segment ok (65536 bytes) |
+| [Formula 1 GP] Formula 1 GP Abudhabi 1 (FAWA) | working | 200 | hls, segment ok (65536 bytes) |
+| [Golf] Nedbank Golf Challenge (FAWA) | working | 200 | hls, segment ok (65536 bytes) |
 
-No live-event entry was dropped; every entry had a working feed.
+## Derived playlists synchronized
+
+| Playlist | Removed | Entries left |
+|---|---:|---:|
+| playlists/countries/USA.m3u | 2 | 4055 |
+| playlists/live/USA.m3u | 2 | 4100 |
 
 ## Interpretation
 

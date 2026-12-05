@@ -1,28 +1,128 @@
 {
   "schema": 1,
-  "generated_utc": "2026-12-04T14:59:17Z",
-  "entries": 1,
-  "fixtures": 0,
-  "non_fixture_entries": 1,
-  "non_fixture_working": 1,
+  "generated_utc": "2026-12-05T15:48:56Z",
+  "entries": 6,
+  "fixtures": 3,
+  "non_fixture_entries": 3,
+  "non_fixture_working": 3,
   "non_fixture_dropped": 0,
-  "working_entries": 1,
-  "published_entries": 1,
-  "published_fixtures": 0,
-  "refused_fixtures": 0,
-  "dropped_entries": 0,
+  "working_entries": 4,
+  "published_entries": 4,
+  "published_fixtures": 1,
+  "refused_fixtures": 2,
+  "dropped_entries": 2,
   "dropped_403": 0,
-  "dropped_404": 0,
+  "dropped_404": 2,
   "dropped_other": 0,
   "dropped_retired": 0,
   "status_counts": {
-    "working": 1
+    "offline": 2,
+    "working": 4
   },
-  "refused": [],
-  "fixtures_detail": [],
+  "refused": [
+    {
+      "key": "soccer|deportivo|racingsantander",
+      "title": "Deportivo vs. Racing Santander",
+      "sport": "Soccer",
+      "entries": 1
+    },
+    {
+      "key": "tur1|alanyaspor|amedsfk",
+      "title": "Alanyaspor vs. Amed SFK",
+      "sport": "TUR 1",
+      "entries": 1
+    }
+  ],
+  "fixtures_detail": [
+    {
+      "key": "soccer|deportivo|racingsantander",
+      "title": "Deportivo vs. Racing Santander",
+      "sport": "Soccer",
+      "entries": 1,
+      "working": 0,
+      "refused": true,
+      "feeds": [
+        {
+          "name": "[La Liga] Deportivo vs Racing Santander | English (STRMGATE)",
+          "url": "https://edge2.candyshop.st/live3/tv401882780/index.m3u8?st=x2WYT5ADk5IHkEahpcnHgA&e=1796486416",
+          "sha256": "b14478993a81498ddaf1f8c9b2c0522383ad9f56ee22ab9697e6a9ab3e92ab68",
+          "status": "offline",
+          "outcome": "dropped_404",
+          "http_status": 404,
+          "reason": "HTTP 404",
+          "segment_ok": null,
+          "kind": ""
+        }
+      ]
+    },
+    {
+      "key": "soccer|csmsatumare|csmslatina",
+      "title": "CSM Slatina vs. CSM Satu Mare",
+      "sport": "Soccer",
+      "entries": 1,
+      "working": 1,
+      "refused": false,
+      "feeds": [
+        {
+          "name": "[Romania Liga 2] CSM Slatina vs CSM Satu Mare (FAWA)",
+          "url": "http://193.47.62.41/hls/H000.m3u8",
+          "sha256": "94b6c650234f23760db78a9954295bbe14f51210d6bc5aca7cc50c0fc64aab47",
+          "status": "working",
+          "outcome": "working",
+          "http_status": 200,
+          "reason": "hls, segment ok (65536 bytes)",
+          "segment_ok": true,
+          "kind": "hls-media"
+        }
+      ]
+    },
+    {
+      "key": "tur1|alanyaspor|amedsfk",
+      "title": "Alanyaspor vs. Amed SFK",
+      "sport": "TUR 1",
+      "entries": 1,
+      "working": 0,
+      "refused": true,
+      "feeds": [
+        {
+          "name": "[TUR 1] Alanyaspor vs Amed SFK | English (STRMGATE)",
+          "url": "https://edge3.candyshop.st/live3/tv401888365/index.m3u8?st=iQ5xmSb07LpBSWlWztIaEQ&e=1796486418",
+          "sha256": "07a2a01ba7352d120061b9a5129b61abaaaef693993b2be1594f968bdc7121d3",
+          "status": "offline",
+          "outcome": "dropped_404",
+          "http_status": 404,
+          "reason": "HTTP 404",
+          "segment_ok": null,
+          "kind": ""
+        }
+      ]
+    }
+  ],
   "singleton_feeds": [
     {
-      "name": "[Golf] Golf Australian Open (FAWA)",
+      "name": "[Formula 1] Formula 1 2026 - United Arab Emirates GP (iSTRMEAST)",
+      "url": "https://chatgpt.hereisman.net/playlist/61789/load-playlist-multi",
+      "sha256": "1a23103f9058acc1de5cd73072c6bc745b32a8fe6a1bdaf3cc31f988cc2c17ff",
+      "status": "working",
+      "outcome": "working",
+      "http_status": 200,
+      "reason": "hls, segment ok (65536 bytes)",
+      "segment_ok": true,
+      "kind": "hls-variant (12000 kbps)"
+    },
+    {
+      "name": "[Formula 1 GP] Formula 1 GP Abudhabi 1 (FAWA)",
+      "url": "http://193.47.62.41/hls/H000AAA.m3u8",
+      "sha256": "b0cf0f000d66ca1046cf767b94e698736eee76043fcb6ec1e78f18f85764565b",
+      "status": "working",
+      "outcome": "working",
+      "http_status": 200,
+      "reason": "hls, segment ok (65536 bytes)",
+      "segment_ok": true,
+      "kind": "hls-media"
+    },
+    {
+      "name": "[Golf] Nedbank Golf Challenge (FAWA)",
       "url": "http://193.47.62.41/hls/afffa.m3u8",
       "sha256": "dde42e0d5797bc657da946b1151fea0965cc8dd5e2eea462e26f798d5c2dd9ae",
       "status": "working",
@@ -33,11 +133,28 @@
       "kind": "hls-media"
     }
   ],
-  "dropped_event_url_sha256": [],
+  "dropped_event_url_sha256": [
+    "07a2a01ba7352d120061b9a5129b61abaaaef693993b2be1594f968bdc7121d3",
+    "b14478993a81498ddaf1f8c9b2c0522383ad9f56ee22ab9697e6a9ab3e92ab68"
+  ],
   "retired_event_url_sha256": [],
-  "newly_retired_event_url_sha256": [],
-  "playlist_entries": 18649,
+  "newly_retired_event_url_sha256": [
+    "07a2a01ba7352d120061b9a5129b61abaaaef693993b2be1594f968bdc7121d3",
+    "b14478993a81498ddaf1f8c9b2c0522383ad9f56ee22ab9697e6a9ab3e92ab68"
+  ],
+  "playlist_entries": 18002,
   "playlist": "playlists/PremiumTV.m3u",
   "applied": true,
-  "derived": []
+  "derived": [
+    {
+      "file": "playlists/countries/USA.m3u",
+      "removed": 2,
+      "entries": 4055
+    },
+    {
+      "file": "playlists/live/USA.m3u",
+      "removed": 2,
+      "entries": 4100
+    }
+  ]
 }
