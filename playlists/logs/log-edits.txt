@@ -9459,3 +9459,84 @@ ISSUES / ERRORS:
   * 2945 links returned a confirmed failure (see dead details).
   * This run started +5h 03m after its scheduled time (2026-12-05T21:41:00Z); GitHub's scheduler delayed it. The schedule guard (.github/workflows/schedule-guard.yml) now catches up on delayed or dropped slots.
 
+========================================================================================
+RUN ID:       20261206T085532Z-3210
+TIMESTAMP:    2026-12-06 04:05 AM EST (2026-12-06T08:55:32Z -> 2026-12-06T09:05:13Z)
+LABEL / TYPE: 8:17 PM recheck [recheck]
+STATUS:       WARNING (checked=True, duration=581.29s)
+PLAYLISTS:    working=19346 / unique=28971 (dead=3156, unverified=6469)
+COUNTRIES:    178 country playlists updated in playlists/countries/
+A&E CHANNELS: 249 working / 322 unique (playlists/AE_Channels.m3u)
+LOG EDITS:    +165 channels added / -168 channels removed (baseline: PremiumTV_all.m3u)
+ADDED CHANNELS (SAMPLE):
+  + [India] Dangal 2 (BDIX-IPTV) -> http://103.175.73.12:8080/live/18/18_0.m3u8
+  + [India] Manoranjan Grand (BDIX-IPTV) -> http://103.175.73.12:8080/live/19/19_0.m3u8
+  + [India] Manoranjan Movies (BDIX-IPTV) -> http://103.175.73.12:8080/live/23/23_0.m3u8
+  + [India] Shemaroo Umang (BDIX-IPTV) -> http://103.175.73.12:8080/live/258/258_0.m3u8
+  + [India] Shemaroo TV (BDIX-IPTV) -> http://103.175.73.12:8080/live/274/274_0.m3u8
+  + [International] Colors Infinity HD (BDIX-IPTV) -> http://103.175.73.12:8080/live/29/29_0.m3u8
+  + [India] B4U Kadak (BDIX-IPTV) -> http://103.175.73.12:8080/live/44/44_0.m3u8
+  + [India] Goldmines Movies (BDIX-IPTV) -> http://103.175.73.12:8080/live/51/51_0.m3u8
+  + [India] Goldmines Bollywood (BDIX-IPTV) -> http://103.175.73.12:8080/live/52/52_0.m3u8
+  + [International] BabyFirst Spanish (BDIX-IPTV) -> http://168.228.44.241:9997/play/a07u/index.m3u8
+  + [USA] Mi Musica Salsa (BDIX-IPTV) -> http://181.78.12.119:16123/play/ch55/index.m3u8
+  + [USA] [South Korea K League] Jeonbuk vs Incheon (FAWA) (doms9) -> http://193.47.62.55/hls/UUUU.m3u8
+  + [USA] [South Korea K League] Daejeon vs Ulsan HD (FAWA) (doms9) -> http://193.47.62.55/hls/UUUUA.m3u8
+  + [USA] [South Korea K League] Gangwon vs Seoul (FAWA) (doms9) -> http://193.47.62.55/hls/UUUUAA.m3u8
+  + [USA] [Japan J League] Sanfrecce Hiroshima vs Vissel Kobe (FAWA) (doms9) -> http://193.47.62.55/hls/UUUUAAQ.m3u8
+  + [USA] [Japan J League] Gamba Osaka vs Yokohama F Marinos (FAWA) (doms9) -> http://193.47.62.55/hls/UUUUAAQQ.m3u8
+  + [USA] [Japan J League] Kashiwa Reysol vs Avispa Fukuoka (FAWA) (doms9) -> http://193.47.62.55/hls/UUUUAAQQQ.m3u8
+  + [USA] [Japan J League] Machida vs Okayama (FAWA) (doms9) -> http://193.47.62.55/hls/UUUUAAQQQQ.m3u8
+  + [USA] [Basketball NBL] Geelong Venom W vs Tasmania Jewels W (FAWA) (doms9) -> http://193.47.62.55/hls/wawawaA.m3u8
+  + [USA] [Basketball NBL] Sydney vs Perth (FAWA) (doms9) -> http://193.47.62.55/hls/wawawaAA.m3u8
+  + [International] Sport 1 (BDIX-IPTV) -> http://212.102.38.45/live/test_sport1_25p/playlist.m3u8
+  + [International] Sport 2 (BDIX-IPTV) -> http://212.102.38.45/live/test_sport_2/playlist.m3u8
+  + [International] Setanta Sport (BDIX-IPTV) -> http://217.174.225.146/hls/ch004_720/index.m3u8
+  + [International] CCTV5+ (vbskycn-iptv) -> http://223.78.65.165:9901/tsfile/live/0006_1.m3u8?key=%5Bredacted%5D&playlive=1&authid=0
+  + [International] Cartoonito Latin America (BDIX-IPTV) -> http://45.228.234.30:16000/play/a00h/index.m3u8
+  + [International] ESPN 6 (BDIX-IPTV) -> http://45.228.234.30:16000/play/a00r/index.m3u8
+  + [International] Tooncast (BDIX-IPTV) -> http://45.228.234.30:16000/play/a019/index.m3u8
+  + [International] Discovery Kids Brazil (BDIX-IPTV) -> http://45.228.234.30:16000/play/a01s/index.m3u8
+  + [International] 浙江国际 (vbskycn-iptv) -> http://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8
+  + [International] 浙江经济生活 (vbskycn-iptv) -> http://ali-m-l.cztv.com/channels/lantian/channel03/1080p.m3u8
+REMOVED CHANNELS (SAMPLE):
+  - [International] CCTV8 (previous) -> http://124.165.251.82:85/tsfile/live/0008_1.m3u8?key=%5Bredacted%5D&playlive=1&authid=0
+  - [USA] Cozi TV (previous) -> http://173.225.32.123/Cozi-2358/index.m3u8
+  - [USA] ESPN 2 Latin America (previous) -> http://181.205.130.194:4000/play/a07i
+  - [Colombia] ESPN Colombia (previous) -> http://181.205.130.194:4000/play/a08n
+  - [Argentina] ESPN Premium (previous) -> http://181.205.130.194:4000/play/a0fk
+  - [Colombia] Win Sports (previous) -> http://181.78.211.244:8005/play/a0am/index.m3u8
+  - [Colombia] ESPN CO (previous) -> http://181.78.8.199:8000/play/a0b1/index.m3u8
+  - [Colombia] Win Sports (previous) -> http://181.78.8.199:8000/play/a0cc/index.m3u8
+  - [International] ESPN S2 (previous) -> http://186.33.40.97:8789/play/20
+  - [Chile] ESPN Premium Chile (previous) -> http://186.33.40.97:8789/play/22
+  - [Colombia] Win+ Sport (previous) -> http://190.60.37.154:45000/play/a00q/index.m3u8
+  - [USA] ESPN 2 Latin America (previous) -> http://191.97.49.82:8001/play/a00m/index.m3u8
+  - [USA] [Paraguay Copa] 2 de Mayo vs Nacional Asuncion (FAWA) (previous) -> http://193.47.62.41/hls/K444A.m3u8
+  - [USA] [Paraguay Copa] Ameliano vs Libertad Asuncion (FAWA) (previous) -> http://193.47.62.41/hls/K444AA.m3u8
+  - [USA] [CONCACAF Caribbean Cup] Violette vs Sando (FAWA) (previous) -> http://193.47.62.41/hls/K444AAA.m3u8
+  - [USA] [Chile Liga de Primera] Huachipato vs Nublense (FAWA) (previous) -> http://193.47.62.41/hls/K444AAAQ.m3u8
+  - [USA] [Chile Liga de Primera] La Serena vs Audax Italiano (FAWA) (previous) -> http://193.47.62.41/hls/K444AAAQQ.m3u8
+  - [USA] [Chile Liga de Primera] Limache vs D Concepcion (FAWA) (previous) -> http://193.47.62.41/hls/K444AAAQQQ.m3u8
+  - [USA] [Chile Liga de Primera] Palestino vs Everton (FAWA) (previous) -> http://193.47.62.41/hls/K444AAAQQQQ.m3u8
+  - [USA] [Ecuador Liga Pro] Aucas vs U Catolica (FAWA) (previous) -> http://193.47.62.41/hls/K444AAAQQQQQ.m3u8
+  - [USA] [Ecuador Liga Pro] LDU Quito vs Ind del Valle (FAWA) (previous) -> http://193.47.62.41/hls/K444AAAQQQQQQ.m3u8
+  - [USA] [NCAA American Football] UTSA vs North Texas (FAWA) (previous) -> http://193.47.62.59/hls/VRRRAQ.m3u8
+  - [Argentina] ESPN 2 Argentina (previous) -> http://200.10.30.241:8000/play/a01r/index.m3u8
+  - [International] 天津卫视 (previous) -> http://222.169.85.8:9901/tsfile/live/0135_1.m3u8?key=%5Bredacted%5D&playlive=1&authid=0
+  - [USA] ESPN 2 Latin America (previous) -> http://45.167.1.136:8000/play/a06b
+  - [Argentina] ESPN Argentina (previous) -> http://45.170.130.224:8000/play/a04l/index.m3u8
+  - [Argentina] ESPN Premium (Argentina) (previous) -> http://45.188.229.33:8000/play/a1di/index.m3u8
+  - [International] 音乐欣赏 (previous) -> http://61.221.215.25:8800/hls/49/index.m3u8
+  - [International] 浙江经济 (previous) -> http://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8
+  - [International] 浙江经济生活 (previous) -> http://ali-m-l.cztv.com/channels/lantian/channel03/1080p.m3u8
+ISSUES / ERRORS:
+  * Reference check 'StepDaddyLiveHD' failed: GET https://api.github.com/repos/gookie-dev/StepDaddyLiveHD failed: HTTP Error 404: Not Found
+  * Reference check 'dlive.sx' failed: GET https://dlive.sx/24-7-channels.php failed: <urlopen error [Errno -2] Name or service not known>
+  * Reference check 'pflix' failed: GET https://pflix.net/live failed: HTTP Error 403: Forbidden
+  * [m3u] fetch/parse failed: GET https://api.github.com/repos/iprtl/m3u/contents/Pluto.m3u?ref=live failed: HTTP Error 451: Unknown
+  * Live-event gate refused 14 fixture(s) with no working feed.
+  * 6469 links could not be confirmed after retries (see unverified details).
+  * 3156 links returned a confirmed failure (see dead details).
+  * This run started +7h 38m after its scheduled time (2026-12-06T01:17:00Z); GitHub's scheduler delayed it. The schedule guard (.github/workflows/schedule-guard.yml) now catches up on delayed or dropped slots.
+
