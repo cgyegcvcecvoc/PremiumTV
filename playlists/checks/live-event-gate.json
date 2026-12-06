@@ -1,45 +1,93 @@
 {
   "schema": 1,
-  "generated_utc": "2026-12-03T07:17:28Z",
-  "entries": 7,
-  "fixtures": 4,
-  "non_fixture_entries": 3,
-  "non_fixture_working": 3,
+  "generated_utc": "2026-12-06T15:52:01Z",
+  "entries": 16,
+  "fixtures": 12,
+  "non_fixture_entries": 4,
+  "non_fixture_working": 4,
   "non_fixture_dropped": 0,
-  "working_entries": 6,
-  "published_entries": 6,
+  "working_entries": 7,
+  "published_entries": 7,
   "published_fixtures": 3,
-  "refused_fixtures": 1,
-  "dropped_entries": 1,
-  "dropped_403": 1,
-  "dropped_404": 0,
+  "refused_fixtures": 9,
+  "dropped_entries": 9,
+  "dropped_403": 0,
+  "dropped_404": 9,
   "dropped_other": 0,
   "dropped_retired": 0,
   "status_counts": {
-    "blocked": 1,
-    "working": 6
+    "offline": 9,
+    "working": 7
   },
   "refused": [
     {
-      "key": "nbabasketball|clippers|timberwolves",
-      "title": "Timberwolves vs. Clippers",
-      "sport": "NBA Basketball",
+      "key": "soccer|kalamata|levadiakos",
+      "title": "Kalamata vs. Levadiakos",
+      "sport": "Soccer",
+      "entries": 1
+    },
+    {
+      "key": "soccer|elche|osasuna",
+      "title": "Elche vs. Osasuna",
+      "sport": "Soccer",
+      "entries": 1
+    },
+    {
+      "key": "ned1|ajaxamsterdam|fcutrecht",
+      "title": "FC Utrecht vs. Ajax Amsterdam",
+      "sport": "NED 1",
+      "entries": 1
+    },
+    {
+      "key": "soccer|brann|sarpsborg",
+      "title": "Sarpsborg vs. Brann",
+      "sport": "Soccer",
+      "entries": 1
+    },
+    {
+      "key": "soccer|gornikzabrze|pogonszczecin",
+      "title": "Pogon Szczecin vs. Gornik Zabrze",
+      "sport": "Soccer",
+      "entries": 1
+    },
+    {
+      "key": "soccer|orgryte|varberg",
+      "title": "Orgryte vs. Varberg",
+      "sport": "Soccer",
+      "entries": 1
+    },
+    {
+      "key": "tur1|eyupspor|genclerbirligi",
+      "title": "Eyupspor vs. Genclerbirligi",
+      "sport": "TUR 1",
+      "entries": 1
+    },
+    {
+      "key": "tur1|besiktas|samsunspor",
+      "title": "Samsunspor vs. Besiktas",
+      "sport": "TUR 1",
+      "entries": 1
+    },
+    {
+      "key": "soccer|besiktas|samsunspor",
+      "title": "Besiktas vs. Samsunspor",
+      "sport": "Soccer",
       "entries": 1
     }
   ],
   "fixtures_detail": [
     {
-      "key": "soccer|atlnacional|santafe",
-      "title": "Atl Nacional vs. Santa Fe",
+      "key": "soccer|fctwente|gaeagles",
+      "title": "GA Eagles vs. FC Twente",
       "sport": "Soccer",
       "entries": 1,
       "working": 1,
       "refused": false,
       "feeds": [
         {
-          "name": "[Colombia Primera A] Atl Nacional vs Santa Fe (FAWA)",
-          "url": "http://193.47.62.41/hls/GYYYAAAA.m3u8",
-          "sha256": "7b874907feffb95c83ff71e0c402603f076b68046763b34ae50feac5c50ff625",
+          "name": "[Dutch Eredivisie] GA Eagles vs FC Twente (FAWA)",
+          "url": "http://193.47.62.55/hls/K444AAAQQQQ.m3u8",
+          "sha256": "70a958a91ba67dc372c7b423a49140ccb3f74bd8eaa1f8b5b47253789162274e",
           "status": "working",
           "outcome": "working",
           "http_status": 200,
@@ -50,63 +98,231 @@
       ]
     },
     {
-      "key": "nbabasketball|losangelesclippers|minnesotatimberwolves",
-      "title": "Los Angeles Clippers vs. Minnesota Timberwolves",
-      "sport": "NBA Basketball",
-      "entries": 1,
-      "working": 1,
-      "refused": false,
-      "feeds": [
-        {
-          "name": "[NBA Basketball] Los Angeles Clippers vs Minnesota Timberwolves 2 (FAWA)",
-          "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/5edda1ab-c340-4101-b761-c89f2d08bc75/master.m3u8",
-          "sha256": "a560256265da8f574b19b534de2210f136035be4674739496b2722a6573bd67f",
-          "status": "working",
-          "outcome": "working",
-          "http_status": 200,
-          "reason": "hls, segment ok (65536 bytes)",
-          "segment_ok": true,
-          "kind": "hls-variant (3283 kbps)"
-        }
-      ]
-    },
-    {
-      "key": "nbabasketball|sanantoniospurs|torontoraptors",
-      "title": "San Antonio Spurs vs. Toronto Raptors",
-      "sport": "NBA Basketball",
-      "entries": 1,
-      "working": 1,
-      "refused": false,
-      "feeds": [
-        {
-          "name": "[NBA Basketball] San Antonio Spurs vs Toronto Raptors 1 (FAWA)",
-          "url": "http://193.47.62.44/hls/YMMMAA.m3u8",
-          "sha256": "cc678ef39ce989e65c034a5c41f6e1dacd1cf77aeb2f0db7d467ffe081b19706",
-          "status": "working",
-          "outcome": "working",
-          "http_status": 200,
-          "reason": "hls, segment ok (65536 bytes)",
-          "segment_ok": true,
-          "kind": "hls-media"
-        }
-      ]
-    },
-    {
-      "key": "nbabasketball|clippers|timberwolves",
-      "title": "Timberwolves vs. Clippers",
-      "sport": "NBA Basketball",
+      "key": "soccer|kalamata|levadiakos",
+      "title": "Kalamata vs. Levadiakos",
+      "sport": "Soccer",
       "entries": 1,
       "working": 0,
       "refused": true,
       "feeds": [
         {
-          "name": "[NBA] Timberwolves vs Clippers | Main Feed (FUTBOLX)",
-          "url": "https://tf.futbol-tv.online/timb/index.m3u8?token=%5Bredacted%5D&remote=no_check_ip",
-          "sha256": "6be6119c5493b03aaab5a77e7990a5fe2f54c6d63be082971a5395f062c1e9cf",
-          "status": "blocked",
-          "outcome": "dropped_403",
-          "http_status": 403,
-          "reason": "HTTP 403 (auth or geo-block)",
+          "name": "[Greece Super League] Kalamata vs Levadiakos (FAWA)",
+          "url": "http://193.47.62.55/hls/H666QQQQQAAAQ.m3u8",
+          "sha256": "58e2c38e094fb0db05d2292af33ebe8c9e33eeac431af8c3ffb16ea27bef6ac8",
+          "status": "offline",
+          "outcome": "dropped_404",
+          "http_status": 404,
+          "reason": "HTTP 404",
+          "segment_ok": null,
+          "kind": ""
+        }
+      ]
+    },
+    {
+      "key": "soccer|elche|osasuna",
+      "title": "Elche vs. Osasuna",
+      "sport": "Soccer",
+      "entries": 1,
+      "working": 0,
+      "refused": true,
+      "feeds": [
+        {
+          "name": "[La Liga] Elche vs Osasuna | English (STRMGATE)",
+          "url": "https://edge2.candyshop.st/live3/tv401882781/index.m3u8?st=FAV4bdacHMZAZR8pzY8Csg&e=1796572810",
+          "sha256": "7215d7c9683d4d632f6d4b73673201ffc158e465d9e087d005115826892f5874",
+          "status": "offline",
+          "outcome": "dropped_404",
+          "http_status": 404,
+          "reason": "HTTP 404",
+          "segment_ok": null,
+          "kind": ""
+        }
+      ]
+    },
+    {
+      "key": "ned1|fctwente|goaheadeagles",
+      "title": "FC Twente vs. Go Ahead Eagles",
+      "sport": "NED 1",
+      "entries": 1,
+      "working": 1,
+      "refused": false,
+      "feeds": [
+        {
+          "name": "[NED 1] FC Twente vs Go Ahead Eagles | English (STRMGATE)",
+          "url": "https://edge2.candyshop.st/live3/tv401875525/index.m3u8?st=JkDcgtC0KVPbRCgdOsJpBg&e=1796572813",
+          "sha256": "282f1d06f773a9843257d5264f5276f4660e79e44a00a3443e8d8f0b6838f02e",
+          "status": "working",
+          "outcome": "working",
+          "http_status": 200,
+          "reason": "hls, segment ok (65536 bytes)",
+          "segment_ok": true,
+          "kind": "hls-media"
+        }
+      ]
+    },
+    {
+      "key": "ned1|ajaxamsterdam|fcutrecht",
+      "title": "FC Utrecht vs. Ajax Amsterdam",
+      "sport": "NED 1",
+      "entries": 1,
+      "working": 0,
+      "refused": true,
+      "feeds": [
+        {
+          "name": "[NED 1] FC Utrecht vs Ajax Amsterdam | English (STRMGATE)",
+          "url": "https://edge3.candyshop.st/live3/tv401875528/index.m3u8?st=s-F1I-AE9V471kc9qOdnEw&e=1796572813",
+          "sha256": "d174642f33d27ca2cbc0937a74ee30ffeab87a6059dd8e764b9f84fa33d39d65",
+          "status": "offline",
+          "outcome": "dropped_404",
+          "http_status": 404,
+          "reason": "HTTP 404",
+          "segment_ok": null,
+          "kind": ""
+        }
+      ]
+    },
+    {
+      "key": "soccer|brann|sarpsborg",
+      "title": "Sarpsborg vs. Brann",
+      "sport": "Soccer",
+      "entries": 1,
+      "working": 0,
+      "refused": true,
+      "feeds": [
+        {
+          "name": "[Norway Eliteserien] Sarpsborg 08 vs Brann (FAWA)",
+          "url": "http://193.47.62.55/hls/K444A.m3u8",
+          "sha256": "2a1542c19d62a5e0a0658c5ef9cf3cb2b4c1e2ee1daddb439f0917d23293d7c7",
+          "status": "offline",
+          "outcome": "dropped_404",
+          "http_status": 404,
+          "reason": "HTTP 404",
+          "segment_ok": null,
+          "kind": ""
+        }
+      ]
+    },
+    {
+      "key": "soccer|gornikzabrze|pogonszczecin",
+      "title": "Pogon Szczecin vs. Gornik Zabrze",
+      "sport": "Soccer",
+      "entries": 1,
+      "working": 0,
+      "refused": true,
+      "feeds": [
+        {
+          "name": "[Poland Ekstraklasa] Pogon Szczecin vs Gornik Zabrze (FAWA)",
+          "url": "http://193.47.62.55/hls/K444AAAQQQQQ.m3u8",
+          "sha256": "77932151d3f9ba3e47579acdedc46e81f79746ddf58f9c50d009c43c7ebc7a41",
+          "status": "offline",
+          "outcome": "dropped_404",
+          "http_status": 404,
+          "reason": "HTTP 404",
+          "segment_ok": null,
+          "kind": ""
+        }
+      ]
+    },
+    {
+      "key": "soccer|orgryte|varberg",
+      "title": "Orgryte vs. Varberg",
+      "sport": "Soccer",
+      "entries": 1,
+      "working": 0,
+      "refused": true,
+      "feeds": [
+        {
+          "name": "[Sweden Allsvenskan] Orgryte vs Varberg (FAWA)",
+          "url": "http://193.47.62.55/hls/Q888QQQAAAAQQQ.m3u8",
+          "sha256": "8aa0b49387c9cb28fac02efa694da2194c8513dc4df76e80eac2a69ce45e4dab",
+          "status": "offline",
+          "outcome": "dropped_404",
+          "http_status": 404,
+          "reason": "HTTP 404",
+          "segment_ok": null,
+          "kind": ""
+        }
+      ]
+    },
+    {
+      "key": "swedenhockeyallsvenskan|aik|almtuna",
+      "title": "AIK vs. Almtuna",
+      "sport": "Sweden HockeyAllsvenskan",
+      "entries": 1,
+      "working": 1,
+      "refused": false,
+      "feeds": [
+        {
+          "name": "[Sweden HockeyAllsvenskan] AIK vs Almtuna (FAWA)",
+          "url": "http://193.47.62.55/hls/H666Q.m3u8",
+          "sha256": "fae9a9a9b1a68999d8c295140f7d87c8496161826f1750d3650e7b0a6f2e4050",
+          "status": "working",
+          "outcome": "working",
+          "http_status": 200,
+          "reason": "hls, segment ok (17108 bytes)",
+          "segment_ok": true,
+          "kind": "hls-media"
+        }
+      ]
+    },
+    {
+      "key": "tur1|eyupspor|genclerbirligi",
+      "title": "Eyupspor vs. Genclerbirligi",
+      "sport": "TUR 1",
+      "entries": 1,
+      "working": 0,
+      "refused": true,
+      "feeds": [
+        {
+          "name": "[TUR 1] Eyupspor vs Genclerbirligi | English (STRMGATE)",
+          "url": "https://edge2.candyshop.st/live3/tv401888233/index.m3u8?st=MfKzkQpPG4h30SDodW-pag&e=1796572812",
+          "sha256": "4c108f0df20fb47adbaff2b918776e1bb4bf1fa1ba69d50ee8967fbba29e8345",
+          "status": "offline",
+          "outcome": "dropped_404",
+          "http_status": 404,
+          "reason": "HTTP 404",
+          "segment_ok": null,
+          "kind": ""
+        }
+      ]
+    },
+    {
+      "key": "tur1|besiktas|samsunspor",
+      "title": "Samsunspor vs. Besiktas",
+      "sport": "TUR 1",
+      "entries": 1,
+      "working": 0,
+      "refused": true,
+      "feeds": [
+        {
+          "name": "[TUR 1] Samsunspor vs Besiktas | English (STRMGATE)",
+          "url": "https://edge2.candyshop.st/live3/tv401888230/index.m3u8?st=lWBg57q_Ob30_D6MQiUNAw&e=1796572811",
+          "sha256": "6f2727e8e0903aa844c0e83d52229b389c642fa160a02fcbddcd40e31e36139d",
+          "status": "offline",
+          "outcome": "dropped_404",
+          "http_status": 404,
+          "reason": "HTTP 404",
+          "segment_ok": null,
+          "kind": ""
+        }
+      ]
+    },
+    {
+      "key": "soccer|besiktas|samsunspor",
+      "title": "Besiktas vs. Samsunspor",
+      "sport": "Soccer",
+      "entries": 1,
+      "working": 0,
+      "refused": true,
+      "feeds": [
+        {
+          "name": "[Turkey Super Lig] Besiktas vs Samsunspor (FAWA)",
+          "url": "http://193.47.62.55/hls/H666QQQQQ.m3u8",
+          "sha256": "fc7d4b75280c374e398f6fd083a7b212d8d100e756190077a42611980781eef4",
+          "status": "offline",
+          "outcome": "dropped_404",
+          "http_status": 404,
+          "reason": "HTTP 404",
           "segment_ok": null,
           "kind": ""
         }
@@ -115,59 +331,86 @@
   ],
   "singleton_feeds": [
     {
-      "name": "[AEW Wrestling] AEW Dynamite (FAWA)",
-      "url": "http://193.47.62.41/hls/DKKK.m3u8",
-      "sha256": "49c28ca74fa3dede76342656e269dc8bc25203e92c86f5510d4410a1459cdda3",
+      "name": "[F1] Race: Abu Dhabi Grand Prix | 4k (FUTBOLX)",
+      "url": "https://jk.futbolx.ryzn.pro/4k/index.m3u8?token=%5Bredacted%5D&remote=no_check_ip",
+      "sha256": "22939503e2c0f6e1630b33e072c02553026a68b46d7d3873925aa36eea3c1afa",
+      "status": "working",
+      "outcome": "working",
+      "http_status": 200,
+      "reason": "hls, segment ok (65536 bytes)",
+      "segment_ok": true,
+      "kind": "hls-variant (14260 kbps)"
+    },
+    {
+      "name": "[F1] Race: Abu Dhabi Grand Prix | Main Feed (FUTBOLX)",
+      "url": "https://jk.futbolx.ryzn.pro/f1/index.m3u8?token=%5Bredacted%5D&remote=no_check_ip",
+      "sha256": "c8548ef106b22f728ad5c0f4e3c4b99e6959f9a8fd192ba5ef6cc2d6abb6be6b",
+      "status": "working",
+      "outcome": "working",
+      "http_status": 200,
+      "reason": "hls, segment ok (65536 bytes)",
+      "segment_ok": true,
+      "kind": "hls-variant (2770 kbps)"
+    },
+    {
+      "name": "[Formula 1 GP] Formula 1 GP Abu Dhabi 2 (FAWA)",
+      "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/0400e58f-ee78-49df-8011-e7f15379000f/master.m3u8",
+      "sha256": "e99c443e8d7eb05257d131025b91fba702e6f01aa3981d45bc7db86b84d32840",
+      "status": "working",
+      "outcome": "working",
+      "http_status": 200,
+      "reason": "hls, segment ok (65536 bytes)",
+      "segment_ok": true,
+      "kind": "hls-variant (3283 kbps)"
+    },
+    {
+      "name": "[Rugby SVNS] Rugby SVNS Cape Town (FAWA)",
+      "url": "http://193.47.62.41/hls/VNNNAAAAQ.m3u8",
+      "sha256": "b2bd1375198c1922aee5df86b4136ddf73b6ab485eca6ae7bf69ccc9b61aadd1",
       "status": "working",
       "outcome": "working",
       "http_status": 200,
       "reason": "hls, segment ok (65536 bytes)",
       "segment_ok": true,
       "kind": "hls-media"
-    },
-    {
-      "name": "[Golf] Golf Australian Open (FAWA)",
-      "url": "http://193.47.62.41/hls/afffa.m3u8",
-      "sha256": "dde42e0d5797bc657da946b1151fea0965cc8dd5e2eea462e26f798d5c2dd9ae",
-      "status": "working",
-      "outcome": "working",
-      "http_status": 200,
-      "reason": "hls, segment ok (65536 bytes)",
-      "segment_ok": true,
-      "kind": "hls-media"
-    },
-    {
-      "name": "[NBA] Minnesota Timberwolves at LA Clippers (SPRTSPASS)",
-      "url": "https://stonenode.s3.eu-north-1.amazonaws.com/wolves.m3u8",
-      "sha256": "44b54adc01026814a1a0ccfcada4168f502f45258bce3c963a3cd2937ed77724",
-      "status": "working",
-      "outcome": "working",
-      "http_status": 200,
-      "reason": "hls, segment ok (65536 bytes)",
-      "segment_ok": true,
-      "kind": "hls-variant (8571 kbps)"
     }
   ],
   "dropped_event_url_sha256": [
-    "6be6119c5493b03aaab5a77e7990a5fe2f54c6d63be082971a5395f062c1e9cf"
+    "2a1542c19d62a5e0a0658c5ef9cf3cb2b4c1e2ee1daddb439f0917d23293d7c7",
+    "4c108f0df20fb47adbaff2b918776e1bb4bf1fa1ba69d50ee8967fbba29e8345",
+    "58e2c38e094fb0db05d2292af33ebe8c9e33eeac431af8c3ffb16ea27bef6ac8",
+    "6f2727e8e0903aa844c0e83d52229b389c642fa160a02fcbddcd40e31e36139d",
+    "7215d7c9683d4d632f6d4b73673201ffc158e465d9e087d005115826892f5874",
+    "77932151d3f9ba3e47579acdedc46e81f79746ddf58f9c50d009c43c7ebc7a41",
+    "8aa0b49387c9cb28fac02efa694da2194c8513dc4df76e80eac2a69ce45e4dab",
+    "d174642f33d27ca2cbc0937a74ee30ffeab87a6059dd8e764b9f84fa33d39d65",
+    "fc7d4b75280c374e398f6fd083a7b212d8d100e756190077a42611980781eef4"
   ],
   "retired_event_url_sha256": [],
   "newly_retired_event_url_sha256": [
-    "6be6119c5493b03aaab5a77e7990a5fe2f54c6d63be082971a5395f062c1e9cf"
+    "2a1542c19d62a5e0a0658c5ef9cf3cb2b4c1e2ee1daddb439f0917d23293d7c7",
+    "4c108f0df20fb47adbaff2b918776e1bb4bf1fa1ba69d50ee8967fbba29e8345",
+    "58e2c38e094fb0db05d2292af33ebe8c9e33eeac431af8c3ffb16ea27bef6ac8",
+    "6f2727e8e0903aa844c0e83d52229b389c642fa160a02fcbddcd40e31e36139d",
+    "7215d7c9683d4d632f6d4b73673201ffc158e465d9e087d005115826892f5874",
+    "77932151d3f9ba3e47579acdedc46e81f79746ddf58f9c50d009c43c7ebc7a41",
+    "8aa0b49387c9cb28fac02efa694da2194c8513dc4df76e80eac2a69ce45e4dab",
+    "d174642f33d27ca2cbc0937a74ee30ffeab87a6059dd8e764b9f84fa33d39d65",
+    "fc7d4b75280c374e398f6fd083a7b212d8d100e756190077a42611980781eef4"
   ],
-  "playlist_entries": 17759,
+  "playlist_entries": 19013,
   "playlist": "playlists/PremiumTV.m3u",
   "applied": true,
   "derived": [
     {
       "file": "playlists/countries/USA.m3u",
-      "removed": 1,
-      "entries": 3940
+      "removed": 9,
+      "entries": 4155
     },
     {
       "file": "playlists/live/USA.m3u",
-      "removed": 1,
-      "entries": 3991
+      "removed": 9,
+      "entries": 4209
     }
   ]
 }
