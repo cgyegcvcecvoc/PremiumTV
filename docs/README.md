@@ -8,7 +8,7 @@ server, no build step — published with GitHub Pages.
 
 ## What the page does
 
-- **Download the apps.** The latest complete Stable release (currently **1.1.36** — WGAL 8's own live channel, three measured sources and a re-runnable source audit, on Android TV, macOS, Linux and web). Every asset (Android APK, macOS .dmg/.pkg for Intel and Apple Silicon, Linux AppImage/.deb/tarball), file sizes, SHA-256 checksums and install help — all linking at the GitHub release assets. The build is promoted only after its APK and all four Mac installers are published, so the page never replaces working downloads with empty links. Retired preview builds are never listed.
+- **Download the apps.** The latest complete Stable release (currently **1.1.37** — a Surprise me button on every client and a category rail with no single-channel dead ends, on Android TV, macOS, Linux and web). Every asset (Android APK, macOS .dmg/.pkg for Intel and Apple Silicon, Linux AppImage/.deb/tarball), file sizes, SHA-256 checksums and install help — all linking at the GitHub release assets. The build is promoted only after its APK and all four Mac installers are published, so the page never replaces working downloads with empty links. Retired preview builds are never listed.
 - **The best working M3U for your country.** The page detects the visitor's
   country in their browser (ipwho.is / ipapi.co / country.is — nothing is sent
   to us), preselects it, and offers the country's confirmed-working playlist:
@@ -26,11 +26,11 @@ server, no build step — published with GitHub Pages.
   to. The page also re-fetches `docs/data/changelog.json` from the repository
   and picks up entries added after the page was deployed.
 
-## Current stable: 1.1.36
+## Current stable: 1.1.37
 
-1.1.36 turns the source list into something measurable. WGAL 8's source now prefers the station's own unsigned Uplynk live channel — a live linear feed whose media sequence advanced from 0 to 4 in twenty seconds, not a stored replay — with the signed Hearst address and Local Now behind it as backups; the published playlist, and the installers baked from it, carry it after the next scrape. Local Now, Vizio WatchFree+ and LG Channels join as measured sources, with the LG generator's own guide attached. `scripts/source_audit.py` and [`docs/SOURCE-AUDIT-2026-12-04.md`](SOURCE-AUDIT-2026-12-04.md) show which sources carry feeds no sibling carries (iptv-org leads with 7,131) and which are resilience rather than coverage (aria, doms9-events). The web player gains a Share button for a `?channel=` link. Everything from 1.1.35 is included — the one-fold search and the holiday look through 6 January. Full notes: [`release-notes-1.1.36.md`](../release-notes-1.1.36.md).
+1.1.37 is the release where the library stops being a wall of names. A **⤮ Surprise me** button in the web player, the Mac app and Android opens one channel at random from exactly the shelf on screen — a category, a personal list or the current search — and never a spare feed or the channel already playing. The same rebuild folded away the one-channel categories: every inherited label that only ever fit one stream now sits on the shelf it belongs to, and the published playlists, guide and `categories/` shelf were regenerated with no channel lost. Everything from 1.1.36 is included — WGAL 8's own live channel, the source audit and the holiday look through 6 January. Full notes: [`release-notes-1.1.37.md`](../release-notes-1.1.37.md).
 
-It installs in place over every earlier build: Android `101360000` is above
+It installs in place over every earlier build: Android `101370000` is above
 every released versionCode, and the Mac DMG replaces the old copy. Builds from
 1.1.0 on (and every 1.0.4–1.0.9 build through their own updater) find 1.1.36 in
 **Settings → App updates**; the downloaded installer is checksum-verified before
@@ -57,7 +57,7 @@ download links were removed; any old link goes to
 [`blocked/`](blocked/index.html), which now points at the current stable release
 and explains how to replace the preview without uninstalling on Android. **The `1.1.0` and `1.1.1` names are ordinary stable releases** — the deleted preview
 shared those names, and the project promoted them back, so a device on either is
-on a supported build and simply updates to 1.1.36 in-app. The Netlify Drop hub
+on a supported build and simply updates to 1.1.37 in-app. The Netlify Drop hub
 under `hub/` uses the same complete-release gate and never renders a preview
 card. Rebuild and re-upload its export to refresh an existing Netlify
 deployment.

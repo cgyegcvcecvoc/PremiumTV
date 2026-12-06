@@ -523,5 +523,77 @@ class NamingTest(unittest.TestCase):
         self.assertEqual(categorize.base_category("Sports Backups"), "Sports")
 
 
+class SingletonCategoryTest(unittest.TestCase):
+    """1.1.37: a category with one channel is not a category.
+
+    The upstream label only ever fit one stream, so the stream is filed on the
+    shelf it would be filed under anyway, and the one-row dead end goes away.
+    """
+
+    def test_a_one_channel_category_moves_to_its_genre(self):
+        lone = channel("Pet Collective", "Animals")
+        # The destination shelf already exists in a real library; folding into
+        # an empty one would just invent another single-channel category.
+        moved = categorize.fold_singleton_groups(
+            [lone, channel("Nature Docs", "Documentary")]
+        )
+        self.assertEqual([("Animals", "Documentary")], moved)
+        self.assertEqual(lone.attrs["group-title"], "Documentary")
+        self.assertEqual(lone.category, "Documentary")
+
+    def test_a_genre_with_two_channels_is_left_alone(self):
+        pair = [channel("Pet Collective", "Animals"),
+                channel("EarthDay 365", "Animals")]
+        self.assertEqual([], categorize.fold_singleton_groups(pair))
+        self.assertEqual({c.attrs["group-title"] for c in pair}, {"Animals"})
+
+    def test_a_lone_spare_follows_the_target_backups_shelf(self):
+        spare = channel("Beyond Paranormal (Backup 1)", "Paranormal Backups")
+        primaries = [channel("Beyond Paranormal (720p)", "Paranormal"),
+                     channel("Tv Paranormal", "Paranormal")]
+        shelves = [channel("Game Night", "Entertainment"),
+                   channel("Game Night (Backup 1)", "Entertainment Backups")]
+        moved = categorize.fold_singleton_groups([spare] + primaries + shelves)
+        self.assertEqual([("Paranormal Backups", "Entertainment Backups")], moved)
+        self.assertEqual(spare.attrs["group-title"], "Entertainment Backups")
+
+    def test_an_empty_destination_falls_back_to_other(self):
+        # The USA playlist has no "Australia" shelf: folding there would just
+        # invent another one-channel category.
+        lone = channel("Becker", "Au")
+        moved = categorize.fold_singleton_groups([lone])
+        self.assertEqual([("Au", "Other")], moved)
+        self.assertEqual(lone.attrs["group-title"], "Other")
+
+    def test_curated_other_and_the_notice_are_never_folded(self):
+        curated = channel("PBS Kids", "PBS")
+        other = channel("Something Unfiled", "Other")
+        notice = channel("Update PremiumTV", "PremiumTV Notice")
+        notice.attrs["tvg-notice"] = "app-update"
+        self.assertEqual([], categorize.fold_singleton_groups([curated, other, notice]))
+
+    def test_an_unfiled_one_off_stays_put(self):
+        unknown = channel("Mystery Box", "A Label Nobody Filed")
+        self.assertEqual([], categorize.fold_singleton_groups([unknown]))
+        self.assertEqual(unknown.attrs["group-title"], "A Label Nobody Filed")
+
+    def test_ordering_leaves_no_one_channel_category(self):
+        channels = [
+            channel("Pet Collective", "Animals"),
+            channel("Pet Collective (Backup 1)", "Animals Backups"),
+            channel("Bowling TV", "Bowling"),
+            channel("Triton Poker", "Card Games"),
+            channel("Screen Dreams (720p)", "Relax"),
+            channel("3ABN USA", "Religiosos"),
+            channel("NFL Network", "Sports"),
+            channel("ESPN", "Sports"),
+        ]
+        ordered = categorize.build_main_order(channels)
+        counts = categorize.category_counts(ordered)
+        singles = [group for group, count in counts.items() if count == 1]
+        self.assertEqual([], singles)
+        self.assertEqual(len(channels), len(ordered))
+
+
 if __name__ == "__main__":
     unittest.main()

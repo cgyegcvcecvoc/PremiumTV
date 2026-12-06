@@ -184,6 +184,8 @@ internal fun HomeScreen(
     // A channel playing in the docked side player (1.1.2): its panel owns the
     // first Back press, so the browser's own navigation stands aside for it.
     playerDocked: Boolean = false,
+    // 1.1.37: that channel's stream, so "Surprise me" never reopens it.
+    playingUrl: String = "",
     // 1.1.5 sleep timer: epoch millis, 0 when off. Settings sets it; AppRoot
     // owns the timer so it keeps running while the viewer browses.
     sleepTimerEndsAt: Long = 0L,
@@ -370,6 +372,7 @@ internal fun HomeScreen(
             HomeTab.Channels -> CategoriesScreen(
                 library, now, liveIndex, onSelect, recentChannels, favoriteChannels,
                 favoriteUrls, onToggleFavorite, playerDocked, selectedCategory, onCategoryChange,
+                playingUrl = playingUrl,
                 localChannels = localChannels, localLabel = localLabel, localMarkets = localMarkets,
                 onEditLocalChannels = onEditLocalChannels,
                 onBrowsingChannels = onBrowsingChannels,
@@ -441,6 +444,8 @@ private fun CategoriesScreen(
     localMarkets: List<String> = emptyList(),
     onEditLocalChannels: () -> Unit = {},
     onBrowsingChannels: (List<Channel>) -> Unit = {},
+    // 1.1.37: the stream in the docked player, so "Surprise me" never reopens it.
+    playingUrl: String = "",
 ) {
     // A null selection is the category landing page. All channels is an
     // explicit selection, so Back always has a predictable destination.
@@ -600,6 +605,19 @@ private fun CategoriesScreen(
                 onEditingChanged = { searchEditing = it },
                 modifier = Modifier.weight(1f),
             )
+            // 1.1.37: Surprise me — a random channel from exactly the list on
+            // screen, never a spare feed and never the one already playing.
+            MiniAction("⤮ Surprise me") {
+                val pool = when {
+                    trimmed.isNotEmpty() -> searchIndex.matches(trimmed)
+                    selectedCategory == null || selectedCategory == SHELF_ALL -> library.channels
+                    selectedCategory == SHELF_RECENT -> recentChannels
+                    selectedCategory == SHELF_FAVORITES -> favoriteChannels
+                    selectedCategory == SHELF_LOCAL -> localChannels
+                    else -> library.channels.filter { it.group == selectedCategory }
+                }
+                surpriseChannel(pool, currentUrl = playingUrl)?.let(selectChannel)
+            }
         }
 
         Box(modifier = Modifier.weight(1f).fillMaxWidth()) {

@@ -2227,6 +2227,27 @@
     return playQueue[playQueueIndex] || null;
   }
 
+  /**
+   * 1.1.37: Surprise me. Picks from exactly the list on screen — the category
+   * or search result the viewer is browsing, or the whole library on the
+   * category landing page — and skips the channel already playing and every
+   * spare feed (surprise.js).
+   */
+  function surprisePick() {
+    const browsing = ui.categoryOpen || ui.query.trim();
+    const pool = browsing ? visibleChannels() : liveChannels();
+    const playing = els.player && !els.player.hidden
+      ? personal.keyFor(currentChannel())
+      : '';
+    const pick = window.PremiumSurprise.pick(pool, playing, Math.random);
+    if (!pick) {
+      els.channelsSubtitle.textContent =
+        'Nothing else on this shelf to surprise you with — try another category.';
+      return;
+    }
+    openPlayer(pick);
+  }
+
   function renderFavoriteButton() {
     if (!els.playerFavorite) return;
     const favorite = personal.isFavorite(favoriteKeys, personal.keyFor(currentChannel()));
@@ -2599,6 +2620,8 @@
     });
   }
   if (els.catBack) els.catBack.addEventListener('click', () => selectCategory(null, false));
+  const surpriseButton = document.getElementById('surprise');
+  if (surpriseButton) surpriseButton.addEventListener('click', surprisePick);
   if (els.liveRefresh) {
     els.liveRefresh.addEventListener('click', () => {
       // The tab's own refresh: the newest playlist (ended games drop out,

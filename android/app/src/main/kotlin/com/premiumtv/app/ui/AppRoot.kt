@@ -326,6 +326,7 @@ fun AppRoot(viewModel: TvViewModel = viewModel()) {
                                 // own hint promises that, and without it the
                                 // press fell through to the app and exited.
                                 playerDocked = sidePlayer && selection != null,
+                                playingUrl = selection?.first?.url ?: "",
                                 sleepTimerEndsAt = sleepTimerEndsAt,
                                 onSetSleepTimer = setSleepTimer,
                                 onCancelSleepTimer = cancelSleepTimer,

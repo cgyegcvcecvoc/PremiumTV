@@ -7,6 +7,31 @@ const vm = require("node:vm");
 const store = require("../src/store.js");
 const diagnostics = require("../src/diagnostics.js");
 
+test("surprise me picks from the list on screen, never a spare or the playing channel", () => {
+  const channels = [
+    { name: "NFL Network", url: "https://a.test/1" },
+    { name: "ESPN", url: "https://a.test/2" },
+    { name: "ESPN (Backup 1)", url: "https://a.test/3" },
+  ];
+  const first = store.surpriseChannel(channels, "", () => 0);
+  assert.equal(first.name, "NFL Network");
+  const playing = store.surpriseChannel(channels, "https://a.test/1", () => 0);
+  assert.equal(playing.name, "ESPN");
+  // A spare feed is never the surprise, even when it is the only other entry.
+  assert.equal(
+    store.surpriseChannel(
+      [
+        { name: "ESPN", url: "https://a.test/2" },
+        { name: "ESPN (Backup 1)", url: "https://a.test/3" },
+      ],
+      "https://a.test/2",
+      () => 0,
+    ),
+    null,
+  );
+  assert.equal(store.surpriseChannel([], "", () => 0), null);
+});
+
 test("a channel link round-trips through the query string", () => {
   const link = store.channelLink("https://example.test/web/?v=1#channels", "NBC.us@WGAL");
   assert.equal(link, "https://example.test/web/?v=1&channel=NBC.us%40WGAL#channels");

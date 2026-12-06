@@ -238,6 +238,27 @@
       return "";
     }
   }
+  /**
+   * 1.1.37: the surprise pick. One channel from the list the viewer is looking
+   * at, never a spare feed ("X (Backup 1)") and never the channel already
+   * playing. A shelf with nothing else left returns null, so the caller can say
+   * so instead of opening the same stream again.
+   */
+  const BACKUP_FEED = /\(Backup \d+\)\s*$/i;
+  function surpriseChannel(channels, currentKey, random) {
+    const pick = typeof random === "function" ? random : Math.random;
+    const pool = (Array.isArray(channels) ? channels : []).filter(
+      (channel) =>
+        channel &&
+        typeof channel.url === "string" &&
+        channel.url &&
+        !BACKUP_FEED.test(String(channel.name || "")) &&
+        (!currentKey || channel.url !== currentKey),
+    );
+    if (!pool.length) return null;
+    const index = Math.floor(pick() * pool.length);
+    return pool[Math.min(Math.max(index, 0), pool.length - 1)];
+  }
   const api = {
     KEYS,
     storage,
@@ -256,6 +277,7 @@
     validateLibrary,
     channelParam,
     channelLink,
+    surpriseChannel,
     get persistent() {
       return persistent;
     },

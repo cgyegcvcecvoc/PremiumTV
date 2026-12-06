@@ -995,6 +995,18 @@ def category_of(channel) -> str:
     return value if isinstance(value, str) and value else ""
 
 
+def is_app_notice(channel) -> bool:
+    """True for the end-of-support notice entry, which is not a channel.
+
+    The legacy USA feed carries one sanctioned entry marked
+    ``tvg-notice="app-update"``; every current app drops it. It must survive a
+    rebuild untouched and must never be classified, moved or counted as a
+    category of its own.
+    """
+    attrs = getattr(channel, "attrs", None)
+    return bool(isinstance(attrs, dict) and attrs.get("tvg-notice"))
+
+
 def assign_categories(channels: list) -> None:
     """Set ``group-title`` on every channel in place, using the taxonomy.
 
@@ -1003,6 +1015,8 @@ def assign_categories(channels: list) -> None:
     if it were the raw group the upstream index shipped.
     """
     for channel in channels:
+        if is_app_notice(channel):
+            continue
         name = _get(channel, "name")
         group = (channel.attrs.get("group-title", "") if hasattr(channel, "attrs") else "") or ""
         tvg_id = (channel.attrs.get("tvg-id", "") if hasattr(channel, "attrs") else "") or ""
@@ -1130,6 +1144,11 @@ def split_primary_backups(channels: list, max_backups: int = 0) -> tuple[list, l
     # upstream playlist happened to arrive in, so rebuilding a rebuilt playlist
     # produces the same names again instead of silently renumbering spares.
     for members in groups:
+        if len(members) == 1 and is_app_notice(members[0]):
+            # The notice has no feeds to fail over to; it stays exactly as the
+            # feed published it instead of being treated as a channel.
+            primary.append(members[0])
+            continue
         # Keep any existing "(Backup N)" number ahead of the quality ordering:
         # on a rebuild the spares already carry their tag (and renaming erased
         # their original quality tag), so quality alone would reorder and
@@ -1169,11 +1188,138 @@ def split_primary_backups(channels: list, max_backups: int = 0) -> tuple[list, l
     return primary, backups
 
 
+# --------------------------------------------------------------------------- #
+# One-channel categories
+# --------------------------------------------------------------------------- #
+# A shelf with a single channel is a dead end in a player: it spends a row of
+# the category rail on one stream, tells the viewer nothing about what is in it,
+# and hides that channel from the shelf it would be filed under anyway. The
+# inherited label that produced it was carrying no information - that is why
+# only one channel ever used it - so the lone channel moves onto the genre
+# shelf it belongs on, and a lone spare feed follows that shelf's own Backups
+# group so a backup never sits among primaries.
+#
+# Only a category with *exactly* one channel is folded, and only the labels
+# listed below. A new upstream one-off is left alone until somebody files it
+# here by hand: one line to review, instead of a silent guess that can move a
+# working channel to the wrong shelf.
+SINGLETON_FOLDS: dict[str, str] = {
+    "ambiance": "Lifestyle",
+    "mood + ambiance": "Lifestyle",
+    "relax": "Lifestyle",
+    "localnow: relaxation": "Lifestyle",
+    "la rioja": "Lifestyle",
+    "animals": "Documentary",
+    "environment": "Documentary",
+    "crime": "Documentary",
+    "history + docs": "Documentary",
+    "localnow: true crime": "Documentary",
+    "bowling": "Sports",
+    "card games": "Game Shows",
+    "gaming & tech": "Entertainment",
+    "eventuales": "Entertainment",
+    "featured": "Entertainment",
+    "online tv": "Entertainment",
+    "paranormal": "Entertainment",
+    "tv paranormal": "Entertainment",
+    "creators": "Entertainment",
+    "fast tubi": "Entertainment",
+    "tv shows": "Series",
+    "latin": "Movies",
+    "sci-fi": "Movies",
+    "westerns": "Classic TV",
+    "inspiration + faith": "Religious",
+    "religiosos": "Religious",
+    "int. otros": "International",
+    "int. áfrica": "International",
+    "en español": "International",
+    "spanish language": "International",
+    "pakistani": "International",
+    "au": "International",
+    "australia": "International",
+    "global tv": "News",
+    "tv celebrities": "Entertainment",
+    "asia": "International",
+    "melbourne": "Australia",
+    "sydney": "Australia",
+    "localnow: my city": "Local TV",
+    "aria web channels": "Music",
+    "democratic republic of the congo": "Africa",
+    "c. foral de navarra": "Europe",
+    "castilla y león": "Europe",
+    "backup": OTHER,
+}
+
+
+# Upstream labels are sometimes dressed in Unicode small capitals ("LᴏᴄᴀʟNᴏᴡ:
+# My City"); the fold table is plain lower case, so those letters are folded to
+# their ASCII form before the lookup instead of copying the decoration in.
+_SMALL_CAPS = str.maketrans({"ᴀ": "a", "ᴄ": "c", "ʟ": "l", "ɴ": "n",
+                             "ᴏ": "o", "ᴡ": "w"})
+
+
+def _fold_key(label: str) -> str:
+    return base_category(label).strip().casefold().translate(_SMALL_CAPS)
+
+
+def fold_singleton_groups(channels: list) -> list[tuple[str, str]]:
+    """Move every one-channel category's channel onto a shelf it fits (1.1.37).
+
+    Returns the (from, to) pairs that moved, for an audit and the tests. The
+    fold runs after the primary/backup split, so the channel's own name (and
+    any ``(Backup N)`` tag) is already final. Skips a curated category, ``Other``
+    itself and an entry the app is told to drop (the update notice): those are
+    not one-off upstream labels. A label with no entry in SINGLETON_FOLDS stays
+    put rather than being guessed at.
+    """
+    counts = category_counts(channels)
+    moved: list[tuple[str, str]] = []
+    for channel in channels:
+        group = channel.attrs.get("group-title", OTHER)
+        if counts.get(group) != 1:
+            continue
+        if group in CURATED_CATEGORIES or group == OTHER:
+            continue
+        if is_app_notice(channel):
+            continue
+        target = SINGLETON_FOLDS.get(_fold_key(group))
+        if not target:
+            continue
+        # A destination that is empty here (a US list has no "Australia" shelf,
+        # for example) would just be a new one-channel category, so the channel
+        # falls back to Other, the bucket in every playlist that can absorb it.
+        backup = is_backup_group(group)
+        fallback = backup_group(OTHER) if counts.get(backup_group(OTHER)) else OTHER
+        candidates = []
+        if backup:
+            if counts.get(backup_group(target)):
+                candidates.append(backup_group(target))
+            candidates.append(target)
+        else:
+            candidates.append(target)
+        candidates.append(fallback)
+        destination = next(
+            (item for item in candidates
+             if item != group and (counts.get(item) or item in (OTHER, backup_group(OTHER)))),
+            None,
+        )
+        if not destination:
+            continue
+        channel.category = destination
+        channel.attrs["group-title"] = destination
+        counts[group] -= 1
+        counts[destination] = counts.get(destination, 0) + 1
+        moved.append((group, destination))
+    return moved
+
+
 def build_main_order(channels: list, max_backups: int = 0) -> list:
     """Full curated ordering: category -> backups -> next category, long tail last."""
     assign_categories(channels)
     primary, backups = split_primary_backups(channels, max_backups=max_backups)
-    ordered = order_channels(primary + backups)
+    ordered = primary + backups
+    fold_singleton_groups(ordered)
+    ordered = order_channels(ordered)
     return ordered
 
 

@@ -1288,6 +1288,26 @@
     if (channel) openPlayer(channel);
   }
   /**
+   * 1.1.37: Surprise me. Picks from exactly what is on screen — the category,
+   * shelf or search the viewer is browsing — and skips the channel already
+   * playing and every spare feed, because a surprise should be a new channel
+   * that plays, not the same stream under another name.
+   */
+  function surpriseMe() {
+    let pool = available();
+    if (state.shelf)
+      pool = P.resolve(state.shelf === "favorites" ? favorites : recents, pool);
+    if (state.category) pool = pool.filter((c) => c.group === state.category);
+    if (state.query) pool = pool.filter((c) => channelSearch.matches(c, state.query));
+    const playing = current && !$("player").hidden ? P.keyFor(current) : "";
+    const pick = S.surpriseChannel(pool, playing);
+    if (!pick) {
+      toast("Nothing else on this shelf to surprise you with — try another category.");
+      return;
+    }
+    openPlayer(pick);
+  }
+  /**
    * Open the channel named by `?channel=` once the library is in memory.
    * A shared link is a normal page load with one extra query parameter; an
    * unknown key is reported instead of silently landing on the channel list.
@@ -1384,6 +1404,7 @@
       renderChannels();
     }, 150);
   });
+  $("surprise-button").onclick = surpriseMe;
   $("channel-sort").onchange = (event) => {
     if (!state.category && !state.shelf && !state.query)
       state.sort = event.target.value;
