@@ -71,10 +71,6 @@
     <display-name>aTV (Backup 1)</display-name>
     <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/atv-tr.png" />
   </channel>
-  <channel id="ATVAlanya.tr@SD">
-    <display-name>ATV Alanya (1080p)</display-name>
-    <icon src="https://i.imgur.com/bUwarR0.png" />
-  </channel>
   <channel id="BenguturkTV.tr@SD">
     <display-name>Benguturk TV</display-name>
     <icon src="https://i.imgur.com/p3ON1oX.png" />
@@ -98,6 +94,10 @@
   <channel id="DimTV.tr@SD">
     <display-name>Dim TV</display-name>
     <icon src="https://i.imgur.com/X4QFDhk.png" />
+  </channel>
+  <channel id="ElsharqTV.tr@SD">
+    <display-name>Elsharq TV (1080p) [Not 24/7]</display-name>
+    <icon src="https://i.imgur.com/8vmfZb5.png" />
   </channel>
   <channel id="ERTV.tr@SD">
     <display-name>ERTV (1080p) [Geo-blocked]</display-name>
@@ -311,6 +311,12 @@
     <display-name>TV 42 (1080p)</display-name>
     <icon src="https://www.tv42.com.tr/logo.png" />
   </channel>
+  <channel id="TVDen.tr@SD">
+    <display-name>TV Den (576p) [Not 24/7]</display-name>
+    <display-name>DE - n-tv</display-name>
+    <display-name>n-tv.de</display-name>
+    <icon src="https://iptv-epg.org/images/rRn7nBKNYgQZD9IpmM2BkDxiFVZJAE3omnffIgHK6a-C6IH36oPTBe8RmG1j1k5izRlIIuGDiGoXVZVb9Isiltw_4OZ0Wl3MX8sZTszG" />
+  </channel>
   <channel id="premiumtv.turkey.tv8">
     <display-name>TV8</display-name>
     <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/tv-8-tr.png" />
@@ -350,6 +356,10 @@
   <channel id="ArasTV.tr@SD">
     <display-name>Aras TV (576p) [Not 24/7]</display-name>
     <icon src="https://i.imgur.com/JsDCyWG.png" />
+  </channel>
+  <channel id="ATVAlanya.tr@SD">
+    <display-name>ATV Alanya (1080p)</display-name>
+    <icon src="https://i.imgur.com/bUwarR0.png" />
   </channel>
   <channel id="ATVAvrupa.tr@SD">
     <display-name>ATV Avrupa (576p)</display-name>
@@ -456,12 +466,6 @@
   <channel id="TV52.tr@SD">
     <display-name>TV 52 (720p) [Not 24/7]</display-name>
     <icon src="https://i.imgur.com/k4R5CzO.png" />
-  </channel>
-  <channel id="TVDen.tr@SD">
-    <display-name>TV Den (576p) [Not 24/7]</display-name>
-    <display-name>DE - n-tv</display-name>
-    <display-name>n-tv.de</display-name>
-    <icon src="https://iptv-epg.org/images/rRn7nBKNYgQZD9IpmM2BkDxiFVZJAE3omnffIgHK6a-C6IH36oPTBe8RmG1j1k5izRlIIuGDiGoXVZVb9Isiltw_4OZ0Wl3MX8sZTszG" />
   </channel>
   <channel id="AHaber.tr@SD">
     <display-name>A Haber (1080p)</display-name>
@@ -719,26 +723,12 @@
     <display-name>Grand Cinema</display-name>
     <icon src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/grand-cinema.png" />
   </channel>
-  <programme start="20261205170000 +0000" stop="20261205190000 +0000" channel="ASpor.tr@SD">
-    <title>Yaşasın Hafta Sonu</title>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261205200000 +0000" stop="20261205230000 +0000" channel="ASpor.tr@SD">
+    <title>Takım Oyunu</title>
+    <live />
   </programme>
-  <programme start="20261205190000 +0000" stop="20261205200000 +0000" channel="ASpor.tr@SD">
-    <title>Panorama</title>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261205200000 +0000" stop="20261206000000 +0000" channel="ASpor.tr@SD">
-    <title>Maç Günü</title>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261205230000 +0000" stop="20261206000000 +0000" channel="ASpor.tr@SD">
+    <title>Takım Oyunu</title>
   </programme>
   <programme start="20261206000000 +0000" stop="20261206004500 +0000" channel="ASpor.tr@SD">
     <title>Skorbord</title>
@@ -873,21 +863,25 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261207010000 +0000" stop="20261208000000 +0000" channel="ASpor.tr@SD">
+  <programme start="20261207010000 +0000" stop="20261207033000 +0000" channel="ASpor.tr@SD">
     <title>Uluslar Ligi Özel: Kura Çekimi</title>
     <date>20261207</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261205160000 +0000" stop="20261205180000 +0000" channel="FBTV.tr@SD">
-    <title>Maç Havası</title>
+  <programme start="20261207033000 +0000" stop="20261208000000 +0000" channel="ASpor.tr@SD">
+    <title>Takım Oyunu</title>
+    <date>20261207</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261205180000 +0000" stop="20261205193000 +0000" channel="FBTV.tr@SD">
-    <title>Maçın Ardından</title>
+  <programme start="20261208000000 +0000" stop="20261208020000 +0000" channel="ASpor.tr@SD">
+    <title>Artı Futbol</title>
   </programme>
-  <programme start="20261205193000 +0000" stop="20261205200000 +0000" channel="FBTV.tr@SD">
-    <title>Gece Haberi</title>
+  <programme start="20261208020000 +0000" stop="20261208030000 +0000" channel="ASpor.tr@SD">
+    <title>Bir Zamanlar Futbol</title>
   </programme>
   <programme start="20261205200000 +0000" stop="20261205213000 +0000" channel="FBTV.tr@SD">
     <title>Maçın Ardından</title>
@@ -1069,50 +1063,17 @@
   <programme start="20261207233000 +0000" stop="20261208003000 +0000" channel="FBTV.tr@SD">
     <title>Sonsuz Sadakat</title>
   </programme>
-  <programme start="20261205173000 +0000" stop="20261205174500 +0000" channel="CartoonNetwork.tr@SD">
-    <title>Adventure Time: Yan Görevler</title>
+  <programme start="20261208003000 +0000" stop="20261208010000 +0000" channel="FBTV.tr@SD">
+    <title>Euroleague Panorama</title>
   </programme>
-  <programme start="20261205174500 +0000" stop="20261205180000 +0000" channel="CartoonNetwork.tr@SD">
-    <title>Adventure Time: Yan Görevler</title>
+  <programme start="20261208010000 +0000" stop="20261208011500 +0000" channel="FBTV.tr@SD">
+    <title>Gece Haberi</title>
   </programme>
-  <programme start="20261205180000 +0000" stop="20261205181500 +0000" channel="CartoonNetwork.tr@SD">
-    <title>Sürekli Dizi: Kayıp Kasetler</title>
+  <programme start="20261208011500 +0000" stop="20261208024500 +0000" channel="FBTV.tr@SD">
+    <title>Basketbol: Kadınlar Süper Ligi</title>
   </programme>
-  <programme start="20261205181500 +0000" stop="20261205183000 +0000" channel="CartoonNetwork.tr@SD">
-    <title>Sürekli Dizi: Kayıp Kasetler</title>
-  </programme>
-  <programme start="20261205183000 +0000" stop="20261205184500 +0000" channel="CartoonNetwork.tr@SD">
-    <title>Sürekli Dizi: Kayıp Kasetler</title>
-  </programme>
-  <programme start="20261205184500 +0000" stop="20261205190000 +0000" channel="CartoonNetwork.tr@SD">
-    <title>Sürekli Dizi: Kayıp Kasetler</title>
-  </programme>
-  <programme start="20261205190000 +0000" stop="20261205191500 +0000" channel="CartoonNetwork.tr@SD">
-    <title>Teen Titans Go!</title>
-  </programme>
-  <programme start="20261205191500 +0000" stop="20261205192500 +0000" channel="CartoonNetwork.tr@SD">
-    <title>Teen Titans Go!</title>
-  </programme>
-  <programme start="20261205192500 +0000" stop="20261205193500 +0000" channel="CartoonNetwork.tr@SD">
-    <title>Teen Titans Go!</title>
-  </programme>
-  <programme start="20261205193500 +0000" stop="20261205194500 +0000" channel="CartoonNetwork.tr@SD">
-    <title>Teen Titans Go!</title>
-  </programme>
-  <programme start="20261205194500 +0000" stop="20261205195000 +0000" channel="CartoonNetwork.tr@SD">
-    <title>Teen Titans Go!</title>
-  </programme>
-  <programme start="20261205195000 +0000" stop="20261205200500 +0000" channel="CartoonNetwork.tr@SD">
-    <title>Adventure Time: Yan Görevler</title>
-  </programme>
-  <programme start="20261205200500 +0000" stop="20261205202000 +0000" channel="CartoonNetwork.tr@SD">
-    <title>Adventure Time: Yan Görevler</title>
-  </programme>
-  <programme start="20261205202000 +0000" stop="20261205203000 +0000" channel="CartoonNetwork.tr@SD">
-    <title>Adventure Time: Yan Görevler</title>
-  </programme>
-  <programme start="20261205203000 +0000" stop="20261205204500 +0000" channel="CartoonNetwork.tr@SD">
-    <title>Adventure Time: Yan Görevler</title>
+  <programme start="20261208024500 +0000" stop="20261208034500 +0000" channel="FBTV.tr@SD">
+    <title>Haftanın Karması</title>
   </programme>
   <programme start="20261205204500 +0000" stop="20261205205500 +0000" channel="CartoonNetwork.tr@SD">
     <title>Gumball'ın Muhteşem Tuhaf...</title>
@@ -1846,45 +1807,50 @@
   <programme start="20261207234000 +0000" stop="20261207235000 +0000" channel="CartoonNetwork.tr@SD">
     <title>Ben 10</title>
   </programme>
-  <programme start="20261205150000 +0000" stop="20261205180000 +0000" channel="EuroD.tr@SD">
-    <title>Magazin D Cumartesi</title>
-    <desc>Hafta boyunca magazin gündeminde öne çıkan olaylar, ünlü isimlerin hayatlarına dair özel detaylar ve çok konuşulan gelişmeler bu programda bir araya geliyor. Özel röportajlar, kamera arkası görüntüler, etkinliklerden renkli anlar ve kulis bilgileriyle magazin dünyasının nabzı tutuluyor. Eğlenceli sunumu ve güncel içeriğiyle Magazin D Cumartesi, izleyicilere hafta sonuna keyifli bir başlangıç sunuy</desc>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261207235000 +0000" stop="20261208000500 +0000" channel="CartoonNetwork.tr@SD">
+    <title>Ben 10</title>
   </programme>
-  <programme start="20261205180000 +0000" stop="20261205190000 +0000" channel="EuroD.tr@SD">
-    <title>Arda'nın Mutfağı</title>
-    <desc>Arda'nın Mutfağı, Kanal D'de ünlü şef Arda Türkmen'in sunumuyla izleyicilere mutfak keyfi yaşatan bir programdır. Her bölümde pratik tarifler, lezzet sırları ve farklı kültürlerden ilham alan yemekler hazırlanır. Arda Türkmen, izleyicilere yemek yapmanın püf noktalarını gösterirken, sunum teknikleri ve malzeme seçimleri hakkında ipuçları verir. Program, mutfakta hem eğlenceli hem de öğretici bir d</desc>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261208000500 +0000" stop="20261208001500 +0000" channel="CartoonNetwork.tr@SD">
+    <title>Kral Şakir</title>
   </programme>
-  <programme start="20261205190000 +0000" stop="20261205205000 +0000" channel="EuroD.tr@SD">
-    <title>Susuz Yaz</title>
-    <desc>Yağmurun uğramadığı, toprağın giderek kuruduğu bir köyde su, yalnızca bir ihtiyaç değil, aynı zamanda güç ve hâkimiyet meselesi hâline gelir. Su kaynakları üzerindeki anlaşmazlıklar, komşuluk ilişkilerini ve aile bağlarını sarsarken insanlar kendi çıkarları uğruna zorlu kararlarla yüzleşir. Hırs, adalet, vicdan ve yaşam mücadelesinin iç içe geçtiği bu hikâye, insanın doğayla ve diğer insanlarla ku</desc>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261208001500 +0000" stop="20261208003000 +0000" channel="CartoonNetwork.tr@SD">
+    <title>Kral Şakir</title>
   </programme>
-  <programme start="20261205205000 +0000" stop="20261205231500 +0000" channel="EuroD.tr@SD">
-    <title>Uzak Şehir</title>
-    <desc>Uzak Şehir, geçmişlerinden kaçan ama ondan kurtulamayan insanların yeni bir yerde kurmaya çalıştıkları hayatları merkezine alıyor. Bu küçük şehirde yolları kesişen karakterler, kendi sırları, pişmanlıkları ve hayalleriyle yüzleşmek zorunda kalıyor. Aşk, ihanet, dostluk ve affetme temaları etrafında şekillenen hikâye; insanın yeniden başlama cesaretini ve kaderle mücadelesini etkileyici bir dille a</desc>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261208003000 +0000" stop="20261208004000 +0000" channel="CartoonNetwork.tr@SD">
+    <title>Kral Şakir</title>
   </programme>
-  <programme start="20261205231500 +0000" stop="20261206000000 +0000" channel="EuroD.tr@SD">
-    <title>Sıcak Gelişme</title>
-    <desc>Gün boyunca yaşanan önemli olayları ve son dakika gelişmelerini hızlı ve güvenilir şekilde izleyiciye aktaran bir haber bültenidir. Siyaset, ekonomi, dünya gündemi ve toplumsal olaylar gibi farklı alanlardaki gelişmeler sade ve anlaşılır bir dille sunulur. Dinamik yapısı sayesinde izleyiciyi güncel tutmayı hedefler. Kısa sürede en önemli başlıkları öne çıkararak bilgilendirici ve akıcı bir haber d</desc>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261208004000 +0000" stop="20261208005500 +0000" channel="CartoonNetwork.tr@SD">
+    <title>Kral Şakir</title>
+  </programme>
+  <programme start="20261208005500 +0000" stop="20261208010500 +0000" channel="CartoonNetwork.tr@SD">
+    <title>Kral Şakir</title>
+  </programme>
+  <programme start="20261208010500 +0000" stop="20261208012000 +0000" channel="CartoonNetwork.tr@SD">
+    <title>Kral Şakir</title>
+  </programme>
+  <programme start="20261208012000 +0000" stop="20261208013000 +0000" channel="CartoonNetwork.tr@SD">
+    <title>Kral Şakir</title>
+  </programme>
+  <programme start="20261208013000 +0000" stop="20261208014500 +0000" channel="CartoonNetwork.tr@SD">
+    <title>Kral Şakir</title>
+  </programme>
+  <programme start="20261208014500 +0000" stop="20261208015500 +0000" channel="CartoonNetwork.tr@SD">
+    <title>Kral Şakir</title>
+  </programme>
+  <programme start="20261208015500 +0000" stop="20261208021000 +0000" channel="CartoonNetwork.tr@SD">
+    <title>Kral Şakir</title>
+  </programme>
+  <programme start="20261208021000 +0000" stop="20261208022000 +0000" channel="CartoonNetwork.tr@SD">
+    <title>Kral Şakir</title>
+  </programme>
+  <programme start="20261208022000 +0000" stop="20261208023500 +0000" channel="CartoonNetwork.tr@SD">
+    <title>Kral Şakir</title>
+  </programme>
+  <programme start="20261208023500 +0000" stop="20261208024500 +0000" channel="CartoonNetwork.tr@SD">
+    <title>Kral Şakir</title>
+  </programme>
+  <programme start="20261208024500 +0000" stop="20261208030000 +0000" channel="CartoonNetwork.tr@SD">
+    <title>Kral Şakir</title>
   </programme>
   <programme start="20261206000000 +0000" stop="20261206010000 +0000" channel="EuroD.tr@SD">
     <title>Kanal D Haber Hafta Sonu</title>
@@ -2070,23 +2036,18 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261205160000 +0000" stop="20261205190000 +0000" channel="premiumtv.turkey.show_max">
-    <title>ShowMax</title>
-    <date>20261205</date>
+  <programme start="20261208000000 +0000" stop="20261208010000 +0000" channel="EuroD.tr@SD">
+    <title>Kanal D Ana Haber</title>
+    <desc>Kanal D Ana Haber Türkiye ve dünyada gün içinde yaşanan gelişmeleri kapsamlı bir bakışla izleyiciye sunuyor. Siyaset ekonomi toplum ve gündeme dair öne çıkan başlıklar güncel bilgilerle ekrana taşınıyor. Son dakika haberleri, özel dosyalar ve sahadan aktarılan gelişmelerle olayların perde arkası ele alınıyor. Güvenilir habercilik anlayışıyla hazırlanan bülten, yaşanan olayların nedenlerini ve olas</desc>
+    <date>20261208</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261205190000 +0000" stop="20261205220000 +0000" channel="premiumtv.turkey.show_max">
-    <title>ShowMax</title>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261205220000 +0000" stop="20261206010000 +0000" channel="premiumtv.turkey.show_max">
-    <title>ShowMax</title>
-    <date>20261205</date>
+  <programme start="20261208010000 +0000" stop="20261208053000 +0000" channel="EuroD.tr@SD">
+    <title>Uzak Şehir</title>
+    <desc>Uzak Şehir, geçmişlerinden kaçan ama ondan kurtulamayan insanların yeni bir yerde kurmaya çalıştıkları hayatları merkezine alıyor. Bu küçük şehirde yolları kesişen karakterler, kendi sırları, pişmanlıkları ve hayalleriyle yüzleşmek zorunda kalıyor. Aşk, ihanet, dostluk ve affetme temaları etrafında şekillenen hikâye; insanın yeniden başlama cesaretini ve kaderle mücadelesini etkileyici bir dille a</desc>
+    <date>20261208</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
@@ -2154,41 +2115,44 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261207070000 +0000" stop="20261208000000 +0000" channel="premiumtv.turkey.show_max">
+  <programme start="20261207070000 +0000" stop="20261207130000 +0000" channel="premiumtv.turkey.show_max">
     <title>ShowMax</title>
     <date>20261207</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261205173000 +0000" stop="20261205200000 +0000" channel="ShowTurk.tr@SD">
-    <title>Kızılcık Şerbeti</title>
-    <desc>İyi eğitimli, realist ve modern bir kadın olan Kıvılcım, eşinden boşandıktan sonra iki kızını kendi değerleriyle, güçlü ve bağımsız bireyler olarak yetiştirmeye çalışır. Küçük kızı Çimen liseye devam ederken, büyük kızı Doğa üniversitenin ilk yılında ani bir kararla evlenir. Kıvılcım için asıl kırılma noktası, kızının kocasının ailesiyle tanıştığında başlar. Çünkü bu aile, onun yaşam tarzından, ha</desc>
-    <date>20261205</date>
+  <programme start="20261207130000 +0000" stop="20261207160000 +0000" channel="premiumtv.turkey.show_max">
+    <title>ShowMax</title>
+    <date>20261207</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261205200000 +0000" stop="20261205212500 +0000" channel="ShowTurk.tr@SD">
-    <title>Ekonomi Dünyası</title>
-    <desc>12 yıldır her sektörden küçük ve orta ölçekli firmaları konuk eden Ekonomi Dünyası, yeni yayın döneminde de sektörlerin sesini duyurmaya devam ediyor. Yapımcılığını Hakan Şancı ve Sekiz Medya Grup'un üstlendiği program, iş dünyası ve STK'ların nabzını tutuyor. Değişik sektörlerden farklı konu ve konukları her hafta sonu izleyiciyle buluşturuyor. (Senderinfo).</desc>
-    <date>20261205</date>
+  <programme start="20261207160000 +0000" stop="20261207190000 +0000" channel="premiumtv.turkey.show_max">
+    <title>ShowMax</title>
+    <date>20261207</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261205212500 +0000" stop="20261205230000 +0000" channel="ShowTurk.tr@SD">
-    <title>Show Ana Haber</title>
-    <desc>Show Ana Haber, günün öne çıkan gelişmelerini ve kamuoyunu ilgilendiren önemli olayları izleyiciyle buluşturan kapsamlı ana haber programıdır. Siyaset, ekonomi, toplumsal olaylar ve güncel gelişmeler detaylı ve sade bir anlatımla ele alınır. Tarafsız ve güvenilir habercilik anlayışıyla hazırlanan program, izleyicinin gündemi doğru, kapsamlı ve bütüncül bir bakış açısıyla takip etmesine katkı sağla</desc>
-    <date>20261205</date>
+  <programme start="20261207190000 +0000" stop="20261207220000 +0000" channel="premiumtv.turkey.show_max">
+    <title>ShowMax</title>
+    <date>20261207</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261205230000 +0000" stop="20261206024500 +0000" channel="ShowTurk.tr@SD">
-    <title>Güldür Güldür Show</title>
-    <desc>Güldür Güldür Show, efsane kadrosu ve kendine özgü mizah anlayışıyla izleyicilere kahkaha dolu bir eğlence deneyimi sunuyor. Gündelik yaşamın içinden alınan komik olaylar, sürpriz skeçler ve unutulmaz karakterler her bölümde ekrana geliyor. Hem güldüren hem de düşündüren sahneleriyle program, her yaştan izleyiciye hitap ederken ailece keyifle izlenebilecek bir atmosfer yaratıyor. Güldür Güldür Sho</desc>
-    <date>20261205</date>
+  <programme start="20261207220000 +0000" stop="20261208010000 +0000" channel="premiumtv.turkey.show_max">
+    <title>ShowMax</title>
+    <date>20261207</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261208010000 +0000" stop="20261208040000 +0000" channel="premiumtv.turkey.show_max">
+    <title>ShowMax</title>
+    <date>20261208</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
@@ -2361,77 +2325,22 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261205172500 +0000" stop="20261205185000 +0000" channel="ShowTV.tr@SD">
-    <title>Roztańczony buntownik</title>
-    <desc>Scott Hastings (Paul Mercurio) jest wybitnym tancerzem. Jego postawa budzi jednak kontrowersje – otóż zdolny młody człowiek postanawia uwspółcześnić tańce towarzyskie. Chciałby do ustalonych od zawsze układów wprowadzić elementy improwizacji oraz własne kroki i figury. Jurorzy konkursów stanowczo sprzeciwiają się takiemu postępowaniu. Partnerka Scotta postanawia zakończyć współpracę z nim, aby prz</desc>
-    <date>20261205</date>
+  <programme start="20261208004500 +0000" stop="20261208031500 +0000" channel="ShowTurk.tr@SD">
+    <title>Öldür Beni Sevgilim</title>
+    <desc>Evlilikleri rutin hale gelen bir çiftin ilişkilerini canlandırma çabasıyla başlayan olayları anlatır. Ancak iyi niyetle atılan adımlar, yanlış anlaşılmalar ve artan kıskançlık nedeniyle giderek kontrolden çıkan komik durumlara dönüşür. Çift, hem birbirlerini hem de ilişkilerinin sınırlarını yeniden keşfetmek zorunda kalır. Film, romantik komedi ve kaotik olayları bir araya getirerek evlilik dinami</desc>
+    <date>20261208</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261205185000 +0000" stop="20261205191500 +0000" channel="ShowTV.tr@SD">
-    <title>Sekret kodu Mojżesza</title>
-    <desc>Twórcy zagłębiają tajemnice starożytnych zwojów Mojżesza. Eksperci i historycy analizują kodowane informacje ukryte w tekstach biblijnych. Spoglądają na cywilizacje Bliskiego Wschodu z nowej perspektywy. Wykorzystując zaawansowaną technologię, odkrywają związki między wydarzeniami biblijnymi a odkryciami współczesnej archeologii. R.: James Twyman. USA, 2009, film dokumentalny</desc>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261205170000 +0000" stop="20261205210000 +0000" channel="ShowTV.tr@SD">
+    <title>Güldür Güldür Show</title>
   </programme>
-  <programme start="20261205191500 +0000" stop="20261205195500 +0000" channel="ShowTV.tr@SD">
-    <title>Śniegi Kilimandżaro</title>
-    <desc>Amerykański pisarz Harry Street (Gregory Peck) jest poszukiwaczem przygód i żywą legendą. Podczas safari w Kenii zostaje ciężko ranny. Poważne obrażenia i zakażenie rany wskazują na to, że mężczyzna raczej nie przeżyje wypadku. Leżąc w obozie u stóp Kilimandżaro, autor przeprowadza bilans swojego burzliwego życia, które ocenia jako porażkę. Mimo, że odniósł sukces literacki i przeżył wiele przygód</desc>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261205211500 +0000" stop="20261205224500 +0000" channel="ShowTV.tr@SD">
+    <title>Ajan Recon</title>
   </programme>
-  <programme start="20261205195500 +0000" stop="20261205213000 +0000" channel="ShowTV.tr@SD">
-    <title>Kasia Ballou</title>
-    <desc>Kasia Ballou (Jane Fonda) zatrudnia byłego rewolwerowca, Kida Shelleena (Lee Marvin), by ochraniał jej ojca. Mężczyzna okazuje się alkoholikiem, cieniem dawnego Kida. Nasłany morderca, Tim Strawn (Lee Marvin), zabija ojca dziewczyny. Wówczas Kid, chcąc pomścić jego śmierć, z powrotem zmienia się w rewolwerowca, jakim niegdyś był. Tymczasem Kasia organizuje bandę, by dopaść mocodawców mordercy. Nal</desc>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261205213000 +0000" stop="20261205214000 +0000" channel="ShowTV.tr@SD">
-    <title>Ben Hur</title>
-    <desc>W 30 roku naszej ery przyjeżdża do Judei trybun Messala (Stephen Boyd) w celu objęcia dowództwa nad rzymskimi legionami. Nieoczekiwanie spotyka przyjaciela z lat dziecinnych – dumnego żydowskiego księcia Ben Hura (Charlton Heston). Przybysz bardzo życzliwie zostaje przyjęty przez jego rodzinę, a książę ofiarowuje mu wspaniałego wierzchowca. Nie chcąc pozostać dłużnym, Messala obiecuje pozyskać dla</desc>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261205214000 +0000" stop="20261205222500 +0000" channel="ShowTV.tr@SD">
-    <title>Dzieci Diuny ┊ 1</title>
-    <desc>Paul Atryda (Alec Newman) od dwunastu lat sprawuje rządy jako cesarz. Liczne wojny i trudne decyzje przysporzyły mu wielu wrogów wśród nacji zamieszkujących Diunę. Zdolność widzenia przyszłości pozwala mu jednak sprawować władzę niezależnie od działań przeciwników. Nadchodzi jednak większe zagrożenie ze strony spiskujących. W niebezpieczeństwie są dzieci cesarza, które mają go zastąpić, gdy nadejd</desc>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261205222500 +0000" stop="20261205230000 +0000" channel="ShowTV.tr@SD">
-    <title>Everest 1 ┊ 20</title>
-    <desc>Młoda kobieta desperacko pragnie zdobyć sympatię i uznanie swojego ojca. Wyrusza na pełną niebezpieczeństw wyprawę, której celem jest zdobycie najwyższego szczytu świata. A.: Shamata Anchan, Sahil Salathia, Rohan Gandotra, Mohan Kapur, Milind Gunaji. Indie, 2014, serial katastroficzny</desc>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261205230000 +0000" stop="20261205233000 +0000" channel="ShowTV.tr@SD">
-    <title>Everest 1 ┊ 21</title>
-    <desc>Młoda kobieta desperacko pragnie zdobyć sympatię i uznanie swojego ojca. Wyrusza na pełną niebezpieczeństw wyprawę, której celem jest zdobycie najwyższego szczytu świata. A.: Shamata Anchan, Sahil Salathia, Rohan Gandotra, Mohan Kapur, Milind Gunaji. Indie, 2014, serial katastroficzny</desc>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261205233000 +0000" stop="20261206014000 +0000" channel="ShowTV.tr@SD">
-    <title>Ben Hur</title>
-    <desc>W 30 roku naszej ery przyjeżdża do Judei trybun Messala (Stephen Boyd) w celu objęcia dowództwa nad rzymskimi legionami. Nieoczekiwanie spotyka przyjaciela z lat dziecinnych – dumnego żydowskiego księcia Ben Hura (Charlton Heston). Przybysz bardzo życzliwie zostaje przyjęty przez jego rodzinę, a książę ofiarowuje mu wspaniałego wierzchowca. Nie chcąc pozostać dłużnym, Messala obiecuje pozyskać dla</desc>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261205224500 +0000" stop="20261206010000 +0000" channel="ShowTV.tr@SD">
+    <title>Kızılcık Şerbeti</title>
   </programme>
   <programme start="20261206014000 +0000" stop="20261206040000 +0000" channel="ShowTV.tr@SD">
     <title>Gdzie serce twoje</title>
@@ -2593,7 +2502,7 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261207010000 +0000" stop="20261208000000 +0000" channel="ShowTV.tr@SD">
+  <programme start="20261207010000 +0000" stop="20261207032500 +0000" channel="ShowTV.tr@SD">
     <title>Śniadanie u Tiffany'ego</title>
     <desc>Czarująca Holly Golightly (Audrey Hepburn) przyjeżdża z prowincji do Nowego Jorku z myślą o zrobieniu wielkiej kariery. Dziewczyna prowadzi nieco ekscentryczny tryb życia, jest zwariowana i nierozważna. Jej złym nawykiem jest zapominanie kluczy od frontowych drzwi domu, w którym mieszka. Najbardziej cierpi na tym sąsiad, budzony przez roztargnioną dziewczynę bez względu na porę. Pewnego wieczoru H</desc>
     <date>20261207</date>
@@ -2601,14 +2510,16 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261205170000 +0000" stop="20261205180000 +0000" channel="Tele1.tr@SD">
-    <title>Başrol</title>
+  <programme start="20261207032500 +0000" stop="20261208000000 +0000" channel="ShowTV.tr@SD">
+    <title>Easy Rider</title>
+    <desc>USA, lata 60. XX wieku. Wyatt (Peter Fonda) i Billy (Dennis Hopper) sprzedają w USA przemycone z Meksyku narkotyki. Za zarobione pieniądze wybierają się na motorach w podróż z Kalifornii do Nowego Orleanu. Trafiają do miasteczka w Teksasie, gdzie dołączają do ulicznej parady. Zostają aresztowani za udział w niej bez zezwolenia. W więzieniu poznają nadużywającego alkoholu adwokata George'a Hansona</desc>
+    <date>20261207</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261205180000 +0000" stop="20261205190000 +0000" channel="Tele1.tr@SD">
-    <title>Asla Vazgeçmem</title>
-  </programme>
-  <programme start="20261205190000 +0000" stop="20261205200000 +0000" channel="Tele1.tr@SD">
-    <title>Asla Vazgeçmem</title>
+  <programme start="20261208001500 +0000" stop="20261208030000 +0000" channel="ShowTV.tr@SD">
+    <title>Bahar</title>
   </programme>
   <programme start="20261205200000 +0000" stop="20261205210000 +0000" channel="Tele1.tr@SD">
     <title>Asla Vazgeçmem</title>
@@ -2784,40 +2695,17 @@
   <programme start="20261207230000 +0000" stop="20261208000000 +0000" channel="Tele1.tr@SD">
     <title>Yağmur Zamanı</title>
   </programme>
-  <programme start="20261205164500 +0000" stop="20261205180000 +0000" channel="premiumtv.turkey.teve2">
-    <title>Rehber</title>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261208000000 +0000" stop="20261208003000 +0000" channel="Tele1.tr@SD">
+    <title>Senin Şehrin</title>
   </programme>
-  <programme start="20261205180000 +0000" stop="20261205191500 +0000" channel="premiumtv.turkey.teve2">
-    <title>Çok Gezenti</title>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261208003000 +0000" stop="20261208010000 +0000" channel="Tele1.tr@SD">
+    <title>Yılanların Öcü</title>
   </programme>
-  <programme start="20261205191500 +0000" stop="20261205203000 +0000" channel="premiumtv.turkey.teve2">
-    <title>Mutfağım</title>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261208010000 +0000" stop="20261208020000 +0000" channel="Tele1.tr@SD">
+    <title>Yılanların Öcü</title>
   </programme>
-  <programme start="20261205203000 +0000" stop="20261205230000 +0000" channel="premiumtv.turkey.teve2">
-    <title>Çocuklar Duymasın</title>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261205230000 +0000" stop="20261206010000 +0000" channel="premiumtv.turkey.teve2">
-    <title>Akasya Durağı</title>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261208020000 +0000" stop="20261208030000 +0000" channel="Tele1.tr@SD">
+    <title>Asla Vazgeçmem</title>
   </programme>
   <programme start="20261206010000 +0000" stop="20261206043000 +0000" channel="premiumtv.turkey.teve2">
     <title>Ben Bilmem Eşim Bilir</title>
@@ -2917,33 +2805,31 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261207010000 +0000" stop="20261208000000 +0000" channel="premiumtv.turkey.teve2">
+  <programme start="20261207010000 +0000" stop="20261207043000 +0000" channel="premiumtv.turkey.teve2">
     <title>Ben Bilmem Eşim Bilir</title>
     <date>20261207</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261205162500 +0000" stop="20261205221000 +0000" channel="TRT1.tr@HD">
-    <title>Dizi</title>
-    <date>20261205</date>
+  <programme start="20261207043000 +0000" stop="20261208000000 +0000" channel="premiumtv.turkey.teve2">
+    <title>Kanıt</title>
+    <date>20261207</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261205221000 +0000" stop="20261205225000 +0000" channel="TRT1.tr@HD">
-    <title>Dizi</title>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261205170000 +0000" stop="20261205211500 +0000" channel="TRT1.tr@HD">
+    <title>Gönül Dağı</title>
   </programme>
-  <programme start="20261205225000 +0000" stop="20261206000000 +0000" channel="TRT1.tr@HD">
-    <title>Turgay Başyayla ile Lezzetli Tavsiye</title>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261205211500 +0000" stop="20261205223000 +0000" channel="TRT1.tr@HD">
+    <title>Pelin Çift İle Gündem Ötesi</title>
+  </programme>
+  <programme start="20261205223000 +0000" stop="20261205224500 +0000" channel="TRT1.tr@HD">
+    <title>Pelin Çift İle Gündem Ötesi Artı</title>
+  </programme>
+  <programme start="20261205224500 +0000" stop="20261205235500 +0000" channel="TRT1.tr@HD">
+    <title>Gabbeh</title>
   </programme>
   <programme start="20261206000000 +0000" stop="20261206010000 +0000" channel="TRT1.tr@HD">
     <title>Ana Haber</title>
@@ -3043,61 +2929,20 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261205170000 +0000" stop="20261205180000 +0000" channel="TRT2.tr@SD">
-    <title>İpek'çe Sohbetler</title>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261208002500 +0000" stop="20261208022000 +0000" channel="TRT1.tr@HD">
+    <title>Masumlar Apartmanı</title>
   </programme>
-  <programme start="20261205180000 +0000" stop="20261205194500 +0000" channel="TRT2.tr@SD">
-    <title>Viyana Filarmoni Orkestrası: Stravinsky and Shostakovich</title>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261208022000 +0000" stop="20261208030500 +0000" channel="TRT1.tr@HD">
+    <title>Hayallerinin Peşinde</title>
   </programme>
-  <programme start="20261205194500 +0000" stop="20261205200000 +0000" channel="TRT2.tr@SD">
-    <title>Sûret</title>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261205201500 +0000" stop="20261205221500 +0000" channel="TRT2.tr@SD">
+    <title>Viyana Filarmoni Orkestrası: Japonya'da Yıl Dönümü Konseri</title>
   </programme>
-  <programme start="20261205200000 +0000" stop="20261205214500 +0000" channel="TRT2.tr@SD">
-    <title>Gizli Bahçe</title>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261205221500 +0000" stop="20261206000000 +0000" channel="TRT2.tr@SD">
+    <title>Hind Rajab'ın Sesi</title>
   </programme>
-  <programme start="20261205214500 +0000" stop="20261205224500 +0000" channel="TRT2.tr@SD">
-    <title>Sinema +</title>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261205224500 +0000" stop="20261205231500 +0000" channel="TRT2.tr@SD">
+  <programme start="20261206000000 +0000" stop="20261206003000 +0000" channel="TRT2.tr@SD">
     <title>Adagio</title>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261205231500 +0000" stop="20261205234500 +0000" channel="TRT2.tr@SD">
-    <title>Sokak Sanatları</title>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261205234500 +0000" stop="20261206003000 +0000" channel="TRT2.tr@SD">
-    <title>Başyapıtın İzinde</title>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
   </programme>
   <programme start="20261206003000 +0000" stop="20261206023000 +0000" channel="TRT2.tr@SD">
     <title>Viyana Filarmoni Orkestrası: Japonya'da Yıl Dönümü Konseri</title>
@@ -3113,132 +2958,209 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261206041500 +0000" stop="20261207000000 +0000" channel="TRT2.tr@SD">
+  <programme start="20261206041500 +0000" stop="20261206061500 +0000" channel="TRT2.tr@SD">
     <title>Viyana Filarmoni Orkestrası: Japonya'da Yıl Dönümü Konseri</title>
     <date>20261206</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261207001500 +0000" stop="20261207011500 +0000" channel="TRT2.tr@SD">
-    <title>Portre</title>
+  <programme start="20261206061500 +0000" stop="20261206080000 +0000" channel="TRT2.tr@SD">
+    <title>Hind Rajab'ın Sesi</title>
+    <date>20261206</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261207011500 +0000" stop="20261207014500 +0000" channel="TRT2.tr@SD">
-    <title>Yankı</title>
+  <programme start="20261206080000 +0000" stop="20261206083000 +0000" channel="TRT2.tr@SD">
+    <title>Adagio</title>
+    <date>20261206</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261207014500 +0000" stop="20261207015800 +0000" channel="TRT2.tr@SD">
-    <title>Antik Masallar</title>
-  </programme>
-  <programme start="20261207015800 +0000" stop="20261207020000 +0000" channel="TRT2.tr@SD">
-    <title>İstiklal Marşı</title>
-  </programme>
-  <programme start="20261207020000 +0000" stop="20261207030000 +0000" channel="TRT2.tr@SD">
-    <title>Hülya Koçyiğit ile Film Gibi Hayatlar</title>
-  </programme>
-  <programme start="20261207030000 +0000" stop="20261207043000 +0000" channel="TRT2.tr@SD">
-    <title>Pazar Konseri</title>
-  </programme>
-  <programme start="20261207043000 +0000" stop="20261207050000 +0000" channel="TRT2.tr@SD">
-    <title>Anadolu Arkeolojisi</title>
-  </programme>
-  <programme start="20261207050000 +0000" stop="20261207053000 +0000" channel="TRT2.tr@SD">
-    <title>Kayıp Lezzetler</title>
-  </programme>
-  <programme start="20261207053000 +0000" stop="20261207060000 +0000" channel="TRT2.tr@SD">
+  <programme start="20261206083000 +0000" stop="20261206090000 +0000" channel="TRT2.tr@SD">
     <title>Sokak Sanatları</title>
+    <date>20261206</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261207060000 +0000" stop="20261207063000 +0000" channel="TRT2.tr@SD">
-    <title>Osmanlının Kayıp Besteleri</title>
-  </programme>
-  <programme start="20261207063000 +0000" stop="20261207071500 +0000" channel="TRT2.tr@SD">
-    <title>Kısa ve Öz</title>
-  </programme>
-  <programme start="20261207071500 +0000" stop="20261207073000 +0000" channel="TRT2.tr@SD">
-    <title>Hz. Mevlana'dan Beyitler</title>
-  </programme>
-  <programme start="20261207073000 +0000" stop="20261207080000 +0000" channel="TRT2.tr@SD">
-    <title>Başka Bir Sahne</title>
-  </programme>
-  <programme start="20261207080000 +0000" stop="20261207083000 +0000" channel="TRT2.tr@SD">
-    <title>İki Renk Yek Ahenk</title>
-  </programme>
-  <programme start="20261207083000 +0000" stop="20261207090000 +0000" channel="TRT2.tr@SD">
-    <title>Müzik Arkeolojisi</title>
-  </programme>
-  <programme start="20261207090000 +0000" stop="20261207094500 +0000" channel="TRT2.tr@SD">
+  <programme start="20261206090000 +0000" stop="20261206094500 +0000" channel="TRT2.tr@SD">
     <title>Başyapıtın İzinde</title>
+    <date>20261206</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261207094500 +0000" stop="20261207100000 +0000" channel="TRT2.tr@SD">
-    <title>Türkiye Atlası</title>
-  </programme>
-  <programme start="20261207100000 +0000" stop="20261207103000 +0000" channel="TRT2.tr@SD">
-    <title>Hayat Sanat</title>
-  </programme>
-  <programme start="20261207103000 +0000" stop="20261207111500 +0000" channel="TRT2.tr@SD">
-    <title>Modern Dünyanın Kökenleri</title>
-  </programme>
-  <programme start="20261207111500 +0000" stop="20261207113000 +0000" channel="TRT2.tr@SD">
-    <title>Hz. Mevlana'dan Beyitler</title>
-  </programme>
-  <programme start="20261207113000 +0000" stop="20261207120000 +0000" channel="TRT2.tr@SD">
-    <title>Resme Yolculuk</title>
-  </programme>
-  <programme start="20261207120000 +0000" stop="20261207133000 +0000" channel="TRT2.tr@SD">
-    <title>Yangın Yeri</title>
-  </programme>
-  <programme start="20261207133000 +0000" stop="20261207140000 +0000" channel="TRT2.tr@SD">
-    <title>Edebi Sofralar</title>
-  </programme>
-  <programme start="20261207140000 +0000" stop="20261207143000 +0000" channel="TRT2.tr@SD">
+  <programme start="20261206094500 +0000" stop="20261206101300 +0000" channel="TRT2.tr@SD">
     <title>Anadolu'da Giyimin Ayak İzleri</title>
+    <date>20261206</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261207143000 +0000" stop="20261207153000 +0000" channel="TRT2.tr@SD">
+  <programme start="20261206101300 +0000" stop="20261206101500 +0000" channel="TRT2.tr@SD">
+    <title>İstiklal Marşı</title>
+    <date>20261206</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261206101500 +0000" stop="20261206103000 +0000" channel="TRT2.tr@SD">
+    <title>Film Önü</title>
+    <date>20261206</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261206103000 +0000" stop="20261206121500 +0000" channel="TRT2.tr@SD">
+    <title>Beyaz Gemi</title>
+    <date>20261206</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261206121500 +0000" stop="20261206123000 +0000" channel="TRT2.tr@SD">
+    <title>Film Arkası</title>
+    <date>20261206</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261206123000 +0000" stop="20261206130000 +0000" channel="TRT2.tr@SD">
+    <title>Tarihin Renkleri</title>
+    <date>20261206</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261206130000 +0000" stop="20261206140000 +0000" channel="TRT2.tr@SD">
+    <title>Sinema +</title>
+    <date>20261206</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261206140000 +0000" stop="20261206141500 +0000" channel="TRT2.tr@SD">
+    <title>Antik Masallar</title>
+    <date>20261206</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261206141500 +0000" stop="20261206170000 +0000" channel="TRT2.tr@SD">
+    <title>İyi, Kötü ve Çirkin</title>
+    <date>20261206</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261206170000 +0000" stop="20261206180000 +0000" channel="TRT2.tr@SD">
     <title>Hülya Koçyiğit ile Film Gibi Hayatlar</title>
+    <date>20261206</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261207153000 +0000" stop="20261207160000 +0000" channel="TRT2.tr@SD">
-    <title>Medeniyetin İşaret Taşları</title>
+  <programme start="20261206180000 +0000" stop="20261206183000 +0000" channel="TRT2.tr@SD">
+    <title>Sokak Sanatları</title>
+    <date>20261206</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261207160000 +0000" stop="20261207163000 +0000" channel="TRT2.tr@SD">
-    <title>Divanyolu</title>
+  <programme start="20261206183000 +0000" stop="20261206200000 +0000" channel="TRT2.tr@SD">
+    <title>Pazar Konseri</title>
+    <date>20261206</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261207163000 +0000" stop="20261207170000 +0000" channel="TRT2.tr@SD">
-    <title>Hatır</title>
+  <programme start="20261206200000 +0000" stop="20261206214500 +0000" channel="TRT2.tr@SD">
+    <title>Hind Rajab'ın Sesi</title>
+    <date>20261206</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261207170000 +0000" stop="20261207173000 +0000" channel="TRT2.tr@SD">
-    <title>Bir Roman Kahramanı Gibi</title>
+  <programme start="20261206214500 +0000" stop="20261206223000 +0000" channel="TRT2.tr@SD">
+    <title>Kısa ve Öz</title>
+    <date>20261206</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261207173000 +0000" stop="20261207180000 +0000" channel="TRT2.tr@SD">
+  <programme start="20261206223000 +0000" stop="20261206230000 +0000" channel="TRT2.tr@SD">
+    <title>İki Renk Yek Ahenk</title>
+    <date>20261206</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261206230000 +0000" stop="20261207000000 +0000" channel="TRT2.tr@SD">
+    <title>Portre</title>
+    <date>20261206</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261207000000 +0000" stop="20261207003000 +0000" channel="TRT2.tr@SD">
+    <title>Yankı</title>
+    <date>20261207</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261207003000 +0000" stop="20261207010000 +0000" channel="TRT2.tr@SD">
+    <title>Müzik Arkeolojisi</title>
+    <date>20261207</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261207010000 +0000" stop="20261207011500 +0000" channel="TRT2.tr@SD">
+    <title>Fotoğraflar</title>
+    <date>20261207</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261207011500 +0000" stop="20261207023000 +0000" channel="TRT2.tr@SD">
+    <title>Aynaların Uberto'su</title>
+    <date>20261207</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261207023000 +0000" stop="20261207040000 +0000" channel="TRT2.tr@SD">
+    <title>Yangın Yeri</title>
+    <date>20261207</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261207040000 +0000" stop="20261208000000 +0000" channel="TRT2.tr@SD">
+    <title>İyi, Kötü ve Çirkin</title>
+    <date>20261207</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261208003000 +0000" stop="20261208010000 +0000" channel="TRT2.tr@SD">
     <title>Antik Miras</title>
   </programme>
-  <programme start="20261207180000 +0000" stop="20261207183000 +0000" channel="TRT2.tr@SD">
-    <title>Hayat Sanat</title>
+  <programme start="20261208010000 +0000" stop="20261208013000 +0000" channel="TRT2.tr@SD">
+    <title>Divanyolu</title>
   </programme>
-  <programme start="20261207183000 +0000" stop="20261207201500 +0000" channel="TRT2.tr@SD">
-    <title>Aile Gibi</title>
+  <programme start="20261208013000 +0000" stop="20261208024300 +0000" channel="TRT2.tr@SD">
+    <title>Aynaların Uberto'su</title>
   </programme>
-  <programme start="20261207201500 +0000" stop="20261207210000 +0000" channel="TRT2.tr@SD">
-    <title>Kilit Taşı</title>
+  <programme start="20261208024300 +0000" stop="20261208024500 +0000" channel="TRT2.tr@SD">
+    <title>İstiklal Marşı</title>
   </programme>
-  <programme start="20261207210000 +0000" stop="20261207213000 +0000" channel="TRT2.tr@SD">
-    <title>Hatır</title>
-  </programme>
-  <programme start="20261207213000 +0000" stop="20261207220000 +0000" channel="TRT2.tr@SD">
-    <title>Bir Roman Kahramanı Gibi</title>
-  </programme>
-  <programme start="20261207220000 +0000" stop="20261207234500 +0000" channel="TRT2.tr@SD">
-    <title>Aile Gibi</title>
-  </programme>
-  <programme start="20261205173000 +0000" stop="20261205181500 +0000" channel="TRTBelgesel.tr">
-    <title>Macera Planı: 4x4 Yolculuklar</title>
-  </programme>
-  <programme start="20261205181500 +0000" stop="20261205190000 +0000" channel="TRTBelgesel.tr">
-    <title>Ahtapotun Sırları</title>
-  </programme>
-  <programme start="20261205190000 +0000" stop="20261205192000 +0000" channel="TRTBelgesel.tr">
-    <title>Söz</title>
-  </programme>
-  <programme start="20261205192000 +0000" stop="20261205201500 +0000" channel="TRTBelgesel.tr">
-    <title>Keşif Gezisi</title>
+  <programme start="20261208024500 +0000" stop="20261208030000 +0000" channel="TRT2.tr@SD">
+    <title>Hz. Mevlana'dan Beyitler</title>
   </programme>
   <programme start="20261205201500 +0000" stop="20261205210500 +0000" channel="TRTBelgesel.tr">
     <title>Köpek Balıklarının Süper Güçleri</title>
@@ -3456,12 +3378,17 @@
   <programme start="20261207232500 +0000" stop="20261208002000 +0000" channel="TRTBelgesel.tr">
     <title>Geleneği Yaşatmak</title>
   </programme>
-  <programme start="20261205170000 +0000" stop="20261205180000 +0000" channel="TRTHaber.tr@SD">
-    <title>Ana Haber 20</title>
-    <new />
+  <programme start="20261208002000 +0000" stop="20261208011500 +0000" channel="TRTBelgesel.tr">
+    <title>Bitmeyen Mücadele</title>
   </programme>
-  <programme start="20261205180000 +0000" stop="20261205185000 +0000" channel="TRTHaber.tr@SD">
-    <title>Ömür Dediğin</title>
+  <programme start="20261208011500 +0000" stop="20261208020000 +0000" channel="TRTBelgesel.tr">
+    <title>Usta Eller Masalı</title>
+  </programme>
+  <programme start="20261208020000 +0000" stop="20261208023000 +0000" channel="TRTBelgesel.tr">
+    <title>Yabancı Hayatı Keşfet</title>
+  </programme>
+  <programme start="20261208023000 +0000" stop="20261208032500 +0000" channel="TRTBelgesel.tr">
+    <title>Ailenin Yeni Üyesi</title>
   </programme>
   <programme start="20261205185000 +0000" stop="20261205210000 +0000" channel="TRTHaber.tr@SD">
     <title>Odak Gündem</title>
@@ -3637,11 +3564,12 @@
     <title>Gün Sonu</title>
     <new />
   </programme>
-  <programme start="20261205170000 +0000" stop="20261205190000 +0000" channel="TRTKurdi.tr@SD">
-    <title>Ozan (Dengbêj)</title>
+  <programme start="20261208010000 +0000" stop="20261208020000 +0000" channel="TRTHaber.tr@SD">
+    <title>Haber 04</title>
   </programme>
-  <programme start="20261205190000 +0000" stop="20261205200000 +0000" channel="TRTKurdi.tr@SD">
-    <title>İrem Bağları (Baxê Îrem)</title>
+  <programme start="20261208020000 +0000" stop="20261208025500 +0000" channel="TRTHaber.tr@SD">
+    <title>Haber 05</title>
+    <new />
   </programme>
   <programme start="20261205200000 +0000" stop="20261205220000 +0000" channel="TRTKurdi.tr@SD">
     <title>Kimera</title>
@@ -3841,17 +3769,17 @@
   <programme start="20261207230500 +0000" stop="20261207235000 +0000" channel="TRTKurdi.tr@SD">
     <title>Her Şey Olabilir (Her Tışt Dıbe)</title>
   </programme>
-  <programme start="20261205170000 +0000" stop="20261205180000 +0000" channel="TRTTurk.tr@SD">
-    <title>Temizlik Kulübü</title>
+  <programme start="20261207235000 +0000" stop="20261208012000 +0000" channel="TRTKurdi.tr@SD">
+    <title>Türkülerimiz (Stranbêj)</title>
   </programme>
-  <programme start="20261205180000 +0000" stop="20261205183000 +0000" channel="TRTTurk.tr@SD">
-    <title>Arabam Yerli</title>
+  <programme start="20261208012000 +0000" stop="20261208015000 +0000" channel="TRTKurdi.tr@SD">
+    <title>Tarihin İzinde (Şopên Dîrokî)</title>
   </programme>
-  <programme start="20261205183000 +0000" stop="20261205190000 +0000" channel="TRTTurk.tr@SD">
-    <title>Köy Havası</title>
+  <programme start="20261208015000 +0000" stop="20261208023000 +0000" channel="TRTKurdi.tr@SD">
+    <title>Türkiye'de Hayvancılık (Heywandarî)</title>
   </programme>
-  <programme start="20261205190000 +0000" stop="20261205200000 +0000" channel="TRTTurk.tr@SD">
-    <title>Türkü Evi</title>
+  <programme start="20261208023000 +0000" stop="20261208030000 +0000" channel="TRTKurdi.tr@SD">
+    <title>Kuran Dersi (Dersa Qur'anê)</title>
   </programme>
   <programme start="20261205200000 +0000" stop="20261205210000 +0000" channel="TRTTurk.tr@SD">
     <title>Gönlümdeki Köln</title>
@@ -4002,1128 +3930,6 @@
   </programme>
   <programme start="20261207034500 +0000" stop="20261208050000 +0000" channel="TRTTurk.tr@SD">
     <title>Örnek</title>
-  </programme>
-  <programme start="20261205170000 +0000" stop="20261205180000 +0000" channel="VavTV.tr@SD">
-    <title>Vaktin Nakti</title>
-  </programme>
-  <programme start="20261205180000 +0000" stop="20261205190000 +0000" channel="VavTV.tr@SD">
-    <title>Osmanlı Tarihinden Sayfalar</title>
-  </programme>
-  <programme start="20261205190000 +0000" stop="20261205210000 +0000" channel="VavTV.tr@SD">
-    <title>Gençlerle Baş Başa</title>
-  </programme>
-  <programme start="20261205210000 +0000" stop="20261205220000 +0000" channel="VavTV.tr@SD">
-    <title>Sende Kalan</title>
-  </programme>
-  <programme start="20261205220000 +0000" stop="20261205223000 +0000" channel="VavTV.tr@SD">
-    <title>Mevlid Belgeseli</title>
-  </programme>
-  <programme start="20261205223000 +0000" stop="20261205230000 +0000" channel="VavTV.tr@SD">
-    <title>VAV Nağme</title>
-  </programme>
-  <programme start="20261205230000 +0000" stop="20261206000000 +0000" channel="VavTV.tr@SD">
-    <title>Mukabele</title>
-  </programme>
-  <programme start="20261206000000 +0000" stop="20261206014500 +0000" channel="VavTV.tr@SD">
-    <title>Yüzler Ve İzler</title>
-  </programme>
-  <programme start="20261206014500 +0000" stop="20261206020000 +0000" channel="VavTV.tr@SD">
-    <title>Hikayelerle 40 Hadis</title>
-  </programme>
-  <programme start="20261206020000 +0000" stop="20261206040000 +0000" channel="VavTV.tr@SD">
-    <title>Göğerenler</title>
-  </programme>
-  <programme start="20261206040000 +0000" stop="20261206050000 +0000" channel="VavTV.tr@SD">
-    <title>Mukabele</title>
-  </programme>
-  <programme start="20261206050000 +0000" stop="20261206064500 +0000" channel="VavTV.tr@SD">
-    <title>Güzel Yaşamak</title>
-  </programme>
-  <programme start="20261206064500 +0000" stop="20261206070000 +0000" channel="VavTV.tr@SD">
-    <title>Hikayelerle 40 Hadis</title>
-  </programme>
-  <programme start="20261206070000 +0000" stop="20261206080000 +0000" channel="VavTV.tr@SD">
-    <title>Şehrin Ruhu</title>
-  </programme>
-  <programme start="20261206080000 +0000" stop="20261206090000 +0000" channel="VavTV.tr@SD">
-    <title>Vakti Geldi</title>
-  </programme>
-  <programme start="20261206090000 +0000" stop="20261206091500 +0000" channel="VavTV.tr@SD">
-    <title>Sevgilinin Yolunda</title>
-  </programme>
-  <programme start="20261206091500 +0000" stop="20261206100000 +0000" channel="VavTV.tr@SD">
-    <title>Tarihin İçinden</title>
-  </programme>
-  <programme start="20261206100000 +0000" stop="20261206110000 +0000" channel="VavTV.tr@SD">
-    <title>Nefs Ülkesi</title>
-  </programme>
-  <programme start="20261206110000 +0000" stop="20261206130000 +0000" channel="VavTV.tr@SD">
-    <title>Derdimiz Hayat</title>
-  </programme>
-  <programme start="20261206130000 +0000" stop="20261206143000 +0000" channel="VavTV.tr@SD">
-    <title>Açık Medeniyet</title>
-  </programme>
-  <programme start="20261206143000 +0000" stop="20261206160000 +0000" channel="VavTV.tr@SD">
-    <title>Hayata Dokunmak</title>
-  </programme>
-  <programme start="20261206160000 +0000" stop="20261206170000 +0000" channel="VavTV.tr@SD">
-    <title>Selçuklular Çağı</title>
-  </programme>
-  <programme start="20261206170000 +0000" stop="20261206180000 +0000" channel="VavTV.tr@SD">
-    <title>Ailede Benden Bize</title>
-  </programme>
-  <programme start="20261206180000 +0000" stop="20261206190000 +0000" channel="VavTV.tr@SD">
-    <title>Referans</title>
-  </programme>
-  <programme start="20261206190000 +0000" stop="20261206220000 +0000" channel="VavTV.tr@SD">
-    <title>Hz. Muhammed: Allah'ın Elçisi</title>
-  </programme>
-  <programme start="20261206220000 +0000" stop="20261206223000 +0000" channel="VavTV.tr@SD">
-    <title>Mevlid Belgeseli 01:00-01:30 29.</title>
-  </programme>
-  <programme start="20261206223000 +0000" stop="20261206224500 +0000" channel="VavTV.tr@SD">
-    <title>VAV Nağme</title>
-  </programme>
-  <programme start="20261206224500 +0000" stop="20261206230000 +0000" channel="VavTV.tr@SD">
-    <title>Aramızdaki Kelimeler</title>
-  </programme>
-  <programme start="20261206230000 +0000" stop="20261207000000 +0000" channel="VavTV.tr@SD">
-    <title>Mukabele</title>
-  </programme>
-  <programme start="20261207000000 +0000" stop="20261207014500 +0000" channel="VavTV.tr@SD">
-    <title>Doğu'dan Batı'ya Tarih</title>
-  </programme>
-  <programme start="20261207014500 +0000" stop="20261207020000 +0000" channel="VavTV.tr@SD">
-    <title>Hikayelerle 40 Hadis</title>
-  </programme>
-  <programme start="20261207020000 +0000" stop="20261207040000 +0000" channel="VavTV.tr@SD">
-    <title>Son Davet</title>
-  </programme>
-  <programme start="20261207040000 +0000" stop="20261207050000 +0000" channel="VavTV.tr@SD">
-    <title>Mukabele</title>
-  </programme>
-  <programme start="20261207050000 +0000" stop="20261207060000 +0000" channel="VavTV.tr@SD">
-    <title>Rahmet Elçisi</title>
-  </programme>
-  <programme start="20261207060000 +0000" stop="20261207070000 +0000" channel="VavTV.tr@SD">
-    <title>İslam'ın Işığında Günümüz Meseleleri</title>
-  </programme>
-  <programme start="20261207070000 +0000" stop="20261207084500 +0000" channel="VavTV.tr@SD">
-    <title>Kendini Bilmek</title>
-  </programme>
-  <programme start="20261207084500 +0000" stop="20261207090000 +0000" channel="VavTV.tr@SD">
-    <title>Hikayelerle 40 Hadis</title>
-  </programme>
-  <programme start="20261207090000 +0000" stop="20261207100000 +0000" channel="VavTV.tr@SD">
-    <title>Bizim Sanatımız</title>
-  </programme>
-  <programme start="20261207100000 +0000" stop="20261207110000 +0000" channel="VavTV.tr@SD">
-    <title>Anda Olmak</title>
-  </programme>
-  <programme start="20261207110000 +0000" stop="20261207120000 +0000" channel="VavTV.tr@SD">
-    <title>Sorun Kalmasın</title>
-  </programme>
-  <programme start="20261207120000 +0000" stop="20261207130000 +0000" channel="VavTV.tr@SD">
-    <title>Kırılma</title>
-  </programme>
-  <programme start="20261207130000 +0000" stop="20261207140000 +0000" channel="VavTV.tr@SD">
-    <title>Ayraç</title>
-  </programme>
-  <programme start="20261207140000 +0000" stop="20261207150000 +0000" channel="VavTV.tr@SD">
-    <title>İslam'ın Işığında Günümüz Meseleleri</title>
-  </programme>
-  <programme start="20261207150000 +0000" stop="20261207160000 +0000" channel="VavTV.tr@SD">
-    <title>Selçuklular Çağı</title>
-  </programme>
-  <programme start="20261207160000 +0000" stop="20261207170000 +0000" channel="VavTV.tr@SD">
-    <title>Mevlid Belgeseli Özel Bölüm</title>
-  </programme>
-  <programme start="20261207170000 +0000" stop="20261207190000 +0000" channel="VavTV.tr@SD">
-    <title>Millet Kırathanesi</title>
-  </programme>
-  <programme start="20261207190000 +0000" stop="20261207200000 +0000" channel="VavTV.tr@SD">
-    <title>Pergelin Ayağı</title>
-  </programme>
-  <programme start="20261207200000 +0000" stop="20261207220000 +0000" channel="VavTV.tr@SD">
-    <title>Açık Medeniyet</title>
-  </programme>
-  <programme start="20261207220000 +0000" stop="20261207223000 +0000" channel="VavTV.tr@SD">
-    <title>Mevlid Belgeseli</title>
-  </programme>
-  <programme start="20261207223000 +0000" stop="20261207230000 +0000" channel="VavTV.tr@SD">
-    <title>VAV Nağme</title>
-  </programme>
-  <programme start="20261207230000 +0000" stop="20261208000000 +0000" channel="VavTV.tr@SD">
-    <title>Mukabele</title>
-  </programme>
-  <programme start="20261205160500 +0000" stop="20261205180000 +0000" channel="ZarokTV.tr@SD">
-    <title>Sweet Stitch</title>
-  </programme>
-  <programme start="20261205180000 +0000" stop="20261205183000 +0000" channel="ZarokTV.tr@SD">
-    <title>The Scoop</title>
-  </programme>
-  <programme start="20261205183000 +0000" stop="20261205191000 +0000" channel="ZarokTV.tr@SD">
-    <title>Old Model</title>
-  </programme>
-  <programme start="20261205191000 +0000" stop="20261205194500 +0000" channel="ZarokTV.tr@SD">
-    <title>Old Model</title>
-  </programme>
-  <programme start="20261205194500 +0000" stop="20261205202000 +0000" channel="ZarokTV.tr@SD">
-    <title>Old Model</title>
-  </programme>
-  <programme start="20261205202000 +0000" stop="20261205220000 +0000" channel="ZarokTV.tr@SD">
-    <title>Honeymoon Blues</title>
-  </programme>
-  <programme start="20261205220000 +0000" stop="20261205235500 +0000" channel="ZarokTV.tr@SD">
-    <title>To Love And Protect</title>
-  </programme>
-  <programme start="20261205235500 +0000" stop="20261206020500 +0000" channel="ZarokTV.tr@SD">
-    <title>The Other Side Of a Coin</title>
-  </programme>
-  <programme start="20261206020500 +0000" stop="20261206040000 +0000" channel="ZarokTV.tr@SD">
-    <title>The Last Piece Of Me</title>
-  </programme>
-  <programme start="20261206040000 +0000" stop="20261206054000 +0000" channel="ZarokTV.tr@SD">
-    <title>Conquest</title>
-  </programme>
-  <programme start="20261206054000 +0000" stop="20261206075500 +0000" channel="ZarokTV.tr@SD">
-    <title>Rough Day</title>
-  </programme>
-  <programme start="20261206075500 +0000" stop="20261206082500 +0000" channel="ZarokTV.tr@SD">
-    <title>Living In Abuja</title>
-  </programme>
-  <programme start="20261206082500 +0000" stop="20261206085500 +0000" channel="ZarokTV.tr@SD">
-    <title>Living In Abuja</title>
-  </programme>
-  <programme start="20261206085500 +0000" stop="20261206092500 +0000" channel="ZarokTV.tr@SD">
-    <title>Living In Abuja</title>
-  </programme>
-  <programme start="20261206092500 +0000" stop="20261206100000 +0000" channel="ZarokTV.tr@SD">
-    <title>Living In Abuja</title>
-  </programme>
-  <programme start="20261206100000 +0000" stop="20261206103000 +0000" channel="ZarokTV.tr@SD">
-    <title>Living In Abuja</title>
-  </programme>
-  <programme start="20261206103000 +0000" stop="20261206130000 +0000" channel="ZarokTV.tr@SD">
-    <title>The Heart Fragrance</title>
-  </programme>
-  <programme start="20261206130000 +0000" stop="20261206151000 +0000" channel="ZarokTV.tr@SD">
-    <title>The Ghost And The Tout Too</title>
-  </programme>
-  <programme start="20261206151000 +0000" stop="20261206164000 +0000" channel="ZarokTV.tr@SD">
-    <title>The CEO And I</title>
-  </programme>
-  <programme start="20261206164000 +0000" stop="20261206183000 +0000" channel="ZarokTV.tr@SD">
-    <title>Now That We Are Married</title>
-  </programme>
-  <programme start="20261206183000 +0000" stop="20261206190500 +0000" channel="ZarokTV.tr@SD">
-    <title>Old Model</title>
-  </programme>
-  <programme start="20261206190500 +0000" stop="20261206194000 +0000" channel="ZarokTV.tr@SD">
-    <title>Old Model</title>
-  </programme>
-  <programme start="20261206194000 +0000" stop="20261206201000 +0000" channel="ZarokTV.tr@SD">
-    <title>The Scoop</title>
-  </programme>
-  <programme start="20261206201000 +0000" stop="20261208212000 +0000" channel="ZarokTV.tr@SD">
-    <title>Superstar</title>
-  </programme>
-  <programme start="20261205150000 +0000" stop="20261205180000 +0000" channel="ATVAvrupa.tr@SD">
-    <title>Yerli Dizi</title>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261205180000 +0000" stop="20261205210000 +0000" channel="ATVAvrupa.tr@SD">
-    <title>Yerli Dizi</title>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261205210000 +0000" stop="20261206000000 +0000" channel="ATVAvrupa.tr@SD">
-    <title>Yerli Dizi</title>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261206000000 +0000" stop="20261206010000 +0000" channel="ATVAvrupa.tr@SD">
-    <title>ATV Ana Haber Bülteni</title>
-    <date>20261206</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261206010000 +0000" stop="20261206025000 +0000" channel="ATVAvrupa.tr@SD">
-    <title>Yerli Dizi</title>
-    <date>20261206</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261206025000 +0000" stop="20261206045000 +0000" channel="ATVAvrupa.tr@SD">
-    <title>Yerli Dizi</title>
-    <date>20261206</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261206045000 +0000" stop="20261206052000 +0000" channel="ATVAvrupa.tr@SD">
-    <title>Yerli Dizi</title>
-    <date>20261206</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261206052000 +0000" stop="20261206072000 +0000" channel="ATVAvrupa.tr@SD">
-    <title>Yerli Dizi</title>
-    <date>20261206</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261206072000 +0000" stop="20261206103000 +0000" channel="ATVAvrupa.tr@SD">
-    <title>Bir Gece Masalı</title>
-    <date>20261206</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261206103000 +0000" stop="20261206123000 +0000" channel="ATVAvrupa.tr@SD">
-    <title>La Fleur Pensée</title>
-    <date>20261206</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261206123000 +0000" stop="20261206150000 +0000" channel="ATVAvrupa.tr@SD">
-    <title>ATV'de Hafta Sonu</title>
-    <date>20261206</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261206150000 +0000" stop="20261206162000 +0000" channel="ATVAvrupa.tr@SD">
-    <title>Nihat Hatipoğlu İle Kuran Ve Sünnet</title>
-    <date>20261206</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261206162000 +0000" stop="20261206171000 +0000" channel="ATVAvrupa.tr@SD">
-    <title>Dizi TV</title>
-    <date>20261206</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261206171000 +0000" stop="20261206203000 +0000" channel="ATVAvrupa.tr@SD">
-    <title>Yerli Dizi</title>
-    <date>20261206</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261206203000 +0000" stop="20261207000000 +0000" channel="ATVAvrupa.tr@SD">
-    <title>Yerli Dizi</title>
-    <date>20261206</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261207000000 +0000" stop="20261207010000 +0000" channel="ATVAvrupa.tr@SD">
-    <title>ATV Ana Haber Bülteni</title>
-    <date>20261207</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261207010000 +0000" stop="20261207025000 +0000" channel="ATVAvrupa.tr@SD">
-    <title>Yerli Dizi</title>
-    <date>20261207</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261207025000 +0000" stop="20261207045000 +0000" channel="ATVAvrupa.tr@SD">
-    <title>Yerli Dizi</title>
-    <date>20261207</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261207045000 +0000" stop="20261207052000 +0000" channel="ATVAvrupa.tr@SD">
-    <title>Yerli Dizi</title>
-    <date>20261207</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261207052000 +0000" stop="20261207072000 +0000" channel="ATVAvrupa.tr@SD">
-    <title>Yerli Dizi</title>
-    <date>20261207</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261207072000 +0000" stop="20261208000000 +0000" channel="ATVAvrupa.tr@SD">
-    <title>Bir Gece Masalı</title>
-    <date>20261207</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261205170000 +0000" stop="20261205202000 +0000" channel="ATV.tr@SD">
-    <title>Kim Milyoner Olmak İster?</title>
-  </programme>
-  <programme start="20261205202000 +0000" stop="20261205232000 +0000" channel="ATV.tr@SD">
-    <title>Altı Üstü İstanbul</title>
-  </programme>
-  <programme start="20261205232000 +0000" stop="20261206020000 +0000" channel="ATV.tr@SD">
-    <title>Gözleri KaraDeniz</title>
-  </programme>
-  <programme start="20261206020000 +0000" stop="20261206043000 +0000" channel="ATV.tr@SD">
-    <title>Hercai</title>
-  </programme>
-  <programme start="20261206043000 +0000" stop="20261206070000 +0000" channel="ATV.tr@SD">
-    <title>atv’de Hafta Sonu</title>
-    <new />
-  </programme>
-  <programme start="20261206070000 +0000" stop="20261206082000 +0000" channel="ATV.tr@SD">
-    <title>Nihat Hatipoğlu ile Kur'an ve Sünnet</title>
-  </programme>
-  <programme start="20261206082000 +0000" stop="20261206091000 +0000" channel="ATV.tr@SD">
-    <title>Dizi TV</title>
-  </programme>
-  <programme start="20261206091000 +0000" stop="20261206123000 +0000" channel="ATV.tr@SD">
-    <title>Güneşin Doğduğu Yer</title>
-  </programme>
-  <programme start="20261206123000 +0000" stop="20261206160000 +0000" channel="ATV.tr@SD">
-    <title>Altı Üstü İstanbul</title>
-  </programme>
-  <programme start="20261206160000 +0000" stop="20261206170000 +0000" channel="ATV.tr@SD">
-    <title>ATV Ana Haber</title>
-    <new />
-  </programme>
-  <programme start="20261206170000 +0000" stop="20261206202000 +0000" channel="ATV.tr@SD">
-    <title>Kim Milyoner Olmak İster?</title>
-  </programme>
-  <programme start="20261206202000 +0000" stop="20261206232000 +0000" channel="ATV.tr@SD">
-    <title>Güneşin Doğduğu Yer</title>
-  </programme>
-  <programme start="20261206232000 +0000" stop="20261207020000 +0000" channel="ATV.tr@SD">
-    <title>Gözleri KaraDeniz</title>
-  </programme>
-  <programme start="20261207020000 +0000" stop="20261207050000 +0000" channel="ATV.tr@SD">
-    <title>Hercai</title>
-  </programme>
-  <programme start="20261207050000 +0000" stop="20261207070000 +0000" channel="ATV.tr@SD">
-    <title>Kahvaltı Haberleri</title>
-    <new />
-  </programme>
-  <programme start="20261207070000 +0000" stop="20261207100000 +0000" channel="ATV.tr@SD">
-    <title>Müge Anlı ile Tatlı Sert</title>
-    <new />
-  </programme>
-  <programme start="20261207100000 +0000" stop="20261207110000 +0000" channel="ATV.tr@SD">
-    <title>Gün Ortası</title>
-    <new />
-  </programme>
-  <programme start="20261207110000 +0000" stop="20261207130000 +0000" channel="ATV.tr@SD">
-    <title>Altı Üstü İstanbul</title>
-  </programme>
-  <programme start="20261207130000 +0000" stop="20261207160000 +0000" channel="ATV.tr@SD">
-    <title>Esra Erol'da</title>
-    <new />
-  </programme>
-  <programme start="20261207160000 +0000" stop="20261207170000 +0000" channel="ATV.tr@SD">
-    <title>ATV Ana Haber</title>
-    <new />
-  </programme>
-  <programme start="20261207170000 +0000" stop="20261207212000 +0000" channel="ATV.tr@SD">
-    <title>Altı Üstü İstanbul</title>
-  </programme>
-  <programme start="20261207212000 +0000" stop="20261208000000 +0000" channel="ATV.tr@SD">
-    <title>Var Mısın Yok Musun</title>
-  </programme>
-  <programme start="20261205170000 +0000" stop="20261205211500 +0000" channel="KanalD.tr@SD">
-    <title>Güller ve Günahlar</title>
-  </programme>
-  <programme start="20261205211500 +0000" stop="20261205233000 +0000" channel="KanalD.tr@SD">
-    <title>Uzak Şehir</title>
-  </programme>
-  <programme start="20261205233000 +0000" stop="20261206023000 +0000" channel="KanalD.tr@SD">
-    <title>Susuz Yaz</title>
-  </programme>
-  <programme start="20261206023000 +0000" stop="20261206040000 +0000" channel="KanalD.tr@SD">
-    <title>Müzik Arası</title>
-  </programme>
-  <programme start="20261206040000 +0000" stop="20261206053000 +0000" channel="KanalD.tr@SD">
-    <title>Küçük Ağa</title>
-  </programme>
-  <programme start="20261206053000 +0000" stop="20261206064500 +0000" channel="KanalD.tr@SD">
-    <title>Konuştukça</title>
-  </programme>
-  <programme start="20261206064500 +0000" stop="20261206094500 +0000" channel="KanalD.tr@SD">
-    <title>Susuz Yaz</title>
-  </programme>
-  <programme start="20261206094500 +0000" stop="20261206104500 +0000" channel="KanalD.tr@SD">
-    <title>Pazar Gezmesi</title>
-  </programme>
-  <programme start="20261206104500 +0000" stop="20261206114500 +0000" channel="KanalD.tr@SD">
-    <title>Arda ile Omuz Omuza</title>
-  </programme>
-  <programme start="20261206114500 +0000" stop="20261206133000 +0000" channel="KanalD.tr@SD">
-    <title>Güller ve Günahlar</title>
-  </programme>
-  <programme start="20261206133000 +0000" stop="20261206160000 +0000" channel="KanalD.tr@SD">
-    <title>Susuz Yaz</title>
-  </programme>
-  <programme start="20261206160000 +0000" stop="20261206170000 +0000" channel="KanalD.tr@SD">
-    <title>Kanal D Ana Haber Haftasonu</title>
-    <new />
-  </programme>
-  <programme start="20261206170000 +0000" stop="20261206211500 +0000" channel="KanalD.tr@SD">
-    <title>Daha 17</title>
-  </programme>
-  <programme start="20261206211500 +0000" stop="20261206233000 +0000" channel="KanalD.tr@SD">
-    <title>Susuz Yaz</title>
-  </programme>
-  <programme start="20261206233000 +0000" stop="20261207020000 +0000" channel="KanalD.tr@SD">
-    <title>Daha 17</title>
-  </programme>
-  <programme start="20261207020000 +0000" stop="20261207040000 +0000" channel="KanalD.tr@SD">
-    <title>Üç Kız Kardeş</title>
-  </programme>
-  <programme start="20261207040000 +0000" stop="20261207060000 +0000" channel="KanalD.tr@SD">
-    <title>Küçük Ağa</title>
-  </programme>
-  <programme start="20261207060000 +0000" stop="20261207080000 +0000" channel="KanalD.tr@SD">
-    <title>Neler Oluyor Hayatta</title>
-    <new />
-  </programme>
-  <programme start="20261207080000 +0000" stop="20261207104500 +0000" channel="KanalD.tr@SD">
-    <title>Susuz Yaz</title>
-  </programme>
-  <programme start="20261207104500 +0000" stop="20261207134500 +0000" channel="KanalD.tr@SD">
-    <title>Gelinim Mutfakta</title>
-  </programme>
-  <programme start="20261207134500 +0000" stop="20261207160000 +0000" channel="KanalD.tr@SD">
-    <title>Susuz Yaz</title>
-  </programme>
-  <programme start="20261207160000 +0000" stop="20261207170000 +0000" channel="KanalD.tr@SD">
-    <title>Kanal D Ana Haber</title>
-    <new />
-  </programme>
-  <programme start="20261207170000 +0000" stop="20261207211500 +0000" channel="KanalD.tr@SD">
-    <title>Uzak Şehir</title>
-  </programme>
-  <programme start="20261207211500 +0000" stop="20261208000000 +0000" channel="KanalD.tr@SD">
-    <title>Susuz Yaz</title>
-  </programme>
-  <programme start="20261205170000 +0000" stop="20261205193000 +0000" channel="NOWTV.tr@SD">
-    <title>Ali İhsan Varol ile Kumbara</title>
-  </programme>
-  <programme start="20261205193000 +0000" stop="20261205214500 +0000" channel="NOWTV.tr@SD">
-    <title>Yeraltı</title>
-  </programme>
-  <programme start="20261205214500 +0000" stop="20261205231500 +0000" channel="NOWTV.tr@SD">
-    <title>Efsane Futbol</title>
-    <live />
-  </programme>
-  <programme start="20261205231500 +0000" stop="20261206010000 +0000" channel="NOWTV.tr@SD">
-    <title>Ali İhsan Varol ile Kumbara</title>
-  </programme>
-  <programme start="20261206010000 +0000" stop="20261206020000 +0000" channel="NOWTV.tr@SD">
-    <title>Şevkat Yerimdar</title>
-  </programme>
-  <programme start="20261206020000 +0000" stop="20261206030000 +0000" channel="NOWTV.tr@SD">
-    <title>Şahane Hayatım</title>
-  </programme>
-  <programme start="20261206030000 +0000" stop="20261206053000 +0000" channel="NOWTV.tr@SD">
-    <title>Karagül</title>
-  </programme>
-  <programme start="20261206053000 +0000" stop="20261206081500 +0000" channel="NOWTV.tr@SD">
-    <title>Ezgi Gözeger ile Çalar Saat Hafta Sonu</title>
-    <new />
-  </programme>
-  <programme start="20261206081500 +0000" stop="20261206100000 +0000" channel="NOWTV.tr@SD">
-    <title>Merve Yıldırım İle Benden Söylemesi</title>
-    <new />
-  </programme>
-  <programme start="20261206100000 +0000" stop="20261206130000 +0000" channel="NOWTV.tr@SD">
-    <title>Ömür Usta</title>
-  </programme>
-  <programme start="20261206130000 +0000" stop="20261206160000 +0000" channel="NOWTV.tr@SD">
-    <title>Yeraltı</title>
-  </programme>
-  <programme start="20261206160000 +0000" stop="20261206170000 +0000" channel="NOWTV.tr@SD">
-    <title>Deniz Uras ile Now Ana Haber Hafta Sonu</title>
-    <new />
-  </programme>
-  <programme start="20261206170000 +0000" stop="20261206210000 +0000" channel="NOWTV.tr@SD">
-    <title>Ömür Usta</title>
-  </programme>
-  <programme start="20261206210000 +0000" stop="20261206223000 +0000" channel="NOWTV.tr@SD">
-    <title>Efsane Futbol</title>
-  </programme>
-  <programme start="20261206223000 +0000" stop="20261207003000 +0000" channel="NOWTV.tr@SD">
-    <title>Yeraltı</title>
-  </programme>
-  <programme start="20261207003000 +0000" stop="20261207020000 +0000" channel="NOWTV.tr@SD">
-    <title>Şevkat Yerimdar</title>
-  </programme>
-  <programme start="20261207020000 +0000" stop="20261207030000 +0000" channel="NOWTV.tr@SD">
-    <title>Şahane Hayatım</title>
-  </programme>
-  <programme start="20261207030000 +0000" stop="20261207041500 +0000" channel="NOWTV.tr@SD">
-    <title>Karagül</title>
-  </programme>
-  <programme start="20261207041500 +0000" stop="20261207050000 +0000" channel="NOWTV.tr@SD">
-    <title>Zafer Söken ile İlk Bakış</title>
-    <new />
-  </programme>
-  <programme start="20261207050000 +0000" stop="20261207080000 +0000" channel="NOWTV.tr@SD">
-    <title>İlker Karagöz İle Çalar Saat Hafta Sonu</title>
-    <new />
-  </programme>
-  <programme start="20261207080000 +0000" stop="20261207094500 +0000" channel="NOWTV.tr@SD">
-    <title>Çağla ile Yeni Bir Gün</title>
-    <new />
-  </programme>
-  <programme start="20261207094500 +0000" stop="20261207113000 +0000" channel="NOWTV.tr@SD">
-    <title>Yasak Elma</title>
-  </programme>
-  <programme start="20261207113000 +0000" stop="20261207143000 +0000" channel="NOWTV.tr@SD">
-    <title>Ömür Usta</title>
-  </programme>
-  <programme start="20261207143000 +0000" stop="20261207160000 +0000" channel="NOWTV.tr@SD">
-    <title>Ali İhsan Varol ile Kumbara</title>
-  </programme>
-  <programme start="20261207160000 +0000" stop="20261207170000 +0000" channel="NOWTV.tr@SD">
-    <title>Ozan Gündoğdu ile NOW Ana Haber</title>
-    <new />
-  </programme>
-  <programme start="20261207170000 +0000" stop="20261207201500 +0000" channel="NOWTV.tr@SD">
-    <title>Anne Yarısı</title>
-  </programme>
-  <programme start="20261207201500 +0000" stop="20261207230000 +0000" channel="NOWTV.tr@SD">
-    <title>Yeraltı</title>
-  </programme>
-  <programme start="20261207230000 +0000" stop="20261208001500 +0000" channel="NOWTV.tr@SD">
-    <title>Ali İhsan Varol ile Kumbara</title>
-  </programme>
-  <programme start="20261205170000 +0000" stop="20261205175500 +0000" channel="NTV.tr@SD">
-    <title>Ana Haber</title>
-  </programme>
-  <programme start="20261205175500 +0000" stop="20261205180000 +0000" channel="NTV.tr@SD">
-    <title>Hava Durumu</title>
-  </programme>
-  <programme start="20261205180000 +0000" stop="20261205180500 +0000" channel="NTV.tr@SD">
-    <title>Haber Bülteni</title>
-  </programme>
-  <programme start="20261205180500 +0000" stop="20261205185500 +0000" channel="NTV.tr@SD">
-    <title>Osman Müftüoğlu İle Yaşasın Hayat</title>
-  </programme>
-  <programme start="20261205185500 +0000" stop="20261205190000 +0000" channel="NTV.tr@SD">
-    <title>Hava Durumu</title>
-  </programme>
-  <programme start="20261205190000 +0000" stop="20261205191500 +0000" channel="NTV.tr@SD">
-    <title>Haber Bülteni</title>
-  </programme>
-  <programme start="20261205191500 +0000" stop="20261205195000 +0000" channel="NTV.tr@SD">
-    <title>Çevre İçin Takipte Derinlerde</title>
-  </programme>
-  <programme start="20261205195000 +0000" stop="20261205195500 +0000" channel="NTV.tr@SD">
-    <title>Türkiye'nin Anıt Ağaçları</title>
-  </programme>
-  <programme start="20261205195500 +0000" stop="20261205200000 +0000" channel="NTV.tr@SD">
-    <title>Hava Durumu</title>
-  </programme>
-  <programme start="20261205200000 +0000" stop="20261205201500 +0000" channel="NTV.tr@SD">
-    <title>Haber Bülteni</title>
-  </programme>
-  <programme start="20261205201500 +0000" stop="20261205205500 +0000" channel="NTV.tr@SD">
-    <title>Sinan Canan İle Açık Beyin</title>
-  </programme>
-  <programme start="20261205205500 +0000" stop="20261205210000 +0000" channel="NTV.tr@SD">
-    <title>Hava Durumu</title>
-  </programme>
-  <programme start="20261205210000 +0000" stop="20261205215500 +0000" channel="NTV.tr@SD">
-    <title>Haber Bülteni</title>
-  </programme>
-  <programme start="20261205215500 +0000" stop="20261205220000 +0000" channel="NTV.tr@SD">
-    <title>Hava Durumu</title>
-  </programme>
-  <programme start="20261205220000 +0000" stop="20261205224000 +0000" channel="NTV.tr@SD">
-    <title>Haber Bülteni</title>
-  </programme>
-  <programme start="20261205224000 +0000" stop="20261205225500 +0000" channel="NTV.tr@SD">
-    <title>Müze Ziyaretçisi</title>
-  </programme>
-  <programme start="20261205225500 +0000" stop="20261205230000 +0000" channel="NTV.tr@SD">
-    <title>Hava Durumu</title>
-  </programme>
-  <programme start="20261205230000 +0000" stop="20261205235500 +0000" channel="NTV.tr@SD">
-    <title>Haber Bülteni</title>
-  </programme>
-  <programme start="20261205235500 +0000" stop="20261206000000 +0000" channel="NTV.tr@SD">
-    <title>Hava Durumu</title>
-  </programme>
-  <programme start="20261206000000 +0000" stop="20261206001500 +0000" channel="NTV.tr@SD">
-    <title>Haber Bülteni</title>
-  </programme>
-  <programme start="20261206001500 +0000" stop="20261206005500 +0000" channel="NTV.tr@SD">
-    <title>Osman Müftüoğlu İle Yaşasın Hayat</title>
-  </programme>
-  <programme start="20261206005500 +0000" stop="20261206010000 +0000" channel="NTV.tr@SD">
-    <title>Hava Durumu</title>
-  </programme>
-  <programme start="20261206010000 +0000" stop="20261206011500 +0000" channel="NTV.tr@SD">
-    <title>Haber Bülteni</title>
-  </programme>
-  <programme start="20261206011500 +0000" stop="20261206015500 +0000" channel="NTV.tr@SD">
-    <title>Çevre İçin Takipte Derinlerde</title>
-  </programme>
-  <programme start="20261206015500 +0000" stop="20261206020000 +0000" channel="NTV.tr@SD">
-    <title>Hava Durumu</title>
-  </programme>
-  <programme start="20261206020000 +0000" stop="20261206021500 +0000" channel="NTV.tr@SD">
-    <title>Haber Bülteni</title>
-  </programme>
-  <programme start="20261206021500 +0000" stop="20261206025500 +0000" channel="NTV.tr@SD">
-    <title>Sinan Canan İle Açık Beyin</title>
-  </programme>
-  <programme start="20261206025500 +0000" stop="20261206030000 +0000" channel="NTV.tr@SD">
-    <title>Hava Durumu</title>
-  </programme>
-  <programme start="20261206030000 +0000" stop="20261206035500 +0000" channel="NTV.tr@SD">
-    <title>Haber Bülteni</title>
-  </programme>
-  <programme start="20261206035500 +0000" stop="20261206040000 +0000" channel="NTV.tr@SD">
-    <title>Hava Durumu</title>
-  </programme>
-  <programme start="20261206040000 +0000" stop="20261206043500 +0000" channel="NTV.tr@SD">
-    <title>Haber Bülteni</title>
-  </programme>
-  <programme start="20261206043500 +0000" stop="20261206045500 +0000" channel="NTV.tr@SD">
-    <title>Gece Gündüz</title>
-  </programme>
-  <programme start="20261206045500 +0000" stop="20261206050000 +0000" channel="NTV.tr@SD">
-    <title>Hava Durumu</title>
-  </programme>
-  <programme start="20261206050000 +0000" stop="20261206055500 +0000" channel="NTV.tr@SD">
-    <title>Haber Bülteni</title>
-  </programme>
-  <programme start="20261206055500 +0000" stop="20261206060000 +0000" channel="NTV.tr@SD">
-    <title>Hava Durumu</title>
-  </programme>
-  <programme start="20261206060000 +0000" stop="20261206065500 +0000" channel="NTV.tr@SD">
-    <title>Haber Bülteni</title>
-  </programme>
-  <programme start="20261206065500 +0000" stop="20261206070000 +0000" channel="NTV.tr@SD">
-    <title>Hava Durumu</title>
-  </programme>
-  <programme start="20261206070000 +0000" stop="20261206071500 +0000" channel="NTV.tr@SD">
-    <title>Haber Bülteni</title>
-  </programme>
-  <programme start="20261206071500 +0000" stop="20261206075000 +0000" channel="NTV.tr@SD">
-    <title>Çevre İçin Takipte Derinlerde</title>
-  </programme>
-  <programme start="20261206075000 +0000" stop="20261206075500 +0000" channel="NTV.tr@SD">
-    <title>Türkiye'nin Anıt Ağaçları</title>
-  </programme>
-  <programme start="20261206075500 +0000" stop="20261206080000 +0000" channel="NTV.tr@SD">
-    <title>Hava Durumu</title>
-  </programme>
-  <programme start="20261206080000 +0000" stop="20261206081500 +0000" channel="NTV.tr@SD">
-    <title>Haber Bülteni</title>
-  </programme>
-  <programme start="20261206081500 +0000" stop="20261206085500 +0000" channel="NTV.tr@SD">
-    <title>Birol Güven İle Beyaz Perde</title>
-  </programme>
-  <programme start="20261206085500 +0000" stop="20261206090000 +0000" channel="NTV.tr@SD">
-    <title>Hava Durumu</title>
-  </programme>
-  <programme start="20261206090000 +0000" stop="20261206091500 +0000" channel="NTV.tr@SD">
-    <title>Haber Bülteni</title>
-  </programme>
-  <programme start="20261206091500 +0000" stop="20261206094500 +0000" channel="NTV.tr@SD">
-    <title>Anadoludakiler</title>
-  </programme>
-  <programme start="20261206094500 +0000" stop="20261206095500 +0000" channel="NTV.tr@SD">
-    <title>Spor</title>
-  </programme>
-  <programme start="20261206095500 +0000" stop="20261206100000 +0000" channel="NTV.tr@SD">
-    <title>Hava Durumu</title>
-  </programme>
-  <programme start="20261206100000 +0000" stop="20261206105500 +0000" channel="NTV.tr@SD">
-    <title>Haber Bülteni</title>
-  </programme>
-  <programme start="20261206105500 +0000" stop="20261206110000 +0000" channel="NTV.tr@SD">
-    <title>Hava Durumu</title>
-  </programme>
-  <programme start="20261206110000 +0000" stop="20261206111500 +0000" channel="NTV.tr@SD">
-    <title>Haber Bülteni</title>
-  </programme>
-  <programme start="20261206111500 +0000" stop="20261206114500 +0000" channel="NTV.tr@SD">
-    <title>Tekno Hayat</title>
-  </programme>
-  <programme start="20261206114500 +0000" stop="20261206115500 +0000" channel="NTV.tr@SD">
-    <title>Spor</title>
-  </programme>
-  <programme start="20261206115500 +0000" stop="20261206120000 +0000" channel="NTV.tr@SD">
-    <title>Hava Durumu</title>
-  </programme>
-  <programme start="20261206120000 +0000" stop="20261206123000 +0000" channel="NTV.tr@SD">
-    <title>Haber Bülteni</title>
-  </programme>
-  <programme start="20261206123000 +0000" stop="20261206124500 +0000" channel="NTV.tr@SD">
-    <title>Müze Ziyaretçisi</title>
-  </programme>
-  <programme start="20261206124500 +0000" stop="20261206125500 +0000" channel="NTV.tr@SD">
-    <title>Spor</title>
-  </programme>
-  <programme start="20261206125500 +0000" stop="20261206130000 +0000" channel="NTV.tr@SD">
-    <title>Hava Durumu</title>
-  </programme>
-  <programme start="20261206130000 +0000" stop="20261206133500 +0000" channel="NTV.tr@SD">
-    <title>Haber Bülteni</title>
-  </programme>
-  <programme start="20261206133500 +0000" stop="20261206135500 +0000" channel="NTV.tr@SD">
-    <title>Yeşil Ekran</title>
-  </programme>
-  <programme start="20261206135500 +0000" stop="20261206140000 +0000" channel="NTV.tr@SD">
-    <title>Hava Durumu</title>
-  </programme>
-  <programme start="20261206140000 +0000" stop="20261206145500 +0000" channel="NTV.tr@SD">
-    <title>Haber Bülteni</title>
-  </programme>
-  <programme start="20261206145500 +0000" stop="20261206150000 +0000" channel="NTV.tr@SD">
-    <title>Hava Durumu</title>
-  </programme>
-  <programme start="20261206150000 +0000" stop="20261206151500 +0000" channel="NTV.tr@SD">
-    <title>Haber Bülteni</title>
-  </programme>
-  <programme start="20261206151500 +0000" stop="20261206152500 +0000" channel="NTV.tr@SD">
-    <title>Spor</title>
-  </programme>
-  <programme start="20261206152500 +0000" stop="20261206153000 +0000" channel="NTV.tr@SD">
-    <title>Uzman Bakışı</title>
-  </programme>
-  <programme start="20261206153000 +0000" stop="20261206155500 +0000" channel="NTV.tr@SD">
-    <title>0---gt;100</title>
-  </programme>
-  <programme start="20261206155500 +0000" stop="20261206160000 +0000" channel="NTV.tr@SD">
-    <title>Hava Durumu</title>
-  </programme>
-  <programme start="20261206160000 +0000" stop="20261206161500 +0000" channel="NTV.tr@SD">
-    <title>Haber Bülteni</title>
-  </programme>
-  <programme start="20261206161500 +0000" stop="20261206165500 +0000" channel="NTV.tr@SD">
-    <title>Osman Müftüoğlu İle Yaşasın Hayat</title>
-  </programme>
-  <programme start="20261206165500 +0000" stop="20261206170000 +0000" channel="NTV.tr@SD">
-    <title>Hava Durumu</title>
-  </programme>
-  <programme start="20261206170000 +0000" stop="20261206175500 +0000" channel="NTV.tr@SD">
-    <title>Ana Haber</title>
-  </programme>
-  <programme start="20261206175500 +0000" stop="20261206180000 +0000" channel="NTV.tr@SD">
-    <title>Hava Durumu</title>
-  </programme>
-  <programme start="20261206180000 +0000" stop="20261206180500 +0000" channel="NTV.tr@SD">
-    <title>Haber Bülteni</title>
-  </programme>
-  <programme start="20261206180500 +0000" stop="20261206185500 +0000" channel="NTV.tr@SD">
-    <title>Mete Çubukçu İle Pasaport</title>
-  </programme>
-  <programme start="20261206185500 +0000" stop="20261206190000 +0000" channel="NTV.tr@SD">
-    <title>Hava Durumu</title>
-  </programme>
-  <programme start="20261206190000 +0000" stop="20261206191500 +0000" channel="NTV.tr@SD">
-    <title>Haber Bülteni</title>
-  </programme>
-  <programme start="20261206191500 +0000" stop="20261206195500 +0000" channel="NTV.tr@SD">
-    <title>Göründüğü Gibi Değil</title>
-  </programme>
-  <programme start="20261206195500 +0000" stop="20261206200000 +0000" channel="NTV.tr@SD">
-    <title>Hava Durumu</title>
-  </programme>
-  <programme start="20261206200000 +0000" stop="20261206205500 +0000" channel="NTV.tr@SD">
-    <title>Haber Bülteni</title>
-  </programme>
-  <programme start="20261206205500 +0000" stop="20261207205900 +0000" channel="NTV.tr@SD">
-    <title>Hava Durumu</title>
-  </programme>
-  <programme start="20261205170000 +0000" stop="20261205211500 +0000" channel="StarTV.tr@SD">
-    <title>Başkalarının Hayatı</title>
-  </programme>
-  <programme start="20261205211500 +0000" stop="20261205235000 +0000" channel="StarTV.tr@SD">
-    <title>Tuzlu Kahve</title>
-  </programme>
-  <programme start="20261205235000 +0000" stop="20261206020000 +0000" channel="StarTV.tr@SD">
-    <title>Sevdiğim Sensin</title>
-  </programme>
-  <programme start="20261206020000 +0000" stop="20261206024500 +0000" channel="StarTV.tr@SD">
-    <title>Fazilet Hanım ve Kızları</title>
-  </programme>
-  <programme start="20261206024500 +0000" stop="20261206053000 +0000" channel="StarTV.tr@SD">
-    <title>Hayat Bazen Tatlıdır</title>
-  </programme>
-  <programme start="20261206053000 +0000" stop="20261206080000 +0000" channel="StarTV.tr@SD">
-    <title>Başkalarının Hayatı</title>
-  </programme>
-  <programme start="20261206080000 +0000" stop="20261206090000 +0000" channel="StarTV.tr@SD">
-    <title>Tülin Şahin ile Moda</title>
-  </programme>
-  <programme start="20261206090000 +0000" stop="20261206110000 +0000" channel="StarTV.tr@SD">
-    <title>Vahe ile Evdeki Mutluluk</title>
-  </programme>
-  <programme start="20261206110000 +0000" stop="20261206123000 +0000" channel="StarTV.tr@SD">
-    <title>Bir Şansım Olsa</title>
-  </programme>
-  <programme start="20261206123000 +0000" stop="20261206160000 +0000" channel="StarTV.tr@SD">
-    <title>Tuzlu Kahve</title>
-  </programme>
-  <programme start="20261206160000 +0000" stop="20261206170000 +0000" channel="StarTV.tr@SD">
-    <title>Star Haber</title>
-    <new />
-  </programme>
-  <programme start="20261206170000 +0000" stop="20261206184500 +0000" channel="StarTV.tr@SD">
-    <title>Bitirim İkili 3</title>
-  </programme>
-  <programme start="20261206184500 +0000" stop="20261206201500 +0000" channel="StarTV.tr@SD">
-    <title>Bitirim İkili 3</title>
-  </programme>
-  <programme start="20261206201500 +0000" stop="20261206223000 +0000" channel="StarTV.tr@SD">
-    <title>Sevdiğim Sensin</title>
-  </programme>
-  <programme start="20261206223000 +0000" stop="20261207010000 +0000" channel="StarTV.tr@SD">
-    <title>Tuzlu Kahve</title>
-  </programme>
-  <programme start="20261207010000 +0000" stop="20261207020000 +0000" channel="StarTV.tr@SD">
-    <title>Türk Müziği</title>
-  </programme>
-  <programme start="20261207020000 +0000" stop="20261207040000 +0000" channel="StarTV.tr@SD">
-    <title>Hayat Bazen Tatlıdır</title>
-  </programme>
-  <programme start="20261207040000 +0000" stop="20261207051500 +0000" channel="StarTV.tr@SD">
-    <title>Kaderimin Oyunu</title>
-  </programme>
-  <programme start="20261207051500 +0000" stop="20261207053000 +0000" channel="StarTV.tr@SD">
-    <title>Bugüne Başlarken</title>
-  </programme>
-  <programme start="20261207053000 +0000" stop="20261207071500 +0000" channel="StarTV.tr@SD">
-    <title>Cansu Canan ile Bugün</title>
-    <new />
-  </programme>
-  <programme start="20261207071500 +0000" stop="20261207101500 +0000" channel="StarTV.tr@SD">
-    <title>Sefirin Kızı</title>
-  </programme>
-  <programme start="20261207101500 +0000" stop="20261207120000 +0000" channel="StarTV.tr@SD">
-    <title>Fazilet Hanım ve Kızları</title>
-  </programme>
-  <programme start="20261207120000 +0000" stop="20261207160000 +0000" channel="StarTV.tr@SD">
-    <title>Didem Arslan Yılmaz'la Vazgeçme</title>
-  </programme>
-  <programme start="20261207160000 +0000" stop="20261207170000 +0000" channel="StarTV.tr@SD">
-    <title>Star Haber</title>
-    <new />
-  </programme>
-  <programme start="20261207170000 +0000" stop="20261207193000 +0000" channel="StarTV.tr@SD">
-    <title>Eyyvah Eyvah 2</title>
-  </programme>
-  <programme start="20261207193000 +0000" stop="20261207213000 +0000" channel="StarTV.tr@SD">
-    <title>Eyyvah Eyvah 2</title>
-  </programme>
-  <programme start="20261207213000 +0000" stop="20261208000000 +0000" channel="StarTV.tr@SD">
-    <title>Tuzlu Kahve</title>
-  </programme>
-  <programme start="20261205170000 +0000" stop="20261205183000 +0000" channel="TRT3.tr@SD">
-    <title>Avrupa Sahnesi</title>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261205183000 +0000" stop="20261205190000 +0000" channel="TRT3.tr@SD">
-    <title>Euroleague Özetler</title>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261205190000 +0000" stop="20261205210000 +0000" channel="TRT3.tr@SD">
-    <title>Spor Haftasonu</title>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261205210000 +0000" stop="20261205230000 +0000" channel="TRT3.tr@SD">
-    <title>Manisa – Bandırma Spor</title>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261205230000 +0000" stop="20261206000000 +0000" channel="TRT3.tr@SD">
-    <title>Aktüel Futbol</title>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261206000000 +0000" stop="20261206020000 +0000" channel="TRT3.tr@SD">
-    <title>İstanbulspor – Ümraniyespor</title>
-    <date>20261206</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261206020000 +0000" stop="20261206040000 +0000" channel="TRT3.tr@SD">
-    <title>Stadyum</title>
-    <date>20261206</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261206040000 +0000" stop="20261206060000 +0000" channel="TRT3.tr@SD">
-    <title>Teknik Analiz</title>
-    <date>20261206</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261206060000 +0000" stop="20261206070000 +0000" channel="TRT3.tr@SD">
-    <title>Futbol Gecesi</title>
-    <date>20261206</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261206070000 +0000" stop="20261206084500 +0000" channel="TRT3.tr@SD">
-    <title>Dover Athletic-Leicester City</title>
-    <date>20261206</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261206084500 +0000" stop="20261206103000 +0000" channel="TRT3.tr@SD">
-    <title>Barrow-Kidderminster Harriers</title>
-    <date>20261206</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261206103000 +0000" stop="20261206110000 +0000" channel="TRT3.tr@SD">
-    <title>Euroleague Özetler</title>
-    <date>20261206</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261206110000 +0000" stop="20261206115800 +0000" channel="TRT3.tr@SD">
-    <title>UEFA Avrupa Ligi Özetler</title>
-    <date>20261206</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261206115800 +0000" stop="20261206120000 +0000" channel="TRT3.tr@SD">
-    <title>İstiklal Marşı</title>
-    <date>20261206</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261206120000 +0000" stop="20261206140000 +0000" channel="TRT3.tr@SD">
-    <title>Teknik Analiz</title>
-    <date>20261206</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261206140000 +0000" stop="20261206143000 +0000" channel="TRT3.tr@SD">
-    <title>UEFA Avrupa Ligi Özetler</title>
-    <date>20261206</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261206143000 +0000" stop="20261206170000 +0000" channel="TRT3.tr@SD">
-    <title>Hafta Sonu Manşet</title>
-    <date>20261206</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261206170000 +0000" stop="20261206183000 +0000" channel="TRT3.tr@SD">
-    <title>Yüz Yüze Futbol</title>
-    <date>20261206</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261206183000 +0000" stop="20261206203000 +0000" channel="TRT3.tr@SD">
-    <title>Trendyol 1.lig Futbol Karşılaşması 17.haftametro Holding Kayserispor – Bodrum Fk</title>
-    <date>20261206</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261206203000 +0000" stop="20261206210000 +0000" channel="TRT3.tr@SD">
-    <title>Spor Bülteni</title>
-    <date>20261206</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261206210000 +0000" stop="20261206230000 +0000" channel="TRT3.tr@SD">
-    <title>Trendyol 1.lig Futbol Karşılaşması 17.haftamuğlaspor – Antalyaspor</title>
-    <date>20261206</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261206230000 +0000" stop="20261207000000 +0000" channel="TRT3.tr@SD">
-    <title>Aktüel Futbol</title>
-    <date>20261206</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261207000000 +0000" stop="20261207020000 +0000" channel="TRT3.tr@SD">
-    <title>Trendyol 1.lig Futbol Karşılaşması 17.haftabursaspor – Boluspor</title>
-    <date>20261207</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261207020000 +0000" stop="20261208000000 +0000" channel="TRT3.tr@SD">
-    <title>Stadyum</title>
-    <date>20261207</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261205173000 +0000" stop="20261205180000 +0000" channel="TVDen.tr@SD">
-    <title>Auslandsreport</title>
-  </programme>
-  <programme start="20261205180000 +0000" stop="20261205181000 +0000" channel="TVDen.tr@SD">
-    <title>Nachrichten</title>
-  </programme>
-  <programme start="20261205181000 +0000" stop="20261205190000 +0000" channel="TVDen.tr@SD">
-    <title>Top Secret! Die geheimsten Orte der Welt</title>
-  </programme>
-  <programme start="20261205190000 +0000" stop="20261205191500 +0000" channel="TVDen.tr@SD">
-    <title>Nachrichten</title>
-  </programme>
-  <programme start="20261205191500 +0000" stop="20261205200500 +0000" channel="TVDen.tr@SD">
-    <title>Hotspot Straße - Unglaubliche Unfälle</title>
   </programme>
   <programme start="20261205200500 +0000" stop="20261205210000 +0000" channel="TVDen.tr@SD">
     <title>Hotspot Straße - Unglaubliche Unfälle</title>
@@ -5437,33 +4243,1123 @@
   <programme start="20261207231500 +0000" stop="20261207234500 +0000" channel="TVDen.tr@SD">
     <title>SPIEGEL TV</title>
   </programme>
-  <programme start="20261205170000 +0000" stop="20261205185500 +0000" channel="AHaber.tr@SD">
-    <title>Ajans Hafta Sonu</title>
-    <date>20261205</date>
+  <programme start="20261207234500 +0000" stop="20261208004000 +0000" channel="TVDen.tr@SD">
+    <title>Supermacht China - Kampf um die Welt</title>
+  </programme>
+  <programme start="20261208004000 +0000" stop="20261208012500 +0000" channel="TVDen.tr@SD">
+    <title>Rohstoff-Rausch</title>
+  </programme>
+  <programme start="20261208012500 +0000" stop="20261208021000 +0000" channel="TVDen.tr@SD">
+    <title>Rohstoff-Rausch</title>
+  </programme>
+  <programme start="20261208021000 +0000" stop="20261208025000 +0000" channel="TVDen.tr@SD">
+    <title>Supermacht China - Kampf um die Welt</title>
+  </programme>
+  <programme start="20261208025000 +0000" stop="20261208033000 +0000" channel="TVDen.tr@SD">
+    <title>Rohstoff-Rausch</title>
+  </programme>
+  <programme start="20261205190000 +0000" stop="20261205210000 +0000" channel="VavTV.tr@SD">
+    <title>Gençlerle Baş Başa</title>
+  </programme>
+  <programme start="20261205210000 +0000" stop="20261205220000 +0000" channel="VavTV.tr@SD">
+    <title>Sende Kalan</title>
+  </programme>
+  <programme start="20261205220000 +0000" stop="20261205223000 +0000" channel="VavTV.tr@SD">
+    <title>Mevlid Belgeseli</title>
+  </programme>
+  <programme start="20261205223000 +0000" stop="20261205230000 +0000" channel="VavTV.tr@SD">
+    <title>VAV Nağme</title>
+  </programme>
+  <programme start="20261205230000 +0000" stop="20261206000000 +0000" channel="VavTV.tr@SD">
+    <title>Mukabele</title>
+  </programme>
+  <programme start="20261206000000 +0000" stop="20261206014500 +0000" channel="VavTV.tr@SD">
+    <title>Yüzler Ve İzler</title>
+  </programme>
+  <programme start="20261206014500 +0000" stop="20261206020000 +0000" channel="VavTV.tr@SD">
+    <title>Hikayelerle 40 Hadis</title>
+  </programme>
+  <programme start="20261206020000 +0000" stop="20261206040000 +0000" channel="VavTV.tr@SD">
+    <title>Göğerenler</title>
+  </programme>
+  <programme start="20261206040000 +0000" stop="20261206050000 +0000" channel="VavTV.tr@SD">
+    <title>Mukabele</title>
+  </programme>
+  <programme start="20261206050000 +0000" stop="20261206064500 +0000" channel="VavTV.tr@SD">
+    <title>Güzel Yaşamak</title>
+  </programme>
+  <programme start="20261206064500 +0000" stop="20261206070000 +0000" channel="VavTV.tr@SD">
+    <title>Hikayelerle 40 Hadis</title>
+  </programme>
+  <programme start="20261206070000 +0000" stop="20261206080000 +0000" channel="VavTV.tr@SD">
+    <title>Şehrin Ruhu</title>
+  </programme>
+  <programme start="20261206080000 +0000" stop="20261206090000 +0000" channel="VavTV.tr@SD">
+    <title>Vakti Geldi</title>
+  </programme>
+  <programme start="20261206090000 +0000" stop="20261206091500 +0000" channel="VavTV.tr@SD">
+    <title>Sevgilinin Yolunda</title>
+  </programme>
+  <programme start="20261206091500 +0000" stop="20261206100000 +0000" channel="VavTV.tr@SD">
+    <title>Tarihin İçinden</title>
+  </programme>
+  <programme start="20261206100000 +0000" stop="20261206110000 +0000" channel="VavTV.tr@SD">
+    <title>Nefs Ülkesi</title>
+  </programme>
+  <programme start="20261206110000 +0000" stop="20261206130000 +0000" channel="VavTV.tr@SD">
+    <title>Derdimiz Hayat</title>
+  </programme>
+  <programme start="20261206130000 +0000" stop="20261206143000 +0000" channel="VavTV.tr@SD">
+    <title>Açık Medeniyet</title>
+  </programme>
+  <programme start="20261206143000 +0000" stop="20261206160000 +0000" channel="VavTV.tr@SD">
+    <title>Hayata Dokunmak</title>
+  </programme>
+  <programme start="20261206160000 +0000" stop="20261206170000 +0000" channel="VavTV.tr@SD">
+    <title>Selçuklular Çağı</title>
+  </programme>
+  <programme start="20261206170000 +0000" stop="20261206180000 +0000" channel="VavTV.tr@SD">
+    <title>Ailede Benden Bize</title>
+  </programme>
+  <programme start="20261206180000 +0000" stop="20261206190000 +0000" channel="VavTV.tr@SD">
+    <title>Referans</title>
+  </programme>
+  <programme start="20261206190000 +0000" stop="20261206220000 +0000" channel="VavTV.tr@SD">
+    <title>Hz. Muhammed: Allah'ın Elçisi</title>
+  </programme>
+  <programme start="20261206220000 +0000" stop="20261206223000 +0000" channel="VavTV.tr@SD">
+    <title>Mevlid Belgeseli 01:00-01:30 29.</title>
+  </programme>
+  <programme start="20261206223000 +0000" stop="20261206224500 +0000" channel="VavTV.tr@SD">
+    <title>VAV Nağme</title>
+  </programme>
+  <programme start="20261206224500 +0000" stop="20261206230000 +0000" channel="VavTV.tr@SD">
+    <title>Aramızdaki Kelimeler</title>
+  </programme>
+  <programme start="20261206230000 +0000" stop="20261207000000 +0000" channel="VavTV.tr@SD">
+    <title>Mukabele</title>
+  </programme>
+  <programme start="20261207000000 +0000" stop="20261207014500 +0000" channel="VavTV.tr@SD">
+    <title>Doğu'dan Batı'ya Tarih</title>
+  </programme>
+  <programme start="20261207014500 +0000" stop="20261207020000 +0000" channel="VavTV.tr@SD">
+    <title>Hikayelerle 40 Hadis</title>
+  </programme>
+  <programme start="20261207020000 +0000" stop="20261207040000 +0000" channel="VavTV.tr@SD">
+    <title>Son Davet</title>
+  </programme>
+  <programme start="20261207040000 +0000" stop="20261207050000 +0000" channel="VavTV.tr@SD">
+    <title>Mukabele</title>
+  </programme>
+  <programme start="20261207050000 +0000" stop="20261207060000 +0000" channel="VavTV.tr@SD">
+    <title>Rahmet Elçisi</title>
+  </programme>
+  <programme start="20261207060000 +0000" stop="20261207070000 +0000" channel="VavTV.tr@SD">
+    <title>İslam'ın Işığında Günümüz Meseleleri</title>
+  </programme>
+  <programme start="20261207070000 +0000" stop="20261207084500 +0000" channel="VavTV.tr@SD">
+    <title>Kendini Bilmek</title>
+  </programme>
+  <programme start="20261207084500 +0000" stop="20261207090000 +0000" channel="VavTV.tr@SD">
+    <title>Hikayelerle 40 Hadis</title>
+  </programme>
+  <programme start="20261207090000 +0000" stop="20261207100000 +0000" channel="VavTV.tr@SD">
+    <title>Bizim Sanatımız</title>
+  </programme>
+  <programme start="20261207100000 +0000" stop="20261207110000 +0000" channel="VavTV.tr@SD">
+    <title>Anda Olmak</title>
+  </programme>
+  <programme start="20261207110000 +0000" stop="20261207120000 +0000" channel="VavTV.tr@SD">
+    <title>Sorun Kalmasın</title>
+  </programme>
+  <programme start="20261207120000 +0000" stop="20261207130000 +0000" channel="VavTV.tr@SD">
+    <title>Kırılma</title>
+  </programme>
+  <programme start="20261207130000 +0000" stop="20261207140000 +0000" channel="VavTV.tr@SD">
+    <title>Ayraç</title>
+  </programme>
+  <programme start="20261207140000 +0000" stop="20261207150000 +0000" channel="VavTV.tr@SD">
+    <title>İslam'ın Işığında Günümüz Meseleleri</title>
+  </programme>
+  <programme start="20261207150000 +0000" stop="20261207160000 +0000" channel="VavTV.tr@SD">
+    <title>Selçuklular Çağı</title>
+  </programme>
+  <programme start="20261207160000 +0000" stop="20261207170000 +0000" channel="VavTV.tr@SD">
+    <title>Mevlid Belgeseli Özel Bölüm</title>
+  </programme>
+  <programme start="20261207170000 +0000" stop="20261207190000 +0000" channel="VavTV.tr@SD">
+    <title>Millet Kırathanesi</title>
+  </programme>
+  <programme start="20261207190000 +0000" stop="20261207200000 +0000" channel="VavTV.tr@SD">
+    <title>Pergelin Ayağı</title>
+  </programme>
+  <programme start="20261207200000 +0000" stop="20261207220000 +0000" channel="VavTV.tr@SD">
+    <title>Açık Medeniyet</title>
+  </programme>
+  <programme start="20261207220000 +0000" stop="20261207223000 +0000" channel="VavTV.tr@SD">
+    <title>Mevlid Belgeseli</title>
+  </programme>
+  <programme start="20261207223000 +0000" stop="20261207230000 +0000" channel="VavTV.tr@SD">
+    <title>VAV Nağme</title>
+  </programme>
+  <programme start="20261207230000 +0000" stop="20261208000000 +0000" channel="VavTV.tr@SD">
+    <title>Mukabele</title>
+  </programme>
+  <programme start="20261208000000 +0000" stop="20261208014500 +0000" channel="VavTV.tr@SD">
+    <title>Anıların İzinde</title>
+  </programme>
+  <programme start="20261208014500 +0000" stop="20261208020000 +0000" channel="VavTV.tr@SD">
+    <title>Hikayelerle 40 Hadis</title>
+  </programme>
+  <programme start="20261208020000 +0000" stop="20261208040000 +0000" channel="VavTV.tr@SD">
+    <title>Kendini Bilmek</title>
+  </programme>
+  <programme start="20261205202000 +0000" stop="20261205220000 +0000" channel="ZarokTV.tr@SD">
+    <title>Honeymoon Blues</title>
+  </programme>
+  <programme start="20261205220000 +0000" stop="20261205235500 +0000" channel="ZarokTV.tr@SD">
+    <title>To Love And Protect</title>
+  </programme>
+  <programme start="20261205235500 +0000" stop="20261206020500 +0000" channel="ZarokTV.tr@SD">
+    <title>The Other Side Of a Coin</title>
+  </programme>
+  <programme start="20261206020500 +0000" stop="20261206040000 +0000" channel="ZarokTV.tr@SD">
+    <title>The Last Piece Of Me</title>
+  </programme>
+  <programme start="20261206040000 +0000" stop="20261206054000 +0000" channel="ZarokTV.tr@SD">
+    <title>Conquest</title>
+  </programme>
+  <programme start="20261206054000 +0000" stop="20261206075500 +0000" channel="ZarokTV.tr@SD">
+    <title>Rough Day</title>
+  </programme>
+  <programme start="20261206075500 +0000" stop="20261206082500 +0000" channel="ZarokTV.tr@SD">
+    <title>Living In Abuja</title>
+  </programme>
+  <programme start="20261206082500 +0000" stop="20261206085500 +0000" channel="ZarokTV.tr@SD">
+    <title>Living In Abuja</title>
+  </programme>
+  <programme start="20261206085500 +0000" stop="20261206092500 +0000" channel="ZarokTV.tr@SD">
+    <title>Living In Abuja</title>
+  </programme>
+  <programme start="20261206092500 +0000" stop="20261206100000 +0000" channel="ZarokTV.tr@SD">
+    <title>Living In Abuja</title>
+  </programme>
+  <programme start="20261206100000 +0000" stop="20261206103000 +0000" channel="ZarokTV.tr@SD">
+    <title>Living In Abuja</title>
+  </programme>
+  <programme start="20261206103000 +0000" stop="20261206130000 +0000" channel="ZarokTV.tr@SD">
+    <title>The Heart Fragrance</title>
+  </programme>
+  <programme start="20261206130000 +0000" stop="20261206151000 +0000" channel="ZarokTV.tr@SD">
+    <title>The Ghost And The Tout Too</title>
+  </programme>
+  <programme start="20261206151000 +0000" stop="20261206164000 +0000" channel="ZarokTV.tr@SD">
+    <title>The CEO And I</title>
+  </programme>
+  <programme start="20261206164000 +0000" stop="20261206183000 +0000" channel="ZarokTV.tr@SD">
+    <title>Now That We Are Married</title>
+  </programme>
+  <programme start="20261206183000 +0000" stop="20261206190500 +0000" channel="ZarokTV.tr@SD">
+    <title>Old Model</title>
+  </programme>
+  <programme start="20261206190500 +0000" stop="20261206194000 +0000" channel="ZarokTV.tr@SD">
+    <title>Old Model</title>
+  </programme>
+  <programme start="20261206194000 +0000" stop="20261206201000 +0000" channel="ZarokTV.tr@SD">
+    <title>The Scoop</title>
+  </programme>
+  <programme start="20261206201000 +0000" stop="20261208212000 +0000" channel="ZarokTV.tr@SD">
+    <title>Superstar</title>
+  </programme>
+  <programme start="20261206000000 +0000" stop="20261206010000 +0000" channel="ATVAvrupa.tr@SD">
+    <title>ATV Ana Haber Bülteni</title>
+    <date>20261206</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261205185500 +0000" stop="20261205190000 +0000" channel="AHaber.tr@SD">
+  <programme start="20261206010000 +0000" stop="20261206025000 +0000" channel="ATVAvrupa.tr@SD">
+    <title>Yerli Dizi</title>
+    <date>20261206</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261206025000 +0000" stop="20261206045000 +0000" channel="ATVAvrupa.tr@SD">
+    <title>Yerli Dizi</title>
+    <date>20261206</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261206045000 +0000" stop="20261206052000 +0000" channel="ATVAvrupa.tr@SD">
+    <title>Yerli Dizi</title>
+    <date>20261206</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261206052000 +0000" stop="20261206072000 +0000" channel="ATVAvrupa.tr@SD">
+    <title>Yerli Dizi</title>
+    <date>20261206</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261206072000 +0000" stop="20261206103000 +0000" channel="ATVAvrupa.tr@SD">
+    <title>Bir Gece Masalı</title>
+    <date>20261206</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261206103000 +0000" stop="20261206123000 +0000" channel="ATVAvrupa.tr@SD">
+    <title>La Fleur Pensée</title>
+    <date>20261206</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261206123000 +0000" stop="20261206150000 +0000" channel="ATVAvrupa.tr@SD">
+    <title>ATV'de Hafta Sonu</title>
+    <date>20261206</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261206150000 +0000" stop="20261206162000 +0000" channel="ATVAvrupa.tr@SD">
+    <title>Nihat Hatipoğlu İle Kuran Ve Sünnet</title>
+    <date>20261206</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261206162000 +0000" stop="20261206171000 +0000" channel="ATVAvrupa.tr@SD">
+    <title>Dizi TV</title>
+    <date>20261206</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261206171000 +0000" stop="20261206203000 +0000" channel="ATVAvrupa.tr@SD">
+    <title>Yerli Dizi</title>
+    <date>20261206</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261206203000 +0000" stop="20261207000000 +0000" channel="ATVAvrupa.tr@SD">
+    <title>Yerli Dizi</title>
+    <date>20261206</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261207000000 +0000" stop="20261207010000 +0000" channel="ATVAvrupa.tr@SD">
+    <title>ATV Ana Haber Bülteni</title>
+    <date>20261207</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261207010000 +0000" stop="20261207025000 +0000" channel="ATVAvrupa.tr@SD">
+    <title>Yerli Dizi</title>
+    <date>20261207</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261207025000 +0000" stop="20261207045000 +0000" channel="ATVAvrupa.tr@SD">
+    <title>Yerli Dizi</title>
+    <date>20261207</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261207045000 +0000" stop="20261207052000 +0000" channel="ATVAvrupa.tr@SD">
+    <title>Yerli Dizi</title>
+    <date>20261207</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261207052000 +0000" stop="20261207072000 +0000" channel="ATVAvrupa.tr@SD">
+    <title>Yerli Dizi</title>
+    <date>20261207</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261207072000 +0000" stop="20261207100000 +0000" channel="ATVAvrupa.tr@SD">
+    <title>Bir Gece Masalı</title>
+    <date>20261207</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261207100000 +0000" stop="20261207130000 +0000" channel="ATVAvrupa.tr@SD">
+    <title>La Fleur Pensée</title>
+    <date>20261207</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261207130000 +0000" stop="20261207150000 +0000" channel="ATVAvrupa.tr@SD">
+    <title>Kahvaltı Haberleri</title>
+    <date>20261207</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261207150000 +0000" stop="20261207180000 +0000" channel="ATVAvrupa.tr@SD">
+    <title>Müge Anlı ile Tatlı Sert</title>
+    <date>20261207</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261207180000 +0000" stop="20261207190000 +0000" channel="ATVAvrupa.tr@SD">
+    <title>ATV Gün Ortası</title>
+    <date>20261207</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261207190000 +0000" stop="20261207210000 +0000" channel="ATVAvrupa.tr@SD">
+    <title>Altı Üstü Istanbul</title>
+    <date>20261207</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261207210000 +0000" stop="20261208000000 +0000" channel="ATVAvrupa.tr@SD">
+    <title>Esra Erol'da</title>
+    <date>20261207</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261208000000 +0000" stop="20261208005000 +0000" channel="ATVAvrupa.tr@SD">
+    <title>ATV Ana Haber Bülteni</title>
+    <date>20261208</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261208005000 +0000" stop="20261208010000 +0000" channel="ATVAvrupa.tr@SD">
+    <title>Avrupa Haber</title>
+    <date>20261208</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261208010000 +0000" stop="20261208052000 +0000" channel="ATVAvrupa.tr@SD">
+    <title>Altı Üstü Istanbul</title>
+    <date>20261208</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261205202000 +0000" stop="20261205232000 +0000" channel="ATV.tr@SD">
+    <title>Altı Üstü İstanbul</title>
+  </programme>
+  <programme start="20261205232000 +0000" stop="20261206020000 +0000" channel="ATV.tr@SD">
+    <title>Gözleri KaraDeniz</title>
+  </programme>
+  <programme start="20261206020000 +0000" stop="20261206043000 +0000" channel="ATV.tr@SD">
+    <title>Hercai</title>
+  </programme>
+  <programme start="20261206043000 +0000" stop="20261206070000 +0000" channel="ATV.tr@SD">
+    <title>atv’de Hafta Sonu</title>
+    <new />
+  </programme>
+  <programme start="20261206070000 +0000" stop="20261206082000 +0000" channel="ATV.tr@SD">
+    <title>Nihat Hatipoğlu ile Kur'an ve Sünnet</title>
+  </programme>
+  <programme start="20261206082000 +0000" stop="20261206091000 +0000" channel="ATV.tr@SD">
+    <title>Dizi TV</title>
+  </programme>
+  <programme start="20261206091000 +0000" stop="20261206123000 +0000" channel="ATV.tr@SD">
+    <title>Güneşin Doğduğu Yer</title>
+  </programme>
+  <programme start="20261206123000 +0000" stop="20261206160000 +0000" channel="ATV.tr@SD">
+    <title>Altı Üstü İstanbul</title>
+  </programme>
+  <programme start="20261206160000 +0000" stop="20261206170000 +0000" channel="ATV.tr@SD">
+    <title>ATV Ana Haber</title>
+    <new />
+  </programme>
+  <programme start="20261206170000 +0000" stop="20261206202000 +0000" channel="ATV.tr@SD">
+    <title>Kim Milyoner Olmak İster?</title>
+  </programme>
+  <programme start="20261206202000 +0000" stop="20261206232000 +0000" channel="ATV.tr@SD">
+    <title>Güneşin Doğduğu Yer</title>
+  </programme>
+  <programme start="20261206232000 +0000" stop="20261207020000 +0000" channel="ATV.tr@SD">
+    <title>Gözleri KaraDeniz</title>
+  </programme>
+  <programme start="20261207020000 +0000" stop="20261207050000 +0000" channel="ATV.tr@SD">
+    <title>Hercai</title>
+  </programme>
+  <programme start="20261207050000 +0000" stop="20261207070000 +0000" channel="ATV.tr@SD">
+    <title>Kahvaltı Haberleri</title>
+    <new />
+  </programme>
+  <programme start="20261207070000 +0000" stop="20261207100000 +0000" channel="ATV.tr@SD">
+    <title>Müge Anlı ile Tatlı Sert</title>
+    <new />
+  </programme>
+  <programme start="20261207100000 +0000" stop="20261207110000 +0000" channel="ATV.tr@SD">
+    <title>Gün Ortası</title>
+    <new />
+  </programme>
+  <programme start="20261207110000 +0000" stop="20261207130000 +0000" channel="ATV.tr@SD">
+    <title>Altı Üstü İstanbul</title>
+  </programme>
+  <programme start="20261207130000 +0000" stop="20261207160000 +0000" channel="ATV.tr@SD">
+    <title>Esra Erol'da</title>
+    <new />
+  </programme>
+  <programme start="20261207160000 +0000" stop="20261207170000 +0000" channel="ATV.tr@SD">
+    <title>ATV Ana Haber</title>
+    <new />
+  </programme>
+  <programme start="20261207170000 +0000" stop="20261207212000 +0000" channel="ATV.tr@SD">
+    <title>Altı Üstü İstanbul</title>
+  </programme>
+  <programme start="20261207212000 +0000" stop="20261208000000 +0000" channel="ATV.tr@SD">
+    <title>Var Mısın Yok Musun</title>
+  </programme>
+  <programme start="20261208000000 +0000" stop="20261208023000 +0000" channel="ATV.tr@SD">
+    <title>Gözleri KaraDeniz</title>
+  </programme>
+  <programme start="20261208023000 +0000" stop="20261208050000 +0000" channel="ATV.tr@SD">
+    <title>Hercai</title>
+  </programme>
+  <programme start="20261205170000 +0000" stop="20261205211500 +0000" channel="KanalD.tr@SD">
+    <title>Güller ve Günahlar</title>
+  </programme>
+  <programme start="20261205211500 +0000" stop="20261205233000 +0000" channel="KanalD.tr@SD">
+    <title>Uzak Şehir</title>
+  </programme>
+  <programme start="20261205233000 +0000" stop="20261206023000 +0000" channel="KanalD.tr@SD">
+    <title>Susuz Yaz</title>
+  </programme>
+  <programme start="20261206023000 +0000" stop="20261206040000 +0000" channel="KanalD.tr@SD">
+    <title>Müzik Arası</title>
+  </programme>
+  <programme start="20261206040000 +0000" stop="20261206053000 +0000" channel="KanalD.tr@SD">
+    <title>Küçük Ağa</title>
+  </programme>
+  <programme start="20261206053000 +0000" stop="20261206064500 +0000" channel="KanalD.tr@SD">
+    <title>Konuştukça</title>
+  </programme>
+  <programme start="20261206064500 +0000" stop="20261206094500 +0000" channel="KanalD.tr@SD">
+    <title>Susuz Yaz</title>
+  </programme>
+  <programme start="20261206094500 +0000" stop="20261206104500 +0000" channel="KanalD.tr@SD">
+    <title>Pazar Gezmesi</title>
+  </programme>
+  <programme start="20261206104500 +0000" stop="20261206114500 +0000" channel="KanalD.tr@SD">
+    <title>Arda ile Omuz Omuza</title>
+  </programme>
+  <programme start="20261206114500 +0000" stop="20261206133000 +0000" channel="KanalD.tr@SD">
+    <title>Güller ve Günahlar</title>
+  </programme>
+  <programme start="20261206133000 +0000" stop="20261206160000 +0000" channel="KanalD.tr@SD">
+    <title>Susuz Yaz</title>
+  </programme>
+  <programme start="20261206160000 +0000" stop="20261206170000 +0000" channel="KanalD.tr@SD">
+    <title>Kanal D Ana Haber Haftasonu</title>
+    <new />
+  </programme>
+  <programme start="20261206170000 +0000" stop="20261206211500 +0000" channel="KanalD.tr@SD">
+    <title>Daha 17</title>
+  </programme>
+  <programme start="20261206211500 +0000" stop="20261206233000 +0000" channel="KanalD.tr@SD">
+    <title>Susuz Yaz</title>
+  </programme>
+  <programme start="20261206233000 +0000" stop="20261207020000 +0000" channel="KanalD.tr@SD">
+    <title>Daha 17</title>
+  </programme>
+  <programme start="20261207020000 +0000" stop="20261207040000 +0000" channel="KanalD.tr@SD">
+    <title>Üç Kız Kardeş</title>
+  </programme>
+  <programme start="20261207040000 +0000" stop="20261207060000 +0000" channel="KanalD.tr@SD">
+    <title>Küçük Ağa</title>
+  </programme>
+  <programme start="20261207060000 +0000" stop="20261207080000 +0000" channel="KanalD.tr@SD">
+    <title>Neler Oluyor Hayatta</title>
+    <new />
+  </programme>
+  <programme start="20261207080000 +0000" stop="20261207104500 +0000" channel="KanalD.tr@SD">
+    <title>Susuz Yaz</title>
+  </programme>
+  <programme start="20261207104500 +0000" stop="20261207134500 +0000" channel="KanalD.tr@SD">
+    <title>Gelinim Mutfakta</title>
+  </programme>
+  <programme start="20261207134500 +0000" stop="20261207160000 +0000" channel="KanalD.tr@SD">
+    <title>Susuz Yaz</title>
+  </programme>
+  <programme start="20261207160000 +0000" stop="20261207170000 +0000" channel="KanalD.tr@SD">
+    <title>Kanal D Ana Haber</title>
+    <new />
+  </programme>
+  <programme start="20261207170000 +0000" stop="20261207211500 +0000" channel="KanalD.tr@SD">
+    <title>Uzak Şehir</title>
+  </programme>
+  <programme start="20261207211500 +0000" stop="20261208000000 +0000" channel="KanalD.tr@SD">
+    <title>Susuz Yaz</title>
+  </programme>
+  <programme start="20261208000000 +0000" stop="20261208020000 +0000" channel="KanalD.tr@SD">
+    <title>Gelinim Mutfakta</title>
+  </programme>
+  <programme start="20261208020000 +0000" stop="20261208040000 +0000" channel="KanalD.tr@SD">
+    <title>Üç Kız Kardeş</title>
+  </programme>
+  <programme start="20261205193000 +0000" stop="20261205214500 +0000" channel="NOWTV.tr@SD">
+    <title>Yeraltı</title>
+  </programme>
+  <programme start="20261205214500 +0000" stop="20261205231500 +0000" channel="NOWTV.tr@SD">
+    <title>Efsane Futbol</title>
+    <live />
+  </programme>
+  <programme start="20261205231500 +0000" stop="20261206010000 +0000" channel="NOWTV.tr@SD">
+    <title>Ali İhsan Varol ile Kumbara</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206020000 +0000" channel="NOWTV.tr@SD">
+    <title>Şevkat Yerimdar</title>
+  </programme>
+  <programme start="20261206020000 +0000" stop="20261206030000 +0000" channel="NOWTV.tr@SD">
+    <title>Şahane Hayatım</title>
+  </programme>
+  <programme start="20261206030000 +0000" stop="20261206053000 +0000" channel="NOWTV.tr@SD">
+    <title>Karagül</title>
+  </programme>
+  <programme start="20261206053000 +0000" stop="20261206081500 +0000" channel="NOWTV.tr@SD">
+    <title>Ezgi Gözeger ile Çalar Saat Hafta Sonu</title>
+    <new />
+  </programme>
+  <programme start="20261206081500 +0000" stop="20261206100000 +0000" channel="NOWTV.tr@SD">
+    <title>Merve Yıldırım İle Benden Söylemesi</title>
+    <new />
+  </programme>
+  <programme start="20261206100000 +0000" stop="20261206130000 +0000" channel="NOWTV.tr@SD">
+    <title>Ömür Usta</title>
+  </programme>
+  <programme start="20261206130000 +0000" stop="20261206160000 +0000" channel="NOWTV.tr@SD">
+    <title>Yeraltı</title>
+  </programme>
+  <programme start="20261206160000 +0000" stop="20261206170000 +0000" channel="NOWTV.tr@SD">
+    <title>Deniz Uras ile Now Ana Haber Hafta Sonu</title>
+    <new />
+  </programme>
+  <programme start="20261206170000 +0000" stop="20261206210000 +0000" channel="NOWTV.tr@SD">
+    <title>Ömür Usta</title>
+  </programme>
+  <programme start="20261206210000 +0000" stop="20261206223000 +0000" channel="NOWTV.tr@SD">
+    <title>Efsane Futbol</title>
+  </programme>
+  <programme start="20261206223000 +0000" stop="20261207003000 +0000" channel="NOWTV.tr@SD">
+    <title>Yeraltı</title>
+  </programme>
+  <programme start="20261207003000 +0000" stop="20261207020000 +0000" channel="NOWTV.tr@SD">
+    <title>Şevkat Yerimdar</title>
+  </programme>
+  <programme start="20261207020000 +0000" stop="20261207030000 +0000" channel="NOWTV.tr@SD">
+    <title>Şahane Hayatım</title>
+  </programme>
+  <programme start="20261207030000 +0000" stop="20261207041500 +0000" channel="NOWTV.tr@SD">
+    <title>Karagül</title>
+  </programme>
+  <programme start="20261207041500 +0000" stop="20261207050000 +0000" channel="NOWTV.tr@SD">
+    <title>Zafer Söken ile İlk Bakış</title>
+    <new />
+  </programme>
+  <programme start="20261207050000 +0000" stop="20261207080000 +0000" channel="NOWTV.tr@SD">
+    <title>İlker Karagöz İle Çalar Saat Hafta Sonu</title>
+    <new />
+  </programme>
+  <programme start="20261207080000 +0000" stop="20261207094500 +0000" channel="NOWTV.tr@SD">
+    <title>Çağla ile Yeni Bir Gün</title>
+    <new />
+  </programme>
+  <programme start="20261207094500 +0000" stop="20261207113000 +0000" channel="NOWTV.tr@SD">
+    <title>Yasak Elma</title>
+  </programme>
+  <programme start="20261207113000 +0000" stop="20261207143000 +0000" channel="NOWTV.tr@SD">
+    <title>Ömür Usta</title>
+  </programme>
+  <programme start="20261207143000 +0000" stop="20261207160000 +0000" channel="NOWTV.tr@SD">
+    <title>Ali İhsan Varol ile Kumbara</title>
+  </programme>
+  <programme start="20261207160000 +0000" stop="20261207170000 +0000" channel="NOWTV.tr@SD">
+    <title>Ozan Gündoğdu ile NOW Ana Haber</title>
+    <new />
+  </programme>
+  <programme start="20261207170000 +0000" stop="20261207201500 +0000" channel="NOWTV.tr@SD">
+    <title>Anne Yarısı</title>
+  </programme>
+  <programme start="20261207201500 +0000" stop="20261207230000 +0000" channel="NOWTV.tr@SD">
+    <title>Yeraltı</title>
+  </programme>
+  <programme start="20261207230000 +0000" stop="20261208001500 +0000" channel="NOWTV.tr@SD">
+    <title>Ali İhsan Varol ile Kumbara</title>
+  </programme>
+  <programme start="20261208001500 +0000" stop="20261208020000 +0000" channel="NOWTV.tr@SD">
+    <title>Şevkat Yerimdar</title>
+  </programme>
+  <programme start="20261208020000 +0000" stop="20261208030000 +0000" channel="NOWTV.tr@SD">
+    <title>Şahane Hayatım</title>
+  </programme>
+  <programme start="20261205201500 +0000" stop="20261205205500 +0000" channel="NTV.tr@SD">
+    <title>Sinan Canan İle Açık Beyin</title>
+  </programme>
+  <programme start="20261205205500 +0000" stop="20261205210000 +0000" channel="NTV.tr@SD">
     <title>Hava Durumu</title>
-    <date>20261205</date>
+  </programme>
+  <programme start="20261205210000 +0000" stop="20261205215500 +0000" channel="NTV.tr@SD">
+    <title>Haber Bülteni</title>
+  </programme>
+  <programme start="20261205215500 +0000" stop="20261205220000 +0000" channel="NTV.tr@SD">
+    <title>Hava Durumu</title>
+  </programme>
+  <programme start="20261205220000 +0000" stop="20261205224000 +0000" channel="NTV.tr@SD">
+    <title>Haber Bülteni</title>
+  </programme>
+  <programme start="20261205224000 +0000" stop="20261205225500 +0000" channel="NTV.tr@SD">
+    <title>Müze Ziyaretçisi</title>
+  </programme>
+  <programme start="20261205225500 +0000" stop="20261205230000 +0000" channel="NTV.tr@SD">
+    <title>Hava Durumu</title>
+  </programme>
+  <programme start="20261205230000 +0000" stop="20261205235500 +0000" channel="NTV.tr@SD">
+    <title>Haber Bülteni</title>
+  </programme>
+  <programme start="20261205235500 +0000" stop="20261206000000 +0000" channel="NTV.tr@SD">
+    <title>Hava Durumu</title>
+  </programme>
+  <programme start="20261206000000 +0000" stop="20261206001500 +0000" channel="NTV.tr@SD">
+    <title>Haber Bülteni</title>
+  </programme>
+  <programme start="20261206001500 +0000" stop="20261206005500 +0000" channel="NTV.tr@SD">
+    <title>Osman Müftüoğlu İle Yaşasın Hayat</title>
+  </programme>
+  <programme start="20261206005500 +0000" stop="20261206010000 +0000" channel="NTV.tr@SD">
+    <title>Hava Durumu</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206011500 +0000" channel="NTV.tr@SD">
+    <title>Haber Bülteni</title>
+  </programme>
+  <programme start="20261206011500 +0000" stop="20261206015500 +0000" channel="NTV.tr@SD">
+    <title>Çevre İçin Takipte Derinlerde</title>
+  </programme>
+  <programme start="20261206015500 +0000" stop="20261206020000 +0000" channel="NTV.tr@SD">
+    <title>Hava Durumu</title>
+  </programme>
+  <programme start="20261206020000 +0000" stop="20261206021500 +0000" channel="NTV.tr@SD">
+    <title>Haber Bülteni</title>
+  </programme>
+  <programme start="20261206021500 +0000" stop="20261206025500 +0000" channel="NTV.tr@SD">
+    <title>Sinan Canan İle Açık Beyin</title>
+  </programme>
+  <programme start="20261206025500 +0000" stop="20261206030000 +0000" channel="NTV.tr@SD">
+    <title>Hava Durumu</title>
+  </programme>
+  <programme start="20261206030000 +0000" stop="20261206035500 +0000" channel="NTV.tr@SD">
+    <title>Haber Bülteni</title>
+  </programme>
+  <programme start="20261206035500 +0000" stop="20261206040000 +0000" channel="NTV.tr@SD">
+    <title>Hava Durumu</title>
+  </programme>
+  <programme start="20261206040000 +0000" stop="20261206043500 +0000" channel="NTV.tr@SD">
+    <title>Haber Bülteni</title>
+  </programme>
+  <programme start="20261206043500 +0000" stop="20261206045500 +0000" channel="NTV.tr@SD">
+    <title>Gece Gündüz</title>
+  </programme>
+  <programme start="20261206045500 +0000" stop="20261206050000 +0000" channel="NTV.tr@SD">
+    <title>Hava Durumu</title>
+  </programme>
+  <programme start="20261206050000 +0000" stop="20261206055500 +0000" channel="NTV.tr@SD">
+    <title>Haber Bülteni</title>
+  </programme>
+  <programme start="20261206055500 +0000" stop="20261206060000 +0000" channel="NTV.tr@SD">
+    <title>Hava Durumu</title>
+  </programme>
+  <programme start="20261206060000 +0000" stop="20261206065500 +0000" channel="NTV.tr@SD">
+    <title>Haber Bülteni</title>
+  </programme>
+  <programme start="20261206065500 +0000" stop="20261206070000 +0000" channel="NTV.tr@SD">
+    <title>Hava Durumu</title>
+  </programme>
+  <programme start="20261206070000 +0000" stop="20261206071500 +0000" channel="NTV.tr@SD">
+    <title>Haber Bülteni</title>
+  </programme>
+  <programme start="20261206071500 +0000" stop="20261206075000 +0000" channel="NTV.tr@SD">
+    <title>Çevre İçin Takipte Derinlerde</title>
+  </programme>
+  <programme start="20261206075000 +0000" stop="20261206075500 +0000" channel="NTV.tr@SD">
+    <title>Türkiye'nin Anıt Ağaçları</title>
+  </programme>
+  <programme start="20261206075500 +0000" stop="20261206080000 +0000" channel="NTV.tr@SD">
+    <title>Hava Durumu</title>
+  </programme>
+  <programme start="20261206080000 +0000" stop="20261206081500 +0000" channel="NTV.tr@SD">
+    <title>Haber Bülteni</title>
+  </programme>
+  <programme start="20261206081500 +0000" stop="20261206085500 +0000" channel="NTV.tr@SD">
+    <title>Birol Güven İle Beyaz Perde</title>
+  </programme>
+  <programme start="20261206085500 +0000" stop="20261206090000 +0000" channel="NTV.tr@SD">
+    <title>Hava Durumu</title>
+  </programme>
+  <programme start="20261206090000 +0000" stop="20261206091500 +0000" channel="NTV.tr@SD">
+    <title>Haber Bülteni</title>
+  </programme>
+  <programme start="20261206091500 +0000" stop="20261206094500 +0000" channel="NTV.tr@SD">
+    <title>Anadoludakiler</title>
+  </programme>
+  <programme start="20261206094500 +0000" stop="20261206095500 +0000" channel="NTV.tr@SD">
+    <title>Spor</title>
+  </programme>
+  <programme start="20261206095500 +0000" stop="20261206100000 +0000" channel="NTV.tr@SD">
+    <title>Hava Durumu</title>
+  </programme>
+  <programme start="20261206100000 +0000" stop="20261206105500 +0000" channel="NTV.tr@SD">
+    <title>Haber Bülteni</title>
+  </programme>
+  <programme start="20261206105500 +0000" stop="20261206110000 +0000" channel="NTV.tr@SD">
+    <title>Hava Durumu</title>
+  </programme>
+  <programme start="20261206110000 +0000" stop="20261206111500 +0000" channel="NTV.tr@SD">
+    <title>Haber Bülteni</title>
+  </programme>
+  <programme start="20261206111500 +0000" stop="20261206114500 +0000" channel="NTV.tr@SD">
+    <title>Tekno Hayat</title>
+  </programme>
+  <programme start="20261206114500 +0000" stop="20261206115500 +0000" channel="NTV.tr@SD">
+    <title>Spor</title>
+  </programme>
+  <programme start="20261206115500 +0000" stop="20261206120000 +0000" channel="NTV.tr@SD">
+    <title>Hava Durumu</title>
+  </programme>
+  <programme start="20261206120000 +0000" stop="20261206123000 +0000" channel="NTV.tr@SD">
+    <title>Haber Bülteni</title>
+  </programme>
+  <programme start="20261206123000 +0000" stop="20261206124500 +0000" channel="NTV.tr@SD">
+    <title>Müze Ziyaretçisi</title>
+  </programme>
+  <programme start="20261206124500 +0000" stop="20261206125500 +0000" channel="NTV.tr@SD">
+    <title>Spor</title>
+  </programme>
+  <programme start="20261206125500 +0000" stop="20261206130000 +0000" channel="NTV.tr@SD">
+    <title>Hava Durumu</title>
+  </programme>
+  <programme start="20261206130000 +0000" stop="20261206133500 +0000" channel="NTV.tr@SD">
+    <title>Haber Bülteni</title>
+  </programme>
+  <programme start="20261206133500 +0000" stop="20261206135500 +0000" channel="NTV.tr@SD">
+    <title>Yeşil Ekran</title>
+  </programme>
+  <programme start="20261206135500 +0000" stop="20261206140000 +0000" channel="NTV.tr@SD">
+    <title>Hava Durumu</title>
+  </programme>
+  <programme start="20261206140000 +0000" stop="20261206145500 +0000" channel="NTV.tr@SD">
+    <title>Haber Bülteni</title>
+  </programme>
+  <programme start="20261206145500 +0000" stop="20261206150000 +0000" channel="NTV.tr@SD">
+    <title>Hava Durumu</title>
+  </programme>
+  <programme start="20261206150000 +0000" stop="20261206151500 +0000" channel="NTV.tr@SD">
+    <title>Haber Bülteni</title>
+  </programme>
+  <programme start="20261206151500 +0000" stop="20261206152500 +0000" channel="NTV.tr@SD">
+    <title>Spor</title>
+  </programme>
+  <programme start="20261206152500 +0000" stop="20261206153000 +0000" channel="NTV.tr@SD">
+    <title>Uzman Bakışı</title>
+  </programme>
+  <programme start="20261206153000 +0000" stop="20261206155500 +0000" channel="NTV.tr@SD">
+    <title>0---gt;100</title>
+  </programme>
+  <programme start="20261206155500 +0000" stop="20261206160000 +0000" channel="NTV.tr@SD">
+    <title>Hava Durumu</title>
+  </programme>
+  <programme start="20261206160000 +0000" stop="20261206161500 +0000" channel="NTV.tr@SD">
+    <title>Haber Bülteni</title>
+  </programme>
+  <programme start="20261206161500 +0000" stop="20261206165500 +0000" channel="NTV.tr@SD">
+    <title>Osman Müftüoğlu İle Yaşasın Hayat</title>
+  </programme>
+  <programme start="20261206165500 +0000" stop="20261206170000 +0000" channel="NTV.tr@SD">
+    <title>Hava Durumu</title>
+  </programme>
+  <programme start="20261206170000 +0000" stop="20261206175500 +0000" channel="NTV.tr@SD">
+    <title>Ana Haber</title>
+  </programme>
+  <programme start="20261206175500 +0000" stop="20261206180000 +0000" channel="NTV.tr@SD">
+    <title>Hava Durumu</title>
+  </programme>
+  <programme start="20261206180000 +0000" stop="20261206180500 +0000" channel="NTV.tr@SD">
+    <title>Haber Bülteni</title>
+  </programme>
+  <programme start="20261206180500 +0000" stop="20261206185500 +0000" channel="NTV.tr@SD">
+    <title>Mete Çubukçu İle Pasaport</title>
+  </programme>
+  <programme start="20261206185500 +0000" stop="20261206190000 +0000" channel="NTV.tr@SD">
+    <title>Hava Durumu</title>
+  </programme>
+  <programme start="20261206190000 +0000" stop="20261206191500 +0000" channel="NTV.tr@SD">
+    <title>Haber Bülteni</title>
+  </programme>
+  <programme start="20261206191500 +0000" stop="20261206195500 +0000" channel="NTV.tr@SD">
+    <title>Göründüğü Gibi Değil</title>
+  </programme>
+  <programme start="20261206195500 +0000" stop="20261206200000 +0000" channel="NTV.tr@SD">
+    <title>Hava Durumu</title>
+  </programme>
+  <programme start="20261206200000 +0000" stop="20261206205500 +0000" channel="NTV.tr@SD">
+    <title>Haber Bülteni</title>
+  </programme>
+  <programme start="20261206205500 +0000" stop="20261207205900 +0000" channel="NTV.tr@SD">
+    <title>Hava Durumu</title>
+  </programme>
+  <programme start="20261205170000 +0000" stop="20261205211500 +0000" channel="StarTV.tr@SD">
+    <title>Başkalarının Hayatı</title>
+  </programme>
+  <programme start="20261205211500 +0000" stop="20261205235000 +0000" channel="StarTV.tr@SD">
+    <title>Tuzlu Kahve</title>
+  </programme>
+  <programme start="20261205235000 +0000" stop="20261206020000 +0000" channel="StarTV.tr@SD">
+    <title>Sevdiğim Sensin</title>
+  </programme>
+  <programme start="20261206020000 +0000" stop="20261206024500 +0000" channel="StarTV.tr@SD">
+    <title>Fazilet Hanım ve Kızları</title>
+  </programme>
+  <programme start="20261206024500 +0000" stop="20261206053000 +0000" channel="StarTV.tr@SD">
+    <title>Hayat Bazen Tatlıdır</title>
+  </programme>
+  <programme start="20261206053000 +0000" stop="20261206080000 +0000" channel="StarTV.tr@SD">
+    <title>Başkalarının Hayatı</title>
+  </programme>
+  <programme start="20261206080000 +0000" stop="20261206090000 +0000" channel="StarTV.tr@SD">
+    <title>Tülin Şahin ile Moda</title>
+  </programme>
+  <programme start="20261206090000 +0000" stop="20261206110000 +0000" channel="StarTV.tr@SD">
+    <title>Vahe ile Evdeki Mutluluk</title>
+  </programme>
+  <programme start="20261206110000 +0000" stop="20261206123000 +0000" channel="StarTV.tr@SD">
+    <title>Bir Şansım Olsa</title>
+  </programme>
+  <programme start="20261206123000 +0000" stop="20261206160000 +0000" channel="StarTV.tr@SD">
+    <title>Tuzlu Kahve</title>
+  </programme>
+  <programme start="20261206160000 +0000" stop="20261206170000 +0000" channel="StarTV.tr@SD">
+    <title>Star Haber</title>
+    <new />
+  </programme>
+  <programme start="20261206170000 +0000" stop="20261206184500 +0000" channel="StarTV.tr@SD">
+    <title>Bitirim İkili 3</title>
+  </programme>
+  <programme start="20261206184500 +0000" stop="20261206201500 +0000" channel="StarTV.tr@SD">
+    <title>Bitirim İkili 3</title>
+  </programme>
+  <programme start="20261206201500 +0000" stop="20261206223000 +0000" channel="StarTV.tr@SD">
+    <title>Sevdiğim Sensin</title>
+  </programme>
+  <programme start="20261206223000 +0000" stop="20261207010000 +0000" channel="StarTV.tr@SD">
+    <title>Tuzlu Kahve</title>
+  </programme>
+  <programme start="20261207010000 +0000" stop="20261207020000 +0000" channel="StarTV.tr@SD">
+    <title>Türk Müziği</title>
+  </programme>
+  <programme start="20261207020000 +0000" stop="20261207040000 +0000" channel="StarTV.tr@SD">
+    <title>Hayat Bazen Tatlıdır</title>
+  </programme>
+  <programme start="20261207040000 +0000" stop="20261207051500 +0000" channel="StarTV.tr@SD">
+    <title>Kaderimin Oyunu</title>
+  </programme>
+  <programme start="20261207051500 +0000" stop="20261207053000 +0000" channel="StarTV.tr@SD">
+    <title>Bugüne Başlarken</title>
+  </programme>
+  <programme start="20261207053000 +0000" stop="20261207071500 +0000" channel="StarTV.tr@SD">
+    <title>Cansu Canan ile Bugün</title>
+    <new />
+  </programme>
+  <programme start="20261207071500 +0000" stop="20261207101500 +0000" channel="StarTV.tr@SD">
+    <title>Sefirin Kızı</title>
+  </programme>
+  <programme start="20261207101500 +0000" stop="20261207120000 +0000" channel="StarTV.tr@SD">
+    <title>Fazilet Hanım ve Kızları</title>
+  </programme>
+  <programme start="20261207120000 +0000" stop="20261207160000 +0000" channel="StarTV.tr@SD">
+    <title>Didem Arslan Yılmaz'la Vazgeçme</title>
+  </programme>
+  <programme start="20261207160000 +0000" stop="20261207170000 +0000" channel="StarTV.tr@SD">
+    <title>Star Haber</title>
+    <new />
+  </programme>
+  <programme start="20261207170000 +0000" stop="20261207193000 +0000" channel="StarTV.tr@SD">
+    <title>Eyyvah Eyvah 2</title>
+  </programme>
+  <programme start="20261207193000 +0000" stop="20261207213000 +0000" channel="StarTV.tr@SD">
+    <title>Eyyvah Eyvah 2</title>
+  </programme>
+  <programme start="20261207213000 +0000" stop="20261208000000 +0000" channel="StarTV.tr@SD">
+    <title>Tuzlu Kahve</title>
+  </programme>
+  <programme start="20261208000000 +0000" stop="20261208020000 +0000" channel="StarTV.tr@SD">
+    <title>Fazilet Hanım ve Kızları</title>
+  </programme>
+  <programme start="20261208020000 +0000" stop="20261208040000 +0000" channel="StarTV.tr@SD">
+    <title>Hayat Bazen Tatlıdır</title>
+  </programme>
+  <programme start="20261206000000 +0000" stop="20261206020000 +0000" channel="TRT3.tr@SD">
+    <title>İstanbulspor – Ümraniyespor</title>
+    <date>20261206</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261205190000 +0000" stop="20261205220000 +0000" channel="AHaber.tr@SD">
-    <title>Ajans Hafta Sonu</title>
-    <date>20261205</date>
+  <programme start="20261206020000 +0000" stop="20261206040000 +0000" channel="TRT3.tr@SD">
+    <title>Stadyum</title>
+    <date>20261206</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261205220000 +0000" stop="20261206015000 +0000" channel="AHaber.tr@SD">
-    <title>Akşam Ajansı</title>
-    <date>20261205</date>
+  <programme start="20261206040000 +0000" stop="20261206060000 +0000" channel="TRT3.tr@SD">
+    <title>Teknik Analiz</title>
+    <date>20261206</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
+  </programme>
+  <programme start="20261206060000 +0000" stop="20261206070000 +0000" channel="TRT3.tr@SD">
+    <title>Futbol Gecesi</title>
+    <date>20261206</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261206070000 +0000" stop="20261206084500 +0000" channel="TRT3.tr@SD">
+    <title>Dover Athletic-Leicester City</title>
+    <date>20261206</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261206084500 +0000" stop="20261206103000 +0000" channel="TRT3.tr@SD">
+    <title>Barrow-Kidderminster Harriers</title>
+    <date>20261206</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261206103000 +0000" stop="20261206110000 +0000" channel="TRT3.tr@SD">
+    <title>Euroleague Özetler</title>
+    <date>20261206</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261206110000 +0000" stop="20261206115800 +0000" channel="TRT3.tr@SD">
+    <title>UEFA Avrupa Ligi Özetler</title>
+    <date>20261206</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261206115800 +0000" stop="20261206120000 +0000" channel="TRT3.tr@SD">
+    <title>İstiklal Marşı</title>
+    <date>20261206</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261206120000 +0000" stop="20261206140000 +0000" channel="TRT3.tr@SD">
+    <title>Teknik Analiz</title>
+    <date>20261206</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261206140000 +0000" stop="20261206143000 +0000" channel="TRT3.tr@SD">
+    <title>UEFA Avrupa Ligi Özetler</title>
+    <date>20261206</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261206143000 +0000" stop="20261206170000 +0000" channel="TRT3.tr@SD">
+    <title>Hafta Sonu Manşet</title>
+    <date>20261206</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261206170000 +0000" stop="20261206183000 +0000" channel="TRT3.tr@SD">
+    <title>Yüz Yüze Futbol</title>
+    <date>20261206</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261206183000 +0000" stop="20261206203000 +0000" channel="TRT3.tr@SD">
+    <title>Trendyol 1.lig Futbol Karşılaşması 17.haftametro Holding Kayserispor – Bodrum Fk</title>
+    <date>20261206</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261206203000 +0000" stop="20261206210000 +0000" channel="TRT3.tr@SD">
+    <title>Spor Bülteni</title>
+    <date>20261206</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261206210000 +0000" stop="20261206230000 +0000" channel="TRT3.tr@SD">
+    <title>Trendyol 1.lig Futbol Karşılaşması 17.haftamuğlaspor – Antalyaspor</title>
+    <date>20261206</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261206230000 +0000" stop="20261207000000 +0000" channel="TRT3.tr@SD">
+    <title>Aktüel Futbol</title>
+    <date>20261206</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261207000000 +0000" stop="20261207020000 +0000" channel="TRT3.tr@SD">
+    <title>Trendyol 1.lig Futbol Karşılaşması 17.haftabursaspor – Boluspor</title>
+    <date>20261207</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261207020000 +0000" stop="20261207040000 +0000" channel="TRT3.tr@SD">
+    <title>Stadyum</title>
+    <date>20261207</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261207040000 +0000" stop="20261208000000 +0000" channel="TRT3.tr@SD">
+    <title>Teknik Analiz</title>
+    <date>20261207</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261205204500 +0000" stop="20261205230000 +0000" channel="AHaber.tr@SD">
+    <title>Gece Ajansı</title>
+  </programme>
+  <programme start="20261205230000 +0000" stop="20261206000000 +0000" channel="AHaber.tr@SD">
+    <title>A Haber Gece</title>
   </programme>
   <programme start="20261206015000 +0000" stop="20261206044500 +0000" channel="AHaber.tr@SD">
     <title>Satır Arası</title>
@@ -5591,89 +5487,31 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261207015000 +0000" stop="20261208000000 +0000" channel="AHaber.tr@SD">
+  <programme start="20261207015000 +0000" stop="20261207044500 +0000" channel="AHaber.tr@SD">
     <title>Canan Barlas ile Gündem</title>
     <date>20261207</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261205160000 +0000" stop="20261205175500 +0000" channel="APara.tr@SD">
+  <programme start="20261207044500 +0000" stop="20261208000000 +0000" channel="AHaber.tr@SD">
+    <title>Gece Ajansı</title>
+    <date>20261207</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261208000000 +0000" stop="20261208020000 +0000" channel="AHaber.tr@SD">
+    <title>Melih Altınoluk ile Sebep Sonuç</title>
+  </programme>
+  <programme start="20261208020000 +0000" stop="20261208030000 +0000" channel="AHaber.tr@SD">
+    <title>Ajans Yeni Gün</title>
+  </programme>
+  <programme start="20261205200000 +0000" stop="20261205220000 +0000" channel="APara.tr@SD">
     <title>Biz Bize</title>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
   </programme>
-  <programme start="20261205175500 +0000" stop="20261205180000 +0000" channel="APara.tr@SD">
-    <title>Hava Durumu</title>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261205180000 +0000" stop="20261205190000 +0000" channel="APara.tr@SD">
-    <title>Evvel Zaman İçinde</title>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261205190000 +0000" stop="20261205205500 +0000" channel="APara.tr@SD">
-    <title>İzlence</title>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261205205500 +0000" stop="20261205210000 +0000" channel="APara.tr@SD">
-    <title>Hava Durumu</title>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261205210000 +0000" stop="20261205215500 +0000" channel="APara.tr@SD">
-    <title>Dijital Çağ</title>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261205215500 +0000" stop="20261205220000 +0000" channel="APara.tr@SD">
-    <title>Hava Durumu</title>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261205220000 +0000" stop="20261205225500 +0000" channel="APara.tr@SD">
-    <title>Her Şeyi Konuşalım</title>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261205225500 +0000" stop="20261205230000 +0000" channel="APara.tr@SD">
-    <title>Hava Durumu</title>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261205230000 +0000" stop="20261205235500 +0000" channel="APara.tr@SD">
-    <title>Yüksek Topuklar</title>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261205235500 +0000" stop="20261206000000 +0000" channel="APara.tr@SD">
-    <title>Hava Durumu</title>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261205220000 +0000" stop="20261205230000 +0000" channel="APara.tr@SD">
+    <title>Sır Küpü</title>
   </programme>
   <programme start="20261206000000 +0000" stop="20261206010000 +0000" channel="APara.tr@SD">
     <title>Muhteşem Düetler</title>
@@ -5850,48 +5688,26 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261207010000 +0000" stop="20261208000000 +0000" channel="APara.tr@SD">
+  <programme start="20261207010000 +0000" stop="20261207030000 +0000" channel="APara.tr@SD">
     <title>Film Kuşağı</title>
     <date>20261207</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261205172500 +0000" stop="20261205175500 +0000" channel="FlashHaberTV.tr@SD">
-    <title>Bilim Teknoloji</title>
+  <programme start="20261207030000 +0000" stop="20261207040000 +0000" channel="APara.tr@SD">
+    <title>Sır Küpü</title>
+    <date>20261207</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261205175500 +0000" stop="20261205180000 +0000" channel="FlashHaberTV.tr@SD">
-    <title>Kısa Bir Mola</title>
-  </programme>
-  <programme start="20261205180000 +0000" stop="20261205183000 +0000" channel="FlashHaberTV.tr@SD">
-    <title>Efsanelerin Ayak İzleri</title>
-  </programme>
-  <programme start="20261205183000 +0000" stop="20261205184000 +0000" channel="FlashHaberTV.tr@SD">
-    <title>Derya Kayaş Belgesel Haberleri</title>
-  </programme>
-  <programme start="20261205184000 +0000" stop="20261205185500 +0000" channel="FlashHaberTV.tr@SD">
-    <title>Yeşil Hat</title>
-  </programme>
-  <programme start="20261205185500 +0000" stop="20261205190000 +0000" channel="FlashHaberTV.tr@SD">
-    <title>Kuş Bakışı</title>
-  </programme>
-  <programme start="20261205190000 +0000" stop="20261205192500 +0000" channel="FlashHaberTV.tr@SD">
-    <title>Donanım Günlüğü</title>
-  </programme>
-  <programme start="20261205192500 +0000" stop="20261205195500 +0000" channel="FlashHaberTV.tr@SD">
-    <title>Yeşil Hat</title>
-  </programme>
-  <programme start="20261205195500 +0000" stop="20261205200000 +0000" channel="FlashHaberTV.tr@SD">
-    <title>Kuş Bakışı</title>
-  </programme>
-  <programme start="20261205200000 +0000" stop="20261205201500 +0000" channel="FlashHaberTV.tr@SD">
-    <title>Oto Flash</title>
-  </programme>
-  <programme start="20261205201500 +0000" stop="20261205203000 +0000" channel="FlashHaberTV.tr@SD">
-    <title>Kültür Sanat</title>
-  </programme>
-  <programme start="20261205203000 +0000" stop="20261205204500 +0000" channel="FlashHaberTV.tr@SD">
-    <title>Bushcraft Baycan</title>
+  <programme start="20261207040000 +0000" stop="20261208000000 +0000" channel="APara.tr@SD">
+    <title>İnsan Hali</title>
+    <date>20261207</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
   <programme start="20261205204500 +0000" stop="20261205205500 +0000" channel="FlashHaberTV.tr@SD">
     <title>Memleket Sofrası</title>
@@ -6535,6 +6351,45 @@
   <programme start="20261207234000 +0000" stop="20261207235500 +0000" channel="FlashHaberTV.tr@SD">
     <title>Yeşil Hat</title>
   </programme>
+  <programme start="20261207235500 +0000" stop="20261208000000 +0000" channel="FlashHaberTV.tr@SD">
+    <title>Kuş Bakışı</title>
+  </programme>
+  <programme start="20261208000000 +0000" stop="20261208002500 +0000" channel="FlashHaberTV.tr@SD">
+    <title>Donanım Günlüğü</title>
+  </programme>
+  <programme start="20261208002500 +0000" stop="20261208005500 +0000" channel="FlashHaberTV.tr@SD">
+    <title>Yeşil Hat</title>
+  </programme>
+  <programme start="20261208005500 +0000" stop="20261208011500 +0000" channel="FlashHaberTV.tr@SD">
+    <title>Kuş Bakışı</title>
+  </programme>
+  <programme start="20261208011500 +0000" stop="20261208013000 +0000" channel="FlashHaberTV.tr@SD">
+    <title>Kültür Sanat</title>
+  </programme>
+  <programme start="20261208013000 +0000" stop="20261208014500 +0000" channel="FlashHaberTV.tr@SD">
+    <title>Bushcraft Baycan</title>
+  </programme>
+  <programme start="20261208014500 +0000" stop="20261208015500 +0000" channel="FlashHaberTV.tr@SD">
+    <title>Memleket Sofrası</title>
+  </programme>
+  <programme start="20261208015500 +0000" stop="20261208020000 +0000" channel="FlashHaberTV.tr@SD">
+    <title>Kısa Bir Mola</title>
+  </programme>
+  <programme start="20261208020000 +0000" stop="20261208021000 +0000" channel="FlashHaberTV.tr@SD">
+    <title>Savunma Vizyonu</title>
+  </programme>
+  <programme start="20261208021000 +0000" stop="20261208022500 +0000" channel="FlashHaberTV.tr@SD">
+    <title>Tekno Flash</title>
+  </programme>
+  <programme start="20261208022500 +0000" stop="20261208024000 +0000" channel="FlashHaberTV.tr@SD">
+    <title>Konsol</title>
+  </programme>
+  <programme start="20261208024000 +0000" stop="20261208025000 +0000" channel="FlashHaberTV.tr@SD">
+    <title>Kültür Hazineleri</title>
+  </programme>
+  <programme start="20261208025000 +0000" stop="20261208025500 +0000" channel="FlashHaberTV.tr@SD">
+    <title>İstanbul'un Selatin Camileri</title>
+  </programme>
   <programme start="20261205170000 +0000" stop="20261205210000 +0000" channel="HaberGlobal.tr@SD">
     <title>Müzakere</title>
   </programme>
@@ -6619,8 +6474,8 @@
   <programme start="20261207230000 +0000" stop="20261208010000 +0000" channel="HaberGlobal.tr@SD">
     <title>Kontra</title>
   </programme>
-  <programme start="20261205150000 +0000" stop="20261205180000 +0000" channel="HalkTV.tr@SD">
-    <title>Halk Tv</title>
+  <programme start="20261208010000 +0000" stop="20261208030000 +0000" channel="HaberGlobal.tr@SD">
+    <title>Haber Bülteni</title>
   </programme>
   <programme start="20261205180000 +0000" stop="20261205210000 +0000" channel="HalkTV.tr@SD">
     <title>Halk Tv</title>
@@ -6682,20 +6537,8 @@
   <programme start="20261207210000 +0000" stop="20261208000000 +0000" channel="HalkTV.tr@SD">
     <title>Halk Tv</title>
   </programme>
-  <programme start="20261205170000 +0000" stop="20261205180000 +0000" channel="TRTArabi.tr@SD">
-    <title>Wa Lana Waqfa</title>
-  </programme>
-  <programme start="20261205180000 +0000" stop="20261205190000 +0000" channel="TRTArabi.tr@SD">
-    <title>Min Ankara</title>
-  </programme>
-  <programme start="20261205190000 +0000" stop="20261205194500 +0000" channel="TRTArabi.tr@SD">
-    <title>News</title>
-  </programme>
-  <programme start="20261205194500 +0000" stop="20261205200000 +0000" channel="TRTArabi.tr@SD">
-    <title>Doc - Melaffat</title>
-  </programme>
-  <programme start="20261205200000 +0000" stop="20261205205000 +0000" channel="TRTArabi.tr@SD">
-    <title>Al Alam Al Yawm</title>
+  <programme start="20261208000000 +0000" stop="20261208030000 +0000" channel="HalkTV.tr@SD">
+    <title>Halk Tv</title>
   </programme>
   <programme start="20261205205000 +0000" stop="20261205210000 +0000" channel="TRTArabi.tr@SD">
     <title>Doc - Melaffat</title>
@@ -6967,26 +6810,20 @@
   <programme start="20261207233000 +0000" stop="20261208000000 +0000" channel="TRTArabi.tr@SD">
     <title>Fil Iqtisad</title>
   </programme>
-  <programme start="20261205173000 +0000" stop="20261205180000 +0000" channel="TRTWorld.tr@SD">
-    <title>Africa Matters</title>
+  <programme start="20261208000000 +0000" stop="20261208005000 +0000" channel="TRTArabi.tr@SD">
+    <title>Al Alam Al Yawm</title>
   </programme>
-  <programme start="20261205180000 +0000" stop="20261205183000 +0000" channel="TRTWorld.tr@SD">
-    <title>Beyond Borders</title>
+  <programme start="20261208005000 +0000" stop="20261208010000 +0000" channel="TRTArabi.tr@SD">
+    <title>Doc - Melaffat</title>
   </programme>
-  <programme start="20261205183000 +0000" stop="20261205190000 +0000" channel="TRTWorld.tr@SD">
-    <title>Just 2 Degrees</title>
+  <programme start="20261208010000 +0000" stop="20261208020000 +0000" channel="TRTArabi.tr@SD">
+    <title>Wa Lana Waqfa</title>
   </programme>
-  <programme start="20261205190000 +0000" stop="20261205193000 +0000" channel="TRTWorld.tr@SD">
+  <programme start="20261208020000 +0000" stop="20261208023000 +0000" channel="TRTArabi.tr@SD">
     <title>News</title>
   </programme>
-  <programme start="20261205193000 +0000" stop="20261205194500 +0000" channel="TRTWorld.tr@SD">
-    <title>Scoreline</title>
-  </programme>
-  <programme start="20261205194500 +0000" stop="20261205200000 +0000" channel="TRTWorld.tr@SD">
-    <title>Debrief</title>
-  </programme>
-  <programme start="20261205200000 +0000" stop="20261205203000 +0000" channel="TRTWorld.tr@SD">
-    <title>News</title>
+  <programme start="20261208023000 +0000" stop="20261208030000 +0000" channel="TRTArabi.tr@SD">
+    <title>Al Malab</title>
   </programme>
   <programme start="20261205203000 +0000" stop="20261205210000 +0000" channel="TRTWorld.tr@SD">
     <title>Money Talks</title>
@@ -7291,11 +7128,26 @@
   <programme start="20261207233000 +0000" stop="20261208000000 +0000" channel="TRTWorld.tr@SD">
     <title>Inside America</title>
   </programme>
-  <programme start="20261205170000 +0000" stop="20261205190000 +0000" channel="TurkHaberTV.tr@SD">
-    <title>Haftanın Manşeti</title>
+  <programme start="20261208000000 +0000" stop="20261208003000 +0000" channel="TRTWorld.tr@SD">
+    <title>News</title>
   </programme>
-  <programme start="20261205190000 +0000" stop="20261205200000 +0000" channel="TurkHaberTV.tr@SD">
-    <title>Haber Bülteni</title>
+  <programme start="20261208003000 +0000" stop="20261208010000 +0000" channel="TRTWorld.tr@SD">
+    <title>Strait Talk</title>
+  </programme>
+  <programme start="20261208010000 +0000" stop="20261208011500 +0000" channel="TRTWorld.tr@SD">
+    <title>News</title>
+  </programme>
+  <programme start="20261208011500 +0000" stop="20261208013000 +0000" channel="TRTWorld.tr@SD">
+    <title>Newsfeed</title>
+  </programme>
+  <programme start="20261208013000 +0000" stop="20261208020000 +0000" channel="TRTWorld.tr@SD">
+    <title>Roundtable</title>
+  </programme>
+  <programme start="20261208020000 +0000" stop="20261208023000 +0000" channel="TRTWorld.tr@SD">
+    <title>News</title>
+  </programme>
+  <programme start="20261208023000 +0000" stop="20261208030000 +0000" channel="TRTWorld.tr@SD">
+    <title>The Longest Day</title>
   </programme>
   <programme start="20261205200000 +0000" stop="20261205210000 +0000" channel="TurkHaberTV.tr@SD">
     <title>Kent Portresi</title>
@@ -7444,47 +7296,14 @@
   <programme start="20261207230000 +0000" stop="20261208000000 +0000" channel="TurkHaberTV.tr@SD">
     <title>Yakın Gündem</title>
   </programme>
-  <programme start="20261205171000 +0000" stop="20261205184500 +0000" channel="Kanal7Avrupa.tr@SD">
-    <title>Evlerinize Sağlık</title>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261208000000 +0000" stop="20261208010000 +0000" channel="TurkHaberTV.tr@SD">
+    <title>Haber Bülteni</title>
   </programme>
-  <programme start="20261205184500 +0000" stop="20261205200000 +0000" channel="Kanal7Avrupa.tr@SD">
-    <title>Dikkat Ayvaz Şef Çıkabilir</title>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261208010000 +0000" stop="20261208020000 +0000" channel="TurkHaberTV.tr@SD">
+    <title>Özde Yaşam</title>
   </programme>
-  <programme start="20261205200000 +0000" stop="20261205203000 +0000" channel="Kanal7Avrupa.tr@SD">
-    <title>Tadına Doyulmayan Tarifler</title>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261205203000 +0000" stop="20261205212000 +0000" channel="Kanal7Avrupa.tr@SD">
-    <title>Dünyanın Tadı</title>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261205212000 +0000" stop="20261205230000 +0000" channel="Kanal7Avrupa.tr@SD">
-    <title>Harun'la Şen Yollar</title>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261205230000 +0000" stop="20261206000000 +0000" channel="Kanal7Avrupa.tr@SD">
-    <title>Kanal 7 Hafta Sonu Haberleri</title>
-    <date>20261205</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261208020000 +0000" stop="20261208030000 +0000" channel="TurkHaberTV.tr@SD">
+    <title>Elifşah İle Hayata Dair</title>
   </programme>
   <programme start="20261206000000 +0000" stop="20261206031500 +0000" channel="Kanal7Avrupa.tr@SD">
     <title>Asiye</title>
@@ -7619,27 +7438,82 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261207070000 +0000" stop="20261208000000 +0000" channel="Kanal7Avrupa.tr@SD">
+  <programme start="20261207070000 +0000" stop="20261207090000 +0000" channel="Kanal7Avrupa.tr@SD">
     <title>Gönül Sözüm</title>
     <date>20261207</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261205170000 +0000" stop="20261205180000 +0000" channel="DiyanetTV.tr@SD">
-    <title>Sorun Değil</title>
+  <programme start="20261207090000 +0000" stop="20261207120000 +0000" channel="Kanal7Avrupa.tr@SD">
+    <title>Tekrar</title>
+    <date>20261207</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261205180000 +0000" stop="20261205183000 +0000" channel="DiyanetTV.tr@SD">
-    <title>Kardeşim Ve Ben</title>
+  <programme start="20261207120000 +0000" stop="20261207130000 +0000" channel="Kanal7Avrupa.tr@SD">
+    <title>Kanal 7'de Sabah</title>
+    <date>20261207</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261205183000 +0000" stop="20261205193000 +0000" channel="DiyanetTV.tr@SD">
-    <title>Yerinde Sorular</title>
+  <programme start="20261207130000 +0000" stop="20261207150000 +0000" channel="Kanal7Avrupa.tr@SD">
+    <title>Elif</title>
+    <date>20261207</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261205193000 +0000" stop="20261205200000 +0000" channel="DiyanetTV.tr@SD">
-    <title>Helal Kazancın Peşinde</title>
+  <programme start="20261207150000 +0000" stop="20261207174000 +0000" channel="Kanal7Avrupa.tr@SD">
+    <title>Muhabbet Kapısı</title>
+    <date>20261207</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261205200000 +0000" stop="20261205203000 +0000" channel="DiyanetTV.tr@SD">
-    <title>Bir Ömürlük Seyahat Evliya Çelebi</title>
+  <programme start="20261207174000 +0000" stop="20261207190000 +0000" channel="Kanal7Avrupa.tr@SD">
+    <title>Dikkat Ayvaz Şef Çıkabilir</title>
+    <date>20261207</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261207190000 +0000" stop="20261207205000 +0000" channel="Kanal7Avrupa.tr@SD">
+    <title>Yıldızlar Kadar Yakın</title>
+    <date>20261207</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261207205000 +0000" stop="20261207230000 +0000" channel="Kanal7Avrupa.tr@SD">
+    <title>Saklı Bahar</title>
+    <date>20261207</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261207230000 +0000" stop="20261208000000 +0000" channel="Kanal7Avrupa.tr@SD">
+    <title>Haber Saati</title>
+    <date>20261207</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261208000000 +0000" stop="20261208021500 +0000" channel="Kanal7Avrupa.tr@SD">
+    <title>Bilmezler ki Kalbimdesin</title>
+    <date>20261208</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261208021500 +0000" stop="20261208041500 +0000" channel="Kanal7Avrupa.tr@SD">
+    <title>Uyanis: Büyük Selcuklu</title>
+    <date>20261208</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
   <programme start="20261205203000 +0000" stop="20261205210000 +0000" channel="DiyanetTV.tr@SD">
     <title>Namaz Ve Hayat</title>
@@ -7899,348 +7773,110 @@
   <programme start="20261207200000 +0000" stop="20261208205900 +0000" channel="DiyanetTV.tr@SD">
     <title>Yunus Emre Aşkın Yolculuğu</title>
   </programme>
-  <programme start="20261205014500 +0000" stop="20261206000000 +0000" channel="MinikaGo.tr@SD">
-    <title>Grosha Ve Mr B</title>
-    <date>20261205</date>
+  <programme start="20261205205000 +0000" stop="20261205210000 +0000" channel="MinikaGo.tr@SD">
+    <title>Buddybot</title>
+  </programme>
+  <programme start="20261205210000 +0000" stop="20261205210700 +0000" channel="MinikaGo.tr@SD">
+    <title>Oscar Çöllerde</title>
+  </programme>
+  <programme start="20261205210700 +0000" stop="20261205211500 +0000" channel="MinikaGo.tr@SD">
+    <title>Oscar Çöllerde</title>
+  </programme>
+  <programme start="20261205211500 +0000" stop="20261205212200 +0000" channel="MinikaGo.tr@SD">
+    <title>Oscar Çöllerde</title>
+  </programme>
+  <programme start="20261205212200 +0000" stop="20261205213000 +0000" channel="MinikaGo.tr@SD">
+    <title>Oscar Çöllerde</title>
+  </programme>
+  <programme start="20261205213000 +0000" stop="20261205214500 +0000" channel="MinikaGo.tr@SD">
+    <title>İstanbul Muhafızları</title>
+  </programme>
+  <programme start="20261205214500 +0000" stop="20261205220000 +0000" channel="MinikaGo.tr@SD">
+    <title>İstanbul Muhafızları</title>
+  </programme>
+  <programme start="20261205220000 +0000" stop="20261205221500 +0000" channel="MinikaGo.tr@SD">
+    <title>İstanbul Muhafızları</title>
+  </programme>
+  <programme start="20261205221500 +0000" stop="20261205223000 +0000" channel="MinikaGo.tr@SD">
+    <title>İstanbul Muhafızları</title>
+  </programme>
+  <programme start="20261205223000 +0000" stop="20261205230000 +0000" channel="MinikaGo.tr@SD">
+    <title>Akıncı</title>
+  </programme>
+  <programme start="20261205230000 +0000" stop="20261205233000 +0000" channel="MinikaGo.tr@SD">
+    <title>Akıncı</title>
+  </programme>
+  <programme start="20261205233000 +0000" stop="20261205234000 +0000" channel="MinikaGo.tr@SD">
+    <title>Hızlı Ayaklar</title>
+  </programme>
+  <programme start="20261205234000 +0000" stop="20261205235000 +0000" channel="MinikaGo.tr@SD">
+    <title>Hızlı Ayaklar</title>
+  </programme>
+  <programme start="20261205235000 +0000" stop="20261206000000 +0000" channel="MinikaGo.tr@SD">
+    <title>Hızlı Ayaklar</title>
+  </programme>
+  <programme start="20261206000000 +0000" stop="20261206001500 +0000" channel="MinikaGo.tr@SD">
+    <title>Nado</title>
+    <date>20261206</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261206000000 +0000" stop="20261206001000 +0000" channel="MinikaGo.tr@SD">
-    <title>Hızlı Ayaklar</title>
-  </programme>
-  <programme start="20261206001000 +0000" stop="20261206002000 +0000" channel="MinikaGo.tr@SD">
-    <title>Hızlı Ayaklar</title>
-  </programme>
-  <programme start="20261206002000 +0000" stop="20261206003000 +0000" channel="MinikaGo.tr@SD">
-    <title>Hızlı Ayaklar</title>
-  </programme>
-  <programme start="20261206003000 +0000" stop="20261206004500 +0000" channel="MinikaGo.tr@SD">
-    <title>Alpman</title>
-  </programme>
-  <programme start="20261206004500 +0000" stop="20261206010000 +0000" channel="MinikaGo.tr@SD">
-    <title>Alpman</title>
-  </programme>
-  <programme start="20261206010000 +0000" stop="20261206011500 +0000" channel="MinikaGo.tr@SD">
-    <title>Alpman</title>
-  </programme>
-  <programme start="20261206011500 +0000" stop="20261206013000 +0000" channel="MinikaGo.tr@SD">
-    <title>Alpman</title>
-  </programme>
-  <programme start="20261206013000 +0000" stop="20261206014000 +0000" channel="MinikaGo.tr@SD">
-    <title>Mavi Gölge</title>
-  </programme>
-  <programme start="20261206014000 +0000" stop="20261206015000 +0000" channel="MinikaGo.tr@SD">
-    <title>Mavi Gölge</title>
-  </programme>
-  <programme start="20261206015000 +0000" stop="20261206020000 +0000" channel="MinikaGo.tr@SD">
-    <title>Mavi Gölge</title>
-  </programme>
-  <programme start="20261206020000 +0000" stop="20261206021000 +0000" channel="MinikaGo.tr@SD">
-    <title>Neşeli Dünyam</title>
-  </programme>
-  <programme start="20261206021000 +0000" stop="20261206022000 +0000" channel="MinikaGo.tr@SD">
-    <title>Neşeli Dünyam</title>
-  </programme>
-  <programme start="20261206022000 +0000" stop="20261206023000 +0000" channel="MinikaGo.tr@SD">
-    <title>Neşeli Dünyam</title>
-  </programme>
-  <programme start="20261206023000 +0000" stop="20261206024500 +0000" channel="MinikaGo.tr@SD">
-    <title>Servis</title>
-  </programme>
-  <programme start="20261206024500 +0000" stop="20261206030000 +0000" channel="MinikaGo.tr@SD">
-    <title>Servis</title>
-  </programme>
-  <programme start="20261206030000 +0000" stop="20261206031500 +0000" channel="MinikaGo.tr@SD">
-    <title>3 Musketeers</title>
-  </programme>
-  <programme start="20261206031500 +0000" stop="20261206033000 +0000" channel="MinikaGo.tr@SD">
-    <title>3 Musketeers</title>
-  </programme>
-  <programme start="20261206033000 +0000" stop="20261206033600 +0000" channel="MinikaGo.tr@SD">
-    <title>Karateci Kuzu</title>
-  </programme>
-  <programme start="20261206033600 +0000" stop="20261206034200 +0000" channel="MinikaGo.tr@SD">
-    <title>Karateci Kuzu</title>
-  </programme>
-  <programme start="20261206034200 +0000" stop="20261206034800 +0000" channel="MinikaGo.tr@SD">
-    <title>Karateci Kuzu</title>
-  </programme>
-  <programme start="20261206034800 +0000" stop="20261206035400 +0000" channel="MinikaGo.tr@SD">
-    <title>Karateci Kuzu</title>
-  </programme>
-  <programme start="20261206035400 +0000" stop="20261206040000 +0000" channel="MinikaGo.tr@SD">
-    <title>Karateci Kuzu</title>
-  </programme>
-  <programme start="20261206040000 +0000" stop="20261206041000 +0000" channel="MinikaGo.tr@SD">
-    <title>Hızlı Ayaklar</title>
-  </programme>
-  <programme start="20261206041000 +0000" stop="20261206042000 +0000" channel="MinikaGo.tr@SD">
-    <title>Hızlı Ayaklar</title>
-  </programme>
-  <programme start="20261206042000 +0000" stop="20261206043000 +0000" channel="MinikaGo.tr@SD">
-    <title>Hızlı Ayaklar</title>
-  </programme>
-  <programme start="20261206043000 +0000" stop="20261206044000 +0000" channel="MinikaGo.tr@SD">
-    <title>Buddybot</title>
-  </programme>
-  <programme start="20261206044000 +0000" stop="20261206045000 +0000" channel="MinikaGo.tr@SD">
-    <title>Buddybot</title>
-  </programme>
-  <programme start="20261206045000 +0000" stop="20261206050000 +0000" channel="MinikaGo.tr@SD">
-    <title>Buddybot</title>
-  </programme>
-  <programme start="20261206050000 +0000" stop="20261206050700 +0000" channel="MinikaGo.tr@SD">
-    <title>Koyun Shaun</title>
-  </programme>
-  <programme start="20261206050700 +0000" stop="20261206051500 +0000" channel="MinikaGo.tr@SD">
-    <title>Koyun Shaun</title>
-  </programme>
-  <programme start="20261206051500 +0000" stop="20261206052200 +0000" channel="MinikaGo.tr@SD">
-    <title>Koyun Shaun</title>
-  </programme>
-  <programme start="20261206052200 +0000" stop="20261206053000 +0000" channel="MinikaGo.tr@SD">
-    <title>Koyun Shaun</title>
-  </programme>
-  <programme start="20261206053000 +0000" stop="20261206060000 +0000" channel="MinikaGo.tr@SD">
-    <title>Kratt Kardeşler</title>
-  </programme>
-  <programme start="20261206060000 +0000" stop="20261206060700 +0000" channel="MinikaGo.tr@SD">
-    <title>Zoe Ve Milo</title>
-  </programme>
-  <programme start="20261206060700 +0000" stop="20261206061500 +0000" channel="MinikaGo.tr@SD">
-    <title>Zoe Ve Milo</title>
-  </programme>
-  <programme start="20261206061500 +0000" stop="20261206062200 +0000" channel="MinikaGo.tr@SD">
-    <title>Zoe Ve Milo</title>
-  </programme>
-  <programme start="20261206062200 +0000" stop="20261206063000 +0000" channel="MinikaGo.tr@SD">
-    <title>Zoe Ve Milo</title>
-  </programme>
-  <programme start="20261206063000 +0000" stop="20261206064500 +0000" channel="MinikaGo.tr@SD">
-    <title>Dinoster</title>
-  </programme>
-  <programme start="20261206064500 +0000" stop="20261206070000 +0000" channel="MinikaGo.tr@SD">
-    <title>Dinoster</title>
-  </programme>
-  <programme start="20261206070000 +0000" stop="20261206071500 +0000" channel="MinikaGo.tr@SD">
+  <programme start="20261206001500 +0000" stop="20261206003000 +0000" channel="MinikaGo.tr@SD">
     <title>Nado</title>
+    <date>20261206</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261206071500 +0000" stop="20261206073000 +0000" channel="MinikaGo.tr@SD">
-    <title>Nado</title>
-  </programme>
-  <programme start="20261206073000 +0000" stop="20261206080000 +0000" channel="MinikaGo.tr@SD">
+  <programme start="20261206003000 +0000" stop="20261206010000 +0000" channel="MinikaGo.tr@SD">
     <title>Minik Arrıetty</title>
+    <date>20261206</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261206080000 +0000" stop="20261206081500 +0000" channel="MinikaGo.tr@SD">
-    <title>İstanbul Muhafızları</title>
-  </programme>
-  <programme start="20261206081500 +0000" stop="20261206083000 +0000" channel="MinikaGo.tr@SD">
-    <title>İstanbul Muhafızları</title>
-  </programme>
-  <programme start="20261206083000 +0000" stop="20261206083700 +0000" channel="MinikaGo.tr@SD">
-    <title>Ana Pumpkin</title>
-  </programme>
-  <programme start="20261206083700 +0000" stop="20261206084500 +0000" channel="MinikaGo.tr@SD">
-    <title>Ana Pumpkin</title>
-  </programme>
-  <programme start="20261206084500 +0000" stop="20261206085200 +0000" channel="MinikaGo.tr@SD">
-    <title>Ana Pumpkin</title>
-  </programme>
-  <programme start="20261206085200 +0000" stop="20261206090000 +0000" channel="MinikaGo.tr@SD">
-    <title>Ana Pumpkin</title>
-  </programme>
-  <programme start="20261206090000 +0000" stop="20261206093000 +0000" channel="MinikaGo.tr@SD">
-    <title>Marsupilamis</title>
-  </programme>
-  <programme start="20261206093000 +0000" stop="20261206093700 +0000" channel="MinikaGo.tr@SD">
-    <title>Oscar Çöllerde</title>
-  </programme>
-  <programme start="20261206093700 +0000" stop="20261206094500 +0000" channel="MinikaGo.tr@SD">
-    <title>Oscar Çöllerde</title>
-  </programme>
-  <programme start="20261206094500 +0000" stop="20261206095200 +0000" channel="MinikaGo.tr@SD">
-    <title>Oscar Çöllerde</title>
-  </programme>
-  <programme start="20261206095200 +0000" stop="20261206100000 +0000" channel="MinikaGo.tr@SD">
-    <title>Oscar Çöllerde</title>
-  </programme>
-  <programme start="20261206100000 +0000" stop="20261206101500 +0000" channel="MinikaGo.tr@SD">
-    <title>Grosha Ve Mr B.</title>
-  </programme>
-  <programme start="20261206101500 +0000" stop="20261206103000 +0000" channel="MinikaGo.tr@SD">
-    <title>Grosha Ve Mr B.</title>
-  </programme>
-  <programme start="20261206103000 +0000" stop="20261206110000 +0000" channel="MinikaGo.tr@SD">
-    <title>Akıncı</title>
-  </programme>
-  <programme start="20261206110000 +0000" stop="20261206111500 +0000" channel="MinikaGo.tr@SD">
-    <title>Nado</title>
-  </programme>
-  <programme start="20261206111500 +0000" stop="20261206113000 +0000" channel="MinikaGo.tr@SD">
-    <title>Nado</title>
-  </programme>
-  <programme start="20261206113000 +0000" stop="20261206120000 +0000" channel="MinikaGo.tr@SD">
-    <title>Minik Arrıetty</title>
-  </programme>
-  <programme start="20261206120000 +0000" stop="20261206121000 +0000" channel="MinikaGo.tr@SD">
-    <title>Buddybot</title>
-  </programme>
-  <programme start="20261206121000 +0000" stop="20261206122000 +0000" channel="MinikaGo.tr@SD">
-    <title>Buddybot</title>
-  </programme>
-  <programme start="20261206122000 +0000" stop="20261206123000 +0000" channel="MinikaGo.tr@SD">
-    <title>Buddybot</title>
-  </programme>
-  <programme start="20261206123000 +0000" stop="20261206130000 +0000" channel="MinikaGo.tr@SD">
-    <title>Team Dronıx</title>
-  </programme>
-  <programme start="20261206130000 +0000" stop="20261206133000 +0000" channel="MinikaGo.tr@SD">
-    <title>Marsupilamis</title>
-  </programme>
-  <programme start="20261206133000 +0000" stop="20261206134500 +0000" channel="MinikaGo.tr@SD">
-    <title>İstanbul Muhafızları</title>
-  </programme>
-  <programme start="20261206134500 +0000" stop="20261206140000 +0000" channel="MinikaGo.tr@SD">
-    <title>İstanbul Muhafızları</title>
-  </programme>
-  <programme start="20261206140000 +0000" stop="20261206140700 +0000" channel="MinikaGo.tr@SD">
+  <programme start="20261206010000 +0000" stop="20261206010700 +0000" channel="MinikaGo.tr@SD">
     <title>Weasy Ailesi</title>
+    <date>20261206</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261206140700 +0000" stop="20261206141500 +0000" channel="MinikaGo.tr@SD">
+  <programme start="20261206010700 +0000" stop="20261206011500 +0000" channel="MinikaGo.tr@SD">
     <title>Weasy Ailesi</title>
+    <date>20261206</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261206141500 +0000" stop="20261206142200 +0000" channel="MinikaGo.tr@SD">
-    <title>Ana Pumpkin</title>
-  </programme>
-  <programme start="20261206142200 +0000" stop="20261206143000 +0000" channel="MinikaGo.tr@SD">
-    <title>Ana Pumpkin</title>
-  </programme>
-  <programme start="20261206143000 +0000" stop="20261206143700 +0000" channel="MinikaGo.tr@SD">
-    <title>Zoe Ve Milo</title>
-  </programme>
-  <programme start="20261206143700 +0000" stop="20261206144500 +0000" channel="MinikaGo.tr@SD">
-    <title>Zoe Ve Milo</title>
-  </programme>
-  <programme start="20261206144500 +0000" stop="20261206145200 +0000" channel="MinikaGo.tr@SD">
-    <title>Zoe Ve Milo</title>
-  </programme>
-  <programme start="20261206145200 +0000" stop="20261206150000 +0000" channel="MinikaGo.tr@SD">
-    <title>Zoe Ve Milo</title>
-  </programme>
-  <programme start="20261206150000 +0000" stop="20261206153000 +0000" channel="MinikaGo.tr@SD">
-    <title>Mechamato</title>
-  </programme>
-  <programme start="20261206153000 +0000" stop="20261206154500 +0000" channel="MinikaGo.tr@SD">
-    <title>Dinoster</title>
-  </programme>
-  <programme start="20261206154500 +0000" stop="20261206160000 +0000" channel="MinikaGo.tr@SD">
-    <title>Dinoster</title>
-  </programme>
-  <programme start="20261206160000 +0000" stop="20261206161500 +0000" channel="MinikaGo.tr@SD">
-    <title>Nado</title>
-  </programme>
-  <programme start="20261206161500 +0000" stop="20261206163000 +0000" channel="MinikaGo.tr@SD">
-    <title>Nado</title>
-  </programme>
-  <programme start="20261206163000 +0000" stop="20261206170000 +0000" channel="MinikaGo.tr@SD">
-    <title>Minik Arrıetty</title>
-  </programme>
-  <programme start="20261206170000 +0000" stop="20261206170700 +0000" channel="MinikaGo.tr@SD">
+  <programme start="20261206011500 +0000" stop="20261206012200 +0000" channel="MinikaGo.tr@SD">
     <title>Weasy Ailesi</title>
+    <date>20261206</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261206170700 +0000" stop="20261206171500 +0000" channel="MinikaGo.tr@SD">
+  <programme start="20261206012200 +0000" stop="20261206013000 +0000" channel="MinikaGo.tr@SD">
     <title>Weasy Ailesi</title>
+    <date>20261206</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261206171500 +0000" stop="20261206172200 +0000" channel="MinikaGo.tr@SD">
-    <title>Weasy Ailesi</title>
+  <programme start="20261206013000 +0000" stop="20261206014500 +0000" channel="MinikaGo.tr@SD">
+    <title>Grosha Ve Mr B</title>
+    <date>20261206</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261206172200 +0000" stop="20261206173000 +0000" channel="MinikaGo.tr@SD">
-    <title>Weasy Ailesi</title>
-  </programme>
-  <programme start="20261206173000 +0000" stop="20261206174500 +0000" channel="MinikaGo.tr@SD">
-    <title>Grosha Ve Mr B.</title>
-  </programme>
-  <programme start="20261206174500 +0000" stop="20261206180000 +0000" channel="MinikaGo.tr@SD">
-    <title>Grosha Ve Mr B.</title>
-  </programme>
-  <programme start="20261206180000 +0000" stop="20261206181000 +0000" channel="MinikaGo.tr@SD">
-    <title>Sonic Boom</title>
-  </programme>
-  <programme start="20261206181000 +0000" stop="20261206182000 +0000" channel="MinikaGo.tr@SD">
-    <title>Sonic Boom</title>
-  </programme>
-  <programme start="20261206182000 +0000" stop="20261206183000 +0000" channel="MinikaGo.tr@SD">
-    <title>Sonic Boom</title>
-  </programme>
-  <programme start="20261206183000 +0000" stop="20261206183700 +0000" channel="MinikaGo.tr@SD">
-    <title>Koyun Shaun</title>
-  </programme>
-  <programme start="20261206183700 +0000" stop="20261206184500 +0000" channel="MinikaGo.tr@SD">
-    <title>Koyun Shaun</title>
-  </programme>
-  <programme start="20261206184500 +0000" stop="20261206185200 +0000" channel="MinikaGo.tr@SD">
-    <title>Koyun Shaun</title>
-  </programme>
-  <programme start="20261206185200 +0000" stop="20261206190000 +0000" channel="MinikaGo.tr@SD">
-    <title>Koyun Shaun</title>
-  </programme>
-  <programme start="20261206190000 +0000" stop="20261206193000 +0000" channel="MinikaGo.tr@SD">
-    <title>Akıncı</title>
-  </programme>
-  <programme start="20261206193000 +0000" stop="20261206200000 +0000" channel="MinikaGo.tr@SD">
-    <title>Mechamato</title>
-  </programme>
-  <programme start="20261206200000 +0000" stop="20261206203000 +0000" channel="MinikaGo.tr@SD">
-    <title>Kratt Kardeşler</title>
-  </programme>
-  <programme start="20261206203000 +0000" stop="20261206204000 +0000" channel="MinikaGo.tr@SD">
-    <title>Buddybot</title>
-  </programme>
-  <programme start="20261206204000 +0000" stop="20261206205000 +0000" channel="MinikaGo.tr@SD">
-    <title>Buddybot</title>
-  </programme>
-  <programme start="20261206205000 +0000" stop="20261206210000 +0000" channel="MinikaGo.tr@SD">
-    <title>Buddybot</title>
-  </programme>
-  <programme start="20261206210000 +0000" stop="20261206210700 +0000" channel="MinikaGo.tr@SD">
-    <title>Oscar Çöllerde</title>
-  </programme>
-  <programme start="20261206210700 +0000" stop="20261206211500 +0000" channel="MinikaGo.tr@SD">
-    <title>Oscar Çöllerde</title>
-  </programme>
-  <programme start="20261206211500 +0000" stop="20261206212200 +0000" channel="MinikaGo.tr@SD">
-    <title>Oscar Çöllerde</title>
-  </programme>
-  <programme start="20261206212200 +0000" stop="20261206213000 +0000" channel="MinikaGo.tr@SD">
-    <title>Oscar Çöllerde</title>
-  </programme>
-  <programme start="20261206213000 +0000" stop="20261206214500 +0000" channel="MinikaGo.tr@SD">
-    <title>İstanbul Muhafızları</title>
-  </programme>
-  <programme start="20261206214500 +0000" stop="20261206220000 +0000" channel="MinikaGo.tr@SD">
-    <title>İstanbul Muhafızları</title>
-  </programme>
-  <programme start="20261206220000 +0000" stop="20261206221500 +0000" channel="MinikaGo.tr@SD">
-    <title>İstanbul Muhafızları</title>
-  </programme>
-  <programme start="20261206221500 +0000" stop="20261206223000 +0000" channel="MinikaGo.tr@SD">
-    <title>İstanbul Muhafızları</title>
-  </programme>
-  <programme start="20261206223000 +0000" stop="20261206230000 +0000" channel="MinikaGo.tr@SD">
-    <title>Akıncı</title>
-  </programme>
-  <programme start="20261206230000 +0000" stop="20261206233000 +0000" channel="MinikaGo.tr@SD">
-    <title>Akıncı</title>
-  </programme>
-  <programme start="20261206233000 +0000" stop="20261206234000 +0000" channel="MinikaGo.tr@SD">
-    <title>Hızlı Ayaklar</title>
-  </programme>
-  <programme start="20261206234000 +0000" stop="20261206235000 +0000" channel="MinikaGo.tr@SD">
-    <title>Hızlı Ayaklar</title>
-  </programme>
-  <programme start="20261206235000 +0000" stop="20261207000000 +0000" channel="MinikaGo.tr@SD">
-    <title>Hızlı Ayaklar</title>
+  <programme start="20261206014500 +0000" stop="20261207000000 +0000" channel="MinikaGo.tr@SD">
+    <title>Grosha Ve Mr B</title>
+    <date>20261206</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
   <programme start="20261207000000 +0000" stop="20261207001000 +0000" channel="MinikaGo.tr@SD">
     <title>Hızlı Ayaklar</title>
@@ -8575,14 +8211,53 @@
   <programme start="20261207234000 +0000" stop="20261207235000 +0000" channel="MinikaGo.tr@SD">
     <title>Hızlı Ayaklar</title>
   </programme>
-  <programme start="20261205170000 +0000" stop="20261205180000 +0000" channel="BloombergHT.tr@SD">
-    <title>Aslı Şafak'la İşin Aslı</title>
+  <programme start="20261207235000 +0000" stop="20261208000000 +0000" channel="MinikaGo.tr@SD">
+    <title>Hızlı Ayaklar</title>
   </programme>
-  <programme start="20261205180000 +0000" stop="20261205190000 +0000" channel="BloombergHT.tr@SD">
-    <title>Ece Saruhan'la Oyuna Devam</title>
+  <programme start="20261208000000 +0000" stop="20261208001000 +0000" channel="MinikaGo.tr@SD">
+    <title>Hızlı Ayaklar</title>
   </programme>
-  <programme start="20261205190000 +0000" stop="20261205202500 +0000" channel="BloombergHT.tr@SD">
-    <title>Oyun Dışı</title>
+  <programme start="20261208001000 +0000" stop="20261208002000 +0000" channel="MinikaGo.tr@SD">
+    <title>Hızlı Ayaklar</title>
+  </programme>
+  <programme start="20261208002000 +0000" stop="20261208003000 +0000" channel="MinikaGo.tr@SD">
+    <title>Hızlı Ayaklar</title>
+  </programme>
+  <programme start="20261208003000 +0000" stop="20261208004500 +0000" channel="MinikaGo.tr@SD">
+    <title>Alpman</title>
+  </programme>
+  <programme start="20261208004500 +0000" stop="20261208010000 +0000" channel="MinikaGo.tr@SD">
+    <title>Alpman</title>
+  </programme>
+  <programme start="20261208010000 +0000" stop="20261208011500 +0000" channel="MinikaGo.tr@SD">
+    <title>Alpman</title>
+  </programme>
+  <programme start="20261208011500 +0000" stop="20261208013000 +0000" channel="MinikaGo.tr@SD">
+    <title>Alpman</title>
+  </programme>
+  <programme start="20261208013000 +0000" stop="20261208014000 +0000" channel="MinikaGo.tr@SD">
+    <title>Mavi Gölge</title>
+  </programme>
+  <programme start="20261208014000 +0000" stop="20261208015000 +0000" channel="MinikaGo.tr@SD">
+    <title>Mavi Gölge</title>
+  </programme>
+  <programme start="20261208015000 +0000" stop="20261208020000 +0000" channel="MinikaGo.tr@SD">
+    <title>Mavi Gölge</title>
+  </programme>
+  <programme start="20261208020000 +0000" stop="20261208021000 +0000" channel="MinikaGo.tr@SD">
+    <title>Neşeli Dünyam</title>
+  </programme>
+  <programme start="20261208021000 +0000" stop="20261208022000 +0000" channel="MinikaGo.tr@SD">
+    <title>Neşeli Dünyam</title>
+  </programme>
+  <programme start="20261208022000 +0000" stop="20261208023000 +0000" channel="MinikaGo.tr@SD">
+    <title>Neşeli Dünyam</title>
+  </programme>
+  <programme start="20261208023000 +0000" stop="20261208024500 +0000" channel="MinikaGo.tr@SD">
+    <title>Servis</title>
+  </programme>
+  <programme start="20261208024500 +0000" stop="20261209040000 +0000" channel="MinikaGo.tr@SD">
+    <title>Servis</title>
   </programme>
   <programme start="20261205202500 +0000" stop="20261205214500 +0000" channel="BloombergHT.tr@SD">
     <title>Dört Kadın Bir Dünya</title>
@@ -8760,5 +8435,20 @@
   </programme>
   <programme start="20261207232000 +0000" stop="20261207234500 +0000" channel="BloombergHT.tr@SD">
     <title>Aile Ekonomisi</title>
+  </programme>
+  <programme start="20261207234500 +0000" stop="20261208001000 +0000" channel="BloombergHT.tr@SD">
+    <title>Fon Saati</title>
+  </programme>
+  <programme start="20261208001000 +0000" stop="20261208013000 +0000" channel="BloombergHT.tr@SD">
+    <title>Oyun Dışı</title>
+  </programme>
+  <programme start="20261208013000 +0000" stop="20261208015500 +0000" channel="BloombergHT.tr@SD">
+    <title>Aile Ekonomisi</title>
+  </programme>
+  <programme start="20261208015500 +0000" stop="20261208022000 +0000" channel="BloombergHT.tr@SD">
+    <title>Fon Saati</title>
+  </programme>
+  <programme start="20261208022000 +0000" stop="20261208031000 +0000" channel="BloombergHT.tr@SD">
+    <title>HT Kulüp</title>
   </programme>
 </tv>

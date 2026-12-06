@@ -9378,3 +9378,84 @@ ISSUES / ERRORS:
   * 3068 links returned a confirmed failure (see dead details).
   * This run started +5h 39m after its scheduled time (2026-12-05T17:53:00Z); GitHub's scheduler delayed it. The schedule guard (.github/workflows/schedule-guard.yml) now catches up on delayed or dropped slots.
 
+========================================================================================
+RUN ID:       20261206T024343Z-3019
+TIMESTAMP:    2026-12-05 09:53 PM EST (2026-12-06T02:43:43Z -> 2026-12-06T02:53:00Z)
+LABEL / TYPE: 4:41 PM final check [final_check]
+STATUS:       WARNING (checked=True, duration=557.27s)
+PLAYLISTS:    working=19316 / unique=28974 (dead=2945, unverified=6713)
+COUNTRIES:    177 country playlists updated in playlists/countries/
+A&E CHANNELS: 247 working / 321 unique (playlists/AE_Channels.m3u)
+LOG EDITS:    +432 channels added / -631 channels removed (baseline: PremiumTV_all.m3u)
+ADDED CHANNELS (SAMPLE):
+  + [China] Xinjiang TV 5 (iptv-org) -> http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?key=%5Bredacted%5D&playlive=1&authid=0
+  + [Ukraine] Suspilne. Donbas (iptv-org) -> http://138.201.201.47/playlist.php?id=suspilne-donbas
+  + [Honduras] Tigo Sports (Honduras) (1080p) (iptv-org) -> http://186.33.57.100:8000/play/a2r7/index.m3u8
+  + [USA] [Boxing] Boxing BKB 62 : Ortiz vs Duran Jr (FAWA) (doms9) -> http://193.47.62.44/hls/DDDD.m3u8
+  + [Ukraine] Tvoye Kino Hit (iptv-org) -> http://194.213.121.1:4321/udp/228.0.3.173:1234
+  + [Ukraine] Tvoye Kino Action (iptv-org) -> http://194.213.121.1:4321/udp/228.0.3.174:1234
+  + [Ukraine] Tvoye Kino Relax (iptv-org) -> http://194.213.121.1:4321/udp/228.0.3.175:1234
+  + [India] B4U Music (576p) (iptv-org) -> http://66.102.126.10:8000/play/a01e/index.m3u8
+  + [Algeria] Echorouk TV (1080p) (iptv-org) -> http://edge01.cdn.omxx.net/live/ar/dz/xx/echoruk/index.m3u8
+  + [Algeria] El Bilad TV (1080p) (iptv-org) -> http://edge01.cdn.omxx.net/live/ar/dz/xx/el_bilad/index.m3u8
+  + [Algeria] Ennahar TV (1080p) (iptv-org) -> http://edge01.cdn.omxx.net/live/ar/dz/xx/ennahar_tv_algerie/index.m3u8
+  + [USA] [Liga MX] Cruz Azul vs Toluca | Azteca 7 (TVF90) (doms9) -> https://1.ftlly.com:443/azteca7/mono.m3u8?token=%5Bredacted%5D
+  + [USA] [NHL] Carolina Hurricanes vs Toronto Maple Leafs | Disney+ (TVF90) (doms9) -> https://1.ftlly.com:443/disney20/mono.m3u8?token=%5Bredacted%5D
+  + [USA] [Primera División de Chile] D. La Serena vs Audax Italiano | MAX (TVF90) (doms9) -> https://1.ftlly.com:443/max1/mono.m3u8?token=%5Bredacted%5D
+  + [USA] [Serie A] Aucas vs Universidad Católica | TeleAmazonas (TVF90) (doms9) -> https://1.ftlly.com:443/teleamazonas/mono.m3u8?token=%5Bredacted%5D
+  + [USA] [Primera A] Atlético Bucaramanga vs Millonarios | Win Sports + | OP3 (TVF90) (doms9) -> https://1.ftlly.com:443/winsportsplus/mono.m3u8?token=%5Bredacted%5D
+  + [USA] [Campeonato de Clubes del Caribe] Violette AC vs Club Sando | Disney+ (TVF90) (doms9) -> https://10.ftlly.com:443/disney16/mono.m3u8?token=%5Bredacted%5D
+  + [USA] [Primera A] Deportivo Cali vs América de Cali | Win Sports ┃OP3 (TVF90) (doms9) -> https://10.ftlly.com:443/winsports/mono.m3u8?token=%5Bredacted%5D
+  + [USA] [Primera A] Atlético Bucaramanga vs Millonarios | Win Sports + | HD (TVF90) (doms9) -> https://10.ftlly.com:443/winsportsplus/mono.m3u8?token=%5Bredacted%5D
+  + [USA] [NHL] Ottawa Senators vs Tampa Bay Lightning | Disney+ (TVF90) (doms9) -> https://11.ftlly.com:443/disney2/mono.m3u8?token=%5Bredacted%5D
+  + [USA] [NHL] Vancouver Canucks vs Dallas Stars | Disney+ (TVF90) (doms9) -> https://11.ftlly.com:443/disney6/mono.m3u8?token=%5Bredacted%5D
+  + [USA] [Serie A] LDU Quito vs Independiente del Valle | ECUAVISA (TVF90) (doms9) -> https://11.ftlly.com:443/ecdf/mono.m3u8?token=%5Bredacted%5D
+  + [USA] [Serie A] Aucas vs Universidad Católica | ECDF LigaPro (TVF90) (doms9) -> https://11.ftlly.com:443/ecdf_ligapro/mono.m3u8?token=%5Bredacted%5D
+  + [USA] [Basketball] Texas State vs. #1 Houston | Disney+ (TVF90) (doms9) -> https://12.ftlly.com:443/disney26/mono.m3u8?token=%5Bredacted%5D
+  + [USA] [NHL] Los Angeles Kings vs Utah Mammoth | Disney+ (TVF90) (doms9) -> https://12.ftlly.com:443/disney5/mono.m3u8?token=%5Bredacted%5D
+  + [USA] [NFL] SkyCast+: #3 Texas vs. #1 Georgia (Championship) | Disney+ (TVF90) (doms9) -> https://13.ftlly.com:443/disney23/mono.m3u8?token=%5Bredacted%5D
+  + [USA] [Liga Nacional] Xelajú vs Guastatoya | FOX Deportes (TVF90) (doms9) -> https://13.ftlly.com:443/foxdeportes/mono.m3u8?token=%5Bredacted%5D
+  + [USA] [Primera División] Palestino vs Everton | TNT Sports Premiun CL HD (TVF90) (doms9) -> https://13.ftlly.com:443/tntsportschile/mono.m3u8?token=%5Bredacted%5D
+  + [USA] [Campeonato W de CONCACAF] Jamaica vs Canadá | TUDN USA (TVF90) (doms9) -> https://13.ftlly.com:443/tudn/mono.m3u8?token=%5Bredacted%5D
+  + [USA] [Primera A] Deportivo Cali vs América de Cali | Win Sports (TVF90) (doms9) -> https://13.ftlly.com:443/winsports/mono.m3u8?token=%5Bredacted%5D
+REMOVED CHANNELS (SAMPLE):
+  - [Honduras] Tigo Sports (Honduras) (1080p) (previous) -> http://168.196.127.137:6001/play/a0ay/index.m3u8
+  - [France] 13eme Rue (previous) -> http://192.99.186.30/stream/251/index.m3u8
+  - [USA] [NCAA American Football] Buffalo vs Toledo (FAWA) (previous) -> http://193.47.62.41/hls/hiiiAAQQQQA.m3u8
+  - [USA] [Hungary NB 1 Liga] Nyiregyhaza vs MTK Budapest (FAWA) (previous) -> http://193.47.62.41/hls/rrrrQQQQ.m3u8
+  - [USA] [Italy Serie B] Juve Stabia vs Benevento (FAWA) (previous) -> http://193.47.62.41/hls/rrrrQQQQQ.m3u8
+  - [USA] [Austria Bundesliga] SK Rapid vs LASK (FAWA) (previous) -> http://193.47.62.41/hls/rrrrQQQQQQ.m3u8
+  - [Poland] Belsat TV (previous) -> http://78.62.9.23:55555/Belsat
+  - [Romania] Digi 4K (2160p) (previous) -> http://92.5.166.217:3000/direct/2467663593
+  - [Ukraine] Suspilne. Krym (1080p) (previous) -> http://stream.mcquack.net/436/index.m3u8
+  - [Ukraine] Suspilne. Sport (1080p) (previous) -> http://stream.mcquack.net/444/index.m3u8
+  - [Argentina] Disney Jr. Latin America (South) (previous) -> http://tr.live.clarovtrcdn.vtrplay.com/disneyjrhdchi/vxfmt=dp/playlist.m3u8?device_profile=STB_HLS_VCAS_LIVE_HD
+  - [USA] [LaLiga] Barcelona vs Celta de Vigo | ESPN AR┃OP3 (TVF90) (previous) -> https://1.ftlly.com:443/espn/mono.m3u8?token=%5Bredacted%5D
+  - [USA] [Serie A] Napoli vs Lecce | ESPN 2 (TVF90) (previous) -> https://1.ftlly.com:443/espn2/mono.m3u8?token=%5Bredacted%5D
+  - [USA] [Premier League] Nottingham Forest vs Brighton & Hove Albion | ESPN 2 (TVF90) (previous) -> https://1.ftlly.com:443/espn2/mono.m3u8?token=%5Bredacted%5D
+  - [USA] [Eredivisie] Sparta Rotterdam vs NEC | ESPN 3 NL (TVF90) (previous) -> https://1.ftlly.com:443/espn3_nl/mono.m3u8?token=%5Bredacted%5D
+  - [USA] [Campeonato W de CONCACAF] Jamaica vs Canadá | ESPN MX | OP3 (TVF90) (previous) -> https://1.ftlly.com:443/espnmx/mono.m3u8?token=%5Bredacted%5D
+  - [USA] [Championship] Stoke City vs Queens Park Rangers | Fox Sports 2 | OP2 (TVF90) (previous) -> https://1.ftlly.com:443/foxsports2/mono.m3u8?token=%5Bredacted%5D
+  - [USA] [Serie A] Aucas vs Universidad Católica | TeleAmazonas (TVF90) (previous) -> https://1.ftlly.com:443/teleamazonas/mono.m3u8?token=%5Bredacted%5D
+  - [USA] [Primera A] Deportivo Cali vs América de Cali | Win Sports + (TVF90) (previous) -> https://1.ftlly.com:443/winsportsplus/mono.m3u8?token=%5Bredacted%5D
+  - [USA] [Golf] Nedbank Golf Challenge | Disney+ (TVF90) (previous) -> https://10.ftlly.com:443/disney21/mono.m3u8?token=%5Bredacted%5D
+  - [USA] [LaLiga] Racing Santander vs Deportivo La Coruña | DSports | OP2 (TVF90) (previous) -> https://10.ftlly.com:443/dsports/mono.m3u8?token=%5Bredacted%5D
+  - [USA] [Serie A] LDU Quito vs Independiente del Valle | ECUAVISA (TVF90) (previous) -> https://10.ftlly.com:443/ecdf/mono.m3u8?token=%5Bredacted%5D
+  - [USA] [Serie A] Napoli vs Lecce | ESPN 2 | HD (TVF90) (previous) -> https://10.ftlly.com:443/espn2/mono.m3u8?token=%5Bredacted%5D
+  - [USA] [LaLiga] Rayo Vallecano vs Levante | ESPN 3 | OP3 (TVF90) (previous) -> https://10.ftlly.com:443/espn3/mono.m3u8?token=%5Bredacted%5D
+  - [USA] [LaLiga] Racing Santander vs Deportivo La Coruña | ESPN Deportes  | OP3 (TVF90) (previous) -> https://10.ftlly.com:443/espndeportes/mono.m3u8?token=%5Bredacted%5D
+  - [USA] [Campeonato W de CONCACAF] Jamaica vs Canadá | ESPN MX | HD (TVF90) (previous) -> https://10.ftlly.com:443/espnmx/mono.m3u8?token=%5Bredacted%5D
+  - [USA] [2. Bundesliga] Hannover 96 vs Hertha BSC | Fox Sports | OP2 (TVF90) (previous) -> https://10.ftlly.com:443/foxsports/mono.m3u8?token=%5Bredacted%5D
+  - [USA] [Campeonato W de CONCACAF] EE. UU. vs México | TUDN USA | HD (TVF90) (previous) -> https://10.ftlly.com:443/tudn/mono.m3u8?token=%5Bredacted%5D
+  - [USA] [Primera A] Atlético Bucaramanga vs Millonarios | Win Sports + | HD (TVF90) (previous) -> https://10.ftlly.com:443/winsportsplus/mono.m3u8?token=%5Bredacted%5D
+  - [USA] [Primera A] Deportivo Cali vs América de Cali | Win Sports + | HD (TVF90) (previous) -> https://10.ftlly.com:443/winsportsplus/mono.m3u8?token=%5Bredacted%5D
+ISSUES / ERRORS:
+  * Reference check 'StepDaddyLiveHD' failed: GET https://api.github.com/repos/gookie-dev/StepDaddyLiveHD failed: HTTP Error 404: Not Found
+  * Reference check 'dlive.sx' failed: GET https://dlive.sx/24-7-channels.php failed: <urlopen error [Errno -2] Name or service not known>
+  * Reference check 'pflix' failed: GET https://pflix.net/live failed: HTTP Error 403: Forbidden
+  * [m3u] fetch/parse failed: GET https://api.github.com/repos/iprtl/m3u/contents/Pluto.m3u?ref=live failed: HTTP Error 451: Unknown
+  * Live-event gate refused 6 fixture(s) with no working feed.
+  * 6713 links could not be confirmed after retries (see unverified details).
+  * 2945 links returned a confirmed failure (see dead details).
+  * This run started +5h 03m after its scheduled time (2026-12-05T21:41:00Z); GitHub's scheduler delayed it. The schedule guard (.github/workflows/schedule-guard.yml) now catches up on delayed or dropped slots.
+
