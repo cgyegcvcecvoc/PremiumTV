@@ -164,6 +164,13 @@ class StreamProxy {
   // -------------------------------------------------------------- handling
 
   async handle(request, response) {
+    // A DNS-rebinding page can reach 127.0.0.1 under its own hostname, but its
+    // requests still carry that hostname in Host. Only the exact loopback
+    // authority the renderer was given is served.
+    if (request.headers.host !== `${LISTEN_HOST}:${this.port}`) {
+      response.writeHead(421, { 'content-type': 'text/plain' });
+      return response.end('misdirected request');
+    }
     const url = new URL(request.url, this.origin);
     const pathname = decodeURIComponent(url.pathname);
 
