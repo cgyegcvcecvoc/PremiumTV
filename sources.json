@@ -504,14 +504,16 @@
         "enabled": true,
         "group": "Sports",
         "max_links": 4,
-        "aliases": [
-          "NFL RedZone US",
-          "NFL Red Zone",
-          "NFLRedZone.us",
-          "NFL RedZone (DAMITV)"
-        ],
-        "country": "us",
-        "note": "Sunday whip-around feed. Kept separate from the game-by-game event feeds; verified links land in Sports with backups."
+           "aliases": [
+    "NFL RedZone US",
+    "NFL Red Zone",
+    "NFLRedZone.us",
+    "NFL RedZone HD",
+    "NFL Sunday Ticket RedZone",
+    "NFL RedZone (DAMITV)"
+   ],
+   "country": "us",
+   "note": "Sunday whip-around feed. Kept separate from the game-by-game event feeds; verified links land in Sports with backups. The channel only broadcasts during Sunday game windows, so its event feeds answer 404 midweek and a working link must be re-verified (never assumed) before it is published; the nightly hunt owns that."
       }
     ],
     "_blocklist_comment": "URL fragments that must never be collected: feeds that are publicly listed under a channel they do not actually carry.",

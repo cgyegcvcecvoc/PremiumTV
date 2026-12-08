@@ -1,8 +1,8 @@
 # PremiumTV — Android TV app
 
 A leanback-first Android app that carries this repository's channel list and
-TV guide inside the APK. The default build target is **1.1.37**
-(`versionCode` `101370000`) with the USA lineup: a channel opens in the docked
+TV guide inside the APK. The default build target is **1.1.38**
+(`versionCode` `101380000`) with the USA lineup: a channel opens in the docked
 side player with built-in transport and audio-track controls and one press on
 the picture goes full screen, four tabs (Channels, Live Events, Guide and
 Settings — the **Movies & Shows** tab is gone, its release note waiting for
@@ -44,7 +44,7 @@ in place.
 
 Installs on an Android TV, Google TV, Amazon Fire TV stick, tablet or phone.
 The same APK works everywhere — navigation is D-pad first, and touch works too.
-The 1.1.37 build opens on categories and offers an optional local viewer name;
+The 1.1.38 build opens on categories and offers an optional local viewer name;
 existing favorites and history remain on the device. Multi-profile switching
 and cloud sync are not yet implemented.
 
@@ -52,7 +52,7 @@ and cloud sync are not yet implemented.
 
 | Build | Source playlist | Source guide | Bundle metadata |
 |---|---|---|---|
-| **1.1.37 build target (default)** | `playlists/live/USA.m3u` | `EPG/USA.xml` | `library_scope: usa`; category-first navigation, local setup and TV-only launcher art |
+| **1.1.38 build target (default)** | `playlists/live/USA.m3u` | `EPG/USA.xml` | `library_scope: usa`; category-first navigation, local setup and TV-only launcher art |
 
 Both scopes are converted to JSON Lines by [`tools/build_bundle.py`](tools/build_bundle.py)
 and read with `android.util.JsonReader`. This keeps the large XML source off the
@@ -184,9 +184,9 @@ bundled lineup and Guide show immediately.
 The bundle is generated from the repository, so build it first:
 
 ```bash
-# Build target (USA, 1.1.37, versionCode 101370000)
-python3 tools/build_bundle.py --scope usa --version 1.1.37
-./gradlew -PpremiumTvVersion=1.1.37 -PpremiumTvVersionCode=101370000 assembleDebug
+# Build target (USA, 1.1.38, versionCode 101380000)
+python3 tools/build_bundle.py --scope usa --version 1.1.38
+./gradlew -PpremiumTvVersion=1.1.38 -PpremiumTvVersionCode=101380000 assembleDebug
 ```
 
 `app/src/main/assets/bundle/` is gitignored: it is derived data and would go
@@ -301,8 +301,8 @@ Physical TV and upstream playback checks remain manual.
 
 ### Stable build publication
 
-Ordinary pushes and manual builds default to `1.1.37`
-(Android code 101370000). The V-patch/compatibility-alias scheme is retired:
+Ordinary pushes and manual builds default to `1.1.38`
+(Android code 101380000). The V-patch/compatibility-alias scheme is retired:
 publish one three-part release and no twin. (Historically, `1.0.7` was the
 alias of `1.0.6.1`, and `1.0.9` briefly of `1.0.8.1`; the alias mapping for
 1.0.7 remains in the policy so those tags still resolve.)

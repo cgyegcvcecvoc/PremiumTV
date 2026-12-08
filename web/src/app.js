@@ -340,8 +340,22 @@
   function nextShow(channel, at) {
     return listings(channel).find((p) => p.s > at) || null;
   }
+  // 1.1.38: the library filter result is kept until the library or the dead-feed
+  // set is replaced. renderChannels() calls this on every keystroke, tab switch
+  // and sort, and filtering ~20,000 channels each time was work that always
+  // produced the same list. Both inputs are replaced, never mutated in place
+  // (loadLibrary assigns a new library, health.* returns a new Set), so holding
+  // the references is enough to know the answer is still current.
+  let availableCache = { channels: null, dead: null, list: [] };
   function available() {
-    return health.filterChannels(library.channels, dead);
+    if (
+      availableCache.channels === library.channels &&
+      availableCache.dead === dead
+    )
+      return availableCache.list;
+    const list = health.filterChannels(library.channels, dead);
+    availableCache = { channels: library.channels, dead, list };
+    return list;
   }
   function setTab(tab, updateHash) {
     if (!["channels", "live", "guide", "settings"].includes(tab))

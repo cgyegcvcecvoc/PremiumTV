@@ -180,6 +180,15 @@ jobs:
         continue-on-error: true
         run: python scripts/legacy_sunset.py apply
 
+      - name: Rebuild the per-category playlists
+        # The deep check removes dead and retired links from PremiumTV.m3u, but
+        # playlists/categories/*.m3u is only rewritten by this pass. Running it
+        # here is what stops a category file from advertising a link the check
+        # just retired (1.1.38 found Sports.m3u carrying 44 of them).
+        if: always()
+        continue-on-error: true
+        run: python scripts/rebuild_playlists.py --label "nightly deep link check"
+
       - name: Publish the categories/ shelf
         # The headline file a player is pointed at: categories/USA.m3u (every US
         # channel, in category order) plus one file per category for the USA and

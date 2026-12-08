@@ -31,6 +31,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import categorize  # noqa: E402
 import epg_match  # noqa: E402
+import live_event_gate  # noqa: E402
 import scraper  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -137,8 +138,15 @@ def write_category_playlists(ordered: list, header: str, out_dir: Path,
     """One playlist per category, in the published category order."""
     counts = categorize.category_counts(ordered)
     order = categorize.order_categories(counts)
+    # A category file is a public slice of the published playlist, so it must
+    # not carry a link the live-event gate has retired. The link check removes
+    # those from PremiumTV.m3u itself; filtering here keeps the split in step
+    # even when the gate ran after the split was last written.
+    retired = live_event_gate.load_retired_hashes()
     by_group: dict[str, list] = collections.defaultdict(list)
     for channel in ordered:
+        if retired and live_event_gate._url_hash(channel) in retired:
+            continue
         by_group[channel.attrs.get("group-title", categorize.OTHER)].append(channel)
 
     summary: list[dict] = []

@@ -2084,6 +2084,12 @@ def write_country_playlists(
     summary: dict[str, dict] = {}
 
     for country in ordered_countries:
+        # A label that held two or more channels in the whole library can still
+        # be a one-channel shelf here, because this file only carries one
+        # country's channels. Fold those before sorting so a country playlist
+        # never spends a rail row on a category with a single channel (the same
+        # rule build_main_order applies to the merged playlist).
+        categorize.fold_singleton_groups(grouped[country])
         country_channels = categorize.order_channels(grouped[country])
         fname = country_filename(country)
         active_files.add(fname)

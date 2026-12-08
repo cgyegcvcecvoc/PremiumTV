@@ -1226,6 +1226,7 @@ SINGLETON_FOLDS: dict[str, str] = {
     "fast tubi": "Entertainment",
     "tv shows": "Series",
     "latin": "Movies",
+    "drama": "Movies",
     "sci-fi": "Movies",
     "westerns": "Classic TV",
     "inspiration + faith": "Religious",

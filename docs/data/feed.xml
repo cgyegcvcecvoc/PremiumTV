@@ -4,8 +4,15 @@
   <id>https://cgyegcvcecvoc.github.io/PremiumTV/data/feed.xml</id>
   <link rel="self" href="https://cgyegcvcecvoc.github.io/PremiumTV/data/feed.xml"/>
   <link rel="alternate" href="https://github.com/cgyegcvcecvoc/PremiumTV/blob/main/CHANGELOG.md"/>
-  <updated>2026-12-06T12:00:00Z</updated>
+  <updated>2026-12-08T12:00:00Z</updated>
   <subtitle>Every change recorded in the PremiumTV repository: playlist fixes, app releases, and site updates.</subtitle>
+  <entry>
+    <title>Version 1.1.38: Steadier shelves</title>
+    <id>urn:premiumtv1:changelog:2026-12-08:version-1-1-38-steadier-shelves</id>
+    <link href="https://github.com/cgyegcvcecvoc/PremiumTV/blob/main/CHANGELOG.md"/>
+    <updated>2026-12-08T12:00:00Z</updated>
+    <summary>**A country playlist can no longer spend a rail row on one channel.** 1.1.37 folded one-channel categories in the merged playlist, but `playlists/countries/USA.m3u` and the live USA feed only carry one country's channels, so a label with two channels library-wide could still arrive with a single member there — 16 such groups were published. `scraper.write_country_playlists()` now runs `categorize.fold_singleton_groups()` on each country's channels before sorting, and the fold table gained `Drama → Movies` for the one label it did not yet cover. Both USA files were repaired in place with no cha</summary>
+  </entry>
   <entry>
     <title>Version 1.1.37: Surprise me</title>
     <id>urn:premiumtv1:changelog:2026-12-06:version-1-1-37-surprise-me</id>
