@@ -6,9 +6,8 @@ Please do not open a public issue for a security problem.
 
 Use GitHub's private reporting: **Security** tab → **Report a vulnerability**.
 Include the affected path, what an attacker could do, and the smallest steps to
-reproduce it. If that option is not shown, open an issue that says only "I have
-a security report, please open a private channel", with no details, and the
-maintainer will reply.
+reproduce it. Reports stay private between you and the maintainers until a fix
+is ready.
 
 Expect an acknowledgement within a few days. This is a volunteer project, so
 please allow reasonable time before disclosing publicly.
