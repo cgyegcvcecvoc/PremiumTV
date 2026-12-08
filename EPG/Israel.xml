@@ -81,6 +81,7 @@
   </channel>
   <channel id="KanEducational.il">
     <display-name>כאן חינוכית 23 FHD</display-name>
+    <display-name>Kan Educational</display-name>
     <icon src="https://dor2500.github.io/israel-tv-plus/assets/logos/kan_hinuchit.png" />
   </channel>
   <channel id="KabbalahTV.il">
@@ -89,6 +90,7 @@
   </channel>
   <channel id="KnessetChannel.il">
     <display-name>ערוץ הכנסת 99 HD</display-name>
+    <display-name>Knesset Channel</display-name>
     <icon src="https://dor2500.github.io/israel-tv-plus/assets/logos/knesset.png" />
   </channel>
   <channel id="HalaTV.il@SD">
@@ -131,6 +133,10 @@
     <display-name>Kan 11 (1080p)</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Kan11Logo.svg/960px-Kan11Logo.svg.png" />
   </channel>
+  <channel id="Keshet12.il@SD">
+    <display-name>Keshet 12</display-name>
+    <icon src="https://i.imgur.com/fY3eakc.png" />
+  </channel>
   <channel id="Makan33.il@SD">
     <display-name>Makan 33</display-name>
     <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/israel/makan33-il.png" />
@@ -143,7 +149,7 @@
     <display-name>One Edge (1080p)</display-name>
     <icon src="https://images.open-epg.com/x1761.png" />
   </channel>
-  <channel id="Channel13.il">
+  <channel id="Channel13.il@SD">
     <display-name>Reshet 13</display-name>
     <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/israel/reshet13-il.png" />
   </channel>
@@ -221,6 +227,14 @@
     <display-name>Patefona TV (720p)</display-name>
     <icon src="https://patefona.com/img/icon-512.png" />
   </channel>
+  <channel id="KanEducational.il@SD">
+    <display-name>Kan Educational</display-name>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/KanHinuchit.svg/960px-KanHinuchit.svg.png" />
+  </channel>
+  <channel id="KnessetChannel.il@SD">
+    <display-name>Knesset Channel</display-name>
+    <icon src="https://i.imgur.com/QXB1jv8.png" />
+  </channel>
   <channel id="MusicIL.il@SD">
     <display-name>Music IL (720p)</display-name>
     <icon src="https://i.imgur.com/tTVOc31.png" />
@@ -229,18 +243,6 @@
     <display-name>Viva Telenovelas (1080p)</display-name>
     <icon src="https://static.g-cdn.app/streams/viva-il.png" />
   </channel>
-  <programme start="20261207164500 +0000" stop="20261207190000 +0000" channel="5Gold.il@SD">
-    <title>ישיר! אל. קריית אתא - מ. ראשל''צ</title>
-  </programme>
-  <programme start="20261207190000 +0000" stop="20261207203000 +0000" channel="5Gold.il@SD">
-    <title>ה. י-ם - ה. ת''א, 14/15</title>
-  </programme>
-  <programme start="20261207203000 +0000" stop="20261207220000 +0000" channel="5Gold.il@SD">
-    <title>בני יהודה - מ. חיפה, 2000/1</title>
-  </programme>
-  <programme start="20261207221500 +0000" stop="20261207230000 +0000" channel="5Gold.il@SD">
-    <title>קיצור תולדות הליגה, 98/9</title>
-  </programme>
   <programme start="20261207230000 +0000" stop="20261208003000 +0000" channel="5Gold.il@SD">
     <title>וושינגטון - ניו יורק, 01/02</title>
   </programme>
@@ -376,11 +378,23 @@
   <programme start="20261209230000 +0000" stop="20261210003000 +0000" channel="5Gold.il@SD">
     <title>ל.א. לייקרס - מיאמי, 2004</title>
   </programme>
-  <programme start="20261207175000 +0000" stop="20261207202000 +0000" channel="5Sport4K.il@SD">
-    <title>פורמולה 1</title>
+  <programme start="20261210003000 +0000" stop="20261210022500 +0000" channel="5Gold.il@SD">
+    <title>מיטב קרבות ה-UFC</title>
   </programme>
-  <programme start="20261207202000 +0000" stop="20261207224500 +0000" channel="5Sport4K.il@SD">
-    <title>פורמולה 1</title>
+  <programme start="20261210022500 +0000" stop="20261210040000 +0000" channel="5Gold.il@SD">
+    <title>כדורסל: סיפור אהבה</title>
+  </programme>
+  <programme start="20261210040000 +0000" stop="20261210043000 +0000" channel="5Gold.il@SD">
+    <title>גיבורים לנצח</title>
+  </programme>
+  <programme start="20261210043000 +0000" stop="20261210050000 +0000" channel="5Gold.il@SD">
+    <title>גיבורים לנצח</title>
+  </programme>
+  <programme start="20261210050000 +0000" stop="20261210052500 +0000" channel="5Gold.il@SD">
+    <title>מבט מקרוב</title>
+  </programme>
+  <programme start="20261210052500 +0000" stop="20261210065500 +0000" channel="5Gold.il@SD">
+    <title>ר. מדריד - ברצלונה, 2007/8</title>
   </programme>
   <programme start="20261207224500 +0000" stop="20261208011500 +0000" channel="5Sport4K.il@SD">
     <title>פורמולה 1</title>
@@ -457,17 +471,14 @@
   <programme start="20261209224500 +0000" stop="20261210011500 +0000" channel="5Sport4K.il@SD">
     <title>פורמולה 1</title>
   </programme>
-  <programme start="20261207165500 +0000" stop="20261207190500 +0000" channel="5Stars.il@SD">
-    <title>ישיר! מ.ס. כפר קאסם - בני ריינה</title>
+  <programme start="20261210011500 +0000" stop="20261210034500 +0000" channel="5Sport4K.il@SD">
+    <title>פורמולה 1</title>
   </programme>
-  <programme start="20261207190500 +0000" stop="20261207203000 +0000" channel="5Stars.il@SD">
-    <title>בני הרצליה - ה. י-ם</title>
+  <programme start="20261210034500 +0000" stop="20261210040000 +0000" channel="5Sport4K.il@SD">
+    <title>ה. חיפה - ע. טבריה</title>
   </programme>
-  <programme start="20261207203000 +0000" stop="20261207220000 +0000" channel="5Stars.il@SD">
-    <title>פיטסבורג - יוסטון</title>
-  </programme>
-  <programme start="20261207220000 +0000" stop="20261207233500 +0000" channel="5Stars.il@SD">
-    <title>ישיר! אולפן ליגת האלופות: סיכום המשחקים</title>
+  <programme start="20261210040000 +0000" stop="20261210063000 +0000" channel="5Sport4K.il@SD">
+    <title>פורמולה 1</title>
   </programme>
   <programme start="20261207233500 +0000" stop="20261208012000 +0000" channel="5Stars.il@SD">
     <title>מנ. יונייטד - לייפציג</title>
@@ -556,170 +567,513 @@
   <programme start="20261209232000 +0000" stop="20261210010500 +0000" channel="5Stars.il@SD">
     <title>בטיס - קומו</title>
   </programme>
-  <programme start="20261207035500 +0000" stop="20261208000000 +0000" channel="One2.il@SD">
-    <title>⋗ Альмерия – С. Чихон</title>
-    <desc>Прямая трансляция: испанский футбол, вторая лига 2026/27, 16 тур: Альмерия принимает Спортинг Хихон</desc>
-    <date>20261207</date>
+  <programme start="20261210010500 +0000" stop="20261210024000 +0000" channel="5Stars.il@SD">
+    <title>פריז באסקט - ר. מדריד</title>
+  </programme>
+  <programme start="20261210024000 +0000" stop="20261210041000 +0000" channel="5Stars.il@SD">
+    <title>פנרבחצ'ה - אנדולו אפס</title>
+  </programme>
+  <programme start="20261210043500 +0000" stop="20261210065500 +0000" channel="5Stars.il@SD">
+    <title>סיאטל - דאלאס</title>
+  </programme>
+  <programme start="20261207234000 +0000" stop="20261208000600 +0000" channel="One2.il@SD">
+    <title>המיטב בסרייה A</title>
+  </programme>
+  <programme start="20261208002600 +0000" stop="20261208003900 +0000" channel="One2.il@SD">
+    <title>Сделано в Италии</title>
+    <desc>Повтор: яркая и оживленная культура и футбол из страны сапога с точки зрения игроков Серии А</desc>
+    <date>20261208</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261208000600 +0000" stop="20261208024700 +0000" channel="One2.il@SD">
+  <programme start="20261208003900 +0000" stop="20261208022600 +0000" channel="One2.il@SD">
+    <title>Ювентус – Удинезе</title>
+    <desc>Повтор: Итальянская лига 2026/27, 14 тур: Ювентус принимает Удинезе</desc>
+    <date>20261208</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261208022600 +0000" stop="20261208041400 +0000" channel="One2.il@SD">
+    <title>Неаполь – Лечче</title>
+    <desc>Повтор трансляции: Итальянская лига 2026/27, 14 тур: Наполи принимает Лечче</desc>
+    <date>20261208</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261208041400 +0000" stop="20261208042900 +0000" channel="One2.il@SD">
+    <title>Сделано в Италии</title>
+    <desc>Повтор: яркая и оживленная культура и футбол из страны сапога с точки зрения игроков Серии А</desc>
+    <date>20261208</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261208042900 +0000" stop="20261208074000 +0000" channel="One2.il@SD">
+    <title>Фрозиноне – Интер</title>
+    <desc>Повтор: Итальянская лига 2026/27, 14 тур: Фрозиноне принимает Интер</desc>
+    <date>20261208</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261208074000 +0000" stop="20261208080600 +0000" channel="One2.il@SD">
+    <title>Лучшее в Серии A</title>
+    <desc>Повтор: обзоры и события 14 тура Итальянской лиги</desc>
+    <date>20261208</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261208080600 +0000" stop="20261208104700 +0000" channel="One2.il@SD">
+    <title>Один Чемпионат</title>
+    <desc>Повторная трансляция: боевые искусства. Событие боев крупнейшей в мире боевой организации One Championship</desc>
+    <date>20261208</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261208104700 +0000" stop="20261208110100 +0000" channel="One2.il@SD">
+    <title>Сделано в Италии</title>
+    <desc>Повтор: яркая и оживленная культура и футбол из страны сапога с точки зрения игроков Серии А</desc>
+    <date>20261208</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261208110100 +0000" stop="20261208113400 +0000" channel="One2.il@SD">
+    <title>Путешествие в мире футбола</title>
+    <desc>Повтор трансляции: В выпуске «Путешествие в мире футбола» раскрыта история итальянской компании Панини, которая превратила футбольные наклейки в мировое явление. От первого альбома до современного процесса производства – ностальгическое путешествие по традиции, соединяющей поколения</desc>
+    <date>20261208</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261208113400 +0000" stop="20261208120000 +0000" channel="One2.il@SD">
+    <title>Лучшее в Серии A</title>
+    <desc>Повтор: обзоры и события 14 тура Итальянской лиги</desc>
+    <date>20261208</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261208120000 +0000" stop="20261208125400 +0000" channel="One2.il@SD">
+    <title>Формула E</title>
+    <desc>Повтор: яркие моменты третьего этапа Формулы E – чемпионата электрических гонок, который привносит экшен на городские трассы по всему миру. На этот раз из Майами</desc>
+    <date>20261208</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261208125400 +0000" stop="20261208140500 +0000" channel="One2.il@SD">
+    <title>Дух Господа Гордон</title>
+    <desc>Повтор трансляции: три израильтянина на одном мероприятии. Рух ХаШем Гордон, Итай Гаир и Гай Хаджадж выйдут сражаться в Литве</desc>
+    <date>20261208</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261208140500 +0000" stop="20261208155400 +0000" channel="One2.il@SD">
+    <title>Болонья – Рим</title>
+    <desc>Повторная трансляция: Итальянская лига 2026/27, 14 тур: Болонья принимает Рим</desc>
+    <date>20261208</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261208155400 +0000" stop="20261208165000 +0000" channel="One2.il@SD">
+    <title>Формула E</title>
+    <desc>Повторная трансляция: великие моменты шестого этапа Формулы E – чемпионата электрических гонок, который приносит экшен на городские трассы по всему миру. На этот раз из Берлина (Германия)</desc>
+    <date>20261208</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261208165000 +0000" stop="20261208172000 +0000" channel="One2.il@SD">
+    <title>Путешествие в мире футбола</title>
+    <desc>Повтор трансляции: В выпуске «Путешествие в мире футбола» раскрыта история итальянской компании Панини, которая превратила футбольные наклейки в мировое явление. От первого альбома до современного процесса производства – ностальгическое путешествие по традиции, соединяющей поколения</desc>
+    <date>20261208</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261208172000 +0000" stop="20261208175200 +0000" channel="One2.il@SD">
+    <title>Полный импакт</title>
+    <desc>Повтор: футбол. 13 тур. Эксклюзивная запись всех захватывающих и неожиданных моментов, которые вы не должны пропустить в 13-м туре итальянской лиги</desc>
+    <date>20261208</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261208175200 +0000" stop="20261208181000 +0000" channel="One2.il@SD">
+    <title>Сделано в Италии</title>
+    <desc>Повтор: яркая и оживленная культура и футбол из страны сапога с точки зрения игроков Серии А</desc>
+    <date>20261208</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261208181000 +0000" stop="20261208214200 +0000" channel="One2.il@SD">
+    <title>Фрозиноне – Интер</title>
+    <desc>Повтор: Итальянская лига 2026/27, 14 тур: Фрозиноне принимает Интер</desc>
+    <date>20261208</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261208214200 +0000" stop="20261208215200 +0000" channel="One2.il@SD">
+    <title>Путешествие в мире футбола</title>
+    <desc>Повтор трансляции: В выпуске «Путешествие в мире футбола» раскрыта история итальянской компании Панини, которая превратила футбольные наклейки в мировое явление. От первого альбома до современного процесса производства – ностальгическое путешествие по традиции, соединяющей поколения</desc>
+    <date>20261208</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261208215200 +0000" stop="20261208221300 +0000" channel="One2.il@SD">
+    <title>Болонья – Удинезе</title>
+    <desc>Повтор эфира: Итальянская лига 2026/27, 12 тур: Болонья принимает Удинезе</desc>
+    <date>20261208</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261208221300 +0000" stop="20261208221400 +0000" channel="One2.il@SD">
+    <title>Сделано в Италии</title>
+    <desc>Повтор: яркая и оживленная культура и футбол из страны сапога с точки зрения игроков Серии А</desc>
+    <date>20261208</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261208221400 +0000" stop="20261208223000 +0000" channel="One2.il@SD">
+    <title>Формула E</title>
+    <desc>Повтор: великие моменты из 6 этапа Формулы E – чемпионата электрических гонок, который приносит экшн на городские трассы по всему миру. На этот раз из Монако (Франция)</desc>
+    <date>20261208</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261208223000 +0000" stop="20261208233800 +0000" channel="One2.il@SD">
+    <title>Дух Господа Гордон</title>
+    <desc>Повтор трансляции: три израильтянина на одном мероприятии. Рух ХаШем Гордон, Итай Гаир и Гай Хаджадж выйдут сражаться в Литве</desc>
+    <date>20261208</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261208233800 +0000" stop="20261209000400 +0000" channel="One2.il@SD">
+    <title>Лучшее в Серии A</title>
+    <desc>Резюме и события 14 тура Итальянской лиги</desc>
+    <date>20261208</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261209000400 +0000" stop="20261209015100 +0000" channel="One2.il@SD">
+    <title>Милан – Парма</title>
+    <desc>Повтор трансляции: Итальянская лига 2026/27, 14 тур: Милан принимает Парму</desc>
+    <date>20261209</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261209015100 +0000" stop="20261209033900 +0000" channel="One2.il@SD">
+    <title>Неаполь – Лечче</title>
+    <desc>Повтор трансляции: Итальянская лига 2026/27, 14 тур: Наполи принимает Лечче</desc>
+    <date>20261209</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261209033900 +0000" stop="20261209040500 +0000" channel="One2.il@SD">
+    <title>Лучшее в Серии A</title>
+    <desc>Повтор: обзоры и события 14 тура Итальянской лиги</desc>
+    <date>20261209</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261209040500 +0000" stop="20261209055000 +0000" channel="One2.il@SD">
+    <title>Ювентус – Удинезе</title>
+    <desc>Повтор: Итальянская лига 2026/27, 14 тур: Ювентус принимает Удинезе</desc>
+    <date>20261209</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261209055000 +0000" stop="20261209060100 +0000" channel="One2.il@SD">
+    <title>Фрозиноне – Интер</title>
+    <desc>Повтор: Итальянская лига 2026/27, 14 тур: Фрозиноне принимает Интер</desc>
+    <date>20261209</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261209060100 +0000" stop="20261209075600 +0000" channel="One2.il@SD">
+    <title>Милан – Парма</title>
+    <desc>Повтор трансляции: Итальянская лига 2026/27, 14 тур: Милан принимает Парму</desc>
+    <date>20261209</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261209075600 +0000" stop="20261209081000 +0000" channel="One2.il@SD">
+    <title>Сделано в Италии</title>
+    <desc>Повтор: яркая и оживленная культура и футбол из страны сапога с точки зрения игроков Серии А</desc>
+    <date>20261209</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261209081000 +0000" stop="20261210000000 +0000" channel="One2.il@SD">
+    <title>Один Чемпионат</title>
+    <desc>Повторная трансляция: боевые искусства. Событие ONE Fight Night 49: Габриэль против Магомадова</desc>
+    <date>20261209</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261210000600 +0000" stop="20261210040000 +0000" channel="One2.il@SD">
     <title>One Championship</title>
   </programme>
-  <programme start="20261208024700 +0000" stop="20261208030100 +0000" channel="One2.il@SD">
-    <title>תוצרת איטליה</title>
-  </programme>
-  <programme start="20261208030100 +0000" stop="20261208033400 +0000" channel="One2.il@SD">
-    <title>מסע בעולם הכדורגל</title>
-  </programme>
-  <programme start="20261208033400 +0000" stop="20261208040000 +0000" channel="One2.il@SD">
-    <title>המיטב בסרייה A</title>
-  </programme>
-  <programme start="20261208040000 +0000" stop="20261208045400 +0000" channel="One2.il@SD">
-    <title>פורמולה E</title>
-  </programme>
-  <programme start="20261208045400 +0000" stop="20261208060500 +0000" channel="One2.il@SD">
-    <title>רוח השם גורדון</title>
-  </programme>
-  <programme start="20261208060500 +0000" stop="20261208075400 +0000" channel="One2.il@SD">
-    <title>בולוניה - רומא</title>
-  </programme>
-  <programme start="20261208075400 +0000" stop="20261208085000 +0000" channel="One2.il@SD">
-    <title>פורמולה E</title>
-  </programme>
-  <programme start="20261208085000 +0000" stop="20261208092000 +0000" channel="One2.il@SD">
-    <title>מסע בעולם הכדורגל</title>
-  </programme>
-  <programme start="20261208092000 +0000" stop="20261208095200 +0000" channel="One2.il@SD">
-    <title>פול אימפקט</title>
-  </programme>
-  <programme start="20261208095200 +0000" stop="20261208101000 +0000" channel="One2.il@SD">
-    <title>תוצרת איטליה</title>
-  </programme>
-  <programme start="20261208101000 +0000" stop="20261208134200 +0000" channel="One2.il@SD">
-    <title>פרוזינונה - אינטר</title>
-  </programme>
-  <programme start="20261208134200 +0000" stop="20261208135200 +0000" channel="One2.il@SD">
-    <title>מסע בעולם הכדורגל</title>
-  </programme>
-  <programme start="20261208135200 +0000" stop="20261208141300 +0000" channel="One2.il@SD">
-    <title>בולוניה - אודינזה</title>
-  </programme>
-  <programme start="20261208141300 +0000" stop="20261208141400 +0000" channel="One2.il@SD">
-    <title>תוצרת איטליה</title>
-  </programme>
-  <programme start="20261208141400 +0000" stop="20261208143000 +0000" channel="One2.il@SD">
-    <title>פורמולה E</title>
-  </programme>
-  <programme start="20261208143000 +0000" stop="20261208153800 +0000" channel="One2.il@SD">
-    <title>רוח השם גורדון</title>
-  </programme>
-  <programme start="20261208153800 +0000" stop="20261208160400 +0000" channel="One2.il@SD">
-    <title>המיטב בסרייה A</title>
-  </programme>
-  <programme start="20261208160400 +0000" stop="20261208175100 +0000" channel="One2.il@SD">
-    <title>מילאן - פארמה</title>
-  </programme>
-  <programme start="20261208175100 +0000" stop="20261208193900 +0000" channel="One2.il@SD">
-    <title>נאפולי - לצ'ה</title>
-  </programme>
-  <programme start="20261208193900 +0000" stop="20261208200500 +0000" channel="One2.il@SD">
-    <title>המיטב בסרייה A</title>
-  </programme>
-  <programme start="20261208200500 +0000" stop="20261208215000 +0000" channel="One2.il@SD">
-    <title>יובנטוס - אודינזה</title>
-  </programme>
-  <programme start="20261208215000 +0000" stop="20261208220100 +0000" channel="One2.il@SD">
-    <title>פרוזינונה - אינטר</title>
-  </programme>
-  <programme start="20261208220100 +0000" stop="20261208235600 +0000" channel="One2.il@SD">
-    <title>מילאן - פארמה</title>
-  </programme>
-  <programme start="20261208235600 +0000" stop="20261209001000 +0000" channel="One2.il@SD">
-    <title>תוצרת איטליה</title>
-  </programme>
-  <programme start="20261209001000 +0000" stop="20261209040000 +0000" channel="One2.il@SD">
+  <programme start="20261210040000 +0000" stop="20261210070500 +0000" channel="One2.il@SD">
     <title>One Championship</title>
   </programme>
-  <programme start="20261209040000 +0000" stop="20261209070300 +0000" channel="One2.il@SD">
-    <title>One Championship</title>
-  </programme>
-  <programme start="20261209070300 +0000" stop="20261209075700 +0000" channel="One2.il@SD">
-    <title>פורמולה E</title>
-  </programme>
-  <programme start="20261209075700 +0000" stop="20261209094300 +0000" channel="One2.il@SD">
-    <title>בולוניה - רומא</title>
-  </programme>
-  <programme start="20261209094300 +0000" stop="20261209100800 +0000" channel="One2.il@SD">
-    <title>המיטב בסרייה A</title>
-  </programme>
-  <programme start="20261209100800 +0000" stop="20261209115700 +0000" channel="One2.il@SD">
-    <title>גנואה - טורינו</title>
-  </programme>
-  <programme start="20261209115700 +0000" stop="20261209121000 +0000" channel="One2.il@SD">
-    <title>תוצרת איטליה</title>
-  </programme>
-  <programme start="20261209121000 +0000" stop="20261209123600 +0000" channel="One2.il@SD">
-    <title>המיטב בסרייה A</title>
-  </programme>
-  <programme start="20261209123600 +0000" stop="20261209142500 +0000" channel="One2.il@SD">
-    <title>נאפולי - לצ'ה</title>
-  </programme>
-  <programme start="20261209142500 +0000" stop="20261209150000 +0000" channel="One2.il@SD">
-    <title>מסע בעולם הכדורגל</title>
-  </programme>
-  <programme start="20261209150000 +0000" stop="20261209160700 +0000" channel="One2.il@SD">
-    <title>רוח השם גורדון</title>
-  </programme>
-  <programme start="20261209160700 +0000" stop="20261209162800 +0000" channel="One2.il@SD">
-    <title>תוצרת איטליה</title>
-  </programme>
-  <programme start="20261209162800 +0000" stop="20261209164800 +0000" channel="One2.il@SD">
-    <title>המיטב בסרייה A</title>
-  </programme>
-  <programme start="20261209164800 +0000" stop="20261209170600 +0000" channel="One2.il@SD">
-    <title>תוצרת איטליה</title>
-  </programme>
-  <programme start="20261209170600 +0000" stop="20261209183800 +0000" channel="One2.il@SD">
-    <title>יובנטוס - אודינזה</title>
-  </programme>
-  <programme start="20261209183800 +0000" stop="20261209185200 +0000" channel="One2.il@SD">
-    <title>תוצרת איטליה</title>
-  </programme>
-  <programme start="20261209185200 +0000" stop="20261209193200 +0000" channel="One2.il@SD">
-    <title>מסע בעולם הכדורגל</title>
-  </programme>
-  <programme start="20261209193200 +0000" stop="20261209200000 +0000" channel="One2.il@SD">
-    <title>פול אימפקט</title>
-  </programme>
-  <programme start="20261209200000 +0000" stop="20261209220100 +0000" channel="One2.il@SD">
-    <title>ישיר! אנדורה - מיורקה - שידור משולב</title>
-  </programme>
-  <programme start="20261209234100 +0000" stop="20261210000600 +0000" channel="One2.il@SD">
-    <title>המיטב בסרייה A</title>
-  </programme>
-  <programme start="20261207021200 +0000" stop="20261208000000 +0000" channel="custom.sport5">
+  <programme start="20261208021200 +0000" stop="20261208051200 +0000" channel="custom.sport5">
     <title>Fora de Horas: Sem Transmissão</title>
-    <date>20261207</date>
+    <date>20261208</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261207170000 +0000" stop="20261207190000 +0000" channel="HalaTV.il@SD">
-    <title>היום הזה.</title>
+  <programme start="20261208051200 +0000" stop="20261208081200 +0000" channel="custom.sport5">
+    <title>Fora de Horas: Sem Transmissão</title>
+    <date>20261208</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261207190000 +0000" stop="20261207200000 +0000" channel="HalaTV.il@SD">
-    <title>באב אל-חארה</title>
+  <programme start="20261208081200 +0000" stop="20261208110600 +0000" channel="custom.sport5">
+    <title>Fora de Horas: Sem Transmissão</title>
+    <date>20261208</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261207200000 +0000" stop="20261207210000 +0000" channel="HalaTV.il@SD">
-    <title>בעל האושר</title>
+  <programme start="20261208110600 +0000" stop="20261208140000 +0000" channel="custom.sport5">
+    <title>Fora de Horas: Sem Transmissão</title>
+    <date>20261208</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261207210000 +0000" stop="20261207220000 +0000" channel="HalaTV.il@SD">
-    <title>הכל בריאות</title>
+  <programme start="20261208140000 +0000" stop="20261208143000 +0000" channel="custom.sport5">
+    <title>UEFA Champions League: Magazine</title>
+    <desc>Magazine dedicado aos destaques da UEFA Champions League</desc>
+    <date>20261208</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261207220000 +0000" stop="20261207230000 +0000" channel="HalaTV.il@SD">
-    <title>Hala TV</title>
+  <programme start="20261208143000 +0000" stop="20261208150000 +0000" channel="custom.sport5">
+    <title>FC Porto – Manchester City. Liga dos Campeões</title>
+    <desc>Transmissão do encontro a contar para a Liga dos Campeões</desc>
+    <date>20261208</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261208150000 +0000" stop="20261208153000 +0000" channel="custom.sport5">
+    <title>Sporting – Galatasaray. Liga dos Campeões</title>
+    <desc>Transmissão do encontro a contar para a Liga dos Campeões</desc>
+    <date>20261208</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261208153000 +0000" stop="20261208160000 +0000" channel="custom.sport5">
+    <title>RC Lens – Sporting. Liga dos Campeões</title>
+    <desc>Transmissão do encontro a contar para a Liga dos Campeões</desc>
+    <date>20261208</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261208160000 +0000" stop="20261208163000 +0000" channel="custom.sport5">
+    <title>Bétis – FC Porto. Liga dos Campeões</title>
+    <desc>Transmissão do encontro a contar para a Liga dos Campeões</desc>
+    <date>20261208</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261208163000 +0000" stop="20261208170000 +0000" channel="custom.sport5">
+    <title>FC Porto – PSV Eindhoven. Liga dos Campeões</title>
+    <desc>Transmissão do encontro a contar para a Liga dos Campeões</desc>
+    <date>20261208</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261208170000 +0000" stop="20261208173000 +0000" channel="custom.sport5">
+    <title>Sporting – LASK. Liga dos Campeões</title>
+    <desc>Transmissão do encontro a contar para a Liga dos Campeões</desc>
+    <date>20261208</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261208173000 +0000" stop="20261208180000 +0000" channel="custom.sport5">
+    <title>Shakhtar Donetsk – Sporting. Liga dos Campeões</title>
+    <desc>Transmissão do encontro a contar para a Liga dos Campeões</desc>
+    <date>20261208</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261208180000 +0000" stop="20261208183000 +0000" channel="custom.sport5">
+    <title>FC Porto – Nápoles. Liga dos Campeões</title>
+    <desc>Transmissão do encontro a contar para a Liga dos Campeões</desc>
+    <date>20261208</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261208183000 +0000" stop="20261208190000 +0000" channel="custom.sport5">
+    <title>Feyenoord – FC Porto. Liga dos Campeões</title>
+    <desc>Transmissão do encontro a contar para a Liga dos Campeões</desc>
+    <date>20261208</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261208190000 +0000" stop="20261208210300 +0000" channel="custom.sport5">
+    <title>Sporting – Manchester United. Liga dos Campeões</title>
+    <desc>Transmissão do encontro a contar para a Liga dos Campeões</desc>
+    <date>20261208</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261208210300 +0000" stop="20261208211500 +0000" channel="custom.sport5">
+    <title>Fora de Horas: Sem Transmissão</title>
+    <date>20261208</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261208211500 +0000" stop="20261208214500 +0000" channel="custom.sport5">
+    <title>UEFA Champions League: Magazine</title>
+    <desc>Magazine dedicado aos destaques da UEFA Champions League</desc>
+    <date>20261208</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261208214500 +0000" stop="20261208221500 +0000" channel="custom.sport5">
+    <title>Sporting – Galatasaray. Liga dos Campeões</title>
+    <desc>Transmissão do encontro a contar para a Liga dos Campeões</desc>
+    <date>20261208</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261208221500 +0000" stop="20261208224500 +0000" channel="custom.sport5">
+    <title>RC Lens – Sporting. Liga dos Campeões</title>
+    <desc>Transmissão do encontro a contar para a Liga dos Campeões</desc>
+    <date>20261208</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261208224500 +0000" stop="20261208231500 +0000" channel="custom.sport5">
+    <title>Sporting – LASK. Liga dos Campeões</title>
+    <desc>Transmissão do encontro a contar para a Liga dos Campeões</desc>
+    <date>20261208</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261208231500 +0000" stop="20261208234500 +0000" channel="custom.sport5">
+    <title>Shakhtar Donetsk – Sporting. Liga dos Campeões</title>
+    <desc>Transmissão do encontro a contar para a Liga dos Campeões</desc>
+    <date>20261208</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261208234500 +0000" stop="20261209014800 +0000" channel="custom.sport5">
+    <title>Sporting – Manchester United. Liga dos Campeões</title>
+    <desc>Transmissão do encontro a contar para a Liga dos Campeões</desc>
+    <date>20261208</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261209014800 +0000" stop="20261209020000 +0000" channel="custom.sport5">
+    <title>Fora de Horas: Sem Transmissão</title>
+    <date>20261209</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261209020000 +0000" stop="20261209035000 +0000" channel="custom.sport5">
+    <title>Antevisão: AS Roma – Sporting. Liga dos Campeões</title>
+    <desc>Antevisão do jogo a contar para a Liga dos Campeões</desc>
+    <date>20261209</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261209035000 +0000" stop="20261209060000 +0000" channel="custom.sport5">
+    <title>⋗ AS Roma – Sporting. Liga dos Campeões</title>
+    <desc>Transmissão do encontro a contar para a Liga dos Campeões</desc>
+    <date>20261209</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261209060000 +0000" stop="20261209070000 +0000" channel="custom.sport5">
+    <title>Rescaldo: AS Roma – Sporting. Liga dos Campeões</title>
+    <desc>Rescaldo do jogo a contar para a Liga dos Campeões</desc>
+    <date>20261209</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261209070000 +0000" stop="20261209073000 +0000" channel="custom.sport5">
+    <title>AS Roma – Sporting. Liga dos Campeões</title>
+    <desc>Transmissão do encontro a contar para a Liga dos Campeões</desc>
+    <date>20261209</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261209073000 +0000" stop="20261209083000 +0000" channel="custom.sport5">
+    <title>Noite De Champions: Estúdio</title>
+    <desc>Programa de estúdio dedicado à Liga dos Campeões</desc>
+    <date>20261209</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261209083000 +0000" stop="20261209104000 +0000" channel="custom.sport5">
+    <title>AS Roma – Sporting. Liga dos Campeões</title>
+    <desc>Transmissão do encontro a contar para a Liga dos Campeões</desc>
+    <date>20261209</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261209104000 +0000" stop="20261210000000 +0000" channel="custom.sport5">
+    <title>Rescaldo: AS Roma – Sporting. Liga dos Campeões</title>
+    <desc>Rescaldo do jogo a contar para a Liga dos Campeões</desc>
+    <date>20261209</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
   <programme start="20261207230000 +0000" stop="20261208000000 +0000" channel="HalaTV.il@SD">
     <title>Hala TV</title>
@@ -853,14 +1207,17 @@
   <programme start="20261210000000 +0000" stop="20261210010000 +0000" channel="HalaTV.il@SD">
     <title>Hala TV</title>
   </programme>
-  <programme start="20261207175500 +0000" stop="20261207182000 +0000" channel="One.il@SD">
-    <title>מעבר למגרש</title>
+  <programme start="20261210010000 +0000" stop="20261210020000 +0000" channel="HalaTV.il@SD">
+    <title>Hala TV</title>
   </programme>
-  <programme start="20261207182000 +0000" stop="20261207195400 +0000" channel="One.il@SD">
-    <title>דוקו 30 על 30 - ההכרזה - מג'יק ג'ונסון</title>
+  <programme start="20261210020000 +0000" stop="20261210030000 +0000" channel="HalaTV.il@SD">
+    <title>Hala TV</title>
   </programme>
-  <programme start="20261207195400 +0000" stop="20261207220000 +0000" channel="One.il@SD">
-    <title>ישיר! סביליה - מלאגה</title>
+  <programme start="20261210030000 +0000" stop="20261210040000 +0000" channel="HalaTV.il@SD">
+    <title>Hala TV</title>
+  </programme>
+  <programme start="20261210040000 +0000" stop="20261210060000 +0000" channel="HalaTV.il@SD">
+    <title>Hala TV</title>
   </programme>
   <programme start="20261207231500 +0000" stop="20261208000000 +0000" channel="One.il@SD">
     <title>אליפות העולם בפוקר 2025</title>
@@ -1009,26 +1366,23 @@
   <programme start="20261209235000 +0000" stop="20261210004000 +0000" channel="One.il@SD">
     <title>אליפות העולם בפוקר 2025</title>
   </programme>
-  <programme start="20261207170000 +0000" stop="20261207200000 +0000" channel="TheIsraeliNetwork.il@SD">
-    <title>Programmes télévisés israéliens</title>
-    <date>20261207</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261210004000 +0000" stop="20261210024000 +0000" channel="One.il@SD">
+    <title>כדורסל מכללות 2026/27</title>
   </programme>
-  <programme start="20261207200000 +0000" stop="20261207230000 +0000" channel="TheIsraeliNetwork.il@SD">
-    <title>Programmes télévisés israéliens</title>
-    <date>20261207</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261210024000 +0000" stop="20261210025500 +0000" channel="One.il@SD">
+    <title>ר. מדריד - ד. אלאבס - תקציר מורחב</title>
   </programme>
-  <programme start="20261207230000 +0000" stop="20261208020000 +0000" channel="TheIsraeliNetwork.il@SD">
-    <title>Programmes télévisés israéliens</title>
-    <date>20261207</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261210025500 +0000" stop="20261210035500 +0000" channel="One.il@SD">
+    <title>דוקו 30 על 30 - הריקוד האחרון: פרק 1</title>
+  </programme>
+  <programme start="20261210035500 +0000" stop="20261210040000 +0000" channel="One.il@SD">
+    <title>טאפסים</title>
+  </programme>
+  <programme start="20261210040000 +0000" stop="20261210043000 +0000" channel="One.il@SD">
+    <title>האבולוציה של הספורט</title>
+  </programme>
+  <programme start="20261210043000 +0000" stop="20261210063000 +0000" channel="One.il@SD">
+    <title>סביליה - מלאגה</title>
   </programme>
   <programme start="20261208020000 +0000" stop="20261208050000 +0000" channel="TheIsraeliNetwork.il@SD">
     <title>Programmes télévisés israéliens</title>
@@ -1086,9 +1440,58 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261209050000 +0000" stop="20261210000000 +0000" channel="TheIsraeliNetwork.il@SD">
+  <programme start="20261209050000 +0000" stop="20261209080000 +0000" channel="TheIsraeliNetwork.il@SD">
     <title>Programmes télévisés israéliens</title>
     <date>20261209</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261209080000 +0000" stop="20261209140000 +0000" channel="TheIsraeliNetwork.il@SD">
+    <title>Programmes télévisés israéliens</title>
+    <date>20261209</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261209140000 +0000" stop="20261209170000 +0000" channel="TheIsraeliNetwork.il@SD">
+    <title>Programmes télévisés israéliens</title>
+    <date>20261209</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261209170000 +0000" stop="20261209200000 +0000" channel="TheIsraeliNetwork.il@SD">
+    <title>Programmes télévisés israéliens</title>
+    <date>20261209</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261209200000 +0000" stop="20261209230000 +0000" channel="TheIsraeliNetwork.il@SD">
+    <title>Programmes télévisés israéliens</title>
+    <date>20261209</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261209230000 +0000" stop="20261210020000 +0000" channel="TheIsraeliNetwork.il@SD">
+    <title>Programmes télévisés israéliens</title>
+    <date>20261209</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261210020000 +0000" stop="20261210050000 +0000" channel="TheIsraeliNetwork.il@SD">
+    <title>Programmes télévisés israéliens</title>
+    <date>20261210</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261210050000 +0000" stop="20261211000000 +0000" channel="TheIsraeliNetwork.il@SD">
+    <title>Programmes télévisés israéliens</title>
+    <date>20261210</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>

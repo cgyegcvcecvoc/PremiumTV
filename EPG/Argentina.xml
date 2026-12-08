@@ -124,10 +124,6 @@
     <display-name>Canal 13 La Rioja (480p)</display-name>
     <icon src="https://i.imgur.com/OI97Sgq.png" />
   </channel>
-  <channel id="Canal2Gualeguay.ar@SD">
-    <display-name>Canal 2 Gualeguay (1080p)</display-name>
-    <icon src="https://i.imgur.com/TOlncyp.png" />
-  </channel>
   <channel id="Canal2MardelPlata.ar@SD">
     <display-name>Canal 2 Mar del Plata (720p)</display-name>
     <icon src="https://i.imgur.com/wlKFPBW.jpeg" />
@@ -149,9 +145,6 @@
   </channel>
   <channel id="Canal4Posadas.ar@SD">
     <display-name>Canal 4 Posadas (576p)</display-name>
-  </channel>
-  <channel id="Canal5PicoTruncado.ar@SD">
-    <display-name>Canal 5 Pico Truncado (540p)</display-name>
   </channel>
   <channel id="Canal6Posadas.ar@SD">
     <display-name>Canal 6 Posadas (1080p)</display-name>
@@ -177,6 +170,10 @@
   <channel id="Canal79SantaClaradelMar.ar@SD">
     <display-name>Canal 79 Santa Clara del Mar (240p)</display-name>
     <icon src="https://i.imgur.com/I93ypGY.png" />
+  </channel>
+  <channel id="Canal79VillaMaza.ar@SD">
+    <display-name>Canal 79 Villa Maza</display-name>
+    <icon src="https://i.imgur.com/HYuSqJy.png" />
   </channel>
   <channel id="Canal9Resistencia.ar@SD">
     <display-name>Canal 9 Resistencia (720p)</display-name>
@@ -340,10 +337,6 @@
     <display-name>Canal 4 Esquel (720p)</display-name>
     <icon src="https://i.imgur.com/6kbOr16.png" />
   </channel>
-  <channel id="Canal4SanJuan.ar@SD">
-    <display-name>Canal 4 San Juan (576p)</display-name>
-    <icon src="https://i.imgur.com/MsCnwRA.png" />
-  </channel>
   <channel id="Canal4Teleaire.ar@SD">
     <display-name>Canal 4 Teleaire</display-name>
     <icon src="https://i.imgur.com/XyiNvbY.png" />
@@ -379,10 +372,6 @@
   <channel id="CanalProvincial.ar@SD">
     <display-name>Canal Provincial (360p)</display-name>
     <icon src="https://i.imgur.com/bXHHtcb.png" />
-  </channel>
-  <channel id="custom.cinecanal">
-    <display-name>Cine Canal</display-name>
-    <icon src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/cinecanal-1080p.png" />
   </channel>
   <channel id="EcoTV.ar@SD">
     <display-name>Eco TV (1080p)</display-name>
@@ -425,10 +414,6 @@
   <channel id="KpopMix.ar@SD">
     <display-name>Kpop Mix (720p)</display-name>
     <icon src="https://tvomix.com/Logos/Kpopmix.png" />
-  </channel>
-  <channel id="LitusTV.ar@SD">
-    <display-name>Litus TV (720p) [Not 24/7]</display-name>
-    <icon src="https://i.imgur.com/QIGSf4L.png" />
   </channel>
   <channel id="NETTV.ar@SD">
     <display-name>NET TV (1080p)</display-name>
@@ -534,6 +519,10 @@
     <display-name>Radio TV Neuquen (720p) [Not 24/7]</display-name>
     <icon src="https://i.imgur.com/HXBLozl.png" />
   </channel>
+  <channel id="RadioUP.ar@SD">
+    <display-name>Radio UP (1080p)</display-name>
+    <icon src="https://radioup.com.ar/wp-content/uploads/2025/06/logo-radioup-footer.png" />
+  </channel>
   <channel id="RadioYguazuTV.ar@SD">
     <display-name>Radio Yguazu TV (480p)</display-name>
     <icon src="https://i.imgur.com/kVi0ICm.png" />
@@ -565,10 +554,6 @@
   <channel id="QuanticaTV.ar@SD">
     <display-name>Quantica TV</display-name>
     <icon src="https://i.imgur.com/6f8EYC2.jpeg" />
-  </channel>
-  <channel id="VIVETV.ar@HD">
-    <display-name>VIVE TV (1080p)</display-name>
-    <icon src="https://raw.githubusercontent.com/vivetvargentina/vive-tv/main/Logo%20512x512-04.png" />
   </channel>
   <channel id="Canal9Link.ar@SD">
     <display-name>Canal 9 Link (720p)</display-name>
@@ -661,12 +646,10 @@
     <display-name>Canal Universidad</display-name>
     <icon src="https://i.imgur.com/trmPKYw.png" />
   </channel>
-  <programme start="20261207180000 +0000" stop="20261207213000 +0000" channel="FoxSports.ar@HD">
-    <title>Palmeiras (Bra) vs. Estudiantes (LP) (Arg)</title>
-  </programme>
-  <programme start="20261207213000 +0000" stop="20261207220000 +0000" channel="FoxSports.ar@HD">
-    <title>El show de la UEFA Champions League</title>
-  </programme>
+  <channel id="custom.cinecanal">
+    <display-name>Cine Canal</display-name>
+    <icon src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/cinecanal-1080p.png" />
+  </channel>
   <programme start="20261207220000 +0000" stop="20261208010000 +0000" channel="FoxSports.ar@HD">
     <title>Gimnasia LP vs. Boca</title>
   </programme>
@@ -748,19 +731,142 @@
   <programme start="20261210000000 +0000" stop="20261210010000 +0000" channel="FoxSports.ar@HD">
     <title>Telemétrico</title>
   </programme>
-  <programme start="20261207030000 +0000" stop="20261208000000 +0000" channel="TyCSports.ar@SD">
-    <title>La previa de River – Independiente y Rosario Central – Boca</title>
-    <desc>Sportia. La cobertura del fútbol argentino y la actualidad deportiva nacional e internacional, con cronistas en todos los clubes, móviles en vivo, actualidad, entrevistas, informes y especialistas en cada disciplina</desc>
-    <date>20261207</date>
+  <programme start="20261210010000 +0000" stop="20261210020000 +0000" channel="FoxSports.ar@HD">
+    <title>Manos arriba</title>
+  </programme>
+  <programme start="20261210020000 +0000" stop="20261210040000 +0000" channel="FoxSports.ar@HD">
+    <title>Liverpool (Ing) vs. FC Porto (Por)</title>
+  </programme>
+  <programme start="20261210040000 +0000" stop="20261210060000 +0000" channel="FoxSports.ar@HD">
+    <title>Arsenal (Ing) vs. Real Madrid (Esp)</title>
+  </programme>
+  <programme start="20261208020000 +0000" stop="20261208040000 +0000" channel="TyCSports.ar@SD">
+    <title>El análisis de River – Independiente y Rosario Central – Boca</title>
+    <desc>Líbero. Ponemos la lupa en los detalles del planeta redondo para brindar el análisis más completo de lo que pasa en el fútbol argentino. Además, entrevistas a las figuras, informes originales, Líbero versus y la Rockola del Nacional</desc>
+    <date>20261208</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261207180000 +0000" stop="20261207200000 +0000" channel="TyCSports.ar">
-    <title>El análisis de River vs. Independiente y Rosario Central vs. Boca</title>
+  <programme start="20261208040000 +0000" stop="20261208060000 +0000" channel="TyCSports.ar@SD">
+    <title>Las repercusiones de River – Independiente y Rosario Central – Boca</title>
+    <desc>Sportia. El servicio de noticias de TyC Sports marca la agenda deportiva del día con toda la cobertura del fútbol argentino y la actualidad deportiva nacional e internacional</desc>
+    <date>20261208</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261207200000 +0000" stop="20261207220000 +0000" channel="TyCSports.ar">
-    <title>Las repercusiones de River vs. Independiente y Rosario Central vs. Boca</title>
+  <programme start="20261208060000 +0000" stop="20261208080000 +0000" channel="TyCSports.ar@SD">
+    <title>El análisis de River – Independiente y Rosario Central – Boca</title>
+    <desc>Presión alta. Los temas más candentes del futbol argentino bajo la mirada y el análisis del equipo que presiona en toda la cancha</desc>
+    <date>20261208</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261208080000 +0000" stop="20261208100000 +0000" channel="TyCSports.ar@SD">
+    <title>La noche de TyC Sports: El análisis y las repercusiones de las semifinales del Torneo Clausura</title>
+    <desc>Pablo Lamédica conduce el programa que baja el telón de la jornada con el análisis y el post de los partidos nocturnos del fútbol argentino y las copas internacionales</desc>
+    <date>20261208</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261208100000 +0000" stop="20261208120000 +0000" channel="TyCSports.ar@SD">
+    <title>Sportia</title>
+    <desc>El servicio de noticias de TyC Sports marca la agenda deportiva del día con toda la cobertura del fútbol argentino y la actualidad deportiva nacional e internacional</desc>
+    <date>20261208</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261208120000 +0000" stop="20261208130000 +0000" channel="TyCSports.ar@SD">
+    <title>Carburando – PGM</title>
+    <desc>La actualidad del automovilismo nacional e internacional se vive en el programa que mejor expresa la adrenalina y la pasión de los fierros</desc>
+    <date>20261208</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261208130000 +0000" stop="20261208200000 +0000" channel="TyCSports.ar@SD">
+    <title>Sportia</title>
+    <desc>El servicio de noticias de TyC Sports marca la agenda deportiva del día con toda la cobertura del fútbol argentino y la actualidad deportiva nacional e internacional</desc>
+    <date>20261208</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261208200000 +0000" stop="20261208220000 +0000" channel="TyCSports.ar@SD">
+    <title>Sportia: La cobertura del Torneo Clausura</title>
+    <desc>El servicio de noticias de TyC Sports marca la agenda deportiva del día con toda la cobertura del fútbol argentino y la actualidad deportiva nacional e internacional</desc>
+    <date>20261208</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261208220000 +0000" stop="20261209000000 +0000" channel="TyCSports.ar@SD">
+    <title>Estudio fútbol: El análisis del Torneo Clausura</title>
+    <desc>El clásico de TyC Sports que analiza y debate todo lo que dejaron los partidos de la Liga Profesional</desc>
+    <date>20261208</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261209000000 +0000" stop="20261209020000 +0000" channel="TyCSports.ar@SD">
+    <title>Dale al medio: El análisis del Torneo Clausura</title>
+    <desc>El equipo de TyC Sports para la pelota para analizar el día a día del fútbol argentino junto al plantel que mejor explica lo que sucede dentro y fuera de la cancha</desc>
+    <date>20261209</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261209020000 +0000" stop="20261209040000 +0000" channel="TyCSports.ar@SD">
+    <title>Líbero: El análisis del Torneo Clausura</title>
+    <desc>Ponemos la lupa en los detalles del planeta redondo para brindar el análisis más completo de lo que pasa en el fútbol argentino. Además, entrevistas a las figuras, informes originales, Líbero versus y la Rockola del Nacional</desc>
+    <date>20261209</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261209040000 +0000" stop="20261209060000 +0000" channel="TyCSports.ar@SD">
+    <title>Sportia: La cobertura del Torneo Clausura</title>
+    <desc>El servicio de noticias de TyC Sports marca la agenda deportiva del día con toda la cobertura del fútbol argentino y la actualidad deportiva nacional e internacional</desc>
+    <date>20261209</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261209060000 +0000" stop="20261209080000 +0000" channel="TyCSports.ar@SD">
+    <title>Presión alta: El análisis del Torneo Clausura</title>
+    <desc>Los temas más candentes del futbol argentino bajo la mirada y el análisis del equipo que presiona en toda la cancha</desc>
+    <date>20261209</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261209080000 +0000" stop="20261209090000 +0000" channel="TyCSports.ar@SD">
+    <title>Hay equipo</title>
+    <desc>El equipo de periodistas de TyC Sports se mide frente a combinados de diferentes orígenes en un partido de fútbol para luego entrevistarlos en un ambiente cálido y distendido</desc>
+    <date>20261209</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261209090000 +0000" stop="20261209100000 +0000" channel="TyCSports.ar@SD">
+    <title>La noche de TyC Sports: El análisis del Torneo Clausura</title>
+    <desc>Pablo Lamédica conduce el programa que baja el telón de la jornada con el análisis y el post de los partidos nocturnos del fútbol argentino y las copas internacionales</desc>
+    <date>20261209</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261209100000 +0000" stop="20261210000000 +0000" channel="TyCSports.ar@SD">
+    <title>Sportia</title>
+    <desc>El servicio de noticias de TyC Sports marca la agenda deportiva del día con toda la cobertura del fútbol argentino y la actualidad deportiva nacional e internacional</desc>
+    <date>20261209</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
   <programme start="20261207220000 +0000" stop="20261208000000 +0000" channel="TyCSports.ar">
     <title>El análisis de River vs. Independiente y Rosario Central vs. Boca</title>
@@ -873,32 +979,17 @@
   <programme start="20261210000000 +0000" stop="20261210010000 +0000" channel="TyCSports.ar">
     <title>El análisis del Torneo Clausura</title>
   </programme>
-  <programme start="20261207180000 +0000" stop="20261207183000 +0000" channel="ElGourmet.ar@Panregional">
-    <title>Hermana Verónica</title>
+  <programme start="20261210010000 +0000" stop="20261210030000 +0000" channel="TyCSports.ar">
+    <title>Regatas vs. Atenas</title>
   </programme>
-  <programme start="20261207183000 +0000" stop="20261207190000 +0000" channel="ElGourmet.ar@Panregional">
-    <title>Dulces tradicionales de Navidad</title>
+  <programme start="20261210030000 +0000" stop="20261210040000 +0000" channel="TyCSports.ar">
+    <title>Sportia</title>
   </programme>
-  <programme start="20261207190000 +0000" stop="20261207193000 +0000" channel="ElGourmet.ar@Panregional">
-    <title>Las tartas de Ximena</title>
+  <programme start="20261210040000 +0000" stop="20261210050000 +0000" channel="TyCSports.ar">
+    <title>Sportia</title>
   </programme>
-  <programme start="20261207193000 +0000" stop="20261207203000 +0000" channel="ElGourmet.ar@Panregional">
-    <title>Rico y saludable</title>
-  </programme>
-  <programme start="20261207203000 +0000" stop="20261207210000 +0000" channel="ElGourmet.ar@Panregional">
-    <title>Los favoritos de los Petersen en Mendoza</title>
-  </programme>
-  <programme start="20261207210000 +0000" stop="20261207213000 +0000" channel="ElGourmet.ar@Panregional">
-    <title>Dulces con historia</title>
-  </programme>
-  <programme start="20261207213000 +0000" stop="20261207220000 +0000" channel="ElGourmet.ar@Panregional">
-    <title>Estefi express</title>
-  </programme>
-  <programme start="20261207220000 +0000" stop="20261207230000 +0000" channel="ElGourmet.ar@Panregional">
-    <title>Me voy a comer el mundo</title>
-  </programme>
-  <programme start="20261207230000 +0000" stop="20261207233000 +0000" channel="ElGourmet.ar@Panregional">
-    <title>Los favoritos de Margarita en Cartagena</title>
+  <programme start="20261210050000 +0000" stop="20261210060000 +0000" channel="TyCSports.ar">
+    <title>Sportia</title>
   </programme>
   <programme start="20261207233000 +0000" stop="20261208000000 +0000" channel="ElGourmet.ar@Panregional">
     <title>Celebrar en casa</title>
@@ -1179,32 +1270,35 @@
   <programme start="20261210000000 +0000" stop="20261210003000 +0000" channel="ElGourmet.ar@Panregional">
     <title>Los Petersen en el Litoral</title>
   </programme>
-  <programme start="20261207180000 +0000" stop="20261207183000 +0000" channel="ElGourmet.ar@South">
-    <title>Hermana Verónica</title>
+  <programme start="20261210003000 +0000" stop="20261210013000 +0000" channel="ElGourmet.ar@Panregional">
+    <title>Barbacoas con Jamie</title>
   </programme>
-  <programme start="20261207183000 +0000" stop="20261207190000 +0000" channel="ElGourmet.ar@South">
-    <title>Dulces tradicionales de Navidad</title>
-  </programme>
-  <programme start="20261207190000 +0000" stop="20261207193000 +0000" channel="ElGourmet.ar@South">
+  <programme start="20261210013000 +0000" stop="20261210020000 +0000" channel="ElGourmet.ar@Panregional">
     <title>Las tartas de Ximena</title>
   </programme>
-  <programme start="20261207193000 +0000" stop="20261207203000 +0000" channel="ElGourmet.ar@South">
-    <title>Rico y saludable</title>
+  <programme start="20261210020000 +0000" stop="20261210023000 +0000" channel="ElGourmet.ar@Panregional">
+    <title>Guardianes de tradición - Argentina</title>
   </programme>
-  <programme start="20261207203000 +0000" stop="20261207210000 +0000" channel="ElGourmet.ar@South">
-    <title>Los favoritos de los Petersen en Mendoza</title>
+  <programme start="20261210023000 +0000" stop="20261210030000 +0000" channel="ElGourmet.ar@Panregional">
+    <title>Asado gaucho</title>
   </programme>
-  <programme start="20261207210000 +0000" stop="20261207213000 +0000" channel="ElGourmet.ar@South">
-    <title>Dulces con historia</title>
+  <programme start="20261210030000 +0000" stop="20261210033000 +0000" channel="ElGourmet.ar@Panregional">
+    <title>Maestros de la pasta</title>
   </programme>
-  <programme start="20261207213000 +0000" stop="20261207220000 +0000" channel="ElGourmet.ar@South">
-    <title>Estefi express</title>
+  <programme start="20261210033000 +0000" stop="20261210040000 +0000" channel="ElGourmet.ar@Panregional">
+    <title>Celebrar en casa</title>
   </programme>
-  <programme start="20261207220000 +0000" stop="20261207230000 +0000" channel="ElGourmet.ar@South">
-    <title>Me voy a comer el mundo</title>
+  <programme start="20261210040000 +0000" stop="20261210043000 +0000" channel="ElGourmet.ar@Panregional">
+    <title>Los imperdibles. Buenos Aires</title>
   </programme>
-  <programme start="20261207230000 +0000" stop="20261207233000 +0000" channel="ElGourmet.ar@South">
-    <title>Los favoritos de Margarita en Cartagena</title>
+  <programme start="20261210043000 +0000" stop="20261210050000 +0000" channel="ElGourmet.ar@Panregional">
+    <title>Los favoritos saludables de Mauro Massimino</title>
+  </programme>
+  <programme start="20261210050000 +0000" stop="20261210053000 +0000" channel="ElGourmet.ar@Panregional">
+    <title>La Navidad con El Gourmet</title>
+  </programme>
+  <programme start="20261210053000 +0000" stop="20261210060000 +0000" channel="ElGourmet.ar@Panregional">
+    <title>Productos artesanos</title>
   </programme>
   <programme start="20261207233000 +0000" stop="20261208000000 +0000" channel="ElGourmet.ar@South">
     <title>Celebrar en casa</title>
@@ -1485,17 +1579,35 @@
   <programme start="20261210000000 +0000" stop="20261210003000 +0000" channel="ElGourmet.ar@South">
     <title>Los Petersen en el Litoral</title>
   </programme>
-  <programme start="20261207180000 +0000" stop="20261207193000 +0000" channel="AmericaTV.ar@SD">
-    <title>El diario de Mariana</title>
+  <programme start="20261210003000 +0000" stop="20261210013000 +0000" channel="ElGourmet.ar@South">
+    <title>Barbacoas con Jamie</title>
   </programme>
-  <programme start="20261207193000 +0000" stop="20261207204500 +0000" channel="AmericaTV.ar@SD">
-    <title>Primicias YA</title>
+  <programme start="20261210013000 +0000" stop="20261210020000 +0000" channel="ElGourmet.ar@South">
+    <title>Las tartas de Ximena</title>
   </programme>
-  <programme start="20261207204500 +0000" stop="20261207220000 +0000" channel="AmericaTV.ar@SD">
-    <title>América noticias</title>
+  <programme start="20261210020000 +0000" stop="20261210023000 +0000" channel="ElGourmet.ar@South">
+    <title>Guardianes de tradición - Argentina</title>
   </programme>
-  <programme start="20261207220000 +0000" stop="20261207230000 +0000" channel="AmericaTV.ar@SD">
-    <title>Sálvese quien pueda</title>
+  <programme start="20261210023000 +0000" stop="20261210030000 +0000" channel="ElGourmet.ar@South">
+    <title>Asado gaucho</title>
+  </programme>
+  <programme start="20261210030000 +0000" stop="20261210033000 +0000" channel="ElGourmet.ar@South">
+    <title>Maestros de la pasta</title>
+  </programme>
+  <programme start="20261210033000 +0000" stop="20261210040000 +0000" channel="ElGourmet.ar@South">
+    <title>Celebrar en casa</title>
+  </programme>
+  <programme start="20261210040000 +0000" stop="20261210043000 +0000" channel="ElGourmet.ar@South">
+    <title>Los imperdibles. Buenos Aires</title>
+  </programme>
+  <programme start="20261210043000 +0000" stop="20261210050000 +0000" channel="ElGourmet.ar@South">
+    <title>Los favoritos saludables de Mauro Massimino</title>
+  </programme>
+  <programme start="20261210050000 +0000" stop="20261210053000 +0000" channel="ElGourmet.ar@South">
+    <title>La Navidad con El Gourmet</title>
+  </programme>
+  <programme start="20261210053000 +0000" stop="20261210060000 +0000" channel="ElGourmet.ar@South">
+    <title>Productos artesanos</title>
   </programme>
   <programme start="20261207230000 +0000" stop="20261208010000 +0000" channel="AmericaTV.ar@SD">
     <title>LAM</title>
@@ -1608,19 +1720,20 @@
   <programme start="20261209230000 +0000" stop="20261210010000 +0000" channel="AmericaTV.ar@SD">
     <title>LAM</title>
   </programme>
-  <programme start="20261207130000 +0000" stop="20261207190000 +0000" channel="Canal12Web.ar@SD">
-    <title>Vivez en direct les évènements de CANAL+</title>
-    <date>20261207</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261210010000 +0000" stop="20261210020000 +0000" channel="AmericaTV.ar@SD">
+    <title>BTV</title>
   </programme>
-  <programme start="20261207190000 +0000" stop="20261208010000 +0000" channel="Canal12Web.ar@SD">
-    <title>Vivez en direct les évènements de CANAL+</title>
-    <date>20261207</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261210020000 +0000" stop="20261210030000 +0000" channel="AmericaTV.ar@SD">
+    <title>Pasó en América</title>
+  </programme>
+  <programme start="20261210030000 +0000" stop="20261210040000 +0000" channel="AmericaTV.ar@SD">
+    <title>Polémica en el bar</title>
+  </programme>
+  <programme start="20261210040000 +0000" stop="20261210050000 +0000" channel="AmericaTV.ar@SD">
+    <title>El valor de tus joyas</title>
+  </programme>
+  <programme start="20261210050000 +0000" stop="20261210063000 +0000" channel="AmericaTV.ar@SD">
+    <title>Intrusos</title>
   </programme>
   <programme start="20261208010000 +0000" stop="20261208070000 +0000" channel="Canal12Web.ar@SD">
     <title>Vivez en direct les évènements de CANAL+</title>
@@ -1650,21 +1763,40 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261209010000 +0000" stop="20261210000000 +0000" channel="Canal12Web.ar@SD">
+  <programme start="20261209010000 +0000" stop="20261209070000 +0000" channel="Canal12Web.ar@SD">
     <title>Vivez en direct les évènements de CANAL+</title>
     <date>20261209</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261207164500 +0000" stop="20261207183000 +0000" channel="CiudadMagazine.ar@SD">
-    <title>Leones por corderos</title>
+  <programme start="20261209070000 +0000" stop="20261209130000 +0000" channel="Canal12Web.ar@SD">
+    <title>Vivez en direct les évènements de CANAL+</title>
+    <date>20261209</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261207183000 +0000" stop="20261207200000 +0000" channel="CiudadMagazine.ar@SD">
-    <title>Entre besos y tiros</title>
+  <programme start="20261209130000 +0000" stop="20261209190000 +0000" channel="Canal12Web.ar@SD">
+    <title>Vivez en direct les évènements de CANAL+</title>
+    <date>20261209</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261207200000 +0000" stop="20261207220000 +0000" channel="CiudadMagazine.ar@SD">
-    <title>Mr. Jones</title>
+  <programme start="20261209190000 +0000" stop="20261210010000 +0000" channel="Canal12Web.ar@SD">
+    <title>Vivez en direct les évènements de CANAL+</title>
+    <date>20261209</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261210010000 +0000" stop="20261211000000 +0000" channel="Canal12Web.ar@SD">
+    <title>Vivez en direct les évènements de CANAL+</title>
+    <date>20261210</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
   <programme start="20261207220000 +0000" stop="20261208000000 +0000" channel="CiudadMagazine.ar@SD">
     <title>El hombre de Toronto</title>
@@ -1828,29 +1960,26 @@
   <programme start="20261210000000 +0000" stop="20261210020300 +0000" channel="CiudadMagazine.ar@SD">
     <title>El gran truco</title>
   </programme>
-  <programme start="20261207180000 +0000" stop="20261207203000 +0000" channel="TelefeInternacional.ar@SD">
-    <title>Live: Buen Telefe</title>
-    <desc>Toda la información de la actualidad y los servicios necesarios para encarar el nuevo día: el tránsito, el tiempo y cómo vestirse.</desc>
-    <date>20261207</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261210020300 +0000" stop="20261210030000 +0000" channel="CiudadMagazine.ar@SD">
+    <title>Tierra de pasiones</title>
   </programme>
-  <programme start="20261207203000 +0000" stop="20261207223000 +0000" channel="TelefeInternacional.ar@SD">
-    <title>Live: A la Barbarossa</title>
-    <desc>Un magacín que aborda los temas de actualidad con un espacio para el humor y la cocina. Los temas más importantes del día junto a móviles en el lugar de los hechos. Un lugar para comenzar la mañana de la mejor manera.</desc>
-    <date>20261207</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261210030000 +0000" stop="20261210033000 +0000" channel="CiudadMagazine.ar@SD">
+    <title>Medical Hair TV</title>
   </programme>
-  <programme start="20261207223000 +0000" stop="20261208000000 +0000" channel="TelefeInternacional.ar@SD">
-    <title>Live: Ariel en su salsa</title>
-    <desc>Un espacio con el talento y la espontaneidad de Ariel, invitados con mucho condimento, un salteado de sabrosas secciones y grandes pizcas de humor. Además, nuevas recetas y platos tradicionales.</desc>
-    <date>20261207</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261210033000 +0000" stop="20261210040000 +0000" channel="CiudadMagazine.ar@SD">
+    <title>Hair Recovery</title>
+  </programme>
+  <programme start="20261210040000 +0000" stop="20261210043000 +0000" channel="CiudadMagazine.ar@SD">
+    <title>Construyendo sueños TV</title>
+  </programme>
+  <programme start="20261210043000 +0000" stop="20261210050000 +0000" channel="CiudadMagazine.ar@SD">
+    <title>Vida Purita</title>
+  </programme>
+  <programme start="20261210050000 +0000" stop="20261210053000 +0000" channel="CiudadMagazine.ar@SD">
+    <title>Cirujanos</title>
+  </programme>
+  <programme start="20261210053000 +0000" stop="20261210063000 +0000" channel="CiudadMagazine.ar@SD">
+    <title>Mshow</title>
   </programme>
   <programme start="20261208000000 +0000" stop="20261208013000 +0000" channel="TelefeInternacional.ar@SD">
     <title>Live: El noticiero de la gente</title>
@@ -2172,7 +2301,7 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261209130000 +0000" stop="20261210000000 +0000" channel="TelefeInternacional.ar@SD">
+  <programme start="20261209130000 +0000" stop="20261209140000 +0000" channel="TelefeInternacional.ar@SD">
     <title>Los Exitosos Pells</title>
     <desc>El exitoso matrimonio compuesto por Martín Pells y Sol Costa, ambos conductores del noticiero TV News, parece la pareja perfecta. Sin embargo, cuando la puerta de su lujosa mansión se cierra, la perfección toma otro color.</desc>
     <date>20261209</date>
@@ -2180,11 +2309,117 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261207180000 +0000" stop="20261207200000 +0000" channel="Telemax.ar@SD">
-    <title>Resumen noticiero</title>
+  <programme start="20261209140000 +0000" stop="20261209150000 +0000" channel="TelefeInternacional.ar@SD">
+    <title>El elegido</title>
+    <desc>La historia de un abogado ambicioso, Andrés Bilbao, que está casado con Verónica San Martín y con quien tiene una hija autista.</desc>
+    <date>20261209</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261207200000 +0000" stop="20261207210000 +0000" channel="Telemax.ar@SD">
-    <title>Raíces salteñas</title>
+  <programme start="20261209150000 +0000" stop="20261209160000 +0000" channel="TelefeInternacional.ar@SD">
+    <title>Fanny, la fan</title>
+    <desc>La historia de una chica que debe abandonar el colegio por el bullying que sufre. A partir de allí, toda su formación se basará en la televisión y, sobre todo, en una serie de vampiros que se llama "Cuando el Amor Muerde".</desc>
+    <date>20261209</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261209160000 +0000" stop="20261209170000 +0000" channel="TelefeInternacional.ar@SD">
+    <title>Descubrir América</title>
+    <desc>Viajando por los atractivos de varios pueblos para descubrir la belleza y cultura del continente.</desc>
+    <date>20261209</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261209170000 +0000" stop="20261209172500 +0000" channel="TelefeInternacional.ar@SD">
+    <title>Vinos y placeres</title>
+    <desc>Programa de contenidos informativos, educativos y entretenimiento dirigido a todos los actores de la industria del vino. Comprende también al turismo y la gastronomía en su relación con el vino.</desc>
+    <date>20261209</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261209172500 +0000" stop="20261209180000 +0000" channel="TelefeInternacional.ar@SD">
+    <title>Plano x plano</title>
+    <desc>Entrevistas a importantes figuras vinculadas a la industria cinematográfica que hablarán de un único tema: la pasión por el cine.</desc>
+    <date>20261209</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261209180000 +0000" stop="20261209203000 +0000" channel="TelefeInternacional.ar@SD">
+    <title>Live: Buen Telefe</title>
+    <desc>Toda la información de la actualidad y los servicios necesarios para encarar el nuevo día: el tránsito, el tiempo y cómo vestirse.</desc>
+    <date>20261209</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261209203000 +0000" stop="20261209223000 +0000" channel="TelefeInternacional.ar@SD">
+    <title>Live: A la Barbarossa</title>
+    <desc>Un magacín que aborda los temas de actualidad con un espacio para el humor y la cocina. Los temas más importantes del día junto a móviles en el lugar de los hechos. Un lugar para comenzar la mañana de la mejor manera.</desc>
+    <date>20261209</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261209223000 +0000" stop="20261210000000 +0000" channel="TelefeInternacional.ar@SD">
+    <title>Live: Ariel en su salsa</title>
+    <desc>Un espacio con el talento y la espontaneidad de Ariel, invitados con mucho condimento, un salteado de sabrosas secciones y grandes pizcas de humor. Además, nuevas recetas y platos tradicionales.</desc>
+    <date>20261209</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261210000000 +0000" stop="20261210013000 +0000" channel="TelefeInternacional.ar@SD">
+    <title>Live: El noticiero de la gente</title>
+    <desc>Todas las noticias de la actualidad de Argentina y el mundo, con información en vivo y móviles en los lugares más trascendentes de la jornada.</desc>
+    <date>20261210</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261210013000 +0000" stop="20261210033000 +0000" channel="TelefeInternacional.ar@SD">
+    <title>Live: Cortá por Lozano</title>
+    <desc>Se analizan los temas del día junto a un panel de reconocidos especialistas. Entrevistas, divertidos sketches, servicios y una sección de terapia con famosos.</desc>
+    <date>20261210</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261210033000 +0000" stop="20261210033500 +0000" channel="TelefeInternacional.ar@SD">
+    <title>#Viajeros</title>
+    <desc>La liga de viajeros que más saben de experiencias alrededor del mundo. Vivencias contadas por figuras y celebridades invitadas.</desc>
+    <date>20261210</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261210033500 +0000" stop="20261210040000 +0000" channel="TelefeInternacional.ar@SD">
+    <title>Sabores de campo</title>
+    <desc>Elaboración de recetas que evocan los sabores de campo. Hechas en todas sus formas de cocción: leña, cocina a gas, eléctricas, a la brasa. Recetas originales, autóctonas y regionales.</desc>
+    <date>20261210</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261210040000 +0000" stop="20261210050000 +0000" channel="TelefeInternacional.ar@SD">
+    <title>Descubrir América</title>
+    <desc>Viajando por los atractivos de varios pueblos para descubrir la belleza y cultura del continente.</desc>
+    <date>20261210</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261210050000 +0000" stop="20261210060000 +0000" channel="TelefeInternacional.ar@SD">
+    <title>Fanny, la fan</title>
+    <desc>La historia de una chica que debe abandonar el colegio por el bullying que sufre. A partir de allí, toda su formación se basará en la televisión y, sobre todo, en una serie de vampiros que se llama "Cuando el Amor Muerde".</desc>
+    <date>20261210</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
   <programme start="20261207210000 +0000" stop="20261208030000 +0000" channel="Telemax.ar@SD">
     <title>Selecciones Telemax</title>
@@ -2264,8 +2499,8 @@
   <programme start="20261209203000 +0000" stop="20261210030000 +0000" channel="Telemax.ar@SD">
     <title>Selecciones Telemax</title>
   </programme>
-  <programme start="20261207180000 +0000" stop="20261207210000 +0000" channel="ArgentinisimaSatelital.ar@SD">
-    <title>Argentinisima satelital</title>
+  <programme start="20261210030000 +0000" stop="20261210090000 +0000" channel="Telemax.ar@SD">
+    <title>Documentales de interés general</title>
   </programme>
   <programme start="20261207210000 +0000" stop="20261208000000 +0000" channel="ArgentinisimaSatelital.ar@SD">
     <title>Argentinisima satelital</title>
@@ -2321,17 +2556,8 @@
   <programme start="20261210000000 +0000" stop="20261210030000 +0000" channel="ArgentinisimaSatelital.ar@SD">
     <title>Argentinisima satelital</title>
   </programme>
-  <programme start="20261207170000 +0000" stop="20261207183000 +0000" channel="ElNueve.ar@SD">
-    <title>Con Carmen</title>
-  </programme>
-  <programme start="20261207183000 +0000" stop="20261207200000 +0000" channel="ElNueve.ar@SD">
-    <title>Los profesionales de siempre</title>
-  </programme>
-  <programme start="20261207200000 +0000" stop="20261207220000 +0000" channel="ElNueve.ar@SD">
-    <title>Todo cocinado</title>
-  </programme>
-  <programme start="20261207220000 +0000" stop="20261207233000 +0000" channel="ElNueve.ar@SD">
-    <title>Telenueve central</title>
+  <programme start="20261210030000 +0000" stop="20261210060000 +0000" channel="ArgentinisimaSatelital.ar@SD">
+    <title>Argentinisima satelital</title>
   </programme>
   <programme start="20261207233000 +0000" stop="20261208010000 +0000" channel="ElNueve.ar@SD">
     <title>Bendita</title>
@@ -2456,14 +2682,26 @@
   <programme start="20261209233000 +0000" stop="20261210010000 +0000" channel="ElNueve.ar@SD">
     <title>Bendita</title>
   </programme>
-  <programme start="20261207173000 +0000" stop="20261207191500 +0000" channel="ElTrece.ar@SD">
-    <title>La cocina rebelde</title>
+  <programme start="20261210010000 +0000" stop="20261210020000 +0000" channel="ElNueve.ar@SD">
+    <title>Bienvenidos a ganar</title>
   </programme>
-  <programme start="20261207191500 +0000" stop="20261207211500 +0000" channel="ElTrece.ar@SD">
-    <title>Cuestión de peso</title>
+  <programme start="20261210020000 +0000" stop="20261210030000 +0000" channel="ElNueve.ar@SD">
+    <title>MacGyver</title>
   </programme>
-  <programme start="20261207211500 +0000" stop="20261207230000 +0000" channel="ElTrece.ar@SD">
-    <title>Ahora caigo</title>
+  <programme start="20261210030000 +0000" stop="20261210033000 +0000" channel="ElNueve.ar@SD">
+    <title>Alerta planeta</title>
+  </programme>
+  <programme start="20261210033000 +0000" stop="20261210040000 +0000" channel="ElNueve.ar@SD">
+    <title>Pastor Cinalli</title>
+  </programme>
+  <programme start="20261210040000 +0000" stop="20261210043000 +0000" channel="ElNueve.ar@SD">
+    <title>Alerta planeta</title>
+  </programme>
+  <programme start="20261210043000 +0000" stop="20261210053000 +0000" channel="ElNueve.ar@SD">
+    <title>TV compras</title>
+  </programme>
+  <programme start="20261210053000 +0000" stop="20261210060000 +0000" channel="ElNueve.ar@SD">
+    <title>El valor de tus joyas</title>
   </programme>
   <programme start="20261207230000 +0000" stop="20261208013000 +0000" channel="ElTrece.ar@SD">
     <title>Telenoche</title>
@@ -2552,14 +2790,17 @@
   <programme start="20261209230000 +0000" stop="20261210013000 +0000" channel="ElTrece.ar@SD">
     <title>Telenoche</title>
   </programme>
-  <programme start="20261207170500 +0000" stop="20261207190500 +0000" channel="EuropaEuropa.ar@SD">
-    <title>Prometo volver</title>
+  <programme start="20261210013000 +0000" stop="20261210031500 +0000" channel="ElTrece.ar@SD">
+    <title>Otro día perdido</title>
   </programme>
-  <programme start="20261207190500 +0000" stop="20261207210000 +0000" channel="EuropaEuropa.ar@SD">
-    <title>Tu seras mon fils</title>
+  <programme start="20261210031500 +0000" stop="20261210040000 +0000" channel="ElTrece.ar@SD">
+    <title>En síntesis</title>
   </programme>
-  <programme start="20261207210000 +0000" stop="20261207224500 +0000" channel="EuropaEuropa.ar@SD">
-    <title>El captor</title>
+  <programme start="20261210040000 +0000" stop="20261210041500 +0000" channel="ElTrece.ar@SD">
+    <title>Cucinare</title>
+  </programme>
+  <programme start="20261210041500 +0000" stop="20261210093000 +0000" channel="ElTrece.ar@SD">
+    <title>Fin de transmisión</title>
   </programme>
   <programme start="20261207224500 +0000" stop="20261208010000 +0000" channel="EuropaEuropa.ar@SD">
     <title>Jayne Mansfield's Car</title>
@@ -2654,17 +2895,17 @@
   <programme start="20261209225500 +0000" stop="20261210010000 +0000" channel="EuropaEuropa.ar@SD">
     <title>La banda de Oss</title>
   </programme>
-  <programme start="20261207173000 +0000" stop="20261207190000 +0000" channel="NETTV.ar@SD">
-    <title>Entrometidos</title>
+  <programme start="20261210010000 +0000" stop="20261210015500 +0000" channel="EuropaEuropa.ar@SD">
+    <title>Babylon Berlin</title>
   </programme>
-  <programme start="20261207190000 +0000" stop="20261207200000 +0000" channel="NETTV.ar@SD">
-    <title>La piloto</title>
+  <programme start="20261210015500 +0000" stop="20261210025000 +0000" channel="EuropaEuropa.ar@SD">
+    <title>Sisi</title>
   </programme>
-  <programme start="20261207200000 +0000" stop="20261207213000 +0000" channel="NETTV.ar@SD">
-    <title>Mesa picante</title>
+  <programme start="20261210025000 +0000" stop="20261210043000 +0000" channel="EuropaEuropa.ar@SD">
+    <title>Miró</title>
   </programme>
-  <programme start="20261207213000 +0000" stop="20261207230000 +0000" channel="NETTV.ar@SD">
-    <title>Yuyito a la tarde</title>
+  <programme start="20261210043000 +0000" stop="20261210065500 +0000" channel="EuropaEuropa.ar@SD">
+    <title>La otra cara del amor</title>
   </programme>
   <programme start="20261207230000 +0000" stop="20261208000000 +0000" channel="NETTV.ar@SD">
     <title>Caso cerrado</title>
@@ -2774,14 +3015,17 @@
   <programme start="20261210000000 +0000" stop="20261210013000 +0000" channel="NETTV.ar@SD">
     <title>Cine Net</title>
   </programme>
-  <programme start="20261207171600 +0000" stop="20261207190000 +0000" channel="Space.ar@Panregional">
-    <title>Furia salvaje</title>
+  <programme start="20261210013000 +0000" stop="20261210030000 +0000" channel="NETTV.ar@SD">
+    <title>El señor de los cielos</title>
   </programme>
-  <programme start="20261207190000 +0000" stop="20261207210400 +0000" channel="Space.ar@Panregional">
-    <title>Infierno bajo tierra</title>
+  <programme start="20261210030000 +0000" stop="20261210040000 +0000" channel="NETTV.ar@SD">
+    <title>Biri biri, la vida misma</title>
   </programme>
-  <programme start="20261207210400 +0000" stop="20261207230600 +0000" channel="Space.ar@Panregional">
-    <title>Terreno salvaje</title>
+  <programme start="20261210040000 +0000" stop="20261210050000 +0000" channel="NETTV.ar@SD">
+    <title>TV compras</title>
+  </programme>
+  <programme start="20261210050000 +0000" stop="20261210080000 +0000" channel="NETTV.ar@SD">
+    <title>El valor de tus joyas</title>
   </programme>
   <programme start="20261207230600 +0000" stop="20261208010000 +0000" channel="Space.ar@Panregional">
     <title>Nico</title>
@@ -2879,14 +3123,14 @@
   <programme start="20261209224800 +0000" stop="20261210010000 +0000" channel="Space.ar@Panregional">
     <title>Romeo debe morir</title>
   </programme>
-  <programme start="20261207170000 +0000" stop="20261207190000 +0000" channel="247CanaldeNoticias.ar@SD">
-    <title>Tardes de primera</title>
+  <programme start="20261210010000 +0000" stop="20261210025500 +0000" channel="Space.ar@Panregional">
+    <title>De la cuna a la tumba</title>
   </programme>
-  <programme start="20261207190000 +0000" stop="20261207210000 +0000" channel="247CanaldeNoticias.ar@SD">
-    <title>Entretiempo</title>
+  <programme start="20261210025500 +0000" stop="20261210044200 +0000" channel="Space.ar@Panregional">
+    <title>¿Qué pasó ayer? - Parte II</title>
   </programme>
-  <programme start="20261207210000 +0000" stop="20261207230000 +0000" channel="247CanaldeNoticias.ar@SD">
-    <title>Grito sagrado</title>
+  <programme start="20261210044200 +0000" stop="20261210071100 +0000" channel="Space.ar@Panregional">
+    <title>Doctor sueño</title>
   </programme>
   <programme start="20261207230000 +0000" stop="20261208000000 +0000" channel="247CanaldeNoticias.ar@SD">
     <title>Contenido variado</title>
@@ -2948,14 +3192,8 @@
   <programme start="20261210000000 +0000" stop="20261210010000 +0000" channel="247CanaldeNoticias.ar@SD">
     <title>Nos vamos</title>
   </programme>
-  <programme start="20261207170000 +0000" stop="20261207190000 +0000" channel="Canal26.ar@SD">
-    <title>La tarde</title>
-  </programme>
-  <programme start="20261207190000 +0000" stop="20261207210000 +0000" channel="Canal26.ar@SD">
-    <title>26 directo</title>
-  </programme>
-  <programme start="20261207210000 +0000" stop="20261207230000 +0000" channel="Canal26.ar@SD">
-    <title>26 PM</title>
+  <programme start="20261210010000 +0000" stop="20261210090000 +0000" channel="247CanaldeNoticias.ar@SD">
+    <title>Trasnoche de 24/7</title>
   </programme>
   <programme start="20261207230000 +0000" stop="20261208010000 +0000" channel="Canal26.ar@SD">
     <title>La noche</title>
@@ -3050,40 +3288,20 @@
   <programme start="20261209230000 +0000" stop="20261210010000 +0000" channel="Canal26.ar@SD">
     <title>La noche</title>
   </programme>
-  <programme start="20261207173000 +0000" stop="20261207183000 +0000" channel="FilmArts.ar@Panregional">
-    <title>The Graham Norton Show</title>
-    <date>20261207</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261210010000 +0000" stop="20261210013000 +0000" channel="Canal26.ar@SD">
+    <title>26 global</title>
   </programme>
-  <programme start="20261207183000 +0000" stop="20261207204000 +0000" channel="FilmArts.ar@Panregional">
-    <title>Vida Bandida</title>
-    <date>20261207</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261210013000 +0000" stop="20261210014500 +0000" channel="Canal26.ar@SD">
+    <title>France 24</title>
   </programme>
-  <programme start="20261207204000 +0000" stop="20261207210500 +0000" channel="FilmArts.ar@Panregional">
-    <title>O Artista E O Amor</title>
-    <date>20261207</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261210014500 +0000" stop="20261210034500 +0000" channel="Canal26.ar@SD">
+    <title>26 resumen</title>
   </programme>
-  <programme start="20261207210500 +0000" stop="20261207220500 +0000" channel="FilmArts.ar@Panregional">
-    <title>Concerto Para Quatro Pianos</title>
-    <date>20261207</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261210034500 +0000" stop="20261210040000 +0000" channel="Canal26.ar@SD">
+    <title>DW noticias</title>
   </programme>
-  <programme start="20261207220500 +0000" stop="20261208000000 +0000" channel="FilmArts.ar@Panregional">
-    <title>A Senhora da Van</title>
-    <date>20261207</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261210040000 +0000" stop="20261210060000 +0000" channel="Canal26.ar@SD">
+    <title>26 Extra</title>
   </programme>
   <programme start="20261208000000 +0000" stop="20261208010500 +0000" channel="FilmArts.ar@Panregional">
     <title>The Graham Norton Show</title>
@@ -3281,9 +3499,128 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261209100000 +0000" stop="20261210000000 +0000" channel="FilmArts.ar@Panregional">
+  <programme start="20261209100000 +0000" stop="20261209120000 +0000" channel="FilmArts.ar@Panregional">
     <title>Xeque-mate</title>
     <date>20261209</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261209120000 +0000" stop="20261209125000 +0000" channel="FilmArts.ar@Panregional">
+    <title>The Graham Norton Show</title>
+    <date>20261209</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261209125000 +0000" stop="20261209134500 +0000" channel="FilmArts.ar@Panregional">
+    <title>As Guerras de Coco Chanel</title>
+    <date>20261209</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261209134500 +0000" stop="20261209144500 +0000" channel="FilmArts.ar@Panregional">
+    <title>Jacquemus: O Príncipe Da Moda Atual</title>
+    <date>20261209</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261209144500 +0000" stop="20261209154500 +0000" channel="FilmArts.ar@Panregional">
+    <title>Nos Passos De Christian Louboutin</title>
+    <date>20261209</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261209154500 +0000" stop="20261209164000 +0000" channel="FilmArts.ar@Panregional">
+    <title>Síndrome De Helsinque</title>
+    <date>20261209</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261209164000 +0000" stop="20261209173500 +0000" channel="FilmArts.ar@Panregional">
+    <title>Síndrome De Helsinque</title>
+    <date>20261209</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261209173500 +0000" stop="20261209183500 +0000" channel="FilmArts.ar@Panregional">
+    <title>The Graham Norton Show</title>
+    <date>20261209</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261209183500 +0000" stop="20261209200500 +0000" channel="FilmArts.ar@Panregional">
+    <title>Quem Procura Acha</title>
+    <date>20261209</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261209200500 +0000" stop="20261209213500 +0000" channel="FilmArts.ar@Panregional">
+    <title>4 Estações Dançadas</title>
+    <date>20261209</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261209213500 +0000" stop="20261209220500 +0000" channel="FilmArts.ar@Panregional">
+    <title>O Artista E O Amor</title>
+    <date>20261209</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261209220500 +0000" stop="20261209230500 +0000" channel="FilmArts.ar@Panregional">
+    <title>Jacquemus: O Príncipe Da Moda Atual</title>
+    <date>20261209</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261209230500 +0000" stop="20261210000500 +0000" channel="FilmArts.ar@Panregional">
+    <title>Nos Passos De Christian Louboutin</title>
+    <date>20261209</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261210000500 +0000" stop="20261210010500 +0000" channel="FilmArts.ar@Panregional">
+    <title>The Graham Norton Show</title>
+    <date>20261210</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261210010500 +0000" stop="20261210020500 +0000" channel="FilmArts.ar@Panregional">
+    <title>Síndrome De Helsinque</title>
+    <date>20261210</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261210020500 +0000" stop="20261210030000 +0000" channel="FilmArts.ar@Panregional">
+    <title>Síndrome De Helsinque</title>
+    <date>20261210</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261210030000 +0000" stop="20261210050000 +0000" channel="FilmArts.ar@Panregional">
+    <title>Xeque-mate</title>
+    <date>20261210</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261210050000 +0000" stop="20261210064000 +0000" channel="FilmArts.ar@Panregional">
+    <title>Quem Tem Com Que Me Pague Não Me Deve Nada</title>
+    <date>20261210</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
