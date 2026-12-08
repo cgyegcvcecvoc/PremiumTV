@@ -11,12 +11,13 @@ streams playable in a browser — without turning into an open proxy.
 
 ## Why it exists
 
-Measured on `playlists/live/USA.m3u` (2,978 published feeds):
+Measured on `playlists/live/USA.m3u` (4,217 unique published feeds; the feed count
+is checked by `tests/test_relay_descriptor.py`):
 
 | Browser blocker | Feeds | Why the browser cannot fix it |
 |---|---|---|
-| Plain `http://` | 771 (25%) | An HTTPS page cannot load insecure media; it is blocked as mixed content. |
-| Publishes a Referer / UA / Origin | 135 | `Referer`, `User-Agent` and `Origin` are forbidden request headers in `fetch` and cannot be set from a `<video>` element. |
+| Plain `http://` | 775 (18%) | An HTTPS page cannot load insecure media; it is blocked as mixed content. |
+| Publishes a Referer / UA / Origin | 51 (a feed that publishes any of these headers) | `Referer`, `User-Agent` and `Origin` are forbidden request headers in `fetch` and cannot be set from a `<video>` element. |
 | No CORS header on the media host | varies | Even when the bytes arrive, the player may not be allowed to read them. |
 
 `http-origin` reaches the native apps through the bundle builder and the

@@ -81,7 +81,7 @@ https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/Premium
 
 ## PremiumTV apps and release channels
 
-PremiumTV ships a native Android TV app and a macOS app. Release builds share
+PremiumTV ships a native Android TV app, a macOS app and a Linux app. Release builds share
 the same data scope and version policy:
 
 | Channel | Version | Library | Release status |
@@ -267,6 +267,33 @@ parser accuracy, duplicate-ID playback selection, and proxy session cleanup.
 Electron 43 retains macOS 12 support. Builds are ad-hoc signed, not notarized;
 first launch may require right-click → **Open** or clearing the quarantine
 attribute.
+
+### Linux app
+
+PremiumTV for Linux is the same Electron app as the macOS edition, with the
+same bundled lineup and guide. Stable target: `1.1.38`. Three formats:
+
+| File | For | Architectures |
+|---|---|---|
+| `PremiumTV-1.1.38-linux-<arch>.AppImage` | Any distro, no root, one file | x64, arm64 |
+| `PremiumTV-1.1.38-linux-<arch>.deb` | Debian, Ubuntu, Mint (`apt install ./file.deb`) | x64, arm64 |
+| `PremiumTV-1.1.38-linux-x64.tar.xz` | Arch, Fedora, openSUSE, NixOS: unpack and run `premiumtv` | x64 only |
+
+```sh
+chmod +x PremiumTV-1.1.38-linux-x64.AppImage
+./PremiumTV-1.1.38-linux-x64.AppImage
+
+sudo apt install ./PremiumTV-1.1.38-linux-x64.deb
+
+tar -tJf PremiumTV-1.1.38-linux-x64.tar.xz | head   # see the folder name
+tar -xJf PremiumTV-1.1.38-linux-x64.tar.xz
+./<extracted-folder>/premiumtv                 # the premiumtv binary inside it
+```
+
+Builds are not signed, so verify the download against `SHA256SUMS-linux.txt`
+on the release page. The workflow is [`.github/workflows/linux-build.yml`](.github/workflows/linux-build.yml).
+The Linux files are built after the Android and macOS ones. If a release page
+shows no Linux files yet, they are still being built.
 
 ### Android TV app
 
@@ -821,20 +848,18 @@ every one of its own files, see the note at the top of this README - looks like 
 ### `scripts/epg_build.py` — merged and country-specific XMLTV
 
 Verification tells you which upstream guides are alive; the builder turns the verified ones into
-player-ready outputs. Its safety gate compares a fresh build against the channels of the published
-guide that **still have a listing inside the new window** - not against the number of `<channel>` rows
-in the file. A guide whose listings have all aged out protects nothing, and comparing against the old
-row count let one held build block every build after it forever: 180 fresh channels refused in favour
-of 8,521 expired ones, nightly, with the same file growing staler each day.
-### `scripts/epg_build.py` — merged and country-specific XMLTV
-
-Verification tells you which upstream guides are alive; the builder turns the verified ones into
 player-ready outputs. It streams even very large compressed guides, matches channels to the current
 M3Us, and writes the all-library `EPG/PremiumTV.xml` plus one `EPG/<Country>.xml` per
 `playlists/countries/<Country>.m3u`. Country XMLs contain only their playlist's channel IDs and the
 programmes verified for those channels. The detailed report lists source contributions, country
 coverage, emitted programme counts, sizes, and XMLTV validation results in
 [`playlists/checks/EPG-BUILD.md`](playlists/checks/EPG-BUILD.md).
+
+Its safety gate compares a fresh build against the channels of the published
+guide that **still have a listing inside the new window** - not against the number of `<channel>` rows
+in the file. A guide whose listings have all aged out protects nothing, and comparing against the old
+row count let one held build block every build after it forever: 180 fresh channels refused in favour
+of 8,521 expired ones, nightly, with the same file growing staler each day.
 
 ### `scripts/channel_hunt.py` — priority channels
 

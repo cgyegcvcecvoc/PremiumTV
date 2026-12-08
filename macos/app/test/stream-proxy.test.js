@@ -219,3 +219,24 @@ test('an upstream media failure does not crash the proxy', async (t) => {
   await assert.rejects(reader.read());
   assert.equal((await fetch(`${proxy.origin}/app.js`)).status, 200);
 });
+
+test('a request under a foreign Host name is refused (DNS rebinding)', async (t) => {
+  const { StreamProxy } = require('../src/main/stream-proxy');
+  const proxy = new StreamProxy({
+    rendererDir: require('node:path').join(__dirname, '..', 'src', 'renderer'),
+    logoCacheDir: '/unused',
+  });
+  await proxy.start();
+  t.after(() => proxy.stop());
+  const http = require('node:http');
+  const status = (host) => new Promise((resolve, reject) => {
+    const req = http.get({ host: '127.0.0.1', port: proxy.port, path: '/healthz', headers: { Host: host } }, (res) => {
+      res.resume();
+      resolve(res.statusCode);
+    });
+    req.on('error', reject);
+  });
+  assert.equal(await status(`127.0.0.1:${proxy.port}`), 200);
+  assert.equal(await status(`evil.example:${proxy.port}`), 421);
+  assert.equal(await status(`localhost:${proxy.port}`), 421);
+});
