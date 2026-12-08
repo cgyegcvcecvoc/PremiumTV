@@ -216,7 +216,6 @@
   </channel>
   <channel id="SURTV.cl@SD">
     <display-name>SUR TV (720p)</display-name>
-    <display-name>Sur TV (720p) [Not 24/7]</display-name>
     <icon src="https://i.imgur.com/wDCqoor.png" />
   </channel>
   <channel id="SurenaTV.cl@SD">
@@ -389,13 +388,13 @@
     <display-name>Radio Fantasia TV (720p)</display-name>
     <icon src="https://cdn.m3u.cl/logo/389_Radio_Fantasia_TV.png" />
   </channel>
-  <channel id="RadioFrecuenciaUno.cl@SD">
-    <display-name>Radio Frecuencia Uno (720p)</display-name>
-    <icon src="https://cdn.m3u.cl/logo/1646_Radio_Frecuencia_Uno.png" />
-  </channel>
   <channel id="RadioLaSerenaTV.cl@SD">
     <display-name>Radio La Serena TV (720p)</display-name>
     <icon src="https://i.imgur.com/65ftM3v.png" />
+  </channel>
+  <channel id="RadioNuble.cl@SD">
+    <display-name>Radio Nuble (720p)</display-name>
+    <icon src="https://cdn.m3u.cl/logo/870_Radio_Nuble.png" />
   </channel>
   <channel id="RadioPanoramica.cl@SD">
     <display-name>Radio Panoramica (720p)</display-name>
@@ -446,11 +445,6 @@
     <display-name>Retromusica Television (720p)</display-name>
     <icon src="https://cdn.m3u.cl/logo/1765_Retromusica_Television.png" />
   </channel>
-  <channel id="RitoqueTV.cl@SD">
-    <display-name>Ritoque TV (720p)</display-name>
-    <display-name>Ritoque TV (Backup 1)</display-name>
-    <icon src="https://i.imgur.com/nTVJcFA.png" />
-  </channel>
   <channel id="SaborTV.cl@SD">
     <display-name>Sabor TV (720p)</display-name>
     <icon src="https://cdn.m3u.cl/logo/416_Sabor_TV.png" />
@@ -461,7 +455,7 @@
   </channel>
   <channel id="SoloBailalo.cl@SD">
     <display-name>Solo Bailalo (480p)</display-name>
-    <display-name>Solo Bailalo (Backup 1)</display-name>
+    <display-name>SoloBáilalo (480p)</display-name>
     <icon src="https://i.imgur.com/SImJE7c.png" />
   </channel>
   <channel id="TeleangolRadio.cl@SD">
@@ -535,10 +529,6 @@
     <display-name>Mundos Lacustres TV (720p)</display-name>
     <icon src="https://i.imgur.com/5xKtvnD.jpeg" />
   </channel>
-  <channel id="OliTV.cl@SD">
-    <display-name>Oli TV (Chile) (1080p)</display-name>
-    <icon src="https://i.imgur.com/2emMRvf.jpeg" />
-  </channel>
   <channel id="PolarTV.cl@SD">
     <display-name>Polar TV (Chile) (1080p)</display-name>
     <icon src="https://i.imgur.com/4exfvPt.png" />
@@ -598,6 +588,10 @@
     <display-name>CL - 24 Horas</display-name>
     <display-name>24Horas.cl</display-name>
     <icon src="https://iptv-epg.org/images/eeZewd70rE87Y22RjiKz34lmEwZSaZbPRUZ0LJQ8oMeUNwVvm52wBV2sk47hBccPwxRfoQFFnnmL1r3RgII-bEWcvP32qFUc9IgqXZhlKA" />
+  </channel>
+  <channel id="ADNTV.cl@SD">
+    <display-name>ADN TV (720p)</display-name>
+    <icon src="https://i.imgur.com/AVfTwNw.png" />
   </channel>
   <channel id="AtacamaNoticias.cl@SD">
     <display-name>Atacama Noticias (720p) [Not 24/7]</display-name>
@@ -770,13 +764,6 @@
     <display-name>13 Kids (1080p)</display-name>
     <icon src="https://i.imgur.com/8WJUbSD.png" />
   </channel>
-  <programme start="20261208160000 +0000" stop="20261208163000 +0000" channel="CRTV.cl@SD">
-    <title>12 cas</title>
-    <date>20261208</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
   <programme start="20261208163000 +0000" stop="20261208170000 +0000" channel="CRTV.cl@SD">
     <title>Family Love</title>
     <date>20261208</date>
@@ -1120,14 +1107,6 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261208160000 +0000" stop="20261208163000 +0000" channel="custom.tntsportspremium">
-    <title>Pensiones: Talleres</title>
-    <desc>Ángela Lerena revela la vida de los jugadores y jugadoras de fútbol en las pensiones, mostrando sus desafíos diarios, convivencia, y las historias detrás del fútbol profesional</desc>
-    <date>20261208</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
   <programme start="20261208163000 +0000" stop="20261208170000 +0000" channel="custom.tntsportspremium">
     <title>FIFA World Cup Unseen</title>
     <desc>Una mirada inédita al Mundial 2026, con imágenes exclusivas, momentos detrás de escena y todo lo que no se vio durante la competencia</desc>
@@ -1191,9 +1170,6 @@
     <audio>
       <stereo>stereo</stereo>
     </audio>
-  </programme>
-  <programme start="20261208140000 +0000" stop="20261208163000 +0000" channel="TNTSportsPremium.cl@ArgentinaHD">
-    <title>Miami Heat vs. Indiana Pacers</title>
   </programme>
   <programme start="20261208163000 +0000" stop="20261208173000 +0000" channel="TNTSportsPremium.cl@ArgentinaHD">
     <title>Atacama</title>
@@ -1527,14 +1503,6 @@
   </programme>
   <programme start="20261210210000 +0000" stop="20261211010000 +0000" channel="LaRed.cl@SD">
     <title>La mamá del 10</title>
-  </programme>
-  <programme start="20261208153000 +0000" stop="20261208163000 +0000" channel="TVChile.cl@SD">
-    <title>Chile circular</title>
-    <desc>Un viaje por diversas regiones de Chile para visibilizar los conflictos medioambientales de cada localidad y buscar soluciones sostenibles desde la ciencia, la tecnología y la comunidad.</desc>
-    <date>20261208</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
   </programme>
   <programme start="20261208163000 +0000" stop="20261208170000 +0000" channel="TVChile.cl@SD">
     <title>El especialista responde</title>
@@ -2369,9 +2337,6 @@
   <programme start="20261210220000 +0000" stop="20261211000000 +0000" channel="TVN.cl@SD">
     <title>¡Ahora caigo!</title>
   </programme>
-  <programme start="20261208153000 +0000" stop="20261208163000 +0000" channel="ViaX.cl@SD">
-    <title>Vivir para contarlo</title>
-  </programme>
   <programme start="20261208163000 +0000" stop="20261208180000 +0000" channel="ViaX.cl@SD">
     <title>Todo va a estar bien</title>
   </programme>
@@ -2485,6 +2450,9 @@
   </programme>
   <programme start="20261210210000 +0000" stop="20261210223000 +0000" channel="ViaX.cl@SD">
     <title>Todo va a estar bien</title>
+  </programme>
+  <programme start="20261210223000 +0000" stop="20261211000000 +0000" channel="ViaX.cl@SD">
+    <title>Cadena Nacional</title>
   </programme>
   <programme start="20261208153000 +0000" stop="20261208173000 +0000" channel="ZonaLatina.cl@SD">
     <title>Que te lo digo</title>
@@ -2602,6 +2570,9 @@
   </programme>
   <programme start="20261210213000 +0000" stop="20261210223000 +0000" channel="ZonaLatina.cl@SD">
     <title>Encantadas</title>
+  </programme>
+  <programme start="20261210223000 +0000" stop="20261211003000 +0000" channel="ZonaLatina.cl@SD">
+    <title>Que te lo digo</title>
   </programme>
   <programme start="20261208160000 +0000" stop="20261208180000 +0000" channel="24Horas.cl@SD">
     <title>24 horas al día</title>
@@ -3025,9 +2996,6 @@
   </programme>
   <programme start="20261210220000 +0000" stop="20261210230000 +0000" channel="13C.cl@SD">
     <title>El crucero</title>
-  </programme>
-  <programme start="20261208132400 +0000" stop="20261208161300 +0000" channel="StarChannel.cl@SD">
-    <title>Terremoto 8.5</title>
   </programme>
   <programme start="20261208161300 +0000" stop="20261208183300 +0000" channel="StarChannel.cl@SD">
     <title>La fotografía</title>
