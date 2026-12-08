@@ -1236,6 +1236,9 @@ SINGLETON_FOLDS: dict[str, str] = {
     "en español": "International",
     "spanish language": "International",
     "pakistani": "International",
+    # The BDIX source ships its Bangladeshi channels under a bare "Review"
+    # label; in the USA lists that left Biswa Bangla 24 alone on a rail row.
+    "review": "International",
     "au": "International",
     "australia": "International",
     "global tv": "News",

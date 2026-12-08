@@ -2,12 +2,13 @@
 
 These pin the two audit fixes of 2026-11-25, extended by the 2026-12-04 audit:
 
-* WGAL has three doors. Its syndication feed answered HTTP 504 for five hours
-  while the Local Now (Amagi) door of the same Hearst asset answered 200, so
-  the curated source carried both. The 2026-12-04 audit added the station's own
-  unsigned Uplynk live channel (taken from wgal.com/nowcast) as the leading
-  door. The scraper must treat all three as one channel with backups - not
-  three channels in the NBC group - and the unsigned station feed must lead.
+* WGAL has two doors. Its syndication alias answered HTTP 504 on every probe
+  from 2026-11-25 through 2026-12-08 (GitHub issues #149-#155) while the Local
+  Now (Amagi) door of the same Hearst asset answered 200, so the alias has been
+  removed and only the doors that play are carried. The 2026-12-04 audit added
+  the station's own unsigned Uplynk live channel (taken from wgal.com/nowcast)
+  as the leading door. The scraper must treat both as one channel with a backup
+  - not two channels in the NBC group - and the unsigned station feed must lead.
 * The A+E Crime 360 doors (LG, Vizio, Xumo, Pluto) are one channel. They all
   carry the same guide id in the curated source so the country split cannot
   scatter them across categories, and the Canadian network feed stays separate.
@@ -30,31 +31,28 @@ def read_source(relative: str) -> list:
 
 class LocalChannelsSourceTest(unittest.TestCase):
 
-    def test_wgal_has_three_distinct_servers(self):
+    def test_wgal_has_two_distinct_servers(self):
         channels = [c for c in read_source("playlists/sources/local-channels.m3u")
                     if "wgal" in c.name.lower()]
-        self.assertEqual(len(channels), 3, [c.name for c in channels])
-        self.assertEqual(len({c.url for c in channels}), 3)
-        # The station's own unsigned Uplynk channel, the signed syndication
-        # door, and the Local Now/Amagi door.
+        self.assertEqual(len(channels), 2, [c.name for c in channels])
+        self.assertEqual(len({c.url for c in channels}), 2)
+        # The station's own unsigned Uplynk channel and the Local Now/Amagi
+        # door. The retired signed syndication alias must not come back.
         hosts = " ".join(c.url for c in channels)
         self.assertIn("content.uplynk.com/channel/", hosts)
-        self.assertIn("cloudfront.net", hosts)
         self.assertIn("localnow.api.cms.amdvids.com", hosts)
+        self.assertNotIn("wgalLive-v2", hosts)
 
-    def test_wgal_doors_become_one_channel_with_two_backups(self):
+    def test_wgal_doors_become_one_channel_with_one_backup(self):
         channels = [c for c in read_source("playlists/sources/local-channels.m3u")
                     if "wgal" in c.name.lower()]
         primary, backups = categorize.split_primary_backups(channels)
         self.assertEqual(len(primary), 1)
-        self.assertEqual(len(backups), 2)
+        self.assertEqual(len(backups), 1)
         self.assertEqual(primary[0].attrs["group-title"], "NBC")
-        # The unsigned station feed leads; the signed syndication door and the
-        # Local Now loop sit behind it, best first.
+        # The unsigned station feed leads; the Local Now loop sits behind it.
         self.assertIn("content.uplynk.com/channel/", primary[0].url)
-        self.assertTrue(backups[0].url.startswith(
-            "https://d2b9k7mmyhvjw4.cloudfront.net/v1/master/7b67fbda7ab859400a821e9aa0deda20ab7ca3d2/"))
-        self.assertIn("localnow.api.cms.amdvids.com", backups[1].url)
+        self.assertIn("localnow.api.cms.amdvids.com", backups[0].url)
         self.assertTrue(all(c.attrs["group-title"] == "NBC Backups" for c in backups))
         # Every backup inherits the primary's guide id, so the schedule survives
         # the hop in a player.

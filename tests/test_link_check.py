@@ -30,12 +30,21 @@ REDIRECTED_MASTER = "#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=2000000\nvariant.m3u8?
 REDIRECTED_MEDIA = "#EXTM3U\n#EXT-X-TARGETDURATION:4\n#EXTINF:4.0,\nsegment.ts?token=abc\n"
 MEDIA_PLAYLIST_LIMITED = "#EXTM3U\n#EXT-X-TARGETDURATION:4\n#EXTINF:4.0,\nratelimited.ts\n"
 MASTER_BUSY_VARIANT = "#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=4000000\nbusy.m3u8\n"
+# A provider that mints a playback token into the variant URI: the first master
+# hands out a token that is already refused, the next one hands out a good one.
+MASTER_TOKEN = "#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=2000000\ntokenvariant.m3u8?pbs={token}\n"
+MASTER_FIXED_REFUSAL = "#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=2000000\nalways403.m3u8\n"
 MPD = ('<?xml version="1.0"?>\n<MPD xmlns="urn:mpeg:dash:schema:mpd:2011">'
        '<Period><AdaptationSet><Representation id="1" bandwidth="1000000"/></AdaptationSet></Period></MPD>')
 EMPTY_MPD = '<MPD xmlns="urn:mpeg:dash:schema:mpd:2011"><Period></Period></MPD>'
 
 
 class Handler(BaseHTTPRequestHandler):
+    # How many times each master route has been fetched; the token guard must
+    # ask for the master a second time before it records a failure.
+    token_master_fetches = 0
+    fixed_refusal_fetches = 0
+
     def log_message(self, *args):
         pass
 
@@ -107,6 +116,19 @@ class Handler(BaseHTTPRequestHandler):
             self._send(200, MASTER_BUSY_VARIANT.encode())
         elif path == "/busy.m3u8":
             self._send(503, b"busy", "text/plain")
+        elif path == "/tokenmaster.m3u8":
+            Handler.token_master_fetches += 1
+            token = "stale" if Handler.token_master_fetches == 1 else "fresh"
+            self._send(200, MASTER_TOKEN.format(token=token).encode())
+        elif path == "/tokenvariant.m3u8?pbs=fresh":
+            self._send(200, MEDIA_PLAYLIST.encode())
+        elif path == "/tokenvariant.m3u8?pbs=stale":
+            self._send(403, b"stale playback token", "text/plain")
+        elif path == "/fixedrefusal.m3u8":
+            Handler.fixed_refusal_fetches += 1
+            self._send(200, MASTER_FIXED_REFUSAL.encode())
+        elif path == "/always403.m3u8":
+            self._send(403, b"denied", "text/plain")
         elif path == "/gz.m3u8":
             body = gzip.compress(MEDIA_PLAYLIST.encode())
             self._send(200, body)
@@ -205,6 +227,38 @@ class LinkCheckTest(unittest.TestCase):
     def test_master_with_dead_variant_is_offline(self):
         result = self.check(f"{self.base}/deadvariant.m3u8")
         self.assertEqual(result["status"], "offline")
+
+    def test_refused_variant_is_reprobed_against_a_fresh_master(self):
+        # 2026-12-06: one "variant HTTP 403", recorded against a WGAL variant URI
+        # that carried no playback token, quarantined a live station for a week
+        # and handed the channel back to a dead door (issues #149-#155). A token
+        # in the variant URI belongs to one request, so the failure is re-probed
+        # once against a freshly fetched master before any verdict is written.
+        Handler.token_master_fetches = 0
+        url = f"{self.base}/tokenmaster.m3u8"
+        result = self.check(url)
+        self.assertEqual(result["status"], "working", result["reason"])
+        self.assertTrue(result["variant_retried"])
+        self.assertIn("pbs=fresh", result["variant"])
+        self.assertTrue(result["segment_ok"])
+        self.assertEqual(Handler.token_master_fetches, 2)
+        # ...and a recovered link never reaches the quarantine.
+        now = dt.datetime.now(dt.timezone.utc).isoformat()
+        link_check.update_quarantine(self.out, {"finished_utc": now}, {"removed": []},
+                                     7.0, {url: result})
+        path = self.out / "checks" / "quarantine.json"
+        entries = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+        self.assertEqual({}, entries.get("entries", {}))
+
+    def test_variant_refused_even_by_a_fresh_master_is_still_recorded(self):
+        # The guard is one retry, not a way to publish a dead feed: when the
+        # fresh master's variant is refused too, the verdict stands.
+        Handler.fixed_refusal_fetches = 0
+        result = self.check(f"{self.base}/fixedrefusal.m3u8")
+        self.assertEqual(result["status"], "offline")
+        self.assertEqual(result["reason"], "variant HTTP 403")
+        self.assertTrue(result["variant_retried"])
+        self.assertEqual(Handler.fixed_refusal_fetches, 2)
 
     def test_redirected_master_resolves_variants_against_the_final_url(self):
         # Resolving "variant.m3u8" against the redirector's own URL asked the

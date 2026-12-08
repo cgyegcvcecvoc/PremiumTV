@@ -367,6 +367,35 @@ def pick_variant(body_text: str, base_url: str) -> tuple[str, int]:
     return best_url, max(best_bandwidth, 0)
 
 
+def reprobe_variant(master_url: str, headers: dict, timeout: float,
+                    result: dict) -> tuple[dict | None, int]:
+    """Retry a failed variant sub-request against a freshly fetched master.
+
+    A variant URI can carry a short-lived playback token (Uplynk's ``?pbs=``)
+    or name the CDN host the provider picked for that one request, so a refusal
+    of that sub-request says nothing about the channel: the master answered, and
+    a player would simply fetch it again and follow the variant it is handed
+    then.  On 2026-12-06 one such 403 was recorded against a WGAL variant that
+    carried no token at all, and the resulting quarantine entry kept a live
+    station out of the published playlists for a week (GitHub issues #149-#155).
+
+    Returns the retried response (or ``None`` when the fresh master advertised
+    no variant) and the bandwidth that variant was chosen by.
+    """
+    fresh = fetch(master_url, headers, timeout)
+    if not fresh["ok"]:
+        return None, 0
+    text = fresh["body"].decode("utf-8", "ignore")
+    if not HLS_MASTER_RE.search(text):
+        return None, 0
+    variant, bandwidth = pick_variant(text, fresh.get("url") or master_url)
+    if not variant:
+        return None, 0
+    result["variant"] = variant
+    result["variant_retried"] = True
+    return fetch(variant, headers, timeout), bandwidth
+
+
 def first_segment(body_text: str, base_url: str) -> str:
     """Newest media segment of an HLS media playlist.
 
@@ -446,6 +475,7 @@ def verify_link(channel: scraper.Channel, timeout: float, retries: int, deep: bo
         "bytes": 0,
         "kind": "",
         "variant": "",
+        "variant_retried": False,
         "segment_ok": None,
         "elapsed": 0.0,
     }
@@ -519,11 +549,22 @@ def verify_link(channel: scraper.Channel, timeout: float, retries: int, deep: bo
                     result["variant"] = variant
                     variant_response = fetch(variant, headers, timeout)
                     if not variant_response["ok"]:
-                        result.update(
-                            status=sub_request_status(variant_response["status"],
-                                                      variant_response["error"]),
-                            reason=f"variant HTTP {variant_response['status'] or variant_response['error']}")
-                        return result
+                        # The variant may carry a token this request outlived, or
+                        # name a CDN host chosen for it. Re-probe once against a
+                        # fresh master before a quarantine entry or deep-check
+                        # verdict can be written (see reprobe_variant).
+                        retried, retried_bandwidth = reprobe_variant(url, headers, timeout, result)
+                        if retried is not None and retried["ok"]:
+                            variant_response = retried
+                            bandwidth = retried_bandwidth or bandwidth
+                        else:
+                            if retried is not None:
+                                variant_response = retried
+                            result.update(
+                                status=sub_request_status(variant_response["status"],
+                                                          variant_response["error"]),
+                                reason=f"variant HTTP {variant_response['status'] or variant_response['error']}")
+                            return result
                     text = variant_response["body"].decode("utf-8", "ignore")
                     base_url = variant_response.get("url") or variant
                     result["kind"] = f"hls-variant ({bandwidth // 1000} kbps)"

@@ -572,6 +572,22 @@ class SingletonCategoryTest(unittest.TestCase):
         notice.attrs["tvg-notice"] = "app-update"
         self.assertEqual([], categorize.fold_singleton_groups([curated, other, notice]))
 
+    def test_a_lone_review_label_and_its_spare_file_onto_international(self):
+        # The BDIX source labels its Bangladeshi channels "Review". In the USA
+        # lists only Biswa Bangla 24 survives, so the label held one channel and
+        # its spare held one link - two rail rows for one station.
+        lone = channel("Biswa Bangla 24", "Review")
+        spare = channel("Biswa Bangla 24 (Backup 1)", "Review Backups")
+        shelves = [channel("Channel 24", "International"),
+                   channel("ATN Bangla", "International"),
+                   channel("Channel 24 (Backup 1)", "International Backups"),
+                   channel("ATN Bangla (Backup 1)", "International Backups")]
+        moved = categorize.fold_singleton_groups([lone, spare] + shelves)
+        self.assertEqual([("Review", "International"),
+                          ("Review Backups", "International Backups")], moved)
+        self.assertEqual(lone.attrs["group-title"], "International")
+        self.assertEqual(spare.attrs["group-title"], "International Backups")
+
     def test_an_unfiled_one_off_stays_put(self):
         unknown = channel("Mystery Box", "A Label Nobody Filed")
         self.assertEqual([], categorize.fold_singleton_groups([unknown]))
