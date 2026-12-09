@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generated_utc": "2026-12-08T05:59:04Z",
+  "generated_utc": "2026-12-08T22:40:21Z",
   "playlist": "playlists/PremiumTV.m3u",
-  "scrape_run_id": "20261208T055039Z-3027",
+  "scrape_run_id": "20261208T222954Z-3058",
   "health_check_completed": true,
   "exact_url_evidence_available": true,
   "policy": {
@@ -13,17 +13,17 @@
     "minimum_origin_families": 2,
     "duplicate_urls_count_once": true
   },
-  "fixture_count": 1,
+  "fixture_count": 7,
   "compliant_count": 0,
-  "deficit_count": 1,
+  "deficit_count": 7,
   "fixtures": [
     {
       "sport": "Soccer",
-      "league": "English Premier League",
-      "home": "Tottenham",
-      "away": "Arsenal",
-      "title": "Tottenham vs. Arsenal",
-      "key": "soccer|arsenal|tottenham",
+      "league": "UCL",
+      "home": "Aston Villa",
+      "away": "PSG",
+      "title": "Aston Villa vs. PSG",
+      "key": "soccer|astonvilla|psg",
       "feed_count": 1,
       "confirmed_feed_count": 1,
       "confirmed_primary_count": 1,
@@ -31,10 +31,10 @@
       "primary_ready": false,
       "backup_ready": false,
       "origin_families": [
-        "adabmedia.com"
+        "ryzn.pro"
       ],
       "providers": [
-        "FAWA"
+        "FUTBOLX"
       ],
       "ingest_sources": [
         "doms9",
@@ -48,11 +48,300 @@
       ],
       "feeds": [
         {
-          "fingerprint": "7ecd52bd227d",
+          "fingerprint": "96acda1b9690",
           "role": "primary",
           "status": "reachable",
-          "provider": "FAWA",
-          "origin_family": "adabmedia.com",
+          "provider": "FUTBOLX",
+          "origin_family": "ryzn.pro",
+          "ingest_sources": [
+            "doms9",
+            "doms9-events"
+          ]
+        }
+      ]
+    },
+    {
+      "sport": "Soccer",
+      "league": "UCL",
+      "home": "Barcelona",
+      "away": "Man City",
+      "title": "Barcelona vs. Man City",
+      "key": "soccer|barcelona|mancity",
+      "feed_count": 4,
+      "confirmed_feed_count": 4,
+      "confirmed_primary_count": 2,
+      "confirmed_backup_count": 2,
+      "primary_ready": true,
+      "backup_ready": true,
+      "origin_families": [
+        "ryzn.pro"
+      ],
+      "providers": [
+        "FUTBOLX"
+      ],
+      "ingest_sources": [
+        "doms9",
+        "doms9-events"
+      ],
+      "policy_met": false,
+      "deficits": [
+        "needs 1 more independent origin family/families"
+      ],
+      "feeds": [
+        {
+          "fingerprint": "bece817e7b5b",
+          "role": "primary",
+          "status": "reachable",
+          "provider": "FUTBOLX",
+          "origin_family": "ryzn.pro",
+          "ingest_sources": [
+            "doms9",
+            "doms9-events"
+          ]
+        },
+        {
+          "fingerprint": "b1dfda75d3c1",
+          "role": "primary",
+          "status": "reachable",
+          "provider": "FUTBOLX",
+          "origin_family": "ryzn.pro",
+          "ingest_sources": [
+            "doms9",
+            "doms9-events"
+          ]
+        },
+        {
+          "fingerprint": "c9903a363ce4",
+          "role": "backup",
+          "status": "reachable",
+          "provider": "FUTBOLX",
+          "origin_family": "ryzn.pro",
+          "ingest_sources": [
+            "doms9",
+            "doms9-events"
+          ]
+        },
+        {
+          "fingerprint": "61f47132ee5a",
+          "role": "backup",
+          "status": "reachable",
+          "provider": "FUTBOLX",
+          "origin_family": "ryzn.pro",
+          "ingest_sources": [
+            "doms9",
+            "doms9-events"
+          ]
+        }
+      ]
+    },
+    {
+      "sport": "Soccer",
+      "league": "UCL",
+      "home": "Bayern Munich",
+      "away": "Slavia Prague",
+      "title": "Bayern Munich vs. Slavia Prague",
+      "key": "soccer|bayernmunich|slaviaprague",
+      "feed_count": 1,
+      "confirmed_feed_count": 1,
+      "confirmed_primary_count": 1,
+      "confirmed_backup_count": 0,
+      "primary_ready": false,
+      "backup_ready": false,
+      "origin_families": [
+        "ryzn.pro"
+      ],
+      "providers": [
+        "FUTBOLX"
+      ],
+      "ingest_sources": [
+        "doms9",
+        "doms9-events"
+      ],
+      "policy_met": false,
+      "deficits": [
+        "needs 1 more confirmed primary feed(s)",
+        "needs 1 more confirmed dedicated backup feed(s)",
+        "needs 1 more independent origin family/families"
+      ],
+      "feeds": [
+        {
+          "fingerprint": "82548d5100f3",
+          "role": "primary",
+          "status": "reachable",
+          "provider": "FUTBOLX",
+          "origin_family": "ryzn.pro",
+          "ingest_sources": [
+            "doms9",
+            "doms9-events"
+          ]
+        }
+      ]
+    },
+    {
+      "sport": "Soccer",
+      "league": "UCL",
+      "home": "Man United",
+      "away": "RB Leipzig",
+      "title": "Man United vs. RB Leipzig",
+      "key": "soccer|manunited|rbleipzig",
+      "feed_count": 1,
+      "confirmed_feed_count": 1,
+      "confirmed_primary_count": 1,
+      "confirmed_backup_count": 0,
+      "primary_ready": false,
+      "backup_ready": false,
+      "origin_families": [
+        "ryzn.pro"
+      ],
+      "providers": [
+        "FUTBOLX"
+      ],
+      "ingest_sources": [
+        "doms9",
+        "doms9-events"
+      ],
+      "policy_met": false,
+      "deficits": [
+        "needs 1 more confirmed primary feed(s)",
+        "needs 1 more confirmed dedicated backup feed(s)",
+        "needs 1 more independent origin family/families"
+      ],
+      "feeds": [
+        {
+          "fingerprint": "10ca6c00065f",
+          "role": "primary",
+          "status": "reachable",
+          "provider": "FUTBOLX",
+          "origin_family": "ryzn.pro",
+          "ingest_sources": [
+            "doms9",
+            "doms9-events"
+          ]
+        }
+      ]
+    },
+    {
+      "sport": "Soccer",
+      "league": "UCL",
+      "home": "Napoli",
+      "away": "Club Brugge",
+      "title": "Napoli vs. Club Brugge",
+      "key": "soccer|clubbrugge|napoli",
+      "feed_count": 1,
+      "confirmed_feed_count": 1,
+      "confirmed_primary_count": 1,
+      "confirmed_backup_count": 0,
+      "primary_ready": false,
+      "backup_ready": false,
+      "origin_families": [
+        "futbol-tv.online"
+      ],
+      "providers": [
+        "FUTBOLX"
+      ],
+      "ingest_sources": [
+        "doms9",
+        "doms9-events"
+      ],
+      "policy_met": false,
+      "deficits": [
+        "needs 1 more confirmed primary feed(s)",
+        "needs 1 more confirmed dedicated backup feed(s)",
+        "needs 1 more independent origin family/families"
+      ],
+      "feeds": [
+        {
+          "fingerprint": "d3ec3ad0503a",
+          "role": "primary",
+          "status": "reachable",
+          "provider": "FUTBOLX",
+          "origin_family": "futbol-tv.online",
+          "ingest_sources": [
+            "doms9",
+            "doms9-events"
+          ]
+        }
+      ]
+    },
+    {
+      "sport": "Soccer",
+      "league": "UCL",
+      "home": "Roma",
+      "away": "Sporting",
+      "title": "Roma vs. Sporting",
+      "key": "soccer|roma|sporting",
+      "feed_count": 1,
+      "confirmed_feed_count": 1,
+      "confirmed_primary_count": 1,
+      "confirmed_backup_count": 0,
+      "primary_ready": false,
+      "backup_ready": false,
+      "origin_families": [
+        "futbol-tv.online"
+      ],
+      "providers": [
+        "FUTBOLX"
+      ],
+      "ingest_sources": [
+        "doms9",
+        "doms9-events"
+      ],
+      "policy_met": false,
+      "deficits": [
+        "needs 1 more confirmed primary feed(s)",
+        "needs 1 more confirmed dedicated backup feed(s)",
+        "needs 1 more independent origin family/families"
+      ],
+      "feeds": [
+        {
+          "fingerprint": "934dd2f2219d",
+          "role": "primary",
+          "status": "reachable",
+          "provider": "FUTBOLX",
+          "origin_family": "futbol-tv.online",
+          "ingest_sources": [
+            "doms9",
+            "doms9-events"
+          ]
+        }
+      ]
+    },
+    {
+      "sport": "Soccer",
+      "league": "EFL",
+      "home": "West Ham",
+      "away": "Middlesbrough",
+      "title": "West Ham vs. Middlesbrough",
+      "key": "soccer|middlesbrough|westham",
+      "feed_count": 1,
+      "confirmed_feed_count": 1,
+      "confirmed_primary_count": 1,
+      "confirmed_backup_count": 0,
+      "primary_ready": false,
+      "backup_ready": false,
+      "origin_families": [
+        "futbol-tv.online"
+      ],
+      "providers": [
+        "FUTBOLX"
+      ],
+      "ingest_sources": [
+        "doms9",
+        "doms9-events"
+      ],
+      "policy_met": false,
+      "deficits": [
+        "needs 1 more confirmed primary feed(s)",
+        "needs 1 more confirmed dedicated backup feed(s)",
+        "needs 1 more independent origin family/families"
+      ],
+      "feeds": [
+        {
+          "fingerprint": "82645ace6321",
+          "role": "primary",
+          "status": "reachable",
+          "provider": "FUTBOLX",
+          "origin_family": "futbol-tv.online",
           "ingest_sources": [
             "doms9",
             "doms9-events"
