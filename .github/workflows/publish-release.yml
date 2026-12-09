@@ -73,12 +73,12 @@ jobs:
       # to 1.1.15, so it would have tagged v1.1.15 at the commit whose APK did not
       # compile. VERSION, its notes and the tag target must all come from one tree.
       - name: Check out the commit that changed VERSION
-        uses: actions/checkout@v7
+        uses: actions/checkout@v5
         with:
           ref: ${{ github.sha }}
 
       - name: Set up Python 3.12
-        uses: actions/setup-python@v7
+        uses: actions/setup-python@v6
         with:
           python-version: "3.12"
 

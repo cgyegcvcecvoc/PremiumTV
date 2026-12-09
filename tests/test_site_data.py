@@ -428,18 +428,17 @@ class BuildSiteDataTest(unittest.TestCase):
         permissions = workflow.split("permissions:", 1)[1].split("concurrency:", 1)[0]
         for scope in ("contents: read", "pages: write", "id-token: write", "actions: read"):
             self.assertIn(scope, permissions)
-        # The Pages deploy action has failed right after upload when its new
-        # artifact service returned an empty list (seen with v4). Keep one
-        # official attempt, then a REST fallback that creates the deployment
-        # from the artifact ID, bypassing that lookup. The fallback is the
-        # retry path.
+        # The v4 deploy action has failed right after upload when its new
+        # artifact service returned an empty list. Keep one official attempt,
+        # then a REST fallback that creates the deployment from the artifact
+        # ID, bypassing that lookup. The fallback is the retry path.
         upload = workflow.index("uses: actions/upload-pages-artifact")
-        first = workflow.index("uses: actions/deploy-pages@v5", upload)
+        first = workflow.index("uses: actions/deploy-pages@v4", upload)
         fallback = workflow.index(
             "Retry the GitHub Pages deployment through the REST API", first)
         self.assertLess(upload, first)
         self.assertLess(first, fallback)
-        self.assertEqual(workflow.count("uses: actions/deploy-pages@v5"), 1)
+        self.assertEqual(workflow.count("uses: actions/deploy-pages@v4"), 1)
         self.assertNotIn("steps.deployment_retry", workflow)
         self.assertIn("pages/deployments", workflow)
         self.assertIn("ACTIONS_ID_TOKEN_REQUEST_URL", workflow)

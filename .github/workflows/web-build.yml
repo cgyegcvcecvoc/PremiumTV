@@ -52,15 +52,15 @@ jobs:
       run:
         working-directory: web
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v5
         with:
           ref: ${{ github.event.workflow_run.head_sha || github.sha }}
-      - uses: actions/setup-node@v7
+      - uses: actions/setup-node@v5
         with:
           node-version: "22"
           cache: npm
           cache-dependency-path: web/package-lock.json
-      - uses: actions/setup-python@v7
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
       - run: npm ci --no-audit --no-fund
@@ -96,7 +96,7 @@ jobs:
           PY
       - name: Verify the static export has no native installers or absolute asset paths
         run: python3 tools/verify_export.py
-      - uses: actions/upload-artifact@v7
+      - uses: actions/upload-artifact@v4
         if: success()
         with:
           name: premiumtv-web-static
@@ -105,7 +105,7 @@ jobs:
             !web/dist/**/*.gz
           if-no-files-found: error
           retention-days: 14
-      - uses: actions/upload-artifact@v7
+      - uses: actions/upload-artifact@v4
         if: failure()
         with:
           name: web-browser-failure-traces
