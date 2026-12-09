@@ -182,6 +182,14 @@ test("offline app shell and cached library reopen without a network", async ({
     });
     return;
   }
+  // The guide data (data/epg.json) is fetched after the library loads and is
+  // cached by that first request, not precached with the shell. Wait for it to
+  // arrive before cutting the network, or the offline relaunch races the
+  // prefetch, the guide tab finds no cached data, and the test fails for a
+  // state the app never promised.
+  await page.getByRole("tab", { name: "TV guide", exact: true }).click();
+  await expect(page.locator(".guide-channel").first()).toBeVisible();
+  await page.getByRole("tab", { name: "Channels", exact: true }).click();
   await context.setOffline(true);
   await page.reload({ waitUntil: "domcontentloaded" });
   await expect(page.locator(".category-card")).toHaveCount(groupCount);
