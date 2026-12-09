@@ -1,53 +1,312 @@
 {
   "schema": 1,
-  "generated_utc": "2026-12-08T18:10:46Z",
-  "entries": 1,
-  "fixtures": 1,
-  "non_fixture_entries": 0,
+  "generated_utc": "2026-12-09T20:44:56Z",
+  "entries": 12,
+  "fixtures": 7,
+  "non_fixture_entries": 2,
   "non_fixture_working": 0,
-  "non_fixture_dropped": 0,
-  "working_entries": 1,
-  "published_entries": 1,
-  "published_fixtures": 1,
-  "refused_fixtures": 0,
-  "dropped_entries": 0,
+  "non_fixture_dropped": 2,
+  "working_entries": 0,
+  "published_entries": 0,
+  "published_fixtures": 0,
+  "refused_fixtures": 7,
+  "dropped_entries": 12,
   "dropped_403": 0,
-  "dropped_404": 0,
-  "dropped_other": 0,
+  "dropped_404": 8,
+  "dropped_other": 4,
   "dropped_retired": 0,
   "status_counts": {
-    "working": 1
+    "offline": 8,
+    "unreachable": 4
   },
-  "refused": [],
+  "refused": [
+    {
+      "key": "soccer|middlesbrough|westham",
+      "title": "West Ham vs. Middlesbrough",
+      "sport": "Soccer",
+      "entries": 1
+    },
+    {
+      "key": "soccer|astonvilla|psg",
+      "title": "Aston Villa vs. PSG",
+      "sport": "Soccer",
+      "entries": 1
+    },
+    {
+      "key": "soccer|barcelona|mancity",
+      "title": "Barcelona vs. Man City",
+      "sport": "Soccer",
+      "entries": 4
+    },
+    {
+      "key": "soccer|bayernmunich|slaviaprague",
+      "title": "Bayern Munich vs. Slavia Prague",
+      "sport": "Soccer",
+      "entries": 1
+    },
+    {
+      "key": "soccer|manunited|rbleipzig",
+      "title": "Man United vs. RB Leipzig",
+      "sport": "Soccer",
+      "entries": 1
+    },
+    {
+      "key": "soccer|clubbrugge|napoli",
+      "title": "Napoli vs. Club Brugge",
+      "sport": "Soccer",
+      "entries": 1
+    },
+    {
+      "key": "soccer|roma|sporting",
+      "title": "Roma vs. Sporting",
+      "sport": "Soccer",
+      "entries": 1
+    }
+  ],
   "fixtures_detail": [
     {
-      "key": "soccer|arsenal|tottenham",
-      "title": "Tottenham vs. Arsenal",
+      "key": "soccer|middlesbrough|westham",
+      "title": "West Ham vs. Middlesbrough",
       "sport": "Soccer",
       "entries": 1,
-      "working": 1,
-      "refused": false,
+      "working": 0,
+      "refused": true,
       "feeds": [
         {
-          "name": "[English Premier League] Tottenham vs Arsenal 4 (FAWA)",
-          "url": "https://cp11.adabmedia.com/hls2/bein1.m3u8",
-          "sha256": "7ecd52bd227d108f7e9312a4edbf6205aecdab45110b1850092112c7f69b8cb6",
-          "status": "working",
-          "outcome": "working",
-          "http_status": 200,
-          "reason": "hls, segment ok (65536 bytes)",
-          "segment_ok": true,
-          "kind": "hls-media"
+          "name": "[EFL] West Ham vs Middlesbrough | Main Feed (FUTBOLX)",
+          "url": "https://gb.futbol-tv.online/whu/index.m3u8?token=%5Bredacted%5D&remote=no_check_ip",
+          "sha256": "82645ace6321c2d5c68c54575790946fc4e339c03fb4411e5c8a8d262bb9e92c",
+          "status": "unreachable",
+          "outcome": "dropped_other",
+          "http_status": 0,
+          "reason": "TimeoutError",
+          "segment_ok": null,
+          "kind": ""
+        }
+      ]
+    },
+    {
+      "key": "soccer|astonvilla|psg",
+      "title": "Aston Villa vs. PSG",
+      "sport": "Soccer",
+      "entries": 1,
+      "working": 0,
+      "refused": true,
+      "feeds": [
+        {
+          "name": "[UCL] Aston Villa vs PSG | Stream 2 (FUTBOLX)",
+          "url": "https://hej.futbolx.ryzn.pro/psg/index.m3u8?token=%5Bredacted%5D&remote=no_check_ip",
+          "sha256": "96acda1b969077f0ae82b09b7ce674800d3eece48f38c22872bb034a82a52cb5",
+          "status": "offline",
+          "outcome": "dropped_404",
+          "http_status": 404,
+          "reason": "HTTP 404",
+          "segment_ok": null,
+          "kind": ""
+        }
+      ]
+    },
+    {
+      "key": "soccer|barcelona|mancity",
+      "title": "Barcelona vs. Man City",
+      "sport": "Soccer",
+      "entries": 4,
+      "working": 0,
+      "refused": true,
+      "feeds": [
+        {
+          "name": "[UCL] Barcelona vs Man City | Main Feed (FUTBOLX)",
+          "url": "https://jk.futbolx.ryzn.pro/mci/index.m3u8?token=%5Bredacted%5D&remote=no_check_ip",
+          "sha256": "bece817e7b5b45cf6f00681c4e2d6af71606aa8a094ed037694bb095a9c6e7bb",
+          "status": "offline",
+          "outcome": "dropped_404",
+          "http_status": 404,
+          "reason": "HTTP 404",
+          "segment_ok": null,
+          "kind": ""
+        },
+        {
+          "name": "[UCL] Barcelona vs Man City | Stream 2 (FUTBOLX)",
+          "url": "https://jk.futbolx.ryzn.pro/bar/index.m3u8?token=%5Bredacted%5D&remote=no_check_ip",
+          "sha256": "b1dfda75d3c1118866b4a73dad732f1b97f361218952eac015475e4eba12f2af",
+          "status": "offline",
+          "outcome": "dropped_404",
+          "http_status": 404,
+          "reason": "HTTP 404",
+          "segment_ok": null,
+          "kind": ""
+        },
+        {
+          "name": "[UCL] Barcelona vs Man City | Stream 3 (FUTBOLX)",
+          "url": "https://jk.futbolx.ryzn.pro/ar/index.m3u8?token=%5Bredacted%5D&remote=no_check_ip",
+          "sha256": "c9903a363ce4a2376eb7159232be3771582e89ebd7bd96c49a72c8a505f7a311",
+          "status": "offline",
+          "outcome": "dropped_404",
+          "http_status": 404,
+          "reason": "HTTP 404",
+          "segment_ok": null,
+          "kind": ""
+        },
+        {
+          "name": "[UCL] Barcelona vs Man City | Stream 4 (FUTBOLX)",
+          "url": "https://jk.futbolx.ryzn.pro/fr/index.m3u8?token=%5Bredacted%5D&remote=no_check_ip",
+          "sha256": "61f47132ee5a9dfac046706c6cb1ccecc6da918c9d7473884f51424f51594ec6",
+          "status": "offline",
+          "outcome": "dropped_404",
+          "http_status": 404,
+          "reason": "HTTP 404",
+          "segment_ok": null,
+          "kind": ""
+        }
+      ]
+    },
+    {
+      "key": "soccer|bayernmunich|slaviaprague",
+      "title": "Bayern Munich vs. Slavia Prague",
+      "sport": "Soccer",
+      "entries": 1,
+      "working": 0,
+      "refused": true,
+      "feeds": [
+        {
+          "name": "[UCL] Bayern Munich vs Slavia Prague | Main Feed (FUTBOLX)",
+          "url": "https://hej.futbolx.ryzn.pro/bay/index.m3u8?token=%5Bredacted%5D&remote=no_check_ip",
+          "sha256": "82548d5100f38a5c19c3ab0369536f9ad55275bc1e8e4748051b7e19bda92288",
+          "status": "offline",
+          "outcome": "dropped_404",
+          "http_status": 404,
+          "reason": "HTTP 404",
+          "segment_ok": null,
+          "kind": ""
+        }
+      ]
+    },
+    {
+      "key": "soccer|manunited|rbleipzig",
+      "title": "Man United vs. RB Leipzig",
+      "sport": "Soccer",
+      "entries": 1,
+      "working": 0,
+      "refused": true,
+      "feeds": [
+        {
+          "name": "[UCL] Man United vs RB Leipzig | Main Feed (FUTBOLX)",
+          "url": "https://hej.futbolx.ryzn.pro/mun/index.m3u8?token=%5Bredacted%5D&remote=no_check_ip",
+          "sha256": "10ca6c00065ff1131e3125e26731d95ed98982381cd6b0333f842a42c0e71d9d",
+          "status": "offline",
+          "outcome": "dropped_404",
+          "http_status": 404,
+          "reason": "HTTP 404",
+          "segment_ok": null,
+          "kind": ""
+        }
+      ]
+    },
+    {
+      "key": "soccer|clubbrugge|napoli",
+      "title": "Napoli vs. Club Brugge",
+      "sport": "Soccer",
+      "entries": 1,
+      "working": 0,
+      "refused": true,
+      "feeds": [
+        {
+          "name": "[UCL] Napoli vs Club Brugge | Main Feed (FUTBOLX)",
+          "url": "https://gb.futbol-tv.online/napo/index.m3u8?token=%5Bredacted%5D&remote=no_check_ip",
+          "sha256": "d3ec3ad0503aef2f349e2b9af41170c10ad1f6bce790cd2cd212f1e53dd2bcdd",
+          "status": "unreachable",
+          "outcome": "dropped_other",
+          "http_status": 0,
+          "reason": "TimeoutError",
+          "segment_ok": null,
+          "kind": ""
+        }
+      ]
+    },
+    {
+      "key": "soccer|roma|sporting",
+      "title": "Roma vs. Sporting",
+      "sport": "Soccer",
+      "entries": 1,
+      "working": 0,
+      "refused": true,
+      "feeds": [
+        {
+          "name": "[UCL] Roma vs Sporting | Main Feed (FUTBOLX)",
+          "url": "https://gb.futbol-tv.online/roma/index.m3u8?token=%5Bredacted%5D&remote=no_check_ip",
+          "sha256": "934dd2f2219d6c6cf56d97088fcdec308b97dc4097a857c3386435284571e0e6",
+          "status": "unreachable",
+          "outcome": "dropped_other",
+          "http_status": 0,
+          "reason": "TimeoutError",
+          "segment_ok": null,
+          "kind": ""
         }
       ]
     }
   ],
-  "singleton_feeds": [],
-  "dropped_event_url_sha256": [],
+  "singleton_feeds": [
+    {
+      "name": "[UCL] Ucl Golazo Show | Main Feed (FUTBOLX)",
+      "url": "https://gb.futbol-tv.online/gol/index.m3u8?token=%5Bredacted%5D&remote=no_check_ip",
+      "sha256": "653da8edb7fda30392eb460a63f489ad3c08c459fac60b2f7436f1ea7ea8c5e5",
+      "status": "unreachable",
+      "outcome": "dropped_other",
+      "http_status": 0,
+      "reason": "TimeoutError",
+      "segment_ok": null,
+      "kind": ""
+    },
+    {
+      "name": "[UEFA Champions League] UEFA Champions League Simulcast (FAWA)",
+      "url": "http://193.47.62.41/hls/XGUUUUAAAQQQ.m3u8",
+      "sha256": "3d38ccb092f0d25cb61447595f5c1c93697ecbe8cb2d9f81febfc716a980c6d7",
+      "status": "offline",
+      "outcome": "dropped_404",
+      "http_status": 404,
+      "reason": "HTTP 404",
+      "segment_ok": null,
+      "kind": ""
+    }
+  ],
+  "dropped_event_url_sha256": [
+    "10ca6c00065ff1131e3125e26731d95ed98982381cd6b0333f842a42c0e71d9d",
+    "3d38ccb092f0d25cb61447595f5c1c93697ecbe8cb2d9f81febfc716a980c6d7",
+    "61f47132ee5a9dfac046706c6cb1ccecc6da918c9d7473884f51424f51594ec6",
+    "653da8edb7fda30392eb460a63f489ad3c08c459fac60b2f7436f1ea7ea8c5e5",
+    "82548d5100f38a5c19c3ab0369536f9ad55275bc1e8e4748051b7e19bda92288",
+    "82645ace6321c2d5c68c54575790946fc4e339c03fb4411e5c8a8d262bb9e92c",
+    "934dd2f2219d6c6cf56d97088fcdec308b97dc4097a857c3386435284571e0e6",
+    "96acda1b969077f0ae82b09b7ce674800d3eece48f38c22872bb034a82a52cb5",
+    "b1dfda75d3c1118866b4a73dad732f1b97f361218952eac015475e4eba12f2af",
+    "bece817e7b5b45cf6f00681c4e2d6af71606aa8a094ed037694bb095a9c6e7bb",
+    "c9903a363ce4a2376eb7159232be3771582e89ebd7bd96c49a72c8a505f7a311",
+    "d3ec3ad0503aef2f349e2b9af41170c10ad1f6bce790cd2cd212f1e53dd2bcdd"
+  ],
   "retired_event_url_sha256": [],
-  "newly_retired_event_url_sha256": [],
-  "playlist_entries": 19268,
+  "newly_retired_event_url_sha256": [
+    "10ca6c00065ff1131e3125e26731d95ed98982381cd6b0333f842a42c0e71d9d",
+    "3d38ccb092f0d25cb61447595f5c1c93697ecbe8cb2d9f81febfc716a980c6d7",
+    "61f47132ee5a9dfac046706c6cb1ccecc6da918c9d7473884f51424f51594ec6",
+    "82548d5100f38a5c19c3ab0369536f9ad55275bc1e8e4748051b7e19bda92288",
+    "96acda1b969077f0ae82b09b7ce674800d3eece48f38c22872bb034a82a52cb5",
+    "b1dfda75d3c1118866b4a73dad732f1b97f361218952eac015475e4eba12f2af",
+    "bece817e7b5b45cf6f00681c4e2d6af71606aa8a094ed037694bb095a9c6e7bb",
+    "c9903a363ce4a2376eb7159232be3771582e89ebd7bd96c49a72c8a505f7a311"
+  ],
+  "playlist_entries": 18979,
   "playlist": "playlists/PremiumTV.m3u",
-  "applied": false,
-  "derived": []
+  "applied": true,
+  "derived": [
+    {
+      "file": "playlists/countries/USA.m3u",
+      "removed": 12,
+      "entries": 4217
+    },
+    {
+      "file": "playlists/live/USA.m3u",
+      "removed": 12,
+      "entries": 4217
+    }
+  ]
 }
