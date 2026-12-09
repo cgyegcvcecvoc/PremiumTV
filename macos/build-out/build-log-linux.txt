@@ -1,4 +1,4 @@
-  • electron-builder  version=26.18.1 os=7.0.0-1020-azure
+  • electron-builder  version=26.18.1 os=7.0.0-1018-aws
   • loaded configuration  file=/home/runner/work/PremiumTV/PremiumTV/macos/app/electron-builder.yml
   • executing @electron/rebuild  electronVersion=45.6.1 arch=x64 buildFromSource=false workspaceRoot=/home/runner/work/PremiumTV/PremiumTV/macos/app projectDir=./ appDir=./
   • installing native dependencies  arch=x64
@@ -12,17 +12,17 @@
   • executing @electron/rebuild  electronVersion=45.6.1 arch=arm64 buildFromSource=false workspaceRoot=/home/runner/work/PremiumTV/PremiumTV/macos/app projectDir=./ appDir=./
   • installing native dependencies  arch=arm64
   • electron uses desktopName as app_id / WM_CLASS for window association. Without it desktop environments may not link running windows to this .desktop entry. Set desktopName in package.json and linux.syncDesktopName: true to fix.  reason=desktopName is not set in package.json docs=https://www.electron.build/linux#window-association-desktopname--syncdesktopname
-  • downloaded      label=fpm-1.17.0-ruby-3.4.3-linux-amd64.7z progress=100%
   • completed installing native dependencies
   • packaging       platform=linux arch=arm64 electron=45.6.1 appOutDir=dist/linux-arm64-unpacked
-  • downloaded      label=7zip-linux-x64.tar.gz progress=100%
   • downloaded      label=electron progress=100%
+  • downloaded      label=fpm-1.17.0-ruby-3.4.3-linux-amd64.7z progress=100%
+  • downloaded      label=7zip-linux-x64.tar.gz progress=100%
   • downloaded electron zip extracted successfully  output=/home/runner/work/PremiumTV/PremiumTV/macos/app/dist/linux-arm64-unpacked
   • searching for node modules  pm=npm searchDir=/home/runner/work/PremiumTV/PremiumTV/macos/app
   • building        target=deb arch=arm64 file=dist/PremiumTV-1.1.38-linux-arm64.deb
   • adding autoupdate files for: deb  resourceDir=dist/linux-arm64-unpacked/resources
   • electron uses desktopName as app_id / WM_CLASS for window association. Without it desktop environments may not link running windows to this .desktop entry. Set desktopName in package.json and linux.syncDesktopName: true to fix.  reason=desktopName is not set in package.json docs=https://www.electron.build/linux#window-association-desktopname--syncdesktopname
-  • electron-builder  version=26.18.1 os=7.0.0-1020-azure
+  • electron-builder  version=26.18.1 os=7.0.0-1018-aws
   • loaded configuration  file=/home/runner/work/PremiumTV/PremiumTV/macos/app/electron-builder.yml
   • executing @electron/rebuild  electronVersion=45.6.1 arch=x64 buildFromSource=false workspaceRoot=/home/runner/work/PremiumTV/PremiumTV/macos/app projectDir=./ appDir=./
   • installing native dependencies  arch=x64
@@ -32,7 +32,7 @@
   • downloaded electron zip extracted successfully  output=/home/runner/work/PremiumTV/PremiumTV/macos/app/dist/linux-unpacked
   • searching for node modules  pm=npm searchDir=/home/runner/work/PremiumTV/PremiumTV/macos/app
   • building        target=tar.xz arch=x64 file=dist/PremiumTV-1.1.38-linux-x64.tar.xz
-  • electron-builder  version=26.18.1 os=7.0.0-1020-azure
+  • electron-builder  version=26.18.1 os=7.0.0-1018-aws
   • loaded configuration  file=/home/runner/work/PremiumTV/PremiumTV/macos/app/electron-builder.yml
   • executing @electron/rebuild  electronVersion=45.6.1 arch=x64 buildFromSource=false workspaceRoot=/home/runner/work/PremiumTV/PremiumTV/macos/app projectDir=./ appDir=./
   • installing native dependencies  arch=x64
@@ -45,9 +45,9 @@
   • electron uses desktopName as app_id / WM_CLASS for window association. Without it desktop environments may not link running windows to this .desktop entry. Set desktopName in package.json and linux.syncDesktopName: true to fix.  reason=desktopName is not set in package.json docs=https://www.electron.build/linux#window-association-desktopname--syncdesktopname
   • executing @electron/rebuild  electronVersion=45.6.1 arch=arm64 buildFromSource=false workspaceRoot=/home/runner/work/PremiumTV/PremiumTV/macos/app projectDir=./ appDir=./
   • installing native dependencies  arch=arm64
+  • downloaded      label=appimage-12.0.1.7z progress=100%
   • completed installing native dependencies
   • packaging       platform=linux arch=arm64 electron=45.6.1 appOutDir=dist/linux-arm64-unpacked
-  • downloaded      label=appimage-12.0.1.7z progress=100%
   • downloaded      label=electron progress=100%
   • building embedded block map  file=dist/PremiumTV-1.1.38-linux-x86_64.AppImage
   • downloaded electron zip extracted successfully  output=/home/runner/work/PremiumTV/PremiumTV/macos/app/dist/linux-arm64-unpacked
@@ -55,63 +55,63 @@
   • building        target=AppImage arch=arm64 file=dist/PremiumTV-1.1.38-linux-arm64.AppImage
   • building embedded block map  file=dist/PremiumTV-1.1.38-linux-arm64.AppImage
 --- verify: dist/ ---
-total 570996
-drwxr-xr-x 4 runner runner      4096 Dec  9 22:02 .
-drwxr-xr-x 9 runner runner      4096 Dec  9 21:58 ..
--rwxr-xr-x 1 runner runner 139561504 Dec  9 22:02 PremiumTV-1.1.38-linux-arm64.AppImage
--rw-r--r-- 1 runner runner 103606636 Dec  9 21:59 PremiumTV-1.1.38-linux-arm64.deb
--rwxr-xr-x 1 runner runner 138390972 Dec  9 22:01 PremiumTV-1.1.38-linux-x64.AppImage
--rw-r--r-- 1 runner runner 108843080 Dec  9 21:59 PremiumTV-1.1.38-linux-x64.deb
--rw-r--r-- 1 runner runner  94261184 Dec  9 22:01 PremiumTV-1.1.38-linux-x64.tar.xz
--rw-r--r-- 1 runner runner      1676 Dec  9 22:02 builder-debug.yml
--rw-r--r-- 1 runner runner       397 Dec  9 22:02 latest-linux-arm64.yml
--rw-r--r-- 1 runner runner       399 Dec  9 22:02 latest-linux.yml
-drwxr-xr-x 4 runner runner      4096 Dec  9 22:01 linux-arm64-unpacked
-drwxr-xr-x 4 runner runner      4096 Dec  9 22:01 linux-unpacked
+total 570928
+drwxr-xr-x 4 runner runner      4096 Dec  9 22:18 .
+drwxr-xr-x 9 runner runner      4096 Dec  9 22:15 ..
+-rwxr-xr-x 1 runner runner 139520579 Dec  9 22:18 PremiumTV-1.1.38-linux-arm64.AppImage
+-rw-r--r-- 1 runner runner 103615584 Dec  9 22:16 PremiumTV-1.1.38-linux-arm64.deb
+-rwxr-xr-x 1 runner runner 138350058 Dec  9 22:18 PremiumTV-1.1.38-linux-x64.AppImage
+-rw-r--r-- 1 runner runner 108860516 Dec  9 22:16 PremiumTV-1.1.38-linux-x64.deb
+-rw-r--r-- 1 runner runner  94239056 Dec  9 22:18 PremiumTV-1.1.38-linux-x64.tar.xz
+-rw-r--r-- 1 runner runner      1676 Dec  9 22:18 builder-debug.yml
+-rw-r--r-- 1 runner runner       397 Dec  9 22:18 latest-linux-arm64.yml
+-rw-r--r-- 1 runner runner       399 Dec  9 22:18 latest-linux.yml
+drwxr-xr-x 4 runner runner      4096 Dec  9 22:18 linux-arm64-unpacked
+drwxr-xr-x 4 runner runner      4096 Dec  9 22:18 linux-unpacked
 --- verify: dist/linux-unpacked ---
 total 273128
-drwxr-xr-x 4 runner runner      4096 Dec  9 22:01 .
-drwxr-xr-x 4 runner runner      4096 Dec  9 22:02 ..
--rw-r--r-- 1 runner runner      1096 Dec  9 22:01 LICENSE.electron.txt
--rw-r--r-- 1 runner runner   5598206 Dec  9 22:01 LICENSES.chromium.html
--rwxr-xr-x 1 runner runner     15216 Dec  9 22:01 chrome-sandbox
--rw-r--r-- 1 runner runner    568371 Dec  9 22:01 chrome_100_percent.pak
--rw-r--r-- 1 runner runner    927795 Dec  9 22:01 chrome_200_percent.pak
--rwxr-xr-x 1 runner runner   1683256 Dec  9 22:01 chrome_crashpad_handler
--rw-r--r-- 1 runner runner  10824576 Dec  9 22:01 icudtl.dat
--rwxr-xr-x 1 runner runner   2794208 Dec  9 22:01 libffmpeg.so
--rwxr-xr-x 1 runner runner   4575096 Dec  9 22:01 libvk_swiftshader.so
--rwxr-xr-x 1 runner runner   2509488 Dec  9 22:01 libvulkan.so.1
-drwxr-xr-x 2 runner runner      4096 Dec  9 22:01 locales
--rwxr-xr-x 1 runner runner 235445576 Dec  9 22:01 premiumtv
-drwxr-xr-x 3 runner runner      4096 Dec  9 22:01 resources
--rw-r--r-- 1 runner runner  13573379 Dec  9 22:01 resources.pak
--rw-r--r-- 1 runner runner    374568 Dec  9 22:01 snapshot_blob.bin
--rw-r--r-- 1 runner runner    753600 Dec  9 22:01 v8_context_snapshot.bin
--rw-r--r-- 1 runner runner       107 Dec  9 22:01 vk_swiftshader_icd.json
+drwxr-xr-x 4 runner runner      4096 Dec  9 22:18 .
+drwxr-xr-x 4 runner runner      4096 Dec  9 22:18 ..
+-rw-r--r-- 1 runner runner      1096 Dec  9 22:18 LICENSE.electron.txt
+-rw-r--r-- 1 runner runner   5598206 Dec  9 22:18 LICENSES.chromium.html
+-rwxr-xr-x 1 runner runner     15216 Dec  9 22:18 chrome-sandbox
+-rw-r--r-- 1 runner runner    568371 Dec  9 22:18 chrome_100_percent.pak
+-rw-r--r-- 1 runner runner    927795 Dec  9 22:18 chrome_200_percent.pak
+-rwxr-xr-x 1 runner runner   1683256 Dec  9 22:18 chrome_crashpad_handler
+-rw-r--r-- 1 runner runner  10824576 Dec  9 22:18 icudtl.dat
+-rwxr-xr-x 1 runner runner   2794208 Dec  9 22:18 libffmpeg.so
+-rwxr-xr-x 1 runner runner   4575096 Dec  9 22:18 libvk_swiftshader.so
+-rwxr-xr-x 1 runner runner   2509488 Dec  9 22:18 libvulkan.so.1
+drwxr-xr-x 2 runner runner      4096 Dec  9 22:18 locales
+-rwxr-xr-x 1 runner runner 235445576 Dec  9 22:18 premiumtv
+drwxr-xr-x 3 runner runner      4096 Dec  9 22:18 resources
+-rw-r--r-- 1 runner runner  13573379 Dec  9 22:18 resources.pak
+-rw-r--r-- 1 runner runner    374568 Dec  9 22:18 snapshot_blob.bin
+-rw-r--r-- 1 runner runner    753600 Dec  9 22:18 v8_context_snapshot.bin
+-rw-r--r-- 1 runner runner       107 Dec  9 22:18 vk_swiftshader_icd.json
 --- verify: resources ---
 total 37268
-drwxr-xr-x 3 runner runner     4096 Dec  9 22:01 .
-drwxr-xr-x 4 runner runner     4096 Dec  9 22:01 ..
--rw-r--r-- 1 runner runner       93 Dec  9 22:01 app-update.yml
--rw-r--r-- 1 runner runner 38142145 Dec  9 22:01 app.asar
-drwxr-xr-x 2 runner runner     4096 Dec  9 22:01 bundle
+drwxr-xr-x 3 runner runner     4096 Dec  9 22:18 .
+drwxr-xr-x 4 runner runner     4096 Dec  9 22:18 ..
+-rw-r--r-- 1 runner runner       93 Dec  9 22:18 app-update.yml
+-rw-r--r-- 1 runner runner 38142145 Dec  9 22:18 app.asar
+drwxr-xr-x 2 runner runner     4096 Dec  9 22:18 bundle
 ok: dist/linux-unpacked/resources/bundle/channels.jsonl
 ok: dist/linux-unpacked/resources/bundle/meta.json
 ok: dist/linux-unpacked/resources/app.asar
 ok: executable dist/linux-unpacked/premiumtv
-ok: PremiumTV-1.1.38-linux-x64.AppImage (138390972 bytes)
-ok: PremiumTV-1.1.38-linux-arm64.AppImage (139561504 bytes)
-ok: PremiumTV-1.1.38-linux-x64.deb (108843080 bytes)
-ok: PremiumTV-1.1.38-linux-arm64.deb (103606636 bytes)
-ok: PremiumTV-1.1.38-linux-x64.tar.xz (94261184 bytes)
+ok: PremiumTV-1.1.38-linux-x64.AppImage (138350058 bytes)
+ok: PremiumTV-1.1.38-linux-arm64.AppImage (139520579 bytes)
+ok: PremiumTV-1.1.38-linux-x64.deb (108860516 bytes)
+ok: PremiumTV-1.1.38-linux-arm64.deb (103615584 bytes)
+ok: PremiumTV-1.1.38-linux-x64.tar.xz (94239056 bytes)
 ok: bundle meta 1.1.38 with 4217 channels
-[3883:1209/220210.331176:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
-[3883:1209/220210.356199:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
-[3883:1209/220210.362950:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
-[3883:1209/220210.366283:ERROR:dbus/object_proxy.cc:589] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: 
-[3883:1209/220210.366359:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
-[3883:1209/220210.373299:ERROR:dbus/object_proxy.cc:589] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: 
+[3656:1209/221857.533829:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[3656:1209/221901.823799:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[3656:1209/221901.830259:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[3656:1209/221901.832100:ERROR:dbus/object_proxy.cc:589] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: 
+[3656:1209/221901.832174:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[3656:1209/221901.838779:ERROR:dbus/object_proxy.cc:589] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: 
 PLAYER SMOKE: clicking the first channel card
 PLAYER SMOKE: player open for '30A Golf Kingdom (720p)', letting the stream machinery run
 PLAYER SMOKE: settled state {"hidden":false,"spinning":true,"errorShown":false,"errorText":"","readyState":0,"rendererAlive":true}; walking the side player
