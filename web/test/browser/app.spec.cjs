@@ -1,8 +1,31 @@
 "use strict";
+const fs = require("node:fs");
+const path = require("node:path");
+const vm = require("node:vm");
 const { test, expect } = require("@playwright/test");
 // The published channel lineup changes after each scrape. Compare the UI to
 // this build's actual group data instead of pinning a stale scrape's count.
 const groupCount = require("../../dist/data/groups.json").length;
+// The Live events tab shows what the shared model derives from this build's
+// playlist. A scrape can publish no fixture feeds at all (the 2026-12-09 run
+// dropped every matchup channel), and that is a valid state: the tab must then
+// explain the empty list instead of showing a blank grid. Compute the expected
+// state from the same bundle the page runs, so this suite tests the UI and not
+// whether today's feed happens to list a game.
+const liveSections = (() => {
+  const sandbox = {};
+  vm.runInNewContext(
+    fs.readFileSync(
+      path.join(__dirname, "..", "..", "dist", "shared", "live-events.js"),
+      "utf8",
+    ),
+    { window: sandbox },
+  );
+  return sandbox.PremiumLive.buildSections(
+    require("../../dist/data/channels.json"),
+    {},
+  );
+})();
 // This build's HLS channel, not a hard-coded one: the published lineup is
 // refreshed by scripts/scraper.py, and a channel that drops out of the feed
 // must not fail the browser suite. The 30A feeds are the published HLS
@@ -78,11 +101,19 @@ test("guide, timeline and honest live-event listings render", async ({
   await expect(page.locator(".timeline-row").first()).toBeVisible();
   await expect(page.locator(".timeline-program").first()).toBeVisible();
   await page.getByRole("tab", { name: "Live events", exact: true }).click();
-  await expect(page.locator(".event-card").first()).toBeVisible();
   await expect(page.locator("#view-live")).toContainText(
     "cannot reliably pre-check",
   );
-  await expect(page.locator(".event-status").first()).not.toHaveText("LIVE");
+  if (liveSections.length > 0) {
+    await expect(page.locator(".event-card").first()).toBeVisible();
+    await expect(page.locator(".event-status").first()).not.toHaveText("LIVE");
+  } else {
+    // No fixture feeds in this build: the tab must say so, not show a blank grid.
+    await expect(page.locator("#live-empty")).toBeVisible();
+    await expect(page.locator("#live-empty")).toContainText(
+      "No matchups in this lineup",
+    );
+  }
 });
 
 test("settings diagnostics, sleep timer, touch layout and install help", async ({
