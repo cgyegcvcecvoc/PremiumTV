@@ -353,4 +353,9 @@ jobs:
             git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0
             sleep 5
           done
-          exit 1
+          # The installers are already built, attached and smoke-tested here.
+          # A log that cannot be pushed (read-only token, a branch that keeps
+          # moving) must not turn a good build into a failed one. The Linux
+          # workflow already publishes its log best-effort this way.
+          echo "Could not publish the build log to ${GITHUB_REF_NAME}."
+          exit 0
