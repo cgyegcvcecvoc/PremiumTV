@@ -182,20 +182,32 @@ test("offline app shell and cached library reopen without a network", async ({
     });
     return;
   }
-  // The guide data (data/epg.json) is fetched after the library loads and is
-  // cached by that first request, not precached with the shell. Wait for it to
-  // arrive before cutting the network, or the offline relaunch races the
-  // prefetch, the guide tab finds no cached data, and the test fails for a
-  // state the app never promised.
+  // The guide data (data/epg.json) is not precached with the shell: it is cached
+  // by the prefetch that starts right after the library loads. On the very first
+  // load that prefetch can outrun the worker install, so it never enters the
+  // cache and the offline relaunch then races a request the worker cannot serve.
+  // Reload once online first, so this load is under the worker from its first
+  // request and the cached library is complete before the network is cut.
+  await page.reload({ waitUntil: "domcontentloaded" });
+  await expect(page.locator(".category-card")).toHaveCount(groupCount);
   await page.getByRole("tab", { name: "TV guide", exact: true }).click();
-  await expect(page.locator(".guide-channel").first()).toBeVisible();
+  // Listings depend on the published guide having a programme that runs from
+  // now; a stale guide is an honest empty state, not a failure of this test.
+  await expect(
+    page.locator(".guide-channel, #guide-empty").first(),
+  ).toBeVisible();
+  const hadGuideListings = (await page.locator(".guide-channel").count()) > 0;
   await page.getByRole("tab", { name: "Channels", exact: true }).click();
   await context.setOffline(true);
   await page.reload({ waitUntil: "domcontentloaded" });
   await expect(page.locator(".category-card")).toHaveCount(groupCount);
   await expect(page.locator("#offline-banner")).toBeVisible();
   await page.getByRole("tab", { name: "TV guide", exact: true }).click();
-  await expect(page.locator(".guide-channel").first()).toBeVisible();
+  if (hadGuideListings) {
+    await expect(page.locator(".guide-channel").first()).toBeVisible();
+  } else {
+    await expect(page.locator("#guide-empty")).toBeVisible();
+  }
   await context.setOffline(false);
 });
 
