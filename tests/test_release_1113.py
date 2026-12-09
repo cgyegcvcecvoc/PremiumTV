@@ -41,8 +41,8 @@ class Version1113Tests(unittest.TestCase):
     def test_ci_and_discovery_stay_locked(self):
         ci = text(ROOT / ".github/workflows/ci.yml")
         self.assertIn("sources.json", ci)
-        self.assertIn("actions/setup-node@v5", ci)
-        self.assertIn("actions/setup-node@v5", text(ROOT / ".github/workflows/pages.yml"))
-        self.assertIn("actions/setup-node@v5", text(ROOT / ".github/workflows/web-build.yml"))
+        self.assertIn("actions/setup-node@v7", ci)
+        self.assertIn("actions/setup-node@v7", text(ROOT / ".github/workflows/pages.yml"))
+        self.assertIn("actions/setup-node@v7", text(ROOT / ".github/workflows/web-build.yml"))
         config = json.loads(text(ROOT / "sources.json"))
         self.assertIn("cgyegcvcecvoc", config["discovery"]["github_search"]["exclude_owners"])
