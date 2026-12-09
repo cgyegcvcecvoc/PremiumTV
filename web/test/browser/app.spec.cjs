@@ -1,31 +1,8 @@
 "use strict";
-const fs = require("node:fs");
-const path = require("node:path");
-const vm = require("node:vm");
 const { test, expect } = require("@playwright/test");
 // The published channel lineup changes after each scrape. Compare the UI to
 // this build's actual group data instead of pinning a stale scrape's count.
 const groupCount = require("../../dist/data/groups.json").length;
-// The Live events tab shows what the shared model derives from this build's
-// playlist. A scrape can publish no fixture feeds at all (the 2026-12-09 run
-// dropped every matchup channel), and that is a valid state: the tab must then
-// explain the empty list instead of showing a blank grid. Compute the expected
-// state from the same bundle the page runs, so this suite tests the UI and not
-// whether today's feed happens to list a game.
-const liveSections = (() => {
-  const sandbox = {};
-  vm.runInNewContext(
-    fs.readFileSync(
-      path.join(__dirname, "..", "..", "dist", "shared", "live-events.js"),
-      "utf8",
-    ),
-    { window: sandbox },
-  );
-  return sandbox.PremiumLive.buildSections(
-    require("../../dist/data/channels.json"),
-    {},
-  );
-})();
 // This build's HLS channel, not a hard-coded one: the published lineup is
 // refreshed by scripts/scraper.py, and a channel that drops out of the feed
 // must not fail the browser suite. The 30A feeds are the published HLS
@@ -104,16 +81,50 @@ test("guide, timeline and honest live-event listings render", async ({
   await expect(page.locator("#view-live")).toContainText(
     "cannot reliably pre-check",
   );
-  if (liveSections.length > 0) {
-    await expect(page.locator(".event-card").first()).toBeVisible();
+  // The published playlist can list no matchup feeds at all (the 2026-12-09
+  // run dropped every one of them). Both outcomes are correct; a blank tab is
+  // not. The fixture test below always proves the card path itself.
+  await expect(page.locator(".event-card, #live-empty").first()).toBeVisible();
+  if ((await page.locator(".event-card").count()) > 0) {
     await expect(page.locator(".event-status").first()).not.toHaveText("LIVE");
   } else {
-    // No fixture feeds in this build: the tab must say so, not show a blank grid.
-    await expect(page.locator("#live-empty")).toBeVisible();
     await expect(page.locator("#live-empty")).toContainText(
       "No matchups in this lineup",
     );
   }
+});
+
+test.describe("live listings with a fixture", () => {
+  // The service worker answers data requests from its own cache, where a routed
+  // response cannot reach the page. Block it for this test only: the tab under
+  // test needs no cache, and the card path must not depend on today's scraped
+  // lineup having a game.
+  test.use({ serviceWorkers: "block" });
+  test("a matchup feed renders a card that is never called live", async ({
+    page,
+  }) => {
+    await page.route("**/data/channels.json*", async (route) => {
+      const channels = await (await route.fetch()).json();
+      channels.push({
+        id: "test/fixture",
+        name: "[Soccer] Test A vs. Test B | Main Feed",
+        url: "https://example.com/fixture/main.m3u8",
+        group: "Sports",
+        country: "US",
+        logo: "",
+        chno: "",
+      });
+      await route.fulfill({ json: channels });
+    });
+    await page.goto("/");
+    await expect(page.locator(".category-card").first()).toBeVisible();
+    await page.getByRole("tab", { name: "Live events", exact: true }).click();
+    await expect(page.locator(".event-card").first()).toBeVisible();
+    await expect(page.locator(".event-status").first()).toContainText(
+      "NOT PRE-CHECKED",
+    );
+    await expect(page.locator("#live-empty")).toBeHidden();
+  });
 });
 
 test("settings diagnostics, sleep timer, touch layout and install help", async ({
@@ -196,6 +207,9 @@ test("offline app shell and cached library reopen without a network", async ({
   await expect(
     page.locator(".guide-channel, #guide-empty").first(),
   ).toBeVisible();
+  // A visible notice means the guide failed to load, which must fail this test
+  // instead of looking like a stale but honest empty guide.
+  await expect(page.locator("#guide-notice")).toBeHidden();
   const hadGuideListings = (await page.locator(".guide-channel").count()) > 0;
   await page.getByRole("tab", { name: "Channels", exact: true }).click();
   await context.setOffline(true);
@@ -206,6 +220,7 @@ test("offline app shell and cached library reopen without a network", async ({
   if (hadGuideListings) {
     await expect(page.locator(".guide-channel").first()).toBeVisible();
   } else {
+    await expect(page.locator("#guide-notice")).toBeHidden();
     await expect(page.locator("#guide-empty")).toBeVisible();
   }
   await context.setOffline(false);
