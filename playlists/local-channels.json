@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generated_utc": "2026-12-08T20:27:45Z",
+  "generated_utc": "2026-12-09T23:34:02Z",
   "source": "playlists/live/USA.m3u",
   "reference": [
     "data/local-markets/us-tv-markets.csv",
@@ -277,6 +277,27 @@
           "backup_urls": [
             "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-fox11losangeleskttv-vizious/playlist.m3u8"
           ]
+        }
+      ]
+    },
+    {
+      "id": "USLCB",
+      "city": "Lucerne Valley",
+      "state": "CA",
+      "state_name": "California",
+      "latitude": 34.447,
+      "longitude": -116.9189,
+      "stations": [
+        {
+          "callsign": "KVVB",
+          "city": "Lucerne Valley",
+          "network": "",
+          "name": "Youtoo America KVVB-LD (1080p) [Not 24/7]",
+          "channel_id": "YoutooAmerica.us@KVVBLD",
+          "chno": "",
+          "logo": "https://i.imgur.com/IXC8PXf.png",
+          "url": "https://2-fss-2.streamhoster.com/pl_138/amlst:201950-1309230/playlist.m3u8",
+          "backup_urls": []
         }
       ]
     },
@@ -727,6 +748,17 @@
           ]
         },
         {
+          "callsign": "WPLG",
+          "city": "Miami",
+          "network": "",
+          "name": "WPLG 10.1 (720p)",
+          "channel_id": "WPLG101.us@HD",
+          "chno": "",
+          "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/WPLG_Local_10_%282014%2C_without_ABC_logo%29.svg/500px-WPLG_Local_10_%282014%2C_without_ABC_logo%29.svg.png",
+          "url": "https://pubads.g.doubleclick.net/ssai/event/tQD6w9OJQVOobcyV3Dammw/master.m3u8",
+          "backup_urls": []
+        },
+        {
           "callsign": "WTVJ",
           "city": "Miami",
           "network": "",
@@ -1130,17 +1162,6 @@
           "backup_urls": []
         },
         {
-          "callsign": "WLEX",
-          "city": "Lexington",
-          "network": "NBC",
-          "name": "NBC (East)",
-          "channel_id": "NBC.us@WLEX",
-          "chno": "",
-          "logo": "https://i.imgur.com/nxY84W5.png",
-          "url": "https://amg01438-amg01438c21-vizio-us-10907.playouts.now.amagi.tv/playlist.m3u8",
-          "backup_urls": []
-        },
-        {
           "callsign": "WTVQ",
           "city": "Lexington",
           "network": "ABC",
@@ -1170,6 +1191,30 @@
           "chno": "",
           "logo": "https://imgx.fubo.tv/station_logos/fox_c.png",
           "url": "https://amg00312-amg00312c33-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c33-amgplt0022/playlist.m3u8",
+          "backup_urls": []
+        },
+        {
+          "callsign": "WKMJ",
+          "city": "Louisville",
+          "network": "PBS",
+          "name": "PBS KET Louisville KY (WKMJ-TV) (720p)",
+          "channel_id": "WKMJDT1.us@SD",
+          "chno": "",
+          "logo": "",
+          "url": "https://2-fss-1.streamhoster.com/pl_134/amlst:200914-1282960/playlist.m3u8",
+          "backup_urls": [
+            "https://2-fss-1.streamhoster.com/pl_122/amlst:200914-2942150/playlist.m3u8"
+          ]
+        },
+        {
+          "callsign": "WKPC",
+          "city": "Louisville",
+          "network": "",
+          "name": "Kentucky Educational Television WKPC-TV (480p)",
+          "channel_id": "KentuckyEducationalTelevision.us@WKPCTV",
+          "chno": "",
+          "logo": "https://static.wikia.nocookie.net/tvstations/images/2/29/WKLE.png/revision/latest?cb=20210528010650",
+          "url": "https://2-fss-2.streamhoster.com/pl_132/amlst:200914-1315486/playlist.m3u8",
           "backup_urls": []
         }
       ]
@@ -2813,7 +2858,9 @@
           "chno": "",
           "logo": "https://i.imgur.com/pvXZ8DX.png",
           "url": "https://d3svnrf3rmq619.cloudfront.net/krgv-live/smil:krgv-live.smil/playlist.m3u8",
-          "backup_urls": []
+          "backup_urls": [
+            "https://d3svnrf3rmq619.cloudfront.net/krgv-live/smil:krgv-somos.smil/playlist.m3u8"
+          ]
         }
       ]
     },
@@ -3059,6 +3106,7 @@
       "markets": [
         "USBFL",
         "USLAX",
+        "USLCB",
         "USOAK",
         "USONT",
         "USRAL",
@@ -9629,7 +9677,7 @@
     {
       "prefix": "923",
       "state": "CA",
-      "market": "USSBT",
+      "market": "USLCB",
       "latitude": 34.473,
       "longitude": -117.004
     },
@@ -10175,6 +10223,15 @@
       "longitude": -118.2813
     },
     {
+      "city": "Lucerne Valley",
+      "state": "CA",
+      "state_name": "California",
+      "market": "USLCB",
+      "stations": 1,
+      "latitude": 34.447,
+      "longitude": -116.9189
+    },
+    {
       "city": "Oakland",
       "state": "CA",
       "state_name": "California",
@@ -10350,7 +10407,7 @@
       "state": "FL",
       "state_name": "Florida",
       "market": "USMIA",
-      "stations": 2,
+      "stations": 3,
       "latitude": 25.769,
       "longitude": -80.2586
     },
@@ -10476,7 +10533,7 @@
       "state": "KY",
       "state_name": "Kentucky",
       "market": "USLEX",
-      "stations": 3,
+      "stations": 2,
       "latitude": 38.0296,
       "longitude": -84.4849
     },
@@ -10485,7 +10542,7 @@
       "state": "KY",
       "state_name": "Kentucky",
       "market": "USLUI",
-      "stations": 1,
+      "stations": 3,
       "latitude": 38.2084,
       "longitude": -85.6963
     },
@@ -11156,6 +11213,6 @@
       "longitude": -87.9529
     }
   ],
-  "market_count": 116,
-  "station_count": 158
+  "market_count": 117,
+  "station_count": 161
 }
