@@ -2,13 +2,27 @@
 const { test, expect } = require("@playwright/test");
 // The published channel lineup changes after each scrape. Compare the UI to
 // this build's actual group data instead of pinning a stale scrape's count.
-const groupCount = require("../../dist/data/groups.json").length;
+const channels = require("../../dist/data/channels.json");
+const categories = require("../../dist/data/groups.json");
+const groupCount = categories.length;
+// The channel grid shows one page of results. src/app.js sets state.limit to
+// 60, so a category shows the smaller of its feed count and that page size.
+const PAGE_LIMIT = 60;
+const newsCount = Math.min(
+  PAGE_LIMIT,
+  channels.filter((channel) => channel.group === "News").length,
+);
+// Sort "A–Z" the way store.sortGroups does, so the first card is a fact about
+// this build's groups, not the name of one scrape's first category.
+const firstGroupAz = categories
+  .slice()
+  .sort((a, b) => a.name.localeCompare(b.name, undefined, { sensitivity: "base" }))[0]
+  .name.replace(/_/g, " ");
 // This build's HLS channel, not a hard-coded one: the published lineup is
 // refreshed by scripts/scraper.py, and a channel that drops out of the feed
 // must not fail the browser suite. The 30A feeds are the published HLS
 // fixture; fall back to any channel whose stream is a .m3u8.
 const hlsChannel = (() => {
-  const channels = require("../../dist/data/channels.json");
   const preferred = channels.find((c) => /^https:\/\/30a-tv\.com\//.test(c.url || ""));
   const fallback = channels.find((c) => /\.m3u8(\?|$)/.test(c.url || ""));
   const channel = preferred || fallback;
@@ -31,12 +45,13 @@ test("library, categories, search, sorting, favorites and history work", async (
   page,
 }) => {
   expect(groupCount).toBeGreaterThan(0);
+  expect(newsCount).toBeGreaterThan(0);
   const errors = [];
   page.on("pageerror", (error) => errors.push(error.message));
   await page.goto("/");
   await expect(page.locator(".category-card")).toHaveCount(groupCount);
   await page.locator('[data-category="News"]').click();
-  await expect(page.locator(".channel-card")).toHaveCount(60);
+  await expect(page.locator(".channel-card")).toHaveCount(newsCount);
   await page.locator(".favorite-button").first().click();
   await expect(page.locator(".favorite-button").first()).toHaveAttribute(
     "aria-pressed",
@@ -62,7 +77,7 @@ test("library, categories, search, sorting, favorites and history work", async (
   await expect(page.locator(".category-card")).toHaveCount(groupCount);
   await page.locator("#channel-sort").selectOption("az");
   await expect(page.locator(".category-card").first()).toContainText(
-    "A&E Networks",
+    firstGroupAz,
   );
   expect(errors).toEqual([]);
 });
