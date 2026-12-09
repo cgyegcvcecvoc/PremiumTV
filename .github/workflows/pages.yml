@@ -212,7 +212,7 @@ jobs:
         with:
           path: docs
 
-      # actions/deploy-pages@v4 resolves the uploaded artifact through the new
+      # The Pages deploy action resolves the uploaded artifact through the new
       # Actions artifact service. That lookup has intermittently returned an
       # empty list right after upload ("Fetching artifact metadata failed..."),
       # even though the github-pages artifact is attached to the run. Try the
