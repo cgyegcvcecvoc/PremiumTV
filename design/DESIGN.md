@@ -30,6 +30,19 @@ desktop (macOS/Linux) renderer both load that file:
    confirmed working, `--pt-offline` is dead/error. Do not reuse one for
    another to "make it pop".
 
+### Status vocabulary
+
+Every dot, pill and badge that reports a feed's state reads from this list —
+no bespoke reds, golds or greys in either sheet:
+
+| state | token |
+|---|---|
+| on air now | `--pt-live` (a glow may derive from it with `color-mix`) |
+| scheduled / upcoming | `--pt-blue` |
+| checking / needs attention | `--pt-gold`, or `--pt-gold-deep` as a fill |
+| idle, silent, unlisted | `--pt-text-muted`, or `--pt-surface-raised` as a fill |
+| halo around a live dot | `--pt-gold-glow` |
+
 ## Token reference
 
 | Token | Value | Use it for |
@@ -45,6 +58,7 @@ desktop (macOS/Linux) renderer both load that file:
 | `--pt-gold` | `#edc66d` | Brand accent: focus rings, active nav, primary buttons |
 | `--pt-gold-deep` | `#a97b16` | Dark gold for text on light gold |
 | `--pt-gold-soft` | `#332d21` | Tinted gold background (selected nav) |
+| `--pt-gold-glow` | `rgba(237, 198, 109, 0.16)` | Halo around a live status dot |
 | `--pt-paper` | `#f7efdc` | Warm paper accent (desktop playbill details) |
 | `--pt-blue` | `#4f8cff` | Info accent (search focus, links that are not gold) |
 | `--pt-live` | `#e2483c` | LIVE dot / on-air badge |

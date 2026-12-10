@@ -13,6 +13,7 @@ ROOT = Path(__file__).resolve().parents[1]
 TOKENS = [
     "bg", "nav", "surface", "surface-raised", "border",
     "text", "text-muted", "text-dim",
+    "gold", "gold-deep", "gold-soft", "gold-glow",
     "gold", "gold-deep", "gold-soft", "paper", "blue",
     "live", "ok", "offline",
     "radius-sm", "radius-md", "radius-lg",
