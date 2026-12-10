@@ -1,102 +1,81 @@
 {
   "schema": 1,
-  "generated_utc": "2026-12-09T20:44:56Z",
-  "entries": 12,
+  "generated_utc": "2026-12-10T22:30:08Z",
+  "entries": 10,
   "fixtures": 7,
-  "non_fixture_entries": 2,
-  "non_fixture_working": 0,
+  "non_fixture_entries": 3,
+  "non_fixture_working": 1,
   "non_fixture_dropped": 2,
-  "working_entries": 0,
-  "published_entries": 0,
+  "working_entries": 1,
+  "published_entries": 1,
   "published_fixtures": 0,
   "refused_fixtures": 7,
-  "dropped_entries": 12,
+  "dropped_entries": 9,
   "dropped_403": 0,
-  "dropped_404": 8,
-  "dropped_other": 4,
+  "dropped_404": 9,
+  "dropped_other": 0,
   "dropped_retired": 0,
   "status_counts": {
-    "offline": 8,
-    "unreachable": 4
+    "offline": 9,
+    "working": 1
   },
   "refused": [
     {
-      "key": "soccer|middlesbrough|westham",
-      "title": "West Ham vs. Middlesbrough",
+      "key": "cricket|indiaw|southafricaw",
+      "title": "South Africa W vs. India W",
+      "sport": "Cricket",
+      "entries": 1
+    },
+    {
+      "key": "soccer|petrojet|pyramids",
+      "title": "Petrojet vs. Pyramids",
       "sport": "Soccer",
       "entries": 1
     },
     {
-      "key": "soccer|astonvilla|psg",
-      "title": "Aston Villa vs. PSG",
+      "key": "handballehfeurowomen|hungaryw|spainw",
+      "title": "Hungary W vs. Spain W",
+      "sport": "Handball EHF Euro Women",
+      "entries": 1
+    },
+    {
+      "key": "soccer|chennaiyin|churchillbrothers",
+      "title": "Chennaiyin vs. Churchill Brothers",
       "sport": "Soccer",
       "entries": 1
     },
     {
-      "key": "soccer|barcelona|mancity",
-      "title": "Barcelona vs. Man City",
-      "sport": "Soccer",
-      "entries": 4
-    },
-    {
-      "key": "soccer|bayernmunich|slaviaprague",
-      "title": "Bayern Munich vs. Slavia Prague",
+      "key": "soccer|alfaisaly|alkhaleej",
+      "title": "Al Faisaly vs. Al Khaleej",
       "sport": "Soccer",
       "entries": 1
     },
     {
-      "key": "soccer|manunited|rbleipzig",
-      "title": "Man United vs. RB Leipzig",
+      "key": "soccer|csucraiova|kairatalmaty",
+      "title": "Kairat Almaty vs. Univ Craiova",
       "sport": "Soccer",
       "entries": 1
     },
     {
-      "key": "soccer|clubbrugge|napoli",
-      "title": "Napoli vs. Club Brugge",
-      "sport": "Soccer",
-      "entries": 1
-    },
-    {
-      "key": "soccer|roma|sporting",
-      "title": "Roma vs. Sporting",
-      "sport": "Soccer",
+      "key": "worldcupu17|franceu17|italyu17",
+      "title": "France U17 vs. Italy U17",
+      "sport": "World Cup U17",
       "entries": 1
     }
   ],
   "fixtures_detail": [
     {
-      "key": "soccer|middlesbrough|westham",
-      "title": "West Ham vs. Middlesbrough",
-      "sport": "Soccer",
+      "key": "cricket|indiaw|southafricaw",
+      "title": "South Africa W vs. India W",
+      "sport": "Cricket",
       "entries": 1,
       "working": 0,
       "refused": true,
       "feeds": [
         {
-          "name": "[EFL] West Ham vs Middlesbrough | Main Feed (FUTBOLX)",
-          "url": "https://gb.futbol-tv.online/whu/index.m3u8?token=%5Bredacted%5D&remote=no_check_ip",
-          "sha256": "82645ace6321c2d5c68c54575790946fc4e339c03fb4411e5c8a8d262bb9e92c",
-          "status": "unreachable",
-          "outcome": "dropped_other",
-          "http_status": 0,
-          "reason": "TimeoutError",
-          "segment_ok": null,
-          "kind": ""
-        }
-      ]
-    },
-    {
-      "key": "soccer|astonvilla|psg",
-      "title": "Aston Villa vs. PSG",
-      "sport": "Soccer",
-      "entries": 1,
-      "working": 0,
-      "refused": true,
-      "feeds": [
-        {
-          "name": "[UCL] Aston Villa vs PSG | Stream 2 (FUTBOLX)",
-          "url": "https://hej.futbolx.ryzn.pro/psg/index.m3u8?token=%5Bredacted%5D&remote=no_check_ip",
-          "sha256": "96acda1b969077f0ae82b09b7ce674800d3eece48f38c22872bb034a82a52cb5",
+          "name": "[Cricket] South Africa W vs India W (FAWA)",
+          "url": "http://193.47.62.41/hls/MUUUAA.m3u8",
+          "sha256": "0698ad6fb8019b5fe0b6f75a52c59c31fb6e38228076ecc262926dd08258337b",
           "status": "offline",
           "outcome": "dropped_404",
           "http_status": 404,
@@ -107,50 +86,17 @@
       ]
     },
     {
-      "key": "soccer|barcelona|mancity",
-      "title": "Barcelona vs. Man City",
+      "key": "soccer|petrojet|pyramids",
+      "title": "Petrojet vs. Pyramids",
       "sport": "Soccer",
-      "entries": 4,
+      "entries": 1,
       "working": 0,
       "refused": true,
       "feeds": [
         {
-          "name": "[UCL] Barcelona vs Man City | Main Feed (FUTBOLX)",
-          "url": "https://jk.futbolx.ryzn.pro/mci/index.m3u8?token=%5Bredacted%5D&remote=no_check_ip",
-          "sha256": "bece817e7b5b45cf6f00681c4e2d6af71606aa8a094ed037694bb095a9c6e7bb",
-          "status": "offline",
-          "outcome": "dropped_404",
-          "http_status": 404,
-          "reason": "HTTP 404",
-          "segment_ok": null,
-          "kind": ""
-        },
-        {
-          "name": "[UCL] Barcelona vs Man City | Stream 2 (FUTBOLX)",
-          "url": "https://jk.futbolx.ryzn.pro/bar/index.m3u8?token=%5Bredacted%5D&remote=no_check_ip",
-          "sha256": "b1dfda75d3c1118866b4a73dad732f1b97f361218952eac015475e4eba12f2af",
-          "status": "offline",
-          "outcome": "dropped_404",
-          "http_status": 404,
-          "reason": "HTTP 404",
-          "segment_ok": null,
-          "kind": ""
-        },
-        {
-          "name": "[UCL] Barcelona vs Man City | Stream 3 (FUTBOLX)",
-          "url": "https://jk.futbolx.ryzn.pro/ar/index.m3u8?token=%5Bredacted%5D&remote=no_check_ip",
-          "sha256": "c9903a363ce4a2376eb7159232be3771582e89ebd7bd96c49a72c8a505f7a311",
-          "status": "offline",
-          "outcome": "dropped_404",
-          "http_status": 404,
-          "reason": "HTTP 404",
-          "segment_ok": null,
-          "kind": ""
-        },
-        {
-          "name": "[UCL] Barcelona vs Man City | Stream 4 (FUTBOLX)",
-          "url": "https://jk.futbolx.ryzn.pro/fr/index.m3u8?token=%5Bredacted%5D&remote=no_check_ip",
-          "sha256": "61f47132ee5a9dfac046706c6cb1ccecc6da918c9d7473884f51424f51594ec6",
+          "name": "[Egypt Premier League] Petrojet vs Pyramids (FAWA)",
+          "url": "http://193.47.62.55/hls/IMMMA.m3u8",
+          "sha256": "ce92153cbf35f22301161f63cdd88f73f6e4ee0cb140ba2fd10e43905537b3ff",
           "status": "offline",
           "outcome": "dropped_404",
           "http_status": 404,
@@ -161,17 +107,17 @@
       ]
     },
     {
-      "key": "soccer|bayernmunich|slaviaprague",
-      "title": "Bayern Munich vs. Slavia Prague",
-      "sport": "Soccer",
+      "key": "handballehfeurowomen|hungaryw|spainw",
+      "title": "Hungary W vs. Spain W",
+      "sport": "Handball EHF Euro Women",
       "entries": 1,
       "working": 0,
       "refused": true,
       "feeds": [
         {
-          "name": "[UCL] Bayern Munich vs Slavia Prague | Main Feed (FUTBOLX)",
-          "url": "https://hej.futbolx.ryzn.pro/bay/index.m3u8?token=%5Bredacted%5D&remote=no_check_ip",
-          "sha256": "82548d5100f38a5c19c3ab0369536f9ad55275bc1e8e4748051b7e19bda92288",
+          "name": "[Handball EHF Euro Women] Hungary W vs Spain W (FAWA)",
+          "url": "http://193.47.62.55/hls/KKKIaaa.m3u8",
+          "sha256": "ecfce1941c40715552211f81dc624cb3449de2bbf09bbce55b15346cc14784ea",
           "status": "offline",
           "outcome": "dropped_404",
           "http_status": 404,
@@ -182,17 +128,17 @@
       ]
     },
     {
-      "key": "soccer|manunited|rbleipzig",
-      "title": "Man United vs. RB Leipzig",
+      "key": "soccer|chennaiyin|churchillbrothers",
+      "title": "Chennaiyin vs. Churchill Brothers",
       "sport": "Soccer",
       "entries": 1,
       "working": 0,
       "refused": true,
       "feeds": [
         {
-          "name": "[UCL] Man United vs RB Leipzig | Main Feed (FUTBOLX)",
-          "url": "https://hej.futbolx.ryzn.pro/mun/index.m3u8?token=%5Bredacted%5D&remote=no_check_ip",
-          "sha256": "10ca6c00065ff1131e3125e26731d95ed98982381cd6b0333f842a42c0e71d9d",
+          "name": "[India ISL League] Chennaiyin vs Churchill Brothers (FAWA)",
+          "url": "http://193.47.62.55/hls/KKKIa.m3u8",
+          "sha256": "aab39ae49e0c605fa90ffab3996aa9bc137ca22d635af934d2866add21f8c507",
           "status": "offline",
           "outcome": "dropped_404",
           "http_status": 404,
@@ -203,42 +149,63 @@
       ]
     },
     {
-      "key": "soccer|clubbrugge|napoli",
-      "title": "Napoli vs. Club Brugge",
+      "key": "soccer|alfaisaly|alkhaleej",
+      "title": "Al Faisaly vs. Al Khaleej",
       "sport": "Soccer",
       "entries": 1,
       "working": 0,
       "refused": true,
       "feeds": [
         {
-          "name": "[UCL] Napoli vs Club Brugge | Main Feed (FUTBOLX)",
-          "url": "https://gb.futbol-tv.online/napo/index.m3u8?token=%5Bredacted%5D&remote=no_check_ip",
-          "sha256": "d3ec3ad0503aef2f349e2b9af41170c10ad1f6bce790cd2cd212f1e53dd2bcdd",
-          "status": "unreachable",
-          "outcome": "dropped_other",
-          "http_status": 0,
-          "reason": "TimeoutError",
+          "name": "[Saudi Premier League] Al Faisaly vs Al Khaleej (FAWA)",
+          "url": "http://193.47.62.55/hls/KKKIaa.m3u8",
+          "sha256": "4954a4f94eeca8e153e8701a5c1ac64d4ee3db9ab1b25e1c53ddd95cc619b8c3",
+          "status": "offline",
+          "outcome": "dropped_404",
+          "http_status": 404,
+          "reason": "HTTP 404",
           "segment_ok": null,
           "kind": ""
         }
       ]
     },
     {
-      "key": "soccer|roma|sporting",
-      "title": "Roma vs. Sporting",
+      "key": "soccer|csucraiova|kairatalmaty",
+      "title": "Kairat Almaty vs. Univ Craiova",
       "sport": "Soccer",
       "entries": 1,
       "working": 0,
       "refused": true,
       "feeds": [
         {
-          "name": "[UCL] Roma vs Sporting | Main Feed (FUTBOLX)",
-          "url": "https://gb.futbol-tv.online/roma/index.m3u8?token=%5Bredacted%5D&remote=no_check_ip",
-          "sha256": "934dd2f2219d6c6cf56d97088fcdec308b97dc4097a857c3386435284571e0e6",
-          "status": "unreachable",
-          "outcome": "dropped_other",
-          "http_status": 0,
-          "reason": "TimeoutError",
+          "name": "[UEFA Conference League] Kairat Almaty vs Univ Craiova (FAWA)",
+          "url": "http://193.47.62.55/hls/IMMMAAA.m3u8",
+          "sha256": "dd9c1a322f41e45c79202245a013e6f1d895c2be4335eeb6ae8422debb6fe244",
+          "status": "offline",
+          "outcome": "dropped_404",
+          "http_status": 404,
+          "reason": "HTTP 404",
+          "segment_ok": null,
+          "kind": ""
+        }
+      ]
+    },
+    {
+      "key": "worldcupu17|franceu17|italyu17",
+      "title": "France U17 vs. Italy U17",
+      "sport": "World Cup U17",
+      "entries": 1,
+      "working": 0,
+      "refused": true,
+      "feeds": [
+        {
+          "name": "[World Cup U17] France U17 vs Italy U17 (FAWA)",
+          "url": "http://193.47.62.55/hls/IMMMAA.m3u8",
+          "sha256": "c4f67b35995df2d19f796f639b5281fd3197d722ddf7eb8d5d56149a4730872a",
+          "status": "offline",
+          "outcome": "dropped_404",
+          "http_status": 404,
+          "reason": "HTTP 404",
           "segment_ok": null,
           "kind": ""
         }
@@ -247,66 +214,75 @@
   ],
   "singleton_feeds": [
     {
-      "name": "[UCL] Ucl Golazo Show | Main Feed (FUTBOLX)",
-      "url": "https://gb.futbol-tv.online/gol/index.m3u8?token=%5Bredacted%5D&remote=no_check_ip",
-      "sha256": "653da8edb7fda30392eb460a63f489ad3c08c459fac60b2f7436f1ea7ea8c5e5",
-      "status": "unreachable",
-      "outcome": "dropped_other",
-      "http_status": 0,
-      "reason": "TimeoutError",
-      "segment_ok": null,
-      "kind": ""
-    },
-    {
-      "name": "[UEFA Champions League] UEFA Champions League Simulcast (FAWA)",
-      "url": "http://193.47.62.41/hls/XGUUUUAAAQQQ.m3u8",
-      "sha256": "3d38ccb092f0d25cb61447595f5c1c93697ecbe8cb2d9f81febfc716a980c6d7",
+      "name": "[Golf] Golf Mauritius Open (FAWA)",
+      "url": "http://193.47.62.55/hls/GOOO.m3u8",
+      "sha256": "32c8b7d7309babcb7ca9cb8b3bd56eef0bd5e399f5a81aea67fedd5beb357f4f",
       "status": "offline",
       "outcome": "dropped_404",
       "http_status": 404,
       "reason": "HTTP 404",
       "segment_ok": null,
       "kind": ""
+    },
+    {
+      "name": "[Horse Racing] Horse Racing 1 (FAWA)",
+      "url": "http://193.47.62.55/hls/vavavava.m3u8",
+      "sha256": "126cab90cf60054d4686544b35d31329c34efa8e77e367eec435dd765ae2ab8c",
+      "status": "offline",
+      "outcome": "dropped_404",
+      "http_status": 404,
+      "reason": "HTTP 404",
+      "segment_ok": null,
+      "kind": ""
+    },
+    {
+      "name": "[Tennis ATP] Tennis ATP Next Gen Finals (FAWA)",
+      "url": "http://193.47.62.50/hls/BUUUAAAA.m3u8",
+      "sha256": "e79804594b4f4f74148269a7b39fbf25b5ccc8d810e049a642abf429f7b77aca",
+      "status": "working",
+      "outcome": "working",
+      "http_status": 200,
+      "reason": "hls, segment ok (65536 bytes)",
+      "segment_ok": true,
+      "kind": "hls-media"
     }
   ],
   "dropped_event_url_sha256": [
-    "10ca6c00065ff1131e3125e26731d95ed98982381cd6b0333f842a42c0e71d9d",
-    "3d38ccb092f0d25cb61447595f5c1c93697ecbe8cb2d9f81febfc716a980c6d7",
-    "61f47132ee5a9dfac046706c6cb1ccecc6da918c9d7473884f51424f51594ec6",
-    "653da8edb7fda30392eb460a63f489ad3c08c459fac60b2f7436f1ea7ea8c5e5",
-    "82548d5100f38a5c19c3ab0369536f9ad55275bc1e8e4748051b7e19bda92288",
-    "82645ace6321c2d5c68c54575790946fc4e339c03fb4411e5c8a8d262bb9e92c",
-    "934dd2f2219d6c6cf56d97088fcdec308b97dc4097a857c3386435284571e0e6",
-    "96acda1b969077f0ae82b09b7ce674800d3eece48f38c22872bb034a82a52cb5",
-    "b1dfda75d3c1118866b4a73dad732f1b97f361218952eac015475e4eba12f2af",
-    "bece817e7b5b45cf6f00681c4e2d6af71606aa8a094ed037694bb095a9c6e7bb",
-    "c9903a363ce4a2376eb7159232be3771582e89ebd7bd96c49a72c8a505f7a311",
-    "d3ec3ad0503aef2f349e2b9af41170c10ad1f6bce790cd2cd212f1e53dd2bcdd"
+    "0698ad6fb8019b5fe0b6f75a52c59c31fb6e38228076ecc262926dd08258337b",
+    "126cab90cf60054d4686544b35d31329c34efa8e77e367eec435dd765ae2ab8c",
+    "32c8b7d7309babcb7ca9cb8b3bd56eef0bd5e399f5a81aea67fedd5beb357f4f",
+    "4954a4f94eeca8e153e8701a5c1ac64d4ee3db9ab1b25e1c53ddd95cc619b8c3",
+    "aab39ae49e0c605fa90ffab3996aa9bc137ca22d635af934d2866add21f8c507",
+    "c4f67b35995df2d19f796f639b5281fd3197d722ddf7eb8d5d56149a4730872a",
+    "ce92153cbf35f22301161f63cdd88f73f6e4ee0cb140ba2fd10e43905537b3ff",
+    "dd9c1a322f41e45c79202245a013e6f1d895c2be4335eeb6ae8422debb6fe244",
+    "ecfce1941c40715552211f81dc624cb3449de2bbf09bbce55b15346cc14784ea"
   ],
   "retired_event_url_sha256": [],
   "newly_retired_event_url_sha256": [
-    "10ca6c00065ff1131e3125e26731d95ed98982381cd6b0333f842a42c0e71d9d",
-    "3d38ccb092f0d25cb61447595f5c1c93697ecbe8cb2d9f81febfc716a980c6d7",
-    "61f47132ee5a9dfac046706c6cb1ccecc6da918c9d7473884f51424f51594ec6",
-    "82548d5100f38a5c19c3ab0369536f9ad55275bc1e8e4748051b7e19bda92288",
-    "96acda1b969077f0ae82b09b7ce674800d3eece48f38c22872bb034a82a52cb5",
-    "b1dfda75d3c1118866b4a73dad732f1b97f361218952eac015475e4eba12f2af",
-    "bece817e7b5b45cf6f00681c4e2d6af71606aa8a094ed037694bb095a9c6e7bb",
-    "c9903a363ce4a2376eb7159232be3771582e89ebd7bd96c49a72c8a505f7a311"
+    "0698ad6fb8019b5fe0b6f75a52c59c31fb6e38228076ecc262926dd08258337b",
+    "126cab90cf60054d4686544b35d31329c34efa8e77e367eec435dd765ae2ab8c",
+    "32c8b7d7309babcb7ca9cb8b3bd56eef0bd5e399f5a81aea67fedd5beb357f4f",
+    "4954a4f94eeca8e153e8701a5c1ac64d4ee3db9ab1b25e1c53ddd95cc619b8c3",
+    "aab39ae49e0c605fa90ffab3996aa9bc137ca22d635af934d2866add21f8c507",
+    "c4f67b35995df2d19f796f639b5281fd3197d722ddf7eb8d5d56149a4730872a",
+    "ce92153cbf35f22301161f63cdd88f73f6e4ee0cb140ba2fd10e43905537b3ff",
+    "dd9c1a322f41e45c79202245a013e6f1d895c2be4335eeb6ae8422debb6fe244",
+    "ecfce1941c40715552211f81dc624cb3449de2bbf09bbce55b15346cc14784ea"
   ],
-  "playlist_entries": 18979,
+  "playlist_entries": 20212,
   "playlist": "playlists/PremiumTV.m3u",
   "applied": true,
   "derived": [
     {
       "file": "playlists/countries/USA.m3u",
-      "removed": 12,
-      "entries": 4217
+      "removed": 9,
+      "entries": 4326
     },
     {
       "file": "playlists/live/USA.m3u",
-      "removed": 12,
-      "entries": 4217
+      "removed": 9,
+      "entries": 4326
     }
   ]
 }
