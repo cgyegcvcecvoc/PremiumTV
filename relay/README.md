@@ -68,7 +68,7 @@ docker build -f relay/Dockerfile -t premiumtv-relay .
 docker run -p 8099:8099 -e PUBLIC_ORIGIN=https://relay.example.com premiumtv-relay
 ```
 
-`GET /healthz` returns `{"ok":true,"channels":2978,"sessions":0}`.
+`GET /healthz` returns `{"ok":true,"channels":4277,"sessions":0}`.
 
 ## Turn it on in the web player
 
