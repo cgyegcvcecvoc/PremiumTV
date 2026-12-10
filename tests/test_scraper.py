@@ -240,6 +240,53 @@ class ScraperIntegrationTest(unittest.TestCase):
                 self.assertEqual(scraper.main(), 1)
             self.assertEqual((out / "PremiumTV.m3u").read_text(encoding="utf-8"), retained)
 
+    def test_a_degraded_source_is_named_in_a_warning_and_the_run_publishes(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            good = root / "good.m3u"
+            good.write_text(
+                "#EXTM3U\n#EXTINF:-1 group-title=\"News\",Good Live\n"
+                "https://example.test/live.m3u8\n", encoding="utf-8")
+            cfg = root / "sources.json"
+            cfg.write_text(json.dumps({"sources": [
+                {"name": "good", "type": "m3u", "local_path": str(good),
+                 "url": "https://example.test/good.m3u"},
+                {"name": "broken-feed", "type": "m3u",
+                 "url": "https://example.test/broken.m3u"},
+            ]}), encoding="utf-8")
+            out = root / "playlists"
+            real_fetch = scraper.fetch_source_text
+
+            def fake_fetch(src):
+                if src.get("name") == "broken-feed":
+                    raise RuntimeError("simulated upstream outage")
+                return real_fetch(src)
+
+            def alive(channel, *args):
+                channel.status = "alive"
+                return channel
+
+            args = ["scraper.py", "--sources", str(cfg), "--out", str(out),
+                    "--workers", "1", "--timeout", "2"]
+            with patch.object(sys, "argv", args), \
+                 patch.object(scraper, "fetch_source_text", side_effect=fake_fetch), \
+                 patch.object(scraper, "check_channel", side_effect=alive), \
+                 redirect_stdout(StringIO()) as captured:
+                self.assertEqual(scraper.main(), 0)
+            # The failing feed is named in an Actions annotation while the run
+            # keeps going: one source down degrades the output, it does not
+            # kill the job.
+            self.assertIn(
+                "::warning title=Source degraded::broken-feed: "
+                "simulated upstream outage - contributed no channels this run",
+                captured.getvalue(),
+            )
+            self.assertIn("Good Live",
+                          (out / "PremiumTV.m3u").read_text(encoding="utf-8"))
+            report = json.loads((out / "report.json").read_text(encoding="utf-8"))
+            self.assertEqual(report["sources"]["broken-feed"]["status"], "failed")
+            self.assertEqual(report["sources"]["good"]["status"], "ok")
+
     def test_scrape_writes_only_reachable_event_hashes(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)

@@ -3257,6 +3257,15 @@ def main() -> int:
                     fetched_channels, epg = [], []
                     stat["status"] = "failed"
 
+            if fetched_from != "source":
+                # A degraded source must be visible in the Actions run itself,
+                # not only in STATUS.md: name it, say what it cost the run, and
+                # keep going - one feed down is a warning, not a failed job.
+                fallback = ("kept its previous cached copy" if fetched_from == "cache"
+                            else "contributed no channels this run")
+                log(f"::warning title=Source degraded::{name}: "
+                    f"{stat.get('error') or 'fetch failed'} - {fallback}")
+
             stat["found"] = len(fetched_channels)
             if parse_issues and fetched_from == "source":
                 source_issues.extend(f"[{name}] {issue}" for issue in parse_issues)
