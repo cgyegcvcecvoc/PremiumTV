@@ -170,7 +170,7 @@ img {
   justify-content: space-between;
   padding: 0 30px 0 24px;
   border-bottom: 1px solid var(--line);
-  background: #141619;
+  background: var(--bg);
   position: sticky;
   top: 0;
   z-index: 30;
@@ -237,7 +237,7 @@ img {
   padding: 28px 15px 20px;
   display: flex;
   flex-direction: column;
-  background: #17191c;
+  background: var(--pt-nav);
 }
 .nav-primary {
   display: flex;
@@ -274,7 +274,7 @@ img {
   padding-top: 26px;
 }
 .personal-nav .eyebrow {
-  color: #858a92;
+  color: var(--pt-text-dim);
   font-size: 9px;
   padding-left: 15px;
 }
@@ -316,7 +316,7 @@ img {
   display: block;
   margin: 6px 0 0 14px;
   font-size: 10px;
-  color: #858a92;
+  color: var(--pt-text-dim);
 }
 .status-dot {
   display: inline-block;
