@@ -835,7 +835,7 @@ main {
 }
 .live-clock-dot.live {
   background: var(--gold);
-  box-shadow: 0 0 0 3px #edc66d29;
+  box-shadow: 0 0 0 3px var(--pt-gold-glow);
 }
 .live-clock-time {
   font-size: 15px;
@@ -919,10 +919,10 @@ main {
   background: var(--muted);
 }
 .event-status.upcoming {
-  color: var(--gold);
+  color: var(--pt-blue);
 }
 .event-status.upcoming:before {
-  background: var(--gold);
+  background: var(--pt-blue);
 }
 .event-teams {
   display: flex;
@@ -1538,7 +1538,7 @@ details.panel[open] summary {
   font-size: 9px;
   font-weight: 650;
   letter-spacing: 0.8px;
-  color: var(--red);
+  color: var(--pt-live);
   background: none;
   padding: 9px 5px;
   white-space: nowrap;
