@@ -125,6 +125,48 @@ class SourceFetchRetryTest(unittest.TestCase):
         self.assertEqual(request.call_count, 1)
         sleep.assert_not_called()
 
+    def test_transient_source_error_backs_off_with_jitter_and_logs_the_source(self):
+        # No Retry-After header: the delay comes from the exponential fallback,
+        # which is jittered so scheduled runs do not retry in lockstep.
+        error = urllib.error.HTTPError(
+            "https://example.test/list.m3u", 503, "unavailable", {}, None,
+        )
+        with patch.object(scraper.urllib.request, "urlopen",
+                          side_effect=[error, error, self.Response()]) as request, \
+             patch.object(scraper.time, "sleep") as sleep, \
+             redirect_stdout(StringIO()) as out:
+            text = scraper.http_get("https://example.test/list.m3u", retries=2,
+                                    label="fixture source")
+        self.assertEqual(text, "#EXTM3U\n")
+        self.assertEqual(request.call_count, 3)
+        delays = [call.args[0] for call in sleep.call_args_list]
+        self.assertEqual(len(delays), 2)
+        # Equal jitter: every delay is between half and all of 2**attempt.
+        self.assertGreaterEqual(delays[0], 0.5)
+        self.assertLessEqual(delays[0], 1.0)
+        self.assertGreaterEqual(delays[1], 1.0)
+        self.assertLessEqual(delays[1], 2.0)
+        log_lines = out.getvalue()
+        self.assertIn(
+            "[retry] fixture source (https://example.test/list.m3u): "
+            "attempt 1/3 failed (HTTP Error 503: unavailable); retrying in ",
+            log_lines,
+        )
+        self.assertIn("attempt 2/3 failed", log_lines)
+
+    def test_network_errors_back_off_with_jitter_too(self):
+        with patch.object(scraper.urllib.request, "urlopen",
+                          side_effect=[urllib.error.URLError("dns down"),
+                                       self.Response()]) as request, \
+             patch.object(scraper.time, "sleep") as sleep, \
+             redirect_stdout(StringIO()):
+            text = scraper.http_get("https://example.test/list.m3u", retries=2)
+        self.assertEqual(text, "#EXTM3U\n")
+        self.assertEqual(request.call_count, 2)
+        delay = sleep.call_args_list[0][0][0]
+        self.assertGreaterEqual(delay, 0.5)
+        self.assertLessEqual(delay, 1.0)
+
 
 class ScraperIntegrationTest(unittest.TestCase):
     @classmethod

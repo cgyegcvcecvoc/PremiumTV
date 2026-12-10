@@ -114,14 +114,15 @@ class ScraperIntegrationTest(unittest.TestCase):
                     "--workers", "2", "--per-host-workers", "2", "--timeout", "2", "--retries", "0"]
             real_http_get = scraper.http_get
 
-            def fake_http_get(url, headers=None, timeout=30, retries=2):
+            def fake_http_get(url, headers=None, timeout=30, retries=2, label=None):
                 if url == "https://api.github.com/repos/test/reference":
                     return json.dumps({"archived": False, "default_branch": "master"})
                 if "api.github.com/repos/test/reference/git/trees/master" in url:
                     return json.dumps({"truncated": False, "tree": [
                         {"path": "README.md", "type": "blob"},
                     ]})
-                return real_http_get(url, headers=headers, timeout=timeout, retries=retries)
+                return real_http_get(url, headers=headers, timeout=timeout, retries=retries,
+                                     label=label)
 
             with patch.dict(os.environ, {"TEST_OPTIONAL_PLAYLIST_URL": ""}), \
                  patch.object(scraper, "http_get", side_effect=fake_http_get), \
@@ -245,7 +246,7 @@ class ScraperIntegrationTest(unittest.TestCase):
             self.assertEqual(Handler.counts["rate-limited"], 2)
 
     def test_reference_audits_do_not_claim_to_import_channels(self):
-        def fake_get(url, headers=None, timeout=30, retries=2):
+        def fake_get(url, headers=None, timeout=30, retries=2, label=None):
             if url == self.base + "/eja":
                 return "<!doctype html><html>Directory</html>"
             if url.endswith("/repos/test/repo"):
