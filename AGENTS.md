@@ -59,6 +59,8 @@ published playlists and shelf:
 python scripts/rebuild_playlists.py
 python scripts/rebuild_playlists.py --no-categories playlists/live/USA.m3u playlists/countries/USA.m3u
 python scripts/build_categories.py
+python scripts/build_site_data.py
+python scripts/build_site_data.py --check
 python -m unittest tests.test_categorize
 ```
 

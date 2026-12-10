@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-09T23:31:00Z",
+ "generated_utc": "2026-12-10T00:00:00Z",
  "repo": {
   "owner": "cgyegcvcecvoc",
   "name": "PremiumTV",
@@ -2226,7 +2226,7 @@
   "unique_channels": 15788,
   "backup_feeds": 4039,
   "channels_with_backups": 2237,
-  "categories": 106,
+  "categories": 103,
   "countries": 182,
   "qualities": {
    "4k": 7,
@@ -2469,7 +2469,7 @@
    },
    {
     "name": "International",
-    "channels": 3269,
+    "channels": 3270,
     "backups": 390,
     "samples": [
      "Суспільне Суми Ⓢ",
@@ -2590,7 +2590,7 @@
    {
     "name": "Europe",
     "channels": 431,
-    "backups": 10,
+    "backups": 11,
     "samples": [
      "ЕГЭ ТВ",
      "Красная линия",
@@ -2814,8 +2814,8 @@
    },
    {
     "name": "Australia",
-    "channels": 119,
-    "backups": 19,
+    "channels": 121,
+    "backups": 20,
     "samples": [
      "10 HD",
      "10 Peach",
@@ -3438,7 +3438,7 @@
    {
     "name": "R. de Murcia",
     "channels": 4,
-    "backups": 1,
+    "backups": 0,
     "samples": [
      "Arabí TV",
      "Arabi TV",
@@ -3757,36 +3757,6 @@
     "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/PremiumTV.m3u"
    },
    {
-    "name": "Adelaide",
-    "channels": 1,
-    "backups": 1,
-    "samples": [
-     "Channel 44"
-    ],
-    "file": "",
-    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/PremiumTV.m3u"
-   },
-   {
-    "name": "Brisbane",
-    "channels": 1,
-    "backups": 0,
-    "samples": [
-     "Channel 9 (Gold Coast)"
-    ],
-    "file": "",
-    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/PremiumTV.m3u"
-   },
-   {
-    "name": "Oceania",
-    "channels": 1,
-    "backups": 0,
-    "samples": [
-     "Kordia TV"
-    ],
-    "file": "",
-    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/PremiumTV.m3u"
-   },
-   {
     "name": "Other",
     "channels": 472,
     "backups": 71,
@@ -3804,6 +3774,16 @@
   ]
  },
  "changelog": [
+  {
+   "id": "2026-12-10",
+   "date": "2026-12-10",
+   "title": "The last one-channel categories after the scrape",
+   "body_md": "- **Five one-channel categories are folded.** The 3:07 AM scrape left `playlists/PremiumTV.m3u` with a rail row each for Adelaide, Adelaide Backups, Brisbane, Oceania and R. de Murcia Backups, which `tests/test_release_1137.py` caught. `SINGLETON_FOLDS` now files the two Australian city labels on Australia, Oceania on International and R. de Murcia on Europe, so its lone spare follows to Europe Backups; `tests/test_categorize.py` covers all four moves. The published playlists and the category shelf were rebuilt: 19,827 channels in 169 groups (174 before), with no URL lost.\n- **The relay and the site follow the published feeds.** `relay/relay.json` and `relay/README.md` now state the 4,277 unique feeds in `playlists/live/USA.m3u` (the plain-`http://` count moved 775 → 783), the site lineup drops the three retired shelves (106 → 103 categories), and the Categories rebuild checklist in `AGENTS.md` now ends with `build_site_data.py` and its `--check`, so a rebuild cannot leave the site stale again.",
+   "bullets": [
+    "**Five one-channel categories are folded.** The 3:07 AM scrape left `playlists/PremiumTV.m3u` with a rail row each for Adelaide, Adelaide Backups, Brisbane, Oceania and R. de Murcia Backups, which `tests/test_release_1137.py` caught. `SINGLETON_FOLDS` now files the two Australian city labels on Australia, Oceania on International and R. de Murcia on Europe, so its lone spare follows to Europe Backups; `tests/test_categorize.py` covers all four moves. The published playlists and the category shelf were rebuilt: 19,827 channels in 169 groups (174 before), with no URL lost.",
+    "**The relay and the site follow the published feeds.** `relay/relay.json` and `relay/README.md` now state the 4,277 unique feeds in `playlists/live/USA.m3u` (the plain-`http://` count moved 775 → 783), the site lineup drops the three retired shelves (106 → 103 categories), and the Categories rebuild checklist in `AGENTS.md` now ends with `build_site_data.py` and its `--check`, so a rebuild cannot leave the site stale again."
+   ]
+  },
   {
    "id": "2026-12-08",
    "date": "2026-12-08",

@@ -1,5 +1,15 @@
 [
  {
+  "id": "2026-12-10",
+  "date": "2026-12-10",
+  "title": "The last one-channel categories after the scrape",
+  "body_md": "- **Five one-channel categories are folded.** The 3:07 AM scrape left `playlists/PremiumTV.m3u` with a rail row each for Adelaide, Adelaide Backups, Brisbane, Oceania and R. de Murcia Backups, which `tests/test_release_1137.py` caught. `SINGLETON_FOLDS` now files the two Australian city labels on Australia, Oceania on International and R. de Murcia on Europe, so its lone spare follows to Europe Backups; `tests/test_categorize.py` covers all four moves. The published playlists and the category shelf were rebuilt: 19,827 channels in 169 groups (174 before), with no URL lost.\n- **The relay and the site follow the published feeds.** `relay/relay.json` and `relay/README.md` now state the 4,277 unique feeds in `playlists/live/USA.m3u` (the plain-`http://` count moved 775 → 783), the site lineup drops the three retired shelves (106 → 103 categories), and the Categories rebuild checklist in `AGENTS.md` now ends with `build_site_data.py` and its `--check`, so a rebuild cannot leave the site stale again.",
+  "bullets": [
+   "**Five one-channel categories are folded.** The 3:07 AM scrape left `playlists/PremiumTV.m3u` with a rail row each for Adelaide, Adelaide Backups, Brisbane, Oceania and R. de Murcia Backups, which `tests/test_release_1137.py` caught. `SINGLETON_FOLDS` now files the two Australian city labels on Australia, Oceania on International and R. de Murcia on Europe, so its lone spare follows to Europe Backups; `tests/test_categorize.py` covers all four moves. The published playlists and the category shelf were rebuilt: 19,827 channels in 169 groups (174 before), with no URL lost.",
+   "**The relay and the site follow the published feeds.** `relay/relay.json` and `relay/README.md` now state the 4,277 unique feeds in `playlists/live/USA.m3u` (the plain-`http://` count moved 775 → 783), the site lineup drops the three retired shelves (106 → 103 categories), and the Categories rebuild checklist in `AGENTS.md` now ends with `build_site_data.py` and its `--check`, so a rebuild cannot leave the site stale again."
+  ]
+ },
+ {
   "id": "2026-12-08",
   "date": "2026-12-08",
   "title": "Version 1.1.38: Steadier shelves",
