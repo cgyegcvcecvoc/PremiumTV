@@ -1,18 +1,21 @@
-/* PremiumTV Web. System fonts, small dependencies, touch-first controls. */
+/* PremiumTV Web. System fonts, small dependencies, touch-first controls.
+   Colors come from design/tokens.css (linked before this sheet); the legacy
+   names below alias the shared --pt-* tokens so one palette drives both
+   frontends. See design/DESIGN.md. */
 :root {
   color-scheme: dark;
-  --bg: #141619;
-  --surface: #1c1f23;
-  --raised: #24282d;
-  --line: #32363c;
-  --text: #f4f2ed;
-  --muted: #a4a8af;
-  --gold: #edc66d;
-  --gold-soft: #332d21;
-  --green: #8bd4ad;
-  --red: #f49b94;
-  --nav: 224px;
-  --font: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --bg: var(--pt-bg);
+  --surface: var(--pt-surface);
+  --raised: var(--pt-surface-raised);
+  --line: var(--pt-border);
+  --text: var(--pt-text);
+  --muted: var(--pt-text-muted);
+  --gold: var(--pt-gold);
+  --gold-soft: var(--pt-gold-soft);
+  --green: var(--pt-ok);
+  --red: var(--pt-offline);
+  --nav: 224px; /* layout width, not palette — stays local */
+  --font: var(--pt-font);
 }
 * {
   box-sizing: border-box;
