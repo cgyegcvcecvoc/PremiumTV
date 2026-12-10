@@ -23,9 +23,9 @@ desktop (macOS/Linux) renderer both load that file:
 3. **Spacing and type come from the scale.** `--pt-space-1…6` (4px base) and
    `--pt-text-xs…xl`. Do not invent `13px` margins or `12.5px` labels; pick
    the nearest step.
-4. **Layout widths are not tokens.** Sidebar/nav widths, grid tracks, and the
-   renderer's translucent `--sidebar` surface stay local to each app — they
-   are geometry, not palette.
+4. **Layout widths are not tokens.** Sidebar/nav widths and grid tracks stay
+   local to each app — they are geometry, not palette. The navigation rail's
+   *background* is not geometry: both frontends paint it with `--pt-nav`.
 5. **Status colors are semantic.** `--pt-live` is on-air, `--pt-ok` is
    confirmed working, `--pt-offline` is dead/error. Do not reuse one for
    another to "make it pop".
@@ -35,11 +35,13 @@ desktop (macOS/Linux) renderer both load that file:
 | Token | Value | Use it for |
 |---|---|---|
 | `--pt-bg` | `#141619` | Page/app background |
+| `--pt-nav` | `#17191c` | Side navigation rail (both frontends) |
 | `--pt-surface` | `#1c1f23` | Cards, panels, inputs |
 | `--pt-surface-raised` | `#24282d` | Hover/raised surfaces, chips |
 | `--pt-border` | `#32363c` | Borders, dividers, input outlines |
 | `--pt-text` | `#f4f2ed` | Primary text |
 | `--pt-text-muted` | `#a4a8af` | Secondary text, counts, hints |
+| `--pt-text-dim` | `#858a92` | Eyebrows, footnotes — quietest text |
 | `--pt-gold` | `#edc66d` | Brand accent: focus rings, active nav, primary buttons |
 | `--pt-gold-deep` | `#a97b16` | Dark gold for text on light gold |
 | `--pt-gold-soft` | `#332d21` | Tinted gold background (selected nav) |
