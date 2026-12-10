@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <tv generator-info-name="PremiumTV epg_build.py" generator-info-url="https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Paraguay.xml">
+  <channel id="TIGOSPORTS.sports">
+    <display-name>TIGO SPORTS</display-name>
+    <icon src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tigo-sports-paraguay-35a2af98a0.png" />
+  </channel>
   <channel id="CanalGuapa.py@SD">
     <display-name>Canal Guapa (1080p)</display-name>
     <icon src="https://canalguapa.tv/guapa-isologo.png" />
@@ -33,10 +37,6 @@
     <display-name>PY - Paravisión</display-name>
     <display-name>Paravision.py</display-name>
     <icon src="https://iptv-epg.org/images/EQx82iwBuVQyj5JG_sbHHeDZFgqkrRBSt7xEr8gnl0Frsgp5l28hvhJFkHMkyrAl7VLUpnwnuCUdlAudlRRUaFv3i4c0jmVpS6cJgKLhKzlDk9RMkw" />
-  </channel>
-  <channel id="RedDigital.py@SD">
-    <display-name>Red Digital (1080p) [Not 24/7]</display-name>
-    <icon src="https://i.imgur.com/3jj0MQP.jpg" />
   </channel>
   <channel id="SURTVItapua.py@SD">
     <display-name>SUR TV Itapua</display-name>
@@ -106,6 +106,11 @@
   <channel id="E40.py@SD">
     <display-name>E40 (1080p)</display-name>
     <icon src="https://i.imgur.com/0RypDUY.png" />
+  </channel>
+  <channel id="FarraPlay.py@SD">
+    <display-name>Farra Play (720p) [Not 24/7]</display-name>
+    <display-name>Farra Play (Backup 1)</display-name>
+    <icon src="https://i.imgur.com/bXWzstH.png" />
   </channel>
   <channel id="LosAngelesTVRadio.py@SD">
     <display-name>Los Angeles TV Radio</display-name>
@@ -181,17 +186,15 @@
     <display-name>RCC TV (1080p) [Not 24/7]</display-name>
     <icon src="https://i.imgur.com/sd9iOIh.png" />
   </channel>
+  <channel id="CosmosTV.py@SD">
+    <display-name>Cosmos TV (720p)</display-name>
+    <icon src="https://i.imgur.com/dAMyExY.jpg" />
+  </channel>
   <channel id="13.TV">
     <display-name>TRECE</display-name>
     <display-name>TRECE (Backup 1)</display-name>
     <icon src="https://graph.facebook.com/TRECEtves/picture?width=200&amp;height=200" />
   </channel>
-  <programme start="20261210030000 +0000" stop="20261210090000 +0000" channel="Paravision.py@SD">
-    <title>Fin de transmisión</title>
-  </programme>
-  <programme start="20261210090000 +0000" stop="20261210093000 +0000" channel="Paravision.py@SD">
-    <title>Dientes de lata</title>
-  </programme>
   <programme start="20261210093000 +0000" stop="20261210120000 +0000" channel="Paravision.py@SD">
     <title>Los caballeros del Zodíaco</title>
   </programme>
@@ -279,8 +282,20 @@
   <programme start="20261212104000 +0000" stop="20261212110500 +0000" channel="Paravision.py@SD">
     <title>El escuadrón de superhéroes</title>
   </programme>
-  <programme start="20261210020000 +0000" stop="20261210082000 +0000" channel="Telefuturo.py@SD">
-    <title>Bajo presión</title>
+  <programme start="20261212110500 +0000" stop="20261212113000 +0000" channel="Paravision.py@SD">
+    <title>Jason and the Heroes of Mount Olympus</title>
+  </programme>
+  <programme start="20261212113000 +0000" stop="20261212122000 +0000" channel="Paravision.py@SD">
+    <title>Guardianes de la galaxia</title>
+  </programme>
+  <programme start="20261212122000 +0000" stop="20261212131000 +0000" channel="Paravision.py@SD">
+    <title>Los vengadores: los héroes más poderosos del planeta</title>
+  </programme>
+  <programme start="20261212131000 +0000" stop="20261212140000 +0000" channel="Paravision.py@SD">
+    <title>Tom y Jerry</title>
+  </programme>
+  <programme start="20261212140000 +0000" stop="20261212160000 +0000" channel="Paravision.py@SD">
+    <title>El Correcaminos</title>
   </programme>
   <programme start="20261210082000 +0000" stop="20261210110000 +0000" channel="Telefuturo.py@SD">
     <title>Día a día</title>
@@ -347,18 +362,6 @@
   </programme>
   <programme start="20261212082000 +0000" stop="20261212202000 +0000" channel="Telefuturo.py@SD">
     <title>Teletón 2026</title>
-  </programme>
-  <programme start="20261210030000 +0000" stop="20261210050000 +0000" channel="ParaguayTV.py@SD">
-    <title>Duplex nacional</title>
-  </programme>
-  <programme start="20261210050000 +0000" stop="20261210080000 +0000" channel="ParaguayTV.py@SD">
-    <title>La mañana nacional</title>
-  </programme>
-  <programme start="20261210080000 +0000" stop="20261210083000 +0000" channel="ParaguayTV.py@SD">
-    <title>Maitei che retAMe</title>
-  </programme>
-  <programme start="20261210083000 +0000" stop="20261210090000 +0000" channel="ParaguayTV.py@SD">
-    <title>Nuestra música</title>
   </programme>
   <programme start="20261210090000 +0000" stop="20261210110000 +0000" channel="ParaguayTV.py@SD">
     <title>Duplex nacional</title>
@@ -483,17 +486,17 @@
   <programme start="20261212100000 +0000" stop="20261212120000 +0000" channel="ParaguayTV.py@SD">
     <title>Lo mejor de La mañana nacional</title>
   </programme>
-  <programme start="20261210043000 +0000" stop="20261210060000 +0000" channel="Unicanal.py@SD">
-    <title>El péndulo</title>
+  <programme start="20261212120000 +0000" stop="20261212130000 +0000" channel="ParaguayTV.py@SD">
+    <title>El payaso Plim Plim: un héroe del corazón</title>
   </programme>
-  <programme start="20261210060000 +0000" stop="20261210070000 +0000" channel="Unicanal.py@SD">
-    <title>Noticiero internacional</title>
+  <programme start="20261212130000 +0000" stop="20261212140000 +0000" channel="ParaguayTV.py@SD">
+    <title>Curiosidades</title>
   </programme>
-  <programme start="20261210070000 +0000" stop="20261210073000 +0000" channel="Unicanal.py@SD">
-    <title>Enlaces</title>
+  <programme start="20261212140000 +0000" stop="20261212150000 +0000" channel="ParaguayTV.py@SD">
+    <title>Jajapopy</title>
   </programme>
-  <programme start="20261210073000 +0000" stop="20261210080000 +0000" channel="Unicanal.py@SD">
-    <title>Visión futuro</title>
+  <programme start="20261212150000 +0000" stop="20261212170000 +0000" channel="ParaguayTV.py@SD">
+    <title>Investigando de una</title>
   </programme>
   <programme start="20261210080000 +0000" stop="20261210110000 +0000" channel="Unicanal.py@SD">
     <title>Amanece Paraguay</title>

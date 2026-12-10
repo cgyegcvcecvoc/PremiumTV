@@ -9948,3 +9948,83 @@ ISSUES / ERRORS:
   * 3012 links returned a confirmed failure (see dead details).
   * This run started +15h 16m after its scheduled time (2026-12-09T08:07:00Z); GitHub's scheduler delayed it. The schedule guard (.github/workflows/schedule-guard.yml) now catches up on delayed or dropped slots.
 
+========================================================================================
+RUN ID:       20261210T152550Z-3730
+TIMESTAMP:    2026-12-10 10:35 AM EST (2026-12-10T15:25:50Z -> 2026-12-10T15:35:40Z)
+LABEL / TYPE: 8:17 PM recheck [recheck]
+STATUS:       WARNING (checked=True, duration=590.0s)
+PLAYLISTS:    working=19320 / unique=28629 (dead=2493, unverified=6816)
+COUNTRIES:    182 country playlists updated in playlists/countries/
+A&E CHANNELS: 248 working / 316 unique (playlists/AE_Channels.m3u)
+LOG EDITS:    +387 channels added / -452 channels removed (baseline: PremiumTV_all.m3u)
+ADDED CHANNELS (SAMPLE):
+  + [India] B4U Movies (576p) (iptv-org) -> http://163.61.226.31:9981/stream/channelid/1547127176?profile=pass
+  + [Russia] Retro (576p) (iptv-org) -> http://176.118.197.101/Retro/index.m3u8
+  + [Russia] T24 (576p) (iptv-org) -> http://178.134.1.158:8081/t24/index.m3u8
+  + [Uzbekistan] Kinoteatr (576p) (iptv-org) -> http://185.121.1.163:8083/Kinoteatr/index.m3u8
+  + [Russia] Nashe Novoe Kino (576p) (iptv-org) -> http://185.121.1.163:8083/NasheNovoeKino/index.m3u8
+  + [Uzbekistan] Navo (576p) (iptv-org) -> http://185.121.1.163:8083/Navo/index.m3u8
+  + [Russia] Okhota i rybalka (576p) (iptv-org) -> http://185.121.1.163:8083/OhotaRybalka/index.m3u8
+  + [Russia] FON Music (576p) (iptv-org) -> http://185.121.1.163:8083/THTMusic/index.m3u8
+  + [Russia] Zagorodnaya Zhizn (576p) (iptv-org) -> http://185.57.68.33/40/index.m3u8
+  + [Russia] Indiyskoye Kino (576p) (iptv-org) -> http://188.113.190.12/329/index.m3u8
+  + [USA] [Cricket] Australia vs New Zealand (FAWA) (doms9) -> http://193.47.62.41/hls/A333Q.m3u8
+  + [USA] [Cricket] South Africa W vs India W (FAWA) (doms9) -> http://193.47.62.41/hls/MUUUAA.m3u8
+  + [USA] [Tennis ATP] Tennis ATP Next Gen Finals (FAWA) (doms9) -> http://193.47.62.50/hls/BUUUAAAA.m3u8
+  + [USA] [Golf] Golf Mauritius Open (FAWA) (doms9) -> http://193.47.62.55/hls/GOOO.m3u8
+  + [USA] [ASEAN Championship] Lion City vs Persib Bandung (FAWA) (doms9) -> http://193.47.62.55/hls/GOOOA.m3u8
+  + [USA] [India ISL League] Kerala Blasters vs SC Delhi (FAWA) (doms9) -> http://193.47.62.55/hls/GOOOAA.m3u8
+  + [USA] [ASEAN Championship] Johor DT vs Shan Utd (FAWA) (doms9) -> http://193.47.62.55/hls/GOOOAAA.m3u8
+  + [USA] [Serbia Super Liga] Radnicki 1923 vs Partizan (FAWA) (doms9) -> http://193.47.62.55/hls/GOOOAAAA.m3u8
+  + [USA] [ASEAN Championship] Cong An Ha Noi vs Svay Rieng (FAWA) (doms9) -> http://193.47.62.55/hls/GOOOAAAAA.m3u8
+  + [USA] [Saudi Premier League] Abha vs Al Riyadh (FAWA) (doms9) -> http://193.47.62.55/hls/GOOOAAAAAA.m3u8
+  + [USA] [Ski Cross] Ski Cross World Cup (FAWA) (doms9) -> http://193.47.62.55/hls/GOOOAAAAAAA.m3u8
+  + [USA] [Egypt Premier League] Asyut Petroleum vs ZED (FAWA) (doms9) -> http://193.47.62.55/hls/IMMM.m3u8
+  + [USA] [Egypt Premier League] Petrojet vs Pyramids (FAWA) (doms9) -> http://193.47.62.55/hls/IMMMA.m3u8
+  + [USA] [World Cup U17] France U17 vs Italy U17 (FAWA) (doms9) -> http://193.47.62.55/hls/IMMMAA.m3u8
+  + [USA] [UEFA Conference League] Kairat Almaty vs Univ Craiova (FAWA) (doms9) -> http://193.47.62.55/hls/IMMMAAA.m3u8
+  + [USA] [World Cup U17] Spain U17 vs Senegal U17 (FAWA) (doms9) -> http://193.47.62.55/hls/KKKI.m3u8
+  + [USA] [India ISL League] Chennaiyin vs Churchill Brothers (FAWA) (doms9) -> http://193.47.62.55/hls/KKKIa.m3u8
+  + [USA] [Saudi Premier League] Al Faisaly vs Al Khaleej (FAWA) (doms9) -> http://193.47.62.55/hls/KKKIaa.m3u8
+  + [USA] [Handball EHF Euro Women] Hungary W vs Spain W (FAWA) (doms9) -> http://193.47.62.55/hls/KKKIaaa.m3u8
+  + [USA] [Basketball NBL] Illawarra Hawks vs Tasmania JackJumpers (FAWA) (doms9) -> http://193.47.62.55/hls/KKKK.m3u8
+REMOVED CHANNELS (SAMPLE):
+  - [France] SciFi (previous) -> http://192.99.186.30/stream/250/index.m3u8
+  - [France] Discovery Channel (France) (previous) -> http://192.99.186.30/stream/68/index.m3u8
+  - [USA] [Sweden HockeyAllsvenskan] Vasteras vs BIK Karlskoga (FAWA) (previous) -> http://193.47.62.41/hls/G555.m3u8
+  - [USA] [Sweden HockeyAllsvenskan] Sodertalje vs Kalmar (FAWA) (previous) -> http://193.47.62.41/hls/G555A.m3u8
+  - [USA] [Italy Serie B] Catanzaro vs Entella (FAWA) (previous) -> http://193.47.62.41/hls/G555AAAQQ.m3u8
+  - [USA] [Italy Serie B] Empoli vs Sudtirol (FAWA) (previous) -> http://193.47.62.41/hls/G555AAAQQQ.m3u8
+  - [USA] [Italy Serie B] Palermo vs Cremonese (FAWA) (previous) -> http://193.47.62.41/hls/G555AAAQQQQ.m3u8
+  - [USA] [Spanish Liga F Women] Sevilla FC W vs Granada CF W (FAWA) (previous) -> http://193.47.62.41/hls/G555AAAQQQQQ.m3u8
+  - [USA] [English EFL Trophy] Plymouth vs Peterborough (FAWA) (previous) -> http://193.47.62.41/hls/G555AAAQQQQQQ.m3u8
+  - [USA] [Spanish Segunda Liga] Andorra vs Mallorca (FAWA) (previous) -> http://193.47.62.41/hls/JCCCQQ.m3u8
+  - [USA] [Spanish Segunda Liga] Castellon vs Eibar (FAWA) (previous) -> http://193.47.62.41/hls/JCCCQQQQ.m3u8
+  - [USA] [Spanish La Liga] Rayo Vallecano vs Athletic Bilbao (FAWA) (previous) -> http://193.47.62.41/hls/JUUU.m3u8
+  - [USA] [Handball EHF Euro Women] Ukraine W vs France W (FAWA) (previous) -> http://193.47.62.41/hls/JUUUQ.m3u8
+  - [USA] [Friendly Match] Peru vs Panama (FAWA) (previous) -> http://193.47.62.41/hls/LOLOLO.m3u8
+  - [USA] [Sweden HockeyAllsvenskan] Almtuna vs Oskarshamn (FAWA) (previous) -> http://193.47.62.41/hls/SSSSAAAAQQQ.m3u8
+  - [USA] [Sweden HockeyAllsvenskan] Mora vs AIK (FAWA) (previous) -> http://193.47.62.41/hls/SSSSAAAAQQQQ.m3u8
+  - [USA] [English Championship] Lincoln vs Stoke City (FAWA) (previous) -> http://193.47.62.41/hls/XJCCC.m3u8
+  - [USA] [English Championship] Preston vs Portsmouth (FAWA) (previous) -> http://193.47.62.41/hls/XJCCCQ.m3u8
+  - [USA] [English Championship] Southampton vs Burnley (FAWA) (previous) -> http://193.47.62.41/hls/XJCCCQQQ.m3u8
+  - [USA] [English Championship] Derby County vs Bristol City (FAWA) (previous) -> http://193.47.62.41/hls/XJUUUQAAAAQ.m3u8
+  - [USA] [UEFA Champions League] UEFA Champions League Simulcast (FAWA) (previous) -> http://193.47.62.41/hls/Xkikiki.m3u8
+  - [USA] [UEFA Champions League] LASK vs Fenerbahce 1 (FAWA) (previous) -> http://193.47.62.41/hls/Xkikikia.m3u8
+  - [USA] [UEFA Champions League] Lens vs Bodo Glimt 1 (FAWA) (previous) -> http://193.47.62.41/hls/Xkikikiaa.m3u8
+  - [USA] [UEFA Champions League] Stuttgart vs Lille 1 (FAWA) (previous) -> http://193.47.62.41/hls/Xkikikiaaa.m3u8
+  - [USA] [Spanish Segunda Liga] Granada CF vs Tenerife (FAWA) (previous) -> http://193.47.62.41/hls/ZEFZEFEZF.m3u8
+  - [USA] [Basketball Eurocup] San Pablo Burgos vs Aris (FAWA) (previous) -> http://193.47.62.41/hls/vvvv.m3u8
+  - [International] 甘肃卫视 (previous) -> http://218.13.170.98:9901/tsfile/live/0141_1.m3u8
+  - [Belgium] Tipik (1080p) (previous) -> http://41.205.93.154/TIPIK/index.m3u8
+  - [Romania] Voyo Sport 1 (1080p) (previous) -> http://89.45.22.101:8011/play/1/index.m3u8
+  - [Romania] Voyo Events [Not 24/7] (previous) -> http://89.45.22.101:8011/play/a001/index.m3u8
+ISSUES / ERRORS:
+  * Reference check 'StepDaddyLiveHD' failed: GET https://api.github.com/repos/gookie-dev/StepDaddyLiveHD failed: HTTP Error 404: Not Found
+  * Reference check 'dlive.sx' failed: GET https://dlive.sx/24-7-channels.php failed: <urlopen error [Errno -2] Name or service not known>
+  * Reference check 'pflix' failed: GET https://pflix.net/live failed: HTTP Error 403: Forbidden
+  * [m3u] fetch/parse failed: GET https://api.github.com/repos/iprtl/m3u/contents/Pluto.m3u?ref=live failed: HTTP Error 451: Unknown
+  * 6816 links could not be confirmed after retries (see unverified details).
+  * 2493 links returned a confirmed failure (see dead details).
+  * This run started +14h 09m after its scheduled time (2026-12-10T01:17:00Z); GitHub's scheduler delayed it. The schedule guard (.github/workflows/schedule-guard.yml) now catches up on delayed or dropped slots.
+
