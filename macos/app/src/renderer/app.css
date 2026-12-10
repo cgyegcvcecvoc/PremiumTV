@@ -1,22 +1,27 @@
 /* PremiumTV for Mac — dark, macOS-native chrome. */
 
+/* Colors come from design/tokens.css (copied beside this sheet by
+   "npm run assets" and linked before it in index.html); the legacy names
+   below alias the shared --pt-* tokens so both frontends wear one palette.
+   See design/DESIGN.md. Layout geometry (widths, the translucent sidebar
+   surface) stays local on purpose. */
 :root {
-  --bg: #141417;
-  --bg-elevated: #1c1c21;
-  --sidebar: rgba(30, 30, 36, 0.92);
-  --border: rgba(255, 255, 255, 0.09);
-  --text: #f2f2f5;
-  --muted: #9a9aa4;
-  --gold: #f0c040;
-  --gold-deep: #a97b16;
-  --paper: #f7efdc;
-  --live: #e2483c;
-  --accent: #4f8cff;
-  --danger: #ff6b6b;
-  --ok: #4fd18b;
-  --radius: 10px;
-  --sidebar-width: 268px;
-  --font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+  --bg: var(--pt-bg);
+  --bg-elevated: var(--pt-surface);
+  --sidebar: rgba(30, 30, 36, 0.92); /* local: translucent window chrome */
+  --border: var(--pt-border);
+  --text: var(--pt-text);
+  --muted: var(--pt-text-muted);
+  --gold: var(--pt-gold);
+  --gold-deep: var(--pt-gold-deep);
+  --paper: var(--pt-paper);
+  --live: var(--pt-live);
+  --accent: var(--pt-blue);
+  --danger: var(--pt-offline);
+  --ok: var(--pt-ok);
+  --radius: var(--pt-radius-md);
+  --sidebar-width: 268px; /* local: desktop chrome geometry */
+  --font: var(--pt-font);
 }
 
 * { box-sizing: border-box; }

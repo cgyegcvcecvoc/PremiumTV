@@ -1,0 +1,74 @@
+# PremiumTV design tokens
+
+One palette, two frontends. `design/tokens.css` is the only place a color,
+radius, spacing step, shadow, or type size is defined. The web player and the
+desktop (macOS/Linux) renderer both load that file:
+
+| Consumer | How it gets the file |
+|---|---|
+| Web player | `web/src/index.html` links `tokens.css`; `web/tools/build.py` copies `design/tokens.css` into the build; `web/src/sw.js` precaches it |
+| Desktop renderer | `macos/app/src/renderer/index.html` links `tokens.css`; `macos/app/tools/copy_assets.js` copies it beside `app.css` at build time (gitignored, like `vendor/`) |
+
+## The rules
+
+1. **Never hardcode a color.** Use `var(--pt-…)` with a token from the table
+   below. If you need a color that is not here, add it to `design/tokens.css`
+   *and* to this table in the same change — never inline a hex value into a
+   stylesheet.
+2. **Both frontends alias their legacy names.** `web/src/style.css` and
+   `macos/app/src/renderer/app.css` each keep their old variable names
+   (`--bg`, `--gold`, …) but define them as `var(--pt-…)` so existing rules
+   keep working while the value comes from the one file. New rules should use
+   the `--pt-` names directly.
+3. **Spacing and type come from the scale.** `--pt-space-1…6` (4px base) and
+   `--pt-text-xs…xl`. Do not invent `13px` margins or `12.5px` labels; pick
+   the nearest step.
+4. **Layout widths are not tokens.** Sidebar/nav widths, grid tracks, and the
+   renderer's translucent `--sidebar` surface stay local to each app — they
+   are geometry, not palette.
+5. **Status colors are semantic.** `--pt-live` is on-air, `--pt-ok` is
+   confirmed working, `--pt-offline` is dead/error. Do not reuse one for
+   another to "make it pop".
+
+## Token reference
+
+| Token | Value | Use it for |
+|---|---|---|
+| `--pt-bg` | `#141619` | Page/app background |
+| `--pt-surface` | `#1c1f23` | Cards, panels, inputs |
+| `--pt-surface-raised` | `#24282d` | Hover/raised surfaces, chips |
+| `--pt-border` | `#32363c` | Borders, dividers, input outlines |
+| `--pt-text` | `#f4f2ed` | Primary text |
+| `--pt-text-muted` | `#a4a8af` | Secondary text, counts, hints |
+| `--pt-gold` | `#edc66d` | Brand accent: focus rings, active nav, primary buttons |
+| `--pt-gold-deep` | `#a97b16` | Dark gold for text on light gold |
+| `--pt-gold-soft` | `#332d21` | Tinted gold background (selected nav) |
+| `--pt-paper` | `#f7efdc` | Warm paper accent (desktop playbill details) |
+| `--pt-blue` | `#4f8cff` | Info accent (search focus, links that are not gold) |
+| `--pt-live` | `#e2483c` | LIVE dot / on-air badge |
+| `--pt-ok` | `#8bd4ad` | Working/healthy status |
+| `--pt-offline` | `#f49b94` | Dead link, error, offline status |
+| `--pt-radius-sm` | `6px` | Small controls, tags |
+| `--pt-radius-md` | `10px` | Cards, inputs, panels |
+| `--pt-radius-lg` | `14px` | Modals, large surfaces |
+| `--pt-space-1…6` | `4/8/12/16/24/32px` | Padding, gaps, margins |
+| `--pt-shadow-1…3` | subtle → dramatic | Resting, hover lift, modal overlay |
+| `--pt-font` | system stack | The one font stack (no new fonts) |
+| `--pt-text-xs…xl` | `11/12/14/17/22px` | Type scale |
+
+## Theme
+
+Dark is the shipped theme; every value above is the dark set. The light set
+arrives as a complete override under `:root[data-theme="light"]` in
+`design/tokens.css` — same names, different values — so enabling light theme
+is a matter of setting the attribute, not rewriting components. Until that
+block exists, do not add `prefers-color-scheme` rules in component sheets;
+colors belong to the token file or they belong nowhere.
+
+## Checklist for reviewers
+
+- New hex/rgb value in a stylesheet that is not `design/tokens.css`? Reject.
+- New token without a row in this table? Reject.
+- A hard-coded `13px`/`16px` spacing where a `--pt-space-` step fits? Ask for
+  the token.
+- Layout geometry (widths, tracks, breakpoints)? Fine outside the tokens.
