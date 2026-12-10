@@ -588,6 +588,37 @@ class SingletonCategoryTest(unittest.TestCase):
         self.assertEqual(lone.attrs["group-title"], "International")
         self.assertEqual(spare.attrs["group-title"], "International Backups")
 
+    def test_city_and_region_one_offs_fold_onto_their_shelf(self):
+        # The merged playlist carried one rail row each for an Adelaide station,
+        # a Brisbane station, a New Zealand stream filed under its continent and
+        # a Murcia spare.
+        adelaide = channel("Channel 44", "Adelaide")
+        brisbane = channel("Channel 9 Gold Coast", "Brisbane")
+        oceania = channel("Kordia TV", "Oceania")
+        murcia = channel("Popular TV Murcia (Backup 1)", "R. de Murcia Backups")
+        shelves = [
+            channel("ABC", "Australia"),
+            channel("SBS", "Australia"),
+            channel("ABC (Backup 1)", "Australia Backups"),
+            channel("SBS (Backup 1)", "Australia Backups"),
+            channel("RTVE", "Europe"),
+            channel("ZDF", "Europe"),
+            channel("RTVE (Backup 1)", "Europe Backups"),
+            channel("Al Jazeera", "International"),
+            channel("DW", "International"),
+            channel("Unfiled", "Other"),
+        ]
+        moved = categorize.fold_singleton_groups(
+            [adelaide, brisbane, oceania, murcia] + shelves)
+        self.assertEqual([("Adelaide", "Australia"),
+                          ("Brisbane", "Australia"),
+                          ("Oceania", "International"),
+                          ("R. de Murcia Backups", "Europe Backups")], moved)
+        self.assertEqual(adelaide.attrs["group-title"], "Australia")
+        self.assertEqual(brisbane.attrs["group-title"], "Australia")
+        self.assertEqual(oceania.attrs["group-title"], "International")
+        self.assertEqual(murcia.attrs["group-title"], "Europe Backups")
+
     def test_an_unfiled_one_off_stays_put(self):
         unknown = channel("Mystery Box", "A Label Nobody Filed")
         self.assertEqual([], categorize.fold_singleton_groups([unknown]))
