@@ -34,6 +34,7 @@ import html
 import http.client
 import json
 import os
+import random
 import re
 import socket
 import ssl
@@ -783,7 +784,15 @@ def configured_local_path(local_rel: str) -> Path:
     return resolved
 
 
-def http_get(url: str, headers: dict | None = None, timeout: float = 30, retries: int = 2) -> str:
+def http_get(url: str, headers: dict | None = None, timeout: float = 30, retries: int = 2,
+             label: str | None = None) -> str:
+    """GET ``url``, retrying transient failures with jittered backoff.
+
+    ``retries`` counts retries after the first attempt (the default of 2 is
+    three attempts), and ``timeout`` applies per attempt. ``label`` names the
+    source being fetched so every retry line in the run log can be attributed
+    to it; without one the redacted URL identifies the address.
+    """
     problem = source_url_problem(url)
     if problem:
         raise RuntimeError(f"GET {safe_url(url) or 'source'} refused: {problem}")
@@ -803,20 +812,46 @@ def http_get(url: str, headers: dict | None = None, timeout: float = 30, retries
             # honour Retry-After and use the same bounded backoff as link checks.
             retryable = exc.code in (408, 425, 429) or exc.code >= 500
             if retryable and attempt + 1 < attempts:
-                time.sleep(_retry_delay(exc, attempt))
+                delay = _retry_delay(exc, attempt)
+                _log_retry(label, url, attempt, attempts, error_text(exc, url), delay)
+                time.sleep(delay)
                 continue
             break
         except (urllib.error.URLError, TimeoutError, socket.timeout,
                 ConnectionError, OSError) as exc:
             last = exc
             if attempt + 1 < attempts:
-                time.sleep(min(2 ** attempt, 4))
+                delay = _backoff_delay(attempt, cap=4.0)
+                _log_retry(label, url, attempt, attempts, error_text(exc, url), delay)
+                time.sleep(delay)
                 continue
             break
         except Exception as exc:  # noqa: BLE001 - preserve an actionable diagnostic
             last = exc
             break
     raise RuntimeError(f"GET {safe_url(url)} failed: {error_text(last or RuntimeError('unknown error'), url)}")
+
+
+def _backoff_delay(attempt: int, cap: float = 8.0) -> float:
+    """Exponential backoff with equal jitter, capped at ``cap`` seconds.
+
+    ``attempt`` counts the attempts already made, so the first retry waits half
+    to one second. Half of the window is always waited - jitter must not turn a
+    backoff into a busy retry - and the other half is random, which keeps the
+    workflow's scheduled retries from landing on the same instant as one
+    another against an upstream that is already struggling.
+    """
+    base = min(2 ** attempt, cap)
+    return base / 2 + random.uniform(0.0, base / 2)
+
+
+def _log_retry(label: str | None, url: str, attempt: int, attempts: int,
+               reason: str, delay: float) -> None:
+    subject = str(label or "").strip()
+    target = safe_url(url)
+    who = f"{subject} ({target})" if subject else target
+    log(f"[retry] {who}: attempt {attempt + 1}/{attempts} failed ({reason}); "
+        f"retrying in {delay:.1f}s")
 
 
 def source_mirror_urls(src: dict, url: str) -> list[tuple[str, str]]:
@@ -898,7 +933,7 @@ def fetch_source_text(src: dict) -> str:
     if problem:
         raise RuntimeError(f"refusing to fetch {safe_url(url) or 'source'}: {problem}")
     try:
-        text = http_get(url)
+        text = http_get(url, label=src.get("name"))
         src["_fetch_method"] = "direct"
         return text
     except Exception as exc:  # noqa: BLE001
@@ -906,7 +941,7 @@ def fetch_source_text(src: dict) -> str:
         # falls back: one unreachable host costs a retry, not the source.
         for mirror, how in source_mirror_urls(src, url):
             try:
-                text = http_get(mirror)
+                text = http_get(mirror, label=src.get("name"))
             except Exception as mirror_error:  # noqa: BLE001
                 log(f"  mirror failed ({how}: {safe_url(mirror)}): "
                     f"{error_text(mirror_error, mirror)}")
@@ -940,7 +975,7 @@ def fetch_source_text(src: dict) -> str:
         token = os.environ.get("GH_TOKEN")
         if token:
             headers["Authorization"] = f"Bearer {token}"
-        return http_get(api, headers=headers)
+        return http_get(api, headers=headers, label=src.get("name"))
 
 
 # --------------------------------------------------------------------------- #
@@ -1125,7 +1160,7 @@ def parse_w3u(src: dict, root_text: str, issues: list[str] | None = None) -> lis
                 continue
             seen_urls.add(group_url)
             try:
-                child = _loads_w3u_json(http_get(group_url, retries=1))
+                child = _loads_w3u_json(http_get(group_url, retries=1, label=src.get("name")))
             except Exception as exc:  # noqa: BLE001
                 message = f"nested group '{group_name}' fetch failed: {error_text(exc, group_url)}"
                 log(f"    ! {message}")
@@ -1275,13 +1310,15 @@ def audit_reference_source(item: dict) -> dict:
             "X-GitHub-Api-Version": "2022-11-28",
         }
         metadata_url = f"https://api.github.com/repos/{repository}"
-        metadata = json.loads(http_get(metadata_url, headers=headers, timeout=20, retries=1))
+        metadata = json.loads(http_get(metadata_url, headers=headers, timeout=20, retries=1,
+                                       label=name))
         ref = item.get("ref") or metadata.get("default_branch") or "main"
         tree_url = (
             f"https://api.github.com/repos/{repository}/git/trees/"
             f"{urllib.parse.quote(ref)}?recursive=1"
         )
-        tree_data = json.loads(http_get(tree_url, headers=headers, timeout=20, retries=1))
+        tree_data = json.loads(http_get(tree_url, headers=headers, timeout=20, retries=1,
+                                        label=name))
         tree = tree_data.get("tree") or []
         playlist_files = sorted(
             entry.get("path", "") for entry in tree
@@ -1428,7 +1465,7 @@ def _retry_delay(error: urllib.error.HTTPError, attempt: int) -> float:
                 return min(10.0, max(0.0, seconds))
             except (TypeError, ValueError, OverflowError):
                 pass
-    return min(2 ** attempt, 8)
+    return _backoff_delay(attempt, cap=8.0)
 
 
 def _classify_stream_body(channel: Channel, body: bytes, content_type: str) -> Channel:
@@ -1881,7 +1918,7 @@ def check_channel(
                 host_limiter.record_connection_failure(channel.url)
             reason = _connection_reason(exc)
             if attempt + 1 < attempts:
-                time.sleep(min(2 ** attempt, 8))
+                time.sleep(_backoff_delay(attempt, cap=8.0))
                 continue
             channel.status, channel.reason = "unverified", reason
             return channel
@@ -3219,6 +3256,15 @@ def main() -> int:
                 else:
                     fetched_channels, epg = [], []
                     stat["status"] = "failed"
+
+            if fetched_from != "source":
+                # A degraded source must be visible in the Actions run itself,
+                # not only in STATUS.md: name it, say what it cost the run, and
+                # keep going - one feed down is a warning, not a failed job.
+                fallback = ("kept its previous cached copy" if fetched_from == "cache"
+                            else "contributed no channels this run")
+                log(f"::warning title=Source degraded::{name}: "
+                    f"{stat.get('error') or 'fetch failed'} - {fallback}")
 
             stat["found"] = len(fetched_channels)
             if parse_issues and fetched_from == "source":
