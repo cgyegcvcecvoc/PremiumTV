@@ -51,16 +51,28 @@ jobs:
           args=()
           if [ "$APPLY" = "true" ]; then args+=(--apply); fi
           python3 scripts/report_intake.py "${args[@]}" --json-out report-intake.json
+
+      - name: Summarize report intake
+        if: always()
+        run: |
           {
             echo "### Channel report intake"
             echo ""
             python3 - <<'PY'
-            import json
-            data = json.load(open("report-intake.json"))
+            import json, pathlib
+            path = pathlib.Path("report-intake.json")
+            if not path.is_file():
+                print("Intake did not write `report-intake.json`; see the step log above.")
+                raise SystemExit(0)
+            data = json.loads(path.read_text())
             print(f"- checked: **{data['checked']}**")
             print(f"- fixed and closed: **{data['resolved']}**")
             print(f"- still open: **{data['open']}**")
             print(f"- skipped (no report block): **{data['skipped']}**")
+            if data.get("error"):
+                print(f"- **API error:** {data['error']}")
+            for failure in data.get("errors", []):
+                print(f"- **GitHub {failure['action']} failed:** #{failure['issue']}")
             for item in data["issues"]:
                 state = "fixed" if item["resolved"] else "open"
                 print(f"- #{item['issue']} {item['channel']}: {state} — {item['reason']}")

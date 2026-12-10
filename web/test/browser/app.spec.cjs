@@ -208,36 +208,32 @@ test("offline app shell and cached library reopen without a network", async ({
     });
     return;
   }
-  // The guide data (data/epg.json) is not precached with the shell: it is cached
-  // by the prefetch that starts right after the library loads. On the very first
-  // load that prefetch can outrun the worker install, so it never enters the
-  // cache and the offline relaunch then races a request the worker cannot serve.
-  // Reload once online first, so this load is under the worker from its first
-  // request and the cached library is complete before the network is cut.
-  await page.reload({ waitUntil: "domcontentloaded" });
-  await expect(page.locator(".category-card")).toHaveCount(groupCount);
-  await page.getByRole("tab", { name: "TV guide", exact: true }).click();
-  // Listings depend on the published guide having a programme that runs from
-  // now; a stale guide is an honest empty state, not a failure of this test.
-  await expect(
-    page.locator(".guide-channel, #guide-empty").first(),
-  ).toBeVisible();
-  // A visible notice means the guide failed to load, which must fail this test
-  // instead of looking like a stale but honest empty guide.
-  await expect(page.locator("#guide-notice")).toBeHidden();
-  const hadGuideListings = (await page.locator(".guide-channel").count()) > 0;
-  await page.getByRole("tab", { name: "Channels", exact: true }).click();
+  // First-visit guarantee: app.js starts ensureGuide() on every library load,
+  // and sw.js now precaches data/epg.json during install, so no extra online
+  // reload (or online Guide visit) is needed before cutting the network.
+  const guideCached = await page.evaluate(async () => {
+    const keys = await caches.keys();
+    const cache = await caches.open(
+      keys.find((k) => k.startsWith("premiumtv-web-")),
+    );
+    return Boolean(
+      (await cache.match("data/epg.json")) &&
+        (await cache.match("vendor/hls.min.js")) &&
+        (await cache.match("shared/report.js")),
+    );
+  });
+  expect(guideCached).toBe(true);
   await context.setOffline(true);
   await page.reload({ waitUntil: "domcontentloaded" });
   await expect(page.locator(".category-card")).toHaveCount(groupCount);
   await expect(page.locator("#offline-banner")).toBeVisible();
   await page.getByRole("tab", { name: "TV guide", exact: true }).click();
-  if (hadGuideListings) {
-    await expect(page.locator(".guide-channel").first()).toBeVisible();
-  } else {
-    await expect(page.locator("#guide-notice")).toBeHidden();
-    await expect(page.locator("#guide-empty")).toBeVisible();
-  }
+  // Whether rows render depends on the published guide having a programme on
+  // air right now; a failed offline guide load must surface #guide-notice.
+  await expect(page.locator("#guide-notice")).toBeHidden();
+  await expect(
+    page.locator(".guide-channel, #guide-empty").first(),
+  ).toBeVisible();
   await context.setOffline(false);
 });
 

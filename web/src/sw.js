@@ -18,12 +18,23 @@ const CORE = [
   "shared/personal.js",
   "shared/health.js",
   "shared/local-channels.js",
+  "shared/playback-recovery.js",
+  "shared/report.js",
+  "vendor/hls.min.js",
+  "vendor/mpegts.js",
   "data/meta.json",
   "data/channels.json",
   "data/groups.json",
+  // app.js starts ensureGuide() on every library load, so first-time visitors
+  // already fetch this file. Precaching it here puts that download under the
+  // worker instead of racing an uncontrolled first-load prefetch.
+  "data/epg.json",
   "data/vod.json",
   "data/events.json",
   "data/local-channels.json",
+  "relay.json",
+  "directory.html",
+  "media/premiumtv-test-card.jpg",
   "manifest.webmanifest",
   "icon-192.png",
   "icon-512.png",

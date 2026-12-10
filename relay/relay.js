@@ -838,7 +838,17 @@ function loadAllowlist(playlistPath) {
 
 function writeDescriptor(playlistPath, outPath) {
   const allowlist = loadAllowlist(playlistPath);
-  const doc = relayDescriptor({}, allowlist.size);
+  // Updating the feed count must not silently turn off an operator's configured
+  // relay or erase its public base URL. Unknown/malformed existing files still
+  // get the safe disabled default.
+  let existing = {};
+  try {
+    const parsed = JSON.parse(fs.readFileSync(outPath, 'utf8'));
+    if (parsed && typeof parsed === 'object' && !Array.isArray(parsed)) existing = parsed;
+  } catch (error) {
+    /* first generation */
+  }
+  const doc = relayDescriptor({ ...existing, channels: allowlist.size }, allowlist.size);
   fs.mkdirSync(path.dirname(outPath), { recursive: true });
   fs.writeFileSync(outPath, `${JSON.stringify(doc, null, 2)}\n`, 'utf8');
   return doc;

@@ -8,7 +8,7 @@ server, no build step — published with GitHub Pages.
 
 ## What the page does
 
-- **Download the apps.** The latest complete Stable release (currently **1.1.38** — steadier shelves on every client: no country or live playlist keeps a one-channel category, the per-category files can no longer advertise a retired event link, and the web player filters its library once per change, on Android TV, macOS, Linux and web). Every asset (Android APK, macOS .dmg/.pkg for Intel and Apple Silicon, Linux AppImage/.deb/tarball), file sizes, SHA-256 checksums and install help — all linking at the GitHub release assets. The build is promoted only after its APK and all four Mac installers are published, so the page never replaces working downloads with empty links. Retired preview builds are never listed.
+- **Download the apps.** The latest complete Stable release (currently **1.1.38** — steadier shelves on every client: no country or live playlist keeps a one-channel category, the per-category files can no longer advertise a retired event link, and the web player filters its library once per change, on Android TV, macOS, Linux and web). Every asset (Android APK, macOS .dmg/.pkg for Intel and Apple Silicon, Linux AppImage/.deb/tarball), file sizes, SHA-256 checksums and install help — all linking at the GitHub release assets. The build is promoted only after its APK, all four Mac installers and (from 1.0.8 on) both `SHA256SUMS-android.txt` and `SHA256SUMS-macos.txt` are published, so the page never replaces working downloads with empty links or an update the apps refuse to verify. Linux packages are uploaded by `linux-build.yml` after publication; the hub lists only the files attached to the promoted release. Retired preview builds are never listed.
 - **The best working M3U for your country.** The page detects the visitor's
   country in their browser (ipwho.is / ipapi.co / country.is — nothing is sent
   to us), preselects it, and offers the country's confirmed-working playlist:
@@ -32,7 +32,7 @@ server, no build step — published with GitHub Pages.
 
 It installs in place over every earlier build: Android `101380000` is above
 every released versionCode, and the Mac DMG replaces the old copy. Builds from
-1.1.0 on (and every 1.0.4–1.0.9 build through their own updater) find 1.1.36 in
+1.1.0 on (and every 1.0.4–1.0.9 build through their own updater) find 1.1.38 in
 **Settings → App updates**; the downloaded installer is checksum-verified before
 it is opened.
 

@@ -1047,6 +1047,7 @@
     $("player-browser-note").hidden = via !== "relay" && !restricted && !source.url.startsWith("http:");
     $("player-expand-picture").hidden = !expanded;
     player.play(playUrl, source.url, source, {
+      buildId: library.meta.build_id || "",
       onFatal: (fault) => {
         if (serial !== playerSerial) return; // a callback from a replaced feed
         // A direct attempt that failed is exactly what a relay exists for.

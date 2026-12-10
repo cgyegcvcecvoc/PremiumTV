@@ -172,6 +172,27 @@ class RebuildTest(unittest.TestCase):
         self.assertIn("Game Shows", report)
         self.assertIn("no guide entry", report)
 
+    def test_no_audit_keeps_an_existing_main_audit_untouched(self):
+        report = self.dir / "CATEGORIES.md"
+        audit_json = self.dir / "categories.json"
+        report.write_text("# Main audit\n", encoding="utf-8")
+        audit_json.write_text('{"main": true}\n', encoding="utf-8")
+        rc = rebuild_playlists.main([
+            str(self.playlist), "--guide", "", "--no-corpus", "--no-categories",
+            "--report", str(report), "--json", str(audit_json), "--no-audit",
+        ])
+        self.assertEqual(0, rc)
+        self.assertEqual("# Main audit\n", report.read_text(encoding="utf-8"))
+        self.assertEqual('{"main": true}\n', audit_json.read_text(encoding="utf-8"))
+        # Without --no-audit the same paths are refreshed.
+        rc = rebuild_playlists.main([
+            str(self.playlist), "--guide", "", "--no-corpus", "--no-categories",
+            "--report", str(report), "--json", str(audit_json),
+        ])
+        self.assertEqual(0, rc)
+        self.assertNotEqual("# Main audit\n", report.read_text(encoding="utf-8"))
+        self.assertNotEqual({"main": True}, __import__("json").loads(audit_json.read_text()))
+
 
 if __name__ == "__main__":
     unittest.main()

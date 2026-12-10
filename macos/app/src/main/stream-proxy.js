@@ -379,16 +379,26 @@ class StreamProxy {
     }
     const key = crypto.createHash('sha1').update(target).digest('hex');
     const cached = path.join(this.logoCacheDir, key);
+    const cachedMimeFile = `${cached}.mime`;
 
     try {
       const body = await fsp.readFile(cached);
+      if (!body.length) throw new Error('empty cache entry');
+      const stored = await readCachedLogoMime(cachedMimeFile);
+      const sniffed = sniffImageMime(body);
+      // Entries written before MIME sidecars existed had no recorded type;
+      // keep those whose bytes still identify an image, and refetch entries
+      // whose magic bytes were destroyed by the old UTF-8 round-trip.
+      if (!stored && !sniffed) throw new Error('unrecognised legacy cache entry');
+      const contentType = sniffed || stored;
       response.writeHead(200, {
-        'content-type': MIME_TYPES[path.extname(cached)] || 'image/png',
+        'content-type': contentType,
+        'x-content-type-options': 'nosniff',
         'cache-control': 'public, max-age=86400',
       });
       return response.end(body);
     } catch (error) {
-      /* not cached yet */
+      /* not cached yet (or an unreadable legacy entry to replace) */
     }
 
     let upstream;
@@ -403,20 +413,104 @@ class StreamProxy {
       return response.end('logo unreachable');
     }
     if (!upstream.ok) {
+      try { await upstream.body?.cancel(); } catch (error) { /* already closed */ }
       response.writeHead(upstream.status, { 'content-type': 'text/plain' });
       return response.end('logo unavailable');
     }
+    const declaredLength = Number(upstream.headers.get('content-length'));
+    if (Number.isFinite(declaredLength) && declaredLength > MAX_LOGO_BYTES) {
+      try { await upstream.body?.cancel(); } catch (error) { /* already closed */ }
+      response.writeHead(413, { 'content-type': 'text/plain' });
+      return response.end('logo too large');
+    }
 
-    const body = Buffer.from(await readLimited(upstream, MAX_LOGO_BYTES));
-    const contentType = upstream.headers.get('content-type') || 'image/png';
+    let body;
+    try {
+      // Binary-safe: PNG/JPEG/WebP bytes are not UTF-8 text, and decoding them
+      // to a string replaces invalid sequences with U+FFFD before caching.
+      body = await readLimitedBuffer(upstream, MAX_LOGO_BYTES);
+    } catch (error) {
+      const tooLarge = error && error.code === 'RESPONSE_TOO_LARGE';
+      response.writeHead(tooLarge ? 413 : 502, { 'content-type': 'text/plain' });
+      return response.end(tooLarge ? 'logo too large' : 'logo read failed');
+    }
+    if (!body.length) {
+      response.writeHead(502, { 'content-type': 'text/plain' });
+      return response.end('empty logo');
+    }
+    const contentType = resolveLogoMime(body, upstream.headers.get('content-type'));
+    if (!contentType) {
+      response.writeHead(502, { 'content-type': 'text/plain' });
+      return response.end('logo was not an image');
+    }
     try {
       await fsp.mkdir(this.logoCacheDir, { recursive: true });
       await fsp.writeFile(cached, body);
+      await fsp.writeFile(cachedMimeFile, `${contentType}\n`, 'utf8');
     } catch (error) {
       /* caching is best-effort */
     }
-    response.writeHead(200, { 'content-type': contentType, 'cache-control': 'public, max-age=86400' });
+    response.writeHead(200, {
+      'content-type': contentType,
+      'x-content-type-options': 'nosniff',
+      'cache-control': 'public, max-age=86400',
+    });
     return response.end(body);
+  }
+}
+
+const IMAGE_MIME_RE = /^image\/(?:png|jpe?g|gif|webp|avif|bmp|svg\+xml|x-icon|vnd\.microsoft\.icon)$/i;
+
+function safeImageMime(raw) {
+  const value = String(raw || '').split(';', 1)[0].trim().toLowerCase();
+  if (value === 'image/jpg') return 'image/jpeg';
+  if (value === 'image/vnd.microsoft.icon') return 'image/x-icon';
+  return IMAGE_MIME_RE.test(value) ? value : '';
+}
+
+/** Magic-byte sniffing first: hosts often label JPEGs image/png or octet-stream. */
+function sniffImageMime(body) {
+  if (!Buffer.isBuffer(body) || body.length < 4) return '';
+  if (body.length >= 8 && body.subarray(0, 8).equals(Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a]))) {
+    return 'image/png';
+  }
+  if (body[0] === 0xff && body[1] === 0xd8 && body[2] === 0xff) return 'image/jpeg';
+  const head = body.subarray(0, 12).toString('latin1');
+  if (head.startsWith('GIF87a') || head.startsWith('GIF89a')) return 'image/gif';
+  if (head.startsWith('RIFF') && head.slice(8, 12) === 'WEBP') return 'image/webp';
+  if (body.length >= 12 && head.slice(4, 8) === 'ftyp' && /^(avif|avis)/.test(head.slice(8, 12))) return 'image/avif';
+  if (head.startsWith('BM') && body.length >= 14) return 'image/bmp';
+  if (body[0] === 0x00 && body[1] === 0x00 && body[2] === 0x01 && body[3] === 0x00) return 'image/x-icon';
+  const textHead = body.subarray(0, 1024).toString('utf8').replace(/^\uFEFF/, '').trimStart();
+  if (/^(?:<\?xml[\s>]|<!--|<!doctype\s+svg\b|<svg[\s>])/i.test(textHead) && /<svg[\s>]/i.test(textHead)) {
+    return 'image/svg+xml';
+  }
+  return '';
+}
+
+function looksLikeHtml(body) {
+  const head = body.subarray(0, 512).toString('utf8').replace(/^\uFEFF/, '').trimStart();
+  return /^(?:<!doctype\s+html\b|<html[\s>]|<head[\s>])/i.test(head);
+}
+
+/** Known image MIME, or '' for empty/HTML/non-image bodies that must not be cached. */
+function resolveLogoMime(body, upstreamType) {
+  const sniffed = sniffImageMime(body);
+  if (sniffed) return sniffed;
+  if (!body || !body.length || looksLikeHtml(body)) return '';
+  // Only trust an upstream image/* type for binary formats whose magic is not
+  // one we parse above; SVG must actually contain an <svg> root.
+  const declared = safeImageMime(upstreamType);
+  return declared && declared !== 'image/svg+xml' ? declared : '';
+}
+
+async function readCachedLogoMime(file) {
+  try {
+    const raw = await fsp.readFile(file, 'utf8');
+    if (raw.length > 80) return '';
+    return safeImageMime(raw);
+  } catch (error) {
+    return '';
   }
 }
 
@@ -536,15 +630,38 @@ function absoluteUrl(uri, baseUrl) {
   }
 }
 
-async function readLimited(response, maxBytes) {
+async function readLimitedBuffer(response, maxBytes) {
+  if (!response.body) {
+    const body = Buffer.from(await response.arrayBuffer());
+    if (body.length > maxBytes) {
+      const error = new Error('response is larger than the app accepts');
+      error.code = 'RESPONSE_TOO_LARGE';
+      throw error;
+    }
+    return body;
+  }
   const chunks = [];
   let total = 0;
-  for await (const chunk of Readable.fromWeb(response.body)) {
-    total += chunk.length;
-    if (total > maxBytes) throw new Error('response is larger than the app accepts');
-    chunks.push(chunk);
+  try {
+    for await (const chunk of Readable.fromWeb(response.body)) {
+      const bytes = Buffer.isBuffer(chunk) ? chunk : Buffer.from(chunk);
+      total += bytes.length;
+      if (total > maxBytes) {
+        const error = new Error('response is larger than the app accepts');
+        error.code = 'RESPONSE_TOO_LARGE';
+        throw error;
+      }
+      chunks.push(bytes);
+    }
+  } catch (error) {
+    try { await response.body.cancel().catch(() => {}); } catch (cancelError) { /* locked/closed */ }
+    throw error;
   }
-  return Buffer.concat(chunks).toString('utf8');
+  return Buffer.concat(chunks, total);
+}
+
+async function readLimited(response, maxBytes) {
+  return (await readLimitedBuffer(response, maxBytes)).toString('utf8');
 }
 
 module.exports = {
@@ -555,7 +672,11 @@ module.exports = {
   absoluteUrl,
   inferMediaContentType,
   looksLikeExtM3uHead,
+  sniffImageMime,
+  resolveLogoMime,
+  readLimitedBuffer,
   LISTEN_HOST,
+  MAX_LOGO_BYTES,
   MAX_STREAM_SESSIONS,
   STREAM_SESSION_TTL_MS,
 };

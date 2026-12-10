@@ -182,7 +182,9 @@ class SharedClockRuleTests(unittest.TestCase):
                          "the web player must not fork the shared clock")
         self.assertIn('"shared/live-clock.js"', text("web/src/sw.js"))
         self.assertIn('shared/live-clock.js', text("web/src/index.html"))
-        self.assertIn("live-clock.js", text("web/tools/verify_export.py"))
+        verifier = text("web/tools/verify_export.py")
+        self.assertIn("for name in web_build.SHARED:", verifier)
+        self.assertIn('(ROOT / "macos/app/src/renderer" / name).read_bytes()', verifier)
 
     def test_the_web_player_reads_kickoffs_through_the_clock_zone(self):
         app = text("web/src/app.js")

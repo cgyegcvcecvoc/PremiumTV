@@ -42,7 +42,7 @@ function parseInstant(value) {
   if (!text) return null;
   const match = ISO_RE.exec(text);
   if (!match) return null;
-  const [, year, month, day, hour, minute, second] = match;
+  const [, year, month, day, hour, minute, second, zone] = match;
   const fields = {
     month: Number(month), day: Number(day),
     hour: Number(hour || 0), minute: Number(minute || 0), second: Number(second || 0),
@@ -50,17 +50,29 @@ function parseInstant(value) {
   // Impossible calendar dates are rejected rather than rolled forward, the same
   // rule the XMLTV parser applies: a typo in the published support date must
   // not silently move the sunset into another month.
-  const daysInMonth = new Date(Date.UTC(Number(year), fields.month, 0)).getUTCDate();
   if (fields.month < 1 || fields.month > 12) return null;
+  const daysInMonth = new Date(Date.UTC(Number(year), fields.month, 0)).getUTCDate();
   if (fields.day < 1 || fields.day > daysInMonth) return null;
   if (fields.hour > 23 || fields.minute > 59 || fields.second > 59) return null;
+  if (zone && hour === undefined) return null;
+  let offsetMinutes = 0;
+  if (zone && zone !== 'Z') {
+    const sign = zone[0] === '-' ? -1 : 1;
+    const digits = zone.slice(1).replace(':', '');
+    const zoneHours = Number(digits.slice(0, 2));
+    const zoneMinutes = Number(digits.slice(2, 4));
+    if (zoneHours > 23 || zoneMinutes > 59) return null;
+    offsetMinutes = sign * (zoneHours * 60 + zoneMinutes);
+  }
   const millis = Date.UTC(
     Number(year), fields.month - 1, fields.day,
     fields.hour, fields.minute, fields.second,
   );
   if (Number.isNaN(millis)) return null;
-  const dateOnly = !hour && !minute && !second;
-  return dateOnly ? millis + DAY_MS - 1 : millis;
+  // An explicit time component (including T00:00) is an instant, never a
+  // whole-day date; local wall time ahead of UTC is earlier in UTC and vice versa.
+  const dateOnly = hour === undefined;
+  return dateOnly ? millis + DAY_MS - 1 : millis - offsetMinutes * 60 * 1000;
 }
 
 /** "Nov 16, 2026" in UTC, so the date reads the same on every machine. */

@@ -3,30 +3,45 @@
 (function (root) {
   "use strict";
   const memory = new Map();
+  // Keys whose latest write/remove could not reach localStorage (for example
+  // QuotaExceededError on setItem while getItem still succeeds). Reading those
+  // keys back from localStorage would resurrect stale state, so once storage
+  // fails - globally or for one key - the in-memory copy wins.
+  const memoryOnly = new Set();
   let persistent = true;
+  function fromMemory(key) {
+    return memory.has(key) ? memory.get(key) : null;
+  }
   const storage = {
     getItem(key) {
+      if (!persistent || memoryOnly.has(key)) return fromMemory(key);
       try {
         return root.localStorage.getItem(key);
       } catch (_) {
         persistent = false;
-        return memory.get(key) || null;
+        memoryOnly.add(key);
+        return fromMemory(key);
       }
     },
     setItem(key, value) {
-      memory.set(key, String(value));
+      const text = String(value);
+      memory.set(key, text);
       try {
-        root.localStorage.setItem(key, String(value));
+        root.localStorage.setItem(key, text);
+        memoryOnly.delete(key);
       } catch (_) {
         persistent = false;
+        memoryOnly.add(key);
       }
     },
     removeItem(key) {
       memory.delete(key);
       try {
         root.localStorage.removeItem(key);
+        memoryOnly.delete(key);
       } catch (_) {
         persistent = false;
+        memoryOnly.add(key);
       }
     },
   };

@@ -55,14 +55,29 @@ class Release1137Tests(unittest.TestCase):
         self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
 
     def test_no_published_playlist_has_a_one_channel_category(self):
-        for name in ("playlists/PremiumTV.m3u", "playlists/live/USA.m3u",
-                     "playlists/countries/USA.m3u"):
+        sys.path.insert(0, str(ROOT / "scripts"))
+        import categorize  # noqa: E402
+        import scraper  # noqa: E402
+
+        # Curated shelves (and their Backups split, e.g. a lone Sports spare in
+        # Priority_Channels.m3u), Other and the app notice are exempt by design;
+        # every other one-channel group must fold on every published playlist.
+        exempt = (
+            set(categorize.CURATED_CATEGORIES)
+            | {categorize.backup_group(c) for c in categorize.CURATED_CATEGORIES}
+            | {categorize.OTHER, NOTICE_GROUP}
+        )
+        for name in ("playlists/PremiumTV.m3u", "playlists/Priority_Channels.m3u",
+                     "playlists/live/USA.m3u", "playlists/countries/USA.m3u"):
             with self.subTest(playlist=name):
                 singles = sorted(
                     group for group, count in group_counts(name).items()
-                    if count == 1 and group != NOTICE_GROUP
+                    if count == 1 and group not in exempt
                 )
                 self.assertEqual([], singles)
+                channels, _ = scraper.parse_m3u((ROOT / name).read_text(encoding="utf-8"), name)
+                self.assertEqual([], categorize.fold_singleton_groups(channels),
+                                 f"{name} still has a foldable singleton")
 
     def test_the_notice_entry_survives_a_rebuild_unclassified(self):
         sys.path.insert(0, str(ROOT / "scripts"))

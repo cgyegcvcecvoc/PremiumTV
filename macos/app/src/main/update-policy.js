@@ -154,12 +154,15 @@ function selectStableUpdate(releases, currentVersion, arch = 'arm64', platform =
       candidate && candidate.name === checksumAssetName(platform) &&
       typeof candidate.browser_download_url === 'string' &&
       candidate.browser_download_url.startsWith('https://'));
+    // An installer without its checksum file cannot be verified; offering it
+    // now would fail only after a full download (same rule as Android).
+    if (!checksum) continue;
     const candidate = {
       version,
       tag: `v${version}`,
       assetName,
       installerUrl: asset.browser_download_url,
-      checksumUrl: checksum ? checksum.browser_download_url : null,
+      checksumUrl: checksum.browser_download_url,
       installerSize: Number(asset.size) || 0,
       releaseUrl: typeof release.html_url === 'string' ? release.html_url : '',
     };

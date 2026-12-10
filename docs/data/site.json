@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-09T23:31:00Z",
+ "generated_utc": "2026-12-10T00:00:00Z",
  "repo": {
   "owner": "cgyegcvcecvoc",
   "name": "PremiumTV",
@@ -2226,7 +2226,7 @@
   "unique_channels": 15788,
   "backup_feeds": 4039,
   "channels_with_backups": 2237,
-  "categories": 106,
+  "categories": 103,
   "countries": 182,
   "qualities": {
    "4k": 7,
@@ -2469,7 +2469,7 @@
    },
    {
     "name": "International",
-    "channels": 3269,
+    "channels": 3270,
     "backups": 390,
     "samples": [
      "Суспільне Суми Ⓢ",
@@ -2590,7 +2590,7 @@
    {
     "name": "Europe",
     "channels": 431,
-    "backups": 10,
+    "backups": 11,
     "samples": [
      "ЕГЭ ТВ",
      "Красная линия",
@@ -2814,8 +2814,8 @@
    },
    {
     "name": "Australia",
-    "channels": 119,
-    "backups": 19,
+    "channels": 121,
+    "backups": 20,
     "samples": [
      "10 HD",
      "10 Peach",
@@ -3438,7 +3438,7 @@
    {
     "name": "R. de Murcia",
     "channels": 4,
-    "backups": 1,
+    "backups": 0,
     "samples": [
      "Arabí TV",
      "Arabi TV",
@@ -3757,36 +3757,6 @@
     "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/PremiumTV.m3u"
    },
    {
-    "name": "Adelaide",
-    "channels": 1,
-    "backups": 1,
-    "samples": [
-     "Channel 44"
-    ],
-    "file": "",
-    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/PremiumTV.m3u"
-   },
-   {
-    "name": "Brisbane",
-    "channels": 1,
-    "backups": 0,
-    "samples": [
-     "Channel 9 (Gold Coast)"
-    ],
-    "file": "",
-    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/PremiumTV.m3u"
-   },
-   {
-    "name": "Oceania",
-    "channels": 1,
-    "backups": 0,
-    "samples": [
-     "Kordia TV"
-    ],
-    "file": "",
-    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/PremiumTV.m3u"
-   },
-   {
     "name": "Other",
     "channels": 472,
     "backups": 71,
@@ -3804,6 +3774,21 @@
   ]
  },
  "changelog": [
+  {
+   "id": "2026-12-10",
+   "date": "2026-12-10",
+   "title": "Adversarial review: updater, report, CI and offline fixes",
+   "body_md": "- **Relay and bot-published data cannot drift silently.** `relay/relay.json` (4,277 feeds) and `relay/README.md` were regenerated and `scripts/sync_relay_metadata.py` keeps them in step with `PremiumTV.m3u` without dropping operator keys (`enabled`, `base`, provider). All six data publishers sync and check the relay descriptor and run the blocker suites before committing, and `ci.yml` now follows each publisher via `workflow_run` at the run's `head_sha`, because `GITHUB_TOKEN` bot commits do not fire `push` workflows.\n- **Category folding reaches a fixed point.** Folding one pair of one-channel shelves could leave another behind; `categorize.fold_singleton_groups()` now repeats until no foldable singleton remains, `tests/test_release_1137.py` also checks `Priority_Channels.m3u` (curated shelves and their Backups split stay exempt), and `rebuild_playlists.py --no-audit` lets a secondary rebuild leave the main audit alone. Main, priority and shelf playlists were rebuilt with no channel lost.\n- **Desktop updater and proxy hardening.** `/logo/` reads bytes rather than UTF-8 text, sniffs image MIME types with a `.mime` sidecar, refetches previously corrupted cache entries, caps streamed downloads (`413`/`502`) and sends `nosniff`. The XMLTV reader keeps repeated `<title>`/`<desc>`/`<sub-title>` values (first non-empty, matching the bundle builder) and the first valid `<icon>`; notice timestamps honour numeric UTC offsets. Release selection requires an HTTPS `SHA256SUMS-{macos,linux}.txt` asset, downloads fail fast without it, manifest/checksum reads are streamed and time-bounded, and a verified installer's SHA-256 is persisted and re-checked offline before cache reuse and before opening the installer.\n- **Android updater parity (static tests only; no local JDK/SDK).** `AppUpdateManager.kt` applies the same HTTPS `SHA256SUMS-android.txt` gate before downloading, saves `ETag` only after release selection succeeds, persists the verified APK digest and re-validates cached installers on `Dispatchers.IO` (with a one-time migration for pre-digest downloads), clears stale digests whenever downloaded state is dropped, and rejects a size-mismatched APK at install time without hashing on the UI path.\n- **Report service and intake fail closed.** `report/worker.js` renders untrusted fields in CommonMark code spans/fences sized past internal backtick runs, `\\uXXXX`-escapes `&`, `<`, `>` and `--` in the hidden report block so it cannot close the HTML comment early, enforces the 8 KB limit on streamed bytes regardless of `Content-Length`, and answers `502` if existing reports cannot be checked instead of risking duplicates. `scripts/report_intake.py` exits `2` (recording `error`) when open reports cannot be listed — falling back from a Search API `403` to open-issue title filtering — exits `1` when an `--apply` GitHub write fails (`errors`), and parses the playlist once per run; `channel-reports.yml` always publishes that JSON to the step summary.\n- **Web storage, offline shell and export verification.** `web/src/store.js` no longer reads stale `localStorage` values back after a quota-blocked write or removal. `sw.js` precaches all eight shared policies, both lazy player libraries and `data/epg.json` (which `app.js` already fetches on every first load), removing the first-visit offline race. `build_id` now hashes copied vendor bundles, media, `PremiumTV.m3u` and `package-lock.json` as well as app/shared/data files, `player.js` loads `vendor/*` with `?v=<build_id>`, and `verify_export.py` recomputes the digest and checks every shared module, vendor bundle, precache entry and versioned HTML reference.\n- **Download site and hub gates.** `build_site_data.py` holds back releases that have only one updater checksum sidecar (required for both from 1.0.8 on), an explicitly zero-byte installer or an asset still uploading; Linux packages remain post-publish optional per `verify_release_assets.py`, and `hub/build_data.py` now links only Linux and checksum files actually attached to the promoted release instead of unconditional URLs. Stale `docs/README.md` copy that said updaters find `1.1.36` now says `1.1.38`.",
+   "bullets": [
+    "**Relay and bot-published data cannot drift silently.** `relay/relay.json` (4,277 feeds) and `relay/README.md` were regenerated and `scripts/sync_relay_metadata.py` keeps them in step with `PremiumTV.m3u` without dropping operator keys (`enabled`, `base`, provider). All six data publishers sync and check the relay descriptor and run the blocker suites before committing, and `ci.yml` now follows each publisher via `workflow_run` at the run's `head_sha`, because `GITHUB_TOKEN` bot commits do not fire `push` workflows.",
+    "**Category folding reaches a fixed point.** Folding one pair of one-channel shelves could leave another behind; `categorize.fold_singleton_groups()` now repeats until no foldable singleton remains, `tests/test_release_1137.py` also checks `Priority_Channels.m3u` (curated shelves and their Backups split stay exempt), and `rebuild_playlists.py --no-audit` lets a secondary rebuild leave the main audit alone. Main, priority and shelf playlists were rebuilt with no channel lost.",
+    "**Desktop updater and proxy hardening.** `/logo/` reads bytes rather than UTF-8 text, sniffs image MIME types with a `.mime` sidecar, refetches previously corrupted cache entries, caps streamed downloads (`413`/`502`) and sends `nosniff`. The XMLTV reader keeps repeated `<title>`/`<desc>`/`<sub-title>` values (first non-empty, matching the bundle builder) and the first valid `<icon>`; notice timestamps honour numeric UTC offsets. Release selection requires an HTTPS `SHA256SUMS-{macos,linux}.txt` asset, downloads fail fast without it, manifest/checksum reads are streamed and time-bounded, and a verified installer's SHA-256 is persisted and re-checked offline before cache reuse and before opening the installer.",
+    "**Android updater parity (static tests only; no local JDK/SDK).** `AppUpdateManager.kt` applies the same HTTPS `SHA256SUMS-android.txt` gate before downloading, saves `ETag` only after release selection succeeds, persists the verified APK digest and re-validates cached installers on `Dispatchers.IO` (with a one-time migration for pre-digest downloads), clears stale digests whenever downloaded state is dropped, and rejects a size-mismatched APK at install time without hashing on the UI path.",
+    "**Report service and intake fail closed.** `report/worker.js` renders untrusted fields in CommonMark code spans/fences sized past internal backtick runs, `\\uXXXX`-escapes `&`, `<`, `>` and `--` in the hidden report block so it cannot close the HTML comment early, enforces the 8 KB limit on streamed bytes regardless of `Content-Length`, and answers `502` if existing reports cannot be checked instead of risking duplicates. `scripts/report_intake.py` exits `2` (recording `error`) when open reports cannot be listed — falling back from a Search API `403` to open-issue title filtering — exits `1` when an `--apply` GitHub write fails (`errors`), and parses the playlist once per run; `channel-reports.yml` always publishes that JSON to the step summary.",
+    "**Web storage, offline shell and export verification.** `web/src/store.js` no longer reads stale `localStorage` values back after a quota-blocked write or removal. `sw.js` precaches all eight shared policies, both lazy player libraries and `data/epg.json` (which `app.js` already fetches on every first load), removing the first-visit offline race. `build_id` now hashes copied vendor bundles, media, `PremiumTV.m3u` and `package-lock.json` as well as app/shared/data files, `player.js` loads `vendor/*` with `?v=<build_id>`, and `verify_export.py` recomputes the digest and checks every shared module, vendor bundle, precache entry and versioned HTML reference.",
+    "**Download site and hub gates.** `build_site_data.py` holds back releases that have only one updater checksum sidecar (required for both from 1.0.8 on), an explicitly zero-byte installer or an asset still uploading; Linux packages remain post-publish optional per `verify_release_assets.py`, and `hub/build_data.py` now links only Linux and checksum files actually attached to the promoted release instead of unconditional URLs. Stale `docs/README.md` copy that said updaters find `1.1.36` now says `1.1.38`."
+   ]
+  },
   {
    "id": "2026-12-08",
    "date": "2026-12-08",

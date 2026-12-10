@@ -272,6 +272,40 @@ def asset_digest(asset: dict) -> str | None:
 MAC_ASSET_SUFFIXES = ("mac-arm64.dmg", "mac-arm64.pkg", "mac-x64.dmg", "mac-x64.pkg")
 
 
+def raw_asset_names(release: dict | None) -> set[str]:
+    return {
+        str(a.get("name") or "")
+        for a in (release or {}).get("assets") or []
+        if isinstance(a, dict) and a.get("name")
+    }
+
+
+def usable_asset_map(release: dict | None) -> dict[str, dict]:
+    """Attached assets that are not known to be empty or still uploading.
+
+    Compact offline fixtures omit ``size``/``state``; when either is present
+    an explicit zero size or a non-``uploaded`` state is not a downloadable file.
+    """
+    usable: dict[str, dict] = {}
+    for asset in (release or {}).get("assets") or []:
+        if not isinstance(asset, dict):
+            continue
+        name = str(asset.get("name") or "")
+        if not name:
+            continue
+        size = asset.get("size")
+        if size is not None:
+            try:
+                if int(size) <= 0:
+                    continue
+            except (TypeError, ValueError):
+                continue
+        if str(asset.get("state") or "uploaded") != "uploaded":
+            continue
+        usable[name] = asset
+    return usable
+
+
 def mac_assets_for(version: str, releases: list[dict]) -> tuple[set[str], dict | None, str | None]:
     """The Mac installer names belonging to a canonical stable version.
 
@@ -289,10 +323,54 @@ def mac_assets_for(version: str, releases: list[dict]) -> tuple[set[str], dict |
             continue
         if release.get("draft") or release.get("prerelease"):
             continue
-        available = {a.get("name", "") for a in release.get("assets") or []}
+        available = set(usable_asset_map(release))
         if required.issubset(available):
             return required, release, mac_version
     return set(), None, mac_version
+
+
+def release_asset_problems(release: dict, releases: list[dict]) -> list[str]:
+    """Why ``release`` cannot be promoted as the complete stable download.
+
+    Matches the updater/release contract in ``verify_release_assets.py``: the
+    canonical APK plus all four Mac installers (on the three-part alias for a
+    four-part version). Linux packages stay optional because ``linux-build.yml``
+    uploads after publication. Releases old enough to predate checksum sidecars
+    keep their historical rule, but once either updater sidecar is attached both
+    ``SHA256SUMS-android.txt`` and ``SHA256SUMS-macos.txt`` must be present
+    (required for every release from 1.0.8 on, and for 1.0.6.1): both native
+    updaters refuse an update that has no HTTPS checksum file.
+    """
+    problems: list[str] = []
+    tag = release_tag(release)
+    if release.get("draft") or release.get("prerelease"):
+        return [f"{tag} is a draft or pre-release"]
+    match = re.fullmatch(r"v(\d+)\.(\d+)\.(\d+)(?:\.(\d+))?", tag)
+    if not match:
+        return [f"{tag} is not a stable version tag"]
+    if tag in RETIRED_TAGS or tag in ALIAS_TAGS:
+        return [f"{tag} is retired or a compatibility alias"]
+    version = ".".join(part for part in match.groups() if part is not None)
+    available = usable_asset_map(release)
+    _, mac_release, packaged = mac_assets_for(version, releases)
+    mac_name = packaged or macos_version(version) or version
+    mac_required = {f"PremiumTV-{mac_name}-{suffix}" for suffix in MAC_ASSET_SUFFIXES}
+    mac_available = usable_asset_map(mac_release)
+    apk = f"PremiumTV-{version}-debug.apk"
+    if apk not in available:
+        problems.append(apk)
+    problems.extend(name for name in sorted(mac_required) if name not in mac_available)
+    numbers = tuple(int(part) for part in match.groups() if part is not None)
+    sidecars_attached = (
+        "SHA256SUMS-android.txt" in raw_asset_names(release)
+        or "SHA256SUMS-macos.txt" in raw_asset_names(mac_release)
+    )
+    if numbers >= (1, 0, 8) or sidecars_attached:
+        if "SHA256SUMS-android.txt" not in available:
+            problems.append("SHA256SUMS-android.txt")
+        if "SHA256SUMS-macos.txt" not in mac_available:
+            problems.append("SHA256SUMS-macos.txt")
+    return problems
 
 
 def latest_complete_stable_release(releases: list[dict]) -> dict | None:
@@ -304,24 +382,13 @@ def latest_complete_stable_release(releases: list[dict]) -> dict | None:
     """
     candidates = []
     for release in releases:
-        tag = release_tag(release)
-        if release.get("draft") or release.get("prerelease"):
-            continue
-        match = re.fullmatch(r"v(\d+)\.(\d+)\.(\d+)(?:\.(\d+))?", tag)
+        match = re.fullmatch(r"v(\d+)\.(\d+)\.(\d+)(?:\.(\d+))?", release_tag(release))
         if not match:
             continue
-        version = ".".join(part for part in match.groups() if part is not None)
-        if tag in RETIRED_TAGS or tag in ALIAS_TAGS:
+        if release_asset_problems(release, releases):
             continue
-        available = {a.get("name", "") for a in release.get("assets") or []}
-        # The APK belongs to this release; the Mac installers may live on the
-        # compatibility alias, because macOS packaging needs three parts.
-        mac_required, mac_release, _ = mac_assets_for(version, releases)
-        mac_available = {a.get("name", "") for a in (mac_release or {}).get("assets") or []}
-        if (f"PremiumTV-{version}-debug.apk" in available
-                and mac_release is not None and mac_required <= mac_available):
-            numbers = tuple(int(part) for part in match.groups() if part is not None)
-            candidates.append((numbers + (0,) * (4 - len(numbers)), release))
+        numbers = tuple(int(part) for part in match.groups() if part is not None)
+        candidates.append((numbers + (0,) * (4 - len(numbers)), release))
     return max(candidates, key=lambda item: item[0])[1] if candidates else None
 
 

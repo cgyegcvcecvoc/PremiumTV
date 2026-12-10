@@ -250,6 +250,10 @@ function noticeHarness(t, { currentVersion = '1.0.4', noticeBody = DOCUMENT, now
           name: 'PremiumTV-1.0.9-mac-arm64.dmg',
           size: 10,
           browser_download_url: 'https://github.com/releases/PremiumTV-1.0.9-mac-arm64.dmg',
+        }, {
+          name: 'SHA256SUMS-macos.txt',
+          size: 90,
+          browser_download_url: 'https://github.com/releases/SHA256SUMS-macos.txt',
         }],
       }]), { status: 200, headers: { etag: 'W/"r1"' } });
     }
@@ -355,4 +359,15 @@ test('crossing the support end date escalates the cached notice on its own', asy
   assert.ok(escalated.notice, 'the notice survives the reopen');
   assert.equal(escalated.notice.level, 'end_of_support');
   assert.equal(escalated.notice.supportEnded, true);
+});
+
+test('parseInstant applies numeric timezone offsets and rejects impossible offsets', () => {
+  assert.equal(parseInstant('2026-12-21T00:00:00+05:00'), Date.UTC(2026, 11, 20, 19, 0, 0));
+  assert.equal(parseInstant('2026-12-21T12:00:00-04:30'), Date.UTC(2026, 11, 21, 16, 30, 0));
+  assert.equal(parseInstant('2026-12-21T00:00:00+0530'), Date.UTC(2026, 11, 20, 18, 30, 0));
+  // An explicit midnight is an instant at the start of the day, not end-of-day.
+  assert.equal(parseInstant('2026-12-21T00:00'), Date.UTC(2026, 11, 21, 0, 0, 0));
+  for (const value of ['2026-12-21Z', '2026-12-21T00:00:00+24:00', '2026-12-21T00:00:00+05:60']) {
+    assert.equal(parseInstant(value), null, value);
+  }
 });

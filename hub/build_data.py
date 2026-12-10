@@ -24,7 +24,9 @@ REL = "https://github.com/cgyegcvcecvoc/PremiumTV/releases/download"
 # Share the download page's complete-release gate: a stray local APK or draft
 # must never change the recommended Netlify download.
 sys.path.insert(0, os.path.join(ROOT, "scripts"))
-from build_site_data import load_releases, latest_complete_stable_release, release_tag
+from build_site_data import (
+    load_releases, latest_complete_stable_release, release_tag, usable_asset_map,
+)
 from release_version import macos_version
 
 
@@ -113,15 +115,19 @@ def main():
             continue
         ver = release_tag(release).removeprefix("v")
         name = f"PremiumTV-{ver}-debug.apk"
-        asset = next((a for a in release.get("assets", []) if a.get("name") == name), None)
+        usable = usable_asset_map(release)
+        asset = usable.get(name)
         if not asset:
             continue
         channel, desc = android_meta.get(ver, ("Archive", ""))
+        sums = usable.get("SHA256SUMS-android.txt")
         android.append({
             "version": ver, "channel": channel, "desc": desc, "name": name,
             "size": asset.get("size"), "sha256": None,
             "dl": asset.get("browser_download_url") or f"{REL}/v{ver}/{name}",
-            "checksums": f"{REL}/v{ver}/SHA256SUMS-android.txt",
+            "checksums": (
+                (sums or {}).get("browser_download_url") or f"{REL}/v{ver}/SHA256SUMS-android.txt"
+            ) if sums is not None else None,
         })
     def version_key(version):
         parts = tuple(int(p) for p in version.split("."))
@@ -132,8 +138,9 @@ def main():
     # ---------------- macOS apps (GitHub release direct-download links) ----
     mac_local = os.path.join(DIST, "mac")
 
-    def mac_assets(tag, ver):
+    def mac_assets(tag, ver, release=None):
         base = f"{REL}/{tag}"
+        attached = usable_asset_map(release)
         out = []
         for label, name in [
             ("Apple Silicon (M1/M2/M3/M4) — DMG", f"PremiumTV-{ver}-mac-arm64.dmg"),
@@ -147,20 +154,25 @@ def main():
                 # Mirrored at deploy time (fetch_assets.py MIRROR_MAC=1): self-host.
                 out.append({"label": label, "name": name, "url": f"/get/mac/{name}",
                             "size": os.path.getsize(local)})
-            else:
-                out.append({"label": label, "name": name, "url": f"{base}/{name}"})
+            elif name in attached:
+                out.append({"label": label, "name": name,
+                            "url": attached[name].get("browser_download_url") or f"{base}/{name}",
+                            "size": attached[name].get("size")})
         return out
 
     # macOS packaging needs a three-part version, so a four-part stable build
     # ships its installers under the compatibility alias (1.0.6.1 -> 1.0.7).
     mac_version = (macos_version(stable_version) or stable_version) if stable_version else None
+    mac_release = next(
+        (r for r in releases if mac_version and release_tag(r) == f"v{mac_version}"), None,
+    )
     macos = [
         *([{
             "version": mac_version,
             "channel": "Stable",
             "compat_of": stable_version if mac_version != stable_version else None,
             "desc": android_meta[stable_version][1],
-            "assets": mac_assets("v" + mac_version, mac_version),
+            "assets": mac_assets("v" + mac_version, mac_version, mac_release),
         }] if stable_version else []),
     ]
 
@@ -172,8 +184,9 @@ def main():
     # cannot advertise a download that is not there yet.
     linux_local = os.path.join(DIST, "linux")
 
-    def linux_assets(tag, ver):
+    def linux_assets(tag, ver, release=None):
         base = f"{REL}/{tag}"
+        attached = usable_asset_map(release)
         wanted = [
             ("x86-64 — AppImage (any distro, no install)", f"PremiumTV-{ver}-linux-x64.AppImage"),
             ("arm64 — AppImage (Pi 4/5, newer ARM laptops)", f"PremiumTV-{ver}-linux-arm64.AppImage"),
@@ -188,10 +201,16 @@ def main():
             if os.path.isfile(local) and os.path.getsize(local) > 0:
                 out.append({"label": label, "name": name, "url": f"/get/linux/{name}",
                             "size": os.path.getsize(local)})
-            else:
-                out.append({"label": label, "name": name, "url": f"{base}/{name}"})
+            elif name in attached:
+                out.append({"label": label, "name": name,
+                            "url": attached[name].get("browser_download_url") or f"{base}/{name}",
+                            "size": attached[name].get("size")})
         return out
 
+    stable_release = next(
+        (r for r in releases if stable_version and release_tag(r) == f"v{stable_version}"), None,
+    )
+    stable_linux = linux_assets("v" + stable_version, stable_version, stable_release) if stable_version else []
     linux = [
         *([{
             "version": stable_version,
@@ -199,8 +218,8 @@ def main():
             "desc": "The same PremiumTV for a Linux desktop: the checked lineup, "
                     "the guide and the player, packaged as an AppImage, a .deb and a "
                     "portable tarball. Added in 1.1.18.",
-            "assets": linux_assets("v" + stable_version, stable_version),
-        }] if stable_version else []),
+            "assets": stable_linux,
+        }] if stable_linux else []),
     ]
 
     # ---------------- Playlists --------------------------------------------

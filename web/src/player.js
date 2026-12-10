@@ -39,7 +39,8 @@
   // The fault that exhausted the current strategy list, and the handlers to
   // re-attach when the app asks for a bounded in-place retry of this feed.
   let lastFault = "transient",
-      lastHandlers = null;
+      lastHandlers = null,
+      buildId = "";
 
   /** The shared recovery policy classifies a fatal player error. */
   function classifyFault(error) {
@@ -156,21 +157,32 @@
     if (/\.(mp4|m4v|webm|ogg|mov|m4a|mp3)$/.test(path)) return ["native"];
     return ["native", supported && !apple && "hls"].filter(Boolean);
   }
-  function loadScript(name) {
-    if (scripts.has(name)) return scripts.get(name);
+  function vendorUrl(name, buildId) {
+    const id = String(buildId || "").trim();
+    return (
+      "vendor/" +
+      name +
+      (id ? "?v=" + encodeURIComponent(id) : "")
+    );
+  }
+  function loadScript(name, buildId) {
+    // Key by the build-scoped URL, not just the file name: after a deploy a
+    // long-lived tab must not keep a pending/old build's loader promise.
+    const src = vendorUrl(name, buildId);
+    if (scripts.has(src)) return scripts.get(src);
     const promise = new Promise((resolve, reject) => {
       const script = document.createElement("script");
-      script.src = "vendor/" + name;
+      script.src = src;
       script.onload = resolve;
       script.onerror = () => {
-        scripts.delete(name);
+        scripts.delete(src);
         reject(
           new Error("The player library could not load. Reconnect and retry."),
         );
       };
       document.head.appendChild(script);
     });
-    scripts.set(name, promise);
+    scripts.set(src, promise);
     return promise;
   }
   function showError(message) {
@@ -375,7 +387,7 @@
         );
         requestPlay(id);
       } else if (strategy === "hls") {
-        await loadScript("hls.min.js");
+        await loadScript("hls.min.js", buildId);
         if (id !== session) return;
         if (!root.Hls.isSupported()) {
           nextStrategy();
@@ -417,7 +429,7 @@
         hls.loadSource(url);
         hls.attachMedia(video);
       } else {
-        await loadScript("mpegts.js");
+        await loadScript("mpegts.js", buildId);
         if (id !== session) return;
         if (!root.mpegts.isSupported()) {
           nextStrategy();
@@ -516,7 +528,7 @@
       : 1;
   } catch (_) {}
   if (typeof module !== "undefined" && module.exports)
-    module.exports = { plan, hlsConfig };
+    module.exports = { plan, hlsConfig, vendorUrl };
   root.PremiumPlayer = {
     element: video,
     plan,
@@ -531,6 +543,7 @@
       hint = original || source;
       channel = item || {};
       lastHandlers = handlers || {};
+      buildId = String(lastHandlers.buildId || "");
       fatalHandler = lastHandlers.onFatal;
       stateHandler = lastHandlers.onState;
       progressHandler = lastHandlers.onProgress;

@@ -10,6 +10,20 @@ name: Repository checks
 # workflow's publishing push.
 
 on:
+  # Pushes made by data workflows use GITHUB_TOKEN, which GitHub prevents from
+  # triggering `push` workflows. workflow_run is not suppressed for those
+  # pushes, so completed publishers on main still get the full check against
+  # the exact commit they published (including runs that failed after pushing).
+  workflow_run:
+    workflows:
+      - Scrape playlists
+      - Quick playlist update
+      - Deep link and guide check
+      - Build merged and country EPG guides
+      - Biweekly deep cleanup
+      - Monthly discovery
+    types: [completed]
+    branches: [main]
   pull_request:
     branches:
       - "main"
@@ -27,6 +41,11 @@ on:
       - "tests/**"
       - "sources.json"
       - "playlists/PremiumTV.m3u"
+      - "playlists/vod/**"
+      - "playlists/team-logos.json"
+      - "playlists/live-schedule.json"
+      - "playlists/report.json"
+      - "playlists/sources/**"
       - "playlists/countries/**"
       - "playlists/live/**"
       - "playlists/categories/**"
@@ -38,11 +57,12 @@ on:
       - "VERSION"
       - "README.md"
       - "app-update-notice.json"
-      - "docs/UPDATES.md"
+      - "docs/**"
+      - "CHANGELOG.md"
+      - "AGENTS.md"
+      - "SECURITY.md"
       - "release-notes-*.md"
-      - "android/version.properties"
-      - "android/app/build.gradle.kts"
-      - "android/tools/build_bundle.py"
+      - "android/**"
       - "macos/app/package.json"
       - "macos/app/package-lock.json"
       - "relay/**"
@@ -51,18 +71,15 @@ on:
       - "macos/app/src/**"
       - "macos/app/test/**"
       - "hub/**"
-      - ".github/workflows/android-build.yml"
-      - ".github/workflows/macos-build.yml"
-      - ".github/workflows/ci.yml"
-      - ".github/workflows/pages.yml"
-      - ".github/workflows/web-build.yml"
-      - ".github/workflows/legacy-sunset.yml"
+      - ".github/workflows/**"
 
 permissions:
   contents: read
 
 concurrency:
-  group: checks-${{ github.ref }}
+  # Key by commit for workflow_run so a post-publish run does not cancel an
+  # unrelated PR or branch check that happens to share refs/heads/main.
+  group: checks-${{ github.event.workflow_run.head_sha || github.ref }}
   cancel-in-progress: true
 
 jobs:
@@ -73,6 +90,8 @@ jobs:
     steps:
       - name: Check out the repository
         uses: actions/checkout@v5
+        with:
+          ref: ${{ github.event.workflow_run.head_sha || github.sha }}
 
       - name: Set up Python 3.12
         uses: actions/setup-python@v6
@@ -101,6 +120,7 @@ jobs:
           python scripts/build_live_schedule.py --check
           python scripts/build_local_channels.py --check
           python scripts/build_site_data.py --check
+          python scripts/sync_relay_metadata.py --check
 
       - name: Set up Node 22
         uses: actions/setup-node@v5
@@ -140,10 +160,16 @@ jobs:
 
   android-unit:
     name: Android unit tests
+    # Data publishers never change Kotlin/Gradle or the bundle builder; skip
+    # the 30-minute Gradle job on their post-publish workflow_run checks while
+    # still running it on every code push and pull request.
+    if: github.event_name != 'workflow_run'
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.event.workflow_run.head_sha || github.sha }}
       - uses: actions/setup-java@v5
         with:
           distribution: temurin

@@ -252,3 +252,36 @@ test("failed-feed memory expires after seven days and can be restored", () => {
   assert.equal(h.load(storage, 1000 + h.TTL_MS + 1).size, 0);
   assert.equal(h.clear(storage).size, 0);
 });
+
+test("quota-blocked writes and removals do not read stale localStorage back", () => {
+  const persisted = new Map([["premiumtv.favorites.v1", JSON.stringify(["old"])], ["premiumtv.recents.v1", JSON.stringify(["old-recent"])]]);
+  let blockWrites = false;
+  const localStorage = {
+    getItem: (k) => (persisted.has(k) ? persisted.get(k) : null),
+    setItem(k, val) {
+      if (blockWrites && k !== "premiumtv.web.probe") {
+        const err = new Error("quota");
+        err.name = "QuotaExceededError";
+        throw err;
+      }
+      persisted.set(k, String(val));
+    },
+    removeItem(k) {
+      if (blockWrites) throw new Error("blocked removal");
+      persisted.delete(k);
+    },
+  };
+  const context = vm.createContext({ localStorage, Map, Set, JSON, String, Number, Array, Object, URL, URLSearchParams, console });
+  context.window = context;
+  vm.runInContext(fs.readFileSync(path.join(__dirname, "../src/store.js"), "utf8"), context);
+  const s = context.PremiumStore;
+  assert.deepEqual(Array.from(s.read(s.KEYS.favorites, [])), ["old"]);
+  blockWrites = true;
+  s.write(s.KEYS.favorites, ["new"]);
+  assert.equal(s.persistent, false);
+  assert.deepEqual(Array.from(s.read(s.KEYS.favorites, [])), ["new"], "must not resurrect the pre-quota localStorage value");
+  s.storage.removeItem(s.KEYS.recents);
+  assert.deepEqual(Array.from(s.read(s.KEYS.recents, [])), [], "a failed persistent removal must not read the old value back");
+  s.storage.setItem("empty", "");
+  assert.equal(s.storage.getItem("empty"), "", "an empty string in memory is not null");
+});

@@ -111,31 +111,76 @@ function markerFor(fingerprint) {
   return `<!-- premiumtv-fingerprint:${fingerprint} -->`;
 }
 
+function longestBacktickRun(value) {
+  let longest = 0;
+  for (const match of String(value).matchAll(/`+/g)) {
+    if (match[0].length > longest) longest = match[0].length;
+  }
+  return longest;
+}
+
+/**
+ * Untrusted inline text as a CommonMark code span.
+ *
+ * Inside a code span GitHub renders no links, images, raw HTML or @mention
+ * notifications. A fence one backtick longer than any run in the value (plus
+ * the one-space padding CommonMark strips) preserves the exact text.
+ */
+function codeSpan(value) {
+  const str = String(value == null ? '' : value).replace(/\r?\n/g, ' ');
+  if (!str) return '';
+  const fence = '`'.repeat(Math.max(1, longestBacktickRun(str) + 1));
+  return `${fence} ${str} ${fence}`;
+}
+
+/** Untrusted multi-line text as a fenced code block that cannot break out. */
+function codeFence(value) {
+  const str = String(value == null ? '' : value);
+  const fence = '`'.repeat(Math.max(3, longestBacktickRun(str) + 1));
+  return `${fence}text\n${str}${str.endsWith('\n') ? '' : '\n'}${fence}`;
+}
+
+/**
+ * JSON safe to place inside an HTML comment.
+ *
+ * Escaping `--`, `<`, `>` and `&` as JSON \\uXXXX sequences prevents a field
+ * containing `-->` (for example `"} -->\ninjected"`) from closing the comment
+ * early. JSON.parse / Python json.loads decode the escapes losslessly, so
+ * scripts/report_intake.py reads the exact original strings.
+ */
+function commentSafeJson(payload) {
+  return JSON.stringify(payload)
+    .replace(/&/g, '\\u0026')
+    .replace(/</g, '\\u003c')
+    .replace(/>/g, '\\u003e')
+    .replace(/--/g, '\\u002d\\u002d');
+}
+
 /** The issue body: readable by a person, parseable by the intake script. */
 function buildIssueBody(report, fingerprint) {
   const lines = [
     '### Channel report',
     '',
-    `**Channel:** ${report.channel}`,
+    `**Channel:** ${codeSpan(report.channel)}`,
   ];
-  if (report.group) lines.push(`**Category:** ${report.group}`);
-  lines.push(`**Server:** ${report.server}`);
-  if (report.url) lines.push(`**Stream:** ${report.url}`);
+  if (report.group) lines.push(`**Category:** ${codeSpan(report.group)}`);
+  lines.push(`**Server:** ${codeSpan(report.server)}`);
+  if (report.url) lines.push(`**Stream:** ${codeSpan(report.url)}`);
   lines.push(
     '',
     '**What the player reported:**',
     '',
-    '> ' + (report.error || 'The feed did not play.').replace(/\n/g, '\n> '),
+    codeFence(report.error || 'The feed did not play.'),
     '',
-    `**App:** ${report.appVersion || 'unknown build'}`,
-    `**Platform:** ${report.platform || 'unknown platform'}`,
-    `**Reported:** ${report.reportedAt}`,
+    `**App:** ${codeSpan(report.appVersion || 'unknown build')}`,
+    `**Platform:** ${codeSpan(report.platform || 'unknown platform')}`,
+    `**Reported:** ${codeSpan(report.reportedAt)}`,
     '',
     '_Filed by the PremiumTV report service. The intake job re-checks the feed and closes this when a working feed is published._',
     '',
     markerFor(fingerprint),
     '<!-- premiumtv-report',
-    JSON.stringify({
+    commentSafeJson({
       schema: report.schema,
       fingerprint,
       channel: report.channel,
@@ -189,14 +234,16 @@ async function github(env, method, path, body) {
   return { ok: response.ok, status: response.status, payload };
 }
 
-/** Issues (not pull requests) carrying this report, newest first. */
+/** Issues (not pull requests) carrying this report, newest first; null on API failure. */
 async function listReports(env, repo) {
   const { ok, payload } = await github(
     env,
     'GET',
     `/repos/${repo}/issues?labels=${encodeURIComponent(ISSUE_LABEL)}&state=all&per_page=100&sort=created&direction=desc`,
   );
-  if (!ok || !Array.isArray(payload)) return [];
+  // Returning [] on a failed lookup would file a fresh duplicate issue for a
+  // feed whose open issue simply could not be read. Fail closed instead.
+  if (!ok || !Array.isArray(payload)) return null;
   return payload.filter((issue) => issue && !issue.pull_request);
 }
 
@@ -250,8 +297,43 @@ async function noteRecurrence(env, repo, issue, report) {
   const updated = Date.parse(issue.updated_at || '');
   if (Number.isFinite(updated) && Date.now() - updated < COMMENT_AFTER_MS) return;
   await github(env, 'POST', `/repos/${repo}/issues/${issue.number}/comments`, {
-    body: `Seen again: **${report.channel}**, ${report.appVersion || 'unknown build'} on ${report.platform || 'unknown platform'}, ${report.reportedAt}.`,
+    body: `Seen again: ${codeSpan(report.channel)}, ${codeSpan(report.appVersion || 'unknown build')} on ${codeSpan(report.platform || 'unknown platform')}, ${codeSpan(report.reportedAt)}.`,
   });
+}
+
+/**
+ * Read a JSON request body up to maxBytes regardless of Content-Length.
+ * Chunked requests (or a small declared length) cannot bypass the 8 KB cap.
+ */
+async function readBodyLimited(request, maxBytes) {
+  if (!request.body || typeof request.body.getReader !== 'function') {
+    const text = await request.text();
+    return { tooLarge: new TextEncoder().encode(text).byteLength > maxBytes, text };
+  }
+  const reader = request.body.getReader();
+  const chunks = [];
+  let total = 0;
+  try {
+    for (;;) {
+      const { done, value } = await reader.read();
+      if (done) break;
+      total += value.byteLength;
+      if (total > maxBytes) {
+        await reader.cancel().catch(() => {});
+        return { tooLarge: true, text: '' };
+      }
+      chunks.push(value);
+    }
+  } finally {
+    reader.releaseLock();
+  }
+  const bytes = new Uint8Array(total);
+  let offset = 0;
+  for (const chunk of chunks) {
+    bytes.set(chunk, offset);
+    offset += chunk.byteLength;
+  }
+  return { tooLarge: false, text: new TextDecoder().decode(bytes) };
 }
 
 const rate = new Map();
@@ -280,7 +362,9 @@ async function handleReport(request, env) {
 
   let raw;
   try {
-    raw = await request.json();
+    const body = await readBodyLimited(request, MAX_BODY_BYTES);
+    if (body.tooLarge) return json({ ok: false, error: 'report is too large' }, 413);
+    raw = JSON.parse(body.text);
   } catch (_) {
     return json({ ok: false, error: 'report must be JSON' }, 400);
   }
@@ -288,7 +372,11 @@ async function handleReport(request, env) {
   if (!report) return json({ ok: false, error: 'a channel name is required' }, 400);
 
   const fingerprint = await fingerprintFor(report, repo);
-  const existing = findExisting(await listReports(env, repo), fingerprint);
+  const issues = await listReports(env, repo);
+  if (!issues) {
+    return json({ ok: false, error: 'could not check existing reports' }, 502);
+  }
+  const existing = findExisting(issues, fingerprint);
   if (existing) {
     const state = String(existing.state || '').toLowerCase();
     if (state === 'open') {
@@ -334,4 +422,7 @@ export default {
   },
 };
 
-export { normalizePayload, fingerprintFor, buildIssueBody, issueTitle, findExisting, feedIdentity, serverPosition };
+export {
+  normalizePayload, fingerprintFor, buildIssueBody, issueTitle, findExisting,
+  feedIdentity, serverPosition, codeSpan, codeFence, commentSafeJson, readBodyLimited,
+};

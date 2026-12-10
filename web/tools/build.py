@@ -42,6 +42,50 @@ def read_jsonl(path: Path) -> list[dict]:
     return [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines() if line]
 
 
+def build_digest(out: Path, src: Path | None = None, web: Path = WEB) -> str:
+    """Content hash over every input a visitor can execute or read.
+
+    App-shell files come from ``src`` because ``index.html`` and ``sw.js`` are
+    rewritten with the resulting ID after hashing; copied shared, vendor,
+    media, data and relay files come from ``out`` so ``verify_export.py`` can
+    recompute the exact digest from the finished export. Vendor bundles, media
+    and the dependency lockfile are included so upgrading hls.js/mpegts.js or
+    replacing the test card invalidates immutable browser/SW caches.
+    """
+    out = out.resolve()
+    src = (src if src is not None else web / "src").resolve()
+    digest = hashlib.sha256()
+
+    def add(label: str, path: Path) -> None:
+        digest.update(label.encode("utf-8") + b"\0")
+        digest.update(path.read_bytes())
+        digest.update(b"\0")
+
+    for name in ("channels.json", "groups.json", "epg.json", "vod.json", "events.json"):
+        add(f"data/{name}", out / "data" / name)
+    for name in ("local-channels.json", "PremiumTV.m3u"):
+        candidate = out / "data" / name
+        if candidate.is_file():
+            add(f"data/{name}", candidate)
+    add("relay.json", out / "relay.json")
+    for path in sorted(src.rglob("*")):
+        if path.is_file():
+            add("src/" + path.relative_to(src).as_posix(), path)
+    for name in SHARED:
+        add(f"shared/{name}", out / "shared" / name)
+    for folder in ("vendor", "media"):
+        root = out / folder
+        if root.is_dir():
+            for path in sorted(root.rglob("*")):
+                if path.is_file():
+                    add(folder + "/" + path.relative_to(root).as_posix(), path)
+    for name in ("package.json", "package-lock.json"):
+        manifest = web / name
+        if manifest.is_file():
+            add(name, manifest)
+    return digest.hexdigest()
+
+
 def build(out: Path, scope: str = "usa") -> dict:
     out = out.resolve()
     inside_source = (ROOT in out.parents or WEB in out.parents) and out not in (WEB / "dist", ROOT / "docs" / "web")
@@ -118,21 +162,8 @@ def build(out: Path, scope: str = "usa") -> dict:
         local_source = ROOT / "playlists" / "local-channels.json"
         if local_source.is_file():
             shutil.copyfile(local_source, out / "data" / "local-channels.json")
-        digest = hashlib.sha256()
-        for name in ("channels.json", "groups.json", "epg.json", "vod.json", "events.json"):
-            digest.update((out / "data" / name).read_bytes())
-        for path in sorted((WEB / "src").rglob("*")):
-            if path.is_file():
-                digest.update(path.read_bytes())
-        # Shared helpers and the local directory are copied from outside web/src.
-        # Changes to either must also invalidate the service-worker cache.
-        for name in SHARED:
-            digest.update((out / "shared" / name).read_bytes())
-        if local_source.is_file():
-            digest.update((out / "data" / "local-channels.json").read_bytes())
-        digest.update((out / "relay.json").read_bytes())
         meta["web_version"] = json.loads((WEB / "package.json").read_text())["version"]
-        meta["build_id"] = digest.hexdigest()[:16]
+        meta["build_id"] = build_digest(out)[:16]
         meta["platform"] = "web"
         dump(out / "data" / "meta.json", meta)
         # Version every application/data URL. A new deploy cannot be hidden by

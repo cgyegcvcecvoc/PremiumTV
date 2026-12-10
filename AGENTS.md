@@ -56,10 +56,19 @@ True History) in Documentary. After changing classification rules, rebuild the
 published playlists and shelf:
 
 ```bash
+# Only rebuild a country/live list if the rule change affects its entries:
+# rebuild_playlists.py re-splits primaries/backups, which reshuffles USA lists
+# that the scraper orders itself. Use --no-audit for secondary rebuilds so they
+# do not overwrite the main CATEGORIES.md / categories.json audit.
+python scripts/rebuild_playlists.py --no-categories --no-audit playlists/live/USA.m3u playlists/countries/USA.m3u
 python scripts/rebuild_playlists.py
-python scripts/rebuild_playlists.py --no-categories playlists/live/USA.m3u playlists/countries/USA.m3u
 python scripts/build_categories.py
-python -m unittest tests.test_categorize
+python scripts/build_live_schedule.py
+python scripts/build_local_channels.py
+python scripts/build_site_data.py
+python scripts/sync_relay_metadata.py
+python -m unittest tests.test_categorize tests.test_release_1137
+python scripts/verify_playlists.py --require-shelf
 ```
 
 ## Channel reports

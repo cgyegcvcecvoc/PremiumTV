@@ -49,6 +49,7 @@ function player() {
   return {
     plan: (...args) => Array.from(context.module.exports.plan(...args)),
     hlsConfig: context.module.exports.hlsConfig,
+    vendorUrl: context.module.exports.vendorUrl,
   };
 }
 test("iPhone HLS starts natively even when ManagedMediaSource exists", () => {
@@ -123,4 +124,11 @@ test("VOD retains larger buffers and does not enable live-edge chasing", () => {
   assert.equal(config.liveSyncDurationCount, undefined);
   assert.equal(config.maxBufferLength, 20);
   assert.equal(config.backBufferLength, 30);
+});
+
+test("lazy player libraries are requested with the current build ID", () => {
+  const p = player();
+  assert.equal(p.vendorUrl("hls.min.js", "abc123"), "vendor/hls.min.js?v=abc123");
+  assert.equal(p.vendorUrl("mpegts.js", "a b&c"), "vendor/mpegts.js?v=a%20b%26c");
+  assert.equal(p.vendorUrl("hls.min.js", ""), "vendor/hls.min.js");
 });

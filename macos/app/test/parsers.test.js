@@ -166,3 +166,34 @@ test('parseM3u reads http-origin, in an #EXTINF attribute or a stream option', (
   const none = parseM3u('#EXTM3U\n#EXTINF:-1 tvg-id="plain" ,Plain\nhttp://stream.example/plain.m3u8');
   assert.equal(none.channels[0].origin, '', 'a channel with no published origin must have an empty one');
 });
+
+test('parseXmltv keeps the first non-empty localised title, desc, sub-title and icon', () => {
+  const xml = [
+    '<?xml version="1.0" encoding="UTF-8"?>',
+    '<tv>',
+    '  <channel id="News.us"><display-name>News</display-name></channel>',
+    '  <programme channel="News.us" start="20261210120000 +0000" stop="20261210130000 +0000">',
+    '    <title lang="en">Evening   News</title>',
+    '    <title lang="es">Noticias</title>',
+    '    <desc lang="fr"></desc>',
+    '    <desc lang="en">Top stories\n  for today</desc>',
+    '    <sub-title lang="en">Hour one</sub-title>',
+    '    <sub-title lang="es">Primera hora</sub-title>',
+    '    <icon src="https://img.example/first.png" />',
+    '    <icon src="https://img.example/second.png" />',
+    '  </programme>',
+    '</tv>',
+  ].join('\n');
+  const programmes = parseXmltv(xml, { nowSeconds: Date.UTC(2026, 11, 10, 12, 5) / 1000 });
+  assert.equal(programmes.length, 1);
+  assert.deepEqual(programmes[0], {
+    c: 'News.us',
+    s: Date.UTC(2026, 11, 10, 12, 0) / 1000,
+    e: Date.UTC(2026, 11, 10, 13, 0) / 1000,
+    t: 'Evening News',
+    d: 'Top stories for today',
+    g: '',
+    i: 'https://img.example/first.png',
+    ep: 'Hour one',
+  });
+});

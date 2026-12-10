@@ -11,6 +11,10 @@ on:
       - "macos/app/src/renderer/live-events.js"
       - "macos/app/src/renderer/personal.js"
       - "macos/app/src/renderer/health.js"
+      - "macos/app/src/renderer/live-clock.js"
+      - "macos/app/src/renderer/report.js"
+      - "macos/app/src/renderer/local-channels.js"
+      - "macos/app/src/renderer/playback-recovery.js"
       - "android/tools/build_bundle.py"
       - "playlists/live/**"
       - "playlists/vod/**"
@@ -21,12 +25,32 @@ on:
       - "scripts/build_local_channels.py"
       - "categories/index.json"
       - "EPG/USA.xml"
+      - "relay/relay.json"
       - ".github/workflows/web-build.yml"
   push:
     branches: ["**"]
     tags-ignore: ["**"]
     paths:
       - "web/**"
+      - "macos/app/src/renderer/category-icons.js"
+      - "macos/app/src/renderer/live-events.js"
+      - "macos/app/src/renderer/personal.js"
+      - "macos/app/src/renderer/health.js"
+      - "macos/app/src/renderer/live-clock.js"
+      - "macos/app/src/renderer/report.js"
+      - "macos/app/src/renderer/local-channels.js"
+      - "macos/app/src/renderer/playback-recovery.js"
+      - "android/tools/build_bundle.py"
+      - "playlists/live/**"
+      - "playlists/vod/**"
+      - "playlists/team-logos.json"
+      - "playlists/live-schedule.json"
+      - "playlists/local-channels.json"
+      - "data/local-markets/**"
+      - "scripts/build_local_channels.py"
+      - "categories/index.json"
+      - "EPG/USA.xml"
+      - "relay/relay.json"
       - ".github/workflows/web-build.yml"
   workflow_run:
     workflows:

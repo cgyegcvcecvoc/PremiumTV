@@ -202,6 +202,20 @@ function xmltvTime(value) {
 function textOf(node, key) {
   if (!node || node[key] === undefined || node[key] === null) return '';
   const value = node[key];
+  // XMLTV allows repeated localised tags (<title lang="en">, <title lang="es">,
+  // repeated <desc>/<sub-title>). fast-xml-parser turns those into an array;
+  // reading value['#text'] on the array returned undefined and wiped both title
+  // and description. Take the first non-empty entry in document order, matching
+  // build_bundle.py's ElementTree find().
+  if (Array.isArray(value)) {
+    for (const entry of value) {
+      const text = entry && typeof entry === 'object'
+        ? collapse(entry['#text'])
+        : collapse(String(entry == null ? '' : entry));
+      if (text) return text;
+    }
+    return '';
+  }
   if (typeof value === 'object') return collapse(value['#text']);
   return collapse(String(value));
 }
@@ -266,7 +280,7 @@ function parseXmltv(text, options = {}) {
       .map((c) => (typeof c === 'object' ? textOf(c, '#text') : String(c || '')))
       .map(collapse)
       .filter(Boolean);
-    const icon = item.icon;
+    const icon = listOf(item.icon).find((entry) => entry && typeof entry === 'object' && entry['@_src']);
     programmes.push({
       c: channel,
       s: start,
@@ -274,8 +288,8 @@ function parseXmltv(text, options = {}) {
       t: textOf(item, 'title') || '(no title)',
       d: textOf(item, 'desc'),
       g: categories.join('; '),
-      i: (icon && typeof icon === 'object' && icon['@_src']) || '',
-      ep: collapse(textOf(item, 'sub-title')),
+      i: (icon && icon['@_src']) || '',
+      ep: textOf(item, 'sub-title'),
     });
   }
 

@@ -4,8 +4,15 @@
   <id>https://cgyegcvcecvoc.github.io/PremiumTV/data/feed.xml</id>
   <link rel="self" href="https://cgyegcvcecvoc.github.io/PremiumTV/data/feed.xml"/>
   <link rel="alternate" href="https://github.com/cgyegcvcecvoc/PremiumTV/blob/main/CHANGELOG.md"/>
-  <updated>2026-12-08T12:00:00Z</updated>
+  <updated>2026-12-10T12:00:00Z</updated>
   <subtitle>Every change recorded in the PremiumTV repository: playlist fixes, app releases, and site updates.</subtitle>
+  <entry>
+    <title>Adversarial review: updater, report, CI and offline fixes</title>
+    <id>urn:premiumtv1:changelog:2026-12-10:adversarial-review-updater-report-ci-and-offline-fixes</id>
+    <link href="https://github.com/cgyegcvcecvoc/PremiumTV/blob/main/CHANGELOG.md"/>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <summary>**Relay and bot-published data cannot drift silently.** `relay/relay.json` (4,277 feeds) and `relay/README.md` were regenerated and `scripts/sync_relay_metadata.py` keeps them in step with `PremiumTV.m3u` without dropping operator keys (`enabled`, `base`, provider). All six data publishers sync and check the relay descriptor and run the blocker suites before committing, and `ci.yml` now follows each publisher via `workflow_run` at the run's `head_sha`, because `GITHUB_TOKEN` bot commits do not fire `push` workflows. **Category folding reaches a fixed point.** Folding one pair of one-channel sh</summary>
+  </entry>
   <entry>
     <title>Version 1.1.38: Steadier shelves</title>
     <id>urn:premiumtv1:changelog:2026-12-08:version-1-1-38-steadier-shelves</id>

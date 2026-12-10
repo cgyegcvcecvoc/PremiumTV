@@ -43,6 +43,7 @@ const CHECK_INTERVAL_MS = 24 * 60 * 60 * 1000;
 const RETRY_INTERVAL_MS = 60 * 60 * 1000;
 const MAX_RELEASE_BYTES = 2 * 1024 * 1024;
 const MAX_CHECKSUM_BYTES = 256 * 1024;
+const REQUEST_TIMEOUT_MS = 20000;
 
 function defaultState(currentVersion) {
   return {
@@ -60,6 +61,8 @@ function defaultState(currentVersion) {
     progressPercent: -1,
     downloadedVersion: null,
     installerPath: null,
+    /** Expected SHA-256 recorded at verification time; enables offline re-checks. */
+    installerSha256: null,
     message: 'No update check yet.',
     error: null,
     etag: null,
@@ -166,7 +169,11 @@ class AppUpdater extends EventEmitter {
       };
       if (!force && this.state.etag) headers['If-None-Match'] = this.state.etag;
 
-      const response = await this.fetchImpl(RELEASES_API, { headers, redirect: 'follow' });
+      const response = await this.fetchImpl(RELEASES_API, {
+        headers,
+        redirect: 'follow',
+        signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS),
+      });
       if (response.status === 304) {
         this.patch({
           checking: false,
@@ -180,10 +187,9 @@ class AppUpdater extends EventEmitter {
         return this.status();
       }
       if (!response.ok) throw new Error(`GitHub returned HTTP ${response.status}`);
-      const body = await response.text();
-      if (body.length > MAX_RELEASE_BYTES) {
-        throw new Error('GitHub returned an unexpectedly large release list');
-      }
+      const body = await readTextLimited(
+        response, MAX_RELEASE_BYTES, 'GitHub returned an unexpectedly large release list',
+      );
       const releases = JSON.parse(body);
       const { update, newestStable } = selectStableUpdate(
         releases, this.currentVersion, this.arch, this.platform,
@@ -207,6 +213,7 @@ class AppUpdater extends EventEmitter {
         installerSize: update ? update.installerSize : 0,
         downloadedVersion: keepReady ? this.state.downloadedVersion : null,
         installerPath: keepReady ? this.state.installerPath : null,
+        installerSha256: keepReady ? this.state.installerSha256 : null,
         progressPercent: keepReady ? 100 : -1,
         message: describeState(this.currentVersion, newestStable, update),
         error: null,
@@ -243,10 +250,11 @@ class AppUpdater extends EventEmitter {
           Accept: 'application/json',
         },
         redirect: 'follow',
+        signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS),
       });
       if (response && response.ok) {
-        const body = await response.text();
-        if (typeof body === 'string' && body.length > 0 && body.length <= MAX_NOTICE_BYTES) {
+        const body = await readTextLimited(response, MAX_NOTICE_BYTES, 'notice too large');
+        if (typeof body === 'string' && body.length > 0) {
           this.patch({ noticeBody: body }, { emit: false });
         }
       }
@@ -315,17 +323,32 @@ class AppUpdater extends EventEmitter {
 
     const target = this.installerPathFor(version);
     if (state.downloadedVersion === version && fs.existsSync(target)) {
+      if (await this.verifyStoredInstaller(target)) {
+        this.patch({
+          downloading: false,
+          progressPercent: 100,
+          message: `PremiumTV ${version} is already downloaded and verified. ` +
+            'Press Open installer; it will not be downloaded again.',
+          error: null,
+        });
+        return this.status();
+      }
+      // Changed or truncated on disk since verification: never open or reuse it.
+      await fsp.rm(target, { force: true }).catch(() => {});
       this.patch({
-        downloading: false,
-        progressPercent: 100,
-        message: `PremiumTV ${version} is already downloaded and verified. ` +
-          'Press Open installer; it will not be downloaded again.',
-        error: null,
-      });
-      return this.status();
+        downloadedVersion: null, installerPath: null, installerSha256: null, progressPercent: -1,
+      }, { emit: false });
     }
     if (!state.installerUrl) {
-      const message = 'The release has no Mac installer to download.';
+      const message = this.platform === 'linux'
+        ? 'The release has no Linux installer to download.'
+        : 'The release has no Mac installer to download.';
+      this.patch({ message, error: message });
+      return this.status();
+    }
+    if (!state.checksumUrl) {
+      // Fail before downloading tens or hundreds of megabytes we cannot verify.
+      const message = 'The release has no SHA-256 checksum file.';
       this.patch({ message, error: message });
       return this.status();
     }
@@ -381,7 +404,7 @@ class AppUpdater extends EventEmitter {
         await handle.close();
       }
       if (copied <= 0) throw new Error('the downloaded installer was empty');
-      await this.verifyChecksum(part, path.basename(target));
+      const installerSha256 = await this.verifyChecksum(part, path.basename(target));
       await fsp.rename(part, target);
       await this.pruneInstallers(target);
 
@@ -390,6 +413,7 @@ class AppUpdater extends EventEmitter {
         progressPercent: 100,
         downloadedVersion: version,
         installerPath: target,
+        installerSha256,
         message: `PremiumTV ${version} downloaded and verified. ` +
           (this.platform === 'linux'
             ? 'Press Show update file to finish.'
@@ -415,10 +439,12 @@ class AppUpdater extends EventEmitter {
         Accept: 'text/plain',
       },
       redirect: 'follow',
+      signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS),
     });
     if (!response.ok) throw new Error(`the checksum request returned HTTP ${response.status}`);
-    const text = await response.text();
-    if (text.length > MAX_CHECKSUM_BYTES) throw new Error('the checksum file was larger than expected');
+    const text = await readTextLimited(
+      response, MAX_CHECKSUM_BYTES, 'the checksum file was larger than expected',
+    );
     const expected = text.split(/\r?\n/)
       .map((line) => line.trim())
       .filter(Boolean)
@@ -433,6 +459,32 @@ class AppUpdater extends EventEmitter {
     if (actual !== expected.hash) {
       throw new Error('the downloaded installer failed its SHA-256 check');
     }
+    return expected.hash;
+  }
+
+  /**
+   * Re-check a previously verified file before reusing or opening it.
+   *
+   * Once downloaded, the expected digest lives in state, so this check is local
+   * and works offline. State written before installerSha256 existed resolves
+   * the digest from the release checksum once and records it for next time.
+   */
+  async verifyStoredInstaller(file) {
+    try {
+      const stat = await fsp.stat(file);
+      if (!stat.isFile() || stat.size <= 0) return false;
+      if (this.state.installerSize > 0 && stat.size !== this.state.installerSize) return false;
+      const recorded = String(this.state.installerSha256 || '').toLowerCase();
+      if (/^[0-9a-f]{64}$/.test(recorded)) {
+        return (await sha256File(file)) === recorded;
+      }
+      if (!this.state.checksumUrl) return false;
+      const hash = await this.verifyChecksum(file, path.basename(file));
+      this.patch({ installerSha256: hash }, { emit: false });
+      return true;
+    } catch (error) {
+      return false;
+    }
   }
 
   // ------------------------------------------------------------- installing
@@ -441,7 +493,19 @@ class AppUpdater extends EventEmitter {
     const state = this.state;
     if (!state.installerPath || !fs.existsSync(state.installerPath)) {
       const message = 'The downloaded installer is missing. Check for updates again.';
-      this.patch({ downloadedVersion: null, installerPath: null, message, error: message });
+      this.patch({
+        downloadedVersion: null, installerPath: null, installerSha256: null, message, error: message,
+      });
+      return { ok: false, message, state: this.status() };
+    }
+    if (!(await this.verifyStoredInstaller(state.installerPath))) {
+      await fsp.rm(state.installerPath, { force: true }).catch(() => {});
+      const message = 'The downloaded installer no longer matches its verified SHA-256. '
+        + 'Download the update again.';
+      this.patch({
+        downloadedVersion: null, installerPath: null, installerSha256: null,
+        progressPercent: -1, message, error: message,
+      });
       return { ok: false, message, state: this.status() };
     }
     if (!this.shell || typeof this.shell.openPath !== 'function') {
@@ -518,6 +582,7 @@ class AppUpdater extends EventEmitter {
     if (state.downloadedVersion !== state.availableVersion) {
       state.downloadedVersion = null;
       state.installerPath = null;
+      state.installerSha256 = null;
       state.progressPercent = -1;
     }
     return this.withCachedNotice(state);
@@ -570,6 +635,39 @@ class AppUpdater extends EventEmitter {
     } catch (error) {
       // A locked or already-removed file is harmless.
     }
+  }
+}
+
+/** Read at most maxBytes from a small metadata response, cancelling oversize bodies early. */
+async function readTextLimited(response, maxBytes, message) {
+  const declared = Number(response.headers && response.headers.get('content-length'));
+  if (Number.isFinite(declared) && declared > maxBytes) {
+    try { await response.body?.cancel(); } catch (error) { /* already closed */ }
+    throw new Error(message);
+  }
+  if (!response.body || typeof response.body.getReader !== 'function') {
+    const text = await response.text();
+    if (text.length > maxBytes) throw new Error(message);
+    return text;
+  }
+  const reader = response.body.getReader();
+  const decoder = new TextDecoder();
+  let total = 0;
+  let out = '';
+  try {
+    for (;;) {
+      const { done, value } = await reader.read();
+      if (done) break;
+      total += value.byteLength;
+      if (total > maxBytes) {
+        await reader.cancel().catch(() => {});
+        throw new Error(message);
+      }
+      out += decoder.decode(value, { stream: true });
+    }
+    return out + decoder.decode();
+  } finally {
+    reader.releaseLock();
   }
 }
 

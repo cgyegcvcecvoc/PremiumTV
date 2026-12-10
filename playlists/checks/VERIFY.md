@@ -1,6 +1,6 @@
 # Playlist and guide verification
 
-- **Generated:** 2026-12-10T10:53:50+00:00 UTC
+- **Generated:** 2026-12-10T11:59:44+00:00 UTC
 - **Playlists checked:** 185 (44202 entries)
 - **Playlists with problems:** 0
 - **Playlists with guide-coverage notes:** 81
@@ -13,9 +13,9 @@
 
 | Playlist | Entries | Groups in use | Out of order | Groups to normalise | Header guides | Dead links | EPG ids declared | EPG ids with listings |
 |---|---:|---|---:|---:|---:|---:|---:|---:|
-| `playlists/PremiumTV.m3u` | 19827 | Sports, Lifestyle, Fox Channels, CBS, NBC, NBC Sports Channels, Cartoons, PBS, Game Shows, International, News, Music, Movies, Entertainment, Religious, United States, Documentary, Europe, Kids, Asia, Series, Canada, South America, United Kingdom, North America, Beachcam, A&E Networks, India, LᴏᴄᴀʟNᴏᴡ: More Cities, Education, Culture, Legislative, Australia, Comedy, Business, Backup, NZ, Classic TV, Andalucía, Family, Local TV, Africa, CREATORS, C. Valenciana, Cataluña, Fast Tubi, Musicales, CRIME, Nz, UK, Aria Web Channels, EN ESPAÑOL, Weather, Indian Bangla, Int. América, Au, Online TV, DLTV, País Vasco, Canarias, Galicia, Infantiles, Int. Europa, Review, Pakistani, Religiosos, C. de Madrid, En Español, Int. Otros, Rádios, Generalistas, Cantabria, Crime, Drama, R. de Murcia, Tv Celebrities, 100 ou Mais, Animals & Nature, Castilla-La Mancha, Extremadura, Global TV, Int. Asia, Relax, Romance, Sydney, Animals + Nature, Bonaire, C. Foral de Navarra, Crime Drama, Educational, Eventuales, FEATURED, HISTORY + DOCS, Illes Balears, Int. África, LᴏᴄᴀʟNᴏᴡ: Action, LᴏᴄᴀʟNᴏᴡ: Crime & Drama, LᴏᴄᴀʟNᴏᴡ: True Crime, Sci-Fi, Spanish Language, Tv Paranormal, Westerns, Adelaide, Brisbane, Oceania, Other | 0 | 0 | 3 | 0 | 15204/15204 (100.0%) | 3265 (21.5%) |
+| `playlists/PremiumTV.m3u` | 19827 | Sports, Lifestyle, Fox Channels, CBS, NBC, NBC Sports Channels, Cartoons, PBS, Game Shows, International, News, Music, Movies, Entertainment, Religious, United States, Documentary, Europe, Kids, Asia, Series, Canada, South America, United Kingdom, North America, Beachcam, A&E Networks, India, LᴏᴄᴀʟNᴏᴡ: More Cities, Education, Culture, Legislative, Australia, Comedy, Business, Backup, NZ, Classic TV, Andalucía, Family, Local TV, Africa, CREATORS, C. Valenciana, Cataluña, Fast Tubi, Musicales, CRIME, Nz, UK, Aria Web Channels, EN ESPAÑOL, Weather, Indian Bangla, Int. América, Au, Online TV, DLTV, País Vasco, Canarias, Galicia, Infantiles, Int. Europa, Review, Pakistani, Religiosos, C. de Madrid, En Español, Int. Otros, Rádios, Generalistas, Cantabria, Crime, Drama, R. de Murcia, Tv Celebrities, 100 ou Mais, Animals & Nature, Castilla-La Mancha, Extremadura, Global TV, Int. Asia, Relax, Romance, Sydney, Animals + Nature, Bonaire, C. Foral de Navarra, Crime Drama, Educational, Eventuales, FEATURED, HISTORY + DOCS, Illes Balears, Int. África, LᴏᴄᴀʟNᴏᴡ: Action, LᴏᴄᴀʟNᴏᴡ: Crime & Drama, LᴏᴄᴀʟNᴏᴡ: True Crime, Sci-Fi, Spanish Language, Tv Paranormal, Westerns, Other | 0 | 0 | 3 | 0 | 15204/15204 (100.0%) | 3265 (21.5%) |
 | `playlists/AE_Channels.m3u` | 254 | Lifestyle, Game Shows, A&E Networks, Documentary | 0 | 0 | 3 | 0 | 137/137 (100.0%) | 57 (41.6%) |
-| `playlists/Priority_Channels.m3u` | 17 | Sports, Cartoons, Kids, International | 0 | 0 | 3 | 0 | 13/13 (100.0%) | 7 (53.8%) |
+| `playlists/Priority_Channels.m3u` | 17 | Sports, Cartoons, Kids, Other | 0 | 0 | 3 | 0 | 13/13 (100.0%) | 7 (53.8%) |
 | `playlists/countries/Afghanistan.m3u` | 9 | International, Education, Movies, Music, Religious | 0 | 0 | 1 | 0 | 9/9 (100.0%) | 0 (0.0%) |
 | `playlists/countries/Albania.m3u` | 25 | International, News, Kids, Movies, Music | 0 | 0 | 1 | 0 | 24/24 (100.0%) | 4 (16.7%) |
 | `playlists/countries/Algeria.m3u` | 7 | International, News, Africa, Kids | 0 | 0 | 1 | 0 | 6/6 (100.0%) | 2 (33.3%) |
@@ -288,7 +288,7 @@ The `categories/` shelf is re-planned from the published playlists on every run:
 | 77 | `categories/All/PBS_Backups.m3u` | World | PBS Backups | 24 | ok |
 | 78 | `categories/All/Game_Shows.m3u` | World | Game Shows | 40 | ok |
 | 79 | `categories/All/Game_Shows_Backups.m3u` | World | Game Shows Backups | 47 | ok |
-| 80 | `categories/All/International.m3u` | World | International | 3269 | ok |
+| 80 | `categories/All/International.m3u` | World | International | 3270 | ok |
 | 81 | `categories/All/International_Backups.m3u` | World | International Backups | 390 | ok |
 | 82 | `categories/All/News.m3u` | World | News | 1166 | ok |
 | 83 | `categories/All/News_Backups.m3u` | World | News Backups | 435 | ok |
@@ -305,7 +305,7 @@ The `categories/` shelf is re-planned from the published playlists on every run:
 | 94 | `categories/All/Documentary.m3u` | World | Documentary | 433 | ok |
 | 95 | `categories/All/Documentary_Backups.m3u` | World | Documentary Backups | 169 | ok |
 | 96 | `categories/All/Europe.m3u` | World | Europe | 431 | ok |
-| 97 | `categories/All/Europe_Backups.m3u` | World | Europe Backups | 10 | ok |
+| 97 | `categories/All/Europe_Backups.m3u` | World | Europe Backups | 11 | ok |
 | 98 | `categories/All/Kids.m3u` | World | Kids | 344 | ok |
 | 99 | `categories/All/Kids_Backups.m3u` | World | Kids Backups | 116 | ok |
 | 100 | `categories/All/Asia.m3u` | World | Asia | 294 | ok |
@@ -332,8 +332,8 @@ The `categories/` shelf is re-planned from the published playlists on every run:
 | 121 | `categories/All/Culture_Backups.m3u` | World | Culture Backups | 8 | ok |
 | 122 | `categories/All/Legislative.m3u` | World | Legislative | 128 | ok |
 | 123 | `categories/All/Legislative_Backups.m3u` | World | Legislative Backups | 5 | ok |
-| 124 | `categories/All/Australia.m3u` | World | Australia | 119 | ok |
-| 125 | `categories/All/Australia_Backups.m3u` | World | Australia Backups | 19 | ok |
+| 124 | `categories/All/Australia.m3u` | World | Australia | 121 | ok |
+| 125 | `categories/All/Australia_Backups.m3u` | World | Australia Backups | 20 | ok |
 | 126 | `categories/All/Comedy.m3u` | World | Comedy | 116 | ok |
 | 127 | `categories/All/Comedy_Backups.m3u` | World | Comedy Backups | 79 | ok |
 | 128 | `categories/All/Business.m3u` | World | Business | 72 | ok |

@@ -6,8 +6,8 @@ name: Build PremiumTV Linux AppImage + DEB
 # desktop unchanged, and the only macOS-only steps in the build (codesign in
 # afterPack, productbuild for the .pkg) are already guarded by
 # `process.platform`. This job builds the three formats a Linux desktop
-# actually installs — a portable .AppImage, a .deb for Debian/Ubuntu families,
-# and an unpacked .tar.xz for everything else — for x86-64 and arm64.
+# actually installs — a portable .AppImage and a .deb for Debian/Ubuntu families
+# on x86-64 and arm64, plus an unpacked .tar.xz for x86-64.
 #
 # It publishes the same version the Android and macOS jobs publish, and the
 # app's own updater only offers a release that carries a Linux AppImage

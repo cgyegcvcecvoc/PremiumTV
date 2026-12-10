@@ -384,11 +384,12 @@ class OrderTest(unittest.TestCase):
             channel("NFL Network (720p)", "TV", "NFL.Network.HD.us2", "http://b/2.m3u8"),
             channel("Fox News", "News", "FoxNews.us", "http://c/3.m3u8"),
             channel("Music Choice", "Music", "MusicChoice.us", "http://d/4.m3u8"),
+            channel("MTV Live", "Music", "MTVLive.us", "http://d/5.m3u8"),
         ]
         ordered = categorize.build_main_order(channels)
-        self.assertEqual(len(ordered), 4)
+        self.assertEqual(len(ordered), 5)
         self.assertEqual([item.attrs["group-title"] for item in ordered],
-                         ["Sports", "Sports Backups", "Fox Channels", "Music"])
+                         ["Sports", "Sports Backups", "Fox Channels", "Music", "Music"])
 
 
 class VotingTest(unittest.TestCase):
@@ -552,6 +553,7 @@ class SingletonCategoryTest(unittest.TestCase):
         primaries = [channel("Beyond Paranormal (720p)", "Paranormal"),
                      channel("Tv Paranormal", "Paranormal")]
         shelves = [channel("Game Night", "Entertainment"),
+                   channel("Movie Night", "Entertainment"),
                    channel("Game Night (Backup 1)", "Entertainment Backups")]
         moved = categorize.fold_singleton_groups([spare] + primaries + shelves)
         self.assertEqual([("Paranormal Backups", "Entertainment Backups")], moved)
@@ -588,10 +590,26 @@ class SingletonCategoryTest(unittest.TestCase):
         self.assertEqual(lone.attrs["group-title"], "International")
         self.assertEqual(spare.attrs["group-title"], "International Backups")
 
-    def test_an_unfiled_one_off_stays_put(self):
+    def test_an_unfiled_one_off_falls_back_to_other_instead_of_wedging_publishers(self):
         unknown = channel("Mystery Box", "A Label Nobody Filed")
-        self.assertEqual([], categorize.fold_singleton_groups([unknown]))
-        self.assertEqual(unknown.attrs["group-title"], "A Label Nobody Filed")
+        spare = channel("Mystery Box (Backup 1)", "Another Unfiled Label Backups")
+        categorize.fold_singleton_groups([unknown, spare])
+        self.assertEqual(unknown.attrs["group-title"], "Other")
+        # A lone Other Backups shelf is itself folded into Other so no new
+        # one-channel rail is invented on the way.
+        self.assertEqual(spare.attrs["group-title"], "Other")
+
+    def test_an_unfiled_spare_joins_an_existing_other_backups_shelf(self):
+        primary = channel("Filed", "Other")
+        kept_spare = channel("Filed (Backup 1)", "Other Backups")
+        second_kept = channel("Filed Two (Backup 1)", "Other Backups")
+        spare = channel("Mystery Box (Backup 1)", "Unfiled Backups")
+        categorize.fold_singleton_groups([primary, kept_spare, second_kept, spare])
+        self.assertEqual("Other Backups", spare.attrs["group-title"])
+        self.assertEqual(
+            {"Other": 1, "Other Backups": 3},
+            dict(categorize.category_counts([primary, kept_spare, second_kept, spare])),
+        )
 
     def test_ordering_leaves_no_one_channel_category(self):
         channels = [

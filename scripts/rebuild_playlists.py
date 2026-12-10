@@ -336,6 +336,9 @@ def main(argv=None) -> int:
                         help="smallest group that gets its own playlist file")
     parser.add_argument("--report", default=DEFAULT_REPORT, help="markdown audit path")
     parser.add_argument("--json", dest="json_path", default=DEFAULT_JSON, help="JSON audit path")
+    parser.add_argument("--no-audit", action="store_true",
+                        help="do not overwrite CATEGORIES.md / categories.json "
+                             "(use when rebuilding secondary playlists)")
     parser.add_argument("--max-backups", type=int, default=0,
                         help="keep at most N spare links per channel (0 = keep all)")
     parser.add_argument("--no-corpus", action="store_true",
@@ -392,7 +395,9 @@ def main(argv=None) -> int:
             f"{len(summary)} category playlists to {out_dir}")
 
     report = build_report(results, summary, guide, utc_s, local_s)
-    if args.report == "-":
+    if args.no_audit:
+        pass
+    elif args.report == "-":
         print(report)
     elif not args.dry_run:
         report_path = Path(args.report)
@@ -402,7 +407,7 @@ def main(argv=None) -> int:
         report_path.write_text(report, encoding="utf-8")
         log(f"[rebuild] audit: {report_path}")
 
-    if not args.dry_run and args.json_path:
+    if not args.dry_run and not args.no_audit and args.json_path:
         json_path = Path(args.json_path)
         if not json_path.is_absolute():
             json_path = ROOT / json_path

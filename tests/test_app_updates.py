@@ -99,6 +99,36 @@ class AndroidUpdateTests(unittest.TestCase):
         self.assertIn("sha256(file).equals(expected, ignoreCase = true)", manager)
         self.assertIn("directory.listFiles()?.forEach", manager)
 
+    def test_android_update_requires_checksums_up_front_and_rechecks_reused_files(self):
+        manager = text(UPDATE / "AppUpdateManager.kt")
+        select = manager.split("private fun selectUpdate", 1)[1].split(
+            "private fun findAsset", 1)[0]
+        self.assertIn('findAsset(assets, "SHA256SUMS-android.txt")', select)
+        self.assertIn("?: continue", select.split('findAsset(assets, "SHA256SUMS-android.txt")', 1)[1])
+        download = manager.split("private fun downloadLocked", 1)[1].split(
+            "private fun storedInstallerValid", 1)[0]
+        self.assertIn("if (active.checksumUrl.isNullOrBlank())", download)
+        self.assertLess(download.index("if (active.checksumUrl.isNullOrBlank())"),
+                        download.index("request(apkUrl)"))
+        self.assertIn("storedInstallerValid(target, before.installerSize)", download)
+        # Once a changed cached APK is invalidated, `before` still carries its
+        # downloadedVersion: no early return or downloading= copy may use it.
+        after_invalidation = download.split("val active = _state.value", 1)[1]
+        self.assertNotIn("before.copy(", after_invalidation)
+        self.assertIn("_state.value = active.copy(\n            downloading = true,", after_invalidation)
+        self.assertIn("KEY_APK_SHA256", manager)
+        self.assertIn("sha256(file).equals(recorded, ignoreCase = true)", manager)
+        install = manager.split("fun installDownloaded()", 1)[1].split(
+            "// --------------------------------------------------------------- checking", 1)[0]
+        self.assertIn("file.length() != expectedSize", install)
+
+    def test_android_etag_is_saved_only_after_the_release_body_parses(self):
+        manager = text(UPDATE / "AppUpdateManager.kt")
+        ok_branch = manager.split("HttpURLConnection.HTTP_OK ->", 1)[1].split(
+            "else -> throw IOException", 1)[0]
+        self.assertLess(ok_branch.index("selectUpdate(body, before.currentVersion)"),
+                        ok_branch.index("putString(KEY_ETAG, it)"))
+
     def test_installer_uses_android_package_installer_not_a_silent_install(self):
         installer = text(UPDATE / "UpdateInstaller.kt")
         self.assertIn("FileProvider.getUriForFile", installer)
@@ -153,6 +183,9 @@ class MacUpdateTests(unittest.TestCase):
         self.assertIn("it will not be downloaded again", updater)
         self.assertIn("verifyChecksum(part, path.basename(target))", updater)
         self.assertIn("sha256File", updater)
+        self.assertIn("installerSha256", updater)
+        self.assertIn("verifyStoredInstaller(state.installerPath)", updater)
+        self.assertIn("readTextLimited", updater)
 
     def test_mac_settings_and_bridge_wire_the_update_actions(self):
         main = text(MAC / "src" / "main" / "main.js")

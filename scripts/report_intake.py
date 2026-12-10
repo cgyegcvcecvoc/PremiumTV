@@ -219,57 +219,93 @@ def unique_issues(groups: list[list[dict]]) -> list[dict]:
     return merged
 
 
+class IntakeApiError(RuntimeError):
+    """Raised when no issue-listing path succeeds (never a false-green empty run)."""
+
+
 def list_open_reports(repo: str, limit: int) -> list[dict]:
+    page_size = max(1, min(limit, 100))
     ok, payload = api(
         "GET",
-        f"/repos/{repo}/issues?labels={REPORT_LABEL}&state=open&per_page={max(1, min(limit, 100))}&sort=created",
+        f"/repos/{repo}/issues?labels={REPORT_LABEL}&state=open&per_page={page_size}&sort=created",
         repo=repo,
     )
     labelled = payload if ok and isinstance(payload, list) else []
-    if not ok:
+    if not ok or not isinstance(payload, list):
         log(f"Could not list labelled reports: {payload}")
 
     # A first report on a fresh repository may have been filed before the
     # worker could create the label. The title search catches it, so it is
     # still verified, labelled and closed instead of being invisible.
     query = urllib.parse.quote(f'repo:{repo} is:issue is:open in:title "[Channel report]"')
-    found_ok, found = api("GET", f"/search/issues?q={query}&per_page={max(1, min(limit, 100))}", repo=repo)
-    titled = found.get("items", []) if found_ok and isinstance(found, dict) else []
-    if found_ok and not isinstance(found, dict):
+    found_ok, found = api("GET", f"/search/issues?q={query}&per_page={page_size}", repo=repo)
+    search_valid = found_ok and isinstance(found, dict) and isinstance(found.get("items"), list)
+    titled = found.get("items", []) if search_valid else []
+    if not search_valid:
         log(f"Could not search report titles: {found}")
+        # Actions' GITHUB_TOKEN is often denied the Search API (403). Listing
+        # this repository's open issues needs no Search scope and still finds
+        # an unlabelled "[Channel report]" issue.
+        all_ok, all_open = api(
+            "GET", f"/repos/{repo}/issues?state=open&per_page={page_size}&sort=created", repo=repo,
+        )
+        if all_ok and isinstance(all_open, list):
+            titled = [
+                issue for issue in all_open
+                if isinstance(issue, dict)
+                and "[channel report]" in str(issue.get("title") or "").lower()
+            ]
+        elif not ok:
+            raise IntakeApiError(
+                f"could not list open issues (labels: {payload}; search: {found}; open: {all_open})"
+            )
 
     return unique_issues([labelled, titled])
 
 
-def ensure_label(repo: str, name: str) -> None:
+def ensure_label(repo: str, name: str) -> bool:
     color, description = LABELS[name]
-    api("POST", f"/repos/{repo}/labels", {"name": name, "color": color, "description": description}, repo=repo)
+    ok, _ = api("POST", f"/repos/{repo}/labels", {"name": name, "color": color, "description": description}, repo=repo)
+    return ok
 
 
-def add_label(repo: str, number: int, name: str) -> None:
+def add_label(repo: str, number: int, name: str) -> bool:
     ok, _ = api("POST", f"/repos/{repo}/issues/{number}/labels", {"labels": [name]}, repo=repo)
     if not ok:
         ensure_label(repo, name)
-        api("POST", f"/repos/{repo}/issues/{number}/labels", {"labels": [name]}, repo=repo)
+        ok, _ = api("POST", f"/repos/{repo}/issues/{number}/labels", {"labels": [name]}, repo=repo)
+    return ok
 
 
-def comment(repo: str, number: int, body: str) -> None:
-    api("POST", f"/repos/{repo}/issues/{number}/comments", {"body": body}, repo=repo)
+def comment(repo: str, number: int, body: str) -> bool:
+    ok, _ = api("POST", f"/repos/{repo}/issues/{number}/comments", {"body": body}, repo=repo)
+    return ok
 
 
-def close_issue(repo: str, number: int) -> None:
-    api("PATCH", f"/repos/{repo}/issues/{number}", {"state": "closed", "state_reason": "completed"}, repo=repo)
+def close_issue(repo: str, number: int) -> bool:
+    ok, _ = api("PATCH", f"/repos/{repo}/issues/{number}", {"state": "closed", "state_reason": "completed"}, repo=repo)
+    return ok
 
 
 def issue_labels(issue: dict) -> set[str]:
     return {str(label.get("name")) for label in issue.get("labels", []) if isinstance(label, dict)}
 
 
+def md_code(value: object) -> str:
+    """Inline code span matching report/worker.js: no links, HTML or @mentions."""
+    text = re.sub(r"\s*\r?\n\s*", " ", str(value or "")).strip()
+    if not text:
+        return ""
+    longest = max((len(run) for run in re.findall(r"`+", text)), default=0)
+    fence = "`" * max(1, longest + 1)
+    return f"{fence} {text} {fence}"
+
+
 def evidence_lines(evidence: list[dict]) -> list[str]:
     lines = []
     for item in evidence[:6]:
         detail = f" — {item['reason']}" if item.get("reason") else ""
-        lines.append(f"- `{item['url']}` — **{item['status']}**{detail}")
+        lines.append(f"- {md_code(item['url'])} — **{item['status']}**{detail}")
     if len(evidence) > 6:
         lines.append(f"- …and {len(evidence) - 6} more")
     return lines
@@ -295,9 +331,28 @@ def main(argv: list[str] | None = None) -> int:
         log(f"Could not read {playlist}: {error}")
         return 2
 
-    issues = list_open_reports(args.repo, args.limit)
+    summary: dict = {"checked": 0, "resolved": 0, "open": 0, "skipped": 0, "issues": []}
+
+    def write_summary() -> None:
+        if args.json_out:
+            Path(args.json_out).write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")
+
+    try:
+        issues = list_open_reports(args.repo, args.limit)
+    except IntakeApiError as error:
+        log(f"Could not read channel reports: {error}")
+        summary["error"] = str(error)
+        write_summary()
+        return 2
     log(f"{len(issues)} open channel report(s)")
-    summary = {"checked": 0, "resolved": 0, "open": 0, "skipped": 0, "issues": []}
+    # Parse once per run rather than re-reading the ~20k-entry M3U per issue.
+    all_channels, _ = scraper.parse_m3u(playlist_text, "published")
+    errors: list[dict] = []
+
+    def record(action: str, number: int, ok: bool) -> None:
+        if not ok:
+            errors.append({"issue": number, "action": action})
+            log(f"#{number}: GitHub {action} failed")
 
     def probe(channel: scraper.Channel) -> dict:
         return link_check.verify_link(channel, timeout=args.timeout, retries=0, deep=True)
@@ -310,7 +365,7 @@ def main(argv: list[str] | None = None) -> int:
             log(f"#{number}: no machine-readable report block; skipped")
             continue
         summary["checked"] += 1
-        feeds = published_feeds(playlist_text, report["channel"])
+        feeds = [item for item in all_channels if same_channel(report["channel"], item.name)]
         outcome = evaluate(report, feeds, probe)
         entry = {
             "issue": number,
@@ -330,48 +385,53 @@ def main(argv: list[str] | None = None) -> int:
         if outcome["resolved"]:
             summary["resolved"] += 1
             if FIXED_LABEL not in labels:
-                add_label(args.repo, number, FIXED_LABEL)
-            comment(
-                args.repo,
-                number,
-                "\n".join(
-                    [
-                        "### Fixed in the published playlist",
-                        "",
-                        f"**{report['channel']}** now has a feed that played end to end "
-                        "(HLS variant plus a real media segment).",
-                        "",
-                        *evidence_lines(outcome["evidence"]),
-                        "",
-                        f"_Checked {playlist.name} automatically. Closing — the viewer does not need to report this again._",
-                    ]
-                ),
-            )
-            close_issue(args.repo, number)
-        else:
-            summary["open"] += 1
-            if NEEDS_LABEL not in labels:
-                add_label(args.repo, number, NEEDS_LABEL)
-                comment(
+                record("label", number, add_label(args.repo, number, FIXED_LABEL))
+            record(
+                "comment", number, comment(
                     args.repo,
                     number,
                     "\n".join(
                         [
-                            "### Waiting for a working source",
+                            "### Fixed in the published playlist",
                             "",
-                            f"**{report['channel']}** — {outcome['reason']}",
+                            f"**Channel:** {md_code(report['channel'])} now has a feed that played end to end "
+                            "(HLS variant plus a real media segment).",
                             "",
                             *evidence_lines(outcome["evidence"]),
                             "",
-                            "_This issue stays open; the next scrape or channel hunt adds a verified feed, and this job closes it once one plays._",
+                            f"_Checked {playlist.name} automatically. Closing — the viewer does not need to report this again._",
                         ]
+                    ),
+                ),
+            )
+            record("close", number, close_issue(args.repo, number))
+        else:
+            summary["open"] += 1
+            if NEEDS_LABEL not in labels:
+                record("label", number, add_label(args.repo, number, NEEDS_LABEL))
+                record(
+                    "comment", number, comment(
+                        args.repo,
+                        number,
+                        "\n".join(
+                            [
+                                "### Waiting for a working source",
+                                "",
+                                f"**Channel:** {md_code(report['channel'])} — {outcome['reason']}",
+                                "",
+                                *evidence_lines(outcome["evidence"]),
+                                "",
+                                "_This issue stays open; the next scrape or channel hunt adds a verified feed, and this job closes it once one plays._",
+                            ]
+                        ),
                     ),
                 )
 
+    if errors:
+        summary["errors"] = errors
     log(json.dumps({k: v for k, v in summary.items() if k != "issues"}, sort_keys=True))
-    if args.json_out:
-        Path(args.json_out).write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")
-    return 0
+    write_summary()
+    return 1 if errors else 0
 
 
 if __name__ == "__main__":

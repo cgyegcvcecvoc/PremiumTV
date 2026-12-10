@@ -175,11 +175,8 @@ class BuildSiteDataTest(unittest.TestCase):
             newer = build_site_data.release_version.compare_versions(tag[1:], promoted[1:]) or 0
             if newer <= 0:
                 continue
-            complete = (
-                f"PremiumTV-{tag[1:]}-debug.apk" in {a.get("name") for a in release.get("assets") or []}
-                and build_site_data.mac_assets_for(tag[1:], releases)[1] is not None
-            )
-            self.assertFalse(complete, f"{tag} is complete and downloadable but not promoted")
+            problems = build_site_data.release_asset_problems(release, releases)
+            self.assertTrue(problems, f"{tag} is complete and downloadable but not promoted")
 
     def test_compatibility_alias_never_replaces_the_canonical_download(self):
         names = [
@@ -295,6 +292,59 @@ class BuildSiteDataTest(unittest.TestCase):
                 build_site_data.latest_complete_stable_release([canonical, older_complete])),
             "v1.0.6")
 
+    def test_modern_release_waits_for_both_updater_sidecars_and_nonempty_uploads(self):
+        def modern(version):
+            names = [
+                f"PremiumTV-{version}-debug.apk",
+                f"PremiumTV-{version}-mac-arm64.dmg",
+                f"PremiumTV-{version}-mac-arm64.pkg",
+                f"PremiumTV-{version}-mac-x64.dmg",
+                f"PremiumTV-{version}-mac-x64.pkg",
+                "SHA256SUMS-android.txt",
+                "SHA256SUMS-macos.txt",
+            ]
+            return {
+                "tag": f"v{version}", "draft": False, "prerelease": False,
+                "assets": [{"name": name, "size": 100} for name in names],
+            }
+
+        older = modern("1.1.38")
+        newer = modern("1.1.39")
+        self.assertEqual(
+            build_site_data.release_tag(build_site_data.latest_complete_stable_release([older, newer])),
+            "v1.1.39",
+        )
+        # Even before either sidecar lands, a >= 1.0.8 release must wait for both.
+        for missing in ("SHA256SUMS-android.txt", "SHA256SUMS-macos.txt"):
+            partial = {
+                **newer,
+                "assets": [dict(a) for a in newer["assets"] if a["name"] != missing],
+            }
+            self.assertIn(missing, build_site_data.release_asset_problems(partial, [partial]))
+            self.assertEqual(
+                build_site_data.release_tag(
+                    build_site_data.latest_complete_stable_release([older, partial])),
+                "v1.1.38", missing,
+            )
+        # An empty installer or an asset GitHub still marks as uploading is not downloadable.
+        for name, patch in (
+            ("PremiumTV-1.1.39-debug.apk", {"size": 0}),
+            ("PremiumTV-1.1.39-mac-arm64.dmg", {"size": 0}),
+            ("SHA256SUMS-macos.txt", {"state": "new"}),
+        ):
+            broken = {
+                **newer,
+                "assets": [{**a, **patch} if a["name"] == name else dict(a) for a in newer["assets"]],
+            }
+            self.assertIn(name, build_site_data.release_asset_problems(broken, [broken]))
+            self.assertEqual(
+                build_site_data.release_tag(
+                    build_site_data.latest_complete_stable_release([older, broken])),
+                "v1.1.38", name,
+            )
+        # Linux arrives in its own post-publish job, so it does not block promotion.
+        self.assertEqual(build_site_data.release_asset_problems(newer, [newer]), [])
+
     def test_release_asset_digest_survives_a_missing_build_out(self):
         version = "1.2.3"
         digest = "a" * 64
@@ -304,6 +354,8 @@ class BuildSiteDataTest(unittest.TestCase):
             f"PremiumTV-{version}-mac-arm64.pkg",
             f"PremiumTV-{version}-mac-x64.dmg",
             f"PremiumTV-{version}-mac-x64.pkg",
+            "SHA256SUMS-android.txt",
+            "SHA256SUMS-macos.txt",
         ]
         release = {
             "tag_name": f"v{version}", "prerelease": False, "draft": False,

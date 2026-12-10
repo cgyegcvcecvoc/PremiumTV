@@ -178,3 +178,29 @@ test('1.0.9 is a real release offered to every older build', () => {
   assert.equal(policy.isCompatibilityAlias('1.0.9', '1.0.8.1'), false);
   assert.equal(policy.isCompatibilityAlias('1.0.10', '1.0.8.2'), false);
 });
+
+test('an installer without its checksum asset is not offered', () => {
+  const dmgOnly = (version, checksumUrl) => release(version, {
+    assets: [
+      {
+        name: `PremiumTV-${version}-mac-arm64.dmg`,
+        size: 1234,
+        browser_download_url: `https://github.com/x/v${version}/PremiumTV-${version}-mac-arm64.dmg`,
+      },
+      ...(checksumUrl === undefined ? [] : [{
+        name: 'SHA256SUMS-macos.txt',
+        size: 100,
+        browser_download_url: checksumUrl,
+      }]),
+    ],
+  });
+  const missing = policy.selectStableUpdate([dmgOnly('1.0.6'), release('1.0.5')], '1.0.4', 'arm64');
+  assert.equal(missing.newestStable, '1.0.6');
+  assert.equal(missing.update.version, '1.0.5');
+  assert.ok(missing.update.checksumUrl.startsWith('https://'));
+
+  const nonHttps = policy.selectStableUpdate(
+    [dmgOnly('1.0.6', 'http://insecure.example/SHA256SUMS-macos.txt')], '1.0.4', 'arm64',
+  );
+  assert.equal(nonHttps.update, null);
+});

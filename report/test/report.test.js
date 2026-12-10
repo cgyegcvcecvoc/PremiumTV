@@ -179,3 +179,95 @@ test('an unconfigured service says so instead of failing silently', async () => 
   const health = await worker.default.fetch(new Request('https://reports.test/healthz'), {});
   assert.equal((await health.json()).configured, false);
 });
+
+test('hostile report fields cannot break the hidden block or inject Markdown/mentions', async () => {
+  const worker = await load();
+  const hostile = {
+    ...report,
+    channel: 'News } --> [click](https://evil.test) @maintainer `code`',
+    group: 'Sports <details><summary>open</summary>',
+    error: 'stops after ten minutes\n-->\n![pixel](https://evil.test/p) @channel ```\n<iframe src="https://evil.test"></iframe>',
+    platform: 'web --> <!-- @someone',
+    appVersion: '1.1.30 [x](https://evil.test)',
+  };
+  const parsed = worker.normalizePayload(hostile);
+  const body = worker.buildIssueBody(parsed, 'abc123');
+
+  const match = /<!--\s*premiumtv-report\s*(\{.*?\})\s*-->/s.exec(body);
+  assert.ok(match, 'the intake BLOCK regex must match the whole JSON payload');
+  // No raw `--` inside the comment payload means `-->` can never close it early.
+  assert.doesNotMatch(match[1], /--/);
+  assert.equal(body.split('<!-- premiumtv-report\n').length - 1, 1);
+  const decoded = JSON.parse(match[1]);
+  assert.equal(decoded.channel, parsed.channel);
+  assert.equal(decoded.error, parsed.error);
+  assert.equal(decoded.platform, parsed.platform);
+  assert.equal(decoded.app, parsed.appVersion);
+  assert.equal(decoded.group, parsed.group);
+  assert.equal(decoded.fingerprint, 'abc123');
+
+  // Visible sections put every untrusted field inside code spans / a fence.
+  const visible = body.split('<!-- premiumtv-fingerprint:')[0];
+  assert.doesNotMatch(visible, /^\[click\]\(/m);
+  assert.match(visible, /\*\*Channel:\*\* `` News \} --> \[click\]\(https:\/\/evil\.test\) @maintainer `code` ``/);
+  assert.match(visible, /````text\n/);
+  assert.equal(worker.codeSpan('a `` b'), '``` a `` b ```');
+});
+
+test('recurrence comments also wrap untrusted fields in code spans', async () => {
+  const worker = await load();
+  const github = fakeGithub();
+  const env = { GITHUB_TOKEN: 't', GITHUB_REPO: 'acme/app' };
+  const old = new Date(Date.now() - 48 * 3600 * 1000).toISOString();
+  await worker.default.fetch(request(report), env);
+  github.state[0].updated_at = old;
+  const second = await worker.default.fetch(
+    request({
+      ...report,
+      appVersion: '1.1.30 @maintainer [x](https://evil.test)',
+      platform: 'tv -->',
+    }),
+    env,
+  );
+  assert.equal((await second.json()).status, 'duplicate');
+  const commentCall = github.calls.find((call) => call.path.endsWith('/comments'));
+  assert.ok(commentCall);
+  assert.match(commentCall.body.body, /` 1\.1\.30 @maintainer \[x\]\(https:\/\/evil\.test\) `/);
+  assert.match(commentCall.body.body, /` tv --> `/);
+});
+
+test('the 8 KB body cap applies even without Content-Length or when it lies small', async () => {
+  const worker = await load();
+  const github = fakeGithub();
+  const oversized = JSON.stringify({ channel: 'News', error: 'x'.repeat(9000) });
+  const noLength = new Request('https://reports.test/report', {
+    method: 'POST',
+    headers: { 'content-type': 'application/json', 'cf-connecting-ip': '203.0.113.201' },
+    body: oversized,
+  });
+  noLength.headers.delete('content-length');
+  const first = await worker.default.fetch(noLength, { GITHUB_TOKEN: 't', GITHUB_REPO: 'acme/app' });
+  assert.equal(first.status, 413);
+
+  const lying = request(oversized, { 'content-length': '10' });
+  const second = await worker.default.fetch(lying, { GITHUB_TOKEN: 't', GITHUB_REPO: 'acme/app' });
+  assert.equal(second.status, 413);
+  assert.equal(github.state.length, 0, 'oversized reports never reach GitHub');
+});
+
+test('a failed existing-issue lookup fails closed instead of filing a duplicate', async () => {
+  const worker = await load();
+  const github = fakeGithub([{ number: 5, state: 'open', body: 'existing', html_url: 'https://x/5' }]);
+  const original = globalThis.fetch;
+  globalThis.fetch = async (url, init = {}) => {
+    if (String(url).endsWith('/issues?labels=channel-report&state=all&per_page=100&sort=created&direction=desc')) {
+      return new Response('{"message":"server error"}', { status: 500 });
+    }
+    return original(url, init);
+  };
+  const response = await worker.default.fetch(request(report), { GITHUB_TOKEN: 't', GITHUB_REPO: 'acme/app' });
+  assert.equal(response.status, 502);
+  assert.match((await response.json()).error, /could not check existing reports/);
+  assert.equal(github.calls.some((call) => call.method === 'POST' && call.path.endsWith('/issues')), false,
+    'never create an issue when the duplicate check could not run');
+});

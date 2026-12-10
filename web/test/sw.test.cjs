@@ -45,3 +45,45 @@ test('a forced data refresh updates the cache for later offline use', async () =
   assert.equal((await sw.request(url)).value, 1);
   assert.equal(sw.calls(), 1);
 });
+
+test('install precaches the guide, every shared policy and both lazy player libraries', async () => {
+  const handlers = {};
+  const added = [];
+  const scope = new URL('https://example.test/web/sw.js');
+  class WorkerRequest {
+    constructor(input, init = {}) {
+      this.url = new URL(input, scope).href;
+      this.cache = init.cache;
+    }
+  }
+  const context = {
+    URL, Response, Request: WorkerRequest,
+    self: {
+      location: scope,
+      addEventListener: (name, fn) => { handlers[name] = fn; },
+      skipWaiting: async () => {},
+    },
+    caches: {
+      open: async () => ({
+        addAll: async (requests) => { added.push(...requests.map((r) => new URL(r.url).pathname.replace(/^\/web\//, ''))); },
+      }),
+    },
+  };
+  vm.runInNewContext(
+    fs.readFileSync(path.join(__dirname, '../src/sw.js'), 'utf8').replace('BUILD_ID_PLACEHOLDER', 'b1'),
+    context,
+  );
+  let install;
+  handlers.install({ waitUntil: (p) => { install = p; } });
+  await install;
+  for (const required of [
+    'index.html', 'directory.html', 'relay.json',
+    'shared/report.js', 'shared/playback-recovery.js', 'shared/local-channels.js',
+    'vendor/hls.min.js', 'vendor/mpegts.js',
+    'data/channels.json', 'data/groups.json', 'data/epg.json', 'data/local-channels.json',
+    'media/premiumtv-test-card.jpg',
+  ]) {
+    assert.ok(added.includes(required), `install must precache ${required}`);
+  }
+  assert.ok(!added.some((p) => /\.(mp4|m3u8?)$/.test(p)), 'stream/media files stay out of install precache');
+});

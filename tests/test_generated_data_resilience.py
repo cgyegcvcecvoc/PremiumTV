@@ -33,12 +33,15 @@ GENERATORS = (
     "python3 scripts/build_live_schedule.py",
     "python3 scripts/build_local_channels.py",
     "python3 scripts/build_site_data.py",
+    "python3 scripts/sync_relay_metadata.py",
 )
 CHECKS = (
     "python3 scripts/build_live_schedule.py --check",
     "python3 scripts/build_local_channels.py --check",
     "python3 scripts/build_site_data.py --check",
+    "python3 scripts/sync_relay_metadata.py --check",
 )
+PUBLISH_BLOCKERS = "python3 -m unittest tests.test_relay_descriptor tests.test_release_1137"
 LEGACY_APPLY = "python3 scripts/legacy_sunset.py apply"
 LEGACY_CHECK = "python3 scripts/legacy_sunset.py check"
 
@@ -79,11 +82,15 @@ class PublishingWorkflowTests(unittest.TestCase):
                     self.assertIn(check, text)
                     self.assertLess(text.rindex(check), commit,
                                     f"{name}: {check} must run before commit")
+                self.assertIn(PUBLISH_BLOCKERS, text)
+                self.assertLess(text.index(PUBLISH_BLOCKERS), commit,
+                                f"{name}: next-run blocker contracts must pass before commit")
                 for generated in (
                     "docs/data/site.json", "docs/data/site-data.js",
                     "docs/data/changelog.json", "docs/data/feed.xml",
+                    "relay/relay.json", "relay/README.md",
                 ):
-                    self.assertIn(generated, text,
+                    self.assertIn(generated, text.split("git add", 1)[1],
                                   f"{name}: {generated} must be committed with the playlists")
 
     def test_repository_checks_verify_generated_data_and_the_sunset(self):
@@ -92,11 +99,30 @@ class PublishingWorkflowTests(unittest.TestCase):
             "python scripts/build_live_schedule.py --check",
             "python scripts/build_local_channels.py --check",
             "python scripts/build_site_data.py --check",
+            "python scripts/sync_relay_metadata.py --check",
             "python scripts/legacy_sunset.py check",
         ):
             self.assertIn(check, ci)
         self.assertLess(ci.index("python scripts/legacy_sunset.py check"),
                         ci.index("unittest discover"))
+
+    def test_bot_publishing_commits_are_checked_after_their_workflow_runs(self):
+        # GITHUB_TOKEN pushes do not fire `push` workflows; workflow_run does
+        # fire for them and must check out the published commit, not a moving
+        # branch tip, without rerunning the 30-minute Android Gradle job.
+        ci = workflow("ci.yml")
+        self.assertIn("workflow_run:", ci)
+        self.assertIn("github.event.workflow_run.head_sha || github.sha", ci)
+        self.assertIn("checks-${{ github.event.workflow_run.head_sha || github.ref }}", ci)
+        run_block = ci.split("  workflow_run:\n", 1)[1].split("  pull_request:\n", 1)[0]
+        for name in WORKFLOWS:
+            title = workflow(name).splitlines()[0].removeprefix("name:").strip()
+            self.assertIn(f"      - {title}", run_block,
+                          f"ci.yml workflow_run must follow {name} ({title})")
+        self.assertIn('".github/workflows/**"', ci)
+        android = ci.split("  android-unit:\n", 1)[1]
+        self.assertIn("if: github.event_name != 'workflow_run'", android)
+        self.assertIn('"android/**"', ci)
 
     def test_pages_rebuilds_local_markets_before_testing_the_web_player(self):
         pages = workflow("pages.yml")

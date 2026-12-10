@@ -1246,11 +1246,15 @@ SINGLETON_FOLDS: dict[str, str] = {
     "asia": "International",
     "melbourne": "Australia",
     "sydney": "Australia",
+    "adelaide": "Australia",
+    "brisbane": "Australia",
+    "oceania": "International",
     "localnow: my city": "Local TV",
     "aria web channels": "Music",
     "democratic republic of the congo": "Africa",
     "c. foral de navarra": "Europe",
     "castilla y león": "Europe",
+    "r. de murcia": "Europe",
     "backup": OTHER,
 }
 
@@ -1273,47 +1277,59 @@ def fold_singleton_groups(channels: list) -> list[tuple[str, str]]:
     fold runs after the primary/backup split, so the channel's own name (and
     any ``(Backup N)`` tag) is already final. Skips a curated category, ``Other``
     itself and an entry the app is told to drop (the update notice): those are
-    not one-off upstream labels. A label with no entry in SINGLETON_FOLDS stays
-    put rather than being guessed at.
+    not one-off upstream labels. ``SINGLETON_FOLDS`` picks a better shelf for
+    known labels; an unfiled one-off falls back to ``Other`` (or ``Other
+    Backups``) rather than inventing a genre or leaving a new one-row shelf
+    that fails the *next* scheduled publisher's offline tests.
     """
     counts = category_counts(channels)
     moved: list[tuple[str, str]] = []
-    for channel in channels:
-        group = channel.attrs.get("group-title", OTHER)
-        if counts.get(group) != 1:
-            continue
-        if group in CURATED_CATEGORIES or group == OTHER:
-            continue
-        if is_app_notice(channel):
-            continue
-        target = SINGLETON_FOLDS.get(_fold_key(group))
-        if not target:
-            continue
-        # A destination that is empty here (a US list has no "Australia" shelf,
-        # for example) would just be a new one-channel category, so the channel
-        # falls back to Other, the bucket in every playlist that can absorb it.
-        backup = is_backup_group(group)
-        fallback = backup_group(OTHER) if counts.get(backup_group(OTHER)) else OTHER
-        candidates = []
-        if backup:
-            if counts.get(backup_group(target)):
-                candidates.append(backup_group(target))
-            candidates.append(target)
-        else:
-            candidates.append(target)
-        candidates.append(fallback)
-        destination = next(
-            (item for item in candidates
-             if item != group and (counts.get(item) or item in (OTHER, backup_group(OTHER)))),
-            None,
-        )
-        if not destination:
-            continue
-        channel.category = destination
-        channel.attrs["group-title"] = destination
-        counts[group] -= 1
-        counts[destination] = counts.get(destination, 0) + 1
-        moved.append((group, destination))
+    exempt = (
+        set(CURATED_CATEGORIES)
+        | {backup_group(category) for category in CURATED_CATEGORIES}
+        | {OTHER}
+    )
+    # Folding one pair can leave a two-channel shelf with one channel. Repeat
+    # until no foldable singleton remains so channel order cannot leave one
+    # behind; every move empties one non-exempt group, so this terminates.
+    while True:
+        changed = False
+        for channel in channels:
+            group = channel.attrs.get("group-title", OTHER)
+            if counts.get(group) != 1 or group in exempt or is_app_notice(channel):
+                continue
+            target = SINGLETON_FOLDS.get(_fold_key(group), OTHER)
+            # A destination that is empty here (a US list has no "Australia"
+            # shelf, for example) would just be a new one-channel category, so
+            # the channel falls back to Other / Other Backups.
+            backup = is_backup_group(group)
+            candidates = []
+            if backup:
+                if counts.get(backup_group(target)):
+                    candidates.append(backup_group(target))
+                candidates.append(target)
+            else:
+                candidates.append(target)
+            candidates.extend((backup_group(OTHER), OTHER) if backup else (OTHER,))
+            # Adding to an occupied shelf makes at least two channels; only an
+            # empty non-exempt shelf would invent a fresh singleton. Other and
+            # Other Backups are the exempt buckets that may be created.
+            buckets = (OTHER, backup_group(OTHER))
+            destination = next(
+                (item for item in candidates
+                 if item != group and (item in buckets or counts.get(item, 0) > 0)),
+                None,
+            )
+            if not destination:
+                continue
+            channel.category = destination
+            channel.attrs["group-title"] = destination
+            counts[group] -= 1
+            counts[destination] = counts.get(destination, 0) + 1
+            moved.append((group, destination))
+            changed = True
+        if not changed:
+            break
     return moved
 
 

@@ -57,6 +57,7 @@ class AppUpdateManager(private val app: Application) {
         private const val KEY_CHECKSUM_URL = "checksum_url"
         private const val KEY_APK_SIZE = "apk_size"
         private const val KEY_DOWNLOADED = "downloaded_version"
+        private const val KEY_APK_SHA256 = "apk_sha256"
         private const val KEY_MESSAGE = "message"
         private const val KEY_NOTICE_BODY = "notice_body"
     }
@@ -96,7 +97,24 @@ class AppUpdateManager(private val app: Application) {
         val file = installerFile(version)
         if (!file.isFile || file.length() <= 0L) {
             val message = "The downloaded installer is missing. Check for updates again."
+            clearDownloadedDigest()
             publish(_state.value.copy(downloadedVersion = null, message = message, error = message))
+            return message
+        }
+        val expectedSize = _state.value.installerSize
+        if (expectedSize > 0L && file.length() != expectedSize) {
+            // Cheap UI-thread guard: a truncated file is rejected before the
+            // package installer opens. Full SHA-256 runs on Dispatchers.IO in
+            // downloadLocked(), and PackageInstaller verifies the APK signature.
+            file.delete()
+            clearDownloadedDigest()
+            val message = "The downloaded installer is incomplete. Download the update again."
+            publish(_state.value.copy(
+                downloadedVersion = null,
+                progressPercent = -1,
+                message = message,
+                error = message,
+            ))
             return message
         }
         val error = UpdateInstaller.install(app, file)
@@ -150,10 +168,15 @@ class AppUpdateManager(private val app: Application) {
 
                 HttpURLConnection.HTTP_OK -> {
                     val body = readBody(opened, MAX_API_BYTES)
+                    // Parse first: caching the ETag of a truncated/invalid 200
+                    // body would pair that ETag with yesterday's state on 304.
+                    val selected = selectUpdate(body, before.currentVersion)
                     opened.getHeaderField("ETag")?.let {
                         preferences.edit().putString(KEY_ETAG, it).apply()
                     }
-                    val selected = selectUpdate(body, before.currentVersion)
+                    val keepDownloaded = _state.value.downloadedVersion
+                        ?.takeIf { it == selected.availableVersion }
+                    if (keepDownloaded == null) clearDownloadedDigest()
                     publish(
                         _state.value.copy(
                             checking = false,
@@ -167,8 +190,7 @@ class AppUpdateManager(private val app: Application) {
                             installerSize = selected.installerSize,
                             // A verified installer for this exact version survives
                             // a re-check; nothing needs downloading again.
-                            downloadedVersion = _state.value.downloadedVersion
-                                ?.takeIf { it == selected.availableVersion },
+                            downloadedVersion = keepDownloaded,
                             message = selected.message,
                             error = null,
                         )
@@ -324,9 +346,12 @@ class AppUpdateManager(private val app: Application) {
             val apk = findAsset(assets, "PremiumTV-$version-debug.apk") ?: continue
             val apkUrl = apk.optString("browser_download_url")
             if (!apkUrl.startsWith("https://")) continue
-            val checksum = findAsset(assets, "SHA256SUMS-android.txt")
-            val checksumUrl = checksum?.optString("browser_download_url")
+            // Both assets must exist up front: without the checksum file the
+            // download would be rejected only after the whole APK was fetched.
+            val checksumUrl = findAsset(assets, "SHA256SUMS-android.txt")
+                ?.optString("browser_download_url")
                 ?.takeIf { it.startsWith("https://") }
+                ?: continue
 
             if (bestVersion == null || AppVersions.isNewer(version, bestVersion)) {
                 bestVersion = version
@@ -381,27 +406,40 @@ class AppUpdateManager(private val app: Application) {
 
         val target = installerFile(version)
         if (before.downloadedVersion == version && target.isFile && target.length() > 0L) {
-            return publish(
-                before.copy(
-                    downloading = false,
-                    progressPercent = 100,
-                    message = "PremiumTV $version is already downloaded and verified. " +
-                        "Press Install update; it will not be downloaded again.",
-                    error = null,
+            if (storedInstallerValid(target, before.installerSize)) {
+                return publish(
+                    before.copy(
+                        downloading = false,
+                        progressPercent = 100,
+                        message = "PremiumTV $version is already downloaded and verified. " +
+                            "Press Install update; it will not be downloaded again.",
+                        error = null,
+                    )
                 )
-            )
+            }
+            // Changed or truncated on disk since verification: fetch it cleanly.
+            target.delete()
+            clearDownloadedDigest()
+            _state.value = before.copy(downloadedVersion = null, progressPercent = -1)
         }
 
-        val apkUrl = before.installerUrl
+        // After invalidating a changed cached file, `before` still says it was
+        // downloaded; every early return below must copy the cleared state.
+        val active = _state.value
+        val apkUrl = active.installerUrl
         if (apkUrl.isNullOrBlank()) {
             val message = "The release has no Android APK to download."
-            return publish(before.copy(message = message, error = message))
+            return publish(active.copy(message = message, error = message))
+        }
+        if (active.checksumUrl.isNullOrBlank()) {
+            val message = "The release has no SHA-256 checksum file."
+            return publish(active.copy(message = message, error = message))
         }
 
         val directory = updatesDir().apply { mkdirs() }
         val part = File(directory, "${target.name}.part")
         part.delete()
-        _state.value = before.copy(
+        _state.value = active.copy(
             downloading = true,
             progressPercent = 0,
             error = null,
@@ -438,11 +476,12 @@ class AppUpdateManager(private val app: Application) {
                 }
             }
             if (part.length() <= 0L) throw IOException("the downloaded installer was empty")
-            verifyChecksum(part, target.name)
+            val verifiedSha256 = verifyChecksum(part, target.name)
             if (target.exists() && !target.delete()) {
                 throw IOException("could not replace the previous installer")
             }
             if (!part.renameTo(target)) throw IOException("could not save the downloaded installer")
+            preferences.edit().putString(KEY_APK_SHA256, verifiedSha256).apply()
 
             // Keep exactly one installer; it is reused until it is installed.
             directory.listFiles()?.forEach { file ->
@@ -476,7 +515,26 @@ class AppUpdateManager(private val app: Application) {
         }
     }
 
-    private fun verifyChecksum(file: File, assetName: String) {
+    private fun storedInstallerValid(file: File, expectedSize: Long): Boolean {
+        if (!file.isFile || file.length() <= 0L) return false
+        if (expectedSize > 0L && file.length() != expectedSize) return false
+        val recorded = preferences.getString(KEY_APK_SHA256, null)
+        if (!recorded.isNullOrBlank()) {
+            return runCatching { sha256(file).equals(recorded, ignoreCase = true) }
+                .getOrDefault(false)
+        }
+        // State from before KEY_APK_SHA256 existed: verify against the release
+        // checksum once on this IO thread, then keep the digest for offline reuse.
+        return runCatching { verifyChecksum(file, file.name) }
+            .onSuccess { preferences.edit().putString(KEY_APK_SHA256, it).apply() }
+            .isSuccess
+    }
+
+    private fun clearDownloadedDigest() {
+        preferences.edit().remove(KEY_APK_SHA256).apply()
+    }
+
+    private fun verifyChecksum(file: File, assetName: String): String {
         val checksumUrl = _state.value.checksumUrl
         if (checksumUrl.isNullOrBlank()) {
             throw IOException("the release has no SHA-256 checksum file")
@@ -513,6 +571,7 @@ class AppUpdateManager(private val app: Application) {
         if (!sha256(file).equals(expected, ignoreCase = true)) {
             throw IOException("the downloaded APK failed its SHA-256 check")
         }
+        return expected.lowercase(java.util.Locale.US)
     }
 
     private fun sha256(file: File): String {
@@ -605,12 +664,20 @@ class AppUpdateManager(private val app: Application) {
             available = null
         }
         var downloaded = preferences.getString(KEY_DOWNLOADED, null)
-        if (downloaded != null && !installerFile(downloaded).isFile) {
+        val storedSize = preferences.getLong(KEY_APK_SIZE, 0L)
+        if (downloaded != null && (
+                !installerFile(downloaded).isFile ||
+                    (downloaded == available && storedSize > 0L && installerFile(downloaded).length() != storedSize)
+                )
+        ) {
+            installerFile(downloaded).delete()
+            clearDownloadedDigest()
             downloaded = null
         } else if (downloaded != null && downloaded != available) {
             // A completely downloaded newer installer is still useful if the
             // newest offer has not changed; otherwise it is stale.
             installerFile(downloaded).delete()
+            clearDownloadedDigest()
             downloaded = null
         }
 

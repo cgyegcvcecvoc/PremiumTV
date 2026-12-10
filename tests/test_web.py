@@ -13,6 +13,7 @@ ROOT = Path(__file__).resolve().parents[1]
 WEB = ROOT / "web"
 sys.path.insert(0, str(WEB / "tools"))
 import build as web_build  # noqa: E402
+import verify_export as web_verify  # noqa: E402
 
 
 class WebIsolationTests(unittest.TestCase):
@@ -102,6 +103,68 @@ class WebIsolationTests(unittest.TestCase):
             web_build.build(ROOT)
         with self.assertRaises(ValueError):
             web_build.build(WEB / "src")
+
+    def test_precache_covers_every_shared_module_vendor_player_and_first_load_data(self):
+        core = set(web_verify.core_entries((WEB / "src/sw.js").read_text()))
+        expected = (
+            {f"shared/{name}" for name in web_build.SHARED}
+            | {f"vendor/{name}" for name in web_build.VENDORS.values()}
+            | {"data/meta.json", "data/channels.json", "data/groups.json", "data/epg.json",
+               "data/vod.json", "data/events.json", "data/local-channels.json",
+               "relay.json", "directory.html", "index.html"}
+        )
+        self.assertFalse(expected - core, f"missing from CORE: {sorted(expected - core)}")
+        self.assertNotIn("media/premiumtv-test-card.mp4", core)
+
+    def test_build_digest_covers_vendor_media_lockfiles_and_paths(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            base = Path(tmp)
+            out = base / "out"
+            src = base / "src"
+            web = base / "web"
+            for folder in (out / "data", out / "shared", out / "vendor", out / "media", src, web):
+                folder.mkdir(parents=True, exist_ok=True)
+            for name in ("channels.json", "groups.json", "epg.json", "vod.json", "events.json", "local-channels.json"):
+                (out / "data" / name).write_text("[]")
+            (out / "data/PremiumTV.m3u").write_text("#EXTM3U\n")
+            (out / "relay.json").write_text("{}")
+            for name in web_build.SHARED:
+                (out / "shared" / name).write_text("// " + name)
+            for name in web_build.VENDORS.values():
+                (out / "vendor" / name).write_text("player-v1")
+            (out / "media/card.jpg").write_bytes(b"poster-v1")
+            (src / "app.js").write_text("// app")
+            (web / "package.json").write_text('{"version":"0.2.0"}')
+            (web / "package-lock.json").write_text('{"version":"0.2.0"}')
+
+            original = web_build.build_digest(out, src=src, web=web)
+            self.assertEqual(original, web_build.build_digest(out, src=src, web=web), "digest must be deterministic")
+            for mutate in (
+                lambda: (out / "vendor/hls.min.js").write_text("player-v2"),
+                lambda: (out / "media/card.jpg").write_bytes(b"poster-v2"),
+                lambda: (web / "package-lock.json").write_text('{"version":"0.2.0","lockfileVersion":3}'),
+                lambda: (out / "shared/report.js").write_text("// changed"),
+                lambda: (out / "data/PremiumTV.m3u").write_text("#EXTM3U\n#EXTINF:-1,X\nhttps://x.test\n"),
+            ):
+                snapshot = {p: p.read_bytes() for root in (out, src, web) for p in root.rglob("*") if p.is_file()}
+                mutate()
+                self.assertNotEqual(original, web_build.build_digest(out, src=src, web=web))
+                for path, data in snapshot.items():
+                    path.write_bytes(data)
+            # Renaming a file with identical bytes must also change the digest.
+            (out / "vendor/extra.js").write_text("player-v1")
+            renamed = web_build.build_digest(out, src=src, web=web)
+            self.assertNotEqual(original, renamed)
+            (out / "vendor/extra.js").rename(out / "vendor/extra2.js")
+            self.assertNotEqual(renamed, web_build.build_digest(out, src=src, web=web))
+
+    def test_verify_export_recomputes_digest_and_checks_all_shared_files(self):
+        source = (WEB / "tools/verify_export.py").read_text()
+        self.assertIn("web_build.build_digest(dist)", source)
+        self.assertIn("for name in web_build.SHARED:", source)
+        self.assertNotIn('("category-icons.js", "live-events.js", "live-clock.js", "personal.js", "health.js")', source)
+        if (WEB / "dist/data/meta.json").is_file():
+            self.assertEqual(web_verify.verify()["platform"], "web")
 
 
 if __name__ == "__main__":

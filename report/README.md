@@ -94,12 +94,45 @@ node --check report/worker.js
 python3 -m unittest tests.test_report_intake # block parsing and closure rules
 ```
 
+## Intake failure behaviour
+
+`scripts/report_intake.py` distinguishes "no open reports" from "could not
+check":
+
+- **Exit `0`:** listing and evaluation finished; `--apply` writes (if any) all
+  succeeded.
+- **Exit `1`:** evaluation finished, but at least one `--apply` GitHub write
+  (label, comment or close) failed. Each failure is recorded in `errors` in the
+  `--json-out` summary.
+- **Exit `2`:** open reports could not be listed at all; `error` explains why.
+  The job never reports a green `checked: 0` when the API failed.
+
+Open issues labelled `channel-report` are merged with issues whose title starts
+with `[Channel report]`. When the Actions `GITHUB_TOKEN` cannot call the Search
+API (often `403 Resource not accessible by integration`), title discovery falls
+back to listing open issues in the repository; exit `2` happens only if the
+labelled list and that fallback both fail. The playlist is parsed once per run.
+
+`channel-reports.yml` runs intake under `set -euo pipefail` so exit `1`/`2`
+fails the workflow, and a separate `if: always()` step writes `report-intake.json`
+(including `error` and `errors`) to the Actions step summary.
+
 ## Safety notes
 
 - The token is server-side only. The app's request contains exactly what the
   player already displayed to the viewer.
-- Requests are capped at 8 KB; every field is trimmed, stripped of control
-  characters and length-bounded, and the issue is escaped as Markdown.
+- Request bodies are capped at 8 KB of **streamed bytes** (`413`), whether or
+  not `Content-Length` was sent; oversized streams are cancelled.
+- Every field is normalized, stripped of C0/DEL control characters and
+  length-bounded. Visible untrusted values are wrapped in CommonMark code spans
+  (or a fenced block for multi-line details) sized past the longest backtick run
+  in the value, so report text cannot break out into links, images, raw HTML or
+  `@mention` notifications. Fingerprints are 16 hex characters of SHA-256.
+- In the hidden `<!-- premiumtv-report ... -->` JSON block, `&`, `<`, `>` and
+  `--` are `\uXXXX`-escaped so report text cannot close the HTML comment early;
+  `JSON.parse` / `report_intake.parse_report_body` recover the exact strings.
+- Duplicate lookup fails closed: if open issues cannot be fetched, `/report`
+  answers `502` rather than filing a possible duplicate issue.
 - Per-IP rate limiting (6/hour) is best effort inside one isolate. Add a
   Cloudflare rate-limit rule on `/report` if the endpoint is ever abused; the
   fine-grained token cannot affect anything except issues in this repository.

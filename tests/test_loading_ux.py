@@ -37,6 +37,33 @@ class LoadingUxTests(unittest.TestCase):
         next_stable['assets'].append(missing)
         self.assertEqual(hub.release_channels([stable, next_stable, preview]), '1.0.3')
 
+    def test_hub_filters_linux_and_sidecar_links_to_attached_uploads(self):
+        source = (ROOT / 'hub/build_data.py').read_text()
+        self.assertIn('stable_linux = linux_assets(', source)
+        self.assertIn('}] if stable_linux else []),', source)
+        self.assertIn('elif name in attached:', source)
+        usable = hub.usable_asset_map({
+            'assets': [
+                {'name': 'PremiumTV-1.1.39-linux-x64.AppImage', 'size': 10},
+                {'name': 'PremiumTV-1.1.39-linux-arm64.deb', 'size': 0},
+                {'name': 'SHA256SUMS-linux.txt', 'state': 'new'},
+            ],
+        })
+        self.assertEqual({'PremiumTV-1.1.39-linux-x64.AppImage'}, set(usable))
+        js = (ROOT / 'hub/static/assets/app.js').read_text()
+        self.assertIn('(a.checksums ?', js, 'archive APKs without a sidecar must not render href="null"')
+        self.assertIn('No Linux packages are attached', js)
+        self.assertIn('tar.xz for x86-64', (ROOT / 'hub/static/index.html').read_text())
+        self.assertIsNone(hub.release_channels([
+            dict(tag='v1.1.39', assets=[
+                dict(name='PremiumTV-1.1.39-debug.apk', size=10),
+                *[dict(name=f'PremiumTV-1.1.39-mac-{a}.{e}', size=10)
+                  for a in ('arm64', 'x64') for e in ('dmg', 'pkg')],
+                # Only one updater sidecar has arrived: hold back promotion.
+                dict(name='SHA256SUMS-android.txt', size=10),
+            ]),
+        ]))
+
     def test_retired_preview_switch_is_gone_and_assets_stay_exact_sha_guarded(self):
         for name in ('android-build.yml', 'macos-build.yml'):
             workflow = (ROOT / '.github/workflows' / name).read_text()

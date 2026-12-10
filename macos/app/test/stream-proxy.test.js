@@ -240,3 +240,170 @@ test('a request under a foreign Host name is refused (DNS rebinding)', async (t)
   assert.equal(await status(`evil.example:${proxy.port}`), 421);
   assert.equal(await status(`localhost:${proxy.port}`), 421);
 });
+
+// ---------------------------------------------------------------------------
+// Channel logo proxy: binary fidelity, cached MIME and bounded error handling
+// ---------------------------------------------------------------------------
+
+function logoHarness(t, fetchImpl) {
+  const fs = require('node:fs');
+  const os = require('node:os');
+  const path = require('node:path');
+  const crypto = require('node:crypto');
+  const { StreamProxy } = require('../src/main/stream-proxy');
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'premiumtv-logos-'));
+  const proxy = new StreamProxy({
+    rendererDir: path.join(__dirname, '..', 'src', 'renderer'),
+    logoCacheDir: path.join(dir, 'cache'),
+    fetchImpl,
+  });
+  t.after(async () => {
+    await proxy.stop();
+    fs.rmSync(dir, { recursive: true, force: true });
+  });
+  return {
+    proxy,
+    cacheDir: path.join(dir, 'cache'),
+    async start() { await proxy.start(); },
+    url(target) { return `${proxy.origin}/logo/?u=${encodeURIComponent(target)}`; },
+    cacheKey(target) { return crypto.createHash('sha1').update(target).digest('hex'); },
+  };
+}
+
+// Minimal real-format headers with bytes that are invalid standalone UTF-8.
+const PNG_BYTES = Buffer.from([
+  0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a,
+  0x00, 0x00, 0x00, 0x0d, 0x49, 0x48, 0x44, 0x52,
+  0x00, 0x00, 0x00, 0x01, 0x00, 0x00, 0x00, 0x01, 0x08, 0x06, 0x00, 0x00, 0x00,
+  0xff, 0xfe, 0x80, 0x81, 0xc3, 0x27, 0x00, 0x00,
+]);
+const JPEG_BYTES = Buffer.from([
+  0xff, 0xd8, 0xff, 0xe0, 0x00, 0x10, 0x4a, 0x46, 0x49, 0x46, 0x00, 0x01,
+  0x01, 0x00, 0x00, 0x01, 0x00, 0x01, 0x00, 0x00, 0x80, 0xbf, 0xff, 0xd9,
+]);
+
+test('logo proxy preserves PNG and JPEG bytes exactly on both fetch and cache hit', async (t) => {
+  let calls = 0;
+  const h = logoHarness(t, async (url) => {
+    calls += 1;
+    if (url.endsWith('.jpg')) {
+      return new Response(JPEG_BYTES, {
+        status: 200,
+        // Many logo CDNs send image/png or octet-stream regardless of format.
+        headers: { 'content-type': 'image/png', 'content-length': String(JPEG_BYTES.length) },
+      });
+    }
+    return new Response(PNG_BYTES, {
+      status: 200,
+      headers: { 'content-type': 'application/octet-stream' },
+    });
+  });
+  await h.start();
+
+  for (const [target, expectedBytes, expectedMime] of [
+    ['https://logos.test/channel.png', PNG_BYTES, 'image/png'],
+    ['https://logos.test/channel.jpg', JPEG_BYTES, 'image/jpeg'],
+  ]) {
+    const fresh = await fetch(h.url(target));
+    assert.equal(fresh.status, 200);
+    assert.equal(fresh.headers.get('content-type'), expectedMime);
+    assert.equal(fresh.headers.get('x-content-type-options'), 'nosniff');
+    assert.deepEqual(Buffer.from(await fresh.arrayBuffer()), expectedBytes,
+      'binary image bytes must not pass through a UTF-8 string');
+
+    const cached = await fetch(h.url(target));
+    assert.equal(cached.status, 200);
+    assert.equal(cached.headers.get('content-type'), expectedMime,
+      'extensionless cache files must remember their real image type');
+    assert.deepEqual(Buffer.from(await cached.arrayBuffer()), expectedBytes);
+  }
+  assert.equal(calls, 2, 'the second read for each logo must come from disk');
+});
+
+test('SVG logos keep image/svg+xml on cache hit while HTML error pages are rejected', async (t) => {
+  const h = logoHarness(t, async (url) => {
+    if (url.includes('hotlink-block')) {
+      return new Response('<!DOCTYPE html><html><body>Sign in to view</body></html>', {
+        status: 200,
+        headers: { 'content-type': 'image/png' },
+      });
+    }
+    return new Response('<?xml version="1.0"?>\n<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 8 8"><rect width="8" height="8"/></svg>', {
+      status: 200,
+      headers: { 'content-type': 'image/svg+xml; charset=utf-8' },
+    });
+  });
+  await h.start();
+
+  const svgUrl = h.url('https://logos.test/mark');
+  const first = await fetch(svgUrl);
+  assert.equal(first.status, 200);
+  assert.equal(first.headers.get('content-type'), 'image/svg+xml');
+  const second = await fetch(svgUrl);
+  assert.equal(second.status, 200);
+  assert.equal(second.headers.get('content-type'), 'image/svg+xml');
+  assert.match(await second.text(), /<svg /);
+
+  const html = await fetch(h.url('https://logos.test/hotlink-block'));
+  assert.equal(html.status, 502);
+  assert.equal(await html.text(), 'logo was not an image');
+});
+
+test('a legacy UTF-8-corrupted cache entry is refetched and healed', async (t) => {
+  const fs = require('node:fs');
+  const path = require('node:path');
+  let calls = 0;
+  const h = logoHarness(t, async () => {
+    calls += 1;
+    return new Response(PNG_BYTES, { status: 200, headers: { 'content-type': 'image/png' } });
+  });
+  await h.start();
+  const target = 'https://logos.test/legacy.png';
+  const key = h.cacheKey(target);
+  fs.mkdirSync(h.cacheDir, { recursive: true });
+  // Reproduce the old Buffer.from(readLimited(...)) corruption on disk.
+  fs.writeFileSync(path.join(h.cacheDir, key), Buffer.from(PNG_BYTES.toString('utf8')));
+
+  const healed = await fetch(h.url(target));
+  assert.equal(healed.status, 200);
+  assert.equal(healed.headers.get('content-type'), 'image/png');
+  assert.deepEqual(Buffer.from(await healed.arrayBuffer()), PNG_BYTES);
+  assert.equal(calls, 1);
+  const again = await fetch(h.url(target));
+  assert.deepEqual(Buffer.from(await again.arrayBuffer()), PNG_BYTES);
+  assert.equal(calls, 1);
+});
+
+test('oversized, empty and unreachable logos fail cleanly without caching', async (t) => {
+  const { MAX_LOGO_BYTES } = require('../src/main/stream-proxy');
+  const fs = require('node:fs');
+  const h = logoHarness(t, async (url) => {
+    if (url.includes('declared-large')) {
+      return new Response(JPEG_BYTES, {
+        status: 200,
+        headers: { 'content-type': 'image/jpeg', 'content-length': String(MAX_LOGO_BYTES + 1) },
+      });
+    }
+    if (url.includes('streamed-large')) {
+      const body = Buffer.concat([JPEG_BYTES, Buffer.alloc(MAX_LOGO_BYTES + 1, 0x80)]);
+      return new Response(body, { status: 200, headers: { 'content-type': 'image/jpeg' } });
+    }
+    if (url.includes('empty')) {
+      return new Response(new Uint8Array(0), { status: 200, headers: { 'content-type': 'image/png' } });
+    }
+    throw new Error('connection reset');
+  });
+  await h.start();
+
+  for (const [name, status] of [
+    ['declared-large', 413],
+    ['streamed-large', 413],
+    ['empty', 502],
+    ['unreachable', 502],
+  ]) {
+    const res = await fetch(h.url(`https://logos.test/${name}`));
+    assert.equal(res.status, status, name);
+  }
+  assert.equal(fs.existsSync(h.cacheDir) && fs.readdirSync(h.cacheDir).length > 0, false,
+    'failed logo reads must never be cached');
+});

@@ -143,7 +143,7 @@
     /* ---- apps: full APK table ---- */
     $("#apk-table tbody").innerHTML = D.android.map(function (a) {
       return "<tr><td><strong>v" + esc(a.version) + "</strong></td><td>" + esc(a.channel) + "</td><td>" +
-        (a.size ? fmtSize(a.size) : "—") + '</td><td>' + (a.sha256 ? '<span class="hash">' + esc(a.sha256) + '</span>' : '<a href="' + esc(a.checksums) + '">Release checksums</a>') + "</td><td>" +
+        (a.size ? fmtSize(a.size) : "—") + '</td><td>' + (a.sha256 ? '<span class="hash">' + esc(a.sha256) + '</span>' : (a.checksums ? '<a href="' + esc(a.checksums) + '">Release checksums</a>' : "—")) + "</td><td>" +
         '<a class="chip-btn primary" href="' + esc(a.dl) + '" download>⬇ APK</a></td></tr>';
     }).join("");
 
@@ -165,7 +165,7 @@
           return '<div class="dl-row" style="margin-bottom:8px"><span class="fname">' + esc(a.label) +
             ' <span class="meta">(' + esc(a.name) + ')</span></span><a class="dl" href="' + esc(a.url) + '">⬇ Download</a></div>';
         }).join("");
-    }).join("");
+    }).join("") || '<p class="meta">No Linux packages are attached to this stable release yet (added in 1.1.18; the Linux build job uploads them after publication).</p>';
 
     /* ---- featured playlists & bundles ---- */
     $("#featured-grid").innerHTML = D.featured.map(plCard).join("");

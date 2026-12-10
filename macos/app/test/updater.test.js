@@ -161,3 +161,112 @@ test('open installer refuses a missing download instead of pretending', async (t
   assert.equal(result.ok, false);
   assert.match(result.message, /installer is missing/);
 });
+
+test('the verified SHA-256 is recorded so reuse and open re-verify offline', async (t) => {
+  const opened = [];
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'premiumtv-updater-offline-'));
+  t.after(() => fs.rmSync(dir, { recursive: true, force: true }));
+  const checksum = crypto.createHash('sha256').update(INSTALLER_BYTES).digest('hex');
+  let online = true;
+  let installerFetches = 0;
+  const updater = new AppUpdater({
+    currentVersion: '1.0.4',
+    stateFile: path.join(dir, 'update-state.json'),
+    downloadDir: path.join(dir, 'updates'),
+    arch: 'arm64',
+    platform: 'darwin',
+    fetchImpl: async (url) => {
+      if (!online) throw new Error('offline');
+      if (url.includes('/releases?')) {
+        return new Response(JSON.stringify(releaseJson()), { status: 200 });
+      }
+      if (url.endsWith('SHA256SUMS-macos.txt')) {
+        return new Response(`${checksum}  ${INSTALLER}\n`, { status: 200 });
+      }
+      if (url.endsWith(INSTALLER)) {
+        installerFetches += 1;
+        return new Response(INSTALLER_BYTES, { status: 200 });
+      }
+      return new Response('{}', { status: 200 });
+    },
+    shell: { openPath: async (file) => { opened.push(file); return ''; } },
+  });
+
+  await updater.check(true);
+  const downloaded = await updater.download();
+  assert.equal(downloaded.installerSha256, checksum);
+  online = false;
+
+  const reused = await updater.download();
+  assert.equal(reused.downloadedVersion, VERSION);
+  assert.equal(installerFetches, 1, 're-verifying a reused download needs no network');
+  const result = await updater.openInstaller();
+  assert.equal(result.ok, true);
+  assert.deepEqual(opened, [downloaded.installerPath]);
+});
+
+test('an installer modified on disk after verification is never opened or reused', async (t) => {
+  const opened = [];
+  const { updater, checksum } = harness(t);
+  await updater.check(true);
+  const downloaded = await updater.download();
+  assert.equal(downloaded.installerSha256, checksum);
+
+  // Same length, different bytes: catches tampering even when the size matches.
+  const tampered = Buffer.from(INSTALLER_BYTES);
+  tampered[tampered.length - 1] ^= 0xff;
+  fs.writeFileSync(downloaded.installerPath, tampered);
+
+  const refused = await updater.openInstaller();
+  assert.equal(refused.ok, false);
+  assert.match(refused.message, /no longer matches its verified SHA-256/);
+  assert.equal(refused.state.downloadedVersion, null);
+  assert.equal(refused.state.installerSha256, null);
+  assert.equal(fs.existsSync(downloaded.installerPath), false);
+
+  // A subsequent download fetches and verifies a clean copy rather than trusting cache.
+  const repaired = await updater.download();
+  assert.equal(repaired.downloadedVersion, VERSION);
+  assert.equal(repaired.error, null);
+  assert.deepEqual(fs.readFileSync(repaired.installerPath), INSTALLER_BYTES);
+  assert.deepEqual(opened, []);
+});
+
+test('openInstaller checks bytes before calling shell.openPath', async (t) => {
+  const opened = [];
+  const { updater } = harness(t);
+  updater.shell.openPath = async (file) => { opened.push(file); return ''; };
+  await updater.check(true);
+  const downloaded = await updater.download();
+  const result = await updater.openInstaller();
+  assert.equal(result.ok, true);
+  assert.deepEqual(opened, [downloaded.installerPath]);
+});
+
+test('a missing checksum URL fails before the installer is downloaded', async (t) => {
+  const { updater, calls } = harness(t);
+  await updater.check(true);
+  updater.patch({ checksumUrl: null });
+  const before = calls.length;
+  const state = await updater.download();
+  assert.equal(state.downloadedVersion, null);
+  assert.match(state.error, /no SHA-256 checksum file/);
+  assert.equal(calls.length, before, 'no installer or checksum request is made');
+  assert.equal(calls.some((url) => url.endsWith(INSTALLER)), false);
+});
+
+test('an oversized checksum stream without Content-Length is capped while reading', async (t) => {
+  const { updater } = harness(t);
+  await updater.check(true);
+  updater.state.checksumUrl = 'https://github.com/releases/v1.0.5/SHA256SUMS-macos.txt';
+  const originalFetch = updater.fetchImpl;
+  updater.fetchImpl = async (url, init) => {
+    if (String(url).endsWith('SHA256SUMS-macos.txt')) {
+      return new Response('a'.repeat(256 * 1024 + 1), { status: 200 });
+    }
+    return originalFetch(url, init);
+  };
+  const state = await updater.download();
+  assert.equal(state.downloadedVersion, null);
+  assert.match(state.error, /checksum file was larger than expected/);
+});
