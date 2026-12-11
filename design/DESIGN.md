@@ -68,6 +68,9 @@ no bespoke reds, golds or greys in either sheet:
 | `--pt-radius-md` | `10px` | Cards, inputs, panels |
 | `--pt-radius-lg` | `14px` | Modals, large surfaces |
 | `--pt-space-1…6` | `4/8/12/16/24/32px` | Padding, gaps, margins |
+| `--pt-motion-fast` | `120ms` | Hover, focus and pressed-state feedback |
+| `--pt-motion-slow` | `280ms` | Panels, overlays, progress and layout shifts |
+| `--pt-ease` | `cubic-bezier(0.2, 0, 0, 1)` | The one easing curve for UI motion |
 | `--pt-shadow-1…3` | subtle → dramatic | Resting, hover lift, modal overlay |
 | `--pt-font` | system stack | The one font stack (no new fonts) |
 | `--pt-text-xs…xl` | `11/12/14/17/22px` | Type scale |
