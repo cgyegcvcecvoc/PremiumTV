@@ -139,7 +139,7 @@ html, body {
   border-radius: 7px;
   outline: none;
 }
-#search:focus { border-color: rgba(79, 140, 255, 0.7); box-shadow: 0 0 0 3px rgba(79, 140, 255, 0.18); }
+#search:focus { border-color: var(--gold); }
 #search::-webkit-search-cancel-button { -webkit-appearance: none; }
 
 #categories { flex: 1; padding: 2px 8px 12px; }
@@ -215,7 +215,7 @@ html, body {
   border-color: var(--gold);
   background: var(--raised);
 }
-.card:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-color: rgba(240, 192, 64, 0.6); }
+.card:focus-visible { border-color: var(--gold); }
 .card:active { transform: scale(0.985); }
 
 .card-logo {
@@ -571,7 +571,7 @@ code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 11.5px
   scroll-margin-top: 48px;
 }
 .cable-channel:hover { background: color-mix(in srgb, var(--pt-blue) 16%, var(--pt-bg)); }
-.cable-channel:focus-visible { outline: 2px solid var(--gold); outline-offset: -2px; background: #202a36; }
+.cable-channel:focus-visible { border-color: var(--gold); }
 .cable-header-stub {
   z-index: 7;
   min-height: 40px;
@@ -719,11 +719,7 @@ code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 11.5px
 .cable-programme:focus-visible,
 .cable-programme.current:focus-visible {
   z-index: 3;
-  outline: 2px solid #fff;
-  outline-offset: -2px;
   border-color: var(--gold);
-  background: #34465a;
-  box-shadow: 0 0 0 3px rgba(240, 192, 64, 0.55), 0 6px 16px rgba(0, 0, 0, 0.5);
 }
 .cable-programme.current:hover {
   background: linear-gradient(145deg,
@@ -1277,9 +1273,9 @@ details.panel > summary h2 { margin: 0; font-size: 12px; letter-spacing: 1px; co
 
 
 /* ------------------------------------------------- 1.1.0 pointer outline */
-/* One amber ring everywhere: buttons, cards, category rows, the guide and the
-   side player's picture. It is brighter than brand gold on purpose, so "where
-   am I" is never confused with a decorative accent. */
+/* One gold ring everywhere: buttons, cards, category rows, the guide and the
+   side player's picture — the same outline the web player uses, drawn from
+   the shared tokens so keyboard focus reads as one language in both apps. */
 button:focus-visible,
 .card:focus-visible,
 .cat:focus-visible,
@@ -1289,9 +1285,9 @@ button:focus-visible,
 #player.mini .player-stage:focus-visible,
 input:focus-visible,
 [tabindex]:focus-visible {
-  outline: 3px solid #ffb020;
+  outline: 2px solid var(--gold);
   outline-offset: 2px;
-  box-shadow: 0 0 0 6px rgba(255, 176, 32, 0.18);
+  box-shadow: 0 0 0 4px var(--pt-gold-glow);
 }
 
 /* ---- 1.1.2 / 1.1.3: Movies & Shows on-demand shelf + built-in player transport ---- */
@@ -1305,7 +1301,7 @@ input:focus-visible,
   background: rgba(0, 0, 0, 0.32); color: var(--text);
   font: inherit; font-size: 12.5px; padding: 7px 14px; outline: none;
 }
-.vod-search:focus { border-color: var(--gold); box-shadow: 0 0 0 3px rgba(240, 192, 64, 0.2); }
+.vod-search:focus { border-color: var(--gold); }
 .vod-filters { display: flex; gap: 8px; flex-shrink: 0; }
 .vod-genres {
   display: flex; gap: 6px; flex-wrap: wrap; margin-top: 8px;
@@ -1330,7 +1326,7 @@ input:focus-visible,
 .vod-chip[aria-pressed="true"] {
   background: var(--gold); border-color: var(--gold); color: #12160b;
 }
-.vod-chip:focus-visible { outline: none; border-color: var(--gold); box-shadow: 0 0 0 3px rgba(255, 176, 32, 0.25); }
+.vod-chip:focus-visible { border-color: var(--gold); }
 .vod-coming-soon {
   max-width: 560px; margin: 20px auto 0; padding: 44px 28px;
   border-style: solid; background: var(--bg-elevated);
@@ -1476,11 +1472,6 @@ input:focus-visible,
   color: inherit;
   font-size: 14px;
 }
-.local-form input:focus-visible {
-  outline: 2px solid #ffb020;
-  outline-offset: 1px;
-}
-
 /* ----------------------------------- 1.1.32: the temporary Christmas look
    Date-gated from app.js (1 December – 6 January). Deep pine surfaces keep
    the marquee voice: gold stays the brand, red reads as holly, green as

@@ -66,7 +66,8 @@ input:focus-visible,
 select:focus-visible,
 summary:focus-visible {
   outline: 2px solid var(--gold);
-  outline-offset: 4px;
+  outline-offset: 2px;
+  box-shadow: 0 0 0 4px var(--pt-gold-glow);
 }
 button {
   border: 0;
@@ -393,6 +394,7 @@ main {
 }
 .search-field input:focus-visible {
   outline: none;
+  box-shadow: none;
 }
 .search-field kbd {
   border: 1px solid var(--line);
