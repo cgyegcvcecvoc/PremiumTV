@@ -69,3 +69,72 @@
   --pt-text-lg: 17px;
   --pt-text-xl: 22px;
 }
+
+/* The light set — a complete override, same names, different values, as
+ * promised in design/DESIGN.md's Theme section. Nothing sets data-theme
+ * yet; enabling light theme is one attribute on <html>, not a rewrite of
+ * any component sheet. Brand gold becomes the palette's own deep gold
+ * (#a97b16, the dark set's --pt-gold-deep) so accents keep contrast on
+ * white; geometry (radii, spacing, motion, type) is theme-independent and
+ * repeats verbatim so the block stays self-contained.
+ */
+:root[data-theme="light"] {
+  color-scheme: light;
+
+  /* Surfaces, darkest to lightest. */
+  --pt-bg: #f4f3f0;
+  --pt-nav: #ebeae5;
+  --pt-surface: #ffffff;
+  --pt-surface-raised: #faf9f6;
+  --pt-border: #d8d5cd;
+
+  /* Text. */
+  --pt-text: #1d1c19;
+  --pt-text-muted: #615e57;
+  --pt-text-dim: #8a867d;
+
+  /* Brand and accents. */
+  --pt-gold: #a97b16;
+  --pt-gold-deep: #7c5a10;
+  --pt-gold-soft: #f3e7c8;
+  --pt-gold-glow: rgba(169, 123, 22, 0.15);
+  --pt-paper: #efe2c0;
+  --pt-blue: #2f6fe0;
+
+  /* Status. One red for on-air, one for dead/error — never a new shade. */
+  --pt-live: #c22e22;
+  --pt-ok: #1f9d55;
+  --pt-offline: #c04a3d;
+
+  /* Radii. */
+  --pt-radius-sm: 6px;
+  --pt-radius-md: 10px;
+  --pt-radius-lg: 14px;
+
+  /* Spacing scale, 4px base. */
+  --pt-space-1: 4px;
+  --pt-space-2: 8px;
+  --pt-space-3: 12px;
+  --pt-space-4: 16px;
+  --pt-space-5: 24px;
+  --pt-space-6: 32px;
+
+  /* Motion. Two durations and one easing cover UI movement: fast for
+     hover/focus/pressed feedback, slow for panels, overlays and progress. */
+  --pt-motion-fast: 120ms;
+  --pt-motion-slow: 280ms;
+  --pt-ease: cubic-bezier(0.2, 0, 0, 1);
+
+  /* Elevation — lighter, because light surfaces do not need the weight. */
+  --pt-shadow-1: 0 1px 2px rgb(0 0 0 / 12%);
+  --pt-shadow-2: 0 10px 30px rgb(0 0 0 / 12%);
+  --pt-shadow-3: 0 30px 100px rgb(0 0 0 / 18%);
+
+  /* Type: one stack, one scale. */
+  --pt-font: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --pt-text-xs: 11px;
+  --pt-text-sm: 12px;
+  --pt-text-md: 14px;
+  --pt-text-lg: 17px;
+  --pt-text-xl: 22px;
+}
