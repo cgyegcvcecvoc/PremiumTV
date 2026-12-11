@@ -74,6 +74,13 @@ code { background: #232a3b; padding: 2px 6px; border-radius: 6px; font-size: .88
 .hero-stats strong { display: block; font-size: 1.7rem; color: var(--gold); }
 .hero-stats span { color: var(--muted); font-size: .85rem; }
 .hero-meta { color: #6d7791; font-size: .85rem; margin: 0; }
+/* Scraper health from playlists/status.json — optional, so it stays muted
+   until the snapshot answers; the tone of the line is the run's outcome. */
+.scraper-status { color: #6d7791; font-size: .85rem; margin: 7px 0 0; }
+.scraper-status::before { content: "●"; margin-right: 7px; font-size: .7em; vertical-align: 1px; }
+.scraper-status.tone-ok { color: var(--green); }
+.scraper-status.tone-warn { color: var(--gold); }
+.scraper-status.tone-fail { color: var(--red-hot); }
 .hero-art img { width: 100%; border-radius: 18px; border: 1px solid var(--line); box-shadow: var(--shadow); display: block; }
 
 /* ---------- sections ---------- */
