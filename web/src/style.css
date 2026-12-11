@@ -495,7 +495,7 @@ main {
   cursor: pointer;
 }
 .local-station:hover {
-  border-color: #75623c;
+  border-color: var(--gold);
   color: var(--gold);
 }
 .local-station .muted {
@@ -518,8 +518,8 @@ main {
   overflow: hidden;
 }
 .category-card:hover {
-  border-color: #75623c;
-  background: #24251f;
+  border-color: var(--gold);
+  background: var(--raised);
 }
 .category-art {
   width: 46px;
@@ -590,7 +590,8 @@ main {
   min-width: 0;
 }
 .channel-card:hover {
-  border-color: #75623c;
+  border-color: var(--gold);
+  background: var(--raised);
 }
 .channel-open {
   display: block;
@@ -695,7 +696,7 @@ main {
 }
 .button:hover {
   border-color: var(--gold);
-  background: #30312b;
+  background: var(--raised);
 }
 .button.primary {
   background: var(--gold);
@@ -703,7 +704,7 @@ main {
   border-color: var(--gold);
 }
 .button.primary:hover {
-  background: #f6d68e;
+  background: color-mix(in srgb, var(--pt-gold) 85%, var(--pt-paper));
 }
 .button.quiet {
   background: transparent;

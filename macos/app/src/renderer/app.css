@@ -54,7 +54,7 @@ html, body {
   border: 3px solid transparent;
   background-clip: content-box;
 }
-.scroll::-webkit-scrollbar-thumb:hover { background: rgba(255, 255, 255, 0.28); background-clip: content-box; }
+.scroll::-webkit-scrollbar-thumb:hover { background: color-mix(in srgb, var(--pt-text) 28%, transparent); background-clip: content-box; }
 
 /* ---------------------------------------------------------------- sidebar */
 
@@ -212,8 +212,8 @@ html, body {
   transition: border-color 0.12s ease, background 0.12s ease;
 }
 .card:hover {
-  border-color: rgba(240, 192, 64, 0.45);
-  background: #21212a;
+  border-color: var(--gold);
+  background: var(--raised);
 }
 .card:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-color: rgba(240, 192, 64, 0.6); }
 .card:active { transform: scale(0.985); }
@@ -252,8 +252,8 @@ html, body {
   transition: border-color 0.12s ease, transform 0.12s ease, background 0.12s ease;
 }
 .guide-row:hover {
-  border-color: rgba(240, 192, 64, 0.45);
-  background: #202029;
+  border-color: var(--gold);
+  background: var(--raised);
   transform: translateY(-1px);
 }
 .guide-channel { font-weight: 620; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
@@ -324,7 +324,7 @@ dl.meta dd { margin: 0; word-break: break-all; user-select: text; }
   cursor: pointer;
   transition: background 0.12s ease, transform 0.1s ease;
 }
-.btn:hover { background: rgba(255, 255, 255, 0.15); }
+.btn:hover { background: var(--raised); border-color: var(--gold); }
 .btn:active { transform: scale(0.98); }
 .btn:disabled { opacity: 0.5; cursor: default; }
 .btn-primary {
@@ -333,7 +333,7 @@ dl.meta dd { margin: 0; word-break: break-all; user-select: text; }
   color: #241a00;
   font-weight: 700;
 }
-.btn-primary:hover { background: linear-gradient(180deg, #ffd466, var(--gold)); }
+.btn-primary:hover { background: color-mix(in srgb, var(--pt-gold) 85%, var(--pt-paper)); }
 .btn-quiet { background: transparent; }
 .btn-danger { color: var(--danger); }
 
@@ -558,7 +558,7 @@ code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 11.5px
   cursor: pointer;
   scroll-margin-top: 48px;
 }
-.cable-channel:hover { background: #202a36; }
+.cable-channel:hover { background: color-mix(in srgb, var(--pt-blue) 16%, var(--pt-bg)); }
 .cable-channel:focus-visible { outline: 2px solid var(--gold); outline-offset: -2px; background: #202a36; }
 .cable-header-stub {
   z-index: 7;
@@ -569,7 +569,7 @@ code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 11.5px
   letter-spacing: 0.4px;
   cursor: default;
 }
-.cable-header-stub:hover { background: #141b24; }
+.cable-header-stub:hover { background: color-mix(in srgb, var(--pt-blue) 7%, var(--pt-bg)); }
 .cable-number {
   flex: 0 0 auto;
   max-width: 44px;
@@ -695,8 +695,8 @@ code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 11.5px
   z-index: 3;
   outline: none;
   border-color: var(--gold);
-  background: #283749;
-  box-shadow: 0 0 0 1px rgba(240, 192, 64, 0.45);
+  background: color-mix(in srgb, var(--pt-blue) 24%, var(--pt-bg));
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--pt-gold) 45%, transparent);
 }
 .cable-programme.current {
   border-color: rgba(240, 192, 64, 0.75);
@@ -713,7 +713,11 @@ code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 11.5px
   background: #34465a;
   box-shadow: 0 0 0 3px rgba(240, 192, 64, 0.55), 0 6px 16px rgba(0, 0, 0, 0.5);
 }
-.cable-programme.current:hover { background: linear-gradient(145deg, #3d4430, #26333d); }
+.cable-programme.current:hover {
+  background: linear-gradient(145deg,
+    color-mix(in srgb, var(--pt-gold) 22%, var(--pt-bg)),
+    color-mix(in srgb, var(--pt-blue) 18%, var(--pt-bg)));
+}
 .cable-programme-time {
   flex: 0 0 auto;
   overflow: hidden;
@@ -1014,7 +1018,7 @@ code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 11.5px
   cursor: pointer; font: inherit; min-height: 130px;
 }
 .event-card:hover, .event-card:focus-visible {
-  border-color: var(--gold-deep); background: #22222a; outline: none;
+  border-color: var(--gold); background: var(--raised); outline: none;
 }
 .event-head { display: flex; align-items: center; gap: 8px; }
 .event-sport {
@@ -1119,7 +1123,7 @@ details.panel > summary h2 { margin: 0; font-size: 12px; letter-spacing: 1px; co
   font: inherit; font-size: 10.5px; font-weight: 620;
   padding: 3px 4px; cursor: pointer; white-space: nowrap;
 }
-.cat-sort-btn:hover { color: var(--text); background: rgba(255, 255, 255, 0.06); }
+.cat-sort-btn:hover { color: var(--text); background: var(--raised); }
 .cat-sort-btn[aria-pressed="true"] {
   border-color: rgba(240, 192, 64, 0.65); color: var(--gold);
   background: rgba(240, 192, 64, 0.12);
@@ -1300,7 +1304,7 @@ input:focus-visible,
   font: inherit; font-size: 11px; font-weight: 650;
   padding: 4px 11px; cursor: pointer;
 }
-.vod-genre-chip:hover { color: var(--text); background: rgba(255, 255, 255, 0.06); }
+.vod-genre-chip:hover { color: var(--text); background: var(--raised); }
 .vod-genre-chip[aria-pressed="true"] {
   border-color: rgba(240, 192, 64, 0.65); color: var(--gold);
   background: rgba(240, 192, 64, 0.14);
@@ -1338,7 +1342,7 @@ input:focus-visible,
 }
 .vod-card:hover, .vod-card:focus-visible {
   outline: none; border-color: var(--gold);
-  box-shadow: 0 0 0 3px rgba(240, 192, 64, 0.18);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--pt-gold) 18%, transparent);
 }
 .vod-poster {
   position: relative; display: block; aspect-ratio: 2 / 3;
