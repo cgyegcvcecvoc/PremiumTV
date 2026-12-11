@@ -1244,6 +1244,11 @@ SINGLETON_FOLDS: dict[str, str] = {
     "global tv": "News",
     "tv celebrities": "Entertainment",
     "asia": "International",
+    "oceania": "International",
+    # City/region labels that only ever held one stream in the merged playlist:
+    # the station broadcasts in Australia or Europe, so it is filed there.
+    "adelaide": "Australia",
+    "brisbane": "Australia",
     "melbourne": "Australia",
     "sydney": "Australia",
     "localnow: my city": "Local TV",
@@ -1251,6 +1256,7 @@ SINGLETON_FOLDS: dict[str, str] = {
     "democratic republic of the congo": "Africa",
     "c. foral de navarra": "Europe",
     "castilla y león": "Europe",
+    "r. de murcia": "Europe",
     "backup": OTHER,
 }
 

@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generated_utc": "2026-12-08T22:40:21Z",
+  "generated_utc": "2026-12-09T23:31:25Z",
   "playlist": "playlists/PremiumTV.m3u",
-  "scrape_run_id": "20261208T222954Z-3058",
+  "scrape_run_id": "20261209T232237Z-3226",
   "health_check_completed": true,
   "exact_url_evidence_available": true,
   "policy": {
@@ -13,17 +13,17 @@
     "minimum_origin_families": 2,
     "duplicate_urls_count_once": true
   },
-  "fixture_count": 7,
+  "fixture_count": 10,
   "compliant_count": 0,
-  "deficit_count": 7,
+  "deficit_count": 10,
   "fixtures": [
     {
-      "sport": "Soccer",
-      "league": "UCL",
-      "home": "Aston Villa",
-      "away": "PSG",
-      "title": "Aston Villa vs. PSG",
-      "key": "soccer|astonvilla|psg",
+      "sport": "College Football",
+      "league": "NCAA Women",
+      "home": "Davidson Wildcats",
+      "away": "Vanderbilt Commodores",
+      "title": "Davidson Wildcats vs. Vanderbilt Commodores",
+      "key": "collegefootball|davidsonwildcats|vanderbiltcommodores",
       "feed_count": 1,
       "confirmed_feed_count": 1,
       "confirmed_primary_count": 1,
@@ -31,10 +31,10 @@
       "primary_ready": false,
       "backup_ready": false,
       "origin_families": [
-        "ryzn.pro"
+        "hereisman.net"
       ],
       "providers": [
-        "FUTBOLX"
+        "ISTRMEAST"
       ],
       "ingest_sources": [
         "doms9",
@@ -48,11 +48,11 @@
       ],
       "feeds": [
         {
-          "fingerprint": "96acda1b9690",
+          "fingerprint": "4aab08e050ed",
           "role": "primary",
           "status": "reachable",
-          "provider": "FUTBOLX",
-          "origin_family": "ryzn.pro",
+          "provider": "ISTRMEAST",
+          "origin_family": "hereisman.net",
           "ingest_sources": [
             "doms9",
             "doms9-events"
@@ -61,86 +61,12 @@
       ]
     },
     {
-      "sport": "Soccer",
-      "league": "UCL",
-      "home": "Barcelona",
-      "away": "Man City",
-      "title": "Barcelona vs. Man City",
-      "key": "soccer|barcelona|mancity",
-      "feed_count": 4,
-      "confirmed_feed_count": 4,
-      "confirmed_primary_count": 2,
-      "confirmed_backup_count": 2,
-      "primary_ready": true,
-      "backup_ready": true,
-      "origin_families": [
-        "ryzn.pro"
-      ],
-      "providers": [
-        "FUTBOLX"
-      ],
-      "ingest_sources": [
-        "doms9",
-        "doms9-events"
-      ],
-      "policy_met": false,
-      "deficits": [
-        "needs 1 more independent origin family/families"
-      ],
-      "feeds": [
-        {
-          "fingerprint": "bece817e7b5b",
-          "role": "primary",
-          "status": "reachable",
-          "provider": "FUTBOLX",
-          "origin_family": "ryzn.pro",
-          "ingest_sources": [
-            "doms9",
-            "doms9-events"
-          ]
-        },
-        {
-          "fingerprint": "b1dfda75d3c1",
-          "role": "primary",
-          "status": "reachable",
-          "provider": "FUTBOLX",
-          "origin_family": "ryzn.pro",
-          "ingest_sources": [
-            "doms9",
-            "doms9-events"
-          ]
-        },
-        {
-          "fingerprint": "c9903a363ce4",
-          "role": "backup",
-          "status": "reachable",
-          "provider": "FUTBOLX",
-          "origin_family": "ryzn.pro",
-          "ingest_sources": [
-            "doms9",
-            "doms9-events"
-          ]
-        },
-        {
-          "fingerprint": "61f47132ee5a",
-          "role": "backup",
-          "status": "reachable",
-          "provider": "FUTBOLX",
-          "origin_family": "ryzn.pro",
-          "ingest_sources": [
-            "doms9",
-            "doms9-events"
-          ]
-        }
-      ]
-    },
-    {
-      "sport": "Soccer",
-      "league": "UCL",
-      "home": "Bayern Munich",
-      "away": "Slavia Prague",
-      "title": "Bayern Munich vs. Slavia Prague",
-      "key": "soccer|bayernmunich|slaviaprague",
+      "sport": "College Football",
+      "league": "NCAA Women",
+      "home": "Saint Mary's Gaels",
+      "away": "San Diego State Aztecs",
+      "title": "Saint Mary's Gaels vs. San Diego State Aztecs",
+      "key": "collegefootball|saintmarysgaels|sandiegostateaztecs",
       "feed_count": 1,
       "confirmed_feed_count": 1,
       "confirmed_primary_count": 1,
@@ -148,10 +74,10 @@
       "primary_ready": false,
       "backup_ready": false,
       "origin_families": [
-        "ryzn.pro"
+        "hereisman.net"
       ],
       "providers": [
-        "FUTBOLX"
+        "ISTRMEAST"
       ],
       "ingest_sources": [
         "doms9",
@@ -165,11 +91,11 @@
       ],
       "feeds": [
         {
-          "fingerprint": "82548d5100f3",
+          "fingerprint": "ac0be8ecbed9",
           "role": "primary",
           "status": "reachable",
-          "provider": "FUTBOLX",
-          "origin_family": "ryzn.pro",
+          "provider": "ISTRMEAST",
+          "origin_family": "hereisman.net",
           "ingest_sources": [
             "doms9",
             "doms9-events"
@@ -179,11 +105,11 @@
     },
     {
       "sport": "Soccer",
-      "league": "UCL",
-      "home": "Man United",
-      "away": "RB Leipzig",
-      "title": "Man United vs. RB Leipzig",
-      "key": "soccer|manunited|rbleipzig",
+      "league": "UEFA Champions League",
+      "home": "LASK",
+      "away": "Fenerbahce",
+      "title": "LASK vs. Fenerbahce",
+      "key": "soccer|fenerbahce|lask",
       "feed_count": 1,
       "confirmed_feed_count": 1,
       "confirmed_primary_count": 1,
@@ -191,10 +117,10 @@
       "primary_ready": false,
       "backup_ready": false,
       "origin_families": [
-        "ryzn.pro"
+        "193.47.62.41"
       ],
       "providers": [
-        "FUTBOLX"
+        "FAWA"
       ],
       "ingest_sources": [
         "doms9",
@@ -208,11 +134,11 @@
       ],
       "feeds": [
         {
-          "fingerprint": "10ca6c00065f",
+          "fingerprint": "50ffec9e866b",
           "role": "primary",
           "status": "reachable",
-          "provider": "FUTBOLX",
-          "origin_family": "ryzn.pro",
+          "provider": "FAWA",
+          "origin_family": "193.47.62.41",
           "ingest_sources": [
             "doms9",
             "doms9-events"
@@ -222,11 +148,11 @@
     },
     {
       "sport": "Soccer",
-      "league": "UCL",
-      "home": "Napoli",
-      "away": "Club Brugge",
-      "title": "Napoli vs. Club Brugge",
-      "key": "soccer|clubbrugge|napoli",
+      "league": "UEFA Champions League",
+      "home": "Lens",
+      "away": "Bodo Glimt",
+      "title": "Lens vs. Bodo Glimt",
+      "key": "soccer|bodoglimt|lens",
       "feed_count": 1,
       "confirmed_feed_count": 1,
       "confirmed_primary_count": 1,
@@ -234,10 +160,10 @@
       "primary_ready": false,
       "backup_ready": false,
       "origin_families": [
-        "futbol-tv.online"
+        "193.47.62.41"
       ],
       "providers": [
-        "FUTBOLX"
+        "FAWA"
       ],
       "ingest_sources": [
         "doms9",
@@ -251,11 +177,11 @@
       ],
       "feeds": [
         {
-          "fingerprint": "d3ec3ad0503a",
+          "fingerprint": "5bd266f7d506",
           "role": "primary",
           "status": "reachable",
-          "provider": "FUTBOLX",
-          "origin_family": "futbol-tv.online",
+          "provider": "FAWA",
+          "origin_family": "193.47.62.41",
           "ingest_sources": [
             "doms9",
             "doms9-events"
@@ -265,11 +191,11 @@
     },
     {
       "sport": "Soccer",
-      "league": "UCL",
-      "home": "Roma",
-      "away": "Sporting",
-      "title": "Roma vs. Sporting",
-      "key": "soccer|roma|sporting",
+      "league": "English Championship",
+      "home": "Lincoln",
+      "away": "Stoke City",
+      "title": "Lincoln vs. Stoke City",
+      "key": "soccer|lincoln|stokecity",
       "feed_count": 1,
       "confirmed_feed_count": 1,
       "confirmed_primary_count": 1,
@@ -277,10 +203,10 @@
       "primary_ready": false,
       "backup_ready": false,
       "origin_families": [
-        "futbol-tv.online"
+        "193.47.62.41"
       ],
       "providers": [
-        "FUTBOLX"
+        "FAWA"
       ],
       "ingest_sources": [
         "doms9",
@@ -294,11 +220,11 @@
       ],
       "feeds": [
         {
-          "fingerprint": "934dd2f2219d",
+          "fingerprint": "aafaa685df7a",
           "role": "primary",
           "status": "reachable",
-          "provider": "FUTBOLX",
-          "origin_family": "futbol-tv.online",
+          "provider": "FAWA",
+          "origin_family": "193.47.62.41",
           "ingest_sources": [
             "doms9",
             "doms9-events"
@@ -308,11 +234,11 @@
     },
     {
       "sport": "Soccer",
-      "league": "EFL",
-      "home": "West Ham",
-      "away": "Middlesbrough",
-      "title": "West Ham vs. Middlesbrough",
-      "key": "soccer|middlesbrough|westham",
+      "league": "Friendly Match",
+      "home": "Peru",
+      "away": "Panama",
+      "title": "Peru vs. Panama",
+      "key": "soccer|panama|peru",
       "feed_count": 1,
       "confirmed_feed_count": 1,
       "confirmed_primary_count": 1,
@@ -320,10 +246,10 @@
       "primary_ready": false,
       "backup_ready": false,
       "origin_families": [
-        "futbol-tv.online"
+        "193.47.62.41"
       ],
       "providers": [
-        "FUTBOLX"
+        "FAWA"
       ],
       "ingest_sources": [
         "doms9",
@@ -337,11 +263,183 @@
       ],
       "feeds": [
         {
-          "fingerprint": "82645ace6321",
+          "fingerprint": "c74e2adc14d3",
           "role": "primary",
           "status": "reachable",
-          "provider": "FUTBOLX",
-          "origin_family": "futbol-tv.online",
+          "provider": "FAWA",
+          "origin_family": "193.47.62.41",
+          "ingest_sources": [
+            "doms9",
+            "doms9-events"
+          ]
+        }
+      ]
+    },
+    {
+      "sport": "Soccer",
+      "league": "English Championship",
+      "home": "Preston",
+      "away": "Portsmouth",
+      "title": "Preston vs. Portsmouth",
+      "key": "soccer|portsmouth|preston",
+      "feed_count": 1,
+      "confirmed_feed_count": 1,
+      "confirmed_primary_count": 1,
+      "confirmed_backup_count": 0,
+      "primary_ready": false,
+      "backup_ready": false,
+      "origin_families": [
+        "193.47.62.41"
+      ],
+      "providers": [
+        "FAWA"
+      ],
+      "ingest_sources": [
+        "doms9",
+        "doms9-events"
+      ],
+      "policy_met": false,
+      "deficits": [
+        "needs 1 more confirmed primary feed(s)",
+        "needs 1 more confirmed dedicated backup feed(s)",
+        "needs 1 more independent origin family/families"
+      ],
+      "feeds": [
+        {
+          "fingerprint": "4035ae492b7a",
+          "role": "primary",
+          "status": "reachable",
+          "provider": "FAWA",
+          "origin_family": "193.47.62.41",
+          "ingest_sources": [
+            "doms9",
+            "doms9-events"
+          ]
+        }
+      ]
+    },
+    {
+      "sport": "Soccer",
+      "league": "Spanish La Liga",
+      "home": "Rayo Vallecano",
+      "away": "Athletic Bilbao",
+      "title": "Rayo Vallecano vs. Athletic Bilbao",
+      "key": "soccer|athleticbilbao|rayovallecano",
+      "feed_count": 1,
+      "confirmed_feed_count": 1,
+      "confirmed_primary_count": 1,
+      "confirmed_backup_count": 0,
+      "primary_ready": false,
+      "backup_ready": false,
+      "origin_families": [
+        "193.47.62.41"
+      ],
+      "providers": [
+        "FAWA"
+      ],
+      "ingest_sources": [
+        "doms9",
+        "doms9-events"
+      ],
+      "policy_met": false,
+      "deficits": [
+        "needs 1 more confirmed primary feed(s)",
+        "needs 1 more confirmed dedicated backup feed(s)",
+        "needs 1 more independent origin family/families"
+      ],
+      "feeds": [
+        {
+          "fingerprint": "3500a6ed441f",
+          "role": "primary",
+          "status": "reachable",
+          "provider": "FAWA",
+          "origin_family": "193.47.62.41",
+          "ingest_sources": [
+            "doms9",
+            "doms9-events"
+          ]
+        }
+      ]
+    },
+    {
+      "sport": "Soccer",
+      "league": "English Championship",
+      "home": "Southampton",
+      "away": "Burnley",
+      "title": "Southampton vs. Burnley",
+      "key": "soccer|burnley|southampton",
+      "feed_count": 1,
+      "confirmed_feed_count": 1,
+      "confirmed_primary_count": 1,
+      "confirmed_backup_count": 0,
+      "primary_ready": false,
+      "backup_ready": false,
+      "origin_families": [
+        "193.47.62.41"
+      ],
+      "providers": [
+        "FAWA"
+      ],
+      "ingest_sources": [
+        "doms9",
+        "doms9-events"
+      ],
+      "policy_met": false,
+      "deficits": [
+        "needs 1 more confirmed primary feed(s)",
+        "needs 1 more confirmed dedicated backup feed(s)",
+        "needs 1 more independent origin family/families"
+      ],
+      "feeds": [
+        {
+          "fingerprint": "196b1e4e0ffa",
+          "role": "primary",
+          "status": "reachable",
+          "provider": "FAWA",
+          "origin_family": "193.47.62.41",
+          "ingest_sources": [
+            "doms9",
+            "doms9-events"
+          ]
+        }
+      ]
+    },
+    {
+      "sport": "Soccer",
+      "league": "UEFA Champions League",
+      "home": "Stuttgart",
+      "away": "Lille",
+      "title": "Stuttgart vs. Lille",
+      "key": "soccer|lille|stuttgart",
+      "feed_count": 1,
+      "confirmed_feed_count": 1,
+      "confirmed_primary_count": 1,
+      "confirmed_backup_count": 0,
+      "primary_ready": false,
+      "backup_ready": false,
+      "origin_families": [
+        "193.47.62.41"
+      ],
+      "providers": [
+        "FAWA"
+      ],
+      "ingest_sources": [
+        "doms9",
+        "doms9-events"
+      ],
+      "policy_met": false,
+      "deficits": [
+        "needs 1 more confirmed primary feed(s)",
+        "needs 1 more confirmed dedicated backup feed(s)",
+        "needs 1 more independent origin family/families"
+      ],
+      "feeds": [
+        {
+          "fingerprint": "fedd5f475a11",
+          "role": "primary",
+          "status": "reachable",
+          "provider": "FAWA",
+          "origin_family": "193.47.62.41",
           "ingest_sources": [
             "doms9",
             "doms9-events"
