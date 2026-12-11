@@ -283,6 +283,36 @@
     })[char]);
   }
 
+  /**
+   * The empty-state skeleton both frontends share: optional line-art icon,
+   * a heading in the product's voice, and the explanation as body copy.
+   * `iconPaths` are raw <path>/<circle> markup for a 24x24 stroked svg,
+   * the same shapes the web player's data-icon loader injects.
+   */
+  function emptyState(heading, body, iconPaths) {
+    const empty = document.createElement('div');
+    empty.className = 'empty-state';
+    if (iconPaths) {
+      const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+      svg.setAttribute('viewBox', '0 0 24 24');
+      svg.setAttribute('fill', 'none');
+      svg.setAttribute('stroke', 'currentColor');
+      svg.setAttribute('stroke-width', '1.6');
+      svg.setAttribute('stroke-linecap', 'round');
+      svg.setAttribute('stroke-linejoin', 'round');
+      svg.setAttribute('aria-hidden', 'true');
+      svg.innerHTML = iconPaths;
+      empty.appendChild(svg);
+    }
+    const title = document.createElement('h2');
+    title.textContent = heading;
+    const text = document.createElement('p');
+    text.textContent = body;
+    empty.appendChild(title);
+    empty.appendChild(text);
+    return empty;
+  }
+
   function logoSource(channel) {
     if (!channel.logo) return '';
     return `/logo/?u=${encodeURIComponent(channel.logo)}`;
@@ -695,15 +725,23 @@
     ui.rendered += slice.length;
 
     if (!list.length && !els.channelsGrid.querySelector('.empty-state')) {
-      const empty = document.createElement('div');
-      empty.className = 'empty-state';
-      empty.textContent = snapshot.state.phase === 'error'
-        ? snapshot.state.message
+      const empty = snapshot.state.phase === 'error'
+        ? emptyState('Let’s try that again.', snapshot.state.message)
         : ui.category === RECENT_CATEGORY
-          ? 'Nothing here yet — open any channel and it will appear under Recently watched.'
+          ? emptyState(
+              'Nothing here yet',
+              'Open any channel and it will appear under Recently watched.',
+            )
           : ui.category === FAVORITE_CATEGORY
-            ? 'No favorites yet — open a channel and press ☆ Favorite in the player.'
-            : 'No channels match this search.';
+            ? emptyState(
+                'No favorites yet',
+                'Open a channel and press ☆ Favorite in the player.',
+              )
+            : emptyState(
+                'No channels found',
+                'No channels match this search.',
+                '<circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/>',
+              );
       els.channelsGrid.appendChild(empty);
     }
   }
@@ -748,11 +786,12 @@
 
     els.guideList.textContent = '';
     if (!rows.length) {
-      const empty = document.createElement('div');
-      empty.className = 'empty-state';
-      empty.textContent = snapshot.library.guideError
-        ? `The programme guide is unavailable: ${snapshot.library.guideError}`
-        : 'Nothing is listed at this hour. The repository publishes a new guide twice a day.';
+      const empty = emptyState(
+        'No listings at this hour',
+        snapshot.library.guideError
+          ? `The programme guide is unavailable: ${snapshot.library.guideError}`
+          : 'Nothing is listed at this hour. The repository publishes a new guide twice a day.',
+      );
       els.guideList.appendChild(empty);
       return;
     }
@@ -1007,13 +1046,14 @@
 
     els.liveList.textContent = '';
     if (!games) {
-      const empty = document.createElement('div');
-      empty.className = 'empty-state';
-      empty.textContent = query
-        ? 'No live game matches that search.'
-        : 'No live games are in the current playlist. Game feeds appear here while the ' +
-          'repository\u2019s scrapers find them on air - check back around kickoff, or browse ' +
-          'the Sports channels in the Channels tab.';
+      const empty = emptyState(
+        'No matchups in this lineup',
+        query
+          ? 'No live game matches that search.'
+          : 'No live games are in the current playlist. Game feeds appear here while the ' +
+            'repository\u2019s scrapers find them on air - check back around kickoff, or browse ' +
+            'the Sports channels in the Channels tab.',
+      );
       els.liveList.appendChild(empty);
       return;
     }
@@ -3041,7 +3081,9 @@
     render();
     renderActivity();
     if (snapshot.state.phase === 'error') {
-      els.channelsGrid.innerHTML = `<div class="empty-state">${escapeHtml(snapshot.state.message)}</div>`;
+      els.channelsGrid.innerHTML =
+        `<div class="empty-state"><h2>Let’s try that again.</h2>` +
+        `<p>${escapeHtml(snapshot.state.message)}</p></div>`;
     }
   }
 

@@ -134,7 +134,7 @@ test('loading failure is visible rather than silently showing an empty grid', as
   app.set(failure);
   app.events.state(failure.state);
   await tick();
-  assert.equal(app.window.document.querySelector('.empty-state')?.textContent, failure.state.message);
+  assert.equal(app.window.document.querySelector('.empty-state p')?.textContent, failure.state.message);
   assert.equal(app.window.document.querySelector('retry'), null);
 });
 
