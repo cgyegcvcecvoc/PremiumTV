@@ -220,6 +220,7 @@ img {
 }
 .downloads-link {
   color: var(--muted);
+  transition: color var(--pt-motion-fast) var(--pt-ease);
 }
 .downloads-link:hover {
   color: var(--gold);
@@ -251,6 +252,8 @@ img {
   gap: 13px;
   background: none;
   color: var(--muted);
+  transition: color var(--pt-motion-fast) var(--pt-ease),
+    background var(--pt-motion-fast) var(--pt-ease);
   border-radius: 8px;
   padding: 12px 15px;
   text-align: left;
@@ -287,6 +290,8 @@ img {
   padding: 12px 15px;
   background: none;
   color: var(--muted);
+  transition: color var(--pt-motion-fast) var(--pt-ease),
+    background var(--pt-motion-fast) var(--pt-ease);
   text-align: left;
   border-radius: 8px;
   min-height: 44px;
@@ -493,6 +498,8 @@ main {
   border-radius: 999px;
   background: #1b1c19;
   color: var(--text);
+  transition: border-color var(--pt-motion-fast) var(--pt-ease),
+    color var(--pt-motion-fast) var(--pt-ease);
   font-size: 12px;
   cursor: pointer;
 }
@@ -515,8 +522,8 @@ main {
   border-radius: 11px;
   padding: 20px 16px;
   transition:
-    border-color 0.15s,
-    background 0.15s;
+    border-color var(--pt-motion-fast) var(--pt-ease),
+    background var(--pt-motion-fast) var(--pt-ease);
   overflow: hidden;
 }
 .category-card:hover {
@@ -590,6 +597,8 @@ main {
   border-radius: 11px;
   overflow: hidden;
   min-width: 0;
+  transition: border-color var(--pt-motion-fast) var(--pt-ease),
+    background var(--pt-motion-fast) var(--pt-ease);
 }
 .channel-card:hover {
   border-color: var(--gold);
@@ -693,6 +702,9 @@ main {
   background: var(--raised);
   border-radius: 8px;
   font-weight: 550;
+  transition: border-color var(--pt-motion-fast) var(--pt-ease),
+    background var(--pt-motion-fast) var(--pt-ease),
+    color var(--pt-motion-fast) var(--pt-ease);
   font-size: 13px;
   line-height: 1.3;
 }
@@ -763,6 +775,9 @@ main {
   color: #969ba3;
   font-size: 10px;
 }
+.main-footer a {
+  transition: color var(--pt-motion-fast) var(--pt-ease);
+}
 .main-footer a:hover {
   color: var(--gold);
 }
@@ -777,7 +792,7 @@ main {
   height: 100%;
   width: 10%;
   background: var(--gold);
-  transition: width 0.25s;
+  transition: width var(--pt-motion-slow) var(--pt-ease);
 }
 .notice-banner {
   padding: 12px 16px;
@@ -1192,6 +1207,8 @@ main {
   border: 1px solid #46515b;
   border-radius: 5px;
   text-align: left;
+  transition: background var(--pt-motion-fast) var(--pt-ease),
+    border-color var(--pt-motion-fast) var(--pt-ease);
   padding: 7px;
   overflow: hidden;
   font-size: 10px;
@@ -1374,6 +1391,7 @@ details.panel[open] summary {
   min-height: 40px;
   font-size: 18px;
   padding: 5px;
+  transition: background var(--pt-motion-fast) var(--pt-ease);
 }
 .icon-button:hover {
   background: var(--raised);

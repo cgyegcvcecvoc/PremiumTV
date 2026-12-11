@@ -118,7 +118,7 @@ html, body {
   padding: 6px 4px;
   border-radius: 7px;
   cursor: pointer;
-  transition: background 0.12s ease, color 0.12s ease;
+  transition: background var(--pt-motion-fast) var(--pt-ease), color var(--pt-motion-fast) var(--pt-ease);
 }
 .tab:hover { background: var(--raised); color: var(--text); }
 .tab[aria-selected="true"] {
@@ -209,7 +209,7 @@ html, body {
   cursor: pointer;
   display: flex; flex-direction: column; gap: 8px;
   min-height: 122px;
-  transition: border-color 0.12s ease, background 0.12s ease;
+  transition: border-color var(--pt-motion-fast) var(--pt-ease), background var(--pt-motion-fast) var(--pt-ease);
 }
 .card:hover {
   border-color: var(--gold);
@@ -249,7 +249,7 @@ html, body {
   border-radius: var(--radius);
   margin-bottom: 10px;
   cursor: pointer;
-  transition: border-color 0.12s ease, transform 0.12s ease, background 0.12s ease;
+  transition: border-color var(--pt-motion-fast) var(--pt-ease), transform var(--pt-motion-fast) var(--pt-ease), background var(--pt-motion-fast) var(--pt-ease);
 }
 .guide-row:hover {
   border-color: var(--gold);
@@ -334,7 +334,7 @@ dl.meta dd { margin: 0; word-break: break-all; user-select: text; }
   padding: 8px 14px;
   border-radius: 8px;
   cursor: pointer;
-  transition: background 0.12s ease, transform 0.1s ease;
+  transition: background var(--pt-motion-fast) var(--pt-ease), transform var(--pt-motion-fast) var(--pt-ease);
 }
 .btn:hover { background: var(--raised); border-color: var(--gold); }
 .btn:active { transform: scale(0.98); }
@@ -700,7 +700,7 @@ code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 11.5px
   cursor: pointer;
   scroll-margin-left: calc(var(--cable-label) + 12px);
   scroll-margin-top: 48px;
-  transition: background 0.12s ease, border-color 0.12s ease, box-shadow 0.12s ease;
+  transition: background var(--pt-motion-fast) var(--pt-ease), border-color var(--pt-motion-fast) var(--pt-ease), box-shadow var(--pt-motion-fast) var(--pt-ease);
 }
 .cable-programme:hover,
 .cable-programme:focus-visible {
@@ -925,7 +925,7 @@ code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 11.5px
   display: flex; align-items: center; justify-content: center;
   background: radial-gradient(120% 90% at 50% 0%, #1a1c22 0%, #0d0e12 60%, #08090c 100%);
   color: var(--gold);
-  transition: opacity 0.45s ease, visibility 0.45s ease;
+  transition: opacity var(--pt-motion-slow) var(--pt-ease), visibility var(--pt-motion-slow) var(--pt-ease);
   overflow: hidden;
 }
 #splash.done { opacity: 0; visibility: hidden; pointer-events: none; }
@@ -962,7 +962,7 @@ code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 11.5px
   width: 12%;
   background: linear-gradient(90deg, var(--gold-deep), var(--gold), #ffe28a);
   border-radius: 999px;
-  transition: width 0.28s ease-out;
+  transition: width var(--pt-motion-slow) var(--pt-ease);
   overflow: hidden;
 }
 .splash-bar-sheen {
@@ -1361,7 +1361,7 @@ input:focus-visible,
   position: absolute; inset: 50% auto auto 50%; transform: translate(-50%, -50%);
   display: grid; place-items: center; width: 46px; height: 46px; border-radius: 999px;
   background: rgba(0, 0, 0, 0.6); color: var(--gold); font-size: 18px;
-  opacity: 0; transition: opacity 120ms ease;
+  opacity: 0; transition: opacity var(--pt-motion-fast) var(--pt-ease);
 }
 .vod-card:hover .vod-play, .vod-card:focus-visible .vod-play { opacity: 1; }
 .vod-label {
@@ -1493,4 +1493,17 @@ html.christmas #splash {
   background: radial-gradient(1200px 700px at 50% -10%, rgba(214, 69, 61, 0.14), transparent 60%),
               radial-gradient(900px 600px at 50% 115%, rgba(63, 160, 110, 0.16), transparent 60%),
               var(--bg);
+}
+
+/* One switch for the whole sheet, the same one the web player uses: with
+   reduced motion requested, nothing eases, slides or spins — states land
+   instantly. The targeted blocks above still add their static fallbacks
+   (dotted spinner, hidden sheen). */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *:before,
+  *:after {
+    animation: none !important;
+    transition: none !important;
+  }
 }

@@ -49,6 +49,12 @@
   --pt-space-5: 24px;
   --pt-space-6: 32px;
 
+  /* Motion. Two durations and one easing cover UI movement: fast for
+     hover/focus/pressed feedback, slow for panels, overlays and progress. */
+  --pt-motion-fast: 120ms;
+  --pt-motion-slow: 280ms;
+  --pt-ease: cubic-bezier(0.2, 0, 0, 1);
+
   /* Elevation. */
   --pt-shadow-1: 0 1px 2px rgb(0 0 0 / 35%);
   --pt-shadow-2: 0 10px 30px rgb(0 0 0 / 33%);
