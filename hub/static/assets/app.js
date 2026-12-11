@@ -248,4 +248,33 @@
   }).catch(function (err) {
     $("#hero-meta").textContent = "Could not load library data (" + err + "). Try refreshing.";
   });
+
+  /* ---- scraper health: its own request, its own failure path ----
+     playlists/status.json is rewritten by every scrape run, so it is fetched
+     directly instead of waiting for a data.json rebuild. This chain never
+     touches the library render above: a missing snapshot (static exports
+     have no /get route) or a failed request just leaves the strip hidden,
+     and downloads keep working. */
+  fetch("/get/playlists/status.json")
+    .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+    .then(function (S) {
+      var el = $("#scraper-status");
+      if (!el || !S || !S.run || !S.run.status) return;
+      var tone = { success: "ok", warning: "warn", failed: "fail" }[S.run.status] || "idle";
+      var bits = [];
+      var ch = S.channels || {};
+      if (ch.published != null) bits.push(fmtNum(ch.published) + " published");
+      if (ch.working != null) bits.push(fmtNum(ch.working) + " working");
+      if (S.verify && S.verify.pass_rate != null) {
+        bits.push("verify " + Math.round(S.verify.pass_rate * 100) + "%");
+      }
+      var src = S.sources || {};
+      if (src.total) bits.push(((src.counts || {}).ok || 0) + "/" + src.total + " sources ok");
+      el.textContent = "Scraper run " + S.run.status +
+        (S.run.label ? " — " + S.run.label : "") +
+        (bits.length ? " · " + bits.join(" · ") : "");
+      el.className = "scraper-status tone-" + tone;
+      el.hidden = false;
+    })
+    .catch(function () { /* optional data: the strip stays hidden, no error UI */ });
 })();
