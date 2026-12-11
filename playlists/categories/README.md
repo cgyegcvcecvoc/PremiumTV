@@ -1,22 +1,22 @@
 # Playlists by category
 
 - **Source playlist:** [`playlists/PremiumTV.m3u`](../PremiumTV.m3u)
-- **Rebuilt:** 2026-12-10 22:31 UTC
+- **Rebuilt:** 2026-12-11 23:21 UTC
 - **Category order:** Sports -> Lifestyle -> Fox Channels -> CBS -> NBC -> NBC Sports Channels -> Cartoons -> PBS -> Game Shows (each followed by its own Backups group), then the rest by size.
 
 | # | Category | Channels | With guide data | Playlist |
 |---|---|---:|---:|---|
-| 1 | Sports | 786 | 285 | [`Sports.m3u`](Sports.m3u) |
+| 1 | Sports | 786 | 284 | [`Sports.m3u`](Sports.m3u) |
 | 2 | Sports Backups | 309 | 189 | [`Sports_Backups.m3u`](Sports_Backups.m3u) |
 | 3 | Lifestyle | 670 | 220 | [`Lifestyle.m3u`](Lifestyle.m3u) |
 | 4 | Lifestyle Backups | 267 | 172 | [`Lifestyle_Backups.m3u`](Lifestyle_Backups.m3u) |
-| 5 | Fox Channels | 105 | 15 | [`Fox_Channels.m3u`](Fox_Channels.m3u) |
+| 5 | Fox Channels | 105 | 13 | [`Fox_Channels.m3u`](Fox_Channels.m3u) |
 | 6 | Fox Channels Backups | 22 | 22 | [`Fox_Channels_Backups.m3u`](Fox_Channels_Backups.m3u) |
 | 7 | CBS | 75 | 19 | [`CBS.m3u`](CBS.m3u) |
 | 8 | CBS Backups | 38 | 38 | [`CBS_Backups.m3u`](CBS_Backups.m3u) |
 | 9 | NBC | 127 | 40 | [`NBC.m3u`](NBC.m3u) |
 | 10 | NBC Backups | 32 | 26 | [`NBC_Backups.m3u`](NBC_Backups.m3u) |
-| 11 | NBC Sports Channels | 8 | 6 | [`NBC_Sports_Channels.m3u`](NBC_Sports_Channels.m3u) |
+| 11 | NBC Sports Channels | 8 | 7 | [`NBC_Sports_Channels.m3u`](NBC_Sports_Channels.m3u) |
 | 12 | NBC Sports Channels Backups | 4 | 4 | [`NBC_Sports_Channels_Backups.m3u`](NBC_Sports_Channels_Backups.m3u) |
 | 13 | Cartoons | 233 | 49 | [`Cartoons.m3u`](Cartoons.m3u) |
 | 14 | Cartoons Backups | 73 | 36 | [`Cartoons_Backups.m3u`](Cartoons_Backups.m3u) |
@@ -24,19 +24,19 @@
 | 16 | PBS Backups | 25 | 21 | [`PBS_Backups.m3u`](PBS_Backups.m3u) |
 | 17 | Game Shows | 43 | 15 | [`Game_Shows.m3u`](Game_Shows.m3u) |
 | 18 | Game Shows Backups | 48 | 38 | [`Game_Shows_Backups.m3u`](Game_Shows_Backups.m3u) |
-| 19 | International | 3316 | 462 | [`International.m3u`](International.m3u) |
+| 19 | International | 3316 | 461 | [`International.m3u`](International.m3u) |
 | 20 | International Backups | 415 | 161 | [`International_Backups.m3u`](International_Backups.m3u) |
-| 21 | News | 1174 | 286 | [`News.m3u`](News.m3u) |
+| 21 | News | 1174 | 285 | [`News.m3u`](News.m3u) |
 | 22 | News Backups | 440 | 255 | [`News_Backups.m3u`](News_Backups.m3u) |
 | 23 | Music | 1077 | 212 | [`Music.m3u`](Music.m3u) |
 | 24 | Music Backups | 270 | 148 | [`Music_Backups.m3u`](Music_Backups.m3u) |
-| 25 | Movies | 1029 | 274 | [`Movies.m3u`](Movies.m3u) |
-| 26 | Movies Backups | 348 | 219 | [`Movies_Backups.m3u`](Movies_Backups.m3u) |
+| 25 | Movies | 1029 | 273 | [`Movies.m3u`](Movies.m3u) |
+| 26 | Movies Backups | 348 | 218 | [`Movies_Backups.m3u`](Movies_Backups.m3u) |
 | 27 | Entertainment | 847 | 207 | [`Entertainment.m3u`](Entertainment.m3u) |
 | 28 | Entertainment Backups | 335 | 174 | [`Entertainment_Backups.m3u`](Entertainment_Backups.m3u) |
-| 29 | Religious | 677 | 80 | [`Religious.m3u`](Religious.m3u) |
+| 29 | Religious | 677 | 81 | [`Religious.m3u`](Religious.m3u) |
 | 30 | Religious Backups | 105 | 32 | [`Religious_Backups.m3u`](Religious_Backups.m3u) |
-| 31 | United States | 667 | 303 | [`United_States.m3u`](United_States.m3u) |
+| 31 | United States | 667 | 301 | [`United_States.m3u`](United_States.m3u) |
 | 32 | United States Backups | 182 | 135 | [`United_States_Backups.m3u`](United_States_Backups.m3u) |
 | 33 | Europe | 434 | 73 | [`Europe.m3u`](Europe.m3u) |
 | 34 | Europe Backups | 10 | 3 | [`Europe_Backups.m3u`](Europe_Backups.m3u) |
@@ -91,7 +91,7 @@
 | 83 | Africa | 26 | 0 | [`Africa.m3u`](Africa.m3u) |
 | 84 | CREATORS | 17 | 1 | [`CREATORS.m3u`](CREATORS.m3u) |
 | 85 | CREATORS Backups | 3 | 1 | [`CREATORS_Backups.m3u`](CREATORS_Backups.m3u) |
-| 86 | C. Valenciana | 16 | 0 | [`C_Valenciana.m3u`](C_Valenciana.m3u) |
+| 86 | C. Valenciana | 16 | 1 | [`C_Valenciana.m3u`](C_Valenciana.m3u) |
 | 87 | Cataluña | 16 | 0 | [`Catalu_a.m3u`](Catalu_a.m3u) |
 | 88 | Fast Tubi | 16 | 16 | [`Fast_Tubi.m3u`](Fast_Tubi.m3u) |
 | 89 | Fast Tubi Backups | 3 | 3 | [`Fast_Tubi_Backups.m3u`](Fast_Tubi_Backups.m3u) |
@@ -148,7 +148,7 @@
 | 140 | HISTORY + DOCS Backups | 5 | 3 | [`HISTORY_DOCS_Backups.m3u`](HISTORY_DOCS_Backups.m3u) |
 | 141 | Sci-Fi Backups | 4 | 4 | [`Sci_Fi_Backups.m3u`](Sci_Fi_Backups.m3u) |
 | 142 | Westerns Backups | 4 | 4 | [`Westerns_Backups.m3u`](Westerns_Backups.m3u) |
-| 143 | Other | 468 | 10 | [`Other.m3u`](Other.m3u) |
+| 143 | Other | 468 | 9 | [`Other.m3u`](Other.m3u) |
 | 144 | Other Backups | 73 | 0 | [`Other_Backups.m3u`](Other_Backups.m3u) |
 
 Every file advertises the same merged guide as the main playlist, so the

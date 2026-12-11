@@ -1,240 +1,26 @@
 {
   "schema": 1,
-  "generated_utc": "2026-12-10T22:30:08Z",
-  "entries": 10,
-  "fixtures": 7,
-  "non_fixture_entries": 3,
+  "generated_utc": "2026-12-11T23:19:46Z",
+  "entries": 1,
+  "fixtures": 0,
+  "non_fixture_entries": 1,
   "non_fixture_working": 1,
-  "non_fixture_dropped": 2,
+  "non_fixture_dropped": 0,
   "working_entries": 1,
   "published_entries": 1,
   "published_fixtures": 0,
-  "refused_fixtures": 7,
-  "dropped_entries": 9,
+  "refused_fixtures": 0,
+  "dropped_entries": 0,
   "dropped_403": 0,
-  "dropped_404": 9,
+  "dropped_404": 0,
   "dropped_other": 0,
   "dropped_retired": 0,
   "status_counts": {
-    "offline": 9,
     "working": 1
   },
-  "refused": [
-    {
-      "key": "cricket|indiaw|southafricaw",
-      "title": "South Africa W vs. India W",
-      "sport": "Cricket",
-      "entries": 1
-    },
-    {
-      "key": "soccer|petrojet|pyramids",
-      "title": "Petrojet vs. Pyramids",
-      "sport": "Soccer",
-      "entries": 1
-    },
-    {
-      "key": "handballehfeurowomen|hungaryw|spainw",
-      "title": "Hungary W vs. Spain W",
-      "sport": "Handball EHF Euro Women",
-      "entries": 1
-    },
-    {
-      "key": "soccer|chennaiyin|churchillbrothers",
-      "title": "Chennaiyin vs. Churchill Brothers",
-      "sport": "Soccer",
-      "entries": 1
-    },
-    {
-      "key": "soccer|alfaisaly|alkhaleej",
-      "title": "Al Faisaly vs. Al Khaleej",
-      "sport": "Soccer",
-      "entries": 1
-    },
-    {
-      "key": "soccer|csucraiova|kairatalmaty",
-      "title": "Kairat Almaty vs. Univ Craiova",
-      "sport": "Soccer",
-      "entries": 1
-    },
-    {
-      "key": "worldcupu17|franceu17|italyu17",
-      "title": "France U17 vs. Italy U17",
-      "sport": "World Cup U17",
-      "entries": 1
-    }
-  ],
-  "fixtures_detail": [
-    {
-      "key": "cricket|indiaw|southafricaw",
-      "title": "South Africa W vs. India W",
-      "sport": "Cricket",
-      "entries": 1,
-      "working": 0,
-      "refused": true,
-      "feeds": [
-        {
-          "name": "[Cricket] South Africa W vs India W (FAWA)",
-          "url": "http://193.47.62.41/hls/MUUUAA.m3u8",
-          "sha256": "0698ad6fb8019b5fe0b6f75a52c59c31fb6e38228076ecc262926dd08258337b",
-          "status": "offline",
-          "outcome": "dropped_404",
-          "http_status": 404,
-          "reason": "HTTP 404",
-          "segment_ok": null,
-          "kind": ""
-        }
-      ]
-    },
-    {
-      "key": "soccer|petrojet|pyramids",
-      "title": "Petrojet vs. Pyramids",
-      "sport": "Soccer",
-      "entries": 1,
-      "working": 0,
-      "refused": true,
-      "feeds": [
-        {
-          "name": "[Egypt Premier League] Petrojet vs Pyramids (FAWA)",
-          "url": "http://193.47.62.55/hls/IMMMA.m3u8",
-          "sha256": "ce92153cbf35f22301161f63cdd88f73f6e4ee0cb140ba2fd10e43905537b3ff",
-          "status": "offline",
-          "outcome": "dropped_404",
-          "http_status": 404,
-          "reason": "HTTP 404",
-          "segment_ok": null,
-          "kind": ""
-        }
-      ]
-    },
-    {
-      "key": "handballehfeurowomen|hungaryw|spainw",
-      "title": "Hungary W vs. Spain W",
-      "sport": "Handball EHF Euro Women",
-      "entries": 1,
-      "working": 0,
-      "refused": true,
-      "feeds": [
-        {
-          "name": "[Handball EHF Euro Women] Hungary W vs Spain W (FAWA)",
-          "url": "http://193.47.62.55/hls/KKKIaaa.m3u8",
-          "sha256": "ecfce1941c40715552211f81dc624cb3449de2bbf09bbce55b15346cc14784ea",
-          "status": "offline",
-          "outcome": "dropped_404",
-          "http_status": 404,
-          "reason": "HTTP 404",
-          "segment_ok": null,
-          "kind": ""
-        }
-      ]
-    },
-    {
-      "key": "soccer|chennaiyin|churchillbrothers",
-      "title": "Chennaiyin vs. Churchill Brothers",
-      "sport": "Soccer",
-      "entries": 1,
-      "working": 0,
-      "refused": true,
-      "feeds": [
-        {
-          "name": "[India ISL League] Chennaiyin vs Churchill Brothers (FAWA)",
-          "url": "http://193.47.62.55/hls/KKKIa.m3u8",
-          "sha256": "aab39ae49e0c605fa90ffab3996aa9bc137ca22d635af934d2866add21f8c507",
-          "status": "offline",
-          "outcome": "dropped_404",
-          "http_status": 404,
-          "reason": "HTTP 404",
-          "segment_ok": null,
-          "kind": ""
-        }
-      ]
-    },
-    {
-      "key": "soccer|alfaisaly|alkhaleej",
-      "title": "Al Faisaly vs. Al Khaleej",
-      "sport": "Soccer",
-      "entries": 1,
-      "working": 0,
-      "refused": true,
-      "feeds": [
-        {
-          "name": "[Saudi Premier League] Al Faisaly vs Al Khaleej (FAWA)",
-          "url": "http://193.47.62.55/hls/KKKIaa.m3u8",
-          "sha256": "4954a4f94eeca8e153e8701a5c1ac64d4ee3db9ab1b25e1c53ddd95cc619b8c3",
-          "status": "offline",
-          "outcome": "dropped_404",
-          "http_status": 404,
-          "reason": "HTTP 404",
-          "segment_ok": null,
-          "kind": ""
-        }
-      ]
-    },
-    {
-      "key": "soccer|csucraiova|kairatalmaty",
-      "title": "Kairat Almaty vs. Univ Craiova",
-      "sport": "Soccer",
-      "entries": 1,
-      "working": 0,
-      "refused": true,
-      "feeds": [
-        {
-          "name": "[UEFA Conference League] Kairat Almaty vs Univ Craiova (FAWA)",
-          "url": "http://193.47.62.55/hls/IMMMAAA.m3u8",
-          "sha256": "dd9c1a322f41e45c79202245a013e6f1d895c2be4335eeb6ae8422debb6fe244",
-          "status": "offline",
-          "outcome": "dropped_404",
-          "http_status": 404,
-          "reason": "HTTP 404",
-          "segment_ok": null,
-          "kind": ""
-        }
-      ]
-    },
-    {
-      "key": "worldcupu17|franceu17|italyu17",
-      "title": "France U17 vs. Italy U17",
-      "sport": "World Cup U17",
-      "entries": 1,
-      "working": 0,
-      "refused": true,
-      "feeds": [
-        {
-          "name": "[World Cup U17] France U17 vs Italy U17 (FAWA)",
-          "url": "http://193.47.62.55/hls/IMMMAA.m3u8",
-          "sha256": "c4f67b35995df2d19f796f639b5281fd3197d722ddf7eb8d5d56149a4730872a",
-          "status": "offline",
-          "outcome": "dropped_404",
-          "http_status": 404,
-          "reason": "HTTP 404",
-          "segment_ok": null,
-          "kind": ""
-        }
-      ]
-    }
-  ],
+  "refused": [],
+  "fixtures_detail": [],
   "singleton_feeds": [
-    {
-      "name": "[Golf] Golf Mauritius Open (FAWA)",
-      "url": "http://193.47.62.55/hls/GOOO.m3u8",
-      "sha256": "32c8b7d7309babcb7ca9cb8b3bd56eef0bd5e399f5a81aea67fedd5beb357f4f",
-      "status": "offline",
-      "outcome": "dropped_404",
-      "http_status": 404,
-      "reason": "HTTP 404",
-      "segment_ok": null,
-      "kind": ""
-    },
-    {
-      "name": "[Horse Racing] Horse Racing 1 (FAWA)",
-      "url": "http://193.47.62.55/hls/vavavava.m3u8",
-      "sha256": "126cab90cf60054d4686544b35d31329c34efa8e77e367eec435dd765ae2ab8c",
-      "status": "offline",
-      "outcome": "dropped_404",
-      "http_status": 404,
-      "reason": "HTTP 404",
-      "segment_ok": null,
-      "kind": ""
-    },
     {
       "name": "[Tennis ATP] Tennis ATP Next Gen Finals (FAWA)",
       "url": "http://193.47.62.50/hls/BUUUAAAA.m3u8",
@@ -247,42 +33,11 @@
       "kind": "hls-media"
     }
   ],
-  "dropped_event_url_sha256": [
-    "0698ad6fb8019b5fe0b6f75a52c59c31fb6e38228076ecc262926dd08258337b",
-    "126cab90cf60054d4686544b35d31329c34efa8e77e367eec435dd765ae2ab8c",
-    "32c8b7d7309babcb7ca9cb8b3bd56eef0bd5e399f5a81aea67fedd5beb357f4f",
-    "4954a4f94eeca8e153e8701a5c1ac64d4ee3db9ab1b25e1c53ddd95cc619b8c3",
-    "aab39ae49e0c605fa90ffab3996aa9bc137ca22d635af934d2866add21f8c507",
-    "c4f67b35995df2d19f796f639b5281fd3197d722ddf7eb8d5d56149a4730872a",
-    "ce92153cbf35f22301161f63cdd88f73f6e4ee0cb140ba2fd10e43905537b3ff",
-    "dd9c1a322f41e45c79202245a013e6f1d895c2be4335eeb6ae8422debb6fe244",
-    "ecfce1941c40715552211f81dc624cb3449de2bbf09bbce55b15346cc14784ea"
-  ],
+  "dropped_event_url_sha256": [],
   "retired_event_url_sha256": [],
-  "newly_retired_event_url_sha256": [
-    "0698ad6fb8019b5fe0b6f75a52c59c31fb6e38228076ecc262926dd08258337b",
-    "126cab90cf60054d4686544b35d31329c34efa8e77e367eec435dd765ae2ab8c",
-    "32c8b7d7309babcb7ca9cb8b3bd56eef0bd5e399f5a81aea67fedd5beb357f4f",
-    "4954a4f94eeca8e153e8701a5c1ac64d4ee3db9ab1b25e1c53ddd95cc619b8c3",
-    "aab39ae49e0c605fa90ffab3996aa9bc137ca22d635af934d2866add21f8c507",
-    "c4f67b35995df2d19f796f639b5281fd3197d722ddf7eb8d5d56149a4730872a",
-    "ce92153cbf35f22301161f63cdd88f73f6e4ee0cb140ba2fd10e43905537b3ff",
-    "dd9c1a322f41e45c79202245a013e6f1d895c2be4335eeb6ae8422debb6fe244",
-    "ecfce1941c40715552211f81dc624cb3449de2bbf09bbce55b15346cc14784ea"
-  ],
+  "newly_retired_event_url_sha256": [],
   "playlist_entries": 20212,
   "playlist": "playlists/PremiumTV.m3u",
-  "applied": true,
-  "derived": [
-    {
-      "file": "playlists/countries/USA.m3u",
-      "removed": 9,
-      "entries": 4326
-    },
-    {
-      "file": "playlists/live/USA.m3u",
-      "removed": 9,
-      "entries": 4326
-    }
-  ]
+  "applied": false,
+  "derived": []
 }

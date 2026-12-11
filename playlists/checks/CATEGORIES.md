@@ -1,26 +1,26 @@
 # Category and guide audit
 
-- **Rebuilt:** 2026-12-10 22:31 UTC (2026-12-10 05:31 PM EST)
+- **Rebuilt:** 2026-12-11 23:21 UTC (2026-12-11 06:21 PM EST)
 - **Channels in the main playlist:** 20212
 - **Channels in the category files:** 20154 (groups smaller than 3 stay in the main playlist only)
-- **With guide data:** 5771 (28.6%)
+- **With guide data:** 5764 (28.6%)
 - **Categories:** 144 groups (58 backup groups)
 
 ## Published category order
 
 | # | Category | Channels | With guide |
 |---|---|---:|---:|
-| 1 | Sports | 786 | 285 |
+| 1 | Sports | 786 | 284 |
 | 2 | Sports Backups | 309 | 189 |
 | 3 | Lifestyle | 670 | 220 |
 | 4 | Lifestyle Backups | 267 | 172 |
-| 5 | Fox Channels | 105 | 15 |
+| 5 | Fox Channels | 105 | 13 |
 | 6 | Fox Channels Backups | 22 | 22 |
 | 7 | CBS | 75 | 19 |
 | 8 | CBS Backups | 38 | 38 |
 | 9 | NBC | 127 | 40 |
 | 10 | NBC Backups | 32 | 26 |
-| 11 | NBC Sports Channels | 8 | 6 |
+| 11 | NBC Sports Channels | 8 | 7 |
 | 12 | NBC Sports Channels Backups | 4 | 4 |
 | 13 | Cartoons | 233 | 49 |
 | 14 | Cartoons Backups | 73 | 36 |
@@ -28,19 +28,19 @@
 | 16 | PBS Backups | 25 | 21 |
 | 17 | Game Shows | 43 | 15 |
 | 18 | Game Shows Backups | 48 | 38 |
-| 19 | International | 3316 | 462 |
+| 19 | International | 3316 | 461 |
 | 20 | International Backups | 415 | 161 |
-| 21 | News | 1174 | 286 |
+| 21 | News | 1174 | 285 |
 | 22 | News Backups | 440 | 255 |
 | 23 | Music | 1077 | 212 |
 | 24 | Music Backups | 270 | 148 |
-| 25 | Movies | 1029 | 274 |
-| 26 | Movies Backups | 348 | 219 |
+| 25 | Movies | 1029 | 273 |
+| 26 | Movies Backups | 348 | 218 |
 | 27 | Entertainment | 847 | 207 |
 | 28 | Entertainment Backups | 335 | 174 |
-| 29 | Religious | 677 | 80 |
+| 29 | Religious | 677 | 81 |
 | 30 | Religious Backups | 105 | 32 |
-| 31 | United States | 667 | 303 |
+| 31 | United States | 667 | 301 |
 | 32 | United States Backups | 182 | 135 |
 | 33 | Europe | 434 | 73 |
 | 34 | Europe Backups | 10 | 3 |
@@ -95,7 +95,7 @@
 | 83 | Africa | 26 | 0 |
 | 84 | CREATORS | 17 | 1 |
 | 85 | CREATORS Backups | 3 | 1 |
-| 86 | C. Valenciana | 16 | 0 |
+| 86 | C. Valenciana | 16 | 1 |
 | 87 | Cataluña | 16 | 0 |
 | 88 | Fast Tubi | 16 | 16 |
 | 89 | Fast Tubi Backups | 3 | 3 |
@@ -152,7 +152,7 @@
 | 140 | HISTORY + DOCS Backups | 5 | 3 |
 | 141 | Sci-Fi Backups | 4 | 4 |
 | 142 | Westerns Backups | 4 | 4 |
-| 143 | Other | 468 | 10 |
+| 143 | Other | 468 | 9 |
 | 144 | Other Backups | 73 | 0 |
 
 ## Files rewritten
