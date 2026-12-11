@@ -268,7 +268,10 @@ function createWindow() {
     minWidth: 940,
     minHeight: 600,
     title: 'PremiumTV',
-    backgroundColor: '#141417',
+    // The main process cannot read CSS: keep this in step with the shared
+    // palette's --pt-bg (design/tokens.css) so the window never flashes a
+    // stale color while the renderer paints.
+    backgroundColor: '#141619',
     titleBarStyle: 'hiddenInset',
     trafficLightPosition: { x: 16, y: 18 },
     show: false,
@@ -359,6 +362,9 @@ ipcMain.handle('ptv:app-info', async () => {
     chromium: process.versions.chrome,
     node: process.versions.node,
     platform: `${os.type()} ${os.release()}`,
+    // The raw Electron platform id ("darwin"/"linux"/"win32") — the renderer
+    // styles its chrome per platform (e.g. the traffic-light drag room).
+    platformId: process.platform,
     arch: process.arch,
     userData: app.getPath('userData'),
     bundleDir: paths().bundleDir,

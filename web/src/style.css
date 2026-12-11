@@ -1,18 +1,21 @@
-/* PremiumTV Web. System fonts, small dependencies, touch-first controls. */
+/* PremiumTV Web. System fonts, small dependencies, touch-first controls.
+   Colors come from design/tokens.css (linked before this sheet); the legacy
+   names below alias the shared --pt-* tokens so one palette drives both
+   frontends. See design/DESIGN.md. */
 :root {
   color-scheme: dark;
-  --bg: #141619;
-  --surface: #1c1f23;
-  --raised: #24282d;
-  --line: #32363c;
-  --text: #f4f2ed;
-  --muted: #a4a8af;
-  --gold: #edc66d;
-  --gold-soft: #332d21;
-  --green: #8bd4ad;
-  --red: #f49b94;
-  --nav: 224px;
-  --font: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --bg: var(--pt-bg);
+  --surface: var(--pt-surface);
+  --raised: var(--pt-surface-raised);
+  --line: var(--pt-border);
+  --text: var(--pt-text);
+  --muted: var(--pt-text-muted);
+  --gold: var(--pt-gold);
+  --gold-soft: var(--pt-gold-soft);
+  --green: var(--pt-ok);
+  --red: var(--pt-offline);
+  --nav: 224px; /* layout width, not palette — stays local */
+  --font: var(--pt-font);
 }
 * {
   box-sizing: border-box;
@@ -167,7 +170,7 @@ img {
   justify-content: space-between;
   padding: 0 30px 0 24px;
   border-bottom: 1px solid var(--line);
-  background: #141619;
+  background: var(--bg);
   position: sticky;
   top: 0;
   z-index: 30;
@@ -234,7 +237,7 @@ img {
   padding: 28px 15px 20px;
   display: flex;
   flex-direction: column;
-  background: #17191c;
+  background: var(--pt-nav);
 }
 .nav-primary {
   display: flex;
@@ -271,7 +274,7 @@ img {
   padding-top: 26px;
 }
 .personal-nav .eyebrow {
-  color: #858a92;
+  color: var(--pt-text-dim);
   font-size: 9px;
   padding-left: 15px;
 }
@@ -313,7 +316,7 @@ img {
   display: block;
   margin: 6px 0 0 14px;
   font-size: 10px;
-  color: #858a92;
+  color: var(--pt-text-dim);
 }
 .status-dot {
   display: inline-block;
@@ -492,7 +495,7 @@ main {
   cursor: pointer;
 }
 .local-station:hover {
-  border-color: #75623c;
+  border-color: var(--gold);
   color: var(--gold);
 }
 .local-station .muted {
@@ -515,8 +518,8 @@ main {
   overflow: hidden;
 }
 .category-card:hover {
-  border-color: #75623c;
-  background: #24251f;
+  border-color: var(--gold);
+  background: var(--raised);
 }
 .category-art {
   width: 46px;
@@ -587,7 +590,8 @@ main {
   min-width: 0;
 }
 .channel-card:hover {
-  border-color: #75623c;
+  border-color: var(--gold);
+  background: var(--raised);
 }
 .channel-open {
   display: block;
@@ -692,7 +696,7 @@ main {
 }
 .button:hover {
   border-color: var(--gold);
-  background: #30312b;
+  background: var(--raised);
 }
 .button.primary {
   background: var(--gold);
@@ -700,7 +704,7 @@ main {
   border-color: var(--gold);
 }
 .button.primary:hover {
-  background: #f6d68e;
+  background: color-mix(in srgb, var(--pt-gold) 85%, var(--pt-paper));
 }
 .button.quiet {
   background: transparent;
@@ -832,7 +836,7 @@ main {
 }
 .live-clock-dot.live {
   background: var(--gold);
-  box-shadow: 0 0 0 3px #edc66d29;
+  box-shadow: 0 0 0 3px var(--pt-gold-glow);
 }
 .live-clock-time {
   font-size: 15px;
@@ -916,10 +920,10 @@ main {
   background: var(--muted);
 }
 .event-status.upcoming {
-  color: var(--gold);
+  color: var(--pt-blue);
 }
 .event-status.upcoming:before {
-  background: var(--gold);
+  background: var(--pt-blue);
 }
 .event-teams {
   display: flex;
@@ -1535,7 +1539,7 @@ details.panel[open] summary {
   font-size: 9px;
   font-weight: 650;
   letter-spacing: 0.8px;
-  color: var(--red);
+  color: var(--pt-live);
   background: none;
   padding: 9px 5px;
   white-space: nowrap;

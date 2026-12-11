@@ -3301,6 +3301,12 @@
   async function boot() {
     setSplashProgress(18, 'Starting PremiumTV…');
     appInfo = await api.getAppInfo();
+    // Non-macOS windows keep the native title bar, so the sidebar header
+    // does not need traffic-light room; the class lets app.css give that
+    // space back (see #sidebar-drag).
+    if (appInfo && appInfo.platformId && appInfo.platformId !== 'darwin') {
+      document.documentElement.classList.add(`platform-${appInfo.platformId}`);
+    }
     setSplashProgress(46, 'Reading your channel library…');
     updateState = appInfo.updates || null;
     renderUpdateNotice();

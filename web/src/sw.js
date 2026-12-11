@@ -6,6 +6,7 @@ const CACHE = "premiumtv-web-" + BUILD;
 const CORE = [
   "./",
   "index.html",
+  "tokens.css",
   "style.css",
   "app.js",
   "player.js",

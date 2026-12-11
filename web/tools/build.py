@@ -64,6 +64,9 @@ def build(out: Path, scope: str = "usa") -> dict:
         if out.exists():
             shutil.rmtree(out)
         shutil.copytree(WEB / "src", out)
+        # The one palette (design/tokens.css) travels with the build; index.html
+        # links it ahead of style.css.
+        shutil.copyfile(ROOT / "design" / "tokens.css", out / "tokens.css")
         for name in SHARED:
             target = out / "shared" / name
             target.parent.mkdir(parents=True, exist_ok=True)

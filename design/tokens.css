@@ -1,0 +1,65 @@
+/* PremiumTV design tokens — the one palette both frontends share.
+ *
+ * Source of truth: design/tokens.css. The web player copies it into its build
+ * (web/tools/build.py) and the desktop renderer copies it next to app.css
+ * (macos/app/tools/copy_assets.js); neither app may hardcode a color that
+ * lives here. Rules of the road are in design/DESIGN.md.
+ *
+ * Dark ships first. A light block lands with the theme work (B7) under
+ * :root[data-theme="light"]; until then nothing sets data-theme.
+ */
+:root {
+  color-scheme: dark;
+
+  /* Surfaces, darkest to lightest. */
+  --pt-bg: #141619;
+  --pt-nav: #17191c;
+  --pt-surface: #1c1f23;
+  --pt-surface-raised: #24282d;
+  --pt-border: #32363c;
+
+  /* Text. */
+  --pt-text: #f4f2ed;
+  --pt-text-muted: #a4a8af;
+  --pt-text-dim: #858a92;
+
+  /* Brand and accents. */
+  --pt-gold: #edc66d;
+  --pt-gold-deep: #a97b16;
+  --pt-gold-soft: #332d21;
+  --pt-gold-glow: rgba(237, 198, 109, 0.16);
+  --pt-paper: #f7efdc;
+  --pt-blue: #4f8cff;
+
+  /* Status. One red for on-air, one for dead/error — never a new shade. */
+  --pt-live: #e2483c;
+  --pt-ok: #8bd4ad;
+  --pt-offline: #f49b94;
+
+  /* Radii. */
+  --pt-radius-sm: 6px;
+  --pt-radius-md: 10px;
+  --pt-radius-lg: 14px;
+
+  /* Spacing scale, 4px base. */
+  --pt-space-1: 4px;
+  --pt-space-2: 8px;
+  --pt-space-3: 12px;
+  --pt-space-4: 16px;
+  --pt-space-5: 24px;
+  --pt-space-6: 32px;
+
+  /* Elevation. */
+  --pt-shadow-1: 0 1px 2px rgb(0 0 0 / 35%);
+  --pt-shadow-2: 0 10px 30px rgb(0 0 0 / 33%);
+  --pt-shadow-3: 0 30px 100px rgb(0 0 0 / 50%);
+
+  /* Type: one stack, one scale. Sizes are applied where type is set, not
+     globally, so existing layouts keep their rhythm. */
+  --pt-font: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --pt-text-xs: 11px;
+  --pt-text-sm: 12px;
+  --pt-text-md: 14px;
+  --pt-text-lg: 17px;
+  --pt-text-xl: 22px;
+}

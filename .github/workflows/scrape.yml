@@ -270,6 +270,16 @@ jobs:
           fi
           exit "$code"
 
+      - name: Write the run status snapshot
+        # Small stable health document (status.json) for the README badges:
+        # per-source outcome, channel and backup counts, verify pass rate.
+        # continue-on-error keeps a diagnostics bug from blocking the publish
+        # steps below; the final gate still reports it.
+        if: always() && steps.scraper.outcome != 'skipped'
+        id: status
+        continue-on-error: true
+        run: python scripts/write_status.py
+
       - name: Refresh the channel health report
         if: always() && steps.scraper.outcome != 'skipped'
         id: health
@@ -352,6 +362,7 @@ jobs:
           steps.live_schedule.outcome == 'failure' ||
           steps.live_reliability.outcome == 'failure' ||
           steps.verify.outcome != 'success' ||
+          steps.status.outcome == 'failure' ||
           steps.health.outcome == 'failure'
         run: |
           echo "One or more required scrape, rebuild, guide, shelf, schedule, health, or verification stages failed."

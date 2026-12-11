@@ -21,6 +21,12 @@ const ASSETS = [
   { from: 'mpegts.js/dist/mpegts.js', to: 'mpegts.js', minBytes: 100 * 1024 },
 ];
 
+// The one palette (design/tokens.css) is copied beside app.css so the
+// renderer links the same file the web player builds with. Derived like the
+// vendor libraries: gitignored, refreshed by "npm run assets".
+const TOKENS_SOURCE = path.join(appRoot, '..', '..', 'design', 'tokens.css');
+const TOKENS_TARGET = path.join(appRoot, 'src', 'renderer', 'tokens.css');
+
 function main() {
   fs.mkdirSync(vendorDir, { recursive: true });
   for (const asset of ASSETS) {
@@ -38,6 +44,12 @@ function main() {
     }
     console.log(`vendored ${asset.to} (${Math.round(size / 1024)} KB)`);
   }
+  if (!fs.existsSync(TOKENS_SOURCE)) {
+    console.error(`MISSING ASSET: ${TOKENS_SOURCE}`);
+    return 2;
+  }
+  fs.copyFileSync(TOKENS_SOURCE, TOKENS_TARGET);
+  console.log('vendored tokens.css');
   return 0;
 }
 

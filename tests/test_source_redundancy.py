@@ -95,7 +95,7 @@ class MirrorFetchTests(unittest.TestCase):
         }
         calls = []
 
-        def fake_get(url, headers=None, timeout=30, retries=2):
+        def fake_get(url, headers=None, timeout=30, retries=2, label=None):
             calls.append(url)
             if url.startswith("https://primary"):
                 raise RuntimeError("primary is down")
@@ -118,7 +118,7 @@ class MirrorFetchTests(unittest.TestCase):
         }
         calls = []
 
-        def fake_get(url, headers=None, timeout=30, retries=2):
+        def fake_get(url, headers=None, timeout=30, retries=2, label=None):
             calls.append(url)
             if "api.github.com" in url:
                 return "#EXTM3U\n#EXTINF:-1,From the API\nhttps://stream.test/1.m3u8\n"

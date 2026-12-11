@@ -10,6 +10,11 @@ This GitHub file is the short index. The detailed Doc and the append-only [`play
 > [Atom feed](https://cgyegcvcecvoc.github.io/PremiumTV/data/feed.xml) show it.
 > If the site does not show a change, the generator was not re-run.
 
+## 2026-12-10 — The last one-channel categories after the scrape
+
+- **Five one-channel categories are folded.** The 3:07 AM scrape left `playlists/PremiumTV.m3u` with a rail row each for Adelaide, Adelaide Backups, Brisbane, Oceania and R. de Murcia Backups, which `tests/test_release_1137.py` caught. `SINGLETON_FOLDS` now files the two Australian city labels on Australia, Oceania on International and R. de Murcia on Europe, so its lone spare follows to Europe Backups; `tests/test_categorize.py` covers all four moves. The published playlists and the category shelf were rebuilt: 19,827 channels in 169 groups (174 before), with no URL lost.
+- **The relay and the site follow the published feeds.** `relay/relay.json` and `relay/README.md` now state the 4,277 unique feeds in `playlists/live/USA.m3u` (the plain-`http://` count moved 775 → 783), the site lineup drops the three retired shelves (106 → 103 categories), and the Categories rebuild checklist in `AGENTS.md` now ends with `build_site_data.py` and its `--check`, so a rebuild cannot leave the site stale again.
+
 ## 2026-12-08 — Version 1.1.38: Steadier shelves
 
 - **A country playlist can no longer spend a rail row on one channel.** 1.1.37 folded one-channel categories in the merged playlist, but `playlists/countries/USA.m3u` and the live USA feed only carry one country's channels, so a label with two channels library-wide could still arrive with a single member there — 16 such groups were published. `scraper.write_country_playlists()` now runs `categorize.fold_singleton_groups()` on each country's channels before sorting, and the fold table gained `Drama → Movies` for the one label it did not yet cover. Both USA files were repaired in place with no channel lost (4,473 and 4,472 entries).

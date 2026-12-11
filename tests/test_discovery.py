@@ -316,7 +316,7 @@ class DiscoveryTest(unittest.TestCase):
                     ]}
                 raise AssertionError(f"unexpected URL: {url}")
 
-            def fake_http_get(url, headers=None, timeout=30, retries=2):
+            def fake_http_get(url, headers=None, timeout=30, retries=2, label=None):
                 if url == "https://raw.githubusercontent.com/test/seeded/main/tv-playlist.m3u":
                     return working_playlist(self.base, 30)
                 raise AssertionError(f"unexpected URL: {url}")
