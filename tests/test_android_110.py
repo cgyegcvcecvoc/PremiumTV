@@ -145,7 +145,10 @@ class PointerOutlineTests(unittest.TestCase):
 
     def test_the_mac_pointer_ring_matches(self):
         css = text(MAC_RENDERER / "app.css")
-        self.assertIn("outline: 3px solid #ffb020", css)
+        # The desktop ring is now the web player's shared token ring
+        # (cross-sheet parity is pinned in test_focus_rings.py); the old
+        # amber literal #ffb020 is gone from the renderer sheet.
+        self.assertIn("outline: 2px solid var(--gold)", css)
         self.assertIn("#player.mini .player-stage:focus-visible", css)
 
 
