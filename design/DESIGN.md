@@ -78,11 +78,13 @@ no bespoke reds, golds or greys in either sheet:
 ## Theme
 
 Dark is the shipped theme; every value above is the dark set. The light set
-arrives as a complete override under `:root[data-theme="light"]` in
+ships as a complete override under `:root[data-theme="light"]` in
 `design/tokens.css` — same names, different values — so enabling light theme
-is a matter of setting the attribute, not rewriting components. Until that
-block exists, do not add `prefers-color-scheme` rules in component sheets;
-colors belong to the token file or they belong nowhere.
+is a matter of setting the attribute, not rewriting components. Nothing sets
+the attribute yet (component sheets still carry some pre-token literals, so
+full light QA lands with the toggle), and component sheets must not add
+`prefers-color-scheme` rules; colors belong to the token file or they belong
+nowhere.
 
 ## Checklist for reviewers
 
