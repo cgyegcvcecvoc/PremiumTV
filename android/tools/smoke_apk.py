@@ -625,6 +625,12 @@ def channel_card_marker(texts, nodes):
     return next((text for text in texts if text.startswith(CARD_HINT)), None)
 
 
+def stream_dead(texts):
+    """The player's error card: no feed left, so nothing under it is on trial."""
+    return any("This stream is not playing" in text
+               or "servers for this channel were tried" in text for text in texts)
+
+
 def reach_transport_row():
     """Puts the remote's focus on the row's Play/Pause, proved by pausing.
 
@@ -638,18 +644,36 @@ def reach_transport_row():
     are the two ways out of the picture, LEFT clamps at the row's first control
     - Play/Pause on a live channel - and OK there pauses the stream. The label
     is the evidence: a press that changes nothing has not reached the row.
+
+    A live feed can die while the probe holds it paused. That is not the app
+    failing to resume: the player pins its error card, whose "Back to channels"
+    then takes the next OK, so the gate reports 'dead' and judges no card.
     """
-    pauses = lambda texts, nodes: "▶ Play" in texts or None  # noqa: E731
-    resumes = lambda texts, nodes: "❚❚ Pause" in texts or None  # noqa: E731
+    def pauses(texts, nodes):
+        if stream_dead(texts):
+            return "dead"
+        return "paused" if "▶ Play" in texts else None
+
+    def resuming(texts, nodes):
+        if stream_dead(texts):
+            return "dead"
+        return "resumed" if "❚❚ Pause" in texts else None
+
     for direction in ("KEYCODE_DPAD_UP", "KEYCODE_DPAD_DOWN"):
         key(direction)
         key("KEYCODE_DPAD_LEFT", 4)
         key("KEYCODE_DPAD_CENTER")
-        if not poll_ui(pauses, 8, "the transport row"):
+        outcome = poll_ui(pauses, 8, "the transport row")
+        if not outcome:
             continue
+        if outcome == "dead":
+            return "dead"
         progress(f"remote focus reached Play/Pause via {direction}")
         key("KEYCODE_DPAD_CENTER")  # resume; the walk continues from Pause
-        if not poll_ui(resumes, 8, "play resuming"):
+        outcome = poll_ui(resuming, 8, "play resuming")
+        if outcome == "dead":
+            return "dead"
+        if not outcome:
             diagnose("the stream did not resume after the focus probe")
             raise RuntimeError("the stream did not resume after the focus probe")
         return True
@@ -758,12 +782,10 @@ def exercise_channel_card(context):
     in place, so a card recalled late vanished at once. This presses the keys a
     viewer presses and watches the card through both.
     """
-    def dead(texts):
-        # A stream that ran out of feeds pins the card to its error card on
-        # purpose: there is no ten-second clock to judge, so a feed dying in
-        # the middle of this check means the clock was never on trial.
-        return any("This stream is not playing" in text
-                   or "servers for this channel were tried" in text for text in texts)
+    # A stream that ran out of feeds pins the card to its error card on
+    # purpose: there is no ten-second clock to judge, so a feed dying in the
+    # middle of this check means the clock was never on trial.
+    dead = stream_dead
 
     def skip(reason):
         progress(f"channel card check skipped ({context}): {reason}")
@@ -790,7 +812,11 @@ def exercise_channel_card(context):
         raise RuntimeError("the channel card never hid on its own")
     progress(f"channel card hid on its own ({context})")
 
-    if not reach_transport_row():
+    row = reach_transport_row()
+    if row == "dead":
+        skip("the stream died while the remote held it paused")
+        return
+    if not row:
         diagnose(f"the remote's UP/DOWN walk never reached the transport row, so "
                  f"'{CARD_BUTTON}' could not be focused ({context}). "
                  f"Texts: {sorted(set(texts))[:40]}")

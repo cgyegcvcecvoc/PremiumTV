@@ -205,6 +205,17 @@ class ChannelCardGateTests(unittest.TestCase):
         self.assertTrue(any("stream failed" in line for line in self.progress),
                         self.progress)
 
+    def test_a_feed_that_dies_while_paused_skips_the_card_instead_of_failing(self):
+        # The probe's pause outlived the feed: the error card is up and its
+        # "Back to channels" would take the resume OK, so the walk stops there.
+        with mock.patch.object(self.gate, "reach_transport_row", return_value="dead"):
+            with self.device(WITH_CARD):
+                self.gate.exercise_channel_card("channel 'ACC'")
+        self.assertEqual(self.presses, [])
+        self.assertEqual(self.diagnosed, [])
+        self.assertTrue(any("stream died while the remote held it paused" in line
+                            for line in self.progress), self.progress)
+
     def test_a_feed_that_dies_before_the_ok_never_presses_it(self):
         died = PLAYING + [node("This stream is not playing")]
         with self.device(PLAYING, died):
@@ -235,6 +246,36 @@ class TransportWalkTests(unittest.TestCase):
         self.assertEqual(presses[:6], ["KEYCODE_DPAD_UP"] +
                          ["KEYCODE_DPAD_LEFT"] * 4 + ["KEYCODE_DPAD_CENTER"])
         self.assertEqual(polls, ["the transport row", "play resuming"])
+
+    def test_the_walk_stops_when_the_feed_dies_behind_the_pause(self):
+        gate = load_gate()
+        presses: list[str] = []
+
+        def poll(check, seconds, label=""):
+            texts = ["▶ Play", "This stream is not playing"]
+            return check(texts, [node(text) for text in texts])
+
+        with mock.patch.object(gate, "key",
+                               side_effect=lambda code, times=1: presses.extend([code] * times)), \
+                mock.patch.object(gate, "progress"), \
+                mock.patch.object(gate, "poll_ui", side_effect=poll):
+            self.assertEqual(gate.reach_transport_row(), "dead")
+        # The pause proved the focus; the resume OK never went out, because it
+        # would have pressed the error card's own button instead.
+        self.assertEqual(presses, ["KEYCODE_DPAD_UP"] +
+                         ["KEYCODE_DPAD_LEFT"] * 4 + ["KEYCODE_DPAD_CENTER"])
+
+    def test_the_walk_reports_a_feed_that_dies_on_the_resume(self):
+        gate = load_gate()
+
+        def poll(check, seconds, label=""):
+            texts = ["▶ Play"] if label == "the transport row" else ["This stream is not playing"]
+            return check(texts, [node(text) for text in texts])
+
+        with mock.patch.object(gate, "key"), \
+                mock.patch.object(gate, "progress"), \
+                mock.patch.object(gate, "poll_ui", side_effect=poll):
+            self.assertEqual(gate.reach_transport_row(), "dead")
 
     def test_the_walk_fails_when_neither_direction_reaches_the_row(self):
         gate = load_gate()
