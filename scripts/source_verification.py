@@ -58,9 +58,6 @@ import argparse
 import datetime as dt
 import json
 import sys
-import urllib.error
-import urllib.parse
-import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -77,18 +74,14 @@ MIN_ENTRIES = 10
 # statuses must end a streak rather than count as a 0% run.
 UNPROBED_STATUSES = frozenset({"not_configured", "missing", "disabled"})
 
-# Pluto's public lineup API, and the device query a stitcher URL needs.
-PLUTO_CHANNELS_URL = "https://api.pluto.tv/v2/channels"
-PLUTO_DEVICE = {
-    "deviceModel": "web",
-    "deviceMake": "chrome",
-    "deviceVersion": "126.0.0",
-    "deviceType": "web",
-    "appName": "web",
-    "appVersion": "8.0.0",
-}
-BROWSER_UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
-              "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36")
+# The Pluto importer owns the lineup URL, the device query and the URL rewrite.
+# They are re-exported here so ``probe-pluto`` and the tests keep one entry
+# point, and so the scraper and this tool can never disagree about the shape.
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from pluto import (  # noqa: E402  (local module: one URL shape for scraper and probe)
+    PLUTO_CHANNELS_URL, PLUTO_DEVICE, pluto_stream_url,
+)
+import pluto as pluto_source  # noqa: E402
 
 
 # --------------------------------------------------------------------------- #
@@ -336,64 +329,13 @@ def load_json(path: Path) -> dict:
 # --------------------------------------------------------------------------- #
 # pluto-us diagnosis
 # --------------------------------------------------------------------------- #
-def pluto_stream_url(stitcher_url: str, device: dict | None = None) -> str:
-    """A Pluto stitcher URL with the device parameters the service requires.
-
-    The lineup API returns the URL without them; the stitcher answers
-    ``400 empty plutotv-device-model header or deviceModel query param`` until
-    they are present. Any stale player parameters are replaced, and a ``jwt``
-    parameter is dropped: the API URL does not need one.
-    """
-    params = dict(PLUTO_DEVICE if device is None else device)
-    parts = urllib.parse.urlsplit(stitcher_url)
-    query = [
-        (key, value) for key, value in urllib.parse.parse_qsl(parts.query, keep_blank_values=True)
-        if key not in params and key != "jwt"
-    ]
-    query.extend(sorted(params.items()))
-    return urllib.parse.urlunsplit(
-        (parts.scheme, parts.netloc, parts.path, urllib.parse.urlencode(query), parts.fragment)
-    )
-
-
-def _fetch(url: str, timeout: float = 20.0) -> tuple[int, bytes]:
-    request = urllib.request.Request(url, headers={"User-Agent": BROWSER_UA,
-                                                   "Referer": "https://pluto.tv/"})
-    try:
-        with urllib.request.urlopen(request, timeout=timeout) as response:
-            return response.status, response.read()
-    except urllib.error.HTTPError as exc:  # a refusal is evidence, not a crash
-        return exc.code, exc.read()[:400]
-
-
 def probe_pluto(sample: int = 5, timeout: float = 20.0) -> int:
-    """Probe a sample of Pluto's own lineup; print what the service answered."""
-    status, body = _fetch(PLUTO_CHANNELS_URL, timeout)
-    if status != 200:
-        print(f"[sources] {PLUTO_CHANNELS_URL} -> HTTP {status}: {body[:160]!r}")
-        return 1
-    try:
-        channels = json.loads(body)
-    except json.JSONDecodeError:
-        print(f"[sources] {PLUTO_CHANNELS_URL} did not return JSON")
-        return 1
-    urls = []
-    for channel in channels:
-        for entry in (channel.get("stitched") or {}).get("urls") or []:
-            if entry.get("type") == "hls" and entry.get("url"):
-                urls.append((channel.get("name") or "?", pluto_stream_url(entry["url"])))
-                break
-    print(f"[sources] lineup: {len(channels)} channels, {len(urls)} stitcher URLs")
-    failures = 0
-    for name, url in urls[:max(1, sample)]:
-        status, body = _fetch(url, timeout)
-        print(f"[sources] {status} {name}: {url.split('?')[0]}")
-        if status != 200 or not body.startswith(b"#EXTM3U"):
-            failures += 1
-            print(f"[sources]   body: {body[:160]!r}")
-    print(f"[sources] {len(urls[:max(1, sample)]) - failures} of "
-          f"{len(urls[:max(1, sample)])} sampled channels answered 200")
-    return 0 if failures == 0 else 1
+    """Live check of the pluto-us importer; see scripts/pluto.py.
+
+    Kept as a thin delegate so ``probe-pluto`` and ``pluto.py --probe`` cannot
+    drift: one implementation fetches the master, a variant and a segment.
+    """
+    return pluto_source.probe(sample, timeout)
 
 
 # --------------------------------------------------------------------------- #

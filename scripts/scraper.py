@@ -57,12 +57,17 @@ except Exception:  # pragma: no cover - zoneinfo missing on very old Pythons
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import categorize  # noqa: E402  (the one category taxonomy every playlist is published with)
+import pluto  # noqa: E402  (Pluto's lineup API: stitcher URLs built at fetch time)
 import live_event_gate  # noqa: E402  (pre-publish live-event health gate)
 
 DEFAULT_UA = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
     "(KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
 )
+# Source types the fetch loop understands. "pluto" is a JSON lineup turned into
+# channels at fetch time; the other two are playlists. Kept in one place so a
+# new type is a one-line change and the tests can assert the set.
+SOURCE_TYPES = ("m3u", "w3u", "pluto")
 ATTR_RE = re.compile(r'([\w-]+)="([^"]*)"')
 # The merged guide this repository publishes (scripts/epg_build.py). General
 # playlists advertise it before their source guides; each country playlist uses
@@ -3151,7 +3156,7 @@ def main() -> int:
                 continue
 
             source_type = str(src.get("type") or "m3u").lower()
-            if source_type not in ("m3u", "w3u"):
+            if source_type not in SOURCE_TYPES:
                 message = f"Unsupported playlist type '{source_type}'"
                 stat["status"] = "failed"
                 stat["error"] = message
@@ -3190,6 +3195,22 @@ def main() -> int:
                     source_issues.append(f"[{name}] {fallback_note}")
                 if source_type == "w3u":
                     fetched_channels = parse_w3u(runtime_source, text, parse_issues)
+                    epg = []
+                elif source_type == "pluto":
+                    # A JSON lineup, built into the same Channel objects every
+                    # playlist source produces, so the cache write, the shrink
+                    # guard, the group filter and the report need no special
+                    # case. A failed import raises and falls back to the cache
+                    # like any other broken source.
+                    lineup = pluto.parse_lineup(text)
+                    log(f"[{name}] lineup: {lineup['total']} channels listed, "
+                        f"{len(lineup['channels'])} importable"
+                        + (f"; skipped {lineup['skipped']}" if lineup["skipped"] else ""))
+                    fetched_channels = [
+                        Channel(name=item["name"], url=item["url"], source=name,
+                                attrs=dict(item["attrs"]))
+                        for item in lineup["channels"]
+                    ]
                     epg = []
                 else:
                     fetched_channels, epg = parse_m3u(text, name)

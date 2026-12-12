@@ -219,8 +219,7 @@ class SourceTests(unittest.TestCase):
         for name in ("aria-plus", "pluto-us"):
             source = by_name[name]
             # A measured source may later be retired on evidence. It may not
-            # vanish silently: a disabled entry must say why and when (pluto-us
-            # embeds a 24-hour JWT upstream, so 0 of 458 links can verify).
+            # vanish silently: a disabled entry must say why and when.
             if source["enabled"]:
                 self.assertNotIn("disabled_reason", source, name)
             else:
@@ -228,7 +227,12 @@ class SourceTests(unittest.TestCase):
                 self.assertTrue(source.get("disabled_utc"), name)
             self.assertTrue(source["url"].startswith("https://"), name)
             self.assertIsNone(scraper.source_url_problem(source["url"]), name)
-            github = source["github"]
+            github = source.get("github")
+            if not github:
+                # pluto-us is a JSON lineup imported from Pluto's API, so it has
+                # no GitHub file to point at; tests/test_pluto_source.py pins it.
+                self.assertEqual(name, "pluto-us")
+                continue
             self.assertIsNone(scraper.github_repo_problem(github["repo"]), name)
             self.assertNotIn("..", github["path"], name)
             self.assertFalse(github["path"].startswith("/"), name)
