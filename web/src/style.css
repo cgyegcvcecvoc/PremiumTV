@@ -195,7 +195,7 @@ img {
   font-size: 9px;
   letter-spacing: 1.4px;
   color: var(--gold);
-  border: 1px solid color-mix(in srgb, var(--pt-gold) 35%, var(--pt-border));
+  border: 1px solid color-mix(in srgb, var(--pt-gold) 30%, var(--pt-border));
   border-radius: 4px;
   padding: 2px 5px;
   margin-left: 3px;
@@ -545,16 +545,18 @@ main {
   height: 26px;
 }
 .category-card:nth-child(5n + 1) .category-art {
-  background: color-mix(in srgb, var(--pt-gold-soft) 70%, var(--pt-surface-raised));
-  color: color-mix(in srgb, var(--pt-gold) 55%, var(--pt-paper));
+  /* The same 12% wash and 40% ink as the other hues. The gold tile used to
+     be the odd one out (gold-soft wash, gold/paper ink). */
+  background: color-mix(in srgb, var(--pt-gold) 12%, var(--pt-surface-raised));
+  color: color-mix(in srgb, var(--pt-gold) 40%, var(--pt-text));
 }
 .category-card:nth-child(5n + 2) .category-art {
-  background: color-mix(in srgb, var(--pt-blue) 14%, var(--pt-surface-raised));
-  color: color-mix(in srgb, var(--pt-blue) 45%, var(--pt-text));
+  background: color-mix(in srgb, var(--pt-blue) 12%, var(--pt-surface-raised));
+  color: color-mix(in srgb, var(--pt-blue) 40%, var(--pt-text));
 }
 .category-card:nth-child(5n + 3) .category-art {
   background: color-mix(in srgb, var(--pt-live) 12%, var(--pt-surface-raised));
-  color: color-mix(in srgb, var(--pt-live) 35%, var(--pt-text));
+  color: color-mix(in srgb, var(--pt-live) 40%, var(--pt-text));
 }
 .category-card:nth-child(5n + 4) .category-art {
   background: color-mix(in srgb, var(--pt-ok) 12%, var(--pt-surface-raised));
@@ -973,7 +975,7 @@ main {
   border-radius: 12px 12px 18px 18px;
   font-size: 16px;
   font-weight: 750;
-  border: 1px solid color-mix(in srgb, var(--pt-text) 15%, transparent);
+  border: 1px solid color-mix(in srgb, var(--pt-text) 16%, transparent);
 }
 .versus {
   font-size: 10px;
@@ -1592,7 +1594,7 @@ details.panel[open] summary {
 .spinner {
   width: 25px;
   height: 25px;
-  border: 2px solid color-mix(in srgb, var(--pt-gold) 25%, var(--pt-border));
+  border: 2px solid color-mix(in srgb, var(--pt-gold) 30%, var(--pt-border));
   border-top-color: var(--gold);
   border-radius: 50%;
   animation: spin 0.8s linear infinite;
@@ -2237,7 +2239,7 @@ body.player-expanded {
   padding: 1rem 1.2rem;
   border: 1px solid var(--line);
   border-radius: 12px;
-  background: color-mix(in srgb, var(--pt-text) 4%, transparent);
+  background: color-mix(in srgb, var(--pt-text) 6%, transparent);
 }
 .provider-options summary { cursor: pointer; font-weight: 700; }
 .provider-options summary span { float: right; }
