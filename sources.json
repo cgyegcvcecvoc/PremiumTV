@@ -203,7 +203,9 @@
     {
       "name": "pluto-us",
       "type": "m3u",
-      "enabled": true,
+      "enabled": false,
+      "disabled_utc": "2026-12-12T15:00:00Z",
+      "disabled_reason": "0 of 458 links verified for eight consecutive runs. The upstream file embeds a Pluto JWT with a 24-hour life (iat 1796619390, exp 1796705790 in the copy fetched on 2026-12-12) and is regenerated weekly, so every URL answers HTTP 401 'JWT verification fails' for six days out of seven; the probe is not being refused by headers or geography. Re-enable when the publisher stops embedding an expiring token, or replace this source with an importer that builds each channel's stitcher URL from https://api.pluto.tv/v2/channels at fetch time (scripts/source_verification.py pluto_stream_url() already adds the device parameters the stitcher requires; the fetch is not implemented).",
       "url": "https://raw.githubusercontent.com/OwnerPlugins/pluto-tv-m3u/main/pluto-live-US.m3u",
       "github": {
         "repo": "OwnerPlugins/pluto-tv-m3u",

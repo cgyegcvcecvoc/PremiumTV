@@ -81,6 +81,15 @@ code { background: #232a3b; padding: 2px 6px; border-radius: 6px; font-size: .88
 .scraper-status.tone-ok { color: var(--green); }
 .scraper-status.tone-warn { color: var(--gold); }
 .scraper-status.tone-fail { color: var(--red-hot); }
+
+/* Per-source verification: the few sources with the lowest working rate.
+   Counts, not just a percentage, so "0% of 458" and "0% of 3" read apart. */
+.source-verification { list-style: none; margin: 8px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: .8rem; color: var(--muted); }
+.source-verification li { white-space: nowrap; }
+.source-verification .sv-name { color: var(--text); font-weight: 600; }
+.source-verification .sv-rate { font-variant-numeric: tabular-nums; }
+.source-verification li.sv-low .sv-rate { color: var(--gold); }
+.source-verification li.sv-critical .sv-rate { color: var(--red-hot); }
 .hero-art img { width: 100%; border-radius: 18px; border: 1px solid var(--line); box-shadow: var(--shadow); display: block; }
 
 /* ---------- sections ---------- */

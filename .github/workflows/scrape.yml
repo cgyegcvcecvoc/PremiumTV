@@ -379,6 +379,16 @@ jobs:
           python3 scripts/build_local_channels.py --check
           python3 scripts/build_site_data.py --check
 
+      - name: Apply the per-source verification rule
+        # A source that verified under 10% for three consecutive checked runs is
+        # demoted to "enabled": false in playlists/discovery/approved-sources.json,
+        # with the three run ids and rates recorded in the entry. The tool is
+        # idempotent and never touches an entry a human disabled, so running it
+        # on every publish is safe. The per-source rates themselves live in
+        # playlists/status.json (scripts/write_status.py) and the hub strip.
+        if: always() && steps.scraper.outcome != 'skipped' && steps.staleness.outcome == 'success'
+        run: python scripts/source_verification.py apply
+
       - name: Commit playlists and run diagnostics
         if: always() && steps.scraper.outcome != 'skipped' && steps.staleness.outcome == 'success'
         env:
