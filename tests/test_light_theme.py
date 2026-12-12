@@ -6,6 +6,12 @@ set defines, redefined with light values — so enabling the theme is one
 attribute on <html>. This pins that contract: the block exists, is complete,
 flips color-scheme, actually differs where it must, and no component sheet
 grows a prefers-color-scheme rule of its own.
+
+B7c. The toggle now exists in both frontends and the pre-token literals are
+gone. The guard at the bottom of this file is the one that keeps them gone: a
+hex value, rgb(), rgba(), hsl() or hsla() anywhere in a component sheet fails
+the suite, because that colour would stay dark on a light page. Only
+design/tokens.css may hold a colour.
 """
 
 import re
@@ -16,6 +22,37 @@ TOKENS = Path("design/tokens.css").read_text()
 DESIGN = Path("design/DESIGN.md").read_text()
 WEB = Path("web/src/style.css").read_text()
 RENDERER = Path("macos/app/src/renderer/app.css").read_text()
+WEB_HTML = Path("web/src/index.html").read_text()
+RENDERER_HTML = Path("macos/app/src/renderer/index.html").read_text()
+WEB_JS = Path("web/src/app.js").read_text()
+RENDERER_JS = Path("macos/app/src/renderer/app.js").read_text()
+
+# Anything that hard-codes a colour: #rgb/#rrggbb/#rrggbbaa, rgb(), rgba(),
+# hsl(), hsla(). Keywords such as transparent, currentColor and inherit are
+# not literals and stay allowed; color-mix() of two tokens is the sanctioned
+# way to derive a shade.
+COLOUR_LITERAL = re.compile(r"#[0-9a-fA-F]{3,8}\b|\b(?:rgba?|hsla?)\s*\(", re.IGNORECASE)
+
+
+def colour_literals(sheet: str) -> list[str]:
+    """Lines that carry a colour literal inside a declaration block.
+
+    Selectors are skipped by tracking brace depth: a rule's selector is at
+depth 0, its declarations are inside the block. Comments are removed first so
+a comment that mentions a hex value cannot trip the guard.
+    """
+    body = re.sub(r"/\*.*?\*/", "", sheet, flags=re.S)
+    offenders: list[str] = []
+    depth = 0
+    for line in body.splitlines():
+        opened, closed = line.count("{"), line.count("}")
+        value = line.split("{", 1)[1] if "{" in line else line
+        if depth > 0 or opened:
+            value = re.sub(r"url\([^)]*\)", "", value)
+            if COLOUR_LITERAL.search(value):
+                offenders.append(line.strip())
+        depth += opened - closed
+    return offenders
 
 
 def custom_properties(block: str) -> dict:
@@ -86,6 +123,109 @@ class LightThemeTests(unittest.TestCase):
 
     def test_design_md_documents_the_block(self):
         self.assertIn(':root[data-theme="light"]', DESIGN)
+
+    def test_the_video_stage_stays_dark_in_both_themes(self):
+        # A white letterbox is not a light theme. The one token that keeps its
+        # value in both blocks is documented as deliberate.
+        dark = custom_properties(block_after(":root {"))
+        light = custom_properties(block_after(':root[data-theme="light"]'))
+        self.assertIn("--pt-media-bg", dark)
+        self.assertEqual(dark["--pt-media-bg"].strip(), light["--pt-media-bg"].strip())
+        self.assertIn("--pt-media-bg", DESIGN)
+
+
+class NoColourLiteralsTest(unittest.TestCase):
+    """B7c: the guard that keeps a light theme possible.
+
+    Every colour a component sheet needs must come from design/tokens.css,
+    either directly (var(--pt-...)) or as a color-mix() of two tokens. A literal
+    here is a colour the light block cannot reach.
+    """
+
+    def test_component_sheets_have_no_colour_literals(self):
+        for name, sheet in {"web/src/style.css": WEB,
+                            "macos/app/src/renderer/app.css": RENDERER}.items():
+            with self.subTest(sheet=name):
+                self.assertEqual(
+                    [], colour_literals(sheet),
+                    f"{name} hard-codes colours; use var(--pt-...) or a color-mix() "
+                    "of two tokens (design/DESIGN.md rule 1)",
+                )
+
+    def test_every_token_a_sheet_references_exists(self):
+        # color-mix() makes typos easy: a mistyped --pt- name silently falls
+        # back to nothing and paints a transparent hole.
+        defined = set(custom_properties(block_after(":root {")))
+        for name, sheet in {"web": WEB, "renderer": RENDERER}.items():
+            used = set(re.findall(r"var\((--pt-[a-z0-9-]+)", sheet))
+            with self.subTest(sheet=name):
+                self.assertEqual([], sorted(used - defined),
+                                 f"{name} uses tokens the palette does not define")
+
+    def test_css_comments_are_well_formed(self):
+        # A mechanical colour sweep once turned "/*" into "/ *", which makes
+        # the following block invalid CSS. Cheap to pin, expensive to miss.
+        for name, css in {"tokens": TOKENS, "web": WEB, "renderer": RENDERER}.items():
+            with self.subTest(sheet=name):
+                self.assertEqual(css.count("/*"), css.count("*/"),
+                                 f"{name} has an unterminated CSS comment")
+                self.assertIsNone(re.search(r"^\s*/ \*", css, re.M),
+                                  f"{name} has a broken CSS comment opener")
+
+    def test_only_the_token_file_holds_the_palette(self):
+        # Sanity check on the guard: the token file itself is where literals
+        # belong, and both themes have to be in it.
+        self.assertTrue(colour_literals(TOKENS))
+
+    def test_the_guard_catches_a_regression(self):
+        # The guard must fail for the shape it exists to catch, not just pass
+        # on today's clean files.
+        for snippet in (".a { color: #123456; }",
+                        ".a {\n  background: rgba(1, 2, 3, 0.4);\n}",
+                        ".a { border-color: hsl(20 30% 40%); }"):
+            with self.subTest(snippet=snippet):
+                self.assertTrue(colour_literals(snippet))
+        # And it must not trip on tokens, mixes, keywords or a selector that
+        # looks like a hex value.
+        for snippet in (".a { color: var(--pt-text); }",
+                        ".a { background: color-mix(in srgb, var(--pt-gold) 40%, transparent); }",
+                        ".a { background: transparent; border-color: currentColor; }",
+                        "#fade { color: var(--pt-text); }"):
+            with self.subTest(snippet=snippet):
+                self.assertEqual([], colour_literals(snippet))
+
+
+class ThemeToggleTest(unittest.TestCase):
+    """The decision DESIGN.md records: an explicit setting, OS default first."""
+
+    def test_both_frontends_offer_a_toggle(self):
+        for name, html in {"web": WEB_HTML, "renderer": RENDERER_HTML}.items():
+            with self.subTest(frontend=name):
+                self.assertIn('id="theme-toggle"', html)
+                self.assertIn('aria-pressed="false"', html)
+
+    def test_the_attribute_is_set_from_the_app_root_not_a_stylesheet(self):
+        for name, script in {"web": WEB_JS, "renderer": RENDERER_JS}.items():
+            with self.subTest(frontend=name):
+                self.assertIn("document.documentElement", script)
+                self.assertIn("dataset.theme", script)
+                self.assertIn("premiumtv.theme", script)          # remembered choice
+                self.assertIn("prefers-color-scheme", script)     # first-visit default
+                self.assertIn("matchMedia", script)
+        for name, sheet in {"web": WEB, "renderer": RENDERER}.items():
+            with self.subTest(sheet=name):
+                self.assertNotIn("data-theme", sheet)
+
+    def test_the_choice_is_persisted_and_the_os_is_only_the_default(self):
+        for name, script in {"web": WEB_JS, "renderer": RENDERER_JS}.items():
+            with self.subTest(frontend=name):
+                self.assertIn("localStorage.getItem", script)
+                self.assertIn("localStorage.setItem", script)
+
+    def test_design_md_records_the_decision(self):
+        self.assertIn("explicit in-app setting", DESIGN)
+        self.assertIn("premiumtv.theme", DESIGN)
+        self.assertIn("prefers-color-scheme", DESIGN)
 
 
 if __name__ == "__main__":

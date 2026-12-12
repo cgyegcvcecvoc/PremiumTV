@@ -5,8 +5,9 @@
  * (macos/app/tools/copy_assets.js); neither app may hardcode a color that
  * lives here. Rules of the road are in design/DESIGN.md.
  *
- * Dark ships first. A light block lands with the theme work (B7) under
- * :root[data-theme="light"]; until then nothing sets data-theme.
+ * Dark ships first; the light set is a complete override under
+ * :root[data-theme="light"]. Both frontends set that attribute from their
+ * theme toggle (see design/DESIGN.md, "Theme"); nothing else may.
  */
 :root {
   color-scheme: dark;
@@ -30,6 +31,9 @@
   --pt-gold-glow: rgba(237, 198, 109, 0.16);
   --pt-paper: #f7efdc;
   --pt-blue: #4f8cff;
+  /* Video stages stay black in both themes: a white letterbox is not a light
+     theme, it is a broken player. */
+  --pt-media-bg: #07090b;
 
   /* Status. One red for on-air, one for dead/error — never a new shade. */
   --pt-live: #e2483c;
@@ -71,9 +75,9 @@
 }
 
 /* The light set — a complete override, same names, different values, as
- * promised in design/DESIGN.md's Theme section. Nothing sets data-theme
- * yet; enabling light theme is one attribute on <html>, not a rewrite of
- * any component sheet. Brand gold becomes the palette's own deep gold
+ * promised in design/DESIGN.md's Theme section. The theme toggle sets
+ * data-theme on <html>; enabling light theme is one attribute, not a
+ * rewrite of any component sheet. Brand gold becomes the palette's own deep gold
  * (#a97b16, the dark set's --pt-gold-deep) so accents keep contrast on
  * white; geometry (radii, spacing, motion, type) is theme-independent and
  * repeats verbatim so the block stays self-contained.
@@ -100,6 +104,9 @@
   --pt-gold-glow: rgba(169, 123, 22, 0.15);
   --pt-paper: #efe2c0;
   --pt-blue: #2f6fe0;
+  /* Same value as the dark set, on purpose: video is letterboxed in black in
+     both themes. */
+  --pt-media-bg: #07090b;
 
   /* Status. One red for on-air, one for dead/error — never a new shade. */
   --pt-live: #c22e22;
