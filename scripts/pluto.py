@@ -17,8 +17,10 @@ param``.
 
 This module is the importer: fetch ``https://api.pluto.tv/v2/channels``, keep
 the public stitched channels, rewrite each stitcher URL with the device query,
-and hand the scraper a plain channel list. Nothing is stored from the old file,
-so there is no token that can expire between runs.
+and hand the scraper a plain channel list. No file is stored between runs: the
+list is built again on every fetch, so there is no token that can expire. The
+scraper caches the built list like any other source, and the first fetch here
+replaced the old 458-entry cache whose links all carried a token.
 
     python scripts/pluto.py --lineup      # counts and skip reasons for the API
     python scripts/pluto.py --probe 8     # live check: master, variant, segment
@@ -177,7 +179,10 @@ def probe(sample: int = 5, timeout: float = 20.0) -> int:
           f"{len(lineup['channels'])} importable")
     if lineup["skipped"]:
         print(f"[pluto] skipped: {lineup['skipped']}")
-    chosen = lineup["channels"][:max(1, sample)]
+    # Stride the list instead of taking the first N: the API groups channels by
+    # category, so a prefix sample would test one part of the lineup.
+    step = max(1, len(lineup["channels"]) // max(1, sample))
+    chosen = lineup["channels"][::step][:max(1, sample)]
     failures = 0
     for channel in chosen:
         master = channel["url"]

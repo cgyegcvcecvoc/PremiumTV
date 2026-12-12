@@ -186,6 +186,9 @@ class ScraperWiringTest(unittest.TestCase):
         self.assertNotIn("github", source)
         self.assertNotIn("mirrors", source)
         self.assertNotIn("disabled_reason", source)
+        # The old 0/458 runs measured the JWT-carrying M3U, so the demotion
+        # streak starts at the re-enable (tests/test_source_verification.py).
+        self.assertTrue(source.get("verification_since_utc"))
 
     def test_the_scraper_publishes_channels_from_a_pluto_lineup(self):
         with tempfile.TemporaryDirectory() as temp:

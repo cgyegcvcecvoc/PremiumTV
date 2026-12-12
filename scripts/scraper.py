@@ -3199,9 +3199,8 @@ def main() -> int:
                 elif source_type == "pluto":
                     # A JSON lineup, built into the same Channel objects every
                     # playlist source produces, so the cache write, the shrink
-                    # guard, the group filter and the report need no special
-                    # case. A failed import raises and falls back to the cache
-                    # like any other broken source.
+                    # guard and the report need no special case. A failed import
+                    # raises and falls back to the cache like any broken source.
                     lineup = pluto.parse_lineup(text)
                     log(f"[{name}] lineup: {lineup['total']} channels listed, "
                         f"{len(lineup['channels'])} importable"
@@ -3214,8 +3213,10 @@ def main() -> int:
                     epg = []
                 else:
                     fetched_channels, epg = parse_m3u(text, name)
-                    # A plain M3U source can carry more than linear TV - radio,
-                    # cameras, podcast episodes, DRM test cards. include_groups /
+                if source_type in ("m3u", "pluto"):
+                    # A source can carry more than linear TV - radio, cameras,
+                    # podcast episodes, DRM test cards - and a lineup API can
+                    # grow a tier the playlist should not carry. include_groups /
                     # exclude_groups let it contribute only the part that belongs
                     # in a TV playlist; the report says what was left out.
                     fetched_channels, removed, dropped_groups = filter_source_groups(

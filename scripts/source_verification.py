@@ -78,9 +78,7 @@ UNPROBED_STATUSES = frozenset({"not_configured", "missing", "disabled"})
 # They are re-exported here so ``probe-pluto`` and the tests keep one entry
 # point, and so the scraper and this tool can never disagree about the shape.
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from pluto import (  # noqa: E402  (local module: one URL shape for scraper and probe)
-    PLUTO_CHANNELS_URL, PLUTO_DEVICE, pluto_stream_url,
-)
+from pluto import pluto_stream_url  # noqa: E402  (local module: one URL shape for scraper and probe)
 import pluto as pluto_source  # noqa: E402
 
 
@@ -178,15 +176,25 @@ def latest_sources(history: list[dict]) -> tuple[dict, str]:
 # The rule
 # --------------------------------------------------------------------------- #
 def judge_source(name: str, runs: list[dict], threshold: float = THRESHOLD,
-                 strikes: int = STRIKES, min_entries: int = MIN_ENTRIES) -> dict:
+                 strikes: int = STRIKES, min_entries: int = MIN_ENTRIES,
+                 since: str = "") -> dict:
     """Decide whether one source has failed ``strikes`` runs in a row.
 
     Walks backwards from the newest run. The walk stops at the first run that
     cannot judge this source - the source is missing, was not fetched, or
     probed too few links - because a gap means we cannot see the streak.
+
+    ``since`` drops runs that started before it. A source that changes how it
+    is imported starts a new streak: failures of the old pipeline are evidence
+    about code that no longer runs, and counting them would let one weak first
+    run re-disable the source on a stale verdict.
     """
+    cutoff = parse_iso(since) if since else None
+    if cutoff is not None:
+        runs = [run for run in runs
+                if (parse_iso(run.get("started_utc")) or cutoff - dt.timedelta(seconds=1)) >= cutoff]
     evidence: list[dict] = []
-    stop = "history exhausted"
+    stop = f"no verified run since {since}" if since else "history exhausted"
     for run in reversed(runs):
         stats = (run.get("sources") or {}).get(name)
         if not isinstance(stats, dict):
@@ -257,7 +265,8 @@ def judge(history: list[dict], approved: dict, threshold: float = THRESHOLD,
         name = str(entry.get("name") or "")
         if not name:
             continue
-        verdict = judge_source(name, history, threshold, strikes, min_entries)
+        verdict = judge_source(name, history, threshold, strikes, min_entries,
+                               str(entry.get("verification_since_utc") or ""))
         if entry.get("enabled") is False:
             verdict["state"] = "disabled"
             verdict["reason"] = f"Already disabled; left untouched. {verdict['reason']}"

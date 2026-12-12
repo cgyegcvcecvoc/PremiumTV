@@ -329,5 +329,51 @@ class PlutoProbeTest(unittest.TestCase):
         self.assertIn("advertisingId=", url)
 
 
+
+class ReImportResetTest(unittest.TestCase):
+    """A source that changes its importer starts a new verification streak.
+
+    pluto-us is the case: eight runs at 0/458 measured an M3U whose links all
+    carried an expired JWT. The source now builds its links from Pluto's API,
+    so those runs are evidence about code that no longer runs. Without the
+    cutoff, one weak first run would re-disable the new importer on a verdict
+    that belongs to the old one.
+    """
+
+    SINCE = "2026-12-12T15:14:36Z"
+    OLD = [run(f"run-{i}", {"pluto-us": stats(0, 458)},
+               started=f"2026-12-0{i}T00:00:00Z") for i in (1, 2, 3)]
+
+    def test_old_runs_before_the_re_import_cannot_demote(self):
+        verdict = sv.judge_source("pluto-us", self.OLD, since=self.SINCE)
+        self.assertEqual(verdict["state"], "insufficient-history")
+        self.assertIn("no verified run since 2026-12-12", verdict["reason"])
+
+    def test_one_weak_fresh_run_does_not_demote(self):
+        fresh = run("fresh-1", {"pluto-us": stats(10, 466)}, started="2026-12-13T00:00:00Z")
+        verdict = sv.judge_source("pluto-us", self.OLD + [fresh], since=self.SINCE)
+        self.assertEqual(verdict["state"], "insufficient-history")
+
+    def test_three_fresh_failing_runs_still_demote(self):
+        fresh = [run(f"fresh-{i}", {"pluto-us": stats(10, 466)},
+                     started=f"2026-12-1{i}T00:00:00Z") for i in (3, 4, 5)]
+        verdict = sv.judge_source("pluto-us", self.OLD + fresh, since=self.SINCE)
+        self.assertEqual(verdict["state"], "pending")
+
+    def test_a_healthy_fresh_run_breaks_the_streak(self):
+        fresh = run("fresh-1", {"pluto-us": stats(400, 76)}, started="2026-12-13T00:00:00Z")
+        verdict = sv.judge_source("pluto-us", self.OLD + [fresh], since=self.SINCE)
+        self.assertEqual(verdict["state"], "keeping")
+
+    def test_the_cutoff_is_read_from_the_source_entry(self):
+        verdicts = sv.judge(self.OLD, {"sources": [
+            {"name": "pluto-us", "verification_since_utc": self.SINCE}]})
+        self.assertEqual(verdicts[0]["state"], "insufficient-history")
+
+    def test_an_entry_without_a_cutoff_still_counts_old_runs(self):
+        verdicts = sv.judge(self.OLD, approved(entry("pluto-us")))
+        self.assertEqual(verdicts[0]["state"], "pending")
+
+
 if __name__ == "__main__":
     unittest.main()
