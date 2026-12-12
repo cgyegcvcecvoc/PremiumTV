@@ -588,6 +588,26 @@ class SingletonCategoryTest(unittest.TestCase):
         self.assertEqual(lone.attrs["group-title"], "International")
         self.assertEqual(spare.attrs["group-title"], "International Backups")
 
+    def test_a_lone_local_now_crime_label_files_onto_drama(self):
+        # Local Now's own "Crime & Drama" rail held one channel in the merged
+        # playlist: ION Television. It joins the FAST drama shelf instead of
+        # spending a rail row on one stream. The label arrives in Unicode small
+        # capitals, so the table lookup has to survive that decoration.
+        lone = channel("ION Television", "LᴏᴄᴀʟNᴏᴡ: Crime & Drama")
+        shelves = [channel("Criminal Minds", "Drama"),
+                   channel("Heartland", "Drama"),
+                   channel("Rookie Blue", "Drama")]
+        moved = categorize.fold_singleton_groups([lone] + shelves)
+        self.assertEqual([("LᴏᴄᴀʟNᴏᴡ: Crime & Drama", "Drama")], moved)
+        self.assertEqual(lone.attrs["group-title"], "Drama")
+
+    def test_a_lone_spanish_region_label_files_onto_europe(self):
+        lone = channel("Junta General del Principado de Asturias", "P. de Asturias")
+        shelves = [channel("ARD", "Europe"), channel("TVE", "Europe")]
+        moved = categorize.fold_singleton_groups([lone] + shelves)
+        self.assertEqual([("P. de Asturias", "Europe")], moved)
+        self.assertEqual(lone.attrs["group-title"], "Europe")
+
     def test_city_and_region_one_offs_fold_onto_their_shelf(self):
         # The merged playlist carried one rail row each for an Adelaide station,
         # a Brisbane station, a New Zealand stream filed under its continent and

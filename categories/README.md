@@ -1,6 +1,6 @@
 # Category shelf
 
-- **Shelf rebuilt:** 2026-12-12 12:01 UTC (2026-12-12 07:01 AM EST) — _scheduled guide build_
+- **Shelf rebuilt:** 2026-12-12 15:23 UTC (2026-12-12 10:23 AM EST) — _category shelf_
 - **Sources:** [`playlists/PremiumTV.m3u`](../playlists/PremiumTV.m3u) for `All/`, [`playlists/live/USA.m3u`](../playlists/live/USA.m3u) for `USA.m3u` and `USA/`
 - **Order:** Sports -> Lifestyle -> Fox Channels -> CBS -> NBC -> NBC Sports Channels -> Cartoons -> PBS -> Game Shows (each followed by its own Backups group), then the long tail by size, `Other` last — the published order from `scripts/categorize.py`.
 - **One entry per channel:** a channel's spare feeds sit right after it in its `<category> Backups` group, best quality first.
@@ -114,7 +114,7 @@ One file per category for the whole library (US channels first inside a category
 | 30 | Religious Backups | 105 | [`Religious_Backups.m3u`](All/Religious_Backups.m3u) |
 | 31 | United States | 667 | [`United_States.m3u`](All/United_States.m3u) |
 | 32 | United States Backups | 182 | [`United_States_Backups.m3u`](All/United_States_Backups.m3u) |
-| 33 | Europe | 434 | [`Europe.m3u`](All/Europe.m3u) |
+| 33 | Europe | 435 | [`Europe.m3u`](All/Europe.m3u) |
 | 34 | Europe Backups | 10 | [`Europe_Backups.m3u`](All/Europe_Backups.m3u) |
 | 35 | Documentary | 430 | [`Documentary.m3u`](All/Documentary.m3u) |
 | 36 | Documentary Backups | 171 | [`Documentary_Backups.m3u`](All/Documentary_Backups.m3u) |
@@ -205,10 +205,10 @@ One file per category for the whole library (US channels first inside a category
 | 121 | Rádios | 6 | [`R_dios.m3u`](All/R_dios.m3u) |
 | 122 | Adelaide | 5 | [`Adelaide.m3u`](All/Adelaide.m3u) |
 | 123 | Adelaide Backups | 18 | [`Adelaide_Backups.m3u`](All/Adelaide_Backups.m3u) |
-| 124 | Cantabria | 4 | [`Cantabria.m3u`](All/Cantabria.m3u) |
-| 125 | Crime | 4 | [`Crime.m3u`](All/Crime.m3u) |
-| 126 | Drama | 4 | [`Drama.m3u`](All/Drama.m3u) |
-| 127 | Drama Backups | 3 | [`Drama_Backups.m3u`](All/Drama_Backups.m3u) |
+| 124 | Drama | 5 | [`Drama.m3u`](All/Drama.m3u) |
+| 125 | Drama Backups | 3 | [`Drama_Backups.m3u`](All/Drama_Backups.m3u) |
+| 126 | Cantabria | 4 | [`Cantabria.m3u`](All/Cantabria.m3u) |
+| 127 | Crime | 4 | [`Crime.m3u`](All/Crime.m3u) |
 | 128 | R. de Murcia | 4 | [`R_de_Murcia.m3u`](All/R_de_Murcia.m3u) |
 | 129 | Tv Celebrities | 4 | [`Tv_Celebrities.m3u`](All/Tv_Celebrities.m3u) |
 | 130 | 100 ou Mais | 3 | [`100_ou_Mais.m3u`](All/100_ou_Mais.m3u) |
