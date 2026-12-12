@@ -96,7 +96,10 @@
   /* Text. */
   --pt-text: #1d1c19;
   --pt-text-muted: #615e57;
-  --pt-text-dim: #6f6b62;
+  /* #6f6b62 measured 4.41:1 on the sidebar cream (--pt-nav), under AA for
+     the 9-10px eyebrow and footnote sizes that use it. #67625a clears 4.5:1
+     on both the cream nav and the page background. */
+  --pt-text-dim: #67625a;
 
   /* Brand and accents. Gold text needs 4.5:1 on the light page, so the light
      set uses a darker step of the same hue rather than the dark set's deep

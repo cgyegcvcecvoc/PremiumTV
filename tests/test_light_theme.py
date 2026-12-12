@@ -148,7 +148,13 @@ class ContrastTest(unittest.TestCase):
         ("--pt-text", "--pt-bg"),
         ("--pt-text", "--pt-surface"),
         ("--pt-text-muted", "--pt-surface"),
+        # The sidebar and header sit on --pt-nav, not on the page background.
+        # The dim label measured 4.41:1 there while it passed against --pt-bg,
+        # so every quiet text colour is checked on both surfaces.
+        ("--pt-text", "--pt-nav"),
+        ("--pt-text-muted", "--pt-nav"),
         ("--pt-text-dim", "--pt-bg"),
+        ("--pt-text-dim", "--pt-nav"),
         ("--pt-gold", "--pt-bg"),
         ("--pt-gold", "--pt-gold-soft"),
         ("--pt-on-gold", "--pt-gold"),
