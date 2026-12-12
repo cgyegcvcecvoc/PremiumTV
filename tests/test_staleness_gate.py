@@ -206,6 +206,21 @@ class NotifyTest(GateCase):
 class WorkflowWiringTest(unittest.TestCase):
     WORKFLOW = (REPO / ".github" / "workflows" / "scrape.yml").read_text(encoding="utf-8")
 
+    def test_the_job_may_file_the_issue(self):
+        # An explicit permissions block sets every unlisted scope to none, so
+        # without this the only reporting path for a blocked publish is a 403.
+        permissions = self.WORKFLOW[self.WORKFLOW.index("permissions:"):]
+        permissions = permissions[:permissions.index("concurrency:")]
+        self.assertIn("issues: write", permissions)
+
+    def test_the_gate_runs_even_when_the_scraper_never_starts(self):
+        # A red offline suite stops the job before the scraper; that is the
+        # failure mode that stopped publishing on 2026-12-10.
+        step = self.WORKFLOW[self.WORKFLOW.index("name: Refuse to publish a stale corpus"):]
+        condition = step[:step.index("run:")]
+        self.assertIn("if: always()", condition)
+        self.assertNotIn("steps.scraper.outcome", condition)
+
     def test_the_gate_runs_before_the_commit(self):
         gate_at = self.WORKFLOW.index("scripts/staleness_gate.py check")
         commit_at = self.WORKFLOW.index("name: Commit playlists and run diagnostics")

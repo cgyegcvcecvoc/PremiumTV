@@ -66,6 +66,10 @@ on:
 
 permissions:
   contents: write
+  # The staleness gate files (or updates) an issue when a run refuses to
+  # publish. Without this scope every automatic block would fail to report
+  # itself, because an explicit permissions block sets unlisted scopes to none.
+  issues: write
 
 concurrency:
   # Per branch: the switches in playlists/logs/*.txt are meant to be pushed on
@@ -191,7 +195,10 @@ jobs:
         # has been broken that long must not commit a playlist nobody verified.
         # 78 means "blocked" (an issue is filed below); any other failure means
         # the gate itself broke and the workflow stays red for that reason.
-        if: always() && steps.scraper.outcome != 'skipped'
+        # It runs even when the scraper never started: a red offline suite before
+        # the scraper is the exact failure mode that stopped publishing on
+        # 2026-12-10, and that run must still file its issue.
+        if: always()
         id: staleness
         continue-on-error: true
         env:
