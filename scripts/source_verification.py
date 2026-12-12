@@ -418,16 +418,38 @@ def cmd_check(args: argparse.Namespace) -> int:
     return 1 if (pending and args.fail_on_pending) else 0
 
 
-def cmd_apply(args: argparse.Namespace) -> int:
-    history = load_history(Path(args.history))
-    path = Path(args.approved)
-    approved = load_json(path)
-    verdicts = judge(history, approved, args.threshold, args.strikes, args.min_entries)
-    document, changed = apply_demotions(approved, verdicts, args.now, args.threshold, args.strikes)
+def demote_in(path: Path, history: list[dict], args: argparse.Namespace,
+              table: bool = True) -> list[str]:
+    """Judge one source document against the history and write its demotions.
+
+    Both files have the same shape - ``{"sources": [...]}`` - so the same rule,
+    the same evidence block and the same idempotency apply to each. A name is
+    never demoted in one file and ignored in the other.
+    """
+    if not path.exists():
+        return []
+    document = load_json(path)
+    verdicts = judge(history, document, args.threshold, args.strikes, args.min_entries)
+    document, changed = apply_demotions(document, verdicts, args.now, args.threshold, args.strikes)
     if changed:
         path.write_text(json.dumps(document, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-    print(render_table(verdicts))
-    print()
+    if table:
+        print(render_table(verdicts))
+        print()
+    return changed
+
+
+def cmd_apply(args: argparse.Namespace) -> int:
+    history = load_history(Path(args.history))
+    changed = demote_in(Path(args.approved), history, args)
+    if args.sources:
+        # sources.json is the hand-configured list. Without this pass the rule
+        # could only reach discovery-promoted sources, and every source the work
+        # order names (pluto-us, plex-live, doms9-events, aria-plus) lives here.
+        extra = demote_in(Path(args.sources), history, args, table=False)
+        if extra:
+            print(f"[sources] demoted in {args.sources}: {', '.join(extra)}")
+        changed += extra
     print(f"[sources] demoted {len(changed)} source(s): {', '.join(changed) if changed else 'none'}")
     return 0
 
@@ -441,6 +463,9 @@ def main(argv: list[str] | None = None) -> int:
                                      formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--history", default=str(DEFAULT_HISTORY))
     parser.add_argument("--approved", default=str(DEFAULT_APPROVED))
+    parser.add_argument("--sources", default="",
+                        help="also apply the rule to this source file (e.g. sources.json); "
+                             "empty means only approved-sources.json")
     parser.add_argument("--threshold", type=float, default=THRESHOLD,
                         help="verification rate below which a run counts as failing")
     parser.add_argument("--strikes", type=int, default=STRIKES,
@@ -454,7 +479,8 @@ def main(argv: list[str] | None = None) -> int:
                         help="check: exit 1 when a demotion is due")
     sub = parser.add_subparsers(dest="command", required=True)
     sub.add_parser("check", help="report rates and pending demotions; never writes")
-    sub.add_parser("apply", help="write the demotions into approved-sources.json")
+    sub.add_parser("apply", help="write the demotions into approved-sources.json "
+                                  "(and --sources, when given)")
     probe = sub.add_parser("probe-pluto", help="live diagnosis of the pluto-us source")
     probe.add_argument("--sample", type=int, default=5)
     probe.add_argument("--timeout", type=float, default=20.0)

@@ -205,6 +205,54 @@ class ApplyTest(unittest.TestCase):
             self.assertEqual(path.read_text(encoding="utf-8"), written)
 
 
+class SourcesFileTest(unittest.TestCase):
+    """The hand-configured sources.json gets the same rule, on request."""
+
+    def test_apply_can_demote_in_sources_json(self):
+        runs = [run(f"run-{i}", {"pluto-us": stats(0, 0, 458)}) for i in (1, 2, 3)]
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            history = root / "run-history.jsonl"
+            history.write_text("\n".join(json.dumps(r) for r in runs) + "\n", encoding="utf-8")
+            approved_path = root / "approved-sources.json"
+            approved_path.write_text(json.dumps(approved()), encoding="utf-8")
+            sources_path = root / "sources.json"
+            sources_path.write_text(json.dumps(approved(entry("pluto-us", enabled=True))),
+                                    encoding="utf-8")
+            argv = ["--history", str(history), "--approved", str(approved_path),
+                    "--sources", str(sources_path), "--now", "2026-12-12T15:00:00Z", "apply"]
+            with redirect_stdout(io.StringIO()):
+                self.assertEqual(sv.main(argv), 0)
+            [record] = json.loads(sources_path.read_text(encoding="utf-8"))["sources"]
+            self.assertIs(record["enabled"], False)
+            self.assertEqual(record["disabled_by"], "source-verification")
+            self.assertIn("run-3", record["disabled_reason"])
+
+    def test_sources_json_is_untouched_without_the_flag(self):
+        runs = [run(f"run-{i}", {"pluto-us": stats(0, 0, 458)}) for i in (1, 2, 3)]
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            history = root / "run-history.jsonl"
+            history.write_text("\n".join(json.dumps(r) for r in runs) + "\n", encoding="utf-8")
+            approved_path = root / "approved-sources.json"
+            approved_path.write_text(json.dumps(approved()), encoding="utf-8")
+            sources_path = root / "sources.json"
+            before = json.dumps(approved(entry("pluto-us")), sort_keys=True)
+            sources_path.write_text(before, encoding="utf-8")
+            with redirect_stdout(io.StringIO()):
+                sv.main(["--history", str(history), "--approved", str(approved_path),
+                         "--now", "2026-12-12T15:00:00Z", "apply"])
+            self.assertEqual(sources_path.read_text(encoding="utf-8"), before)
+
+    def test_a_missing_sources_file_is_not_an_error(self):
+        with tempfile.TemporaryDirectory() as temp:
+            with redirect_stdout(io.StringIO()):
+                code = sv.main(["--history", str(Path(temp) / "none.jsonl"),
+                                "--approved", str(Path(temp) / "none.json"),
+                                "--sources", str(Path(temp) / "none.json"), "apply"])
+        self.assertEqual(code, 0)
+
+
 class CommandLineTest(unittest.TestCase):
     def setUp(self):
         self.temp = tempfile.TemporaryDirectory()
