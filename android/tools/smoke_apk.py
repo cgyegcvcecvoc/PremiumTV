@@ -645,9 +645,10 @@ def reach_transport_row():
     - Play/Pause on a live channel - and OK there pauses the stream. The label
     is the evidence: a press that changes nothing has not reached the row.
 
-    A live feed can die while the probe holds it paused. That is not the app
-    failing to resume: the player pins its error card, whose "Back to channels"
-    then takes the next OK, so the gate reports 'dead' and judges no card.
+    A live feed can die while the probe holds it paused. The player pins its
+    error card there, and that card's "Back to channels" would take the resume
+    OK and close the picture, so the gate reports 'dead' and judges no card: a
+    dead feed is not the app failing to resume.
     """
     def pauses(texts, nodes):
         if stream_dead(texts):
@@ -669,6 +670,12 @@ def reach_transport_row():
         if outcome == "dead":
             return "dead"
         progress(f"remote focus reached Play/Pause via {direction}")
+        # The pause can outlive the feed, and the error card's own button takes
+        # the next OK. Look again before pressing it: on 2026-12-12 the card
+        # appeared between the pause above and this OK, and the OK closed the
+        # player instead of resuming it.
+        if poll_ui(lambda texts, nodes: stream_dead(texts) or None, 2, "the paused stream"):
+            return "dead"
         key("KEYCODE_DPAD_CENTER")  # resume; the walk continues from Pause
         outcome = poll_ui(resuming, 8, "play resuming")
         if outcome == "dead":
@@ -814,7 +821,7 @@ def exercise_channel_card(context):
 
     row = reach_transport_row()
     if row == "dead":
-        skip("the stream died while the remote held it paused")
+        skip("the stream died while the remote paused it")
         return
     if not row:
         diagnose(f"the remote's UP/DOWN walk never reached the transport row, so "

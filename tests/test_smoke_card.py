@@ -69,6 +69,8 @@ class ChannelCardGateTests(unittest.TestCase):
 
     def _poll(self, check, seconds, label=""):
         self.polled.append(label)
+        if label == "the paused stream":
+            return None  # no error card: the normal case for this check
         return [label or "seen"]
 
     WALK_TO_INFO = [
@@ -95,8 +97,8 @@ class ChannelCardGateTests(unittest.TestCase):
                       "the OK must come near the old deadline to prove the restart")
         self.assertIn(self.gate.CARD_RESTART_MARGIN_SECONDS, self.sleeps)
         self.assertEqual(self.polled,
-                         ["the card auto-hiding", "the transport row", "play resuming",
-                          "the recalled card hiding again"])
+                         ["the card auto-hiding", "the transport row", "the paused stream",
+                          "play resuming", "the recalled card hiding again"])
         self.assertIn("android-player-info.png", self.screenshots)
         self.assertEqual(self.diagnosed, [])
         self.assertTrue(any(line.startswith("CARD PASS") for line in self.progress))
@@ -161,7 +163,7 @@ class ChannelCardGateTests(unittest.TestCase):
         self.assertTrue(any(line.startswith("CARD PASS") for line in self.progress))
 
     def test_up_is_tried_before_down_when_the_row_does_not_take_the_focus(self):
-        gate_polls = iter([["hidden"], None, ["seen"], ["seen"], ["seen"]])
+        gate_polls = iter([["hidden"], None, ["seen"], None, ["seen"], ["seen"]])
         with mock.patch.object(self.gate, "poll_ui", side_effect=lambda *a, **k: next(gate_polls)):
             with self.device(PLAYING, WITH_CARD, WITH_CARD, WITH_CARD):
                 self.gate.exercise_channel_card("channel 'ACC'")
@@ -213,7 +215,7 @@ class ChannelCardGateTests(unittest.TestCase):
                 self.gate.exercise_channel_card("channel 'ACC'")
         self.assertEqual(self.presses, [])
         self.assertEqual(self.diagnosed, [])
-        self.assertTrue(any("stream died while the remote held it paused" in line
+        self.assertTrue(any("stream died while the remote paused it" in line
                             for line in self.progress), self.progress)
 
     def test_a_feed_that_dies_before_the_ok_never_presses_it(self):
@@ -238,14 +240,17 @@ class TransportWalkTests(unittest.TestCase):
         def press(code, times=1):
             presses.extend([code] * times)
 
+        def poll(check, seconds, label=""):
+            polls.append(label)
+            return None if label == "the paused stream" else ["ok"]
+
         with mock.patch.object(gate, "key", side_effect=press), \
                 mock.patch.object(gate, "progress"), \
-                mock.patch.object(gate, "poll_ui",
-                                  side_effect=lambda check, seconds, label="": polls.append(label) or ["ok"]):
+                mock.patch.object(gate, "poll_ui", side_effect=poll):
             self.assertTrue(gate.reach_transport_row())
         self.assertEqual(presses[:6], ["KEYCODE_DPAD_UP"] +
                          ["KEYCODE_DPAD_LEFT"] * 4 + ["KEYCODE_DPAD_CENTER"])
-        self.assertEqual(polls, ["the transport row", "play resuming"])
+        self.assertEqual(polls, ["the transport row", "the paused stream", "play resuming"])
 
     def test_the_walk_stops_when_the_feed_dies_behind_the_pause(self):
         gate = load_gate()
@@ -264,6 +269,27 @@ class TransportWalkTests(unittest.TestCase):
         # would have pressed the error card's own button instead.
         self.assertEqual(presses, ["KEYCODE_DPAD_UP"] +
                          ["KEYCODE_DPAD_LEFT"] * 4 + ["KEYCODE_DPAD_CENTER"])
+
+    def test_a_card_that_appears_after_the_pause_stops_the_resume_ok(self):
+        # The sequence the 2026-12-12 run shows: the pause poll proved the
+        # focus, the feed died, and the next OK would have pressed the error
+        # card's "Back to channels" instead of resuming the stream.
+        gate = load_gate()
+        presses: list[str] = []
+
+        def poll(check, seconds, label=""):
+            texts = (["▶ Play"] if label == "the transport row"
+                     else ["▶ Play", "This stream is not playing"] if label == "the paused stream"
+                     else ["❚❚ Pause"])
+            return check(texts, [node(text) for text in texts])
+
+        with mock.patch.object(gate, "key",
+                               side_effect=lambda code, times=1: presses.extend([code] * times)), \
+                mock.patch.object(gate, "progress"), \
+                mock.patch.object(gate, "poll_ui", side_effect=poll):
+            self.assertEqual(gate.reach_transport_row(), "dead")
+        self.assertEqual(presses.count("KEYCODE_DPAD_CENTER"), 1,
+                         "the pause is the only OK; the resume OK must not go out")
 
     def test_the_walk_reports_a_feed_that_dies_on_the_resume(self):
         gate = load_gate()
