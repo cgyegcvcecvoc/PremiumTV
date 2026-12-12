@@ -297,6 +297,13 @@ jobs:
           # fifth Mac file, or a fourth-part alias, is picked up automatically.
           mapfile -t expected < <(python3 scripts/verify_release_assets.py \
             --version "${version}" --required --group macos)
+          # An empty list must never pass the loop below: `process substitution`
+          # hides the helper's exit status, and 0 expected files would otherwise
+          # compare equal to 0 uploaded ones.
+          if [ "${#expected[@]}" -eq 0 ]; then
+            echo "::error::The asset table returned no macOS file names; refusing to call this complete."
+            exit 1
+          fi
           files=()
           for name in "${expected[@]}"; do
             path=$(find installers -type f -name "$name" -print -quit)

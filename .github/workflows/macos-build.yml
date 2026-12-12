@@ -330,6 +330,12 @@ jobs:
           while IFS= read -r name; do expected+=("$name"); done < <(
             python3 scripts/verify_release_assets.py --version "$MACOS_VERSION" --required --group macos
           )
+          # Process substitution hides the helper's exit status; an empty list
+          # would make the missing-file loop pass without checking anything.
+          if [ "${#expected[@]}" -eq 0 ]; then
+            echo "::error::The asset table returned no macOS file names; refusing to report success."
+            exit 1
+          fi
           attached=$(gh release view "$tag" --json assets --jq '.assets[].name')
           missing=0
           for name in "${expected[@]}"; do
