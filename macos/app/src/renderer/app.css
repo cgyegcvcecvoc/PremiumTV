@@ -247,9 +247,16 @@ html, body {
   height: 42px; width: 100%;
   object-fit: contain;
   border-radius: 6px;
-  background: color-mix(in srgb, var(--pt-text) 4%, transparent);
+  /* Provider logos are drawn for dark backgrounds; a white logo on the pale
+     card of the light theme disappears. The plate stays dark in both themes,
+     like the video stage. */
+  background: var(--pt-media-bg);
 }
-.card-logo.empty { display: grid; place-items: center; color: var(--muted); font-size: 11px; letter-spacing: 0.4px; }
+.card-logo.empty {
+  display: grid; place-items: center; color: var(--muted); font-size: 11px; letter-spacing: 0.4px;
+  /* The drawn fallback is not a logo: it keeps the theme tile. */
+  background: color-mix(in srgb, var(--pt-text) 5%, transparent);
+}
 .card-name { font-weight: 620; line-height: 1.25; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
 .card-now { color: var(--muted); font-size: 11.5px; line-height: 1.3; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
 .card-now.live {

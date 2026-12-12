@@ -621,6 +621,11 @@ main {
   position: relative;
   padding: 24px 32px;
 }
+/* Provider logos are drawn for dark backgrounds: BBC Comedy, Blaze, CNN
+ * Headlines and CBC News are white art, and on the pale tile of the light
+ * theme they disappeared. A real logo gets the same dark plate the video
+ * stage uses in both themes; the drawn placeholder keeps the theme tile. */
+.channel-logo:has(img) { background: var(--pt-media-bg); }
 .channel-logo img {
   width: 100%;
   height: 100%;
