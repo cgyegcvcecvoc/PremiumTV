@@ -218,7 +218,14 @@ class SourceTests(unittest.TestCase):
         by_name = {source["name"]: source for source in data["sources"]}
         for name in ("aria-plus", "pluto-us"):
             source = by_name[name]
-            self.assertTrue(source["enabled"], name)
+            # A measured source may later be retired on evidence. It may not
+            # vanish silently: a disabled entry must say why and when (pluto-us
+            # embeds a 24-hour JWT upstream, so 0 of 458 links can verify).
+            if source["enabled"]:
+                self.assertNotIn("disabled_reason", source, name)
+            else:
+                self.assertTrue(source.get("disabled_reason"), name)
+                self.assertTrue(source.get("disabled_utc"), name)
             self.assertTrue(source["url"].startswith("https://"), name)
             self.assertIsNone(scraper.source_url_problem(source["url"]), name)
             github = source["github"]
