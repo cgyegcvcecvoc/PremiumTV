@@ -17,6 +17,15 @@ updates:
       interval: "weekly"
       day: "monday"
     open-pull-requests-limit: 5
+    # Electron 44 dropped macOS 12, and electron-builder.yml still declares
+    # minimumSystemVersion "12.0" for this app (tests/test_macos_app.py pins
+    # both sides). A major bump of electron here would ship a build that cannot
+    # start on the declared floor - Dependabot's 43.8.7 -> 45.6.1 bump did
+    # exactly that (issue #180). Minor and patch updates stay enabled.
+    # Remove this rule only in the same change that raises the macOS floor.
+    ignore:
+      - dependency-name: "electron"
+        update-types: ["version-update:semver-major"]
     groups:
       macos-minor:
         patterns: ["*"]

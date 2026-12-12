@@ -82,10 +82,28 @@ class MacPackagingTests(unittest.TestCase):
 
     def test_electron_is_pinned_to_a_monterey_capable_major(self):
         # Electron 44 dropped macOS 12, so the app must stay on 43 while the
-        # supported floor is Monterey.
+        # supported floor is Monterey. The pin is the version that shipped
+        # before Dependabot's 43.8.7 -> 45.6.1 bump (issue #180).
         electron = json.loads(text(PACKAGE))["devDependencies"]["electron"]
         major = int(re.search(r"(\d+)", electron).group(1))
         self.assertLess(major, 44, "Electron >= 44 cannot run on macOS 12")
+        self.assertEqual(electron, "43.8.7")
+
+    def test_the_lockfile_agrees_with_the_declared_electron_pin(self):
+        # issue #180: package.json and the lockfile disagreed with the test and
+        # with builder.config.yml. A pin nobody installs is not a pin.
+        electron = json.loads(text(PACKAGE))["devDependencies"]["electron"]
+        lock = json.loads(text(MAC / "package-lock.json"))
+        self.assertEqual(lock["packages"][""]["devDependencies"]["electron"], electron)
+        self.assertEqual(lock["packages"]["node_modules/electron"]["version"], electron)
+
+    def test_dependabot_may_not_bump_electron_past_the_floor(self):
+        # The rule that stops issue #180 recurring lives in .github/dependabot.yml.
+        dependabot = text(ROOT / ".github" / "dependabot.yml")
+        macos_block = dependabot.split('directory: "/macos/app"', 1)[1]
+        macos_block = macos_block.split("package-ecosystem", 1)[0]
+        self.assertIn("dependency-name: \"electron\"", macos_block)
+        self.assertIn("version-update:semver-major", macos_block)
 
     def test_builder_declares_dmg_and_pkg_targets(self):
         builder = text(BUILDER)
