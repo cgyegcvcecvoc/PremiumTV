@@ -150,12 +150,17 @@ jobs:
           DLIVE_M3U_URL: ${{ secrets.DLIVE_M3U_URL }}
           SCRAPER_LABEL: ${{ steps.label.outputs.label }}
           SCHEDULED_FOR: ${{ steps.label.outputs.scheduled_for }}
+          CATCH_UP: ${{ github.event.client_payload.catch_up }}
           SKIP_CHECK: ${{ inputs.skip_check }}
         run: |
           args=(--label "$SCRAPER_LABEL")
           # Records how late GitHub started this run, which is the number that
           # shows whether the schedule is actually being honoured.
           if [ -n "$SCHEDULED_FOR" ]; then args+=(--scheduled-for "$SCHEDULED_FOR"); fi
+          # A catch-up names the slot it answers. The schedule guard may then
+          # count it as covering that slot however late it starts; GitHub's own
+          # delayed runs carry no such claim and must stay inside the window.
+          if [ "$CATCH_UP" = "true" ]; then args+=(--catch-up); fi
           if [ "$SKIP_CHECK" = "true" ]; then args+=(--no-check); fi
           # One whole-run retry covers a transient source/API crash that escapes
           # the scraper's per-request retries. Failed attempts still append their
@@ -177,6 +182,48 @@ jobs:
           else
             echo "The scraper did not write playlists/STATUS.md." >> "$GITHUB_STEP_SUMMARY"
           fi
+
+      - name: Refuse to publish a stale corpus
+        # Second safety net, independent of the schedule guard: this run may only
+        # publish when the *previous* successful checked run is younger than 36
+        # hours. On 2026-12-10 a run that started 14h 09m late was counted as
+        # covering its slot and no run published for two days; a pipeline that
+        # has been broken that long must not commit a playlist nobody verified.
+        # 78 means "blocked" (an issue is filed below); any other failure means
+        # the gate itself broke and the workflow stays red for that reason.
+        if: always() && steps.scraper.outcome != 'skipped'
+        id: staleness
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/staleness_gate.py check
+
+      - name: Keep the committed playlists when publishing is blocked
+        # A blocked run still records itself - STATUS.md, report.json and
+        # run-history.jsonl - so the next cycle can compare against it and
+        # publish. Only the published artifacts are held back at their committed
+        # version, and the generated data downstream is rebuilt from them, so no
+        # committed file describes a playlist that was never published.
+        if: always() && steps.staleness.outcome == 'failure'
+        run: |
+          paths=(playlists/PremiumTV.m3u playlists/PremiumTV_all.m3u playlists/live \
+                 playlists/countries playlists/categories categories EPG)
+          for path in "${paths[@]}"; do
+            if git ls-files --error-unmatch "$path" >/dev/null 2>&1; then
+              git restore --source=HEAD --worktree --staged -- "$path"
+            fi
+          done
+          # Files this run created inside those directories describe a playlist
+          # that is not being published; remove only untracked ones.
+          git ls-files --others --exclude-standard -z -- "${paths[@]}" 2>/dev/null \
+            | xargs -0 -r rm -f
+
+      - name: File an issue when publishing is blocked
+        if: always() && steps.staleness.outcome == 'failure'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: python scripts/staleness_gate.py notify
 
       - name: Rebuild the category order and per-category playlists
         # The scraper already publishes in the curated category order; this pass
@@ -333,7 +380,7 @@ jobs:
           python3 scripts/build_site_data.py --check
 
       - name: Commit playlists and run diagnostics
-        if: always() && steps.scraper.outcome != 'skipped'
+        if: always() && steps.scraper.outcome != 'skipped' && steps.staleness.outcome == 'success'
         env:
           SCRAPER_LABEL: ${{ steps.label.outputs.label }}
         run: |
@@ -363,7 +410,8 @@ jobs:
           steps.live_reliability.outcome == 'failure' ||
           steps.verify.outcome != 'success' ||
           steps.status.outcome == 'failure' ||
-          steps.health.outcome == 'failure'
+          steps.health.outcome == 'failure' ||
+          steps.staleness.outcome != 'success'
         run: |
           echo "One or more required scrape, rebuild, guide, shelf, schedule, health, or verification stages failed."
           exit 1

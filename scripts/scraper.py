@@ -3003,6 +3003,10 @@ def main() -> int:
     ap.add_argument("--scheduled-for", default="",
                     help="ISO-8601 UTC instant this run was scheduled for; used to report "
                          "how late GitHub's scheduler started it")
+    ap.add_argument("--catch-up", action="store_true",
+                    help="this run was dispatched by the schedule guard for the slot named "
+                         "by --scheduled-for; recorded so the guard may count it as "
+                         "covering that slot however late it starts")
     args = ap.parse_args()
     MAX_HEADER_GUIDES = args.max_header_guides  # noqa: F841 - see the global below
     if args.workers < 1 or args.per_host_workers < 1 or args.timeout <= 0 or args.retries < 0:
@@ -3522,6 +3526,7 @@ def main() -> int:
         "updated_local": updated_local,
         "label": args.label,
         "run_type": run_type,
+        "catch_up": bool(args.catch_up),
         "scheduled_for_utc": scheduled_for_utc or None,
         "schedule_delay_minutes": schedule_delay_minutes,
         "status": status,
@@ -3569,6 +3574,7 @@ def main() -> int:
         "updated_local": updated_local,
         "label": args.label,
         "run_type": run_type,
+        "catch_up": bool(args.catch_up),
         "scheduled_for_utc": scheduled_for_utc or None,
         "schedule_delay_minutes": schedule_delay_minutes,
         "status": status,
