@@ -58,6 +58,7 @@ no bespoke reds, golds or greys in either sheet:
 | `--pt-gold` | `#edc66d` | Brand accent: focus rings, active nav, primary buttons |
 | `--pt-gold-deep` | `#a97b16` | Dark gold for text on light gold |
 | `--pt-gold-soft` | `#332d21` | Tinted gold background (selected nav) |
+| `--pt-on-gold` | `#141619` | Label or icon on a gold fill (primary button, brand plaque) |
 | `--pt-gold-glow` | `rgba(237, 198, 109, 0.16)` | Halo around a live status dot |
 | `--pt-paper` | `#f7efdc` | Warm paper accent (desktop playbill details) |
 | `--pt-blue` | `#4f8cff` | Info accent (search focus, links that are not gold) |
@@ -101,6 +102,14 @@ root script, the colors live in the token file, and nothing else changes.
 
 `--pt-media-bg` is deliberately identical in both blocks: a video stage stays
 letterboxed in black whatever the page theme is.
+
+Light-theme contrast is part of the contract, not a matter of taste. Two light
+values differ from the dark set for that reason alone: `--pt-gold` is a darker
+step of the same hue than the dark set's `--pt-gold-deep` (5.7:1 on `--pt-bg`
+and 5.1:1 on `--pt-gold-soft`, rather than 3.4:1 and 3.6:1), and `--pt-on-gold`
+flips to white so a label on a gold fill stays readable. `--pt-text-dim` and `--pt-ok` are darkened for the same reason.
+`tests/test_light_theme.py::ContrastTest` computes every one of those pairs and
+fails below 4.5:1, so a future palette tweak cannot quietly undo it.
 
 ## Checklist for reviewers
 

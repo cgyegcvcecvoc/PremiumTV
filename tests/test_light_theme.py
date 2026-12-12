@@ -100,8 +100,9 @@ class LightThemeTests(unittest.TestCase):
                     dark[token].strip(), light[token].strip(),
                     f"{token} did not change between themes",
                 )
-        # Brand gold on light is the palette's own deep gold — no new hue.
-        self.assertEqual(light["--pt-gold"].strip(), dark["--pt-gold-deep"].strip())
+        # Brand gold on light is a darker step of the same hue — no new hue, and
+        # dark enough to read as text on the light page (see ContrastTest).
+        self.assertNotEqual(light["--pt-gold"].strip(), dark["--pt-gold"].strip())
 
     def test_geometry_is_theme_independent(self):
         dark = custom_properties(block_after(":root {"))
@@ -132,6 +133,62 @@ class LightThemeTests(unittest.TestCase):
         self.assertIn("--pt-media-bg", dark)
         self.assertEqual(dark["--pt-media-bg"].strip(), light["--pt-media-bg"].strip())
         self.assertIn("--pt-media-bg", DESIGN)
+
+
+class ContrastTest(unittest.TestCase):
+    """WCAG AA for the pairs a reader actually looks at, in both themes.
+
+    The light block is the one that can lose contrast quietly: cream text on a
+    gold button measured 3.09:1 before --pt-on-gold existed, and the dark set's
+    deep gold as link text measured 3.42:1 on the light page.
+    """
+
+    # 4.5:1 for text a reader has to read.
+    TEXT_PAIRS = (
+        ("--pt-text", "--pt-bg"),
+        ("--pt-text", "--pt-surface"),
+        ("--pt-text-muted", "--pt-surface"),
+        ("--pt-text-dim", "--pt-bg"),
+        ("--pt-gold", "--pt-bg"),
+        ("--pt-gold", "--pt-gold-soft"),
+        ("--pt-on-gold", "--pt-gold"),
+    )
+    # 3:1 for a status dot or badge, which is UI, not body text.
+    UI_PAIRS = (
+        ("--pt-ok", "--pt-surface"),
+        ("--pt-live", "--pt-surface"),
+        ("--pt-offline", "--pt-surface"),
+    )
+
+    @staticmethod
+    def channel(value: int) -> float:
+        value /= 255.0
+        return value / 12.92 if value <= 0.04045 else ((value + 0.055) / 1.055) ** 2.4
+
+    @classmethod
+    def luminance(cls, colour: str) -> float:
+        red, green, blue = (int(colour.lstrip("#")[i:i + 2], 16) for i in (0, 2, 4))
+        return 0.2126 * cls.channel(red) + 0.7152 * cls.channel(green) + 0.0722 * cls.channel(blue)
+
+    @classmethod
+    def contrast(cls, first: str, second: str) -> float:
+        high, low = sorted((cls.luminance(first), cls.luminance(second)), reverse=True)
+        return (high + 0.05) / (low + 0.05)
+
+    def test_every_text_pair_reaches_aa_in_both_themes(self):
+        for theme, marker in (("dark", ":root {"), ("light", ':root[data-theme="light"]')):
+            tokens = custom_properties(block_after(marker))
+            for pairs, floor in ((self.TEXT_PAIRS, 4.5), (self.UI_PAIRS, 3.0)):
+                for foreground, background in pairs:
+                    with self.subTest(theme=theme, pair=f"{foreground} on {background}"):
+                        ratio = self.contrast(tokens[foreground].strip(), tokens[background].strip())
+                        self.assertGreaterEqual(
+                            round(ratio, 2), floor,
+                            f"{theme}: {foreground} on {background} is {ratio:.2f}:1 (needs {floor})",
+                        )
+
+    def test_the_on_gold_token_is_documented(self):
+        self.assertIn("--pt-on-gold", DESIGN)
 
 
 class NoColourLiteralsTest(unittest.TestCase):

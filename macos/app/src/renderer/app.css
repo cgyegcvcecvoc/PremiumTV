@@ -84,7 +84,7 @@ html, body {
 .brand-mark {
   width: 26px; height: 26px; border-radius: 7px;
   background: linear-gradient(150deg, var(--gold), var(--gold-deep));
-  color: var(--pt-gold-soft);
+  color: var(--pt-on-gold);
   font-size: 11px; font-weight: 800;
   display: grid; place-items: center;
   letter-spacing: -0.3px;
@@ -367,7 +367,7 @@ dl.meta dd { margin: 0; word-break: break-all; user-select: text; }
 .btn-primary {
   background: linear-gradient(180deg, var(--gold), var(--gold-deep));
   border-color: transparent;
-  color: var(--pt-gold-soft);
+  color: var(--pt-on-gold);
   font-weight: 700;
 }
 .btn-primary:hover { background: color-mix(in srgb, var(--pt-gold) 85%, var(--pt-paper)); }
@@ -1349,7 +1349,7 @@ input:focus-visible,
   text-transform: uppercase; padding: 7px 14px; cursor: pointer;
 }
 .vod-chip[aria-pressed="true"] {
-  background: var(--gold); border-color: var(--gold); color: var(--pt-gold-soft);
+  background: var(--gold); border-color: var(--gold); color: var(--pt-on-gold);
 }
 .vod-chip:focus-visible { border-color: var(--gold); }
 .vod-coming-soon {

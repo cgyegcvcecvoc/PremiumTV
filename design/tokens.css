@@ -28,6 +28,7 @@
   --pt-gold: #edc66d;
   --pt-gold-deep: #a97b16;
   --pt-gold-soft: #332d21;
+  --pt-on-gold: #141619;
   --pt-gold-glow: rgba(237, 198, 109, 0.16);
   --pt-paper: #f7efdc;
   --pt-blue: #4f8cff;
@@ -95,12 +96,15 @@
   /* Text. */
   --pt-text: #1d1c19;
   --pt-text-muted: #615e57;
-  --pt-text-dim: #8a867d;
+  --pt-text-dim: #6f6b62;
 
-  /* Brand and accents. */
-  --pt-gold: #a97b16;
-  --pt-gold-deep: #7c5a10;
+  /* Brand and accents. Gold text needs 4.5:1 on the light page, so the light
+     set uses a darker step of the same hue rather than the dark set's deep
+     gold (which reached only 3.4:1). */
+  --pt-gold: #7c5a10;
+  --pt-gold-deep: #5f430a;
   --pt-gold-soft: #f3e7c8;
+  --pt-on-gold: #ffffff;
   --pt-gold-glow: rgba(169, 123, 22, 0.15);
   --pt-paper: #efe2c0;
   --pt-blue: #2f6fe0;
@@ -110,7 +114,7 @@
 
   /* Status. One red for on-air, one for dead/error — never a new shade. */
   --pt-live: #c22e22;
-  --pt-ok: #1f9d55;
+  --pt-ok: #167d43;
   --pt-offline: #c04a3d;
 
   /* Radii. */
