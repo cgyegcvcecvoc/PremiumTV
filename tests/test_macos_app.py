@@ -87,7 +87,9 @@ class MacPackagingTests(unittest.TestCase):
         electron = json.loads(text(PACKAGE))["devDependencies"]["electron"]
         major = int(re.search(r"(\d+)", electron).group(1))
         self.assertLess(major, 44, "Electron >= 44 cannot run on macOS 12")
-        self.assertEqual(electron, "43.8.7")
+        # 43.x minor/patch bumps stay allowed (Dependabot's ignore rule covers
+        # majors only); the lockfile test below proves they land together.
+        self.assertRegex(electron, r"^43\.\d+\.\d+$")
 
     def test_the_lockfile_agrees_with_the_declared_electron_pin(self):
         # issue #180: package.json and the lockfile disagreed with the test and
