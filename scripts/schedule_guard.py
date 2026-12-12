@@ -22,6 +22,17 @@ playlists.
 The schedule is read from the workflow file rather than duplicated here, so the
 guard can never drift away from the crons GitHub actually fires.
 
+Two rules keep the coverage table honest (see docs/SCHEDULE-GUARD-2026-12-10.md):
+
+* a scheduled run covers a slot only when it started within
+  `COVERAGE_WINDOW_MINUTES` of the slot's intended time. The 2026-12-10 8:17 PM
+  slot was "covered" by a run that started 14h 09m late, so the table showed a
+  covered slot where sixteen hours had no verified check at all;
+* a catch-up this guard dispatched for a slot covers *that* slot however late it
+  is, because the dispatch names the slot it answers (`scheduled_for_utc`) and
+  records `catch_up: true`. That keeps a long outage recoverable without letting
+  GitHub's own delayed runs claim coverage they never gave.
+
 Sub-commands (note: the shared options come *before* the sub-command):
 
     python scripts/schedule_guard.py [--summary-file F] [--dry-run] check
@@ -76,6 +87,12 @@ COOLDOWN_MINUTES = 25
 # minutes later by a catch-up scrape for the 4:41 PM slot - the same playlist,
 # verified twice, for no benefit.
 FRESHNESS_MINUTES = 45
+# How late a run of the slot's own type may start and still count as covering it.
+# This must stay well below the tightest gap between two slots (03:07 -> 06:23 is
+# 196 minutes) so one run can never stand in for two slots. The old rule allowed
+# 24 hours, which counted the 2026-12-10 8:17 PM run - started 14h 09m late - as
+# covering a slot it never covered.
+COVERAGE_WINDOW_MINUTES = 90
 # Run outcomes that count as covering a slot. "failed" covered nothing, and an
 # "unchecked" merge never publishes PremiumTV.m3u, so it cannot satisfy a slot
 # whose whole purpose is a verified link check.
@@ -361,13 +378,19 @@ def load_run_history(path: Path = DEFAULT_HISTORY) -> list[dict]:
 
 
 def covering_run(slot: Slot, runs: list[dict],
-                 freshness_minutes: int = FRESHNESS_MINUTES) -> dict | None:
+                 freshness_minutes: int = FRESHNESS_MINUTES,
+                 coverage_window_minutes: int = COVERAGE_WINDOW_MINUTES) -> dict | None:
     """A recorded run that already did this slot's job.
 
-    A run covers a slot in either of two ways:
+    A run covers a slot in one of three ways:
 
-    * it has the slot's own run type and started in the 24 hours after the slot
-      came due - this is what lets a catch-up that lands hours late still count;
+    * it has the slot's own run type and started between five minutes before the
+      slot and `coverage_window_minutes` after it. The window is deliberately
+      short: a scheduled run that starts fourteen hours late did not verify the
+      playlist the slot asked for, and calling it coverage hid a real gap;
+    * it was dispatched by this guard *for* this slot - `catch_up: true` and a
+      `scheduled_for_utc` equal to the slot's intended time. A catch-up is the
+      deliberate answer to that slot, so its lateness does not matter;
     * or it is any successful **checked** run that started within
       `freshness_minutes` of the slot, so a manual re-scrape just before or just
       after a slot is not immediately repeated by the guard.
@@ -378,7 +401,7 @@ def covering_run(slot: Slot, runs: list[dict],
     """
     if slot.start_utc is None:
         return None
-    window_end = slot.start_utc + dt.timedelta(hours=24)
+    window_end = slot.start_utc + dt.timedelta(minutes=coverage_window_minutes)
     early_tolerance = slot.start_utc - dt.timedelta(minutes=5)
     fresh_from = slot.start_utc - dt.timedelta(minutes=freshness_minutes)
     fresh_to = slot.start_utc + dt.timedelta(minutes=freshness_minutes)
@@ -389,6 +412,10 @@ def covering_run(slot: Slot, runs: list[dict],
         if run.get("status") not in COVERING_STATUSES or run.get("exit_code", 1) != 0:
             continue
         if run.get("run_type") == slot.run_type and early_tolerance <= started < window_end:
+            return run
+        scheduled_for = parse_iso(run.get("scheduled_for_utc") or "")
+        if run.get("catch_up") and scheduled_for is not None \
+                and abs((scheduled_for - slot.start_utc).total_seconds()) <= 60:
             return run
         if run.get("checked") and fresh_from <= started <= fresh_to:
             return run
@@ -462,8 +489,14 @@ def scrape_is_busy(repo: str, token: str, workflow: str = "scrape.yml",
         return True, f"could not read recent runs ({exc}); retrying next cycle"
     now = now or dt.datetime.now(dt.timezone.utc)
     stale_pending: list[str] = []
+    # A failed scrape never reaches run-history.jsonl (the tests run before the
+    # scraper), so the coverage table alone cannot show that publishing is
+    # wedged. Name the last conclusion here so the guard summary says it.
+    last_completed: dict | None = None
     for run in data.get("workflow_runs", []):
         status = str(run.get("status", "")).lower()
+        if status == "completed" and last_completed is None:
+            last_completed = run
         started = parse_iso(run.get("run_started_at") or run.get("created_at") or "")
         age = (now - started).total_seconds() / 60.0 if started else None
         if status == "in_progress":
@@ -478,14 +511,25 @@ def scrape_is_busy(repo: str, token: str, workflow: str = "scrape.yml",
             return True, f"run {run.get('id')} started {int(age)} min ago"
     if stale_pending:
         return False, "stale pending run(s) will be superseded: " + ", ".join(stale_pending)
+    if last_completed is not None:
+        conclusion = str(last_completed.get("conclusion") or "").lower()
+        if conclusion in {"failure", "timed_out", "startup_failure", "cancelled"}:
+            when = parse_iso(last_completed.get("run_started_at") or "")
+            stamp = f" started {when:%Y-%m-%dT%H:%MZ}" if when else ""
+            return False, (f"idle; last run {last_completed.get('id')}{stamp} ended "
+                           f"{conclusion} - publishing is not landing")
     return False, "idle"
 
 
 def dispatch_scrape(repo: str, token: str, label: str, scheduled_for: str) -> None:
     gh_api(f"/repos/{repo}/dispatches", token, method="POST", payload={
         "event_type": "scrape-now",
+        # catch_up tells scrape.yml and the run history that this run is the
+        # guard's deliberate answer to `scheduled_for`, not a scheduled run that
+        # GitHub started late. Only the former may cover a slot after the
+        # coverage window.
         "client_payload": {"label": label, "scheduled_for": scheduled_for,
-                           "triggered_by": "schedule-guard"},
+                           "catch_up": True, "triggered_by": "schedule-guard"},
     })
 
 
@@ -494,7 +538,8 @@ def dispatch_scrape(repo: str, token: str, label: str, scheduled_for: str) -> No
 # --------------------------------------------------------------------------- #
 def evaluate(slots: list[Slot], runs: list[dict], now: dt.datetime,
              grace_minutes: int = GRACE_MINUTES, lookback_days: int = LOOKBACK_DAYS,
-             freshness_minutes: int = FRESHNESS_MINUTES) -> list[Slot]:
+             freshness_minutes: int = FRESHNESS_MINUTES,
+             coverage_window_minutes: int = COVERAGE_WINDOW_MINUTES) -> list[Slot]:
     """Attach today's (and yesterday's late) start time and coverage to each slot."""
     horizon = now - dt.timedelta(days=lookback_days)
     for slot in slots:
@@ -508,7 +553,7 @@ def evaluate(slots: list[Slot], runs: list[dict], now: dt.datetime,
             slot.state = "not-due"
             continue
         slot.start_utc = start
-        run = covering_run(slot, runs, freshness_minutes)
+        run = covering_run(slot, runs, freshness_minutes, coverage_window_minutes)
         if run is not None:
             covered_at = parse_iso(run.get("started_utc", ""))
             slot.covered_by = str(run.get("run_id", ""))
@@ -583,7 +628,8 @@ def cmd_check(args: argparse.Namespace) -> int:
         return 1
     slots = evaluate(load_schedule(workflow), load_run_history(Path(args.history)), now,
                      grace_minutes=args.grace, lookback_days=args.lookback_days,
-                     freshness_minutes=args.freshness)
+                     freshness_minutes=args.freshness,
+                     coverage_window_minutes=args.coverage_window)
     for slot in slots:
         log(f"[guard] {slot.label:<26} cron='{slot.cron}' tz={slot.timezone} "
             f"state={slot.state} delay={format_delay(slot.delay_minutes)}")
@@ -594,6 +640,12 @@ def cmd_check(args: argparse.Namespace) -> int:
         repo, token, cooldown_minutes=args.cooldown) if repo else (False, "no repository configured")
     log(f"[guard] scrape workflow: {'busy' if busy else 'idle'} ({busy_reason})")
 
+    # A scheduled guard that cannot dispatch is a broken safety net, not a
+    # successful check: report it in the exit code so the workflow turns red.
+    # The old workflow defaulted an empty `inputs.dry_run` to "true" on schedule
+    # events, so every automatic guard cycle was a dry run that exited 0 - the
+    # silent failure behind the 2026-12-10 gap.
+    exit_code = 0
     dispatched = ""
     due = overdue_slots(slots)
     if due and not busy:
@@ -604,6 +656,9 @@ def cmd_check(args: argparse.Namespace) -> int:
             why = "dry run" if args.dry_run else "no repository/token available"
             log(f"[guard] would dispatch catch-up for '{slot.label}' -> {label} ({why})")
             dispatched = f"{label} (not sent: {why})"
+            if args.require_dispatch and not args.dry_run:
+                log("[guard] ERROR --require-dispatch is set but no dispatch was possible")
+                exit_code = 3
         else:
             try:
                 dispatch_scrape(repo, token, label, scheduled_for)
@@ -613,9 +668,11 @@ def cmd_check(args: argparse.Namespace) -> int:
                 detail = exc.read().decode("utf-8", "replace")[:300] if exc.fp else str(exc)
                 log(f"[guard] ERROR dispatching catch-up: HTTP {exc.code} {detail}")
                 dispatched = f"{label} (dispatch failed: HTTP {exc.code})"
+                exit_code = 3
             except (urllib.error.URLError, OSError, ValueError) as exc:
                 log(f"[guard] ERROR dispatching catch-up: {exc}")
                 dispatched = f"{label} (dispatch failed: {exc})"
+                exit_code = 3
     elif due and busy:
         log(f"[guard] {len(due)} slot(s) overdue but the scrape workflow is busy; will retry next cycle")
         dispatched = f"deferred, {len(due)} slot(s) overdue ({busy_reason})"
@@ -626,14 +683,15 @@ def cmd_check(args: argparse.Namespace) -> int:
         Path(args.summary_file).write_text(
             make_report_markdown(slots, now, busy, busy_reason, dispatched), encoding="utf-8")
         log(f"[guard] summary written to {args.summary_file}")
-    return 0
+    return exit_code
 
 
 def cmd_report(args: argparse.Namespace) -> int:
     now = dt.datetime.now(dt.timezone.utc)
     slots = evaluate(load_schedule(Path(args.workflow)), load_run_history(Path(args.history)), now,
                      grace_minutes=args.grace, lookback_days=args.lookback_days,
-                     freshness_minutes=args.freshness)
+                     freshness_minutes=args.freshness,
+                     coverage_window_minutes=args.coverage_window)
     sys.stdout.write(make_report_markdown(slots, now, False, "not checked (--report)"))
     return 0
 
@@ -677,8 +735,13 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--freshness", type=int, default=FRESHNESS_MINUTES,
                     help="a successful checked run within this many minutes of a slot "
                          "covers it, whatever its run type")
+    ap.add_argument("--coverage-window", type=int, default=COVERAGE_WINDOW_MINUTES,
+                    help="how many minutes after a slot a run of its own type may start "
+                         "and still count as covering it")
     ap.add_argument("--summary-file", default="", help="write the markdown report here")
     ap.add_argument("--dry-run", action="store_true", help="report only; never dispatch")
+    ap.add_argument("--require-dispatch", action="store_true",
+                    help="exit 3 when a due slot could not be dispatched (scheduled CI runs)")
     ap.add_argument("--no-api", action="store_true", help="do not query the GitHub API")
     sub = ap.add_subparsers(dest="command", required=True)
 

@@ -326,6 +326,18 @@ class BusyWorkflowTest(unittest.TestCase):
         self.assertTrue(busy)
         self.assertIn("in_progress", reason)
 
+    def test_a_failed_last_run_is_named_in_the_reason(self):
+        # A scrape that fails before the scraper writes no history entry, so the
+        # summary must say why publishing is not landing.
+        busy, reason = self.status([{
+            "id": 15, "status": "completed", "conclusion": "failure",
+            "run_started_at": "2026-09-29T13:00:00Z",
+        }])
+        self.assertFalse(busy)
+        self.assertIn("15", reason)
+        self.assertIn("failure", reason)
+        self.assertIn("not landing", reason)
+
     def test_recent_completed_run_honours_the_cooldown(self):
         busy, reason = self.status([{
             "id": 14, "status": "completed", "run_started_at": "2026-09-29T14:48:00Z",
@@ -361,11 +373,41 @@ class CoverageTest(unittest.TestCase):
         self.assertEqual(slot.state, "due-soon")
         self.assertEqual(guard.overdue_slots([slot]), [])
 
-    def test_late_run_still_covers_its_slot(self):
-        runs = [run_entry("2026-09-29T13:51:00Z", "regular_check")]
+    def test_a_run_inside_the_coverage_window_covers_its_slot(self):
+        # 85 minutes late is a normal GitHub delay: still the same slot.
+        runs = [run_entry("2026-09-29T08:32:00Z", "regular_check")]
         [slot] = self.states([self.slot()], runs)
         self.assertEqual(slot.state, "covered")
-        self.assertAlmostEqual(slot.delay_minutes, 404.0, places=1)
+        self.assertAlmostEqual(slot.delay_minutes, 85.0, places=1)
+
+    def test_a_run_past_the_coverage_window_does_not_cover_its_slot(self):
+        # 95 minutes late is a different moment in the day; the slot is a gap.
+        runs = [run_entry("2026-09-29T08:42:00Z", "regular_check")]
+        [slot] = self.states([self.slot()], runs)
+        self.assertEqual(slot.state, "overdue")
+        self.assertEqual(slot.covered_by, "")
+
+    def test_a_catch_up_dispatched_for_the_slot_covers_it_however_late(self):
+        # The guard's own answer to a slot counts as that slot's coverage, so a
+        # long outage recovers instead of dispatching for ever.
+        late = run_entry("2026-09-29T13:51:00Z", "regular_check")
+        late.update({"catch_up": True, "scheduled_for_utc": "2026-09-29T07:07:00Z"})
+        [slot] = self.states([self.slot()], [late])
+        self.assertEqual(slot.state, "covered")
+
+    def test_a_catch_up_for_a_different_slot_does_not_cover_this_one(self):
+        late = run_entry("2026-09-29T13:51:00Z", "regular_check")
+        late.update({"catch_up": True, "scheduled_for_utc": "2026-09-29T10:23:00Z"})
+        [slot] = self.states([self.slot()], [late])
+        self.assertEqual(slot.state, "overdue")
+
+    def test_a_scheduled_run_claiming_the_slot_is_still_bounded(self):
+        # A GitHub-delayed *scheduled* run also reports scheduled_for_utc. Only
+        # the catch-up flag lets a run escape the coverage window.
+        late = run_entry("2026-09-29T13:51:00Z", "regular_check")
+        late.update({"catch_up": False, "scheduled_for_utc": "2026-09-29T07:07:00Z"})
+        [slot] = self.states([self.slot()], [late])
+        self.assertEqual(slot.state, "overdue")
 
     def test_punctual_run_covers_its_slot(self):
         [slot] = self.states([self.slot()], [run_entry("2026-09-29T07:09:00Z", "regular_check")])
@@ -476,6 +518,107 @@ class CoverageTest(unittest.TestCase):
         self.assertEqual([slot.state for slot in slots], ["covered", "overdue"])
 
 
+class December10RegressionTest(unittest.TestCase):
+    """The coverage bug behind the 2026-12-10 gap, in its exact shape.
+
+    playlists/run-history.jsonl for that day holds two checked runs: the 03:07
+    daily scrape at 23:22:37Z (15h late) and the 20:17 recheck at 15:25:50Z the
+    next afternoon (14h 09m late). The old 24-hour coverage window counted the
+    second as covering 2026-12-10T01:17:00Z, so the guard's table showed the slot
+    covered and no catch-up was ever dispatched.
+    """
+
+    WORKFLOW = REPO / ".github" / "workflows" / "scrape.yml"
+    HISTORY = [
+        {"run_id": "20261209T232237Z-3226", "started_utc": "2026-12-09T23:22:37Z",
+         "label": "3:07 AM daily scrape", "run_type": "regular_check",
+         "status": "warning", "exit_code": 0, "checked": True},
+        {"run_id": "20261210T152550Z-3730", "started_utc": "2026-12-10T15:25:50Z",
+         "label": "8:17 PM recheck", "run_type": "recheck",
+         "status": "warning", "exit_code": 0, "checked": True},
+    ]
+
+    def slots(self, now):
+        return guard.evaluate(guard.load_schedule(self.WORKFLOW), self.HISTORY, now)
+
+    def test_the_evening_slot_is_a_gap_not_coverage(self):
+        evening = next(s for s in self.slots(at("2026-12-10T15:35:00Z")) if s.cron == "17 20 * * *")
+        self.assertEqual(evening.start_utc, at("2026-12-10T01:17:00Z"))
+        self.assertEqual(evening.state, "overdue")
+        self.assertEqual(evening.covered_by, "")
+        self.assertGreater(evening.delay_minutes, 800)
+
+    def test_the_overnight_slot_is_not_covered_by_a_run_15_hours_late(self):
+        # At 23:30 UTC on 12-09 the 3:07 AM slot (08:07Z) is 15h 23m old. The
+        # 23:22:37Z daily scrape started 15h 16m late and the old rule counted it
+        # as covering this slot.
+        nightly = next(s for s in self.slots(at("2026-12-09T23:30:00Z")) if s.cron == "7 3 * * *")
+        self.assertEqual(nightly.start_utc, at("2026-12-09T08:07:00Z"))
+        self.assertEqual(nightly.covered_by, "")
+        self.assertEqual(nightly.state, "overdue")
+
+    def test_a_guard_catch_up_for_that_slot_does_cover_it(self):
+        # The recovery path: the guard answers the gap with a named catch-up, and
+        # that run clears the slot without loosening the rule for scheduled runs.
+        catch_up = dict(self.HISTORY[1], catch_up=True,
+                        scheduled_for_utc="2026-12-10T01:17:00Z")
+        slots = guard.evaluate(guard.load_schedule(self.WORKFLOW),
+                               [self.HISTORY[0], catch_up], at("2026-12-10T15:35:00Z"))
+        evening = next(s for s in slots if s.cron == "17 20 * * *")
+        self.assertEqual(evening.state, "covered")
+        self.assertEqual(evening.covered_by, "20261210T152550Z-3730")
+
+    def test_the_freshness_rule_is_what_kept_the_table_looking_healthy(self):
+        # The 15:25:50 run started 44.8 minutes after the 9:41 AM slot, inside
+        # the 45-minute freshness window: one slot covered, the sixteen hours
+        # before it invisible.
+        morning = next(s for s in self.slots(at("2026-12-10T15:35:00Z")) if s.cron == "41 9 * * *")
+        self.assertEqual(morning.start_utc, at("2026-12-10T14:41:00Z"))
+        self.assertEqual(morning.covered_by, "20261210T152550Z-3730")
+
+    def test_the_gap_is_dispatchable_and_the_catch_up_clears_it(self):
+        due = guard.overdue_slots(self.slots(at("2026-12-10T15:35:00Z")))
+        self.assertIn("17 20 * * *", [slot.cron for slot in due])
+
+
+class DispatchPayloadTest(unittest.TestCase):
+    def test_a_dispatch_names_the_slot_and_claims_the_catch_up(self):
+        with patch.object(guard, "gh_api") as api:
+            guard.dispatch_scrape("owner/repo", "t0ken", "8:17 PM recheck (catch-up +14h 09m)",
+                                  "2026-12-10T01:17:00Z")
+        self.assertEqual(api.call_args.kwargs["method"], "POST")
+        payload = api.call_args.kwargs["payload"]
+        self.assertEqual(payload["event_type"], "scrape-now")
+        self.assertTrue(payload["client_payload"]["catch_up"])
+        self.assertEqual(payload["client_payload"]["scheduled_for"], "2026-12-10T01:17:00Z")
+
+
+class ScheduledDispatchContractTest(unittest.TestCase):
+    """The guard workflow must be able to dispatch from its schedule trigger."""
+
+    WORKFLOW = (REPO / ".github" / "workflows" / "schedule-guard.yml").read_text(encoding="utf-8")
+
+    def test_the_scheduled_cycle_requires_a_dispatch(self):
+        self.assertIn("EVENT_NAME: ${{ github.event_name }}", self.WORKFLOW)
+        self.assertIn('if [ "$EVENT_NAME" != "workflow_dispatch" ]; then', self.WORKFLOW)
+        self.assertIn("--require-dispatch", self.WORKFLOW)
+
+    def test_an_empty_input_is_not_a_dry_run_on_schedule(self):
+        # `inputs.dry_run` is empty on a schedule event. The old line defaulted
+        # that empty value to true, so every automatic cycle was a dry run that
+        # exited 0 - the silent dispatch failure behind the 2026-12-10 gap.
+        self.assertNotIn('if [ "${DRY_RUN:-true}" = "true" ]; then args+=(--dry-run); fi',
+                         self.WORKFLOW)
+        self.assertIn('elif [ "${DRY_RUN:-true}" = "true" ]; then', self.WORKFLOW)
+
+    def test_the_crons_and_timezones_are_untouched(self):
+        slots = guard.load_schedule(REPO / ".github" / "workflows" / "scrape.yml")
+        self.assertEqual([slot.cron for slot in slots], [
+            "7 3 * * *", "23 6 * * *", "41 9 * * *", "53 12 * * *",
+            "41 16 * * *", "17 20 * * *", "29 23 * * *"])
+        self.assertTrue(all(slot.timezone == "America/New_York" for slot in slots))
+
+
 class CatchUpLabelTest(unittest.TestCase):
     def test_catch_up_labels_keep_their_run_type(self):
         # The guard appends "(catch-up +6h 51m)"; classify_run must still work.
@@ -502,7 +645,7 @@ class ReportTest(unittest.TestCase):
         now = at("2026-09-29T15:00:00Z")
         slots = guard.evaluate(
             guard.load_schedule(REPO / ".github" / "workflows" / "scrape.yml"),
-            [run_entry("2026-09-29T13:51:00Z", "regular_check", run_id="abc123")],
+            [run_entry("2026-09-29T07:20:00Z", "regular_check", run_id="abc123")],
             now,
         )
         markdown = guard.make_report_markdown(slots, now, False, "idle", "")
@@ -512,6 +655,19 @@ class ReportTest(unittest.TestCase):
         self.assertIn("covered", markdown)
         self.assertIn("abc123", markdown)
         self.assertIn("**Overdue slots:**", markdown)
+
+    def test_report_shows_the_2026_12_10_gap_as_overdue(self):
+        # The shape that was hidden: one stale run and a slot sixteen hours older
+        # than it, printed as overdue rather than covered.
+        now = at("2026-12-10T15:35:00Z")
+        slots = guard.evaluate(
+            guard.load_schedule(REPO / ".github" / "workflows" / "scrape.yml"),
+            [run_entry("2026-12-10T15:25:50Z", "recheck", run_id="late")],
+            now,
+        )
+        markdown = guard.make_report_markdown(slots, now, False, "idle", "")
+        self.assertIn("| overdue |", markdown)
+        self.assertIn("+14h 18m", markdown)
 
     def test_report_mentions_a_dispatch(self):
         now = at("2026-09-29T15:00:00Z")
@@ -563,6 +719,37 @@ class CommandLineTest(unittest.TestCase):
             self.assertTrue(summary.exists(), "the step summary must be written")
             self.assertIn("## Schedule guard", summary.read_text(encoding="utf-8"))
         self.assertIn("3:07 AM daily scrape", out)
+
+    def test_require_dispatch_fails_when_it_cannot_dispatch(self):
+        # A scheduled guard whose dispatch cannot be sent must be red, not green.
+        with tempfile.TemporaryDirectory() as temp:
+            history = Path(temp) / "run-history.jsonl"
+            history.write_text("", encoding="utf-8")
+            with redirect_stdout(io.StringIO()):
+                code = guard.main(["--workflow", str(self.workflow), "--history", str(history),
+                                   "--require-dispatch", "--no-api", "check"])
+        self.assertEqual(code, 3)
+
+    def test_a_refused_dispatch_fails_the_step(self):
+        with tempfile.TemporaryDirectory() as temp:
+            history = Path(temp) / "run-history.jsonl"
+            history.write_text("", encoding="utf-8")
+            with patch.object(guard, "dispatch_scrape", side_effect=urllib.error.HTTPError(
+                    "https://api.github.com/dispatches", 403, "Forbidden", {}, None)):
+                with redirect_stdout(io.StringIO()):
+                    code = guard.main(["--workflow", str(self.workflow), "--history", str(history),
+                                       "--repo", "owner/repo", "--token", "t",
+                                       "--require-dispatch", "--no-api", "check"])
+        self.assertEqual(code, 3)
+
+    def test_a_dry_run_never_fails_the_step(self):
+        with tempfile.TemporaryDirectory() as temp:
+            history = Path(temp) / "run-history.jsonl"
+            history.write_text("", encoding="utf-8")
+            with redirect_stdout(io.StringIO()):
+                code = guard.main(["--workflow", str(self.workflow), "--history", str(history),
+                                   "--dry-run", "--require-dispatch", "--no-api", "check"])
+        self.assertEqual(code, 0)
 
     def test_check_reports_nothing_to_do_when_covered(self):
         now = dt.datetime.now(UTC)

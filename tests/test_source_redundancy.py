@@ -143,7 +143,10 @@ class ConfiguredSourceTests(unittest.TestCase):
 
     def test_the_github_hosted_sources_have_a_backup_address(self):
         by_name = {source["name"]: source for source in config()["sources"]}
-        for name in ("aria", "aria-plus", "doms9", "iptv-org", "free-tv", "pluto-us",
+        # pluto-us is absent on purpose: it is a JSON lineup imported from
+        # Pluto's API (type "pluto"), not a GitHub-hosted M3U, so it has no
+        # mirror to keep in step. tests/test_pluto_source.py covers it.
+        for name in ("aria", "aria-plus", "doms9", "iptv-org", "free-tv",
                      "aria-overseas", "vbskycn-iptv"):
             with self.subTest(name=name):
                 source = by_name[name]

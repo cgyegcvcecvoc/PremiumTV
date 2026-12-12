@@ -15,6 +15,7 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
@@ -68,6 +69,43 @@ class ExpectedSetTests(unittest.TestCase):
         self.assertFalse({name for name in optional} & set(required))
         self.assertIn("PremiumTV-1.1.29-linux-x64.AppImage", optional)
         self.assertIn("SHA256SUMS-linux.txt", optional)
+
+
+EXTRA_PLATFORM = verify.PlatformGroup(
+    key="windows",
+    build_workflow="Build PremiumTV Windows",
+    files=("PremiumTV-{version}-windows-x64.exe", "SHA256SUMS-windows.txt"),
+)
+
+
+class SingleSourceTests(unittest.TestCase):
+    """The required set is derived from one table, so a platform cannot skip it."""
+
+    def test_a_new_platform_joins_the_required_set_and_the_publish_gate(self):
+        with mock.patch.object(verify, "PLATFORM_ASSETS",
+                               verify.PLATFORM_ASSETS + (EXTRA_PLATFORM,)):
+            names = verify.required_assets("1.1.29")
+            self.assertIn("PremiumTV-1.1.29-windows-x64.exe", names)
+            self.assertIn("SHA256SUMS-windows.txt", names)
+            # One entry here is the whole registration: the gate that fails a
+            # release now demands the new files with no YAML or test edit.
+            present = [name for name in names if name != "SHA256SUMS-windows.txt"]
+            report = verify.verify([release("1.1.29", names=present)], "1.1.29")
+            self.assertFalse(report["complete"])
+            self.assertEqual(report["missing"], ["SHA256SUMS-windows.txt"])
+            self.assertEqual(
+                [group["key"] for group in verify.required_groups("1.1.29")],
+                ["android", "macos", "windows"],
+            )
+
+    def test_every_required_file_has_exactly_one_owning_build(self):
+        owners: dict[str, list[str]] = {}
+        for group in verify.required_groups("1.1.29"):
+            self.assertTrue(group["build_workflow"], "a group must name its workflow")
+            for name in group["files"]:
+                owners.setdefault(name, []).append(group["key"])
+        self.assertEqual(sorted(owners), sorted(verify.required_assets("1.1.29")))
+        self.assertEqual({}, {name: keys for name, keys in owners.items() if len(keys) > 1})
 
 
 class VerifyTests(unittest.TestCase):
@@ -211,6 +249,33 @@ class CommandLineTests(unittest.TestCase):
         self.assertEqual(report["tag"], "v1.1.29")
 
 
+class RequiredCliTests(unittest.TestCase):
+    def run_cli(self, *args: str) -> subprocess.CompletedProcess:
+        return subprocess.run(
+            [sys.executable, str(ROOT / "scripts" / "verify_release_assets.py"), *args],
+            cwd=ROOT, capture_output=True, text=True, timeout=120,
+        )
+
+    def test_one_build_can_ask_for_its_own_files_offline(self):
+        result = self.run_cli("--version", "1.1.29", "--required", "--group", "macos")
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+        self.assertEqual(result.stdout.split(), verify.required_groups("1.1.29")[1]["files"])
+
+    def test_the_whole_required_set_is_available_as_json(self):
+        result = self.run_cli("--version", "1.1.29", "--required", "--json")
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+        payload = json.loads(result.stdout)
+        self.assertEqual(payload["required"], verify.required_assets("1.1.29"))
+        self.assertEqual([group["key"] for group in payload["groups"]], ["android", "macos"])
+        self.assertEqual([group["build_workflow"] for group in payload["groups"]],
+                         ["Build PremiumTV Android APK", "Build PremiumTV macOS DMG + PKG"])
+
+    def test_an_unknown_group_is_refused(self):
+        result = self.run_cli("--version", "1.1.29", "--required", "--group", "beos")
+        self.assertEqual(result.returncode, 2)
+        self.assertIn("unknown build group", result.stderr)
+
+
 class WorkflowWiringTests(unittest.TestCase):
     def test_the_publish_workflow_waits_with_the_verifier_then_confirms_the_site(self):
         workflow = text(".github/workflows/publish-release.yml")
@@ -240,6 +305,50 @@ class WorkflowWiringTests(unittest.TestCase):
         workflow = text(".github/workflows/pages.yml")
         self.assertIn('scripts/verify_release_assets.py --tag "$TAG" --wait', workflow)
         self.assertNotIn('required="PremiumTV-$version-debug.apk"', workflow)
+
+    def test_the_publish_gate_cannot_end_green_on_an_incomplete_report(self):
+        workflow = text(".github/workflows/publish-release.yml")
+        # The verifier exits non-zero on an incomplete set; the step that reads
+        # its JSON locks the same door a second time.
+        self.assertIn('sys.exit(1)', workflow)
+        self.assertIn('if not report["complete"]:', workflow)
+        self.assertIn('--wait 3900', workflow)
+
+    def test_each_build_checks_its_own_upload_and_fails_a_tag_build_loudly(self):
+        for path, group in ((".github/workflows/android-build.yml", "android"),
+                            (".github/workflows/macos-build.yml", "macos")):
+            with self.subTest(workflow=path):
+                workflow = text(path)
+                attach = workflow[workflow.index("Attach the"):]
+                # The expected names come from the shared table, not a copy.
+                self.assertIn(f'--required --group {group}', attach)
+                # A tag build that attaches nothing is an error, not a quiet exit.
+                self.assertIn("tag_build=true", attach)
+                self.assertIn("::error::", attach)
+                # Uploading is followed by reading the release back.
+                self.assertIn("after the upload", attach)
+
+    def test_the_scheduled_check_waits_for_the_tags_other_builds(self):
+        workflow = text(".github/workflows/release-verify.yml")
+        wait = workflow.index("Let the other installer builds finish")
+        verify_step = workflow.index("Verify the installer set")
+        self.assertLess(wait, verify_step)
+        for marker in ("workflow_run.head_branch", '"in_progress"', "sleep 30"):
+            self.assertIn(marker, workflow)
+
+    def test_no_workflow_keeps_a_second_copy_of_the_asset_list(self):
+        # A count or a version-pinned name in YAML is how a new platform used
+        # to skip the gate: the list lives in the verifier only.
+        for path in (".github/workflows/publish-release.yml",
+                     ".github/workflows/android-build.yml",
+                     ".github/workflows/macos-build.yml",
+                     ".github/workflows/release-verify.yml"):
+            with self.subTest(workflow=path):
+                workflow = text(path)
+                # No count and no find-pattern list standing in for the table.
+                self.assertNotIn('-lt 5', workflow)
+                self.assertNotIn('PremiumTV-${version}-mac-*', workflow)
+                self.assertNotIn('mapfile -t files < <(find installers', workflow)
 
 
 if __name__ == "__main__":

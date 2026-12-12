@@ -1,9 +1,9 @@
 # Category and guide audit
 
-- **Rebuilt:** 2026-12-11 23:21 UTC (2026-12-11 06:21 PM EST)
+- **Rebuilt:** 2026-12-12 15:30 UTC (2026-12-12 10:30 AM EST)
 - **Channels in the main playlist:** 20212
-- **Channels in the category files:** 20154 (groups smaller than 3 stay in the main playlist only)
-- **With guide data:** 5764 (28.6%)
+- **Channels in the category files:** 20156 (groups smaller than 3 stay in the main playlist only)
+- **With guide data:** 5769 (28.6%)
 - **Categories:** 144 groups (58 backup groups)
 
 ## Published category order
@@ -28,25 +28,25 @@
 | 16 | PBS Backups | 25 | 21 |
 | 17 | Game Shows | 43 | 15 |
 | 18 | Game Shows Backups | 48 | 38 |
-| 19 | International | 3316 | 461 |
+| 19 | International | 3316 | 462 |
 | 20 | International Backups | 415 | 161 |
 | 21 | News | 1174 | 285 |
 | 22 | News Backups | 440 | 255 |
-| 23 | Music | 1077 | 212 |
-| 24 | Music Backups | 270 | 148 |
+| 23 | Music | 1077 | 213 |
+| 24 | Music Backups | 270 | 149 |
 | 25 | Movies | 1029 | 273 |
 | 26 | Movies Backups | 348 | 218 |
-| 27 | Entertainment | 847 | 207 |
+| 27 | Entertainment | 847 | 208 |
 | 28 | Entertainment Backups | 335 | 174 |
 | 29 | Religious | 677 | 81 |
 | 30 | Religious Backups | 105 | 32 |
 | 31 | United States | 667 | 301 |
 | 32 | United States Backups | 182 | 135 |
-| 33 | Europe | 434 | 73 |
+| 33 | Europe | 435 | 73 |
 | 34 | Europe Backups | 10 | 3 |
 | 35 | Documentary | 430 | 144 |
 | 36 | Documentary Backups | 171 | 105 |
-| 37 | Kids | 337 | 97 |
+| 37 | Kids | 337 | 96 |
 | 38 | Kids Backups | 116 | 64 |
 | 39 | Canada | 302 | 70 |
 | 40 | Canada Backups | 67 | 34 |
@@ -92,7 +92,7 @@
 | 80 | Family Backups | 11 | 9 |
 | 81 | Local TV | 32 | 0 |
 | 82 | Local TV Backups | 3 | 0 |
-| 83 | Africa | 26 | 0 |
+| 83 | Africa | 26 | 1 |
 | 84 | CREATORS | 17 | 1 |
 | 85 | CREATORS Backups | 3 | 1 |
 | 86 | C. Valenciana | 16 | 1 |
@@ -133,10 +133,10 @@
 | 121 | Rádios | 6 | 0 |
 | 122 | Adelaide | 5 | 4 |
 | 123 | Adelaide Backups | 18 | 17 |
-| 124 | Cantabria | 4 | 0 |
-| 125 | Crime | 4 | 0 |
-| 126 | Drama | 4 | 4 |
-| 127 | Drama Backups | 3 | 3 |
+| 124 | Drama | 5 | 5 |
+| 125 | Drama Backups | 3 | 3 |
+| 126 | Cantabria | 4 | 0 |
+| 127 | Crime | 4 | 0 |
 | 128 | R. de Murcia | 4 | 0 |
 | 129 | Tv Celebrities | 4 | 2 |
 | 130 | 100 ou Mais | 3 | 0 |
@@ -159,7 +159,7 @@
 
 | Playlist | Channels | Groups | Backups |
 |---|---:|---:|---:|
-| [`PremiumTV.m3u`](../PremiumTV.m3u) | 20212 | 174 | 4160 |
+| [`PremiumTV.m3u`](../PremiumTV.m3u) | 20212 | 172 | 4160 |
 | [`Priority_Channels.m3u`](../Priority_Channels.m3u) | 17 | 7 | 4 |
 
 ## Guide matching

@@ -57,7 +57,11 @@ published playlists and shelf:
 
 ```bash
 python scripts/rebuild_playlists.py
-python scripts/rebuild_playlists.py --no-categories playlists/live/USA.m3u playlists/countries/USA.m3u
+# If you also rebuild playlists/live/USA.m3u, regenerate its legacy copy with
+# `python scripts/legacy_sunset.py apply`. Do not run rebuild_playlists.py on
+# playlists/countries/USA.m3u: legacy_sunset.py generates that file, and a
+# rebuild rewrites its header so it no longer matches the live feed byte for
+# byte (tests/test_legacy_sunset.py).
 python scripts/build_categories.py
 python scripts/build_site_data.py
 python scripts/build_site_data.py --check

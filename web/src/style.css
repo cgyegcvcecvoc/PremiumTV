@@ -195,7 +195,7 @@ img {
   font-size: 9px;
   letter-spacing: 1.4px;
   color: var(--gold);
-  border: 1px solid #665737;
+  border: 1px solid color-mix(in srgb, var(--pt-gold) 30%, var(--pt-border));
   border-radius: 4px;
   padding: 2px 5px;
   margin-left: 3px;
@@ -467,7 +467,7 @@ main {
   display: grid;
   gap: 5px;
   font-size: 11px;
-  color: #9aa0a8;
+  color: var(--pt-text-muted);
   text-transform: uppercase;
   letter-spacing: 0.06em;
 }
@@ -477,7 +477,7 @@ main {
   padding: 9px 10px;
   border-radius: 8px;
   border: 1px solid var(--line);
-  background: #1b1c19;
+  background: var(--pt-surface);
   color: var(--text);
   font-size: 13px;
   letter-spacing: normal;
@@ -496,7 +496,7 @@ main {
   padding: 6px 10px;
   border: 1px solid var(--line);
   border-radius: 999px;
-  background: #1b1c19;
+  background: var(--pt-surface);
   color: var(--text);
   transition: border-color var(--pt-motion-fast) var(--pt-ease),
     color var(--pt-motion-fast) var(--pt-ease);
@@ -508,7 +508,7 @@ main {
   color: var(--gold);
 }
 .local-station .muted {
-  color: #8d939b;
+  color: var(--pt-text-dim);
 }
 .category-card {
   position: relative;
@@ -536,8 +536,8 @@ main {
   display: grid;
   place-items: center;
   border-radius: 12px;
-  background: #2b302f;
-  color: #b9c8be;
+  background: var(--pt-surface-raised);
+  color: var(--pt-text-muted);
   flex-shrink: 0;
 }
 .category-art svg {
@@ -545,20 +545,22 @@ main {
   height: 26px;
 }
 .category-card:nth-child(5n + 1) .category-art {
-  background: #343027;
-  color: #dfc084;
+  /* The same 12% wash and 40% ink as the other hues. The gold tile used to
+     be the odd one out (gold-soft wash, gold/paper ink). */
+  background: color-mix(in srgb, var(--pt-gold) 12%, var(--pt-surface-raised));
+  color: color-mix(in srgb, var(--pt-gold) 40%, var(--pt-text));
 }
 .category-card:nth-child(5n + 2) .category-art {
-  background: #292e39;
-  color: #a7bbdf;
+  background: color-mix(in srgb, var(--pt-blue) 12%, var(--pt-surface-raised));
+  color: color-mix(in srgb, var(--pt-blue) 40%, var(--pt-text));
 }
 .category-card:nth-child(5n + 3) .category-art {
-  background: #342b33;
-  color: #d2acc7;
+  background: color-mix(in srgb, var(--pt-live) 12%, var(--pt-surface-raised));
+  color: color-mix(in srgb, var(--pt-live) 40%, var(--pt-text));
 }
 .category-card:nth-child(5n + 4) .category-art {
-  background: #293433;
-  color: #a0c8be;
+  background: color-mix(in srgb, var(--pt-ok) 12%, var(--pt-surface-raised));
+  color: color-mix(in srgb, var(--pt-ok) 40%, var(--pt-text));
 }
 .category-text {
   flex: 1;
@@ -579,7 +581,7 @@ main {
 }
 .category-arrow {
   margin-left: auto;
-  color: #787d84;
+  color: var(--pt-text-dim);
   font-size: 17px;
 }
 .category-context {
@@ -617,10 +619,15 @@ main {
   display: flex;
   align-items: center;
   justify-content: center;
-  background: #22262b;
+  background: var(--pt-surface-raised);
   position: relative;
   padding: 24px 32px;
 }
+/* Provider logos are drawn for dark backgrounds: BBC Comedy, Blaze, CNN
+ * Headlines and CBC News are white art, and on the pale tile of the light
+ * theme they disappeared. A real logo gets the same dark plate the video
+ * stage uses in both themes; the drawn placeholder keeps the theme tile. */
+.channel-logo:has(img) { background: var(--pt-media-bg); }
 .channel-logo img {
   width: 100%;
   height: 100%;
@@ -629,7 +636,7 @@ main {
 .channel-logo > .ph-icon {
   width: 44px;
   height: 44px;
-  color: #89958e;
+  color: var(--pt-text-dim);
 }
 .channel-logo .quality {
   position: absolute;
@@ -637,7 +644,7 @@ main {
   top: 9px;
   font-size: 9px;
   color: var(--muted);
-  background: #181b20;
+  background: var(--pt-surface);
   padding: 2px 5px;
   border-radius: 4px;
 }
@@ -664,8 +671,8 @@ main {
   right: 7px;
   top: 6px;
   z-index: 2;
-  background: #191c20d9;
-  border: 1px solid #3b4046;
+  background: color-mix(in srgb, var(--pt-surface) 85%, transparent);
+  border: 1px solid var(--pt-border);
   border-radius: 7px;
   width: 36px;
   height: 36px;
@@ -698,7 +705,7 @@ main {
   gap: 7px;
   min-height: 44px;
   padding: 10px 17px;
-  border: 1px solid #444950;
+  border: 1px solid var(--pt-border);
   background: var(--raised);
   border-radius: 8px;
   font-weight: 550;
@@ -714,7 +721,7 @@ main {
 }
 .button.primary {
   background: var(--gold);
-  color: #242015;
+  color: var(--pt-on-gold);
   border-color: var(--gold);
 }
 .button.primary:hover {
@@ -732,7 +739,7 @@ main {
 }
 .button.danger {
   color: var(--red);
-  border-color: #674440;
+  border-color: color-mix(in srgb, var(--pt-live) 40%, var(--pt-border));
 }
 .button-row {
   display: flex;
@@ -772,7 +779,7 @@ main {
   border-top: 1px solid var(--line);
   padding: 23px 0;
   margin-top: 46px;
-  color: #969ba3;
+  color: var(--pt-text-muted);
   font-size: 10px;
 }
 .main-footer a {
@@ -797,7 +804,7 @@ main {
 .notice-banner {
   padding: 12px 16px;
   background: var(--gold-soft);
-  border: 1px solid #645333;
+  border: 1px solid color-mix(in srgb, var(--pt-gold) 30%, var(--pt-border));
   color: var(--gold);
   border-radius: 8px;
   margin-bottom: 24px;
@@ -968,7 +975,7 @@ main {
   border-radius: 12px 12px 18px 18px;
   font-size: 16px;
   font-weight: 750;
-  border: 1px solid #ffffff26;
+  border: 1px solid color-mix(in srgb, var(--pt-text) 16%, transparent);
 }
 .versus {
   font-size: 10px;
@@ -999,7 +1006,7 @@ main {
   min-height: 38px;
 }
 .segmented button[aria-pressed="true"] {
-  background: #3b3629;
+  background: var(--pt-gold-soft);
   color: var(--gold);
 }
 .filter-chips {
@@ -1018,7 +1025,7 @@ main {
   min-height: 36px;
 }
 .filter-chips button[aria-pressed="true"] {
-  border-color: #847044;
+  border-color: color-mix(in srgb, var(--pt-gold) 45%, var(--pt-border));
   background: var(--gold-soft);
   color: var(--gold);
 }
@@ -1027,7 +1034,7 @@ main {
   margin: 8px auto 0;
   padding: 40px 28px;
   text-align: center;
-  background: linear-gradient(180deg, #191c21, #141619);
+  background: linear-gradient(180deg, var(--pt-surface), var(--pt-bg));
   border: 1px solid var(--line);
   border-radius: 14px;
 }
@@ -1049,7 +1056,7 @@ main {
 }
 .resume-track {
   height: 3px;
-  background: #454137;
+  background: var(--pt-border);
   border-radius: 3px;
   margin-top: 9px;
   overflow: hidden;
@@ -1143,7 +1150,7 @@ main {
   display: flex;
   position: sticky;
   top: 0;
-  background: #282c31;
+  background: var(--pt-surface-raised);
   z-index: 4;
   height: 40px;
   border-bottom: 1px solid var(--line);
@@ -1153,7 +1160,7 @@ main {
   flex: 0 0 180px;
   position: sticky;
   left: 0;
-  background: #22262b;
+  background: var(--pt-surface-raised);
   z-index: 3;
   padding: 10px 12px;
   font-size: 12px;
@@ -1173,7 +1180,7 @@ main {
   font-size: 11px;
   color: var(--muted);
   padding-left: 6px;
-  border-left: 1px solid #4b5057;
+  border-left: 1px solid var(--pt-border);
   height: 30px;
 }
 .timeline-row {
@@ -1195,16 +1202,16 @@ main {
     to right,
     transparent 0,
     transparent 74px,
-    #32363c 74px,
-    #32363c 75px
+    var(--pt-border) 74px,
+    var(--pt-border) 75px
   );
 }
 .timeline-program {
   position: absolute;
   top: 8px;
   height: 60px;
-  background: #2c3339;
-  border: 1px solid #46515b;
+  background: var(--pt-surface-raised);
+  border: 1px solid var(--pt-border);
   border-radius: 5px;
   text-align: left;
   transition: background var(--pt-motion-fast) var(--pt-ease),
@@ -1349,9 +1356,9 @@ details.panel[open] summary {
 }
 .player {
   z-index: 40;
-  background: #1b1e22;
-  border: 1px solid #454a50;
-  box-shadow: 0 15px 70px #0007;
+  background: var(--pt-surface);
+  border: 1px solid var(--pt-border);
+  box-shadow: var(--pt-shadow-2);
   overflow: auto;
   overscroll-behavior: contain;
 }
@@ -1402,7 +1409,7 @@ details.panel[open] summary {
 }
 .player-stage {
   position: relative;
-  background: #07090b;
+  background: var(--pt-media-bg);
   aspect-ratio: 16/9;
   flex-shrink: 0;
   width: 100%;
@@ -1412,7 +1419,7 @@ details.panel[open] summary {
   width: 100%;
   height: 100%;
   object-fit: contain;
-  background: #07090b;
+  background: var(--pt-media-bg);
 }
 .player.expanded .player-stage {
   flex: 1;
@@ -1427,7 +1434,7 @@ details.panel[open] summary {
 .player-frame {
   position: absolute;
   inset: 0;
-  background: #07090b;
+  background: var(--pt-media-bg);
 }
 .player-frame iframe {
   display: block;
@@ -1438,7 +1445,7 @@ details.panel[open] summary {
 .player-overlay {
   position: absolute;
   inset: 0;
-  background: #0b0d10e8;
+  background: color-mix(in srgb, var(--pt-bg) 91%, transparent);
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -1487,7 +1494,7 @@ details.panel[open] summary {
   position: absolute;
   right: 9px;
   top: 9px;
-  background: #141619b3;
+  background: color-mix(in srgb, var(--pt-bg) 70%, transparent);
   color: white;
   width: 36px;
   height: 36px;
@@ -1587,7 +1594,7 @@ details.panel[open] summary {
 .spinner {
   width: 25px;
   height: 25px;
-  border: 2px solid #55513e;
+  border: 2px solid color-mix(in srgb, var(--pt-gold) 30%, var(--pt-border));
   border-top-color: var(--gold);
   border-radius: 50%;
   animation: spin 0.8s linear infinite;
@@ -1603,12 +1610,12 @@ details.panel[open] summary {
   bottom: 28px;
   transform: translateX(-50%);
   z-index: 90;
-  background: #34382d;
-  color: #f3edda;
-  border: 1px solid #6e714e;
+  background: var(--pt-surface-raised);
+  color: var(--pt-text);
+  border: 1px solid var(--pt-border);
   border-radius: 10px;
   padding: 13px 20px;
-  box-shadow: 0 10px 30px #0005;
+  box-shadow: var(--pt-shadow-2);
   font-size: 12px;
   max-width: calc(100% - 32px);
   text-align: center;
@@ -1616,15 +1623,15 @@ details.panel[open] summary {
 dialog {
   background: var(--surface);
   color: var(--text);
-  border: 1px solid #555b63;
+  border: 1px solid var(--pt-border);
   border-radius: 16px;
   padding: 32px;
   max-width: 460px;
   width: calc(100% - 32px);
-  box-shadow: 0 30px 100px #0008;
+  box-shadow: var(--pt-shadow-3);
 }
 dialog::backdrop {
-  background: #07090bd9;
+  background: color-mix(in srgb, var(--pt-bg) 85%, transparent);
 }
 .dialog-close {
   position: absolute;
@@ -1823,7 +1830,7 @@ body.player-expanded {
     padding: 5px 6px calc(5px + env(safe-area-inset-bottom));
     border: 0;
     border-top: 1px solid var(--line);
-    background: #191c20f5;
+    background: color-mix(in srgb, var(--pt-nav) 96%, transparent);
     z-index: 35;
     backdrop-filter: blur(14px);
   }
@@ -1848,7 +1855,7 @@ body.player-expanded {
     height: 21px;
   }
   .nav-item[aria-selected="true"] {
-    background: #302c22;
+    background: var(--pt-gold-soft);
   }
   .personal-nav,
   .nav-note {
@@ -2188,7 +2195,7 @@ body.player-expanded {
   }
   .mobile-shelves button.active {
     color: var(--gold);
-    border-color: #847044;
+    border-color: color-mix(in srgb, var(--pt-gold) 45%, var(--pt-border));
     background: var(--gold-soft);
   }
 }
@@ -2223,7 +2230,7 @@ body.player-expanded {
   width: calc(100% - 10px);
   height: calc(100% - 10px);
   object-fit: contain;
-  filter: drop-shadow(0 1px 2px #0005);
+  filter: drop-shadow(0 1px 2px color-mix(in srgb, var(--pt-bg) 55%, transparent));
 }
 
 /* External viewing information is separate from playable feed cards. */
@@ -2232,11 +2239,11 @@ body.player-expanded {
   padding: 1rem 1.2rem;
   border: 1px solid var(--line);
   border-radius: 12px;
-  background: rgba(255, 255, 255, 0.035);
+  background: color-mix(in srgb, var(--pt-text) 6%, transparent);
 }
 .provider-options summary { cursor: pointer; font-weight: 700; }
 .provider-options summary span { float: right; }
-.provider-options p, .provider-options small { color: var(--muted, #aaa); }
+.provider-options p, .provider-options small { color: var(--muted, var(--pt-text-muted)); }
 .provider-options ul { display: flex; flex-wrap: wrap; gap: 0.8rem 1.5rem; list-style: none; padding: 0; margin: 1rem 0 0; }
 .provider-options li { flex: 1 1 230px; min-width: 0; }
 .provider-options a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
@@ -2248,26 +2255,26 @@ body.player-expanded {
    player chrome. The gold stays the brand. Remove this block with the
    markChristmasSeason() block in app.js. Nothing here animates. */
 html.christmas {
-  --bg: #0e1a12;
-  --surface: #16241b;
-  --raised: #1c2d22;
-  --line: #2c4535;
-  --gold: #f2c96b;
-  --gold-soft: #3a3320;
-  --green: #9be0b4;
-  --red: #ff8f86;
+  --bg: color-mix(in srgb, var(--pt-bg) 78%, var(--pt-ok) 22%);
+  --surface: color-mix(in srgb, var(--pt-surface) 80%, var(--pt-ok) 20%);
+  --raised: color-mix(in srgb, var(--pt-surface-raised) 78%, var(--pt-ok) 22%);
+  --line: color-mix(in srgb, var(--pt-border) 70%, var(--pt-ok) 30%);
+  --gold: var(--pt-gold);
+  --gold-soft: var(--pt-gold-soft);
+  --green: var(--pt-ok);
+  --red: var(--pt-offline);
 }
 html.christmas .web-label {
-  background: #a83226;
-  color: #ffe9e0;
-  border-color: #d6453d;
+  background: color-mix(in srgb, var(--pt-live) 78%, var(--pt-bg));
+  color: var(--pt-paper);
+  border-color: var(--pt-live);
 }
 html.christmas .notice-banner {
-  border-color: rgba(210, 90, 74, 0.45);
+  border-color: color-mix(in srgb, var(--pt-live) 45%, transparent);
 }
 html.christmas body {
-  background: radial-gradient(1100px 520px at 50% -8%, rgba(214, 69, 61, 0.12), transparent 62%),
-    radial-gradient(900px 480px at 50% 112%, rgba(63, 160, 110, 0.12), transparent 62%),
+  background: radial-gradient(1100px 520px at 50% -8%, color-mix(in srgb, var(--pt-live) 12%, transparent), transparent 62%),
+    radial-gradient(900px 480px at 50% 112%, color-mix(in srgb, var(--pt-ok) 12%, transparent), transparent 62%),
     var(--bg);
 }
 

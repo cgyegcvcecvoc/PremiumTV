@@ -1,7 +1,7 @@
 # Playlists by category
 
 - **Source playlist:** [`playlists/PremiumTV.m3u`](../PremiumTV.m3u)
-- **Rebuilt:** 2026-12-11 23:21 UTC
+- **Rebuilt:** 2026-12-12 15:30 UTC
 - **Category order:** Sports -> Lifestyle -> Fox Channels -> CBS -> NBC -> NBC Sports Channels -> Cartoons -> PBS -> Game Shows (each followed by its own Backups group), then the rest by size.
 
 | # | Category | Channels | With guide data | Playlist |
@@ -24,25 +24,25 @@
 | 16 | PBS Backups | 25 | 21 | [`PBS_Backups.m3u`](PBS_Backups.m3u) |
 | 17 | Game Shows | 43 | 15 | [`Game_Shows.m3u`](Game_Shows.m3u) |
 | 18 | Game Shows Backups | 48 | 38 | [`Game_Shows_Backups.m3u`](Game_Shows_Backups.m3u) |
-| 19 | International | 3316 | 461 | [`International.m3u`](International.m3u) |
+| 19 | International | 3316 | 462 | [`International.m3u`](International.m3u) |
 | 20 | International Backups | 415 | 161 | [`International_Backups.m3u`](International_Backups.m3u) |
 | 21 | News | 1174 | 285 | [`News.m3u`](News.m3u) |
 | 22 | News Backups | 440 | 255 | [`News_Backups.m3u`](News_Backups.m3u) |
-| 23 | Music | 1077 | 212 | [`Music.m3u`](Music.m3u) |
-| 24 | Music Backups | 270 | 148 | [`Music_Backups.m3u`](Music_Backups.m3u) |
+| 23 | Music | 1077 | 213 | [`Music.m3u`](Music.m3u) |
+| 24 | Music Backups | 270 | 149 | [`Music_Backups.m3u`](Music_Backups.m3u) |
 | 25 | Movies | 1029 | 273 | [`Movies.m3u`](Movies.m3u) |
 | 26 | Movies Backups | 348 | 218 | [`Movies_Backups.m3u`](Movies_Backups.m3u) |
-| 27 | Entertainment | 847 | 207 | [`Entertainment.m3u`](Entertainment.m3u) |
+| 27 | Entertainment | 847 | 208 | [`Entertainment.m3u`](Entertainment.m3u) |
 | 28 | Entertainment Backups | 335 | 174 | [`Entertainment_Backups.m3u`](Entertainment_Backups.m3u) |
 | 29 | Religious | 677 | 81 | [`Religious.m3u`](Religious.m3u) |
 | 30 | Religious Backups | 105 | 32 | [`Religious_Backups.m3u`](Religious_Backups.m3u) |
 | 31 | United States | 667 | 301 | [`United_States.m3u`](United_States.m3u) |
 | 32 | United States Backups | 182 | 135 | [`United_States_Backups.m3u`](United_States_Backups.m3u) |
-| 33 | Europe | 434 | 73 | [`Europe.m3u`](Europe.m3u) |
+| 33 | Europe | 435 | 73 | [`Europe.m3u`](Europe.m3u) |
 | 34 | Europe Backups | 10 | 3 | [`Europe_Backups.m3u`](Europe_Backups.m3u) |
 | 35 | Documentary | 430 | 144 | [`Documentary.m3u`](Documentary.m3u) |
 | 36 | Documentary Backups | 171 | 105 | [`Documentary_Backups.m3u`](Documentary_Backups.m3u) |
-| 37 | Kids | 337 | 97 | [`Kids.m3u`](Kids.m3u) |
+| 37 | Kids | 337 | 96 | [`Kids.m3u`](Kids.m3u) |
 | 38 | Kids Backups | 116 | 64 | [`Kids_Backups.m3u`](Kids_Backups.m3u) |
 | 39 | Canada | 302 | 70 | [`Canada.m3u`](Canada.m3u) |
 | 40 | Canada Backups | 67 | 34 | [`Canada_Backups.m3u`](Canada_Backups.m3u) |
@@ -88,7 +88,7 @@
 | 80 | Family Backups | 11 | 9 | [`Family_Backups.m3u`](Family_Backups.m3u) |
 | 81 | Local TV | 32 | 0 | [`Local_TV.m3u`](Local_TV.m3u) |
 | 82 | Local TV Backups | 3 | 0 | [`Local_TV_Backups.m3u`](Local_TV_Backups.m3u) |
-| 83 | Africa | 26 | 0 | [`Africa.m3u`](Africa.m3u) |
+| 83 | Africa | 26 | 1 | [`Africa.m3u`](Africa.m3u) |
 | 84 | CREATORS | 17 | 1 | [`CREATORS.m3u`](CREATORS.m3u) |
 | 85 | CREATORS Backups | 3 | 1 | [`CREATORS_Backups.m3u`](CREATORS_Backups.m3u) |
 | 86 | C. Valenciana | 16 | 1 | [`C_Valenciana.m3u`](C_Valenciana.m3u) |
@@ -129,10 +129,10 @@
 | 121 | Rádios | 6 | 0 | [`R_dios.m3u`](R_dios.m3u) |
 | 122 | Adelaide | 5 | 4 | [`Adelaide.m3u`](Adelaide.m3u) |
 | 123 | Adelaide Backups | 18 | 17 | [`Adelaide_Backups.m3u`](Adelaide_Backups.m3u) |
-| 124 | Cantabria | 4 | 0 | [`Cantabria.m3u`](Cantabria.m3u) |
-| 125 | Crime | 4 | 0 | [`Crime.m3u`](Crime.m3u) |
-| 126 | Drama | 4 | 4 | [`Drama.m3u`](Drama.m3u) |
-| 127 | Drama Backups | 3 | 3 | [`Drama_Backups.m3u`](Drama_Backups.m3u) |
+| 124 | Drama | 5 | 5 | [`Drama.m3u`](Drama.m3u) |
+| 125 | Drama Backups | 3 | 3 | [`Drama_Backups.m3u`](Drama_Backups.m3u) |
+| 126 | Cantabria | 4 | 0 | [`Cantabria.m3u`](Cantabria.m3u) |
+| 127 | Crime | 4 | 0 | [`Crime.m3u`](Crime.m3u) |
 | 128 | R. de Murcia | 4 | 0 | [`R_de_Murcia.m3u`](R_de_Murcia.m3u) |
 | 129 | Tv Celebrities | 4 | 2 | [`Tv_Celebrities.m3u`](Tv_Celebrities.m3u) |
 | 130 | 100 ou Mais | 3 | 0 | [`100_ou_Mais.m3u`](100_ou_Mais.m3u) |

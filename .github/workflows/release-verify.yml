@@ -12,6 +12,13 @@ name: Verify a release is complete
 # with it and the Pages redeploy uses it too. This workflow runs it after every
 # installer build and once a day, fails with the missing file names, and opens
 # an issue so the gap does not depend on someone reading a log.
+#
+# A release has three builds, and `workflow_run` fires when *any* of them
+# finishes. Judging the release at that moment reports the builds that are
+# still running as missing: 1.1.33's issue was filed six minutes before the
+# Mac installers landed, and 1.1.34's eleven seconds before the APK did. The
+# "Let the other installer builds finish" step waits for the tag's siblings
+# first, so an issue means a real gap and not a race.
 
 on:
   schedule:
@@ -44,7 +51,8 @@ jobs:
   verify:
     name: Check the release's installer set
     runs-on: ubuntu-24.04
-    timeout-minutes: 15
+    # Long enough for the sibling builds to finish before the verdict.
+    timeout-minutes: 40
     steps:
       - name: Check out the repository
         uses: actions/checkout@v5
@@ -56,6 +64,43 @@ jobs:
 
       - name: Run the verifier's tests
         run: python -m unittest discover -s tests -p "test_verify_release_assets.py" -v
+
+      - name: Let the other installer builds finish
+        if: github.event_name == 'workflow_run'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.event.workflow_run.head_branch }}
+        run: |
+          set -euo pipefail
+          # Do not report a release while another build for the same tag is
+          # still working on it. A sibling that failed is not a reason to
+          # wait - only to report the gap it left, which the check below does.
+          tag="${TAG:-}"
+          if [ -z "$tag" ]; then
+            echo "No tag on this run; checking the release as it stands."
+            exit 0
+          fi
+          deadline=$((SECONDS + 1800))
+          while :; do
+            running=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs?branch=$tag&per_page=50" \
+              --jq '[.workflow_runs[]
+                     | select((.name == "Build PremiumTV Android APK"
+                               or .name == "Build PremiumTV macOS DMG + PKG"
+                               or .name == "Build PremiumTV Linux AppImage + DEB")
+                              and (.status == "queued" or .status == "requested"
+                                   or .status == "waiting" or .status == "in_progress"))]
+                     | length')
+            if [ "${running:-0}" -eq 0 ]; then
+              echo "Every installer build for $tag has finished; checking the release."
+              exit 0
+            fi
+            if [ "$SECONDS" -ge "$deadline" ]; then
+              echo "::warning::$running installer build(s) for $tag are still running after 30 minutes; reporting the release as it stands."
+              exit 0
+            fi
+            echo "Waiting for $running installer build(s) of $tag to finish."
+            sleep 30
+          done
 
       - name: Verify the installer set
         id: verify

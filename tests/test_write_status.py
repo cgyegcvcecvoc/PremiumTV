@@ -62,6 +62,9 @@ class WriteStatusTests(unittest.TestCase):
                 "failed": 1, "from_cache": 1, "not_configured": 1, "ok": 1,
             })
             self.assertEqual(status["sources"]["detail"]["broken"], "failed")
+            # No counts in this report, so there is no rate to publish.
+            self.assertIsNone(status["sources"]["verification"]["good"]["rate"])
+            self.assertEqual(status["sources"]["lowest"], [])
             self.assertEqual(status["verify"], {
                 "checked_utc": "2026-12-10T15:37:02Z",
                 "playlists": 4,
@@ -78,7 +81,10 @@ class WriteStatusTests(unittest.TestCase):
             self.assertIsNone(status["run"])
             self.assertIsNone(status["channels"])
             self.assertIsNone(status["verify"])
-            self.assertEqual(status["sources"], {"total": 0, "counts": {}, "detail": {}})
+            self.assertEqual(status["sources"], {
+                "total": 0, "counts": {}, "detail": {},
+                "verification": {}, "lowest": [],
+            })
 
     def test_a_verify_report_without_playlists_has_a_null_pass_rate(self):
         with tempfile.TemporaryDirectory() as temp:
@@ -95,6 +101,36 @@ class WriteStatusTests(unittest.TestCase):
             (out / "report.json").write_text("{not json", encoding="utf-8")
             self.assertEqual(write_status.main(["--out", str(out)]), 1)
             self.assertFalse((out / "status.json").exists())
+
+    def test_per_source_verification_is_published_with_its_run_id(self):
+        with tempfile.TemporaryDirectory() as temp:
+            out = Path(temp)
+            write_json(out / "report.json", {
+                "run_id": "20261210T152550Z-3730",
+                "status": "warning",
+                "sources": {
+                    "pluto-us": {"status": "ok", "found": 458, "unique": 458,
+                                 "alive": 0, "dead": 0, "unverified": 458},
+                    "good": {"status": "ok", "found": 120, "unique": 120,
+                             "alive": 100, "dead": 10, "unverified": 10},
+                    "tiny": {"status": "ok", "found": 4, "unique": 4,
+                             "alive": 0, "dead": 0, "unverified": 4},
+                    "off": {"status": "not_configured", "found": 0, "unique": 0,
+                            "alive": 0, "dead": 0, "unverified": 0},
+                },
+            })
+            self.assertEqual(write_status.main(["--out", str(out)]), 0)
+            sources = json.loads((out / "status.json").read_text(encoding="utf-8"))["sources"]
+            self.assertEqual(sources["verification"]["pluto-us"], {
+                "run_id": "20261210T152550Z-3730", "entries": 458, "unique": 458,
+                "working": 0, "dead": 0, "unverified": 458, "probed": 458,
+                "rate": 0.0,
+            })
+            self.assertEqual(sources["verification"]["good"]["rate"], 0.833)
+            # A 4-link source is too small to judge, so it is not "the worst".
+            self.assertEqual([row["name"] for row in sources["lowest"]],
+                             ["pluto-us", "good"])
+            self.assertEqual(sources["lowest"][0]["working"], 0)
 
 
 if __name__ == "__main__":

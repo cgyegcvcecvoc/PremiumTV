@@ -57,12 +57,17 @@ except Exception:  # pragma: no cover - zoneinfo missing on very old Pythons
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import categorize  # noqa: E402  (the one category taxonomy every playlist is published with)
+import pluto  # noqa: E402  (Pluto's lineup API: stitcher URLs built at fetch time)
 import live_event_gate  # noqa: E402  (pre-publish live-event health gate)
 
 DEFAULT_UA = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
     "(KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
 )
+# Source types the fetch loop understands. "pluto" is a JSON lineup turned into
+# channels at fetch time; the other two are playlists. Kept in one place so a
+# new type is a one-line change and the tests can assert the set.
+SOURCE_TYPES = ("m3u", "w3u", "pluto")
 ATTR_RE = re.compile(r'([\w-]+)="([^"]*)"')
 # The merged guide this repository publishes (scripts/epg_build.py). General
 # playlists advertise it before their source guides; each country playlist uses
@@ -3003,6 +3008,10 @@ def main() -> int:
     ap.add_argument("--scheduled-for", default="",
                     help="ISO-8601 UTC instant this run was scheduled for; used to report "
                          "how late GitHub's scheduler started it")
+    ap.add_argument("--catch-up", action="store_true",
+                    help="this run was dispatched by the schedule guard for the slot named "
+                         "by --scheduled-for; recorded so the guard may count it as "
+                         "covering that slot however late it starts")
     args = ap.parse_args()
     MAX_HEADER_GUIDES = args.max_header_guides  # noqa: F841 - see the global below
     if args.workers < 1 or args.per_host_workers < 1 or args.timeout <= 0 or args.retries < 0:
@@ -3147,7 +3156,7 @@ def main() -> int:
                 continue
 
             source_type = str(src.get("type") or "m3u").lower()
-            if source_type not in ("m3u", "w3u"):
+            if source_type not in SOURCE_TYPES:
                 message = f"Unsupported playlist type '{source_type}'"
                 stat["status"] = "failed"
                 stat["error"] = message
@@ -3187,10 +3196,27 @@ def main() -> int:
                 if source_type == "w3u":
                     fetched_channels = parse_w3u(runtime_source, text, parse_issues)
                     epg = []
+                elif source_type == "pluto":
+                    # A JSON lineup, built into the same Channel objects every
+                    # playlist source produces, so the cache write, the shrink
+                    # guard and the report need no special case. A failed import
+                    # raises and falls back to the cache like any broken source.
+                    lineup = pluto.parse_lineup(text)
+                    log(f"[{name}] lineup: {lineup['total']} channels listed, "
+                        f"{len(lineup['channels'])} importable"
+                        + (f"; skipped {lineup['skipped']}" if lineup["skipped"] else ""))
+                    fetched_channels = [
+                        Channel(name=item["name"], url=item["url"], source=name,
+                                attrs=dict(item["attrs"]))
+                        for item in lineup["channels"]
+                    ]
+                    epg = []
                 else:
                     fetched_channels, epg = parse_m3u(text, name)
-                    # A plain M3U source can carry more than linear TV - radio,
-                    # cameras, podcast episodes, DRM test cards. include_groups /
+                if source_type in ("m3u", "pluto"):
+                    # A source can carry more than linear TV - radio, cameras,
+                    # podcast episodes, DRM test cards - and a lineup API can
+                    # grow a tier the playlist should not carry. include_groups /
                     # exclude_groups let it contribute only the part that belongs
                     # in a TV playlist; the report says what was left out.
                     fetched_channels, removed, dropped_groups = filter_source_groups(
@@ -3522,6 +3548,7 @@ def main() -> int:
         "updated_local": updated_local,
         "label": args.label,
         "run_type": run_type,
+        "catch_up": bool(args.catch_up),
         "scheduled_for_utc": scheduled_for_utc or None,
         "schedule_delay_minutes": schedule_delay_minutes,
         "status": status,
@@ -3569,6 +3596,7 @@ def main() -> int:
         "updated_local": updated_local,
         "label": args.label,
         "run_type": run_type,
+        "catch_up": bool(args.catch_up),
         "scheduled_for_utc": scheduled_for_utc or None,
         "schedule_delay_minutes": schedule_delay_minutes,
         "status": status,

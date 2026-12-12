@@ -9,6 +9,47 @@
  * or the filesystem.
  */
 
+/* Theme: one attribute on <html>. The first visit follows the operating
+ * system, read once here with matchMedia — app.css never carries a
+ * prefers-color-scheme rule (design/DESIGN.md). After that the viewer's own
+ * choice in the sidebar toggle wins and is remembered on this device. */
+(() => {
+  const KEY = 'premiumtv.theme';
+  const root = document.documentElement;
+  let stored = null;
+  try {
+    stored = localStorage.getItem(KEY);
+  } catch (error) {
+    stored = null;
+  }
+  const prefersLight =
+    typeof window.matchMedia === 'function' &&
+    window.matchMedia('(prefers-color-scheme: light)').matches;
+  let current = stored === 'light' || stored === 'dark' ? stored : prefersLight ? 'light' : 'dark';
+  const paint = () => {
+    root.dataset.theme = current;
+    const light = current === 'light';
+    const button = document.getElementById('theme-toggle');
+    if (button) {
+      button.setAttribute('aria-pressed', light ? 'true' : 'false');
+      button.setAttribute('aria-label', light ? 'Use the dark theme' : 'Use the light theme');
+      button.textContent = light ? 'Dark' : 'Light';
+    }
+  };
+  const set = (next) => {
+    current = next === 'light' ? 'light' : 'dark';
+    try {
+      localStorage.setItem(KEY, current);
+    } catch (error) {
+      /* Storage can be unavailable; the theme still applies to this visit. */
+    }
+    paint();
+  };
+  paint();
+  const button = document.getElementById('theme-toggle');
+  if (button) button.addEventListener('click', () => set(current === 'light' ? 'dark' : 'light'));
+})();
+
 (function () {
   const api = window.premiumtv;
 (function markChristmasSeason() {

@@ -58,9 +58,11 @@ no bespoke reds, golds or greys in either sheet:
 | `--pt-gold` | `#edc66d` | Brand accent: focus rings, active nav, primary buttons |
 | `--pt-gold-deep` | `#a97b16` | Dark gold for text on light gold |
 | `--pt-gold-soft` | `#332d21` | Tinted gold background (selected nav) |
+| `--pt-on-gold` | `#141619` | Label or icon on a gold fill (primary button, brand plaque) |
 | `--pt-gold-glow` | `rgba(237, 198, 109, 0.16)` | Halo around a live status dot |
 | `--pt-paper` | `#f7efdc` | Warm paper accent (desktop playbill details) |
 | `--pt-blue` | `#4f8cff` | Info accent (search focus, links that are not gold) |
+| `--pt-media-bg` | `#07090b` | Video stage and the panels drawn over it — black in **both** themes |
 | `--pt-live` | `#e2483c` | LIVE dot / on-air badge |
 | `--pt-ok` | `#8bd4ad` | Working/healthy status |
 | `--pt-offline` | `#f49b94` | Dead link, error, offline status |
@@ -79,17 +81,43 @@ no bespoke reds, golds or greys in either sheet:
 
 Dark is the shipped theme; every value above is the dark set. The light set
 ships as a complete override under `:root[data-theme="light"]` in
-`design/tokens.css` — same names, different values — so enabling light theme
-is a matter of setting the attribute, not rewriting components. Nothing sets
-the attribute yet (component sheets still carry some pre-token literals, so
-full light QA lands with the toggle), and component sheets must not add
-`prefers-color-scheme` rules; colors belong to the token file or they belong
-nowhere.
+`design/tokens.css` — same names, different values — so switching theme is a
+matter of setting the attribute, not rewriting components.
+
+**Decision: the theme is an explicit in-app setting, not a stylesheet media
+query.** Both frontends offer a `#theme-toggle` control in their header
+(`web/src/index.html`, `macos/app/src/renderer/index.html`). The first visit
+follows the operating system by reading `prefers-color-scheme` once with
+`matchMedia` in JavaScript (`web/src/app.js`, `macos/app/src/renderer/app.js`);
+after that the viewer's own choice is stored in `localStorage` under the key
+`premiumtv.theme` and wins on every later visit. The script
+sets `document.documentElement.dataset.theme` and keeps the
+`meta[name="theme-color"]` value in step with `--pt-bg`.
+
+Why not `@media (prefers-color-scheme: light)` in a component sheet: it cannot
+be overridden by a viewer who wants dark on a light OS (or the reverse), and
+it would duplicate the palette decision in two places. Component sheets must
+never contain a `prefers-color-scheme` rule; the media query lives in the app
+root script, the colors live in the token file, and nothing else changes.
+
+`--pt-media-bg` is deliberately identical in both blocks: a video stage stays
+letterboxed in black whatever the page theme is.
+
+Light-theme contrast is part of the contract, not a matter of taste. Two light
+values differ from the dark set for that reason alone: `--pt-gold` is a darker
+step of the same hue than the dark set's `--pt-gold-deep` (5.7:1 on `--pt-bg`
+and 5.1:1 on `--pt-gold-soft`, rather than 3.4:1 and 3.6:1), and `--pt-on-gold`
+flips to white so a label on a gold fill stays readable. `--pt-text-dim` and `--pt-ok` are darkened for the same reason.
+`tests/test_light_theme.py::ContrastTest` computes every one of those pairs and
+fails below 4.5:1, so a future palette tweak cannot quietly undo it.
 
 ## Checklist for reviewers
 
-- New hex/rgb value in a stylesheet that is not `design/tokens.css`? Reject.
+- New hex/rgb value in a stylesheet that is not `design/tokens.css`? Reject —
+  `tests/test_light_theme.py` fails the build for it.
 - New token without a row in this table? Reject.
+- A `prefers-color-scheme` rule in a component sheet? Reject; the OS default
+  is read once in the app-root script, and the viewer's toggle wins.
 - A hard-coded `13px`/`16px` spacing where a `--pt-space-` step fits? Ask for
   the token.
 - Layout geometry (widths, tracks, breakpoints)? Fine outside the tokens.

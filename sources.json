@@ -202,20 +202,11 @@
     },
     {
       "name": "pluto-us",
-      "type": "m3u",
+      "type": "pluto",
       "enabled": true,
-      "url": "https://raw.githubusercontent.com/OwnerPlugins/pluto-tv-m3u/main/pluto-live-US.m3u",
-      "github": {
-        "repo": "OwnerPlugins/pluto-tv-m3u",
-        "path": "pluto-live-US.m3u",
-        "ref": "main"
-      },
-      "mirrors": [
-        "https://cdn.jsdelivr.net/gh/OwnerPlugins/pluto-tv-m3u@main/pluto-live-US.m3u",
-        "https://raw.gitmirror.com/OwnerPlugins/pluto-tv-m3u/main/pluto-live-US.m3u"
-      ],
-      "mirror_note": "The identical file is fetched from jsDelivr and raw.gitmirror.com when raw.githubusercontent.com does not answer; a run that used a backup address says so in its report.",
-      "note": "Pluto TV's US live lineup as one regenerated M3U. Measured on 2026-11-21: 458 links, all of them new to the published corpus, 126 of them channels no source here carries at all. The tvg-ids are Pluto's own, which is what the PlutoTV guide below lists, so these channels arrive with a programme guide attached. The other advertised addresses were re-checked on 2026-11-25: https://jmp2.uk/pluto.m3u, https://i.mjh.nz/PlutoTV/us.m3u8 and https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/PlutoTV/us.m3u8 all answer 404 (i.mjh.nz's playlists were removed in 2024), while this OwnerPlugins file answers 200 - so this remains the source."
+      "url": "https://api.pluto.tv/v2/channels",
+      "verification_since_utc": "2026-12-12T15:14:36Z",
+      "note": "Pluto TV's US lineup, imported from Pluto's own API at fetch time instead of a third-party M3U. The old OwnerPlugins file embedded a Pluto JWT with a 24-hour life and was regenerated weekly, so 0 of 458 links verified for eight runs (HTTP 401 'JWT verification fails'); that is why this source was disabled on 2026-12-12. scripts/pluto.py reads this API, keeps the public stitched channels, and rewrites each stitcher URL with the device query the service requires (deviceModel, deviceMake, deviceVersion, deviceType, appName, appVersion) while dropping any jwt. The tvg-ids are Pluto's own, so the PlutoTV guide below still matches. Measured 2026-12-12: 476 channels listed; full HLS chains (master, variant, segment) played for a sampled set including CNN Headlines, MST3K and Bloomberg TV+. A run that cannot reach the API keeps the previous cached lineup, like every other source. verification_since_utc starts the demotion streak at the re-enable: the 0/458 runs before it measure the old JWT-carrying M3U, not this importer, so three fresh runs under 10% are needed to disable it again."
     },
     {
       "name": "aria-overseas",

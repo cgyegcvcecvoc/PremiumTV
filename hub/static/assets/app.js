@@ -255,6 +255,50 @@
      touches the library render above: a missing snapshot (static exports
      have no /get route) or a failed request just leaves the strip hidden,
      and downloads keep working. */
+  /* Per-source verification. status.json publishes the five lowest rates in
+     `sources.lowest`; older snapshots only carry the full `verification` map,
+     so recompute from it rather than showing nothing. A source with fewer
+     than 10 probed links is not judged - the same floor the demotion rule
+     uses - so a 0-of-3 sample never appears as "the worst source". */
+  function pct(rate) { return Math.round((rate || 0) * 100) + "%"; }
+
+  function lowestSources(src) {
+    var rows = src.lowest;
+    if (!Array.isArray(rows)) {
+      rows = [];
+      var detail = src.verification || {};
+      Object.keys(detail).forEach(function (name) {
+        var item = detail[name] || {};
+        if (item.rate == null || (item.probed || 0) < 10) return;
+        rows.push({ name: name, working: item.working, probed: item.probed, rate: item.rate });
+      });
+      rows.sort(function (a, b) { return a.rate - b.rate || (a.name < b.name ? -1 : 1); });
+      rows = rows.slice(0, 5);
+    }
+    return rows.filter(function (row) { return row && row.rate != null; });
+  }
+
+  function renderVerification(rows) {
+    var list = $("#source-verification");
+    if (!list) return;
+    list.textContent = "";
+    if (!rows.length) { list.hidden = true; return; }
+    rows.forEach(function (row) {
+      var li = document.createElement("li");
+      li.className = row.rate <= 0 ? "sv-critical" : (row.rate < 0.1 ? "sv-low" : "");
+      var name = document.createElement("span");
+      name.className = "sv-name";
+      name.textContent = row.name;
+      var rate = document.createElement("span");
+      rate.className = "sv-rate";
+      rate.textContent = " " + fmtNum(row.working) + "/" + fmtNum(row.probed) + " working (" + pct(row.rate) + ")";
+      li.appendChild(name);
+      li.appendChild(rate);
+      list.appendChild(li);
+    });
+    list.hidden = false;
+  }
+
   fetch("/get/playlists/status.json")
     .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
     .then(function (S) {
@@ -270,11 +314,14 @@
       }
       var src = S.sources || {};
       if (src.total) bits.push(((src.counts || {}).ok || 0) + "/" + src.total + " sources ok");
+      var lowest = lowestSources(src);
+      if (lowest.length) bits.push("lowest source " + pct(lowest[0].rate));
       el.textContent = "Scraper run " + S.run.status +
         (S.run.label ? " — " + S.run.label : "") +
         (bits.length ? " · " + bits.join(" · ") : "");
       el.className = "scraper-status tone-" + tone;
       el.hidden = false;
+      renderVerification(lowest);
     })
     .catch(function () { /* optional data: the strip stays hidden, no error UI */ });
 })();

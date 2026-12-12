@@ -49,7 +49,7 @@ html, body {
 .scroll { overflow-y: auto; overflow-x: hidden; }
 .scroll::-webkit-scrollbar { width: 10px; }
 .scroll::-webkit-scrollbar-thumb {
-  background: rgba(255, 255, 255, 0.16);
+  background: color-mix(in srgb, var(--pt-text) 16%, transparent);
   border-radius: 6px;
   border: 3px solid transparent;
   background-clip: content-box;
@@ -83,27 +83,52 @@ html, body {
 .brand { display: flex; align-items: center; gap: 9px; }
 .brand-mark {
   width: 26px; height: 26px; border-radius: 7px;
-  background: linear-gradient(150deg, var(--gold), #d99a10);
-  color: #241a00;
+  background: linear-gradient(150deg, var(--gold), var(--gold-deep));
+  color: var(--pt-on-gold);
   font-size: 11px; font-weight: 800;
   display: grid; place-items: center;
   letter-spacing: -0.3px;
   /* Marquee sign: a ring of warm bulbs around the gold plaque. */
-  box-shadow: 0 0 0 1px rgba(240, 192, 64, 0.45), 0 0 12px rgba(240, 192, 64, 0.28),
-    inset 0 1px 0 rgba(255, 255, 255, 0.55);
-  border: 1px dotted rgba(255, 246, 214, 0.9);
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--pt-gold) 45%, transparent), 0 0 12px color-mix(in srgb, var(--pt-gold) 28%, transparent),
+    inset 0 1px 0 color-mix(in srgb, var(--pt-text) 55%, transparent);
+  border: 1px dotted color-mix(in srgb, var(--pt-paper) 90%, transparent);
 }
 .brand-name { font-size: 13px; font-weight: 650; letter-spacing: -0.1px; }
 .brand-name .brand-tag {
   margin-left: 7px;
   padding: 1px 7px 2px;
-  border: 1px solid rgba(240, 192, 64, 0.5);
+  border: 1px solid color-mix(in srgb, var(--pt-gold) 45%, transparent);
   border-radius: 999px;
   color: var(--gold);
   font-size: 9.5px;
   font-weight: 700;
   letter-spacing: 0.8px;
   text-transform: uppercase;
+}
+
+/* The explicit theme switch (design/DESIGN.md, "Theme"). Same pill vocabulary
+   as the brand tag so the header stays one line. */
+.theme-toggle {
+  margin-left: auto;
+  appearance: none;
+  border: 1px solid var(--border);
+  background: color-mix(in srgb, var(--pt-text) 6%, transparent);
+  color: var(--muted);
+  border-radius: 999px;
+  padding: 2px 9px 3px;
+  font: inherit;
+  font-size: var(--pt-text-xs);
+  font-weight: 650;
+  cursor: pointer;
+  -webkit-app-region: no-drag;
+}
+.theme-toggle:hover {
+  color: var(--text);
+  border-color: color-mix(in srgb, var(--pt-gold) 45%, var(--border));
+}
+.theme-toggle:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
 }
 
 #tabs { display: flex; gap: 2px; padding: 4px 12px 8px; -webkit-app-region: no-drag; }
@@ -172,7 +197,7 @@ html, body {
 .view-head h1 .count-plaque {
   margin-left: 10px;
   padding: 2px 9px 3px;
-  border: 1px solid rgba(240, 192, 64, 0.45);
+  border: 1px solid color-mix(in srgb, var(--pt-gold) 45%, transparent);
   border-radius: 999px;
   color: var(--gold);
   font-size: 11px;
@@ -188,7 +213,7 @@ html, body {
   height: 2px;
   margin-top: 12px;
   border-radius: 2px;
-  background: linear-gradient(90deg, var(--gold), rgba(240, 192, 64, 0)); /* playbill rule */
+  background: linear-gradient(90deg, var(--gold), transparent); /* playbill rule */
 }
 
 .grid {
@@ -222,9 +247,14 @@ html, body {
   height: 42px; width: 100%;
   object-fit: contain;
   border-radius: 6px;
-  background: rgba(255, 255, 255, 0.04);
+  /* Provider logos are drawn for dark backgrounds; a white logo on the pale
+     card of the light theme disappears. The plate stays dark in both themes,
+     like the video stage. */
+  background: var(--pt-media-bg);
 }
-.card-logo.empty { display: grid; place-items: center; color: var(--muted); font-size: 11px; letter-spacing: 0.4px; }
+.card-logo.empty {
+  display: grid; place-items: center; color: var(--muted); font-size: 11px; letter-spacing: 0.4px;
+}
 .card-name { font-weight: 620; line-height: 1.25; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
 .card-now { color: var(--muted); font-size: 11.5px; line-height: 1.3; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
 .card-now.live {
@@ -233,7 +263,7 @@ html, body {
   border-radius: 5px;
   padding: 2px 7px;
   font-weight: 600;
-  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.12) inset;
+  box-shadow: 0 1px 0 color-mix(in srgb, var(--pt-text) 12%, transparent) inset;
 }
 
 /* ----------------------------------------------------------------- guide */
@@ -274,7 +304,7 @@ html, body {
 .guide-times { color: var(--muted); font-size: 11.5px; margin-top: 2px; font-variant-numeric: tabular-nums; }
 .guide-next { color: var(--muted); font-size: 11.5px; margin-top: 5px; }
 .guide-next b { color: var(--text); font-weight: 600; }
-.bar { height: 4px; background: rgba(255, 255, 255, 0.1); border-radius: 3px; overflow: hidden; margin-top: 7px; }
+.bar { height: 4px; background: color-mix(in srgb, var(--pt-text) 12%, transparent); border-radius: 3px; overflow: hidden; margin-top: 7px; }
 .bar > span { display: block; height: 100%; background: var(--gold); border-radius: 3px; }
 .guide-clock { color: var(--muted); font-size: 11.5px; font-variant-numeric: tabular-nums; text-align: right; }
 
@@ -327,7 +357,7 @@ dl.meta dd { margin: 0; word-break: break-all; user-select: text; }
 .btn {
   appearance: none;
   border: 1px solid var(--border);
-  background: rgba(255, 255, 255, 0.08);
+  background: color-mix(in srgb, var(--pt-text) 6%, transparent);
   color: var(--text);
   font: inherit;
   font-weight: 580;
@@ -340,9 +370,9 @@ dl.meta dd { margin: 0; word-break: break-all; user-select: text; }
 .btn:active { transform: scale(0.98); }
 .btn:disabled { opacity: 0.5; cursor: default; }
 .btn-primary {
-  background: linear-gradient(180deg, var(--gold), #d9a11c);
+  background: linear-gradient(180deg, var(--gold), var(--gold-deep));
   border-color: transparent;
-  color: #241a00;
+  color: var(--pt-on-gold);
   font-weight: 700;
 }
 .btn-primary:hover { background: color-mix(in srgb, var(--pt-gold) 85%, var(--pt-paper)); }
@@ -358,16 +388,16 @@ dl.meta dd { margin: 0; word-break: break-all; user-select: text; }
   border: 1px solid var(--border);
   color: var(--muted);
 }
-.badge.ok { color: var(--ok); border-color: rgba(79, 209, 139, 0.4); }
-.badge.warn { color: var(--gold); border-color: rgba(240, 192, 64, 0.4); }
-.badge.bad { color: var(--danger); border-color: rgba(255, 107, 107, 0.4); }
+.badge.ok { color: var(--ok); border-color: color-mix(in srgb, var(--pt-ok) 40%, transparent); }
+.badge.warn { color: var(--gold); border-color: color-mix(in srgb, var(--pt-gold) 40%, transparent); }
+.badge.bad { color: var(--danger); border-color: color-mix(in srgb, var(--pt-offline) 40%, transparent); }
 
 .note {
   border-left: 3px solid var(--gold);
-  background: rgba(240, 192, 64, 0.07);
+  background: color-mix(in srgb, var(--pt-gold) 7%, transparent);
   padding: 11px 14px;
   border-radius: 0 8px 8px 0;
-  color: #e8e2cf;
+  color: var(--pt-text);
   line-height: 1.5;
 }
 
@@ -382,7 +412,7 @@ code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 11.5px
   margin-top: auto;
   padding: 8px 26px;
   border-top: 1px solid var(--border);
-  background: rgba(20, 20, 23, 0.94);
+  background: color-mix(in srgb, var(--pt-nav) 94%, transparent);
   backdrop-filter: blur(14px);
   color: var(--muted);
   font-size: 11.5px;
@@ -393,20 +423,20 @@ code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 11.5px
 #player {
   position: fixed;
   inset: 0;
-  background: #000;
+  background: var(--pt-media-bg);
   display: flex;
   flex-direction: column;
   z-index: 40;
 }
-.player-stage { position: relative; flex: 1; display: grid; place-items: center; background: #000; }
-#video { width: 100%; height: 100%; background: #000; object-fit: contain; }
+.player-stage { position: relative; flex: 1; display: grid; place-items: center; background: var(--pt-media-bg); }
+#video { width: 100%; height: 100%; background: var(--pt-media-bg); object-fit: contain; }
 /* Movies & Shows embeds: an iframe player takes over the same stage. */
-.player-frame { position: absolute; inset: 0; background: #000; }
+.player-frame { position: absolute; inset: 0; background: var(--pt-media-bg); }
 .player-frame iframe { display: block; width: 100%; height: 100%; border: 0; }
 .player-chrome {
   display: flex; align-items: flex-end; justify-content: space-between; gap: 18px;
   padding: 14px 20px 18px;
-  background: linear-gradient(0deg, rgba(0,0,0,0.92), rgba(0,0,0,0.55));
+  background: linear-gradient(0deg, color-mix(in srgb, var(--pt-media-bg) 92%, transparent), color-mix(in srgb, var(--pt-media-bg) 55%, transparent));
 }
 .player-meta h2 { margin: 0 0 4px; font-size: 17px; font-weight: 680; }
 .player-meta p { margin: 2px 0; font-size: 12.5px; color: var(--gold); }
@@ -417,7 +447,7 @@ code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 11.5px
   position: absolute; inset: 0;
   display: grid; place-content: center; justify-items: center; gap: 10px;
   text-align: center; padding: 30px;
-  background: rgba(0, 0, 0, 0.78);
+  background: color-mix(in srgb, var(--pt-bg) 78%, transparent);
 }
 #player-error p { margin: 0; max-width: 560px; line-height: 1.5; }
 #player-error .hint { color: var(--muted); font-size: 12px; }
@@ -425,7 +455,7 @@ code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 11.5px
 .spinner {
   position: absolute; top: 50%; left: 50%;
   width: 34px; height: 34px; margin: -17px 0 0 -17px;
-  border: 3px solid rgba(255, 255, 255, 0.18);
+  border: 3px solid color-mix(in srgb, var(--pt-text) 16%, transparent);
   border-top-color: var(--gold);
   border-radius: 50%;
   animation: spin 0.9s linear infinite;
@@ -447,7 +477,7 @@ code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 11.5px
   display: inline-block;
   margin-left: 9px;
   padding: 3px 8px 4px;
-  border: 1px solid rgba(240, 192, 64, 0.45);
+  border: 1px solid color-mix(in srgb, var(--pt-gold) 45%, transparent);
   border-radius: 999px;
   color: var(--gold);
   font-size: 10px;
@@ -466,7 +496,7 @@ code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 11.5px
   padding: 11px 16px;
   border: 1px solid var(--border);
   border-radius: 10px;
-  background: linear-gradient(120deg, #1a222d, #121820 70%);
+  background: linear-gradient(120deg, var(--pt-surface-raised), var(--pt-surface) 70%);
 }
 .guide-info-main { flex: 1; min-width: 0; }
 .guide-info-kicker {
@@ -507,7 +537,7 @@ code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 11.5px
   place-items: center;
   overflow: hidden;
   border-radius: 7px;
-  background: rgba(255, 255, 255, 0.06);
+  background: color-mix(in srgb, var(--pt-text) 6%, transparent);
   color: var(--gold);
   font-size: 13px;
   font-weight: 750;
@@ -529,12 +559,12 @@ code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 11.5px
   overscroll-behavior: contain;
   border: 1px solid var(--border);
   border-radius: 10px;
-  background: #0c1016;
-  scrollbar-color: rgba(255, 255, 255, 0.2) transparent;
+  background: var(--pt-bg);
+  scrollbar-color: color-mix(in srgb, var(--pt-text) 16%, transparent) transparent;
 }
 .cable-scroll::-webkit-scrollbar { width: 10px; height: 10px; }
-.cable-scroll::-webkit-scrollbar-thumb { background: rgba(255, 255, 255, 0.18); border: 2px solid transparent; border-radius: 7px; background-clip: padding-box; }
-.cable-scroll::-webkit-scrollbar-corner { background: #0c1016; }
+.cable-scroll::-webkit-scrollbar-thumb { background: color-mix(in srgb, var(--pt-text) 16%, transparent); border: 2px solid transparent; border-radius: 7px; background-clip: padding-box; }
+.cable-scroll::-webkit-scrollbar-corner { background: var(--pt-bg); }
 
 .cable-row {
   display: grid;
@@ -547,8 +577,8 @@ code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 11.5px
   top: 0;
   z-index: 6;
   min-height: 40px;
-  background: #171c24;
-  box-shadow: 0 1px 0 var(--border), 0 6px 12px rgba(0, 0, 0, 0.35);
+  background: var(--pt-nav);
+  box-shadow: 0 1px 0 var(--border), var(--pt-shadow-1);
 }
 .cable-channel {
   position: sticky;
@@ -563,7 +593,7 @@ code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 11.5px
   border: 0;
   border-right: 1px solid var(--border);
   border-bottom: 1px solid var(--border);
-  background: #141b24;
+  background: var(--pt-surface);
   color: var(--text);
   font: inherit;
   text-align: left;
@@ -600,7 +630,7 @@ code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 11.5px
   place-items: center;
   overflow: hidden;
   border-radius: 5px;
-  background: rgba(255, 255, 255, 0.05);
+  background: color-mix(in srgb, var(--pt-text) 6%, transparent);
   color: var(--gold);
   font-size: 10px;
   font-weight: 700;
@@ -631,13 +661,13 @@ code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 11.5px
      sticky titles below stick to it instead of to the grid. */
   overflow: clip;
   border-bottom: 1px solid var(--border);
-  background: #0f151d;
+  background: var(--pt-bg);
 }
 .cable-time-track {
   height: 40px;
   overflow: visible;
   border-bottom: 0;
-  background: #171c24;
+  background: var(--pt-nav);
 }
 .cable-time-tick {
   position: absolute;
@@ -647,7 +677,7 @@ code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 11.5px
   display: flex;
   align-items: center;
   padding-left: 10px;
-  border-left: 1px solid rgba(130, 151, 177, 0.18);
+  border-left: 1px solid color-mix(in srgb, var(--pt-text-dim) 18%, transparent);
   color: var(--text);
   font-size: 12px;
   font-weight: 600;
@@ -663,7 +693,7 @@ code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 11.5px
   padding: 1px 6px 2px;
   border-radius: 999px;
   background: var(--live);
-  color: #fff;
+  color: var(--pt-text);
   font-size: 9.5px;
   font-weight: 750;
   font-variant-numeric: tabular-nums;
@@ -677,7 +707,7 @@ code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 11.5px
   top: 0;
   bottom: 0;
   width: 1px;
-  background: rgba(130, 151, 177, 0.13);
+  background: color-mix(in srgb, var(--pt-text-dim) 13%, transparent);
   pointer-events: none;
 }
 .cable-programme {
@@ -691,9 +721,9 @@ code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 11.5px
   gap: 3px;
   overflow: clip;
   padding: 5px 8px;
-  border: 1px solid rgba(130, 151, 177, 0.22);
+  border: 1px solid color-mix(in srgb, var(--pt-text-dim) 22%, transparent);
   border-radius: 6px;
-  background: #1a2633;
+  background: var(--pt-surface-raised);
   color: var(--text);
   font: inherit;
   text-align: left;
@@ -711,8 +741,8 @@ code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 11.5px
   box-shadow: 0 0 0 1px color-mix(in srgb, var(--pt-gold) 45%, transparent);
 }
 .cable-programme.current {
-  border-color: rgba(240, 192, 64, 0.75);
-  background: linear-gradient(145deg, #34392a, #202c34);
+  border-color: color-mix(in srgb, var(--pt-gold) 75%, transparent);
+  background: linear-gradient(145deg, var(--pt-gold-soft), var(--pt-surface-raised));
 }
 .cable-programme.past { opacity: 0.55; }
 /* After .current, so a highlighted live show still looks highlighted. */
@@ -771,7 +801,7 @@ code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 11.5px
   width: calc(var(--cable-label) + var(--cable-timeline));
   padding: 9px 12px 6px;
   border-bottom: 1px solid var(--border);
-  background: #10161e;
+  background: var(--pt-bg);
 }
 .cable-section-name {
   position: sticky;
@@ -787,13 +817,13 @@ code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 11.5px
 
 /* Non-modal library activity: browsing and keyboard focus remain available. */
 #library-activity { position: sticky; bottom: 30px; margin: 12px 24px; padding: 12px 16px;
-  border: 1px solid #685534; border-radius: 12px; background: #151c26; z-index: 5; }
-.activity-heading { display: flex; align-items: center; gap: 10px; color: #edc879; }
+  border: 1px solid color-mix(in srgb, var(--pt-gold) 30%, var(--pt-border)); border-radius: 12px; background: var(--pt-surface); z-index: 5; }
+.activity-heading { display: flex; align-items: center; gap: 10px; color: var(--pt-gold); }
 #activity-elapsed { margin-left: auto; white-space: nowrap; color: var(--muted); }
 #activity-tip { margin: 8px 0 0; font-size: 12px; color: var(--muted); }
-.activity-spinner { width: 16px; height: 16px; border: 2px solid #66583b;
-  border-top-color: #edc879; border-radius: 50%; animation: activity-spin 1s linear infinite; }
-#library-activity[data-outcome="error"] { border-color: #db8e73; }
+.activity-spinner { width: 16px; height: 16px; border: 2px solid color-mix(in srgb, var(--pt-gold) 30%, var(--pt-border));
+  border-top-color: var(--pt-gold); border-radius: 50%; animation: activity-spin 1s linear infinite; }
+#library-activity[data-outcome="error"] { border-color: var(--pt-offline); }
 @keyframes activity-spin { to { transform: rotate(360deg); } }
 @media (prefers-reduced-motion: reduce) { .activity-spinner { animation: none; border-style: dotted; } }
 
@@ -814,7 +844,7 @@ code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 11.5px
   align-items: center;
   justify-content: center;
   padding: 24px;
-  background: rgba(5, 7, 11, 0.78);
+  background: color-mix(in srgb, var(--pt-bg) 78%, transparent);
   backdrop-filter: blur(3px);
 }
 .notice-overlay[hidden] { display: none; }
@@ -824,10 +854,10 @@ code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 11.5px
   max-height: calc(100vh - 48px);
   overflow-y: auto;
   padding: 22px 24px 18px;
-  border: 1px solid rgba(240, 192, 64, 0.5);
+  border: 1px solid color-mix(in srgb, var(--pt-gold) 45%, transparent);
   border-radius: 14px;
   background: var(--bg-elevated);
-  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+  box-shadow: var(--pt-shadow-3);
 }
 .notice-overlay.ended .notice-card { border-color: color-mix(in srgb, var(--live) 60%, transparent); }
 
@@ -838,7 +868,7 @@ code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 11.5px
   margin: 0 0 12px;
   padding: 4px 10px;
   border-radius: 999px;
-  background: rgba(240, 192, 64, 0.14);
+  background: color-mix(in srgb, var(--pt-gold) 14%, transparent);
   color: var(--gold);
   font-size: 11px;
   font-weight: 700;
@@ -867,7 +897,7 @@ code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 11.5px
   margin: 0 0 12px;
   font-size: 13.5px;
   line-height: 1.55;
-  color: #e6ebf2;
+  color: var(--pt-text);
 }
 #update-notice-message:empty { display: none; }
 
@@ -878,7 +908,7 @@ code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 11.5px
   padding: 12px 14px;
   border: 1px solid var(--border);
   border-radius: 10px;
-  background: rgba(240, 192, 64, 0.07);
+  background: color-mix(in srgb, var(--pt-gold) 7%, transparent);
 }
 .notice-surprise[hidden] { display: none; }
 .notice-surprise-label {
@@ -892,7 +922,7 @@ code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 11.5px
   margin: 0;
   font-size: 13px;
   line-height: 1.5;
-  color: #dce4ee;
+  color: var(--pt-text-muted);
 }
 
 .notice-versions { margin: 0 0 2px; font-size: 12px; color: var(--muted); }
@@ -923,7 +953,7 @@ code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 11.5px
 #splash {
   position: fixed; inset: 0; z-index: 70;
   display: flex; align-items: center; justify-content: center;
-  background: radial-gradient(120% 90% at 50% 0%, #1a1c22 0%, #0d0e12 60%, #08090c 100%);
+  background: radial-gradient(120% 90% at 50% 0%, var(--pt-surface-raised) 0%, var(--pt-bg) 60%, var(--pt-bg) 100%);
   color: var(--gold);
   transition: opacity var(--pt-motion-slow) var(--pt-ease), visibility var(--pt-motion-slow) var(--pt-ease);
   overflow: hidden;
@@ -933,14 +963,14 @@ code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 11.5px
   content: "";
   position: absolute; inset: -40%;
   background:
-    radial-gradient(ellipse 60% 40% at 50% 18%, rgba(240,192,64,0.10) 0%, transparent 70%),
-    radial-gradient(ellipse 35% 25% at 50% 50%, rgba(240,192,64,0.06) 0%, transparent 60%);
+    radial-gradient(ellipse 60% 40% at 50% 18%, color-mix(in srgb, var(--pt-gold) 10%, transparent) 0%, transparent 70%),
+    radial-gradient(ellipse 35% 25% at 50% 50%, color-mix(in srgb, var(--pt-gold) 6%, transparent) 0%, transparent 60%);
   pointer-events: none;
 }
 .splash-center { display: flex; flex-direction: column; align-items: center; gap: 10px; position: relative; z-index: 1; }
 .splash-logo {
   width: 96px; height: 96px;
-  filter: drop-shadow(0 0 14px rgba(240,192,64,0.35));
+  filter: drop-shadow(0 0 14px color-mix(in srgb, var(--pt-gold) 35%, transparent));
 }
 .splash-name {
   color: var(--gold); font-size: 26px; font-weight: 700; letter-spacing: 4px;
@@ -954,20 +984,20 @@ code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 11.5px
 }
 .splash-bar {
   width: 210px; height: 4px; margin-top: 8px;
-  background: rgba(255,255,255,0.12); border-radius: 999px; overflow: hidden;
+  background: color-mix(in srgb, var(--pt-text) 12%, transparent); border-radius: 999px; overflow: hidden;
   position: relative;
 }
 .splash-bar-fill {
   position: absolute; inset: 0 auto 0 0;
   width: 12%;
-  background: linear-gradient(90deg, var(--gold-deep), var(--gold), #ffe28a);
+  background: linear-gradient(90deg, var(--gold-deep), var(--gold), var(--pt-paper));
   border-radius: 999px;
   transition: width var(--pt-motion-slow) var(--pt-ease);
   overflow: hidden;
 }
 .splash-bar-sheen {
   position: absolute; top: 0; bottom: 0; left: -55%; width: 55%;
-  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.72), transparent);
+  background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--pt-text) 72%, transparent), transparent);
   animation: loading-sweep 1.25s ease-in-out infinite;
 }
 @keyframes loading-sweep {
@@ -981,8 +1011,8 @@ code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 11.5px
 .splash-foot-plaque {
   display: inline-flex; align-items: center; gap: 8px;
   padding: 4px 12px; border-radius: 999px;
-  border: 1px solid rgba(240,192,64,0.22);
-  background: rgba(240,192,64,0.08);
+  border: 1px solid color-mix(in srgb, var(--pt-gold) 22%, transparent);
+  background: color-mix(in srgb, var(--pt-gold) 8%, transparent);
   color: var(--gold); font-weight: 600; letter-spacing: 0.9px;
 }
 @media (prefers-reduced-motion: reduce) {
@@ -994,10 +1024,12 @@ code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 11.5px
 /* --------------------------------------------------- category placeholders */
 /* The drawn picture a channel shows while its logo loads, when its logo URL
    is dead, and when it never had one: gold line art on the card's own tile. */
+.card-logo.placeholder, .card-logo.empty {
+  background: color-mix(in srgb, var(--pt-text) 6%, transparent);
+}
 .card-logo.placeholder {
   display: grid; place-items: center;
   color: var(--gold);
-  background: rgba(255, 255, 255, 0.05);
   border-radius: 8px;
 }
 .card-logo.placeholder .ph-icon { width: 62%; height: 62%; }
@@ -1041,14 +1073,14 @@ code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 11.5px
 .player-server {
   position: absolute; top: 14px; right: 16px; z-index: 5;
   padding: 4px 10px; border-radius: 999px;
-  background: rgba(10, 12, 16, 0.72); color: var(--gold);
+  background: color-mix(in srgb, var(--pt-media-bg) 72%, transparent); color: var(--gold);
   font-size: 11px; letter-spacing: 0.6px;
 }
 
 /* ---- 1.0.6: personal shelves, click-to-search, manual servers, smoothness */
 /* Search stays inert until clicked: no gold ring, no caret on hover alone. */
 #search[readonly] { cursor: pointer; opacity: 0.85; }
-#search.search-active { border-color: rgba(79, 140, 255, 0.7); box-shadow: 0 0 0 3px rgba(79, 140, 255, 0.18); }
+#search.search-active { border-color: color-mix(in srgb, var(--pt-blue) 70%, transparent); box-shadow: 0 0 0 3px color-mix(in srgb, var(--pt-blue) 18%, transparent); }
 .cat-personal .cat-name { color: var(--gold); }
 .player-actions { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
 .player-actions .btn[disabled] { opacity: 0.45; cursor: default; }
@@ -1094,7 +1126,7 @@ details.panel > summary::-webkit-details-marker { display: none; }
 details.panel > summary::before { content: '▸'; color: var(--gold); font-size: 12px; }
 details.panel[open] > summary::before { content: '▾'; }
 details.panel > summary h2 { margin: 0; font-size: 12px; letter-spacing: 1px; color: var(--text); }
-.bug-report { border-color: rgba(79, 209, 139, 0.32); }
+.bug-report { border-color: color-mix(in srgb, var(--pt-ok) 32%, transparent); }
 .bug-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 8px; }
 .bug-head h2 { margin: 0; }
 .bug-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; }
@@ -1113,7 +1145,7 @@ details.panel > summary h2 { margin: 0; font-size: 12px; letter-spacing: 1px; co
 /* 1.1.14: the last recorded crash, shown with its stack and clearable. */
 .bug-crash { margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--border); }
 .bug-crash pre {
-  margin: 8px 0 10px; padding: 8px; border-radius: 6px; background: rgba(0, 0, 0, 0.28);
+  margin: 8px 0 10px; padding: 8px; border-radius: 6px; background: color-mix(in srgb, var(--pt-bg) 28%, transparent);
   color: var(--muted); font-size: 11px; line-height: 1.5;
   white-space: pre-wrap; word-break: break-word; max-height: 180px; overflow: auto;
 }
@@ -1133,8 +1165,8 @@ details.panel > summary h2 { margin: 0; font-size: 12px; letter-spacing: 1px; co
 }
 .cat-sort-btn:hover { color: var(--text); background: var(--raised); }
 .cat-sort-btn[aria-pressed="true"] {
-  border-color: rgba(240, 192, 64, 0.65); color: var(--gold);
-  background: rgba(240, 192, 64, 0.12);
+  border-color: color-mix(in srgb, var(--pt-gold) 65%, transparent); color: var(--gold);
+  background: color-mix(in srgb, var(--pt-gold) 12%, transparent);
 }
 
 /* A category page's header: back to every category + that page's own sort. */
@@ -1218,8 +1250,8 @@ details.panel > summary h2 { margin: 0; font-size: 12px; letter-spacing: 1px; co
   flex: 0 0 24px; width: 24px; height: 24px;
   display: inline-grid; place-items: center;
   border-radius: 50%;
-  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.28);
-  color: #fff; font-size: 9px; font-weight: 800; letter-spacing: 0.4px;
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--pt-text) 28%, transparent);
+  color: var(--pt-text); font-size: 9px; font-weight: 800; letter-spacing: 0.4px;
 }
 .event-team-name {
   overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
@@ -1243,16 +1275,16 @@ details.panel > summary h2 { margin: 0; font-size: 12px; letter-spacing: 1px; co
      on "⤢ Big screen") grows it to the whole window. */
   inset: 18px 18px auto auto;
   width: 384px; height: 300px;
-  border: 1px solid rgba(240, 192, 64, 0.55);
+  border: 1px solid color-mix(in srgb, var(--pt-gold) 55%, transparent);
   border-radius: 14px;
   overflow: hidden;
-  box-shadow: 0 18px 44px rgba(0, 0, 0, 0.6);
-  background: #0b0e13;
+  box-shadow: var(--pt-shadow-3);
+  background: var(--pt-surface);
 }
 #player.mini .player-stage { flex: 1; min-height: 0; cursor: pointer; }
 #player.mini .player-chrome {
   padding: 8px 10px;
-  background: #0b0e13;
+  background: var(--pt-surface);
   border-top: 1px solid var(--border);
   align-items: center;
 }
@@ -1298,7 +1330,7 @@ input:focus-visible,
 .vod-search {
   flex: 1 1 220px; max-width: 340px;
   appearance: none; border: 1px solid var(--border); border-radius: 999px;
-  background: rgba(0, 0, 0, 0.32); color: var(--text);
+  background: color-mix(in srgb, var(--pt-bg) 32%, transparent); color: var(--text);
   font: inherit; font-size: 12.5px; padding: 7px 14px; outline: none;
 }
 .vod-search:focus { border-color: var(--gold); }
@@ -1314,8 +1346,8 @@ input:focus-visible,
 }
 .vod-genre-chip:hover { color: var(--text); background: var(--raised); }
 .vod-genre-chip[aria-pressed="true"] {
-  border-color: rgba(240, 192, 64, 0.65); color: var(--gold);
-  background: rgba(240, 192, 64, 0.14);
+  border-color: color-mix(in srgb, var(--pt-gold) 65%, transparent); color: var(--gold);
+  background: color-mix(in srgb, var(--pt-gold) 14%, transparent);
 }
 .vod-chip {
   appearance: none; border: 1px solid var(--border); border-radius: 999px;
@@ -1324,7 +1356,7 @@ input:focus-visible,
   text-transform: uppercase; padding: 7px 14px; cursor: pointer;
 }
 .vod-chip[aria-pressed="true"] {
-  background: var(--gold); border-color: var(--gold); color: #12160b;
+  background: var(--gold); border-color: var(--gold); color: var(--pt-on-gold);
 }
 .vod-chip:focus-visible { border-color: var(--gold); }
 .vod-coming-soon {
@@ -1354,25 +1386,25 @@ input:focus-visible,
 }
 .vod-poster {
   position: relative; display: block; aspect-ratio: 2 / 3;
-  background: #0b1017; overflow: hidden;
+  background: var(--pt-surface); overflow: hidden;
 }
 .vod-poster img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .vod-play {
   position: absolute; inset: 50% auto auto 50%; transform: translate(-50%, -50%);
   display: grid; place-items: center; width: 46px; height: 46px; border-radius: 999px;
-  background: rgba(0, 0, 0, 0.6); color: var(--gold); font-size: 18px;
+  background: color-mix(in srgb, var(--pt-bg) 60%, transparent); color: var(--gold); font-size: 18px;
   opacity: 0; transition: opacity var(--pt-motion-fast) var(--pt-ease);
 }
 .vod-card:hover .vod-play, .vod-card:focus-visible .vod-play { opacity: 1; }
 .vod-label {
   position: absolute; top: 8px; left: 8px;
-  background: var(--gold); color: #12160b; border-radius: 999px;
+  background: var(--gold); color: var(--pt-gold-soft); border-radius: 999px;
   font-size: 10px; font-weight: 800; letter-spacing: 1px; padding: 2px 8px;
 }
 .vod-resume {
   position: absolute; bottom: 8px; left: 8px; right: 8px;
-  background: rgba(11, 14, 19, 0.86); color: var(--gold);
-  border: 1px solid rgba(240, 192, 64, 0.45); border-radius: 999px;
+  background: color-mix(in srgb, var(--pt-media-bg) 86%, transparent); color: var(--gold);
+  border: 1px solid color-mix(in srgb, var(--pt-gold) 45%, transparent); border-radius: 999px;
   font-size: 10px; font-weight: 700; padding: 2px 8px; text-align: center;
 }
 .vod-body { display: flex; flex-direction: column; gap: 4px; padding: 10px 12px 12px; }
@@ -1390,8 +1422,8 @@ input:focus-visible,
 .player-audio-badge {
   position: absolute; top: 14px; left: 16px; z-index: 6;
   padding: 4px 10px; border-radius: 999px;
-  background: rgba(10, 12, 16, 0.82);
-  border: 1px solid rgba(240, 192, 64, 0.5);
+  background: color-mix(in srgb, var(--pt-media-bg) 82%, transparent);
+  border: 1px solid color-mix(in srgb, var(--pt-gold) 45%, transparent);
   color: var(--gold); font-size: 11px; font-weight: 600;
 }
 #player.mini .player-audio-badge { top: 8px; left: 10px; font-size: 10px; padding: 3px 8px; }
@@ -1399,18 +1431,18 @@ input:focus-visible,
   position: absolute; left: 0; right: 0; bottom: 0; z-index: 6;
   display: flex; align-items: center; gap: 8px;
   padding: 18px 14px 10px;
-  background: linear-gradient(180deg, transparent 0%, rgba(8, 10, 14, 0.88) 65%);
+  background: linear-gradient(180deg, transparent 0%, color-mix(in srgb, var(--pt-media-bg) 88%, transparent) 65%);
   cursor: default;
 }
 #player.mini .player-controls { padding: 12px 8px 6px; gap: 5px; }
 .ctrl-btn {
-  appearance: none; border: 1px solid rgba(255, 255, 255, 0.16);
-  border-radius: 7px; background: rgba(20, 24, 32, 0.78);
+  appearance: none; border: 1px solid color-mix(in srgb, var(--pt-text) 16%, transparent);
+  border-radius: 7px; background: color-mix(in srgb, var(--pt-surface) 78%, transparent);
   color: var(--text); font: inherit; font-size: 11.5px; font-weight: 650;
   padding: 4px 8px; cursor: pointer; white-space: nowrap;
 }
 .ctrl-btn:hover { border-color: var(--gold); color: var(--gold); }
-.ctrl-pill { border-radius: 999px; color: var(--gold); border-color: rgba(240, 192, 64, 0.45); }
+.ctrl-pill { border-radius: 999px; color: var(--gold); border-color: color-mix(in srgb, var(--pt-gold) 45%, transparent); }
 #player.mini .ctrl-btn { font-size: 10.5px; padding: 3px 6px; }
 .player-seek {
   flex: 1 1 110px; min-width: 60px; accent-color: var(--gold); cursor: pointer;
@@ -1435,13 +1467,13 @@ input:focus-visible,
 .category-tile {
   display: flex; flex-direction: column; align-items: flex-start; gap: 12px;
   min-height: 104px; padding: 18px; text-align: left; cursor: pointer;
-  background: var(--bg-elevated); color: var(--text); border: 1px solid rgba(240, 192, 64, .22);
+  background: var(--bg-elevated); color: var(--text); border: 1px solid color-mix(in srgb, var(--pt-gold) 22%, transparent);
   border-radius: 12px; font: inherit;
 }
 .category-tile:hover, .category-tile:focus-visible { border-color: var(--gold); outline: 2px solid var(--gold); }
 .category-tile span { color: var(--muted); font-size: 12px; }
 .setup-overlay { z-index: 110; }
-#setup-name { display: block; width: 100%; box-sizing: border-box; margin: 8px 0; padding: 10px; color: var(--text); background: #141b25; border: 1px solid #69727d; border-radius: 6px; }
+#setup-name { display: block; width: 100%; box-sizing: border-box; margin: 8px 0; padding: 10px; color: var(--text); background: var(--pt-surface); border: 1px solid var(--pt-text-dim); border-radius: 6px; }
 .setup-actions { display: flex; justify-content: flex-end; gap: 10px; }
 
 /* 1.1.11 Local channels: the one-time location question. */
@@ -1462,13 +1494,13 @@ input:focus-visible,
   font-size: 11px;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: var(--muted, #9aa4b2);
+  color: var(--muted, var(--pt-text-muted));
 }
 .local-form input {
   padding: 8px 10px;
   border-radius: 8px;
-  border: 1px solid rgba(255, 255, 255, 0.18);
-  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid color-mix(in srgb, var(--pt-text) 16%, transparent);
+  background: color-mix(in srgb, var(--pt-text) 6%, transparent);
   color: inherit;
   font-size: 14px;
 }
@@ -1477,21 +1509,21 @@ input:focus-visible,
    the marquee voice: gold stays the brand, red reads as holly, green as
    pine. Nothing here animates; the splash stays as still as 1.1.0 made it. */
 html.christmas {
-  --bg: #0e1a12;
-  --bg-elevated: #16241b;
-  --sidebar: rgba(20, 34, 25, 0.94);
-  --live: #d6453d;
+  --bg: color-mix(in srgb, var(--pt-bg) 78%, var(--pt-ok) 22%);
+  --bg-elevated: color-mix(in srgb, var(--pt-surface) 80%, var(--pt-ok) 20%);
+  --sidebar: color-mix(in srgb, var(--pt-nav) 90%, var(--pt-ok) 10%);
+  --live: var(--pt-live);
 }
 html.christmas .brand-mark {
-  background: linear-gradient(150deg, #c94f43, #a83226);
-  color: #ffe9e0;
-  box-shadow: 0 0 0 1px rgba(214, 90, 74, 0.5), 0 0 12px rgba(214, 90, 74, 0.32),
-    inset 0 1px 0 rgba(255, 255, 255, 0.25);
+  background: linear-gradient(150deg, color-mix(in srgb, var(--pt-live) 80%, var(--pt-bg)), color-mix(in srgb, var(--pt-live) 55%, var(--pt-bg)));
+  color: var(--pt-paper);
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--pt-live) 50%, transparent), 0 0 12px color-mix(in srgb, var(--pt-live) 32%, transparent),
+    inset 0 1px 0 color-mix(in srgb, var(--pt-text) 25%, transparent);
 }
 html.christmas .splash-tag::after { content: "  ·  Season’s greetings"; color: var(--gold); }
 html.christmas #splash {
-  background: radial-gradient(1200px 700px at 50% -10%, rgba(214, 69, 61, 0.14), transparent 60%),
-              radial-gradient(900px 600px at 50% 115%, rgba(63, 160, 110, 0.16), transparent 60%),
+  background: radial-gradient(1200px 700px at 50% -10%, color-mix(in srgb, var(--pt-live) 14%, transparent), transparent 60%),
+              radial-gradient(900px 600px at 50% 115%, color-mix(in srgb, var(--pt-ok) 16%, transparent), transparent 60%),
               var(--bg);
 }
 

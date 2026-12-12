@@ -21,6 +21,17 @@ name: Schedule guard
 # checked run within 45 minutes of a slot also counts as covering it, so a manual
 # re-scrape next to a slot is not immediately repeated.
 #
+# Coverage is time-bounded. A run covers a slot only if it started within 90
+# minutes of the slot (or within 45 minutes on freshness), and a slot more than
+# six hours old is reported as "missed" instead of being dispatched. The old 24
+# hour rule counted the 2026-12-10 8:17 PM run - started 14h 09m late - as
+# covering a slot it never covered. See docs/SCHEDULE-GUARD-2026-12-10.md.
+#
+# A scheduled cycle must be able to dispatch. `inputs.*` is empty on a schedule
+# event, so the step derives the mode from github.event_name: schedule means
+# dispatch with --require-dispatch (a missing token or a refused API call fails
+# the job), and only a manual run defaults to report-only.
+#
 # One accepted trade-off: if GitHub's own delayed run for that slot eventually
 # arrives hours later, the slot is scraped a second time. That costs ~20 minutes
 # of runner time and refreshes the playlist again; it is preferable to the
@@ -64,12 +75,23 @@ jobs:
       - name: Check the scrape schedule and catch up if needed
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          EVENT_NAME: ${{ github.event_name }}
           DRY_RUN: ${{ inputs.dry_run }}
         run: |
           # Global options must come before the sub-command.
           args=(--summary-file "$GITHUB_STEP_SUMMARY")
-          # A manual run defaults to reporting only, so pressing "Run workflow"
-          # cannot accidentally start a 20-minute scrape.
-          if [ "${DRY_RUN:-true}" = "true" ]; then args+=(--dry-run); fi
+          # `inputs.*` is empty on a schedule event, so an unset DRY_RUN must mean
+          # "scheduled cycle: dispatch". Treating an empty value as true turned
+          # every automatic cycle into a dry run that exited 0 - the silent
+          # failure behind the 2026-12-10 gap.
+          if [ "$EVENT_NAME" != "workflow_dispatch" ]; then
+            args+=(--require-dispatch)
+          elif [ "${DRY_RUN:-true}" = "true" ]; then
+            # A manual run defaults to reporting only, so pressing "Run workflow"
+            # cannot accidentally start a 20-minute scrape.
+            args+=(--dry-run)
+          else
+            args+=(--require-dispatch)
+          fi
           args+=(check)
           python scripts/schedule_guard.py "${args[@]}"

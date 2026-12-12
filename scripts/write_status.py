@@ -15,7 +15,9 @@ Fields:
     generated_utc     when this snapshot was written
     run               id / label / status / finished_utc of the scrape
     channels          published / working / unique counts + "(Backup N)" feeds
-    sources           total, counts by status, and the status per source
+    sources           total, counts by status, the status per source, the
+                      verification rate of every source (working / probed,
+                      with the run id it came from) and the five lowest rates
     verify            playlists checked, with issues, pass rate, checked time
                       (null until checks/verify.json exists)
 
@@ -35,9 +37,15 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import audit_backups  # noqa: E402
+import source_verification  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 SCHEMA_VERSION = 1
+# The hub's status strip shows a handful of the worst sources, not a wall of
+# percentages; the full per-source block stays in the document for badges and
+# scripts. Both the strip and the demotion rule use the same "too small to
+# judge" threshold, so they can never disagree about which source is worst.
+LOWEST_LIMIT = 5
 
 
 def load_json(path: Path) -> dict | None:
@@ -72,7 +80,7 @@ def verify_block(verify: dict | None) -> dict | None:
     }
 
 
-def sources_block(report: dict | None) -> dict:
+def sources_block(report: dict | None, run_id: str = "") -> dict:
     raw = (report or {}).get("sources") or {}
     detail = {
         str(name): str((info or {}).get("status") or "unknown")
@@ -80,10 +88,25 @@ def sources_block(report: dict | None) -> dict:
         if isinstance(info, dict)
     }
     counts = collections.Counter(detail.values())
+    verification = {
+        str(name): source_verification.source_snapshot(info, run_id)
+        for name, info in sorted(raw.items())
+        if isinstance(info, dict)
+    }
+    judged = [
+        {"name": name, "working": block["working"], "probed": block["probed"],
+         "rate": block["rate"]}
+        for name, block in verification.items()
+        if block["rate"] is not None
+        and block["probed"] >= source_verification.MIN_ENTRIES
+    ]
+    lowest = sorted(judged, key=lambda row: (row["rate"], row["name"]))[:LOWEST_LIMIT]
     return {
         "total": len(detail),
         "counts": dict(sorted(counts.items())),
         "detail": dict(sorted(detail.items())),
+        "verification": verification,
+        "lowest": lowest,
     }
 
 
@@ -110,7 +133,7 @@ def build_status(out_dir: Path) -> dict:
         "generated_utc": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
         "run": run,
         "channels": channels,
-        "sources": sources_block(report),
+        "sources": sources_block(report, str((run or {}).get("id") or "")),
         "verify": verify_block(verify),
     }
 
@@ -136,8 +159,10 @@ def main(argv: list[str] | None = None) -> int:
     print(
         f"[status] {out_dir / 'status.json'} | run={run.get('status') or 'n/a'} | "
         f"published={channels.get('published') if channels else 'n/a'} | "
-        f"backups={channels.get('backups') if channels else 'n/a'} | "
-        f"verify_pass_rate={verify['pass_rate'] if verify else 'n/a'}"
+                    f"backups={channels.get('backups') if channels else 'n/a'} | "
+            f"verify_pass_rate={verify['pass_rate'] if verify else 'n/a'} | "
+            f"lowest_source_rate="
+            f"{status['sources']['lowest'][0]['rate'] if status['sources']['lowest'] else 'n/a'}"
     )
     return 0
 

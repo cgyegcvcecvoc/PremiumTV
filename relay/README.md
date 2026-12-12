@@ -11,7 +11,7 @@ streams playable in a browser — without turning into an open proxy.
 
 ## Why it exists
 
-Measured on `playlists/live/USA.m3u` (4,277 unique published feeds; the feed count
+Measured on `playlists/live/USA.m3u` (4,326 unique published feeds; the feed count
 is checked by `tests/test_relay_descriptor.py`):
 
 | Browser blocker | Feeds | Why the browser cannot fix it |
@@ -68,7 +68,7 @@ docker build -f relay/Dockerfile -t premiumtv-relay .
 docker run -p 8099:8099 -e PUBLIC_ORIGIN=https://relay.example.com premiumtv-relay
 ```
 
-`GET /healthz` returns `{"ok":true,"channels":4277,"sessions":0}`.
+`GET /healthz` returns `{"ok":true,"channels":4326,"sessions":0}`.
 
 ## Turn it on in the web player
 

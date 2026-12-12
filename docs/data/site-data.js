@@ -2237,7 +2237,7 @@ window.SITE_DATA = {
   "unique_channels": 16052,
   "backup_feeds": 4160,
   "channels_with_backups": 2283,
-  "categories": 105,
+  "categories": 103,
   "countries": 183,
   "qualities": {
    "4k": 6,
@@ -2585,7 +2585,7 @@ window.SITE_DATA = {
    },
    {
     "name": "Europe",
-    "channels": 434,
+    "channels": 435,
     "backups": 10,
     "samples": [
      "ЕГЭ ТВ",
@@ -3423,6 +3423,20 @@ window.SITE_DATA = {
     "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/Adelaide.m3u"
    },
    {
+    "name": "Drama",
+    "channels": 5,
+    "backups": 3,
+    "samples": [
+     "Criminal Minds",
+     "Heartland",
+     "ION Television",
+     "Rookie Blue",
+     "Universal Action"
+    ],
+    "file": "categories/All/Drama.m3u",
+    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/Drama.m3u"
+   },
+   {
     "name": "Cantabria",
     "channels": 4,
     "backups": 0,
@@ -3447,19 +3461,6 @@ window.SITE_DATA = {
     ],
     "file": "categories/All/Crime.m3u",
     "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/Crime.m3u"
-   },
-   {
-    "name": "Drama",
-    "channels": 4,
-    "backups": 3,
-    "samples": [
-     "Criminal Minds",
-     "Heartland",
-     "Rookie Blue",
-     "Universal Action"
-    ],
-    "file": "categories/All/Drama.m3u",
-    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/Drama.m3u"
    },
    {
     "name": "R. de Murcia",
@@ -3766,26 +3767,6 @@ window.SITE_DATA = {
     "samples": [
      "Little House on the Prairie",
      "The Lone Ranger"
-    ],
-    "file": "",
-    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/PremiumTV.m3u"
-   },
-   {
-    "name": "LᴏᴄᴀʟNᴏᴡ: Crime & Drama",
-    "channels": 1,
-    "backups": 0,
-    "samples": [
-     "ION Television"
-    ],
-    "file": "",
-    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/PremiumTV.m3u"
-   },
-   {
-    "name": "P. de Asturias",
-    "channels": 1,
-    "backups": 0,
-    "samples": [
-     "Junta General del Principado de Asturias"
     ],
     "file": "",
     "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/PremiumTV.m3u"

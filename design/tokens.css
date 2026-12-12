@@ -5,8 +5,9 @@
  * (macos/app/tools/copy_assets.js); neither app may hardcode a color that
  * lives here. Rules of the road are in design/DESIGN.md.
  *
- * Dark ships first. A light block lands with the theme work (B7) under
- * :root[data-theme="light"]; until then nothing sets data-theme.
+ * Dark ships first; the light set is a complete override under
+ * :root[data-theme="light"]. Both frontends set that attribute from their
+ * theme toggle (see design/DESIGN.md, "Theme"); nothing else may.
  */
 :root {
   color-scheme: dark;
@@ -27,9 +28,13 @@
   --pt-gold: #edc66d;
   --pt-gold-deep: #a97b16;
   --pt-gold-soft: #332d21;
+  --pt-on-gold: #141619;
   --pt-gold-glow: rgba(237, 198, 109, 0.16);
   --pt-paper: #f7efdc;
   --pt-blue: #4f8cff;
+  /* Video stages stay black in both themes: a white letterbox is not a light
+     theme, it is a broken player. */
+  --pt-media-bg: #07090b;
 
   /* Status. One red for on-air, one for dead/error — never a new shade. */
   --pt-live: #e2483c;
@@ -71,9 +76,9 @@
 }
 
 /* The light set — a complete override, same names, different values, as
- * promised in design/DESIGN.md's Theme section. Nothing sets data-theme
- * yet; enabling light theme is one attribute on <html>, not a rewrite of
- * any component sheet. Brand gold becomes the palette's own deep gold
+ * promised in design/DESIGN.md's Theme section. The theme toggle sets
+ * data-theme on <html>; enabling light theme is one attribute, not a
+ * rewrite of any component sheet. Brand gold becomes the palette's own deep gold
  * (#a97b16, the dark set's --pt-gold-deep) so accents keep contrast on
  * white; geometry (radii, spacing, motion, type) is theme-independent and
  * repeats verbatim so the block stays self-contained.
@@ -91,19 +96,28 @@
   /* Text. */
   --pt-text: #1d1c19;
   --pt-text-muted: #615e57;
-  --pt-text-dim: #8a867d;
+  /* #6f6b62 measured 4.41:1 on the sidebar cream (--pt-nav), under AA for
+     the 9-10px eyebrow and footnote sizes that use it. #67625a clears 4.5:1
+     on both the cream nav and the page background. */
+  --pt-text-dim: #67625a;
 
-  /* Brand and accents. */
-  --pt-gold: #a97b16;
-  --pt-gold-deep: #7c5a10;
+  /* Brand and accents. Gold text needs 4.5:1 on the light page, so the light
+     set uses a darker step of the same hue rather than the dark set's deep
+     gold (which reached only 3.4:1). */
+  --pt-gold: #7c5a10;
+  --pt-gold-deep: #5f430a;
   --pt-gold-soft: #f3e7c8;
+  --pt-on-gold: #ffffff;
   --pt-gold-glow: rgba(169, 123, 22, 0.15);
   --pt-paper: #efe2c0;
   --pt-blue: #2f6fe0;
+  /* Same value as the dark set, on purpose: video is letterboxed in black in
+     both themes. */
+  --pt-media-bg: #07090b;
 
   /* Status. One red for on-air, one for dead/error — never a new shade. */
   --pt-live: #c22e22;
-  --pt-ok: #1f9d55;
+  --pt-ok: #167d43;
   --pt-offline: #c04a3d;
 
   /* Radii. */

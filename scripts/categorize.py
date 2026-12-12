@@ -1252,6 +1252,13 @@ SINGLETON_FOLDS: dict[str, str] = {
     "melbourne": "Australia",
     "sydney": "Australia",
     "localnow: my city": "Local TV",
+    # Local Now files ION Television under its own "Crime & Drama" rail. In the
+    # merged playlist that label held ION alone, so it joins the Drama shelf
+    # those same FAST crime and drama channels are published on.
+    "localnow: crime & drama": "Drama",
+    # A Spanish regional parliament channel filed under a region label that only
+    # this stream uses. The other community labels in this table file onto Europe.
+    "p. de asturias": "Europe",
     "aria web channels": "Music",
     "democratic republic of the congo": "Africa",
     "c. foral de navarra": "Europe",

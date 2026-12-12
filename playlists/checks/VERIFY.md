@@ -1,6 +1,6 @@
 # Playlist and guide verification
 
-- **Generated:** 2026-12-12T12:01:29+00:00 UTC
+- **Generated:** 2026-12-12T15:30:40+00:00 UTC
 - **Playlists checked:** 186 (45027 entries)
 - **Playlists with problems:** 0
 - **Playlists with guide-coverage notes:** 82
@@ -13,7 +13,7 @@
 
 | Playlist | Entries | Groups in use | Out of order | Groups to normalise | Header guides | Dead links | EPG ids declared | EPG ids with listings |
 |---|---:|---|---:|---:|---:|---:|---:|---:|
-| `playlists/PremiumTV.m3u` | 20212 | Sports, Lifestyle, Fox Channels, CBS, NBC, NBC Sports Channels, Cartoons, PBS, Game Shows, International, News, Music, Movies, Entertainment, Religious, United States, Europe, Documentary, Kids, Canada, Asia, South America, Series, United Kingdom, Beachcam, North America, Australia, India, A&E Networks, LᴏᴄᴀʟNᴏᴡ: More Cities, Education, Legislative, Culture, Comedy, NZ, Business, Classic TV, Andalucía, Backup, Au, Family, Local TV, Africa, CREATORS, C. Valenciana, Cataluña, Fast Tubi, CRIME, Musicales, Indian Bangla, UK, Aria Web Channels, EN ESPAÑOL, Nz, Weather, Brisbane, Int. América, Online TV, DLTV, País Vasco, Canarias, Galicia, Infantiles, Int. Europa, Pakistani, Religiosos, Review, C. de Madrid, En Español, Int. Otros, Rádios, Adelaide, Cantabria, Crime, Drama, R. de Murcia, Tv Celebrities, 100 ou Mais, Animals & Nature, Extremadura, Generalistas, Int. Asia, Relax, Romance, Sydney, Animals + Nature, Bonaire, C. Foral de Navarra, Castilla-La Mancha, Crime Drama, Educational, Eventuales, FEATURED, Global TV, HISTORY + DOCS, Illes Balears, Int. África, LᴏᴄᴀʟNᴏᴡ: Action, Sci-Fi, Spanish Language, Tv Paranormal, Westerns, LᴏᴄᴀʟNᴏᴡ: Crime & Drama, P. de Asturias, Other | 0 | 0 | 3 | 0 | 15684/15684 (100.0%) | 3288 (21.0%) |
+| `playlists/PremiumTV.m3u` | 20212 | Sports, Lifestyle, Fox Channels, CBS, NBC, NBC Sports Channels, Cartoons, PBS, Game Shows, International, News, Music, Movies, Entertainment, Religious, United States, Europe, Documentary, Kids, Canada, Asia, South America, Series, United Kingdom, Beachcam, North America, Australia, India, A&E Networks, LᴏᴄᴀʟNᴏᴡ: More Cities, Education, Legislative, Culture, Comedy, NZ, Business, Classic TV, Andalucía, Backup, Au, Family, Local TV, Africa, CREATORS, C. Valenciana, Cataluña, Fast Tubi, CRIME, Musicales, Indian Bangla, UK, Aria Web Channels, EN ESPAÑOL, Nz, Weather, Brisbane, Int. América, Online TV, DLTV, País Vasco, Canarias, Galicia, Infantiles, Int. Europa, Pakistani, Religiosos, Review, C. de Madrid, En Español, Int. Otros, Rádios, Adelaide, Drama, Cantabria, Crime, R. de Murcia, Tv Celebrities, 100 ou Mais, Animals & Nature, Extremadura, Generalistas, Int. Asia, Relax, Romance, Sydney, Animals + Nature, Bonaire, C. Foral de Navarra, Castilla-La Mancha, Crime Drama, Educational, Eventuales, FEATURED, Global TV, HISTORY + DOCS, Illes Balears, Int. África, LᴏᴄᴀʟNᴏᴡ: Action, Sci-Fi, Spanish Language, Tv Paranormal, Westerns, Other | 0 | 0 | 3 | 0 | 15684/15684 (100.0%) | 3288 (21.0%) |
 | `playlists/AE_Channels.m3u` | 260 | Lifestyle, Game Shows, A&E Networks, Documentary | 0 | 0 | 3 | 0 | 137/137 (100.0%) | 59 (43.1%) |
 | `playlists/Priority_Channels.m3u` | 17 | Sports, Cartoons, Kids, International | 0 | 0 | 3 | 0 | 13/13 (100.0%) | 7 (53.8%) |
 | `playlists/countries/Afghanistan.m3u` | 9 | International, Education, Movies, Music, Religious | 0 | 0 | 1 | 0 | 9/9 (100.0%) | 0 (0.0%) |
@@ -303,7 +303,7 @@ The `categories/` shelf is re-planned from the published playlists on every run:
 | 91 | `categories/All/Religious_Backups.m3u` | World | Religious Backups | 105 | ok |
 | 92 | `categories/All/United_States.m3u` | World | United States | 667 | ok |
 | 93 | `categories/All/United_States_Backups.m3u` | World | United States Backups | 182 | ok |
-| 94 | `categories/All/Europe.m3u` | World | Europe | 434 | ok |
+| 94 | `categories/All/Europe.m3u` | World | Europe | 435 | ok |
 | 95 | `categories/All/Europe_Backups.m3u` | World | Europe Backups | 10 | ok |
 | 96 | `categories/All/Documentary.m3u` | World | Documentary | 430 | ok |
 | 97 | `categories/All/Documentary_Backups.m3u` | World | Documentary Backups | 171 | ok |
@@ -394,10 +394,10 @@ The `categories/` shelf is re-planned from the published playlists on every run:
 | 182 | `categories/All/R_dios.m3u` | World | Rádios | 6 | ok |
 | 183 | `categories/All/Adelaide.m3u` | World | Adelaide | 5 | ok |
 | 184 | `categories/All/Adelaide_Backups.m3u` | World | Adelaide Backups | 18 | ok |
-| 185 | `categories/All/Cantabria.m3u` | World | Cantabria | 4 | ok |
-| 186 | `categories/All/Crime.m3u` | World | Crime | 4 | ok |
-| 187 | `categories/All/Drama.m3u` | World | Drama | 4 | ok |
-| 188 | `categories/All/Drama_Backups.m3u` | World | Drama Backups | 3 | ok |
+| 185 | `categories/All/Drama.m3u` | World | Drama | 5 | ok |
+| 186 | `categories/All/Drama_Backups.m3u` | World | Drama Backups | 3 | ok |
+| 187 | `categories/All/Cantabria.m3u` | World | Cantabria | 4 | ok |
+| 188 | `categories/All/Crime.m3u` | World | Crime | 4 | ok |
 | 189 | `categories/All/R_de_Murcia.m3u` | World | R. de Murcia | 4 | ok |
 | 190 | `categories/All/Tv_Celebrities.m3u` | World | Tv Celebrities | 4 | ok |
 | 191 | `categories/All/100_ou_Mais.m3u` | World | 100 ou Mais | 3 | ok |
