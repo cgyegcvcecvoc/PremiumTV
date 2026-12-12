@@ -19,6 +19,13 @@ release page noticed. This script is the one definition of "complete":
 (``release_version.macos_version``), so a historical four-part release is
 checked against the compatibility-alias release that holds its Mac files.
 
+That list is not written twice. ``PLATFORM_ASSETS`` is the one table: each
+entry is a build's share of the release (its workflow and its file names), and
+``required_assets()``, the build workflows and the publish gate all derive from
+it. A new platform is one entry here and it joins every check at once; the
+build workflows ask for their own share with ``--required --group <key>`` and
+refuse to report success when a file they uploaded is not on the release.
+
 Linux is deliberately optional: the publish workflow starts
 ``linux-build.yml`` but does not wait for it, because a Linux failure must not
 hold the APK and the disk images hostage. ``optional_linux_assets()`` reports
@@ -43,6 +50,7 @@ import sys
 import time
 import urllib.error
 import urllib.request
+from dataclasses import dataclass
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -79,20 +87,60 @@ def assets_of(release: dict) -> dict[str, dict]:
     }
 
 
+@dataclass(frozen=True)
+class PlatformGroup:
+    """One build's share of a release: the workflow and the files it attaches."""
+
+    key: str
+    build_workflow: str
+    files: tuple[str, ...]
+
+
+# THE ONE LIST. required_assets() derives the required set from this table, the
+# build workflows read their own share back with `--required --group <key>`,
+# and tests/test_verify_release_assets.py appends a group to prove that a new
+# platform joins the release gate without any second hard-coded list.
+PLATFORM_ASSETS: tuple[PlatformGroup, ...] = (
+    PlatformGroup(
+        key="android",
+        build_workflow="Build PremiumTV Android APK",
+        files=(
+            "PremiumTV-{version}-debug.apk",
+            "SHA256SUMS-android.txt",
+            "BUILD-SOURCE-android.txt",
+        ),
+    ),
+    PlatformGroup(
+        key="macos",
+        build_workflow="Build PremiumTV macOS DMG + PKG",
+        files=(
+            "PremiumTV-{mac}-mac-arm64.dmg",
+            "PremiumTV-{mac}-mac-arm64.pkg",
+            "PremiumTV-{mac}-mac-x64.dmg",
+            "PremiumTV-{mac}-mac-x64.pkg",
+            "SHA256SUMS-macos.txt",
+            "BUILD-SOURCE-macos.txt",
+        ),
+    ),
+)
+
+
+def required_groups(version: str) -> list[dict]:
+    """Each build's share of a complete release, with the names filled in."""
+    mac = release_version.macos_version(version) or version
+    return [
+        {
+            "key": group.key,
+            "build_workflow": group.build_workflow,
+            "files": [name.format(version=version, mac=mac) for name in group.files],
+        }
+        for group in PLATFORM_ASSETS
+    ]
+
+
 def required_assets(version: str) -> list[str]:
     """Every file a complete release must carry, in publishing order."""
-    mac = release_version.macos_version(version) or version
-    names = [f"PremiumTV-{version}-debug.apk"]
-    for arch in ("arm64", "x64"):
-        for ext in ("dmg", "pkg"):
-            names.append(f"PremiumTV-{mac}-mac-{arch}.{ext}")
-    names += [
-        "SHA256SUMS-android.txt",
-        "SHA256SUMS-macos.txt",
-        "BUILD-SOURCE-android.txt",
-        "BUILD-SOURCE-macos.txt",
-    ]
-    return names
+    return [name for group in required_groups(version) for name in group["files"]]
 
 
 def optional_linux_assets(version: str) -> list[str]:
@@ -246,6 +294,32 @@ def _problem(message: str) -> None:
     print(f"{prefix}{message}", file=sys.stderr)
 
 
+def resolve_version(args: argparse.Namespace) -> str | None:
+    """The version to check: --version, --tag, or the VERSION file."""
+    version = args.version or (args.tag or "").lstrip("v") or None
+    if version is None:
+        try:
+            version = release_version.current_version()
+        except ValueError as error:
+            print(f"error: {error}", file=sys.stderr)
+            return None
+    normalized = release_version.normalize_version(version)
+    if normalized is None:
+        print(f"error: {version!r} is not a PremiumTV version", file=sys.stderr)
+        return None
+    return normalized
+
+
+def required_payload(version: str, group: str = "") -> dict:
+    """The required set, optionally for one build only, as a JSON-ready dict."""
+    groups = required_groups(version)
+    if group:
+        groups = [entry for entry in groups if entry["key"] == group]
+    files = [name for entry in groups for name in entry["files"]]
+    return {"tag": f"v{version}", "version": version, "groups": groups,
+            "required": files}
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--version", help="version to verify (default: VERSION file)")
@@ -260,10 +334,33 @@ def main(argv: list[str] | None = None) -> int:
                         help="seconds between --wait polls (default 60)")
     parser.add_argument("--require-linux", action="store_true",
                         help="treat the Linux installers as required")
+    parser.add_argument("--required", action="store_true",
+                        help="print the files --version must carry instead of verifying")
+    parser.add_argument("--group", default="", metavar="KEY",
+                        help="with --required: only this build's files (for example macos)")
     parser.add_argument("--json", action="store_true", help="print the report as JSON")
     args = parser.parse_args(argv)
 
     token = os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN")
+
+    # --required answers a static question: it must work offline, so it returns
+    # before anything reads the releases API.
+    if args.required:
+        version = resolve_version(args)
+        if version is None:
+            return 1
+        known = {entry["key"] for entry in required_groups(version)}
+        if args.group and args.group not in known:
+            print(f"error: unknown build group {args.group!r}; known: {sorted(known)}",
+                  file=sys.stderr)
+            return 2
+        payload = required_payload(version, args.group)
+        if args.json:
+            print(json.dumps(payload, indent=2, sort_keys=True))
+        else:
+            print("\n".join(payload["required"]))
+        return 0
+
     if args.releases:
         def loader() -> list[dict]:
             return load_releases_file(args.releases)
@@ -283,18 +380,10 @@ def main(argv: list[str] | None = None) -> int:
             print("error: no published stable release to verify", file=sys.stderr)
             return 1
     else:
-        version = args.version or (args.tag or "").lstrip("v") or None
-        if version is None:
-            try:
-                version = release_version.current_version()
-            except ValueError as error:
-                print(f"error: {error}", file=sys.stderr)
-                return 1
-        normalized = release_version.normalize_version(version)
-        if normalized is None:
-            print(f"error: {version!r} is not a PremiumTV version", file=sys.stderr)
+        resolved = resolve_version(args)
+        if resolved is None:
             return 1
-        version = normalized
+        version = resolved
 
     # --json writes the report to stdout, and the publish workflow redirects
     # stdout into a file it then json.load()s. Waiting progress therefore goes

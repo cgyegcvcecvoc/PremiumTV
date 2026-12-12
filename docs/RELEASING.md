@@ -149,6 +149,51 @@ never mistaken for “there is something to install”:
 
 The release guard only checks *ordering*; this checks *completeness*.
 
+## Why 1.1.33, 1.1.34 and 1.1.35 went bare, and what stops it now
+
+The same failure three releases running (issues #162, #163, #165) had one
+common job: **the publish job reported success while a required installer was
+absent.** It was not a timeout - 1.1.33's Mac build took 7m39s of its 60-minute
+budget - and not a signing step. Two separate holes let it through:
+
+1. **A build could attach nothing and still be green.** The "Attach the … to
+the release" step in both build workflows ended in `exit 0` on three paths: the
+release did not exist, the tag named a different version, or the tag's commit
+did not match the build's commit. Those paths are legitimate for a *branch*
+build but fatal for a build started at the tag, which is how 1.1.33's Mac job
+finished in 15 seconds with no disk images and 1.1.34's Android job reported
+success in 6 seconds with no APK.
+2. **The check raced the builds.** `release-verify.yml` runs on the completion
+of *any* of the three installer builds, so 1.1.33's issue was filed six minutes
+before the Mac installers landed and 1.1.34's eleven seconds before the APK
+did. A real gap (1.1.35's failed APK upload) looked the same as a race, which
+is why nobody could tell them apart for three releases.
+
+What changed:
+
+- **One list.** `PLATFORM_ASSETS` in `scripts/verify_release_assets.py` is the
+  only definition of a complete release. `required_assets()` derives from it,
+  and the build workflows ask for their own share with
+  `python scripts/verify_release_assets.py --version <v> --required --group
+  macos|android`. Adding a platform is one entry there; a test appends one and
+  proves it joins the gate with no other edit.
+- **Uploading is not attaching.** After `gh release upload`, each build reads
+  the release back and fails with `::error::` when a file it owes is missing.
+- **No silent skip on a tag build.** The three `exit 0` paths now fail the job
+  when `GITHUB_REF_TYPE=tag`; a four-part compatibility alias is the only
+  version mismatch that still defers.
+- **The publish gate double-checks.** The step that reads the wait's JSON exits
+  non-zero when `complete` is false, so the job cannot end green on an
+  incomplete report. The recovery path (`attach_macos_run_id`) runs the same
+  check after it uploads.
+- **No verdict during a race.** `release-verify.yml` waits up to 30 minutes for
+  the tag's other installer builds to finish before it judges the release, so
+  an issue now means a real gap.
+
+If a release still goes bare, re-run the build workflow at its tag first. If
+the build cannot attach because the tag points at another commit, publish a new
+version - do not force-upload another commit's installers onto the tag.
+
 ## After publication
 
 1. Set `PUBLISHED_VERSION` in `scripts/version_sync.py` to the new version and

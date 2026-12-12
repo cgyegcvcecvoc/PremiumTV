@@ -189,6 +189,12 @@ jobs:
           import sys
 
           report = json.load(open(sys.argv[1], encoding="utf-8"))
+          if not report["complete"]:
+              # The verifier already exited non-zero, so this branch is a
+              # second lock on the same door: the publish job must never end
+              # green because a summary was written from an incomplete report.
+              print(f"::error::{report['tag']} is still missing " + ", ".join(report["missing"]))
+              sys.exit(1)
           print(f"### {report['tag']} carries its full installer set")
           print(f"* Required files attached: {len(report['present'])}")
           if report["linux_missing"]:
@@ -286,15 +292,22 @@ jobs:
               --jq '.content' | base64 -d | tr -d '[:space:]')
           fi
           tag="v$version"
-          mapfile -t files < <(find installers -type f \( \
-            -name "PremiumTV-${version}-mac-*.dmg" -o \
-            -name "PremiumTV-${version}-mac-*.pkg" -o \
-            -name "SHA256SUMS-macos.txt" \))
-          if [ "${#files[@]}" -lt 5 ]; then
-            echo "::error::Expected 4 installers + SHA256SUMS-macos.txt, found: ${files[*]:-none}"
-            find installers -type f
-            exit 1
-          fi
+          # The Mac set comes from the one table in
+          # scripts/verify_release_assets.py, not from a count typed here: a
+          # fifth Mac file, or a fourth-part alias, is picked up automatically.
+          mapfile -t expected < <(python3 scripts/verify_release_assets.py \
+            --version "${version}" --required --group macos)
+          files=()
+          for name in "${expected[@]}"; do
+            path=$(find installers -type f -name "$name" -print -quit)
+            if [ -z "$path" ]; then
+              echo "::error::The Mac installer artifact does not contain $name"
+              find installers -type f
+              exit 1
+            fi
+            files+=("$path")
+          done
+          [ "${#files[@]}" -eq "${#expected[@]}" ] || exit 1
           tagged=$(gh api "repos/${GITHUB_REPOSITORY}/git/ref/tags/${tag}" --jq .object.sha)
           {
             printf 'PremiumTV %s\n' "$version"
@@ -302,5 +315,15 @@ jobs:
             printf 'Build: https://github.com/%s/actions/runs/%s\n' "$GITHUB_REPOSITORY" "$RUN_ID"
           } > BUILD-SOURCE-macos.txt
           gh release upload "$tag" "${files[@]}" BUILD-SOURCE-macos.txt --clobber --repo "$GITHUB_REPOSITORY"
+          # Verify the upload instead of trusting it, then run the full release
+          # check so the recovery path ends the same way the publish path does.
+          attached=$(gh release view "$tag" --repo "$GITHUB_REPOSITORY" --json assets --jq '.assets[].name')
+          for name in "${expected[@]}" BUILD-SOURCE-macos.txt; do
+            if ! grep -qxF "$name" <<<"$attached"; then
+              echo "::error::$tag is missing $name after the attach"
+              exit 1
+            fi
+          done
+          python3 scripts/verify_release_assets.py --tag "$tag"
           gh release view "$tag" --repo "$GITHUB_REPOSITORY" --json assets \
             --jq '"release now carries: " + ([.assets[].name] | join(", "))'
