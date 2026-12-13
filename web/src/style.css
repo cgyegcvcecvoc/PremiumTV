@@ -2312,8 +2312,15 @@ html.christmas body {
   contain-intrinsic-size: auto 78px;
 }
 /* Between 681 and 1200px the category card keeps 17px padding over its 105px
-   minimum, so its inner height is 69px rather than the desktop 63px. */
+   minimum, so its inner height is 69px rather than the desktop 63px. The
+   narrower 3-column card also renders the channel card 8px shorter than its
+   desktop estimate: card-heights.spec.cjs measures 176px here against the
+   184px reserved at 1400px. Reserve the measured height instead of the
+   desktop one, so an unseen card does not jump when it renders. */
 @media (max-width: 1200px) and (min-width: 681px) {
+  .channel-card {
+    contain-intrinsic-size: auto 176px;
+  }
   .category-card {
     contain-intrinsic-size: auto 69px;
   }
