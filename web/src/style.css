@@ -2284,11 +2284,13 @@ html.christmas body {
    carried since 1.0.6.
 
    1.1.33: one 130px estimate cannot describe three different cards. A channel
-   card is a 116px logo plus a 13/15px text block (184px of content), a
-   category card is its 105px min-height (63px of content inside 20px
-   padding), and a guide row is about 66px of content. Until a card has been
-   seen the browser used 130px for all of them, so a long grid's scroll height
-   grew by ~54px per channel card as they rendered and the scrollbar jumped.
+   card is a 116px logo plus its 13/15px text block, a category card is its
+   105px min-height (63px of content inside 20px padding), and a guide row is
+   about 53px of content. Until a card has been seen the browser used 130px for
+   all of them, so a long grid's scroll height grew by ~54px per channel card
+   as they rendered and the scrollbar jumped. The channel and guide numbers
+   below are the heights card-heights.spec.cjs measures (176px and 85px outer),
+   not the older text-block arithmetic that was 8-13px too generous.
 
    `contain-intrinsic-size` sets the *inner* size, so each value below is that
    content height; the browser adds the card's own padding and border. `auto`
@@ -2296,7 +2298,7 @@ html.christmas body {
    tab's .movie-card rule is gone with the tab. */
 .channel-card {
   content-visibility: auto;
-  contain-intrinsic-size: auto 184px;
+  contain-intrinsic-size: auto 176px;
 }
 .category-card {
   content-visibility: auto;
@@ -2304,12 +2306,12 @@ html.christmas body {
 }
 .guide-channel {
   content-visibility: auto;
-  contain-intrinsic-size: auto 66px;
+  contain-intrinsic-size: auto 53px;
 }
 /* A row with a current listing also draws the 3px progress bar and its 9px
    gap, so it needs 12px more than the rows above it. */
 .guide-channel.has-now {
-  contain-intrinsic-size: auto 78px;
+  contain-intrinsic-size: auto 65px;
 }
 /* Between 681 and 1200px the category card keeps 17px padding over its 105px
    minimum, so its inner height is 69px rather than the desktop 63px. */
@@ -2323,15 +2325,15 @@ html.christmas body {
    smaller inner sizes or the grid still jumps the other way. */
 @media (max-width: 680px) {
   .channel-card {
-    contain-intrinsic-size: auto 164px;
+    contain-intrinsic-size: auto 157px;
   }
   .category-card {
-    contain-intrinsic-size: auto 76px;
+    contain-intrinsic-size: auto 68px;
   }
   .guide-channel {
-    contain-intrinsic-size: auto 58px;
+    contain-intrinsic-size: auto 48px;
   }
   .guide-channel.has-now {
-    contain-intrinsic-size: auto 70px;
+    contain-intrinsic-size: auto 60px;
   }
 }

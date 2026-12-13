@@ -365,6 +365,12 @@ jobs:
             echo "Ref ${GITHUB_REF_NAME} is a ${GITHUB_REF_TYPE}, not a branch: nothing to push."
             exit 0
           fi
+          # Only main keeps the generated log. Pushing it to a feature branch
+          # rewrote that branch mid-PR and made every rebase conflict.
+          if [ "${GITHUB_REF}" != "refs/heads/main" ]; then
+            echo "Ref ${GITHUB_REF} is not main: generated build logs stay on main."
+            exit 0
+          fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -f macos/build-out

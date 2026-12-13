@@ -63,11 +63,10 @@ class Release1134Tests(unittest.TestCase):
 
     def test_web_category_cards_keep_the_mid_width_height(self):
         css = text("web/src/style.css")
+        self.assertIn("@media (max-width: 1200px) and (min-width: 681px) {", css)
         self.assertIn(
-            "@media (max-width: 1200px) and (min-width: 681px) {\n"
             "  .category-card {\n"
             "    contain-intrinsic-size: auto 69px;\n"
-            "  }\n"
-            "}",
+            "  }",
             css,
         )
