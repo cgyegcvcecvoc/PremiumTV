@@ -1,22 +1,22 @@
 {
   "schema": 1,
-  "generated_utc": "2026-12-12T22:16:38Z",
+  "generated_utc": "2026-12-13T21:23:23Z",
   "entries": 1,
   "fixtures": 0,
   "non_fixture_entries": 1,
-  "non_fixture_working": 1,
-  "non_fixture_dropped": 0,
-  "working_entries": 1,
-  "published_entries": 1,
+  "non_fixture_working": 0,
+  "non_fixture_dropped": 1,
+  "working_entries": 0,
+  "published_entries": 0,
   "published_fixtures": 0,
   "refused_fixtures": 0,
-  "dropped_entries": 0,
+  "dropped_entries": 1,
   "dropped_403": 0,
-  "dropped_404": 0,
+  "dropped_404": 1,
   "dropped_other": 0,
   "dropped_retired": 0,
   "status_counts": {
-    "working": 1
+    "offline": 1
   },
   "refused": [],
   "fixtures_detail": [],
@@ -25,19 +25,34 @@
       "name": "[Tennis ATP] Tennis ATP Next Gen Finals (FAWA)",
       "url": "http://193.47.62.50/hls/BUUUAAAA.m3u8",
       "sha256": "e79804594b4f4f74148269a7b39fbf25b5ccc8d810e049a642abf429f7b77aca",
-      "status": "working",
-      "outcome": "working",
-      "http_status": 200,
-      "reason": "hls, segment ok (65536 bytes)",
-      "segment_ok": true,
-      "kind": "hls-media"
+      "status": "offline",
+      "outcome": "dropped_404",
+      "http_status": 404,
+      "reason": "HTTP 404",
+      "segment_ok": null,
+      "kind": ""
     }
   ],
-  "dropped_event_url_sha256": [],
+  "dropped_event_url_sha256": [
+    "e79804594b4f4f74148269a7b39fbf25b5ccc8d810e049a642abf429f7b77aca"
+  ],
   "retired_event_url_sha256": [],
-  "newly_retired_event_url_sha256": [],
-  "playlist_entries": 19480,
+  "newly_retired_event_url_sha256": [
+    "e79804594b4f4f74148269a7b39fbf25b5ccc8d810e049a642abf429f7b77aca"
+  ],
+  "playlist_entries": 19479,
   "playlist": "playlists/PremiumTV.m3u",
   "applied": true,
-  "derived": []
+  "derived": [
+    {
+      "file": "playlists/countries/USA.m3u",
+      "removed": 1,
+      "entries": 4245
+    },
+    {
+      "file": "playlists/live/USA.m3u",
+      "removed": 1,
+      "entries": 4245
+    }
+  ]
 }
