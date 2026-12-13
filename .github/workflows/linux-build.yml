@@ -386,7 +386,9 @@ jobs:
             || echo "::warning::could not post the failure comment"
 
       - name: Publish build log to the branch
-        if: always()
+        # Only main keeps the build log. Pushing generated output to a feature
+        # branch rewrote that branch mid-PR and made every rebase conflict.
+        if: always() && github.ref == 'refs/heads/main'
         run: |
           set -uo pipefail
           mkdir -p macos/build-out

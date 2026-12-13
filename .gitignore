@@ -16,6 +16,11 @@ build-out/
 # copy at the repository root is never a source file.
 premiumtv-hub-static-site.zip
 
+# macOS/Linux build logs and screenshots the build workflows publish back to
+# main. Generated, and they conflict on every rebase when a branch carries a
+# copy; the workflows only publish them on main.
+macos/build-out/
+
 # macOS app derived data (rebuilt from the repository at package time)
 macos/app/node_modules/
 macos/app/dist/
