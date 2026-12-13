@@ -114,6 +114,9 @@ for (const width of WIDTHS) {
     await page.setViewportSize({ width, height: 900 });
     await openFixture(page);
 
+    // Report every mismatched card in one run instead of stopping at the first,
+    // so a height correction does not cost one CI round trip per selector.
+    const mismatches = [];
     for (const [name, selector] of [
       ["channel", "#channel-card"],
       ["category", "#category-card"],
@@ -129,11 +132,13 @@ for (const width of WIDTHS) {
       expect(placeholder, `${name} placeholder at ${width}px`).toBeGreaterThan(0);
       expect(real, `${name} rendered height at ${width}px`).toBeGreaterThan(0);
       // Line-height math is fractional; 3px covers subpixel rounding only.
-      expect(
-        Math.abs(placeholder - real),
-        `${name} at ${width}px reserves ${placeholder}px but renders ${real}px`,
-      ).toBeLessThanOrEqual(3);
+      if (Math.abs(placeholder - real) > 3) {
+        mismatches.push(
+          `${name} at ${width}px reserves ${placeholder}px but renders ${real}px`,
+        );
+      }
     }
+    expect(mismatches, mismatches.join("\n")).toEqual([]);
   });
 }
 

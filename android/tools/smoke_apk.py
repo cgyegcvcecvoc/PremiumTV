@@ -625,6 +625,26 @@ def channel_card_marker(texts, nodes):
     return next((text for text in texts if text.startswith(CARD_HINT)), None)
 
 
+# The player's exhausted-feed line, in its own words (ServerFallback). The
+# player draws it only after its server walk is over: the big error card puts
+# it under the title, and the docked panel's notice is this line alone.
+STREAM_DEAD_LINES = (
+    "servers for this channel were tried",      # two or more feeds
+    "only one feed, and it is not answering",   # the single-feed wording
+)
+
+
+def stream_dead(texts):
+    """The player's report that every feed for this channel failed.
+
+    It returns the line itself, so a caller can log the evidence. That line is
+    the proof: a pause or resume defect leaves the stream paused with no such
+    report, so it cannot pass as a dead feed. The card's title is not enough.
+    """
+    return next((text for text in texts
+                 if any(line in text for line in STREAM_DEAD_LINES)), None)
+
+
 def reach_transport_row():
     """Puts the remote's focus on the row's Play/Pause, proved by pausing.
 
@@ -638,18 +658,47 @@ def reach_transport_row():
     are the two ways out of the picture, LEFT clamps at the row's first control
     - Play/Pause on a live channel - and OK there pauses the stream. The label
     is the evidence: a press that changes nothing has not reached the row.
+
+    A live feed can die while the probe holds it paused. The player reports
+    every feed tried, and the error card's "Back to channels" would take the
+    resume OK and close the picture, so the gate reports 'dead' and judges no
+    card: a dead feed is not the app failing to resume. Only the player's own
+    exhausted-feed report counts - a resume that simply does nothing leaves
+    the stream paused with no report, so that stays a failure.
     """
-    pauses = lambda texts, nodes: "▶ Play" in texts or None  # noqa: E731
-    resumes = lambda texts, nodes: "❚❚ Pause" in texts or None  # noqa: E731
+    def transport_state(wanted):
+        """poll_ui check: the error card wins over the state asked for."""
+        def check(texts, nodes):
+            if stream_dead(texts):
+                return "dead"
+            return wanted if wanted in texts else None
+        return check
+
+    def dead_feed(texts, nodes):
+        return "dead" if stream_dead(texts) else None
+
     for direction in ("KEYCODE_DPAD_UP", "KEYCODE_DPAD_DOWN"):
         key(direction)
         key("KEYCODE_DPAD_LEFT", 4)
         key("KEYCODE_DPAD_CENTER")
-        if not poll_ui(pauses, 8, "the transport row"):
+        outcome = poll_ui(transport_state("▶ Play"), 8, "the transport row")
+        if not outcome:
             continue
+        if outcome == "dead":
+            return "dead"
         progress(f"remote focus reached Play/Pause via {direction}")
+        # The pause can outlive the feed, and the error card's own button takes
+        # the next OK. Look again before pressing it: on 2026-12-12 the card
+        # appeared between the pause above and this OK, and the OK closed the
+        # player instead of resuming it. Five seconds buys a second dump, so
+        # one timed-out dump cannot send the OK out blind.
+        if poll_ui(dead_feed, 5, "the paused stream"):
+            return "dead"
         key("KEYCODE_DPAD_CENTER")  # resume; the walk continues from Pause
-        if not poll_ui(resumes, 8, "play resuming"):
+        outcome = poll_ui(transport_state("❚❚ Pause"), 8, "play resuming")
+        if outcome == "dead":
+            return "dead"
+        if not outcome:
             diagnose("the stream did not resume after the focus probe")
             raise RuntimeError("the stream did not resume after the focus probe")
         return True
@@ -758,13 +807,9 @@ def exercise_channel_card(context):
     in place, so a card recalled late vanished at once. This presses the keys a
     viewer presses and watches the card through both.
     """
-    def dead(texts):
-        # A stream that ran out of feeds pins the card to its error card on
-        # purpose: there is no ten-second clock to judge, so a feed dying in
-        # the middle of this check means the clock was never on trial.
-        return any("This stream is not playing" in text
-                   or "servers for this channel were tried" in text for text in texts)
-
+    # A stream that ran out of feeds pins the card to its error card on
+    # purpose: there is no ten-second clock to judge, so a feed dying in the
+    # middle of this check means the clock was never on trial.
     def skip(reason):
         progress(f"channel card check skipped ({context}): {reason}")
 
@@ -772,11 +817,11 @@ def exercise_channel_card(context):
         return None if channel_card_marker(texts, nodes) else texts
 
     def hidden_or_dead(texts, nodes):
-        return "dead" if dead(texts) else hidden(texts, nodes)
+        return "dead" if stream_dead(texts) else hidden(texts, nodes)
 
     _, nodes = require_ui(f"the channel card on the big screen ({context})")
     texts = texts_of(nodes)
-    if dead(texts):
+    if stream_dead(texts):
         skip("the stream is on its error card")
         return
 
@@ -790,7 +835,11 @@ def exercise_channel_card(context):
         raise RuntimeError("the channel card never hid on its own")
     progress(f"channel card hid on its own ({context})")
 
-    if not reach_transport_row():
+    row = reach_transport_row()
+    if row == "dead":
+        skip("the stream died while the remote paused it")
+        return
+    if not row:
         diagnose(f"the remote's UP/DOWN walk never reached the transport row, so "
                  f"'{CARD_BUTTON}' could not be focused ({context}). "
                  f"Texts: {sorted(set(texts))[:40]}")
@@ -808,7 +857,7 @@ def exercise_channel_card(context):
     # immediately instead of giving it ten seconds more.
     time.sleep(CARD_HIDE_SECONDS - 2)
     _, nodes = require_ui(f"the player just before the OK ({context})")
-    if dead(texts_of(nodes)):
+    if stream_dead(texts_of(nodes)):
         # The feed died during the wait: the next OK would land on the error
         # card's buttons, not on ⓘ Info.
         skip("the stream failed before the OK press")
@@ -821,7 +870,7 @@ def exercise_channel_card(context):
         diagnose(f"OK on '{CARD_BUTTON}' did not show the channel card ({context}): the "
                  f"button toggled it off again")
         raise RuntimeError("the ⓘ Info button hid the channel card")
-    if dead(after):
+    if stream_dead(after):
         skip("the stream failed while the card was up")
         return
     if "▶ Play" in after or any(text.startswith("🔇") for text in after):
@@ -844,7 +893,7 @@ def exercise_channel_card(context):
         time.sleep(CARD_RESTART_MARGIN_SECONDS)
         _, nodes = require_ui(f"the recalled card a few seconds later ({context})")
         later = texts_of(nodes)
-        if dead(later):
+        if stream_dead(later):
             skip("the stream failed inside the card's ten seconds")
             return
         gone_at = time.monotonic()
@@ -883,11 +932,10 @@ def exercise_player_transitions(meta, context):
     # list (each hop rebuilds the player under the same view), the error
     # card. Whatever it does, the process must still be there at the end.
     def settled(texts, nodes):
-        return next((text for text in texts
-                     if "This stream is not playing" in text
-                     or "servers for this channel were tried" in text
-                     or "switching to server" in text
-                     or re.search(r"Server [2-9] of \d+", text)), None)
+        return stream_dead(texts) or next(
+            (text for text in texts
+             if "switching to server" in text
+             or re.search(r"Server [2-9] of \d+", text)), None)
 
     outcome = poll_ui(settled, 90)
     if outcome:
