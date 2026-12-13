@@ -1,10 +1,10 @@
 # Playlist and guide verification
 
-- **Generated:** 2026-12-13T09:50:49+00:00 UTC
-- **Playlists checked:** 181 (43539 entries)
-- **Playlists with problems:** 1
+- **Generated:** 2026-12-13T20:53:41+00:00 UTC
+- **Playlists checked:** 181 (43535 entries)
+- **Playlists with problems:** 0
 - **Playlists with guide-coverage notes:** 76
-- **Links published that the deep check called dead:** 4
+- **Links published that the deep check called dead:** 0
 - **Category shelf files:** 197 (0 problem(s))
 - **Curated categories (in the published order):** Sports, Sports Backups, Lifestyle, Lifestyle Backups, Fox Channels, NBC, NBC Sports Channels, Cartoons, Cartoons Backups, PBS, PBS Backups, Game Shows, Game Shows Backups, International, International Backups, Music, Music Backups, News, News Backups, Religious, Religious Backups, Entertainment, Entertainment Backups, Movies, Movies Backups, Kids, Kids Backups, Culture, Culture Backups, Documentary, Documentary Backups, Europe, Europe Backups, Asia, Education, Education Backups, Business, Business Backups, Legislative, Legislative Backups, Series, Series Backups, Africa, North America, North America Backups, A&E Networks, A&E Networks Backups, South America, South America Backups, Classic TV, Family, Canada, Canada Backups, Int. América, Comedy, Comedy Backups, United States, United States Backups, Backup, Backup Backups, Weather, Musicales, Andalucía, Australia, Australia Backups, Beachcam, Bonaire, C. Valenciana, Canarias, Cataluña, DLTV, India, India Backups, Indian Bangla, LᴏᴄᴀʟNᴏᴡ: More Cities, NZ, NZ Backups, Online TV, Pakistani, Review, Romance, UK, United Kingdom, United Kingdom Backups, Other, Other Backups
 - **Maximum guides a header may advertise:** 2
@@ -60,7 +60,7 @@
 | `playlists/countries/Cyprus.m3u` | 13 | International, Religious, Entertainment, Kids | 0 | 0 | 1 | 0 | 11/11 (100.0%) | 1 (9.1%) |
 | `playlists/countries/Czechia.m3u` | 120 | Sports, Lifestyle, NBC Sports Channels, Cartoons, International, Movies, Documentary, Europe, Music, Kids, News, A&E Networks, Canada | 0 | 0 | 1 | 0 | 104/104 (100.0%) | 57 (54.8%) |
 | `playlists/countries/DR_Congo.m3u` | 3 | Documentary, Entertainment, Movies | 0 | 0 | 1 | 0 | 3/3 (100.0%) | 0 (0.0%) |
-| `playlists/countries/Denmark.m3u` | 11 | International, Legislative | 0 | 0 | 1 | 4 | 11/11 (100.0%) | 6 (54.5%) |
+| `playlists/countries/Denmark.m3u` | 7 | International, Legislative | 0 | 0 | 1 | 0 | 7/7 (100.0%) | 4 (57.1%) |
 | `playlists/countries/Dominican_Republic.m3u` | 205 | Sports, Lifestyle, Cartoons, North America, International, Entertainment, News, Religious, Music, Culture, Movies, Canada, Documentary, Family | 0 | 0 | 1 | 0 | 200/200 (100.0%) | 1 (0.5%) |
 | `playlists/countries/Ecuador.m3u` | 62 | Sports, South America, International, Music, Entertainment, Religious, Education, News, Culture, Int. América, Legislative | 0 | 0 | 1 | 0 | 59/59 (100.0%) | 7 (11.9%) |
 | `playlists/countries/Egypt.m3u` | 16 | Religious, International, Music, Entertainment, Kids, News | 0 | 0 | 1 | 0 | 16/16 (100.0%) | 1 (6.2%) |
@@ -197,14 +197,7 @@
 
 ## Problems
 
-### `playlists/countries/Denmark.m3u`
-
-- 4 published link(s) confirmed dead by the last deep check
-  - dead: TV 2/Nord — deep check: offline (playlist only, dns lookup failed)
-  - dead: TV 2/Øst — deep check: offline (playlist only, dns lookup failed)
-  - dead: TV 2/Østjylland — deep check: offline (playlist only, dns lookup failed)
-  - dead: TV/Midt-Vest — deep check: offline (playlist only, dns lookup failed)
-
+None: every playlist is canonical, in order, and free of links the deep check confirmed dead.
 
 ## Category shelf
 
