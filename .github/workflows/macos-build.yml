@@ -351,9 +351,7 @@ jobs:
       # Actions logs are not readable from every environment. The [skip ci]
       # marker and the path filter keep this from re-triggering a build.
       - name: Publish build log to the branch
-        # Only main keeps the build log. Pushing generated output to a feature
-        # branch rewrote that branch mid-PR and made every rebase conflict.
-        if: always() && github.ref == 'refs/heads/main'
+        if: always()
         run: |
           set -uo pipefail
           mkdir -p macos/build-out
@@ -365,6 +363,12 @@ jobs:
           fi
           if [ "${GITHUB_REF_TYPE}" != "branch" ]; then
             echo "Ref ${GITHUB_REF_NAME} is a ${GITHUB_REF_TYPE}, not a branch: nothing to push."
+            exit 0
+          fi
+          # Only main keeps the generated log. Pushing it to a feature branch
+          # rewrote that branch mid-PR and made every rebase conflict.
+          if [ "${GITHUB_REF}" != "refs/heads/main" ]; then
+            echo "Ref ${GITHUB_REF} is not main: generated build logs stay on main."
             exit 0
           fi
           git config user.name "github-actions[bot]"
