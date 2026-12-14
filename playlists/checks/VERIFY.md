@@ -1,7 +1,7 @@
 # Playlist and guide verification
 
-- **Generated:** 2026-12-14T10:19:07+00:00 UTC
-- **Playlists checked:** 181 (43532 entries)
+- **Generated:** 2026-12-14T13:48:50+00:00 UTC
+- **Playlists checked:** 181 (43545 entries)
 - **Playlists with problems:** 0
 - **Playlists with guide-coverage notes:** 76
 - **Links published that the deep check called dead:** 0
@@ -14,7 +14,7 @@
 | Playlist | Entries | Groups in use | Out of order | Groups to normalise | Header guides | Dead links | EPG ids declared | EPG ids with listings |
 |---|---:|---|---:|---:|---:|---:|---:|---:|
 | `playlists/PremiumTV.m3u` | 19479 | Sports, Lifestyle, Fox Channels, CBS, NBC, NBC Sports Channels, Cartoons, PBS, Game Shows, International, News, Music, Movies, Entertainment, Religious, United States, Documentary, Europe, Kids, Canada, South America, Asia, Series, United Kingdom, Beachcam, Australia, North America, A&E Networks, India, LᴏᴄᴀʟNᴏᴡ: More Cities, Education, Culture, Comedy, Legislative, NZ, Business, Classic TV, Andalucía, Backup, Local TV, Family, Africa, CREATORS, C. Valenciana, Cataluña, Fast Tubi, CRIME, Musicales, Au, Indian Bangla, UK, Aria Web Channels, EN ESPAÑOL, Nz, Weather, Int. América, Online TV, DLTV, Canarias, Galicia, Pakistani, País Vasco, Infantiles, Religiosos, En Español, Int. Europa, Review, Drama, Rádios, C. de Madrid, Cantabria, Crime, Int. Otros, R. de Murcia, Tv Celebrities, 100 ou Mais, Animals & Nature, Extremadura, Generalistas, Int. Asia, Relax, Romance, Sydney, Animals + Nature, Bonaire, C. Foral de Navarra, Castilla-La Mancha, Crime Drama, Educational, FEATURED, Global TV, HISTORY + DOCS, Illes Balears, Int. África, LᴏᴄᴀʟNᴏᴡ: Action, Sci-Fi, Spanish Language, Tv Paranormal, Westerns, Other | 0 | 0 | 3 | 0 | 15143/15143 (100.0%) | 3183 (21.0%) |
-| `playlists/AE_Channels.m3u` | 259 | Lifestyle, Game Shows, A&E Networks, Documentary | 0 | 0 | 3 | 0 | 136/136 (100.0%) | 57 (41.9%) |
+| `playlists/AE_Channels.m3u` | 272 | Lifestyle, Game Shows, A&E Networks, Documentary | 0 | 0 | 3 | 0 | 127/141 (90.1%) | 54 (38.3%) |
 | `playlists/Priority_Channels.m3u` | 18 | Sports, Cartoons, Kids, International | 0 | 0 | 3 | 0 | 13/13 (100.0%) | 7 (53.8%) |
 | `playlists/countries/Afghanistan.m3u` | 9 | International, Education, Movies, Music, Religious | 0 | 0 | 1 | 0 | 9/9 (100.0%) | 0 (0.0%) |
 | `playlists/countries/Albania.m3u` | 25 | International, News, Kids, Movies, Music | 0 | 0 | 1 | 0 | 24/24 (100.0%) | 4 (16.7%) |

@@ -1,9 +1,9 @@
 # Category and guide audit
 
-- **Rebuilt:** 2026-12-13 21:25 UTC (2026-12-13 04:25 PM EST)
+- **Rebuilt:** 2026-12-14 13:48 UTC (2026-12-14 08:48 AM EST)
 - **Channels in the main playlist:** 19479
 - **Channels in the category files:** 19425 (groups smaller than 3 stay in the main playlist only)
-- **With guide data:** 5538 (28.5%)
+- **With guide data:** 5564 (28.6%)
 - **Categories:** 136 groups (52 backup groups)
 
 ## Published category order
@@ -12,7 +12,7 @@
 |---|---|---:|---:|
 | 1 | Sports | 764 | 279 |
 | 2 | Sports Backups | 304 | 195 |
-| 3 | Lifestyle | 651 | 215 |
+| 3 | Lifestyle | 651 | 214 |
 | 4 | Lifestyle Backups | 261 | 169 |
 | 5 | Fox Channels | 105 | 13 |
 | 6 | Fox Channels Backups | 21 | 21 |
@@ -20,34 +20,34 @@
 | 8 | CBS Backups | 30 | 30 |
 | 9 | NBC | 127 | 40 |
 | 10 | NBC Backups | 30 | 25 |
-| 11 | NBC Sports Channels | 8 | 7 |
+| 11 | NBC Sports Channels | 8 | 6 |
 | 12 | NBC Sports Channels Backups | 4 | 4 |
-| 13 | Cartoons | 228 | 47 |
+| 13 | Cartoons | 228 | 48 |
 | 14 | Cartoons Backups | 72 | 36 |
 | 15 | PBS | 43 | 22 |
 | 16 | PBS Backups | 23 | 19 |
 | 17 | Game Shows | 43 | 15 |
 | 18 | Game Shows Backups | 48 | 38 |
-| 19 | International | 3211 | 436 |
-| 20 | International Backups | 388 | 146 |
+| 19 | International | 3211 | 442 |
+| 20 | International Backups | 388 | 147 |
 | 21 | News | 1123 | 276 |
 | 22 | News Backups | 416 | 241 |
-| 23 | Music | 1051 | 211 |
+| 23 | Music | 1051 | 212 |
 | 24 | Music Backups | 262 | 143 |
-| 25 | Movies | 1012 | 265 |
+| 25 | Movies | 1012 | 267 |
 | 26 | Movies Backups | 345 | 215 |
 | 27 | Entertainment | 827 | 203 |
 | 28 | Entertainment Backups | 319 | 170 |
-| 29 | Religious | 655 | 78 |
+| 29 | Religious | 655 | 79 |
 | 30 | Religious Backups | 100 | 29 |
 | 31 | United States | 650 | 296 |
 | 32 | United States Backups | 180 | 133 |
-| 33 | Documentary | 425 | 139 |
+| 33 | Documentary | 425 | 142 |
 | 34 | Documentary Backups | 167 | 101 |
-| 35 | Europe | 408 | 62 |
+| 35 | Europe | 408 | 70 |
 | 36 | Europe Backups | 7 | 2 |
-| 37 | Kids | 328 | 93 |
-| 38 | Kids Backups | 115 | 63 |
+| 37 | Kids | 328 | 97 |
+| 38 | Kids Backups | 115 | 64 |
 | 39 | Canada | 300 | 70 |
 | 40 | Canada Backups | 66 | 33 |
 | 41 | South America | 258 | 32 |
@@ -60,8 +60,8 @@
 | 48 | Beachcam | 157 | 0 |
 | 49 | Australia | 152 | 24 |
 | 50 | Australia Backups | 20 | 17 |
-| 51 | North America | 144 | 7 |
-| 52 | A&E Networks | 133 | 51 |
+| 51 | North America | 144 | 5 |
+| 52 | A&E Networks | 133 | 52 |
 | 53 | A&E Networks Backups | 117 | 76 |
 | 54 | India | 133 | 24 |
 | 55 | India Backups | 32 | 13 |
@@ -86,7 +86,7 @@
 | 74 | Backup Backups | 65 | 20 |
 | 75 | Local TV | 32 | 0 |
 | 76 | Local TV Backups | 3 | 0 |
-| 77 | Family | 31 | 16 |
+| 77 | Family | 31 | 17 |
 | 78 | Family Backups | 11 | 9 |
 | 79 | Africa | 22 | 1 |
 | 80 | CREATORS | 17 | 1 |
@@ -158,9 +158,7 @@
 
 | Match | Channels |
 |---|---:|
-| already declared in the guide | 19495 (100.0%) |
-| matched on the display name | 1 (0.0%) |
-| matched on a looser spelling of the name | 1 (0.0%) |
+| already declared in the guide | 19497 (100.0%) |
 
 ## Channels with no schedule yet
 
