@@ -466,6 +466,25 @@ def gh_api(path: str, token: str = "", method: str = "GET", payload: dict | None
     raise RuntimeError("GitHub API attempts exhausted")
 
 
+def http_error_detail(exc: urllib.error.HTTPError) -> str:
+    """A readable body for an HTTPError, whatever kind of stream it wraps.
+
+    `HTTPError.read()` answers bytes from a real response, but str when the
+    error was built around a text stream: Python 3.11 substitutes an
+    `io.StringIO()` for a missing `fp`, so `.decode()` cannot be assumed.
+    A reporting path must never crash while describing its own failure.
+    """
+    if not exc.fp:
+        return str(exc)
+    try:
+        body = exc.read()
+    except OSError:
+        return str(exc)
+    if isinstance(body, (bytes, bytearray)):
+        body = body.decode("utf-8", "replace")
+    return (body or str(exc))[:300]
+
+
 ACTIVE_STATES = {"queued", "in_progress", "requested", "waiting", "pending"}
 
 
@@ -665,7 +684,7 @@ def cmd_check(args: argparse.Namespace) -> int:
                 dispatched = label
                 log(f"[guard] dispatched catch-up scrape: {label} (scheduled for {scheduled_for})")
             except urllib.error.HTTPError as exc:
-                detail = exc.read().decode("utf-8", "replace")[:300] if exc.fp else str(exc)
+                detail = http_error_detail(exc)
                 log(f"[guard] ERROR dispatching catch-up: HTTP {exc.code} {detail}")
                 dispatched = f"{label} (dispatch failed: HTTP {exc.code})"
                 exit_code = 3
