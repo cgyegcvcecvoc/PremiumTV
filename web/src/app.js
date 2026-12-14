@@ -1631,6 +1631,21 @@
   $("player-favorite").onclick = () => toggleFavorite(P.keyFor(current));
   $("player-minimize").onclick = () =>
     expanded ? minimizePlayer() : expandPlayer();
+  // 1.1.39: one click on the docked picture grows the stream — Android and
+  // macOS already did this, and the web picture click died on the connection
+  // overlay (now pointer-events: none) with no handler behind it. Only the
+  // docked state reacts; controls, transport and the interactive overlays
+  // keep their own clicks.
+  $("player-stage").addEventListener("click", (event) => {
+    if (expanded || !$("player").classList.contains("mini")) return;
+    if (
+      event.target.closest(
+        "button, select, input, a, .player-overlay, .controls, .transport, .player-info, .player-bar",
+      )
+    )
+      return;
+    expandPlayer();
+  });
   $("player-expand-picture").onclick = () =>
     player.element.paused ? player.toggle() : minimizePlayer();
   $("player-fullscreen").onclick = fullscreen;
