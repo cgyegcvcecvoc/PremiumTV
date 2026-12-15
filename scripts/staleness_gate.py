@@ -11,13 +11,20 @@ run that worked.
 This gate is the second, independent safety net. It runs in the scrape
 workflow after the scraper and before the commit, and asks:
 
-    "Is the previous successful checked run older than 36 hours?"
+    "Is the newest successful checked run older than 36 hours?"
 
-If yes, the run does not publish. The playlist, its categories and the guides
-stay at their committed version, the run still commits its diagnostics, and an
-issue is opened (or commented on) so a human sees the gap without reading a
-workflow log. The next cycle compares against this run and publishes normally
-once a fresh verified run exists.
+That newest run may be this run's own entry in the history: the scraper
+appends it before the gate reads the history, and once it records a covering
+status, exit code 0 and a completed check, it is real evidence that the
+pipeline works today. A failed or unchecked run never counts, so a broken
+current run falls back to older successful runs and cannot make itself look
+healthy.
+
+If the newest successful checked run is too old, the run does not publish. The
+playlist, its categories and the guides stay at their committed version, the
+run still commits its diagnostics, and an issue is opened (or commented on) so
+a human sees the gap without reading a workflow log. The next cycle compares
+against this run and publishes normally once a fresh verified run exists.
 
 Sub-commands (shared options come *before* the sub-command, like
 `scripts/schedule_guard.py`):
@@ -49,7 +56,8 @@ import schedule_guard as guard  # noqa: E402
 ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_HISTORY = ROOT / "playlists" / "run-history.jsonl"
 DEFAULT_REPORT = ROOT / "playlists" / "report.json"
-# Publishing is blocked once the newest successful checked run is this old.
+# Publishing is blocked once the newest successful checked run (this run's own
+# checked entry included) is this old.
 MAX_AGE_HOURS = 36
 # EX_CONFIG from sysexits.h: "something was wrong with the configuration", which
 # is exactly "the corpus this run would publish is too old to trust".
@@ -62,7 +70,7 @@ gh_api = guard.gh_api
 
 
 def current_run_id(report_path: Path = DEFAULT_REPORT) -> str:
-    """The run this workflow is executing, so it is not compared with itself."""
+    """The run this workflow is executing, named in the gate's decision."""
     try:
         data = json.loads(Path(report_path).read_text(encoding="utf-8"))
     except (OSError, ValueError):
@@ -70,12 +78,17 @@ def current_run_id(report_path: Path = DEFAULT_REPORT) -> str:
     return str(data.get("run_id") or "") if isinstance(data, dict) else ""
 
 
-def last_successful_run(history: Path = DEFAULT_HISTORY, exclude_run_id: str = "") -> tuple[dt.datetime, dict] | None:
-    """Newest successful, checked run in the history, ignoring `exclude_run_id`."""
+def last_successful_run(history: Path = DEFAULT_HISTORY) -> tuple[dt.datetime, dict] | None:
+    """Newest successful, checked run in the history, this run included.
+
+    The current run is eligible on the same terms as any other entry: the
+    scraper appends it before the gate runs, and a covering, checked, exit-0
+    entry is evidence whether it is this run or an earlier one. Failed,
+    unchecked and non-covering entries are filtered out here, so a bad current
+    run cannot mask an older good one or pass as healthy.
+    """
     best: tuple[dt.datetime, dict] | None = None
     for run in guard.load_run_history(Path(history)):
-        if exclude_run_id and str(run.get("run_id", "")) == exclude_run_id:
-            continue
         if run.get("status") not in guard.COVERING_STATUSES:
             continue
         if run.get("exit_code", 1) != 0 or not run.get("checked"):
@@ -94,14 +107,16 @@ def assess(history: Path = DEFAULT_HISTORY, report: Path = DEFAULT_REPORT,
     """Decide whether this run may publish, with the facts behind the answer."""
     now = now or dt.datetime.now(dt.timezone.utc)
     run_id = current_run_id(report)
-    found = last_successful_run(history, exclude_run_id=run_id)
+    found = last_successful_run(history)
     if found is None:
         return {"ok": True, "age_hours": None, "run": None, "current_run_id": run_id,
                 "now": now, "detail": "no successful checked run recorded yet; gate open"}
     started, run = found
     age_hours = (now - started).total_seconds() / 3600.0
     ok = age_hours < max_age_hours
-    detail = (f"last successful run {run.get('run_id', '?')} started "
+    found_id = str(run.get("run_id", "?"))
+    label = f"this run {found_id}" if run_id and found_id == run_id else f"last successful run {found_id}"
+    detail = (f"{label} started "
               f"{started:%Y-%m-%dT%H:%MZ}, {age_hours:.1f}h ago "
               f"({'within' if ok else 'over'} the {max_age_hours}h limit)")
     return {"ok": ok, "age_hours": age_hours, "run": run, "started": started,
@@ -212,7 +227,7 @@ def main(argv: list[str] | None = None) -> int:
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--history", default=str(DEFAULT_HISTORY), help="run-history.jsonl to read")
     ap.add_argument("--report", default=str(DEFAULT_REPORT),
-                    help="this run's report.json (its run_id is excluded from the check)")
+                    help="this run's report.json (its run_id names the current run in the decision)")
     ap.add_argument("--max-age-hours", type=int, default=MAX_AGE_HOURS,
                     help="block publishing when the last successful run is older than this")
     ap.add_argument("--repo", default="", help="owner/repo (default: $GITHUB_REPOSITORY)")

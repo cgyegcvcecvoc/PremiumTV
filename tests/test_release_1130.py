@@ -131,6 +131,10 @@ class PlayerKeyTests(unittest.TestCase):
         # the browser's focus alone.
         effect = self.player.split("LaunchedEffect(expanded, channel.url) {", 1)[1]
         self.assertIn("if (expanded)", effect.split("}", 1)[0])
+        # And only the full-screen root is a focus target at all: a focusable
+        # root in the dock is a control-less D-pad stop (no ring, OK does
+        # nothing) between the browser and the dock's own controls.
+        self.assertIn(".then(if (expanded) Modifier.focusable() else Modifier)", self.player)
 
 
 class SurfListPlumbingTests(unittest.TestCase):

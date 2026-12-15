@@ -755,7 +755,12 @@ fun PlayerScreen(
         modifier = Modifier
             .fillMaxSize()
             .focusRequester(playerFocus)
-            .focusable()
+            // Only the full-screen picture is itself a focus target. In the dock
+            // that root has no focus ring and no OK action, so a D-pad landing
+            // on it is a dead stop; the picture and the panel's buttons below
+            // are the dock's focusable controls, and leaving the root out of
+            // the focus tree also leaves the browser's focus alone on opening.
+            .then(if (expanded) Modifier.focusable() else Modifier)
             // Any key press recalls the overlay, and the key still reaches the
             // control it was meant for (false = not consumed) - except Back,
             // the channel keys and the number pad, which are the player's own
