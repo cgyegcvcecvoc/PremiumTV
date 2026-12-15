@@ -2,13 +2,13 @@
   "version": "1.1.39",
   "library_scope": "usa",
   "preview_features": [],
-  "generated_utc": "2026-12-15 11:35 UTC",
+  "generated_utc": "2026-12-15 12:40 UTC",
   "playlist": "playlists/live/USA.m3u",
   "guide": "EPG/USA.xml",
-  "channel_count": 4240,
-  "group_count": 65,
-  "programme_count": 50184,
-  "guide_channels": 1220,
+  "channel_count": 4402,
+  "group_count": 67,
+  "programme_count": 50038,
+  "guide_channels": 1205,
   "window_start": 1797253200,
   "window_end": 1797809400,
   "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/live/USA.m3u",
@@ -210,9 +210,19 @@
   },
   "live_schedule": {
     "schema": 1,
-    "generated_utc": "2026-12-10T22:32:06Z",
+    "generated_utc": "2026-12-15T12:08:24Z",
     "source": "Fixture names from the published playlist; verified kickoff times are unavailable.",
-    "games": []
+    "games": [
+      {
+        "sport": "NBA Basketball",
+        "league": "NBA",
+        "home": "Los Angeles Lakers",
+        "away": "New Orleans Pelicans",
+        "title": "Los Angeles Lakers vs. New Orleans Pelicans",
+        "key": "nbabasketball|losangeleslakers|neworleanspelicans",
+        "kickoff_utc": null
+      }
+    ]
   },
   "vod_catalog": {
     "schema": 1,
@@ -845,7 +855,7 @@
   },
   "local_channels": {
     "schema": 2,
-    "generated_utc": "2026-12-12T22:32:24Z",
+    "generated_utc": "2026-12-15T12:10:05Z",
     "source": "playlists/live/USA.m3u",
     "reference": [
       "data/local-markets/us-tv-markets.csv",
@@ -871,7 +881,6 @@
           "HI",
           "ID",
           "IL",
-          "KS",
           "KY",
           "LA",
           "MA",
@@ -1097,6 +1106,17 @@
             "chno": "",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Logo_Univision_2019.svg/960px-Logo_Univision_2019.svg.png",
             "url": "https://streaming-live-fcdn.api.prd.univisionnow.com/kmex/kmex.isml/hls/kmex.m3u8",
+            "backup_urls": []
+          },
+          {
+            "callsign": "KNBC",
+            "city": "Los Angeles",
+            "network": "",
+            "name": "KNBC-DT1 (1080p)",
+            "channel_id": "KNBCDT1.us@SD",
+            "chno": "",
+            "logo": "",
+            "url": "https://nbculocallive.akamaized.net/hls/live/2037084/losangeles/stream1/master.m3u8",
             "backup_urls": []
           },
           {
@@ -1532,13 +1552,15 @@
           {
             "callsign": "WTVJ",
             "city": "Miami",
-            "network": "",
-            "name": "WTVJ-DT1",
-            "channel_id": "WTVJDT1.us@SD",
+            "network": "NBC",
+            "name": "NBC WTVJ (1080p)",
+            "channel_id": "NBC.us@WTVJ",
             "chno": "",
-            "logo": "",
-            "url": "https://streamer2.nexgen.bz/NBC/index.m3u8",
-            "backup_urls": []
+            "logo": "https://i.imgur.com/nxY84W5.png",
+            "url": "https://nbculocallive.akamaized.net/hls/live/2037498/miami/stream1/master.m3u8",
+            "backup_urls": [
+              "https://streamer2.nexgen.bz/NBC/index.m3u8"
+            ]
           }
         ]
       },
@@ -1888,27 +1910,6 @@
             "chno": "",
             "logo": "https://i.imgur.com/nxY84W5.png",
             "url": "https://d368vp0qqzvkid.cloudfront.net/11603/88889704/hls/master.m3u8?ads.xumo_channelId=88889704a&ads.xumo_ifaType=&ads.xumo_providerId=3818&ads.xumo_providerName=NBCNCHI",
-            "backup_urls": []
-          }
-        ]
-      },
-      {
-        "id": "USHTK",
-        "city": "Hutchinson",
-        "state": "KS",
-        "state_name": "Kansas",
-        "latitude": 38.0413,
-        "longitude": -97.9702,
-        "stations": [
-          {
-            "callsign": "KWCH",
-            "city": "Hutchinson",
-            "network": "CW",
-            "name": "The CW (KWCH-DT)",
-            "channel_id": "TheCW.us@KWCHDT",
-            "chno": "",
-            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/The_CW_2024.svg/960px-The_CW_2024.svg.png",
-            "url": "https://amg00312-amg00312c39-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c39-amgplt0022/playlist.m3u8",
             "backup_urls": []
           }
         ]
@@ -2714,7 +2715,6 @@
             "backup_urls": [
               "https://2-fss-1.streamhoster.com/pl_122/206858-4405346-1/playlist.m3u8",
               "https://2-fss-1.streamhoster.com/pl_122/206858-4412976-1/playlist.m3u8",
-              "https://2-fss-2.streamhoster.com/pl_120/206858-4412962-1/playlist.m3u8",
               "https://2-fss-1.streamhoster.com/pl_122/206858-4412960-1/playlist.m3u8",
               "https://2-fss-2.streamhoster.com/pl_120/206858-4404556-1/playlist.m3u8"
             ]
@@ -2997,7 +2997,7 @@
             "callsign": "WGAL",
             "city": "Lancaster",
             "network": "NBC",
-            "name": "WGAL 8 (NBC) - Lancaster PA (Backup 1)",
+            "name": "WGAL 8 (NBC) - Lancaster PA (720p) [Local Now]",
             "channel_id": "NBC.us@WGAL",
             "chno": "8",
             "logo": "https://i.imgur.com/nxY84W5.png",
@@ -3040,7 +3040,7 @@
             "callsign": "WGAL",
             "city": "Lancaster",
             "network": "NBC",
-            "name": "WGAL 8 (NBC) - Lancaster PA (Backup 1)",
+            "name": "WGAL 8 (NBC) - Lancaster PA (720p) [Local Now]",
             "channel_id": "NBC.us@WGAL",
             "chno": "8",
             "logo": "https://i.imgur.com/nxY84W5.png",
@@ -3127,7 +3127,7 @@
             "callsign": "WGAL",
             "city": "Lancaster",
             "network": "NBC",
-            "name": "WGAL 8 (NBC) - Lancaster PA (Backup 1)",
+            "name": "WGAL 8 (NBC) - Lancaster PA (720p) [Local Now]",
             "channel_id": "NBC.us@WGAL",
             "chno": "8",
             "logo": "https://i.imgur.com/nxY84W5.png",
@@ -3927,15 +3927,6 @@
         "longitude": -89.2,
         "markets": [
           "USCHI"
-        ]
-      },
-      {
-        "code": "KS",
-        "name": "Kansas",
-        "latitude": 38.5,
-        "longitude": -98.4,
-        "markets": [
-          "USHTK"
         ]
       },
       {
@@ -8875,21 +8866,21 @@
       {
         "prefix": "670",
         "state": "KS",
-        "market": "USHTK",
+        "market": "",
         "latitude": 37.555,
         "longitude": -97.596
       },
       {
         "prefix": "671",
         "state": "KS",
-        "market": "USHTK",
+        "market": "",
         "latitude": 37.551,
         "longitude": -97.67
       },
       {
         "prefix": "672",
         "state": "KS",
-        "market": "USHTK",
+        "market": "",
         "latitude": 37.692,
         "longitude": -97.341
       },
@@ -8903,14 +8894,14 @@
       {
         "prefix": "674",
         "state": "KS",
-        "market": "USHTK",
+        "market": "",
         "latitude": 38.939,
         "longitude": -97.742
       },
       {
         "prefix": "675",
         "state": "KS",
-        "market": "USHTK",
+        "market": "",
         "latitude": 38.231,
         "longitude": -98.828
       },
@@ -10942,7 +10933,7 @@
         "state": "CA",
         "state_name": "California",
         "market": "USLAX",
-        "stations": 4,
+        "stations": 5,
         "latitude": 34.0337,
         "longitude": -118.2813
       },
@@ -11215,15 +11206,6 @@
         "stations": 3,
         "latitude": 41.8542,
         "longitude": -87.676
-      },
-      {
-        "city": "Hutchinson",
-        "state": "KS",
-        "state_name": "Kansas",
-        "market": "USHTK",
-        "stations": 1,
-        "latitude": 38.0413,
-        "longitude": -97.9702
       },
       {
         "city": "Lexington",
@@ -11910,7 +11892,7 @@
         "longitude": -87.9529
       }
     ],
-    "market_count": 114,
+    "market_count": 113,
     "station_count": 154
   }
 }
