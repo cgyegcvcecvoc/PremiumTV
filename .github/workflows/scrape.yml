@@ -90,6 +90,11 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Set up Node 22 for the relay descriptor
+        uses: actions/setup-node@v7
+        with:
+          node-version: "22"
+
       - name: Self-heal generated data and end-of-support state before tests
         # A previous publishing run may have committed a playlist without its
         # generated schedule, local-market directory, site payload or the
@@ -102,9 +107,11 @@ jobs:
           python3 scripts/build_live_schedule.py
           python3 scripts/build_local_channels.py
           python3 scripts/build_site_data.py
+          python3 scripts/sync_relay_descriptor.py
           python3 scripts/build_live_schedule.py --check
           python3 scripts/build_local_channels.py --check
           python3 scripts/build_site_data.py --check
+          python3 scripts/sync_relay_descriptor.py --check
 
       - name: Run offline scraper tests
         run: python -m unittest discover -s tests -v
@@ -383,9 +390,11 @@ jobs:
           python3 scripts/build_live_schedule.py
           python3 scripts/build_local_channels.py
           python3 scripts/build_site_data.py
+          python3 scripts/sync_relay_descriptor.py
           python3 scripts/build_live_schedule.py --check
           python3 scripts/build_local_channels.py --check
           python3 scripts/build_site_data.py --check
+          python3 scripts/sync_relay_descriptor.py --check
 
       - name: Apply the per-source verification rule
         # A source that verified under 10% for three consecutive checked runs is
@@ -404,7 +413,7 @@ jobs:
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add EPG playlists/ categories/ docs/data/site.json docs/data/site-data.js docs/data/changelog.json docs/data/feed.xml
+          git add EPG playlists/ categories/ relay/relay.json relay/README.md docs/data/site.json docs/data/site-data.js docs/data/changelog.json docs/data/feed.xml
           if git diff --cached --quiet; then
             echo "No playlist or diagnostic changes to commit."
             exit 0

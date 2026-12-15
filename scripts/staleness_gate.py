@@ -23,8 +23,9 @@ healthy.
 If the newest successful checked run is too old, the run does not publish. The
 playlist, its categories and the guides stay at their committed version, the
 run still commits its diagnostics, and an issue is opened (or commented on) so
-a human sees the gap without reading a workflow log. The next cycle compares
-against this run and publishes normally once a fresh verified run exists.
+a human sees the gap without reading a workflow log. Once a fresh, fully
+checked run lands, its own entry proves the pipeline works and publishing
+resumes.
 
 Sub-commands (shared options come *before* the sub-command, like
 `scripts/schedule_guard.py`):
@@ -149,8 +150,8 @@ def issue_body(result: dict, max_age_hours: int) -> str:
         "history entry appears.",
         "2. The *Schedule guard* workflow - a scheduled guard that cannot dispatch "
         "exits 3 and says why in its job summary.",
-        "3. Fix the cause. The next scheduled run compares against this one and "
-        "publishes again when a fresh verified run lands.",
+        "3. Fix the cause. A fresh successful checked run then counts as its own "
+        "evidence, so the next good scrape publishes again.",
         "",
         "Close this issue once a run publishes again.",
     ]
