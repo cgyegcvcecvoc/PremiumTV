@@ -1,26 +1,15 @@
 # Live-event pre-publish gate
 
 - **Playlist:** `playlists/PremiumTV.m3u`
-- **Run:** 2026-12-13T21:23:23Z
-- **Entries / fixtures:** 1 / 0
+- **Run:** 2026-12-15T01:43:41Z
+- **Entries / fixtures:** 0 / 0
 - **Working:** 0
-- **Non-matchup event feeds:** 1 (0 working)
-- **Dropped:** 1 (403: 0, 404/410: 1, other: 0, retired: 0)
+- **Non-matchup event feeds:** 0 (0 working)
+- **Dropped:** 0 (403: 0, 404/410: 0, other: 0, retired: 0)
 - **Publishable fixtures:** 0
 - **Refused fixtures (no working feed):** 0
 
-## Non-matchup event feeds
-
-| Feed | Outcome | HTTP | Reason |
-|---|---|---:|---|
-| [Tennis ATP] Tennis ATP Next Gen Finals (FAWA) | dropped_404 | 404 | HTTP 404 |
-
-## Derived playlists synchronized
-
-| Playlist | Removed | Entries left |
-|---|---:|---:|
-| playlists/countries/USA.m3u | 1 | 4245 |
-| playlists/live/USA.m3u | 1 | 4245 |
+No live-event entries were found; no entries were removed.
 
 ## Interpretation
 
