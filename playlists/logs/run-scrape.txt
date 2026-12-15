@@ -29,3 +29,4 @@
 2026-12-05T14:53:03Z manual checked scrape: re-run after the non-Latin backup-identity fix so audit_backups --strict passes and the branch run is green (1.1.36 branch; VERSION unchanged, no release)
 2026-12-14T13:45:00Z manual checked scrape: run A of the #191 proof — the refused run must commit its diagnostics (run-history + STATUS) so the 36h gate can compare against a fresh entry next cycle (1.1.39 branch; VERSION unchanged)
 2026-12-15T11:45:00Z manual checked scrape: run B of the #191 proof — run A's diagnostics are committed (cc36e02), so this run's gate must find a covering entry under 36h and publish on the branch (1.1.39 branch)
+2026-12-15T12:05:00Z manual checked scrape: run C of the #191 proof — run B's gate opened (first pass since Dec 12) but its push loop lost to the android build-log bot; this run carries the hardened push loop (1.1.39 branch)
