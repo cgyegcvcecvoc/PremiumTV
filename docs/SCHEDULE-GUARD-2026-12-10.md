@@ -83,10 +83,12 @@ later, and the sixteen hours between the two runs counted as verified.
 - `schedule-guard.yml`: the dispatch mode comes from `github.event_name`, not
   from an input that is empty on schedule events. Scheduled cycles require a
   dispatch; only a manual run defaults to report-only.
-- `scripts/staleness_gate.py` + three steps in `scrape.yml`: the next scheduled
+- `scripts/staleness_gate.py` + four steps in `scrape.yml`: the next scheduled
   run refuses to publish when the previous successful checked run is older than
   36 hours, keeps the committed playlists and guides, still commits its own
-  diagnostics, and files (or comments on) an issue.
+  diagnostics (the second commit step, added 2026-12-14 after issue #191 showed
+  that a refused run which never commits its `run-history.jsonl` entry wedges
+  the 36h comparison for ever), and files (or comments on) an issue.
 - `tests/test_schedule_guard.py`: `December10RegressionTest` reproduces the exact
   history shape; `ScheduledDispatchContractTest` pins the workflow contract.
 

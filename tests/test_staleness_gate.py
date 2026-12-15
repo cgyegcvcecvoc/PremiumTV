@@ -10,9 +10,11 @@ issue de-duplication and the workflow wiring.
 import datetime as dt
 import io
 import json
+import re
 import sys
 import tempfile
 import unittest
+import urllib.error
 from contextlib import redirect_stdout
 from pathlib import Path
 from unittest.mock import patch
@@ -249,6 +251,24 @@ class NotifyTest(GateCase):
                                   "--now", NOW, "--repo", "owner/repo", "--token", "t", "notify"])
         self.assertEqual(code, 1)
 
+    def test_a_text_stream_error_body_is_reported_not_crashed(self):
+        # HTTPError.read() answers str when the error wraps a text stream
+        # (Python 3.11 substitutes io.StringIO() for a missing fp), so the
+        # reporter must not assume bytes: a reporting failure stays a clean
+        # exit 1 with the body in the log, never an AttributeError traceback.
+        self.writes(run("r-40h", "2026-12-10T23:00:00Z"))
+        error = urllib.error.HTTPError(
+            "https://api.github.com/repos/owner/repo/issues", 403, "Forbidden",
+            {}, io.StringIO("rate limit exceeded"))
+        buffer = io.StringIO()
+        with redirect_stdout(buffer):
+            with patch.object(gate, "gh_api", side_effect=error):
+                code = gate.main(["--history", str(self.history), "--report", str(self.report),
+                                  "--now", NOW, "--repo", "owner/repo", "--token", "t0ken",
+                                  "notify"])
+        self.assertEqual(code, 1)
+        self.assertIn("rate limit exceeded", buffer.getvalue())
+
 
 class WorkflowWiringTest(unittest.TestCase):
     WORKFLOW = (REPO / ".github" / "workflows" / "scrape.yml").read_text(encoding="utf-8")
@@ -277,6 +297,40 @@ class WorkflowWiringTest(unittest.TestCase):
         commit = self.WORKFLOW[self.WORKFLOW.index("name: Commit playlists and run diagnostics"):]
         condition = commit[:commit.index("run: |")]
         self.assertIn("steps.staleness.outcome == 'success'", condition)
+
+    def step_body(self, name: str) -> str:
+        start = self.WORKFLOW.index(f"name: {name}")
+        end = self.WORKFLOW.find("\n      - name:", start)
+        return self.WORKFLOW[start:end if end != -1 else len(self.WORKFLOW)]
+
+    def test_a_refused_run_still_commits_its_diagnostics(self):
+        # The gate's contract (docs/SCHEDULE-GUARD-2026-12-10.md): a refused
+        # run keeps the committed playlists but still records itself - STATUS.md,
+        # report.json and run-history.jsonl - so the next cycle can compare
+        # against it and publish again once a fresh verified run lands. Without
+        # that commit the newest successful entry never advances, the 36h
+        # comparison can never pass again, and publishing stays wedged for ever:
+        # the deadlock that held the pipeline after 2026-12-12 (issue #191).
+        body = self.step_body("Commit the run diagnostics when publishing is blocked")
+        header = body[:body.index("run: |")]
+        self.assertIn("steps.staleness.outcome == 'failure'", header)
+        self.assertIn("steps.scraper.outcome != 'skipped'", header)
+        # The publish commit keeps its own gate: a refused run never stages
+        # the playlists.
+        publish = self.step_body("Commit playlists and run diagnostics")
+        publish_header = publish[:publish.index("run: |")]
+        self.assertIn("steps.staleness.outcome == 'success'", publish_header)
+
+    def test_the_blocked_commit_protects_what_the_restore_step_protects(self):
+        # Everything "Keep the committed playlists" returns to HEAD must be
+        # excluded from the diagnostics commit, or a refused run would publish
+        # the playlist it just refused.
+        restore = self.step_body("Keep the committed playlists when publishing is blocked")
+        paths = re.search(r"paths=\(([^)]*)\)", restore)
+        self.assertIsNotNone(paths, "the restore step must list its protected paths")
+        blocked = self.step_body("Commit the run diagnostics when publishing is blocked")
+        for path in paths.group(1).replace("\\", " ").split():
+            self.assertIn(f"':(exclude){path}'", blocked, f"blocked commit must exclude {path}")
 
     def test_a_refused_run_files_an_issue(self):
         self.assertIn("scripts/staleness_gate.py notify", self.WORKFLOW)

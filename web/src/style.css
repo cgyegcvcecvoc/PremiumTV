@@ -1455,6 +1455,13 @@ details.panel[open] summary {
   text-align: center;
   font-size: 12px;
 }
+/* The connection overlay is informational: spinner and status line only.
+   It must not swallow the click on the docked picture — before 1.1.39 it
+   sat over the whole stage and every tap aimed at the side player picture
+   died on it while a feed connected. */
+#player-loading {
+  pointer-events: none;
+}
 .player-overlay strong {
   font-size: 16px;
 }

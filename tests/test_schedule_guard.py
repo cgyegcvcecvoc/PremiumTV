@@ -742,6 +742,27 @@ class CommandLineTest(unittest.TestCase):
                                        "--require-dispatch", "--no-api", "check"])
         self.assertEqual(code, 3)
 
+    def test_a_text_stream_dispatch_error_still_fails_the_step(self):
+        # HTTPError.read() answers str when the error wraps a text stream
+        # (Python 3.11 substitutes io.StringIO() for a missing fp), so the
+        # detail extraction must not assume bytes. The step still exits 3 and
+        # the response body still reaches the log instead of an
+        # AttributeError traceback.
+        with tempfile.TemporaryDirectory() as temp:
+            history = Path(temp) / "run-history.jsonl"
+            history.write_text("", encoding="utf-8")
+            error = urllib.error.HTTPError(
+                "https://api.github.com/dispatches", 403, "Forbidden", {},
+                io.StringIO("rate limit exceeded"))
+            with patch.object(guard, "dispatch_scrape", side_effect=error):
+                buffer = io.StringIO()
+                with redirect_stdout(buffer):
+                    code = guard.main(["--workflow", str(self.workflow), "--history", str(history),
+                                       "--repo", "owner/repo", "--token", "t",
+                                       "--require-dispatch", "--no-api", "check"])
+        self.assertEqual(code, 3)
+        self.assertIn("rate limit exceeded", buffer.getvalue())
+
     def test_a_dry_run_never_fails_the_step(self):
         with tempfile.TemporaryDirectory() as temp:
             history = Path(temp) / "run-history.jsonl"

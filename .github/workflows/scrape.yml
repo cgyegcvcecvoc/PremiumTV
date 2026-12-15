@@ -420,8 +420,75 @@ jobs:
           fi
           git commit -m "Scraper run: $SCRAPER_LABEL ($(TZ=America/New_York date '+%Y-%m-%d %H:%M %Z'))"
           # Scheduled runs update main. Manual runs update only the selected branch.
+          # The build-log bots and the guide build push to this branch while the
+          # scrape runs (run 49530761168 lost all three attempts this way), and a
+          # plain `git pull --rebase` refuses on a dirty tree or stops on a
+          # conflict. android-build.yml already solved this; copy its loop.
+          # --autostash covers generated files the add list does not stage, and
+          # during a rebase -X theirs resolves conflicts in favour of the commit
+          # being replayed - this run's freshly published output.
           for i in 1 2 3; do
-            git pull --rebase origin "$GITHUB_REF_NAME" && git push origin "HEAD:$GITHUB_REF_NAME" && exit 0
+            git rebase --abort >/dev/null 2>&1 || true
+            if git pull --rebase --autostash -X theirs origin "$GITHUB_REF_NAME"; then
+              git push origin "HEAD:$GITHUB_REF_NAME" && exit 0
+            fi
+            echo "Rebase over the concurrent push failed; merging instead."
+            git rebase --abort >/dev/null 2>&1 || true
+            git merge --no-edit -X ours origin "$GITHUB_REF_NAME" || true
+            git push origin "HEAD:$GITHUB_REF_NAME" && exit 0
+            sleep 5
+          done
+          exit 1
+
+      - name: Commit the run diagnostics when publishing is blocked
+        # A refused run must still record itself - STATUS.md, report.json and
+        # run-history.jsonl - so the next cycle can compare against it and
+        # publish again once a fresh verified run lands. This is the recovery
+        # path the gate's own documentation promises ("still commits its own
+        # diagnostics"): without it the newest successful entry in
+        # run-history.jsonl never advances, the 36h comparison can never pass
+        # again, and publishing stays wedged for ever - the deadlock that held
+        # the pipeline after 2026-12-12 (issue #191).
+        # Only the published artifacts are held back: every path the restore
+        # step above protects is excluded here, and tests/test_staleness_gate.py
+        # pins the two path lists to each other.
+        if: always() && steps.scraper.outcome != 'skipped' && steps.staleness.outcome == 'failure'
+        env:
+          SCRAPER_LABEL: ${{ steps.label.outputs.label }}
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A -- . \
+            ':(exclude)playlists/PremiumTV.m3u' \
+            ':(exclude)playlists/PremiumTV_all.m3u' \
+            ':(exclude)playlists/live' \
+            ':(exclude)playlists/countries' \
+            ':(exclude)playlists/categories' \
+            ':(exclude)categories' \
+            ':(exclude)EPG'
+          # The guides and shelves were rebuilt from the committed playlist
+          # after the restore step; drop that noise from the worktree so the
+          # rebase below sees a clean tree. Staged diagnostics are untouched.
+          git restore --worktree -- .
+          if git diff --cached --quiet; then
+            echo "No diagnostics to commit."
+            exit 0
+          fi
+          git commit -m "Scraper diagnostics (publishing blocked): $SCRAPER_LABEL ($(TZ=America/New_York date '+%Y-%m-%d %H:%M %Z'))"
+          # Scheduled runs update main. Manual runs update only the selected branch.
+          # Same hardened loop as the publish step above: concurrent pushes from
+          # the build-log bots make a plain pull --rebase fail, and a refused run
+          # must still get its diagnostics onto the branch - that commit is what
+          # reopens the 36h gate next cycle.
+          for i in 1 2 3; do
+            git rebase --abort >/dev/null 2>&1 || true
+            if git pull --rebase --autostash -X theirs origin "$GITHUB_REF_NAME"; then
+              git push origin "HEAD:$GITHUB_REF_NAME" && exit 0
+            fi
+            echo "Rebase over the concurrent push failed; merging instead."
+            git rebase --abort >/dev/null 2>&1 || true
+            git merge --no-edit -X ours origin "$GITHUB_REF_NAME" || true
+            git push origin "HEAD:$GITHUB_REF_NAME" && exit 0
             sleep 5
           done
           exit 1

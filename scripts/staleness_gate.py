@@ -209,7 +209,7 @@ def cmd_notify(args: argparse.Namespace) -> int:
                              payload={"title": title, "body": body})
             log(f"[staleness] opened issue #{created.get('number', '?')} ({title})")
     except urllib.error.HTTPError as exc:
-        detail = exc.read().decode("utf-8", "replace")[:300] if exc.fp else str(exc)
+        detail = guard.http_error_detail(exc)
         log(f"[staleness] ERROR filing issue: HTTP {exc.code} {detail}")
         return 1
     except (urllib.error.URLError, OSError, ValueError) as exc:
