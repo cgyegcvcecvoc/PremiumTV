@@ -64,9 +64,35 @@
     <display-name>TV Pirot (576p) [Not 24/7]</display-name>
     <icon src="https://i.imgur.com/o5y1ok6.png" />
   </channel>
-  <channel id="DMSat.rs@SD">
-    <display-name>like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Music" tvg-country="RS",DM Sat (576p)</display-name>
-    <icon src="https://i.imgur.com/LdeA1Cn.png" />
+  <channel id="BelleAmie.rs@SD">
+    <display-name>Belle Amie (1080p)</display-name>
+    <icon src="https://i.imgur.com/tOlN5Rz.png" />
+  </channel>
+  <channel id="KTV.rs@SD">
+    <display-name>KTV (Serbia) (1080p)</display-name>
+    <icon src="https://www.ktv.rs/wp-content/uploads/2024/03/KTV-LOGO-ZA-SAJT.png" />
+  </channel>
+  <channel id="Nova.rs@SD">
+    <display-name>Nova (Serbia) (1080p)</display-name>
+    <icon src="https://static.wikia.nocookie.net/logopedia/images/2/2c/Nova_RS_2023.svg/revision/latest" />
+  </channel>
+  <channel id="PannonTV.rs@SD">
+    <display-name>Pannon TV (648p)</display-name>
+    <icon src="https://i.imgur.com/xQa2idL.png" />
+  </channel>
+  <channel id="RTV1.rs@SD">
+    <display-name>RTV 1 (Serbia) (1080p)</display-name>
+    <display-name>RS - RTV 1</display-name>
+    <display-name>RTV1.rs</display-name>
+    <icon src="https://iptv-epg.org/images/yjZCGldnLqd67fVJ-hsuWd_AAcmGnUBDqwEi9jtRlLnJ7eG1cs_FzsgTsrWqqaAxHc7RI0a6U4aBXslu1crHF9WpyTZd3ln2iP8gAiA" />
+  </channel>
+  <channel id="RTVBap.rs@SD">
+    <display-name>RTV Bap (768p)</display-name>
+    <icon src="https://i.imgur.com/TBAtPH6.png" />
+  </channel>
+  <channel id="TVAS.rs@SD">
+    <display-name>TV AS (Serbia) (576p)</display-name>
+    <icon src="https://i.imgur.com/LIUtEgD.png" />
   </channel>
   <channel id="IDJTV.rs@SD">
     <display-name>IDJTV (576p)</display-name>
@@ -98,32 +124,6 @@
   <channel id="ZICOTV.rs@SD">
     <display-name>ZICO TV (720p)</display-name>
     <icon src="https://i.imgur.com/8wbTnNW.png" />
-  </channel>
-  <channel id="BelleAmie.rs@SD">
-    <display-name>Belle Amie (1080p)</display-name>
-    <icon src="https://i.imgur.com/tOlN5Rz.png" />
-  </channel>
-  <channel id="KTV.rs@SD">
-    <display-name>KTV (Serbia) (1080p)</display-name>
-    <icon src="https://www.ktv.rs/wp-content/uploads/2024/03/KTV-LOGO-ZA-SAJT.png" />
-  </channel>
-  <channel id="Nova.rs@SD">
-    <display-name>Nova (Serbia) (1080p)</display-name>
-    <icon src="https://static.wikia.nocookie.net/logopedia/images/2/2c/Nova_RS_2023.svg/revision/latest" />
-  </channel>
-  <channel id="RTV1.rs@SD">
-    <display-name>RTV 1 (Serbia) (1080p)</display-name>
-    <display-name>RS - RTV 1</display-name>
-    <display-name>RTV1.rs</display-name>
-    <icon src="https://iptv-epg.org/images/yjZCGldnLqd67fVJ-hsuWd_AAcmGnUBDqwEi9jtRlLnJ7eG1cs_FzsgTsrWqqaAxHc7RI0a6U4aBXslu1crHF9WpyTZd3ln2iP8gAiA" />
-  </channel>
-  <channel id="RTVBap.rs@SD">
-    <display-name>RTV Bap (768p)</display-name>
-    <icon src="https://i.imgur.com/TBAtPH6.png" />
-  </channel>
-  <channel id="TVAS.rs@SD">
-    <display-name>TV AS (Serbia) (576p)</display-name>
-    <icon src="https://i.imgur.com/LIUtEgD.png" />
   </channel>
   <channel id="InformerTV.rs@SD">
     <display-name>Informer TV (720p)</display-name>
@@ -254,9 +254,6 @@
   </programme>
   <programme start="20261217110000 +0000" stop="20261217130000 +0000" channel="SOSKanalPlus.rs@SD">
     <title>Fudbal: Radnički (N) - Dandi Junajted</title>
-  </programme>
-  <programme start="20261215060000 +0000" stop="20261215063000 +0000" channel="KitchenTV.rs@SD">
-    <title>Neša Travka</title>
   </programme>
   <programme start="20261215063000 +0000" stop="20261215070000 +0000" channel="KitchenTV.rs@SD">
     <title>Bojanina radionica kolača</title>
@@ -621,6 +618,9 @@
   <programme start="20261217115000 +0000" stop="20261217121500 +0000" channel="KitchenTV.rs@SD">
     <title>Katy Sa Profesionalcima</title>
   </programme>
+  <programme start="20261217121500 +0000" stop="20261217124500 +0000" channel="KitchenTV.rs@SD">
+    <title>Kulinarski letopis Vokija Kostića</title>
+  </programme>
   <programme start="20261215060000 +0000" stop="20261215090000 +0000" channel="BlicTV.rs">
     <title>Jutro na Blic</title>
   </programme>
@@ -963,12 +963,6 @@
   <programme start="20261217050500 +0000" stop="20261217164500 +0000" channel="RTSSvet.rs@SD">
     <title>Jutarnji program</title>
   </programme>
-  <programme start="20261215060000 +0000" stop="20261215061000 +0000" channel="RTV2.rs@SD">
-    <title>Kőketánc</title>
-  </programme>
-  <programme start="20261215061000 +0000" stop="20261215063000 +0000" channel="RTV2.rs@SD">
-    <title>Konyhácska</title>
-  </programme>
   <programme start="20261215063000 +0000" stop="20261215073000 +0000" channel="RTV2.rs@SD">
     <title>Koordináta</title>
   </programme>
@@ -1241,6 +1235,12 @@
   </programme>
   <programme start="20261217120000 +0000" stop="20261217121000 +0000" channel="RTV2.rs@SD">
     <title>Hírek</title>
+  </programme>
+  <programme start="20261217121000 +0000" stop="20261217123000 +0000" channel="RTV2.rs@SD">
+    <title>Konyhácska</title>
+  </programme>
+  <programme start="20261217123000 +0000" stop="20261217125500 +0000" channel="RTV2.rs@SD">
+    <title>Bez aranžmana</title>
   </programme>
   <programme start="20261215060000 +0000" stop="20261215070000 +0000" channel="RTVNoviPazar.rs@SD">
     <title>Pazarske priče</title>
@@ -1566,9 +1566,6 @@
   <programme start="20261217120500 +0000" stop="20261217130000 +0000" channel="RTVNoviPazar.rs@SD">
     <title>Vrhovi Balkana</title>
   </programme>
-  <programme start="20261215060000 +0000" stop="20261215063000 +0000" channel="TVJefimija.rs@SD">
-    <title>Pobunjene žene</title>
-  </programme>
   <programme start="20261215063000 +0000" stop="20261215094500 +0000" channel="TVJefimija.rs@SD">
     <title>Jutarnji program</title>
   </programme>
@@ -1763,216 +1760,6 @@
   </programme>
   <programme start="20261217120000 +0000" stop="20261217130000 +0000" channel="TVJefimija.rs@SD">
     <title>Kuliranje</title>
-  </programme>
-  <programme start="20261215060000 +0000" stop="20261215070000 +0000" channel="IDJTV.rs@SD">
-    <title>IDJ Rap</title>
-  </programme>
-  <programme start="20261215070000 +0000" stop="20261215070500 +0000" channel="IDJTV.rs@SD">
-    <title>IDJ Mash</title>
-  </programme>
-  <programme start="20261215070500 +0000" stop="20261215080000 +0000" channel="IDJTV.rs@SD">
-    <title>IDJ Pop</title>
-  </programme>
-  <programme start="20261215080000 +0000" stop="20261215090000 +0000" channel="IDJTV.rs@SD">
-    <title>IDJ Vibe</title>
-  </programme>
-  <programme start="20261215090000 +0000" stop="20261215093000 +0000" channel="IDJTV.rs@SD">
-    <title>One on One</title>
-  </programme>
-  <programme start="20261215093000 +0000" stop="20261215100000 +0000" channel="IDJTV.rs@SD">
-    <title>IDJ Hits</title>
-  </programme>
-  <programme start="20261215100000 +0000" stop="20261215100500 +0000" channel="IDJTV.rs@SD">
-    <title>IDJ Mash</title>
-  </programme>
-  <programme start="20261215100500 +0000" stop="20261215110000 +0000" channel="IDJTV.rs@SD">
-    <title>IDJ Hits</title>
-  </programme>
-  <programme start="20261215110000 +0000" stop="20261215120000 +0000" channel="IDJTV.rs@SD">
-    <title>IDJ Rap</title>
-  </programme>
-  <programme start="20261215120000 +0000" stop="20261215130000 +0000" channel="IDJTV.rs@SD">
-    <title>IDJ Hits</title>
-  </programme>
-  <programme start="20261215130000 +0000" stop="20261215130500 +0000" channel="IDJTV.rs@SD">
-    <title>IDJ Mash</title>
-  </programme>
-  <programme start="20261215130500 +0000" stop="20261215140000 +0000" channel="IDJTV.rs@SD">
-    <title>IDJ Hits</title>
-  </programme>
-  <programme start="20261215140000 +0000" stop="20261215150000 +0000" channel="IDJTV.rs@SD">
-    <title>IDJ Vibe</title>
-  </programme>
-  <programme start="20261215150000 +0000" stop="20261215150500 +0000" channel="IDJTV.rs@SD">
-    <title>IDJ Mash</title>
-  </programme>
-  <programme start="20261215150500 +0000" stop="20261215153000 +0000" channel="IDJTV.rs@SD">
-    <title>IDJ Pop</title>
-  </programme>
-  <programme start="20261215153000 +0000" stop="20261215163000 +0000" channel="IDJTV.rs@SD">
-    <title>IDJ Hits</title>
-  </programme>
-  <programme start="20261215163000 +0000" stop="20261215170000 +0000" channel="IDJTV.rs@SD">
-    <title>IDJ Stage</title>
-  </programme>
-  <programme start="20261215170000 +0000" stop="20261215170500 +0000" channel="IDJTV.rs@SD">
-    <title>IDJ Mash</title>
-  </programme>
-  <programme start="20261215170500 +0000" stop="20261215180000 +0000" channel="IDJTV.rs@SD">
-    <title>IDJ Hits</title>
-  </programme>
-  <programme start="20261215180000 +0000" stop="20261215183000 +0000" channel="IDJTV.rs@SD">
-    <title>One on One</title>
-  </programme>
-  <programme start="20261215183000 +0000" stop="20261215200000 +0000" channel="IDJTV.rs@SD">
-    <title>IDJ Hits</title>
-  </programme>
-  <programme start="20261215200000 +0000" stop="20261215210000 +0000" channel="IDJTV.rs@SD">
-    <title>IDJ Vibe</title>
-  </programme>
-  <programme start="20261215210000 +0000" stop="20261215210500 +0000" channel="IDJTV.rs@SD">
-    <title>IDJ Mash</title>
-  </programme>
-  <programme start="20261215210500 +0000" stop="20261215213000 +0000" channel="IDJTV.rs@SD">
-    <title>IDJ Stage</title>
-  </programme>
-  <programme start="20261215213000 +0000" stop="20261215223000 +0000" channel="IDJTV.rs@SD">
-    <title>IDJ Rap</title>
-  </programme>
-  <programme start="20261215223000 +0000" stop="20261215230000 +0000" channel="IDJTV.rs@SD">
-    <title>IDJ Club</title>
-  </programme>
-  <programme start="20261215230000 +0000" stop="20261216000000 +0000" channel="IDJTV.rs@SD">
-    <title>IDJ Club</title>
-  </programme>
-  <programme start="20261216000000 +0000" stop="20261216010000 +0000" channel="IDJTV.rs@SD">
-    <title>IDJ Balkan</title>
-  </programme>
-  <programme start="20261216010000 +0000" stop="20261216020000 +0000" channel="IDJTV.rs@SD">
-    <title>IDJ Rap</title>
-  </programme>
-  <programme start="20261216020000 +0000" stop="20261216020500 +0000" channel="IDJTV.rs@SD">
-    <title>IDJ Mash</title>
-  </programme>
-  <programme start="20261216020500 +0000" stop="20261216030000 +0000" channel="IDJTV.rs@SD">
-    <title>IDJ Club</title>
-  </programme>
-  <programme start="20261216030000 +0000" stop="20261216060000 +0000" channel="IDJTV.rs@SD">
-    <title>IDJ Hits</title>
-  </programme>
-  <programme start="20261216060000 +0000" stop="20261216070000 +0000" channel="IDJTV.rs@SD">
-    <title>IDJ Pop</title>
-  </programme>
-  <programme start="20261216070000 +0000" stop="20261216070500 +0000" channel="IDJTV.rs@SD">
-    <title>IDJ Tube News</title>
-  </programme>
-  <programme start="20261216070500 +0000" stop="20261216080000 +0000" channel="IDJTV.rs@SD">
-    <title>IDJ Pop</title>
-  </programme>
-  <programme start="20261216080000 +0000" stop="20261216090000 +0000" channel="IDJTV.rs@SD">
-    <title>IDJ Vibe</title>
-  </programme>
-  <programme start="20261216090000 +0000" stop="20261216090500 +0000" channel="IDJTV.rs@SD">
-    <title>IDJ Mash</title>
-  </programme>
-  <programme start="20261216090500 +0000" stop="20261216110000 +0000" channel="IDJTV.rs@SD">
-    <title>IDJ Hits</title>
-  </programme>
-  <programme start="20261216110000 +0000" stop="20261216110500 +0000" channel="IDJTV.rs@SD">
-    <title>IDJ Mash</title>
-  </programme>
-  <programme start="20261216110500 +0000" stop="20261216120000 +0000" channel="IDJTV.rs@SD">
-    <title>IDJ Hits</title>
-  </programme>
-  <programme start="20261216120000 +0000" stop="20261216130000 +0000" channel="IDJTV.rs@SD">
-    <title>IDJ Rap</title>
-  </programme>
-  <programme start="20261216130000 +0000" stop="20261216130500 +0000" channel="IDJTV.rs@SD">
-    <title>IDJ Mash</title>
-  </programme>
-  <programme start="20261216130500 +0000" stop="20261216140000 +0000" channel="IDJTV.rs@SD">
-    <title>IDJ Balkan</title>
-  </programme>
-  <programme start="20261216140000 +0000" stop="20261216150000 +0000" channel="IDJTV.rs@SD">
-    <title>IDJ Pop</title>
-  </programme>
-  <programme start="20261216150000 +0000" stop="20261216150500 +0000" channel="IDJTV.rs@SD">
-    <title>IDJ Mash</title>
-  </programme>
-  <programme start="20261216150500 +0000" stop="20261216163000 +0000" channel="IDJTV.rs@SD">
-    <title>IDJ Balkan</title>
-  </programme>
-  <programme start="20261216163000 +0000" stop="20261216170000 +0000" channel="IDJTV.rs@SD">
-    <title>IDJ Stage</title>
-  </programme>
-  <programme start="20261216170000 +0000" stop="20261216190000 +0000" channel="IDJTV.rs@SD">
-    <title>IDJ Hits</title>
-  </programme>
-  <programme start="20261216190000 +0000" stop="20261216203000 +0000" channel="IDJTV.rs@SD">
-    <title>IDJ Rap</title>
-  </programme>
-  <programme start="20261216203000 +0000" stop="20261216203500 +0000" channel="IDJTV.rs@SD">
-    <title>IDJ Mash</title>
-  </programme>
-  <programme start="20261216203500 +0000" stop="20261216210000 +0000" channel="IDJTV.rs@SD">
-    <title>IDJ Stage</title>
-  </programme>
-  <programme start="20261216210000 +0000" stop="20261216220000 +0000" channel="IDJTV.rs@SD">
-    <title>IDJ Club</title>
-  </programme>
-  <programme start="20261216220000 +0000" stop="20261216230000 +0000" channel="IDJTV.rs@SD">
-    <title>IDJ Hits</title>
-  </programme>
-  <programme start="20261216230000 +0000" stop="20261216230500 +0000" channel="IDJTV.rs@SD">
-    <title>IDJ Mash</title>
-  </programme>
-  <programme start="20261216230500 +0000" stop="20261217000000 +0000" channel="IDJTV.rs@SD">
-    <title>IDJ Balkan</title>
-  </programme>
-  <programme start="20261217000000 +0000" stop="20261217003000 +0000" channel="IDJTV.rs@SD">
-    <title>IDJ Stage</title>
-  </programme>
-  <programme start="20261217003000 +0000" stop="20261217010000 +0000" channel="IDJTV.rs@SD">
-    <title>IDJ Rap</title>
-  </programme>
-  <programme start="20261217010000 +0000" stop="20261217010500 +0000" channel="IDJTV.rs@SD">
-    <title>IDJ Mash</title>
-  </programme>
-  <programme start="20261217010500 +0000" stop="20261217030000 +0000" channel="IDJTV.rs@SD">
-    <title>IDJ Club</title>
-  </programme>
-  <programme start="20261217030000 +0000" stop="20261217030500 +0000" channel="IDJTV.rs@SD">
-    <title>IDJ Mash</title>
-  </programme>
-  <programme start="20261217030500 +0000" stop="20261217060000 +0000" channel="IDJTV.rs@SD">
-    <title>IDJ Hits</title>
-  </programme>
-  <programme start="20261217060000 +0000" stop="20261217070000 +0000" channel="IDJTV.rs@SD">
-    <title>IDJ Pop</title>
-  </programme>
-  <programme start="20261217070000 +0000" stop="20261217073000 +0000" channel="IDJTV.rs@SD">
-    <title>IDJ Vibe</title>
-  </programme>
-  <programme start="20261217073000 +0000" stop="20261217080000 +0000" channel="IDJTV.rs@SD">
-    <title>IDJ Rap</title>
-  </programme>
-  <programme start="20261217080000 +0000" stop="20261217080500 +0000" channel="IDJTV.rs@SD">
-    <title>IDJ Mash</title>
-  </programme>
-  <programme start="20261217080500 +0000" stop="20261217100000 +0000" channel="IDJTV.rs@SD">
-    <title>IDJ Hits</title>
-  </programme>
-  <programme start="20261217100000 +0000" stop="20261217100500 +0000" channel="IDJTV.rs@SD">
-    <title>IDJ Mash</title>
-  </programme>
-  <programme start="20261217100500 +0000" stop="20261217110000 +0000" channel="IDJTV.rs@SD">
-    <title>IDJ Hits</title>
-  </programme>
-  <programme start="20261217110000 +0000" stop="20261217120000 +0000" channel="IDJTV.rs@SD">
-    <title>IDJ Club</title>
-  </programme>
-  <programme start="20261217120000 +0000" stop="20261217130000 +0000" channel="IDJTV.rs@SD">
-    <title>IDJ Rap</title>
   </programme>
   <programme start="20261215060000 +0000" stop="20261215090000 +0000" channel="RTV1.rs@SD">
     <title>Dobro jutro, Vojvodino</title>
@@ -2267,6 +2054,219 @@
   </programme>
   <programme start="20261217120000 +0000" stop="20261217123000 +0000" channel="RTV1.rs@SD">
     <title>Povest o ljubavi</title>
+  </programme>
+  <programme start="20261217123000 +0000" stop="20261217130000 +0000" channel="RTV1.rs@SD">
+    <title>3 note</title>
+  </programme>
+  <programme start="20261215060000 +0000" stop="20261215070000 +0000" channel="IDJTV.rs@SD">
+    <title>IDJ Rap</title>
+  </programme>
+  <programme start="20261215070000 +0000" stop="20261215070500 +0000" channel="IDJTV.rs@SD">
+    <title>IDJ Mash</title>
+  </programme>
+  <programme start="20261215070500 +0000" stop="20261215080000 +0000" channel="IDJTV.rs@SD">
+    <title>IDJ Pop</title>
+  </programme>
+  <programme start="20261215080000 +0000" stop="20261215090000 +0000" channel="IDJTV.rs@SD">
+    <title>IDJ Vibe</title>
+  </programme>
+  <programme start="20261215090000 +0000" stop="20261215093000 +0000" channel="IDJTV.rs@SD">
+    <title>One on One</title>
+  </programme>
+  <programme start="20261215093000 +0000" stop="20261215100000 +0000" channel="IDJTV.rs@SD">
+    <title>IDJ Hits</title>
+  </programme>
+  <programme start="20261215100000 +0000" stop="20261215100500 +0000" channel="IDJTV.rs@SD">
+    <title>IDJ Mash</title>
+  </programme>
+  <programme start="20261215100500 +0000" stop="20261215110000 +0000" channel="IDJTV.rs@SD">
+    <title>IDJ Hits</title>
+  </programme>
+  <programme start="20261215110000 +0000" stop="20261215120000 +0000" channel="IDJTV.rs@SD">
+    <title>IDJ Rap</title>
+  </programme>
+  <programme start="20261215120000 +0000" stop="20261215130000 +0000" channel="IDJTV.rs@SD">
+    <title>IDJ Hits</title>
+  </programme>
+  <programme start="20261215130000 +0000" stop="20261215130500 +0000" channel="IDJTV.rs@SD">
+    <title>IDJ Mash</title>
+  </programme>
+  <programme start="20261215130500 +0000" stop="20261215140000 +0000" channel="IDJTV.rs@SD">
+    <title>IDJ Hits</title>
+  </programme>
+  <programme start="20261215140000 +0000" stop="20261215150000 +0000" channel="IDJTV.rs@SD">
+    <title>IDJ Vibe</title>
+  </programme>
+  <programme start="20261215150000 +0000" stop="20261215150500 +0000" channel="IDJTV.rs@SD">
+    <title>IDJ Mash</title>
+  </programme>
+  <programme start="20261215150500 +0000" stop="20261215153000 +0000" channel="IDJTV.rs@SD">
+    <title>IDJ Pop</title>
+  </programme>
+  <programme start="20261215153000 +0000" stop="20261215163000 +0000" channel="IDJTV.rs@SD">
+    <title>IDJ Hits</title>
+  </programme>
+  <programme start="20261215163000 +0000" stop="20261215170000 +0000" channel="IDJTV.rs@SD">
+    <title>IDJ Stage</title>
+  </programme>
+  <programme start="20261215170000 +0000" stop="20261215170500 +0000" channel="IDJTV.rs@SD">
+    <title>IDJ Mash</title>
+  </programme>
+  <programme start="20261215170500 +0000" stop="20261215180000 +0000" channel="IDJTV.rs@SD">
+    <title>IDJ Hits</title>
+  </programme>
+  <programme start="20261215180000 +0000" stop="20261215183000 +0000" channel="IDJTV.rs@SD">
+    <title>One on One</title>
+  </programme>
+  <programme start="20261215183000 +0000" stop="20261215200000 +0000" channel="IDJTV.rs@SD">
+    <title>IDJ Hits</title>
+  </programme>
+  <programme start="20261215200000 +0000" stop="20261215210000 +0000" channel="IDJTV.rs@SD">
+    <title>IDJ Vibe</title>
+  </programme>
+  <programme start="20261215210000 +0000" stop="20261215210500 +0000" channel="IDJTV.rs@SD">
+    <title>IDJ Mash</title>
+  </programme>
+  <programme start="20261215210500 +0000" stop="20261215213000 +0000" channel="IDJTV.rs@SD">
+    <title>IDJ Stage</title>
+  </programme>
+  <programme start="20261215213000 +0000" stop="20261215223000 +0000" channel="IDJTV.rs@SD">
+    <title>IDJ Rap</title>
+  </programme>
+  <programme start="20261215223000 +0000" stop="20261215230000 +0000" channel="IDJTV.rs@SD">
+    <title>IDJ Club</title>
+  </programme>
+  <programme start="20261215230000 +0000" stop="20261216000000 +0000" channel="IDJTV.rs@SD">
+    <title>IDJ Club</title>
+  </programme>
+  <programme start="20261216000000 +0000" stop="20261216010000 +0000" channel="IDJTV.rs@SD">
+    <title>IDJ Balkan</title>
+  </programme>
+  <programme start="20261216010000 +0000" stop="20261216020000 +0000" channel="IDJTV.rs@SD">
+    <title>IDJ Rap</title>
+  </programme>
+  <programme start="20261216020000 +0000" stop="20261216020500 +0000" channel="IDJTV.rs@SD">
+    <title>IDJ Mash</title>
+  </programme>
+  <programme start="20261216020500 +0000" stop="20261216030000 +0000" channel="IDJTV.rs@SD">
+    <title>IDJ Club</title>
+  </programme>
+  <programme start="20261216030000 +0000" stop="20261216060000 +0000" channel="IDJTV.rs@SD">
+    <title>IDJ Hits</title>
+  </programme>
+  <programme start="20261216060000 +0000" stop="20261216070000 +0000" channel="IDJTV.rs@SD">
+    <title>IDJ Pop</title>
+  </programme>
+  <programme start="20261216070000 +0000" stop="20261216070500 +0000" channel="IDJTV.rs@SD">
+    <title>IDJ Tube News</title>
+  </programme>
+  <programme start="20261216070500 +0000" stop="20261216080000 +0000" channel="IDJTV.rs@SD">
+    <title>IDJ Pop</title>
+  </programme>
+  <programme start="20261216080000 +0000" stop="20261216090000 +0000" channel="IDJTV.rs@SD">
+    <title>IDJ Vibe</title>
+  </programme>
+  <programme start="20261216090000 +0000" stop="20261216090500 +0000" channel="IDJTV.rs@SD">
+    <title>IDJ Mash</title>
+  </programme>
+  <programme start="20261216090500 +0000" stop="20261216110000 +0000" channel="IDJTV.rs@SD">
+    <title>IDJ Hits</title>
+  </programme>
+  <programme start="20261216110000 +0000" stop="20261216110500 +0000" channel="IDJTV.rs@SD">
+    <title>IDJ Mash</title>
+  </programme>
+  <programme start="20261216110500 +0000" stop="20261216120000 +0000" channel="IDJTV.rs@SD">
+    <title>IDJ Hits</title>
+  </programme>
+  <programme start="20261216120000 +0000" stop="20261216130000 +0000" channel="IDJTV.rs@SD">
+    <title>IDJ Rap</title>
+  </programme>
+  <programme start="20261216130000 +0000" stop="20261216130500 +0000" channel="IDJTV.rs@SD">
+    <title>IDJ Mash</title>
+  </programme>
+  <programme start="20261216130500 +0000" stop="20261216140000 +0000" channel="IDJTV.rs@SD">
+    <title>IDJ Balkan</title>
+  </programme>
+  <programme start="20261216140000 +0000" stop="20261216150000 +0000" channel="IDJTV.rs@SD">
+    <title>IDJ Pop</title>
+  </programme>
+  <programme start="20261216150000 +0000" stop="20261216150500 +0000" channel="IDJTV.rs@SD">
+    <title>IDJ Mash</title>
+  </programme>
+  <programme start="20261216150500 +0000" stop="20261216163000 +0000" channel="IDJTV.rs@SD">
+    <title>IDJ Balkan</title>
+  </programme>
+  <programme start="20261216163000 +0000" stop="20261216170000 +0000" channel="IDJTV.rs@SD">
+    <title>IDJ Stage</title>
+  </programme>
+  <programme start="20261216170000 +0000" stop="20261216190000 +0000" channel="IDJTV.rs@SD">
+    <title>IDJ Hits</title>
+  </programme>
+  <programme start="20261216190000 +0000" stop="20261216203000 +0000" channel="IDJTV.rs@SD">
+    <title>IDJ Rap</title>
+  </programme>
+  <programme start="20261216203000 +0000" stop="20261216203500 +0000" channel="IDJTV.rs@SD">
+    <title>IDJ Mash</title>
+  </programme>
+  <programme start="20261216203500 +0000" stop="20261216210000 +0000" channel="IDJTV.rs@SD">
+    <title>IDJ Stage</title>
+  </programme>
+  <programme start="20261216210000 +0000" stop="20261216220000 +0000" channel="IDJTV.rs@SD">
+    <title>IDJ Club</title>
+  </programme>
+  <programme start="20261216220000 +0000" stop="20261216230000 +0000" channel="IDJTV.rs@SD">
+    <title>IDJ Hits</title>
+  </programme>
+  <programme start="20261216230000 +0000" stop="20261216230500 +0000" channel="IDJTV.rs@SD">
+    <title>IDJ Mash</title>
+  </programme>
+  <programme start="20261216230500 +0000" stop="20261217000000 +0000" channel="IDJTV.rs@SD">
+    <title>IDJ Balkan</title>
+  </programme>
+  <programme start="20261217000000 +0000" stop="20261217003000 +0000" channel="IDJTV.rs@SD">
+    <title>IDJ Stage</title>
+  </programme>
+  <programme start="20261217003000 +0000" stop="20261217010000 +0000" channel="IDJTV.rs@SD">
+    <title>IDJ Rap</title>
+  </programme>
+  <programme start="20261217010000 +0000" stop="20261217010500 +0000" channel="IDJTV.rs@SD">
+    <title>IDJ Mash</title>
+  </programme>
+  <programme start="20261217010500 +0000" stop="20261217030000 +0000" channel="IDJTV.rs@SD">
+    <title>IDJ Club</title>
+  </programme>
+  <programme start="20261217030000 +0000" stop="20261217030500 +0000" channel="IDJTV.rs@SD">
+    <title>IDJ Mash</title>
+  </programme>
+  <programme start="20261217030500 +0000" stop="20261217060000 +0000" channel="IDJTV.rs@SD">
+    <title>IDJ Hits</title>
+  </programme>
+  <programme start="20261217060000 +0000" stop="20261217070000 +0000" channel="IDJTV.rs@SD">
+    <title>IDJ Pop</title>
+  </programme>
+  <programme start="20261217070000 +0000" stop="20261217073000 +0000" channel="IDJTV.rs@SD">
+    <title>IDJ Vibe</title>
+  </programme>
+  <programme start="20261217073000 +0000" stop="20261217080000 +0000" channel="IDJTV.rs@SD">
+    <title>IDJ Rap</title>
+  </programme>
+  <programme start="20261217080000 +0000" stop="20261217080500 +0000" channel="IDJTV.rs@SD">
+    <title>IDJ Mash</title>
+  </programme>
+  <programme start="20261217080500 +0000" stop="20261217100000 +0000" channel="IDJTV.rs@SD">
+    <title>IDJ Hits</title>
+  </programme>
+  <programme start="20261217100000 +0000" stop="20261217100500 +0000" channel="IDJTV.rs@SD">
+    <title>IDJ Mash</title>
+  </programme>
+  <programme start="20261217100500 +0000" stop="20261217110000 +0000" channel="IDJTV.rs@SD">
+    <title>IDJ Hits</title>
+  </programme>
+  <programme start="20261217110000 +0000" stop="20261217120000 +0000" channel="IDJTV.rs@SD">
+    <title>IDJ Club</title>
+  </programme>
+  <programme start="20261217120000 +0000" stop="20261217130000 +0000" channel="IDJTV.rs@SD">
+    <title>IDJ Rap</title>
   </programme>
   <programme start="20261215060000 +0000" stop="20261215070000 +0000" channel="InformerTV.rs@SD">
     <title>Specijal</title>
@@ -2589,6 +2589,9 @@
     <title>Specijal</title>
     <new />
   </programme>
+  <programme start="20261217123000 +0000" stop="20261217130000 +0000" channel="InformerTV.rs@SD">
+    <title>Specijal</title>
+  </programme>
   <programme start="20261215060000 +0000" stop="20261215094000 +0000" channel="KurirTV.rs@SD">
     <title>Re(d)akcija</title>
     <new />
@@ -2767,9 +2770,6 @@
   <programme start="20261217111000 +0000" stop="20261217125500 +0000" channel="KurirTV.rs@SD">
     <title>Puls Srbije</title>
     <new />
-  </programme>
-  <programme start="20261215054100 +0000" stop="20261215063500 +0000" channel="RTS2.rs@SD">
-    <title>Koncert za dobro jutro</title>
   </programme>
   <programme start="20261215063500 +0000" stop="20261215070000 +0000" channel="RTS2.rs@SD">
     <title>Slagalica</title>

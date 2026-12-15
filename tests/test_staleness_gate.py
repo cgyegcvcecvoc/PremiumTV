@@ -94,13 +94,60 @@ class DecisionTest(GateCase):
         )
         self.assertEqual(self.check(), gate.REFUSED)
 
-    def test_the_current_run_is_not_compared_with_itself(self):
-        # The scraper appends this run before the gate reads the history. If the
-        # gate counted it, a broken pipeline would look healthy for ever.
+    def test_a_fresh_successful_current_run_counts_as_its_own_evidence(self):
+        # The scraper appends this run before the gate reads the history. Once
+        # that entry is a covering, checked, exit-0 run, the pipeline has just
+        # proved it works and the gate opens even when the previous good run is
+        # five days old (the 2026-12-10 deadlock).
         self.writes(
-            run("current-run", NOW),
+            run("current-run", "2026-12-12T14:00:00Z"),
             run("r-old", "2026-12-10T20:00:00Z"),
         )
+        self.assertEqual(self.check(), 0)
+        result = gate.assess(self.history, self.report, now=at(NOW))
+        self.assertTrue(result["ok"])
+        self.assertEqual(result["run"]["run_id"], "current-run")
+        self.assertIn("this run current-run", result["detail"])
+        self.assertIn("**Allowed:**", self.summary.read_text(encoding="utf-8"))
+
+    def test_a_fresh_successful_current_run_alone_opens_the_gate(self):
+        self.writes(run("current-run", "2026-12-12T14:00:00Z"))
+        self.assertEqual(self.check(), 0)
+
+    def test_a_failed_current_run_does_not_count_as_evidence(self):
+        self.writes(
+            run("current-run", NOW, status="failed", exit_code=1),
+            run("r-old", "2026-12-10T20:00:00Z"),
+        )
+        self.assertEqual(self.check(), gate.REFUSED)
+        result = gate.assess(self.history, self.report, now=at(NOW))
+        self.assertFalse(result["ok"])
+        self.assertEqual(result["run"]["run_id"], "r-old")
+
+    def test_an_unchecked_current_run_does_not_count_as_evidence(self):
+        self.writes(
+            run("current-run", NOW, checked=False),
+            run("r-old", "2026-12-10T20:00:00Z"),
+        )
+        self.assertEqual(self.check(), gate.REFUSED)
+        result = gate.assess(self.history, self.report, now=at(NOW))
+        self.assertFalse(result["ok"])
+        self.assertEqual(result["run"]["run_id"], "r-old")
+
+    def test_a_failed_current_run_does_not_hide_a_fresh_earlier_run(self):
+        self.writes(
+            run("current-run", NOW, status="failed", exit_code=1),
+            run("r-2h", "2026-12-12T13:00:00Z"),
+            run("r-old", "2026-12-10T20:00:00Z"),
+        )
+        self.assertEqual(self.check(), 0)
+        result = gate.assess(self.history, self.report, now=at(NOW))
+        self.assertEqual(result["run"]["run_id"], "r-2h")
+
+    def test_a_stale_successful_current_run_is_still_refused(self):
+        # Counting the current run is not a wider window: it must still be
+        # inside the same 36-hour limit.
+        self.writes(run("current-run", "2026-12-10T20:00:00Z"))
         self.assertEqual(self.check(), gate.REFUSED)
 
     def test_a_missing_history_allows_publishing(self):

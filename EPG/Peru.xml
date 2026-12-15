@@ -217,6 +217,10 @@
     <display-name>Siscom TV</display-name>
     <icon src="https://i.imgur.com/0JUlFZ4.png" />
   </channel>
+  <channel id="SolarTelevision.pe@SD">
+    <display-name>Solar Television (720p)</display-name>
+    <icon src="https://i.imgur.com/ufnWpUf.png" />
+  </channel>
   <channel id="StudioPascoTV.pe@SD">
     <display-name>Studio Pasco TV (720p)</display-name>
     <icon src="https://i.imgur.com/zgyNuVE.jpeg" />
@@ -280,10 +284,6 @@
     <display-name>Ucayalina de Television (720p)</display-name>
     <icon src="https://i.imgur.com/jBhfcqy.png" />
   </channel>
-  <channel id="UnicentroTV.pe@SD">
-    <display-name>Unicentro TV (720p)</display-name>
-    <icon src="https://i.imgur.com/lhewC3K.png" />
-  </channel>
   <channel id="UranioTV.pe@SD">
     <display-name>Uranio TV (720p)</display-name>
     <display-name>Uranio TV (Yurimaguas) (720p) [Not 24/7]</display-name>
@@ -324,6 +324,12 @@
     <display-name>PE - ATV +</display-name>
     <display-name>ATV+.pe</display-name>
     <icon src="https://iptv-epg.org/images/mkiVWHEL5DDZUS1j2Q9kBiUBmvqgnQgw1eggD5aT8Yefv27KSj0Aclp36ugb2r6lAolzr7LGCc53m5Zc9RtpR2nYzawlPDJ0jTk" />
+  </channel>
+  <channel id="ATVSur.pe@SD">
+    <display-name>ATV Sur (1080p)</display-name>
+    <display-name>PE - ATV Sur</display-name>
+    <display-name>ATVSur.pe</display-name>
+    <icon src="https://iptv-epg.org/images/mIb2H0THu3npDF3wucmM5en0QAlIJqI-v_nx9Vf3BiDRUJWGHZOU5z90oHlOqt_jdzdEHNTHc1l75tVwh_T-NuZYbiogTJDG2SszWtk" />
   </channel>
   <channel id="CadenaTV.pe@SD">
     <display-name>Cadena TV SD (720p)</display-name>
@@ -601,9 +607,6 @@
     <display-name>Justicia TV (Peru) (1080p)</display-name>
     <icon src="https://i.imgur.com/VOjLXJd.png" />
   </channel>
-  <programme start="20261215053000 +0000" stop="20261215063000 +0000" channel="AmericaTelevision.pe@SD">
-    <title>Los hilos del pasado</title>
-  </programme>
   <programme start="20261215063000 +0000" stop="20261215071000 +0000" channel="AmericaTelevision.pe@SD">
     <title>Destilando amor</title>
   </programme>
@@ -783,9 +786,6 @@
   </programme>
   <programme start="20261217120000 +0000" stop="20261217135000 +0000" channel="AmericaTelevision.pe@SD">
     <title>América noticias - Primera edición</title>
-  </programme>
-  <programme start="20261215053000 +0000" stop="20261215063000 +0000" channel="Latina.pe@SD">
-    <title>Nutrisa</title>
   </programme>
   <programme start="20261215063000 +0000" stop="20261215073000 +0000" channel="Latina.pe@SD">
     <title>Gênesis</title>
@@ -1051,6 +1051,9 @@
   <programme start="20261217110000 +0000" stop="20261217123000 +0000" channel="PanamericanaTV.pe@SD">
     <title>Buenos días, Perú - Primera edición</title>
   </programme>
+  <programme start="20261217123000 +0000" stop="20261217143000 +0000" channel="PanamericanaTV.pe@SD">
+    <title>Buenos días, Perú - Segunda edición</title>
+  </programme>
   <programme start="20261215060000 +0000" stop="20261215070000 +0000" channel="TVPeru.pe@SD">
     <title>TVPerú Norte - Noticiero regional</title>
   </programme>
@@ -1204,32 +1207,8 @@
   <programme start="20261217110000 +0000" stop="20261217133000 +0000" channel="TVPeru.pe@SD">
     <title>Primera hora</title>
   </programme>
-  <programme start="20261215060000 +0000" stop="20261215063000 +0000" channel="ATV.pe@SD">
-    <title>Geoherbal</title>
-  </programme>
-  <programme start="20261215063000 +0000" stop="20261215070000 +0000" channel="ATV.pe@SD">
-    <title>Geoherbal</title>
-  </programme>
-  <programme start="20261215070000 +0000" stop="20261215073000 +0000" channel="ATV.pe@SD">
-    <title>Geoherbal</title>
-  </programme>
-  <programme start="20261215073000 +0000" stop="20261215080000 +0000" channel="ATV.pe@SD">
-    <title>Geoherbal</title>
-  </programme>
-  <programme start="20261215080000 +0000" stop="20261215083000 +0000" channel="ATV.pe@SD">
-    <title>Geoherbal</title>
-  </programme>
-  <programme start="20261215083000 +0000" stop="20261215090000 +0000" channel="ATV.pe@SD">
-    <title>Geoherbal</title>
-  </programme>
-  <programme start="20261215090000 +0000" stop="20261215093000 +0000" channel="ATV.pe@SD">
-    <title>Geoherbal</title>
-  </programme>
-  <programme start="20261215093000 +0000" stop="20261215100000 +0000" channel="ATV.pe@SD">
-    <title>Geoherbal</title>
-  </programme>
-  <programme start="20261215100000 +0000" stop="20261215103000 +0000" channel="ATV.pe@SD">
-    <title>Cámara loca</title>
+  <programme start="20261215060000 +0000" stop="20261215103000 +0000" channel="ATV.pe@SD">
+    <title>Los hombres de Paco</title>
   </programme>
   <programme start="20261215103000 +0000" stop="20261215113000 +0000" channel="ATV.pe@SD">
     <title>ATV Noticias - Edición matinal</title>
@@ -1392,6 +1371,177 @@
   </programme>
   <programme start="20261217113000 +0000" stop="20261217153000 +0000" channel="ATV.pe@SD">
     <title>ATV Noticias - Edición matinal</title>
+  </programme>
+  <programme start="20261215063000 +0000" stop="20261215070000 +0000" channel="ATVSur.pe@SD">
+    <title>Geoherbal</title>
+  </programme>
+  <programme start="20261215070000 +0000" stop="20261215073000 +0000" channel="ATVSur.pe@SD">
+    <title>Geoherbal</title>
+  </programme>
+  <programme start="20261215073000 +0000" stop="20261215080000 +0000" channel="ATVSur.pe@SD">
+    <title>Geoherbal</title>
+  </programme>
+  <programme start="20261215080000 +0000" stop="20261215083000 +0000" channel="ATVSur.pe@SD">
+    <title>Geoherbal</title>
+  </programme>
+  <programme start="20261215083000 +0000" stop="20261215090000 +0000" channel="ATVSur.pe@SD">
+    <title>Geoherbal</title>
+  </programme>
+  <programme start="20261215090000 +0000" stop="20261215093000 +0000" channel="ATVSur.pe@SD">
+    <title>Geoherbal</title>
+  </programme>
+  <programme start="20261215093000 +0000" stop="20261215100000 +0000" channel="ATVSur.pe@SD">
+    <title>Geoherbal</title>
+  </programme>
+  <programme start="20261215100000 +0000" stop="20261215110000 +0000" channel="ATVSur.pe@SD">
+    <title>Tropimix</title>
+  </programme>
+  <programme start="20261215110000 +0000" stop="20261215140000 +0000" channel="ATVSur.pe@SD">
+    <title>Nuevo día</title>
+  </programme>
+  <programme start="20261215140000 +0000" stop="20261215170000 +0000" channel="ATVSur.pe@SD">
+    <title>Nuevo día</title>
+  </programme>
+  <programme start="20261215170000 +0000" stop="20261215180000 +0000" channel="ATVSur.pe@SD">
+    <title>Los animales graciosos del planeta</title>
+  </programme>
+  <programme start="20261215180000 +0000" stop="20261215190000 +0000" channel="ATVSur.pe@SD">
+    <title>ATV noticias</title>
+  </programme>
+  <programme start="20261215190000 +0000" stop="20261215193000 +0000" channel="ATVSur.pe@SD">
+    <title>Geoherbal</title>
+  </programme>
+  <programme start="20261215193000 +0000" stop="20261215220000 +0000" channel="ATVSur.pe@SD">
+    <title>Geoherbal</title>
+  </programme>
+  <programme start="20261215220000 +0000" stop="20261215230000 +0000" channel="ATVSur.pe@SD">
+    <title>Desafío Súper Humanos</title>
+  </programme>
+  <programme start="20261215230000 +0000" stop="20261216000000 +0000" channel="ATVSur.pe@SD">
+    <title>Soy Luna</title>
+  </programme>
+  <programme start="20261216000000 +0000" stop="20261216010000 +0000" channel="ATVSur.pe@SD">
+    <title>Desafío Marruecos</title>
+  </programme>
+  <programme start="20261216010000 +0000" stop="20261216020000 +0000" channel="ATVSur.pe@SD">
+    <title>Revenge</title>
+  </programme>
+  <programme start="20261216020000 +0000" stop="20261216033000 +0000" channel="ATVSur.pe@SD">
+    <title>TV noticias central</title>
+  </programme>
+  <programme start="20261216033000 +0000" stop="20261216043000 +0000" channel="ATVSur.pe@SD">
+    <title>Anatomía según Grey</title>
+  </programme>
+  <programme start="20261216043000 +0000" stop="20261216050000 +0000" channel="ATVSur.pe@SD">
+    <title>Geoherbal</title>
+  </programme>
+  <programme start="20261216050000 +0000" stop="20261216053000 +0000" channel="ATVSur.pe@SD">
+    <title>Geoherbal</title>
+  </programme>
+  <programme start="20261216053000 +0000" stop="20261216060000 +0000" channel="ATVSur.pe@SD">
+    <title>Geoherbal</title>
+  </programme>
+  <programme start="20261216060000 +0000" stop="20261216063000 +0000" channel="ATVSur.pe@SD">
+    <title>Geoherbal</title>
+  </programme>
+  <programme start="20261216063000 +0000" stop="20261216070000 +0000" channel="ATVSur.pe@SD">
+    <title>Geoherbal</title>
+  </programme>
+  <programme start="20261216070000 +0000" stop="20261216073000 +0000" channel="ATVSur.pe@SD">
+    <title>Geoherbal</title>
+  </programme>
+  <programme start="20261216073000 +0000" stop="20261216080000 +0000" channel="ATVSur.pe@SD">
+    <title>Geoherbal</title>
+  </programme>
+  <programme start="20261216080000 +0000" stop="20261216083000 +0000" channel="ATVSur.pe@SD">
+    <title>Geoherbal</title>
+  </programme>
+  <programme start="20261216083000 +0000" stop="20261216090000 +0000" channel="ATVSur.pe@SD">
+    <title>Geoherbal</title>
+  </programme>
+  <programme start="20261216090000 +0000" stop="20261216093000 +0000" channel="ATVSur.pe@SD">
+    <title>Geoherbal</title>
+  </programme>
+  <programme start="20261216093000 +0000" stop="20261216100000 +0000" channel="ATVSur.pe@SD">
+    <title>Geoherbal</title>
+  </programme>
+  <programme start="20261216100000 +0000" stop="20261216110000 +0000" channel="ATVSur.pe@SD">
+    <title>Tropimix</title>
+  </programme>
+  <programme start="20261216110000 +0000" stop="20261216140000 +0000" channel="ATVSur.pe@SD">
+    <title>Nuevo día</title>
+  </programme>
+  <programme start="20261216140000 +0000" stop="20261216170000 +0000" channel="ATVSur.pe@SD">
+    <title>Nuevo día</title>
+  </programme>
+  <programme start="20261216170000 +0000" stop="20261216180000 +0000" channel="ATVSur.pe@SD">
+    <title>Los animales graciosos del planeta</title>
+  </programme>
+  <programme start="20261216180000 +0000" stop="20261216190000 +0000" channel="ATVSur.pe@SD">
+    <title>ATV noticias</title>
+  </programme>
+  <programme start="20261216190000 +0000" stop="20261216193000 +0000" channel="ATVSur.pe@SD">
+    <title>Geoherbal</title>
+  </programme>
+  <programme start="20261216193000 +0000" stop="20261216220000 +0000" channel="ATVSur.pe@SD">
+    <title>Geoherbal</title>
+  </programme>
+  <programme start="20261216220000 +0000" stop="20261216230000 +0000" channel="ATVSur.pe@SD">
+    <title>Desafío Súper Humanos</title>
+  </programme>
+  <programme start="20261216230000 +0000" stop="20261217000000 +0000" channel="ATVSur.pe@SD">
+    <title>Soy Luna</title>
+  </programme>
+  <programme start="20261217000000 +0000" stop="20261217010000 +0000" channel="ATVSur.pe@SD">
+    <title>Desafío Marruecos</title>
+  </programme>
+  <programme start="20261217010000 +0000" stop="20261217020000 +0000" channel="ATVSur.pe@SD">
+    <title>Revenge</title>
+  </programme>
+  <programme start="20261217020000 +0000" stop="20261217033000 +0000" channel="ATVSur.pe@SD">
+    <title>TV noticias central</title>
+  </programme>
+  <programme start="20261217033000 +0000" stop="20261217043000 +0000" channel="ATVSur.pe@SD">
+    <title>Anatomía según Grey</title>
+  </programme>
+  <programme start="20261217043000 +0000" stop="20261217050000 +0000" channel="ATVSur.pe@SD">
+    <title>Geoherbal</title>
+  </programme>
+  <programme start="20261217050000 +0000" stop="20261217053000 +0000" channel="ATVSur.pe@SD">
+    <title>Geoherbal</title>
+  </programme>
+  <programme start="20261217053000 +0000" stop="20261217060000 +0000" channel="ATVSur.pe@SD">
+    <title>Geoherbal</title>
+  </programme>
+  <programme start="20261217060000 +0000" stop="20261217063000 +0000" channel="ATVSur.pe@SD">
+    <title>Geoherbal</title>
+  </programme>
+  <programme start="20261217063000 +0000" stop="20261217070000 +0000" channel="ATVSur.pe@SD">
+    <title>Geoherbal</title>
+  </programme>
+  <programme start="20261217070000 +0000" stop="20261217073000 +0000" channel="ATVSur.pe@SD">
+    <title>Geoherbal</title>
+  </programme>
+  <programme start="20261217073000 +0000" stop="20261217080000 +0000" channel="ATVSur.pe@SD">
+    <title>Geoherbal</title>
+  </programme>
+  <programme start="20261217080000 +0000" stop="20261217083000 +0000" channel="ATVSur.pe@SD">
+    <title>Geoherbal</title>
+  </programme>
+  <programme start="20261217083000 +0000" stop="20261217090000 +0000" channel="ATVSur.pe@SD">
+    <title>Geoherbal</title>
+  </programme>
+  <programme start="20261217090000 +0000" stop="20261217093000 +0000" channel="ATVSur.pe@SD">
+    <title>Geoherbal</title>
+  </programme>
+  <programme start="20261217093000 +0000" stop="20261217100000 +0000" channel="ATVSur.pe@SD">
+    <title>Geoherbal</title>
+  </programme>
+  <programme start="20261217100000 +0000" stop="20261217110000 +0000" channel="ATVSur.pe@SD">
+    <title>Tropimix</title>
+  </programme>
+  <programme start="20261217110000 +0000" stop="20261217140000 +0000" channel="ATVSur.pe@SD">
+    <title>Nuevo día</title>
   </programme>
   <programme start="20261215060000 +0000" stop="20261215070000 +0000" channel="ForoTV.pe@SD">
     <title>Live: En el centro</title>
@@ -1879,6 +2029,14 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
+  <programme start="20261217123000 +0000" stop="20261217133000 +0000" channel="ForoTV.pe@SD">
+    <title>Live: Es la Hora de Opinar</title>
+    <desc>Se analizan y debaten temas de actualidad nacional e internacional, con la participación de colaboradores reconocidos en la esfera política.</desc>
+    <date>20261217</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
   <programme start="20261215044500 +0000" stop="20261215100000 +0000" channel="Unitel.pe@SD">
     <title>Pare de sufrir</title>
   </programme>
@@ -1988,9 +2146,6 @@
     <audio>
       <stereo>stereo</stereo>
     </audio>
-  </programme>
-  <programme start="20261215060000 +0000" stop="20261215063000 +0000" channel="LaTele.pe@SD">
-    <title>Geoherbal</title>
   </programme>
   <programme start="20261215063000 +0000" stop="20261215070000 +0000" channel="LaTele.pe@SD">
     <title>Geoherbal</title>
@@ -2206,6 +2361,9 @@
     <title>Geoherbal</title>
   </programme>
   <programme start="20261217120000 +0000" stop="20261217123000 +0000" channel="LaTele.pe@SD">
+    <title>Geoherbal</title>
+  </programme>
+  <programme start="20261217123000 +0000" stop="20261217132000 +0000" channel="LaTele.pe@SD">
     <title>Geoherbal</title>
   </programme>
 </tv>

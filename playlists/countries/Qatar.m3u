@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Qatar.xml"
-# Qatar working channels (84) - updated 2026-12-15 11:59 UTC (2026-12-15 06:59 AM EST) - manual re-scrape (run-scrape.txt)
+# Qatar working channels (86) - updated 2026-12-15 12:30 UTC (2026-12-15 07:30 AM EST) - manual run
 #EXTINF:-1 tvg-id="AlkassEight.qa@SD" tvg-logo="https://i.imgur.com/ADQkn9l.png" group-title="Sports" tvg-country="QA",Alkass Eight (1080p)
 http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_8/index.m3u8
 #EXTINF:-1 tvg-id="AlkassFive.qa@SD" tvg-logo="https://i.imgur.com/6RGNGsM.png" group-title="Sports" tvg-country="QA",Alkass Five (1080p)
@@ -82,6 +82,8 @@ http://190.83.9.222:8000/play/ca129
 http://27.124.71.27/beIN_Sports_2/index.m3u8
 #EXTINF:-1 tvg-id="beINSports3.qa@MENA" tvg-name="beIN SPORTS 3" tvg-logo="https://i.imgur.com/UYSMao3.png" tvg-chno="441" channel-id="custom.beinsports3" tvg-country="QA" tvg-language="ara" group-title="Sports Backups",beIN Sports 3 (Backup 1)
 http://27.124.71.27/beIN_Sports_3/index.m3u8
+#EXTINF:-1 tvg-id="beINSports3.qa@MENA" tvg-name="beIN SPORTS 3" tvg-logo="https://i.imgur.com/UYSMao3.png" channel-id="custom.beinsports3" tvg-country="QA" tvg-language="ara" group-title="Sports Backups",beIN Sports 3 (Backup 2)
+http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/89342.ts
 #EXTINF:-1 tvg-id="beINSports6.qa@MENA" tvg-name="beIN SPORTS 6" tvg-logo="https://i.imgur.com/0wBdLYb.png" tvg-chno="442" channel-id="beINSports6.qa" tvg-country="QA" tvg-language="ara" group-title="Sports Backups",beIN Sports 6 (Backup 1)
 http://s.only4.tv/5593/index.m3u8
 #EXTINF:-1 channel-id="BeINSPORTS7" tvg-logo="https://i.imgur.com/iODFwZi.png" tvg-id="beINSports7.qa@MENA" tvg-name="beIN Sports 7" tvg-language="ara" tvg-country="QA" tvg-chno="458" group-title="Sports Backups",beIN Sports 7 (Backup 1)
@@ -120,7 +122,11 @@ https://live-hls-apps-aja-v3-fa.getaj.net/AJA/index.m3u8
 https://live-hls-web-aja-fa.thehlive.com/AJA/index.m3u8
 #EXTINF:-1 tvg-id="AlJazeera.qa@Arabic" tvg-country="QA" group-title="News Backups" tvg-logo="https://i.imgur.com/7bRVpnu.png",Al Jazeera (Backup 4)
 https://dash4.antik.sk/live/test_aljazeera/playlist.m3u8
-#EXTINF:-1 tvg-id="AlJazeera.qa@Arabic" tvg-name="Al Jazeera" tvg-logo="https://i.imgur.com/7bRVpnu.png" channel-id="AlJazeera.qa" tvg-country="QA" tvg-language="eng" group-title="News Backups",Al Jazeera (Backup 5)
+#EXTINF:-1 channel-id="mjh-al-jazeera" tvg-id="AlJazeera.qa@Arabic" tvg-logo="https://i.imgur.com/7bRVpnu.png" tvg-chno="20" group-title="News Backups",Al Jazeera (Backup 5)
+#EXTVLCOPT:http-user-agent=otg/1.5.1 (AppleTv Apple TV 4; tvOS16.0; appletv.client) libcurl/7.58.0 OpenSSL/1.0.2o zlib/1.2.11 clib/1.8.56
+#EXTVLCOPT:http-referrer=
+https://i.mjh.nz/.r/al-jazeera.m3u8
+#EXTINF:-1 tvg-id="AlJazeera.qa@Arabic" tvg-name="Al Jazeera" tvg-logo="https://i.imgur.com/7bRVpnu.png" channel-id="AlJazeera.qa" tvg-country="QA" tvg-language="eng" group-title="News Backups",Al Jazeera (Backup 6)
 https://j6nfugukcl.gpcdn.net/tile_7/master.m3u8
 #EXTINF:-1 tvg-id="AlJazeera.qa@English" tvg-country="QA" group-title="News Backups" tvg-logo="https://i.imgur.com/7bRVpnu.png",Al Jazeera English (Backup 1)
 https://live-hls-apps-aje-v3-fa.getaj.net/AJE/index.m3u8

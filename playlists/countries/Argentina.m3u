@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Argentina.xml"
-# Argentina working channels (158) - updated 2026-12-15 11:59 UTC (2026-12-15 06:59 AM EST) - manual re-scrape (run-scrape.txt)
+# Argentina working channels (158) - updated 2026-12-15 12:30 UTC (2026-12-15 07:30 AM EST) - manual run
 #EXTINF:-1 tvg-id="CanalShowsport.ar@SD" tvg-logo="https://i.imgur.com/0L9tW3Z.png" group-title="Sports" tvg-name="Canal Showsport" tvg-country="AR" tvg-language="Spanish" x-tier="community" x-status="verified" x-quality="720p",Canal Showsport (720p)
 https://livestream.lumpentv.com.ar/hls/lumpen.m3u8
 #EXTINF:-1 tvg-id="TNTSports.ar@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/TNT_Sports_2021_logo.svg/960px-TNT_Sports_2021_logo.svg.png" group-title="Sports" tvg-country="AR",TNT Sports (Argentina) SD (576p)
@@ -108,8 +108,6 @@ https://live-01-07-ciudad.vodgc.net/live-01-07-ciudad.vodgc.net/index.m3u8
 https://617c5175c970b.streamlock.net:4444/chacodxdtv/livenew/playlist.m3u8
 #EXTINF:-1 tvg-id="CorreaRadiovision.ar@SD" tvg-logo="https://i.imgur.com/bNCGzjf.jpeg" group-title="South America" tvg-country="AR",Correa Radiovision (720p)
 https://stream.arcast.net:4443/correadigital/canal12/playlist.m3u8
-#EXTINF:-1 tvg-id="CorrientesTV.ar@SD" tvg-logo="https://i.imgur.com/7PBkvRp.png" group-title="South America" tvg-country="AR",Corrientes TV (352p)
-https://617c5175c970b.streamlock.net:4444/13max2/live13maxtv2026/playlist.m3u8
 #EXTINF:-1 tvg-id="MisionesCuatro.ar@SD" tvg-logo="https://i.imgur.com/HXRpRlK.png" group-title="South America" tvg-country="AR",Misiones Cuatro
 https://iptv.ixfo.com.ar:30443/live-HD/MISIONES4/playlist.m3u8
 #EXTINF:-1 tvg-id="NeoTV.ar@SD" tvg-logo="https://i.imgur.com/Xtu85tb.png" group-title="South America" tvg-country="AR",Neo TV (Argentina)
@@ -205,8 +203,8 @@ https://srv3.zcast.com.br/gentv/gentv/playlist.m3u8
 https://proxystream.iteltv.com.ar/output/iteltv/playlist.m3u8
 #EXTINF:-1 tvg-id="KpopMix.ar@SD" tvg-logo="https://tvomix.com/Logos/Kpopmix.png" group-title="International" tvg-name="Kpop Mix" tvg-country="AR" tvg-language="Spanish;English" x-tier="community" x-status="verified" x-quality="720p",Kpop Mix (720p)
 https://cloud.tvomix.com/KPOPMIX/index.m3u8
-#EXTINF:-1 tvg-name="Net TV" tvg-logo="https://i.imgur.com/EWmshtx.png" tvg-id="NETTV.ar" tvg-chno="27.2" tvg-country="AR" group-title="International",Net TV
-https://unlimited1-us.dps.live/nettv/nettv.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="NETTV.ar@SD" tvg-logo="https://i.imgur.com/IhJ0BjF.png" group-title="International" tvg-country="AR",NET TV (1080p)
+http://45.226.205.96:48000/play/a09p/index.m3u8
 #EXTINF:-1 tvg-name="+Perfil" tvg-logo="https://i.imgur.com/3wZdPwN.png" tvg-id="MasPerfil.ar" tvg-chno="25.6" tvg-country="AR" group-title="International",+Perfil
 https://unlimited1-us.dps.live/perfiltv/perfiltv.smil/perfiltv/livestream2/chunks.m3u8
 #EXTINF:-1 tvg-id="PowerHD.ar@SD" tvg-logo="https://i.imgur.com/15gMDG0.png" group-title="International" tvg-name="PowerHD" tvg-country="AR" tvg-language="English;Spanish" x-tier="community" x-status="verified" x-quality="720p",PowerHD (720p)
@@ -233,7 +231,9 @@ https://nd106.republicaservers.com/hls/c8094/index.m3u8
 https://cloud.tvomix.com/URBANMIX/index.m3u8
 #EXTINF:-1 tvg-id="VillaManteroTV.ar@SD" tvg-logo="https://i.imgur.com/mmEenTm.png" group-title="International" tvg-name="Villa Mantero TV" tvg-country="AR" tvg-language="Spanish" x-tier="community" x-status="verified" x-quality="sd",Villa Mantero TV
 https://micanal.ovh/livestreams/515.AUTOOAAZ721F.m3u8
-#EXTINF:-1 tvg-id="NETTV.ar" tvg-name="NET TV" tvg-country="AR" tvg-language="Spanish" tvg-logo="https://i.imgur.com/EWmshtx.png" group-title="International Backups" x-tier="community" x-status="verified" x-quality="1080p",Net TV (Backup 1)
+#EXTINF:-1 tvg-name="Net TV" tvg-logo="https://i.imgur.com/IhJ0BjF.png" tvg-id="NETTV.ar@SD" tvg-chno="27.2" tvg-country="AR" group-title="International Backups",NET TV (Backup 1)
+https://unlimited1-us.dps.live/nettv/nettv.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="NETTV.ar@SD" tvg-name="NET TV" tvg-country="AR" tvg-language="Spanish" tvg-logo="https://i.imgur.com/IhJ0BjF.png" group-title="International Backups" x-tier="community" x-status="verified" x-quality="1080p",NET TV (Backup 2)
 https://unlimited6-cl.dps.live/nettv/nettv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Space.ar@Panregional" tvg-name="Space" tvg-country="AR" tvg-language="Spanish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/SpaceLogo.svg/960px-SpaceLogo.svg.png" group-title="International Backups" x-tier="community" x-status="verified" x-quality="720p",Space (Backup 1)
 https://cdnbarinas.tvzamora.com/space/index.m3u8

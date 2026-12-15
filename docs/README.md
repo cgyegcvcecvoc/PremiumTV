@@ -8,7 +8,7 @@ server, no build step — published with GitHub Pages.
 
 ## What the page does
 
-- **Download the apps.** The latest complete Stable release (currently **1.1.39** — the clickable side player on every client: one click on the docked picture grows the web player, both apps carry the tokenised light theme, and the scrape pipeline publishes again, on Android TV, macOS, Linux and web). Every asset (Android APK, macOS .dmg/.pkg for Intel and Apple Silicon, Linux AppImage/.deb/tarball), file sizes, SHA-256 checksums and install help — all linking at the GitHub release assets. The build is promoted only after its APK and all four Mac installers are published, so the page never replaces working downloads with empty links. Retired preview builds are never listed.
+- **Download the apps.** The latest complete Stable release (currently **1.1.39** — scrape recovery on every client: a fresh verified scrape counts as its own evidence, the relay descriptor matches the 4,240 published feeds, and the docked Android side player has no dead focus stop, on Android TV, macOS, Linux and web). Every asset (Android APK, macOS .dmg/.pkg for Intel and Apple Silicon, Linux AppImage/.deb/tarball), file sizes, SHA-256 checksums and install help — all linking at the GitHub release assets. The build is promoted only after its APK and all four Mac installers are published, so the page never replaces working downloads with empty links. Retired preview builds are never listed.
 - **The best working M3U for your country.** The page detects the visitor's
   country in their browser (ipwho.is / ipapi.co / country.is — nothing is sent
   to us), preselects it, and offers the country's confirmed-working playlist:
@@ -28,7 +28,7 @@ server, no build step — published with GitHub Pages.
 
 ## Current stable: 1.1.39
 
-1.1.39 makes the side player clickable and the pipeline honest. On the web, clicking the docked picture now grows the player the way Android and macOS already did, and the connection overlay no longer swallows the tap; both apps gain the light theme from the shared tokens, with the dark palette unchanged; a refused scrape run commits its diagnostics, so the 36-hour publish gate reopens instead of wedging for ever, and the schedule guard counts a 14-hour-late slot as the gap it is. Everything from 1.1.38 is included — Steadier shelves, the folded categories and NFL RedZone's return. Full notes: [`release-notes-1.1.39.md`](../release-notes-1.1.39.md).
+1.1.39 restores automated publishing. A fresh, fully checked scrape now counts as its own evidence instead of being compared only against a five-day-old run, so publishing recovers on the next verified run; the relay descriptor and README match the 4,240 feeds published in the live USA playlist; and the Android docked side player no longer leaves D-pad focus on a control-less root. Everything from 1.1.38 is included — steadier shelves, folded one-channel categories, and the holiday look through 6 January. Full notes: [`release-notes-1.1.39.md`](../release-notes-1.1.39.md).
 
 It installs in place over every earlier build: Android `101390000` is above
 every released versionCode, and the Mac DMG replaces the old copy. Builds from
@@ -57,7 +57,7 @@ download links were removed; any old link goes to
 [`blocked/`](blocked/index.html), which now points at the current stable release
 and explains how to replace the preview without uninstalling on Android. **The `1.1.0` and `1.1.1` names are ordinary stable releases** — the deleted preview
 shared those names, and the project promoted them back, so a device on either is
-on a supported build and simply updates to 1.1.38 in-app. The Netlify Drop hub
+on a supported build and simply updates to 1.1.39 in-app. The Netlify Drop hub
 under `hub/` uses the same complete-release gate and never renders a preview
 card. Rebuild and re-upload its export to refresh an existing Netlify
 deployment.

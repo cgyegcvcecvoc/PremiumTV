@@ -410,6 +410,10 @@
     <display-name>TV Keszthely (360p)</display-name>
     <icon src="https://i.imgur.com/2LE8xSW.png" />
   </channel>
+  <channel id="TVPanon.rs@SD">
+    <display-name>TV Panon (648p)</display-name>
+    <icon src="https://i.imgur.com/9ZKA4Gx.png" />
+  </channel>
   <channel id="TV2.hu@SD">
     <display-name>like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Europe" tvg-country="HU",TV2 (Hungary)</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/TV2_2008.svg/960px-TV2_2008.svg.png" />
@@ -826,12 +830,6 @@
   <programme start="20261217111500 +0000" stop="20261217140000 +0000" channel="Arena4.hu@SD">
     <title>Football - Carling Cup</title>
   </programme>
-  <programme start="20261215055500 +0000" stop="20261215062000 +0000" channel="DunaWorld.hu">
-    <title>Élő egyház</title>
-  </programme>
-  <programme start="20261215062000 +0000" stop="20261215062500 +0000" channel="DunaWorld.hu">
-    <title>Teletorna</title>
-  </programme>
   <programme start="20261215062500 +0000" stop="20261215071000 +0000" channel="DunaWorld.hu">
     <title>Családi kör</title>
   </programme>
@@ -1213,6 +1211,18 @@
   <programme start="20261217120000 +0000" stop="20261217122500 +0000" channel="DunaWorld.hu">
     <title>Híradó</title>
   </programme>
+  <programme start="20261217122500 +0000" stop="20261217123000 +0000" channel="DunaWorld.hu">
+    <title>Telesport</title>
+  </programme>
+  <programme start="20261217123000 +0000" stop="20261217123100 +0000" channel="DunaWorld.hu">
+    <title>Időjárás-jelentés</title>
+  </programme>
+  <programme start="20261217123100 +0000" stop="20261217123500 +0000" channel="DunaWorld.hu">
+    <title>Agenda plusz</title>
+  </programme>
+  <programme start="20261217123500 +0000" stop="20261217131000 +0000" channel="DunaWorld.hu">
+    <title>Kvartett</title>
+  </programme>
   <programme start="20261215060000 +0000" stop="20261215073000 +0000" channel="Eurosport1.fr@Hungary">
     <title>Saut à ski : Coupe du monde à Titisee-Neustadt</title>
   </programme>
@@ -1346,13 +1356,6 @@
   <programme start="20261217104500 +0000" stop="20261217130000 +0000" channel="Eurosport1.fr@Hungary">
     <title>Ski alpin : Coupe du monde à Val Gardena</title>
     <new />
-  </programme>
-  <programme start="20261215060000 +0000" stop="20261215062000 +0000" channel="M4Sport.hu@SD">
-    <title>Ez történt a kézilabda Eb-n</title>
-    <date>20261215</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
   </programme>
   <programme start="20261215062000 +0000" stop="20261215075000 +0000" channel="M4Sport.hu@SD">
     <title>Női kézilabda Európa-bajnokság</title>
@@ -1575,6 +1578,9 @@
   <programme start="20261217120000 +0000" stop="20261217122500 +0000" channel="M4Sport.hu@SD">
     <title>Sporthíradó</title>
   </programme>
+  <programme start="20261217122500 +0000" stop="20261217140000 +0000" channel="M4Sport.hu@SD">
+    <title>Handball - European Women's Championship</title>
+  </programme>
   <programme start="20261215060000 +0000" stop="20261215073000 +0000" channel="Match4.hu@SD">
     <title>⋗ Labdarúgás: Premier League Week-end összefoglaló</title>
     <desc>15. forduló</desc>
@@ -1710,9 +1716,6 @@
     <audio>
       <stereo>stereo</stereo>
     </audio>
-  </programme>
-  <programme start="20261215060000 +0000" stop="20261215063000 +0000" channel="FoodNetwork.hu@SD">
-    <title>Győzd le Bobby Flayt!</title>
   </programme>
   <programme start="20261215063000 +0000" stop="20261215070000 +0000" channel="FoodNetwork.hu@SD">
     <title>Győzd le Bobby Flayt!</title>
@@ -1918,6 +1921,9 @@
   <programme start="20261217120000 +0000" stop="20261217123000 +0000" channel="FoodNetwork.hu@SD">
     <title>A vadnyugati nő</title>
   </programme>
+  <programme start="20261217123000 +0000" stop="20261217130000 +0000" channel="FoodNetwork.hu@SD">
+    <title>A vadnyugati nő</title>
+  </programme>
   <programme start="20261215055500 +0000" stop="20261215065000 +0000" channel="SpektrumHome.hu">
     <title>Álomház</title>
   </programme>
@@ -2091,6 +2097,12 @@
   </programme>
   <programme start="20261217110000 +0000" stop="20261217121000 +0000" channel="SpektrumHome.hu">
     <title>A kertész kertje</title>
+  </programme>
+  <programme start="20261217121000 +0000" stop="20261217124000 +0000" channel="SpektrumHome.hu">
+    <title>Élet, érzés, Kalaznó</title>
+  </programme>
+  <programme start="20261217124000 +0000" stop="20261217131000 +0000" channel="SpektrumHome.hu">
+    <title>Élet, érzés, Kalaznó</title>
   </programme>
   <programme start="20261215060000 +0000" stop="20261215070000 +0000" channel="TLC.hu@SD">
     <title>Három hónap múlva esküvő - boldogan éltek, amíg...</title>
@@ -2406,12 +2418,6 @@
   </programme>
   <programme start="20261217120000 +0000" stop="20261217130000 +0000" channel="TravelChannel.hu@SD">
     <title>Rejtélyek a várkastélyban</title>
-  </programme>
-  <programme start="20261215060000 +0000" stop="20261215061500 +0000" channel="Nicktoons.hu@SD">
-    <title>The Patrick Star Show / A nagy baba</title>
-  </programme>
-  <programme start="20261215061500 +0000" stop="20261215063500 +0000" channel="Nicktoons.hu@SD">
-    <title>The Patrick Star Show</title>
   </programme>
   <programme start="20261215063500 +0000" stop="20261215070000 +0000" channel="Nicktoons.hu@SD">
     <title>SpongyaBob Kockanadrág</title>
@@ -2859,6 +2865,12 @@
   </programme>
   <programme start="20261217115000 +0000" stop="20261217121000 +0000" channel="Nicktoons.hu@SD">
     <title>SpongyaBob Kockanadrág</title>
+  </programme>
+  <programme start="20261217121000 +0000" stop="20261217123500 +0000" channel="Nicktoons.hu@SD">
+    <title>The Patrick Star Show</title>
+  </programme>
+  <programme start="20261217123500 +0000" stop="20261217125500 +0000" channel="Nicktoons.hu@SD">
+    <title>A Madagaszkár pingvinjei / A szerelem bolonddá tesz</title>
   </programme>
   <programme start="20261215053000 +0000" stop="20261215065500 +0000" channel="ATV.hu">
     <title>Start</title>
@@ -3656,6 +3668,9 @@
   <programme start="20261217113000 +0000" stop="20261217123000 +0000" channel="Galaxy4.hu">
     <title>A zöld íjász</title>
   </programme>
+  <programme start="20261217123000 +0000" stop="20261217133500 +0000" channel="Galaxy4.hu">
+    <title>A szupercsapat</title>
+  </programme>
   <programme start="20261214230000 +0000" stop="20261215080000 +0000" channel="GyongyosiTV.hu">
     <title>Képújság</title>
   </programme>
@@ -3940,9 +3955,6 @@
   </programme>
   <programme start="20261217104300 +0000" stop="20261217165500 +0000" channel="GyongyosiTV.hu">
     <title>Képújság</title>
-  </programme>
-  <programme start="20261215053500 +0000" stop="20261215063500 +0000" channel="M1.hu">
-    <title>Magyar válogatott</title>
   </programme>
   <programme start="20261215063500 +0000" stop="20261215070500 +0000" channel="M1.hu">
     <title>Magyarország tájegységei</title>
@@ -4289,6 +4301,9 @@
   <programme start="20261217115500 +0000" stop="20261217121000 +0000" channel="M1.hu">
     <title>Világ-mesék</title>
   </programme>
+  <programme start="20261217121000 +0000" stop="20261217132500 +0000" channel="M1.hu">
+    <title>Telepódium</title>
+  </programme>
   <programme start="20261215050000 +0000" stop="20261215082500 +0000" channel="RTLKlub.hu">
     <title>Reggeli</title>
   </programme>
@@ -4459,6 +4474,9 @@
   </programme>
   <programme start="20261217120000 +0000" stop="20261217123500 +0000" channel="RTLKlub.hu">
     <title>RTL Híradó 1 órakor</title>
+  </programme>
+  <programme start="20261217123500 +0000" stop="20261217135000 +0000" channel="RTLKlub.hu">
+    <title>Murdoch nyomozó rejtélyei</title>
   </programme>
   <programme start="20261215060000 +0000" stop="20261215065500 +0000" channel="Spektrum.hu">
     <title>Beépített főnök - Kanada</title>
@@ -4658,6 +4676,9 @@
   <programme start="20261217113000 +0000" stop="20261217123000 +0000" channel="Spektrum.hu">
     <title>Opálvadászok</title>
   </programme>
+  <programme start="20261217123000 +0000" stop="20261217132500 +0000" channel="Spektrum.hu">
+    <title>Háborús gyárak</title>
+  </programme>
   <programme start="20261215054500 +0000" stop="20261215074500 +0000" channel="Sport1.hu">
     <title>Kézilabda: K&amp;H Liga, férfiak</title>
   </programme>
@@ -4744,6 +4765,9 @@
   </programme>
   <programme start="20261217103000 +0000" stop="20261217123000 +0000" channel="Sport1.hu">
     <title>Labdarúgás - Spanyol Kupa</title>
+  </programme>
+  <programme start="20261217123000 +0000" stop="20261217163000 +0000" channel="Sport1.hu">
+    <title>Darts: PDC Világbajnokság / 13. nap</title>
   </programme>
   <programme start="20261215050000 +0000" stop="20261215080000 +0000" channel="Sport2.hu">
     <title>Ökölvívás</title>
@@ -4841,8 +4865,8 @@
   <programme start="20261217120000 +0000" stop="20261217121500 +0000" channel="Sport2.hu">
     <title>Mai helyzet</title>
   </programme>
-  <programme start="20261215052500 +0000" stop="20261215062000 +0000" channel="Story4.hu">
-    <title>Rex Kanadában</title>
+  <programme start="20261217121500 +0000" stop="20261217124500 +0000" channel="Sport2.hu">
+    <title>Bajnokok Ligája magazin</title>
   </programme>
   <programme start="20261215062000 +0000" stop="20261215071500 +0000" channel="Story4.hu">
     <title>Született detektívek</title>
@@ -5372,6 +5396,9 @@
   <programme start="20261217113000 +0000" stop="20261217123000 +0000" channel="TV2.hu">
     <title>Walker, a texasi kopó</title>
   </programme>
+  <programme start="20261217123000 +0000" stop="20261217133500 +0000" channel="TV2.hu">
+    <title>Walker, a texasi kopó</title>
+  </programme>
   <programme start="20261215055000 +0000" stop="20261215065500 +0000" channel="TV2Sef.hu@SD">
     <title>Teleshop</title>
   </programme>
@@ -5594,6 +5621,9 @@
   <programme start="20261217114000 +0000" stop="20261217124000 +0000" channel="TV2Sef.hu@SD">
     <title>Jamie és Jimmy konyhai csatái</title>
   </programme>
+  <programme start="20261217124000 +0000" stop="20261217145000 +0000" channel="TV2Sef.hu@SD">
+    <title>Séfek séfe</title>
+  </programme>
   <programme start="20261215054000 +0000" stop="20261215072500 +0000" channel="TV4.hu">
     <title>Bor, hó, szerelem</title>
   </programme>
@@ -5743,9 +5773,6 @@
   </programme>
   <programme start="20261217115000 +0000" stop="20261217130000 +0000" channel="TV4.hu">
     <title>Halál a paradicsomban</title>
-  </programme>
-  <programme start="20261215055500 +0000" stop="20261215062000 +0000" channel="Viasat6.hu@SD">
-    <title>Férjek gyöngye</title>
   </programme>
   <programme start="20261215062000 +0000" stop="20261215064500 +0000" channel="Viasat6.hu@SD">
     <title>Férjek gyöngye</title>
@@ -5936,9 +5963,6 @@
   <programme start="20261217115000 +0000" stop="20261217125500 +0000" channel="Viasat6.hu@SD">
     <title>Kapóra</title>
   </programme>
-  <programme start="20261215053500 +0000" stop="20261215063000 +0000" channel="ViasatExplore.hu">
-    <title>Az utolsó kapitányok</title>
-  </programme>
   <programme start="20261215063000 +0000" stop="20261215073000 +0000" channel="ViasatExplore.hu">
     <title>Hatalmas mérnöki hibák</title>
   </programme>
@@ -6106,6 +6130,9 @@
   </programme>
   <programme start="20261217111500 +0000" stop="20261217121000 +0000" channel="ViasatExplore.hu">
     <title>Ausztrál rákvadászok</title>
+  </programme>
+  <programme start="20261217121000 +0000" stop="20261217131000 +0000" channel="ViasatExplore.hu">
+    <title>Rozsdavölgyi felújítók</title>
   </programme>
   <programme start="20261215060000 +0000" stop="20261215064500 +0000" channel="Viasat2.hu@SD">
     <title>Hope Klinika</title>
@@ -6767,8 +6794,8 @@
   <programme start="20261217111500 +0000" stop="20261217122000 +0000" channel="RTLGold.hu@SD">
     <title>Anikó Show</title>
   </programme>
-  <programme start="20261215040000 +0000" stop="20261215062000 +0000" channel="RTL.hu@SD">
-    <title>Emma</title>
+  <programme start="20261217122000 +0000" stop="20261217132000 +0000" channel="RTLGold.hu@SD">
+    <title>Segítség, bajban vagyok!</title>
   </programme>
   <programme start="20261215062000 +0000" stop="20261215080000 +0000" channel="RTL.hu@SD">
     <title>Heves jeges</title>
@@ -6844,9 +6871,6 @@
   </programme>
   <programme start="20261217115500 +0000" stop="20261217142500 +0000" channel="RTL.hu@SD">
     <title>A Sárkány - Bruce Lee élete</title>
-  </programme>
-  <programme start="20261215052500 +0000" stop="20261215062500 +0000" channel="SuperTV2.hu@SD">
-    <title>Magánnyomozók</title>
   </programme>
   <programme start="20261215062500 +0000" stop="20261215073500 +0000" channel="SuperTV2.hu@SD">
     <title>Magánnyomozók</title>
@@ -7259,8 +7283,8 @@
   <programme start="20261217120000 +0000" stop="20261217123000 +0000" channel="Zenebutik.hu@SD">
     <title>Minden napra Dáridó</title>
   </programme>
-  <programme start="20261215055000 +0000" stop="20261215064000 +0000" channel="AnimalPlanet.hu@SD">
-    <title>A bronxi állatkert</title>
+  <programme start="20261217123000 +0000" stop="20261217133000 +0000" channel="Zenebutik.hu@SD">
+    <title>Szenes 100 - Andreával</title>
   </programme>
   <programme start="20261215064000 +0000" stop="20261215073000 +0000" channel="AnimalPlanet.hu@SD">
     <title>Farmmentők</title>
@@ -8138,9 +8162,6 @@
   <programme start="20261217120000 +0000" stop="20261217130000 +0000" channel="NationalGeographicWild.hu@SD">
     <title>A szibériai tigrisek titkos királysága</title>
   </programme>
-  <programme start="20261215060000 +0000" stop="20261215063000 +0000" channel="OzoneTV.hu@SD">
-    <title>Garázs</title>
-  </programme>
   <programme start="20261215063000 +0000" stop="20261215070000 +0000" channel="OzoneTV.hu@SD">
     <title>Garázs</title>
   </programme>
@@ -8408,8 +8429,8 @@
   <programme start="20261217120000 +0000" stop="20261217123000 +0000" channel="OzoneTV.hu@SD">
     <title>Raktárvadászok</title>
   </programme>
-  <programme start="20261215051000 +0000" stop="20261215061500 +0000" channel="ViasatHistory.hu">
-    <title>Bibliakutatók</title>
+  <programme start="20261217123000 +0000" stop="20261217130000 +0000" channel="OzoneTV.hu@SD">
+    <title>RaktárvadászokÍgy porlik a terrakotta</title>
   </programme>
   <programme start="20261215061500 +0000" stop="20261215070500 +0000" channel="ViasatHistory.hu">
     <title>Hitler és bűntársai</title>
@@ -8560,9 +8581,6 @@
   </programme>
   <programme start="20261217115500 +0000" stop="20261217130500 +0000" channel="ViasatHistory.hu">
     <title>Stuart Mária titkos levelei</title>
-  </programme>
-  <programme start="20261215054500 +0000" stop="20261215064000 +0000" channel="FEM3.hu@SD">
-    <title>Négy esküvő</title>
   </programme>
   <programme start="20261215064000 +0000" stop="20261215071000 +0000" channel="FEM3.hu@SD">
     <title>Mondj igent a ruhára: Atlanta</title>
@@ -8816,6 +8834,9 @@
   <programme start="20261217113000 +0000" stop="20261217123000 +0000" channel="FEM3.hu@SD">
     <title>Szuperdada</title>
   </programme>
+  <programme start="20261217123000 +0000" stop="20261217133000 +0000" channel="FEM3.hu@SD">
+    <title>A Yorkshire-i aukciósház</title>
+  </programme>
   <programme start="20261215060500 +0000" stop="20261215071000 +0000" channel="IzauraTV.hu@SD">
     <title>Megtévesztve</title>
   </programme>
@@ -8977,9 +8998,6 @@
   </programme>
   <programme start="20261217115000 +0000" stop="20261217125000 +0000" channel="IzauraTV.hu@SD">
     <title>Végtelen szerelem</title>
-  </programme>
-  <programme start="20261215053500 +0000" stop="20261215063500 +0000" channel="JockyTV.hu@SD">
-    <title>Dallas</title>
   </programme>
   <programme start="20261215063500 +0000" stop="20261215073500 +0000" channel="JockyTV.hu@SD">
     <title>Dallas</title>
@@ -9280,9 +9298,6 @@
   </programme>
   <programme start="20261217120000 +0000" stop="20261217125500 +0000" channel="LifeTV.hu@SD">
     <title>Vacsorakirály</title>
-  </programme>
-  <programme start="20261215060000 +0000" stop="20261215063000 +0000" channel="TV2Comedy.hu@SD">
-    <title>Modern család</title>
   </programme>
   <programme start="20261215063000 +0000" stop="20261215065500 +0000" channel="TV2Comedy.hu@SD">
     <title>Georgie és Mandy első házassága</title>
@@ -9614,8 +9629,8 @@
   <programme start="20261217115000 +0000" stop="20261217122000 +0000" channel="TV2Comedy.hu@SD">
     <title>Egyről a kettőre</title>
   </programme>
-  <programme start="20261215054500 +0000" stop="20261215062000 +0000" channel="AMC.hu">
-    <title>Close Up</title>
+  <programme start="20261217122000 +0000" stop="20261217125000 +0000" channel="TV2Comedy.hu@SD">
+    <title>Két pasi - meg egy kicsi</title>
   </programme>
   <programme start="20261215062000 +0000" stop="20261215082000 +0000" channel="AMC.hu">
     <title>Karate tigris - Nincs irgalom</title>
@@ -10476,6 +10491,9 @@
   <programme start="20261217110300 +0000" stop="20261217122800 +0000" channel="DanceTelevision.nl@SD">
     <title>Hernan Cattaneo b2b Nick Warren: Loveland Festival 2023 Amsterdam (Netherlands)</title>
   </programme>
+  <programme start="20261217122800 +0000" stop="20261217142300 +0000" channel="DanceTelevision.nl@SD">
+    <title>Tenishia: Chasing Sunsets - Castello Zamittello - Mgarr, Malta</title>
+  </programme>
   <programme start="20261215060000 +0000" stop="20261215070000 +0000" channel="MuzsikaTV.hu@SD">
     <title>Hungarian PopTop Klip Mix</title>
   </programme>
@@ -10808,9 +10826,6 @@
   </programme>
   <programme start="20261217120000 +0000" stop="20261217130000 +0000" channel="SlagerTV.hu@SD">
     <title>Magyar Sláger</title>
-  </programme>
-  <programme start="20261215055500 +0000" stop="20261215062500 +0000" channel="DisneyChannel.hu@SD">
-    <title>Vasember és szupercsapata</title>
   </programme>
   <programme start="20261215062500 +0000" stop="20261215065500 +0000" channel="DisneyChannel.hu@SD">
     <title>Vasember és szupercsapata</title>
@@ -11271,14 +11286,14 @@
   <programme start="20261217115000 +0000" stop="20261217122000 +0000" channel="DisneyChannel.hu@SD">
     <title>Marvel: Póki és csodálatos barátai</title>
   </programme>
-  <programme start="20261215060400 +0000" stop="20261215061300 +0000" channel="JimJam.hu@SD">
-    <title>Kipper</title>
+  <programme start="20261217122000 +0000" stop="20261217122500 +0000" channel="DisneyChannel.hu@SD">
+    <title>Bluey</title>
   </programme>
-  <programme start="20261215061300 +0000" stop="20261215062200 +0000" channel="JimJam.hu@SD">
-    <title>Woozle és Pip</title>
+  <programme start="20261217122500 +0000" stop="20261217123500 +0000" channel="DisneyChannel.hu@SD">
+    <title>Bluey</title>
   </programme>
-  <programme start="20261215062200 +0000" stop="20261215063700 +0000" channel="JimJam.hu@SD">
-    <title>Juhúk</title>
+  <programme start="20261217123500 +0000" stop="20261217125000 +0000" channel="DisneyChannel.hu@SD">
+    <title>Bluey</title>
   </programme>
   <programme start="20261215063700 +0000" stop="20261215070400 +0000" channel="JimJam.hu@SD">
     <title>A kicsi Clifford</title>
@@ -12129,14 +12144,17 @@
   <programme start="20261217120400 +0000" stop="20261217121100 +0000" channel="JimJam.hu@SD">
     <title>Bing</title>
   </programme>
-  <programme start="20261215060000 +0000" stop="20261215061000 +0000" channel="Minimax.hu@SD">
-    <title>ALVINNN!!! és a mókusok</title>
+  <programme start="20261217121100 +0000" stop="20261217121900 +0000" channel="JimJam.hu@SD">
+    <title>Bing</title>
   </programme>
-  <programme start="20261215061000 +0000" stop="20261215063000 +0000" channel="Minimax.hu@SD">
-    <title>ALVINNN!!! és a mókusok</title>
+  <programme start="20261217121900 +0000" stop="20261217122600 +0000" channel="JimJam.hu@SD">
+    <title>Bing</title>
   </programme>
-  <programme start="20261215063000 +0000" stop="20261215064000 +0000" channel="Minimax.hu@SD">
-    <title>A Garfield-show</title>
+  <programme start="20261217122600 +0000" stop="20261217123800 +0000" channel="JimJam.hu@SD">
+    <title>Bing</title>
+  </programme>
+  <programme start="20261217123800 +0000" stop="20261217124300 +0000" channel="JimJam.hu@SD">
+    <title>Bogyó és Babóca</title>
   </programme>
   <programme start="20261215064000 +0000" stop="20261215070000 +0000" channel="Minimax.hu@SD">
     <title>A Garfield-show</title>
@@ -12629,12 +12647,6 @@
   </programme>
   <programme start="20261217120000 +0000" stop="20261217133000 +0000" channel="Minimax.hu@SD">
     <title>Barbie: Videojáték kaland</title>
-  </programme>
-  <programme start="20261215054500 +0000" stop="20261215061000 +0000" channel="NickJr.hu@SD">
-    <title>Rubble és a brigád</title>
-  </programme>
-  <programme start="20261215061000 +0000" stop="20261215063000 +0000" channel="NickJr.hu@SD">
-    <title>Rubble és a brigád</title>
   </programme>
   <programme start="20261215063000 +0000" stop="20261215065500 +0000" channel="NickJr.hu@SD">
     <title>Mancs Őrjárat</title>
@@ -13146,8 +13158,11 @@
   <programme start="20261217115000 +0000" stop="20261217121500 +0000" channel="NickJr.hu@SD">
     <title>Mancs Őrjárat</title>
   </programme>
-  <programme start="20261215055500 +0000" stop="20261215062000 +0000" channel="Nickelodeon.hu@SD">
-    <title>A Lármás család / Apás nap</title>
+  <programme start="20261217121500 +0000" stop="20261217124000 +0000" channel="NickJr.hu@SD">
+    <title>Barbapapa és családja</title>
+  </programme>
+  <programme start="20261217124000 +0000" stop="20261217130000 +0000" channel="NickJr.hu@SD">
+    <title>Barbapapa és családja</title>
   </programme>
   <programme start="20261215062000 +0000" stop="20261215064500 +0000" channel="Nickelodeon.hu@SD">
     <title>A Lármás család</title>
@@ -13575,14 +13590,11 @@
   <programme start="20261217115500 +0000" stop="20261217122000 +0000" channel="Nickelodeon.hu@SD">
     <title>A Lármás család / Gyűlölethajó</title>
   </programme>
-  <programme start="20261215060500 +0000" stop="20261215061500 +0000" channel="TV2Kids.hu@SD">
-    <title>Tatty és Misifu</title>
+  <programme start="20261217122000 +0000" stop="20261217124000 +0000" channel="Nickelodeon.hu@SD">
+    <title>A Lármás család / A kis hókotrók</title>
   </programme>
-  <programme start="20261215061500 +0000" stop="20261215062000 +0000" channel="TV2Kids.hu@SD">
-    <title>Tatty és Misifu</title>
-  </programme>
-  <programme start="20261215062000 +0000" stop="20261215063000 +0000" channel="TV2Kids.hu@SD">
-    <title>Dínó tanya</title>
+  <programme start="20261217124000 +0000" stop="20261217130500 +0000" channel="Nickelodeon.hu@SD">
+    <title>A Lármás család</title>
   </programme>
   <programme start="20261215063000 +0000" stop="20261215065500 +0000" channel="TV2Kids.hu@SD">
     <title>Mancs Őrjárat</title>
@@ -14136,8 +14148,11 @@
   <programme start="20261217120000 +0000" stop="20261217121000 +0000" channel="TV2Kids.hu@SD">
     <title>Tatty és Misifu</title>
   </programme>
-  <programme start="20261215060000 +0000" stop="20261215064000 +0000" channel="ApostolTV.hu@SD">
-    <title>Rózsafüzér</title>
+  <programme start="20261217121000 +0000" stop="20261217123500 +0000" channel="TV2Kids.hu@SD">
+    <title>Tom és Jerry gyerekshow</title>
+  </programme>
+  <programme start="20261217123500 +0000" stop="20261217125000 +0000" channel="TV2Kids.hu@SD">
+    <title>Hupikék törpikék / Szuflé vagy szufla?</title>
   </programme>
   <programme start="20261215064000 +0000" stop="20261215070000 +0000" channel="ApostolTV.hu@SD">
     <title>Reggeli dicséret</title>
@@ -14327,9 +14342,6 @@
   </programme>
   <programme start="20261217120500 +0000" stop="20261217130000 +0000" channel="ApostolTV.hu@SD">
     <title>Szentségimádás</title>
-  </programme>
-  <programme start="20261215060000 +0000" stop="20261215063000 +0000" channel="HirTV.hu@SD">
-    <title>Híradó (Hír TV)</title>
   </programme>
   <programme start="20261215063000 +0000" stop="20261215080000 +0000" channel="HirTV.hu@SD">
     <title>Napindító</title>
@@ -14723,6 +14735,9 @@
   </programme>
   <programme start="20261217113000 +0000" stop="20261217123000 +0000" channel="History.hu@SD">
     <title>Feltárt rejtélyek Danny Trejóval</title>
+  </programme>
+  <programme start="20261217123000 +0000" stop="20261217132000 +0000" channel="History.hu@SD">
+    <title>Ősi idegenek</title>
   </programme>
   <programme start="20261215053000 +0000" stop="20261215071000 +0000" channel="M5.hu@SD">
     <title>Férfihűség</title>

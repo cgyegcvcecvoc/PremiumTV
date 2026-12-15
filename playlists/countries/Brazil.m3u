@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Brazil.xml"
-# Brazil working channels (192) - updated 2026-12-15 11:59 UTC (2026-12-15 06:59 AM EST) - manual re-scrape (run-scrape.txt)
+# Brazil working channels (194) - updated 2026-12-15 12:30 UTC (2026-12-15 07:30 AM EST) - manual run
 #EXTINF:-1 tvg-id="Band.Sports.br" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/brazil/band-sports-br.png" group-title="Sports" tvg-status="stable" tvg-country="BR",BAND Sports
 http://131.196.103.111:8089/BANDSPORTS/index.m3u8
 #EXTINF:-1 tvg-id="ESPN3.br@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png" group-title="Sports" tvg-country="BR",ESPN 3 HD (720p)
@@ -12,6 +12,12 @@ https://streaming.sattvgo.com.br/ESPN4_HD/playlist.m3u8
 https://streaming.sattvgo.com.br/ESPN_HD/playlist.m3u8
 #EXTINF:-1 tvg-id="RSSports2.sports" tvg-name="RS Sports 2" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/rs-sports-2.png" tvg-chno="542" channel-id="RSSports2.sports" tvg-country="BR" tvg-language="por" group-title="Sports",RS Sports 2
 https://video07.logicahost.com.br/rssports02/rssports02/playlist.m3u8
+#EXTINF:-1 tvg-id="ESPN4.br@SD" tvg-name="ESPN 4" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png" channel-id="custom.espn4latinamerica" tvg-country="INT" tvg-language="spa" group-title="Sports Backups",ESPN 4 (Backup 1)
+http://181.78.49.113:9999/play/a07e/index.m3u8
+#EXTINF:-1 tvg-id="ESPN4.br@SD" tvg-name="ESPN 4" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png" tvg-chno="465" channel-id="custom.espn4latinamerica" tvg-country="INT" tvg-language="spa" group-title="Sports Backups",ESPN 4 (Backup 2)
+http://45.167.1.136:8000/play/a02l
+#EXTINF:-1 tvg-id="ESPN4.br@SD" tvg-name="ESPN 4" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png" channel-id="custom.espn4latinamerica" tvg-country="INT" tvg-language="spa" group-title="Sports Backups",ESPN 4 (Backup 3)
+https://s2.bufaloweb.com/bufalo6/index.m3u8
 #EXTINF:-1 tvg-id="1001Noites.br@SD" tvg-logo="https://i.imgur.com/dWA9y2J.png" group-title="Lifestyle" tvg-country="BR",1001 Noites (480p)
 https://cpbr.appflux.com.br:2000/hls/1001noites/1001noites.m3u8
 #EXTINF:-1 group-title="Lifestyle" tvg-id="AgroBrasilTV.br" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/AgroBrasilTV.br.png" tvg-country="BR",AgroBrasil TV
@@ -248,8 +254,6 @@ http://45.185.15.154:9080/stream/28/index.m3u8
 #EXTINF:-1 tvg-id="TelecineTouch.br@SD" tvg-logo="https://i.imgur.com/Nky0hRo.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Movies" tvg-name="Telecine Touch" channel-id="custom.telecinetouch" tvg-country="BR" tvg-language="por" tvg-chno="772",Telecine Touch
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://45.185.15.154:9080/stream/29/index.m3u8
-#EXTINF:-1 channel-id="42f8b22cbf239c576a05fe9a2f2a8233" tvg-id="CINDIETV.br@HD" tvg-chno="5095" tvg-name="Cindie TV" tvg-logo="https://a.jsrdn.com/hls/23208/cindie-tv/logo_20250225_222520_68.png" group-title="Movies Backups",CINDIE TV (Backup 1)
-https://jmp2.uk/rok-42f8b22cbf239c576a05fe9a2f2a8233.m3u8
 #EXTINF:-1 tvg-id="TelecineAction.br@SD" tvg-name="Telecine Action" tvg-logo="https://i.imgur.com/BHYWG0h.png" channel-id="custom.telecineaction" tvg-country="BR" tvg-language="por" tvg-chno="768" group-title="Movies Backups",Telecine Action (Backup 1)
 http://46.151.196.223:14326/
 #EXTINF:-1 tvg-id="ChromaTV.br@SD" tvg-logo="https://i.imgur.com/SnaIMgj.png" group-title="Entertainment" tvg-name="Chroma TV" tvg-country="BR" tvg-language="Portuguese" x-tier="community" x-status="verified" x-quality="sd",Chroma TV (480p)

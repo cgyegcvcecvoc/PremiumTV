@@ -1,9 +1,8 @@
-# PremiumTV 1.1.39 — Clickable side player
+# PremiumTV 1.1.39 — Scrape recovery
 
 Android `1.1.39` / versionCode `101390000` · macOS `1.1.39`.
 
-- Clicking the docked picture grows the web player; the connection overlay no longer eats the tap.
-- Light theme: the theme toggle switches both apps to the tokenised light palette.
-- A refused scrape run commits its diagnostics, so the 36-hour publish gate can reopen.
-- Schedule guard bounds coverage to 90 minutes: a 14-hour-late slot is a gap, not coverage.
-- Electron re-pinned to 43.x keeps Monterey; Playwright 1.66 and jsdom 31.2 merged green.
+- A fresh verified scrape now counts as its own evidence, so publishing recovers from a stale history.
+- The relay descriptor and README now match the published playlist at 4,240 feeds.
+- On Android, the docked side player has no dead focus stop: its picture and controls take the D-pad.
+- Release surfaces, download site and app update notice now point at 1.1.39.

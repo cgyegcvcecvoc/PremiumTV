@@ -252,6 +252,13 @@ class SourcesFileTest(unittest.TestCase):
                                 "--sources", str(Path(temp) / "none.json"), "apply"])
         self.assertEqual(code, 0)
 
+    def test_the_scrape_commit_stages_sources_json_after_demotion(self):
+        workflow = (REPO / ".github" / "workflows" / "scrape.yml").read_text(encoding="utf-8")
+        self.assertIn("source_verification.py --sources sources.json apply", workflow)
+        commit = workflow[workflow.index("name: Commit playlists and run diagnostics"):]
+        add_line = next(line for line in commit.splitlines() if line.strip().startswith("git add "))
+        self.assertIn("sources.json", add_line.split())
+
 
 class CommandLineTest(unittest.TestCase):
     def setUp(self):
