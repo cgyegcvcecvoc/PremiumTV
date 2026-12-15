@@ -2197,7 +2197,7 @@ window.SITE_DATA = {
   "unique_channels": 15523,
   "backup_feeds": 4313,
   "channels_with_backups": 2246,
-  "categories": 107,
+  "categories": 104,
   "countries": 179,
   "qualities": {
    "4k": 5,
@@ -2441,7 +2441,7 @@ window.SITE_DATA = {
    {
     "name": "International",
     "channels": 3130,
-    "backups": 374,
+    "backups": 375,
     "samples": [
      "Суспільне Суми Ⓢ",
      "Суспільне Хмельницький Ⓢ",
@@ -2455,7 +2455,7 @@ window.SITE_DATA = {
    },
    {
     "name": "News",
-    "channels": 1146,
+    "channels": 1147,
     "backups": 426,
     "samples": [
      "CNN",
@@ -2561,7 +2561,7 @@ window.SITE_DATA = {
    {
     "name": "Europe",
     "channels": 416,
-    "backups": 6,
+    "backups": 7,
     "samples": [
      "ЕГЭ ТВ",
      "Красная линия",
@@ -3371,7 +3371,7 @@ window.SITE_DATA = {
    {
     "name": "Int. Asia",
     "channels": 5,
-    "backups": 1,
+    "backups": 0,
     "samples": [
      "New Delhi TV 24x7 India EN",
      "Oman TV AR",
@@ -3381,6 +3381,19 @@ window.SITE_DATA = {
     ],
     "file": "categories/All/Int_Asia.m3u",
     "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/Int_Asia.m3u"
+   },
+   {
+    "name": "Season's Greetings",
+    "channels": 4,
+    "backups": 0,
+    "samples": [
+     "Crackling Fireplace",
+     "Festive Fireplace",
+     "Places & Spaces",
+     "Pluto TV Mistletoe"
+    ],
+    "file": "categories/All/Season_s_Greetings.m3u",
+    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/Season_s_Greetings.m3u"
    },
    {
     "name": "Westerns",
@@ -3399,7 +3412,7 @@ window.SITE_DATA = {
    {
     "name": "C. de Madrid",
     "channels": 4,
-    "backups": 1,
+    "backups": 0,
     "samples": [
      "Canal 33 Madrid",
      "Distrito TV",
@@ -3447,19 +3460,6 @@ window.SITE_DATA = {
     ],
     "file": "categories/All/L_N_Crime_Drama.m3u",
     "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/L_N_Crime_Drama.m3u"
-   },
-   {
-    "name": "Season's Greetings",
-    "channels": 4,
-    "backups": 1,
-    "samples": [
-     "Crackling Fireplace",
-     "Festive Fireplace",
-     "Places & Spaces",
-     "Pluto TV Mistletoe"
-    ],
-    "file": "categories/All/Season_s_Greetings.m3u",
-    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/Season_s_Greetings.m3u"
    },
    {
     "name": "Tv Celebrities",
@@ -3747,38 +3747,8 @@ window.SITE_DATA = {
     "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/PremiumTV.m3u"
    },
    {
-    "name": "Informativos",
-    "channels": 1,
-    "backups": 0,
-    "samples": [
-     "24h"
-    ],
-    "file": "",
-    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/PremiumTV.m3u"
-   },
-   {
-    "name": "Test Test Test",
-    "channels": 1,
-    "backups": 0,
-    "samples": [
-     "P+ VLL"
-    ],
-    "file": "",
-    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/PremiumTV.m3u"
-   },
-   {
-    "name": "Testing",
-    "channels": 1,
-    "backups": 0,
-    "samples": [
-     "Closed Caption Test 3"
-    ],
-    "file": "",
-    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/PremiumTV.m3u"
-   },
-   {
     "name": "Other",
-    "channels": 454,
+    "channels": 456,
     "backups": 69,
     "samples": [
      "西藏卫视",
@@ -3798,12 +3768,15 @@ window.SITE_DATA = {
    "id": "2026-12-15",
    "date": "2026-12-15",
    "title": "Version 1.1.39: Scrape recovery",
-   "body_md": "- **A fresh successful scrape can open the staleness gate.** The gate compared only *other* runs in `playlists/run-history.jsonl`, so after the last good run (2026-12-10T15:25Z) fell outside the 36-hour window, even a perfect run would still be refused; because the workflow also skipped the commit that records diagnostics while blocked, the history could never gain the entry the gate needed. `scripts/staleness_gate.py` now counts this run's own history entry when it is a covering status, exit code 0 and a completed check, while a failed or unchecked current entry still never counts and the 36-hour limit is unchanged. `tests/test_staleness_gate.py` replaces the old self-exclusion test with the recovery case and pins failed, unchecked, stale and older-fallback cases.\n- **The relay descriptor matches the live playlist again.** The 2026-12-14 deep check removed five dead links from `playlists/live/USA.m3u`, leaving 4,240 unique URLs while `relay/relay.json` and `relay/README.md` still said 4,245; both tests in `tests/test_relay_descriptor.py` went red before the scraper could start. The descriptor and README counts were regenerated (4,240 feeds, 774 plain HTTP), and `scripts/sync_relay_descriptor.py` now runs in both the scrape and deep-check workflows before tests and after playlist changes, with the relay files added to their commits, so the descriptor cannot drift again.\n- **Android's docked side player no longer has a dead D-pad stop.** 1.1.30 made the player's root `Surface` focusable so the full-screen player could own remote keys, but it stayed focusable in the dock as well — with no focus ring and no OK action, so D-pad focus could land on it and OK did nothing. The root is now focusable only when `expanded`, leaving the dock's picture and its buttons directly reachable. The Kotlin build and emulator gate were not available in this sandbox; the release build and smoke gate verify the change.\n- **Release plumbing.** VERSION 1.1.38 → 1.1.39 (`versionCode 101390000`); release notes under the short-notes rule, and `PUBLISHED_VERSION`, `SITE_VERSION`, the README, download site, blocked-build page, Hub, macOS README and update notice moved with it; the notice's `update-below-newest` rule now covers through 1.1.38.",
+   "body_md": "- **A fresh successful scrape can open the staleness gate.** The gate compared only *other* runs in `playlists/run-history.jsonl`, so after the last good run (2026-12-10T15:25Z) fell outside the 36-hour window, even a perfect run would still be refused; because the workflow also skipped the commit that records diagnostics while blocked, the history could never gain the entry the gate needed. `scripts/staleness_gate.py` now counts this run's own history entry when it is a covering status, exit code 0 and a completed check, while a failed or unchecked current entry still never counts and the 36-hour limit is unchanged. `tests/test_staleness_gate.py` replaces the old self-exclusion test with the recovery case and pins failed, unchecked, stale and older-fallback cases.\n- **The relay descriptor matches the live playlist again.** The 2026-12-14 deep check removed five dead links from `playlists/live/USA.m3u`, leaving 4,240 unique URLs while `relay/relay.json` and `relay/README.md` still said 4,245; both tests in `tests/test_relay_descriptor.py` went red before the scraper could start. The descriptor and README counts were regenerated (4,240 feeds, 774 plain HTTP), and `scripts/sync_relay_descriptor.py` now runs in both the scrape and deep-check workflows before tests and after playlist changes, with the relay files added to their commits, so the descriptor cannot drift again.\n- **Android's docked side player no longer has a dead D-pad stop.** 1.1.30 made the player's root `Surface` focusable so the full-screen player could own remote keys, but it stayed focusable in the dock as well — with no focus ring and no OK action, so D-pad focus could land on it and OK did nothing. The root is now focusable only when `expanded`, leaving the dock's picture and its buttons directly reachable. The Kotlin build and emulator gate were not available in this sandbox; the release build and smoke gate verify the change.\n- **Release plumbing.** VERSION 1.1.38 → 1.1.39 (`versionCode 101390000`); release notes under the short-notes rule, and `PUBLISHED_VERSION`, `SITE_VERSION`, the README, download site, blocked-build page, Hub, macOS README and update notice moved with it; the notice's `update-below-newest` rule now covers through 1.1.38.\n- **The web docked player answers its picture click.** Clicking the picture of the side player did nothing on the web: the connection overlay covered the stage without `pointer-events: none`, so the tap died on an informational spinner, and behind it no stage click handler had ever existed (Android taps through `tvClickable`, macOS through its own listener — verified end to end in a Chromium harness). `#player-loading` now lets clicks through and one click on the docked picture calls `expandPlayer()`, guarded to the mini state so the controls, transport and the interactive gesture/error overlays keep their own clicks. `web/test/browser/side-player.spec.cjs` pins the contract on both input modes: the overlay passes the click, the picture grows the dock, a channel card still changes the channel while the dock holds it, Enter on a card switches, and the switch survives a resize.\n- **A refused run still records itself, and the commit push survives the build-log bots.** The gate's own recovery entry (above) is the primary path; the workflow also keeps a second commit step so a run that is refused for another reason still lands STATUS/report/run-history with the seven publish paths excluded — the next cycle then has a fresh entry to compare. Both commit steps retry with `git pull --rebase --autostash -X theirs` and a merge fallback, the loop `android-build.yml` already proved: the build-log bots push to the branch mid-run, and a plain rebase loop lost all three attempts in run 49530761168. `http_error_detail()` makes a refused run's notification print the response body instead of crashing on Python 3.11's `HTTPError.read()`.\n- **Schedule guard wording follows the code.** `docs/SCHEDULE-GUARD-2026-12-10.md` now counts the four scrape.yml steps; `December10RegressionTest` keeps reproducing the +14h 09m slot shape, coverage stays bounded to 90 minutes, and dropped slots count as covered only through an explicit guard catch-up.",
    "bullets": [
     "**A fresh successful scrape can open the staleness gate.** The gate compared only *other* runs in `playlists/run-history.jsonl`, so after the last good run (2026-12-10T15:25Z) fell outside the 36-hour window, even a perfect run would still be refused; because the workflow also skipped the commit that records diagnostics while blocked, the history could never gain the entry the gate needed. `scripts/staleness_gate.py` now counts this run's own history entry when it is a covering status, exit code 0 and a completed check, while a failed or unchecked current entry still never counts and the 36-hour limit is unchanged. `tests/test_staleness_gate.py` replaces the old self-exclusion test with the recovery case and pins failed, unchecked, stale and older-fallback cases.",
     "**The relay descriptor matches the live playlist again.** The 2026-12-14 deep check removed five dead links from `playlists/live/USA.m3u`, leaving 4,240 unique URLs while `relay/relay.json` and `relay/README.md` still said 4,245; both tests in `tests/test_relay_descriptor.py` went red before the scraper could start. The descriptor and README counts were regenerated (4,240 feeds, 774 plain HTTP), and `scripts/sync_relay_descriptor.py` now runs in both the scrape and deep-check workflows before tests and after playlist changes, with the relay files added to their commits, so the descriptor cannot drift again.",
     "**Android's docked side player no longer has a dead D-pad stop.** 1.1.30 made the player's root `Surface` focusable so the full-screen player could own remote keys, but it stayed focusable in the dock as well — with no focus ring and no OK action, so D-pad focus could land on it and OK did nothing. The root is now focusable only when `expanded`, leaving the dock's picture and its buttons directly reachable. The Kotlin build and emulator gate were not available in this sandbox; the release build and smoke gate verify the change.",
-    "**Release plumbing.** VERSION 1.1.38 → 1.1.39 (`versionCode 101390000`); release notes under the short-notes rule, and `PUBLISHED_VERSION`, `SITE_VERSION`, the README, download site, blocked-build page, Hub, macOS README and update notice moved with it; the notice's `update-below-newest` rule now covers through 1.1.38."
+    "**Release plumbing.** VERSION 1.1.38 → 1.1.39 (`versionCode 101390000`); release notes under the short-notes rule, and `PUBLISHED_VERSION`, `SITE_VERSION`, the README, download site, blocked-build page, Hub, macOS README and update notice moved with it; the notice's `update-below-newest` rule now covers through 1.1.38.",
+    "**The web docked player answers its picture click.** Clicking the picture of the side player did nothing on the web: the connection overlay covered the stage without `pointer-events: none`, so the tap died on an informational spinner, and behind it no stage click handler had ever existed (Android taps through `tvClickable`, macOS through its own listener — verified end to end in a Chromium harness). `#player-loading` now lets clicks through and one click on the docked picture calls `expandPlayer()`, guarded to the mini state so the controls, transport and the interactive gesture/error overlays keep their own clicks. `web/test/browser/side-player.spec.cjs` pins the contract on both input modes: the overlay passes the click, the picture grows the dock, a channel card still changes the channel while the dock holds it, Enter on a card switches, and the switch survives a resize.",
+    "**A refused run still records itself, and the commit push survives the build-log bots.** The gate's own recovery entry (above) is the primary path; the workflow also keeps a second commit step so a run that is refused for another reason still lands STATUS/report/run-history with the seven publish paths excluded — the next cycle then has a fresh entry to compare. Both commit steps retry with `git pull --rebase --autostash -X theirs` and a merge fallback, the loop `android-build.yml` already proved: the build-log bots push to the branch mid-run, and a plain rebase loop lost all three attempts in run 49530761168. `http_error_detail()` makes a refused run's notification print the response body instead of crashing on Python 3.11's `HTTPError.read()`.",
+    "**Schedule guard wording follows the code.** `docs/SCHEDULE-GUARD-2026-12-10.md` now counts the four scrape.yml steps; `December10RegressionTest` keeps reproducing the +14h 09m slot shape, coverage stays bounded to 90 minutes, and dropped slots count as covered only through an explicit guard catch-up."
    ]
   },
   {

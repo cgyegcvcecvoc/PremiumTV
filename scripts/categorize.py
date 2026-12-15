@@ -1282,6 +1282,9 @@ SINGLETON_FOLDS: dict[str, str] = {
     "int. asia": "International",
     "true crime": "Documentary",
     "season's greetings": "Season's Greetings",
+    # 24h filed itself under the Spanish "news bulletins" label after the
+    # 2026-12-15 07:42 EST publish; the shelf it belongs on has 1,100+.
+    "informativos": "News",
     "backup": OTHER,
 }
 
