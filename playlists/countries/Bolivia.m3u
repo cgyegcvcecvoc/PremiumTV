@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Bolivia.xml"
-# Bolivia working channels (80) - updated 2026-12-10 15:26 UTC (2026-12-10 10:26 AM EST) - 8:17 PM recheck
+# Bolivia working channels (75) - updated 2026-12-15 11:59 UTC (2026-12-15 06:59 AM EST) - manual re-scrape (run-scrape.txt)
 #EXTINF:-1 tvg-id="DTPlay.bo@SD" tvg-logo="https://i.imgur.com/2nVIjho.png" group-title="Sports" tvg-name="DT Play" tvg-country="BO" tvg-language="Spanish",DT Play (720p)
 https://stmv1.deportetotal.com.bo/demo/demo/playlist.m3u8
 #EXTINF:-1 tvg-id="EntelGolPlus.bo@SD" tvg-logo="https://www.entel.bo/activos/assets/images/icons/icoENTGOL.png" group-title="Sports" tvg-country="BO",Entel Gol+ (1080p)
@@ -10,6 +10,8 @@ https://master.tucableip.com/ftvhd/index.m3u8
 http://186.33.57.100:8000/play/a27r/index.m3u8
 #EXTINF:-1 tvg-id="CEACOMTV.bo@SD" tvg-logo="https://i.imgur.com/hutdRfk.png" group-title="Lifestyle" tvg-country="BO",CEACOM TV (1080p) [Not 24/7]
 https://eu1.servers10.com:8081/ceacom/index.m3u8
+#EXTINF:-1 tvg-id="TVOFF.bo@SD" tvg-logo="https://i.imgur.com/vBe1GgI.png" group-title="Lifestyle" tvg-name="TV OFF" tvg-country="BO" tvg-language="Spanish" x-tier="community" x-status="verified" x-quality="1080p",TV OFF (1080p)
+https://edge.enhdtv.com/tvoff/index.m3u8
 #EXTINF:-1 tvg-id="ATB.bo@LaPaz" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4c/Logo_de_ATB_Bolivia_desde_2026..png" group-title="South America" tvg-country="BO",ATB (1080p)
 http://186.33.57.100:8000/play/a2sm/index.m3u8
 #EXTINF:-1 tvg-id="ATBLaPaz.bo@SD" tvg-country="BO" group-title="South America",ATB La Paz
@@ -34,6 +36,8 @@ https://tv2.bitstreaming.net:3235/multi_live/play.m3u8
 https://edge.enhdtv.com/faptv/index.m3u8
 #EXTINF:-1 tvg-id="Gigavision.bo@LaPaz" tvg-logo="https://i.imgur.com/fE3BkcT.png" group-title="South America" tvg-country="BO",Gigavision La Paz (1080p)
 http://190.181.61.93:8000/play/a00i/index.m3u8
+#EXTINF:-1 tvg-id="LaExitosaTVRiberalta.bo@SD" tvg-logo="https://i.imgur.com/LnF0zWB.png" group-title="South America" tvg-country="BO",La Exitosa TV Riberalta (720p)
+https://ares.disfrutaenlared.com:1936/exitosa/exitosa/playlist.m3u8
 #EXTINF:-1 tvg-id="PlusTLT.bo@SD" tvg-logo="https://plustlt.tv/wp-content/uploads/2026/07/cropped-PLUSTLT_LOGO-2.png" group-title="South America" tvg-country="BO",Plus TLT (720p)
 http://190.181.61.93:8000/play/a007/index.m3u8
 #EXTINF:-1 tvg-id="RedCCTV.bo@SD" tvg-logo="https://i.imgur.com/YC5FRmq.png" group-title="South America" tvg-country="BO",Red CCTV (480p)
@@ -74,6 +78,8 @@ http://190.181.61.93:8000/play/a00g/index.m3u8
 https://edge.enhdtv.com/aynitv/index.m3u8
 #EXTINF:-1 tvg-id="CadenaA.bo@SD" tvg-name="Cadena A (La Paz)" tvg-country="BO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/BxQPPAA.png" group-title="International" x-tier="community" x-status="verified" x-quality="720p",Cadena A (La Paz)
 https://5fe2654d6127d.streamlock.net/cadenaa/videocadenaa/playlist.m3u8
+#EXTINF:-1 tvg-id="ConectatelTV.bo@SD" tvg-logo="https://i.imgur.com/eLf026p.jpeg" group-title="International" tvg-name="Conectatel TV" tvg-country="BO" tvg-language="Spanish" x-tier="community" x-status="verified" x-quality="1080p",Conectatel TV (720p)
+https://edge.enhdtv.com/conectatel/index.m3u8
 #EXTINF:-1 tvg-id="CTV.bo@SD" tvg-name="CTV" tvg-country="BO" tvg-language="Spanish" group-title="International",CTV
 https://streaming.ctvbolivia.com/app/ctv/ts:master.m3u8
 #EXTINF:-1 tvg-id="DeltaTV.bo@SD" tvg-logo="https://i.imgur.com/FcciYMD.png" group-title="International" tvg-country="BO",Delta TV
@@ -98,12 +104,8 @@ https://2-fss-2.streamhoster.com/pl_120/200226-1449024-1/playlist.m3u8
 https://rtp.noxun.net/hls/stream.m3u8
 #EXTINF:-1 tvg-id="SABCOVision.bo@SD" tvg-logo="https://i.imgur.com/1psliIs.jpeg" group-title="International" tvg-name="SABCO Vision" tvg-country="BO" tvg-language="Spanish" x-tier="community" x-status="verified" x-quality="sd",SABCO Vision (720p)
 https://59d39900ebfb8.streamlock.net/rytqrolive/rytqrolive/playlist.m3u8
-#EXTINF:-1 tvg-id="SigloXXITV.bo@SD" tvg-logo="https://i.imgur.com/d1N2WzD.png" group-title="International" tvg-name="Siglo XXI TV" tvg-country="BO" tvg-language="Spanish" x-tier="community" x-status="verified" x-quality="720p",Siglo XXI TV (720p)
-https://edge.enhdtv.com/sigloxxi/index.m3u8
-#EXTINF:-1 tvg-id="SPCCanal15.bo@SD" tvg-logo="https://i.imgur.com/8GzjELt.jpeg" group-title="International" tvg-name="SPC Canal 15" tvg-country="BO" tvg-language="Spanish" x-tier="community" x-status="verified" x-quality="720p",SPC Canal 15 (1080p)
-https://183.giatvcdn.com/giatv/giatv-1762252013SPC/1762252013SPC/playlist.m3u8
-#EXTINF:-1 tvg-id="TDTMultimedia.bo@SD" tvg-logo="https://i.imgur.com/JkCywl5.png" group-title="International" tvg-name="TDT Multimedia" tvg-country="BO" tvg-language="Spanish" x-tier="community" x-status="verified" x-quality="720p",TDT Multimedia (720p)
-https://video01.brascast.com/juan6318/juan6318/playlist.m3u8
+#EXTINF:-1 tvg-id="SucremantaTV.bo@SD" tvg-logo="https://i.imgur.com/noN0Yhe.png" group-title="International" tvg-name="Sucremanta TV" tvg-country="BO" tvg-language="Spanish" x-tier="community" x-status="verified" x-quality="720p",Sucremanta TV (1080p)
+https://183.giatvcdn.com/ssh101/ssh101/ok2026/playlist.m3u8
 #EXTINF:-1 tvg-id="TLEstrella.bo@SD" tvg-logo="" group-title="International" tvg-name="TL Estrella" tvg-country="BO" tvg-language="Spanish" x-tier="community" x-status="verified" x-quality="1080p",TL Estrella (1080p)
 https://edge.enhdtv.com/teleestrella/index.m3u8
 #EXTINF:-1 tvg-id="TVLatina.bo@SD" tvg-logo="https://i.imgur.com/V6wxEdh.png" group-title="International" tvg-country="BO",TV Latina (1080p)
@@ -128,10 +130,14 @@ https://streamlov.alsolnet.com/grupocentrobo/live/playlist.m3u8
 https://ares.disfrutaenlared.com:1936/clasica/clasica/playlist.m3u8
 #EXTINF:-1 tvg-id="RadioKollasuyo.bo@SD" tvg-logo="https://kollasuyobucket.s3.amazonaws.com/wp_files/2022/08/01/rk-white-500.png" group-title="Music" tvg-name="Radio Kollasuyo" tvg-country="BO" tvg-language="Spanish" x-tier="community" x-status="verified" x-quality="720p",Radio Kollasuyo (720p)
 https://azura2.bitstreaming.net/hls/kollasuyo3/live.m3u8
-#EXTINF:-1 tvg-id="RadioMegaTVAmazonia.bo@SD" tvg-logo="https://i.imgur.com/yzSNWZ3.png" group-title="Music" tvg-country="BO",Radio Mega TV Amazonia (720p)
-https://ares.disfrutaenlared.com:1936/megatv/megatv/playlist.m3u8
+#EXTINF:-1 tvg-id="RadioTVMega.bo@SD" tvg-logo="https://i.imgur.com/pwRhOHB.png" group-title="Music" tvg-country="BO",Radio TV Mega (720p)
+https://183.giatvcdn.com/ssh101/ssh101/radiotvmega26/playlist.m3u8
 #EXTINF:-1 tvg-id="RadioUniversitariaSanAndres.bo@SD" tvg-logo="https://tvu.umsa.bo/documents/780216/0/LogoRUSA+%283%29.jpg" group-title="Music" tvg-name="Radio Universitaria San Andres" tvg-country="BO" tvg-language="Spanish" x-tier="community" x-status="verified" x-quality="720p",Radio Universitaria San Andres (720p)
 https://edge.enhdtv.com/8054/index.m3u8
+#EXTINF:-1 tvg-id="BoliviaPuntoTV.bo@SD" tvg-logo="https://i.imgur.com/8sQw9Aj.png" group-title="Entertainment" tvg-country="BO",Bolivia Punto TV (1080p)
+https://183.giatvcdn.com/ssh101/ssh101/bolivia2027/chunks.m3u8
+#EXTINF:-1 tvg-id="MegaTVYacuiba.bo@SD" tvg-logo="https://i.imgur.com/wAw2XJJ.png" group-title="Entertainment" tvg-name="MegaTV Yacuiba" tvg-country="BO" tvg-language="Spanish" x-tier="community" x-status="verified" x-quality="720p",MegaTV Yacuiba (720p)
+https://edge.enhdtv.com/8220/index.m3u8
 #EXTINF:-1 tvg-id="ZuracaTV.bo@SD" tvg-logo="https://i.imgur.com/NsNytWD.jpeg" group-title="Business" tvg-country="BO",Zuraca TV (720p)
 https://tv3.bitstreaming.net:3680/live/zuracatvlive.m3u8
 #EXTINF:-1 tvg-id="UMSATVULP.bo@SD" tvg-logo="https://tvu.umsa.bo/documents/780216/12171558/logo+tvu+icon.png/4367e79e-4541-d340-0e82-3943b73e7b18?t=1747686917412" group-title="Culture" tvg-name="UMSA TVU LP" tvg-country="BO" tvg-language="Spanish" x-tier="community" x-status="verified" x-quality="720p",UMSA TVU LP (720p)
@@ -142,7 +148,5 @@ https://edge.enhdtv.com/8026/index.m3u8
 https://edge.enhdtv.com/8192/index.m3u8
 #EXTINF:-1 tvg-id="Unifranz.bo@HD" tvg-country="BO" group-title="Education Backups" tvg-logo="https://unifranz.edu.bo/wp-content/themes/unifranz-web/public/images/logos/logo-light-min.442cee.svg",Unifranz (Backup 1)
 https://live.enhdtv.com:8081/8192/index.m3u8
-#EXTINF:-1 tvg-id="MegaTVYacuiba.bo@SD" tvg-logo="https://i.imgur.com/wAw2XJJ.png" group-title="Entertainment" tvg-name="MegaTV Yacuiba" tvg-country="BO" tvg-language="Spanish" x-tier="community" x-status="verified" x-quality="720p",MegaTV Yacuiba (720p)
-https://edge.enhdtv.com/8220/index.m3u8
 #EXTINF:-1 tvg-id="VTVCanal17.bo@SD" tvg-logo="https://i.imgur.com/TUhFzql.png" group-title="Religious" tvg-country="BO",VTV Canal 17 (720p)
 http://190.181.61.93:8000/play/a00f/index.m3u8

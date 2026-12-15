@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Iran.xml"
-# Iran working channels (121) - updated 2026-12-10 15:26 UTC (2026-12-10 10:26 AM EST) - 8:17 PM recheck
+# Iran working channels (81) - updated 2026-12-15 11:59 UTC (2026-12-15 06:59 AM EST) - manual re-scrape (run-scrape.txt)
 #EXTINF:-1 tvg-id="premiumtv.iran.persiana_travel" tvg-logo="" group-title="Lifestyle" tvg-status="unstable" tvg-country="IR",Persiana Travel
 https://mardomhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="BravoFarsiTV.ir@SD" tvg-logo="https://i.ibb.co/yynxRTS/Bravo-Farsi.jpg" group-title="NBC" tvg-country="IR",Bravo Farsi TV (360p)
@@ -100,6 +100,8 @@ https://eplhls.wns.live/hls/stream.m3u8
 https://toonixhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="premiumtv.iran.iran_international" tvg-logo="" group-title="International" tvg-status="stable" tvg-country="IR",Iran International
 https://dev-live.livetvstream.co.uk/LS-63503-4/chunklist_b1196000.m3u8
+#EXTINF:-1 tvg-name="IRINN" tvg-logo="https://i.imgur.com/7HL4joq.png" tvg-id="IRINN.ir" tvg-chno="6" tvg-country="IR" group-title="International",IRINN
+http://185.9.2.18/chid_926/index.m3u8
 #EXTINF:-1 tvg-id="premiumtv.iran.net_tv" tvg-logo="" group-title="International" tvg-status="stable" tvg-country="IR",Net TV
 https://nethls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="NewFlix.ir@SD" tvg-logo="" group-title="International" tvg-status="unstable" tvg-country="IR",Newflix
@@ -116,16 +118,6 @@ https://voa-ingest.akamaized.net/hls/live/2033876/tvmc07/playlist_0360.m3u8
 https://zedhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="DatisTV.ir@SD" tvg-logo="" group-title="International Backups" tvg-country="IR",Datis TV (Backup 1)
 https://ronhls.wns.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="AfraFilm.ir@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/afra-film-b18a7be433.png" group-title="Movies" tvg-status="stable" tvg-name="Afra Film" tvg-country="IR" tvg-language="Persian" x-tier="community" x-status="verified" x-quality="720p" tvg-chno="628" channel-id="custom.afra-film-ir-movie",Afra Film
-https://afrafhls.wns.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="CafeFilm.ir@SD" tvg-logo="" group-title="Movies" tvg-name="Cafe Film" tvg-country="IR" tvg-language="Persian" x-tier="community" x-status="verified" x-quality="720p",Cafe Film
-https://cafefhls.wns.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="ClassicTV.ir@SD" tvg-logo="" group-title="Movies" tvg-status="stable" tvg-name="Classic TV" tvg-country="IR" tvg-language="Persian" x-tier="community" x-status="verified" x-quality="720p",Classic TV
-https://clshls.wns.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="GoldStar.ir@SD" tvg-logo="" group-title="Movies" tvg-name="Gold Star" tvg-country="IR" tvg-language="Persian" x-tier="community" x-status="verified" x-quality="720p",Gold Star
-https://moviethls.wns.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="MetaFilmTV.ir@SD" tvg-logo="" group-title="Movies" tvg-status="unstable" tvg-name="Meta Film TV" tvg-country="IR" tvg-language="Persian",Meta Film
-https://metafilmhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="AlWilayah.ir@SD" tvg-logo="https://i.imgur.com/OI1HQv5.png" group-title="Religious" tvg-name="Al Wilayah" tvg-country="IR" tvg-language="Arabic" x-tier="community" x-status="verified" x-quality="720p",Al Wilayah (720p)
 https://nl.livekadeh.com/hls2/alwilayah_tv.m3u8
 #EXTINF:-1 tvg-id="AssiratTV.ir@SD" tvg-logo="https://i.imgur.com/ps4Gtj0.png" group-title="Religious" tvg-name="Assirat TV" tvg-country="IR" tvg-language="Arabic" x-tier="community" x-status="verified" x-quality="1080p",Assirat TV (576p)
@@ -136,6 +128,18 @@ http://iran620.com:1935/live/IranJewishTv/playlist.m3u8
 https://uni6rtmp.tulix.tv/ucur1/Payvand/playlist.m3u8
 #EXTINF:-1 tvg-id="TBNNejatTV.ir@SD" tvg-logo="https://i.imgur.com/e4WffQA.png" group-title="Religious" tvg-name="TBN Nejat TV" tvg-country="IR" tvg-language="Persian" x-tier="community" x-status="verified" x-quality="sd",TBN Nejat TV
 https://hls.nejat.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="VelayatTV.ir@SD" tvg-logo="https://static.telewebion.com/channelsLogo/ae05de5b-9fe4-4012-900a-4d0763d6fafc/default" group-title="Religious" tvg-country="IR",Velayat TV (720p)
+https://ncdn.telewebion.ir/velayat/live/playlist.m3u8
+#EXTINF:-1 tvg-id="AfraFilm.ir@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/afra-film-b18a7be433.png" group-title="Movies" tvg-status="stable" tvg-name="Afra Film" tvg-country="IR" tvg-language="Persian" x-tier="community" x-status="verified" x-quality="720p" tvg-chno="614" channel-id="custom.afra-film-ir-movie",Afra Film
+https://afrafhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="CafeFilm.ir@SD" tvg-logo="" group-title="Movies" tvg-name="Cafe Film" tvg-country="IR" tvg-language="Persian" x-tier="community" x-status="verified" x-quality="720p",Cafe Film
+https://cafefhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="ClassicTV.ir@SD" tvg-logo="" group-title="Movies" tvg-status="stable" tvg-name="Classic TV" tvg-country="IR" tvg-language="Persian" x-tier="community" x-status="verified" x-quality="720p",Classic TV
+https://clshls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="GoldStar.ir@SD" tvg-logo="" group-title="Movies" tvg-name="Gold Star" tvg-country="IR" tvg-language="Persian" x-tier="community" x-status="verified" x-quality="720p",Gold Star
+https://moviethls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="MetaFilmTV.ir@SD" tvg-logo="" group-title="Movies" tvg-status="unstable" tvg-name="Meta Film TV" tvg-country="IR" tvg-language="Persian",Meta Film
+https://metafilmhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-name="Al-Alam News Network" tvg-logo="https://i.imgur.com/UbD0Ndr.png" tvg-id="AlalamNewsChannel.ir" tvg-chno="12" tvg-country="IR" group-title="News",Al-Alam News Network Ⓢ
 https://live2.alalam.ir/alalam.m3u8
 #EXTINF:-1 group-title="News" tvg-id="HispanTV.ir" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/HispanTV.ir.png" tvg-country="IR",HispanTV
@@ -145,15 +149,13 @@ https://live2.alalam.ir/alalam.m3u8
 https://cloud.odysee.live/content/df0a443c1e8e53babc41fede14548c9b5fd1a6d2/live.m3u8
 #EXTINF:-1 tvg-id="MihanTV.ir@SD" tvg-logo="https://i.imgur.com/XEMsM7w.png" group-title="News" tvg-name="Mihan TV" tvg-country="IR" tvg-language="Persian" x-tier="community" x-status="verified" x-quality="1080p",Mihan TV (1080p)
 https://iptv.mihantv.com/mihantv/playlist.m3u8
-#EXTINF:-1 tvg-id="PressTVFrench.ir@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Press_TV_logo.svg/960px-Press_TV_logo.svg.png" group-title="News" tvg-name="Press TV French" tvg-chno="14" tvg-country="IR",Press TV French (1080p)
-https://live4.presstv.ir/live/smil:presstvfr.smil/playlist.m3u8
-#EXTINF:-1 tvg-name="IRINN" tvg-logo="https://i.imgur.com/8tzsC9h.png" tvg-id="IRINN.ir@SD" tvg-chno="6" tvg-country="IR" group-title="News Backups",IRINN (Backup 1)
-http://185.9.2.18/chid_926/index.m3u8
-#EXTINF:-1 group-title="News Backups" tvg-id="PressTV.ir@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Press_TV_logo.svg/960px-Press_TV_logo.svg.png" tvg-country="IR",Press TV (Backup 1)
+#EXTINF:-1 group-title="News" tvg-id="PressTV.ir" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/PressTV.ir.png" tvg-country="IR",Press TV
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:161.0) Gecko/20100101 Firefox/161.0"
 #EXTVLCOPT:http-origin=https://www.presstv.co.uk
 #EXTVLCOPT:http-referrer=https://www.presstv.co.uk/
 https://live.presstv.co.uk/hls/presstv.m3u8
+#EXTINF:-1 tvg-id="PressTVFrench.ir@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Press_TV_logo.svg/960px-Press_TV_logo.svg.png" group-title="News" tvg-name="Press TV French" tvg-chno="14" tvg-country="IR",Press TV French (1080p)
+https://live4.presstv.ir/live/smil:presstvfr.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AVASeries.ir@SD" tvg-logo="https://i.imgur.com/8AfAfZE.png" group-title="Entertainment" tvg-status="stable" tvg-name="AVA Series" tvg-country="IR" tvg-language="Persian",AVA Series
 https://avaserieshls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="OXIRTV.ir@SD" tvg-logo="https://i.imgur.com/MGMhUDx.png" group-title="Entertainment" tvg-name="OXIR TV" tvg-country="IR" tvg-language="Persian",OXIR TV
