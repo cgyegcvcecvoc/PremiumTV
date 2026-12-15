@@ -74,7 +74,13 @@ GENERIC_GROUPS = {
     "general", "undefined", "tv", "other", "misc", "miscellaneous", "unknown",
     "channels", "all", "n/a", "none", "default", "various", "diversos", "diverse",
     "varios", "variados", "outros", "otros", "autres", "sonstiges", "buy me a coffee",
-    "donate", "support us", "",
+    "donate", "support us",
+    # Pluto publishes its CC test feed under "Testing" and a mislabeled stream
+    # under "Test Test Test"; neither says what the channel is, so both are
+    # dumping grounds like the rest of this set (1.1.39: each held a single
+    # channel in the 2026-12-15 publish).
+    "testing", "test test test",
+    "",
 }
 
 # A compound group such as "Culture Education" or "Documentary News" is folded
@@ -1264,6 +1270,18 @@ SINGLETON_FOLDS: dict[str, str] = {
     "c. foral de navarra": "Europe",
     "castilla y león": "Europe",
     "r. de murcia": "Europe",
+    # 1.1.39: the 2026-12-15 scrape re-shuffled these labels down to one
+    # member each. Madrid and Asia follow their community/international
+    # siblings above and below; True Crime follows "crime" and the Local Now
+    # True Crime entry onto Documentary. Season's Greetings maps to itself so
+    # its lone backup joins the holiday shelf instead of standing alone -
+    # for a backup group the fold prefers "<target> Backups" and then the
+    # target, and the self key is skipped as the group itself, which lands
+    # the channel on the parent shelf.
+    "c. de madrid": "Europe",
+    "int. asia": "International",
+    "true crime": "Documentary",
+    "season's greetings": "Season's Greetings",
     "backup": OTHER,
 }
 

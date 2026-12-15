@@ -2207,7 +2207,7 @@ window.SITE_DATA = {
   "unique_channels": 15400,
   "backup_feeds": 4311,
   "channels_with_backups": 2257,
-  "categories": 107,
+  "categories": 105,
   "countries": 180,
   "qualities": {
    "4k": 5,
@@ -2451,7 +2451,7 @@ window.SITE_DATA = {
    {
     "name": "International",
     "channels": 3065,
-    "backups": 372,
+    "backups": 373,
     "samples": [
      "Суспільне Суми Ⓢ",
      "Суспільне Хмельницький Ⓢ",
@@ -2571,7 +2571,7 @@ window.SITE_DATA = {
    {
     "name": "Europe",
     "channels": 415,
-    "backups": 6,
+    "backups": 7,
     "samples": [
      "ЕГЭ ТВ",
      "Красная линия",
@@ -3396,7 +3396,7 @@ window.SITE_DATA = {
    {
     "name": "Int. Asia",
     "channels": 5,
-    "backups": 1,
+    "backups": 0,
     "samples": [
      "New Delhi TV 24x7 India EN",
      "Oman TV AR",
@@ -3408,9 +3408,22 @@ window.SITE_DATA = {
     "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/Int_Asia.m3u"
    },
    {
+    "name": "Season's Greetings",
+    "channels": 4,
+    "backups": 0,
+    "samples": [
+     "Crackling Fireplace",
+     "Festive Fireplace",
+     "Places & Spaces",
+     "Pluto TV Mistletoe"
+    ],
+    "file": "categories/All/Season_s_Greetings.m3u",
+    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/Season_s_Greetings.m3u"
+   },
+   {
     "name": "C. de Madrid",
     "channels": 4,
-    "backups": 1,
+    "backups": 0,
     "samples": [
      "Canal 33 Madrid",
      "Distrito TV",
@@ -3458,19 +3471,6 @@ window.SITE_DATA = {
     ],
     "file": "categories/All/L_N_Crime_Drama.m3u",
     "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/L_N_Crime_Drama.m3u"
-   },
-   {
-    "name": "Season's Greetings",
-    "channels": 4,
-    "backups": 1,
-    "samples": [
-     "Crackling Fireplace",
-     "Festive Fireplace",
-     "Places & Spaces",
-     "Pluto TV Mistletoe"
-    ],
-    "file": "categories/All/Season_s_Greetings.m3u",
-    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/Season_s_Greetings.m3u"
    },
    {
     "name": "Tv Celebrities",
@@ -3772,28 +3772,8 @@ window.SITE_DATA = {
     "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/PremiumTV.m3u"
    },
    {
-    "name": "Test Test Test",
-    "channels": 1,
-    "backups": 0,
-    "samples": [
-     "P+ VLL"
-    ],
-    "file": "",
-    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/PremiumTV.m3u"
-   },
-   {
-    "name": "Testing",
-    "channels": 1,
-    "backups": 0,
-    "samples": [
-     "Closed Caption Test 3"
-    ],
-    "file": "",
-    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/PremiumTV.m3u"
-   },
-   {
     "name": "Other",
-    "channels": 447,
+    "channels": 449,
     "backups": 69,
     "samples": [
      "金川新闻综合",
