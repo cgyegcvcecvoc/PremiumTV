@@ -1,21 +1,27 @@
 # Live-event reliability audit
 
-- **Scrape snapshot:** 2026-12-15T13:09:23Z
-- **Scrape run:** `20261215T125951Z-3031` — health check completed
+- **Scrape snapshot:** 2026-12-15T13:40:56Z
+- **Scrape run:** `20261215T133158Z-3010` — health check completed
 - **Exact-URL evidence:** available
 - **Policy:** 3 confirmed, distinct feeds per fixture (two primaries + one dedicated backup), across at least 2 origin families
-- **Fixtures meeting policy:** 0/1
-- **Fixtures with a redundancy deficit:** 1
+- **Fixtures meeting policy:** 0/4
+- **Fixtures with a redundancy deficit:** 4
 
 > Duplicate URLs count once. Provider labels, origin families, and ingest source files are reported separately; a mirror of the same feed is never padded into another backup.
 
 | Fixture | Confirmed feeds | Primaries | Dedicated backup | Origins | Providers | Ingest sources | Result |
 |---|---:|---|---|---:|---|---|---|
-| Los Angeles Lakers vs. New Orleans Pelicans (NBA Basketball) | 1/1 | 1/2 | 0/1 | 1 | SPRTSPASS | doms9, doms9-events | **DEFICIT** |
+| Melbourne Renegades W vs. Sydney Sixers W (Cricket WBBL) | 1/1 | 1/2 | 0/1 | 1 | FAWA | doms9 | **DEFICIT** |
+| Damac vs. Al Raed (Soccer) | 1/1 | 1/2 | 0/1 | 1 | FAWA | doms9 | **DEFICIT** |
+| Ayutthaya Utd vs. Bangkapi (Thailand Thai League Cup) | 1/1 | 1/2 | 0/1 | 1 | FAWA | doms9 | **DEFICIT** |
+| Prachuap vs. Nakhon Phanom United (Thailand Thai League Cup) | 1/1 | 1/2 | 0/1 | 1 | FAWA | doms9 | **DEFICIT** |
 
 ## Deficits
 
-- **Los Angeles Lakers vs. New Orleans Pelicans** — needs 1 more confirmed primary feed(s); needs 1 more confirmed dedicated backup feed(s); needs 1 more independent origin family/families.
+- **Melbourne Renegades W vs. Sydney Sixers W** — needs 1 more confirmed primary feed(s); needs 1 more confirmed dedicated backup feed(s); needs 1 more independent origin family/families.
+- **Damac vs. Al Raed** — needs 1 more confirmed primary feed(s); needs 1 more confirmed dedicated backup feed(s); needs 1 more independent origin family/families.
+- **Ayutthaya Utd vs. Bangkapi** — needs 1 more confirmed primary feed(s); needs 1 more confirmed dedicated backup feed(s); needs 1 more independent origin family/families.
+- **Prachuap vs. Nakhon Phanom United** — needs 1 more confirmed primary feed(s); needs 1 more confirmed dedicated backup feed(s); needs 1 more independent origin family/families.
 
 ## Interpretation
 

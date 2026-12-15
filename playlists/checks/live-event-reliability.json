@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generated_utc": "2026-12-15T13:09:23Z",
+  "generated_utc": "2026-12-15T13:40:56Z",
   "playlist": "playlists/PremiumTV.m3u",
-  "scrape_run_id": "20261215T125951Z-3031",
+  "scrape_run_id": "20261215T133158Z-3010",
   "health_check_completed": true,
   "exact_url_evidence_available": true,
   "policy": {
@@ -13,17 +13,17 @@
     "minimum_origin_families": 2,
     "duplicate_urls_count_once": true
   },
-  "fixture_count": 1,
+  "fixture_count": 4,
   "compliant_count": 0,
-  "deficit_count": 1,
+  "deficit_count": 4,
   "fixtures": [
     {
-      "sport": "NBA Basketball",
-      "league": "NBA",
-      "home": "Los Angeles Lakers",
-      "away": "New Orleans Pelicans",
-      "title": "Los Angeles Lakers vs. New Orleans Pelicans",
-      "key": "nbabasketball|losangeleslakers|neworleanspelicans",
+      "sport": "Cricket WBBL",
+      "league": "Cricket WBBL",
+      "home": "Melbourne Renegades W",
+      "away": "Sydney Sixers W",
+      "title": "Melbourne Renegades W vs. Sydney Sixers W",
+      "key": "cricketwbbl|melbournerenegadesw|sydneysixersw",
       "feed_count": 1,
       "confirmed_feed_count": 1,
       "confirmed_primary_count": 1,
@@ -31,14 +31,13 @@
       "primary_ready": false,
       "backup_ready": false,
       "origin_families": [
-        "amazonaws.com"
+        "193.47.62.59"
       ],
       "providers": [
-        "SPRTSPASS"
+        "FAWA"
       ],
       "ingest_sources": [
-        "doms9",
-        "doms9-events"
+        "doms9"
       ],
       "policy_met": false,
       "deficits": [
@@ -48,14 +47,136 @@
       ],
       "feeds": [
         {
-          "fingerprint": "fe0ac9214930",
+          "fingerprint": "19d0a514b281",
           "role": "primary",
           "status": "reachable",
-          "provider": "SPRTSPASS",
-          "origin_family": "amazonaws.com",
+          "provider": "FAWA",
+          "origin_family": "193.47.62.59",
           "ingest_sources": [
-            "doms9",
-            "doms9-events"
+            "doms9"
+          ]
+        }
+      ]
+    },
+    {
+      "sport": "Soccer",
+      "league": "Saudi Division 1",
+      "home": "Damac",
+      "away": "Al Raed",
+      "title": "Damac vs. Al Raed",
+      "key": "soccer|alraed|damac",
+      "feed_count": 1,
+      "confirmed_feed_count": 1,
+      "confirmed_primary_count": 1,
+      "confirmed_backup_count": 0,
+      "primary_ready": false,
+      "backup_ready": false,
+      "origin_families": [
+        "193.47.62.59"
+      ],
+      "providers": [
+        "FAWA"
+      ],
+      "ingest_sources": [
+        "doms9"
+      ],
+      "policy_met": false,
+      "deficits": [
+        "needs 1 more confirmed primary feed(s)",
+        "needs 1 more confirmed dedicated backup feed(s)",
+        "needs 1 more independent origin family/families"
+      ],
+      "feeds": [
+        {
+          "fingerprint": "63a9d8af3e66",
+          "role": "primary",
+          "status": "reachable",
+          "provider": "FAWA",
+          "origin_family": "193.47.62.59",
+          "ingest_sources": [
+            "doms9"
+          ]
+        }
+      ]
+    },
+    {
+      "sport": "Thailand Thai League Cup",
+      "league": "Thailand Thai League Cup",
+      "home": "Ayutthaya Utd",
+      "away": "Bangkapi",
+      "title": "Ayutthaya Utd vs. Bangkapi",
+      "key": "thailandthaileaguecup|ayutthayautd|bangkapi",
+      "feed_count": 1,
+      "confirmed_feed_count": 1,
+      "confirmed_primary_count": 1,
+      "confirmed_backup_count": 0,
+      "primary_ready": false,
+      "backup_ready": false,
+      "origin_families": [
+        "193.47.62.59"
+      ],
+      "providers": [
+        "FAWA"
+      ],
+      "ingest_sources": [
+        "doms9"
+      ],
+      "policy_met": false,
+      "deficits": [
+        "needs 1 more confirmed primary feed(s)",
+        "needs 1 more confirmed dedicated backup feed(s)",
+        "needs 1 more independent origin family/families"
+      ],
+      "feeds": [
+        {
+          "fingerprint": "a686b9c6bc76",
+          "role": "primary",
+          "status": "reachable",
+          "provider": "FAWA",
+          "origin_family": "193.47.62.59",
+          "ingest_sources": [
+            "doms9"
+          ]
+        }
+      ]
+    },
+    {
+      "sport": "Thailand Thai League Cup",
+      "league": "Thailand Thai League Cup",
+      "home": "Prachuap",
+      "away": "Nakhon Phanom United",
+      "title": "Prachuap vs. Nakhon Phanom United",
+      "key": "thailandthaileaguecup|nakhonphanomunited|prachuap",
+      "feed_count": 1,
+      "confirmed_feed_count": 1,
+      "confirmed_primary_count": 1,
+      "confirmed_backup_count": 0,
+      "primary_ready": false,
+      "backup_ready": false,
+      "origin_families": [
+        "193.47.62.59"
+      ],
+      "providers": [
+        "FAWA"
+      ],
+      "ingest_sources": [
+        "doms9"
+      ],
+      "policy_met": false,
+      "deficits": [
+        "needs 1 more confirmed primary feed(s)",
+        "needs 1 more confirmed dedicated backup feed(s)",
+        "needs 1 more independent origin family/families"
+      ],
+      "feeds": [
+        {
+          "fingerprint": "3f71b41ffe58",
+          "role": "primary",
+          "status": "reachable",
+          "provider": "FAWA",
+          "origin_family": "193.47.62.59",
+          "ingest_sources": [
+            "doms9"
           ]
         }
       ]

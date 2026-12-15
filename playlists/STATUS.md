@@ -1,17 +1,18 @@
 # Scraper status
 
-- **Last run:** 2026-12-15 08:09 AM EST (2026-12-15 13:09 UTC)
-- **Run:** _manual re-scrape (run-scrape.txt)_ (`manual`; ID `20261215T125951Z-3031`)
+- **Last run:** 2026-12-15 08:40 AM EST (2026-12-15 13:40 UTC)
+- **Run:** _12:53 PM recheck_ (`recheck`; ID `20261215T133158Z-3010`)
+- **Scheduled for:** 2026-12-14T17:53:00Z — started late by +19h 39m
 - **Outcome:** **WARNING**
-- **Confirmed working:** 19448 / 28697 unique links
-- **Dead:** 3197  |  **Unverified:** 6052
-- **Retained (unverified, within grace):** 641 previously published links kept so their channels do not vanish after one unverifiable run
-- **Live-event pre-publish gate:** 1/23 entries working; dropped 403=0, 404/410=0, other=22; 15 fixture(s) refused
-- **Unique links found:** 28697 from 39249 source entries
-- **Changes vs. PremiumTV_all.m3u:** +473 added / -472 removed
+- **Confirmed working:** 19356 / 28570 unique links
+- **Dead:** 3090  |  **Unverified:** 6124
+- **Retained (unverified, within grace):** 1141 previously published links kept so their channels do not vanish after one unverifiable run
+- **Live-event pre-publish gate:** 5/7 entries working; dropped 403=0, 404/410=0, other=0; 0 fixture(s) refused
+- **Unique links found:** 28570 from 39119 source entries
+- **Changes vs. PremiumTV_all.m3u:** +607 added / -734 removed
 - **Player playlist updated:** yes
-- **Country playlists:** [`countries/`](countries/README.md) (177 countries separated)
-- **A&E channels playlist:** [`AE_Channels.m3u`](AE_Channels.m3u) (262 confirmed working / 318 unique A&E links)
+- **Country playlists:** [`countries/`](countries/README.md) (178 countries separated)
+- **A&E channels playlist:** [`AE_Channels.m3u`](AE_Channels.m3u) (261 confirmed working / 325 unique A&E links)
 - **Plain-text (.txt) logs:** [`logs/scrape-log.txt`](logs/scrape-log.txt) | [`logs/log-edits.txt`](logs/log-edits.txt) | [`logs/errors.txt`](logs/errors.txt) | [`logs/run-history.txt`](logs/run-history.txt)
 - **Run history:** [`run-history.jsonl`](run-history.jsonl) (append-only; one entry per run)
 
@@ -23,43 +24,43 @@ for the full audit.
 
 | # | Category | Channels |
 |---|---|---:|
-| 1 | Sports | 919 |
+| 1 | Sports | 925 |
 | 2 | Lifestyle | 604 |
-| 3 | Fox Channels | 101 |
+| 3 | Fox Channels | 100 |
 | 4 | CBS | 114 |
 | 5 | NBC | 119 |
 | 6 | NBC Sports Channels | 5 |
 | 7 | Cartoons | 220 |
 | 8 | PBS | 22 |
 | 9 | Game Shows | 26 |
-| 10 | International | 3721 |
-| 11 | United States | 1470 |
+| 10 | International | 3801 |
+| 11 | United States | 1699 |
 | 12 | News | 1334 |
 | 13 | Movies | 1158 |
-| 14 | Entertainment | 1016 |
-| 15 | Music | 1008 |
-| 16 | Religious | 700 |
-| 17 | Canada | 534 |
-| 18 | India | 456 |
-| 19 | Documentary | 448 |
-| 20 | Series | 447 |
-| 21 | Kids | 441 |
-| 22 | Europe | 424 |
-| 23 | United Kingdom | 413 |
-| 24 | Backup | 295 |
-| 25 | Asia | 287 |
-| 26 | South America | 261 |
+| 14 | Entertainment | 1015 |
+| 15 | Music | 1009 |
+| 16 | Religious | 701 |
+| 17 | Canada | 548 |
+| 18 | United Kingdom | 498 |
+| 19 | India | 455 |
+| 20 | Documentary | 448 |
+| 21 | Series | 447 |
+| 22 | Kids | 442 |
+| 23 | Europe | 423 |
+| 24 | Backup | 296 |
+| 25 | Asia | 282 |
+| 26 | South America | 262 |
 | 27 | Comedy | 221 |
-| 28 | Australia | 209 |
-| 29 | Beachcam | 160 |
+| 28 | Australia | 210 |
+| 29 | Beachcam | 159 |
 | 30 | North America | 159 |
 | 31 | Fast Tubi | 157 |
 | 32 | Education | 133 |
 | 33 | LᴏᴄᴀʟNᴏᴡ: More Cities | 131 |
-| 34 | Culture | 130 |
+| 34 | Culture | 129 |
 | 35 | A&E Networks | 113 |
 | 36 | Legislative | 104 |
-| 37 | Business | 94 |
+| 37 | Business | 95 |
 | 38 | Classic TV | 91 |
 | 39 | Reality | 77 |
 | 40 | Rádios | 56 |
@@ -67,7 +68,7 @@ for the full audit.
 | 42 | En Español | 43 |
 | 43 | Family | 42 |
 | 44 | Andalucía | 36 |
-| 45 | Local TV | 35 |
+| 45 | Local TV | 34 |
 | 46 | CRIME | 33 |
 | 47 | Eventuales | 30 |
 | 48 | Home + Food | 29 |
@@ -89,9 +90,9 @@ for the full audit.
 | 64 | CREATORS | 18 |
 | 65 | Crime | 18 |
 | 66 | Int. Europa | 18 |
-| 67 | C. Valenciana | 17 |
-| 68 | Int. América | 17 |
-| 69 | Review | 17 |
+| 67 | Int. América | 17 |
+| 68 | Review | 17 |
+| 69 | C. Valenciana | 16 |
 | 70 | Cataluña | 16 |
 | 71 | DLTV | 15 |
 | 72 | HOME | 15 |
@@ -183,35 +184,35 @@ for the full audit.
 | priority-channels | ok | 18 | 18 | 12 | 16 | 2 | 0 |
 | ae-networks | ok | 51 | 51 | 23 | 47 | 1 | 3 |
 | curated-channels | ok | 1 | 1 | 0 | 1 | 0 | 0 |
-| aria | ok | 225 | 213 | 213 | 146 | 14 | 53 |
-| aria-plus | ok | 2040 | 1983 | 334 | 414 | 277 | 1292 |
-| doms9 | ok | 437 | 434 | 109 | 193 | 108 | 133 |
+| aria | ok | 225 | 213 | 213 | 139 | 14 | 60 |
+| aria-plus | ok | 2040 | 1983 | 334 | 408 | 275 | 1300 |
+| doms9 | ok | 309 | 309 | 109 | 197 | 15 | 97 |
 | doms9-events | disabled | 0 | 0 | 0 | 0 | 0 | 0 |
 | xtemus | ok | 236 | 236 | 0 | 29 | 175 | 32 |
-| iptv-org | ok | 11525 | 11525 | 6063 | 8229 | 1190 | 2106 |
-| free-tv | ok | 2190 | 2166 | 968 | 1161 | 433 | 572 |
+| iptv-org | ok | 11525 | 11525 | 6063 | 8228 | 1197 | 2100 |
+| free-tv | ok | 2190 | 2166 | 968 | 1161 | 435 | 570 |
 | eja-tv-feed | not_configured | 0 | 0 | 0 | 0 | 0 | 0 |
 | stepdaddylivehd-instance | not_configured | 0 | 0 | 0 | 0 | 0 | 0 |
 | dlive-sx-feed | not_configured | 0 | 0 | 0 | 0 | 0 | 0 |
-| pluto-us | ok | 473 | 473 | 0 | 472 | 0 | 1 |
+| pluto-us | ok | 471 | 471 | 0 | 470 | 0 | 1 |
 | aria-overseas | ok | 41 | 41 | 23 | 41 | 0 | 0 |
-| vbskycn-iptv | ok | 325 | 323 | 11 | 303 | 3 | 17 |
+| vbskycn-iptv | ok | 325 | 323 | 11 | 301 | 3 | 19 |
 | m3upt | ok | 449 | 449 | 106 | 356 | 67 | 26 |
-| tdtchannels | ok | 574 | 574 | 286 | 439 | 55 | 80 |
-| nexonic-iptv | ok | 4533 | 4533 | 4128 | 4228 | 195 | 110 |
-| samsung-tv-plus | ok | 2705 | 2705 | 94 | 2491 | 10 | 204 |
-| plex-live | ok | 2884 | 2884 | 0 | 1132 | 518 | 1234 |
+| tdtchannels | ok | 574 | 574 | 286 | 437 | 58 | 79 |
+| nexonic-iptv | ok | 4533 | 4533 | 4128 | 4229 | 196 | 108 |
+| samsung-tv-plus | ok | 2705 | 2705 | 94 | 2496 | 10 | 199 |
+| plex-live | ok | 2884 | 2884 | 0 | 1042 | 496 | 1346 |
 | roku-channel | ok | 255 | 255 | 27 | 255 | 0 | 0 |
 | tubi-live | ok | 176 | 176 | 12 | 38 | 0 | 138 |
 | localnow | ok | 542 | 542 | 0 | 537 | 2 | 3 |
-| vizio-watchfree | ok | 482 | 478 | 10 | 468 | 8 | 2 |
+| vizio-watchfree | ok | 482 | 478 | 10 | 469 | 8 | 1 |
 | lg-channels | ok | 201 | 183 | 14 | 179 | 4 | 0 |
-| BDIX-IPTV 🌱 | ok | 1643 | 1643 | 864 | 1402 | 111 | 130 |
+| BDIX-IPTV 🌱 | ok | 1643 | 1643 | 864 | 1403 | 111 | 129 |
 | VIP-m3u-playlist 🌱 | ok | 220 | 217 | 180 | 207 | 10 | 0 |
-| israel-tv-plus 🌱 | ok | 510 | 502 | 306 | 343 | 15 | 144 |
+| israel-tv-plus 🌱 | ok | 510 | 502 | 306 | 342 | 15 | 145 |
 | m3u 🌱 | from_cache | 852 | 847 | 299 | 662 | 85 | 100 |
 | matthuisman-mjh 🌱 | ok | 228 | 228 | 32 | 89 | 94 | 45 |
-| openstream 🌱 | ok | 5428 | 5428 | 3305 | 4816 | 507 | 105 |
+| openstream 🌱 | ok | 5428 | 5428 | 3305 | 4823 | 503 | 102 |
 
 **Group filters** (a source contributing only part of its file):
 
@@ -221,55 +222,55 @@ for the full audit.
 
 ## Channel categories (published player playlists)
 
-Every published channel is grouped into one fixed category (no more upstream `General`/`Undefined`/country groups), with US channels first inside each category and each channel's feeds side by side. Categories across **20089** channels:
+Every published channel is grouped into one fixed category (no more upstream `General`/`Undefined`/country groups), with US channels first inside each category and each channel's feeds side by side. Categories across **20497** channels:
 
 | Category | Channels | Share |
 |---|---:|---:|
-| Sports | 919 | 4.6% |
-| Lifestyle | 604 | 3.0% |
-| Fox Channels | 101 | 0.5% |
+| Sports | 925 | 4.5% |
+| Lifestyle | 604 | 2.9% |
+| Fox Channels | 100 | 0.5% |
 | CBS | 114 | 0.6% |
 | NBC | 119 | 0.6% |
 | NBC Sports Channels | 5 | 0.0% |
 | Cartoons | 220 | 1.1% |
 | PBS | 22 | 0.1% |
 | Game Shows | 26 | 0.1% |
-| International | 3721 | 18.5% |
-| United States | 1470 | 7.3% |
-| News | 1334 | 6.6% |
-| Movies | 1158 | 5.8% |
-| Entertainment | 1016 | 5.1% |
-| Music | 1008 | 5.0% |
-| Religious | 700 | 3.5% |
-| Canada | 534 | 2.7% |
-| India | 456 | 2.3% |
+| International | 3801 | 18.5% |
+| United States | 1699 | 8.3% |
+| News | 1334 | 6.5% |
+| Movies | 1158 | 5.6% |
+| Entertainment | 1015 | 5.0% |
+| Music | 1009 | 4.9% |
+| Religious | 701 | 3.4% |
+| Canada | 548 | 2.7% |
+| United Kingdom | 498 | 2.4% |
+| India | 455 | 2.2% |
 | Documentary | 448 | 2.2% |
 | Series | 447 | 2.2% |
-| Kids | 441 | 2.2% |
-| Europe | 424 | 2.1% |
-| United Kingdom | 413 | 2.1% |
-| Backup | 295 | 1.5% |
-| Asia | 287 | 1.4% |
-| South America | 261 | 1.3% |
+| Kids | 442 | 2.2% |
+| Europe | 423 | 2.1% |
+| Backup | 296 | 1.4% |
+| Asia | 282 | 1.4% |
+| South America | 262 | 1.3% |
 | Comedy | 221 | 1.1% |
-| Australia | 209 | 1.0% |
-| Beachcam | 160 | 0.8% |
+| Australia | 210 | 1.0% |
+| Beachcam | 159 | 0.8% |
 | North America | 159 | 0.8% |
 | Fast Tubi | 157 | 0.8% |
-| Education | 133 | 0.7% |
-| LᴏᴄᴀʟNᴏᴡ: More Cities | 131 | 0.7% |
-| Culture | 130 | 0.6% |
+| Education | 133 | 0.6% |
+| LᴏᴄᴀʟNᴏᴡ: More Cities | 131 | 0.6% |
+| Culture | 129 | 0.6% |
 | A&E Networks | 113 | 0.6% |
 | Legislative | 104 | 0.5% |
-| Business | 94 | 0.5% |
-| Classic TV | 91 | 0.5% |
+| Business | 95 | 0.5% |
+| Classic TV | 91 | 0.4% |
 | Reality | 77 | 0.4% |
 | Rádios | 56 | 0.3% |
 | Drama | 45 | 0.2% |
 | En Español | 43 | 0.2% |
 | Family | 42 | 0.2% |
 | Andalucía | 36 | 0.2% |
-| Local TV | 35 | 0.2% |
+| Local TV | 34 | 0.2% |
 | CRIME | 33 | 0.2% |
 | Eventuales | 30 | 0.1% |
 | Home + Food | 29 | 0.1% |
@@ -291,9 +292,9 @@ Every published channel is grouped into one fixed category (no more upstream `Ge
 | CREATORS | 18 | 0.1% |
 | Crime | 18 | 0.1% |
 | Int. Europa | 18 | 0.1% |
-| C. Valenciana | 17 | 0.1% |
 | Int. América | 17 | 0.1% |
 | Review | 17 | 0.1% |
+| C. Valenciana | 16 | 0.1% |
 | Cataluña | 16 | 0.1% |
 | DLTV | 15 | 0.1% |
 | HOME | 15 | 0.1% |
@@ -375,44 +376,44 @@ Every published channel is grouped into one fixed category (no more upstream `Ge
 | Oceania | 1 | 0.0% |
 | Pro Wrestling | 1 | 0.0% |
 | Shopping | 1 | 0.0% |
-| Other | 543 | 2.7% |
+| Other | 543 | 2.6% |
 
-## Country playlists (`playlists/countries/` — 177 countries)
+## Country playlists (`playlists/countries/` — 178 countries)
 
 All confirmed working channels are separated by country into [`playlists/countries/`](countries/README.md). Top 25 countries by working channel count:
 
 | Country | Working channels | Playlist |
 |---|---:|---|
-| USA | 4445 | [`countries/USA.m3u`](countries/USA.m3u) |
-| International | 3327 | [`countries/International.m3u`](countries/International.m3u) |
-| India | 1556 | [`countries/India.m3u`](countries/India.m3u) |
+| USA | 4684 | [`countries/USA.m3u`](countries/USA.m3u) |
+| International | 3323 | [`countries/International.m3u`](countries/International.m3u) |
+| India | 1555 | [`countries/India.m3u`](countries/India.m3u) |
+| UK | 764 | [`countries/UK.m3u`](countries/UK.m3u) |
 | Italy | 724 | [`countries/Italy.m3u`](countries/Italy.m3u) |
-| UK | 679 | [`countries/UK.m3u`](countries/UK.m3u) |
-| Canada | 650 | [`countries/Canada.m3u`](countries/Canada.m3u) |
-| France | 596 | [`countries/France.m3u`](countries/France.m3u) |
-| Germany | 561 | [`countries/Germany.m3u`](countries/Germany.m3u) |
-| Spain | 559 | [`countries/Spain.m3u`](countries/Spain.m3u) |
-| Russia | 352 | [`countries/Russia.m3u`](countries/Russia.m3u) |
-| Mexico | 292 | [`countries/Mexico.m3u`](countries/Mexico.m3u) |
+| Canada | 660 | [`countries/Canada.m3u`](countries/Canada.m3u) |
+| France | 621 | [`countries/France.m3u`](countries/France.m3u) |
+| Spain | 583 | [`countries/Spain.m3u`](countries/Spain.m3u) |
+| Germany | 562 | [`countries/Germany.m3u`](countries/Germany.m3u) |
+| Russia | 351 | [`countries/Russia.m3u`](countries/Russia.m3u) |
+| Mexico | 322 | [`countries/Mexico.m3u`](countries/Mexico.m3u) |
 | Sweden | 274 | [`countries/Sweden.m3u`](countries/Sweden.m3u) |
-| Australia | 247 | [`countries/Australia.m3u`](countries/Australia.m3u) |
+| Australia | 248 | [`countries/Australia.m3u`](countries/Australia.m3u) |
 | South Korea | 247 | [`countries/South_Korea.m3u`](countries/South_Korea.m3u) |
 | Switzerland | 229 | [`countries/Switzerland.m3u`](countries/Switzerland.m3u) |
-| Austria | 211 | [`countries/Austria.m3u`](countries/Austria.m3u) |
+| Austria | 212 | [`countries/Austria.m3u`](countries/Austria.m3u) |
 | Poland | 211 | [`countries/Poland.m3u`](countries/Poland.m3u) |
 | Romania | 211 | [`countries/Romania.m3u`](countries/Romania.m3u) |
-| Dominican Republic | 210 | [`countries/Dominican_Republic.m3u`](countries/Dominican_Republic.m3u) |
+| Dominican Republic | 208 | [`countries/Dominican_Republic.m3u`](countries/Dominican_Republic.m3u) |
 | Chile | 201 | [`countries/Chile.m3u`](countries/Chile.m3u) |
 | Brazil | 194 | [`countries/Brazil.m3u`](countries/Brazil.m3u) |
 | Turkey | 177 | [`countries/Turkey.m3u`](countries/Turkey.m3u) |
 | Peru | 166 | [`countries/Peru.m3u`](countries/Peru.m3u) |
-| Argentina | 158 | [`countries/Argentina.m3u`](countries/Argentina.m3u) |
+| Argentina | 159 | [`countries/Argentina.m3u`](countries/Argentina.m3u) |
 | Hungary | 150 | [`countries/Hungary.m3u`](countries/Hungary.m3u) |
-| _…and 152 more countries_ | | [Full country index](countries/README.md) |
+| _…and 153 more countries_ | | [Full country index](countries/README.md) |
 
 ## A&E and A+E Networks channels (`playlists/AE_Channels.m3u`)
 
-- **Confirmed working:** 262 / 318 unique links (dead: 16, unverified: 40)
+- **Confirmed working:** 261 / 325 unique links (dead: 24, unverified: 40)
 
 ## Reference-source checks (not automatically imported)
 
@@ -434,30 +435,28 @@ All confirmed working channels are separated by country into [`playlists/countri
 
 | Result | Dead | Unverified | What to check next |
 |---|---:|---:|---|
-| HTTP 404 | 1802 | 0 | The upstream path is missing or expired; check the source playlist and replace the URL if the publisher has a current one. |
-| HTTP 403 | 0 | 1691 | Access denied, authentication, referrer, or geo restrictions may be involved; verify the source headers and test from the intended region. |
-| TimeoutError | 0 | 1644 | Likely transient DNS, TLS, connection, or network trouble; compare the next run and test from another network. |
-| HTTP 429 | 0 | 1258 | The host rate-limited the check; this scraper now limits parallel requests per host and retries with Retry-After/backoff. |
+| HTTP 404 | 1752 | 0 | The upstream path is missing or expired; check the source playlist and replace the URL if the publisher has a current one. |
+| HTTP 403 | 0 | 1658 | Access denied, authentication, referrer, or geo restrictions may be involved; verify the source headers and test from the intended region. |
+| TimeoutError | 0 | 1619 | Likely transient DNS, TLS, connection, or network trouble; compare the next run and test from another network. |
+| HTTP 429 | 0 | 1373 | The host rate-limited the check; this scraper now limits parallel requests per host and retries with Retry-After/backoff. |
 | gaierror | 0 | 469 | Likely transient DNS, TLS, connection, or network trouble; compare the next run and test from another network. |
-| HTTP 401 | 0 | 351 | Access denied, authentication, referrer, or geo restrictions may be involved; verify the source headers and test from the intended region. |
-| html page, not a stream | 337 | 0 | The URL returned a web page rather than media; the source may need a direct stream URL or player-specific redirect. |
-| ConnectionRefusedError | 0 | 275 | Likely transient DNS, TLS, connection, or network trouble; compare the next run and test from another network. |
-| quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-12T22:16:20Z) | 200 | 0 | Inspect the channel URL and source entry in report.json; this result was not confirmed as playable. |
+| HTTP 401 | 0 | 357 | Access denied, authentication, referrer, or geo restrictions may be involved; verify the source headers and test from the intended region. |
+| html page, not a stream | 336 | 0 | The URL returned a web page rather than media; the source may need a direct stream URL or player-specific redirect. |
+| ConnectionRefusedError | 0 | 283 | Likely transient DNS, TLS, connection, or network trouble; compare the next run and test from another network. |
+| quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-12T22:16:20Z) | 201 | 0 | Inspect the channel URL and source entry in report.json; this result was not confirmed as playable. |
 | HTTP 400 | 132 | 0 | Inspect the channel URL and source entry in report.json; this result was not confirmed as playable. |
-| quarantined: variant HTTP 404 (failed the deep check 1x, last 2026-12-12T22:16:20Z) | 118 | 0 | Inspect the channel URL and source entry in report.json; this result was not confirmed as playable. |
-| SSLError | 0 | 111 | Likely transient DNS, TLS, connection, or network trouble; compare the next run and test from another network. |
-| quarantined: HTTP 404 (failed the deep check 1x, last 2026-12-12T22:16:20Z) | 95 | 0 | Inspect the channel URL and source entry in report.json; this result was not confirmed as playable. |
-| HTTP 503 | 0 | 82 | The upstream server or gateway returned a temporary error; review it on the next scheduled check before removing the source link. |
-| quarantined: HTTP 404 (failed the deep check 1x, last 2026-12-15T01:43:18Z) | 62 | 0 | Inspect the channel URL and source entry in report.json; this result was not confirmed as playable. |
+| quarantined: variant HTTP 404 (failed the deep check 1x, last 2026-12-12T22:16:20Z) | 117 | 0 | Inspect the channel URL and source entry in report.json; this result was not confirmed as playable. |
+| SSLError | 0 | 114 | Likely transient DNS, TLS, connection, or network trouble; compare the next run and test from another network. |
+| quarantined: HTTP 404 (failed the deep check 1x, last 2026-12-12T22:16:20Z) | 94 | 0 | Inspect the channel URL and source entry in report.json; this result was not confirmed as playable. |
+| HTTP 503 | 0 | 80 | The upstream server or gateway returned a temporary error; review it on the next scheduled check before removing the source link. |
+| quarantined: HTTP 404 (failed the deep check 1x, last 2026-12-15T01:43:18Z) | 66 | 0 | Inspect the channel URL and source entry in report.json; this result was not confirmed as playable. |
 | quarantined: empty HLS playlist (failed the deep check 1x, last 2026-12-12T22:16:20Z) | 58 | 0 | Inspect the channel URL and source entry in report.json; this result was not confirmed as playable. |
-| HTTP 410 | 52 | 0 | The upstream path is missing or expired; check the source playlist and replace the URL if the publisher has a current one. |
 | quarantined: playlist only, HTTP 404 (failed the deep check 1x, last 2026-12-12T22:16:20Z) | 50 | 0 | Inspect the channel URL and source entry in report.json; this result was not confirmed as playable. |
 | HTTP 458 | 37 | 0 | Inspect the channel URL and source entry in report.json; this result was not confirmed as playable. |
+| RemoteDisconnected | 0 | 32 | Inspect the channel URL and source entry in report.json; this result was not confirmed as playable. |
 | HTTP 504 | 0 | 31 | The upstream server or gateway returned a temporary error; review it on the next scheduled check before removing the source link. |
-| RemoteDisconnected | 0 | 31 | Inspect the channel URL and source entry in report.json; this result was not confirmed as playable. |
-| HTTP 500 | 0 | 22 | The upstream server or gateway returned a temporary error; review it on the next scheduled check before removing the source link. |
 | OSError | 0 | 22 | Inspect the channel URL and source entry in report.json; this result was not confirmed as playable. |
-| live-event gate: offline (empty HLS playlist) | 22 | 0 | Inspect the channel URL and source entry in report.json; this result was not confirmed as playable. |
+| HTTP 500 | 0 | 21 | The upstream server or gateway returned a temporary error; review it on the next scheduled check before removing the source link. |
 | HTTP 502 | 0 | 15 | The upstream server or gateway returned a temporary error; review it on the next scheduled check before removing the source link. |
 | empty response | 15 | 0 | The server returned no stream data; check whether the source requires an active session or has expired. |
 | HTTP 444 | 14 | 0 | Inspect the channel URL and source entry in report.json; this result was not confirmed as playable. |
@@ -468,27 +467,29 @@ All confirmed working channels are separated by country into [`playlists/countri
 | quarantined: variant HTTP 403 (failed the deep check 1x, last 2026-12-15T01:43:18Z) | 11 | 0 | Inspect the channel URL and source entry in report.json; this result was not confirmed as playable. |
 | quarantined: variant HTTP dns lookup failed (failed the deep check 1x, last 2026-12-12T22:16:20Z) | 11 | 0 | Inspect the channel URL and source entry in report.json; this result was not confirmed as playable. |
 | HTTP 451 | 10 | 0 | Inspect the channel URL and source entry in report.json; this result was not confirmed as playable. |
+| HTTP 410 | 9 | 0 | The upstream path is missing or expired; check the source playlist and replace the URL if the publisher has a current one. |
 | quarantined: html page, not a stream (failed the deep check 1x, last 2026-12-15T01:43:18Z) | 9 | 0 | Inspect the channel URL and source entry in report.json; this result was not confirmed as playable. |
+| quarantined: HTTP 404 (failed the deep check 2x, last 2026-12-15T01:43:18Z) | 8 | 0 | Inspect the channel URL and source entry in report.json; this result was not confirmed as playable. |
 | quarantined: empty HLS playlist (failed the deep check 1x, last 2026-12-15T01:43:18Z) | 8 | 0 | Inspect the channel URL and source entry in report.json; this result was not confirmed as playable. |
 | quarantined: empty HLS playlist (failed the deep check 2x, last 2026-12-12T22:16:20Z) | 8 | 0 | Inspect the channel URL and source entry in report.json; this result was not confirmed as playable. |
 | invalid URL | 7 | 0 | Inspect the channel URL and source entry in report.json; this result was not confirmed as playable. |
-| quarantined: HTTP 404 (failed the deep check 2x, last 2026-12-15T01:43:18Z) | 7 | 0 | Inspect the channel URL and source entry in report.json; this result was not confirmed as playable. |
 | quarantined: variant HTTP 404 (failed the deep check 1x, last 2026-12-15T01:43:18Z) | 7 | 0 | Inspect the channel URL and source entry in report.json; this result was not confirmed as playable. |
-| HTTP 511 | 0 | 6 | The upstream server or gateway returned a temporary error; review it on the next scheduled check before removing the source link. |
 | quarantined: connection refused (failed the deep check 1x, last 2026-12-15T01:43:18Z) | 6 | 0 | Likely transient DNS, TLS, connection, or network trouble; compare the next run and test from another network. |
 | quarantined: empty response (failed the deep check 1x, last 2026-12-12T22:16:20Z) | 6 | 0 | Inspect the channel URL and source entry in report.json; this result was not confirmed as playable. |
 | quarantined: playlist only, HTTP 400 (failed the deep check 1x, last 2026-12-12T22:16:20Z) | 6 | 0 | Inspect the channel URL and source entry in report.json; this result was not confirmed as playable. |
 | quarantined: playlist only, HTTP 403 (failed the deep check 2x, last 2026-12-15T01:43:18Z) | 6 | 0 | Inspect the channel URL and source entry in report.json; this result was not confirmed as playable. |
 | quarantined: playlist only, HTTP 404 (failed the deep check 1x, last 2026-12-15T01:43:18Z) | 6 | 0 | Inspect the channel URL and source entry in report.json; this result was not confirmed as playable. |
 | HTTP 407 | 5 | 0 | Inspect the channel URL and source entry in report.json; this result was not confirmed as playable. |
+| HTTP 511 | 0 | 5 | The upstream server or gateway returned a temporary error; review it on the next scheduled check before removing the source link. |
 | HTTP 567 | 0 | 5 | The upstream server or gateway returned a temporary error; review it on the next scheduled check before removing the source link. |
 | quarantined: connection refused (failed the deep check 1x, last 2026-12-12T22:16:20Z) | 5 | 0 | Likely transient DNS, TLS, connection, or network trouble; compare the next run and test from another network. |
+| quarantined: playlist only, HTTP 404 (failed the deep check 2x, last 2026-12-12T22:16:20Z) | 5 | 0 | Inspect the channel URL and source entry in report.json; this result was not confirmed as playable. |
+| quarantined: connection refused (failed the deep check 2x, last 2026-12-15T01:43:18Z) | 4 | 0 | Likely transient DNS, TLS, connection, or network trouble; compare the next run and test from another network. |
 | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-15T01:43:18Z) | 4 | 0 | Inspect the channel URL and source entry in report.json; this result was not confirmed as playable. |
-| quarantined: playlist only, HTTP 404 (failed the deep check 2x, last 2026-12-12T22:16:20Z) | 4 | 0 | Inspect the channel URL and source entry in report.json; this result was not confirmed as playable. |
 | ConnectionResetError | 0 | 3 | Likely transient DNS, TLS, connection, or network trouble; compare the next run and test from another network. |
 | HTTP 521 | 0 | 3 | The upstream server or gateway returned a temporary error; review it on the next scheduled check before removing the source link. |
 | HTTP 530 | 0 | 3 | The upstream server or gateway returned a temporary error; review it on the next scheduled check before removing the source link. |
-| quarantined: connection refused (failed the deep check 2x, last 2026-12-15T01:43:18Z) | 3 | 0 | Likely transient DNS, TLS, connection, or network trouble; compare the next run and test from another network. |
+| quarantined: HTTP 404 (failed the deep check 2x, last 2026-12-12T22:16:20Z) | 3 | 0 | Inspect the channel URL and source entry in report.json; this result was not confirmed as playable. |
 | quarantined: dns lookup failed (failed the deep check 1x, last 2026-12-12T22:16:20Z) | 3 | 0 | Inspect the channel URL and source entry in report.json; this result was not confirmed as playable. |
 | quarantined: dns lookup failed (failed the deep check 1x, last 2026-12-15T01:43:18Z) | 3 | 0 | Inspect the channel URL and source entry in report.json; this result was not confirmed as playable. |
 | quarantined: empty HLS playlist (failed the deep check 2x, last 2026-12-15T01:43:18Z) | 3 | 0 | Inspect the channel URL and source entry in report.json; this result was not confirmed as playable. |
@@ -497,15 +498,16 @@ All confirmed working channels are separated by country into [`playlists/countri
 | quarantined: playlist only, HTTP 404 (failed the deep check 2x, last 2026-12-15T01:43:18Z) | 3 | 0 | Inspect the channel URL and source entry in report.json; this result was not confirmed as playable. |
 | quarantined: playlist only, empty segment (failed the deep check 1x, last 2026-12-12T22:16:20Z) | 3 | 0 | Inspect the channel URL and source entry in report.json; this result was not confirmed as playable. |
 | quarantined: variant HTTP 404 (failed the deep check 2x, last 2026-12-12T22:16:20Z) | 3 | 0 | Inspect the channel URL and source entry in report.json; this result was not confirmed as playable. |
+| live-event gate: retired dead event URL | 2 | 0 | Inspect the channel URL and source entry in report.json; this result was not confirmed as playable. |
 | not probed: unsupported scheme srt | 0 | 2 | This scheme cannot be validated with HTTP; it is retained in the all-links playlist but is not advertised as confirmed working. |
 | quarantined: HTTP 400 (failed the deep check 2x, last 2026-12-12T22:16:20Z) | 2 | 0 | Inspect the channel URL and source entry in report.json; this result was not confirmed as playable. |
-| quarantined: HTTP 404 (failed the deep check 2x, last 2026-12-12T22:16:20Z) | 2 | 0 | Inspect the channel URL and source entry in report.json; this result was not confirmed as playable. |
 | quarantined: html page, not a stream (failed the deep check 2x, last 2026-12-12T22:16:20Z) | 2 | 0 | Inspect the channel URL and source entry in report.json; this result was not confirmed as playable. |
 | quarantined: playlist only, HTTP 401 (failed the deep check 1x, last 2026-12-12T22:16:20Z) | 2 | 0 | Inspect the channel URL and source entry in report.json; this result was not confirmed as playable. |
 | quarantined: playlist only, HTTP 416 (failed the deep check 1x, last 2026-12-12T22:16:20Z) | 2 | 0 | Inspect the channel URL and source entry in report.json; this result was not confirmed as playable. |
 | quarantined: variant HTTP 404 (failed the deep check 2x, last 2026-12-15T01:43:18Z) | 2 | 0 | Inspect the channel URL and source entry in report.json; this result was not confirmed as playable. |
 | HTTP 302 | 1 | 0 | Inspect the channel URL and source entry in report.json; this result was not confirmed as playable. |
 | HTTP 406 | 1 | 0 | Inspect the channel URL and source entry in report.json; this result was not confirmed as playable. |
+| HTTP 408 | 0 | 1 | The upstream server or gateway returned a temporary error; review it on the next scheduled check before removing the source link. |
 | HTTP 421 | 1 | 0 | Inspect the channel URL and source entry in report.json; this result was not confirmed as playable. |
 | HTTP 523 | 0 | 1 | The upstream server or gateway returned a temporary error; review it on the next scheduled check before removing the source link. |
 | HTTP 574 | 0 | 1 | The upstream server or gateway returned a temporary error; review it on the next scheduled check before removing the source link. |
@@ -525,6 +527,6 @@ All confirmed working channels are separated by country into [`playlists/countri
 - Reference check 'StepDaddyLiveHD' failed: GET https://api.github.com/repos/gookie-dev/StepDaddyLiveHD failed: HTTP Error 404: Not Found
 - Reference check 'dlive.sx' failed: GET https://dlive.sx/24-7-channels.php failed: <urlopen error [Errno -2] Name or service not known>
 - [m3u] fetch/parse failed: GET https://api.github.com/repos/iprtl/m3u/contents/Pluto.m3u?ref=live failed: HTTP Error 451: Unknown
-- Live-event gate refused 15 fixture(s) with no working feed.
-- 6052 links could not be confirmed after retries (see unverified details).
-- 3197 links returned a confirmed failure (see dead details).
+- 6124 links could not be confirmed after retries (see unverified details).
+- 3090 links returned a confirmed failure (see dead details).
+- This run started +19h 39m after its scheduled time (2026-12-14T17:53:00Z); GitHub's scheduler delayed it. The schedule guard (.github/workflows/schedule-guard.yml) now catches up on delayed or dropped slots.

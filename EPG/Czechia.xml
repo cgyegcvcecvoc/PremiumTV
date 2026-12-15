@@ -8,6 +8,10 @@
     <display-name>CT Sport (720p)</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/%C4%8CT_sport_logo.png/960px-%C4%8CT_sport_logo.png" />
   </channel>
+  <channel id="premiumtv.czechia.ct_sport_plus">
+    <display-name>ČT sport Plus</display-name>
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/ct-sport-cz.png" />
+  </channel>
   <channel id="Eurosport4KCzechia.cz@UHD">
     <display-name>like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Sports" tvg-name="Eurosport Czechia" tvg-chno="474" channel-id="Eurosport4KCzechia.cz@UHD" tvg-country="CZ" tvg-language="ces",Eurosport 4K Czechia</display-name>
     <icon src="https://web02.antik.sk/assets/img/channels/645a85b97a8257d6702639d6e540fe5b.svg" />
@@ -262,6 +266,7 @@
     <display-name>Prima Star (1080p)</display-name>
     <display-name>CZ - PRIMA STAR</display-name>
     <display-name>PRIMASTAR.cz</display-name>
+    <display-name>Prima Star (Backup 1)</display-name>
     <icon src="https://iptv-epg.org/images/sc7B3QfQ-IQ_uQmns25BVkPW_iG0LHVSm2q4miZYViqFo6eHl0mH4_kvbAWbv5QotD_A7q8hH38pb5Yyuf_ZsBudsz7eGWGlJRp67rNXFYBMyW5fmKitu6Ff" />
   </channel>
   <channel id="PrimaZoom.cz@SD">
@@ -520,7 +525,6 @@
     <display-name>CZ - CNN PRIMA NEWS</display-name>
     <display-name>CNNPRIMANEWS.cz</display-name>
     <display-name>CNN Prima News (Backup 1)</display-name>
-    <display-name>CNN Prima News (Backup 2)</display-name>
     <icon src="https://iptv-epg.org/images/K_nxLcQUSe7kr951Kaoxpce74WloqMwHzFk_bUURI7fZ1TYLoilXIWztsejgyXkEexAqpJ9hJzx0AVQvWHxQ7FNHhERkgMRvLx-1Os-QyvbyN6Gi0MGsIh4GZHnA" />
   </channel>
   <channel id="CT24.cz@SD">
@@ -745,9 +749,6 @@
   <programme start="20261217123000 +0000" stop="20261217143000 +0000" channel="Sport1.cz@HD">
     <title>Fotbal</title>
   </programme>
-  <programme start="20261215050000 +0000" stop="20261215071500 +0000" channel="Sport2.cz@SD">
-    <title>Fotbal</title>
-  </programme>
   <programme start="20261215071500 +0000" stop="20261215093000 +0000" channel="Sport2.cz@SD">
     <title>Fotbal</title>
   </programme>
@@ -840,9 +841,6 @@
   </programme>
   <programme start="20261217130000 +0000" stop="20261217140000 +0000" channel="Sport2.cz@SD">
     <title>Box</title>
-  </programme>
-  <programme start="20261215050000 +0000" stop="20261215071500 +0000" channel="Sport2.cz@HD">
-    <title>Fotbal</title>
   </programme>
   <programme start="20261215071500 +0000" stop="20261215093000 +0000" channel="Sport2.cz@HD">
     <title>Fotbal</title>
@@ -1144,9 +1142,6 @@
   <programme start="20261217130000 +0000" stop="20261217140000 +0000" channel="FoodNetwork.cz@SD">
     <title>Vyřazeni LXI: Urči si svou cenu</title>
   </programme>
-  <programme start="20261215070000 +0000" stop="20261215073000 +0000" channel="HGTV.cz@SD">
-    <title>Můj vysněný dům po výhře v loterii</title>
-  </programme>
   <programme start="20261215073000 +0000" stop="20261215080000 +0000" channel="HGTV.cz@SD">
     <title>Můj vysněný dům po výhře v loterii</title>
   </programme>
@@ -1402,8 +1397,8 @@
   <programme start="20261217130000 +0000" stop="20261217133000 +0000" channel="HGTV.cz@SD">
     <title>Skrytý potenciál</title>
   </programme>
-  <programme start="20261215065000 +0000" stop="20261215072000 +0000" channel="SpektrumHome.cz@SD">
-    <title>V karavanu po Česku</title>
+  <programme start="20261217133000 +0000" stop="20261217140000 +0000" channel="HGTV.cz@SD">
+    <title>Skrytý potenciál</title>
   </programme>
   <programme start="20261215072000 +0000" stop="20261215081500 +0000" channel="SpektrumHome.cz@SD">
     <title>Máme vlastní zámek</title>
@@ -1629,6 +1624,12 @@
   </programme>
   <programme start="20261217124000 +0000" stop="20261217131000 +0000" channel="SpektrumHome.cz@SD">
     <title>Ferdinandovy Zahrady</title>
+  </programme>
+  <programme start="20261217131000 +0000" stop="20261217134000 +0000" channel="SpektrumHome.cz@SD">
+    <title>V karavanu po Česku</title>
+  </programme>
+  <programme start="20261217134000 +0000" stop="20261217141000 +0000" channel="SpektrumHome.cz@SD">
+    <title>V karavanu po Česku</title>
   </programme>
   <programme start="20261215070000 +0000" stop="20261215090000 +0000" channel="TLC.cz@SD">
     <title>90denní snoubenci: Šťastně až na věky?</title>
@@ -2220,15 +2221,6 @@
   </programme>
   <programme start="20261217120000 +0000" stop="20261217163000 +0000" channel="GolfChannel.cz@SD">
     <title>LIV Virginia</title>
-  </programme>
-  <programme start="20261215070000 +0000" stop="20261215071000 +0000" channel="DisneyJunior.cz@SD">
-    <title>Bluey</title>
-  </programme>
-  <programme start="20261215071000 +0000" stop="20261215072500 +0000" channel="DisneyJunior.cz@SD">
-    <title>Spidey and His Amazing Friends: S4 Splits</title>
-  </programme>
-  <programme start="20261215072500 +0000" stop="20261215073500 +0000" channel="DisneyJunior.cz@SD">
-    <title>Spidey and his Amazing Friends</title>
   </programme>
   <programme start="20261215073500 +0000" stop="20261215075000 +0000" channel="DisneyJunior.cz@SD">
     <title>Spidey and His Amazing Friends: S4 Splits</title>
@@ -2968,8 +2960,11 @@
   <programme start="20261217125000 +0000" stop="20261217131500 +0000" channel="DisneyJunior.cz@SD">
     <title>SuperKitties</title>
   </programme>
-  <programme start="20261215063000 +0000" stop="20261215071500 +0000" channel="BarrandovKrimi.cz@SD">
-    <title>Šťastná 7</title>
+  <programme start="20261217131500 +0000" stop="20261217134000 +0000" channel="DisneyJunior.cz@SD">
+    <title>Sofia the First: Royal Magic</title>
+  </programme>
+  <programme start="20261217134000 +0000" stop="20261217135500 +0000" channel="DisneyJunior.cz@SD">
+    <title>Spidey and His Amazing Friends</title>
   </programme>
   <programme start="20261215071500 +0000" stop="20261215081500 +0000" channel="BarrandovKrimi.cz@SD">
     <title>Záchranáři</title>
@@ -3118,8 +3113,8 @@
   <programme start="20261217115000 +0000" stop="20261217132500 +0000" channel="BarrandovKrimi.cz@SD">
     <title>LuxusStore</title>
   </programme>
-  <programme start="20261215070000 +0000" stop="20261215072500 +0000" channel="NovaAction.cz">
-    <title>Strážci hranic: Amerika</title>
+  <programme start="20261217132500 +0000" stop="20261217141500 +0000" channel="BarrandovKrimi.cz@SD">
+    <title>Česká tajenka</title>
   </programme>
   <programme start="20261215072500 +0000" stop="20261215075500 +0000" channel="NovaAction.cz">
     <title>Strážci hranic: Amerika</title>
@@ -3361,8 +3356,8 @@
   <programme start="20261217130500 +0000" stop="20261217133500 +0000" channel="NovaAction.cz">
     <title>Mistři zastavárny</title>
   </programme>
-  <programme start="20261215070000 +0000" stop="20261215072500 +0000" channel="NovaFun.cz">
-    <title>Máma</title>
+  <programme start="20261217133500 +0000" stop="20261217140000 +0000" channel="NovaAction.cz">
+    <title>Mistři zastavárny</title>
   </programme>
   <programme start="20261215072500 +0000" stop="20261215074500 +0000" channel="NovaFun.cz">
     <title>Máma</title>
@@ -3742,8 +3737,8 @@
   <programme start="20261217130500 +0000" stop="20261217133000 +0000" channel="NovaFun.cz">
     <title>Teorie velkého třesku</title>
   </programme>
-  <programme start="20261215063500 +0000" stop="20261215074000 +0000" channel="NovaLady.cz">
-    <title>Gordon, Gino a Fred na cestách</title>
+  <programme start="20261217133000 +0000" stop="20261217135500 +0000" channel="NovaFun.cz">
+    <title>Teorie velkého třesku</title>
   </programme>
   <programme start="20261215074000 +0000" stop="20261215083500 +0000" channel="NovaLady.cz">
     <title>Nekonečná láska</title>
@@ -4095,6 +4090,9 @@
   </programme>
   <programme start="20261217130000 +0000" stop="20261217131500 +0000" channel="Óčko.cz">
     <title>ARTIST WEEK: TOP 3 HITY</title>
+  </programme>
+  <programme start="20261217131500 +0000" stop="20261217140000 +0000" channel="Óčko.cz">
+    <title>ÓČKO HITY</title>
   </programme>
   <programme start="20261215050000 +0000" stop="20261215130000 +0000" channel="OckoExpres.cz">
     <title>Expres NITE</title>
@@ -4772,9 +4770,6 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261215065000 +0000" stop="20261215072000 +0000" channel="Prima.cz">
-    <title>M*A*S*H</title>
-  </programme>
   <programme start="20261215072000 +0000" stop="20261215075000 +0000" channel="Prima.cz">
     <title>M*A*S*H</title>
   </programme>
@@ -4957,9 +4952,6 @@
   </programme>
   <programme start="20261217124500 +0000" stop="20261217143500 +0000" channel="Prima.cz">
     <title>Máme rádi Česko</title>
-  </programme>
-  <programme start="20261215064500 +0000" stop="20261215072500 +0000" channel="PrimaCool.cz@SD">
-    <title>Fotr na tripu</title>
   </programme>
   <programme start="20261215072500 +0000" stop="20261215082500 +0000" channel="PrimaCool.cz@SD">
     <title>Top Gear</title>
@@ -5237,8 +5229,8 @@
   <programme start="20261217125000 +0000" stop="20261217132000 +0000" channel="PrimaCool.cz@SD">
     <title>Simpsonovi</title>
   </programme>
-  <programme start="20261215062500 +0000" stop="20261215072500 +0000" channel="PrimaKrimi.cz@SD">
-    <title>Zločin v Alpách</title>
+  <programme start="20261217132000 +0000" stop="20261217134500 +0000" channel="PrimaCool.cz@SD">
+    <title>Simpsonovi</title>
   </programme>
   <programme start="20261215072500 +0000" stop="20261215092000 +0000" channel="PrimaKrimi.cz@SD">
     <title>Vraždy v Midsomeru</title>
@@ -5375,8 +5367,8 @@
   <programme start="20261217113000 +0000" stop="20261217132500 +0000" channel="PrimaKrimi.cz@SD">
     <title>Stíny smrti</title>
   </programme>
-  <programme start="20261215064000 +0000" stop="20261215073500 +0000" channel="PrimaLove.cz@SD">
-    <title>Ve hře je láska</title>
+  <programme start="20261217132500 +0000" stop="20261217141000 +0000" channel="PrimaKrimi.cz@SD">
+    <title>Castle na zabití</title>
   </programme>
   <programme start="20261215073500 +0000" stop="20261215083500 +0000" channel="PrimaLove.cz@SD">
     <title>Ve hře je láska</title>
@@ -5537,8 +5529,8 @@
   <programme start="20261217123500 +0000" stop="20261217133500 +0000" channel="PrimaLove.cz@SD">
     <title>Doktor z hor: Nové příběhy</title>
   </programme>
-  <programme start="20261215062500 +0000" stop="20261215073000 +0000" channel="PrimaMax.cz@SD">
-    <title>Komisař Rex</title>
+  <programme start="20261217133500 +0000" stop="20261217143000 +0000" channel="PrimaLove.cz@SD">
+    <title>Doktor z hor: Nové příběhy</title>
   </programme>
   <programme start="20261215073000 +0000" stop="20261215094000 +0000" channel="PrimaMax.cz@SD">
     <title>Tenkrát na východě</title>
@@ -5638,12 +5630,6 @@
   </programme>
   <programme start="20261217125000 +0000" stop="20261217150000 +0000" channel="PrimaMax.cz@SD">
     <title>V dobré společnosti</title>
-  </programme>
-  <programme start="20261215064500 +0000" stop="20261215071500 +0000" channel="PrimaShow.cz@SD">
-    <title>Jurský svět: Křídový kemp</title>
-  </programme>
-  <programme start="20261215071500 +0000" stop="20261215074000 +0000" channel="PrimaShow.cz@SD">
-    <title>Jak vycvičit draky: Ochránci z ostrova Berk</title>
   </programme>
   <programme start="20261215074000 +0000" stop="20261215081000 +0000" channel="PrimaShow.cz@SD">
     <title>Jak vycvičit draky: Ochránci z ostrova Berk</title>
@@ -5852,9 +5838,6 @@
   <programme start="20261217122500 +0000" stop="20261217135000 +0000" channel="PrimaShow.cz@SD">
     <title>Farmář hledá ženu</title>
   </programme>
-  <programme start="20261215063500 +0000" stop="20261215073500 +0000" channel="PrimaStar.cz@SD">
-    <title>Vraždy v Kitzbühelu</title>
-  </programme>
   <programme start="20261215073500 +0000" stop="20261215083500 +0000" channel="PrimaStar.cz@SD">
     <title>Vraždy v Kitzbühelu</title>
   </programme>
@@ -6019,9 +6002,6 @@
   </programme>
   <programme start="20261217124500 +0000" stop="20261217135500 +0000" channel="PrimaStar.cz@SD">
     <title>Velmi křehké vztahy</title>
-  </programme>
-  <programme start="20261215053500 +0000" stop="20261215073500 +0000" channel="PrimaZoom.cz@SD">
-    <title>Ocelová srdce: Morlock Motors</title>
   </programme>
   <programme start="20261215073500 +0000" stop="20261215083500 +0000" channel="PrimaZoom.cz@SD">
     <title>Ve stopách Odyssea</title>
@@ -6362,6 +6342,9 @@
   <programme start="20261217121500 +0000" stop="20261217131000 +0000" channel="TVBarrandov.cz@SD">
     <title>Popelka</title>
   </programme>
+  <programme start="20261217131000 +0000" stop="20261217141000 +0000" channel="TVBarrandov.cz@SD">
+    <title>Poklad z půdy</title>
+  </programme>
   <programme start="20261215063500 +0000" stop="20261215074500 +0000" channel="TVNoe.cz@SD">
     <title>Když bolí duše</title>
   </programme>
@@ -6632,20 +6615,11 @@
   <programme start="20261217120000 +0000" stop="20261217131000 +0000" channel="TVNoe.cz@SD">
     <title>Brána poutníků</title>
   </programme>
-  <programme start="20261215070000 +0000" stop="20261215071000 +0000" channel="V1.cz">
-    <title>Východočeské zprávy</title>
+  <programme start="20261217131000 +0000" stop="20261217134000 +0000" channel="TVNoe.cz@SD">
+    <title>Obnova objektu Libušín po požáru</title>
   </programme>
-  <programme start="20261215071000 +0000" stop="20261215071100 +0000" channel="V1.cz">
-    <title>Počasí</title>
-  </programme>
-  <programme start="20261215071100 +0000" stop="20261215073000 +0000" channel="V1.cz">
-    <title>Týden v regionech</title>
-  </programme>
-  <programme start="20261215073000 +0000" stop="20261215073500 +0000" channel="V1.cz">
-    <title>Kam vyrazit v Královéhradeckém kraji</title>
-  </programme>
-  <programme start="20261215073500 +0000" stop="20261215073800 +0000" channel="V1.cz">
-    <title>Kam vyrazit v Pardubickém kraji</title>
+  <programme start="20261217134000 +0000" stop="20261217140000 +0000" channel="TVNoe.cz@SD">
+    <title>Generální audience papeže Lva XIV.</title>
   </programme>
   <programme start="20261215073800 +0000" stop="20261215074500 +0000" channel="V1.cz">
     <title>Na cestách Královéhradeckým krajem</title>
@@ -7961,6 +7935,27 @@
   <programme start="20261217130000 +0000" stop="20261217131000 +0000" channel="V1.cz">
     <title>Východočeské zprávy</title>
   </programme>
+  <programme start="20261217131000 +0000" stop="20261217131100 +0000" channel="V1.cz">
+    <title>Počasí</title>
+  </programme>
+  <programme start="20261217131100 +0000" stop="20261217131500 +0000" channel="V1.cz">
+    <title>Hradecký expres</title>
+  </programme>
+  <programme start="20261217131500 +0000" stop="20261217132000 +0000" channel="V1.cz">
+    <title>Na minutku</title>
+  </programme>
+  <programme start="20261217132000 +0000" stop="20261217132400 +0000" channel="V1.cz">
+    <title>Kultura v Hradci Králové</title>
+  </programme>
+  <programme start="20261217132400 +0000" stop="20261217132500 +0000" channel="V1.cz">
+    <title>Kulturní servis</title>
+  </programme>
+  <programme start="20261217132500 +0000" stop="20261217134000 +0000" channel="V1.cz">
+    <title>Východočeská doprava</title>
+  </programme>
+  <programme start="20261217134000 +0000" stop="20261217135000 +0000" channel="V1.cz">
+    <title>Host českého rozhlasu Hradec Králové</title>
+  </programme>
   <programme start="20261215070500 +0000" stop="20261215084000 +0000" channel="Cinemax2.cz@Czechia">
     <title>Rozkosze ogrodu ziemskiego</title>
     <desc>Fermín (Fernando Colomo), doświadczony malarz u schyłku kariery, zauważa u siebie niepokojące drżenie dłoni. Na granicy bankructwa przenosi się do skromnej pracowni w starym garażu, którą dzieli z przyjacielem Javirem (Javier de Juan), odnoszącym sukcesy artystą. Wkrótce dołącza do nich syn Fermína, Pablo (Pablo Colomo), także malarz, który wraca po długiej podróży po Indiach. Trójka próbuje ułoży</desc>
@@ -8116,6 +8111,9 @@
   <programme start="20261217112500 +0000" stop="20261217132000 +0000" channel="Cinemax2.cz@Czechia">
     <title>Ztracené písně</title>
   </programme>
+  <programme start="20261217132000 +0000" stop="20261217145500 +0000" channel="Cinemax2.cz@Czechia">
+    <title>Nebe zaslíbené</title>
+  </programme>
   <programme start="20261215065000 +0000" stop="20261215083500 +0000" channel="Cinemax2.cz@Romania">
     <title>Únos Arabelly</title>
   </programme>
@@ -8214,6 +8212,9 @@
   </programme>
   <programme start="20261217112500 +0000" stop="20261217132000 +0000" channel="Cinemax2.cz@Romania">
     <title>Ztracené písně</title>
+  </programme>
+  <programme start="20261217132000 +0000" stop="20261217145500 +0000" channel="Cinemax2.cz@Romania">
+    <title>Nebe zaslíbené</title>
   </programme>
   <programme start="20261215065000 +0000" stop="20261215082000 +0000" channel="Cinemax.cz@Czechia">
     <title>Všechno dobře dopadne</title>
@@ -8538,6 +8539,9 @@
   </programme>
   <programme start="20261217120500 +0000" stop="20261217134000 +0000" channel="HBO2.cz@SD">
     <title>Našli jsme se</title>
+  </programme>
+  <programme start="20261217134000 +0000" stop="20261217152000 +0000" channel="HBO2.cz@SD">
+    <title>Zlouni</title>
   </programme>
   <programme start="20261215064500 +0000" stop="20261215081500 +0000" channel="HBO3.cz@SD">
     <title>Íá</title>
@@ -9052,12 +9056,6 @@
   <programme start="20261217130500 +0000" stop="20261217145500 +0000" channel="NovaCinema.cz">
     <title>Byl jednou jeden princ</title>
   </programme>
-  <programme start="20261215062000 +0000" stop="20261215071000 +0000" channel="WarnerTV.cz@SD">
-    <title>Lovci odpadu</title>
-  </programme>
-  <programme start="20261215071000 +0000" stop="20261215073500 +0000" channel="WarnerTV.cz@SD">
-    <title>Jak se to dělá</title>
-  </programme>
   <programme start="20261215073500 +0000" stop="20261215080500 +0000" channel="WarnerTV.cz@SD">
     <title>Jak se to dělá</title>
   </programme>
@@ -9262,9 +9260,6 @@
   <programme start="20261217125000 +0000" stop="20261217143000 +0000" channel="WarnerTV.cz@SD">
     <title>Záchrana statku</title>
   </programme>
-  <programme start="20261215064000 +0000" stop="20261215073000 +0000" channel="AnimalPlanet.cz@SD">
-    <title>Záchrana statku</title>
-  </programme>
   <programme start="20261215073000 +0000" stop="20261215082500 +0000" channel="AnimalPlanet.cz@SD">
     <title>Dr. Jeff: Veterinář ze Skalnatých hor</title>
   </programme>
@@ -9454,9 +9449,6 @@
   <programme start="20261217130000 +0000" stop="20261217140000 +0000" channel="AnimalPlanet.cz@SD">
     <title>Zvířecí obydlí</title>
   </programme>
-  <programme start="20261215070000 +0000" stop="20261215073000 +0000" channel="DiscoveryChannel.cz@SD">
-    <title>Jak se to dělá</title>
-  </programme>
   <programme start="20261215073000 +0000" stop="20261215080000 +0000" channel="DiscoveryChannel.cz@SD">
     <title>Jak to dělají?</title>
   </programme>
@@ -9636,9 +9628,6 @@
   </programme>
   <programme start="20261217130000 +0000" stop="20261217150000 +0000" channel="DiscoveryChannel.cz@SD">
     <title>Záchrana statku</title>
-  </programme>
-  <programme start="20261215064000 +0000" stop="20261215073000 +0000" channel="NationalGeographic.cz@SD">
-    <title>Záchrana na zledovatělé silnici</title>
   </programme>
   <programme start="20261215073000 +0000" stop="20261215082000 +0000" channel="NationalGeographic.cz@SD">
     <title>Stavíme Evropu</title>
@@ -9833,6 +9822,9 @@
     <title>Evropa z výšky</title>
   </programme>
   <programme start="20261217123000 +0000" stop="20261217132000 +0000" channel="NationalGeographic.cz@SD">
+    <title>Aljaška: Noví osadníci</title>
+  </programme>
+  <programme start="20261217132000 +0000" stop="20261217141000 +0000" channel="NationalGeographic.cz@SD">
     <title>Aljaška: Noví osadníci</title>
   </programme>
   <programme start="20261215065000 +0000" stop="20261215075000 +0000" channel="Spektrum.cz@SD">
@@ -10036,8 +10028,8 @@
   <programme start="20261217123500 +0000" stop="20261217132500 +0000" channel="Spektrum.cz@SD">
     <title>Evropské víkendy s Michaelem</title>
   </programme>
-  <programme start="20261215063000 +0000" stop="20261215073000 +0000" channel="ViasatExplore.cz@SD">
-    <title>Obrovské stavitelské chyby</title>
+  <programme start="20261217132500 +0000" stop="20261217142000 +0000" channel="Spektrum.cz@SD">
+    <title>Život v sevření mrazu – Port Protection</title>
   </programme>
   <programme start="20261215073000 +0000" stop="20261215082500 +0000" channel="ViasatExplore.cz@SD">
     <title>Novodobá zlatá horečka v Austrálii?</title>
@@ -10207,6 +10199,9 @@
   <programme start="20261217121000 +0000" stop="20261217131000 +0000" channel="ViasatExplore.cz@SD">
     <title>Ridleova cena</title>
   </programme>
+  <programme start="20261217131000 +0000" stop="20261217140000 +0000" channel="ViasatExplore.cz@SD">
+    <title>Ridleova cena</title>
+  </programme>
   <programme start="20261215070500 +0000" stop="20261215080500 +0000" channel="ViasatHistory.cz@SD">
     <title>Králové - vraždící monstra</title>
   </programme>
@@ -10357,9 +10352,6 @@
   <programme start="20261217130500 +0000" stop="20261217140000 +0000" channel="ViasatHistory.cz@SD">
     <title>Anna Boleynová a Alžběta I : Ve stínu Toweru</title>
   </programme>
-  <programme start="20261215062500 +0000" stop="20261215073000 +0000" channel="ViasatNature.cz@SD">
-    <title>Vodní říše - Tajemství života</title>
-  </programme>
   <programme start="20261215073000 +0000" stop="20261215085000 +0000" channel="ViasatNature.cz@SD">
     <title>Dravci afrického nebe</title>
   </programme>
@@ -10506,6 +10498,9 @@
   </programme>
   <programme start="20261217123500 +0000" stop="20261217134000 +0000" channel="ViasatNature.cz@SD">
     <title>Mocné řeky</title>
+  </programme>
+  <programme start="20261217134000 +0000" stop="20261217144500 +0000" channel="ViasatNature.cz@SD">
+    <title>Vodní říše - Tajemství života</title>
   </programme>
   <programme start="20261215070000 +0000" stop="20261215080000 +0000" channel="MusicBoxDance.cz@SD">
     <title>Night Club</title>
@@ -11220,8 +11215,8 @@
   <programme start="20261217120000 +0000" stop="20261217133000 +0000" channel="RetroMusicTV.cz">
     <title>Republika</title>
   </programme>
-  <programme start="20261215065500 +0000" stop="20261215072500 +0000" channel="DisneyChannel.cz@SD">
-    <title>Spidey a Avengers: Halloweenský speciál</title>
+  <programme start="20261217133000 +0000" stop="20261217150000 +0000" channel="RetroMusicTV.cz">
+    <title>Rekreace</title>
   </programme>
   <programme start="20261215072500 +0000" stop="20261215075500 +0000" channel="DisneyChannel.cz@SD">
     <title>Spidey a jeho úžasní přátelé</title>
@@ -11694,8 +11689,11 @@
   <programme start="20261217130000 +0000" stop="20261217131000 +0000" channel="DisneyChannel.cz@SD">
     <title>Blue</title>
   </programme>
-  <programme start="20261215070500 +0000" stop="20261215073000 +0000" channel="Nickelodeon.cz@SD">
-    <title>Hlasiťákovi</title>
+  <programme start="20261217131000 +0000" stop="20261217132500 +0000" channel="DisneyChannel.cz@SD">
+    <title>Blue</title>
+  </programme>
+  <programme start="20261217132500 +0000" stop="20261217135000 +0000" channel="DisneyChannel.cz@SD">
+    <title>Sofie První: Královská kouzla</title>
   </programme>
   <programme start="20261215073000 +0000" stop="20261215075000 +0000" channel="Nickelodeon.cz@SD">
     <title>Patrikova hvězdná show</title>
@@ -12165,6 +12163,12 @@
   <programme start="20261217130500 +0000" stop="20261217133000 +0000" channel="Nickelodeon.cz@SD">
     <title>Hlasiťákovi</title>
   </programme>
+  <programme start="20261217133000 +0000" stop="20261217134000 +0000" channel="Nickelodeon.cz@SD">
+    <title>Neznámy pořad</title>
+  </programme>
+  <programme start="20261217134000 +0000" stop="20261217135000 +0000" channel="Nickelodeon.cz@SD">
+    <title>Neznámy pořad</title>
+  </programme>
   <programme start="20261215050000 +0000" stop="20261215080000 +0000" channel="CNNPrimaNews.cz@SD">
     <title>Nový den</title>
   </programme>
@@ -12359,21 +12363,6 @@
   </programme>
   <programme start="20261217123000 +0000" stop="20261217141500 +0000" channel="CNNPrimaNews.cz@SD">
     <title>České zájmy v Evropě</title>
-  </programme>
-  <programme start="20261215070000 +0000" stop="20261215071000 +0000" channel="Russia.24.cz">
-    <title>Zprávy</title>
-  </programme>
-  <programme start="20261215071000 +0000" stop="20261215072000 +0000" channel="Russia.24.cz">
-    <title>Ekonomika</title>
-  </programme>
-  <programme start="20261215072000 +0000" stop="20261215073000 +0000" channel="Russia.24.cz">
-    <title>Sport</title>
-  </programme>
-  <programme start="20261215073000 +0000" stop="20261215073500 +0000" channel="Russia.24.cz">
-    <title>Zprávy</title>
-  </programme>
-  <programme start="20261215073500 +0000" stop="20261215074000 +0000" channel="Russia.24.cz">
-    <title>Zprávy</title>
   </programme>
   <programme start="20261215074000 +0000" stop="20261215080000 +0000" channel="Russia.24.cz">
     <title>Chování. Telekomunikace</title>
@@ -13400,5 +13389,20 @@
   </programme>
   <programme start="20261217130000 +0000" stop="20261217131000 +0000" channel="Russia.24.cz">
     <title>Zprávy</title>
+  </programme>
+  <programme start="20261217131000 +0000" stop="20261217132000 +0000" channel="Russia.24.cz">
+    <title>Ekonomika</title>
+  </programme>
+  <programme start="20261217132000 +0000" stop="20261217133000 +0000" channel="Russia.24.cz">
+    <title>Sport</title>
+  </programme>
+  <programme start="20261217133000 +0000" stop="20261217133500 +0000" channel="Russia.24.cz">
+    <title>Zprávy</title>
+  </programme>
+  <programme start="20261217133500 +0000" stop="20261217134000 +0000" channel="Russia.24.cz">
+    <title>Zprávy</title>
+  </programme>
+  <programme start="20261217134000 +0000" stop="20261217135000 +0000" channel="Russia.24.cz">
+    <title>Ekonomika</title>
   </programme>
 </tv>
