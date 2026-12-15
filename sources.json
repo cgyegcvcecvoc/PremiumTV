@@ -107,7 +107,7 @@
     {
       "name": "doms9-events",
       "type": "m3u",
-      "enabled": true,
+      "enabled": false,
       "url": "https://raw.githubusercontent.com/doms9/iptv/default/M3U8/events.m3u8",
       "github": {
         "repo": "doms9/iptv",
@@ -118,7 +118,37 @@
         "https://gitlab.com/doms9/iptv/-/raw/default/M3U8/events.m3u8"
       ],
       "mirror_note": "GitLab publishes the byte-identical events file (verified 2026-11-27), so it is the backup address when raw.githubusercontent.com does not answer. Codeberg also mirrors this project, but on 2026-11-27 its copy held 205 of the 381 entries, so it is deliberately not configured.",
-      "note": "The dedicated live-events half of doms9/iptv, separated from its base channel list and refreshed hourly. Measured on 2026-11-27: 381 entries, 380 unique URLs, 378 not in the published playlist and 376 new to the whole corpus; 335 entries parse into 176 fixtures, and 48 of those fixtures carry more than one feed. This is the source that gives live events a second address per game instead of one feed per card; every link is re-checked here like any other source."
+      "note": "The dedicated live-events half of doms9/iptv, separated from its base channel list and refreshed hourly. Measured on 2026-11-27: 381 entries, 380 unique URLs, 378 not in the published playlist and 376 new to the whole corpus; 335 entries parse into 176 fixtures, and 48 of those fixtures carry more than one feed. This is the source that gives live events a second address per game instead of one feed per card; every link is re-checked here like any other source.",
+      "disabled_by": "source-verification",
+      "disabled_utc": "2026-12-15T12:42:30Z",
+      "disabled_reason": "Verification rate under 10% for 3 consecutive runs: 1/235 (0.4%) 20261215T123014Z-3082, 10/265 (3.8%) 20261210T152550Z-3730, 11/317 (3.5%) 20261209T232237Z-3226.",
+      "verification": {
+        "threshold": 0.1,
+        "strikes": 3,
+        "evidence": [
+          {
+            "run_id": "20261215T123014Z-3082",
+            "started_utc": "2026-12-15T12:30:14Z",
+            "working": 1,
+            "probed": 235,
+            "rate": 0.004
+          },
+          {
+            "run_id": "20261210T152550Z-3730",
+            "started_utc": "2026-12-10T15:25:50Z",
+            "working": 10,
+            "probed": 265,
+            "rate": 0.038
+          },
+          {
+            "run_id": "20261209T232237Z-3226",
+            "started_utc": "2026-12-09T23:22:37Z",
+            "working": 11,
+            "probed": 317,
+            "rate": 0.035
+          }
+        ]
+      }
     },
     {
       "name": "xtemus",
@@ -495,16 +525,16 @@
         "enabled": true,
         "group": "Sports",
         "max_links": 4,
-           "aliases": [
-    "NFL RedZone US",
-    "NFL Red Zone",
-    "NFLRedZone.us",
-    "NFL RedZone HD",
-    "NFL Sunday Ticket RedZone",
-    "NFL RedZone (DAMITV)"
-   ],
-   "country": "us",
-   "note": "Sunday whip-around feed. Kept separate from the game-by-game event feeds; verified links land in Sports with backups. The channel only broadcasts during Sunday game windows, so its event feeds answer 404 midweek and a working link must be re-verified (never assumed) before it is published; the nightly hunt owns that."
+        "aliases": [
+          "NFL RedZone US",
+          "NFL Red Zone",
+          "NFLRedZone.us",
+          "NFL RedZone HD",
+          "NFL Sunday Ticket RedZone",
+          "NFL RedZone (DAMITV)"
+        ],
+        "country": "us",
+        "note": "Sunday whip-around feed. Kept separate from the game-by-game event feeds; verified links land in Sports with backups. The channel only broadcasts during Sunday game windows, so its event feeds answer 404 midweek and a working link must be re-verified (never assumed) before it is published; the nightly hunt owns that."
       }
     ],
     "_blocklist_comment": "URL fragments that must never be collected: feeds that are publicly listed under a channel they do not actually carry.",
@@ -765,5 +795,6 @@
         "note": "Per-country guides published at https://epg.pw/xmltv.html?lang=en (21 countries)."
       }
     ]
-  }
+  },
+  "updated_utc": "2026-12-15T12:42:30Z"
 }

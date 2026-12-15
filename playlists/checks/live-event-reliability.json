@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generated_utc": "2026-12-10T15:35:40Z",
+  "generated_utc": "2026-12-15T12:40:28Z",
   "playlist": "playlists/PremiumTV.m3u",
-  "scrape_run_id": "20261210T152550Z-3730",
+  "scrape_run_id": "20261215T123014Z-3082",
   "health_check_completed": true,
   "exact_url_evidence_available": true,
   "policy": {
@@ -13,8 +13,52 @@
     "minimum_origin_families": 2,
     "duplicate_urls_count_once": true
   },
-  "fixture_count": 0,
+  "fixture_count": 1,
   "compliant_count": 0,
-  "deficit_count": 0,
-  "fixtures": []
+  "deficit_count": 1,
+  "fixtures": [
+    {
+      "sport": "NBA Basketball",
+      "league": "NBA",
+      "home": "Los Angeles Lakers",
+      "away": "New Orleans Pelicans",
+      "title": "Los Angeles Lakers vs. New Orleans Pelicans",
+      "key": "nbabasketball|losangeleslakers|neworleanspelicans",
+      "feed_count": 1,
+      "confirmed_feed_count": 1,
+      "confirmed_primary_count": 1,
+      "confirmed_backup_count": 0,
+      "primary_ready": false,
+      "backup_ready": false,
+      "origin_families": [
+        "amazonaws.com"
+      ],
+      "providers": [
+        "SPRTSPASS"
+      ],
+      "ingest_sources": [
+        "doms9",
+        "doms9-events"
+      ],
+      "policy_met": false,
+      "deficits": [
+        "needs 1 more confirmed primary feed(s)",
+        "needs 1 more confirmed dedicated backup feed(s)",
+        "needs 1 more independent origin family/families"
+      ],
+      "feeds": [
+        {
+          "fingerprint": "fe0ac9214930",
+          "role": "primary",
+          "status": "reachable",
+          "provider": "SPRTSPASS",
+          "origin_family": "amazonaws.com",
+          "ingest_sources": [
+            "doms9",
+            "doms9-events"
+          ]
+        }
+      ]
+    }
+  ]
 }
