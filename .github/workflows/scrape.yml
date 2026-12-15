@@ -410,8 +410,22 @@ jobs:
           fi
           git commit -m "Scraper run: $SCRAPER_LABEL ($(TZ=America/New_York date '+%Y-%m-%d %H:%M %Z'))"
           # Scheduled runs update main. Manual runs update only the selected branch.
+          # The build-log bots and the guide build push to this branch while the
+          # scrape runs (run 49530761168 lost all three attempts this way), and a
+          # plain `git pull --rebase` refuses on a dirty tree or stops on a
+          # conflict. android-build.yml already solved this; copy its loop.
+          # --autostash covers generated files the add list does not stage, and
+          # during a rebase -X theirs resolves conflicts in favour of the commit
+          # being replayed - this run's freshly published output.
           for i in 1 2 3; do
-            git pull --rebase origin "$GITHUB_REF_NAME" && git push origin "HEAD:$GITHUB_REF_NAME" && exit 0
+            git rebase --abort >/dev/null 2>&1 || true
+            if git pull --rebase --autostash -X theirs origin "$GITHUB_REF_NAME"; then
+              git push origin "HEAD:$GITHUB_REF_NAME" && exit 0
+            fi
+            echo "Rebase over the concurrent push failed; merging instead."
+            git rebase --abort >/dev/null 2>&1 || true
+            git merge --no-edit -X ours origin "$GITHUB_REF_NAME" || true
+            git push origin "HEAD:$GITHUB_REF_NAME" && exit 0
             sleep 5
           done
           exit 1
@@ -452,8 +466,19 @@ jobs:
           fi
           git commit -m "Scraper diagnostics (publishing blocked): $SCRAPER_LABEL ($(TZ=America/New_York date '+%Y-%m-%d %H:%M %Z'))"
           # Scheduled runs update main. Manual runs update only the selected branch.
+          # Same hardened loop as the publish step above: concurrent pushes from
+          # the build-log bots make a plain pull --rebase fail, and a refused run
+          # must still get its diagnostics onto the branch - that commit is what
+          # reopens the 36h gate next cycle.
           for i in 1 2 3; do
-            git pull --rebase origin "$GITHUB_REF_NAME" && git push origin "HEAD:$GITHUB_REF_NAME" && exit 0
+            git rebase --abort >/dev/null 2>&1 || true
+            if git pull --rebase --autostash -X theirs origin "$GITHUB_REF_NAME"; then
+              git push origin "HEAD:$GITHUB_REF_NAME" && exit 0
+            fi
+            echo "Rebase over the concurrent push failed; merging instead."
+            git rebase --abort >/dev/null 2>&1 || true
+            git merge --no-edit -X ours origin "$GITHUB_REF_NAME" || true
+            git push origin "HEAD:$GITHUB_REF_NAME" && exit 0
             sleep 5
           done
           exit 1
