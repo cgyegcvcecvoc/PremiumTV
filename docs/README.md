@@ -8,7 +8,7 @@ server, no build step — published with GitHub Pages.
 
 ## What the page does
 
-- **Download the apps.** The latest complete Stable release (currently **1.1.38** — steadier shelves on every client: no country or live playlist keeps a one-channel category, the per-category files can no longer advertise a retired event link, and the web player filters its library once per change, on Android TV, macOS, Linux and web). Every asset (Android APK, macOS .dmg/.pkg for Intel and Apple Silicon, Linux AppImage/.deb/tarball), file sizes, SHA-256 checksums and install help — all linking at the GitHub release assets. The build is promoted only after its APK and all four Mac installers are published, so the page never replaces working downloads with empty links. Retired preview builds are never listed.
+- **Download the apps.** The latest complete Stable release (currently **1.1.39** — the clickable side player on every client: one click on the docked picture grows the web player, both apps carry the tokenised light theme, and the scrape pipeline publishes again, on Android TV, macOS, Linux and web). Every asset (Android APK, macOS .dmg/.pkg for Intel and Apple Silicon, Linux AppImage/.deb/tarball), file sizes, SHA-256 checksums and install help — all linking at the GitHub release assets. The build is promoted only after its APK and all four Mac installers are published, so the page never replaces working downloads with empty links. Retired preview builds are never listed.
 - **The best working M3U for your country.** The page detects the visitor's
   country in their browser (ipwho.is / ipapi.co / country.is — nothing is sent
   to us), preselects it, and offers the country's confirmed-working playlist:
@@ -26,13 +26,13 @@ server, no build step — published with GitHub Pages.
   to. The page also re-fetches `docs/data/changelog.json` from the repository
   and picks up entries added after the page was deployed.
 
-## Current stable: 1.1.38
+## Current stable: 1.1.39
 
-1.1.38 settles the shelves. A category that survived the 1.1.37 rebuild in the merged playlist could still be a lone channel inside one country's file, so the country and live playlists now fold those the same way; a nightly deep check that retires a dead event link can no longer leave a per-category file advertising it; and the web player keeps its filtered library between repaints instead of rebuilding it on every keystroke. NFL RedZone, whose only public feeds answer 404 outside Sunday game windows, stays a tracked priority channel and returns automatically once a feed verifies. Everything from 1.1.37 is included — Surprise me, the folded categories and the holiday look through 6 January. Full notes: [`release-notes-1.1.38.md`](../release-notes-1.1.38.md).
+1.1.39 makes the side player clickable and the pipeline honest. On the web, clicking the docked picture now grows the player the way Android and macOS already did, and the connection overlay no longer swallows the tap; both apps gain the light theme from the shared tokens, with the dark palette unchanged; a refused scrape run commits its diagnostics, so the 36-hour publish gate reopens instead of wedging for ever, and the schedule guard counts a 14-hour-late slot as the gap it is. Everything from 1.1.38 is included — Steadier shelves, the folded categories and NFL RedZone's return. Full notes: [`release-notes-1.1.39.md`](../release-notes-1.1.39.md).
 
-It installs in place over every earlier build: Android `101380000` is above
+It installs in place over every earlier build: Android `101390000` is above
 every released versionCode, and the Mac DMG replaces the old copy. Builds from
-1.1.0 on (and every 1.0.4–1.0.9 build through their own updater) find 1.1.36 in
+1.1.0 on (and every 1.0.4–1.0.9 build through their own updater) find 1.1.39 in
 **Settings → App updates**; the downloaded installer is checksum-verified before
 it is opened.
 
