@@ -1456,6 +1456,37 @@ def _connection_reason(exc: Exception) -> str:
     return type(reason).__name__
 
 
+# Transient probe failures say the host or network was unavailable, not that
+# the channel is bad. They are counted in their own per-source bucket so they
+# never feed the verification rate in scripts/source_verification.py.
+TRANSIENT_REASON_WORDS = (
+    "timeout", "timed out", "gaierror", "name or service not known",
+    "ssl", "remotedisconnected", "connection", "oserror", "incompleteread",
+    "network is unreachable", "no route to host",
+)
+
+
+def probe_failure_is_throttled(reason: str) -> bool:
+    """Whether an unverified link failed for a transient (throttled) reason.
+
+    HTTP 429, the other retryable codes (408, 425) and every 5xx are the host
+    asking us to slow down or come back later. Timeouts, DNS failures, TLS
+    errors and dropped or refused connections are network trouble. None of
+    them is evidence about the channel, so source verification excludes them
+    from the probed rate. Access refusals (401/403), unsupported schemes and
+    checker errors stay ``unverified``.
+    """
+    text = str(reason or "").strip()
+    if text.upper().startswith("HTTP "):
+        try:
+            code = int(text[5:].strip().split()[0])
+        except (ValueError, IndexError):
+            return False
+        return code in (408, 425, 429) or code >= 500
+    low = text.lower()
+    return any(word in low for word in TRANSIENT_REASON_WORDS)
+
+
 def _retry_delay(error: urllib.error.HTTPError, attempt: int) -> float:
     retry_after = error.headers.get("Retry-After") if error.headers else None
     if retry_after:
@@ -2432,6 +2463,7 @@ def count_source_results(source_stats: dict[str, dict], channels: list[Channel],
         entries_by_source[channel.source] += 1
         urls_by_source[channel.source].add(channel.url)
     status_by_url = {channel.url: channel.status for channel in channels}
+    reason_by_url = {channel.url: channel.reason for channel in channels}
 
     for name, stat in source_stats.items():
         urls = urls_by_source.get(name, set())
@@ -2443,9 +2475,18 @@ def count_source_results(source_stats: dict[str, dict], channels: list[Channel],
         )
         stat["alive"] = sum(status_by_url.get(url) == "alive" for url in urls)
         stat["dead"] = sum(status_by_url.get(url) == "dead" for url in urls)
-        stat["unverified"] = sum(status_by_url.get(url) == "unverified" for url in urls)
+        unverified_urls = [url for url in urls if status_by_url.get(url) == "unverified"]
+        # Rate limits, 5xx answers, timeouts and network errors say nothing
+        # about the channel. Keep them in their own bucket so they never drag
+        # a source's verification rate down (source_verification.probed_total).
+        stat["throttled"] = sum(
+            1 for url in unverified_urls
+            if probe_failure_is_throttled(reason_by_url.get(url, ""))
+        )
+        stat["unverified"] = len(unverified_urls) - stat["throttled"]
         stat["unchecked"] = sum(status_by_url.get(url) == "unchecked" for url in urls)
-        stat["checked"] = stat["alive"] + stat["dead"] + stat["unverified"]
+        stat["checked"] = (stat["alive"] + stat["dead"] + stat["unverified"]
+                           + stat["throttled"])
 
 
 def category_block(report: dict) -> str:
@@ -2527,15 +2568,15 @@ def make_status_markdown(report: dict) -> str:
         category_block(report),
         "## Playlist sources",
         "",
-        "| Source | Fetch | Entries | Unique URLs | Overlap | Working | Dead | Unverified |",
-        "|---|---|---:|---:|---:|---:|---:|---:|",
+        "| Source | Fetch | Entries | Unique URLs | Overlap | Working | Dead | Unverified | Throttled |",
+        "|---|---|---:|---:|---:|---:|---:|---:|---:|",
     ]
     for name, stat in report["sources"].items():
         label = f"{name} 🌱" if stat.get("promoted_by_discovery") else name
         lines.append(
             f"| {label} | {stat.get('status', 'unknown')} | {stat.get('found', 0)} | "
             f"{stat.get('unique', 0)} | {stat.get('overlap', 0)} | {stat.get('alive', 0)} | "
-            f"{stat.get('dead', 0)} | {stat.get('unverified', 0)} |"
+            f"{stat.get('dead', 0)} | {stat.get('unverified', 0)} | {stat.get('throttled', 0)} |"
         )
     # A source that declares group filters contributes fewer entries than its
     # file carries. Say so where the table is read, so "found 159" next to a
@@ -3103,6 +3144,7 @@ def main() -> int:
                 "alive": 0,
                 "dead": 0,
                 "unverified": 0,
+                "throttled": 0,
                 "unchecked": 0,
                 "checked": 0,
                 "issues": [],
@@ -3619,8 +3661,8 @@ def main() -> int:
         "sources": {
             name: {
                 key: stat.get(key)
-                for key in ("status", "found", "unique", "alive", "dead", "unverified", "error",
-                            "promoted_by_discovery")
+                for key in ("status", "found", "unique", "alive", "dead", "unverified",
+                            "throttled", "error", "promoted_by_discovery")
                 if key in stat
             }
             for name, stat in source_stats.items()

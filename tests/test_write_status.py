@@ -123,14 +123,32 @@ class WriteStatusTests(unittest.TestCase):
             sources = json.loads((out / "status.json").read_text(encoding="utf-8"))["sources"]
             self.assertEqual(sources["verification"]["pluto-us"], {
                 "run_id": "20261210T152550Z-3730", "entries": 458, "unique": 458,
-                "working": 0, "dead": 0, "unverified": 458, "probed": 458,
-                "rate": 0.0,
+                "working": 0, "dead": 0, "unverified": 458, "throttled": 0,
+                "probed": 458, "rate": 0.0,
             })
             self.assertEqual(sources["verification"]["good"]["rate"], 0.833)
             # A 4-link source is too small to judge, so it is not "the worst".
             self.assertEqual([row["name"] for row in sources["lowest"]],
                              ["pluto-us", "good"])
             self.assertEqual(sources["lowest"][0]["working"], 0)
+
+    def test_throttled_links_are_published_but_never_count_as_probed(self):
+        with tempfile.TemporaryDirectory() as temp:
+            out = Path(temp)
+            write_json(out / "report.json", {
+                "run_id": "run-1", "status": "warning",
+                "sources": {
+                    "limited": {"status": "ok", "found": 1471, "unique": 1471,
+                                "alive": 470, "dead": 0, "unverified": 1,
+                                "throttled": 1000},
+                },
+            })
+            self.assertEqual(write_status.main(["--out", str(out)]), 0)
+            block = json.loads((out / "status.json").read_text(
+                encoding="utf-8"))["sources"]["verification"]["limited"]
+            self.assertEqual(block["throttled"], 1000)
+            self.assertEqual(block["probed"], 471)
+            self.assertEqual(block["rate"], 0.998)
 
 
 if __name__ == "__main__":

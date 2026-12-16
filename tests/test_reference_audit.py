@@ -261,5 +261,26 @@ class ChannelIndexEndToEndTest(unittest.TestCase):
                 self.assertNotIn("ABC USA", body)
 
 
+class RetiredReferenceTest(unittest.TestCase):
+    """Dead reference entries are retired so errors.txt keeps only real signals."""
+
+    def test_dead_references_are_disabled_in_sources_json(self):
+        root = Path(__file__).resolve().parents[1]
+        config = json.loads((root / "sources.json").read_text(encoding="utf-8"))
+        references = {item["name"]: item for item in config["reference_checks"]}
+        for name in ("StepDaddyLiveHD", "dlive.sx"):
+            with self.subTest(name=name):
+                self.assertIs(references[name]["enabled"], False)
+                self.assertIn("Retired", references[name]["note"])
+
+    def test_the_blocked_iprtl_m3u_promotion_is_retired(self):
+        root = Path(__file__).resolve().parents[1]
+        approved = json.loads((root / "playlists" / "discovery" / "approved-sources.json")
+                              .read_text(encoding="utf-8"))
+        promoted = {item["name"]: item for item in approved["sources"]}
+        self.assertIs(promoted["m3u"]["enabled"], False)
+        self.assertIn("451", promoted["m3u"]["note"])
+
+
 if __name__ == "__main__":
     unittest.main()
