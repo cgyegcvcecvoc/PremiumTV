@@ -2,11 +2,11 @@
 
 Updated: **2026-12-15 08:32 AM EST** (2026-12-15 13:32 UTC) — _12:53 PM recheck_
 
-Total countries: **178**  |  Total confirmed working channels: **20497**
+Total countries: **178**  |  Total confirmed working channels: **20492**
 
 | Country | Working channels | Playlist file | Country EPG (`.xml`) | Raw M3U URL | Raw EPG URL |
 |---|---:|---|---|---|---|
-| USA | 4684 | [`USA.m3u`](USA.m3u) | [`USA.xml`](../../EPG/USA.xml) | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/USA.m3u` | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/USA.xml` |
+| USA | 4679 | [`USA.m3u`](USA.m3u) | [`USA.xml`](../../EPG/USA.xml) | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/USA.m3u` | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/USA.xml` |
 | International | 3323 | [`International.m3u`](International.m3u) | [`International.xml`](../../EPG/International.xml) | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/International.m3u` | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/International.xml` |
 | India | 1555 | [`India.m3u`](India.m3u) | [`India.xml`](../../EPG/India.xml) | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/India.m3u` | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/India.xml` |
 | UK | 764 | [`UK.m3u`](UK.m3u) | [`UK.xml`](../../EPG/UK.xml) | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/UK.m3u` | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/UK.xml` |
