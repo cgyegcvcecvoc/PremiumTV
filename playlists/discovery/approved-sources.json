@@ -57,7 +57,7 @@
     {
       "name": "m3u",
       "type": "m3u",
-      "enabled": true,
+      "enabled": false,
       "url": "https://raw.githubusercontent.com/iprtl/m3u/live/Pluto.m3u",
       "promoted_by": "monthly discovery",
       "promoted_utc": "2026-10-01T15:38:44Z",
@@ -65,7 +65,7 @@
       "new_links": 662,
       "sample_checked": 12,
       "sample_working_ratio": 0.833,
-      "note": "Auto-promoted by the monthly discovery engine on 2026-10-01T15:38:44Z: 662 new links, 10/12 of the sample working, score 88.3. Set \"enabled\": false here or delete this entry to roll back.",
+      "note": "Auto-promoted by the monthly discovery engine on 2026-10-01T15:38:44Z: 662 new links, 10/12 of the sample working, score 88.3. Retired 2026-12-16: upstream iprtl/m3u returns HTTP 451 on every fetch; pluto-us now imports the Pluto lineup API directly.",
       "github": {
         "repo": "iprtl/m3u",
         "path": "Pluto.m3u",

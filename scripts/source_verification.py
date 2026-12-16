@@ -2,13 +2,21 @@
 """Per-source verification rates and the three-strike demotion rule.
 
 Every checked scrape already records, for each source, how many of its links
-were confirmed working, dead, or left unverified. This module turns those raw
-counts into one honest number per source - the verification rate
-``working / probed`` - and applies the policy the work order asks for:
+were confirmed working, dead, or left unverified, and how many could not be
+checked because the host was throttling or the network failed (``throttled``).
+This module turns those raw counts into one honest number per source - the
+verification rate ``working / probed``, where ``probed`` counts only links
+that produced a verdict about the channel, never throttled ones. It applies
+the policy the work order asks for:
 
     A source whose verification rate stays under 10% for three consecutive
-    runs is demoted to ``"enabled": false`` in
-    ``playlists/discovery/approved-sources.json``, with the reason recorded.
+    runs is demoted to ``"enabled": false`` in the root ``sources.json``, with
+    the reason recorded.
+
+The root ``sources.json`` is the one demotion target: it is the hand-configured
+source list, and it holds every source the policy is meant to judge. The
+discovery-promoted ``playlists/discovery/approved-sources.json`` belongs to
+``scripts/discover.py`` and is never written here.
 
 The rule only ever touches sources it has judged. A source with no history, a
 run where the source was not fetched, or fewer than ``MIN_ENTRIES`` probed
@@ -27,9 +35,9 @@ Sub-commands (the shared options come *before* the sub-command, like
 
 ``check`` prints the table and never writes. It exits 0 when nothing is due;
 add ``--fail-on-pending`` to make a due demotion fail the step. ``apply``
-writes the approved-sources document. ``probe-pluto`` is the live diagnosis
-for the ``pluto-us`` source (see below); it needs the network, and every test
-here runs offline.
+writes the demotions into root ``sources.json``. ``probe-pluto`` is the live
+diagnosis for the ``pluto-us`` source (see below); it needs the network, and
+every test here runs offline.
 
 Why pluto-us needs its own probe
 --------------------------------
@@ -62,7 +70,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_HISTORY = ROOT / "playlists" / "run-history.jsonl"
-DEFAULT_APPROVED = ROOT / "playlists" / "discovery" / "approved-sources.json"
+DEFAULT_SOURCES = ROOT / "sources.json"
 
 # The policy. A rate under 10% is "never verifies"; three runs in a row is a
 # pattern; fewer than 10 probed links in a run cannot establish a rate.
@@ -88,13 +96,19 @@ import pluto as pluto_source  # noqa: E402
 def probed_total(stats: dict) -> int:
     """How many links a source actually probed in one run.
 
-    ``alive + dead + unverified`` is the set the checker looked at. A source
-    that only fetched (no check) reports zeros there, so fall back to the
-    unique link count before giving up on the run.
+    ``alive + dead + unverified`` is the set that can judge a source. The
+    ``throttled`` bucket (rate limits, 5xx answers, timeouts, DNS/TLS and
+    connection failures) is evidence about the network, not about the
+    channels, so it is never counted here. Older history entries carry no
+    ``throttled`` key; their ``unverified`` count already holds everything.
+
+    A source that only fetched (no check) reports zeros, so fall back to the
+    unique link count before giving up on the run - but never when a check
+    bucket exists: a source whose links were all throttled probed nothing.
     """
-    total = sum(int(stats.get(key) or 0) for key in ("alive", "dead", "unverified"))
-    if total > 0:
-        return total
+    buckets = ("alive", "dead", "unverified")
+    if any(key in stats for key in (*buckets, "throttled")):
+        return sum(int(stats.get(key) or 0) for key in buckets)
     return int(stats.get("unique") or stats.get("found") or 0)
 
 
@@ -118,6 +132,7 @@ def source_snapshot(stats: dict, run_id: str = "") -> dict:
         "working": working,
         "dead": int(stats.get("dead") or 0),
         "unverified": int(stats.get("unverified") or 0),
+        "throttled": int(stats.get("throttled") or 0),
         "probed": total,
         "rate": round(working / total, 3) if total > 0 else None,
     }
@@ -257,7 +272,7 @@ def judge_source(name: str, runs: list[dict], threshold: float = THRESHOLD,
 
 def judge(history: list[dict], approved: dict, threshold: float = THRESHOLD,
           strikes: int = STRIKES, min_entries: int = MIN_ENTRIES) -> list[dict]:
-    """Judge every source the approved-sources document lists."""
+    """Judge every source the source document lists."""
     verdicts = []
     for entry in approved.get("sources") or []:
         if not isinstance(entry, dict):
@@ -352,8 +367,8 @@ def probe_pluto(sample: int = 5, timeout: float = 20.0) -> int:
 # --------------------------------------------------------------------------- #
 def cmd_check(args: argparse.Namespace) -> int:
     history = load_history(Path(args.history))
-    approved = load_json(Path(args.approved))
-    verdicts = judge(history, approved, args.threshold, args.strikes, args.min_entries)
+    document = load_json(Path(args.sources))
+    verdicts = judge(history, document, args.threshold, args.strikes, args.min_entries)
     print(render_table(verdicts))
     pending = [v["name"] for v in verdicts if v["state"] == "pending"]
     print()
@@ -369,13 +384,12 @@ def cmd_check(args: argparse.Namespace) -> int:
     return 1 if (pending and args.fail_on_pending) else 0
 
 
-def demote_in(path: Path, history: list[dict], args: argparse.Namespace,
-              table: bool = True) -> list[str]:
-    """Judge one source document against the history and write its demotions.
+def demote_in(path: Path, history: list[dict], args: argparse.Namespace) -> list[str]:
+    """Judge the source document against the history and write its demotions.
 
-    Both files have the same shape - ``{"sources": [...]}`` - so the same rule,
-    the same evidence block and the same idempotency apply to each. A name is
-    never demoted in one file and ignored in the other.
+    Root ``sources.json`` is the one target: the same rule, the same evidence
+    block and the same idempotency apply to every entry it lists, and no other
+    file is touched.
     """
     if not path.exists():
         return []
@@ -384,23 +398,14 @@ def demote_in(path: Path, history: list[dict], args: argparse.Namespace,
     document, changed = apply_demotions(document, verdicts, args.now, args.threshold, args.strikes)
     if changed:
         path.write_text(json.dumps(document, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-    if table:
-        print(render_table(verdicts))
-        print()
+    print(render_table(verdicts))
+    print()
     return changed
 
 
 def cmd_apply(args: argparse.Namespace) -> int:
     history = load_history(Path(args.history))
-    changed = demote_in(Path(args.approved), history, args)
-    if args.sources:
-        # sources.json is the hand-configured list. Without this pass the rule
-        # could only reach discovery-promoted sources, and every source the work
-        # order names (pluto-us, plex-live, doms9-events, aria-plus) lives here.
-        extra = demote_in(Path(args.sources), history, args, table=False)
-        if extra:
-            print(f"[sources] demoted in {args.sources}: {', '.join(extra)}")
-        changed += extra
+    changed = demote_in(Path(args.sources), history, args)
     print(f"[sources] demoted {len(changed)} source(s): {', '.join(changed) if changed else 'none'}")
     return 0
 
@@ -413,10 +418,8 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__,
                                      formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--history", default=str(DEFAULT_HISTORY))
-    parser.add_argument("--approved", default=str(DEFAULT_APPROVED))
-    parser.add_argument("--sources", default="",
-                        help="also apply the rule to this source file (e.g. sources.json); "
-                             "empty means only approved-sources.json")
+    parser.add_argument("--sources", default=str(DEFAULT_SOURCES),
+                        help="source document to judge and demote (default: sources.json)")
     parser.add_argument("--threshold", type=float, default=THRESHOLD,
                         help="verification rate below which a run counts as failing")
     parser.add_argument("--strikes", type=int, default=STRIKES,
@@ -430,8 +433,7 @@ def main(argv: list[str] | None = None) -> int:
                         help="check: exit 1 when a demotion is due")
     sub = parser.add_subparsers(dest="command", required=True)
     sub.add_parser("check", help="report rates and pending demotions; never writes")
-    sub.add_parser("apply", help="write the demotions into approved-sources.json "
-                                  "(and --sources, when given)")
+    sub.add_parser("apply", help="write the demotions into sources.json")
     probe = sub.add_parser("probe-pluto", help="live diagnosis of the pluto-us source")
     probe.add_argument("--sample", type=int, default=5)
     probe.add_argument("--timeout", type=float, default=20.0)

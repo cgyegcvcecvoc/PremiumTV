@@ -2,22 +2,27 @@
 
 The rule under test is the one the work order states: a source whose
 verification rate stays under 10% for three consecutive runs is demoted in
-``playlists/discovery/approved-sources.json``, with the reason recorded. The
-tests also pin the safety rails - no history, no demotion; a 10% run resets the
-streak; an already-disabled entry is never rewritten.
+root ``sources.json``, with the reason recorded. The tests also pin the safety
+rails - no history, no demotion; a 10% run resets the streak; an already-disabled
+entry is never rewritten - and that ``apply`` writes the one file the scrape
+workflow stages, so the commit tree stays clean.
 """
 from __future__ import annotations
 
 import io
 import json
+import subprocess
 import sys
 import tempfile
 import unittest
+import urllib.error
 from contextlib import redirect_stdout
 from pathlib import Path
+from unittest.mock import patch
 
 REPO = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(REPO / "scripts"))
+import scraper  # noqa: E402
 import source_verification as sv  # noqa: E402
 
 
@@ -30,14 +35,16 @@ def run(run_id: str, sources: dict, checked: bool = True, started: str = "") -> 
     }
 
 
-def stats(alive: int, dead: int = 0, unverified: int = 0, status: str = "ok") -> dict:
+def stats(alive: int, dead: int = 0, unverified: int = 0, status: str = "ok",
+          throttled: int = 0) -> dict:
     return {
         "status": status,
-        "found": alive + dead + unverified,
-        "unique": alive + dead + unverified,
+        "found": alive + dead + unverified + throttled,
+        "unique": alive + dead + unverified + throttled,
         "alive": alive,
         "dead": dead,
         "unverified": unverified,
+        "throttled": throttled,
     }
 
 
@@ -59,13 +66,68 @@ class RateTest(unittest.TestCase):
         self.assertIsNone(sv.verification_rate({"status": "ok", "alive": 0, "dead": 0,
                                                 "unverified": 0}))
 
+    def test_throttled_links_are_not_probed(self):
+        block = stats(470, 0, 1, throttled=1000)
+        self.assertEqual(sv.probed_total(block), 471)
+        self.assertEqual(sv.verification_rate(block), 0.998)
+
+    def test_a_source_with_only_throttled_links_has_no_rate(self):
+        block = {"status": "ok", "found": 50, "unique": 50, "alive": 0, "dead": 0,
+                 "unverified": 0, "throttled": 50}
+        self.assertEqual(sv.probed_total(block), 0)
+        self.assertIsNone(sv.verification_rate(block))
+
     def test_snapshot_carries_the_run_id_and_counts(self):
         block = sv.source_snapshot(stats(10, 5, 240), "20261210T152550Z-3730")
         self.assertEqual(block["run_id"], "20261210T152550Z-3730")
         self.assertEqual(block["entries"], 255)
         self.assertEqual(block["working"], 10)
+        self.assertEqual(block["throttled"], 0)
         self.assertEqual(block["probed"], 255)
         self.assertEqual(block["rate"], 0.039)
+
+
+class ThrottledProbeTest(unittest.TestCase):
+    """A fake 429 must never drag a source's verification rate down."""
+
+    class Response:
+        headers = {"Content-Type": "application/vnd.apple.mpegurl"}
+
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *_args):
+            return False
+
+        def read(self, *_args):
+            return b"#EXTM3U\n#EXTINF:5,Segment\nsegment.ts\n"
+
+    def test_a_thousand_rate_limited_links_do_not_drag_a_470_of_471_source(self):
+        def fake_urlopen(request, *args, **kwargs):
+            url = request.full_url
+            if "/good-" in url:
+                return self.Response()
+            if "/blocked" in url:
+                raise urllib.error.HTTPError(url, 403, "Forbidden", {}, None)
+            raise urllib.error.HTTPError(url, 429, "Too Many Requests", {}, None)
+
+        channels = [scraper.Channel(f"Good {i}", f"https://example.test/good-{i}.m3u8", "src")
+                    for i in range(470)]
+        channels.append(scraper.Channel("Blocked", "https://example.test/blocked.m3u8", "src"))
+        channels += [scraper.Channel(f"Limited {i}",
+                                     f"https://example.test/limited-{i}.m3u8", "src")
+                     for i in range(1000)]
+        with patch.object(scraper.urllib.request, "urlopen", side_effect=fake_urlopen):
+            for channel in channels:
+                scraper.check_channel(channel, timeout=1, retries=0)
+        source_stats = {"src": {}}
+        scraper.count_source_results(source_stats, channels, channels)
+        stat = source_stats["src"]
+        self.assertEqual(stat["alive"], 470)
+        self.assertEqual(stat["unverified"], 1)     # HTTP 403 is not throttling
+        self.assertEqual(stat["throttled"], 1000)   # HTTP 429 is
+        self.assertEqual(sv.probed_total(stat), 471)
+        self.assertEqual(sv.verification_rate(stat), 0.998)
 
 
 class DemotionRuleTest(unittest.TestCase):
@@ -194,7 +256,7 @@ class ApplyTest(unittest.TestCase):
             history.write_text("\n".join(json.dumps(r) for r in runs) + "\n", encoding="utf-8")
             path = Path(temp) / "approved-sources.json"
             path.write_text(json.dumps(approved(entry("pluto-us"))), encoding="utf-8")
-            argv = ["--history", str(history), "--approved", str(path),
+            argv = ["--history", str(history), "--sources", str(path),
                     "--now", "2026-12-12T15:00:00Z", "apply"]
             with redirect_stdout(io.StringIO()):
                 self.assertEqual(sv.main(argv), 0)
@@ -206,58 +268,93 @@ class ApplyTest(unittest.TestCase):
 
 
 class SourcesFileTest(unittest.TestCase):
-    """The hand-configured sources.json gets the same rule, on request."""
+    """Root sources.json is the one demotion target."""
 
-    def test_apply_can_demote_in_sources_json(self):
+    def workflow_add_paths(self) -> list[str]:
+        workflow = (REPO / ".github" / "workflows" / "scrape.yml").read_text(encoding="utf-8")
+        commit = workflow[workflow.index("name: Commit playlists and run diagnostics"):]
+        add_line = next(line for line in commit.splitlines() if line.strip().startswith("git add "))
+        return add_line.split()[2:]
+
+    def test_the_demotion_target_is_root_sources_json(self):
+        self.assertEqual(sv.DEFAULT_SOURCES, REPO / "sources.json")
+        self.assertFalse(hasattr(sv, "DEFAULT_APPROVED"))
+
+    def test_the_workflow_runs_apply_on_and_stages_sources_json(self):
+        workflow = (REPO / ".github" / "workflows" / "scrape.yml").read_text(encoding="utf-8")
+        apply_step = workflow[workflow.index("name: Apply the per-source verification rule"):
+                              workflow.index("name: Commit playlists and run diagnostics")]
+        run_line = next(line.strip() for line in apply_step.splitlines()
+                        if line.strip().startswith("run:"))
+        self.assertEqual(run_line, "run: python scripts/source_verification.py apply")
+        self.assertIn("in root sources.json", apply_step)
+        self.assertIn("sources.json", self.workflow_add_paths())
+
+    def test_apply_demotes_in_sources_json_and_leaves_approved_sources_alone(self):
         runs = [run(f"run-{i}", {"pluto-us": stats(0, 0, 458)}) for i in (1, 2, 3)]
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)
             history = root / "run-history.jsonl"
             history.write_text("\n".join(json.dumps(r) for r in runs) + "\n", encoding="utf-8")
-            approved_path = root / "approved-sources.json"
-            approved_path.write_text(json.dumps(approved()), encoding="utf-8")
             sources_path = root / "sources.json"
             sources_path.write_text(json.dumps(approved(entry("pluto-us", enabled=True))),
                                     encoding="utf-8")
-            argv = ["--history", str(history), "--approved", str(approved_path),
-                    "--sources", str(sources_path), "--now", "2026-12-12T15:00:00Z", "apply"]
+            approved_path = root / "playlists" / "discovery" / "approved-sources.json"
+            approved_path.parent.mkdir(parents=True)
+            before = json.dumps(approved(entry("pluto-us")), sort_keys=True)
+            approved_path.write_text(before, encoding="utf-8")
+            argv = ["--history", str(history), "--sources", str(sources_path),
+                    "--now", "2026-12-12T15:00:00Z", "apply"]
             with redirect_stdout(io.StringIO()):
                 self.assertEqual(sv.main(argv), 0)
             [record] = json.loads(sources_path.read_text(encoding="utf-8"))["sources"]
             self.assertIs(record["enabled"], False)
             self.assertEqual(record["disabled_by"], "source-verification")
             self.assertIn("run-3", record["disabled_reason"])
-
-    def test_sources_json_is_untouched_without_the_flag(self):
-        runs = [run(f"run-{i}", {"pluto-us": stats(0, 0, 458)}) for i in (1, 2, 3)]
-        with tempfile.TemporaryDirectory() as temp:
-            root = Path(temp)
-            history = root / "run-history.jsonl"
-            history.write_text("\n".join(json.dumps(r) for r in runs) + "\n", encoding="utf-8")
-            approved_path = root / "approved-sources.json"
-            approved_path.write_text(json.dumps(approved()), encoding="utf-8")
-            sources_path = root / "sources.json"
-            before = json.dumps(approved(entry("pluto-us")), sort_keys=True)
-            sources_path.write_text(before, encoding="utf-8")
-            with redirect_stdout(io.StringIO()):
-                sv.main(["--history", str(history), "--approved", str(approved_path),
-                         "--now", "2026-12-12T15:00:00Z", "apply"])
-            self.assertEqual(sources_path.read_text(encoding="utf-8"), before)
+            self.assertEqual(approved_path.read_text(encoding="utf-8"), before)
 
     def test_a_missing_sources_file_is_not_an_error(self):
         with tempfile.TemporaryDirectory() as temp:
             with redirect_stdout(io.StringIO()):
                 code = sv.main(["--history", str(Path(temp) / "none.jsonl"),
-                                "--approved", str(Path(temp) / "none.json"),
                                 "--sources", str(Path(temp) / "none.json"), "apply"])
         self.assertEqual(code, 0)
 
-    def test_the_scrape_commit_stages_sources_json_after_demotion(self):
-        workflow = (REPO / ".github" / "workflows" / "scrape.yml").read_text(encoding="utf-8")
-        self.assertIn("source_verification.py --sources sources.json apply", workflow)
-        commit = workflow[workflow.index("name: Commit playlists and run diagnostics"):]
-        add_line = next(line for line in commit.splitlines() if line.strip().startswith("git add "))
-        self.assertIn("sources.json", add_line.split())
+    def test_apply_then_the_workflow_commit_leaves_a_clean_tree(self):
+        runs = [run(f"run-{i}", {"pluto-us": stats(0, 0, 458)}) for i in (1, 2, 3)]
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+
+            def git(*args: str) -> subprocess.CompletedProcess:
+                return subprocess.run(["git", *args], cwd=root, capture_output=True,
+                                      text=True, check=True)
+
+            git("init", "-q")
+            git("config", "user.name", "test")
+            git("config", "user.email", "test@example.test")
+            history = root / "run-history.jsonl"
+            history.write_text("\n".join(json.dumps(r) for r in runs) + "\n", encoding="utf-8")
+            sources_path = root / "sources.json"
+            sources_path.write_text(json.dumps(approved(entry("pluto-us"))) + "\n",
+                                    encoding="utf-8")
+            approved_path = root / "playlists" / "discovery" / "approved-sources.json"
+            approved_path.parent.mkdir(parents=True)
+            approved_path.write_text(json.dumps(approved(entry("pluto-us"))) + "\n",
+                                     encoding="utf-8")
+            git("add", ".")
+            git("commit", "-q", "-m", "baseline")
+            argv = ["--history", str(history), "--sources", str(sources_path),
+                    "--now", "2026-12-12T15:00:00Z", "apply"]
+            with redirect_stdout(io.StringIO()):
+                self.assertEqual(sv.main(argv), 0)
+            # apply writes one file: root sources.json, and nothing else.
+            self.assertEqual(git("diff", "--name-only").stdout.split(), ["sources.json"])
+            # The workflow's own git add list covers that file.
+            existing = [token for token in self.workflow_add_paths() if (root / token).exists()]
+            self.assertIn("sources.json", existing)
+            git("add", *existing)
+            git("commit", "-q", "-m", "Scraper run: test")
+            self.assertEqual(git("status", "--porcelain").stdout, "")
 
 
 class CommandLineTest(unittest.TestCase):
@@ -265,30 +362,30 @@ class CommandLineTest(unittest.TestCase):
         self.temp = tempfile.TemporaryDirectory()
         root = Path(self.temp.name)
         self.history = root / "run-history.jsonl"
-        self.approved = root / "approved-sources.json"
+        self.sources = root / "sources.json"
         self.history.write_text("\n".join(json.dumps(r) for r in [
             run(f"run-{i}", {"pluto-us": stats(0, 0, 458)}) for i in (1, 2, 3)
         ]) + "\n", encoding="utf-8")
-        self.approved.write_text(json.dumps(approved(entry("pluto-us"))), encoding="utf-8")
+        self.sources.write_text(json.dumps(approved(entry("pluto-us"))), encoding="utf-8")
 
     def tearDown(self):
         self.temp.cleanup()
 
     def check(self, extra=()):
-        argv = ["--history", str(self.history), "--approved", str(self.approved), *extra, "check"]
+        argv = ["--history", str(self.history), "--sources", str(self.sources), *extra, "check"]
         buffer = io.StringIO()
         with redirect_stdout(buffer):
             code = sv.main(argv)
         return code, buffer.getvalue()
 
     def test_check_reports_and_never_writes(self):
-        before = self.approved.read_text(encoding="utf-8")
+        before = self.sources.read_text(encoding="utf-8")
         code, out = self.check()
         self.assertEqual(code, 0)
         self.assertIn("pluto-us", out)
         self.assertIn("pending", out)
         self.assertIn("1 demotion(s) due", out)
-        self.assertEqual(self.approved.read_text(encoding="utf-8"), before)
+        self.assertEqual(self.sources.read_text(encoding="utf-8"), before)
 
     def test_fail_on_pending_makes_the_step_red(self):
         code, _ = self.check(["--fail-on-pending"])
