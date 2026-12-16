@@ -1,9 +1,9 @@
 # Category and guide audit
 
-- **Rebuilt:** 2026-12-16 02:16 UTC (2026-12-15 09:16 PM EST)
+- **Rebuilt:** 2026-12-16 17:08 UTC (2026-12-16 12:08 PM EST)
 - **Channels in the main playlist:** 20492
 - **Channels in the category files:** 20435 (groups smaller than 3 stay in the main playlist only)
-- **With guide data:** 6117 (29.9%)
+- **With guide data:** 6126 (30.0%)
 - **Categories:** 144 groups (55 backup groups)
 
 ## Published category order
@@ -28,21 +28,21 @@
 | 16 | PBS Backups | 35 | 25 |
 | 17 | Game Shows | 47 | 20 |
 | 18 | Game Shows Backups | 58 | 46 |
-| 19 | International | 3261 | 451 |
+| 19 | International | 3261 | 452 |
 | 20 | International Backups | 385 | 134 |
-| 21 | News | 1162 | 284 |
-| 22 | News Backups | 430 | 247 |
-| 23 | Music | 1093 | 210 |
+| 21 | News | 1162 | 285 |
+| 22 | News Backups | 430 | 248 |
+| 23 | Music | 1093 | 211 |
 | 24 | Music Backups | 298 | 169 |
-| 25 | Movies | 1037 | 277 |
+| 25 | Movies | 1037 | 276 |
 | 26 | Movies Backups | 391 | 263 |
-| 27 | Entertainment | 854 | 204 |
-| 28 | Entertainment Backups | 350 | 192 |
-| 29 | United States | 734 | 320 |
+| 27 | Entertainment | 854 | 206 |
+| 28 | Entertainment Backups | 350 | 193 |
+| 29 | United States | 734 | 319 |
 | 30 | United States Backups | 254 | 189 |
 | 31 | Religious | 646 | 78 |
 | 32 | Religious Backups | 96 | 28 |
-| 33 | Documentary | 428 | 136 |
+| 33 | Documentary | 428 | 137 |
 | 34 | Documentary Backups | 191 | 119 |
 | 35 | Europe | 417 | 66 |
 | 36 | Europe Backups | 7 | 2 |
@@ -69,7 +69,7 @@
 | 57 | LᴏᴄᴀʟNᴏᴡ: More Cities | 128 | 10 |
 | 58 | Culture | 121 | 12 |
 | 59 | Culture Backups | 10 | 4 |
-| 60 | Education | 120 | 9 |
+| 60 | Education | 120 | 10 |
 | 61 | Education Backups | 13 | 0 |
 | 62 | Comedy | 114 | 29 |
 | 63 | Comedy Backups | 84 | 58 |
@@ -108,8 +108,8 @@
 | 96 | Int. América | 12 | 4 |
 | 97 | Weather | 12 | 5 |
 | 98 | Weather Backups | 13 | 12 |
-| 99 | Drama | 11 | 10 |
-| 100 | Drama Backups | 12 | 11 |
+| 99 | Drama | 11 | 11 |
+| 100 | Drama Backups | 12 | 12 |
 | 101 | CRIME | 10 | 6 |
 | 102 | CRIME Backups | 19 | 12 |
 | 103 | Eventuales | 10 | 0 |
