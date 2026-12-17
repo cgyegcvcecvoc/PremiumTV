@@ -1,6 +1,6 @@
 # Category shelf
 
-- **Shelf rebuilt:** 2026-12-17 02:54 UTC (2026-12-16 09:54 PM EST) — _scheduled guide build_
+- **Shelf rebuilt:** 2026-12-17 11:19 UTC (2026-12-17 06:19 AM EST) — _category shelf_
 - **Sources:** [`playlists/PremiumTV.m3u`](../playlists/PremiumTV.m3u) for `All/`, [`playlists/live/USA.m3u`](../playlists/live/USA.m3u) for `USA.m3u` and `USA/`
 - **Order:** Sports -> Lifestyle -> Fox Channels -> CBS -> NBC -> NBC Sports Channels -> Cartoons -> PBS -> Game Shows (each followed by its own Backups group), then the long tail by size, `Other` last — the published order from `scripts/categorize.py`.
 - **One entry per channel:** a channel's spare feeds sit right after it in its `<category> Backups` group, best quality first.
@@ -118,7 +118,7 @@ One file per category for the whole library (US channels first inside a category
 | 33 | Documentary | 428 | [`Documentary.m3u`](All/Documentary.m3u) |
 | 34 | Documentary Backups | 191 | [`Documentary_Backups.m3u`](All/Documentary_Backups.m3u) |
 | 35 | Europe | 417 | [`Europe.m3u`](All/Europe.m3u) |
-| 36 | Europe Backups | 7 | [`Europe_Backups.m3u`](All/Europe_Backups.m3u) |
+| 36 | Europe Backups | 8 | [`Europe_Backups.m3u`](All/Europe_Backups.m3u) |
 | 37 | Kids | 335 | [`Kids.m3u`](All/Kids.m3u) |
 | 38 | Kids Backups | 136 | [`Kids_Backups.m3u`](All/Kids_Backups.m3u) |
 | 39 | Canada | 312 | [`Canada.m3u`](All/Canada.m3u) |

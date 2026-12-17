@@ -10,6 +10,10 @@ This GitHub file is the short index. The detailed Doc and the append-only [`play
 > [Atom feed](https://cgyegcvcecvoc.github.io/PremiumTV/data/feed.xml) show it.
 > If the site does not show a change, the generator was not re-run.
 
+## 2026-12-17 — Fold the Valenciana backup singleton
+
+- **No one-channel category in the published playlist.** The 2026-12-16 deep check left `C. Valenciana Backups` with one spare link while 15 primaries stayed under `C. Valenciana`, so `tests/test_release_1137.py` caught the one-channel group in `playlists/PremiumTV.m3u`. `SINGLETON_FOLDS` now files the region label on `Europe` (like Madrid, Castilla y León, Murcia and Navarra), so the lone spare folds onto `Europe Backups` while the primaries keep their shelf. `tests/test_categorize.py` pins the move, and the published playlist, category split, shelf and site data were regenerated.
+
 ## 2026-12-15 — Version 1.1.39: Scrape recovery
 
 - **A fresh successful scrape can open the staleness gate.** The gate compared only *other* runs in `playlists/run-history.jsonl`, so after the last good run (2026-12-10T15:25Z) fell outside the 36-hour window, even a perfect run would still be refused; because the workflow also skipped the commit that records diagnostics while blocked, the history could never gain the entry the gate needed. `scripts/staleness_gate.py` now counts this run's own history entry when it is a covering status, exit code 0 and a completed check, while a failed or unchecked current entry still never counts and the 36-hour limit is unchanged. `tests/test_staleness_gate.py` replaces the old self-exclusion test with the recovery case and pins failed, unchecked, stale and older-fallback cases.

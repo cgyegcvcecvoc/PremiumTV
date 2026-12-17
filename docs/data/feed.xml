@@ -4,8 +4,15 @@
   <id>https://cgyegcvcecvoc.github.io/PremiumTV/data/feed.xml</id>
   <link rel="self" href="https://cgyegcvcecvoc.github.io/PremiumTV/data/feed.xml"/>
   <link rel="alternate" href="https://github.com/cgyegcvcecvoc/PremiumTV/blob/main/CHANGELOG.md"/>
-  <updated>2026-12-15T12:00:00Z</updated>
+  <updated>2026-12-17T12:00:00Z</updated>
   <subtitle>Every change recorded in the PremiumTV repository: playlist fixes, app releases, and site updates.</subtitle>
+  <entry>
+    <title>Fold the Valenciana backup singleton</title>
+    <id>urn:premiumtv1:changelog:2026-12-17:fold-the-valenciana-backup-singleton</id>
+    <link href="https://github.com/cgyegcvcecvoc/PremiumTV/blob/main/CHANGELOG.md"/>
+    <updated>2026-12-17T12:00:00Z</updated>
+    <summary>**No one-channel category in the published playlist.** The 2026-12-16 deep check left `C. Valenciana Backups` with one spare link while 15 primaries stayed under `C. Valenciana`, so `tests/test_release_1137.py` caught the one-channel group in `playlists/PremiumTV.m3u`. `SINGLETON_FOLDS` now files the region label on `Europe` (like Madrid, Castilla y León, Murcia and Navarra), so the lone spare folds onto `Europe Backups` while the primaries keep their shelf. `tests/test_categorize.py` pins the move, and the published playlist, category split, shelf and site data were regenerated.</summary>
+  </entry>
   <entry>
     <title>Version 1.1.39: Scrape recovery</title>
     <id>urn:premiumtv1:changelog:2026-12-15:version-1-1-39-scrape-recovery</id>

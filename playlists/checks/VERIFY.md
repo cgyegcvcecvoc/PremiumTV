@@ -1,6 +1,6 @@
 # Playlist and guide verification
 
-- **Generated:** 2026-12-17T02:54:17+00:00 UTC
+- **Generated:** 2026-12-17T11:20:15+00:00 UTC
 - **Playlists checked:** 182 (45962 entries)
 - **Playlists with problems:** 0
 - **Playlists with guide-coverage notes:** 77
@@ -303,7 +303,7 @@ The `categories/` shelf is re-planned from the published playlists on every run:
 | 95 | `categories/All/Documentary.m3u` | World | Documentary | 428 | ok |
 | 96 | `categories/All/Documentary_Backups.m3u` | World | Documentary Backups | 191 | ok |
 | 97 | `categories/All/Europe.m3u` | World | Europe | 417 | ok |
-| 98 | `categories/All/Europe_Backups.m3u` | World | Europe Backups | 7 | ok |
+| 98 | `categories/All/Europe_Backups.m3u` | World | Europe Backups | 8 | ok |
 | 99 | `categories/All/Kids.m3u` | World | Kids | 335 | ok |
 | 100 | `categories/All/Kids_Backups.m3u` | World | Kids Backups | 136 | ok |
 | 101 | `categories/All/Canada.m3u` | World | Canada | 312 | ok |
