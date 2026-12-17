@@ -2063,12 +2063,23 @@ def canonicalize_channels(channels: list[Channel], max_feeds: int = 0,
         pending = [channel for channel in channels
                    if categorize.needs_normalization(channel.attrs.get("group-title", ""))]
         for channel in pending:
+            raw_group = channel.attrs.get("group-title", "")
+            # A duplicate spelling folds straight onto its canonical label,
+            # keeping its primary/Backups role instead of being re-judged by
+            # channel name and losing the backup suffix.
+            folded = categorize.fold_group_label(raw_group)
+            if folded:
+                channel.attrs["group-title"] = folded
+                continue
             # classify() reads the (now persisted) country and the raw group, so a
             # channel whose upstream group said "Italy 🇮🇹" still lands in Movies
             # or News the way the scraper would have put it.
-            channel.attrs["group-title"] = categorize.classify(
-                channel.name, channel.attrs.get("group-title", ""),
+            category = categorize.classify(
+                channel.name, raw_group,
                 channel.attrs.get("tvg-id", ""), channel.url, channel.country)
+            if categorize.is_backup_group(raw_group) and category:
+                category = categorize.backup_group(categorize.base_category(category))
+            channel.attrs["group-title"] = category
         if pending:
             log(f"[sort] normalised {len(pending)}/{len(channels)} group titles "
                 f"into the curated taxonomy")

@@ -7,6 +7,13 @@
   <updated>2026-12-17T12:00:00Z</updated>
   <subtitle>Every change recorded in the PremiumTV repository: playlist fixes, app releases, and site updates.</subtitle>
   <entry>
+    <title>Fold duplicate category spellings</title>
+    <id>urn:premiumtv1:changelog:2026-12-17:fold-duplicate-category-spellings</id>
+    <link href="https://github.com/cgyegcvcecvoc/PremiumTV/blob/main/CHANGELOG.md"/>
+    <updated>2026-12-17T12:00:00Z</updated>
+    <summary>**Five duplicate category pairs fold onto one label each.** Upstream indexes published case-only duplicates (`GAME SHOWS`, `REALITY`, `EN ESPAÑOL`, `CRIME`) and a punctuation-only `Animals + Nature` alongside `Animals &amp; Nature`. `scripts/categorize.py` now maps those five explicit aliases, including their `Backups` companions, to `Game Shows`, `Reality`, `En Español`, `Crime` and `Animals &amp; Nature`; exact `REALITY` group labels resolve before the broader Lifestyle pattern. `scripts/scraper.py` folds duplicate group titles onto their canonical label and keeps the backup suffix instead o</summary>
+  </entry>
+  <entry>
     <title>Fold the Valenciana backup singleton</title>
     <id>urn:premiumtv1:changelog:2026-12-17:fold-the-valenciana-backup-singleton</id>
     <link href="https://github.com/cgyegcvcecvoc/PremiumTV/blob/main/CHANGELOG.md"/>

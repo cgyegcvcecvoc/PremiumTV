@@ -1,11 +1,11 @@
 # Playlist and guide verification
 
-- **Generated:** 2026-12-17T11:20:15+00:00 UTC
+- **Generated:** 2026-12-17T11:39:01+00:00 UTC
 - **Playlists checked:** 182 (45962 entries)
 - **Playlists with problems:** 0
 - **Playlists with guide-coverage notes:** 77
 - **Links published that the deep check called dead:** 0
-- **Category shelf files:** 206 (0 problem(s))
+- **Category shelf files:** 203 (0 problem(s))
 - **Curated categories (in the published order):** Sports, Sports Backups, Lifestyle, Lifestyle Backups, Fox Channels, NBC, NBC Sports Channels, Cartoons, Cartoons Backups, PBS, PBS Backups, Game Shows, Game Shows Backups, International, International Backups, News, News Backups, Music, Music Backups, Religious, Religious Backups, Entertainment, Entertainment Backups, Movies, Movies Backups, Kids, Kids Backups, Culture, Culture Backups, Documentary, Documentary Backups, Europe, Europe Backups, Asia, Education, Education Backups, Business, Business Backups, Legislative, Legislative Backups, Series, Series Backups, Africa, North America, North America Backups, South America, South America Backups, A&E Networks, A&E Networks Backups, Family, Classic TV, Canada, Canada Backups, Int. América, Comedy, Comedy Backups, United States, United States Backups, Weather, Backup, Backup Backups, C. Valenciana, Indian Bangla, Musicales, Andalucía, Australia, Australia Backups, Beachcam, Bonaire, Canarias, Cataluña, DLTV, India, India Backups, LᴏᴄᴀʟNᴏᴡ: More Cities, Online TV, Pakistani, Review, Romance, UK, United Kingdom, United Kingdom Backups, Other, Other Backups
 - **Maximum guides a header may advertise:** 2
 
@@ -13,7 +13,7 @@
 
 | Playlist | Entries | Groups in use | Out of order | Groups to normalise | Header guides | Dead links | EPG ids declared | EPG ids with listings |
 |---|---:|---|---:|---:|---:|---:|---:|---:|
-| `playlists/PremiumTV.m3u` | 20492 | Sports, Lifestyle, Fox Channels, CBS, NBC, NBC Sports Channels, Cartoons, PBS, Game Shows, International, News, Music, Movies, Entertainment, United States, Religious, Documentary, Europe, Kids, Canada, Asia, United Kingdom, South America, Series, Australia, Beachcam, North America, A&E Networks, India, LᴏᴄᴀʟNᴏᴡ: More Cities, Culture, Education, Comedy, Legislative, Business, Classic TV, Backup, Andalucía, Family, Local TV, Africa, En Español, CREATORS, C. Valenciana, Cataluña, Indian Bangla, Musicales, UK, Au, Fast Tubi, Nz, Aria Web Channels, EN ESPAÑOL, Int. América, Weather, Drama, CRIME, Eventuales, Int. Europa, Online TV, Sci-Fi, DLTV, Galicia, Pakistani, Canarias, Religiosos, Infantiles, Int. Otros, País Vasco, Review, Rádios, Int. Asia, Season's Greetings, Westerns, C. de Madrid, Cantabria, Crime, LᴏᴄᴀʟNᴏᴡ: Crime & Drama, True Crime, Tv Celebrities, 100 ou Mais, Animals & Nature, Castilla-La Mancha, Extremadura, R. de Murcia, Relax, Romance, Sydney, Animals, Animals + Nature, Bonaire, C. Foral de Navarra, Castilla y León, Crime Drama, Educational, FEATURED, Generalistas, Global TV, HISTORY + DOCS, Int. África, LᴏᴄᴀʟNᴏᴡ: Action, Spanish Language, Tv Paranormal, Tv Shows, Other | 0 | 0 | 3 | 0 | 15642/15642 (100.0%) | 3307 (21.1%) |
+| `playlists/PremiumTV.m3u` | 20492 | Sports, Lifestyle, Fox Channels, CBS, NBC, NBC Sports Channels, Cartoons, PBS, Game Shows, International, News, Music, Movies, Entertainment, United States, Religious, Documentary, Europe, Kids, Canada, Asia, United Kingdom, South America, Series, Australia, Beachcam, North America, A&E Networks, India, LᴏᴄᴀʟNᴏᴡ: More Cities, Culture, Education, Comedy, Legislative, Business, Classic TV, Backup, En Español, Andalucía, Family, Local TV, Africa, CREATORS, C. Valenciana, Cataluña, Crime, Indian Bangla, Musicales, UK, Au, Fast Tubi, Nz, Aria Web Channels, Int. América, Weather, Drama, Eventuales, Int. Europa, Online TV, Sci-Fi, DLTV, Galicia, Pakistani, Canarias, Religiosos, Infantiles, Int. Otros, País Vasco, Review, Rádios, Animals & Nature, Int. Asia, Season's Greetings, Westerns, C. de Madrid, Cantabria, LᴏᴄᴀʟNᴏᴡ: Crime & Drama, True Crime, Tv Celebrities, 100 ou Mais, Castilla-La Mancha, Extremadura, R. de Murcia, Relax, Romance, Sydney, Animals, Bonaire, C. Foral de Navarra, Castilla y León, Crime Drama, Educational, FEATURED, Generalistas, Global TV, HISTORY + DOCS, Int. África, LᴏᴄᴀʟNᴏᴡ: Action, Spanish Language, Tv Paranormal, Tv Shows, Other | 0 | 0 | 3 | 0 | 15642/15642 (100.0%) | 3307 (21.1%) |
 | `playlists/AE_Channels.m3u` | 281 | Lifestyle, Game Shows, A&E Networks, Documentary | 0 | 0 | 3 | 0 | 140/140 (100.0%) | 58 (41.4%) |
 | `playlists/Priority_Channels.m3u` | 18 | Sports, Cartoons, Kids, International | 0 | 0 | 3 | 0 | 13/13 (100.0%) | 6 (46.2%) |
 | `playlists/countries/Afghanistan.m3u` | 9 | International, Education, Movies, Music, Religious | 0 | 0 | 1 | 0 | 9/9 (100.0%) | 0 (0.0%) |
@@ -46,7 +46,7 @@
 | `playlists/countries/Burundi.m3u` | 2 | Entertainment, International | 0 | 0 | 1 | 0 | 2/2 (100.0%) | 0 (0.0%) |
 | `playlists/countries/Cambodia.m3u` | 18 | Lifestyle, Asia, International, Education, News, Entertainment, Religious | 0 | 0 | 1 | 0 | 17/17 (100.0%) | 1 (5.9%) |
 | `playlists/countries/Cameroon.m3u` | 12 | Sports, News, Africa, Culture, Entertainment, International, Movies, Music | 0 | 0 | 1 | 0 | 12/12 (100.0%) | 0 (0.0%) |
-| `playlists/countries/Canada.m3u` | 660 | Sports, Lifestyle, NBC, Cartoons, PBS, Game Shows, Canada, Music, News, Documentary, Movies, Religious, Entertainment, Culture, A&E Networks, International, Kids, Series, Animals + Nature, Business, Education, Indian Bangla, Legislative, Weather, Comedy | 0 | 0 | 1 | 0 | 548/548 (100.0%) | 88 (16.1%) |
+| `playlists/countries/Canada.m3u` | 660 | Sports, Lifestyle, NBC, Cartoons, PBS, Game Shows, Canada, Music, News, Documentary, Movies, Religious, Entertainment, Culture, A&E Networks, International, Kids, Series, Animals & Nature, Business, Education, Indian Bangla, Legislative, Weather, Comedy | 0 | 0 | 1 | 0 | 548/548 (100.0%) | 88 (16.1%) |
 | `playlists/countries/Cape_Verde.m3u` | 1 | Music | 0 | 0 | 1 | 0 | 1/1 (100.0%) | 0 (0.0%) |
 | `playlists/countries/Caribbean_Netherlands.m3u` | 3 | Bonaire, Music | 0 | 0 | 1 | 0 | 3/3 (100.0%) | 0 (0.0%) |
 | `playlists/countries/Chad.m3u` | 1 | International | 0 | 0 | 1 | 0 | 1/1 (100.0%) | 0 (0.0%) |
@@ -90,7 +90,7 @@
 | `playlists/countries/Iceland.m3u` | 4 | International, Music, News | 0 | 0 | 1 | 0 | 4/4 (100.0%) | 2 (50.0%) |
 | `playlists/countries/India.m3u` | 1555 | Sports, Lifestyle, NBC, Cartoons, PBS, News, Entertainment, India, Religious, Movies, Music, Backup, Documentary, Indian Bangla, Education, Kids, Culture, Business, Legislative, International, Review, Comedy, Weather | 0 | 0 | 1 | 0 | 988/988 (100.0%) | 301 (30.5%) |
 | `playlists/countries/Indonesia.m3u` | 109 | Sports, Lifestyle, NBC, Asia, International, Religious, Kids, News, Music, Culture, Entertainment, Movies | 0 | 0 | 1 | 0 | 105/105 (100.0%) | 41 (39.1%) |
-| `playlists/countries/International.m3u` | 3323 | Sports, Lifestyle, Fox Channels, CBS, NBC, NBC Sports Channels, Cartoons, PBS, Game Shows, News, Beachcam, Movies, LᴏᴄᴀʟNᴏᴡ: More Cities, Music, Entertainment, Documentary, International, Kids, A&E Networks, Comedy, Local TV, Andalucía, CREATORS, En Español, Series, Au, Fast Tubi, Nz, EN ESPAÑOL, Drama, Musicales, Business, Classic TV, Eventuales, Int. Europa, Sci-Fi, CRIME, Cataluña, Galicia, Infantiles, Online TV, Religiosos, Religious, Rádios, Int. América, Int. Asia, Int. Otros, País Vasco, Season's Greetings, Westerns, Crime, LᴏᴄᴀʟNᴏᴡ: Crime & Drama, True Crime, 100 ou Mais, Animals & Nature, C. Valenciana, Cantabria, Castilla-La Mancha, Extremadura, Family, R. de Murcia, Sydney, Tv Celebrities, Aria Web Channels, C. de Madrid, Canarias, Castilla y León, Crime Drama, Educational, FEATURED, Global TV, HISTORY + DOCS, LᴏᴄᴀʟNᴏᴡ: Action, Spanish Language, Tv Paranormal, Animals + Nature, Generalistas, Other, Bowling, C. Foral de Navarra | 0 | 0 | 1 | 0 | 2470/2470 (100.0%) | 490 (19.8%) |
+| `playlists/countries/International.m3u` | 3323 | Sports, Lifestyle, Fox Channels, CBS, NBC, NBC Sports Channels, Cartoons, PBS, Game Shows, News, Beachcam, Movies, LᴏᴄᴀʟNᴏᴡ: More Cities, Music, Entertainment, Documentary, International, Kids, A&E Networks, Comedy, Local TV, En Español, Andalucía, CREATORS, Series, Au, Crime, Fast Tubi, Nz, Drama, Musicales, Business, Classic TV, Eventuales, Int. Europa, Sci-Fi, Cataluña, Galicia, Infantiles, Online TV, Religiosos, Religious, Rádios, Int. América, Int. Asia, Int. Otros, País Vasco, Season's Greetings, Westerns, Animals & Nature, LᴏᴄᴀʟNᴏᴡ: Crime & Drama, True Crime, 100 ou Mais, C. Valenciana, Cantabria, Castilla-La Mancha, Extremadura, Family, R. de Murcia, Sydney, Tv Celebrities, Aria Web Channels, C. de Madrid, Canarias, Castilla y León, Crime Drama, Educational, FEATURED, Global TV, HISTORY + DOCS, LᴏᴄᴀʟNᴏᴡ: Action, Spanish Language, Tv Paranormal, Generalistas, Other, Bowling, C. Foral de Navarra | 0 | 0 | 1 | 0 | 2470/2470 (100.0%) | 490 (19.8%) |
 | `playlists/countries/Iran.m3u` | 81 | Lifestyle, NBC, Asia, International, Religious, Movies, News, Entertainment, Music | 0 | 0 | 1 | 0 | 80/80 (100.0%) | 1 (1.2%) |
 | `playlists/countries/Iraq.m3u` | 62 | Sports, Religious, International, News, Asia, Kids, Culture, Documentary, Entertainment, Family | 0 | 0 | 1 | 0 | 52/52 (100.0%) | 0 (0.0%) |
 | `playlists/countries/Ireland.m3u` | 21 | International, News, Europe, Movies, Music | 0 | 0 | 1 | 0 | 20/20 (100.0%) | 7 (35.0%) |
@@ -182,7 +182,7 @@
 | `playlists/countries/Turkey.m3u` | 177 | Sports, Lifestyle, NBC, Cartoons, International, Asia, News, Music, Entertainment, Culture, Religious, Kids, Movies, Business, Education, Other | 0 | 0 | 1 | 0 | 161/161 (100.0%) | 41 (25.5%) |
 | `playlists/countries/Turkmenistan.m3u` | 16 | Sports, International, Culture, Education, Music | 0 | 0 | 1 | 0 | 8/8 (100.0%) | 0 (0.0%) |
 | `playlists/countries/UK.m3u` | 764 | Sports, Lifestyle, NBC, Cartoons, PBS, Game Shows, United Kingdom, News, Movies, Music, Entertainment, Religious, A&E Networks, Documentary, UK, Kids, International, Aria Web Channels, Backup, Business, Comedy, Education, Series, Culture, Musicales | 0 | 0 | 1 | 0 | 615/615 (100.0%) | 99 (16.1%) |
-| `playlists/countries/USA.m3u` | 4679 | Sports, Lifestyle, Fox Channels, CBS, NBC, NBC Sports Channels, Cartoons, PBS, Game Shows, United States, Movies, Entertainment, Series, Music, Religious, Documentary, News, Kids, Legislative, A&E Networks, International, Education, Comedy, Classic TV, Business, Culture, Family, Canada, En Español, Aria Web Channels, Weather, Backup, United Kingdom, Other, Sci-Fi, Westerns, Tv Celebrities, EN ESPAÑOL, CRIME, Drama, True Crime | 0 | 0 | 1 | 0 | 2844/2844 (100.0%) | 1245 (43.8%) |
+| `playlists/countries/USA.m3u` | 4679 | Sports, Lifestyle, Fox Channels, CBS, NBC, NBC Sports Channels, Cartoons, PBS, Game Shows, United States, Movies, Entertainment, Series, Music, Religious, Documentary, News, Kids, Legislative, A&E Networks, International, Education, Comedy, Classic TV, Business, Culture, Family, Canada, En Español, Aria Web Channels, Weather, Backup, United Kingdom, Other, Sci-Fi, Westerns, Tv Celebrities, Crime, Drama, True Crime | 0 | 0 | 1 | 0 | 2844/2844 (100.0%) | 1245 (43.8%) |
 | `playlists/countries/Uganda.m3u` | 18 | International, Religious, Africa, Entertainment | 0 | 0 | 1 | 0 | 18/18 (100.0%) | 2 (11.1%) |
 | `playlists/countries/Ukraine.m3u` | 105 | Sports, Lifestyle, International, Europe, News, Movies, Entertainment, Music, Religious, Kids, Documentary, Legislative | 0 | 0 | 1 | 0 | 92/92 (100.0%) | 5 (5.4%) |
 | `playlists/countries/United_Arab_Emirates.m3u` | 64 | Sports, Lifestyle, NBC, Cartoons, International, News, Religious, Entertainment, Music, Kids, Movies, Asia, Business, Documentary, Family | 0 | 0 | 1 | 0 | 54/54 (100.0%) | 4 (7.4%) |
@@ -194,7 +194,7 @@
 | `playlists/countries/Western_Sahara.m3u` | 3 | Other, Int. África | 0 | 0 | 1 | 0 | 1/1 (100.0%) | 0 (0.0%) |
 | `playlists/countries/Yemen.m3u` | 3 | International, News, Religious | 0 | 0 | 1 | 0 | 3/3 (100.0%) | 0 (0.0%) |
 | `playlists/countries/Zimbabwe.m3u` | 1 | Religious | 0 | 0 | 1 | 0 | 1/1 (100.0%) | 0 (0.0%) |
-| `playlists/live/USA.m3u` | 4679 | Sports, Lifestyle, Fox Channels, CBS, NBC, NBC Sports Channels, Cartoons, PBS, Game Shows, United States, Movies, Entertainment, Series, Music, Religious, Documentary, News, Kids, Legislative, A&E Networks, International, Education, Comedy, Classic TV, Business, Culture, Family, Canada, En Español, Aria Web Channels, Weather, Backup, United Kingdom, Other, Sci-Fi, Westerns, Tv Celebrities, EN ESPAÑOL, CRIME, Drama, True Crime | 0 | 0 | 1 | 0 | 2844/2844 (100.0%) | 1245 (43.8%) |
+| `playlists/live/USA.m3u` | 4679 | Sports, Lifestyle, Fox Channels, CBS, NBC, NBC Sports Channels, Cartoons, PBS, Game Shows, United States, Movies, Entertainment, Series, Music, Religious, Documentary, News, Kids, Legislative, A&E Networks, International, Education, Comedy, Classic TV, Business, Culture, Family, Canada, En Español, Aria Web Channels, Weather, Backup, United Kingdom, Other, Sci-Fi, Westerns, Tv Celebrities, Crime, Drama, True Crime | 0 | 0 | 1 | 0 | 2844/2844 (100.0%) | 1245 (43.8%) |
 
 ## Problems
 
@@ -202,7 +202,7 @@ None: every playlist is canonical, in order, and free of links the deep check co
 
 ## Category shelf
 
-The `categories/` shelf is re-planned from the published playlists on every run: **206 of 206 file(s) present**, 206 in step with the published order.
+The `categories/` shelf is re-planned from the published playlists on every run: **203 of 203 file(s) present**, 203 in step with the published order.
 
 | # | Shelf file | Scope | Category | Channels | Status |
 |---|---|---|---|---:|---|
@@ -262,7 +262,7 @@ The `categories/` shelf is re-planned from the published playlists on every run:
 | 54 | `categories/USA/Canada.m3u` | USA | Canada | 6 | ok |
 | 55 | `categories/USA/Canada_Backups.m3u` | USA | Canada Backups | 18 | ok |
 | 56 | `categories/USA/En_Espa_ol.m3u` | USA | En Español | 6 | ok |
-| 57 | `categories/USA/En_Espa_ol_Backups.m3u` | USA | En Español Backups | 6 | ok |
+| 57 | `categories/USA/En_Espa_ol_Backups.m3u` | USA | En Español Backups | 8 | ok |
 | 58 | `categories/USA/Aria_Web_Channels.m3u` | USA | Aria Web Channels | 5 | ok |
 | 59 | `categories/USA/Weather.m3u` | USA | Weather | 5 | ok |
 | 60 | `categories/USA/Weather_Backups.m3u` | USA | Weather Backups | 12 | ok |
@@ -339,79 +339,76 @@ The `categories/` shelf is re-planned from the published playlists on every run:
 | 131 | `categories/All/Classic_TV_Backups.m3u` | World | Classic TV Backups | 31 | ok |
 | 132 | `categories/All/Backup.m3u` | World | Backup | 42 | ok |
 | 133 | `categories/All/Backup_Backups.m3u` | World | Backup Backups | 68 | ok |
-| 134 | `categories/All/Andaluc_a.m3u` | World | Andalucía | 32 | ok |
-| 135 | `categories/All/Andaluc_a_Backups.m3u` | World | Andalucía Backups | 3 | ok |
-| 136 | `categories/All/Family.m3u` | World | Family | 32 | ok |
-| 137 | `categories/All/Family_Backups.m3u` | World | Family Backups | 10 | ok |
-| 138 | `categories/All/Local_TV.m3u` | World | Local TV | 32 | ok |
-| 139 | `categories/All/Local_TV_Backups.m3u` | World | Local TV Backups | 3 | ok |
-| 140 | `categories/All/Africa.m3u` | World | Africa | 24 | ok |
-| 141 | `categories/All/En_Espa_ol.m3u` | World | En Español | 23 | ok |
-| 142 | `categories/All/En_Espa_ol_Backups.m3u` | World | En Español Backups | 7 | ok |
+| 134 | `categories/All/En_Espa_ol.m3u` | World | En Español | 35 | ok |
+| 135 | `categories/All/En_Espa_ol_Backups.m3u` | World | En Español Backups | 15 | ok |
+| 136 | `categories/All/Andaluc_a.m3u` | World | Andalucía | 32 | ok |
+| 137 | `categories/All/Andaluc_a_Backups.m3u` | World | Andalucía Backups | 3 | ok |
+| 138 | `categories/All/Family.m3u` | World | Family | 32 | ok |
+| 139 | `categories/All/Family_Backups.m3u` | World | Family Backups | 10 | ok |
+| 140 | `categories/All/Local_TV.m3u` | World | Local TV | 32 | ok |
+| 141 | `categories/All/Local_TV_Backups.m3u` | World | Local TV Backups | 3 | ok |
+| 142 | `categories/All/Africa.m3u` | World | Africa | 24 | ok |
 | 143 | `categories/All/CREATORS.m3u` | World | CREATORS | 17 | ok |
 | 144 | `categories/All/CREATORS_Backups.m3u` | World | CREATORS Backups | 3 | ok |
 | 145 | `categories/All/C_Valenciana.m3u` | World | C. Valenciana | 15 | ok |
 | 146 | `categories/All/Catalu_a.m3u` | World | Cataluña | 14 | ok |
-| 147 | `categories/All/Indian_Bangla.m3u` | World | Indian Bangla | 14 | ok |
-| 148 | `categories/All/Indian_Bangla_Backups.m3u` | World | Indian Bangla Backups | 6 | ok |
-| 149 | `categories/All/Musicales.m3u` | World | Musicales | 14 | ok |
-| 150 | `categories/All/Musicales_Backups.m3u` | World | Musicales Backups | 8 | ok |
-| 151 | `categories/All/UK.m3u` | World | UK | 14 | ok |
-| 152 | `categories/All/Au.m3u` | World | Au | 13 | ok |
-| 153 | `categories/All/Fast_Tubi.m3u` | World | Fast Tubi | 13 | ok |
-| 154 | `categories/All/Nz.m3u` | World | Nz | 13 | ok |
-| 155 | `categories/All/Aria_Web_Channels.m3u` | World | Aria Web Channels | 12 | ok |
-| 156 | `categories/All/EN_ESPA_OL.m3u` | World | EN ESPAÑOL | 12 | ok |
-| 157 | `categories/All/EN_ESPA_OL_Backups.m3u` | World | EN ESPAÑOL Backups | 8 | ok |
+| 147 | `categories/All/Crime.m3u` | World | Crime | 14 | ok |
+| 148 | `categories/All/Crime_Backups.m3u` | World | Crime Backups | 19 | ok |
+| 149 | `categories/All/Indian_Bangla.m3u` | World | Indian Bangla | 14 | ok |
+| 150 | `categories/All/Indian_Bangla_Backups.m3u` | World | Indian Bangla Backups | 6 | ok |
+| 151 | `categories/All/Musicales.m3u` | World | Musicales | 14 | ok |
+| 152 | `categories/All/Musicales_Backups.m3u` | World | Musicales Backups | 8 | ok |
+| 153 | `categories/All/UK.m3u` | World | UK | 14 | ok |
+| 154 | `categories/All/Au.m3u` | World | Au | 13 | ok |
+| 155 | `categories/All/Fast_Tubi.m3u` | World | Fast Tubi | 13 | ok |
+| 156 | `categories/All/Nz.m3u` | World | Nz | 13 | ok |
+| 157 | `categories/All/Aria_Web_Channels.m3u` | World | Aria Web Channels | 12 | ok |
 | 158 | `categories/All/Int_Am_rica.m3u` | World | Int. América | 12 | ok |
 | 159 | `categories/All/Weather.m3u` | World | Weather | 12 | ok |
 | 160 | `categories/All/Weather_Backups.m3u` | World | Weather Backups | 13 | ok |
 | 161 | `categories/All/Drama.m3u` | World | Drama | 11 | ok |
 | 162 | `categories/All/Drama_Backups.m3u` | World | Drama Backups | 12 | ok |
-| 163 | `categories/All/CRIME.m3u` | World | CRIME | 10 | ok |
-| 164 | `categories/All/CRIME_Backups.m3u` | World | CRIME Backups | 19 | ok |
-| 165 | `categories/All/Eventuales.m3u` | World | Eventuales | 10 | ok |
-| 166 | `categories/All/Eventuales_Backups.m3u` | World | Eventuales Backups | 15 | ok |
-| 167 | `categories/All/Int_Europa.m3u` | World | Int. Europa | 10 | ok |
-| 168 | `categories/All/Int_Europa_Backups.m3u` | World | Int. Europa Backups | 4 | ok |
-| 169 | `categories/All/Online_TV.m3u` | World | Online TV | 10 | ok |
-| 170 | `categories/All/Sci_Fi.m3u` | World | Sci-Fi | 10 | ok |
-| 171 | `categories/All/Sci_Fi_Backups.m3u` | World | Sci-Fi Backups | 10 | ok |
-| 172 | `categories/All/DLTV.m3u` | World | DLTV | 9 | ok |
-| 173 | `categories/All/Galicia.m3u` | World | Galicia | 9 | ok |
-| 174 | `categories/All/Galicia_Backups.m3u` | World | Galicia Backups | 4 | ok |
-| 175 | `categories/All/Pakistani.m3u` | World | Pakistani | 8 | ok |
-| 176 | `categories/All/Canarias.m3u` | World | Canarias | 7 | ok |
-| 177 | `categories/All/Religiosos.m3u` | World | Religiosos | 7 | ok |
-| 178 | `categories/All/Infantiles.m3u` | World | Infantiles | 6 | ok |
-| 179 | `categories/All/Int_Otros.m3u` | World | Int. Otros | 6 | ok |
-| 180 | `categories/All/Pa_s_Vasco.m3u` | World | País Vasco | 6 | ok |
-| 181 | `categories/All/Review.m3u` | World | Review | 6 | ok |
-| 182 | `categories/All/R_dios.m3u` | World | Rádios | 6 | ok |
+| 163 | `categories/All/Eventuales.m3u` | World | Eventuales | 10 | ok |
+| 164 | `categories/All/Eventuales_Backups.m3u` | World | Eventuales Backups | 15 | ok |
+| 165 | `categories/All/Int_Europa.m3u` | World | Int. Europa | 10 | ok |
+| 166 | `categories/All/Int_Europa_Backups.m3u` | World | Int. Europa Backups | 4 | ok |
+| 167 | `categories/All/Online_TV.m3u` | World | Online TV | 10 | ok |
+| 168 | `categories/All/Sci_Fi.m3u` | World | Sci-Fi | 10 | ok |
+| 169 | `categories/All/Sci_Fi_Backups.m3u` | World | Sci-Fi Backups | 10 | ok |
+| 170 | `categories/All/DLTV.m3u` | World | DLTV | 9 | ok |
+| 171 | `categories/All/Galicia.m3u` | World | Galicia | 9 | ok |
+| 172 | `categories/All/Galicia_Backups.m3u` | World | Galicia Backups | 4 | ok |
+| 173 | `categories/All/Pakistani.m3u` | World | Pakistani | 8 | ok |
+| 174 | `categories/All/Canarias.m3u` | World | Canarias | 7 | ok |
+| 175 | `categories/All/Religiosos.m3u` | World | Religiosos | 7 | ok |
+| 176 | `categories/All/Infantiles.m3u` | World | Infantiles | 6 | ok |
+| 177 | `categories/All/Int_Otros.m3u` | World | Int. Otros | 6 | ok |
+| 178 | `categories/All/Pa_s_Vasco.m3u` | World | País Vasco | 6 | ok |
+| 179 | `categories/All/Review.m3u` | World | Review | 6 | ok |
+| 180 | `categories/All/R_dios.m3u` | World | Rádios | 6 | ok |
+| 181 | `categories/All/Animals_Nature.m3u` | World | Animals & Nature | 5 | ok |
+| 182 | `categories/All/Animals_Nature_Backups.m3u` | World | Animals & Nature Backups | 6 | ok |
 | 183 | `categories/All/Int_Asia.m3u` | World | Int. Asia | 5 | ok |
 | 184 | `categories/All/Season_s_Greetings.m3u` | World | Season's Greetings | 5 | ok |
 | 185 | `categories/All/Westerns.m3u` | World | Westerns | 5 | ok |
 | 186 | `categories/All/Westerns_Backups.m3u` | World | Westerns Backups | 8 | ok |
 | 187 | `categories/All/C_de_Madrid.m3u` | World | C. de Madrid | 4 | ok |
 | 188 | `categories/All/Cantabria.m3u` | World | Cantabria | 4 | ok |
-| 189 | `categories/All/Crime.m3u` | World | Crime | 4 | ok |
-| 190 | `categories/All/L_N_Crime_Drama.m3u` | World | LᴏᴄᴀʟNᴏᴡ: Crime & Drama | 4 | ok |
-| 191 | `categories/All/True_Crime.m3u` | World | True Crime | 4 | ok |
-| 192 | `categories/All/True_Crime_Backups.m3u` | World | True Crime Backups | 15 | ok |
-| 193 | `categories/All/Tv_Celebrities.m3u` | World | Tv Celebrities | 4 | ok |
-| 194 | `categories/All/100_ou_Mais.m3u` | World | 100 ou Mais | 3 | ok |
-| 195 | `categories/All/Animals_Nature.m3u` | World | Animals & Nature | 3 | ok |
-| 196 | `categories/All/Castilla_La_Mancha.m3u` | World | Castilla-La Mancha | 3 | ok |
-| 197 | `categories/All/Extremadura.m3u` | World | Extremadura | 3 | ok |
-| 198 | `categories/All/R_de_Murcia.m3u` | World | R. de Murcia | 3 | ok |
-| 199 | `categories/All/Relax.m3u` | World | Relax | 3 | ok |
-| 200 | `categories/All/Romance.m3u` | World | Romance | 3 | ok |
-| 201 | `categories/All/Sydney.m3u` | World | Sydney | 3 | ok |
-| 202 | `categories/All/Animals_Nature_Backups.m3u` | World | Animals + Nature Backups | 6 | ok |
-| 203 | `categories/All/Castilla_y_Le_n_Backups.m3u` | World | Castilla y León Backups | 3 | ok |
-| 204 | `categories/All/HISTORY_DOCS_Backups.m3u` | World | HISTORY + DOCS Backups | 5 | ok |
-| 205 | `categories/All/Other.m3u` | World | Other | 456 | ok |
-| 206 | `categories/All/Other_Backups.m3u` | World | Other Backups | 70 | ok |
+| 189 | `categories/All/L_N_Crime_Drama.m3u` | World | LᴏᴄᴀʟNᴏᴡ: Crime & Drama | 4 | ok |
+| 190 | `categories/All/True_Crime.m3u` | World | True Crime | 4 | ok |
+| 191 | `categories/All/True_Crime_Backups.m3u` | World | True Crime Backups | 15 | ok |
+| 192 | `categories/All/Tv_Celebrities.m3u` | World | Tv Celebrities | 4 | ok |
+| 193 | `categories/All/100_ou_Mais.m3u` | World | 100 ou Mais | 3 | ok |
+| 194 | `categories/All/Castilla_La_Mancha.m3u` | World | Castilla-La Mancha | 3 | ok |
+| 195 | `categories/All/Extremadura.m3u` | World | Extremadura | 3 | ok |
+| 196 | `categories/All/R_de_Murcia.m3u` | World | R. de Murcia | 3 | ok |
+| 197 | `categories/All/Relax.m3u` | World | Relax | 3 | ok |
+| 198 | `categories/All/Romance.m3u` | World | Romance | 3 | ok |
+| 199 | `categories/All/Sydney.m3u` | World | Sydney | 3 | ok |
+| 200 | `categories/All/Castilla_y_Le_n_Backups.m3u` | World | Castilla y León Backups | 3 | ok |
+| 201 | `categories/All/HISTORY_DOCS_Backups.m3u` | World | HISTORY + DOCS Backups | 5 | ok |
+| 202 | `categories/All/Other.m3u` | World | Other | 456 | ok |
+| 203 | `categories/All/Other_Backups.m3u` | World | Other Backups | 70 | ok |
 
 Each file is a slice of an already published playlist, so its sorting is the published sorting: curated categories in order, each followed by its own Backups group, the long tail by size, `Other` last, and a channel's feeds side by side with the best quality first. `scripts/build_categories.py` writes the shelf and `scripts/verify_playlists.py --require-shelf` fails a run that leaves it stale.
 

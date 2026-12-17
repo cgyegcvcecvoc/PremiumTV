@@ -116,6 +116,14 @@ class CanonicalizeChannelsTest(unittest.TestCase):
         scraper.canonicalize_channels([moved])
         self.assertEqual(moved.attrs["group-title"], "Sports")
 
+    def test_duplicate_group_spellings_fold_and_keep_their_backup_role(self):
+        primary = channel("Zzz Test 123", "u1", "EN ESPAÑOL")
+        backup = channel("Zzz Test 123 (Backup 1)", "u2", "CRIME Backups")
+        scraper.canonicalize_channels([primary, backup])
+        self.assertEqual(primary.attrs["group-title"], "En Español")
+        self.assertEqual(backup.attrs["group-title"], "Crime Backups")
+        self.assertTrue(categorize.is_canonical_group(backup.attrs["group-title"]))
+
     def test_channels_end_in_the_published_order(self):
         channels = [channel("BB News", "u1", "News"), channel("AA Sports", "u2", "Sports"),
                     channel("CC News", "u3", "News")]

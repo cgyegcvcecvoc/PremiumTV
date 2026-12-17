@@ -2197,7 +2197,7 @@ window.SITE_DATA = {
   "unique_channels": 15996,
   "backup_feeds": 4496,
   "channels_with_backups": 2319,
-  "categories": 105,
+  "categories": 102,
   "countries": 179,
   "qualities": {
    "4k": 5,
@@ -2859,6 +2859,21 @@ window.SITE_DATA = {
     "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/Backup.m3u"
    },
    {
+    "name": "En Español",
+    "channels": 35,
+    "backups": 15,
+    "samples": [
+     "Acapulco Shore",
+     "Aqui y Ahora",
+     "Camino al Cielo",
+     "Canela.TV Clásicos",
+     "Canela.TV Secretos",
+     "Celia"
+    ],
+    "file": "categories/All/En_Espa_ol.m3u",
+    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/En_Espa_ol.m3u"
+   },
+   {
     "name": "Andalucía",
     "channels": 32,
     "backups": 3,
@@ -2919,21 +2934,6 @@ window.SITE_DATA = {
     "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/Africa.m3u"
    },
    {
-    "name": "En Español",
-    "channels": 23,
-    "backups": 7,
-    "samples": [
-     "Acapulco Shore",
-     "Celia",
-     "Cine Amor",
-     "Cine aventura",
-     "Cine comedia",
-     "Cine en español"
-    ],
-    "file": "categories/All/En_Espa_ol.m3u",
-    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/En_Espa_ol.m3u"
-   },
-   {
     "name": "CREATORS",
     "channels": 17,
     "backups": 3,
@@ -2977,6 +2977,21 @@ window.SITE_DATA = {
     ],
     "file": "categories/All/Catalu_a.m3u",
     "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/Catalu_a.m3u"
+   },
+   {
+    "name": "Crime",
+    "channels": 14,
+    "backups": 19,
+    "samples": [
+     "Chasing Criminals",
+     "COPS en Español",
+     "Crímenes verdaderos",
+     "FilmRise Mysteries",
+     "I (Almost) Got Away With It",
+     "JAIL"
+    ],
+    "file": "categories/All/Crime.m3u",
+    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/Crime.m3u"
    },
    {
     "name": "Indian Bangla",
@@ -3084,21 +3099,6 @@ window.SITE_DATA = {
     "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/Aria_Web_Channels.m3u"
    },
    {
-    "name": "EN ESPAÑOL",
-    "channels": 12,
-    "backups": 8,
-    "samples": [
-     "Aqui y Ahora",
-     "Camino al Cielo",
-     "Canela.TV Clásicos",
-     "Canela.TV Secretos",
-     "Escape Perfecto",
-     "Estrella TV"
-    ],
-    "file": "categories/All/EN_ESPA_OL.m3u",
-    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/EN_ESPA_OL.m3u"
-   },
-   {
     "name": "Int. América",
     "channels": 12,
     "backups": 2,
@@ -3142,21 +3142,6 @@ window.SITE_DATA = {
     ],
     "file": "categories/All/Drama.m3u",
     "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/Drama.m3u"
-   },
-   {
-    "name": "CRIME",
-    "channels": 10,
-    "backups": 19,
-    "samples": [
-     "Chasing Criminals",
-     "I (Almost) Got Away With It",
-     "JAIL",
-     "Living with Evil",
-     "Love Kills",
-     "Midsomer Murders"
-    ],
-    "file": "categories/All/CRIME.m3u",
-    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/CRIME.m3u"
    },
    {
     "name": "Eventuales",
@@ -3369,6 +3354,20 @@ window.SITE_DATA = {
     "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/R_dios.m3u"
    },
    {
+    "name": "Animals & Nature",
+    "channels": 5,
+    "backups": 6,
+    "samples": [
+     "Dog Whisperer with Cesar Millan",
+     "☆ Earth Touch tv 🇺🇸",
+     "Naturescape",
+     "☆ NatureVision 🇺🇸",
+     "☆ TV Backcountry 🇺🇸"
+    ],
+    "file": "categories/All/Animals_Nature.m3u",
+    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/Animals_Nature.m3u"
+   },
+   {
     "name": "Int. Asia",
     "channels": 5,
     "backups": 0,
@@ -3436,19 +3435,6 @@ window.SITE_DATA = {
     "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/Cantabria.m3u"
    },
    {
-    "name": "Crime",
-    "channels": 4,
-    "backups": 0,
-    "samples": [
-     "COPS en Español",
-     "Crímenes verdaderos",
-     "FilmRise Mysteries",
-     "Runtime Sangre Fría"
-    ],
-    "file": "categories/All/Crime.m3u",
-    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/Crime.m3u"
-   },
-   {
     "name": "LᴏᴄᴀʟNᴏᴡ: Crime & Drama",
     "channels": 4,
     "backups": 0,
@@ -3498,18 +3484,6 @@ window.SITE_DATA = {
     ],
     "file": "categories/All/100_ou_Mais.m3u",
     "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/100_ou_Mais.m3u"
-   },
-   {
-    "name": "Animals & Nature",
-    "channels": 3,
-    "backups": 0,
-    "samples": [
-     "☆ Earth Touch tv 🇺🇸",
-     "☆ NatureVision 🇺🇸",
-     "☆ TV Backcountry 🇺🇸"
-    ],
-    "file": "categories/All/Animals_Nature.m3u",
-    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/Animals_Nature.m3u"
    },
    {
     "name": "Castilla-La Mancha",
@@ -3593,17 +3567,6 @@ window.SITE_DATA = {
     ],
     "file": "",
     "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/PremiumTV.m3u"
-   },
-   {
-    "name": "Animals + Nature",
-    "channels": 2,
-    "backups": 6,
-    "samples": [
-     "Dog Whisperer with Cesar Millan",
-     "Naturescape"
-    ],
-    "file": "categories/All/Animals_Nature.m3u",
-    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/Animals_Nature.m3u"
    },
    {
     "name": "Bonaire",
@@ -3777,6 +3740,15 @@ window.SITE_DATA = {
   ]
  },
  "changelog": [
+  {
+   "id": "2026-12-17",
+   "date": "2026-12-17",
+   "title": "Fold duplicate category spellings",
+   "body_md": "- **Five duplicate category pairs fold onto one label each.** Upstream indexes published case-only duplicates (`GAME SHOWS`, `REALITY`, `EN ESPAÑOL`, `CRIME`) and a punctuation-only `Animals + Nature` alongside `Animals & Nature`. `scripts/categorize.py` now maps those five explicit aliases, including their `Backups` companions, to `Game Shows`, `Reality`, `En Español`, `Crime` and `Animals & Nature`; exact `REALITY` group labels resolve before the broader Lifestyle pattern. `scripts/scraper.py` folds duplicate group titles onto their canonical label and keeps the backup suffix instead of re-judging them by channel name. Other small groups (`Crime Drama`, `True Crime`, `Game Show`, `Daytime + Game Shows`, `Competition Reality`, `Animals`, `Nature`) keep their labels. Tests in `tests/test_categorize.py` and `tests/test_playlist_verification.py` pin the fold; the published playlist, category split, shelf, country/combined playlists, guide and site data were regenerated.",
+   "bullets": [
+    "**Five duplicate category pairs fold onto one label each.** Upstream indexes published case-only duplicates (`GAME SHOWS`, `REALITY`, `EN ESPAÑOL`, `CRIME`) and a punctuation-only `Animals + Nature` alongside `Animals & Nature`. `scripts/categorize.py` now maps those five explicit aliases, including their `Backups` companions, to `Game Shows`, `Reality`, `En Español`, `Crime` and `Animals & Nature`; exact `REALITY` group labels resolve before the broader Lifestyle pattern. `scripts/scraper.py` folds duplicate group titles onto their canonical label and keeps the backup suffix instead of re-judging them by channel name. Other small groups (`Crime Drama`, `True Crime`, `Game Show`, `Daytime + Game Shows`, `Competition Reality`, `Animals`, `Nature`) keep their labels. Tests in `tests/test_categorize.py` and `tests/test_playlist_verification.py` pin the fold; the published playlist, category split, shelf, country/combined playlists, guide and site data were regenerated."
+   ]
+  },
   {
    "id": "2026-12-17",
    "date": "2026-12-17",

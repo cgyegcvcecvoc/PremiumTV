@@ -121,6 +121,46 @@ class ClassificationTest(unittest.TestCase):
         self.assertEqual(categorize.classify("Almaty TV (576p)", "", "AlmatyTV.kz@SD"), "Asia")
 
 
+class DuplicateCategoryFoldTest(unittest.TestCase):
+    """Case-only and punctuation-only duplicate group titles fold together."""
+
+    PAIRS = (
+        ("GAME SHOWS", "Game Shows"),
+        ("REALITY", "Reality"),
+        ("EN ESPAÑOL", "En Español"),
+        ("CRIME", "Crime"),
+        ("Animals + Nature", "Animals & Nature"),
+    )
+
+    def test_case_and_punctuation_variants_fold_to_one_label(self):
+        for variant, canonical in self.PAIRS:
+            with self.subTest(variant=variant):
+                self.assertEqual(categorize.fold_group_label(variant), canonical)
+                self.assertEqual(categorize.normalize_group(variant), canonical)
+                self.assertEqual(categorize.normalize_group(canonical), canonical)
+                self.assertEqual(categorize.classify("Zzz Test 123", variant), canonical)
+                self.assertFalse(categorize.is_canonical_group(variant))
+                self.assertTrue(categorize.is_canonical_group(canonical))
+
+    def test_backup_companions_fold_with_their_primary(self):
+        for variant, canonical in self.PAIRS:
+            primary_backup = categorize.backup_group(variant)
+            canonical_backup = categorize.backup_group(canonical)
+            with self.subTest(variant=primary_backup):
+                self.assertEqual(categorize.fold_group_label(primary_backup), canonical_backup)
+                self.assertEqual(categorize.normalize_group(primary_backup), canonical_backup)
+                self.assertEqual(categorize.classify("Zzz Test 123", primary_backup), canonical)
+                self.assertFalse(categorize.is_canonical_group(primary_backup))
+                self.assertTrue(categorize.is_canonical_group(canonical_backup))
+
+    def test_other_small_groups_keep_their_labels(self):
+        for group in ("Crime Drama", "True Crime", "Competition Reality",
+                      "Daytime + Game Shows", "Animals", "Nature", "Game Show"):
+            with self.subTest(group=group):
+                self.assertEqual(categorize.fold_group_label(group), "")
+                self.assertEqual(categorize.normalize_group(group), group)
+
+
 class BackupTest(unittest.TestCase):
     """Duplicate links become backups instead of cluttering the category."""
 

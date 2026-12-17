@@ -158,6 +158,19 @@ COUNTRY_REGION: dict[str, str] = {
 COUNTRY_REGION.update({"us": "United States", "gb": "UK", "uk": "UK",
                        "ca": "Canada", "au": "Australia", "in": "India"})
 
+# Case-only and punctuation-only duplicate group titles fold onto one
+# spelling each. Only these five pairs are aliased: Crime Drama, True Crime,
+# Game Show, Daytime + Game Shows, Competition Reality, Animals and Nature
+# keep their own labels.
+GROUP_ALIASES = {
+    "game shows": "Game Shows",
+    "reality": "Reality",
+    "en español": "En Español",
+    "crime": "Crime",
+    "animals & nature": "Animals & Nature",
+    "animals + nature": "Animals & Nature",
+}
+
 # Explicit group-title cleanups for groups that do carry information but are
 # spelled inconsistently upstream ("VOD Italy", "Films 📽️", "Tv • Series 📺"...).
 GROUP_SYNONYMS = {
@@ -646,6 +659,23 @@ def is_country_group(cleaned: str) -> bool:
     return bool(tokens) and all(token in keys for token in tokens)
 
 
+def fold_group_label(raw: str) -> str:
+    """Canonical label for a folded duplicate group title, else ''.
+
+    Handles the five case-only and punctuation-only duplicate pairs, including
+    their ``Backups`` companions. Other labels are never matched.
+    """
+    cleaned = clean_group(raw)
+    if not cleaned:
+        return ""
+    backup = cleaned.endswith(BACKUP_SUFFIX)
+    base = cleaned[: -len(BACKUP_SUFFIX)] if backup else cleaned
+    canonical = GROUP_ALIASES.get(base.lower())
+    if not canonical:
+        return ""
+    return f"{canonical}{BACKUP_SUFFIX}" if backup else canonical
+
+
 def normalize_group(raw: str) -> str:
     """Normalise an inherited group-title, or '' when it carries no information."""
     cleaned = clean_group(raw)
@@ -661,6 +691,9 @@ def normalize_group(raw: str) -> str:
         return GROUP_SYNONYMS[lowered]
     if key in GROUP_SYNONYMS:
         return GROUP_SYNONYMS[key]
+    folded = fold_group_label(cleaned)
+    if folded:
+        return folded
 
     # "Tv • Series 📺" -> "Series", "Music • Stingray" -> "Music",
     # "Culture Education" -> "Culture", "Terror & Sci-Fi" -> "Movies".
@@ -763,6 +796,11 @@ def classify(name: str, group: str = "", tvg_id: str = "", url: str = "",
 
     # 3. The inherited group can still be a curated one ("Sports 🌍",
     #    "Animation;Kids") even when the channel name is not recognisable.
+    #    Folded duplicate labels ("REALITY", "CRIME Backups") resolve first, so
+    #    "Reality" is not caught by the broader LIFESTYLE pattern below.
+    folded_group = fold_group_label(group)
+    if folded_group:
+        return base_category(folded_group)
     group_text = _words(group)
     if group_text.strip():
         if PBS.search(group_text):
