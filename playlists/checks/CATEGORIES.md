@@ -1,10 +1,10 @@
 # Category and guide audit
 
-- **Rebuilt:** 2026-12-17 11:19 UTC (2026-12-17 06:19 AM EST)
+- **Rebuilt:** 2026-12-17 11:37 UTC (2026-12-17 06:37 AM EST)
 - **Channels in the main playlist:** 20492
-- **Channels in the category files:** 20436 (groups smaller than 3 stay in the main playlist only)
-- **With guide data:** 6146 (30.1%)
-- **Categories:** 144 groups (55 backup groups)
+- **Channels in the category files:** 20438 (groups smaller than 3 stay in the main playlist only)
+- **With guide data:** 6148 (30.1%)
+- **Categories:** 141 groups (54 backup groups)
 
 ## Published category order
 
@@ -81,85 +81,82 @@
 | 69 | Classic TV Backups | 31 | 29 |
 | 70 | Backup | 42 | 16 |
 | 71 | Backup Backups | 68 | 25 |
-| 72 | Andalucía | 32 | 0 |
-| 73 | Andalucía Backups | 3 | 0 |
-| 74 | Family | 32 | 17 |
-| 75 | Family Backups | 10 | 9 |
-| 76 | Local TV | 32 | 0 |
-| 77 | Local TV Backups | 3 | 0 |
-| 78 | Africa | 24 | 2 |
-| 79 | En Español | 23 | 23 |
-| 80 | En Español Backups | 7 | 7 |
+| 72 | En Español | 35 | 25 |
+| 73 | En Español Backups | 15 | 11 |
+| 74 | Andalucía | 32 | 0 |
+| 75 | Andalucía Backups | 3 | 0 |
+| 76 | Family | 32 | 17 |
+| 77 | Family Backups | 10 | 9 |
+| 78 | Local TV | 32 | 0 |
+| 79 | Local TV Backups | 3 | 0 |
+| 80 | Africa | 24 | 2 |
 | 81 | CREATORS | 17 | 1 |
 | 82 | CREATORS Backups | 3 | 1 |
 | 83 | C. Valenciana | 15 | 1 |
 | 84 | Cataluña | 14 | 1 |
-| 85 | Indian Bangla | 14 | 3 |
-| 86 | Indian Bangla Backups | 6 | 3 |
-| 87 | Musicales | 14 | 0 |
-| 88 | Musicales Backups | 8 | 0 |
-| 89 | UK | 14 | 5 |
-| 90 | Au | 13 | 2 |
-| 91 | Fast Tubi | 13 | 13 |
-| 92 | Nz | 13 | 8 |
-| 93 | Aria Web Channels | 12 | 0 |
-| 94 | EN ESPAÑOL | 12 | 2 |
-| 95 | EN ESPAÑOL Backups | 8 | 4 |
+| 85 | Crime | 14 | 7 |
+| 86 | Crime Backups | 19 | 12 |
+| 87 | Indian Bangla | 14 | 3 |
+| 88 | Indian Bangla Backups | 6 | 3 |
+| 89 | Musicales | 14 | 0 |
+| 90 | Musicales Backups | 8 | 0 |
+| 91 | UK | 14 | 5 |
+| 92 | Au | 13 | 2 |
+| 93 | Fast Tubi | 13 | 13 |
+| 94 | Nz | 13 | 8 |
+| 95 | Aria Web Channels | 12 | 0 |
 | 96 | Int. América | 12 | 4 |
 | 97 | Weather | 12 | 5 |
 | 98 | Weather Backups | 13 | 12 |
 | 99 | Drama | 11 | 11 |
 | 100 | Drama Backups | 12 | 12 |
-| 101 | CRIME | 10 | 6 |
-| 102 | CRIME Backups | 19 | 12 |
-| 103 | Eventuales | 10 | 0 |
-| 104 | Eventuales Backups | 15 | 0 |
-| 105 | Int. Europa | 10 | 0 |
-| 106 | Int. Europa Backups | 4 | 0 |
-| 107 | Online TV | 10 | 0 |
-| 108 | Sci-Fi | 10 | 10 |
-| 109 | Sci-Fi Backups | 10 | 10 |
-| 110 | DLTV | 9 | 0 |
-| 111 | Galicia | 9 | 1 |
-| 112 | Galicia Backups | 4 | 1 |
-| 113 | Pakistani | 8 | 1 |
-| 114 | Canarias | 7 | 0 |
-| 115 | Religiosos | 7 | 0 |
-| 116 | Infantiles | 6 | 0 |
-| 117 | Int. Otros | 6 | 0 |
-| 118 | País Vasco | 6 | 0 |
-| 119 | Review | 6 | 2 |
-| 120 | Rádios | 6 | 0 |
+| 101 | Eventuales | 10 | 0 |
+| 102 | Eventuales Backups | 15 | 0 |
+| 103 | Int. Europa | 10 | 0 |
+| 104 | Int. Europa Backups | 4 | 0 |
+| 105 | Online TV | 10 | 0 |
+| 106 | Sci-Fi | 10 | 10 |
+| 107 | Sci-Fi Backups | 10 | 10 |
+| 108 | DLTV | 9 | 0 |
+| 109 | Galicia | 9 | 1 |
+| 110 | Galicia Backups | 4 | 1 |
+| 111 | Pakistani | 8 | 1 |
+| 112 | Canarias | 7 | 0 |
+| 113 | Religiosos | 7 | 0 |
+| 114 | Infantiles | 6 | 0 |
+| 115 | Int. Otros | 6 | 0 |
+| 116 | País Vasco | 6 | 0 |
+| 117 | Review | 6 | 2 |
+| 118 | Rádios | 6 | 0 |
+| 119 | Animals & Nature | 5 | 3 |
+| 120 | Animals & Nature Backups | 6 | 6 |
 | 121 | Int. Asia | 5 | 0 |
 | 122 | Season's Greetings | 5 | 5 |
 | 123 | Westerns | 5 | 5 |
 | 124 | Westerns Backups | 8 | 8 |
 | 125 | C. de Madrid | 4 | 0 |
 | 126 | Cantabria | 4 | 0 |
-| 127 | Crime | 4 | 1 |
-| 128 | LᴏᴄᴀʟNᴏᴡ: Crime & Drama | 4 | 1 |
-| 129 | True Crime | 4 | 4 |
-| 130 | True Crime Backups | 15 | 15 |
-| 131 | Tv Celebrities | 4 | 2 |
-| 132 | 100 ou Mais | 3 | 0 |
-| 133 | Animals & Nature | 3 | 1 |
-| 134 | Castilla-La Mancha | 3 | 0 |
-| 135 | Extremadura | 3 | 0 |
-| 136 | R. de Murcia | 3 | 0 |
-| 137 | Relax | 3 | 1 |
-| 138 | Romance | 3 | 0 |
-| 139 | Sydney | 3 | 0 |
-| 140 | Animals + Nature Backups | 6 | 6 |
-| 141 | Castilla y León Backups | 3 | 0 |
-| 142 | HISTORY + DOCS Backups | 5 | 3 |
-| 143 | Other | 456 | 10 |
-| 144 | Other Backups | 70 | 0 |
+| 127 | LᴏᴄᴀʟNᴏᴡ: Crime & Drama | 4 | 1 |
+| 128 | True Crime | 4 | 4 |
+| 129 | True Crime Backups | 15 | 15 |
+| 130 | Tv Celebrities | 4 | 2 |
+| 131 | 100 ou Mais | 3 | 0 |
+| 132 | Castilla-La Mancha | 3 | 0 |
+| 133 | Extremadura | 3 | 0 |
+| 134 | R. de Murcia | 3 | 0 |
+| 135 | Relax | 3 | 1 |
+| 136 | Romance | 3 | 0 |
+| 137 | Sydney | 3 | 0 |
+| 138 | Castilla y León Backups | 3 | 0 |
+| 139 | HISTORY + DOCS Backups | 5 | 3 |
+| 140 | Other | 456 | 10 |
+| 141 | Other Backups | 70 | 0 |
 
 ## Files rewritten
 
 | Playlist | Channels | Groups | Backups |
 |---|---:|---:|---:|
-| [`PremiumTV.m3u`](../PremiumTV.m3u) | 20492 | 172 | 4495 |
+| [`PremiumTV.m3u`](../PremiumTV.m3u) | 20492 | 168 | 4495 |
 | [`Priority_Channels.m3u`](../Priority_Channels.m3u) | 18 | 6 | 3 |
 
 ## Guide matching

@@ -2,6 +2,15 @@
  {
   "id": "2026-12-17",
   "date": "2026-12-17",
+  "title": "Fold duplicate category spellings",
+  "body_md": "- **Five duplicate category pairs fold onto one label each.** Upstream indexes published case-only duplicates (`GAME SHOWS`, `REALITY`, `EN ESPAÑOL`, `CRIME`) and a punctuation-only `Animals + Nature` alongside `Animals & Nature`. `scripts/categorize.py` now maps those five explicit aliases, including their `Backups` companions, to `Game Shows`, `Reality`, `En Español`, `Crime` and `Animals & Nature`; exact `REALITY` group labels resolve before the broader Lifestyle pattern. `scripts/scraper.py` folds duplicate group titles onto their canonical label and keeps the backup suffix instead of re-judging them by channel name. Other small groups (`Crime Drama`, `True Crime`, `Game Show`, `Daytime + Game Shows`, `Competition Reality`, `Animals`, `Nature`) keep their labels. Tests in `tests/test_categorize.py` and `tests/test_playlist_verification.py` pin the fold; the published playlist, category split, shelf, country/combined playlists, guide and site data were regenerated.",
+  "bullets": [
+   "**Five duplicate category pairs fold onto one label each.** Upstream indexes published case-only duplicates (`GAME SHOWS`, `REALITY`, `EN ESPAÑOL`, `CRIME`) and a punctuation-only `Animals + Nature` alongside `Animals & Nature`. `scripts/categorize.py` now maps those five explicit aliases, including their `Backups` companions, to `Game Shows`, `Reality`, `En Español`, `Crime` and `Animals & Nature`; exact `REALITY` group labels resolve before the broader Lifestyle pattern. `scripts/scraper.py` folds duplicate group titles onto their canonical label and keeps the backup suffix instead of re-judging them by channel name. Other small groups (`Crime Drama`, `True Crime`, `Game Show`, `Daytime + Game Shows`, `Competition Reality`, `Animals`, `Nature`) keep their labels. Tests in `tests/test_categorize.py` and `tests/test_playlist_verification.py` pin the fold; the published playlist, category split, shelf, country/combined playlists, guide and site data were regenerated."
+  ]
+ },
+ {
+  "id": "2026-12-17",
+  "date": "2026-12-17",
   "title": "Fold the Valenciana backup singleton",
   "body_md": "- **No one-channel category in the published playlist.** The 2026-12-16 deep check left `C. Valenciana Backups` with one spare link while 15 primaries stayed under `C. Valenciana`, so `tests/test_release_1137.py` caught the one-channel group in `playlists/PremiumTV.m3u`. `SINGLETON_FOLDS` now files the region label on `Europe` (like Madrid, Castilla y León, Murcia and Navarra), so the lone spare folds onto `Europe Backups` while the primaries keep their shelf. `tests/test_categorize.py` pins the move, and the published playlist, category split, shelf and site data were regenerated.",
   "bullets": [
