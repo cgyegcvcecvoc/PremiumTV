@@ -608,6 +608,24 @@ class SingletonCategoryTest(unittest.TestCase):
         self.assertEqual([("P. de Asturias", "Europe")], moved)
         self.assertEqual(lone.attrs["group-title"], "Europe")
 
+    def test_a_lone_valencian_spare_files_onto_europe_backups(self):
+        # C. Valenciana keeps its primaries on their own shelf, but its Backups
+        # group held one spare after the 2026-12-16 deep check. Filing the
+        # region on Europe lets that lone spare join Europe Backups instead of
+        # spending a rail row on one stream.
+        spare = channel("Intercomarcal TV (Backup 1)", "C. Valenciana Backups")
+        primaries = [channel("12tv Alicante", "C. Valenciana"),
+                     channel("33TV", "C. Valenciana")]
+        shelves = [channel("RTVE", "Europe"),
+                   channel("ZDF", "Europe"),
+                   channel("RTVE (Backup 1)", "Europe Backups"),
+                   channel("ZDF (Backup 1)", "Europe Backups")]
+        moved = categorize.fold_singleton_groups([spare] + primaries + shelves)
+        self.assertEqual([("C. Valenciana Backups", "Europe Backups")], moved)
+        self.assertEqual(spare.attrs["group-title"], "Europe Backups")
+        self.assertEqual(spare.category, "Europe Backups")
+        self.assertEqual({c.attrs["group-title"] for c in primaries}, {"C. Valenciana"})
+
     def test_city_and_region_one_offs_fold_onto_their_shelf(self):
         # The merged playlist carried one rail row each for an Adelaide station,
         # a Brisbane station, a New Zealand stream filed under its continent and

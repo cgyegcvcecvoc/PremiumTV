@@ -1,18 +1,18 @@
 # Category and guide audit
 
-- **Rebuilt:** 2026-12-16 17:08 UTC (2026-12-16 12:08 PM EST)
+- **Rebuilt:** 2026-12-17 11:19 UTC (2026-12-17 06:19 AM EST)
 - **Channels in the main playlist:** 20492
-- **Channels in the category files:** 20435 (groups smaller than 3 stay in the main playlist only)
-- **With guide data:** 6126 (30.0%)
+- **Channels in the category files:** 20436 (groups smaller than 3 stay in the main playlist only)
+- **With guide data:** 6146 (30.1%)
 - **Categories:** 144 groups (55 backup groups)
 
 ## Published category order
 
 | # | Category | Channels | With guide |
 |---|---|---:|---:|
-| 1 | Sports | 808 | 299 |
+| 1 | Sports | 808 | 298 |
 | 2 | Sports Backups | 348 | 243 |
-| 3 | Lifestyle | 681 | 228 |
+| 3 | Lifestyle | 681 | 229 |
 | 4 | Lifestyle Backups | 323 | 220 |
 | 5 | Fox Channels | 108 | 15 |
 | 6 | Fox Channels Backups | 17 | 17 |
@@ -22,42 +22,42 @@
 | 10 | NBC Backups | 37 | 31 |
 | 11 | NBC Sports Channels | 8 | 6 |
 | 12 | NBC Sports Channels Backups | 5 | 5 |
-| 13 | Cartoons | 241 | 53 |
+| 13 | Cartoons | 241 | 54 |
 | 14 | Cartoons Backups | 79 | 38 |
 | 15 | PBS | 51 | 22 |
 | 16 | PBS Backups | 35 | 25 |
 | 17 | Game Shows | 47 | 20 |
 | 18 | Game Shows Backups | 58 | 46 |
-| 19 | International | 3261 | 452 |
+| 19 | International | 3261 | 451 |
 | 20 | International Backups | 385 | 134 |
 | 21 | News | 1162 | 285 |
-| 22 | News Backups | 430 | 248 |
-| 23 | Music | 1093 | 211 |
-| 24 | Music Backups | 298 | 169 |
-| 25 | Movies | 1037 | 276 |
-| 26 | Movies Backups | 391 | 263 |
-| 27 | Entertainment | 854 | 206 |
-| 28 | Entertainment Backups | 350 | 193 |
+| 22 | News Backups | 430 | 247 |
+| 23 | Music | 1093 | 213 |
+| 24 | Music Backups | 298 | 174 |
+| 25 | Movies | 1037 | 277 |
+| 26 | Movies Backups | 391 | 264 |
+| 27 | Entertainment | 854 | 208 |
+| 28 | Entertainment Backups | 350 | 194 |
 | 29 | United States | 734 | 319 |
 | 30 | United States Backups | 254 | 189 |
 | 31 | Religious | 646 | 78 |
 | 32 | Religious Backups | 96 | 28 |
-| 33 | Documentary | 428 | 137 |
-| 34 | Documentary Backups | 191 | 119 |
+| 33 | Documentary | 428 | 138 |
+| 34 | Documentary Backups | 191 | 120 |
 | 35 | Europe | 417 | 66 |
-| 36 | Europe Backups | 7 | 2 |
-| 37 | Kids | 335 | 93 |
+| 36 | Europe Backups | 8 | 2 |
+| 37 | Kids | 335 | 95 |
 | 38 | Kids Backups | 136 | 83 |
 | 39 | Canada | 312 | 44 |
 | 40 | Canada Backups | 58 | 25 |
-| 41 | Asia | 283 | 70 |
-| 42 | United Kingdom | 282 | 25 |
+| 41 | Asia | 283 | 71 |
+| 42 | United Kingdom | 282 | 26 |
 | 43 | United Kingdom Backups | 36 | 12 |
 | 44 | South America | 255 | 33 |
 | 45 | South America Backups | 7 | 0 |
-| 46 | Series | 245 | 79 |
+| 46 | Series | 245 | 80 |
 | 47 | Series Backups | 210 | 174 |
-| 48 | Australia | 162 | 7 |
+| 48 | Australia | 162 | 9 |
 | 49 | Australia Backups | 20 | 17 |
 | 50 | Beachcam | 158 | 0 |
 | 51 | North America | 155 | 9 |
@@ -159,7 +159,7 @@
 
 | Playlist | Channels | Groups | Backups |
 |---|---:|---:|---:|
-| [`PremiumTV.m3u`](../PremiumTV.m3u) | 20492 | 173 | 4495 |
+| [`PremiumTV.m3u`](../PremiumTV.m3u) | 20492 | 172 | 4495 |
 | [`Priority_Channels.m3u`](../Priority_Channels.m3u) | 18 | 6 | 3 |
 
 ## Guide matching

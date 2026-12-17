@@ -1270,6 +1270,11 @@ SINGLETON_FOLDS: dict[str, str] = {
     "c. foral de navarra": "Europe",
     "castilla y león": "Europe",
     "r. de murcia": "Europe",
+    # The Valencian Community keeps its 15 primaries on their own shelf, but
+    # after the 2026-12-16 deep check only one spare remained in
+    # "C. Valenciana Backups"; filing the region on Europe lets that lone spare
+    # join Europe Backups like the other community spares.
+    "c. valenciana": "Europe",
     # 1.1.39: the 2026-12-15 scrape re-shuffled these labels down to one
     # member each. Madrid and Asia follow their community/international
     # siblings above and below; True Crime follows "crime" and the Local Now
