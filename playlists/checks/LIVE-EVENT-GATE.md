@@ -1,7 +1,7 @@
 # Live-event pre-publish gate
 
 - **Playlist:** `playlists/PremiumTV.m3u`
-- **Run:** 2026-12-16T17:05:41Z
+- **Run:** 2026-12-17T13:09:22Z
 - **Entries / fixtures:** 0 / 0
 - **Working:** 0
 - **Non-matchup event feeds:** 0 (0 working)
