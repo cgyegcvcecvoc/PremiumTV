@@ -1,23 +1,22 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-15T13:41:11+00:00",
+  "generated_utc": "2026-12-17T15:11:07+00:00",
   "run": {
-    "id": "20261215T133158Z-3010",
-    "label": "12:53 PM recheck",
+    "id": "20261217T150108Z-3024",
+    "label": "3:07 AM daily scrape",
     "status": "warning",
-    "finished_utc": "2026-12-15T13:40:56Z"
+    "finished_utc": "2026-12-17T15:10:48Z"
   },
   "channels": {
-    "published": 20497,
-    "working": 19356,
-    "unique": 28570,
-    "backups": 4496
+    "published": 19186,
+    "working": 18859,
+    "unique": 28174,
+    "backups": 4033
   },
   "sources": {
-    "total": 33,
+    "total": 32,
     "counts": {
       "disabled": 1,
-      "from_cache": 1,
       "not_configured": 3,
       "ok": 28
     },
@@ -39,7 +38,6 @@
       "lg-channels": "ok",
       "local-channels": "ok",
       "localnow": "ok",
-      "m3u": "from_cache",
       "m3upt": "ok",
       "matthuisman-mjh": "ok",
       "nexonic-iptv": "ok",
@@ -58,348 +56,364 @@
     },
     "verification": {
       "BDIX-IPTV": {
-        "run_id": "20261215T133158Z-3010",
-        "entries": 1643,
-        "unique": 1643,
-        "working": 1403,
-        "dead": 111,
-        "unverified": 129,
-        "probed": 1643,
-        "rate": 0.854
+        "run_id": "20261217T150108Z-3024",
+        "entries": 1700,
+        "unique": 1700,
+        "working": 1415,
+        "dead": 146,
+        "unverified": 42,
+        "throttled": 97,
+        "probed": 1603,
+        "rate": 0.883
       },
       "VIP-m3u-playlist": {
-        "run_id": "20261215T133158Z-3010",
-        "entries": 220,
-        "unique": 217,
-        "working": 207,
-        "dead": 10,
+        "run_id": "20261217T150108Z-3024",
+        "entries": 211,
+        "unique": 208,
+        "working": 197,
+        "dead": 11,
         "unverified": 0,
-        "probed": 217,
-        "rate": 0.954
+        "throttled": 0,
+        "probed": 208,
+        "rate": 0.947
       },
       "ae-networks": {
-        "run_id": "20261215T133158Z-3010",
+        "run_id": "20261217T150108Z-3024",
         "entries": 51,
         "unique": 51,
-        "working": 47,
-        "dead": 1,
-        "unverified": 3,
-        "probed": 51,
-        "rate": 0.922
+        "working": 46,
+        "dead": 2,
+        "unverified": 0,
+        "throttled": 3,
+        "probed": 48,
+        "rate": 0.958
       },
       "aria": {
-        "run_id": "20261215T133158Z-3010",
-        "entries": 225,
-        "unique": 213,
-        "working": 139,
+        "run_id": "20261217T150108Z-3024",
+        "entries": 217,
+        "unique": 205,
+        "working": 138,
         "dead": 14,
-        "unverified": 60,
-        "probed": 213,
-        "rate": 0.653
+        "unverified": 53,
+        "throttled": 0,
+        "probed": 205,
+        "rate": 0.673
       },
       "aria-overseas": {
-        "run_id": "20261215T133158Z-3010",
+        "run_id": "20261217T150108Z-3024",
         "entries": 41,
         "unique": 41,
-        "working": 41,
-        "dead": 0,
+        "working": 40,
+        "dead": 1,
         "unverified": 0,
+        "throttled": 0,
         "probed": 41,
-        "rate": 1.0
+        "rate": 0.976
       },
       "aria-plus": {
-        "run_id": "20261215T133158Z-3010",
+        "run_id": "20261217T150108Z-3024",
         "entries": 2040,
         "unique": 1983,
-        "working": 408,
-        "dead": 275,
-        "unverified": 1300,
-        "probed": 1983,
-        "rate": 0.206
+        "working": 427,
+        "dead": 263,
+        "unverified": 341,
+        "throttled": 952,
+        "probed": 1031,
+        "rate": 0.414
       },
       "curated-channels": {
-        "run_id": "20261215T133158Z-3010",
+        "run_id": "20261217T150108Z-3024",
         "entries": 1,
         "unique": 1,
         "working": 1,
         "dead": 0,
         "unverified": 0,
+        "throttled": 0,
         "probed": 1,
         "rate": 1.0
       },
       "dlive-sx-feed": {
-        "run_id": "20261215T133158Z-3010",
+        "run_id": "20261217T150108Z-3024",
         "entries": 0,
         "unique": 0,
         "working": 0,
         "dead": 0,
         "unverified": 0,
+        "throttled": 0,
         "probed": 0,
         "rate": null
       },
       "doms9": {
-        "run_id": "20261215T133158Z-3010",
-        "entries": 309,
-        "unique": 309,
-        "working": 197,
-        "dead": 15,
-        "unverified": 97,
-        "probed": 309,
-        "rate": 0.638
+        "run_id": "20261217T150108Z-3024",
+        "entries": 426,
+        "unique": 425,
+        "working": 194,
+        "dead": 24,
+        "unverified": 187,
+        "throttled": 20,
+        "probed": 405,
+        "rate": 0.479
       },
       "doms9-events": {
-        "run_id": "20261215T133158Z-3010",
+        "run_id": "20261217T150108Z-3024",
         "entries": 0,
         "unique": 0,
         "working": 0,
         "dead": 0,
         "unverified": 0,
+        "throttled": 0,
         "probed": 0,
         "rate": null
       },
       "eja-tv-feed": {
-        "run_id": "20261215T133158Z-3010",
+        "run_id": "20261217T150108Z-3024",
         "entries": 0,
         "unique": 0,
         "working": 0,
         "dead": 0,
         "unverified": 0,
+        "throttled": 0,
         "probed": 0,
         "rate": null
       },
       "free-tv": {
-        "run_id": "20261215T133158Z-3010",
+        "run_id": "20261217T150108Z-3024",
         "entries": 2190,
         "unique": 2166,
-        "working": 1161,
-        "dead": 435,
-        "unverified": 570,
-        "probed": 2166,
-        "rate": 0.536
+        "working": 1134,
+        "dead": 485,
+        "unverified": 223,
+        "throttled": 324,
+        "probed": 1842,
+        "rate": 0.616
       },
       "iptv-org": {
-        "run_id": "20261215T133158Z-3010",
-        "entries": 11525,
-        "unique": 11525,
-        "working": 8228,
-        "dead": 1197,
-        "unverified": 2100,
-        "probed": 11525,
-        "rate": 0.714
+        "run_id": "20261217T150108Z-3024",
+        "entries": 11532,
+        "unique": 11532,
+        "working": 8225,
+        "dead": 1290,
+        "unverified": 800,
+        "throttled": 1217,
+        "probed": 10315,
+        "rate": 0.797
       },
       "israel-tv-plus": {
-        "run_id": "20261215T133158Z-3010",
-        "entries": 510,
-        "unique": 502,
-        "working": 342,
+        "run_id": "20261217T150108Z-3024",
+        "entries": 477,
+        "unique": 468,
+        "working": 392,
         "dead": 15,
-        "unverified": 145,
-        "probed": 502,
-        "rate": 0.681
+        "unverified": 60,
+        "throttled": 1,
+        "probed": 467,
+        "rate": 0.839
       },
       "lg-channels": {
-        "run_id": "20261215T133158Z-3010",
+        "run_id": "20261217T150108Z-3024",
         "entries": 201,
         "unique": 183,
         "working": 179,
         "dead": 4,
         "unverified": 0,
+        "throttled": 0,
         "probed": 183,
         "rate": 0.978
       },
       "local-channels": {
-        "run_id": "20261215T133158Z-3010",
+        "run_id": "20261217T150108Z-3024",
         "entries": 5,
         "unique": 5,
         "working": 4,
         "dead": 1,
         "unverified": 0,
+        "throttled": 0,
         "probed": 5,
         "rate": 0.8
       },
       "localnow": {
-        "run_id": "20261215T133158Z-3010",
+        "run_id": "20261217T150108Z-3024",
         "entries": 542,
         "unique": 542,
-        "working": 537,
+        "working": 536,
         "dead": 2,
-        "unverified": 3,
-        "probed": 542,
-        "rate": 0.991
-      },
-      "m3u": {
-        "run_id": "20261215T133158Z-3010",
-        "entries": 852,
-        "unique": 847,
-        "working": 662,
-        "dead": 85,
-        "unverified": 100,
-        "probed": 847,
-        "rate": 0.782
+        "unverified": 0,
+        "throttled": 4,
+        "probed": 538,
+        "rate": 0.996
       },
       "m3upt": {
-        "run_id": "20261215T133158Z-3010",
+        "run_id": "20261217T150108Z-3024",
         "entries": 449,
         "unique": 449,
-        "working": 356,
-        "dead": 67,
-        "unverified": 26,
-        "probed": 449,
+        "working": 345,
+        "dead": 80,
+        "unverified": 10,
+        "throttled": 14,
+        "probed": 435,
         "rate": 0.793
       },
       "matthuisman-mjh": {
-        "run_id": "20261215T133158Z-3010",
-        "entries": 228,
-        "unique": 228,
-        "working": 89,
-        "dead": 94,
-        "unverified": 45,
-        "probed": 228,
-        "rate": 0.39
+        "run_id": "20261217T150108Z-3024",
+        "entries": 277,
+        "unique": 277,
+        "working": 137,
+        "dead": 95,
+        "unverified": 44,
+        "throttled": 1,
+        "probed": 276,
+        "rate": 0.496
       },
       "nexonic-iptv": {
-        "run_id": "20261215T133158Z-3010",
-        "entries": 4533,
-        "unique": 4533,
-        "working": 4229,
-        "dead": 196,
-        "unverified": 108,
-        "probed": 4533,
-        "rate": 0.933
+        "run_id": "20261217T150108Z-3024",
+        "entries": 4545,
+        "unique": 4545,
+        "working": 4211,
+        "dead": 246,
+        "unverified": 61,
+        "throttled": 27,
+        "probed": 4518,
+        "rate": 0.932
       },
       "openstream": {
-        "run_id": "20261215T133158Z-3010",
+        "run_id": "20261217T150108Z-3024",
         "entries": 5428,
         "unique": 5428,
-        "working": 4823,
-        "dead": 503,
-        "unverified": 102,
-        "probed": 5428,
-        "rate": 0.889
+        "working": 4767,
+        "dead": 559,
+        "unverified": 22,
+        "throttled": 80,
+        "probed": 5348,
+        "rate": 0.891
       },
       "plex-live": {
-        "run_id": "20261215T133158Z-3010",
-        "entries": 2884,
-        "unique": 2884,
-        "working": 1042,
-        "dead": 496,
-        "unverified": 1346,
-        "probed": 2884,
-        "rate": 0.361
+        "run_id": "20261217T150108Z-3024",
+        "entries": 2888,
+        "unique": 2888,
+        "working": 1114,
+        "dead": 461,
+        "unverified": 0,
+        "throttled": 1313,
+        "probed": 1575,
+        "rate": 0.707
       },
       "pluto-us": {
-        "run_id": "20261215T133158Z-3010",
+        "run_id": "20261217T150108Z-3024",
         "entries": 471,
         "unique": 471,
         "working": 470,
         "dead": 0,
         "unverified": 1,
+        "throttled": 0,
         "probed": 471,
         "rate": 0.998
       },
       "priority-channels": {
-        "run_id": "20261215T133158Z-3010",
+        "run_id": "20261217T150108Z-3024",
         "entries": 18,
         "unique": 18,
         "working": 16,
         "dead": 2,
         "unverified": 0,
+        "throttled": 0,
         "probed": 18,
         "rate": 0.889
       },
       "roku-channel": {
-        "run_id": "20261215T133158Z-3010",
-        "entries": 255,
-        "unique": 255,
-        "working": 255,
+        "run_id": "20261217T150108Z-3024",
+        "entries": 258,
+        "unique": 258,
+        "working": 258,
         "dead": 0,
         "unverified": 0,
-        "probed": 255,
+        "throttled": 0,
+        "probed": 258,
         "rate": 1.0
       },
       "samsung-tv-plus": {
-        "run_id": "20261215T133158Z-3010",
-        "entries": 2705,
-        "unique": 2705,
-        "working": 2496,
-        "dead": 10,
-        "unverified": 199,
-        "probed": 2705,
-        "rate": 0.923
+        "run_id": "20261217T150108Z-3024",
+        "entries": 2708,
+        "unique": 2708,
+        "working": 2331,
+        "dead": 170,
+        "unverified": 207,
+        "throttled": 0,
+        "probed": 2708,
+        "rate": 0.861
       },
       "stepdaddylivehd-instance": {
-        "run_id": "20261215T133158Z-3010",
+        "run_id": "20261217T150108Z-3024",
         "entries": 0,
         "unique": 0,
         "working": 0,
         "dead": 0,
         "unverified": 0,
+        "throttled": 0,
         "probed": 0,
         "rate": null
       },
       "tdtchannels": {
-        "run_id": "20261215T133158Z-3010",
+        "run_id": "20261217T150108Z-3024",
         "entries": 574,
         "unique": 574,
-        "working": 437,
-        "dead": 58,
-        "unverified": 79,
-        "probed": 574,
-        "rate": 0.761
+        "working": 386,
+        "dead": 109,
+        "unverified": 66,
+        "throttled": 13,
+        "probed": 561,
+        "rate": 0.688
       },
       "tubi-live": {
-        "run_id": "20261215T133158Z-3010",
+        "run_id": "20261217T150108Z-3024",
         "entries": 176,
         "unique": 176,
         "working": 38,
         "dead": 0,
         "unverified": 138,
+        "throttled": 0,
         "probed": 176,
         "rate": 0.216
       },
       "vbskycn-iptv": {
-        "run_id": "20261215T133158Z-3010",
-        "entries": 325,
-        "unique": 323,
+        "run_id": "20261217T150108Z-3024",
+        "entries": 326,
+        "unique": 324,
         "working": 301,
-        "dead": 3,
-        "unverified": 19,
-        "probed": 323,
-        "rate": 0.932
+        "dead": 2,
+        "unverified": 3,
+        "throttled": 18,
+        "probed": 306,
+        "rate": 0.984
       },
       "vizio-watchfree": {
-        "run_id": "20261215T133158Z-3010",
+        "run_id": "20261217T150108Z-3024",
         "entries": 482,
         "unique": 478,
-        "working": 469,
+        "working": 468,
         "dead": 8,
-        "unverified": 1,
-        "probed": 478,
-        "rate": 0.981
+        "unverified": 0,
+        "throttled": 2,
+        "probed": 476,
+        "rate": 0.983
       },
       "xtemus": {
-        "run_id": "20261215T133158Z-3010",
+        "run_id": "20261217T150108Z-3024",
         "entries": 236,
         "unique": 236,
         "working": 29,
         "dead": 175,
-        "unverified": 32,
-        "probed": 236,
-        "rate": 0.123
+        "unverified": 3,
+        "throttled": 29,
+        "probed": 207,
+        "rate": 0.14
       }
     },
     "lowest": [
       {
         "name": "xtemus",
         "working": 29,
-        "probed": 236,
-        "rate": 0.123
-      },
-      {
-        "name": "aria-plus",
-        "working": 408,
-        "probed": 1983,
-        "rate": 0.206
+        "probed": 207,
+        "rate": 0.14
       },
       {
         "name": "tubi-live",
@@ -408,22 +422,28 @@
         "rate": 0.216
       },
       {
-        "name": "plex-live",
-        "working": 1042,
-        "probed": 2884,
-        "rate": 0.361
+        "name": "aria-plus",
+        "working": 427,
+        "probed": 1031,
+        "rate": 0.414
+      },
+      {
+        "name": "doms9",
+        "working": 194,
+        "probed": 405,
+        "rate": 0.479
       },
       {
         "name": "matthuisman-mjh",
-        "working": 89,
-        "probed": 228,
-        "rate": 0.39
+        "working": 137,
+        "probed": 276,
+        "rate": 0.496
       }
     ]
   },
   "verify": {
-    "checked_utc": "2026-12-15T13:41:10+00:00",
-    "playlists": 182,
+    "checked_utc": "2026-12-17T15:11:05+00:00",
+    "playlists": 183,
     "with_issues": 0,
     "pass_rate": 1.0
   }
