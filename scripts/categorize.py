@@ -1381,9 +1381,11 @@ def fold_singleton_groups(channels: list) -> list[tuple[str, str]]:
         fallback = backup_group(OTHER) if counts.get(backup_group(OTHER)) else OTHER
         candidates = []
         if backup:
+            # A spare feed must stay in a Backups group; never fold it onto the
+            # primary shelf (audit_backups.py checks the shelf files against
+            # that split), so a lone backup falls through to the backup fallback.
             if counts.get(backup_group(target)):
                 candidates.append(backup_group(target))
-            candidates.append(target)
         else:
             candidates.append(target)
         candidates.append(fallback)
