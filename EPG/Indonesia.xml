@@ -37,10 +37,6 @@
     <display-name>Caruban TV (1080p)</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/3/3a/CarubanTV%28Low-res%29.png" />
   </channel>
-  <channel id="dTVi.id@SD">
-    <display-name>dTVi</display-name>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/9/90/Logo_DTVI.png" />
-  </channel>
   <channel id="DutaTV.id@SD">
     <display-name>Duta TV (360p) [Not 24/7]</display-name>
     <icon src="https://i.imgur.com/B4JW54M.png" />
@@ -48,6 +44,10 @@
   <channel id="JawaPosTV.id@Jakarta">
     <display-name>Jawa Pos TV Jakarta (720p)</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Jawa_Pos_TV_2024.svg/960px-Jawa_Pos_TV_2024.svg.png" />
+  </channel>
+  <channel id="JekTV.id@SD">
+    <display-name>Jek TV (720p) [Not 24/7]</display-name>
+    <icon src="https://i.imgur.com/wh75d1f.png" />
   </channel>
   <channel id="JTV.id@Kediri">
     <display-name>JTV Kediri (1080p) [Not 24/7]</display-name>
@@ -88,9 +88,17 @@
     <display-name>Salam TV (720p)</display-name>
     <icon src="https://i.imgur.com/00Ifzgo.png" />
   </channel>
+  <channel id="SampitTV.id@SD">
+    <display-name>Sampit TV (720p) [Not 24/7]</display-name>
+    <icon src="https://i.imgur.com/8cFJa8G.png" />
+  </channel>
   <channel id="SangajiTV.id@SD">
     <display-name>Sangaji TV (720p)</display-name>
     <icon src="https://i.imgur.com/4rTNT8F.png" />
+  </channel>
+  <channel id="SMTV.id@SD">
+    <display-name>SMTV (720p)</display-name>
+    <icon src="https://upload.wikimedia.org/wikipedia/id/6/6e/Logo_SMTV_Sumedang.png" />
   </channel>
   <channel id="StaraTV.id@SumedangMajalengka">
     <display-name>Stara TV (720p)</display-name>
@@ -338,6 +346,10 @@
     <display-name>Banjar TV (720p) [Not 24/7]</display-name>
     <icon src="https://i.imgur.com/TA76a10.png" />
   </channel>
+  <channel id="BantenTV.id@SD">
+    <display-name>Banten TV (720p) [Not 24/7]</display-name>
+    <icon src="https://i.imgur.com/tbtF40p.png" />
+  </channel>
   <channel id="BMSTV.id@SD">
     <display-name>BMS TV (720p) [Not 24/7]</display-name>
     <icon src="https://i.imgur.com/snMxng5.png" />
@@ -451,6 +463,14 @@
     <display-name>like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="News" tvg-country="ID",CNN Indonesia</display-name>
     <icon src="https://i.imgur.com/l0JyOrm.png" />
   </channel>
+  <channel id="FicomChannel.id@SD">
+    <display-name>Ficom Channel (720p)</display-name>
+    <icon src="https://i.imgur.com/KMEf0Cc.png" />
+  </channel>
+  <channel id="IndonesianaTV.id@SD">
+    <display-name>Indonesiana.TV (720p)</display-name>
+    <icon src="https://i.imgur.com/192wiS1.png" />
+  </channel>
   <channel id="KidsTV.id@SD">
     <display-name>Kids TV</display-name>
     <display-name>СТС Kids HD</display-name>
@@ -478,35 +498,10 @@
     <display-name>548544</display-name>
     <icon src="https://i.imgur.com/jAAPgpV.png" />
   </channel>
-  <channel id="IndonesianaTV.id@SD">
-    <display-name>Indonesiana.TV (720p)</display-name>
-    <icon src="https://i.imgur.com/192wiS1.png" />
-  </channel>
   <channel id="My Cinema">
     <display-name>My Cinema</display-name>
     <icon src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/my-cinema.png" />
   </channel>
-  <programme start="20261218150000 +0000" stop="20261218160000 +0000" channel="TransTV.id@HD">
-    <title>Rumpi: No Secret</title>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261218160000 +0000" stop="20261218170000 +0000" channel="TransTV.id@HD">
-    <title>Insert Today</title>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261218170000 +0000" stop="20261218173000 +0000" channel="TransTV.id@HD">
-    <title>CNN Indonesia News Update</title>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
   <programme start="20261218173000 +0000" stop="20261218183000 +0000" channel="TransTV.id@HD">
     <title>Insert Story</title>
     <date>20261218</date>
@@ -822,17 +817,19 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261218143000 +0000" stop="20261218154500 +0000" channel="Trans7.id@HD">
-    <title>Lapor Pak!</title>
+  <programme start="20261220230000 +0000" stop="20261220233000 +0000" channel="TransTV.id@HD">
+    <title>Bioskop Trans TV</title>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261218154500 +0000" stop="20261218163000 +0000" channel="Trans7.id@HD">
-    <title>The Police</title>
-  </programme>
-  <programme start="20261218163000 +0000" stop="20261218171500 +0000" channel="Trans7.id@HD">
-    <title>Misteri Dunia</title>
-  </programme>
-  <programme start="20261218171500 +0000" stop="20261218174500 +0000" channel="Trans7.id@HD">
-    <title>Redaksi Malam</title>
+  <programme start="20261220233000 +0000" stop="20261221000000 +0000" channel="TransTV.id@HD">
+    <title>Bioskop Trans TV</title>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
   <programme start="20261218174500 +0000" stop="20261218183000 +0000" channel="Trans7.id@HD">
     <title>Sport7</title>
@@ -1023,19 +1020,14 @@
   <programme start="20261220210000 +0000" stop="20261220214500 +0000" channel="Trans7.id@HD">
     <title>Trans7</title>
   </programme>
-  <programme start="20261218153000 +0000" stop="20261218160000 +0000" channel="tvOne.id@HD">
-    <title>tvOne</title>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261220214500 +0000" stop="20261220223000 +0000" channel="Trans7.id@HD">
+    <title>Trans7</title>
   </programme>
-  <programme start="20261218160000 +0000" stop="20261218170000 +0000" channel="tvOne.id@HD">
-    <title>tvOne</title>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261220223000 +0000" stop="20261220233000 +0000" channel="Trans7.id@HD">
+    <title>Trans7</title>
+  </programme>
+  <programme start="20261220233000 +0000" stop="20261221003000 +0000" channel="Trans7.id@HD">
+    <title>Trans7</title>
   </programme>
   <programme start="20261218170000 +0000" stop="20261218190000 +0000" channel="tvOne.id@HD">
     <title>tvOne</title>
@@ -1359,14 +1351,19 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261218153000 +0000" stop="20261218160000 +0000" channel="TVRI.id@Aceh">
-    <title>D'Teras</title>
+  <programme start="20261220220000 +0000" stop="20261220230000 +0000" channel="tvOne.id@HD">
+    <title>tvOne</title>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261218160000 +0000" stop="20261218163000 +0000" channel="TVRI.id@Aceh">
-    <title>D'Teras</title>
-  </programme>
-  <programme start="20261218163000 +0000" stop="20261218170000 +0000" channel="TVRI.id@Aceh">
-    <title>Berita Malam</title>
+  <programme start="20261220230000 +0000" stop="20261221000000 +0000" channel="tvOne.id@HD">
+    <title>tvOne</title>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
   <programme start="20261218170000 +0000" stop="20261218190000 +0000" channel="TVRI.id@Aceh">
     <title>Piala Dunia U-17: JPN Vs COL</title>
@@ -1629,14 +1626,8 @@
   <programme start="20261220210000 +0000" stop="20261220230000 +0000" channel="TVRI.id@Aceh">
     <title>TVRI</title>
   </programme>
-  <programme start="20261218153000 +0000" stop="20261218160000 +0000" channel="TVRI.id@Bali">
-    <title>D'Teras</title>
-  </programme>
-  <programme start="20261218160000 +0000" stop="20261218163000 +0000" channel="TVRI.id@Bali">
-    <title>D'Teras</title>
-  </programme>
-  <programme start="20261218163000 +0000" stop="20261218170000 +0000" channel="TVRI.id@Bali">
-    <title>Berita Malam</title>
+  <programme start="20261220230000 +0000" stop="20261221010000 +0000" channel="TVRI.id@Aceh">
+    <title>TVRI</title>
   </programme>
   <programme start="20261218170000 +0000" stop="20261218190000 +0000" channel="TVRI.id@Bali">
     <title>Piala Dunia U-17: JPN Vs COL</title>
@@ -1899,14 +1890,8 @@
   <programme start="20261220210000 +0000" stop="20261220230000 +0000" channel="TVRI.id@Bali">
     <title>TVRI</title>
   </programme>
-  <programme start="20261218153000 +0000" stop="20261218160000 +0000" channel="TVRI.id@BangkaBelitung">
-    <title>D'Teras</title>
-  </programme>
-  <programme start="20261218160000 +0000" stop="20261218163000 +0000" channel="TVRI.id@BangkaBelitung">
-    <title>D'Teras</title>
-  </programme>
-  <programme start="20261218163000 +0000" stop="20261218170000 +0000" channel="TVRI.id@BangkaBelitung">
-    <title>Berita Malam</title>
+  <programme start="20261220230000 +0000" stop="20261221010000 +0000" channel="TVRI.id@Bali">
+    <title>TVRI</title>
   </programme>
   <programme start="20261218170000 +0000" stop="20261218190000 +0000" channel="TVRI.id@BangkaBelitung">
     <title>Piala Dunia U-17: JPN Vs COL</title>
@@ -2169,14 +2154,8 @@
   <programme start="20261220210000 +0000" stop="20261220230000 +0000" channel="TVRI.id@BangkaBelitung">
     <title>TVRI</title>
   </programme>
-  <programme start="20261218153000 +0000" stop="20261218160000 +0000" channel="TVRI.id@Bengkulu">
-    <title>D'Teras</title>
-  </programme>
-  <programme start="20261218160000 +0000" stop="20261218163000 +0000" channel="TVRI.id@Bengkulu">
-    <title>D'Teras</title>
-  </programme>
-  <programme start="20261218163000 +0000" stop="20261218170000 +0000" channel="TVRI.id@Bengkulu">
-    <title>Berita Malam</title>
+  <programme start="20261220230000 +0000" stop="20261221010000 +0000" channel="TVRI.id@BangkaBelitung">
+    <title>TVRI</title>
   </programme>
   <programme start="20261218170000 +0000" stop="20261218190000 +0000" channel="TVRI.id@Bengkulu">
     <title>Piala Dunia U-17: JPN Vs COL</title>
@@ -2439,14 +2418,8 @@
   <programme start="20261220210000 +0000" stop="20261220230000 +0000" channel="TVRI.id@Bengkulu">
     <title>TVRI</title>
   </programme>
-  <programme start="20261218153000 +0000" stop="20261218160000 +0000" channel="TVRI.id@CentralJava">
-    <title>D'Teras</title>
-  </programme>
-  <programme start="20261218160000 +0000" stop="20261218163000 +0000" channel="TVRI.id@CentralJava">
-    <title>D'Teras</title>
-  </programme>
-  <programme start="20261218163000 +0000" stop="20261218170000 +0000" channel="TVRI.id@CentralJava">
-    <title>Berita Malam</title>
+  <programme start="20261220230000 +0000" stop="20261221010000 +0000" channel="TVRI.id@Bengkulu">
+    <title>TVRI</title>
   </programme>
   <programme start="20261218170000 +0000" stop="20261218190000 +0000" channel="TVRI.id@CentralJava">
     <title>Piala Dunia U-17: JPN Vs COL</title>
@@ -2709,14 +2682,8 @@
   <programme start="20261220210000 +0000" stop="20261220230000 +0000" channel="TVRI.id@CentralJava">
     <title>TVRI</title>
   </programme>
-  <programme start="20261218153000 +0000" stop="20261218160000 +0000" channel="TVRI.id@CentralKalimantan">
-    <title>D'Teras</title>
-  </programme>
-  <programme start="20261218160000 +0000" stop="20261218163000 +0000" channel="TVRI.id@CentralKalimantan">
-    <title>D'Teras</title>
-  </programme>
-  <programme start="20261218163000 +0000" stop="20261218170000 +0000" channel="TVRI.id@CentralKalimantan">
-    <title>Berita Malam</title>
+  <programme start="20261220230000 +0000" stop="20261221010000 +0000" channel="TVRI.id@CentralJava">
+    <title>TVRI</title>
   </programme>
   <programme start="20261218170000 +0000" stop="20261218190000 +0000" channel="TVRI.id@CentralKalimantan">
     <title>Piala Dunia U-17: JPN Vs COL</title>
@@ -2979,14 +2946,8 @@
   <programme start="20261220210000 +0000" stop="20261220230000 +0000" channel="TVRI.id@CentralKalimantan">
     <title>TVRI</title>
   </programme>
-  <programme start="20261218153000 +0000" stop="20261218160000 +0000" channel="TVRI.id@CentralSulawesi">
-    <title>D'Teras</title>
-  </programme>
-  <programme start="20261218160000 +0000" stop="20261218163000 +0000" channel="TVRI.id@CentralSulawesi">
-    <title>D'Teras</title>
-  </programme>
-  <programme start="20261218163000 +0000" stop="20261218170000 +0000" channel="TVRI.id@CentralSulawesi">
-    <title>Berita Malam</title>
+  <programme start="20261220230000 +0000" stop="20261221010000 +0000" channel="TVRI.id@CentralKalimantan">
+    <title>TVRI</title>
   </programme>
   <programme start="20261218170000 +0000" stop="20261218190000 +0000" channel="TVRI.id@CentralSulawesi">
     <title>Piala Dunia U-17: JPN Vs COL</title>
@@ -3249,14 +3210,8 @@
   <programme start="20261220210000 +0000" stop="20261220230000 +0000" channel="TVRI.id@CentralSulawesi">
     <title>TVRI</title>
   </programme>
-  <programme start="20261218153000 +0000" stop="20261218160000 +0000" channel="TVRI.id@EastJava">
-    <title>D'Teras</title>
-  </programme>
-  <programme start="20261218160000 +0000" stop="20261218163000 +0000" channel="TVRI.id@EastJava">
-    <title>D'Teras</title>
-  </programme>
-  <programme start="20261218163000 +0000" stop="20261218170000 +0000" channel="TVRI.id@EastJava">
-    <title>Berita Malam</title>
+  <programme start="20261220230000 +0000" stop="20261221010000 +0000" channel="TVRI.id@CentralSulawesi">
+    <title>TVRI</title>
   </programme>
   <programme start="20261218170000 +0000" stop="20261218190000 +0000" channel="TVRI.id@EastJava">
     <title>Piala Dunia U-17: JPN Vs COL</title>
@@ -3519,14 +3474,8 @@
   <programme start="20261220210000 +0000" stop="20261220230000 +0000" channel="TVRI.id@EastJava">
     <title>TVRI</title>
   </programme>
-  <programme start="20261218153000 +0000" stop="20261218160000 +0000" channel="TVRI.id@EastKalimantan">
-    <title>D'Teras</title>
-  </programme>
-  <programme start="20261218160000 +0000" stop="20261218163000 +0000" channel="TVRI.id@EastKalimantan">
-    <title>D'Teras</title>
-  </programme>
-  <programme start="20261218163000 +0000" stop="20261218170000 +0000" channel="TVRI.id@EastKalimantan">
-    <title>Berita Malam</title>
+  <programme start="20261220230000 +0000" stop="20261221010000 +0000" channel="TVRI.id@EastJava">
+    <title>TVRI</title>
   </programme>
   <programme start="20261218170000 +0000" stop="20261218190000 +0000" channel="TVRI.id@EastKalimantan">
     <title>Piala Dunia U-17: JPN Vs COL</title>
@@ -3789,14 +3738,8 @@
   <programme start="20261220210000 +0000" stop="20261220230000 +0000" channel="TVRI.id@EastKalimantan">
     <title>TVRI</title>
   </programme>
-  <programme start="20261218153000 +0000" stop="20261218160000 +0000" channel="TVRI.id@EastNusaTenggara">
-    <title>D'Teras</title>
-  </programme>
-  <programme start="20261218160000 +0000" stop="20261218163000 +0000" channel="TVRI.id@EastNusaTenggara">
-    <title>D'Teras</title>
-  </programme>
-  <programme start="20261218163000 +0000" stop="20261218170000 +0000" channel="TVRI.id@EastNusaTenggara">
-    <title>Berita Malam</title>
+  <programme start="20261220230000 +0000" stop="20261221010000 +0000" channel="TVRI.id@EastKalimantan">
+    <title>TVRI</title>
   </programme>
   <programme start="20261218170000 +0000" stop="20261218190000 +0000" channel="TVRI.id@EastNusaTenggara">
     <title>Piala Dunia U-17: JPN Vs COL</title>
@@ -4059,14 +4002,8 @@
   <programme start="20261220210000 +0000" stop="20261220230000 +0000" channel="TVRI.id@EastNusaTenggara">
     <title>TVRI</title>
   </programme>
-  <programme start="20261218153000 +0000" stop="20261218160000 +0000" channel="TVRI.id@Gorontalo">
-    <title>D'Teras</title>
-  </programme>
-  <programme start="20261218160000 +0000" stop="20261218163000 +0000" channel="TVRI.id@Gorontalo">
-    <title>D'Teras</title>
-  </programme>
-  <programme start="20261218163000 +0000" stop="20261218170000 +0000" channel="TVRI.id@Gorontalo">
-    <title>Berita Malam</title>
+  <programme start="20261220230000 +0000" stop="20261221010000 +0000" channel="TVRI.id@EastNusaTenggara">
+    <title>TVRI</title>
   </programme>
   <programme start="20261218170000 +0000" stop="20261218190000 +0000" channel="TVRI.id@Gorontalo">
     <title>Piala Dunia U-17: JPN Vs COL</title>
@@ -4329,14 +4266,8 @@
   <programme start="20261220210000 +0000" stop="20261220230000 +0000" channel="TVRI.id@Gorontalo">
     <title>TVRI</title>
   </programme>
-  <programme start="20261218153000 +0000" stop="20261218160000 +0000" channel="TVRI.id@Jakarta">
-    <title>D'Teras</title>
-  </programme>
-  <programme start="20261218160000 +0000" stop="20261218163000 +0000" channel="TVRI.id@Jakarta">
-    <title>D'Teras</title>
-  </programme>
-  <programme start="20261218163000 +0000" stop="20261218170000 +0000" channel="TVRI.id@Jakarta">
-    <title>Berita Malam</title>
+  <programme start="20261220230000 +0000" stop="20261221010000 +0000" channel="TVRI.id@Gorontalo">
+    <title>TVRI</title>
   </programme>
   <programme start="20261218170000 +0000" stop="20261218190000 +0000" channel="TVRI.id@Jakarta">
     <title>Piala Dunia U-17: JPN Vs COL</title>
@@ -4599,14 +4530,8 @@
   <programme start="20261220210000 +0000" stop="20261220230000 +0000" channel="TVRI.id@Jakarta">
     <title>TVRI</title>
   </programme>
-  <programme start="20261218153000 +0000" stop="20261218160000 +0000" channel="TVRI.id@Jambi">
-    <title>D'Teras</title>
-  </programme>
-  <programme start="20261218160000 +0000" stop="20261218163000 +0000" channel="TVRI.id@Jambi">
-    <title>D'Teras</title>
-  </programme>
-  <programme start="20261218163000 +0000" stop="20261218170000 +0000" channel="TVRI.id@Jambi">
-    <title>Berita Malam</title>
+  <programme start="20261220230000 +0000" stop="20261221010000 +0000" channel="TVRI.id@Jakarta">
+    <title>TVRI</title>
   </programme>
   <programme start="20261218170000 +0000" stop="20261218190000 +0000" channel="TVRI.id@Jambi">
     <title>Piala Dunia U-17: JPN Vs COL</title>
@@ -4869,14 +4794,8 @@
   <programme start="20261220210000 +0000" stop="20261220230000 +0000" channel="TVRI.id@Jambi">
     <title>TVRI</title>
   </programme>
-  <programme start="20261218153000 +0000" stop="20261218160000 +0000" channel="TVRI.id@Lampung">
-    <title>D'Teras</title>
-  </programme>
-  <programme start="20261218160000 +0000" stop="20261218163000 +0000" channel="TVRI.id@Lampung">
-    <title>D'Teras</title>
-  </programme>
-  <programme start="20261218163000 +0000" stop="20261218170000 +0000" channel="TVRI.id@Lampung">
-    <title>Berita Malam</title>
+  <programme start="20261220230000 +0000" stop="20261221010000 +0000" channel="TVRI.id@Jambi">
+    <title>TVRI</title>
   </programme>
   <programme start="20261218170000 +0000" stop="20261218190000 +0000" channel="TVRI.id@Lampung">
     <title>Piala Dunia U-17: JPN Vs COL</title>
@@ -5139,14 +5058,8 @@
   <programme start="20261220210000 +0000" stop="20261220230000 +0000" channel="TVRI.id@Lampung">
     <title>TVRI</title>
   </programme>
-  <programme start="20261218153000 +0000" stop="20261218160000 +0000" channel="TVRI.id@Maluku">
-    <title>D'Teras</title>
-  </programme>
-  <programme start="20261218160000 +0000" stop="20261218163000 +0000" channel="TVRI.id@Maluku">
-    <title>D'Teras</title>
-  </programme>
-  <programme start="20261218163000 +0000" stop="20261218170000 +0000" channel="TVRI.id@Maluku">
-    <title>Berita Malam</title>
+  <programme start="20261220230000 +0000" stop="20261221010000 +0000" channel="TVRI.id@Lampung">
+    <title>TVRI</title>
   </programme>
   <programme start="20261218170000 +0000" stop="20261218190000 +0000" channel="TVRI.id@Maluku">
     <title>Piala Dunia U-17: JPN Vs COL</title>
@@ -5409,14 +5322,8 @@
   <programme start="20261220210000 +0000" stop="20261220230000 +0000" channel="TVRI.id@Maluku">
     <title>TVRI</title>
   </programme>
-  <programme start="20261218153000 +0000" stop="20261218160000 +0000" channel="TVRI.id@NorthSulawesi">
-    <title>D'Teras</title>
-  </programme>
-  <programme start="20261218160000 +0000" stop="20261218163000 +0000" channel="TVRI.id@NorthSulawesi">
-    <title>D'Teras</title>
-  </programme>
-  <programme start="20261218163000 +0000" stop="20261218170000 +0000" channel="TVRI.id@NorthSulawesi">
-    <title>Berita Malam</title>
+  <programme start="20261220230000 +0000" stop="20261221010000 +0000" channel="TVRI.id@Maluku">
+    <title>TVRI</title>
   </programme>
   <programme start="20261218170000 +0000" stop="20261218190000 +0000" channel="TVRI.id@NorthSulawesi">
     <title>Piala Dunia U-17: JPN Vs COL</title>
@@ -5679,14 +5586,8 @@
   <programme start="20261220210000 +0000" stop="20261220230000 +0000" channel="TVRI.id@NorthSulawesi">
     <title>TVRI</title>
   </programme>
-  <programme start="20261218153000 +0000" stop="20261218160000 +0000" channel="TVRI.id@NorthSumatra">
-    <title>D'Teras</title>
-  </programme>
-  <programme start="20261218160000 +0000" stop="20261218163000 +0000" channel="TVRI.id@NorthSumatra">
-    <title>D'Teras</title>
-  </programme>
-  <programme start="20261218163000 +0000" stop="20261218170000 +0000" channel="TVRI.id@NorthSumatra">
-    <title>Berita Malam</title>
+  <programme start="20261220230000 +0000" stop="20261221010000 +0000" channel="TVRI.id@NorthSulawesi">
+    <title>TVRI</title>
   </programme>
   <programme start="20261218170000 +0000" stop="20261218190000 +0000" channel="TVRI.id@NorthSumatra">
     <title>Piala Dunia U-17: JPN Vs COL</title>
@@ -5949,14 +5850,8 @@
   <programme start="20261220210000 +0000" stop="20261220230000 +0000" channel="TVRI.id@NorthSumatra">
     <title>TVRI</title>
   </programme>
-  <programme start="20261218153000 +0000" stop="20261218160000 +0000" channel="TVRI.id@Papua">
-    <title>D'Teras</title>
-  </programme>
-  <programme start="20261218160000 +0000" stop="20261218163000 +0000" channel="TVRI.id@Papua">
-    <title>D'Teras</title>
-  </programme>
-  <programme start="20261218163000 +0000" stop="20261218170000 +0000" channel="TVRI.id@Papua">
-    <title>Berita Malam</title>
+  <programme start="20261220230000 +0000" stop="20261221010000 +0000" channel="TVRI.id@NorthSumatra">
+    <title>TVRI</title>
   </programme>
   <programme start="20261218170000 +0000" stop="20261218190000 +0000" channel="TVRI.id@Papua">
     <title>Piala Dunia U-17: JPN Vs COL</title>
@@ -6219,14 +6114,8 @@
   <programme start="20261220210000 +0000" stop="20261220230000 +0000" channel="TVRI.id@Papua">
     <title>TVRI</title>
   </programme>
-  <programme start="20261218153000 +0000" stop="20261218160000 +0000" channel="TVRI.id@Riau">
-    <title>D'Teras</title>
-  </programme>
-  <programme start="20261218160000 +0000" stop="20261218163000 +0000" channel="TVRI.id@Riau">
-    <title>D'Teras</title>
-  </programme>
-  <programme start="20261218163000 +0000" stop="20261218170000 +0000" channel="TVRI.id@Riau">
-    <title>Berita Malam</title>
+  <programme start="20261220230000 +0000" stop="20261221010000 +0000" channel="TVRI.id@Papua">
+    <title>TVRI</title>
   </programme>
   <programme start="20261218170000 +0000" stop="20261218190000 +0000" channel="TVRI.id@Riau">
     <title>Piala Dunia U-17: JPN Vs COL</title>
@@ -6489,14 +6378,8 @@
   <programme start="20261220210000 +0000" stop="20261220230000 +0000" channel="TVRI.id@Riau">
     <title>TVRI</title>
   </programme>
-  <programme start="20261218153000 +0000" stop="20261218160000 +0000" channel="TVRI.id@SouthKalimantan">
-    <title>D'Teras</title>
-  </programme>
-  <programme start="20261218160000 +0000" stop="20261218163000 +0000" channel="TVRI.id@SouthKalimantan">
-    <title>D'Teras</title>
-  </programme>
-  <programme start="20261218163000 +0000" stop="20261218170000 +0000" channel="TVRI.id@SouthKalimantan">
-    <title>Berita Malam</title>
+  <programme start="20261220230000 +0000" stop="20261221010000 +0000" channel="TVRI.id@Riau">
+    <title>TVRI</title>
   </programme>
   <programme start="20261218170000 +0000" stop="20261218190000 +0000" channel="TVRI.id@SouthKalimantan">
     <title>Piala Dunia U-17: JPN Vs COL</title>
@@ -6759,14 +6642,8 @@
   <programme start="20261220210000 +0000" stop="20261220230000 +0000" channel="TVRI.id@SouthKalimantan">
     <title>TVRI</title>
   </programme>
-  <programme start="20261218153000 +0000" stop="20261218160000 +0000" channel="TVRI.id@SouthSulawesi">
-    <title>D'Teras</title>
-  </programme>
-  <programme start="20261218160000 +0000" stop="20261218163000 +0000" channel="TVRI.id@SouthSulawesi">
-    <title>D'Teras</title>
-  </programme>
-  <programme start="20261218163000 +0000" stop="20261218170000 +0000" channel="TVRI.id@SouthSulawesi">
-    <title>Berita Malam</title>
+  <programme start="20261220230000 +0000" stop="20261221010000 +0000" channel="TVRI.id@SouthKalimantan">
+    <title>TVRI</title>
   </programme>
   <programme start="20261218170000 +0000" stop="20261218190000 +0000" channel="TVRI.id@SouthSulawesi">
     <title>Piala Dunia U-17: JPN Vs COL</title>
@@ -7029,14 +6906,8 @@
   <programme start="20261220210000 +0000" stop="20261220230000 +0000" channel="TVRI.id@SouthSulawesi">
     <title>TVRI</title>
   </programme>
-  <programme start="20261218153000 +0000" stop="20261218160000 +0000" channel="TVRI.id@SouthSumatra">
-    <title>D'Teras</title>
-  </programme>
-  <programme start="20261218160000 +0000" stop="20261218163000 +0000" channel="TVRI.id@SouthSumatra">
-    <title>D'Teras</title>
-  </programme>
-  <programme start="20261218163000 +0000" stop="20261218170000 +0000" channel="TVRI.id@SouthSumatra">
-    <title>Berita Malam</title>
+  <programme start="20261220230000 +0000" stop="20261221010000 +0000" channel="TVRI.id@SouthSulawesi">
+    <title>TVRI</title>
   </programme>
   <programme start="20261218170000 +0000" stop="20261218190000 +0000" channel="TVRI.id@SouthSumatra">
     <title>Piala Dunia U-17: JPN Vs COL</title>
@@ -7299,14 +7170,8 @@
   <programme start="20261220210000 +0000" stop="20261220230000 +0000" channel="TVRI.id@SouthSumatra">
     <title>TVRI</title>
   </programme>
-  <programme start="20261218153000 +0000" stop="20261218160000 +0000" channel="TVRI.id@SoutheastSulawesi">
-    <title>D'Teras</title>
-  </programme>
-  <programme start="20261218160000 +0000" stop="20261218163000 +0000" channel="TVRI.id@SoutheastSulawesi">
-    <title>D'Teras</title>
-  </programme>
-  <programme start="20261218163000 +0000" stop="20261218170000 +0000" channel="TVRI.id@SoutheastSulawesi">
-    <title>Berita Malam</title>
+  <programme start="20261220230000 +0000" stop="20261221010000 +0000" channel="TVRI.id@SouthSumatra">
+    <title>TVRI</title>
   </programme>
   <programme start="20261218170000 +0000" stop="20261218190000 +0000" channel="TVRI.id@SoutheastSulawesi">
     <title>Piala Dunia U-17: JPN Vs COL</title>
@@ -7569,14 +7434,8 @@
   <programme start="20261220210000 +0000" stop="20261220230000 +0000" channel="TVRI.id@SoutheastSulawesi">
     <title>TVRI</title>
   </programme>
-  <programme start="20261218153000 +0000" stop="20261218160000 +0000" channel="TVRI.id@WestJava">
-    <title>D'Teras</title>
-  </programme>
-  <programme start="20261218160000 +0000" stop="20261218163000 +0000" channel="TVRI.id@WestJava">
-    <title>D'Teras</title>
-  </programme>
-  <programme start="20261218163000 +0000" stop="20261218170000 +0000" channel="TVRI.id@WestJava">
-    <title>Berita Malam</title>
+  <programme start="20261220230000 +0000" stop="20261221010000 +0000" channel="TVRI.id@SoutheastSulawesi">
+    <title>TVRI</title>
   </programme>
   <programme start="20261218170000 +0000" stop="20261218190000 +0000" channel="TVRI.id@WestJava">
     <title>Piala Dunia U-17: JPN Vs COL</title>
@@ -7839,14 +7698,8 @@
   <programme start="20261220210000 +0000" stop="20261220230000 +0000" channel="TVRI.id@WestJava">
     <title>TVRI</title>
   </programme>
-  <programme start="20261218153000 +0000" stop="20261218160000 +0000" channel="TVRI.id@WestKalimantan">
-    <title>D'Teras</title>
-  </programme>
-  <programme start="20261218160000 +0000" stop="20261218163000 +0000" channel="TVRI.id@WestKalimantan">
-    <title>D'Teras</title>
-  </programme>
-  <programme start="20261218163000 +0000" stop="20261218170000 +0000" channel="TVRI.id@WestKalimantan">
-    <title>Berita Malam</title>
+  <programme start="20261220230000 +0000" stop="20261221010000 +0000" channel="TVRI.id@WestJava">
+    <title>TVRI</title>
   </programme>
   <programme start="20261218170000 +0000" stop="20261218190000 +0000" channel="TVRI.id@WestKalimantan">
     <title>Piala Dunia U-17: JPN Vs COL</title>
@@ -8109,14 +7962,8 @@
   <programme start="20261220210000 +0000" stop="20261220230000 +0000" channel="TVRI.id@WestKalimantan">
     <title>TVRI</title>
   </programme>
-  <programme start="20261218153000 +0000" stop="20261218160000 +0000" channel="TVRI.id@WestNusaTenggara">
-    <title>D'Teras</title>
-  </programme>
-  <programme start="20261218160000 +0000" stop="20261218163000 +0000" channel="TVRI.id@WestNusaTenggara">
-    <title>D'Teras</title>
-  </programme>
-  <programme start="20261218163000 +0000" stop="20261218170000 +0000" channel="TVRI.id@WestNusaTenggara">
-    <title>Berita Malam</title>
+  <programme start="20261220230000 +0000" stop="20261221010000 +0000" channel="TVRI.id@WestKalimantan">
+    <title>TVRI</title>
   </programme>
   <programme start="20261218170000 +0000" stop="20261218190000 +0000" channel="TVRI.id@WestNusaTenggara">
     <title>Piala Dunia U-17: JPN Vs COL</title>
@@ -8379,14 +8226,8 @@
   <programme start="20261220210000 +0000" stop="20261220230000 +0000" channel="TVRI.id@WestNusaTenggara">
     <title>TVRI</title>
   </programme>
-  <programme start="20261218153000 +0000" stop="20261218160000 +0000" channel="TVRI.id@WestPapua">
-    <title>D'Teras</title>
-  </programme>
-  <programme start="20261218160000 +0000" stop="20261218163000 +0000" channel="TVRI.id@WestPapua">
-    <title>D'Teras</title>
-  </programme>
-  <programme start="20261218163000 +0000" stop="20261218170000 +0000" channel="TVRI.id@WestPapua">
-    <title>Berita Malam</title>
+  <programme start="20261220230000 +0000" stop="20261221010000 +0000" channel="TVRI.id@WestNusaTenggara">
+    <title>TVRI</title>
   </programme>
   <programme start="20261218170000 +0000" stop="20261218190000 +0000" channel="TVRI.id@WestPapua">
     <title>Piala Dunia U-17: JPN Vs COL</title>
@@ -8649,14 +8490,8 @@
   <programme start="20261220210000 +0000" stop="20261220230000 +0000" channel="TVRI.id@WestPapua">
     <title>TVRI</title>
   </programme>
-  <programme start="20261218153000 +0000" stop="20261218160000 +0000" channel="TVRI.id@WestSulawesi">
-    <title>D'Teras</title>
-  </programme>
-  <programme start="20261218160000 +0000" stop="20261218163000 +0000" channel="TVRI.id@WestSulawesi">
-    <title>D'Teras</title>
-  </programme>
-  <programme start="20261218163000 +0000" stop="20261218170000 +0000" channel="TVRI.id@WestSulawesi">
-    <title>Berita Malam</title>
+  <programme start="20261220230000 +0000" stop="20261221010000 +0000" channel="TVRI.id@WestPapua">
+    <title>TVRI</title>
   </programme>
   <programme start="20261218170000 +0000" stop="20261218190000 +0000" channel="TVRI.id@WestSulawesi">
     <title>Piala Dunia U-17: JPN Vs COL</title>
@@ -8919,14 +8754,8 @@
   <programme start="20261220210000 +0000" stop="20261220230000 +0000" channel="TVRI.id@WestSulawesi">
     <title>TVRI</title>
   </programme>
-  <programme start="20261218153000 +0000" stop="20261218160000 +0000" channel="TVRI.id@WestSumatra">
-    <title>D'Teras</title>
-  </programme>
-  <programme start="20261218160000 +0000" stop="20261218163000 +0000" channel="TVRI.id@WestSumatra">
-    <title>D'Teras</title>
-  </programme>
-  <programme start="20261218163000 +0000" stop="20261218170000 +0000" channel="TVRI.id@WestSumatra">
-    <title>Berita Malam</title>
+  <programme start="20261220230000 +0000" stop="20261221010000 +0000" channel="TVRI.id@WestSulawesi">
+    <title>TVRI</title>
   </programme>
   <programme start="20261218170000 +0000" stop="20261218190000 +0000" channel="TVRI.id@WestSumatra">
     <title>Piala Dunia U-17: JPN Vs COL</title>
@@ -9189,14 +9018,8 @@
   <programme start="20261220210000 +0000" stop="20261220230000 +0000" channel="TVRI.id@WestSumatra">
     <title>TVRI</title>
   </programme>
-  <programme start="20261218153000 +0000" stop="20261218160000 +0000" channel="TVRI.id@Yogyakarta">
-    <title>D'Teras</title>
-  </programme>
-  <programme start="20261218160000 +0000" stop="20261218163000 +0000" channel="TVRI.id@Yogyakarta">
-    <title>D'Teras</title>
-  </programme>
-  <programme start="20261218163000 +0000" stop="20261218170000 +0000" channel="TVRI.id@Yogyakarta">
-    <title>Berita Malam</title>
+  <programme start="20261220230000 +0000" stop="20261221010000 +0000" channel="TVRI.id@WestSumatra">
+    <title>TVRI</title>
   </programme>
   <programme start="20261218170000 +0000" stop="20261218190000 +0000" channel="TVRI.id@Yogyakarta">
     <title>Piala Dunia U-17: JPN Vs COL</title>
@@ -9459,13 +9282,8 @@
   <programme start="20261220210000 +0000" stop="20261220230000 +0000" channel="TVRI.id@Yogyakarta">
     <title>TVRI</title>
   </programme>
-  <programme start="20261218153000 +0000" stop="20261218173000 +0000" channel="Moji.id@SD">
-    <title>Livoli Divisi 1 2027 Rayon Jawa Bali Nusa Tenggara Putri (LIVE)</title>
-    <desc>LIVOLI DIVISI 1 2027 RAYON JAWA BALI NUSA TENGGARA PUTRI (LIVE).</desc>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261220230000 +0000" stop="20261221010000 +0000" channel="TVRI.id@Yogyakarta">
+    <title>TVRI</title>
   </programme>
   <programme start="20261218173000 +0000" stop="20261218193000 +0000" channel="Moji.id@SD">
     <title>Livoli Divisi 1 2027 Rayon Jawa Bali Nusa Tenggara Putra (LIVE)</title>
@@ -9722,18 +9540,18 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261218150000 +0000" stop="20261218163000 +0000" channel="NusantaraTV.id@SD">
-    <title>Nusantara Berdendang</title>
-    <desc>Program Kompilasi Musik dari bergenre dangdut, pop, melayu, viral.</desc>
-    <date>20261218</date>
+  <programme start="20261220220000 +0000" stop="20261220233000 +0000" channel="Moji.id@SD">
+    <title>Fivb Club World Championship Men (LIVE)</title>
+    <desc>FIVB CLUB WORLD CHAMPIONSHIP MEN (LIVE).</desc>
+    <date>20261220</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261218163000 +0000" stop="20261218173000 +0000" channel="NusantaraTV.id@SD">
-    <title>NTV Crime</title>
-    <desc>Menyajikan informasi kriminal terkini dari seluruh penjuru tanah air dan fakta yang aktual dibalik peristiwa kriminal.</desc>
-    <date>20261218</date>
+  <programme start="20261220233000 +0000" stop="20261221003000 +0000" channel="Moji.id@SD">
+    <title>AVC Women'S Nation Cup 2026</title>
+    <desc>AVC WOMEN'S NATION CUP 2026.</desc>
+    <date>20261220</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
@@ -10114,14 +9932,13 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261218153000 +0000" stop="20261218160000 +0000" channel="TVRI.id@HD">
-    <title>D'Teras</title>
-  </programme>
-  <programme start="20261218160000 +0000" stop="20261218163000 +0000" channel="TVRI.id@HD">
-    <title>D'Teras</title>
-  </programme>
-  <programme start="20261218163000 +0000" stop="20261218170000 +0000" channel="TVRI.id@HD">
-    <title>Berita Malam</title>
+  <programme start="20261220233000 +0000" stop="20261221003000 +0000" channel="NusantaraTV.id@SD">
+    <title>Sport Arena</title>
+    <desc>Program perbincangan seputar dunia olahraga, mengulas topik menarik dari berbagai pertandingan dan kompetisi.</desc>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
   <programme start="20261218170000 +0000" stop="20261218190000 +0000" channel="TVRI.id@HD">
     <title>Piala Dunia U-17: JPN Vs COL</title>
@@ -10384,33 +10201,8 @@
   <programme start="20261220210000 +0000" stop="20261220230000 +0000" channel="TVRI.id@HD">
     <title>TVRI</title>
   </programme>
-  <programme start="20261218153000 +0000" stop="20261218160000 +0000" channel="DAAITV.id@SD">
-    <title>Bumiku Satu</title>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261218160000 +0000" stop="20261218170000 +0000" channel="DAAITV.id@SD">
-    <title>Drama Kisah Nyata: Istriku Bidadariku</title>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261218170000 +0000" stop="20261218173000 +0000" channel="DAAITV.id@SD">
-    <title>Cerita Sahabat</title>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261218173000 +0000" stop="20261218174500 +0000" channel="DAAITV.id@SD">
-    <title>Pinocchio \u0026 Friends</title>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261220230000 +0000" stop="20261221010000 +0000" channel="TVRI.id@HD">
+    <title>TVRI</title>
   </programme>
   <programme start="20261218174500 +0000" stop="20261218180000 +0000" channel="DAAITV.id@SD">
     <title>Pinocchio \u0026 Friends</title>
@@ -11021,16 +10813,30 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261218153000 +0000" stop="20261218160000 +0000" channel="BTV.id@SD">
-    <title>Jalan Dakwah</title>
-    <date>20261218</date>
+  <programme start="20261220220000 +0000" stop="20261220230000 +0000" channel="DAAITV.id@SD">
+    <title>Drama Kisah Nyata: A-Yan</title>
+    <date>20261220</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261218160000 +0000" stop="20261218170000 +0000" channel="BTV.id@SD">
-    <title>Ruang Tengah</title>
-    <date>20261218</date>
+  <programme start="20261220230000 +0000" stop="20261220231500 +0000" channel="DAAITV.id@SD">
+    <title>Lentera Kehidupan</title>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220231500 +0000" stop="20261220233000 +0000" channel="DAAITV.id@SD">
+    <title>Tzu Chi Sepekan</title>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220233000 +0000" stop="20261221000000 +0000" channel="DAAITV.id@SD">
+    <title>DAAI Mandarin</title>
+    <date>20261220</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
@@ -11406,42 +11212,16 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261218152000 +0000" stop="20261218154500 +0000" channel="KidsTV.id@SD">
-    <title>Утиные истории</title>
-    <desc>Главные герои сериала – Скрудж МакДак и его племянники, Билли, Вилли и Дилли. Скрудж – самый богатый селезень в мире, что, однако, не мешает ему быть невероятно скупым</desc>
-    <date>20261218</date>
+  <programme start="20261220223000 +0000" stop="20261220233000 +0000" channel="BTV.id@SD">
+    <title>Berita Satu Malam</title>
+    <date>20261220</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261218154500 +0000" stop="20261218161000 +0000" channel="KidsTV.id@SD">
-    <title>Легенда о Тарзане</title>
-    <desc>Мультсериал о приключениях смелого и благородного дикаря Тарзана и его возлюбленной Джейн. Тарзан пытается защитить родные джунгли от вторжения цивилизации. В каждом эпизоде он помогает своим друзьям и борется с негодяями</desc>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261218161000 +0000" stop="20261218163500 +0000" channel="KidsTV.id@SD">
-    <title>Аватар: Легенда об Аанге</title>
-    <desc>Мир разделён на четыре Народа: Воды, Земли, Воздуха и Огня. У каждого Народа есть Предводитель, который обладает способностями управлять своей стихией. Они называют себя Магами. Единственный, кто может управлять всеми четырьмя стихиями – Аватар</desc>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261218163500 +0000" stop="20261218170000 +0000" channel="KidsTV.id@SD">
-    <title>Маша и Медведь</title>
-    <desc>Анимационный сериал, завоевавший сердца детей и взрослых во всём мире. В основе сериала лежит одноимённая русская народная сказка. Любознательная и озорная девочка Маша всегда находит себе развлечение, чем серьёзно досаждает Медведю</desc>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261218170000 +0000" stop="20261218172500 +0000" channel="KidsTV.id@SD">
-    <title>Армянские мультфильмы</title>
-    <desc>Красочные анимационные истории познакомят юных зрителей с колоритными героями сказок, национальным юмором, мудрыми традициями и увлекательными приключениями</desc>
-    <date>20261218</date>
+  <programme start="20261220233000 +0000" stop="20261221003000 +0000" channel="BTV.id@SD">
+    <title>Supercar Championship</title>
+    <date>20261220</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
@@ -12637,10 +12417,37 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261218153000 +0000" stop="20261218170300 +0000" channel="TheIndonesiaChannel.id@SD">
-    <title>The Home Team</title>
-    <desc>golden moments in Indonesias sports history including Olympic matches and regional competition.</desc>
-    <date>20261218</date>
+  <programme start="20261220215000 +0000" stop="20261220220000 +0000" channel="KidsTV.id@SD">
+    <title>Laluna S3</title>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220220000 +0000" stop="20261220223000 +0000" channel="KidsTV.id@SD">
+    <title>Barbie Dreamtopia</title>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220223000 +0000" stop="20261220230000 +0000" channel="KidsTV.id@SD">
+    <title>Enchantimals</title>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220230000 +0000" stop="20261220233000 +0000" channel="KidsTV.id@SD">
+    <title>Nina Bobo</title>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220233000 +0000" stop="20261221000000 +0000" channel="KidsTV.id@SD">
+    <title>Blippi Field Trips</title>
+    <date>20261220</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
@@ -13096,6 +12903,38 @@
   <programme start="20261220213000 +0000" stop="20261220220300 +0000" channel="TheIndonesiaChannel.id@SD">
     <title>Indonesia Hotspots</title>
     <desc>a travel information guide to the countrys popular as well as hidden secrets (acquired)</desc>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220220300 +0000" stop="20261220223000 +0000" channel="TheIndonesiaChannel.id@SD">
+    <title>Yoga Bliss</title>
+    <desc>a lifestyle program featuring Caitlin Turner, one of the worlds most popular yoga masters, on-location in Indonesias scenic destinations (Original)</desc>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220223000 +0000" stop="20261220230300 +0000" channel="TheIndonesiaChannel.id@SD">
+    <title>Foodiepedia</title>
+    <desc>a culinary show featuring the countrys classic and trendy food and drink items hosted by Indonesia food experts (Original)</desc>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220230300 +0000" stop="20261220233000 +0000" channel="TheIndonesiaChannel.id@SD">
+    <title>Hot Indonesia</title>
+    <desc>an opinionated talk show on the weeks hottest issues with a regular line-up of diverse co-hosts anchored by Dalton Tanonaka (Original)</desc>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220233000 +0000" stop="20261221010300 +0000" channel="TheIndonesiaChannel.id@SD">
+    <title>The Home Team</title>
+    <desc>golden moments in Indonesias sports history including Olympic matches and regional competition. (Acquired)</desc>
     <date>20261220</date>
     <audio>
       <stereo>stereo</stereo>

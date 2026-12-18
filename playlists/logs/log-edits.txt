@@ -10878,3 +10878,81 @@ ISSUES / ERRORS:
   * 3380 links returned a confirmed failure (see dead details).
   * This run started +3h 29m after its scheduled time (2026-12-18T17:53:00Z); GitHub's scheduler delayed it. The schedule guard (.github/workflows/schedule-guard.yml) now catches up on delayed or dropped slots.
 
+========================================================================================
+RUN ID:       20261218T233608Z-3128
+TIMESTAMP:    2026-12-18 06:46 PM EST (2026-12-18T23:36:08Z -> 2026-12-18T23:46:08Z)
+LABEL / TYPE: 8:17 PM recheck (catch-up +22h 18m) [recheck]
+STATUS:       WARNING (checked=True, duration=599.71s)
+PLAYLISTS:    working=18856 / unique=28658 (dead=3488, unverified=6314)
+COUNTRIES:    180 country playlists updated in playlists/countries/
+A&E CHANNELS: 243 working / 307 unique (playlists/AE_Channels.m3u)
+LOG EDITS:    +283 channels added / -261 channels removed (baseline: PremiumTV_all.m3u)
+ADDED CHANNELS (SAMPLE):
+  + [USA] [WWE Wrestling] WWE Friday Night Smackdown (FAWA) (doms9) -> http://193.47.62.41/hls/WAWAWA.m3u8
+  + [USA] [MLS League] Vancouver Whitecaps vs New England Revolution (FAWA) (doms9) -> http://193.47.62.41/hls/WAWAWAA.m3u8
+  + [USA] [Basketball Euroleague] Baskonia vs Paris (FAWA) (doms9) -> http://193.47.62.43/hls/CEEE.m3u8
+  + [USA] [Basketball Euroleague] Crvena Zvezda Meridianbet vs Besiktas (FAWA) (doms9) -> http://193.47.62.43/hls/CEEEA.m3u8
+  + [USA] [English National League] AFC Fylde vs Southend (FAWA) (doms9) -> http://193.47.62.43/hls/CEEEAA.m3u8
+  + [USA] [English League One] Cambridge Utd vs Stevenage (FAWA) (doms9) -> http://193.47.62.43/hls/CEEEAAA.m3u8
+  + [USA] [Boxing] Misfits Boxing : DeMoor vs Arlovski (FAWA) (doms9) -> http://193.47.62.44/hls/DEEEE.m3u8
+  + [USA] [NBA Basketball] Charlotte Hornets vs Oklahoma City Thunder 1 (FAWA) (doms9) -> http://193.47.62.44/hls/SZSZSZ.m3u8
+  + [USA] [NBA Basketball] Brooklyn Nets vs Orlando Magic 1 (FAWA) (doms9) -> http://193.47.62.44/hls/SZSZSZA.m3u8
+  + [USA] [NBA Basketball] Milwaukee Bucks vs Phoenix Suns 1 (FAWA) (doms9) -> http://193.47.62.44/hls/SZSZSZAA.m3u8
+  + [USA] [Basketball Euroleague] Barcelona vs Virtus Bologna (FAWA) (doms9) -> http://193.47.62.47/hls/J555.m3u8
+  + [USA] [Belgium Pro League] Royal Antwerp vs Leuven (FAWA) (doms9) -> http://193.47.62.47/hls/J555A.m3u8
+  + [USA] [Coupe de France] Bayonne vs Angers (FAWA) (doms9) -> http://193.47.62.47/hls/KVVVA.m3u8
+  + [USA] [Coupe de France] Clermont vs Red Star (FAWA) (doms9) -> http://193.47.62.47/hls/KVVVAA.m3u8
+  + [USA] [Coupe de France] Oberlauterbach vs Strasbourg (FAWA) (doms9) -> http://193.47.62.47/hls/KVVVAAA.m3u8
+  + [USA] [Coupe de France] Stade Bordelais vs Lorient (FAWA) (doms9) -> http://193.47.62.47/hls/KVVVAAAQ.m3u8
+  + [USA] [Coupe de France] Versailles vs Nantes (FAWA) (doms9) -> http://193.47.62.47/hls/KVVVAAAQQ.m3u8
+  + [USA] [English Premiership Rugby] Newcastle Red Bulls vs Bath (FAWA) (doms9) -> http://193.47.62.47/hls/KVVVAAAQQQ.m3u8
+  + [USA] [United Rugby Championship] Munster vs Scarlets (FAWA) (doms9) -> http://193.47.62.47/hls/KVVVAAAQQQQ.m3u8
+  + [USA] [United Rugby Championship] Ulster vs Ospreys (FAWA) (doms9) -> http://193.47.62.47/hls/KVVVAAAQQQQQ.m3u8
+  + [USA] [Coupe de France] Pontarlier vs St Etienne (FAWA) (doms9) -> http://193.47.62.48/hls/J555AA.m3u8
+  + [USA] [France Premiere Ligue Women] Marseille W vs Montpellier W (FAWA) (doms9) -> http://193.47.62.48/hls/J555AAQ.m3u8
+  + [USA] [France Rugby Pro D2] Beziers vs Biarritz Olympique (FAWA) (doms9) -> http://193.47.62.48/hls/J555AAQQ.m3u8
+  + [USA] [France Rugby Pro D2] CA Brive vs Angouleme (FAWA) (doms9) -> http://193.47.62.48/hls/J555AAQQQ.m3u8
+  + [USA] [NBA Basketball] Washington Wizards vs New York Knicks 1 (FAWA) (doms9) -> http://193.47.62.50/hls/JUJUJUAAA.m3u8
+  + [USA] [NBA Basketball] Memphis Grizzlies vs Houston Rockets 1 (FAWA) (doms9) -> http://193.47.62.50/hls/JUJUJUAAAA.m3u8
+  + [USA] [NBA Basketball] New Orleans Pelicans vs Sacramento Kings 1 (FAWA) (doms9) -> http://193.47.62.50/hls/JUJUJUAAAAQ.m3u8
+  + [USA] [Switzerland Challenge League] Aarau vs Winterthur (FAWA) (doms9) -> http://193.47.62.52/hls/T666.m3u8
+  + [USA] [Italy Serie B] Verona vs Cremonese (FAWA) (doms9) -> http://193.47.62.52/hls/T666AA.m3u8
+  + [USA] [Scottish Championship] Queens Park vs Raith (FAWA) (doms9) -> http://193.47.62.52/hls/T666AAA.m3u8
+REMOVED CHANNELS (SAMPLE):
+  - [International] 西藏卫视 (previous) -> http://112.27.5.218:9901/tsfile/live/0111_1.m3u8?key=%5Bredacted%5D&playlive=1&authid=0
+  - [International] 山西卫视 (previous) -> http://119.39.9.8:9901/tsfile/live/0118_1.m3u8
+  - [International] CCTV8 (previous) -> http://124.165.251.82:85/tsfile/live/0008_1.m3u8?key=%5Bredacted%5D&playlive=1&authid=0
+  - [USA] [Basketball Euroleague] Baskonia vs Paris (FAWA) (previous) -> http://193.47.62.41/hls/CEEE.m3u8
+  - [USA] [Basketball Euroleague] Crvena Zvezda Meridianbet vs Besiktas (FAWA) (previous) -> http://193.47.62.41/hls/CEEEA.m3u8
+  - [USA] [English National League] AFC Fylde vs Southend (FAWA) (previous) -> http://193.47.62.41/hls/CEEEAA.m3u8
+  - [USA] [English League One] Cambridge Utd vs Stevenage (FAWA) (previous) -> http://193.47.62.41/hls/CEEEAAA.m3u8
+  - [USA] [Basketball Euroleague] Barcelona vs Virtus Bologna (FAWA) (previous) -> http://193.47.62.44/hls/J555.m3u8
+  - [USA] [Belgium Pro League] Royal Antwerp vs Leuven (FAWA) (previous) -> http://193.47.62.44/hls/J555A.m3u8
+  - [USA] [Sweden HockeyAllsvenskan] AIK vs Vasteras (FAWA) (previous) -> http://193.47.62.44/hls/KFFFQ.m3u8
+  - [USA] [Sweden HockeyAllsvenskan] Almtuna vs Kalmar (FAWA) (previous) -> http://193.47.62.44/hls/KFFFQQ.m3u8
+  - [USA] [Sweden HockeyAllsvenskan] Modo vs BIK Karlskoga (FAWA) (previous) -> http://193.47.62.44/hls/KFFFQQQ.m3u8
+  - [USA] [Sweden HockeyAllsvenskan] Ostersund vs Nybro (FAWA) (previous) -> http://193.47.62.44/hls/KFFFQQQQ.m3u8
+  - [USA] [Sweden HockeyAllsvenskan] Vimmerby vs Visby Roma (FAWA) (previous) -> http://193.47.62.44/hls/KFFFQQQQQ.m3u8
+  - [USA] [France Rugby Pro D2] Nevers vs Provence Rugby (FAWA) (previous) -> http://193.47.62.44/hls/KFFFQQQQQA.m3u8
+  - [USA] [Coupe de France] Bayonne vs Angers (FAWA) (previous) -> http://193.47.62.44/hls/KVVVA.m3u8
+  - [USA] [Coupe de France] Clermont vs Red Star (FAWA) (previous) -> http://193.47.62.44/hls/KVVVAA.m3u8
+  - [USA] [Coupe de France] Oberlauterbach vs Strasbourg (FAWA) (previous) -> http://193.47.62.44/hls/KVVVAAA.m3u8
+  - [USA] [Coupe de France] Stade Bordelais vs Lorient (FAWA) (previous) -> http://193.47.62.44/hls/KVVVAAAQ.m3u8
+  - [USA] [Coupe de France] Versailles vs Nantes (FAWA) (previous) -> http://193.47.62.44/hls/KVVVAAAQQ.m3u8
+  - [USA] [English Premiership Rugby] Newcastle Red Bulls vs Bath (FAWA) (previous) -> http://193.47.62.44/hls/KVVVAAAQQQ.m3u8
+  - [USA] [United Rugby Championship] Munster vs Scarlets (FAWA) (previous) -> http://193.47.62.44/hls/KVVVAAAQQQQ.m3u8
+  - [USA] [United Rugby Championship] Ulster vs Ospreys (FAWA) (previous) -> http://193.47.62.44/hls/KVVVAAAQQQQQ.m3u8
+  - [USA] [German 3 liga] Viktoria Koln vs Mannheim (FAWA) (previous) -> http://193.47.62.44/hls/R888.m3u8
+  - [USA] [Switzerland Challenge League] Rapperswil-Jona vs Etoile-Carouge (FAWA) (previous) -> http://193.47.62.44/hls/R888A.m3u8
+  - [USA] [France Rugby Pro D2] Aurillac vs Narbonne (FAWA) (previous) -> http://193.47.62.44/hls/R888AA.m3u8
+  - [USA] [France Rugby Pro D2] Montauban vs Nissa (FAWA) (previous) -> http://193.47.62.44/hls/R888AAA.m3u8
+  - [USA] [France Rugby Pro D2] US Oyonnax vs Colomiers (FAWA) (previous) -> http://193.47.62.44/hls/R888AAQA.m3u8
+  - [USA] [France Rugby Pro D2] Valence Romans vs Agen (FAWA) (previous) -> http://193.47.62.44/hls/R888AAQQA.m3u8
+  - [USA] [Switzerland Challenge League] Stade Nyonnais vs Yverdon (FAWA) (previous) -> http://193.47.62.44/hls/R888AAQQAQ.m3u8
+ISSUES / ERRORS:
+  * Reference check 'pflix' failed: GET https://pflix.net/live failed: HTTP Error 429: Too Many Requests
+  * Live-event gate refused 16 fixture(s) with no working feed.
+  * 6314 links could not be confirmed after retries (see unverified details).
+  * 3488 links returned a confirmed failure (see dead details).
+  * This run started +22h 19m after its scheduled time (2026-12-18T01:17:00Z); GitHub's scheduler delayed it. The schedule guard (.github/workflows/schedule-guard.yml) now catches up on delayed or dropped slots.
+

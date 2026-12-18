@@ -25,10 +25,6 @@
     <display-name>Monterrico TV (Backup 1)</display-name>
     <icon src="https://i.imgur.com/SuVO9T7.png" />
   </channel>
-  <channel id="AgroTV.pe@SD">
-    <display-name>Agro TV (Peru) (720p)</display-name>
-    <icon src="https://i.imgur.com/1uLGa3w.png" />
-  </channel>
   <channel id="36TVHuacho.pe@SD">
     <display-name>36 TV Huacho (720p)</display-name>
     <icon src="https://i.imgur.com/F4NZM3s.jpeg" />
@@ -99,6 +95,10 @@
   <channel id="DacTV.pe@SD">
     <display-name>Dac TV (720p)</display-name>
     <icon src="https://i.imgur.com/g4pZ3ZW.jpeg" />
+  </channel>
+  <channel id="DeltaTV.pe@SD">
+    <display-name>DeltaTV</display-name>
+    <icon src="https://i.imgur.com/crttwAR.png" />
   </channel>
   <channel id="ECOTelevision.pe@SD">
     <display-name>ECO Television</display-name>
@@ -598,18 +598,6 @@
     <display-name>Latina Clasicos (1080p)</display-name>
     <icon src="https://i.imgur.com/q0dAWyj.png" />
   </channel>
-  <programme start="20261218143000 +0000" stop="20261218160000 +0000" channel="AmericaTelevision.pe@SD">
-    <title>América hoy</title>
-  </programme>
-  <programme start="20261218160000 +0000" stop="20261218170000 +0000" channel="AmericaTelevision.pe@SD">
-    <title>+ Espectáculos</title>
-  </programme>
-  <programme start="20261218170000 +0000" stop="20261218173500 +0000" channel="AmericaTelevision.pe@SD">
-    <title>América noticias - Edición mediodía</title>
-  </programme>
-  <programme start="20261218173500 +0000" stop="20261218174500 +0000" channel="AmericaTelevision.pe@SD">
-    <title>América deportes</title>
-  </programme>
   <programme start="20261218174500 +0000" stop="20261218180000 +0000" channel="AmericaTelevision.pe@SD">
     <title>América espectáculos</title>
   </programme>
@@ -748,8 +736,11 @@
   <programme start="20261220202000 +0000" stop="20261220215000 +0000" channel="AmericaTelevision.pe@SD">
     <title>Siempre a tu lado</title>
   </programme>
-  <programme start="20261218140000 +0000" stop="20261218170000 +0000" channel="Latina.pe@SD">
-    <title>Arriba mi gente</title>
+  <programme start="20261220215000 +0000" stop="20261220232000 +0000" channel="AmericaTelevision.pe@SD">
+    <title>Stuart Little</title>
+  </programme>
+  <programme start="20261220232000 +0000" stop="20261221010000 +0000" channel="AmericaTelevision.pe@SD">
+    <title>Los milagros de la rosa</title>
   </programme>
   <programme start="20261218170000 +0000" stop="20261218200000 +0000" channel="Latina.pe@SD">
     <title>Latina noticias - Mediodía</title>
@@ -856,11 +847,8 @@
   <programme start="20261220211500 +0000" stop="20261220231500 +0000" channel="Latina.pe@SD">
     <title>Rebaza Acosta vs. Géminis</title>
   </programme>
-  <programme start="20261218151500 +0000" stop="20261218154500 +0000" channel="PanamericanaTV.pe@SD">
-    <title>Telebrands</title>
-  </programme>
-  <programme start="20261218154500 +0000" stop="20261218170000 +0000" channel="PanamericanaTV.pe@SD">
-    <title>Detrás de cámaras</title>
+  <programme start="20261220231500 +0000" stop="20261221020000 +0000" channel="Latina.pe@SD">
+    <title>Alianza Lima vs. Olva Latino</title>
   </programme>
   <programme start="20261218170000 +0000" stop="20261218180000 +0000" channel="PanamericanaTV.pe@SD">
     <title>24 horas - Edición mediodía</title>
@@ -979,8 +967,8 @@
   <programme start="20261220210000 +0000" stop="20261220230000 +0000" channel="PanamericanaTV.pe@SD">
     <title>24 horas - Edición domingo</title>
   </programme>
-  <programme start="20261218150000 +0000" stop="20261218170000 +0000" channel="TVPeru.pe@SD">
-    <title>Más conectados</title>
+  <programme start="20261220230000 +0000" stop="20261221000000 +0000" channel="PanamericanaTV.pe@SD">
+    <title>Alerta aeropuerto</title>
   </programme>
   <programme start="20261218170000 +0000" stop="20261218180000 +0000" channel="TVPeru.pe@SD">
     <title>Regiones ahora</title>
@@ -1120,8 +1108,11 @@
   <programme start="20261220200000 +0000" stop="20261220220000 +0000" channel="TVPeru.pe@SD">
     <title>Domingos de fiesta</title>
   </programme>
-  <programme start="20261218153000 +0000" stop="20261218170000 +0000" channel="ATV.pe@SD">
-    <title>Así de simple</title>
+  <programme start="20261220220000 +0000" stop="20261220230000 +0000" channel="TVPeru.pe@SD">
+    <title>Reportaje al Perú</title>
+  </programme>
+  <programme start="20261220230000 +0000" stop="20261221000000 +0000" channel="TVPeru.pe@SD">
+    <title>Con sabor a Perú</title>
   </programme>
   <programme start="20261218170000 +0000" stop="20261218180000 +0000" channel="ATV.pe@SD">
     <title>ATV Noticias</title>
@@ -1330,6 +1321,9 @@
   <programme start="20261220210000 +0000" stop="20261220230000 +0000" channel="ATV.pe@SD">
     <title>La furia de la montaña</title>
   </programme>
+  <programme start="20261220230000 +0000" stop="20261221000000 +0000" channel="ATV.pe@SD">
+    <title>Alto al crimen</title>
+  </programme>
   <programme start="20261218140000 +0000" stop="20261218180000 +0000" channel="ATVSur.pe@SD">
     <title>Nuevo día</title>
   </programme>
@@ -1486,37 +1480,11 @@
   <programme start="20261220193000 +0000" stop="20261220220000 +0000" channel="ATVSur.pe@SD">
     <title>Geoherbal</title>
   </programme>
-  <programme start="20261218153000 +0000" stop="20261218160000 +0000" channel="ForoTV.pe@SD">
-    <title>CV directo</title>
-    <desc>Venta de productos de todo tipo.</desc>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261220220000 +0000" stop="20261220230000 +0000" channel="ATVSur.pe@SD">
+    <title>Desafío India</title>
   </programme>
-  <programme start="20261218160000 +0000" stop="20261218163000 +0000" channel="ForoTV.pe@SD">
-    <title>Especial de R.T.C.</title>
-    <desc>Contenidos audiovisuales en los cuales se abordan temas de interés general para informar, educar y entretener al espectador, con notas, entrevistas, testimonios y algo más.</desc>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261218163000 +0000" stop="20261218170000 +0000" channel="ForoTV.pe@SD">
-    <title>Inova</title>
-    <desc>Un espacio en el que se muestra una variedad de productos que el televidente puede adquirir para su hogar.</desc>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261218170000 +0000" stop="20261218173000 +0000" channel="ForoTV.pe@SD">
-    <title>Inova</title>
-    <desc>Un espacio en el que se muestra una variedad de productos que el televidente puede adquirir para su hogar.</desc>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261220230000 +0000" stop="20261221010000 +0000" channel="ATVSur.pe@SD">
+    <title>Desafío India</title>
   </programme>
   <programme start="20261218173000 +0000" stop="20261218180000 +0000" channel="ForoTV.pe@SD">
     <title>CV directo</title>
@@ -1949,9 +1917,6 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261218143000 +0000" stop="20261218163000 +0000" channel="Unitel.pe@SD">
-    <title>Los Simpson</title>
-  </programme>
   <programme start="20261218163000 +0000" stop="20261218180000 +0000" channel="Unitel.pe@SD">
     <title>Telepaís - Edición meridiana</title>
   </programme>
@@ -2042,18 +2007,15 @@
   <programme start="20261220180000 +0000" stop="20261220220000 +0000" channel="Unitel.pe@SD">
     <title>Los Simpson</title>
   </programme>
+  <programme start="20261220220000 +0000" stop="20261221000000 +0000" channel="Unitel.pe@SD">
+    <title>El rascacielos</title>
+  </programme>
   <programme start="20261218013000 +0000" stop="20261219000000 +0000" channel="PBO.pe@SD">
     <title>Sumigaw Ka Hanggang Gusto Mo</title>
     <date>20261218</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
-  </programme>
-  <programme start="20261218150000 +0000" stop="20261218160000 +0000" channel="LaTele.pe@SD">
-    <title>Plaza Sésamo</title>
-  </programme>
-  <programme start="20261218160000 +0000" stop="20261218173000 +0000" channel="LaTele.pe@SD">
-    <title>Geoherbal</title>
   </programme>
   <programme start="20261218173000 +0000" stop="20261218183000 +0000" channel="LaTele.pe@SD">
     <title>A otro nivel</title>
@@ -2237,5 +2199,11 @@
   </programme>
   <programme start="20261220210000 +0000" stop="20261220220000 +0000" channel="LaTele.pe@SD">
     <title>Desafío India</title>
+  </programme>
+  <programme start="20261220220000 +0000" stop="20261220230000 +0000" channel="LaTele.pe@SD">
+    <title>Factor miedo</title>
+  </programme>
+  <programme start="20261220230000 +0000" stop="20261221000000 +0000" channel="LaTele.pe@SD">
+    <title>Factor miedo</title>
   </programme>
 </tv>

@@ -546,6 +546,10 @@
     <display-name>Naturaleza Salvaje</display-name>
     <icon src="https://provider-static.plex.tv/epg/cms/production/80f7a8a5-199f-43a8-a4e7-c678df5efd7f/Plex_NatSalv_Logo_Light.png" />
   </channel>
+  <channel id="NayaritComunica.mx@SD">
+    <display-name>Nayarit Comunica (1080p)</display-name>
+    <icon src="https://i.imgur.com/aZCTkjU.jpg" />
+  </channel>
   <channel id="608049aefa2b8ae93c2c3a63-68b9f5a3d60e5dd29263c7ac">
     <display-name>NEW KFOOD</display-name>
     <icon src="https://provider-static.plex.tv/epg/cms/production/6aedfb80-69ab-4b5d-a34b-8e720a753673/NEW_KFOOD_Color_Logo-Dark_Background.png" />
@@ -1252,10 +1256,6 @@
     <display-name>Yahoo Finance</display-name>
     <icon src="https://provider-static.plex.tv/epg/images/ott_channels/logos/yahoo-finance.png" />
   </channel>
-  <channel id="ElChavoTV.mx@HD">
-    <display-name>El Chavo TV (720p)</display-name>
-    <icon src="https://gia.tv/streams/pptv/211465.png" />
-  </channel>
   <channel id="WeatherSpy.mx@SD">
     <display-name>WeatherSpy (Mexico) (720p)</display-name>
     <icon src="https://i.imgur.com/KIEKOt1.png" />
@@ -1265,9 +1265,6 @@
     <display-name>María Visión España y México (Backup 1)</display-name>
     <icon src="https://graph.facebook.com/mariavision/picture?width=200&amp;height=200" />
   </channel>
-  <programme start="20261218151500 +0000" stop="20261218164500 +0000" channel="Azteca7.mx@SD">
-    <title>Academia Unicornio</title>
-  </programme>
   <programme start="20261218164500 +0000" stop="20261218181500 +0000" channel="Azteca7.mx@SD">
     <title>Dragones: carrera al borde</title>
   </programme>
@@ -1424,6 +1421,9 @@
   <programme start="20261220201500 +0000" stop="20261220221500 +0000" channel="Azteca7.mx@SD">
     <title>Después de la Tierra</title>
   </programme>
+  <programme start="20261220221500 +0000" stop="20261221003000 +0000" channel="Azteca7.mx@SD">
+    <title>El vengador fantasma</title>
+  </programme>
   <programme start="20261218130000 +0000" stop="20261218190000 +0000" channel="premiumtv.mexico.canal_5">
     <title>Vivez en direct les évènements de CANAL+</title>
     <date>20261218</date>
@@ -1538,9 +1538,6 @@
     <audio>
       <stereo>stereo</stereo>
     </audio>
-  </programme>
-  <programme start="20261218153000 +0000" stop="20261218173000 +0000" channel="CanalOnce.mx@HD">
-    <title>Diálogos en confianza</title>
   </programme>
   <programme start="20261218173000 +0000" stop="20261218190000 +0000" channel="CanalOnce.mx@HD">
     <title>Dueña y señora</title>
@@ -1791,9 +1788,6 @@
   <programme start="20261220213000 +0000" stop="20261221000000 +0000" channel="CanalOnce.mx@HD">
     <title>Pepe</title>
   </programme>
-  <programme start="20261218124000 +0000" stop="20261218153500 +0000" channel="DistritoComedia.mx@SD">
-    <title>Una familia de diez</title>
-  </programme>
   <programme start="20261218153500 +0000" stop="20261218183000 +0000" channel="DistritoComedia.mx@SD">
     <title>La Familia P. Luche</title>
   </programme>
@@ -1896,8 +1890,11 @@
   <programme start="20261220201500 +0000" stop="20261220222500 +0000" channel="DistritoComedia.mx@SD">
     <title>Una familia de diez</title>
   </programme>
-  <programme start="20261218150100 +0000" stop="20261218164100 +0000" channel="Golden.mx@Panregional">
-    <title>Volvamos a intentarlo</title>
+  <programme start="20261220222500 +0000" stop="20261220230000 +0000" channel="DistritoComedia.mx@SD">
+    <title>¡México Lindo Y Qué Risa!</title>
+  </programme>
+  <programme start="20261220230000 +0000" stop="20261221004500 +0000" channel="DistritoComedia.mx@SD">
+    <title>40 y 20</title>
   </programme>
   <programme start="20261218164100 +0000" stop="20261218182100 +0000" channel="Golden.mx@Panregional">
     <title>Babe, el chanchito valiente</title>
@@ -1986,11 +1983,8 @@
   <programme start="20261220204900 +0000" stop="20261220224500 +0000" channel="Golden.mx@Panregional">
     <title>El maestro luchador</title>
   </programme>
-  <programme start="20261218135900 +0000" stop="20261218154400 +0000" channel="GoldenPlus.mx@SD">
-    <title>Sobreviviendo mis XV</title>
-  </programme>
-  <programme start="20261218154400 +0000" stop="20261218172100 +0000" channel="GoldenPlus.mx@SD">
-    <title>María, ¡Me Muero!</title>
+  <programme start="20261220224500 +0000" stop="20261221003000 +0000" channel="Golden.mx@Panregional">
+    <title>Una entrevista con Dios</title>
   </programme>
   <programme start="20261218172100 +0000" stop="20261218191600 +0000" channel="GoldenPlus.mx@SD">
     <title>La última mirada</title>
@@ -2082,36 +2076,8 @@
   <programme start="20261220210200 +0000" stop="20261220224400 +0000" channel="GoldenPlus.mx@SD">
     <title>¿Quieres ser mi… hijo?</title>
   </programme>
-  <programme start="20261218153000 +0000" stop="20261218160000 +0000" channel="premiumtv.mexico.hola_tv">
-    <title>¡Hola! TV Iconos</title>
-    <desc>La sociedad moderna tiene diferentes líderes y detrás de cada uno de ellos hay una historia fascinante.</desc>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261218160000 +0000" stop="20261218163000 +0000" channel="premiumtv.mexico.hola_tv">
-    <title>Las reinas del shopping</title>
-    <desc>Un programa sobre compra de prendas de vestir, donde cinco mujeres deben competir con un tiempo y un presupuesto limitado para conseguir un atuendo completo.</desc>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261218163000 +0000" stop="20261218170000 +0000" channel="premiumtv.mexico.hola_tv">
-    <title>Las reinas del shopping</title>
-    <desc>Un programa sobre compra de prendas de vestir, donde cinco mujeres deben competir con un tiempo y un presupuesto limitado para conseguir un atuendo completo.</desc>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261218170000 +0000" stop="20261218173000 +0000" channel="premiumtv.mexico.hola_tv">
-    <title>Hashtag ¡Hola! TV</title>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261220224400 +0000" stop="20261221002400 +0000" channel="GoldenPlus.mx@SD">
+    <title>¿Quieres ser mi... novia?</title>
   </programme>
   <programme start="20261218173000 +0000" stop="20261218180000 +0000" channel="premiumtv.mexico.hola_tv">
     <title>Coronas y palacios</title>
@@ -2823,12 +2789,6 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261218140000 +0000" stop="20261218160000 +0000" channel="TeleFormula.mx@SD">
-    <title>Ciro Gomez por la Mañana</title>
-  </programme>
-  <programme start="20261218160000 +0000" stop="20261218170000 +0000" channel="TeleFormula.mx@SD">
-    <title>No son Horas Chumel Torres</title>
-  </programme>
   <programme start="20261218170000 +0000" stop="20261218180000 +0000" channel="TeleFormula.mx@SD">
     <title>Marco Antonio Regil Fórmula</title>
   </programme>
@@ -2961,37 +2921,11 @@
   <programme start="20261220210000 +0000" stop="20261220220000 +0000" channel="TeleFormula.mx@SD">
     <title>Hablando de mamá a mamá</title>
   </programme>
-  <programme start="20261218153000 +0000" stop="20261218160000 +0000" channel="premiumtv.mexico.video_rola">
-    <title>Las Gruperronas</title>
-    <desc>El top ten de la música más popular de México con Alexandra González.</desc>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261220220000 +0000" stop="20261220230000 +0000" channel="TeleFormula.mx@SD">
+    <title>Formula Espectacular</title>
   </programme>
-  <programme start="20261218160000 +0000" stop="20261218163000 +0000" channel="premiumtv.mexico.video_rola">
-    <title>Música para tus ojos</title>
-    <desc>Un programa que muestra los videos musicales de los artistas favoritos del momento.</desc>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261218163000 +0000" stop="20261218170000 +0000" channel="premiumtv.mexico.video_rola">
-    <title>Música para tus ojos</title>
-    <desc>Un programa que muestra los videos musicales de los artistas favoritos del momento.</desc>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261218170000 +0000" stop="20261218173000 +0000" channel="premiumtv.mexico.video_rola">
-    <title>Mini conciertos</title>
-    <desc>Programa que muestra una selección de los mejores artistas y videos musicales en vivo a través de Video Rola Mini Conciertos.</desc>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261220230000 +0000" stop="20261221000000 +0000" channel="TeleFormula.mx@SD">
+    <title>Ventajas Inmobiliarias</title>
   </programme>
   <programme start="20261218173000 +0000" stop="20261218180000 +0000" channel="premiumtv.mexico.video_rola">
     <title>Mini conciertos</title>
@@ -3943,45 +3877,6 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261218150000 +0000" stop="20261218154500 +0000" channel="RTG.mx@SD">
-    <title>Природа Командорского архипелага</title>
-    <desc>Далекие острова. Командорский архипелаг. Спрятанный в бесконечных просторах Тихого океана край русской земли. Место, где природа первозданна, где волны неустанно бьют о берег, солнце преломляет свои лучи в брызгах горных водопадов, а ветер наполняет легкие духом свободы. Здесь все вокруг поражает спокойствием, величием и осознанием вечности. Вед.: Игорь Максименко</desc>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261218154500 +0000" stop="20261218160000 +0000" channel="RTG.mx@SD">
-    <title>RTG TV TOP10 Люди искусства. Памятные места</title>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261218160000 +0000" stop="20261218163000 +0000" channel="RTG.mx@SD">
-    <title>Дятьковский хрусталь</title>
-    <desc>Хрусталь пленяет бриллиантовым блеском, поражает чистотой и изяществом форм. А технология его производства остается неизменной вот уже много веков. Хрусталь хрупок и податлив одновременно. Чтобы овладеть искусством его обработки, нужны годы кропотливого труда, верный глаз и твердая рука. От мельчайшей песчинки кварца до готового изделия долгий путь. Проследите за рождением хрустальных шедевров вме</desc>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261218163000 +0000" stop="20261218170000 +0000" channel="RTG.mx@SD">
-    <title>Взгляд с высоты. Золотой Век Ярославля</title>
-    <desc>Можно создавать предприятия, покупать и продавать товары, наживать богатства, но все это происходит на земле. А вот что будет с душой, когда придет время отправиться в мир иной? Этот вопрос был самым важным для человека XVII столетия. Построить храм – значит искупить многие земные грехи, в том числе и стяжательство. Ярославские купцы были людьми глубоко религиозными, они помнили, что будут держать</desc>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261218170000 +0000" stop="20261218173000 +0000" channel="RTG.mx@SD">
-    <title>Традиционный ногайский костюм</title>
-    <desc>Представители древнего тюркоязычного народа ногайцев разбросаны по России и странам Европы. Но в республике Карачаево-Черкесия это один из коренных народов. Современные ногайцы бережно хранят свои традиции. В 2008 году в горной республике на юге России был основан театр национального ногайского костюма «Суюмбике». О том, какие традиционные народные орнаменты сохранились, для чего в женском наряде</desc>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
   <programme start="20261218173000 +0000" stop="20261218180000 +0000" channel="RTG.mx@SD">
     <title>Прогулка по Гатчине</title>
     <desc>Гатчина – один из самых красивых и загадочных пригородов Санкт-Петербурга. Это – любимая резиденция российских императоров Павла Первого и Александра Третьего. Царский дворец здесь похож на уединенный замок, возвышающийся над тихой водной гладью. Ведущая RTG TV Надежда Лебедева не только познакомилась с достопримечательностями Гатчины, но и погрузилась в атмосферу старинных парков, полную тайн и з</desc>
@@ -4439,12 +4334,6 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261218135500 +0000" stop="20261218155000 +0000" channel="CineLatino.mx@SD">
-    <title>Marcelo</title>
-  </programme>
-  <programme start="20261218155000 +0000" stop="20261218173000 +0000" channel="CineLatino.mx@SD">
-    <title>Dos compadres y una yola</title>
-  </programme>
   <programme start="20261218173000 +0000" stop="20261218185500 +0000" channel="CineLatino.mx@SD">
     <title>Afuera del tiempo</title>
   </programme>
@@ -4507,22 +4396,6 @@
   </programme>
   <programme start="20261219234500 +0000" stop="20261220013000 +0000" channel="CineLatino.mx@SD">
     <title>El hombre de negro</title>
-  </programme>
-  <programme start="20261218153000 +0000" stop="20261218160000 +0000" channel="Bandamax.mx@SD">
-    <title>Viejitas pero sabrosas</title>
-    <desc>Videos que a pesar del tiempo aún se recuerdan.</desc>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261218160000 +0000" stop="20261218173000 +0000" channel="Bandamax.mx@SD">
-    <title>Las imperdibles BDX</title>
-    <desc>Un programa musical dedicado a la selección de los éxitos más destacados del género regional mexicano.</desc>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
   </programme>
   <programme start="20261218173000 +0000" stop="20261218180000 +0000" channel="Bandamax.mx@SD">
     <title>Los consagrados de Bandamax</title>
@@ -4882,15 +4755,6 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261218144500 +0000" stop="20261218154000 +0000" channel="TeleHit.mx@SD">
-    <title>Rainbowlist</title>
-  </programme>
-  <programme start="20261218154000 +0000" stop="20261218163500 +0000" channel="TeleHit.mx@SD">
-    <title>Dale Play</title>
-  </programme>
-  <programme start="20261218163500 +0000" stop="20261218173000 +0000" channel="TeleHit.mx@SD">
-    <title>Rocool-A</title>
-  </programme>
   <programme start="20261218173000 +0000" stop="20261218180000 +0000" channel="TeleHit.mx@SD">
     <title>PlayHit</title>
   </programme>
@@ -5098,8 +4962,14 @@
   <programme start="20261220211500 +0000" stop="20261220221000 +0000" channel="TeleHit.mx@SD">
     <title>Dale Play</title>
   </programme>
-  <programme start="20261218150000 +0000" stop="20261218160000 +0000" channel="ADN40.mx@SD">
-    <title>Ya nadie está dormido con Javier Risco y Luciana Wainer</title>
+  <programme start="20261220221000 +0000" stop="20261220230500 +0000" channel="TeleHit.mx@SD">
+    <title>Rocool-A</title>
+  </programme>
+  <programme start="20261220230500 +0000" stop="20261220233500 +0000" channel="TeleHit.mx@SD">
+    <title>Double Play</title>
+  </programme>
+  <programme start="20261220233500 +0000" stop="20261221003000 +0000" channel="TeleHit.mx@SD">
+    <title>Horoscopía</title>
   </programme>
   <programme start="20261218160000 +0000" stop="20261218180000 +0000" channel="ADN40.mx@SD">
     <title>Tu mañana con ellas con Mara Durón, Vaitaire Mateos y Valentina Rodríguez</title>
@@ -5350,8 +5220,14 @@
   <programme start="20261220210000 +0000" stop="20261220220000 +0000" channel="ADN40.mx@SD">
     <title>El foco</title>
   </programme>
-  <programme start="20261218153000 +0000" stop="20261218160000 +0000" channel="JusticiaTV.mx@SD">
-    <title>Trabajos que hacen un mundo mejor</title>
+  <programme start="20261220220000 +0000" stop="20261220223000 +0000" channel="ADN40.mx@SD">
+    <title>ADN de la historia</title>
+  </programme>
+  <programme start="20261220223000 +0000" stop="20261220230000 +0000" channel="ADN40.mx@SD">
+    <title>La otra aventura</title>
+  </programme>
+  <programme start="20261220230000 +0000" stop="20261221000000 +0000" channel="ADN40.mx@SD">
+    <title>ADN Noticias con Tania Gómez</title>
   </programme>
   <programme start="20261218160000 +0000" stop="20261218180000 +0000" channel="JusticiaTV.mx@SD">
     <title>Sesión pública TEPJF</title>
@@ -5472,12 +5348,6 @@
   </programme>
   <programme start="20261220133000 +0000" stop="20261220140000 +0000" channel="JusticiaTV.mx@SD">
     <title>�C�mo te afecta?</title>
-  </programme>
-  <programme start="20261218145400 +0000" stop="20261218155700 +0000" channel="NationalGeographic.mx@SD">
-    <title>Secreto en los océanos</title>
-  </programme>
-  <programme start="20261218155700 +0000" stop="20261218165700 +0000" channel="NationalGeographic.mx@SD">
-    <title>Ciudades perdidas con Albert Lin</title>
   </programme>
   <programme start="20261218165700 +0000" stop="20261218175600 +0000" channel="NationalGeographic.mx@SD">
     <title>Mayday: catástrofes aéreas</title>
@@ -5643,5 +5513,11 @@
   </programme>
   <programme start="20261220204400 +0000" stop="20261220214400 +0000" channel="NationalGeographic.mx@SD">
     <title>El pan: conexión cultural</title>
+  </programme>
+  <programme start="20261220214400 +0000" stop="20261220230300 +0000" channel="NationalGeographic.mx@SD">
+    <title>Estafas amorosas con Mariana Van Zeller</title>
+  </programme>
+  <programme start="20261220230300 +0000" stop="20261221010100 +0000" channel="NationalGeographic.mx@SD">
+    <title>Time and Water</title>
   </programme>
 </tv>
