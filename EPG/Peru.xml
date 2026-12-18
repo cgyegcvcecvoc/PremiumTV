@@ -402,6 +402,10 @@
     <display-name>TV Cosmos (720p)</display-name>
     <icon src="https://i.imgur.com/nr4ctt4.png" />
   </channel>
+  <channel id="TVMAR.pe@SD">
+    <display-name>TV MAR (720p)</display-name>
+    <icon src="https://i.imgur.com/VXvbNjT.png" />
+  </channel>
   <channel id="Unitel.pe@SD">
     <display-name>Unitel (Peru) (1080p)</display-name>
     <display-name>PE - Unitel</display-name>
@@ -569,11 +573,6 @@
     <display-name>USMPTV (720p)</display-name>
     <icon src="https://i.imgur.com/9cmIv3q.png" />
   </channel>
-  <channel id="LatinaClasicos.pe@SD">
-    <display-name>Latina Clasicos (1080p)</display-name>
-    <display-name>Latina Perú</display-name>
-    <icon src="https://i.imgur.com/q0dAWyj.png" />
-  </channel>
   <channel id="Chikitoonz.pe@SD">
     <display-name>Chikitoonz (1080p)</display-name>
     <icon src="https://chikitoonz.com/site/wp-content/uploads/2024/08/logochikitoonz2.png" />
@@ -594,15 +593,15 @@
     <display-name>Canal IPe (720p)</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Logo_Canal_IPe_2024.png/960px-Logo_Canal_IPe_2024.png" />
   </channel>
-  <programme start="20261218063000 +0000" stop="20261218071000 +0000" channel="AmericaTelevision.pe@SD">
-    <title>Destilando amor</title>
-  </programme>
-  <programme start="20261218071000 +0000" stop="20261218073000 +0000" channel="AmericaTelevision.pe@SD">
-    <title>América espectáculos</title>
-  </programme>
-  <programme start="20261218073000 +0000" stop="20261218083000 +0000" channel="AmericaTelevision.pe@SD">
-    <title>+ Espectáculos</title>
-  </programme>
+  <channel id="premiumtv.international.latina_peru">
+    <display-name>Latina Perú</display-name>
+    <display-name>Latina Perú (Backup 1)</display-name>
+    <icon src="https://graph.facebook.com/Latina.pe/picture?width=200&amp;height=200" />
+  </channel>
+  <channel id="LatinaClasicos.pe@SD">
+    <display-name>Latina Clasicos (1080p)</display-name>
+    <icon src="https://i.imgur.com/q0dAWyj.png" />
+  </channel>
   <programme start="20261218083000 +0000" stop="20261218100000 +0000" channel="AmericaTelevision.pe@SD">
     <title>Mande quien mande</title>
   </programme>
@@ -753,14 +752,8 @@
   <programme start="20261220120000 +0000" stop="20261220133000 +0000" channel="AmericaTelevision.pe@SD">
     <title>América noticias: Edición dominical</title>
   </programme>
-  <programme start="20261218063000 +0000" stop="20261218073000 +0000" channel="Latina.pe@SD">
-    <title>Gênesis</title>
-  </programme>
-  <programme start="20261218073000 +0000" stop="20261218080000 +0000" channel="Latina.pe@SD">
-    <title>Mi vida eres tú</title>
-  </programme>
-  <programme start="20261218080000 +0000" stop="20261218083000 +0000" channel="Latina.pe@SD">
-    <title>Los trapos sucios se lavan en casa</title>
+  <programme start="20261220133000 +0000" stop="20261220160000 +0000" channel="AmericaTelevision.pe@SD">
+    <title>Domingo al día</title>
   </programme>
   <programme start="20261218083000 +0000" stop="20261218093000 +0000" channel="Latina.pe@SD">
     <title>Buenas nuevas, malas nuevas</title>
@@ -873,6 +866,9 @@
   <programme start="20261220110000 +0000" stop="20261220133000 +0000" channel="Latina.pe@SD">
     <title>Latina noticias - Fin de semana</title>
   </programme>
+  <programme start="20261220133000 +0000" stop="20261220170000 +0000" channel="Latina.pe@SD">
+    <title>Latina noticias - Reporte semanal</title>
+  </programme>
   <programme start="20261218053000 +0000" stop="20261218100000 +0000" channel="PanamericanaTV.pe@SD">
     <title>Geoherbal</title>
   </programme>
@@ -981,14 +977,11 @@
   <programme start="20261220103000 +0000" stop="20261220130000 +0000" channel="PanamericanaTV.pe@SD">
     <title>Encantos del Perú</title>
   </programme>
-  <programme start="20261218060000 +0000" stop="20261218070000 +0000" channel="TVPeru.pe@SD">
-    <title>TVPerú Norte - Noticiero regional</title>
+  <programme start="20261220130000 +0000" stop="20261220145500 +0000" channel="PanamericanaTV.pe@SD">
+    <title>El dominical de Panamericana</title>
   </programme>
-  <programme start="20261218070000 +0000" stop="20261218080000 +0000" channel="TVPeru.pe@SD">
-    <title>TVPerú Sur - Noticiero regional</title>
-  </programme>
-  <programme start="20261218080000 +0000" stop="20261218090000 +0000" channel="TVPeru.pe@SD">
-    <title>TVPerú Oriente - Noticiero regional</title>
+  <programme start="20261220145500 +0000" stop="20261220151500 +0000" channel="PanamericanaTV.pe@SD">
+    <title>Doctores al mando</title>
   </programme>
   <programme start="20261218090000 +0000" stop="20261218100000 +0000" channel="TVPeru.pe@SD">
     <title>TVPerú centro - Noticiero regional</title>
@@ -1128,8 +1121,14 @@
   <programme start="20261220120000 +0000" stop="20261220140000 +0000" channel="TVPeru.pe@SD">
     <title>Primera hora</title>
   </programme>
-  <programme start="20261218060000 +0000" stop="20261218090000 +0000" channel="ATV.pe@SD">
-    <title>Los hombres de Paco</title>
+  <programme start="20261220140000 +0000" stop="20261220143000 +0000" channel="TVPeru.pe@SD">
+    <title>Mercado peruano</title>
+  </programme>
+  <programme start="20261220143000 +0000" stop="20261220150000 +0000" channel="TVPeru.pe@SD">
+    <title>La hora TAL</title>
+  </programme>
+  <programme start="20261220150000 +0000" stop="20261220160000 +0000" channel="TVPeru.pe@SD">
+    <title>A cuatro tiempos</title>
   </programme>
   <programme start="20261218090000 +0000" stop="20261218093000 +0000" channel="ATV.pe@SD">
     <title>Geoherbal</title>
@@ -1317,20 +1316,17 @@
   <programme start="20261220113000 +0000" stop="20261220133000 +0000" channel="ATV.pe@SD">
     <title>Canto andino</title>
   </programme>
-  <programme start="20261218063000 +0000" stop="20261218070000 +0000" channel="ATVSur.pe@SD">
-    <title>Geoherbal</title>
+  <programme start="20261220133000 +0000" stop="20261220135500 +0000" channel="ATV.pe@SD">
+    <title>Pierre Nodoyuna y Patán</title>
   </programme>
-  <programme start="20261218070000 +0000" stop="20261218073000 +0000" channel="ATVSur.pe@SD">
-    <title>Geoherbal</title>
+  <programme start="20261220135500 +0000" stop="20261220142000 +0000" channel="ATV.pe@SD">
+    <title>Popeye</title>
   </programme>
-  <programme start="20261218073000 +0000" stop="20261218080000 +0000" channel="ATVSur.pe@SD">
-    <title>Geoherbal</title>
+  <programme start="20261220142000 +0000" stop="20261220144500 +0000" channel="ATV.pe@SD">
+    <title>Warner Cartoons</title>
   </programme>
-  <programme start="20261218080000 +0000" stop="20261218083000 +0000" channel="ATVSur.pe@SD">
-    <title>Geoherbal</title>
-  </programme>
-  <programme start="20261218083000 +0000" stop="20261218090000 +0000" channel="ATVSur.pe@SD">
-    <title>Geoherbal</title>
+  <programme start="20261220144500 +0000" stop="20261220151000 +0000" channel="ATV.pe@SD">
+    <title>Looney Tunes</title>
   </programme>
   <programme start="20261218090000 +0000" stop="20261218093000 +0000" channel="ATVSur.pe@SD">
     <title>Geoherbal</title>
@@ -1482,29 +1478,11 @@
   <programme start="20261220110000 +0000" stop="20261220130000 +0000" channel="ATVSur.pe@SD">
     <title>Desafío India</title>
   </programme>
-  <programme start="20261218060000 +0000" stop="20261218070000 +0000" channel="ForoTV.pe@SD">
-    <title>Live: En el centro</title>
-    <desc>Las noticias clave de México y el mundo: el centro de la información.</desc>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261220130000 +0000" stop="20261220140000 +0000" channel="ATVSur.pe@SD">
+    <title>Tropimix</title>
   </programme>
-  <programme start="20261218070000 +0000" stop="20261218080000 +0000" channel="ForoTV.pe@SD">
-    <title>Live: Las noticias</title>
-    <desc>Programa informativo donde se presentan los sucesos más importantes y recientes de las noticias mexicanas e internacionales.</desc>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261218080000 +0000" stop="20261218090000 +0000" channel="ForoTV.pe@SD">
-    <title>Live: Las noticias</title>
-    <desc>Programa informativo donde se presentan los sucesos más importantes y recientes de las noticias mexicanas e internacionales.</desc>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261220140000 +0000" stop="20261220170000 +0000" channel="ATVSur.pe@SD">
+    <title>3, 2, 1, ¡Vamos!</title>
   </programme>
   <programme start="20261218090000 +0000" stop="20261218100000 +0000" channel="ForoTV.pe@SD">
     <title>Live: Las noticias</title>
@@ -2025,6 +2003,22 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
+  <programme start="20261220130000 +0000" stop="20261220133000 +0000" channel="ForoTV.pe@SD">
+    <title>CV directo</title>
+    <desc>Venta de productos de todo tipo.</desc>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220133000 +0000" stop="20261221000000 +0000" channel="ForoTV.pe@SD">
+    <title>CV directo</title>
+    <desc>Venta de productos de todo tipo.</desc>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
   <programme start="20261218044500 +0000" stop="20261218100000 +0000" channel="Unitel.pe@SD">
     <title>Pare de sufrir</title>
   </programme>
@@ -2118,27 +2112,15 @@
   <programme start="20261220113000 +0000" stop="20261220140000 +0000" channel="Unitel.pe@SD">
     <title>Looney Tunes</title>
   </programme>
+  <programme start="20261220140000 +0000" stop="20261220163000 +0000" channel="Unitel.pe@SD">
+    <title>Tom y Jerry</title>
+  </programme>
   <programme start="20261218013000 +0000" stop="20261219000000 +0000" channel="PBO.pe@SD">
     <title>Sumigaw Ka Hanggang Gusto Mo</title>
     <date>20261218</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
-  </programme>
-  <programme start="20261218063000 +0000" stop="20261218070000 +0000" channel="LaTele.pe@SD">
-    <title>Geoherbal</title>
-  </programme>
-  <programme start="20261218070000 +0000" stop="20261218073000 +0000" channel="LaTele.pe@SD">
-    <title>Geoherbal</title>
-  </programme>
-  <programme start="20261218073000 +0000" stop="20261218080000 +0000" channel="LaTele.pe@SD">
-    <title>Geoherbal</title>
-  </programme>
-  <programme start="20261218080000 +0000" stop="20261218083000 +0000" channel="LaTele.pe@SD">
-    <title>Geoherbal</title>
-  </programme>
-  <programme start="20261218083000 +0000" stop="20261218090000 +0000" channel="LaTele.pe@SD">
-    <title>Geoherbal</title>
   </programme>
   <programme start="20261218090000 +0000" stop="20261218093000 +0000" channel="LaTele.pe@SD">
     <title>Geoherbal</title>
@@ -2343,5 +2325,11 @@
   </programme>
   <programme start="20261220123000 +0000" stop="20261220130000 +0000" channel="LaTele.pe@SD">
     <title>Geoherbal</title>
+  </programme>
+  <programme start="20261220130000 +0000" stop="20261220133000 +0000" channel="LaTele.pe@SD">
+    <title>Magna Aura</title>
+  </programme>
+  <programme start="20261220133000 +0000" stop="20261220160000 +0000" channel="LaTele.pe@SD">
+    <title>Doctora Juguetes</title>
   </programme>
 </tv>

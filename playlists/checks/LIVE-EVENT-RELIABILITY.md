@@ -1,23 +1,21 @@
 # Live-event reliability audit
 
-- **Scrape snapshot:** 2026-12-18T11:59:20Z
-- **Scrape run:** `20261218T115011Z-3028` — health check completed
+- **Scrape snapshot:** 2026-12-18T15:06:05Z
+- **Scrape run:** `20261218T145601Z-3186` — health check completed
 - **Exact-URL evidence:** available
 - **Policy:** 3 confirmed, distinct feeds per fixture (two primaries + one dedicated backup), across at least 2 origin families
-- **Fixtures meeting policy:** 0/2
-- **Fixtures with a redundancy deficit:** 2
+- **Fixtures meeting policy:** 0/1
+- **Fixtures with a redundancy deficit:** 1
 
 > Duplicate URLs count once. Provider labels, origin families, and ingest source files are reported separately; a mirror of the same feed is never padded into another backup.
 
 | Fixture | Confirmed feeds | Primaries | Dedicated backup | Origins | Providers | Ingest sources | Result |
 |---|---:|---|---|---:|---|---|---|
-| Australia vs. New Zealand (Cricket) | 1/1 | 1/2 | 0/1 | 1 | FAWA | doms9 | **DEFICIT** |
-| South Africa vs. England (Cricket) | 1/1 | 1/2 | 0/1 | 1 | FAWA | doms9 | **DEFICIT** |
+| Hungary W vs. Germany W (Handball EHF Euro Women) | 1/1 | 1/2 | 0/1 | 1 | FAWA | doms9 | **DEFICIT** |
 
 ## Deficits
 
-- **Australia vs. New Zealand** — needs 1 more confirmed primary feed(s); needs 1 more confirmed dedicated backup feed(s); needs 1 more independent origin family/families.
-- **South Africa vs. England** — needs 1 more confirmed primary feed(s); needs 1 more confirmed dedicated backup feed(s); needs 1 more independent origin family/families.
+- **Hungary W vs. Germany W** — needs 1 more confirmed primary feed(s); needs 1 more confirmed dedicated backup feed(s); needs 1 more independent origin family/families.
 
 ## Interpretation
 
