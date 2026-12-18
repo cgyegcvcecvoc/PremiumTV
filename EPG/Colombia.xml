@@ -76,10 +76,6 @@
     <display-name>Canal Calima TV (720p)</display-name>
     <icon src="https://i.imgur.com/6YxtyUR.jpeg" />
   </channel>
-  <channel id="CanalCHD.co@SD">
-    <display-name>Canal CHD</display-name>
-    <icon src="https://i.imgur.com/cNv1MPs.jpeg" />
-  </channel>
   <channel id="CanalDos.co@SD">
     <display-name>Canal Dos (720p)</display-name>
     <icon src="https://i.imgur.com/BYsyNHZ.jpg" />
@@ -134,10 +130,6 @@
   <channel id="HuilaTV.co@SD">
     <display-name>Huila TV (1080p)</display-name>
     <icon src="https://i.imgur.com/hFlGHNZ.png" />
-  </channel>
-  <channel id="SoonaTV.co@SD">
-    <display-name>Soona TV</display-name>
-    <icon src="https://i.imgur.com/Pk8zzTL.jpeg" />
   </channel>
   <channel id="TDIColombia.co@SD">
     <display-name>TDI Colombia (1080p)</display-name>
@@ -264,6 +256,8 @@
   </channel>
   <channel id="SuramTV.co@SD">
     <display-name>Suram TV (1080p)</display-name>
+    <display-name>Suram TV (Backup 1)</display-name>
+    <icon src="https://i.imgur.com/2N9LCES.png" />
   </channel>
   <channel id="TeleSanJacinto.co@SD">
     <display-name>Tele San Jacinto (720p)</display-name>
@@ -452,6 +446,10 @@
     <display-name>StreamForce 360 (1080p)</display-name>
     <icon src="https://streamforce360.com/wp-content/uploads/2026/06/logo-streamforce-30-20026-e1782248482848.png" />
   </channel>
+  <channel id="TeveColombia.co@SD">
+    <display-name>TeveColombia (720p) [Not 24/7]</display-name>
+    <icon src="https://i.imgur.com/vPwiJTw.png" />
+  </channel>
   <channel id="TVGolfoUraba.co@SD">
     <display-name>TV Golfo Uraba</display-name>
     <icon src="https://i.imgur.com/Nd5axnS.png" />
@@ -531,21 +529,6 @@
     <display-name>Canal Congreso (Backup 1)</display-name>
     <icon src="https://i.imgur.com/erJDwtY.jpeg" />
   </channel>
-  <programme start="20261217190000 +0000" stop="20261217203000 +0000" channel="WinSports.co@SD">
-    <title>Medio tiempo</title>
-  </programme>
-  <programme start="20261217203000 +0000" stop="20261217210000 +0000" channel="WinSports.co@SD">
-    <title>Fútbol: Previa</title>
-  </programme>
-  <programme start="20261217210000 +0000" stop="20261217230000 +0000" channel="WinSports.co@SD">
-    <title>U.D. Leiria vs. Porto</title>
-  </programme>
-  <programme start="20261217230000 +0000" stop="20261218033000 +0000" channel="WinSports.co@SD">
-    <title>Saque largo</title>
-  </programme>
-  <programme start="20261218033000 +0000" stop="20261218053000 +0000" channel="WinSports.co@SD">
-    <title>El Chiringuito de Jugones</title>
-  </programme>
   <programme start="20261218053000 +0000" stop="20261218073000 +0000" channel="WinSports.co@SD">
     <title>Benfica vs. CD Tondela</title>
   </programme>
@@ -570,85 +553,53 @@
   <programme start="20261218190000 +0000" stop="20261218210000 +0000" channel="WinSports.co@SD">
     <title>Medio tiempo</title>
   </programme>
-  <programme start="20261218000000 +0000" stop="20261218003000 +0000" channel="HogarTV.co@SD">
-    <title>Los Pasteles de OSS</title>
-    <desc>Un paseo por el mundo mágico, con las mejores recetas y secretos de pastelería, junto al reconocido Osiris Barbosa.</desc>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261218210000 +0000" stop="20261219040000 +0000" channel="WinSports.co@SD">
+    <title>Saque largo</title>
   </programme>
-  <programme start="20261218003000 +0000" stop="20261218013000 +0000" channel="HogarTV.co@SD">
-    <title>Documentos TV</title>
-    <desc>Un programa que trata sobre temas de actualidad y los procesos sociales e históricos en profundidad. Un espacio privilegiado para los documentales que no cambiaron después del cambio de periodismo.</desc>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261219040000 +0000" stop="20261219060000 +0000" channel="WinSports.co@SD">
+    <title>Saque largo</title>
   </programme>
-  <programme start="20261218013000 +0000" stop="20261218020000 +0000" channel="HogarTV.co@SD">
-    <title>Hasta el último detalle</title>
-    <desc>Herramientas útiles para tener en cuenta hasta el último detalle del hogar.</desc>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261219060000 +0000" stop="20261219080000 +0000" channel="WinSports.co@SD">
+    <title>Stade Bordelais vs. FC Lorient</title>
   </programme>
-  <programme start="20261218020000 +0000" stop="20261218023000 +0000" channel="HogarTV.co@SD">
-    <title>Flea Market Flip</title>
-    <desc>Los gemelos idénticos Kathleen y Casey se enfrentan a los cuñados Alec y Ante en una renovación de una mesa de tocador y unas lámparas industriales.</desc>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261219080000 +0000" stop="20261219100000 +0000" channel="WinSports.co@SD">
+    <title>OGC Nice vs. Toulouse FC</title>
   </programme>
-  <programme start="20261218023000 +0000" stop="20261218030000 +0000" channel="HogarTV.co@SD">
-    <title>Arte en Casa</title>
-    <desc>Programa en donde se realizan manualidades y se diseñan cosas para el hogar de modo fácil y entretenido.</desc>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261219100000 +0000" stop="20261219110000 +0000" channel="WinSports.co@SD">
+    <title>De colección</title>
   </programme>
-  <programme start="20261218030000 +0000" stop="20261218033000 +0000" channel="HogarTV.co@SD">
-    <title>Cocina Internacional</title>
-    <desc>Programa que reúne las más deliciosas recetas de la cocina internacional.</desc>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261219110000 +0000" stop="20261219130000 +0000" channel="WinSports.co@SD">
+    <title>Stade Bordelais vs. FC Lorient</title>
   </programme>
-  <programme start="20261218033000 +0000" stop="20261218040000 +0000" channel="HogarTV.co@SD">
-    <title>Salud y Belleza</title>
-    <desc>Todos los consejos y herramientas para cuidar la salud y la belleza.</desc>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261219130000 +0000" stop="20261219140000 +0000" channel="WinSports.co@SD">
+    <title>WIN Noticias</title>
   </programme>
-  <programme start="20261218040000 +0000" stop="20261218043000 +0000" channel="HogarTV.co@SD">
-    <title>Los caza minihogares</title>
-    <desc>Una pareja de Vancouver quieren encontrar una casa pequeña con espacio para actividades de su perro y con dos habitaciones separadas para dormir.</desc>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261219140000 +0000" stop="20261219180000 +0000" channel="WinSports.co@SD">
+    <title>Despierta Win</title>
   </programme>
-  <programme start="20261218043000 +0000" stop="20261218050000 +0000" channel="HogarTV.co@SD">
-    <title>Los caza minihogares</title>
-    <desc>Con la esperanza de obtener libertad financiera, dos amantes de los animales quieren encontrar algo con dos áreas separadas para dormir, y espacio para su colección de animales.</desc>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261219180000 +0000" stop="20261219200000 +0000" channel="WinSports.co@SD">
+    <title>WIN Noticias</title>
   </programme>
-  <programme start="20261218050000 +0000" stop="20261218053000 +0000" channel="HogarTV.co@SD">
-    <title>Arte en Casa</title>
-    <desc>Programa en donde se realizan manualidades y se diseñan cosas para el hogar de modo fácil y entretenido.</desc>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261219200000 +0000" stop="20261219230000 +0000" channel="WinSports.co@SD">
+    <title>Fútbol: Previa</title>
+  </programme>
+  <programme start="20261219230000 +0000" stop="20261220040000 +0000" channel="WinSports.co@SD">
+    <title>América de Cali vs. Once Caldas</title>
+  </programme>
+  <programme start="20261220040000 +0000" stop="20261220063000 +0000" channel="WinSports.co@SD">
+    <title>Once Caldas vs. América de Cali</title>
+  </programme>
+  <programme start="20261220063000 +0000" stop="20261220083000 +0000" channel="WinSports.co@SD">
+    <title>Lannion vs. Le Mans FC</title>
+  </programme>
+  <programme start="20261220083000 +0000" stop="20261220093000 +0000" channel="WinSports.co@SD">
+    <title>WIN Noticias</title>
+  </programme>
+  <programme start="20261220093000 +0000" stop="20261220113000 +0000" channel="WinSports.co@SD">
+    <title>St Pierre Milizac vs. Paris Saint-Germain</title>
+  </programme>
+  <programme start="20261220113000 +0000" stop="20261220133000 +0000" channel="WinSports.co@SD">
+    <title>OGC Nice vs. Toulouse FC</title>
   </programme>
   <programme start="20261218053000 +0000" stop="20261218060000 +0000" channel="HogarTV.co@SD">
     <title>Arte en Casa</title>
@@ -1274,115 +1225,141 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261217192500 +0000" stop="20261217202000 +0000" channel="Telemundo.co">
-    <title>La Doña</title>
-    <sub-title>En el infierno</sub-title>
-    <desc>Altagracia se identifica ante Céspedes y lo tortura hasta que confiesa sus crímenes. Mónica es desalojada de la constructora a la fuerza. Saúl conoce el lazo entre Rafael, Preciado y Céspedes.</desc>
-    <episode-num system="onscreen">E42</episode-num>
-    <date>2017</date>
-    <rating system="MJColombia">
-      <value>+14</value>
-    </rating>
+  <programme start="20261220020000 +0000" stop="20261220023000 +0000" channel="HogarTV.co@SD">
+    <title>Jardines y Estilos</title>
+    <desc>Programa dedicado a la jardinería y al diseño de espacios verdes y parques con estilo.</desc>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261217202000 +0000" stop="20261217211500 +0000" channel="Telemundo.co">
-    <title>Victoria</title>
-    <sub-title>Malos entendidos</sub-title>
-    <desc>Camila le aconseja a Victoria que debería usar ropa interior sexy para seducir a Jerónimo. A Paula le cuesta cada vez más adaptarse a su nueva vida.</desc>
-    <episode-num system="onscreen">E45</episode-num>
-    <date>2008</date>
-    <rating system="MJColombia">
-      <value>+14</value>
-    </rating>
+  <programme start="20261220023000 +0000" stop="20261220030000 +0000" channel="HogarTV.co@SD">
+    <title>Arte en Casa</title>
+    <desc>Programa en donde se realizan manualidades y se diseñan cosas para el hogar de modo fácil y entretenido.</desc>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261217211500 +0000" stop="20261217221000 +0000" channel="Telemundo.co">
-    <title>Victoria</title>
-    <sub-title>Encuentros inesperados</sub-title>
-    <desc>Victoria y Jerónimo van a la fiesta en la casa de Valeria y se llevan una sorpresa inesperada. Enrique y Tatiana se distancian cada vez más, por lo que Enrique decide pedirle consejos a Gerardo.</desc>
-    <episode-num system="onscreen">E46</episode-num>
-    <date>2008</date>
-    <rating system="MJColombia">
-      <value>+14</value>
-    </rating>
+  <programme start="20261220030000 +0000" stop="20261220033000 +0000" channel="HogarTV.co@SD">
+    <title>Salud y Belleza</title>
+    <desc>Todos los consejos y herramientas para cuidar la salud y la belleza.</desc>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261217221000 +0000" stop="20261217230500 +0000" channel="Telemundo.co">
-    <title>Caso cerrado</title>
-    <sub-title>El narcicista; Un instruso no deseado</sub-title>
-    <desc>El esposo de Jenny se ha convertido en un narcisista que solo aprecia su propia belleza. Por proteger la calidad de sus plantas de marihuana, elimina una gran cantidad de abejas del vecino.</desc>
-    <episode-num system="onscreen">E360</episode-num>
-    <date>2026</date>
-    <rating system="MJColombia">
-      <value>+14</value>
-    </rating>
+  <programme start="20261220033000 +0000" stop="20261220040000 +0000" channel="HogarTV.co@SD">
+    <title>La Cocina de OSS</title>
+    <desc>Osiris Barbosa trae las mejores y más deliciosas recetas de pastelería y enseña a decorar grandes tortas.</desc>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261217230500 +0000" stop="20261218000000 +0000" channel="Telemundo.co">
-    <title>Caso cerrado</title>
-    <sub-title>Gordito lento; Menuda broma</sub-title>
-    <desc>La obesidad ayuda a José a luchar contra la eyaculación precoz, pero afecta su salud. Una madre pierde la custodia de sus hijos, porque su esposo hace peligrosos videos de bromas con ellos.</desc>
-    <episode-num system="onscreen">E361</episode-num>
-    <date>2024</date>
-    <rating system="MJColombia">
-      <value>+14</value>
-    </rating>
+  <programme start="20261220040000 +0000" stop="20261220050000 +0000" channel="HogarTV.co@SD">
+    <title>Jardines y Estilos</title>
+    <desc>Programa dedicado a la jardinería y al diseño de espacios verdes y parques con estilo.</desc>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261218000000 +0000" stop="20261218005500 +0000" channel="Telemundo.co">
-    <title>El Conde: Amor y honor</title>
-    <sub-title>La familia perfecta</sub-title>
-    <desc>Mariana posa con su esposo y sus hijos para la foto oficial del gobernador que se publicará en los periódicos. Alejandro honra su promesa, pero duda en aceptar la generosidad de don Amador.</desc>
-    <episode-num system="onscreen">E15</episode-num>
-    <date>2024</date>
-    <rating system="MJColombia">
-      <value>+14</value>
-    </rating>
+  <programme start="20261220050000 +0000" stop="20261220053000 +0000" channel="HogarTV.co@SD">
+    <title>Salud y Belleza</title>
+    <desc>Todos los consejos y herramientas para cuidar la salud y la belleza.</desc>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261218005500 +0000" stop="20261218015000 +0000" channel="Telemundo.co">
-    <title>El Conde: Amor y honor</title>
-    <sub-title>El regreso a San Jacinto</sub-title>
-    <desc>Vestido como sacerdote, Alejandro se reencuentra con el pasado y se entera de cuánto cambiaron las cosas en su ausencia. Un diamante siembra discordia, alguien se mancha las manos de sangre.</desc>
-    <episode-num system="onscreen">E16</episode-num>
-    <date>2024</date>
-    <rating system="MJColombia">
-      <value>+14</value>
-    </rating>
+  <programme start="20261220053000 +0000" stop="20261220060000 +0000" channel="HogarTV.co@SD">
+    <title>Arte en Casa</title>
+    <desc>Programa en donde se realizan manualidades y se diseñan cosas para el hogar de modo fácil y entretenido.</desc>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261218015000 +0000" stop="20261218024500 +0000" channel="Telemundo.co">
-    <title>Caso cerrado</title>
-    <sub-title>Espada por escudo; Enamorado de la milf</sub-title>
-    <desc>Una de las socias quiere declarar el negocio en bancarrota debido a sus gastos personales. Lili desea terminar su romance con un amigo de su hijo, porque el joven se ha obsesionado con ella.</desc>
-    <episode-num system="onscreen">E362</episode-num>
-    <date>2025</date>
-    <rating system="MJColombia">
-      <value>+14</value>
-    </rating>
+  <programme start="20261220060000 +0000" stop="20261220063000 +0000" channel="HogarTV.co@SD">
+    <title>Armonizando Tu Vida</title>
+    <desc>Simón Heyllerk muestra y enseña diferentes técnicas para armonizar el hogar y tu vida. Conocimientos de Feng Shui y espiritualidad aplicada a la vida.</desc>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261218024500 +0000" stop="20261218034000 +0000" channel="Telemundo.co">
-    <title>Caso cerrado</title>
-    <sub-title>El amante bandido; Muñeca menor de edad</sub-title>
-    <desc>Adrián demanda al amante de su esposa por haber destruido deliberadamente su matrimonio. Juan está obsesionado con una muñeca inflable con apariencia de niña, su esposa está asustada.</desc>
-    <episode-num system="onscreen">E363</episode-num>
-    <date>2026</date>
-    <rating system="MJColombia">
-      <value>+14</value>
-    </rating>
+  <programme start="20261220063000 +0000" stop="20261220073000 +0000" channel="HogarTV.co@SD">
+    <title>Salud y Belleza</title>
+    <desc>Todos los consejos y herramientas para cuidar la salud y la belleza.</desc>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261218034000 +0000" stop="20261218043500 +0000" channel="Telemundo.co">
-    <title>Caso cerrado</title>
-    <sub-title>Mi mujer me embarazó; La chef</sub-title>
-    <desc>Brendan quiere abortar, pues el feto afecta su proceso de transformación, pero su pareja no está de acuerdo. Por enfermedad, convierte a su hija en su cuidadora, una responsabilidad de adultos.</desc>
-    <episode-num system="onscreen">E364</episode-num>
-    <date>2026</date>
-    <rating system="MJColombia">
-      <value>+14</value>
-    </rating>
+  <programme start="20261220073000 +0000" stop="20261220080000 +0000" channel="HogarTV.co@SD">
+    <title>Lunada</title>
+    <desc>Se explican de modo didáctico, las más ricas y nutritivas recetas de comida natural, vegetariana, saludable y fresca.</desc>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261218043500 +0000" stop="20261218053000 +0000" channel="Telemundo.co">
-    <title>Enemigo íntimo</title>
-    <sub-title>Inyección mortal</sub-title>
-    <desc>El Cóndor y Pelos emboscan a Ferrer sorprendiéndolo en el baño de la prisión. El Habanero no tarda en llegar y el forcejeo entre el policía entrenado para pelear y los reos se hace infinito.</desc>
-    <episode-num system="onscreen">E51</episode-num>
-    <date>2020</date>
-    <rating system="MJColombia">
-      <value>+14</value>
-    </rating>
+  <programme start="20261220080000 +0000" stop="20261220083000 +0000" channel="HogarTV.co@SD">
+    <title>Los Pasteles de OSS</title>
+    <desc>Un paseo por el mundo mágico, con las mejores recetas y secretos de pastelería, junto al reconocido Osiris Barbosa.</desc>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220083000 +0000" stop="20261220090000 +0000" channel="HogarTV.co@SD">
+    <title>Hasta el último detalle</title>
+    <desc>Herramientas útiles para tener en cuenta hasta el último detalle del hogar.</desc>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220090000 +0000" stop="20261220100000 +0000" channel="HogarTV.co@SD">
+    <title>Cocina Internacional</title>
+    <desc>Programa que reúne las más deliciosas recetas de la cocina internacional.</desc>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220100000 +0000" stop="20261220103000 +0000" channel="HogarTV.co@SD">
+    <title>Jardines y Estilos</title>
+    <desc>Programa dedicado a la jardinería y al diseño de espacios verdes y parques con estilo.</desc>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220103000 +0000" stop="20261220110000 +0000" channel="HogarTV.co@SD">
+    <title>Arte en Casa</title>
+    <desc>Programa en donde se realizan manualidades y se diseñan cosas para el hogar de modo fácil y entretenido.</desc>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220110000 +0000" stop="20261220113000 +0000" channel="HogarTV.co@SD">
+    <title>Salud y Belleza</title>
+    <desc>Todos los consejos y herramientas para cuidar la salud y la belleza.</desc>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220113000 +0000" stop="20261220120000 +0000" channel="HogarTV.co@SD">
+    <title>La Cocina de OSS</title>
+    <desc>Osiris Barbosa trae las mejores y más deliciosas recetas de pastelería y enseña a decorar grandes tortas.</desc>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
   <programme start="20261218053000 +0000" stop="20261218062500 +0000" channel="Telemundo.co">
     <title>Enemigo íntimo</title>
@@ -1837,47 +1814,150 @@
       <value>+14</value>
     </rating>
   </programme>
-  <programme start="20261217193400 +0000" stop="20261217200000 +0000" channel="Canal1.co@SD">
-    <title>Tú tienes la sazón</title>
+  <programme start="20261220001000 +0000" stop="20261220010500 +0000" channel="Telemundo.co">
+    <title>Caso cerrado</title>
+    <sub-title>Menor mentirosa; Adictos al dolor</sub-title>
+    <desc>Luis responsabiliza a Ricardo del suicidio de su hija, lo acusa de prostituirla en Las Vegas. Marta va a prisión por drogas y sus hijos se quedan con su hermana, quien no le permite verlos.</desc>
+    <episode-num system="onscreen">E354</episode-num>
+    <date>2026</date>
+    <rating system="MJColombia">
+      <value>+14</value>
+    </rating>
   </programme>
-  <programme start="20261217200000 +0000" stop="20261217200400 +0000" channel="Canal1.co@SD">
-    <title>Noticentro 1 - En punto</title>
+  <programme start="20261220010500 +0000" stop="20261220020500 +0000" channel="Telemundo.co">
+    <title>Caso cerrado</title>
+    <sub-title>Sospecha infundada; Gambling</sub-title>
+    <desc>Katiuska exige que su madrastra pague sus deudas médicas, por su culpa ella perdió su embarazo. María Alejandra acusa a su esposo de usarla como moneda de cambio en una deuda, la violaron.</desc>
+    <episode-num system="onscreen">E355</episode-num>
+    <date>2026</date>
+    <rating system="MJColombia">
+      <value>+14</value>
+    </rating>
   </programme>
-  <programme start="20261217200400 +0000" stop="20261217210100 +0000" channel="Canal1.co@SD">
-    <title>Lo sé todo</title>
+  <programme start="20261220020500 +0000" stop="20261220030000 +0000" channel="Telemundo.co">
+    <title>Caso cerrado</title>
+    <sub-title>El narcicista; Un instruso no deseado</sub-title>
+    <desc>El esposo de Jenny se ha convertido en un narcisista que solo aprecia su propia belleza. Por proteger la calidad de sus plantas de marihuana, elimina una gran cantidad de abejas del vecino.</desc>
+    <episode-num system="onscreen">E360</episode-num>
+    <date>2026</date>
+    <rating system="MJColombia">
+      <value>+14</value>
+    </rating>
   </programme>
-  <programme start="20261217210100 +0000" stop="20261217210500 +0000" channel="Canal1.co@SD">
-    <title>Noticentro 1 - En punto</title>
+  <programme start="20261220030000 +0000" stop="20261220035000 +0000" channel="Telemundo.co">
+    <title>Dateline en español</title>
+    <sub-title>El millonario fugitivo</sub-title>
+    <desc>El pionero de los antivirus informáticos, John McAfee, quien sigue siendo una persona de interés en la investigación de un asesinato, habla sobre su nuevo negocio y por qué decidió dejar de huir de las autoridades.</desc>
+    <episode-num system="onscreen">E36</episode-num>
+    <date>2026</date>
+    <rating system="MJColombia">
+      <value>+18</value>
+    </rating>
   </programme>
-  <programme start="20261217210500 +0000" stop="20261217220000 +0000" channel="Canal1.co@SD">
-    <title>Trending</title>
+  <programme start="20261220035000 +0000" stop="20261220044000 +0000" channel="Telemundo.co">
+    <title>Dateline en español</title>
+    <sub-title>Misterio de South Beach</sub-title>
+    <desc>Una joven aparece muerta en Miami cuatro días después de su boda.</desc>
+    <episode-num system="onscreen">E41</episode-num>
+    <date>2026</date>
+    <rating system="MJColombia">
+      <value>+18</value>
+    </rating>
   </programme>
-  <programme start="20261217220000 +0000" stop="20261217220400 +0000" channel="Canal1.co@SD">
-    <title>Noticentro 1 - En punto</title>
+  <programme start="20261220044000 +0000" stop="20261220053000 +0000" channel="Telemundo.co">
+    <title>Dateline en español</title>
+    <sub-title>Asuntos de familia</sub-title>
+    <desc>El asesinato de un adinerado heredero hotelero desata una enemistad entre su esposa y su hijastra.</desc>
+    <episode-num system="onscreen">E43</episode-num>
+    <date>2026</date>
+    <rating system="MJColombia">
+      <value>+18</value>
+    </rating>
   </programme>
-  <programme start="20261217220400 +0000" stop="20261217230000 +0000" channel="Canal1.co@SD">
-    <title>Cuando los ángeles caen</title>
+  <programme start="20261220053000 +0000" stop="20261220062500 +0000" channel="Telemundo.co">
+    <title>Caso cerrado</title>
+    <sub-title>Pegado a su ex; Desaparecida por la herencia</sub-title>
+    <desc>Victoria exige que la mujer de su exesposo le pague lo que le prestó, ella alega que vive en su casa gratis. Gustavo pide el divorcio, su mujer lo acusa de matar a la hija por la herencia.</desc>
+    <episode-num system="onscreen">E345</episode-num>
+    <date>2026</date>
+    <rating system="MJColombia">
+      <value>+14</value>
+    </rating>
   </programme>
-  <programme start="20261217230000 +0000" stop="20261217230400 +0000" channel="Canal1.co@SD">
-    <title>Noticentro 1 - En punto</title>
+  <programme start="20261220062500 +0000" stop="20261220072000 +0000" channel="Telemundo.co">
+    <title>Caso cerrado</title>
+    <sub-title>Aspirando la regla; Una buena decisión</sub-title>
+    <desc>Teresa deja que Rubí le extraiga su menstruación con una aspiradora para acortar el ciclo, pero no imagina que esa sangre se vende por internet. Incumple un contrato por una buena causa.</desc>
+    <episode-num system="onscreen">E346</episode-num>
+    <date>2019</date>
+    <rating system="MJColombia">
+      <value>+14</value>
+    </rating>
   </programme>
-  <programme start="20261217230400 +0000" stop="20261218000000 +0000" channel="Canal1.co@SD">
-    <title>Cuando los ángeles caen</title>
+  <programme start="20261220072000 +0000" stop="20261220081500 +0000" channel="Telemundo.co">
+    <title>Caso cerrado</title>
+    <sub-title>Estafa en el crucero; Fanática de las cirugías</sub-title>
+    <desc>Su esposo estafa al usar un crucero como excusa para sacar dinero en tierra y en el mar. Graba sus cirugías y sube los videos a YouTube, así consigue anunciantes, aunque no necesita operarse.</desc>
+    <episode-num system="onscreen">E347</episode-num>
+    <date>2019</date>
+    <rating system="MJColombia">
+      <value>+14</value>
+    </rating>
   </programme>
-  <programme start="20261218000000 +0000" stop="20261218010000 +0000" channel="Canal1.co@SD">
-    <title>Sin carreta</title>
+  <programme start="20261220081500 +0000" stop="20261220091000 +0000" channel="Telemundo.co">
+    <title>12 corazones</title>
+    <sub-title>Especial hindú</sub-title>
+    <desc>Un programa de concurso picante, ligero y excitante el cual busca formar una o varias parejas entre los participantes que se gusten y se sientan atraídos.</desc>
+    <episode-num system="onscreen">E72</episode-num>
+    <date>2011</date>
+    <rating system="MJColombia">
+      <value>+14</value>
+    </rating>
   </programme>
-  <programme start="20261218010000 +0000" stop="20261218020000 +0000" channel="Canal1.co@SD">
-    <title>Noticentro 1 - Primera emisión</title>
+  <programme start="20261220091000 +0000" stop="20261220093500 +0000" channel="Telemundo.co">
+    <title>Decisiones</title>
+    <sub-title>Juego de ambición</sub-title>
+    <desc>Gustavo no aguanta más la presión de su padre para tener un hijo. Si no le da un nieto, no recibirá la herencia. Lorena sabe que él no puede tener hijos, así que está dispuesta a sacrificarse.</desc>
+    <date>2009</date>
+    <rating system="MJColombia">
+      <value>+14</value>
+    </rating>
   </programme>
-  <programme start="20261218020000 +0000" stop="20261218030000 +0000" channel="Canal1.co@SD">
-    <title>Noticentro 1 - Emisión Central</title>
+  <programme start="20261220093500 +0000" stop="20261220100500 +0000" channel="Telemundo.co">
+    <title>Decisiones</title>
+    <sub-title>La nueva familia Aríza</sub-title>
+    <desc>Buscan un reemplazo para Fabiola y las curvas de Carla convencen a Alfredo, al hijo de Don Demetrio, para que ayude en los quehaceres de la casa. Ella los deja boquiabiertos.</desc>
+    <date>2013</date>
+    <rating system="MJColombia">
+      <value>+14</value>
+    </rating>
   </programme>
-  <programme start="20261218030000 +0000" stop="20261218043000 +0000" channel="Canal1.co@SD">
-    <title>Noticentro 1 - Última emisión</title>
+  <programme start="20261220100500 +0000" stop="20261220103500 +0000" channel="Telemundo.co">
+    <title>Decisiones</title>
+    <sub-title>Atrapado</sub-title>
+    <desc>Marcela asciende en su carrera y anuncia que pronto decidirá quién será el nuevo jefe creativo. Arturo es el candidato ideal, pero tuvo un romance con ella hace tres años y es un hombre casado.</desc>
+    <date>2009</date>
+    <rating system="MJColombia">
+      <value>+14</value>
+    </rating>
   </programme>
-  <programme start="20261218043000 +0000" stop="20261218053000 +0000" channel="Canal1.co@SD">
-    <title>Revelando misterios</title>
+  <programme start="20261220103500 +0000" stop="20261220110000 +0000" channel="Telemundo.co">
+    <title>Decisiones</title>
+    <sub-title>A esto llamas amor</sub-title>
+    <desc>Cristina busca a Diego en la oficina y cuando entra al despacho se lleva una sorpresa muy desagradable. Las mujeres para él son su perdición y propone buscar ayuda profesional.</desc>
+    <date>2009</date>
+    <rating system="MJColombia">
+      <value>+14</value>
+    </rating>
+  </programme>
+  <programme start="20261220110000 +0000" stop="20261220120000 +0000" channel="Telemundo.co">
+    <title>100 días para enamorarnos</title>
+    <sub-title>Vientos huracanados</sub-title>
+    <desc>Constanza confiesa que Plutarco es el hombre de su vida y sus amigas se muerden los labios. La noche del huracán se pone más incómoda que nunca cuando Elisa llega con su hija.</desc>
+    <episode-num system="onscreen">E79</episode-num>
+    <rating system="MJColombia">
+      <value>+14</value>
+    </rating>
   </programme>
   <programme start="20261218053000 +0000" stop="20261218060000 +0000" channel="Canal1.co@SD">
     <title>Prosperidad con Dios</title>
@@ -1897,11 +1977,14 @@
   <programme start="20261218110000 +0000" stop="20261218113000 +0000" channel="Canal1.co@SD">
     <title>Buenos días señor Jesús</title>
   </programme>
-  <programme start="20261218113000 +0000" stop="20261218120000 +0000" channel="Canal1.co@SD">
-    <title>RT reporta</title>
+  <programme start="20261218113000 +0000" stop="20261218123000 +0000" channel="Canal1.co@SD">
+    <title>Cuando los ángeles caen</title>
   </programme>
-  <programme start="20261218120000 +0000" stop="20261218140000 +0000" channel="Canal1.co@SD">
+  <programme start="20261218123000 +0000" stop="20261218133000 +0000" channel="Canal1.co@SD">
     <title>Cambio total</title>
+  </programme>
+  <programme start="20261218133000 +0000" stop="20261218140000 +0000" channel="Canal1.co@SD">
+    <title>RT reporta</title>
   </programme>
   <programme start="20261218140000 +0000" stop="20261218150000 +0000" channel="Canal1.co@SD">
     <title>No desista</title>
@@ -1927,8 +2010,11 @@
   <programme start="20261218190000 +0000" stop="20261218190400 +0000" channel="Canal1.co@SD">
     <title>Noticentro 1 - En punto</title>
   </programme>
-  <programme start="20261218190400 +0000" stop="20261218200000 +0000" channel="Canal1.co@SD">
+  <programme start="20261218190400 +0000" stop="20261218193000 +0000" channel="Canal1.co@SD">
     <title>Tú tienes la sazón</title>
+  </programme>
+  <programme start="20261218193000 +0000" stop="20261218200000 +0000" channel="Canal1.co@SD">
+    <title>Novena de aguinaldos</title>
   </programme>
   <programme start="20261218200000 +0000" stop="20261218200400 +0000" channel="Canal1.co@SD">
     <title>Noticentro 1 - En punto</title>
@@ -1997,13 +2083,10 @@
     <title>Uno para todos</title>
   </programme>
   <programme start="20261219123000 +0000" stop="20261219130000 +0000" channel="Canal1.co@SD">
-    <title>Sintonizáte con el Dr. Cardona</title>
+    <title>Espacio comercial</title>
   </programme>
-  <programme start="20261219130000 +0000" stop="20261219133000 +0000" channel="Canal1.co@SD">
+  <programme start="20261219130000 +0000" stop="20261219140000 +0000" channel="Canal1.co@SD">
     <title>Cambio total</title>
-  </programme>
-  <programme start="20261219133000 +0000" stop="20261219140000 +0000" channel="Canal1.co@SD">
-    <title>Salud en tu hogar</title>
   </programme>
   <programme start="20261219140000 +0000" stop="20261219143000 +0000" channel="Canal1.co@SD">
     <title>Sintonizáte con el Dr. Cardona</title>
@@ -2029,8 +2112,11 @@
   <programme start="20261219183000 +0000" stop="20261219190000 +0000" channel="Canal1.co@SD">
     <title>La lista de Erick</title>
   </programme>
-  <programme start="20261219190000 +0000" stop="20261219200000 +0000" channel="Canal1.co@SD">
+  <programme start="20261219190000 +0000" stop="20261219193000 +0000" channel="Canal1.co@SD">
     <title>Tú tienes la sazón</title>
+  </programme>
+  <programme start="20261219193000 +0000" stop="20261219200000 +0000" channel="Canal1.co@SD">
+    <title>Novena de aguinaldos</title>
   </programme>
   <programme start="20261219200000 +0000" stop="20261219210000 +0000" channel="Canal1.co@SD">
     <title>Hablemos con Pelaez</title>
@@ -2053,47 +2139,29 @@
   <programme start="20261220010000 +0000" stop="20261220020000 +0000" channel="Canal1.co@SD">
     <title>Mesa central</title>
   </programme>
-  <programme start="20261217190000 +0000" stop="20261217203000 +0000" channel="Teleantioquia.co@SD">
-    <title>Las tres gracias</title>
+  <programme start="20261220020000 +0000" stop="20261220030000 +0000" channel="Canal1.co@SD">
+    <title>El control de María Andrea Nieto</title>
   </programme>
-  <programme start="20261217203000 +0000" stop="20261217220000 +0000" channel="Teleantioquia.co@SD">
-    <title>Rendición de cuentas Corantioquia - Desde el municipio de Yondo</title>
+  <programme start="20261220030000 +0000" stop="20261220050000 +0000" channel="Canal1.co@SD">
+    <title>Versus</title>
   </programme>
-  <programme start="20261217220000 +0000" stop="20261217223000 +0000" channel="Teleantioquia.co@SD">
-    <title>Rutas, llamado a la aventura</title>
+  <programme start="20261220050000 +0000" stop="20261220060000 +0000" channel="Canal1.co@SD">
+    <title>Hablando de vida</title>
   </programme>
-  <programme start="20261217223000 +0000" stop="20261217224500 +0000" channel="Teleantioquia.co@SD">
-    <title>El campo según tano</title>
+  <programme start="20261220060000 +0000" stop="20261220070000 +0000" channel="Canal1.co@SD">
+    <title>Prosperidad con Dios</title>
   </programme>
-  <programme start="20261217224500 +0000" stop="20261217230000 +0000" channel="Teleantioquia.co@SD">
-    <title>Turbiño: El Mundial en modo antioqueño</title>
+  <programme start="20261220070000 +0000" stop="20261220100000 +0000" channel="Canal1.co@SD">
+    <title>Fin de transmisión</title>
   </programme>
-  <programme start="20261217230000 +0000" stop="20261217234500 +0000" channel="Teleantioquia.co@SD">
-    <title>Novena de Navidad</title>
+  <programme start="20261220100000 +0000" stop="20261220103000 +0000" channel="Canal1.co@SD">
+    <title>Relatos de fe</title>
   </programme>
-  <programme start="20261217234500 +0000" stop="20261217235500 +0000" channel="Teleantioquia.co@SD">
-    <title>Tierra de campeones</title>
+  <programme start="20261220103000 +0000" stop="20261220113000 +0000" channel="Canal1.co@SD">
+    <title>SOS espiritual</title>
   </programme>
-  <programme start="20261217235500 +0000" stop="20261218000000 +0000" channel="Teleantioquia.co@SD">
-    <title>JFK, el valor de hacerlo juntos</title>
-  </programme>
-  <programme start="20261218000000 +0000" stop="20261218004500 +0000" channel="Teleantioquia.co@SD">
-    <title>Teleantioquia noticias</title>
-  </programme>
-  <programme start="20261218004500 +0000" stop="20261218013000 +0000" channel="Teleantioquia.co@SD">
-    <title>Teleantioquia deportes</title>
-  </programme>
-  <programme start="20261218013000 +0000" stop="20261218030000 +0000" channel="Teleantioquia.co@SD">
-    <title>Rendición de cuentas - Gobernación de Antioquia</title>
-  </programme>
-  <programme start="20261218030000 +0000" stop="20261218033000 +0000" channel="Teleantioquia.co@SD">
-    <title>Italiana Magazine</title>
-  </programme>
-  <programme start="20261218033000 +0000" stop="20261218040000 +0000" channel="Teleantioquia.co@SD">
-    <title>Antioquia asombrosa</title>
-  </programme>
-  <programme start="20261218040000 +0000" stop="20261218050000 +0000" channel="Teleantioquia.co@SD">
-    <title>Teleantioquia noticias</title>
+  <programme start="20261220113000 +0000" stop="20261220123000 +0000" channel="Canal1.co@SD">
+    <title>Despertar de la fe</title>
   </programme>
   <programme start="20261218050000 +0000" stop="20261218060000 +0000" channel="Teleantioquia.co@SD">
     <title>Nocturnos</title>
@@ -2122,7 +2190,10 @@
   <programme start="20261218110000 +0000" stop="20261218130000 +0000" channel="Teleantioquia.co@SD">
     <title>Consejo de redacción</title>
   </programme>
-  <programme start="20261218130000 +0000" stop="20261218140000 +0000" channel="Teleantioquia.co@SD">
+  <programme start="20261218130000 +0000" stop="20261218130500 +0000" channel="Teleantioquia.co@SD">
+    <title>Anglogold</title>
+  </programme>
+  <programme start="20261218130500 +0000" stop="20261218140000 +0000" channel="Teleantioquia.co@SD">
     <title>Ruta por Colombia</title>
   </programme>
   <programme start="20261218140000 +0000" stop="20261218160000 +0000" channel="Teleantioquia.co@SD">
@@ -2150,7 +2221,7 @@
     <title>PACCSA</title>
   </programme>
   <programme start="20261218210000 +0000" stop="20261218213000 +0000" channel="Teleantioquia.co@SD">
-    <title>Cómo nos afecta</title>
+    <title>Anglogold</title>
   </programme>
   <programme start="20261218213000 +0000" stop="20261218223000 +0000" channel="Teleantioquia.co@SD">
     <title>La región se siente</title>
@@ -2279,7 +2350,7 @@
     <title>Las aventuras del profesor Yarumo</title>
   </programme>
   <programme start="20261219223000 +0000" stop="20261219230000 +0000" channel="Teleantioquia.co@SD">
-    <title>Conectando territorios</title>
+    <title>Herencia y tradición</title>
   </programme>
   <programme start="20261219230000 +0000" stop="20261220000000 +0000" channel="Teleantioquia.co@SD">
     <title>Novena de Navidad</title>
@@ -2290,50 +2361,41 @@
   <programme start="20261220003000 +0000" stop="20261220030000 +0000" channel="Teleantioquia.co@SD">
     <title>Grupo Suramérica: 40 años en la villa</title>
   </programme>
-  <programme start="20261217193000 +0000" stop="20261217200000 +0000" channel="Telecafe.co@SD">
-    <title>Más allá de la idea: sueños que prosperan</title>
+  <programme start="20261220030000 +0000" stop="20261220050000 +0000" channel="Teleantioquia.co@SD">
+    <title>Navidad en modo antioqueño</title>
   </programme>
-  <programme start="20261217200000 +0000" stop="20261217210000 +0000" channel="Telecafe.co@SD">
-    <title>Hijos de Los Andes</title>
+  <programme start="20261220050000 +0000" stop="20261220060000 +0000" channel="Teleantioquia.co@SD">
+    <title>Nocturnos</title>
   </programme>
-  <programme start="20261217210000 +0000" stop="20261217220000 +0000" channel="Telecafe.co@SD">
-    <title>Pensiones, bienestar y algo más</title>
+  <programme start="20261220060000 +0000" stop="20261220070000 +0000" channel="Teleantioquia.co@SD">
+    <title>Tener la razón no es suficiente</title>
   </programme>
-  <programme start="20261217220000 +0000" stop="20261217223000 +0000" channel="Telecafe.co@SD">
-    <title>Novena de aguinaldos</title>
+  <programme start="20261220070000 +0000" stop="20261220073000 +0000" channel="Teleantioquia.co@SD">
+    <title>Teleantioquia noticias</title>
   </programme>
-  <programme start="20261217223000 +0000" stop="20261217230000 +0000" channel="Telecafe.co@SD">
-    <title>Ecos de la tierra</title>
+  <programme start="20261220073000 +0000" stop="20261220080000 +0000" channel="Teleantioquia.co@SD">
+    <title>¡No es cuento!</title>
   </programme>
-  <programme start="20261217230000 +0000" stop="20261218000000 +0000" channel="Telecafe.co@SD">
-    <title>Conexión vital</title>
+  <programme start="20261220080000 +0000" stop="20261220083000 +0000" channel="Teleantioquia.co@SD">
+    <title>Cazador de cascadas</title>
   </programme>
-  <programme start="20261218000000 +0000" stop="20261218010000 +0000" channel="Telecafe.co@SD">
-    <title>Telecafé noticias</title>
+  <programme start="20261220083000 +0000" stop="20261220090000 +0000" channel="Teleantioquia.co@SD">
+    <title>Ladran, Sancho</title>
   </programme>
-  <programme start="20261218010000 +0000" stop="20261218013000 +0000" channel="Telecafe.co@SD">
-    <title>Manos solidarias</title>
+  <programme start="20261220090000 +0000" stop="20261220093000 +0000" channel="Teleantioquia.co@SD">
+    <title>La sartén por el mango</title>
   </programme>
-  <programme start="20261218013000 +0000" stop="20261218020000 +0000" channel="Telecafe.co@SD">
-    <title>Corazón cafetero</title>
+  <programme start="20261220093000 +0000" stop="20261220100000 +0000" channel="Teleantioquia.co@SD">
+    <title>Doc una consultica</title>
   </programme>
-  <programme start="20261218020000 +0000" stop="20261218023000 +0000" channel="Telecafe.co@SD">
-    <title>Expediente rojo</title>
+  <programme start="20261220100000 +0000" stop="20261220110000 +0000" channel="Teleantioquia.co@SD">
+    <title>Lo que no dijimos</title>
   </programme>
-  <programme start="20261218023000 +0000" stop="20261218030000 +0000" channel="Telecafe.co@SD">
-    <title>Nada que ver</title>
+  <programme start="20261220110000 +0000" stop="20261220113000 +0000" channel="Teleantioquia.co@SD">
+    <title>NCC - ATEI</title>
   </programme>
-  <programme start="20261218030000 +0000" stop="20261218033000 +0000" channel="Telecafe.co@SD">
-    <title>Sin límites</title>
-  </programme>
-  <programme start="20261218033000 +0000" stop="20261218034000 +0000" channel="Telecafe.co@SD">
-    <title>Lotería del Quindío</title>
-  </programme>
-  <programme start="20261218034000 +0000" stop="20261218043000 +0000" channel="Telecafe.co@SD">
-    <title>La grandeza del Caribe: Vidas de arte</title>
-  </programme>
-  <programme start="20261218043000 +0000" stop="20261218053000 +0000" channel="Telecafe.co@SD">
-    <title>Telecafé noticias</title>
+  <programme start="20261220113000 +0000" stop="20261220120000 +0000" channel="Teleantioquia.co@SD">
+    <title>Activo natural</title>
   </programme>
   <programme start="20261218053000 +0000" stop="20261218060000 +0000" channel="Telecafe.co@SD">
     <title>Latidos del campo</title>
@@ -2533,56 +2595,59 @@
   <programme start="20261220013000 +0000" stop="20261220020000 +0000" channel="Telecafe.co@SD">
     <title>Campeonas de la ciudad</title>
   </programme>
-  <programme start="20261217193600 +0000" stop="20261217200000 +0000" channel="Telecaribe.co@SD">
-    <title>Más y mejores resultados con la gente</title>
+  <programme start="20261220020000 +0000" stop="20261220023000 +0000" channel="Telecafe.co@SD">
+    <title>La hora de acero</title>
   </programme>
-  <programme start="20261217200000 +0000" stop="20261217210000 +0000" channel="Telecaribe.co@SD">
-    <title>Grandes del vallenato</title>
+  <programme start="20261220023000 +0000" stop="20261220030000 +0000" channel="Telecafe.co@SD">
+    <title>Una luz en el sendero</title>
   </programme>
-  <programme start="20261217210000 +0000" stop="20261217220000 +0000" channel="Telecaribe.co@SD">
-    <title>KC Music</title>
+  <programme start="20261220030000 +0000" stop="20261220040000 +0000" channel="Telecafe.co@SD">
+    <title>TC Música</title>
   </programme>
-  <programme start="20261217220000 +0000" stop="20261217230000 +0000" channel="Telecaribe.co@SD">
-    <title>Dale Play Music</title>
+  <programme start="20261220040000 +0000" stop="20261220043000 +0000" channel="Telecafe.co@SD">
+    <title>Miradas nómadas</title>
   </programme>
-  <programme start="20261217230000 +0000" stop="20261218000000 +0000" channel="Telecaribe.co@SD">
-    <title>Noticias Telecaribe regional - Las noticias</title>
+  <programme start="20261220043000 +0000" stop="20261220050000 +0000" channel="Telecafe.co@SD">
+    <title>Por encima de la mesa</title>
   </programme>
-  <programme start="20261218000000 +0000" stop="20261218003000 +0000" channel="Telecaribe.co@SD">
-    <title>Intervención partidos políticos</title>
+  <programme start="20261220050000 +0000" stop="20261220053000 +0000" channel="Telecafe.co@SD">
+    <title>Pandemias escondidas</title>
   </programme>
-  <programme start="20261218003000 +0000" stop="20261218013000 +0000" channel="Telecaribe.co@SD">
-    <title>Noticias Telecaribe regional - CV noticias</title>
+  <programme start="20261220053000 +0000" stop="20261220063000 +0000" channel="Telecafe.co@SD">
+    <title>Manos solidarias</title>
   </programme>
-  <programme start="20261218013000 +0000" stop="20261218013300 +0000" channel="Telecaribe.co@SD">
-    <title>Sorteo La Fantástica</title>
+  <programme start="20261220063000 +0000" stop="20261220070000 +0000" channel="Telecafe.co@SD">
+    <title>D'Mentes</title>
   </programme>
-  <programme start="20261218013300 +0000" stop="20261218013500 +0000" channel="Telecaribe.co@SD">
-    <title>El boletín del consumidor</title>
+  <programme start="20261220070000 +0000" stop="20261220073000 +0000" channel="Telecafe.co@SD">
+    <title>Pandemias escondidas</title>
   </programme>
-  <programme start="20261218013500 +0000" stop="20261218023000 +0000" channel="Telecaribe.co@SD">
-    <title>Desde el punto penal</title>
+  <programme start="20261220073000 +0000" stop="20261220080000 +0000" channel="Telecafe.co@SD">
+    <title>Por encima de la mesa</title>
   </programme>
-  <programme start="20261218023000 +0000" stop="20261218030000 +0000" channel="Telecaribe.co@SD">
-    <title>Paz electoral PGN</title>
+  <programme start="20261220080000 +0000" stop="20261220083000 +0000" channel="Telecafe.co@SD">
+    <title>D'Mentes</title>
   </programme>
-  <programme start="20261218030000 +0000" stop="20261218033000 +0000" channel="Telecaribe.co@SD">
-    <title>Amor en letras</title>
+  <programme start="20261220083000 +0000" stop="20261220090000 +0000" channel="Telecafe.co@SD">
+    <title>Un viaje a través del tiempo</title>
   </programme>
-  <programme start="20261218033000 +0000" stop="20261218033300 +0000" channel="Telecaribe.co@SD">
-    <title>Sorteo el Sinuano</title>
+  <programme start="20261220090000 +0000" stop="20261220093000 +0000" channel="Telecafe.co@SD">
+    <title>Miradas nómadas</title>
   </programme>
-  <programme start="20261218033300 +0000" stop="20261218033600 +0000" channel="Telecaribe.co@SD">
-    <title>Sorteo la Caribeña</title>
+  <programme start="20261220093000 +0000" stop="20261220100000 +0000" channel="Telecafe.co@SD">
+    <title>Por encima de la mesa</title>
   </programme>
-  <programme start="20261218033600 +0000" stop="20261218040000 +0000" channel="Telecaribe.co@SD">
-    <title>Manos creativas</title>
+  <programme start="20261220100000 +0000" stop="20261220103000 +0000" channel="Telecafe.co@SD">
+    <title>Pandemias escondidas</title>
   </programme>
-  <programme start="20261218040000 +0000" stop="20261218043000 +0000" channel="Telecaribe.co@SD">
-    <title>Rumbo a los 40</title>
+  <programme start="20261220103000 +0000" stop="20261220110000 +0000" channel="Telecafe.co@SD">
+    <title>Santo Rosario</title>
   </programme>
-  <programme start="20261218043000 +0000" stop="20261218050000 +0000" channel="Telecaribe.co@SD">
-    <title>La hora del milagro</title>
+  <programme start="20261220110000 +0000" stop="20261220113000 +0000" channel="Telecafe.co@SD">
+    <title>Ecoamiguitos</title>
+  </programme>
+  <programme start="20261220113000 +0000" stop="20261220120000 +0000" channel="Telecafe.co@SD">
+    <title>Un juego de fábulas</title>
   </programme>
   <programme start="20261218050000 +0000" stop="20261218060000 +0000" channel="Telecaribe.co@SD">
     <title>Caribe Afro</title>
@@ -2806,29 +2871,41 @@
   <programme start="20261220013300 +0000" stop="20261220033000 +0000" channel="Telecaribe.co@SD">
     <title>Ruido Caribe</title>
   </programme>
-  <programme start="20261217193000 +0000" stop="20261217220000 +0000" channel="CaliTV.co@SD">
-    <title>El café de la tarde</title>
+  <programme start="20261220033000 +0000" stop="20261220033300 +0000" channel="Telecaribe.co@SD">
+    <title>Sorteo el Sinuano</title>
   </programme>
-  <programme start="20261217220000 +0000" stop="20261217230000 +0000" channel="CaliTV.co@SD">
-    <title>Hágalo en casa</title>
+  <programme start="20261220033300 +0000" stop="20261220033600 +0000" channel="Telecaribe.co@SD">
+    <title>Sorteo la Caribeña</title>
   </programme>
-  <programme start="20261217230000 +0000" stop="20261217230200 +0000" channel="CaliTV.co@SD">
-    <title>Himnos</title>
+  <programme start="20261220033600 +0000" stop="20261220043000 +0000" channel="Telecaribe.co@SD">
+    <title>El reallity del humor Caribe</title>
   </programme>
-  <programme start="20261217230200 +0000" stop="20261217233000 +0000" channel="CaliTV.co@SD">
-    <title>Impulso sonoro. Ciencia y música</title>
+  <programme start="20261220043000 +0000" stop="20261220050000 +0000" channel="Telecaribe.co@SD">
+    <title>La hora del milagro</title>
   </programme>
-  <programme start="20261217233000 +0000" stop="20261218000000 +0000" channel="CaliTV.co@SD">
-    <title>Atrapados en la red</title>
+  <programme start="20261220050000 +0000" stop="20261220053000 +0000" channel="Telecaribe.co@SD">
+    <title>A confirmar</title>
   </programme>
-  <programme start="20261218000000 +0000" stop="20261218020000 +0000" channel="CaliTV.co@SD">
-    <title>Generación R</title>
+  <programme start="20261220053000 +0000" stop="20261220060000 +0000" channel="Telecaribe.co@SD">
+    <title>Los Yotube</title>
   </programme>
-  <programme start="20261218020000 +0000" stop="20261218023000 +0000" channel="CaliTV.co@SD">
-    <title>Podcast</title>
+  <programme start="20261220060000 +0000" stop="20261220070000 +0000" channel="Telecaribe.co@SD">
+    <title>Esquina Caribe</title>
   </programme>
-  <programme start="20261218023000 +0000" stop="20261218050000 +0000" channel="CaliTV.co@SD">
-    <title>El café de la tarde</title>
+  <programme start="20261220070000 +0000" stop="20261220083000 +0000" channel="Telecaribe.co@SD">
+    <title>A confirmar</title>
+  </programme>
+  <programme start="20261220083000 +0000" stop="20261220090000 +0000" channel="Telecaribe.co@SD">
+    <title>Misterios en el mar y la ciénaga</title>
+  </programme>
+  <programme start="20261220090000 +0000" stop="20261220110000 +0000" channel="Telecaribe.co@SD">
+    <title>A confirmar</title>
+  </programme>
+  <programme start="20261220110000 +0000" stop="20261220113000 +0000" channel="Telecaribe.co@SD">
+    <title>La hora del milagro</title>
+  </programme>
+  <programme start="20261220113000 +0000" stop="20261220120000 +0000" channel="Telecaribe.co@SD">
+    <title>Alza tus ojos</title>
   </programme>
   <programme start="20261218050000 +0000" stop="20261218100000 +0000" channel="CaliTV.co@SD">
     <title>Infomercial</title>
@@ -2959,44 +3036,23 @@
   <programme start="20261220013000 +0000" stop="20261220020000 +0000" channel="CaliTV.co@SD">
     <title>Renacer</title>
   </programme>
-  <programme start="20261217193000 +0000" stop="20261217200000 +0000" channel="CanalCapital.co@SD">
-    <title>La cocina de mi abuela</title>
+  <programme start="20261220020000 +0000" stop="20261220033000 +0000" channel="CaliTV.co@SD">
+    <title>Señales</title>
   </programme>
-  <programme start="20261217200000 +0000" stop="20261217203000 +0000" channel="CanalCapital.co@SD">
-    <title>Portal Eureka</title>
+  <programme start="20261220033000 +0000" stop="20261220040000 +0000" channel="CaliTV.co@SD">
+    <title>Stop a la destrucción</title>
   </programme>
-  <programme start="20261217203000 +0000" stop="20261217220000 +0000" channel="CanalCapital.co@SD">
-    <title>Sobreviviendo en el Serengetti</title>
+  <programme start="20261220040000 +0000" stop="20261220043000 +0000" channel="CaliTV.co@SD">
+    <title>RT reporta</title>
   </programme>
-  <programme start="20261217220000 +0000" stop="20261217223000 +0000" channel="CanalCapital.co@SD">
-    <title>Rodando caminos</title>
+  <programme start="20261220043000 +0000" stop="20261220050000 +0000" channel="CaliTV.co@SD">
+    <title>La lista de Erick</title>
   </programme>
-  <programme start="20261217223000 +0000" stop="20261217233000 +0000" channel="CanalCapital.co@SD">
-    <title>The Hardy Boys</title>
+  <programme start="20261220050000 +0000" stop="20261220110000 +0000" channel="CaliTV.co@SD">
+    <title>Infomercial</title>
   </programme>
-  <programme start="20261217233000 +0000" stop="20261218000000 +0000" channel="CanalCapital.co@SD">
-    <title>Ahora 6:30 P.M.</title>
-  </programme>
-  <programme start="20261218000000 +0000" stop="20261218003000 +0000" channel="CanalCapital.co@SD">
-    <title>Bogotá improvisa</title>
-  </programme>
-  <programme start="20261218003000 +0000" stop="20261218010000 +0000" channel="CanalCapital.co@SD">
-    <title>Noticiero de la cámara o el senado</title>
-  </programme>
-  <programme start="20261218010000 +0000" stop="20261218020000 +0000" channel="CanalCapital.co@SD">
-    <title>The Hardy Boys</title>
-  </programme>
-  <programme start="20261218020000 +0000" stop="20261218030000 +0000" channel="CanalCapital.co@SD">
-    <title>México salvaje</title>
-  </programme>
-  <programme start="20261218030000 +0000" stop="20261218033000 +0000" channel="CanalCapital.co@SD">
-    <title>Ahora 6:30 P.M.</title>
-  </programme>
-  <programme start="20261218033000 +0000" stop="20261218043000 +0000" channel="CanalCapital.co@SD">
-    <title>Sueña sin límites</title>
-  </programme>
-  <programme start="20261218043000 +0000" stop="20261218050000 +0000" channel="CanalCapital.co@SD">
-    <title>Rutas, llamado a la aventura</title>
+  <programme start="20261220110000 +0000" stop="20261220130000 +0000" channel="CaliTV.co@SD">
+    <title>Colombia tierra querida</title>
   </programme>
   <programme start="20261218050000 +0000" stop="20261218110000 +0000" channel="CanalCapital.co@SD">
     <title>Fin de transmisión</title>
@@ -3127,77 +3183,20 @@
   <programme start="20261220010000 +0000" stop="20261220020000 +0000" channel="CanalCapital.co@SD">
     <title>Pingüinos: Conociendo a la familia</title>
   </programme>
-  <programme start="20261218000000 +0000" stop="20261218010000 +0000" channel="CitytvBogota.co@SD">
-    <title>The Price Is Right</title>
-    <desc>Television's longest-running game show, featuring host Drew Carey, where audience members try to win cash and prizes.</desc>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261220020000 +0000" stop="20261220023000 +0000" channel="CanalCapital.co@SD">
+    <title>Maturana</title>
   </programme>
-  <programme start="20261218010000 +0000" stop="20261218013000 +0000" channel="CitytvBogota.co@SD">
-    <title>Adam's Law</title>
-    <desc>A bride says the caterer arrived late and failed to deliver promised food and services.</desc>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261220023000 +0000" stop="20261220040000 +0000" channel="CanalCapital.co@SD">
+    <title>El castillo de Cagliostro</title>
   </programme>
-  <programme start="20261218013000 +0000" stop="20261218020000 +0000" channel="CitytvBogota.co@SD">
-    <title>Adam's Law</title>
-    <desc>From Judge Judy Sheindlin and her award-winning team of producers comes the future of courtroom TV in "Adam's Law." In a landmark moment in TV history, Judge Sheindlin passes the gavel to her son, Adam Levy.</desc>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261220040000 +0000" stop="20261220050000 +0000" channel="CanalCapital.co@SD">
+    <title>Maribel</title>
   </programme>
-  <programme start="20261218020000 +0000" stop="20261218023000 +0000" channel="CitytvBogota.co@SD">
-    <title>Family Feud</title>
-    <desc>Family Feud is an American television game show where two families compete to name the responses to survey questions in order to win cash and prizes.</desc>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261220050000 +0000" stop="20261220110000 +0000" channel="CanalCapital.co@SD">
+    <title>Fin de transmisión</title>
   </programme>
-  <programme start="20261218023000 +0000" stop="20261218030000 +0000" channel="CitytvBogota.co@SD">
-    <title>Family Feud</title>
-    <desc>Family Feud is an American television game show where two families compete to name the responses to survey questions in order to win cash and prizes.</desc>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261218030000 +0000" stop="20261218040000 +0000" channel="CitytvBogota.co@SD">
-    <title>General Hospital</title>
-    <desc>Sonny turns to Jason for help; Anna levels with Valentin; Brook Lynn receives a tempting offer; Carly tries to play peacemaker; Michael encourages Josslyn.</desc>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261218040000 +0000" stop="20261218043000 +0000" channel="CitytvBogota.co@SD">
-    <title>Tribunal Justice</title>
-    <desc>A night of celebration ends in disaster when the birthday girl and 25 of her closest friends are stranded at a winery in Malibu; she sues the party-bus owner for thousands spent on ride-shares to get back home.</desc>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261218043000 +0000" stop="20261218050000 +0000" channel="CitytvBogota.co@SD">
-    <title>Tribunal Justice</title>
-    <desc>An experienced roofer in Minnesota suspects he is a victim of fraud when an $8,000 insurance check goes into his clients' pockets instead of his own after he installs their brand-new roof.</desc>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261218050000 +0000" stop="20261218053000 +0000" channel="CitytvBogota.co@SD">
-    <title>Judy Justice</title>
-    <desc>A 17-year-old pedestrian suffers severe injuries after being hit by a motorcycle; the teen sues for maximum damages, while the biker disputes liability and seeks compensation for vehicle repairs.</desc>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261220110000 +0000" stop="20261220133000 +0000" channel="CanalCapital.co@SD">
+    <title>Portal Eureka</title>
   </programme>
   <programme start="20261218053000 +0000" stop="20261218060000 +0000" channel="CitytvBogota.co@SD">
     <title>Judy Justice</title>
@@ -3615,34 +3614,90 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261218010000 +0000" stop="20261218013000 +0000" channel="NuestraTeleInternacional.co@SD">
-    <title>Abriendo puertas</title>
-    <desc>Entrevistas a personalidades y debate sobre los temas de interés nacional. Conduce Margarita Oropeza.</desc>
-    <date>20261218</date>
+  <programme start="20261220020000 +0000" stop="20261220023000 +0000" channel="CitytvBogota.co@SD">
+    <title>Judy Justice</title>
+    <desc>Judge Judy Sheindlin returns to the courtroom.</desc>
+    <date>20261220</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261218013000 +0000" stop="20261218033000 +0000" channel="NuestraTeleInternacional.co@SD">
-    <title>Noticias RCN</title>
-    <desc>Un espacio para encontrar contenidos de opinión, análisis y debate. Toda la información originada desde el lugar de la noticia.</desc>
-    <date>20261218</date>
+  <programme start="20261220023000 +0000" stop="20261220030000 +0000" channel="CitytvBogota.co@SD">
+    <title>Judy Justice</title>
+    <desc>Judge Judy Sheindlin returns to the courtroom.</desc>
+    <date>20261220</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261218033000 +0000" stop="20261218043000 +0000" channel="NuestraTeleInternacional.co@SD">
-    <title>Colombia a la carta</title>
-    <desc>Un programa dedicado a resaltar la riqueza culinaria de Colombia mostrando recetas, cocineros y lugares para visitar. Un espacio para los amantes del buen comer.</desc>
-    <date>20261218</date>
+  <programme start="20261220030000 +0000" stop="20261220033000 +0000" channel="CitytvBogota.co@SD">
+    <title>Storage Wars</title>
+    <desc>Back in Montebello, Brandi and her buddy set the wayback machine and discover a roaring good time; Darrell makes the most of the little he's got; Kenny fills his piggy bank while courting an unfamiliar pastime.</desc>
+    <date>20261220</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261218043000 +0000" stop="20261218053000 +0000" channel="NuestraTeleInternacional.co@SD">
-    <title>Mujeres sin filtro</title>
-    <desc>Un espacio que presenta diversas temáticas que involucran a mujeres.</desc>
-    <date>20261218</date>
+  <programme start="20261220033000 +0000" stop="20261220040000 +0000" channel="CitytvBogota.co@SD">
+    <title>Storage Wars</title>
+    <desc>Brandi shows up in Riverside, Calif., dressed to distract and it kind of works; Rene bites off more than even he can chew but rings up quite a bit, nonetheless; Barry and Kenny flip when they go through their unit.</desc>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220040000 +0000" stop="20261220050000 +0000" channel="CitytvBogota.co@SD">
+    <title>Hudson &amp; Rex</title>
+    <desc>When the co-owner of a successful board game company is found dead of a snake bite, the team has to not only catch the killer, but also the deadly venomous snake that is still on the loose.</desc>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220050000 +0000" stop="20261220073000 +0000" channel="CitytvBogota.co@SD">
+    <title>Live: AHL Hockey</title>
+    <desc>From Coca-Cola Coliseum in Toronto.</desc>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220073000 +0000" stop="20261220080000 +0000" channel="CitytvBogota.co@SD">
+    <title>CityNews at 6 Toronto</title>
+    <desc>Coverage of the day's top news stories.</desc>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220080000 +0000" stop="20261220090000 +0000" channel="CitytvBogota.co@SD">
+    <title>The Price Is Right Tonight</title>
+    <desc>It's a battle of the bids as contestants fight for their chance to win it all on the big stage.</desc>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220090000 +0000" stop="20261220100000 +0000" channel="CitytvBogota.co@SD">
+    <title>Hudson &amp; Rex</title>
+    <desc>When a starlet is killed onstage, Rex takes on a starring role while Charlie goes behind the scenes.</desc>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220100000 +0000" stop="20261220110000 +0000" channel="CitytvBogota.co@SD">
+    <title>Blue Skies</title>
+    <desc>A poem and a wild treasure hunt in the park lead to a dead body; with numerous suspects and clear motive the team is forced to play along in order to solve the case; Bill gets too close to the truth and finds himself in a life and death situation.</desc>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220110000 +0000" stop="20261220120000 +0000" channel="CitytvBogota.co@SD">
+    <title>Hudson &amp; Rex</title>
+    <desc>When a young woman goes missing in The Barrens, suspicion turns to the woman's boyfriend; it's up to the team to uncover the truth behind her disappearance.</desc>
+    <date>20261220</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
@@ -4078,77 +4133,61 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261217184000 +0000" stop="20261217204000 +0000" channel="Telepacifico.co@SD">
-    <title>Tardes del sol</title>
+  <programme start="20261220040000 +0000" stop="20261220050000 +0000" channel="NuestraTeleInternacional.co@SD">
+    <title>Mujeres sin filtro</title>
+    <desc>Un espacio que presenta diversas temáticas que involucran a mujeres.</desc>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261217204000 +0000" stop="20261217211000 +0000" channel="Telepacifico.co@SD">
-    <title>A mano dura</title>
+  <programme start="20261220050000 +0000" stop="20261220060000 +0000" channel="NuestraTeleInternacional.co@SD">
+    <title>Colombia a la carta</title>
+    <desc>Un programa dedicado a resaltar la riqueza culinaria de Colombia mostrando recetas, cocineros y lugares para visitar. Un espacio para los amantes del buen comer.</desc>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261217211000 +0000" stop="20261217214000 +0000" channel="Telepacifico.co@SD">
-    <title>Convergencias</title>
+  <programme start="20261220060000 +0000" stop="20261220070000 +0000" channel="NuestraTeleInternacional.co@SD">
+    <title>Novena de Aguinaldo</title>
+    <desc>Una tradición religiosa y social en torno a la oración donde las familias y comunidades se reúnen para celebrar los días previos a la Navidad.</desc>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261217214000 +0000" stop="20261217220000 +0000" channel="Telepacifico.co@SD">
-    <title>Mi loro viejo</title>
+  <programme start="20261220070000 +0000" stop="20261220090000 +0000" channel="NuestraTeleInternacional.co@SD">
+    <title>Live: Fútbol Copa Colombia</title>
+    <desc>Acción de la final de vuelta de la Copa Colombia 2026. Once Caldas se enfrenta a América de Cali. Desde el estadio Palogrande de Manizales.</desc>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261217220000 +0000" stop="20261217225500 +0000" channel="Telepacifico.co@SD">
-    <title>Venga le digo</title>
+  <programme start="20261220090000 +0000" stop="20261220110000 +0000" channel="NuestraTeleInternacional.co@SD">
+    <title>Retrato Hablado</title>
+    <desc>Programación dedicada al arte y cultura, incluyendo entrevistas y presentaciones históricas en México.</desc>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261217225500 +0000" stop="20261217230000 +0000" channel="Telepacifico.co@SD">
-    <title>Himno Nacional</title>
+  <programme start="20261220110000 +0000" stop="20261220113000 +0000" channel="NuestraTeleInternacional.co@SD">
+    <title>Deportistas de lujo</title>
+    <desc>Programa enfocado en conocer más detalladamente a los protagonistas que se destacan en las diferentes disciplinas deportivas.</desc>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261217230000 +0000" stop="20261217235700 +0000" channel="Telepacifico.co@SD">
-    <title>En la nube</title>
-  </programme>
-  <programme start="20261217235700 +0000" stop="20261218000000 +0000" channel="Telepacifico.co@SD">
-    <title>Sorteo chontico millonario</title>
-  </programme>
-  <programme start="20261218000000 +0000" stop="20261218000200 +0000" channel="Telepacifico.co@SD">
-    <title>Partido político</title>
-  </programme>
-  <programme start="20261218000200 +0000" stop="20261218003000 +0000" channel="Telepacifico.co@SD">
-    <title>Érase una vez</title>
-  </programme>
-  <programme start="20261218003000 +0000" stop="20261218010000 +0000" channel="Telepacifico.co@SD">
-    <title>Bekos: La ruta del pan</title>
-  </programme>
-  <programme start="20261218010000 +0000" stop="20261218010500 +0000" channel="Telepacifico.co@SD">
-    <title>Cuentos verdes</title>
-  </programme>
-  <programme start="20261218010500 +0000" stop="20261218020000 +0000" channel="Telepacifico.co@SD">
-    <title>Telepacífico noticias</title>
-  </programme>
-  <programme start="20261218020000 +0000" stop="20261218021000 +0000" channel="Telepacifico.co@SD">
-    <title>Informativo de la gobernación del Valle del Cauca</title>
-  </programme>
-  <programme start="20261218021000 +0000" stop="20261218021500 +0000" channel="Telepacifico.co@SD">
-    <title>Conexión saludable</title>
-  </programme>
-  <programme start="20261218021500 +0000" stop="20261218022700 +0000" channel="Telepacifico.co@SD">
-    <title>Zona mixta</title>
-  </programme>
-  <programme start="20261218022700 +0000" stop="20261218023000 +0000" channel="Telepacifico.co@SD">
-    <title>Sorteo super chontico</title>
-  </programme>
-  <programme start="20261218023000 +0000" stop="20261218030000 +0000" channel="Telepacifico.co@SD">
-    <title>Zona mixta</title>
-  </programme>
-  <programme start="20261218030000 +0000" stop="20261218030200 +0000" channel="Telepacifico.co@SD">
-    <title>Boletín del consumidor</title>
-  </programme>
-  <programme start="20261218030200 +0000" stop="20261218031500 +0000" channel="Telepacifico.co@SD">
-    <title>Zona mixta</title>
-  </programme>
-  <programme start="20261218031500 +0000" stop="20261218043000 +0000" channel="Telepacifico.co@SD">
-    <title>Concierto Navidad banda departamental</title>
-  </programme>
-  <programme start="20261218043000 +0000" stop="20261218044000 +0000" channel="Telepacifico.co@SD">
-    <title>Informativo de la gobernación del Valle del Cauca</title>
-  </programme>
-  <programme start="20261218044000 +0000" stop="20261218044500 +0000" channel="Telepacifico.co@SD">
-    <title>Ajustes</title>
-  </programme>
-  <programme start="20261218044500 +0000" stop="20261218050000 +0000" channel="Telepacifico.co@SD">
-    <title>La ciencia de la música</title>
+  <programme start="20261220113000 +0000" stop="20261220123000 +0000" channel="NuestraTeleInternacional.co@SD">
+    <title>Yo, José Gabriel</title>
+    <desc>Las noches se llenan de estrellas con grandes entrevistas a diversos invitados y la mejor música.</desc>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
   <programme start="20261218050000 +0000" stop="20261218060000 +0000" channel="Telepacifico.co@SD">
     <title>Asunto de familia</title>
@@ -4408,35 +4447,53 @@
   <programme start="20261220013000 +0000" stop="20261220021000 +0000" channel="Telepacifico.co@SD">
     <title>Informativo de la gobernación del Valle del Cauca</title>
   </programme>
-  <programme start="20261217190000 +0000" stop="20261217200000 +0000" channel="RumbaTV.co@SD">
-    <title>Programación de videos musicales</title>
+  <programme start="20261220021000 +0000" stop="20261220025700 +0000" channel="Telepacifico.co@SD">
+    <title>Danza en escena</title>
   </programme>
-  <programme start="20261217200000 +0000" stop="20261217210000 +0000" channel="RumbaTV.co@SD">
-    <title>Programación de videos musicales</title>
+  <programme start="20261220025700 +0000" stop="20261220030000 +0000" channel="Telepacifico.co@SD">
+    <title>Sorteo chontico millonario</title>
   </programme>
-  <programme start="20261217210000 +0000" stop="20261217220000 +0000" channel="RumbaTV.co@SD">
-    <title>Lo más +</title>
+  <programme start="20261220030000 +0000" stop="20261220031000 +0000" channel="Telepacifico.co@SD">
+    <title>Danza en escena</title>
   </programme>
-  <programme start="20261217220000 +0000" stop="20261217230000 +0000" channel="RumbaTV.co@SD">
-    <title>Esto es un Show</title>
+  <programme start="20261220031000 +0000" stop="20261220032000 +0000" channel="Telepacifico.co@SD">
+    <title>Informativo de la gobernación del Valle del Cauca</title>
   </programme>
-  <programme start="20261217230000 +0000" stop="20261218000000 +0000" channel="RumbaTV.co@SD">
-    <title>Zona salsera</title>
+  <programme start="20261220032000 +0000" stop="20261220033000 +0000" channel="Telepacifico.co@SD">
+    <title>La ciencia de la música</title>
   </programme>
-  <programme start="20261218000000 +0000" stop="20261218010000 +0000" channel="RumbaTV.co@SD">
-    <title>Programación de videos musicales</title>
+  <programme start="20261220033000 +0000" stop="20261220040000 +0000" channel="Telepacifico.co@SD">
+    <title>Siembra</title>
   </programme>
-  <programme start="20261218010000 +0000" stop="20261218020000 +0000" channel="RumbaTV.co@SD">
-    <title>Programación de videos musicales</title>
+  <programme start="20261220040000 +0000" stop="20261220050000 +0000" channel="Telepacifico.co@SD">
+    <title>Ruta por Colombia</title>
   </programme>
-  <programme start="20261218020000 +0000" stop="20261218030000 +0000" channel="RumbaTV.co@SD">
-    <title>Tu Rumba</title>
+  <programme start="20261220050000 +0000" stop="20261220053000 +0000" channel="Telepacifico.co@SD">
+    <title>Sueños de oro</title>
   </programme>
-  <programme start="20261218030000 +0000" stop="20261218040000 +0000" channel="RumbaTV.co@SD">
-    <title>Programación de videos musicales</title>
+  <programme start="20261220053000 +0000" stop="20261220060000 +0000" channel="Telepacifico.co@SD">
+    <title>Cuna ancestral</title>
   </programme>
-  <programme start="20261218040000 +0000" stop="20261218050000 +0000" channel="RumbaTV.co@SD">
-    <title>Grandes lanzamientos</title>
+  <programme start="20261220060000 +0000" stop="20261220070000 +0000" channel="Telepacifico.co@SD">
+    <title>Estigma</title>
+  </programme>
+  <programme start="20261220070000 +0000" stop="20261220083000 +0000" channel="Telepacifico.co@SD">
+    <title>Lo peor hasta el momento</title>
+  </programme>
+  <programme start="20261220083000 +0000" stop="20261220090000 +0000" channel="Telepacifico.co@SD">
+    <title>Cuna ancestral</title>
+  </programme>
+  <programme start="20261220090000 +0000" stop="20261220100000 +0000" channel="Telepacifico.co@SD">
+    <title>Estigma</title>
+  </programme>
+  <programme start="20261220100000 +0000" stop="20261220110000 +0000" channel="Telepacifico.co@SD">
+    <title>Ruta por Colombia</title>
+  </programme>
+  <programme start="20261220110000 +0000" stop="20261220113000 +0000" channel="Telepacifico.co@SD">
+    <title>Siembra</title>
+  </programme>
+  <programme start="20261220113000 +0000" stop="20261220120000 +0000" channel="Telepacifico.co@SD">
+    <title>Los saberes del campo</title>
   </programme>
   <programme start="20261218050000 +0000" stop="20261218060000 +0000" channel="RumbaTV.co@SD">
     <title>Programación de videos musicales</title>
@@ -4573,194 +4630,47 @@
   <programme start="20261220010000 +0000" stop="20261220020000 +0000" channel="RumbaTV.co@SD">
     <title>El rumbómetro</title>
   </programme>
-  <programme start="20261218000000 +0000" stop="20261218000300 +0000" channel="OasisTV.co@SD">
-    <title>Легкая йога 2 0 20 Стресс: ч. 2 04 Комплекс для шеи</title>
+  <programme start="20261220020000 +0000" stop="20261220030000 +0000" channel="RumbaTV.co@SD">
+    <title>El rumbómetro</title>
+  </programme>
+  <programme start="20261220030000 +0000" stop="20261220040000 +0000" channel="RumbaTV.co@SD">
+    <title>Programación de videos musicales</title>
+  </programme>
+  <programme start="20261220040000 +0000" stop="20261220050000 +0000" channel="RumbaTV.co@SD">
+    <title>Programación de videos musicales</title>
+  </programme>
+  <programme start="20261220050000 +0000" stop="20261220060000 +0000" channel="RumbaTV.co@SD">
+    <title>Programación de videos musicales</title>
+  </programme>
+  <programme start="20261220060000 +0000" stop="20261220070000 +0000" channel="RumbaTV.co@SD">
+    <title>Programación de videos musicales</title>
+  </programme>
+  <programme start="20261220070000 +0000" stop="20261220080000 +0000" channel="RumbaTV.co@SD">
+    <title>Programación de videos musicales</title>
+  </programme>
+  <programme start="20261220080000 +0000" stop="20261220090000 +0000" channel="RumbaTV.co@SD">
+    <title>Programación de videos musicales</title>
+  </programme>
+  <programme start="20261220090000 +0000" stop="20261220100000 +0000" channel="RumbaTV.co@SD">
+    <title>Programación de videos musicales</title>
+  </programme>
+  <programme start="20261220100000 +0000" stop="20261220110000 +0000" channel="RumbaTV.co@SD">
+    <title>Programación de videos musicales</title>
+  </programme>
+  <programme start="20261220110000 +0000" stop="20261220120000 +0000" channel="RumbaTV.co@SD">
+    <title>Programación de videos musicales</title>
+  </programme>
+  <programme start="20261218042100 +0000" stop="20261218064100 +0000" channel="OasisTV.co@SD">
+    <title>х/ф Мегалополис (2024)</title>
+    <desc>Стихийное бедствие разрушило Нью-Йорк и привело всю его городскую инфраструктуру в полный хаос. Амбициозный архитектор-идеалист Цезарь Каталина предлагает проект реконструкции города, который должен стать «Новым Римом», утопически прекрасным центром мира. Однако это противоречит планам коррумпированного мэра Франклина Цицерона, который скорее оставит город в руинах, нежели пойдет навстречу прогрес</desc>
     <date>20261218</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261218000300 +0000" stop="20261218000500 +0000" channel="OasisTV.co@SD">
-    <title>Легкая йога 2 0 20 Стресс: ч. 2 05 Поза Собаки мордой вверх – Поза Собаки мордой вниз</title>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261218000500 +0000" stop="20261218000900 +0000" channel="OasisTV.co@SD">
-    <title>Легкая йога 2 0 20 Стресс: ч. 2 06 Кошка</title>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261218000900 +0000" stop="20261218001200 +0000" channel="OasisTV.co@SD">
-    <title>Легкая йога 2 0 20 Стресс: ч. 2 07 Диагонали</title>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261218001200 +0000" stop="20261218001400 +0000" channel="OasisTV.co@SD">
-    <title>Легкая йога 2 0 20 Стресс: ч. 2 08 Поза бабочки</title>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261218001400 +0000" stop="20261218001900 +0000" channel="OasisTV.co@SD">
-    <title>Легкая йога 2 0 20 Стресс: ч. 2 09 Жук</title>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261218001900 +0000" stop="20261218002400 +0000" channel="OasisTV.co@SD">
-    <title>Легкая йога 2 0 20 Стресс: ч. 2 10 Разгибание ноги (сидя)</title>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261218002400 +0000" stop="20261218002500 +0000" channel="OasisTV.co@SD">
-    <title>Легкая йога 2 0 20 Стресс: ч. 2 11 Разведение ног</title>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261218002500 +0000" stop="20261218002800 +0000" channel="OasisTV.co@SD">
-    <title>Легкая йога 2 0 20 Стресс: ч. 2 12 Последовательность для рук</title>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261218002800 +0000" stop="20261218003200 +0000" channel="OasisTV.co@SD">
-    <title>Легкая йога 2 0 20 Стресс: ч. 2 13 Поза Плуга – Скрутка лежа</title>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261218003200 +0000" stop="20261218003700 +0000" channel="OasisTV.co@SD">
-    <title>Легкая йога 2 0 20 Стресс: ч. 2 14 Основы дыхания</title>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261218003700 +0000" stop="20261218004400 +0000" channel="OasisTV.co@SD">
-    <title>Легкая йога 2 0 20 Стресс: ч. 2 15 Техника расслабления I</title>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261218004400 +0000" stop="20261218004500 +0000" channel="OasisTV.co@SD">
-    <title>Легкая йога 2 0 20 Стресс: ч. 2 16 Задание</title>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261218004500 +0000" stop="20261218004700 +0000" channel="OasisTV.co@SD">
-    <title>Легкая йога 2 0 21 Симпатика и парасимпатика 01 Важные ключи к пониманию себя (симпатика и парасимпа</title>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261218004700 +0000" stop="20261218004900 +0000" channel="OasisTV.co@SD">
-    <title>Легкая йога 2 0 21 Симпатика и парасимпатика 02 Вытяжения</title>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261218004900 +0000" stop="20261218005600 +0000" channel="OasisTV.co@SD">
-    <title>Легкая йога 2 0 21 Симпатика и парасимпатика 03 Roll down – Грудной отдел</title>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261218005600 +0000" stop="20261218010000 +0000" channel="OasisTV.co@SD">
-    <title>Легкая йога 2 0 21 Симпатика и парасимпатика 04 Вращения руками</title>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261218010000 +0000" stop="20261218010600 +0000" channel="OasisTV.co@SD">
-    <title>Легкая йога 2 0 21 Симпатика и парасимпатика 05 Выпад – Треугольник в динамике</title>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261218010600 +0000" stop="20261218010900 +0000" channel="OasisTV.co@SD">
-    <title>Легкая йога 2 0 21 Симпатика и парасимпатика 06 Поза Воина</title>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261218010900 +0000" stop="20261218011100 +0000" channel="OasisTV.co@SD">
-    <title>Легкая йога 2 0 21 Симпатика и парасимпатика 07 Поза активного Воина</title>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261218011100 +0000" stop="20261218011800 +0000" channel="OasisTV.co@SD">
-    <title>Легкая йога 2 0 21 Симпатика и парасимпатика 08 Вытяжение передней поверхности бедра – Поза Голубя</title>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261218011800 +0000" stop="20261218012300 +0000" channel="OasisTV.co@SD">
-    <title>Легкая йога 2 0 21 Симпатика и парасимпатика 09 Полутреугольники</title>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261218012300 +0000" stop="20261218012500 +0000" channel="OasisTV.co@SD">
-    <title>Легкая йога 2 0 21 Симпатика и парасимпатика 10 Потягивающаяся кошка</title>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261218012600 +0000" stop="20261218034200 +0000" channel="OasisTV.co@SD">
-    <title>х/ф Отпуск по обмену (2006)</title>
-    <desc>Айрис, живущая в Англии, и Аманда из Америки оказываются в схожих ситуациях. Айрис безответно влюблена, а парень Аманды только что ей изменил. Рождество обещает быть крайне грустным праздником. Но обе находят для себя решение – сайт, который предлагает обменяться жильем во время отпуска. Так Айрис оказывается в солнечной Калифорнии, а Аманда получает возможность встретить Рождество в заснеженной а</desc>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261218034200 +0000" stop="20261218052700 +0000" channel="OasisTV.co@SD">
-    <title>х/ф Пара на праздники (2020)</title>
-    <desc>Одинокая Слоан ненавидит семейные праздники, на которых ее родственники постоянно интересуются ее личной жизнью и пытаются познакомить с потенциальными ухажерами. Когда она знакомится с таким же свободным от отношений Джексоном, то заключает с ним договор – быть парой друг для друга на все праздники в течение года. Развлекаясь на семейных обедах и корпоративах, Слоан и Джексон не сразу замечают, к</desc>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261218052700 +0000" stop="20261218072500 +0000" channel="OasisTV.co@SD">
-    <title>х/ф Правила съема Метод Хитча (2005)</title>
-    <desc>Алекс «Хитч» Хитченс знает секреты завоевания женщин. У него еще ни разу не было неудач и он охотно делится своими знаниями с другими мужчинами, сделав таким образом бизнес. Однажды к нему обращается скромный бухгалтер Альберт, который влюблен в свою клиентку Аллегру. Аллегра – девушка непростая и очень известная, так что шансов у Альберта практически нет. Но Хитч берет это сложное дело в свои рук</desc>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261218072500 +0000" stop="20261218091300 +0000" channel="OasisTV.co@SD">
-    <title>х/ф Предложение (2009)</title>
-    <desc>Эндрю Пэкстон давно мечтает о должности редактора в крупном издательстве, в котором он работает всего лишь помощником жесткой и деспотичной Маргарет Тэйт. Но, кажется, судьба улыбается ему. Маргарет – гражданка Канады, и когда ее рабочая виза заканчивается, ей грозит депортация на родину. Она не намерена терять столь хорошую работу, и придумывает план – Эндрю должен жениться на ней. Идея, поначалу</desc>
+  <programme start="20261218064100 +0000" stop="20261218082600 +0000" channel="OasisTV.co@SD">
+    <title>х/ф Меган – К вашим услугам (2024)</title>
+    <desc>Меган – высокотехнологичный робот-андроид, разработанный для того, чтобы жить в семьях, заботиться о доме и домочадцах. Именно такая хранительница очага становится незаменимой помощницей для Ника и его дочки, пока его жена находится в больнице в тяжелом состоянии. Но однажды что-то идет не так – Меган становится слишком самостоятельной и начинает преследовать собственные цели. Ей хочется получить</desc>
     <date>20261218</date>
     <audio>
       <stereo>stereo</stereo>
@@ -4876,36 +4786,6 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261217190000 +0000" stop="20261217200000 +0000" channel="RCNNovelas.co@SD">
-    <title>Francisco, el matemático</title>
-  </programme>
-  <programme start="20261217200000 +0000" stop="20261217210000 +0000" channel="RCNNovelas.co@SD">
-    <title>Chepe fortuna</title>
-  </programme>
-  <programme start="20261217210000 +0000" stop="20261217220000 +0000" channel="RCNNovelas.co@SD">
-    <title>Regreso a la Guaca</title>
-  </programme>
-  <programme start="20261217220000 +0000" stop="20261217230000 +0000" channel="RCNNovelas.co@SD">
-    <title>Así es la vida</title>
-  </programme>
-  <programme start="20261217230000 +0000" stop="20261218000000 +0000" channel="RCNNovelas.co@SD">
-    <title>Novia para dos</title>
-  </programme>
-  <programme start="20261218000000 +0000" stop="20261218010000 +0000" channel="RCNNovelas.co@SD">
-    <title>El Joé</title>
-  </programme>
-  <programme start="20261218010000 +0000" stop="20261218020000 +0000" channel="RCNNovelas.co@SD">
-    <title>Francisco, el matemático</title>
-  </programme>
-  <programme start="20261218020000 +0000" stop="20261218030000 +0000" channel="RCNNovelas.co@SD">
-    <title>Chepe fortuna</title>
-  </programme>
-  <programme start="20261218030000 +0000" stop="20261218040000 +0000" channel="RCNNovelas.co@SD">
-    <title>Regreso a la Guaca</title>
-  </programme>
-  <programme start="20261218040000 +0000" stop="20261218050000 +0000" channel="RCNNovelas.co@SD">
-    <title>Así es la vida</title>
-  </programme>
   <programme start="20261218050000 +0000" stop="20261218060000 +0000" channel="RCNNovelas.co@SD">
     <title>Novia para dos</title>
   </programme>
@@ -5002,38 +4882,14 @@
   <programme start="20261219230000 +0000" stop="20261220040000 +0000" channel="RCNNovelas.co@SD">
     <title>Francisco, el matemático</title>
   </programme>
-  <programme start="20261217193000 +0000" stop="20261217200000 +0000" channel="Cablenoticias.co@SD">
-    <title>Actualidad en análisis</title>
+  <programme start="20261220040000 +0000" stop="20261220050000 +0000" channel="RCNNovelas.co@SD">
+    <title>El Joé</title>
   </programme>
-  <programme start="20261217200000 +0000" stop="20261217210000 +0000" channel="Cablenoticias.co@SD">
-    <title>Cable noticias a las 3</title>
+  <programme start="20261220050000 +0000" stop="20261220090000 +0000" channel="RCNNovelas.co@SD">
+    <title>El Joé</title>
   </programme>
-  <programme start="20261217210000 +0000" stop="20261217220000 +0000" channel="Cablenoticias.co@SD">
-    <title>Especiales</title>
-  </programme>
-  <programme start="20261217220000 +0000" stop="20261217230000 +0000" channel="Cablenoticias.co@SD">
-    <title>La otra cara de la moneda</title>
-  </programme>
-  <programme start="20261217230000 +0000" stop="20261218000000 +0000" channel="Cablenoticias.co@SD">
-    <title>Cable noticias - Edición central</title>
-  </programme>
-  <programme start="20261218000000 +0000" stop="20261218010000 +0000" channel="Cablenoticias.co@SD">
-    <title>Hoy en el mundo</title>
-  </programme>
-  <programme start="20261218010000 +0000" stop="20261218020000 +0000" channel="Cablenoticias.co@SD">
-    <title>La otra cara de la moneda</title>
-  </programme>
-  <programme start="20261218020000 +0000" stop="20261218030000 +0000" channel="Cablenoticias.co@SD">
-    <title>Cable noticias - Edición central</title>
-  </programme>
-  <programme start="20261218030000 +0000" stop="20261218033000 +0000" channel="Cablenoticias.co@SD">
-    <title>Actualidad en análisis</title>
-  </programme>
-  <programme start="20261218033000 +0000" stop="20261218043000 +0000" channel="Cablenoticias.co@SD">
-    <title>La otra cara de la moneda</title>
-  </programme>
-  <programme start="20261218043000 +0000" stop="20261218053000 +0000" channel="Cablenoticias.co@SD">
-    <title>Cable noticias - Edición central</title>
+  <programme start="20261220090000 +0000" stop="20261220130000 +0000" channel="RCNNovelas.co@SD">
+    <title>Novia para dos</title>
   </programme>
   <programme start="20261218053000 +0000" stop="20261218060000 +0000" channel="Cablenoticias.co@SD">
     <title>Actualidad en análisis</title>
@@ -5212,96 +5068,62 @@
   <programme start="20261220013000 +0000" stop="20261220020000 +0000" channel="Cablenoticias.co@SD">
     <title>¿Cómo te afecta?</title>
   </programme>
-  <programme start="20261217180000 +0000" stop="20261217200000 +0000" channel="NoticiasRCN.co@SD">
-    <title>Noticias RCN</title>
-    <desc>Todos los sucesos actuales de política, clima, negocios, análisis y los últimos acontecimientos.</desc>
-    <category lang="es">En Español</category>
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <date>20141213</date>
-    <rating><value>TV-14</value></rating>
+  <programme start="20261220020000 +0000" stop="20261220023000 +0000" channel="Cablenoticias.co@SD">
+    <title>Al derecho</title>
   </programme>
-  <programme start="20261217200000 +0000" stop="20261217210000 +0000" channel="NoticiasRCN.co@SD">
-    <title>El informativo</title>
-    <desc>Las noticias de América Latina y el mundo, con los puntos de vista de expertos, analistas y corresponsales.</desc>
-    <category lang="es">En Español</category>
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <date>20081109</date>
-    <rating><value>TV-14</value></rating>
+  <programme start="20261220023000 +0000" stop="20261220030000 +0000" channel="Cablenoticias.co@SD">
+    <title>Primer plano</title>
   </programme>
-  <programme start="20261217210000 +0000" stop="20261217220000 +0000" channel="NoticiasRCN.co@SD">
-    <title>Noticias RCN</title>
-    <desc>Todos los sucesos actuales de política, clima, negocios, análisis y los últimos acontecimientos.</desc>
-    <category lang="es">En Español</category>
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <date>20141213</date>
-    <rating><value>TV-14</value></rating>
+  <programme start="20261220030000 +0000" stop="20261220033000 +0000" channel="Cablenoticias.co@SD">
+    <title>Actualidad en análisis</title>
   </programme>
-  <programme start="20261217220000 +0000" stop="20261217230000 +0000" channel="NoticiasRCN.co@SD">
-    <title>El informativo</title>
-    <desc>Las noticias de América Latina y el mundo, con los puntos de vista de expertos, analistas y corresponsales.</desc>
-    <category lang="es">En Español</category>
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <date>20081109</date>
-    <rating><value>TV-14</value></rating>
+  <programme start="20261220033000 +0000" stop="20261220040000 +0000" channel="Cablenoticias.co@SD">
+    <title>Pulso económico</title>
   </programme>
-  <programme start="20261217230000 +0000" stop="20261218000000 +0000" channel="NoticiasRCN.co@SD">
-    <title>Noticias RCN</title>
-    <desc>Todos los sucesos actuales de política, clima, negocios, análisis y los últimos acontecimientos.</desc>
-    <category lang="es">En Español</category>
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <date>20141213</date>
-    <rating><value>TV-14</value></rating>
+  <programme start="20261220040000 +0000" stop="20261220043000 +0000" channel="Cablenoticias.co@SD">
+    <title>Visión futuro</title>
   </programme>
-  <programme start="20261218000000 +0000" stop="20261218010000 +0000" channel="NoticiasRCN.co@SD">
-    <title>El informativo</title>
-    <desc>Las noticias de América Latina y el mundo, con los puntos de vista de expertos, analistas y corresponsales.</desc>
-    <category lang="es">En Español</category>
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <date>20081109</date>
-    <rating><value>TV-14</value></rating>
+  <programme start="20261220043000 +0000" stop="20261220050000 +0000" channel="Cablenoticias.co@SD">
+    <title>Deportes Cablenoticias</title>
   </programme>
-  <programme start="20261218010000 +0000" stop="20261218020000 +0000" channel="NoticiasRCN.co@SD">
-    <title>Noticias RCN</title>
-    <desc>Todos los sucesos actuales de política, clima, negocios, análisis y los últimos acontecimientos.</desc>
-    <category lang="es">En Español</category>
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <date>20141213</date>
-    <rating><value>TV-14</value></rating>
+  <programme start="20261220050000 +0000" stop="20261220060000 +0000" channel="Cablenoticias.co@SD">
+    <title>La otra cara de la moneda</title>
   </programme>
-  <programme start="20261218020000 +0000" stop="20261218030000 +0000" channel="NoticiasRCN.co@SD">
-    <title>El informativo</title>
-    <desc>Las noticias de América Latina y el mundo, con los puntos de vista de expertos, analistas y corresponsales.</desc>
-    <category lang="es">En Español</category>
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <date>20081109</date>
-    <rating><value>TV-14</value></rating>
+  <programme start="20261220060000 +0000" stop="20261220063000 +0000" channel="Cablenoticias.co@SD">
+    <title>Testigo directo</title>
   </programme>
-  <programme start="20261218030000 +0000" stop="20261218043000 +0000" channel="NoticiasRCN.co@SD">
-    <title>La FM Más fútbol</title>
-    <desc>Un resumen del programa más escuchado de la radio con toda la actualidad del deporte, análisis, debate y el mejor entretenimiento.</desc>
-    <category lang="es">En Español</category>
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <date>20261201</date>
-    <rating><value>TV-14</value></rating>
+  <programme start="20261220063000 +0000" stop="20261220070000 +0000" channel="Cablenoticias.co@SD">
+    <title>Primer plano</title>
   </programme>
-  <programme start="20261218043000 +0000" stop="20261218050000 +0000" channel="NoticiasRCN.co@SD">
-    <title>Deportistas de lujo</title>
-    <sub-title>Episode 1</sub-title>
-    <desc>Programa enfocado en conocer más detalladamente a los protagonistas que se destacan en las diferentes disciplinas deportivas.</desc>
-    <category lang="es">En Español</category>
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <date>20220220</date>
-    <rating><value>TV-14</value></rating>
+  <programme start="20261220070000 +0000" stop="20261220073000 +0000" channel="Cablenoticias.co@SD">
+    <title>Al derecho</title>
+  </programme>
+  <programme start="20261220073000 +0000" stop="20261220080000 +0000" channel="Cablenoticias.co@SD">
+    <title>TV agro noticias</title>
+  </programme>
+  <programme start="20261220080000 +0000" stop="20261220083000 +0000" channel="Cablenoticias.co@SD">
+    <title>Testigo directo</title>
+  </programme>
+  <programme start="20261220083000 +0000" stop="20261220090000 +0000" channel="Cablenoticias.co@SD">
+    <title>Pulso económico</title>
+  </programme>
+  <programme start="20261220090000 +0000" stop="20261220093000 +0000" channel="Cablenoticias.co@SD">
+    <title>CCTV China - El frente</title>
+  </programme>
+  <programme start="20261220093000 +0000" stop="20261220100000 +0000" channel="Cablenoticias.co@SD">
+    <title>Deportes Cablenoticias</title>
+  </programme>
+  <programme start="20261220100000 +0000" stop="20261220103000 +0000" channel="Cablenoticias.co@SD">
+    <title>Noticias Uno</title>
+  </programme>
+  <programme start="20261220103000 +0000" stop="20261220110000 +0000" channel="Cablenoticias.co@SD">
+    <title>Fuerza latina</title>
+  </programme>
+  <programme start="20261220110000 +0000" stop="20261220113000 +0000" channel="Cablenoticias.co@SD">
+    <title>Deportes Cablenoticias</title>
+  </programme>
+  <programme start="20261220113000 +0000" stop="20261220120000 +0000" channel="Cablenoticias.co@SD">
+    <title>Cablenoticias fin de semana</title>
   </programme>
   <programme start="20261218050000 +0000" stop="20261218060000 +0000" channel="NoticiasRCN.co@SD">
     <title>El informativo</title>
@@ -5466,33 +5288,222 @@
     <date>20141213</date>
     <rating><value>TV-14</value></rating>
   </programme>
-  <programme start="20261217190000 +0000" stop="20261217210000 +0000" channel="NTN24.co@SD">
-    <title>Club de Prensa</title>
-  </programme>
-  <programme start="20261217210000 +0000" stop="20261217230000 +0000" channel="NTN24.co@SD">
-    <title>La tarde</title>
-  </programme>
-  <programme start="20261217230000 +0000" stop="20261218000000 +0000" channel="NTN24.co@SD">
-    <title>La noche</title>
-  </programme>
-  <programme start="20261218000000 +0000" stop="20261218010000 +0000" channel="NTN24.co@SD">
-    <title>El informativo 2</title>
-  </programme>
-  <programme start="20261218010000 +0000" stop="20261218030000 +0000" channel="NTN24.co@SD">
-    <title>Live: El informativo</title>
+  <programme start="20261219000000 +0000" stop="20261219010000 +0000" channel="NoticiasRCN.co@SD">
+    <title>El informativo</title>
     <desc>Las noticias de América Latina y el mundo, con los puntos de vista de expertos, analistas y corresponsales.</desc>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+    <category lang="es">En Español</category>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <date>20081109</date>
+    <rating><value>TV-14</value></rating>
   </programme>
-  <programme start="20261218030000 +0000" stop="20261218050000 +0000" channel="NTN24.co@SD">
-    <title>Live: Club de prensa</title>
-    <desc>Periodistas y analistas internacionales comentan las noticias más importantes del mundo. En directo desde Washington.</desc>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261219010000 +0000" stop="20261219020000 +0000" channel="NoticiasRCN.co@SD">
+    <title>Noticias RCN</title>
+    <desc>Todos los sucesos actuales de política, clima, negocios, análisis y los últimos acontecimientos.</desc>
+    <category lang="es">En Español</category>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <date>20141213</date>
+    <rating><value>TV-14</value></rating>
+  </programme>
+  <programme start="20261219020000 +0000" stop="20261219030000 +0000" channel="NoticiasRCN.co@SD">
+    <title>El informativo</title>
+    <desc>Las noticias de América Latina y el mundo, con los puntos de vista de expertos, analistas y corresponsales.</desc>
+    <category lang="es">En Español</category>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <date>20081109</date>
+    <rating><value>TV-14</value></rating>
+  </programme>
+  <programme start="20261219030000 +0000" stop="20261219040000 +0000" channel="NoticiasRCN.co@SD">
+    <title>La FM Más fútbol</title>
+    <desc>Un resumen del programa más escuchado de la radio con toda la actualidad del deporte, análisis, debate y el mejor entretenimiento.</desc>
+    <category lang="es">En Español</category>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <date>20261201</date>
+    <rating><value>TV-14</value></rating>
+  </programme>
+  <programme start="20261219040000 +0000" stop="20261219050000 +0000" channel="NoticiasRCN.co@SD">
+    <title>Noticias RCN</title>
+    <desc>Todos los sucesos actuales de política, clima, negocios, análisis y los últimos acontecimientos.</desc>
+    <category lang="es">En Español</category>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <date>20141213</date>
+    <rating><value>TV-14</value></rating>
+  </programme>
+  <programme start="20261219050000 +0000" stop="20261219060000 +0000" channel="NoticiasRCN.co@SD">
+    <title>El informativo</title>
+    <desc>Las noticias de América Latina y el mundo, con los puntos de vista de expertos, analistas y corresponsales.</desc>
+    <category lang="es">En Español</category>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <date>20081109</date>
+    <rating><value>TV-14</value></rating>
+  </programme>
+  <programme start="20261219060000 +0000" stop="20261219070000 +0000" channel="NoticiasRCN.co@SD">
+    <title>Noticias RCN</title>
+    <desc>Todos los sucesos actuales de política, clima, negocios, análisis y los últimos acontecimientos.</desc>
+    <category lang="es">En Español</category>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <date>20141213</date>
+    <rating><value>TV-14</value></rating>
+  </programme>
+  <programme start="20261219070000 +0000" stop="20261219080000 +0000" channel="NoticiasRCN.co@SD">
+    <title>La FM Más fútbol</title>
+    <desc>Un resumen del programa más escuchado de la radio con toda la actualidad del deporte, análisis, debate y el mejor entretenimiento.</desc>
+    <category lang="es">En Español</category>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <date>20261201</date>
+    <rating><value>TV-14</value></rating>
+  </programme>
+  <programme start="20261219080000 +0000" stop="20261219090000 +0000" channel="NoticiasRCN.co@SD">
+    <title>El informativo</title>
+    <desc>Las noticias de América Latina y el mundo, con los puntos de vista de expertos, analistas y corresponsales.</desc>
+    <category lang="es">En Español</category>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <date>20081109</date>
+    <rating><value>TV-14</value></rating>
+  </programme>
+  <programme start="20261219090000 +0000" stop="20261219100000 +0000" channel="NoticiasRCN.co@SD">
+    <title>Noticias RCN</title>
+    <desc>Todos los sucesos actuales de política, clima, negocios, análisis y los últimos acontecimientos.</desc>
+    <category lang="es">En Español</category>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <date>20141213</date>
+    <rating><value>TV-14</value></rating>
+  </programme>
+  <programme start="20261219100000 +0000" stop="20261219110000 +0000" channel="NoticiasRCN.co@SD">
+    <title>La FM Más fútbol</title>
+    <desc>Un resumen del programa más escuchado de la radio con toda la actualidad del deporte, análisis, debate y el mejor entretenimiento.</desc>
+    <category lang="es">En Español</category>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <date>20261201</date>
+    <rating><value>TV-14</value></rating>
+  </programme>
+  <programme start="20261219110000 +0000" stop="20261219120000 +0000" channel="NoticiasRCN.co@SD">
+    <title>Noticias RCN</title>
+    <desc>Todos los sucesos actuales de política, clima, negocios, análisis y los últimos acontecimientos.</desc>
+    <category lang="es">En Español</category>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <date>20141213</date>
+    <rating><value>TV-14</value></rating>
+  </programme>
+  <programme start="20261219120000 +0000" stop="20261219130000 +0000" channel="NoticiasRCN.co@SD">
+    <title>El informativo</title>
+    <desc>Las noticias de América Latina y el mundo, con los puntos de vista de expertos, analistas y corresponsales.</desc>
+    <category lang="es">En Español</category>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <date>20081109</date>
+    <rating><value>TV-14</value></rating>
+  </programme>
+  <programme start="20261219130000 +0000" stop="20261219140000 +0000" channel="NoticiasRCN.co@SD">
+    <title>Noticias RCN</title>
+    <desc>Todos los sucesos actuales de política, clima, negocios, análisis y los últimos acontecimientos.</desc>
+    <category lang="es">En Español</category>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <date>20141213</date>
+    <rating><value>TV-14</value></rating>
+  </programme>
+  <programme start="20261219140000 +0000" stop="20261219150000 +0000" channel="NoticiasRCN.co@SD">
+    <title>El informativo</title>
+    <desc>Las noticias de América Latina y el mundo, con los puntos de vista de expertos, analistas y corresponsales.</desc>
+    <category lang="es">En Español</category>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <date>20081109</date>
+    <rating><value>TV-14</value></rating>
+  </programme>
+  <programme start="20261219150000 +0000" stop="20261219160000 +0000" channel="NoticiasRCN.co@SD">
+    <title>Noticias RCN</title>
+    <desc>Todos los sucesos actuales de política, clima, negocios, análisis y los últimos acontecimientos.</desc>
+    <category lang="es">En Español</category>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <date>20141213</date>
+    <rating><value>TV-14</value></rating>
+  </programme>
+  <programme start="20261219160000 +0000" stop="20261219170000 +0000" channel="NoticiasRCN.co@SD">
+    <title>El informativo</title>
+    <desc>Las noticias de América Latina y el mundo, con los puntos de vista de expertos, analistas y corresponsales.</desc>
+    <category lang="es">En Español</category>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <date>20081109</date>
+    <rating><value>TV-14</value></rating>
+  </programme>
+  <programme start="20261219170000 +0000" stop="20261219180000 +0000" channel="NoticiasRCN.co@SD">
+    <title>Noticias RCN</title>
+    <desc>Todos los sucesos actuales de política, clima, negocios, análisis y los últimos acontecimientos.</desc>
+    <category lang="es">En Español</category>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <date>20141213</date>
+    <rating><value>TV-14</value></rating>
+  </programme>
+  <programme start="20261219180000 +0000" stop="20261219190000 +0000" channel="NoticiasRCN.co@SD">
+    <title>El informativo</title>
+    <desc>Las noticias de América Latina y el mundo, con los puntos de vista de expertos, analistas y corresponsales.</desc>
+    <category lang="es">En Español</category>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <date>20081109</date>
+    <rating><value>TV-14</value></rating>
+  </programme>
+  <programme start="20261219190000 +0000" stop="20261219200000 +0000" channel="NoticiasRCN.co@SD">
+    <title>Noticias RCN</title>
+    <desc>Todos los sucesos actuales de política, clima, negocios, análisis y los últimos acontecimientos.</desc>
+    <category lang="es">En Español</category>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <date>20141213</date>
+    <rating><value>TV-14</value></rating>
+  </programme>
+  <programme start="20261219200000 +0000" stop="20261219210000 +0000" channel="NoticiasRCN.co@SD">
+    <title>El informativo</title>
+    <desc>Las noticias de América Latina y el mundo, con los puntos de vista de expertos, analistas y corresponsales.</desc>
+    <category lang="es">En Español</category>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <date>20081109</date>
+    <rating><value>TV-14</value></rating>
+  </programme>
+  <programme start="20261219210000 +0000" stop="20261219220000 +0000" channel="NoticiasRCN.co@SD">
+    <title>Noticias RCN</title>
+    <desc>Todos los sucesos actuales de política, clima, negocios, análisis y los últimos acontecimientos.</desc>
+    <category lang="es">En Español</category>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <date>20141213</date>
+    <rating><value>TV-14</value></rating>
+  </programme>
+  <programme start="20261219220000 +0000" stop="20261219230000 +0000" channel="NoticiasRCN.co@SD">
+    <title>El informativo</title>
+    <desc>Las noticias de América Latina y el mundo, con los puntos de vista de expertos, analistas y corresponsales.</desc>
+    <category lang="es">En Español</category>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <date>20081109</date>
+    <rating><value>TV-14</value></rating>
+  </programme>
+  <programme start="20261219230000 +0000" stop="20261220000000 +0000" channel="NoticiasRCN.co@SD">
+    <title>Deportistas de lujo</title>
+    <sub-title>Episode 1</sub-title>
+    <desc>Programa enfocado en conocer más detalladamente a los protagonistas que se destacan en las diferentes disciplinas deportivas.</desc>
+    <category lang="es">En Español</category>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <date>20220220</date>
+    <rating><value>TV-14</value></rating>
   </programme>
   <programme start="20261218050000 +0000" stop="20261218070000 +0000" channel="NTN24.co@SD">
     <title>Live: La tarde</title>
@@ -5825,71 +5836,85 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261217190500 +0000" stop="20261217200000 +0000" channel="SenalColombia.co@SD">
-    <title>El juego de la vida</title>
+  <programme start="20261220020000 +0000" stop="20261220040000 +0000" channel="NTN24.co@SD">
+    <title>Club de prensa</title>
+    <desc>Periodistas y analistas internacionales comentan las noticias más importantes del mundo. En directo desde Washington.</desc>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261217200000 +0000" stop="20261217200500 +0000" channel="SenalColombia.co@SD">
-    <title>Avance informativo</title>
+  <programme start="20261220040000 +0000" stop="20261220050000 +0000" channel="NTN24.co@SD">
+    <title>El informativo</title>
+    <desc>Las noticias de América Latina y el mundo, con los puntos de vista de expertos, analistas y corresponsales.</desc>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261217200500 +0000" stop="20261217203000 +0000" channel="SenalColombia.co@SD">
-    <title>Músicas para salvar el mundo</title>
+  <programme start="20261220050000 +0000" stop="20261220070000 +0000" channel="NTN24.co@SD">
+    <title>Live: La tarde FDS</title>
+    <desc>Una revisión informativa semanal con análisis e investigaciones junto a expertos, pensadores y políticos destacados.</desc>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261217203000 +0000" stop="20261217210000 +0000" channel="SenalColombia.co@SD">
-    <title>Expedición cóndor de Los Andes</title>
+  <programme start="20261220070000 +0000" stop="20261220073000 +0000" channel="NTN24.co@SD">
+    <title>Mesa de periodistas con Yoelí Ramírez</title>
+    <desc>Yoelí Ramírez y un destacado grupo de periodistas analizan lo más relevante de la actualidad mexicana e internacional.</desc>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261217210000 +0000" stop="20261217210500 +0000" channel="SenalColombia.co@SD">
-    <title>Avance informativo</title>
+  <programme start="20261220073000 +0000" stop="20261220080000 +0000" channel="NTN24.co@SD">
+    <title>Razón de Estado</title>
+    <desc>Un espacio de análisis, opinión y entrevistas con un fuerte compromiso con la libertad, la democracia y el Estado de derecho.</desc>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261217210500 +0000" stop="20261217220000 +0000" channel="SenalColombia.co@SD">
-    <title>Territorio mágico</title>
+  <programme start="20261220080000 +0000" stop="20261220090000 +0000" channel="NTN24.co@SD">
+    <title>Live: El informativo</title>
+    <desc>Las noticias de América Latina y el mundo, con los puntos de vista de expertos, analistas y corresponsales.</desc>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261217220000 +0000" stop="20261217220500 +0000" channel="SenalColombia.co@SD">
-    <title>Avance informativo</title>
+  <programme start="20261220090000 +0000" stop="20261220100000 +0000" channel="NTN24.co@SD">
+    <title>Nuestra Tele Deportes</title>
+    <desc>Noticiero sobre todas las disciplinas deportivas.</desc>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261217220500 +0000" stop="20261217221500 +0000" channel="SenalColombia.co@SD">
-    <title>Locos Lab</title>
+  <programme start="20261220100000 +0000" stop="20261220110000 +0000" channel="NTN24.co@SD">
+    <title>El informativo</title>
+    <desc>Las noticias de América Latina y el mundo, con los puntos de vista de expertos, analistas y corresponsales.</desc>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261217221500 +0000" stop="20261217223000 +0000" channel="SenalColombia.co@SD">
-    <title>Mr. Trance</title>
+  <programme start="20261220110000 +0000" stop="20261220113000 +0000" channel="NTN24.co@SD">
+    <title>Lo mejor de efecto Naím</title>
+    <desc>El más original análisis y las entrevistas con los protagonistas más influyentes del acontecer internacional se combinan para ofrecer una visión única sobre la manera como cambia el mundo.</desc>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261217223000 +0000" stop="20261217224500 +0000" channel="SenalColombia.co@SD">
-    <title>Puerto papel</title>
-  </programme>
-  <programme start="20261217224500 +0000" stop="20261217230000 +0000" channel="SenalColombia.co@SD">
-    <title>Emoticones</title>
-  </programme>
-  <programme start="20261217230000 +0000" stop="20261217230500 +0000" channel="SenalColombia.co@SD">
-    <title>Avance informativo</title>
-  </programme>
-  <programme start="20261217230500 +0000" stop="20261218000000 +0000" channel="SenalColombia.co@SD">
-    <title>Romeo y Buseta</title>
-  </programme>
-  <programme start="20261218000000 +0000" stop="20261218010000 +0000" channel="SenalColombia.co@SD">
-    <title>RTVC Ahora</title>
-  </programme>
-  <programme start="20261218010000 +0000" stop="20261218013000 +0000" channel="SenalColombia.co@SD">
-    <title>Dr. Faga</title>
-  </programme>
-  <programme start="20261218013000 +0000" stop="20261218020000 +0000" channel="SenalColombia.co@SD">
-    <title>5 maneras de reconocer a un colombiano</title>
-  </programme>
-  <programme start="20261218020000 +0000" stop="20261218023000 +0000" channel="SenalColombia.co@SD">
-    <title>Danza Colombia - Trayecto río Magdalena</title>
-  </programme>
-  <programme start="20261218023000 +0000" stop="20261218030000 +0000" channel="SenalColombia.co@SD">
-    <title>Diálogos</title>
-  </programme>
-  <programme start="20261218030000 +0000" stop="20261218033000 +0000" channel="SenalColombia.co@SD">
-    <title>La de Troya</title>
-  </programme>
-  <programme start="20261218033000 +0000" stop="20261218040000 +0000" channel="SenalColombia.co@SD">
-    <title>La de Troya</title>
-  </programme>
-  <programme start="20261218040000 +0000" stop="20261218050000 +0000" channel="SenalColombia.co@SD">
-    <title>Revivamos nuestra historia: Bolívar, el hombre de las dificultades</title>
-  </programme>
-  <programme start="20261218050000 +0000" stop="20261218053000 +0000" channel="SenalColombia.co@SD">
-    <title>Patrulla médica</title>
+  <programme start="20261220113000 +0000" stop="20261220120000 +0000" channel="NTN24.co@SD">
+    <title>Click verde</title>
+    <desc>Un espacio para fomentar el cuidado del planeta y sus especies. Consejos de expertos, reportes periodísticos y lo más relevante del panorama ecológico actual.</desc>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
   <programme start="20261218053000 +0000" stop="20261218060000 +0000" channel="SenalColombia.co@SD">
     <title>Patrulla médica</title>
@@ -6188,20 +6213,44 @@
   <programme start="20261220010000 +0000" stop="20261220020000 +0000" channel="SenalColombia.co@SD">
     <title>Celebración navideña</title>
   </programme>
-  <programme start="20261217190000 +0000" stop="20261218000000 +0000" channel="TeleNostalgia.co@SD">
-    <title>Programación videos</title>
+  <programme start="20261220020000 +0000" stop="20261220023000 +0000" channel="SenalColombia.co@SD">
+    <title>Mi día de fiesta</title>
   </programme>
-  <programme start="20261218000000 +0000" stop="20261218010000 +0000" channel="TeleNostalgia.co@SD">
-    <title>Con sentimiento popular</title>
+  <programme start="20261220023000 +0000" stop="20261220030000 +0000" channel="SenalColombia.co@SD">
+    <title>Mi día de fiesta</title>
   </programme>
-  <programme start="20261218010000 +0000" stop="20261218020000 +0000" channel="TeleNostalgia.co@SD">
-    <title>Programación videos</title>
+  <programme start="20261220030000 +0000" stop="20261220040000 +0000" channel="SenalColombia.co@SD">
+    <title>El espejo / Amor al cine</title>
   </programme>
-  <programme start="20261218020000 +0000" stop="20261218030000 +0000" channel="TeleNostalgia.co@SD">
-    <title>Especiales Tele Nostalgia</title>
+  <programme start="20261220040000 +0000" stop="20261220050000 +0000" channel="SenalColombia.co@SD">
+    <title>Revivamos nuestra historia: Bolívar, el hombre de las dificultades</title>
   </programme>
-  <programme start="20261218030000 +0000" stop="20261218040000 +0000" channel="TeleNostalgia.co@SD">
-    <title>Estudio abierto</title>
+  <programme start="20261220050000 +0000" stop="20261220053000 +0000" channel="SenalColombia.co@SD">
+    <title>La tonga</title>
+  </programme>
+  <programme start="20261220053000 +0000" stop="20261220063000 +0000" channel="SenalColombia.co@SD">
+    <title>Coronel en su laberinto</title>
+  </programme>
+  <programme start="20261220063000 +0000" stop="20261220073000 +0000" channel="SenalColombia.co@SD">
+    <title>Extramuros</title>
+  </programme>
+  <programme start="20261220073000 +0000" stop="20261220080000 +0000" channel="SenalColombia.co@SD">
+    <title>Señal literaria</title>
+  </programme>
+  <programme start="20261220080000 +0000" stop="20261220083000 +0000" channel="SenalColombia.co@SD">
+    <title>En clave</title>
+  </programme>
+  <programme start="20261220083000 +0000" stop="20261220100000 +0000" channel="SenalColombia.co@SD">
+    <title>Todo lo que vemos</title>
+  </programme>
+  <programme start="20261220100000 +0000" stop="20261220110000 +0000" channel="SenalColombia.co@SD">
+    <title>Ciudadanos inteligentes</title>
+  </programme>
+  <programme start="20261220110000 +0000" stop="20261220113000 +0000" channel="SenalColombia.co@SD">
+    <title>Akumaja</title>
+  </programme>
+  <programme start="20261220113000 +0000" stop="20261220120000 +0000" channel="SenalColombia.co@SD">
+    <title>Dachi Drúa</title>
   </programme>
   <programme start="20261218040000 +0000" stop="20261218103000 +0000" channel="TeleNostalgia.co@SD">
     <title>Programación videos</title>
@@ -6250,5 +6299,14 @@
   </programme>
   <programme start="20261220010000 +0000" stop="20261220020000 +0000" channel="TeleNostalgia.co@SD">
     <title>El mano a mano</title>
+  </programme>
+  <programme start="20261220020000 +0000" stop="20261220030000 +0000" channel="TeleNostalgia.co@SD">
+    <title>Programación videos</title>
+  </programme>
+  <programme start="20261220030000 +0000" stop="20261220050000 +0000" channel="TeleNostalgia.co@SD">
+    <title>Programación de videos populares</title>
+  </programme>
+  <programme start="20261220050000 +0000" stop="20261220150000 +0000" channel="TeleNostalgia.co@SD">
+    <title>Programación videos</title>
   </programme>
 </tv>
