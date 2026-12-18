@@ -2451,7 +2451,7 @@ window.SITE_DATA = {
    {
     "name": "International",
     "channels": 3085,
-    "backups": 371,
+    "backups": 372,
     "samples": [
      "Суспільне Суми Ⓢ",
      "Суспільне Хмельницький Ⓢ",
@@ -3246,7 +3246,7 @@ window.SITE_DATA = {
    {
     "name": "Int. Europa",
     "channels": 7,
-    "backups": 1,
+    "backups": 0,
     "samples": [
      "BR Bayerischer Alemania DE",
      "Channel 24 Ucrania",

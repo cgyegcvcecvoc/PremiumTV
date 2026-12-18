@@ -1,6 +1,6 @@
 # Category shelf
 
-- **Shelf rebuilt:** 2026-12-18 01:50 UTC (2026-12-17 08:50 PM EST) — _scheduled guide build_
+- **Shelf rebuilt:** 2026-12-18 11:19 UTC (2026-12-18 06:19 AM EST) — _category shelf_
 - **Sources:** [`playlists/PremiumTV.m3u`](../playlists/PremiumTV.m3u) for `All/`, [`playlists/live/USA.m3u`](../playlists/live/USA.m3u) for `USA.m3u` and `USA/`
 - **Order:** Sports -> Lifestyle -> Fox Channels -> CBS -> NBC -> NBC Sports Channels -> Cartoons -> PBS -> Game Shows (each followed by its own Backups group), then the long tail by size, `Other` last — the published order from `scripts/categorize.py`.
 - **One entry per channel:** a channel's spare feeds sit right after it in its `<category> Backups` group, best quality first.
@@ -15,7 +15,7 @@ Every file here is a slice of an already published playlist: same channels, same
 |---|---|---:|---|
 | 1 | Sports | 132 | [`Sports.m3u`](USA/Sports.m3u) |
 | 2 | Sports Backups | 132 | [`Sports_Backups.m3u`](USA/Sports_Backups.m3u) |
-| 3 | Lifestyle | 157 | [`Lifestyle.m3u`](USA/Lifestyle.m3u) |
+| 3 | Lifestyle | 158 | [`Lifestyle.m3u`](USA/Lifestyle.m3u) |
 | 4 | Lifestyle Backups | 134 | [`Lifestyle_Backups.m3u`](USA/Lifestyle_Backups.m3u) |
 | 5 | Fox Channels | 40 | [`Fox_Channels.m3u`](USA/Fox_Channels.m3u) |
 | 6 | Fox Channels Backups | 16 | [`Fox_Channels_Backups.m3u`](USA/Fox_Channels_Backups.m3u) |
@@ -73,8 +73,7 @@ Every file here is a slice of an already published playlist: same channels, same
 | 58 | Canada | 4 | [`Canada.m3u`](USA/Canada.m3u) |
 | 59 | Canada Backups | 12 | [`Canada_Backups.m3u`](USA/Canada_Backups.m3u) |
 | 60 | United Kingdom Backups | 4 | [`United_Kingdom_Backups.m3u`](USA/United_Kingdom_Backups.m3u) |
-| 61 | Reality Backups | 12 | [`Reality_Backups.m3u`](USA/Reality_Backups.m3u) |
-| 62 | Other | 8 | [`Other.m3u`](USA/Other.m3u) |
+| 61 | Other | 8 | [`Other.m3u`](USA/Other.m3u) |
 
 Groups smaller than 3 channels keep no file of their own (they would be a one-link playlist) - they stay in `USA.m3u`, which always holds every US channel.
 
@@ -103,7 +102,7 @@ One file per category for the whole library (US channels first inside a category
 | 17 | Game Shows | 41 | [`Game_Shows.m3u`](All/Game_Shows.m3u) |
 | 18 | Game Shows Backups | 52 | [`Game_Shows_Backups.m3u`](All/Game_Shows_Backups.m3u) |
 | 19 | International | 3085 | [`International.m3u`](All/International.m3u) |
-| 20 | International Backups | 371 | [`International_Backups.m3u`](All/International_Backups.m3u) |
+| 20 | International Backups | 372 | [`International_Backups.m3u`](All/International_Backups.m3u) |
 | 21 | News | 1125 | [`News.m3u`](All/News.m3u) |
 | 22 | News Backups | 408 | [`News_Backups.m3u`](All/News_Backups.m3u) |
 | 23 | Music | 1051 | [`Music.m3u`](All/Music.m3u) |

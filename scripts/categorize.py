@@ -1324,6 +1324,14 @@ SINGLETON_FOLDS: dict[str, str] = {
     "c. de madrid": "Europe",
     "int. asia": "International",
     "true crime": "Documentary",
+    # The Dec 17 scrape left one USA channel under the alias-folded "Reality"
+    # label; a country playlist has no other member to share the row with, so
+    # the lone channel joins Lifestyle. In the merged playlist Reality has many
+    # channels and keeps its label.
+    "reality": "Lifestyle",
+    # "Int. Europa" is the Spanish spelling of the International Europe shelf.
+    # Its spare feed folds onto International Backups like the other Int. labels.
+    "int. europa": "International",
     "season's greetings": "Season's Greetings",
     # 24h filed itself under the Spanish "news bulletins" label after the
     # 2026-12-15 07:42 EST publish; the shelf it belongs on has 1,100+.

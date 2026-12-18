@@ -143,6 +143,11 @@ def resort_file(path: Path, dead: dict[str, str], *, prune: bool, max_feeds: int
     # generate itself, caps the feeds of one channel when asked, and puts the
     # list in the published order (categorize.order_channels).
     categories = scraper.canonicalize_channels(channels, max_feeds)
+    # Apply the same one-channel-category rule the scraper uses when it writes
+    # a country playlist, so an offline re-sort cannot leave a singleton behind.
+    if categorize.fold_singleton_groups(channels):
+        channels[:] = categorize.order_channels(channels)
+        categories = dict(categorize.category_counts(channels))
     order_before = [id(block) for block, _ in pairs]
     position = {id(channel): index for index, channel in enumerate(channels)}
     pairs.sort(key=lambda pair: position.get(id(pair[1]), len(position)))
