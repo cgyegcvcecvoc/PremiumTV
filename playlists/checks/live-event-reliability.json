@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generated_utc": "2026-12-18T19:37:10Z",
+  "generated_utc": "2026-12-18T21:31:59Z",
   "playlist": "playlists/PremiumTV.m3u",
-  "scrape_run_id": "20261218T191507Z-3064",
+  "scrape_run_id": "20261218T212204Z-3186",
   "health_check_completed": true,
   "exact_url_evidence_available": true,
   "policy": {
@@ -13,17 +13,58 @@
     "minimum_origin_families": 2,
     "duplicate_urls_count_once": true
   },
-  "fixture_count": 40,
-  "compliant_count": 1,
-  "deficit_count": 39,
+  "fixture_count": 33,
+  "compliant_count": 0,
+  "deficit_count": 33,
   "fixtures": [
     {
       "sport": "Basketball Euroleague",
       "league": "Basketball Euroleague",
-      "home": "Anadolu Efes",
-      "away": "Olimpia Milano",
-      "title": "Anadolu Efes vs. Olimpia Milano",
-      "key": "basketballeuroleague|anadoluefes|olimpiamilano",
+      "home": "Barcelona",
+      "away": "Virtus Bologna",
+      "title": "Barcelona vs. Virtus Bologna",
+      "key": "basketballeuroleague|barcelona|virtusbologna",
+      "feed_count": 1,
+      "confirmed_feed_count": 1,
+      "confirmed_primary_count": 1,
+      "confirmed_backup_count": 0,
+      "primary_ready": false,
+      "backup_ready": false,
+      "origin_families": [
+        "193.47.62.44"
+      ],
+      "providers": [
+        "FAWA"
+      ],
+      "ingest_sources": [
+        "doms9"
+      ],
+      "policy_met": false,
+      "deficits": [
+        "needs 1 more confirmed primary feed(s)",
+        "needs 1 more confirmed dedicated backup feed(s)",
+        "needs 1 more independent origin family/families"
+      ],
+      "feeds": [
+        {
+          "fingerprint": "6657bc37f442",
+          "role": "primary",
+          "status": "reachable",
+          "provider": "FAWA",
+          "origin_family": "193.47.62.44",
+          "ingest_sources": [
+            "doms9"
+          ]
+        }
+      ]
+    },
+    {
+      "sport": "Basketball Euroleague",
+      "league": "Basketball Euroleague",
+      "home": "Baskonia",
+      "away": "Paris",
+      "title": "Baskonia vs. Paris",
+      "key": "basketballeuroleague|baskonia|paris",
       "feed_count": 1,
       "confirmed_feed_count": 1,
       "confirmed_primary_count": 1,
@@ -47,7 +88,7 @@
       ],
       "feeds": [
         {
-          "fingerprint": "ae049773531d",
+          "fingerprint": "9c5da3dea5b4",
           "role": "primary",
           "status": "reachable",
           "provider": "FAWA",
@@ -59,12 +100,12 @@
       ]
     },
     {
-      "sport": "Basketball Euroleague",
-      "league": "Basketball Euroleague",
-      "home": "Bayern Munchen",
-      "away": "Panathinaikos",
-      "title": "Bayern Munchen vs. Panathinaikos",
-      "key": "basketballeuroleague|bayernmunchen|panathinaikos",
+      "sport": "College Football",
+      "league": "CFB",
+      "home": "Alabama",
+      "away": "Cincinnati",
+      "title": "Alabama vs. Cincinnati",
+      "key": "collegefootball|alabama|cincinnati",
       "feed_count": 1,
       "confirmed_feed_count": 1,
       "confirmed_primary_count": 1,
@@ -72,10 +113,10 @@
       "primary_ready": false,
       "backup_ready": false,
       "origin_families": [
-        "193.47.62.59"
+        "hereisman.net"
       ],
       "providers": [
-        "FAWA"
+        "ISTRMEAST"
       ],
       "ingest_sources": [
         "doms9"
@@ -88,52 +129,11 @@
       ],
       "feeds": [
         {
-          "fingerprint": "840306257572",
+          "fingerprint": "eaf157ce6a3e",
           "role": "primary",
           "status": "reachable",
-          "provider": "FAWA",
-          "origin_family": "193.47.62.59",
-          "ingest_sources": [
-            "doms9"
-          ]
-        }
-      ]
-    },
-    {
-      "sport": "Basketball Euroleague",
-      "league": "Basketball Euroleague",
-      "home": "Olympiacos",
-      "away": "Partizan",
-      "title": "Olympiacos vs. Partizan",
-      "key": "basketballeuroleague|olympiacos|partizan",
-      "feed_count": 1,
-      "confirmed_feed_count": 1,
-      "confirmed_primary_count": 1,
-      "confirmed_backup_count": 0,
-      "primary_ready": false,
-      "backup_ready": false,
-      "origin_families": [
-        "193.47.62.59"
-      ],
-      "providers": [
-        "FAWA"
-      ],
-      "ingest_sources": [
-        "doms9"
-      ],
-      "policy_met": false,
-      "deficits": [
-        "needs 1 more confirmed primary feed(s)",
-        "needs 1 more confirmed dedicated backup feed(s)",
-        "needs 1 more independent origin family/families"
-      ],
-      "feeds": [
-        {
-          "fingerprint": "ec9ca6669081",
-          "role": "primary",
-          "status": "reachable",
-          "provider": "FAWA",
-          "origin_family": "193.47.62.59",
+          "provider": "ISTRMEAST",
+          "origin_family": "hereisman.net",
           "ingest_sources": [
             "doms9"
           ]
@@ -142,45 +142,117 @@
     },
     {
       "sport": "College Football",
-      "league": "CFB",
-      "home": "Florida Atlantic",
-      "away": "Connecticut",
-      "title": "Florida Atlantic vs. Connecticut",
-      "key": "collegefootball|connecticut|floridaatlantic",
-      "feed_count": 2,
-      "confirmed_feed_count": 2,
-      "confirmed_primary_count": 2,
+      "league": "NCAA American Football",
+      "home": "Alabama",
+      "away": "Cincinnati Bearcats",
+      "title": "Alabama vs. Cincinnati Bearcats",
+      "key": "collegefootball|alabama|cincinnatibearcats",
+      "feed_count": 1,
+      "confirmed_feed_count": 1,
+      "confirmed_primary_count": 1,
       "confirmed_backup_count": 0,
-      "primary_ready": true,
+      "primary_ready": false,
       "backup_ready": false,
       "origin_families": [
-        "193.47.62.50",
-        "hereisman.net"
+        "193.47.62.55"
       ],
       "providers": [
-        "FAWA",
-        "ISTRMEAST"
+        "FAWA"
       ],
       "ingest_sources": [
         "doms9"
       ],
       "policy_met": false,
       "deficits": [
-        "needs 1 more confirmed dedicated backup feed(s)"
+        "needs 1 more confirmed primary feed(s)",
+        "needs 1 more confirmed dedicated backup feed(s)",
+        "needs 1 more independent origin family/families"
       ],
       "feeds": [
         {
-          "fingerprint": "b0eae489b12a",
+          "fingerprint": "1888e947ec61",
           "role": "primary",
           "status": "reachable",
-          "provider": "ISTRMEAST",
-          "origin_family": "hereisman.net",
+          "provider": "FAWA",
+          "origin_family": "193.47.62.55",
           "ingest_sources": [
             "doms9"
           ]
-        },
+        }
+      ]
+    },
+    {
+      "sport": "English Premiership Rugby",
+      "league": "English Premiership Rugby",
+      "home": "Newcastle Red Bulls",
+      "away": "Bath",
+      "title": "Newcastle Red Bulls vs. Bath",
+      "key": "englishpremiershiprugby|bath|newcastleredbulls",
+      "feed_count": 1,
+      "confirmed_feed_count": 1,
+      "confirmed_primary_count": 1,
+      "confirmed_backup_count": 0,
+      "primary_ready": false,
+      "backup_ready": false,
+      "origin_families": [
+        "193.47.62.44"
+      ],
+      "providers": [
+        "FAWA"
+      ],
+      "ingest_sources": [
+        "doms9"
+      ],
+      "policy_met": false,
+      "deficits": [
+        "needs 1 more confirmed primary feed(s)",
+        "needs 1 more confirmed dedicated backup feed(s)",
+        "needs 1 more independent origin family/families"
+      ],
+      "feeds": [
         {
-          "fingerprint": "dbf5d25de3f7",
+          "fingerprint": "2eb23476047c",
+          "role": "primary",
+          "status": "reachable",
+          "provider": "FAWA",
+          "origin_family": "193.47.62.44",
+          "ingest_sources": [
+            "doms9"
+          ]
+        }
+      ]
+    },
+    {
+      "sport": "France Rugby Pro D2",
+      "league": "France Rugby Pro D2",
+      "home": "Beziers",
+      "away": "Biarritz Olympique",
+      "title": "Beziers vs. Biarritz Olympique",
+      "key": "francerugbyprod2|beziers|biarritzolympique",
+      "feed_count": 1,
+      "confirmed_feed_count": 1,
+      "confirmed_primary_count": 1,
+      "confirmed_backup_count": 0,
+      "primary_ready": false,
+      "backup_ready": false,
+      "origin_families": [
+        "193.47.62.50"
+      ],
+      "providers": [
+        "FAWA"
+      ],
+      "ingest_sources": [
+        "doms9"
+      ],
+      "policy_met": false,
+      "deficits": [
+        "needs 1 more confirmed primary feed(s)",
+        "needs 1 more confirmed dedicated backup feed(s)",
+        "needs 1 more independent origin family/families"
+      ],
+      "feeds": [
+        {
+          "fingerprint": "24f80e11be15",
           "role": "primary",
           "status": "reachable",
           "provider": "FAWA",
@@ -194,10 +266,10 @@
     {
       "sport": "France Rugby Pro D2",
       "league": "France Rugby Pro D2",
-      "home": "Aurillac",
-      "away": "Narbonne",
-      "title": "Aurillac vs. Narbonne",
-      "key": "francerugbyprod2|aurillac|narbonne",
+      "home": "CA Brive",
+      "away": "Angouleme",
+      "title": "CA Brive vs. Angouleme",
+      "key": "francerugbyprod2|angouleme|cabrive",
       "feed_count": 1,
       "confirmed_feed_count": 1,
       "confirmed_primary_count": 1,
@@ -205,7 +277,7 @@
       "primary_ready": false,
       "backup_ready": false,
       "origin_families": [
-        "193.47.62.44"
+        "193.47.62.50"
       ],
       "providers": [
         "FAWA"
@@ -221,175 +293,11 @@
       ],
       "feeds": [
         {
-          "fingerprint": "1730959b2abe",
+          "fingerprint": "c143657e3a9a",
           "role": "primary",
           "status": "reachable",
           "provider": "FAWA",
-          "origin_family": "193.47.62.44",
-          "ingest_sources": [
-            "doms9"
-          ]
-        }
-      ]
-    },
-    {
-      "sport": "France Rugby Pro D2",
-      "league": "France Rugby Pro D2",
-      "home": "Montauban",
-      "away": "Nissa",
-      "title": "Montauban vs. Nissa",
-      "key": "francerugbyprod2|montauban|nissa",
-      "feed_count": 1,
-      "confirmed_feed_count": 1,
-      "confirmed_primary_count": 1,
-      "confirmed_backup_count": 0,
-      "primary_ready": false,
-      "backup_ready": false,
-      "origin_families": [
-        "193.47.62.44"
-      ],
-      "providers": [
-        "FAWA"
-      ],
-      "ingest_sources": [
-        "doms9"
-      ],
-      "policy_met": false,
-      "deficits": [
-        "needs 1 more confirmed primary feed(s)",
-        "needs 1 more confirmed dedicated backup feed(s)",
-        "needs 1 more independent origin family/families"
-      ],
-      "feeds": [
-        {
-          "fingerprint": "b6ab16827433",
-          "role": "primary",
-          "status": "reachable",
-          "provider": "FAWA",
-          "origin_family": "193.47.62.44",
-          "ingest_sources": [
-            "doms9"
-          ]
-        }
-      ]
-    },
-    {
-      "sport": "France Rugby Pro D2",
-      "league": "France Rugby Pro D2",
-      "home": "Nevers",
-      "away": "Provence Rugby",
-      "title": "Nevers vs. Provence Rugby",
-      "key": "francerugbyprod2|nevers|provencerugby",
-      "feed_count": 1,
-      "confirmed_feed_count": 1,
-      "confirmed_primary_count": 1,
-      "confirmed_backup_count": 0,
-      "primary_ready": false,
-      "backup_ready": false,
-      "origin_families": [
-        "193.47.62.44"
-      ],
-      "providers": [
-        "FAWA"
-      ],
-      "ingest_sources": [
-        "doms9"
-      ],
-      "policy_met": false,
-      "deficits": [
-        "needs 1 more confirmed primary feed(s)",
-        "needs 1 more confirmed dedicated backup feed(s)",
-        "needs 1 more independent origin family/families"
-      ],
-      "feeds": [
-        {
-          "fingerprint": "171ad53031e3",
-          "role": "primary",
-          "status": "reachable",
-          "provider": "FAWA",
-          "origin_family": "193.47.62.44",
-          "ingest_sources": [
-            "doms9"
-          ]
-        }
-      ]
-    },
-    {
-      "sport": "France Rugby Pro D2",
-      "league": "France Rugby Pro D2",
-      "home": "US Oyonnax",
-      "away": "Colomiers",
-      "title": "US Oyonnax vs. Colomiers",
-      "key": "francerugbyprod2|colomiers|usoyonnax",
-      "feed_count": 1,
-      "confirmed_feed_count": 1,
-      "confirmed_primary_count": 1,
-      "confirmed_backup_count": 0,
-      "primary_ready": false,
-      "backup_ready": false,
-      "origin_families": [
-        "193.47.62.44"
-      ],
-      "providers": [
-        "FAWA"
-      ],
-      "ingest_sources": [
-        "doms9"
-      ],
-      "policy_met": false,
-      "deficits": [
-        "needs 1 more confirmed primary feed(s)",
-        "needs 1 more confirmed dedicated backup feed(s)",
-        "needs 1 more independent origin family/families"
-      ],
-      "feeds": [
-        {
-          "fingerprint": "b953dafa8494",
-          "role": "primary",
-          "status": "reachable",
-          "provider": "FAWA",
-          "origin_family": "193.47.62.44",
-          "ingest_sources": [
-            "doms9"
-          ]
-        }
-      ]
-    },
-    {
-      "sport": "France Rugby Pro D2",
-      "league": "France Rugby Pro D2",
-      "home": "Valence Romans",
-      "away": "Agen",
-      "title": "Valence Romans vs. Agen",
-      "key": "francerugbyprod2|agen|valenceromans",
-      "feed_count": 1,
-      "confirmed_feed_count": 1,
-      "confirmed_primary_count": 1,
-      "confirmed_backup_count": 0,
-      "primary_ready": false,
-      "backup_ready": false,
-      "origin_families": [
-        "193.47.62.44"
-      ],
-      "providers": [
-        "FAWA"
-      ],
-      "ingest_sources": [
-        "doms9"
-      ],
-      "policy_met": false,
-      "deficits": [
-        "needs 1 more confirmed primary feed(s)",
-        "needs 1 more confirmed dedicated backup feed(s)",
-        "needs 1 more independent origin family/families"
-      ],
-      "feeds": [
-        {
-          "fingerprint": "168775fdfdac",
-          "role": "primary",
-          "status": "reachable",
-          "provider": "FAWA",
-          "origin_family": "193.47.62.44",
+          "origin_family": "193.47.62.50",
           "ingest_sources": [
             "doms9"
           ]
@@ -438,36 +346,86 @@
       ]
     },
     {
+      "sport": "Itale Serie A",
+      "league": "Itale Serie A",
+      "home": "Lecce",
+      "away": "Inter Milan",
+      "title": "Lecce vs. Inter Milan",
+      "key": "italeseriea|intermilan|lecce",
+      "feed_count": 2,
+      "confirmed_feed_count": 2,
+      "confirmed_primary_count": 2,
+      "confirmed_backup_count": 0,
+      "primary_ready": true,
+      "backup_ready": false,
+      "origin_families": [
+        "193.47.62.47",
+        "zrcpv.com"
+      ],
+      "providers": [
+        "FAWA"
+      ],
+      "ingest_sources": [
+        "doms9"
+      ],
+      "policy_met": false,
+      "deficits": [
+        "needs 1 more confirmed dedicated backup feed(s)"
+      ],
+      "feeds": [
+        {
+          "fingerprint": "36a370e1f8a9",
+          "role": "primary",
+          "status": "reachable",
+          "provider": "FAWA",
+          "origin_family": "zrcpv.com",
+          "ingest_sources": [
+            "doms9"
+          ]
+        },
+        {
+          "fingerprint": "e14634adb9a9",
+          "role": "primary",
+          "status": "reachable",
+          "provider": "FAWA",
+          "origin_family": "193.47.62.47",
+          "ingest_sources": [
+            "doms9"
+          ]
+        }
+      ]
+    },
+    {
       "sport": "NHL Hockey",
       "league": "NHL",
       "home": "Chicago Blackhawks",
       "away": "Ottawa Senators",
       "title": "Chicago Blackhawks vs. Ottawa Senators",
       "key": "nhlhockey|chicagoblackhawks|ottawasenators",
-      "feed_count": 3,
-      "confirmed_feed_count": 3,
+      "feed_count": 2,
+      "confirmed_feed_count": 2,
       "confirmed_primary_count": 2,
-      "confirmed_backup_count": 1,
+      "confirmed_backup_count": 0,
       "primary_ready": true,
-      "backup_ready": true,
+      "backup_ready": false,
       "origin_families": [
         "candyshop.st",
-        "hereisman.net",
         "kinescopecdn.net"
       ],
       "providers": [
         "FAWA",
-        "ISTRMEAST",
         "STRMGATE"
       ],
       "ingest_sources": [
         "doms9"
       ],
-      "policy_met": true,
-      "deficits": [],
+      "policy_met": false,
+      "deficits": [
+        "needs 1 more confirmed dedicated backup feed(s)"
+      ],
       "feeds": [
         {
-          "fingerprint": "83ecbf5296a8",
+          "fingerprint": "7f9512e338aa",
           "role": "primary",
           "status": "reachable",
           "provider": "STRMGATE",
@@ -485,26 +443,16 @@
           "ingest_sources": [
             "doms9"
           ]
-        },
-        {
-          "fingerprint": "56d61083ae9b",
-          "role": "backup",
-          "status": "reachable",
-          "provider": "ISTRMEAST",
-          "origin_family": "hereisman.net",
-          "ingest_sources": [
-            "doms9"
-          ]
         }
       ]
     },
     {
       "sport": "Soccer",
-      "league": "Switzerland Challenge League",
-      "home": "Aarau",
-      "away": "Winterthur",
-      "title": "Aarau vs. Winterthur",
-      "key": "soccer|aarau|winterthur",
+      "league": "Portugal Liga 2",
+      "home": "Academica",
+      "away": "AFS",
+      "title": "Academica vs. AFS",
+      "key": "soccer|academica|afs",
       "feed_count": 1,
       "confirmed_feed_count": 1,
       "confirmed_primary_count": 1,
@@ -528,7 +476,7 @@
       ],
       "feeds": [
         {
-          "fingerprint": "6de7d97003aa",
+          "fingerprint": "7c67cdeef08e",
           "role": "primary",
           "status": "reachable",
           "provider": "FAWA",
@@ -541,134 +489,11 @@
     },
     {
       "sport": "Soccer",
-      "league": "Belgium Challenger Pro League",
-      "home": "Anderlecht U23",
-      "away": "Seraing",
-      "title": "Anderlecht U23 vs. Seraing",
-      "key": "soccer|anderlechtu23|seraing",
-      "feed_count": 1,
-      "confirmed_feed_count": 1,
-      "confirmed_primary_count": 1,
-      "confirmed_backup_count": 0,
-      "primary_ready": false,
-      "backup_ready": false,
-      "origin_families": [
-        "193.47.62.50"
-      ],
-      "providers": [
-        "FAWA"
-      ],
-      "ingest_sources": [
-        "doms9"
-      ],
-      "policy_met": false,
-      "deficits": [
-        "needs 1 more confirmed primary feed(s)",
-        "needs 1 more confirmed dedicated backup feed(s)",
-        "needs 1 more independent origin family/families"
-      ],
-      "feeds": [
-        {
-          "fingerprint": "8636a8c93eaf",
-          "role": "primary",
-          "status": "reachable",
-          "provider": "FAWA",
-          "origin_family": "193.47.62.50",
-          "ingest_sources": [
-            "doms9"
-          ]
-        }
-      ]
-    },
-    {
-      "sport": "Soccer",
-      "league": "German Bundesliga",
-      "home": "Bayern Munchen",
-      "away": "Werder Bremen",
-      "title": "Bayern Munchen vs. Werder Bremen",
-      "key": "soccer|bayernmunchen|werderbremen",
-      "feed_count": 1,
-      "confirmed_feed_count": 1,
-      "confirmed_primary_count": 1,
-      "confirmed_backup_count": 0,
-      "primary_ready": false,
-      "backup_ready": false,
-      "origin_families": [
-        "193.47.62.55"
-      ],
-      "providers": [
-        "FAWA"
-      ],
-      "ingest_sources": [
-        "doms9"
-      ],
-      "policy_met": false,
-      "deficits": [
-        "needs 1 more confirmed primary feed(s)",
-        "needs 1 more confirmed dedicated backup feed(s)",
-        "needs 1 more independent origin family/families"
-      ],
-      "feeds": [
-        {
-          "fingerprint": "4cae6eae3264",
-          "role": "primary",
-          "status": "reachable",
-          "provider": "FAWA",
-          "origin_family": "193.47.62.55",
-          "ingest_sources": [
-            "doms9"
-          ]
-        }
-      ]
-    },
-    {
-      "sport": "Soccer",
-      "league": "Romania Superliga",
-      "home": "CFR Cluj",
-      "away": "Corvinul",
-      "title": "CFR Cluj vs. Corvinul",
-      "key": "soccer|cfrcluj|corvinul",
-      "feed_count": 1,
-      "confirmed_feed_count": 1,
-      "confirmed_primary_count": 1,
-      "confirmed_backup_count": 0,
-      "primary_ready": false,
-      "backup_ready": false,
-      "origin_families": [
-        "193.47.62.55"
-      ],
-      "providers": [
-        "FAWA"
-      ],
-      "ingest_sources": [
-        "doms9"
-      ],
-      "policy_met": false,
-      "deficits": [
-        "needs 1 more confirmed primary feed(s)",
-        "needs 1 more confirmed dedicated backup feed(s)",
-        "needs 1 more independent origin family/families"
-      ],
-      "feeds": [
-        {
-          "fingerprint": "3228f9003b5f",
-          "role": "primary",
-          "status": "reachable",
-          "provider": "FAWA",
-          "origin_family": "193.47.62.55",
-          "ingest_sources": [
-            "doms9"
-          ]
-        }
-      ]
-    },
-    {
-      "sport": "Soccer",
-      "league": "German 2 Bundesliga",
-      "home": "Cottbus",
-      "away": "Holstein Kiel",
-      "title": "Cottbus vs. Holstein Kiel",
-      "key": "soccer|cottbus|holsteinkiel",
+      "league": "English National League",
+      "home": "AFC Fylde",
+      "away": "Southend",
+      "title": "AFC Fylde vs. Southend",
+      "key": "soccer|afcfylde|southend",
       "feed_count": 1,
       "confirmed_feed_count": 1,
       "confirmed_primary_count": 1,
@@ -692,11 +517,184 @@
       ],
       "feeds": [
         {
-          "fingerprint": "c4b0d66527fc",
+          "fingerprint": "87f2a012baf9",
           "role": "primary",
           "status": "reachable",
           "provider": "FAWA",
           "origin_family": "193.47.62.41",
+          "ingest_sources": [
+            "doms9"
+          ]
+        }
+      ]
+    },
+    {
+      "sport": "Soccer",
+      "league": "German Bundesliga",
+      "home": "Bayern Munchen",
+      "away": "Werder Bremen",
+      "title": "Bayern Munchen vs. Werder Bremen",
+      "key": "soccer|bayernmunchen|werderbremen",
+      "feed_count": 2,
+      "confirmed_feed_count": 2,
+      "confirmed_primary_count": 2,
+      "confirmed_backup_count": 0,
+      "primary_ready": true,
+      "backup_ready": false,
+      "origin_families": [
+        "193.47.62.52",
+        "zrcpv.com"
+      ],
+      "providers": [
+        "FAWA"
+      ],
+      "ingest_sources": [
+        "doms9"
+      ],
+      "policy_met": false,
+      "deficits": [
+        "needs 1 more confirmed dedicated backup feed(s)"
+      ],
+      "feeds": [
+        {
+          "fingerprint": "55006ffdd888",
+          "role": "primary",
+          "status": "reachable",
+          "provider": "FAWA",
+          "origin_family": "zrcpv.com",
+          "ingest_sources": [
+            "doms9"
+          ]
+        },
+        {
+          "fingerprint": "c2d74eeb4618",
+          "role": "primary",
+          "status": "reachable",
+          "provider": "FAWA",
+          "origin_family": "193.47.62.52",
+          "ingest_sources": [
+            "doms9"
+          ]
+        }
+      ]
+    },
+    {
+      "sport": "Soccer",
+      "league": "Coupe de France",
+      "home": "Bayonne",
+      "away": "Angers",
+      "title": "Bayonne vs. Angers",
+      "key": "soccer|angers|bayonne",
+      "feed_count": 1,
+      "confirmed_feed_count": 1,
+      "confirmed_primary_count": 1,
+      "confirmed_backup_count": 0,
+      "primary_ready": false,
+      "backup_ready": false,
+      "origin_families": [
+        "193.47.62.44"
+      ],
+      "providers": [
+        "FAWA"
+      ],
+      "ingest_sources": [
+        "doms9"
+      ],
+      "policy_met": false,
+      "deficits": [
+        "needs 1 more confirmed primary feed(s)",
+        "needs 1 more confirmed dedicated backup feed(s)",
+        "needs 1 more independent origin family/families"
+      ],
+      "feeds": [
+        {
+          "fingerprint": "73d377e03727",
+          "role": "primary",
+          "status": "reachable",
+          "provider": "FAWA",
+          "origin_family": "193.47.62.44",
+          "ingest_sources": [
+            "doms9"
+          ]
+        }
+      ]
+    },
+    {
+      "sport": "Soccer",
+      "league": "English League One",
+      "home": "Cambridge Utd",
+      "away": "Stevenage",
+      "title": "Cambridge Utd vs. Stevenage",
+      "key": "soccer|cambridgeutd|stevenage",
+      "feed_count": 1,
+      "confirmed_feed_count": 1,
+      "confirmed_primary_count": 1,
+      "confirmed_backup_count": 0,
+      "primary_ready": false,
+      "backup_ready": false,
+      "origin_families": [
+        "193.47.62.41"
+      ],
+      "providers": [
+        "FAWA"
+      ],
+      "ingest_sources": [
+        "doms9"
+      ],
+      "policy_met": false,
+      "deficits": [
+        "needs 1 more confirmed primary feed(s)",
+        "needs 1 more confirmed dedicated backup feed(s)",
+        "needs 1 more independent origin family/families"
+      ],
+      "feeds": [
+        {
+          "fingerprint": "34a2355abf7d",
+          "role": "primary",
+          "status": "reachable",
+          "provider": "FAWA",
+          "origin_family": "193.47.62.41",
+          "ingest_sources": [
+            "doms9"
+          ]
+        }
+      ]
+    },
+    {
+      "sport": "Soccer",
+      "league": "Coupe de France",
+      "home": "Clermont",
+      "away": "Red Star",
+      "title": "Clermont vs. Red Star",
+      "key": "soccer|clermont|redstar",
+      "feed_count": 1,
+      "confirmed_feed_count": 1,
+      "confirmed_primary_count": 1,
+      "confirmed_backup_count": 0,
+      "primary_ready": false,
+      "backup_ready": false,
+      "origin_families": [
+        "193.47.62.44"
+      ],
+      "providers": [
+        "FAWA"
+      ],
+      "ingest_sources": [
+        "doms9"
+      ],
+      "policy_met": false,
+      "deficits": [
+        "needs 1 more confirmed primary feed(s)",
+        "needs 1 more confirmed dedicated backup feed(s)",
+        "needs 1 more independent origin family/families"
+      ],
+      "feeds": [
+        {
+          "fingerprint": "136db64dfe28",
+          "role": "primary",
+          "status": "reachable",
+          "provider": "FAWA",
+          "origin_family": "193.47.62.44",
           "ingest_sources": [
             "doms9"
           ]
@@ -734,88 +732,6 @@
       "feeds": [
         {
           "fingerprint": "c1d7a2288b78",
-          "role": "primary",
-          "status": "reachable",
-          "provider": "FAWA",
-          "origin_family": "193.47.62.50",
-          "ingest_sources": [
-            "doms9"
-          ]
-        }
-      ]
-    },
-    {
-      "sport": "Soccer",
-      "league": "Dutch Eerste Divisie",
-      "home": "De Graafschap",
-      "away": "Heracles",
-      "title": "De Graafschap vs. Heracles",
-      "key": "soccer|degraafschap|heracles",
-      "feed_count": 1,
-      "confirmed_feed_count": 1,
-      "confirmed_primary_count": 1,
-      "confirmed_backup_count": 0,
-      "primary_ready": false,
-      "backup_ready": false,
-      "origin_families": [
-        "193.47.62.50"
-      ],
-      "providers": [
-        "FAWA"
-      ],
-      "ingest_sources": [
-        "doms9"
-      ],
-      "policy_met": false,
-      "deficits": [
-        "needs 1 more confirmed primary feed(s)",
-        "needs 1 more confirmed dedicated backup feed(s)",
-        "needs 1 more independent origin family/families"
-      ],
-      "feeds": [
-        {
-          "fingerprint": "1937422f1ec0",
-          "role": "primary",
-          "status": "reachable",
-          "provider": "FAWA",
-          "origin_family": "193.47.62.50",
-          "ingest_sources": [
-            "doms9"
-          ]
-        }
-      ]
-    },
-    {
-      "sport": "Soccer",
-      "league": "Dutch Eerste Divisie",
-      "home": "Dordrecht",
-      "away": "FC Den Bosch",
-      "title": "Dordrecht vs. FC Den Bosch",
-      "key": "soccer|dordrecht|fcdenbosch",
-      "feed_count": 1,
-      "confirmed_feed_count": 1,
-      "confirmed_primary_count": 1,
-      "confirmed_backup_count": 0,
-      "primary_ready": false,
-      "backup_ready": false,
-      "origin_families": [
-        "193.47.62.50"
-      ],
-      "providers": [
-        "FAWA"
-      ],
-      "ingest_sources": [
-        "doms9"
-      ],
-      "policy_met": false,
-      "deficits": [
-        "needs 1 more confirmed primary feed(s)",
-        "needs 1 more confirmed dedicated backup feed(s)",
-        "needs 1 more independent origin family/families"
-      ],
-      "feeds": [
-        {
-          "fingerprint": "27b18dcc118d",
           "role": "primary",
           "status": "reachable",
           "provider": "FAWA",
@@ -869,11 +785,93 @@
     },
     {
       "sport": "Soccer",
-      "league": "Dutch Eerste Divisie",
-      "home": "FC Volendam",
-      "away": "FC Emmen",
-      "title": "FC Volendam vs. FC Emmen",
-      "key": "soccer|fcemmen|fcvolendam",
+      "league": "Bundesliga",
+      "home": "FC Bayern München",
+      "away": "SV Werder Bremen",
+      "title": "FC Bayern München vs. SV Werder Bremen",
+      "key": "soccer|fcbayernmnchen|svwerderbremen",
+      "feed_count": 1,
+      "confirmed_feed_count": 1,
+      "confirmed_primary_count": 1,
+      "confirmed_backup_count": 0,
+      "primary_ready": false,
+      "backup_ready": false,
+      "origin_families": [
+        "hereisman.net"
+      ],
+      "providers": [
+        "ISTRMEAST"
+      ],
+      "ingest_sources": [
+        "doms9"
+      ],
+      "policy_met": false,
+      "deficits": [
+        "needs 1 more confirmed primary feed(s)",
+        "needs 1 more confirmed dedicated backup feed(s)",
+        "needs 1 more independent origin family/families"
+      ],
+      "feeds": [
+        {
+          "fingerprint": "5ad0c7ec3494",
+          "role": "primary",
+          "status": "reachable",
+          "provider": "ISTRMEAST",
+          "origin_family": "hereisman.net",
+          "ingest_sources": [
+            "doms9"
+          ]
+        }
+      ]
+    },
+    {
+      "sport": "Soccer",
+      "league": "Serie A",
+      "home": "Lecce",
+      "away": "Inter",
+      "title": "Lecce vs. Inter",
+      "key": "soccer|inter|lecce",
+      "feed_count": 1,
+      "confirmed_feed_count": 1,
+      "confirmed_primary_count": 1,
+      "confirmed_backup_count": 0,
+      "primary_ready": false,
+      "backup_ready": false,
+      "origin_families": [
+        "hereisman.net"
+      ],
+      "providers": [
+        "ISTRMEAST"
+      ],
+      "ingest_sources": [
+        "doms9"
+      ],
+      "policy_met": false,
+      "deficits": [
+        "needs 1 more confirmed primary feed(s)",
+        "needs 1 more confirmed dedicated backup feed(s)",
+        "needs 1 more independent origin family/families"
+      ],
+      "feeds": [
+        {
+          "fingerprint": "4093a7ee890d",
+          "role": "primary",
+          "status": "reachable",
+          "provider": "ISTRMEAST",
+          "origin_family": "hereisman.net",
+          "ingest_sources": [
+            "doms9"
+          ]
+        }
+      ]
+    },
+    {
+      "sport": "Soccer",
+      "league": "France Premiere Ligue Women",
+      "home": "Marseille W",
+      "away": "Montpellier W",
+      "title": "Marseille W vs. Montpellier W",
+      "key": "soccer|marseillew|montpellierw",
       "feed_count": 1,
       "confirmed_feed_count": 1,
       "confirmed_primary_count": 1,
@@ -897,7 +895,7 @@
       ],
       "feeds": [
         {
-          "fingerprint": "1eb2ac712a11",
+          "fingerprint": "675fa44ba6a5",
           "role": "primary",
           "status": "reachable",
           "provider": "FAWA",
@@ -910,298 +908,11 @@
     },
     {
       "sport": "Soccer",
-      "league": "Italy Serie A",
-      "home": "Frosinone",
-      "away": "Lazio",
-      "title": "Frosinone vs. Lazio",
-      "key": "soccer|frosinone|lazio",
-      "feed_count": 1,
-      "confirmed_feed_count": 1,
-      "confirmed_primary_count": 1,
-      "confirmed_backup_count": 0,
-      "primary_ready": false,
-      "backup_ready": false,
-      "origin_families": [
-        "193.47.62.41"
-      ],
-      "providers": [
-        "FAWA"
-      ],
-      "ingest_sources": [
-        "doms9"
-      ],
-      "policy_met": false,
-      "deficits": [
-        "needs 1 more confirmed primary feed(s)",
-        "needs 1 more confirmed dedicated backup feed(s)",
-        "needs 1 more independent origin family/families"
-      ],
-      "feeds": [
-        {
-          "fingerprint": "cf9cf437556c",
-          "role": "primary",
-          "status": "reachable",
-          "provider": "FAWA",
-          "origin_family": "193.47.62.41",
-          "ingest_sources": [
-            "doms9"
-          ]
-        }
-      ]
-    },
-    {
-      "sport": "Soccer",
-      "league": "Dutch Eerste Divisie",
-      "home": "Helmond",
-      "away": "Jong AZ",
-      "title": "Helmond vs. Jong AZ",
-      "key": "soccer|helmond|jongaz",
-      "feed_count": 1,
-      "confirmed_feed_count": 1,
-      "confirmed_primary_count": 1,
-      "confirmed_backup_count": 0,
-      "primary_ready": false,
-      "backup_ready": false,
-      "origin_families": [
-        "193.47.62.50"
-      ],
-      "providers": [
-        "FAWA"
-      ],
-      "ingest_sources": [
-        "doms9"
-      ],
-      "policy_met": false,
-      "deficits": [
-        "needs 1 more confirmed primary feed(s)",
-        "needs 1 more confirmed dedicated backup feed(s)",
-        "needs 1 more independent origin family/families"
-      ],
-      "feeds": [
-        {
-          "fingerprint": "8f8b00d8563a",
-          "role": "primary",
-          "status": "reachable",
-          "provider": "FAWA",
-          "origin_family": "193.47.62.50",
-          "ingest_sources": [
-            "doms9"
-          ]
-        }
-      ]
-    },
-    {
-      "sport": "Soccer",
-      "league": "Dutch Eerste Divisie",
-      "home": "Jong PSV",
-      "away": "Eindhoven FC",
-      "title": "Jong PSV vs. Eindhoven FC",
-      "key": "soccer|eindhovenfc|jongpsv",
-      "feed_count": 1,
-      "confirmed_feed_count": 1,
-      "confirmed_primary_count": 1,
-      "confirmed_backup_count": 0,
-      "primary_ready": false,
-      "backup_ready": false,
-      "origin_families": [
-        "193.47.62.50"
-      ],
-      "providers": [
-        "FAWA"
-      ],
-      "ingest_sources": [
-        "doms9"
-      ],
-      "policy_met": false,
-      "deficits": [
-        "needs 1 more confirmed primary feed(s)",
-        "needs 1 more confirmed dedicated backup feed(s)",
-        "needs 1 more independent origin family/families"
-      ],
-      "feeds": [
-        {
-          "fingerprint": "1858161cd2a6",
-          "role": "primary",
-          "status": "reachable",
-          "provider": "FAWA",
-          "origin_family": "193.47.62.50",
-          "ingest_sources": [
-            "doms9"
-          ]
-        }
-      ]
-    },
-    {
-      "sport": "Soccer",
-      "league": "Dutch Eerste Divisie",
-      "home": "Maastricht",
-      "away": "Top Oss",
-      "title": "Maastricht vs. Top Oss",
-      "key": "soccer|maastricht|toposs",
-      "feed_count": 1,
-      "confirmed_feed_count": 1,
-      "confirmed_primary_count": 1,
-      "confirmed_backup_count": 0,
-      "primary_ready": false,
-      "backup_ready": false,
-      "origin_families": [
-        "193.47.62.50"
-      ],
-      "providers": [
-        "FAWA"
-      ],
-      "ingest_sources": [
-        "doms9"
-      ],
-      "policy_met": false,
-      "deficits": [
-        "needs 1 more confirmed primary feed(s)",
-        "needs 1 more confirmed dedicated backup feed(s)",
-        "needs 1 more independent origin family/families"
-      ],
-      "feeds": [
-        {
-          "fingerprint": "4017cd10caf7",
-          "role": "primary",
-          "status": "reachable",
-          "provider": "FAWA",
-          "origin_family": "193.47.62.50",
-          "ingest_sources": [
-            "doms9"
-          ]
-        }
-      ]
-    },
-    {
-      "sport": "Soccer",
-      "league": "Dutch Eerste Divisie",
-      "home": "NAC Breda",
-      "away": "Roda",
-      "title": "NAC Breda vs. Roda",
-      "key": "soccer|nacbreda|roda",
-      "feed_count": 1,
-      "confirmed_feed_count": 1,
-      "confirmed_primary_count": 1,
-      "confirmed_backup_count": 0,
-      "primary_ready": false,
-      "backup_ready": false,
-      "origin_families": [
-        "193.47.62.50"
-      ],
-      "providers": [
-        "FAWA"
-      ],
-      "ingest_sources": [
-        "doms9"
-      ],
-      "policy_met": false,
-      "deficits": [
-        "needs 1 more confirmed primary feed(s)",
-        "needs 1 more confirmed dedicated backup feed(s)",
-        "needs 1 more independent origin family/families"
-      ],
-      "feeds": [
-        {
-          "fingerprint": "a488c104dc1e",
-          "role": "primary",
-          "status": "reachable",
-          "provider": "FAWA",
-          "origin_family": "193.47.62.50",
-          "ingest_sources": [
-            "doms9"
-          ]
-        }
-      ]
-    },
-    {
-      "sport": "Soccer",
-      "league": "German 2 Bundesliga",
-      "home": "Nurnberg",
-      "away": "VfL Osnabruck",
-      "title": "Nurnberg vs. VfL Osnabruck",
-      "key": "soccer|nurnberg|vflosnabruck",
-      "feed_count": 1,
-      "confirmed_feed_count": 1,
-      "confirmed_primary_count": 1,
-      "confirmed_backup_count": 0,
-      "primary_ready": false,
-      "backup_ready": false,
-      "origin_families": [
-        "193.47.62.41"
-      ],
-      "providers": [
-        "FAWA"
-      ],
-      "ingest_sources": [
-        "doms9"
-      ],
-      "policy_met": false,
-      "deficits": [
-        "needs 1 more confirmed primary feed(s)",
-        "needs 1 more confirmed dedicated backup feed(s)",
-        "needs 1 more independent origin family/families"
-      ],
-      "feeds": [
-        {
-          "fingerprint": "b656f3e7dbc8",
-          "role": "primary",
-          "status": "reachable",
-          "provider": "FAWA",
-          "origin_family": "193.47.62.41",
-          "ingest_sources": [
-            "doms9"
-          ]
-        }
-      ]
-    },
-    {
-      "sport": "Soccer",
-      "league": "Belgium Challenger Pro League",
-      "home": "Patro Eisden",
-      "away": "Virton",
-      "title": "Patro Eisden vs. Virton",
-      "key": "soccer|patroeisden|virton",
-      "feed_count": 1,
-      "confirmed_feed_count": 1,
-      "confirmed_primary_count": 1,
-      "confirmed_backup_count": 0,
-      "primary_ready": false,
-      "backup_ready": false,
-      "origin_families": [
-        "193.47.62.50"
-      ],
-      "providers": [
-        "FAWA"
-      ],
-      "ingest_sources": [
-        "doms9"
-      ],
-      "policy_met": false,
-      "deficits": [
-        "needs 1 more confirmed primary feed(s)",
-        "needs 1 more confirmed dedicated backup feed(s)",
-        "needs 1 more independent origin family/families"
-      ],
-      "feeds": [
-        {
-          "fingerprint": "4ef54a9232cd",
-          "role": "primary",
-          "status": "reachable",
-          "provider": "FAWA",
-          "origin_family": "193.47.62.50",
-          "ingest_sources": [
-            "doms9"
-          ]
-        }
-      ]
-    },
-    {
-      "sport": "Soccer",
-      "league": "Switzerland Challenge League",
-      "home": "Rapperswil-Jona",
-      "away": "Etoile-Carouge",
-      "title": "Rapperswil-Jona vs. Etoile-Carouge",
-      "key": "soccer|etoilecarouge|rapperswiljona",
+      "league": "Coupe de France",
+      "home": "Oberlauterbach",
+      "away": "Strasbourg",
+      "title": "Oberlauterbach vs. Strasbourg",
+      "key": "soccer|oberlauterbach|strasbourg",
       "feed_count": 1,
       "confirmed_feed_count": 1,
       "confirmed_primary_count": 1,
@@ -1225,7 +936,7 @@
       ],
       "feeds": [
         {
-          "fingerprint": "29bea46b9f06",
+          "fingerprint": "9a49e55f28f5",
           "role": "primary",
           "status": "reachable",
           "provider": "FAWA",
@@ -1238,11 +949,93 @@
     },
     {
       "sport": "Soccer",
-      "league": "Switzerland Challenge League",
-      "home": "Stade Nyonnais",
-      "away": "Yverdon",
-      "title": "Stade Nyonnais vs. Yverdon",
-      "key": "soccer|stadenyonnais|yverdon",
+      "league": "Coupe de France",
+      "home": "Pontarlier",
+      "away": "St Etienne",
+      "title": "Pontarlier vs. St Etienne",
+      "key": "soccer|pontarlier|stetienne",
+      "feed_count": 1,
+      "confirmed_feed_count": 1,
+      "confirmed_primary_count": 1,
+      "confirmed_backup_count": 0,
+      "primary_ready": false,
+      "backup_ready": false,
+      "origin_families": [
+        "193.47.62.50"
+      ],
+      "providers": [
+        "FAWA"
+      ],
+      "ingest_sources": [
+        "doms9"
+      ],
+      "policy_met": false,
+      "deficits": [
+        "needs 1 more confirmed primary feed(s)",
+        "needs 1 more confirmed dedicated backup feed(s)",
+        "needs 1 more independent origin family/families"
+      ],
+      "feeds": [
+        {
+          "fingerprint": "7fa26634d15c",
+          "role": "primary",
+          "status": "reachable",
+          "provider": "FAWA",
+          "origin_family": "193.47.62.50",
+          "ingest_sources": [
+            "doms9"
+          ]
+        }
+      ]
+    },
+    {
+      "sport": "Soccer",
+      "league": "Scottish Championship",
+      "home": "Queens Park",
+      "away": "Raith",
+      "title": "Queens Park vs. Raith",
+      "key": "soccer|queenspark|raith",
+      "feed_count": 1,
+      "confirmed_feed_count": 1,
+      "confirmed_primary_count": 1,
+      "confirmed_backup_count": 0,
+      "primary_ready": false,
+      "backup_ready": false,
+      "origin_families": [
+        "193.47.62.55"
+      ],
+      "providers": [
+        "FAWA"
+      ],
+      "ingest_sources": [
+        "doms9"
+      ],
+      "policy_met": false,
+      "deficits": [
+        "needs 1 more confirmed primary feed(s)",
+        "needs 1 more confirmed dedicated backup feed(s)",
+        "needs 1 more independent origin family/families"
+      ],
+      "feeds": [
+        {
+          "fingerprint": "c66e73d470ab",
+          "role": "primary",
+          "status": "reachable",
+          "provider": "FAWA",
+          "origin_family": "193.47.62.55",
+          "ingest_sources": [
+            "doms9"
+          ]
+        }
+      ]
+    },
+    {
+      "sport": "Soccer",
+      "league": "Belgium Pro League",
+      "home": "Royal Antwerp",
+      "away": "Leuven",
+      "title": "Royal Antwerp vs. Leuven",
+      "key": "soccer|leuven|royalantwerp",
       "feed_count": 1,
       "confirmed_feed_count": 1,
       "confirmed_primary_count": 1,
@@ -1266,7 +1059,48 @@
       ],
       "feeds": [
         {
-          "fingerprint": "076ab66a9ba1",
+          "fingerprint": "5c1b7c4f85d1",
+          "role": "primary",
+          "status": "reachable",
+          "provider": "FAWA",
+          "origin_family": "193.47.62.44",
+          "ingest_sources": [
+            "doms9"
+          ]
+        }
+      ]
+    },
+    {
+      "sport": "Soccer",
+      "league": "Coupe de France",
+      "home": "Stade Bordelais",
+      "away": "Lorient",
+      "title": "Stade Bordelais vs. Lorient",
+      "key": "soccer|lorient|stadebordelais",
+      "feed_count": 1,
+      "confirmed_feed_count": 1,
+      "confirmed_primary_count": 1,
+      "confirmed_backup_count": 0,
+      "primary_ready": false,
+      "backup_ready": false,
+      "origin_families": [
+        "193.47.62.44"
+      ],
+      "providers": [
+        "FAWA"
+      ],
+      "ingest_sources": [
+        "doms9"
+      ],
+      "policy_met": false,
+      "deficits": [
+        "needs 1 more confirmed primary feed(s)",
+        "needs 1 more confirmed dedicated backup feed(s)",
+        "needs 1 more independent origin family/families"
+      ],
+      "feeds": [
+        {
+          "fingerprint": "2409ce0a3346",
           "role": "primary",
           "status": "reachable",
           "provider": "FAWA",
@@ -1320,93 +1154,11 @@
     },
     {
       "sport": "Soccer",
-      "league": "German 3 liga",
-      "home": "Viktoria Koln",
-      "away": "Mannheim",
-      "title": "Viktoria Koln vs. Mannheim",
-      "key": "soccer|mannheim|viktoriakoln",
-      "feed_count": 1,
-      "confirmed_feed_count": 1,
-      "confirmed_primary_count": 1,
-      "confirmed_backup_count": 0,
-      "primary_ready": false,
-      "backup_ready": false,
-      "origin_families": [
-        "193.47.62.44"
-      ],
-      "providers": [
-        "FAWA"
-      ],
-      "ingest_sources": [
-        "doms9"
-      ],
-      "policy_met": false,
-      "deficits": [
-        "needs 1 more confirmed primary feed(s)",
-        "needs 1 more confirmed dedicated backup feed(s)",
-        "needs 1 more independent origin family/families"
-      ],
-      "feeds": [
-        {
-          "fingerprint": "e4b1ddb17e7e",
-          "role": "primary",
-          "status": "reachable",
-          "provider": "FAWA",
-          "origin_family": "193.47.62.44",
-          "ingest_sources": [
-            "doms9"
-          ]
-        }
-      ]
-    },
-    {
-      "sport": "Soccer",
-      "league": "Dutch Eerste Divisie",
-      "home": "Waalwijk",
-      "away": "Jong Ajax",
-      "title": "Waalwijk vs. Jong Ajax",
-      "key": "soccer|jongajax|waalwijk",
-      "feed_count": 1,
-      "confirmed_feed_count": 1,
-      "confirmed_primary_count": 1,
-      "confirmed_backup_count": 0,
-      "primary_ready": false,
-      "backup_ready": false,
-      "origin_families": [
-        "193.47.62.50"
-      ],
-      "providers": [
-        "FAWA"
-      ],
-      "ingest_sources": [
-        "doms9"
-      ],
-      "policy_met": false,
-      "deficits": [
-        "needs 1 more confirmed primary feed(s)",
-        "needs 1 more confirmed dedicated backup feed(s)",
-        "needs 1 more independent origin family/families"
-      ],
-      "feeds": [
-        {
-          "fingerprint": "313fad27508f",
-          "role": "primary",
-          "status": "reachable",
-          "provider": "FAWA",
-          "origin_family": "193.47.62.50",
-          "ingest_sources": [
-            "doms9"
-          ]
-        }
-      ]
-    },
-    {
-      "sport": "Soccer",
-      "league": "English Championship",
-      "home": "West Bromwich",
-      "away": "Sheffield United",
-      "title": "West Bromwich vs. Sheffield United",
-      "key": "soccer|sheffieldunited|westbromwich",
+      "league": "Italy Serie B",
+      "home": "Verona",
+      "away": "Cremonese",
+      "title": "Verona vs. Cremonese",
+      "key": "soccer|cremonese|verona",
       "feed_count": 1,
       "confirmed_feed_count": 1,
       "confirmed_primary_count": 1,
@@ -1430,7 +1182,7 @@
       ],
       "feeds": [
         {
-          "fingerprint": "b5a8443a029b",
+          "fingerprint": "4a8df9e5318f",
           "role": "primary",
           "status": "reachable",
           "provider": "FAWA",
@@ -1443,11 +1195,11 @@
     },
     {
       "sport": "Soccer",
-      "league": "Switzerland Challenge League",
-      "home": "Wil",
-      "away": "Lausanne Ouchy",
-      "title": "Wil vs. Lausanne Ouchy",
-      "key": "soccer|lausanneouchy|wil",
+      "league": "Coupe de France",
+      "home": "Versailles",
+      "away": "Nantes",
+      "title": "Versailles vs. Nantes",
+      "key": "soccer|nantes|versailles",
       "feed_count": 1,
       "confirmed_feed_count": 1,
       "confirmed_primary_count": 1,
@@ -1471,7 +1223,7 @@
       ],
       "feeds": [
         {
-          "fingerprint": "a07b44b5af59",
+          "fingerprint": "c64db4808990",
           "role": "primary",
           "status": "reachable",
           "provider": "FAWA",
@@ -1483,12 +1235,103 @@
       ]
     },
     {
+      "sport": "Soccer",
+      "league": "English Championship",
+      "home": "West Bromwich",
+      "away": "Sheffield United",
+      "title": "West Bromwich vs. Sheffield United",
+      "key": "soccer|sheffieldunited|westbromwich",
+      "feed_count": 2,
+      "confirmed_feed_count": 2,
+      "confirmed_primary_count": 2,
+      "confirmed_backup_count": 0,
+      "primary_ready": true,
+      "backup_ready": false,
+      "origin_families": [
+        "193.47.62.52",
+        "zrcpv.com"
+      ],
+      "providers": [
+        "FAWA"
+      ],
+      "ingest_sources": [
+        "doms9"
+      ],
+      "policy_met": false,
+      "deficits": [
+        "needs 1 more confirmed dedicated backup feed(s)"
+      ],
+      "feeds": [
+        {
+          "fingerprint": "301ceb98c7da",
+          "role": "primary",
+          "status": "reachable",
+          "provider": "FAWA",
+          "origin_family": "zrcpv.com",
+          "ingest_sources": [
+            "doms9"
+          ]
+        },
+        {
+          "fingerprint": "0090ee4e5fc9",
+          "role": "primary",
+          "status": "reachable",
+          "provider": "FAWA",
+          "origin_family": "193.47.62.52",
+          "ingest_sources": [
+            "doms9"
+          ]
+        }
+      ]
+    },
+    {
       "sport": "Sweden HockeyAllsvenskan",
       "league": "Sweden HockeyAllsvenskan",
-      "home": "AIK",
-      "away": "Vasteras",
-      "title": "AIK vs. Vasteras",
-      "key": "swedenhockeyallsvenskan|aik|vasteras",
+      "home": "Mora",
+      "away": "Sodertalje",
+      "title": "Mora vs. Sodertalje",
+      "key": "swedenhockeyallsvenskan|mora|sodertalje",
+      "feed_count": 1,
+      "confirmed_feed_count": 1,
+      "confirmed_primary_count": 1,
+      "confirmed_backup_count": 0,
+      "primary_ready": false,
+      "backup_ready": false,
+      "origin_families": [
+        "193.47.62.55"
+      ],
+      "providers": [
+        "FAWA"
+      ],
+      "ingest_sources": [
+        "doms9"
+      ],
+      "policy_met": false,
+      "deficits": [
+        "needs 1 more confirmed primary feed(s)",
+        "needs 1 more confirmed dedicated backup feed(s)",
+        "needs 1 more independent origin family/families"
+      ],
+      "feeds": [
+        {
+          "fingerprint": "a8e942ef2815",
+          "role": "primary",
+          "status": "reachable",
+          "provider": "FAWA",
+          "origin_family": "193.47.62.55",
+          "ingest_sources": [
+            "doms9"
+          ]
+        }
+      ]
+    },
+    {
+      "sport": "United Rugby Championship",
+      "league": "United Rugby Championship",
+      "home": "Munster",
+      "away": "Scarlets",
+      "title": "Munster vs. Scarlets",
+      "key": "unitedrugbychampionship|munster|scarlets",
       "feed_count": 1,
       "confirmed_feed_count": 1,
       "confirmed_primary_count": 1,
@@ -1512,7 +1355,7 @@
       ],
       "feeds": [
         {
-          "fingerprint": "ca9a9eba18e6",
+          "fingerprint": "16772795ea8a",
           "role": "primary",
           "status": "reachable",
           "provider": "FAWA",
@@ -1524,12 +1367,12 @@
       ]
     },
     {
-      "sport": "Sweden HockeyAllsvenskan",
-      "league": "Sweden HockeyAllsvenskan",
-      "home": "Almtuna",
-      "away": "Kalmar",
-      "title": "Almtuna vs. Kalmar",
-      "key": "swedenhockeyallsvenskan|almtuna|kalmar",
+      "sport": "United Rugby Championship",
+      "league": "United Rugby Championship",
+      "home": "Ulster",
+      "away": "Ospreys",
+      "title": "Ulster vs. Ospreys",
+      "key": "unitedrugbychampionship|ospreys|ulster",
       "feed_count": 1,
       "confirmed_feed_count": 1,
       "confirmed_primary_count": 1,
@@ -1553,130 +1396,7 @@
       ],
       "feeds": [
         {
-          "fingerprint": "a94da4db6300",
-          "role": "primary",
-          "status": "reachable",
-          "provider": "FAWA",
-          "origin_family": "193.47.62.44",
-          "ingest_sources": [
-            "doms9"
-          ]
-        }
-      ]
-    },
-    {
-      "sport": "Sweden HockeyAllsvenskan",
-      "league": "Sweden HockeyAllsvenskan",
-      "home": "Modo",
-      "away": "BIK Karlskoga",
-      "title": "Modo vs. BIK Karlskoga",
-      "key": "swedenhockeyallsvenskan|bikkarlskoga|modo",
-      "feed_count": 1,
-      "confirmed_feed_count": 1,
-      "confirmed_primary_count": 1,
-      "confirmed_backup_count": 0,
-      "primary_ready": false,
-      "backup_ready": false,
-      "origin_families": [
-        "193.47.62.44"
-      ],
-      "providers": [
-        "FAWA"
-      ],
-      "ingest_sources": [
-        "doms9"
-      ],
-      "policy_met": false,
-      "deficits": [
-        "needs 1 more confirmed primary feed(s)",
-        "needs 1 more confirmed dedicated backup feed(s)",
-        "needs 1 more independent origin family/families"
-      ],
-      "feeds": [
-        {
-          "fingerprint": "93c1fff71cca",
-          "role": "primary",
-          "status": "reachable",
-          "provider": "FAWA",
-          "origin_family": "193.47.62.44",
-          "ingest_sources": [
-            "doms9"
-          ]
-        }
-      ]
-    },
-    {
-      "sport": "Sweden HockeyAllsvenskan",
-      "league": "Sweden HockeyAllsvenskan",
-      "home": "Ostersund",
-      "away": "Nybro",
-      "title": "Ostersund vs. Nybro",
-      "key": "swedenhockeyallsvenskan|nybro|ostersund",
-      "feed_count": 1,
-      "confirmed_feed_count": 1,
-      "confirmed_primary_count": 1,
-      "confirmed_backup_count": 0,
-      "primary_ready": false,
-      "backup_ready": false,
-      "origin_families": [
-        "193.47.62.44"
-      ],
-      "providers": [
-        "FAWA"
-      ],
-      "ingest_sources": [
-        "doms9"
-      ],
-      "policy_met": false,
-      "deficits": [
-        "needs 1 more confirmed primary feed(s)",
-        "needs 1 more confirmed dedicated backup feed(s)",
-        "needs 1 more independent origin family/families"
-      ],
-      "feeds": [
-        {
-          "fingerprint": "eac7f4fe8d26",
-          "role": "primary",
-          "status": "reachable",
-          "provider": "FAWA",
-          "origin_family": "193.47.62.44",
-          "ingest_sources": [
-            "doms9"
-          ]
-        }
-      ]
-    },
-    {
-      "sport": "Sweden HockeyAllsvenskan",
-      "league": "Sweden HockeyAllsvenskan",
-      "home": "Vimmerby",
-      "away": "Visby Roma",
-      "title": "Vimmerby vs. Visby Roma",
-      "key": "swedenhockeyallsvenskan|vimmerby|visbyroma",
-      "feed_count": 1,
-      "confirmed_feed_count": 1,
-      "confirmed_primary_count": 1,
-      "confirmed_backup_count": 0,
-      "primary_ready": false,
-      "backup_ready": false,
-      "origin_families": [
-        "193.47.62.44"
-      ],
-      "providers": [
-        "FAWA"
-      ],
-      "ingest_sources": [
-        "doms9"
-      ],
-      "policy_met": false,
-      "deficits": [
-        "needs 1 more confirmed primary feed(s)",
-        "needs 1 more confirmed dedicated backup feed(s)",
-        "needs 1 more independent origin family/families"
-      ],
-      "feeds": [
-        {
-          "fingerprint": "283a28418591",
+          "fingerprint": "b3f843a847d5",
           "role": "primary",
           "status": "reachable",
           "provider": "FAWA",
