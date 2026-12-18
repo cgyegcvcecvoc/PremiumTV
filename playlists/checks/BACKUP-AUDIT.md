@@ -1,13 +1,13 @@
 # Backup and channel integrity audit
 
-- **Generated:** 2026-12-18T15:06:28Z
+- **Generated:** 2026-12-18T15:51:38Z
 - **Playlist:** `playlists/PremiumTV.m3u`
-- **Entries:** 19,997 — **15,711 unique channels**, **4,286 backup feeds**
-- **Channels with at least one backup:** 2,220
+- **Entries:** 20,045 — **15,736 unique channels**, **4,309 backup feeds**
+- **Channels with at least one backup:** 2,227
 - **Duplicate stream URLs:** 0
 - **Duplicate backup names:** 0
 - **Backup feeds without a primary channel:** 0
-- **Missing `tvg-id`:** 0 — **missing logo:** 1333
+- **Missing `tvg-id`:** 0 — **missing logo:** 1304
 - **Guides in the main header:** 3 (own guide + fallbacks)
 - **Category files checked:** 143
 
@@ -15,15 +15,15 @@
 
 | Label | Channels |
 |---|---:|
-| unlabelled | 8,908 |
-| 1080p | 3,173 |
-| 720p | 2,482 |
-| 576p | 597 |
-| 480p | 210 |
-| 360p | 106 |
+| unlabelled | 8,954 |
+| 1080p | 3,164 |
+| 720p | 2,471 |
+| 576p | 598 |
+| 480p | 209 |
+| 360p | 105 |
 | 540p | 53 |
-| 240p | 17 |
 | 1440p | 17 |
+| 240p | 16 |
 | 406p | 15 |
 | 396p | 14 |
 | 288p | 11 |
@@ -44,6 +44,7 @@
 | 416p | 2 |
 | 484p | 2 |
 | 1920p | 2 |
+| 648p | 2 |
 | 144p | 1 |
 | 349p | 1 |
 | 260p | 1 |
@@ -62,7 +63,6 @@
 | 751p | 1 |
 | 568p | 1 |
 | 768p | 1 |
-| 648p | 1 |
 | 552p | 1 |
 | 608p | 1 |
 | 352p | 1 |
@@ -79,21 +79,21 @@
 |---|---|---:|---:|---|---|---|
 | `100_ou_Mais.m3u` | 100 ou Mais | 3 | 0 | yes | 0 | yes |
 | `A_E_Networks.m3u` | A&E Networks | 125 | 0 | yes | 0 | yes |
-| `A_E_Networks_Backups.m3u` | A&E Networks Backups | 0 | 123 | yes | 0 | yes |
+| `A_E_Networks_Backups.m3u` | A&E Networks Backups | 0 | 124 | yes | 0 | yes |
 | `Africa.m3u` | Africa | 19 | 0 | yes | 0 | yes |
 | `Andaluc_a.m3u` | Andalucía | 31 | 0 | yes | 0 | yes |
 | `Andaluc_a_Backups.m3u` | Andalucía Backups | 0 | 3 | yes | 0 | yes |
 | `Animals_Nature_Backups.m3u` | Animals & Nature Backups | 0 | 6 | yes | 0 | yes |
 | `Aria_Web_Channels.m3u` | Aria Web Channels | 12 | 0 | yes | 0 | yes |
-| `Asia.m3u` | Asia | 275 | 0 | yes | 0 | yes |
+| `Asia.m3u` | Asia | 271 | 0 | yes | 0 | yes |
 | `Au.m3u` | Au | 27 | 0 | yes | 0 | yes |
 | `Au_Backups.m3u` | Au Backups | 0 | 13 | yes | 0 | yes |
 | `Australia.m3u` | Australia | 158 | 0 | yes | 0 | yes |
 | `Australia_Backups.m3u` | Australia Backups | 0 | 19 | yes | 0 | yes |
 | `Backup.m3u` | Backup | 45 | 0 | yes | 0 | yes |
 | `Backup_Backups.m3u` | Backup Backups | 0 | 75 | yes | 0 | yes |
-| `Beachcam.m3u` | Beachcam | 151 | 0 | yes | 0 | yes |
-| `Business.m3u` | Business | 76 | 0 | yes | 0 | yes |
+| `Beachcam.m3u` | Beachcam | 152 | 0 | yes | 0 | yes |
+| `Business.m3u` | Business | 75 | 0 | yes | 0 | yes |
 | `Business_Backups.m3u` | Business Backups | 0 | 35 | yes | 0 | yes |
 | `CBS.m3u` | CBS | 75 | 0 | yes | 0 | yes |
 | `CBS_Backups.m3u` | CBS Backups | 0 | 49 | yes | 0 | yes |
@@ -101,8 +101,8 @@
 | `CREATORS_Backups.m3u` | CREATORS Backups | 0 | 3 | yes | 0 | yes |
 | `C_Valenciana.m3u` | C. Valenciana | 15 | 0 | yes | 0 | yes |
 | `C_de_Madrid.m3u` | C. de Madrid | 4 | 0 | yes | 0 | yes |
-| `Canada.m3u` | Canada | 308 | 0 | yes | 0 | yes |
-| `Canada_Backups.m3u` | Canada Backups | 0 | 44 | yes | 0 | yes |
+| `Canada.m3u` | Canada | 317 | 0 | yes | 0 | yes |
+| `Canada_Backups.m3u` | Canada Backups | 0 | 46 | yes | 0 | yes |
 | `Canarias.m3u` | Canarias | 8 | 0 | yes | 0 | yes |
 | `Cantabria.m3u` | Cantabria | 4 | 0 | yes | 0 | yes |
 | `Cartoons.m3u` | Cartoons | 244 | 0 | yes | 0 | yes |
@@ -118,27 +118,27 @@
 | `Culture.m3u` | Culture | 120 | 0 | yes | 0 | yes |
 | `Culture_Backups.m3u` | Culture Backups | 0 | 10 | yes | 0 | yes |
 | `DLTV.m3u` | DLTV | 9 | 0 | yes | 0 | yes |
-| `Documentary.m3u` | Documentary | 419 | 0 | yes | 0 | yes |
-| `Documentary_Backups.m3u` | Documentary Backups | 0 | 183 | yes | 0 | yes |
+| `Documentary.m3u` | Documentary | 420 | 0 | yes | 0 | yes |
+| `Documentary_Backups.m3u` | Documentary Backups | 0 | 184 | yes | 0 | yes |
 | `Drama.m3u` | Drama | 13 | 0 | yes | 0 | yes |
 | `Drama_Backups.m3u` | Drama Backups | 0 | 16 | yes | 0 | yes |
 | `Education.m3u` | Education | 120 | 0 | yes | 0 | yes |
 | `Education_Backups.m3u` | Education Backups | 0 | 13 | yes | 0 | yes |
 | `En_Espa_ol.m3u` | En Español | 35 | 0 | yes | 0 | yes |
 | `En_Espa_ol_Backups.m3u` | En Español Backups | 0 | 13 | yes | 0 | yes |
-| `Entertainment.m3u` | Entertainment | 848 | 0 | yes | 0 | yes |
-| `Entertainment_Backups.m3u` | Entertainment Backups | 0 | 321 | yes | 0 | yes |
-| `Europe.m3u` | Europe | 414 | 0 | yes | 0 | yes |
+| `Entertainment.m3u` | Entertainment | 849 | 0 | yes | 0 | yes |
+| `Entertainment_Backups.m3u` | Entertainment Backups | 0 | 324 | yes | 0 | yes |
+| `Europe.m3u` | Europe | 415 | 0 | yes | 0 | yes |
 | `Europe_Backups.m3u` | Europe Backups | 0 | 7 | yes | 0 | yes |
 | `Extremadura.m3u` | Extremadura | 3 | 0 | yes | 0 | yes |
 | `Family.m3u` | Family | 29 | 0 | yes | 0 | yes |
 | `Family_Backups.m3u` | Family Backups | 0 | 10 | yes | 0 | yes |
 | `Fox_Channels.m3u` | Fox Channels | 107 | 0 | yes | 0 | yes |
-| `Fox_Channels_Backups.m3u` | Fox Channels Backups | 0 | 17 | yes | 0 | yes |
+| `Fox_Channels_Backups.m3u` | Fox Channels Backups | 0 | 18 | yes | 0 | yes |
 | `Galicia.m3u` | Galicia | 7 | 0 | yes | 0 | yes |
 | `Galicia_Backups.m3u` | Galicia Backups | 0 | 4 | yes | 0 | yes |
 | `Game_Shows.m3u` | Game Shows | 47 | 0 | yes | 0 | yes |
-| `Game_Shows_Backups.m3u` | Game Shows Backups | 0 | 56 | yes | 0 | yes |
+| `Game_Shows_Backups.m3u` | Game Shows Backups | 0 | 58 | yes | 0 | yes |
 | `Generalistas.m3u` | Generalistas | 3 | 0 | yes | 0 | yes |
 | `HISTORY_DOCS_Backups.m3u` | HISTORY + DOCS Backups | 0 | 6 | yes | 0 | yes |
 | `India.m3u` | India | 133 | 0 | yes | 0 | yes |
@@ -151,34 +151,34 @@
 | `Int_Asia.m3u` | Int. Asia | 3 | 0 | yes | 0 | yes |
 | `Int_Europa.m3u` | Int. Europa | 7 | 0 | yes | 0 | yes |
 | `Int_Otros.m3u` | Int. Otros | 5 | 0 | yes | 0 | yes |
-| `International.m3u` | International | 3,182 | 0 | yes | 0 | yes |
-| `International_Backups.m3u` | International Backups | 0 | 380 | yes | 0 | yes |
-| `Kids.m3u` | Kids | 333 | 0 | yes | 0 | yes |
-| `Kids_Backups.m3u` | Kids Backups | 0 | 117 | yes | 0 | yes |
+| `International.m3u` | International | 3,195 | 0 | yes | 0 | yes |
+| `International_Backups.m3u` | International Backups | 0 | 379 | yes | 0 | yes |
+| `Kids.m3u` | Kids | 332 | 0 | yes | 0 | yes |
+| `Kids_Backups.m3u` | Kids Backups | 0 | 118 | yes | 0 | yes |
 | `L_N_More_Cities.m3u` | LᴏᴄᴀʟNᴏᴡ: More Cities | 128 | 0 | yes | 0 | yes |
 | `Legislative.m3u` | Legislative | 100 | 0 | yes | 0 | yes |
 | `Legislative_Backups.m3u` | Legislative Backups | 0 | 4 | yes | 0 | yes |
-| `Lifestyle.m3u` | Lifestyle | 623 | 0 | yes | 0 | yes |
-| `Lifestyle_Backups.m3u` | Lifestyle Backups | 0 | 244 | yes | 0 | yes |
-| `Local_TV.m3u` | Local TV | 35 | 0 | yes | 0 | yes |
+| `Lifestyle.m3u` | Lifestyle | 626 | 0 | yes | 0 | yes |
+| `Lifestyle_Backups.m3u` | Lifestyle Backups | 0 | 242 | yes | 0 | yes |
+| `Local_TV.m3u` | Local TV | 33 | 0 | yes | 0 | yes |
 | `Local_TV_Backups.m3u` | Local TV Backups | 0 | 3 | yes | 0 | yes |
 | `Movies.m3u` | Movies | 1,004 | 0 | yes | 0 | yes |
-| `Movies_Backups.m3u` | Movies Backups | 0 | 367 | yes | 0 | yes |
-| `Music.m3u` | Music | 1,058 | 0 | yes | 0 | yes |
-| `Music_Backups.m3u` | Music Backups | 0 | 290 | yes | 0 | yes |
+| `Movies_Backups.m3u` | Movies Backups | 0 | 368 | yes | 0 | yes |
+| `Music.m3u` | Music | 1,057 | 0 | yes | 0 | yes |
+| `Music_Backups.m3u` | Music Backups | 0 | 292 | yes | 0 | yes |
 | `Musicales.m3u` | Musicales | 14 | 0 | yes | 0 | yes |
 | `Musicales_Backups.m3u` | Musicales Backups | 0 | 8 | yes | 0 | yes |
 | `NBC.m3u` | NBC | 125 | 0 | yes | 0 | yes |
-| `NBC_Backups.m3u` | NBC Backups | 0 | 37 | yes | 0 | yes |
+| `NBC_Backups.m3u` | NBC Backups | 0 | 36 | yes | 0 | yes |
 | `NBC_Sports_Channels.m3u` | NBC Sports Channels | 8 | 0 | yes | 0 | yes |
 | `NBC_Sports_Channels_Backups.m3u` | NBC Sports Channels Backups | 0 | 5 | yes | 0 | yes |
-| `NZ.m3u` | NZ | 86 | 0 | yes | 0 | yes |
-| `NZ_Backups.m3u` | NZ Backups | 0 | 29 | yes | 0 | yes |
+| `NZ.m3u` | NZ | 94 | 0 | yes | 0 | yes |
+| `NZ_Backups.m3u` | NZ Backups | 0 | 32 | yes | 0 | yes |
 | `New.m3u` | New | 15 | 0 | yes | 0 | yes |
-| `New_Backups.m3u` | New Backups | 0 | 26 | yes | 0 | yes |
+| `New_Backups.m3u` | New Backups | 0 | 28 | yes | 0 | yes |
 | `New_Channels.m3u` | New Channels | 3 | 0 | yes | 0 | yes |
-| `News.m3u` | News | 1,134 | 0 | yes | 0 | yes |
-| `News_Backups.m3u` | News Backups | 0 | 416 | yes | 0 | yes |
+| `News.m3u` | News | 1,135 | 0 | yes | 0 | yes |
+| `News_Backups.m3u` | News Backups | 0 | 417 | yes | 0 | yes |
 | `North_America.m3u` | North America | 164 | 0 | yes | 0 | yes |
 | `North_America_Backups.m3u` | North America Backups | 0 | 4 | yes | 0 | yes |
 | `Nz.m3u` | Nz | 13 | 0 | yes | 0 | yes |
@@ -195,27 +195,27 @@
 | `Reality_Backups.m3u` | Reality Backups | 0 | 49 | yes | 0 | yes |
 | `Relax.m3u` | Relax | 3 | 0 | yes | 0 | yes |
 | `Religiosos.m3u` | Religiosos | 7 | 0 | yes | 0 | yes |
-| `Religious.m3u` | Religious | 637 | 0 | yes | 0 | yes |
-| `Religious_Backups.m3u` | Religious Backups | 0 | 93 | yes | 0 | yes |
+| `Religious.m3u` | Religious | 634 | 0 | yes | 0 | yes |
+| `Religious_Backups.m3u` | Religious Backups | 0 | 92 | yes | 0 | yes |
 | `Review.m3u` | Review | 4 | 0 | yes | 0 | yes |
 | `Romance.m3u` | Romance | 3 | 0 | yes | 0 | yes |
 | `Sci_Fi.m3u` | Sci-Fi | 10 | 0 | yes | 0 | yes |
 | `Sci_Fi_Backups.m3u` | Sci-Fi Backups | 0 | 7 | yes | 0 | yes |
 | `Season_s_Greetings.m3u` | Season's Greetings | 4 | 0 | yes | 0 | yes |
-| `Series.m3u` | Series | 233 | 0 | yes | 0 | yes |
-| `Series_Backups.m3u` | Series Backups | 0 | 200 | yes | 0 | yes |
-| `South_America.m3u` | South America | 254 | 0 | yes | 0 | yes |
+| `Series.m3u` | Series | 232 | 0 | yes | 0 | yes |
+| `Series_Backups.m3u` | Series Backups | 0 | 199 | yes | 0 | yes |
+| `South_America.m3u` | South America | 251 | 0 | yes | 0 | yes |
 | `South_America_Backups.m3u` | South America Backups | 0 | 7 | yes | 0 | yes |
-| `Sports.m3u` | Sports | 758 | 0 | yes | 0 | yes |
-| `Sports_Backups.m3u` | Sports Backups | 0 | 299 | yes | 0 | yes |
+| `Sports.m3u` | Sports | 759 | 0 | yes | 0 | yes |
+| `Sports_Backups.m3u` | Sports Backups | 0 | 306 | yes | 0 | yes |
 | `Sydney.m3u` | Sydney | 3 | 0 | yes | 0 | yes |
 | `True_Crime.m3u` | True Crime | 5 | 0 | yes | 0 | yes |
 | `True_Crime_Backups.m3u` | True Crime Backups | 0 | 11 | yes | 0 | yes |
 | `UK.m3u` | UK | 13 | 0 | yes | 0 | yes |
-| `United_Kingdom.m3u` | United Kingdom | 252 | 0 | yes | 0 | yes |
+| `United_Kingdom.m3u` | United Kingdom | 255 | 0 | yes | 0 | yes |
 | `United_Kingdom_Backups.m3u` | United Kingdom Backups | 0 | 31 | yes | 0 | yes |
-| `United_States.m3u` | United States | 765 | 0 | yes | 0 | yes |
-| `United_States_Backups.m3u` | United States Backups | 0 | 222 | yes | 0 | yes |
+| `United_States.m3u` | United States | 764 | 0 | yes | 0 | yes |
+| `United_States_Backups.m3u` | United States Backups | 0 | 224 | yes | 0 | yes |
 | `Weather.m3u` | Weather | 12 | 0 | yes | 0 | yes |
 | `Weather_Backups.m3u` | Weather Backups | 0 | 12 | yes | 0 | yes |
 | `Westerns.m3u` | Westerns | 5 | 0 | yes | 0 | yes |
@@ -227,4 +227,4 @@ None: every backup name is unique, every backup has its primary channel, backup 
 
 ## Notes
 
-- 1333 channel(s) have no logo
+- 1304 channel(s) have no logo

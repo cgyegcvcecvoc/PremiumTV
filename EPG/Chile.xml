@@ -107,10 +107,6 @@
     <display-name>Concepcion TV (720p)</display-name>
     <icon src="https://i.imgur.com/9k0yAxj.jpeg" />
   </channel>
-  <channel id="Cooperativa.cl@SD">
-    <display-name>Cooperativa (720p)</display-name>
-    <icon src="https://cdn.m3u.cl/logo/422_Cooperativa.png" />
-  </channel>
   <channel id="CoyhaiqueTV.cl@SD">
     <display-name>Coyhaique TV (720p)</display-name>
     <icon src="https://cdn.m3u.cl/logo/1768_Coyhaique_TV.png" />
@@ -1456,6 +1452,9 @@
   <programme start="20261220133000 +0000" stop="20261220153000 +0000" channel="Canal13.cl@SD">
     <title>Mesa central</title>
   </programme>
+  <programme start="20261220153000 +0000" stop="20261220173000 +0000" channel="Canal13.cl@SD">
+    <title>Teletrece tarde</title>
+  </programme>
   <programme start="20261218090000 +0000" stop="20261218110000 +0000" channel="ChileVision.cl@SD">
     <title>Contigo CHV Noticias A.M.</title>
   </programme>
@@ -1656,14 +1655,6 @@
   </programme>
   <programme start="20261220110000 +0000" stop="20261220160000 +0000" channel="Mega.cl@SD">
     <title>Meganoticias siempre juntos</title>
-  </programme>
-  <programme start="20261218080000 +0000" stop="20261218094000 +0000" channel="TVChile.cl@SD">
-    <title>24 horas central</title>
-    <desc>La información de mayor importancia internacional, nacional y regional.</desc>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
   </programme>
   <programme start="20261218094000 +0000" stop="20261218104500 +0000" channel="TVChile.cl@SD">
     <title>Pampa Ilusión</title>
@@ -2093,9 +2084,6 @@
   <programme start="20261220150000 +0000" stop="20261220160000 +0000" channel="TVU.cl@SD">
     <title>Innovadores invisibles</title>
   </programme>
-  <programme start="20261218090000 +0000" stop="20261218093000 +0000" channel="UCVTV.cl">
-    <title>Swisslab</title>
-  </programme>
   <programme start="20261218093000 +0000" stop="20261218100000 +0000" channel="UCVTV.cl">
     <title>Swisslab</title>
   </programme>
@@ -2320,6 +2308,9 @@
   </programme>
   <programme start="20261220150000 +0000" stop="20261220153000 +0000" channel="UCVTV.cl">
     <title>TV+ Cerca - Lo mejor</title>
+  </programme>
+  <programme start="20261220153000 +0000" stop="20261220173000 +0000" channel="UCVTV.cl">
+    <title>No es lo mismo</title>
   </programme>
   <programme start="20261218074500 +0000" stop="20261218100000 +0000" channel="TVSenado.cl@SD">
     <title>Cierre de transmisión</title>
@@ -2708,6 +2699,9 @@
   <programme start="20261220143000 +0000" stop="20261220153000 +0000" channel="ZonaLatina.cl@SD">
     <title>Encantadas</title>
   </programme>
+  <programme start="20261220153000 +0000" stop="20261220173000 +0000" channel="ZonaLatina.cl@SD">
+    <title>Zona de estrellas</title>
+  </programme>
   <programme start="20261218090000 +0000" stop="20261218110000 +0000" channel="24Horas.cl@SD">
     <title>24horas tu mañana</title>
   </programme>
@@ -2963,6 +2957,12 @@
   <programme start="20261220141500 +0000" stop="20261220153000 +0000" channel="24Horas.cl@SD">
     <title>A confirmar</title>
   </programme>
+  <programme start="20261220153000 +0000" stop="20261220154500 +0000" channel="24Horas.cl@SD">
+    <title>Entrevistas 24 horas</title>
+  </programme>
+  <programme start="20261220154500 +0000" stop="20261220160000 +0000" channel="24Horas.cl@SD">
+    <title>Conciencia 24/7</title>
+  </programme>
   <programme start="20261218090000 +0000" stop="20261218100000 +0000" channel="13C.cl@SD">
     <title>Recomiendo Chile</title>
   </programme>
@@ -3163,14 +3163,6 @@
   </programme>
   <programme start="20261220150000 +0000" stop="20261220160000 +0000" channel="13C.cl@SD">
     <title>Vive sustentable</title>
-  </programme>
-  <programme start="20261218083500 +0000" stop="20261218093500 +0000" channel="FunBox.cl@SD">
-    <title>In Concert ┊ 8 – Les Gitans de Sarajevo</title>
-    <desc>Les Gitans de Sarajevo gives a new dimension to Balkans and Eastern Europe music. They add a burst of life, freshness and modernity to the mesmerizing nature of Gypsy music. Les Gitans de Sarajevo… it's seven musicians, all united by an unconditional love of Gypsy music. The music of uprooted, joyfully melancholy. The band consists of Boris Bartula (voice and piano), Goran Jezdimir(flute and saxop</desc>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
   </programme>
   <programme start="20261218093500 +0000" stop="20261218102500 +0000" channel="FunBox.cl@SD">
     <title>The Red List ┊ 5 – Southern Ground Hornbill</title>
@@ -3692,6 +3684,21 @@
   </programme>
   <programme start="20261220150000 +0000" stop="20261220151000 +0000" channel="FunBox.cl@SD">
     <title>Las historias de la señorita Booksy</title>
+  </programme>
+  <programme start="20261220151000 +0000" stop="20261220151500 +0000" channel="FunBox.cl@SD">
+    <title>El Polluelo</title>
+  </programme>
+  <programme start="20261220151500 +0000" stop="20261220152500 +0000" channel="FunBox.cl@SD">
+    <title>Aventuras StoryZoo</title>
+  </programme>
+  <programme start="20261220152500 +0000" stop="20261220153000 +0000" channel="FunBox.cl@SD">
+    <title>Las hadas de Fia</title>
+  </programme>
+  <programme start="20261220153000 +0000" stop="20261220154500 +0000" channel="FunBox.cl@SD">
+    <title>Isla Rocka-bye</title>
+  </programme>
+  <programme start="20261220154500 +0000" stop="20261220160000 +0000" channel="FunBox.cl@SD">
+    <title>Zizi y Hannibal</title>
   </programme>
   <programme start="20261218081100 +0000" stop="20261218101600 +0000" channel="StarChannel.cl@SD">
     <title>Prueba de fuego</title>
