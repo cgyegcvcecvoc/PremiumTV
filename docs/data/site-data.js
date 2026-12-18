@@ -3343,19 +3343,6 @@ window.SITE_DATA = {
     "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/Int_Otros.m3u"
    },
    {
-    "name": "Season's Greetings",
-    "channels": 4,
-    "backups": 0,
-    "samples": [
-     "Crackling Fireplace",
-     "Festive Fireplace",
-     "Places & Spaces",
-     "Pluto TV Mistletoe"
-    ],
-    "file": "categories/All/Season_s_Greetings.m3u",
-    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/Season_s_Greetings.m3u"
-   },
-   {
     "name": "C. de Madrid",
     "channels": 4,
     "backups": 0,
@@ -3406,6 +3393,19 @@ window.SITE_DATA = {
     ],
     "file": "categories/All/Review.m3u",
     "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/Review.m3u"
+   },
+   {
+    "name": "Season's Greetings",
+    "channels": 4,
+    "backups": 0,
+    "samples": [
+     "Crackling Fireplace",
+     "Festive Fireplace",
+     "Places & Spaces",
+     "Pluto TV Mistletoe"
+    ],
+    "file": "categories/All/Season_s_Greetings.m3u",
+    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/Season_s_Greetings.m3u"
    },
    {
     "name": "True Crime",
@@ -3687,7 +3687,7 @@ window.SITE_DATA = {
    {
     "name": "Other",
     "channels": 454,
-    "backups": 76,
+    "backups": 77,
     "samples": [
      "西藏卫视",
      "金川新闻综合",

@@ -1,6 +1,6 @@
 # Category shelf
 
-- **Shelf rebuilt:** 2026-12-18 11:35 UTC (2026-12-18 06:35 AM EST) — _manual run_
+- **Shelf rebuilt:** 2026-12-18 11:47 UTC (2026-12-18 06:47 AM EST) — _category shelf_
 - **Sources:** [`playlists/PremiumTV.m3u`](../playlists/PremiumTV.m3u) for `All/`, [`playlists/live/USA.m3u`](../playlists/live/USA.m3u) for `USA.m3u` and `USA/`
 - **Order:** Sports -> Lifestyle -> Fox Channels -> CBS -> NBC -> NBC Sports Channels -> Cartoons -> PBS -> Game Shows (each followed by its own Backups group), then the long tail by size, `Other` last — the published order from `scripts/categorize.py`.
 - **One entry per channel:** a channel's spare feeds sit right after it in its `<category> Backups` group, best quality first.
@@ -198,11 +198,11 @@ One file per category for the whole library (US channels first inside a category
 | 113 | País Vasco | 6 | [`Pa_s_Vasco.m3u`](All/Pa_s_Vasco.m3u) |
 | 114 | Rádios | 6 | [`R_dios.m3u`](All/R_dios.m3u) |
 | 115 | Int. Otros | 5 | [`Int_Otros.m3u`](All/Int_Otros.m3u) |
-| 116 | Season's Greetings | 5 | [`Season_s_Greetings.m3u`](All/Season_s_Greetings.m3u) |
-| 117 | C. de Madrid | 4 | [`C_de_Madrid.m3u`](All/C_de_Madrid.m3u) |
-| 118 | Cantabria | 4 | [`Cantabria.m3u`](All/Cantabria.m3u) |
-| 119 | LᴏᴄᴀʟNᴏᴡ: Crime & Drama | 4 | [`L_N_Crime_Drama.m3u`](All/L_N_Crime_Drama.m3u) |
-| 120 | Review | 4 | [`Review.m3u`](All/Review.m3u) |
+| 116 | C. de Madrid | 4 | [`C_de_Madrid.m3u`](All/C_de_Madrid.m3u) |
+| 117 | Cantabria | 4 | [`Cantabria.m3u`](All/Cantabria.m3u) |
+| 118 | LᴏᴄᴀʟNᴏᴡ: Crime & Drama | 4 | [`L_N_Crime_Drama.m3u`](All/L_N_Crime_Drama.m3u) |
+| 119 | Review | 4 | [`Review.m3u`](All/Review.m3u) |
+| 120 | Season's Greetings | 4 | [`Season_s_Greetings.m3u`](All/Season_s_Greetings.m3u) |
 | 121 | True Crime | 4 | [`True_Crime.m3u`](All/True_Crime.m3u) |
 | 122 | True Crime Backups | 11 | [`True_Crime_Backups.m3u`](All/True_Crime_Backups.m3u) |
 | 123 | Westerns | 4 | [`Westerns.m3u`](All/Westerns.m3u) |
@@ -219,7 +219,7 @@ One file per category for the whole library (US channels first inside a category
 | 134 | Animals & Nature Backups | 6 | [`Animals_Nature_Backups.m3u`](All/Animals_Nature_Backups.m3u) |
 | 135 | HISTORY + DOCS Backups | 5 | [`HISTORY_DOCS_Backups.m3u`](All/HISTORY_DOCS_Backups.m3u) |
 | 136 | Other | 454 | [`Other.m3u`](All/Other.m3u) |
-| 137 | Other Backups | 76 | [`Other_Backups.m3u`](All/Other_Backups.m3u) |
+| 137 | Other Backups | 77 | [`Other_Backups.m3u`](All/Other_Backups.m3u) |
 
 Groups smaller than 3 channels keep no file of their own; they stay in `playlists/PremiumTV.m3u`.
 

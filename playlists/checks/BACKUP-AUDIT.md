@@ -1,6 +1,6 @@
 # Backup and channel integrity audit
 
-- **Generated:** 2026-12-18T11:35:22Z
+- **Generated:** 2026-12-18T11:48:00Z
 - **Playlist:** `playlists/PremiumTV.m3u`
 - **Entries:** 19,170 — **15,168 unique channels**, **4,002 backup feeds**
 - **Channels with at least one backup:** 2,156
@@ -178,7 +178,7 @@
 | `Nz.m3u` | Nz | 13 | 0 | yes | 0 | yes |
 | `Online_TV.m3u` | Online TV | 10 | 0 | yes | 0 | yes |
 | `Other.m3u` | Other | 454 | 0 | yes | 0 | yes |
-| `Other_Backups.m3u` | Other Backups | 0 | 76 | yes | 0 | yes |
+| `Other_Backups.m3u` | Other Backups | 0 | 77 | yes | 0 | yes |
 | `PBS.m3u` | PBS | 44 | 0 | yes | 0 | yes |
 | `PBS_Backups.m3u` | PBS Backups | 0 | 26 | yes | 0 | yes |
 | `Pa_s_Vasco.m3u` | País Vasco | 6 | 0 | yes | 0 | yes |
@@ -195,7 +195,7 @@
 | `Romance.m3u` | Romance | 3 | 0 | yes | 0 | yes |
 | `Sci_Fi.m3u` | Sci-Fi | 10 | 0 | yes | 0 | yes |
 | `Sci_Fi_Backups.m3u` | Sci-Fi Backups | 0 | 7 | yes | 0 | yes |
-| `Season_s_Greetings.m3u` | Season's Greetings | 4 | 1 | NO | 0 | yes |
+| `Season_s_Greetings.m3u` | Season's Greetings | 4 | 0 | yes | 0 | yes |
 | `Series.m3u` | Series | 231 | 0 | yes | 0 | yes |
 | `Series_Backups.m3u` | Series Backups | 0 | 186 | yes | 0 | yes |
 | `South_America.m3u` | South America | 255 | 0 | yes | 0 | yes |
@@ -217,7 +217,7 @@
 
 ## Problems
 
-- Season_s_Greetings.m3u does not match the published playlist order
+None: every backup name is unique, every backup has its primary channel, backup numbers are continuous, and every category file matches the published playlist entry for entry.
 
 ## Notes
 
