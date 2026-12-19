@@ -1,6 +1,6 @@
 # Playlist and guide verification
 
-- **Generated:** 2026-12-19T11:59:13+00:00 UTC
+- **Generated:** 2026-12-19T15:39:31+00:00 UTC
 - **Playlists checked:** 184 (45523 entries)
 - **Playlists with problems:** 0
 - **Playlists with guide-coverage notes:** 79
@@ -13,7 +13,7 @@
 
 | Playlist | Entries | Groups in use | Out of order | Groups to normalise | Header guides | Dead links | EPG ids declared | EPG ids with listings |
 |---|---:|---|---:|---:|---:|---:|---:|---:|
-| `playlists/PremiumTV.m3u` | 20287 | Sports, Lifestyle, Fox Channels, CBS, NBC, NBC Sports Channels, Cartoons, PBS, Game Shows, International, News, Music, Movies, Entertainment, United States, Religious, Documentary, Europe, Canada, Kids, United Kingdom, Asia, South America, Series, North America, Australia, Beachcam, India, A&E Networks, LᴏᴄᴀʟNᴏᴡ: More Cities, Education, Culture, Comedy, NZ, Legislative, Business, Classic TV, Backup, En Español, Local TV, Andalucía, Family, Au, Africa, Reality, CREATORS, C. Valenciana, Crime, Indian Bangla, Musicales, Cataluña, Drama, Nz, UK, Aria Web Channels, Weather, Int. América, New, Online TV, Sci-Fi, DLTV, Canarias, Int. Europa, Pakistani, Galicia, Religiosos, Infantiles, País Vasco, Int. Otros, Review, True Crime, Westerns, C. de Madrid, Cantabria, Rádios, Season's Greetings, 100 ou Mais, Castilla-La Mancha, Extremadura, Generalistas, Int. Asia, R. de Murcia, Relax, Romance, Sydney, Animals & Nature, Bonaire, C. Foral de Navarra, Crime Drama, Educational, Eventuales, FEATURED, Global TV, HISTORY + DOCS, Int. África, LᴏᴄᴀʟNᴏᴡ: Action, New Channels, Spanish Language, Other | 0 | 0 | 3 | 0 | 15678/15678 (100.0%) | 3301 (21.1%) |
+| `playlists/PremiumTV.m3u` | 20287 | Sports, Lifestyle, Fox Channels, CBS, NBC, NBC Sports Channels, Cartoons, PBS, Game Shows, International, News, Music, Movies, Entertainment, United States, Religious, Documentary, Europe, Canada, Kids, United Kingdom, Asia, South America, Series, North America, Australia, Beachcam, India, A&E Networks, LᴏᴄᴀʟNᴏᴡ: More Cities, Education, Culture, Comedy, NZ, Legislative, Business, Classic TV, Backup, En Español, Local TV, Andalucía, Family, Au, Africa, Reality, CREATORS, C. Valenciana, Crime, Indian Bangla, Musicales, Cataluña, Drama, Nz, UK, Aria Web Channels, Weather, Int. América, New, Online TV, Sci-Fi, DLTV, Canarias, Int. Europa, Pakistani, Galicia, Religiosos, Infantiles, País Vasco, Int. Otros, Review, True Crime, Westerns, C. de Madrid, Cantabria, Rádios, Season's Greetings, 100 ou Mais, Castilla-La Mancha, Extremadura, Generalistas, Int. Asia, R. de Murcia, Relax, Romance, Sydney, Animals & Nature, Bonaire, C. Foral de Navarra, Crime Drama, Educational, Eventuales, FEATURED, Global TV, HISTORY + DOCS, Int. África, LᴏᴄᴀʟNᴏᴡ: Action, New Channels, Spanish Language, Other | 0 | 0 | 3 | 0 | 15678/15678 (100.0%) | 3302 (21.1%) |
 | `playlists/AE_Channels.m3u` | 264 | Lifestyle, Game Shows, A&E Networks, Reality, Documentary | 0 | 0 | 3 | 0 | 134/134 (100.0%) | 57 (42.5%) |
 | `playlists/Priority_Channels.m3u` | 16 | Sports, Cartoons, Kids, International | 0 | 0 | 3 | 0 | 13/13 (100.0%) | 6 (46.2%) |
 | `playlists/countries/Afghanistan.m3u` | 9 | International, Education, Movies, Music, Religious | 0 | 0 | 1 | 0 | 9/9 (100.0%) | 0 (0.0%) |
