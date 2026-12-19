@@ -16,7 +16,7 @@ window.SITE_DATA = {
   "unique_links": 28707,
   "countries": 180,
   "last_run_utc": "2026-12-19 02:50 UTC",
-  "last_run_label": "11:29 PM overnight recheck (catch-up +22h 10m)"
+  "last_run_label": "11:29 PM overnight recheck"
  },
  "playlists": {
   "main": {
@@ -53,151 +53,181 @@ window.SITE_DATA = {
   "channels": [
    {
     "id": "stable",
-    "tag": "v1.1.34",
-    "version": "1.1.34",
+    "tag": "v1.1.39",
+    "version": "1.1.39",
     "channel": "Stable",
     "badge": "Recommended",
     "summary": "The current stable release. USA lineup + USA guide.",
-    "notes_file": "release-notes-1.1.34.md",
+    "notes_file": "release-notes-1.1.39.md",
     "min_os": "macOS 12 (Monterey) or later · Linux (x86-64, arm64) · Android 6.0+ (TV, tablet, phone)",
-    "macos_version": "1.1.34",
-    "published_at": "2026-12-02T22:00:57Z",
-    "html_url": "https://github.com/cgyegcvcecvoc/PremiumTV/releases/tag/v1.1.34",
-    "notes_title": "PremiumTV 1.1.34 — Holiday polish",
-    "notes_summary": "Android `1.1.34` / versionCode `101340000` · macOS `1.1.34`. - Mac guide lists reserve each row's real height, so scrolling stops jumping. - Web category cards keep their height between 681 and 1200 pixels wide.",
+    "macos_version": "1.1.39",
+    "published_at": "2026-12-15T11:58:26Z",
+    "html_url": "https://github.com/cgyegcvcecvoc/PremiumTV/releases/tag/v1.1.39",
+    "notes_title": "PremiumTV 1.1.39 — Scrape recovery",
+    "notes_summary": "Android `1.1.39` / versionCode `101390000` · macOS `1.1.39`. - A fresh verified scrape now counts as its own evidence, so publishing recovers from a stale history. - The relay descriptor and README now match the published playlist at 4,240 feeds.",
     "assets": [
      {
       "name": "BUILD-SOURCE-android.txt",
       "kind": "other",
       "arch": "—",
       "size": 148,
-      "url": "https://github.com/cgyegcvcecvoc/PremiumTV/releases/download/v1.1.34/BUILD-SOURCE-android.txt",
-      "sha256": "0740d8fe21dd910138751ec7a723832b29fd5c823d662f74fb1757f060a3a072"
+      "url": "https://github.com/cgyegcvcecvoc/PremiumTV/releases/download/v1.1.39/BUILD-SOURCE-android.txt",
+      "sha256": "8a4a721a010c0de5773ba698f0e6f3075e373eefdc159d1d1c9b226dce2e6072"
      },
      {
       "name": "BUILD-SOURCE-linux.txt",
       "kind": "other",
       "arch": "—",
       "size": 156,
-      "url": "https://github.com/cgyegcvcecvoc/PremiumTV/releases/download/v1.1.34/BUILD-SOURCE-linux.txt",
-      "sha256": "182b4e5fc874d62fc66c93534369e4ea847e11e991a34419d8986f0b671cfcfc"
+      "url": "https://github.com/cgyegcvcecvoc/PremiumTV/releases/download/v1.1.39/BUILD-SOURCE-linux.txt",
+      "sha256": "027a562d5584efbfec874c3180bfa04a8b2c1e46bb10f202356eeb155f47810c"
      },
      {
       "name": "BUILD-SOURCE-macos.txt",
       "kind": "other",
       "arch": "—",
       "size": 148,
-      "url": "https://github.com/cgyegcvcecvoc/PremiumTV/releases/download/v1.1.34/BUILD-SOURCE-macos.txt",
-      "sha256": "3e9960980d54376c3f54eb82b8de48bebeddc66554ea574aa693887b471ed937"
+      "url": "https://github.com/cgyegcvcecvoc/PremiumTV/releases/download/v1.1.39/BUILD-SOURCE-macos.txt",
+      "sha256": "9df7663e36ecf4a5d6c33f039a8604392ca5c8cbd2975531db0ae9e238f0ffc9"
      },
      {
-      "name": "PremiumTV-1.1.34-debug.apk",
+      "name": "PremiumTV-1.1.39-debug.apk",
       "kind": "android",
       "arch": "universal",
-      "size": 25181651,
-      "url": "https://github.com/cgyegcvcecvoc/PremiumTV/releases/download/v1.1.34/PremiumTV-1.1.34-debug.apk",
-      "sha256": "e40899a0140931fe7f24e55c44eb5ed74014c6a14d15f066f32886faeeab4383"
+      "size": 25965554,
+      "url": "https://github.com/cgyegcvcecvoc/PremiumTV/releases/download/v1.1.39/PremiumTV-1.1.39-debug.apk",
+      "sha256": "c22e861f5f91dad568abf75e6a8e99a1c72a19f8a82f41f2c7aba3e47aa945e7"
      },
      {
-      "name": "PremiumTV-1.1.34-linux-arm64.AppImage",
+      "name": "PremiumTV-1.1.39-linux-arm64.AppImage",
       "kind": "linux-appimage",
       "arch": "arm64",
-      "size": 142482599,
-      "url": "https://github.com/cgyegcvcecvoc/PremiumTV/releases/download/v1.1.34/PremiumTV-1.1.34-linux-arm64.AppImage",
-      "sha256": "0c5b389ae295b78a81bfe382346662595c0f689998842924ff5e8d2d5fd9a3f2"
+      "size": 142663600,
+      "url": "https://github.com/cgyegcvcecvoc/PremiumTV/releases/download/v1.1.39/PremiumTV-1.1.39-linux-arm64.AppImage",
+      "sha256": "d2ad3ad7f1745e64624ab46f005e6454ece007880dd03ffcef28387bf896e1ee"
      },
      {
-      "name": "PremiumTV-1.1.34-linux-arm64.deb",
+      "name": "PremiumTV-1.1.39-linux-arm64.deb",
       "kind": "linux-deb",
       "arch": "arm64",
-      "size": 103192436,
-      "url": "https://github.com/cgyegcvcecvoc/PremiumTV/releases/download/v1.1.34/PremiumTV-1.1.34-linux-arm64.deb",
-      "sha256": "cf477cf2dae9ccc28759ed218a543b8e4222a85b335b30aed3d452adc11c9a94"
+      "size": 103207600,
+      "url": "https://github.com/cgyegcvcecvoc/PremiumTV/releases/download/v1.1.39/PremiumTV-1.1.39-linux-arm64.deb",
+      "sha256": "e01b406f117ac5d3bb191c7b178f910cc8e4ec089b990ed20ee223e3eb63cfe0"
      },
      {
-      "name": "PremiumTV-1.1.34-linux-x64.AppImage",
+      "name": "PremiumTV-1.1.39-linux-x64.AppImage",
       "kind": "linux-appimage",
       "arch": "x64",
-      "size": 141362546,
-      "url": "https://github.com/cgyegcvcecvoc/PremiumTV/releases/download/v1.1.34/PremiumTV-1.1.34-linux-x64.AppImage",
-      "sha256": "ca42027ede922bd889149541dbdc43904930e02b1db4544a93a5fa1379a0acc9"
+      "size": 142386868,
+      "url": "https://github.com/cgyegcvcecvoc/PremiumTV/releases/download/v1.1.39/PremiumTV-1.1.39-linux-x64.AppImage",
+      "sha256": "0fd361bb1c491440b7758df636b94f7b95053d521a4f02406a5e7880762e30b2"
      },
      {
-      "name": "PremiumTV-1.1.34-linux-x64.deb",
+      "name": "PremiumTV-1.1.39-linux-x64.deb",
       "kind": "linux-deb",
       "arch": "x64",
-      "size": 108245556,
-      "url": "https://github.com/cgyegcvcecvoc/PremiumTV/releases/download/v1.1.34/PremiumTV-1.1.34-linux-x64.deb",
-      "sha256": "2d39180037da724dfd0e39cfd115483c606c5119410e047a7cb69f8efbc983b9"
+      "size": 108839148,
+      "url": "https://github.com/cgyegcvcecvoc/PremiumTV/releases/download/v1.1.39/PremiumTV-1.1.39-linux-x64.deb",
+      "sha256": "555a1b153dc4f2cb4b66155a45edff122cee239149426d726c52de49dde85437"
      },
      {
-      "name": "PremiumTV-1.1.34-linux-x64.tar.xz",
+      "name": "PremiumTV-1.1.39-linux-x64.tar.xz",
       "kind": "linux-tar",
       "arch": "x64",
-      "size": 92119968,
-      "url": "https://github.com/cgyegcvcecvoc/PremiumTV/releases/download/v1.1.34/PremiumTV-1.1.34-linux-x64.tar.xz",
-      "sha256": "716cd113a265992b9f4e63264454692f454059f59c1ce193dc8ce378b1cdb617"
+      "size": 92665904,
+      "url": "https://github.com/cgyegcvcecvoc/PremiumTV/releases/download/v1.1.39/PremiumTV-1.1.39-linux-x64.tar.xz",
+      "sha256": "7313c47ecf8910b15ce0ea44d0c1a8f6945dbd098f40d5f0ce16467722284f2e"
      },
      {
-      "name": "PremiumTV-1.1.34-mac-arm64.dmg",
+      "name": "PremiumTV-1.1.39-mac-arm64.dmg",
       "kind": "macos-dmg",
       "arch": "arm64",
-      "size": 135151263,
-      "url": "https://github.com/cgyegcvcecvoc/PremiumTV/releases/download/v1.1.34/PremiumTV-1.1.34-mac-arm64.dmg",
-      "sha256": "4ac12c8a26efd4a8a54122093deecd350ebf8fba603d5581b727e074be7f03a1"
+      "size": 135875835,
+      "url": "https://github.com/cgyegcvcecvoc/PremiumTV/releases/download/v1.1.39/PremiumTV-1.1.39-mac-arm64.dmg",
+      "sha256": "8e6d70ec0f7379d3b820e27a1ce9488710ab1deb78f853b7cfb3af9d49a61972"
      },
      {
-      "name": "PremiumTV-1.1.34-mac-arm64.pkg",
+      "name": "PremiumTV-1.1.39-mac-arm64.pkg",
       "kind": "macos-pkg",
       "arch": "arm64",
-      "size": 135243131,
-      "url": "https://github.com/cgyegcvcecvoc/PremiumTV/releases/download/v1.1.34/PremiumTV-1.1.34-mac-arm64.pkg",
-      "sha256": "5cfe7f19b96b9c5e88cb66a81c605de7b10e2de3d67e5be8bba5799818080186"
+      "size": 135964026,
+      "url": "https://github.com/cgyegcvcecvoc/PremiumTV/releases/download/v1.1.39/PremiumTV-1.1.39-mac-arm64.pkg",
+      "sha256": "0faaee860e0057deee81004f94a8b57fd77152cce80e3930c10821620d24ab1e"
      },
      {
-      "name": "PremiumTV-1.1.34-mac-x64.dmg",
+      "name": "PremiumTV-1.1.39-mac-x64.dmg",
       "kind": "macos-dmg",
       "arch": "x64",
-      "size": 140721198,
-      "url": "https://github.com/cgyegcvcecvoc/PremiumTV/releases/download/v1.1.34/PremiumTV-1.1.34-mac-x64.dmg",
-      "sha256": "2943f5c4ef3f8d3037f9c62c88bb02de6e59a103a19894081cad1eee912c13ac"
+      "size": 141597352,
+      "url": "https://github.com/cgyegcvcecvoc/PremiumTV/releases/download/v1.1.39/PremiumTV-1.1.39-mac-x64.dmg",
+      "sha256": "8761739f3beacc61b9fc56e3b74d8db2b61df7ea7a1c66b2c4df9fe2ad80a6df"
      },
      {
-      "name": "PremiumTV-1.1.34-mac-x64.pkg",
+      "name": "PremiumTV-1.1.39-mac-x64.pkg",
       "kind": "macos-pkg",
       "arch": "x64",
-      "size": 140977446,
-      "url": "https://github.com/cgyegcvcecvoc/PremiumTV/releases/download/v1.1.34/PremiumTV-1.1.34-mac-x64.pkg",
-      "sha256": "451d19547b9d0e2af93d2d58220659be80167761404a8d3aae2cf3140ae072c2"
+      "size": 141819953,
+      "url": "https://github.com/cgyegcvcecvoc/PremiumTV/releases/download/v1.1.39/PremiumTV-1.1.39-mac-x64.pkg",
+      "sha256": "595a4922f441c199bdf8294c1eb208d09eb713c233e4cfa5ae7b410138a9a1e6"
      },
      {
       "name": "SHA256SUMS-android.txt",
       "kind": "checksum",
       "arch": "—",
       "size": 93,
-      "url": "https://github.com/cgyegcvcecvoc/PremiumTV/releases/download/v1.1.34/SHA256SUMS-android.txt",
-      "sha256": "7751b6a148f9e9541c70767ce23f197d2bcd516f12f4fec3a94b67ec587a3abc"
+      "url": "https://github.com/cgyegcvcecvoc/PremiumTV/releases/download/v1.1.39/SHA256SUMS-android.txt",
+      "sha256": "182e22d8948be931147b0b7beb1282d94f3f861cd3f7c549419789d8bc948926"
      },
      {
       "name": "SHA256SUMS-linux.txt",
       "kind": "checksum",
       "arch": "—",
       "size": 502,
-      "url": "https://github.com/cgyegcvcecvoc/PremiumTV/releases/download/v1.1.34/SHA256SUMS-linux.txt",
-      "sha256": "976a11cb3d59746d4eee1c04dea6785c3ceadfccb1492b232ec89f9c1455cdae"
+      "url": "https://github.com/cgyegcvcecvoc/PremiumTV/releases/download/v1.1.39/SHA256SUMS-linux.txt",
+      "sha256": "0cad57dae2b1048f57a7d93be14ffe8aea959109f52c34aaf438d761fd2aafc2"
      },
      {
       "name": "SHA256SUMS-macos.txt",
       "kind": "checksum",
       "arch": "—",
       "size": 384,
-      "url": "https://github.com/cgyegcvcecvoc/PremiumTV/releases/download/v1.1.34/SHA256SUMS-macos.txt",
-      "sha256": "267a41d6e0d5d0cddd003a93ee7458623c75d4ca67a7e617971a9996b4cee8a5"
+      "url": "https://github.com/cgyegcvcecvoc/PremiumTV/releases/download/v1.1.39/SHA256SUMS-macos.txt",
+      "sha256": "59b23d41abdd281e944a3ff1fa979a92ba6633602576365006ee5006f0a025b7"
      }
     ]
    }
   ],
   "older": [
+   {
+    "tag": "v1.1.38",
+    "name": "PremiumTV 1.1.38 — Steadier shelves",
+    "published_at": "2026-12-08T03:53:01Z",
+    "html_url": "https://github.com/cgyegcvcecvoc/PremiumTV/releases/tag/v1.1.38"
+   },
+   {
+    "tag": "v1.1.37",
+    "name": "PremiumTV 1.1.37 — Surprise me",
+    "published_at": "2026-12-06T18:16:35Z",
+    "html_url": "https://github.com/cgyegcvcecvoc/PremiumTV/releases/tag/v1.1.37"
+   },
+   {
+    "tag": "v1.1.36",
+    "name": "PremiumTV 1.1.36 — Live WGAL and source audit",
+    "published_at": "2026-12-05T20:00:05Z",
+    "html_url": "https://github.com/cgyegcvcecvoc/PremiumTV/releases/tag/v1.1.36"
+   },
+   {
+    "tag": "v1.1.35",
+    "name": "PremiumTV 1.1.35 — Faster library search",
+    "published_at": "2026-12-03T22:56:33Z",
+    "html_url": "https://github.com/cgyegcvcecvoc/PremiumTV/releases/tag/v1.1.35"
+   },
+   {
+    "tag": "v1.1.34",
+    "name": "PremiumTV 1.1.34 — Holiday polish",
+    "published_at": "2026-12-02T22:00:57Z",
+    "html_url": "https://github.com/cgyegcvcecvoc/PremiumTV/releases/tag/v1.1.34"
+   },
    {
     "tag": "v1.1.33",
     "name": "PremiumTV 1.1.33 — Holiday polish",

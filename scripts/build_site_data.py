@@ -715,6 +715,19 @@ def build_lineup() -> dict:
     }
 
 
+_CATCH_UP_SUFFIX = re.compile(r"\s*\(catch-up\s+\+?[^)]*\)\s*$")
+
+
+def public_run_label(label) -> str:
+    """The run label shown on the public site.
+
+    A guard catch-up records its delay in run-history.jsonl and the commit
+    message; the public last_run_label names the slot only, never a
+    "catch-up +22h 10m" suffix.
+    """
+    return _CATCH_UP_SUFFIX.sub("", str(label or "")).strip()
+
+
 def build_stats() -> dict:
     stats = {
         "confirmed_channels": None,
@@ -737,7 +750,7 @@ def build_stats() -> dict:
         stats["unique_links"] = report.get("total_unique")
         stats["countries"] = report.get("countries_count")
         stats["last_run_utc"] = report.get("updated_utc")
-        stats["last_run_label"] = report.get("label")
+        stats["last_run_label"] = public_run_label(report.get("label"))
     return stats
 
 

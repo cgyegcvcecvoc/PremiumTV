@@ -487,7 +487,7 @@ class CoverageTest(unittest.TestCase):
                                          label="x", run_type="manual")], [])
         self.assertEqual(slot.state, "invalid")
 
-    def test_earliest_overdue_slot_wins(self):
+    def test_latest_overdue_slot_wins(self):
         slots = self.states([
             self.slot(cron="41 16 * * *", label="4:41 PM final check"),
             self.slot(cron="23 6 * * *", label="6:23 AM recheck"),
@@ -495,12 +495,14 @@ class CoverageTest(unittest.TestCase):
         ], [])
         due = guard.overdue_slots(slots)
         self.assertEqual(len(due), 3)
-        # At 11:00 EDT the most recently due 4:41 PM slot is yesterday's, so it is
-        # the oldest uncovered slot and the one a catch-up should start with.
-        earliest = min(due, key=lambda s: s.start_utc)
-        self.assertEqual(earliest.label, "4:41 PM final check")
-        self.assertEqual(earliest.start_utc, at("2026-09-28T20:41:00Z"))
-        # Later in the day every slot belongs to today, so today's earliest leads.
+        # At 11:00 EDT the most recently due slot is today's 6:23 AM recheck;
+        # that is the one a catch-up should start with, so its label is minutes
+        # old instead of yesterday's 4:41 PM final check.
+        latest = max(due, key=lambda s: s.start_utc)
+        self.assertEqual(latest.label, "6:23 AM recheck")
+        self.assertEqual(latest.start_utc, at("2026-09-29T10:23:00Z"))
+        # At 19:00 EDT every slot belongs to today; the newest due one is the
+        # 4:41 PM final check (the 8:17 PM slot is not due yet).
         today = self.states([
             self.slot(cron="41 16 * * *", label="4:41 PM final check"),
             self.slot(cron="23 6 * * *", label="6:23 AM recheck"),
@@ -508,7 +510,7 @@ class CoverageTest(unittest.TestCase):
         ], [], now=at("2026-09-29T23:00:00Z"))
         due_today = guard.overdue_slots(today)
         self.assertEqual(len(due_today), 3)
-        self.assertEqual(min(due_today, key=lambda s: s.start_utc).label, "3:07 AM daily scrape")
+        self.assertEqual(max(due_today, key=lambda s: s.start_utc).label, "4:41 PM final check")
 
     def test_a_covering_run_clears_only_its_own_slot(self):
         slots = self.states([

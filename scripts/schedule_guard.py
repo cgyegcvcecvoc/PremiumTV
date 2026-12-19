@@ -668,7 +668,11 @@ def cmd_check(args: argparse.Namespace) -> int:
     dispatched = ""
     due = overdue_slots(slots)
     if due and not busy:
-        slot = min(due, key=lambda s: s.start_utc)
+        # Dispatch the NEWEST due slot, not the oldest: a throttled cron can
+        # leave a day of slots uncovered, and catching up the oldest one first
+        # keeps the label a day stale. The newest slot is minutes old; older
+        # slots stay in the coverage table until a newer run covers them.
+        slot = max(due, key=lambda s: s.start_utc)
         label = f"{slot.label} (catch-up {format_delay(slot.delay_minutes)})"[:80]
         scheduled_for = slot.start_utc.isoformat(timespec="seconds").replace("+00:00", "Z")
         if args.dry_run or not repo or not token:

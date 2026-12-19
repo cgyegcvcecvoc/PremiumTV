@@ -8,7 +8,8 @@ name: Schedule guard
 # produced a run at all - so the playlist could go a whole day without a refresh
 # while the Actions tab still showed "success".
 #
-# This workflow starts every 20 minutes and asks scripts/schedule_guard.py
+# This workflow starts every 20 minutes, on completion of the scrape workflow,
+# and on a push to main, then asks scripts/schedule_guard.py
 # whether any slot that has already come due is still uncovered in
 # playlists/run-history.jsonl. If one is, it fires the `scrape-now`
 # repository_dispatch that scrape.yml already listens for, labelled with the
@@ -42,6 +43,16 @@ on:
     # scrape.yml: GitHub's scheduler is busiest at minute 0.
     - cron: "4,24,44 * * * *"
       timezone: "America/New_York"
+  # Independent of cron: a throttled schedule: trigger was noticed about a day
+  # late. Check as soon as a scrape run completes, and on any push to main.
+  workflow_run:
+    workflows:
+      - Scrape playlists
+    types: [completed]
+    branches: [main]
+  push:
+    branches:
+      - main
   workflow_dispatch:
     inputs:
       dry_run:
