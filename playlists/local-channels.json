@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generated_utc": "2026-12-18T11:38:00Z",
+  "generated_utc": "2026-12-19T01:05:31Z",
   "source": "playlists/live/USA.m3u",
   "reference": [
     "data/local-markets/us-tv-markets.csv",
@@ -230,6 +230,17 @@
       "longitude": -118.2813,
       "stations": [
         {
+          "callsign": "KCET",
+          "city": "Los Angeles",
+          "network": "PBS",
+          "name": "PBS KCET",
+          "channel_id": "PBS.us@KCET",
+          "chno": "",
+          "logo": "https://i.imgur.com/8c8isLj.png",
+          "url": "https://kcetdt.lls.pbs.org/kcetdt-hls_720p.m3u8",
+          "backup_urls": []
+        },
+        {
           "callsign": "KIIO",
           "city": "Los Angeles",
           "network": "",
@@ -317,6 +328,27 @@
           "chno": "",
           "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Logo_UniM%C3%A1s_2021.svg/960px-Logo_UniM%C3%A1s_2021.svg.png",
           "url": "https://streaming-live-fcdn.api.prd.univisionnow.com/kftr/kftr.isml/hls/kftr.m3u8",
+          "backup_urls": []
+        }
+      ]
+    },
+    {
+      "id": "USPSP",
+      "city": "Palm Springs",
+      "state": "CA",
+      "state_name": "California",
+      "latitude": 33.8014,
+      "longitude": -116.5292,
+      "stations": [
+        {
+          "callsign": "KOCE",
+          "city": "Palm Springs",
+          "network": "",
+          "name": "World Channel KOCE-TV",
+          "channel_id": "WorldChannel.us@KOCETV",
+          "chno": "",
+          "logo": "https://worldchannel.org/static/images/logo-world-channel.png",
+          "url": "https://world.lls.pbs.org/index_720p.m3u8",
           "backup_urls": []
         }
       ]
@@ -3004,6 +3036,7 @@
         "USLAX",
         "USOAK",
         "USONT",
+        "USPSP",
         "USSAC",
         "USSBT",
         "USSAN",
@@ -9555,7 +9588,7 @@
     {
       "prefix": "922",
       "state": "CA",
-      "market": "",
+      "market": "USPSP",
       "latitude": 33.604,
       "longitude": -115.944
     },
@@ -10103,7 +10136,7 @@
       "state": "CA",
       "state_name": "California",
       "market": "USLAX",
-      "stations": 4,
+      "stations": 5,
       "latitude": 34.0337,
       "longitude": -118.2813
     },
@@ -10124,6 +10157,15 @@
       "stations": 1,
       "latitude": 34.0574,
       "longitude": -117.6404
+    },
+    {
+      "city": "Palm Springs",
+      "state": "CA",
+      "state_name": "California",
+      "market": "USPSP",
+      "stations": 1,
+      "latitude": 33.8014,
+      "longitude": -116.5292
     },
     {
       "city": "Sacramento",
@@ -11071,6 +11113,6 @@
       "longitude": -87.9529
     }
   ],
-  "market_count": 114,
-  "station_count": 155
+  "market_count": 115,
+  "station_count": 157
 }

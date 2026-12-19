@@ -221,6 +221,10 @@
     <display-name>Surena TV</display-name>
     <icon src="https://i.imgur.com/ZQRb3L3.png" />
   </channel>
+  <channel id="TVinet.cl@SD">
+    <display-name>T-Vinet (480p)</display-name>
+    <icon src="https://i.imgur.com/KisHIpA.png" />
+  </channel>
   <channel id="Teleangol.cl@SD">
     <display-name>Teleangol (720p)</display-name>
     <icon src="https://i.imgur.com/nhPFGs8.png" />
@@ -485,6 +489,7 @@
     <display-name>Club TV (720p)</display-name>
     <display-name>Club</display-name>
     <display-name>591451</display-name>
+    <display-name>591693</display-name>
     <icon src="https://epg.pw/media/images/epg/2026/12/18/20261218040904848553_46.php" />
   </channel>
   <channel id="EnfoqueDigitalTV.cl@SD">
@@ -502,6 +507,10 @@
   <channel id="LaChilenaTV.cl@SD">
     <display-name>La Chilena TV</display-name>
     <icon src="https://i.imgur.com/GHJkxaB.png" />
+  </channel>
+  <channel id="LaPopularTV.cl@SD">
+    <display-name>La Popular TV (720p)</display-name>
+    <icon src="https://i.imgur.com/AWdgMCC.png" />
   </channel>
   <channel id="LilaTVPencahue.cl@SD">
     <display-name>Lila TV Pencahue (720p)</display-name>
@@ -755,27 +764,6 @@
     <display-name>13T (720p)</display-name>
     <icon src="https://i.imgur.com/csBNi2L.png" />
   </channel>
-  <programme start="20261218170000 +0000" stop="20261218180000 +0000" channel="CRTV.cl@SD">
-    <title>Connaissance de l'Islam</title>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261218180000 +0000" stop="20261218183000 +0000" channel="CRTV.cl@SD">
-    <title>Terre promise</title>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261218183000 +0000" stop="20261218190000 +0000" channel="CRTV.cl@SD">
-    <title>Clip Box</title>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
   <programme start="20261218190000 +0000" stop="20261218193000 +0000" channel="CRTV.cl@SD">
     <title>Journal télévisé bilingue</title>
     <date>20261218</date>
@@ -1235,12 +1223,6 @@
   <programme start="20261220205000 +0000" stop="20261220223000 +0000" channel="TNTSportsPremium.cl@ArgentinaHD">
     <title>Fútbol Chileno Primera División</title>
   </programme>
-  <programme start="20261218160000 +0000" stop="20261218183000 +0000" channel="Canal13.cl@SD">
-    <title>Teletrece tarde</title>
-  </programme>
-  <programme start="20261218183000 +0000" stop="20261218184000 +0000" channel="Canal13.cl@SD">
-    <title>El tiempo</title>
-  </programme>
   <programme start="20261218184000 +0000" stop="20261218195000 +0000" channel="Canal13.cl@SD">
     <title>Tres Gracias</title>
   </programme>
@@ -1349,8 +1331,8 @@
   <programme start="20261220213000 +0000" stop="20261221000000 +0000" channel="Canal13.cl@SD">
     <title>Lugares que hablan</title>
   </programme>
-  <programme start="20261218160000 +0000" stop="20261218183000 +0000" channel="ChileVision.cl@SD">
-    <title>CHV Noticias tarde</title>
+  <programme start="20261221000000 +0000" stop="20261221013000 +0000" channel="Canal13.cl@SD">
+    <title>Teletrece</title>
   </programme>
   <programme start="20261218183000 +0000" stop="20261218203000 +0000" channel="ChileVision.cl@SD">
     <title>Contigo en directo</title>
@@ -1427,6 +1409,9 @@
   <programme start="20261220220000 +0000" stop="20261221000000 +0000" channel="ChileVision.cl@SD">
     <title>Pasapalabra</title>
   </programme>
+  <programme start="20261221000000 +0000" stop="20261221013000 +0000" channel="ChileVision.cl@SD">
+    <title>CHV noticias Central</title>
+  </programme>
   <programme start="20261218150000 +0000" stop="20261218210000 +0000" channel="LaRed.cl@SD">
     <title>Comisario Rex</title>
   </programme>
@@ -1475,11 +1460,8 @@
   <programme start="20261220180000 +0000" stop="20261221010000 +0000" channel="LaRed.cl@SD">
     <title>Antena 3D</title>
   </programme>
-  <programme start="20261218160000 +0000" stop="20261218175500 +0000" channel="Mega.cl@SD">
-    <title>Meganoticias alerta</title>
-  </programme>
-  <programme start="20261218175500 +0000" stop="20261218184500 +0000" channel="Mega.cl@SD">
-    <title>El tiempo</title>
+  <programme start="20261221010000 +0000" stop="20261221020000 +0000" channel="LaRed.cl@SD">
+    <title>El Bronx</title>
   </programme>
   <programme start="20261218184500 +0000" stop="20261218194500 +0000" channel="Mega.cl@SD">
     <title>Carmen Gloria: Fuerte y claro</title>
@@ -1552,14 +1534,6 @@
   </programme>
   <programme start="20261220200000 +0000" stop="20261221015500 +0000" channel="Mega.cl@SD">
     <title>A confirmar</title>
-  </programme>
-  <programme start="20261218170000 +0000" stop="20261218190000 +0000" channel="TVChile.cl@SD">
-    <title>24 AM</title>
-    <desc>Repaso de los hechos que marcaron la noche y la madrugada de Chile y el mundo.</desc>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
   </programme>
   <programme start="20261218190000 +0000" stop="20261218220000 +0000" channel="TVChile.cl@SD">
     <title>Buenos días a todos</title>
@@ -1849,9 +1823,6 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261218170000 +0000" stop="20261218180000 +0000" channel="TVU.cl@SD">
-    <title>TVU Noticias</title>
-  </programme>
   <programme start="20261218180000 +0000" stop="20261218200000 +0000" channel="TVU.cl@SD">
     <title>CNTV Infantil</title>
   </programme>
@@ -1927,8 +1898,11 @@
   <programme start="20261220233000 +0000" stop="20261221000000 +0000" channel="TVU.cl@SD">
     <title>De la región al mundo</title>
   </programme>
-  <programme start="20261218173000 +0000" stop="20261218190000 +0000" channel="UCVTV.cl">
-    <title>TV+ Cerca</title>
+  <programme start="20261221000000 +0000" stop="20261221010000 +0000" channel="TVU.cl@SD">
+    <title>Portavoz noticias</title>
+  </programme>
+  <programme start="20261221010000 +0000" stop="20261221023000 +0000" channel="TVU.cl@SD">
+    <title>TVU sinfónico</title>
   </programme>
   <programme start="20261218190000 +0000" stop="20261218200000 +0000" channel="UCVTV.cl">
     <title>Se puso bueno</title>
@@ -2131,8 +2105,8 @@
   <programme start="20261220230000 +0000" stop="20261221010000 +0000" channel="UCVTV.cl">
     <title>Se puso bueno</title>
   </programme>
-  <programme start="20261218153000 +0000" stop="20261218183000 +0000" channel="TVSenado.cl@SD">
-    <title>Sesión de sala</title>
+  <programme start="20261221010000 +0000" stop="20261221023000 +0000" channel="UCVTV.cl">
+    <title>Tal cual</title>
   </programme>
   <programme start="20261218183000 +0000" stop="20261218191500 +0000" channel="TVSenado.cl@SD">
     <title>Profundidad de campos</title>
@@ -2187,9 +2161,6 @@
   </programme>
   <programme start="20261220224000 +0000" stop="20261221100000 +0000" channel="TVSenado.cl@SD">
     <title>Senado TV</title>
-  </programme>
-  <programme start="20261218160000 +0000" stop="20261218180000 +0000" channel="TVN.cl@SD">
-    <title>24 horas al día</title>
   </programme>
   <programme start="20261218180000 +0000" stop="20261218191500 +0000" channel="TVN.cl@SD">
     <title>Sucupira</title>
@@ -2308,8 +2279,8 @@
   <programme start="20261220230000 +0000" stop="20261221000000 +0000" channel="TVN.cl@SD">
     <title>Lo mejor Masterchef Chile</title>
   </programme>
-  <programme start="20261218163000 +0000" stop="20261218180000 +0000" channel="ViaX.cl@SD">
-    <title>Todo va a estar bien</title>
+  <programme start="20261221000000 +0000" stop="20261221013500 +0000" channel="TVN.cl@SD">
+    <title>24 Horas central - Domingo</title>
   </programme>
   <programme start="20261218180000 +0000" stop="20261218193000 +0000" channel="ViaX.cl@SD">
     <title>Cadena Nacional</title>
@@ -2380,8 +2351,8 @@
   <programme start="20261220183000 +0000" stop="20261221000000 +0000" channel="ViaX.cl@SD">
     <title>Vivir para contarlo</title>
   </programme>
-  <programme start="20261218173000 +0000" stop="20261218183000 +0000" channel="ZonaLatina.cl@SD">
-    <title>Encantadas</title>
+  <programme start="20261221000000 +0000" stop="20261221040000 +0000" channel="ViaX.cl@SD">
+    <title>Vivir para contarlo</title>
   </programme>
   <programme start="20261218183000 +0000" stop="20261218193000 +0000" channel="ZonaLatina.cl@SD">
     <title>Bloque de a dos</title>
@@ -2497,17 +2468,8 @@
   <programme start="20261220220000 +0000" stop="20261221000000 +0000" channel="ZonaLatina.cl@SD">
     <title>Encantadas</title>
   </programme>
-  <programme start="20261218160000 +0000" stop="20261218180000 +0000" channel="24Horas.cl@SD">
-    <title>24 horas al día</title>
-  </programme>
-  <programme start="20261218180000 +0000" stop="20261218181500 +0000" channel="24Horas.cl@SD">
-    <title>DW analiza</title>
-  </programme>
-  <programme start="20261218181500 +0000" stop="20261218183000 +0000" channel="24Horas.cl@SD">
-    <title>Entrevistas 24 horas</title>
-  </programme>
-  <programme start="20261218183000 +0000" stop="20261218190000 +0000" channel="24Horas.cl@SD">
-    <title>Reporte agrícola</title>
+  <programme start="20261221000000 +0000" stop="20261221020000 +0000" channel="ZonaLatina.cl@SD">
+    <title>Que te lo digo</title>
   </programme>
   <programme start="20261218190000 +0000" stop="20261218210000 +0000" channel="24Horas.cl@SD">
     <title>Noticias 24</title>
@@ -2776,11 +2738,8 @@
   <programme start="20261220234500 +0000" stop="20261221000000 +0000" channel="24Horas.cl@SD">
     <title>Entrevistas 24 horas</title>
   </programme>
-  <programme start="20261218170000 +0000" stop="20261218180000 +0000" channel="13C.cl@SD">
-    <title>Recomiendo Chile</title>
-  </programme>
-  <programme start="20261218180000 +0000" stop="20261218190000 +0000" channel="13C.cl@SD">
-    <title>Al sur del mundo</title>
+  <programme start="20261221000000 +0000" stop="20261221013000 +0000" channel="24Horas.cl@SD">
+    <title>24 Horas Central</title>
   </programme>
   <programme start="20261218190000 +0000" stop="20261218193000 +0000" channel="13C.cl@SD">
     <title>Llegó la navidad con Lore Salinas</title>
@@ -2980,21 +2939,14 @@
   <programme start="20261220233000 +0000" stop="20261221000000 +0000" channel="13C.cl@SD">
     <title>Scroll</title>
   </programme>
-  <programme start="20261218170000 +0000" stop="20261218175500 +0000" channel="FunBox.cl@SD">
-    <title>Drone Wars ┊ 5</title>
-    <desc>Teams design a drone to find a person lost in the forest… but the person lost in the forest is one member of their team. They are timed on successfully escaping the woods. R: Jonathan Perkins. A: Sean Krell, John Fernandez, Jared Reabow. USA, 2016, reality-tv</desc>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261221000000 +0000" stop="20261221003000 +0000" channel="13C.cl@SD">
+    <title>En la makinita</title>
   </programme>
-  <programme start="20261218175500 +0000" stop="20261218185000 +0000" channel="FunBox.cl@SD">
-    <title>Going Beyond ┊ 2 – Bangkok #2</title>
-    <desc>We will visit the most incredible markets in Thailand. One of which is directly on the water … And the second – on the rails of a fully-operating railway! Discover a teak factory, where Thai craftsmen make the most expensive wood products in the world. And in the end we'll ride on one of the biggest Ferris Wheels in Asia! R.: Anton Khilman. A.: Mariia Khandus. Ukraina, 2018, travel</desc>
-    <date>20261218</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261221003000 +0000" stop="20261221010000 +0000" channel="13C.cl@SD">
+    <title>Especial - Secretos de un reportero</title>
+  </programme>
+  <programme start="20261221010000 +0000" stop="20261221013000 +0000" channel="13C.cl@SD">
+    <title>La gracia de viajar</title>
   </programme>
   <programme start="20261218185000 +0000" stop="20261218191500 +0000" channel="FunBox.cl@SD">
     <title>Boat Show 7 ┊ 15 – Boat Show 4K</title>
@@ -3480,8 +3432,14 @@
   <programme start="20261220233000 +0000" stop="20261221000000 +0000" channel="FunBox.cl@SD">
     <title>Chuck's Choice</title>
   </programme>
-  <programme start="20261218163300 +0000" stop="20261218185600 +0000" channel="StarChannel.cl@SD">
-    <title>El discípulo</title>
+  <programme start="20261221000000 +0000" stop="20261221003000 +0000" channel="FunBox.cl@SD">
+    <title>El Inspector Gadget</title>
+  </programme>
+  <programme start="20261221003000 +0000" stop="20261221010000 +0000" channel="FunBox.cl@SD">
+    <title>Carmen Sandiego</title>
+  </programme>
+  <programme start="20261221010000 +0000" stop="20261221011000 +0000" channel="FunBox.cl@SD">
+    <title>Las historias de la señorita Booksy</title>
   </programme>
   <programme start="20261218185600 +0000" stop="20261218211500 +0000" channel="StarChannel.cl@SD">
     <title>El día que la Tierra se detuvo</title>
@@ -3572,5 +3530,8 @@
   </programme>
   <programme start="20261220212600 +0000" stop="20261220235000 +0000" channel="StarChannel.cl@SD">
     <title>Una noche en el museo 2</title>
+  </programme>
+  <programme start="20261220235000 +0000" stop="20261221015600 +0000" channel="StarChannel.cl@SD">
+    <title>Noche en el museo: El secreto del faraón</title>
   </programme>
 </tv>
