@@ -29,6 +29,10 @@
     <display-name>Bandung TV (360p)</display-name>
     <icon src="https://i.postimg.cc/JzqSzcj9/200px-Logo-bdg-tv-2016.png" />
   </channel>
+  <channel id="BatamTV.id@SD">
+    <display-name>Batam TV (480p) [Not 24/7]</display-name>
+    <icon src="https://i.imgur.com/lo7YXnW.png" />
+  </channel>
   <channel id="BRTV.id@SD">
     <display-name>BRTV (Indonesia) (720p)</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/id/1/1f/Logo_BRTV.png" />
@@ -65,6 +69,10 @@
     <display-name>Kawanua TV (720p)</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/5/5f/Logo_kawanua_tv.png" />
   </channel>
+  <channel id="MGSTV.id@SD">
+    <display-name>MGSTV (360p) [Not 24/7]</display-name>
+    <icon src="https://i.imgur.com/MYU7dsZ.png" />
+  </channel>
   <channel id="PKTV.id@SD">
     <display-name>PKTV (480p)</display-name>
     <icon src="https://i.imgur.com/mldv8Sf.png" />
@@ -72,6 +80,10 @@
   <channel id="PONTV.id@SD">
     <display-name>PONTV (720p)</display-name>
     <icon src="https://i.imgur.com/P5erWzm.png" />
+  </channel>
+  <channel id="PujaTVAceh.id@SD">
+    <display-name>Puja TV Aceh (1080p) [Not 24/7]</display-name>
+    <icon src="https://i.imgur.com/0TqABCL.png" />
   </channel>
   <channel id="RadarLampungTV.id@SD">
     <display-name>Radar Lampung TV (480p)</display-name>
@@ -88,6 +100,10 @@
     <display-name>Salam TV (720p)</display-name>
     <icon src="https://i.imgur.com/00Ifzgo.png" />
   </channel>
+  <channel id="SampitTV.id@SD">
+    <display-name>Sampit TV (720p) [Not 24/7]</display-name>
+    <icon src="https://i.imgur.com/8cFJa8G.png" />
+  </channel>
   <channel id="SangajiTV.id@SD">
     <display-name>Sangaji TV (720p)</display-name>
     <icon src="https://i.imgur.com/4rTNT8F.png" />
@@ -95,6 +111,10 @@
   <channel id="SMTV.id@SD">
     <display-name>SMTV (720p)</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/id/6/6e/Logo_SMTV_Sumedang.png" />
+  </channel>
+  <channel id="SriwijayaTV.id@SD">
+    <display-name>Sriwijaya TV (720p) [Not 24/7]</display-name>
+    <icon src="https://upload.wikimedia.org/wikipedia/id/7/75/SriwijayaTV_2014.png" />
   </channel>
   <channel id="StaraTV.id@SumedangMajalengka">
     <display-name>Stara TV (720p)</display-name>
@@ -123,6 +143,10 @@
   <channel id="StaraTV.id@Parahyangan">
     <display-name>Stara TV Parahyangan (720p)</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/9/91/Stara_TV_Sumedang_fix.png" />
+  </channel>
+  <channel id="SultraTV.id@SD">
+    <display-name>Sultra TV (720p) [Not 24/7]</display-name>
+    <icon src="https://i.imgur.com/cmpbNJz.png" />
   </channel>
   <channel id="TransTV.id@HD">
     <display-name>Trans TV HD (720p)</display-name>
@@ -787,8 +811,12 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261218193000 +0000" stop="20261218201500 +0000" channel="Trans7.id@HD">
-    <title>On The Spot</title>
+  <programme start="20261221023000 +0000" stop="20261221060000 +0000" channel="TransTV.id@HD">
+    <title>Progam Dini Hari</title>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
   <programme start="20261218201500 +0000" stop="20261218210000 +0000" channel="Trans7.id@HD">
     <title>LOL ComediHa!</title>
@@ -982,11 +1010,8 @@
   <programme start="20261221013000 +0000" stop="20261221021500 +0000" channel="Trans7.id@HD">
     <title>Trans7</title>
   </programme>
-  <programme start="20261218193000 +0000" stop="20261218201500 +0000" channel="tvOne.id@HD">
-    <title>Kabar Utama 2</title>
-  </programme>
-  <programme start="20261218201500 +0000" stop="20261218204500 +0000" channel="tvOne.id@HD">
-    <title>Kabar Merah Putih</title>
+  <programme start="20261221021500 +0000" stop="20261221031500 +0000" channel="Trans7.id@HD">
+    <title>Trans7</title>
   </programme>
   <programme start="20261218204500 +0000" stop="20261218211500 +0000" channel="tvOne.id@HD">
     <title>Kabar Arena Pagi 2</title>
@@ -1307,6 +1332,13 @@
   </programme>
   <programme start="20261221010000 +0000" stop="20261221020000 +0000" channel="tvOne.id@HD">
     <title>Kabar Petang</title>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221020000 +0000" stop="20261221040000 +0000" channel="tvOne.id@HD">
+    <title>Apa Kabar Indonesia Malam</title>
     <date>20261221</date>
     <audio>
       <stereo>stereo</stereo>
@@ -9839,6 +9871,14 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
+  <programme start="20261221020000 +0000" stop="20261221030000 +0000" channel="NusantaraTV.id@SD">
+    <title>Celebrity Fresh</title>
+    <desc>Program infotainment berdurasi 60 menit yang menyajikan informasi tentang problematika sampai kegiatan serta berita viral selebriti Indonesia maupun selebriti luar negeri.</desc>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
   <programme start="20261218190000 +0000" stop="20261218210000 +0000" channel="TVRI.id@HD">
     <title>Piala Dunia U-17: SPA Vs IRL</title>
   </programme>
@@ -11027,11 +11067,26 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261218193000 +0000" stop="20261218200000 +0000" channel="KidsTV.id@SD">
-    <title>Thomas &amp; Friends S27</title>
+  <programme start="20261221020000 +0000" stop="20261221022700 +0000" channel="BTV.id@SD">
+    <title>Gearing Up</title>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261218200000 +0000" stop="20261218203000 +0000" channel="KidsTV.id@SD">
-    <title>Backkom S6</title>
+  <programme start="20261221022700 +0000" stop="20261221023000 +0000" channel="BTV.id@SD">
+    <title>Tanah Airku</title>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221023000 +0000" stop="20261221030000 +0000" channel="BTV.id@SD">
+    <title>Jendela Dunia</title>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
   <programme start="20261218203000 +0000" stop="20261218210000 +0000" channel="KidsTV.id@SD">
     <title>Bima S S2</title>
@@ -12339,6 +12394,20 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
+  <programme start="20261221020000 +0000" stop="20261221023000 +0000" channel="KidsTV.id@SD">
+    <title>Thomas &amp; Friends S27</title>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221023000 +0000" stop="20261221030000 +0000" channel="KidsTV.id@SD">
+    <title>Backkom S6</title>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
   <programme start="20261219010300 +0000" stop="20261219020300 +0000" channel="TheIndonesiaChannel.id@SD">
     <title>Drive Time</title>
     <desc>a camera placed on a motorcycle taxi delivers a live-streamed look at traffic, people and weather conditions during citys rush hour with real-time interactive comments. Delivered via TIC and social media platforms.</desc>
@@ -12774,6 +12843,14 @@
   <programme start="20261221010300 +0000" stop="20261221020300 +0000" channel="TheIndonesiaChannel.id@SD">
     <title>Replay of “Drive Time</title>
     <desc>a camera placed on a motorcycle taxi delivers a live-streamed look at traffic, people and weather conditions during citys rush hour with real-time interactive comments. Delivered via TIC and social media platforms.</desc>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221020300 +0000" stop="20261221030300 +0000" channel="TheIndonesiaChannel.id@SD">
+    <title>I-Pop Playlist</title>
+    <desc>an MTV-style video rundown of the countrys hottest music and artists, along with special concert and club performances hosted by VJ Ardina Glenda. (Original)</desc>
     <date>20261221</date>
     <audio>
       <stereo>stereo</stereo>

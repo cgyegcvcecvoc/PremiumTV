@@ -32,7 +32,6 @@
     <display-name>Telefuturo (Paraguay) (1080p)</display-name>
     <display-name>PY - Telefuturo</display-name>
     <display-name>Telefuturo.py</display-name>
-    <display-name>Telefuturo (Dominican Republic) (480p) [Not 24/7]</display-name>
     <icon src="https://iptv-epg.org/images/-JGX6VN82fu6JBXQVswrktIDkwU0AVxeMQ9Q_kGlsiBGZfXb4X55upOUHnwSTytYunmPxaFqlEvLXMJySK0PBBaLAPmuVWlVPQqSLtX7Df_5ajoqCA" />
   </channel>
   <channel id="Trece.py@SD">
@@ -47,10 +46,6 @@
   <channel id="UnionTV.py@SD">
     <display-name>Union TV (1080p)</display-name>
     <icon src="https://i.imgur.com/No9YzNC.png" />
-  </channel>
-  <channel id="AlcanceFMPLAYTV.py@SD">
-    <display-name>Alcance FM PLAY TV</display-name>
-    <icon src="https://i.imgur.com/ymcWecA.png" />
   </channel>
   <channel id="LosAngelesTVRadio.py@SD">
     <display-name>Los Angeles TV Radio</display-name>
@@ -76,28 +71,6 @@
     <display-name>Venus Media (1080p)</display-name>
     <icon src="https://i.imgur.com/XwmUbfp.png" />
   </channel>
-  <channel id="A24Paraguay.py@SD">
-    <display-name>A24 Paraguay (1080p)</display-name>
-    <icon src="https://i.imgur.com/XWBmjBk.png" />
-  </channel>
-  <channel id="ABCTVParaguay.py@SD">
-    <display-name>ABC-TV Paraguay</display-name>
-    <icon src="https://i.imgur.com/OqfBMGy.png" />
-  </channel>
-  <channel id="MegaTV.py@SD">
-    <display-name>Mega TV (Paraguay) (1080p)</display-name>
-    <icon src="https://i.imgur.com/CaA7l86.png" />
-  </channel>
-  <channel id="SucesoTV.py@SD">
-    <display-name>Suceso TV (720p) [Not 24/7]</display-name>
-    <icon src="https://i.imgur.com/BwRNes1.png" />
-  </channel>
-  <channel id="Unicanal.py@SD">
-    <display-name>Unicanal</display-name>
-    <display-name>PY - Unicanal</display-name>
-    <display-name>Unicanal.py</display-name>
-    <icon src="https://iptv-epg.org/images/JKov92u_3jAlIf5yolRlNOtaO07A4efX654AWpYhSj-dAFyyzixYQgamlePi22eqL1uu3Z64yozwGOAvGBftREpW7cGe6hHI0BepM3-cQZGK7lQ" />
-  </channel>
   <channel id="AmericaParaguay.py@SD">
     <display-name>America Paraguay (1080p)</display-name>
     <icon src="https://i.imgur.com/0COKxet.png" />
@@ -111,6 +84,24 @@
     <display-name>PY - Paraguay TV</display-name>
     <display-name>ParaguayTV.py</display-name>
     <icon src="https://iptv-epg.org/images/dpUB5aDzaakVXcZ0uyqreZswZwdRhzYxP8wOJUHz8CqFSC5UHEQJ9qvn8z9SeGUdlObMIiNajQ_Or9Qk2hFwuBBEu5H28DyBIQin5Kj8WvauuXMREQ" />
+  </channel>
+  <channel id="A24Paraguay.py@SD">
+    <display-name>A24 Paraguay (1080p)</display-name>
+    <icon src="https://i.imgur.com/XWBmjBk.png" />
+  </channel>
+  <channel id="ABCTVParaguay.py@SD">
+    <display-name>ABC-TV Paraguay</display-name>
+    <icon src="https://i.imgur.com/OqfBMGy.png" />
+  </channel>
+  <channel id="MegaTV.py@SD">
+    <display-name>Mega TV (Paraguay) (1080p)</display-name>
+    <icon src="https://i.imgur.com/CaA7l86.png" />
+  </channel>
+  <channel id="Unicanal.py@SD">
+    <display-name>Unicanal</display-name>
+    <display-name>PY - Unicanal</display-name>
+    <display-name>Unicanal.py</display-name>
+    <icon src="https://iptv-epg.org/images/JKov92u_3jAlIf5yolRlNOtaO07A4efX654AWpYhSj-dAFyyzixYQgamlePi22eqL1uu3Z64yozwGOAvGBftREpW7cGe6hHI0BepM3-cQZGK7lQ" />
   </channel>
   <channel id="5DiasTV.py@SD">
     <display-name>5Dias TV</display-name>
@@ -132,9 +123,12 @@
     <display-name>Senado TV (576p)</display-name>
     <icon src="https://i.imgur.com/LzgODUS.png" />
   </channel>
-  <programme start="20261218193000 +0000" stop="20261218204000 +0000" channel="Telefuturo.py@SD">
-    <title>Leylifer</title>
-  </programme>
+  <channel id="NextHD.py@SD">
+    <display-name>Next HD (480p)</display-name>
+    <display-name>NEXT-TV</display-name>
+    <display-name>7137</display-name>
+    <icon src="https://epg.pw/media/images/epg/2024/06/08/20240608032246065774_82.png" />
+  </channel>
   <programme start="20261218204000 +0000" stop="20261218220000 +0000" channel="Telefuturo.py@SD">
     <title>Calle 7</title>
   </programme>
@@ -225,8 +219,152 @@
   <programme start="20261221010000 +0000" stop="20261221020000 +0000" channel="Telefuturo.py@SD">
     <title>Fútbol a lo grande</title>
   </programme>
-  <programme start="20261218190000 +0000" stop="20261218203000 +0000" channel="Unicanal.py@SD">
-    <title>Calle y data</title>
+  <programme start="20261221020000 +0000" stop="20261221023000 +0000" channel="Telefuturo.py@SD">
+    <title>Princesa valiente</title>
+  </programme>
+  <programme start="20261221023000 +0000" stop="20261221030000 +0000" channel="Telefuturo.py@SD">
+    <title>Princesa valiente</title>
+  </programme>
+  <programme start="20261218200000 +0000" stop="20261218210000 +0000" channel="ParaguayTV.py@SD">
+    <title>Magarte</title>
+  </programme>
+  <programme start="20261218210000 +0000" stop="20261218213000 +0000" channel="ParaguayTV.py@SD">
+    <title>Paraguay deportivo</title>
+  </programme>
+  <programme start="20261218213000 +0000" stop="20261218220000 +0000" channel="ParaguayTV.py@SD">
+    <title>Paraguay deportivo</title>
+  </programme>
+  <programme start="20261218220000 +0000" stop="20261218230000 +0000" channel="ParaguayTV.py@SD">
+    <title>Paraguay noticias - Edición central</title>
+  </programme>
+  <programme start="20261218230000 +0000" stop="20261219000000 +0000" channel="ParaguayTV.py@SD">
+    <title>Resurgir</title>
+  </programme>
+  <programme start="20261219000000 +0000" stop="20261219010000 +0000" channel="ParaguayTV.py@SD">
+    <title>Sinfónica nacional</title>
+  </programme>
+  <programme start="20261219010000 +0000" stop="20261219020000 +0000" channel="ParaguayTV.py@SD">
+    <title>Acústicos</title>
+  </programme>
+  <programme start="20261219020000 +0000" stop="20261219030000 +0000" channel="ParaguayTV.py@SD">
+    <title>Paraguay noticias - Edición central</title>
+  </programme>
+  <programme start="20261219030000 +0000" stop="20261219050000 +0000" channel="ParaguayTV.py@SD">
+    <title>Duplex nacional</title>
+  </programme>
+  <programme start="20261219050000 +0000" stop="20261219080000 +0000" channel="ParaguayTV.py@SD">
+    <title>La mañana nacional</title>
+  </programme>
+  <programme start="20261219080000 +0000" stop="20261219083000 +0000" channel="ParaguayTV.py@SD">
+    <title>Maitei che retAMe</title>
+  </programme>
+  <programme start="20261219083000 +0000" stop="20261219090000 +0000" channel="ParaguayTV.py@SD">
+    <title>Nuestra música</title>
+  </programme>
+  <programme start="20261219090000 +0000" stop="20261219100000 +0000" channel="ParaguayTV.py@SD">
+    <title>Sinfónica nacional</title>
+  </programme>
+  <programme start="20261219100000 +0000" stop="20261219120000 +0000" channel="ParaguayTV.py@SD">
+    <title>Lo mejor de La mañana nacional</title>
+  </programme>
+  <programme start="20261219120000 +0000" stop="20261219130000 +0000" channel="ParaguayTV.py@SD">
+    <title>El payaso Plim Plim: un héroe del corazón</title>
+  </programme>
+  <programme start="20261219130000 +0000" stop="20261219140000 +0000" channel="ParaguayTV.py@SD">
+    <title>Curiosidades</title>
+  </programme>
+  <programme start="20261219140000 +0000" stop="20261219150000 +0000" channel="ParaguayTV.py@SD">
+    <title>Jajapopy</title>
+  </programme>
+  <programme start="20261219150000 +0000" stop="20261219170000 +0000" channel="ParaguayTV.py@SD">
+    <title>Investigando de una</title>
+  </programme>
+  <programme start="20261219170000 +0000" stop="20261219180000 +0000" channel="ParaguayTV.py@SD">
+    <title>Ñane mba'e</title>
+  </programme>
+  <programme start="20261219180000 +0000" stop="20261219190000 +0000" channel="ParaguayTV.py@SD">
+    <title>Magarte</title>
+  </programme>
+  <programme start="20261219190000 +0000" stop="20261219200000 +0000" channel="ParaguayTV.py@SD">
+    <title>Magazine Central</title>
+  </programme>
+  <programme start="20261219200000 +0000" stop="20261219210000 +0000" channel="ParaguayTV.py@SD">
+    <title>Ñemongueta</title>
+  </programme>
+  <programme start="20261219210000 +0000" stop="20261219220000 +0000" channel="ParaguayTV.py@SD">
+    <title>Jajapopy</title>
+  </programme>
+  <programme start="20261219220000 +0000" stop="20261219230000 +0000" channel="ParaguayTV.py@SD">
+    <title>Paraguay VIP</title>
+  </programme>
+  <programme start="20261219230000 +0000" stop="20261220000000 +0000" channel="ParaguayTV.py@SD">
+    <title>Cazatalentos</title>
+  </programme>
+  <programme start="20261220000000 +0000" stop="20261220010000 +0000" channel="ParaguayTV.py@SD">
+    <title>Curiosidades</title>
+  </programme>
+  <programme start="20261220010000 +0000" stop="20261220080000 +0000" channel="ParaguayTV.py@SD">
+    <title>Festivales / Conciertos / Musicales</title>
+  </programme>
+  <programme start="20261220080000 +0000" stop="20261220083000 +0000" channel="ParaguayTV.py@SD">
+    <title>Maitei che retAMe</title>
+  </programme>
+  <programme start="20261220083000 +0000" stop="20261220090000 +0000" channel="ParaguayTV.py@SD">
+    <title>Nuestra música</title>
+  </programme>
+  <programme start="20261220090000 +0000" stop="20261220100000 +0000" channel="ParaguayTV.py@SD">
+    <title>Purahei che retame</title>
+  </programme>
+  <programme start="20261220100000 +0000" stop="20261220120000 +0000" channel="ParaguayTV.py@SD">
+    <title>Lo mejor de La mañana nacional</title>
+  </programme>
+  <programme start="20261220120000 +0000" stop="20261220130000 +0000" channel="ParaguayTV.py@SD">
+    <title>El payaso Plim Plim: un héroe del corazón</title>
+  </programme>
+  <programme start="20261220130000 +0000" stop="20261220140000 +0000" channel="ParaguayTV.py@SD">
+    <title>Curiosidades</title>
+  </programme>
+  <programme start="20261220140000 +0000" stop="20261220150000 +0000" channel="ParaguayTV.py@SD">
+    <title>Acústicos</title>
+  </programme>
+  <programme start="20261220150000 +0000" stop="20261220153000 +0000" channel="ParaguayTV.py@SD">
+    <title>Paraguay deportivo</title>
+  </programme>
+  <programme start="20261220153000 +0000" stop="20261220160000 +0000" channel="ParaguayTV.py@SD">
+    <title>Discovery en Guaraní</title>
+  </programme>
+  <programme start="20261220160000 +0000" stop="20261220170000 +0000" channel="ParaguayTV.py@SD">
+    <title>Sinfónica nacional</title>
+  </programme>
+  <programme start="20261220170000 +0000" stop="20261220190000 +0000" channel="ParaguayTV.py@SD">
+    <title>Ñañembyaty</title>
+  </programme>
+  <programme start="20261220190000 +0000" stop="20261220200000 +0000" channel="ParaguayTV.py@SD">
+    <title>Plenamente</title>
+  </programme>
+  <programme start="20261220200000 +0000" stop="20261220210000 +0000" channel="ParaguayTV.py@SD">
+    <title>Hablemos de ciencia</title>
+  </programme>
+  <programme start="20261220210000 +0000" stop="20261220220000 +0000" channel="ParaguayTV.py@SD">
+    <title>Tribuna</title>
+  </programme>
+  <programme start="20261220220000 +0000" stop="20261220223000 +0000" channel="ParaguayTV.py@SD">
+    <title>Curiosidades</title>
+  </programme>
+  <programme start="20261220223000 +0000" stop="20261220230000 +0000" channel="ParaguayTV.py@SD">
+    <title>Espacio PY</title>
+  </programme>
+  <programme start="20261220230000 +0000" stop="20261221000000 +0000" channel="ParaguayTV.py@SD">
+    <title>Cazatalentos</title>
+  </programme>
+  <programme start="20261221000000 +0000" stop="20261221010000 +0000" channel="ParaguayTV.py@SD">
+    <title>Resurgir</title>
+  </programme>
+  <programme start="20261221010000 +0000" stop="20261221020000 +0000" channel="ParaguayTV.py@SD">
+    <title>Paraguay VIP</title>
+  </programme>
+  <programme start="20261221020000 +0000" stop="20261221030000 +0000" channel="ParaguayTV.py@SD">
+    <title>Expedición fútbol</title>
   </programme>
   <programme start="20261218203000 +0000" stop="20261218210000 +0000" channel="Unicanal.py@SD">
     <title>De la claqueta</title>
@@ -408,145 +546,695 @@
   <programme start="20261221010000 +0000" stop="20261221020000 +0000" channel="Unicanal.py@SD">
     <title>Coche a la vista</title>
   </programme>
-  <programme start="20261218190000 +0000" stop="20261218200000 +0000" channel="ParaguayTV.py@SD">
-    <title>El payaso Plim Plim: un héroe del corazón</title>
+  <programme start="20261221020000 +0000" stop="20261221030000 +0000" channel="Unicanal.py@SD">
+    <title>World Rally Championship</title>
   </programme>
-  <programme start="20261218200000 +0000" stop="20261218210000 +0000" channel="ParaguayTV.py@SD">
-    <title>Magarte</title>
+  <programme start="20261219003300 +0000" stop="20261219010000 +0000" channel="NextHD.py@SD">
+    <title>т/с Город особого назначения ┊ 4</title>
+    <desc>Таксиста Барнашова подозревают в серии убийств и ограблений своих клиентов. Во время следственного эксперимента Барнашов сбегает и почему-то направляется в перинатальный центр. Там он угрожает персоналу и пациентам предметом, похожим на гранату. Бойцам спецподразделения «Город» нужно найти ответ на непростой вопрос. Реж.: Денис Нейманд. В ролях: Игорь Сергеев, Марк Гаврилов, Мария Капустинская, Ге</desc>
+    <date>20261219</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261218210000 +0000" stop="20261218213000 +0000" channel="ParaguayTV.py@SD">
-    <title>Paraguay deportivo</title>
+  <programme start="20261219010000 +0000" stop="20261219011000 +0000" channel="NextHD.py@SD">
+    <title>Ежедневник на русском языке</title>
+    <desc>Мы ежедневно приносим вам свежие репортажи с мест событий, чтобы вы были в курсе всего, что происходит рядом с вами. Эксклюзивные интервью, яркие моменты местной жизни, культурные мероприятия и спортивные достижения – все это ждет вас в нашем эфире. Россия</desc>
+    <date>20261219</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261218213000 +0000" stop="20261218220000 +0000" channel="ParaguayTV.py@SD">
-    <title>Paraguay deportivo</title>
+  <programme start="20261219011000 +0000" stop="20261219011400 +0000" channel="NextHD.py@SD">
+    <title>Погода в Нефтекамске</title>
+    <desc>Узнайте все подробности о погоде в вашем регионе и по всей стране! В нашем прогнозе мы расскажем о текущих погодных условиях, а также поделимся прогнозами на ближайшие дни. Будь то солнечный день, дождливая неделя или снежная метель – мы всегда готовы держать вас в курсе того, какая погода ожидает впереди. Россия</desc>
+    <date>20261219</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261218220000 +0000" stop="20261218230000 +0000" channel="ParaguayTV.py@SD">
-    <title>Paraguay noticias - Edición central</title>
+  <programme start="20261219011400 +0000" stop="20261219012400 +0000" channel="NextHD.py@SD">
+    <title>Новости Краснокамского района</title>
+    <desc>Мы ежедневно приносим вам свежие репортажи с мест событий, чтобы вы были в курсе всего, что происходит рядом с вами. Эксклюзивные интервью, яркие моменты местной жизни, культурные мероприятия и спортивные достижения – все это ждет вас в нашем эфире. Россия</desc>
+    <date>20261219</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261218230000 +0000" stop="20261219000000 +0000" channel="ParaguayTV.py@SD">
-    <title>Resurgir</title>
+  <programme start="20261219012400 +0000" stop="20261219020000 +0000" channel="NextHD.py@SD">
+    <title>т/с Город особого назначения ┊ 4</title>
+    <desc>Таксиста Барнашова подозревают в серии убийств и ограблений своих клиентов. Во время следственного эксперимента Барнашов сбегает и почему-то направляется в перинатальный центр. Там он угрожает персоналу и пациентам предметом, похожим на гранату. Бойцам спецподразделения «Город» нужно найти ответ на непростой вопрос. Реж.: Денис Нейманд. В ролях: Игорь Сергеев, Марк Гаврилов, Мария Капустинская, Ге</desc>
+    <date>20261219</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261219000000 +0000" stop="20261219010000 +0000" channel="ParaguayTV.py@SD">
-    <title>Sinfónica nacional</title>
+  <programme start="20261219020000 +0000" stop="20261219032500 +0000" channel="NextHD.py@SD">
+    <title>х/ф Параллельные миры</title>
+    <desc>Она одинока. Он случайно оказывается на ее балконе. Завязывается разговор, потом танец, потом странная перестановка в комнате – и все в ее жизни меняется. Через балкон он нечаянно находит путь к ее сердцу, через балкон он уходит, проникнув и изменив все в глубинах ее души. Реж.: Ермек Аманшаев. Казахстан, Россия</desc>
+    <date>20261219</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261219010000 +0000" stop="20261219020000 +0000" channel="ParaguayTV.py@SD">
-    <title>Acústicos</title>
+  <programme start="20261219032500 +0000" stop="20261219033000 +0000" channel="NextHD.py@SD">
+    <title>Музыкальный чат</title>
+    <desc>Приглашаем вас в незабываемое музыкальное путешествие! В этой передаче мы откроем для вас новые горизонты звука, познакомим с талантливыми исполнителями и представим уникальные музыкальные произведения. Вы узнаете о последних тенденциях в мире музыки, услышите эксклюзивные интервью с известными артистами и сможете насладиться потрясающими выступлениями. Не пропустите! Россия</desc>
+    <date>20261219</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261219020000 +0000" stop="20261219030000 +0000" channel="ParaguayTV.py@SD">
-    <title>Paraguay noticias - Edición central</title>
+  <programme start="20261219033000 +0000" stop="20261219034000 +0000" channel="NextHD.py@SD">
+    <title>Ежедневник на русском языке</title>
+    <desc>Мы ежедневно приносим вам свежие репортажи с мест событий, чтобы вы были в курсе всего, что происходит рядом с вами. Эксклюзивные интервью, яркие моменты местной жизни, культурные мероприятия и спортивные достижения – все это ждет вас в нашем эфире. Россия</desc>
+    <date>20261219</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261219030000 +0000" stop="20261219050000 +0000" channel="ParaguayTV.py@SD">
-    <title>Duplex nacional</title>
+  <programme start="20261219034000 +0000" stop="20261219034200 +0000" channel="NextHD.py@SD">
+    <title>Погода в Нефтекамске</title>
+    <desc>Узнайте все подробности о погоде в вашем регионе и по всей стране! В нашем прогнозе мы расскажем о текущих погодных условиях, а также поделимся прогнозами на ближайшие дни. Будь то солнечный день, дождливая неделя или снежная метель – мы всегда готовы держать вас в курсе того, какая погода ожидает впереди. Россия</desc>
+    <date>20261219</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261219050000 +0000" stop="20261219080000 +0000" channel="ParaguayTV.py@SD">
-    <title>La mañana nacional</title>
+  <programme start="20261219034200 +0000" stop="20261219035200 +0000" channel="NextHD.py@SD">
+    <title>Новости Краснокамского района</title>
+    <desc>Мы ежедневно приносим вам свежие репортажи с мест событий, чтобы вы были в курсе всего, что происходит рядом с вами. Эксклюзивные интервью, яркие моменты местной жизни, культурные мероприятия и спортивные достижения – все это ждет вас в нашем эфире. Россия</desc>
+    <date>20261219</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261219080000 +0000" stop="20261219083000 +0000" channel="ParaguayTV.py@SD">
-    <title>Maitei che retAMe</title>
+  <programme start="20261219035200 +0000" stop="20261219040400 +0000" channel="NextHD.py@SD">
+    <title>Музыкальный чат</title>
+    <desc>Приглашаем вас в незабываемое музыкальное путешествие! В этой передаче мы откроем для вас новые горизонты звука, познакомим с талантливыми исполнителями и представим уникальные музыкальные произведения. Вы узнаете о последних тенденциях в мире музыки, услышите эксклюзивные интервью с известными артистами и сможете насладиться потрясающими выступлениями. Не пропустите! Россия</desc>
+    <date>20261219</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261219083000 +0000" stop="20261219090000 +0000" channel="ParaguayTV.py@SD">
-    <title>Nuestra música</title>
+  <programme start="20261219040400 +0000" stop="20261219053000 +0000" channel="NextHD.py@SD">
+    <title>Музыкальный чат</title>
+    <desc>Приглашаем вас в незабываемое музыкальное путешествие! В этой передаче мы откроем для вас новые горизонты звука, познакомим с талантливыми исполнителями и представим уникальные музыкальные произведения. Вы узнаете о последних тенденциях в мире музыки, услышите эксклюзивные интервью с известными артистами и сможете насладиться потрясающими выступлениями. Не пропустите! Россия</desc>
+    <date>20261219</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261219090000 +0000" stop="20261219100000 +0000" channel="ParaguayTV.py@SD">
-    <title>Sinfónica nacional</title>
+  <programme start="20261219053000 +0000" stop="20261219090000 +0000" channel="NextHD.py@SD">
+    <title>Музыкальный чат</title>
+    <desc>Приглашаем вас в незабываемое музыкальное путешествие! В этой передаче мы откроем для вас новые горизонты звука, познакомим с талантливыми исполнителями и представим уникальные музыкальные произведения. Вы узнаете о последних тенденциях в мире музыки, услышите эксклюзивные интервью с известными артистами и сможете насладиться потрясающими выступлениями. Не пропустите! Россия</desc>
+    <date>20261219</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261219100000 +0000" stop="20261219120000 +0000" channel="ParaguayTV.py@SD">
-    <title>Lo mejor de La mañana nacional</title>
+  <programme start="20261219090000 +0000" stop="20261219091000 +0000" channel="NextHD.py@SD">
+    <title>Ежедневник на русском языке (На руссском языке)</title>
+    <desc>Мы ежедневно приносим вам свежие репортажи с мест событий, чтобы вы были в курсе всего, что происходит рядом с вами. Эксклюзивные интервью, яркие моменты местной жизни, культурные мероприятия и спортивные достижения – все это ждет вас в нашем эфире. Россия</desc>
+    <date>20261219</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261219120000 +0000" stop="20261219130000 +0000" channel="ParaguayTV.py@SD">
-    <title>El payaso Plim Plim: un héroe del corazón</title>
+  <programme start="20261219091000 +0000" stop="20261219091400 +0000" channel="NextHD.py@SD">
+    <title>Прогноз погоды</title>
+    <desc>Подробный обзор погодных условий на ближайшие дни: температура, атмосферное давление, влажность, вероятность осадков и сила ветра. Аналитика синоптиков и современные методы прогнозирования позволят узнать, как изменится климатическая обстановка в регионе. Советы экспертов помогут подготовиться к возможным погодным изменениям, чтобы сохранить здоровье и комфорт в любую погоду. Россия</desc>
+    <date>20261219</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261219130000 +0000" stop="20261219140000 +0000" channel="ParaguayTV.py@SD">
-    <title>Curiosidades</title>
+  <programme start="20261219091400 +0000" stop="20261219092400 +0000" channel="NextHD.py@SD">
+    <title>Новости Краснокамского района</title>
+    <desc>Мы ежедневно приносим вам свежие репортажи с мест событий, чтобы вы были в курсе всего, что происходит рядом с вами. Эксклюзивные интервью, яркие моменты местной жизни, культурные мероприятия и спортивные достижения – все это ждет вас в нашем эфире. Россия</desc>
+    <date>20261219</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261219140000 +0000" stop="20261219150000 +0000" channel="ParaguayTV.py@SD">
-    <title>Jajapopy</title>
+  <programme start="20261219092400 +0000" stop="20261219100000 +0000" channel="NextHD.py@SD">
+    <title>Мультфильмы</title>
+    <desc>Мультгерои приглашают детей в увлекательные приключения, наполненные радостью и волшебством. А для взрослых – это возможность вновь ощутить радость, следуя за героями в их захватывающих приключениях и головокружительных трюках</desc>
+    <date>20261219</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261219150000 +0000" stop="20261219170000 +0000" channel="ParaguayTV.py@SD">
-    <title>Investigando de una</title>
+  <programme start="20261219100000 +0000" stop="20261219101000 +0000" channel="NextHD.py@SD">
+    <title>Ежедневник на русском языке (На руссском языке)</title>
+    <desc>Мы ежедневно приносим вам свежие репортажи с мест событий, чтобы вы были в курсе всего, что происходит рядом с вами. Эксклюзивные интервью, яркие моменты местной жизни, культурные мероприятия и спортивные достижения – все это ждет вас в нашем эфире. Россия</desc>
+    <date>20261219</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261219170000 +0000" stop="20261219180000 +0000" channel="ParaguayTV.py@SD">
-    <title>Ñane mba'e</title>
+  <programme start="20261219101000 +0000" stop="20261219101400 +0000" channel="NextHD.py@SD">
+    <title>Погода в Нефтекамске</title>
+    <desc>Узнайте все подробности о погоде в вашем регионе и по всей стране! В нашем прогнозе мы расскажем о текущих погодных условиях, а также поделимся прогнозами на ближайшие дни. Будь то солнечный день, дождливая неделя или снежная метель – мы всегда готовы держать вас в курсе того, какая погода ожидает впереди. Россия</desc>
+    <date>20261219</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261219180000 +0000" stop="20261219190000 +0000" channel="ParaguayTV.py@SD">
-    <title>Magarte</title>
+  <programme start="20261219101400 +0000" stop="20261219102500 +0000" channel="NextHD.py@SD">
+    <title>Новости Краснокамского района</title>
+    <desc>Мы ежедневно приносим вам свежие репортажи с мест событий, чтобы вы были в курсе всего, что происходит рядом с вами. Эксклюзивные интервью, яркие моменты местной жизни, культурные мероприятия и спортивные достижения – все это ждет вас в нашем эфире. Россия</desc>
+    <date>20261219</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261219190000 +0000" stop="20261219200000 +0000" channel="ParaguayTV.py@SD">
-    <title>Magazine Central</title>
+  <programme start="20261219102500 +0000" stop="20261219110000 +0000" channel="NextHD.py@SD">
+    <title>д/с Люди РФ</title>
+    <desc>Многим может гордиться и славиться наша Родина, но самое главное богатство заключается в людях. Цикл передач о выдающихся представителях того или иного региона – видных деятелях науки и культуры, а также фильмы о простых людях, состоявшихся в своем деле. Россия</desc>
+    <date>20261219</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261219200000 +0000" stop="20261219210000 +0000" channel="ParaguayTV.py@SD">
-    <title>Ñemongueta</title>
+  <programme start="20261219110000 +0000" stop="20261219110200 +0000" channel="NextHD.py@SD">
+    <title>Погода в Нефтекамске</title>
+    <desc>Узнайте все подробности о погоде в вашем регионе и по всей стране! В нашем прогнозе мы расскажем о текущих погодных условиях, а также поделимся прогнозами на ближайшие дни. Будь то солнечный день, дождливая неделя или снежная метель – мы всегда готовы держать вас в курсе того, какая погода ожидает впереди. Россия</desc>
+    <date>20261219</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261219210000 +0000" stop="20261219220000 +0000" channel="ParaguayTV.py@SD">
-    <title>Jajapopy</title>
+  <programme start="20261219110200 +0000" stop="20261219113300 +0000" channel="NextHD.py@SD">
+    <title>д/с Люди РФ</title>
+    <desc>Многим может гордиться и славиться наша Родина, но самое главное богатство заключается в людях. Цикл передач о выдающихся представителях того или иного региона – видных деятелях науки и культуры, а также фильмы о простых людях, состоявшихся в своем деле. Россия</desc>
+    <date>20261219</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261219220000 +0000" stop="20261219230000 +0000" channel="ParaguayTV.py@SD">
-    <title>Paraguay VIP</title>
+  <programme start="20261219113300 +0000" stop="20261219120000 +0000" channel="NextHD.py@SD">
+    <title>Мультфильмы</title>
+    <desc>Мультгерои приглашают детей в увлекательные приключения, наполненные радостью и волшебством. А для взрослых – это возможность вновь ощутить радость, следуя за героями в их захватывающих приключениях и головокружительных трюках</desc>
+    <date>20261219</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261219230000 +0000" stop="20261220000000 +0000" channel="ParaguayTV.py@SD">
-    <title>Cazatalentos</title>
+  <programme start="20261219120000 +0000" stop="20261219124600 +0000" channel="NextHD.py@SD">
+    <title>Н.Мордюкова. Право на одиночество</title>
+    <desc>Нонна Мордюкова себе цену знала. Ни к кому не подлаживалась – как огромный корабль, шла своим курсом. С ней было непросто работать и трудно дружить. Она всегда говорила что думает и в выражениях не стеснялась. Многие на нее обижались, но актрису это трогало мало. Казалось, эта влюбчивая, страстная женщина не была создана и для семейной жизни. Чувство как внезапно вспыхивало в ней, так внезапно и и</desc>
+    <date>20261219</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261220000000 +0000" stop="20261220010000 +0000" channel="ParaguayTV.py@SD">
-    <title>Curiosidades</title>
+  <programme start="20261219124600 +0000" stop="20261219135000 +0000" channel="NextHD.py@SD">
+    <title>Святыни России</title>
+    <desc>Масштабный паломнический проект – это цикл передач, в котором знаменитые ведущие отправляются в места, где бьется русское сердце. Монастыри, храмы, святые источники, места подвигов святых – ведущие не только рассказывают о православных святынях нашей страны, но и делятся советами по организации собственного путешествия: как доехать до места, где остановиться и питаться, как построить туристический</desc>
+    <date>20261219</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261220010000 +0000" stop="20261220080000 +0000" channel="ParaguayTV.py@SD">
-    <title>Festivales / Conciertos / Musicales</title>
+  <programme start="20261219135000 +0000" stop="20261219140000 +0000" channel="NextHD.py@SD">
+    <title>Мультфильмы</title>
+    <desc>Мультгерои приглашают детей в увлекательные приключения, наполненные радостью и волшебством. А для взрослых – это возможность вновь ощутить радость, следуя за героями в их захватывающих приключениях и головокружительных трюках</desc>
+    <date>20261219</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261220080000 +0000" stop="20261220083000 +0000" channel="ParaguayTV.py@SD">
-    <title>Maitei che retAMe</title>
+  <programme start="20261219140000 +0000" stop="20261219141000 +0000" channel="NextHD.py@SD">
+    <title>Ежедневник на русском языке (На руссском языке)</title>
+    <desc>Мы ежедневно приносим вам свежие репортажи с мест событий, чтобы вы были в курсе всего, что происходит рядом с вами. Эксклюзивные интервью, яркие моменты местной жизни, культурные мероприятия и спортивные достижения – все это ждет вас в нашем эфире. Россия</desc>
+    <date>20261219</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261220083000 +0000" stop="20261220090000 +0000" channel="ParaguayTV.py@SD">
-    <title>Nuestra música</title>
+  <programme start="20261219141000 +0000" stop="20261219141500 +0000" channel="NextHD.py@SD">
+    <title>Погода в Нефтекамске</title>
+    <desc>Узнайте все подробности о погоде в вашем регионе и по всей стране! В нашем прогнозе мы расскажем о текущих погодных условиях, а также поделимся прогнозами на ближайшие дни. Будь то солнечный день, дождливая неделя или снежная метель – мы всегда готовы держать вас в курсе того, какая погода ожидает впереди. Россия</desc>
+    <date>20261219</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261220090000 +0000" stop="20261220100000 +0000" channel="ParaguayTV.py@SD">
-    <title>Purahei che retame</title>
+  <programme start="20261219141500 +0000" stop="20261219142500 +0000" channel="NextHD.py@SD">
+    <title>Новости Краснокамского района</title>
+    <desc>Мы ежедневно приносим вам свежие репортажи с мест событий, чтобы вы были в курсе всего, что происходит рядом с вами. Эксклюзивные интервью, яркие моменты местной жизни, культурные мероприятия и спортивные достижения – все это ждет вас в нашем эфире. Россия</desc>
+    <date>20261219</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261220100000 +0000" stop="20261220120000 +0000" channel="ParaguayTV.py@SD">
-    <title>Lo mejor de La mañana nacional</title>
+  <programme start="20261219142500 +0000" stop="20261219150000 +0000" channel="NextHD.py@SD">
+    <title>д/с Передвижники</title>
+    <desc>Этот цикл документальных фильмов погружает зрителей в мир передвижников – выдающегося объединения российских художников, чье влияние на искусство было значительным в конце XIX и начале XX века. Мы исследуем историю и творчество этих выдающихся мастеров, которые организовывали выставки, привнося революционные идеи в российскую живопись. Фильмы расскажут о ключевых фигурах этого движения, их уникаль</desc>
+    <date>20261219</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261220120000 +0000" stop="20261220130000 +0000" channel="ParaguayTV.py@SD">
-    <title>El payaso Plim Plim: un héroe del corazón</title>
+  <programme start="20261219150000 +0000" stop="20261219160000 +0000" channel="NextHD.py@SD">
+    <title>Разговор по душам</title>
+    <desc>Искренние беседы посвящены людям, их судьбам, переживаниям и жизненному опыту. Обсуждаются события города, общественные проблемы, важные перемены и темы, которые волнуют жителей разных поколений. Собеседники делятся личными историями, отвечают на непростые вопросы и рассуждают о том, как находить решения в сложных ситуациях. Спокойная атмосфера располагает к откровенному разговору, позволяя услыша</desc>
+    <date>20261219</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261220130000 +0000" stop="20261220140000 +0000" channel="ParaguayTV.py@SD">
-    <title>Curiosidades</title>
+  <programme start="20261219160000 +0000" stop="20261219161000 +0000" channel="NextHD.py@SD">
+    <title>Ежедневник на русском языке (На руссском языке)</title>
+    <desc>Мы ежедневно приносим вам свежие репортажи с мест событий, чтобы вы были в курсе всего, что происходит рядом с вами. Эксклюзивные интервью, яркие моменты местной жизни, культурные мероприятия и спортивные достижения – все это ждет вас в нашем эфире. Россия</desc>
+    <date>20261219</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261220140000 +0000" stop="20261220150000 +0000" channel="ParaguayTV.py@SD">
-    <title>Acústicos</title>
+  <programme start="20261219161000 +0000" stop="20261219161400 +0000" channel="NextHD.py@SD">
+    <title>Погода в Нефтекамске</title>
+    <desc>Узнайте все подробности о погоде в вашем регионе и по всей стране! В нашем прогнозе мы расскажем о текущих погодных условиях, а также поделимся прогнозами на ближайшие дни. Будь то солнечный день, дождливая неделя или снежная метель – мы всегда готовы держать вас в курсе того, какая погода ожидает впереди. Россия</desc>
+    <date>20261219</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261220150000 +0000" stop="20261220153000 +0000" channel="ParaguayTV.py@SD">
-    <title>Paraguay deportivo</title>
+  <programme start="20261219161400 +0000" stop="20261219162500 +0000" channel="NextHD.py@SD">
+    <title>Новости Краснокамского района</title>
+    <desc>Мы ежедневно приносим вам свежие репортажи с мест событий, чтобы вы были в курсе всего, что происходит рядом с вами. Эксклюзивные интервью, яркие моменты местной жизни, культурные мероприятия и спортивные достижения – все это ждет вас в нашем эфире. Россия</desc>
+    <date>20261219</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261220153000 +0000" stop="20261220160000 +0000" channel="ParaguayTV.py@SD">
-    <title>Discovery en Guaraní</title>
+  <programme start="20261219162500 +0000" stop="20261219163300 +0000" channel="NextHD.py@SD">
+    <title>Мультфильмы</title>
+    <desc>Мультгерои приглашают детей в увлекательные приключения, наполненные радостью и волшебством. А для взрослых – это возможность вновь ощутить радость, следуя за героями в их захватывающих приключениях и головокружительных трюках</desc>
+    <date>20261219</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261220160000 +0000" stop="20261220170000 +0000" channel="ParaguayTV.py@SD">
-    <title>Sinfónica nacional</title>
+  <programme start="20261219163300 +0000" stop="20261219170300 +0000" channel="NextHD.py@SD">
+    <title>т/с Наследница ┊ 1</title>
+    <desc>После публикации острого материала журналистку Марину отстраняют от работы. Вскоре ей напоминают о необходимости вступить в права наследства: от деда ей достались деревенский дом, лесопилка и участок земли. Марина отправляется в родную деревню, рассчитывая быстро оформить документы и выгодно продать имущество, чтобы купить квартиру в Москве. Реж.: Андрей Джунковский. В ролях: Юлия Зимина, Александ</desc>
+    <date>20261219</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261220170000 +0000" stop="20261220190000 +0000" channel="ParaguayTV.py@SD">
-    <title>Ñañembyaty</title>
+  <programme start="20261219170300 +0000" stop="20261219173300 +0000" channel="NextHD.py@SD">
+    <title>т/с Наследница ┊ 2</title>
+    <desc>Марина рассчитывает быстро оформить наследство и вернуться в Москву, но планы меняются: лесопилка приносит убытки, поэтому она останавливает работы и переводит рабочих на ремонт дедова дома. Чтобы разобраться в состоянии предприятия, Марина изучает уставные материалы, квартальные и годовые отчеты. Тем временем покупатели уже проявляют интерес к наследству, а местные расчеты и договоренности осложн</desc>
+    <date>20261219</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261220190000 +0000" stop="20261220200000 +0000" channel="ParaguayTV.py@SD">
-    <title>Plenamente</title>
+  <programme start="20261219173300 +0000" stop="20261219174600 +0000" channel="NextHD.py@SD">
+    <title>т/с Наследница ┊ 1</title>
+    <desc>После публикации острого материала журналистку Марину отстраняют от работы. Вскоре ей напоминают о необходимости вступить в права наследства: от деда ей достались деревенский дом, лесопилка и участок земли. Марина отправляется в родную деревню, рассчитывая быстро оформить документы и выгодно продать имущество, чтобы купить квартиру в Москве. Реж.: Андрей Джунковский. В ролях: Юлия Зимина, Александ</desc>
+    <date>20261219</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261220200000 +0000" stop="20261220210000 +0000" channel="ParaguayTV.py@SD">
-    <title>Hablemos de ciencia</title>
+  <programme start="20261219174600 +0000" stop="20261219180000 +0000" channel="NextHD.py@SD">
+    <title>т/с Наследница ┊ 2</title>
+    <desc>Марина рассчитывает быстро оформить наследство и вернуться в Москву, но планы меняются: лесопилка приносит убытки, поэтому она останавливает работы и переводит рабочих на ремонт дедова дома. Чтобы разобраться в состоянии предприятия, Марина изучает уставные материалы, квартальные и годовые отчеты. Тем временем покупатели уже проявляют интерес к наследству, а местные расчеты и договоренности осложн</desc>
+    <date>20261219</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261220210000 +0000" stop="20261220220000 +0000" channel="ParaguayTV.py@SD">
-    <title>Tribuna</title>
+  <programme start="20261219180000 +0000" stop="20261219180200 +0000" channel="NextHD.py@SD">
+    <title>Погода в Нефтекамске</title>
+    <desc>Узнайте все подробности о погоде в вашем регионе и по всей стране! В нашем прогнозе мы расскажем о текущих погодных условиях, а также поделимся прогнозами на ближайшие дни. Будь то солнечный день, дождливая неделя или снежная метель – мы всегда готовы держать вас в курсе того, какая погода ожидает впереди. Россия</desc>
+    <date>20261219</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261220220000 +0000" stop="20261220223000 +0000" channel="ParaguayTV.py@SD">
-    <title>Curiosidades</title>
+  <programme start="20261219180200 +0000" stop="20261219183300 +0000" channel="NextHD.py@SD">
+    <title>т/с Наследница ┊ 2</title>
+    <desc>Марина рассчитывает быстро оформить наследство и вернуться в Москву, но планы меняются: лесопилка приносит убытки, поэтому она останавливает работы и переводит рабочих на ремонт дедова дома. Чтобы разобраться в состоянии предприятия, Марина изучает уставные материалы, квартальные и годовые отчеты. Тем временем покупатели уже проявляют интерес к наследству, а местные расчеты и договоренности осложн</desc>
+    <date>20261219</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261220223000 +0000" stop="20261220230000 +0000" channel="ParaguayTV.py@SD">
-    <title>Espacio PY</title>
+  <programme start="20261219183300 +0000" stop="20261219185300 +0000" channel="NextHD.py@SD">
+    <title>т/с Дело Батагами (Санитар)</title>
+    <desc>Алексею стоило немалых трудов вытащить парня из депрессии и завербовать в недавно созданный Департамент по защите свидетелей. Илья полностью уходит в работу, удивляя коллег нестандартным мышлением и молниеносными ходами на опережение. Вскоре Илья понимает, что смерть невесты связана с изощренной, дьявольски изобретательной местью некоего иностранного бизнесмена к нечистоплотному в делах московском</desc>
+    <date>20261219</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261220230000 +0000" stop="20261221000000 +0000" channel="ParaguayTV.py@SD">
-    <title>Cazatalentos</title>
+  <programme start="20261219185300 +0000" stop="20261219191300 +0000" channel="NextHD.py@SD">
+    <title>т/с Дело Батагами (Продюсер)</title>
+    <desc>Алексею стоило немалых трудов вытащить парня из депрессии и завербовать в недавно созданный Департамент по защите свидетелей. Илья полностью уходит в работу, удивляя коллег нестандартным мышлением и молниеносными ходами на опережение. Вскоре Илья понимает, что смерть невесты связана с изощренной, дьявольски изобретательной местью некоего иностранного бизнесмена к нечистоплотному в делах московском</desc>
+    <date>20261219</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261221000000 +0000" stop="20261221010000 +0000" channel="ParaguayTV.py@SD">
-    <title>Resurgir</title>
+  <programme start="20261219191300 +0000" stop="20261219193300 +0000" channel="NextHD.py@SD">
+    <title>т/с Дело Батагами (Хакер)</title>
+    <desc>Алексею стоило немалых трудов вытащить парня из депрессии и завербовать в недавно созданный Департамент по защите свидетелей. Илья полностью уходит в работу, удивляя коллег нестандартным мышлением и молниеносными ходами на опережение. Вскоре Илья понимает, что смерть невесты связана с изощренной, дьявольски изобретательной местью некоего иностранного бизнесмена к нечистоплотному в делах московском</desc>
+    <date>20261219</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261221010000 +0000" stop="20261221020000 +0000" channel="ParaguayTV.py@SD">
-    <title>Paraguay VIP</title>
+  <programme start="20261219193300 +0000" stop="20261219195200 +0000" channel="NextHD.py@SD">
+    <title>т/с Дело Батагами (Санитар)</title>
+    <desc>Алексею стоило немалых трудов вытащить парня из депрессии и завербовать в недавно созданный Департамент по защите свидетелей. Илья полностью уходит в работу, удивляя коллег нестандартным мышлением и молниеносными ходами на опережение. Вскоре Илья понимает, что смерть невесты связана с изощренной, дьявольски изобретательной местью некоего иностранного бизнесмена к нечистоплотному в делах московском</desc>
+    <date>20261219</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261219195200 +0000" stop="20261219201100 +0000" channel="NextHD.py@SD">
+    <title>т/с Дело Батагами (Продюсер)</title>
+    <desc>Алексею стоило немалых трудов вытащить парня из депрессии и завербовать в недавно созданный Департамент по защите свидетелей. Илья полностью уходит в работу, удивляя коллег нестандартным мышлением и молниеносными ходами на опережение. Вскоре Илья понимает, что смерть невесты связана с изощренной, дьявольски изобретательной местью некоего иностранного бизнесмена к нечистоплотному в делах московском</desc>
+    <date>20261219</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261219201100 +0000" stop="20261219203200 +0000" channel="NextHD.py@SD">
+    <title>т/с Дело Батагами (Хакер)</title>
+    <desc>Алексею стоило немалых трудов вытащить парня из депрессии и завербовать в недавно созданный Департамент по защите свидетелей. Илья полностью уходит в работу, удивляя коллег нестандартным мышлением и молниеносными ходами на опережение. Вскоре Илья понимает, что смерть невесты связана с изощренной, дьявольски изобретательной местью некоего иностранного бизнесмена к нечистоплотному в делах московском</desc>
+    <date>20261219</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261219203200 +0000" stop="20261219204100 +0000" channel="NextHD.py@SD">
+    <title>т/с Дело Батагами (Санитар)</title>
+    <desc>Алексею стоило немалых трудов вытащить парня из депрессии и завербовать в недавно созданный Департамент по защите свидетелей. Илья полностью уходит в работу, удивляя коллег нестандартным мышлением и молниеносными ходами на опережение. Вскоре Илья понимает, что смерть невесты связана с изощренной, дьявольски изобретательной местью некоего иностранного бизнесмена к нечистоплотному в делах московском</desc>
+    <date>20261219</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261219204100 +0000" stop="20261219205000 +0000" channel="NextHD.py@SD">
+    <title>т/с Дело Батагами (Продюсер)</title>
+    <desc>Алексею стоило немалых трудов вытащить парня из депрессии и завербовать в недавно созданный Департамент по защите свидетелей. Илья полностью уходит в работу, удивляя коллег нестандартным мышлением и молниеносными ходами на опережение. Вскоре Илья понимает, что смерть невесты связана с изощренной, дьявольски изобретательной местью некоего иностранного бизнесмена к нечистоплотному в делах московском</desc>
+    <date>20261219</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261219205000 +0000" stop="20261219210000 +0000" channel="NextHD.py@SD">
+    <title>т/с Дело Батагами (Хакер)</title>
+    <desc>Алексею стоило немалых трудов вытащить парня из депрессии и завербовать в недавно созданный Департамент по защите свидетелей. Илья полностью уходит в работу, удивляя коллег нестандартным мышлением и молниеносными ходами на опережение. Вскоре Илья понимает, что смерть невесты связана с изощренной, дьявольски изобретательной местью некоего иностранного бизнесмена к нечистоплотному в делах московском</desc>
+    <date>20261219</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261219210000 +0000" stop="20261219212000 +0000" channel="NextHD.py@SD">
+    <title>Новости Краснокамского района</title>
+    <desc>Мы ежедневно приносим вам свежие репортажи с мест событий, чтобы вы были в курсе всего, что происходит рядом с вами. Эксклюзивные интервью, яркие моменты местной жизни, культурные мероприятия и спортивные достижения – все это ждет вас в нашем эфире. Россия</desc>
+    <date>20261219</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261219212000 +0000" stop="20261219212500 +0000" channel="NextHD.py@SD">
+    <title>Погода в Нефтекамске</title>
+    <desc>Узнайте все подробности о погоде в вашем регионе и по всей стране! В нашем прогнозе мы расскажем о текущих погодных условиях, а также поделимся прогнозами на ближайшие дни. Будь то солнечный день, дождливая неделя или снежная метель – мы всегда готовы держать вас в курсе того, какая погода ожидает впереди. Россия</desc>
+    <date>20261219</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261219212500 +0000" stop="20261219220000 +0000" channel="NextHD.py@SD">
+    <title>т/с Дело Батагами (Хакер)</title>
+    <desc>Алексею стоило немалых трудов вытащить парня из депрессии и завербовать в недавно созданный Департамент по защите свидетелей. Илья полностью уходит в работу, удивляя коллег нестандартным мышлением и молниеносными ходами на опережение. Вскоре Илья понимает, что смерть невесты связана с изощренной, дьявольски изобретательной местью некоего иностранного бизнесмена к нечистоплотному в делах московском</desc>
+    <date>20261219</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261219220000 +0000" stop="20261219230000 +0000" channel="NextHD.py@SD">
+    <title>Концерт по заявкам</title>
+    <desc>Музыкальное событие, где каждый зритель становится частью программы, заказывая любимые песни и делясь своими историями. В эфире звучат популярные хиты и редкие композиции, исполненные талантливыми артистами. Здесь встречаются разные поколения, объединенные любовью к музыке, а атмосфера наполнена радостью, теплом и неожиданными открытиями. Проведите вечер в компании отличных мелодий и приятных восп</desc>
+    <date>20261219</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261219230000 +0000" stop="20261219232000 +0000" channel="NextHD.py@SD">
+    <title>Новости Краснокамского района</title>
+    <desc>Мы ежедневно приносим вам свежие репортажи с мест событий, чтобы вы были в курсе всего, что происходит рядом с вами. Эксклюзивные интервью, яркие моменты местной жизни, культурные мероприятия и спортивные достижения – все это ждет вас в нашем эфире. Россия</desc>
+    <date>20261219</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261219232000 +0000" stop="20261219232500 +0000" channel="NextHD.py@SD">
+    <title>Погода в Нефтекамске</title>
+    <desc>Узнайте все подробности о погоде в вашем регионе и по всей стране! В нашем прогнозе мы расскажем о текущих погодных условиях, а также поделимся прогнозами на ближайшие дни. Будь то солнечный день, дождливая неделя или снежная метель – мы всегда готовы держать вас в курсе того, какая погода ожидает впереди. Россия</desc>
+    <date>20261219</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261219232500 +0000" stop="20261220002000 +0000" channel="NextHD.py@SD">
+    <title>т/с Дело Батагами (Цыганка)</title>
+    <desc>Алексею стоило немалых трудов вытащить парня из депрессии и завербовать в недавно созданный Департамент по защите свидетелей. Илья полностью уходит в работу, удивляя коллег нестандартным мышлением и молниеносными ходами на опережение. Вскоре Илья понимает, что смерть невесты связана с изощренной, дьявольски изобретательной местью некоего иностранного бизнесмена к нечистоплотному в делах московском</desc>
+    <date>20261219</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220002000 +0000" stop="20261220010000 +0000" channel="NextHD.py@SD">
+    <title>д/с Люди РФ</title>
+    <desc>Многим может гордиться и славиться наша Родина, но самое главное богатство заключается в людях. Цикл передач о выдающихся представителях того или иного региона – видных деятелях науки и культуры, а также фильмы о простых людях, состоявшихся в своем деле. Россия</desc>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220010000 +0000" stop="20261220012000 +0000" channel="NextHD.py@SD">
+    <title>Новости Краснокамского района</title>
+    <desc>Мы ежедневно приносим вам свежие репортажи с мест событий, чтобы вы были в курсе всего, что происходит рядом с вами. Эксклюзивные интервью, яркие моменты местной жизни, культурные мероприятия и спортивные достижения – все это ждет вас в нашем эфире. Россия</desc>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220012000 +0000" stop="20261220013300 +0000" channel="NextHD.py@SD">
+    <title>Погода в Нефтекамске</title>
+    <desc>Узнайте все подробности о погоде в вашем регионе и по всей стране! В нашем прогнозе мы расскажем о текущих погодных условиях, а также поделимся прогнозами на ближайшие дни. Будь то солнечный день, дождливая неделя или снежная метель – мы всегда готовы держать вас в курсе того, какая погода ожидает впереди. Россия</desc>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220013300 +0000" stop="20261220023000 +0000" channel="NextHD.py@SD">
+    <title>Живой звук</title>
+    <desc>«Живой звук» – это новый, не имеющий аналогов формат программы, в которой звезды собираются, чтобы пообщаться и попеть в караоке. «Командовать парадом» будет ведущий шоу Юрий Стоянов, а судьбу звезд решит музыкальный автомат, который произвольно выбирает песни для исполнения. Он «заряжен» хитами самых разных жанров – поп или рок, рэп или романс, мьюзикл или фольклор, так что сюрпризов и неожиданны</desc>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220023000 +0000" stop="20261220033000 +0000" channel="NextHD.py@SD">
+    <title>х/ф Сыщик петербургской полиции</title>
+    <desc>Комедия, основанная на повести Л. Юзефовича «Ситуация на Балканах», погружает зрителей в мир петербургской полиции конца XIX века. Главный герой, полицейский агент Иван Дмитриевич Путилин, известный благодаря комиксам и веселым рассказам, берется за расследование убийства австрийского посла графа фон Аренсберга. Реж.: Виктор Кобзев. В ролях: Петр Щербаков, Альберт Филозов, Всеволод Ларионов, Верон</desc>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220033000 +0000" stop="20261220035000 +0000" channel="NextHD.py@SD">
+    <title>Новости Краснокамского района</title>
+    <desc>Мы ежедневно приносим вам свежие репортажи с мест событий, чтобы вы были в курсе всего, что происходит рядом с вами. Эксклюзивные интервью, яркие моменты местной жизни, культурные мероприятия и спортивные достижения – все это ждет вас в нашем эфире. Россия</desc>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220035000 +0000" stop="20261220035200 +0000" channel="NextHD.py@SD">
+    <title>Погода в Нефтекамске</title>
+    <desc>Узнайте все подробности о погоде в вашем регионе и по всей стране! В нашем прогнозе мы расскажем о текущих погодных условиях, а также поделимся прогнозами на ближайшие дни. Будь то солнечный день, дождливая неделя или снежная метель – мы всегда готовы держать вас в курсе того, какая погода ожидает впереди. Россия</desc>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220035200 +0000" stop="20261220041700 +0000" channel="NextHD.py@SD">
+    <title>х/ф Сыщик петербургской полиции</title>
+    <desc>Комедия, основанная на повести Л. Юзефовича «Ситуация на Балканах», погружает зрителей в мир петербургской полиции конца XIX века. Главный герой, полицейский агент Иван Дмитриевич Путилин, известный благодаря комиксам и веселым рассказам, берется за расследование убийства австрийского посла графа фон Аренсберга. Реж.: Виктор Кобзев. В ролях: Петр Щербаков, Альберт Филозов, Всеволод Ларионов, Верон</desc>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220041700 +0000" stop="20261220052000 +0000" channel="NextHD.py@SD">
+    <title>Музыкальный чат</title>
+    <desc>Приглашаем вас в незабываемое музыкальное путешествие! В этой передаче мы откроем для вас новые горизонты звука, познакомим с талантливыми исполнителями и представим уникальные музыкальные произведения. Вы узнаете о последних тенденциях в мире музыки, услышите эксклюзивные интервью с известными артистами и сможете насладиться потрясающими выступлениями. Не пропустите! Россия</desc>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220052000 +0000" stop="20261220090000 +0000" channel="NextHD.py@SD">
+    <title>Музыкальный чат</title>
+    <desc>Приглашаем вас в незабываемое музыкальное путешествие! В этой передаче мы откроем для вас новые горизонты звука, познакомим с талантливыми исполнителями и представим уникальные музыкальные произведения. Вы узнаете о последних тенденциях в мире музыки, услышите эксклюзивные интервью с известными артистами и сможете насладиться потрясающими выступлениями. Не пропустите! Россия</desc>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220090000 +0000" stop="20261220092000 +0000" channel="NextHD.py@SD">
+    <title>Новости Краснокамского района</title>
+    <desc>Мы ежедневно приносим вам свежие репортажи с мест событий, чтобы вы были в курсе всего, что происходит рядом с вами. Эксклюзивные интервью, яркие моменты местной жизни, культурные мероприятия и спортивные достижения – все это ждет вас в нашем эфире. Россия</desc>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220092000 +0000" stop="20261220092500 +0000" channel="NextHD.py@SD">
+    <title>Прогноз погоды</title>
+    <desc>Подробный обзор погодных условий на ближайшие дни: температура, атмосферное давление, влажность, вероятность осадков и сила ветра. Аналитика синоптиков и современные методы прогнозирования позволят узнать, как изменится климатическая обстановка в регионе. Советы экспертов помогут подготовиться к возможным погодным изменениям, чтобы сохранить здоровье и комфорт в любую погоду. Россия</desc>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220092500 +0000" stop="20261220100000 +0000" channel="NextHD.py@SD">
+    <title>д/с Люди РФ</title>
+    <desc>Многим может гордиться и славиться наша Родина, но самое главное богатство заключается в людях. Цикл передач о выдающихся представителях того или иного региона – видных деятелях науки и культуры, а также фильмы о простых людях, состоявшихся в своем деле. Россия</desc>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220100000 +0000" stop="20261220102000 +0000" channel="NextHD.py@SD">
+    <title>Новости Краснокамского района</title>
+    <desc>Мы ежедневно приносим вам свежие репортажи с мест событий, чтобы вы были в курсе всего, что происходит рядом с вами. Эксклюзивные интервью, яркие моменты местной жизни, культурные мероприятия и спортивные достижения – все это ждет вас в нашем эфире. Россия</desc>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220102000 +0000" stop="20261220102500 +0000" channel="NextHD.py@SD">
+    <title>Погода в Нефтекамске</title>
+    <desc>Узнайте все подробности о погоде в вашем регионе и по всей стране! В нашем прогнозе мы расскажем о текущих погодных условиях, а также поделимся прогнозами на ближайшие дни. Будь то солнечный день, дождливая неделя или снежная метель – мы всегда готовы держать вас в курсе того, какая погода ожидает впереди. Россия</desc>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220102500 +0000" stop="20261220110000 +0000" channel="NextHD.py@SD">
+    <title>д/с Люди РФ</title>
+    <desc>Многим может гордиться и славиться наша Родина, но самое главное богатство заключается в людях. Цикл передач о выдающихся представителях того или иного региона – видных деятелях науки и культуры, а также фильмы о простых людях, состоявшихся в своем деле. Россия</desc>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220110000 +0000" stop="20261220120000 +0000" channel="NextHD.py@SD">
+    <title>Мультфильмы</title>
+    <desc>Мультгерои приглашают детей в увлекательные приключения, наполненные радостью и волшебством. А для взрослых – это возможность вновь ощутить радость, следуя за героями в их захватывающих приключениях и головокружительных трюках</desc>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220120000 +0000" stop="20261220124500 +0000" channel="NextHD.py@SD">
+    <title>Борис Щербаков. Вечный жених</title>
+    <desc>Про него говорят – вылитый Роберт Редфорд, звезда Голливуда. Но наш Борис Щербаков даже лучше. Начал сниматься в 12 лет и до сих пор нарасхват у режиссеров. Актер МХАТа отдал этой легендарной сцене 30 лет жизни. Его внешность и талант позволяют играть и праведников, и негодяев. Щербаков начинал с амплуа социального героя, потому что, как сам говорит, секс-символов в нашем кино не было, но от внешн</desc>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220124500 +0000" stop="20261220135000 +0000" channel="NextHD.py@SD">
+    <title>Святыни России</title>
+    <desc>Масштабный паломнический проект – это цикл передач, в котором знаменитые ведущие отправляются в места, где бьется русское сердце. Монастыри, храмы, святые источники, места подвигов святых – ведущие не только рассказывают о православных святынях нашей страны, но и делятся советами по организации собственного путешествия: как доехать до места, где остановиться и питаться, как построить туристический</desc>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220135000 +0000" stop="20261220140000 +0000" channel="NextHD.py@SD">
+    <title>Мультфильмы</title>
+    <desc>Мультгерои приглашают детей в увлекательные приключения, наполненные радостью и волшебством. А для взрослых – это возможность вновь ощутить радость, следуя за героями в их захватывающих приключениях и головокружительных трюках</desc>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220140000 +0000" stop="20261220142000 +0000" channel="NextHD.py@SD">
+    <title>Новости Краснокамского района</title>
+    <desc>Мы ежедневно приносим вам свежие репортажи с мест событий, чтобы вы были в курсе всего, что происходит рядом с вами. Эксклюзивные интервью, яркие моменты местной жизни, культурные мероприятия и спортивные достижения – все это ждет вас в нашем эфире. Россия</desc>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220142000 +0000" stop="20261220142500 +0000" channel="NextHD.py@SD">
+    <title>Погода в Нефтекамске</title>
+    <desc>Узнайте все подробности о погоде в вашем регионе и по всей стране! В нашем прогнозе мы расскажем о текущих погодных условиях, а также поделимся прогнозами на ближайшие дни. Будь то солнечный день, дождливая неделя или снежная метель – мы всегда готовы держать вас в курсе того, какая погода ожидает впереди. Россия</desc>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220142500 +0000" stop="20261220150000 +0000" channel="NextHD.py@SD">
+    <title>д/с Передвижники</title>
+    <desc>Этот цикл документальных фильмов погружает зрителей в мир передвижников – выдающегося объединения российских художников, чье влияние на искусство было значительным в конце XIX и начале XX века. Мы исследуем историю и творчество этих выдающихся мастеров, которые организовывали выставки, привнося революционные идеи в российскую живопись. Фильмы расскажут о ключевых фигурах этого движения, их уникаль</desc>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220150000 +0000" stop="20261220160000 +0000" channel="NextHD.py@SD">
+    <title>Разговор по душам</title>
+    <desc>Искренние беседы посвящены людям, их судьбам, переживаниям и жизненному опыту. Обсуждаются события города, общественные проблемы, важные перемены и темы, которые волнуют жителей разных поколений. Собеседники делятся личными историями, отвечают на непростые вопросы и рассуждают о том, как находить решения в сложных ситуациях. Спокойная атмосфера располагает к откровенному разговору, позволяя услыша</desc>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220160000 +0000" stop="20261220162000 +0000" channel="NextHD.py@SD">
+    <title>Новости Краснокамского района</title>
+    <desc>Мы ежедневно приносим вам свежие репортажи с мест событий, чтобы вы были в курсе всего, что происходит рядом с вами. Эксклюзивные интервью, яркие моменты местной жизни, культурные мероприятия и спортивные достижения – все это ждет вас в нашем эфире. Россия</desc>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220162000 +0000" stop="20261220162500 +0000" channel="NextHD.py@SD">
+    <title>Погода в Нефтекамске</title>
+    <desc>Узнайте все подробности о погоде в вашем регионе и по всей стране! В нашем прогнозе мы расскажем о текущих погодных условиях, а также поделимся прогнозами на ближайшие дни. Будь то солнечный день, дождливая неделя или снежная метель – мы всегда готовы держать вас в курсе того, какая погода ожидает впереди. Россия</desc>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220162500 +0000" stop="20261220163300 +0000" channel="NextHD.py@SD">
+    <title>Мультфильмы</title>
+    <desc>Мультгерои приглашают детей в увлекательные приключения, наполненные радостью и волшебством. А для взрослых – это возможность вновь ощутить радость, следуя за героями в их захватывающих приключениях и головокружительных трюках</desc>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220163300 +0000" stop="20261221000000 +0000" channel="NextHD.py@SD">
+    <title>т/с Наследница ┊ 3</title>
+    <desc>Марина все сильнее подозревает, что вокруг ее наследства происходит что-то неладное. У озера неизвестный хватает ее за ногу и тянет в воду, но Константин успевает спасти Марину и отвозит к себе, чтобы она согрелась. После выпитого коньяка девушка пытается сблизиться с фермером, однако он отказывается воспользоваться ее состоянием. В деревне начинают ходить слухи об их отношениях, а в Москве Антон</desc>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
 </tv>

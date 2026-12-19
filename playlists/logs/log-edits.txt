@@ -11035,3 +11035,79 @@ ISSUES / ERRORS:
   * 3388 links returned a confirmed failure (see dead details).
   * This run started +3h 12m after its scheduled time (2026-12-18T21:41:00Z); GitHub's scheduler delayed it. The schedule guard (.github/workflows/schedule-guard.yml) now catches up on delayed or dropped slots.
 
+========================================================================================
+RUN ID:       20261219T024015Z-3115
+TIMESTAMP:    2026-12-18 09:50 PM EST (2026-12-19T02:40:15Z -> 2026-12-19T02:50:05Z)
+LABEL / TYPE: 11:29 PM overnight recheck (catch-up +22h 10m) [recheck]
+STATUS:       WARNING (checked=True, duration=590.51s)
+PLAYLISTS:    working=18774 / unique=28707 (dead=3465, unverified=6468)
+COUNTRIES:    180 country playlists updated in playlists/countries/
+A&E CHANNELS: 239 working / 307 unique (playlists/AE_Channels.m3u)
+LOG EDITS:    +593 channels added / -570 channels removed (baseline: PremiumTV_all.m3u)
+ADDED CHANNELS (SAMPLE):
+  + [USA] [Australia A-League] Brisbane Roar vs WS Wanderers (FAWA) (doms9) -> http://193.47.62.41/hls/OOOO.m3u8
+  + [USA] [NBA] Oklahoma City Thunder vs Charlotte Hornets | English (STRMGATE) (doms9) -> https://candyshop.st/live3/tv401910133/index.m3u8?st=CaDlSyhOwkqqQ3BA0h85Ow&e=1797658215
+  + [UK] Sky Sports Main Event (doms9) -> https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c855/playlist.m3u8?token=%5Bredacted%5D
+  + [UK] Sky Sports Cricket (doms9) -> https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c860/playlist.m3u8?token=%5Bredacted%5D
+  + [UK] Sky Sports Golf (doms9) -> https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c864/playlist.m3u8?token=%5Bredacted%5D
+  + [UK] Sky Sports Tennis (doms9) -> https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c867/playlist.m3u8?token=%5Bredacted%5D
+  + [UK] Sky Sports Mix (doms9) -> https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c873/playlist.m3u8?token=%5Bredacted%5D
+  + [UK] Sky Sports Racing (doms9) -> https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c87b/playlist.m3u8?token=%5Bredacted%5D
+  + [UK] Sky Sports Football (doms9) -> https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c88c/playlist.m3u8?token=%5Bredacted%5D
+  + [UK] TNT Sports 1 (doms9) -> https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c88f/playlist.m3u8?token=%5Bredacted%5D
+  + [UK] TNT Sports 2 (doms9) -> https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c892/playlist.m3u8?token=%5Bredacted%5D
+  + [UK] TNT Sports 3 (doms9) -> https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c897/playlist.m3u8?token=%5Bredacted%5D
+  + [UK] TNT Sports 4 (doms9) -> https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c89b/playlist.m3u8?token=%5Bredacted%5D
+  + [USA] BET (doms9) -> https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cdd7/playlist.m3u8?token=%5Bredacted%5D
+  + [USA] Altitude Sports (doms9) -> https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363ced8/playlist.m3u8?token=%5Bredacted%5D
+  + [USA] ESPNEWS (doms9) -> https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cefd/playlist.m3u8?token=%5Bredacted%5D
+  + [USA] Fox Sports 2 (doms9) -> https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf26/playlist.m3u8?token=%5Bredacted%5D
+  + [USA] MSG (doms9) -> https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf32/playlist.m3u8?token=%5Bredacted%5D
+  + [USA] NHL Network (doms9) -> https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf44/playlist.m3u8?token=%5Bredacted%5D
+  + [USA] ABC (doms9) -> https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf6a/playlist.m3u8?token=%5Bredacted%5D
+  + [USA] CBS (doms9) -> https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf91/playlist.m3u8?token=%5Bredacted%5D
+  + [USA] History Channel (Alt) (doms9) -> https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cfc6/playlist.m3u8?token=%5Bredacted%5D
+  + [USA] NBC (doms9) -> https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cff6/playlist.m3u8?token=%5Bredacted%5D
+  + [USA] TV ONE (doms9) -> https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d032/playlist.m3u8?token=%5Bredacted%5D
+  + [USA] Chicago Sports Network (doms9) -> https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d280/playlist.m3u8?token=%5Bredacted%5D
+  + [USA] Showtime Extreme (doms9) -> https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d28c/playlist.m3u8?token=%5Bredacted%5D
+  + [USA] Space City Home Network (doms9) -> https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d4b1/playlist.m3u8?token=%5Bredacted%5D
+  + [USA] SportsNet New York (doms9) -> https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d4b3/playlist.m3u8?token=%5Bredacted%5D
+  + [Canada] TSN 3 (doms9) -> https://cdnlivetv.tv/secure/api/v1/6add40b12d4a99e07363ed3d/playlist.m3u8?token=%5Bredacted%5D
+  + [Canada] TSN 4 (doms9) -> https://cdnlivetv.tv/secure/api/v1/6add40b12d4a99e07363ed3f/playlist.m3u8?token=%5Bredacted%5D
+REMOVED CHANNELS (SAMPLE):
+  - [USA] [Darts] Darts PDC World Championship (FAWA) (previous) -> http://193.47.62.55/hls/LOLOLOAAA.m3u8
+  - [USA] [ENG 2] Sheffield United vs West Bromwich Albion | English (STRMGATE) (previous) -> https://candyshop.st/live3/tv401880078/index.m3u8?st=U82_nxElrKvmNCB4VBnURA&e=1797643810
+  - [USA] [FRA W 1] Montpellier vs Marseille | English (STRMGATE) (previous) -> https://candyshop.st/live3/tv401885595/index.m3u8?st=_8vrO3pJMC9bWQLG3gRRug&e=1797643811
+  - [USA] [ENG 5] Southend United vs AFC Fylde | English (STRMGATE) (previous) -> https://candyshop.st/live3/tv401889146/index.m3u8?st=ZDs-hdDgo5o6R7q2feHjkQ&e=1797643809
+  - [USA] [NHL] Detroit Red Wings vs Philadelphia Flyers | English (STRMGATE) (previous) -> https://candyshop.st/live3/tv401892956/index.m3u8?st=sAKQxQdX0KNToNEwf3wbnA&e=1797647410
+  - [USA] [FRA COUPE DE FRANCE] Red Star FC 93 vs Clermont Foot | English (STRMGATE) (previous) -> https://candyshop.st/live3/tv401937571/index.m3u8?st=nEsFWjf29oeLXz_kPPtxqw&e=1797643809
+  - [UK] Sky Sports Main Event (previous) -> https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c855/playlist.m3u8?token=%5Bredacted%5D
+  - [UK] Sky Sports Cricket (previous) -> https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c860/playlist.m3u8?token=%5Bredacted%5D
+  - [UK] Sky Sports Golf (previous) -> https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c864/playlist.m3u8?token=%5Bredacted%5D
+  - [UK] Sky Sports Tennis (previous) -> https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c867/playlist.m3u8?token=%5Bredacted%5D
+  - [UK] Sky Sports Mix (previous) -> https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c873/playlist.m3u8?token=%5Bredacted%5D
+  - [UK] Sky Sports Racing (previous) -> https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c87b/playlist.m3u8?token=%5Bredacted%5D
+  - [UK] Sky Sports Football (previous) -> https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c88c/playlist.m3u8?token=%5Bredacted%5D
+  - [UK] TNT Sports 1 (previous) -> https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c88f/playlist.m3u8?token=%5Bredacted%5D
+  - [UK] TNT Sports 2 (previous) -> https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c892/playlist.m3u8?token=%5Bredacted%5D
+  - [UK] TNT Sports 3 (previous) -> https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c897/playlist.m3u8?token=%5Bredacted%5D
+  - [UK] TNT Sports 4 (previous) -> https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c89b/playlist.m3u8?token=%5Bredacted%5D
+  - [USA] BET (previous) -> https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cdd7/playlist.m3u8?token=%5Bredacted%5D
+  - [USA] Altitude Sports (previous) -> https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363ced8/playlist.m3u8?token=%5Bredacted%5D
+  - [USA] ESPNEWS (previous) -> https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cefd/playlist.m3u8?token=%5Bredacted%5D
+  - [USA] Fox Sports 2 (previous) -> https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf26/playlist.m3u8?token=%5Bredacted%5D
+  - [USA] MSG (previous) -> https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf32/playlist.m3u8?token=%5Bredacted%5D
+  - [USA] NHL Network (previous) -> https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf44/playlist.m3u8?token=%5Bredacted%5D
+  - [USA] ABC (previous) -> https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf6a/playlist.m3u8?token=%5Bredacted%5D
+  - [USA] CBS (previous) -> https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf91/playlist.m3u8?token=%5Bredacted%5D
+  - [USA] History Channel (Alt) (previous) -> https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cfc6/playlist.m3u8?token=%5Bredacted%5D
+  - [USA] NBC (previous) -> https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cff6/playlist.m3u8?token=%5Bredacted%5D
+  - [USA] TV ONE (previous) -> https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d032/playlist.m3u8?token=%5Bredacted%5D
+  - [USA] Chicago Sports Network (previous) -> https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d280/playlist.m3u8?token=%5Bredacted%5D
+  - [USA] Showtime Extreme (previous) -> https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d28c/playlist.m3u8?token=%5Bredacted%5D
+ISSUES / ERRORS:
+  * 6468 links could not be confirmed after retries (see unverified details).
+  * 3465 links returned a confirmed failure (see dead details).
+  * This run started +22h 11m after its scheduled time (2026-12-18T04:29:00Z); GitHub's scheduler delayed it. The schedule guard (.github/workflows/schedule-guard.yml) now catches up on delayed or dropped slots.
+
