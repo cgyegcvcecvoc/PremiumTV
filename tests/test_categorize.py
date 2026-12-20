@@ -622,29 +622,43 @@ class SingletonCategoryTest(unittest.TestCase):
         self.assertEqual({item.attrs["group-title"] for item in primaries},
                          {"Season's Greetings"})
 
-    def test_an_empty_destination_folds_onto_an_existing_shelf_instead_of_creating_one(self):
+    def test_an_empty_destination_folds_onto_the_other_bucket_not_a_largest_shelf(self):
         # The USA playlist has no "Australia" shelf: folding there would just
-        # invent another one-channel category, so the channel joins an existing
-        # shelf instead (issue #211).
+        # invent another one-channel category, and picking the largest shelf
+        # would file the station under an unrelated genre. It joins the
+        # defined Other bucket instead (issue #211 follow-up).
         lone = channel("Becker", "Au")
         shelves = [channel("News One", "News"), channel("News Two", "News")]
         moved = categorize.fold_singleton_groups([lone] + shelves)
-        self.assertEqual([("Au", "News")], moved)
-        self.assertEqual(lone.attrs["group-title"], "News")
+        self.assertEqual([("Au", "Other")], moved)
+        self.assertEqual(lone.attrs["group-title"], "Other")
 
-    def test_a_curated_one_channel_shelf_folds_but_other_and_the_notice_stay(self):
-        # Issue #211: no rail group with one channel, curated or not. The
-        # curated PBS shelf folds onto an existing shelf; Other and the notice
-        # are buckets, not stations, and stay.
+    def test_a_curated_one_channel_shelf_stays_while_other_and_the_notice_stay(self):
+        # A curated shelf is deliberate even with one channel: PBS Kids stays on
+        # PBS. Other and the notice are buckets, not stations, and stay too.
         curated = channel("PBS Kids", "PBS")
         other = channel("Something Unfiled", "Other")
         notice = channel("Update PremiumTV", "PremiumTV Notice")
         notice.attrs["tvg-notice"] = "app-update"
         moved = categorize.fold_singleton_groups([curated, other, notice])
-        self.assertEqual([("PBS", "Other")], moved)
-        self.assertEqual(curated.attrs["group-title"], "Other")
+        self.assertEqual([], moved)
+        self.assertEqual(curated.attrs["group-title"], "PBS")
         self.assertEqual(other.attrs["group-title"], "Other")
         self.assertEqual(notice.attrs["group-title"], "PremiumTV Notice")
+
+    def test_a_curated_genre_shelf_with_one_channel_is_kept_deliberate(self):
+        # A small country list can hold one movie channel; it belongs on the
+        # Movies shelf, not on an unrelated shelf picked by size or in Other.
+        movie = channel("RTSH Film", "Movies")
+        spare = channel("RTSH Film (Backup 1)", "Movies Backups")
+        shelves = [channel("News One", "News"), channel("News Two", "News"),
+                   channel("Sport One", "Sports"), channel("Sport Two", "Sports"),
+                   channel("News One (Backup 1)", "News Backups"),
+                   channel("News Two (Backup 1)", "News Backups")]
+        moved = categorize.fold_singleton_groups([movie, spare] + shelves)
+        self.assertEqual([], moved)
+        self.assertEqual(movie.attrs["group-title"], "Movies")
+        self.assertEqual(spare.attrs["group-title"], "Movies Backups")
 
     def test_a_lone_local_tv_station_files_onto_news_and_its_spare_onto_news_backups(self):
         # The USA-only lists carry one local station (Boston 25) and its spare.
@@ -757,14 +771,37 @@ class SingletonCategoryTest(unittest.TestCase):
         self.assertEqual(oceania.attrs["group-title"], "International")
         self.assertEqual(murcia.attrs["group-title"], "Europe Backups")
 
-    def test_an_unfiled_one_off_moves_onto_an_existing_shelf(self):
-        # Issue #211: the guarantee is structural, so a label nobody filed yet
-        # cannot ship as a one-channel rail group.
+    def test_an_unfiled_one_off_goes_to_the_other_bucket_not_the_largest_shelf(self):
+        # Issue #211 follow-up: the structural guarantee stays, but an unfiled
+        # label must not be dropped onto whichever shelf is largest.
         unknown = channel("Mystery Box", "A Label Nobody Filed")
-        shelves = [channel("News One", "News"), channel("News Two", "News")]
+        shelves = [channel("News One", "News"), channel("News Two", "News"),
+                   channel("Sport One", "Sports"), channel("Sport Two", "Sports"),
+                   channel("Sport Three", "Sports")]
         moved = categorize.fold_singleton_groups([unknown] + shelves)
-        self.assertEqual([("A Label Nobody Filed", "News")], moved)
-        self.assertEqual(unknown.attrs["group-title"], "News")
+        self.assertEqual([("A Label Nobody Filed", "Other")], moved)
+        self.assertEqual(unknown.attrs["group-title"], "Other")
+
+    def test_an_unfiled_spare_goes_to_the_other_backups_bucket_not_the_largest_one(self):
+        spare = channel("Mystery Box (Backup 1)", "A Label Nobody Filed Backups")
+        shelves = [channel("News One", "News"), channel("News Two", "News"),
+                   channel("Sport One", "Sports"), channel("Sport Two", "Sports"),
+                   channel("News One (Backup 1)", "News Backups"),
+                   channel("News Two (Backup 1)", "News Backups"),
+                   channel("Sport One (Backup 1)", "Sports Backups"),
+                   channel("Sport Two (Backup 1)", "Sports Backups")]
+        moved = categorize.fold_singleton_groups([spare] + shelves)
+        self.assertEqual([("A Label Nobody Filed Backups", "Other Backups")], moved)
+        self.assertEqual(spare.attrs["group-title"], "Other Backups")
+        self.assertTrue(categorize.is_backup_group(spare.attrs["group-title"]))
+
+    def test_an_unfiled_one_off_joins_an_existing_other_bucket(self):
+        unknown = channel("Mystery Box", "A Label Nobody Filed")
+        shelves = [channel("Unfiled One", "Other"), channel("Unfiled Two", "Other"),
+                   channel("News One", "News"), channel("News Two", "News")]
+        moved = categorize.fold_singleton_groups([unknown] + shelves)
+        self.assertEqual([("A Label Nobody Filed", "Other")], moved)
+        self.assertEqual(unknown.attrs["group-title"], "Other")
 
     def test_a_one_channel_playlist_keeps_its_only_shelf(self):
         unknown = channel("Mystery Box", "A Label Nobody Filed")
@@ -782,13 +819,19 @@ class SingletonCategoryTest(unittest.TestCase):
             channel("NFL Network", "Sports"),
             channel("ESPN", "Sports"),
             # An existing Backups shelf: a lone spare must join one of these
-            # rather than a primary shelf or a new one-channel Backups group.
+            # rather than a primary shelf. Unfiled spares go to Other Backups.
             channel("NFL Network (Backup 1)", "Sports Backups"),
             channel("ESPN (Backup 1)", "Sports Backups"),
+            channel("Unfiled One (Backup 1)", "Other Backups"),
+            channel("Unfiled Two (Backup 1)", "Other Backups"),
         ]
         ordered = categorize.build_main_order(channels)
         counts = categorize.category_counts(ordered)
-        singles = [group for group, count in counts.items() if count == 1]
+        # The Other bucket (and its Backups bucket) is allowed to hold one
+        # entry; every real shelf must have more than one channel.
+        buckets = {categorize.OTHER, categorize.backup_group(categorize.OTHER)}
+        singles = [group for group, count in counts.items()
+                   if count == 1 and group not in buckets]
         self.assertEqual([], singles)
         self.assertEqual(len(channels), len(ordered))
 

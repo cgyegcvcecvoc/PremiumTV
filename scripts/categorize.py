@@ -1243,10 +1243,12 @@ def split_primary_backups(channels: list, max_backups: int = 0) -> tuple[list, l
 # shelf it belongs on, and a lone spare feed follows that shelf's own Backups
 # group so a backup never sits among primaries.
 #
-# Only a category with *exactly* one channel is folded, and only the labels
-# listed below. A new upstream one-off is left alone until somebody files it
-# here by hand: one line to review, instead of a silent guess that can move a
-# working channel to the wrong shelf.
+# A shelf the taxonomy defines is deliberate: a single channel on it is kept
+# there, so a small country list still shows its one movie or news channel on
+# the right shelf. The fold only acts on upstream one-off labels. A label in the
+# table below moves to its named parent shelf when that shelf exists; any other
+# unfiled label goes to the Other bucket, never to whichever shelf happens to be
+# largest.
 SINGLETON_FOLDS: dict[str, str] = {
     "ambiance": "Lifestyle",
     "mood + ambiance": "Lifestyle",
@@ -1345,8 +1347,37 @@ SINGLETON_FOLDS: dict[str, str] = {
     # 24h filed itself under the Spanish "news bulletins" label after the
     # 2026-12-15 07:42 EST publish; the shelf it belongs on has 1,100+.
     "informativos": "News",
+    # Spanish and regional one-offs seen in the 2026-12-20 re-check of the
+    # country playlists. "Musicales" holds music channels and "Int. América"
+    # holds Latin American channels; the regional labels follow the other
+    # Spanish communities above and file onto Europe (or the Other bucket where
+    # that playlist has no Europe shelf). "NZ" is New Zealand, in Oceania.
+    "musicales": "Music",
+    "int. américa": "International",
+    "indian bangla": "International",
+    "nz": "Oceania",
+    "andalucía": "Europe",
+    "canarias": "Europe",
+    "cantabria": "Europe",
+    "país vasco": "Europe",
     "backup": OTHER,
 }
+
+
+# Shelf labels this module defines on purpose: the nine curated categories,
+# the brand shelves, the world regions and the canonical genre labels from the
+# synonyms/aliases/token tables plus the A&E shelf. A one-channel group on one
+# of these shelves stays put; the fold never moves a channel off a deliberate
+# shelf and never drops an unmapped label onto one by fallback.
+CURATED_SHELVES: frozenset[str] = frozenset(
+    set(CURATED_CATEGORIES)
+    | {label for label, _ in BRAND_GROUPS}
+    | region_labels()
+    | set(CANONICAL_TOKENS.values())
+    | set(GROUP_SYNONYMS.values())
+    | set(GROUP_ALIASES.values())
+    | {"A&E Networks"}
+) - {""}
 
 
 # Upstream labels are sometimes dressed in Unicode small capitals ("LᴏᴄᴀʟNᴏᴡ:
@@ -1360,72 +1391,54 @@ def _fold_key(label: str) -> str:
     return base_category(label).strip().casefold().translate(_SMALL_CAPS)
 
 
-def _singleton_destination(group: str, counts: collections.Counter,
-                           notice_groups: set[str]) -> str | None:
-    """The existing shelf a one-channel group should move onto, or None.
+def _singleton_destination(group: str, counts: collections.Counter) -> str | None:
+    """The shelf or bucket a one-channel group should move onto, or None.
 
-    A destination must already hold at least one channel: moving a lone channel
-    into an empty shelf would only rename the one-channel category. For a spare
-    feed the destination must be a Backups shelf, never a primary one, so
-    audit_backups.py still sees the primary/backup split it checks.
+    A deliberate shelf (CURATED_SHELVES) is left alone. A mapped label moves to
+    its named parent shelf when that shelf already holds channels; otherwise it
+    goes to the Other bucket instead of inventing an empty shelf. An unmapped
+    label goes to the Other bucket as well. Spare feeds always use a Backups
+    shelf, never a primary shelf, so audit_backups.py still sees the
+    primary/backup split it checks.
     """
     backup = is_backup_group(group)
+    bucket = backup_group(OTHER) if backup else OTHER
     target = SINGLETON_FOLDS.get(_fold_key(group))
-    candidates: list[str] = []
     if target:
-        candidates.append(backup_group(target) if backup else target)
-    if backup:
-        if counts.get(backup_group(OTHER)):
-            candidates.append(backup_group(OTHER))
-        # No mapped Backups shelf exists in this list (the USA-only lists have
-        # no "Australia Backups"): join the largest existing Backups shelf.
-        candidates.extend(
-            name for _, name in sorted(
-                ((count, name) for name, count in counts.items()
-                 if count and name != group and name not in notice_groups
-                 and is_backup_group(name)),
-                reverse=True,
-            )
-        )
-    else:
-        if counts.get(OTHER):
-            candidates.append(OTHER)
-        # An unknown one-off label would otherwise stay a one-channel rail row.
-        # File it on the largest existing shelf, so the guarantee does not
-        # depend on a hand-maintained table staying ahead of the sources.
-        candidates.extend(
-            name for _, name in sorted(
-                ((count, name) for name, count in counts.items()
-                 if count and name not in (group, OTHER) and name not in notice_groups
-                 and not is_backup_group(name)),
-                reverse=True,
-            )
-        )
-    for item in candidates:
-        if item and item != group and counts.get(item):
-            return item
-    return None
+        # An explicit mapping is a deliberate filing decision, even when the
+        # source label is also a taxonomy shelf (Local TV joins News when a
+        # USA-only list holds one local station).
+        mapped = backup_group(target) if backup else target
+        if mapped != group and counts.get(mapped):
+            return mapped
+    elif base_category(group) in CURATED_SHELVES:
+        return None
+    # A playlist with no other shelf keeps its only shelf: renaming it to the
+    # bucket would not remove the one-channel rail row.
+    if not any(count and name != group for name, count in counts.items()):
+        return None
+    if bucket == group:
+        return None
+    return bucket
 
 
 def fold_singleton_groups(channels: list) -> list[tuple[str, str]]:
-    """Fold every one-channel category onto an existing shelf (1.1.37+).
+    """Fold one-channel upstream labels onto a parent shelf or the Other bucket.
 
     Returns the (from, to) pairs that moved, for an audit and the tests. The
     fold runs after the primary/backup split, so the channel's own name (and
-    any ``(Backup N)`` tag) is already final. ``Other`` itself and an entry the
-    app is told to drop (the update notice) are the only exceptions.
+    any ``(Backup N)`` tag) is already final. ``Other`` itself, a shelf in
+    CURATED_SHELVES and an entry the app is told to drop (the update notice)
+    stay where they are.
 
-    This is structural, not an allowlist (issue #211). SINGLETON_FOLDS still
-    names the best shelf for the labels the sources use today; a label nobody
-    filed yet falls onto the largest existing shelf (or Backups shelf) instead
-    of shipping a one-channel rail group. The one case that cannot fold is a
-    playlist with no other shelf at all - a single-channel playlist.
+    The rule is structural, not an allowlist (issue #211): an unfiled label
+    cannot ship as its own one-channel rail group. SINGLETON_FOLDS names the
+    parent shelf for labels seen so far; any other one-off joins the Other
+    bucket (or Other Backups for a spare feed). No shelf is chosen by size.
+    A single-channel playlist keeps its only shelf, because folding it would
+    leave the playlist with no group at all.
     """
     counts = category_counts(channels)
-    notice_groups = {
-        channel.attrs.get("group-title", OTHER)
-        for channel in channels if is_app_notice(channel)
-    }
     moved: list[tuple[str, str]] = []
     for channel in channels:
         group = channel.attrs.get("group-title", OTHER)
@@ -1433,7 +1446,7 @@ def fold_singleton_groups(channels: list) -> list[tuple[str, str]]:
             continue
         if group == OTHER or is_app_notice(channel):
             continue
-        destination = _singleton_destination(group, counts, notice_groups)
+        destination = _singleton_destination(group, counts)
         if not destination:
             continue
         channel.category = destination
