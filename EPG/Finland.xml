@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <tv generator-info-name="PremiumTV epg_build.py" generator-info-url="https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Finland.xml">
+  <channel id="TLCFinland.fi">
+    <display-name>TLC Finland</display-name>
+    <icon src="https://i.imgur.com/0d5hP3A.png" />
+  </channel>
   <channel id="IRRTV.fi">
     <display-name>Alfa Ⓢ</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/fi/9/93/IRR-TV-1.png" />
@@ -39,10 +43,6 @@
     <display-name>Navahang</display-name>
     <icon src="https://i.imgur.com/YteKXJy.png" />
   </channel>
-  <channel id="NopolaNews.fi@SD">
-    <display-name>Nopola News (1080p) [Not 24/7]</display-name>
-    <icon src="https://i.imgur.com/vDoQaGl.png" />
-  </channel>
   <channel id="OnniTV.fi@SD">
     <display-name>Onni TV (720p)</display-name>
     <display-name>Onni TV (Backup 1)</display-name>
@@ -55,10 +55,6 @@
   <channel id="StarChannel.fi">
     <display-name>Star Channel Finland</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/500px-Star_Channel_2020.svg.png" />
-  </channel>
-  <channel id="TLCFinland.fi">
-    <display-name>TLC Finland</display-name>
-    <icon src="https://i.imgur.com/0d5hP3A.png" />
   </channel>
   <channel id="YleTeemaFem.fi@SD">
     <display-name>Yle Teema &amp; Fem (1080p)</display-name>
@@ -113,6 +109,10 @@
     <display-name>Taivas TV7 (720p)</display-name>
     <display-name>Taivas TV7 (Backup 1)</display-name>
     <icon src="https://i.imgur.com/JyJNiXy.png" />
+  </channel>
+  <channel id="NopolaNews.fi@SD">
+    <display-name>Nopola News (1080p) [Not 24/7]</display-name>
+    <icon src="https://i.imgur.com/vDoQaGl.png" />
   </channel>
   <programme start="20261220160000 +0000" stop="20261220165500 +0000" channel="Jim.fi@SD">
     <title>Panttilainaamo</title>
@@ -469,6 +469,9 @@
   <programme start="20261222214000 +0000" stop="20261222224000 +0000" channel="Liv.fi@SD">
     <title>Remppa vai muutto Suomi</title>
   </programme>
+  <programme start="20261222224000 +0000" stop="20261222234000 +0000" channel="Liv.fi@SD">
+    <title>Kiinteistöveljekset: Kohti unelmakotia</title>
+  </programme>
   <programme start="20261220160000 +0000" stop="20261220170000 +0000" channel="MTV3.fi@HD">
     <title>Stadi vs. Lande</title>
   </programme>
@@ -693,15 +696,6 @@
   </programme>
   <programme start="20261222214000 +0000" stop="20261222225000 +0000" channel="MTV3.fi@HD">
     <title>Dear England (S)</title>
-  </programme>
-  <programme start="20261220160000 +0000" stop="20261220161900 +0000" channel="YleTeemaFem.fi@SD">
-    <title>BUU-klubben (30 min)</title>
-  </programme>
-  <programme start="20261220161900 +0000" stop="20261220162300 +0000" channel="YleTeemaFem.fi@SD">
-    <title>Klösuksen joulukalenteri</title>
-  </programme>
-  <programme start="20261220162300 +0000" stop="20261220163000 +0000" channel="YleTeemaFem.fi@SD">
-    <title>Tyra-pennun seikkailut</title>
   </programme>
   <programme start="20261220163000 +0000" stop="20261220165700 +0000" channel="YleTeemaFem.fi@SD">
     <title>Aikamatka 2</title>
@@ -934,8 +928,8 @@
   <programme start="20261222220000 +0000" stop="20261222223300 +0000" channel="YleTeemaFem.fi@SD">
     <title>Underdog</title>
   </programme>
-  <programme start="20261220161500 +0000" stop="20261220164500 +0000" channel="YleTV1.fi@SD">
-    <title>Eränkävijät</title>
+  <programme start="20261222223300 +0000" stop="20261223023300 +0000" channel="YleTeemaFem.fi@SD">
+    <title>Airing Break</title>
   </programme>
   <programme start="20261220164500 +0000" stop="20261220171000 +0000" channel="YleTV1.fi@SD">
     <title>Fokus</title>
@@ -1209,10 +1203,6 @@
   </programme>
   <programme start="20261222220600 +0000" stop="20261223020600 +0000" channel="YleTV1.fi@SD">
     <title>Airing Break</title>
-  </programme>
-  <programme start="20261220145500 +0000" stop="20261220164500 +0000" channel="YleTV2.fi@SD">
-    <title>Mäkihypyn maailmancup, miesten suurmäki</title>
-    <live />
   </programme>
   <programme start="20261220164500 +0000" stop="20261220174500 +0000" channel="YleTV2.fi@SD">
     <title>Taitoluistelun SM</title>
@@ -1503,5 +1493,8 @@
   </programme>
   <programme start="20261222214500 +0000" stop="20261222223700 +0000" channel="YleTV2.fi@SD">
     <title>Linnamurhat (12)</title>
+  </programme>
+  <programme start="20261222223700 +0000" stop="20261223023700 +0000" channel="YleTV2.fi@SD">
+    <title>Airing Break</title>
   </programme>
 </tv>

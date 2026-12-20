@@ -1,13 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <tv generator-info-name="PremiumTV epg_build.py" generator-info-url="https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Philippines.xml">
-  <channel id="INCRadio.ph@SD">
-    <display-name>INC Radio (1080p)</display-name>
-    <icon src="https://i.imgur.com/y2Nrr68.png" />
-  </channel>
-  <channel id="LivingAsiaChannel.ph@HD">
-    <display-name>Living Asia Channel (1080p)</display-name>
-    <icon src="https://i.imgur.com/q3UToRM.png" />
-  </channel>
   <channel id="PremierSports.ph@SD">
     <display-name>Premier Sports (1080p)</display-name>
     <display-name>Premier Sports</display-name>
@@ -26,10 +18,6 @@
     <display-name>Premier Sports 2</display-name>
     <icon src="https://epg.pw/media/images/epg/2025/02/14/20250214023025369820_39.png" />
   </channel>
-  <channel id="SMNI.ph@SD">
-    <display-name>SMNI (720p)</display-name>
-    <icon src="https://i.imgur.com/9QhVnqY.jpg" />
-  </channel>
   <channel id="TAPSports.ph@SD">
     <display-name>TAP Sports (1080p) [Geo-blocked]</display-name>
     <display-name>Tap Sports</display-name>
@@ -37,6 +25,10 @@
     <display-name>PH - Tap Sports</display-name>
     <display-name>TapSports.ph</display-name>
     <icon src="https://iptv-epg.org/images/jx0cFOyEwVpGaCVa8f5DsqOBIt-C5B4tlJfvNb6vLydOum4Cn-XHKqvzL7emHMVX_CqXc7W-lNp8yjSapvQm0p72xcjnpyMG0Z0Gv3KFs5AeTKsJ5MlJ" />
+  </channel>
+  <channel id="LivingAsiaChannel.ph@HD">
+    <display-name>Living Asia Channel (1080p)</display-name>
+    <icon src="https://i.imgur.com/q3UToRM.png" />
   </channel>
   <channel id="CCTN47.ph@SD">
     <display-name>CCTN 47 (1080p) [Not 24/7]</display-name>
@@ -49,6 +41,14 @@
   <channel id="INCTV.ph@SD">
     <display-name>INC TV (1080p)</display-name>
     <icon src="https://i.imgur.com/iC11uWK.png" />
+  </channel>
+  <channel id="MindanowNetwork.ph@HD">
+    <display-name>Mindanow Network (1080p)</display-name>
+    <icon src="https://i.imgur.com/xBlYirh.jpeg" />
+  </channel>
+  <channel id="SMNI.ph@SD">
+    <display-name>SMNI (720p)</display-name>
+    <icon src="https://i.imgur.com/9QhVnqY.jpg" />
   </channel>
   <channel id="AbanteTV.ph@HD">
     <display-name>Abante TV (1080p)</display-name>
@@ -64,14 +64,10 @@
     <display-name>BilyonaryoNewsChannel.ph</display-name>
     <icon src="https://iptv-epg.org/images/A2yro7GaFGyML6rqVW57PTBOS5lvhbos4rkV20LAjVXulZzR8MroW1_07hLFXS_9IuAxw4BwBS5h7dNJaQQzuJ3E9BSGeF-XF3tGf2CFmIWu8aa6xkJvPsIfGduspL_P_loR" />
   </channel>
-  <programme start="20261220143500 +0000" stop="20261220162500 +0000" channel="PremierSports.ph@SD">
-    <title>United Rugby Championship</title>
-    <desc>Coverage of the URC season.</desc>
-    <date>20261220</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
+  <channel id="INCRadio.ph@SD">
+    <display-name>INC Radio (1080p)</display-name>
+    <icon src="https://i.imgur.com/y2Nrr68.png" />
+  </channel>
   <programme start="20261220162500 +0000" stop="20261220181500 +0000" channel="PremierSports.ph@SD">
     <title>Top 14</title>
     <desc>Coverage of the Top 14 the top-tier league in French rugby.</desc>
@@ -795,6 +791,13 @@
   </programme>
   <programme start="20261222200000 +0000" stop="20261222223000 +0000" channel="TAPSports.ph@SD">
     <title>EASL 2026-27</title>
+    <date>20261222</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261222223000 +0000" stop="20261222230000 +0000" channel="TAPSports.ph@SD">
+    <title>MONSTER Jam 2023</title>
     <date>20261222</date>
     <audio>
       <stereo>stereo</stereo>

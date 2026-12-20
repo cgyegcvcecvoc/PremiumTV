@@ -1,6 +1,6 @@
 {
-  "run_id": "20261220T223852Z",
-  "generated_utc": "2026-12-20T22:38:52+00:00",
+  "run_id": "20261220T224550Z",
+  "generated_utc": "2026-12-20T22:45:50+00:00",
   "group_order": [
     "Sports",
     "Sports Backups",
@@ -15,6 +15,7 @@
     "PBS",
     "PBS Backups",
     "Game Shows",
+    "Game Shows Backups",
     "International",
     "International Backups",
     "News",
@@ -35,10 +36,10 @@
     "Documentary Backups",
     "Europe",
     "Europe Backups",
-    "Education",
-    "Education Backups",
     "Asia",
     "Asia Backups",
+    "Education",
+    "Education Backups",
     "Business",
     "Business Backups",
     "Legislative",
@@ -103,10 +104,10 @@
   "max_header_guides": 2,
   "totals": {
     "playlists": 186,
-    "entries": 46928,
-    "playlists_with_issues": 44,
-    "playlists_with_warnings": 82,
-    "dead_links_published": 2,
+    "entries": 46850,
+    "playlists_with_issues": 0,
+    "playlists_with_warnings": 89,
+    "dead_links_published": 0,
     "frozen_legacy_feeds": [],
     "shelf_files": 213,
     "shelf_problems": 0,
@@ -125,9 +126,9 @@
   "playlists": [
     {
       "file": "playlists/PremiumTV.m3u",
-      "entries": 20919,
+      "entries": 20897,
       "sanctioned_notice": 0,
-      "unique_urls": 20919,
+      "unique_urls": 20897,
       "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/PremiumTV.xml",
@@ -147,11 +148,6 @@
         "FIFAPlus.uk@UnitedStates": [
           "FIFA+ United States (720p)"
         ],
-        "Soccer.Dummy.us": [
-          "[La Liga] Real Madrid vs Deportivo | English (STRMGATE)",
-          "[Portugal Primeira Liga] Santa Clara vs Vitoria Guimaraes 2 (FAWA)",
-          "[Portugal Primeira Liga] Santa Clara vs Vitoria Guimaraes (FAWA)"
-        ],
         "NBA.Basketball.Dummy.us": [
           "[NBA Basketball] Brooklyn Nets vs Washington Wizards (FAWA)",
           "[NBA Basketball] Memphis Grizzlies vs Phoenix Suns 1 (FAWA)",
@@ -160,23 +156,21 @@
           "[NBA Basketball] Toronto Raptors vs Houston Rockets 2 (FAWA)"
         ],
         "NCAA.Sports.Dummy.us": [
-          "[NCAA Men] Harvard vs Northern Kentucky (iSTRMEAST)",
           "[NCAA Men] Nebraska vs Fairleigh Dickinson (iSTRMEAST)",
           "[NCAA Men] North Texas vs Bethune-Cookman (iSTRMEAST)",
           "[NCAA Men] Oregon vs Portland State (iSTRMEAST)",
-          "[NCAA Men] Tennessee vs Marist (iSTRMEAST)"
+          "[NCAA Men] Tennessee vs Marist (iSTRMEAST)",
+          "[NCAA Women] Southern Methodist Mustangs vs Texas San Antonio Roadrunners (iSTRMEAST)"
         ],
         "NHL.Hockey.Dummy.us": [
-          "[NHL Hockey] Winnipeg Jets vs Dallas Stars (FAWA)"
+          "[NHL Hockey] Detroit Red Wings vs Tampa Bay Lightning (FAWA)",
+          "[NHL Hockey] Winnipeg Jets vs Dallas Stars (FAWA)",
+          "[NHL] Winnipeg Jets vs Dallas Stars (iSTRMEAST)"
         ],
         "LuchaLibreAAA.us@SD": [
           "Pluto TV Lucha Libre AAA (720p)",
           "Pluto TV Lucha Libre AAA (Backup 1)",
           "Pluto TV Lucha Libre AAA (Backup 2)"
-        ],
-        "6a1610bebdf296985fd95603-6b05903de15be785f72934ca": [
-          "Ski & Snowboard World Cup",
-          "Ski & Snowboard World Cup"
         ],
         "premiumtv.international.sky_racing_1_hd": [
           "\u05e2\u05e8\u05d5\u05e5 \u05de\u05e8\u05d5\u05e6\u05d9\u05dd Sky Racing 1 HD"
@@ -194,9 +188,6 @@
           "TNA Wrestling Channel (720p)",
           "TNA Wrestling (Backup 2)",
           "TNA Wrestling Channel (Backup 2)"
-        ],
-        "WorldBilliards.pl@SD": [
-          "World Billiards TV"
         ],
         "premiumtv.pakistan.a_sports": [
           "A Sports (Backup 1)"
@@ -225,64 +216,75 @@
           "beIN Sports 1 (Backup 1)",
           "beIN Sports 1 (Backup 2)",
           "beIN Sports 1 (Backup 3)"
+        ],
+        "beINSports2.qa@MENA": [
+          "beIN Sports 2 (Backup 1)",
+          "beIN Sports 2 (Backup 2)"
+        ],
+        "beINSports3.qa@MENA": [
+          "beIN Sports 3 (Backup 1)",
+          "beIN Sports 3 (Backup 2)"
+        ],
+        "beINSports4.qa@MENA": [
+          "beIN Sports 4 (Backup 1)"
         ]
       },
       "groups": {
-        "International": 3327,
-        "News": 1181,
-        "Music": 1080,
-        "Movies": 1036,
-        "Entertainment": 888,
-        "Sports": 818,
-        "United States": 783,
-        "Religious": 677,
-        "Lifestyle": 649,
-        "Other": 466,
-        "News Backups": 439,
+        "International": 3311,
+        "News": 1178,
+        "Music": 1079,
+        "Movies": 1037,
+        "Entertainment": 886,
+        "Sports": 817,
+        "United States": 785,
+        "Religious": 675,
+        "Lifestyle": 651,
+        "Other": 468,
+        "News Backups": 440,
         "Documentary": 429,
-        "Europe": 423,
-        "International Backups": 419,
+        "International Backups": 416,
+        "Europe": 416,
         "Movies Backups": 381,
-        "Entertainment Backups": 356,
+        "Entertainment Backups": 360,
         "Kids": 342,
-        "Canada": 319,
-        "Music Backups": 314,
+        "Canada": 321,
+        "Music Backups": 313,
         "Sports Backups": 312
       },
       "non_canonical_groups": {},
       "categories": {
-        "Sports": 1130,
-        "Lifestyle": 897,
-        "Fox Channels": 125,
-        "CBS": 132,
-        "NBC": 165,
+        "Sports": 1129,
+        "Lifestyle": 899,
+        "Fox Channels": 126,
+        "CBS": 133,
+        "NBC": 167,
         "NBC Sports Channels": 13,
         "Cartoons": 337,
         "PBS": 89,
         "Game Shows": 106,
-        "International": 3746,
-        "News": 1620,
-        "Music": 1394,
-        "Movies": 1417,
-        "Entertainment": 1244,
-        "United States": 1007,
-        "Religious": 773,
-        "Documentary": 613,
-        "Europe": 434,
-        "Kids": 459,
-        "Canada": 365,
+        "International": 3727,
+        "News": 1618,
+        "Music": 1392,
+        "Movies": 1418,
+        "Entertainment": 1246,
+        "United States": 1010,
+        "Religious": 771,
+        "Documentary": 614,
+        "Europe": 427,
+        "Kids": 460,
+        "Canada": 368,
         "Asia": 295,
         "United Kingdom": 319,
-        "South America": 265,
-        "Series": 450,
-        "North America": 168,
+        "South America": 264,
+        "Series": 449,
+        "North America": 169,
         "Australia": 177,
         "Beachcam": 153,
         "A&E Networks": 258,
         "India": 161,
         "L\u1d0f\u1d04\u1d00\u029fN\u1d0f\u1d21: More Cities": 130,
         "Culture": 138,
-        "Education": 140,
+        "Education": 139,
         "Legislative": 129,
         "Comedy": 192,
         "NZ": 127,
@@ -294,7 +296,7 @@
         "En Espa\u00f1ol": 55,
         "Local TV": 36,
         "Family": 40,
-        "Africa": 25,
+        "Africa": 23,
         "Reality": 70,
         "Catalu\u00f1a": 21,
         "CREATORS": 19,
@@ -307,7 +309,7 @@
         "UK": 15,
         "Aria Web Channels": 12,
         "New": 41,
-        "Weather": 26,
+        "Weather": 25,
         "Brisbane": 14,
         "Nz": 13,
         "Online TV": 11,
@@ -318,9 +320,9 @@
         "Pakistani": 8,
         "Galicia": 12,
         "Infantiles": 7,
-        "Int. Otros": 7,
         "Religiosos": 7,
         "C. de Madrid": 6,
+        "Int. Otros": 6,
         "Adelaide": 23,
         "New Channels": 5,
         "Pa\u00eds Vasco": 5,
@@ -354,33 +356,25 @@
         "Other": 537
       },
       "out_of_order": 0,
-      "dead_links": [
-        {
-          "name": "NR SR",
-          "url": "https://sktv.mxnticek.eu/new/stream.php?ch=NR%20SR",
-          "reason": "deep check: offline (html page, not a stream)"
-        }
-      ],
+      "dead_links": [],
       "epg": {
         "declared_ids": 16141,
-        "playlist_ids": 16121,
-        "matched_ids": 16117,
-        "coverage": 0.9998,
-        "ids_with_programmes": 3401,
-        "programme_coverage": 0.211,
+        "playlist_ids": 16116,
+        "matched_ids": 16090,
+        "coverage": 0.9984,
+        "ids_with_programmes": 3398,
+        "programme_coverage": 0.2108,
         "guide_programmes": 153764,
         "problem": ""
       },
-      "issues": [
-        "1 published link(s) confirmed dead by the last deep check"
-      ],
+      "issues": [],
       "warnings": []
     },
     {
       "file": "playlists/AE_Channels.m3u",
-      "entries": 263,
+      "entries": 266,
       "sanctioned_notice": 0,
-      "unique_urls": 263,
+      "unique_urls": 266,
       "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/PremiumTV.xml",
@@ -483,16 +477,20 @@
         ]
       },
       "groups": {
-        "A&E Networks": 132,
+        "A&E Networks": 133,
         "A&E Networks Backups": 125,
         "Reality": 2,
         "Reality Backups": 2,
+        "Lifestyle Backups": 1,
+        "Game Shows Backups": 1,
         "Documentary": 1,
         "Documentary Backups": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "A&E Networks": 257,
+        "Lifestyle": 1,
+        "Game Shows": 1,
+        "A&E Networks": 258,
         "Reality": 4,
         "Documentary": 2
       },
@@ -500,11 +498,11 @@
       "dead_links": [],
       "epg": {
         "declared_ids": 16141,
-        "playlist_ids": 135,
-        "matched_ids": 135,
+        "playlist_ids": 138,
+        "matched_ids": 138,
         "coverage": 1.0,
         "ids_with_programmes": 60,
-        "programme_coverage": 0.4444,
+        "programme_coverage": 0.4348,
         "guide_programmes": 153764,
         "problem": ""
       },
@@ -566,12 +564,10 @@
     },
     {
       "file": "playlists/countries/Afghanistan.m3u",
-      "entries": 10,
+      "entries": 9,
       "sanctioned_notice": 0,
       "unique_urls": 9,
-      "duplicate_urls": [
-        "https://amchls.wns.live/hls/stream.m3u8"
-      ],
+      "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Afghanistan.xml"
       ],
@@ -581,13 +577,9 @@
       ],
       "missing_tvg_id": 0,
       "missing_tvg_id_sample": [],
-      "duplicate_tvg_ids": {
-        "AMC.af@SD": [
-          "AMC (1080p)"
-        ]
-      },
+      "duplicate_tvg_ids": {},
       "groups": {
-        "International": 5,
+        "International": 4,
         "Education": 2,
         "Movies": 1,
         "Music": 1,
@@ -595,7 +587,7 @@
       },
       "non_canonical_groups": {},
       "categories": {
-        "International": 5,
+        "International": 4,
         "Education": 2,
         "Movies": 1,
         "Music": 1,
@@ -613,21 +605,17 @@
         "guide_programmes": 0,
         "problem": ""
       },
-      "issues": [
-        "1 duplicate URL(s) inside the playlist"
-      ],
+      "issues": [],
       "warnings": [
         "the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared"
       ]
     },
     {
       "file": "playlists/countries/Albania.m3u",
-      "entries": 27,
+      "entries": 26,
       "sanctioned_notice": 0,
       "unique_urls": 26,
-      "duplicate_urls": [
-        "https://albportal.net/albkanalemusic.m3u8"
-      ],
+      "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Albania.xml"
       ],
@@ -643,13 +631,10 @@
         ],
         "A2CNN.al@SD": [
           "A2 CNN (Backup 1)"
-        ],
-        "AlbKanaleMusicTV.al@HD": [
-          "AlbKanale Music TV HD (1080p)"
         ]
       },
       "groups": {
-        "International": 14,
+        "International": 13,
         "News": 9,
         "International Backups": 1,
         "News Backups": 1,
@@ -658,7 +643,7 @@
       },
       "non_canonical_groups": {},
       "categories": {
-        "International": 15,
+        "International": 14,
         "News": 10,
         "Movies": 1,
         "Music": 1
@@ -675,9 +660,7 @@
         "guide_programmes": 67,
         "problem": ""
       },
-      "issues": [
-        "1 duplicate URL(s) inside the playlist"
-      ],
+      "issues": [],
       "warnings": []
     },
     {
@@ -772,9 +755,9 @@
     },
     {
       "file": "playlists/countries/Angola.m3u",
-      "entries": 1,
+      "entries": 3,
       "sanctioned_notice": 0,
-      "unique_urls": 1,
+      "unique_urls": 3,
       "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Angola.xml"
@@ -787,18 +770,22 @@
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {},
       "groups": {
+        "International": 1,
+        "Music": 1,
         "Religious": 1
       },
       "non_canonical_groups": {},
       "categories": {
+        "International": 1,
+        "Music": 1,
         "Religious": 1
       },
       "out_of_order": 0,
       "dead_links": [],
       "epg": {
         "declared_ids": 3,
-        "playlist_ids": 1,
-        "matched_ids": 1,
+        "playlist_ids": 3,
+        "matched_ids": 3,
         "coverage": 1.0,
         "ids_with_programmes": 0,
         "programme_coverage": 0.0,
@@ -1065,13 +1052,17 @@
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {},
       "groups": {
-        "Music": 6,
-        "International": 2
+        "Music": 4,
+        "International": 2,
+        "Lifestyle": 1,
+        "Culture": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Music": 6,
-        "International": 2
+        "Lifestyle": 1,
+        "Music": 4,
+        "International": 2,
+        "Culture": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -1337,9 +1328,9 @@
     },
     {
       "file": "playlists/countries/Bahamas.m3u",
-      "entries": 1,
+      "entries": 3,
       "sanctioned_notice": 0,
-      "unique_urls": 1,
+      "unique_urls": 3,
       "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Bahamas.xml"
@@ -1352,18 +1343,22 @@
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {},
       "groups": {
+        "Entertainment": 1,
+        "International": 1,
         "Music": 1
       },
       "non_canonical_groups": {},
       "categories": {
+        "Entertainment": 1,
+        "International": 1,
         "Music": 1
       },
       "out_of_order": 0,
       "dead_links": [],
       "epg": {
         "declared_ids": 3,
-        "playlist_ids": 1,
-        "matched_ids": 1,
+        "playlist_ids": 3,
+        "matched_ids": 3,
         "coverage": 1.0,
         "ids_with_programmes": 0,
         "programme_coverage": 0.0,
@@ -1377,12 +1372,10 @@
     },
     {
       "file": "playlists/countries/Bahrain.m3u",
-      "entries": 8,
+      "entries": 7,
       "sanctioned_notice": 0,
       "unique_urls": 7,
-      "duplicate_urls": [
-        "https://5c7b683162943.streamlock.net/live/ngrp:bahrainquran_all/playlist.m3u8"
-      ],
+      "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Bahrain.xml"
       ],
@@ -1398,20 +1391,17 @@
         ],
         "BahrainTV.bh@SD": [
           "Bahrain TV (Backup 1)"
-        ],
-        "BahrainQuran.bh@SD": [
-          "Bahrain Quran (720p) [Not 24/7]"
         ]
       },
       "groups": {
-        "Sports": 3,
+        "Sports": 2,
         "International": 2,
         "International Backups": 2,
         "Religious": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Sports": 3,
+        "Sports": 2,
         "International": 4,
         "Religious": 1
       },
@@ -1427,18 +1417,16 @@
         "guide_programmes": 0,
         "problem": ""
       },
-      "issues": [
-        "1 duplicate URL(s) inside the playlist"
-      ],
+      "issues": [],
       "warnings": [
         "the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared"
       ]
     },
     {
       "file": "playlists/countries/Bangladesh.m3u",
-      "entries": 126,
+      "entries": 127,
       "sanctioned_notice": 0,
-      "unique_urls": 126,
+      "unique_urls": 127,
       "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Bangladesh.xml"
@@ -1458,7 +1446,8 @@
           "Channel I (Backup 2)"
         ],
         "DeeptoTV.bd": [
-          "Deepto TV (Backup 1)"
+          "Deepto TV (Backup 1)",
+          "Deepto TV (Backup 2)"
         ],
         "DeshBanglaTV.bd@SD": [
           "Desh Bangla TV (Backup 1)"
@@ -1528,7 +1517,7 @@
       "groups": {
         "International": 32,
         "Backup Backups": 24,
-        "International Backups": 15,
+        "International Backups": 16,
         "Backup": 13,
         "News": 8,
         "News Backups": 4,
@@ -1550,7 +1539,7 @@
       "non_canonical_groups": {},
       "categories": {
         "Sports": 2,
-        "International": 47,
+        "International": 48,
         "Backup": 37,
         "News": 12,
         "Entertainment": 8,
@@ -1648,13 +1637,10 @@
     },
     {
       "file": "playlists/countries/Belgium.m3u",
-      "entries": 21,
+      "entries": 17,
       "sanctioned_notice": 0,
-      "unique_urls": 19,
-      "duplicate_urls": [
-        "https://bamlive.tv/hls/bamtv.m3u8",
-        "https://streams.prd.commavservices.eu/live/ebs/index.m3u8"
-      ],
+      "unique_urls": 17,
+      "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Belgium.xml"
       ],
@@ -1668,19 +1654,16 @@
         "BX1.be": [
           "BX1 (Backup 1)"
         ],
-        "BAMTV.be@SD": [
-          "BAM-TV (1080p)"
-        ],
         "EbS.be@SD": [
-          "EbS (1080p)",
           "EbS (Backup 1)"
         ]
       },
       "groups": {
-        "Music": 7,
-        "Europe": 4,
+        "Music": 4,
         "International": 3,
+        "Europe": 2,
         "Kids": 2,
+        "Cartoons": 1,
         "International Backups": 1,
         "Culture": 1,
         "Legislative": 1,
@@ -1689,29 +1672,28 @@
       },
       "non_canonical_groups": {},
       "categories": {
-        "Music": 7,
-        "Europe": 4,
+        "Cartoons": 1,
+        "Music": 4,
         "International": 4,
+        "Europe": 2,
         "Kids": 2,
         "Culture": 1,
         "Legislative": 2,
         "News": 1
       },
-      "out_of_order": 8,
+      "out_of_order": 0,
       "dead_links": [],
       "epg": {
         "declared_ids": 17,
-        "playlist_ids": 17,
-        "matched_ids": 17,
+        "playlist_ids": 15,
+        "matched_ids": 15,
         "coverage": 1.0,
         "ids_with_programmes": 1,
-        "programme_coverage": 0.0588,
+        "programme_coverage": 0.0667,
         "guide_programmes": 66,
         "problem": ""
       },
-      "issues": [
-        "2 duplicate URL(s) inside the playlist"
-      ],
+      "issues": [],
       "warnings": []
     },
     {
@@ -1756,12 +1738,10 @@
     },
     {
       "file": "playlists/countries/Benin.m3u",
-      "entries": 8,
+      "entries": 7,
       "sanctioned_notice": 0,
       "unique_urls": 7,
-      "duplicate_urls": [
-        "https://strhls.streamakaci.tv/ortb/ortb2-multi/playlist.m3u8"
-      ],
+      "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Benin.xml"
       ],
@@ -1771,20 +1751,16 @@
       ],
       "missing_tvg_id": 0,
       "missing_tvg_id_sample": [],
-      "duplicate_tvg_ids": {
-        "BeninTVJunior.bj@SD": [
-          "Benin TV Junior (720p)"
-        ]
-      },
+      "duplicate_tvg_ids": {},
       "groups": {
-        "International": 4,
+        "International": 3,
         "News": 2,
         "Business": 1,
         "Kids": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "International": 4,
+        "International": 3,
         "News": 2,
         "Business": 1,
         "Kids": 1
@@ -1801,9 +1777,7 @@
         "guide_programmes": 80,
         "problem": ""
       },
-      "issues": [
-        "1 duplicate URL(s) inside the playlist"
-      ],
+      "issues": [],
       "warnings": []
     },
     {
@@ -1935,13 +1909,10 @@
     },
     {
       "file": "playlists/countries/Bosnia_and_Herzegovina.m3u",
-      "entries": 12,
+      "entries": 9,
       "sanctioned_notice": 0,
-      "unique_urls": 10,
-      "duplicate_urls": [
-        "http://185.81.240.65:15000/udp/233.233.233.39:12000",
-        "https://1601580044.rsc.cdn77.org/live/_jcn_/amlst:Italiasette/playlist.m3u8"
-      ],
+      "unique_urls": 9,
+      "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Bosnia_and_Herzegovina.xml"
       ],
@@ -1951,23 +1922,16 @@
       ],
       "missing_tvg_id": 0,
       "missing_tvg_id_sample": [],
-      "duplicate_tvg_ids": {
-        "Federalnatelevizija.ba@SD": [
-          "Federalna televizija (720p)"
-        ],
-        "MariaPlusVisionMedjugorje.ba@SD": [
-          "Maria+Vision Medjugorje (720p)"
-        ]
-      },
+      "duplicate_tvg_ids": {},
       "groups": {
-        "International": 9,
+        "International": 6,
         "Europe": 1,
         "News": 1,
         "Religious": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "International": 9,
+        "International": 6,
         "Europe": 1,
         "News": 1,
         "Religious": 1
@@ -1976,47 +1940,25 @@
       "dead_links": [],
       "epg": {
         "declared_ids": 10,
-        "playlist_ids": 10,
-        "matched_ids": 10,
+        "playlist_ids": 9,
+        "matched_ids": 9,
         "coverage": 1.0,
         "ids_with_programmes": 0,
         "programme_coverage": 0.0,
         "guide_programmes": 0,
         "problem": ""
       },
-      "issues": [
-        "2 duplicate URL(s) inside the playlist"
-      ],
+      "issues": [],
       "warnings": [
         "the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared"
       ]
     },
     {
       "file": "playlists/countries/Brazil.m3u",
-      "entries": 219,
+      "entries": 200,
       "sanctioned_notice": 0,
       "unique_urls": 200,
-      "duplicate_urls": [
-        "http://170.83.16.50/CANCAO_NOVA/index.m3u8",
-        "http://170.83.16.50/TV_JUSTICA/index.m3u8",
-        "http://170.83.16.50/TV_SENADO/index.m3u8",
-        "http://170.83.16.50/WOOHOO/index.m3u8",
-        "http://186.219.52.187/gazeta/index.m3u8",
-        "http://79.127.238.228:14173",
-        "http://streaming.procergs.com.br:1935/tve/stve/playlist.m3u8",
-        "https://cdn-fundacao-2110.ciclano.io:1443/fundacao-2110/fundacao-2110/playlist.m3u8",
-        "https://cdn.jmvstream.com/w/LVW-8410/LVW8410_uiZOVm6vz1/playlist.m3u8",
-        "https://live.cdn.upx.com/723b/myStream.sdp/playlist.m3u8",
-        "https://porbrics.mediacdn.ru/cdn/brics/portuguese/playlist.m3u8",
-        "https://srv5.zcast.com.br/paulo4100/paulo4100/playlist.m3u8",
-        "https://stream3.camara.gov.br/tv1/manifest.m3u8",
-        "https://streaming.sattvgo.com.br/TV_ESCOLA/playlist.m3u8",
-        "https://televisaocidadeverde.brasilstream.com.br/hls/televisaocidadeverde/index.m3u8",
-        "https://tv02.zas.media:1936/tvmarajoara/tvmarajoara/playlist.m3u8",
-        "https://tvbrasilinternacional-stream.ebc.com.br/index.m3u8",
-        "https://video.welltecnologia.com.br/tvguarapari/tvguarapari/playlist.m3u8",
-        "https://video02.logicahost.com.br/tvriopreto/tvriopreto/playlist.m3u8"
-      ],
+      "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Brazil.xml"
       ],
@@ -2045,55 +1987,18 @@
           "Rede TV! (Backup 1)"
         ],
         "TVBRICSPortuguese.br@SD": [
-          "TV BRICS Portuguese (1080p)",
           "TV BRICS Portuguese (Backup 1)"
         ],
-        "TVCancaoNova.br@SD": [
-          "TV Cancao Nova (720p)"
+        "TelecineAction.br@SD": [
+          "Telecine Action (Backup 1)"
         ],
-        "TVCidadeVerdeCuiaba.br@SD": [
-          "TV Cidade Verde Cuiaba"
-        ],
-        "TVEscola.br@SD": [
-          "TV Escola (720p)"
-        ],
-        "TVGazeta.br@SD": [
-          "TV Gazeta (720p)"
-        ],
-        "TVGloboBrasilia.br@SD": [
-          "TV Globo Brasilia (1080p)"
-        ],
-        "TVGuarapari.br@SD": [
-          "TV Guarapari (720p)"
-        ],
-        "TVJustica.br@SD": [
-          "TV Justica (720p)"
-        ],
-        "TVMaceio.br@SD": [
-          "TV Macei\u00f3 (360p)"
-        ],
-        "TVMarajoara.br@SD": [
-          "TV Marajoara (720p)"
-        ],
-        "TVMetropole.br@SD": [
-          "TV Metropole (720p) [Not 24/7]"
-        ],
-        "TVPlan.br@SD": [
-          "TV Plan (720p)"
-        ],
-        "TVRioPreto.br@SD": [
-          "TV Rio Preto (720p)"
-        ],
-        "TVSenado.br@SD": [
-          "TV Senado (Brazil) (720p)"
-        ],
-        "TVEBahia.br@SD": [
-          "TVE Bahia (1080p)"
+        "RedeGospel.br@SD": [
+          "Rede Gospel (Backup 1)"
         ]
       },
       "groups": {
-        "South America": 60,
         "International": 41,
+        "South America": 41,
         "Entertainment": 20,
         "Movies": 19,
         "Religious": 16,
@@ -2118,8 +2023,8 @@
         "Sports": 9,
         "Lifestyle": 7,
         "Cartoons": 4,
-        "South America": 61,
         "International": 44,
+        "South America": 42,
         "Entertainment": 20,
         "Movies": 20,
         "Religious": 17,
@@ -2133,28 +2038,26 @@
         "Classic TV": 1,
         "Legislative": 1
       },
-      "out_of_order": 105,
+      "out_of_order": 0,
       "dead_links": [],
       "epg": {
         "declared_ids": 191,
-        "playlist_ids": 191,
-        "matched_ids": 191,
+        "playlist_ids": 190,
+        "matched_ids": 190,
         "coverage": 1.0,
         "ids_with_programmes": 44,
-        "programme_coverage": 0.2304,
+        "programme_coverage": 0.2316,
         "guide_programmes": 2221,
         "problem": ""
       },
-      "issues": [
-        "19 duplicate URL(s) inside the playlist"
-      ],
+      "issues": [],
       "warnings": []
     },
     {
       "file": "playlists/countries/British_Virgin_Islands.m3u",
-      "entries": 1,
+      "entries": 2,
       "sanctioned_notice": 0,
-      "unique_urls": 1,
+      "unique_urls": 2,
       "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/British_Virgin_Islands.xml"
@@ -2167,18 +2070,20 @@
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {},
       "groups": {
+        "International": 1,
         "Religious": 1
       },
       "non_canonical_groups": {},
       "categories": {
+        "International": 1,
         "Religious": 1
       },
       "out_of_order": 0,
       "dead_links": [],
       "epg": {
         "declared_ids": 2,
-        "playlist_ids": 1,
-        "matched_ids": 1,
+        "playlist_ids": 2,
+        "matched_ids": 2,
         "coverage": 1.0,
         "ids_with_programmes": 0,
         "programme_coverage": 0.0,
@@ -2269,12 +2174,10 @@
     },
     {
       "file": "playlists/countries/Burkina_Faso.m3u",
-      "entries": 3,
+      "entries": 2,
       "sanctioned_notice": 0,
       "unique_urls": 2,
-      "duplicate_urls": [
-        "https://d3t1ss6x7vm1uz.cloudfront.net/hls/master.m3u8"
-      ],
+      "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Burkina_Faso.xml"
       ],
@@ -2284,18 +2187,14 @@
       ],
       "missing_tvg_id": 0,
       "missing_tvg_id_sample": [],
-      "duplicate_tvg_ids": {
-        "FilinfoTV.bf@SD": [
-          "Filinfo TV (720p)"
-        ]
-      },
+      "duplicate_tvg_ids": {},
       "groups": {
-        "Culture": 2,
+        "Culture": 1,
         "News": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Culture": 2,
+        "Culture": 1,
         "News": 1
       },
       "out_of_order": 0,
@@ -2310,9 +2209,7 @@
         "guide_programmes": 0,
         "problem": ""
       },
-      "issues": [
-        "1 duplicate URL(s) inside the playlist"
-      ],
+      "issues": [],
       "warnings": [
         "the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared"
       ]
@@ -2361,9 +2258,9 @@
     },
     {
       "file": "playlists/countries/Cambodia.m3u",
-      "entries": 24,
+      "entries": 25,
       "sanctioned_notice": 0,
-      "unique_urls": 24,
+      "unique_urls": 25,
       "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Cambodia.xml"
@@ -2391,12 +2288,14 @@
         "Asia Backups": 4,
         "Education": 4,
         "News": 2,
+        "Lifestyle": 1,
         "International Backups": 1,
         "Entertainment": 1,
         "Religious": 1
       },
       "non_canonical_groups": {},
       "categories": {
+        "Lifestyle": 1,
         "Asia": 10,
         "International": 6,
         "Education": 4,
@@ -2408,11 +2307,11 @@
       "dead_links": [],
       "epg": {
         "declared_ids": 20,
-        "playlist_ids": 19,
-        "matched_ids": 19,
+        "playlist_ids": 20,
+        "matched_ids": 20,
         "coverage": 1.0,
         "ids_with_programmes": 1,
-        "programme_coverage": 0.0526,
+        "programme_coverage": 0.05,
         "guide_programmes": 20,
         "problem": ""
       },
@@ -2437,8 +2336,9 @@
       "duplicate_tvg_ids": {},
       "groups": {
         "News": 4,
-        "Africa": 2,
         "International": 2,
+        "Sports": 1,
+        "Africa": 1,
         "Culture": 1,
         "Entertainment": 1,
         "Movies": 1,
@@ -2446,9 +2346,10 @@
       },
       "non_canonical_groups": {},
       "categories": {
+        "Sports": 1,
         "News": 4,
-        "Africa": 2,
         "International": 2,
+        "Africa": 1,
         "Culture": 1,
         "Entertainment": 1,
         "Movies": 1,
@@ -2473,16 +2374,10 @@
     },
     {
       "file": "playlists/countries/Canada.m3u",
-      "entries": 683,
+      "entries": 680,
       "sanctioned_notice": 0,
-      "unique_urls": 678,
-      "duplicate_urls": [
-        "http://stream.pardesitv.online/pardesi/index.m3u8",
-        "https://amg00090-blueantllc-lovenatureau-samsungnz-r3iaz.amagi.tv/playlist/amg00090-blueantllc-lovenatureau-samsungnz/playlist.m3u8",
-        "https://jmp2.uk/plu-63da370e2e477400081cf8b6.m3u8",
-        "https://jmp2.uk/stvp-CA400003FQ",
-        "https://origin-http-delivery.isilive.ca/live/_definst_/ontla/house-fr/playlist.m3u8"
-      ],
+      "unique_urls": 680,
+      "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Canada.xml"
       ],
@@ -2527,8 +2422,10 @@
         "TSC.ca@SD": [
           "TSC (Backup 1)"
         ],
+        "647f8d22a2fc3fadb4721685-5fc70600dd53a6002d8f93ca": [
+          "NBC News NOW (Backup 1)"
+        ],
         "647f8d22a2fc3fadb4721685-674f6a6cf44561420465f9f3": [
-          "Animation+ (Backup 1)",
           "Animation+ (Backup 1)"
         ],
         "647f8d22a2fc3fadb4721685-6a56bff72ad9d298044c58f8": [
@@ -2556,23 +2453,20 @@
         ],
         "647f8d22a2fc3fadb4721685-652a8b001b5c74bc83cf727c": [
           "Dog Whisperer (Backup 1)"
-        ],
-        "647f8d22a2fc3fadb4721685-653d9d28d3e2e30d889226be": [
-          "Dungeons & Dragons Adventures (Backup 1)"
         ]
       },
       "groups": {
-        "Canada": 311,
+        "Canada": 312,
         "Music": 54,
-        "Music Backups": 41,
-        "Canada Backups": 33,
+        "Music Backups": 35,
+        "Canada Backups": 34,
         "Sports": 31,
-        "Lifestyle": 25,
+        "Lifestyle": 26,
         "Documentary": 21,
         "Movies": 20,
         "News": 16,
-        "Religious": 15,
         "Entertainment": 14,
+        "Religious": 14,
         "Lifestyle Backups": 10,
         "Culture": 9,
         "A&E Networks": 8,
@@ -2586,18 +2480,18 @@
       "non_canonical_groups": {},
       "categories": {
         "Sports": 36,
-        "Lifestyle": 35,
-        "NBC": 4,
+        "Lifestyle": 36,
+        "NBC": 5,
         "Cartoons": 6,
         "PBS": 2,
         "Game Shows": 9,
-        "Canada": 344,
-        "Music": 95,
+        "Canada": 346,
+        "Music": 89,
         "Documentary": 22,
         "Movies": 27,
         "News": 22,
-        "Religious": 15,
         "Entertainment": 16,
+        "Religious": 14,
         "Culture": 10,
         "A&E Networks": 8,
         "International": 12,
@@ -2613,18 +2507,18 @@
       "dead_links": [],
       "epg": {
         "declared_ids": 566,
-        "playlist_ids": 566,
-        "matched_ids": 566,
-        "coverage": 1.0,
+        "playlist_ids": 568,
+        "matched_ids": 565,
+        "coverage": 0.9947,
         "ids_with_programmes": 73,
-        "programme_coverage": 0.129,
+        "programme_coverage": 0.1285,
         "guide_programmes": 3636,
         "problem": ""
       },
-      "issues": [
-        "5 duplicate URL(s) inside the playlist"
-      ],
-      "warnings": []
+      "issues": [],
+      "warnings": [
+        "the advertised guide declares 566 of 568 playlist ids; the next EPG build adds the rest"
+      ]
     },
     {
       "file": "playlists/countries/Cape_Verde.m3u",
@@ -2750,9 +2644,9 @@
     },
     {
       "file": "playlists/countries/Chile.m3u",
-      "entries": 193,
+      "entries": 192,
       "sanctioned_notice": 0,
-      "unique_urls": 193,
+      "unique_urls": 192,
       "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Chile.xml"
@@ -2822,9 +2716,9 @@
         "International": 54,
         "Music": 41,
         "South America": 30,
-        "Entertainment": 9,
         "News": 9,
         "International Backups": 8,
+        "Entertainment": 8,
         "Religious": 8,
         "Culture": 6,
         "Sports": 4,
@@ -2848,8 +2742,8 @@
         "International": 62,
         "Music": 45,
         "South America": 30,
-        "Entertainment": 9,
         "News": 10,
+        "Entertainment": 8,
         "Religious": 9,
         "Culture": 7,
         "Education": 2,
@@ -2864,11 +2758,11 @@
       "dead_links": [],
       "epg": {
         "declared_ids": 174,
-        "playlist_ids": 174,
-        "matched_ids": 174,
+        "playlist_ids": 173,
+        "matched_ids": 173,
         "coverage": 1.0,
         "ids_with_programmes": 17,
-        "programme_coverage": 0.0977,
+        "programme_coverage": 0.0983,
         "guide_programmes": 690,
         "problem": ""
       },
@@ -2931,13 +2825,11 @@
         "CGTNDocumentary.cn@SD": [
           "CGTN Documentary China EN",
           "CGTN Documentary (Backup 1)",
-          "CGTN Documentary (Backup 2)"
+          "CGTN Documentary (Backup 2)",
+          "CGTN Documentary (Backup 3)"
         ],
         "CCTV2.cn@SD": [
           "CCTV-2 (Backup 1)"
-        ],
-        "CCTV15.cn@SD": [
-          "CCTV-15 (Backup 1)"
         ]
       },
       "groups": {
@@ -2952,15 +2844,15 @@
         "Kids": 5,
         "Movies": 5,
         "Sports": 4,
+        "Documentary Backups": 3,
         "Business": 3,
         "Education": 3,
         "Music": 3,
-        "Documentary Backups": 2,
         "Entertainment": 2,
         "Sports Backups": 1,
         "Culture Backups": 1,
         "Business Backups": 1,
-        "Music Backups": 1
+        "Classic TV": 1
       },
       "non_canonical_groups": {},
       "categories": {
@@ -2970,12 +2862,12 @@
         "News": 28,
         "Asia": 14,
         "Culture": 6,
-        "Documentary": 7,
+        "Documentary": 8,
         "Kids": 5,
         "Movies": 5,
         "Business": 4,
         "Education": 3,
-        "Music": 4,
+        "Music": 3,
         "Entertainment": 2,
         "Classic TV": 1,
         "Religious": 1
@@ -2997,9 +2889,9 @@
     },
     {
       "file": "playlists/countries/Colombia.m3u",
-      "entries": 145,
+      "entries": 144,
       "sanctioned_notice": 0,
-      "unique_urls": 145,
+      "unique_urls": 144,
       "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Colombia.xml"
@@ -3075,7 +2967,7 @@
       },
       "groups": {
         "South America": 32,
-        "International": 26,
+        "International": 25,
         "Music": 17,
         "Religious": 11,
         "Entertainment": 10,
@@ -3102,7 +2994,7 @@
         "NBC": 2,
         "Cartoons": 1,
         "South America": 34,
-        "International": 34,
+        "International": 33,
         "Music": 19,
         "Religious": 13,
         "Entertainment": 13,
@@ -3119,11 +3011,11 @@
       "dead_links": [],
       "epg": {
         "declared_ids": 116,
-        "playlist_ids": 116,
-        "matched_ids": 116,
+        "playlist_ids": 115,
+        "matched_ids": 115,
         "coverage": 1.0,
         "ids_with_programmes": 24,
-        "programme_coverage": 0.2069,
+        "programme_coverage": 0.2087,
         "guide_programmes": 1600,
         "problem": ""
       },
@@ -3132,9 +3024,9 @@
     },
     {
       "file": "playlists/countries/Costa_Rica.m3u",
-      "entries": 59,
+      "entries": 60,
       "sanctioned_notice": 0,
-      "unique_urls": 59,
+      "unique_urls": 60,
       "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Costa_Rica.xml"
@@ -3181,12 +3073,14 @@
         "Music Backups": 2,
         "International Backups": 2,
         "Entertainment Backups": 2,
+        "Sports": 1,
         "North America Backups": 1,
         "Kids": 1,
         "News": 1
       },
       "non_canonical_groups": {},
       "categories": {
+        "Sports": 1,
         "Lifestyle": 2,
         "North America": 19,
         "Music": 12,
@@ -3200,11 +3094,11 @@
       "dead_links": [],
       "epg": {
         "declared_ids": 52,
-        "playlist_ids": 51,
-        "matched_ids": 51,
+        "playlist_ids": 52,
+        "matched_ids": 52,
         "coverage": 1.0,
         "ids_with_programmes": 5,
-        "programme_coverage": 0.098,
+        "programme_coverage": 0.0962,
         "guide_programmes": 283,
         "problem": ""
       },
@@ -3213,9 +3107,9 @@
     },
     {
       "file": "playlists/countries/Croatia.m3u",
-      "entries": 17,
+      "entries": 18,
       "sanctioned_notice": 0,
-      "unique_urls": 17,
+      "unique_urls": 18,
       "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Croatia.xml"
@@ -3231,12 +3125,14 @@
         "International": 9,
         "Music": 3,
         "News": 2,
+        "Lifestyle": 1,
         "Culture": 1,
         "Entertainment": 1,
         "Europe": 1
       },
       "non_canonical_groups": {},
       "categories": {
+        "Lifestyle": 1,
         "International": 9,
         "Music": 3,
         "News": 2,
@@ -3248,11 +3144,11 @@
       "dead_links": [],
       "epg": {
         "declared_ids": 18,
-        "playlist_ids": 17,
-        "matched_ids": 17,
+        "playlist_ids": 18,
+        "matched_ids": 18,
         "coverage": 1.0,
         "ids_with_programmes": 11,
-        "programme_coverage": 0.6471,
+        "programme_coverage": 0.6111,
         "guide_programmes": 841,
         "problem": ""
       },
@@ -3305,12 +3201,10 @@
     },
     {
       "file": "playlists/countries/Curacao.m3u",
-      "entries": 5,
+      "entries": 4,
       "sanctioned_notice": 0,
       "unique_urls": 4,
-      "duplicate_urls": [
-        "https://seswa.bonce.tv/hls/bonceswa.m3u8"
-      ],
+      "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Curacao.xml"
       ],
@@ -3320,19 +3214,15 @@
       ],
       "missing_tvg_id": 0,
       "missing_tvg_id_sample": [],
-      "duplicate_tvg_ids": {
-        "BonceTV.cw@SD": [
-          "Bonce TV (480p) [Not 24/7]"
-        ]
-      },
+      "duplicate_tvg_ids": {},
       "groups": {
-        "Music": 3,
+        "Music": 2,
         "Entertainment": 1,
         "International": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Music": 3,
+        "Music": 2,
         "Entertainment": 1,
         "International": 1
       },
@@ -3348,21 +3238,17 @@
         "guide_programmes": 0,
         "problem": ""
       },
-      "issues": [
-        "1 duplicate URL(s) inside the playlist"
-      ],
+      "issues": [],
       "warnings": [
         "the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared"
       ]
     },
     {
       "file": "playlists/countries/Cyprus.m3u",
-      "entries": 12,
+      "entries": 11,
       "sanctioned_notice": 0,
       "unique_urls": 11,
-      "duplicate_urls": [
-        "http://l2.cloudskep.com/ant1cm2/abr/playlist.m3u8"
-      ],
+      "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Cyprus.xml"
       ],
@@ -3378,13 +3264,10 @@
         ],
         "Sat7Turk.cy@SD": [
           "Sat 7 Turk (Backup 1)"
-        ],
-        "ANT1Cyprus.cy@SD": [
-          "ANT1 Cyprus (1080p)"
         ]
       },
       "groups": {
-        "International": 7,
+        "International": 6,
         "Religious": 2,
         "International Backups": 1,
         "Entertainment": 1,
@@ -3392,7 +3275,7 @@
       },
       "non_canonical_groups": {},
       "categories": {
-        "International": 8,
+        "International": 7,
         "Religious": 2,
         "Entertainment": 1,
         "Kids": 1
@@ -3409,18 +3292,16 @@
         "guide_programmes": 0,
         "problem": ""
       },
-      "issues": [
-        "1 duplicate URL(s) inside the playlist"
-      ],
+      "issues": [],
       "warnings": [
         "the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared"
       ]
     },
     {
       "file": "playlists/countries/Czechia.m3u",
-      "entries": 120,
+      "entries": 119,
       "sanctioned_notice": 0,
-      "unique_urls": 120,
+      "unique_urls": 119,
       "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Czechia.xml"
@@ -3451,8 +3332,7 @@
           "Prima Love (Backup 1)"
         ],
         "PrimaMax.cz@SD": [
-          "Prima Max (Backup 1)",
-          "Prima Max (Backup 2)"
+          "Prima Max (Backup 1)"
         ],
         "PrimaShow.cz@SD": [
           "Prima Show (Backup 1)"
@@ -3471,7 +3351,8 @@
           "Retro Music TV (Backup 2)"
         ],
         "CNNPrimaNews.cz@SD": [
-          "CNN Prima News (Backup 1)"
+          "CNN Prima News (Backup 1)",
+          "CNN Prima News (Backup 2)"
         ],
         "CT24.cz@SD": [
           "CT24 (Backup 1)"
@@ -3482,17 +3363,17 @@
         ]
       },
       "groups": {
-        "International": 39,
+        "International": 37,
         "Movies": 12,
         "Documentary": 10,
-        "International Backups": 9,
-        "Sports": 8,
+        "Sports": 9,
+        "International Backups": 8,
         "Lifestyle": 7,
         "Europe": 7,
         "Music": 7,
         "Kids": 5,
+        "News Backups": 5,
         "News": 4,
-        "News Backups": 4,
         "NBC Sports Channels": 2,
         "Cartoons": 2,
         "Music Backups": 2,
@@ -3501,17 +3382,17 @@
       },
       "non_canonical_groups": {},
       "categories": {
-        "Sports": 8,
+        "Sports": 9,
         "Lifestyle": 7,
         "NBC Sports Channels": 2,
         "Cartoons": 2,
-        "International": 48,
+        "International": 45,
         "Movies": 12,
         "Documentary": 10,
         "Europe": 7,
         "Music": 9,
         "Kids": 5,
-        "News": 8,
+        "News": 9,
         "A&E Networks": 1,
         "Canada": 1
       },
@@ -3519,11 +3400,11 @@
       "dead_links": [],
       "epg": {
         "declared_ids": 102,
-        "playlist_ids": 102,
-        "matched_ids": 102,
-        "coverage": 1.0,
-        "ids_with_programmes": 56,
-        "programme_coverage": 0.549,
+        "playlist_ids": 101,
+        "matched_ids": 100,
+        "coverage": 0.9901,
+        "ids_with_programmes": 55,
+        "programme_coverage": 0.5446,
         "guide_programmes": 3719,
         "problem": ""
       },
@@ -3532,12 +3413,10 @@
     },
     {
       "file": "playlists/countries/DR_Congo.m3u",
-      "entries": 5,
+      "entries": 4,
       "sanctioned_notice": 0,
       "unique_urls": 4,
-      "duplicate_urls": [
-        "https://stream.berosat.live:19360/baraka-hd/baraka-hd.m3u8"
-      ],
+      "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/DR_Congo.xml"
       ],
@@ -3547,23 +3426,21 @@
       ],
       "missing_tvg_id": 0,
       "missing_tvg_id_sample": [],
-      "duplicate_tvg_ids": {
-        "BarakaTelevision.cd@SD": [
-          "Baraka Television (720p) [Not 24/7]"
-        ]
-      },
+      "duplicate_tvg_ids": {},
       "groups": {
-        "Movies": 3,
+        "Africa": 1,
         "Entertainment": 1,
+        "Movies": 1,
         "News": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Movies": 3,
+        "Africa": 1,
         "Entertainment": 1,
+        "Movies": 1,
         "News": 1
       },
-      "out_of_order": 2,
+      "out_of_order": 0,
       "dead_links": [],
       "epg": {
         "declared_ids": 4,
@@ -3575,21 +3452,17 @@
         "guide_programmes": 0,
         "problem": ""
       },
-      "issues": [
-        "1 duplicate URL(s) inside the playlist"
-      ],
+      "issues": [],
       "warnings": [
         "the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared"
       ]
     },
     {
       "file": "playlists/countries/Denmark.m3u",
-      "entries": 13,
+      "entries": 8,
       "sanctioned_notice": 0,
-      "unique_urls": 12,
-      "duplicate_urls": [
-        "https://cdnapi.kaltura.com/p/2158211/sp/327418300/playManifest/entryId/1_24gfa7qq/protocol/https/format/applehttp/a.m3u8"
-      ],
+      "unique_urls": 8,
+      "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Denmark.xml"
       ],
@@ -3599,42 +3472,36 @@
       ],
       "missing_tvg_id": 0,
       "missing_tvg_id_sample": [],
-      "duplicate_tvg_ids": {
-        "TVfromtheDanishParliament.dk@SD": [
-          "TV from the Danish Parliament (1080p) [Not 24/7]"
-        ]
-      },
+      "duplicate_tvg_ids": {},
       "groups": {
-        "International": 12,
+        "International": 7,
         "Legislative": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "International": 12,
+        "International": 7,
         "Legislative": 1
       },
       "out_of_order": 0,
       "dead_links": [],
       "epg": {
         "declared_ids": 12,
-        "playlist_ids": 12,
-        "matched_ids": 12,
+        "playlist_ids": 8,
+        "matched_ids": 8,
         "coverage": 1.0,
-        "ids_with_programmes": 7,
-        "programme_coverage": 0.5833,
+        "ids_with_programmes": 5,
+        "programme_coverage": 0.625,
         "guide_programmes": 460,
         "problem": ""
       },
-      "issues": [
-        "1 duplicate URL(s) inside the playlist"
-      ],
+      "issues": [],
       "warnings": []
     },
     {
       "file": "playlists/countries/Dominican_Republic.m3u",
-      "entries": 225,
+      "entries": 223,
       "sanctioned_notice": 0,
-      "unique_urls": 225,
+      "unique_urls": 223,
       "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Dominican_Republic.xml"
@@ -3666,10 +3533,10 @@
         ]
       },
       "groups": {
-        "North America": 82,
-        "International": 70,
+        "North America": 83,
+        "International": 69,
         "Entertainment": 20,
-        "News": 13,
+        "News": 11,
         "Religious": 10,
         "Music": 9,
         "Lifestyle": 3,
@@ -3691,10 +3558,10 @@
         "Sports": 2,
         "Lifestyle": 3,
         "Cartoons": 2,
-        "North America": 83,
-        "International": 72,
+        "North America": 84,
+        "International": 71,
         "Entertainment": 21,
-        "News": 13,
+        "News": 11,
         "Religious": 10,
         "Music": 10,
         "Kids": 2,
@@ -3708,11 +3575,11 @@
       "dead_links": [],
       "epg": {
         "declared_ids": 219,
-        "playlist_ids": 219,
-        "matched_ids": 219,
-        "coverage": 1.0,
+        "playlist_ids": 217,
+        "matched_ids": 216,
+        "coverage": 0.9954,
         "ids_with_programmes": 3,
-        "programme_coverage": 0.0137,
+        "programme_coverage": 0.0138,
         "guide_programmes": 367,
         "problem": ""
       },
@@ -3723,11 +3590,8 @@
       "file": "playlists/countries/Ecuador.m3u",
       "entries": 71,
       "sanctioned_notice": 0,
-      "unique_urls": 69,
-      "duplicate_urls": [
-        "https://streamingav.asambleanacional.gob.ec/hls/stream.m3u8",
-        "https://video-eu1.streamerr.co/hls/s64029a8fdf/live.m3u8"
-      ],
+      "unique_urls": 71,
+      "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Ecuador.xml"
       ],
@@ -3738,21 +3602,18 @@
       "missing_tvg_id": 0,
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {
-        "EcuadorTV.ec@SD": [
-          "Ecuador TV (1080p)"
+        "MarcaTV.ec@SD": [
+          "Marca TV (Backup 1)"
         ],
         "Ecuavisa.ec@Quito": [
           "Ecuavisa (Backup 1)"
         ],
         "OromarTVPlus.ec@SD": [
           "Oromar TV+ (Backup 1)"
-        ],
-        "TVLegislativa.ec@SD": [
-          "TV Legislativa (1080p) [Not 24/7]"
         ]
       },
       "groups": {
-        "Music": 23,
+        "Music": 21,
         "South America": 19,
         "International": 13,
         "Education": 3,
@@ -3761,12 +3622,15 @@
         "International Backups": 2,
         "Culture": 2,
         "News": 2,
+        "Sports": 1,
+        "South America Backups": 1,
         "Legislative": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Music": 23,
-        "South America": 19,
+        "Sports": 1,
+        "Music": 21,
+        "South America": 20,
         "International": 15,
         "Education": 3,
         "Entertainment": 3,
@@ -3779,24 +3643,24 @@
       "dead_links": [],
       "epg": {
         "declared_ids": 67,
-        "playlist_ids": 67,
+        "playlist_ids": 68,
         "matched_ids": 67,
-        "coverage": 1.0,
+        "coverage": 0.9853,
         "ids_with_programmes": 7,
-        "programme_coverage": 0.1045,
+        "programme_coverage": 0.1029,
         "guide_programmes": 156,
         "problem": ""
       },
-      "issues": [
-        "2 duplicate URL(s) inside the playlist"
-      ],
-      "warnings": []
+      "issues": [],
+      "warnings": [
+        "the advertised guide declares 67 of 68 playlist ids; the next EPG build adds the rest"
+      ]
     },
     {
       "file": "playlists/countries/Egypt.m3u",
-      "entries": 26,
+      "entries": 27,
       "sanctioned_notice": 0,
-      "unique_urls": 26,
+      "unique_urls": 27,
       "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Egypt.xml"
@@ -3818,12 +3682,14 @@
         "Religious": 5,
         "News": 4,
         "Music": 3,
+        "Lifestyle": 1,
         "International Backups": 1,
         "Africa": 1,
         "Kids": 1
       },
       "non_canonical_groups": {},
       "categories": {
+        "Lifestyle": 1,
         "Entertainment": 6,
         "International": 6,
         "Religious": 5,
@@ -3836,11 +3702,11 @@
       "dead_links": [],
       "epg": {
         "declared_ids": 26,
-        "playlist_ids": 25,
-        "matched_ids": 25,
+        "playlist_ids": 26,
+        "matched_ids": 26,
         "coverage": 1.0,
         "ids_with_programmes": 4,
-        "programme_coverage": 0.16,
+        "programme_coverage": 0.1538,
         "guide_programmes": 109,
         "problem": ""
       },
@@ -3851,10 +3717,8 @@
       "file": "playlists/countries/El_Salvador.m3u",
       "entries": 22,
       "sanctioned_notice": 0,
-      "unique_urls": 21,
-      "duplicate_urls": [
-        "https://streaming.asamblea.gob.sv/hls/plenariahd.m3u8"
-      ],
+      "unique_urls": 22,
+      "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/El_Salvador.xml"
       ],
@@ -3864,14 +3728,10 @@
       ],
       "missing_tvg_id": 0,
       "missing_tvg_id_sample": [],
-      "duplicate_tvg_ids": {
-        "LegislativeAssemblyofElSalvador.sv@SD": [
-          "Legislative Assembly of El Salvador (1080p) [Not 24/7]"
-        ]
-      },
+      "duplicate_tvg_ids": {},
       "groups": {
-        "Religious": 8,
-        "North America": 7,
+        "North America": 8,
+        "Religious": 7,
         "Cartoons": 3,
         "International": 3,
         "Legislative": 1
@@ -3879,8 +3739,8 @@
       "non_canonical_groups": {},
       "categories": {
         "Cartoons": 3,
-        "Religious": 8,
-        "North America": 7,
+        "North America": 8,
+        "Religious": 7,
         "International": 3,
         "Legislative": 1
       },
@@ -3888,18 +3748,18 @@
       "dead_links": [],
       "epg": {
         "declared_ids": 21,
-        "playlist_ids": 21,
+        "playlist_ids": 22,
         "matched_ids": 21,
-        "coverage": 1.0,
+        "coverage": 0.9545,
         "ids_with_programmes": 4,
-        "programme_coverage": 0.1905,
+        "programme_coverage": 0.1818,
         "guide_programmes": 169,
         "problem": ""
       },
-      "issues": [
-        "1 duplicate URL(s) inside the playlist"
-      ],
-      "warnings": []
+      "issues": [],
+      "warnings": [
+        "the advertised guide declares 21 of 22 playlist ids; the next EPG build adds the rest"
+      ]
     },
     {
       "file": "playlists/countries/Equatorial_Guinea.m3u",
@@ -4132,9 +3992,9 @@
     },
     {
       "file": "playlists/countries/Finland.m3u",
-      "entries": 35,
+      "entries": 36,
       "sanctioned_notice": 0,
-      "unique_urls": 35,
+      "unique_urls": 36,
       "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Finland.xml"
@@ -4192,11 +4052,13 @@
         "Music Backups": 3,
         "Religious": 3,
         "Religious Backups": 2,
+        "Lifestyle": 1,
         "Europe": 1,
         "News": 1
       },
       "non_canonical_groups": {},
       "categories": {
+        "Lifestyle": 1,
         "International": 21,
         "Music": 7,
         "Religious": 5,
@@ -4207,11 +4069,11 @@
       "dead_links": [],
       "epg": {
         "declared_ids": 22,
-        "playlist_ids": 21,
-        "matched_ids": 21,
+        "playlist_ids": 22,
+        "matched_ids": 22,
         "coverage": 1.0,
         "ids_with_programmes": 6,
-        "programme_coverage": 0.2857,
+        "programme_coverage": 0.2727,
         "guide_programmes": 443,
         "problem": ""
       },
@@ -4648,16 +4510,10 @@
     },
     {
       "file": "playlists/countries/Ghana.m3u",
-      "entries": 12,
+      "entries": 7,
       "sanctioned_notice": 0,
       "unique_urls": 7,
-      "duplicate_urls": [
-        "https://5dcabf026b188.streamlock.net/OceansTV/livestream/playlist.m3u8",
-        "https://playlist.dacast.com/live/a72117af-d78e-7ffe-7c12-1af6cd4a8483-live-42172a86-494b-a866-498f-dbaff4b5e3c0/master.m3u8",
-        "https://sabconetanw.cdn.mangomolo.com/news/smil:news.stream.smil/chunklist_b250000_t64MjQwcA==.m3u8",
-        "https://sankofasoftcloudstream.site/live/amenuvevetv/index.m3u8",
-        "https://stream-server9-jupiter.muxlive.com/hls/facultytv/index.m3u8"
-      ],
+      "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Ghana.xml"
       ],
@@ -4667,39 +4523,23 @@
       ],
       "missing_tvg_id": 0,
       "missing_tvg_id_sample": [],
-      "duplicate_tvg_ids": {
-        "AmenuveveTV.gh@SD": [
-          "Amenuveve TV (1080p)"
-        ],
-        "PentTV.gh@SD": [
-          "Pent TV (720p)"
-        ],
-        "FacultyTV.gh@SD": [
-          "Faculty TV (720p)"
-        ],
-        "OTV.gh@SD": [
-          "OTV (Ghana) (720p)"
-        ],
-        "SABCNews.gh": [
-          "SABC News"
-        ]
-      },
+      "duplicate_tvg_ids": {},
       "groups": {
-        "Religious": 7,
         "International": 2,
+        "Religious": 2,
         "Africa": 1,
         "Entertainment": 1,
         "News": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Religious": 7,
         "International": 2,
+        "Religious": 2,
         "Africa": 1,
         "Entertainment": 1,
         "News": 1
       },
-      "out_of_order": 8,
+      "out_of_order": 0,
       "dead_links": [],
       "epg": {
         "declared_ids": 7,
@@ -4711,9 +4551,7 @@
         "guide_programmes": 30,
         "problem": ""
       },
-      "issues": [
-        "5 duplicate URL(s) inside the playlist"
-      ],
+      "issues": [],
       "warnings": []
     },
     {
@@ -4807,12 +4645,10 @@
     },
     {
       "file": "playlists/countries/Guadeloupe.m3u",
-      "entries": 6,
+      "entries": 5,
       "sanctioned_notice": 0,
       "unique_urls": 5,
-      "duplicate_urls": [
-        "https://edge12.vedge.infomaniak.com/livecast/ik:etvgp/manifest.m3u8"
-      ],
+      "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Guadeloupe.xml"
       ],
@@ -4822,18 +4658,14 @@
       ],
       "missing_tvg_id": 0,
       "missing_tvg_id_sample": [],
-      "duplicate_tvg_ids": {
-        "ETV.gp@SD": [
-          "ETV (Guadeloupe) (1080p)"
-        ]
-      },
+      "duplicate_tvg_ids": {},
       "groups": {
-        "Music": 5,
+        "Music": 4,
         "North America": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Music": 5,
+        "Music": 4,
         "North America": 1
       },
       "out_of_order": 0,
@@ -4848,9 +4680,7 @@
         "guide_programmes": 0,
         "problem": ""
       },
-      "issues": [
-        "1 duplicate URL(s) inside the playlist"
-      ],
+      "issues": [],
       "warnings": [
         "the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared"
       ]
@@ -4899,13 +4729,10 @@
     },
     {
       "file": "playlists/countries/Guatemala.m3u",
-      "entries": 36,
+      "entries": 34,
       "sanctioned_notice": 0,
       "unique_urls": 34,
-      "duplicate_urls": [
-        "https://5ca9af4645e15.streamlock.net/mayas/videomayas/playlist.m3u8",
-        "https://cdn.streamhispanatv.net:3531/live/tvsretrogtlive.m3u8"
-      ],
+      "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Guatemala.xml"
       ],
@@ -4922,18 +4749,12 @@
         "RhemaTV.gt@SD": [
           "Rhema TV (Backup 1)"
         ],
-        "TVSRetro.gt@SD": [
-          "TVS Retro (720p)"
-        ],
-        "TVMaya.gt@SD": [
-          "TV Maya (480p)"
-        ],
         "Guatevision.gt@SD": [
           "Guatevision (Backup 1)"
         ]
       },
       "groups": {
-        "North America": 14,
+        "North America": 12,
         "Religious": 9,
         "Religious Backups": 2,
         "International": 2,
@@ -4948,7 +4769,7 @@
       },
       "non_canonical_groups": {},
       "categories": {
-        "North America": 14,
+        "North America": 12,
         "Religious": 11,
         "International": 2,
         "Music": 2,
@@ -4971,9 +4792,7 @@
         "guide_programmes": 72,
         "problem": ""
       },
-      "issues": [
-        "2 duplicate URL(s) inside the playlist"
-      ],
+      "issues": [],
       "warnings": []
     },
     {
@@ -5039,13 +4858,15 @@
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {},
       "groups": {
-        "International": 7,
+        "International": 6,
+        "Lifestyle": 1,
         "Education": 1,
         "South America": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "International": 7,
+        "Lifestyle": 1,
+        "International": 6,
         "Education": 1,
         "South America": 1
       },
@@ -5068,12 +4889,10 @@
     },
     {
       "file": "playlists/countries/Haiti.m3u",
-      "entries": 7,
+      "entries": 6,
       "sanctioned_notice": 0,
       "unique_urls": 6,
-      "duplicate_urls": [
-        "https://cdn.haititivi.com/website/haitinews/index.m3u8"
-      ],
+      "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Haiti.xml"
       ],
@@ -5083,19 +4902,15 @@
       ],
       "missing_tvg_id": 0,
       "missing_tvg_id_sample": [],
-      "duplicate_tvg_ids": {
-        "HaitiNewsChannel.ht@SD": [
-          "Haiti News Channel (1080p) [Not 24/7]"
-        ]
-      },
+      "duplicate_tvg_ids": {},
       "groups": {
-        "Music": 5,
+        "Music": 4,
         "News": 1,
         "Religious": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Music": 5,
+        "Music": 4,
         "News": 1,
         "Religious": 1
       },
@@ -5111,18 +4926,16 @@
         "guide_programmes": 0,
         "problem": ""
       },
-      "issues": [
-        "1 duplicate URL(s) inside the playlist"
-      ],
+      "issues": [],
       "warnings": [
         "the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared"
       ]
     },
     {
       "file": "playlists/countries/Honduras.m3u",
-      "entries": 58,
+      "entries": 59,
       "sanctioned_notice": 0,
-      "unique_urls": 58,
+      "unique_urls": 59,
       "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Honduras.xml"
@@ -5149,12 +4962,14 @@
         "Entertainment": 6,
         "Music": 6,
         "Education": 2,
+        "Sports": 1,
         "International Backups": 1,
         "Religious Backups": 1,
         "Kids": 1
       },
       "non_canonical_groups": {},
       "categories": {
+        "Sports": 1,
         "International": 14,
         "Religious": 12,
         "North America": 10,
@@ -5168,11 +4983,11 @@
       "dead_links": [],
       "epg": {
         "declared_ids": 57,
-        "playlist_ids": 56,
-        "matched_ids": 56,
+        "playlist_ids": 57,
+        "matched_ids": 57,
         "coverage": 1.0,
         "ids_with_programmes": 6,
-        "programme_coverage": 0.1071,
+        "programme_coverage": 0.1053,
         "guide_programmes": 326,
         "problem": ""
       },
@@ -5181,9 +4996,9 @@
     },
     {
       "file": "playlists/countries/Hong_Kong.m3u",
-      "entries": 6,
+      "entries": 7,
       "sanctioned_notice": 0,
-      "unique_urls": 6,
+      "unique_urls": 7,
       "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Hong_Kong.xml"
@@ -5202,11 +5017,13 @@
       "groups": {
         "Entertainment": 2,
         "International": 2,
+        "Sports": 1,
         "Entertainment Backups": 1,
         "International Backups": 1
       },
       "non_canonical_groups": {},
       "categories": {
+        "Sports": 1,
         "Entertainment": 3,
         "International": 3
       },
@@ -5214,11 +5031,11 @@
       "dead_links": [],
       "epg": {
         "declared_ids": 6,
-        "playlist_ids": 5,
-        "matched_ids": 5,
+        "playlist_ids": 6,
+        "matched_ids": 6,
         "coverage": 1.0,
-        "ids_with_programmes": 4,
-        "programme_coverage": 0.8,
+        "ids_with_programmes": 5,
+        "programme_coverage": 0.8333,
         "guide_programmes": 339,
         "problem": ""
       },
@@ -5227,9 +5044,9 @@
     },
     {
       "file": "playlists/countries/Hungary.m3u",
-      "entries": 162,
+      "entries": 161,
       "sanctioned_notice": 0,
-      "unique_urls": 162,
+      "unique_urls": 161,
       "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Hungary.xml"
@@ -5282,14 +5099,14 @@
         "International Backups": 6,
         "Religious": 3,
         "Culture": 2,
-        "News": 2,
         "Sports Backups": 1,
         "NBC": 1,
         "Cartoons": 1,
         "Entertainment Backups": 1,
         "Movies Backups": 1,
         "A&E Networks": 1,
-        "Education": 1
+        "Education": 1,
+        "News": 1
       },
       "non_canonical_groups": {},
       "categories": {
@@ -5306,19 +5123,19 @@
         "Kids": 7,
         "Religious": 3,
         "Culture": 2,
-        "News": 2,
         "A&E Networks": 1,
-        "Education": 1
+        "Education": 1,
+        "News": 1
       },
       "out_of_order": 0,
       "dead_links": [],
       "epg": {
         "declared_ids": 153,
-        "playlist_ids": 153,
-        "matched_ids": 153,
+        "playlist_ids": 152,
+        "matched_ids": 152,
         "coverage": 1.0,
-        "ids_with_programmes": 67,
-        "programme_coverage": 0.4379,
+        "ids_with_programmes": 66,
+        "programme_coverage": 0.4342,
         "guide_programmes": 4565,
         "problem": ""
       },
@@ -5501,8 +5318,8 @@
       "epg": {
         "declared_ids": 1012,
         "playlist_ids": 1012,
-        "matched_ids": 1012,
-        "coverage": 1.0,
+        "matched_ids": 1011,
+        "coverage": 0.999,
         "ids_with_programmes": 315,
         "programme_coverage": 0.3113,
         "guide_programmes": 14746,
@@ -5513,9 +5330,9 @@
     },
     {
       "file": "playlists/countries/Indonesia.m3u",
-      "entries": 114,
+      "entries": 116,
       "sanctioned_notice": 0,
-      "unique_urls": 114,
+      "unique_urls": 116,
       "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Indonesia.xml"
@@ -5539,13 +5356,14 @@
       },
       "groups": {
         "Asia": 67,
-        "International": 17,
+        "International": 18,
         "Religious": 10,
         "News": 5,
         "Lifestyle": 2,
         "Entertainment": 2,
         "Kids": 2,
         "Music": 2,
+        "Sports": 1,
         "Lifestyle Backups": 1,
         "NBC": 1,
         "Kids Backups": 1,
@@ -5556,10 +5374,11 @@
       },
       "non_canonical_groups": {},
       "categories": {
+        "Sports": 1,
         "Lifestyle": 3,
         "NBC": 1,
         "Asia": 67,
-        "International": 17,
+        "International": 18,
         "Religious": 10,
         "News": 5,
         "Entertainment": 2,
@@ -5574,29 +5393,25 @@
       "dead_links": [],
       "epg": {
         "declared_ids": 112,
-        "playlist_ids": 111,
-        "matched_ids": 111,
-        "coverage": 1.0,
+        "playlist_ids": 113,
+        "matched_ids": 112,
+        "coverage": 0.9912,
         "ids_with_programmes": 41,
-        "programme_coverage": 0.3694,
+        "programme_coverage": 0.3628,
         "guide_programmes": 2314,
         "problem": ""
       },
       "issues": [],
-      "warnings": []
+      "warnings": [
+        "the advertised guide declares 112 of 113 playlist ids; the next EPG build adds the rest"
+      ]
     },
     {
       "file": "playlists/countries/International.m3u",
-      "entries": 3287,
+      "entries": 3285,
       "sanctioned_notice": 0,
-      "unique_urls": 3282,
-      "duplicate_urls": [
-        "https://amg01201-amg01201c30-vizio-us-4216.playouts.now.amagi.tv/playlist/amg01201-cinedigmentertainment-dogwhispererwithcesarmilan-vizious/playlist.m3u8?app_name=%7bAPP_NAME%7d&app_bundle=%7bAPP_BUNDLE%7d&app_store_url=%7bAPP_STORE_URL%7d&url=%7bDOMAIN%7d&ifa_type=%7bIFATYPE%7d&lmt=%7bLMT%7d&dnt=%7bDNT%7d&did=%7bADID%7d&us_privacy=%7bUSPRIVACY%7d&coppa=%7bCOPPA%7d&skip=%7bSKIPPABLE%7d&device_make=%7bDEVICE_MAKE%7d&w=%7bWIDTH%7d&h=%7bHEIGHT%7d&vizdartoken=eyJhdWQiOiI5MyIsIndmcGNpZCI6NDI5NDgxNzM0OX0",
-        "https://amg01201-cinedigm-amg01201c30-lg-us-5871.playouts.now.amagi.tv/playlist/amg01201-cinedigmentertainment-dogwhispererwithcesarmilan-lgus/playlist.m3u8",
-        "https://amg01201-cinedigm-amg01201c30-xumo-us-2277.playouts.now.amagi.tv/cinedigm-dogwhisperer-hls/playlist.m3u8",
-        "https://broadcasting.parlamentodenavarra.es/live/canal1/playlist.m3u8?DVR",
-        "https://jmp2.uk/rok-075852fcb99dfe2d55978f807de974ed.m3u8"
-      ],
+      "unique_urls": 3285,
+      "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/International.xml"
       ],
@@ -5688,19 +5503,19 @@
         ]
       },
       "groups": {
-        "Other": 472,
-        "News": 216,
+        "Other": 474,
+        "News": 217,
         "Beachcam": 153,
         "L\u1d0f\u1d04\u1d00\u029fN\u1d0f\u1d21: More Cities": 130,
         "Sports": 123,
-        "Lifestyle": 118,
-        "Movies": 115,
+        "Lifestyle": 119,
+        "Movies": 116,
         "Music": 113,
         "Entertainment": 108,
         "NZ": 94,
-        "International": 74,
-        "Other Backups": 74,
         "Sports Backups": 73,
+        "International": 73,
+        "Other Backups": 72,
         "Documentary": 63,
         "Lifestyle Backups": 60,
         "Fox Channels": 59,
@@ -5712,22 +5527,22 @@
       "non_canonical_groups": {},
       "categories": {
         "Sports": 196,
-        "Lifestyle": 178,
+        "Lifestyle": 179,
         "Fox Channels": 60,
         "CBS": 34,
-        "NBC": 63,
+        "NBC": 65,
         "NBC Sports Channels": 2,
         "Cartoons": 54,
         "PBS": 10,
         "Game Shows": 40,
-        "News": 239,
+        "News": 240,
         "Beachcam": 153,
         "L\u1d0f\u1d04\u1d00\u029fN\u1d0f\u1d21: More Cities": 130,
-        "Movies": 169,
+        "Movies": 170,
         "Music": 129,
         "Entertainment": 148,
         "NZ": 127,
-        "International": 128,
+        "International": 127,
         "Documentary": 104,
         "Au": 62,
         "Kids": 54,
@@ -5751,10 +5566,10 @@
         "Int. Europa": 12,
         "Int. Am\u00e9rica": 11,
         "Infantiles": 7,
-        "Int. Otros": 6,
         "Online TV": 6,
         "Religiosos": 6,
         "Religious": 9,
+        "Int. Otros": 5,
         "True Crime": 14,
         "Westerns": 9,
         "Adelaide": 17,
@@ -5784,7 +5599,7 @@
         "L\u1d0f\u1d04\u1d00\u029fN\u1d0f\u1d21: Action": 2,
         "R. de Murcia": 2,
         "Spanish Language": 2,
-        "Animals & Nature": 11,
+        "Animals & Nature": 6,
         "Other": 546,
         "L\u1d0f\u1d04\u1d00\u029fN\u1d0f\u1d21: True Crime": 2,
         "C. Foral de Navarra": 2
@@ -5793,19 +5608,17 @@
       "dead_links": [],
       "epg": {
         "declared_ids": 2473,
-        "playlist_ids": 2475,
-        "matched_ids": 2473,
-        "coverage": 0.9992,
-        "ids_with_programmes": 478,
-        "programme_coverage": 0.1931,
+        "playlist_ids": 2477,
+        "matched_ids": 2462,
+        "coverage": 0.9939,
+        "ids_with_programmes": 476,
+        "programme_coverage": 0.1922,
         "guide_programmes": 13898,
         "problem": ""
       },
-      "issues": [
-        "5 duplicate URL(s) inside the playlist"
-      ],
+      "issues": [],
       "warnings": [
-        "the advertised guide declares 2473 of 2475 playlist ids; the next EPG build adds the rest"
+        "the advertised guide declares 2473 of 2477 playlist ids; the next EPG build adds the rest"
       ]
     },
     {
@@ -5884,9 +5697,9 @@
     },
     {
       "file": "playlists/countries/Iraq.m3u",
-      "entries": 65,
+      "entries": 64,
       "sanctioned_notice": 0,
-      "unique_urls": 65,
+      "unique_urls": 64,
       "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Iraq.xml"
@@ -5931,7 +5744,7 @@
       },
       "groups": {
         "Religious": 17,
-        "International": 14,
+        "International": 13,
         "News": 11,
         "Asia": 5,
         "Religious Backups": 4,
@@ -5948,7 +5761,7 @@
       "categories": {
         "Sports": 2,
         "Religious": 21,
-        "International": 17,
+        "International": 16,
         "News": 14,
         "Asia": 5,
         "Kids": 2,
@@ -5961,8 +5774,8 @@
       "dead_links": [],
       "epg": {
         "declared_ids": 55,
-        "playlist_ids": 55,
-        "matched_ids": 55,
+        "playlist_ids": 54,
+        "matched_ids": 54,
         "coverage": 1.0,
         "ids_with_programmes": 0,
         "programme_coverage": 0.0,
@@ -5976,9 +5789,9 @@
     },
     {
       "file": "playlists/countries/Ireland.m3u",
-      "entries": 25,
+      "entries": 26,
       "sanctioned_notice": 0,
-      "unique_urls": 25,
+      "unique_urls": 26,
       "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Ireland.xml"
@@ -5997,6 +5810,7 @@
       "groups": {
         "International": 19,
         "News": 2,
+        "Sports": 1,
         "International Backups": 1,
         "Europe": 1,
         "Movies": 1,
@@ -6004,6 +5818,7 @@
       },
       "non_canonical_groups": {},
       "categories": {
+        "Sports": 1,
         "International": 20,
         "News": 2,
         "Europe": 1,
@@ -6014,11 +5829,11 @@
       "dead_links": [],
       "epg": {
         "declared_ids": 25,
-        "playlist_ids": 24,
-        "matched_ids": 24,
+        "playlist_ids": 25,
+        "matched_ids": 25,
         "coverage": 1.0,
-        "ids_with_programmes": 8,
-        "programme_coverage": 0.3333,
+        "ids_with_programmes": 9,
+        "programme_coverage": 0.36,
         "guide_programmes": 751,
         "problem": ""
       },
@@ -6293,9 +6108,9 @@
     },
     {
       "file": "playlists/countries/Jamaica.m3u",
-      "entries": 6,
+      "entries": 7,
       "sanctioned_notice": 0,
-      "unique_urls": 6,
+      "unique_urls": 7,
       "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Jamaica.xml"
@@ -6309,11 +6124,13 @@
       "duplicate_tvg_ids": {},
       "groups": {
         "Religious": 4,
+        "Lifestyle": 1,
         "Music": 1,
         "North America": 1
       },
       "non_canonical_groups": {},
       "categories": {
+        "Lifestyle": 1,
         "Religious": 4,
         "Music": 1,
         "North America": 1
@@ -6322,11 +6139,11 @@
       "dead_links": [],
       "epg": {
         "declared_ids": 7,
-        "playlist_ids": 6,
-        "matched_ids": 6,
+        "playlist_ids": 7,
+        "matched_ids": 7,
         "coverage": 1.0,
         "ids_with_programmes": 1,
-        "programme_coverage": 0.1667,
+        "programme_coverage": 0.1429,
         "guide_programmes": 98,
         "problem": ""
       },
@@ -6402,9 +6219,9 @@
     },
     {
       "file": "playlists/countries/Jordan.m3u",
-      "entries": 18,
+      "entries": 19,
       "sanctioned_notice": 0,
-      "unique_urls": 18,
+      "unique_urls": 19,
       "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Jordan.xml"
@@ -6427,11 +6244,13 @@
         "Lifestyle": 2,
         "Asia": 2,
         "Entertainment": 2,
+        "Sports": 1,
         "International Backups": 1,
         "Religious": 1
       },
       "non_canonical_groups": {},
       "categories": {
+        "Sports": 1,
         "Lifestyle": 2,
         "Music": 4,
         "International": 4,
@@ -6444,8 +6263,8 @@
       "dead_links": [],
       "epg": {
         "declared_ids": 18,
-        "playlist_ids": 17,
-        "matched_ids": 17,
+        "playlist_ids": 18,
+        "matched_ids": 18,
         "coverage": 1.0,
         "ids_with_programmes": 0,
         "programme_coverage": 0.0,
@@ -6511,12 +6330,10 @@
     },
     {
       "file": "playlists/countries/Kenya.m3u",
-      "entries": 8,
+      "entries": 9,
       "sanctioned_notice": 0,
-      "unique_urls": 7,
-      "duplicate_urls": [
-        "https://m6.livecdn.io/akilikids.co.ke/akilikids.smil/playlist.m3u8"
-      ],
+      "unique_urls": 9,
+      "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Kenya.xml"
       ],
@@ -6529,38 +6346,35 @@
       "duplicate_tvg_ids": {
         "MorningCloudTV.ke@SD": [
           "Morning Cloud TV (Backup 1)"
-        ],
-        "AkiliKids.ke@SD": [
-          "Akili Kids! (720p)"
         ]
       },
       "groups": {
-        "Religious": 4,
-        "Africa": 2,
+        "International": 3,
+        "Religious": 3,
         "Religious Backups": 1,
+        "Africa": 1,
         "Kids": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Religious": 5,
-        "Africa": 2,
+        "International": 3,
+        "Religious": 4,
+        "Africa": 1,
         "Kids": 1
       },
       "out_of_order": 0,
       "dead_links": [],
       "epg": {
         "declared_ids": 9,
-        "playlist_ids": 6,
-        "matched_ids": 6,
+        "playlist_ids": 8,
+        "matched_ids": 8,
         "coverage": 1.0,
         "ids_with_programmes": 0,
         "programme_coverage": 0.0,
         "guide_programmes": 0,
         "problem": ""
       },
-      "issues": [
-        "1 duplicate URL(s) inside the playlist"
-      ],
+      "issues": [],
       "warnings": [
         "the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared"
       ]
@@ -6712,10 +6526,8 @@
       "file": "playlists/countries/Laos.m3u",
       "entries": 8,
       "sanctioned_notice": 0,
-      "unique_urls": 7,
-      "duplicate_urls": [
-        "https://livefta.malimarcdn.com/ftaedge00/briantv.sdp/playlist.m3u8"
-      ],
+      "unique_urls": 8,
+      "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Laos.xml"
       ],
@@ -6725,20 +6537,18 @@
       ],
       "missing_tvg_id": 0,
       "missing_tvg_id_sample": [],
-      "duplicate_tvg_ids": {
-        "BrianTV.la@SD": [
-          "Brian TV (720p) [Not 24/7]"
-        ]
-      },
+      "duplicate_tvg_ids": {},
       "groups": {
-        "International": 4,
+        "International": 3,
         "Entertainment": 2,
+        "Lifestyle": 1,
         "Music": 1,
         "News": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "International": 4,
+        "Lifestyle": 1,
+        "International": 3,
         "Entertainment": 2,
         "Music": 1,
         "News": 1
@@ -6747,17 +6557,15 @@
       "dead_links": [],
       "epg": {
         "declared_ids": 8,
-        "playlist_ids": 7,
-        "matched_ids": 7,
+        "playlist_ids": 8,
+        "matched_ids": 8,
         "coverage": 1.0,
         "ids_with_programmes": 0,
         "programme_coverage": 0.0,
         "guide_programmes": 0,
         "problem": ""
       },
-      "issues": [
-        "1 duplicate URL(s) inside the playlist"
-      ],
+      "issues": [],
       "warnings": [
         "the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared"
       ]
@@ -6916,12 +6724,10 @@
     },
     {
       "file": "playlists/countries/Libya.m3u",
-      "entries": 6,
+      "entries": 5,
       "sanctioned_notice": 0,
       "unique_urls": 5,
-      "duplicate_urls": [
-        "https://starmenajo.com/hls/almasar/index.m3u8"
-      ],
+      "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Libya.xml"
       ],
@@ -6934,20 +6740,17 @@
       "duplicate_tvg_ids": {
         "TanasuhTV.ly@HD": [
           "Tanasuh TV (Backup 1)"
-        ],
-        "AlMasarTV.ly@SD": [
-          "Al Masar TV (576p)"
         ]
       },
       "groups": {
-        "International": 3,
+        "International": 2,
         "International Backups": 1,
         "Africa": 1,
         "News": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "International": 4,
+        "International": 3,
         "Africa": 1,
         "News": 1
       },
@@ -6963,9 +6766,7 @@
         "guide_programmes": 0,
         "problem": ""
       },
-      "issues": [
-        "1 duplicate URL(s) inside the playlist"
-      ],
+      "issues": [],
       "warnings": [
         "the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared"
       ]
@@ -7045,15 +6846,17 @@
         ]
       },
       "groups": {
-        "International": 7,
+        "International": 6,
         "Europe": 3,
         "Music": 3,
         "International Backups": 2,
-        "Entertainment": 2
+        "Entertainment": 2,
+        "Lifestyle": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "International": 9,
+        "Lifestyle": 1,
+        "International": 8,
         "Europe": 3,
         "Music": 3,
         "Entertainment": 2
@@ -7155,12 +6958,10 @@
     },
     {
       "file": "playlists/countries/Malaysia.m3u",
-      "entries": 8,
+      "entries": 7,
       "sanctioned_notice": 0,
       "unique_urls": 7,
-      "duplicate_urls": [
-        "https://d25tgymtnqzu8s.cloudfront.net/smil:berita/playlist.m3u8?id=5"
-      ],
+      "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Malaysia.xml"
       ],
@@ -7170,20 +6971,16 @@
       ],
       "missing_tvg_id": 0,
       "missing_tvg_id_sample": [],
-      "duplicate_tvg_ids": {
-        "BeritaRTM.my@SD": [
-          "Berita RTM (1080p)"
-        ]
-      },
+      "duplicate_tvg_ids": {},
       "groups": {
-        "Asia": 4,
+        "Asia": 3,
         "Movies": 2,
         "Kids": 1,
         "News": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Asia": 4,
+        "Asia": 3,
         "Movies": 2,
         "Kids": 1,
         "News": 1
@@ -7200,21 +6997,15 @@
         "guide_programmes": 340,
         "problem": ""
       },
-      "issues": [
-        "1 duplicate URL(s) inside the playlist"
-      ],
+      "issues": [],
       "warnings": []
     },
     {
       "file": "playlists/countries/Maldives.m3u",
-      "entries": 8,
+      "entries": 5,
       "sanctioned_notice": 0,
       "unique_urls": 5,
-      "duplicate_urls": [
-        "https://raajjetv.yarr-myn.workers.dev/RaajjeTv.m3u8",
-        "https://sendlive.online/hls/mmtv.m3u8",
-        "https://sunplay-cdn.bitratelabs.com/live/local-channel/vtv-7a0f24809c234ea78d972b1f336ac1b9/index.m3u8"
-      ],
+      "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Maldives.xml"
       ],
@@ -7224,29 +7015,19 @@
       ],
       "missing_tvg_id": 0,
       "missing_tvg_id_sample": [],
-      "duplicate_tvg_ids": {
-        "MMTV.mv@SD": [
-          "MMTV (1080p)"
-        ],
-        "RaajjeTV.mv@SD": [
-          "Raajje TV"
-        ],
-        "VTV.mv@SD": [
-          "VTV (Maldives)"
-        ]
-      },
+      "duplicate_tvg_ids": {},
       "groups": {
-        "International": 5,
         "Asia": 2,
+        "International": 2,
         "News": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "International": 5,
         "Asia": 2,
+        "International": 2,
         "News": 1
       },
-      "out_of_order": 6,
+      "out_of_order": 0,
       "dead_links": [],
       "epg": {
         "declared_ids": 5,
@@ -7258,9 +7039,7 @@
         "guide_programmes": 20,
         "problem": ""
       },
-      "issues": [
-        "3 duplicate URL(s) inside the playlist"
-      ],
+      "issues": [],
       "warnings": []
     },
     {
@@ -7305,9 +7084,9 @@
     },
     {
       "file": "playlists/countries/Malta.m3u",
-      "entries": 5,
+      "entries": 2,
       "sanctioned_notice": 0,
-      "unique_urls": 5,
+      "unique_urls": 2,
       "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Malta.xml"
@@ -7320,21 +7099,23 @@
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {},
       "groups": {
-        "International": 5
+        "Culture": 1,
+        "International": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "International": 5
+        "Culture": 1,
+        "International": 1
       },
       "out_of_order": 0,
       "dead_links": [],
       "epg": {
         "declared_ids": 5,
-        "playlist_ids": 5,
-        "matched_ids": 5,
+        "playlist_ids": 2,
+        "matched_ids": 2,
         "coverage": 1.0,
         "ids_with_programmes": 1,
-        "programme_coverage": 0.2,
+        "programme_coverage": 0.5,
         "guide_programmes": 44,
         "problem": ""
       },
@@ -7425,9 +7206,9 @@
     },
     {
       "file": "playlists/countries/Mexico.m3u",
-      "entries": 327,
+      "entries": 326,
       "sanctioned_notice": 0,
-      "unique_urls": 327,
+      "unique_urls": 326,
       "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Mexico.xml"
@@ -7500,8 +7281,8 @@
       },
       "groups": {
         "International": 185,
-        "North America": 18,
         "Sports": 17,
+        "North America": 17,
         "Movies": 16,
         "Music": 12,
         "Lifestyle": 9,
@@ -7527,7 +7308,7 @@
         "Fox Channels": 6,
         "Cartoons": 2,
         "International": 193,
-        "North America": 18,
+        "North America": 17,
         "Movies": 20,
         "Music": 14,
         "Entertainment": 11,
@@ -7547,11 +7328,11 @@
       "dead_links": [],
       "epg": {
         "declared_ids": 307,
-        "playlist_ids": 307,
-        "matched_ids": 307,
+        "playlist_ids": 306,
+        "matched_ids": 306,
         "coverage": 1.0,
-        "ids_with_programmes": 18,
-        "programme_coverage": 0.0586,
+        "ids_with_programmes": 17,
+        "programme_coverage": 0.0556,
         "guide_programmes": 921,
         "problem": ""
       },
@@ -7560,9 +7341,9 @@
     },
     {
       "file": "playlists/countries/Moldova.m3u",
-      "entries": 21,
+      "entries": 22,
       "sanctioned_notice": 0,
-      "unique_urls": 21,
+      "unique_urls": 22,
       "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Moldova.xml"
@@ -7579,16 +7360,20 @@
         ]
       },
       "groups": {
-        "Music": 9,
+        "Music": 8,
         "International": 6,
         "Europe": 2,
         "News": 2,
+        "Sports": 1,
+        "Lifestyle": 1,
         "International Backups": 1,
         "Legislative": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Music": 9,
+        "Sports": 1,
+        "Lifestyle": 1,
+        "Music": 8,
         "International": 7,
         "Europe": 2,
         "News": 2,
@@ -7598,11 +7383,11 @@
       "dead_links": [],
       "epg": {
         "declared_ids": 21,
-        "playlist_ids": 20,
-        "matched_ids": 20,
+        "playlist_ids": 21,
+        "matched_ids": 21,
         "coverage": 1.0,
         "ids_with_programmes": 4,
-        "programme_coverage": 0.2,
+        "programme_coverage": 0.1905,
         "guide_programmes": 96,
         "problem": ""
       },
@@ -7611,9 +7396,9 @@
     },
     {
       "file": "playlists/countries/Monaco.m3u",
-      "entries": 1,
+      "entries": 3,
       "sanctioned_notice": 0,
-      "unique_urls": 1,
+      "unique_urls": 3,
       "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Monaco.xml"
@@ -7626,21 +7411,25 @@
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {},
       "groups": {
+        "Lifestyle": 1,
+        "International": 1,
         "News": 1
       },
       "non_canonical_groups": {},
       "categories": {
+        "Lifestyle": 1,
+        "International": 1,
         "News": 1
       },
       "out_of_order": 0,
       "dead_links": [],
       "epg": {
         "declared_ids": 3,
-        "playlist_ids": 1,
-        "matched_ids": 1,
+        "playlist_ids": 3,
+        "matched_ids": 3,
         "coverage": 1.0,
-        "ids_with_programmes": 0,
-        "programme_coverage": 0.0,
+        "ids_with_programmes": 1,
+        "programme_coverage": 0.3333,
         "guide_programmes": 73,
         "problem": ""
       },
@@ -7755,12 +7544,10 @@
     },
     {
       "file": "playlists/countries/Montenegro.m3u",
-      "entries": 7,
+      "entries": 3,
       "sanctioned_notice": 0,
-      "unique_urls": 6,
-      "duplicate_urls": [
-        "http://143.244.204.5/tvteuta/tracks-v1a1/mono.m3u8"
-      ],
+      "unique_urls": 3,
+      "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Montenegro.xml"
       ],
@@ -7770,45 +7557,37 @@
       ],
       "missing_tvg_id": 0,
       "missing_tvg_id_sample": [],
-      "duplicate_tvg_ids": {
-        "TVTeuta.me@HD": [
-          "TV Teuta (720p)"
-        ]
-      },
+      "duplicate_tvg_ids": {},
       "groups": {
-        "International": 6,
+        "International": 2,
         "Europe": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "International": 6,
+        "International": 2,
         "Europe": 1
       },
       "out_of_order": 0,
       "dead_links": [],
       "epg": {
         "declared_ids": 6,
-        "playlist_ids": 6,
-        "matched_ids": 6,
+        "playlist_ids": 3,
+        "matched_ids": 3,
         "coverage": 1.0,
         "ids_with_programmes": 1,
-        "programme_coverage": 0.1667,
+        "programme_coverage": 0.3333,
         "guide_programmes": 150,
         "problem": ""
       },
-      "issues": [
-        "1 duplicate URL(s) inside the playlist"
-      ],
+      "issues": [],
       "warnings": []
     },
     {
       "file": "playlists/countries/Morocco.m3u",
-      "entries": 12,
+      "entries": 11,
       "sanctioned_notice": 0,
       "unique_urls": 11,
-      "duplicate_urls": [
-        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/2m_monde/live.livx/playlist.m3u8"
-      ],
+      "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Morocco.xml"
       ],
@@ -7821,26 +7600,25 @@
       "duplicate_tvg_ids": {
         "ChadaTV.ma@SD": [
           "Chada TV (Backup 1)"
-        ],
-        "2MMonde.ma@HD": [
-          "2M Monde HD"
         ]
       },
       "groups": {
-        "News": 5,
         "International": 4,
+        "News": 3,
+        "Sports": 1,
         "International Backups": 1,
         "Africa": 1,
         "Culture": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "News": 5,
+        "Sports": 1,
         "International": 5,
+        "News": 3,
         "Africa": 1,
         "Culture": 1
       },
-      "out_of_order": 8,
+      "out_of_order": 0,
       "dead_links": [],
       "epg": {
         "declared_ids": 10,
@@ -7852,22 +7630,15 @@
         "guide_programmes": 66,
         "problem": ""
       },
-      "issues": [
-        "1 duplicate URL(s) inside the playlist"
-      ],
+      "issues": [],
       "warnings": []
     },
     {
       "file": "playlists/countries/Mozambique.m3u",
-      "entries": 10,
+      "entries": 5,
       "sanctioned_notice": 0,
-      "unique_urls": 6,
-      "duplicate_urls": [
-        "https://stream-hls.castr-cdn.com/696393a1681ed8469d37aba8/live_9fb9b070eeea11f088034b4b9dd1fd84/index.m3u8",
-        "https://stream.tvm.co.mz/hls/tvmi/playlist.m3u8",
-        "https://w2.manasat.com/tvmana-mz/smil:tvmana-mz.smil/manifest.mpd",
-        "https://w2.manasat.com/tvmana-mz/smil:tvmana-mz.smil/playlist.m3u8"
-      ],
+      "unique_urls": 5,
+      "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Mozambique.xml"
       ],
@@ -7877,55 +7648,38 @@
       ],
       "missing_tvg_id": 0,
       "missing_tvg_id_sample": [],
-      "duplicate_tvg_ids": {
-        "TVManaMocambique.mz": [
-          "TV Man\u00e1 Mo\u00e7ambique"
-        ],
-        "TVManaMocambique.mz@SD": [
-          "TV Mana Mocambique (1080p)"
-        ],
-        "TVMInternacional.mz": [
-          "TVM Internacional"
-        ],
-        "TelevisaoAcademica.mz@SD": [
-          "Televisao Academica (576i)"
-        ]
-      },
+      "duplicate_tvg_ids": {},
       "groups": {
-        "Religious": 6,
         "International": 2,
-        "Africa": 1,
-        "Education": 1
+        "Religious": 2,
+        "Africa": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Religious": 6,
         "International": 2,
-        "Africa": 1,
-        "Education": 1
+        "Religious": 2,
+        "Africa": 1
       },
-      "out_of_order": 6,
+      "out_of_order": 0,
       "dead_links": [],
       "epg": {
         "declared_ids": 6,
-        "playlist_ids": 6,
-        "matched_ids": 6,
+        "playlist_ids": 5,
+        "matched_ids": 5,
         "coverage": 1.0,
         "ids_with_programmes": 1,
-        "programme_coverage": 0.1667,
+        "programme_coverage": 0.2,
         "guide_programmes": 50,
         "problem": ""
       },
-      "issues": [
-        "4 duplicate URL(s) inside the playlist"
-      ],
+      "issues": [],
       "warnings": []
     },
     {
       "file": "playlists/countries/Myanmar.m3u",
-      "entries": 11,
+      "entries": 12,
       "sanctioned_notice": 0,
-      "unique_urls": 11,
+      "unique_urls": 12,
       "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Myanmar.xml"
@@ -7938,20 +7692,32 @@
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {},
       "groups": {
-        "Entertainment": 8,
-        "International": 3
+        "Entertainment": 3,
+        "International": 3,
+        "Sports": 1,
+        "Lifestyle": 1,
+        "Culture": 1,
+        "Legislative": 1,
+        "Movies": 1,
+        "News": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Entertainment": 8,
-        "International": 3
+        "Sports": 1,
+        "Lifestyle": 1,
+        "Entertainment": 3,
+        "International": 3,
+        "Culture": 1,
+        "Legislative": 1,
+        "Movies": 1,
+        "News": 1
       },
       "out_of_order": 0,
       "dead_links": [],
       "epg": {
         "declared_ids": 12,
-        "playlist_ids": 11,
-        "matched_ids": 11,
+        "playlist_ids": 12,
+        "matched_ids": 12,
         "coverage": 1.0,
         "ids_with_programmes": 0,
         "programme_coverage": 0.0,
@@ -8005,14 +7771,10 @@
     },
     {
       "file": "playlists/countries/Nepal.m3u",
-      "entries": 8,
+      "entries": 5,
       "sanctioned_notice": 0,
       "unique_urls": 5,
-      "duplicate_urls": [
-        "http://150.107.205.212:1935/live/mithila/playlist.m3u8?DVR=",
-        "http://live.divyadarshantv.com/hls/stream.m3u8",
-        "https://live.divyadarshantv.com/hls/0/stream.m3u8"
-      ],
+      "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Nepal.xml"
       ],
@@ -8022,29 +7784,19 @@
       ],
       "missing_tvg_id": 0,
       "missing_tvg_id_sample": [],
-      "duplicate_tvg_ids": {
-        "DivyaDarshanTV.np@SD": [
-          "Divya Darshan TV (720p)"
-        ],
-        "DivyaDarshanTV.np@HD": [
-          "Divya Darshan TV HD (1080p)"
-        ],
-        "MithilaNepalTV.np@SD": [
-          "Mithila Nepal TV (1080p)"
-        ]
-      },
+      "duplicate_tvg_ids": {},
       "groups": {
-        "Religious": 5,
         "Entertainment": 2,
+        "Religious": 2,
         "Other": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Religious": 5,
         "Entertainment": 2,
+        "Religious": 2,
         "Other": 1
       },
-      "out_of_order": 6,
+      "out_of_order": 0,
       "dead_links": [],
       "epg": {
         "declared_ids": 5,
@@ -8056,9 +7808,7 @@
         "guide_programmes": 0,
         "problem": ""
       },
-      "issues": [
-        "3 duplicate URL(s) inside the playlist"
-      ],
+      "issues": [],
       "warnings": [
         "the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared"
       ]
@@ -8190,10 +7940,8 @@
       "file": "playlists/countries/New_Zealand.m3u",
       "entries": 11,
       "sanctioned_notice": 0,
-      "unique_urls": 10,
-      "duplicate_urls": [
-        "https://uni01rtmp.tulix.tv/firstlight/firstlight.smil/playlist.m3u8"
-      ],
+      "unique_urls": 11,
+      "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/New_Zealand.xml"
       ],
@@ -8208,7 +7956,6 @@
           "Juice TV (Backup 1)"
         ],
         "Firstlight.nz@SD": [
-          "Firstlight (576p)",
           "Firstlight (Backup 1)"
         ],
         "mjh-wairarapa-tv": [
@@ -8216,8 +7963,10 @@
         ]
       },
       "groups": {
-        "International": 5,
+        "International": 3,
         "Nz Backups": 2,
+        "Sports": 1,
+        "Lifestyle": 1,
         "Music": 1,
         "Music Backups": 1,
         "Religious": 1,
@@ -8225,7 +7974,9 @@
       },
       "non_canonical_groups": {},
       "categories": {
-        "International": 5,
+        "Sports": 1,
+        "Lifestyle": 1,
+        "International": 3,
         "Music": 2,
         "Religious": 2,
         "Nz": 2
@@ -8234,27 +7985,23 @@
       "dead_links": [],
       "epg": {
         "declared_ids": 8,
-        "playlist_ids": 7,
-        "matched_ids": 7,
+        "playlist_ids": 8,
+        "matched_ids": 8,
         "coverage": 1.0,
-        "ids_with_programmes": 5,
-        "programme_coverage": 0.7143,
+        "ids_with_programmes": 6,
+        "programme_coverage": 0.75,
         "guide_programmes": 403,
         "problem": ""
       },
-      "issues": [
-        "1 duplicate URL(s) inside the playlist"
-      ],
+      "issues": [],
       "warnings": []
     },
     {
       "file": "playlists/countries/Nicaragua.m3u",
-      "entries": 4,
+      "entries": 5,
       "sanctioned_notice": 0,
-      "unique_urls": 3,
-      "duplicate_urls": [
-        "https://ddycmnicl95kp.cloudfront.net/live/ja5k3h31wv9r/master.m3u8"
-      ],
+      "unique_urls": 5,
+      "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Nicaragua.xml"
       ],
@@ -8264,35 +8011,33 @@
       ],
       "missing_tvg_id": 0,
       "missing_tvg_id_sample": [],
-      "duplicate_tvg_ids": {
-        "Canal10.ni@SD": [
-          "Canal 10 (Nicaragua) (480p)"
-        ]
-      },
+      "duplicate_tvg_ids": {},
       "groups": {
-        "Religious": 3,
-        "North America": 1
+        "International": 2,
+        "Music": 1,
+        "North America": 1,
+        "Religious": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Religious": 3,
-        "North America": 1
+        "International": 2,
+        "Music": 1,
+        "North America": 1,
+        "Religious": 1
       },
-      "out_of_order": 2,
+      "out_of_order": 0,
       "dead_links": [],
       "epg": {
         "declared_ids": 5,
-        "playlist_ids": 3,
-        "matched_ids": 3,
+        "playlist_ids": 5,
+        "matched_ids": 5,
         "coverage": 1.0,
         "ids_with_programmes": 0,
         "programme_coverage": 0.0,
         "guide_programmes": 0,
         "problem": ""
       },
-      "issues": [
-        "1 duplicate URL(s) inside the playlist"
-      ],
+      "issues": [],
       "warnings": [
         "the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared"
       ]
@@ -8394,9 +8139,9 @@
     },
     {
       "file": "playlists/countries/North_Korea.m3u",
-      "entries": 3,
+      "entries": 4,
       "sanctioned_notice": 0,
-      "unique_urls": 3,
+      "unique_urls": 4,
       "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/North_Korea.xml"
@@ -8410,10 +8155,12 @@
       "duplicate_tvg_ids": {},
       "groups": {
         "Asia": 2,
+        "Sports": 1,
         "Education": 1
       },
       "non_canonical_groups": {},
       "categories": {
+        "Sports": 1,
         "Asia": 2,
         "Education": 1
       },
@@ -8421,8 +8168,8 @@
       "dead_links": [],
       "epg": {
         "declared_ids": 4,
-        "playlist_ids": 3,
-        "matched_ids": 3,
+        "playlist_ids": 4,
+        "matched_ids": 4,
         "coverage": 1.0,
         "ids_with_programmes": 0,
         "programme_coverage": 0.0,
@@ -8478,9 +8225,9 @@
     },
     {
       "file": "playlists/countries/Norway.m3u",
-      "entries": 12,
+      "entries": 13,
       "sanctioned_notice": 0,
-      "unique_urls": 12,
+      "unique_urls": 13,
       "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Norway.xml"
@@ -8493,6 +8240,7 @@
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {
         "AutoMotorogSportTV.no@SD": [
+          "Auto Motor Sport (Backup 1)",
           "Auto Motor Sport (Backup 2)"
         ],
         "CanalMotor.no@SD": [
@@ -8507,13 +8255,14 @@
         "Sports Backups": 2,
         "Lifestyle": 2,
         "Europe": 2,
+        "Sports": 1,
         "Lifestyle Backups": 1,
         "International Backups": 1,
         "Documentary": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Sports": 2,
+        "Sports": 3,
         "Lifestyle": 3,
         "International": 4,
         "Europe": 2,
@@ -8538,10 +8287,8 @@
       "file": "playlists/countries/Oman.m3u",
       "entries": 7,
       "sanctioned_notice": 0,
-      "unique_urls": 6,
-      "duplicate_urls": [
-        "https://jmc-live.ercdn.net/alistiqama/alistiqama.m3u8"
-      ],
+      "unique_urls": 7,
+      "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Oman.xml"
       ],
@@ -8551,20 +8298,18 @@
       ],
       "missing_tvg_id": 0,
       "missing_tvg_id_sample": [],
-      "duplicate_tvg_ids": {
-        "AlistiqamaTV.om@SD": [
-          "Alistiqama TV (576p)"
-        ]
-      },
+      "duplicate_tvg_ids": {},
       "groups": {
-        "Romance": 4,
+        "Romance": 3,
+        "Sports": 1,
         "Culture": 1,
         "International": 1,
         "Religious": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Romance": 4,
+        "Sports": 1,
+        "Romance": 3,
         "Culture": 1,
         "International": 1,
         "Religious": 1
@@ -8573,17 +8318,15 @@
       "dead_links": [],
       "epg": {
         "declared_ids": 7,
-        "playlist_ids": 6,
-        "matched_ids": 6,
+        "playlist_ids": 7,
+        "matched_ids": 7,
         "coverage": 1.0,
         "ids_with_programmes": 0,
         "programme_coverage": 0.0,
         "guide_programmes": 0,
         "problem": ""
       },
-      "issues": [
-        "1 duplicate URL(s) inside the playlist"
-      ],
+      "issues": [],
       "warnings": [
         "the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared"
       ]
@@ -8754,12 +8497,10 @@
     },
     {
       "file": "playlists/countries/Panama.m3u",
-      "entries": 18,
+      "entries": 17,
       "sanctioned_notice": 0,
       "unique_urls": 17,
-      "duplicate_urls": [
-        "https://sistemastr.tropicalmoonmedia.com/live/7FFCFEC3978B68D1A2ED0A38DE96AF76/12.m3u8"
-      ],
+      "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Panama.xml"
       ],
@@ -8769,21 +8510,19 @@
       ],
       "missing_tvg_id": 0,
       "missing_tvg_id_sample": [],
-      "duplicate_tvg_ids": {
-        "CorazonTV.pa@SD": [
-          "Corazon TV"
-        ]
-      },
+      "duplicate_tvg_ids": {},
       "groups": {
-        "Music": 11,
+        "Music": 9,
         "Religious": 3,
         "North America": 2,
+        "Cartoons": 1,
         "Entertainment": 1,
         "International": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Music": 11,
+        "Cartoons": 1,
+        "Music": 9,
         "Religious": 3,
         "North America": 2,
         "Entertainment": 1,
@@ -8801,9 +8540,7 @@
         "guide_programmes": 0,
         "problem": ""
       },
-      "issues": [
-        "1 duplicate URL(s) inside the playlist"
-      ],
+      "issues": [],
       "warnings": [
         "the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared"
       ]
@@ -8850,9 +8587,9 @@
     },
     {
       "file": "playlists/countries/Paraguay.m3u",
-      "entries": 31,
+      "entries": 33,
       "sanctioned_notice": 0,
-      "unique_urls": 31,
+      "unique_urls": 33,
       "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Paraguay.xml"
@@ -8874,6 +8611,8 @@
         "News": 5,
         "International": 4,
         "Business": 2,
+        "Sports": 1,
+        "Lifestyle": 1,
         "Documentary": 1,
         "Entertainment": 1,
         "Legislative": 1,
@@ -8881,6 +8620,8 @@
       },
       "non_canonical_groups": {},
       "categories": {
+        "Sports": 1,
+        "Lifestyle": 1,
         "South America": 9,
         "Music": 7,
         "News": 5,
@@ -8895,11 +8636,11 @@
       "dead_links": [],
       "epg": {
         "declared_ids": 32,
-        "playlist_ids": 30,
-        "matched_ids": 30,
+        "playlist_ids": 32,
+        "matched_ids": 32,
         "coverage": 1.0,
         "ids_with_programmes": 4,
-        "programme_coverage": 0.1333,
+        "programme_coverage": 0.125,
         "guide_programmes": 161,
         "problem": ""
       },
@@ -9035,13 +8776,10 @@
     },
     {
       "file": "playlists/countries/Philippines.m3u",
-      "entries": 13,
+      "entries": 12,
       "sanctioned_notice": 0,
-      "unique_urls": 11,
-      "duplicate_urls": [
-        "https://cdn.vegasplus.us/vegas/lac/playlist.m3u8",
-        "https://stream-243529.castr.net/6842a712b68c56f675d988f1/live_b60a96e056fc11f084c05f5d0649296b/rewind-1800.m3u8"
-      ],
+      "unique_urls": 12,
+      "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Philippines.xml"
       ],
@@ -9051,26 +8789,21 @@
       ],
       "missing_tvg_id": 0,
       "missing_tvg_id_sample": [],
-      "duplicate_tvg_ids": {
-        "LivingAsiaChannel.ph@HD": [
-          "Living Asia Channel (1080p)"
-        ],
-        "INCRadio.ph@SD": [
-          "INC Radio (1080p)"
-        ]
-      },
+      "duplicate_tvg_ids": {},
       "groups": {
-        "Sports": 6,
+        "Sports": 3,
         "Religious": 3,
+        "International": 2,
         "News": 2,
         "Lifestyle": 1,
         "Music": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Sports": 6,
+        "Sports": 3,
         "Lifestyle": 1,
         "Religious": 3,
+        "International": 2,
         "News": 2,
         "Music": 1
       },
@@ -9078,18 +8811,18 @@
       "dead_links": [],
       "epg": {
         "declared_ids": 11,
-        "playlist_ids": 11,
+        "playlist_ids": 12,
         "matched_ids": 11,
-        "coverage": 1.0,
+        "coverage": 0.9167,
         "ids_with_programmes": 5,
-        "programme_coverage": 0.4545,
+        "programme_coverage": 0.4167,
         "guide_programmes": 142,
         "problem": ""
       },
-      "issues": [
-        "2 duplicate URL(s) inside the playlist"
-      ],
-      "warnings": []
+      "issues": [],
+      "warnings": [
+        "the advertised guide declares 11 of 12 playlist ids; the next EPG build adds the rest"
+      ]
     },
     {
       "file": "playlists/countries/Poland.m3u",
@@ -9310,10 +9043,8 @@
       "file": "playlists/countries/Puerto_Rico.m3u",
       "entries": 29,
       "sanctioned_notice": 0,
-      "unique_urls": 28,
-      "duplicate_urls": [
-        "https://59825a54e4454.streamlock.net:8443/papo351/papo351/playlist.m3u8"
-      ],
+      "unique_urls": 29,
+      "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Puerto_Rico.xml"
       ],
@@ -9329,16 +9060,14 @@
         ],
         "WKAQTV22.pr@HD": [
           "WKAQ-TV 2.2 (Backup 1)"
-        ],
-        "BuenaTV.pr@SD": [
-          "Buena TV (1080p)"
         ]
       },
       "groups": {
-        "Religious": 9,
+        "Religious": 8,
         "North America": 7,
         "International": 5,
         "Music": 4,
+        "NBC": 1,
         "North America Backups": 1,
         "International Backups": 1,
         "Business": 1,
@@ -9346,7 +9075,8 @@
       },
       "non_canonical_groups": {},
       "categories": {
-        "Religious": 9,
+        "NBC": 1,
+        "Religious": 8,
         "North America": 8,
         "International": 6,
         "Music": 4,
@@ -9357,17 +9087,15 @@
       "dead_links": [],
       "epg": {
         "declared_ids": 27,
-        "playlist_ids": 26,
-        "matched_ids": 26,
+        "playlist_ids": 27,
+        "matched_ids": 27,
         "coverage": 1.0,
         "ids_with_programmes": 1,
-        "programme_coverage": 0.0385,
+        "programme_coverage": 0.037,
         "guide_programmes": 38,
         "problem": ""
       },
-      "issues": [
-        "1 duplicate URL(s) inside the playlist"
-      ],
+      "issues": [],
       "warnings": []
     },
     {
@@ -9490,9 +9218,9 @@
     },
     {
       "file": "playlists/countries/Republic_of_the_Congo.m3u",
-      "entries": 2,
+      "entries": 1,
       "sanctioned_notice": 0,
-      "unique_urls": 2,
+      "unique_urls": 1,
       "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Republic_of_the_Congo.xml"
@@ -9505,20 +9233,18 @@
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {},
       "groups": {
-        "Africa": 1,
-        "Religious": 1
+        "Africa": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Africa": 1,
-        "Religious": 1
+        "Africa": 1
       },
       "out_of_order": 0,
       "dead_links": [],
       "epg": {
         "declared_ids": 2,
-        "playlist_ids": 2,
-        "matched_ids": 2,
+        "playlist_ids": 1,
+        "matched_ids": 1,
         "coverage": 1.0,
         "ids_with_programmes": 0,
         "programme_coverage": 0.0,
@@ -9532,9 +9258,9 @@
     },
     {
       "file": "playlists/countries/Romania.m3u",
-      "entries": 206,
+      "entries": 203,
       "sanctioned_notice": 0,
-      "unique_urls": 206,
+      "unique_urls": 203,
       "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Romania.xml"
@@ -9552,6 +9278,15 @@
         "DigiSport2.ro@SD": [
           "Digi Sport 2 (Backup 1)"
         ],
+        "ColumnaTV.ro@SD": [
+          "Columna TV (Backup 1)"
+        ],
+        "EMITV.ro@SD": [
+          "EMI TV (Backup 1)"
+        ],
+        "RapsodiaTV.ro@SD": [
+          "Rapsodia TV (Backup 1)"
+        ],
         "ComedyPlay.ro@SD": [
           "Comedy Play (Backup 1)"
         ],
@@ -9564,9 +9299,9 @@
       },
       "groups": {
         "International": 38,
-        "Europe": 34,
         "Music": 32,
-        "Sports": 18,
+        "Europe": 29,
+        "Sports": 17,
         "News": 15,
         "Lifestyle": 14,
         "Movies": 14,
@@ -9579,19 +9314,19 @@
         "Cartoons": 2,
         "A&E Networks": 2,
         "Culture": 2,
-        "Entertainment Backups": 1,
-        "Religious Backups": 1,
-        "Business": 1,
-        "Education": 1
+        "International Backups": 1,
+        "Music Backups": 1,
+        "Europe Backups": 1,
+        "Entertainment Backups": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Sports": 20,
+        "Sports": 19,
         "Lifestyle": 14,
         "Cartoons": 2,
-        "International": 38,
-        "Europe": 34,
-        "Music": 32,
+        "International": 39,
+        "Music": 33,
+        "Europe": 30,
         "News": 15,
         "Movies": 14,
         "Entertainment": 9,
@@ -9609,11 +9344,11 @@
       "dead_links": [],
       "epg": {
         "declared_ids": 201,
-        "playlist_ids": 201,
-        "matched_ids": 201,
+        "playlist_ids": 195,
+        "matched_ids": 195,
         "coverage": 1.0,
         "ids_with_programmes": 101,
-        "programme_coverage": 0.5025,
+        "programme_coverage": 0.5179,
         "guide_programmes": 5557,
         "problem": ""
       },
@@ -9622,9 +9357,9 @@
     },
     {
       "file": "playlists/countries/Russia.m3u",
-      "entries": 373,
+      "entries": 372,
       "sanctioned_notice": 0,
-      "unique_urls": 373,
+      "unique_urls": 372,
       "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Russia.xml"
@@ -9704,7 +9439,7 @@
         "Movies": 44,
         "News": 23,
         "Lifestyle": 20,
-        "Music": 20,
+        "Music": 19,
         "Entertainment": 13,
         "Series": 12,
         "Sports": 10,
@@ -9729,7 +9464,7 @@
         "International": 90,
         "Movies": 45,
         "News": 28,
-        "Music": 20,
+        "Music": 19,
         "Entertainment": 13,
         "Series": 12,
         "Documentary": 9,
@@ -9748,11 +9483,11 @@
       "dead_links": [],
       "epg": {
         "declared_ids": 335,
-        "playlist_ids": 335,
-        "matched_ids": 335,
+        "playlist_ids": 334,
+        "matched_ids": 334,
         "coverage": 1.0,
-        "ids_with_programmes": 37,
-        "programme_coverage": 0.1104,
+        "ids_with_programmes": 36,
+        "programme_coverage": 0.1078,
         "guide_programmes": 2173,
         "problem": ""
       },
@@ -9783,8 +9518,9 @@
         ]
       },
       "groups": {
-        "International": 4,
+        "International": 3,
         "Music": 2,
+        "Sports": 1,
         "International Backups": 1,
         "Africa": 1,
         "Entertainment": 1,
@@ -9792,7 +9528,8 @@
       },
       "non_canonical_groups": {},
       "categories": {
-        "International": 5,
+        "Sports": 1,
+        "International": 4,
         "Music": 2,
         "Africa": 1,
         "Entertainment": 2
@@ -9896,9 +9633,9 @@
     },
     {
       "file": "playlists/countries/San_Marino.m3u",
-      "entries": 1,
+      "entries": 2,
       "sanctioned_notice": 0,
-      "unique_urls": 1,
+      "unique_urls": 2,
       "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/San_Marino.xml"
@@ -9911,18 +9648,20 @@
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {},
       "groups": {
+        "Sports": 1,
         "International": 1
       },
       "non_canonical_groups": {},
       "categories": {
+        "Sports": 1,
         "International": 1
       },
       "out_of_order": 0,
       "dead_links": [],
       "epg": {
         "declared_ids": 2,
-        "playlist_ids": 1,
-        "matched_ids": 1,
+        "playlist_ids": 2,
+        "matched_ids": 2,
         "coverage": 1.0,
         "ids_with_programmes": 0,
         "programme_coverage": 0.0,
@@ -10051,15 +9790,10 @@
     },
     {
       "file": "playlists/countries/Senegal.m3u",
-      "entries": 10,
+      "entries": 6,
       "sanctioned_notice": 0,
       "unique_urls": 6,
-      "duplicate_urls": [
-        "https://stream.sen-gt.com/A2iMusic/myStream/playlist.m3u8",
-        "https://stream.sen-gt.com/A2iReligion/myStream/playlist.m3u8",
-        "https://tv.sunnahmediagroupe.com/index.m3u8",
-        "https://vdo3.pro-fhi.net:3218/stream/play.m3u8"
-      ],
+      "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Senegal.xml"
       ],
@@ -10069,34 +9803,21 @@
       ],
       "missing_tvg_id": 0,
       "missing_tvg_id_sample": [],
-      "duplicate_tvg_ids": {
-        "A2iReligion.sn@SD": [
-          "A2i Religion (720p) [Not 24/7]"
-        ],
-        "AhlouSunnahTV.sn@SD": [
-          "Ahlou Sunnah TV"
-        ],
-        "Diaspora24.sn@SD": [
-          "Diaspora 24 [Geo-blocked]"
-        ],
-        "A2iMusic.sn@SD": [
-          "A2i Music (720p) [Not 24/7]"
-        ]
-      },
+      "duplicate_tvg_ids": {},
       "groups": {
-        "Religious": 6,
         "International": 2,
+        "Religious": 2,
         "Africa": 1,
         "Music": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Religious": 6,
         "International": 2,
+        "Religious": 2,
         "Africa": 1,
         "Music": 1
       },
-      "out_of_order": 6,
+      "out_of_order": 0,
       "dead_links": [],
       "epg": {
         "declared_ids": 6,
@@ -10108,9 +9829,7 @@
         "guide_programmes": 0,
         "problem": ""
       },
-      "issues": [
-        "4 duplicate URL(s) inside the playlist"
-      ],
+      "issues": [],
       "warnings": [
         "the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared"
       ]
@@ -10119,10 +9838,8 @@
       "file": "playlists/countries/Serbia.m3u",
       "entries": 30,
       "sanctioned_notice": 0,
-      "unique_urls": 29,
-      "duplicate_urls": [
-        "https://edge-rs-06.maksnet.tv/blictv-secure/smil:blictv-secure.smil/playlist.m3u8"
-      ],
+      "unique_urls": 30,
+      "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Serbia.xml"
       ],
@@ -10133,17 +9850,16 @@
       "missing_tvg_id": 0,
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {
-        "BlicTV.rs": [
-          "Blic TV"
-        ],
         "IDJTV.rs@SD": [
           "IDJTV (Backup 1)"
         ]
       },
       "groups": {
-        "International": 12,
+        "International": 10,
         "Europe": 7,
         "Music": 7,
+        "Sports": 1,
+        "Lifestyle": 1,
         "Music Backups": 1,
         "News": 1,
         "Religious": 1,
@@ -10151,28 +9867,28 @@
       },
       "non_canonical_groups": {},
       "categories": {
-        "International": 12,
+        "Sports": 1,
+        "Lifestyle": 1,
+        "International": 10,
         "Europe": 7,
         "Music": 8,
         "News": 1,
         "Religious": 1,
         "Series": 1
       },
-      "out_of_order": 2,
+      "out_of_order": 0,
       "dead_links": [],
       "epg": {
         "declared_ids": 29,
-        "playlist_ids": 28,
-        "matched_ids": 28,
+        "playlist_ids": 29,
+        "matched_ids": 29,
         "coverage": 1.0,
-        "ids_with_programmes": 12,
-        "programme_coverage": 0.4286,
+        "ids_with_programmes": 13,
+        "programme_coverage": 0.4483,
         "guide_programmes": 928,
         "problem": ""
       },
-      "issues": [
-        "1 duplicate URL(s) inside the playlist"
-      ],
+      "issues": [],
       "warnings": []
     },
     {
@@ -10217,9 +9933,9 @@
     },
     {
       "file": "playlists/countries/Singapore.m3u",
-      "entries": 31,
+      "entries": 33,
       "sanctioned_notice": 0,
-      "unique_urls": 31,
+      "unique_urls": 33,
       "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Singapore.xml"
@@ -10252,12 +9968,16 @@
         "International Backups": 2,
         "Documentary": 2,
         "News": 2,
+        "Lifestyle": 1,
+        "NBC": 1,
         "Entertainment Backups": 1,
         "News Backups": 1,
         "A&E Networks": 1
       },
       "non_canonical_groups": {},
       "categories": {
+        "Lifestyle": 1,
+        "NBC": 1,
         "Cartoons": 5,
         "Movies": 6,
         "International": 7,
@@ -10271,11 +9991,11 @@
       "dead_links": [],
       "epg": {
         "declared_ids": 28,
-        "playlist_ids": 26,
-        "matched_ids": 26,
+        "playlist_ids": 28,
+        "matched_ids": 28,
         "coverage": 1.0,
-        "ids_with_programmes": 9,
-        "programme_coverage": 0.3462,
+        "ids_with_programmes": 10,
+        "programme_coverage": 0.3571,
         "guide_programmes": 747,
         "problem": ""
       },
@@ -10284,12 +10004,10 @@
     },
     {
       "file": "playlists/countries/Sint_Maarten.m3u",
-      "entries": 4,
+      "entries": 5,
       "sanctioned_notice": 0,
-      "unique_urls": 3,
-      "duplicate_urls": [
-        "https://live2.tensila.com/pearl-v-1.pearlfm/hls/live/mystream.m3u8"
-      ],
+      "unique_urls": 5,
+      "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Sint_Maarten.xml"
       ],
@@ -10299,44 +10017,44 @@
       ],
       "missing_tvg_id": 0,
       "missing_tvg_id_sample": [],
-      "duplicate_tvg_ids": {
-        "981PearlFM.sx@SD": [
-          "98.1 Pearl FM (720p)"
-        ]
-      },
+      "duplicate_tvg_ids": {},
       "groups": {
-        "Religious": 3,
-        "Music": 1
+        "Entertainment": 1,
+        "Kids": 1,
+        "Movies": 1,
+        "Music": 1,
+        "Religious": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Religious": 3,
-        "Music": 1
+        "Entertainment": 1,
+        "Kids": 1,
+        "Movies": 1,
+        "Music": 1,
+        "Religious": 1
       },
-      "out_of_order": 2,
+      "out_of_order": 0,
       "dead_links": [],
       "epg": {
         "declared_ids": 5,
-        "playlist_ids": 3,
-        "matched_ids": 3,
+        "playlist_ids": 5,
+        "matched_ids": 5,
         "coverage": 1.0,
         "ids_with_programmes": 0,
         "programme_coverage": 0.0,
         "guide_programmes": 0,
         "problem": ""
       },
-      "issues": [
-        "1 duplicate URL(s) inside the playlist"
-      ],
+      "issues": [],
       "warnings": [
         "the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared"
       ]
     },
     {
       "file": "playlists/countries/Slovakia.m3u",
-      "entries": 58,
+      "entries": 56,
       "sanctioned_notice": 0,
-      "unique_urls": 58,
+      "unique_urls": 56,
       "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Slovakia.xml"
@@ -10367,7 +10085,7 @@
       },
       "groups": {
         "Europe": 22,
-        "International": 16,
+        "International": 14,
         "News Backups": 4,
         "Sports": 3,
         "Kids": 3,
@@ -10384,7 +10102,7 @@
       "categories": {
         "Sports": 3,
         "Europe": 23,
-        "International": 16,
+        "International": 14,
         "Kids": 5,
         "News": 6,
         "Comedy": 1,
@@ -10394,29 +10112,19 @@
         "Religious": 1
       },
       "out_of_order": 0,
-      "dead_links": [
-        {
-          "name": "NR SR",
-          "url": "https://sktv.mxnticek.eu/new/stream.php?ch=NR%20SR",
-          "reason": "deep check: offline (html page, not a stream)"
-        }
-      ],
+      "dead_links": [],
       "epg": {
         "declared_ids": 48,
-        "playlist_ids": 50,
-        "matched_ids": 48,
-        "coverage": 0.96,
+        "playlist_ids": 48,
+        "matched_ids": 47,
+        "coverage": 0.9792,
         "ids_with_programmes": 5,
-        "programme_coverage": 0.1,
+        "programme_coverage": 0.1042,
         "guide_programmes": 577,
         "problem": ""
       },
-      "issues": [
-        "1 published link(s) confirmed dead by the last deep check"
-      ],
-      "warnings": [
-        "the advertised guide declares 48 of 50 playlist ids; the next EPG build adds the rest"
-      ]
+      "issues": [],
+      "warnings": []
     },
     {
       "file": "playlists/countries/Slovenia.m3u",
@@ -10502,9 +10210,9 @@
     },
     {
       "file": "playlists/countries/South_Africa.m3u",
-      "entries": 16,
+      "entries": 18,
       "sanctioned_notice": 0,
-      "unique_urls": 16,
+      "unique_urls": 18,
       "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/South_Africa.xml"
@@ -10517,6 +10225,7 @@
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {
         "WildEarth.za@SD": [
+          "WildEarth (Backup 3)",
           "WildEarth (Backup 4)"
         ]
       },
@@ -10526,11 +10235,14 @@
         "News": 3,
         "Lifestyle Backups": 2,
         "International": 2,
+        "Sports": 1,
+        "Lifestyle": 1,
         "Africa": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Lifestyle": 2,
+        "Sports": 1,
+        "Lifestyle": 3,
         "Entertainment": 4,
         "Religious": 4,
         "News": 3,
@@ -10541,11 +10253,11 @@
       "dead_links": [],
       "epg": {
         "declared_ids": 16,
-        "playlist_ids": 15,
-        "matched_ids": 15,
+        "playlist_ids": 16,
+        "matched_ids": 16,
         "coverage": 1.0,
-        "ids_with_programmes": 7,
-        "programme_coverage": 0.4667,
+        "ids_with_programmes": 8,
+        "programme_coverage": 0.5,
         "guide_programmes": 351,
         "problem": ""
       },
@@ -10855,9 +10567,9 @@
     },
     {
       "file": "playlists/countries/Sri_Lanka.m3u",
-      "entries": 7,
+      "entries": 8,
       "sanctioned_notice": 0,
-      "unique_urls": 7,
+      "unique_urls": 8,
       "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Sri_Lanka.xml"
@@ -10868,16 +10580,21 @@
       ],
       "missing_tvg_id": 0,
       "missing_tvg_id_sample": [],
-      "duplicate_tvg_ids": {},
+      "duplicate_tvg_ids": {
+        "TalentTV.lk@HD": [
+          "Talent TV (Backup 1)"
+        ]
+      },
       "groups": {
         "International": 4,
+        "Sports": 1,
         "Sports Backups": 1,
         "Entertainment": 1,
         "Religious": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Sports": 1,
+        "Sports": 2,
         "International": 4,
         "Entertainment": 1,
         "Religious": 1
@@ -10946,12 +10663,10 @@
     },
     {
       "file": "playlists/countries/Suriname.m3u",
-      "entries": 3,
+      "entries": 2,
       "sanctioned_notice": 0,
       "unique_urls": 2,
-      "duplicate_urls": [
-        "https://media.streambrothers.com:1936/8400/8400/playlist.m3u8"
-      ],
+      "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Suriname.xml"
       ],
@@ -10961,18 +10676,14 @@
       ],
       "missing_tvg_id": 0,
       "missing_tvg_id_sample": [],
-      "duplicate_tvg_ids": {
-        "ShalomTV.sr@SD": [
-          "Shalom TV (360p)"
-        ]
-      },
+      "duplicate_tvg_ids": {},
       "groups": {
-        "Culture": 2,
+        "Culture": 1,
         "Religious": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Culture": 2,
+        "Culture": 1,
         "Religious": 1
       },
       "out_of_order": 0,
@@ -10987,9 +10698,7 @@
         "guide_programmes": 0,
         "problem": ""
       },
-      "issues": [
-        "1 duplicate URL(s) inside the playlist"
-      ],
+      "issues": [],
       "warnings": [
         "the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared"
       ]
@@ -11161,10 +10870,8 @@
       "file": "playlists/countries/Syria.m3u",
       "entries": 12,
       "sanctioned_notice": 0,
-      "unique_urls": 11,
-      "duplicate_urls": [
-        "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-souriya-tv/e3150760fa5fd62776225433b8c3d406/index.m3u8"
-      ],
+      "unique_urls": 12,
+      "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Syria.xml"
       ],
@@ -11177,20 +10884,19 @@
       "duplicate_tvg_ids": {
         "SyriaTV.sy@SD": [
           "Syria TV (Backup 1)"
-        ],
-        "AlSouriyaTV.sy@HD": [
-          "Al-Souriya TV (1080p)"
         ]
       },
       "groups": {
-        "News": 7,
+        "News": 6,
         "Asia": 3,
+        "Sports": 1,
         "News Backups": 1,
         "Family": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "News": 8,
+        "Sports": 1,
+        "News": 7,
         "Asia": 3,
         "Family": 1
       },
@@ -11198,17 +10904,15 @@
       "dead_links": [],
       "epg": {
         "declared_ids": 11,
-        "playlist_ids": 10,
-        "matched_ids": 10,
+        "playlist_ids": 11,
+        "matched_ids": 11,
         "coverage": 1.0,
         "ids_with_programmes": 1,
-        "programme_coverage": 0.1,
+        "programme_coverage": 0.0909,
         "guide_programmes": 13,
         "problem": ""
       },
-      "issues": [
-        "1 duplicate URL(s) inside the playlist"
-      ],
+      "issues": [],
       "warnings": []
     },
     {
@@ -11259,9 +10963,9 @@
     },
     {
       "file": "playlists/countries/Tajikistan.m3u",
-      "entries": 2,
+      "entries": 3,
       "sanctioned_notice": 0,
-      "unique_urls": 2,
+      "unique_urls": 3,
       "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Tajikistan.xml"
@@ -11274,18 +10978,20 @@
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {},
       "groups": {
-        "Asia": 2
+        "Asia": 2,
+        "Sports": 1
       },
       "non_canonical_groups": {},
       "categories": {
+        "Sports": 1,
         "Asia": 2
       },
       "out_of_order": 0,
       "dead_links": [],
       "epg": {
         "declared_ids": 3,
-        "playlist_ids": 2,
-        "matched_ids": 2,
+        "playlist_ids": 3,
+        "matched_ids": 3,
         "coverage": 1.0,
         "ids_with_programmes": 0,
         "programme_coverage": 0.0,
@@ -11339,9 +11045,9 @@
     },
     {
       "file": "playlists/countries/Thailand.m3u",
-      "entries": 80,
+      "entries": 82,
       "sanctioned_notice": 0,
-      "unique_urls": 80,
+      "unique_urls": 82,
       "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Thailand.xml"
@@ -11354,6 +11060,7 @@
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {
         "ThaiPBS.th@SD": [
+          "Thai PBS (Backup 1)",
           "Thai PBS (Backup 2)"
         ],
         "MCOTHD.th@SD": [
@@ -11402,13 +11109,16 @@
         "Online TV": 3,
         "PBS Backups": 2,
         "Religious": 2,
+        "Sports": 1,
+        "PBS": 1,
         "International Backups": 1,
         "Entertainment Backups": 1,
         "Legislative": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "PBS": 2,
+        "Sports": 1,
+        "PBS": 3,
         "International": 19,
         "Education": 22,
         "DLTV": 9,
@@ -11423,11 +11133,11 @@
       "dead_links": [],
       "epg": {
         "declared_ids": 67,
-        "playlist_ids": 66,
-        "matched_ids": 66,
+        "playlist_ids": 67,
+        "matched_ids": 67,
         "coverage": 1.0,
         "ids_with_programmes": 2,
-        "programme_coverage": 0.0303,
+        "programme_coverage": 0.0299,
         "guide_programmes": 106,
         "problem": ""
       },
@@ -11436,16 +11146,10 @@
     },
     {
       "file": "playlists/countries/Togo.m3u",
-      "entries": 12,
+      "entries": 7,
       "sanctioned_notice": 0,
       "unique_urls": 7,
-      "duplicate_urls": [
-        "https://cdn140m.panaccess.com/HLS/Espoir47/index.m3u8",
-        "https://cdn140m.panaccess.com/HLS/RTVJA/index.m3u8",
-        "https://hls.newworldtv.com/nw-economie/video/live.m3u8",
-        "https://hls.newworldtv.com/nw-info-2/video/live.m3u8",
-        "https://hls.newworldtv.com/nw-info/video/live.m3u8"
-      ],
+      "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Togo.xml"
       ],
@@ -11455,39 +11159,23 @@
       ],
       "missing_tvg_id": 0,
       "missing_tvg_id_sample": [],
-      "duplicate_tvg_ids": {
-        "NWInfo2.tg@SD": [
-          "NW Info 2 (576p)"
-        ],
-        "NWInfo.tg@SD": [
-          "NW Info (576p)"
-        ],
-        "NWEconomie.tg@SD": [
-          "NW Economie (576p)"
-        ],
-        "TelevisionEspoir47.tg@SD": [
-          "Television Espoir 47 (720p)"
-        ],
-        "RTJVA.tg@SD": [
-          "RT JVA (720p) [Not 24/7]"
-        ]
-      },
+      "duplicate_tvg_ids": {},
       "groups": {
-        "News": 7,
         "Entertainment": 2,
+        "News": 2,
         "Business": 1,
         "International": 1,
         "Religious": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "News": 7,
         "Entertainment": 2,
+        "News": 2,
         "Business": 1,
         "International": 1,
         "Religious": 1
       },
-      "out_of_order": 7,
+      "out_of_order": 0,
       "dead_links": [],
       "epg": {
         "declared_ids": 7,
@@ -11499,21 +11187,17 @@
         "guide_programmes": 0,
         "problem": ""
       },
-      "issues": [
-        "5 duplicate URL(s) inside the playlist"
-      ],
+      "issues": [],
       "warnings": [
         "the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared"
       ]
     },
     {
       "file": "playlists/countries/Trinidad_and_Tobago.m3u",
-      "entries": 8,
+      "entries": 7,
       "sanctioned_notice": 0,
       "unique_urls": 7,
-      "duplicate_urls": [
-        "https://trinicricket.com/hls/0/stream.m3u8"
-      ],
+      "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Trinidad_and_Tobago.xml"
       ],
@@ -11523,19 +11207,17 @@
       ],
       "missing_tvg_id": 0,
       "missing_tvg_id_sample": [],
-      "duplicate_tvg_ids": {
-        "AtlanticTV.tt@SD": [
-          "Atlantic TV [Not 24/7]"
-        ]
-      },
+      "duplicate_tvg_ids": {},
       "groups": {
-        "Religious": 5,
+        "Religious": 3,
         "Music": 2,
+        "Lifestyle": 1,
         "Entertainment": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Religious": 5,
+        "Lifestyle": 1,
+        "Religious": 3,
         "Music": 2,
         "Entertainment": 1
       },
@@ -11551,9 +11233,7 @@
         "guide_programmes": 35,
         "problem": ""
       },
-      "issues": [
-        "1 duplicate URL(s) inside the playlist"
-      ],
+      "issues": [],
       "warnings": []
     },
     {
@@ -11602,9 +11282,9 @@
     },
     {
       "file": "playlists/countries/Turkey.m3u",
-      "entries": 188,
+      "entries": 189,
       "sanctioned_notice": 0,
-      "unique_urls": 188,
+      "unique_urls": 189,
       "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Turkey.xml"
@@ -11666,7 +11346,7 @@
         ]
       },
       "groups": {
-        "International": 76,
+        "International": 77,
         "News": 24,
         "Asia": 22,
         "Music": 13,
@@ -11693,7 +11373,7 @@
         "Lifestyle": 3,
         "NBC": 1,
         "Cartoons": 2,
-        "International": 81,
+        "International": 82,
         "News": 26,
         "Asia": 22,
         "Music": 15,
@@ -11710,22 +11390,24 @@
       "dead_links": [],
       "epg": {
         "declared_ids": 172,
-        "playlist_ids": 172,
+        "playlist_ids": 173,
         "matched_ids": 172,
-        "coverage": 1.0,
+        "coverage": 0.9942,
         "ids_with_programmes": 45,
-        "programme_coverage": 0.2616,
+        "programme_coverage": 0.2601,
         "guide_programmes": 2566,
         "problem": ""
       },
       "issues": [],
-      "warnings": []
+      "warnings": [
+        "the advertised guide declares 172 of 173 playlist ids; the next EPG build adds the rest"
+      ]
     },
     {
       "file": "playlists/countries/Turkmenistan.m3u",
-      "entries": 14,
+      "entries": 16,
       "sanctioned_notice": 0,
-      "unique_urls": 14,
+      "unique_urls": 16,
       "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Turkmenistan.xml"
@@ -11737,6 +11419,9 @@
       "missing_tvg_id": 0,
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {
+        "TurkmenistanSport.tm@SD": [
+          "Turkmenistan Sport (Backup 1)"
+        ],
         "AltynAsyr.tm@SD": [
           "Altyn Asyr (Backup 1)"
         ],
@@ -11762,6 +11447,8 @@
       "groups": {
         "International": 4,
         "International Backups": 4,
+        "Sports": 1,
+        "Sports Backups": 1,
         "Culture": 1,
         "Culture Backups": 1,
         "Education": 1,
@@ -11771,6 +11458,7 @@
       },
       "non_canonical_groups": {},
       "categories": {
+        "Sports": 2,
         "International": 8,
         "Culture": 2,
         "Education": 2,
@@ -11780,8 +11468,8 @@
       "dead_links": [],
       "epg": {
         "declared_ids": 8,
-        "playlist_ids": 7,
-        "matched_ids": 7,
+        "playlist_ids": 8,
+        "matched_ids": 8,
         "coverage": 1.0,
         "ids_with_programmes": 0,
         "programme_coverage": 0.0,
@@ -11946,9 +11634,9 @@
     },
     {
       "file": "playlists/countries/USA.m3u",
-      "entries": 4773,
+      "entries": 4774,
       "sanctioned_notice": 1,
-      "unique_urls": 4773,
+      "unique_urls": 4774,
       "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/USA.xml"
@@ -11963,11 +11651,6 @@
         "PPV.EVENTS.Dummy.us": [
           "[Boxing] Miller vs Yoka (iSTRMEAST)"
         ],
-        "Soccer.Dummy.us": [
-          "[La Liga] Real Madrid vs Deportivo | English (STRMGATE)",
-          "[Portugal Primeira Liga] Santa Clara vs Vitoria Guimaraes 2 (FAWA)",
-          "[Portugal Primeira Liga] Santa Clara vs Vitoria Guimaraes (FAWA)"
-        ],
         "NBA.Basketball.Dummy.us": [
           "[NBA Basketball] Brooklyn Nets vs Washington Wizards (FAWA)",
           "[NBA Basketball] Memphis Grizzlies vs Phoenix Suns 1 (FAWA)",
@@ -11976,14 +11659,16 @@
           "[NBA Basketball] Toronto Raptors vs Houston Rockets 2 (FAWA)"
         ],
         "NCAA.Sports.Dummy.us": [
-          "[NCAA Men] Harvard vs Northern Kentucky (iSTRMEAST)",
           "[NCAA Men] Nebraska vs Fairleigh Dickinson (iSTRMEAST)",
           "[NCAA Men] North Texas vs Bethune-Cookman (iSTRMEAST)",
           "[NCAA Men] Oregon vs Portland State (iSTRMEAST)",
-          "[NCAA Men] Tennessee vs Marist (iSTRMEAST)"
+          "[NCAA Men] Tennessee vs Marist (iSTRMEAST)",
+          "[NCAA Women] Southern Methodist Mustangs vs Texas San Antonio Roadrunners (iSTRMEAST)"
         ],
         "NHL.Hockey.Dummy.us": [
-          "[NHL Hockey] Winnipeg Jets vs Dallas Stars (FAWA)"
+          "[NHL Hockey] Detroit Red Wings vs Tampa Bay Lightning (FAWA)",
+          "[NHL Hockey] Winnipeg Jets vs Dallas Stars (FAWA)",
+          "[NHL] Winnipeg Jets vs Dallas Stars (iSTRMEAST)"
         ],
         "LuchaLibreAAA.us@SD": [
           "Pluto TV Lucha Libre AAA (720p)",
@@ -12050,22 +11735,25 @@
         "ESPN.us": [
           "ESPN (Backup 1)",
           "ESPN (Backup 2)"
+        ],
+        "ESPNDeportes.us@SD": [
+          "ESPN Deportes (Backup 1)"
         ]
       },
       "groups": {
-        "United States": 778,
+        "United States": 780,
         "Movies": 241,
-        "United States Backups": 223,
+        "United States Backups": 224,
         "Movies Backups": 208,
         "Series Backups": 186,
-        "Sports": 169,
         "Lifestyle": 169,
-        "Entertainment": 156,
+        "Sports": 167,
+        "Entertainment": 157,
         "Sports Backups": 149,
         "Lifestyle Backups": 143,
-        "Entertainment Backups": 139,
-        "Music": 139,
-        "Series": 131,
+        "Entertainment Backups": 143,
+        "Music": 138,
+        "Series": 130,
         "Religious": 125,
         "Documentary": 118,
         "Documentary Backups": 101,
@@ -12076,28 +11764,28 @@
       },
       "non_canonical_groups": {},
       "categories": {
-        "Sports": 318,
+        "Sports": 316,
         "Lifestyle": 312,
         "Fox Channels": 59,
-        "CBS": 95,
+        "CBS": 96,
         "NBC": 70,
         "NBC Sports Channels": 9,
         "Cartoons": 151,
         "PBS": 42,
         "Game Shows": 52,
-        "United States": 1001,
+        "United States": 1004,
         "Movies": 449,
-        "Entertainment": 295,
-        "Music": 224,
-        "Series": 317,
+        "Entertainment": 300,
+        "Music": 223,
+        "Series": 316,
         "Religious": 145,
         "Documentary": 219,
         "News": 172,
-        "Kids": 161,
+        "Kids": 162,
         "Legislative": 80,
         "A&E Networks": 159,
         "Education": 43,
-        "International": 83,
+        "International": 79,
         "Comedy": 74,
         "Classic TV": 43,
         "Business": 38,
@@ -12105,7 +11793,7 @@
         "Family": 27,
         "En Espa\u00f1ol": 20,
         "Aria Web Channels": 5,
-        "Weather": 17,
+        "Weather": 16,
         "Canada": 16,
         "Backup": 2,
         "Review": 4,
@@ -12123,16 +11811,18 @@
       "dead_links": [],
       "epg": {
         "declared_ids": 2932,
-        "playlist_ids": 2932,
-        "matched_ids": 2932,
-        "coverage": 1.0,
+        "playlist_ids": 2934,
+        "matched_ids": 2931,
+        "coverage": 0.999,
         "ids_with_programmes": 1256,
-        "programme_coverage": 0.4284,
+        "programme_coverage": 0.4281,
         "guide_programmes": 48360,
         "problem": ""
       },
       "issues": [],
-      "warnings": []
+      "warnings": [
+        "the advertised guide declares 2932 of 2934 playlist ids; the next EPG build adds the rest"
+      ]
     },
     {
       "file": "playlists/countries/Uganda.m3u",
@@ -12180,9 +11870,9 @@
     },
     {
       "file": "playlists/countries/Ukraine.m3u",
-      "entries": 108,
+      "entries": 107,
       "sanctioned_notice": 0,
-      "unique_urls": 108,
+      "unique_urls": 107,
       "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Ukraine.xml"
@@ -12229,8 +11919,8 @@
         "Europe": 24,
         "News": 14,
         "Movies": 7,
-        "Entertainment": 6,
         "International Backups": 5,
+        "Entertainment": 5,
         "Lifestyle": 4,
         "Music": 4,
         "Sports": 3,
@@ -12249,7 +11939,7 @@
         "Europe": 25,
         "News": 17,
         "Movies": 7,
-        "Entertainment": 6,
+        "Entertainment": 5,
         "Music": 4,
         "Religious": 3,
         "Kids": 2,
@@ -12260,11 +11950,11 @@
       "dead_links": [],
       "epg": {
         "declared_ids": 97,
-        "playlist_ids": 97,
-        "matched_ids": 97,
+        "playlist_ids": 96,
+        "matched_ids": 96,
         "coverage": 1.0,
         "ids_with_programmes": 5,
-        "programme_coverage": 0.0515,
+        "programme_coverage": 0.0521,
         "guide_programmes": 170,
         "problem": ""
       },
@@ -12273,9 +11963,9 @@
     },
     {
       "file": "playlists/countries/United_Arab_Emirates.m3u",
-      "entries": 75,
+      "entries": 77,
       "sanctioned_notice": 0,
-      "unique_urls": 75,
+      "unique_urls": 77,
       "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/United_Arab_Emirates.xml"
@@ -12335,6 +12025,8 @@
         "Music Backups": 2,
         "Documentary": 2,
         "Family": 2,
+        "Lifestyle": 1,
+        "NBC": 1,
         "Cartoons Backups": 1,
         "Entertainment Backups": 1,
         "Business": 1,
@@ -12342,6 +12034,8 @@
       },
       "non_canonical_groups": {},
       "categories": {
+        "Lifestyle": 1,
+        "NBC": 1,
         "Cartoons": 4,
         "International": 14,
         "Entertainment": 9,
@@ -12359,11 +12053,11 @@
       "dead_links": [],
       "epg": {
         "declared_ids": 64,
-        "playlist_ids": 62,
-        "matched_ids": 62,
+        "playlist_ids": 64,
+        "matched_ids": 64,
         "coverage": 1.0,
         "ids_with_programmes": 4,
-        "programme_coverage": 0.0645,
+        "programme_coverage": 0.0625,
         "guide_programmes": 188,
         "problem": ""
       },
@@ -12632,8 +12326,8 @@
         "International": 47,
         "Asia": 12,
         "Lifestyle": 7,
-        "Entertainment": 7,
-        "Sports": 5,
+        "Sports": 6,
+        "Entertainment": 6,
         "International Backups": 3,
         "Culture": 3,
         "Music": 3,
@@ -12647,11 +12341,11 @@
       },
       "non_canonical_groups": {},
       "categories": {
-        "Sports": 5,
+        "Sports": 6,
         "Lifestyle": 7,
         "International": 50,
         "Asia": 12,
-        "Entertainment": 9,
+        "Entertainment": 8,
         "Culture": 3,
         "Music": 3,
         "Education": 2,
@@ -12666,8 +12360,8 @@
       "epg": {
         "declared_ids": 91,
         "playlist_ids": 91,
-        "matched_ids": 91,
-        "coverage": 1.0,
+        "matched_ids": 90,
+        "coverage": 0.989,
         "ids_with_programmes": 50,
         "programme_coverage": 0.5495,
         "guide_programmes": 1209,
@@ -12726,9 +12420,9 @@
     },
     {
       "file": "playlists/countries/Yemen.m3u",
-      "entries": 8,
+      "entries": 7,
       "sanctioned_notice": 0,
-      "unique_urls": 8,
+      "unique_urls": 7,
       "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Yemen.xml"
@@ -12741,20 +12435,24 @@
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {},
       "groups": {
-        "International": 6,
-        "News": 2
+        "International": 4,
+        "Culture": 1,
+        "News": 1,
+        "Religious": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "International": 6,
-        "News": 2
+        "International": 4,
+        "Culture": 1,
+        "News": 1,
+        "Religious": 1
       },
       "out_of_order": 0,
       "dead_links": [],
       "epg": {
         "declared_ids": 8,
-        "playlist_ids": 8,
-        "matched_ids": 8,
+        "playlist_ids": 7,
+        "matched_ids": 7,
         "coverage": 1.0,
         "ids_with_programmes": 0,
         "programme_coverage": 0.0,
@@ -12808,9 +12506,9 @@
     },
     {
       "file": "playlists/live/USA.m3u",
-      "entries": 4773,
+      "entries": 4774,
       "sanctioned_notice": 0,
-      "unique_urls": 4773,
+      "unique_urls": 4774,
       "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/USA.xml"
@@ -12825,11 +12523,6 @@
         "PPV.EVENTS.Dummy.us": [
           "[Boxing] Miller vs Yoka (iSTRMEAST)"
         ],
-        "Soccer.Dummy.us": [
-          "[La Liga] Real Madrid vs Deportivo | English (STRMGATE)",
-          "[Portugal Primeira Liga] Santa Clara vs Vitoria Guimaraes 2 (FAWA)",
-          "[Portugal Primeira Liga] Santa Clara vs Vitoria Guimaraes (FAWA)"
-        ],
         "NBA.Basketball.Dummy.us": [
           "[NBA Basketball] Brooklyn Nets vs Washington Wizards (FAWA)",
           "[NBA Basketball] Memphis Grizzlies vs Phoenix Suns 1 (FAWA)",
@@ -12838,14 +12531,16 @@
           "[NBA Basketball] Toronto Raptors vs Houston Rockets 2 (FAWA)"
         ],
         "NCAA.Sports.Dummy.us": [
-          "[NCAA Men] Harvard vs Northern Kentucky (iSTRMEAST)",
           "[NCAA Men] Nebraska vs Fairleigh Dickinson (iSTRMEAST)",
           "[NCAA Men] North Texas vs Bethune-Cookman (iSTRMEAST)",
           "[NCAA Men] Oregon vs Portland State (iSTRMEAST)",
-          "[NCAA Men] Tennessee vs Marist (iSTRMEAST)"
+          "[NCAA Men] Tennessee vs Marist (iSTRMEAST)",
+          "[NCAA Women] Southern Methodist Mustangs vs Texas San Antonio Roadrunners (iSTRMEAST)"
         ],
         "NHL.Hockey.Dummy.us": [
-          "[NHL Hockey] Winnipeg Jets vs Dallas Stars (FAWA)"
+          "[NHL Hockey] Detroit Red Wings vs Tampa Bay Lightning (FAWA)",
+          "[NHL Hockey] Winnipeg Jets vs Dallas Stars (FAWA)",
+          "[NHL] Winnipeg Jets vs Dallas Stars (iSTRMEAST)"
         ],
         "LuchaLibreAAA.us@SD": [
           "Pluto TV Lucha Libre AAA (720p)",
@@ -12912,22 +12607,25 @@
         "ESPN.us": [
           "ESPN (Backup 1)",
           "ESPN (Backup 2)"
+        ],
+        "ESPNDeportes.us@SD": [
+          "ESPN Deportes (Backup 1)"
         ]
       },
       "groups": {
-        "United States": 778,
+        "United States": 780,
         "Movies": 241,
-        "United States Backups": 223,
+        "United States Backups": 224,
         "Movies Backups": 208,
         "Series Backups": 186,
-        "Sports": 169,
         "Lifestyle": 169,
-        "Entertainment": 156,
+        "Sports": 167,
+        "Entertainment": 157,
         "Sports Backups": 149,
         "Lifestyle Backups": 143,
-        "Entertainment Backups": 139,
-        "Music": 139,
-        "Series": 131,
+        "Entertainment Backups": 143,
+        "Music": 138,
+        "Series": 130,
         "Religious": 125,
         "Documentary": 118,
         "Documentary Backups": 101,
@@ -12938,28 +12636,28 @@
       },
       "non_canonical_groups": {},
       "categories": {
-        "Sports": 318,
+        "Sports": 316,
         "Lifestyle": 312,
         "Fox Channels": 59,
-        "CBS": 95,
+        "CBS": 96,
         "NBC": 70,
         "NBC Sports Channels": 9,
         "Cartoons": 151,
         "PBS": 42,
         "Game Shows": 52,
-        "United States": 1001,
+        "United States": 1004,
         "Movies": 449,
-        "Entertainment": 295,
-        "Music": 224,
-        "Series": 317,
+        "Entertainment": 300,
+        "Music": 223,
+        "Series": 316,
         "Religious": 145,
         "Documentary": 219,
         "News": 172,
-        "Kids": 161,
+        "Kids": 162,
         "Legislative": 80,
         "A&E Networks": 159,
         "Education": 43,
-        "International": 83,
+        "International": 79,
         "Comedy": 74,
         "Classic TV": 43,
         "Business": 38,
@@ -12967,7 +12665,7 @@
         "Family": 27,
         "En Espa\u00f1ol": 20,
         "Aria Web Channels": 5,
-        "Weather": 17,
+        "Weather": 16,
         "Canada": 16,
         "Backup": 2,
         "Review": 4,
@@ -12985,16 +12683,18 @@
       "dead_links": [],
       "epg": {
         "declared_ids": 2932,
-        "playlist_ids": 2932,
-        "matched_ids": 2932,
-        "coverage": 1.0,
+        "playlist_ids": 2934,
+        "matched_ids": 2931,
+        "coverage": 0.999,
         "ids_with_programmes": 1256,
-        "programme_coverage": 0.4284,
+        "programme_coverage": 0.4281,
         "guide_programmes": 48360,
         "problem": ""
       },
       "issues": [],
-      "warnings": []
+      "warnings": [
+        "the advertised guide declares 2932 of 2934 playlist ids; the next EPG build adds the rest"
+      ]
     }
   ],
   "shelf": {
@@ -13005,14 +12705,14 @@
         "file": "categories/USA.m3u",
         "scope": "USA",
         "category": "USA",
-        "channels": 4773,
+        "channels": 4774,
         "status": "ok"
       },
       {
         "file": "categories/USA/Sports.m3u",
         "scope": "USA",
         "category": "Sports",
-        "channels": 169,
+        "channels": 167,
         "status": "ok"
       },
       {
@@ -13061,7 +12761,7 @@
         "file": "categories/USA/CBS_Backups.m3u",
         "scope": "USA",
         "category": "CBS Backups",
-        "channels": 53,
+        "channels": 54,
         "status": "ok"
       },
       {
@@ -13138,14 +12838,14 @@
         "file": "categories/USA/United_States.m3u",
         "scope": "USA",
         "category": "United States",
-        "channels": 778,
+        "channels": 780,
         "status": "ok"
       },
       {
         "file": "categories/USA/United_States_Backups.m3u",
         "scope": "USA",
         "category": "United States Backups",
-        "channels": 223,
+        "channels": 224,
         "status": "ok"
       },
       {
@@ -13166,21 +12866,21 @@
         "file": "categories/USA/Entertainment.m3u",
         "scope": "USA",
         "category": "Entertainment",
-        "channels": 156,
+        "channels": 157,
         "status": "ok"
       },
       {
         "file": "categories/USA/Entertainment_Backups.m3u",
         "scope": "USA",
         "category": "Entertainment Backups",
-        "channels": 139,
+        "channels": 143,
         "status": "ok"
       },
       {
         "file": "categories/USA/Music.m3u",
         "scope": "USA",
         "category": "Music",
-        "channels": 139,
+        "channels": 138,
         "status": "ok"
       },
       {
@@ -13194,7 +12894,7 @@
         "file": "categories/USA/Series.m3u",
         "scope": "USA",
         "category": "Series",
-        "channels": 131,
+        "channels": 130,
         "status": "ok"
       },
       {
@@ -13257,7 +12957,7 @@
         "file": "categories/USA/Kids_Backups.m3u",
         "scope": "USA",
         "category": "Kids Backups",
-        "channels": 76,
+        "channels": 77,
         "status": "ok"
       },
       {
@@ -13299,14 +12999,14 @@
         "file": "categories/USA/International.m3u",
         "scope": "USA",
         "category": "International",
-        "channels": 39,
+        "channels": 38,
         "status": "ok"
       },
       {
         "file": "categories/USA/International_Backups.m3u",
         "scope": "USA",
         "category": "International Backups",
-        "channels": 44,
+        "channels": 41,
         "status": "ok"
       },
       {
@@ -13404,7 +13104,7 @@
         "file": "categories/USA/Weather_Backups.m3u",
         "scope": "USA",
         "category": "Weather Backups",
-        "channels": 12,
+        "channels": 11,
         "status": "ok"
       },
       {
@@ -13439,7 +13139,7 @@
         "file": "categories/All/Sports.m3u",
         "scope": "World",
         "category": "Sports",
-        "channels": 818,
+        "channels": 817,
         "status": "ok"
       },
       {
@@ -13453,7 +13153,7 @@
         "file": "categories/All/Lifestyle.m3u",
         "scope": "World",
         "category": "Lifestyle",
-        "channels": 649,
+        "channels": 651,
         "status": "ok"
       },
       {
@@ -13474,7 +13174,7 @@
         "file": "categories/All/Fox_Channels_Backups.m3u",
         "scope": "World",
         "category": "Fox Channels Backups",
-        "channels": 18,
+        "channels": 19,
         "status": "ok"
       },
       {
@@ -13488,7 +13188,7 @@
         "file": "categories/All/CBS_Backups.m3u",
         "scope": "World",
         "category": "CBS Backups",
-        "channels": 56,
+        "channels": 57,
         "status": "ok"
       },
       {
@@ -13502,7 +13202,7 @@
         "file": "categories/All/NBC_Backups.m3u",
         "scope": "World",
         "category": "NBC Backups",
-        "channels": 38,
+        "channels": 40,
         "status": "ok"
       },
       {
@@ -13551,63 +13251,63 @@
         "file": "categories/All/Game_Shows.m3u",
         "scope": "World",
         "category": "Game Shows",
-        "channels": 47,
+        "channels": 48,
         "status": "ok"
       },
       {
         "file": "categories/All/Game_Shows_Backups.m3u",
         "scope": "World",
         "category": "Game Shows Backups",
-        "channels": 59,
+        "channels": 58,
         "status": "ok"
       },
       {
         "file": "categories/All/International.m3u",
         "scope": "World",
         "category": "International",
-        "channels": 3327,
+        "channels": 3311,
         "status": "ok"
       },
       {
         "file": "categories/All/International_Backups.m3u",
         "scope": "World",
         "category": "International Backups",
-        "channels": 419,
+        "channels": 416,
         "status": "ok"
       },
       {
         "file": "categories/All/News.m3u",
         "scope": "World",
         "category": "News",
-        "channels": 1181,
+        "channels": 1178,
         "status": "ok"
       },
       {
         "file": "categories/All/News_Backups.m3u",
         "scope": "World",
         "category": "News Backups",
-        "channels": 439,
+        "channels": 440,
         "status": "ok"
       },
       {
         "file": "categories/All/Music.m3u",
         "scope": "World",
         "category": "Music",
-        "channels": 1080,
+        "channels": 1079,
         "status": "ok"
       },
       {
         "file": "categories/All/Music_Backups.m3u",
         "scope": "World",
         "category": "Music Backups",
-        "channels": 314,
+        "channels": 313,
         "status": "ok"
       },
       {
         "file": "categories/All/Movies.m3u",
         "scope": "World",
         "category": "Movies",
-        "channels": 1036,
+        "channels": 1037,
         "status": "ok"
       },
       {
@@ -13621,35 +13321,35 @@
         "file": "categories/All/Entertainment.m3u",
         "scope": "World",
         "category": "Entertainment",
-        "channels": 888,
+        "channels": 886,
         "status": "ok"
       },
       {
         "file": "categories/All/Entertainment_Backups.m3u",
         "scope": "World",
         "category": "Entertainment Backups",
-        "channels": 356,
+        "channels": 360,
         "status": "ok"
       },
       {
         "file": "categories/All/United_States.m3u",
         "scope": "World",
         "category": "United States",
-        "channels": 783,
+        "channels": 785,
         "status": "ok"
       },
       {
         "file": "categories/All/United_States_Backups.m3u",
         "scope": "World",
         "category": "United States Backups",
-        "channels": 224,
+        "channels": 225,
         "status": "ok"
       },
       {
         "file": "categories/All/Religious.m3u",
         "scope": "World",
         "category": "Religious",
-        "channels": 677,
+        "channels": 675,
         "status": "ok"
       },
       {
@@ -13670,14 +13370,14 @@
         "file": "categories/All/Documentary_Backups.m3u",
         "scope": "World",
         "category": "Documentary Backups",
-        "channels": 184,
+        "channels": 185,
         "status": "ok"
       },
       {
         "file": "categories/All/Europe.m3u",
         "scope": "World",
         "category": "Europe",
-        "channels": 423,
+        "channels": 416,
         "status": "ok"
       },
       {
@@ -13698,21 +13398,21 @@
         "file": "categories/All/Kids_Backups.m3u",
         "scope": "World",
         "category": "Kids Backups",
-        "channels": 117,
+        "channels": 118,
         "status": "ok"
       },
       {
         "file": "categories/All/Canada.m3u",
         "scope": "World",
         "category": "Canada",
-        "channels": 319,
+        "channels": 321,
         "status": "ok"
       },
       {
         "file": "categories/All/Canada_Backups.m3u",
         "scope": "World",
         "category": "Canada Backups",
-        "channels": 46,
+        "channels": 47,
         "status": "ok"
       },
       {
@@ -13747,7 +13447,7 @@
         "file": "categories/All/South_America.m3u",
         "scope": "World",
         "category": "South America",
-        "channels": 258,
+        "channels": 257,
         "status": "ok"
       },
       {
@@ -13768,14 +13468,14 @@
         "file": "categories/All/Series_Backups.m3u",
         "scope": "World",
         "category": "Series Backups",
-        "channels": 209,
+        "channels": 208,
         "status": "ok"
       },
       {
         "file": "categories/All/North_America.m3u",
         "scope": "World",
         "category": "North America",
-        "channels": 165,
+        "channels": 166,
         "status": "ok"
       },
       {
@@ -13859,7 +13559,7 @@
         "file": "categories/All/Education.m3u",
         "scope": "World",
         "category": "Education",
-        "channels": 127,
+        "channels": 126,
         "status": "ok"
       },
       {
@@ -14027,7 +13727,7 @@
         "file": "categories/All/Africa.m3u",
         "scope": "World",
         "category": "Africa",
-        "channels": 25,
+        "channels": 23,
         "status": "ok"
       },
       {
@@ -14174,7 +13874,7 @@
         "file": "categories/All/Weather_Backups.m3u",
         "scope": "World",
         "category": "Weather Backups",
-        "channels": 14,
+        "channels": 13,
         "status": "ok"
       },
       {
@@ -14276,13 +13976,6 @@
         "status": "ok"
       },
       {
-        "file": "categories/All/Int_Otros.m3u",
-        "scope": "World",
-        "category": "Int. Otros",
-        "channels": 7,
-        "status": "ok"
-      },
-      {
         "file": "categories/All/Religiosos.m3u",
         "scope": "World",
         "category": "Religiosos",
@@ -14293,6 +13986,13 @@
         "file": "categories/All/C_de_Madrid.m3u",
         "scope": "World",
         "category": "C. de Madrid",
+        "channels": 6,
+        "status": "ok"
+      },
+      {
+        "file": "categories/All/Int_Otros.m3u",
+        "scope": "World",
+        "category": "Int. Otros",
         "channels": 6,
         "status": "ok"
       },
@@ -14482,14 +14182,14 @@
         "file": "categories/All/Other.m3u",
         "scope": "World",
         "category": "Other",
-        "channels": 466,
+        "channels": 468,
         "status": "ok"
       },
       {
         "file": "categories/All/Other_Backups.m3u",
         "scope": "World",
         "category": "Other Backups",
-        "channels": 71,
+        "channels": 69,
         "status": "ok"
       }
     ],

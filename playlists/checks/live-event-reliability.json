@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generated_utc": "2026-12-20T22:14:57Z",
+  "generated_utc": "2026-12-20T22:45:29Z",
   "playlist": "playlists/PremiumTV.m3u",
-  "scrape_run_id": "20261220T220509Z-3058",
+  "scrape_run_id": "20261220T223546Z-3246",
   "health_check_completed": true,
   "exact_url_evidence_available": true,
   "policy": {
@@ -13,9 +13,9 @@
     "minimum_origin_families": 2,
     "duplicate_urls_count_once": true
   },
-  "fixture_count": 19,
-  "compliant_count": 3,
-  "deficit_count": 16,
+  "fixture_count": 16,
+  "compliant_count": 2,
+  "deficit_count": 14,
   "fixtures": [
     {
       "sport": "American Football",
@@ -72,7 +72,7 @@
       "primary_ready": false,
       "backup_ready": false,
       "origin_families": [
-        "193.47.62.50"
+        "193.47.62.48"
       ],
       "providers": [
         "FAWA"
@@ -88,11 +88,11 @@
       ],
       "feeds": [
         {
-          "fingerprint": "acf9a13de3ce",
+          "fingerprint": "0bfce09bb8fb",
           "role": "primary",
           "status": "reachable",
           "provider": "FAWA",
-          "origin_family": "193.47.62.50",
+          "origin_family": "193.47.62.48",
           "ingest_sources": [
             "doms9"
           ]
@@ -143,47 +143,6 @@
     {
       "sport": "College Football",
       "league": "NCAA Men",
-      "home": "California",
-      "away": "Southern Univ.",
-      "title": "California vs. Southern Univ.",
-      "key": "collegefootball|california|southernuniv",
-      "feed_count": 1,
-      "confirmed_feed_count": 1,
-      "confirmed_primary_count": 1,
-      "confirmed_backup_count": 0,
-      "primary_ready": false,
-      "backup_ready": false,
-      "origin_families": [
-        "hereisman.net"
-      ],
-      "providers": [
-        "ISTRMEAST"
-      ],
-      "ingest_sources": [
-        "doms9"
-      ],
-      "policy_met": false,
-      "deficits": [
-        "needs 1 more confirmed primary feed(s)",
-        "needs 1 more confirmed dedicated backup feed(s)",
-        "needs 1 more independent origin family/families"
-      ],
-      "feeds": [
-        {
-          "fingerprint": "51014370db29",
-          "role": "primary",
-          "status": "reachable",
-          "provider": "ISTRMEAST",
-          "origin_family": "hereisman.net",
-          "ingest_sources": [
-            "doms9"
-          ]
-        }
-      ]
-    },
-    {
-      "sport": "College Football",
-      "league": "NCAA Men",
       "home": "Harvard",
       "away": "Northern Kentucky",
       "title": "Harvard vs. Northern Kentucky",
@@ -212,47 +171,6 @@
       "feeds": [
         {
           "fingerprint": "6dbd8ad5ad16",
-          "role": "primary",
-          "status": "reachable",
-          "provider": "ISTRMEAST",
-          "origin_family": "hereisman.net",
-          "ingest_sources": [
-            "doms9"
-          ]
-        }
-      ]
-    },
-    {
-      "sport": "College Football",
-      "league": "NCAA Women",
-      "home": "Kentucky Wildcats",
-      "away": "Virginia Cavaliers",
-      "title": "Kentucky Wildcats vs. Virginia Cavaliers",
-      "key": "collegefootball|kentuckywildcats|virginiacavaliers",
-      "feed_count": 1,
-      "confirmed_feed_count": 1,
-      "confirmed_primary_count": 1,
-      "confirmed_backup_count": 0,
-      "primary_ready": false,
-      "backup_ready": false,
-      "origin_families": [
-        "hereisman.net"
-      ],
-      "providers": [
-        "ISTRMEAST"
-      ],
-      "ingest_sources": [
-        "doms9"
-      ],
-      "policy_met": false,
-      "deficits": [
-        "needs 1 more confirmed primary feed(s)",
-        "needs 1 more confirmed dedicated backup feed(s)",
-        "needs 1 more independent origin family/families"
-      ],
-      "feeds": [
-        {
-          "fingerprint": "5b131425321d",
           "role": "primary",
           "status": "reachable",
           "provider": "ISTRMEAST",
@@ -469,6 +387,47 @@
       ]
     },
     {
+      "sport": "College Football",
+      "league": "NCAA Women",
+      "home": "UCLA Bruins",
+      "away": "Texas Longhorns",
+      "title": "UCLA Bruins vs. Texas Longhorns",
+      "key": "collegefootball|texaslonghorns|uclabruins",
+      "feed_count": 1,
+      "confirmed_feed_count": 1,
+      "confirmed_primary_count": 1,
+      "confirmed_backup_count": 0,
+      "primary_ready": false,
+      "backup_ready": false,
+      "origin_families": [
+        "hereisman.net"
+      ],
+      "providers": [
+        "ISTRMEAST"
+      ],
+      "ingest_sources": [
+        "doms9"
+      ],
+      "policy_met": false,
+      "deficits": [
+        "needs 1 more confirmed primary feed(s)",
+        "needs 1 more confirmed dedicated backup feed(s)",
+        "needs 1 more independent origin family/families"
+      ],
+      "feeds": [
+        {
+          "fingerprint": "ae098c020da5",
+          "role": "primary",
+          "status": "reachable",
+          "provider": "ISTRMEAST",
+          "origin_family": "hereisman.net",
+          "ingest_sources": [
+            "doms9"
+          ]
+        }
+      ]
+    },
+    {
       "sport": "France Rugby Top14",
       "league": "France Rugby Top14",
       "home": "Bordeaux Begles",
@@ -516,26 +475,26 @@
       "away": "Washington Wizards",
       "title": "Brooklyn Nets vs. Washington Wizards",
       "key": "nbabasketball|brooklynnets|washingtonwizards",
-      "feed_count": 3,
-      "confirmed_feed_count": 3,
+      "feed_count": 2,
+      "confirmed_feed_count": 2,
       "confirmed_primary_count": 2,
-      "confirmed_backup_count": 1,
+      "confirmed_backup_count": 0,
       "primary_ready": true,
-      "backup_ready": true,
+      "backup_ready": false,
       "origin_families": [
         "193.47.62.48",
-        "hereisman.net",
         "kinescopecdn.net"
       ],
       "providers": [
-        "FAWA",
-        "ISTRMEAST"
+        "FAWA"
       ],
       "ingest_sources": [
         "doms9"
       ],
-      "policy_met": true,
-      "deficits": [],
+      "policy_met": false,
+      "deficits": [
+        "needs 1 more confirmed dedicated backup feed(s)"
+      ],
       "feeds": [
         {
           "fingerprint": "66c2cce55041",
@@ -553,16 +512,6 @@
           "status": "reachable",
           "provider": "FAWA",
           "origin_family": "kinescopecdn.net",
-          "ingest_sources": [
-            "doms9"
-          ]
-        },
-        {
-          "fingerprint": "954cfb04b4ed",
-          "role": "backup",
-          "status": "reachable",
-          "provider": "ISTRMEAST",
-          "origin_family": "hereisman.net",
           "ingest_sources": [
             "doms9"
           ]
@@ -691,33 +640,43 @@
     },
     {
       "sport": "NHL Hockey",
-      "league": "NHL Hockey",
+      "league": "NHL",
       "home": "Detroit Red Wings",
       "away": "Tampa Bay Lightning",
       "title": "Detroit Red Wings vs. Tampa Bay Lightning",
       "key": "nhlhockey|detroitredwings|tampabaylightning",
-      "feed_count": 1,
-      "confirmed_feed_count": 1,
-      "confirmed_primary_count": 1,
+      "feed_count": 2,
+      "confirmed_feed_count": 2,
+      "confirmed_primary_count": 2,
       "confirmed_backup_count": 0,
-      "primary_ready": false,
+      "primary_ready": true,
       "backup_ready": false,
       "origin_families": [
+        "hereisman.net",
         "kinescopecdn.net"
       ],
       "providers": [
-        "FAWA"
+        "FAWA",
+        "ISTRMEAST"
       ],
       "ingest_sources": [
         "doms9"
       ],
       "policy_met": false,
       "deficits": [
-        "needs 1 more confirmed primary feed(s)",
-        "needs 1 more confirmed dedicated backup feed(s)",
-        "needs 1 more independent origin family/families"
+        "needs 1 more confirmed dedicated backup feed(s)"
       ],
       "feeds": [
+        {
+          "fingerprint": "b04cdd78d554",
+          "role": "primary",
+          "status": "reachable",
+          "provider": "ISTRMEAST",
+          "origin_family": "hereisman.net",
+          "ingest_sources": [
+            "doms9"
+          ]
+        },
         {
           "fingerprint": "acbb09f57e2a",
           "role": "primary",
@@ -737,26 +696,26 @@
       "away": "Dallas Stars",
       "title": "Winnipeg Jets vs. Dallas Stars",
       "key": "nhlhockey|dallasstars|winnipegjets",
-      "feed_count": 1,
-      "confirmed_feed_count": 1,
-      "confirmed_primary_count": 1,
+      "feed_count": 2,
+      "confirmed_feed_count": 2,
+      "confirmed_primary_count": 2,
       "confirmed_backup_count": 0,
-      "primary_ready": false,
+      "primary_ready": true,
       "backup_ready": false,
       "origin_families": [
+        "hereisman.net",
         "kinescopecdn.net"
       ],
       "providers": [
-        "FAWA"
+        "FAWA",
+        "ISTRMEAST"
       ],
       "ingest_sources": [
         "doms9"
       ],
       "policy_met": false,
       "deficits": [
-        "needs 1 more confirmed primary feed(s)",
-        "needs 1 more confirmed dedicated backup feed(s)",
-        "needs 1 more independent origin family/families"
+        "needs 1 more confirmed dedicated backup feed(s)"
       ],
       "feeds": [
         {
@@ -768,94 +727,13 @@
           "ingest_sources": [
             "doms9"
           ]
-        }
-      ]
-    },
-    {
-      "sport": "Soccer",
-      "league": "La Liga",
-      "home": "Real Madrid",
-      "away": "Deportivo",
-      "title": "Real Madrid vs. Deportivo",
-      "key": "soccer|deportivo|realmadrid",
-      "feed_count": 1,
-      "confirmed_feed_count": 1,
-      "confirmed_primary_count": 1,
-      "confirmed_backup_count": 0,
-      "primary_ready": false,
-      "backup_ready": false,
-      "origin_families": [
-        "candyshop.st"
-      ],
-      "providers": [
-        "STRMGATE"
-      ],
-      "ingest_sources": [
-        "doms9"
-      ],
-      "policy_met": false,
-      "deficits": [
-        "needs 1 more confirmed primary feed(s)",
-        "needs 1 more confirmed dedicated backup feed(s)",
-        "needs 1 more independent origin family/families"
-      ],
-      "feeds": [
-        {
-          "fingerprint": "89b3cb4f4fff",
-          "role": "primary",
-          "status": "reachable",
-          "provider": "STRMGATE",
-          "origin_family": "candyshop.st",
-          "ingest_sources": [
-            "doms9"
-          ]
-        }
-      ]
-    },
-    {
-      "sport": "Soccer",
-      "league": "Portugal Primeira Liga",
-      "home": "Santa Clara",
-      "away": "Vitoria Guimaraes",
-      "title": "Santa Clara vs. Vitoria Guimaraes",
-      "key": "soccer|santaclara|vitoriaguimaraes",
-      "feed_count": 2,
-      "confirmed_feed_count": 2,
-      "confirmed_primary_count": 2,
-      "confirmed_backup_count": 0,
-      "primary_ready": true,
-      "backup_ready": false,
-      "origin_families": [
-        "193.47.62.48",
-        "njyg56.com"
-      ],
-      "providers": [
-        "FAWA"
-      ],
-      "ingest_sources": [
-        "doms9"
-      ],
-      "policy_met": false,
-      "deficits": [
-        "needs 1 more confirmed dedicated backup feed(s)"
-      ],
-      "feeds": [
-        {
-          "fingerprint": "394f30bc00fc",
-          "role": "primary",
-          "status": "reachable",
-          "provider": "FAWA",
-          "origin_family": "njyg56.com",
-          "ingest_sources": [
-            "doms9"
-          ]
         },
         {
-          "fingerprint": "73898a14a9bc",
+          "fingerprint": "5acf88b0d89f",
           "role": "primary",
           "status": "reachable",
-          "provider": "FAWA",
-          "origin_family": "193.47.62.48",
+          "provider": "ISTRMEAST",
+          "origin_family": "hereisman.net",
           "ingest_sources": [
             "doms9"
           ]

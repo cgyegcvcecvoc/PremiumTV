@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <tv generator-info-name="PremiumTV epg_build.py" generator-info-url="https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Croatia.xml">
+  <channel id="ShiftTV.hr@SD">
+    <display-name>Shift TV (1080p)</display-name>
+    <icon src="https://i.imgur.com/mudXVT8.png" />
+  </channel>
   <channel id="DiadoraTV.hr@SD">
     <display-name>Diadora TV (720p)</display-name>
     <display-name>HR - Diadora TV</display-name>
@@ -23,13 +27,6 @@
     <display-name>HR - HRT 2</display-name>
     <display-name>HRT2.hr</display-name>
     <icon src="https://iptv-epg.org/images/D2eGPF0zoPkIb2Rm9Y1COzqvaLFCNN7LQv5Us_mh_RUmy0ZxpAr4-WVP6nqfW7T8r-PVT4fkcgYS0flkmEzpZR5-9mp_TPyP0U0NXayY" />
-  </channel>
-  <channel id="HRT3.hr@SD">
-    <display-name>like Gecko) Chrome/81.0.4044.138 Safari/537.36" group-title="Culture" tvg-country="HR",HRT 3 (720p)</display-name>
-    <display-name>HR - HRT 3</display-name>
-    <display-name>HRT3.hr</display-name>
-    <display-name>like Gecko) Chrome/81.0.4044.138 Safari/537.36" group-title="International" tvg-country="HR",HRT 3 (720p)</display-name>
-    <icon src="https://iptv-epg.org/images/Xe5g7tbHGj1lpM0iKyA6TxjCioA0x4YsnK8-AGosombz70E7bnFRO1b5mnFCvF-swg2umK0wTHY9CveOckJ4UILAa1cVMEA74SB99nDm" />
   </channel>
   <channel id="LibertasTV.hr">
     <display-name>Libertas TV</display-name>
@@ -56,20 +53,6 @@
     <display-name>SBTV.hr</display-name>
     <icon src="https://iptv-epg.org/images/PA45glCV_lj56p_vthJxb7fJj-Npxi8thx3rohrgwjrtonFgf91ExNiUgSqhFGc45SSyCsTwUa6TkkG1dv79ydg3Xqlnnr4Yxp6xOqhr" />
   </channel>
-  <channel id="ShiftTV.hr@SD">
-    <display-name>Shift TV (1080p)</display-name>
-    <icon src="https://i.imgur.com/mudXVT8.png" />
-  </channel>
-  <channel id="STV.hr@SD">
-    <display-name>STV (Croatia) (720p)</display-name>
-    <icon src="https://i.imgur.com/Z3yRl17.png" />
-  </channel>
-  <channel id="TVNova.hr@SD">
-    <display-name>TV Nova (720p)</display-name>
-    <display-name>HR - TV Nova</display-name>
-    <display-name>TVNova.hr</display-name>
-    <icon src="https://iptv-epg.org/images/q_vDUa_OqwVvbU7OmNTUp2yOYwGI5DCoekneGt126JmSyXZGiF9t8Zk5bC89Lof9zWBhp_3mcOTsyZLwp94fcTSBlxtd5GW1XDc18BSYY9Q" />
-  </channel>
   <channel id="CMCTV.hr@SD">
     <display-name>CMC TV (1080p)</display-name>
     <icon src="https://i.imgur.com/FCb7Ag2.png" />
@@ -94,9 +77,22 @@
     <display-name>TVJadran.hr</display-name>
     <icon src="https://iptv-epg.org/images/fMBEihEMMT-UGdacPtpu_QW9IfWvaS9OeqHIAXw1iWXwQsJaOMLnq6Y2RjQVPPy6KIH0SlqxdeY95cXClfFzf9YWGMyWpPldkxnhxiR8G14KDA" />
   </channel>
-  <programme start="20261220160000 +0000" stop="20261220163000 +0000" channel="DiadoraTV.hr@SD">
-    <title>Život manjina</title>
-  </programme>
+  <channel id="HRT3.hr@SD">
+    <display-name>like Gecko) Chrome/81.0.4044.138 Safari/537.36" group-title="Culture" tvg-country="HR",HRT 3 (720p)</display-name>
+    <display-name>HR - HRT 3</display-name>
+    <display-name>HRT3.hr</display-name>
+    <icon src="https://iptv-epg.org/images/Xe5g7tbHGj1lpM0iKyA6TxjCioA0x4YsnK8-AGosombz70E7bnFRO1b5mnFCvF-swg2umK0wTHY9CveOckJ4UILAa1cVMEA74SB99nDm" />
+  </channel>
+  <channel id="TVNova.hr@SD">
+    <display-name>TV Nova (720p)</display-name>
+    <display-name>HR - TV Nova</display-name>
+    <display-name>TVNova.hr</display-name>
+    <icon src="https://iptv-epg.org/images/q_vDUa_OqwVvbU7OmNTUp2yOYwGI5DCoekneGt126JmSyXZGiF9t8Zk5bC89Lof9zWBhp_3mcOTsyZLwp94fcTSBlxtd5GW1XDc18BSYY9Q" />
+  </channel>
+  <channel id="STV.hr@SD">
+    <display-name>STV (Croatia) (720p)</display-name>
+    <icon src="https://i.imgur.com/Z3yRl17.png" />
+  </channel>
   <programme start="20261220163000 +0000" stop="20261220190000 +0000" channel="DiadoraTV.hr@SD">
     <title>Sport nedjeljom</title>
   </programme>
@@ -433,6 +429,12 @@
   <programme start="20261222220000 +0000" stop="20261222222000 +0000" channel="HRT1.hr@SD">
     <title>Dnevnik 3</title>
   </programme>
+  <programme start="20261222222000 +0000" stop="20261222223000 +0000" channel="HRT1.hr@SD">
+    <title>Vijesti iz kulture</title>
+  </programme>
+  <programme start="20261222223000 +0000" stop="20261222232500 +0000" channel="HRT1.hr@SD">
+    <title>Božić u prirodi Alpa</title>
+  </programme>
   <programme start="20261220160000 +0000" stop="20261220170600 +0000" channel="HRT2.hr@SD">
     <title>Stadion</title>
   </programme>
@@ -612,434 +614,8 @@
   <programme start="20261222204400 +0000" stop="20261222223500 +0000" channel="HRT2.hr@SD">
     <title>Izabrani</title>
   </programme>
-  <programme start="20261220160000 +0000" stop="20261220175700 +0000" channel="HRT3.hr@SD">
-    <title>Obračun kod O. K. korala</title>
-  </programme>
-  <programme start="20261220175700 +0000" stop="20261220184400 +0000" channel="HRT3.hr@SD">
-    <title>Vrijeme je za jazz: Horizons, Alex Sipiagin i Jazz orkestar HRT-a</title>
-  </programme>
-  <programme start="20261220184400 +0000" stop="20261220191000 +0000" channel="HRT3.hr@SD">
-    <title>Trbuh Zagreba</title>
-  </programme>
-  <programme start="20261220191000 +0000" stop="20261220200500 +0000" channel="HRT3.hr@SD">
-    <title>Svi smo mi Dudeki</title>
-  </programme>
-  <programme start="20261220200500 +0000" stop="20261220224100 +0000" channel="HRT3.hr@SD">
-    <title>Vodimo vas ... Giuseppe Verdi: Aida, opera - HNK Zagreb</title>
-  </programme>
-  <programme start="20261220224100 +0000" stop="20261220233700 +0000" channel="HRT3.hr@SD">
-    <title>Na rubu znanosti: TRE - metoda otpuštanja napetosti</title>
-  </programme>
-  <programme start="20261220233700 +0000" stop="20261221011300 +0000" channel="HRT3.hr@SD">
-    <title>Andrea Bocelli: 30 godina glazbe</title>
-  </programme>
-  <programme start="20261221011300 +0000" stop="20261221031300 +0000" channel="HRT3.hr@SD">
-    <title>Obračun kod O. K. korala</title>
-  </programme>
-  <programme start="20261221031300 +0000" stop="20261221040300 +0000" channel="HRT3.hr@SD">
-    <title>Ovo je umjetnost: Samoća</title>
-  </programme>
-  <programme start="20261221040300 +0000" stop="20261221043300 +0000" channel="HRT3.hr@SD">
-    <title>Ljevaonica umjetnina</title>
-  </programme>
-  <programme start="20261221043300 +0000" stop="20261221050000 +0000" channel="HRT3.hr@SD">
-    <title>Hrvatska moj izbor: David i Damian</title>
-  </programme>
-  <programme start="20261221050000 +0000" stop="20261221053000 +0000" channel="HRT3.hr@SD">
-    <title>Čigrom oko svijeta: Od Madeire do Jadrana</title>
-  </programme>
-  <programme start="20261221053000 +0000" stop="20261221053200 +0000" channel="HRT3.hr@SD">
-    <title>Juhuhu</title>
-  </programme>
-  <programme start="20261221053200 +0000" stop="20261221053500 +0000" channel="HRT3.hr@SD">
-    <title>Sićušna čuda</title>
-  </programme>
-  <programme start="20261221053500 +0000" stop="20261221055700 +0000" channel="HRT3.hr@SD">
-    <title>Psići u ophodnji</title>
-  </programme>
-  <programme start="20261221055700 +0000" stop="20261221061100 +0000" channel="HRT3.hr@SD">
-    <title>Zabavljajmo se brojevima</title>
-  </programme>
-  <programme start="20261221061100 +0000" stop="20261221061600 +0000" channel="HRT3.hr@SD">
-    <title>Zagonetni slučajevi Elma i Tanga</title>
-  </programme>
-  <programme start="20261221061600 +0000" stop="20261221062500 +0000" channel="HRT3.hr@SD">
-    <title>Micka i Hlačko</title>
-  </programme>
-  <programme start="20261221062500 +0000" stop="20261221062700 +0000" channel="HRT3.hr@SD">
-    <title>Mališani</title>
-  </programme>
-  <programme start="20261221062700 +0000" stop="20261221063000 +0000" channel="HRT3.hr@SD">
-    <title>FUJ - Fina Ukusna Jela: Mađarska voćna juha</title>
-  </programme>
-  <programme start="20261221063000 +0000" stop="20261221063700 +0000" channel="HRT3.hr@SD">
-    <title>Bluey</title>
-  </programme>
-  <programme start="20261221063700 +0000" stop="20261221064400 +0000" channel="HRT3.hr@SD">
-    <title>Pip i Popi</title>
-  </programme>
-  <programme start="20261221064400 +0000" stop="20261221065000 +0000" channel="HRT3.hr@SD">
-    <title>Pip i Popi</title>
-  </programme>
-  <programme start="20261221065000 +0000" stop="20261221065700 +0000" channel="HRT3.hr@SD">
-    <title>Drvo i pčela</title>
-  </programme>
-  <programme start="20261221065700 +0000" stop="20261221070000 +0000" channel="HRT3.hr@SD">
-    <title>Hu Hu pjesmica: Rudolfić - Božić je kad smo zajedno</title>
-  </programme>
-  <programme start="20261221070000 +0000" stop="20261221071100 +0000" channel="HRT3.hr@SD">
-    <title>Hej Dagi</title>
-  </programme>
-  <programme start="20261221071100 +0000" stop="20261221071600 +0000" channel="HRT3.hr@SD">
-    <title>Kockice brojalice</title>
-  </programme>
-  <programme start="20261221071600 +0000" stop="20261221072100 +0000" channel="HRT3.hr@SD">
-    <title>Peppa Praščić</title>
-  </programme>
-  <programme start="20261221072100 +0000" stop="20261221072900 +0000" channel="HRT3.hr@SD">
-    <title>Sretni grad</title>
-  </programme>
-  <programme start="20261221072900 +0000" stop="20261221074100 +0000" channel="HRT3.hr@SD">
-    <title>Susjedstvo tigrića Daniela</title>
-  </programme>
-  <programme start="20261221074100 +0000" stop="20261221075400 +0000" channel="HRT3.hr@SD">
-    <title>Susjedstvo tigrića Daniela</title>
-  </programme>
-  <programme start="20261221075400 +0000" stop="20261221075900 +0000" channel="HRT3.hr@SD">
-    <title>Pjesmica To je moje, moje</title>
-  </programme>
-  <programme start="20261221075900 +0000" stop="20261221081600 +0000" channel="HRT3.hr@SD">
-    <title>Mehapomagači</title>
-  </programme>
-  <programme start="20261221081600 +0000" stop="20261221082300 +0000" channel="HRT3.hr@SD">
-    <title>Ljubavno čudovište</title>
-  </programme>
-  <programme start="20261221082300 +0000" stop="20261221082500 +0000" channel="HRT3.hr@SD">
-    <title>Pjesmica Čupava glava</title>
-  </programme>
-  <programme start="20261221082500 +0000" stop="20261221084000 +0000" channel="HRT3.hr@SD">
-    <title>Dinoranč</title>
-  </programme>
-  <programme start="20261221084000 +0000" stop="20261221084200 +0000" channel="HRT3.hr@SD">
-    <title>Pjesmica Din - don</title>
-  </programme>
-  <programme start="20261221084200 +0000" stop="20261221084800 +0000" channel="HRT3.hr@SD">
-    <title>Zagonetni slučajevi Elma i Tanga</title>
-  </programme>
-  <programme start="20261221084800 +0000" stop="20261221090000 +0000" channel="HRT3.hr@SD">
-    <title>Zabavljajmo se brojevima</title>
-  </programme>
-  <programme start="20261221090000 +0000" stop="20261221090700 +0000" channel="HRT3.hr@SD">
-    <title>Bluey</title>
-  </programme>
-  <programme start="20261221090700 +0000" stop="20261221091400 +0000" channel="HRT3.hr@SD">
-    <title>Pip i Popi</title>
-  </programme>
-  <programme start="20261221091400 +0000" stop="20261221092100 +0000" channel="HRT3.hr@SD">
-    <title>Hej Dagi</title>
-  </programme>
-  <programme start="20261221092100 +0000" stop="20261221092800 +0000" channel="HRT3.hr@SD">
-    <title>Hu Hu: Božićni vlak</title>
-  </programme>
-  <programme start="20261221092800 +0000" stop="20261221093100 +0000" channel="HRT3.hr@SD">
-    <title>Mišo i Robin - pjesmica: Dolazi nam Božić</title>
-  </programme>
-  <programme start="20261221093100 +0000" stop="20261221093400 +0000" channel="HRT3.hr@SD">
-    <title>Mališani</title>
-  </programme>
-  <programme start="20261221093400 +0000" stop="20261221093900 +0000" channel="HRT3.hr@SD">
-    <title>Kockice brojalice</title>
-  </programme>
-  <programme start="20261221093900 +0000" stop="20261221094800 +0000" channel="HRT3.hr@SD">
-    <title>Volim životinje: Guska</title>
-  </programme>
-  <programme start="20261221094800 +0000" stop="20261221095000 +0000" channel="HRT3.hr@SD">
-    <title>Pjesmica To je moje, moje</title>
-  </programme>
-  <programme start="20261221095000 +0000" stop="20261221095500 +0000" channel="HRT3.hr@SD">
-    <title>Peppa Praščić</title>
-  </programme>
-  <programme start="20261221095500 +0000" stop="20261221100800 +0000" channel="HRT3.hr@SD">
-    <title>Mehapomagači</title>
-  </programme>
-  <programme start="20261221100800 +0000" stop="20261221101200 +0000" channel="HRT3.hr@SD">
-    <title>Alisin dnevnik</title>
-  </programme>
-  <programme start="20261221101200 +0000" stop="20261221102300 +0000" channel="HRT3.hr@SD">
-    <title>Billy hrčak kauboj</title>
-  </programme>
-  <programme start="20261221102300 +0000" stop="20261221103500 +0000" channel="HRT3.hr@SD">
-    <title>Zouk</title>
-  </programme>
-  <programme start="20261221103500 +0000" stop="20261221104600 +0000" channel="HRT3.hr@SD">
-    <title>Zvrko ide u Čudosvijet</title>
-  </programme>
-  <programme start="20261221104600 +0000" stop="20261221105000 +0000" channel="HRT3.hr@SD">
-    <title>Pjesmica Čupava glava</title>
-  </programme>
-  <programme start="20261221105000 +0000" stop="20261221105300 +0000" channel="HRT3.hr@SD">
-    <title>Mališani</title>
-  </programme>
-  <programme start="20261221105300 +0000" stop="20261221110400 +0000" channel="HRT3.hr@SD">
-    <title>123 Brojčići</title>
-  </programme>
-  <programme start="20261221110400 +0000" stop="20261221110700 +0000" channel="HRT3.hr@SD">
-    <title>Atletikus</title>
-  </programme>
-  <programme start="20261221110700 +0000" stop="20261221111400 +0000" channel="HRT3.hr@SD">
-    <title>Medo Grizli i male napasti</title>
-  </programme>
-  <programme start="20261221111400 +0000" stop="20261221114100 +0000" channel="HRT3.hr@SD">
-    <title>Psići u ophodnji</title>
-  </programme>
-  <programme start="20261221114100 +0000" stop="20261221114300 +0000" channel="HRT3.hr@SD">
-    <title>Pjesmica Din - don</title>
-  </programme>
-  <programme start="20261221114300 +0000" stop="20261221115800 +0000" channel="HRT3.hr@SD">
-    <title>Andyjeve divlje pustolovine</title>
-  </programme>
-  <programme start="20261221115800 +0000" stop="20261221120100 +0000" channel="HRT3.hr@SD">
-    <title>Juhuhu</title>
-  </programme>
-  <programme start="20261221120100 +0000" stop="20261221122800 +0000" channel="HRT3.hr@SD">
-    <title>Čigrom oko svijeta: Od Madeire do Jadrana</title>
-  </programme>
-  <programme start="20261221122800 +0000" stop="20261221125500 +0000" channel="HRT3.hr@SD">
-    <title>Hrvatska moj izbor: David i Damian</title>
-  </programme>
-  <programme start="20261221125500 +0000" stop="20261221142300 +0000" channel="HRT3.hr@SD">
-    <title>Kruh, ljubav i fantazija</title>
-  </programme>
-  <programme start="20261221142300 +0000" stop="20261221160000 +0000" channel="HRT3.hr@SD">
-    <title>Casablanca</title>
-  </programme>
-  <programme start="20261221160000 +0000" stop="20261221170100 +0000" channel="HRT3.hr@SD">
-    <title>Peti dan</title>
-  </programme>
-  <programme start="20261221170100 +0000" stop="20261221175400 +0000" channel="HRT3.hr@SD">
-    <title>Na rubu znanosti: TRE - metoda otpuštanja napetosti</title>
-  </programme>
-  <programme start="20261221175400 +0000" stop="20261221191000 +0000" channel="HRT3.hr@SD">
-    <title>LADO 75 - Svečani godišnji koncert ansambla Lado</title>
-  </programme>
-  <programme start="20261221191000 +0000" stop="20261221200200 +0000" channel="HRT3.hr@SD">
-    <title>Animatik: Božićna emisija</title>
-  </programme>
-  <programme start="20261221200200 +0000" stop="20261221205700 +0000" channel="HRT3.hr@SD">
-    <title>Fargo</title>
-  </programme>
-  <programme start="20261221205700 +0000" stop="20261221231100 +0000" channel="HRT3.hr@SD">
-    <title>Filmovi P.P.Pasolinija: Evanđelje po Mateju</title>
-  </programme>
-  <programme start="20261221231100 +0000" stop="20261222005600 +0000" channel="HRT3.hr@SD">
-    <title>Filmovi Al Bana i Romine Power: Okupani suncem</title>
-  </programme>
-  <programme start="20261222005600 +0000" stop="20261222022500 +0000" channel="HRT3.hr@SD">
-    <title>Kruh, ljubav i fantazija</title>
-  </programme>
-  <programme start="20261222022500 +0000" stop="20261222033900 +0000" channel="HRT3.hr@SD">
-    <title>LADO 75 - Svečani godišnji koncert ansambla Lado</title>
-  </programme>
-  <programme start="20261222033900 +0000" stop="20261222035100 +0000" channel="HRT3.hr@SD">
-    <title>Fotografija u Hrvatskoj</title>
-  </programme>
-  <programme start="20261222035100 +0000" stop="20261222042900 +0000" channel="HRT3.hr@SD">
-    <title>Sicanje bocanje tetoviranje</title>
-  </programme>
-  <programme start="20261222042900 +0000" stop="20261222045600 +0000" channel="HRT3.hr@SD">
-    <title>Hrvatska moj izbor: Eugen i Hrvoje</title>
-  </programme>
-  <programme start="20261222045600 +0000" stop="20261222053000 +0000" channel="HRT3.hr@SD">
-    <title>Marijine sestre</title>
-  </programme>
-  <programme start="20261222053000 +0000" stop="20261222053200 +0000" channel="HRT3.hr@SD">
-    <title>Juhuhu</title>
-  </programme>
-  <programme start="20261222053200 +0000" stop="20261222053500 +0000" channel="HRT3.hr@SD">
-    <title>Sićušna čuda</title>
-  </programme>
-  <programme start="20261222053500 +0000" stop="20261222055800 +0000" channel="HRT3.hr@SD">
-    <title>Psići u ophodnji</title>
-  </programme>
-  <programme start="20261222055800 +0000" stop="20261222061100 +0000" channel="HRT3.hr@SD">
-    <title>Zabavljajmo se brojevima</title>
-  </programme>
-  <programme start="20261222061100 +0000" stop="20261222061600 +0000" channel="HRT3.hr@SD">
-    <title>Zagonetni slučajevi Elma i Tanga</title>
-  </programme>
-  <programme start="20261222061600 +0000" stop="20261222062500 +0000" channel="HRT3.hr@SD">
-    <title>Micka i Hlačko</title>
-  </programme>
-  <programme start="20261222062500 +0000" stop="20261222062700 +0000" channel="HRT3.hr@SD">
-    <title>Mališani</title>
-  </programme>
-  <programme start="20261222062700 +0000" stop="20261222062900 +0000" channel="HRT3.hr@SD">
-    <title>Pjesmica Din - don</title>
-  </programme>
-  <programme start="20261222062900 +0000" stop="20261222063200 +0000" channel="HRT3.hr@SD">
-    <title>FUJ - Fina Ukusna Jela: Tortilje s brusnicama</title>
-  </programme>
-  <programme start="20261222063200 +0000" stop="20261222063900 +0000" channel="HRT3.hr@SD">
-    <title>Bluey</title>
-  </programme>
-  <programme start="20261222063900 +0000" stop="20261222064600 +0000" channel="HRT3.hr@SD">
-    <title>Pip i Popi</title>
-  </programme>
-  <programme start="20261222064600 +0000" stop="20261222065100 +0000" channel="HRT3.hr@SD">
-    <title>Pip i Popi</title>
-  </programme>
-  <programme start="20261222065100 +0000" stop="20261222070200 +0000" channel="HRT3.hr@SD">
-    <title>Pepe, Bubi i Lu kod dr. Zdravke: Boli me trbuh</title>
-  </programme>
-  <programme start="20261222070200 +0000" stop="20261222070600 +0000" channel="HRT3.hr@SD">
-    <title>Mišo i Robin - pjesmica: Dolazi nam Božić</title>
-  </programme>
-  <programme start="20261222070600 +0000" stop="20261222071500 +0000" channel="HRT3.hr@SD">
-    <title>Hej Dagi</title>
-  </programme>
-  <programme start="20261222071500 +0000" stop="20261222072100 +0000" channel="HRT3.hr@SD">
-    <title>Kockice brojalice</title>
-  </programme>
-  <programme start="20261222072100 +0000" stop="20261222072600 +0000" channel="HRT3.hr@SD">
-    <title>Peppa Praščić</title>
-  </programme>
-  <programme start="20261222072600 +0000" stop="20261222073300 +0000" channel="HRT3.hr@SD">
-    <title>Sretni grad</title>
-  </programme>
-  <programme start="20261222073300 +0000" stop="20261222074500 +0000" channel="HRT3.hr@SD">
-    <title>Susjedstvo tigrića Daniela</title>
-  </programme>
-  <programme start="20261222074500 +0000" stop="20261222075700 +0000" channel="HRT3.hr@SD">
-    <title>Susjedstvo tigrića Daniela</title>
-  </programme>
-  <programme start="20261222075700 +0000" stop="20261222080200 +0000" channel="HRT3.hr@SD">
-    <title>Pjesmica To je moje, moje</title>
-  </programme>
-  <programme start="20261222080200 +0000" stop="20261222081800 +0000" channel="HRT3.hr@SD">
-    <title>Mehapomagači</title>
-  </programme>
-  <programme start="20261222081800 +0000" stop="20261222082500 +0000" channel="HRT3.hr@SD">
-    <title>Ljubavno čudovište</title>
-  </programme>
-  <programme start="20261222082500 +0000" stop="20261222082700 +0000" channel="HRT3.hr@SD">
-    <title>Pjesmica Čupava glava</title>
-  </programme>
-  <programme start="20261222082700 +0000" stop="20261222084100 +0000" channel="HRT3.hr@SD">
-    <title>Dinoranč</title>
-  </programme>
-  <programme start="20261222084100 +0000" stop="20261222084300 +0000" channel="HRT3.hr@SD">
-    <title>Pjesmica Din - don</title>
-  </programme>
-  <programme start="20261222084300 +0000" stop="20261222084900 +0000" channel="HRT3.hr@SD">
-    <title>Zagonetni slučajevi Elma i Tanga</title>
-  </programme>
-  <programme start="20261222084900 +0000" stop="20261222090100 +0000" channel="HRT3.hr@SD">
-    <title>Zabavljajmo se brojevima</title>
-  </programme>
-  <programme start="20261222090100 +0000" stop="20261222090800 +0000" channel="HRT3.hr@SD">
-    <title>Bluey</title>
-  </programme>
-  <programme start="20261222090800 +0000" stop="20261222091500 +0000" channel="HRT3.hr@SD">
-    <title>Pip i Popi</title>
-  </programme>
-  <programme start="20261222091500 +0000" stop="20261222092200 +0000" channel="HRT3.hr@SD">
-    <title>Hej Dagi</title>
-  </programme>
-  <programme start="20261222092200 +0000" stop="20261222092900 +0000" channel="HRT3.hr@SD">
-    <title>La i Bu: Božić</title>
-  </programme>
-  <programme start="20261222092900 +0000" stop="20261222093100 +0000" channel="HRT3.hr@SD">
-    <title>Mišo i Robin - pjesmica: Snježna potjera</title>
-  </programme>
-  <programme start="20261222093100 +0000" stop="20261222093400 +0000" channel="HRT3.hr@SD">
-    <title>Mališani</title>
-  </programme>
-  <programme start="20261222093400 +0000" stop="20261222094000 +0000" channel="HRT3.hr@SD">
-    <title>Kockice brojalice</title>
-  </programme>
-  <programme start="20261222094000 +0000" stop="20261222094700 +0000" channel="HRT3.hr@SD">
-    <title>Volim životinje: Svinja</title>
-  </programme>
-  <programme start="20261222094700 +0000" stop="20261222094900 +0000" channel="HRT3.hr@SD">
-    <title>Pjesmica To je moje, moje</title>
-  </programme>
-  <programme start="20261222094900 +0000" stop="20261222095400 +0000" channel="HRT3.hr@SD">
-    <title>Peppa Praščić</title>
-  </programme>
-  <programme start="20261222095400 +0000" stop="20261222100700 +0000" channel="HRT3.hr@SD">
-    <title>Mehapomagači</title>
-  </programme>
-  <programme start="20261222100700 +0000" stop="20261222101100 +0000" channel="HRT3.hr@SD">
-    <title>Alisin dnevnik</title>
-  </programme>
-  <programme start="20261222101100 +0000" stop="20261222102200 +0000" channel="HRT3.hr@SD">
-    <title>Billy hrčak kauboj</title>
-  </programme>
-  <programme start="20261222102200 +0000" stop="20261222103400 +0000" channel="HRT3.hr@SD">
-    <title>Zouk</title>
-  </programme>
-  <programme start="20261222103400 +0000" stop="20261222104500 +0000" channel="HRT3.hr@SD">
-    <title>Zvrko ide u Čudosvijet</title>
-  </programme>
-  <programme start="20261222104500 +0000" stop="20261222104900 +0000" channel="HRT3.hr@SD">
-    <title>Pjesmica Čupava glava</title>
-  </programme>
-  <programme start="20261222104900 +0000" stop="20261222105200 +0000" channel="HRT3.hr@SD">
-    <title>Mališani</title>
-  </programme>
-  <programme start="20261222105200 +0000" stop="20261222110300 +0000" channel="HRT3.hr@SD">
-    <title>123 Brojčići</title>
-  </programme>
-  <programme start="20261222110300 +0000" stop="20261222110500 +0000" channel="HRT3.hr@SD">
-    <title>Atletikus</title>
-  </programme>
-  <programme start="20261222110500 +0000" stop="20261222111200 +0000" channel="HRT3.hr@SD">
-    <title>Medo Grizli i male napasti</title>
-  </programme>
-  <programme start="20261222111200 +0000" stop="20261222113900 +0000" channel="HRT3.hr@SD">
-    <title>Psići u ophodnji</title>
-  </programme>
-  <programme start="20261222113900 +0000" stop="20261222114100 +0000" channel="HRT3.hr@SD">
-    <title>Pjesmica Din - don</title>
-  </programme>
-  <programme start="20261222114100 +0000" stop="20261222115500 +0000" channel="HRT3.hr@SD">
-    <title>Andyjeve divlje pustolovine</title>
-  </programme>
-  <programme start="20261222115500 +0000" stop="20261222115900 +0000" channel="HRT3.hr@SD">
-    <title>Juhuhu</title>
-  </programme>
-  <programme start="20261222115900 +0000" stop="20261222123200 +0000" channel="HRT3.hr@SD">
-    <title>Marijine sestre</title>
-  </programme>
-  <programme start="20261222123200 +0000" stop="20261222130000 +0000" channel="HRT3.hr@SD">
-    <title>Hrvatska moj izbor: Eugen i Hrvoje</title>
-  </programme>
-  <programme start="20261222130000 +0000" stop="20261222143400 +0000" channel="HRT3.hr@SD">
-    <title>Kruh, ljubav i ljubomora</title>
-  </programme>
-  <programme start="20261222143400 +0000" stop="20261222162500 +0000" channel="HRT3.hr@SD">
-    <title>Duboki san</title>
-  </programme>
-  <programme start="20261222162500 +0000" stop="20261222170000 +0000" channel="HRT3.hr@SD">
-    <title>Sicanje bocanje tetoviranje</title>
-  </programme>
-  <programme start="20261222170000 +0000" stop="20261222175200 +0000" channel="HRT3.hr@SD">
-    <title>Animatik: Božićna emisija</title>
-  </programme>
-  <programme start="20261222175200 +0000" stop="20261222191000 +0000" channel="HRT3.hr@SD">
-    <title>Vrijeme je za jazz: Saudade, fado jazz</title>
-  </programme>
-  <programme start="20261222191000 +0000" stop="20261222200200 +0000" channel="HRT3.hr@SD">
-    <title>Tajna Vižule</title>
-  </programme>
-  <programme start="20261222200200 +0000" stop="20261222205000 +0000" channel="HRT3.hr@SD">
-    <title>Fargo</title>
-  </programme>
-  <programme start="20261222205000 +0000" stop="20261222223000 +0000" channel="HRT3.hr@SD">
-    <title>Sedam godina vjernosti</title>
-  </programme>
-  <programme start="20261220155000 +0000" stop="20261220163000 +0000" channel="LibertasTV.hr">
-    <title>Veterinarska ordinacija</title>
+  <programme start="20261222223500 +0000" stop="20261222232000 +0000" channel="HRT2.hr@SD">
+    <title>Will Trent</title>
   </programme>
   <programme start="20261220163000 +0000" stop="20261220170000 +0000" channel="LibertasTV.hr">
     <title>PREGLED TJEDNA</title>
@@ -1271,9 +847,6 @@
   </programme>
   <programme start="20261222213000 +0000" stop="20261222230000 +0000" channel="LibertasTV.hr">
     <title>DOBRA VIBRA</title>
-  </programme>
-  <programme start="20261220155000 +0000" stop="20261220163000 +0000" channel="PlavaVinkovacka.hr">
-    <title>REPORTAZA</title>
   </programme>
   <programme start="20261220163000 +0000" stop="20261220170000 +0000" channel="PlavaVinkovacka.hr">
     <title>Odaberi zdravlje</title>
@@ -1923,171 +1496,6 @@
   <programme start="20261222220000 +0000" stop="20261223010000 +0000" channel="SBTV.hr@SD">
     <title>Zapisano u zvijezdama</title>
   </programme>
-  <programme start="20261220160000 +0000" stop="20261220163000 +0000" channel="TVNova.hr@SD">
-    <title>Mali svijet</title>
-  </programme>
-  <programme start="20261220163000 +0000" stop="20261220170000 +0000" channel="TVNova.hr@SD">
-    <title>Odaberi zdravlje</title>
-  </programme>
-  <programme start="20261220170000 +0000" stop="20261220180000 +0000" channel="TVNova.hr@SD">
-    <title>Trajnaninenaj</title>
-  </programme>
-  <programme start="20261220180000 +0000" stop="20261220183000 +0000" channel="TVNova.hr@SD">
-    <title>Fažanska Kronika</title>
-  </programme>
-  <programme start="20261220183000 +0000" stop="20261220190000 +0000" channel="TVNova.hr@SD">
-    <title>Panoramica settimanale</title>
-  </programme>
-  <programme start="20261220190000 +0000" stop="20261220194500 +0000" channel="TVNova.hr@SD">
-    <title>Špica s Macanom</title>
-  </programme>
-  <programme start="20261220194500 +0000" stop="20261220230500 +0000" channel="TVNova.hr@SD">
-    <title>Tv Aukcija</title>
-  </programme>
-  <programme start="20261220230500 +0000" stop="20261221020000 +0000" channel="TVNova.hr@SD">
-    <title>Kraj programa</title>
-  </programme>
-  <programme start="20261221081500 +0000" stop="20261221090000 +0000" channel="TVNova.hr@SD">
-    <title>TV prodaja</title>
-  </programme>
-  <programme start="20261221090000 +0000" stop="20261221091500 +0000" channel="TVNova.hr@SD">
-    <title>Zdravstveni Kod</title>
-  </programme>
-  <programme start="20261221091500 +0000" stop="20261221111500 +0000" channel="TVNova.hr@SD">
-    <title>VIP - Vijesti i pjesme</title>
-  </programme>
-  <programme start="20261221111500 +0000" stop="20261221120000 +0000" channel="TVNova.hr@SD">
-    <title>TV prodaja</title>
-  </programme>
-  <programme start="20261221120000 +0000" stop="20261221123000 +0000" channel="TVNova.hr@SD">
-    <title>Panoramica settimanale</title>
-  </programme>
-  <programme start="20261221123000 +0000" stop="20261221130000 +0000" channel="TVNova.hr@SD">
-    <title>Odaberi zdravlje</title>
-  </programme>
-  <programme start="20261221130000 +0000" stop="20261221140000 +0000" channel="TVNova.hr@SD">
-    <title>VIP - Vijesti i pjesme</title>
-  </programme>
-  <programme start="20261221140000 +0000" stop="20261221141500 +0000" channel="TVNova.hr@SD">
-    <title>Telegiornale</title>
-  </programme>
-  <programme start="20261221141500 +0000" stop="20261221150000 +0000" channel="TVNova.hr@SD">
-    <title>TV prodaja</title>
-  </programme>
-  <programme start="20261221150000 +0000" stop="20261221153000 +0000" channel="TVNova.hr@SD">
-    <title>Tragom bakarske baštine</title>
-  </programme>
-  <programme start="20261221153000 +0000" stop="20261221160000 +0000" channel="TVNova.hr@SD">
-    <title>Odaberi zdravlje</title>
-  </programme>
-  <programme start="20261221160000 +0000" stop="20261221163000 +0000" channel="TVNova.hr@SD">
-    <title>CineStar Film Info</title>
-  </programme>
-  <programme start="20261221163000 +0000" stop="20261221172000 +0000" channel="TVNova.hr@SD">
-    <title>N1 Pregled dana</title>
-  </programme>
-  <programme start="20261221172000 +0000" stop="20261221174500 +0000" channel="TVNova.hr@SD">
-    <title>Jurica Galić - Juka predstavlja</title>
-  </programme>
-  <programme start="20261221174500 +0000" stop="20261221180500 +0000" channel="TVNova.hr@SD">
-    <title>Telegiornale</title>
-  </programme>
-  <programme start="20261221180500 +0000" stop="20261221183000 +0000" channel="TVNova.hr@SD">
-    <title>Medulinska Kronika</title>
-  </programme>
-  <programme start="20261221183000 +0000" stop="20261221190000 +0000" channel="TVNova.hr@SD">
-    <title>Mi biramo za vas</title>
-  </programme>
-  <programme start="20261221190000 +0000" stop="20261221193000 +0000" channel="TVNova.hr@SD">
-    <title>Vijesti Istre i Kvarnera</title>
-  </programme>
-  <programme start="20261221193000 +0000" stop="20261221200000 +0000" channel="TVNova.hr@SD">
-    <title>Kronika Grada Labina</title>
-  </programme>
-  <programme start="20261221200000 +0000" stop="20261221220000 +0000" channel="TVNova.hr@SD">
-    <title>Tv Aukcija</title>
-  </programme>
-  <programme start="20261221220000 +0000" stop="20261222001000 +0000" channel="TVNova.hr@SD">
-    <title>Zapisano u zvijezdama</title>
-  </programme>
-  <programme start="20261222001000 +0000" stop="20261222030000 +0000" channel="TVNova.hr@SD">
-    <title>Kraj programa</title>
-  </programme>
-  <programme start="20261222081500 +0000" stop="20261222090000 +0000" channel="TVNova.hr@SD">
-    <title>TV prodaja</title>
-  </programme>
-  <programme start="20261222090000 +0000" stop="20261222091500 +0000" channel="TVNova.hr@SD">
-    <title>Zdravstveni Kod</title>
-  </programme>
-  <programme start="20261222091500 +0000" stop="20261222111500 +0000" channel="TVNova.hr@SD">
-    <title>VIP - Vijesti i pjesme</title>
-  </programme>
-  <programme start="20261222111500 +0000" stop="20261222120000 +0000" channel="TVNova.hr@SD">
-    <title>TV prodaja</title>
-  </programme>
-  <programme start="20261222120000 +0000" stop="20261222123000 +0000" channel="TVNova.hr@SD">
-    <title>Fažanska Kronika</title>
-  </programme>
-  <programme start="20261222123000 +0000" stop="20261222130000 +0000" channel="TVNova.hr@SD">
-    <title>Odaberi zdravlje</title>
-  </programme>
-  <programme start="20261222130000 +0000" stop="20261222140000 +0000" channel="TVNova.hr@SD">
-    <title>VIP - Vijesti i pjesme</title>
-  </programme>
-  <programme start="20261222140000 +0000" stop="20261222141500 +0000" channel="TVNova.hr@SD">
-    <title>Telegiornale</title>
-  </programme>
-  <programme start="20261222141500 +0000" stop="20261222150000 +0000" channel="TVNova.hr@SD">
-    <title>TV prodaja</title>
-  </programme>
-  <programme start="20261222150000 +0000" stop="20261222160000 +0000" channel="TVNova.hr@SD">
-    <title>Volin te Istro</title>
-  </programme>
-  <programme start="20261222160000 +0000" stop="20261222163000 +0000" channel="TVNova.hr@SD">
-    <title>Kronika Grada Labina</title>
-  </programme>
-  <programme start="20261222163000 +0000" stop="20261222173000 +0000" channel="TVNova.hr@SD">
-    <title>N1 Pregled dana</title>
-  </programme>
-  <programme start="20261222173000 +0000" stop="20261222174500 +0000" channel="TVNova.hr@SD">
-    <title>Jurica Galić - Juka predstavlja</title>
-  </programme>
-  <programme start="20261222174500 +0000" stop="20261222180500 +0000" channel="TVNova.hr@SD">
-    <title>Telegiornale</title>
-  </programme>
-  <programme start="20261222180500 +0000" stop="20261222183000 +0000" channel="TVNova.hr@SD">
-    <title>Forum 1</title>
-  </programme>
-  <programme start="20261222183000 +0000" stop="20261222190000 +0000" channel="TVNova.hr@SD">
-    <title>Mi biramo za vas</title>
-  </programme>
-  <programme start="20261222190000 +0000" stop="20261222193000 +0000" channel="TVNova.hr@SD">
-    <title>Vijesti Istre i Kvarnera</title>
-  </programme>
-  <programme start="20261222193000 +0000" stop="20261222200000 +0000" channel="TVNova.hr@SD">
-    <title>Zapadna strana</title>
-  </programme>
-  <programme start="20261222200000 +0000" stop="20261222203000 +0000" channel="TVNova.hr@SD">
-    <title>Artistra</title>
-  </programme>
-  <programme start="20261222203000 +0000" stop="20261222210000 +0000" channel="TVNova.hr@SD">
-    <title>Indeks</title>
-  </programme>
-  <programme start="20261222210000 +0000" stop="20261222213000 +0000" channel="TVNova.hr@SD">
-    <title>Energetska medicina</title>
-  </programme>
-  <programme start="20261222213000 +0000" stop="20261222220000 +0000" channel="TVNova.hr@SD">
-    <title>Vijesti Istre i Kvarnera</title>
-  </programme>
-  <programme start="20261222220000 +0000" stop="20261223001000 +0000" channel="TVNova.hr@SD">
-    <title>Zapisano u zvijezdama</title>
-  </programme>
-  <programme start="20261220160000 +0000" stop="20261220162200 +0000" channel="N1.hr">
-    <title>Movie top ten</title>
-  </programme>
-  <programme start="20261220162200 +0000" stop="20261220163000 +0000" channel="N1.hr">
-    <title>Vremenska prognoza</title>
-  </programme>
   <programme start="20261220163000 +0000" stop="20261220170000 +0000" channel="N1.hr">
     <title>DW Tomorrow today</title>
   </programme>
@@ -2346,8 +1754,8 @@
   <programme start="20261222220000 +0000" stop="20261222223000 +0000" channel="N1.hr">
     <title>DW Euromaxx</title>
   </programme>
-  <programme start="20261220155500 +0000" stop="20261220162500 +0000" channel="TVJadran.hr@SD">
-    <title>Odaberi zdravlje</title>
+  <programme start="20261222223000 +0000" stop="20261222230000 +0000" channel="N1.hr">
+    <title>Movie top ten</title>
   </programme>
   <programme start="20261220162500 +0000" stop="20261220165000 +0000" channel="TVJadran.hr@SD">
     <title>TROGIRSKI TJEDAN</title>
@@ -2617,6 +2025,591 @@
     <title>TELETRGOVINA IZLOG</title>
   </programme>
   <programme start="20261222220000 +0000" stop="20261223010000 +0000" channel="TVJadran.hr@SD">
+    <title>Zapisano u zvijezdama</title>
+  </programme>
+  <programme start="20261220160000 +0000" stop="20261220175700 +0000" channel="HRT3.hr@SD">
+    <title>Obračun kod O. K. korala</title>
+  </programme>
+  <programme start="20261220175700 +0000" stop="20261220184400 +0000" channel="HRT3.hr@SD">
+    <title>Vrijeme je za jazz: Horizons, Alex Sipiagin i Jazz orkestar HRT-a</title>
+  </programme>
+  <programme start="20261220184400 +0000" stop="20261220191000 +0000" channel="HRT3.hr@SD">
+    <title>Trbuh Zagreba</title>
+  </programme>
+  <programme start="20261220191000 +0000" stop="20261220200500 +0000" channel="HRT3.hr@SD">
+    <title>Svi smo mi Dudeki</title>
+  </programme>
+  <programme start="20261220200500 +0000" stop="20261220224100 +0000" channel="HRT3.hr@SD">
+    <title>Vodimo vas ... Giuseppe Verdi: Aida, opera - HNK Zagreb</title>
+  </programme>
+  <programme start="20261220224100 +0000" stop="20261220233700 +0000" channel="HRT3.hr@SD">
+    <title>Na rubu znanosti: TRE - metoda otpuštanja napetosti</title>
+  </programme>
+  <programme start="20261220233700 +0000" stop="20261221011300 +0000" channel="HRT3.hr@SD">
+    <title>Andrea Bocelli: 30 godina glazbe</title>
+  </programme>
+  <programme start="20261221011300 +0000" stop="20261221031300 +0000" channel="HRT3.hr@SD">
+    <title>Obračun kod O. K. korala</title>
+  </programme>
+  <programme start="20261221031300 +0000" stop="20261221040300 +0000" channel="HRT3.hr@SD">
+    <title>Ovo je umjetnost: Samoća</title>
+  </programme>
+  <programme start="20261221040300 +0000" stop="20261221043300 +0000" channel="HRT3.hr@SD">
+    <title>Ljevaonica umjetnina</title>
+  </programme>
+  <programme start="20261221043300 +0000" stop="20261221050000 +0000" channel="HRT3.hr@SD">
+    <title>Hrvatska moj izbor: David i Damian</title>
+  </programme>
+  <programme start="20261221050000 +0000" stop="20261221053000 +0000" channel="HRT3.hr@SD">
+    <title>Čigrom oko svijeta: Od Madeire do Jadrana</title>
+  </programme>
+  <programme start="20261221053000 +0000" stop="20261221053200 +0000" channel="HRT3.hr@SD">
+    <title>Juhuhu</title>
+  </programme>
+  <programme start="20261221053200 +0000" stop="20261221053500 +0000" channel="HRT3.hr@SD">
+    <title>Sićušna čuda</title>
+  </programme>
+  <programme start="20261221053500 +0000" stop="20261221055700 +0000" channel="HRT3.hr@SD">
+    <title>Psići u ophodnji</title>
+  </programme>
+  <programme start="20261221055700 +0000" stop="20261221061100 +0000" channel="HRT3.hr@SD">
+    <title>Zabavljajmo se brojevima</title>
+  </programme>
+  <programme start="20261221061100 +0000" stop="20261221061600 +0000" channel="HRT3.hr@SD">
+    <title>Zagonetni slučajevi Elma i Tanga</title>
+  </programme>
+  <programme start="20261221061600 +0000" stop="20261221062500 +0000" channel="HRT3.hr@SD">
+    <title>Micka i Hlačko</title>
+  </programme>
+  <programme start="20261221062500 +0000" stop="20261221062700 +0000" channel="HRT3.hr@SD">
+    <title>Mališani</title>
+  </programme>
+  <programme start="20261221062700 +0000" stop="20261221063000 +0000" channel="HRT3.hr@SD">
+    <title>FUJ - Fina Ukusna Jela: Mađarska voćna juha</title>
+  </programme>
+  <programme start="20261221063000 +0000" stop="20261221063700 +0000" channel="HRT3.hr@SD">
+    <title>Bluey</title>
+  </programme>
+  <programme start="20261221063700 +0000" stop="20261221064400 +0000" channel="HRT3.hr@SD">
+    <title>Pip i Popi</title>
+  </programme>
+  <programme start="20261221064400 +0000" stop="20261221065000 +0000" channel="HRT3.hr@SD">
+    <title>Pip i Popi</title>
+  </programme>
+  <programme start="20261221065000 +0000" stop="20261221065700 +0000" channel="HRT3.hr@SD">
+    <title>Drvo i pčela</title>
+  </programme>
+  <programme start="20261221065700 +0000" stop="20261221070000 +0000" channel="HRT3.hr@SD">
+    <title>Hu Hu pjesmica: Rudolfić - Božić je kad smo zajedno</title>
+  </programme>
+  <programme start="20261221070000 +0000" stop="20261221071100 +0000" channel="HRT3.hr@SD">
+    <title>Hej Dagi</title>
+  </programme>
+  <programme start="20261221071100 +0000" stop="20261221071600 +0000" channel="HRT3.hr@SD">
+    <title>Kockice brojalice</title>
+  </programme>
+  <programme start="20261221071600 +0000" stop="20261221072100 +0000" channel="HRT3.hr@SD">
+    <title>Peppa Praščić</title>
+  </programme>
+  <programme start="20261221072100 +0000" stop="20261221072900 +0000" channel="HRT3.hr@SD">
+    <title>Sretni grad</title>
+  </programme>
+  <programme start="20261221072900 +0000" stop="20261221074100 +0000" channel="HRT3.hr@SD">
+    <title>Susjedstvo tigrića Daniela</title>
+  </programme>
+  <programme start="20261221074100 +0000" stop="20261221075400 +0000" channel="HRT3.hr@SD">
+    <title>Susjedstvo tigrića Daniela</title>
+  </programme>
+  <programme start="20261221075400 +0000" stop="20261221075900 +0000" channel="HRT3.hr@SD">
+    <title>Pjesmica To je moje, moje</title>
+  </programme>
+  <programme start="20261221075900 +0000" stop="20261221081600 +0000" channel="HRT3.hr@SD">
+    <title>Mehapomagači</title>
+  </programme>
+  <programme start="20261221081600 +0000" stop="20261221082300 +0000" channel="HRT3.hr@SD">
+    <title>Ljubavno čudovište</title>
+  </programme>
+  <programme start="20261221082300 +0000" stop="20261221082500 +0000" channel="HRT3.hr@SD">
+    <title>Pjesmica Čupava glava</title>
+  </programme>
+  <programme start="20261221082500 +0000" stop="20261221084000 +0000" channel="HRT3.hr@SD">
+    <title>Dinoranč</title>
+  </programme>
+  <programme start="20261221084000 +0000" stop="20261221084200 +0000" channel="HRT3.hr@SD">
+    <title>Pjesmica Din - don</title>
+  </programme>
+  <programme start="20261221084200 +0000" stop="20261221084800 +0000" channel="HRT3.hr@SD">
+    <title>Zagonetni slučajevi Elma i Tanga</title>
+  </programme>
+  <programme start="20261221084800 +0000" stop="20261221090000 +0000" channel="HRT3.hr@SD">
+    <title>Zabavljajmo se brojevima</title>
+  </programme>
+  <programme start="20261221090000 +0000" stop="20261221090700 +0000" channel="HRT3.hr@SD">
+    <title>Bluey</title>
+  </programme>
+  <programme start="20261221090700 +0000" stop="20261221091400 +0000" channel="HRT3.hr@SD">
+    <title>Pip i Popi</title>
+  </programme>
+  <programme start="20261221091400 +0000" stop="20261221092100 +0000" channel="HRT3.hr@SD">
+    <title>Hej Dagi</title>
+  </programme>
+  <programme start="20261221092100 +0000" stop="20261221092800 +0000" channel="HRT3.hr@SD">
+    <title>Hu Hu: Božićni vlak</title>
+  </programme>
+  <programme start="20261221092800 +0000" stop="20261221093100 +0000" channel="HRT3.hr@SD">
+    <title>Mišo i Robin - pjesmica: Dolazi nam Božić</title>
+  </programme>
+  <programme start="20261221093100 +0000" stop="20261221093400 +0000" channel="HRT3.hr@SD">
+    <title>Mališani</title>
+  </programme>
+  <programme start="20261221093400 +0000" stop="20261221093900 +0000" channel="HRT3.hr@SD">
+    <title>Kockice brojalice</title>
+  </programme>
+  <programme start="20261221093900 +0000" stop="20261221094800 +0000" channel="HRT3.hr@SD">
+    <title>Volim životinje: Guska</title>
+  </programme>
+  <programme start="20261221094800 +0000" stop="20261221095000 +0000" channel="HRT3.hr@SD">
+    <title>Pjesmica To je moje, moje</title>
+  </programme>
+  <programme start="20261221095000 +0000" stop="20261221095500 +0000" channel="HRT3.hr@SD">
+    <title>Peppa Praščić</title>
+  </programme>
+  <programme start="20261221095500 +0000" stop="20261221100800 +0000" channel="HRT3.hr@SD">
+    <title>Mehapomagači</title>
+  </programme>
+  <programme start="20261221100800 +0000" stop="20261221101200 +0000" channel="HRT3.hr@SD">
+    <title>Alisin dnevnik</title>
+  </programme>
+  <programme start="20261221101200 +0000" stop="20261221102300 +0000" channel="HRT3.hr@SD">
+    <title>Billy hrčak kauboj</title>
+  </programme>
+  <programme start="20261221102300 +0000" stop="20261221103500 +0000" channel="HRT3.hr@SD">
+    <title>Zouk</title>
+  </programme>
+  <programme start="20261221103500 +0000" stop="20261221104600 +0000" channel="HRT3.hr@SD">
+    <title>Zvrko ide u Čudosvijet</title>
+  </programme>
+  <programme start="20261221104600 +0000" stop="20261221105000 +0000" channel="HRT3.hr@SD">
+    <title>Pjesmica Čupava glava</title>
+  </programme>
+  <programme start="20261221105000 +0000" stop="20261221105300 +0000" channel="HRT3.hr@SD">
+    <title>Mališani</title>
+  </programme>
+  <programme start="20261221105300 +0000" stop="20261221110400 +0000" channel="HRT3.hr@SD">
+    <title>123 Brojčići</title>
+  </programme>
+  <programme start="20261221110400 +0000" stop="20261221110700 +0000" channel="HRT3.hr@SD">
+    <title>Atletikus</title>
+  </programme>
+  <programme start="20261221110700 +0000" stop="20261221111400 +0000" channel="HRT3.hr@SD">
+    <title>Medo Grizli i male napasti</title>
+  </programme>
+  <programme start="20261221111400 +0000" stop="20261221114100 +0000" channel="HRT3.hr@SD">
+    <title>Psići u ophodnji</title>
+  </programme>
+  <programme start="20261221114100 +0000" stop="20261221114300 +0000" channel="HRT3.hr@SD">
+    <title>Pjesmica Din - don</title>
+  </programme>
+  <programme start="20261221114300 +0000" stop="20261221115800 +0000" channel="HRT3.hr@SD">
+    <title>Andyjeve divlje pustolovine</title>
+  </programme>
+  <programme start="20261221115800 +0000" stop="20261221120100 +0000" channel="HRT3.hr@SD">
+    <title>Juhuhu</title>
+  </programme>
+  <programme start="20261221120100 +0000" stop="20261221122800 +0000" channel="HRT3.hr@SD">
+    <title>Čigrom oko svijeta: Od Madeire do Jadrana</title>
+  </programme>
+  <programme start="20261221122800 +0000" stop="20261221125500 +0000" channel="HRT3.hr@SD">
+    <title>Hrvatska moj izbor: David i Damian</title>
+  </programme>
+  <programme start="20261221125500 +0000" stop="20261221142300 +0000" channel="HRT3.hr@SD">
+    <title>Kruh, ljubav i fantazija</title>
+  </programme>
+  <programme start="20261221142300 +0000" stop="20261221160000 +0000" channel="HRT3.hr@SD">
+    <title>Casablanca</title>
+  </programme>
+  <programme start="20261221160000 +0000" stop="20261221170100 +0000" channel="HRT3.hr@SD">
+    <title>Peti dan</title>
+  </programme>
+  <programme start="20261221170100 +0000" stop="20261221175400 +0000" channel="HRT3.hr@SD">
+    <title>Na rubu znanosti: TRE - metoda otpuštanja napetosti</title>
+  </programme>
+  <programme start="20261221175400 +0000" stop="20261221191000 +0000" channel="HRT3.hr@SD">
+    <title>LADO 75 - Svečani godišnji koncert ansambla Lado</title>
+  </programme>
+  <programme start="20261221191000 +0000" stop="20261221200200 +0000" channel="HRT3.hr@SD">
+    <title>Animatik: Božićna emisija</title>
+  </programme>
+  <programme start="20261221200200 +0000" stop="20261221205700 +0000" channel="HRT3.hr@SD">
+    <title>Fargo</title>
+  </programme>
+  <programme start="20261221205700 +0000" stop="20261221231100 +0000" channel="HRT3.hr@SD">
+    <title>Filmovi P.P.Pasolinija: Evanđelje po Mateju</title>
+  </programme>
+  <programme start="20261221231100 +0000" stop="20261222005600 +0000" channel="HRT3.hr@SD">
+    <title>Filmovi Al Bana i Romine Power: Okupani suncem</title>
+  </programme>
+  <programme start="20261222005600 +0000" stop="20261222022500 +0000" channel="HRT3.hr@SD">
+    <title>Kruh, ljubav i fantazija</title>
+  </programme>
+  <programme start="20261222022500 +0000" stop="20261222033900 +0000" channel="HRT3.hr@SD">
+    <title>LADO 75 - Svečani godišnji koncert ansambla Lado</title>
+  </programme>
+  <programme start="20261222033900 +0000" stop="20261222035100 +0000" channel="HRT3.hr@SD">
+    <title>Fotografija u Hrvatskoj</title>
+  </programme>
+  <programme start="20261222035100 +0000" stop="20261222042900 +0000" channel="HRT3.hr@SD">
+    <title>Sicanje bocanje tetoviranje</title>
+  </programme>
+  <programme start="20261222042900 +0000" stop="20261222045600 +0000" channel="HRT3.hr@SD">
+    <title>Hrvatska moj izbor: Eugen i Hrvoje</title>
+  </programme>
+  <programme start="20261222045600 +0000" stop="20261222053000 +0000" channel="HRT3.hr@SD">
+    <title>Marijine sestre</title>
+  </programme>
+  <programme start="20261222053000 +0000" stop="20261222053200 +0000" channel="HRT3.hr@SD">
+    <title>Juhuhu</title>
+  </programme>
+  <programme start="20261222053200 +0000" stop="20261222053500 +0000" channel="HRT3.hr@SD">
+    <title>Sićušna čuda</title>
+  </programme>
+  <programme start="20261222053500 +0000" stop="20261222055800 +0000" channel="HRT3.hr@SD">
+    <title>Psići u ophodnji</title>
+  </programme>
+  <programme start="20261222055800 +0000" stop="20261222061100 +0000" channel="HRT3.hr@SD">
+    <title>Zabavljajmo se brojevima</title>
+  </programme>
+  <programme start="20261222061100 +0000" stop="20261222061600 +0000" channel="HRT3.hr@SD">
+    <title>Zagonetni slučajevi Elma i Tanga</title>
+  </programme>
+  <programme start="20261222061600 +0000" stop="20261222062500 +0000" channel="HRT3.hr@SD">
+    <title>Micka i Hlačko</title>
+  </programme>
+  <programme start="20261222062500 +0000" stop="20261222062700 +0000" channel="HRT3.hr@SD">
+    <title>Mališani</title>
+  </programme>
+  <programme start="20261222062700 +0000" stop="20261222062900 +0000" channel="HRT3.hr@SD">
+    <title>Pjesmica Din - don</title>
+  </programme>
+  <programme start="20261222062900 +0000" stop="20261222063200 +0000" channel="HRT3.hr@SD">
+    <title>FUJ - Fina Ukusna Jela: Tortilje s brusnicama</title>
+  </programme>
+  <programme start="20261222063200 +0000" stop="20261222063900 +0000" channel="HRT3.hr@SD">
+    <title>Bluey</title>
+  </programme>
+  <programme start="20261222063900 +0000" stop="20261222064600 +0000" channel="HRT3.hr@SD">
+    <title>Pip i Popi</title>
+  </programme>
+  <programme start="20261222064600 +0000" stop="20261222065100 +0000" channel="HRT3.hr@SD">
+    <title>Pip i Popi</title>
+  </programme>
+  <programme start="20261222065100 +0000" stop="20261222070200 +0000" channel="HRT3.hr@SD">
+    <title>Pepe, Bubi i Lu kod dr. Zdravke: Boli me trbuh</title>
+  </programme>
+  <programme start="20261222070200 +0000" stop="20261222070600 +0000" channel="HRT3.hr@SD">
+    <title>Mišo i Robin - pjesmica: Dolazi nam Božić</title>
+  </programme>
+  <programme start="20261222070600 +0000" stop="20261222071500 +0000" channel="HRT3.hr@SD">
+    <title>Hej Dagi</title>
+  </programme>
+  <programme start="20261222071500 +0000" stop="20261222072100 +0000" channel="HRT3.hr@SD">
+    <title>Kockice brojalice</title>
+  </programme>
+  <programme start="20261222072100 +0000" stop="20261222072600 +0000" channel="HRT3.hr@SD">
+    <title>Peppa Praščić</title>
+  </programme>
+  <programme start="20261222072600 +0000" stop="20261222073300 +0000" channel="HRT3.hr@SD">
+    <title>Sretni grad</title>
+  </programme>
+  <programme start="20261222073300 +0000" stop="20261222074500 +0000" channel="HRT3.hr@SD">
+    <title>Susjedstvo tigrića Daniela</title>
+  </programme>
+  <programme start="20261222074500 +0000" stop="20261222075700 +0000" channel="HRT3.hr@SD">
+    <title>Susjedstvo tigrića Daniela</title>
+  </programme>
+  <programme start="20261222075700 +0000" stop="20261222080200 +0000" channel="HRT3.hr@SD">
+    <title>Pjesmica To je moje, moje</title>
+  </programme>
+  <programme start="20261222080200 +0000" stop="20261222081800 +0000" channel="HRT3.hr@SD">
+    <title>Mehapomagači</title>
+  </programme>
+  <programme start="20261222081800 +0000" stop="20261222082500 +0000" channel="HRT3.hr@SD">
+    <title>Ljubavno čudovište</title>
+  </programme>
+  <programme start="20261222082500 +0000" stop="20261222082700 +0000" channel="HRT3.hr@SD">
+    <title>Pjesmica Čupava glava</title>
+  </programme>
+  <programme start="20261222082700 +0000" stop="20261222084100 +0000" channel="HRT3.hr@SD">
+    <title>Dinoranč</title>
+  </programme>
+  <programme start="20261222084100 +0000" stop="20261222084300 +0000" channel="HRT3.hr@SD">
+    <title>Pjesmica Din - don</title>
+  </programme>
+  <programme start="20261222084300 +0000" stop="20261222084900 +0000" channel="HRT3.hr@SD">
+    <title>Zagonetni slučajevi Elma i Tanga</title>
+  </programme>
+  <programme start="20261222084900 +0000" stop="20261222090100 +0000" channel="HRT3.hr@SD">
+    <title>Zabavljajmo se brojevima</title>
+  </programme>
+  <programme start="20261222090100 +0000" stop="20261222090800 +0000" channel="HRT3.hr@SD">
+    <title>Bluey</title>
+  </programme>
+  <programme start="20261222090800 +0000" stop="20261222091500 +0000" channel="HRT3.hr@SD">
+    <title>Pip i Popi</title>
+  </programme>
+  <programme start="20261222091500 +0000" stop="20261222092200 +0000" channel="HRT3.hr@SD">
+    <title>Hej Dagi</title>
+  </programme>
+  <programme start="20261222092200 +0000" stop="20261222092900 +0000" channel="HRT3.hr@SD">
+    <title>La i Bu: Božić</title>
+  </programme>
+  <programme start="20261222092900 +0000" stop="20261222093100 +0000" channel="HRT3.hr@SD">
+    <title>Mišo i Robin - pjesmica: Snježna potjera</title>
+  </programme>
+  <programme start="20261222093100 +0000" stop="20261222093400 +0000" channel="HRT3.hr@SD">
+    <title>Mališani</title>
+  </programme>
+  <programme start="20261222093400 +0000" stop="20261222094000 +0000" channel="HRT3.hr@SD">
+    <title>Kockice brojalice</title>
+  </programme>
+  <programme start="20261222094000 +0000" stop="20261222094700 +0000" channel="HRT3.hr@SD">
+    <title>Volim životinje: Svinja</title>
+  </programme>
+  <programme start="20261222094700 +0000" stop="20261222094900 +0000" channel="HRT3.hr@SD">
+    <title>Pjesmica To je moje, moje</title>
+  </programme>
+  <programme start="20261222094900 +0000" stop="20261222095400 +0000" channel="HRT3.hr@SD">
+    <title>Peppa Praščić</title>
+  </programme>
+  <programme start="20261222095400 +0000" stop="20261222100700 +0000" channel="HRT3.hr@SD">
+    <title>Mehapomagači</title>
+  </programme>
+  <programme start="20261222100700 +0000" stop="20261222101100 +0000" channel="HRT3.hr@SD">
+    <title>Alisin dnevnik</title>
+  </programme>
+  <programme start="20261222101100 +0000" stop="20261222102200 +0000" channel="HRT3.hr@SD">
+    <title>Billy hrčak kauboj</title>
+  </programme>
+  <programme start="20261222102200 +0000" stop="20261222103400 +0000" channel="HRT3.hr@SD">
+    <title>Zouk</title>
+  </programme>
+  <programme start="20261222103400 +0000" stop="20261222104500 +0000" channel="HRT3.hr@SD">
+    <title>Zvrko ide u Čudosvijet</title>
+  </programme>
+  <programme start="20261222104500 +0000" stop="20261222104900 +0000" channel="HRT3.hr@SD">
+    <title>Pjesmica Čupava glava</title>
+  </programme>
+  <programme start="20261222104900 +0000" stop="20261222105200 +0000" channel="HRT3.hr@SD">
+    <title>Mališani</title>
+  </programme>
+  <programme start="20261222105200 +0000" stop="20261222110300 +0000" channel="HRT3.hr@SD">
+    <title>123 Brojčići</title>
+  </programme>
+  <programme start="20261222110300 +0000" stop="20261222110500 +0000" channel="HRT3.hr@SD">
+    <title>Atletikus</title>
+  </programme>
+  <programme start="20261222110500 +0000" stop="20261222111200 +0000" channel="HRT3.hr@SD">
+    <title>Medo Grizli i male napasti</title>
+  </programme>
+  <programme start="20261222111200 +0000" stop="20261222113900 +0000" channel="HRT3.hr@SD">
+    <title>Psići u ophodnji</title>
+  </programme>
+  <programme start="20261222113900 +0000" stop="20261222114100 +0000" channel="HRT3.hr@SD">
+    <title>Pjesmica Din - don</title>
+  </programme>
+  <programme start="20261222114100 +0000" stop="20261222115500 +0000" channel="HRT3.hr@SD">
+    <title>Andyjeve divlje pustolovine</title>
+  </programme>
+  <programme start="20261222115500 +0000" stop="20261222115900 +0000" channel="HRT3.hr@SD">
+    <title>Juhuhu</title>
+  </programme>
+  <programme start="20261222115900 +0000" stop="20261222123200 +0000" channel="HRT3.hr@SD">
+    <title>Marijine sestre</title>
+  </programme>
+  <programme start="20261222123200 +0000" stop="20261222130000 +0000" channel="HRT3.hr@SD">
+    <title>Hrvatska moj izbor: Eugen i Hrvoje</title>
+  </programme>
+  <programme start="20261222130000 +0000" stop="20261222143400 +0000" channel="HRT3.hr@SD">
+    <title>Kruh, ljubav i ljubomora</title>
+  </programme>
+  <programme start="20261222143400 +0000" stop="20261222162500 +0000" channel="HRT3.hr@SD">
+    <title>Duboki san</title>
+  </programme>
+  <programme start="20261222162500 +0000" stop="20261222170000 +0000" channel="HRT3.hr@SD">
+    <title>Sicanje bocanje tetoviranje</title>
+  </programme>
+  <programme start="20261222170000 +0000" stop="20261222175200 +0000" channel="HRT3.hr@SD">
+    <title>Animatik: Božićna emisija</title>
+  </programme>
+  <programme start="20261222175200 +0000" stop="20261222191000 +0000" channel="HRT3.hr@SD">
+    <title>Vrijeme je za jazz: Saudade, fado jazz</title>
+  </programme>
+  <programme start="20261222191000 +0000" stop="20261222200200 +0000" channel="HRT3.hr@SD">
+    <title>Tajna Vižule</title>
+  </programme>
+  <programme start="20261222200200 +0000" stop="20261222205000 +0000" channel="HRT3.hr@SD">
+    <title>Fargo</title>
+  </programme>
+  <programme start="20261222205000 +0000" stop="20261222223000 +0000" channel="HRT3.hr@SD">
+    <title>Sedam godina vjernosti</title>
+  </programme>
+  <programme start="20261222223000 +0000" stop="20261223000100 +0000" channel="HRT3.hr@SD">
+    <title>Za sve zlato svijeta</title>
+  </programme>
+  <programme start="20261220163000 +0000" stop="20261220170000 +0000" channel="TVNova.hr@SD">
+    <title>Odaberi zdravlje</title>
+  </programme>
+  <programme start="20261220170000 +0000" stop="20261220180000 +0000" channel="TVNova.hr@SD">
+    <title>Trajnaninenaj</title>
+  </programme>
+  <programme start="20261220180000 +0000" stop="20261220183000 +0000" channel="TVNova.hr@SD">
+    <title>Fažanska Kronika</title>
+  </programme>
+  <programme start="20261220183000 +0000" stop="20261220190000 +0000" channel="TVNova.hr@SD">
+    <title>Panoramica settimanale</title>
+  </programme>
+  <programme start="20261220190000 +0000" stop="20261220194500 +0000" channel="TVNova.hr@SD">
+    <title>Špica s Macanom</title>
+  </programme>
+  <programme start="20261220194500 +0000" stop="20261220230500 +0000" channel="TVNova.hr@SD">
+    <title>Tv Aukcija</title>
+  </programme>
+  <programme start="20261220230500 +0000" stop="20261221020000 +0000" channel="TVNova.hr@SD">
+    <title>Kraj programa</title>
+  </programme>
+  <programme start="20261221081500 +0000" stop="20261221090000 +0000" channel="TVNova.hr@SD">
+    <title>TV prodaja</title>
+  </programme>
+  <programme start="20261221090000 +0000" stop="20261221091500 +0000" channel="TVNova.hr@SD">
+    <title>Zdravstveni Kod</title>
+  </programme>
+  <programme start="20261221091500 +0000" stop="20261221111500 +0000" channel="TVNova.hr@SD">
+    <title>VIP - Vijesti i pjesme</title>
+  </programme>
+  <programme start="20261221111500 +0000" stop="20261221120000 +0000" channel="TVNova.hr@SD">
+    <title>TV prodaja</title>
+  </programme>
+  <programme start="20261221120000 +0000" stop="20261221123000 +0000" channel="TVNova.hr@SD">
+    <title>Panoramica settimanale</title>
+  </programme>
+  <programme start="20261221123000 +0000" stop="20261221130000 +0000" channel="TVNova.hr@SD">
+    <title>Odaberi zdravlje</title>
+  </programme>
+  <programme start="20261221130000 +0000" stop="20261221140000 +0000" channel="TVNova.hr@SD">
+    <title>VIP - Vijesti i pjesme</title>
+  </programme>
+  <programme start="20261221140000 +0000" stop="20261221141500 +0000" channel="TVNova.hr@SD">
+    <title>Telegiornale</title>
+  </programme>
+  <programme start="20261221141500 +0000" stop="20261221150000 +0000" channel="TVNova.hr@SD">
+    <title>TV prodaja</title>
+  </programme>
+  <programme start="20261221150000 +0000" stop="20261221153000 +0000" channel="TVNova.hr@SD">
+    <title>Tragom bakarske baštine</title>
+  </programme>
+  <programme start="20261221153000 +0000" stop="20261221160000 +0000" channel="TVNova.hr@SD">
+    <title>Odaberi zdravlje</title>
+  </programme>
+  <programme start="20261221160000 +0000" stop="20261221163000 +0000" channel="TVNova.hr@SD">
+    <title>CineStar Film Info</title>
+  </programme>
+  <programme start="20261221163000 +0000" stop="20261221172000 +0000" channel="TVNova.hr@SD">
+    <title>N1 Pregled dana</title>
+  </programme>
+  <programme start="20261221172000 +0000" stop="20261221174500 +0000" channel="TVNova.hr@SD">
+    <title>Jurica Galić - Juka predstavlja</title>
+  </programme>
+  <programme start="20261221174500 +0000" stop="20261221180500 +0000" channel="TVNova.hr@SD">
+    <title>Telegiornale</title>
+  </programme>
+  <programme start="20261221180500 +0000" stop="20261221183000 +0000" channel="TVNova.hr@SD">
+    <title>Medulinska Kronika</title>
+  </programme>
+  <programme start="20261221183000 +0000" stop="20261221190000 +0000" channel="TVNova.hr@SD">
+    <title>Mi biramo za vas</title>
+  </programme>
+  <programme start="20261221190000 +0000" stop="20261221193000 +0000" channel="TVNova.hr@SD">
+    <title>Vijesti Istre i Kvarnera</title>
+  </programme>
+  <programme start="20261221193000 +0000" stop="20261221200000 +0000" channel="TVNova.hr@SD">
+    <title>Kronika Grada Labina</title>
+  </programme>
+  <programme start="20261221200000 +0000" stop="20261221220000 +0000" channel="TVNova.hr@SD">
+    <title>Tv Aukcija</title>
+  </programme>
+  <programme start="20261221220000 +0000" stop="20261222001000 +0000" channel="TVNova.hr@SD">
+    <title>Zapisano u zvijezdama</title>
+  </programme>
+  <programme start="20261222001000 +0000" stop="20261222030000 +0000" channel="TVNova.hr@SD">
+    <title>Kraj programa</title>
+  </programme>
+  <programme start="20261222081500 +0000" stop="20261222090000 +0000" channel="TVNova.hr@SD">
+    <title>TV prodaja</title>
+  </programme>
+  <programme start="20261222090000 +0000" stop="20261222091500 +0000" channel="TVNova.hr@SD">
+    <title>Zdravstveni Kod</title>
+  </programme>
+  <programme start="20261222091500 +0000" stop="20261222111500 +0000" channel="TVNova.hr@SD">
+    <title>VIP - Vijesti i pjesme</title>
+  </programme>
+  <programme start="20261222111500 +0000" stop="20261222120000 +0000" channel="TVNova.hr@SD">
+    <title>TV prodaja</title>
+  </programme>
+  <programme start="20261222120000 +0000" stop="20261222123000 +0000" channel="TVNova.hr@SD">
+    <title>Fažanska Kronika</title>
+  </programme>
+  <programme start="20261222123000 +0000" stop="20261222130000 +0000" channel="TVNova.hr@SD">
+    <title>Odaberi zdravlje</title>
+  </programme>
+  <programme start="20261222130000 +0000" stop="20261222140000 +0000" channel="TVNova.hr@SD">
+    <title>VIP - Vijesti i pjesme</title>
+  </programme>
+  <programme start="20261222140000 +0000" stop="20261222141500 +0000" channel="TVNova.hr@SD">
+    <title>Telegiornale</title>
+  </programme>
+  <programme start="20261222141500 +0000" stop="20261222150000 +0000" channel="TVNova.hr@SD">
+    <title>TV prodaja</title>
+  </programme>
+  <programme start="20261222150000 +0000" stop="20261222160000 +0000" channel="TVNova.hr@SD">
+    <title>Volin te Istro</title>
+  </programme>
+  <programme start="20261222160000 +0000" stop="20261222163000 +0000" channel="TVNova.hr@SD">
+    <title>Kronika Grada Labina</title>
+  </programme>
+  <programme start="20261222163000 +0000" stop="20261222173000 +0000" channel="TVNova.hr@SD">
+    <title>N1 Pregled dana</title>
+  </programme>
+  <programme start="20261222173000 +0000" stop="20261222174500 +0000" channel="TVNova.hr@SD">
+    <title>Jurica Galić - Juka predstavlja</title>
+  </programme>
+  <programme start="20261222174500 +0000" stop="20261222180500 +0000" channel="TVNova.hr@SD">
+    <title>Telegiornale</title>
+  </programme>
+  <programme start="20261222180500 +0000" stop="20261222183000 +0000" channel="TVNova.hr@SD">
+    <title>Forum 1</title>
+  </programme>
+  <programme start="20261222183000 +0000" stop="20261222190000 +0000" channel="TVNova.hr@SD">
+    <title>Mi biramo za vas</title>
+  </programme>
+  <programme start="20261222190000 +0000" stop="20261222193000 +0000" channel="TVNova.hr@SD">
+    <title>Vijesti Istre i Kvarnera</title>
+  </programme>
+  <programme start="20261222193000 +0000" stop="20261222200000 +0000" channel="TVNova.hr@SD">
+    <title>Zapadna strana</title>
+  </programme>
+  <programme start="20261222200000 +0000" stop="20261222203000 +0000" channel="TVNova.hr@SD">
+    <title>Artistra</title>
+  </programme>
+  <programme start="20261222203000 +0000" stop="20261222210000 +0000" channel="TVNova.hr@SD">
+    <title>Indeks</title>
+  </programme>
+  <programme start="20261222210000 +0000" stop="20261222213000 +0000" channel="TVNova.hr@SD">
+    <title>Energetska medicina</title>
+  </programme>
+  <programme start="20261222213000 +0000" stop="20261222220000 +0000" channel="TVNova.hr@SD">
+    <title>Vijesti Istre i Kvarnera</title>
+  </programme>
+  <programme start="20261222220000 +0000" stop="20261223001000 +0000" channel="TVNova.hr@SD">
     <title>Zapisano u zvijezdama</title>
   </programme>
 </tv>
