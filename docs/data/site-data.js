@@ -41,7 +41,7 @@ window.SITE_DATA = {
    "name": "AE_Channels.m3u",
    "description": "A&E and A+E Networks channels, linear and FAST.",
    "url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/AE_Channels.m3u",
-   "count": 260
+   "count": 266
   },
   "guide": {
    "name": "EPG/PremiumTV.xml",

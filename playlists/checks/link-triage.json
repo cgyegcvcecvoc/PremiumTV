@@ -1,58 +1,58 @@
 {
-  "run_id": "20261220T205039Z-3256",
-  "label": "12:53 PM recheck",
-  "started_utc": "2026-12-20T20:50:39Z",
+  "run_id": "20261220T212835Z-3078",
+  "label": "3:07 AM daily scrape (catch-up +13h 21m)",
+  "started_utc": "2026-12-20T21:28:35Z",
   "published_playlist": "playlists/PremiumTV.m3u",
-  "dead_total": 3058,
-  "unverified_total": 6559,
-  "dead_kept_by_other_link": 525,
-  "dead_lost_entries": 2533,
-  "dead_lost_stations": 2396,
-  "dead_lost_stations_with_candidates": 63,
+  "dead_total": 2863,
+  "unverified_total": 6986,
+  "dead_kept_by_other_link": 494,
+  "dead_lost_entries": 2369,
+  "dead_lost_stations": 2290,
+  "dead_lost_stations_with_candidates": 34,
   "dead_by_source": [
     {
       "name": "iptv-org",
-      "count": 1044
+      "count": 1039
     },
     {
       "name": "plex-live",
-      "count": 482
+      "count": 417
     },
     {
       "name": "free-tv",
-      "count": 339
+      "count": 340
     },
     {
       "name": "aria-plus",
-      "count": 263
-    },
-    {
-      "name": "xtemus",
-      "count": 173
+      "count": 224
     },
     {
       "name": "samsung-tv-plus",
       "count": 167
     },
     {
-      "name": "openstream",
-      "count": 137
+      "name": "doms9",
+      "count": 123
     },
     {
-      "name": "doms9",
-      "count": 126
+      "name": "xtemus",
+      "count": 120
     },
     {
       "name": "BDIX-IPTV",
       "count": 110
     },
     {
+      "name": "openstream",
+      "count": 109
+    },
+    {
       "name": "tdtchannels",
-      "count": 73
+      "count": 72
     },
     {
       "name": "m3upt",
-      "count": 73
+      "count": 72
     },
     {
       "name": "matthuisman-mjh",
@@ -62,11 +62,11 @@
   "dead_by_reason": [
     {
       "name": "HTTP 404",
-      "count": 1839
+      "count": 1716
     },
     {
       "name": "html page, not a stream",
-      "count": 340
+      "count": 305
     },
     {
       "name": "quarantined: playlist only, HTTP 403",
@@ -74,15 +74,15 @@
     },
     {
       "name": "quarantined: HTTP 404",
-      "count": 148
+      "count": 150
     },
     {
       "name": "HTTP 400",
-      "count": 127
+      "count": 134
     },
     {
       "name": "quarantined: variant HTTP 404",
-      "count": 51
+      "count": 50
     },
     {
       "name": "quarantined: playlist only, HTTP 404",
@@ -90,15 +90,11 @@
     },
     {
       "name": "HTTP 410",
-      "count": 42
+      "count": 44
     },
     {
       "name": "quarantined: empty HLS playlist",
       "count": 38
-    },
-    {
-      "name": "HTTP 458",
-      "count": 36
     },
     {
       "name": "quarantined: playlist only, HTTP 400",
@@ -107,36 +103,40 @@
     {
       "name": "quarantined: connection refused",
       "count": 24
+    },
+    {
+      "name": "HTTP 451",
+      "count": 17
     }
   ],
   "unverified_by_source": [
     {
       "name": "iptv-org",
-      "count": 2104
+      "count": 2086
     },
     {
       "name": "plex-live",
-      "count": 1264
+      "count": 1547
     },
     {
       "name": "aria-plus",
-      "count": 1240
+      "count": 1281
     },
     {
       "name": "free-tv",
-      "count": 465
+      "count": 459
     },
     {
       "name": "BDIX-IPTV",
-      "count": 421
+      "count": 420
     },
     {
       "name": "doms9",
-      "count": 382
+      "count": 411
     },
     {
       "name": "samsung-tv-plus",
-      "count": 202
+      "count": 205
     },
     {
       "name": "tubi-live",
@@ -144,74 +144,74 @@
     },
     {
       "name": "openstream",
-      "count": 59
+      "count": 85
+    },
+    {
+      "name": "xtemus",
+      "count": 85
     },
     {
       "name": "israel-tv-plus",
-      "count": 56
+      "count": 58
     },
     {
-      "name": "aria",
-      "count": 52
-    },
-    {
-      "name": "matthuisman-mjh",
-      "count": 37
+      "name": "tdtchannels",
+      "count": 54
     }
   ],
   "unverified_by_reason": [
     {
       "name": "HTTP 403",
-      "count": 2206
+      "count": 2233
     },
     {
       "name": "TimeoutError",
-      "count": 1724
+      "count": 1688
     },
     {
       "name": "HTTP 429",
-      "count": 1278
+      "count": 1612
     },
     {
       "name": "gaierror",
-      "count": 413
+      "count": 421
     },
     {
       "name": "ConnectionRefusedError",
-      "count": 327
+      "count": 334
     },
     {
       "name": "HTTP 401",
-      "count": 267
-    },
-    {
-      "name": "SSLError",
-      "count": 100
-    },
-    {
-      "name": "HTTP 503",
-      "count": 78
-    },
-    {
-      "name": "RemoteDisconnected",
-      "count": 38
-    },
-    {
-      "name": "HTTP 504",
-      "count": 23
+      "count": 269
     },
     {
       "name": "OSError",
-      "count": 23
+      "count": 114
     },
     {
-      "name": "HTTP 500",
-      "count": 19
+      "name": "SSLError",
+      "count": 98
+    },
+    {
+      "name": "HTTP 503",
+      "count": 77
+    },
+    {
+      "name": "RemoteDisconnected",
+      "count": 35
+    },
+    {
+      "name": "HTTP 504",
+      "count": 22
+    },
+    {
+      "name": "HTTP 502",
+      "count": 22
     }
   ],
-  "unverified_retained_urls": 1509,
-  "unverified_station_kept": 2560,
-  "unverified_station_lost": 3999,
+  "unverified_retained_urls": 1758,
+  "unverified_station_kept": 2827,
+  "unverified_station_lost": 4159,
   "lost_stations": [
     {
       "key": "1hdsport1|ISRAEL",
@@ -327,6 +327,24 @@
       "source": "doms9",
       "reason": "HTTP 410",
       "url": "https://sportsbite.org/selfhost/cdn/s-2665ced79fac807bb9e0.m3u8?cdn=1",
+      "candidates": []
+    },
+    {
+      "key": "americanfootballdallascowboysatlosangelesrams1sprtsbite|USA",
+      "name": "[American Football] Dallas Cowboys at Los Angeles Rams 1 (SPRTSBITE)",
+      "country": "USA",
+      "source": "doms9",
+      "reason": "HTTP 410",
+      "url": "https://sportsbite.org/selfhost/cdn/s-5a3d57fa957327564a55.m3u8?cdn=1",
+      "candidates": []
+    },
+    {
+      "key": "americanfootballdenverbroncosatlasvegasraiders1sprtsbite|USA",
+      "name": "[American Football] Denver Broncos at Las Vegas Raiders 1 (SPRTSBITE)",
+      "country": "USA",
+      "source": "doms9",
+      "reason": "HTTP 410",
+      "url": "https://sportsbite.org/selfhost/cdn/s-aaa0e7c6b62ae7331ae3.m3u8?cdn=1",
       "candidates": []
     },
     {
@@ -564,12 +582,12 @@
       "candidates": []
     },
     {
-      "key": "bundesliga1fcunionberlinvstsghoffenheimistrmeast|USA",
-      "name": "[Bundesliga] 1. FC Union Berlin vs TSG Hoffenheim (iSTRMEAST)",
+      "key": "belgiumproleaguewesterlovsgentfawa|USA",
+      "name": "[Belgium Pro League] Westerlo vs Gent (FAWA)",
       "country": "USA",
       "source": "doms9",
       "reason": "HTTP 404",
-      "url": "https://chatgpt.hereisman.net/playlist/63041/load-playlist-multi",
+      "url": "http://193.47.62.50/hls/I666QQQQQ.m3u8",
       "candidates": []
     },
     {
@@ -578,7 +596,7 @@
       "country": "USA",
       "source": "doms9",
       "reason": "HTTP 404",
-      "url": "https://edge3.candyshop.st/live3/tv401884693/index.m3u8?st=JWwUWblLah52Tsp3ZYoSVA&e=1797800405",
+      "url": "https://edge2.candyshop.st/live3/tv401884693/index.m3u8?st=vhxbUjg_Q0m4sA2eEqQprA&e=1797811206",
       "candidates": []
     },
     {
@@ -595,7 +613,7 @@
       "name": "[CAF Confederation Cup] USM Alger vs CS Sfaxien (FAWA)",
       "country": "USA",
       "source": "doms9",
-      "reason": "live-event gate: HTTP 404",
+      "reason": "HTTP 404",
       "url": "http://193.47.62.48/hls/I666QQQQQAAA.m3u8",
       "candidates": []
     },
@@ -732,7 +750,7 @@
       "name": "[Dutch Eredivisie] PSV vs PEC Zwolle 1 (FAWA)",
       "country": "USA",
       "source": "doms9",
-      "reason": "live-event gate: HTTP 404",
+      "reason": "HTTP 404",
       "url": "http://193.47.62.48/hls/I666QQQQQAAAA.m3u8",
       "candidates": []
     },
@@ -746,20 +764,11 @@
       "candidates": []
     },
     {
-      "key": "englishpremierleaguearsenalvsmanchesterunited4fawa|USA",
-      "name": "[English Premier League] Arsenal vs Manchester United 4 (FAWA)",
-      "country": "USA",
-      "source": "doms9",
-      "reason": "HTTP 404",
-      "url": "https://pullal-ibo.njyg56.com/live/sd-6MwdqQiHJebZNoDixn.m3u8?auth_key=1798129516-0-0-963c9e0ea963f833fb6800ca01864fa9",
-      "candidates": []
-    },
-    {
       "key": "ertsports2|GREECE",
       "name": "ERT Sports 2",
       "country": "Greece",
       "source": "free-tv",
-      "reason": "quarantined: HTTP 404 (failed the deep check 2x, last 2026-12-18T12:50:30Z)",
+      "reason": "HTTP 404",
       "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTSports2/default/index.mpd",
       "candidates": []
     },
@@ -998,15 +1007,6 @@
       "candidates": []
     },
     {
-      "key": "germanbundesligaunionberlinvshoffenheim2fawa|USA",
-      "name": "[German Bundesliga] Union Berlin vs Hoffenheim 2 (FAWA)",
-      "country": "USA",
-      "source": "doms9",
-      "reason": "HTTP 404",
-      "url": "https://pullal-ibo.njyg56.com/live/sd-6MweaDgkUE2Hq6MeU6.m3u8?auth_key=1798129516-0-0-caa923eae62ee080ac719dbd29daa3e0",
-      "candidates": []
-    },
-    {
       "key": "germanwomenbundesligamainzwvsbayerleverkusenwfawa|USA",
       "name": "[German Women Bundesliga] Mainz W vs Bayer Leverkusen W (FAWA)",
       "country": "USA",
@@ -1052,21 +1052,12 @@
       "candidates": []
     },
     {
-      "key": "greecesuperleaguepanathinaikosvsiraklis19081fawa|USA",
-      "name": "[Greece Super League] Panathinaikos vs Iraklis 1908 1 (FAWA)",
-      "country": "USA",
-      "source": "doms9",
+      "key": "htvsports|VIETNAM",
+      "name": "HTV Sports (1080p)",
+      "country": "Vietnam",
+      "source": "iptv-org",
       "reason": "HTTP 404",
-      "url": "http://193.47.62.50/hls/VYYYAAAAQQX.m3u8",
-      "candidates": []
-    },
-    {
-      "key": "handballehfeurowomenfrancewvsgermanywfawa|USA",
-      "name": "[Handball EHF Euro Women] France W vs Germany W (FAWA)",
-      "country": "USA",
-      "source": "doms9",
-      "reason": "HTTP 404",
-      "url": "http://193.47.62.50/hls/L777AA.m3u8",
+      "url": "https://dethich.pw/htvthethao/index.m3u8",
       "candidates": []
     },
     {
@@ -1106,32 +1097,12 @@
       "candidates": []
     },
     {
-      "key": "italyserieaatalantavsnapoli2fawa|USA",
-      "name": "[Italy Serie A] Atalanta vs Napoli 2 (FAWA)",
-      "country": "USA",
-      "source": "doms9",
-      "reason": "live-event gate: HTTP 403",
-      "url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4549216_gqzm.m3u8?auth_key=1797798285-0-0-08c412f16f158bab4408300a38eda026&token=%5Bredacted%5D&device=4&platform=rrty",
-      "candidates": [
-        "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4549216_gqzm.m3u8?auth_key=1797798285-0-0-08c412f16f158bab4408300a38eda026&token=ed3c967c7de8ae90&device=4&platform=rrty"
-      ]
-    },
-    {
       "key": "italyserieaatalantavsnapolifawa|USA",
       "name": "[Italy Serie A] Atalanta vs Napoli (FAWA)",
       "country": "USA",
       "source": "doms9",
-      "reason": "live-event gate: HTTP 404",
-      "url": "http://193.47.62.48/hls/UYYY.m3u8",
-      "candidates": []
-    },
-    {
-      "key": "italyserieagenoavsudinese1fawa|USA",
-      "name": "[Italy Serie A] Genoa vs Udinese 1 (FAWA)",
-      "country": "USA",
-      "source": "doms9",
       "reason": "HTTP 404",
-      "url": "http://193.47.62.50/hls/L777AAAA.m3u8",
+      "url": "http://193.47.62.48/hls/UYYY.m3u8",
       "candidates": []
     },
     {
@@ -1161,15 +1132,6 @@
       "source": "iptv-org",
       "reason": "quarantined: playlist only, HTTP 404 (failed the deep check 2x, last 2026-12-18T12:50:30Z)",
       "url": "https://m3u8-byte.alwaysdata.net/live/17.m3u8",
-      "candidates": []
-    },
-    {
-      "key": "laligaatleticomadridvsceltavigoenglishstrmgate|USA",
-      "name": "[La Liga] Atl\u00e9tico Madrid vs Celta Vigo | English (STRMGATE)",
-      "country": "USA",
-      "source": "doms9",
-      "reason": "HTTP 404",
-      "url": "https://edge3.candyshop.st/live3/tv401882764/index.m3u8?st=KroKQEm32YQIMcnBnjVJFg&e=1797800405",
       "candidates": []
     },
     {
@@ -1247,21 +1209,21 @@
       ]
     },
     {
-      "key": "nbabasketballmemphisgrizzliesvsphoenixsuns1fawa|USA",
-      "name": "[NBA Basketball] Memphis Grizzlies vs Phoenix Suns 1 (FAWA)",
-      "country": "USA",
-      "source": "doms9",
-      "reason": "HTTP 404",
-      "url": "http://193.47.62.48/hls/UYYYAAAQQA.m3u8",
-      "candidates": []
-    },
-    {
       "key": "nbahoustonrocketsvstorontoraptorsmp66|USA",
       "name": "[NBA] Houston Rockets vs Toronto Raptors (MP66)",
       "country": "USA",
       "source": "doms9",
       "reason": "live-event gate: offline (html page, not a stream)",
       "url": "https://node-88894cb5.mlb9.com/6b28ab4f.2331f1f8i5c3b601d.1f0b6.cba24f32/free.live.nba/master.m3u8",
+      "candidates": []
+    },
+    {
+      "key": "nbaphoenixsunsvsmemphisgrizzliesmp66|USA",
+      "name": "[NBA] Phoenix Suns vs Memphis Grizzlies (MP66)",
+      "country": "USA",
+      "source": "doms9",
+      "reason": "live-event gate: offline (html page, not a stream)",
+      "url": "https://node-88894cb5.mlb9.com/6b28b255.29b41147i5c3b601d.1f0bf.26388349/free.live.nba/master.m3u8",
       "candidates": []
     },
     {
@@ -1287,8 +1249,17 @@
       "name": "[NCAA Men] Colonials vs Vermont (iSTRMEAST)",
       "country": "USA",
       "source": "doms9",
-      "reason": "live-event gate: HTTP 404",
+      "reason": "HTTP 404",
       "url": "https://chatgpt.hereisman.net/playlist/63091/load-playlist",
+      "candidates": []
+    },
+    {
+      "key": "ncaamenduquesnevsniagaraistrmeast|USA",
+      "name": "[NCAA Men] Duquesne vs Niagara (iSTRMEAST)",
+      "country": "USA",
+      "source": "doms9",
+      "reason": "HTTP 404",
+      "url": "https://chatgpt.hereisman.net/playlist/63092/load-playlist",
       "candidates": []
     },
     {
@@ -1298,6 +1269,24 @@
       "source": "doms9",
       "reason": "HTTP 404",
       "url": "https://chatgpt.hereisman.net/playlist/63066/load-playlist",
+      "candidates": []
+    },
+    {
+      "key": "ncaamengeorgiabulldogsvsgardnerwebbistrmeast|USA",
+      "name": "[NCAA Men] Georgia Bulldogs vs Gardner-Webb (iSTRMEAST)",
+      "country": "USA",
+      "source": "doms9",
+      "reason": "HTTP 404",
+      "url": "https://chatgpt.hereisman.net/playlist/63078/load-playlist",
+      "candidates": []
+    },
+    {
+      "key": "ncaamenminnesotavsalcornstistrmeast|USA",
+      "name": "[NCAA Men] Minnesota vs Alcorn St. (iSTRMEAST)",
+      "country": "USA",
+      "source": "doms9",
+      "reason": "HTTP 404",
+      "url": "https://chatgpt.hereisman.net/playlist/63080/load-playlist",
       "candidates": []
     },
     {
@@ -1323,7 +1312,7 @@
       "name": "[NCAA Men] Saint Louis vs Jackson State (iSTRMEAST)",
       "country": "USA",
       "source": "doms9",
-      "reason": "live-event gate: HTTP 404",
+      "reason": "live-event gate: retired dead event URL",
       "url": "https://chatgpt.hereisman.net/playlist/63090/load-playlist",
       "candidates": []
     },
@@ -1332,7 +1321,7 @@
       "name": "[NCAA Men] UConn vs Virginia (iSTRMEAST)",
       "country": "USA",
       "source": "doms9",
-      "reason": "live-event gate: HTTP 404",
+      "reason": "live-event gate: retired dead event URL",
       "url": "https://chatgpt.hereisman.net/playlist/63086/load-playlist",
       "candidates": []
     },
@@ -1359,7 +1348,7 @@
       "name": "[NCAA Women] Miami Florida Hurricanes vs Morgan State Bears (iSTRMEAST)",
       "country": "USA",
       "source": "doms9",
-      "reason": "live-event gate: HTTP 404",
+      "reason": "HTTP 404",
       "url": "https://chatgpt.hereisman.net/playlist/63079/load-playlist",
       "candidates": []
     },
@@ -1388,6 +1377,15 @@
       "source": "doms9",
       "reason": "live-event gate: offline (html page, not a stream)",
       "url": "https://node-5d763f4c.mlb9.com/6b288826.b5e36bbai5c3b601d.1fa30.5dbcc6e3/free.live.nfl/master.m3u8",
+      "candidates": []
+    },
+    {
+      "key": "nflcarolinapanthersvscincinnatibengalsistrmeast|USA",
+      "name": "[NFL] Carolina Panthers vs Cincinnati Bengals (iSTRMEAST)",
+      "country": "USA",
+      "source": "doms9",
+      "reason": "HTTP 404",
+      "url": "https://chatgpt.hereisman.net/playlist/63039/load-playlist",
       "candidates": []
     },
     {
@@ -1440,7 +1438,7 @@
       "name": "[NFL] Green Bay Packers vs Miami Dolphins (iSTRMEAST)",
       "country": "USA",
       "source": "doms9",
-      "reason": "live-event gate: HTTP 404",
+      "reason": "HTTP 404",
       "url": "https://chatgpt.hereisman.net/playlist/63035/load-playlist",
       "candidates": []
     },
@@ -1449,7 +1447,7 @@
       "name": "[NFL] Houston Texans vs Jacksonville Jaguars (iSTRMEAST)",
       "country": "USA",
       "source": "doms9",
-      "reason": "live-event gate: retired dead event URL",
+      "reason": "HTTP 404",
       "url": "https://chatgpt.hereisman.net/playlist/63044/load-playlist",
       "candidates": []
     },
@@ -1494,7 +1492,7 @@
       "name": "[NFL] New York Giants vs Cleveland Browns (iSTRMEAST)",
       "country": "USA",
       "source": "doms9",
-      "reason": "live-event gate: retired dead event URL",
+      "reason": "HTTP 404",
       "url": "https://chatgpt.hereisman.net/playlist/63036/load-playlist",
       "candidates": []
     },
@@ -1523,6 +1521,24 @@
       "source": "doms9",
       "reason": "live-event gate: retired dead event URL",
       "url": "https://chatgpt.hereisman.net/playlist/63046/load-playlist",
+      "candidates": []
+    },
+    {
+      "key": "nfltennesseetitansvsindianapoliscoltsistrmeast|USA",
+      "name": "[NFL] Tennessee Titans vs Indianapolis Colts (iSTRMEAST)",
+      "country": "USA",
+      "source": "doms9",
+      "reason": "HTTP 404",
+      "url": "https://chatgpt.hereisman.net/playlist/63057/load-playlist",
+      "candidates": []
+    },
+    {
+      "key": "nflwashingtoncommandersvsatlantafalconsistrmeast|USA",
+      "name": "[NFL] Washington Commanders vs Atlanta Falcons (iSTRMEAST)",
+      "country": "USA",
+      "source": "doms9",
+      "reason": "HTTP 404",
+      "url": "https://chatgpt.hereisman.net/playlist/63047/load-playlist",
       "candidates": []
     },
     {
@@ -1616,15 +1632,6 @@
       "candidates": []
     },
     {
-      "key": "premierleaguearsenalvsmanchesterunitedistrmeast|USA",
-      "name": "[Premier League] Arsenal vs Manchester United (iSTRMEAST)",
-      "country": "USA",
-      "source": "doms9",
-      "reason": "HTTP 404",
-      "url": "https://chatgpt.hereisman.net/playlist/63056/load-playlist-multi",
-      "candidates": []
-    },
-    {
       "key": "premierleaguemanchesterunitedvsarsenalenglishstrmgate|USA",
       "name": "[Premier League] Manchester United vs Arsenal | English (STRMGATE)",
       "country": "USA",
@@ -1658,24 +1665,6 @@
       "source": "aria-plus",
       "reason": "HTTP 444",
       "url": "http://1tv41.icu:8080/5ZCJFs/416986/100043",
-      "candidates": []
-    },
-    {
-      "key": "saudisupercupalnassrvsalkholood1fawa|USA",
-      "name": "[Saudi Super Cup] Al Nassr vs Al Kholood 1 (FAWA)",
-      "country": "USA",
-      "source": "doms9",
-      "reason": "HTTP 404",
-      "url": "http://193.47.62.50/hls/K444AAX.m3u8",
-      "candidates": []
-    },
-    {
-      "key": "saudisupercupalnassrvsalkholoodistrmeast|USA",
-      "name": "[Saudi Super Cup] Al-Nassr vs Al-Kholood (iSTRMEAST)",
-      "country": "USA",
-      "source": "doms9",
-      "reason": "HTTP 404",
-      "url": "https://chatgpt.hereisman.net/playlist/63059/load-playlist-multi",
       "candidates": []
     },
     {
@@ -1724,29 +1713,11 @@
       "candidates": []
     },
     {
-      "key": "skysportsnews|UK",
-      "name": "Sky Sports News (576p)",
-      "country": "UK",
-      "source": "iptv-org",
-      "reason": "HTTP 404",
-      "url": "https://cdn.stmify.com/out/v1/SKY_SPORTS_PREMIER_LEAGUE/index.m3u8",
-      "candidates": []
-    },
-    {
-      "key": "skysportsnfl|UK",
-      "name": "Sky Sports NFL (720p)",
-      "country": "UK",
-      "source": "iptv-org",
-      "reason": "HTTP 404",
-      "url": "https://cdn.stmify.com/out/v1/SKY_SPORTS_ACTION/index.m3u8",
-      "candidates": []
-    },
-    {
       "key": "snookersnookerscottishopenfawa|USA",
       "name": "[Snooker] Snooker Scottish Open (FAWA)",
       "country": "USA",
       "source": "doms9",
-      "reason": "live-event gate: retired dead event URL",
+      "reason": "HTTP 404",
       "url": "http://193.47.62.41/hls/D333AAA.m3u8",
       "candidates": []
     },
@@ -1877,17 +1848,6 @@
       "candidates": []
     },
     {
-      "key": "spanishlaligadeportivolacorunavsrealmadrid2fawa|USA",
-      "name": "[Spanish La Liga] Deportivo la Coruna vs Real Madrid 2 (FAWA)",
-      "country": "USA",
-      "source": "doms9",
-      "reason": "live-event gate: HTTP 403",
-      "url": "https://rrty-sound.hunbiad.cn/rrty/hd-en-1-4565676_gqzm.m3u8?auth_key=1797799515-0-0-5124bd9c5e2557e8cd0d567fad2b5b9d&token=%5Bredacted%5D&device=4&platform=rrty",
-      "candidates": [
-        "https://rrty-sound.hunbiad.cn/rrty/hd-en-1-4565676_gqzm.m3u8?auth_key=1797799515-0-0-5124bd9c5e2557e8cd0d567fad2b5b9d&token=8de79e27d5b380aa&device=4&platform=rrty"
-      ]
-    },
-    {
       "key": "spanishlaligagetafevslevante1fawa|USA",
       "name": "[Spanish La Liga] Getafe vs Levante 1 (FAWA)",
       "country": "USA",
@@ -1951,6 +1911,24 @@
       "candidates": []
     },
     {
+      "key": "sportitalia24|ITALY",
+      "name": "Sportitalia 24 (720p) [Geo-blocked]",
+      "country": "Italy",
+      "source": "iptv-org",
+      "reason": "HTTP 404",
+      "url": "https://di-yx2saj20.vo.lswcdn.net/sportitalia/smil:silive24.smil/playlist.m3u8",
+      "candidates": []
+    },
+    {
+      "key": "sportitaliamotori|ITALY",
+      "name": "Sportitalia Motori (720p) [Geo-blocked]",
+      "country": "Italy",
+      "source": "iptv-org",
+      "reason": "HTTP 404",
+      "url": "https://di-yx2saj20.vo.lswcdn.net/sportitalia/smil:simotori.smil/playlist.m3u8",
+      "candidates": []
+    },
+    {
       "key": "sportsnetnewyork|USA",
       "name": "Sportsnet New York",
       "country": "USA",
@@ -2009,7 +1987,7 @@
       "name": "TNT Sports Premium HD",
       "country": "Chile",
       "source": "iptv-org",
-      "reason": "HTTP 404",
+      "reason": "html page, not a stream",
       "url": "https://play-fulltv.com.ar/playtvpre/tntsportschile.m3u8",
       "candidates": []
     },
@@ -2017,9 +1995,9 @@
       "key": "tsn1|CANADA",
       "name": "TSN 1",
       "country": "Canada",
-      "source": "aria-plus",
-      "reason": "HTTP 458",
-      "url": "http://line.iptvhunt.com:80/play/live.php?mac=00%3A1A%3A79%3A53%3A70%3A7D&stream=177344&extension=ts&play_token=JDlCTu4oGk",
+      "source": "doms9",
+      "reason": "HTTP 404",
+      "url": "https://tvsen5.aynaott.com/tsn1/index.m3u8",
       "candidates": [
         "http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=177344&extension=ts&play_token=JDlCTu4oGk"
       ]
@@ -2033,28 +2011,6 @@
       "url": "https://tvsen5.aynaott.com/tsn2/index.m3u8",
       "candidates": [
         "http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=177345&extension=ts&play_token=lO0NWNKhxQ"
-      ]
-    },
-    {
-      "key": "tsn3|CANADA",
-      "name": "TSN 3",
-      "country": "Canada",
-      "source": "aria-plus",
-      "reason": "HTTP 458",
-      "url": "http://line.iptvhunt.com:80/play/live.php?mac=00%3A1A%3A79%3A53%3A70%3A7D&stream=177346&extension=ts&play_token=iQ4hjatmX6",
-      "candidates": [
-        "http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=177346&extension=ts&play_token=iQ4hjatmX6"
-      ]
-    },
-    {
-      "key": "tsn4|CANADA",
-      "name": "TSN 4",
-      "country": "Canada",
-      "source": "aria-plus",
-      "reason": "HTTP 458",
-      "url": "http://line.iptvhunt.com:80/play/live.php?mac=00%3A1A%3A79%3A53%3A70%3A7D&stream=177347&extension=ts&play_token=zepdEYXk0N",
-      "candidates": [
-        "http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=177347&extension=ts&play_token=zepdEYXk0N"
       ]
     },
     {
@@ -2101,17 +2057,6 @@
       "reason": "HTTP 444",
       "url": "http://1tv41.icu:8080/5ZCJFs/416986/66077",
       "candidates": []
-    },
-    {
-      "key": "tvmsport|MALTA",
-      "name": "TVM Sport+",
-      "country": "Malta",
-      "source": "aria-plus",
-      "reason": "HTTP 458",
-      "url": "http://line.iptvhunt.com:80/play/live.php?mac=00%3A1A%3A79%3A53%3A70%3A7D&stream=1055766&extension=ts&play_token=Zjn3rCkJXB",
-      "candidates": [
-        "http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=1055766&extension=ts&play_token=Zjn3rCkJXB"
-      ]
     },
     {
       "key": "volleyball|RUSSIA",
@@ -3005,15 +2950,6 @@
       "candidates": []
     },
     {
-      "key": "archivosforenses|SPAIN",
-      "name": "Archivos Forenses",
-      "country": "Spain",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-656fbd05cb7e8e6a9bc3f372/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
       "key": "argentina12|ARGENTINA",
       "name": "Argentina 12 \u24ce",
       "country": "Argentina",
@@ -3041,15 +2977,6 @@
       "candidates": []
     },
     {
-      "key": "aztecauno1hora|MEXICO",
-      "name": "AZTECA UNO -1 hora",
-      "country": "Mexico",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-64693c3f4ead8fb86120d8db/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
       "key": "btv|RWANDA",
       "name": "B+ TV (480p)",
       "country": "Rwanda",
@@ -3065,15 +2992,6 @@
       "source": "free-tv",
       "reason": "html page, not a stream",
       "url": "https://www.youtube.com/channel/UC_IzgGt0bVMXBR_Eu6AcqRw/live",
-      "candidates": []
-    },
-    {
-      "key": "band|BRAZIL",
-      "name": "BAND",
-      "country": "Brazil",
-      "source": "aria-plus",
-      "reason": "HTTP 404",
-      "url": "https://media.cdntvms.com.br/band_sat/index.m3u8",
       "candidates": []
     },
     {
@@ -3131,30 +3049,12 @@
       "candidates": []
     },
     {
-      "key": "beyblade|FRANCE",
-      "name": "Beyblade",
-      "country": "France",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-66fd31f4216b603e031725f4/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
       "key": "binhthuantv|VIETNAM",
       "name": "Binh Thuan TV (720p)",
       "country": "Vietnam",
       "source": "iptv-org",
       "reason": "quarantined: HTTP 404 (failed the deep check 2x, last 2026-12-18T12:50:30Z)",
       "url": "https://dethich.pw/lamdong2/index.m3u8",
-      "candidates": []
-    },
-    {
-      "key": "blacklist|FRANCE",
-      "name": "Blacklist",
-      "country": "France",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-69222c105cbe620c1f9b6bbf/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
       "candidates": []
     },
     {
@@ -3182,15 +3082,6 @@
       "source": "free-tv",
       "reason": "html page, not a stream",
       "url": "https://www.youtube.com/tvbudakalasz/live",
-      "candidates": []
-    },
-    {
-      "key": "buenviaje|SPAIN",
-      "name": "Buen Viaje",
-      "country": "Spain",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-666e1624d91d13cb4c8cbb67/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
       "candidates": []
     },
     {
@@ -3227,15 +3118,6 @@
       "source": "nexonic-iptv",
       "reason": "HTTP 404",
       "url": "https://5ca3e84a76d30.streamlock.net/tves/videotves/playlist.m3u8",
-      "candidates": []
-    },
-    {
-      "key": "canal100chinique|GUATEMALA",
-      "name": "Canal 100 Chinique (1080p)",
-      "country": "Guatemala",
-      "source": "iptv-org",
-      "reason": "HTTP 404",
-      "url": "https://183.giatvcdn.com/giatv/giatv-chinique100tvenvivo/chinique100tvenvivo/playlist.m3u8",
       "candidates": []
     },
     {
@@ -3281,15 +3163,6 @@
       "source": "iptv-org",
       "reason": "HTTP 404",
       "url": "https://tvmaxsa.com.py/hls/FB-430927919930380-0-AbzjnbAzAIR0NaFg.m3u8",
-      "candidates": []
-    },
-    {
-      "key": "canal6cdmx|MEXICO",
-      "name": "Canal 6 CDMX",
-      "country": "Mexico",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-65b14f4752aa31b8f64da062/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
       "candidates": []
     },
     {
@@ -3392,15 +3265,6 @@
       "candidates": []
     },
     {
-      "key": "cindietv|MEXICO",
-      "name": "Cindie TV",
-      "country": "Mexico",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-6685abbe59703916799193a7/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
       "key": "cinefeelgoodverditv|SPAIN",
       "name": "Cine Feel Good \u2013 Verdi TV",
       "country": "Spain",
@@ -3410,57 +3274,12 @@
       "candidates": []
     },
     {
-      "key": "cinefrikilatino|MEXICO",
-      "name": "Cine Friki Latino",
-      "country": "Mexico",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-686464b519cc2e163e38d165/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "cinepride|MEXICO",
-      "name": "CINEPRIDE",
-      "country": "Mexico",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-62167144ab2095ca85353ad6/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "cinepride|SPAIN",
-      "name": "CINEPRIDE",
-      "country": "Spain",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-62167144ab2095ca85353ad6/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "cinepride|FRANCE",
-      "name": "CINEPRIDE",
-      "country": "France",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-62167144ab2095ca85353ad6/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
       "key": "cinesverditv|SPAIN",
       "name": "Cines Verdi TV",
       "country": "Spain",
       "source": "samsung-tv-plus",
       "reason": "quarantined: playlist only, HTTP 400 (failed the deep check 1x, last 2026-12-17T13:08:45Z)",
       "url": "https://jmp2.uk/stvp-ESBC2700011AZ",
-      "candidates": []
-    },
-    {
-      "key": "cinespanto|MEXICO",
-      "name": "CinEspanto",
-      "country": "Mexico",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-66843a1f20f405b792a3b6b5/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
       "candidates": []
     },
     {
@@ -3491,24 +3310,6 @@
       "candidates": []
     },
     {
-      "key": "comerciotv|MEXICO",
-      "name": "Comercio TV",
-      "country": "Mexico",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-686462bf1a2f321847ec0395/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "comerciotv|SPAIN",
-      "name": "Comercio TV",
-      "country": "Spain",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-686462bf1a2f321847ec0395/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
       "key": "congresschannel1|TAIWAN",
       "name": "Congress Channel 1 \u24ce",
       "country": "Taiwan",
@@ -3536,78 +3337,6 @@
       "candidates": []
     },
     {
-      "key": "cops|MEXICO",
-      "name": "COPS",
-      "country": "Mexico",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-6ab19140e7969627826876a6/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "cops|SPAIN",
-      "name": "COPS",
-      "country": "Spain",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-6ab2a5c24d0a0fea95319571/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "cops|FRANCE",
-      "name": "COPS",
-      "country": "France",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-6ab2a4694d0a0fea9531956d/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "copsenespanol|MEXICO",
-      "name": "COPS en Espa\u00f1ol",
-      "country": "Mexico",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-6ab3fab35364aa2377195423/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "copsenespanol|SPAIN",
-      "name": "COPS en Espa\u00f1ol",
-      "country": "Spain",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-6ab3fb945364aa2377195427/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "cosmicfrontiers|SPAIN",
-      "name": "Cosmic Frontiers",
-      "country": "Spain",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-635c61cc797a33fa4193cc93/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "cosmicfrontiers|FRANCE",
-      "name": "Cosmic Frontiers",
-      "country": "France",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-635c61cc797a33fa4193cc93/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "crimenyhistoria|SPAIN",
-      "name": "Crimen Y Historia",
-      "country": "Spain",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-67200026769d5ec4bf51d63e/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
       "key": "cronicatv|ARGENTINA",
       "name": "Cr\u00f3nica TV \u24ce",
       "country": "Argentina",
@@ -3628,39 +3357,12 @@
       ]
     },
     {
-      "key": "ctart|CZECHIA",
-      "name": "\u010cT art",
-      "country": "Czechia",
-      "source": "aria-plus",
-      "reason": "html page, not a stream",
-      "url": "https://sktv.mxnticek.eu/new/stream.php?ch=CTart",
-      "candidates": []
-    },
-    {
-      "key": "cttcanal49|DOMINICAN REPUBLIC",
-      "name": "CTT Canal 49 (1080p) [Not 24/7]",
-      "country": "Dominican Republic",
-      "source": "iptv-org",
-      "reason": "HTTP 404",
-      "url": "https://cdnfox.hostlagarto.com/cct49/index.m3u8",
-      "candidates": []
-    },
-    {
       "key": "ctv|TAIWAN",
       "name": "CTV (\u4e2d\u8996) \u24ce",
       "country": "Taiwan",
       "source": "free-tv",
       "reason": "html page, not a stream",
       "url": "https://www.youtube.com/c/twctvnews/live",
-      "candidates": []
-    },
-    {
-      "key": "currojimenez|SPAIN",
-      "name": "Curro Jimenez",
-      "country": "Spain",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-66840707cd6f1d3940941153/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
       "candidates": []
     },
     {
@@ -3853,39 +3555,12 @@
       "candidates": []
     },
     {
-      "key": "echosdumonde|FRANCE",
-      "name": "Echos du Monde",
-      "country": "France",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-685f1784a7111a932d28f1aa/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "eddieswonderland|MEXICO",
-      "name": "Eddie's Wonderland",
-      "country": "Mexico",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-618ab2f275913b296fbe56dd/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "eddieswonderland|SPAIN",
-      "name": "Eddie's Wonderland",
-      "country": "Spain",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-618ab2f275913b296fbe56dd/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "eddieswonderland|FRANCE",
-      "name": "Eddie's Wonderland",
-      "country": "France",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-618ab2f275913b296fbe56dd/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "key": "ecoscanal57|DOMINICAN REPUBLIC",
+      "name": "Ecos Canal 57 (1080p)",
+      "country": "Dominican Republic",
+      "source": "iptv-org",
+      "reason": "html page, not a stream",
+      "url": "https://live.obitv.com.do/canal57.m3u8",
       "candidates": []
     },
     {
@@ -3913,15 +3588,6 @@
       "source": "samsung-tv-plus",
       "reason": "quarantined: playlist only, HTTP 400 (failed the deep check 1x, last 2026-12-17T13:08:45Z)",
       "url": "https://jmp2.uk/stvp-ESBC39000033J",
-      "candidates": []
-    },
-    {
-      "key": "emocionatres|MEXICO",
-      "name": "Emoci\u00f3n Atres",
-      "country": "Mexico",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-65f0df2a926fdb0e3f8d68b6/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
       "candidates": []
     },
     {
@@ -4006,24 +3672,6 @@
       "candidates": []
     },
     {
-      "key": "failarmy|MEXICO",
-      "name": "FailArmy",
-      "country": "Mexico",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-5f170d62b898490041b4936e/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "failarmy|FRANCE",
-      "name": "FailArmy",
-      "country": "France",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-5f170d62b898490041b4936e/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
       "key": "fascinotv|ITALY",
       "name": "Fascino Tv",
       "country": "Italy",
@@ -4042,42 +3690,6 @@
       "candidates": []
     },
     {
-      "key": "filmrisebingewatch|FRANCE",
-      "name": "FilmRise Binge Watch",
-      "country": "France",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-65e9d0ad8fe4ef7053c3c871/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "filmrisecrimenesverdaderos|MEXICO",
-      "name": "FilmRise Crimenes Verdaderos",
-      "country": "Mexico",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-65ec577c39fd1025c2acd277/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "filmrisescifi|SPAIN",
-      "name": "FilmRise Sci-Fi",
-      "country": "Spain",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-65e9d0ad8fe4ef7053c3c872/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "filmriseseriepopulaire|FRANCE",
-      "name": "FilmRise S\u00e9rie Populaire",
-      "country": "France",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-65e9d0ad8fe4ef7053c3c870/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
       "key": "franceinter|FRANCE",
       "name": "France Inter \u24ce",
       "country": "France",
@@ -4087,102 +3699,12 @@
       "candidates": []
     },
     {
-      "key": "freetvaccion|MEXICO",
-      "name": "FreeTV Acci\u00f3n",
-      "country": "Mexico",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-608b7094a09205002da4f291/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "freetvbanda|MEXICO",
-      "name": "FreeTV Banda",
-      "country": "Mexico",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-623954128ed2b3b15baecb2c/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "freetvbanda|SPAIN",
-      "name": "FreeTV Banda",
-      "country": "Spain",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-691d5cba3cc0cf773fb6ac67/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "freetvclasico|MEXICO",
-      "name": "FreeTV Cl\u00e1sico",
-      "country": "Mexico",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-691d582984325d49bfa06ab2/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "freetvestelar|MEXICO",
-      "name": "FreeTV Estelar",
-      "country": "Mexico",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-6018913ea15130002b284193/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "freetvlive|MEXICO",
-      "name": "FreeTV Live",
-      "country": "Mexico",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-6018913ea15130002b28418f/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "frii|FINLAND",
-      "name": "Frii",
-      "country": "Finland",
-      "source": "free-tv",
-      "reason": "HTTP 404",
-      "url": "https://live-fi.tvkaista.net/frii/live.m3u8?src=freetv",
-      "candidates": []
-    },
-    {
       "key": "frikanalen|NORWAY",
       "name": "Frikanalen (720p)",
       "country": "Norway",
       "source": "iptv-org",
       "reason": "HTTP 404",
       "url": "https://frikanalen.no/stream/index.m3u8",
-      "candidates": []
-    },
-    {
-      "key": "fueltv|MEXICO",
-      "name": "FUEL TV",
-      "country": "Mexico",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-6a951958f534d4312a699c27/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "fueltv|SPAIN",
-      "name": "FUEL TV",
-      "country": "Spain",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-62ffc5cfa6cad6f2991745c2/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "fueltv|FRANCE",
-      "name": "FUEL TV",
-      "country": "France",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-62ffc5cfa6cad6f2991745c2/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
       "candidates": []
     },
     {
@@ -4222,33 +3744,6 @@
       "candidates": []
     },
     {
-      "key": "galxytv|MEXICO",
-      "name": "Galxy TV",
-      "country": "Mexico",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-621672e42c2627c068e73ad8/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "galxytv|SPAIN",
-      "name": "Galxy TV",
-      "country": "Spain",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-621672e42c2627c068e73ad8/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "galxytv|FRANCE",
-      "name": "Galxy TV",
-      "country": "France",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-621672e42c2627c068e73ad8/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
       "key": "garabitotv|COSTA RICA",
       "name": "Garabito TV (720p)",
       "country": "Costa Rica",
@@ -4264,24 +3759,6 @@
       "source": "iptv-org",
       "reason": "HTTP 404",
       "url": "https://hgmtv.com:19360/garudatvlivestreaming/garudatvlivestreaming.m3u8",
-      "candidates": []
-    },
-    {
-      "key": "gatasalvaje|MEXICO",
-      "name": "Gata Salvaje",
-      "country": "Mexico",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-67c24d5a45ae99120c07158c/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "gatasalvaje|SPAIN",
-      "name": "Gata Salvaje",
-      "country": "Spain",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-67c24d5a45ae99120c07158c/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
       "candidates": []
     },
     {
@@ -4321,48 +3798,12 @@
       "candidates": []
     },
     {
-      "key": "historiasdecorazon|MEXICO",
-      "name": "Historias de Coraz\u00f3n",
-      "country": "Mexico",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-6977ff0c5d94f0bdc7bdd994/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "hlajdtv|SOUTH KOREA",
-      "name": "HLAJ-DTV (352p) [Not 24/7]",
-      "country": "South Korea",
-      "source": "iptv-org",
-      "reason": "HTTP 404",
-      "url": "https://wowza.jejumbc.com/live/tv_jejumbc/playlist.m3u8",
-      "candidates": []
-    },
-    {
       "key": "hlcgdtv|SOUTH KOREA",
       "name": "HLCG-DTV",
       "country": "South Korea",
       "source": "iptv-org",
       "reason": "quarantined: HTTP 404 (failed the deep check 1x, last 2026-12-17T13:08:45Z)",
       "url": "https://media.g1tv.co.kr/live/_definst_/tv.stream/playlist.m3u8",
-      "candidates": []
-    },
-    {
-      "key": "homeful|MEXICO",
-      "name": "Homeful",
-      "country": "Mexico",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-6995ef6821d3ea5c24827b1b/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "homeful|SPAIN",
-      "name": "Homeful",
-      "country": "Spain",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-682dfb2ddfc9c452b8f98426/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
       "candidates": []
     },
     {
@@ -4417,6 +3858,15 @@
       "source": "aria-plus",
       "reason": "HTTP 404",
       "url": "https://lenz.splus.ir/PLTV/88888888/224/3221226842/1.m3u8",
+      "candidates": []
+    },
+    {
+      "key": "imastvciudadreal|SPAIN",
+      "name": "Imas TV Ciudad Real (1080p) [Not 24/7]",
+      "country": "Spain",
+      "source": "iptv-org",
+      "reason": "HTTP 404",
+      "url": "https://secure3.todostreaming.es/live/imastv-livestream.m3u8",
       "candidates": []
     },
     {
@@ -4564,15 +4014,6 @@
       "candidates": []
     },
     {
-      "key": "iribvarzesh|IRAN",
-      "name": "IRIB Varzesh (Backup)",
-      "country": "Iran",
-      "source": "aria-plus",
-      "reason": "HTTP 404",
-      "url": "https://lenz.splus.ir/PLTV/88888888/224/3221226845/1.m3u8",
-      "candidates": []
-    },
-    {
       "key": "iribwestazarbayjan|IRAN",
       "name": "IRIB West Azarbayjan",
       "country": "Iran",
@@ -4615,60 +4056,6 @@
       "source": "BDIX-IPTV",
       "reason": "HTTP 404",
       "url": "https://dish.porosh.com.bd/hls/jtvnews.m3u8",
-      "candidates": []
-    },
-    {
-      "key": "jail|MEXICO",
-      "name": "JAIL",
-      "country": "Mexico",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-6ab56966177d989ab41dfd51/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "jail|SPAIN",
-      "name": "JAIL",
-      "country": "Spain",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-6ab56313177d989ab41dfd3b/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "jail|FRANCE",
-      "name": "JAIL",
-      "country": "France",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-6ab5681e177d989ab41dfd4d/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "jailenespanol|MEXICO",
-      "name": "JAIL en Espa\u00f1ol",
-      "country": "Mexico",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-6ab3fd895364aa237719542b/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "jailenespanol|SPAIN",
-      "name": "JAIL en Espa\u00f1ol",
-      "country": "Spain",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-6ab3fcd55364aa2377195429/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "jdstv|FRANCE",
-      "name": "JDS.TV",
-      "country": "France",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-6a2325c47928efd63cf15995/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
       "candidates": []
     },
     {
@@ -4725,7 +4112,7 @@
       "name": "JOJ Plus",
       "country": "Slovakia",
       "source": "aria-plus",
-      "reason": "HTTP 404",
+      "reason": "html page, not a stream",
       "url": "https://sktv.mxnticek.eu/new/stream.php?ch=JOJ+Plus",
       "candidates": [
         "https://sktv.mxnticek.eu/new/stream.php?ch=JOJ%20Plus"
@@ -4738,33 +4125,6 @@
       "source": "aria-plus",
       "reason": "HTTP 404",
       "url": "https://sktv.mxnticek.eu/new/stream.php?ch=Jojko",
-      "candidates": []
-    },
-    {
-      "key": "journy|MEXICO",
-      "name": "Journy",
-      "country": "Mexico",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-60a9d105d162b9002d05a60c/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "journy|SPAIN",
-      "name": "Journy",
-      "country": "Spain",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-60a9d105d162b9002d05a60c/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "journy|FRANCE",
-      "name": "Journy",
-      "country": "France",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-60a9d105d162b9002d05a60c/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
       "candidates": []
     },
     {
@@ -5492,6 +4852,42 @@
       "candidates": []
     },
     {
+      "key": "newsworld|MEXICO",
+      "name": "NewsWorld",
+      "country": "Mexico",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-66bfb2e6144c201b8b61c10f/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
+      "key": "newsworld|SPAIN",
+      "name": "NewsWorld",
+      "country": "Spain",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-66bfb2e6144c201b8b61c10f/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
+      "key": "newsworld|FRANCE",
+      "name": "NewsWorld",
+      "country": "France",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-66bfb2e6144c201b8b61c10f/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
+      "key": "novafun|CZECHIA",
+      "name": "Nova Fun",
+      "country": "Czechia",
+      "source": "free-tv",
+      "reason": "html page, not a stream",
+      "url": "https://sktv.mxnticek.eu/new/stream.php?ch=NovaFun",
+      "candidates": []
+    },
+    {
       "key": "novagold|CZECHIA",
       "name": "Nova Gold",
       "country": "Czechia",
@@ -5528,15 +4924,13 @@
       "candidates": []
     },
     {
-      "key": "novam|MONTENEGRO",
-      "name": "Nova M",
-      "country": "Montenegro",
-      "source": "aria-plus",
-      "reason": "HTTP 458",
-      "url": "http://line.iptvhunt.com:80/play/live.php?mac=00%3A1A%3A79%3A53%3A70%3A7D&stream=110831&extension=ts&play_token=9CK54D3c1U",
-      "candidates": [
-        "http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=110831&extension=ts&play_token=9CK54D3c1U"
-      ]
+      "key": "novelasdesiempre|MEXICO",
+      "name": "Novelas de Siempre",
+      "country": "Mexico",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-691536d338cb396cc8e5b40a/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
     },
     {
       "key": "nrsr|SLOVAKIA",
@@ -5547,17 +4941,6 @@
       "url": "https://sktv.mxnticek.eu/new/stream.php?ch=NR+SR",
       "candidates": [
         "https://sktv.mxnticek.eu/new/stream.php?ch=NR%20SR"
-      ]
-    },
-    {
-      "key": "nrk3nrksuper|NORWAY",
-      "name": "NRK 3/NRK Super",
-      "country": "Norway",
-      "source": "aria-plus",
-      "reason": "HTTP 458",
-      "url": "http://line.iptvhunt.com:80/play/live.php?mac=00%3A1A%3A79%3A53%3A70%3A7D&stream=247416&extension=ts&play_token=Jeggh7r4L9",
-      "candidates": [
-        "http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=247416&extension=ts&play_token=Jeggh7r4L9"
       ]
     },
     {
@@ -5586,17 +4969,6 @@
       "reason": "HTTP 404",
       "url": "https://nuovatv.net:8443/tv2/stream.m3u8",
       "candidates": []
-    },
-    {
-      "key": "one|MALTA",
-      "name": "One",
-      "country": "Malta",
-      "source": "aria-plus",
-      "reason": "HTTP 458",
-      "url": "http://line.iptvhunt.com:80/play/live.php?mac=00%3A1A%3A79%3A53%3A70%3A7D&stream=450746&extension=ts&play_token=nbfX7IVu0m",
-      "candidates": [
-        "http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=450746&extension=ts&play_token=nbfX7IVu0m"
-      ]
     },
     {
       "key": "oppnakanalenskovde|SWEDEN",
@@ -5653,17 +5025,6 @@
       "candidates": []
     },
     {
-      "key": "parliamenttv|MALTA",
-      "name": "Parliament TV",
-      "country": "Malta",
-      "source": "aria-plus",
-      "reason": "HTTP 458",
-      "url": "http://line.iptvhunt.com:80/play/live.php?mac=00%3A1A%3A79%3A53%3A70%3A7D&stream=301957&extension=ts&play_token=ZuqGvOjvMU",
-      "candidates": [
-        "http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=301957&extension=ts&play_token=ZuqGvOjvMU"
-      ]
-    },
-    {
       "key": "peliculastoprakutentv|SPAIN",
       "name": "Pel\u00edculas Top - Rakuten TV",
       "country": "Spain",
@@ -5673,15 +5034,22 @@
       "candidates": []
     },
     {
-      "key": "pinkm|MONTENEGRO",
-      "name": "Pink M",
-      "country": "Montenegro",
-      "source": "aria-plus",
-      "reason": "HTTP 458",
-      "url": "http://line.iptvhunt.com:80/play/live.php?mac=00%3A1A%3A79%3A53%3A70%3A7D&stream=161987&extension=ts&play_token=fxDqR1gSUt",
-      "candidates": [
-        "http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=161987&extension=ts&play_token=fxDqR1gSUt"
-      ]
+      "key": "pitufotv|MEXICO",
+      "name": "Pitufo TV",
+      "country": "Mexico",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-639ba57d3f4612cc150a5723/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
+      "key": "pitufotv|FRANCE",
+      "name": "Pitufo TV",
+      "country": "France",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-639ba57d3f4612cc150a5723/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
     },
     {
       "key": "planetadecine|SPAIN",
@@ -5690,6 +5058,24 @@
       "source": "samsung-tv-plus",
       "reason": "quarantined: playlist only, HTTP 400 (failed the deep check 1x, last 2026-12-17T13:08:45Z)",
       "url": "https://jmp2.uk/stvp-ES2800001G7",
+      "candidates": []
+    },
+    {
+      "key": "platossucios|MEXICO",
+      "name": "Platos Sucios",
+      "country": "Mexico",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-68645c1f1a2f321847ec0391/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
+      "key": "platossucios|SPAIN",
+      "name": "Platos Sucios",
+      "country": "Spain",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-68645c1f1a2f321847ec0391/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
       "candidates": []
     },
     {
@@ -5738,6 +5124,33 @@
       "candidates": []
     },
     {
+      "key": "powdertv|MEXICO",
+      "name": "Powder TV",
+      "country": "Mexico",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-62280162c9f485cc7afe8c46/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
+      "key": "powdertv|SPAIN",
+      "name": "Powder TV",
+      "country": "Spain",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-62280162c9f485cc7afe8c46/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
+      "key": "powdertv|FRANCE",
+      "name": "Powder TV",
+      "country": "France",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-62280162c9f485cc7afe8c46/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
       "key": "primafree|ITALY",
       "name": "Prima Free (720p)",
       "country": "Italy",
@@ -5754,17 +5167,6 @@
       "reason": "HTTP 441",
       "url": "https://wer.hopslan.com/pro7maxxX/index.m3u8",
       "candidates": []
-    },
-    {
-      "key": "prva|MONTENEGRO",
-      "name": "Prva",
-      "country": "Montenegro",
-      "source": "aria-plus",
-      "reason": "HTTP 458",
-      "url": "http://line.iptvhunt.com:80/play/live.php?mac=00%3A1A%3A79%3A53%3A70%3A7D&stream=1600471&extension=ts&play_token=PiLQLd9ls9",
-      "candidates": [
-        "http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=1600471&extension=ts&play_token=PiLQLd9ls9"
-      ]
     },
     {
       "key": "pts|TAIWAN",
@@ -5803,12 +5205,57 @@
       "candidates": []
     },
     {
+      "key": "qelloconcerts|SPAIN",
+      "name": "Qello Concerts",
+      "country": "Spain",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-62d7f68fb19cbf65dc7bef7c/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
+      "key": "qelloconcerts|FRANCE",
+      "name": "Qello Concerts",
+      "country": "France",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-62d7f68fb19cbf65dc7bef7c/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
       "key": "raatdin|BANGLADESH",
       "name": "Raat Din",
       "country": "Bangladesh",
       "source": "aria-plus",
       "reason": "HTTP 404",
       "url": "https://playontv.online/raatdinbangla/index.m3u8",
+      "candidates": []
+    },
+    {
+      "key": "racerinternational|MEXICO",
+      "name": "RACER International",
+      "country": "Mexico",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-5f90ebc726350a002d40b136/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
+      "key": "racerinternational|SPAIN",
+      "name": "RACER International",
+      "country": "Spain",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-5f90ebc726350a002d40b136/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
+      "key": "racerinternational|FRANCE",
+      "name": "RACER International",
+      "country": "France",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-5f90ebc726350a002d40b136/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
       "candidates": []
     },
     {
@@ -5836,6 +5283,33 @@
       "source": "free-tv",
       "reason": "HTTP 404",
       "url": "http://wowzacontrol.com:1936/stream56/stream56/playlist.m3u8",
+      "candidates": []
+    },
+    {
+      "key": "rcnmas|SPAIN",
+      "name": "RCN M\u00e1s",
+      "country": "Spain",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-685c78a77223639b1ac098a1/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
+      "key": "rcnnoticias|MEXICO",
+      "name": "RCN Noticias",
+      "country": "Mexico",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-67e6979de1de65be88aeb39f/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
+      "key": "rcnnoticias|SPAIN",
+      "name": "RCN Noticias",
+      "country": "Spain",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-67e6979de1de65be88aeb39f/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
       "candidates": []
     },
     {
@@ -5938,12 +5412,48 @@
       "candidates": []
     },
     {
-      "key": "romatv82|ITALY",
-      "name": "Roma Tv 82",
+      "key": "revry|MEXICO",
+      "name": "Revry",
+      "country": "Mexico",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-5ef11487d33ab9004048a1d9/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
+      "key": "revry|SPAIN",
+      "name": "Revry",
+      "country": "Spain",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-5ef11487d33ab9004048a1d9/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
+      "key": "revry|FRANCE",
+      "name": "Revry",
+      "country": "France",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-5ef11487d33ab9004048a1d9/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
+      "key": "revrylatinx|MEXICO",
+      "name": "Revry Latinx",
+      "country": "Mexico",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-68c87137679609f139e6cbe0/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
+      "key": "rtcquartarete|ITALY",
+      "name": "RTC Quarta Rete",
       "country": "Italy",
       "source": "free-tv",
       "reason": "HTTP 404",
-      "url": "https://streaming.softwarecreation.it/RomaCH71/RomaCH71/playlist.m3u8",
+      "url": "https://msh0232.stream.seeweb.it/live/stream00.sdp/playlist.m3u8",
       "candidates": []
     },
     {
@@ -5983,15 +5493,6 @@
       "candidates": []
     },
     {
-      "key": "rtrtv|ECUADOR",
-      "name": "RTRTV (1080p)",
-      "country": "Ecuador",
-      "source": "iptv-org",
-      "reason": "HTTP 404",
-      "url": "https://tv3ecuador.site/hls/stream/index.m3u8",
-      "candidates": []
-    },
-    {
       "key": "rtvzenica|BOSNIA AND HERZEGOVINA",
       "name": "RTV Zenica (720p)",
       "country": "Bosnia and Herzegovina",
@@ -6007,6 +5508,87 @@
       "source": "aria-plus",
       "reason": "HTTP 404",
       "url": "https://livesg1.rtva.hiway.media/65cea6ac-6944-4e45-b661-9dd47ea45c48/manifest.m3u8",
+      "candidates": []
+    },
+    {
+      "key": "runtime|MEXICO",
+      "name": "Runtime",
+      "country": "Mexico",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-668431d0702b9db9f817725e/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
+      "key": "runtimeaccion|MEXICO",
+      "name": "Runtime Acci\u00f3n",
+      "country": "Mexico",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-6684374320f405b792a3b6b3/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
+      "key": "runtimeanaylos7|SPAIN",
+      "name": "Runtime Ana y los 7",
+      "country": "Spain",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-66841fb8702b9db9f817725a/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
+      "key": "runtimecomedia|MEXICO",
+      "name": "Runtime Comedia",
+      "country": "Mexico",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-66843849a017b7e51aeb28d7/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
+      "key": "runtimecrimen|MEXICO",
+      "name": "Runtime Crimen",
+      "country": "Mexico",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-668434f6a017b7e51aeb28d3/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
+      "key": "runtimecrimen|SPAIN",
+      "name": "Runtime Crimen",
+      "country": "Spain",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-66840a26cd6f1d3940941155/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
+      "key": "runtimefamilia|MEXICO",
+      "name": "Runtime Familia",
+      "country": "Mexico",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-66843672a017b7e51aeb28d5/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
+      "key": "runtimefamilia|SPAIN",
+      "name": "Runtime Familia",
+      "country": "Spain",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-66840486cd6f1d3940941151/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
+      "key": "runtimeromance|MEXICO",
+      "name": "Runtime Romance",
+      "country": "Mexico",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-66842f38cd6f1d394094115d/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
       "candidates": []
     },
     {
@@ -6064,6 +5646,15 @@
       "candidates": []
     },
     {
+      "key": "samarratv|IRAQ",
+      "name": "Samarra TV (720p)",
+      "country": "Iraq",
+      "source": "iptv-org",
+      "reason": "html page, not a stream",
+      "url": "https://live.samarra.tv/samarra/ngrp:live_abr/playlist.m3u8",
+      "candidates": []
+    },
+    {
       "key": "sampittv|INDONESIA",
       "name": "Sampit TV (720p) [Not 24/7]",
       "country": "Indonesia",
@@ -6079,6 +5670,24 @@
       "source": "iptv-org",
       "reason": "quarantined: HTTP 404 (failed the deep check 1x, last 2026-12-17T13:08:45Z)",
       "url": "https://v4.tustreaming.cl/sannicolastv/index.m3u8",
+      "candidates": []
+    },
+    {
+      "key": "sangrefria|MEXICO",
+      "name": "Sangre Fr\u00eda",
+      "country": "Mexico",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-66842aa2cd6f1d3940941159/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
+      "key": "sangrefria|SPAIN",
+      "name": "Sangre Fr\u00eda",
+      "country": "Spain",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-66842aa2cd6f1d3940941159/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
       "candidates": []
     },
     {
@@ -6136,6 +5745,15 @@
       "candidates": []
     },
     {
+      "key": "sharktank|SPAIN",
+      "name": "Shark Tank",
+      "country": "Spain",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-6922366b50fe592fd6d5b7ec/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
       "key": "showplus|AZERBAIJAN",
       "name": "Show Plus",
       "country": "Azerbaijan",
@@ -6190,6 +5808,33 @@
       "candidates": []
     },
     {
+      "key": "skwad|MEXICO",
+      "name": "SKWAD",
+      "country": "Mexico",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-5f12332eeca6a20040b328e5/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
+      "key": "skwad|SPAIN",
+      "name": "SKWAD",
+      "country": "Spain",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-5f12332eeca6a20040b328e5/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
+      "key": "skwad|FRANCE",
+      "name": "SKWAD",
+      "country": "France",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-5f12332eeca6a20040b328e5/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
       "key": "slagrmuzika|CZECHIA",
       "name": "\u0160l\u00e1gr Muzika \u24c8",
       "country": "Czechia",
@@ -6206,17 +5851,6 @@
       "reason": "HTTP 404",
       "url": "https://stream-6.mazana.tv/slagr.m3u",
       "candidates": []
-    },
-    {
-      "key": "smash|MALTA",
-      "name": "Smash",
-      "country": "Malta",
-      "source": "aria-plus",
-      "reason": "HTTP 458",
-      "url": "http://line.iptvhunt.com:80/play/live.php?mac=00%3A1A%3A79%3A53%3A70%3A7D&stream=450730&extension=ts&play_token=zG1pZ4KihJ",
-      "candidates": [
-        "http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=450730&extension=ts&play_token=zG1pZ4KihJ"
-      ]
     },
     {
       "key": "smurftv|MEXICO",
@@ -6813,15 +6447,6 @@
       "candidates": []
     },
     {
-      "key": "todonovelas|MEXICO",
-      "name": "Todo Novelas",
-      "country": "Mexico",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-6490e59918a55242eea95995/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
       "key": "tooncast|LATIN AMERICA",
       "name": "Tooncast",
       "country": "Latin America",
@@ -6855,33 +6480,6 @@
       "source": "samsung-tv-plus",
       "reason": "quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-17T13:08:45Z)",
       "url": "https://jmp2.uk/stvp-DE26000096S",
-      "candidates": []
-    },
-    {
-      "key": "traceuk|MEXICO",
-      "name": "TRACE UK",
-      "country": "Mexico",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-66be8cd4871131188099527e/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "traceuk|SPAIN",
-      "name": "TRACE UK",
-      "country": "Spain",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-66be8cd4871131188099527e/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "traceuk|FRANCE",
-      "name": "TRACE UK",
-      "country": "France",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-66be8cd4871131188099527e/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
       "candidates": []
     },
     {
@@ -6930,15 +6528,31 @@
       "candidates": []
     },
     {
-      "key": "tv2|NORWAY",
-      "name": "TV 2",
-      "country": "Norway",
-      "source": "aria-plus",
-      "reason": "HTTP 458",
-      "url": "http://line.iptvhunt.com:80/play/live.php?mac=00%3A1A%3A79%3A53%3A70%3A7D&stream=247421&extension=ts&play_token=Xb5nKEjfRM",
-      "candidates": [
-        "http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=247421&extension=ts&play_token=Xb5nKEjfRM"
-      ]
+      "key": "tv2nord|DENMARK",
+      "name": "TV 2/Nord",
+      "country": "Denmark",
+      "source": "free-tv",
+      "reason": "html page, not a stream",
+      "url": "http://grevsen.dk/live/catchuptv/catchuptv/14.m3u8",
+      "candidates": []
+    },
+    {
+      "key": "tv2st|DENMARK",
+      "name": "TV 2/\u00d8st",
+      "country": "Denmark",
+      "source": "free-tv",
+      "reason": "html page, not a stream",
+      "url": "http://grevsen.dk/live/catchuptv/catchuptv/16.m3u8",
+      "candidates": []
+    },
+    {
+      "key": "tv2stjylland|DENMARK",
+      "name": "TV 2/\u00d8stjylland",
+      "country": "Denmark",
+      "source": "free-tv",
+      "reason": "html page, not a stream",
+      "url": "http://grevsen.dk/live/catchuptv/catchuptv/17.m3u8",
+      "candidates": []
     },
     {
       "key": "tv2020|CYPRUS",
@@ -6959,18 +6573,6 @@
       "candidates": []
     },
     {
-      "key": "tv3|NORWAY",
-      "name": "TV 3+",
-      "country": "Norway",
-      "source": "aria-plus",
-      "reason": "HTTP 458",
-      "url": "http://line.iptvhunt.com:80/play/live.php?mac=00%3A1A%3A79%3A53%3A70%3A7D&stream=557422&extension=ts&play_token=DcI8Baa9f8",
-      "candidates": [
-        "http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=557422&extension=ts&play_token=DcI8Baa9f8",
-        "http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=247427&extension=ts&play_token=p4tHzgUFRf"
-      ]
-    },
-    {
       "key": "tvchincha|PERU",
       "name": "TV+ Chincha (720p)",
       "country": "Peru",
@@ -6986,6 +6588,15 @@
       "source": "iptv-org",
       "reason": "quarantined: variant HTTP 404 (failed the deep check 1x, last 2026-12-15T01:43:18Z)",
       "url": "https://video02.logicahost.com.br/tvguara23/tvguara23/playlist.m3u8",
+      "candidates": []
+    },
+    {
+      "key": "tvmidtvest|DENMARK",
+      "name": "TV/Midt-Vest",
+      "country": "Denmark",
+      "source": "free-tv",
+      "reason": "html page, not a stream",
+      "url": "http://grevsen.dk/live/catchuptv/catchuptv/13.m3u8",
       "candidates": []
     },
     {
@@ -7014,17 +6625,6 @@
       "reason": "HTTP 404",
       "url": "https://live.cdn.upx.com/00046/myStream.sdp/playlist.m3u8",
       "candidates": []
-    },
-    {
-      "key": "tvvijesti|MONTENEGRO",
-      "name": "TV Vijesti",
-      "country": "Montenegro",
-      "source": "aria-plus",
-      "reason": "HTTP 458",
-      "url": "http://line.iptvhunt.com:80/play/live.php?mac=00%3A1A%3A79%3A53%3A70%3A7D&stream=162082&extension=ts&play_token=br1FSIQQBd",
-      "candidates": [
-        "http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=162082&extension=ts&play_token=br1FSIQQBd"
-      ]
     },
     {
       "key": "tv2|DENMARK",
@@ -7117,62 +6717,6 @@
       "candidates": []
     },
     {
-      "key": "tv5mondechefs|MEXICO",
-      "name": "TV5MONDE Chefs",
-      "country": "Mexico",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-68b74890b5b437bf872b6b72/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "tv5mondechefs|SPAIN",
-      "name": "TV5MONDE Chefs",
-      "country": "Spain",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-68b74890b5b437bf872b6b72/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "tv5mondeinfo|SPAIN",
-      "name": "TV5MONDE Info",
-      "country": "Spain",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-68a799722895f21006e758e4/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "tv5mondevoyage|MEXICO",
-      "name": "TV5MONDE Voyage",
-      "country": "Mexico",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-68b74a235dc5413c905efd62/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "tv5mondevoyage|SPAIN",
-      "name": "TV5MONDE Voyage",
-      "country": "Spain",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-68b74a235dc5413c905efd62/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "tv6|NORWAY",
-      "name": "TV6",
-      "country": "Norway",
-      "source": "aria-plus",
-      "reason": "HTTP 458",
-      "url": "http://line.iptvhunt.com:80/play/live.php?mac=00%3A1A%3A79%3A53%3A70%3A7D&stream=247439&extension=ts&play_token=CQ0l56v3iJ",
-      "candidates": [
-        "http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=247439&extension=ts&play_token=CQ0l56v3iJ"
-      ]
-    },
-    {
       "key": "tv7|UKRAINE",
       "name": "TV7+",
       "country": "Ukraine",
@@ -7180,28 +6724,6 @@
       "reason": "HTTP 404",
       "url": "https://tv7plus.com/hls/tv7_site.m3u8",
       "candidates": []
-    },
-    {
-      "key": "tvcg1|MONTENEGRO",
-      "name": "TVCG 1",
-      "country": "Montenegro",
-      "source": "aria-plus",
-      "reason": "HTTP 458",
-      "url": "http://line.iptvhunt.com:80/play/live.php?mac=00%3A1A%3A79%3A53%3A70%3A7D&stream=162080&extension=ts&play_token=nuxqIxEjN2",
-      "candidates": [
-        "http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=162080&extension=ts&play_token=nuxqIxEjN2"
-      ]
-    },
-    {
-      "key": "tvcg2|MONTENEGRO",
-      "name": "TVCG 2",
-      "country": "Montenegro",
-      "source": "aria-plus",
-      "reason": "HTTP 458",
-      "url": "http://line.iptvhunt.com:80/play/live.php?mac=00%3A1A%3A79%3A53%3A70%3A7D&stream=162081&extension=ts&play_token=9cYB0Y4GuY",
-      "candidates": [
-        "http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=162081&extension=ts&play_token=9cYB0Y4GuY"
-      ]
     },
     {
       "key": "tvd13|GUYANA",
@@ -7232,11 +6754,11 @@
     },
     {
       "key": "tvm|MALTA",
-      "name": "TVM+",
+      "name": "TVM \u24c8 \u24ce",
       "country": "Malta",
-      "source": "aria-plus",
-      "reason": "HTTP 458",
-      "url": "http://line.iptvhunt.com:80/play/live.php?mac=00%3A1A%3A79%3A53%3A70%3A7D&stream=301960&extension=ts&play_token=Rz5DvvHYWR",
+      "source": "free-tv",
+      "reason": "html page, not a stream",
+      "url": "https://www.youtube.com/channel/UChlf9r1rzhJ_SVM_WCKFL1g/live",
       "candidates": [
         "http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=301960&extension=ts&play_token=Rz5DvvHYWR",
         "http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=450752&extension=ts&play_token=wnRL1NNC8A"
@@ -7312,42 +6834,6 @@
       "source": "samsung-tv-plus",
       "reason": "quarantined: playlist only, HTTP 400 (failed the deep check 1x, last 2026-12-17T13:08:45Z)",
       "url": "https://jmp2.uk/stvp-IT4000061Q",
-      "candidates": []
-    },
-    {
-      "key": "unvillagefrancais|FRANCE",
-      "name": "Un Village Francais",
-      "country": "France",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-69a519497c245b3390e8a4d4/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "unbeaten|MEXICO",
-      "name": "Unbeaten",
-      "country": "Mexico",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-67f45ef989089d917e1b1634/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "unbeaten|SPAIN",
-      "name": "Unbeaten",
-      "country": "Spain",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-67f45ef989089d917e1b1634/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "unbeaten|FRANCE",
-      "name": "Unbeaten",
-      "country": "France",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-67f45ef989089d917e1b1634/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
       "candidates": []
     },
     {
@@ -7450,17 +6936,6 @@
       "candidates": []
     },
     {
-      "key": "virginmediaone|IRELAND",
-      "name": "Virgin Media One",
-      "country": "Ireland",
-      "source": "aria-plus",
-      "reason": "HTTP 458",
-      "url": "http://line.iptvhunt.com:80/play/live.php?mac=00%3A1A%3A79%3A53%3A70%3A7D&stream=79944&extension=ts&play_token=n1uYnwFWko",
-      "candidates": [
-        "http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=79944&extension=ts&play_token=n1uYnwFWko"
-      ]
-    },
-    {
       "key": "voxup|GERMANY",
       "name": "Voxup (576p)",
       "country": "Germany",
@@ -7470,39 +6945,30 @@
       "candidates": []
     },
     {
+      "key": "vtv10|VIETNAM",
+      "name": "VTV10 (720p)",
+      "country": "Vietnam",
+      "source": "iptv-org",
+      "reason": "HTTP 404",
+      "url": "https://dethich.pw/vtv10/index.m3u8",
+      "candidates": []
+    },
+    {
+      "key": "vtv2|VIETNAM",
+      "name": "VTV2",
+      "country": "Vietnam",
+      "source": "nexonic-iptv",
+      "reason": "HTTP 404",
+      "url": "https://dethich.pw/vtv2/index.m3u8",
+      "candidates": []
+    },
+    {
       "key": "vuemmetv|ITALY",
       "name": "Vuemme Tv",
       "country": "Italy",
       "source": "free-tv",
       "reason": "HTTP 404",
       "url": "https://5db313b643fd8.streamlock.net/Vuemme/Vuemme/playlist.m3u8",
-      "candidates": []
-    },
-    {
-      "key": "watchitkid|MEXICO",
-      "name": "Watch it Kid",
-      "country": "Mexico",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-621672612c2627c068e73ad6/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "watchitkid|SPAIN",
-      "name": "Watch it Kid",
-      "country": "Spain",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-621672612c2627c068e73ad6/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "watchitkid|FRANCE",
-      "name": "Watch it Kid",
-      "country": "France",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-621672612c2627c068e73ad6/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
       "candidates": []
     },
     {
@@ -7530,69 +6996,6 @@
       "source": "free-tv",
       "reason": "HTTP 404",
       "url": "https://www.webcomiptv.it/mistserver/passionelotto/index.m3u8",
-      "candidates": []
-    },
-    {
-      "key": "wedoamor|MEXICO",
-      "name": "wedo amor",
-      "country": "Mexico",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-66ea196ac24d95b51b7cd18b/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "wedoamor|SPAIN",
-      "name": "wedo amor",
-      "country": "Spain",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-66ea196ac24d95b51b7cd18b/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "wedotvamorpielsalvaje|MEXICO",
-      "name": "Wedotv Amor Piel Salvaje",
-      "country": "Mexico",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-6880001d015fe7e375a1a0a8/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "wedotvamorpielsalvaje|SPAIN",
-      "name": "Wedotv Amor Piel Salvaje",
-      "country": "Spain",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-6880001d015fe7e375a1a0a8/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "westernboundespanol|MEXICO",
-      "name": "Western Bound Espa\u00f1ol",
-      "country": "Mexico",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-693ebd85e2cae3f1bc73ae43/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "wineman|MEXICO",
-      "name": "Wineman",
-      "country": "Mexico",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-68645f7c1a2f321847ec0393/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "wineman|SPAIN",
-      "name": "Wineman",
-      "country": "Spain",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-68645f7c1a2f321847ec0393/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
       "candidates": []
     },
     {
@@ -7641,17 +7044,6 @@
       "candidates": []
     },
     {
-      "key": "xejk|MALTA",
-      "name": "Xejk",
-      "country": "Malta",
-      "source": "aria-plus",
-      "reason": "HTTP 458",
-      "url": "http://line.iptvhunt.com:80/play/live.php?mac=00%3A1A%3A79%3A53%3A70%3A7D&stream=301955&extension=ts&play_token=HdYadLPqv0",
-      "candidates": [
-        "http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=301955&extension=ts&play_token=HdYadLPqv0"
-      ]
-    },
-    {
       "key": "xezertv|AZERBAIJAN",
       "name": "Xezer TV",
       "country": "Azerbaijan",
@@ -7661,48 +7053,12 @@
       "candidates": []
     },
     {
-      "key": "xfctv|MEXICO",
-      "name": "XFC TV",
-      "country": "Mexico",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-621670feab2095ca85353ad4/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "xfctv|SPAIN",
-      "name": "XFC TV",
-      "country": "Spain",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-621670feab2095ca85353ad4/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "xfctv|FRANCE",
-      "name": "XFC TV",
-      "country": "France",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-621670feab2095ca85353ad4/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
       "key": "xhgvtdt|MEXICO",
       "name": "XHGV-TDT (360p) [Not 24/7]",
       "country": "Mexico",
       "source": "iptv-org",
       "reason": "quarantined: variant HTTP 404 (failed the deep check 2x, last 2026-12-15T01:43:18Z)",
       "url": "https://5ca9af4645e15.streamlock.net/rtv/videortv/playlist.m3u8",
-      "candidates": []
-    },
-    {
-      "key": "yaquelaveritelachaine|FRANCE",
-      "name": "Ya Que La V\u00e9rit\u00e9 La Chaine",
-      "country": "France",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-63ae3c6c6d1144b79ce12224/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
       "candidates": []
     },
     {
@@ -7733,33 +7089,6 @@
       "candidates": []
     },
     {
-      "key": "znation|MEXICO",
-      "name": "Z Nation",
-      "country": "Mexico",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-67d4b095c792102dd8ec6c5b/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "znation|FRANCE",
-      "name": "Z Nation",
-      "country": "France",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-6760d828ba503b54def4afd2/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "zonainvestigacion|MEXICO",
-      "name": "Zona Investigaci\u00f3n",
-      "country": "Mexico",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-65f0dbeb046e6131ecc31843/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
       "key": "aspire|USA",
       "name": "Aspire",
       "country": "USA",
@@ -7775,15 +7104,6 @@
       "source": "aria-plus",
       "reason": "HTTP 404",
       "url": "http://40.160.24.52/BET_WEST/index.m3u8",
-      "candidates": []
-    },
-    {
-      "key": "bluestv|USA",
-      "name": "Blues TV",
-      "country": "USA",
-      "source": "openstream",
-      "reason": "HTTP 404",
-      "url": "https://2-fss-2.streamhoster.com/pl_138/205510-3094608-1/playlist.m3u8",
       "candidates": []
     },
     {
@@ -8102,15 +7422,6 @@
       "candidates": []
     },
     {
-      "key": "bbcalba|UK",
-      "name": "BBC Alba",
-      "country": "UK",
-      "source": "iptv-org",
-      "reason": "HTTP 404",
-      "url": "https://cdn.stmify.com/bbc/stream/BBC_ALBA/hevc_iptv_mse_v0.mpd",
-      "candidates": []
-    },
-    {
       "key": "bbcbrit|NEW ZEALAND",
       "name": "BBC Brit",
       "country": "New Zealand",
@@ -8120,32 +7431,12 @@
       "candidates": []
     },
     {
-      "key": "bbcfirst|CANADA",
-      "name": "BBC First",
-      "country": "Canada",
-      "source": "aria-plus",
-      "reason": "HTTP 458",
-      "url": "http://line.iptvhunt.com:80/play/live.php?mac=00%3A1A%3A79%3A53%3A70%3A7D&stream=176826&extension=ts&play_token=AxUFSBlRvW",
-      "candidates": [
-        "http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=176826&extension=ts&play_token=AxUFSBlRvW"
-      ]
-    },
-    {
       "key": "bbcfirst|AUSTRALIA",
       "name": "BBC First",
       "country": "Australia",
       "source": "aria-plus",
       "reason": "HTTP 404",
       "url": "https://liveovh010.cda.pl/zkr7GNESGht4_0Wk12c78A/17538736/2782059/enc113/bbcfirsthdraw/bbcfirsthdraw.m3u8",
-      "candidates": []
-    },
-    {
-      "key": "bbcfour|UK",
-      "name": "BBC Four",
-      "country": "UK",
-      "source": "iptv-org",
-      "reason": "HTTP 404",
-      "url": "https://cdn.stmify.com/bbc/stream/BBC_FOUR/hevc_iptv_mse_v0.mpd",
       "candidates": []
     },
     {
@@ -8545,6 +7836,15 @@
       "candidates": []
     },
     {
+      "key": "mediavisionlivetv|INDIA",
+      "name": "Media Vision Live TV (576p)",
+      "country": "India",
+      "source": "iptv-org",
+      "reason": "HTTP 404",
+      "url": "https://183.giatvcdn.com/ssh101/ssh101/mvtv/chunks.m3u8",
+      "candidates": []
+    },
+    {
       "key": "meganoticiasahora|CHILE",
       "name": "Meganoticias Ahora (1080p)",
       "country": "Chile",
@@ -8608,6 +7908,24 @@
       "candidates": []
     },
     {
+      "key": "news12bronx|USA",
+      "name": "News12 Bronx (1080p) [Geo-blocked]",
+      "country": "USA",
+      "source": "iptv-org",
+      "reason": "HTTP 400",
+      "url": "https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12XH_A1/index_new.m3u8?omap=https",
+      "candidates": []
+    },
+    {
+      "key": "news12brooklyn|USA",
+      "name": "News12 Brooklyn (720p) [Geo-blocked]",
+      "country": "USA",
+      "source": "iptv-org",
+      "reason": "HTTP 400",
+      "url": "https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12KH_A1/index_new.m3u8?omap=https",
+      "candidates": []
+    },
+    {
       "key": "news12connecticut|USA",
       "name": "News12+ Connecticut (1080p) [Geo-blocked]",
       "country": "USA",
@@ -8617,11 +7935,20 @@
       "candidates": []
     },
     {
+      "key": "news12conneticut|USA",
+      "name": "News12 Conneticut (1080p) [Geo-blocked]",
+      "country": "USA",
+      "source": "iptv-org",
+      "reason": "HTTP 400",
+      "url": "https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12CH_FFLD_MILF_A1/index_new.m3u8?omap=https",
+      "candidates": []
+    },
+    {
       "key": "news12hudsonvalley|USA",
       "name": "News12+ Hudson Valley (1080p) [Geo-blocked]",
       "country": "USA",
       "source": "iptv-org",
-      "reason": "quarantined: variant HTTP 404 (failed the deep check 1x, last 2026-12-15T01:43:18Z)",
+      "reason": "HTTP 400",
       "url": "https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12PLUS_H_WC_A1/index_new.m3u8",
       "candidates": []
     },
@@ -8684,7 +8011,7 @@
       "name": "Plena TV (720p)",
       "country": "Brazil",
       "source": "iptv-org",
-      "reason": "HTTP 404",
+      "reason": "quarantined: HTTP 404 (failed the deep check 1x, last 2026-12-17T13:08:45Z)",
       "url": "https://cdn.jmvstream.com/w/LVW-9591/LVW9591_PmXtgATnaS/playlist.m3u8",
       "candidates": []
     },
@@ -8722,6 +8049,24 @@
       "source": "iptv-org",
       "reason": "HTTP 404",
       "url": "https://live-evg7.tv360.bitel.com.pe/bitel/radiounotv/playlist.m3u8",
+      "candidates": []
+    },
+    {
+      "key": "rnn|DOMINICAN REPUBLIC",
+      "name": "RNN (720p) [Not 24/7]",
+      "country": "Dominican Republic",
+      "source": "iptv-org",
+      "reason": "html page, not a stream",
+      "url": "https://live.obitv.com.do/canal27.m3u8",
+      "candidates": []
+    },
+    {
+      "key": "rnndos|DOMINICAN REPUBLIC",
+      "name": "RNN DOS (1080p)",
+      "country": "Dominican Republic",
+      "source": "iptv-org",
+      "reason": "html page, not a stream",
+      "url": "https://live.obitv.com.do/canal67.m3u8",
       "candidates": []
     },
     {
@@ -8900,7 +8245,7 @@
       "name": "Vinh Long TV 1 (720p)",
       "country": "Vietnam",
       "source": "iptv-org",
-      "reason": "quarantined: HTTP 404 (failed the deep check 2x, last 2026-12-17T13:08:45Z)",
+      "reason": "HTTP 404",
       "url": "https://dethich.pw/thvl1/index.m3u8",
       "candidates": []
     },
@@ -9494,6 +8839,15 @@
       "candidates": []
     },
     {
+      "key": "runtimethriller|SPAIN",
+      "name": "Runtime Thriller",
+      "country": "Spain",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-6683fcdf702b9db9f8177252/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
       "key": "silkwaycinema|KAZAKHSTAN",
       "name": "Silk Way Cinema (1080p) [Geo-blocked]",
       "country": "Kazakhstan",
@@ -9521,6 +8875,24 @@
       "candidates": []
     },
     {
+      "key": "sonyoneseriesthriller|SPAIN",
+      "name": "Sony One | Series Thriller",
+      "country": "Spain",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-692235265cbe620c1f9b6bc7/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
+      "key": "sonyoneseriesthriller|FRANCE",
+      "name": "Sony One | S\u00e9ries Thriller",
+      "country": "France",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-69222b5c5cbe620c1f9b6bbd/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
       "key": "sonyonethrillertv|GERMANY",
       "name": "Sony One Thriller TV",
       "country": "Germany",
@@ -9545,6 +8917,15 @@
       "source": "iptv-org",
       "reason": "HTTP 404",
       "url": "http://176.118.197.101/START_AIR/index.m3u8",
+      "candidates": []
+    },
+    {
+      "key": "tocktockmovies|MEXICO",
+      "name": "Tock Tock Movies",
+      "country": "Mexico",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-6ad2b88c301d72f12e9d1c05/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
       "candidates": []
     },
     {
@@ -9773,6 +9154,24 @@
       "candidates": []
     },
     {
+      "key": "filmriseseriesgratis|MEXICO",
+      "name": "FilmRise Series Gratis",
+      "country": "Mexico",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-65e9d0ad8fe4ef7053c3c869/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
+      "key": "freetvdrama|MEXICO",
+      "name": "FreeTV Drama",
+      "country": "Mexico",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-608b7095a09205002da4f295/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
       "key": "fxcomedy|POLAND",
       "name": "FX Comedy",
       "country": "Poland",
@@ -9809,30 +9208,12 @@
       "candidates": []
     },
     {
-      "key": "goldtvsat|ITALY",
-      "name": "Gold TV Sat (576p)",
-      "country": "Italy",
-      "source": "iptv-org",
-      "reason": "HTTP 404",
-      "url": "https://streaming.softwarecreation.it/GoldTvSat/GoldTvSat/playlist.m3u8",
-      "candidates": []
-    },
-    {
       "key": "golyatv|HUNGARY",
       "name": "Golya TV (480p) [Geo-blocked]",
       "country": "Hungary",
       "source": "iptv-org",
       "reason": "HTTP 404",
       "url": "https://stream.streaming4u.hu/GolyaTV/index.m3u8",
-      "candidates": []
-    },
-    {
-      "key": "guineetv1|GUINEA",
-      "name": "Guinee TV1 (1080p)",
-      "country": "Guinea",
-      "source": "iptv-org",
-      "reason": "HTTP 404",
-      "url": "https://playtv4k.live/live/gtv1/index.m3u8",
       "candidates": []
     },
     {
@@ -10043,15 +9424,6 @@
       "candidates": []
     },
     {
-      "key": "onvfamily|VIETNAM",
-      "name": "ON VFamily (480p)",
-      "country": "Vietnam",
-      "source": "iptv-org",
-      "reason": "HTTP 404",
-      "url": "https://vmttv.dpdns.org/tv360?id=187",
-      "candidates": []
-    },
-    {
       "key": "paranormalfiles|INTERNATIONAL",
       "name": "Paranormal Files",
       "country": "International",
@@ -10087,15 +9459,6 @@
       "source": "iptv-org",
       "reason": "HTTP 404",
       "url": "http://cdn27.live247stream.com/primecanada/247/primecanada/stream1/playlist.m3u8",
-      "candidates": []
-    },
-    {
-      "key": "rplus|INTERNATIONAL",
-      "name": "R Plus",
-      "country": "International",
-      "source": "VIP-m3u-playlist",
-      "reason": "HTTP 404",
-      "url": "https://thelegitpro.in/pntv/rplusnews24x7/index.m3u8",
       "candidates": []
     },
     {
@@ -10153,6 +9516,15 @@
       "candidates": []
     },
     {
+      "key": "runtimeseries|SPAIN",
+      "name": "Runtime Series",
+      "country": "Spain",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-6684011fcd6f1d394094114d/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
       "key": "sastv|GUATEMALA",
       "name": "SAS TV (720p)",
       "country": "Guatemala",
@@ -10181,11 +9553,20 @@
     },
     {
       "key": "sonyoneseriescomedia|SPAIN",
-      "name": "Sony One Series Comedia",
+      "name": "Sony One | Series Comedia",
       "country": "Spain",
-      "source": "samsung-tv-plus",
-      "reason": "quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-17T13:08:45Z)",
-      "url": "https://jmp2.uk/stvp-ES30000145",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-6922338150fe592fd6d5b7e8/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
+      "key": "sonyoneseriescomedie|FRANCE",
+      "name": "Sony One | S\u00e9ries Com\u00e9die",
+      "country": "France",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-6922294e5cbe620c1f9b6bbb/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
       "candidates": []
     },
     {
@@ -10312,6 +9693,15 @@
       "source": "iptv-org",
       "reason": "HTTP 404",
       "url": "https://stmv1.srvif.com/tvvitoriamz/tvvitoriamz/playlist.m3u8",
+      "candidates": []
+    },
+    {
+      "key": "tv7kharkiv|UKRAINE",
+      "name": "TV7 Kharkiv (576p)",
+      "country": "Ukraine",
+      "source": "iptv-org",
+      "reason": "html page, not a stream",
+      "url": "https://twitch.n4ri.xyz/tv7kharkov/index.m3u8",
       "candidates": []
     },
     {
@@ -10531,6 +9921,15 @@
       "candidates": []
     },
     {
+      "key": "fmtv|UK",
+      "name": "FMTV [Not 24/7]",
+      "country": "UK",
+      "source": "iptv-org",
+      "reason": "HTTP 404",
+      "url": "https://s2.tvdatta.com:3307/hybrid/play.m3u8",
+      "candidates": []
+    },
+    {
       "key": "folktv|NORTH MACEDONIA",
       "name": "Folk TV (1080p) [Not 24/7]",
       "country": "North Macedonia",
@@ -10621,6 +10020,15 @@
       "candidates": []
     },
     {
+      "key": "infinitatv|ECUADOR",
+      "name": "Infinita TV (1080p)",
+      "country": "Ecuador",
+      "source": "iptv-org",
+      "reason": "HTTP 404",
+      "url": "https://s2.tvdatta.com:3753/hybrid/play.m3u8",
+      "candidates": []
+    },
+    {
       "key": "italianissimo|VENEZUELA",
       "name": "Italianissimo (360p) [Not 24/7]",
       "country": "Venezuela",
@@ -10699,6 +10107,15 @@
       "source": "iptv-org",
       "reason": "HTTP 404",
       "url": "https://ffs.gulfsat.com/Marina-TV-HD/index.m3u8",
+      "candidates": []
+    },
+    {
+      "key": "melodyfm|JORDAN",
+      "name": "Melody FM (720p) [Not 24/7]",
+      "country": "Jordan",
+      "source": "iptv-org",
+      "reason": "HTTP 404",
+      "url": "https://cdn3.wowza.com/1/OVRrOWxXUEswS2Yv/eGVxSWZy/hls/live/playlist.m3u8",
       "candidates": []
     },
     {
@@ -10855,6 +10272,15 @@
       "candidates": []
     },
     {
+      "key": "radiohitfmtv|SERBIA",
+      "name": "Radio Hit FM TV (720p)",
+      "country": "Serbia",
+      "source": "iptv-org",
+      "reason": "HTTP 404",
+      "url": "https://peer2.tdiradio.com/static/streaming-playlists/hls/bab99862-ec1c-474f-9a02-4f8c8677d565/0.m3u8",
+      "candidates": []
+    },
+    {
       "key": "radioiglesias|ITALY",
       "name": "Radio Iglesias (576p) [Geo-blocked]",
       "country": "Italy",
@@ -10972,6 +10398,15 @@
       "candidates": []
     },
     {
+      "key": "radioteleginen|HAITI",
+      "name": "Radio Tele Ginen (1080p)",
+      "country": "Haiti",
+      "source": "iptv-org",
+      "reason": "HTTP 404",
+      "url": "http://teleginen.srfms.com:1935/teleginen/livestream/playlist.m3u8",
+      "candidates": []
+    },
+    {
       "key": "radiotelekajou|USA",
       "name": "Radio Tele Kajou (480p) [Not 24/7]",
       "country": "USA",
@@ -11081,20 +10516,65 @@
     },
     {
       "key": "sonyonehitsaccion|SPAIN",
-      "name": "Sony One Hits Acci\u00f3n",
+      "name": "Sony One | Hits Acci\u00f3n",
       "country": "Spain",
-      "source": "samsung-tv-plus",
-      "reason": "quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-17T13:08:45Z)",
-      "url": "https://jmp2.uk/stvp-ES300006QJ",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-6922322350fe592fd6d5b7e6/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
       "candidates": []
     },
     {
       "key": "sonyonehitscomedia|SPAIN",
-      "name": "Sony One Hits Comedia",
+      "name": "Sony One | Hits Comedia",
       "country": "Spain",
-      "source": "samsung-tv-plus",
-      "reason": "quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-17T13:08:45Z)",
-      "url": "https://jmp2.uk/stvp-ES300007KS",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-692232ee5cbe620c1f9b6bc5/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
+      "key": "stingraykaraoke|MEXICO",
+      "name": "Stingray Karaoke",
+      "country": "Mexico",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-62f156b1ed056a1db9ef3d67/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
+      "key": "stingraykaraoke|SPAIN",
+      "name": "Stingray Karaoke",
+      "country": "Spain",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-62d7f6904d0067dd4d60d0de/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
+      "key": "stingraykaraoke|FRANCE",
+      "name": "Stingray Karaoke",
+      "country": "France",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-62d7f6904d0067dd4d60d0de/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
+      "key": "stingraynaturescape|MEXICO",
+      "name": "Stingray Naturescape",
+      "country": "Mexico",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-62fbf52c1567211fdb82e922/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
+      "key": "stingraynaturescape|SPAIN",
+      "name": "Stingray Naturescape",
+      "country": "Spain",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-62fbf36c1567211fdb82e920/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
       "candidates": []
     },
     {
@@ -11440,6 +10920,15 @@
       "candidates": []
     },
     {
+      "key": "woxtv|USA",
+      "name": "WOX TV (1080p)",
+      "country": "USA",
+      "source": "iptv-org",
+      "reason": "html page, not a stream",
+      "url": "https://www.woxtv.net/senal/woxtv.m3u8",
+      "candidates": []
+    },
+    {
       "key": "x1027fm|ARUBA",
       "name": "X 102.7 FM (720p)",
       "country": "Aruba",
@@ -11491,15 +10980,6 @@
       "source": "free-tv",
       "reason": "HTTP 404",
       "url": "https://5f22d76e220e1.streamlock.net/zerounotvmusic/zerounotvmusic/playlist.m3u8",
-      "candidates": []
-    },
-    {
-      "key": "zfmzoetermeertv|NETHERLANDS",
-      "name": "ZFM Zoetermeer TV (720p)",
-      "country": "Netherlands",
-      "source": "iptv-org",
-      "reason": "HTTP 404",
-      "url": "https://zfmzoetermeer.nl/live/master.m3u8",
       "candidates": []
     },
     {
@@ -12025,21 +11505,12 @@
       "candidates": []
     },
     {
-      "key": "filmrisescifi|CANADA",
-      "name": "FilmRise Sci-Fi",
-      "country": "Canada",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6627ab12580825e8a7bc4f06/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
       "key": "filmrisetruecrime|CANADA",
       "name": "FilmRise True Crime",
       "country": "Canada",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-68e037c4c63d8255360a2cd9/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "source": "samsung-tv-plus",
+      "reason": "quarantined: playlist only, HTTP 403 (failed the deep check 2x, last 2026-12-15T01:43:18Z)",
+      "url": "https://jmp2.uk/stvp-CAAJ27000079E",
       "candidates": []
     },
     {
@@ -12049,35 +11520,6 @@
       "source": "plex-live",
       "reason": "HTTP 404",
       "url": "https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6627ab12580825e8a7bc4f05/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "freshmovies|CANADA",
-      "name": "Fresh Movies",
-      "country": "Canada",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-65de8ca640b20047b79df1c9/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "frissontv|CANADA",
-      "name": "Frisson TV",
-      "country": "Canada",
-      "source": "aria-plus",
-      "reason": "HTTP 458",
-      "url": "http://line.iptvhunt.com:80/play/live.php?mac=00%3A1A%3A79%3A53%3A70%3A7D&stream=177289&extension=ts&play_token=QtAZI5MJdO",
-      "candidates": [
-        "http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=177289&extension=ts&play_token=QtAZI5MJdO"
-      ]
-    },
-    {
-      "key": "fueltv|CANADA",
-      "name": "FUEL TV",
-      "country": "Canada",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-62ffc5cfa6cad6f2991745c2/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
       "candidates": []
     },
     {
@@ -12099,44 +11541,6 @@
       "candidates": []
     },
     {
-      "key": "gonefishing|CANADA",
-      "name": "Gone Fishing",
-      "country": "Canada",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-68645d7719cc2e163e38d163/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "hardcorepawn|CANADA",
-      "name": "Hardcore Pawn",
-      "country": "Canada",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-65847c56d60830ce4d4f303a/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "heartieschristmas|CANADA",
-      "name": "Hearties Christmas",
-      "country": "Canada",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-657dd21dc7a367074887310a/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "iciexplora|CANADA",
-      "name": "ICI Explora",
-      "country": "Canada",
-      "source": "aria-plus",
-      "reason": "HTTP 458",
-      "url": "http://line.iptvhunt.com:80/play/live.php?mac=00%3A1A%3A79%3A53%3A70%3A7D&stream=956223&extension=ts&play_token=NagUPeD1Tp",
-      "candidates": [
-        "http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=956223&extension=ts&play_token=NagUPeD1Tp"
-      ]
-    },
-    {
       "key": "islandvibes|CANADA",
       "name": "Island Vibes",
       "country": "Canada",
@@ -12146,12 +11550,12 @@
       "candidates": []
     },
     {
-      "key": "jail|CANADA",
-      "name": "JAIL",
+      "key": "journy|CANADA",
+      "name": "Journy",
       "country": "Canada",
       "source": "plex-live",
       "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6ab56428177d989ab41dfd3f/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "url": "https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-60a9d105d162b9002d05a60c/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
       "candidates": []
     },
     {
@@ -12164,24 +11568,6 @@
       "candidates": []
     },
     {
-      "key": "letsmakeadeal|CANADA",
-      "name": "Let's Make a Deal",
-      "country": "Canada",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-66a2df930b91165254efdb46/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "lifestyle|CANADA",
-      "name": "Life+Style",
-      "country": "Canada",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-666e1bc2d91d13cb4c8cbb6f/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
       "key": "luxefireplacevibes|CANADA",
       "name": "Luxe Fireplace Vibes",
       "country": "Canada",
@@ -12191,72 +11577,12 @@
       "candidates": []
     },
     {
-      "key": "matv|CANADA",
-      "name": "MA tv",
-      "country": "Canada",
-      "source": "aria-plus",
-      "reason": "HTTP 458",
-      "url": "http://line.iptvhunt.com:80/play/live.php?mac=00%3A1A%3A79%3A53%3A70%3A7D&stream=177299&extension=ts&play_token=SN6ZDWVwxf",
-      "candidates": [
-        "http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=177299&extension=ts&play_token=SN6ZDWVwxf"
-      ]
-    },
-    {
       "key": "markrobertv|CANADA",
       "name": "Mark Rober TV",
       "country": "Canada",
       "source": "samsung-tv-plus",
       "reason": "quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-17T13:08:45Z)",
       "url": "https://jmp2.uk/stvp-CA2000004MI",
-      "candidates": []
-    },
-    {
-      "key": "mediasetitalia|CANADA",
-      "name": "Mediaset Italia",
-      "country": "Canada",
-      "source": "aria-plus",
-      "reason": "HTTP 458",
-      "url": "http://line.iptvhunt.com:80/play/live.php?mac=00%3A1A%3A79%3A53%3A70%3A7D&stream=1423380&extension=ts&play_token=J85X0hw80Z",
-      "candidates": [
-        "http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=1423380&extension=ts&play_token=J85X0hw80Z"
-      ]
-    },
-    {
-      "key": "mediasettgcom24|CANADA",
-      "name": "Mediaset TGCOM 24",
-      "country": "Canada",
-      "source": "aria-plus",
-      "reason": "HTTP 458",
-      "url": "http://line.iptvhunt.com:80/play/live.php?mac=00%3A1A%3A79%3A53%3A70%3A7D&stream=1423379&extension=ts&play_token=Tdyr2PEo2x",
-      "candidates": [
-        "http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=1423379&extension=ts&play_token=Tdyr2PEo2x"
-      ]
-    },
-    {
-      "key": "megamachines|CANADA",
-      "name": "Mega Machines",
-      "country": "Canada",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6ad29fe25374a1e72d134649/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "mosthaunted|CANADA",
-      "name": "Most Haunted",
-      "country": "Canada",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-692719bf5d6063fc5b96b699/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "moviesphere|CANADA",
-      "name": "MOVIESPHERE",
-      "country": "Canada",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6663510e7ce166787145c6a9/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
       "candidates": []
     },
     {
@@ -12276,17 +11602,6 @@
       "reason": "quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-17T13:08:45Z)",
       "url": "https://jmp2.uk/stvp-CA20000034S",
       "candidates": []
-    },
-    {
-      "key": "ntvcjondt|CANADA",
-      "name": "NTV (CJON-DT)",
-      "country": "Canada",
-      "source": "aria-plus",
-      "reason": "HTTP 458",
-      "url": "http://line.iptvhunt.com:80/play/live.php?mac=00%3A1A%3A79%3A53%3A70%3A7D&stream=177406&extension=ts&play_token=JwwT0jaJkY",
-      "candidates": [
-        "http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=177406&extension=ts&play_token=JwwT0jaJkY"
-      ]
     },
     {
       "key": "oceanvibes|CANADA",
@@ -12451,32 +11766,12 @@
       "candidates": []
     },
     {
-      "key": "univisioncanada|CANADA",
-      "name": "Univision Canada",
-      "country": "Canada",
-      "source": "aria-plus",
-      "reason": "HTTP 458",
-      "url": "http://line.iptvhunt.com:80/play/live.php?mac=00%3A1A%3A79%3A53%3A70%3A7D&stream=1423363&extension=ts&play_token=KTesRam0An",
-      "candidates": [
-        "http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=1423363&extension=ts&play_token=KTesRam0An"
-      ]
-    },
-    {
       "key": "unxplainedzone|CANADA",
       "name": "UnXplained Zone",
       "country": "Canada",
       "source": "samsung-tv-plus",
       "reason": "quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-17T13:08:45Z)",
       "url": "https://jmp2.uk/stvp-CA47000169X",
-      "candidates": []
-    },
-    {
-      "key": "visiontv|GUATEMALA",
-      "name": "Vision TV (720p)",
-      "country": "Guatemala",
-      "source": "iptv-org",
-      "reason": "HTTP 404",
-      "url": "https://cdn.streamhispanatv.net:3076/live/visiontvlive.m3u8",
       "candidates": []
     },
     {
@@ -12558,6 +11853,15 @@
       "source": "iptv-org",
       "reason": "quarantined: variant HTTP 404 (failed the deep check 1x, last 2026-12-17T13:08:45Z)",
       "url": "https://5d658d7e9f562.streamlock.net/alfadytv.tv/alfadytv.smil/playlist.m3u8",
+      "candidates": []
+    },
+    {
+      "key": "alimantvindonesia|INDONESIA",
+      "name": "Al-Iman TV (Indonesia) (720p)",
+      "country": "Indonesia",
+      "source": "iptv-org",
+      "reason": "html page, not a stream",
+      "url": "https://tv.aliman.id/aliman/live.m3u8",
       "candidates": []
     },
     {
@@ -13267,7 +12571,7 @@
       "name": "Qatar Television The Holy Quran",
       "country": "Qatar",
       "source": "free-tv",
-      "reason": "quarantined: HTTP 404 (failed the deep check 2x, last 2026-12-17T13:08:45Z)",
+      "reason": "HTTP 404",
       "url": "https://qatartv.akamaized.net/hls/live/20000612/qtvquran/master1080p.m3u8",
       "candidates": []
     },
@@ -13470,12 +12774,147 @@
       "candidates": []
     },
     {
+      "key": "americancrimechannel|UK",
+      "name": "American Crime Channel",
+      "country": "UK",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-671ab65359ad9a223f0a5dc3/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
+      "key": "andromeda|UK",
+      "name": "Andromeda",
+      "country": "UK",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-68db63942be6c4ceb7947b98/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
+      "key": "arthur|UK",
+      "name": "Arthur",
+      "country": "UK",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-65a061008b6d8fe79ee1ddc9/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
       "key": "artistoftheyear|UK",
       "name": "Artist of the Year",
       "country": "UK",
       "source": "samsung-tv-plus",
       "reason": "quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-17T13:08:45Z)",
       "url": "https://jmp2.uk/stvp-GB2700016H5",
+      "candidates": []
+    },
+    {
+      "key": "bewitched|UK",
+      "name": "Bewitched",
+      "country": "UK",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-6adf8f78cb8d426c748aed33/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
+      "key": "beyblade|UK",
+      "name": "Beyblade",
+      "country": "UK",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-64d78b77e5f67b0fab47ff20/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
+      "key": "bloombergoriginals|UK",
+      "name": "Bloomberg Originals",
+      "country": "UK",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-61d73c3ca7b7c7f703418518/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
+      "key": "bonvoyage|UK",
+      "name": "Bon Voyage",
+      "country": "UK",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-666e10bece73ed6023b55a0d/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
+      "key": "carwow|UK",
+      "name": "Carwow",
+      "country": "UK",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-6ad25b115374a1e72d134620/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
+      "key": "christmasmovies|UK",
+      "name": "Christmas Movies by Lifetime",
+      "country": "UK",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-69bad1dfc68ea9badd9faf5a/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
+      "key": "cinepride|UK",
+      "name": "CINEPRIDE",
+      "country": "UK",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-62167144ab2095ca85353ad6/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
+      "key": "cookingpanda|UK",
+      "name": "Cooking Panda",
+      "country": "UK",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-5f07e9fdf313eb0041bbecda/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
+      "key": "cops|UK",
+      "name": "COPS",
+      "country": "UK",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-6ab19406e7969627826876ae/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
+      "key": "copsreloaded|UK",
+      "name": "COPS Reloaded",
+      "country": "UK",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-6ad26e9c5374a1e72d134630/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
+      "key": "cosmicfrontiers|UK",
+      "name": "Cosmic Frontiers",
+      "country": "UK",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-635c61cc797a33fa4193cc93/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
+      "key": "countingcars|UK",
+      "name": "Counting Cars+",
+      "country": "UK",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-6ad26b965374a1e72d13462a/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
       "candidates": []
     },
     {
@@ -13488,6 +12927,24 @@
       "candidates": []
     },
     {
+      "key": "documentary|UK",
+      "name": "Documentary+",
+      "country": "UK",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-614e286b2bac097ffd6fd6ab/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
+      "key": "dragonsden|UK",
+      "name": "Dragons\u2019 Den",
+      "country": "UK",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-6920db3650fe592fd6d5b7d5/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
       "key": "dw|UK",
       "name": "DW",
       "country": "UK",
@@ -13497,12 +12954,111 @@
       "candidates": []
     },
     {
+      "key": "eddieswonderland|UK",
+      "name": "Eddie's Wonderland",
+      "country": "UK",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-618ab2f275913b296fbe56dd/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
       "key": "emergency247|UK",
       "name": "Emergency 24/7",
       "country": "UK",
       "source": "samsung-tv-plus",
       "reason": "quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-17T13:08:45Z)",
       "url": "https://jmp2.uk/stvp-GB270001538",
+      "candidates": []
+    },
+    {
+      "key": "euronewsdeutsch|UK",
+      "name": "Euronews Deutsch",
+      "country": "UK",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-6245efe9f137de43897ea1ae/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
+      "key": "euronewsespanol|UK",
+      "name": "Euronews Espa\u00f1ol",
+      "country": "UK",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-60089d97f682a3002c34829d/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
+      "key": "euronewsfrancais|UK",
+      "name": "Euronews Fran\u00e7ais",
+      "country": "UK",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-6245f06793b402a3d1097787/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
+      "key": "euronewsitaliano|UK",
+      "name": "Euronews Italiano",
+      "country": "UK",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-6245f13093b402a3d1097789/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
+      "key": "euronewsportuguese|UK",
+      "name": "Euronews Portuguese",
+      "country": "UK",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-6245cd154f27f4e9c76d67e9/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
+      "key": "everyday|UK",
+      "name": "Everyday",
+      "country": "UK",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-69d57e725a891b1ff36c0c5e/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
+      "key": "factual|UK",
+      "name": "Factual",
+      "country": "UK",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-69d6d67b0b8ab7fff4dc678c/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
+      "key": "filmriseanime|UK",
+      "name": "FilmRise Anime",
+      "country": "UK",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-65ec577b07060fb76a3916bf/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
+      "key": "filmrisefreemovies|UK",
+      "name": "FilmRise Free Movies",
+      "country": "UK",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-65e9d0ad8fe4ef7053c3c86b/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
+      "key": "filmrisefreeseries|UK",
+      "name": "FilmRise Free Series",
+      "country": "UK",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-65e9d0ad8fe4ef7053c3c86e/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
       "candidates": []
     },
     {
@@ -13722,6 +13278,24 @@
       "candidates": []
     },
     {
+      "key": "moviesphere|UK",
+      "name": "MOVIESPHERE",
+      "country": "UK",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-606cbf167e9765002c2a6131/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
+      "key": "mutantx|UK",
+      "name": "Mutant X",
+      "country": "UK",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-68db66b2475aa6420c85f22a/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
       "key": "newsmax|UK",
       "name": "NEWSMAX",
       "country": "UK",
@@ -13773,15 +13347,6 @@
       "source": "plex-live",
       "reason": "HTTP 404",
       "url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-65721f23b10e9d22a882bde0/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "pbsscience|UK",
-      "name": "PBS Science",
-      "country": "UK",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-66469eecdad45e1759c1c06b/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
       "candidates": []
     },
     {
@@ -13866,60 +13431,6 @@
       "candidates": []
     },
     {
-      "key": "rachaelraypresents|UK",
-      "name": "Rachael Ray Presents",
-      "country": "UK",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-6b186e4ce0427dfa172c4348/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "realcrime|UK",
-      "name": "Real Crime",
-      "country": "UK",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-636d9edc4ea1109a7d205a72/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "realcrimeuncovered|UK",
-      "name": "Real Crime Uncovered",
-      "country": "UK",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-68893b831b1a8359c63cf6ee/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "relichunter|UK",
-      "name": "Relic Hunter",
-      "country": "UK",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-68e032fd8bbd79d66c631ab0/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "revry|UK",
-      "name": "Revry",
-      "country": "UK",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-5ef11487d33ab9004048a1d9/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "rookieblue|UK",
-      "name": "Rookie Blue",
-      "country": "UK",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-69012324d320237a5a2da1bc/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
       "key": "skwad|UK",
       "name": "SKWAD",
       "country": "UK",
@@ -13947,39 +13458,30 @@
       "candidates": []
     },
     {
-      "key": "soap|UK",
-      "name": "soap",
-      "country": "UK",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-69864df9f937c5afe5a060d6/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
       "key": "sonyoneactionhits|UK",
-      "name": "Sony One | Action Hits",
+      "name": "Sony One Action HITS",
       "country": "UK",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-692111d750fe592fd6d5b7da/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "source": "samsung-tv-plus",
+      "reason": "quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-17T13:08:45Z)",
+      "url": "https://jmp2.uk/stvp-GB3000041I",
       "candidates": []
     },
     {
       "key": "sonyonecomedyhits|UK",
-      "name": "Sony One | Comedy Hits",
+      "name": "Sony One Comedy HITS",
       "country": "UK",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-6920d9db5028288613484a78/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "source": "samsung-tv-plus",
+      "reason": "quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-17T13:08:45Z)",
+      "url": "https://jmp2.uk/stvp-GB300003UI",
       "candidates": []
     },
     {
       "key": "sonyonecomedytv|UK",
-      "name": "Sony One | Comedy TV",
+      "name": "Sony One Comedy TV",
       "country": "UK",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-6920e0045cbe620c1f9b6bad/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "source": "samsung-tv-plus",
+      "reason": "quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-17T13:08:45Z)",
+      "url": "https://jmp2.uk/stvp-GB300005ZR",
       "candidates": []
     },
     {
@@ -13993,137 +13495,20 @@
     },
     {
       "key": "sonyonefaves|UK",
-      "name": "Sony One | FAVES",
+      "name": "Sony One FAVES",
       "country": "UK",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-6920df415cbe620c1f9b6bab/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "source": "samsung-tv-plus",
+      "reason": "quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-17T13:08:45Z)",
+      "url": "https://jmp2.uk/stvp-GB300007J7",
       "candidates": []
     },
     {
       "key": "sonyonethrillertv|UK",
-      "name": "Sony One | Thriller TV",
+      "name": "Sony One Thriller TV",
       "country": "UK",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-6920da7250fe592fd6d5b7d3/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "sparklemovieslightlove|UK",
-      "name": "Sparkle Movies - Light & Love",
-      "country": "UK",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-673d2839d2bcb259fd6b29b0/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "starscentral|UK",
-      "name": "Stars Central",
-      "country": "UK",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-68645e804051ba2be659baac/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "stingraykaraoke|UK",
-      "name": "Stingray Karaoke",
-      "country": "UK",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-62d7f6904d0067dd4d60d0de/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "stingraynaturescape|UK",
-      "name": "Stingray Naturescape",
-      "country": "UK",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-62fbf36c1567211fdb82e920/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "survivormanonplex|UK",
-      "name": "Survivorman on Plex",
-      "country": "UK",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-65e89d8b982674772f6f1a55/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "swamppeople|UK",
-      "name": "Swamp People",
-      "country": "UK",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-6b18a5585516ad63ee8c30df/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "tgjunior|UK",
-      "name": "TG Junior",
-      "country": "UK",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-5f123330eca6a20040b328e8/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "thefirst48beyond|UK",
-      "name": "The First 48 & Beyond",
-      "country": "UK",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-6abd525ba9d133322be5f943/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "toongoggles|UK",
-      "name": "Toon Goggles",
-      "country": "UK",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-5eea605574085f0040ddc794/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "truecrimenow|UK",
-      "name": "True Crime Now",
-      "country": "UK",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-64e43b37200cd2f67473e0d4/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "tv5mondechefs|UK",
-      "name": "TV5MONDE Chefs",
-      "country": "UK",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-68b74890b5b437bf872b6b72/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "tv5mondeinfo|UK",
-      "name": "TV5MONDE Info",
-      "country": "UK",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-68a799722895f21006e758e4/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "tv5mondevoyage|UK",
-      "name": "TV5MONDE Voyage",
-      "country": "UK",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-68b74a235dc5413c905efd62/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "source": "samsung-tv-plus",
+      "reason": "quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-17T13:08:45Z)",
+      "url": "https://jmp2.uk/stvp-GB3000061H",
       "candidates": []
     },
     {
@@ -14136,93 +13521,21 @@
       "candidates": []
     },
     {
-      "key": "unbeaten|UK",
-      "name": "Unbeaten",
-      "country": "UK",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-67f45ef989089d917e1b1634/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "watchitkid|UK",
-      "name": "Watch it Kid",
-      "country": "UK",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-621672612c2627c068e73ad6/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "wedobigstories|UK",
-      "name": "wedo big stories",
-      "country": "UK",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-6578ec93eef129f30fb38dfd/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "wedotvcars|UK",
-      "name": "Wedotv Cars",
-      "country": "UK",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-6ad29dac5374a1e72d134647/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "westernbound|UK",
-      "name": "Western Bound",
-      "country": "UK",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-66fd3a76216b603e031725fc/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "xfctv|UK",
-      "name": "XFC TV",
-      "country": "UK",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-621670feab2095ca85353ad4/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "xtremecaution|UK",
-      "name": "Xtreme Caution",
-      "country": "UK",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-666e16f9d91d13cb4c8cbb69/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "zenlifebystingray|UK",
-      "name": "ZenLIFE by Stingray",
-      "country": "UK",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-66fd3e25216b603e031725fe/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "101tvcadiz|SPAIN",
-      "name": "101tv Cadiz (720p) [Geo-blocked]",
-      "country": "Spain",
+      "key": "albacarolinatv|ROMANIA",
+      "name": "Alba Carolina TV (1080p)",
+      "country": "Romania",
       "source": "iptv-org",
-      "reason": "HTTP 404",
-      "url": "https://liveingesta318.cdnmedia.tv/101weblive/smil:CADIZ.smil/playlist.m3u8",
+      "reason": "html page, not a stream",
+      "url": "https://twitch.n4ri.xyz/albacarolinatv/index.m3u8",
       "candidates": []
     },
     {
-      "key": "actvbelgium|BELGIUM",
-      "name": "ACTV (Belgium) (504p)",
-      "country": "Belgium",
+      "key": "ardealtv|ROMANIA",
+      "name": "Ardeal TV",
+      "country": "Romania",
       "source": "iptv-org",
-      "reason": "HTTP 404",
-      "url": "https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/4db788c7/index.m3u8",
+      "reason": "html page, not a stream",
+      "url": "https://kick.n4ri.xyz/ardealtv/index.m3u8",
       "candidates": []
     },
     {
@@ -14241,15 +13554,6 @@
       "source": "iptv-org",
       "reason": "quarantined: HTTP 404 (failed the deep check 1x, last 2026-12-17T13:08:45Z)",
       "url": "http://93.86.254.37:52935/live/web/playlist.m3u8",
-      "candidates": []
-    },
-    {
-      "key": "bouke|BELGIUM",
-      "name": "Bouke (504p)",
-      "country": "Belgium",
-      "source": "iptv-org",
-      "reason": "HTTP 404",
-      "url": "https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/e1ccc6aa/index.m3u8",
       "candidates": []
     },
     {
@@ -14295,6 +13599,15 @@
       "source": "iptv-org",
       "reason": "HTTP 404",
       "url": "http://cloudfront44.lexanetwork.com:1732/hlsrelay003/hls/livestream.sdp.m3u8",
+      "candidates": []
+    },
+    {
+      "key": "gorjtv|ROMANIA",
+      "name": "Gorj TV (720p)",
+      "country": "Romania",
+      "source": "iptv-org",
+      "reason": "html page, not a stream",
+      "url": "https://kick.n4ri.xyz/gorjtvlive247/index.m3u8",
       "candidates": []
     },
     {
@@ -14394,15 +13707,6 @@
       "source": "iptv-org",
       "reason": "HTTP 404",
       "url": "https://ms7.mx-cd.net/dtv-02/204-1147034/3ML_TV.smil/playlist.m3u8",
-      "candidates": []
-    },
-    {
-      "key": "moselletv|FRANCE",
-      "name": "Moselle TV (720p) [Not 24/7]",
-      "country": "France",
-      "source": "iptv-org",
-      "reason": "HTTP 404",
-      "url": "https://live.creacast.com/mirabelletv/smil:mirabelletv.smil/playlist.m3u8",
       "candidates": []
     },
     {
@@ -14559,6 +13863,15 @@
       "candidates": []
     },
     {
+      "key": "romantv|ROMANIA",
+      "name": "Roman TV (720p)",
+      "country": "Romania",
+      "source": "iptv-org",
+      "reason": "html page, not a stream",
+      "url": "https://twitch.n4ri.xyz/romantv__/index.m3u8",
+      "candidates": []
+    },
+    {
       "key": "rtlsuperhd|GERMANY",
       "name": "RTL Super HD (576p)",
       "country": "Germany",
@@ -14592,6 +13905,15 @@
       "source": "iptv-org",
       "reason": "HTTP 404",
       "url": "http://176.118.197.101/RossiyaHD/index.m3u8",
+      "candidates": []
+    },
+    {
+      "key": "salajeanulinfo|ROMANIA",
+      "name": "Salajeanul INFO (720p)",
+      "country": "Romania",
+      "source": "iptv-org",
+      "reason": "html page, not a stream",
+      "url": "https://twitch.n4ri.xyz/salajeanulnfo1/index.m3u8",
       "candidates": []
     },
     {
@@ -15009,15 +14331,6 @@
       "candidates": []
     },
     {
-      "key": "tvrlarioja|SPAIN",
-      "name": "TVR La Rioja (360p) [Not 24/7]",
-      "country": "Spain",
-      "source": "iptv-org",
-      "reason": "HTTP 404",
-      "url": "https://5924d3ad0efcf.streamlock.net/riojatv/riojatvlive/playlist.m3u8",
-      "candidates": []
-    },
-    {
       "key": "tvrs|ITALY",
       "name": "TVRS (576p) [Not 24/7]",
       "country": "Italy",
@@ -15069,24 +14382,6 @@
       "source": "iptv-org",
       "reason": "HTTP 404",
       "url": "https://streaming.radiohub.hr/RadioHub_WEB_streaming/BHWUC27pGZ/3.m3u8",
-      "candidates": []
-    },
-    {
-      "key": "cbbchd|UK",
-      "name": "CBBC HD",
-      "country": "UK",
-      "source": "iptv-org",
-      "reason": "HTTP 404",
-      "url": "https://cdn.stmify.com/bbc/stream/CBBC/hevc_iptv_mse_v0.mpd",
-      "candidates": []
-    },
-    {
-      "key": "cbeebiesunitedkingdomhd|UK",
-      "name": "CBeebies (United Kingdom) HD",
-      "country": "UK",
-      "source": "iptv-org",
-      "reason": "HTTP 404",
-      "url": "https://cdn.stmify.com/bbc/stream/CBEEBIES/hevc_iptv_mse_v0.mpd",
       "candidates": []
     },
     {
@@ -15281,17 +14576,6 @@
       "candidates": []
     },
     {
-      "key": "rtekidsjr|IRELAND",
-      "name": "RT\u00c8 Kids Jr",
-      "country": "Ireland",
-      "source": "aria-plus",
-      "reason": "HTTP 458",
-      "url": "http://line.iptvhunt.com:80/play/live.php?mac=00%3A1A%3A79%3A53%3A70%3A7D&stream=139649&extension=ts&play_token=f2HRGvFK1E",
-      "candidates": [
-        "http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=139649&extension=ts&play_token=f2HRGvFK1E"
-      ]
-    },
-    {
       "key": "toonee|INTERNATIONAL",
       "name": "Toonee",
       "country": "International",
@@ -15442,7 +14726,7 @@
       "name": "Ecovision (720p)",
       "country": "Dominican Republic",
       "source": "iptv-org",
-      "reason": "quarantined: html page, not a stream (failed the deep check 2x, last 2026-12-18T12:50:30Z)",
+      "reason": "html page, not a stream",
       "url": "https://streaming.grupomediosdelnorte.com:19360/ecovision/ecovision.m3u8",
       "candidates": []
     },
@@ -15969,15 +15253,6 @@
       "candidates": []
     },
     {
-      "key": "aktv|INDONESIA",
-      "name": "AKTV (1080p) [Not 24/7]",
-      "country": "Indonesia",
-      "source": "iptv-org",
-      "reason": "HTTP 404",
-      "url": "https://akativi.siar.us/live/akativi.m3u8",
-      "candidates": []
-    },
-    {
       "key": "alnaeemtv|IRAQ",
       "name": "Al-Naeem TV",
       "country": "Iraq",
@@ -16200,15 +15475,6 @@
       "source": "iptv-org",
       "reason": "HTTP 404",
       "url": "http://122.248.43.242:1935/JTVSURABAYA/_definst_/myStream/playlist.m3u8",
-      "candidates": []
-    },
-    {
-      "key": "jtvkediri|INDONESIA",
-      "name": "JTV Kediri (1080p) [Not 24/7]",
-      "country": "Indonesia",
-      "source": "iptv-org",
-      "reason": "HTTP 404",
-      "url": "http://122.248.43.242:1935/JTVKEDIRI/_definst_/myStream/playlist.m3u8",
       "candidates": []
     },
     {
@@ -16482,102 +15748,12 @@
       "candidates": []
     },
     {
-      "key": "tvmu|INDONESIA",
-      "name": "TV Mu (720p) [Not 24/7]",
-      "country": "Indonesia",
-      "source": "iptv-org",
-      "reason": "HTTP 404",
-      "url": "https://e.siar.us/live/tvmu.m3u8",
-      "candidates": []
-    },
-    {
       "key": "tvku|INDONESIA",
       "name": "TVKU (720p)",
       "country": "Indonesia",
       "source": "iptv-org",
       "reason": "HTTP 404",
       "url": "https://tvku.tv/hlsstream/hls/live.m3u8",
-      "candidates": []
-    },
-    {
-      "key": "vtv1hd|VIETNAM",
-      "name": "VTV1 HD (720p)",
-      "country": "Vietnam",
-      "source": "iptv-org",
-      "reason": "HTTP 404",
-      "url": "https://dethich.pw/vtv1/index.m3u8",
-      "candidates": []
-    },
-    {
-      "key": "vtv3hd|VIETNAM",
-      "name": "VTV3 HD (720p)",
-      "country": "Vietnam",
-      "source": "iptv-org",
-      "reason": "HTTP 404",
-      "url": "https://dethich.pw/vtv3/index.m3u8",
-      "candidates": []
-    },
-    {
-      "key": "vtv4hd|VIETNAM",
-      "name": "VTV4 HD (720p)",
-      "country": "Vietnam",
-      "source": "iptv-org",
-      "reason": "HTTP 404",
-      "url": "https://dethich.pw/vtv4/index.m3u8",
-      "candidates": []
-    },
-    {
-      "key": "vtv5hd|VIETNAM",
-      "name": "VTV5 HD (720p)",
-      "country": "Vietnam",
-      "source": "iptv-org",
-      "reason": "HTTP 404",
-      "url": "https://dethich.pw/vtv5/index.m3u8",
-      "candidates": []
-    },
-    {
-      "key": "vtv5taynambohd|VIETNAM",
-      "name": "VTV5 Tay Nam Bo HD (1080p)",
-      "country": "Vietnam",
-      "source": "iptv-org",
-      "reason": "HTTP 404",
-      "url": "https://dethich.pw/vtv5tnb/index.m3u8",
-      "candidates": []
-    },
-    {
-      "key": "vtv5taynguyenhd|VIETNAM",
-      "name": "VTV5 Tay Nguyen HD (1080p)",
-      "country": "Vietnam",
-      "source": "iptv-org",
-      "reason": "HTTP 404",
-      "url": "http://dethich.pw/vtv5tn/index.m3u8",
-      "candidates": []
-    },
-    {
-      "key": "vtv7hd|VIETNAM",
-      "name": "VTV7 HD (720p)",
-      "country": "Vietnam",
-      "source": "iptv-org",
-      "reason": "HTTP 404",
-      "url": "https://dethich.pw/vtv7/index.m3u8",
-      "candidates": []
-    },
-    {
-      "key": "vtv8hd|VIETNAM",
-      "name": "VTV8 HD (720p)",
-      "country": "Vietnam",
-      "source": "iptv-org",
-      "reason": "HTTP 404",
-      "url": "https://dethich.pw/vtv8/index.m3u8",
-      "candidates": []
-    },
-    {
-      "key": "vtv9hd|VIETNAM",
-      "name": "VTV9 HD (720p)",
-      "country": "Vietnam",
-      "source": "iptv-org",
-      "reason": "HTTP 404",
-      "url": "https://dethich.pw/vtv9/index.m3u8",
       "candidates": []
     },
     {
@@ -16797,6 +15973,15 @@
       "source": "BDIX-IPTV",
       "reason": "HTTP 404",
       "url": "https://tvsen7.aynaott.com/ssport2hd/index.m3u8",
+      "candidates": []
+    },
+    {
+      "key": "suntvhd|INDIA",
+      "name": "Sun TV HD (1080p)",
+      "country": "India",
+      "source": "BDIX-IPTV",
+      "reason": "HTTP 400",
+      "url": "https://d2px1d6ssc60fw.cloudfront.net/SunTV/SunTV-HDR10-IN-index.m3u8",
       "candidates": []
     },
     {
@@ -17034,6 +16219,15 @@
       "candidates": []
     },
     {
+      "key": "laexitosatvriberalta|BOLIVIA",
+      "name": "La Exitosa TV Riberalta (720p)",
+      "country": "Bolivia",
+      "source": "iptv-org",
+      "reason": "HTTP 404",
+      "url": "https://ares.disfrutaenlared.com:1936/exitosa/exitosa/playlist.m3u8",
+      "candidates": []
+    },
+    {
       "key": "lametrotv|CHILE",
       "name": "La Metro TV (1080p)",
       "country": "Chile",
@@ -17067,6 +16261,15 @@
       "source": "iptv-org",
       "reason": "HTTP 404",
       "url": "https://copacogen.desdeparaguay.net/monumentaltv/monumentaltv_alta/playlist.m3u8?admin=tvaccion",
+      "candidates": []
+    },
+    {
+      "key": "ngfederal|ARGENTINA",
+      "name": "NG Federal (720p)",
+      "country": "Argentina",
+      "source": "iptv-org",
+      "reason": "HTTP 404",
+      "url": "http://www.coninfo.net:1935/tvlink/live/playlist.m3u8",
       "candidates": []
     },
     {
@@ -17278,6 +16481,15 @@
       "source": "iptv-org",
       "reason": "quarantined: HTTP 404 (failed the deep check 1x, last 2026-12-15T01:43:18Z)",
       "url": "http://200.115.120.1:8000/play/ca016/index.m3u8",
+      "candidates": []
+    },
+    {
+      "key": "telenordargentina|ARGENTINA",
+      "name": "Telenord (Argentina) (1080p) [Not 24/7]",
+      "country": "Argentina",
+      "source": "iptv-org",
+      "reason": "HTTP 404",
+      "url": "http://www.coninfo.net:1935/previsoratv/live/playlist.m3u8",
       "candidates": []
     },
     {
@@ -17650,6 +16862,15 @@
       "candidates": []
     },
     {
+      "key": "cinepride|AUSTRALIA",
+      "name": "CINEPRIDE",
+      "country": "Australia",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-62167144ab2095ca85353ad6/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
       "key": "comedinewithme|AUSTRALIA",
       "name": "Come Dine With Me",
       "country": "Australia",
@@ -17767,6 +16988,15 @@
       "candidates": []
     },
     {
+      "key": "euronewsfrancais|AUSTRALIA",
+      "name": "Euronews Fran\u00e7ais",
+      "country": "Australia",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-6245f06793b402a3d1097787/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
       "key": "euronewsitaliano|AUSTRALIA",
       "name": "Euronews Italiano",
       "country": "Australia",
@@ -17839,15 +17069,6 @@
       "candidates": []
     },
     {
-      "key": "galxytv|AUSTRALIA",
-      "name": "Galxy TV",
-      "country": "Australia",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-621672e42c2627c068e73ad8/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
       "key": "gbnews|AUSTRALIA",
       "name": "GB News",
       "country": "Australia",
@@ -17884,6 +17105,15 @@
       "candidates": []
     },
     {
+      "key": "historywarfare|AUSTRALIA",
+      "name": "History & Warfare",
+      "country": "Australia",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-650b6194c01ccc8eb7956734/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
       "key": "homeful|AUSTRALIA",
       "name": "Homeful",
       "country": "Australia",
@@ -17893,30 +17123,12 @@
       "candidates": []
     },
     {
-      "key": "homesunderthehammer|AUSTRALIA",
-      "name": "Homes Under the Hammer",
-      "country": "Australia",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-66e8d5d20a1c525933947790/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
       "key": "homicidehunter|AUSTRALIA",
       "name": "Homicide Hunter",
       "country": "Australia",
       "source": "plex-live",
       "reason": "HTTP 404",
       "url": "https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-6a6cfd2e8f82b5f5c3fc7c35/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
-      "key": "isurvived|AUSTRALIA",
-      "name": "I Survived\u2026",
-      "country": "Australia",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-6a30094150e72a483a631e6f/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
       "candidates": []
     },
     {
@@ -18012,15 +17224,6 @@
       "candidates": []
     },
     {
-      "key": "megamachines|AUSTRALIA",
-      "name": "Mega Machines",
-      "country": "Australia",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-6ad29fe25374a1e72d134649/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
       "key": "modernmarvels|AUSTRALIA",
       "name": "Modern Marvels",
       "country": "Australia",
@@ -18030,12 +17233,48 @@
       "candidates": []
     },
     {
+      "key": "mosthaunted|AUSTRALIA",
+      "name": "Most Haunted",
+      "country": "Australia",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-692719bf5d6063fc5b96b699/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
+      "key": "mountainmen|AUSTRALIA",
+      "name": "Mountain Men",
+      "country": "Australia",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-6b189fef64a181a6e9811cef/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
+      "key": "moviesphere|AUSTRALIA",
+      "name": "MOVIESPHERE",
+      "country": "Australia",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-6623c78128a167c6e5b3079c/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
       "key": "mutantx|AUSTRALIA",
       "name": "Mutant X",
       "country": "Australia",
       "source": "plex-live",
       "reason": "HTTP 404",
       "url": "https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-68db66b2475aa6420c85f22a/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
+      "key": "mythbusters|AUSTRALIA",
+      "name": "Mythbusters",
+      "country": "Australia",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-65cd278697fb4731f54ecae5/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
       "candidates": []
     },
     {
@@ -18090,6 +17329,15 @@
       "source": "plex-live",
       "reason": "HTTP 404",
       "url": "https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-65721f23b10e9d22a882bde0/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
+      "key": "pbsscience|AUSTRALIA",
+      "name": "PBS Science",
+      "country": "Australia",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-66469eecdad45e1759c1c06b/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
       "candidates": []
     },
     {
@@ -18156,15 +17404,6 @@
       "candidates": []
     },
     {
-      "key": "realwild|AUSTRALIA",
-      "name": "Real Wild",
-      "country": "Australia",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-6a1609442476ab8600b1841c/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
       "key": "relichunter|AUSTRALIA",
       "name": "Relic Hunter",
       "country": "Australia",
@@ -18210,6 +17449,15 @@
       "candidates": []
     },
     {
+      "key": "sparklemovieslightlove|AUSTRALIA",
+      "name": "Sparkle Movies - Light & Love",
+      "country": "Australia",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-673d23e6d2bcb259fd6b29ae/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
       "key": "starscentral|AUSTRALIA",
       "name": "Stars Central",
       "country": "Australia",
@@ -18237,15 +17485,6 @@
       "candidates": []
     },
     {
-      "key": "thehotelinspector|AUSTRALIA",
-      "name": "The Hotel Inspector",
-      "country": "Australia",
-      "source": "plex-live",
-      "reason": "HTTP 404",
-      "url": "https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-68dcb7c667386a41d59918df/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
-      "candidates": []
-    },
-    {
       "key": "tinyhousenation|AUSTRALIA",
       "name": "Tiny House Nation",
       "country": "Australia",
@@ -18255,12 +17494,39 @@
       "candidates": []
     },
     {
+      "key": "toongoggles|AUSTRALIA",
+      "name": "Toon Goggles",
+      "country": "Australia",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-5eea605574085f0040ddc794/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
+      "key": "traceuk|AUSTRALIA",
+      "name": "TRACE UK",
+      "country": "Australia",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-66be8cd4871131188099527e/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
       "key": "truecrimenow|AUSTRALIA",
       "name": "True Crime Now",
       "country": "Australia",
       "source": "plex-live",
       "reason": "HTTP 404",
       "url": "https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-64e43cfe200cd2f67473e0d6/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
+      "key": "tv5mondechefs|AUSTRALIA",
+      "name": "TV5MONDE Chefs",
+      "country": "Australia",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-68b74890b5b437bf872b6b72/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
       "candidates": []
     },
     {
@@ -18291,6 +17557,24 @@
       "candidates": []
     },
     {
+      "key": "wedotvcars|AUSTRALIA",
+      "name": "Wedotv Cars",
+      "country": "Australia",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-6ad29dac5374a1e72d134647/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
+      "key": "westernbound|AUSTRALIA",
+      "name": "Western Bound",
+      "country": "Australia",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-66fd3a76216b603e031725fc/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
       "key": "wrestlinglegendstv|AUSTRALIA",
       "name": "Wrestling Legends TV",
       "country": "Australia",
@@ -18315,6 +17599,15 @@
       "source": "plex-live",
       "reason": "HTTP 404",
       "url": "https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-666e16f9d91d13cb4c8cbb69/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
+      "candidates": []
+    },
+    {
+      "key": "zenlifebystingray|AUSTRALIA",
+      "name": "ZenLIFE by Stingray",
+      "country": "Australia",
+      "source": "plex-live",
+      "reason": "HTTP 404",
+      "url": "https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-66fd3e25216b603e031725fe/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8",
       "candidates": []
     },
     {
@@ -18585,15 +17878,6 @@
       "source": "iptv-org",
       "reason": "HTTP 404",
       "url": "https://5e85d90130e77.streamlock.net/6022/6022/playlist.m3u8",
-      "candidates": []
-    },
-    {
-      "key": "makinatv|DOMINICAN REPUBLIC",
-      "name": "Makina TV (720p) [Not 24/7]",
-      "country": "Dominican Republic",
-      "source": "iptv-org",
-      "reason": "HTTP 404",
-      "url": "https://vdopanel.jlahozconsulting.com:3303/live/makinalive.m3u8",
       "candidates": []
     },
     {
@@ -18939,6 +18223,15 @@
       "candidates": []
     },
     {
+      "key": "tvscomedynetwork|USA",
+      "name": "TVS Comedy Network (720p)",
+      "country": "USA",
+      "source": "iptv-org",
+      "reason": "HTTP 404",
+      "url": "https://rpn.bozztv.com/gusa/gusa-tvscomedy/index.m3u8",
+      "candidates": []
+    },
+    {
       "key": "albarquel|INTERNATIONAL",
       "name": "Albarquel",
       "country": "International",
@@ -19263,15 +18556,6 @@
       "candidates": []
     },
     {
-      "key": "saotorpes|INTERNATIONAL",
-      "name": "S\u00e3o Torpes",
-      "country": "International",
-      "source": "m3upt",
-      "reason": "HTTP 404",
-      "url": "https://video-auth1.iol.pt/beachcam/saotorpes/playlist.m3u8",
-      "candidates": []
-    },
-    {
       "key": "vagueiraareao|INTERNATIONAL",
       "name": "Vagueira | Are\u00e3o",
       "country": "International",
@@ -19353,15 +18637,6 @@
       "candidates": []
     },
     {
-      "key": "capital21|MEXICO",
-      "name": "Capital 21 (1080p) [Not 24/7]",
-      "country": "Mexico",
-      "source": "iptv-org",
-      "reason": "HTTP 404",
-      "url": "https://video.cdmx.gob.mx/redes/stream.m3u8",
-      "candidates": []
-    },
-    {
       "key": "cultura24|PERU",
       "name": "Cultura 24 (720p)",
       "country": "Peru",
@@ -19386,15 +18661,6 @@
       "source": "iptv-org",
       "reason": "HTTP 404",
       "url": "https://s5.mexside.net:1936/elsonorense/elsonorense/playlist.m3u8",
-      "candidates": []
-    },
-    {
-      "key": "evtele|REPUBLIC OF THE CONGO",
-      "name": "Ev-tele (720p)",
-      "country": "Republic of the Congo",
-      "source": "iptv-org",
-      "reason": "HTTP 404",
-      "url": "https://playtv4k.live/live/EVTELE/index.m3u8",
       "candidates": []
     },
     {
@@ -19537,7 +18803,7 @@
       "name": "Da Vinci Asia Vietnam (1080p)",
       "country": "Germany",
       "source": "iptv-org",
-      "reason": "HTTP 404",
+      "reason": "quarantined: HTTP 404 (failed the deep check 2x, last 2026-12-15T01:43:18Z)",
       "url": "https://vmttv.dpdns.org/tv360?id=davinci-hd",
       "candidates": []
     },
@@ -19755,15 +19021,6 @@
       "source": "iptv-org",
       "reason": "HTTP 404",
       "url": "https://zns-edge1.streamcomedia.cloud/abr_parliamentarychannel/abr-parliament_streams/playlist.m3u8",
-      "candidates": []
-    },
-    {
-      "key": "tvcamara2|BRAZIL",
-      "name": "TV Camara 2 (1080p) [Not 24/7]",
-      "country": "Brazil",
-      "source": "iptv-org",
-      "reason": "HTTP 404",
-      "url": "https://stream3.camara.gov.br/tv2/manifest.m3u8",
       "candidates": []
     },
     {
@@ -20041,15 +19298,6 @@
       "candidates": []
     },
     {
-      "key": "tvsretro|GUATEMALA",
-      "name": "TVS Retro (720p)",
-      "country": "Guatemala",
-      "source": "iptv-org",
-      "reason": "HTTP 404",
-      "url": "https://cdn.streamhispanatv.net:3531/live/tvsretrogtlive.m3u8",
-      "candidates": []
-    },
-    {
       "key": "3stonestv|KENYA",
       "name": "3 Stones TV (240p) [Not 24/7]",
       "country": "Kenya",
@@ -20173,15 +19421,6 @@
       "source": "iptv-org",
       "reason": "HTTP 404",
       "url": "https://goliveafrica.media:9998/live/62f643cdca8cf/index.m3u8",
-      "candidates": []
-    },
-    {
-      "key": "kassouatv|BENIN",
-      "name": "KassouaTV (720p)",
-      "country": "Benin",
-      "source": "iptv-org",
-      "reason": "HTTP 404",
-      "url": "https://playtv4k.live/live/kassouatv/index.m3u8",
       "candidates": []
     },
     {
@@ -20643,7 +19882,7 @@
       "name": "Hala London (1080p)",
       "country": "UK",
       "source": "iptv-org",
-      "reason": "HTTP 404",
+      "reason": "quarantined: HTTP 404 (failed the deep check 1x, last 2026-12-17T13:08:45Z)",
       "url": "https://halalondon-live.ercdn.net/halalondon/halalondon.m3u8",
       "candidates": []
     },
@@ -20859,7 +20098,7 @@
       "name": "HTVC Family (720p)",
       "country": "Vietnam",
       "source": "iptv-org",
-      "reason": "HTTP 404",
+      "reason": "quarantined: HTTP 404 (failed the deep check 1x, last 2026-12-17T13:08:45Z)",
       "url": "https://dethich.pw/htvcgiadinh/index.m3u8",
       "candidates": []
     },
@@ -21475,15 +20714,6 @@
       ]
     },
     {
-      "key": "tevecan9|INTERNATIONAL",
-      "name": "Tevecan 9",
-      "country": "International",
-      "source": "tdtchannels",
-      "reason": "HTTP 404",
-      "url": "https://streamlov.alsolnet.com/jarbhouse/live/playlist.m3u8",
-      "candidates": []
-    },
-    {
       "key": "parlamentodelarioja|INTERNATIONAL",
       "name": "Parlamento de La Rioja",
       "country": "International",
@@ -21571,249 +20801,6 @@
       "source": "openstream",
       "reason": "quarantined: empty HLS playlist (failed the deep check 1x, last 2026-12-17T13:08:45Z)",
       "url": "https://online.geyetv.com/hls/stream.m3u8",
-      "candidates": []
-    },
-    {
-      "key": "goodtvch12|INTERNATIONAL",
-      "name": "GOOD TV CH12 \u7dad\u4ed6\u547d\u65bd (720p)",
-      "country": "International",
-      "source": "openstream",
-      "reason": "HTTP 404",
-      "url": "https://live.streamingfast.net/osmflivech12.m3u8",
-      "candidates": []
-    },
-    {
-      "key": "goodtvch14|INTERNATIONAL",
-      "name": "GOOD TV CH14 \u771f\u60c5\u90e8\u843d\u683c (720p) [Not 24/7]",
-      "country": "International",
-      "source": "openstream",
-      "reason": "HTTP 404",
-      "url": "https://live.streamingfast.net/osmflivech14.m3u8",
-      "candidates": []
-    },
-    {
-      "key": "goodtvch15|INTERNATIONAL",
-      "name": "GOOD TV CH15 \u771f\u60c5\u4e4b\u591c (720p)",
-      "country": "International",
-      "source": "openstream",
-      "reason": "HTTP 404",
-      "url": "https://live.streamingfast.net/osmflivech15.m3u8",
-      "candidates": []
-    },
-    {
-      "key": "goodtvch16|INTERNATIONAL",
-      "name": "GOOD TV CH16 \u8449\u5149\u660e (720p) [Not 24/7]",
-      "country": "International",
-      "source": "openstream",
-      "reason": "HTTP 404",
-      "url": "https://live.streamingfast.net/osmflivech16.m3u8",
-      "candidates": []
-    },
-    {
-      "key": "goodtvch17|INTERNATIONAL",
-      "name": "GOOD TV CH17 \u5927\u885b\u9b91\u68ee (720p) [Not 24/7]",
-      "country": "International",
-      "source": "openstream",
-      "reason": "HTTP 404",
-      "url": "https://live.streamingfast.net/osmflivech17.m3u8",
-      "candidates": []
-    },
-    {
-      "key": "goodtvch18|INTERNATIONAL",
-      "name": "GOOD TV CH18 \u570b\u969b\u8b1b\u54e1 (720p) [Not 24/7]",
-      "country": "International",
-      "source": "openstream",
-      "reason": "HTTP 404",
-      "url": "https://live.streamingfast.net/osmflivech18.m3u8",
-      "candidates": []
-    },
-    {
-      "key": "goodtvch20|INTERNATIONAL",
-      "name": "GOOD TV CH20 \u6069\u5178\u6642\u5206 (720p) [Not 24/7]",
-      "country": "International",
-      "source": "openstream",
-      "reason": "HTTP 404",
-      "url": "https://live.streamingfast.net/osmflivech20.m3u8",
-      "candidates": []
-    },
-    {
-      "key": "goodtvch21|INTERNATIONAL",
-      "name": "GOOD TV CH21 \u83ef\u8a9e\u8b1b\u54e1 (720p) [Not 24/7]",
-      "country": "International",
-      "source": "openstream",
-      "reason": "HTTP 404",
-      "url": "https://live.streamingfast.net/osmflivech21.m3u8",
-      "candidates": []
-    },
-    {
-      "key": "goodtvch24|INTERNATIONAL",
-      "name": "GOOD TV CH24 \u5289\u4e09\u8b1b\u53e4 (720p) [Not 24/7]",
-      "country": "International",
-      "source": "openstream",
-      "reason": "HTTP 404",
-      "url": "https://live.streamingfast.net/osmflivech24.m3u8",
-      "candidates": []
-    },
-    {
-      "key": "goodtvch27|INTERNATIONAL",
-      "name": "GOOD TV CH27 \u7a7a\u4e2d\u8056\u7d93\u5b78\u9662 (720p) [Not 24/7]",
-      "country": "International",
-      "source": "openstream",
-      "reason": "HTTP 404",
-      "url": "https://live.streamingfast.net/osmflivech27.m3u8",
-      "candidates": []
-    },
-    {
-      "key": "goodtvch28|INTERNATIONAL",
-      "name": "GOOD TV CH28 \u73fe\u4ee3\u8a69\u6b4c (720p) [Not 24/7]",
-      "country": "International",
-      "source": "openstream",
-      "reason": "HTTP 404",
-      "url": "https://live.streamingfast.net/osmflivech28.m3u8",
-      "candidates": []
-    },
-    {
-      "key": "goodtvch29|INTERNATIONAL",
-      "name": "GOOD TV CH29 \u7d93\u5178\u97f3\u6a02\u6cb3 (720p) [Not 24/7]",
-      "country": "International",
-      "source": "openstream",
-      "reason": "HTTP 404",
-      "url": "https://live.streamingfast.net/osmflivech29.m3u8",
-      "candidates": []
-    },
-    {
-      "key": "goodtvch3|INTERNATIONAL",
-      "name": "GOOD TV CH3 \u771f\u60c5\u90e8\u843d\u683c \u77ed\u7248 (720p)",
-      "country": "International",
-      "source": "openstream",
-      "reason": "HTTP 404",
-      "url": "https://live.streamingfast.net/osmflivech3.m3u8",
-      "candidates": []
-    },
-    {
-      "key": "goodtvch30|INTERNATIONAL",
-      "name": "GOOD TV CH30 \u5929\u5802\u656c\u62dc (720p) [Not 24/7]",
-      "country": "International",
-      "source": "openstream",
-      "reason": "HTTP 404",
-      "url": "https://live.streamingfast.net/osmflivech30.m3u8",
-      "candidates": []
-    },
-    {
-      "key": "goodtvch31|INTERNATIONAL",
-      "name": "GOOD TV CH31 \u798f\u97f3\u4f48\u9053\u97f3\u6a02\u6703 (720p)",
-      "country": "International",
-      "source": "openstream",
-      "reason": "HTTP 404",
-      "url": "https://live.streamingfast.net/osmflivech31.m3u8",
-      "candidates": []
-    },
-    {
-      "key": "goodtvch32|INTERNATIONAL",
-      "name": "GOOD TV CH32 \u7279\u6703\u7cfb\u5217\uff1a\u79b1\u544a\u8207\u8f49\u5316 (720p) [Not 24/7]",
-      "country": "International",
-      "source": "openstream",
-      "reason": "HTTP 404",
-      "url": "https://live.streamingfast.net/osmflivech32.m3u8",
-      "candidates": []
-    },
-    {
-      "key": "goodtvch33|INTERNATIONAL",
-      "name": "GOOD TV CH33 \u7279\u6703\u7cfb\u5217\uff1a\u7814\u7d93\u57f9\u9748 (720p)",
-      "country": "International",
-      "source": "openstream",
-      "reason": "HTTP 404",
-      "url": "https://live.streamingfast.net/osmflivech33.m3u8",
-      "candidates": []
-    },
-    {
-      "key": "goodtvch38|INTERNATIONAL",
-      "name": "GOOD TV CH38 \u7279\u6703\u7cfb\u5217\uff1a\u9752\u5e74\u7279\u6703 (720p) [Not 24/7]",
-      "country": "International",
-      "source": "openstream",
-      "reason": "HTTP 404",
-      "url": "https://live.streamingfast.net/osmflivech38.m3u8",
-      "candidates": []
-    },
-    {
-      "key": "goodtvch408|INTERNATIONAL",
-      "name": "GOOD TV CH40 \u5bb6\u5ead8\u9ede\u6a94\u8f49\u8f49\u767c\u73fe\u611b (720p) [Not 24/7]",
-      "country": "International",
-      "source": "openstream",
-      "reason": "HTTP 404",
-      "url": "https://live.streamingfast.net/osmflivech40.m3u8",
-      "candidates": []
-    },
-    {
-      "key": "goodtvch45|INTERNATIONAL",
-      "name": "GOOD TV CH45 \u5361\u901a (720p) [Not 24/7]",
-      "country": "International",
-      "source": "openstream",
-      "reason": "HTTP 404",
-      "url": "https://live.streamingfast.net/osmflivech45.m3u8",
-      "candidates": []
-    },
-    {
-      "key": "goodtvch47|INTERNATIONAL",
-      "name": "GOOD TV CH47 \u7267\u8005\u983b\u9053 (720p) [Not 24/7]",
-      "country": "International",
-      "source": "openstream",
-      "reason": "HTTP 404",
-      "url": "https://live.streamingfast.net/osmflivech47.m3u8",
-      "candidates": []
-    },
-    {
-      "key": "goodtvch49|INTERNATIONAL",
-      "name": "GOOD TV CH49 \u79b1\u544a\u983b\u9053 (720p) [Not 24/7]",
-      "country": "International",
-      "source": "openstream",
-      "reason": "HTTP 404",
-      "url": "https://live.streamingfast.net/osmflivech49.m3u8",
-      "candidates": []
-    },
-    {
-      "key": "goodtvch5|INTERNATIONAL",
-      "name": "GOOD TV CH5 \u5171\u4eab\u89c0\u9ede \u77ed\u7248 (720p) [Not 24/7]",
-      "country": "International",
-      "source": "openstream",
-      "reason": "HTTP 404",
-      "url": "https://live.streamingfast.net/osmflivech5.m3u8",
-      "candidates": []
-    },
-    {
-      "key": "goodtvch50|INTERNATIONAL",
-      "name": "GOOD TV CH50 \u570b\u969b\u8b1b\u54e1 \u4e2d\u6587\u767c\u97f3 (720p) [Not 24/7]",
-      "country": "International",
-      "source": "openstream",
-      "reason": "HTTP 404",
-      "url": "https://live.streamingfast.net/osmflivech50.m3u8",
-      "candidates": []
-    },
-    {
-      "key": "goodtvch6|INTERNATIONAL",
-      "name": "GOOD TV CH6 \u89aa\u8fd1\u795e \u8a69\u6b4c\u97f3\u6a02 (720p) [Not 24/7]",
-      "country": "International",
-      "source": "openstream",
-      "reason": "HTTP 404",
-      "url": "https://live.streamingfast.net/osmflivech6.m3u8",
-      "candidates": []
-    },
-    {
-      "key": "goodtvch7|INTERNATIONAL",
-      "name": "GOOD TV CH7 \u79b1\u544a\u5927\u8ecd \u4fe1\u606f (720p)",
-      "country": "International",
-      "source": "openstream",
-      "reason": "HTTP 404",
-      "url": "https://live.streamingfast.net/osmflivech7.m3u8",
-      "candidates": []
-    },
-    {
-      "key": "goodtvch9|INTERNATIONAL",
-      "name": "GOOD TV CH9 \u611b+\u597d\u91ab\u751f \u77ed\u7248 (720p)",
-      "country": "International",
-      "source": "openstream",
-      "reason": "HTTP 404",
-      "url": "https://live.streamingfast.net/osmflivech9.m3u8",
       "candidates": []
     },
     {
@@ -21907,5 +20894,5 @@
       "candidates": []
     }
   ],
-  "lost_stations_with_candidates": 73
+  "lost_stations_with_candidates": 41
 }
