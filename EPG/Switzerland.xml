@@ -143,10 +143,6 @@
     <display-name>BFM TV</display-name>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CH500001V2_20251209T125744SQUARE.png" />
   </channel>
-  <channel id="CHBA3300018TD">
-    <display-name>Bloomberg TV+</display-name>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CHBA3300018TD_20260421T123528SQUARE.png" />
-  </channel>
   <channel id="CH700006GD">
     <display-name>Brut.</display-name>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CH700006GD_20261110T042829SQUARE.png" />
@@ -366,10 +362,6 @@
   <channel id="CH4900001Q7">
     <display-name>Merhaba Arabische Serien</display-name>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CH4900001Q7_20260428T031421SQUARE.png" />
-  </channel>
-  <channel id="Meteonews.ch@SD">
-    <display-name>Meteonews (1080p)</display-name>
-    <icon src="https://i.imgur.com/YtYhbJD.png" />
   </channel>
   <channel id="CH3800003CG">
     <display-name>Monstres et Créatures TV</display-name>
@@ -911,6 +903,14 @@
     <display-name>wedotv Amor (1080p)</display-name>
     <icon src="https://cdn-01.watch4.com/01/1720621000_wedo-amor_white_logo.png" />
   </channel>
+  <channel id="CHBA3300018TD">
+    <display-name>Bloomberg TV+</display-name>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CHBA3300018TD_20260421T123528SQUARE.png" />
+  </channel>
+  <channel id="Meteonews.ch@SD">
+    <display-name>Meteonews (1080p)</display-name>
+    <icon src="https://i.imgur.com/YtYhbJD.png" />
+  </channel>
   <programme start="20261220151952 +0000" stop="20261220171858 +0000" channel="FIFAPlus.uk@UnitedStates">
     <title>Brazil v Korea Republic | Round of 16 | FIFA World Cup Qatar 2022™ | Full Match Replay</title>
     <sub-title>Episode 1</sub-title>
@@ -1278,14 +1278,6 @@
   </programme>
   <programme start="20261222221000 +0000" stop="20261222235000 +0000" channel="RougeTV.ch@SD">
     <title>Les Profs 2</title>
-  </programme>
-  <programme start="20261220160000 +0000" stop="20261220164000 +0000" channel="premiumtv.switzerland.srf_1">
-    <title>Puls in Gebärdensprache</title>
-    <desc>Aromatherapie im Spital In der Klinik Hirslanden werden ätherische Öle ergänzend zur Behandlung eingesetzt. Die Aromatherapie kommt etwa bei Angst, Nervosität oder Übelkeit zum Einsatz und kann helfen, von Schmerzen abzulenken. Ziel ist es, das Wohlbefinden der Patientinnen und Patienten zu stärken und so die Genesung zu unterstützen. "Alle riechen gerne, darum ist es eine Therapie, zu der man lei</desc>
-    <date>20261220</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
   </programme>
   <programme start="20261220164000 +0000" stop="20261220170500 +0000" channel="premiumtv.switzerland.srf_1">
     <title>GESUNDHEITHEUTE – Die Gesundheitssendung mit Dr. Jeanne Fürst</title>
@@ -1884,6 +1876,14 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
+  <programme start="20261222224000 +0000" stop="20261223003000 +0000" channel="premiumtv.switzerland.srf_1">
+    <title>Sissi – Die junge Kaiserin</title>
+    <desc>Der Traumhochzeit folgt das böse Erwachen: Sissi (Romy Schneider), jetzt Ehefrau des österreichischen Kaisers Franz Joseph (Karlheinz Böhm), leidet unter dem strengen Hofzeremoniell. Auch die strenge Schwiegermama macht ihr das Leben schwer. Als Sophie beschließt, die Erziehung ihrer Enkeltochter zu übernehmen, und das Kind ohne Sissis Wissen in ihre Gemächer bringen lässt, kommt es zum Eklat…\n\n</desc>
+    <date>20261222</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
   <programme start="20261220161500 +0000" stop="20261220165000 +0000" channel="SRFinfo.ch@SD">
     <title>Fenster zum Sonntag</title>
   </programme>
@@ -2418,6 +2418,15 @@
   </programme>
   <programme start="20261222221000 +0000" stop="20261222222000 +0000" channel="SRFinfo.ch@SD">
     <title>Telesguard</title>
+  </programme>
+  <programme start="20261222222000 +0000" stop="20261222224000 +0000" channel="SRFinfo.ch@SD">
+    <title>Schweiz aktuell</title>
+  </programme>
+  <programme start="20261222224000 +0000" stop="20261222224500 +0000" channel="SRFinfo.ch@SD">
+    <title>SRF Börse</title>
+  </programme>
+  <programme start="20261222224500 +0000" stop="20261222231000 +0000" channel="SRFinfo.ch@SD">
+    <title>10 vor 10</title>
   </programme>
   <programme start="20261220161000 +0000" stop="20261220173000 +0000" channel="premiumtv.switzerland.srf_zwei">
     <title>Ski alpin: Weltcup</title>
@@ -3005,6 +3014,12 @@
   <programme start="20261222220000 +0000" stop="20261222224000 +0000" channel="TeleTicino.ch@SD">
     <title>Ticinonews Sera</title>
   </programme>
+  <programme start="20261222224000 +0000" stop="20261222224500 +0000" channel="TeleTicino.ch@SD">
+    <title>Mercati</title>
+  </programme>
+  <programme start="20261222224500 +0000" stop="20261223010000 +0000" channel="TeleTicino.ch@SD">
+    <title>National League</title>
+  </programme>
   <programme start="20261220151000 +0000" stop="20261220170000 +0000" channel="TVM3.ch">
     <title>TVM3 Music</title>
     <desc>La chaîne vous propose le meilleur de la musique Pop, Rock, Rap, R'n'B, Métal, etc. Suisse, 2020, Musique</desc>
@@ -3589,14 +3604,12 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261220161200 +0000" stop="20261220162000 +0000" channel="LemanBleu.ch@SD">
-    <title>Objectif Terre</title>
-  </programme>
-  <programme start="20261220162000 +0000" stop="20261220163200 +0000" channel="LemanBleu.ch@SD">
-    <title>Sport Passion</title>
-  </programme>
-  <programme start="20261220163200 +0000" stop="20261220164500 +0000" channel="LemanBleu.ch@SD">
-    <title>Esprit solidaire</title>
+  <programme start="20261222223000 +0000" stop="20261222230000 +0000" channel="MyCinemaEurope.ch@SD">
+    <title>The Stream</title>
+    <date>20261222</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
   <programme start="20261220164500 +0000" stop="20261220170000 +0000" channel="LemanBleu.ch@SD">
     <title>Genève grandeur nature</title>
@@ -4080,8 +4093,11 @@
   <programme start="20261222221500 +0000" stop="20261222223000 +0000" channel="LemanBleu.ch@SD">
     <title>Le monde de demain</title>
   </programme>
-  <programme start="20261220151000 +0000" stop="20261220163500 +0000" channel="RTS1.ch@SD">
-    <title>Le Grinch</title>
+  <programme start="20261222223000 +0000" stop="20261222224500 +0000" channel="LemanBleu.ch@SD">
+    <title>Genève grandeur nature</title>
+  </programme>
+  <programme start="20261222224500 +0000" stop="20261222230000 +0000" channel="LemanBleu.ch@SD">
+    <title>Les mardis de l'immobilier</title>
   </programme>
   <programme start="20261220163500 +0000" stop="20261220173000 +0000" channel="RTS1.ch@SD">
     <title>Noël dans les Alpes</title>

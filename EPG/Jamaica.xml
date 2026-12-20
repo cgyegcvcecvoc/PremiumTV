@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <tv generator-info-name="PremiumTV epg_build.py" generator-info-url="https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Jamaica.xml">
+  <channel id="JamaicaTravelChannel.jm@SD">
+    <display-name>Jamaica Travel Channel (720p)</display-name>
+    <icon src="https://i.imgur.com/ewdPTh8.png" />
+  </channel>
   <channel id="BlessTV.jm@SD">
     <display-name>Bless TV (1080p)</display-name>
     <icon src="https://i.imgur.com/USshSMj.png" />
@@ -8,21 +12,17 @@
     <display-name>Caribbean Gospel TV</display-name>
     <icon src="https://i.imgur.com/lhgrqmA.png" />
   </channel>
-  <channel id="Fame95FM.jm@SD">
-    <display-name>Fame95 FM (614p)</display-name>
-    <icon src="https://i.imgur.com/n3PUxes.png" />
-  </channel>
   <channel id="GNNTV.jm@SD">
     <display-name>GNN TV (1080p)</display-name>
     <icon src="https://i.imgur.com/itetPKw.png" />
   </channel>
-  <channel id="JamaicaTravelChannel.jm@SD">
-    <display-name>Jamaica Travel Channel (720p)</display-name>
-    <icon src="https://i.imgur.com/ewdPTh8.png" />
-  </channel>
   <channel id="MercyandTruthMinistriesTelevision.jm@SD">
     <display-name>Mercy and Truth Ministries Television (720p)</display-name>
     <icon src="https://i.imgur.com/krcVhrx.png" />
+  </channel>
+  <channel id="Fame95FM.jm@SD">
+    <display-name>Fame95 FM (614p)</display-name>
+    <icon src="https://i.imgur.com/n3PUxes.png" />
   </channel>
   <channel id="TVJ.jm@SD">
     <display-name>TVJ (720p) [Not 24/7]</display-name>
@@ -323,5 +323,8 @@
   </programme>
   <programme start="20261222220500 +0000" stop="20261222223500 +0000" channel="TVJ.jm@SD">
     <title>Jamaica Magazine 2026</title>
+  </programme>
+  <programme start="20261222223500 +0000" stop="20261222233000 +0000" channel="TVJ.jm@SD">
+    <title>CNN INTERNATIONAL NEWS 2026</title>
   </programme>
 </tv>

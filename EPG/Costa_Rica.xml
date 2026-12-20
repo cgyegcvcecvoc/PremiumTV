@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <tv generator-info-name="PremiumTV epg_build.py" generator-info-url="https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Costa_Rica.xml">
+  <channel id="FUTV.sports">
+    <display-name>FUTV</display-name>
+    <icon src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/futv-22fa666e2fffd17f25fe.png" />
+  </channel>
   <channel id="AgrotendenciaTV.cr@SD">
     <display-name>Agrotendencia TV (1080p)</display-name>
     <display-name>CR - Agrotendencia TV</display-name>
@@ -42,18 +46,6 @@
     <display-name>Coto Brus TV (720p)</display-name>
     <icon src="https://i.ibb.co/vJZqrFY/a4ed367c69c23110d458a332af95be0be64566f288ccb5f261689344e6ba5e0d.png" />
   </channel>
-  <channel id="ExtremaKidsTV.cr@HD">
-    <display-name>Extrema Kids TV (1080p) [Not 24/7]</display-name>
-    <icon src="https://www.vivalivetv.com/public/files/shows/0/1/3027-294x165-FFFFFF.jpg" />
-  </channel>
-  <channel id="FUTV.sports">
-    <display-name>FUTV</display-name>
-    <icon src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/futv-22fa666e2fffd17f25fe.png" />
-  </channel>
-  <channel id="NorteInformativoTV.cr@SD">
-    <display-name>Norte Informativo TV (240p)</display-name>
-    <icon src="https://i.ibb.co/2MNzXN7/Channels4-profile-9.jpg" />
-  </channel>
   <channel id="SarapiquiTV.cr@SD">
     <display-name>Sarapiqui TV (720p) [Not 24/7]</display-name>
     <display-name>Sarapiqui TV (Backup 1)</display-name>
@@ -95,11 +87,6 @@
     <display-name>TVN 14 (720p) [Not 24/7]</display-name>
     <icon src="https://i.imgur.com/1aNEo6U.png" />
   </channel>
-  <channel id="VMLatino.cr@SD">
-    <display-name>VM Latino (1080p)</display-name>
-    <display-name>VM Latino Costa Rica</display-name>
-    <icon src="https://i.imgur.com/Dvo1b82.png" />
-  </channel>
   <channel id="ZurquiTV.cr@SD">
     <display-name>Zurqui TV (720p)</display-name>
     <icon src="https://i.imgur.com/XvktUBB.jpg" />
@@ -133,6 +120,11 @@
   <channel id="VintageMusic.cr@SD">
     <display-name>Vintage Music (720p)</display-name>
     <icon src="https://i.imgur.com/KImqYnN.jpeg" />
+  </channel>
+  <channel id="VMLatino.cr@SD">
+    <display-name>VM Latino (1080p)</display-name>
+    <display-name>VM Latino Costa Rica</display-name>
+    <icon src="https://i.imgur.com/Dvo1b82.png" />
   </channel>
   <channel id="VoiceOverRadioTV.cr@SD">
     <display-name>VoiceOver Radio TV (720p)</display-name>
@@ -226,9 +218,14 @@
     <display-name>XperTV (1080p)</display-name>
     <icon src="https://i.imgur.com/0Aftiln.png" />
   </channel>
-  <programme start="20261220160000 +0000" stop="20261220163000 +0000" channel="AgrotendenciaTV.cr@SD">
-    <title>Guía Agropecuaria</title>
-  </programme>
+  <channel id="ExtremaKidsTV.cr@HD">
+    <display-name>Extrema Kids TV (1080p) [Not 24/7]</display-name>
+    <icon src="https://www.vivalivetv.com/public/files/shows/0/1/3027-294x165-FFFFFF.jpg" />
+  </channel>
+  <channel id="NorteInformativoTV.cr@SD">
+    <display-name>Norte Informativo TV (240p)</display-name>
+    <icon src="https://i.ibb.co/2MNzXN7/Channels4-profile-9.jpg" />
+  </channel>
   <programme start="20261220163000 +0000" stop="20261220173000 +0000" channel="AgrotendenciaTV.cr@SD">
     <title>Agronoticias Sie7e</title>
   </programme>
@@ -529,8 +526,8 @@
   <programme start="20261222220000 +0000" stop="20261222223000 +0000" channel="AgrotendenciaTV.cr@SD">
     <title>Mercado Frutihortícola</title>
   </programme>
-  <programme start="20261220160000 +0000" stop="20261220163000 +0000" channel="Canal11.cr@SD">
-    <title>El chavo animado</title>
+  <programme start="20261222223000 +0000" stop="20261222230000 +0000" channel="AgrotendenciaTV.cr@SD">
+    <title>Agronoticias Sie7e</title>
   </programme>
   <programme start="20261220163000 +0000" stop="20261220173000 +0000" channel="Canal11.cr@SD">
     <title>Beyblade Burst</title>
@@ -625,9 +622,6 @@
   <programme start="20261221230000 +0000" stop="20261222000000 +0000" channel="Canal11.cr@SD">
     <title>La mujer biónica</title>
   </programme>
-  <programme start="20261220160000 +0000" stop="20261220163000 +0000" channel="Canal4.cr@SD">
-    <title>Amor de madre</title>
-  </programme>
   <programme start="20261220163000 +0000" stop="20261220170000 +0000" channel="Canal4.cr@SD">
     <title>Salud y algo más</title>
   </programme>
@@ -684,9 +678,6 @@
   </programme>
   <programme start="20261221223000 +0000" stop="20261222000000 +0000" channel="Canal4.cr@SD">
     <title>Perdoname</title>
-  </programme>
-  <programme start="20261220160000 +0000" stop="20261220163000 +0000" channel="Canal8.cr@SD">
-    <title>Elián</title>
   </programme>
   <programme start="20261220163000 +0000" stop="20261220173000 +0000" channel="Canal8.cr@SD">
     <title>Santa Misa</title>
@@ -783,9 +774,6 @@
   </programme>
   <programme start="20261221230000 +0000" stop="20261222000000 +0000" channel="Canal8.cr@SD">
     <title>Mi casa es su casa</title>
-  </programme>
-  <programme start="20261220160000 +0000" stop="20261220163000 +0000" channel="Enlace.cr@SD">
-    <title>Mas vida</title>
   </programme>
   <programme start="20261220163000 +0000" stop="20261220170000 +0000" channel="Enlace.cr@SD">
     <title>En contacto charles stanley</title>
@@ -1074,5 +1062,8 @@
   </programme>
   <programme start="20261222220000 +0000" stop="20261222223000 +0000" channel="Enlace.cr@SD">
     <title>La voz de Victoria</title>
+  </programme>
+  <programme start="20261222223000 +0000" stop="20261222230000 +0000" channel="Enlace.cr@SD">
+    <title>En dios confiamos</title>
   </programme>
 </tv>
