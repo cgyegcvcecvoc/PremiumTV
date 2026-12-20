@@ -83,7 +83,8 @@ class ProbeLostStationsTest(unittest.TestCase):
         fake = fake_probe({"https://pool/1a": "working",
                            "https://pool/1b": "offline",
                            "https://pool/2": "offline"}, calls)
-        with mock.patch.object(probe, "default_probe", fake):
+        with mock.patch.object(probe, "default_probe", fake), \
+                mock.patch.object(probe, "restore_working_candidates", return_value={}):
             code = probe.main(["--triage", str(self.triage),
                                "--ledger", str(self.ledger),
                                "--workers", "1", "--retry-delay", "0"])
@@ -133,7 +134,8 @@ class ProbeLostStationsTest(unittest.TestCase):
         fake = fake_probe({"https://pool/1a": "working",
                            "https://pool/1b": "offline",
                            "https://pool/2": "offline"})
-        with mock.patch.object(probe, "default_probe", fake):
+        with mock.patch.object(probe, "default_probe", fake), \
+                mock.patch.object(probe, "restore_working_candidates", return_value={}):
             code = probe.main(["--triage", str(self.triage),
                                "--ledger", str(self.ledger), "--dry-run",
                                "--workers", "1", "--retry-delay", "0"])
@@ -154,6 +156,134 @@ class ProbeLostStationsTest(unittest.TestCase):
         self.assertEqual(summary["decisions_working"], 1)
         markdown = triage.render_markdown(summary)
         self.assertIn("1 working", markdown)
+
+
+class RestoreWorkingTest(unittest.TestCase):
+    CANDIDATE_URL = "https://stream.example/stvr24.m3u8"
+
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.root = Path(self.tmp.name)
+        playlists = self.root / "playlists"
+        (playlists / "sources").mkdir(parents=True)
+        (playlists / "checks").mkdir(parents=True)
+        (playlists / "categories").mkdir(parents=True)
+        (playlists / "countries").mkdir(parents=True)
+        (playlists / "sources" / "curated-channels.m3u").write_text(
+            "#EXTM3U\n# Curated channels\n", encoding="utf-8")
+        self.candidate = (
+            "#EXTINF:-1 tvg-id=\"RTVS24.sk\" tvg-logo=\"https://logo/stvr24.png\" "
+            "group-title=\"International\" tvg-status=\"unstable\" tvg-name=\"STVR :24\" "
+            "tvg-chno=\"15\" tvg-country=\"SK\",STVR :24\n" + self.CANDIDATE_URL)
+        existing_main = []
+        for index in range(3):
+            existing_main.append(
+                f"#EXTINF:-1 tvg-id=\"Existing{index}.sk\" group-title=\"International\" "
+                f"tvg-country=\"SK\",Existing {index}\nhttps://existing/{index}.m3u8")
+        self.header = "#EXTM3U x-tvg-url=\"https://epg.example/PremiumTV.xml\""
+        self.premium = "\n".join([
+            self.header,
+            "# 3 channels - categories rebuilt 2026-12-20 22:15 UTC (2026-12-20 05:15 PM EST) - old - 1 groups",
+            *existing_main,
+        ]) + "\n"
+        (playlists / "PremiumTV.m3u").write_text(self.premium, encoding="utf-8")
+        (playlists / "PremiumTV_all.m3u").write_text(
+            self.premium + self.candidate + "\n#EXTINF:-1 group-title=\"International\",Old Dead\nhttps://dead/old\n",
+            encoding="utf-8")
+        self.triage = self.root / "link-triage.json"
+        self.triage.write_text(json.dumps(SUMMARY), encoding="utf-8")
+        self.ledger = self.root / "link-triage-decisions.json"
+        self.ledger.write_text(json.dumps(LEDGER, indent=2), encoding="utf-8")
+        (playlists / "checks" / "quarantine.json").write_text(json.dumps({
+            "updated_utc": "2026-12-18T12:50:30Z",
+            "expires_after_days": 7.0,
+            "count": 1,
+            "entries": {self.CANDIDATE_URL: {
+                "name": "STVR :24", "reason": "HTTP 400", "hits": 2}},
+        }), encoding="utf-8")
+        (playlists / "categories" / "International.m3u").write_text("\n".join([
+            self.header,
+            "# International - 3 channels - rebuilt 2026-12-20 22:15 UTC (2026-12-20 05:15 PM EST)",
+            *existing_main,
+        ]) + "\n", encoding="utf-8")
+        country_ch = ("#EXTINF:-1 tvg-id=\"Existing0.sk\" group-title=\"International\" "
+                      "tvg-country=\"SK\",Existing 0\nhttps://existing/0.m3u8")
+        (playlists / "countries" / "Slovakia.m3u").write_text("\n".join([
+            "#EXTM3U x-tvg-url=\"https://epg.example/Slovakia.xml\"",
+            "# Slovakia working channels (1) - updated 2026-12-20 22:05 UTC (2026-12-20 05:05 PM EST) - old",
+            country_ch,
+        ]) + "\n", encoding="utf-8")
+        (playlists / "countries" / "README.md").write_text(
+            "# Country Playlists\n\nTotal countries: **1**  |  Total confirmed working channels: **3**\n\n"
+            "| Country | Working channels |\n|---|---:|\n"
+            "| Slovakia | 1 | [`Slovakia.m3u`](Slovakia.m3u) |\n", encoding="utf-8")
+        self.row = {"key": "stvr24|SLOVAKIA", "name": "STVR :24", "country": "Slovakia",
+                    "source": "aria-plus", "reason": "HTTP 404",
+                    "url": "https://dead/stvr", "candidates": [self.CANDIDATE_URL]}
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def test_working_candidate_updates_curated_published_and_quarantine(self):
+        pending = [{"row": self.row, "urls": [self.CANDIDATE_URL]}]
+        results = {self.CANDIDATE_URL: {"status": "working", "reason": "hls, segment ok"}}
+        restored = probe.restore_working_candidates(
+            pending, results, root=self.root, run_generators=False, logger=lambda *a: None)
+        self.assertEqual(restored, {"stvr24|SLOVAKIA": self.CANDIDATE_URL})
+        files = self.root / "playlists"
+        curated = (files / "sources" / "curated-channels.m3u").read_text(encoding="utf-8")
+        self.assertIn(self.CANDIDATE_URL, curated)
+        quarantine = json.loads((files / "checks" / "quarantine.json").read_text(encoding="utf-8"))
+        self.assertEqual(quarantine["entries"], {})
+        self.assertEqual(quarantine["count"], 0)
+        premium = (files / "PremiumTV.m3u").read_text(encoding="utf-8")
+        self.assertIn(self.CANDIDATE_URL, premium)
+        self.assertIn("# 4 channels - categories rebuilt", premium)
+        self.assertIn("lost-station probe restore", premium)
+        categories = (files / "categories" / "International.m3u").read_text(encoding="utf-8")
+        self.assertIn(self.CANDIDATE_URL, categories)
+        self.assertIn("# International - 4 channels - rebuilt 2026-12-20 22:15 UTC", categories)
+        slovakia = (files / "countries" / "Slovakia.m3u").read_text(encoding="utf-8")
+        self.assertIn(self.CANDIDATE_URL, slovakia)
+        self.assertIn("# Slovakia working channels (2)", slovakia)
+        readme = (files / "countries" / "README.md").read_text(encoding="utf-8")
+        self.assertIn("Total confirmed working channels: **4**", readme)
+        self.assertIn("| Slovakia | 2 |", readme)
+
+    def test_main_marks_restored_after_publishing_and_records_ledger(self):
+        fake = fake_probe({"https://pool/1a": "working",
+                           "https://pool/1b": "offline",
+                           "https://pool/2": "offline"})
+        restored = {"lostone|USA": "https://pool/1a"}
+        with mock.patch.object(probe, "default_probe", fake), \
+                mock.patch.object(probe, "restore_working_candidates", return_value=restored) as restore:
+            code = probe.main(["--triage", str(self.triage),
+                               "--ledger", str(self.ledger),
+                               "--workers", "1", "--retry-delay", "0"])
+        self.assertEqual(code, 0)
+        restore.assert_called_once()
+        data = json.loads(self.ledger.read_text(encoding="utf-8"))
+        self.assertEqual(data["restored"], 1)
+        self.assertEqual(data["working"], 0)
+        by_key = {entry["key"]: entry for entry in data["decisions"]}
+        self.assertEqual(by_key["lostone|USA"]["decision"], "restored")
+        self.assertEqual(by_key["lostone|USA"]["restored_url"], "https://pool/1a")
+        self.assertIn("restored to curated-channels.m3u", by_key["lostone|USA"]["decision_reason"])
+
+    def test_dry_run_does_not_restore_or_write(self):
+        before = self.ledger.read_text(encoding="utf-8")
+        fake = fake_probe({"https://pool/1a": "working",
+                           "https://pool/1b": "offline",
+                           "https://pool/2": "offline"})
+        with mock.patch.object(probe, "default_probe", fake), \
+                mock.patch.object(probe, "restore_working_candidates",
+                                  side_effect=AssertionError("must not restore")) as restore:
+            code = probe.main(["--triage", str(self.triage),
+                               "--ledger", str(self.ledger), "--dry-run",
+                               "--workers", "1", "--retry-delay", "0"])
+        self.assertEqual(code, 0)
+        restore.assert_not_called()
+        self.assertEqual(self.ledger.read_text(encoding="utf-8"), before)
 
 
 if __name__ == "__main__":
