@@ -87,10 +87,6 @@
     <display-name>AmericaTV.ar</display-name>
     <icon src="https://iptv-epg.org/images/1_YTyvEJwpfmeJywO_L3QzbPWvWcvTYsv9WCaLpM5k9vVH4JKGafGVII2GJu_BEaT-IRvyfet6AC34KxCLe0EATAZG68tDet4zq8ekjf1FWF1xAAqA" />
   </channel>
-  <channel id="BayresTV.ar@SD">
-    <display-name>Bayres TV (720p)</display-name>
-    <icon src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjKrroOZ4RYMYlzGqMQjiIO2QbRNVndEM9PiC-CaRn0PO2AoB_YKyrt6Eigzh4M1gPZaVn5udDL5YzrzxAmyQCj_HTF8Pszo46dk9dABt9TpepY43_IEzT80atZEMaiMcdrqt3lmxAbZYaLwCgr6vDUgV1HlvmhIOJ99UlwAhG2FoHgtCm13CWEugV7Bvg/w1200-h630-p-k-no-nu/bayres-tv-removebg-preview.png" />
-  </channel>
   <channel id="BVC.ar@SD">
     <display-name>BVC</display-name>
     <icon src="https://i.imgur.com/I06TSx0.png" />
@@ -669,9 +665,6 @@
     <display-name>Catamarca TV (720p)</display-name>
     <icon src="https://i.imgur.com/CEuPoqG.png" />
   </channel>
-  <programme start="20261220150000 +0000" stop="20261220160000 +0000" channel="AmericaSports.ar@SD">
-    <title>Hombres de pesca</title>
-  </programme>
   <programme start="20261220160000 +0000" stop="20261220190000 +0000" channel="AmericaSports.ar@SD">
     <title>Acelerando</title>
   </programme>
@@ -903,6 +896,9 @@
   <programme start="20261222213000 +0000" stop="20261222220000 +0000" channel="AmericaSports.ar@SD">
     <title>El apostadero</title>
   </programme>
+  <programme start="20261222220000 +0000" stop="20261222223000 +0000" channel="AmericaSports.ar@SD">
+    <title>Al aire libre</title>
+  </programme>
   <programme start="20261220110000 +0000" stop="20261220183000 +0000" channel="TyCSports.ar@SD">
     <title>Sportia</title>
     <desc>El noticiero deportivo más completo con móviles en vivo, análisis, el día a día de los clubes argentinos, la previa de la actividad nocturna, entrevistas y especialistas en cada disciplina</desc>
@@ -1053,8 +1049,8 @@
   <programme start="20261222210000 +0000" stop="20261222220000 +0000" channel="TyCSports.ar@SD">
     <title>Especial: vs. Maradona</title>
   </programme>
-  <programme start="20261220153000 +0000" stop="20261220160000 +0000" channel="ElGourmet.ar@Panregional">
-    <title>La Navidad con El Gourmet</title>
+  <programme start="20261222220000 +0000" stop="20261222230000 +0000" channel="TyCSports.ar@SD">
+    <title>Sportia</title>
   </programme>
   <programme start="20261220160000 +0000" stop="20261220163000 +0000" channel="ElGourmet.ar@Panregional">
     <title>Estefi express</title>
@@ -1359,8 +1355,8 @@
   <programme start="20261222213000 +0000" stop="20261222220000 +0000" channel="ElGourmet.ar@Panregional">
     <title>Estefi express</title>
   </programme>
-  <programme start="20261220153000 +0000" stop="20261220160000 +0000" channel="ElGourmet.ar@South">
-    <title>La Navidad con El Gourmet</title>
+  <programme start="20261222220000 +0000" stop="20261222230000 +0000" channel="ElGourmet.ar@Panregional">
+    <title>Me voy a comer el mundo</title>
   </programme>
   <programme start="20261220160000 +0000" stop="20261220163000 +0000" channel="ElGourmet.ar@South">
     <title>Estefi express</title>
@@ -1665,6 +1661,9 @@
   <programme start="20261222213000 +0000" stop="20261222220000 +0000" channel="ElGourmet.ar@South">
     <title>Estefi express</title>
   </programme>
+  <programme start="20261222220000 +0000" stop="20261222230000 +0000" channel="ElGourmet.ar@South">
+    <title>Me voy a comer el mundo</title>
+  </programme>
   <programme start="20261220150000 +0000" stop="20261220170000 +0000" channel="AmericaTV.ar@SD">
     <title>Viralizados</title>
   </programme>
@@ -1776,6 +1775,9 @@
   <programme start="20261222204500 +0000" stop="20261222220000 +0000" channel="AmericaTV.ar@SD">
     <title>América noticias</title>
   </programme>
+  <programme start="20261222220000 +0000" stop="20261222230000 +0000" channel="AmericaTV.ar@SD">
+    <title>Sálvese quien pueda</title>
+  </programme>
   <programme start="20261220130000 +0000" stop="20261220190000 +0000" channel="Canal12Web.ar@SD">
     <title>Vivez en direct les évènements de CANAL+</title>
     <date>20261220</date>
@@ -1825,36 +1827,15 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261220150000 +0000" stop="20261220160000 +0000" channel="Canal21TV.ar@SD">
-    <title>+info</title>
+  <programme start="20261220150000 +0000" stop="20261220190000 +0000" channel="Canal21TV.ar@SD">
+    <title>Programme non communiqué</title>
     <date>20261220</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261220160000 +0000" stop="20261220180000 +0000" channel="Canal21TV.ar@SD">
-    <title>Igreja Universal do Reino de Deus</title>
-    <date>20261220</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261220180000 +0000" stop="20261220200000 +0000" channel="Canal21TV.ar@SD">
-    <title>Igreja Universal do Reino de Deus</title>
-    <date>20261220</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261220200000 +0000" stop="20261220220000 +0000" channel="Canal21TV.ar@SD">
-    <title>Igreja Universal do Reino de Deus</title>
-    <date>20261220</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261220220000 +0000" stop="20261221000000 +0000" channel="Canal21TV.ar@SD">
-    <title>Igreja Universal do Reino de Deus</title>
+  <programme start="20261220190000 +0000" stop="20261221000000 +0000" channel="Canal21TV.ar@SD">
+    <title>Programme non communiqué</title>
     <date>20261220</date>
     <audio>
       <stereo>stereo</stereo>
@@ -2200,6 +2181,9 @@
   <programme start="20261222210000 +0000" stop="20261222220000 +0000" channel="CiudadMagazine.ar@SD">
     <title>La reina del flow</title>
   </programme>
+  <programme start="20261222220000 +0000" stop="20261222230000 +0000" channel="CiudadMagazine.ar@SD">
+    <title>La jaula de la moda</title>
+  </programme>
   <programme start="20261220143400 +0000" stop="20261220165300 +0000" channel="Space.ar@Alternate">
     <title>La liga de la justicia</title>
   </programme>
@@ -2416,9 +2400,6 @@
   <programme start="20261222201000 +0000" stop="20261222223600 +0000" channel="Space.ar@Brazil">
     <title>La momia</title>
   </programme>
-  <programme start="20261220150000 +0000" stop="20261220160000 +0000" channel="Telemax.ar@SD">
-    <title>Pasión por lo nuestro</title>
-  </programme>
   <programme start="20261220160000 +0000" stop="20261220170000 +0000" channel="Telemax.ar@SD">
     <title>Alma Gaucha</title>
   </programme>
@@ -2526,9 +2507,6 @@
   </programme>
   <programme start="20261222203000 +0000" stop="20261223030000 +0000" channel="Telemax.ar@SD">
     <title>Selecciones Telemax</title>
-  </programme>
-  <programme start="20261220150000 +0000" stop="20261220160000 +0000" channel="Volver.ar@SD">
-    <title>1002 momentos de la TV</title>
   </programme>
   <programme start="20261220160000 +0000" stop="20261220170000 +0000" channel="Volver.ar@SD">
     <title>Rescate emotivo</title>
@@ -2665,6 +2643,9 @@
   <programme start="20261222210000 +0000" stop="20261222220000 +0000" channel="Volver.ar@SD">
     <title>Por amor a vos</title>
   </programme>
+  <programme start="20261222220000 +0000" stop="20261222230000 +0000" channel="Volver.ar@SD">
+    <title>Campeones de la vida</title>
+  </programme>
   <programme start="20261220150000 +0000" stop="20261220180000 +0000" channel="ArgentinisimaSatelital.ar@SD">
     <title>Argentinisima satelital</title>
   </programme>
@@ -2721,9 +2702,6 @@
   </programme>
   <programme start="20261222210000 +0000" stop="20261223000000 +0000" channel="ArgentinisimaSatelital.ar@SD">
     <title>Argentinisima satelital</title>
-  </programme>
-  <programme start="20261220140000 +0000" stop="20261220160000 +0000" channel="ElNueve.ar@SD">
-    <title>La cocina del 9</title>
   </programme>
   <programme start="20261220160000 +0000" stop="20261220180000 +0000" channel="ElNueve.ar@SD">
     <title>MacGyver</title>
@@ -2851,6 +2829,9 @@
   <programme start="20261222200000 +0000" stop="20261222220000 +0000" channel="ElNueve.ar@SD">
     <title>Todo cocinado</title>
   </programme>
+  <programme start="20261222220000 +0000" stop="20261222233000 +0000" channel="ElNueve.ar@SD">
+    <title>Telenueve central</title>
+  </programme>
   <programme start="20261220140000 +0000" stop="20261220210000 +0000" channel="ElTrece.ar@SD">
     <title>La familia Ingalls</title>
   </programme>
@@ -2940,9 +2921,6 @@
   </programme>
   <programme start="20261222211500 +0000" stop="20261222230000 +0000" channel="ElTrece.ar@SD">
     <title>Ahora caigo</title>
-  </programme>
-  <programme start="20261220150500 +0000" stop="20261220155500 +0000" channel="EuropaEuropa.ar@SD">
-    <title>Sisi</title>
   </programme>
   <programme start="20261220155500 +0000" stop="20261220165000 +0000" channel="EuropaEuropa.ar@SD">
     <title>Sisi</title>
@@ -3045,9 +3023,6 @@
   </programme>
   <programme start="20261222210000 +0000" stop="20261222230000 +0000" channel="EuropaEuropa.ar@SD">
     <title>Orgullo y revolución</title>
-  </programme>
-  <programme start="20261220150000 +0000" stop="20261220160000 +0000" channel="NETTV.ar@SD">
-    <title>Fiestas argentinas</title>
   </programme>
   <programme start="20261220160000 +0000" stop="20261220170000 +0000" channel="NETTV.ar@SD">
     <title>Todos podemos viajar</title>
@@ -3379,6 +3354,9 @@
   <programme start="20261222201500 +0000" stop="20261222214500 +0000" channel="Telefe.ar@SD">
     <title>Doctor Milagro</title>
   </programme>
+  <programme start="20261222214500 +0000" stop="20261222230000 +0000" channel="Telefe.ar@SD">
+    <title>Avenida Brasil</title>
+  </programme>
   <programme start="20261220140000 +0000" stop="20261220230000 +0000" channel="247CanaldeNoticias.ar@SD">
     <title>Contenido variado</title>
   </programme>
@@ -3420,9 +3398,6 @@
   </programme>
   <programme start="20261222210000 +0000" stop="20261222230000 +0000" channel="247CanaldeNoticias.ar@SD">
     <title>Grito sagrado</title>
-  </programme>
-  <programme start="20261220120000 +0000" stop="20261220160000 +0000" channel="C5N.ar@SD">
-    <title>Argentina en vivo</title>
   </programme>
   <programme start="20261220160000 +0000" stop="20261220193000 +0000" channel="C5N.ar@SD">
     <title>C5N en tu barrio</title>
@@ -3510,9 +3485,6 @@
   </programme>
   <programme start="20261222210000 +0000" stop="20261222230000 +0000" channel="C5N.ar@SD">
     <title>El diario</title>
-  </programme>
-  <programme start="20261220130000 +0000" stop="20261220160000 +0000" channel="Canal26.ar@SD">
-    <title>El diario del domingo</title>
   </programme>
   <programme start="20261220160000 +0000" stop="20261220180000 +0000" channel="Canal26.ar@SD">
     <title>Las imágenes más espectaculares</title>
@@ -3684,13 +3656,6 @@
   </programme>
   <programme start="20261222210000 +0000" stop="20261222230000 +0000" channel="CineAr.ar@SD">
     <title>Imaginadores</title>
-  </programme>
-  <programme start="20261220150500 +0000" stop="20261220160500 +0000" channel="FilmArts.ar@Panregional">
-    <title>Aida Garifullina Interpreta Árias Românticas</title>
-    <date>20261220</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
   </programme>
   <programme start="20261220160500 +0000" stop="20261220173000 +0000" channel="FilmArts.ar@Panregional">
     <title>De Zimmer A Strauss</title>

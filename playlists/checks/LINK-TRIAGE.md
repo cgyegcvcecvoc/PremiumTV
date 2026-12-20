@@ -1,15 +1,15 @@
 # Link triage
 
-- **Run:** `20261220T212835Z-3078` — 3:07 AM daily scrape (catch-up +13h 21m)
-- **Started:** 2026-12-20T21:28:35Z
+- **Run:** `20261220T220509Z-3058` — 11:29 PM overnight recheck (catch-up +17h 35m)
+- **Started:** 2026-12-20T22:05:09Z
 - **Published playlist compared:** `playlists/PremiumTV.m3u`
 
 ## Confirmed-dead links (fix these first)
 
-- **Dead links in the report:** 2863
-- **Still served by another link of the same station:** 497 links
-- **Dead links whose station is not published:** 2366 links across 2287 stations
-- **Lost stations with untried replacement candidates in the pool:** 31
+- **Dead links in the report:** 2906
+- **Still served by another link of the same station:** 510 links
+- **Dead links whose station is not published:** 2396 links across 2317 stations
+- **Lost stations with untried replacement candidates in the pool:** 53
 
 All confirmed-dead links are already out of the published playlist. The
 triage task is the stations in the third line: replace a dead link from the
@@ -19,76 +19,76 @@ pool or the sources, or accept the drop knowingly (never silently).
 
 | Source | Dead links |
 |---|---:|
-| `iptv-org` | 1039 |
-| `plex-live` | 417 |
-| `free-tv` | 340 |
-| `aria-plus` | 224 |
+| `iptv-org` | 1040 |
+| `plex-live` | 515 |
+| `free-tv` | 325 |
+| `aria-plus` | 257 |
 | `samsung-tv-plus` | 167 |
-| `doms9` | 123 |
-| `xtemus` | 120 |
-| `BDIX-IPTV` | 110 |
-| `openstream` | 109 |
+| `openstream` | 138 |
+| `BDIX-IPTV` | 109 |
+| `doms9` | 93 |
 | `tdtchannels` | 72 |
-| `m3upt` | 72 |
+| `m3upt` | 71 |
+| `xtemus` | 50 |
 | `matthuisman-mjh` | 26 |
 
 ### Dead by reason
 
 | Reason | Dead links |
 |---|---:|
-| HTTP 404 | 1716 |
-| html page, not a stream | 305 |
+| HTTP 404 | 1835 |
+| html page, not a stream | 205 |
 | quarantined: playlist only, HTTP 403 | 195 |
-| quarantined: HTTP 404 | 150 |
-| HTTP 400 | 134 |
-| quarantined: variant HTTP 404 | 50 |
+| quarantined: HTTP 404 | 152 |
+| HTTP 400 | 127 |
+| quarantined: variant HTTP 404 | 51 |
 | quarantined: playlist only, HTTP 404 | 49 |
-| HTTP 410 | 44 |
+| HTTP 410 | 48 |
 | quarantined: empty HLS playlist | 38 |
+| HTTP 458 | 32 |
 | quarantined: playlist only, HTTP 400 | 25 |
 | quarantined: connection refused | 24 |
-| HTTP 451 | 17 |
 
 ## Unverified links (work these with retries)
 
-- **Unverified links in the report:** 6986
-- **Already retained in the published playlist by the grace window:** 1758 links
-- **Station still published under another link:** 2828 links
-- **Station not published (at risk when grace expires):** 4158 links
+- **Unverified links in the report:** 6651
+- **Already retained in the published playlist by the grace window:** 1547 links
+- **Station still published under another link:** 2612 links
+- **Station not published (at risk when grace expires):** 4039 links
 
 ### Unverified by reason
 
 | Reason | Links |
 |---|---:|
-| HTTP 403 | 2233 |
-| TimeoutError | 1688 |
-| HTTP 429 | 1612 |
-| gaierror | 421 |
-| ConnectionRefusedError | 334 |
-| HTTP 401 | 269 |
-| OSError | 114 |
-| SSLError | 98 |
-| HTTP 503 | 77 |
-| RemoteDisconnected | 35 |
-| HTTP 504 | 22 |
-| HTTP 502 | 22 |
+| HTTP 403 | 2153 |
+| TimeoutError | 1781 |
+| HTTP 429 | 1368 |
+| gaierror | 422 |
+| ConnectionRefusedError | 321 |
+| HTTP 401 | 268 |
+| SSLError | 100 |
+| HTTP 503 | 72 |
+| RemoteDisconnected | 42 |
+| HTTP 504 | 21 |
+| OSError | 20 |
+| SSLEOFError | 18 |
 
 ### Unverified by source
 
 | Source | Links |
 |---|---:|
-| `iptv-org` | 2086 |
-| `plex-live` | 1547 |
-| `aria-plus` | 1281 |
-| `free-tv` | 459 |
-| `BDIX-IPTV` | 420 |
-| `doms9` | 411 |
-| `samsung-tv-plus` | 205 |
+| `iptv-org` | 2098 |
+| `aria-plus` | 1238 |
+| `plex-live` | 1220 |
+| `free-tv` | 468 |
+| `BDIX-IPTV` | 421 |
+| `doms9` | 391 |
+| `samsung-tv-plus` | 208 |
+| `xtemus` | 155 |
 | `tubi-live` | 139 |
-| `openstream` | 85 |
-| `xtemus` | 85 |
 | `israel-tv-plus` | 58 |
-| `tdtchannels` | 54 |
+| `aria` | 57 |
+| `openstream` | 57 |
 
 ## Lost stations to triage
 
@@ -105,31 +105,42 @@ source; publish it only after it plays.
 | ספורט 4 FHD (Sport 4) | `israel-tv-plus` | HTTP 404 | `https://2lacasaba.site/yessport4/index.m3u8?token=eb34ebcc97a29d59d55d97605c5934d29999f11f&expires=1797377304` | dropped |
 | ČT sport Plus | `aria-plus` | html page, not a stream | `https://sktv.mxnticek.eu/new/stream.php?ch=%C4%8CT%20sport%20Plus` | dropped |
 | JOJ Šport | `aria-plus` | HTTP 404 | `https://sktv.mxnticek.eu/new/stream.php?ch=JOJ%20%C5%A0port` | dropped |
-| TSN 1 | `doms9` | HTTP 404 | `http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=177344&extension=ts&play_token=JDlCTu4oGk` | dropped |
-| TSN 2 | `doms9` | HTTP 404 | `http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=177345&extension=ts&play_token=lO0NWNKhxQ` | dropped |
+| TSN 1 | `aria-plus` | HTTP 458 | `http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=177344&extension=ts&play_token=JDlCTu4oGk` | dropped |
+| TSN 2 | `aria-plus` | HTTP 458 | `http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=177345&extension=ts&play_token=lO0NWNKhxQ` | dropped |
+| TSN 3 | `aria-plus` | HTTP 458 | `http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=177346&extension=ts&play_token=iQ4hjatmX6` | dropped |
+| TSN 4 | `aria-plus` | HTTP 458 | `http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=177347&extension=ts&play_token=zepdEYXk0N` | dropped |
+| TVM Sport+ | `aria-plus` | HTTP 458 | `http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=1055766&extension=ts&play_token=Zjn3rCkJXB` | dropped |
 | CS Mystery | `aria-plus` | HTTP 404 | `https://sktv.mxnticek.eu/new/stream.php?ch=CS%20Mystery` | dropped |
 | JOJ 24 | `aria-plus` | HTTP 404 | `https://sktv.mxnticek.eu/new/stream.php?ch=JOJ%2024` | dropped |
 | JOJ Family | `aria-plus` | HTTP 400 | `https://sktv.mxnticek.eu/new/stream.php?ch=JOJ%20Family` | dropped |
-| JOJ Plus | `aria-plus` | html page, not a stream | `https://sktv.mxnticek.eu/new/stream.php?ch=JOJ%20Plus` | dropped |
+| JOJ Plus | `aria-plus` | HTTP 404 | `https://sktv.mxnticek.eu/new/stream.php?ch=JOJ%20Plus` | dropped |
 | KBS 1TV | `free-tv` | html page, not a stream | `https://tving-live-o2-skcdn.tving.com/o2/v1/01a0a8531d5c1eb80e791db1d96030/01a0a85320b41eb80e791db1d96033/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLXNrY2RuLnR2aW5nLmNvbS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk0OTk1Mzk5fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=eCgmroZ2jbeafn4iYcyq5OIIOsSjmFCp97l9px-JuAr07rNhP2ffeQxmuVYo0Wbgtc2DklKQ7keBbe9I~LVWQNrnuA7lJReh~en3arwLL291bMkUXMWT9XKkSt1fsGSlz5dXJBl2Hr7kvZo1-mmW7eYXJqV1FpENpLzlKl31f0~ZVtIJZ5PYNmEPCoklBBoPwj2120quMF8aalBzMeMzmJUKrTxt0GjlY7LtIcPDY9kz7~STJEEAK0ekD5YIhgmD1wQRknbqoNzyVpEKVx5DJTBoins57yBs7jS3E~yJMjgUM4N4Ku3mUarRgMa~KmvA3AF5TEdnusrNlHF9i9jS8A__&Key-Pair-Id=APKAIXCIJCFRGOUEZDWA` | dropped |
 | Markíza TN Live | `aria-plus` | HTTP 404 | `https://sktv.mxnticek.eu/new/stream.php?ch=Mark%C3%ADza%20TN%20Live` | dropped |
-| TVM Ⓢ Ⓨ | `free-tv` | html page, not a stream | `http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=301960&extension=ts&play_token=Rz5DvvHYWR` | dropped |
+| Nova M | `aria-plus` | HTTP 458 | `http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=110831&extension=ts&play_token=9CK54D3c1U` | dropped |
+| NRK 3/NRK Super | `aria-plus` | HTTP 458 | `http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=247416&extension=ts&play_token=Jeggh7r4L9` | dropped |
+| Smash | `aria-plus` | HTTP 458 | `http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=450730&extension=ts&play_token=zG1pZ4KihJ` | dropped |
+| STVR :24 | `aria-plus` | html page, not a stream | `https://sktv.mxnticek.eu/new/stream.php?ch=STVR%20%3A24` | open |
+| TV 2 | `aria-plus` | HTTP 458 | `http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=247421&extension=ts&play_token=Xb5nKEjfRM` | dropped |
+| TV 3+ | `aria-plus` | HTTP 458 | `http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=557422&extension=ts&play_token=DcI8Baa9f8` | dropped |
+| TV Vijesti | `aria-plus` | HTTP 458 | `http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=162082&extension=ts&play_token=br1FSIQQBd` | dropped |
+| TV6 | `aria-plus` | HTTP 458 | `http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=247439&extension=ts&play_token=CQ0l56v3iJ` | dropped |
+| TVCG 2 | `aria-plus` | HTTP 458 | `http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=162081&extension=ts&play_token=9cYB0Y4GuY` | dropped |
+| TVM+ | `aria-plus` | HTTP 458 | `http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=301960&extension=ts&play_token=Rz5DvvHYWR` | dropped |
+| Virgin Media One | `aria-plus` | HTTP 458 | `http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=79944&extension=ts&play_token=n1uYnwFWko` | dropped |
+| Virgin Media Two | `aria-plus` | HTTP 458 | `http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=79943&extension=ts&play_token=YTUh7jaIoo` | open |
+| BBC First | `aria-plus` | HTTP 458 | `http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=176826&extension=ts&play_token=AxUFSBlRvW` | dropped |
 | CS Film | `aria-plus` | HTTP 404 | `https://sktv.mxnticek.eu/new/stream.php?ch=CS%20Film` | dropped |
 | JOJ Cinema | `aria-plus` | HTTP 404 | `https://sktv.mxnticek.eu/new/stream.php?ch=JOJ%20Cinema` | dropped |
 | Paranormal Files | `vizio-watchfree` | HTTP 400 | `https://dp86zvvitxks3.cloudfront.net/10901/88885527/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=88885527&ads.xumo_streamId=88885527&ads.channelId=88885527&ads.supply_id=30002&withResolution=true&ads.csid=viziowatchfree_us_paranormalfiles_ssai&ads.caid=ParanormalFiles&ads._fw_coppa=0&ads._fw_content_category=IAB1-7&ads._fw_content_genre=Entertainment%2cDocumentary%2cGV%2cDO&ads._fw_content_language=en&ads._fw_content_rating=tv-pg&ads._fw_h_x_country=US&ads.xumo_contentId=2623&ads.xumo_contentName=ParanormalFiles&ads.xumo_providerId=2623&ads.xumo_providerName=ParanormalFiles&ads.xumo_channelName=ParanormalFiles&ads._fw_content_programmer_brand=ParanormalFiles&ads.xumo_adsystem=mediatailor&ads.tpcl=MIDROLL&ads.channelName=ParanormalFiles&ads.xumo_imdb_genre=&ads.amznslotId=&ads.xumo_platform=viziowatchfree&ads._fw_player_width=%7bWIDTH%7d&ads._fw_player_height=%7bHEIGHT%7d&ads._fw_is_lat=%7bLMT%7d&ads._fw_us_privacy=%7bUSPRIVACY%7d&ads._fw_app_bundle=%7bAPP_BUNDLE%7d&ads._fw_deviceMake=%7bDEVICE_MAKE%7d&ads._fw_device_model=%7bDEVICE_MODEL%7d&ads._fw_devicetype=%7bDEVICE_TYPE%7d&ads.domain=%7bDOMAIN%7d&ads.gpp=%7bGPP%7d&ads.gpp_sid=%7bGPP_SID%7d&ads.appName=%7bAPP_NAME%7d&ads.xumo_ifa=%7bADID%7d&ads.xumo_ifaType=%7bIFATYPE%7d&ads._fw_app_store_url=%7bAPP_STORE_URL%7d&ads.appVersion=%7bAPP_VERSION%7d&ads.vizdartoken=eyJhdWQiOiI5NiIsIndmcGNpZCI6MzI2MzQ4OTI4NH0` | dropped |
-| Hot Wheels Action | `vizio-watchfree` | HTTP 400 | `https://api-ott-mat-bf.ottera.tv/loggingmediaurlpassthrough/a.m3u8?version=12&id=918&partner=vizio_syndication&device_id=%7bADID%7d&us_privacy=%7bUSPRIVACY%7d&lmt=%7bLMT%7d&ifa_type=%7bIFATYPE%7d&app_bundle=%7bAPP_BUNDLE%7d&app_name=%7bAPP_NAME%7d&app_store_url=%7bAPP_STORE_URL%7d&app_domain=%7bDOMAIN%7d&device_height=%7bHEIGHT%7d&device_width=%7bWIDTH%7d&device_make=%7bDEVICE_MAKE%7d&vizdartoken=eyJhdWQiOiIyNDMiLCJ3ZnBjaWQiOjQzNjExNDg4MTB9` | dropped |
-| CETV-3 | `iptv-org` | html page, not a stream | `http://38.75.136.137:98/gslb/dsdqpub/cetv3.m3u8?auth=testpub` | dropped |
-| Jalsha Movies | `BDIX-IPTV` | HTTP 404 | `https://box.bbaria.net:8083/Jalsha_Movie/index.m3u8#skym3u.dev` | dropped |
-| Paravision | `iptv-org` | quarantined: HTTP 404 (failed the deep check 1x, last 2026-12-15T01:43:18Z) | `http://45.170.130.224:8000/play/a032/index.m3u8?hls` | dropped |
-| SUR TV Itapua | `iptv-org` | quarantined: HTTP 404 (failed the deep check 1x, last 2026-12-15T01:43:18Z) | `http://45.170.130.224:8000/play/a036/index.m3u8?hls` | dropped |
-| Life+Style | `plex-live` | HTTP 404 | `http://aox.p13.pro/play/live.php?mac=00:1A:79:C6:E1:17&stream=2263675&extension=ts` | dropped |
-| TV Camara (Paraguay) (1080p) | `iptv-org` | quarantined: HTTP 404 (failed the deep check 1x, last 2026-12-15T01:43:18Z) | `http://45.170.130.224:8000/play/a03x/index.m3u8?hls` | dropped |
-| CS History | `aria-plus` | HTTP 404 | `https://sktv.mxnticek.eu/new/stream.php?ch=CS%20History` | dropped |
-| FreeTV Drama | `vizio-watchfree` | HTTP 400 | `https://api-ott-oly-fv.ottera.tv/loggingmediaurlpassthrough/a.m3u8?version=12&id=19353&partner=vizio_syndication&device_id=%7bADID%7d&us_privacy=%7bUSPRIVACY%7d&lmt=%7bLMT%7d&ifa_type=%7bIFATYPE%7d&app_bundle=%7bAPP_BUNDLE%7d&app_name=%7bAPP_NAME%7d&app_store_url=%7bAPP_STORE_URL%7d&app_domain=%7bDOMAIN%7d&device_height=%7bHEIGHT%7d&device_width=%7bWIDTH%7d&device_make=%7bDEVICE_MAKE%7d&vizdartoken=eyJhdWQiOiIyNDMiLCJ3ZnBjaWQiOjQ5NjM3MzA4Mjd9` | dropped |
-| FreeTV Estelar | `vizio-watchfree` | HTTP 400 | `https://api-ott-oly-fv.ottera.tv/loggingmediaurlpassthrough/a.m3u8?version=12&id=23368&partner=vizio_syndication&device_id=%7bADID%7d&us_privacy=%7bUSPRIVACY%7d&lmt=%7bLMT%7d&ifa_type=%7bIFATYPE%7d&app_bundle=%7bAPP_BUNDLE%7d&app_name=%7bAPP_NAME%7d&app_store_url=%7bAPP_STORE_URL%7d&app_domain=%7bDOMAIN%7d&device_height=%7bHEIGHT%7d&device_width=%7bWIDTH%7d&device_make=%7bDEVICE_MAKE%7d&vizdartoken=eyJhdWQiOiIyNDMiLCJ3ZnBjaWQiOjQ3NTEwNjE4MTd9` | dropped |
-| Combat War Channel | `vizio-watchfree` | HTTP 400 | `https://dp86zvvitxks3.cloudfront.net/10901/88885558/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=88885558&ads.xumo_streamId=88885558&ads.channelId=88885558&ads.supply_id=10301&withResolution=true&ads.csid=viziowatchfree_us_totalcontentdigitalcombatwar_ssai&ads.caid=TotalContentDigitalCombatWar&ads._fw_coppa=0&ads._fw_content_category=IAB1-7&ads._fw_content_genre=Entertainment%2cDocumentary%2cGV%2cDO&ads._fw_content_language=en&ads._fw_content_rating=tv-14&ads._fw_h_x_country=US&ads.xumo_contentId=1080&ads.xumo_contentName=CombatWar&ads.xumo_providerId=1080&ads.xumo_providerName=CombatWar&ads.xumo_channelName=CombatWar&ads._fw_content_programmer_brand=TotalContentDigitalCombatWar&ads.xumo_adsystem=mediatailor&ads.tpcl=MIDROLL&ads.channelName=CombatWar&ads.xumo_imdb_genre=&ads.amznslotId=&ads.xumo_platform=viziowatchfree&ads._fw_player_width=%7bWIDTH%7d&ads._fw_player_height=%7bHEIGHT%7d&ads._fw_is_lat=%7bLMT%7d&ads._fw_us_privacy=%7bUSPRIVACY%7d&ads._fw_app_bundle=%7bAPP_BUNDLE%7d&ads._fw_deviceMake=%7bDEVICE_MAKE%7d&ads._fw_device_model=%7bDEVICE_MODEL%7d&ads._fw_devicetype=%7bDEVICE_TYPE%7d&ads.domain=%7bDOMAIN%7d&ads.gpp=%7bGPP%7d&ads.gpp_sid=%7bGPP_SID%7d&ads.appName=%7bAPP_NAME%7d&ads.xumo_ifa=%7bADID%7d&ads.xumo_ifaType=%7bIFATYPE%7d&ads._fw_app_store_url=%7bAPP_STORE_URL%7d&ads.appVersion=%7bAPP_VERSION%7d&ads.vizdartoken=eyJhdWQiOiI5NiIsIndmcGNpZCI6NDAxODU5NjYwM30` | dropped |
-| Cortes de Castilla y León | `tdtchannels` | quarantined: variant HTTP 404 (failed the deep check 1x, last 2026-12-17T13:08:45Z) | `https://directo.ccyl.es/CortesDeLeon/smil:CortesDeLeon.smil/playlist.m3u8?DVR` | dropped |
-| GrowthDay Network | `vizio-watchfree` | HTTP 404 | `https://linear-1130.frequency.stream/dist/vizio/1130/hls/master/playlist.m3u8?ads.did=%7bADID%7d&ads.us_privacy=%7bUSPRIVACY%7d&ads.lmt=%7bLMT%7d&ads.ifa_type=%7bIFATYPE%7d&vizdartoken=eyJhdWQiOiIxNDkiLCJ3ZnBjaWQiOjQ5OTYwNzA2NTl9` | dropped |
+| Frisson TV | `aria-plus` | HTTP 458 | `http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=177289&extension=ts&play_token=QtAZI5MJdO` | dropped |
+| ICI Explora | `aria-plus` | HTTP 458 | `http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=956223&extension=ts&play_token=NagUPeD1Tp` | dropped |
+| MA tv | `aria-plus` | HTTP 458 | `http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=177299&extension=ts&play_token=SN6ZDWVwxf` | dropped |
+| Mediaset Italia | `aria-plus` | HTTP 458 | `http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=1423380&extension=ts&play_token=J85X0hw80Z` | dropped |
+| Mediaset TGCOM 24 | `aria-plus` | HTTP 458 | `http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=1423379&extension=ts&play_token=Tdyr2PEo2x` | dropped |
+| NTV (CJON-DT) | `aria-plus` | HTTP 458 | `http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=177406&extension=ts&play_token=JwwT0jaJkY` | dropped |
+| Univision Canada | `aria-plus` | HTTP 458 | `http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=1423363&extension=ts&play_token=KTesRam0An` | dropped |
+
+… and 13 more in `link-triage.json`.
 
 ## Recorded triage decisions
 
