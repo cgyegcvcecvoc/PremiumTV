@@ -181,6 +181,8 @@ def summarize(report: dict, playlist: Path, pool_patterns=DEFAULT_POOL,
                                   if row.get("decision") == "restored"),
         "decisions_dropped": sum(1 for row in decisions
                                  if row.get("decision") == "dropped"),
+        "decisions_working": sum(1 for row in decisions
+                                 if row.get("decision") == "working"),
         "decisions": decisions,
     }
 
@@ -258,13 +260,17 @@ def render_markdown(summary: dict) -> str:
 
     decisions = summary.get("decisions") or []
     if decisions:
+        parts = [f"{summary['decisions_restored']} restored"]
+        if summary.get("decisions_working"):
+            parts.append(f"{summary['decisions_working']} working")
+        parts.append(f"{summary['decisions_dropped']} dropped")
+        decision_line = (f"- **Stations decided:** {summary['decisions_total']} — "
+                         + ", ".join(parts))
         lines += [
             "",
             "## Recorded triage decisions",
             "",
-            f"- **Stations decided:** {summary['decisions_total']} — "
-            f"{summary['decisions_restored']} restored, "
-            f"{summary['decisions_dropped']} dropped",
+            decision_line,
             "",
             "Kept in `playlists/checks/link-triage-decisions.json` so an accepted",
             "drop stays on record across later runs.",
