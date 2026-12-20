@@ -1318,9 +1318,9 @@ SINGLETON_FOLDS: dict[str, str] = {
     # siblings above and below; True Crime follows "crime" and the Local Now
     # True Crime entry onto Documentary. Season's Greetings maps to itself so
     # its lone backup joins the holiday shelf instead of standing alone -
-    # for a backup group the fold prefers "<target> Backups" and then the
-    # target, and the self key is skipped as the group itself, which lands
-    # the channel on the parent shelf.
+    # for a backup group the fold only takes "<target> Backups" when that
+    # shelf exists, then the backup fallback - it never lands on the primary
+    # shelf.
     "c. de madrid": "Europe",
     "int. asia": "International",
     "true crime": "Documentary",

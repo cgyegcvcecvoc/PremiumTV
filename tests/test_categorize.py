@@ -597,6 +597,25 @@ class SingletonCategoryTest(unittest.TestCase):
         self.assertEqual([("Paranormal Backups", "Entertainment Backups")], moved)
         self.assertEqual(spare.attrs["group-title"], "Entertainment Backups")
 
+    def test_a_lone_spare_never_folds_onto_the_primary_shelf(self):
+        # Regression from the 2026-12-18 scrape: the Season's Greetings shelf
+        # had one primary and one spare left. Folding the spare onto the
+        # primary shelf made audit_backups --strict reject the published
+        # playlist order, because a spare must stay in a Backups group.
+        spare = channel("Season's Greetings (Backup 1)", "Season's Greetings Backups")
+        primaries = [channel("Season's Greetings (1080p)", "Season's Greetings"),
+                     channel("Season's Greetings (720p)", "Season's Greetings")]
+        spares = [channel("Art Flix (Backup 1)", "Other Backups"),
+                  channel("Retro TV (Backup 1)", "Other Backups")]
+        moved = categorize.fold_singleton_groups([spare] + primaries + spares)
+        self.assertEqual([("Season's Greetings Backups", "Other Backups")], moved)
+        self.assertEqual(spare.attrs["group-title"], "Other Backups")
+        self.assertTrue(categorize.is_backup_group(spare.attrs["group-title"]))
+        self.assertEqual(spare.category, "Other Backups")
+        self.assertNotEqual(spare.attrs["group-title"], "Season's Greetings")
+        self.assertEqual({item.attrs["group-title"] for item in primaries},
+                         {"Season's Greetings"})
+
     def test_an_empty_destination_falls_back_to_other(self):
         # The USA playlist has no "Australia" shelf: folding there would just
         # invent another one-channel category.
