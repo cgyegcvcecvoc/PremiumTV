@@ -1313,6 +1313,10 @@ SINGLETON_FOLDS: dict[str, str] = {
     # "C. Valenciana Backups"; filing the region on Europe lets that lone spare
     # join Europe Backups like the other community spares.
     "c. valenciana": "Europe",
+    # The 2026-12-20 12:59 EST scrape left one spare in "Cataluña Backups"
+    # while 21 primaries kept their Cataluña shelf; like the communities above,
+    # the region files on Europe so the lone spare joins Europe Backups.
+    "cataluña": "Europe",
     # 1.1.39: the 2026-12-15 scrape re-shuffled these labels down to one
     # member each. Madrid and Asia follow their community/international
     # siblings above and below; True Crime follows "crime" and the Local Now

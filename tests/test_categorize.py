@@ -685,6 +685,17 @@ class SingletonCategoryTest(unittest.TestCase):
         self.assertEqual(spare.category, "Europe Backups")
         self.assertEqual({c.attrs["group-title"] for c in primaries}, {"C. Valenciana"})
 
+    def test_a_lone_catalan_spare_files_onto_europe_backups(self):
+        spare = channel("8TV (Backup 1)", "Cataluña Backups")
+        primaries = [channel("3Cat", "Cataluña"), channel("24h Catalunya", "Cataluña")]
+        shelves = [channel("RTVE", "Europe"), channel("ZDF", "Europe"),
+                   channel("RTVE (Backup 1)", "Europe Backups"),
+                   channel("ZDF (Backup 1)", "Europe Backups")]
+        moved = categorize.fold_singleton_groups([spare] + primaries + shelves)
+        self.assertEqual([("Cataluña Backups", "Europe Backups")], moved)
+        self.assertEqual(spare.attrs["group-title"], "Europe Backups")
+        self.assertEqual({c.attrs["group-title"] for c in primaries}, {"Cataluña"})
+
     def test_city_and_region_one_offs_fold_onto_their_shelf(self):
         # The merged playlist carried one rail row each for an Adelaide station,
         # a Brisbane station, a New Zealand stream filed under its continent and

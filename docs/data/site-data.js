@@ -2616,7 +2616,7 @@ window.SITE_DATA = {
    {
     "name": "Europe",
     "channels": 423,
-    "backups": 10,
+    "backups": 11,
     "samples": [
      "ЕГЭ ТВ",
      "Красная линия",
@@ -3051,7 +3051,7 @@ window.SITE_DATA = {
    {
     "name": "Cataluña",
     "channels": 21,
-    "backups": 1,
+    "backups": 0,
     "samples": [
      "24h Catalunya",
      "3Cat Doraemon",
