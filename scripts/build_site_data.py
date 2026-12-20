@@ -325,6 +325,68 @@ def latest_complete_stable_release(releases: list[dict]) -> dict | None:
     return max(candidates, key=lambda item: item[0])[1] if candidates else None
 
 
+class IncompleteReleaseError(RuntimeError):
+    """The newest published stable release is missing required assets."""
+
+
+def newest_published_stable_release(releases: list[dict]) -> dict | None:
+    """The newest published, non-prerelease canonical stable release."""
+    candidates = []
+    for release in releases:
+        tag = release_tag(release)
+        if release.get("draft") or release.get("prerelease"):
+            continue
+        match = re.fullmatch(r"v(\d+)\.(\d+)\.(\d+)(?:\.(\d+))?", tag)
+        if not match:
+            continue
+        if tag in RETIRED_TAGS or tag in ALIAS_TAGS:
+            continue
+        numbers = tuple(int(part) for part in match.groups() if part is not None)
+        candidates.append((numbers + (0,) * (4 - len(numbers)), release))
+    return max(candidates, key=lambda item: item[0])[1] if candidates else None
+
+
+def missing_release_assets(release: dict, releases: list[dict]) -> list[str]:
+    """Asset names the release owes before the download page may promote it."""
+    tag = release_tag(release)
+    match = re.fullmatch(r"v(\d+)\.(\d+)\.(\d+)(?:\.(\d+))?", tag)
+    if not match:
+        return []
+    version = ".".join(part for part in match.groups() if part is not None)
+    available = {a.get("name", "") for a in release.get("assets") or []}
+    missing = []
+    apk = f"PremiumTV-{version}-debug.apk"
+    if apk not in available:
+        missing.append(apk)
+    mac_version = macos_version(version)
+    if mac_version:
+        required, mac_release, _ = mac_assets_for(version, releases)
+        if mac_release is None:
+            missing.extend(sorted(required) or sorted(
+                f"PremiumTV-{mac_version}-{suffix}" for suffix in MAC_ASSET_SUFFIXES
+            ))
+    return missing
+
+
+def ensure_newest_release_complete(releases: list[dict]) -> None:
+    """Fail when the newest published stable release is incomplete.
+
+    The download page used to fall back to an older complete release without a
+    word, so a published but bare release could stay hidden for days (#205).
+    The fallback card still exists, but a build now says which release is
+    incomplete instead of silently serving an older version.
+    """
+    newest = newest_published_stable_release(releases)
+    if newest is None:
+        return
+    missing = missing_release_assets(newest, releases)
+    if missing:
+        raise IncompleteReleaseError(
+            f"newest release {release_tag(newest)} is incomplete; missing: "
+            + ", ".join(missing)
+        )
+
+
 def build_apps(checksums: dict[str, str], releases: list[dict]) -> tuple[list[dict], list[dict]]:
     by_tag = {release_tag(r): r for r in releases if release_tag(r)}
     channel_specs = [dict(spec) for spec in CHANNELS]
@@ -873,6 +935,7 @@ def stable_generated_time(stats: dict, changelog: list[dict]) -> str:
 def build_payload() -> tuple[dict, list[dict]]:
     checksums = load_checksums()
     releases = load_releases()
+    ensure_newest_release_complete(releases)
     channels, older = build_apps(checksums, releases)
     countries = build_countries()
     changelog = parse_changelog()
@@ -943,7 +1006,11 @@ def main(argv=None) -> int:
                     help="exit 1 when the generated files are out of date")
     args = ap.parse_args(argv)
 
-    payload, changelog = build_payload()
+    try:
+        payload, changelog = build_payload()
+    except IncompleteReleaseError as error:
+        log(f"[site] ERROR: {error} - refusing to silently serve an older release")
+        return 1
     DATA.mkdir(parents=True, exist_ok=True)
     outputs = {
         DATA / "site-data.js": render_site_data_js(payload),

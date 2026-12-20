@@ -4,8 +4,15 @@
   <id>https://cgyegcvcecvoc.github.io/PremiumTV/data/feed.xml</id>
   <link rel="self" href="https://cgyegcvcecvoc.github.io/PremiumTV/data/feed.xml"/>
   <link rel="alternate" href="https://github.com/cgyegcvcecvoc/PremiumTV/blob/main/CHANGELOG.md"/>
-  <updated>2026-12-17T12:00:00Z</updated>
+  <updated>2026-12-19T12:00:00Z</updated>
   <subtitle>Every change recorded in the PremiumTV repository: playlist fixes, app releases, and site updates.</subtitle>
+  <entry>
+    <title>Version 1.1.40: Side player and scraper guard</title>
+    <id>urn:premiumtv1:changelog:2026-12-19:version-1-1-40-side-player-and-scraper-guard</id>
+    <link href="https://github.com/cgyegcvcecvoc/PremiumTV/blob/main/CHANGELOG.md"/>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <summary>**Side player verified on all three platforms.** The web contract holds in `web/src/app.js`: `#player-loading` keeps `pointer-events: none`, and one click on the docked picture calls `expandPlayer()` only in the mini state, so controls, transport and the gesture/error overlays keep their own clicks. `npx playwright test test/browser/side-player.spec.cjs` passes on both input modes. Android's docked root `Surface` is focusable only when `expanded`, now pinned in `tests/test_android_110.py` as well as `tests/test_release_1130.py`. macOS has its own picture-click listener that calls `expandPlayer</summary>
+  </entry>
   <entry>
     <title>Fold duplicate category spellings</title>
     <id>urn:premiumtv1:changelog:2026-12-17:fold-duplicate-category-spellings</id>

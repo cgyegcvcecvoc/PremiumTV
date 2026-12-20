@@ -8,7 +8,7 @@ server, no build step — published with GitHub Pages.
 
 ## What the page does
 
-- **Download the apps.** The latest complete Stable release (currently **1.1.39** — scrape recovery on every client: a fresh verified scrape counts as its own evidence, the relay descriptor matches the 4,240 published feeds, and the docked Android side player has no dead focus stop, on Android TV, macOS, Linux and web). Every asset (Android APK, macOS .dmg/.pkg for Intel and Apple Silicon, Linux AppImage/.deb/tarball), file sizes, SHA-256 checksums and install help — all linking at the GitHub release assets. The build is promoted only after its APK and all four Mac installers are published, so the page never replaces working downloads with empty links. Retired preview builds are never listed.
+- **Download the apps.** The latest complete Stable release (currently **1.1.40** — side player verification on web, Android and macOS, a louder download-page fallback for incomplete releases, and a timely schedule guard, on Android TV, macOS, Linux and web). Every asset (Android APK, macOS .dmg/.pkg for Intel and Apple Silicon, Linux AppImage/.deb/tarball), file sizes, SHA-256 checksums and install help — all linking at the GitHub release assets. The build is promoted only after its APK and all four Mac installers are published, so the page never replaces working downloads with empty links. Retired preview builds are never listed.
 - **The best working M3U for your country.** The page detects the visitor's
   country in their browser (ipwho.is / ipapi.co / country.is — nothing is sent
   to us), preselects it, and offers the country's confirmed-working playlist:
@@ -26,13 +26,13 @@ server, no build step — published with GitHub Pages.
   to. The page also re-fetches `docs/data/changelog.json` from the repository
   and picks up entries added after the page was deployed.
 
-## Current stable: 1.1.39
+## Current stable: 1.1.40
 
-1.1.39 restores automated publishing. A fresh, fully checked scrape now counts as its own evidence instead of being compared only against a five-day-old run, so publishing recovers on the next verified run; the relay descriptor and README match the 4,240 feeds published in the live USA playlist; and the Android docked side player no longer leaves D-pad focus on a control-less root. Everything from 1.1.38 is included — steadier shelves, folded one-channel categories, and the holiday look through 6 January. Full notes: [`release-notes-1.1.39.md`](../release-notes-1.1.39.md).
+1.1.40 verifies the docked side player on web, Android and macOS: one click on the picture expands it, and each platform has a regression test. The download-page fallback now fails loudly, naming the newest release, when its installers are incomplete (#205). The schedule guard confirms the newest-slot catch-up and strips the catch-up suffix from the public run label (#206). Everything from 1.1.40 is included. Full notes: [`release-notes-1.1.40.md`](../release-notes-1.1.40.md).
 
-It installs in place over every earlier build: Android `101390000` is above
+It installs in place over every earlier build: Android `101400000` is above
 every released versionCode, and the Mac DMG replaces the old copy. Builds from
-1.1.0 on (and every 1.0.4–1.0.9 build through their own updater) find 1.1.39 in
+1.1.0 on (and every 1.0.4–1.0.9 build through their own updater) find 1.1.40 in
 **Settings → App updates**; the downloaded installer is checksum-verified before
 it is opened.
 
@@ -57,7 +57,7 @@ download links were removed; any old link goes to
 [`blocked/`](blocked/index.html), which now points at the current stable release
 and explains how to replace the preview without uninstalling on Android. **The `1.1.0` and `1.1.1` names are ordinary stable releases** — the deleted preview
 shared those names, and the project promoted them back, so a device on either is
-on a supported build and simply updates to 1.1.39 in-app. The Netlify Drop hub
+on a supported build and simply updates to 1.1.40 in-app. The Netlify Drop hub
 under `hub/` uses the same complete-release gate and never renders a preview
 card. Rebuild and re-upload its export to refresh an existing Netlify
 deployment.
