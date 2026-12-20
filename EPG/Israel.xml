@@ -119,10 +119,14 @@
   </channel>
   <channel id="i24NEWSFrench.il">
     <display-name>i24NEWS צרפתית HD</display-name>
+    <display-name>i24 news</display-name>
+    <display-name>55743</display-name>
     <icon src="https://dor2500.github.io/israel-tv-plus/assets/logos/i24news_fr.png" />
   </channel>
   <channel id="i24NEWS.il">
     <display-name>i24NEWS עברית HD</display-name>
+    <display-name>i24 news</display-name>
+    <display-name>55743</display-name>
     <icon src="https://dor2500.github.io/israel-tv-plus/assets/logos/i24news_he.png" />
   </channel>
   <channel id="One.il@SD">
@@ -316,6 +320,7 @@
   </channel>
   <channel id="i24NEWSArabic.il@SD">
     <display-name>i24NEWS Arabic (1080p)</display-name>
+    <display-name>i24NEWS Arabic (Backup 1)</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/LOGO_i24NEWS.png/960px-LOGO_i24NEWS.png" />
   </channel>
   <channel id="i24NEWSEnglishWorld.il@SD">
@@ -378,12 +383,6 @@
     <display-name>Knesset Channel</display-name>
     <icon src="https://i.imgur.com/QXB1jv8.png" />
   </channel>
-  <programme start="20261220083000 +0000" stop="20261220100000 +0000" channel="5Gold.il@SD">
-    <title>פילדלפיה - דטרויט, 04/05</title>
-  </programme>
-  <programme start="20261220100000 +0000" stop="20261220113000 +0000" channel="5Gold.il@SD">
-    <title>ה. ב''ש - ב. י-ם, 97/8</title>
-  </programme>
   <programme start="20261220113000 +0000" stop="20261220121500 +0000" channel="5Gold.il@SD">
     <title>קיצור תולדות הליגה, 99/00</title>
   </programme>
@@ -539,6 +538,12 @@
   </programme>
   <programme start="20261222153000 +0000" stop="20261222170000 +0000" channel="5Gold.il@SD">
     <title>ר. סנטאנדר - מלאגה, 2003/4</title>
+  </programme>
+  <programme start="20261222170000 +0000" stop="20261222173000 +0000" channel="5Gold.il@SD">
+    <title>מ. חיפה - מ. ת''א, 93/4</title>
+  </programme>
+  <programme start="20261222173000 +0000" stop="20261222183000 +0000" channel="5Gold.il@SD">
+    <title>מ. ת''א - בני השרון, 2007/8</title>
   </programme>
   <programme start="20261220092000 +0000" stop="20261220120500 +0000" channel="5Sport.il@SD">
     <title>⋗ Миннесота – Детройт</title>
@@ -840,14 +845,8 @@
   <programme start="20261222154000 +0000" stop="20261222162500 +0000" channel="5Sport4K.il@SD">
     <title>ה. פ''ת - מ. פ''ת</title>
   </programme>
-  <programme start="20261220074000 +0000" stop="20261220095500 +0000" channel="5Stars.il@SD">
-    <title>ערוץ הקיבוץ - אפריקה</title>
-  </programme>
-  <programme start="20261220095500 +0000" stop="20261220101000 +0000" channel="5Stars.il@SD">
-    <title>ע. טבריה - ה. ק''ש</title>
-  </programme>
-  <programme start="20261220101000 +0000" stop="20261220113000 +0000" channel="5Stars.il@SD">
-    <title>מ. ראשל''צ - ה. ת''א</title>
+  <programme start="20261222162500 +0000" stop="20261222183500 +0000" channel="5Sport4K.il@SD">
+    <title>פורמולה 1</title>
   </programme>
   <programme start="20261220113000 +0000" stop="20261220120000 +0000" channel="5Stars.il@SD">
     <title>סיכום המחזור בליגה הצרפתית</title>
@@ -954,13 +953,8 @@
   <programme start="20261222143000 +0000" stop="20261222165500 +0000" channel="5Stars.il@SD">
     <title>קנזס סיטי - ניו אינגלנד</title>
   </programme>
-  <programme start="20261220094100 +0000" stop="20261220113000 +0000" channel="One2.il@SD">
-    <title>Удинезе – Фрозиноне</title>
-    <desc>Повтор: Итальянская лига 2026/27, 15 тур: Удинезе принимает Фрозиноне</desc>
-    <date>20261220</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261222165500 +0000" stop="20261222185500 +0000" channel="5Stars.il@SD">
+    <title>ישיר! נאנטר - טרבזונספור</title>
   </programme>
   <programme start="20261220113000 +0000" stop="20261220120000 +0000" channel="One2.il@SD">
     <title>Полный импакт</title>
@@ -1221,6 +1215,12 @@
   <programme start="20261222143000 +0000" stop="20261222161600 +0000" channel="One2.il@SD">
     <title>אטאלנטה - נאפולי</title>
   </programme>
+  <programme start="20261222161600 +0000" stop="20261222164200 +0000" channel="One2.il@SD">
+    <title>המיטב בסרייה A</title>
+  </programme>
+  <programme start="20261222164200 +0000" stop="20261222182800 +0000" channel="One2.il@SD">
+    <title>מילאן - קומו</title>
+  </programme>
   <programme start="20261220094500 +0000" stop="20261220124500 +0000" channel="custom.sport5">
     <title>Fora de Horas: Sem Transmissão</title>
     <date>20261220</date>
@@ -1308,11 +1308,733 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261220080500 +0000" stop="20261220095500 +0000" channel="One.il@SD">
-    <title>פרו פאדל ליג</title>
+  <programme start="20261220100000 +0000" stop="20261220120000 +0000" channel="i24NEWSFrench.il">
+    <title>i24 News Room</title>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261220095500 +0000" stop="20261220110000 +0000" channel="One.il@SD">
-    <title>ONE Podcasts - ברצלונה</title>
+  <programme start="20261220120000 +0000" stop="20261220123000 +0000" channel="i24NEWSFrench.il">
+    <title>Ça se débat ! Politique</title>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220123000 +0000" stop="20261220140000 +0000" channel="i24NEWSFrench.il">
+    <title>Le journal de 20h</title>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220140000 +0000" stop="20261220150000 +0000" channel="i24NEWSFrench.il">
+    <title>Les décrypteurs</title>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220150000 +0000" stop="20261220160000 +0000" channel="i24NEWSFrench.il">
+    <title>La grande édition</title>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220160000 +0000" stop="20261220170000 +0000" channel="i24NEWSFrench.il">
+    <title>Regards croisés</title>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220170000 +0000" stop="20261220180000 +0000" channel="i24NEWSFrench.il">
+    <title>Le grand oral</title>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220180000 +0000" stop="20261220183000 +0000" channel="i24NEWSFrench.il">
+    <title>Innov'Nation</title>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220183000 +0000" stop="20261220190000 +0000" channel="i24NEWSFrench.il">
+    <title>Défense</title>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220190000 +0000" stop="20261220200000 +0000" channel="i24NEWSFrench.il">
+    <title>i24 News Room</title>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220200000 +0000" stop="20261220210000 +0000" channel="i24NEWSFrench.il">
+    <title>Regards croisés</title>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220210000 +0000" stop="20261220213000 +0000" channel="i24NEWSFrench.il">
+    <title>Ça se débat ! Politique</title>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220213000 +0000" stop="20261220220000 +0000" channel="i24NEWSFrench.il">
+    <title>Shani en immersion</title>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220220000 +0000" stop="20261220223000 +0000" channel="i24NEWSFrench.il">
+    <title>Défense</title>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220223000 +0000" stop="20261220230000 +0000" channel="i24NEWSFrench.il">
+    <title>Innov'Nation</title>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220230000 +0000" stop="20261221000000 +0000" channel="i24NEWSFrench.il">
+    <title>Le grand oral</title>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221000000 +0000" stop="20261221010000 +0000" channel="i24NEWSFrench.il">
+    <title>Les décrypteurs</title>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221010000 +0000" stop="20261221013000 +0000" channel="i24NEWSFrench.il">
+    <title>Ça se débat ! Politique</title>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221013000 +0000" stop="20261221020000 +0000" channel="i24NEWSFrench.il">
+    <title>Ça se débat ! Politique</title>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221020000 +0000" stop="20261221030000 +0000" channel="i24NEWSFrench.il">
+    <title>La grande édition</title>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221030000 +0000" stop="20261221040000 +0000" channel="i24NEWSFrench.il">
+    <title>Regards croisés</title>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221040000 +0000" stop="20261221043000 +0000" channel="i24NEWSFrench.il">
+    <title>L'édition du soir</title>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221043000 +0000" stop="20261221050000 +0000" channel="i24NEWSFrench.il">
+    <title>Shani en immersion</title>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221050000 +0000" stop="20261221060000 +0000" channel="i24NEWSFrench.il">
+    <title>La grande édition</title>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221060000 +0000" stop="20261221070000 +0000" channel="i24NEWSFrench.il">
+    <title>Regards croisés</title>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221070000 +0000" stop="20261221100000 +0000" channel="i24NEWSFrench.il">
+    <title>i24 News Room</title>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221100000 +0000" stop="20261221120000 +0000" channel="i24NEWSFrench.il">
+    <title>i24 News Room</title>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221120000 +0000" stop="20261221123000 +0000" channel="i24NEWSFrench.il">
+    <title>L'édition du soir</title>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221123000 +0000" stop="20261221140000 +0000" channel="i24NEWSFrench.il">
+    <title>Le journal de 20h</title>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221140000 +0000" stop="20261221150000 +0000" channel="i24NEWSFrench.il">
+    <title>Les décrypteurs</title>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221150000 +0000" stop="20261221160000 +0000" channel="i24NEWSFrench.il">
+    <title>La grande édition</title>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221160000 +0000" stop="20261221163000 +0000" channel="i24NEWSFrench.il">
+    <title>Ça se débat ! Politique</title>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221163000 +0000" stop="20261221170000 +0000" channel="i24NEWSFrench.il">
+    <title>Défense</title>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221170000 +0000" stop="20261221180000 +0000" channel="i24NEWSFrench.il">
+    <title>Regards croisés</title>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221180000 +0000" stop="20261221190000 +0000" channel="i24NEWSFrench.il">
+    <title>Le grand oral</title>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221190000 +0000" stop="20261221200000 +0000" channel="i24NEWSFrench.il">
+    <title>i24 News Room</title>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221200000 +0000" stop="20261221203000 +0000" channel="i24NEWSFrench.il">
+    <title>Innov'Nation</title>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221203000 +0000" stop="20261221210000 +0000" channel="i24NEWSFrench.il">
+    <title>Shani en immersion</title>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221210000 +0000" stop="20261221213000 +0000" channel="i24NEWSFrench.il">
+    <title>Défense</title>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221213000 +0000" stop="20261221220000 +0000" channel="i24NEWSFrench.il">
+    <title>Ça se débat ! Politique</title>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221220000 +0000" stop="20261221230000 +0000" channel="i24NEWSFrench.il">
+    <title>Le grand oral</title>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221230000 +0000" stop="20261222000000 +0000" channel="i24NEWSFrench.il">
+    <title>Regards croisés</title>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261222000000 +0000" stop="20261222010000 +0000" channel="i24NEWSFrench.il">
+    <title>Les décrypteurs</title>
+    <date>20261222</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261222010000 +0000" stop="20261222013000 +0000" channel="i24NEWSFrench.il">
+    <title>Innov'Nation</title>
+    <date>20261222</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261222013000 +0000" stop="20261222020000 +0000" channel="i24NEWSFrench.il">
+    <title>Ça se débat ! Politique</title>
+    <date>20261222</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261222020000 +0000" stop="20261222030000 +0000" channel="i24NEWSFrench.il">
+    <title>La grande édition</title>
+    <date>20261222</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261222030000 +0000" stop="20261222040000 +0000" channel="i24NEWSFrench.il">
+    <title>Ça se débat</title>
+    <date>20261222</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261222040000 +0000" stop="20261222043000 +0000" channel="i24NEWSFrench.il">
+    <title>L'édition du soir</title>
+    <date>20261222</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261222043000 +0000" stop="20261222053000 +0000" channel="i24NEWSFrench.il">
+    <title>Le grand oral</title>
+    <date>20261222</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261222053000 +0000" stop="20261222063000 +0000" channel="i24NEWSFrench.il">
+    <title>La grande édition</title>
+    <date>20261222</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261222063000 +0000" stop="20261222070000 +0000" channel="i24NEWSFrench.il">
+    <title>Ça se débat ! Politique</title>
+    <date>20261222</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261222070000 +0000" stop="20261223000000 +0000" channel="i24NEWSFrench.il">
+    <title>i24 News Room</title>
+    <date>20261222</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220100000 +0000" stop="20261220120000 +0000" channel="i24NEWS.il">
+    <title>i24 News Room</title>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220120000 +0000" stop="20261220123000 +0000" channel="i24NEWS.il">
+    <title>Ça se débat ! Politique</title>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220123000 +0000" stop="20261220140000 +0000" channel="i24NEWS.il">
+    <title>Le journal de 20h</title>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220140000 +0000" stop="20261220150000 +0000" channel="i24NEWS.il">
+    <title>Les décrypteurs</title>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220150000 +0000" stop="20261220160000 +0000" channel="i24NEWS.il">
+    <title>La grande édition</title>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220160000 +0000" stop="20261220170000 +0000" channel="i24NEWS.il">
+    <title>Regards croisés</title>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220170000 +0000" stop="20261220180000 +0000" channel="i24NEWS.il">
+    <title>Le grand oral</title>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220180000 +0000" stop="20261220183000 +0000" channel="i24NEWS.il">
+    <title>Innov'Nation</title>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220183000 +0000" stop="20261220190000 +0000" channel="i24NEWS.il">
+    <title>Défense</title>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220190000 +0000" stop="20261220200000 +0000" channel="i24NEWS.il">
+    <title>i24 News Room</title>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220200000 +0000" stop="20261220210000 +0000" channel="i24NEWS.il">
+    <title>Regards croisés</title>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220210000 +0000" stop="20261220213000 +0000" channel="i24NEWS.il">
+    <title>Ça se débat ! Politique</title>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220213000 +0000" stop="20261220220000 +0000" channel="i24NEWS.il">
+    <title>Shani en immersion</title>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220220000 +0000" stop="20261220223000 +0000" channel="i24NEWS.il">
+    <title>Défense</title>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220223000 +0000" stop="20261220230000 +0000" channel="i24NEWS.il">
+    <title>Innov'Nation</title>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261220230000 +0000" stop="20261221000000 +0000" channel="i24NEWS.il">
+    <title>Le grand oral</title>
+    <date>20261220</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221000000 +0000" stop="20261221010000 +0000" channel="i24NEWS.il">
+    <title>Les décrypteurs</title>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221010000 +0000" stop="20261221013000 +0000" channel="i24NEWS.il">
+    <title>Ça se débat ! Politique</title>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221013000 +0000" stop="20261221020000 +0000" channel="i24NEWS.il">
+    <title>Ça se débat ! Politique</title>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221020000 +0000" stop="20261221030000 +0000" channel="i24NEWS.il">
+    <title>La grande édition</title>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221030000 +0000" stop="20261221040000 +0000" channel="i24NEWS.il">
+    <title>Regards croisés</title>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221040000 +0000" stop="20261221043000 +0000" channel="i24NEWS.il">
+    <title>L'édition du soir</title>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221043000 +0000" stop="20261221050000 +0000" channel="i24NEWS.il">
+    <title>Shani en immersion</title>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221050000 +0000" stop="20261221060000 +0000" channel="i24NEWS.il">
+    <title>La grande édition</title>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221060000 +0000" stop="20261221070000 +0000" channel="i24NEWS.il">
+    <title>Regards croisés</title>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221070000 +0000" stop="20261221100000 +0000" channel="i24NEWS.il">
+    <title>i24 News Room</title>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221100000 +0000" stop="20261221120000 +0000" channel="i24NEWS.il">
+    <title>i24 News Room</title>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221120000 +0000" stop="20261221123000 +0000" channel="i24NEWS.il">
+    <title>L'édition du soir</title>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221123000 +0000" stop="20261221140000 +0000" channel="i24NEWS.il">
+    <title>Le journal de 20h</title>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221140000 +0000" stop="20261221150000 +0000" channel="i24NEWS.il">
+    <title>Les décrypteurs</title>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221150000 +0000" stop="20261221160000 +0000" channel="i24NEWS.il">
+    <title>La grande édition</title>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221160000 +0000" stop="20261221163000 +0000" channel="i24NEWS.il">
+    <title>Ça se débat ! Politique</title>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221163000 +0000" stop="20261221170000 +0000" channel="i24NEWS.il">
+    <title>Défense</title>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221170000 +0000" stop="20261221180000 +0000" channel="i24NEWS.il">
+    <title>Regards croisés</title>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221180000 +0000" stop="20261221190000 +0000" channel="i24NEWS.il">
+    <title>Le grand oral</title>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221190000 +0000" stop="20261221200000 +0000" channel="i24NEWS.il">
+    <title>i24 News Room</title>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221200000 +0000" stop="20261221203000 +0000" channel="i24NEWS.il">
+    <title>Innov'Nation</title>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221203000 +0000" stop="20261221210000 +0000" channel="i24NEWS.il">
+    <title>Shani en immersion</title>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221210000 +0000" stop="20261221213000 +0000" channel="i24NEWS.il">
+    <title>Défense</title>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221213000 +0000" stop="20261221220000 +0000" channel="i24NEWS.il">
+    <title>Ça se débat ! Politique</title>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221220000 +0000" stop="20261221230000 +0000" channel="i24NEWS.il">
+    <title>Le grand oral</title>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221230000 +0000" stop="20261222000000 +0000" channel="i24NEWS.il">
+    <title>Regards croisés</title>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261222000000 +0000" stop="20261222010000 +0000" channel="i24NEWS.il">
+    <title>Les décrypteurs</title>
+    <date>20261222</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261222010000 +0000" stop="20261222013000 +0000" channel="i24NEWS.il">
+    <title>Innov'Nation</title>
+    <date>20261222</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261222013000 +0000" stop="20261222020000 +0000" channel="i24NEWS.il">
+    <title>Ça se débat ! Politique</title>
+    <date>20261222</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261222020000 +0000" stop="20261222030000 +0000" channel="i24NEWS.il">
+    <title>La grande édition</title>
+    <date>20261222</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261222030000 +0000" stop="20261222040000 +0000" channel="i24NEWS.il">
+    <title>Ça se débat</title>
+    <date>20261222</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261222040000 +0000" stop="20261222043000 +0000" channel="i24NEWS.il">
+    <title>L'édition du soir</title>
+    <date>20261222</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261222043000 +0000" stop="20261222053000 +0000" channel="i24NEWS.il">
+    <title>Le grand oral</title>
+    <date>20261222</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261222053000 +0000" stop="20261222063000 +0000" channel="i24NEWS.il">
+    <title>La grande édition</title>
+    <date>20261222</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261222063000 +0000" stop="20261222070000 +0000" channel="i24NEWS.il">
+    <title>Ça se débat ! Politique</title>
+    <date>20261222</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261222070000 +0000" stop="20261223000000 +0000" channel="i24NEWS.il">
+    <title>i24 News Room</title>
+    <date>20261222</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
   <programme start="20261220110000 +0000" stop="20261220125400 +0000" channel="One.il@SD">
     <title>ישיר! ONE Podcasts - שיחת היום</title>
@@ -1451,6 +2173,15 @@
   </programme>
   <programme start="20261222150000 +0000" stop="20261222170000 +0000" channel="One.il@SD">
     <title>ס. ויגו - את. מדריד</title>
+  </programme>
+  <programme start="20261222170000 +0000" stop="20261222173000 +0000" channel="One.il@SD">
+    <title>תמונות ניצחון - מונדיאל הנשים 2015</title>
+  </programme>
+  <programme start="20261222173000 +0000" stop="20261222175000 +0000" channel="One.il@SD">
+    <title>ר. סנטנדר - ר. מדריד - תקציר מורחב</title>
+  </programme>
+  <programme start="20261222175000 +0000" stop="20261222184500 +0000" channel="One.il@SD">
+    <title>ברלוסקוני: קללת הניצחון</title>
   </programme>
   <programme start="20261220080000 +0000" stop="20261220140000 +0000" channel="TheIsraeliNetwork.il@SD">
     <title>Programmes télévisés israéliens</title>
