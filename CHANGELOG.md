@@ -10,6 +10,12 @@ This GitHub file is the short index. The detailed Doc and the append-only [`play
 > [Atom feed](https://cgyegcvcecvoc.github.io/PremiumTV/data/feed.xml) show it.
 > If the site does not show a change, the generator was not re-run.
 
+## 2026-12-20 — Version 1.1.41: Live events restored
+
+- **The Live Events tab was empty in the 1.1.40 installers.** The 1.1.40 release was built from merge commit `574178577`, whose `playlists/live/USA.m3u` had no game feeds and whose `playlists/live-schedule.json` had zero fixtures (`live/USA.m3u` held one `Chef vs Chef` channel only). The deep checks on 19–20 Dec had pruned expiry-dead live-event feeds, and the scheduled scrapes that would have added fresh games were blocked by the failing offline test. A fresh scrape on 20 Dec (run `50658815855`, publish `b13264066`) restored 21 event entries/17 fixtures, and the 13:40 catch-up (`51551ec00`, run `20261220T182852Z-3059`) restored 32 entries/27 fixtures; the rebuilt web bundle from that tree carries all 32 event channels and 27 schedule games.
+- **Release 1.1.41 bundles the restored data.** The walk-through found no parsing or scheduling bug: `build_live_schedule.py`, `build_bundle.py`, the web build and the three apps' `live-events` parsers all group the current fixtures. The cause was stale bundled data in the release tree; cutting 1.1.41 from the fresh `main` ships the 27 fixtures inside the APK, both Mac installers, the Linux builds and the web player.
+- **Release plumbing.** VERSION 1.1.40 → 1.1.41 (`versionCode 101410000`); short release notes, README, both app READMEs, download site, blocked-build page, Hub, update notice (`update-below-newest` now covers through 1.1.40) and `PUBLISHED_VERSION`/`SITE_VERSION` moved together; `docs/data/site.*` regenerated.
+
 ## 2026-12-19 — Version 1.1.40: Side player and scraper guard
 
 - **Side player verified on all three platforms.** The web contract holds in `web/src/app.js`: `#player-loading` keeps `pointer-events: none`, and one click on the docked picture calls `expandPlayer()` only in the mini state, so controls, transport and the gesture/error overlays keep their own clicks. `npx playwright test test/browser/side-player.spec.cjs` passes on both input modes. Android's docked root `Surface` is focusable only when `expanded`, now pinned in `tests/test_android_110.py` as well as `tests/test_release_1130.py`. macOS has its own picture-click listener that calls `expandPlayer()` in the mini state, covered by `macos/app/test/renderer.test.js`. No expand/collapse animation or dock height changed.
