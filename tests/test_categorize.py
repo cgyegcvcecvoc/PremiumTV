@@ -697,6 +697,26 @@ class SingletonCategoryTest(unittest.TestCase):
         self.assertEqual(oceania.attrs["group-title"], "International")
         self.assertEqual(murcia.attrs["group-title"], "Europe Backups")
 
+    def test_a_lone_local_station_and_its_spare_file_onto_news(self):
+        # The USA country feed keeps one local station (Boston 25) and its
+        # spare: outside the merged list both Local TV shelves hold one channel
+        # each, so they join News and News Backups instead of standing alone.
+        lone = channel("Boston 25", "Local TV")
+        spare = channel("Boston 25 (Backup 1)", "Local TV Backups")
+        shelves = [channel("News Now", "News"),
+                   channel("World News", "News"),
+                   channel("News Now (Backup 1)", "News Backups"),
+                   channel("World News (Backup 1)", "News Backups")]
+        moved = categorize.fold_singleton_groups([lone, spare] + shelves)
+        self.assertEqual([("Local TV", "News"),
+                          ("Local TV Backups", "News Backups")], moved)
+        self.assertEqual(lone.attrs["group-title"], "News")
+        self.assertEqual(spare.attrs["group-title"], "News Backups")
+        self.assertEqual(lone.category, "News")
+        self.assertEqual(spare.category, "News Backups")
+        self.assertEqual({c.attrs["group-title"] for c in shelves},
+                         {"News", "News Backups"})
+
     def test_an_unfiled_one_off_stays_put(self):
         unknown = channel("Mystery Box", "A Label Nobody Filed")
         self.assertEqual([], categorize.fold_singleton_groups([unknown]))

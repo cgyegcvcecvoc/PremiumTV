@@ -1,6 +1,6 @@
 # Category shelf
 
-- **Shelf rebuilt:** 2026-12-19 15:39 UTC (2026-12-19 10:39 AM EST) — _scheduled guide build_
+- **Shelf rebuilt:** 2026-12-20 01:05 UTC (2026-12-19 08:05 PM EST) — _category shelf_
 - **Sources:** [`playlists/PremiumTV.m3u`](../playlists/PremiumTV.m3u) for `All/`, [`playlists/live/USA.m3u`](../playlists/live/USA.m3u) for `USA.m3u` and `USA/`
 - **Order:** Sports -> Lifestyle -> Fox Channels -> CBS -> NBC -> NBC Sports Channels -> Cartoons -> PBS -> Game Shows (each followed by its own Backups group), then the long tail by size, `Other` last — the published order from `scripts/categorize.py`.
 - **One entry per channel:** a channel's spare feeds sit right after it in its `<category> Backups` group, best quality first.
@@ -45,10 +45,10 @@ Every file here is a slice of an already published playlist: same channels, same
 | 30 | Religious Backups | 20 | [`Religious_Backups.m3u`](USA/Religious_Backups.m3u) |
 | 31 | Documentary | 117 | [`Documentary.m3u`](USA/Documentary.m3u) |
 | 32 | Documentary Backups | 102 | [`Documentary_Backups.m3u`](USA/Documentary_Backups.m3u) |
-| 33 | Kids | 85 | [`Kids.m3u`](USA/Kids.m3u) |
-| 34 | Kids Backups | 78 | [`Kids_Backups.m3u`](USA/Kids_Backups.m3u) |
-| 35 | News | 85 | [`News.m3u`](USA/News.m3u) |
-| 36 | News Backups | 85 | [`News_Backups.m3u`](USA/News_Backups.m3u) |
+| 33 | News | 86 | [`News.m3u`](USA/News.m3u) |
+| 34 | News Backups | 86 | [`News_Backups.m3u`](USA/News_Backups.m3u) |
+| 35 | Kids | 85 | [`Kids.m3u`](USA/Kids.m3u) |
+| 36 | Kids Backups | 78 | [`Kids_Backups.m3u`](USA/Kids_Backups.m3u) |
 | 37 | Legislative | 68 | [`Legislative.m3u`](USA/Legislative.m3u) |
 | 38 | A&E Networks | 58 | [`A_E_Networks.m3u`](USA/A_E_Networks.m3u) |
 | 39 | A&E Networks Backups | 102 | [`A_E_Networks_Backups.m3u`](USA/A_E_Networks_Backups.m3u) |

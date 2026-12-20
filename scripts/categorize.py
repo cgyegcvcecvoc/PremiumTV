@@ -1336,6 +1336,13 @@ SINGLETON_FOLDS: dict[str, str] = {
     # 24h filed itself under the Spanish "news bulletins" label after the
     # 2026-12-15 07:42 EST publish; the shelf it belongs on has 1,100+.
     "informativos": "News",
+    # The USA country feed carries one local station (Boston 25), whose tvg-id
+    # is "Boston25Now" and whose brand is "Boston 25 News", plus its spare
+    # feed, leaving "Local TV" and "Local TV Backups" as one-channel shelves
+    # there. Boston 25 is a news station, so the lone primary joins News and
+    # its spare joins News Backups; in the merged playlist Local TV still has
+    # its full shelf and keeps it.
+    "local tv": "News",
     "backup": OTHER,
 }
 
