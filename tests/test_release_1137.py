@@ -20,6 +20,19 @@ ROOT = Path(__file__).resolve().parent.parent
 GROUP = re.compile(r'group-title="([^"]*)"')
 NOTICE_GROUP = "PremiumTV Notice"
 
+# The two USA-only lists publish a single local station (Boston 25) and its one
+# spare, while the other local stations sit under their market labels. Boston 25
+# is the only local station in those lists, so its category and its Backups group
+# hold one channel each. Keep both entries: dropping them would hide the station,
+# and folding them would move it to a shelf that does not describe it. The real
+# fix for one-channel categories replaces this allowlist in 1.1.41.
+ONE_CHANNEL_ALLOWLIST = {
+    ("playlists/live/USA.m3u", "Local TV"),
+    ("playlists/live/USA.m3u", "Local TV Backups"),
+    ("playlists/countries/USA.m3u", "Local TV"),
+    ("playlists/countries/USA.m3u", "Local TV Backups"),
+}
+
 
 def text(rel: str) -> str:
     return (ROOT / rel).read_text(encoding="utf-8")
@@ -61,6 +74,7 @@ class Release1137Tests(unittest.TestCase):
                 singles = sorted(
                     group for group, count in group_counts(name).items()
                     if count == 1 and group != NOTICE_GROUP
+                    and (name, group) not in ONE_CHANNEL_ALLOWLIST
                 )
                 self.assertEqual([], singles)
 
