@@ -96,6 +96,42 @@ class BuildSiteDataTest(unittest.TestCase):
                          {asset["name"] for asset in assets})
         self.assertEqual(older, [])
 
+    def test_incomplete_newest_release_fails_loudly_naming_it(self):
+        from unittest import mock
+        version = "9.9.9"
+        names = [
+            f"PremiumTV-{version}-debug.apk",
+            f"PremiumTV-{version}-mac-arm64.dmg",
+            f"PremiumTV-{version}-mac-arm64.pkg",
+            f"PremiumTV-{version}-mac-x64.dmg",
+            f"PremiumTV-{version}-mac-x64.pkg",
+        ]
+        def release(v, assets):
+            return {
+                "tag": f"v{v}", "draft": False, "prerelease": False,
+                "assets": [
+                    {"name": name, "size": 10,
+                     "browser_download_url": f"https://github.com/x/v{v}/{name}"}
+                    for name in assets
+                ],
+            }
+        older = release("9.9.8", [n.replace(version, "9.9.8") for n in names])
+        # The newest stable release has its APK but none of the Mac installers.
+        incomplete = release(version, [names[0]])
+        with self.assertRaises(build_site_data.IncompleteReleaseError) as caught:
+            build_site_data.ensure_newest_release_complete([older, incomplete])
+        message = str(caught.exception)
+        self.assertIn(f"v{version}", message)
+        self.assertIn(f"PremiumTV-{version}-mac-arm64.dmg", message)
+        # build_payload (what the site workflows run) must refuse, not fall
+        # back to 9.9.8 without saying which release is incomplete.
+        with mock.patch.object(build_site_data, "load_releases", return_value=[older, incomplete]):
+            with self.assertRaises(build_site_data.IncompleteReleaseError):
+                build_site_data.build_payload()
+        # A complete newest release passes the gate.
+        complete = release(version, names)
+        build_site_data.ensure_newest_release_complete([older, complete])
+
     def test_release_digest_beats_a_stale_build_out_checksum(self):
         digest = "b" * 64
         api_release = {

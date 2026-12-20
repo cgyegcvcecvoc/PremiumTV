@@ -61,6 +61,14 @@ class DockedSidePlayerTests(unittest.TestCase):
         self.assertIn('FocusButton("✕ Close"', player)
         self.assertIn("AUTO BACKUP", player)
 
+    def test_the_docked_root_is_not_a_focus_target(self):
+        player = text(UI / "PlayerScreen.kt")
+        # A focusable root in the dock is a control-less D-pad stop (no ring,
+        # OK does nothing); only the full-screen player may take focus as a root.
+        self.assertIn(".then(if (expanded) Modifier.focusable() else Modifier)", player)
+        effect = player.split("LaunchedEffect(expanded, channel.url) {", 1)[1]
+        self.assertIn("if (expanded) playerFocus.requestFocusSafely()", effect.split("}", 1)[0])
+
     def test_one_video_call_site_keeps_the_surface_across_the_flip(self):
         player = text(UI / "PlayerScreen.kt")
         self.assertEqual(player.count("AndroidView("), 1)
