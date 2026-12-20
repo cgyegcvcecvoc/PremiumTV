@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generated_utc": "2026-12-20T18:58:38Z",
+  "generated_utc": "2026-12-20T20:22:40Z",
   "playlist": "playlists/PremiumTV.m3u",
-  "scrape_run_id": "20261220T184834Z-3077",
+  "scrape_run_id": "20261220T201204Z-3395",
   "health_check_completed": true,
   "exact_url_evidence_available": true,
   "policy": {
@@ -13,9 +13,9 @@
     "minimum_origin_families": 2,
     "duplicate_urls_count_once": true
   },
-  "fixture_count": 32,
+  "fixture_count": 27,
   "compliant_count": 0,
-  "deficit_count": 32,
+  "deficit_count": 27,
   "fixtures": [
     {
       "sport": "American Football",
@@ -223,47 +223,6 @@
       ]
     },
     {
-      "sport": "Basketball Greece League",
-      "league": "Basketball Greece League",
-      "home": "Panathinaikos",
-      "away": "Doxa Lefkadas",
-      "title": "Panathinaikos vs. Doxa Lefkadas",
-      "key": "basketballgreeceleague|doxalefkadas|panathinaikos",
-      "feed_count": 1,
-      "confirmed_feed_count": 1,
-      "confirmed_primary_count": 1,
-      "confirmed_backup_count": 0,
-      "primary_ready": false,
-      "backup_ready": false,
-      "origin_families": [
-        "193.47.62.50"
-      ],
-      "providers": [
-        "FAWA"
-      ],
-      "ingest_sources": [
-        "doms9"
-      ],
-      "policy_met": false,
-      "deficits": [
-        "needs 1 more confirmed primary feed(s)",
-        "needs 1 more confirmed dedicated backup feed(s)",
-        "needs 1 more independent origin family/families"
-      ],
-      "feeds": [
-        {
-          "fingerprint": "6ac3b0bd125f",
-          "role": "primary",
-          "status": "reachable",
-          "provider": "FAWA",
-          "origin_family": "193.47.62.50",
-          "ingest_sources": [
-            "doms9"
-          ]
-        }
-      ]
-    },
-    {
       "sport": "Boxing",
       "league": "Boxing",
       "home": "Boxing : Miller",
@@ -347,11 +306,11 @@
     },
     {
       "sport": "College Football",
-      "league": "NCAA Women",
-      "home": "Florida Gators",
-      "away": "Charleston Southern Buccaneers",
-      "title": "Florida Gators vs. Charleston Southern Buccaneers",
-      "key": "collegefootball|charlestonsouthernbuccaneers|floridagators",
+      "league": "NCAA Men",
+      "home": "Colonials",
+      "away": "Vermont",
+      "title": "Colonials vs. Vermont",
+      "key": "collegefootball|colonials|vermont",
       "feed_count": 1,
       "confirmed_feed_count": 1,
       "confirmed_primary_count": 1,
@@ -375,48 +334,7 @@
       ],
       "feeds": [
         {
-          "fingerprint": "80c57cb5b03b",
-          "role": "primary",
-          "status": "reachable",
-          "provider": "ISTRMEAST",
-          "origin_family": "hereisman.net",
-          "ingest_sources": [
-            "doms9"
-          ]
-        }
-      ]
-    },
-    {
-      "sport": "College Football",
-      "league": "NCAA Women",
-      "home": "LSU Tigers",
-      "away": "Connecticut Huskies",
-      "title": "LSU Tigers vs. Connecticut Huskies",
-      "key": "collegefootball|connecticuthuskies|lsutigers",
-      "feed_count": 1,
-      "confirmed_feed_count": 1,
-      "confirmed_primary_count": 1,
-      "confirmed_backup_count": 0,
-      "primary_ready": false,
-      "backup_ready": false,
-      "origin_families": [
-        "hereisman.net"
-      ],
-      "providers": [
-        "ISTRMEAST"
-      ],
-      "ingest_sources": [
-        "doms9"
-      ],
-      "policy_met": false,
-      "deficits": [
-        "needs 1 more confirmed primary feed(s)",
-        "needs 1 more confirmed dedicated backup feed(s)",
-        "needs 1 more independent origin family/families"
-      ],
-      "feeds": [
-        {
-          "fingerprint": "762eca4796f5",
+          "fingerprint": "c7dfe3f076ff",
           "role": "primary",
           "status": "reachable",
           "provider": "ISTRMEAST",
@@ -430,10 +348,10 @@
     {
       "sport": "College Football",
       "league": "NCAA Men",
-      "home": "Oklahoma State",
-      "away": "NW Wildcats",
-      "title": "Oklahoma State vs. NW Wildcats",
-      "key": "collegefootball|nwwildcats|oklahomastate",
+      "home": "Duquesne",
+      "away": "Niagara",
+      "title": "Duquesne vs. Niagara",
+      "key": "collegefootball|duquesne|niagara",
       "feed_count": 1,
       "confirmed_feed_count": 1,
       "confirmed_primary_count": 1,
@@ -457,7 +375,7 @@
       ],
       "feeds": [
         {
-          "fingerprint": "139e33b2d360",
+          "fingerprint": "9a8c86f28977",
           "role": "primary",
           "status": "reachable",
           "provider": "ISTRMEAST",
@@ -471,10 +389,10 @@
     {
       "sport": "College Football",
       "league": "NCAA Men",
-      "home": "Rutgers",
-      "away": "Army",
-      "title": "Rutgers vs. Army",
-      "key": "collegefootball|army|rutgers",
+      "home": "Georgia Bulldogs",
+      "away": "Gardner-Webb",
+      "title": "Georgia Bulldogs vs. Gardner-Webb",
+      "key": "collegefootball|gardnerwebb|georgiabulldogs",
       "feed_count": 1,
       "confirmed_feed_count": 1,
       "confirmed_primary_count": 1,
@@ -498,11 +416,184 @@
       ],
       "feeds": [
         {
-          "fingerprint": "4a88bc77a978",
+          "fingerprint": "65ff9ac95d59",
           "role": "primary",
           "status": "reachable",
           "provider": "ISTRMEAST",
           "origin_family": "hereisman.net",
+          "ingest_sources": [
+            "doms9"
+          ]
+        }
+      ]
+    },
+    {
+      "sport": "College Football",
+      "league": "NCAA Women",
+      "home": "Miami Florida Hurricanes",
+      "away": "Morgan State Bears",
+      "title": "Miami Florida Hurricanes vs. Morgan State Bears",
+      "key": "collegefootball|miamifloridahurricanes|morganstatebears",
+      "feed_count": 1,
+      "confirmed_feed_count": 1,
+      "confirmed_primary_count": 1,
+      "confirmed_backup_count": 0,
+      "primary_ready": false,
+      "backup_ready": false,
+      "origin_families": [
+        "hereisman.net"
+      ],
+      "providers": [
+        "ISTRMEAST"
+      ],
+      "ingest_sources": [
+        "doms9"
+      ],
+      "policy_met": false,
+      "deficits": [
+        "needs 1 more confirmed primary feed(s)",
+        "needs 1 more confirmed dedicated backup feed(s)",
+        "needs 1 more independent origin family/families"
+      ],
+      "feeds": [
+        {
+          "fingerprint": "fc4d3ef9d975",
+          "role": "primary",
+          "status": "reachable",
+          "provider": "ISTRMEAST",
+          "origin_family": "hereisman.net",
+          "ingest_sources": [
+            "doms9"
+          ]
+        }
+      ]
+    },
+    {
+      "sport": "College Football",
+      "league": "NCAA Men",
+      "home": "Minnesota",
+      "away": "Alcorn St.",
+      "title": "Minnesota vs. Alcorn St.",
+      "key": "collegefootball|alcornst|minnesota",
+      "feed_count": 1,
+      "confirmed_feed_count": 1,
+      "confirmed_primary_count": 1,
+      "confirmed_backup_count": 0,
+      "primary_ready": false,
+      "backup_ready": false,
+      "origin_families": [
+        "hereisman.net"
+      ],
+      "providers": [
+        "ISTRMEAST"
+      ],
+      "ingest_sources": [
+        "doms9"
+      ],
+      "policy_met": false,
+      "deficits": [
+        "needs 1 more confirmed primary feed(s)",
+        "needs 1 more confirmed dedicated backup feed(s)",
+        "needs 1 more independent origin family/families"
+      ],
+      "feeds": [
+        {
+          "fingerprint": "911d9faeb581",
+          "role": "primary",
+          "status": "reachable",
+          "provider": "ISTRMEAST",
+          "origin_family": "hereisman.net",
+          "ingest_sources": [
+            "doms9"
+          ]
+        }
+      ]
+    },
+    {
+      "sport": "France Rugby Top14",
+      "league": "France Rugby Top14",
+      "home": "Bordeaux Begles",
+      "away": "Section Paloise",
+      "title": "Bordeaux Begles vs. Section Paloise",
+      "key": "francerugbytop14|bordeauxbegles|sectionpaloise",
+      "feed_count": 1,
+      "confirmed_feed_count": 1,
+      "confirmed_primary_count": 1,
+      "confirmed_backup_count": 0,
+      "primary_ready": false,
+      "backup_ready": false,
+      "origin_families": [
+        "193.47.62.48"
+      ],
+      "providers": [
+        "FAWA"
+      ],
+      "ingest_sources": [
+        "doms9"
+      ],
+      "policy_met": false,
+      "deficits": [
+        "needs 1 more confirmed primary feed(s)",
+        "needs 1 more confirmed dedicated backup feed(s)",
+        "needs 1 more independent origin family/families"
+      ],
+      "feeds": [
+        {
+          "fingerprint": "f5047d409876",
+          "role": "primary",
+          "status": "reachable",
+          "provider": "FAWA",
+          "origin_family": "193.47.62.48",
+          "ingest_sources": [
+            "doms9"
+          ]
+        }
+      ]
+    },
+    {
+      "sport": "NBA Basketball",
+      "league": "NBA Basketball",
+      "home": "Brooklyn Nets",
+      "away": "Washington Wizards",
+      "title": "Brooklyn Nets vs. Washington Wizards",
+      "key": "nbabasketball|brooklynnets|washingtonwizards",
+      "feed_count": 2,
+      "confirmed_feed_count": 2,
+      "confirmed_primary_count": 2,
+      "confirmed_backup_count": 0,
+      "primary_ready": true,
+      "backup_ready": false,
+      "origin_families": [
+        "193.47.62.48",
+        "kinescopecdn.net"
+      ],
+      "providers": [
+        "FAWA"
+      ],
+      "ingest_sources": [
+        "doms9"
+      ],
+      "policy_met": false,
+      "deficits": [
+        "needs 1 more confirmed dedicated backup feed(s)"
+      ],
+      "feeds": [
+        {
+          "fingerprint": "66c2cce55041",
+          "role": "primary",
+          "status": "reachable",
+          "provider": "FAWA",
+          "origin_family": "193.47.62.48",
+          "ingest_sources": [
+            "doms9"
+          ]
+        },
+        {
+          "fingerprint": "3830a5e13e28",
+          "role": "primary",
+          "status": "reachable",
+          "provider": "FAWA",
+          "origin_family": "kinescopecdn.net",
           "ingest_sources": [
             "doms9"
           ]
@@ -562,52 +653,11 @@
     },
     {
       "sport": "Soccer",
-      "league": "Cyprus League",
-      "home": "AEL Limassol",
-      "away": "APOEL",
-      "title": "AEL Limassol vs. APOEL",
-      "key": "soccer|aellimassol|apoel",
-      "feed_count": 1,
-      "confirmed_feed_count": 1,
-      "confirmed_primary_count": 1,
-      "confirmed_backup_count": 0,
-      "primary_ready": false,
-      "backup_ready": false,
-      "origin_families": [
-        "193.47.62.50"
-      ],
-      "providers": [
-        "FAWA"
-      ],
-      "ingest_sources": [
-        "doms9"
-      ],
-      "policy_met": false,
-      "deficits": [
-        "needs 1 more confirmed primary feed(s)",
-        "needs 1 more confirmed dedicated backup feed(s)",
-        "needs 1 more independent origin family/families"
-      ],
-      "feeds": [
-        {
-          "fingerprint": "edd572d17bdd",
-          "role": "primary",
-          "status": "reachable",
-          "provider": "FAWA",
-          "origin_family": "193.47.62.50",
-          "ingest_sources": [
-            "doms9"
-          ]
-        }
-      ]
-    },
-    {
-      "sport": "Soccer",
-      "league": "Spanish La Liga",
-      "home": "Alaves",
-      "away": "Elche",
-      "title": "Alaves vs. Elche",
-      "key": "soccer|alaves|elche",
+      "league": "Italy Serie A",
+      "home": "Atalanta",
+      "away": "Napoli",
+      "title": "Atalanta vs. Napoli",
+      "key": "soccer|atalanta|napoli",
       "feed_count": 2,
       "confirmed_feed_count": 2,
       "confirmed_primary_count": 2,
@@ -615,8 +665,8 @@
       "primary_ready": true,
       "backup_ready": false,
       "origin_families": [
-        "193.47.62.50",
-        "njyg56.com"
+        "193.47.62.48",
+        "hunbiad.cn"
       ],
       "providers": [
         "FAWA"
@@ -630,21 +680,21 @@
       ],
       "feeds": [
         {
-          "fingerprint": "c7794d29127d",
+          "fingerprint": "6f97c44d648e",
           "role": "primary",
           "status": "reachable",
           "provider": "FAWA",
-          "origin_family": "193.47.62.50",
+          "origin_family": "hunbiad.cn",
           "ingest_sources": [
             "doms9"
           ]
         },
         {
-          "fingerprint": "cb33b58146e4",
+          "fingerprint": "5d005c22bf4c",
           "role": "primary",
           "status": "reachable",
           "provider": "FAWA",
-          "origin_family": "njyg56.com",
+          "origin_family": "193.47.62.48",
           "ingest_sources": [
             "doms9"
           ]
@@ -653,93 +703,11 @@
     },
     {
       "sport": "Soccer",
-      "league": "Spanish Segunda Liga",
-      "home": "Andorra",
-      "away": "Cadiz CF",
-      "title": "Andorra vs. Cadiz CF",
-      "key": "soccer|andorra|cadizcf",
-      "feed_count": 1,
-      "confirmed_feed_count": 1,
-      "confirmed_primary_count": 1,
-      "confirmed_backup_count": 0,
-      "primary_ready": false,
-      "backup_ready": false,
-      "origin_families": [
-        "193.47.62.50"
-      ],
-      "providers": [
-        "FAWA"
-      ],
-      "ingest_sources": [
-        "doms9"
-      ],
-      "policy_met": false,
-      "deficits": [
-        "needs 1 more confirmed primary feed(s)",
-        "needs 1 more confirmed dedicated backup feed(s)",
-        "needs 1 more independent origin family/families"
-      ],
-      "feeds": [
-        {
-          "fingerprint": "33b80dbf64a1",
-          "role": "primary",
-          "status": "reachable",
-          "provider": "FAWA",
-          "origin_family": "193.47.62.50",
-          "ingest_sources": [
-            "doms9"
-          ]
-        }
-      ]
-    },
-    {
-      "sport": "Soccer",
-      "league": "Greece Super League",
-      "home": "Aris",
-      "away": "AEK Athens",
-      "title": "Aris vs. AEK Athens",
-      "key": "soccer|aekathens|aris",
-      "feed_count": 1,
-      "confirmed_feed_count": 1,
-      "confirmed_primary_count": 1,
-      "confirmed_backup_count": 0,
-      "primary_ready": false,
-      "backup_ready": false,
-      "origin_families": [
-        "193.47.62.50"
-      ],
-      "providers": [
-        "FAWA"
-      ],
-      "ingest_sources": [
-        "doms9"
-      ],
-      "policy_met": false,
-      "deficits": [
-        "needs 1 more confirmed primary feed(s)",
-        "needs 1 more confirmed dedicated backup feed(s)",
-        "needs 1 more independent origin family/families"
-      ],
-      "feeds": [
-        {
-          "fingerprint": "f12317266a64",
-          "role": "primary",
-          "status": "reachable",
-          "provider": "FAWA",
-          "origin_family": "193.47.62.50",
-          "ingest_sources": [
-            "doms9"
-          ]
-        }
-      ]
-    },
-    {
-      "sport": "Soccer",
-      "league": "LaLiga",
-      "home": "Deportivo Alavés",
-      "away": "Elche",
-      "title": "Deportivo Alavés vs. Elche",
-      "key": "soccer|deportivoalavs|elche",
+      "league": "Serie A",
+      "home": "Atalanta",
+      "away": "SSC Napoli",
+      "title": "Atalanta vs. SSC Napoli",
+      "key": "soccer|atalanta|sscnapoli",
       "feed_count": 1,
       "confirmed_feed_count": 1,
       "confirmed_primary_count": 1,
@@ -763,7 +731,7 @@
       ],
       "feeds": [
         {
-          "fingerprint": "f51f3672ae80",
+          "fingerprint": "c405c37ba2c4",
           "role": "primary",
           "status": "reachable",
           "provider": "ISTRMEAST",
@@ -776,11 +744,11 @@
     },
     {
       "sport": "Soccer",
-      "league": "Romania Superliga",
-      "home": "Dinamo Bucuresti",
-      "away": "FC Rapid Bucuresti",
-      "title": "Dinamo Bucuresti vs. FC Rapid Bucuresti",
-      "key": "soccer|dinamobucuresti|fcrapidbucuresti",
+      "league": "Spanish Segunda Liga",
+      "home": "Castellon",
+      "away": "Granada CF",
+      "title": "Castellon vs. Granada CF",
+      "key": "soccer|castellon|granadacf",
       "feed_count": 1,
       "confirmed_feed_count": 1,
       "confirmed_primary_count": 1,
@@ -788,7 +756,7 @@
       "primary_ready": false,
       "backup_ready": false,
       "origin_families": [
-        "193.47.62.50"
+        "193.47.62.48"
       ],
       "providers": [
         "FAWA"
@@ -804,11 +772,11 @@
       ],
       "feeds": [
         {
-          "fingerprint": "57a9f302b703",
+          "fingerprint": "c69fef0b453d",
           "role": "primary",
           "status": "reachable",
           "provider": "FAWA",
-          "origin_family": "193.47.62.50",
+          "origin_family": "193.47.62.48",
           "ingest_sources": [
             "doms9"
           ]
@@ -817,11 +785,11 @@
     },
     {
       "sport": "Soccer",
-      "league": "La Liga",
-      "home": "Elche",
-      "away": "Alavés",
-      "title": "Elche vs. Alavés",
-      "key": "soccer|alavs|elche",
+      "league": "Spanish La Liga",
+      "home": "Deportivo la Coruna",
+      "away": "Real Madrid",
+      "title": "Deportivo la Coruna vs. Real Madrid",
+      "key": "soccer|deportivolacoruna|realmadrid",
       "feed_count": 1,
       "confirmed_feed_count": 1,
       "confirmed_primary_count": 1,
@@ -829,48 +797,7 @@
       "primary_ready": false,
       "backup_ready": false,
       "origin_families": [
-        "candyshop.st"
-      ],
-      "providers": [
-        "STRMGATE"
-      ],
-      "ingest_sources": [
-        "doms9"
-      ],
-      "policy_met": false,
-      "deficits": [
-        "needs 1 more confirmed primary feed(s)",
-        "needs 1 more confirmed dedicated backup feed(s)",
-        "needs 1 more independent origin family/families"
-      ],
-      "feeds": [
-        {
-          "fingerprint": "057d41c650e5",
-          "role": "primary",
-          "status": "reachable",
-          "provider": "STRMGATE",
-          "origin_family": "candyshop.st",
-          "ingest_sources": [
-            "doms9"
-          ]
-        }
-      ]
-    },
-    {
-      "sport": "Soccer",
-      "league": "Portugal Primeira Liga",
-      "home": "Estrela",
-      "away": "Maritimo",
-      "title": "Estrela vs. Maritimo",
-      "key": "soccer|estrela|maritimo",
-      "feed_count": 1,
-      "confirmed_feed_count": 1,
-      "confirmed_primary_count": 1,
-      "confirmed_backup_count": 0,
-      "primary_ready": false,
-      "backup_ready": false,
-      "origin_families": [
-        "193.47.62.50"
+        "hunbiad.cn"
       ],
       "providers": [
         "FAWA"
@@ -886,11 +813,11 @@
       ],
       "feeds": [
         {
-          "fingerprint": "f221a8db9fd7",
+          "fingerprint": "d4ac896a9e1c",
           "role": "primary",
           "status": "reachable",
           "provider": "FAWA",
-          "origin_family": "193.47.62.50",
+          "origin_family": "hunbiad.cn",
           "ingest_sources": [
             "doms9"
           ]
@@ -940,112 +867,11 @@
     },
     {
       "sport": "Soccer",
-      "league": "Italy Serie A",
-      "home": "Genoa",
-      "away": "Udinese",
-      "title": "Genoa vs. Udinese",
-      "key": "soccer|genoa|udinese",
-      "feed_count": 2,
-      "confirmed_feed_count": 2,
-      "confirmed_primary_count": 2,
-      "confirmed_backup_count": 0,
-      "primary_ready": true,
-      "backup_ready": false,
-      "origin_families": [
-        "193.47.62.50",
-        "hereisman.net"
-      ],
-      "providers": [
-        "FAWA",
-        "ISTRMEAST"
-      ],
-      "ingest_sources": [
-        "doms9"
-      ],
-      "policy_met": false,
-      "deficits": [
-        "needs 1 more confirmed dedicated backup feed(s)"
-      ],
-      "feeds": [
-        {
-          "fingerprint": "c79b531b33d9",
-          "role": "primary",
-          "status": "reachable",
-          "provider": "FAWA",
-          "origin_family": "193.47.62.50",
-          "ingest_sources": [
-            "doms9"
-          ]
-        },
-        {
-          "fingerprint": "38815fa5c9f5",
-          "role": "primary",
-          "status": "reachable",
-          "provider": "ISTRMEAST",
-          "origin_family": "hereisman.net",
-          "ingest_sources": [
-            "doms9"
-          ]
-        }
-      ]
-    },
-    {
-      "sport": "Soccer",
-      "league": "Spanish La Liga",
-      "home": "Getafe",
-      "away": "Levante",
-      "title": "Getafe vs. Levante",
-      "key": "soccer|getafe|levante",
-      "feed_count": 2,
-      "confirmed_feed_count": 2,
-      "confirmed_primary_count": 2,
-      "confirmed_backup_count": 0,
-      "primary_ready": true,
-      "backup_ready": false,
-      "origin_families": [
-        "193.47.62.50",
-        "njyg56.com"
-      ],
-      "providers": [
-        "FAWA"
-      ],
-      "ingest_sources": [
-        "doms9"
-      ],
-      "policy_met": false,
-      "deficits": [
-        "needs 1 more confirmed dedicated backup feed(s)"
-      ],
-      "feeds": [
-        {
-          "fingerprint": "f793550215b9",
-          "role": "primary",
-          "status": "reachable",
-          "provider": "FAWA",
-          "origin_family": "193.47.62.50",
-          "ingest_sources": [
-            "doms9"
-          ]
-        },
-        {
-          "fingerprint": "51f5f920859a",
-          "role": "primary",
-          "status": "reachable",
-          "provider": "FAWA",
-          "origin_family": "njyg56.com",
-          "ingest_sources": [
-            "doms9"
-          ]
-        }
-      ]
-    },
-    {
-      "sport": "Soccer",
-      "league": "LaLiga",
-      "home": "Getafe",
-      "away": "Levante UD",
-      "title": "Getafe vs. Levante UD",
-      "key": "soccer|getafe|levanteud",
+      "league": "Coupe de France",
+      "home": "Lens",
+      "away": "Reipertswiller",
+      "title": "Lens vs. Reipertswiller",
+      "key": "soccer|lens|reipertswiller",
       "feed_count": 1,
       "confirmed_feed_count": 1,
       "confirmed_primary_count": 1,
@@ -1053,48 +879,7 @@
       "primary_ready": false,
       "backup_ready": false,
       "origin_families": [
-        "hereisman.net"
-      ],
-      "providers": [
-        "ISTRMEAST"
-      ],
-      "ingest_sources": [
-        "doms9"
-      ],
-      "policy_met": false,
-      "deficits": [
-        "needs 1 more confirmed primary feed(s)",
-        "needs 1 more confirmed dedicated backup feed(s)",
-        "needs 1 more independent origin family/families"
-      ],
-      "feeds": [
-        {
-          "fingerprint": "cd7718c312f6",
-          "role": "primary",
-          "status": "reachable",
-          "provider": "ISTRMEAST",
-          "origin_family": "hereisman.net",
-          "ingest_sources": [
-            "doms9"
-          ]
-        }
-      ]
-    },
-    {
-      "sport": "Soccer",
-      "league": "Spanish Segunda Liga",
-      "home": "Gijon",
-      "away": "Leganes",
-      "title": "Gijon vs. Leganes",
-      "key": "soccer|gijon|leganes",
-      "feed_count": 1,
-      "confirmed_feed_count": 1,
-      "confirmed_primary_count": 1,
-      "confirmed_backup_count": 0,
-      "primary_ready": false,
-      "backup_ready": false,
-      "origin_families": [
-        "193.47.62.50"
+        "193.47.62.48"
       ],
       "providers": [
         "FAWA"
@@ -1110,52 +895,11 @@
       ],
       "feeds": [
         {
-          "fingerprint": "1a7e6fcf116d",
+          "fingerprint": "4fbd85b2b082",
           "role": "primary",
           "status": "reachable",
           "provider": "FAWA",
-          "origin_family": "193.47.62.50",
-          "ingest_sources": [
-            "doms9"
-          ]
-        }
-      ]
-    },
-    {
-      "sport": "Soccer",
-      "league": "Israel Ligat ha'Al",
-      "home": "H Beer Sheva",
-      "away": "Hap Ramat Gan",
-      "title": "H Beer Sheva vs. Hap Ramat Gan",
-      "key": "soccer|hapramatgan|hbeersheva",
-      "feed_count": 1,
-      "confirmed_feed_count": 1,
-      "confirmed_primary_count": 1,
-      "confirmed_backup_count": 0,
-      "primary_ready": false,
-      "backup_ready": false,
-      "origin_families": [
-        "193.47.62.50"
-      ],
-      "providers": [
-        "FAWA"
-      ],
-      "ingest_sources": [
-        "doms9"
-      ],
-      "policy_met": false,
-      "deficits": [
-        "needs 1 more confirmed primary feed(s)",
-        "needs 1 more confirmed dedicated backup feed(s)",
-        "needs 1 more independent origin family/families"
-      ],
-      "feeds": [
-        {
-          "fingerprint": "dc4933c75094",
-          "role": "primary",
-          "status": "reachable",
-          "provider": "FAWA",
-          "origin_family": "193.47.62.50",
+          "origin_family": "193.47.62.48",
           "ingest_sources": [
             "doms9"
           ]
@@ -1205,11 +949,93 @@
     },
     {
       "sport": "Soccer",
-      "league": "German Women Bundesliga",
-      "home": "Mainz W",
-      "away": "Bayer Leverkusen W",
-      "title": "Mainz W vs. Bayer Leverkusen W",
-      "key": "soccer|bayerleverkusenw|mainzw",
+      "league": "Dutch Eredivisie",
+      "home": "PSV",
+      "away": "PEC Zwolle",
+      "title": "PSV vs. PEC Zwolle",
+      "key": "soccer|peczwolle|psv",
+      "feed_count": 1,
+      "confirmed_feed_count": 1,
+      "confirmed_primary_count": 1,
+      "confirmed_backup_count": 0,
+      "primary_ready": false,
+      "backup_ready": false,
+      "origin_families": [
+        "193.47.62.48"
+      ],
+      "providers": [
+        "FAWA"
+      ],
+      "ingest_sources": [
+        "doms9"
+      ],
+      "policy_met": false,
+      "deficits": [
+        "needs 1 more confirmed primary feed(s)",
+        "needs 1 more confirmed dedicated backup feed(s)",
+        "needs 1 more independent origin family/families"
+      ],
+      "feeds": [
+        {
+          "fingerprint": "24fe384d3316",
+          "role": "primary",
+          "status": "reachable",
+          "provider": "FAWA",
+          "origin_family": "193.47.62.48",
+          "ingest_sources": [
+            "doms9"
+          ]
+        }
+      ]
+    },
+    {
+      "sport": "Soccer",
+      "league": "La Liga",
+      "home": "Real Madrid",
+      "away": "Deportivo",
+      "title": "Real Madrid vs. Deportivo",
+      "key": "soccer|deportivo|realmadrid",
+      "feed_count": 1,
+      "confirmed_feed_count": 1,
+      "confirmed_primary_count": 1,
+      "confirmed_backup_count": 0,
+      "primary_ready": false,
+      "backup_ready": false,
+      "origin_families": [
+        "candyshop.st"
+      ],
+      "providers": [
+        "STRMGATE"
+      ],
+      "ingest_sources": [
+        "doms9"
+      ],
+      "policy_met": false,
+      "deficits": [
+        "needs 1 more confirmed primary feed(s)",
+        "needs 1 more confirmed dedicated backup feed(s)",
+        "needs 1 more independent origin family/families"
+      ],
+      "feeds": [
+        {
+          "fingerprint": "89b3cb4f4fff",
+          "role": "primary",
+          "status": "reachable",
+          "provider": "STRMGATE",
+          "origin_family": "candyshop.st",
+          "ingest_sources": [
+            "doms9"
+          ]
+        }
+      ]
+    },
+    {
+      "sport": "Soccer",
+      "league": "German Bundesliga",
+      "home": "Schalke",
+      "away": "Monchengladbach",
+      "title": "Schalke vs. Monchengladbach",
+      "key": "soccer|monchengladbach|schalke",
       "feed_count": 1,
       "confirmed_feed_count": 1,
       "confirmed_primary_count": 1,
@@ -1233,96 +1059,6 @@
       ],
       "feeds": [
         {
-          "fingerprint": "89e63dba10ce",
-          "role": "primary",
-          "status": "reachable",
-          "provider": "FAWA",
-          "origin_family": "193.47.62.50",
-          "ingest_sources": [
-            "doms9"
-          ]
-        }
-      ]
-    },
-    {
-      "sport": "Soccer",
-      "league": "Belgium Pro League",
-      "home": "Royale Union SG",
-      "away": "Club Brugge",
-      "title": "Royale Union SG vs. Club Brugge",
-      "key": "soccer|clubbrugge|unionstgilloise",
-      "feed_count": 2,
-      "confirmed_feed_count": 2,
-      "confirmed_primary_count": 2,
-      "confirmed_backup_count": 0,
-      "primary_ready": true,
-      "backup_ready": false,
-      "origin_families": [
-        "193.47.62.50",
-        "njyg56.com"
-      ],
-      "providers": [
-        "FAWA"
-      ],
-      "ingest_sources": [
-        "doms9"
-      ],
-      "policy_met": false,
-      "deficits": [
-        "needs 1 more confirmed dedicated backup feed(s)"
-      ],
-      "feeds": [
-        {
-          "fingerprint": "5009cd880780",
-          "role": "primary",
-          "status": "reachable",
-          "provider": "FAWA",
-          "origin_family": "193.47.62.50",
-          "ingest_sources": [
-            "doms9"
-          ]
-        },
-        {
-          "fingerprint": "292526a7c1f7",
-          "role": "primary",
-          "status": "reachable",
-          "provider": "FAWA",
-          "origin_family": "njyg56.com",
-          "ingest_sources": [
-            "doms9"
-          ]
-        }
-      ]
-    },
-    {
-      "sport": "Soccer",
-      "league": "German Bundesliga",
-      "home": "Schalke",
-      "away": "Monchengladbach",
-      "title": "Schalke vs. Monchengladbach",
-      "key": "soccer|monchengladbach|schalke",
-      "feed_count": 2,
-      "confirmed_feed_count": 2,
-      "confirmed_primary_count": 2,
-      "confirmed_backup_count": 0,
-      "primary_ready": true,
-      "backup_ready": false,
-      "origin_families": [
-        "193.47.62.50",
-        "hunbiad.cn"
-      ],
-      "providers": [
-        "FAWA"
-      ],
-      "ingest_sources": [
-        "doms9"
-      ],
-      "policy_met": false,
-      "deficits": [
-        "needs 1 more confirmed dedicated backup feed(s)"
-      ],
-      "feeds": [
-        {
           "fingerprint": "064bcee49305",
           "role": "primary",
           "status": "reachable",
@@ -1331,13 +1067,44 @@
           "ingest_sources": [
             "doms9"
           ]
-        },
+        }
+      ]
+    },
+    {
+      "sport": "Soccer",
+      "league": "CAF Confederation Cup",
+      "home": "USM Alger",
+      "away": "CS Sfaxien",
+      "title": "USM Alger vs. CS Sfaxien",
+      "key": "soccer|cssfaxien|usmalger",
+      "feed_count": 1,
+      "confirmed_feed_count": 1,
+      "confirmed_primary_count": 1,
+      "confirmed_backup_count": 0,
+      "primary_ready": false,
+      "backup_ready": false,
+      "origin_families": [
+        "193.47.62.48"
+      ],
+      "providers": [
+        "FAWA"
+      ],
+      "ingest_sources": [
+        "doms9"
+      ],
+      "policy_met": false,
+      "deficits": [
+        "needs 1 more confirmed primary feed(s)",
+        "needs 1 more confirmed dedicated backup feed(s)",
+        "needs 1 more independent origin family/families"
+      ],
+      "feeds": [
         {
-          "fingerprint": "3b3b68d65468",
+          "fingerprint": "3cbd3cdfe163",
           "role": "primary",
           "status": "reachable",
           "provider": "FAWA",
-          "origin_family": "hunbiad.cn",
+          "origin_family": "193.47.62.48",
           "ingest_sources": [
             "doms9"
           ]
@@ -1351,15 +1118,14 @@
       "away": "Gent",
       "title": "Westerlo vs. Gent",
       "key": "soccer|gent|westerlo",
-      "feed_count": 2,
-      "confirmed_feed_count": 2,
-      "confirmed_primary_count": 2,
+      "feed_count": 1,
+      "confirmed_feed_count": 1,
+      "confirmed_primary_count": 1,
       "confirmed_backup_count": 0,
-      "primary_ready": true,
+      "primary_ready": false,
       "backup_ready": false,
       "origin_families": [
-        "193.47.62.50",
-        "njyg56.com"
+        "193.47.62.50"
       ],
       "providers": [
         "FAWA"
@@ -1369,19 +1135,11 @@
       ],
       "policy_met": false,
       "deficits": [
-        "needs 1 more confirmed dedicated backup feed(s)"
+        "needs 1 more confirmed primary feed(s)",
+        "needs 1 more confirmed dedicated backup feed(s)",
+        "needs 1 more independent origin family/families"
       ],
       "feeds": [
-        {
-          "fingerprint": "914935b3c3d4",
-          "role": "primary",
-          "status": "reachable",
-          "provider": "FAWA",
-          "origin_family": "njyg56.com",
-          "ingest_sources": [
-            "doms9"
-          ]
-        },
         {
           "fingerprint": "b58349c588b0",
           "role": "primary",

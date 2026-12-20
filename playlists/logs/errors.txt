@@ -1,47 +1,46 @@
 ========================================================================================
 PREMIUMTV1 ERRORS & DIAGNOSTICS LOG (.TXT)
 ========================================================================================
-Run ID:      20261220T184834Z-3077
-Timestamp:   2026-12-20 01:58 PM EST (2026-12-20 18:58 UTC)
-Label:       9:41 AM recheck (recheck)
+Run ID:      20261220T201204Z-3395
+Timestamp:   2026-12-20 03:22 PM EST (2026-12-20 20:22 UTC)
+Label:       6:23 AM recheck (catch-up +8h 48m) (recheck)
 Outcome:     WARNING
-Dead Links:  2839  |  Unverified Links: 7145
+Dead Links:  3009  |  Unverified Links: 6686
 
 ----------------------------------------------------------------------------------------
 1. RUN & SOURCE ISSUES
 ----------------------------------------------------------------------------------------
-  * Reference check 'Easy-Web-TV-M3u8' failed: GET https://api.github.com/repos/zhangboheng/Easy-Web-TV-M3u8 failed: HTTP Error 403: rate limit exceeded
-  * Live-event gate refused 7 fixture(s) with no working feed.
-  * 7145 links could not be confirmed after retries (see unverified details).
-  * 2839 links returned a confirmed failure (see dead details).
-  * This run started +4h 08m after its scheduled time (2026-12-20T14:41:00Z); GitHub's scheduler delayed it. The schedule guard (.github/workflows/schedule-guard.yml) now catches up on delayed or dropped slots.
+  * Live-event gate refused 9 fixture(s) with no working feed.
+  * 6686 links could not be confirmed after retries (see unverified details).
+  * 3009 links returned a confirmed failure (see dead details).
+  * This run started +8h 49m after its scheduled time (2026-12-20T11:23:00Z); GitHub's scheduler delayed it. The schedule guard (.github/workflows/schedule-guard.yml) now catches up on delayed or dropped slots.
 
 ----------------------------------------------------------------------------------------
 2. ERROR REASON BREAKDOWN
 ----------------------------------------------------------------------------------------
 Reason                                     Dead   Unverified      Total
 --------------------------------------------------------------------------
-HTTP 403                                      0         2200       2200
-HTTP 429                                      0         1807       1807
-TimeoutError                                  0         1670       1670
-HTTP 404                                   1649            0       1649
-gaierror                                      0          414        414
-html page, not a stream                     358            0        358
-ConnectionRefusedError                        0          331        331
-HTTP 401                                      0          269        269
+HTTP 403                                      0         2201       2201
+HTTP 404                                   1792            0       1792
+TimeoutError                                  0         1718       1718
+HTTP 429                                      0         1412       1412
+gaierror                                      0          413        413
+html page, not a stream                     341            0        341
+ConnectionRefusedError                        0          326        326
+HTTP 401                                      0          267        267
 quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-17T13:08:45Z)      177            0        177
-HTTP 400                                    128            0        128
-OSError                                       0          123        123
-SSLError                                      0          100        100
-HTTP 503                                      0           74         74
-quarantined: HTTP 404 (failed the deep check 1x, last 2026-12-15T01:43:18Z)       69            0         69
+HTTP 400                                    127            0        127
+SSLError                                      0          101        101
+HTTP 503                                      0           77         77
+quarantined: HTTP 404 (failed the deep check 1x, last 2026-12-15T01:43:18Z)       70            0         70
 quarantined: HTTP 404 (failed the deep check 1x, last 2026-12-17T13:08:45Z)       57            0         57
-RemoteDisconnected                            0           37         37
-HTTP 410                                     35            0         35
+HTTP 410                                     40            0         40
+RemoteDisconnected                            0           39         39
+HTTP 458                                     37            0         37
 quarantined: variant HTTP 404 (failed the deep check 1x, last 2026-12-17T13:08:45Z)       33            0         33
-HTTP 502                                      0           24         24
-HTTP 504                                      0           21         21
-HTTP 500                                      0           20         20
+OSError                                       0           24         24
+HTTP 504                                      0           23         23
+HTTP 500                                      0           21         21
 quarantined: playlist only, HTTP 404 (failed the deep check 1x, last 2026-12-18T12:50:30Z)       19            0         19
 quarantined: playlist only, HTTP 400 (failed the deep check 1x, last 2026-12-17T13:08:45Z)       18            0         18
 HTTP 451                                     17            0         17
@@ -49,23 +48,22 @@ quarantined: playlist only, HTTP 404 (failed the deep check 1x, last 2026-12-17T
 HTTP 444                                     14            0         14
 empty response                               14            0         14
 not probed: unsupported scheme rtmp           0           14         14
-SSLEOFError                                   0           13         13
 HTTP 441                                     12            0         12
+HTTP 502                                      0           12         12
+SSLEOFError                                   0           12         12
 quarantined: connection refused (failed the deep check 1x, last 2026-12-17T13:08:45Z)       12            0         12
 quarantined: variant HTTP 403 (failed the deep check 1x, last 2026-12-15T01:43:18Z)       11            0         11
+live-event gate: offline (html page, not a stream)       10            0         10
 quarantined: HTTP 404 (failed the deep check 2x, last 2026-12-15T01:43:18Z)       10            0         10
-live-event gate: offline (html page, not a stream)        9            0          9
 quarantined: html page, not a stream (failed the deep check 1x, last 2026-12-15T01:43:18Z)        9            0          9
-live-event gate: HTTP 404                     8            0          8
 quarantined: empty HLS playlist (failed the deep check 1x, last 2026-12-15T01:43:18Z)        8            0          8
 quarantined: empty HLS playlist (failed the deep check 1x, last 2026-12-17T13:08:45Z)        8            0          8
 quarantined: empty HLS playlist (failed the deep check 2x, last 2026-12-18T12:50:30Z)        8            0          8
-quarantined: HTTP 404 (failed the deep check 2x, last 2026-12-17T13:08:45Z)        7            0          7
+HTTP 511                                      0            7          7
+live-event gate: retired dead event URL        7            0          7
 quarantined: empty HLS playlist (failed the deep check 1x, last 2026-12-18T12:50:30Z)        7            0          7
 quarantined: variant HTTP 404 (failed the deep check 1x, last 2026-12-15T01:43:18Z)        7            0          7
 quarantined: variant HTTP 404 (failed the deep check 1x, last 2026-12-18T12:50:30Z)        7            0          7
-HTTP 408                                      0            6          6
-HTTP 511                                      0            6          6
 quarantined: HTTP 404 (failed the deep check 2x, last 2026-12-18T12:50:30Z)        6            0          6
 quarantined: connection refused (failed the deep check 1x, last 2026-12-15T01:43:18Z)        6            0          6
 quarantined: playlist only, HTTP 400 (failed the deep check 2x, last 2026-12-18T12:50:30Z)        6            0          6
@@ -73,35 +71,38 @@ quarantined: playlist only, HTTP 403 (failed the deep check 2x, last 2026-12-15T
 quarantined: playlist only, HTTP 404 (failed the deep check 1x, last 2026-12-15T01:43:18Z)        6            0          6
 HTTP 567                                      0            5          5
 invalid URL                                   5            0          5
+quarantined: HTTP 404 (failed the deep check 2x, last 2026-12-17T13:08:45Z)        5            0          5
 quarantined: dns lookup failed (failed the deep check 1x, last 2026-12-17T13:08:45Z)        5            0          5
 quarantined: playlist only, HTTP 403 (failed the deep check 2x, last 2026-12-17T13:08:45Z)        5            0          5
 quarantined: playlist only, HTTP 404 (failed the deep check 2x, last 2026-12-18T12:50:30Z)        5            0          5
+live-event gate: HTTP 404                     4            0          4
+quarantined: HTTP 404 (failed the deep check 1x, last 2026-12-18T12:50:30Z)        4            0          4
 quarantined: connection refused (failed the deep check 2x, last 2026-12-15T01:43:18Z)        4            0          4
 quarantined: empty HLS playlist (failed the deep check 2x, last 2026-12-17T13:08:45Z)        4            0          4
 ConnectionResetError                          0            3          3
+HTTP 408                                      0            3          3
 HTTP 523                                      0            3          3
-quarantined: HTTP 404 (failed the deep check 1x, last 2026-12-18T12:50:30Z)        3            0          3
 quarantined: empty HLS playlist (failed the deep check 2x, last 2026-12-15T01:43:18Z)        3            0          3
 quarantined: html page, not a stream (failed the deep check 1x, last 2026-12-17T13:08:45Z)        3            0          3
-quarantined: html page, not a stream (failed the deep check 2x, last 2026-12-18T12:50:30Z)        3            0          3
 quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-15T01:43:18Z)        3            0          3
 quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-18T12:50:30Z)        3            0          3
 quarantined: playlist only, HTTP 404 (failed the deep check 2x, last 2026-12-15T01:43:18Z)        3            0          3
 HTTP 302                                      2            0          2
 HTTP 421                                      2            0          2
 HTTP 530                                      0            2          2
-live-event gate: retired dead event URL        2            0          2
+live-event gate: offline (empty HLS playlist)        2            0          2
 not probed: unsupported scheme srt            0            2          2
 quarantined: connection refused (failed the deep check 1x, last 2026-12-18T12:50:30Z)        2            0          2
 quarantined: dns lookup failed (failed the deep check 1x, last 2026-12-15T01:43:18Z)        2            0          2
 quarantined: html page, not a stream (failed the deep check 2x, last 2026-12-17T13:08:45Z)        2            0          2
+quarantined: html page, not a stream (failed the deep check 2x, last 2026-12-18T12:50:30Z)        2            0          2
 quarantined: variant HTTP 403 (failed the deep check 1x, last 2026-12-17T13:08:45Z)        2            0          2
 quarantined: variant HTTP 404 (failed the deep check 2x, last 2026-12-15T01:43:18Z)        2            0          2
 quarantined: variant HTTP 404 (failed the deep check 2x, last 2026-12-17T13:08:45Z)        2            0          2
 HTTP 406                                      1            0          1
-HTTP 407                                      1            0          1
 HTTP 424                                      1            0          1
 HTTP 521                                      0            1          1
+live-event gate: HTTP 403                     1            0          1
 quarantined: HTTP 400 (failed the deep check 2x, last 2026-12-17T13:08:45Z)        1            0          1
 quarantined: dash manifest has no representations (failed the deep check 2x, last 2026-12-18T12:50:30Z)        1            0          1
 quarantined: dns lookup failed (failed the deep check 2x, last 2026-12-17T13:08:45Z)        1            0          1
@@ -117,7 +118,7 @@ quarantined: playlist only, segment too small (148 bytes) (failed the deep check
 quarantined: variant HTTP 403 (failed the deep check 2x, last 2026-12-15T01:43:18Z)        1            0          1
 
 ----------------------------------------------------------------------------------------
-3. CONFIRMED DEAD LINKS (2839)
+3. CONFIRMED DEAD LINKS (3009)
 ----------------------------------------------------------------------------------------
   [DEAD] [HTTP 404] [Israel] ספורט 1 HD (Sport 1) (source=israel-tv-plus) -> https://2lacasaba.site/yessport1/index.m3u8?token=%5Bredacted%5D&expires=1797377276
   [DEAD] [HTTP 404] [Israel] ספורט 2 HD (Sport 2) (source=israel-tv-plus) -> https://2lacasaba.site/yessport2/index.m3u8?token=%5Bredacted%5D&expires=1797377288
@@ -140,28 +141,27 @@ quarantined: variant HTTP 403 (failed the deep check 2x, last 2026-12-15T01:43:1
   [DEAD] [HTTP 410] [USA] [American Football] Miami Dolphins at Green Bay Packers 2 (SPRTSBITE) (source=doms9) -> https://sportsbite.org/selfhost/cdn/s-6c251a879b604c19a574.m3u8?cdn=1
   [DEAD] [HTTP 410] [USA] [American Football] New Orleans Saints at Tampa Bay Buccaneers 1 (SPRTSBITE) (source=doms9) -> https://sportsbite.org/selfhost/cdn/s-8f631bed2c8454713cb1.m3u8?cdn=1
   [DEAD] [HTTP 410] [USA] [American Football] New Orleans Saints at Tampa Bay Buccaneers 2 (SPRTSBITE) (source=doms9) -> https://sportsbite.org/selfhost/cdn/s-ad04e0e4a5c3d526157c.m3u8?cdn=1
-  [DEAD] [HTTP 404] [Romania] AntenaSport (source=iptv-org) -> https://stream1.antenaplay.ro/as/AS.ro/chunklist.m3u8
   [DEAD] [HTTP 400] [Czechia] AUTOMOTORSPORT HD (source=aria-plus) -> http://tvh.cyn.cz/stream/channelid/1879523926?profile=pass
   [DEAD] [HTTP 400] [El Salvador] Awapa Sports TV (1080p) [Not 24/7] (source=iptv-org) -> https://mgv-awapa.akamaized.net/hls/live/2104282/MGV_CHANNEL15/master.m3u8
   [DEAD] [HTTP 404] [Mexico] AyM Sports (1080p) (source=iptv-org) -> http://168.196.127.137:6001/play/a06v/index.m3u8
   [DEAD] [HTTP 404] [Mexico] Aym Sports TV (source=plex-live) -> https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-63f0c8c6a9c2ebc9d406dda0/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
   [DEAD] [HTTP 404] [Mexico] Azteca Deportes Network (source=plex-live) -> https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-6a4af78195c72f33f18ad29f/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
+  [DEAD] [HTTP 404] [USA] [Basketball Greece League] Panathinaikos vs Doxa Lefkadas (FAWA) (source=doms9) -> http://193.47.62.50/hls/I666.m3u8
+  [DEAD] [HTTP 410] [USA] [Basketball] Houston Rockets vs. Toronto Raptors 1 (SPRTSBITE) (source=doms9) -> https://sportsbite.org/selfhost/cdn/s-dffd71ceebc2714060eb.m3u8?cdn=1
+  [DEAD] [HTTP 410] [USA] [Basketball] Houston Rockets vs. Toronto Raptors 2 (SPRTSBITE) (source=doms9) -> https://sportsbite.org/selfhost/cdn/s-baa4cf80b2ea4934b128.m3u8?cdn=1
+  [DEAD] [HTTP 410] [USA] [Basketball] Washington Wizards vs. Brooklyn Nets 1 (SPRTSBITE) (source=doms9) -> https://sportsbite.org/selfhost/cdn/s-e56024614394a0e892fc.m3u8?cdn=1
+  [DEAD] [HTTP 410] [USA] [Basketball] Washington Wizards vs. Brooklyn Nets 2 (SPRTSBITE) (source=doms9) -> https://sportsbite.org/selfhost/cdn/s-b7a256d2022b43e266e2.m3u8?cdn=1
   [DEAD] [HTTP 404] [Canada] beIN Sports Canada (source=aria-plus) -> http://theariatv.github.io/channeldead.mp4
   [DEAD] [HTTP 404] [USA] BeIN SPORTS XTRA (720p) (source=openstream) -> https://aegis-cloudfront-1.tubi.video/651ee7d3-e75b-4748-be86-422d43ff24b6/playlist.m3u8
   [DEAD] [HTTP 404] [USA] BeIN SPORTS XTRA En Espanol (720p) (source=openstream) -> https://aegis-cloudfront-1.tubi.video/01f6c149-449b-4248-8bda-2278799205ec/playlist.m3u8
   [DEAD] [HTTP 421] [USA] BEK Sports West (720p) (source=iptv-org) -> https://cdn3.wowza.com/5/ZWQ1K2NYTmpFbGsr/BEK-WOWZA-1/smil:BEKPRIMEW.smil/playlist.m3u8
   [DEAD] [HTTP 400] [Belarus] Belarus-5 HD (1080p) (source=iptv-org) -> http://178.124.179.122:8080/BT5/index.m3u8
-  [DEAD] [HTTP 404] [USA] [Belgium Challenger Pro League] Hasselt vs Sporting Lokeren (FAWA) (source=doms9) -> http://193.47.62.50/hls/THHHAA.m3u8
-  [DEAD] [HTTP 404] [USA] [Belgium Pro League] STVV vs Kortrijk (FAWA) (source=doms9) -> http://193.47.62.50/hls/VYYY.m3u8
+  [DEAD] [HTTP 404] [USA] [Belgium Pro League] Royale Union SG vs Club Brugge 1 (FAWA) (source=doms9) -> http://193.47.62.50/hls/L777AAAAQQQQA.m3u8
+  [DEAD] [HTTP 404] [USA] [Belgium Pro League] Royale Union SG vs Club Brugge 2 (FAWA) (source=doms9) -> https://pullal-ibo.njyg56.com/live/sd-6MwdqQkWFnSZZQwi62.m3u8?auth_key=1798133537-0-0-19dccce1d1f5aed7bd426b984f909203
+  [DEAD] [live-event gate: HTTP 404] [USA] [Belgium Pro League] Westerlo vs Gent 2 (FAWA) (source=doms9) -> https://pullal-ibo.njyg56.com/live/sd-6MwdqQkWGKDHk8WYEa.m3u8?auth_key=1798136281-0-0-c7624d34b80ed4738a3509f0636fcdba
   [DEAD] [HTTP 404] [USA] [Bundesliga] 1. FC Union Berlin vs TSG Hoffenheim (iSTRMEAST) (source=doms9) -> https://chatgpt.hereisman.net/playlist/63041/load-playlist-multi
   [DEAD] [HTTP 404] [USA] [Bundesliga] Borussia Mönchengladbach vs Schalke 04 | English (STRMGATE) (source=doms9) -> https://edge3.candyshop.st/live3/tv401884693/index.m3u8?st=JWwUWblLah52Tsp3ZYoSVA&e=1797800405
-  [DEAD] [HTTP 404] [USA] [Bundesliga] Freiburg vs VfB Stuttgart | Main Feed (FUTBOLX) (source=doms9) -> https://ji.futbolx.ryzn.pro/frei/index.m3u8?token=%5Bredacted%5D&remote=209.6.179.197
-  [DEAD] [HTTP 404] [USA] [Bundesliga] SC Freiburg vs VfB Stuttgart (iSTRMEAST) (source=doms9) -> https://chatgpt.hereisman.net/playlist/63030/load-playlist-multi
-  [DEAD] [HTTP 404] [USA] [Bundesliga] TSG Hoffenheim vs 1. FC Union Berlin | English (STRMGATE) (source=doms9) -> https://edge2.candyshop.st/live3/tv401884694/index.m3u8?st=evwpqI-nSbUphLZBOdQ6iA&e=1797793213
-  [DEAD] [HTTP 404] [USA] [Bundesliga] VfB Stuttgart vs SC Freiburg | English (STRMGATE) (source=doms9) -> https://edge3.candyshop.st/live3/tv401884697/index.m3u8?st=0f7JK4h7MuG1vHaPjNtEDg&e=1797796809
-  [DEAD] [HTTP 404] [USA] [CAF Champions League] Wiliete vs Nouadhibou (FAWA) (source=doms9) -> http://193.47.62.50/hls/K444AAAAAQ.m3u8
-  [DEAD] [HTTP 404] [USA] [CAF Confederation Cup] Al Ahly vs Raja Casablanca (FAWA) (source=doms9) -> http://193.47.62.50/hls/K444AAA.m3u8
-  [DEAD] [HTTP 404] [USA] [CAF Confederation Cup] Real Bamako vs Black Bulls (FAWA) (source=doms9) -> http://193.47.62.50/hls/K444AAAA.m3u8
+  [DEAD] [HTTP 404] [USA] [Bundesliga] TSG Hoffenheim vs 1. FC Union Berlin | English (STRMGATE) (source=doms9) -> https://edge2.candyshop.st/live3/tv401884694/index.m3u8?st=VpuiRrTcNxTp44p-azZimw&e=1797804007
   [DEAD] [HTTP 400] [Slovakia] Canal+ Sport 2 SK (source=iptv-org) -> http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport2/live_fullhd?offsetSeconds=0
   [DEAD] [HTTP 400] [Slovakia] Canal+ Sport 3 SK (source=iptv-org) -> http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport3/live_fullhd?offsetSeconds=0
   [DEAD] [HTTP 400] [Slovakia] Canal+ Sport 4 SK (source=iptv-org) -> http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport4/live_fullhd?offsetSeconds=0
@@ -173,23 +173,23 @@ quarantined: variant HTTP 403 (failed the deep check 2x, last 2026-12-15T01:43:1
   [DEAD] [html page, not a stream] [China] CCTV-16 HD (1080p) (source=iptv-org) -> http://74.91.26.218:82/live/cctv16hd.m3u8
   [DEAD] [quarantined: variant HTTP 404 (failed the deep check 1x, last 2026-12-18T12:50:30Z)] [China] CCTV-5+ (source=BDIX-IPTV) -> http://cdn5.163189.xyz/163189/cctv5p
   [DEAD] [HTTP 424] [Dominican Republic] CDN Deportes (720p) (source=iptv-org) -> https://canalesdominicanos.live/s.php?c=036&f=stream.m3u8
-  [DEAD] [HTTP 404] [USA] [Coupe de France] Riviera vs AS Monaco (FAWA) (source=doms9) -> http://193.47.62.50/hls/K444AAAAAQQQQ.m3u8
-  [DEAD] [HTTP 404] [USA] [Cyprus League] Omonia vs Aris (FAWA) (source=doms9) -> http://193.47.62.50/hls/THHHAAAX.m3u8
+  [DEAD] [HTTP 404] [USA] [Cyprus League] AEL Limassol vs APOEL (FAWA) (source=doms9) -> http://193.47.62.50/hls/L777AAAX.m3u8
   [DEAD] [quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-17T13:08:45Z)] [Austria] DAZN Rise (source=samsung-tv-plus) -> https://jmp2.uk/stvp-ATBD700001VF
   [DEAD] [HTTP 404] [USA] [Dutch Eredivisie] GA Eagles vs Ajax 1 (FAWA) (source=doms9) -> http://193.47.62.50/hls/VYYYAAAAQQQQX.m3u8
   [DEAD] [HTTP 404] [Algeria] El-Heddaf TV (1080p) (source=iptv-org) -> https://live.elheddaftv.com:8081/elheddaftv/index.m3u8
-  [DEAD] [HTTP 404] [USA] [English National League] Carlisle vs Aldershot (FAWA) (source=doms9) -> http://193.47.62.50/hls/K444AAAAA.m3u8
   [DEAD] [HTTP 404] [USA] [English Premier League] Arsenal vs Manchester United 4 (FAWA) (source=doms9) -> https://pullal-ibo.njyg56.com/live/sd-6MwdqQiHJebZNoDixn.m3u8?auth_key=1798129516-0-0-963c9e0ea963f833fb6800ca01864fa9
-  [DEAD] [HTTP 404] [USA] [English Premiership Rugby] Bristol vs Harlequins (FAWA) (source=doms9) -> http://193.47.62.50/hls/THHH.m3u8
-  [DEAD] [HTTP 404] [USA] [English Women Super League] Manchester Utd W vs Tottenham W 2 (FAWA) (source=doms9) -> https://pullal-ibo.njyg56.com/live/sd-6MxiZaLvZet6i27jJe.m3u8?auth_key=1798122145-0-0-f564ad34759311221c60d7c9a4ea91eb
   [DEAD] [quarantined: HTTP 404 (failed the deep check 2x, last 2026-12-18T12:50:30Z)] [Greece] ERT Sports 2 (source=free-tv) -> https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTSports2/default/index.mpd
   [DEAD] [HTTP 404] [France] Eurosport 2 Germany (source=iptv-org) -> http://46.244.99.71:8181/stream/74/index.m3u8
+  [DEAD] [HTTP 404] [Mexico] FIFA+ (source=plex-live) -> https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-66633339ebeb02ee8bd1597c/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
+  [DEAD] [HTTP 404] [Spain] FIFA+ (source=plex-live) -> https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-6662984e346b86608532dbdf/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
+  [DEAD] [HTTP 404] [France] FIFA+ (source=plex-live) -> https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-666340ce76ca410aa18e705b/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
   [DEAD] [HTTP 410] [USA] [Football] 1. FC Union Berlin vs. TSG Hoffenheim 1 (SPRTSBITE) (source=doms9) -> https://sportsbite.org/selfhost/cdn/s-d4457bf7f1b03bdabf4b.m3u8?cdn=1
   [DEAD] [HTTP 410] [USA] [Football] Alavés vs. Elche 1 (SPRTSBITE) (source=doms9) -> https://sportsbite.org/selfhost/cdn/s-a8e629b2943cf4cd1e52.m3u8?cdn=1
   [DEAD] [HTTP 410] [USA] [Football] Alavés vs. Elche 2 (SPRTSBITE) (source=doms9) -> https://sportsbite.org/selfhost/cdn/s-ed3029817eff72e24197.m3u8?cdn=1
   [DEAD] [HTTP 410] [USA] [Football] Arsenal vs. Manchester United 1 (SPRTSBITE) (source=doms9) -> https://sportsbite.org/selfhost/cdn/s-711716363e9526b75154.m3u8?cdn=1
-  [DEAD] [HTTP 410] [USA] [Football] Celta Vigo vs. Atlético Madrid 1 (SPRTSBITE) (source=doms9) -> https://sportsbite.org/selfhost/cdn/s-90a5f688917349cafe8a.m3u8?cdn=1
-  [DEAD] [HTTP 410] [USA] [Football] Celta Vigo vs. Atlético Madrid 2 (SPRTSBITE) (source=doms9) -> https://sportsbite.org/selfhost/cdn/s-cf07371ce8a07cc88a98.m3u8?cdn=1
+  [DEAD] [HTTP 410] [USA] [Football] Atalanta vs. Napoli 1 (SPRTSBITE) (source=doms9) -> https://sportsbite.org/selfhost/cdn/s-954b7b617074c6034d39.m3u8?cdn=1
+  [DEAD] [HTTP 410] [USA] [Football] Atalanta vs. Napoli 2 (SPRTSBITE) (source=doms9) -> https://sportsbite.org/selfhost/cdn/s-ccec293b1b72e776d1fe.m3u8?cdn=1
+  [DEAD] [HTTP 410] [USA] [Football] Deportivo vs. Real Madrid 1 (SPRTSBITE) (source=doms9) -> https://sportsbite.org/selfhost/cdn/s-32c6f666b81ddf7bab00.m3u8?cdn=1
   [DEAD] [HTTP 410] [USA] [Football] Genoa vs. Udinese 1 (SPRTSBITE) (source=doms9) -> https://sportsbite.org/selfhost/cdn/s-6387679658eb934142f4.m3u8?cdn=1
   [DEAD] [HTTP 410] [USA] [Football] Genoa vs. Udinese 2 (SPRTSBITE) (source=doms9) -> https://sportsbite.org/selfhost/cdn/s-889ad9f60c0b5fba176d.m3u8?cdn=1
   [DEAD] [HTTP 410] [USA] [Football] Getafe vs. Levante 1 (SPRTSBITE) (source=doms9) -> https://sportsbite.org/selfhost/cdn/s-960f6ed9bd23fff36aa1.m3u8?cdn=1
@@ -199,84 +199,91 @@ quarantined: variant HTTP 403 (failed the deep check 2x, last 2026-12-15T01:43:1
   [DEAD] [HTTP 404] [Australia] Fox Sports 501 (source=aria-plus) -> https://iptv.andrew999uk.com/ts/USER1/kqgkhy0k2det/2450001.ts
   [DEAD] [HTTP 404] [Australia] Fox Sports 502 (source=aria-plus) -> https://iptv.andrew999uk.com/ts/USER1/kqgkhy0k2det/2460001.ts
   [DEAD] [HTTP 404] [Argentina] Fox Sports HD (source=iptv-org) -> http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1552.m3u8
-  [DEAD] [HTTP 404] [USA] [FRA COUPE DE FRANCE] Anglet Genets vs Bressuire | English (STRMGATE) (source=doms9) -> https://edge2.candyshop.st/live3/tv401937570/index.m3u8?st=PSEu37hr1Fcfxlx1o8lBiQ&e=1797793213
-  [DEAD] [HTTP 404] [USA] [FRA COUPE DE FRANCE] AS Monaco vs Riviera | English (STRMGATE) (source=doms9) -> https://candyshop.st/live3/tv401937573/index.m3u8?st=G7Sw9cVT2pJzKWfv7nNcFQ&e=1797793214
-  [DEAD] [HTTP 404] [USA] [FRA COUPE DE FRANCE] Bourg-Peronnas vs US Marseille Endoume | English (STRMGATE) (source=doms9) -> https://edge2.candyshop.st/live3/tv401937574/index.m3u8?st=-DrypBP6T4h7i960rI4NSQ&e=1797793214
-  [DEAD] [HTTP 404] [USA] [FRA COUPE DE FRANCE] Concarneau vs FC Fleury 91 | English (STRMGATE) (source=doms9) -> https://candyshop.st/live3/tv401937578/index.m3u8?st=K4oMmiT4sDjYhrb_Lk_K0g&e=1797793213
-  [DEAD] [HTTP 404] [USA] [FRA COUPE DE FRANCE] Racing Besancon vs Pays de Saint-Omer | English (STRMGATE) (source=doms9) -> https://candyshop.st/live3/tv401937583/index.m3u8?st=Vm6N2u-Pkj80s4W6e9IbxA&e=1797793214
-  [DEAD] [HTTP 404] [USA] [German 3 liga] Verl vs TSV Havelse (FAWA) (source=doms9) -> http://193.47.62.50/hls/VYYYAAAAQQQ.m3u8
-  [DEAD] [HTTP 404] [USA] [German Bundesliga] Freiburg vs Stuttgart 2 (FAWA) (source=doms9) -> https://pullal-ibo.njyg56.com/live/sd-6MweaDfz9YZXQ1xBBc.m3u8?auth_key=1798122145-0-0-ebbb652c0c6d7736f8f6a1abe726b936
+  [DEAD] [HTTP 404] [USA] [FRA COUPE DE FRANCE] Anglet Genets vs Bressuire | English (STRMGATE) (source=doms9) -> https://edge3.candyshop.st/live3/tv401937570/index.m3u8?st=WmdruKmUZOx8fyGE0XWiuQ&e=1797804007
+  [DEAD] [HTTP 404] [USA] [FRA COUPE DE FRANCE] AS Monaco vs Riviera | English (STRMGATE) (source=doms9) -> https://edge2.candyshop.st/live3/tv401937573/index.m3u8?st=nfclfJ3AagHI-45V28-C7A&e=1797804008
+  [DEAD] [HTTP 404] [USA] [FRA COUPE DE FRANCE] Bourg-Peronnas vs US Marseille Endoume | English (STRMGATE) (source=doms9) -> https://candyshop.st/live3/tv401937574/index.m3u8?st=1DXc8XRuG5DfHQMR92SILw&e=1797804008
+  [DEAD] [HTTP 404] [USA] [FRA COUPE DE FRANCE] Concarneau vs FC Fleury 91 | English (STRMGATE) (source=doms9) -> https://edge3.candyshop.st/live3/tv401937578/index.m3u8?st=JTJRfDscadVeheqFecbtKQ&e=1797804007
+  [DEAD] [HTTP 404] [USA] [FRA COUPE DE FRANCE] Racing Besancon vs Pays de Saint-Omer | English (STRMGATE) (source=doms9) -> https://edge3.candyshop.st/live3/tv401937583/index.m3u8?st=7a5LCT2uF8Z-xuETKYK4OA&e=1797804008
+  [DEAD] [HTTP 404] [USA] [FRA COUPE DE FRANCE] Reipertswiller vs Lens | English (STRMGATE) (source=doms9) -> https://edge3.candyshop.st/live3/tv401937580/index.m3u8?st=bdf-5IBj8Gy3AW1-Z3a9mQ&e=1797805811
+  [DEAD] [live-event gate: HTTP 403] [USA] [German Bundesliga] Schalke vs Monchengladbach 2 (FAWA) (source=doms9) -> https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4566302_gqzm.m3u8?auth_key=1797794251-0-0-88d31777c3130b763cec9c924c784183&token=%5Bredacted%5D&device=4&platform=rrty
   [DEAD] [HTTP 404] [USA] [German Bundesliga] Union Berlin vs Hoffenheim 2 (FAWA) (source=doms9) -> https://pullal-ibo.njyg56.com/live/sd-6MweaDgkUE2Hq6MeU6.m3u8?auth_key=1798129516-0-0-caa923eae62ee080ac719dbd29daa3e0
-  [DEAD] [live-event gate: HTTP 404] [USA] [German Bundesliga] Union Berlin vs Hoffenheim (FAWA) (source=doms9) -> http://193.47.62.50/hls/K444AAAAAQQQ.m3u8
-  [DEAD] [HTTP 404] [USA] [German Women Bundesliga] Hamburger SV W vs Bayern Munchen W (FAWA) (source=doms9) -> http://193.47.62.50/hls/THHHAAAAA.m3u8
+  [DEAD] [HTTP 404] [USA] [German Women Bundesliga] Mainz W vs Bayer Leverkusen W (FAWA) (source=doms9) -> http://193.47.62.50/hls/L777AAAAQQQQ.m3u8
+  [DEAD] [HTTP 404] [Spain] GFN Football TV (source=plex-live) -> https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-67c247c345ae99120c071586/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
+  [DEAD] [HTTP 404] [France] GFN Football TV (source=plex-live) -> https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-67c247c345ae99120c071586/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
   [DEAD] [HTTP 404] [USA] Golf Channel (United States) (576p) (source=iptv-org) -> https://tvsen6.aynaott.com/golfchannel/index.m3u8
-  [DEAD] [HTTP 404] [USA] [Greece Super League] OFI Crete vs Kalamata (FAWA) (source=doms9) -> http://193.47.62.50/hls/L777.m3u8
-  [DEAD] [HTTP 404] [USA] [Greece Super League] Olympiacos vs Panetolikos (FAWA) (source=doms9) -> http://193.47.62.50/hls/THHHAAAAX.m3u8
+  [DEAD] [HTTP 404] [USA] [Greece Super League] Aris vs AEK Athens (FAWA) (source=doms9) -> http://193.47.62.50/hls/L777AAAAQQQX.m3u8
   [DEAD] [HTTP 404] [USA] [Greece Super League] Panathinaikos vs Iraklis 1908 1 (FAWA) (source=doms9) -> http://193.47.62.50/hls/VYYYAAAAQQX.m3u8
-  [DEAD] [HTTP 404] [USA] [Greece Super League] Panathinaikos vs Iraklis 1908 2 (FAWA) (source=doms9) -> https://pullal-ibo.njyg56.com/live/sd-6MwarNPkm2ekp35Snr.m3u8?auth_key=1798126147-0-0-6c0b01f55341975e37cc80db0f17e07a
   [DEAD] [HTTP 404] [USA] [Handball EHF Euro Women] France W vs Germany W (FAWA) (source=doms9) -> http://193.47.62.50/hls/L777AA.m3u8
-  [DEAD] [HTTP 404] [Vietnam] HTV Sports (1080p) (source=iptv-org) -> https://dethich.pw/htvthethao/index.m3u8
-  [DEAD] [HTTP 404] [USA] [Hungary NB 1 Liga] Puskas Academy vs Zalaegerszegi (FAWA) (source=doms9) -> http://193.47.62.50/hls/L777A.m3u8
   [DEAD] [HTTP 410] [USA] [Ice Hockey] Philadelphia Flyers vs. Boston Bruins 1 (SPRTSBITE) (source=doms9) -> https://sportsbite.org/selfhost/cdn/s-b7f4967238220b894c44.m3u8?cdn=1
   [DEAD] [HTTP 410] [USA] [Ice Hockey] Philadelphia Flyers vs. Boston Bruins 2 (SPRTSBITE) (source=doms9) -> https://sportsbite.org/selfhost/cdn/s-fa3c587c7b600123211f.m3u8?cdn=1
   [DEAD] [HTTP 400] [International] Int. Table Soccer Federation (source=tdtchannels) -> https://stream.ads.ottera.tv/playlist.m3u8?network_id=7333
-  [DEAD] [HTTP 404] [USA] [Italy Serie B] Palermo vs Entella (FAWA) (source=doms9) -> http://193.47.62.50/hls/K444AAAAAQQ.m3u8
+  [DEAD] [live-event gate: HTTP 404] [USA] [Israel Ligat ha'Al] H Beer Sheva vs Hap Ramat Gan (FAWA) (source=doms9) -> http://193.47.62.50/hls/I666QQQ.m3u8
+  [DEAD] [HTTP 404] [USA] [Italy Serie A] Genoa vs Udinese 1 (FAWA) (source=doms9) -> http://193.47.62.50/hls/L777AAAA.m3u8
   [DEAD] [HTTP 404] [Slovakia] JOJ Šport (source=aria-plus) -> https://sktv.mxnticek.eu/new/stream.php?ch=JOJ+%C5%A0port
   [DEAD] [quarantined: variant HTTP 404 (failed the deep check 1x, last 2026-12-17T13:08:45Z)] [France] Kozoom TV (1080p) (source=iptv-org) -> https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/fdd6f243-f971-4a1a-9510-97ac01d6b37f/manifest.m3u8
   [DEAD] [quarantined: playlist only, HTTP 404 (failed the deep check 2x, last 2026-12-18T12:50:30Z)] [Saudi Arabia] KSA Sports 4 (1080p) (source=iptv-org) -> https://m3u8-byte.alwaysdata.net/live/17.m3u8
   [DEAD] [HTTP 404] [USA] [La Liga] Atlético Madrid vs Celta Vigo | English (STRMGATE) (source=doms9) -> https://edge3.candyshop.st/live3/tv401882764/index.m3u8?st=KroKQEm32YQIMcnBnjVJFg&e=1797800405
-  [DEAD] [HTTP 404] [USA] [La Liga] Levante vs Getafe | English (STRMGATE) (source=doms9) -> https://edge3.candyshop.st/live3/tv401882761/index.m3u8?st=WjnorTq4o_wMoboS9eXFdA&e=1797796810
-  [DEAD] [HTTP 404] [USA] [La Liga] Málaga vs Rayo Vallecano | English (STRMGATE) (source=doms9) -> https://edge3.candyshop.st/live3/tv401882759/index.m3u8?st=XL5cSgE2GzDRlQ4Iq-feNw&e=1797793212
-  [DEAD] [HTTP 404] [USA] [LaLiga] Celta Vigo vs Atlético Madrid (iSTRMEAST) (source=doms9) -> https://chatgpt.hereisman.net/playlist/63029/load-playlist-multi
+  [DEAD] [live-event gate: HTTP 404] [USA] [La Liga] Elche vs Alavés | English (STRMGATE) (source=doms9) -> https://edge3.candyshop.st/live3/tv401882766/index.m3u8?st=XCyynZZ6zsEtoDgQseFVNg&e=1797807606
+  [DEAD] [HTTP 404] [USA] [La Liga] Levante vs Getafe | English (STRMGATE) (source=doms9) -> https://edge3.candyshop.st/live3/tv401882761/index.m3u8?st=fdIE0IyaSMtrYNmiqW5Bdw&e=1797807607
+  [DEAD] [HTTP 404] [USA] [LaLiga] Deportivo Alavés vs Elche (iSTRMEAST) (source=doms9) -> https://chatgpt.hereisman.net/playlist/63060/load-playlist-multi
+  [DEAD] [HTTP 404] [USA] [LaLiga] Getafe vs Levante UD (iSTRMEAST) (source=doms9) -> https://chatgpt.hereisman.net/playlist/63061/load-playlist-multi
   [DEAD] [html page, not a stream] [North Macedonia] M-Net Sport (720p) (source=iptv-org) -> http://ares.mnet.mk/hls/mnet-sport.m3u8
   [DEAD] [HTTP 404] [USA] Marquee Sports Network (576p) (source=iptv-org) -> https://tvsen6.aynaott.com/MarqueeSportsNetwork/index.m3u8
   [DEAD] [HTTP 404] [Venezuela] Meridiano TV (576p) (source=iptv-org) -> http://181.78.8.199:8000/play/a0fr/index.m3u8
   [DEAD] [HTTP 404] [USA] MLB (720p) [Not 24/7] (source=openstream) -> https://aegis-cloudfront-1.tubi.video/36ef2f9d-7100-4c4d-b41a-dbf41ab7e461/playlist.m3u8
   [DEAD] [HTTP 404] [International] Nascar (1080p) [Geo-blocked] (source=openstream) -> https://aegis-cloudfront-1.tubi.video/a8586229-0ea0-4eb4-bb23-09674c2a94d3/playlist.m3u8
-  [DEAD] [live-event gate: HTTP 404] [USA] [NCAA Men] Colgate vs Siena (iSTRMEAST) (source=doms9) -> https://chatgpt.hereisman.net/playlist/63052/load-playlist
-  [DEAD] [live-event gate: HTTP 404] [USA] [NCAA Men] Florida St vs Houston (iSTRMEAST) (source=doms9) -> https://chatgpt.hereisman.net/playlist/63066/load-playlist
-  [DEAD] [live-event gate: HTTP 404] [USA] [NCAA Women] North Carolina State Wolfpack vs Navy Midshipmen (iSTRMEAST) (source=doms9) -> https://chatgpt.hereisman.net/playlist/63055/load-playlist
+  [DEAD] [HTTP 404] [USA] [NBA Basketball] Memphis Grizzlies vs Phoenix Suns 1 (FAWA) (source=doms9) -> http://193.47.62.48/hls/UYYYAAAQQA.m3u8
+  [DEAD] [live-event gate: offline (empty HLS playlist)] [USA] [NBA Basketball] Memphis Grizzlies vs Phoenix Suns 2 (FAWA) (source=doms9) -> https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/e1569009-e205-450e-8348-cd0b39d0b45e/master.m3u8
+  [DEAD] [HTTP 404] [USA] [NBA Basketball] Toronto Raptors vs Houston Rockets 1 (FAWA) (source=doms9) -> http://193.47.62.48/hls/UYYYAAAQQ.m3u8
+  [DEAD] [live-event gate: offline (empty HLS playlist)] [USA] [NBA Basketball] Toronto Raptors vs Houston Rockets 2 (FAWA) (source=doms9) -> https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/5a97f897-0789-4375-a8f8-349359630111/master.m3u8
+  [DEAD] [live-event gate: offline (html page, not a stream)] [USA] [NBA] Washington Wizards vs Brooklyn Nets (MP66) (source=doms9) -> https://node-88894cb5.mlb9.com/6b28a446.43b389fbi5c3b601d.1f0a9.d6355441/free.live.nba/master.m3u8
+  [DEAD] [HTTP 404] [USA] [NCAA Men] Colgate vs Siena (iSTRMEAST) (source=doms9) -> https://chatgpt.hereisman.net/playlist/63052/load-playlist
+  [DEAD] [live-event gate: retired dead event URL] [USA] [NCAA Men] Florida St vs Houston (iSTRMEAST) (source=doms9) -> https://chatgpt.hereisman.net/playlist/63066/load-playlist
+  [DEAD] [HTTP 404] [USA] [NCAA Men] Oklahoma State vs NW Wildcats (iSTRMEAST) (source=doms9) -> https://chatgpt.hereisman.net/playlist/63064/load-playlist
+  [DEAD] [HTTP 404] [USA] [NCAA Men] Rutgers vs Army (iSTRMEAST) (source=doms9) -> https://chatgpt.hereisman.net/playlist/63051/load-playlist
+  [DEAD] [HTTP 404] [USA] [NCAA Women] Florida Gators vs Charleston Southern Buccaneers (iSTRMEAST) (source=doms9) -> https://chatgpt.hereisman.net/playlist/63053/load-playlist
+  [DEAD] [live-event gate: HTTP 404] [USA] [NCAA Women] LSU Tigers vs Connecticut Huskies (iSTRMEAST) (source=doms9) -> https://chatgpt.hereisman.net/playlist/63065/load-playlist
+  [DEAD] [HTTP 404] [USA] [NCAA Women] North Carolina State Wolfpack vs Navy Midshipmen (iSTRMEAST) (source=doms9) -> https://chatgpt.hereisman.net/playlist/63055/load-playlist
   [DEAD] [live-event gate: offline (html page, not a stream)] [USA] [NFL] Atlanta Falcons vs Washington Commanders (MP66) (source=doms9) -> https://node-5d763f4c.mlb9.com/6b288825.c6957282i5c3b601d.1db57.50aa8905/free.live.nfl/master.m3u8
   [DEAD] [live-event gate: offline (html page, not a stream)] [USA] [NFL] Baltimore Ravens vs Pittsburgh Steelers (MP66) (source=doms9) -> https://node-5d763f4c.mlb9.com/6b288826.b5e36bbai5c3b601d.1fa30.5dbcc6e3/free.live.nfl/master.m3u8
+  [DEAD] [HTTP 404] [Mexico] NFL Channel (source=plex-live) -> https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-69f4f6c2647c1d14cc38677b/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
+  [DEAD] [HTTP 404] [Spain] NFL Channel (source=plex-live) -> https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-69f4f6c2647c1d14cc38677b/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
+  [DEAD] [HTTP 404] [France] NFL Channel (source=plex-live) -> https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-69f4f6c2647c1d14cc38677b/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
   [DEAD] [live-event gate: offline (html page, not a stream)] [USA] [NFL] Cincinnati Bengals vs Carolina Panthers (MP66) (source=doms9) -> https://node-59639d19.mlb9.com/6b288826.ca37bfbdi5c3b601d.1db3a.ea0d9d56/free.live.nfl/master.m3u8
   [DEAD] [live-event gate: offline (html page, not a stream)] [USA] [NFL] Cleveland Browns vs New York Giants (MP66) (source=doms9) -> https://node-5d763f4c.mlb9.com/6b288825.cc7e581ei5c3b601d.1db47.5cdaf014/free.live.nfl/master.m3u8
-  [DEAD] [live-event gate: HTTP 404] [USA] [NFL] Houston Texans vs Jacksonville Jaguars (iSTRMEAST) (source=doms9) -> https://chatgpt.hereisman.net/playlist/63044/load-playlist
+  [DEAD] [live-event gate: retired dead event URL] [USA] [NFL] Houston Texans vs Jacksonville Jaguars (iSTRMEAST) (source=doms9) -> https://chatgpt.hereisman.net/playlist/63044/load-playlist
   [DEAD] [live-event gate: offline (html page, not a stream)] [USA] [NFL] Indianapolis Colts vs Tennessee Titans (MP66) (source=doms9) -> https://node-8bba18be.mlb9.com/6b288826.c05320a8i5c3b601d.1db54.1d1da78b/free.live.nfl/master.m3u8
   [DEAD] [live-event gate: offline (html page, not a stream)] [USA] [NFL] Jacksonville Jaguars vs Houston Texans (MP66) (source=doms9) -> https://node-8bba18be.mlb9.com/6b288825.e3562be6i5c3b601d.1fa2b.f5c63fe5/free.live.nfl/master.m3u8
   [DEAD] [live-event gate: offline (html page, not a stream)] [USA] [NFL] Miami Dolphins vs Green Bay Packers (MP66) (source=doms9) -> https://node-59639d19.mlb9.com/6b288827.d94dce06i5c3b601d.1fa27.2e0a1cc6/free.live.nfl/master.m3u8
   [DEAD] [live-event gate: offline (html page, not a stream)] [USA] [NFL] New Orleans Saints vs Tampa Bay Buccaneers (MP66) (source=doms9) -> https://node-5d763f4c.mlb9.com/6b288825.13b3b90bi5c3b601d.1fa36.4c310a0d/free.live.nfl/master.m3u8
-  [DEAD] [live-event gate: HTTP 404] [USA] [NFL] New York Giants vs Cleveland Browns (iSTRMEAST) (source=doms9) -> https://chatgpt.hereisman.net/playlist/63036/load-playlist
+  [DEAD] [live-event gate: retired dead event URL] [USA] [NFL] New York Giants vs Cleveland Browns (iSTRMEAST) (source=doms9) -> https://chatgpt.hereisman.net/playlist/63036/load-playlist
   [DEAD] [live-event gate: retired dead event URL] [USA] [NFL] NFL Network (iSTRMEAST) (source=doms9) -> https://chatgpt.hereisman.net/playlist/54923/load-playlist
-  [DEAD] [live-event gate: HTTP 404] [USA] [NFL] NFL Redzone (iSTRMEAST) (source=doms9) -> https://chatgpt.hereisman.net/playlist/63032/load-playlist
-  [DEAD] [live-event gate: HTTP 404] [USA] [NFL] Tampa Bay Buccaneers vs New Orleans Saints (iSTRMEAST) (source=doms9) -> https://chatgpt.hereisman.net/playlist/63046/load-playlist
+  [DEAD] [live-event gate: retired dead event URL] [USA] [NFL] NFL Redzone (iSTRMEAST) (source=doms9) -> https://chatgpt.hereisman.net/playlist/63032/load-playlist
+  [DEAD] [live-event gate: retired dead event URL] [USA] [NFL] Tampa Bay Buccaneers vs New Orleans Saints (iSTRMEAST) (source=doms9) -> https://chatgpt.hereisman.net/playlist/63046/load-playlist
   [DEAD] [live-event gate: offline (html page, not a stream)] [USA] [NHL] Philadelphia Flyers vs Boston Bruins (MP66) (source=doms9) -> https://node-8bba18be.mlb9.com/6b288f2d.5ca11f14i5c3b601d.1fb90.f94273d3/free.live.sportsnet/master.m3u8
   [DEAD] [HTTP 400] [Russia] Okko Futbol (576p) (source=iptv-org) -> http://178.124.179.122:8080/Setanta1/index.m3u8
   [DEAD] [quarantined: HTTP 404 (failed the deep check 1x, last 2026-12-17T13:08:45Z)] [Vietnam] ON Golf (1080p) (source=iptv-org) -> https://vmttv.dpdns.org/tv360/?id=vtvcab-23-golf-channel
   [DEAD] [quarantined: HTTP 404 (failed the deep check 1x, last 2026-12-15T01:43:18Z)] [Peru] Ovacion TV (720p) [Not 24/7] (source=iptv-org) -> http://cdn2.ujjina.com:1935/iptvovacion1/liveovacion1tv/playlist.m3u8
   [DEAD] [quarantined: connection refused (failed the deep check 1x, last 2026-12-17T13:08:45Z)] [Poland] Polsat Sport Premium 1 (source=iptv-org) -> http://46.149.222.219:18002/polsatsportpremium1
   [DEAD] [quarantined: connection refused (failed the deep check 1x, last 2026-12-17T13:08:45Z)] [Poland] Polsat Sport Premium 2 (source=iptv-org) -> http://46.149.222.219:18002/polsatsportpremium2
-  [DEAD] [HTTP 404] [USA] [Portugal Primeira Liga] Nacional vs Moreirense (FAWA) (source=doms9) -> http://193.47.62.50/hls/VYYYAAA.m3u8
+  [DEAD] [HTTP 404] [USA] [Portugal Primeira Liga] Estrela vs Maritimo (FAWA) (source=doms9) -> http://193.47.62.50/hls/I666Q.m3u8
+  [DEAD] [HTTP 404] [USA] [Portugal Primeira Liga] Santa Clara vs Vitoria Guimaraes (FAWA) (source=doms9) -> http://193.47.62.48/hls/UYYYAAAQQAA.m3u8
   [DEAD] [HTTP 404] [USA] [Premier League] Arsenal vs Manchester United (iSTRMEAST) (source=doms9) -> https://chatgpt.hereisman.net/playlist/63056/load-playlist-multi
-  [DEAD] [HTTP 404] [USA] [Premier League] Brighton & Hove Albion vs Ipswich Town (iSTRMEAST) (source=doms9) -> https://chatgpt.hereisman.net/playlist/63023/load-playlist-multi
-  [DEAD] [HTTP 404] [USA] [Premier League] Crystal Palace vs Sunderland | English (STRMGATE) (source=doms9) -> https://edge3.candyshop.st/live3/tv401878738/index.m3u8?st=zeOIJ-NS-KdZRHkGe8fi3A&e=1797796808
-  [DEAD] [HTTP 404] [USA] [Premier League] Everton vs Nottingham Forest | English (STRMGATE) (source=doms9) -> https://candyshop.st/live3/tv401879198/index.m3u8?st=i2zU7n0Fm1eiH_pWvwDNsg&e=1797796808
-  [DEAD] [HTTP 404] [USA] [Premier League] Ipswich Town vs Brighton & Hove Albion | English (STRMGATE) (source=doms9) -> https://candyshop.st/live3/tv401878739/index.m3u8?st=C-2wDqaH83VWMrGmsvhdMg&e=1797796807
-  [DEAD] [HTTP 404] [USA] [Premier League] Manchester United vs Arsenal | English (STRMGATE) (source=doms9) -> https://edge3.candyshop.st/live3/tv401879204/index.m3u8?st=kvHtpAD705i6UZf5f0IH3w&e=1797793213
-  [DEAD] [HTTP 404] [USA] [Premier League] Nottingham Forest vs Everton (iSTRMEAST) (source=doms9) -> https://chatgpt.hereisman.net/playlist/63028/load-playlist-multi
-  [DEAD] [HTTP 404] [USA] [Premier League] Sunderland vs Crystal Palace (iSTRMEAST) (source=doms9) -> https://chatgpt.hereisman.net/playlist/63026/load-playlist-multi
+  [DEAD] [HTTP 404] [USA] [Premier League] Manchester United vs Arsenal | English (STRMGATE) (source=doms9) -> https://edge3.candyshop.st/live3/tv401879204/index.m3u8?st=EKHCJVQAPvv9cn8WF36xyA&e=1797804006
   [DEAD] [quarantined: html page, not a stream (failed the deep check 1x, last 2026-12-15T01:43:18Z)] [Italy] Rai Sport (source=nexonic-iptv) -> https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=358025
-  [DEAD] [HTTP 404] [USA] [Romania Superliga] UTA Arad vs U Cluj (FAWA) (source=doms9) -> http://193.47.62.50/hls/THHHA.m3u8
+  [DEAD] [HTTP 404] [USA] [Romania Superliga] Dinamo Bucuresti vs FC Rapid Bucuresti (FAWA) (source=doms9) -> http://193.47.62.50/hls/I666QQ.m3u8
   [DEAD] [quarantined: playlist only, HTTP 400 (failed the deep check 1x, last 2026-12-17T13:08:45Z)] [Spain] Rugby Challenge (source=samsung-tv-plus) -> https://jmp2.uk/stvp-ES4300004JP
   [DEAD] [HTTP 444] [International] RUSH Sports (Any Caribbean Country) (source=aria-plus) -> http://1tv41.icu:8080/5ZCJFs/416986/100043
   [DEAD] [HTTP 404] [USA] [Saudi Super Cup] Al Nassr vs Al Kholood 1 (FAWA) (source=doms9) -> http://193.47.62.50/hls/K444AAX.m3u8
   [DEAD] [HTTP 404] [USA] [Saudi Super Cup] Al-Nassr vs Al-Kholood (iSTRMEAST) (source=doms9) -> https://chatgpt.hereisman.net/playlist/63059/load-playlist-multi
-  [DEAD] [HTTP 404] [USA] [Serie A] Cagliari vs Torino | English (STRMGATE) (source=doms9) -> https://edge3.candyshop.st/live3/tv401874785/index.m3u8?st=7XU92YdLAcw64yDn-3_1yw&e=1797796808
-  [DEAD] [HTTP 404] [USA] [Serie A] Monza vs Venezia | English (STRMGATE) (source=doms9) -> https://candyshop.st/live3/tv401875118/index.m3u8?st=9esJZ9t99s63MwtJISlJDg&e=1797796809
-  [DEAD] [HTTP 404] [USA] [Serie A] Torino vs Cagliari (iSTRMEAST) (source=doms9) -> https://chatgpt.hereisman.net/playlist/63025/load-playlist-multi
-  [DEAD] [HTTP 404] [USA] [Serie A] Udinese vs Genoa | English (STRMGATE) (source=doms9) -> https://edge3.candyshop.st/live3/tv401875045/index.m3u8?st=6dMYjXpHIP8heNpuHY2GQw&e=1797796809
-  [DEAD] [HTTP 404] [USA] [Serie A] Venezia vs Monza (iSTRMEAST) (source=doms9) -> https://chatgpt.hereisman.net/playlist/63024/load-playlist-multi
+  [DEAD] [HTTP 404] [USA] [Serie A] Genoa vs Udinese (iSTRMEAST) (source=doms9) -> https://chatgpt.hereisman.net/playlist/63054/load-playlist-multi
+  [DEAD] [HTTP 404] [USA] [Serie A] Napoli vs Atalanta | English (STRMGATE) (source=doms9) -> https://edge3.candyshop.st/live3/tv401874777/index.m3u8?st=Md2A9BWWMyQVD3lqcFYW_Q&e=1797805810
+  [DEAD] [HTTP 404] [USA] [Serie A] Udinese vs Genoa | English (STRMGATE) (source=doms9) -> https://candyshop.st/live3/tv401875045/index.m3u8?st=hN-JEe0G2ueulBkvj3me9w&e=1797807606
   [DEAD] [HTTP 404] [Mexico] Sky Sports 2 (1080p) (source=iptv-org) -> http://200.115.120.1:8000/play/ca82266/index.m3u8
   [DEAD] [quarantined: HTTP 404 (failed the deep check 1x, last 2026-12-17T13:08:45Z)] [UK] Sky Sports Action (source=doms9) -> http://stream.bottledesk.net/p/AQNASgYGemc/index.m3u8
+  [DEAD] [HTTP 404] [UK] Sky Sports F1 (720p) (source=iptv-org) -> https://cdn.stmify.com/out/v1/SKY_SPORTS_F1/index.m3u8
+  [DEAD] [HTTP 404] [UK] Sky Sports News (576p) (source=iptv-org) -> https://cdn.stmify.com/out/v1/SKY_SPORTS_PREMIER_LEAGUE/index.m3u8
+  [DEAD] [HTTP 404] [UK] Sky Sports NFL (720p) (source=iptv-org) -> https://cdn.stmify.com/out/v1/SKY_SPORTS_ACTION/index.m3u8
   [DEAD] [live-event gate: retired dead event URL] [USA] [Snooker] Snooker Scottish Open (FAWA) (source=doms9) -> http://193.47.62.41/hls/D333AAA.m3u8
   [DEAD] [HTTP 404] [India] Sony Sports Ten 1 (HD Feed) (source=aria-plus) -> https://cloudplay-sonyliv.pages.dev/ten1hd.m3u8
   [DEAD] [HTTP 404] [India] Sony Sports Ten 1 (SD Feed) (source=aria-plus) -> https://cloudplay-sonyliv.pages.dev/ten1.m3u8
@@ -289,9 +296,14 @@ quarantined: variant HTTP 403 (failed the deep check 2x, last 2026-12-15T01:43:1
   [DEAD] [HTTP 404] [India] Sony Sports Ten 4 Telugu (HD Feed) (source=aria-plus) -> https://cloudplay-sonyliv.pages.dev/ten4hd.m3u8
   [DEAD] [HTTP 404] [India] Sony Sports Ten 5 (HD Feed) (source=aria-plus) -> https://cloudplay-sonyliv.pages.dev/ten5hd.m3u8
   [DEAD] [HTTP 404] [India] Sony Sports Ten 5 (SD Feed) (source=aria-plus) -> https://cloudplay-sonyliv.pages.dev/ten5.m3u8
-  [DEAD] [HTTP 404] [USA] [Spanish La Liga] Celta Vigo vs Atletico Madrid 2 (FAWA) (source=doms9) -> https://pullal-ibo.njyg56.com/live/sd-6MweaGyxB6EV33JT1Q.m3u8?auth_key=1798124942-0-0-5cfa2fb25d268d6c138f91355ad8ba9a
-  [DEAD] [HTTP 404] [USA] [Spanish La Liga] Celta Vigo vs Atletico Madrid (FAWA) (source=doms9) -> http://193.47.62.50/hls/VYYYAA.m3u8
-  [DEAD] [HTTP 404] [USA] [Spanish Segunda Liga] Tenerife vs Real Oviedo (FAWA) (source=doms9) -> http://193.47.62.50/hls/VYYYA.m3u8
+  [DEAD] [HTTP 404] [USA] [Spanish La Liga] Alaves vs Elche 1 (FAWA) (source=doms9) -> http://193.47.62.50/hls/L777AAAAQQQQAQ.m3u8
+  [DEAD] [HTTP 404] [USA] [Spanish La Liga] Alaves vs Elche 2 (FAWA) (source=doms9) -> https://pullal-ibo.njyg56.com/live/sd-6MweaGyxB1qXJ5echc.m3u8?auth_key=1798132934-0-0-ddbfacba98cff3056e763cacc94d686b
+  [DEAD] [HTTP 404] [USA] [Spanish La Liga] Celta Vigo vs Atletico Madrid 1 (FAWA) (source=doms9) -> http://193.47.62.48/hls/VYYYAA.m3u8
+  [DEAD] [HTTP 404] [USA] [Spanish La Liga] Getafe vs Levante 1 (FAWA) (source=doms9) -> http://193.47.62.50/hls/L777AAAAQQQQAQQ.m3u8
+  [DEAD] [HTTP 404] [USA] [Spanish La Liga] Getafe vs Levante 2 (FAWA) (source=doms9) -> https://pullal-ibo.njyg56.com/live/sd-6MweaGyxAg4CTmDNKY.m3u8?auth_key=1798132934-0-0-df6d1190fb18d5fff262c1d1afa6b9ec
+  [DEAD] [HTTP 404] [USA] [Spanish Segunda Liga] Andorra vs Cadiz CF (FAWA) (source=doms9) -> http://193.47.62.50/hls/L777AAAAQ.m3u8
+  [DEAD] [HTTP 404] [USA] [Spanish Segunda Liga] Gijon vs Leganes (FAWA) (source=doms9) -> http://193.47.62.50/hls/L777AAAAQQ.m3u8
+  [DEAD] [HTTP 404] [USA] [Spanish Segunda Liga] Tenerife vs Real Oviedo (FAWA) (source=doms9) -> http://193.47.62.48/hls/VYYYA.m3u8
   [DEAD] [HTTP 400] [Slovakia] Sport 1 (Slovakia) (source=iptv-org) -> http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-sport1-sk/live_fullhd
   [DEAD] [HTTP 400] [Slovakia] Sport 2 (Slovakia) (source=iptv-org) -> http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-sport2-sk/live_fullhd
   [DEAD] [HTTP 400] [Belarus] Sport TV (1080p) (source=iptv-org) -> http://178.124.179.122:8080/SportTV/mpegts
@@ -300,31 +312,32 @@ quarantined: variant HTTP 403 (failed the deep check 2x, last 2026-12-15T01:43:1
   [DEAD] [HTTP 404] [Peru] Sqala TV (720p) (source=iptv-org) -> https://live-evg8.tv360.bitel.com.pe/bitel/studiotvhuanta/playlist.m3u8
   [DEAD] [HTTP 400] [USA] Stadium (source=free-tv) -> https://bcovlive-a.akamaihd.net/e64d564b9275484f85981d8c146fb915/us-east-1/5994000126001/profile_1/976f34cf5a614518b7b539cbf9812080/chunklist_ssaiV.m3u8
   [DEAD] [HTTP 404] [USA] Stadium (720p) (source=openstream) -> https://aegis-cloudfront-1.tubi.video/74681dcc-e6d0-4add-ad67-a22ad9c152e6/playlist.m3u8
-  [DEAD] [HTTP 404] [USA] [Switzerland Super League] Servette vs Young Boys (FAWA) (source=doms9) -> http://193.47.62.50/hls/VYYYAAAA.m3u8
-  [DEAD] [HTTP 404] [USA] [Switzerland Super League] Thun vs Sion (FAWA) (source=doms9) -> http://193.47.62.50/hls/VYYYAAAAQ.m3u8
   [DEAD] [HTTP 404] [Bangladesh] T Sports (1080p) (source=iptv-org) -> https://tvsen5.aynaott.com/TnMn5kZz8aLm/index.m3u8
   [DEAD] [quarantined: playlist only, HTTP 404 (failed the deep check 2x, last 2026-12-18T12:50:30Z)] [Turkey] TJK TV (1080p) (source=iptv-org) -> https://tjktv-live.tjk.org/tjktv.m3u8
   [DEAD] [HTTP 404] [UK] TNT Sports 1 (source=BDIX-IPTV) -> https://tvsen5.aynaott.com/asdfadsf/index.m3u8
   [DEAD] [HTTP 404] [Chile] TNT Sports (480p) (source=iptv-org) -> http://205.235.6.29:8000/play/a0xa/index.m3u8
-  [DEAD] [html page, not a stream] [Chile] TNT Sports Premium HD (source=iptv-org) -> https://play-fulltv.com.ar/playtvpre/tntsportschile.m3u8
+  [DEAD] [HTTP 404] [Chile] TNT Sports Premium HD (source=iptv-org) -> https://play-fulltv.com.ar/playtvpre/tntsportschile.m3u8
+  [DEAD] [HTTP 458] [Canada] TSN 1 (source=aria-plus) -> http://line.iptvhunt.com:80/play/live.php?mac=00%3A1A%3A79%3A53%3A70%3A7D&stream=177344&extension=ts&play_token=JDlCTu4oGk
   [DEAD] [HTTP 404] [Canada] TSN 1 (source=doms9) -> https://tvsen5.aynaott.com/tsn1/index.m3u8
+  [DEAD] [HTTP 458] [Canada] TSN 2 (source=aria-plus) -> http://line.iptvhunt.com:80/play/live.php?mac=00%3A1A%3A79%3A53%3A70%3A7D&stream=177345&extension=ts&play_token=lO0NWNKhxQ
   [DEAD] [HTTP 404] [Canada] TSN 2 (source=doms9) -> https://tvsen5.aynaott.com/tsn2/index.m3u8
+  [DEAD] [HTTP 458] [Canada] TSN 5 (source=aria-plus) -> http://line.iptvhunt.com:80/play/live.php?mac=00%3A1A%3A79%3A53%3A70%3A7D&stream=177348&extension=ts&play_token=Db465ouJKc
   [DEAD] [quarantined: HTTP 404 (failed the deep check 1x, last 2026-12-15T01:43:18Z)] [Italy] TSN Tele Sondrio News (source=free-tv) -> https://189790-castr.akamaized.net/633d685a281cd401ae82c2f7/live_bc04bf70449f11ed80952100db9e5fd9/tracks-v1a1/rewind-3600.m3u8
   [DEAD] [html page, not a stream] [Mexico] TUDN (Mexico) (1080p) (source=iptv-org) -> https://streaming.alwaysdata.net/tudn.php
-  [DEAD] [HTTP 404] [USA] [Turkey Lig 1] Muglaspor vs Keciorengucu (FAWA) (source=doms9) -> http://193.47.62.50/hls/K444.m3u8
-  [DEAD] [HTTP 404] [USA] [Turkey Super Lig] Besiktas vs Rizespor 1 (FAWA) (source=doms9) -> http://193.47.62.50/hls/K444A.m3u8
   [DEAD] [HTTP 400] [Denmark] TV2 Sport (source=aria-plus) -> http://212.10.107.47:9981/stream/channelid/135047497?profile=pass
   [DEAD] [HTTP 400] [Denmark] TV3 Sport (source=aria-plus) -> http://212.10.107.47:9981/stream/channelid/1613155941?profile=pass
   [DEAD] [HTTP 444] [International] TVJ Sports (Jamaica) (source=aria-plus) -> http://1tv41.icu:8080/5ZCJFs/416986/66077
-  [DEAD] [HTTP 404] [Vietnam] Vinh Long TV 4 (720p) (source=iptv-org) -> https://dethich.pw/thvl4/index.m3u8
+  [DEAD] [HTTP 458] [Malta] TVM Sport+ (source=aria-plus) -> http://line.iptvhunt.com:80/play/live.php?mac=00%3A1A%3A79%3A53%3A70%3A7D&stream=1055766&extension=ts&play_token=Zjn3rCkJXB
   [DEAD] [quarantined: empty HLS playlist (failed the deep check 2x, last 2026-12-15T01:43:18Z)] [Russia] Volleyball (1080p) (source=iptv-org) -> https://fonbet.mediacdn.ru/live/volleyball/playlist.m3u8
-  [DEAD] [HTTP 404] [Vietnam] VTV6 (720p) (source=iptv-org) -> https://dethich.pw/vtv6/index.m3u8
   [DEAD] [HTTP 404] [USA] Willow (720p) (source=iptv-org) -> https://tvsen5.aynaott.com/willowhd/index.m3u8
   [DEAD] [empty response] [Maldives] YES (source=iptv-org) -> https://customer-ujex1meek7koqd9x.cloudflarestream.com/4f0b316cdb0fbb7f8ca93860ed11d38b/manifest/video.m3u8
   [DEAD] [quarantined: playlist only, HTTP 404 (failed the deep check 2x, last 2026-12-17T13:08:45Z)] [Brazil] 1001 Noites (480p) (source=iptv-org) -> https://cpbr.appflux.com.br:2000/hls/1001noites/1001noites.m3u8
   [DEAD] [HTTP 400] [Australia] 9Life (720p) [Geo-blocked] (source=iptv-org) -> https://9now-livestreams.akamaized.net/hls/live/2008313/life-syd/master.m3u8
   [DEAD] [HTTP 404] [Ukraine] BamBarBia.TV (720p) [Not 24/7] (source=iptv-org) -> http://cdn1.live-tv.od.ua:8081/bbb/bbbtv-abr/playlist.m3u8
   [DEAD] [HTTP 404] [New Zealand] BBC Lifestyle (source=aria-plus) -> https://liveovh010.cda.pl/zkr7GNESGht4_0Wk12c78A/17538736/2782059/enc114/bbclifestylehdraw/bbclifestylehdraw.m3u8
+  [DEAD] [HTTP 404] [Mexico] Cooking Panda (source=plex-live) -> https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-5f07e9fdf313eb0041bbecda/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
+  [DEAD] [HTTP 404] [Spain] Cooking Panda (source=plex-live) -> https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-5f07e9fdf313eb0041bbecda/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
+  [DEAD] [HTTP 404] [France] Cooking Panda (source=plex-live) -> https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-5f07e9fdf313eb0041bbecda/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
   [DEAD] [quarantined: playlist only, HTTP 400 (failed the deep check 1x, last 2026-12-17T13:08:45Z)] [Spain] Cry Babies (source=samsung-tv-plus) -> https://jmp2.uk/stvp-ES4400005EJ
   [DEAD] [HTTP 441] [Germany] DMAX (Germany) HD (576p) (source=iptv-org) -> https://wer.hopslan.com/dmaxX/index.m3u8
   [DEAD] [HTTP 404] [Italy] Donna Shopping Tv (source=free-tv) -> https://5f22d76e220e1.streamlock.net/fascinotv/fascinotv/playlist.m3u8
@@ -375,12 +388,12 @@ quarantined: variant HTTP 403 (failed the deep check 2x, last 2026-12-15T01:43:1
   [DEAD] [HTTP 404] [Poland] Cartoon Classics (Poland) (source=iptv-org) -> https://daiconnect.com/live/hls/tvup/rk-cartoonclassics/578f4b7eb725168349ec0af81b21d388/index.m3u8
   [DEAD] [html page, not a stream] [International] Cartoon Club (source=xtemus) -> https://playlist.xtemus.com/play.php?ch=t256y454t415c41586s20353
   [DEAD] [HTTP 404] [USA] Cartoon Network/Adult Swim (source=aria-plus) -> http://23.237.104.106:8080/USA_CARTOON_NETWORK/index.m3u8
-  [DEAD] [HTTP 404] [USA] Cartoon Network Latin America South Atlantic (1080p) (source=iptv-org) -> http://158.172.217.18:8000/play/a03a/index.m3u8
   [DEAD] [HTTP 404] [International] Cartoon Network/Toomani Extras (source=aria-plus) -> https://mci01.nive.live/8/index.m3u8
   [DEAD] [HTTP 404] [Iran] Lenz Animation (source=aria-plus) -> https://lenz.splus.ir/PLTV/88888888/224/3221227043/1.m3u8
   [DEAD] [HTTP 404] [USA] Lost Cartoon Treasures (480p) (source=iptv-org) -> https://playout.vidiyo.com/api/v1/streams/5102dc262c0f002feeae12cb460b930e92c05996e6aab9a08d48a72b103759df/playlist/480p.m3u8
   [DEAD] [quarantined: html page, not a stream (failed the deep check 1x, last 2026-12-17T13:08:45Z)] [Brazil] NickOnline Bob Esponja (720p) [Not 24/7] (source=iptv-org) -> https://bob.x1co.com.br/hls/stream.m3u8
   [DEAD] [HTTP 404] [Brazil] Retro Cartoon (720p) (source=iptv-org) -> https://stmv1.video.brstream.com.br/retrotv/retrotv/chunklist_w1069200121.m3u8
+  [DEAD] [HTTP 404] [Dominican Republic] Tiguerito TV (720p) [Not 24/7] (source=iptv-org) -> https://ss2.tvrdomi.com:1936/tigueritostv/tigueritostv/playlist.m3u8
   [DEAD] [HTTP 404] [International] Toon Disney (source=aria-plus) -> https://mci01.nive.live/29/index.m3u8
   [DEAD] [HTTP 404] [Mexico] Toon Goggles (source=plex-live) -> https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-5eea605574085f0040ddc794/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
   [DEAD] [HTTP 404] [Spain] Toon Goggles (source=plex-live) -> https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-5eea605574085f0040ddc794/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
@@ -414,7 +427,6 @@ quarantined: variant HTTP 403 (failed the deep check 2x, last 2026-12-15T01:43:1
   [DEAD] [HTTP 404] [Italy] AB Channel (source=free-tv) -> https://tsw.streamingwebtv24.it:1936/abchanneltv/abchanneltv/playlist.m3u8
   [DEAD] [HTTP 404] [Italy] Abc Tv (source=free-tv) -> https://diretta.arcapuglia.it:8080/live/abctv/index.m3u8
   [DEAD] [html page, not a stream] [Paraguay] ABC TV Ⓨ (source=free-tv) -> https://www.youtube.com/user/canalabctv/live
-  [DEAD] [HTTP 404] [Peru] ABTelevision (720p) (source=iptv-org) -> https://live-evg8.tv360.bitel.com.pe/bitel/abctelevisionSRT/playlist.m3u8
   [DEAD] [HTTP 404] [Argentina] ABTV Bariloche (source=iptv-org) -> https://videostream.shockmedia.com.ar/hls/abtvbariloche/abtvbariloche.m3u8
   [DEAD] [quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-17T13:08:45Z)] [Spain] Acción - Rakuten TV (source=samsung-tv-plus) -> https://jmp2.uk/stvp-ES2600004BD
   [DEAD] [quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-17T13:08:45Z)] [Austria] Actionfilme - Rakuten TV (source=samsung-tv-plus) -> https://jmp2.uk/stvp-AT26000054S
@@ -423,6 +435,7 @@ quarantined: variant HTTP 403 (failed the deep check 2x, last 2026-12-15T01:43:1
   [DEAD] [HTTP 404] [Spain] Actualidad 360 (source=plex-live) -> https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-682510ec0f741b077c360512/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
   [DEAD] [HTTP 404] [Cyprus] Ada TV (source=iptv-org) -> https://yayin1.canlitv.fun/live/kibrisadatv.stream/playlist.m3u8
   [DEAD] [HTTP 404] [France] ADRENALINE SPICA LIFE (source=plex-live) -> https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-6a285269915c7c0d3211be8b/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
+  [DEAD] [HTTP 404] [Portugal] ADtv Ⓢ (source=free-tv) -> https://playout172.livextend.cloud/liveiframe/_definst_/ngrp:liveartvabr_abr/playlist.m3u8
   [DEAD] [HTTP 404] [France] Africanews (source=openstream) -> https://c3c275b999764df8a2dd55ffe2996818.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6576/bitok/eyJzdGlkIjoiOTU0NDAyODQtOTU0My00Yzc2LThmZjQtNDRhY2YwYmQxYTYwIiwibWt0IjoicGwiLCJjaCI6NjYwNiwicHRmIjo1fQ==/26036/africanews-en.m3u8
   [DEAD] [html page, not a stream] [France] Africanews Ⓨ (source=free-tv) -> https://www.youtube.com/c/Africanewsfr/live
   [DEAD] [quarantined: HTTP 404 (failed the deep check 1x, last 2026-12-15T01:43:18Z)] [Paraguay] AGR FM TV (720p) (source=iptv-org) -> https://tigocloud.desdeparaguay.net/agrtv/agrtv/playlist.m3u8
@@ -433,14 +446,11 @@ quarantined: variant HTTP 403 (failed the deep check 2x, last 2026-12-15T01:43:1
   [DEAD] [html page, not a stream] [South Korea] All the K-Pop Ⓨ (source=free-tv) -> https://www.youtube.com/c/ALLTHEKPOP/live
   [DEAD] [quarantined: HTTP 404 (failed the deep check 2x, last 2026-12-17T13:08:45Z)] [Brazil] Amazon Sat (1080p) (source=iptv-org) -> https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8
   [DEAD] [HTTP 404] [Peru] América Televisión (source=aria-plus) -> http://45.173.72.12:8002/AMERICATV/index.m3u8
-  [DEAD] [HTTP 404] [Mexico] Andromeda (source=plex-live) -> https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-656236cc5dbccec83a87b647/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
-  [DEAD] [HTTP 404] [Spain] Andromeda (source=plex-live) -> https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-656236cc5dbccec83a87b647/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
   [DEAD] [HTTP 404] [Italy] Antenna 3 Veneto Nord Est (source=free-tv) -> https://59d7d6f47d7fc.streamlock.net/antennatreveneto/antennatreveneto.stream/playlist.m3u8
   [DEAD] [quarantined: HTTP 404 (failed the deep check 1x, last 2026-12-17T13:08:45Z)] [Venezuela] Anzoategui TV (360p) [Not 24/7] (source=iptv-org) -> https://vcp2.myplaytv.com/anzoateguitv/anzoateguitv/playlist.m3u8
   [DEAD] [HTTP 404] [Azerbaijan] ARB (source=aria-plus) -> https://raw.githubusercontent.com/UzunMuhalefet/streams/main/myvideo-az/arb.m3u8
   [DEAD] [HTTP 404] [Azerbaijan] ARB 24 (source=aria-plus) -> https://raw.githubusercontent.com/UzunMuhalefet/streams/main/myvideo-az/arb-24.m3u8
   [DEAD] [HTTP 404] [Azerbaijan] ARB Gunes (source=aria-plus) -> https://raw.githubusercontent.com/UzunMuhalefet/streams/main/myvideo-az/arb-gunes.m3u8
-  [DEAD] [HTTP 404] [Spain] Archivos Forenses (source=plex-live) -> https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-656fbd05cb7e8e6a9bc3f372/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
   [DEAD] [html page, not a stream] [Argentina] Argentina 12 Ⓨ (source=free-tv) -> https://www.youtube.com/c/IPNoticiasEnVivo/live
   [DEAD] [HTTP 404] [Italy] Aristanis SuperTv (source=free-tv) -> https://video2.azotosolutions.com:1936/supertvoristano/supertvoristano/playlist.m3u8
   [DEAD] [HTTP 404] [Peru] Arpegio TV (720p) (source=iptv-org) -> https://live-evg8.tv360.bitel.com.pe/bitel/arpegioSRT/playlist.m3u8
@@ -496,10 +506,16 @@ quarantined: variant HTTP 403 (failed the deep check 2x, last 2026-12-15T01:43:1
   [DEAD] [HTTP 404] [Brazil] Conexao TV (source=nexonic-iptv) -> https://5ffab78b24f94.streamlock.net/conexaotv/conexaotv/playlist.m3u8
   [DEAD] [html page, not a stream] [Taiwan] Congress Channel 1 Ⓨ (source=free-tv) -> https://www.youtube.com/watch?v=x6XVbD7Ln78
   [DEAD] [html page, not a stream] [Taiwan] Congress Channel 2 Ⓨ (source=free-tv) -> https://www.youtube.com/watch?v=Lj8OWF6nzcg
+  [DEAD] [HTTP 404] [Chile] Cooperativa (720p) (source=iptv-org) -> https://unlimited1-cl-isp.dps.live/coopetv/coopetv.smil/playlist.m3u8
+  [DEAD] [HTTP 404] [Spain] Cosmic Frontiers (source=plex-live) -> https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-635c61cc797a33fa4193cc93/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
+  [DEAD] [HTTP 404] [France] Cosmic Frontiers (source=plex-live) -> https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-635c61cc797a33fa4193cc93/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
+  [DEAD] [HTTP 404] [Spain] Crimen Y Historia (source=plex-live) -> https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-67200026769d5ec4bf51d63e/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
+  [DEAD] [HTTP 404] [Spain] Crímenes Reales (source=plex-live) -> https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-69a1fe1b0f8d297b3f6ac0f0/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
   [DEAD] [html page, not a stream] [Argentina] Crónica TV Ⓨ (source=free-tv) -> https://www.youtube.com/c/cronicatv/live
   [DEAD] [HTTP 404] [Czechia] CS Mystery (source=aria-plus) -> https://sktv.mxnticek.eu/new/stream.php?ch=CS+Mystery
   [DEAD] [html page, not a stream] [Taiwan] CTV (中視) Ⓨ (source=free-tv) -> https://www.youtube.com/c/twctvnews/live
   [DEAD] [HTTP 400] [Spain] Cuatro (source=free-tv) -> https://livehlsdai-i.akamaihd.net/hls/live/571643/cuatro/bitrate_1.m3u8
+  [DEAD] [HTTP 404] [Spain] Curro Jimenez (source=plex-live) -> https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-66840707cd6f1d3940941153/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
   [DEAD] [HTTP 444] [International] CVM (Jamaica) (source=aria-plus) -> http://1tv41.icu:8080/5ZCJFs/416986/66371
   [DEAD] [HTTP 404] [Slovakia] Dajto (source=aria-plus) -> https://sktv.mxnticek.eu/new/stream.php?ch=Dajto
   [DEAD] [quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-17T13:08:45Z)] [Austria] Dating hinter Gittern (source=samsung-tv-plus) -> https://jmp2.uk/stvp-AT30000053R
@@ -522,16 +538,24 @@ quarantined: variant HTTP 403 (failed the deep check 2x, last 2026-12-15T01:43:1
   [DEAD] [HTTP 400] [Denmark] DR 1 (source=aria-plus) -> http://212.10.107.47:9981/stream/channelid/1548418828?profile=pass
   [DEAD] [HTTP 400] [Denmark] DR 2 (source=aria-plus) -> http://212.10.107.47:9981/stream/channelid/20794524?profile=pass
   [DEAD] [HTTP 400] [Denmark] DR Ramasjang (source=aria-plus) -> http://212.10.107.47:9981/stream/channelid/1571785928?profile=pass
+  [DEAD] [HTTP 404] [France] Drive TV (source=plex-live) -> https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-69a1faf70f8d297b3f6ac0ec/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
   [DEAD] [quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-17T13:08:45Z)] [Spain] DW (source=samsung-tv-plus) -> https://jmp2.uk/stvp-ES1300001QC
   [DEAD] [HTTP 404] [Italy] è Tv Umbria (source=free-tv) -> https://live.ipstream.it/etvumbria/etvumbria.stream/playlist.m3u8
+  [DEAD] [HTTP 404] [France] Echos du Monde (source=plex-live) -> https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-685f1784a7111a932d28f1aa/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
   [DEAD] [HTTP 404] [Peru] ECO Television (720p) (source=iptv-org) -> https://live-evg11.tv360.bitel.com.pe/bitel/ecotv/playlist.m3u8
-  [DEAD] [html page, not a stream] [Dominican Republic] Ecos Canal 57 (1080p) (source=iptv-org) -> https://live.obitv.com.do/canal57.m3u8
+  [DEAD] [HTTP 404] [Mexico] Eddie's Wonderland (source=plex-live) -> https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-618ab2f275913b296fbe56dd/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
+  [DEAD] [HTTP 404] [Spain] Eddie's Wonderland (source=plex-live) -> https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-618ab2f275913b296fbe56dd/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
+  [DEAD] [HTTP 404] [France] Eddie's Wonderland (source=plex-live) -> https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-618ab2f275913b296fbe56dd/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
   [DEAD] [quarantined: playlist only, HTTP 400 (failed the deep check 1x, last 2026-12-17T13:08:45Z)] [Spain] El Confidencial (source=samsung-tv-plus) -> https://jmp2.uk/stvp-ESBC1400001L8
   [DEAD] [html page, not a stream] [Argentina] El Destape Ⓨ (source=free-tv) -> https://www.youtube.com/c/eldestapetv/live
+  [DEAD] [HTTP 404] [Spain] El Mueble (source=plex-live) -> https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-693cb1af58076a970420f591/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
   [DEAD] [quarantined: playlist only, HTTP 400 (failed the deep check 1x, last 2026-12-17T13:08:45Z)] [Spain] El País (source=samsung-tv-plus) -> https://jmp2.uk/stvp-ESBC39000033J
   [DEAD] [quarantined: playlist only, HTTP 404 (failed the deep check 2x, last 2026-12-18T12:50:30Z)] [Chile] El Pingüino TV (source=free-tv) -> https://redirector.rudo.video/hls-video/339f69c6122f6d8f4574732c235f09b7683e31a5/pinguinotv/pinguinotv.smil/playlist.m3u8
   [DEAD] [quarantined: empty HLS playlist (failed the deep check 2x, last 2026-12-15T01:43:18Z)] [Argentina] El Trece (source=aria) -> https://live-01-02-eltrece.vodgc.net/eltrecetv/index.m3u8
+  [DEAD] [HTTP 404] [Mexico] Emoción Atres (source=plex-live) -> https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-65f0df2a926fdb0e3f8d68b6/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
+  [DEAD] [HTTP 404] [France] Emotion' L (source=plex-live) -> https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-6490e06718a55242eea9598f/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
   [DEAD] [html page, not a stream] [Argentina] Encuentro Ⓨ Ⓖ (source=free-tv) -> https://www.youtube.com/user/encuentro/live
+  [DEAD] [HTTP 404] [France] Enquêtes de Choc (source=plex-live) -> https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-63ae180c6d1144b79ce121d7/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
   [DEAD] [HTTP 404] [Italy] Entella Tv (source=free-tv) -> https://5f22d76e220e1.streamlock.net:443/EntellaTV/EntellaTV/playlist.m3u8
   [DEAD] [HTTP 404] [Italy] Entella TV (720p) [Not 24/7] (source=iptv-org) -> https://5f22d76e220e1.streamlock.net/EntellaTV/EntellaTV/playlist.m3u8
   [DEAD] [HTTP 404] [Chile] EPA! TV (source=nexonic-iptv) -> https://v4.tustreaming.cl/edusauriotv/index.m3u8
@@ -544,85 +568,62 @@ quarantined: variant HTTP 403 (failed the deep check 2x, last 2026-12-15T01:43:1
   [DEAD] [quarantined: variant HTTP 404 (failed the deep check 1x, last 2026-12-17T13:08:45Z)] [Italy] Espansione Tv (source=free-tv) -> https://srvx1.selftv.video/espansione/smil:live.smil/playlist.m3u8
   [DEAD] [quarantined: HTTP 404 (failed the deep check 1x, last 2026-12-15T01:43:18Z)] [Finland] Eveo (720p) [Not 24/7] (source=iptv-org) -> https://live-fi.tvkaista.net/eveo/live.m3u8?hd=true
   [DEAD] [HTTP 404] [Peru] Exitosa TV (source=aria-plus) -> http://45.173.72.12:8002/EXITOSA/index.m3u8
+  [DEAD] [HTTP 404] [Mexico] FailArmy (source=plex-live) -> https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-5f170d62b898490041b4936e/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
+  [DEAD] [HTTP 404] [Spain] FailArmy (source=plex-live) -> https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-5f170d62b898490041b4936e/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
+  [DEAD] [HTTP 404] [France] FailArmy (source=plex-live) -> https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-5f170d62b898490041b4936e/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
   [DEAD] [HTTP 404] [Italy] Fano TV (1080p) (source=iptv-org) -> https://5cbd3bc28341f.streamlock.net:444/fanotv_live/_definst_/43DA-3923-9C72-4E9F/playlist.m3u8
   [DEAD] [quarantined: connection refused (failed the deep check 2x, last 2026-12-15T01:43:18Z)] [Dominican Republic] Farovisión (720p) (source=openstream) -> https://streamtv.intervenhosting.net:3754/hybrid/play.m3u8
   [DEAD] [quarantined: HTTP 404 (failed the deep check 1x, last 2026-12-15T01:43:18Z)] [Italy] Fascino Tv (source=free-tv) -> https://64b16f23efbee.streamlock.net/canale157/canale157/playlist.m3u8
   [DEAD] [HTTP 400] [Spain] FDF (source=free-tv) -> https://mdslivehls-i.akamaihd.net/hls/live/571650/fdf/bitrate_1.m3u8
   [DEAD] [quarantined: empty HLS playlist (failed the deep check 1x, last 2026-12-15T01:43:18Z)] [Hungary] Fehervar TV (360p) (source=iptv-org) -> https://cloudfront44.lexanetwork.com:1344/freerelay/fehervartv.sdp/playlist.m3u8
+  [DEAD] [HTTP 458] [Norway] Fem (source=aria-plus) -> http://line.iptvhunt.com:80/play/live.php?mac=00%3A1A%3A79%3A53%3A70%3A7D&stream=306388&extension=ts&play_token=pxL4YyP3Nj
+  [DEAD] [HTTP 404] [France] FilmRise Binge Watch (source=plex-live) -> https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-65e9d0ad8fe4ef7053c3c871/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
+  [DEAD] [HTTP 404] [Mexico] FilmRise Crimenes Verdaderos (source=plex-live) -> https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-65ec577c39fd1025c2acd277/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
+  [DEAD] [HTTP 404] [Spain] FilmRise Sci-Fi (source=plex-live) -> https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-65e9d0ad8fe4ef7053c3c872/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
+  [DEAD] [HTTP 404] [France] FilmRise Série Populaire (source=plex-live) -> https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-65e9d0ad8fe4ef7053c3c870/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
   [DEAD] [quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-17T13:08:45Z)] [Italy] Foodnetwork (source=samsung-tv-plus) -> https://jmp2.uk/stvp-IT90001094
+  [DEAD] [HTTP 404] [Nigeria] Fortis TV (source=iptv-org) -> https://stream.fortistv.com/hls/fortis-news/index.m3u8
   [DEAD] [html page, not a stream] [France] France Inter Ⓨ (source=free-tv) -> https://www.youtube.com/c/FranceInter/live
   [DEAD] [html page, not a stream] [France] franceinfo: Ⓨ (source=free-tv) -> https://www.youtube.com/c/franceinfo/live
+  [DEAD] [HTTP 404] [Mexico] FreeTV Acción (source=plex-live) -> https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-608b7094a09205002da4f291/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
+  [DEAD] [HTTP 404] [Mexico] FreeTV Banda (source=plex-live) -> https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-623954128ed2b3b15baecb2c/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
+  [DEAD] [HTTP 404] [Spain] FreeTV Banda (source=plex-live) -> https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-691d5cba3cc0cf773fb6ac67/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
+  [DEAD] [HTTP 404] [Mexico] FreeTV Clásico (source=plex-live) -> https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-691d582984325d49bfa06ab2/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
+  [DEAD] [HTTP 404] [Spain] FreeTV Clásico (source=plex-live) -> https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-631bbc79a273cc38add9e5e1/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
+  [DEAD] [HTTP 404] [Mexico] FreeTV Estelar (source=plex-live) -> https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-6018913ea15130002b284193/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
+  [DEAD] [HTTP 404] [Mexico] FreeTV Live (source=plex-live) -> https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-6018913ea15130002b28418f/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
+  [DEAD] [HTTP 404] [Mexico] FreeTV Sureño (source=plex-live) -> https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-691d5ab9a6537ef50c36bae7/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
+  [DEAD] [HTTP 404] [France] Fréquence Novelas (source=plex-live) -> https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-6490e6ae18a55242eea95997/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
   [DEAD] [HTTP 404] [Finland] Frii (source=free-tv) -> https://live-fi.tvkaista.net/frii/live.m3u8?src=freetv
   [DEAD] [HTTP 404] [Norway] Frikanalen (720p) (source=iptv-org) -> https://frikanalen.no/stream/index.m3u8
+  [DEAD] [HTTP 404] [Mexico] FUEL TV (source=plex-live) -> https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-6a951958f534d4312a699c27/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
+  [DEAD] [HTTP 404] [Spain] FUEL TV (source=plex-live) -> https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-62ffc5cfa6cad6f2991745c2/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
+  [DEAD] [HTTP 404] [France] FUEL TV (source=plex-live) -> https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-62ffc5cfa6cad6f2991745c2/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
   [DEAD] [HTTP 400] [Brazil] Futura (source=free-tv) -> http://168.197.104.22/FUTURA/index.m3u8
   [DEAD] [HTTP 400] [Poland] FX (source=aria-plus) -> https://tvh.cyn.cz/stream/channelid/560930701?profile=pass
   [DEAD] [quarantined: HTTP 404 (failed the deep check 1x, last 2026-12-17T13:08:45Z)] [South Korea] G1 TV (source=free-tv) -> http://61.82.49.4:1935/live/_definst_/tv.stream/playlist.m3u8
   [DEAD] [html page, not a stream] [Somalia] Galmudug TV Ⓨ (source=free-tv) -> https://www.youtube.com/channel/UCaEZkCJVKUoQNK42y-bC2Uw/live
+  [DEAD] [HTTP 404] [Mexico] Galxy TV (source=plex-live) -> https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-621672e42c2627c068e73ad8/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
+  [DEAD] [HTTP 404] [Spain] Galxy TV (source=plex-live) -> https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-621672e42c2627c068e73ad8/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
+  [DEAD] [HTTP 404] [France] Galxy TV (source=plex-live) -> https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-621672e42c2627c068e73ad8/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
   [DEAD] [quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-17T13:08:45Z)] [Italy] Gambero Rosso (source=samsung-tv-plus) -> https://jmp2.uk/stvp-IT500011RG
   [DEAD] [HTTP 404] [Costa Rica] Garabito TV (720p) (source=iptv-org) -> https://59ef525c24caa.streamlock.net/garabitoTV/garabitotv/playlist.m3u8
   [DEAD] [HTTP 404] [Indonesia] Garuda TV (1080p) (source=iptv-org) -> https://hgmtv.com:19360/garudatvlivestreaming/garudatvlivestreaming.m3u8
+  [DEAD] [HTTP 404] [Mexico] Gata Salvaje (source=plex-live) -> https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-67c24d5a45ae99120c07158c/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
+  [DEAD] [HTTP 404] [Spain] Gata Salvaje (source=plex-live) -> https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-67c24d5a45ae99120c07158c/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
   [DEAD] [HTTP 404] [Paraguay] Gen (480p) (source=openstream) -> https://gentvpeer.desdeparaguay.net/gentvpeer/gentv_py_baja/playlist.m3u8
   [DEAD] [HTTP 404] [Peru] Global Televisión (source=aria-plus) -> http://45.173.72.12:8002/GLOBALTV/index.m3u8
   [DEAD] [HTTP 404] [Italy] GS Channel (source=free-tv) -> https://rst.saiuzwebnetwork.it:8081/retereggio/index.m3u8
+  [DEAD] [HTTP 404] [Spain] H2O & Friends (source=plex-live) -> https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-6a63ab81a1deb5624927c631/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
+  [DEAD] [HTTP 404] [France] H2O & Friends (source=plex-live) -> https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-6a63a9c6a1deb5624927c62d/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
   [DEAD] [HTTP 404] [Hungary] Hegyvidék TV (Buda TV) (source=free-tv) -> http://budatv.streaming.aiproduction.hu/playlist.m3u
   [DEAD] [quarantined: HTTP 404 (failed the deep check 1x, last 2026-12-15T01:43:18Z)] [Finland] Hero (source=free-tv) -> https://live-fi.tvkaista.net/hero/live.m3u8?src=freetv
-  [DEAD] [HTTP 404] [South Korea] HLAJ-DTV (352p) [Not 24/7] (source=iptv-org) -> https://wowza.jejumbc.com/live/tv_jejumbc/playlist.m3u8
-  [DEAD] [quarantined: HTTP 404 (failed the deep check 1x, last 2026-12-17T13:08:45Z)] [South Korea] HLCG-DTV (source=iptv-org) -> https://media.g1tv.co.kr/live/_definst_/tv.stream/playlist.m3u8
-  [DEAD] [html page, not a stream] [Somalia] Horn Cable TV Ⓨ (source=free-tv) -> https://www.youtube.com/@HornCableTV1/live
-  [DEAD] [HTTP 404] [Croatia] HRT 3 (source=free-tv) -> https://webtvstream.bhtelecom.ba/hls9/hrt3_1200.m3u8
-  [DEAD] [html page, not a stream] [Croatia] HRT 4 Ⓨ (source=free-tv) -> https://www.youtube.com/@HRT_vijesti/live
-  [DEAD] [quarantined: HTTP 404 (failed the deep check 2x, last 2026-12-18T12:50:30Z)] [Vietnam] HTV7 (720p) (source=iptv-org) -> https://dethich.pw/htv7/index.m3u8
-  [DEAD] [quarantined: HTTP 404 (failed the deep check 1x, last 2026-12-15T01:43:18Z)] [Romania] Hunedoara 1 (480p) [Not 24/7] (source=iptv-org) -> https://netstreaming.eu/hd1.m3u8
-  [DEAD] [html page, not a stream] [Spain] IB3 Global Ⓨ (source=free-tv) -> https://www.youtube.com/c/ib3/live
-  [DEAD] [HTTP 404] [USA] iCC+ (source=aria-plus) -> https://icchls.wns.live/hls/stream.m3u8
-  [DEAD] [HTTP 404] [Iran] Ifilm Farsi (source=aria-plus) -> https://lenz.splus.ir/PLTV/88888888/224/3221226842/1.m3u8
-  [DEAD] [HTTP 404] [Iran] IRIB Aflak (Lorestan) (source=aria-plus) -> https://lenz.splus.ir/PLTV/88888888/224/3221226675/1.m3u8
-  [DEAD] [HTTP 404] [Iran] IRIB Amoozesh (source=aria-plus) -> https://lenz.splus.ir/PLTV/88888888/224/3221226151/1.m3u8
-  [DEAD] [HTTP 404] [Iran] IRIB Baran (source=aria-plus) -> https://lenz.splus.ir/PLTV/88888888/224/3221226902/1.m3u8
-  [DEAD] [HTTP 404] [Iran] IRIB Fars (source=aria-plus) -> https://lenz.splus.ir/PLTV/88888888/224/3221226701/1.m3u8
-  [DEAD] [HTTP 404] [Iran] IRIB Ghazvin (source=aria-plus) -> https://lenz.splus.ir/PLTV/88888888/224/3221226888/1.m3u8
-  [DEAD] [HTTP 404] [Iran] IRIB Kerman (source=aria-plus) -> https://lenz.splus.ir/PLTV/88888888/224/3221226856/1.m3u8
-  [DEAD] [HTTP 404] [Iran] IRIB Kurdistan (source=aria-plus) -> https://lenz.splus.ir/PLTV/88888888/224/3221226647/1.m3u8
-  [DEAD] [HTTP 404] [Iran] IRIB Mostanad (source=aria-plus) -> https://lenz.splus.ir/PLTV/88888888/224/3221226901/1.m3u8
-  [DEAD] [HTTP 404] [Iran] IRIB Namayesh (source=aria-plus) -> https://lenz.splus.ir/PLTV/88888888/224/3221226148/1.m3u8
-  [DEAD] [HTTP 404] [Iran] IRIB Nasim (source=aria-plus) -> https://lenz.splus.ir/PLTV/88888888/224/3221226653/1.m3u8
-  [DEAD] [HTTP 404] [Iran] IRIB Ofogh (source=aria-plus) -> https://lenz.splus.ir/PLTV/88888888/224/3221226143/1.m3u8
-  [DEAD] [HTTP 404] [Iran] IRIB Omid (source=aria-plus) -> https://lenz.splus.ir/PLTV/88888888/224/3221226159/1.m3u8
-  [DEAD] [HTTP 404] [Iran] IRIB Sahand (source=aria-plus) -> https://lenz.splus.ir/PLTV/88888888/224/3221226423/1.m3u8
-  [DEAD] [HTTP 404] [Iran] IRIB Salamat (source=aria-plus) -> https://lenz.splus.ir/PLTV/88888888/224/3221226152/1.m3u8
-  [DEAD] [HTTP 404] [Iran] IRIB Sepehr (source=aria-plus) -> https://lenz.splus.ir/PLTV/88888888/224/3221226161/1.m3u8
-  [DEAD] [HTTP 404] [Iran] IRIB Tabarestan (Mazandaran) (source=aria-plus) -> https://lenz.splus.ir/PLTV/88888888/224/3221226786/1.m3u8
-  [DEAD] [HTTP 404] [Iran] IRIB Tamasha (source=aria-plus) -> https://lenz.splus.ir/PLTV/88888888/224/3221226879/1.m3u8
-  [DEAD] [HTTP 404] [Iran] IRIB Tehran (source=aria-plus) -> https://lenz.splus.ir/PLTV/88888888/224/3221226141/1.m3u8
-  [DEAD] [HTTP 404] [Iran] IRIB TV4 (source=aria-plus) -> https://lenz.splus.ir/PLTV/88888888/224/3221226140/1.m3u8
-  [DEAD] [HTTP 404] [Iran] IRIB Varzesh (Backup) (source=aria-plus) -> https://lenz.splus.ir/PLTV/88888888/224/3221226845/1.m3u8
-  [DEAD] [HTTP 404] [Iran] IRIB West Azarbayjan (source=aria-plus) -> https://lenz.splus.ir/PLTV/88888888/224/3221226800/1.m3u8
-  [DEAD] [HTTP 404] [Iran] IRINN (source=aria-plus) -> https://lenz.splus.ir/PLTV/88888888/224/3221226142/1.m3u8
-  [DEAD] [HTTP 404] [Italy] Italia 8 Prestige (source=free-tv) -> https://5f22d76e220e1.streamlock.net/italia8prestige/italia8prestige/playlist.m3u8
-  [DEAD] [HTTP 404] [Italy] Italia Channel (source=free-tv) -> https://stream1.aswifi.it/italiachannel/stream/index.m3u8
-  [DEAD] [HTTP 404] [Bangladesh] JA TV (source=BDIX-IPTV) -> https://dish.porosh.com.bd/hls/jtvnews.m3u8
-  [DEAD] [HTTP 404] [Mexico] JAIL (source=plex-live) -> https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-6ab56966177d989ab41dfd51/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
-  [DEAD] [HTTP 404] [Spain] JAIL (source=plex-live) -> https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-6ab56313177d989ab41dfd3b/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
-  [DEAD] [HTTP 404] [France] JAIL (source=plex-live) -> https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-6ab5681e177d989ab41dfd4d/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
-  [DEAD] [HTTP 404] [Mexico] JAIL en Español (source=plex-live) -> https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-6ab3fd895364aa237719542b/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
-  [DEAD] [HTTP 404] [Spain] JAIL en Español (source=plex-live) -> https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-6ab3fcd55364aa2377195429/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
-  [DEAD] [HTTP 404] [France] JDS.TV (source=plex-live) -> https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-6a2325c47928efd63cf15995/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
-  [DEAD] [HTTP 444] [International] JNN (Jamaica) (source=aria-plus) -> http://1tv41.icu:8080/5ZCJFs/416986/99566
-  [DEAD] [HTTP 404] [Indonesia] Jogja TV (720p) [Not 24/7] (source=iptv-org) -> https://stream.jogjatv.co.id/jtvlive/stream/index.m3u8
-  [DEAD] [html page, not a stream] [Slovakia] JOJ (source=aria-plus) -> https://sktv.mxnticek.eu/new/stream.php?ch=JOJ
-  [DEAD] [HTTP 404] [Slovakia] JOJ 24 (source=aria-plus) -> https://sktv.mxnticek.eu/new/stream.php?ch=JOJ+24
-  [DEAD] [HTTP 400] [Czechia] JOJ Family (source=aria-plus) -> http://tvh.cyn.cz/stream/channelid/1693764695?profile=pass
-  [DEAD] [HTTP 404] [Czechia] JOJ Family Ⓢ (source=aria-plus) -> https://sktv.mxnticek.eu/new/stream.php?ch=JOJ+Family
-  [DEAD] [HTTP 404] [Slovakia] JOJ Plus (source=aria-plus) -> https://sktv.mxnticek.eu/new/stream.php?ch=JOJ+Plus
-  [DEAD] [HTTP 404] [Slovakia] Jojko (source=aria-plus) -> https://sktv.mxnticek.eu/new/stream.php?ch=Jojko
-  [DEAD] [HTTP 404] [Mexico] Journy (source=plex-live) -> https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-60a9d105d162b9002d05a60c/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
-  [DEAD] [HTTP 404] [Spain] Journy (source=plex-live) -> https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-60a9d105d162b9002d05a60c/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
-  [DEAD] [HTTP 404] [France] Journy (source=plex-live) -> https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-60a9d105d162b9002d05a60c/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
-  [DEAD] [HTTP 404] [South Korea] JTV TV (source=free-tv) -> https://61ff3340258d2.streamlock.net/jtv_live/myStream/playlist.m3u8
-  ... and 2339 more dead links (see report.json).
+  [DEAD] [HTTP 404] [Spain] Historia Y Vida (source=plex-live) -> https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-671ff7a5769d5ec4bf51d63a/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
+  [DEAD] [HTTP 404] [Mexico] Historias de Corazón (source=plex-live) -> https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-6977ff0c5d94f0bdc7bdd994/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
+  ... and 2509 more dead links (see report.json).
 
 ----------------------------------------------------------------------------------------
-4. UNVERIFIED LINKS (7145)
+4. UNVERIFIED LINKS (6686)
 ----------------------------------------------------------------------------------------
   [UNVERIFIED] [HTTP 403] [USA] [2. Bundesliga] Hannover 96 vs 1. FC Kaiserslautern | Disney+ (TVF90) (source=doms9) -> https://2.ftlly.com:443/disney3/mono.m3u8?token=%5Bredacted%5D
   [UNVERIFIED] [HTTP 403] [USA] [2. Bundesliga] Hannover 96 vs 1. FC Kaiserslautern | Fox Sports | OP2 (TVF90) (source=doms9) -> https://11.ftlly.com:443/foxsports/mono.m3u8?token=%5Bredacted%5D
@@ -675,12 +676,12 @@ quarantined: variant HTTP 403 (failed the deep check 2x, last 2026-12-15T01:43:1
   [UNVERIFIED] [HTTP 403] [Brazil] Band Sports (1080p) (source=iptv-org) -> https://cdn-5.nxplay.com.br/BAND_SPORTS/index.m3u8
   [UNVERIFIED] [HTTP 403] [Qatar] beIN 4K (2160p) (source=iptv-org) -> http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_4k_hdr/index.m3u8
   [UNVERIFIED] [HTTP 403] [Qatar] beIN Gourmet (720p) (source=iptv-org) -> http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_gourmet_hd/index.m3u8
-  [UNVERIFIED] [OSError] [Turkey] beIN Sports 1 (source=aria-plus) -> http://213.254.130.173:9999/stream/test/bein1/master.m3u8
+  [UNVERIFIED] [TimeoutError] [Turkey] beIN Sports 1 (source=aria-plus) -> http://213.254.130.173:9999/stream/test/bein1/master.m3u8
   [UNVERIFIED] [SSLError] [Australia] beIN Sports 1 (source=aria-plus) -> https://hls107.streamcollecting.cc/beINSports1AU/index.m3u8
   [UNVERIFIED] [HTTP 403] [Qatar] beIN Sports 1 (720p) (source=iptv-org) -> http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8
   [UNVERIFIED] [HTTP 403] [Qatar] beIN Sports 1 France (1080p) (source=iptv-org) -> http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8
   [UNVERIFIED] [HTTP 403] [Turkey] beIN Sports 1 Turk (1080p) (source=iptv-org) -> http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8
-  [UNVERIFIED] [OSError] [Turkey] beIN Sports 2 (source=aria-plus) -> http://213.254.130.173:9999/stream/test/bein2/master.m3u8
+  [UNVERIFIED] [TimeoutError] [Turkey] beIN Sports 2 (source=aria-plus) -> http://213.254.130.173:9999/stream/test/bein2/master.m3u8
   [UNVERIFIED] [SSLError] [Australia] beIN Sports 2 (source=aria-plus) -> https://hls107.streamcollecting.cc/beINSports2AU/index.m3u8
   [UNVERIFIED] [HTTP 403] [Qatar] beIN Sports 2 (720p) (source=iptv-org) -> http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8
   [UNVERIFIED] [HTTP 403] [Qatar] beIN Sports 2 France (source=iptv-org) -> https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422
@@ -754,12 +755,10 @@ quarantined: variant HTTP 403 (failed the deep check 2x, last 2026-12-15T01:43:1
   [UNVERIFIED] [HTTP 403] [USA] [Copa de Francia] Riviera vs Monaco 1 (STRM85X) (source=doms9) -> https://99.envivos85x.beer:443/beines/mono.m3u8?token=%5Bredacted%5D
   [UNVERIFIED] [HTTP 403] [USA] [Copa de Francia] Riviera vs Monaco 2 (STRM85X) (source=doms9) -> https://99.envivos85x.beer:443/winplus/mono.m3u8?token=%5Bredacted%5D
   [UNVERIFIED] [HTTP 403] [USA] [Copa de la Reina] Logroño United vs FC Barcelona | Disney + (STRMXHD) (source=doms9) -> https://khala.futvivosk.com/global/disney21/index.m3u8?token=%5Bredacted%5D
-  [UNVERIFIED] [HTTP 403] [Spain] DAZN 1 (source=aria-plus) -> https://iptv.andrew999uk.com/live/USER1/kqgkhy0k2det/1339.ts
-  [UNVERIFIED] [HTTP 403] [Spain] DAZN 2 (source=aria-plus) -> https://iptv.andrew999uk.com/live/USER1/kqgkhy0k2det/1341.ts
-  [UNVERIFIED] [HTTP 403] [Spain] DAZN 3 (source=aria-plus) -> https://iptv.andrew999uk.com/live/USER1/kqgkhy0k2det/1343.ts
   [UNVERIFIED] [HTTP 403] [Austria] DAZN FAST+ (source=samsung-tv-plus) -> https://jmp2.uk/stvp-ATBC4700001JX
   [UNVERIFIED] [HTTP 403] [Germany] DAZN FAST+ (source=samsung-tv-plus) -> https://jmp2.uk/stvp-DEBC470000128
   [UNVERIFIED] [HTTP 403] [France] DAZN Lite (source=samsung-tv-plus) -> https://jmp2.uk/stvp-FR27000020Z
+  [UNVERIFIED] [HTTP 403] [International] DAZN Ringside (source=pluto-us) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/649b6898f2ec0000081a9460/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=37.7200&deviceLon=-122.4400&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
   [UNVERIFIED] [HTTP 429] [Bulgaria] Diema Sport (1080p) (source=iptv-org) -> https://cdn.bulgariatv.workers.dev/diemasport.m3u8
   [UNVERIFIED] [ConnectionRefusedError] [USA] DSports (1080p) (source=iptv-org) -> http://38.187.7.252:8000/play/a03d/index.m3u8
   [UNVERIFIED] [gaierror] [United Arab Emirates] Dubai Racing 1 (source=free-tv) -> https://dmisvthvll.cdn.mgmlcdn.com/events/smil:events.stream.smil/playlist.m3u8
@@ -771,7 +770,7 @@ quarantined: variant HTTP 403 (failed the deep check 2x, last 2026-12-15T01:43:1
   [UNVERIFIED] [TimeoutError] [Hungary] Duna World / M4+ Sport (source=free-tv) -> http://141.94.193.53:80/Duna_World_M4_Sport+_HD/index.m3u8
   [UNVERIFIED] [TimeoutError] [International] Duna World/M4 Sport+ (source=aria-plus) -> http://77.234.85.235:9981/stream/channelid/195242986?profile=pass
   [UNVERIFIED] [TimeoutError] [Hungary] Duna World / M4 Sport+ HD (source=aria-plus) -> http://5.223.51.162:9981/stream/channelid/590603902?profile=pass
-  [UNVERIFIED] [HTTP 403] [USA] [Dutch Eredivisie] GA Eagles vs Ajax 2 (FAWA) (source=doms9) -> https://rrty-sound.hunbiad.cn/rrty/sd-1-4552294_gqzm.m3u8?auth_key=1797784999-0-0-9f3e60c0c8f4eb82ea2c2a5a56909316&token=%5Bredacted%5D&device=4&platform=rrty
+  [UNVERIFIED] [HTTP 403] [USA] [Dutch Eredivisie] PSV vs PEC Zwolle 2 (FAWA) (source=doms9) -> https://rrty-sound.hunbiad.cn/rrty/sd-1-4552296_gqzm.m3u8?auth_key=1797796327-0-0-6eecc6d13ad1445fb0a981148aadec92&token=%5Bredacted%5D&device=4&platform=rrty
   [UNVERIFIED] [TimeoutError] [Poland] Eleven Sports 1 Ⓢ (source=free-tv) -> http://92.114.85.87:8002/play/a00e/index.m3u8
   [UNVERIFIED] [TimeoutError] [Poland] Eleven Sports 2 (1080p) (source=free-tv) -> http://92.114.85.87:8002/play/a00f/index.m3u8
   [UNVERIFIED] [TimeoutError] [Poland] Eleven Sports 3 (1080p) (source=free-tv) -> http://92.114.85.87:8002/play/a00g/index.m3u8
@@ -794,16 +793,12 @@ quarantined: variant HTTP 403 (failed the deep check 2x, last 2026-12-15T01:43:1
   [UNVERIFIED] [HTTP 403] [USA] [Eredivisie] Go Ahead Eagles vs Ajax 1 (STRM85X) (source=doms9) -> https://99.envivos85x.beer:443/disney11/mono.m3u8?token=%5Bredacted%5D
   [UNVERIFIED] [HTTP 403] [USA] [Eredivisie] Go Ahead Eagles vs Ajax 2 (STRM85X) (source=doms9) -> https://99.envivos85x.beer:443/espn4/mono.m3u8?token=%5Bredacted%5D
   [UNVERIFIED] [HTTP 403] [USA] [Eredivisie] GO Ahead Eagles vs Ajax | Disney+ (TVF90) (source=doms9) -> https://11.ftlly.com:443/disney15/mono.m3u8?token=%5Bredacted%5D
-  [UNVERIFIED] [HTTP 403] [USA] [Eredivisie] GO Ahead Eagles vs Ajax | Español 1 (LA18) (source=doms9) -> https://ewvz.fubo18.com/espn4/mono.m3u8?token=%5Bredacted%5D
-  [UNVERIFIED] [HTTP 403] [USA] [Eredivisie] GO Ahead Eagles vs Ajax | Español 2 (LA18) (source=doms9) -> https://ym9yzq.fubo18.com/disney15/mono.m3u8?token=%5Bredacted%5D
-  [UNVERIFIED] [HTTP 403] [USA] [Eredivisie] GO Ahead Eagles vs Ajax | Español 3 (LA18) (source=doms9) -> https://ewvz.fubo18.com/espn3mx/mono.m3u8?token=%5Bredacted%5D
   [UNVERIFIED] [HTTP 403] [USA] [Eredivisie] GO Ahead Eagles vs Ajax | ESPN 2 NL (TVF90) (source=doms9) -> https://5.ftlly.com:443/espn2_nl/mono.m3u8?token=%5Bredacted%5D
   [UNVERIFIED] [HTTP 403] [USA] [Eredivisie] GO Ahead Eagles vs Ajax | ESPN 3 MX (TVF90) (source=doms9) -> https://4.ftlly.com:443/espn3mx/mono.m3u8?token=%5Bredacted%5D
   [UNVERIFIED] [HTTP 403] [USA] [Eredivisie] GO Ahead Eagles vs Ajax | ESPN 4 | HD (TVF90) (source=doms9) -> https://8.ftlly.com:443/espn4/mono.m3u8?token=%5Bredacted%5D
   [UNVERIFIED] [HTTP 403] [USA] [Eredivisie] GO Ahead Eagles vs Ajax | ESPN 4 | OP2 (TVF90) (source=doms9) -> https://10.ftlly.com:443/espn4/mono.m3u8?token=%5Bredacted%5D
   [UNVERIFIED] [HTTP 403] [USA] [Eredivisie] GO Ahead Eagles vs Ajax | ESPN 4 | OP3 (TVF90) (source=doms9) -> https://7.ftlly.com:443/espn4/mono.m3u8?token=%5Bredacted%5D
   [UNVERIFIED] [HTTP 403] [USA] [Eredivisie] GO Ahead Eagles vs Ajax | ESPN 4 (TVF90) (source=doms9) -> https://13.ftlly.com:443/espn4/mono.m3u8?token=%5Bredacted%5D
-  [UNVERIFIED] [HTTP 403] [USA] [Eredivisie] GO Ahead Eagles vs Ajax | Inglés 1 (LA18) (source=doms9) -> https://am91cm5leq.fubo18.com/espn2_nl/mono.m3u8?token=%5Bredacted%5D
   [UNVERIFIED] [HTTP 403] [USA] [Eredivisie] NEC Nijmegen vs ADO Den Haag | ESPN 2 NL (TVF90) (source=doms9) -> https://9.ftlly.com:443/espn2_nl/mono.m3u8?token=%5Bredacted%5D
   [UNVERIFIED] [HTTP 403] [USA] [Eredivisie] PSV Eindhoven vs PEC Zwolle | Español 1 (LA18) (source=doms9) -> https://yxdlc29tzq.fubo18.com/disney27/mono.m3u8?token=%5Bredacted%5D
   [UNVERIFIED] [HTTP 403] [USA] [Eredivisie] PSV Eindhoven vs PEC Zwolle | Español 2 (LA18) (source=doms9) -> https://bgvnzw5k.fubo18.com/espn3mx/mono.m3u8?token=%5Bredacted%5D
@@ -857,16 +852,14 @@ quarantined: variant HTTP 403 (failed the deep check 2x, last 2026-12-15T01:43:1
   [UNVERIFIED] [gaierror] [France] Eurosport 2 Turkiye (source=iptv-org) -> https://andro.mangeinde4.lat/checklist/androstreamlivees2.m3u8
   [UNVERIFIED] [TimeoutError] [Germany] Eurosport Deutschland (source=aria-plus) -> https://viamotionhsi.netplus.ch/live/eds/eurosportde/browser-dash/eurosportde.mpd
   [UNVERIFIED] [TimeoutError] [Russia] Extreme Sports Channel (576p) (source=iptv-org) -> http://46.32.176.50/extremesport/index.m3u8
-  [UNVERIFIED] [HTTP 429] [Mexico] FIFA+ (source=plex-live) -> https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-66633339ebeb02ee8bd1597c/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
-  [UNVERIFIED] [HTTP 429] [Spain] FIFA+ (source=plex-live) -> https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-6662984e346b86608532dbdf/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
-  [UNVERIFIED] [HTTP 429] [France] FIFA+ (source=plex-live) -> https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-666340ce76ca410aa18e705b/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
   [UNVERIFIED] [HTTP 401] [Canada] Fight Network (source=aria-plus) -> http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/29398.ts
   [UNVERIFIED] [HTTP 403] [Canada] Fight Network (1080p) (source=iptv-org) -> https://d12a2vxqkkh1bo.cloudfront.net/hls/main.m3u8
   [UNVERIFIED] [TimeoutError] [Netherlands] FightBox Poland (576p) (source=iptv-org) -> http://205.237.104.26:8080/stream/356/index.m3u8
+  [UNVERIFIED] [HTTP 503] [Netherlands] FightBox Rossiya (source=iptv-org) -> http://194.213.121.1:4321/udp/228.0.0.229:1234
   [UNVERIFIED] [HTTP 401] [USA] FOX Deportes (source=aria-plus) -> http://95.143.42.59:1234/stream/fubochannels/foxdeportes/master.m3u8
   [UNVERIFIED] [HTTP 401] [USA] Fox Soccer Plus (source=aria-plus) -> http://95.143.42.59:1234/stream/fubochannels/foxsoccerplus/master.m3u8
   [UNVERIFIED] [HTTP 403] [Mexico] Fox Sports (source=aria) -> https://netplay.sv/multimedia/live/canal-010/playlist.m3u8
-  [UNVERIFIED] [OSError] [Argentina] Fox Sports (1080p) (source=iptv-org) -> http://138.59.227.20:8000/play/a085/index.m3u8
+  [UNVERIFIED] [TimeoutError] [Argentina] Fox Sports (1080p) (source=iptv-org) -> http://138.59.227.20:8000/play/a085/index.m3u8
   [UNVERIFIED] [HTTP 403] [Mexico] Fox Sports 2 (source=aria) -> https://netplay.sv/multimedia/live/canal-031/playlist.m3u8
   [UNVERIFIED] [HTTP 403] [Mexico] Fox Sports 3 (source=aria) -> https://netplay.sv/multimedia/live/canal-108/playlist.m3u8
   [UNVERIFIED] [gaierror] [Australia] Fox Sports 503 (source=aria-plus) -> https://a1xs.vip/700003
@@ -875,15 +868,7 @@ quarantined: variant HTTP 403 (failed the deep check 2x, last 2026-12-15T01:43:1
   [UNVERIFIED] [gaierror] [Australia] Fox Sports 506 (source=aria-plus) -> https://a1xs.vip/700006
   [UNVERIFIED] [gaierror] [Australia] Fox Sports 507 (source=aria-plus) -> https://a1xs.vip/700007
   [UNVERIFIED] [HTTP 401] [USA] FS2 (source=aria-plus) -> http://95.143.42.59:1234/stream/fubochannels/foxsports2/master.m3u8
-  [UNVERIFIED] [HTTP 429] [Mexico] FTF Sports (source=plex-live) -> https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-605a309dc5acdc002c7a20aa/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
-  [UNVERIFIED] [HTTP 429] [Spain] FTF Sports (source=plex-live) -> https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-605a309dc5acdc002c7a20aa/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
-  [UNVERIFIED] [HTTP 429] [France] FTF Sports (source=plex-live) -> https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-605a309dc5acdc002c7a20aa/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
   [UNVERIFIED] [HTTP 403] [Costa Rica] FUTV (1080p) (source=iptv-org) -> http://45.228.234.9:8000/play/a06o/index.m3u8
-  [UNVERIFIED] [HTTP 429] [Spain] GFN Football TV (source=plex-live) -> https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-67c247c345ae99120c071586/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
-  [UNVERIFIED] [HTTP 429] [France] GFN Football TV (source=plex-live) -> https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-67c247c345ae99120c071586/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
-  [UNVERIFIED] [HTTP 429] [Mexico] GLORY Kickboxing (source=plex-live) -> https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-63f914bffe2c3d32e1a7929f/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
-  [UNVERIFIED] [HTTP 429] [Spain] GLORY Kickboxing (source=plex-live) -> https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-63f914bffe2c3d32e1a7929f/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
-  [UNVERIFIED] [HTTP 429] [France] GLORY Kickboxing (source=plex-live) -> https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-63f914bffe2c3d32e1a7929f/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
   [UNVERIFIED] [TimeoutError] [Lithuania] Go3 Sports 1 (source=aria-plus) -> http://94.130.204.43:1234/stream/tet/go3sport1/master.m3u8
   [UNVERIFIED] [TimeoutError] [Lithuania] Go3 Sports 2 (source=aria-plus) -> http://94.130.204.43:1234/stream/tet/go3sport2/master.m3u8
   [UNVERIFIED] [TimeoutError] [Lithuania] Go3 Sports 3 (source=aria-plus) -> http://94.130.204.43:1234/stream/tet/go3sport3/master.m3u8
@@ -891,9 +876,10 @@ quarantined: variant HTTP 403 (failed the deep check 2x, last 2026-12-15T01:43:1
   [UNVERIFIED] [HTTP 403] [Canada] Hard Knocks (1080p) [Not 24/7] (source=iptv-org) -> https://d3uyzhwvmemdyf.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/HardKnocks-SportsTribal/121.m3u8
   [UNVERIFIED] [HTTP 403] [Iran] IRIB 3 (1082p) (source=iptv-org) -> http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_3/index.m3u8
   [UNVERIFIED] [HTTP 403] [USA] [Italy Serie A] Genoa vs Udinese 2 (FAWA) (source=doms9) -> https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4549223_gqzm.m3u8?auth_key=1797788841-0-0-87622036bf0fc5ed6e65f6814aabf468&token=%5Bredacted%5D&device=4&platform=rrty
-  [UNVERIFIED] [HTTP 429] [Mexico] ITV Deportes (Backup 2) (source=plex-live) -> https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-688d3402a6fe30698ab42007/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
-  [UNVERIFIED] [HTTP 429] [Spain] ITV Deportes (source=plex-live) -> https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-688d3402a6fe30698ab42007/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
-  [UNVERIFIED] [HTTP 429] [France] ITV Deportes (source=plex-live) -> https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-688d3402a6fe30698ab42007/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
+  [UNVERIFIED] [HTTP 500] [International] ITV Deportes (source=lg-channels) -> https://amg01602-amg01602c3-lg-us-8576.playouts.now.amagi.tv/playlist/amg01602-themahqfrancefast-itvdeportes-lgus/playlist.m3u8
+  [UNVERIFIED] [HTTP 500] [Mexico] ITV Deportes (Backup 2) (source=plex-live) -> https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-688d3402a6fe30698ab42007/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
+  [UNVERIFIED] [HTTP 500] [Spain] ITV Deportes (source=plex-live) -> https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-688d3402a6fe30698ab42007/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
+  [UNVERIFIED] [HTTP 500] [France] ITV Deportes (source=plex-live) -> https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-688d3402a6fe30698ab42007/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
   [UNVERIFIED] [TimeoutError] [Japan] J Sports 1 (source=aria-plus) -> https://43.100.9.67/api/streams/live/bs242/1080p-60fps/mpegts
   [UNVERIFIED] [TimeoutError] [Japan] J Sports 2 (source=aria-plus) -> https://43.100.9.67/api/streams/live/bs243/1080p-60fps/mpegts
   [UNVERIFIED] [TimeoutError] [Japan] J Sports 3 (source=aria-plus) -> https://43.100.9.67/api/streams/live/bs244/1080p-60fps/mpegts
@@ -917,9 +903,6 @@ quarantined: variant HTTP 403 (failed the deep check 2x, last 2026-12-15T01:43:1
   [UNVERIFIED] [HTTP 403] [USA] [LaLiga] Alavés vs Elche | Español 3 (LA18) (source=doms9) -> https://ym9yzq.fubo18.com/espndeportes/mono.m3u8?token=%5Bredacted%5D
   [UNVERIFIED] [HTTP 403] [USA] [LaLiga] Alavés vs Elche | ESPN 3 (STRMXHD) (source=doms9) -> https://khala.futvivosk.com/global/espn3/index.m3u8?token=%5Bredacted%5D
   [UNVERIFIED] [HTTP 403] [USA] [LaLiga] Alavés vs Elche | ESPN Deportes (STRMXHD) (source=doms9) -> https://khala.futvivosk.com/global/espndeportes/index.m3u8?token=%5Bredacted%5D
-  [UNVERIFIED] [HTTP 403] [USA] [LaLiga] Celta de Vigo vs Atlético de Madrid | Español 1 (LA18) (source=doms9) -> https://yxdlc29tzq.fubo18.com/espn2/mono.m3u8?token=%5Bredacted%5D
-  [UNVERIFIED] [HTTP 403] [USA] [LaLiga] Celta de Vigo vs Atlético de Madrid | Español 2 (LA18) (source=doms9) -> https://am91cm5leq.fubo18.com/disney14/mono.m3u8?token=%5Bredacted%5D
-  [UNVERIFIED] [HTTP 403] [USA] [LaLiga] Celta de Vigo vs Atlético de Madrid | Español 3 (LA18) (source=doms9) -> https://ewvz.fubo18.com/espndeportes/mono.m3u8?token=%5Bredacted%5D
   [UNVERIFIED] [HTTP 403] [USA] [LaLiga] Celta de Vigo vs Atlético Madrid 1 (STRM85X) (source=doms9) -> https://99.envivos85x.beer:443/disney10/mono.m3u8?token=%5Bredacted%5D
   [UNVERIFIED] [HTTP 403] [USA] [LaLiga] Celta de Vigo vs Atlético Madrid 2 (STRM85X) (source=doms9) -> https://99.envivos85x.beer:443/espnplus2/mono.m3u8?token=%5Bredacted%5D
   [UNVERIFIED] [HTTP 403] [USA] [LaLiga] Celta de Vigo vs Atlético Madrid 3 (STRM85X) (source=doms9) -> https://99.envivos85x.beer:443/espn2cl/mono.m3u8?token=%5Bredacted%5D
@@ -961,6 +944,10 @@ quarantined: variant HTTP 403 (failed the deep check 2x, last 2026-12-15T01:43:1
   [UNVERIFIED] [HTTP 403] [USA] [LaLiga] Deportivo La Coruña vs Real Madrid | DSports PE (STRMXHD) (source=doms9) -> https://khala.futvivosk.com/global/dsportspe/index.m3u8?token=%5Bredacted%5D
   [UNVERIFIED] [HTTP 403] [USA] [LaLiga] Deportivo La Coruña vs Real Madrid | DSports (STRMXHD) (source=doms9) -> https://khala.futvivosk.com/global/dsports/index.m3u8?token=%5Bredacted%5D
   [UNVERIFIED] [HTTP 403] [USA] [LaLiga] Deportivo La Coruña vs Real Madrid | DSports (TVF90) (source=doms9) -> https://12.ftlly.com:443/dsports/mono.m3u8?token=%5Bredacted%5D
+  [UNVERIFIED] [HTTP 403] [USA] [LaLiga] Deportivo La Coruna vs Real Madrid | Español 1 (LA18) (source=doms9) -> https://am91cm5leq.fubo18.com/dsportsar/mono.m3u8?token=%5Bredacted%5D
+  [UNVERIFIED] [HTTP 403] [USA] [LaLiga] Deportivo La Coruna vs Real Madrid | Español 2 (LA18) (source=doms9) -> https://ewvz.fubo18.com/dsports_op2/mono.m3u8?token=%5Bredacted%5D
+  [UNVERIFIED] [HTTP 403] [USA] [LaLiga] Deportivo La Coruna vs Real Madrid | Español 3 (LA18) (source=doms9) -> https://y2fzdgxl.fubo18.com/espndeportes/mono.m3u8?token=%5Bredacted%5D
+  [UNVERIFIED] [HTTP 403] [USA] [LaLiga] Deportivo La Coruna vs Real Madrid | Español 4 (LA18) (source=doms9) -> https://ewvz.fubo18.com/dsports/mono.m3u8?token=%5Bredacted%5D
   [UNVERIFIED] [HTTP 403] [USA] [LaLiga] Deportivo La Coruña vs Real Madrid | ESPN Deportes (STRMXHD) (source=doms9) -> https://khala.futvivosk.com/global/espndeportes/index.m3u8?token=%5Bredacted%5D
   [UNVERIFIED] [HTTP 403] [USA] [LaLiga] Deportivo La Coruña vs Real Madrid | ESPN + (STRMXHD) (source=doms9) -> https://khala.futvivosk.com/global/espnplus2/index.m3u8?token=%5Bredacted%5D
   [UNVERIFIED] [ConnectionRefusedError] [USA] [LaLiga] Getafe vs Levante 1 (STP) (source=doms9) -> https://93.domhsd.com:443/espnplus4/mono.m3u8?token=%5Bredacted%5D
@@ -978,6 +965,7 @@ quarantined: variant HTTP 403 (failed the deep check 2x, last 2026-12-15T01:43:1
   [UNVERIFIED] [HTTP 403] [USA] [LaLiga Hypermotion] Castellón vs Granada | LaLiga Hypermotion (STRMXHD) (source=doms9) -> https://khala.futvivosk.com/global/laligahypermotion/index.m3u8?token=%5Bredacted%5D
   [UNVERIFIED] [HTTP 403] [USA] [LaLiga Hypermotion] FC Andorra vs Cádiz | LaLiga Hypermotion 2 (STRMXHD) (source=doms9) -> https://khala.futvivosk.com/global/laligahypermotion2/index.m3u8?token=%5Bredacted%5D
   [UNVERIFIED] [HTTP 403] [USA] [LaLiga Hypermotion] Sporting Gijón vs Leganés | LaLiga Hypermotion (STRMXHD) (source=doms9) -> https://khala.futvivosk.com/global/laligahypermotion/index.m3u8?token=%5Bredacted%5D
+  [UNVERIFIED] [HTTP 403] [USA] [LaLiga] La Coruña vs Real Madrid | Main Feed (FUTBOLX) (source=doms9) -> https://lk.futbolx.ryzn.pro/rma/index.m3u8?token=%5Bredacted%5D&remote=209.6.179.197
   [UNVERIFIED] [HTTP 403] [USA] [LaLiga] Rayo Vallecano vs Málaga 2 (STRM85X) (source=doms9) -> https://99.envivos85x.beer:443/disney2/mono.m3u8?token=%5Bredacted%5D
   [UNVERIFIED] [HTTP 403] [USA] [LaLiga] Rayo Vallecano vs Málaga 3 (STRM85X) (source=doms9) -> https://99.envivos85x.beer:443/espnplus1/mono.m3u8?token=%5Bredacted%5D
   [UNVERIFIED] [HTTP 403] [USA] [LaLiga] Rayo Vallecano vs Málaga 4 (STRM85X) (source=doms9) -> https://99.envivos85x.beer:443/espn2cl/mono.m3u8?token=%5Bredacted%5D
@@ -1012,6 +1000,7 @@ quarantined: variant HTTP 403 (failed the deep check 2x, last 2026-12-15T01:43:1
   [UNVERIFIED] [HTTP 500] [Guatemala] Multivision Sports (720p) [Not 24/7] (source=iptv-org) -> https://stream.digitalgt.com:3605/live/multivisionsportslive.m3u8
   [UNVERIFIED] [HTTP 403] [USA] [Mundial de Clubes] Final | DSports 2 (STRMXHD) (source=doms9) -> https://khala.futvivosk.com/global/dsports2/index.m3u8?token=%5Bredacted%5D
   [UNVERIFIED] [gaierror] [Brazil] N Sports (1080p) (source=iptv-org) -> https://ogc-nsprt-tcl-roku-syndication.otteravision.com/ogc/nsprt/nsprt.m3u8
+  [UNVERIFIED] [HTTP 403] [USA] [NBA] Brooklyn Nets vs Washington Wizards | Inglés 1 (LA18) (source=doms9) -> https://ym9yzq.fubo18.com/nba01/mono.m3u8?token=%5Bredacted%5D
   [UNVERIFIED] [HTTP 403] [USA] [NBA] Detroit Pistons vs Boston Celtics | NBA League Pass 8 (STRMXHD) (source=doms9) -> https://khala.futvivosk.com/global/nba8/index.m3u8?token=%5Bredacted%5D
   [UNVERIFIED] [HTTP 403] [USA] [NBA] Golden State Warriors vs Milwaukee Bucks | NBA League Pass 9 (STRMXHD) (source=doms9) -> https://khala.futvivosk.com/global/nba9/index.m3u8?token=%5Bredacted%5D
   [UNVERIFIED] [HTTP 403] [USA] [NBA] Houston Rockets vs Toronto Raptors | NBA League Pass 2 (STRMXHD) (source=doms9) -> https://khala.futvivosk.com/global/nba2/index.m3u8?token=%5Bredacted%5D
@@ -1036,6 +1025,7 @@ quarantined: variant HTTP 403 (failed the deep check 2x, last 2026-12-15T01:43:1
   [UNVERIFIED] [HTTP 403] [USA] [NBA] Suns vs Grizzlies 1 (STRM85X) (source=doms9) -> https://99.envivos85x.beer:443/nba3/mono.m3u8?token=%5Bredacted%5D
   [UNVERIFIED] [HTTP 403] [USA] [NBA] Thunder vs Hawks 1 (STP) (source=doms9) -> https://khala.futvivosk.com:443/nba6/mono.m3u8?token=%5Bredacted%5D
   [UNVERIFIED] [HTTP 403] [USA] [NBA] Thunder vs Hawks 1 (STRM85X) (source=doms9) -> https://99.envivos85x.beer:443/nba6/mono.m3u8?token=%5Bredacted%5D
+  [UNVERIFIED] [HTTP 403] [USA] [NBA] Toronto Raptors vs Houston Rockets | Inglés 1 (LA18) (source=doms9) -> https://ym9yzq.fubo18.com/nba02/mono.m3u8?token=%5Bredacted%5D
   [UNVERIFIED] [HTTP 403] [USA] NBA TV (source=aria-plus) -> http://212.102.60.231/NBA_TV/index.m3u8
   [UNVERIFIED] [HTTP 401] [Canada] NBA TV Canada (source=aria-plus) -> http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/29374.ts
   [UNVERIFIED] [HTTP 403] [USA] [NBA] Utah Jazz vs Cleveland Cavaliers | NBA League Pass 4 (STRMXHD) (source=doms9) -> https://khala.futvivosk.com/global/nba4/index.m3u8?token=%5Bredacted%5D
@@ -1056,9 +1046,6 @@ quarantined: variant HTTP 403 (failed the deep check 2x, last 2026-12-15T01:43:1
   [UNVERIFIED] [HTTP 403] [USA] [NFL] Browns vs Giants (WEBCAST) (source=doms9) -> https://webcast-origin.b-cdn.net/bcdn_token=YFzLkIgt4uXNiXyXJLxiODP-vEzXcJOxtIelcH6fG1s&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHL8l4L_5ZbXxs8qqgrRnWm%2F&expires=1797786129/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHL8l4L_5ZbXxs8qqgrRnWm/65.m3u8
   [UNVERIFIED] [HTTP 403] [USA] [NFL] Carolina Panthers vs Cincinnati Bengals | Español 1 (LA18) (source=doms9) -> https://y2fzdgxl.fubo18.com/espn5/mono.m3u8?token=%5Bredacted%5D
   [UNVERIFIED] [HTTP 403] [USA] [NFL] Carolina Panthers vs Cincinnati Bengals | Español 2 (LA18) (source=doms9) -> https://ewvz.fubo18.com/disney22/mono.m3u8?token=%5Bredacted%5D
-  [UNVERIFIED] [HTTP 429] [Mexico] NFL Channel (source=plex-live) -> https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-69f4f6c2647c1d14cc38677b/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
-  [UNVERIFIED] [HTTP 429] [Spain] NFL Channel (source=plex-live) -> https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-69f4f6c2647c1d14cc38677b/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
-  [UNVERIFIED] [HTTP 429] [France] NFL Channel (source=plex-live) -> https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-69f4f6c2647c1d14cc38677b/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
   [UNVERIFIED] [HTTP 403] [USA] [NFL] Cincinnati Bengals vs Carolina Panthers | ESPN 5 (STRMXHD) (source=doms9) -> https://khala.futvivosk.com/global/espn5/index.m3u8?token=%5Bredacted%5D
   [UNVERIFIED] [HTTP 403] [USA] [NFL] Cleveland Browns vs New York Giants | Canal 9 MX (STRMXHD) (source=doms9) -> https://khala.futvivosk.com/global/canal9mx/index.m3u8?token=%5Bredacted%5D
   [UNVERIFIED] [HTTP 403] [USA] [NFL] Colts @ Titans | Main Feed (FUTBOLX) (source=doms9) -> https://ji.futbolx.ryzn.pro/colts/index.m3u8?token=%5Bredacted%5D&remote=209.6.179.197
@@ -1111,7 +1098,7 @@ quarantined: variant HTTP 403 (failed the deep check 2x, last 2026-12-15T01:43:1
   [UNVERIFIED] [TimeoutError] [Bulgaria] Nova Sport (source=aria-plus) -> http://78.130.234.23:9981/stream/channelid/230672158?profile=pass
   [UNVERIFIED] [HTTP 403] [Spain] Olympic Channel (1080p) [Geo-blocked] (source=iptv-org) -> https://ocshls-2-olympicchannel.akamaized.net/ocshls/OCTV_1.m3u8
   [UNVERIFIED] [TimeoutError] [Pakistan] One Golf (720p) (source=iptv-org) -> http://162.250.201.58:6211/pk/ONEGOLF/index.m3u8
-  [UNVERIFIED] [OSError] [Canada] One Soccer (source=aria-plus) -> http://103.176.90.186:80/live/f956994304/de7dd50f24/1151908.ts
+  [UNVERIFIED] [TimeoutError] [Canada] One Soccer (source=aria-plus) -> http://103.176.90.186:80/live/f956994304/de7dd50f24/1151908.ts
   [UNVERIFIED] [HTTP 401] [Philippines] One Sports (source=aria-plus) -> https://ott.djdoolky76.io/api/streams/55/manifest.m3u8?token=%5Bredacted%5D
   [UNVERIFIED] [HTTP 401] [Philippines] One Sports+ (source=aria-plus) -> https://ott.djdoolky76.io/api/streams/56/manifest.m3u8?token=%5Bredacted%5D
   [UNVERIFIED] [HTTP 403] [USA] [Open BLS de Limoges] Women's Doubles: Madeleine Brooks / Lara Salden vs Aneta Kucmova / Aneta Laboutkova | ESPN 5 | HD (TVF90) (source=doms9) -> https://2.ftlly.com:443/espn5/mono.m3u8?token=%5Bredacted%5D
@@ -1124,4 +1111,18 @@ quarantined: variant HTTP 403 (failed the deep check 2x, last 2026-12-15T01:43:1
   [UNVERIFIED] [HTTP 403] [USA] [Open BLS de Limoges] Women's Singles: Joanna Garland vs Ekaterina Alexandrova | ESPN 5 (TVF90) (source=doms9) -> https://7.ftlly.com:443/espn5/mono.m3u8?token=%5Bredacted%5D
   [UNVERIFIED] [TimeoutError] [Austria] ORF Sport+ (source=aria-plus) -> http://5.175.174.49:1234/stream/maxtvhr/orfsport/master.m3u8
   [UNVERIFIED] [HTTP 504] [International] Overtime (source=vizio-watchfree) -> https://25f6ebf6.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fT3ZlcnRpbWVfSExT/playlist.m3u8?ads.wurl_channel=1192&ads.wurl_name=Overtime&ads.coppa=0&ads.psid=%7BADID%7D&ads.targetopt=%7BTARGETOPT%7D&ads.us_privacy=%7BUSPRIVACY%7D&ads.ifa_type=%7BIFATYPE%7D&ads.lmt=%7BLMT%7D&ads.app_bundle=%7BAPP_BUNDLE%7D&ads.app_name=%7BAPP_NAME%7D&ads.app_store_url=%7BAPP_STORE_URL%7D&ads.url=%7BDOMAIN%7D&ads.w=%7BWIDTH%7D&ads.h=%7BHEIGHT%7D&ads.device_make=%7BDEVICE_MAKE%7D&ads.vizdartoken=eyJhdWQiOiI5OCIsIndmcGNpZCI6NDAwMzQ2MTkxNX0
-  ... and 6645 more unverified links (see report.json).
+  [UNVERIFIED] [HTTP 502] [USA] Overtime (1080p) (source=iptv-org) -> https://d1a8aq6t30gkqj.cloudfront.net/v1/amc_overtime_1/samsungheadend_us/latest/main/hls/playlist_hd.m3u8
+  [UNVERIFIED] [gaierror] [Iran] Persiana Sports (source=aria-plus) -> https://stream2.removie.raha.af/live/smil:persiasptv.smil/chunklist_w1529468251_b1500000.m3u8
+  [UNVERIFIED] [gaierror] [Pakistan] PK Sports (720p) (source=iptv-org) -> https://lbgo.bozztv.com/ssh101/ssh101/pksportshd/playlist.m3u8
+  [UNVERIFIED] [TimeoutError] [Poland] Polsat Sport 1 (1080p) (source=iptv-org) -> http://57.128.210.196:8080/193/index.m3u8
+  [UNVERIFIED] [TimeoutError] [Poland] Polsat Sport 2 (1080p) (source=iptv-org) -> http://57.128.210.196:8080/195/index.m3u8
+  [UNVERIFIED] [TimeoutError] [Poland] Polsat Sport 3 (1080p) (source=iptv-org) -> http://57.128.210.196:8080/192/index.m3u8
+  [UNVERIFIED] [HTTP 403] [USA] [Premier League] Arsenal vs Manchester United 1 (STP) (source=doms9) -> https://khala.futvivosk.com:443/disney15/mono.m3u8?token=%5Bredacted%5D
+  [UNVERIFIED] [HTTP 403] [USA] [Premier League] Arsenal vs Manchester United 1 (STRM85X) (source=doms9) -> https://99.envivos85x.beer:443/disney13/mono.m3u8?token=%5Bredacted%5D
+  [UNVERIFIED] [HTTP 403] [USA] [Premier League] Arsenal vs Manchester United 2 (STP) (source=doms9) -> https://khala.futvivosk.com:443/espn/mono.m3u8?token=%5Bredacted%5D
+  [UNVERIFIED] [HTTP 403] [USA] [Premier League] Arsenal vs Manchester United 2 (STRM85X) (source=doms9) -> https://99.envivos85x.beer:443/max2/mono.m3u8?token=%5Bredacted%5D
+  [UNVERIFIED] [ConnectionRefusedError] [USA] [Premier League] Arsenal vs Manchester United 3 (STP) (source=doms9) -> https://93.domhsd.com:443/telemundo/mono.m3u8?token=%5Bredacted%5D
+  [UNVERIFIED] [HTTP 403] [USA] [Premier League] Arsenal vs Manchester United 3 (STRM85X) (source=doms9) -> https://99.envivos85x.beer:443/espn1cl/mono.m3u8?token=%5Bredacted%5D
+  [UNVERIFIED] [HTTP 403] [USA] [Premier League] Arsenal vs Manchester United 4 (STRM85X) (source=doms9) -> https://99.envivos85x.beer:443/espnar/mono.m3u8?token=%5Bredacted%5D
+  [UNVERIFIED] [HTTP 403] [USA] [Premier League] Arsenal vs Manchester United 5 (STRM85X) (source=doms9) -> https://99.envivos85x.beer:443/espn/mono.m3u8?token=%5Bredacted%5D
+  ... and 6186 more unverified links (see report.json).
