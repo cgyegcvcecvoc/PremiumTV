@@ -2,7 +2,7 @@
 
 Updated: **2026-12-20 05:05 PM EST** (2026-12-20 22:05 UTC) — _11:29 PM overnight recheck (catch-up +17h 35m)_
 
-Total countries: **182**  |  Total confirmed working channels: **20918**
+Total countries: **182**  |  Total confirmed working channels: **20919**
 
 | Country | Working channels | Playlist file | Country EPG (`.xml`) | Raw M3U URL | Raw EPG URL |
 |---|---:|---|---|---|---|
@@ -56,7 +56,7 @@ Total countries: **182**  |  Total confirmed working channels: **20918**
 | Portugal | 61 | [`Portugal.m3u`](Portugal.m3u) | [`Portugal.xml`](../../EPG/Portugal.xml) | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Portugal.m3u` | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Portugal.xml` |
 | Costa Rica | 60 | [`Costa_Rica.m3u`](Costa_Rica.m3u) | [`Costa_Rica.xml`](../../EPG/Costa_Rica.xml) | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Costa_Rica.m3u` | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Costa_Rica.xml` |
 | Honduras | 59 | [`Honduras.m3u`](Honduras.m3u) | [`Honduras.xml`](../../EPG/Honduras.xml) | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Honduras.m3u` | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Honduras.xml` |
-| Slovakia | 57 | [`Slovakia.m3u`](Slovakia.m3u) | [`Slovakia.xml`](../../EPG/Slovakia.xml) | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Slovakia.m3u` | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Slovakia.xml` |
+| Slovakia | 58 | [`Slovakia.m3u`](Slovakia.m3u) | [`Slovakia.xml`](../../EPG/Slovakia.xml) | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Slovakia.m3u` | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Slovakia.xml` |
 | Finland | 36 | [`Finland.m3u`](Finland.m3u) | [`Finland.xml`](../../EPG/Finland.xml) | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Finland.m3u` | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Finland.xml` |
 | Nigeria | 35 | [`Nigeria.m3u`](Nigeria.m3u) | [`Nigeria.xml`](../../EPG/Nigeria.xml) | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Nigeria.m3u` | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Nigeria.xml` |
 | Guatemala | 34 | [`Guatemala.m3u`](Guatemala.m3u) | [`Guatemala.xml`](../../EPG/Guatemala.xml) | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Guatemala.m3u` | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Guatemala.xml` |

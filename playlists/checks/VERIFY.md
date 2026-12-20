@@ -1,7 +1,7 @@
 # Playlist and guide verification
 
-- **Generated:** 2026-12-20T22:33:34+00:00 UTC
-- **Playlists checked:** 186 (46926 entries)
+- **Generated:** 2026-12-20T22:38:52+00:00 UTC
+- **Playlists checked:** 186 (46928 entries)
 - **Playlists with problems:** 44
 - **Playlists with guide-coverage notes:** 82
 - **Links published that the deep check called dead:** 2
@@ -13,7 +13,7 @@
 
 | Playlist | Entries | Groups in use | Out of order | Groups to normalise | Header guides | Dead links | EPG ids declared | EPG ids with listings |
 |---|---:|---|---:|---:|---:|---:|---:|---:|
-| `playlists/PremiumTV.m3u` | 20918 | Sports, Lifestyle, Fox Channels, CBS, NBC, NBC Sports Channels, Cartoons, PBS, Game Shows, International, News, Music, Movies, Entertainment, United States, Religious, Documentary, Europe, Kids, Canada, Asia, United Kingdom, South America, Series, North America, Australia, Beachcam, A&E Networks, India, LᴏᴄᴀʟNᴏᴡ: More Cities, Culture, Education, Legislative, Comedy, NZ, Business, Classic TV, Au, Backup, Andalucía, En Español, Local TV, Family, Africa, Reality, Cataluña, CREATORS, C. Valenciana, Crime, Indian Bangla, Int. América, Musicales, Drama, UK, Aria Web Channels, New, Weather, Brisbane, Nz, Online TV, Int. Europa, Sci-Fi, DLTV, Canarias, Pakistani, Galicia, Infantiles, Int. Otros, Religiosos, C. de Madrid, Adelaide, New Channels, País Vasco, Review, True Crime, Westerns, Cantabria, Rádios, Season's Greetings, 100 ou Mais, Castilla-La Mancha, Extremadura, Generalistas, Int. Asia, R. de Murcia, Relax, Romance, Sydney, Animals & Nature, Bonaire, C. Foral de Navarra, Crime Drama, Educational, Eventuales, FEATURED, Global TV, HISTORY + DOCS, Int. África, LᴏᴄᴀʟNᴏᴡ: Action, Spanish Language, Other | 0 | 0 | 3 | 1 | 16117/16120 (100.0%) | 3401 (21.1%) |
+| `playlists/PremiumTV.m3u` | 20919 | Sports, Lifestyle, Fox Channels, CBS, NBC, NBC Sports Channels, Cartoons, PBS, Game Shows, International, News, Music, Movies, Entertainment, United States, Religious, Documentary, Europe, Kids, Canada, Asia, United Kingdom, South America, Series, North America, Australia, Beachcam, A&E Networks, India, LᴏᴄᴀʟNᴏᴡ: More Cities, Culture, Education, Legislative, Comedy, NZ, Business, Classic TV, Au, Backup, Andalucía, En Español, Local TV, Family, Africa, Reality, Cataluña, CREATORS, C. Valenciana, Crime, Indian Bangla, Int. América, Musicales, Drama, UK, Aria Web Channels, New, Weather, Brisbane, Nz, Online TV, Int. Europa, Sci-Fi, DLTV, Canarias, Pakistani, Galicia, Infantiles, Int. Otros, Religiosos, C. de Madrid, Adelaide, New Channels, País Vasco, Review, True Crime, Westerns, Cantabria, Rádios, Season's Greetings, 100 ou Mais, Castilla-La Mancha, Extremadura, Generalistas, Int. Asia, R. de Murcia, Relax, Romance, Sydney, Animals & Nature, Bonaire, C. Foral de Navarra, Crime Drama, Educational, Eventuales, FEATURED, Global TV, HISTORY + DOCS, Int. África, LᴏᴄᴀʟNᴏᴡ: Action, Spanish Language, Other | 0 | 0 | 3 | 1 | 16117/16121 (100.0%) | 3401 (21.1%) |
 | `playlists/AE_Channels.m3u` | 263 | A&E Networks, Reality, Documentary | 0 | 0 | 3 | 0 | 135/135 (100.0%) | 60 (44.4%) |
 | `playlists/Priority_Channels.m3u` | 16 | Sports, Cartoons, Kids | 0 | 0 | 3 | 0 | 13/13 (100.0%) | 6 (46.2%) |
 | `playlists/countries/Afghanistan.m3u` | 10 | International, Education, Movies, Music, Religious | 0 | 0 | 1 | 0 | 9/9 (100.0%) | 0 (0.0%) |
@@ -163,7 +163,7 @@
 | `playlists/countries/Sierra_Leone.m3u` | 1 | Religious | 0 | 0 | 1 | 0 | 1/1 (100.0%) | 0 (0.0%) |
 | `playlists/countries/Singapore.m3u` | 31 | Cartoons, Movies, International, Asia, Entertainment, Documentary, News, A&E Networks | 0 | 0 | 1 | 0 | 26/26 (100.0%) | 9 (34.6%) |
 | `playlists/countries/Sint_Maarten.m3u` | 4 | Religious, Music | 2 | 0 | 1 | 0 | 3/3 (100.0%) | 0 (0.0%) |
-| `playlists/countries/Slovakia.m3u` | 57 | Sports, Europe, International, Kids, News, Comedy, Documentary, Entertainment, Legislative, Religious | 0 | 0 | 1 | 1 | 48/49 (98.0%) | 5 (10.2%) |
+| `playlists/countries/Slovakia.m3u` | 58 | Sports, Europe, International, Kids, News, Comedy, Documentary, Entertainment, Legislative, Religious | 0 | 0 | 1 | 1 | 48/50 (96.0%) | 5 (10.0%) |
 | `playlists/countries/Slovenia.m3u` | 4 | Europe, International | 0 | 0 | 1 | 0 | 4/4 (100.0%) | 0 (0.0%) |
 | `playlists/countries/Somalia.m3u` | 5 | International | 0 | 0 | 1 | 0 | 5/5 (100.0%) | 0 (0.0%) |
 | `playlists/countries/South_Africa.m3u` | 16 | Lifestyle, Entertainment, Religious, News, International, Africa | 0 | 0 | 1 | 0 | 15/15 (100.0%) | 7 (46.7%) |
@@ -467,7 +467,7 @@ The `categories/` shelf is re-planned from the published playlists on every run:
 | 78 | `categories/All/PBS_Backups.m3u` | World | PBS Backups | 33 | ok |
 | 79 | `categories/All/Game_Shows.m3u` | World | Game Shows | 47 | ok |
 | 80 | `categories/All/Game_Shows_Backups.m3u` | World | Game Shows Backups | 59 | ok |
-| 81 | `categories/All/International.m3u` | World | International | 3326 | ok |
+| 81 | `categories/All/International.m3u` | World | International | 3327 | ok |
 | 82 | `categories/All/International_Backups.m3u` | World | International Backups | 419 | ok |
 | 83 | `categories/All/News.m3u` | World | News | 1181 | ok |
 | 84 | `categories/All/News_Backups.m3u` | World | News Backups | 439 | ok |
@@ -674,7 +674,7 @@ Each file is a slice of an already published playlist, so its sorting is the pub
 - `playlists/countries/Senegal.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
 - `playlists/countries/Sierra_Leone.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
 - `playlists/countries/Sint_Maarten.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
-- `playlists/countries/Slovakia.m3u`: the advertised guide declares 48 of 49 playlist ids; the next EPG build adds the rest
+- `playlists/countries/Slovakia.m3u`: the advertised guide declares 48 of 50 playlist ids; the next EPG build adds the rest
 - `playlists/countries/Slovenia.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
 - `playlists/countries/Somalia.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
 - `playlists/countries/South_Sudan.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared

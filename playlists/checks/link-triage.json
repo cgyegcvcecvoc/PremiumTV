@@ -5,10 +5,10 @@
   "published_playlist": "playlists/PremiumTV.m3u",
   "dead_total": 2906,
   "unverified_total": 6651,
-  "dead_kept_by_other_link": 510,
-  "dead_lost_entries": 2396,
-  "dead_lost_stations": 2317,
-  "dead_lost_stations_with_candidates": 53,
+  "dead_kept_by_other_link": 511,
+  "dead_lost_entries": 2395,
+  "dead_lost_stations": 2316,
+  "dead_lost_stations_with_candidates": 52,
   "dead_by_source": [
     {
       "name": "iptv-org",
@@ -7646,19 +7646,6 @@
       "decision_reason": ""
     },
     {
-      "key": "stvr24|SLOVAKIA",
-      "name": "STVR :24",
-      "country": "Slovakia",
-      "source": "aria-plus",
-      "reason": "html page, not a stream",
-      "url": "https://sktv.mxnticek.eu/new/stream.php?ch=STVR+%3A24",
-      "candidates": [
-        "https://sktv.mxnticek.eu/new/stream.php?ch=STVR%20%3A24"
-      ],
-      "decision": "",
-      "decision_reason": ""
-    },
-    {
       "key": "sundomtv|FINLAND",
       "name": "Sundom TV \u24ce",
       "country": "Finland",
@@ -8806,8 +8793,8 @@
       "candidates": [
         "http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=79943&extension=ts&play_token=YTUh7jaIoo"
       ],
-      "decision": "",
-      "decision_reason": ""
+      "decision": "dropped",
+      "decision_reason": "Dropped: candidate failed deep probe (HTTP 458)."
     },
     {
       "key": "voxup|GERMANY",
@@ -25810,10 +25797,10 @@
       "decision_reason": ""
     }
   ],
-  "lost_stations_with_candidates": 64,
-  "decisions_total": 63,
-  "decisions_restored": 3,
-  "decisions_dropped": 60,
+  "lost_stations_with_candidates": 63,
+  "decisions_total": 65,
+  "decisions_restored": 4,
+  "decisions_dropped": 61,
   "decisions": [
     {
       "key": "jalshamovies|INDIA",
@@ -27088,6 +27075,46 @@
       ],
       "decision": "dropped",
       "decision_reason": "Dropped: candidate failed deep probe (HTTP 400).",
+      "restored_url": null
+    },
+    {
+      "key": "stvr24|SLOVAKIA",
+      "name": "STVR :24",
+      "country": "Slovakia",
+      "source": "aria-plus",
+      "dead_reason": "html page, not a stream",
+      "dead_url": "https://sktv.mxnticek.eu/new/stream.php?ch=STVR+%3A24",
+      "triage_run_id": "20261220T220509Z-3058",
+      "also_in_run_id": null,
+      "candidates": [
+        {
+          "url": "https://sktv.mxnticek.eu/new/stream.php?ch=STVR%20%3A24",
+          "status": "working",
+          "reason": "hls, segment ok (65536 bytes)"
+        }
+      ],
+      "decision": "restored",
+      "decision_reason": "Deep probe played HLS segments; restored to curated-channels.m3u and published.",
+      "restored_url": "https://sktv.mxnticek.eu/new/stream.php?ch=STVR%20%3A24"
+    },
+    {
+      "key": "virginmediatwo|IRELAND",
+      "name": "Virgin Media Two",
+      "country": "Ireland",
+      "source": "aria-plus",
+      "dead_reason": "HTTP 458",
+      "dead_url": "http://line.iptvhunt.com:80/play/live.php?mac=00%3A1A%3A79%3A53%3A70%3A7D&stream=79943&extension=ts&play_token=YTUh7jaIoo",
+      "triage_run_id": "20261220T220509Z-3058",
+      "also_in_run_id": null,
+      "candidates": [
+        {
+          "url": "http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=79943&extension=ts&play_token=YTUh7jaIoo",
+          "status": "unreachable",
+          "reason": "HTTP 458"
+        }
+      ],
+      "decision": "dropped",
+      "decision_reason": "Dropped: candidate failed deep probe (HTTP 458).",
       "restored_url": null
     }
   ]

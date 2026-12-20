@@ -1,10 +1,10 @@
 {
-  "updated_utc": "2026-12-20T22:28:05Z",
-  "note": "Decisions for the 63 lost stations with candidate links in the 20261220T205039Z-3256 LINK-TRIAGE sheet (34 of them still listed in 20261220T212835Z-3078). Each candidate was checked with scripts/link_check.verify_link(deep=True); transient failures were retried sequentially before a drop.",
+  "updated_utc": "2026-12-20T22:37:29Z",
+  "note": "Decisions for the 63 lost stations with candidate links in the 20261220T205039Z-3256 LINK-TRIAGE sheet plus the 2 new lost-station candidates in the 20261220T220509Z-3058 sheet. Each candidate was checked with scripts/link_check.verify_link(deep=True); transient failures were retried sequentially before a drop.",
   "probe": "link_check.verify_link timeout=8/12s, retries=1/2, deep=True (HLS variant and media segment)",
-  "total_stations": 63,
-  "restored": 3,
-  "dropped": 60,
+  "total_stations": 65,
+  "restored": 4,
+  "dropped": 61,
   "decisions": [
     {
       "key": "jalshamovies|INDIA",
@@ -1279,6 +1279,46 @@
       ],
       "decision": "dropped",
       "decision_reason": "Dropped: candidate failed deep probe (HTTP 400).",
+      "restored_url": null
+    },
+    {
+      "key": "stvr24|SLOVAKIA",
+      "name": "STVR :24",
+      "country": "Slovakia",
+      "source": "aria-plus",
+      "dead_reason": "html page, not a stream",
+      "dead_url": "https://sktv.mxnticek.eu/new/stream.php?ch=STVR+%3A24",
+      "triage_run_id": "20261220T220509Z-3058",
+      "also_in_run_id": null,
+      "candidates": [
+        {
+          "url": "https://sktv.mxnticek.eu/new/stream.php?ch=STVR%20%3A24",
+          "status": "working",
+          "reason": "hls, segment ok (65536 bytes)"
+        }
+      ],
+      "decision": "restored",
+      "decision_reason": "Deep probe played HLS segments; restored to curated-channels.m3u and published.",
+      "restored_url": "https://sktv.mxnticek.eu/new/stream.php?ch=STVR%20%3A24"
+    },
+    {
+      "key": "virginmediatwo|IRELAND",
+      "name": "Virgin Media Two",
+      "country": "Ireland",
+      "source": "aria-plus",
+      "dead_reason": "HTTP 458",
+      "dead_url": "http://line.iptvhunt.com:80/play/live.php?mac=00%3A1A%3A79%3A53%3A70%3A7D&stream=79943&extension=ts&play_token=YTUh7jaIoo",
+      "triage_run_id": "20261220T220509Z-3058",
+      "also_in_run_id": null,
+      "candidates": [
+        {
+          "url": "http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=79943&extension=ts&play_token=YTUh7jaIoo",
+          "status": "unreachable",
+          "reason": "HTTP 458"
+        }
+      ],
+      "decision": "dropped",
+      "decision_reason": "Dropped: candidate failed deep probe (HTTP 458).",
       "restored_url": null
     }
   ]
