@@ -143,6 +143,10 @@
     <display-name>BFM TV</display-name>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CH500001V2_20251209T125744SQUARE.png" />
   </channel>
+  <channel id="CHBA3300018TD">
+    <display-name>Bloomberg TV+</display-name>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CHBA3300018TD_20260421T123528SQUARE.png" />
+  </channel>
   <channel id="CH700006GD">
     <display-name>Brut.</display-name>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CH700006GD_20261110T042829SQUARE.png" />
@@ -362,6 +366,10 @@
   <channel id="CH4900001Q7">
     <display-name>Merhaba Arabische Serien</display-name>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CH4900001Q7_20260428T031421SQUARE.png" />
+  </channel>
+  <channel id="Meteonews.ch@SD">
+    <display-name>Meteonews (1080p)</display-name>
+    <icon src="https://i.imgur.com/YtYhbJD.png" />
   </channel>
   <channel id="CH3800003CG">
     <display-name>Monstres et Créatures TV</display-name>
@@ -903,24 +911,6 @@
     <display-name>wedotv Amor (1080p)</display-name>
     <icon src="https://cdn-01.watch4.com/01/1720621000_wedo-amor_white_logo.png" />
   </channel>
-  <channel id="CHBA3300018TD">
-    <display-name>Bloomberg TV+</display-name>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CHBA3300018TD_20260421T123528SQUARE.png" />
-  </channel>
-  <channel id="Meteonews.ch@SD">
-    <display-name>Meteonews (1080p)</display-name>
-    <icon src="https://i.imgur.com/YtYhbJD.png" />
-  </channel>
-  <programme start="20261220132428 +0000" stop="20261220151952 +0000" channel="FIFAPlus.uk@UnitedStates">
-    <title>Scotland v Argentina | Group D | FIFA Women's World Cup France 2019™ | Full Match Replay</title>
-    <sub-title>Episode 1</sub-title>
-    <desc>Watch the full match replay between Scotland and Argentina played at Parc des Princes, Paris on Wednesday, 19 June 2019 at 21:00.</desc>
-    <category lang="en">Sports</category>
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <date>20250908</date>
-    <rating><value>TV-G</value></rating>
-  </programme>
   <programme start="20261220151952 +0000" stop="20261220171858 +0000" channel="FIFAPlus.uk@UnitedStates">
     <title>Brazil v Korea Republic | Round of 16 | FIFA World Cup Qatar 2022™ | Full Match Replay</title>
     <sub-title>Episode 1</sub-title>
@@ -1090,9 +1080,6 @@
     <episode-num system="onscreen">S01E01</episode-num>
     <date>20240524</date>
     <rating><value>TV-G</value></rating>
-  </programme>
-  <programme start="20261220150000 +0000" stop="20261220151000 +0000" channel="RougeTV.ch@SD">
-    <title>Rencontrons-nous</title>
   </programme>
   <programme start="20261220151000 +0000" stop="20261220165000 +0000" channel="RougeTV.ch@SD">
     <title>Photo de famille</title>
@@ -1891,9 +1878,6 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261220143500 +0000" stop="20261220151000 +0000" channel="SRFinfo.ch@SD">
-    <title>ECO Talk</title>
-  </programme>
   <programme start="20261220151000 +0000" stop="20261220154500 +0000" channel="SRFinfo.ch@SD">
     <title>Kassensturz</title>
   </programme>
@@ -2414,29 +2398,17 @@
   <programme start="20261222210000 +0000" stop="20261222210500 +0000" channel="SRFinfo.ch@SD">
     <title>sportflash</title>
   </programme>
-  <programme start="20261220143500 +0000" stop="20261220150500 +0000" channel="premiumtv.switzerland.srf_zwei">
-    <title>Wissen@SRF</title>
-    <desc>Entdecken, erleben, verstehen und staunen: "Wissen@SRF" zeigt das Beste aus dem digitalen Wissens-Universum von SRF. (Senderinfo).</desc>
-    <date>20261220</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261222210500 +0000" stop="20261222212500 +0000" channel="SRFinfo.ch@SD">
+    <title>Schweiz aktuell</title>
   </programme>
-  <programme start="20261220150500 +0000" stop="20261220151500 +0000" channel="premiumtv.switzerland.srf_zwei">
-    <title>SRF Kids Inside</title>
-    <desc>Luz (10) geht fischen, obwohl sie Fisch gar nicht so gerne mag. Als "Gedankenlöscherin" löscht sie hoffentlich nicht den Text des Theaterstücks aus ihrem Gedächtnis. (Senderinfo).</desc>
-    <date>20261220</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261222212500 +0000" stop="20261222213000 +0000" channel="SRFinfo.ch@SD">
+    <title>Meteo - Abendausgabe</title>
   </programme>
-  <programme start="20261220151500 +0000" stop="20261220153500 +0000" channel="premiumtv.switzerland.srf_zwei">
-    <title>SRF Kids Inside</title>
-    <desc>Letzte Vorbereitungen für die Premiere: Maeva (10) übt ein letztes Mal den Text und Jodok (11) spielt Spiele, um sich abzulenken. Gelingt die Premiere wie gewünscht? (Senderinfo).</desc>
-    <date>20261220</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261222213000 +0000" stop="20261222213500 +0000" channel="SRFinfo.ch@SD">
+    <title>SRF Börse</title>
+  </programme>
+  <programme start="20261222213500 +0000" stop="20261222214000 +0000" channel="SRFinfo.ch@SD">
+    <title>sportflash</title>
   </programme>
   <programme start="20261220153500 +0000" stop="20261220161000 +0000" channel="premiumtv.switzerland.srf_zwei">
     <title>FENSTER ZUM SONNTAG – Magazin</title>
@@ -3026,14 +2998,6 @@
     <title>La casa dell'Hockey</title>
     <live />
   </programme>
-  <programme start="20261220145500 +0000" stop="20261220151000 +0000" channel="TVM3.ch">
-    <title>Horoscope</title>
-    <desc>Découverte de la tendance de la journée, signe par signe. Pour des conseils éclairés, des surprises inattendues ou des opportunités à saisir, Nino partage l'horoscope du jour et du lendemain. Suisse, 2024</desc>
-    <date>20261220</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
   <programme start="20261220151000 +0000" stop="20261220170000 +0000" channel="TVM3.ch">
     <title>TVM3 Music</title>
     <desc>La chaîne vous propose le meilleur de la musique Pop, Rock, Rap, R'n'B, Métal, etc. Suisse, 2020, Musique</desc>
@@ -3611,9 +3575,6 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261220150000 +0000" stop="20261220153000 +0000" channel="LemanBleu.ch@SD">
-    <title>Rail One</title>
-  </programme>
   <programme start="20261220153000 +0000" stop="20261220160000 +0000" channel="LemanBleu.ch@SD">
     <title>Geneva Show</title>
   </programme>
@@ -4098,8 +4059,9 @@
   <programme start="20261222210000 +0000" stop="20261222211500 +0000" channel="LemanBleu.ch@SD">
     <title>Les yeux dans les yeux</title>
   </programme>
-  <programme start="20261220133500 +0000" stop="20261220151000 +0000" channel="RTS1.ch@SD">
-    <title>Le Nid du tigre</title>
+  <programme start="20261222211500 +0000" stop="20261222220000 +0000" channel="LemanBleu.ch@SD">
+    <title>National League : les highlights</title>
+    <new />
   </programme>
   <programme start="20261220151000 +0000" stop="20261220163500 +0000" channel="RTS1.ch@SD">
     <title>Le Grinch</title>
@@ -4470,5 +4432,8 @@
   </programme>
   <programme start="20261222195000 +0000" stop="20261222213000 +0000" channel="RTS1.ch@SD">
     <title>Meurtre au paradis</title>
+  </programme>
+  <programme start="20261222213000 +0000" stop="20261222221500 +0000" channel="RTS1.ch@SD">
+    <title>New York, unité spéciale</title>
   </programme>
 </tv>

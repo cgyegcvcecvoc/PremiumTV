@@ -197,6 +197,10 @@
   <channel id="CanalE.ar@SD">
     <display-name>Canal E (720p)</display-name>
   </channel>
+  <channel id="CanalUniversidad.ar@SD">
+    <display-name>Canal Universidad</display-name>
+    <icon src="https://i.imgur.com/trmPKYw.png" />
+  </channel>
   <channel id="ChacoTV.ar@SD">
     <display-name>Chaco TV (720p) [Not 24/7]</display-name>
   </channel>
@@ -293,6 +297,10 @@
   <channel id="XamaTV.ar@SD">
     <display-name>Xama TV</display-name>
     <icon src="https://i.imgur.com/dcNzVNN.png" />
+  </channel>
+  <channel id="XtremaCineClasico.ar@SD">
+    <display-name>Xtrema Cine Clasico</display-name>
+    <icon src="https://i.imgur.com/j91M4Yf.png" />
   </channel>
   <channel id="ABTVBariloche.ar@SD">
     <display-name>ABTV Bariloche</display-name>
@@ -492,6 +500,16 @@
     <display-name>Villa Mantero TV</display-name>
     <icon src="https://i.imgur.com/mmEenTm.png" />
   </channel>
+  <channel id="DisneyChannelLatinAmerica.ar@Panregional">
+    <display-name>Disney Channel Latin America (1080p)</display-name>
+    <display-name>Disney Channel Latin America (Backup 1)</display-name>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" />
+  </channel>
+  <channel id="Primired.ar@HD">
+    <display-name>Primired (1080p) [Not 24/7]</display-name>
+    <display-name>Primired (Backup 1)</display-name>
+    <icon src="https://primired.vercel.app/imgs/primired-logo.png" />
+  </channel>
   <channel id="AzaharesRadiovisualMultimedia.ar@SD">
     <display-name>Azahares Radiovisual Multimedia (720p)</display-name>
     <icon src="https://i.imgur.com/g1BFoSs.png" />
@@ -609,19 +627,9 @@
     <display-name>Metro TV (Argentina) (720p)</display-name>
     <icon src="https://i.imgur.com/7f7M7zl.png" />
   </channel>
-  <channel id="Primired.ar@HD">
-    <display-name>Primired (1080p) [Not 24/7]</display-name>
-    <display-name>Primired (Backup 1)</display-name>
-    <icon src="https://primired.vercel.app/imgs/primired-logo.png" />
-  </channel>
   <channel id="SonyChannel.ar@SD">
     <display-name>Sony Channel (Argentina) (1080p)</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png" />
-  </channel>
-  <channel id="DisneyChannelLatinAmerica.ar@Panregional">
-    <display-name>Disney Channel Latin America (1080p)</display-name>
-    <display-name>Disney Channel Latin America (Backup 1)</display-name>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" />
   </channel>
   <channel id="DisneyChannelLatinAmerica.ar@Center">
     <display-name>Disney Channel Latin America Center (1080p)</display-name>
@@ -660,14 +668,6 @@
   <channel id="CatamarcaTV.ar@SD">
     <display-name>Catamarca TV (720p)</display-name>
     <icon src="https://i.imgur.com/CEuPoqG.png" />
-  </channel>
-  <channel id="XtremaCineClasico.ar@SD">
-    <display-name>Xtrema Cine Clasico</display-name>
-    <icon src="https://i.imgur.com/j91M4Yf.png" />
-  </channel>
-  <channel id="CanalUniversidad.ar@SD">
-    <display-name>Canal Universidad</display-name>
-    <icon src="https://i.imgur.com/trmPKYw.png" />
   </channel>
   <programme start="20261220150000 +0000" stop="20261220160000 +0000" channel="AmericaSports.ar@SD">
     <title>Hombres de pesca</title>
@@ -900,6 +900,9 @@
   <programme start="20261222210000 +0000" stop="20261222213000 +0000" channel="AmericaSports.ar@SD">
     <title>Pesca visión</title>
   </programme>
+  <programme start="20261222213000 +0000" stop="20261222220000 +0000" channel="AmericaSports.ar@SD">
+    <title>El apostadero</title>
+  </programme>
   <programme start="20261220110000 +0000" stop="20261220183000 +0000" channel="TyCSports.ar@SD">
     <title>Sportia</title>
     <desc>El noticiero deportivo más completo con móviles en vivo, análisis, el día a día de los clubes argentinos, la previa de la actividad nocturna, entrevistas y especialistas en cada disciplina</desc>
@@ -1049,9 +1052,6 @@
   </programme>
   <programme start="20261222210000 +0000" stop="20261222220000 +0000" channel="TyCSports.ar@SD">
     <title>Especial: vs. Maradona</title>
-  </programme>
-  <programme start="20261220143000 +0000" stop="20261220153000 +0000" channel="ElGourmet.ar@Panregional">
-    <title>Celebrando juntos con Jamie</title>
   </programme>
   <programme start="20261220153000 +0000" stop="20261220160000 +0000" channel="ElGourmet.ar@Panregional">
     <title>La Navidad con El Gourmet</title>
@@ -1356,8 +1356,8 @@
   <programme start="20261222210000 +0000" stop="20261222213000 +0000" channel="ElGourmet.ar@Panregional">
     <title>Dulces con historia</title>
   </programme>
-  <programme start="20261220143000 +0000" stop="20261220153000 +0000" channel="ElGourmet.ar@South">
-    <title>Celebrando juntos con Jamie</title>
+  <programme start="20261222213000 +0000" stop="20261222220000 +0000" channel="ElGourmet.ar@Panregional">
+    <title>Estefi express</title>
   </programme>
   <programme start="20261220153000 +0000" stop="20261220160000 +0000" channel="ElGourmet.ar@South">
     <title>La Navidad con El Gourmet</title>
@@ -1661,6 +1661,9 @@
   </programme>
   <programme start="20261222210000 +0000" stop="20261222213000 +0000" channel="ElGourmet.ar@South">
     <title>Dulces con historia</title>
+  </programme>
+  <programme start="20261222213000 +0000" stop="20261222220000 +0000" channel="ElGourmet.ar@South">
+    <title>Estefi express</title>
   </programme>
   <programme start="20261220150000 +0000" stop="20261220170000 +0000" channel="AmericaTV.ar@SD">
     <title>Viralizados</title>
@@ -2935,8 +2938,8 @@
   <programme start="20261222191500 +0000" stop="20261222211500 +0000" channel="ElTrece.ar@SD">
     <title>Cuestión de peso</title>
   </programme>
-  <programme start="20261220131000 +0000" stop="20261220150500 +0000" channel="EuropaEuropa.ar@SD">
-    <title>El último presagio</title>
+  <programme start="20261222211500 +0000" stop="20261222230000 +0000" channel="ElTrece.ar@SD">
+    <title>Ahora caigo</title>
   </programme>
   <programme start="20261220150500 +0000" stop="20261220155500 +0000" channel="EuropaEuropa.ar@SD">
     <title>Sisi</title>
@@ -3681,13 +3684,6 @@
   </programme>
   <programme start="20261222210000 +0000" stop="20261222230000 +0000" channel="CineAr.ar@SD">
     <title>Imaginadores</title>
-  </programme>
-  <programme start="20261220144000 +0000" stop="20261220150500 +0000" channel="FilmArts.ar@Panregional">
-    <title>O Artista E O Amor</title>
-    <date>20261220</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
   </programme>
   <programme start="20261220150500 +0000" stop="20261220160500 +0000" channel="FilmArts.ar@Panregional">
     <title>Aida Garifullina Interpreta Árias Românticas</title>

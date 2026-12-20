@@ -2,12 +2,11 @@
 <tv generator-info-name="PremiumTV epg_build.py" generator-info-url="https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Portugal.xml">
   <channel id="FUELTV.pt@EMEA">
     <display-name>FUEL TV (1080p)</display-name>
-    <display-name>Fuel TV HD</display-name>
-    <display-name>421685</display-name>
     <display-name>FUEL TV</display-name>
     <display-name>FUELTV.pt@EMEA</display-name>
     <display-name>FUELTV.pt@US</display-name>
-    <icon src="https://epg.pw/media/images/epg/2025/04/05/20250405021902351736_60.png" />
+    <display-name>FUEL TV (Backup 1)</display-name>
+    <icon src="https://i.imgur.com/I8mviBy.png" />
   </channel>
   <channel id="FUELTV.pt@AU">
     <display-name>FUEL TV AU (1080p)</display-name>
@@ -27,6 +26,11 @@
   <channel id="ADBTV.pt@SD">
     <display-name>ADB TV (1080p)</display-name>
     <icon src="https://i.ibb.co/HGfTJwt/ADBTV.jpg" />
+  </channel>
+  <channel id="KuriakosKids.pt@SD">
+    <display-name>Kuriakos Kids (1080p)</display-name>
+    <display-name>Kuriakos Kids (Backup 1)</display-name>
+    <icon src="https://i.imgur.com/SRX6EPY.png" />
   </channel>
   <channel id="KuriakosTV.pt@SD">
     <display-name>Kuriakos TV (1080p)</display-name>
@@ -159,6 +163,16 @@
     <display-name>SIC.pt</display-name>
     <icon src="https://iptv-epg.org/images/BHf9B5e_PH1IWyX6BhqKOxu8Augty4OOOPzRM1znOc2nrYlqrBe7OnHVSXcggh9CG0pAYRpzW7i1grdgjHZzW172DlZXvNVqvcHzNZLq" />
   </channel>
+  <channel id="KuriakosCine.pt@SD">
+    <display-name>Kuriakos Cine (1080p)</display-name>
+    <display-name>Kuriakos Cine (Backup 1)</display-name>
+    <icon src="https://i.imgur.com/CZViCwB.jpg" />
+  </channel>
+  <channel id="KuriakosMusic.pt@SD">
+    <display-name>Kuriakos Music (1080p)</display-name>
+    <display-name>Kuriakos Music (Backup 1)</display-name>
+    <icon src="https://i.imgur.com/Zl40NYi.jpg" />
+  </channel>
   <channel id="AssimePortugal.pt">
     <display-name>Assim é Portugal</display-name>
     <icon src="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/AssimePortugal.pt.png" />
@@ -201,11 +215,6 @@
     <display-name>TDS</display-name>
     <icon src="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/TDS.pt.png" />
   </channel>
-  <channel id="KuriakosMusic.pt@SD">
-    <display-name>Kuriakos Music (1080p)</display-name>
-    <display-name>Kuriakos Music (Backup 1)</display-name>
-    <icon src="https://i.imgur.com/Zl40NYi.jpg" />
-  </channel>
   <channel id="ONFM.pt@SD">
     <display-name>ON FM (720p)</display-name>
     <icon src="https://onfmwordpressfiles.ams3.digitaloceanspaces.com/wp-content/uploads/2023/03/17130121/logo-on-fm.png" />
@@ -231,11 +240,6 @@
     <display-name>5997</display-name>
     <icon src="https://epg.pw/media/images/epg/2024/06/08/20240608021622362509_55.png" />
   </channel>
-  <channel id="KuriakosCine.pt@SD">
-    <display-name>Kuriakos Cine (1080p)</display-name>
-    <display-name>Kuriakos Cine (Backup 1)</display-name>
-    <icon src="https://i.imgur.com/CZViCwB.jpg" />
-  </channel>
   <channel id="CNNPortugal.pt@SD">
     <display-name>CNN Portugal (720p)</display-name>
     <display-name>PT - CNN Portugal</display-name>
@@ -246,26 +250,11 @@
     <display-name>RTP Noticias (720p) [Not 24/7]</display-name>
     <icon src="https://cdn-images.rtp.pt/common/img/channels/logos/color/horizontal/rtpnoticias_2026.png" />
   </channel>
-  <channel id="KuriakosKids.pt@SD">
-    <display-name>Kuriakos Kids (1080p)</display-name>
-    <display-name>Kuriakos Kids (Backup 1)</display-name>
-    <icon src="https://i.imgur.com/SRX6EPY.png" />
-  </channel>
-  <programme start="20261220150000 +0000" stop="20261220153000 +0000" channel="FUELTV.pt@EMEA">
-    <title>On Surfari</title>
-    <sub-title>New York</sub-title>
-    <desc>Shayne explores New York, finds great waves and unique culture.</desc>
-    <category lang="en">Surfing</category>
+  <programme start="20261220153000 +0000" stop="20261220160000 +0000" channel="FUELTV.pt@EMEA">
+    <title>The Call</title>
+    <desc>James escapes The Compound and heads to California to party with the FMX boys and meet a fine young lady.</desc>
     <category lang="en">Sports</category>
-    <date>20041224</date>
-  </programme>
-  <programme start="20261220154500 +0000" stop="20261220160000 +0000" channel="FUELTV.pt@EMEA">
-    <title>Mental Paradise</title>
-    <desc>Tanner Gudauskas' 11-minute Mental Paradise is pure positivity. Leave with a new view and a smile</desc>
-    <date>20261220</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+    <rating><value>TV-14</value></rating>
   </programme>
   <programme start="20261220160000 +0000" stop="20261220163500 +0000" channel="FUELTV.pt@EMEA">
     <title>World Supercross Championship 2025 Preview Show</title>
@@ -746,12 +735,6 @@
     <episode-num system="onscreen">S01E01</episode-num>
     <date>20171212</date>
   </programme>
-  <programme start="20261220145000 +0000" stop="20261220150500 +0000" channel="FUELTV.pt@AU">
-    <title>Snowbound</title>
-  </programme>
-  <programme start="20261220150500 +0000" stop="20261220153500 +0000" channel="FUELTV.pt@AU">
-    <title>The Great Ride Open</title>
-  </programme>
   <programme start="20261220153500 +0000" stop="20261220160500 +0000" channel="FUELTV.pt@AU">
     <title>The Great Ride Open</title>
   </programme>
@@ -970,14 +953,6 @@
   </programme>
   <programme start="20261222173000 +0000" stop="20261222221500 +0000" channel="FUELTV.pt@AU">
     <title>Rockstar Energy Open 2026</title>
-  </programme>
-  <programme start="20261220150000 +0000" stop="20261220153000 +0000" channel="FUELTV.pt@US">
-    <title>On Surfari</title>
-    <sub-title>New York</sub-title>
-    <desc>Shayne explores New York, finds great waves and unique culture.</desc>
-    <category lang="en">Surfing</category>
-    <category lang="en">Sports</category>
-    <date>20041224</date>
   </programme>
   <programme start="20261220153000 +0000" stop="20261220170000 +0000" channel="FUELTV.pt@US">
     <title>Return to Send'er</title>
@@ -1705,14 +1680,6 @@
   <programme start="20261222210000 +0000" stop="20261222220000 +0000" channel="KuriakosTV.pt@SD">
     <title>Basta Crer</title>
   </programme>
-  <programme start="20261220143000 +0000" stop="20261220153000 +0000" channel="PortoCanal.pt@SD">
-    <title>Universo Porto Entrevista</title>
-    <desc>Entrevistas aos principais intervenientes no Universo do Futebol Clube do Porto</desc>
-    <date>20261220</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
   <programme start="20261220153000 +0000" stop="20261220160000 +0000" channel="PortoCanal.pt@SD">
     <title>Entrevista Revista Dragões</title>
     <desc>Entrevistas exclusivas com vários atletas das modalidades do FC Porto com curiosidades sobre os atletas e a visão do universo dos dragões</desc>
@@ -1972,6 +1939,9 @@
   </programme>
   <programme start="20261222195800 +0000" stop="20261222210900 +0000" channel="RTP1.pt@HD">
     <title>Telejornal</title>
+  </programme>
+  <programme start="20261222210900 +0000" stop="20261222220600 +0000" channel="RTP1.pt@HD">
+    <title>Joker</title>
   </programme>
   <programme start="20261220120000 +0000" stop="20261220170000 +0000" channel="RTPAcores.pt">
     <title>RTP Noticias/RTP Açores</title>
@@ -2330,6 +2300,9 @@
   <programme start="20261222210100 +0000" stop="20261222213000 +0000" channel="RTPAfrica.pt">
     <title>Pérolas do Oceano</title>
   </programme>
+  <programme start="20261222213000 +0000" stop="20261222220000 +0000" channel="RTPAfrica.pt">
+    <title>Hora de Agir</title>
+  </programme>
   <programme start="20261220113000 +0000" stop="20261220185000 +0000" channel="RTPMadeira.pt">
     <title>RTP Notícias (RTP Madeira)</title>
   </programme>
@@ -2422,9 +2395,6 @@
   </programme>
   <programme start="20261222210000 +0000" stop="20261222215000 +0000" channel="RTPMadeira.pt">
     <title>Telejornal Madeira</title>
-  </programme>
-  <programme start="20261220145500 +0000" stop="20261220150300 +0000" channel="RTPMemoria.pt@SD">
-    <title>Rebobinar Depois de Ver</title>
   </programme>
   <programme start="20261220150300 +0000" stop="20261220155000 +0000" channel="RTPMemoria.pt@SD">
     <title>Sul</title>
@@ -2644,12 +2614,6 @@
   </programme>
   <programme start="20261222210000 +0000" stop="20261222215000 +0000" channel="RTPMemoria.pt@SD">
     <title>O Santo</title>
-  </programme>
-  <programme start="20261220141500 +0000" stop="20261220151000 +0000" channel="RTP3.pt">
-    <title>15 Segundos de Fama</title>
-  </programme>
-  <programme start="20261220151000 +0000" stop="20261220152500 +0000" channel="RTP3.pt">
-    <title>Notícias 15</title>
   </programme>
   <programme start="20261220152500 +0000" stop="20261220160000 +0000" channel="RTP3.pt">
     <title>Eurodeputados</title>
@@ -3142,9 +3106,6 @@
   <programme start="20261222204000 +0000" stop="20261222224000 +0000" channel="Canal11.pt">
     <title>Liga Next Gen</title>
   </programme>
-  <programme start="20261220144200 +0000" stop="20261220152100 +0000" channel="SICAltaDefinicao.pt">
-    <title>Especial 2º Livro Alta Definição \"A Verdade do Olhar\" - Alta Definição</title>
-  </programme>
   <programme start="20261220152100 +0000" stop="20261220160400 +0000" channel="SICAltaDefinicao.pt">
     <title>Francisco Menezes - Alta Definição</title>
   </programme>
@@ -3180,9 +3141,6 @@
   </programme>
   <programme start="20261220224100 +0000" stop="20261220232800 +0000" channel="SICAltaDefinicao.pt">
     <title>Alta Definição - José Carlos Pereira</title>
-  </programme>
-  <programme start="20261220143600 +0000" stop="20261220152200 +0000" channel="SICReplay.pt">
-    <title>What's UP TV</title>
   </programme>
   <programme start="20261220152200 +0000" stop="20261220161200 +0000" channel="SICReplay.pt">
     <title>Patrões Fora</title>
@@ -3291,6 +3249,9 @@
   </programme>
   <programme start="20261222193700 +0000" stop="20261222211000 +0000" channel="AXNMovies.pt@SD">
     <title>Devil's Workshop</title>
+  </programme>
+  <programme start="20261222211000 +0000" stop="20261222225400 +0000" channel="AXNMovies.pt@SD">
+    <title>Ladrão e Polícia</title>
   </programme>
   <programme start="20261220135500 +0000" stop="20261220160500 +0000" channel="custom.hollywoodhd">
     <title>х/ф Боевой робот номер 4</title>
