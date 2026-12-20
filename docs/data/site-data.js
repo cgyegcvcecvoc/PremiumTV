@@ -12,7 +12,7 @@ window.SITE_DATA = {
   "changelog_doc": "https://docs.google.com/document/d/1anjXfhv6qXz9ZsSldHBMqsfDt8d44W8N_ayqYAloeNM/edit?usp=drivesdk"
  },
  "stats": {
-  "confirmed_channels": 20871,
+  "confirmed_channels": 20874,
   "unique_links": 28944,
   "countries": 182,
   "last_run_utc": "2026-12-20 21:37 UTC",
@@ -23,7 +23,7 @@ window.SITE_DATA = {
    "name": "PremiumTV.m3u",
    "description": "Every confirmed-working channel, grouped by category.",
    "url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/PremiumTV.m3u",
-   "count": 20871
+   "count": 20874
   },
   "priority": {
    "name": "Priority_Channels.m3u",
@@ -942,7 +942,7 @@ window.SITE_DATA = {
    "name": "Slovakia",
    "iso2": "SK",
    "region": false,
-   "count": 57,
+   "count": 58,
    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Slovakia.m3u",
    "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Slovakia.xml",
    "epg_present": true
@@ -2162,7 +2162,7 @@ window.SITE_DATA = {
    "name": "International",
    "iso2": null,
    "region": true,
-   "count": 3278,
+   "count": 3280,
    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/International.m3u",
    "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/International.xml",
    "epg_present": true
@@ -2269,23 +2269,23 @@ window.SITE_DATA = {
   }
  ],
  "lineup": {
-  "entries": 20871,
-  "unique_channels": 16347,
+  "entries": 20874,
+  "unique_channels": 16350,
   "backup_feeds": 4524,
   "channels_with_backups": 2316,
   "categories": 101,
   "countries": 183,
   "qualities": {
    "4k": 7,
-   "1080p": 3405,
+   "1080p": 3406,
    "720p": 2640,
    "576p": 642,
    "480p": 299,
    "lower": 230,
    "generic_hd_sd": 0,
-   "unlabelled": 9124
+   "unlabelled": 9126
   },
-  "hd_channels": 6052,
+  "hd_channels": 6053,
   "featured": [
    {
     "name": "ESPN",
@@ -2381,7 +2381,7 @@ window.SITE_DATA = {
   "groups": [
    {
     "name": "Sports",
-    "channels": 810,
+    "channels": 811,
     "backups": 314,
     "samples": [
      "ESPN",
@@ -2516,7 +2516,7 @@ window.SITE_DATA = {
    },
    {
     "name": "International",
-    "channels": 3311,
+    "channels": 3312,
     "backups": 415,
     "samples": [
      "Суспільне Суми Ⓢ",
@@ -3385,6 +3385,21 @@ window.SITE_DATA = {
     "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/Infantiles.m3u"
    },
    {
+    "name": "Int. Otros",
+    "channels": 7,
+    "backups": 0,
+    "samples": [
+     "Agrotendencia",
+     "AKC TV Dogs EN",
+     "Miami TV Fashion",
+     "Miami TV Gold",
+     "Miami TV Jenny Live",
+     "Miami TV Latino"
+    ],
+    "file": "categories/All/Int_Otros.m3u",
+    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/Int_Otros.m3u"
+   },
+   {
     "name": "Religiosos",
     "channels": 7,
     "backups": 0,
@@ -3413,21 +3428,6 @@ window.SITE_DATA = {
     ],
     "file": "categories/All/C_de_Madrid.m3u",
     "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/C_de_Madrid.m3u"
-   },
-   {
-    "name": "Int. Otros",
-    "channels": 6,
-    "backups": 0,
-    "samples": [
-     "Agrotendencia",
-     "AKC TV Dogs EN",
-     "Miami TV Gold",
-     "Miami TV Jenny Live",
-     "Miami TV Latino",
-     "Tastemade EN"
-    ],
-    "file": "categories/All/Int_Otros.m3u",
-    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/Int_Otros.m3u"
    },
    {
     "name": "Adelaide",

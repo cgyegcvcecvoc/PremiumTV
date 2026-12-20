@@ -1,6 +1,6 @@
 # Category shelf
 
-- **Shelf rebuilt:** 2026-12-20 21:37 UTC (2026-12-20 04:37 PM EST) — _3:07 AM daily scrape (catch-up +13h 21m)_
+- **Shelf rebuilt:** 2026-12-20 22:27 UTC (2026-12-20 05:27 PM EST) — _category shelf_
 - **Sources:** [`playlists/PremiumTV.m3u`](../playlists/PremiumTV.m3u) for `All/`, [`playlists/live/USA.m3u`](../playlists/live/USA.m3u) for `USA.m3u` and `USA/`
 - **Order:** Sports -> Lifestyle -> Fox Channels -> CBS -> NBC -> NBC Sports Channels -> Cartoons -> PBS -> Game Shows (each followed by its own Backups group), then the long tail by size, `Other` last — the published order from `scripts/categorize.py`.
 - **One entry per channel:** a channel's spare feeds sit right after it in its `<category> Backups` group, best quality first.
@@ -83,7 +83,7 @@ One file per category for the whole library (US channels first inside a category
 
 | # | Category | Channels | Playlist |
 |---|---|---:|---|
-| 1 | Sports | 810 | [`Sports.m3u`](All/Sports.m3u) |
+| 1 | Sports | 811 | [`Sports.m3u`](All/Sports.m3u) |
 | 2 | Sports Backups | 314 | [`Sports_Backups.m3u`](All/Sports_Backups.m3u) |
 | 3 | Lifestyle | 647 | [`Lifestyle.m3u`](All/Lifestyle.m3u) |
 | 4 | Lifestyle Backups | 249 | [`Lifestyle_Backups.m3u`](All/Lifestyle_Backups.m3u) |
@@ -101,7 +101,7 @@ One file per category for the whole library (US channels first inside a category
 | 16 | PBS Backups | 33 | [`PBS_Backups.m3u`](All/PBS_Backups.m3u) |
 | 17 | Game Shows | 46 | [`Game_Shows.m3u`](All/Game_Shows.m3u) |
 | 18 | Game Shows Backups | 59 | [`Game_Shows_Backups.m3u`](All/Game_Shows_Backups.m3u) |
-| 19 | International | 3311 | [`International.m3u`](All/International.m3u) |
+| 19 | International | 3312 | [`International.m3u`](All/International.m3u) |
 | 20 | International Backups | 415 | [`International_Backups.m3u`](All/International_Backups.m3u) |
 | 21 | News | 1180 | [`News.m3u`](All/News.m3u) |
 | 22 | News Backups | 439 | [`News_Backups.m3u`](All/News_Backups.m3u) |
@@ -203,9 +203,9 @@ One file per category for the whole library (US channels first inside a category
 | 118 | Galicia | 7 | [`Galicia.m3u`](All/Galicia.m3u) |
 | 119 | Galicia Backups | 5 | [`Galicia_Backups.m3u`](All/Galicia_Backups.m3u) |
 | 120 | Infantiles | 7 | [`Infantiles.m3u`](All/Infantiles.m3u) |
-| 121 | Religiosos | 7 | [`Religiosos.m3u`](All/Religiosos.m3u) |
-| 122 | C. de Madrid | 6 | [`C_de_Madrid.m3u`](All/C_de_Madrid.m3u) |
-| 123 | Int. Otros | 6 | [`Int_Otros.m3u`](All/Int_Otros.m3u) |
+| 121 | Int. Otros | 7 | [`Int_Otros.m3u`](All/Int_Otros.m3u) |
+| 122 | Religiosos | 7 | [`Religiosos.m3u`](All/Religiosos.m3u) |
+| 123 | C. de Madrid | 6 | [`C_de_Madrid.m3u`](All/C_de_Madrid.m3u) |
 | 124 | Adelaide | 5 | [`Adelaide.m3u`](All/Adelaide.m3u) |
 | 125 | Adelaide Backups | 18 | [`Adelaide_Backups.m3u`](All/Adelaide_Backups.m3u) |
 | 126 | New Channels | 5 | [`New_Channels.m3u`](All/New_Channels.m3u) |

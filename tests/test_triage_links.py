@@ -73,6 +73,23 @@ class TriageTest(unittest.TestCase):
         self.assertEqual(summary["lost_stations"][0]["candidates"],
                          ["https://pool.example/lost.m3u8"])
 
+    def test_recorded_decisions_are_attached_and_rendered(self):
+        base = self.summarize()
+        key = base["lost_stations"][0]["key"]
+        decisions = [{
+            "key": key, "name": "Lost Channel", "source": "free-tv",
+            "decision": "dropped",
+            "decision_reason": "Dropped: candidate failed deep probe (HTTP 404).",
+        }]
+        summary = triage.summarize(REPORT, self.playlist, [str(self.pool)],
+                                   decisions=decisions)
+        self.assertEqual(summary["decisions_total"], 1)
+        self.assertEqual(summary["decisions_dropped"], 1)
+        self.assertEqual(summary["lost_stations"][0]["decision"], "dropped")
+        markdown = triage.render_markdown(summary)
+        self.assertIn("Recorded triage decisions", markdown)
+        self.assertIn("Dropped: candidate failed deep probe", markdown)
+
     def test_unverified_retention_and_station_status_are_counted(self):
         summary = self.summarize()
         self.assertEqual(summary["unverified_total"], 3)

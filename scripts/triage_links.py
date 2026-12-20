@@ -36,6 +36,7 @@ DEFAULT_PLAYLIST = "playlists/PremiumTV.m3u"
 DEFAULT_POOL = ("playlists/PremiumTV_all.m3u", "playlists/sources/*.m3u")
 DEFAULT_OUT_MD = "playlists/checks/LINK-TRIAGE.md"
 DEFAULT_OUT_JSON = "playlists/checks/link-triage.json"
+DEFAULT_DECISIONS = "playlists/checks/link-triage-decisions.json"
 CANDIDATE_LIMIT = 3
 
 
@@ -84,12 +85,27 @@ def load_pool(patterns) -> dict[str, list[str]]:
     return pool
 
 
-def summarize(report: dict, playlist: Path, pool_patterns=DEFAULT_POOL) -> dict:
+def load_decisions(path: Path) -> list[dict]:
+    """Read the committed decision ledger for triaged lost stations."""
+    if not path.is_file():
+        return []
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return []
+    rows = data.get("decisions") if isinstance(data, dict) else data
+    return [row for row in rows if isinstance(row, dict)] if isinstance(rows, list) else []
+
+
+def summarize(report: dict, playlist: Path, pool_patterns=DEFAULT_POOL,
+              decisions=None) -> dict:
     """Build the triage summary for one scrape report."""
     dead = list(report.get("dead") or [])
     unverified = list(report.get("unverified") or [])
     pub_keys, pub_urls, pub_names = load_published(playlist)
     pool = load_pool(pool_patterns)
+    decisions = list(decisions or [])
+    decision_map = {str(row.get("key") or ""): row for row in decisions if row.get("key")}
 
     tried = set(pub_urls)
     for entry in dead + unverified:
@@ -110,6 +126,7 @@ def summarize(report: dict, playlist: Path, pool_patterns=DEFAULT_POOL) -> dict:
         if key in seen_keys:
             continue
         seen_keys.add(key)
+        decision = decision_map.get(key) or {}
         lost_rows.append({
             "key": key,
             "name": entry.get("name") or "",
@@ -118,6 +135,8 @@ def summarize(report: dict, playlist: Path, pool_patterns=DEFAULT_POOL) -> dict:
             "reason": entry.get("reason") or "",
             "url": entry.get("url") or "",
             "candidates": candidates[:CANDIDATE_LIMIT],
+            "decision": decision.get("decision") or "",
+            "decision_reason": decision.get("decision_reason") or "",
         })
 
     unverified_retained = [entry for entry in unverified
@@ -157,6 +176,12 @@ def summarize(report: dict, playlist: Path, pool_patterns=DEFAULT_POOL) -> dict:
         "unverified_station_lost": len(unverified_lost),
         "lost_stations": lost_rows,
         "lost_stations_with_candidates": with_candidates,
+        "decisions_total": len(decisions),
+        "decisions_restored": sum(1 for row in decisions
+                                  if row.get("decision") == "restored"),
+        "decisions_dropped": sum(1 for row in decisions
+                                 if row.get("decision") == "dropped"),
+        "decisions": decisions,
     }
 
 
@@ -218,18 +243,39 @@ def render_markdown(summary: dict) -> str:
             "Check the candidate with `scripts/update_m3u.py` or restore it in its",
             "source; publish it only after it plays.",
             "",
-            "| Station | Source | Dead reason | Candidate link |",
-            "|---|---|---|---|",
+            "| Station | Source | Dead reason | Candidate link | Decision |",
+            "|---|---|---|---|---|",
         ]
         for row in candidates[:40]:
             lines.append(
                 f"| {row['name']} | `{row['source']}` | {row['reason']} | "
-                f"`{row['candidates'][0]}` |")
+                f"`{row['candidates'][0]}` | {row.get('decision') or 'open'} |")
         if len(candidates) > 40:
             lines.append("")
             lines.append(f"… and {len(candidates) - 40} more in `link-triage.json`.")
     else:
         lines.append("No lost station has an untried replacement candidate.")
+
+    decisions = summary.get("decisions") or []
+    if decisions:
+        lines += [
+            "",
+            "## Recorded triage decisions",
+            "",
+            f"- **Stations decided:** {summary['decisions_total']} — "
+            f"{summary['decisions_restored']} restored, "
+            f"{summary['decisions_dropped']} dropped",
+            "",
+            "Kept in `playlists/checks/link-triage-decisions.json` so an accepted",
+            "drop stays on record across later runs.",
+            "",
+            "| Station | Source | Decision | Detail |",
+            "|---|---|---|---|",
+        ]
+        for row in decisions:
+            lines.append(
+                f"| {row.get('name', '')} | `{row.get('source', '')}` | "
+                f"{row.get('decision', '')} | {row.get('decision_reason', '')} |")
     lines.append("")
     return "\n".join(lines)
 
@@ -243,6 +289,8 @@ def main(argv=None) -> int:
                         help="replacement candidate source (repeatable; default: archive and source copies)")
     parser.add_argument("--out-md", default=DEFAULT_OUT_MD, help="Markdown output ('-' for stdout)")
     parser.add_argument("--out-json", default=DEFAULT_OUT_JSON, help="JSON output ('-' for stdout)")
+    parser.add_argument("--decisions", default=DEFAULT_DECISIONS,
+                        help="committed decision ledger (default: playlists/checks/link-triage-decisions.json)")
     args = parser.parse_args(argv)
 
     report_path = Path(args.report)
@@ -250,7 +298,9 @@ def main(argv=None) -> int:
         log(f"[triage] missing report: {report_path}")
         return 1
     report = json.loads(report_path.read_text(encoding="utf-8"))
-    summary = summarize(report, Path(args.playlist), args.pool or DEFAULT_POOL)
+    decisions = load_decisions(Path(args.decisions)) if args.decisions else []
+    summary = summarize(report, Path(args.playlist), args.pool or DEFAULT_POOL,
+                        decisions=decisions)
     markdown = render_markdown(summary)
 
     if args.out_md == "-":

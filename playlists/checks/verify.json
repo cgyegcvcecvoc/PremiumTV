@@ -1,12 +1,13 @@
 {
-  "run_id": "20261220T213743Z",
-  "generated_utc": "2026-12-20T21:37:43+00:00",
+  "run_id": "20261220T222944Z",
+  "generated_utc": "2026-12-20T22:29:44+00:00",
   "group_order": [
     "Sports",
     "Sports Backups",
     "Lifestyle",
     "Lifestyle Backups",
     "Fox Channels",
+    "CBS",
     "NBC",
     "NBC Sports Channels",
     "Cartoons",
@@ -14,51 +15,55 @@
     "PBS",
     "PBS Backups",
     "Game Shows",
+    "Game Shows Backups",
     "International",
     "International Backups",
     "News",
     "News Backups",
-    "Religious",
-    "Religious Backups",
     "Music",
     "Music Backups",
+    "Religious",
+    "Religious Backups",
     "Entertainment",
     "Entertainment Backups",
     "Movies",
     "Movies Backups",
     "Kids",
     "Kids Backups",
+    "Culture",
+    "Culture Backups",
     "Documentary",
     "Documentary Backups",
     "Europe",
     "Europe Backups",
     "Asia",
     "Asia Backups",
-    "Culture",
     "Education",
     "Education Backups",
+    "Business",
+    "Business Backups",
+    "Legislative",
+    "Legislative Backups",
+    "Africa",
     "North America",
     "North America Backups",
     "Series",
     "Series Backups",
     "South America",
     "South America Backups",
-    "Africa",
-    "Business",
     "A&E Networks",
     "A&E Networks Backups",
-    "Backup",
-    "Backup Backups",
-    "Comedy",
-    "Comedy Backups",
-    "Legislative",
-    "Legislative Backups",
-    "United States",
-    "United States Backups",
-    "Canada",
-    "Canada Backups",
     "Classic TV",
     "Family",
+    "Canada",
+    "Canada Backups",
+    "Comedy",
+    "Comedy Backups",
+    "United States",
+    "United States Backups",
+    "Backup",
+    "Backup Backups",
+    "Weather",
     "Andaluc\u00eda",
     "Au",
     "Australia",
@@ -72,8 +77,6 @@
     "India Backups",
     "Indian Bangla",
     "Int. Am\u00e9rica",
-    "Int. \u00c1frica",
-    "Int. \u00c1frica Backups",
     "L\u1d0f\u1d04\u1d00\u029fN\u1d0f\u1d21: More Cities",
     "NZ",
     "Online TV",
@@ -84,7 +87,6 @@
     "UK",
     "United Kingdom",
     "United Kingdom Backups",
-    "Weather",
     "Other",
     "Other Backups"
   ],
@@ -102,10 +104,10 @@
   "max_header_guides": 2,
   "totals": {
     "playlists": 186,
-    "entries": 46793,
-    "playlists_with_issues": 0,
-    "playlists_with_warnings": 89,
-    "dead_links_published": 0,
+    "entries": 46805,
+    "playlists_with_issues": 2,
+    "playlists_with_warnings": 82,
+    "dead_links_published": 2,
     "frozen_legacy_feeds": [],
     "shelf_files": 213,
     "shelf_problems": 0,
@@ -124,9 +126,9 @@
   "playlists": [
     {
       "file": "playlists/PremiumTV.m3u",
-      "entries": 20871,
+      "entries": 20874,
       "sanctioned_notice": 0,
-      "unique_urls": 20871,
+      "unique_urls": 20874,
       "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/PremiumTV.xml",
@@ -226,12 +228,12 @@
         ]
       },
       "groups": {
-        "International": 3311,
+        "International": 3312,
         "News": 1180,
         "Music": 1074,
         "Movies": 1035,
         "Entertainment": 887,
-        "Sports": 810,
+        "Sports": 811,
         "United States": 781,
         "Religious": 675,
         "Lifestyle": 647,
@@ -249,7 +251,7 @@
       },
       "non_canonical_groups": {},
       "categories": {
-        "Sports": 1124,
+        "Sports": 1125,
         "Lifestyle": 896,
         "Fox Channels": 126,
         "CBS": 133,
@@ -258,7 +260,7 @@
         "Cartoons": 337,
         "PBS": 89,
         "Game Shows": 105,
-        "International": 3726,
+        "International": 3727,
         "News": 1619,
         "Music": 1387,
         "Movies": 1415,
@@ -316,9 +318,9 @@
         "Pakistani": 8,
         "Galicia": 12,
         "Infantiles": 7,
+        "Int. Otros": 7,
         "Religiosos": 7,
         "C. de Madrid": 6,
-        "Int. Otros": 6,
         "Adelaide": 23,
         "New Channels": 5,
         "Pa\u00eds Vasco": 5,
@@ -352,27 +354,33 @@
         "Other": 537
       },
       "out_of_order": 0,
-      "dead_links": [],
+      "dead_links": [
+        {
+          "name": "NR SR",
+          "url": "https://sktv.mxnticek.eu/new/stream.php?ch=NR%20SR",
+          "reason": "deep check: offline (html page, not a stream)"
+        }
+      ],
       "epg": {
-        "declared_ids": 16072,
-        "playlist_ids": 16079,
-        "matched_ids": 16040,
-        "coverage": 0.9976,
-        "ids_with_programmes": 3400,
-        "programme_coverage": 0.2115,
-        "guide_programmes": 150625,
+        "declared_ids": 16099,
+        "playlist_ids": 16082,
+        "matched_ids": 16079,
+        "coverage": 0.9998,
+        "ids_with_programmes": 3410,
+        "programme_coverage": 0.212,
+        "guide_programmes": 151319,
         "problem": ""
       },
-      "issues": [],
-      "warnings": [
-        "the advertised guide declares 16072 of 16079 playlist ids; the next EPG build adds the rest"
-      ]
+      "issues": [
+        "1 published link(s) confirmed dead by the last deep check"
+      ],
+      "warnings": []
     },
     {
       "file": "playlists/AE_Channels.m3u",
-      "entries": 260,
+      "entries": 266,
       "sanctioned_notice": 0,
-      "unique_urls": 260,
+      "unique_urls": 266,
       "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/PremiumTV.xml",
@@ -475,26 +483,33 @@
         ]
       },
       "groups": {
-        "A&E Networks": 128,
-        "A&E Networks Backups": 128,
+        "A&E Networks": 133,
+        "A&E Networks Backups": 125,
         "Reality": 2,
-        "Reality Backups": 2
+        "Reality Backups": 2,
+        "Lifestyle Backups": 1,
+        "Game Shows Backups": 1,
+        "Documentary": 1,
+        "Documentary Backups": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "A&E Networks": 256,
-        "Reality": 4
+        "Lifestyle": 1,
+        "Game Shows": 1,
+        "A&E Networks": 258,
+        "Reality": 4,
+        "Documentary": 2
       },
       "out_of_order": 0,
       "dead_links": [],
       "epg": {
-        "declared_ids": 16072,
-        "playlist_ids": 132,
-        "matched_ids": 131,
-        "coverage": 0.9924,
-        "ids_with_programmes": 57,
-        "programme_coverage": 0.4318,
-        "guide_programmes": 150625,
+        "declared_ids": 16099,
+        "playlist_ids": 138,
+        "matched_ids": 138,
+        "coverage": 1.0,
+        "ids_with_programmes": 60,
+        "programme_coverage": 0.4348,
+        "guide_programmes": 151319,
         "problem": ""
       },
       "issues": [],
@@ -541,13 +556,13 @@
       "out_of_order": 0,
       "dead_links": [],
       "epg": {
-        "declared_ids": 16072,
+        "declared_ids": 16099,
         "playlist_ids": 13,
         "matched_ids": 13,
         "coverage": 1.0,
         "ids_with_programmes": 6,
         "programme_coverage": 0.4615,
-        "guide_programmes": 150625,
+        "guide_programmes": 151319,
         "problem": ""
       },
       "issues": [],
@@ -570,13 +585,19 @@
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {},
       "groups": {
-        "International": 7,
-        "Education": 2
+        "International": 4,
+        "Education": 2,
+        "Movies": 1,
+        "Music": 1,
+        "Religious": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "International": 7,
-        "Education": 2
+        "International": 4,
+        "Education": 2,
+        "Movies": 1,
+        "Music": 1,
+        "Religious": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -611,22 +632,27 @@
       "missing_tvg_id": 0,
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {
-        "A2CNN.al@SD": [
-          "A2 CNN (Backup 1)"
-        ],
         "RTSH2.al@SD": [
           "RTSH 2 (Backup 1)"
+        ],
+        "A2CNN.al@SD": [
+          "A2 CNN (Backup 1)"
         ]
       },
       "groups": {
-        "International": 15,
+        "International": 13,
         "News": 9,
-        "News Backups": 2
+        "International Backups": 1,
+        "News Backups": 1,
+        "Movies": 1,
+        "Music": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "International": 15,
-        "News": 11
+        "International": 14,
+        "News": 10,
+        "Movies": 1,
+        "Music": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -664,15 +690,19 @@
         ]
       },
       "groups": {
-        "International": 7,
+        "International": 5,
         "News": 4,
-        "Kids": 2
+        "Kids": 2,
+        "Africa": 1,
+        "Entertainment": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "International": 7,
+        "International": 5,
         "News": 4,
-        "Kids": 2
+        "Kids": 2,
+        "Africa": 1,
+        "Entertainment": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -746,11 +776,15 @@
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {},
       "groups": {
-        "Religious": 3
+        "International": 1,
+        "Music": 1,
+        "Religious": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Religious": 3
+        "International": 1,
+        "Music": 1,
+        "Religious": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -826,11 +860,17 @@
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {},
       "groups": {
-        "International": 14
+        "International": 11,
+        "Entertainment": 1,
+        "Kids": 1,
+        "Movies": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "International": 14
+        "International": 11,
+        "Entertainment": 1,
+        "Kids": 1,
+        "Movies": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -865,14 +905,14 @@
       "missing_tvg_id": 0,
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {
-        "5tv.ar@SD": [
-          "5TV Corrientes (480p) [Not 24/7]"
+        "ElGourmet.ar@Panregional": [
+          "El Gourmet (Backup 1)"
         ],
         "DisneyJrLatinAmerica.ar@South": [
           "Disney Jr. Latin America South (Backup 1)"
         ],
-        "ElGourmet.ar@Panregional": [
-          "El Gourmet (Backup 1)"
+        "5tv.ar@SD": [
+          "5TV Corrientes (480p) [Not 24/7]"
         ],
         "NETTV.ar@SD": [
           "NET TV (Backup 1)",
@@ -892,10 +932,10 @@
           "Film & Arts (Backup 1)"
         ],
         "Primired.ar@HD": [
-          "Primired (1080p) [Not 24/7]"
+          "Primired (Backup 1)"
         ],
         "DisneyChannelLatinAmerica.ar@Panregional": [
-          "Disney Channel Latin America (1080p)"
+          "Disney Channel Latin America (Backup 1)"
         ],
         "UnifeTV.ar@SD": [
           "Unife TV (Backup 1)",
@@ -903,36 +943,43 @@
         ]
       },
       "groups": {
-        "South America": 55,
+        "South America": 53,
         "International": 45,
         "Music": 11,
-        "International Backups": 8,
         "News": 7,
         "Cartoons": 6,
         "Movies": 6,
         "Lifestyle": 5,
         "Entertainment": 5,
         "Sports": 4,
+        "International Backups": 4,
         "Kids": 4,
         "Religious": 4,
         "Movies Backups": 2,
         "Religious Backups": 2,
-        "Culture": 2
+        "Culture": 2,
+        "Lifestyle Backups": 1,
+        "Cartoons Backups": 1,
+        "Entertainment Backups": 1,
+        "Kids Backups": 1,
+        "Classic TV": 1
       },
       "non_canonical_groups": {},
       "categories": {
         "Sports": 4,
-        "Lifestyle": 5,
-        "Cartoons": 6,
-        "South America": 55,
-        "International": 53,
+        "Lifestyle": 6,
+        "Cartoons": 7,
+        "South America": 53,
+        "International": 49,
         "Music": 11,
         "News": 7,
         "Movies": 8,
-        "Entertainment": 5,
-        "Kids": 4,
+        "Entertainment": 6,
+        "Kids": 5,
         "Religious": 6,
-        "Culture": 2
+        "Culture": 2,
+        "Classic TV": 1,
+        "Education": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -970,13 +1017,14 @@
         ]
       },
       "groups": {
-        "International": 5,
+        "International": 4,
+        "News": 1,
         "News Backups": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "International": 5,
-        "News": 1
+        "International": 4,
+        "News": 2
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -1010,12 +1058,14 @@
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {},
       "groups": {
-        "Music": 5,
-        "International": 2
+        "Music": 4,
+        "International": 2,
+        "Lifestyle": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Music": 5,
+        "Lifestyle": 1,
+        "Music": 4,
         "International": 2
       },
       "out_of_order": 0,
@@ -1090,7 +1140,7 @@
         ]
       },
       "groups": {
-        "Australia": 162,
+        "Australia": 159,
         "Australia Backups": 17,
         "Sports": 16,
         "News": 13,
@@ -1103,14 +1153,17 @@
         "Religious": 4,
         "Cartoons": 3,
         "Kids": 2,
-        "Weather": 2
+        "Weather": 2,
+        "Business": 1,
+        "Entertainment": 1,
+        "International": 1
       },
       "non_canonical_groups": {},
       "categories": {
         "Sports": 21,
         "Lifestyle": 8,
         "Cartoons": 3,
-        "Australia": 179,
+        "Australia": 176,
         "News": 13,
         "Music": 9,
         "Movies": 6,
@@ -1118,6 +1171,9 @@
         "Religious": 4,
         "Kids": 2,
         "Weather": 2,
+        "Business": 1,
+        "Entertainment": 1,
+        "International": 1,
         "Adelaide": 5
       },
       "out_of_order": 0,
@@ -1125,11 +1181,11 @@
       "epg": {
         "declared_ids": 234,
         "playlist_ids": 234,
-        "matched_ids": 233,
-        "coverage": 0.9957,
+        "matched_ids": 234,
+        "coverage": 1.0,
         "ids_with_programmes": 25,
         "programme_coverage": 0.1068,
-        "guide_programmes": 1856,
+        "guide_programmes": 1787,
         "problem": ""
       },
       "issues": [],
@@ -1164,45 +1220,52 @@
           "Red Bull TV US (Backup 1)"
         ],
         "N24DokuAustria.at@SD": [
-          "N24 Doku"
+          "N24 Doku (Backup 1)"
         ],
         "HitradioO3.at@SD": [
-          "Hitradio O3 (720p)",
-          "Hitradio \u00d63 (720p) [Not 24/7]"
+          "Hitradio \u00d63 (720p) [Not 24/7]",
+          "Hitradio O3 (Backup 1)"
         ],
         "ORFKids.at@SD": [
-          "ORF Kids (720p)"
+          "ORF Kids (Backup 1)"
         ]
       },
       "groups": {
-        "International": 130,
+        "International": 128,
         "Sports": 16,
         "Lifestyle": 9,
-        "Sports Backups": 7,
         "Music": 7,
         "Documentary": 6,
         "News": 6,
         "Movies": 5,
+        "Sports Backups": 4,
         "Entertainment": 4,
         "Kids": 4,
         "Cartoons": 3,
         "Europe": 2,
-        "Religious": 2
+        "Religious": 2,
+        "International Backups": 1,
+        "Music Backups": 1,
+        "Kids Backups": 1,
+        "Business": 1,
+        "Culture": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Sports": 23,
+        "Sports": 20,
         "Lifestyle": 9,
         "Cartoons": 3,
-        "International": 130,
-        "Music": 7,
+        "International": 129,
+        "Music": 8,
         "Documentary": 6,
         "News": 6,
         "Movies": 5,
         "Entertainment": 4,
-        "Kids": 4,
+        "Kids": 5,
         "Europe": 2,
-        "Religious": 2
+        "Religious": 2,
+        "Business": 1,
+        "Culture": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -1284,11 +1347,15 @@
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {},
       "groups": {
-        "Music": 3
+        "Entertainment": 1,
+        "International": 1,
+        "Music": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Music": 3
+        "Entertainment": 1,
+        "International": 1,
+        "Music": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -1331,14 +1398,16 @@
         ]
       },
       "groups": {
-        "Sports": 3,
+        "Sports": 2,
         "International": 2,
-        "International Backups": 2
+        "International Backups": 2,
+        "Religious": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Sports": 3,
-        "International": 4
+        "Sports": 2,
+        "International": 4,
+        "Religious": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -1412,11 +1481,6 @@
         "RTV.bd": [
           "RTV (Backup 1)"
         ],
-        "ChannelS.bd@SD": [
-          "Channel S",
-          "Channel S (Backup 1)",
-          "Channel S (Backup 2)"
-        ],
         "Channel16.bd": [
           "Channel 16 (Backup 1)"
         ],
@@ -1430,6 +1494,11 @@
           "Channel 9 (Backup 3)",
           "Channel 9 (Backup 4)",
           "Channel 9 (Backup 5)"
+        ],
+        "ChannelS.bd@SD": [
+          "Channel S (Backup 1)",
+          "Channel S (Backup 2)",
+          "Channel S (Bangladesh) (720p)"
         ],
         "GaziTV.bd": [
           "G TV (Backup 1)",
@@ -1449,7 +1518,7 @@
         ]
       },
       "groups": {
-        "International": 38,
+        "International": 32,
         "Backup Backups": 24,
         "International Backups": 15,
         "Backup": 13,
@@ -1462,20 +1531,29 @@
         "Religious Backups": 2,
         "Movies": 2,
         "Movies Backups": 2,
+        "Music Backups": 2,
+        "Other": 2,
         "New Backups": 2,
-        "Music Backups": 2
+        "Culture": 1,
+        "Documentary": 1,
+        "Music": 1,
+        "South America": 1
       },
       "non_canonical_groups": {},
       "categories": {
         "Sports": 2,
-        "International": 53,
+        "International": 47,
         "Backup": 37,
         "News": 12,
         "Entertainment": 8,
         "Religious": 6,
         "Movies": 4,
-        "New": 2,
-        "Music": 2
+        "Culture": 1,
+        "Documentary": 1,
+        "Music": 3,
+        "South America": 1,
+        "Other": 2,
+        "New": 2
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -1524,20 +1602,24 @@
         ]
       },
       "groups": {
-        "International": 16,
+        "International": 13,
         "Europe": 5,
         "Sports": 3,
+        "Music": 3,
         "News": 3,
         "International Backups": 2,
-        "Music": 2
+        "Culture": 1,
+        "Entertainment": 1
       },
       "non_canonical_groups": {},
       "categories": {
         "Sports": 3,
-        "International": 18,
+        "International": 15,
         "Europe": 5,
+        "Music": 3,
         "News": 3,
-        "Music": 2
+        "Culture": 1,
+        "Entertainment": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -1580,36 +1662,42 @@
         ]
       },
       "groups": {
-        "Music": 8,
         "Europe": 4,
+        "Music": 4,
         "International": 3,
         "Kids": 2,
-        "Legislative Backups": 2
+        "Cartoons": 1,
+        "International Backups": 1,
+        "Culture": 1,
+        "Legislative": 1,
+        "Legislative Backups": 1,
+        "News": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Music": 8,
+        "Cartoons": 1,
         "Europe": 4,
-        "International": 3,
+        "Music": 4,
+        "International": 4,
         "Kids": 2,
-        "Legislative": 2
+        "Culture": 1,
+        "Legislative": 2,
+        "News": 1
       },
       "out_of_order": 0,
       "dead_links": [],
       "epg": {
-        "declared_ids": 15,
+        "declared_ids": 17,
         "playlist_ids": 17,
-        "matched_ids": 15,
-        "coverage": 0.8824,
+        "matched_ids": 17,
+        "coverage": 1.0,
         "ids_with_programmes": 1,
         "programme_coverage": 0.0588,
-        "guide_programmes": 68,
+        "guide_programmes": 66,
         "problem": ""
       },
       "issues": [],
-      "warnings": [
-        "the advertised guide declares 15 of 17 playlist ids; the next EPG build adds the rest"
-      ]
+      "warnings": []
     },
     {
       "file": "playlists/countries/Belize.m3u",
@@ -1668,13 +1756,17 @@
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {},
       "groups": {
-        "International": 5,
-        "News": 2
+        "International": 3,
+        "News": 2,
+        "Business": 1,
+        "Kids": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "International": 5,
-        "News": 2
+        "International": 3,
+        "News": 2,
+        "Business": 1,
+        "Kids": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -1774,36 +1866,45 @@
         ]
       },
       "groups": {
-        "South America": 33,
+        "South America": 29,
         "International": 24,
-        "International Backups": 5,
         "Music": 5,
         "Sports": 4,
+        "International Backups": 4,
         "Lifestyle": 3,
         "Religious": 3,
         "South America Backups": 2,
-        "Entertainment": 2
+        "Entertainment": 2,
+        "Business": 1,
+        "Culture": 1,
+        "Documentary": 1,
+        "Education": 1,
+        "Education Backups": 1
       },
       "non_canonical_groups": {},
       "categories": {
         "Sports": 4,
         "Lifestyle": 3,
-        "South America": 35,
-        "International": 29,
+        "South America": 31,
+        "International": 28,
         "Music": 5,
         "Religious": 3,
-        "Entertainment": 2
+        "Entertainment": 2,
+        "Business": 1,
+        "Culture": 1,
+        "Documentary": 1,
+        "Education": 2
       },
       "out_of_order": 0,
       "dead_links": [],
       "epg": {
-        "declared_ids": 73,
+        "declared_ids": 72,
         "playlist_ids": 72,
         "matched_ids": 72,
         "coverage": 1.0,
         "ids_with_programmes": 2,
         "programme_coverage": 0.0278,
-        "guide_programmes": 102,
+        "guide_programmes": 101,
         "problem": ""
       },
       "issues": [],
@@ -1826,11 +1927,17 @@
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {},
       "groups": {
-        "International": 9
+        "International": 6,
+        "Europe": 1,
+        "News": 1,
+        "Religious": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "International": 9
+        "International": 6,
+        "Europe": 1,
+        "News": 1,
+        "Religious": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -1871,10 +1978,7 @@
           "ESPN 4 (Backup 3)"
         ],
         "Geekdot.br@SD": [
-          "Geekdot (720p)"
-        ],
-        "TVBRICSPortuguese.br@SD": [
-          "TV BRICS Portuguese (1080p)"
+          "Geekdot (Backup 1)"
         ],
         "COMBrasil.br@SD": [
           "COM Brasil (Backup 1)"
@@ -1885,47 +1989,57 @@
         "RedeTV.br@HD": [
           "Rede TV! (Backup 1)"
         ],
+        "TVBRICSPortuguese.br@SD": [
+          "TV BRICS Portuguese (Backup 1)"
+        ],
         "TelecineAction.br@SD": [
-          "Telecine Action (1080p)"
+          "Telecine Action (Backup 1)"
         ],
         "RedeGospel.br@SD": [
-          "Rede Gospel (1080p)"
+          "Rede Gospel (Backup 1)"
         ]
       },
       "groups": {
-        "South America": 44,
         "International": 41,
+        "South America": 41,
         "Entertainment": 20,
         "Movies": 19,
         "Religious": 16,
         "News": 13,
-        "Sports Backups": 7,
         "Lifestyle": 7,
         "Sports": 6,
         "Culture": 6,
         "Documentary": 4,
         "Education": 4,
         "Kids": 4,
+        "Sports Backups": 3,
         "Cartoons": 3,
         "International Backups": 3,
-        "Music": 3
+        "Music": 3,
+        "Cartoons Backups": 1,
+        "South America Backups": 1,
+        "Movies Backups": 1,
+        "Religious Backups": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Sports": 13,
+        "Sports": 9,
         "Lifestyle": 7,
-        "Cartoons": 3,
-        "South America": 44,
+        "Cartoons": 4,
         "International": 44,
+        "South America": 42,
         "Entertainment": 20,
-        "Movies": 19,
-        "Religious": 16,
+        "Movies": 20,
+        "Religious": 17,
         "News": 13,
         "Culture": 6,
         "Documentary": 4,
         "Education": 4,
         "Kids": 4,
-        "Music": 3
+        "Music": 3,
+        "A&E Networks": 1,
+        "Classic TV": 1,
+        "Legislative": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -1936,7 +2050,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 44,
         "programme_coverage": 0.2316,
-        "guide_programmes": 2263,
+        "guide_programmes": 2245,
         "problem": ""
       },
       "issues": [],
@@ -1959,11 +2073,13 @@
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {},
       "groups": {
-        "Religious": 2
+        "International": 1,
+        "Religious": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Religious": 2
+        "International": 1,
+        "Religious": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -2003,7 +2119,7 @@
         ]
       },
       "groups": {
-        "Movies": 17,
+        "Movies": 10,
         "Documentary": 9,
         "Music": 9,
         "Sports": 5,
@@ -2014,13 +2130,21 @@
         "News": 3,
         "Entertainment": 2,
         "Religious": 2,
-        "Documentary Backups": 1
+        "Cartoons": 1,
+        "Documentary Backups": 1,
+        "A&E Networks": 1,
+        "Business": 1,
+        "Classic TV": 1,
+        "Culture": 1,
+        "Family": 1,
+        "Series": 1
       },
       "non_canonical_groups": {},
       "categories": {
         "Sports": 5,
         "Lifestyle": 4,
-        "Movies": 17,
+        "Cartoons": 1,
+        "Movies": 10,
         "Documentary": 10,
         "Music": 9,
         "International": 5,
@@ -2028,7 +2152,13 @@
         "Kids": 3,
         "News": 3,
         "Entertainment": 2,
-        "Religious": 2
+        "Religious": 2,
+        "A&E Networks": 1,
+        "Business": 1,
+        "Classic TV": 1,
+        "Culture": 1,
+        "Family": 1,
+        "Series": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -2039,7 +2169,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 30,
         "programme_coverage": 0.4762,
-        "guide_programmes": 1532,
+        "guide_programmes": 1524,
         "problem": ""
       },
       "issues": [],
@@ -2062,11 +2192,13 @@
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {},
       "groups": {
-        "Culture": 2
+        "Culture": 1,
+        "News": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Culture": 2
+        "Culture": 1,
+        "News": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -2102,11 +2234,13 @@
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {},
       "groups": {
-        "Entertainment": 3
+        "Entertainment": 2,
+        "International": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Entertainment": 3
+        "Entertainment": 2,
+        "International": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -2148,22 +2282,29 @@
           "Hang Meas HDTV (Backup 4)"
         ],
         "CTV9.kh@SD": [
-          "CTV 9 (1080p)"
+          "CTV 9 (Backup 1)"
         ]
       },
       "groups": {
-        "Asia": 9,
-        "Asia Backups": 5,
+        "Asia": 6,
         "International": 5,
+        "Asia Backups": 4,
         "Education": 4,
-        "News": 2
+        "News": 2,
+        "Lifestyle": 1,
+        "International Backups": 1,
+        "Entertainment": 1,
+        "Religious": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Asia": 14,
-        "International": 5,
+        "Lifestyle": 1,
+        "Asia": 10,
+        "International": 6,
         "Education": 4,
-        "News": 2
+        "News": 2,
+        "Entertainment": 1,
+        "Religious": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -2174,7 +2315,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 1,
         "programme_coverage": 0.05,
-        "guide_programmes": 22,
+        "guide_programmes": 21,
         "problem": ""
       },
       "issues": [],
@@ -2197,15 +2338,25 @@
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {},
       "groups": {
-        "News": 9,
+        "News": 4,
         "Africa": 2,
-        "International": 2
+        "International": 2,
+        "Sports": 1,
+        "Culture": 1,
+        "Entertainment": 1,
+        "Movies": 1,
+        "Music": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "News": 9,
+        "Sports": 1,
+        "News": 4,
         "Africa": 2,
-        "International": 2
+        "International": 2,
+        "Culture": 1,
+        "Entertainment": 1,
+        "Movies": 1,
+        "Music": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -2274,6 +2425,12 @@
         "TSC.ca@SD": [
           "TSC (Backup 1)"
         ],
+        "647f8d22a2fc3fadb4721685-5fc70600dd53a6002d8f93ca": [
+          "NBC News NOW (Backup 1)"
+        ],
+        "647f8d22a2fc3fadb4721685-674f6a6cf44561420465f9f3": [
+          "Animation+ (Backup 1)"
+        ],
         "647f8d22a2fc3fadb4721685-6a56bff72ad9d298044c58f8": [
           "Deal Or No Deal (Backup 1)"
         ],
@@ -2299,18 +2456,12 @@
         ],
         "647f8d22a2fc3fadb4721685-652a8b001b5c74bc83cf727c": [
           "Dog Whisperer (Backup 1)"
-        ],
-        "647f8d22a2fc3fadb4721685-653d9d28d3e2e30d889226be": [
-          "Dungeons & Dragons Adventures (Backup 1)"
-        ],
-        "647f8d22a2fc3fadb4721685-651600fb2ff655e77635c62a": [
-          "Fear Factor (Backup 1)"
         ]
       },
       "groups": {
-        "Canada": 297,
+        "Canada": 293,
         "Music": 52,
-        "Music Backups": 39,
+        "Music Backups": 33,
         "Canada Backups": 32,
         "Sports": 28,
         "Lifestyle": 24,
@@ -2322,7 +2473,7 @@
         "Lifestyle Backups": 10,
         "Culture": 9,
         "A&E Networks": 8,
-        "International": 7,
+        "International": 8,
         "Game Shows": 6,
         "Movies Backups": 6,
         "News Backups": 6,
@@ -2333,42 +2484,42 @@
       "categories": {
         "Sports": 33,
         "Lifestyle": 34,
-        "NBC": 3,
-        "Cartoons": 5,
+        "NBC": 4,
+        "Cartoons": 6,
         "PBS": 2,
         "Game Shows": 8,
-        "Canada": 329,
-        "Music": 91,
-        "Documentary": 21,
+        "Canada": 325,
+        "Music": 85,
+        "Documentary": 22,
         "Movies": 25,
         "News": 22,
         "Entertainment": 16,
         "Religious": 14,
-        "Culture": 9,
+        "Culture": 10,
         "A&E Networks": 8,
-        "International": 11,
+        "International": 12,
         "Kids": 4,
         "Business": 2,
         "Education": 2,
         "Series": 5,
-        "Weather": 2
+        "Animals & Nature": 2,
+        "Legislative": 2,
+        "Weather": 3
       },
       "out_of_order": 0,
       "dead_links": [],
       "epg": {
-        "declared_ids": 538,
+        "declared_ids": 539,
         "playlist_ids": 539,
-        "matched_ids": 537,
-        "coverage": 0.9963,
-        "ids_with_programmes": 72,
-        "programme_coverage": 0.1336,
-        "guide_programmes": 3664,
+        "matched_ids": 539,
+        "coverage": 1.0,
+        "ids_with_programmes": 71,
+        "programme_coverage": 0.1317,
+        "guide_programmes": 3610,
         "problem": ""
       },
       "issues": [],
-      "warnings": [
-        "the advertised guide declares 538 of 539 playlist ids; the next EPG build adds the rest"
-      ]
+      "warnings": []
     },
     {
       "file": "playlists/countries/Cape_Verde.m3u",
@@ -2427,11 +2578,13 @@
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {},
       "groups": {
-        "Bonaire": 3
+        "Bonaire": 2,
+        "Music": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Bonaire": 3
+        "Bonaire": 2,
+        "Music": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -2526,9 +2679,6 @@
         "SoloTV.cl@HD": [
           "Solo TV (Backup 1)"
         ],
-        "Tevex.cl@SD": [
-          "Tevex (Backup 1)"
-        ],
         "ThemaTelevision.cl@SD": [
           "Thema Television (Backup 1)"
         ],
@@ -2551,22 +2701,25 @@
           "Solo Bailalo (Backup 1)"
         ],
         "T13EnVivo.cl@SD": [
-          "T13 En Vivo (1080p)"
+          "T13 En Vivo (Backup 1)"
         ],
         "ADATV.cl@SD": [
-          "ADA TV (720p)"
+          "ADA TV (Backup 1)"
         ],
         "13C.cl@SD": [
-          "13C (1080p)"
+          "13C (Backup 1)"
+        ],
+        "Tevex.cl@SD": [
+          "Tevex (Backup 1)"
         ]
       },
       "groups": {
-        "International": 59,
+        "International": 55,
         "Music": 41,
         "South America": 29,
-        "International Backups": 12,
         "Entertainment": 9,
         "News": 9,
+        "International Backups": 8,
         "Religious": 8,
         "Culture": 6,
         "Sports": 4,
@@ -2575,23 +2728,32 @@
         "Education": 3,
         "Cartoons": 2,
         "Kids": 2,
-        "Movies": 2
+        "Movies": 2,
+        "News Backups": 1,
+        "Religious Backups": 1,
+        "Culture Backups": 1,
+        "Business": 1,
+        "Business Backups": 1
       },
       "non_canonical_groups": {},
       "categories": {
         "Sports": 4,
         "Lifestyle": 4,
         "Cartoons": 2,
-        "International": 71,
+        "International": 63,
         "Music": 45,
         "South America": 29,
         "Entertainment": 9,
-        "News": 9,
-        "Religious": 8,
-        "Culture": 6,
+        "News": 10,
+        "Religious": 9,
+        "Culture": 7,
         "Education": 3,
         "Kids": 2,
-        "Movies": 2
+        "Movies": 2,
+        "Business": 2,
+        "Classic TV": 1,
+        "Comedy": 1,
+        "Series": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -2602,7 +2764,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 17,
         "programme_coverage": 0.0971,
-        "guide_programmes": 693,
+        "guide_programmes": 694,
         "problem": ""
       },
       "issues": [],
@@ -2624,6 +2786,9 @@
       "missing_tvg_id": 0,
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {
+        "CCTV5Plus.cn@SD": [
+          "CCTV-5+ (Backup 1)"
+        ],
         "CCTV1.cn@SD": [
           "CCTV-1 (Backup 1)",
           "CCTV-1 (Backup 2)"
@@ -2634,9 +2799,6 @@
         "XinjiangTV3.cn@SD": [
           "Xinjiang TV 3 (Backup 1)",
           "Xinjiang TV 3 (Backup 2)"
-        ],
-        "CCTV5Plus.cn@SD": [
-          "CCTV-5+ (Backup 1)"
         ],
         "CGTNArabic.cn@SD": [
           "CGTN Arabic (Backup 1)",
@@ -2659,7 +2821,7 @@
           "CGTN Spanish (Backup 2)"
         ],
         "CCTV8.cn@SD": [
-          "CCTV-8 (720p)"
+          "CCTV-8 (Backup 1)"
         ],
         "CGTNDocumentary.cn@SD": [
           "CGTN Documentary China EN",
@@ -2667,18 +2829,18 @@
           "CGTN Documentary (Backup 2)"
         ],
         "CCTV2.cn@SD": [
-          "CCTV-2 (720p)"
+          "CCTV-2 (Backup 1)"
         ],
         "CCTV15.cn@SD": [
-          "CCTV-15 (720p)"
+          "CCTV-15 (Backup 1)"
         ]
       },
       "groups": {
-        "International": 27,
+        "International": 25,
         "News": 18,
-        "News Backups": 14,
         "Asia": 14,
         "Lifestyle": 10,
+        "News Backups": 10,
         "International Backups": 5,
         "Culture": 5,
         "Documentary": 5,
@@ -2689,23 +2851,29 @@
         "Education": 3,
         "Music": 3,
         "Documentary Backups": 2,
-        "Entertainment": 2
+        "Entertainment": 2,
+        "Sports Backups": 1,
+        "Culture Backups": 1,
+        "Business Backups": 1,
+        "Music Backups": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Sports": 4,
+        "Sports": 5,
         "Lifestyle": 10,
-        "International": 32,
-        "News": 32,
+        "International": 30,
+        "News": 28,
         "Asia": 14,
-        "Culture": 5,
+        "Culture": 6,
         "Documentary": 7,
         "Kids": 5,
         "Movies": 5,
-        "Business": 3,
+        "Business": 4,
         "Education": 3,
-        "Music": 3,
-        "Entertainment": 2
+        "Music": 4,
+        "Entertainment": 2,
+        "Classic TV": 1,
+        "Religious": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -2716,7 +2884,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 23,
         "programme_coverage": 0.2233,
-        "guide_programmes": 2034,
+        "guide_programmes": 2048,
         "problem": ""
       },
       "issues": [],
@@ -2738,6 +2906,9 @@
       "missing_tvg_id": 0,
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {
+        "WinSports.co@SD": [
+          "Win Sports (Backup 1)"
+        ],
         "ElMundodelCampo.co@SD": [
           "El Mundo del Campo (Backup 1)"
         ],
@@ -2778,9 +2949,6 @@
         "CanalCapital.co@SD": [
           "Canal Capital (Backup 1)"
         ],
-        "CanalCongreso.co@SD": [
-          "Canal Congreso (Backup 1)"
-        ],
         "NSTV.co@SD": [
           "NSTV (Backup 1)"
         ],
@@ -2793,20 +2961,20 @@
         "Teleislas.co@SD": [
           "Teleislas (Backup 1)"
         ],
-        "WinSports.co@SD": [
-          "Win Sports (Backup 1)"
-        ],
         "MasMusicaFM.co@SD": [
           "MasMusica FM (Backup 1)"
+        ],
+        "RumbaTV.co@SD": [
+          "Rumba TV (Backup 1)"
         ]
       },
       "groups": {
-        "South America": 37,
+        "South America": 32,
         "International": 26,
         "Music": 17,
-        "International Backups": 11,
         "Religious": 11,
         "Entertainment": 10,
+        "International Backups": 8,
         "News": 5,
         "Lifestyle": 4,
         "Sports": 3,
@@ -2818,22 +2986,29 @@
         "South America Backups": 2,
         "Music Backups": 2,
         "Religious Backups": 2,
-        "Int. Am\u00e9rica": 2
+        "Int. Am\u00e9rica": 2,
+        "Sports Backups": 1,
+        "Cartoons": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Sports": 3,
+        "Sports": 4,
         "Lifestyle": 6,
         "NBC": 2,
-        "South America": 39,
-        "International": 37,
+        "Cartoons": 1,
+        "South America": 34,
+        "International": 34,
         "Music": 19,
         "Religious": 13,
         "Entertainment": 13,
-        "News": 5,
+        "News": 6,
         "Culture": 3,
         "Movies": 3,
-        "Int. Am\u00e9rica": 2
+        "Int. Am\u00e9rica": 2,
+        "Classic TV": 1,
+        "Education": 1,
+        "Family": 1,
+        "Legislative": 2
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -2844,7 +3019,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 24,
         "programme_coverage": 0.2069,
-        "guide_programmes": 1605,
+        "guide_programmes": 1604,
         "problem": ""
       },
       "issues": [],
@@ -2866,11 +3041,11 @@
       "missing_tvg_id": 0,
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {
-        "VMLatino.cr@SD": [
-          "VM Latino (1080p)"
-        ],
         "SarapiquiTV.cr@SD": [
           "Sarapiqui TV (Backup 1)"
+        ],
+        "VMLatino.cr@SD": [
+          "VM Latino Costa Rica"
         ],
         "UrbanoTV.cr@SD": [
           "Urbano TV (Backup 1)"
@@ -2892,24 +3067,31 @@
         ]
       },
       "groups": {
-        "North America": 22,
-        "Music": 9,
+        "North America": 18,
+        "Music": 10,
         "International": 8,
         "Religious": 7,
         "Entertainment": 5,
-        "Music Backups": 3,
         "Lifestyle": 2,
+        "Music Backups": 2,
         "International Backups": 2,
-        "Entertainment Backups": 2
+        "Entertainment Backups": 2,
+        "Sports": 1,
+        "North America Backups": 1,
+        "Kids": 1,
+        "News": 1
       },
       "non_canonical_groups": {},
       "categories": {
+        "Sports": 1,
         "Lifestyle": 2,
-        "North America": 22,
+        "North America": 19,
         "Music": 12,
         "International": 10,
         "Religious": 7,
-        "Entertainment": 7
+        "Entertainment": 7,
+        "Kids": 1,
+        "News": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -2920,7 +3102,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 5,
         "programme_coverage": 0.0962,
-        "guide_programmes": 288,
+        "guide_programmes": 286,
         "problem": ""
       },
       "issues": [],
@@ -2943,15 +3125,23 @@
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {},
       "groups": {
-        "International": 13,
+        "International": 9,
         "Music": 3,
-        "News": 2
+        "News": 2,
+        "Lifestyle": 1,
+        "Culture": 1,
+        "Entertainment": 1,
+        "Europe": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "International": 13,
+        "Lifestyle": 1,
+        "International": 9,
         "Music": 3,
-        "News": 2
+        "News": 2,
+        "Culture": 1,
+        "Entertainment": 1,
+        "Europe": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -2962,7 +3152,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 11,
         "programme_coverage": 0.6111,
-        "guide_programmes": 846,
+        "guide_programmes": 843,
         "problem": ""
       },
       "issues": [],
@@ -2985,11 +3175,15 @@
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {},
       "groups": {
-        "News": 4
+        "News": 2,
+        "International": 1,
+        "North America": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "News": 4
+        "News": 2,
+        "International": 1,
+        "North America": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -3025,11 +3219,15 @@
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {},
       "groups": {
-        "Music": 4
+        "Music": 2,
+        "Entertainment": 1,
+        "International": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Music": 4
+        "Music": 2,
+        "Entertainment": 1,
+        "International": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -3072,14 +3270,18 @@
         ]
       },
       "groups": {
-        "International": 8,
+        "International": 6,
         "Religious": 2,
-        "International Backups": 1
+        "International Backups": 1,
+        "Entertainment": 1,
+        "Kids": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "International": 9,
-        "Religious": 2
+        "International": 7,
+        "Religious": 2,
+        "Entertainment": 1,
+        "Kids": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -3161,7 +3363,7 @@
         ]
       },
       "groups": {
-        "International": 40,
+        "International": 38,
         "Movies": 12,
         "Documentary": 10,
         "Sports": 8,
@@ -3174,7 +3376,9 @@
         "News Backups": 4,
         "NBC Sports Channels": 2,
         "Cartoons": 2,
-        "Music Backups": 2
+        "Music Backups": 2,
+        "A&E Networks": 1,
+        "Canada": 1
       },
       "non_canonical_groups": {},
       "categories": {
@@ -3182,24 +3386,26 @@
         "Lifestyle": 7,
         "NBC Sports Channels": 2,
         "Cartoons": 2,
-        "International": 48,
+        "International": 46,
         "Movies": 12,
         "Documentary": 10,
         "Europe": 7,
         "Music": 9,
         "Kids": 5,
-        "News": 8
+        "News": 8,
+        "A&E Networks": 1,
+        "Canada": 1
       },
       "out_of_order": 0,
       "dead_links": [],
       "epg": {
         "declared_ids": 101,
         "playlist_ids": 101,
-        "matched_ids": 100,
-        "coverage": 0.9901,
+        "matched_ids": 101,
+        "coverage": 1.0,
         "ids_with_programmes": 55,
         "programme_coverage": 0.5446,
-        "guide_programmes": 3731,
+        "guide_programmes": 3605,
         "problem": ""
       },
       "issues": [],
@@ -3222,11 +3428,17 @@
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {},
       "groups": {
-        "Movies": 4
+        "Africa": 1,
+        "Entertainment": 1,
+        "Movies": 1,
+        "News": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Movies": 4
+        "Africa": 1,
+        "Entertainment": 1,
+        "Movies": 1,
+        "News": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -3262,22 +3474,24 @@
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {},
       "groups": {
-        "International": 8
+        "International": 7,
+        "Legislative": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "International": 8
+        "International": 7,
+        "Legislative": 1
       },
       "out_of_order": 0,
       "dead_links": [],
       "epg": {
-        "declared_ids": 12,
+        "declared_ids": 8,
         "playlist_ids": 8,
         "matched_ids": 8,
         "coverage": 1.0,
         "ids_with_programmes": 5,
         "programme_coverage": 0.625,
-        "guide_programmes": 463,
+        "guide_programmes": 330,
         "problem": ""
       },
       "issues": [],
@@ -3302,57 +3516,68 @@
         "ColimdoTV.do@SD": [
           "ColimdoT TV (720p)"
         ],
-        "LunaTVCanal53.do@SD": [
-          "Luna TV Canal 53 (Backup 1)"
-        ],
         "Teleunion.do@SD": [
           "Teleunion (Backup 1)"
+        ],
+        "LunaTVCanal53.do@SD": [
+          "Luna TV Canal 53 (Backup 1)"
         ],
         "ValleNuevoTV.do@SD": [
           "Valle Nuevo TV (Backup 1)"
         ],
         "JARABACOATV.do@HD": [
-          "JARABACOA TV (1080p) [Not 24/7]"
+          "JARABACOA TV (Backup 1)"
         ],
         "MakaoTV.do@SD": [
-          "Makao TV (1080i)"
+          "Makao TV (Backup 1)"
         ]
       },
       "groups": {
-        "North America": 88,
+        "North America": 83,
         "International": 69,
         "Entertainment": 20,
         "News": 11,
         "Religious": 10,
         "Music": 9,
-        "International Backups": 5,
         "Lifestyle": 3,
         "Sports": 2,
         "Cartoons": 2,
+        "International Backups": 2,
         "Kids": 2,
-        "Movies": 2
+        "Movies": 2,
+        "Other": 2,
+        "North America Backups": 1,
+        "Entertainment Backups": 1,
+        "Music Backups": 1,
+        "Canada": 1,
+        "Culture": 1,
+        "Family": 1
       },
       "non_canonical_groups": {},
       "categories": {
         "Sports": 2,
         "Lifestyle": 3,
         "Cartoons": 2,
-        "North America": 88,
-        "International": 74,
-        "Entertainment": 20,
+        "North America": 84,
+        "International": 71,
+        "Entertainment": 21,
         "News": 11,
         "Religious": 10,
-        "Music": 9,
+        "Music": 10,
         "Kids": 2,
-        "Movies": 2
+        "Movies": 2,
+        "Canada": 1,
+        "Culture": 1,
+        "Family": 1,
+        "Other": 2
       },
       "out_of_order": 0,
       "dead_links": [],
       "epg": {
-        "declared_ids": 218,
+        "declared_ids": 217,
         "playlist_ids": 217,
-        "matched_ids": 215,
-        "coverage": 0.9908,
+        "matched_ids": 217,
+        "coverage": 1.0,
         "ids_with_programmes": 2,
         "programme_coverage": 0.0092,
         "guide_programmes": 235,
@@ -3377,48 +3602,53 @@
       "missing_tvg_id": 0,
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {
-        "Ecuavisa.ec@Quito": [
-          "Ecuavisa (Backup 1)"
-        ],
         "MarcaTV.ec@SD": [
           "Marca TV (Backup 1)"
+        ],
+        "Ecuavisa.ec@Quito": [
+          "Ecuavisa (Backup 1)"
         ],
         "OromarTVPlus.ec@SD": [
           "Oromar TV+ (Backup 1)"
         ]
       },
       "groups": {
-        "South America": 22,
         "Music": 19,
-        "International": 12,
-        "International Backups": 3,
+        "South America": 19,
+        "International": 13,
         "Education": 3,
         "Entertainment": 3,
         "Religious": 3,
+        "International Backups": 2,
         "Culture": 2,
-        "News": 2
+        "News": 2,
+        "Sports": 1,
+        "South America Backups": 1,
+        "Legislative": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "South America": 22,
+        "Sports": 1,
         "Music": 19,
+        "South America": 20,
         "International": 15,
         "Education": 3,
         "Entertainment": 3,
         "Religious": 3,
         "Culture": 2,
-        "News": 2
+        "News": 2,
+        "Legislative": 1
       },
       "out_of_order": 0,
       "dead_links": [],
       "epg": {
         "declared_ids": 66,
         "playlist_ids": 66,
-        "matched_ids": 65,
-        "coverage": 0.9848,
+        "matched_ids": 66,
+        "coverage": 1.0,
         "ids_with_programmes": 7,
         "programme_coverage": 0.1061,
-        "guide_programmes": 162,
+        "guide_programmes": 157,
         "problem": ""
       },
       "issues": [],
@@ -3445,20 +3675,26 @@
         ]
       },
       "groups": {
-        "Entertainment": 9,
+        "Entertainment": 6,
         "International": 5,
         "Religious": 5,
         "News": 4,
         "Music": 3,
-        "International Backups": 1
+        "Lifestyle": 1,
+        "International Backups": 1,
+        "Africa": 1,
+        "Kids": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Entertainment": 9,
+        "Lifestyle": 1,
+        "Entertainment": 6,
         "International": 6,
         "Religious": 5,
         "News": 4,
-        "Music": 3
+        "Music": 3,
+        "Africa": 1,
+        "Kids": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -3492,17 +3728,19 @@
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {},
       "groups": {
-        "North America": 9,
+        "North America": 8,
         "Religious": 7,
         "Cartoons": 3,
-        "International": 3
+        "International": 3,
+        "Legislative": 1
       },
       "non_canonical_groups": {},
       "categories": {
         "Cartoons": 3,
-        "North America": 9,
+        "North America": 8,
         "Religious": 7,
-        "International": 3
+        "International": 3,
+        "Legislative": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -3513,7 +3751,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 4,
         "programme_coverage": 0.1818,
-        "guide_programmes": 163,
+        "guide_programmes": 164,
         "problem": ""
       },
       "issues": [],
@@ -3536,11 +3774,13 @@
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {},
       "groups": {
-        "Entertainment": 2
+        "Entertainment": 1,
+        "International": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Entertainment": 2
+        "Entertainment": 1,
+        "International": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -3615,31 +3855,41 @@
       "missing_tvg_id": 0,
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {
-        "ETV2.ee@SD": [
-          "ETV 2 (Backup 1)"
-        ],
         "ETVPlus.ee@SD": [
           "ETV+ (Backup 1)",
           "ETV+ (Backup 2)",
           "ETV+ (Backup 3)"
         ],
         "LifeTV.ee@SD": [
-          "Life TV (Estonia) (432p) [Not 24/7]"
+          "Life TV (Estonia) (Backup 1)"
+        ],
+        "ETV2.ee@SD": [
+          "ETV 2 (Backup 1)"
         ]
       },
       "groups": {
-        "Music": 14,
+        "Music": 10,
         "International": 6,
-        "Entertainment Backups": 5,
+        "Entertainment Backups": 3,
         "Entertainment": 2,
-        "Religious": 2
+        "Religious": 2,
+        "Religious Backups": 1,
+        "Culture": 1,
+        "Culture Backups": 1,
+        "Europe": 1,
+        "Movies": 1,
+        "Series": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Music": 14,
+        "Music": 10,
         "International": 6,
-        "Entertainment": 7,
-        "Religious": 2
+        "Entertainment": 5,
+        "Religious": 3,
+        "Culture": 2,
+        "Europe": 1,
+        "Movies": 1,
+        "Series": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -3752,9 +4002,6 @@
       "missing_tvg_id": 0,
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {
-        "YleTeemaFem.fi@SD": [
-          "YLE TV Teema & Fem (1080p) [Not 24/7]"
-        ],
         "Jim.fi@SD": [
           "Jim (Backup 1)"
         ],
@@ -3789,21 +4036,30 @@
         ],
         "TaivasTV7.fi@SD": [
           "Taivas TV7 (Backup 1)"
+        ],
+        "YleTeemaFem.fi@SD": [
+          "YLE TV Teema & Fem (1080p) [Not 24/7]"
         ]
       },
       "groups": {
-        "International": 16,
+        "International": 13,
         "International Backups": 8,
         "Music": 4,
         "Music Backups": 3,
         "Religious": 3,
-        "Religious Backups": 2
+        "Religious Backups": 2,
+        "Lifestyle": 1,
+        "Europe": 1,
+        "News": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "International": 24,
+        "Lifestyle": 1,
+        "International": 21,
         "Music": 7,
-        "Religious": 5
+        "Religious": 5,
+        "Europe": 1,
+        "News": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -3914,10 +4170,10 @@
         ]
       },
       "groups": {
-        "International": 262,
+        "International": 260,
         "News": 52,
-        "News Backups": 48,
         "Music": 48,
+        "News Backups": 45,
         "Sports": 40,
         "Movies": 37,
         "International Backups": 31,
@@ -3940,20 +4196,22 @@
         "Sports": 44,
         "Lifestyle": 21,
         "Cartoons": 9,
-        "International": 293,
-        "News": 100,
+        "International": 291,
+        "News": 97,
         "Music": 50,
         "Movies": 40,
         "Entertainment": 22,
-        "Documentary": 13,
+        "Documentary": 14,
         "Europe": 12,
         "Kids": 10,
-        "Religious": 6,
-        "Business": 3,
+        "Religious": 7,
+        "Business": 4,
         "A&E Networks": 2,
         "Culture": 2,
         "Education": 2,
-        "Series": 2
+        "Series": 2,
+        "Classic TV": 1,
+        "Legislative": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -3964,7 +4222,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 130,
         "programme_coverage": 0.2434,
-        "guide_programmes": 8113,
+        "guide_programmes": 8035,
         "problem": ""
       },
       "issues": [],
@@ -4074,16 +4332,20 @@
         ]
       },
       "groups": {
-        "International": 8,
+        "International": 6,
         "Sports": 2,
         "News": 2,
-        "News Backups": 2
+        "News Backups": 2,
+        "Business": 1,
+        "Religious": 1
       },
       "non_canonical_groups": {},
       "categories": {
         "Sports": 2,
-        "International": 8,
-        "News": 4
+        "International": 6,
+        "News": 4,
+        "Business": 1,
+        "Religious": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -4094,7 +4356,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 1,
         "programme_coverage": 0.0833,
-        "guide_programmes": 35,
+        "guide_programmes": 33,
         "problem": ""
       },
       "issues": [],
@@ -4183,7 +4445,7 @@
         ]
       },
       "groups": {
-        "International": 230,
+        "International": 225,
         "Movies": 57,
         "Documentary": 37,
         "Entertainment": 28,
@@ -4194,8 +4456,8 @@
         "Kids": 16,
         "Series": 15,
         "Cartoons": 14,
-        "International Backups": 12,
         "Sports": 11,
+        "International Backups": 11,
         "Comedy": 11,
         "Religious": 6,
         "Documentary Backups": 4,
@@ -4209,18 +4471,23 @@
         "Sports": 14,
         "Lifestyle": 28,
         "Cartoons": 16,
-        "International": 242,
+        "International": 236,
         "Movies": 59,
         "Documentary": 41,
         "Entertainment": 30,
         "Music": 28,
-        "Europe": 25,
+        "Europe": 26,
         "News": 19,
         "Kids": 20,
         "Series": 17,
         "Comedy": 15,
         "Religious": 6,
-        "Classic TV": 2
+        "Classic TV": 2,
+        "A&E Networks": 1,
+        "Business": 1,
+        "Culture": 1,
+        "Education": 1,
+        "Legislative": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -4231,7 +4498,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 78,
         "programme_coverage": 0.148,
-        "guide_programmes": 5671,
+        "guide_programmes": 5658,
         "problem": ""
       },
       "issues": [],
@@ -4254,13 +4521,19 @@
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {},
       "groups": {
-        "Religious": 5,
-        "International": 2
+        "International": 2,
+        "Religious": 2,
+        "Africa": 1,
+        "Entertainment": 1,
+        "News": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Religious": 5,
-        "International": 2
+        "International": 2,
+        "Religious": 2,
+        "Africa": 1,
+        "Entertainment": 1,
+        "News": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -4293,17 +4566,14 @@
       "missing_tvg_id": 0,
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {
-        "4E.gr@SD": [
-          "4E (Backup 1)"
+        "HighTV.gr@SD": [
+          "High TV (Backup 1)"
         ],
         "BestTV.gr@SD": [
           "Best TV (Backup 1)"
         ],
         "ERTCosmos.gr@SD": [
           "ERT Cosmos (Backup 1)"
-        ],
-        "HighTV.gr@SD": [
-          "High TV (Backup 1)"
         ],
         "OneChannel.gr@HD": [
           "One Channel (Backup 1)"
@@ -4315,33 +4585,44 @@
           "TV Creta (Backup 1)"
         ],
         "Action24.gr@SD": [
-          "Action 24 (1080p) [Not 24/7]"
+          "Action 24 (Backup 1)"
         ],
         "StarChannelInternational.gr@HD": [
-          "Star Channel International (720p)"
+          "Star Channel International (Backup 1)"
+        ],
+        "4E.gr@SD": [
+          "4E (Backup 1)"
         ]
       },
       "groups": {
-        "International": 33,
+        "International": 31,
         "Europe": 21,
         "News": 12,
-        "International Backups": 9,
         "Music": 7,
+        "International Backups": 5,
         "Sports": 3,
         "Movies": 3,
         "Lifestyle": 2,
-        "Entertainment": 2
+        "Entertainment": 2,
+        "Lifestyle Backups": 1,
+        "Movies Backups": 1,
+        "Entertainment Backups": 1,
+        "Legislative": 1,
+        "Religious": 1,
+        "Religious Backups": 1
       },
       "non_canonical_groups": {},
       "categories": {
         "Sports": 3,
-        "Lifestyle": 2,
-        "International": 42,
+        "Lifestyle": 3,
+        "International": 36,
         "Europe": 21,
         "News": 12,
         "Music": 7,
-        "Movies": 3,
-        "Entertainment": 2
+        "Movies": 4,
+        "Entertainment": 3,
+        "Legislative": 1,
+        "Religious": 2
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -4352,7 +4633,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 9,
         "programme_coverage": 0.1084,
-        "guide_programmes": 314,
+        "guide_programmes": 312,
         "problem": ""
       },
       "issues": [],
@@ -4375,11 +4656,13 @@
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {},
       "groups": {
-        "Music": 5
+        "Music": 4,
+        "North America": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Music": 5
+        "Music": 4,
+        "North America": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -4415,11 +4698,13 @@
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {},
       "groups": {
-        "Music": 2
+        "Music": 1,
+        "News": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Music": 2
+        "Music": 1,
+        "News": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -4457,43 +4742,54 @@
         "AmigosTVChiquimula.gt@SD": [
           "Amigos TV Chiquimula (Backup 1)"
         ],
-        "Guatevision.gt@SD": [
-          "Guatevision (Backup 1)"
-        ],
         "RhemaTV.gt@SD": [
           "Rhema TV (Backup 1)"
+        ],
+        "Guatevision.gt@SD": [
+          "Guatevision (Backup 1)"
         ]
       },
       "groups": {
-        "North America": 17,
+        "North America": 11,
         "Religious": 9,
-        "Religious Backups": 3,
+        "Religious Backups": 2,
         "International": 2,
-        "Music": 2
+        "Music": 2,
+        "Canada": 1,
+        "Classic TV": 1,
+        "Education": 1,
+        "Entertainment": 1,
+        "Legislative": 1,
+        "News": 1,
+        "News Backups": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "North America": 17,
-        "Religious": 12,
+        "North America": 11,
+        "Religious": 11,
         "International": 2,
-        "Music": 2
+        "Music": 2,
+        "Canada": 1,
+        "Classic TV": 1,
+        "Education": 1,
+        "Entertainment": 1,
+        "Legislative": 1,
+        "News": 2
       },
       "out_of_order": 0,
       "dead_links": [],
       "epg": {
-        "declared_ids": 27,
+        "declared_ids": 30,
         "playlist_ids": 30,
-        "matched_ids": 27,
-        "coverage": 0.9,
+        "matched_ids": 30,
+        "coverage": 1.0,
         "ids_with_programmes": 2,
         "programme_coverage": 0.0667,
         "guide_programmes": 74,
         "problem": ""
       },
       "issues": [],
-      "warnings": [
-        "the advertised guide declares 27 of 30 playlist ids; the next EPG build adds the rest"
-      ]
+      "warnings": []
     },
     {
       "file": "playlists/countries/Guinea.m3u",
@@ -4512,11 +4808,17 @@
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {},
       "groups": {
-        "International": 5
+        "International": 2,
+        "Africa": 1,
+        "Movies": 1,
+        "News": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "International": 5
+        "International": 2,
+        "Africa": 1,
+        "Movies": 1,
+        "News": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -4552,11 +4854,17 @@
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {},
       "groups": {
-        "International": 9
+        "International": 6,
+        "Lifestyle": 1,
+        "Education": 1,
+        "South America": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "International": 9
+        "Lifestyle": 1,
+        "International": 6,
+        "Education": 1,
+        "South America": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -4592,16 +4900,20 @@
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {},
       "groups": {
-        "Music": 6
+        "Music": 4,
+        "News": 1,
+        "Religious": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Music": 6
+        "Music": 4,
+        "News": 1,
+        "Religious": 1
       },
       "out_of_order": 0,
       "dead_links": [],
       "epg": {
-        "declared_ids": 7,
+        "declared_ids": 6,
         "playlist_ids": 6,
         "matched_ids": 6,
         "coverage": 1.0,
@@ -4631,32 +4943,37 @@
       "missing_tvg_id": 0,
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {
-        "JBNTV.hn@SD": [
-          "JBN TV (Backup 1)"
-        ],
         "Teleceiba.hn@SD": [
           "Teleceiba (Backup 1)"
+        ],
+        "JBNTV.hn@SD": [
+          "JBN TV (Backup 1)"
         ]
       },
       "groups": {
-        "International": 15,
+        "International": 13,
         "Religious": 11,
         "North America": 10,
         "News": 7,
         "Entertainment": 6,
         "Music": 6,
-        "Religious Backups": 2,
-        "Education": 2
+        "Education": 2,
+        "Sports": 1,
+        "International Backups": 1,
+        "Religious Backups": 1,
+        "Kids": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "International": 15,
-        "Religious": 13,
+        "Sports": 1,
+        "International": 14,
+        "Religious": 12,
         "North America": 10,
         "News": 7,
         "Entertainment": 6,
         "Music": 6,
-        "Education": 2
+        "Education": 2,
+        "Kids": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -4667,7 +4984,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 6,
         "programme_coverage": 0.1053,
-        "guide_programmes": 321,
+        "guide_programmes": 324,
         "problem": ""
       },
       "issues": [],
@@ -4694,12 +5011,17 @@
         ]
       },
       "groups": {
-        "Entertainment": 5,
-        "Entertainment Backups": 2
+        "Entertainment": 2,
+        "International": 2,
+        "Sports": 1,
+        "Entertainment Backups": 1,
+        "International Backups": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Entertainment": 7
+        "Sports": 1,
+        "Entertainment": 3,
+        "International": 3
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -4710,7 +5032,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 5,
         "programme_coverage": 0.8333,
-        "guide_programmes": 341,
+        "guide_programmes": 354,
         "problem": ""
       },
       "issues": [],
@@ -4732,14 +5054,14 @@
       "missing_tvg_id": 0,
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {
+        "M4Sport.hu@SD": [
+          "M4 Sport (Backup 1)"
+        ],
         "Galaxy4.hu": [
           "Galaxy4 \u24bc (Backup 1)"
         ],
         "KaposTV.hu@SD": [
           "Kapos TV (Backup 1)"
-        ],
-        "M4Sport.hu@SD": [
-          "M4 Sport (Backup 1)"
         ],
         "MoziPlus.hu": [
           "Mozi+ \u24bc (Backup 1)"
@@ -4754,41 +5076,52 @@
           "Viasat3. (Backup 1)"
         ],
         "IzauraTV.hu@SD": [
-          "Izaura TV (1080p)"
+          "Izaura TV (Backup 1)"
         ],
         "MAX4.hu@SD": [
-          "MAX4 (1080p)"
+          "MAX4 (Backup 1)"
         ]
       },
       "groups": {
-        "International": 52,
+        "International": 48,
         "Europe": 29,
         "Entertainment": 11,
         "Documentary": 10,
         "Movies": 10,
         "Sports": 9,
         "Lifestyle": 9,
-        "International Backups": 9,
         "Music": 9,
         "Kids": 7,
+        "International Backups": 6,
         "Religious": 3,
         "Culture": 2,
-        "News": 2
+        "News": 2,
+        "Sports Backups": 1,
+        "NBC": 1,
+        "Cartoons": 1,
+        "Entertainment Backups": 1,
+        "Movies Backups": 1,
+        "A&E Networks": 1,
+        "Education": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Sports": 9,
+        "Sports": 10,
         "Lifestyle": 9,
-        "International": 61,
+        "NBC": 1,
+        "Cartoons": 1,
+        "International": 54,
         "Europe": 29,
-        "Entertainment": 11,
+        "Entertainment": 12,
         "Documentary": 10,
-        "Movies": 10,
+        "Movies": 11,
         "Music": 9,
         "Kids": 7,
         "Religious": 3,
         "Culture": 2,
-        "News": 2
+        "News": 2,
+        "A&E Networks": 1,
+        "Education": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -4799,7 +5132,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 67,
         "programme_coverage": 0.4379,
-        "guide_programmes": 4563,
+        "guide_programmes": 4567,
         "problem": ""
       },
       "issues": [],
@@ -4822,11 +5155,13 @@
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {},
       "groups": {
-        "International": 3
+        "International": 2,
+        "News": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "International": 3
+        "International": 2,
+        "News": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -4926,9 +5261,9 @@
         ]
       },
       "groups": {
-        "News": 282,
-        "News Backups": 163,
+        "News": 277,
         "Entertainment": 162,
+        "News Backups": 160,
         "India": 131,
         "Entertainment Backups": 127,
         "Religious": 117,
@@ -4954,7 +5289,7 @@
         "NBC": 7,
         "Cartoons": 3,
         "PBS": 2,
-        "News": 445,
+        "News": 437,
         "Entertainment": 289,
         "India": 162,
         "Religious": 147,
@@ -4969,18 +5304,21 @@
         "Business": 7,
         "Culture": 8,
         "New Channels": 4,
-        "Legislative": 2
+        "International": 6,
+        "Legislative": 2,
+        "Comedy": 1,
+        "Weather": 1
       },
       "out_of_order": 0,
       "dead_links": [],
       "epg": {
-        "declared_ids": 1014,
+        "declared_ids": 1013,
         "playlist_ids": 1013,
         "matched_ids": 1013,
         "coverage": 1.0,
-        "ids_with_programmes": 315,
-        "programme_coverage": 0.311,
-        "guide_programmes": 14902,
+        "ids_with_programmes": 316,
+        "programme_coverage": 0.3119,
+        "guide_programmes": 14833,
         "problem": ""
       },
       "issues": [],
@@ -5002,60 +5340,71 @@
       "missing_tvg_id": 0,
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {
-        "KidsTV.id@SD": [
-          "Kids TV (Backup 1)"
-        ],
         "SaliraTV.id@SD": [
           "Salira TV (Backup 1)"
+        ],
+        "KidsTV.id@SD": [
+          "Kids TV (Backup 1)"
         ],
         "SMTV.id@SD": [
           "SMTV (Backup 1)"
         ]
       },
       "groups": {
-        "Asia": 72,
+        "Asia": 67,
         "International": 16,
         "Religious": 10,
         "News": 5,
-        "Kids Backups": 3,
         "Lifestyle": 2,
         "Entertainment": 2,
         "Kids": 2,
-        "Music": 2
+        "Music": 2,
+        "Sports": 1,
+        "Lifestyle Backups": 1,
+        "NBC": 1,
+        "Kids Backups": 1,
+        "Culture": 1,
+        "Legislative": 1,
+        "Movies": 1,
+        "Other Backups": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Lifestyle": 2,
-        "Asia": 72,
+        "Sports": 1,
+        "Lifestyle": 3,
+        "NBC": 1,
+        "Asia": 67,
         "International": 16,
         "Religious": 10,
         "News": 5,
         "Entertainment": 2,
-        "Kids": 5,
-        "Music": 2
+        "Kids": 3,
+        "Music": 2,
+        "Culture": 1,
+        "Legislative": 1,
+        "Movies": 1,
+        "Other": 1
       },
       "out_of_order": 0,
       "dead_links": [],
       "epg": {
-        "declared_ids": 108,
+        "declared_ids": 111,
         "playlist_ids": 111,
-        "matched_ids": 108,
-        "coverage": 0.973,
+        "matched_ids": 111,
+        "coverage": 1.0,
         "ids_with_programmes": 41,
         "programme_coverage": 0.3694,
-        "guide_programmes": 2306,
+        "guide_programmes": 2304,
         "problem": ""
       },
       "issues": [],
-      "warnings": [
-        "the advertised guide declares 108 of 111 playlist ids; the next EPG build adds the rest"
-      ]
+      "warnings": []
     },
     {
       "file": "playlists/countries/International.m3u",
-      "entries": 3278,
+      "entries": 3280,
       "sanctioned_notice": 0,
-      "unique_urls": 3278,
+      "unique_urls": 3280,
       "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/International.xml"
@@ -5148,19 +5497,19 @@
         ]
       },
       "groups": {
-        "Other": 475,
+        "Other": 471,
         "News": 217,
         "Beachcam": 153,
         "L\u1d0f\u1d04\u1d00\u029fN\u1d0f\u1d21: More Cities": 130,
-        "Sports": 121,
+        "Sports": 122,
         "Lifestyle": 118,
         "Movies": 115,
         "Music": 113,
         "Entertainment": 108,
         "NZ": 94,
-        "Other Backups": 78,
         "Sports Backups": 75,
-        "International": 73,
+        "International": 74,
+        "Other Backups": 74,
         "Documentary": 63,
         "Lifestyle Backups": 60,
         "Fox Channels": 59,
@@ -5171,9 +5520,9 @@
       },
       "non_canonical_groups": {},
       "categories": {
-        "Sports": 196,
+        "Sports": 197,
         "Lifestyle": 178,
-        "Fox Channels": 59,
+        "Fox Channels": 60,
         "CBS": 34,
         "NBC": 65,
         "NBC Sports Channels": 2,
@@ -5187,7 +5536,7 @@
         "Music": 129,
         "Entertainment": 148,
         "NZ": 127,
-        "International": 127,
+        "International": 128,
         "Documentary": 104,
         "Au": 62,
         "Kids": 54,
@@ -5211,10 +5560,10 @@
         "Series": 21,
         "Int. Am\u00e9rica": 11,
         "Infantiles": 7,
+        "Int. Otros": 6,
         "Online TV": 6,
         "Religiosos": 6,
         "Religious": 9,
-        "Int. Otros": 5,
         "True Crime": 14,
         "Westerns": 9,
         "Adelaide": 17,
@@ -5234,6 +5583,7 @@
         "Sydney": 3,
         "Crime Drama": 2,
         "Educational": 2,
+        "Europe": 5,
         "Eventuales": 5,
         "Family": 2,
         "FEATURED": 2,
@@ -5243,26 +5593,26 @@
         "L\u1d0f\u1d04\u1d00\u029fN\u1d0f\u1d21: Action": 2,
         "R. de Murcia": 2,
         "Spanish Language": 2,
-        "Other": 553,
+        "Animals & Nature": 6,
+        "Other": 545,
         "L\u1d0f\u1d04\u1d00\u029fN\u1d0f\u1d21: True Crime": 2,
-        "Animals & Nature": 5,
         "C. Foral de Navarra": 2
       },
       "out_of_order": 0,
       "dead_links": [],
       "epg": {
-        "declared_ids": 2467,
-        "playlist_ids": 2472,
-        "matched_ids": 2459,
-        "coverage": 0.9947,
-        "ids_with_programmes": 480,
-        "programme_coverage": 0.1942,
-        "guide_programmes": 14053,
+        "declared_ids": 2472,
+        "playlist_ids": 2474,
+        "matched_ids": 2472,
+        "coverage": 0.9992,
+        "ids_with_programmes": 482,
+        "programme_coverage": 0.1948,
+        "guide_programmes": 13787,
         "problem": ""
       },
       "issues": [],
       "warnings": [
-        "the advertised guide declares 2467 of 2472 playlist ids; the next EPG build adds the rest"
+        "the advertised guide declares 2472 of 2474 playlist ids; the next EPG build adds the rest"
       ]
     },
     {
@@ -5281,18 +5631,18 @@
       "missing_tvg_id": 0,
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {
-        "MohabatTV.ir@SD": [
-          "Mohabat TV (Iran) (540p)"
-        ],
         "DatisTV.ir@SD": [
           "Datis TV (Backup 1)"
         ],
         "IRINN.ir@SD": [
           "IRINN (Backup 1)"
+        ],
+        "MohabatTV.ir@SD": [
+          "Mohabat TV (540p)"
         ]
       },
       "groups": {
-        "Asia": 52,
+        "Asia": 49,
         "International": 29,
         "Movies": 10,
         "Religious": 8,
@@ -5300,22 +5650,29 @@
         "Entertainment": 5,
         "Music": 3,
         "Sports": 2,
-        "News Backups": 2,
         "Culture": 2,
-        "Kids": 2
+        "Kids": 2,
+        "Lifestyle": 1,
+        "NBC": 1,
+        "International Backups": 1,
+        "News Backups": 1,
+        "United States": 1
       },
       "non_canonical_groups": {},
       "categories": {
         "Sports": 2,
-        "Asia": 52,
-        "International": 29,
+        "Lifestyle": 1,
+        "NBC": 1,
+        "Asia": 49,
+        "International": 30,
         "Movies": 10,
         "Religious": 8,
-        "News": 9,
+        "News": 8,
         "Entertainment": 5,
         "Music": 3,
         "Culture": 2,
-        "Kids": 2
+        "Kids": 2,
+        "United States": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -5326,7 +5683,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 2,
         "programme_coverage": 0.0168,
-        "guide_programmes": 136,
+        "guide_programmes": 134,
         "problem": ""
       },
       "issues": [],
@@ -5380,7 +5737,7 @@
         ]
       },
       "groups": {
-        "Religious": 21,
+        "Religious": 17,
         "International": 13,
         "News": 11,
         "Asia": 5,
@@ -5388,21 +5745,29 @@
         "International Backups": 3,
         "News Backups": 3,
         "Sports": 2,
-        "Kids": 2
+        "Kids": 2,
+        "Culture": 1,
+        "Documentary": 1,
+        "Entertainment": 1,
+        "Family": 1
       },
       "non_canonical_groups": {},
       "categories": {
         "Sports": 2,
-        "Religious": 25,
+        "Religious": 21,
         "International": 16,
         "News": 14,
         "Asia": 5,
-        "Kids": 2
+        "Kids": 2,
+        "Culture": 1,
+        "Documentary": 1,
+        "Entertainment": 1,
+        "Family": 1
       },
       "out_of_order": 0,
       "dead_links": [],
       "epg": {
-        "declared_ids": 55,
+        "declared_ids": 54,
         "playlist_ids": 54,
         "matched_ids": 54,
         "coverage": 1.0,
@@ -5437,14 +5802,22 @@
         ]
       },
       "groups": {
-        "International": 23,
+        "International": 19,
         "News": 2,
-        "International Backups": 1
+        "Sports": 1,
+        "International Backups": 1,
+        "Europe": 1,
+        "Movies": 1,
+        "Music": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "International": 24,
-        "News": 2
+        "Sports": 1,
+        "International": 20,
+        "News": 2,
+        "Europe": 1,
+        "Movies": 1,
+        "Music": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -5455,7 +5828,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 9,
         "programme_coverage": 0.36,
-        "guide_programmes": 771,
+        "guide_programmes": 762,
         "problem": ""
       },
       "issues": [],
@@ -5485,7 +5858,7 @@
         ]
       },
       "groups": {
-        "Asia": 17,
+        "Asia": 13,
         "International": 12,
         "Kids": 12,
         "Sports": 10,
@@ -5495,22 +5868,31 @@
         "News": 5,
         "Music": 3,
         "Religious": 3,
-        "News Backups": 2,
-        "Series": 2
+        "Series": 2,
+        "International Backups": 1,
+        "News Backups": 1,
+        "Business": 1,
+        "Classic TV": 1,
+        "Education": 1,
+        "Legislative": 1
       },
       "non_canonical_groups": {},
       "categories": {
         "Sports": 10,
         "Lifestyle": 5,
-        "Asia": 17,
-        "International": 12,
+        "Asia": 13,
+        "International": 13,
         "Kids": 12,
         "Movies": 10,
         "Entertainment": 9,
-        "News": 7,
+        "News": 6,
         "Music": 3,
         "Religious": 3,
-        "Series": 2
+        "Series": 2,
+        "Business": 1,
+        "Classic TV": 1,
+        "Education": 1,
+        "Legislative": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -5521,7 +5903,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 10,
         "programme_coverage": 0.1136,
-        "guide_programmes": 348,
+        "guide_programmes": 345,
         "problem": ""
       },
       "issues": [],
@@ -5612,10 +5994,10 @@
         ]
       },
       "groups": {
-        "International": 303,
+        "International": 299,
         "Movies": 114,
         "Music": 75,
-        "International Backups": 41,
+        "International Backups": 39,
         "Europe": 29,
         "Sports": 27,
         "Lifestyle": 20,
@@ -5637,32 +6019,36 @@
       "categories": {
         "Sports": 37,
         "Lifestyle": 23,
+        "CBS": 1,
         "NBC": 4,
         "Cartoons": 5,
-        "International": 344,
+        "International": 338,
         "Movies": 118,
         "Music": 95,
         "Europe": 29,
         "News": 20,
-        "Documentary": 15,
+        "Documentary": 16,
         "Kids": 15,
         "Entertainment": 12,
         "Religious": 8,
         "Culture": 4,
         "Education": 2,
         "Legislative": 2,
-        "Series": 2
+        "Series": 2,
+        "Business": 1,
+        "Canada": 1,
+        "Other": 2
       },
       "out_of_order": 0,
       "dead_links": [],
       "epg": {
-        "declared_ids": 646,
+        "declared_ids": 645,
         "playlist_ids": 645,
         "matched_ids": 645,
         "coverage": 1.0,
         "ids_with_programmes": 74,
         "programme_coverage": 0.1147,
-        "guide_programmes": 4854,
+        "guide_programmes": 4858,
         "problem": ""
       },
       "issues": [],
@@ -5685,11 +6071,17 @@
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {},
       "groups": {
-        "Religious": 7
+        "Religious": 4,
+        "Africa": 1,
+        "Business": 1,
+        "Music": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Religious": 7
+        "Religious": 4,
+        "Africa": 1,
+        "Business": 1,
+        "Music": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -5725,11 +6117,17 @@
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {},
       "groups": {
-        "Religious": 7
+        "Religious": 4,
+        "Lifestyle": 1,
+        "Music": 1,
+        "North America": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Religious": 7
+        "Lifestyle": 1,
+        "Religious": 4,
+        "Music": 1,
+        "North America": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -5740,7 +6138,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 1,
         "programme_coverage": 0.1429,
-        "guide_programmes": 98,
+        "guide_programmes": 97,
         "problem": ""
       },
       "issues": [],
@@ -5777,16 +6175,26 @@
         ]
       },
       "groups": {
-        "International": 13,
+        "International": 8,
         "News Backups": 7,
         "News": 5,
-        "Lifestyle": 3
+        "Lifestyle": 3,
+        "Cartoons": 1,
+        "Kids": 1,
+        "Music": 1,
+        "Religious": 1,
+        "Weather": 1
       },
       "non_canonical_groups": {},
       "categories": {
         "Lifestyle": 3,
-        "International": 13,
-        "News": 12
+        "Cartoons": 1,
+        "International": 8,
+        "News": 12,
+        "Kids": 1,
+        "Music": 1,
+        "Religious": 1,
+        "Weather": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -5824,37 +6232,43 @@
         ]
       },
       "groups": {
-        "Music": 6,
+        "Music": 4,
         "International": 3,
         "News": 3,
         "Lifestyle": 2,
         "Asia": 2,
         "Entertainment": 2,
-        "International Backups": 1
+        "Sports": 1,
+        "International Backups": 1,
+        "Religious": 1
       },
       "non_canonical_groups": {},
       "categories": {
+        "Sports": 1,
         "Lifestyle": 2,
-        "Music": 6,
+        "Music": 4,
         "International": 4,
         "News": 3,
         "Asia": 2,
-        "Entertainment": 2
+        "Entertainment": 2,
+        "Religious": 1
       },
       "out_of_order": 0,
       "dead_links": [],
       "epg": {
-        "declared_ids": 19,
+        "declared_ids": 18,
         "playlist_ids": 18,
         "matched_ids": 18,
         "coverage": 1.0,
         "ids_with_programmes": 0,
         "programme_coverage": 0.0,
-        "guide_programmes": 14,
+        "guide_programmes": 0,
         "problem": ""
       },
       "issues": [],
-      "warnings": []
+      "warnings": [
+        "the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared"
+      ]
     },
     {
       "file": "playlists/countries/Kazakhstan.m3u",
@@ -5880,16 +6294,18 @@
         ]
       },
       "groups": {
-        "Asia": 6,
+        "Asia": 5,
         "International": 3,
         "Sports": 2,
-        "International Backups": 1
+        "International Backups": 1,
+        "Kids": 1
       },
       "non_canonical_groups": {},
       "categories": {
         "Sports": 2,
-        "Asia": 6,
-        "International": 4
+        "Asia": 5,
+        "International": 4,
+        "Kids": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -5900,7 +6316,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 2,
         "programme_coverage": 0.2,
-        "guide_programmes": 53,
+        "guide_programmes": 50,
         "problem": ""
       },
       "issues": [],
@@ -5927,16 +6343,18 @@
         ]
       },
       "groups": {
-        "Religious": 4,
         "International": 3,
+        "Religious": 3,
         "Africa": 2,
-        "Religious Backups": 1
+        "Religious Backups": 1,
+        "Kids": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Religious": 5,
         "International": 3,
-        "Africa": 2
+        "Religious": 4,
+        "Africa": 2,
+        "Kids": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -6023,12 +6441,14 @@
         ]
       },
       "groups": {
-        "International": 5,
+        "International": 4,
         "Sports": 2,
         "Culture": 2,
         "Entertainment": 2,
         "Religious": 2,
-        "News Backups": 2
+        "International Backups": 1,
+        "News": 1,
+        "News Backups": 1
       },
       "non_canonical_groups": {},
       "categories": {
@@ -6113,13 +6533,19 @@
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {},
       "groups": {
-        "International": 6,
-        "Entertainment": 2
+        "International": 3,
+        "Entertainment": 2,
+        "Lifestyle": 1,
+        "Music": 1,
+        "News": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "International": 6,
-        "Entertainment": 2
+        "Lifestyle": 1,
+        "International": 3,
+        "Entertainment": 2,
+        "Music": 1,
+        "News": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -6194,21 +6620,25 @@
       "missing_tvg_id": 0,
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {
-        "LTV7.lv@SD": [
-          "LTV7 (Backup 1)"
-        ],
         "ReTV.lv@SD": [
           "Re TV (Backup 1)"
+        ],
+        "LTV7.lv@SD": [
+          "LTV7 (Backup 1)"
         ]
       },
       "groups": {
-        "International": 4,
-        "Entertainment Backups": 2
+        "International": 2,
+        "International Backups": 1,
+        "Entertainment": 1,
+        "Entertainment Backups": 1,
+        "Music": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "International": 4,
-        "Entertainment": 2
+        "International": 3,
+        "Entertainment": 2,
+        "Music": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -6219,7 +6649,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 3,
         "programme_coverage": 0.75,
-        "guide_programmes": 207,
+        "guide_programmes": 202,
         "problem": ""
       },
       "issues": [],
@@ -6245,27 +6675,31 @@
           "Charity TV (Backup 1)"
         ],
         "MTVLebanon.lb@SD": [
-          "MTV Lebanon (540p)"
+          "MTV Lebanon (Backup 1)"
         ],
         "AlJadeed.lb@SD": [
-          "Al Jadeed (1080p)"
+          "Al Jadeed (Backup 1)"
         ]
       },
       "groups": {
-        "Religious": 9,
+        "Religious": 8,
         "Music": 6,
         "Asia": 5,
         "News": 5,
-        "Religious Backups": 3,
-        "International": 3
+        "International": 3,
+        "Religious Backups": 1,
+        "Music Backups": 1,
+        "International Backups": 1,
+        "Kids": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Religious": 12,
-        "Music": 6,
+        "Religious": 9,
+        "Music": 7,
         "Asia": 5,
         "News": 5,
-        "International": 3
+        "International": 4,
+        "Kids": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -6303,12 +6737,16 @@
         ]
       },
       "groups": {
-        "International": 4,
-        "International Backups": 1
+        "International": 2,
+        "International Backups": 1,
+        "Africa": 1,
+        "News": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "International": 5
+        "International": 3,
+        "Africa": 1,
+        "News": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -6348,16 +6786,20 @@
         ]
       },
       "groups": {
-        "Music": 7,
+        "Music": 5,
         "International": 2,
         "News": 2,
-        "Music Backups": 1
+        "Music Backups": 1,
+        "Entertainment": 1,
+        "Europe": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Music": 8,
+        "Music": 6,
         "International": 2,
-        "News": 2
+        "News": 2,
+        "Entertainment": 1,
+        "Europe": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -6368,7 +6810,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 6,
         "programme_coverage": 0.5455,
-        "guide_programmes": 195,
+        "guide_programmes": 191,
         "problem": ""
       },
       "issues": [],
@@ -6398,15 +6840,17 @@
         ]
       },
       "groups": {
-        "International": 7,
+        "International": 6,
         "Europe": 3,
         "Music": 3,
         "International Backups": 2,
-        "Entertainment": 2
+        "Entertainment": 2,
+        "Lifestyle": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "International": 9,
+        "Lifestyle": 1,
+        "International": 8,
         "Europe": 3,
         "Music": 3,
         "Entertainment": 2
@@ -6420,7 +6864,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 3,
         "programme_coverage": 0.2,
-        "guide_programmes": 147,
+        "guide_programmes": 145,
         "problem": ""
       },
       "issues": [],
@@ -6523,13 +6967,17 @@
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {},
       "groups": {
-        "Asia": 5,
-        "Movies": 2
+        "Asia": 3,
+        "Movies": 2,
+        "Kids": 1,
+        "News": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Asia": 5,
-        "Movies": 2
+        "Asia": 3,
+        "Movies": 2,
+        "Kids": 1,
+        "News": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -6540,7 +6988,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 4,
         "programme_coverage": 0.5714,
-        "guide_programmes": 345,
+        "guide_programmes": 343,
         "problem": ""
       },
       "issues": [],
@@ -6563,13 +7011,15 @@
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {},
       "groups": {
-        "International": 3,
-        "Asia": 2
+        "Asia": 2,
+        "International": 2,
+        "News": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "International": 3,
-        "Asia": 2
+        "Asia": 2,
+        "International": 2,
+        "News": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -6580,7 +7030,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 1,
         "programme_coverage": 0.2,
-        "guide_programmes": 24,
+        "guide_programmes": 22,
         "problem": ""
       },
       "issues": [],
@@ -6643,11 +7093,13 @@
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {},
       "groups": {
-        "Culture": 2
+        "Culture": 1,
+        "International": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Culture": 2
+        "Culture": 1,
+        "International": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -6658,7 +7110,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 1,
         "programme_coverage": 0.5,
-        "guide_programmes": 44,
+        "guide_programmes": 45,
         "problem": ""
       },
       "issues": [],
@@ -6681,11 +7133,13 @@
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {},
       "groups": {
-        "Music": 4
+        "Music": 3,
+        "International": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Music": 4
+        "Music": 3,
+        "International": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -6760,6 +7214,9 @@
       "missing_tvg_id": 0,
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {
+        "ITVDeportes.mx@SD": [
+          "ITV Deportes (Backup 2)"
+        ],
         "Azteca7.mx@SD": [
           "Azteca 7 (Backup 1)"
         ],
@@ -6772,9 +7229,6 @@
         "Golden.mx@Panregional": [
           "Golden (Backup 1)",
           "Golden TV (240p) [Not 24/7]"
-        ],
-        "ITVDeportes.mx@SD": [
-          "ITV Deportes (Backup 2)"
         ],
         "LasEstrellasLatinAmerica.mx@SD": [
           "Las Estrellas Latin America (Backup 1)"
@@ -6816,18 +7270,18 @@
           "Teleplay Sureste (Backup 1)"
         ],
         "TlnovelasLatinAmerica.mx@SD": [
-          "Tlnovelas Latin America (1080p)"
+          "Tlnovelas Latin America (Backup 1)"
         ]
       },
       "groups": {
-        "International": 189,
+        "International": 185,
         "North America": 18,
         "Sports": 17,
         "Movies": 16,
         "Music": 12,
-        "International Backups": 10,
         "Lifestyle": 9,
         "Entertainment": 9,
+        "International Backups": 8,
         "News": 8,
         "Fox Channels": 6,
         "Religious": 6,
@@ -6843,11 +7297,11 @@
       },
       "non_canonical_groups": {},
       "categories": {
-        "Sports": 17,
+        "Sports": 18,
         "Lifestyle": 9,
         "Fox Channels": 6,
         "Cartoons": 2,
-        "International": 199,
+        "International": 193,
         "North America": 18,
         "Movies": 20,
         "Music": 14,
@@ -6858,7 +7312,11 @@
         "Education": 4,
         "Legislative": 4,
         "Documentary": 3,
-        "Series": 2
+        "Series": 3,
+        "A&E Networks": 1,
+        "Business": 1,
+        "Kids": 1,
+        "Weather": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -6869,7 +7327,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 18,
         "programme_coverage": 0.0586,
-        "guide_programmes": 931,
+        "guide_programmes": 923,
         "problem": ""
       },
       "issues": [],
@@ -6896,18 +7354,24 @@
         ]
       },
       "groups": {
-        "Music": 11,
+        "Music": 8,
         "International": 6,
         "Europe": 2,
         "News": 2,
-        "International Backups": 1
+        "Sports": 1,
+        "Lifestyle": 1,
+        "International Backups": 1,
+        "Legislative": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Music": 11,
+        "Sports": 1,
+        "Lifestyle": 1,
+        "Music": 8,
         "International": 7,
         "Europe": 2,
-        "News": 2
+        "News": 2,
+        "Legislative": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -6918,7 +7382,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 4,
         "programme_coverage": 0.1905,
-        "guide_programmes": 106,
+        "guide_programmes": 103,
         "problem": ""
       },
       "issues": [],
@@ -6941,11 +7405,15 @@
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {},
       "groups": {
-        "News": 3
+        "Lifestyle": 1,
+        "International": 1,
+        "News": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "News": 3
+        "Lifestyle": 1,
+        "International": 1,
+        "News": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -6956,7 +7424,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 1,
         "programme_coverage": 0.3333,
-        "guide_programmes": 76,
+        "guide_programmes": 74,
         "problem": ""
       },
       "issues": [],
@@ -6980,9 +7448,6 @@
       "duplicate_tvg_ids": {
         "C1.mn@SD": [
           "C1 (Backup 1)"
-        ],
-        "MalchinTV.mn@SD": [
-          "Malchin TV (Backup 1)"
         ],
         "MNB.mn@SD": [
           "MNB (Backup 1)"
@@ -7009,37 +7474,52 @@
           "UBS (Backup 1)"
         ],
         "MovieBox.mn@SD": [
-          "MovieBox (1080p)"
+          "MovieBox (Backup 1)"
         ],
         "AsianBox.mn@SD": [
           "AsianBox (Backup 1)"
         ],
         "DreamTV.mn@SD": [
           "DreamTV (Backup 1)"
+        ],
+        "MalchinTV.mn@SD": [
+          "Malchin TV (Backup 1)"
         ]
       },
       "groups": {
-        "International": 34,
+        "International": 29,
         "Asia": 13,
-        "International Backups": 12,
+        "International Backups": 10,
         "Movies": 4,
         "News": 4,
         "Sports": 2,
         "Business": 2,
         "Education": 2,
         "Entertainment": 2,
-        "Entertainment Backups": 2
+        "Entertainment Backups": 2,
+        "Lifestyle": 1,
+        "NBC": 1,
+        "Movies Backups": 1,
+        "Culture": 1,
+        "Culture Backups": 1,
+        "Legislative": 1,
+        "Music": 1
       },
       "non_canonical_groups": {},
       "categories": {
         "Sports": 2,
-        "International": 46,
+        "Lifestyle": 1,
+        "NBC": 1,
+        "International": 39,
         "Asia": 13,
-        "Movies": 4,
+        "Movies": 5,
         "News": 4,
         "Business": 2,
         "Education": 2,
-        "Entertainment": 4
+        "Entertainment": 4,
+        "Culture": 2,
+        "Legislative": 1,
+        "Music": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -7073,11 +7553,13 @@
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {},
       "groups": {
-        "International": 3
+        "International": 2,
+        "Europe": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "International": 3
+        "International": 2,
+        "Europe": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -7088,7 +7570,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 1,
         "programme_coverage": 0.3333,
-        "guide_programmes": 146,
+        "guide_programmes": 151,
         "problem": ""
       },
       "issues": [],
@@ -7115,14 +7597,20 @@
         ]
       },
       "groups": {
-        "News": 6,
         "International": 4,
-        "International Backups": 1
+        "News": 3,
+        "Sports": 1,
+        "International Backups": 1,
+        "Africa": 1,
+        "Culture": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "News": 6,
-        "International": 5
+        "Sports": 1,
+        "International": 5,
+        "News": 3,
+        "Africa": 1,
+        "Culture": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -7133,7 +7621,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 2,
         "programme_coverage": 0.2,
-        "guide_programmes": 69,
+        "guide_programmes": 68,
         "problem": ""
       },
       "issues": [],
@@ -7156,13 +7644,17 @@
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {},
       "groups": {
-        "Religious": 4,
-        "International": 2
+        "International": 2,
+        "Religious": 2,
+        "Africa": 1,
+        "Education": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Religious": 4,
-        "International": 2
+        "International": 2,
+        "Religious": 2,
+        "Africa": 1,
+        "Education": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -7196,15 +7688,25 @@
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {},
       "groups": {
-        "Entertainment": 8,
+        "Entertainment": 3,
         "International": 3,
-        "News": 2
+        "News": 2,
+        "Sports": 1,
+        "Lifestyle": 1,
+        "Culture": 1,
+        "Legislative": 1,
+        "Movies": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Entertainment": 8,
+        "Sports": 1,
+        "Lifestyle": 1,
+        "Entertainment": 3,
         "International": 3,
-        "News": 2
+        "News": 2,
+        "Culture": 1,
+        "Legislative": 1,
+        "Movies": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -7280,13 +7782,15 @@
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {},
       "groups": {
-        "Religious": 3,
-        "Entertainment": 2
+        "Entertainment": 2,
+        "Religious": 2,
+        "Other": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Religious": 3,
-        "Entertainment": 2
+        "Entertainment": 2,
+        "Religious": 2,
+        "Other": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -7327,14 +7831,14 @@
         "InTrouble.nl@SD": [
           "InTrouble (Backup 1)"
         ],
+        "INFAST.nl@SD": [
+          "INFAST (Backup 1)"
+        ],
         "BVN.nl@SD": [
           "BVN (Backup 1)"
         ],
         "DitisHelmond.nl@SD": [
           "Dit is Helmond (Backup 1)"
-        ],
-        "INFAST.nl@SD": [
-          "INFAST (Backup 1)"
         ],
         "KempenTV.nl@SD": [
           "KempenTV (Backup 1)"
@@ -7374,11 +7878,11 @@
         ]
       },
       "groups": {
-        "International": 63,
+        "International": 59,
         "Europe": 31,
         "Music": 12,
-        "International Backups": 10,
         "Legislative": 10,
+        "International Backups": 9,
         "Entertainment": 6,
         "Sports": 4,
         "Documentary Backups": 4,
@@ -7388,13 +7892,19 @@
         "Europe Backups": 2,
         "Culture": 2,
         "Kids": 2,
-        "Movies": 2
+        "Movies": 2,
+        "Lifestyle Backups": 1,
+        "Cartoons": 1,
+        "Canada": 1,
+        "Classic TV": 1,
+        "News": 1
       },
       "non_canonical_groups": {},
       "categories": {
         "Sports": 6,
-        "Lifestyle": 3,
-        "International": 73,
+        "Lifestyle": 4,
+        "Cartoons": 1,
+        "International": 68,
         "Europe": 33,
         "Music": 12,
         "Legislative": 10,
@@ -7402,7 +7912,10 @@
         "Documentary": 7,
         "Culture": 2,
         "Kids": 2,
-        "Movies": 2
+        "Movies": 2,
+        "Canada": 1,
+        "Classic TV": 1,
+        "News": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -7413,7 +7926,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 17,
         "programme_coverage": 0.1241,
-        "guide_programmes": 1471,
+        "guide_programmes": 1472,
         "problem": ""
       },
       "issues": [],
@@ -7435,24 +7948,34 @@
       "missing_tvg_id": 0,
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {
-        "Firstlight.nz@SD": [
-          "Firstlight (Backup 1)"
-        ],
         "JuiceTV.nz@SD": [
           "Juice TV (Backup 1)"
+        ],
+        "Firstlight.nz@SD": [
+          "Firstlight (Backup 1)"
         ],
         "mjh-wairarapa-tv": [
           "Wairarapa TV (Backup 2)"
         ]
       },
       "groups": {
-        "International": 7,
-        "Nz Backups": 4
+        "International": 3,
+        "Nz Backups": 2,
+        "Sports": 1,
+        "Lifestyle": 1,
+        "Music": 1,
+        "Music Backups": 1,
+        "Religious": 1,
+        "Religious Backups": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "International": 7,
-        "Nz": 4
+        "Sports": 1,
+        "Lifestyle": 1,
+        "International": 3,
+        "Music": 2,
+        "Religious": 2,
+        "Nz": 2
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -7486,11 +8009,17 @@
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {},
       "groups": {
-        "Religious": 5
+        "International": 2,
+        "Music": 1,
+        "North America": 1,
+        "Religious": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Religious": 5
+        "International": 2,
+        "Music": 1,
+        "North America": 1,
+        "Religious": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -7526,11 +8055,13 @@
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {},
       "groups": {
-        "Entertainment": 2
+        "Entertainment": 1,
+        "International": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Entertainment": 2
+        "Entertainment": 1,
+        "International": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -7570,20 +8101,22 @@
         ]
       },
       "groups": {
-        "International": 15,
+        "International": 14,
         "Religious": 10,
         "Africa": 3,
         "Culture": 3,
         "News": 3,
-        "Religious Backups": 1
+        "Religious Backups": 1,
+        "Movies": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "International": 15,
+        "International": 14,
         "Religious": 11,
         "Africa": 3,
         "Culture": 3,
-        "News": 3
+        "News": 3,
+        "Movies": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -7617,11 +8150,15 @@
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {},
       "groups": {
-        "Asia": 4
+        "Asia": 2,
+        "Sports": 1,
+        "Education": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Asia": 4
+        "Sports": 1,
+        "Asia": 2,
+        "Education": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -7657,13 +8194,15 @@
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {},
       "groups": {
-        "International": 8,
-        "Music": 4
+        "International": 7,
+        "Music": 4,
+        "Europe": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "International": 8,
-        "Music": 4
+        "International": 7,
+        "Music": 4,
+        "Europe": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -7674,7 +8213,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 3,
         "programme_coverage": 0.25,
-        "guide_programmes": 214,
+        "guide_programmes": 213,
         "problem": ""
       },
       "issues": [],
@@ -7697,28 +8236,33 @@
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {
         "AutoMotorogSportTV.no@SD": [
-          "Auto Motor Sport (Backup 2)",
-          "Auto Motor Sport"
+          "Auto Motor Sport (Backup 1)",
+          "Auto Motor Sport (Backup 2)"
         ],
         "CanalMotor.no@SD": [
-          "Canal Motor (720p)"
+          "Canal Motor (Backup 1)"
         ],
         "NRK1.no@SD": [
-          "NRK1 (720p)"
+          "NRK1 (Backup 1)"
         ]
       },
       "groups": {
-        "International": 5,
-        "Sports Backups": 4,
+        "International": 3,
+        "Sports Backups": 2,
         "Lifestyle": 2,
-        "Europe": 2
+        "Europe": 2,
+        "Sports": 1,
+        "Lifestyle Backups": 1,
+        "International Backups": 1,
+        "Documentary": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Sports": 4,
-        "Lifestyle": 2,
-        "International": 5,
-        "Europe": 2
+        "Sports": 3,
+        "Lifestyle": 3,
+        "International": 4,
+        "Europe": 2,
+        "Documentary": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -7729,7 +8273,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 6,
         "programme_coverage": 0.6667,
-        "guide_programmes": 439,
+        "guide_programmes": 443,
         "problem": ""
       },
       "issues": [],
@@ -7752,11 +8296,19 @@
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {},
       "groups": {
-        "Romance": 7
+        "Romance": 3,
+        "Sports": 1,
+        "Culture": 1,
+        "International": 1,
+        "Religious": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Romance": 7
+        "Sports": 1,
+        "Romance": 3,
+        "Culture": 1,
+        "International": 1,
+        "Religious": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -7802,10 +8354,7 @@
           "Ten Sports (Backup 2)"
         ],
         "DiscoverPakistan.pk@SD": [
-          "Discover Pakistan (1080p)"
-        ],
-        "JooMusic.pk@SD": [
-          "JooMusic (720p)"
+          "Discover Pakistan (Backup 1)"
         ],
         "aryqtv.pk": [
           "ARY QTV (Backup 1)"
@@ -7824,33 +8373,45 @@
         ],
         "HumTV.pk": [
           "Hum TV (Backup 1)"
+        ],
+        "JooMusic.pk@SD": [
+          "JooMusic (Backup 1)"
         ]
       },
       "groups": {
-        "Religious": 20,
+        "Religious": 17,
         "News": 12,
         "International": 9,
         "Pakistani": 8,
-        "Sports Backups": 7,
         "Kids": 6,
         "Sports": 4,
+        "Sports Backups": 4,
         "Entertainment": 3,
         "Lifestyle": 2,
         "Religious Backups": 2,
         "Backup": 2,
-        "Backup Backups": 2
+        "Backup Backups": 2,
+        "Lifestyle Backups": 1,
+        "Cartoons": 1,
+        "International Backups": 1,
+        "Education": 1,
+        "Music": 1,
+        "Music Backups": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Sports": 11,
-        "Lifestyle": 2,
-        "Religious": 22,
+        "Sports": 8,
+        "Lifestyle": 3,
+        "Cartoons": 1,
+        "Religious": 19,
         "News": 12,
-        "International": 9,
+        "International": 10,
         "Pakistani": 8,
         "Kids": 6,
         "Entertainment": 3,
-        "Backup": 4
+        "Backup": 4,
+        "Education": 1,
+        "Music": 2
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -7861,7 +8422,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 2,
         "programme_coverage": 0.0308,
-        "guide_programmes": 93,
+        "guide_programmes": 92,
         "problem": ""
       },
       "issues": [],
@@ -7893,22 +8454,25 @@
           "Watar TV (Backup 1)"
         ],
         "RadioAlbaladTV.ps@SD": [
-          "Radio Albalad TV (720p)"
+          "Radio Albalad TV (Backup 1)"
         ]
       },
       "groups": {
-        "Asia": 7,
+        "Asia": 6,
         "International": 4,
-        "International Backups": 4,
         "News": 4,
-        "Music": 3
+        "International Backups": 3,
+        "Music": 3,
+        "Music Backups": 1,
+        "Education": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Asia": 7,
-        "International": 8,
+        "Asia": 6,
+        "International": 7,
         "News": 4,
-        "Music": 3
+        "Music": 4,
+        "Education": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -7944,15 +8508,21 @@
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {},
       "groups": {
-        "Music": 12,
+        "Music": 9,
         "Religious": 3,
-        "North America": 2
+        "North America": 2,
+        "Cartoons": 1,
+        "Entertainment": 1,
+        "International": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Music": 12,
+        "Cartoons": 1,
+        "Music": 9,
         "Religious": 3,
-        "North America": 2
+        "North America": 2,
+        "Entertainment": 1,
+        "International": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -8032,19 +8602,31 @@
         ]
       },
       "groups": {
-        "South America": 15,
+        "South America": 9,
         "Music": 7,
         "News": 5,
         "International": 4,
-        "Business": 2
+        "Business": 2,
+        "Sports": 1,
+        "Lifestyle": 1,
+        "Documentary": 1,
+        "Entertainment": 1,
+        "Legislative": 1,
+        "Movies": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "South America": 15,
+        "Sports": 1,
+        "Lifestyle": 1,
+        "South America": 9,
         "Music": 7,
         "News": 5,
         "International": 4,
-        "Business": 2
+        "Business": 2,
+        "Documentary": 1,
+        "Entertainment": 1,
+        "Legislative": 1,
+        "Movies": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -8055,7 +8637,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 4,
         "programme_coverage": 0.125,
-        "guide_programmes": 163,
+        "guide_programmes": 162,
         "problem": ""
       },
       "issues": [],
@@ -8077,6 +8659,9 @@
       "missing_tvg_id": 0,
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {
+        "MonterricoTV.pe@SD": [
+          "Monterrico TV (Backup 1)"
+        ],
         "AntenaSUR.pe@SD": [
           "Antena SUR (Backup 1)"
         ],
@@ -8085,9 +8670,6 @@
         ],
         "MegaTVJaen.pe@SD": [
           "Mega TV Jaen (Backup 1)"
-        ],
-        "MonterricoTV.pe@SD": [
-          "Monterrico TV (Backup 1)"
         ],
         "NativaTVSatipo.pe@SD": [
           "Nativa TV Satipo (Backup 1)"
@@ -8104,9 +8686,6 @@
         "TVPeru.pe@SD": [
           "TV Peru (Backup 1)"
         ],
-        "Nativa.pe@SD": [
-          "Nativa (720p)"
-        ],
         "OndaTV.pe@SD": [
           "Onda TV (Peru) (1080p)"
         ],
@@ -8115,6 +8694,9 @@
         ],
         "UranioTV.pe@SD": [
           "Uranio TV (Yurimaguas) (720p) [Not 24/7]"
+        ],
+        "Nativa.pe@SD": [
+          "Nativa (Backup 1)"
         ],
         "Karibena.pe@SD": [
           "Karibena (Backup 1)"
@@ -8140,28 +8722,38 @@
         ]
       },
       "groups": {
-        "International": 72,
+        "International": 68,
         "South America": 33,
         "Music": 16,
         "News": 11,
-        "International Backups": 10,
+        "International Backups": 8,
         "Sports": 6,
         "Music Backups": 4,
         "News Backups": 4,
         "Entertainment": 4,
         "Kids": 2,
-        "Religious": 2
+        "Religious": 2,
+        "Sports Backups": 1,
+        "Lifestyle": 1,
+        "South America Backups": 1,
+        "Culture": 1,
+        "Family": 1,
+        "Series": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Sports": 6,
-        "International": 82,
-        "South America": 33,
+        "Sports": 7,
+        "Lifestyle": 1,
+        "International": 76,
+        "South America": 34,
         "Music": 20,
         "News": 15,
         "Entertainment": 4,
         "Kids": 2,
-        "Religious": 2
+        "Religious": 2,
+        "Culture": 1,
+        "Family": 1,
+        "Series": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -8172,7 +8764,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 10,
         "programme_coverage": 0.0704,
-        "guide_programmes": 460,
+        "guide_programmes": 457,
         "problem": ""
       },
       "issues": [],
@@ -8195,17 +8787,21 @@
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {},
       "groups": {
-        "Sports": 5,
+        "Sports": 3,
         "Religious": 3,
         "International": 2,
-        "News": 2
+        "News": 2,
+        "Lifestyle": 1,
+        "Music": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Sports": 5,
+        "Sports": 3,
+        "Lifestyle": 1,
         "Religious": 3,
         "International": 2,
-        "News": 2
+        "News": 2,
+        "Music": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -8216,7 +8812,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 5,
         "programme_coverage": 0.4167,
-        "guide_programmes": 147,
+        "guide_programmes": 144,
         "problem": ""
       },
       "issues": [],
@@ -8254,9 +8850,6 @@
           "Strongman Champions League (Backup 4)",
           "Strongman Champions League (Backup 5)"
         ],
-        "ShadesofBlack.pl@SD": [
-          "Shades of Black"
-        ],
         "BTB2.pl@SD": [
           "BTB 2 (Backup 1)"
         ],
@@ -8279,45 +8872,62 @@
           "Twoja.TV (Backup 1)"
         ],
         "dlaCiebietv.pl@SD": [
-          "dlaCiebie.tv (1080p) [Not 24/7]"
+          "dlaCiebie.tv (Backup 1)"
         ],
         "CBeebies.pl": [
-          "CBeebies (Poland) (576p) \u24c8"
+          "CBeebies (Poland) \u24c8 (Backup 1)"
         ],
         "CrimePlusInvestigationPolsat.pl@SD": [
-          "Crime + Investigation Polsat (1080p)"
+          "Crime + Investigation Polsat (Backup 1)"
+        ],
+        "ShadesofBlack.pl@SD": [
+          "Shades of Black (Backup 2)"
         ]
       },
       "groups": {
-        "International": 74,
+        "International": 66,
         "Movies": 18,
         "Sports": 15,
-        "Sports Backups": 14,
         "Music": 14,
         "Entertainment": 12,
         "Documentary": 11,
+        "Sports Backups": 10,
         "International Backups": 9,
         "Europe": 9,
         "Kids": 6,
         "News": 6,
         "Lifestyle": 3,
         "A&E Networks": 2,
-        "Religious": 2
+        "Religious": 2,
+        "Fox Channels": 1,
+        "CBS": 1,
+        "Cartoons": 1,
+        "Europe Backups": 1,
+        "Kids Backups": 1,
+        "A&E Networks Backups": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Sports": 29,
+        "Sports": 25,
         "Lifestyle": 3,
-        "International": 83,
+        "Fox Channels": 1,
+        "CBS": 1,
+        "Cartoons": 1,
+        "International": 75,
         "Movies": 18,
         "Music": 14,
         "Entertainment": 12,
         "Documentary": 11,
-        "Europe": 9,
-        "Kids": 6,
+        "Europe": 10,
+        "Kids": 7,
         "News": 6,
-        "A&E Networks": 2,
-        "Religious": 2
+        "A&E Networks": 3,
+        "Religious": 2,
+        "Business": 1,
+        "Canada": 1,
+        "Comedy": 1,
+        "Family": 1,
+        "United States": 2
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -8328,7 +8938,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 92,
         "programme_coverage": 0.538,
-        "guide_programmes": 6232,
+        "guide_programmes": 6204,
         "problem": ""
       },
       "issues": [],
@@ -8356,9 +8966,6 @@
         "FUELTV.pt@EMEA": [
           "FUEL TV (Backup 1)"
         ],
-        "KuriakosKids.pt@SD": [
-          "Kuriakos Kids (Backup 1)"
-        ],
         "KuriakosTV.pt@SD": [
           "Kuriakos TV (Backup 1)"
         ],
@@ -8375,32 +8982,41 @@
           "RTP Mundo (Backup 3)"
         ],
         "KuriakosMusic.pt@SD": [
-          "Kuriakos Music (1080p)"
+          "Kuriakos Music (Backup 1)"
         ],
         "KuriakosCine.pt@SD": [
-          "Kuriakos Cine (1080p)"
+          "Kuriakos Cine (Backup 1)"
+        ],
+        "KuriakosKids.pt@SD": [
+          "Kuriakos Kids (Backup 1)"
         ]
       },
       "groups": {
-        "Religious": 17,
+        "Religious": 16,
         "International": 11,
-        "International Backups": 10,
         "Europe": 9,
+        "International Backups": 6,
         "Music": 4,
         "Sports": 3,
         "Movies": 3,
         "Sports Backups": 2,
-        "News": 2
+        "News": 2,
+        "Religious Backups": 1,
+        "Music Backups": 1,
+        "Movies Backups": 1,
+        "Kids": 1,
+        "Kids Backups": 1
       },
       "non_canonical_groups": {},
       "categories": {
         "Sports": 5,
         "Religious": 17,
-        "International": 21,
+        "International": 17,
         "Europe": 9,
-        "Music": 4,
-        "Movies": 3,
-        "News": 2
+        "Music": 5,
+        "Movies": 4,
+        "News": 2,
+        "Kids": 2
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -8411,7 +9027,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 18,
         "programme_coverage": 0.3673,
-        "guide_programmes": 842,
+        "guide_programmes": 835,
         "problem": ""
       },
       "issues": [],
@@ -8437,22 +9053,29 @@
           "WRUA-DT1 (Tiva TV) (Backup 1)"
         ],
         "WKAQTV22.pr@HD": [
-          "WKAQ-TV 2.2 (1080p)"
+          "WKAQ-TV 2.2 (Backup 1)"
         ]
       },
       "groups": {
-        "Religious": 11,
+        "Religious": 8,
         "North America": 7,
         "International": 5,
         "Music": 4,
-        "North America Backups": 2
+        "NBC": 1,
+        "North America Backups": 1,
+        "International Backups": 1,
+        "Business": 1,
+        "Entertainment": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Religious": 11,
-        "North America": 9,
-        "International": 5,
-        "Music": 4
+        "NBC": 1,
+        "Religious": 8,
+        "North America": 8,
+        "International": 6,
+        "Music": 4,
+        "Business": 1,
+        "Entertainment": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -8553,18 +9176,24 @@
         ]
       },
       "groups": {
-        "Sports": 47,
+        "Sports": 44,
         "News Backups": 18,
         "Sports Backups": 12,
         "News": 10,
         "International": 6,
-        "International Backups": 3
+        "International Backups": 3,
+        "Cartoons": 1,
+        "Kids": 1,
+        "Religious": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Sports": 59,
+        "Sports": 56,
+        "Cartoons": 1,
         "News": 28,
-        "International": 9
+        "International": 9,
+        "Kids": 1,
+        "Religious": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -8575,7 +9204,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 13,
         "programme_coverage": 0.2131,
-        "guide_programmes": 416,
+        "guide_programmes": 415,
         "problem": ""
       },
       "issues": [],
@@ -8598,11 +9227,13 @@
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {},
       "groups": {
-        "Africa": 2
+        "Africa": 1,
+        "Religious": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Africa": 2
+        "Africa": 1,
+        "Religious": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -8644,70 +9275,77 @@
           "Digi Sport 2 (Backup 1)"
         ],
         "ColumnaTV.ro@SD": [
-          "Columna TV (720p)"
-        ],
-        "Mireasa.ro@SD": [
-          "Mireasa (720p)"
+          "Columna TV (Backup 1)"
         ],
         "EMITV.ro@SD": [
-          "EMI TV (576i)"
+          "EMI TV (Backup 1)"
         ],
         "RapsodiaTV.ro@SD": [
-          "Rapsodia TV (576p)"
+          "Rapsodia TV (Backup 1)"
         ],
         "ComedyPlay.ro@SD": [
-          "Comedy Play (720p)"
+          "Comedy Play (Backup 1)"
         ],
         "CredoTV.ro@SD": [
-          "Credo TV (1080p)"
+          "Credo TV (Backup 1)"
+        ],
+        "Mireasa.ro@SD": [
+          "Mireasa (Backup 1)"
         ]
       },
       "groups": {
-        "International": 41,
+        "International": 38,
         "Music": 32,
         "Europe": 29,
         "Sports": 18,
         "News": 15,
         "Lifestyle": 14,
         "Movies": 14,
-        "Sports Backups": 8,
         "Entertainment": 8,
         "Religious": 7,
         "Kids": 5,
         "Documentary": 4,
         "Comedy": 3,
+        "Sports Backups": 2,
         "Cartoons": 2,
         "A&E Networks": 2,
-        "Culture": 2
+        "Culture": 2,
+        "International Backups": 1,
+        "Music Backups": 1,
+        "Europe Backups": 1,
+        "Entertainment Backups": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Sports": 26,
+        "Sports": 20,
         "Lifestyle": 14,
         "Cartoons": 2,
-        "International": 41,
-        "Music": 32,
-        "Europe": 29,
+        "International": 39,
+        "Music": 33,
+        "Europe": 30,
         "News": 15,
         "Movies": 14,
-        "Entertainment": 8,
-        "Religious": 7,
+        "Entertainment": 9,
+        "Religious": 8,
         "Kids": 5,
         "Documentary": 4,
         "Comedy": 3,
         "A&E Networks": 2,
-        "Culture": 2
+        "Culture": 2,
+        "Business": 1,
+        "Education": 1,
+        "Series": 2
       },
       "out_of_order": 0,
       "dead_links": [],
       "epg": {
-        "declared_ids": 201,
+        "declared_ids": 196,
         "playlist_ids": 196,
         "matched_ids": 196,
         "coverage": 1.0,
         "ids_with_programmes": 101,
         "programme_coverage": 0.5153,
-        "guide_programmes": 5585,
+        "guide_programmes": 5572,
         "problem": ""
       },
       "issues": [],
@@ -8738,8 +9376,8 @@
         "BST.ru@SD": [
           "BST (1080p)"
         ],
-        "DumaTV.ru@SD": [
-          "Duma TV (720p)"
+        "TVBRICSRussian.ru@SD": [
+          "TV BRICS Russian (Backup 1)"
         ],
         "Channel12.ru@SD": [
           "12 \u043a\u0430\u043d\u0430\u043b"
@@ -8787,22 +9425,22 @@
         "Pobeda.ru@SD": [
           "Pobeda (Backup 1)"
         ],
-        "ShansonTV.ru": [
-          "Shanson TV (Backup 1)"
+        "StarFamily.ru@SD": [
+          "Star Family (Backup 1)"
         ]
       },
       "groups": {
-        "Europe": 91,
+        "Europe": 87,
         "International": 82,
         "Movies": 44,
         "News": 23,
         "Lifestyle": 20,
         "Music": 20,
-        "International Backups": 13,
         "Entertainment": 13,
         "Series": 12,
         "Sports": 10,
         "Documentary": 9,
+        "International Backups": 8,
         "Kids": 7,
         "Culture": 6,
         "Religious": 6,
@@ -8818,9 +9456,9 @@
         "Sports": 10,
         "Lifestyle": 22,
         "Cartoons": 4,
-        "Europe": 91,
-        "International": 95,
-        "Movies": 44,
+        "Europe": 88,
+        "International": 90,
+        "Movies": 45,
         "News": 28,
         "Music": 20,
         "Entertainment": 13,
@@ -8828,10 +9466,14 @@
         "Documentary": 9,
         "Kids": 7,
         "Culture": 6,
-        "Religious": 6,
-        "Business": 2,
+        "Religious": 7,
+        "Business": 3,
         "Classic TV": 2,
-        "Family": 2
+        "Family": 2,
+        "A&E Networks": 1,
+        "Comedy": 1,
+        "Legislative": 1,
+        "Other": 2
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -8842,7 +9484,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 37,
         "programme_coverage": 0.1104,
-        "guide_programmes": 2280,
+        "guide_programmes": 2219,
         "problem": ""
       },
       "issues": [],
@@ -8864,22 +9506,28 @@
       "missing_tvg_id": 0,
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {
-        "KC2.rw@SD": [
-          "KC2 (Backup 1)"
-        ],
         "RwandaTV.rw@SD": [
           "Rwanda TV (Backup 1)"
+        ],
+        "KC2.rw@SD": [
+          "KC2 (Backup 1)"
         ]
       },
       "groups": {
-        "International": 6,
+        "International": 3,
         "Music": 2,
-        "Entertainment Backups": 2
+        "Sports": 1,
+        "International Backups": 1,
+        "Africa": 1,
+        "Entertainment": 1,
+        "Entertainment Backups": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "International": 6,
+        "Sports": 1,
+        "International": 4,
         "Music": 2,
+        "Africa": 1,
         "Entertainment": 2
       },
       "out_of_order": 0,
@@ -8996,11 +9644,13 @@
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {},
       "groups": {
-        "International": 2
+        "Sports": 1,
+        "International": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "International": 2
+        "Sports": 1,
+        "International": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -9041,9 +9691,6 @@
         "AlkhuzamaRadio.sa@SD": [
           "Alkhuzama Radio (Backup 1)"
         ],
-        "AtfalMawahebTV.sa@SD": [
-          "Atfal & Mawaheb TV (Backup 1)"
-        ],
         "HolyQuranRadio.sa@SD": [
           "Holy Quran Radio (Backup 1)"
         ],
@@ -9073,20 +9720,23 @@
           "LBC (Backup 1)"
         ],
         "AlEkhbariya.sa@SD": [
-          "Al Ekhbariya (1080p)"
+          "Al Ekhbariya (Backup 1)"
         ],
         "AlHadath.sa@SD": [
           "Al Arabiya Al Hadath (1080p) [Not 24/7]"
         ],
         "MBCMasrDrama.sa@SD": [
-          "MBC Masr Drama (1080p)"
+          "MBC Masr Drama (Backup 1)"
+        ],
+        "AtfalMawahebTV.sa@SD": [
+          "Atfal & Mawaheb TV (Backup 1)"
         ]
       },
       "groups": {
-        "Music": 21,
+        "Music": 18,
         "Religious": 13,
-        "Music Backups": 9,
         "International": 8,
+        "Music Backups": 6,
         "Movies": 6,
         "News": 6,
         "Religious Backups": 4,
@@ -9095,20 +9745,29 @@
         "Asia": 2,
         "Documentary": 2,
         "Entertainment": 2,
-        "Series": 2
+        "Series": 2,
+        "News Backups": 1,
+        "Entertainment Backups": 1,
+        "Classic TV": 1,
+        "Culture": 1,
+        "Kids": 1,
+        "Kids Backups": 1
       },
       "non_canonical_groups": {},
       "categories": {
         "Sports": 3,
-        "Music": 30,
+        "Music": 24,
         "Religious": 17,
         "International": 10,
         "Movies": 6,
-        "News": 6,
+        "News": 7,
         "Asia": 2,
         "Documentary": 2,
-        "Entertainment": 2,
-        "Series": 2
+        "Entertainment": 3,
+        "Series": 2,
+        "Classic TV": 1,
+        "Culture": 1,
+        "Kids": 2
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -9142,13 +9801,17 @@
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {},
       "groups": {
-        "Religious": 4,
-        "International": 2
+        "International": 2,
+        "Religious": 2,
+        "Africa": 1,
+        "Music": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Religious": 4,
-        "International": 2
+        "International": 2,
+        "Religious": 2,
+        "Africa": 1,
+        "Music": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -9188,27 +9851,37 @@
         ]
       },
       "groups": {
-        "International": 15,
+        "International": 10,
         "Europe": 7,
         "Music": 6,
-        "Music Backups": 1
+        "Sports": 1,
+        "Lifestyle": 1,
+        "Music Backups": 1,
+        "News": 1,
+        "Religious": 1,
+        "Series": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "International": 15,
+        "Sports": 1,
+        "Lifestyle": 1,
+        "International": 10,
         "Europe": 7,
-        "Music": 7
+        "Music": 7,
+        "News": 1,
+        "Religious": 1,
+        "Series": 1
       },
       "out_of_order": 0,
       "dead_links": [],
       "epg": {
-        "declared_ids": 29,
+        "declared_ids": 28,
         "playlist_ids": 28,
         "matched_ids": 28,
         "coverage": 1.0,
         "ids_with_programmes": 13,
         "programme_coverage": 0.4643,
-        "guide_programmes": 929,
+        "guide_programmes": 931,
         "problem": ""
       },
       "issues": [],
@@ -9276,31 +9949,39 @@
           "ZooMoo Asia (1080p)"
         ],
         "ChannelU.sg@SD": [
-          "Channel U (720p)"
+          "Channel U (Backup 1)"
         ],
         "CNAInternational.sg@SD": [
-          "CNA International (1080p)"
+          "CNA International (Backup 1)"
         ]
       },
       "groups": {
-        "Movies": 9,
+        "Movies": 6,
         "Cartoons": 5,
         "International": 5,
-        "International Backups": 4,
         "Asia": 3,
         "Entertainment": 3,
+        "International Backups": 2,
         "Documentary": 2,
-        "News": 2
+        "News": 2,
+        "Lifestyle": 1,
+        "NBC": 1,
+        "Entertainment Backups": 1,
+        "News Backups": 1,
+        "A&E Networks": 1
       },
       "non_canonical_groups": {},
       "categories": {
+        "Lifestyle": 1,
+        "NBC": 1,
         "Cartoons": 5,
-        "Movies": 9,
-        "International": 9,
+        "Movies": 6,
+        "International": 7,
         "Asia": 3,
-        "Entertainment": 3,
+        "Entertainment": 4,
         "Documentary": 2,
-        "News": 2
+        "News": 3,
+        "A&E Networks": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -9311,7 +9992,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 10,
         "programme_coverage": 0.3571,
-        "guide_programmes": 749,
+        "guide_programmes": 743,
         "problem": ""
       },
       "issues": [],
@@ -9334,11 +10015,19 @@
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {},
       "groups": {
-        "Religious": 5
+        "Entertainment": 1,
+        "Kids": 1,
+        "Movies": 1,
+        "Music": 1,
+        "Religious": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Religious": 5
+        "Entertainment": 1,
+        "Kids": 1,
+        "Movies": 1,
+        "Music": 1,
+        "Religious": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -9359,9 +10048,9 @@
     },
     {
       "file": "playlists/countries/Slovakia.m3u",
-      "entries": 57,
+      "entries": 58,
       "sanctioned_notice": 0,
-      "unique_urls": 57,
+      "unique_urls": 58,
       "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Slovakia.xml"
@@ -9373,6 +10062,9 @@
       "missing_tvg_id": 0,
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {
+        "TVCentral.sk@SD": [
+          "TV Central (Backup 1)"
+        ],
         "TV8.sk@SD": [
           "TV8"
         ],
@@ -9385,42 +10077,60 @@
           ":24 (Backup 2)",
           ":24 (Backup 3)",
           ":24 (Backup 4)"
-        ],
-        "TVCentral.sk@SD": [
-          "TV Central (Backup 1)"
         ]
       },
       "groups": {
-        "Europe": 27,
-        "International": 15,
-        "News Backups": 5,
+        "Europe": 22,
+        "International": 16,
+        "News Backups": 4,
         "Sports": 3,
         "Kids": 3,
         "Kids Backups": 2,
-        "News": 2
+        "News": 2,
+        "Europe Backups": 1,
+        "Comedy": 1,
+        "Documentary": 1,
+        "Entertainment": 1,
+        "Legislative": 1,
+        "Religious": 1
       },
       "non_canonical_groups": {},
       "categories": {
         "Sports": 3,
-        "Europe": 27,
-        "International": 15,
+        "Europe": 23,
+        "International": 16,
         "Kids": 5,
-        "News": 7
+        "News": 6,
+        "Comedy": 1,
+        "Documentary": 1,
+        "Entertainment": 1,
+        "Legislative": 1,
+        "Religious": 1
       },
       "out_of_order": 0,
-      "dead_links": [],
+      "dead_links": [
+        {
+          "name": "NR SR",
+          "url": "https://sktv.mxnticek.eu/new/stream.php?ch=NR%20SR",
+          "reason": "deep check: offline (html page, not a stream)"
+        }
+      ],
       "epg": {
         "declared_ids": 49,
-        "playlist_ids": 49,
+        "playlist_ids": 50,
         "matched_ids": 49,
-        "coverage": 1.0,
+        "coverage": 0.98,
         "ids_with_programmes": 5,
-        "programme_coverage": 0.102,
-        "guide_programmes": 594,
+        "programme_coverage": 0.1,
+        "guide_programmes": 577,
         "problem": ""
       },
-      "issues": [],
-      "warnings": []
+      "issues": [
+        "1 published link(s) confirmed dead by the last deep check"
+      ],
+      "warnings": [
+        "the advertised guide declares 49 of 50 playlist ids; the next EPG build adds the rest"
+      ]
     },
     {
       "file": "playlists/countries/Slovenia.m3u",
@@ -9521,24 +10231,29 @@
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {
         "WildEarth.za@SD": [
-          "WildEarth (Backup 4)",
-          "WildEarth (1080p)"
+          "WildEarth (Backup 3)",
+          "WildEarth (Backup 4)"
         ]
       },
       "groups": {
-        "Religious": 7,
         "Entertainment": 4,
+        "Religious": 4,
         "News": 3,
         "Lifestyle Backups": 2,
-        "International": 2
+        "International": 2,
+        "Sports": 1,
+        "Lifestyle": 1,
+        "Africa": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Lifestyle": 2,
-        "Religious": 7,
+        "Sports": 1,
+        "Lifestyle": 3,
         "Entertainment": 4,
+        "Religious": 4,
         "News": 3,
-        "International": 2
+        "International": 2,
+        "Africa": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -9549,7 +10264,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 8,
         "programme_coverage": 0.5,
-        "guide_programmes": 357,
+        "guide_programmes": 355,
         "problem": ""
       },
       "issues": [],
@@ -9571,6 +10286,9 @@
       "missing_tvg_id": 0,
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {
+        "CJOnStyle.kr@SD": [
+          "CJ OnStyle (Backup 1)"
+        ],
         "ArirangTV.kr": [
           "Arirang (Backup 1)",
           "Arirang (Backup 2)",
@@ -9598,9 +10316,6 @@
         "ArirangTV.kr@HD": [
           "Arirang TV HD (Backup 1)"
         ],
-        "CJOnStyle.kr@SD": [
-          "CJ OnStyle (Backup 1)"
-        ],
         "ArirangRadio.kr@SD": [
           "Arirang Radio (Backup 1)",
           "Arirang Radio (Backup 2)",
@@ -9609,50 +10324,59 @@
         ]
       },
       "groups": {
-        "International": 174,
+        "International": 169,
         "Lifestyle": 14,
         "Education": 7,
         "Asia": 6,
-        "News Backups": 6,
         "Sports": 5,
         "News": 5,
+        "News Backups": 5,
         "Religious": 4,
         "Music Backups": 4,
         "International Backups": 3,
         "Movies": 3,
         "Education Backups": 2,
         "Business": 2,
-        "Music": 2
+        "Music": 2,
+        "Lifestyle Backups": 1,
+        "Cartoons": 1,
+        "Documentary": 1,
+        "Entertainment": 1,
+        "Kids": 1,
+        "Legislative": 1
       },
       "non_canonical_groups": {},
       "categories": {
         "Sports": 5,
-        "Lifestyle": 14,
-        "International": 177,
+        "Lifestyle": 15,
+        "Cartoons": 1,
+        "International": 172,
         "Education": 9,
         "Asia": 6,
-        "News": 11,
+        "News": 10,
         "Religious": 4,
         "Movies": 3,
         "Business": 2,
-        "Music": 6
+        "Music": 6,
+        "Documentary": 1,
+        "Entertainment": 1,
+        "Kids": 1,
+        "Legislative": 1
       },
       "out_of_order": 0,
       "dead_links": [],
       "epg": {
-        "declared_ids": 218,
+        "declared_ids": 219,
         "playlist_ids": 219,
-        "matched_ids": 218,
-        "coverage": 0.9954,
+        "matched_ids": 219,
+        "coverage": 1.0,
         "ids_with_programmes": 9,
         "programme_coverage": 0.0411,
-        "guide_programmes": 649,
+        "guide_programmes": 646,
         "problem": ""
       },
       "issues": [],
-      "warnings": [
-        "the advertised guide declares 218 of 219 playlist ids; the next EPG build adds the rest"
-      ]
+      "warnings": []
     },
     {
       "file": "playlists/countries/South_Sudan.m3u",
@@ -9779,15 +10503,15 @@
         ]
       },
       "groups": {
-        "International": 268,
-        "Europe": 37,
+        "International": 261,
+        "Europe": 39,
         "Music": 32,
         "Sports": 26,
         "News": 26,
         "Movies": 25,
-        "International Backups": 20,
         "PBS": 19,
         "Andaluc\u00eda": 15,
+        "International Backups": 13,
         "Entertainment": 13,
         "C. Valenciana": 11,
         "Kids": 11,
@@ -9797,40 +10521,45 @@
         "Documentary": 8,
         "Catalu\u00f1a": 7,
         "Legislative": 6,
-        "Documentary Backups": 5,
-        "Sports Backups": 4
+        "Europe Backups": 5,
+        "Documentary Backups": 5
       },
       "non_canonical_groups": {},
       "categories": {
         "Sports": 30,
         "Lifestyle": 9,
+        "CBS": 1,
+        "NBC": 1,
         "Cartoons": 2,
         "PBS": 29,
-        "International": 288,
-        "Europe": 40,
+        "International": 274,
+        "Europe": 44,
         "Music": 32,
         "News": 28,
         "Movies": 27,
         "Andaluc\u00eda": 15,
-        "Entertainment": 13,
+        "Entertainment": 15,
         "C. Valenciana": 11,
-        "Kids": 11,
+        "Kids": 12,
         "Religious": 11,
         "Documentary": 13,
         "Catalu\u00f1a": 7,
         "Legislative": 6,
         "Canarias": 4,
         "Galicia": 6,
-        "Series": 4,
+        "Series": 5,
         "Business": 5,
         "C. de Madrid": 3,
-        "Culture": 3,
+        "Culture": 4,
+        "Classic TV": 1,
+        "Education": 1,
+        "Other": 1,
         "Generalistas": 2
       },
       "out_of_order": 0,
       "dead_links": [],
       "epg": {
-        "declared_ids": 546,
+        "declared_ids": 545,
         "playlist_ids": 545,
         "matched_ids": 545,
         "coverage": 1.0,
@@ -9859,17 +10588,22 @@
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {
         "TalentTV.lk@HD": [
-          "Talent TV (720p)"
+          "Talent TV (Backup 1)"
         ]
       },
       "groups": {
-        "International": 7,
-        "Sports Backups": 1
+        "International": 4,
+        "Sports": 1,
+        "Sports Backups": 1,
+        "Entertainment": 1,
+        "Religious": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Sports": 1,
-        "International": 7
+        "Sports": 2,
+        "International": 4,
+        "Entertainment": 1,
+        "Religious": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -9880,7 +10614,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 1,
         "programme_coverage": 0.1429,
-        "guide_programmes": 8,
+        "guide_programmes": 7,
         "problem": ""
       },
       "issues": [],
@@ -9950,11 +10684,13 @@
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {},
       "groups": {
-        "Culture": 2
+        "Culture": 1,
+        "Religious": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Culture": 2
+        "Culture": 1,
+        "Religious": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -10003,7 +10739,7 @@
         ]
       },
       "groups": {
-        "Entertainment": 62,
+        "Entertainment": 61,
         "Series": 46,
         "Movies": 37,
         "Comedy": 31,
@@ -10016,8 +10752,10 @@
         "Music": 10,
         "Classic TV": 5,
         "Europe": 5,
-        "International Backups": 4,
-        "News": 3
+        "International Backups": 3,
+        "News": 3,
+        "Entertainment Backups": 1,
+        "Culture": 1
       },
       "non_canonical_groups": {},
       "categories": {
@@ -10028,13 +10766,14 @@
         "Series": 46,
         "Movies": 37,
         "Comedy": 31,
-        "International": 20,
+        "International": 19,
         "Kids": 15,
         "Documentary": 13,
         "Music": 10,
         "Classic TV": 5,
         "Europe": 5,
-        "News": 3
+        "News": 3,
+        "Culture": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -10045,7 +10784,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 28,
         "programme_coverage": 0.0946,
-        "guide_programmes": 1088,
+        "guide_programmes": 1089,
         "problem": ""
       },
       "issues": [],
@@ -10084,7 +10823,7 @@
         ]
       },
       "groups": {
-        "International": 158,
+        "International": 156,
         "Entertainment": 9,
         "Movies": 9,
         "Sports": 8,
@@ -10097,14 +10836,16 @@
         "International Backups": 3,
         "Kids": 3,
         "Entertainment Backups": 2,
-        "Europe": 2
+        "Europe": 2,
+        "Business": 1,
+        "Weather": 1
       },
       "non_canonical_groups": {},
       "categories": {
         "Sports": 8,
         "Lifestyle": 5,
         "Cartoons": 3,
-        "International": 161,
+        "International": 159,
         "Entertainment": 11,
         "Movies": 9,
         "Documentary": 8,
@@ -10112,7 +10853,9 @@
         "Music": 4,
         "Religious": 4,
         "Kids": 3,
-        "Europe": 2
+        "Europe": 2,
+        "Business": 1,
+        "Weather": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -10123,7 +10866,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 10,
         "programme_coverage": 0.0455,
-        "guide_programmes": 816,
+        "guide_programmes": 813,
         "problem": ""
       },
       "issues": [],
@@ -10150,14 +10893,18 @@
         ]
       },
       "groups": {
-        "News": 8,
+        "News": 6,
         "Asia": 3,
-        "News Backups": 1
+        "Sports": 1,
+        "News Backups": 1,
+        "Family": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "News": 9,
-        "Asia": 3
+        "Sports": 1,
+        "News": 7,
+        "Asia": 3,
+        "Family": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -10191,13 +10938,19 @@
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {},
       "groups": {
-        "Asia": 9,
-        "Religious": 5
+        "Asia": 6,
+        "Religious": 5,
+        "Entertainment": 1,
+        "International": 1,
+        "News": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Asia": 9,
-        "Religious": 5
+        "Asia": 6,
+        "Religious": 5,
+        "Entertainment": 1,
+        "International": 1,
+        "News": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -10208,7 +10961,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 2,
         "programme_coverage": 0.1429,
-        "guide_programmes": 182,
+        "guide_programmes": 184,
         "problem": ""
       },
       "issues": [],
@@ -10231,11 +10984,13 @@
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {},
       "groups": {
-        "Asia": 3
+        "Asia": 2,
+        "Sports": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Asia": 3
+        "Sports": 1,
+        "Asia": 2
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -10311,8 +11066,11 @@
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {
         "ThaiPBS.th@SD": [
-          "Thai PBS (Backup 2)",
-          "Thai PBS (1080p) [Not 24/7]"
+          "Thai PBS (Backup 1)",
+          "Thai PBS (Backup 2)"
+        ],
+        "MCOTHD.th@SD": [
+          "MCOT HD (Backup 1)"
         ],
         "DLTV10.th@SD": [
           "DLTV 10 (Backup 1)"
@@ -10332,9 +11090,6 @@
         "DLTV15.th@SD": [
           "DLTV 15 (Backup 1)"
         ],
-        "MCOTHD.th@SD": [
-          "MCOT HD (Backup 1)"
-        ],
         "News1.th@SD": [
           "News1 (576p)",
           "News1 (Backup 1)",
@@ -10349,29 +11104,36 @@
         ]
       },
       "groups": {
-        "International": 21,
+        "International": 18,
         "Education": 16,
         "DLTV": 9,
-        "Education Backups": 8,
         "Asia": 8,
+        "Education Backups": 6,
         "News": 5,
         "News Backups": 4,
         "Entertainment": 4,
         "Online TV": 3,
         "PBS Backups": 2,
-        "Religious": 2
+        "Religious": 2,
+        "Sports": 1,
+        "PBS": 1,
+        "International Backups": 1,
+        "Entertainment Backups": 1,
+        "Legislative": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "PBS": 2,
-        "International": 21,
-        "Education": 24,
+        "Sports": 1,
+        "PBS": 3,
+        "International": 19,
+        "Education": 22,
         "DLTV": 9,
         "Asia": 8,
         "News": 9,
-        "Entertainment": 4,
+        "Entertainment": 5,
         "Online TV": 3,
-        "Religious": 2
+        "Religious": 2,
+        "Legislative": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -10382,7 +11144,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 2,
         "programme_coverage": 0.0299,
-        "guide_programmes": 106,
+        "guide_programmes": 105,
         "problem": ""
       },
       "issues": [],
@@ -10405,13 +11167,19 @@
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {},
       "groups": {
-        "News": 5,
-        "Entertainment": 2
+        "Entertainment": 2,
+        "News": 2,
+        "Business": 1,
+        "International": 1,
+        "Religious": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "News": 5,
-        "Entertainment": 2
+        "Entertainment": 2,
+        "News": 2,
+        "Business": 1,
+        "International": 1,
+        "Religious": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -10447,13 +11215,17 @@
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {},
       "groups": {
-        "Religious": 5,
-        "Music": 2
+        "Religious": 3,
+        "Music": 2,
+        "Lifestyle": 1,
+        "Entertainment": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Religious": 5,
-        "Music": 2
+        "Lifestyle": 1,
+        "Religious": 3,
+        "Music": 2,
+        "Entertainment": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -10487,13 +11259,17 @@
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {},
       "groups": {
-        "International": 7,
-        "Africa": 2
+        "International": 5,
+        "Africa": 2,
+        "Music": 1,
+        "News": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "International": 7,
-        "Africa": 2
+        "International": 5,
+        "Africa": 2,
+        "Music": 1,
+        "News": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -10532,9 +11308,6 @@
         "premiumtv.turkey.atv": [
           "aTV (Backup 1)"
         ],
-        "BloombergHT.tr@SD": [
-          "Bloomberg HT (Backup 1)"
-        ],
         "Kanal23.tr@SD": [
           "Kanal 23 (Backup 1)"
         ],
@@ -10556,9 +11329,6 @@
         "PowerTV.tr@SD": [
           "Power TV (Turkiye) (1080p)"
         ],
-        "PowerTurkAkustik.tr@SD": [
-          "PowerTurk Akustik (1080p)"
-        ],
         "KralPopTV.tr@SD": [
           "KRAL Pop TV (Backup 1)"
         ],
@@ -10573,16 +11343,22 @@
         ],
         "NOW.tr@SD": [
           "NOW (Backup 1)"
+        ],
+        "BloombergHT.tr@SD": [
+          "Bloomberg HT (Backup 1)"
+        ],
+        "PowerTurkAkustik.tr@SD": [
+          "Power T\u00fcrk Akustik"
         ]
       },
       "groups": {
-        "International": 81,
+        "International": 77,
         "News": 24,
         "Asia": 22,
         "Music": 13,
         "Sports": 9,
         "Entertainment": 7,
-        "International Backups": 6,
+        "International Backups": 5,
         "Culture": 5,
         "Religious": 5,
         "Lifestyle": 3,
@@ -10591,14 +11367,19 @@
         "Cartoons": 2,
         "News Backups": 2,
         "Music Backups": 2,
-        "Movies": 2
+        "Movies": 2,
+        "NBC": 1,
+        "Business": 1,
+        "Business Backups": 1,
+        "Education": 1
       },
       "non_canonical_groups": {},
       "categories": {
         "Sports": 9,
         "Lifestyle": 3,
+        "NBC": 1,
         "Cartoons": 2,
-        "International": 87,
+        "International": 82,
         "News": 26,
         "Asia": 22,
         "Music": 15,
@@ -10606,7 +11387,10 @@
         "Culture": 5,
         "Religious": 5,
         "Kids": 3,
-        "Movies": 2
+        "Movies": 2,
+        "Business": 2,
+        "Education": 1,
+        "Other": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -10617,7 +11401,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 46,
         "programme_coverage": 0.2659,
-        "guide_programmes": 2583,
+        "guide_programmes": 2590,
         "problem": ""
       },
       "issues": [],
@@ -10639,6 +11423,9 @@
       "missing_tvg_id": 0,
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {
+        "TurkmenistanSport.tm@SD": [
+          "Turkmenistan Sport (Backup 1)"
+        ],
         "AltynAsyr.tm@SD": [
           "Altyn Asyr (Backup 1)"
         ],
@@ -10648,29 +11435,38 @@
         "Asgabat.tm@SD": [
           "Asgabat (Backup 1)"
         ],
-        "Miras.tm@SD": [
-          "Miras (Backup 1)"
-        ],
-        "TurkmenOwazy.tm@SD": [
-          "Turkmen Owazy (Backup 1)"
-        ],
         "Turkmenistan.tm@SD": [
           "Turkmenistan (Backup 1)"
         ],
-        "TurkmenistanSport.tm@SD": [
-          "Turkmenistan Sport (Backup 1)"
+        "Miras.tm@SD": [
+          "Miras (Backup 1)"
         ],
         "Yaslyk.tm@SD": [
           "Yaslyk (Backup 1)"
+        ],
+        "TurkmenOwazy.tm@SD": [
+          "Turkmen Owazy (Backup 1)"
         ]
       },
       "groups": {
-        "International": 8,
-        "International Backups": 8
+        "International": 4,
+        "International Backups": 4,
+        "Sports": 1,
+        "Sports Backups": 1,
+        "Culture": 1,
+        "Culture Backups": 1,
+        "Education": 1,
+        "Education Backups": 1,
+        "Music": 1,
+        "Music Backups": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "International": 16
+        "Sports": 2,
+        "International": 8,
+        "Culture": 2,
+        "Education": 2,
+        "Music": 2
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -10741,6 +11537,9 @@
         "CNBCEurope.uk@SD": [
           "CNBC Europe (Backup 1)"
         ],
+        "MrBeanAnimated.uk@English": [
+          "Mr Bean Animated (Backup 1)"
+        ],
         "64305451fc3be5947773c339-63894c1965b848bf2c8a7800": [
           "5-Minute Crafts (Backup 1)"
         ],
@@ -10771,19 +11570,16 @@
         ],
         "64305451fc3be5947773c339-69011e71d320237a5a2d9f63": [
           "INTER 24/7 (Backup 3)"
-        ],
-        "MrBeanAnimated.uk@English": [
-          "Mr Bean Animated (Backup 1)"
         ]
       },
       "groups": {
-        "United Kingdom": 287,
+        "United Kingdom": 283,
         "Sports": 44,
         "News": 40,
         "Movies": 33,
         "Lifestyle": 32,
-        "United Kingdom Backups": 32,
-        "Music": 30,
+        "Music": 31,
+        "United Kingdom Backups": 30,
         "Religious": 30,
         "Entertainment": 25,
         "News Backups": 23,
@@ -10803,12 +11599,13 @@
         "Sports": 52,
         "Lifestyle": 39,
         "NBC": 4,
-        "Cartoons": 17,
+        "Cartoons": 18,
+        "PBS": 1,
         "Game Shows": 5,
-        "United Kingdom": 319,
+        "United Kingdom": 313,
         "News": 63,
         "Movies": 39,
-        "Music": 49,
+        "Music": 50,
         "Religious": 33,
         "Entertainment": 29,
         "A&E Networks": 25,
@@ -10820,19 +11617,20 @@
         "Aria Web Channels": 3,
         "Business": 3,
         "Education": 2,
-        "Series": 2,
-        "Comedy": 2
+        "Series": 3,
+        "Comedy": 3,
+        "Culture": 1
       },
       "out_of_order": 0,
       "dead_links": [],
       "epg": {
-        "declared_ids": 638,
+        "declared_ids": 637,
         "playlist_ids": 637,
         "matched_ids": 637,
         "coverage": 1.0,
         "ids_with_programmes": 104,
         "programme_coverage": 0.1633,
-        "guide_programmes": 6861,
+        "guide_programmes": 6790,
         "problem": ""
       },
       "issues": [],
@@ -11014,19 +11812,17 @@
       "out_of_order": 0,
       "dead_links": [],
       "epg": {
-        "declared_ids": 2902,
+        "declared_ids": 2931,
         "playlist_ids": 2931,
-        "matched_ids": 2896,
-        "coverage": 0.9881,
-        "ids_with_programmes": 1249,
-        "programme_coverage": 0.4261,
-        "guide_programmes": 48479,
+        "matched_ids": 2931,
+        "coverage": 1.0,
+        "ids_with_programmes": 1262,
+        "programme_coverage": 0.4306,
+        "guide_programmes": 48580,
         "problem": ""
       },
       "issues": [],
-      "warnings": [
-        "the advertised guide declares 2902 of 2931 playlist ids; the next EPG build adds the rest"
-      ]
+      "warnings": []
     },
     {
       "file": "playlists/countries/Uganda.m3u",
@@ -11066,7 +11862,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 1,
         "programme_coverage": 0.0588,
-        "guide_programmes": 60,
+        "guide_programmes": 59,
         "problem": ""
       },
       "issues": [],
@@ -11105,8 +11901,8 @@
           "XSport \u24c8 (Backup 1)"
         ],
         "TVA.ua@SD": [
-          "\u0422\u0412\u0410 (\u0427\u0435\u0440\u043di\u0432\u0446i) (576p)",
-          "TVA (Ukraine) (576p)"
+          "TVA (Ukraine) (576p)",
+          "\u0422\u0412\u0410 (\u0427\u0435\u0440\u043di\u0432\u0446i) (Backup 1)"
         ],
         "24Kanal.ua@SD": [
           "24 Kanal (Backup 1)"
@@ -11119,42 +11915,47 @@
         ]
       },
       "groups": {
-        "International": 32,
+        "International": 30,
         "Europe": 24,
         "News": 14,
         "Movies": 7,
-        "International Backups": 6,
+        "International Backups": 5,
         "Entertainment": 5,
         "Lifestyle": 4,
         "Music": 4,
         "Sports": 3,
         "News Backups": 3,
         "Religious": 3,
-        "Kids": 2
+        "Kids": 2,
+        "Europe Backups": 1,
+        "Documentary": 1,
+        "Legislative": 1
       },
       "non_canonical_groups": {},
       "categories": {
         "Sports": 3,
         "Lifestyle": 4,
-        "International": 38,
-        "Europe": 24,
+        "International": 35,
+        "Europe": 25,
         "News": 17,
         "Movies": 7,
         "Entertainment": 5,
         "Music": 4,
         "Religious": 3,
-        "Kids": 2
+        "Kids": 2,
+        "Documentary": 1,
+        "Legislative": 1
       },
       "out_of_order": 0,
       "dead_links": [],
       "epg": {
-        "declared_ids": 97,
+        "declared_ids": 96,
         "playlist_ids": 96,
         "matched_ids": 96,
         "coverage": 1.0,
         "ids_with_programmes": 5,
         "programme_coverage": 0.0521,
-        "guide_programmes": 181,
+        "guide_programmes": 176,
         "problem": ""
       },
       "issues": [],
@@ -11176,18 +11977,18 @@
       "missing_tvg_id": 0,
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {
+        "CartoonNetworkArabic.ae@SD": [
+          "Cartoon Network Arabic (Backup 1)"
+        ],
+        "MBCPersia.ae@SD": [
+          "MBC Persia (Backup 1)"
+        ],
         "Alarabiya.ae@SD": [
           "Alarabiya (Backup 1)",
           "Alarabiya (Backup 2)"
         ],
         "SkyNewsArabia.ae@HD": [
           "Sky News Arabia (Backup 1)"
-        ],
-        "CartoonNetworkArabic.ae@SD": [
-          "Cartoon Network Arabic (Backup 1)"
-        ],
-        "MBCPersia.ae@SD": [
-          "MBC Persia (Backup 1)"
         ],
         "PeaceTVBangla.ae@SD": [
           "Peace TV Bangla (Backup 1)",
@@ -11211,32 +12012,42 @@
         ]
       },
       "groups": {
-        "International": 18,
+        "International": 14,
         "Entertainment": 8,
-        "Religious Backups": 8,
         "Movies": 7,
         "News": 7,
         "Religious": 7,
+        "Religious Backups": 6,
         "Music": 6,
         "Kids": 4,
         "Cartoons": 3,
         "News Backups": 3,
         "Music Backups": 2,
         "Documentary": 2,
-        "Family": 2
+        "Family": 2,
+        "Lifestyle": 1,
+        "NBC": 1,
+        "Cartoons Backups": 1,
+        "Entertainment Backups": 1,
+        "Business": 1,
+        "Culture": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Cartoons": 3,
-        "International": 18,
-        "Entertainment": 8,
+        "Lifestyle": 1,
+        "NBC": 1,
+        "Cartoons": 4,
+        "International": 14,
+        "Entertainment": 9,
         "Movies": 7,
         "News": 10,
-        "Religious": 15,
+        "Religious": 13,
         "Music": 8,
         "Kids": 4,
         "Documentary": 2,
-        "Family": 2
+        "Family": 2,
+        "Business": 1,
+        "Culture": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -11247,7 +12058,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 4,
         "programme_coverage": 0.0625,
-        "guide_programmes": 194,
+        "guide_programmes": 192,
         "problem": ""
       },
       "issues": [],
@@ -11274,16 +12085,22 @@
         ]
       },
       "groups": {
-        "Religious": 6,
+        "Religious": 3,
         "Sports": 2,
         "International": 2,
-        "Religious Backups": 1
+        "Religious Backups": 1,
+        "Entertainment": 1,
+        "Music": 1,
+        "South America": 1
       },
       "non_canonical_groups": {},
       "categories": {
         "Sports": 2,
-        "Religious": 7,
-        "International": 2
+        "Religious": 4,
+        "International": 2,
+        "Entertainment": 1,
+        "Music": 1,
+        "South America": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -11294,7 +12111,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 1,
         "programme_coverage": 0.1,
-        "guide_programmes": 38,
+        "guide_programmes": 37,
         "problem": ""
       },
       "issues": [],
@@ -11316,24 +12133,26 @@
       "missing_tvg_id": 0,
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {
+        "Kinoteatr.uz@SD": [
+          "Kinoteatr (Backup 1)"
+        ],
         "Navo.uz@SD": [
           "Navo (Backup 1)"
-        ],
-        "Kinoteatr.uz@SD": [
-          "Kinoteatr (1080p)"
         ]
       },
       "groups": {
         "Asia": 17,
         "International": 3,
-        "Asia Backups": 2,
-        "Movies": 2
+        "Movies": 2,
+        "Movies Backups": 1,
+        "Other Backups": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Asia": 19,
+        "Asia": 17,
         "International": 3,
-        "Movies": 2
+        "Movies": 3,
+        "Other": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -11419,7 +12238,7 @@
         ]
       },
       "groups": {
-        "International": 24,
+        "International": 21,
         "South America": 10,
         "Entertainment": 8,
         "News": 4,
@@ -11429,19 +12248,25 @@
         "Sports": 2,
         "Lifestyle": 2,
         "News Backups": 2,
-        "Culture": 2
+        "Culture": 2,
+        "Cartoons": 1,
+        "Kids": 1,
+        "Religious": 1
       },
       "non_canonical_groups": {},
       "categories": {
         "Sports": 2,
         "Lifestyle": 2,
-        "International": 27,
+        "Cartoons": 1,
+        "International": 24,
         "South America": 10,
         "Entertainment": 8,
         "News": 6,
         "Education": 3,
         "Music": 3,
-        "Culture": 2
+        "Culture": 2,
+        "Kids": 1,
+        "Religious": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -11452,7 +12277,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 3,
         "programme_coverage": 0.0517,
-        "guide_programmes": 219,
+        "guide_programmes": 218,
         "problem": ""
       },
       "issues": [],
@@ -11510,7 +12335,7 @@
         ]
       },
       "groups": {
-        "International": 47,
+        "International": 45,
         "Asia": 20,
         "Lifestyle": 7,
         "Entertainment": 6,
@@ -11522,13 +12347,15 @@
         "Education": 2,
         "Kids": 2,
         "News": 2,
-        "Series": 2
+        "Series": 2,
+        "Business": 1,
+        "Movies": 1
       },
       "non_canonical_groups": {},
       "categories": {
         "Sports": 5,
         "Lifestyle": 7,
-        "International": 50,
+        "International": 48,
         "Asia": 20,
         "Entertainment": 8,
         "Culture": 3,
@@ -11536,24 +12363,24 @@
         "Education": 2,
         "Kids": 2,
         "News": 2,
-        "Series": 2
+        "Series": 2,
+        "Business": 1,
+        "Movies": 1
       },
       "out_of_order": 0,
       "dead_links": [],
       "epg": {
-        "declared_ids": 89,
+        "declared_ids": 92,
         "playlist_ids": 92,
-        "matched_ids": 87,
-        "coverage": 0.9457,
-        "ids_with_programmes": 49,
-        "programme_coverage": 0.5326,
-        "guide_programmes": 1217,
+        "matched_ids": 92,
+        "coverage": 1.0,
+        "ids_with_programmes": 53,
+        "programme_coverage": 0.5761,
+        "guide_programmes": 1481,
         "problem": ""
       },
       "issues": [],
-      "warnings": [
-        "the advertised guide declares 89 of 92 playlist ids; the next EPG build adds the rest"
-      ]
+      "warnings": []
     },
     {
       "file": "playlists/countries/Western_Sahara.m3u",
@@ -11579,11 +12406,12 @@
       },
       "groups": {
         "Int. \u00c1frica Backups": 3,
-        "Int. \u00c1frica": 1
+        "Other": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Int. \u00c1frica": 4
+        "Other": 1,
+        "Int. \u00c1frica": 3
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -11619,11 +12447,17 @@
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {},
       "groups": {
-        "International": 7
+        "International": 4,
+        "Culture": 1,
+        "News": 1,
+        "Religious": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "International": 7
+        "International": 4,
+        "Culture": 1,
+        "News": 1,
+        "Religious": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -11858,19 +12692,17 @@
       "out_of_order": 0,
       "dead_links": [],
       "epg": {
-        "declared_ids": 2902,
+        "declared_ids": 2931,
         "playlist_ids": 2931,
-        "matched_ids": 2896,
-        "coverage": 0.9881,
-        "ids_with_programmes": 1249,
-        "programme_coverage": 0.4261,
-        "guide_programmes": 48479,
+        "matched_ids": 2931,
+        "coverage": 1.0,
+        "ids_with_programmes": 1262,
+        "programme_coverage": 0.4306,
+        "guide_programmes": 48580,
         "problem": ""
       },
       "issues": [],
-      "warnings": [
-        "the advertised guide declares 2902 of 2931 playlist ids; the next EPG build adds the rest"
-      ]
+      "warnings": []
     }
   ],
   "shelf": {
@@ -12315,7 +13147,7 @@
         "file": "categories/All/Sports.m3u",
         "scope": "World",
         "category": "Sports",
-        "channels": 810,
+        "channels": 811,
         "status": "ok"
       },
       {
@@ -12441,7 +13273,7 @@
         "file": "categories/All/International.m3u",
         "scope": "World",
         "category": "International",
-        "channels": 3311,
+        "channels": 3312,
         "status": "ok"
       },
       {
@@ -13152,6 +13984,13 @@
         "status": "ok"
       },
       {
+        "file": "categories/All/Int_Otros.m3u",
+        "scope": "World",
+        "category": "Int. Otros",
+        "channels": 7,
+        "status": "ok"
+      },
+      {
         "file": "categories/All/Religiosos.m3u",
         "scope": "World",
         "category": "Religiosos",
@@ -13162,13 +14001,6 @@
         "file": "categories/All/C_de_Madrid.m3u",
         "scope": "World",
         "category": "C. de Madrid",
-        "channels": 6,
-        "status": "ok"
-      },
-      {
-        "file": "categories/All/Int_Otros.m3u",
-        "scope": "World",
-        "category": "Int. Otros",
         "channels": 6,
         "status": "ok"
       },
@@ -13373,5 +14205,5 @@
     "issues": [],
     "note": "every shelf file matches the published order"
   },
-  "quarantine_entries": 693
+  "quarantine_entries": 691
 }
