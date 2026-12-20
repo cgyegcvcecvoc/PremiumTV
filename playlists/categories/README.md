@@ -1,22 +1,22 @@
 # Playlists by category
 
 - **Source playlist:** [`playlists/PremiumTV.m3u`](../PremiumTV.m3u)
-- **Rebuilt:** 2026-12-19 11:59 UTC
+- **Rebuilt:** 2026-12-20 12:04 UTC
 - **Category order:** Sports -> Lifestyle -> Fox Channels -> CBS -> NBC -> NBC Sports Channels -> Cartoons -> PBS -> Game Shows (each followed by its own Backups group), then the rest by size.
 
 | # | Category | Channels | With guide data | Playlist |
 |---|---|---:|---:|---|
-| 1 | Sports | 777 | 277 | [`Sports.m3u`](Sports.m3u) |
+| 1 | Sports | 775 | 276 | [`Sports.m3u`](Sports.m3u) |
 | 2 | Sports Backups | 311 | 230 | [`Sports_Backups.m3u`](Sports_Backups.m3u) |
 | 3 | Lifestyle | 634 | 211 | [`Lifestyle.m3u`](Lifestyle.m3u) |
 | 4 | Lifestyle Backups | 242 | 164 | [`Lifestyle_Backups.m3u`](Lifestyle_Backups.m3u) |
-| 5 | Fox Channels | 107 | 15 | [`Fox_Channels.m3u`](Fox_Channels.m3u) |
+| 5 | Fox Channels | 107 | 16 | [`Fox_Channels.m3u`](Fox_Channels.m3u) |
 | 6 | Fox Channels Backups | 18 | 18 | [`Fox_Channels_Backups.m3u`](Fox_Channels_Backups.m3u) |
 | 7 | CBS | 76 | 20 | [`CBS.m3u`](CBS.m3u) |
 | 8 | CBS Backups | 49 | 49 | [`CBS_Backups.m3u`](CBS_Backups.m3u) |
 | 9 | NBC | 127 | 39 | [`NBC.m3u`](NBC.m3u) |
 | 10 | NBC Backups | 37 | 30 | [`NBC_Backups.m3u`](NBC_Backups.m3u) |
-| 11 | NBC Sports Channels | 8 | 6 | [`NBC_Sports_Channels.m3u`](NBC_Sports_Channels.m3u) |
+| 11 | NBC Sports Channels | 8 | 7 | [`NBC_Sports_Channels.m3u`](NBC_Sports_Channels.m3u) |
 | 12 | NBC Sports Channels Backups | 5 | 5 | [`NBC_Sports_Channels_Backups.m3u`](NBC_Sports_Channels_Backups.m3u) |
 | 13 | Cartoons | 244 | 61 | [`Cartoons.m3u`](Cartoons.m3u) |
 | 14 | Cartoons Backups | 89 | 53 | [`Cartoons_Backups.m3u`](Cartoons_Backups.m3u) |
@@ -24,10 +24,10 @@
 | 16 | PBS Backups | 31 | 24 | [`PBS_Backups.m3u`](PBS_Backups.m3u) |
 | 17 | Game Shows | 48 | 19 | [`Game_Shows.m3u`](Game_Shows.m3u) |
 | 18 | Game Shows Backups | 58 | 45 | [`Game_Shows_Backups.m3u`](Game_Shows_Backups.m3u) |
-| 19 | International | 3195 | 433 | [`International.m3u`](International.m3u) |
+| 19 | International | 3195 | 432 | [`International.m3u`](International.m3u) |
 | 20 | International Backups | 390 | 144 | [`International_Backups.m3u`](International_Backups.m3u) |
 | 21 | News | 1133 | 279 | [`News.m3u`](News.m3u) |
-| 22 | News Backups | 416 | 243 | [`News_Backups.m3u`](News_Backups.m3u) |
+| 22 | News Backups | 416 | 242 | [`News_Backups.m3u`](News_Backups.m3u) |
 | 23 | Music | 1055 | 204 | [`Music.m3u`](Music.m3u) |
 | 24 | Music Backups | 293 | 169 | [`Music_Backups.m3u`](Music_Backups.m3u) |
 | 25 | Movies | 1024 | 281 | [`Movies.m3u`](Movies.m3u) |
@@ -40,18 +40,18 @@
 | 32 | Religious Backups | 94 | 23 | [`Religious_Backups.m3u`](Religious_Backups.m3u) |
 | 33 | Documentary | 425 | 141 | [`Documentary.m3u`](Documentary.m3u) |
 | 34 | Documentary Backups | 186 | 123 | [`Documentary_Backups.m3u`](Documentary_Backups.m3u) |
-| 35 | Europe | 414 | 68 | [`Europe.m3u`](Europe.m3u) |
+| 35 | Europe | 414 | 69 | [`Europe.m3u`](Europe.m3u) |
 | 36 | Europe Backups | 7 | 2 | [`Europe_Backups.m3u`](Europe_Backups.m3u) |
 | 37 | Canada | 345 | 32 | [`Canada.m3u`](Canada.m3u) |
 | 38 | Canada Backups | 53 | 16 | [`Canada_Backups.m3u`](Canada_Backups.m3u) |
-| 39 | Kids | 338 | 96 | [`Kids.m3u`](Kids.m3u) |
+| 39 | Kids | 338 | 98 | [`Kids.m3u`](Kids.m3u) |
 | 40 | Kids Backups | 118 | 70 | [`Kids_Backups.m3u`](Kids_Backups.m3u) |
 | 41 | United Kingdom | 285 | 12 | [`United_Kingdom.m3u`](United_Kingdom.m3u) |
 | 42 | United Kingdom Backups | 34 | 7 | [`United_Kingdom_Backups.m3u`](United_Kingdom_Backups.m3u) |
 | 43 | Asia | 274 | 69 | [`Asia.m3u`](Asia.m3u) |
 | 44 | South America | 251 | 34 | [`South_America.m3u`](South_America.m3u) |
 | 45 | South America Backups | 7 | 0 | [`South_America_Backups.m3u`](South_America_Backups.m3u) |
-| 46 | Series | 234 | 74 | [`Series.m3u`](Series.m3u) |
+| 46 | Series | 234 | 73 | [`Series.m3u`](Series.m3u) |
 | 47 | Series Backups | 201 | 170 | [`Series_Backups.m3u`](Series_Backups.m3u) |
 | 48 | North America | 163 | 10 | [`North_America.m3u`](North_America.m3u) |
 | 49 | North America Backups | 4 | 0 | [`North_America_Backups.m3u`](North_America_Backups.m3u) |
