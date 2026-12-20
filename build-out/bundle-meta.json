@@ -1,16 +1,16 @@
 {
-  "version": "1.1.39",
+  "version": "1.1.40",
   "library_scope": "usa",
   "preview_features": [],
-  "generated_utc": "2026-12-18 11:49 UTC",
+  "generated_utc": "2026-12-20 00:42 UTC",
   "playlist": "playlists/live/USA.m3u",
   "guide": "EPG/USA.xml",
-  "channel_count": 4258,
-  "group_count": 72,
-  "programme_count": 50576,
-  "guide_channels": 1198,
-  "window_start": 1797550436,
-  "window_end": 1798068600,
+  "channel_count": 4669,
+  "group_count": 74,
+  "programme_count": 39002,
+  "guide_channels": 1252,
+  "window_start": 1797636836,
+  "window_end": 1798155000,
   "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/live/USA.m3u",
   "guide_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/USA.xml",
   "raw_base": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main",
@@ -210,7 +210,7 @@
   },
   "live_schedule": {
     "schema": 1,
-    "generated_utc": "2026-12-18T11:35:13Z",
+    "generated_utc": "2026-12-19T11:59:13Z",
     "source": "Fixture names from the published playlist; verified kickoff times are unavailable.",
     "games": [
       {
@@ -223,12 +223,12 @@
         "kickoff_utc": null
       },
       {
-        "sport": "Cricket",
-        "league": "Cricket",
-        "home": "South Africa",
-        "away": "England",
-        "title": "South Africa vs. England",
-        "key": "cricket|england|southafrica",
+        "sport": "Soccer",
+        "league": "Australia A-League",
+        "home": "Brisbane Roar",
+        "away": "WS Wanderers",
+        "title": "Brisbane Roar vs. WS Wanderers",
+        "key": "soccer|brisbaneroar|wswanderers",
         "kickoff_utc": null
       }
     ]
@@ -864,7 +864,7 @@
   },
   "local_channels": {
     "schema": 2,
-    "generated_utc": "2026-12-18T11:38:00Z",
+    "generated_utc": "2026-12-19T01:05:31Z",
     "source": "playlists/live/USA.m3u",
     "reference": [
       "data/local-markets/us-tv-markets.csv",
@@ -1094,6 +1094,17 @@
         "longitude": -118.2813,
         "stations": [
           {
+            "callsign": "KCET",
+            "city": "Los Angeles",
+            "network": "PBS",
+            "name": "PBS KCET",
+            "channel_id": "PBS.us@KCET",
+            "chno": "",
+            "logo": "https://i.imgur.com/8c8isLj.png",
+            "url": "https://kcetdt.lls.pbs.org/kcetdt-hls_720p.m3u8",
+            "backup_urls": []
+          },
+          {
             "callsign": "KIIO",
             "city": "Los Angeles",
             "network": "",
@@ -1181,6 +1192,27 @@
             "chno": "",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Logo_UniM%C3%A1s_2021.svg/960px-Logo_UniM%C3%A1s_2021.svg.png",
             "url": "https://streaming-live-fcdn.api.prd.univisionnow.com/kftr/kftr.isml/hls/kftr.m3u8",
+            "backup_urls": []
+          }
+        ]
+      },
+      {
+        "id": "USPSP",
+        "city": "Palm Springs",
+        "state": "CA",
+        "state_name": "California",
+        "latitude": 33.8014,
+        "longitude": -116.5292,
+        "stations": [
+          {
+            "callsign": "KOCE",
+            "city": "Palm Springs",
+            "network": "",
+            "name": "World Channel KOCE-TV",
+            "channel_id": "WorldChannel.us@KOCETV",
+            "chno": "",
+            "logo": "https://worldchannel.org/static/images/logo-world-channel.png",
+            "url": "https://world.lls.pbs.org/index_720p.m3u8",
             "backup_urls": []
           }
         ]
@@ -3868,6 +3900,7 @@
           "USLAX",
           "USOAK",
           "USONT",
+          "USPSP",
           "USSAC",
           "USSBT",
           "USSAN",
@@ -10419,7 +10452,7 @@
       {
         "prefix": "922",
         "state": "CA",
-        "market": "",
+        "market": "USPSP",
         "latitude": 33.604,
         "longitude": -115.944
       },
@@ -10967,7 +11000,7 @@
         "state": "CA",
         "state_name": "California",
         "market": "USLAX",
-        "stations": 4,
+        "stations": 5,
         "latitude": 34.0337,
         "longitude": -118.2813
       },
@@ -10988,6 +11021,15 @@
         "stations": 1,
         "latitude": 34.0574,
         "longitude": -117.6404
+      },
+      {
+        "city": "Palm Springs",
+        "state": "CA",
+        "state_name": "California",
+        "market": "USPSP",
+        "stations": 1,
+        "latitude": 33.8014,
+        "longitude": -116.5292
       },
       {
         "city": "Sacramento",
@@ -11935,7 +11977,7 @@
         "longitude": -87.9529
       }
     ],
-    "market_count": 114,
-    "station_count": 155
+    "market_count": 115,
+    "station_count": 157
   }
 }
