@@ -1296,6 +1296,11 @@ SINGLETON_FOLDS: dict[str, str] = {
     "melbourne": "Australia",
     "sydney": "Australia",
     "localnow: my city": "Local TV",
+    # In the USA-only lists "Local TV" can hold one station (Boston 25) and its
+    # spare. A parent shelf keeps the station discoverable without spending a
+    # one-channel rail row on it; in the merged playlist Local TV has 30+ and
+    # keeps its own shelf.
+    "local tv": "News",
     # Local Now files ION Television under its own "Crime & Drama" rail. In the
     # merged playlist that label held ION alone, so it joins the Drama shelf
     # those same FAST crime and drama channels are published on.
@@ -1355,49 +1360,80 @@ def _fold_key(label: str) -> str:
     return base_category(label).strip().casefold().translate(_SMALL_CAPS)
 
 
+def _singleton_destination(group: str, counts: collections.Counter,
+                           notice_groups: set[str]) -> str | None:
+    """The existing shelf a one-channel group should move onto, or None.
+
+    A destination must already hold at least one channel: moving a lone channel
+    into an empty shelf would only rename the one-channel category. For a spare
+    feed the destination must be a Backups shelf, never a primary one, so
+    audit_backups.py still sees the primary/backup split it checks.
+    """
+    backup = is_backup_group(group)
+    target = SINGLETON_FOLDS.get(_fold_key(group))
+    candidates: list[str] = []
+    if target:
+        candidates.append(backup_group(target) if backup else target)
+    if backup:
+        if counts.get(backup_group(OTHER)):
+            candidates.append(backup_group(OTHER))
+        # No mapped Backups shelf exists in this list (the USA-only lists have
+        # no "Australia Backups"): join the largest existing Backups shelf.
+        candidates.extend(
+            name for _, name in sorted(
+                ((count, name) for name, count in counts.items()
+                 if count and name != group and name not in notice_groups
+                 and is_backup_group(name)),
+                reverse=True,
+            )
+        )
+    else:
+        if counts.get(OTHER):
+            candidates.append(OTHER)
+        # An unknown one-off label would otherwise stay a one-channel rail row.
+        # File it on the largest existing shelf, so the guarantee does not
+        # depend on a hand-maintained table staying ahead of the sources.
+        candidates.extend(
+            name for _, name in sorted(
+                ((count, name) for name, count in counts.items()
+                 if count and name not in (group, OTHER) and name not in notice_groups
+                 and not is_backup_group(name)),
+                reverse=True,
+            )
+        )
+    for item in candidates:
+        if item and item != group and counts.get(item):
+            return item
+    return None
+
+
 def fold_singleton_groups(channels: list) -> list[tuple[str, str]]:
-    """Move every one-channel category's channel onto a shelf it fits (1.1.37).
+    """Fold every one-channel category onto an existing shelf (1.1.37+).
 
     Returns the (from, to) pairs that moved, for an audit and the tests. The
     fold runs after the primary/backup split, so the channel's own name (and
-    any ``(Backup N)`` tag) is already final. Skips a curated category, ``Other``
-    itself and an entry the app is told to drop (the update notice): those are
-    not one-off upstream labels. A label with no entry in SINGLETON_FOLDS stays
-    put rather than being guessed at.
+    any ``(Backup N)`` tag) is already final. ``Other`` itself and an entry the
+    app is told to drop (the update notice) are the only exceptions.
+
+    This is structural, not an allowlist (issue #211). SINGLETON_FOLDS still
+    names the best shelf for the labels the sources use today; a label nobody
+    filed yet falls onto the largest existing shelf (or Backups shelf) instead
+    of shipping a one-channel rail group. The one case that cannot fold is a
+    playlist with no other shelf at all - a single-channel playlist.
     """
     counts = category_counts(channels)
+    notice_groups = {
+        channel.attrs.get("group-title", OTHER)
+        for channel in channels if is_app_notice(channel)
+    }
     moved: list[tuple[str, str]] = []
     for channel in channels:
         group = channel.attrs.get("group-title", OTHER)
         if counts.get(group) != 1:
             continue
-        if group in CURATED_CATEGORIES or group == OTHER:
+        if group == OTHER or is_app_notice(channel):
             continue
-        if is_app_notice(channel):
-            continue
-        target = SINGLETON_FOLDS.get(_fold_key(group))
-        if not target:
-            continue
-        # A destination that is empty here (a US list has no "Australia" shelf,
-        # for example) would just be a new one-channel category, so the channel
-        # falls back to Other, the bucket in every playlist that can absorb it.
-        backup = is_backup_group(group)
-        fallback = backup_group(OTHER) if counts.get(backup_group(OTHER)) else OTHER
-        candidates = []
-        if backup:
-            # A spare feed must stay in a Backups group; never fold it onto the
-            # primary shelf (audit_backups.py checks the shelf files against
-            # that split), so a lone backup falls through to the backup fallback.
-            if counts.get(backup_group(target)):
-                candidates.append(backup_group(target))
-        else:
-            candidates.append(target)
-        candidates.append(fallback)
-        destination = next(
-            (item for item in candidates
-             if item != group and (counts.get(item) or item in (OTHER, backup_group(OTHER)))),
-            None,
-        )
+        destination = _singleton_destination(group, counts, notice_groups)
         if not destination:
             continue
         channel.category = destination

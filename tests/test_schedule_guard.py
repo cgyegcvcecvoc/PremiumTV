@@ -9,6 +9,7 @@ from __future__ import annotations
 import datetime as dt
 import io
 import json
+import re
 import sys
 import tempfile
 import unittest
@@ -369,9 +370,15 @@ class CoverageTest(unittest.TestCase):
         self.assertAlmostEqual(slot.delay_minutes, 473.0, places=1)
 
     def test_slot_inside_the_grace_period_is_not_overdue_yet(self):
-        [slot] = self.states([self.slot()], [], now=at("2026-09-29T07:12:00Z"))
+        [slot] = self.states([self.slot()], [], now=at("2026-09-29T07:10:00Z"))
         self.assertEqual(slot.state, "due-soon")
         self.assertEqual(guard.overdue_slots([slot]), [])
+
+    def test_grace_ends_after_five_minutes(self):
+        # Issue #209: a due slot must be dispatched within minutes, not hours.
+        self.assertEqual(guard.GRACE_MINUTES, 5)
+        [slot] = self.states([self.slot()], [], now=at("2026-09-29T07:12:00Z"))
+        self.assertEqual(slot.state, "overdue")
 
     def test_a_run_inside_the_coverage_window_covers_its_slot(self):
         # 85 minutes late is a normal GitHub delay: still the same slot.
@@ -619,6 +626,30 @@ class ScheduledDispatchContractTest(unittest.TestCase):
             "7 3 * * *", "23 6 * * *", "41 9 * * *", "53 12 * * *",
             "41 16 * * *", "17 20 * * *", "29 23 * * *"])
         self.assertTrue(all(slot.timezone == "America/New_York" for slot in slots))
+
+    def test_the_guard_cron_checks_at_least_every_ten_minutes_off_peak(self):
+        # Issue #209: GitHub throttled the old 20-minute cron. The guard now has
+        # more off-peak minutes, so a due slot waits minutes instead of hours.
+        match = re.search(r'- cron: "([^"]+)"', self.WORKFLOW)
+        self.assertIsNotNone(match, "schedule-guard.yml has no cron entry")
+        spec = guard.parse_cron(match.group(1))
+        self.assertNotIn(0, spec.minutes, "the guard cron must avoid minute 0")
+        ordered = sorted(spec.minutes)
+        gaps = [b - a for a, b in zip(ordered, ordered[1:])]
+        gaps.append(60 - ordered[-1] + ordered[0])
+        self.assertLessEqual(max(gaps), 10)
+
+    def test_other_workflow_completions_also_wake_the_guard(self):
+        # Issue #209: keep push + workflow_run triggers and cover other data
+        # workflows that finish between two scrape slots.
+        self.assertIn("workflow_run:", self.WORKFLOW)
+        self.assertIn("push:", self.WORKFLOW)
+        for name in ("Scrape playlists", "Quick playlist update",
+                     "Deep link and guide check",
+                     "Build merged and country EPG guides",
+                     "Channel reports"):
+            with self.subTest(workflow=name):
+                self.assertIn(f"- {name}", self.WORKFLOW)
 
 
 class CatchUpLabelTest(unittest.TestCase):

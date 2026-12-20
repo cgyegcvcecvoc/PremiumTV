@@ -1,0 +1,107 @@
+"""Offline tests for scripts/triage_links.py (issue #210)."""
+import json
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
+import triage_links as triage  # noqa: E402
+
+PLAYLIST = """#EXTM3U
+#EXTINF:-1 tvg-id="Keep.us" group-title="News" tvg-country="US",Keep News
+https://live.example/keep.m3u8
+#EXTINF:-1 tvg-id="Retained.us" group-title="News" tvg-country="US",Retained Channel
+https://live.example/retained.m3u8
+"""
+
+POOL = """#EXTM3U
+#EXTINF:-1 tvg-id="Lost.us" group-title="News" tvg-country="US",Lost Channel
+https://pool.example/lost.m3u8
+#EXTINF:-1 tvg-id="Retained.us" group-title="News" tvg-country="US",Retained Channel
+https://pool.example/already-tried.m3u8
+"""
+
+REPORT = {
+    "run_id": "test-run",
+    "label": "manual test run",
+    "started_utc_iso": "2026-12-20T17:47:55Z",
+    "dead": [
+        {"name": "Keep News", "country": "USA", "source": "iptv-org",
+         "url": "https://dead.example/keep.m3u8", "reason": "HTTP 404"},
+        {"name": "Lost Channel", "country": "USA", "source": "free-tv",
+         "url": "https://dead.example/lost.m3u8", "reason": "HTTP 404"},
+    ],
+    "unverified": [
+        {"name": "Keep News", "country": "USA", "source": "iptv-org",
+         "url": "https://slow.example/keep.m3u8", "reason": "TimeoutError"},
+        {"name": "Retained Channel", "country": "USA", "source": "iptv-org",
+         "url": "https://live.example/retained.m3u8", "reason": "HTTP 429"},
+        {"name": "Gone Channel", "country": "USA", "source": "aria-plus",
+         "url": "https://slow.example/gone.m3u8", "reason": "HTTP 403"},
+    ],
+}
+
+
+class TriageTest(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.dir = Path(self.tmp.name)
+        self.playlist = self.dir / "PremiumTV.m3u"
+        self.playlist.write_text(PLAYLIST, encoding="utf-8")
+        self.pool = self.dir / "pool.m3u"
+        self.pool.write_text(POOL, encoding="utf-8")
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def summarize(self):
+        return triage.summarize(REPORT, self.playlist, [str(self.pool)])
+
+    def test_dead_links_are_split_into_kept_and_lost_stations(self):
+        summary = self.summarize()
+        self.assertEqual(summary["dead_total"], 2)
+        self.assertEqual(summary["dead_kept_by_other_link"], 1)
+        self.assertEqual(summary["dead_lost_entries"], 1)
+        self.assertEqual(summary["dead_lost_stations"], 1)
+        self.assertEqual(summary["dead_by_source"][0]["name"], "iptv-org")
+
+    def test_lost_station_gets_the_untried_pool_candidate(self):
+        summary = self.summarize()
+        self.assertEqual(summary["dead_lost_stations_with_candidates"], 1)
+        self.assertEqual(summary["lost_stations"][0]["name"], "Lost Channel")
+        self.assertEqual(summary["lost_stations"][0]["candidates"],
+                         ["https://pool.example/lost.m3u8"])
+
+    def test_unverified_retention_and_station_status_are_counted(self):
+        summary = self.summarize()
+        self.assertEqual(summary["unverified_total"], 3)
+        self.assertEqual(summary["unverified_retained_urls"], 1)
+        self.assertEqual(summary["unverified_station_kept"], 2)
+        self.assertEqual(summary["unverified_station_lost"], 1)
+        reasons = {row["name"]: row["count"] for row in summary["unverified_by_reason"]}
+        self.assertEqual(reasons, {"TimeoutError": 1, "HTTP 429": 1, "HTTP 403": 1})
+
+    def test_markdown_names_the_triage_steps(self):
+        markdown = triage.render_markdown(self.summarize())
+        self.assertIn("# Link triage", markdown)
+        self.assertIn("Lost Channel", markdown)
+        self.assertIn("https://pool.example/lost.m3u8", markdown)
+        self.assertIn("Confirmed-dead links (fix these first)", markdown)
+
+    def test_cli_writes_both_outputs(self):
+        report_path = self.dir / "report.json"
+        report_path.write_text(json.dumps(REPORT), encoding="utf-8")
+        out_md = self.dir / "triage.md"
+        out_json = self.dir / "triage.json"
+        code = triage.main(["--report", str(report_path), "--playlist", str(self.playlist),
+                            "--pool", str(self.pool), "--out-md", str(out_md),
+                            "--out-json", str(out_json)])
+        self.assertEqual(code, 0)
+        self.assertIn("Lost Channel", out_md.read_text(encoding="utf-8"))
+        data = json.loads(out_json.read_text(encoding="utf-8"))
+        self.assertEqual(data["dead_lost_stations"], 1)
+
+
+if __name__ == "__main__":
+    unittest.main()

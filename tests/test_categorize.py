@@ -422,13 +422,18 @@ class OrderTest(unittest.TestCase):
         channels = [
             channel("NFL Network (1080p)", "TV", "NFL.Network.HD.us2", "http://a/1.m3u8"),
             channel("NFL Network (720p)", "TV", "NFL.Network.HD.us2", "http://b/2.m3u8"),
+            channel("ESPN", "Sports", "ESPN.us", "http://e/5.m3u8"),
             channel("Fox News", "News", "FoxNews.us", "http://c/3.m3u8"),
+            channel("Fox Business", "News", "FoxBusiness.us", "http://f/6.m3u8"),
             channel("Music Choice", "Music", "MusicChoice.us", "http://d/4.m3u8"),
+            channel("MTV Music", "Music", "MTVMusic.us", "http://g/7.m3u8"),
         ]
         ordered = categorize.build_main_order(channels)
-        self.assertEqual(len(ordered), 4)
+        self.assertEqual(len(ordered), 7)
         self.assertEqual([item.attrs["group-title"] for item in ordered],
-                         ["Sports", "Sports Backups", "Fox Channels", "Music"])
+                         ["Sports", "Sports", "Sports Backups", "Fox Channels",
+                          "Fox Channels", "Music", "Music"])
+        self.assertEqual(len({item.url for item in ordered}), 7)
 
 
 class VotingTest(unittest.TestCase):
@@ -592,6 +597,7 @@ class SingletonCategoryTest(unittest.TestCase):
         primaries = [channel("Beyond Paranormal (720p)", "Paranormal"),
                      channel("Tv Paranormal", "Paranormal")]
         shelves = [channel("Game Night", "Entertainment"),
+                   channel("Movie Night", "Entertainment"),
                    channel("Game Night (Backup 1)", "Entertainment Backups")]
         moved = categorize.fold_singleton_groups([spare] + primaries + shelves)
         self.assertEqual([("Paranormal Backups", "Entertainment Backups")], moved)
@@ -616,20 +622,44 @@ class SingletonCategoryTest(unittest.TestCase):
         self.assertEqual({item.attrs["group-title"] for item in primaries},
                          {"Season's Greetings"})
 
-    def test_an_empty_destination_falls_back_to_other(self):
+    def test_an_empty_destination_folds_onto_an_existing_shelf_instead_of_creating_one(self):
         # The USA playlist has no "Australia" shelf: folding there would just
-        # invent another one-channel category.
+        # invent another one-channel category, so the channel joins an existing
+        # shelf instead (issue #211).
         lone = channel("Becker", "Au")
-        moved = categorize.fold_singleton_groups([lone])
-        self.assertEqual([("Au", "Other")], moved)
-        self.assertEqual(lone.attrs["group-title"], "Other")
+        shelves = [channel("News One", "News"), channel("News Two", "News")]
+        moved = categorize.fold_singleton_groups([lone] + shelves)
+        self.assertEqual([("Au", "News")], moved)
+        self.assertEqual(lone.attrs["group-title"], "News")
 
-    def test_curated_other_and_the_notice_are_never_folded(self):
+    def test_a_curated_one_channel_shelf_folds_but_other_and_the_notice_stay(self):
+        # Issue #211: no rail group with one channel, curated or not. The
+        # curated PBS shelf folds onto an existing shelf; Other and the notice
+        # are buckets, not stations, and stay.
         curated = channel("PBS Kids", "PBS")
         other = channel("Something Unfiled", "Other")
         notice = channel("Update PremiumTV", "PremiumTV Notice")
         notice.attrs["tvg-notice"] = "app-update"
-        self.assertEqual([], categorize.fold_singleton_groups([curated, other, notice]))
+        moved = categorize.fold_singleton_groups([curated, other, notice])
+        self.assertEqual([("PBS", "Other")], moved)
+        self.assertEqual(curated.attrs["group-title"], "Other")
+        self.assertEqual(other.attrs["group-title"], "Other")
+        self.assertEqual(notice.attrs["group-title"], "PremiumTV Notice")
+
+    def test_a_lone_local_tv_station_files_onto_news_and_its_spare_onto_news_backups(self):
+        # The USA-only lists carry one local station (Boston 25) and its spare.
+        # Issue #211: the station stays discoverable under the News parent
+        # shelf; the spare follows to News Backups, never onto a primary shelf.
+        lone = channel("Boston 25", "Local TV")
+        spare = channel("Boston 25 (Backup 1)", "Local TV Backups")
+        shelves = [channel("News One", "News"), channel("News Two", "News"),
+                   channel("News One (Backup 1)", "News Backups"),
+                   channel("News Two (Backup 1)", "News Backups")]
+        moved = categorize.fold_singleton_groups([lone, spare] + shelves)
+        self.assertEqual([("Local TV", "News"),
+                          ("Local TV Backups", "News Backups")], moved)
+        self.assertEqual(lone.attrs["group-title"], "News")
+        self.assertEqual(spare.attrs["group-title"], "News Backups")
 
     def test_a_lone_review_label_and_its_spare_file_onto_international(self):
         # The BDIX source labels its Bangladeshi channels "Review". In the USA
@@ -727,7 +757,16 @@ class SingletonCategoryTest(unittest.TestCase):
         self.assertEqual(oceania.attrs["group-title"], "International")
         self.assertEqual(murcia.attrs["group-title"], "Europe Backups")
 
-    def test_an_unfiled_one_off_stays_put(self):
+    def test_an_unfiled_one_off_moves_onto_an_existing_shelf(self):
+        # Issue #211: the guarantee is structural, so a label nobody filed yet
+        # cannot ship as a one-channel rail group.
+        unknown = channel("Mystery Box", "A Label Nobody Filed")
+        shelves = [channel("News One", "News"), channel("News Two", "News")]
+        moved = categorize.fold_singleton_groups([unknown] + shelves)
+        self.assertEqual([("A Label Nobody Filed", "News")], moved)
+        self.assertEqual(unknown.attrs["group-title"], "News")
+
+    def test_a_one_channel_playlist_keeps_its_only_shelf(self):
         unknown = channel("Mystery Box", "A Label Nobody Filed")
         self.assertEqual([], categorize.fold_singleton_groups([unknown]))
         self.assertEqual(unknown.attrs["group-title"], "A Label Nobody Filed")
@@ -742,6 +781,10 @@ class SingletonCategoryTest(unittest.TestCase):
             channel("3ABN USA", "Religiosos"),
             channel("NFL Network", "Sports"),
             channel("ESPN", "Sports"),
+            # An existing Backups shelf: a lone spare must join one of these
+            # rather than a primary shelf or a new one-channel Backups group.
+            channel("NFL Network (Backup 1)", "Sports Backups"),
+            channel("ESPN (Backup 1)", "Sports Backups"),
         ]
         ordered = categorize.build_main_order(channels)
         counts = categorize.category_counts(ordered)

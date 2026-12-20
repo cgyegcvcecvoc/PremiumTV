@@ -2260,8 +2260,18 @@ def write_ae_playlist(
     label: str,
 ) -> int:
     """Write confirmed working A&E / A+E Networks channels to playlists/AE_Channels.m3u."""
-    ae_working = categorize.order_channels(
-        [channel for channel in working_channels if is_ae_channel(channel)])
+    # This is a published playlist too, so it gets the same structural rule as
+    # the main and country lists: no one-channel category (issue #211). Copy
+    # the channels first so folding their A&E-only shelf does not change the
+    # category of the same object in the caller's published list.
+    ae_working = [
+        Channel(channel.name, channel.url, channel.source, dict(channel.attrs),
+                list(channel.extra), channel.status, channel.reason,
+                list(channel.source_aliases))
+        for channel in working_channels if is_ae_channel(channel)
+    ]
+    categorize.fold_singleton_groups(ae_working)
+    ae_working = categorize.order_channels(ae_working)
     write_m3u(
         out_dir / "AE_Channels.m3u",
         ae_working,

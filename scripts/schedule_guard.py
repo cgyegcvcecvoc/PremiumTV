@@ -7,8 +7,9 @@ between 2.8 and 8.1 hours after its intended time, and three of nine slots never
 produced a run at all. The cron expressions and their `timezone:` keys were
 correct; GitHub simply queued or dropped them under load.
 
-This script makes the schedule self-healing. It is started often (every 20
-minutes) by `.github/workflows/schedule-guard.yml` and asks one question:
+This script makes the schedule self-healing. It is started often (every 5
+minutes, and on completion of the data workflows) by
+`.github/workflows/schedule-guard.yml` and asks one question:
 
     "Is any slot from today's schedule still uncovered, and is it late enough
      that we should start it ourselves?"
@@ -77,8 +78,10 @@ DEFAULT_TZ = "America/New_York"
 
 # A slot is only "overdue" once it is this far past its intended start. Without
 # the grace period the guard would race the real cron, which is usually a few
-# minutes late all by itself.
-GRACE_MINUTES = 12
+# minutes late all by itself. Five minutes is enough when the guard checks every
+# five minutes: a scrape that did start on time is already in the recent-runs
+# list, so `scrape_is_busy` still stops a duplicate dispatch.
+GRACE_MINUTES = 5
 # A full scrape needs ~20 minutes. Dispatching again while one is running, or
 # straight after one finished, would only duplicate work.
 COOLDOWN_MINUTES = 25
@@ -503,7 +506,7 @@ def scrape_is_busy(repo: str, token: str, workflow: str = "scrape.yml",
     try:
         data = gh_api(f"/repos/{repo}/actions/workflows/{workflow}/runs?per_page=10", token)
     except (urllib.error.URLError, urllib.error.HTTPError, OSError, ValueError) as exc:
-        # Fail closed. The guard runs again in twenty minutes; dispatching while
+        # Fail closed. The guard runs again within minutes; dispatching while
         # its duplicate-protection API is unavailable is less safe than waiting.
         return True, f"could not read recent runs ({exc}); retrying next cycle"
     now = now or dt.datetime.now(dt.timezone.utc)

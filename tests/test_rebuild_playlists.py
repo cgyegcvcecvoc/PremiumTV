@@ -13,11 +13,23 @@ GUIDE = """<?xml version="1.0" encoding="UTF-8"?>
 <tv generator-info-name="test">
   <channel id="NFLNetwork.us"><display-name>NFL Network</display-name></channel>
   <channel id="Buzzr.us"><display-name>Buzzr</display-name></channel>
+  <channel id="ESPN.us"><display-name>ESPN</display-name></channel>
+  <channel id="FamilyFeud.us"><display-name>Family Feud</display-name></channel>
+  <channel id="FoxBusiness.us"><display-name>Fox Business</display-name></channel>
   <programme channel="NFLNetwork.us" start="20260101000000 +0000" stop="20260101010000 +0000">
     <title>Game day</title>
   </programme>
   <programme channel="Buzzr.us" start="20260101000000 +0000" stop="20260101010000 +0000">
     <title>Family Feud</title>
+  </programme>
+  <programme channel="ESPN.us" start="20260101000000 +0000" stop="20260101010000 +0000">
+    <title>SportsCenter</title>
+  </programme>
+  <programme channel="FamilyFeud.us" start="20260101000000 +0000" stop="20260101010000 +0000">
+    <title>Family Feud</title>
+  </programme>
+  <programme channel="FoxBusiness.us" start="20260101000000 +0000" stop="20260101010000 +0000">
+    <title>Varney &amp; Co.</title>
   </programme>
 </tv>
 """
@@ -41,6 +53,12 @@ http://spare.example/nfl.m3u8
 http://main.example/buzzr.m3u8
 #EXTINF:-1 tvg-id="FoxNews.us" group-title="News",Fox News
 http://main.example/fox.m3u8
+#EXTINF:-1 tvg-id="ESPN.us" group-title="Sports",ESPN (1080p)
+http://main.example/espn.m3u8
+#EXTINF:-1 tvg-id="FamilyFeud.us" group-title="Game Shows",Family Feud
+http://main.example/feud.m3u8
+#EXTINF:-1 tvg-id="FoxBusiness.us" group-title="News",Fox Business
+http://main.example/foxbiz.m3u8
 """
 
 
@@ -88,12 +106,15 @@ class RebuildTest(unittest.TestCase):
         result = rebuild_playlists.rebuild_file(self.playlist, self.guide)
         text = self.playlist.read_text(encoding="utf-8")
         self.assertTrue(result["written"])
-        self.assertEqual(result["channels"], 4)
+        self.assertEqual(result["channels"], 7)
         groups = [line for line in text.splitlines() if "group-title=" in line]
         order = [line.split('group-title="')[1].split('"')[0] for line in groups]
         # The curated order: Sports first, then Fox Channels (position 3), Game
-        # Shows last of the nine.
-        self.assertEqual(order, ["Sports", "Sports Backups", "Fox Channels", "Game Shows"])
+        # Shows last of the nine. Each shelf holds two channels so no shelf is a
+        # one-channel category (issue #211).
+        self.assertEqual(order, ["Sports", "Sports", "Sports Backups",
+                                 "Fox Channels", "Fox Channels",
+                                 "Game Shows", "Game Shows"])
         # The x-tvg-url header survives; the stale comment line does not.
         self.assertTrue(text.startswith('#EXTM3U x-tvg-url="https://example.com/guide.xml"'))
 
@@ -157,9 +178,9 @@ class RebuildTest(unittest.TestCase):
         channels = rebuild_playlists.read_playlist(self.playlist)[0]
         out_dir = self.dir / "categories"
         summary = rebuild_playlists.write_category_playlists(
-            channels, "#EXTM3U", out_dir, self.guide, "now", "now", dry_run=False, min_size=2)
-        # Sports (1) and its backup (1) are skipped, Game Shows and Fox are not
-        # (each has exactly one channel too, so only min_size=1 would emit them).
+            channels, "#EXTM3U", out_dir, self.guide, "now", "now", dry_run=False, min_size=3)
+        # Each group in this fixture has two channels or fewer (Sports Backups
+        # has one), so min_size=3 writes no category file.
         self.assertEqual(summary, [])
 
     def test_audit_report_is_generated(self):
