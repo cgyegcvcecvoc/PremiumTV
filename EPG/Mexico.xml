@@ -362,6 +362,10 @@
     <display-name>Easy Listening</display-name>
     <icon src="https://provider-static.plex.tv/epg/cms/production/9300cb7f-9eef-4e0f-b0d3-d7469da72cda/EASY_LISTENING.png" />
   </channel>
+  <channel id="ElChavoTV.mx@HD">
+    <display-name>El Chavo TV (720p)</display-name>
+    <icon src="https://gia.tv/streams/pptv/211465.png" />
+  </channel>
   <channel id="EstrellaTV.mx">
     <display-name>Estrella TV</display-name>
     <icon src="https://graph.facebook.com/EstrellaTV/picture?width=200&amp;height=200" />
@@ -427,6 +431,12 @@
   <channel id="608049aefa2b8ae93c2c3a63-5fd115bdb7ef8d002dcf1820">
     <display-name>Hard Knocks</display-name>
     <icon src="https://provider-static.plex.tv/epg/images/ott_channels/logos/hardknocks_logo_dark.png" />
+  </channel>
+  <channel id="History.mx@SD">
+    <display-name>History (Mexico) (720p)</display-name>
+    <display-name>MX - History</display-name>
+    <display-name>History.mx</display-name>
+    <icon src="https://iptv-epg.org/images/bx03Dke0O12dNPz5T1qtebZJnbuvxKV7OXtlNNjiQdUD8wrdZlJAkEQjbSsNd1Js9tA9aB2vYlE7WAR0FeNlQhk4oUBX3GhI-ctmJTXf46w" />
   </channel>
   <channel id="608049aefa2b8ae93c2c3a63-61aaa014784a2161d3caf7fd">
     <display-name>Hit List</display-name>
@@ -874,6 +884,10 @@
     <display-name>WeatherSpy</display-name>
     <icon src="https://provider-static.plex.tv/epg/cms/production/3b058b7e-f61e-4257-ae0c-894dd648565f/jukin_weatherspy_2_white.png" />
   </channel>
+  <channel id="WeatherSpy.mx@SD">
+    <display-name>WeatherSpy (Mexico) (720p)</display-name>
+    <icon src="https://i.imgur.com/KIEKOt1.png" />
+  </channel>
   <channel id="608049aefa2b8ae93c2c3a63-60d4edddb2fdec002c141135">
     <display-name>WildEarth</display-name>
     <icon src="https://provider-static.plex.tv/epg/images/ott_channels/logos/wildearth_logo_dark.png" />
@@ -907,6 +921,15 @@
   <channel id="608049aefa2b8ae93c2c3a63-62ee72cc271f393d2d9f7098">
     <display-name>Y2K</display-name>
     <icon src="https://provider-static.plex.tv/epg/cms/production/ca8ce15a-6f58-4602-9d8c-d66bb894d7a2/Y2K.png" />
+  </channel>
+  <channel id="608049aefa2b8ae93c2c3a63-5f170f01b898490041b49dd1">
+    <display-name>Yahoo Finance</display-name>
+    <icon src="https://provider-static.plex.tv/epg/images/ott_channels/logos/yahoo-finance.png" />
+  </channel>
+  <channel id="TlnovelasLatinAmerica.mx@SD">
+    <display-name>Tlnovelas Latin America (1080p)</display-name>
+    <display-name>Tlnovelas Latin America (Backup 1)</display-name>
+    <icon src="https://i.imgur.com/Rvm38Mu.png" />
   </channel>
   <channel id="B15Fresnillo.mx@SD">
     <display-name>B15 Fresnillo (1080p)</display-name>
@@ -1271,29 +1294,6 @@
     <display-name>Az Corazon (720p)</display-name>
     <icon src="https://i.imgur.com/KIpSdQC.png" />
   </channel>
-  <channel id="TlnovelasLatinAmerica.mx@SD">
-    <display-name>Tlnovelas Latin America (1080p)</display-name>
-    <display-name>Tlnovelas Latin America (Backup 1)</display-name>
-    <icon src="https://i.imgur.com/Rvm38Mu.png" />
-  </channel>
-  <channel id="History.mx@SD">
-    <display-name>History (Mexico) (720p)</display-name>
-    <display-name>MX - History</display-name>
-    <display-name>History.mx</display-name>
-    <icon src="https://iptv-epg.org/images/bx03Dke0O12dNPz5T1qtebZJnbuvxKV7OXtlNNjiQdUD8wrdZlJAkEQjbSsNd1Js9tA9aB2vYlE7WAR0FeNlQhk4oUBX3GhI-ctmJTXf46w" />
-  </channel>
-  <channel id="608049aefa2b8ae93c2c3a63-5f170f01b898490041b49dd1">
-    <display-name>Yahoo Finance</display-name>
-    <icon src="https://provider-static.plex.tv/epg/images/ott_channels/logos/yahoo-finance.png" />
-  </channel>
-  <channel id="ElChavoTV.mx@HD">
-    <display-name>El Chavo TV (720p)</display-name>
-    <icon src="https://gia.tv/streams/pptv/211465.png" />
-  </channel>
-  <channel id="WeatherSpy.mx@SD">
-    <display-name>WeatherSpy (Mexico) (720p)</display-name>
-    <icon src="https://i.imgur.com/KIEKOt1.png" />
-  </channel>
   <programme start="20261220143000 +0000" stop="20261220164500 +0000" channel="Azteca7.mx@SD">
     <title>Minicampeones</title>
   </programme>
@@ -1514,9 +1514,6 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261220150000 +0000" stop="20261220153000 +0000" channel="CanalOnce.mx@HD">
-    <title>Silverpoint</title>
-  </programme>
   <programme start="20261220153000 +0000" stop="20261220170000 +0000" channel="CanalOnce.mx@HD">
     <title>80 millones</title>
   </programme>
@@ -1700,9 +1697,6 @@
   <programme start="20261222210000 +0000" stop="20261222220000 +0000" channel="CanalOnce.mx@HD">
     <title>A + A, Amor y Amistad</title>
   </programme>
-  <programme start="20261220124000 +0000" stop="20261220153500 +0000" channel="DistritoComedia.mx@SD">
-    <title>El Chavo del Ocho</title>
-  </programme>
   <programme start="20261220153500 +0000" stop="20261220183000 +0000" channel="DistritoComedia.mx@SD">
     <title>Vecinos</title>
   </programme>
@@ -1808,9 +1802,6 @@
   <programme start="20261222201500 +0000" stop="20261222221500 +0000" channel="DistritoComedia.mx@SD">
     <title>Vecinos</title>
   </programme>
-  <programme start="20261220134200 +0000" stop="20261220153200 +0000" channel="Golden.mx@Panregional">
-    <title>Otra película de huevos y un pollo</title>
-  </programme>
   <programme start="20261220153200 +0000" stop="20261220171400 +0000" channel="Golden.mx@Panregional">
     <title>Turbo</title>
   </programme>
@@ -1897,9 +1888,6 @@
   </programme>
   <programme start="20261222202400 +0000" stop="20261222230000 +0000" channel="Golden.mx@Panregional">
     <title>Mundo Jurásico: Dominio</title>
-  </programme>
-  <programme start="20261220133700 +0000" stop="20261220152200 +0000" channel="GoldenPlus.mx@SD">
-    <title>Atlético San Pancho</title>
   </programme>
   <programme start="20261220152200 +0000" stop="20261220170000 +0000" channel="GoldenPlus.mx@SD">
     <title>Veinteañera, divorciada y fantástica</title>
@@ -1997,13 +1985,218 @@
   <programme start="20261222205600 +0000" stop="20261222223400 +0000" channel="GoldenPlus.mx@SD">
     <title>Solo amigos</title>
   </programme>
-  <programme start="20261220150000 +0000" stop="20261220153000 +0000" channel="premiumtv.mexico.hola_tv">
-    <title>¡Hola! TV Iconos</title>
-    <desc>La sociedad moderna tiene diferentes líderes y detrás de cada uno de ellos hay una historia fascinante.</desc>
-    <date>20261220</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261220152500 +0000" stop="20261220161000 +0000" channel="History.mx@SD">
+    <title>El precio de la historia</title>
+  </programme>
+  <programme start="20261220161000 +0000" stop="20261220165700 +0000" channel="History.mx@SD">
+    <title>Lo mejor de El precio de la historia</title>
+  </programme>
+  <programme start="20261220165700 +0000" stop="20261220174400 +0000" channel="History.mx@SD">
+    <title>Lo mejor de El precio de la historia</title>
+  </programme>
+  <programme start="20261220174400 +0000" stop="20261220183100 +0000" channel="History.mx@SD">
+    <title>El precio de la historia</title>
+  </programme>
+  <programme start="20261220183100 +0000" stop="20261220191800 +0000" channel="History.mx@SD">
+    <title>El precio de la historia</title>
+  </programme>
+  <programme start="20261220191800 +0000" stop="20261220194200 +0000" channel="History.mx@SD">
+    <title>El precio de la historia</title>
+  </programme>
+  <programme start="20261220194200 +0000" stop="20261220202800 +0000" channel="History.mx@SD">
+    <title>El precio de la historia</title>
+  </programme>
+  <programme start="20261220202800 +0000" stop="20261220205100 +0000" channel="History.mx@SD">
+    <title>El precio de la historia</title>
+  </programme>
+  <programme start="20261220205100 +0000" stop="20261220213700 +0000" channel="History.mx@SD">
+    <title>El precio de la historia</title>
+  </programme>
+  <programme start="20261220213700 +0000" stop="20261220222400 +0000" channel="History.mx@SD">
+    <title>El precio de la historia</title>
+  </programme>
+  <programme start="20261220222400 +0000" stop="20261220224700 +0000" channel="History.mx@SD">
+    <title>El precio de la historia</title>
+  </programme>
+  <programme start="20261220224700 +0000" stop="20261220231000 +0000" channel="History.mx@SD">
+    <title>El precio de la historia</title>
+  </programme>
+  <programme start="20261220231000 +0000" stop="20261221004000 +0000" channel="History.mx@SD">
+    <title>El precio de la historia en la carretera</title>
+  </programme>
+  <programme start="20261221004000 +0000" stop="20261221012700 +0000" channel="History.mx@SD">
+    <title>El precio de la historia</title>
+  </programme>
+  <programme start="20261221012700 +0000" stop="20261221021300 +0000" channel="History.mx@SD">
+    <title>Lo mejor de El precio de la historia</title>
+  </programme>
+  <programme start="20261221021300 +0000" stop="20261221030000 +0000" channel="History.mx@SD">
+    <title>Historias arriesgadas con Henry Winkler</title>
+  </programme>
+  <programme start="20261221030000 +0000" stop="20261221034700 +0000" channel="History.mx@SD">
+    <title>Historias arriesgadas con Henry Winkler</title>
+  </programme>
+  <programme start="20261221034700 +0000" stop="20261221043300 +0000" channel="History.mx@SD">
+    <title>Historias arriesgadas con Henry Winkler</title>
+  </programme>
+  <programme start="20261221043300 +0000" stop="20261221052000 +0000" channel="History.mx@SD">
+    <title>Historias arriesgadas con Henry Winkler</title>
+  </programme>
+  <programme start="20261221052000 +0000" stop="20261221060600 +0000" channel="History.mx@SD">
+    <title>Historias arriesgadas con Henry Winkler</title>
+  </programme>
+  <programme start="20261221060600 +0000" stop="20261221065200 +0000" channel="History.mx@SD">
+    <title>Lo mejor de El precio de la historia</title>
+  </programme>
+  <programme start="20261221065200 +0000" stop="20261221073900 +0000" channel="History.mx@SD">
+    <title>Lo mejor de El precio de la historia</title>
+  </programme>
+  <programme start="20261221073900 +0000" stop="20261221080000 +0000" channel="History.mx@SD">
+    <title>El precio de la historia</title>
+  </programme>
+  <programme start="20261221080000 +0000" stop="20261221082100 +0000" channel="History.mx@SD">
+    <title>El precio de la historia</title>
+  </programme>
+  <programme start="20261221082100 +0000" stop="20261221090500 +0000" channel="History.mx@SD">
+    <title>Lo mejor de El precio de la historia</title>
+  </programme>
+  <programme start="20261221090500 +0000" stop="20261221094900 +0000" channel="History.mx@SD">
+    <title>El precio de la historia</title>
+  </programme>
+  <programme start="20261221094900 +0000" stop="20261221103200 +0000" channel="History.mx@SD">
+    <title>El precio de la historia</title>
+  </programme>
+  <programme start="20261221103200 +0000" stop="20261221111600 +0000" channel="History.mx@SD">
+    <title>El precio de la historia</title>
+  </programme>
+  <programme start="20261221111600 +0000" stop="20261221120000 +0000" channel="History.mx@SD">
+    <title>El precio de la historia</title>
+  </programme>
+  <programme start="20261221120000 +0000" stop="20261221124500 +0000" channel="History.mx@SD">
+    <title>El precio de la historia</title>
+  </programme>
+  <programme start="20261221124500 +0000" stop="20261221133100 +0000" channel="History.mx@SD">
+    <title>Lo mejor de Cazadores de tesoros</title>
+  </programme>
+  <programme start="20261221133100 +0000" stop="20261221145900 +0000" channel="History.mx@SD">
+    <title>La reevolución de los autos</title>
+  </programme>
+  <programme start="20261221145900 +0000" stop="20261221152100 +0000" channel="History.mx@SD">
+    <title>El precio de la historia</title>
+  </programme>
+  <programme start="20261221152100 +0000" stop="20261221160600 +0000" channel="History.mx@SD">
+    <title>Lo mejor de El precio de la historia</title>
+  </programme>
+  <programme start="20261221160600 +0000" stop="20261221165000 +0000" channel="History.mx@SD">
+    <title>Historias arriesgadas con Henry Winkler</title>
+  </programme>
+  <programme start="20261221165000 +0000" stop="20261221173600 +0000" channel="History.mx@SD">
+    <title>La evidencia está entre nosotros</title>
+  </programme>
+  <programme start="20261221173600 +0000" stop="20261221182200 +0000" channel="History.mx@SD">
+    <title>Increíble con Dan Aykroyd</title>
+  </programme>
+  <programme start="20261221182200 +0000" stop="20261221200000 +0000" channel="History.mx@SD">
+    <title>La batalla final de los 300</title>
+  </programme>
+  <programme start="20261221200000 +0000" stop="20261221204700 +0000" channel="History.mx@SD">
+    <title>El precio de la historia</title>
+  </programme>
+  <programme start="20261221204700 +0000" stop="20261221213300 +0000" channel="History.mx@SD">
+    <title>El precio de la historia</title>
+  </programme>
+  <programme start="20261221213300 +0000" stop="20261221222000 +0000" channel="History.mx@SD">
+    <title>El precio de la historia</title>
+  </programme>
+  <programme start="20261221222000 +0000" stop="20261221230600 +0000" channel="History.mx@SD">
+    <title>El precio de la historia</title>
+  </programme>
+  <programme start="20261221230600 +0000" stop="20261221235300 +0000" channel="History.mx@SD">
+    <title>Lo mejor de El precio de la historia</title>
+  </programme>
+  <programme start="20261221235300 +0000" stop="20261222003900 +0000" channel="History.mx@SD">
+    <title>Lo mejor de El precio de la historia</title>
+  </programme>
+  <programme start="20261222003900 +0000" stop="20261222012500 +0000" channel="History.mx@SD">
+    <title>Lo mejor de El precio de la historia</title>
+  </programme>
+  <programme start="20261222012500 +0000" stop="20261222021200 +0000" channel="History.mx@SD">
+    <title>Lo mejor de Cazadores de tesoros</title>
+  </programme>
+  <programme start="20261222021200 +0000" stop="20261222030000 +0000" channel="History.mx@SD">
+    <title>Lo mejor de Cazadores de tesoros</title>
+  </programme>
+  <programme start="20261222030000 +0000" stop="20261222034700 +0000" channel="History.mx@SD">
+    <title>Lo mejor de Cazadores de tesoros</title>
+  </programme>
+  <programme start="20261222034700 +0000" stop="20261222043300 +0000" channel="History.mx@SD">
+    <title>Lo mejor de El precio de la historia</title>
+  </programme>
+  <programme start="20261222043300 +0000" stop="20261222052000 +0000" channel="History.mx@SD">
+    <title>Lo mejor de El precio de la historia</title>
+  </programme>
+  <programme start="20261222052000 +0000" stop="20261222060600 +0000" channel="History.mx@SD">
+    <title>El precio de la historia</title>
+  </programme>
+  <programme start="20261222060600 +0000" stop="20261222065200 +0000" channel="History.mx@SD">
+    <title>El precio de la historia</title>
+  </programme>
+  <programme start="20261222065200 +0000" stop="20261222073900 +0000" channel="History.mx@SD">
+    <title>Increíble con Dan Aykroyd</title>
+  </programme>
+  <programme start="20261222073900 +0000" stop="20261222082200 +0000" channel="History.mx@SD">
+    <title>Lo mejor de El precio de la historia</title>
+  </programme>
+  <programme start="20261222082200 +0000" stop="20261222090500 +0000" channel="History.mx@SD">
+    <title>Lo mejor de El precio de la historia</title>
+  </programme>
+  <programme start="20261222090500 +0000" stop="20261222094800 +0000" channel="History.mx@SD">
+    <title>El precio de la historia</title>
+  </programme>
+  <programme start="20261222094800 +0000" stop="20261222103200 +0000" channel="History.mx@SD">
+    <title>Lo mejor de Cazadores de tesoros</title>
+  </programme>
+  <programme start="20261222103200 +0000" stop="20261222111600 +0000" channel="History.mx@SD">
+    <title>Lo mejor de Cazadores de tesoros</title>
+  </programme>
+  <programme start="20261222111600 +0000" stop="20261222120000 +0000" channel="History.mx@SD">
+    <title>Lo mejor de Cazadores de tesoros</title>
+  </programme>
+  <programme start="20261222120000 +0000" stop="20261222124600 +0000" channel="History.mx@SD">
+    <title>El precio de la historia</title>
+  </programme>
+  <programme start="20261222124600 +0000" stop="20261222133300 +0000" channel="History.mx@SD">
+    <title>Lo mejor de Cazadores de tesoros</title>
+  </programme>
+  <programme start="20261222133300 +0000" stop="20261222145700 +0000" channel="History.mx@SD">
+    <title>OVNIs: archivos extraterrestres</title>
+  </programme>
+  <programme start="20261222145700 +0000" stop="20261222151900 +0000" channel="History.mx@SD">
+    <title>El precio de la historia</title>
+  </programme>
+  <programme start="20261222151900 +0000" stop="20261222160400 +0000" channel="History.mx@SD">
+    <title>Lo mejor de El precio de la historia</title>
+  </programme>
+  <programme start="20261222160400 +0000" stop="20261222165000 +0000" channel="History.mx@SD">
+    <title>Historias arriesgadas con Henry Winkler</title>
+  </programme>
+  <programme start="20261222165000 +0000" stop="20261222173600 +0000" channel="History.mx@SD">
+    <title>La evidencia está entre nosotros</title>
+  </programme>
+  <programme start="20261222173600 +0000" stop="20261222182300 +0000" channel="History.mx@SD">
+    <title>Increíble con Dan Aykroyd</title>
+  </programme>
+  <programme start="20261222182300 +0000" stop="20261222195900 +0000" channel="History.mx@SD">
+    <title>Mega terremoto 10.0</title>
+  </programme>
+  <programme start="20261222195900 +0000" stop="20261222204500 +0000" channel="History.mx@SD">
+    <title>La evidencia está entre nosotros</title>
+  </programme>
+  <programme start="20261222204500 +0000" stop="20261222213200 +0000" channel="History.mx@SD">
+    <title>La evidencia está entre nosotros</title>
+  </programme>
+  <programme start="20261222213200 +0000" stop="20261222221900 +0000" channel="History.mx@SD">
+    <title>No identificado</title>
   </programme>
   <programme start="20261220153000 +0000" stop="20261220160000 +0000" channel="premiumtv.mexico.hola_tv">
     <title>¡Hola! TV Iconos</title>
@@ -2897,14 +3090,6 @@
   <programme start="20261222210000 +0000" stop="20261222220000 +0000" channel="TeleFormula.mx@SD">
     <title>Hoy es Risco</title>
   </programme>
-  <programme start="20261220150000 +0000" stop="20261220153000 +0000" channel="premiumtv.mexico.video_rola">
-    <title>La entrevista</title>
-    <desc>Los artistas populares platican sobre sus planes, videos nuevos, conciertos y todo lo que circula su carrera.</desc>
-    <date>20261220</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
   <programme start="20261220153000 +0000" stop="20261220160000 +0000" channel="premiumtv.mexico.video_rola">
     <title>Música para tus ojos</title>
     <desc>Un programa que muestra los videos musicales de los artistas favoritos del momento.</desc>
@@ -3505,14 +3690,6 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261220150000 +0000" stop="20261220150500 +0000" channel="XHIJTDT.mx@SD">
-    <title>Himno nacional</title>
-    <desc>Entonación de las notas del himno nacional argentino.</desc>
-    <date>20261220</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
   <programme start="20261220150500 +0000" stop="20261220160000 +0000" channel="XHIJTDT.mx@SD">
     <title>Linea deportiva</title>
     <desc>La información deportiva más relevante reunida en un solo lugar.</desc>
@@ -3858,17 +4035,17 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261220150000 +0000" stop="20261220153000 +0000" channel="RTG.mx@SD">
-    <title>Кронштадтский морской собор</title>
-    <desc>Кронштадт – небольшой город на острове в Финском заливе. Когда-то он строился как крепость, а теперь известен на всю Россию главным морским собором страны. Его в начале 20 века строили всем миром. Высокий храм должен был стать памятником погибшим морякам и служить ориентиром для тех, кто возвращается из плавания. Евгения Альтфельд познакомилась с историей строительства собора и узнала о жизни отца</desc>
+  <programme start="20261220150000 +0000" stop="20261220154500 +0000" channel="RTG.mx@SD">
+    <title>Традиционные ремесла Азербайджана</title>
+    <desc>Азербайджан – страна сокровищ. Древних и новых. Не одну тысячу лет её богатства привлекали людей со всей земли. Об истории азербайджанской культуры можно узнать не только из книг. Она зашифрована в узорах национальных ковров, отражается в отполированных боках традиционной медной посуды, звучит в народной музыке. Она живет в предметах, которые хранят тепло рук создавших их мастеров. Ведущий RTG TV</desc>
     <date>20261220</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261220153000 +0000" stop="20261220160000 +0000" channel="RTG.mx@SD">
-    <title>Угличское дело. Начало смутных времён</title>
-    <desc>Храм царевича Димитрия на крови, расположенный в городе Угличе – своеобразный документ. Он хранит память о трагических событиях рубежа XVI и XVII веков, вошедших в историю России под названием Смутное время. Оно продолжалось 20 лет и едва ни уничтожило русское государство. Углич был практически стерт с лица земли. Из сорока тысяч жителей уцелели пятьсот. А началось все с гибели одного ребенка – ца</desc>
+  <programme start="20261220154500 +0000" stop="20261220160000 +0000" channel="RTG.mx@SD">
+    <title>Мотокросс в городе Юрьевец</title>
+    <desc>Юрьевец – старинный русский город на берегу Волги. Здесь в 2012 году была реконструирована и заново аккредитована Национальной Мотоциклетной Федерацией одна из сложнейших в России трасс для мотокросса, соревнований, которые требуют от гонщиков выносливости, самообладания и азарта. Вед.: Денис Головко</desc>
     <date>20261220</date>
     <audio>
       <stereo>stereo</stereo>
@@ -4299,9 +4476,6 @@
     <audio>
       <stereo>stereo</stereo>
     </audio>
-  </programme>
-  <programme start="20261220133000 +0000" stop="20261220151500 +0000" channel="CineLatino.mx@SD">
-    <title>Salsa Tel Aviv</title>
   </programme>
   <programme start="20261220151500 +0000" stop="20261220171000 +0000" channel="CineLatino.mx@SD">
     <title>La Diosa del Mar</title>
@@ -5482,218 +5656,5 @@
   </programme>
   <programme start="20261222210000 +0000" stop="20261222215900 +0000" channel="NationalGeographic.mx@SD">
     <title>Solo contra el mundo</title>
-  </programme>
-  <programme start="20261220144000 +0000" stop="20261220152500 +0000" channel="History.mx@SD">
-    <title>El precio de la historia</title>
-  </programme>
-  <programme start="20261220152500 +0000" stop="20261220161000 +0000" channel="History.mx@SD">
-    <title>El precio de la historia</title>
-  </programme>
-  <programme start="20261220161000 +0000" stop="20261220165700 +0000" channel="History.mx@SD">
-    <title>Lo mejor de El precio de la historia</title>
-  </programme>
-  <programme start="20261220165700 +0000" stop="20261220174400 +0000" channel="History.mx@SD">
-    <title>Lo mejor de El precio de la historia</title>
-  </programme>
-  <programme start="20261220174400 +0000" stop="20261220183100 +0000" channel="History.mx@SD">
-    <title>El precio de la historia</title>
-  </programme>
-  <programme start="20261220183100 +0000" stop="20261220191800 +0000" channel="History.mx@SD">
-    <title>El precio de la historia</title>
-  </programme>
-  <programme start="20261220191800 +0000" stop="20261220194200 +0000" channel="History.mx@SD">
-    <title>El precio de la historia</title>
-  </programme>
-  <programme start="20261220194200 +0000" stop="20261220202800 +0000" channel="History.mx@SD">
-    <title>El precio de la historia</title>
-  </programme>
-  <programme start="20261220202800 +0000" stop="20261220205100 +0000" channel="History.mx@SD">
-    <title>El precio de la historia</title>
-  </programme>
-  <programme start="20261220205100 +0000" stop="20261220213700 +0000" channel="History.mx@SD">
-    <title>El precio de la historia</title>
-  </programme>
-  <programme start="20261220213700 +0000" stop="20261220222400 +0000" channel="History.mx@SD">
-    <title>El precio de la historia</title>
-  </programme>
-  <programme start="20261220222400 +0000" stop="20261220224700 +0000" channel="History.mx@SD">
-    <title>El precio de la historia</title>
-  </programme>
-  <programme start="20261220224700 +0000" stop="20261220231000 +0000" channel="History.mx@SD">
-    <title>El precio de la historia</title>
-  </programme>
-  <programme start="20261220231000 +0000" stop="20261221004000 +0000" channel="History.mx@SD">
-    <title>El precio de la historia en la carretera</title>
-  </programme>
-  <programme start="20261221004000 +0000" stop="20261221012700 +0000" channel="History.mx@SD">
-    <title>El precio de la historia</title>
-  </programme>
-  <programme start="20261221012700 +0000" stop="20261221021300 +0000" channel="History.mx@SD">
-    <title>Lo mejor de El precio de la historia</title>
-  </programme>
-  <programme start="20261221021300 +0000" stop="20261221030000 +0000" channel="History.mx@SD">
-    <title>Historias arriesgadas con Henry Winkler</title>
-  </programme>
-  <programme start="20261221030000 +0000" stop="20261221034700 +0000" channel="History.mx@SD">
-    <title>Historias arriesgadas con Henry Winkler</title>
-  </programme>
-  <programme start="20261221034700 +0000" stop="20261221043300 +0000" channel="History.mx@SD">
-    <title>Historias arriesgadas con Henry Winkler</title>
-  </programme>
-  <programme start="20261221043300 +0000" stop="20261221052000 +0000" channel="History.mx@SD">
-    <title>Historias arriesgadas con Henry Winkler</title>
-  </programme>
-  <programme start="20261221052000 +0000" stop="20261221060600 +0000" channel="History.mx@SD">
-    <title>Historias arriesgadas con Henry Winkler</title>
-  </programme>
-  <programme start="20261221060600 +0000" stop="20261221065200 +0000" channel="History.mx@SD">
-    <title>Lo mejor de El precio de la historia</title>
-  </programme>
-  <programme start="20261221065200 +0000" stop="20261221073900 +0000" channel="History.mx@SD">
-    <title>Lo mejor de El precio de la historia</title>
-  </programme>
-  <programme start="20261221073900 +0000" stop="20261221080000 +0000" channel="History.mx@SD">
-    <title>El precio de la historia</title>
-  </programme>
-  <programme start="20261221080000 +0000" stop="20261221082100 +0000" channel="History.mx@SD">
-    <title>El precio de la historia</title>
-  </programme>
-  <programme start="20261221082100 +0000" stop="20261221090500 +0000" channel="History.mx@SD">
-    <title>Lo mejor de El precio de la historia</title>
-  </programme>
-  <programme start="20261221090500 +0000" stop="20261221094900 +0000" channel="History.mx@SD">
-    <title>El precio de la historia</title>
-  </programme>
-  <programme start="20261221094900 +0000" stop="20261221103200 +0000" channel="History.mx@SD">
-    <title>El precio de la historia</title>
-  </programme>
-  <programme start="20261221103200 +0000" stop="20261221111600 +0000" channel="History.mx@SD">
-    <title>El precio de la historia</title>
-  </programme>
-  <programme start="20261221111600 +0000" stop="20261221120000 +0000" channel="History.mx@SD">
-    <title>El precio de la historia</title>
-  </programme>
-  <programme start="20261221120000 +0000" stop="20261221124500 +0000" channel="History.mx@SD">
-    <title>El precio de la historia</title>
-  </programme>
-  <programme start="20261221124500 +0000" stop="20261221133100 +0000" channel="History.mx@SD">
-    <title>Lo mejor de Cazadores de tesoros</title>
-  </programme>
-  <programme start="20261221133100 +0000" stop="20261221145900 +0000" channel="History.mx@SD">
-    <title>La reevolución de los autos</title>
-  </programme>
-  <programme start="20261221145900 +0000" stop="20261221152100 +0000" channel="History.mx@SD">
-    <title>El precio de la historia</title>
-  </programme>
-  <programme start="20261221152100 +0000" stop="20261221160600 +0000" channel="History.mx@SD">
-    <title>Lo mejor de El precio de la historia</title>
-  </programme>
-  <programme start="20261221160600 +0000" stop="20261221165000 +0000" channel="History.mx@SD">
-    <title>Historias arriesgadas con Henry Winkler</title>
-  </programme>
-  <programme start="20261221165000 +0000" stop="20261221173600 +0000" channel="History.mx@SD">
-    <title>La evidencia está entre nosotros</title>
-  </programme>
-  <programme start="20261221173600 +0000" stop="20261221182200 +0000" channel="History.mx@SD">
-    <title>Increíble con Dan Aykroyd</title>
-  </programme>
-  <programme start="20261221182200 +0000" stop="20261221200000 +0000" channel="History.mx@SD">
-    <title>La batalla final de los 300</title>
-  </programme>
-  <programme start="20261221200000 +0000" stop="20261221204700 +0000" channel="History.mx@SD">
-    <title>El precio de la historia</title>
-  </programme>
-  <programme start="20261221204700 +0000" stop="20261221213300 +0000" channel="History.mx@SD">
-    <title>El precio de la historia</title>
-  </programme>
-  <programme start="20261221213300 +0000" stop="20261221222000 +0000" channel="History.mx@SD">
-    <title>El precio de la historia</title>
-  </programme>
-  <programme start="20261221222000 +0000" stop="20261221230600 +0000" channel="History.mx@SD">
-    <title>El precio de la historia</title>
-  </programme>
-  <programme start="20261221230600 +0000" stop="20261221235300 +0000" channel="History.mx@SD">
-    <title>Lo mejor de El precio de la historia</title>
-  </programme>
-  <programme start="20261221235300 +0000" stop="20261222003900 +0000" channel="History.mx@SD">
-    <title>Lo mejor de El precio de la historia</title>
-  </programme>
-  <programme start="20261222003900 +0000" stop="20261222012500 +0000" channel="History.mx@SD">
-    <title>Lo mejor de El precio de la historia</title>
-  </programme>
-  <programme start="20261222012500 +0000" stop="20261222021200 +0000" channel="History.mx@SD">
-    <title>Lo mejor de Cazadores de tesoros</title>
-  </programme>
-  <programme start="20261222021200 +0000" stop="20261222030000 +0000" channel="History.mx@SD">
-    <title>Lo mejor de Cazadores de tesoros</title>
-  </programme>
-  <programme start="20261222030000 +0000" stop="20261222034700 +0000" channel="History.mx@SD">
-    <title>Lo mejor de Cazadores de tesoros</title>
-  </programme>
-  <programme start="20261222034700 +0000" stop="20261222043300 +0000" channel="History.mx@SD">
-    <title>Lo mejor de El precio de la historia</title>
-  </programme>
-  <programme start="20261222043300 +0000" stop="20261222052000 +0000" channel="History.mx@SD">
-    <title>Lo mejor de El precio de la historia</title>
-  </programme>
-  <programme start="20261222052000 +0000" stop="20261222060600 +0000" channel="History.mx@SD">
-    <title>El precio de la historia</title>
-  </programme>
-  <programme start="20261222060600 +0000" stop="20261222065200 +0000" channel="History.mx@SD">
-    <title>El precio de la historia</title>
-  </programme>
-  <programme start="20261222065200 +0000" stop="20261222073900 +0000" channel="History.mx@SD">
-    <title>Increíble con Dan Aykroyd</title>
-  </programme>
-  <programme start="20261222073900 +0000" stop="20261222082200 +0000" channel="History.mx@SD">
-    <title>Lo mejor de El precio de la historia</title>
-  </programme>
-  <programme start="20261222082200 +0000" stop="20261222090500 +0000" channel="History.mx@SD">
-    <title>Lo mejor de El precio de la historia</title>
-  </programme>
-  <programme start="20261222090500 +0000" stop="20261222094800 +0000" channel="History.mx@SD">
-    <title>El precio de la historia</title>
-  </programme>
-  <programme start="20261222094800 +0000" stop="20261222103200 +0000" channel="History.mx@SD">
-    <title>Lo mejor de Cazadores de tesoros</title>
-  </programme>
-  <programme start="20261222103200 +0000" stop="20261222111600 +0000" channel="History.mx@SD">
-    <title>Lo mejor de Cazadores de tesoros</title>
-  </programme>
-  <programme start="20261222111600 +0000" stop="20261222120000 +0000" channel="History.mx@SD">
-    <title>Lo mejor de Cazadores de tesoros</title>
-  </programme>
-  <programme start="20261222120000 +0000" stop="20261222124600 +0000" channel="History.mx@SD">
-    <title>El precio de la historia</title>
-  </programme>
-  <programme start="20261222124600 +0000" stop="20261222133300 +0000" channel="History.mx@SD">
-    <title>Lo mejor de Cazadores de tesoros</title>
-  </programme>
-  <programme start="20261222133300 +0000" stop="20261222145700 +0000" channel="History.mx@SD">
-    <title>OVNIs: archivos extraterrestres</title>
-  </programme>
-  <programme start="20261222145700 +0000" stop="20261222151900 +0000" channel="History.mx@SD">
-    <title>El precio de la historia</title>
-  </programme>
-  <programme start="20261222151900 +0000" stop="20261222160400 +0000" channel="History.mx@SD">
-    <title>Lo mejor de El precio de la historia</title>
-  </programme>
-  <programme start="20261222160400 +0000" stop="20261222165000 +0000" channel="History.mx@SD">
-    <title>Historias arriesgadas con Henry Winkler</title>
-  </programme>
-  <programme start="20261222165000 +0000" stop="20261222173600 +0000" channel="History.mx@SD">
-    <title>La evidencia está entre nosotros</title>
-  </programme>
-  <programme start="20261222173600 +0000" stop="20261222182300 +0000" channel="History.mx@SD">
-    <title>Increíble con Dan Aykroyd</title>
-  </programme>
-  <programme start="20261222182300 +0000" stop="20261222195900 +0000" channel="History.mx@SD">
-    <title>Mega terremoto 10.0</title>
-  </programme>
-  <programme start="20261222195900 +0000" stop="20261222204500 +0000" channel="History.mx@SD">
-    <title>La evidencia está entre nosotros</title>
-  </programme>
-  <programme start="20261222204500 +0000" stop="20261222213200 +0000" channel="History.mx@SD">
-    <title>La evidencia está entre nosotros</title>
   </programme>
 </tv>
