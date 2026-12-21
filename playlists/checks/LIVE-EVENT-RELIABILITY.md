@@ -1,7 +1,7 @@
 # Live-event reliability audit
 
-- **Scrape snapshot:** 2026-12-21T11:42:47Z
-- **Scrape run:** `20261221T113324Z-3239` — health check completed
+- **Scrape snapshot:** 2026-12-21T12:15:51Z
+- **Scrape run:** `20261221T120730Z-3060` — health check completed
 - **Exact-URL evidence:** available
 - **Policy:** 3 confirmed, distinct feeds per fixture (two primaries + one dedicated backup), across at least 2 origin families
 - **Fixtures meeting policy:** 0/0
