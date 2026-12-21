@@ -62,6 +62,12 @@ SELF_URL_RE = re.compile(
     r"https://raw\.githubusercontent\.com/[^/]+/[^/]+/(?:refs/heads/)?[^/]+/EPG/([A-Za-z0-9_]+)\.xml$")
 HTTP_SCHEMES = ("http", "https")
 KNOWN_OTHER_SCHEMES = tuple(scraper.NON_HTTP_SCHEMES)
+HEADER_COUNT_RES = (
+    re.compile(r"working channels \((\d+)\)"),
+    re.compile(r"^# (\d+) channels\b"),
+    re.compile(r"\((\d+) channels\)"),
+    re.compile(r" - (\d+) channels\b"),
+)
 
 
 def log(msg: str) -> None:
@@ -73,6 +79,30 @@ def relative(path: Path) -> str:
         return str(path.relative_to(ROOT))
     except ValueError:
         return str(path)
+
+
+def header_channel_count(text: str) -> int | None:
+    """The channel count stated in a playlist's second header line, if any."""
+    lines = text.splitlines()
+    if len(lines) < 2:
+        return None
+    header = lines[1]
+    if header.startswith("#EXTINF"):
+        return None
+    for pattern in HEADER_COUNT_RES:
+        match = pattern.search(header)
+        if match:
+            return int(match.group(1))
+    return None
+
+
+def header_count_issue(text: str, parsed: int, label: str) -> str:
+    stated = header_channel_count(text)
+    if stated is None:
+        return f"header has no channel count; {parsed} channels parsed"
+    if stated != parsed:
+        return f"header says {stated} channels, but {label} holds {parsed} channels"
+    return ""
 
 
 def read_guides(path: Path) -> list[str]:
@@ -181,6 +211,10 @@ def verify_playlist(path: Path, epg_dir: Path, dead: dict[str, str], cache: dict
         issues.append(f"the header advertises {len(guides)} guides; a player downloads every one "
                       f"before it shows a listing ({allowed_guides} is the published maximum: "
                       f"the merged guide plus {scraper.MAX_HEADER_GUIDES} fallbacks)")
+
+    count_issue = header_count_issue(text, len(channels), relative(path))
+    if count_issue:
+        issues.append(count_issue)
 
     urls = [channel.url for channel in channels]
     duplicates = collections.Counter(url for url in urls if url)
@@ -369,6 +403,12 @@ def verify_category_shelf(shelf_dir: Path, main_path: Path, usa_path: Path,
                 if missing:
                     issue += f"; e.g. {missing!r} is not in it"
                 issues.append(issue)
+            count_issue = header_count_issue(
+                item.path.read_text(encoding="utf-8", errors="replace"),
+                len(committed), relative(item.path))
+            if count_issue:
+                entry["status"] = "problem"
+                issues.append(count_issue)
         if item.path.is_file():
             guides = read_guides(item.path)
             allowed = 1 + scraper.MAX_HEADER_GUIDES
