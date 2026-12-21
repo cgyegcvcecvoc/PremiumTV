@@ -1,34 +1,15 @@
 # Live-event pre-publish gate
 
 - **Playlist:** `playlists/PremiumTV.m3u`
-- **Run:** 2026-12-20T12:02:12Z
-- **Entries / fixtures:** 2 / 2
+- **Run:** 2026-12-21T15:13:29Z
+- **Entries / fixtures:** 0 / 0
 - **Working:** 0
 - **Non-matchup event feeds:** 0 (0 working)
-- **Dropped:** 2 (403: 0, 404/410: 2, other: 0, retired: 0)
+- **Dropped:** 0 (403: 0, 404/410: 0, other: 0, retired: 0)
 - **Publishable fixtures:** 0
-- **Refused fixtures (no working feed):** 2
+- **Refused fixtures (no working feed):** 0
 
-## Refused fixtures
-
-| Fixture | Sport | Entries |
-|---|---|---:|
-| Brisbane Roar vs. WS Wanderers | Soccer | 1 |
-| Australia vs. New Zealand | Cricket | 1 |
-
-## Dropped fixture entries
-
-| Fixture | Feed | Outcome | HTTP | Reason |
-|---|---|---|---:|---|
-| Brisbane Roar vs. WS Wanderers | [Australia A-League] Brisbane Roar vs WS Wanderers (FAWA) | dropped_404 | 404 | HTTP 404 |
-| Australia vs. New Zealand | [Cricket] Australia vs New Zealand (FAWA) | dropped_404 | 404 | HTTP 404 |
-
-## Derived playlists synchronized
-
-| Playlist | Removed | Entries left |
-|---|---:|---:|
-| playlists/countries/USA.m3u | 2 | 4667 |
-| playlists/live/USA.m3u | 2 | 4667 |
+No live-event entries were found; no entries were removed.
 
 ## Interpretation
 
