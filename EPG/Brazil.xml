@@ -34,6 +34,14 @@
     <display-name>BR - ESPN 4</display-name>
     <icon src="https://epg.pw/media/images/epg/2026/09/14/20260914030732669334_90.png" />
   </channel>
+  <channel id="ESPN.br@SD">
+    <display-name>ESPN (Brazil) (1080p)</display-name>
+    <display-name>BR - ESPN</display-name>
+    <display-name>ESPN.br</display-name>
+    <display-name>ESPN</display-name>
+    <display-name>418725</display-name>
+    <icon src="https://iptv-epg.org/images/FY__tMZrZ2iFOm4YiN4vdfTywNY5fqjtldNMFvKRujd4sojfqEsUUfFKso6OYjzPf1QBDVWzoG-Q9l5U_S8--xsSxKZ21l-jrmQIj2Y" />
+  </channel>
   <channel id="ESPN.br@HD">
     <display-name>ESPN (Brazil) HD (720p)</display-name>
     <display-name>BR - ESPN</display-name>
@@ -619,10 +627,10 @@
   </channel>
   <channel id="HBOSignature.br@SD">
     <display-name>HBO Signature (720p)</display-name>
-    <display-name>HBO Signature (HD)</display-name>
-    <display-name>369758</display-name>
     <display-name>HBO Signature HD</display-name>
     <display-name>465279</display-name>
+    <display-name>HBO Signature (HD)</display-name>
+    <display-name>369758</display-name>
     <display-name>HBO Signature</display-name>
     <icon src="https://epg.pw/media/images/epg/2025/01/28/20250128121206693611_15" />
   </channel>
@@ -794,10 +802,6 @@
     <display-name>Times Brasil (720p)</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Times_Brasil_CNBC_logo_2025.svg/960px-Times_Brasil_CNBC_logo_2025.svg.png" />
   </channel>
-  <channel id="TVAFolha.br@SD">
-    <display-name>TV A Folha (720p)</display-name>
-    <icon src="https://i.imgur.com/I7XGMhj.png" />
-  </channel>
   <channel id="TVBrusque.br@SD">
     <display-name>TV Brusque (720p)</display-name>
     <icon src="https://i.imgur.com/J2EAZPS.png" />
@@ -914,18 +918,6 @@
     <display-name>TVCamara.br</display-name>
     <icon src="https://iptv-epg.org/images/lzuLmPHfYV9Lb1Jx3ZMYHJtxhUMTWxo2thwvb1u_cNXTdkaSDwuUoDuYdypdRjM3rgGst2WjjgfrVBEszM8mZTRGKkOyvlKqXMUcrSvPVWxy" />
   </channel>
-  <programme start="20261220190000 +0000" stop="20261220200000 +0000" channel="Band.Sports.br">
-    <title>Esporte Agora</title>
-  </programme>
-  <programme start="20261220200000 +0000" stop="20261220220000 +0000" channel="Band.Sports.br">
-    <title>Concurso de Salto Nacional - Doda Training Center</title>
-  </programme>
-  <programme start="20261220220000 +0000" stop="20261220230000 +0000" channel="Band.Sports.br">
-    <title>Etapa de Interlagos - Corrida 1</title>
-  </programme>
-  <programme start="20261220230000 +0000" stop="20261221000000 +0000" channel="Band.Sports.br">
-    <title>Etapa de Interlagos - Corrida 2</title>
-  </programme>
   <programme start="20261221000000 +0000" stop="20261221013000 +0000" channel="Band.Sports.br">
     <title>Encontro de Craques</title>
   </programme>
@@ -1230,12 +1222,33 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261220185500 +0000" stop="20261220210000 +0000" channel="ESPN3.br@HD">
-    <title>PSV x Zwolle</title>
-    <live />
+  <programme start="20261223020000 +0000" stop="20261223040000 +0000" channel="Band.Sports.br">
+    <title>Concurso de Salto Nacional: Doda Training Center: Finais - VT</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261220210000 +0000" stop="20261220233000 +0000" channel="ESPN3.br@HD">
-    <title>VT - NBA: Los Angeles Lakers x Denver Nuggets</title>
+  <programme start="20261223040000 +0000" stop="20261223050000 +0000" channel="Band.Sports.br">
+    <title>Resenha Rádio Bandeirantes - Ao Vivo</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223050000 +0000" stop="20261223060000 +0000" channel="Band.Sports.br">
+    <title>Bola Rolando - Ao Vivo</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223060000 +0000" stop="20261223070000 +0000" channel="Band.Sports.br">
+    <title>Respirando a Semana de Vela</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
   <programme start="20261220233000 +0000" stop="20261221003000 +0000" channel="ESPN3.br@HD">
     <title>US Open Review Show</title>
@@ -1487,6 +1500,27 @@
   </programme>
   <programme start="20261223013000 +0000" stop="20261223023000 +0000" channel="ESPN3.br@HD">
     <title>Roland Garros 2026: Tournament Review</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223023000 +0000" stop="20261223033000 +0000" channel="ESPN3.br@HD">
+    <title>Futebol Americano Universitário: Delaware x Miami (OH) - Ao Vivo</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223033000 +0000" stop="20261223060000 +0000" channel="ESPN3.br@HD">
+    <title>Futebol Americano Universitário: Delaware x Miami (OH) - Ao Vivo</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223060000 +0000" stop="20261223070000 +0000" channel="ESPN3.br@HD">
+    <title>Futebol Americano Universitário: Toledo x Geórgia Southern - Ao Vivo</title>
     <date>20261223</date>
     <audio>
       <stereo>stereo</stereo>
@@ -1805,6 +1839,27 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
+  <programme start="20261223023000 +0000" stop="20261223024000 +0000" channel="ESPN4.br@SD">
+    <title>Momento ESPN</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223024000 +0000" stop="20261223044500 +0000" channel="ESPN4.br@SD">
+    <title>Braga x Acadêmico Viseu - Ao Vivo</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223044500 +0000" stop="20261223064500 +0000" channel="ESPN4.br@SD">
+    <title>VT - Besiktas x Rizespor</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
   <programme start="20261220180000 +0000" stop="20261221003000 +0000" channel="ESPN4.br@HD">
     <title>NFL Redzone</title>
     <live />
@@ -2118,11 +2173,291 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261220185500 +0000" stop="20261220210000 +0000" channel="ESPN.br@HD">
-    <title>Logroño x Barcelona</title>
+  <programme start="20261223023000 +0000" stop="20261223024000 +0000" channel="ESPN4.br@HD">
+    <title>Momento ESPN</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261220210000 +0000" stop="20261220220000 +0000" channel="ESPN.br@HD">
-    <title>SportsCenter</title>
+  <programme start="20261223024000 +0000" stop="20261223044500 +0000" channel="ESPN4.br@HD">
+    <title>Braga x Acadêmico Viseu - Ao Vivo</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223044500 +0000" stop="20261223064500 +0000" channel="ESPN4.br@HD">
+    <title>VT - Besiktas x Rizespor</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221000000 +0000" stop="20261221002000 +0000" channel="ESPN.br@SD">
+    <title>Sportscenter Abre o Jogo - Ao Vivo</title>
+    <desc>Abertura da transmissão das grandes competições esportivas. Análises completas, materiais exclusivos e todas as últimas notícias sobre o evento que virá a seguir.</desc>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221002000 +0000" stop="20261221023000 +0000" channel="ESPN.br@SD">
+    <title>Arsenal x Manchester United - Ao Vivo</title>
+    <desc>Arsenal e Manchester United jogam pela 16ª rodada do Primeiro Turno da Campeonato Premier League, no Arsenal Stadium, em Londres, Reino Unido.</desc>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221023000 +0000" stop="20261221025500 +0000" channel="ESPN.br@SD">
+    <title>Sportscenter Abre o Jogo - Ao Vivo</title>
+    <desc>Abertura da transmissão das grandes competições esportivas. Análises completas, materiais exclusivos e todas as últimas notícias sobre o evento que virá a seguir.</desc>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221025500 +0000" stop="20261221045500 +0000" channel="ESPN.br@SD">
+    <title>Logroño United x Barcelona - Ao Vivo</title>
+    <desc>Logroño United e Barcelona se enfrentam pela oitavas da Copa da Rainha no Estádio Municipal Las Gaunas, Espanha.</desc>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221045500 +0000" stop="20261221070000 +0000" channel="ESPN.br@SD">
+    <title>Amistoso de Despedida de Carlos Tevez - Ao Vivo</title>
+    <desc>Adios Apache Amistoso de Despedida de Carlos Tevez jogam no .</desc>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221070000 +0000" stop="20261221080000 +0000" channel="ESPN.br@SD">
+    <title>Sportscenter - Ao Vivo</title>
+    <desc>O telejornal esportivo mais assistido no mundo! Os principais fatos, imagens que marcaram o dia, temas fundamentais e polêmicos. Informação apurada e opinião transparente, sem abrir mão do bom humor.</desc>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221080000 +0000" stop="20261221090000 +0000" channel="ESPN.br@SD">
+    <title>Resenha</title>
+    <desc>Resenha com jogadores e ex-jogadores de futebol em um ambiente descontraído e cheio de histórias imperdíveis.</desc>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221090000 +0000" stop="20261221110000 +0000" channel="ESPN.br@SD">
+    <title>VT - Roma x Juventus</title>
+    <desc>Roma e Juventus jogam pela 16ª rodada do Primeiro Turno do Campeonato Italiano, no Olímpico de Roma, em Roma, Itália.</desc>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221110000 +0000" stop="20261221130000 +0000" channel="ESPN.br@SD">
+    <title>VT - Liverpool x Tottenham Hotspur</title>
+    <desc>Liverpool e Tottenham Hotspur jogam pela 16ª rodada do Primeiro Turno da Campeonato Premier League, no Anfield, em Merseyside, Inglaterra.</desc>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221130000 +0000" stop="20261221150000 +0000" channel="ESPN.br@SD">
+    <title>VT - Brighton &amp; Hove Albion x Ipswich</title>
+    <desc>Brighton &amp; Hove Albion e Ipswich jogam pela 16ª rodada do Primeiro Turno da Campeonato Premier League.</desc>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221150000 +0000" stop="20261221160000 +0000" channel="ESPN.br@SD">
+    <title>Resenha: Alan Ruschel</title>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221160000 +0000" stop="20261221180000 +0000" channel="ESPN.br@SD">
+    <title>VT - Logroño United x Barcelona</title>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221180000 +0000" stop="20261221200000 +0000" channel="ESPN.br@SD">
+    <title>Adios Apache: Amistoso de Despedida de Carlos Tevez - Ao Vivo</title>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221200000 +0000" stop="20261221210000 +0000" channel="ESPN.br@SD">
+    <title>Sportscenter</title>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221210000 +0000" stop="20261221230000 +0000" channel="ESPN.br@SD">
+    <title>VT - Belgrano x River Plate</title>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221230000 +0000" stop="20261222000000 +0000" channel="ESPN.br@SD">
+    <title>Sportscenter - Ao Vivo</title>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261222000000 +0000" stop="20261222020000 +0000" channel="ESPN.br@SD">
+    <title>F Show - Ao Vivo</title>
+    <date>20261222</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261222020000 +0000" stop="20261222035000 +0000" channel="ESPN.br@SD">
+    <title>Mundo F - Ao Vivo</title>
+    <date>20261222</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261222035000 +0000" stop="20261222060000 +0000" channel="ESPN.br@SD">
+    <title>Chelsea x Aston Villa - Ao Vivo</title>
+    <date>20261222</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261222060000 +0000" stop="20261222070000 +0000" channel="ESPN.br@SD">
+    <title>Equipe F - Ao Vivo</title>
+    <date>20261222</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261222070000 +0000" stop="20261222080000 +0000" channel="ESPN.br@SD">
+    <title>Sportscenter - Ao Vivo</title>
+    <date>20261222</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261222080000 +0000" stop="20261222090000 +0000" channel="ESPN.br@SD">
+    <title>Linha de Passe: Mesa-Redonda - Ao Vivo</title>
+    <date>20261222</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261222090000 +0000" stop="20261222110000 +0000" channel="ESPN.br@SD">
+    <title>VT - Arsenal x Manchester United</title>
+    <date>20261222</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261222110000 +0000" stop="20261222120000 +0000" channel="ESPN.br@SD">
+    <title>Sportscenter</title>
+    <desc>O telejornal esportivo mais assistido no mundo! Os principais fatos, imagens que marcaram o dia, temas fundamentais e polêmicos. Informação apurada e opinião transparente, sem abrir mão do bom humor.</desc>
+    <date>20261222</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261222120000 +0000" stop="20261222130000 +0000" channel="ESPN.br@SD">
+    <title>Linha de Passe: Mesa-Redonda</title>
+    <desc>Os craques da ESPN se reúnem na mesa redonda de maior prestígio do futebol. O debate mais acalorado, as melhores críticas, comentários e a análise completa da rodada.</desc>
+    <date>20261222</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261222130000 +0000" stop="20261222150000 +0000" channel="ESPN.br@SD">
+    <title>VT - Famalicão x Porto</title>
+    <desc>Famalicão e Porto jogam pela 15ª rodada do Primeiro Turno do Campeonato Português, no Municipal de Famalicão, em Vila Nova de Famalicão, Portugal.</desc>
+    <date>20261222</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261222150000 +0000" stop="20261222170000 +0000" channel="ESPN.br@SD">
+    <title>Mundo F</title>
+    <date>20261222</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261222170000 +0000" stop="20261222190000 +0000" channel="ESPN.br@SD">
+    <title>VT - Trabzonspor x Kocaelispor</title>
+    <date>20261222</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261222190000 +0000" stop="20261222200000 +0000" channel="ESPN.br@SD">
+    <title>Linha de Passe: Mesa-Redonda</title>
+    <date>20261222</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261222200000 +0000" stop="20261222210000 +0000" channel="ESPN.br@SD">
+    <title>Sportscenter</title>
+    <date>20261222</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261222210000 +0000" stop="20261222230000 +0000" channel="ESPN.br@SD">
+    <title>VT - Arsenal x Manchester United</title>
+    <date>20261222</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261222230000 +0000" stop="20261223000000 +0000" channel="ESPN.br@SD">
+    <title>Sportscenter - Ao Vivo</title>
+    <date>20261222</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223000000 +0000" stop="20261223020000 +0000" channel="ESPN.br@SD">
+    <title>F Show - Ao Vivo</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223020000 +0000" stop="20261223034000 +0000" channel="ESPN.br@SD">
+    <title>Mundo F - Ao Vivo</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223034000 +0000" stop="20261223044000 +0000" channel="ESPN.br@SD">
+    <title>Sportscenter</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223044000 +0000" stop="20261223064500 +0000" channel="ESPN.br@SD">
+    <title>Sporting x Estoril - Ao Vivo</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
   <programme start="20261221000000 +0000" stop="20261221002000 +0000" channel="ESPN.br@HD">
     <title>Sportscenter Abre o Jogo - Ao Vivo</title>
@@ -2363,6 +2698,27 @@
   </programme>
   <programme start="20261223000000 +0000" stop="20261223020000 +0000" channel="ESPN.br@HD">
     <title>F Show - Ao Vivo</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223020000 +0000" stop="20261223034000 +0000" channel="ESPN.br@HD">
+    <title>Mundo F - Ao Vivo</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223034000 +0000" stop="20261223044000 +0000" channel="ESPN.br@HD">
+    <title>Sportscenter</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223044000 +0000" stop="20261223064500 +0000" channel="ESPN.br@HD">
+    <title>Sporting x Estoril - Ao Vivo</title>
     <date>20261223</date>
     <audio>
       <stereo>stereo</stereo>
@@ -2718,26 +3074,26 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261220180000 +0000" stop="20261220220000 +0000" channel="FashionTV.br@SD">
-    <title>Joias Vip</title>
+  <programme start="20261223043000 +0000" stop="20261223050000 +0000" channel="CanalRural.br@SD">
+    <title>Mercado &amp; Quadros</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261220220000 +0000" stop="20261220223000 +0000" channel="FashionTV.br@SD">
-    <title>Drag Ataque</title>
+  <programme start="20261223050000 +0000" stop="20261223053000 +0000" channel="CanalRural.br@SD">
+    <title>Canal Rural Entrevista</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261220223000 +0000" stop="20261220224500 +0000" channel="FashionTV.br@SD">
-    <title>Galeria</title>
-  </programme>
-  <programme start="20261220224500 +0000" stop="20261220232000 +0000" channel="FashionTV.br@SD">
-    <title>Esporte É Coisa de Mulher</title>
-  </programme>
-  <programme start="20261220232000 +0000" stop="20261220232500 +0000" channel="FashionTV.br@SD">
-    <title>Estilo Próprio</title>
-  </programme>
-  <programme start="20261220232500 +0000" stop="20261220233000 +0000" channel="FashionTV.br@SD">
-    <title>Estilo Próprio na Prática</title>
-  </programme>
-  <programme start="20261220233000 +0000" stop="20261221000000 +0000" channel="FashionTV.br@SD">
-    <title>Feminíssima Talks</title>
+  <programme start="20261223053000 +0000" stop="20261223063000 +0000" channel="CanalRural.br@SD">
+    <title>Rural Notícias</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
   <programme start="20261221000000 +0000" stop="20261221003000 +0000" channel="FashionTV.br@SD">
     <title>Duelo de Marceneiros</title>
@@ -3348,20 +3704,107 @@
   <programme start="20261223013000 +0000" stop="20261223020000 +0000" channel="FashionTV.br@SD">
     <title>Drag Ataque</title>
   </programme>
-  <programme start="20261220180000 +0000" stop="20261220220000 +0000" channel="FishTV.br@SD">
-    <title>TV Shopping Brasil</title>
+  <programme start="20261223020000 +0000" stop="20261223023000 +0000" channel="FashionTV.br@SD">
+    <title>Grandes Fotógrafos, Pequenos Formatos</title>
   </programme>
-  <programme start="20261220220000 +0000" stop="20261220223000 +0000" channel="FishTV.br@SD">
-    <title>Destinos</title>
+  <programme start="20261223023000 +0000" stop="20261223030000 +0000" channel="FashionTV.br@SD">
+    <title>Caravana Internacional da Moda</title>
   </programme>
-  <programme start="20261220223000 +0000" stop="20261220230000 +0000" channel="FishTV.br@SD">
-    <title>Pesca Goiás</title>
+  <programme start="20261223030000 +0000" stop="20261223030500 +0000" channel="FashionTV.br@SD">
+    <title>FashionTV News</title>
   </programme>
-  <programme start="20261220230000 +0000" stop="20261220233000 +0000" channel="FishTV.br@SD">
-    <title>Provas e Torneios</title>
+  <programme start="20261223030500 +0000" stop="20261223031000 +0000" channel="FashionTV.br@SD">
+    <title>FashionTV News</title>
   </programme>
-  <programme start="20261220233000 +0000" stop="20261221000000 +0000" channel="FishTV.br@SD">
-    <title>Ygarapé Caminho das Águas</title>
+  <programme start="20261223031000 +0000" stop="20261223031500 +0000" channel="FashionTV.br@SD">
+    <title>FashionTV News</title>
+  </programme>
+  <programme start="20261223031500 +0000" stop="20261223032000 +0000" channel="FashionTV.br@SD">
+    <title>FashionTV News</title>
+  </programme>
+  <programme start="20261223032000 +0000" stop="20261223032500 +0000" channel="FashionTV.br@SD">
+    <title>FashionTV News</title>
+  </programme>
+  <programme start="20261223032500 +0000" stop="20261223033000 +0000" channel="FashionTV.br@SD">
+    <title>FashionTV News</title>
+  </programme>
+  <programme start="20261223033000 +0000" stop="20261223033500 +0000" channel="FashionTV.br@SD">
+    <title>YouFashion</title>
+  </programme>
+  <programme start="20261223033500 +0000" stop="20261223034000 +0000" channel="FashionTV.br@SD">
+    <title>YouFashion</title>
+  </programme>
+  <programme start="20261223034000 +0000" stop="20261223034500 +0000" channel="FashionTV.br@SD">
+    <title>YouFashion</title>
+  </programme>
+  <programme start="20261223034500 +0000" stop="20261223035000 +0000" channel="FashionTV.br@SD">
+    <title>YouFashion</title>
+  </programme>
+  <programme start="20261223035000 +0000" stop="20261223035500 +0000" channel="FashionTV.br@SD">
+    <title>YouFashion</title>
+  </programme>
+  <programme start="20261223035500 +0000" stop="20261223040000 +0000" channel="FashionTV.br@SD">
+    <title>YouFashion</title>
+  </programme>
+  <programme start="20261223040000 +0000" stop="20261223040500 +0000" channel="FashionTV.br@SD">
+    <title>Cannes</title>
+  </programme>
+  <programme start="20261223040500 +0000" stop="20261223041000 +0000" channel="FashionTV.br@SD">
+    <title>Cannes</title>
+  </programme>
+  <programme start="20261223041000 +0000" stop="20261223041500 +0000" channel="FashionTV.br@SD">
+    <title>Cannes</title>
+  </programme>
+  <programme start="20261223041500 +0000" stop="20261223042000 +0000" channel="FashionTV.br@SD">
+    <title>Cannes</title>
+  </programme>
+  <programme start="20261223042000 +0000" stop="20261223042500 +0000" channel="FashionTV.br@SD">
+    <title>Cannes</title>
+  </programme>
+  <programme start="20261223042500 +0000" stop="20261223043000 +0000" channel="FashionTV.br@SD">
+    <title>Cannes</title>
+  </programme>
+  <programme start="20261223043000 +0000" stop="20261223043500 +0000" channel="FashionTV.br@SD">
+    <title>Estilo Próprio na Prática</title>
+  </programme>
+  <programme start="20261223043500 +0000" stop="20261223044000 +0000" channel="FashionTV.br@SD">
+    <title>Estilo Próprio na Prática</title>
+  </programme>
+  <programme start="20261223044000 +0000" stop="20261223044500 +0000" channel="FashionTV.br@SD">
+    <title>Estilo Próprio na Prática</title>
+  </programme>
+  <programme start="20261223044500 +0000" stop="20261223045000 +0000" channel="FashionTV.br@SD">
+    <title>Estilo Próprio na Prática</title>
+  </programme>
+  <programme start="20261223045000 +0000" stop="20261223045500 +0000" channel="FashionTV.br@SD">
+    <title>Estilo Próprio na Prática</title>
+  </programme>
+  <programme start="20261223045500 +0000" stop="20261223050000 +0000" channel="FashionTV.br@SD">
+    <title>Estilo Próprio na Prática</title>
+  </programme>
+  <programme start="20261223050000 +0000" stop="20261223051500 +0000" channel="FashionTV.br@SD">
+    <title>Designers at Work</title>
+  </programme>
+  <programme start="20261223051500 +0000" stop="20261223053000 +0000" channel="FashionTV.br@SD">
+    <title>Designers at Work</title>
+  </programme>
+  <programme start="20261223053000 +0000" stop="20261223054500 +0000" channel="FashionTV.br@SD">
+    <title>Designers at Work</title>
+  </programme>
+  <programme start="20261223054500 +0000" stop="20261223060000 +0000" channel="FashionTV.br@SD">
+    <title>Designers at Work</title>
+  </programme>
+  <programme start="20261223060000 +0000" stop="20261223060500 +0000" channel="FashionTV.br@SD">
+    <title>Box Brazil Play News</title>
+  </programme>
+  <programme start="20261223060500 +0000" stop="20261223061000 +0000" channel="FashionTV.br@SD">
+    <title>Box Brazil Play News</title>
+  </programme>
+  <programme start="20261223061000 +0000" stop="20261223061500 +0000" channel="FashionTV.br@SD">
+    <title>Box Brazil Play News</title>
+  </programme>
+  <programme start="20261223061500 +0000" stop="20261223062000 +0000" channel="FashionTV.br@SD">
+    <title>Box Brazil Play News</title>
   </programme>
   <programme start="20261221000000 +0000" stop="20261221003000 +0000" channel="FishTV.br@SD">
     <title>Fish News</title>
@@ -3605,6 +4048,30 @@
   </programme>
   <programme start="20261223013000 +0000" stop="20261223020000 +0000" channel="FishTV.br@SD">
     <title>Slow Fishing</title>
+  </programme>
+  <programme start="20261223020000 +0000" stop="20261223023000 +0000" channel="FishTV.br@SD">
+    <title>Pura Pesca</title>
+  </programme>
+  <programme start="20261223023000 +0000" stop="20261223030000 +0000" channel="FishTV.br@SD">
+    <title>Movidos pela Pesca</title>
+  </programme>
+  <programme start="20261223030000 +0000" stop="20261223033000 +0000" channel="FishTV.br@SD">
+    <title>Pesca Goiás</title>
+  </programme>
+  <programme start="20261223033000 +0000" stop="20261223040000 +0000" channel="FishTV.br@SD">
+    <title>Remos e Rumos</title>
+  </programme>
+  <programme start="20261223040000 +0000" stop="20261223050000 +0000" channel="FishTV.br@SD">
+    <title>Na Pegada do Fly</title>
+  </programme>
+  <programme start="20261223050000 +0000" stop="20261223053000 +0000" channel="FishTV.br@SD">
+    <title>Família Nakamura</title>
+  </programme>
+  <programme start="20261223053000 +0000" stop="20261223060000 +0000" channel="FishTV.br@SD">
+    <title>Biopesca</title>
+  </programme>
+  <programme start="20261223060000 +0000" stop="20261223063000 +0000" channel="FishTV.br@SD">
+    <title>Natureza Urbana</title>
   </programme>
   <programme start="20261221010000 +0000" stop="20261221030000 +0000" channel="Record.TV.br">
     <title>Cine Maior Especial</title>
@@ -3872,28 +4339,44 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261220193000 +0000" stop="20261220210500 +0000" channel="RedeBrasil.br@SD">
-    <title>O Garoto-Formiga</title>
+  <programme start="20261223023000 +0000" stop="20261223033000 +0000" channel="Record.TV.br">
+    <title>Jesus</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261220210500 +0000" stop="20261220213000 +0000" channel="RedeBrasil.br@SD">
-    <title>A Feiticeira</title>
+  <programme start="20261223033000 +0000" stop="20261223044000 +0000" channel="Record.TV.br">
+    <title>Cidade Alerta</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261220213000 +0000" stop="20261220215500 +0000" channel="RedeBrasil.br@SD">
-    <title>Família Dinossauros</title>
+  <programme start="20261223044000 +0000" stop="20261223044500 +0000" channel="Record.TV.br">
+    <title>Jornal da Record 24h</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261220215500 +0000" stop="20261220222000 +0000" channel="RedeBrasil.br@SD">
-    <title>Mr. Bean</title>
+  <programme start="20261223044500 +0000" stop="20261223050000 +0000" channel="Record.TV.br">
+    <title>Cidade Alerta</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261220222000 +0000" stop="20261220224500 +0000" channel="RedeBrasil.br@SD">
-    <title>Blossom</title>
+  <programme start="20261223050000 +0000" stop="20261223055000 +0000" channel="Record.TV.br">
+    <title>Cidade Alerta</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261220224500 +0000" stop="20261220230000 +0000" channel="RedeBrasil.br@SD">
-    <title>Findi Quiz</title>
-  </programme>
-  <programme start="20261221000000 +0000" stop="20261221001500 +0000" channel="RedeBrasil.br@SD">
-    <title>Os Três Patetas</title>
-    <desc>Enquanto estrelam em filmes, Larry, Moe, Curly e às vezes Shemp, nos divertem com comédia de pastelão e se envolvem em muitas situações de violência, mas de contexto cômico.</desc>
-    <date>20261221</date>
+  <programme start="20261223055000 +0000" stop="20261223065500 +0000" channel="Record.TV.br">
+    <title>Cidade Alerta</title>
+    <date>20261223</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
@@ -4458,14 +4941,85 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261220183000 +0000" stop="20261220210000 +0000" channel="RedeTV.br@HD">
-    <title>A Hora do Zap</title>
+  <programme start="20261223020000 +0000" stop="20261223021500 +0000" channel="RedeBrasil.br@SD">
+    <title>Programa Pago</title>
+    <desc>Espaço publicitário destinado à comercialização de produtos e serviços.</desc>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261220210000 +0000" stop="20261220220000 +0000" channel="RedeTV.br@HD">
-    <title>Mega Sonho</title>
+  <programme start="20261223021500 +0000" stop="20261223023000 +0000" channel="RedeBrasil.br@SD">
+    <title>Brasil News</title>
+    <desc>Os principais destaques do noticiário nacional e internacional, com um formato ágil e dinâmico.</desc>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261220220000 +0000" stop="20261220223000 +0000" channel="RedeTV.br@HD">
-    <title>A Hora do Zap</title>
+  <programme start="20261223023000 +0000" stop="20261223033000 +0000" channel="RedeBrasil.br@SD">
+    <title>Ateliê na TV</title>
+    <desc>Humorado, irreverente e diversificado, Dotan Mayo apresenta as novidades e tendências do mundo do artesanato. Aprenda a fazer os mais variados trabalhos manuais, de decoração e pinturas à criação de roupas.</desc>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223033000 +0000" stop="20261223034500 +0000" channel="RedeBrasil.br@SD">
+    <title>Programa Pago</title>
+    <desc>Espaço publicitário destinado à comercialização de produtos e serviços.</desc>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223034500 +0000" stop="20261223041500 +0000" channel="RedeBrasil.br@SD">
+    <title>Oração da Noite</title>
+    <desc>Momento reflexivo de oração.</desc>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223041500 +0000" stop="20261223044500 +0000" channel="RedeBrasil.br@SD">
+    <title>Eu, a Patroa e as Crianças</title>
+    <desc>O amoroso pai de família Michael Kyle engravidou Janet quando ela ainda era uma adolescente. Os dois se casaram e tiveram três filhos, mas o fantasma de sua própria história faz com que Michael alimente um verdadeiro pavor de que o mesmo aconteça com seus filhos. Por isso, ele sonha com uma família à moda antiga, mas, na prática, vive uma realidade bem diferente. Sua mulher não é uma dona de casa</desc>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223044500 +0000" stop="20261223050000 +0000" channel="RedeBrasil.br@SD">
+    <title>Voltz Man</title>
+    <desc>Espaço publicitário destinado à divulgação de produtos e serviços para a saúde masculina.</desc>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223050000 +0000" stop="20261223051500 +0000" channel="RedeBrasil.br@SD">
+    <title>O Melhor da Semana</title>
+    <desc>Tudo que rolou de melhor durante a semana na Rede Brasil.</desc>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223051500 +0000" stop="20261223054500 +0000" channel="RedeBrasil.br@SD">
+    <title>Agente 86</title>
+    <desc>Um agente secreto e muito atrapalhado tenta salvar o mundo da terrível organização KAOS.</desc>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223054500 +0000" stop="20261223063000 +0000" channel="RedeBrasil.br@SD">
+    <title>Live: Brasil News</title>
+    <desc>Os principais destaques do noticiário nacional e internacional, com um formato ágil e dinâmico.</desc>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
   <programme start="20261221000000 +0000" stop="20261221020000 +0000" channel="RedeTV.br@HD">
     <title>A Hora Do Zap</title>
@@ -4733,23 +5287,26 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261220190000 +0000" stop="20261220203000 +0000" channel="TV.Brasil.br">
-    <title>Teca e Tuti: Uma Noite na Biblioteca</title>
+  <programme start="20261223020000 +0000" stop="20261223040000 +0000" channel="RedeTV.br@HD">
+    <title>A Tarde é Sua</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261220203000 +0000" stop="20261220210000 +0000" channel="TV.Brasil.br">
-    <title>É Logo Ali!</title>
+  <programme start="20261223040000 +0000" stop="20261223050000 +0000" channel="RedeTV.br@HD">
+    <title>Igreja Universal do Reino de Deus</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261220210000 +0000" stop="20261220213000 +0000" channel="TV.Brasil.br">
-    <title>Brasil Sobre Duas Rodas</title>
-  </programme>
-  <programme start="20261220213000 +0000" stop="20261220220000 +0000" channel="TV.Brasil.br">
-    <title>Meu Pedaço do Brasil</title>
-  </programme>
-  <programme start="20261220220000 +0000" stop="20261220223000 +0000" channel="TV.Brasil.br">
-    <title>Recordar É TV</title>
-  </programme>
-  <programme start="20261220223000 +0000" stop="20261220233000 +0000" channel="TV.Brasil.br">
-    <title>Um Ano Selvagem na Terra</title>
+  <programme start="20261223050000 +0000" stop="20261223063000 +0000" channel="RedeTV.br@HD">
+    <title>RedeTV! Notícias - 2ª Edição</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
   <programme start="20261221000000 +0000" stop="20261221010000 +0000" channel="TV.Brasil.br">
     <title>Samba na Gamboa</title>
@@ -5544,6 +6101,48 @@
   </programme>
   <programme start="20261223013000 +0000" stop="20261223020000 +0000" channel="TV.Brasil.br">
     <title>Meu Pedaço Do Brasil</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223020000 +0000" stop="20261223023000 +0000" channel="TV.Brasil.br">
+    <title>Nossos Biomas</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223023000 +0000" stop="20261223030000 +0000" channel="TV.Brasil.br">
+    <title>Expedições</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223030000 +0000" stop="20261223050000 +0000" channel="TV.Brasil.br">
+    <title>Sem Censura</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223050000 +0000" stop="20261223053000 +0000" channel="TV.Brasil.br">
+    <title>Brasil Sobre Duas Rodas</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223053000 +0000" stop="20261223060000 +0000" channel="TV.Brasil.br">
+    <title>Stadium</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223060000 +0000" stop="20261223070000 +0000" channel="TV.Brasil.br">
+    <title>Repórter Brasil</title>
     <date>20261223</date>
     <audio>
       <stereo>stereo</stereo>
@@ -6403,6 +7002,104 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
+  <programme start="20261223014500 +0000" stop="20261223020000 +0000" channel="TV.Cultura.br">
+    <title>Quintal TV</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223020000 +0000" stop="20261223021500 +0000" channel="TV.Cultura.br">
+    <title>Gildo</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223021500 +0000" stop="20261223023000 +0000" channel="TV.Cultura.br">
+    <title>Bluey</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223023000 +0000" stop="20261223024500 +0000" channel="TV.Cultura.br">
+    <title>Iuri &amp; Udi</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223024500 +0000" stop="20261223030000 +0000" channel="TV.Cultura.br">
+    <title>O Show da Luna!</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223030000 +0000" stop="20261223032000 +0000" channel="TV.Cultura.br">
+    <title>Weme e a Natureza</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223032000 +0000" stop="20261223034500 +0000" channel="TV.Cultura.br">
+    <title>Turma da Mônica</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223034500 +0000" stop="20261223040000 +0000" channel="TV.Cultura.br">
+    <title>Quintal da Cultura</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223040000 +0000" stop="20261223041500 +0000" channel="TV.Cultura.br">
+    <title>A Caverna de Petra</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223041500 +0000" stop="20261223043000 +0000" channel="TV.Cultura.br">
+    <title>Osmar, a Primeira Fatia do Pão de Forma</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223043000 +0000" stop="20261223050000 +0000" channel="TV.Cultura.br">
+    <title>Irmão do Jorel</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223050000 +0000" stop="20261223053000 +0000" channel="TV.Cultura.br">
+    <title>O Mundo de Beakman</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223053000 +0000" stop="20261223060000 +0000" channel="TV.Cultura.br">
+    <title>Shaun, o Carneiro</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223060000 +0000" stop="20261223070000 +0000" channel="TV.Cultura.br">
+    <title>Antimatéria</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
   <programme start="20261221010000 +0000" stop="20261221070000 +0000" channel="CanaldoBoi.br@SD">
     <title>Leilão Virtual de Corte MB</title>
     <date>20261221</date>
@@ -6907,14 +7604,61 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261220183000 +0000" stop="20261220210000 +0000" channel="RedeTV.br@SD">
-    <title>A Hora do Zap</title>
+  <programme start="20261223020000 +0000" stop="20261223023000 +0000" channel="CanaldoBoi.br@SD">
+    <title>Germipasto</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261220210000 +0000" stop="20261220220000 +0000" channel="RedeTV.br@SD">
-    <title>Mega Sonho</title>
+  <programme start="20261223023000 +0000" stop="20261223024500 +0000" channel="CanaldoBoi.br@SD">
+    <title>Leilões Em Destaque</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261220220000 +0000" stop="20261220223000 +0000" channel="RedeTV.br@SD">
-    <title>A Hora do Zap</title>
+  <programme start="20261223024500 +0000" stop="20261223030000 +0000" channel="CanaldoBoi.br@SD">
+    <title>Terralmo Negócios Rurais</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223030000 +0000" stop="20261223033000 +0000" channel="CanaldoBoi.br@SD">
+    <title>Agricultura BR 3ª Edição</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223033000 +0000" stop="20261223034500 +0000" channel="CanaldoBoi.br@SD">
+    <title>Fala Carlão</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223034500 +0000" stop="20261223035000 +0000" channel="CanaldoBoi.br@SD">
+    <title>Agroclima</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223035000 +0000" stop="20261223060000 +0000" channel="CanaldoBoi.br@SD">
+    <title>Mais Pecuária</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223060000 +0000" stop="20261223090000 +0000" channel="CanaldoBoi.br@SD">
+    <title>Leilão Virtual da Apae</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
   <programme start="20261221000000 +0000" stop="20261221020000 +0000" channel="RedeTV.br@SD">
     <title>A Hora Do Zap</title>
@@ -7182,14 +7926,26 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261220180000 +0000" stop="20261220220000 +0000" channel="TVACritica.br@SD">
-    <title>Magazine</title>
+  <programme start="20261223020000 +0000" stop="20261223040000 +0000" channel="RedeTV.br@SD">
+    <title>A Tarde é Sua</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261220220000 +0000" stop="20261220233000 +0000" channel="TVACritica.br@SD">
-    <title>A Hora do Zap</title>
+  <programme start="20261223040000 +0000" stop="20261223050000 +0000" channel="RedeTV.br@SD">
+    <title>Igreja Universal do Reino de Deus</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261220233000 +0000" stop="20261221000000 +0000" channel="TVACritica.br@SD">
-    <title>Mega Sonho</title>
+  <programme start="20261223050000 +0000" stop="20261223063000 +0000" channel="RedeTV.br@SD">
+    <title>RedeTV! Notícias - 2ª Edição</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
   <programme start="20261221000000 +0000" stop="20261221010000 +0000" channel="TVACritica.br@SD">
     <title>Nosso Encontro Entrevistas</title>
@@ -7274,6 +8030,18 @@
   </programme>
   <programme start="20261223010000 +0000" stop="20261223020000 +0000" channel="TVACritica.br@SD">
     <title>Momento Reflexão com Deive Leonardo</title>
+  </programme>
+  <programme start="20261223020000 +0000" stop="20261223030000 +0000" channel="TVACritica.br@SD">
+    <title>17 Horas</title>
+  </programme>
+  <programme start="20261223030000 +0000" stop="20261223040000 +0000" channel="TVACritica.br@SD">
+    <title>A Crítica Brasil</title>
+  </programme>
+  <programme start="20261223040000 +0000" stop="20261223060000 +0000" channel="TVACritica.br@SD">
+    <title>Alerta com Sikêra Júnior</title>
+  </programme>
+  <programme start="20261223060000 +0000" stop="20261223090000 +0000" channel="TVACritica.br@SD">
+    <title>Magazine</title>
   </programme>
   <programme start="20261221021500 +0000" stop="20261221122400 +0000" channel="TVEscola.br@SD">
     <title>Fabulosas Coleções do Seu Gonçalo</title>
@@ -7786,11 +8554,61 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261220190000 +0000" stop="20261220233000 +0000" channel="TVGazeta.br@SD">
-    <title>O Melhor do Mulheres</title>
+  <programme start="20261223014500 +0000" stop="20261223020000 +0000" channel="TVEscola.br@SD">
+    <title>Zou</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261220233000 +0000" stop="20261221000000 +0000" channel="TVGazeta.br@SD">
-    <title>Programa Seguro</title>
+  <programme start="20261223020000 +0000" stop="20261223033000 +0000" channel="TVEscola.br@SD">
+    <title>Fabulosas Coleções do Seu Gonçalo</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223033000 +0000" stop="20261223040000 +0000" channel="TVEscola.br@SD">
+    <title>Mulheres De Macacão</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223040000 +0000" stop="20261223043200 +0000" channel="TVEscola.br@SD">
+    <title>Nova Amazônia</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223043200 +0000" stop="20261223050100 +0000" channel="TVEscola.br@SD">
+    <title>Leituras: Lourenço Cazarré</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223050100 +0000" stop="20261223053000 +0000" channel="TVEscola.br@SD">
+    <title>O Poder do Design</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223053000 +0000" stop="20261223060000 +0000" channel="TVEscola.br@SD">
+    <title>Atividade</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223060000 +0000" stop="20261223063700 +0000" channel="TVEscola.br@SD">
+    <title>Hora Do Enem 2023</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
   <programme start="20261221000000 +0000" stop="20261221010000 +0000" channel="TVGazeta.br@SD">
     <title>MOTO1000GP</title>
@@ -7981,29 +8799,33 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261220180000 +0000" stop="20261220200000 +0000" channel="TVJustica.br@SD">
-    <title>Justiça na Tarde</title>
+  <programme start="20261223023000 +0000" stop="20261223044500 +0000" channel="TVGazeta.br@SD">
+    <title>Mulheres</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261220200000 +0000" stop="20261220203000 +0000" channel="TVJustica.br@SD">
-    <title>República</title>
+  <programme start="20261223044500 +0000" stop="20261223050000 +0000" channel="TVGazeta.br@SD">
+    <title>Gazeta News em 15 minutos</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261220203000 +0000" stop="20261220210000 +0000" channel="TVJustica.br@SD">
-    <title>Plenárias</title>
+  <programme start="20261223050000 +0000" stop="20261223060000 +0000" channel="TVGazeta.br@SD">
+    <title>Gazeta Esportiva</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261220210000 +0000" stop="20261220220000 +0000" channel="TVJustica.br@SD">
-    <title>Entender Direito</title>
-  </programme>
-  <programme start="20261220220000 +0000" stop="20261220223000 +0000" channel="TVJustica.br@SD">
-    <title>Interesse Público</title>
-  </programme>
-  <programme start="20261220223000 +0000" stop="20261220230000 +0000" channel="TVJustica.br@SD">
-    <title>Pela Ordem</title>
-  </programme>
-  <programme start="20261220230000 +0000" stop="20261220233000 +0000" channel="TVJustica.br@SD">
-    <title>Iluminuras</title>
-  </programme>
-  <programme start="20261220233000 +0000" stop="20261221000000 +0000" channel="TVJustica.br@SD">
-    <title>Repórter Eco</title>
+  <programme start="20261223060000 +0000" stop="20261223070000 +0000" channel="TVGazeta.br@SD">
+    <title>Jornal da Gazeta</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
   <programme start="20261221000000 +0000" stop="20261221010000 +0000" channel="TVJustica.br@SD">
     <title>Arena dos Saberes</title>
@@ -8146,26 +8968,17 @@
   <programme start="20261223013000 +0000" stop="20261223020000 +0000" channel="TVJustica.br@SD">
     <title>Hora Extra</title>
   </programme>
-  <programme start="20261220190000 +0000" stop="20261220200000 +0000" channel="TVSenado.br@SD">
-    <title>Habitar/Habitat</title>
+  <programme start="20261223020000 +0000" stop="20261223023000 +0000" channel="TVJustica.br@SD">
+    <title>Via Justiça</title>
   </programme>
-  <programme start="20261220200000 +0000" stop="20261220203000 +0000" channel="TVSenado.br@SD">
-    <title>EcoSenado</title>
+  <programme start="20261223023000 +0000" stop="20261223030000 +0000" channel="TVJustica.br@SD">
+    <title>Palestras Aulas Magnas</title>
   </programme>
-  <programme start="20261220203000 +0000" stop="20261220210000 +0000" channel="TVSenado.br@SD">
-    <title>Tela Brasil</title>
+  <programme start="20261223030000 +0000" stop="20261223060000 +0000" channel="TVJustica.br@SD">
+    <title>Mulheres no Direito Constitucional</title>
   </programme>
-  <programme start="20261220210000 +0000" stop="20261220220000 +0000" channel="TVSenado.br@SD">
-    <title>Concertos em Geral</title>
-  </programme>
-  <programme start="20261220220000 +0000" stop="20261220223000 +0000" channel="TVSenado.br@SD">
-    <title>Leituras</title>
-  </programme>
-  <programme start="20261220223000 +0000" stop="20261220233000 +0000" channel="TVSenado.br@SD">
-    <title>Estúdio A</title>
-  </programme>
-  <programme start="20261220233000 +0000" stop="20261221000000 +0000" channel="TVSenado.br@SD">
-    <title>Tela Brasil</title>
+  <programme start="20261223060000 +0000" stop="20261223093000 +0000" channel="TVJustica.br@SD">
+    <title>Sessão STF</title>
   </programme>
   <programme start="20261221000000 +0000" stop="20261221003000 +0000" channel="TVSenado.br@SD">
     <title>Ecosenado</title>
@@ -8496,104 +9309,19 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261220193000 +0000" stop="20261220194500 +0000" channel="WooHoo.br@SD">
-    <title>Woohoo Surf React</title>
+  <programme start="20261223022000 +0000" stop="20261223052500 +0000" channel="TVSenado.br@SD">
+    <title>Sessão Plenária: Sessão do Senado</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261220194500 +0000" stop="20261220201500 +0000" channel="WooHoo.br@SD">
-    <title>Papo Reto Surf</title>
-  </programme>
-  <programme start="20261220201500 +0000" stop="20261220201800 +0000" channel="WooHoo.br@SD">
-    <title>Snap</title>
-  </programme>
-  <programme start="20261220201800 +0000" stop="20261220202100 +0000" channel="WooHoo.br@SD">
-    <title>Free Surf</title>
-  </programme>
-  <programme start="20261220202100 +0000" stop="20261220202400 +0000" channel="WooHoo.br@SD">
-    <title>Queue Staff Picks</title>
-  </programme>
-  <programme start="20261220202400 +0000" stop="20261220202800 +0000" channel="WooHoo.br@SD">
-    <title>Do Alto</title>
-  </programme>
-  <programme start="20261220202800 +0000" stop="20261220203000 +0000" channel="WooHoo.br@SD">
-    <title>Snap</title>
-  </programme>
-  <programme start="20261220203000 +0000" stop="20261220204500 +0000" channel="WooHoo.br@SD">
-    <title>Queue Action</title>
-  </programme>
-  <programme start="20261220204500 +0000" stop="20261220211500 +0000" channel="WooHoo.br@SD">
-    <title>Interview</title>
-  </programme>
-  <programme start="20261220211500 +0000" stop="20261220213000 +0000" channel="WooHoo.br@SD">
-    <title>Caminhos da Sol</title>
-  </programme>
-  <programme start="20261220213000 +0000" stop="20261220220000 +0000" channel="WooHoo.br@SD">
-    <title>Faixa Livre</title>
-  </programme>
-  <programme start="20261220220000 +0000" stop="20261220220300 +0000" channel="WooHoo.br@SD">
-    <title>Projeto Aloha</title>
-  </programme>
-  <programme start="20261220220300 +0000" stop="20261220220600 +0000" channel="WooHoo.br@SD">
-    <title>Projeto África</title>
-  </programme>
-  <programme start="20261220220600 +0000" stop="20261220220900 +0000" channel="WooHoo.br@SD">
-    <title>Projeto Sardinha</title>
-  </programme>
-  <programme start="20261220220900 +0000" stop="20261220221200 +0000" channel="WooHoo.br@SD">
-    <title>Projeto Ozzie</title>
-  </programme>
-  <programme start="20261220221200 +0000" stop="20261220221500 +0000" channel="WooHoo.br@SD">
-    <title>Projeto Califa</title>
-  </programme>
-  <programme start="20261220221500 +0000" stop="20261220221800 +0000" channel="WooHoo.br@SD">
-    <title>Projeto Central</title>
-  </programme>
-  <programme start="20261220221800 +0000" stop="20261220222100 +0000" channel="WooHoo.br@SD">
-    <title>Projeto Saquá</title>
-  </programme>
-  <programme start="20261220222100 +0000" stop="20261220222400 +0000" channel="WooHoo.br@SD">
-    <title>Projeto Aloha</title>
-  </programme>
-  <programme start="20261220222400 +0000" stop="20261220222700 +0000" channel="WooHoo.br@SD">
-    <title>Projeto África</title>
-  </programme>
-  <programme start="20261220222700 +0000" stop="20261220223000 +0000" channel="WooHoo.br@SD">
-    <title>Projeto Sardinha</title>
-  </programme>
-  <programme start="20261220223000 +0000" stop="20261220223300 +0000" channel="WooHoo.br@SD">
-    <title>Projeto Ozzie</title>
-  </programme>
-  <programme start="20261220223300 +0000" stop="20261220223600 +0000" channel="WooHoo.br@SD">
-    <title>Projeto Califa</title>
-  </programme>
-  <programme start="20261220223600 +0000" stop="20261220223900 +0000" channel="WooHoo.br@SD">
-    <title>Projeto Central</title>
-  </programme>
-  <programme start="20261220223900 +0000" stop="20261220224200 +0000" channel="WooHoo.br@SD">
-    <title>Projeto Saquá</title>
-  </programme>
-  <programme start="20261220224200 +0000" stop="20261220224500 +0000" channel="WooHoo.br@SD">
-    <title>Projeto Aloha</title>
-  </programme>
-  <programme start="20261220224500 +0000" stop="20261220224800 +0000" channel="WooHoo.br@SD">
-    <title>Projeto África</title>
-  </programme>
-  <programme start="20261220224800 +0000" stop="20261220225100 +0000" channel="WooHoo.br@SD">
-    <title>Projeto Sardinha</title>
-  </programme>
-  <programme start="20261220225100 +0000" stop="20261220225400 +0000" channel="WooHoo.br@SD">
-    <title>Projeto Ozzie</title>
-  </programme>
-  <programme start="20261220225400 +0000" stop="20261220225700 +0000" channel="WooHoo.br@SD">
-    <title>Projeto Califa</title>
-  </programme>
-  <programme start="20261220225700 +0000" stop="20261220230000 +0000" channel="WooHoo.br@SD">
-    <title>Projeto Central</title>
-  </programme>
-  <programme start="20261220230000 +0000" stop="20261220233000 +0000" channel="WooHoo.br@SD">
-    <title>Comp Action</title>
-  </programme>
-  <programme start="20261220233000 +0000" stop="20261220234500 +0000" channel="WooHoo.br@SD">
-    <title>Woohoo Surf React</title>
+  <programme start="20261223052500 +0000" stop="20261223063000 +0000" channel="TVSenado.br@SD">
+    <title>Sessão Plenária: Sessão do Senado</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
   <programme start="20261221000000 +0000" stop="20261221003000 +0000" channel="WooHoo.br@SD">
     <title>Rota do Jogo</title>
@@ -9638,11 +10366,131 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261220182500 +0000" stop="20261220210500 +0000" channel="SonyChannel.br@SD">
-    <title>Armageddon</title>
+  <programme start="20261223014500 +0000" stop="20261223020000 +0000" channel="WooHoo.br@SD">
+    <title>Custom</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261220210500 +0000" stop="20261220225000 +0000" channel="SonyChannel.br@SD">
-    <title>O Máskara</title>
+  <programme start="20261223020000 +0000" stop="20261223021500 +0000" channel="WooHoo.br@SD">
+    <title>Blind Trick</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223021500 +0000" stop="20261223023000 +0000" channel="WooHoo.br@SD">
+    <title>Top Ranking</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223023000 +0000" stop="20261223024500 +0000" channel="WooHoo.br@SD">
+    <title>Pipoca no Set</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223024500 +0000" stop="20261223031500 +0000" channel="WooHoo.br@SD">
+    <title>Resenha Woohoo</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223031500 +0000" stop="20261223032000 +0000" channel="WooHoo.br@SD">
+    <title>Família Valladares</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223032000 +0000" stop="20261223032300 +0000" channel="WooHoo.br@SD">
+    <title>Surf Files</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223032300 +0000" stop="20261223032500 +0000" channel="WooHoo.br@SD">
+    <title>Queue Games Staff Picks</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223032500 +0000" stop="20261223032700 +0000" channel="WooHoo.br@SD">
+    <title>Queue Action Staff Picks</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223032700 +0000" stop="20261223033000 +0000" channel="WooHoo.br@SD">
+    <title>Gibizice</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223033000 +0000" stop="20261223040000 +0000" channel="WooHoo.br@SD">
+    <title>Rota do Jogo</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223040000 +0000" stop="20261223043000 +0000" channel="WooHoo.br@SD">
+    <title>Rota do Jogo</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223043000 +0000" stop="20261223050000 +0000" channel="WooHoo.br@SD">
+    <title>Rota do Jogo</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223050000 +0000" stop="20261223051500 +0000" channel="WooHoo.br@SD">
+    <title>Onboarding Tribos</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223051500 +0000" stop="20261223053000 +0000" channel="WooHoo.br@SD">
+    <title>Woohoo Music</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223053000 +0000" stop="20261223054500 +0000" channel="WooHoo.br@SD">
+    <title>Blind Trick</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223054500 +0000" stop="20261223060000 +0000" channel="WooHoo.br@SD">
+    <title>Pipoca no Set</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223060000 +0000" stop="20261223063000 +0000" channel="WooHoo.br@SD">
+    <title>Saindo na Trip</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
   <programme start="20261220225000 +0000" stop="20261221004500 +0000" channel="SonyChannel.br@SD">
     <title>O Diabo Veste Prada</title>
@@ -9731,23 +10579,11 @@
   <programme start="20261223011000 +0000" stop="20261223030000 +0000" channel="SonyChannel.br@SD">
     <title>No Vale da Violência</title>
   </programme>
-  <programme start="20261220190000 +0000" stop="20261220195000 +0000" channel="AXN.br@SD">
-    <title>9-1-1</title>
+  <programme start="20261223030000 +0000" stop="20261223044000 +0000" channel="SonyChannel.br@SD">
+    <title>A Fera</title>
   </programme>
-  <programme start="20261220195000 +0000" stop="20261220204000 +0000" channel="AXN.br@SD">
-    <title>9-1-1</title>
-  </programme>
-  <programme start="20261220204000 +0000" stop="20261220213000 +0000" channel="AXN.br@SD">
-    <title>9-1-1</title>
-  </programme>
-  <programme start="20261220213000 +0000" stop="20261220222000 +0000" channel="AXN.br@SD">
-    <title>9-1-1</title>
-  </programme>
-  <programme start="20261220222000 +0000" stop="20261220231000 +0000" channel="AXN.br@SD">
-    <title>9-1-1</title>
-  </programme>
-  <programme start="20261220231000 +0000" stop="20261221000000 +0000" channel="AXN.br@SD">
-    <title>9-1-1</title>
+  <programme start="20261223044000 +0000" stop="20261223063500 +0000" channel="SonyChannel.br@SD">
+    <title>Motoqueiro Fantasma</title>
   </programme>
   <programme start="20261221003000 +0000" stop="20261221012000 +0000" channel="AXN.br@SD">
     <title>9-1-1</title>
@@ -10148,14 +10984,47 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261220180900 +0000" stop="20261220200100 +0000" channel="Cinemax.br@SD">
-    <title>Terremoto - A Falha de San Andreas</title>
+  <programme start="20261223014000 +0000" stop="20261223023000 +0000" channel="AXN.br@SD">
+    <title>C.S.I. Miami</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261220200100 +0000" stop="20261220221500 +0000" channel="Cinemax.br@SD">
-    <title>Homens de Coragem</title>
+  <programme start="20261223023000 +0000" stop="20261223032500 +0000" channel="AXN.br@SD">
+    <title>C.S.I. Miami</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261220221500 +0000" stop="20261220234300 +0000" channel="Cinemax.br@SD">
-    <title>No Olho do Tornado</title>
+  <programme start="20261223032500 +0000" stop="20261223041500 +0000" channel="AXN.br@SD">
+    <title>C.S.I. Miami</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223041500 +0000" stop="20261223051000 +0000" channel="AXN.br@SD">
+    <title>C.S.I. Miami</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223051000 +0000" stop="20261223060000 +0000" channel="AXN.br@SD">
+    <title>C.S.I. Miami</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223060000 +0000" stop="20261223065000 +0000" channel="AXN.br@SD">
+    <title>C.S.I. Miami</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
   <programme start="20261221001400 +0000" stop="20261221020300 +0000" channel="Cinemax.br@SD">
     <title>Tempestade - Planeta em Fúria</title>
@@ -10395,14 +11264,26 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261220175500 +0000" stop="20261220200500 +0000" channel="HBO2.br@SD">
-    <title>Jurassic World - Reino Ameaçado</title>
+  <programme start="20261223015400 +0000" stop="20261223033200 +0000" channel="Cinemax.br@SD">
+    <title>Angry Birds: O Filme</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261220200500 +0000" stop="20261220220000 +0000" channel="HBO2.br@SD">
-    <title>Extermínio - O Templo dos Ossos</title>
+  <programme start="20261223033200 +0000" stop="20261223045600 +0000" channel="Cinemax.br@SD">
+    <title>Os Smurfs e a Vila Perdida</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261220220000 +0000" stop="20261220234000 +0000" channel="HBO2.br@SD">
-    <title>Resident Evil</title>
+  <programme start="20261223045600 +0000" stop="20261223062900 +0000" channel="Cinemax.br@SD">
+    <title>Uma Noite com a Família Black</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
   <programme start="20261221001100 +0000" stop="20261221015600 +0000" channel="HBO2.br@SD">
     <title>O Fim da Rua</title>
@@ -10586,14 +11467,26 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261220185100 +0000" stop="20261220195600 +0000" channel="HBOPlus.br@SD">
-    <title>Duna - A Profecia</title>
+  <programme start="20261223014000 +0000" stop="20261223035000 +0000" channel="HBO2.br@SD">
+    <title>Aquaman 2: O Reino Perdido</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261220195600 +0000" stop="20261220205600 +0000" channel="HBOPlus.br@SD">
-    <title>Duna - A Profecia</title>
+  <programme start="20261223035000 +0000" stop="20261223054900 +0000" channel="HBO2.br@SD">
+    <title>Distrito 9</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261220205600 +0000" stop="20261220222000 +0000" channel="HBOPlus.br@SD">
-    <title>Duna - A Profecia</title>
+  <programme start="20261223054900 +0000" stop="20261223062500 +0000" channel="HBO2.br@SD">
+    <title>Um Tanto Familiar com Pedro Andrade</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
   <programme start="20261221002100 +0000" stop="20261221022500 +0000" channel="HBOPlus.br@SD">
     <title>Harry Potter e as Relíquias da Morte: Parte 2</title>
@@ -10818,14 +11711,21 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261220182500 +0000" stop="20261220201000 +0000" channel="HBO.br@HD">
-    <title>Pai em Tempo Integral</title>
+  <programme start="20261223034600 +0000" stop="20261223061100 +0000" channel="HBOPlus.br@SD">
+    <title>Mulher-maravilha</title>
+    <desc>Filha da rainha Hipólita, a guerreira Diana vive na ilha de Themyscira com outras amazonas. Quando o piloto Steve Travor surge no local, ela descobre que há uma guerra em curso.</desc>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261220201000 +0000" stop="20261220215500 +0000" channel="HBO.br@HD">
-    <title>Não Solte!</title>
-  </programme>
-  <programme start="20261220215500 +0000" stop="20261220235000 +0000" channel="HBO.br@HD">
-    <title>Relay - Contrato Perigoso</title>
+  <programme start="20261223061100 +0000" stop="20261223070100 +0000" channel="HBOPlus.br@SD">
+    <title>Bateau Mouche: O Naufrágio da Justiça</title>
+    <desc>Série documental sobre o naufrágio do navio turístico Bateau Mouche IV, um desastre marcado pela ganância, negligência e impunidade.</desc>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
   <programme start="20261221002100 +0000" stop="20261221022500 +0000" channel="HBO.br@HD">
     <title>Harry Potter e as Relíquias da Morte: Parte 2</title>
@@ -11050,19 +11950,18 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261220180600 +0000" stop="20261220194400 +0000" channel="HBOFamily.br@SD">
-    <title>Angry Birds - O Filme</title>
+  <programme start="20261223034600 +0000" stop="20261223061100 +0000" channel="HBO.br@HD">
+    <title>Mulher-maravilha</title>
+    <desc>Filha da rainha Hipólita, a guerreira Diana vive na ilha de Themyscira com outras amazonas. Quando o piloto Steve Travor surge no local, ela descobre que há uma guerra em curso.</desc>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261220194400 +0000" stop="20261220212300 +0000" channel="HBOFamily.br@SD">
-    <title>Hotel Transilvânia 3 - Férias Monstruosas</title>
-  </programme>
-  <programme start="20261220212300 +0000" stop="20261220225900 +0000" channel="HBOFamily.br@SD">
-    <title>Meu Malvado Favorito</title>
-  </programme>
-  <programme start="20261221000000 +0000" stop="20261221001000 +0000" channel="HBOFamily.br@SD">
-    <title>SUMMER CAMP ISLAND S2</title>
-    <desc>Oscar and his dad rediscover their least favorite book.</desc>
-    <date>20261221</date>
+  <programme start="20261223061100 +0000" stop="20261223070100 +0000" channel="HBO.br@HD">
+    <title>Bateau Mouche: O Naufrágio da Justiça</title>
+    <desc>Série documental sobre o naufrágio do navio turístico Bateau Mouche IV, um desastre marcado pela ganância, negligência e impunidade.</desc>
+    <date>20261223</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
@@ -11955,14 +12854,125 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261220181500 +0000" stop="20261220200600 +0000" channel="HBOMundi.br@SD">
-    <title>Jumanji</title>
+  <programme start="20261223014500 +0000" stop="20261223015500 +0000" channel="HBOFamily.br@SD">
+    <title>BEN 10 S4</title>
+    <desc>Lord Decibel traps Team Tennyson in the CD library.</desc>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261220200600 +0000" stop="20261220210400 +0000" channel="HBOMundi.br@SD">
-    <title>O Caso Linares</title>
+  <programme start="20261223015500 +0000" stop="20261223021000 +0000" channel="HBOFamily.br@SD">
+    <title>BEN 10 S4</title>
+    <desc>Team Tennyson go witness the blooming of a Blushing Orchid.</desc>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261220210400 +0000" stop="20261220231800 +0000" channel="HBOMundi.br@SD">
-    <title>Peixe Grande e Suas Histórias Maravilhosas</title>
+  <programme start="20261223021000 +0000" stop="20261223023200 +0000" channel="HBOFamily.br@SD">
+    <title>THE LIFE &amp; TIMES OF JUNIPER LEE S1</title>
+    <desc>Auntie Roon, an ancient and cranky fish-riding witch, is returned from eight hundred years of banishment.</desc>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223023200 +0000" stop="20261223025400 +0000" channel="HBOFamily.br@SD">
+    <title>THE LIFE &amp; TIMES OF JUNIPER LEE S1</title>
+    <desc>June is overwhelmed balancing her personal life with being the Te Xuan Ze until a 'helper elf' appears.</desc>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223025400 +0000" stop="20261223032000 +0000" channel="HBOFamily.br@SD">
+    <title>THE LIFE &amp; TIMES OF JUNIPER LEE S1</title>
+    <desc>Demons plot to kidnap Ray Ray and hold him ransom for a magical goblet.</desc>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223032000 +0000" stop="20261223035000 +0000" channel="HBOFamily.br@SD">
+    <title>THE PAPER S1</title>
+    <desc>With Marv camped out in the newsroom, the staff's unresolved attitudes to authority bubble up.</desc>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223035000 +0000" stop="20261223044500 +0000" channel="HBOFamily.br@SD">
+    <title>BEL-AIR S2</title>
+    <desc>The Banks family comes together for the announcement of the Founder's Award; Will embraces moving forward in an unexpected way.</desc>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223044500 +0000" stop="20261223045700 +0000" channel="HBOFamily.br@SD">
+    <title>SQUIRREL BOY S1</title>
+    <desc>Andy and Rodney have a falling out and hold auditions to find new best friends.</desc>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223045700 +0000" stop="20261223050900 +0000" channel="HBOFamily.br@SD">
+    <title>SQUIRREL BOY S1</title>
+    <desc>Andy and Rodney compete to be the faces of Furlock, a new pet hair gel from international hair icon and fancypants, Manzio.</desc>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223050900 +0000" stop="20261223052100 +0000" channel="HBOFamily.br@SD">
+    <title>SQUIRREL BOY S1</title>
+    <desc>Andy and Rodney are determined to stay up all night in order to see the legendary Yellow Flash in the sky.</desc>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223052100 +0000" stop="20261223054000 +0000" channel="HBOFamily.br@SD">
+    <title>SQUIRREL BOY S1</title>
+    <desc>Building a pool in the backyard would wreck Leon's tree, which is the last thing Rodney wants.</desc>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223054000 +0000" stop="20261223055000 +0000" channel="HBOFamily.br@SD">
+    <title>SUMMER CAMP ISLAND S3</title>
+    <desc>Susie and Ramona train a gaggle of witches until they have a full coven.</desc>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223055000 +0000" stop="20261223060000 +0000" channel="HBOFamily.br@SD">
+    <title>SUMMER CAMP ISLAND S3</title>
+    <desc>Ramona sends Susie back to New York in search of new magical creatures.</desc>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223060000 +0000" stop="20261223061000 +0000" channel="HBOFamily.br@SD">
+    <title>SUMMER CAMP ISLAND S3</title>
+    <desc>Oscar has to distract Lucy while the Yetis prepare a surprise for her.</desc>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223061000 +0000" stop="20261223063000 +0000" channel="HBOFamily.br@SD">
+    <title>SUMMER CAMP ISLAND S3</title>
+    <desc>Lucy and a young yeti named Fife argue about the right way to raise a litter of baby yetis they found.</desc>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
   <programme start="20261220231800 +0000" stop="20261221010100 +0000" channel="HBOMundi.br@SD">
     <title>Oi, Sumido!</title>
@@ -12054,11 +13064,11 @@
   <programme start="20261223010200 +0000" stop="20261223024600 +0000" channel="HBOMundi.br@SD">
     <title>Blue Moon: Música e Solidão</title>
   </programme>
-  <programme start="20261220185200 +0000" stop="20261220202300 +0000" channel="HBOPop.br@SD">
-    <title>A Estrela de Belém</title>
+  <programme start="20261223024600 +0000" stop="20261223043000 +0000" channel="HBOMundi.br@SD">
+    <title>Twinless - Um Gêmeo a Menos</title>
   </programme>
-  <programme start="20261220202300 +0000" stop="20261220222400 +0000" channel="HBOPop.br@SD">
-    <title>Esposa de Mentirinha</title>
+  <programme start="20261223043000 +0000" stop="20261223064500 +0000" channel="HBOMundi.br@SD">
+    <title>Eclipse Total</title>
   </programme>
   <programme start="20261220222400 +0000" stop="20261221005800 +0000" channel="HBOPop.br@SD">
     <title>Harry Potter e a Pedra Filosofal</title>
@@ -12165,20 +13175,14 @@
   <programme start="20261223010000 +0000" stop="20261223020000 +0000" channel="HBOPop.br@SD">
     <title>A Idade Dourada</title>
   </programme>
-  <programme start="20261220184900 +0000" stop="20261220211400 +0000" channel="HBOSignature.br@SD">
-    <title>The Hobbit: The Battle of the Five Armies</title>
-    <desc>With the future of Middle Earth at stake, along with the Smaug overtaking a treasure-filled kingdom, Bilbo Baggins, his friends and allies find themselves bracing for an all-out war against massive ar</desc>
-    <category lang="en">Action &amp; Adventure</category>
-    <category lang="en">Fantasy</category>
-    <rating system="MPA"><value>V</value></rating>
+  <programme start="20261223020000 +0000" stop="20261223035500 +0000" channel="HBOPop.br@SD">
+    <title>Família do Bagulho</title>
   </programme>
-  <programme start="20261220211400 +0000" stop="20261221001300 +0000" channel="HBOSignature.br@SD">
-    <title>The Lord of the Rings: The Fellowship of the Ring</title>
-    <desc>A young hobbit is pulled into an adventure when he discovers that the ring he thought was simply a family heirloom is an ancient artifact of evil and is tasked with carrying it to the one place it can</desc>
-    <category lang="en">Action &amp; Adventure</category>
-    <category lang="en">Drama</category>
-    <category lang="en">Fantasy</category>
-    <rating system="MPA"><value>V</value></rating>
+  <programme start="20261223035500 +0000" stop="20261223061000 +0000" channel="HBOPop.br@SD">
+    <title>Ele Não Está Tão a Fim de Você</title>
+  </programme>
+  <programme start="20261223061000 +0000" stop="20261223071500 +0000" channel="HBOPop.br@SD">
+    <title>Josh Johnson - Sinfonia</title>
   </programme>
   <programme start="20261221010500 +0000" stop="20261221023500 +0000" channel="HBOSignature.br@SD">
     <title>PARANORMAL ACTIVITY 2</title>
@@ -12444,11 +13448,21 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261220181500 +0000" stop="20261220201500 +0000" channel="TelecineAction.br@SD">
-    <title>Morte Súbita</title>
+  <programme start="20261223022500 +0000" stop="20261223033000 +0000" channel="HBOSignature.br@SD">
+    <title>THE NEWSROOM S3</title>
+    <desc>In the series finale, a colleague's death leads Will and Mac to contemplate their past and the future.</desc>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261220201500 +0000" stop="20261220231500 +0000" channel="TelecineAction.br@SD">
-    <title>O Conde de Monte Cristo</title>
+  <programme start="20261223054000 +0000" stop="20261223071000 +0000" channel="HBOSignature.br@SD">
+    <title>A CHOICE OF WEAPONS: INSPIRED BY GORDON PARKS</title>
+    <desc>Celebrating the legacy of trailblazing photographer Gordon Parks through the lens of contemporary artists influenced by his work.</desc>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
   <programme start="20261221003000 +0000" stop="20261221021500 +0000" channel="TelecineAction.br@SD">
     <title>Reféns Na Ponte</title>
@@ -12618,14 +13632,33 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261220175500 +0000" stop="20261220194000 +0000" channel="TelecineCult.br@SD">
-    <title>Perto de Você</title>
+  <programme start="20261223014500 +0000" stop="20261223034000 +0000" channel="TelecineAction.br@SD">
+    <title>Velozes E Furiosos 4</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261220194000 +0000" stop="20261220210500 +0000" channel="TelecineCult.br@SD">
-    <title>O Martírio de Joana D'Arc</title>
+  <programme start="20261223034000 +0000" stop="20261223052000 +0000" channel="TelecineAction.br@SD">
+    <title>A Bruxa</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261220210500 +0000" stop="20261220232500 +0000" channel="TelecineCult.br@SD">
-    <title>Parasita</title>
+  <programme start="20261223052000 +0000" stop="20261223052500 +0000" channel="TelecineAction.br@SD">
+    <title>Preview No Action</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223052500 +0000" stop="20261223072000 +0000" channel="TelecineAction.br@SD">
+    <title>O Último Caçador De Bruxas</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
   <programme start="20261220232500 +0000" stop="20261221010000 +0000" channel="TelecineCult.br@SD">
     <title>A Igualdade É Branca</title>
@@ -12711,17 +13744,11 @@
   <programme start="20261223010000 +0000" stop="20261223031500 +0000" channel="TelecineCult.br@SD">
     <title>Jurassic Park: O Parque dos Dinossauros</title>
   </programme>
-  <programme start="20261220182500 +0000" stop="20261220200500 +0000" channel="TelecineFun.br@SD">
-    <title>Chama a Bebel</title>
+  <programme start="20261223031500 +0000" stop="20261223054500 +0000" channel="TelecineCult.br@SD">
+    <title>Carandiru</title>
   </programme>
-  <programme start="20261220200500 +0000" stop="20261220214000 +0000" channel="TelecineFun.br@SD">
-    <title>Madagascar</title>
-  </programme>
-  <programme start="20261220214000 +0000" stop="20261220231500 +0000" channel="TelecineFun.br@SD">
-    <title>Tarzan - A Evolução da Lenda</title>
-  </programme>
-  <programme start="20261220231500 +0000" stop="20261220232000 +0000" channel="TelecineFun.br@SD">
-    <title>Preview</title>
+  <programme start="20261223054500 +0000" stop="20261223073000 +0000" channel="TelecineCult.br@SD">
+    <title>No Tempo das Diligências</title>
   </programme>
   <programme start="20261220232000 +0000" stop="20261221010000 +0000" channel="TelecineFun.br@SD">
     <title>Kung Fu Panda 2</title>
@@ -12816,11 +13843,11 @@
   <programme start="20261223010000 +0000" stop="20261223030000 +0000" channel="TelecineFun.br@SD">
     <title>Minha Irmã e Eu</title>
   </programme>
-  <programme start="20261220185000 +0000" stop="20261220212000 +0000" channel="TelecinePremium.br@SD">
-    <title>Vermelho Monet</title>
+  <programme start="20261223030000 +0000" stop="20261223045000 +0000" channel="TelecineFun.br@SD">
+    <title>Duro de Casar</title>
   </programme>
-  <programme start="20261220212000 +0000" stop="20261220232000 +0000" channel="TelecinePremium.br@SD">
-    <title>Zona de Risco</title>
+  <programme start="20261223045000 +0000" stop="20261223064500 +0000" channel="TelecineFun.br@SD">
+    <title>Nanny McPhee e as Lições Mágicas</title>
   </programme>
   <programme start="20261220232000 +0000" stop="20261221010000 +0000" channel="TelecinePremium.br@SD">
     <title>Instinto Materno</title>
@@ -12906,11 +13933,11 @@
   <programme start="20261223010000 +0000" stop="20261223030000 +0000" channel="TelecinePremium.br@SD">
     <title>Invasão Zumbi</title>
   </programme>
-  <programme start="20261220191500 +0000" stop="20261220210000 +0000" channel="TelecineTouch.br@SD">
-    <title>Nanny McPhee - A Babá Encantada</title>
+  <programme start="20261223030000 +0000" stop="20261223052000 +0000" channel="TelecinePremium.br@SD">
+    <title>Velozes &amp; Furiosos 9</title>
   </programme>
-  <programme start="20261220210000 +0000" stop="20261220225000 +0000" channel="TelecineTouch.br@SD">
-    <title>Minha Fera</title>
+  <programme start="20261223052000 +0000" stop="20261223065000 +0000" channel="TelecinePremium.br@SD">
+    <title>O Combinado Não Sai Caro</title>
   </programme>
   <programme start="20261220225000 +0000" stop="20261221010000 +0000" channel="TelecineTouch.br@SD">
     <title>Cinquenta Tons de Cinza</title>
@@ -12999,32 +14026,11 @@
   <programme start="20261223010000 +0000" stop="20261223023000 +0000" channel="TelecineTouch.br@SD">
     <title>Solteiros no Natal</title>
   </programme>
-  <programme start="20261220173000 +0000" stop="20261220194000 +0000" channel="RedeVida.br@SD">
-    <title>Viva a Vida</title>
+  <programme start="20261223023000 +0000" stop="20261223045000 +0000" channel="TelecineTouch.br@SD">
+    <title>O Amor Não Tira Férias</title>
   </programme>
-  <programme start="20261220194000 +0000" stop="20261220195000 +0000" channel="RedeVida.br@SD">
-    <title>Angelus</title>
-  </programme>
-  <programme start="20261220195000 +0000" stop="20261220200000 +0000" channel="RedeVida.br@SD">
-    <title>Meditação da Palavra</title>
-  </programme>
-  <programme start="20261220200000 +0000" stop="20261220203000 +0000" channel="RedeVida.br@SD">
-    <title>Encontro com Cristo</title>
-  </programme>
-  <programme start="20261220203000 +0000" stop="20261220214500 +0000" channel="RedeVida.br@SD">
-    <title>Santa Missa da Capela do Sagrado Coração de Jesus</title>
-  </programme>
-  <programme start="20261220214500 +0000" stop="20261220215500 +0000" channel="RedeVida.br@SD">
-    <title>Angelus</title>
-  </programme>
-  <programme start="20261220215500 +0000" stop="20261220220000 +0000" channel="RedeVida.br@SD">
-    <title>Terço Bizantino</title>
-  </programme>
-  <programme start="20261220220000 +0000" stop="20261220233000 +0000" channel="RedeVida.br@SD">
-    <title>#RedeVidaTamoJunto</title>
-  </programme>
-  <programme start="20261220233000 +0000" stop="20261221000000 +0000" channel="RedeVida.br@SD">
-    <title>Anatomia do Poder</title>
+  <programme start="20261223045000 +0000" stop="20261223063500 +0000" channel="TelecineTouch.br@SD">
+    <title>Mar de Dentro</title>
   </programme>
   <programme start="20261221000000 +0000" stop="20261221003000 +0000" channel="RedeVida.br@SD">
     <title>Motivação e Sucesso</title>
@@ -13578,6 +14584,55 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
+  <programme start="20261223034000 +0000" stop="20261223035000 +0000" channel="RedeVida.br@SD">
+    <title>Angelus</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223035000 +0000" stop="20261223040000 +0000" channel="RedeVida.br@SD">
+    <title>Meditação da Palavra Com Frei Gilson</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223040000 +0000" stop="20261223043000 +0000" channel="RedeVida.br@SD">
+    <title>Encontro Com Cristo</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223043000 +0000" stop="20261223054500 +0000" channel="RedeVida.br@SD">
+    <title>Santa Missa da Capela do Sagrado Coração de Jesus No Hospital de Amor</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223054500 +0000" stop="20261223055500 +0000" channel="RedeVida.br@SD">
+    <title>Angelus</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223055500 +0000" stop="20261223060000 +0000" channel="RedeVida.br@SD">
+    <title>Terço Bizantino</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223060000 +0000" stop="20261223073000 +0000" channel="RedeVida.br@SD">
+    <title>Redevida Tamo Junto</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
   <programme start="20261221001500 +0000" stop="20261221010000 +0000" channel="TVUniversal.br@SD">
     <title>NCIS</title>
     <desc>'S22/E10 of 20 - Baker's Man'. After NCIS learns that the owner of Parker's favourite bakery is being blackmailed, they hatch a plan to save her from the perpetrators.</desc>
@@ -13962,17 +15017,45 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261220180000 +0000" stop="20261220203000 +0000" channel="GloboNews.br@SD">
-    <title>Jornal GloboNews - Edição das 15 Horas</title>
+  <programme start="20261223020000 +0000" stop="20261223025000 +0000" channel="TVUniversal.br@SD">
+    <title>NCIS</title>
+    <desc>'S22/E11 of 20 - For Better Or Worse'. A marine's death leads to Torres's undercover op with gang robbing naval bases. When Knight meets him, gang members catch them.</desc>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261220203000 +0000" stop="20261220210000 +0000" channel="GloboNews.br@SD">
-    <title>GloboNews Especial</title>
+  <programme start="20261223025000 +0000" stop="20261223034000 +0000" channel="TVUniversal.br@SD">
+    <title>Chicago PD</title>
+    <desc>'S12/E19 of 22 - Name Image Likeness'. The 21st District Intelligence Unit investigates more cases in the Windy City, as Season 12 continues on Tuesdays at 10pm.</desc>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261220210000 +0000" stop="20261220223000 +0000" channel="GloboNews.br@SD">
-    <title>Jornal GloboNews - Edição das 18 Horas</title>
+  <programme start="20261223034000 +0000" stop="20261223043000 +0000" channel="TVUniversal.br@SD">
+    <title>Chicago PD</title>
+    <desc>'S12/E20 of 22 - Black Ice'. The Intelligence Unit uncovers a sex-trafficking ring following a deadly incident on an ice-covered bridge, witnessed by Ruzek.</desc>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261220223000 +0000" stop="20261220230000 +0000" channel="GloboNews.br@SD">
-    <title>GloboNews Internacional</title>
+  <programme start="20261223043000 +0000" stop="20261223052000 +0000" channel="TVUniversal.br@SD">
+    <title>FBI</title>
+    <desc>'S2/E9 of 19 - Salvation'. Following a clash between a college professor and his student, the lecturer mysteriously disappears. Who else might have a reason to want him gone?</desc>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223052000 +0000" stop="20261224000000 +0000" channel="TVUniversal.br@SD">
+    <title>FBI</title>
+    <desc>'S2/E10 of 19 - Ties That Bind'. A series of murders is traced back to a former kidnap victim. Kristen questions her own professional abilities following a tough training exercise.</desc>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
   <programme start="20261220230000 +0000" stop="20261221010000 +0000" channel="GloboNews.br@SD">
     <title>Jornal GloboNews - Edição das 18 Horas</title>
@@ -14197,11 +15280,19 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261220180000 +0000" stop="20261220210000 +0000" channel="JovemPanNews.br@SD">
-    <title>Fast News - 2ª Edição</title>
+  <programme start="20261223030000 +0000" stop="20261223050000 +0000" channel="GloboNews.br@SD">
+    <title>GloboNews Mais - Ao Vivo</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261220210000 +0000" stop="20261220223000 +0000" channel="JovemPanNews.br@SD">
-    <title>Jovem Pan Futebol Clube</title>
+  <programme start="20261223050000 +0000" stop="20261223070000 +0000" channel="GloboNews.br@SD">
+    <title>Jornal GloboNews - Edição Das 18h - Ao Vivo</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
   <programme start="20261221000000 +0000" stop="20261221020000 +0000" channel="JovemPanNews.br@SD">
     <title>Canelada</title>
@@ -14355,19 +15446,16 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261220170000 +0000" stop="20261220200000 +0000" channel="RecordNews.br">
-    <title>Informação para você crescer</title>
-    <date>20261220</date>
+  <programme start="20261223030000 +0000" stop="20261223070000 +0000" channel="JovemPanNews.br@SD">
+    <title>Programação Jovem Pan News</title>
+    <desc>Sinopse Não Disponível.</desc>
+    <date>20261223</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261220200000 +0000" stop="20261220230000 +0000" channel="RecordNews.br">
-    <title>Informação para você crescer</title>
-    <date>20261220</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261220233000 +0000" stop="20261221003000 +0000" channel="RecordNews.br">
+    <title>Ressoar</title>
   </programme>
   <programme start="20261221003000 +0000" stop="20261221010000 +0000" channel="RecordNews.br">
     <title>Doc Record News</title>
@@ -14768,29 +15856,40 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261220190500 +0000" stop="20261220195100 +0000" channel="AnimalPlanet.br@HD">
-    <title>Alasca - A Última Fronteira</title>
+  <programme start="20261223023000 +0000" stop="20261223031000 +0000" channel="RecordNews.br">
+    <title>Zapping</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261220195100 +0000" stop="20261220203700 +0000" channel="AnimalPlanet.br@HD">
-    <title>Bichos Malcriados</title>
+  <programme start="20261223031000 +0000" stop="20261223050000 +0000" channel="RecordNews.br">
+    <title>Link News</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261220203700 +0000" stop="20261220212300 +0000" channel="AnimalPlanet.br@HD">
-    <title>Dra. Dee - Veterinária do Alasca</title>
+  <programme start="20261223050000 +0000" stop="20261223054500 +0000" channel="RecordNews.br">
+    <title>Link News</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261220212300 +0000" stop="20261220220900 +0000" channel="AnimalPlanet.br@HD">
-    <title>Dra. Dee - Veterinária do Alasca</title>
+  <programme start="20261223054500 +0000" stop="20261223060000 +0000" channel="RecordNews.br">
+    <title>Esporte Record News</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261220220900 +0000" stop="20261220223200 +0000" channel="AnimalPlanet.br@HD">
-    <title>Florestas Animais</title>
-  </programme>
-  <programme start="20261220223200 +0000" stop="20261220225500 +0000" channel="AnimalPlanet.br@HD">
-    <title>Florestas Animais</title>
-  </programme>
-  <programme start="20261220225500 +0000" stop="20261220231800 +0000" channel="AnimalPlanet.br@HD">
-    <title>Vida no Azul</title>
-  </programme>
-  <programme start="20261220231800 +0000" stop="20261220234100 +0000" channel="AnimalPlanet.br@HD">
-    <title>Vida no Azul</title>
+  <programme start="20261223060000 +0000" stop="20261223064500 +0000" channel="RecordNews.br">
+    <title>News 19 Horas</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
   <programme start="20261221000100 +0000" stop="20261221004700 +0000" channel="AnimalPlanet.br@HD">
     <title>Força-Tarefa Animal</title>
@@ -15282,20 +16381,47 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261220190000 +0000" stop="20261220194800 +0000" channel="DiscoveryTheater.br@SD">
-    <title>Polônia - A Última Fronteira</title>
+  <programme start="20261223021900 +0000" stop="20261223030500 +0000" channel="AnimalPlanet.br@HD">
+    <title>Veterinários do Texas</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261220194800 +0000" stop="20261220203600 +0000" channel="DiscoveryTheater.br@SD">
-    <title>Alasca: Perigo no Ar</title>
+  <programme start="20261223030500 +0000" stop="20261223035100 +0000" channel="AnimalPlanet.br@HD">
+    <title>Veterinários do Texas</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261220203600 +0000" stop="20261220221200 +0000" channel="DiscoveryTheater.br@SD">
-    <title>Alasca - A Última Fronteira</title>
+  <programme start="20261223035100 +0000" stop="20261223043700 +0000" channel="AnimalPlanet.br@HD">
+    <title>Casas na Árvore</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261220221200 +0000" stop="20261220230000 +0000" channel="DiscoveryTheater.br@SD">
-    <title>Histórias Animais</title>
+  <programme start="20261223043700 +0000" stop="20261223052300 +0000" channel="AnimalPlanet.br@HD">
+    <title>Casas na Árvore</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261220230000 +0000" stop="20261220234800 +0000" channel="DiscoveryTheater.br@SD">
-    <title>Sobreviventes do Gelo</title>
+  <programme start="20261223052300 +0000" stop="20261223060900 +0000" channel="AnimalPlanet.br@HD">
+    <title>Um Lar para Pets</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223060900 +0000" stop="20261223065500 +0000" channel="AnimalPlanet.br@HD">
+    <title>Pesca ao Extremo</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
   <programme start="20261220234800 +0000" stop="20261221003600 +0000" channel="DiscoveryTheater.br@SD">
     <title>Rumo ao Desconhecido</title>
@@ -15706,29 +16832,47 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261220193000 +0000" stop="20261220200000 +0000" channel="TVCamara.br@SD">
-    <title>Myrthes Campos e a Jornada pela Emancipação Feminina</title>
+  <programme start="20261223021200 +0000" stop="20261223030000 +0000" channel="DiscoveryTheater.br@SD">
+    <title>Polônia: A Última Fronteira</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261220200000 +0000" stop="20261220201500 +0000" channel="TVCamara.br@SD">
-    <title>Palavra Aberta</title>
+  <programme start="20261223030000 +0000" stop="20261223034800 +0000" channel="DiscoveryTheater.br@SD">
+    <title>O Mestre das Espadas</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261220201500 +0000" stop="20261220203000 +0000" channel="TVCamara.br@SD">
-    <title>Palavra Aberta</title>
+  <programme start="20261223034800 +0000" stop="20261223043600 +0000" channel="DiscoveryTheater.br@SD">
+    <title>Segredos e Lendas: Hotéis</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261220203000 +0000" stop="20261220210000 +0000" channel="TVCamara.br@SD">
-    <title>Fatos e Opiniões</title>
+  <programme start="20261223043600 +0000" stop="20261223052400 +0000" channel="DiscoveryTheater.br@SD">
+    <title>Mistérios no Museu</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261220210000 +0000" stop="20261220220000 +0000" channel="TVCamara.br@SD">
-    <title>Sarney 90 - Estórias, História</title>
+  <programme start="20261223052400 +0000" stop="20261223061200 +0000" channel="DiscoveryTheater.br@SD">
+    <title>Histórias Animais</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261220220000 +0000" stop="20261220223000 +0000" channel="TVCamara.br@SD">
-    <title>100 Anos de Cultura e Conflitos</title>
-  </programme>
-  <programme start="20261220223000 +0000" stop="20261220233000 +0000" channel="TVCamara.br@SD">
-    <title>Envelhecer</title>
-  </programme>
-  <programme start="20261220233000 +0000" stop="20261221000000 +0000" channel="TVCamara.br@SD">
-    <title>Qual a Questão?</title>
+  <programme start="20261223061200 +0000" stop="20261223070000 +0000" channel="DiscoveryTheater.br@SD">
+    <title>Santuários - Mistérios e Segredos</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
   <programme start="20261221000000 +0000" stop="20261221010000 +0000" channel="TVCamara.br@SD">
     <title>Encontro com a Autora</title>
@@ -15891,5 +17035,17 @@
   </programme>
   <programme start="20261223010000 +0000" stop="20261223020000 +0000" channel="TVCamara.br@SD">
     <title>Expressão Nacional</title>
+  </programme>
+  <programme start="20261223020000 +0000" stop="20261223023000 +0000" channel="TVCamara.br@SD">
+    <title>Representativas</title>
+  </programme>
+  <programme start="20261223023000 +0000" stop="20261223024500 +0000" channel="TVCamara.br@SD">
+    <title>Palavra Aberta</title>
+  </programme>
+  <programme start="20261223024500 +0000" stop="20261223030000 +0000" channel="TVCamara.br@SD">
+    <title>Palavra Aberta</title>
+  </programme>
+  <programme start="20261223030000 +0000" stop="20261223103000 +0000" channel="TVCamara.br@SD">
+    <title>Comissão</title>
   </programme>
 </tv>
