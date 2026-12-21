@@ -251,6 +251,18 @@ class RestoreWorkingTest(unittest.TestCase):
         self.assertIn("Total confirmed working channels: **4**", readme)
         self.assertIn("| Slovakia | 2 |", readme)
 
+    def test_restore_fails_when_country_header_has_no_channel_count(self):
+        path = self.root / "playlists" / "countries" / "Slovakia.m3u"
+        text = path.read_text(encoding="utf-8")
+        path.write_text(text.replace("working channels (1)", "working channels"),
+                        encoding="utf-8")
+        pending = [{"row": self.row, "urls": [self.CANDIDATE_URL]}]
+        results = {self.CANDIDATE_URL: {"status": "working", "reason": "hls, segment ok"}}
+        with self.assertRaisesRegex(RuntimeError, "Slovakia.m3u header has no channel count"):
+            probe.restore_working_candidates(
+                pending, results, root=self.root, run_generators=False,
+                logger=lambda *a: None)
+
     def test_restore_updates_ae_playlist_for_ae_channel(self):
         ae_url = "https://stream.example/ae360.m3u8"
         ae_entry = ('#EXTINF:-1 tvg-id="ae.us.crime360" group-title="A&E Networks" '

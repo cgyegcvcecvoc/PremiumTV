@@ -295,6 +295,23 @@ def clear_quarantine(root: Path, urls: set[str]) -> list[str]:
     return removed
 
 
+def assert_header_count(path: Path, pattern: str, label: str) -> int:
+    """Check a written playlist's header count against its parsed channels."""
+    text = path.read_text(encoding="utf-8")
+    lines = text.splitlines()
+    header = lines[1] if len(lines) > 1 else ""
+    match = re.search(pattern, header)
+    channels, _ = scraper.parse_m3u(text, path.name)
+    if not match:
+        raise RuntimeError(f"{label} header has no channel count: {path}")
+    stated = int(match.group(1))
+    if stated != len(channels):
+        raise RuntimeError(
+            f"{label} header says {stated} channels, but {path} holds "
+            f"{len(channels)} channels")
+    return stated
+
+
 def _country_playlist_path(root: Path, country: str) -> Path:
     if country == "USA":
         legacy = root / "playlists" / "countries" / "USA.m3u"
@@ -357,6 +374,7 @@ def restore_working_candidates(pending: list[dict], results: dict[str, dict],
         pub_path.write_text("\n".join([header, title,
                                        *[channel.to_m3u() for channel in ordered]]) + "\n",
                             encoding="utf-8")
+        assert_header_count(pub_path, r"# (\d+) channels", "PremiumTV.m3u")
 
         categories_dir = root / "playlists" / "categories"
         if categories_dir.is_dir():
@@ -399,6 +417,7 @@ def restore_working_candidates(pending: list[dict], results: dict[str, dict],
             path.write_text("\n".join([lines[0] if lines else "#EXTM3U", title_line,
                                        *[channel.to_m3u() for channel in ordered_country]]) + "\n",
                             encoding="utf-8")
+            assert_header_count(path, r"working channels \((\d+)\)", path.name)
             country_counts[country] = len(ordered_country)
         else:
             logger(f"[probe] country playlist missing for {country}; skipped country update")
@@ -441,6 +460,7 @@ def restore_working_candidates(pending: list[dict], results: dict[str, dict],
         ae_path.write_text("\n".join([lines[0] if lines else "#EXTM3U", title_line,
                                       *[channel.to_m3u() for channel in ordered_ae]]) + "\n",
                            encoding="utf-8")
+        assert_header_count(ae_path, r"working channels \((\d+)\)", ae_path.name)
 
     # Update the archive catalogue where it carried the station's dead URL.
     all_path = root / "playlists" / "PremiumTV_all.m3u"
