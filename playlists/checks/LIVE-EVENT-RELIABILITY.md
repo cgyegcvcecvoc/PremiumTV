@@ -1,7 +1,7 @@
 # Live-event reliability audit
 
-- **Scrape snapshot:** 2026-12-21T06:14:43Z
-- **Scrape run:** `20261221T060438Z-3266` — health check completed
+- **Scrape snapshot:** 2026-12-21T07:28:19Z
+- **Scrape run:** `20261221T071836Z-3378` — health check completed
 - **Exact-URL evidence:** available
 - **Policy:** 3 confirmed, distinct feeds per fixture (two primaries + one dedicated backup), across at least 2 origin families
 - **Fixtures meeting policy:** 0/5
@@ -14,7 +14,7 @@
 | Missouri vs. Illinois (College Football) | 1/1 | 1/2 | 0/1 | 1 | FAWA | doms9 | **DEFICIT** |
 | Canada vs. Sweden (Hockey Junior WC) | 1/1 | 1/2 | 0/1 | 1 | FAWA | doms9 | **DEFICIT** |
 | Boston Celtics vs. Detroit Pistons (NBA Basketball) | 1/1 | 1/2 | 0/1 | 1 | FAWA | doms9 | **DEFICIT** |
-| Los Angeles Clippers vs. Indiana Pacers (NBA Basketball) | 2/2 | 2/2 | 0/1 | 2 | FAWA | doms9 | **DEFICIT** |
+| Los Angeles Clippers vs. Indiana Pacers (NBA Basketball) | 1/1 | 1/2 | 0/1 | 1 | FAWA | doms9 | **DEFICIT** |
 | New Orleans Pelicans vs. San Antonio Spurs (NBA Basketball) | 1/1 | 1/2 | 0/1 | 1 | FAWA | doms9 | **DEFICIT** |
 
 ## Deficits
@@ -22,7 +22,7 @@
 - **Missouri vs. Illinois** — needs 1 more confirmed primary feed(s); needs 1 more confirmed dedicated backup feed(s); needs 1 more independent origin family/families.
 - **Canada vs. Sweden** — needs 1 more confirmed primary feed(s); needs 1 more confirmed dedicated backup feed(s); needs 1 more independent origin family/families.
 - **Boston Celtics vs. Detroit Pistons** — needs 1 more confirmed primary feed(s); needs 1 more confirmed dedicated backup feed(s); needs 1 more independent origin family/families.
-- **Los Angeles Clippers vs. Indiana Pacers** — needs 1 more confirmed dedicated backup feed(s).
+- **Los Angeles Clippers vs. Indiana Pacers** — needs 1 more confirmed primary feed(s); needs 1 more confirmed dedicated backup feed(s); needs 1 more independent origin family/families.
 - **New Orleans Pelicans vs. San Antonio Spurs** — needs 1 more confirmed primary feed(s); needs 1 more confirmed dedicated backup feed(s); needs 1 more independent origin family/families.
 
 ## Interpretation

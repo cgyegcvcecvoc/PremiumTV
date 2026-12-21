@@ -383,10 +383,6 @@
     <display-name>Banten TV (720p) [Not 24/7]</display-name>
     <icon src="https://i.imgur.com/tbtF40p.png" />
   </channel>
-  <channel id="BMSTV.id@SD">
-    <display-name>BMS TV (720p) [Not 24/7]</display-name>
-    <icon src="https://i.imgur.com/snMxng5.png" />
-  </channel>
   <channel id="BungoTV.id@SD">
     <display-name>Bungo TV (480p) [Not 24/7]</display-name>
     <icon src="https://i.imgur.com/OrCrtDA.png" />
@@ -490,6 +486,10 @@
     <display-name>Fajar TV (720p) [Not 24/7]</display-name>
     <icon src="https://i.imgur.com/mkuXxRK.png" />
   </channel>
+  <channel id="IAmChannel.id@SD">
+    <display-name>I Am Channel (576p)</display-name>
+    <icon src="https://i.imgur.com/Gg6OcGT.png" />
+  </channel>
   <channel id="MadaniTV.id@SD">
     <display-name>Madani TV (720p)</display-name>
     <icon src="https://i.imgur.com/8aonQ0v.png" />
@@ -571,9 +571,6 @@
     <display-name>My Cinema</display-name>
     <icon src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/my-cinema.png" />
   </channel>
-  <programme start="20261220233000 +0000" stop="20261221003000 +0000" channel="TransTV.id@HD">
-    <title>Insert Pagi (L)</title>
-  </programme>
   <programme start="20261221003000 +0000" stop="20261221013000 +0000" channel="TransTV.id@HD">
     <title>CNN Indonesia Good Morning</title>
   </programme>
@@ -836,9 +833,6 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261220233000 +0000" stop="20261221003000 +0000" channel="Trans7.id@HD">
-    <title>Spotlite</title>
-  </programme>
   <programme start="20261221003000 +0000" stop="20261221013000 +0000" channel="Trans7.id@HD">
     <title>Selebrita Pagi</title>
   </programme>
@@ -1031,19 +1025,11 @@
   <programme start="20261223054500 +0000" stop="20261223063000 +0000" channel="Trans7.id@HD">
     <title>Bocah Petualang</title>
   </programme>
-  <programme start="20261221000000 +0000" stop="20261221003000 +0000" channel="tvOne.id@HD">
-    <title>tvOne</title>
-    <date>20261221</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261223063000 +0000" stop="20261223071500 +0000" channel="Trans7.id@HD">
+    <title>Kepo</title>
   </programme>
-  <programme start="20261221003000 +0000" stop="20261221010000 +0000" channel="tvOne.id@HD">
-    <title>tvOne</title>
-    <date>20261221</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261223071500 +0000" stop="20261223074500 +0000" channel="Trans7.id@HD">
+    <title>Redaksi</title>
   </programme>
   <programme start="20261221010000 +0000" stop="20261221020000 +0000" channel="tvOne.id@HD">
     <title>Kabar Petang</title>
@@ -1388,8 +1374,12 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261220230000 +0000" stop="20261221010000 +0000" channel="TVRI.id@Aceh">
-    <title>TVRI</title>
+  <programme start="20261223070000 +0000" stop="20261223073000 +0000" channel="tvOne.id@HD">
+    <title>Kabar Arena Pagi 2</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
   <programme start="20261221010000 +0000" stop="20261221030000 +0000" channel="TVRI.id@Aceh">
     <title>TVRI</title>
@@ -1568,7 +1558,10 @@
   <programme start="20261223060000 +0000" stop="20261223070000 +0000" channel="TVRI.id@Aceh">
     <title>TVRI</title>
   </programme>
-  <programme start="20261220230000 +0000" stop="20261221010000 +0000" channel="TVRI.id@Bali">
+  <programme start="20261223070000 +0000" stop="20261223070300 +0000" channel="TVRI.id@Aceh">
+    <title>TVRI</title>
+  </programme>
+  <programme start="20261223070300 +0000" stop="20261223080000 +0000" channel="TVRI.id@Aceh">
     <title>TVRI</title>
   </programme>
   <programme start="20261221010000 +0000" stop="20261221030000 +0000" channel="TVRI.id@Bali">
@@ -1748,7 +1741,10 @@
   <programme start="20261223060000 +0000" stop="20261223070000 +0000" channel="TVRI.id@Bali">
     <title>TVRI</title>
   </programme>
-  <programme start="20261220230000 +0000" stop="20261221010000 +0000" channel="TVRI.id@BangkaBelitung">
+  <programme start="20261223070000 +0000" stop="20261223070300 +0000" channel="TVRI.id@Bali">
+    <title>TVRI</title>
+  </programme>
+  <programme start="20261223070300 +0000" stop="20261223080000 +0000" channel="TVRI.id@Bali">
     <title>TVRI</title>
   </programme>
   <programme start="20261221010000 +0000" stop="20261221030000 +0000" channel="TVRI.id@BangkaBelitung">
@@ -1928,7 +1924,10 @@
   <programme start="20261223060000 +0000" stop="20261223070000 +0000" channel="TVRI.id@BangkaBelitung">
     <title>TVRI</title>
   </programme>
-  <programme start="20261220230000 +0000" stop="20261221010000 +0000" channel="TVRI.id@Bengkulu">
+  <programme start="20261223070000 +0000" stop="20261223070300 +0000" channel="TVRI.id@BangkaBelitung">
+    <title>TVRI</title>
+  </programme>
+  <programme start="20261223070300 +0000" stop="20261223080000 +0000" channel="TVRI.id@BangkaBelitung">
     <title>TVRI</title>
   </programme>
   <programme start="20261221010000 +0000" stop="20261221030000 +0000" channel="TVRI.id@Bengkulu">
@@ -2108,7 +2107,10 @@
   <programme start="20261223060000 +0000" stop="20261223070000 +0000" channel="TVRI.id@Bengkulu">
     <title>TVRI</title>
   </programme>
-  <programme start="20261220230000 +0000" stop="20261221010000 +0000" channel="TVRI.id@CentralJava">
+  <programme start="20261223070000 +0000" stop="20261223070300 +0000" channel="TVRI.id@Bengkulu">
+    <title>TVRI</title>
+  </programme>
+  <programme start="20261223070300 +0000" stop="20261223080000 +0000" channel="TVRI.id@Bengkulu">
     <title>TVRI</title>
   </programme>
   <programme start="20261221010000 +0000" stop="20261221030000 +0000" channel="TVRI.id@CentralJava">
@@ -2288,7 +2290,10 @@
   <programme start="20261223060000 +0000" stop="20261223070000 +0000" channel="TVRI.id@CentralJava">
     <title>TVRI</title>
   </programme>
-  <programme start="20261220230000 +0000" stop="20261221010000 +0000" channel="TVRI.id@CentralKalimantan">
+  <programme start="20261223070000 +0000" stop="20261223070300 +0000" channel="TVRI.id@CentralJava">
+    <title>TVRI</title>
+  </programme>
+  <programme start="20261223070300 +0000" stop="20261223080000 +0000" channel="TVRI.id@CentralJava">
     <title>TVRI</title>
   </programme>
   <programme start="20261221010000 +0000" stop="20261221030000 +0000" channel="TVRI.id@CentralKalimantan">
@@ -2468,7 +2473,10 @@
   <programme start="20261223060000 +0000" stop="20261223070000 +0000" channel="TVRI.id@CentralKalimantan">
     <title>TVRI</title>
   </programme>
-  <programme start="20261220230000 +0000" stop="20261221010000 +0000" channel="TVRI.id@CentralSulawesi">
+  <programme start="20261223070000 +0000" stop="20261223070300 +0000" channel="TVRI.id@CentralKalimantan">
+    <title>TVRI</title>
+  </programme>
+  <programme start="20261223070300 +0000" stop="20261223080000 +0000" channel="TVRI.id@CentralKalimantan">
     <title>TVRI</title>
   </programme>
   <programme start="20261221010000 +0000" stop="20261221030000 +0000" channel="TVRI.id@CentralSulawesi">
@@ -2648,7 +2656,10 @@
   <programme start="20261223060000 +0000" stop="20261223070000 +0000" channel="TVRI.id@CentralSulawesi">
     <title>TVRI</title>
   </programme>
-  <programme start="20261220230000 +0000" stop="20261221010000 +0000" channel="TVRI.id@EastJava">
+  <programme start="20261223070000 +0000" stop="20261223070300 +0000" channel="TVRI.id@CentralSulawesi">
+    <title>TVRI</title>
+  </programme>
+  <programme start="20261223070300 +0000" stop="20261223080000 +0000" channel="TVRI.id@CentralSulawesi">
     <title>TVRI</title>
   </programme>
   <programme start="20261221010000 +0000" stop="20261221030000 +0000" channel="TVRI.id@EastJava">
@@ -2828,7 +2839,10 @@
   <programme start="20261223060000 +0000" stop="20261223070000 +0000" channel="TVRI.id@EastJava">
     <title>TVRI</title>
   </programme>
-  <programme start="20261220230000 +0000" stop="20261221010000 +0000" channel="TVRI.id@EastKalimantan">
+  <programme start="20261223070000 +0000" stop="20261223070300 +0000" channel="TVRI.id@EastJava">
+    <title>TVRI</title>
+  </programme>
+  <programme start="20261223070300 +0000" stop="20261223080000 +0000" channel="TVRI.id@EastJava">
     <title>TVRI</title>
   </programme>
   <programme start="20261221010000 +0000" stop="20261221030000 +0000" channel="TVRI.id@EastKalimantan">
@@ -3008,7 +3022,10 @@
   <programme start="20261223060000 +0000" stop="20261223070000 +0000" channel="TVRI.id@EastKalimantan">
     <title>TVRI</title>
   </programme>
-  <programme start="20261220230000 +0000" stop="20261221010000 +0000" channel="TVRI.id@EastNusaTenggara">
+  <programme start="20261223070000 +0000" stop="20261223070300 +0000" channel="TVRI.id@EastKalimantan">
+    <title>TVRI</title>
+  </programme>
+  <programme start="20261223070300 +0000" stop="20261223080000 +0000" channel="TVRI.id@EastKalimantan">
     <title>TVRI</title>
   </programme>
   <programme start="20261221010000 +0000" stop="20261221030000 +0000" channel="TVRI.id@EastNusaTenggara">
@@ -3188,7 +3205,10 @@
   <programme start="20261223060000 +0000" stop="20261223070000 +0000" channel="TVRI.id@EastNusaTenggara">
     <title>TVRI</title>
   </programme>
-  <programme start="20261220230000 +0000" stop="20261221010000 +0000" channel="TVRI.id@Gorontalo">
+  <programme start="20261223070000 +0000" stop="20261223070300 +0000" channel="TVRI.id@EastNusaTenggara">
+    <title>TVRI</title>
+  </programme>
+  <programme start="20261223070300 +0000" stop="20261223080000 +0000" channel="TVRI.id@EastNusaTenggara">
     <title>TVRI</title>
   </programme>
   <programme start="20261221010000 +0000" stop="20261221030000 +0000" channel="TVRI.id@Gorontalo">
@@ -3368,7 +3388,10 @@
   <programme start="20261223060000 +0000" stop="20261223070000 +0000" channel="TVRI.id@Gorontalo">
     <title>TVRI</title>
   </programme>
-  <programme start="20261220230000 +0000" stop="20261221010000 +0000" channel="TVRI.id@Jakarta">
+  <programme start="20261223070000 +0000" stop="20261223070300 +0000" channel="TVRI.id@Gorontalo">
+    <title>TVRI</title>
+  </programme>
+  <programme start="20261223070300 +0000" stop="20261223080000 +0000" channel="TVRI.id@Gorontalo">
     <title>TVRI</title>
   </programme>
   <programme start="20261221010000 +0000" stop="20261221030000 +0000" channel="TVRI.id@Jakarta">
@@ -3548,7 +3571,10 @@
   <programme start="20261223060000 +0000" stop="20261223070000 +0000" channel="TVRI.id@Jakarta">
     <title>TVRI</title>
   </programme>
-  <programme start="20261220230000 +0000" stop="20261221010000 +0000" channel="TVRI.id@Jambi">
+  <programme start="20261223070000 +0000" stop="20261223070300 +0000" channel="TVRI.id@Jakarta">
+    <title>TVRI</title>
+  </programme>
+  <programme start="20261223070300 +0000" stop="20261223080000 +0000" channel="TVRI.id@Jakarta">
     <title>TVRI</title>
   </programme>
   <programme start="20261221010000 +0000" stop="20261221030000 +0000" channel="TVRI.id@Jambi">
@@ -3728,7 +3754,10 @@
   <programme start="20261223060000 +0000" stop="20261223070000 +0000" channel="TVRI.id@Jambi">
     <title>TVRI</title>
   </programme>
-  <programme start="20261220230000 +0000" stop="20261221010000 +0000" channel="TVRI.id@Lampung">
+  <programme start="20261223070000 +0000" stop="20261223070300 +0000" channel="TVRI.id@Jambi">
+    <title>TVRI</title>
+  </programme>
+  <programme start="20261223070300 +0000" stop="20261223080000 +0000" channel="TVRI.id@Jambi">
     <title>TVRI</title>
   </programme>
   <programme start="20261221010000 +0000" stop="20261221030000 +0000" channel="TVRI.id@Lampung">
@@ -3908,7 +3937,10 @@
   <programme start="20261223060000 +0000" stop="20261223070000 +0000" channel="TVRI.id@Lampung">
     <title>TVRI</title>
   </programme>
-  <programme start="20261220230000 +0000" stop="20261221010000 +0000" channel="TVRI.id@Maluku">
+  <programme start="20261223070000 +0000" stop="20261223070300 +0000" channel="TVRI.id@Lampung">
+    <title>TVRI</title>
+  </programme>
+  <programme start="20261223070300 +0000" stop="20261223080000 +0000" channel="TVRI.id@Lampung">
     <title>TVRI</title>
   </programme>
   <programme start="20261221010000 +0000" stop="20261221030000 +0000" channel="TVRI.id@Maluku">
@@ -4088,7 +4120,10 @@
   <programme start="20261223060000 +0000" stop="20261223070000 +0000" channel="TVRI.id@Maluku">
     <title>TVRI</title>
   </programme>
-  <programme start="20261220230000 +0000" stop="20261221010000 +0000" channel="TVRI.id@NorthSulawesi">
+  <programme start="20261223070000 +0000" stop="20261223070300 +0000" channel="TVRI.id@Maluku">
+    <title>TVRI</title>
+  </programme>
+  <programme start="20261223070300 +0000" stop="20261223080000 +0000" channel="TVRI.id@Maluku">
     <title>TVRI</title>
   </programme>
   <programme start="20261221010000 +0000" stop="20261221030000 +0000" channel="TVRI.id@NorthSulawesi">
@@ -4268,7 +4303,10 @@
   <programme start="20261223060000 +0000" stop="20261223070000 +0000" channel="TVRI.id@NorthSulawesi">
     <title>TVRI</title>
   </programme>
-  <programme start="20261220230000 +0000" stop="20261221010000 +0000" channel="TVRI.id@NorthSumatra">
+  <programme start="20261223070000 +0000" stop="20261223070300 +0000" channel="TVRI.id@NorthSulawesi">
+    <title>TVRI</title>
+  </programme>
+  <programme start="20261223070300 +0000" stop="20261223080000 +0000" channel="TVRI.id@NorthSulawesi">
     <title>TVRI</title>
   </programme>
   <programme start="20261221010000 +0000" stop="20261221030000 +0000" channel="TVRI.id@NorthSumatra">
@@ -4448,7 +4486,10 @@
   <programme start="20261223060000 +0000" stop="20261223070000 +0000" channel="TVRI.id@NorthSumatra">
     <title>TVRI</title>
   </programme>
-  <programme start="20261220230000 +0000" stop="20261221010000 +0000" channel="TVRI.id@Papua">
+  <programme start="20261223070000 +0000" stop="20261223070300 +0000" channel="TVRI.id@NorthSumatra">
+    <title>TVRI</title>
+  </programme>
+  <programme start="20261223070300 +0000" stop="20261223080000 +0000" channel="TVRI.id@NorthSumatra">
     <title>TVRI</title>
   </programme>
   <programme start="20261221010000 +0000" stop="20261221030000 +0000" channel="TVRI.id@Papua">
@@ -4628,7 +4669,10 @@
   <programme start="20261223060000 +0000" stop="20261223070000 +0000" channel="TVRI.id@Papua">
     <title>TVRI</title>
   </programme>
-  <programme start="20261220230000 +0000" stop="20261221010000 +0000" channel="TVRI.id@Riau">
+  <programme start="20261223070000 +0000" stop="20261223070300 +0000" channel="TVRI.id@Papua">
+    <title>TVRI</title>
+  </programme>
+  <programme start="20261223070300 +0000" stop="20261223080000 +0000" channel="TVRI.id@Papua">
     <title>TVRI</title>
   </programme>
   <programme start="20261221010000 +0000" stop="20261221030000 +0000" channel="TVRI.id@Riau">
@@ -4808,7 +4852,10 @@
   <programme start="20261223060000 +0000" stop="20261223070000 +0000" channel="TVRI.id@Riau">
     <title>TVRI</title>
   </programme>
-  <programme start="20261220230000 +0000" stop="20261221010000 +0000" channel="TVRI.id@SouthKalimantan">
+  <programme start="20261223070000 +0000" stop="20261223070300 +0000" channel="TVRI.id@Riau">
+    <title>TVRI</title>
+  </programme>
+  <programme start="20261223070300 +0000" stop="20261223080000 +0000" channel="TVRI.id@Riau">
     <title>TVRI</title>
   </programme>
   <programme start="20261221010000 +0000" stop="20261221030000 +0000" channel="TVRI.id@SouthKalimantan">
@@ -4988,7 +5035,10 @@
   <programme start="20261223060000 +0000" stop="20261223070000 +0000" channel="TVRI.id@SouthKalimantan">
     <title>TVRI</title>
   </programme>
-  <programme start="20261220230000 +0000" stop="20261221010000 +0000" channel="TVRI.id@SouthSulawesi">
+  <programme start="20261223070000 +0000" stop="20261223070300 +0000" channel="TVRI.id@SouthKalimantan">
+    <title>TVRI</title>
+  </programme>
+  <programme start="20261223070300 +0000" stop="20261223080000 +0000" channel="TVRI.id@SouthKalimantan">
     <title>TVRI</title>
   </programme>
   <programme start="20261221010000 +0000" stop="20261221030000 +0000" channel="TVRI.id@SouthSulawesi">
@@ -5168,7 +5218,10 @@
   <programme start="20261223060000 +0000" stop="20261223070000 +0000" channel="TVRI.id@SouthSulawesi">
     <title>TVRI</title>
   </programme>
-  <programme start="20261220230000 +0000" stop="20261221010000 +0000" channel="TVRI.id@SouthSumatra">
+  <programme start="20261223070000 +0000" stop="20261223070300 +0000" channel="TVRI.id@SouthSulawesi">
+    <title>TVRI</title>
+  </programme>
+  <programme start="20261223070300 +0000" stop="20261223080000 +0000" channel="TVRI.id@SouthSulawesi">
     <title>TVRI</title>
   </programme>
   <programme start="20261221010000 +0000" stop="20261221030000 +0000" channel="TVRI.id@SouthSumatra">
@@ -5348,7 +5401,10 @@
   <programme start="20261223060000 +0000" stop="20261223070000 +0000" channel="TVRI.id@SouthSumatra">
     <title>TVRI</title>
   </programme>
-  <programme start="20261220230000 +0000" stop="20261221010000 +0000" channel="TVRI.id@SoutheastSulawesi">
+  <programme start="20261223070000 +0000" stop="20261223070300 +0000" channel="TVRI.id@SouthSumatra">
+    <title>TVRI</title>
+  </programme>
+  <programme start="20261223070300 +0000" stop="20261223080000 +0000" channel="TVRI.id@SouthSumatra">
     <title>TVRI</title>
   </programme>
   <programme start="20261221010000 +0000" stop="20261221030000 +0000" channel="TVRI.id@SoutheastSulawesi">
@@ -5528,7 +5584,10 @@
   <programme start="20261223060000 +0000" stop="20261223070000 +0000" channel="TVRI.id@SoutheastSulawesi">
     <title>TVRI</title>
   </programme>
-  <programme start="20261220230000 +0000" stop="20261221010000 +0000" channel="TVRI.id@WestJava">
+  <programme start="20261223070000 +0000" stop="20261223070300 +0000" channel="TVRI.id@SoutheastSulawesi">
+    <title>TVRI</title>
+  </programme>
+  <programme start="20261223070300 +0000" stop="20261223080000 +0000" channel="TVRI.id@SoutheastSulawesi">
     <title>TVRI</title>
   </programme>
   <programme start="20261221010000 +0000" stop="20261221030000 +0000" channel="TVRI.id@WestJava">
@@ -5708,7 +5767,10 @@
   <programme start="20261223060000 +0000" stop="20261223070000 +0000" channel="TVRI.id@WestJava">
     <title>TVRI</title>
   </programme>
-  <programme start="20261220230000 +0000" stop="20261221010000 +0000" channel="TVRI.id@WestKalimantan">
+  <programme start="20261223070000 +0000" stop="20261223070300 +0000" channel="TVRI.id@WestJava">
+    <title>TVRI</title>
+  </programme>
+  <programme start="20261223070300 +0000" stop="20261223080000 +0000" channel="TVRI.id@WestJava">
     <title>TVRI</title>
   </programme>
   <programme start="20261221010000 +0000" stop="20261221030000 +0000" channel="TVRI.id@WestKalimantan">
@@ -5888,7 +5950,10 @@
   <programme start="20261223060000 +0000" stop="20261223070000 +0000" channel="TVRI.id@WestKalimantan">
     <title>TVRI</title>
   </programme>
-  <programme start="20261220230000 +0000" stop="20261221010000 +0000" channel="TVRI.id@WestNusaTenggara">
+  <programme start="20261223070000 +0000" stop="20261223070300 +0000" channel="TVRI.id@WestKalimantan">
+    <title>TVRI</title>
+  </programme>
+  <programme start="20261223070300 +0000" stop="20261223080000 +0000" channel="TVRI.id@WestKalimantan">
     <title>TVRI</title>
   </programme>
   <programme start="20261221010000 +0000" stop="20261221030000 +0000" channel="TVRI.id@WestNusaTenggara">
@@ -6068,7 +6133,10 @@
   <programme start="20261223060000 +0000" stop="20261223070000 +0000" channel="TVRI.id@WestNusaTenggara">
     <title>TVRI</title>
   </programme>
-  <programme start="20261220230000 +0000" stop="20261221010000 +0000" channel="TVRI.id@WestPapua">
+  <programme start="20261223070000 +0000" stop="20261223070300 +0000" channel="TVRI.id@WestNusaTenggara">
+    <title>TVRI</title>
+  </programme>
+  <programme start="20261223070300 +0000" stop="20261223080000 +0000" channel="TVRI.id@WestNusaTenggara">
     <title>TVRI</title>
   </programme>
   <programme start="20261221010000 +0000" stop="20261221030000 +0000" channel="TVRI.id@WestPapua">
@@ -6248,7 +6316,10 @@
   <programme start="20261223060000 +0000" stop="20261223070000 +0000" channel="TVRI.id@WestPapua">
     <title>TVRI</title>
   </programme>
-  <programme start="20261220230000 +0000" stop="20261221010000 +0000" channel="TVRI.id@WestSulawesi">
+  <programme start="20261223070000 +0000" stop="20261223070300 +0000" channel="TVRI.id@WestPapua">
+    <title>TVRI</title>
+  </programme>
+  <programme start="20261223070300 +0000" stop="20261223080000 +0000" channel="TVRI.id@WestPapua">
     <title>TVRI</title>
   </programme>
   <programme start="20261221010000 +0000" stop="20261221030000 +0000" channel="TVRI.id@WestSulawesi">
@@ -6428,7 +6499,10 @@
   <programme start="20261223060000 +0000" stop="20261223070000 +0000" channel="TVRI.id@WestSulawesi">
     <title>TVRI</title>
   </programme>
-  <programme start="20261220230000 +0000" stop="20261221010000 +0000" channel="TVRI.id@WestSumatra">
+  <programme start="20261223070000 +0000" stop="20261223070300 +0000" channel="TVRI.id@WestSulawesi">
+    <title>TVRI</title>
+  </programme>
+  <programme start="20261223070300 +0000" stop="20261223080000 +0000" channel="TVRI.id@WestSulawesi">
     <title>TVRI</title>
   </programme>
   <programme start="20261221010000 +0000" stop="20261221030000 +0000" channel="TVRI.id@WestSumatra">
@@ -6608,7 +6682,10 @@
   <programme start="20261223060000 +0000" stop="20261223070000 +0000" channel="TVRI.id@WestSumatra">
     <title>TVRI</title>
   </programme>
-  <programme start="20261220230000 +0000" stop="20261221010000 +0000" channel="TVRI.id@Yogyakarta">
+  <programme start="20261223070000 +0000" stop="20261223070300 +0000" channel="TVRI.id@WestSumatra">
+    <title>TVRI</title>
+  </programme>
+  <programme start="20261223070300 +0000" stop="20261223080000 +0000" channel="TVRI.id@WestSumatra">
     <title>TVRI</title>
   </programme>
   <programme start="20261221010000 +0000" stop="20261221030000 +0000" channel="TVRI.id@Yogyakarta">
@@ -6786,6 +6863,12 @@
     <title>TVRI</title>
   </programme>
   <programme start="20261223060000 +0000" stop="20261223070000 +0000" channel="TVRI.id@Yogyakarta">
+    <title>TVRI</title>
+  </programme>
+  <programme start="20261223070000 +0000" stop="20261223070300 +0000" channel="TVRI.id@Yogyakarta">
+    <title>TVRI</title>
+  </programme>
+  <programme start="20261223070300 +0000" stop="20261223080000 +0000" channel="TVRI.id@Yogyakarta">
     <title>TVRI</title>
   </programme>
   <programme start="20261221003000 +0000" stop="20261221030000 +0000" channel="Moji.id@SD">
@@ -7022,10 +7105,10 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261221003000 +0000" stop="20261221010000 +0000" channel="NusantaraTV.id@SD">
-    <title>Kok Bisa Viral</title>
-    <desc>Kok Bisa Viral menyajikan ragam informasi/fakta unik dari dalam ataupun luar negeri secara urutan peringkat.</desc>
-    <date>20261221</date>
+  <programme start="20261223071500 +0000" stop="20261223080000 +0000" channel="Moji.id@SD">
+    <title>Liputan 6 Pagi Moji</title>
+    <desc>LIPUTAN 6 PAGI MOJI.</desc>
+    <date>20261223</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
@@ -7478,8 +7561,13 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261220230000 +0000" stop="20261221010000 +0000" channel="TVRI.id@HD">
-    <title>TVRI</title>
+  <programme start="20261223070000 +0000" stop="20261223083000 +0000" channel="NusantaraTV.id@SD">
+    <title>NTV Morning</title>
+    <desc>Sumber informasi yang bisa diakses masyarakat setiap pagi sebelum memulai aktivitas. Menyajikan rangkuman berita utama dari kemarin hingga dini hari.</desc>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
   <programme start="20261221010000 +0000" stop="20261221030000 +0000" channel="TVRI.id@HD">
     <title>TVRI</title>
@@ -7658,19 +7746,11 @@
   <programme start="20261223060000 +0000" stop="20261223070000 +0000" channel="TVRI.id@HD">
     <title>TVRI</title>
   </programme>
-  <programme start="20261221000000 +0000" stop="20261221003000 +0000" channel="DAAITV.id@SD">
-    <title>Voice Of DAAI</title>
-    <date>20261221</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261223070000 +0000" stop="20261223070300 +0000" channel="TVRI.id@HD">
+    <title>TVRI</title>
   </programme>
-  <programme start="20261221003000 +0000" stop="20261221010000 +0000" channel="DAAITV.id@SD">
-    <title>Podcast Nusantara</title>
-    <date>20261221</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261223070300 +0000" stop="20261223080000 +0000" channel="TVRI.id@HD">
+    <title>TVRI</title>
   </programme>
   <programme start="20261221063000 +0000" stop="20261221070000 +0000" channel="DAAITV.id@SD">
     <title>Music Video \u0026 Galeri Hijau</title>
@@ -8136,6 +8216,27 @@
   </programme>
   <programme start="20261223000000 +0000" stop="20261223010000 +0000" channel="DAAITV.id@SD">
     <title>Halo Indonesia</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223063000 +0000" stop="20261223070000 +0000" channel="DAAITV.id@SD">
+    <title>Music Video \u0026 Galeri Hijau</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223070000 +0000" stop="20261223071500 +0000" channel="DAAITV.id@SD">
+    <title>DAAI Inspirasi</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223071500 +0000" stop="20261223073000 +0000" channel="DAAITV.id@SD">
+    <title>Lentera Kehidupan</title>
     <date>20261223</date>
     <audio>
       <stereo>stereo</stereo>
@@ -8666,15 +8767,16 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261221000500 +0000" stop="20261221003000 +0000" channel="MetroTV.id@SD">
-    <title>Metro TV</title>
+  <programme start="20261223070000 +0000" stop="20261223070300 +0000" channel="BTV.id@SD">
+    <title>Indonesia Raya</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261221003000 +0000" stop="20261221010000 +0000" channel="MetroTV.id@SD">
-    <title>Metro TV</title>
-  </programme>
-  <programme start="20261221010000 +0000" stop="20261221010500 +0000" channel="MetroTV.id@SD">
-    <title>Metro TV</title>
-    <date>20261221</date>
+  <programme start="20261223070300 +0000" stop="20261223083000 +0000" channel="BTV.id@SD">
+    <title>Jalan Dakwah</title>
+    <date>20261223</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
@@ -9498,265 +9600,375 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261221000000 +0000" stop="20261221010600 +0000" channel="KidsTV.id@SD">
-    <title>м/ф Зук ┊ 17–22</title>
-    <desc>Зук – восьмилетняя ведьмочка, дочь двух колдунов, которая летает на метле среди городских многоэтажек. Она посещает Школу магии и мечтает помогать другим своим колдовством. Но каждый раз случаются ситуации, противоречащие добрым намерениям ведьмочки. Реж.: Джонатан Меснер, Жонатан Меснер, Алексис Лавиллат. В ролях: Уэнди Ли, Такер Чандлер, Дино Андраде, Джо Томас, Сьюзи Пауэр. Франция, 2021</desc>
+  <programme start="20261223063000 +0000" stop="20261223070000 +0000" channel="MetroTV.id@SD">
+    <title>Metro TV</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223070000 +0000" stop="20261223073000 +0000" channel="MetroTV.id@SD">
+    <title>Metro TV</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221005500 +0000" stop="20261221034500 +0000" channel="KidsTV.id@SD">
+    <title>м/ф Развлечеба</title>
+    <desc>Учеба с интересом и с удовольствием, когда каждый школьный предмет – любимый, а каждый мини-урок превращается в веселую игру. Ученый рыжий кот Кубокот приглашает ребят в мир знаний, который уже не захочется покидать. С таким учителем и другом не соскучишься: в доступной игровой форме, легко и красочно Кубокот объясняет программу младших классов. Каждый короткий выпуск мультсериала посвящен одной т</desc>
     <date>20261221</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261221010600 +0000" stop="20261221012000 +0000" channel="KidsTV.id@SD">
-    <title>м/ф Гора самоцветов 9 ┊ 62 – Представьте себе</title>
-    <desc>Уникальный отечественный мультальманах, который познакомит детей с русской историей, русскими народными сказками и заинтересует не меньше, чем современное голливудское искусство. Реж.: Александр Татарский, Валентин Телегин, Андрей Кузнецов. В ролях: Александр Леньков, Алексей Баталов, Эдуард Назаров, Александр Пожаров, Сергей Баталов, Юрий Коваленко, Станислав Стрелков, Ольга Гусилетова, Сергей Га</desc>
+  <programme start="20261221034500 +0000" stop="20261221035000 +0000" channel="KidsTV.id@SD">
+    <title>м/ф Развлечеба</title>
+    <desc>Учеба с интересом и с удовольствием, когда каждый школьный предмет – любимый, а каждый мини-урок превращается в веселую игру. Ученый рыжий кот Кубокот приглашает ребят в мир знаний, который уже не захочется покидать. С таким учителем и другом не соскучишься: в доступной игровой форме, легко и красочно Кубокот объясняет программу младших классов. Каждый короткий выпуск мультсериала посвящен одной т</desc>
     <date>20261221</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261221012000 +0000" stop="20261221013400 +0000" channel="KidsTV.id@SD">
-    <title>м/ф Гора самоцветов 10 ┊ 68 – Про солдата</title>
-    <desc>Уникальный отечественный мультальманах, который познакомит детей с русской историей, русскими народными сказками и заинтересует не меньше, чем современное голливудское искусство. Реж.: Александр Татарский, Валентин Телегин, Андрей Кузнецов. В ролях: Александр Леньков, Алексей Баталов, Эдуард Назаров, Александр Пожаров, Сергей Баталов, Юрий Коваленко, Станислав Стрелков, Ольга Гусилетова, Сергей Га</desc>
+  <programme start="20261221035000 +0000" stop="20261221035500 +0000" channel="KidsTV.id@SD">
+    <title>м/ф Три кота (Успешные гастроли)</title>
+    <desc>Котятам и их родителям предстоит совершить путешествие на пароме. Хватит ли кошачьему семейству билетов? Реж: Дмитрий Высоцкий. Россия, 2015, приключения, для всей семьи</desc>
     <date>20261221</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261221013400 +0000" stop="20261221014700 +0000" channel="KidsTV.id@SD">
-    <title>м/ф Гора самоцветов 6 ┊ 45 – Похождения лиса</title>
-    <desc>Случилось так, что у труженика Хакима дом сгорел. Пошел он просить помощи у соседей, а те над ним посмеялись. И решил Хаким себя в обиду не давать. Реж.: Александр Татарский, Валентин Телегин, Андрей Кузнецов. В ролях: Александр Леньков, Алексей Баталов, Эдуард Назаров, Александр Пожаров, Сергей Баталов, Юрий Коваленко, Станислав Стрелков, Ольга Гусилетова, Сергей Гармаш. Россия</desc>
+  <programme start="20261221035500 +0000" stop="20261221040000 +0000" channel="KidsTV.id@SD">
+    <title>м/ф Три кота (Возвращение домой)</title>
+    <desc>Коржик, Компот, Карамелька и их родители застревают на парковке. На помощь им приходят Желтая Кепочка и ее папа. Реж: Дмитрий Высоцкий. Россия, 2015, приключения, для всей семьи</desc>
     <date>20261221</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261221014700 +0000" stop="20261221021400 +0000" channel="KidsTV.id@SD">
-    <title>м/ф Гора самоцветов 6 ┊ 46–47</title>
-    <desc>Сказка о том, как деревенский парень, упрямец Ваня, женился на царевне Марье, помог трём старикам поделить вещи, а царевичу Василию взять в жёны Елену Прекрасную. Реж.: Александр Татарский, Валентин Телегин, Андрей Кузнецов. В ролях: Александр Леньков, Алексей Баталов, Эдуард Назаров, Александр Пожаров, Сергей Баталов, Юрий Коваленко, Станислав Стрелков, Ольга Гусилетова, Сергей Гармаш. Россия</desc>
+  <programme start="20261221040000 +0000" stop="20261221040500 +0000" channel="KidsTV.id@SD">
+    <title>м/ф Три кота (Счастливая бабочка)</title>
+    <desc>Однажды Сажик пригласил котят в гости с ночевкой и перед сном рассказал им одну историю. Реж: Дмитрий Высоцкий. Россия, 2015, приключения, для всей семьи</desc>
     <date>20261221</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261221021400 +0000" stop="20261221030100 +0000" channel="KidsTV.id@SD">
-    <title>м/ф Larva: Личинки на Марсе 2, 3, 4, 5, 6 и др. сер</title>
-    <desc>После нелепого приземления на Марс странноватые личинки-друзья встречают любопытных марсиан и оказываются втянутыми в зловещую тайну. Им предстоит разгадать загадки Красной планеты, столкнуться с опасностями и найти способ вернуться домой. Реж.: Сангюн Шин. Южная Корея, 2024</desc>
+  <programme start="20261221040500 +0000" stop="20261221041000 +0000" channel="KidsTV.id@SD">
+    <title>м/ф Три кота (Поездка на пляж)</title>
+    <desc>Однажды котята с родителями собрались на пляж. Реж: Дмитрий Высоцкий. Россия, 2015, приключения, для всей семьи</desc>
     <date>20261221</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261221030100 +0000" stop="20261221031200 +0000" channel="KidsTV.id@SD">
-    <title>м/ф Диноформеры 3 ┊ 8 – Догони, если сможешь!</title>
-    <desc>Мастер Дино Акан, кажется, сражается вместе с Церато, Мамонтом и Три. Они спасают Рекса от опасности и побеждают злодея, но Акан говорит Рексу, что он не заслуживает быть Мастером Динозавров, требуя, чтобы он отказался от своего Тюнера. Реж.: Чхен-бок Ли. Южная Корея</desc>
+  <programme start="20261221041000 +0000" stop="20261221041500 +0000" channel="KidsTV.id@SD">
+    <title>м/ф Три кота (Папино кафе)</title>
+    <desc>Однажды котята с родителями собрались открывать кафе «Три кота». Котята пригласили всех друзей на торжественное открытие, а папа даже пригласил выступить лучшего диджея в городе Айда Мяу. Реж: Дмитрий Высоцкий. Россия, 2015, приключения, для всей семьи</desc>
     <date>20261221</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261221031200 +0000" stop="20261221032300 +0000" channel="KidsTV.id@SD">
-    <title>м/ф Диноформеры 3 ┊ 2 – Золотой воин Архи Ди Бастер</title>
-    <desc>Мастер Дино Акан, кажется, сражается вместе с Церато, Мамонтом и Три. Они спасают Рекса от опасности и побеждают злодея, но Акан говорит Рексу, что он не заслуживает быть Мастером Динозавров, требуя, чтобы он отказался от своего Тюнера. Реж.: Чхен-бок Ли. Южная Корея</desc>
+  <programme start="20261221041500 +0000" stop="20261221042000 +0000" channel="KidsTV.id@SD">
+    <title>м/ф Три кота (Дом на колесах)</title>
+    <desc>Однажды мама уезжала по делам – на встречу дизайнеров одежды. Чтобы не скучать дома, в то же утро котята с папой решили отправиться на «Праздник первого огурца». До места проведения праздника было целых два дня пути на машине. Реж: Дмитрий Высоцкий. Россия, 2015, приключения, для всей семьи</desc>
     <date>20261221</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261221032300 +0000" stop="20261221033400 +0000" channel="KidsTV.id@SD">
-    <title>м/ф Диноформеры 3 ┊ 1 – Охотница Космозавра</title>
-    <desc>Мастер Дино Акан, кажется, сражается вместе с Церато, Мамонтом и Три. Они спасают Рекса от опасности и побеждают злодея, но Акан говорит Рексу, что он не заслуживает быть Мастером Динозавров, требуя, чтобы он отказался от своего Тюнера. Реж.: Чхен-бок Ли. Южная Корея</desc>
+  <programme start="20261221042000 +0000" stop="20261221042500 +0000" channel="KidsTV.id@SD">
+    <title>м/ф Три кота (Робот поневоле)</title>
+    <desc>Коржик попытается притвориться настоящим роботом! Поверят ли ему друзья? Реж: Дмитрий Высоцкий. Россия, 2015, приключения, для всей семьи</desc>
     <date>20261221</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261221033400 +0000" stop="20261221034600 +0000" channel="KidsTV.id@SD">
-    <title>м/ф Диноформеры 3 ┊ 9 – Поймай крота</title>
-    <desc>Мастер Дино Акан, кажется, сражается вместе с Церато, Мамонтом и Три. Они спасают Рекса от опасности и побеждают злодея, но Акан говорит Рексу, что он не заслуживает быть Мастером Динозавров, требуя, чтобы он отказался от своего Тюнера. Реж.: Чхен-бок Ли. Южная Корея</desc>
+  <programme start="20261221042500 +0000" stop="20261221043000 +0000" channel="KidsTV.id@SD">
+    <title>м/ф Три кота (Не просто яблоки)</title>
+    <desc>Однажды бабушка прислала что-то особенное. Реж: Дмитрий Высоцкий. Россия, 2015, приключения, для всей семьи</desc>
     <date>20261221</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261221034600 +0000" stop="20261221035700 +0000" channel="KidsTV.id@SD">
-    <title>м/ф Диноформеры 3 ┊ 6 – Пора освежиться</title>
-    <desc>Мастер Дино Акан, кажется, сражается вместе с Церато, Мамонтом и Три. Они спасают Рекса от опасности и побеждают злодея, но Акан говорит Рексу, что он не заслуживает быть Мастером Динозавров, требуя, чтобы он отказался от своего Тюнера. Реж.: Чхен-бок Ли. Южная Корея</desc>
+  <programme start="20261221043000 +0000" stop="20261221043500 +0000" channel="KidsTV.id@SD">
+    <title>м/ф Три кота (Парк дикой природы)</title>
+    <desc>Котятки отправятся вместе с папой в заповедник. Какой памятный подарок они привезут оттуда для мамы? Реж: Дмитрий Высоцкий. Россия, 2015, приключения, для всей семьи</desc>
     <date>20261221</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261221035700 +0000" stop="20261221040800 +0000" channel="KidsTV.id@SD">
-    <title>м/ф Диноформеры 3 ┊ 12 – Свет и Тьма</title>
-    <desc>Мастер Дино Акан, кажется, сражается вместе с Церато, Мамонтом и Три. Они спасают Рекса от опасности и побеждают злодея, но Акан говорит Рексу, что он не заслуживает быть Мастером Динозавров, требуя, чтобы он отказался от своего Тюнера. Реж.: Чхен-бок Ли. Южная Корея</desc>
+  <programme start="20261221043500 +0000" stop="20261221044000 +0000" channel="KidsTV.id@SD">
+    <title>м/ф Три кота (Совсем не страшно)</title>
+    <desc>Однажды на лапку Карамельке села очень красивая бабочка. Котятам и их друзьям было очень интересно узнать побольше о бабочках, и они попросили Компота, как настоящего эксперта, устроить для них «Бабочковое выступление». Реж: Дмитрий Высоцкий. Россия, 2015, приключения, для всей семьи</desc>
     <date>20261221</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261221040800 +0000" stop="20261221041800 +0000" channel="KidsTV.id@SD">
-    <title>м/ф Винни-Пух</title>
-    <desc>В лесу живёт весёлый медвежонок, который вместе с Пятачком придумывает необычные способы добыть мёд. Их ждут забавные встречи, неожиданные трудности и настоящая дружба, проверенная приключениями. Реж.: Федор Хитрук. В ролях: Евгений Леонов, Ия Саввина, Владимир Осенев. СССР, 1969, детский</desc>
+  <programme start="20261221044000 +0000" stop="20261221044500 +0000" channel="KidsTV.id@SD">
+    <title>м/ф Три кота (Граффити-котята)</title>
+    <desc>Однажды котята играли в мяч, а их друг Изюм рисовал неподалеку. Реж: Дмитрий Высоцкий. Россия, 2015, приключения, для всей семьи</desc>
     <date>20261221</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261221041800 +0000" stop="20261221043800 +0000" channel="KidsTV.id@SD">
-    <title>м/ф Винни-Пух и день забот</title>
-    <desc>Это история о том, как медвежонок Винни-Пух, его друг Пятачок и подруга Сова помогли ослику Иа почувствовать себя самым счастливым в день его рождения. Реж.: Геннадий Сокольский, Федор Хитрук. В ролях: Владимир Осенев, Евгений Леонов, Зинаида Нарышкина, Ия Саввина, Эраст Гарин. СССР, 1972, детский</desc>
+  <programme start="20261221044500 +0000" stop="20261221045000 +0000" channel="KidsTV.id@SD">
+    <title>м/ф Три кота (Автобус)</title>
+    <desc>Однажды котята с родителями ехали в гости к дяде Кексу и слушали по дороге радио. Реж: Дмитрий Высоцкий. Россия, 2015, приключения, для всей семьи</desc>
     <date>20261221</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261221043800 +0000" stop="20261221044700 +0000" channel="KidsTV.id@SD">
-    <title>м/ф Винни-Пух идёт в гости</title>
-    <desc>Как-то утром Винни-Пух прогуливался с Пятачком и сочинял новую песенку. И тут Пуху пришла идея пойти к кому-нибудь в гости. Они пошли наугад, напевая песню «Кто ходит в гости по утрам», сочинённую Пухом, и пришли к норе Кролика. Реж: Федор Хитрук. В ролях: Анатолий Щукин, Владимир Осенев, Евгений Леонов, Ия Саввина. СССР, 1971, детский</desc>
+  <programme start="20261221045000 +0000" stop="20261221045500 +0000" channel="KidsTV.id@SD">
+    <title>м/ф Три кота (Игра для Бантика)</title>
+    <desc>Бантик растянул лапку и теперь не может играть в подвижные игры. Но сидеть и грустить в кресле – это совсем не весело! Что же придумают котята, чтобы помочь другу? Реж: Дмитрий Высоцкий. Россия, 2015, приключения, для всей семьи</desc>
     <date>20261221</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261221044700 +0000" stop="20261221045700 +0000" channel="KidsTV.id@SD">
-    <title>м/ф Ну, погоди! ┊ 9 – В телестудии</title>
-    <desc>Волк видит Зайца по телевизору и сразу отправляется в телецентр «Останкино», надеясь поймать там ушастого. Во время путешествия по павильонам его ждёт много интересного. Реж.: Вячеслав Котеночкин, Юрий Бутырин, Владимир Тарасов, Федор Иванов. В ролях: Клара Румянова, Анатолий Папанов, Геннадий Хазанов, Владимир Сошальский, Игорь Христенко, Ольга Зверева</desc>
+  <programme start="20261221045500 +0000" stop="20261221050000 +0000" channel="KidsTV.id@SD">
+    <title>м/ф Три кота (Торт в подарок)</title>
+    <desc>День рождения – самый лучший праздник! На нем можно веселиться и есть вкусный торт! Но что же делать, если имениннику нельзя выпечку? Может, изобрести новый сладкий рецепт? Реж: Дмитрий Высоцкий. Россия, 2015, приключения, для всей семьи</desc>
     <date>20261221</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261221045700 +0000" stop="20261221050600 +0000" channel="KidsTV.id@SD">
-    <title>м/ф Ну, погоди! ┊ 10 – На стройке</title>
-    <desc>Волк видит Зайца по телевизору и сразу отправляется в телецентр «Останкино», надеясь поймать там ушастого. Во время путешествия по павильонам его ждёт много интересного. Реж.: Вячеслав Котеночкин, Юрий Бутырин, Владимир Тарасов, Федор Иванов. В ролях: Клара Румянова, Анатолий Папанов, Геннадий Хазанов, Владимир Сошальский, Игорь Христенко, Ольга Зверева</desc>
+  <programme start="20261221050000 +0000" stop="20261221050500 +0000" channel="KidsTV.id@SD">
+    <title>м/ф Три кота (Пылесос)</title>
+    <desc>Однажды папа принес домой робот-пылесос, который помогает поддерживать чистоту в доме. Вот только Коржик, Карамелька и Компот нашли чудо-машинке совсем другое применение. Реж: Дмитрий Высоцкий. Россия, 2015, приключения, для всей семьи</desc>
     <date>20261221</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261221050600 +0000" stop="20261221054900 +0000" channel="KidsTV.id@SD">
-    <title>м/ф Турбозавры. 3 с-н 9, 8, 10, 13 ┊ 14</title>
-    <desc>Классная команда смелых турбозавров всегда готова прийти на помощь тем, кто попал в беду! Они умеют превращаться в грузовик, вездеход, дрон, экскаватор и машину, а также обладают просто фантастическими талантами. Реж.: Алексей Котеночкин. В ролях: Михаил Белякович, Лариса Брохман, Алексей Войтюк, Ольга Голованова, Людмила Ильина, Иван Калинин, Анна Киселева, Александр Коврижных, Никита Прозоровски</desc>
+  <programme start="20261221050500 +0000" stop="20261221051000 +0000" channel="KidsTV.id@SD">
+    <title>м/ф Три кота (Дедлайн)</title>
+    <desc>Ох уж этот Дедлайн! Такой нетерпеливый! Папа должен успеть приготовить целых 40 маффинов до его прихода. А может, просто устроить западню и поймать этого гостя? Реж: Дмитрий Высоцкий. Россия, 2015, приключения, для всей семьи</desc>
     <date>20261221</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261221054900 +0000" stop="20261221070500 +0000" channel="KidsTV.id@SD">
-    <title>м/ф ЧиЧи ПингПинг Приключения в Шоколадной стране.: ч. 2, Ой! Мы поменялись телами! и 4 др</title>
-    <desc>Друзья ЧиЧи и ПингПинг путешествуют за пределами воображения, участвуют в увлекательном чемпионате по приключениям и исследованиям, раскрывают удивительные секреты и укрепляют доверие и дружбу. Южная Корея</desc>
+  <programme start="20261221051000 +0000" stop="20261221051500 +0000" channel="KidsTV.id@SD">
+    <title>м/ф Три кота (Кормушки)</title>
+    <desc>Однажды котята слушали прогноз погоды. Реж: Дмитрий Высоцкий. Россия, 2015, приключения, для всей семьи</desc>
     <date>20261221</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261221070500 +0000" stop="20261221074900 +0000" channel="KidsTV.id@SD">
-    <title>м/ф Вулливуд Маленький музыкант, Шпионская чудинка и 2 др</title>
-    <desc>Пять вязаных гномов, живущих в шерстяном мире, отправляются в безумные приключения, которые оживляют двое детей в своей игровой комнате – Лила и Марко. Они превращают повседневные эмоции в весёлые шалости. Реж.: Эммануэль Линдерер. 2025</desc>
+  <programme start="20261221051500 +0000" stop="20261221052000 +0000" channel="KidsTV.id@SD">
+    <title>м/ф Три кота (Что такое осень)</title>
+    <desc>Сейчас за окном дует морозный ветер, а дорожки заметает снегом. Давайте попробуем сегодня переместиться в осень. Реж: Дмитрий Высоцкий. Россия, 2015, приключения, для всей семьи</desc>
     <date>20261221</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261221074900 +0000" stop="20261221075600 +0000" channel="KidsTV.id@SD">
-    <title>м/ф Чуч-Мяуч ┊ 19 – Ёлочкины капризы</title>
-    <desc>Маруся мечтает о красивой новогодней ёлочке, и вечнозеленая каприза прибегает к ней из леса. Понравится ли ей жизнь вдали от сказочной чащи?</desc>
+  <programme start="20261221052000 +0000" stop="20261221052500 +0000" channel="KidsTV.id@SD">
+    <title>м/ф Три кота (Границы)</title>
+    <desc>Оказывается, играть всем вместе в одной комнате не так весело. Можно случайно разрушить чью-то башню или уронить игрушки. Реж: Дмитрий Высоцкий. Россия, 2015, приключения, для всей семьи</desc>
     <date>20261221</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261221075600 +0000" stop="20261221080300 +0000" channel="KidsTV.id@SD">
-    <title>м/ф Чуч-Мяуч ┊ 17 – Звезда с неба</title>
-    <desc>Дети завидуют атмосферам в семьях друг друга, и Мяуч меняет мам местами. Ребята устраивают им соревнование, но в результате сильно переживают за своих настоящих мам. Реж: Мария Вселенская, Катерина Савчук, Александра Беспалова, Анастасия Чижикова, Галина Шахова, Анастасия Воронина, Валерия Каспирович, Полина Никифорова, Ольга Шаман, Ольга Громова, Кирилл Гарманов, Татьяна Чернилевская, Анна Лепили</desc>
+  <programme start="20261221052500 +0000" stop="20261221053000 +0000" channel="KidsTV.id@SD">
+    <title>м/ф Три кота (Крутые бутерброды)</title>
+    <desc>Гоня умеет жонглировать мячами, Горчица – делать красивые аппликации. Вот герои решили научиться делать что-то крутое. Реж: Дмитрий Высоцкий. Россия, 2015, приключения, для всей семьи</desc>
     <date>20261221</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261221080300 +0000" stop="20261221081000 +0000" channel="KidsTV.id@SD">
-    <title>м/ф Чуч-Мяуч ┊ 10 – Зелёнка</title>
-    <desc>Дети завидуют атмосферам в семьях друг друга, и Мяуч меняет мам местами. Ребята устраивают им соревнование, но в результате сильно переживают за своих настоящих мам. Реж: Мария Вселенская, Катерина Савчук, Александра Беспалова, Анастасия Чижикова, Галина Шахова, Анастасия Воронина, Валерия Каспирович, Полина Никифорова, Ольга Шаман, Ольга Громова, Кирилл Гарманов, Татьяна Чернилевская, Анна Лепили</desc>
+  <programme start="20261221053000 +0000" stop="20261221053500 +0000" channel="KidsTV.id@SD">
+    <title>м/ф Три кота (Следопыты)</title>
+    <desc>А что, если зимой можно было бы перенестись в лето? Оказывается, это реально! Нужно просто посетить оранжерею! Реж: Дмитрий Высоцкий. Россия, 2015, приключения, для всей семьи</desc>
     <date>20261221</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261221081000 +0000" stop="20261221081700 +0000" channel="KidsTV.id@SD">
-    <title>м/ф Чуч-Мяуч ┊ 1 – Кошки-мышки</title>
-    <desc>Девочка Маруся и волшебный кот Мяуч живут в городской многоэтажке, рядом с которой соседствует небольшой частный домик – магазин диковинных товаров Эммы Карловны. Маруся загадывает Мяучу желание, и у них начинаются волшебные приключения. Реж.: Катерина Савчук, Александра Беспалова, Анастасия Чижикова, Галина Шахова, Анастасия Воронина, Валерия Каспирович, Полина Никифорова, Ольга Шаман, Ольга Гром</desc>
+  <programme start="20261221053500 +0000" stop="20261221054000 +0000" channel="KidsTV.id@SD">
+    <title>м/ф Три кота (Брызгалки)</title>
+    <desc>Однажды родители купили котятам брызгалки. Реж: Дмитрий Высоцкий. Россия, 2015, приключения, для всей семьи</desc>
     <date>20261221</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261221081700 +0000" stop="20261221082400 +0000" channel="KidsTV.id@SD">
-    <title>м/ф Чуч-Мяуч ┊ 9 – Маруся из Зазеркалья</title>
-    <desc>Дети завидуют атмосферам в семьях друг друга, и Мяуч меняет мам местами. Ребята устраивают им соревнование, но в результате сильно переживают за своих настоящих мам. Реж: Мария Вселенская, Катерина Савчук, Александра Беспалова, Анастасия Чижикова, Галина Шахова, Анастасия Воронина, Валерия Каспирович, Полина Никифорова, Ольга Шаман, Ольга Громова, Кирилл Гарманов, Татьяна Чернилевская, Анна Лепили</desc>
+  <programme start="20261221054000 +0000" stop="20261221054500 +0000" channel="KidsTV.id@SD">
+    <title>м/ф Три кота (Морское чудище)</title>
+    <desc>Однажды котята гостили у дедушки и построили на берегу моря маяк из песка. Реж: Дмитрий Высоцкий. Россия, 2015, приключения, для всей семьи</desc>
     <date>20261221</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261221082400 +0000" stop="20261221083200 +0000" channel="KidsTV.id@SD">
-    <title>м/ф Чуч-Мяуч ┊ 26 – Мусорный воришка</title>
-    <desc>Маруся не хочет наводить порядок, и Мяуч оживляет пылесос. Но он проглатывает все старые вещи, и теперь магазинчик Эммы Карловны под угрозой!</desc>
+  <programme start="20261221054500 +0000" stop="20261221055500 +0000" channel="KidsTV.id@SD">
+    <title>м/ф Три кота (Колыбельная)</title>
+    <desc>Коржик, Карамелька и Компот любят своих родителей и придумали колыбельную, чтобы папа и мама могли быстрее заснуть! Реж: Дмитрий Высоцкий. Россия, 2015, приключения, для всей семьи</desc>
     <date>20261221</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261221083200 +0000" stop="20261221083900 +0000" channel="KidsTV.id@SD">
-    <title>м/ф Чуч-Мяуч ┊ 8 – Невидимка</title>
-    <desc>Дети завидуют атмосферам в семьях друг друга, и Мяуч меняет мам местами. Ребята устраивают им соревнование, но в результате сильно переживают за своих настоящих мам. Реж: Мария Вселенская, Катерина Савчук, Александра Беспалова, Анастасия Чижикова, Галина Шахова, Анастасия Воронина, Валерия Каспирович, Полина Никифорова, Ольга Шаман, Ольга Громова, Кирилл Гарманов, Татьяна Чернилевская, Анна Лепили</desc>
+  <programme start="20261221055500 +0000" stop="20261221060000 +0000" channel="KidsTV.id@SD">
+    <title>м/ф Развлечеба</title>
+    <desc>Учеба с интересом и с удовольствием, когда каждый школьный предмет – любимый, а каждый мини-урок превращается в веселую игру. Ученый рыжий кот Кубокот приглашает ребят в мир знаний, который уже не захочется покидать. С таким учителем и другом не соскучишься: в доступной игровой форме, легко и красочно Кубокот объясняет программу младших классов. Каждый короткий выпуск мультсериала посвящен одной т</desc>
     <date>20261221</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261221083900 +0000" stop="20261221084600 +0000" channel="KidsTV.id@SD">
-    <title>м/ф Чуч-Мяуч ┊ 21 – Ничего лишнего</title>
-    <desc>Девочка Маруся и волшебный кот Мяуч живут в городской многоэтажке, рядом с которой соседствует небольшой частный домик – магазин диковинных товаров Эммы Карловны. Маруся загадывает Мяучу желание, и у них начинаются волшебные приключения</desc>
+  <programme start="20261221060000 +0000" stop="20261221060400 +0000" channel="KidsTV.id@SD">
+    <title>м/ф Три кота ┊ 179</title>
+    <desc>История о повседневной жизни, отношениях и приключениях трех маленьких любознательных котят Коржика, Компота и Карамельки. В их большой семье жизнь никогда не стоит на месте: вместе они учатся выражать эмоции, поддерживать друг друга и находить выход из любой ситуации при помощи фантазии и родительского совета. Реж.: Дмитрий Высоцкий. Россия, 2015, приключения, детский, анимация</desc>
     <date>20261221</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261221084600 +0000" stop="20261221085300 +0000" channel="KidsTV.id@SD">
-    <title>м/ф Чуч-Мяуч ┊ 18 – Запеканка!</title>
-    <desc>Дети завидуют атмосферам в семьях друг друга, и Мяуч меняет мам местами. Ребята устраивают им соревнование, но в результате сильно переживают за своих настоящих мам. Реж: Мария Вселенская, Катерина Савчук, Александра Беспалова, Анастасия Чижикова, Галина Шахова, Анастасия Воронина, Валерия Каспирович, Полина Никифорова, Ольга Шаман, Ольга Громова, Кирилл Гарманов, Татьяна Чернилевская, Анна Лепили</desc>
+  <programme start="20261221060400 +0000" stop="20261221060800 +0000" channel="KidsTV.id@SD">
+    <title>м/ф Три кота ┊ 180</title>
+    <desc>История о повседневной жизни, отношениях и приключениях трех маленьких любознательных котят Коржика, Компота и Карамельки. В их большой семье жизнь никогда не стоит на месте: вместе они учатся выражать эмоции, поддерживать друг друга и находить выход из любой ситуации при помощи фантазии и родительского совета. Реж.: Дмитрий Высоцкий. Россия, 2015, приключения, детский, анимация</desc>
     <date>20261221</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261221085300 +0000" stop="20261221090000 +0000" channel="KidsTV.id@SD">
-    <title>м/ф Чуч-Мяуч ┊ 14 – Первое место</title>
-    <desc>Дети завидуют атмосферам в семьях друг друга, и Мяуч меняет мам местами. Ребята устраивают им соревнование, но в результате сильно переживают за своих настоящих мам. Реж: Мария Вселенская, Катерина Савчук, Александра Беспалова, Анастасия Чижикова, Галина Шахова, Анастасия Воронина, Валерия Каспирович, Полина Никифорова, Ольга Шаман, Ольга Громова, Кирилл Гарманов, Татьяна Чернилевская, Анна Лепили</desc>
+  <programme start="20261221060800 +0000" stop="20261221061200 +0000" channel="KidsTV.id@SD">
+    <title>м/ф Три кота ┊ 181</title>
+    <desc>История о повседневной жизни, отношениях и приключениях трех маленьких любознательных котят Коржика, Компота и Карамельки. В их большой семье жизнь никогда не стоит на месте: вместе они учатся выражать эмоции, поддерживать друг друга и находить выход из любой ситуации при помощи фантазии и родительского совета. Реж.: Дмитрий Высоцкий. Россия, 2015, приключения, детский, анимация</desc>
     <date>20261221</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261221090000 +0000" stop="20261221091200 +0000" channel="KidsTV.id@SD">
-    <title>м/ф Робокар Поли и его друзья 5 ┊ 15 – Чудесная мечта</title>
-    <desc>Тинтин отказывается играть в мяч, опасаясь разбить очки. Друзья из команды тяжёлой техники придумывают, как помочь ему присоединиться к игре. Реж.: Рой Вижл, Ем Джун Янг. В ролях: Марк Томпсон, Джейсон Гриффит, Ребекка Солер, Вероника Тейлор, Эйлин Стивенс, Дэйв Уиллис. Южная Корея</desc>
+  <programme start="20261221061200 +0000" stop="20261221061600 +0000" channel="KidsTV.id@SD">
+    <title>м/ф Три кота ┊ 182</title>
+    <desc>История о повседневной жизни, отношениях и приключениях трех маленьких любознательных котят Коржика, Компота и Карамельки. В их большой семье жизнь никогда не стоит на месте: вместе они учатся выражать эмоции, поддерживать друг друга и находить выход из любой ситуации при помощи фантазии и родительского совета. Реж.: Дмитрий Высоцкий. Россия, 2015, приключения, детский, анимация</desc>
     <date>20261221</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261221091200 +0000" stop="20261221092300 +0000" channel="KidsTV.id@SD">
-    <title>м/ф Робокар Поли и его друзья Гости бабули Дэйзи</title>
-    <desc>Вместе с героями мультсериала зрители попадут в удивительный город, где живут четверо друзей-спасателей, которые научат маленьких зрителей основным правилам безопасности на дорогах и в городской среде. Реж: Рой Вижл, Ем Джун Янг. В ролях: Марк Томпсон, Джейсон Гриффит, Ребекка Солер, Вероника Тейлор, Эйлин Стивенс, Дэйв Уиллис. Южная Корея</desc>
+  <programme start="20261221061600 +0000" stop="20261221062000 +0000" channel="KidsTV.id@SD">
+    <title>м/ф Три кота ┊ 183</title>
+    <desc>История о повседневной жизни, отношениях и приключениях трех маленьких любознательных котят Коржика, Компота и Карамельки. В их большой семье жизнь никогда не стоит на месте: вместе они учатся выражать эмоции, поддерживать друг друга и находить выход из любой ситуации при помощи фантазии и родительского совета. Реж.: Дмитрий Высоцкий. Россия, 2015, приключения, детский, анимация</desc>
     <date>20261221</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261221092300 +0000" stop="20261221093500 +0000" channel="KidsTV.id@SD">
-    <title>м/ф Робокар Поли и его друзья 4 ┊ 1 – Странник невезения</title>
-    <desc>Тинтин отказывается играть в мяч, опасаясь разбить очки. Друзья из команды тяжёлой техники придумывают, как помочь ему присоединиться к игре. Реж.: Рой Вижл, Ем Джун Янг. В ролях: Марк Томпсон, Джейсон Гриффит, Ребекка Солер, Вероника Тейлор, Эйлин Стивенс, Дэйв Уиллис. Южная Корея</desc>
+  <programme start="20261221062000 +0000" stop="20261221062400 +0000" channel="KidsTV.id@SD">
+    <title>м/ф Три кота ┊ 184</title>
+    <desc>История о повседневной жизни, отношениях и приключениях трех маленьких любознательных котят Коржика, Компота и Карамельки. В их большой семье жизнь никогда не стоит на месте: вместе они учатся выражать эмоции, поддерживать друг друга и находить выход из любой ситуации при помощи фантазии и родительского совета. Реж.: Дмитрий Высоцкий. Россия, 2015, приключения, детский, анимация</desc>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221062400 +0000" stop="20261221062800 +0000" channel="KidsTV.id@SD">
+    <title>м/ф Три кота ┊ 185</title>
+    <desc>История о повседневной жизни, отношениях и приключениях трех маленьких любознательных котят Коржика, Компота и Карамельки. В их большой семье жизнь никогда не стоит на месте: вместе они учатся выражать эмоции, поддерживать друг друга и находить выход из любой ситуации при помощи фантазии и родительского совета. Реж.: Дмитрий Высоцкий. Россия, 2015, приключения, детский, анимация</desc>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221062800 +0000" stop="20261221063200 +0000" channel="KidsTV.id@SD">
+    <title>м/ф Три кота ┊ 186</title>
+    <desc>История о повседневной жизни, отношениях и приключениях трех маленьких любознательных котят Коржика, Компота и Карамельки. В их большой семье жизнь никогда не стоит на месте: вместе они учатся выражать эмоции, поддерживать друг друга и находить выход из любой ситуации при помощи фантазии и родительского совета. Реж.: Дмитрий Высоцкий. Россия, 2015, приключения, детский, анимация</desc>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221063200 +0000" stop="20261221063600 +0000" channel="KidsTV.id@SD">
+    <title>м/ф Три кота ┊ 187</title>
+    <desc>История о повседневной жизни, отношениях и приключениях трех маленьких любознательных котят Коржика, Компота и Карамельки. В их большой семье жизнь никогда не стоит на месте: вместе они учатся выражать эмоции, поддерживать друг друга и находить выход из любой ситуации при помощи фантазии и родительского совета. Реж.: Дмитрий Высоцкий. Россия, 2015, приключения, детский, анимация</desc>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221063600 +0000" stop="20261221064500 +0000" channel="KidsTV.id@SD">
+    <title>м/ф Три кота ┊ 188</title>
+    <desc>История о повседневной жизни, отношениях и приключениях трех маленьких любознательных котят Коржика, Компота и Карамельки. В их большой семье жизнь никогда не стоит на месте: вместе они учатся выражать эмоции, поддерживать друг друга и находить выход из любой ситуации при помощи фантазии и родительского совета. Реж.: Дмитрий Высоцкий. Россия, 2015, приключения, детский, анимация</desc>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221064500 +0000" stop="20261221065000 +0000" channel="KidsTV.id@SD">
+    <title>м/ф Развлечеба</title>
+    <desc>Учеба с интересом и с удовольствием, когда каждый школьный предмет – любимый, а каждый мини-урок превращается в веселую игру. Ученый рыжий кот Кубокот приглашает ребят в мир знаний, который уже не захочется покидать. С таким учителем и другом не соскучишься: в доступной игровой форме, легко и красочно Кубокот объясняет программу младших классов. Каждый короткий выпуск мультсериала посвящен одной т</desc>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221065000 +0000" stop="20261221071300 +0000" channel="KidsTV.id@SD">
+    <title>м/ф В поисках легенд ┊ 13</title>
+    <desc>Когда будущее мира поставлено на кон, Лео и Братство ведут эпическую войну против Кецалькоатля и его Легионов Зла. Реж.: Алекс Гарсия Муньос. В ролях: Андрес Кутерье, София Ниньо де Ривера, Джонни Роуз, Пол Ти, Бенни Эммануэль, Алондра Хидальго, Андрио Чаварро, Пилар Урибе, Джеймс Керри, Джералд Оуэнс. Мексика, 2017, фэнтези, комедия, приключения, детектив, анимация</desc>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221071300 +0000" stop="20261221073600 +0000" channel="KidsTV.id@SD">
+    <title>м/ф В поисках легенд ┊ 1</title>
+    <desc>Дар Лео больше похож на проклятие, но когда с кем-то случается беда, он – единственный, кто может их спасти. Реж.: Алекс Гарсия Муньос. В ролях: Андрес Кутерье, София Ниньо де Ривера, Джонни Роуз, Пол Ти, Бенни Эммануэль, Алондра Хидальго, Андрио Чаварро, Пилар Урибе, Джеймс Керри, Джералд Оуэнс. Мексика, 2017, фэнтези, комедия, приключения, детектив, анимация</desc>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221073600 +0000" stop="20261221075900 +0000" channel="KidsTV.id@SD">
+    <title>м/ф В поисках легенд ┊ 2</title>
+    <desc>Когда пушка подстреливает летающий корабль героев, они вынуждены помочь американскому изобретателю бороться с огнедышащим монстром, атакующим его город. Реж.: Алекс Гарсия Муньос. В ролях: Андрес Кутерье, София Ниньо де Ривера, Джонни Роуз, Пол Ти, Бенни Эммануэль, Алондра Хидальго, Андрио Чаварро, Пилар Урибе, Джеймс Керри, Джералд Оуэнс. Мексика, 2017, фэнтези, комедия, приключения, детектив, ан</desc>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221075900 +0000" stop="20261221082200 +0000" channel="KidsTV.id@SD">
+    <title>м/ф В поисках легенд ┊ 3</title>
+    <desc>Легендарная команда отправляется в Германию, в поисках Братства, но вместо этого находят чудовище, способное управлять чужими снами. Реж: Алекс Гарсия Муньос. В ролях: Андрес Кутерье, София Ниньо де Ривера, Джонни Роуз, Пол Ти, Бенни Эммануэль, Алондра Хидальго, Андрио Чаварро, Пилар Урибе, Джеймс Керри, Джералд Оуэнс. Мексика, 2017, фэнтези, комедия, приключения, детектив, анимация</desc>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221082200 +0000" stop="20261221084500 +0000" channel="KidsTV.id@SD">
+    <title>м/ф В поисках легенд ┊ 4</title>
+    <desc>Компас Лео направляет дирижабль в пустынный итальянский городок, где местные жители могут видеть духов. Реж: Алекс Гарсия Муньос. В ролях: Андрес Кутерье, София Ниньо де Ривера, Джонни Роуз, Пол Ти, Бенни Эммануэль, Алондра Хидальго, Андрио Чаварро, Пилар Урибе, Джеймс Керри, Джералд Оуэнс. Мексика, 2017, фэнтези, комедия, приключения, детектив, анимация</desc>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221084500 +0000" stop="20261221085000 +0000" channel="KidsTV.id@SD">
+    <title>м/ф Развлечеба</title>
+    <desc>Учеба с интересом и с удовольствием, когда каждый школьный предмет – любимый, а каждый мини-урок превращается в веселую игру. Ученый рыжий кот Кубокот приглашает ребят в мир знаний, который уже не захочется покидать. С таким учителем и другом не соскучишься: в доступной игровой форме, легко и красочно Кубокот объясняет программу младших классов. Каждый короткий выпуск мультсериала посвящен одной т</desc>
+    <date>20261221</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261221085000 +0000" stop="20261221093500 +0000" channel="KidsTV.id@SD">
+    <title>м/ф Простоквашино (Сборник 103)</title>
+    <desc>Возвращение в Простоквашино. Часть 1 – Возвращение в Простоквашино. Часть 2 – Сезон дождей – Диета Матроскина – Шарик хочет телефон – Чудовище из Простоквашино – Ген героя – НЕнастоящий детектив – Мотопочтальон – Древесный мститель – Экология – Сыр – Хейтер – Перепись населения – Папа, не горюй! – Бобровый мех – Блинный день – Недолетные птицы – Как вырастить гения – Рыбалка – Экспедиция. Реж.: Ми</desc>
     <date>20261221</date>
     <audio>
       <stereo>stereo</stereo>
@@ -10360,6 +10572,27 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
+  <programme start="20261223063000 +0000" stop="20261223070000 +0000" channel="KidsTV.id@SD">
+    <title>The Sharksons</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223070000 +0000" stop="20261223071500 +0000" channel="KidsTV.id@SD">
+    <title>Enchantimals</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223071500 +0000" stop="20261223073000 +0000" channel="KidsTV.id@SD">
+    <title>Dunia Laluna Spc. Natal</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
   <programme start="20261221010300 +0000" stop="20261221020300 +0000" channel="TheIndonesiaChannel.id@SD">
     <title>Replay of “Drive Time</title>
     <desc>a camera placed on a motorcycle taxi delivers a live-streamed look at traffic, people and weather conditions during citys rush hour with real-time interactive comments. Delivered via TIC and social media platforms.</desc>
@@ -10787,6 +11020,22 @@
   <programme start="20261223060300 +0000" stop="20261223070000 +0000" channel="TheIndonesiaChannel.id@SD">
     <title>Replay of “I-Pop Playlist</title>
     <desc>an MTV-style video rundown of the countrys hottest music and artists, along with special concert and club performances hosted by VJ Ardina Glenda. (Original)</desc>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223070000 +0000" stop="20261223070300 +0000" channel="TheIndonesiaChannel.id@SD">
+    <title>Indonesia NewsBreak (Once every hour)</title>
+    <desc>A quick news summary of the top news stories, business/market report and weather, updated throughout the day as needed. Presented by TIC news anchors and posted on all digital platforms. (Original)</desc>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223070300 +0000" stop="20261223073000 +0000" channel="TheIndonesiaChannel.id@SD">
+    <title>ASEAN Today</title>
+    <desc>A topical look at the people stories of the dynamic Southeast Asia region hosted by Raissa Chentami (Original)</desc>
     <date>20261223</date>
     <audio>
       <stereo>stereo</stereo>
