@@ -1,12 +1,12 @@
 # Playlist and guide verification
 
-- **Generated:** 2026-12-21T15:15:30+00:00 UTC
-- **Playlists checked:** 184 (43686 entries)
-- **Playlists with problems:** 73
+- **Generated:** 2026-12-21T19:59:46+00:00 UTC
+- **Playlists checked:** 184 (43688 entries)
+- **Playlists with problems:** 74
 - **Playlists with guide-coverage notes:** 79
-- **Links published that the deep check called dead:** 0
+- **Links published that the deep check called dead:** 1
 - **Category shelf files:** 204 (0 problem(s))
-- **Curated categories (in the published order):** Sports, Sports Backups, Lifestyle, Lifestyle Backups, Fox Channels, CBS, NBC, NBC Sports Channels, Cartoons, Cartoons Backups, PBS, PBS Backups, Game Shows, Game Shows Backups, International, International Backups, News, News Backups, Music, Music Backups, Religious, Religious Backups, Entertainment, Entertainment Backups, Movies, Movies Backups, Kids, Kids Backups, Culture, Culture Backups, Documentary, Documentary Backups, Europe, Europe Backups, Asia, Education, Education Backups, Business, Business Backups, Africa, Legislative, Legislative Backups, North America, North America Backups, Series, Series Backups, South America, South America Backups, A&E Networks, A&E Networks Backups, Classic TV, Family, Canada, Canada Backups, Comedy, Comedy Backups, United States, United States Backups, Weather, Backup, Backup Backups, Andalucía, Australia, Australia Backups, Beachcam, Bonaire, C. Valenciana, Cataluña, DLTV, India, India Backups, Indian Bangla, Int. América, LᴏᴄᴀʟNᴏᴡ: More Cities, NZ, Online TV, Pakistani, Pakistani Backups, Reality, Reality Backups, Romance, UK, United Kingdom, United Kingdom Backups, Other, Other Backups
+- **Curated categories (in the published order):** Sports, Sports Backups, Lifestyle, Lifestyle Backups, Fox Channels, CBS, NBC, NBC Sports Channels, Cartoons, Cartoons Backups, PBS, PBS Backups, Game Shows, Game Shows Backups, International, International Backups, News, News Backups, Music, Music Backups, Religious, Religious Backups, Entertainment, Entertainment Backups, Movies, Movies Backups, Kids, Kids Backups, Culture, Culture Backups, Documentary, Documentary Backups, Europe, Europe Backups, Asia, Education, Education Backups, Business, Business Backups, Africa, Legislative, Legislative Backups, North America, North America Backups, Series, Series Backups, South America, South America Backups, A&E Networks, A&E Networks Backups, Classic TV, Family, Canada, Canada Backups, Comedy, Comedy Backups, United States, United States Backups, Backup, Backup Backups, Weather, Andalucía, Australia, Australia Backups, Beachcam, Bonaire, C. Valenciana, Cataluña, DLTV, India, India Backups, Indian Bangla, Int. América, LᴏᴄᴀʟNᴏᴡ: More Cities, NZ, Online TV, Pakistani, Pakistani Backups, Reality, Reality Backups, Romance, UK, United Kingdom, United Kingdom Backups, Other, Other Backups
 - **Maximum guides a header may advertise:** 2
 
 ## Playlists
@@ -15,7 +15,7 @@
 |---|---:|---|---:|---:|---:|---:|---:|---:|
 | `playlists/PremiumTV.m3u` | 19550 | Sports, Lifestyle, Fox Channels, CBS, NBC, NBC Sports Channels, Cartoons, PBS, Game Shows, International, News, Music, Movies, Entertainment, Religious, United States, Documentary, Europe, Kids, Asia, South America, United Kingdom, Series, Canada, North America, Australia, Beachcam, India, LᴏᴄᴀʟNᴏᴡ: More Cities, A&E Networks, Education, Culture, Legislative, Comedy, Business, NZ, Classic TV, Backup, Andalucía, En Español, Local TV, Family, Africa, Au, Reality, Cataluña, CREATORS, Crime, C. Valenciana, Musicales, Indian Bangla, Int. América, UK, Aria Web Channels, Drama, Weather, Nz, Online TV, Sci-Fi, DLTV, Pakistani, Canarias, Galicia, Int. Europa, Religiosos, C. de Madrid, Infantiles, Int. Otros, País Vasco, True Crime, Cantabria, Season's Greetings, Westerns, 100 ou Mais, Castilla-La Mancha, Extremadura, Generalistas, Global TV, Int. Asia, New Channels, R. de Murcia, Relax, Romance, Rádios, Sydney, Animals & Nature, Bonaire, C. Foral de Navarra, Crime Drama, Educational, FEATURED, HISTORY + DOCS, Int. África, LᴏᴄᴀʟNᴏᴡ: Action, LᴏᴄᴀʟNᴏᴡ: Crime & Drama, LᴏᴄᴀʟNᴏᴡ: True Crime, Spanish Language, Other | 0 | 0 | 3 | 0 | 14970/14970 (100.0%) | 3323 (22.2%) |
 | `playlists/AE_Channels.m3u` | 247 | Lifestyle, Game Shows, A&E Networks, Reality, Documentary | 0 | 0 | 3 | 0 | 134/134 (100.0%) | 56 (41.8%) |
-| `playlists/Priority_Channels.m3u` | 14 | Sports, Cartoons, Kids | 0 | 0 | 3 | 0 | 11/11 (100.0%) | 4 (36.4%) |
+| `playlists/Priority_Channels.m3u` | 16 | Sports, Cartoons, Kids, United States, Backup, International | 0 | 0 | 3 | 1 | 15/15 (100.0%) | 7 (46.7%) |
 | `playlists/countries/Afghanistan.m3u` | 9 | International, Education, Movies, Music, Religious | 0 | 0 | 1 | 0 | 9/9 (100.0%) | 0 (0.0%) |
 | `playlists/countries/Albania.m3u` | 26 | International, News, Movies, Music | 0 | 0 | 1 | 0 | 24/24 (100.0%) | 4 (16.7%) |
 | `playlists/countries/Algeria.m3u` | 14 | International, News, Africa, Kids, Entertainment | 0 | 0 | 1 | 0 | 13/13 (100.0%) | 4 (30.8%) |
@@ -203,6 +203,12 @@
 ### `playlists/AE_Channels.m3u`
 
 - header says 249 channels, but playlists/AE_Channels.m3u holds 247 channels
+
+### `playlists/Priority_Channels.m3u`
+
+- header has no channel count; 16 channels parsed
+- 1 published link(s) confirmed dead by the last deep check
+  - dead: MeTV — quarantined: dash manifest has no representations
 
 ### `playlists/countries/Argentina.m3u`
 
