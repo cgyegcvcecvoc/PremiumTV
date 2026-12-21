@@ -13,9 +13,10 @@
     <icon src="https://www.image2url.com/r2/default/images/1795924796022-1a18d099-da37-471c-b2ab-0f6da5e1a222.png" />
   </channel>
   <channel id="Canal10.sv@SD">
-    <display-name>Canal 10 (El Salvador) (1080p)</display-name>
+    <display-name>Canal 10</display-name>
     <display-name>SV - Canal 10</display-name>
     <display-name>Canal10.sv</display-name>
+    <display-name>Canal 10 (El Salvador) (1080p)</display-name>
     <icon src="https://iptv-epg.org/images/_t6uZ67GDBFuP5kHMb1hqyFzRkO1rDJ119g7rxzQF6mf_pRgsXBCWd84KSacDX28A1wjDL7x3dzESgXoTet-Uc15b5Eak8dL8ahv8eDLytquRd01sw" />
   </channel>
   <channel id="Canal2.sv@SD">
@@ -38,6 +39,10 @@
     <display-name>SV - Canal 6</display-name>
     <display-name>Canal6.sv</display-name>
     <icon src="https://iptv-epg.org/images/YkaD0MAcnyh162WGYuXmi78ibhGEXCsQDr72ghu97xNGMwQ-m7FGaclgp8JSF2dhdGUacQfwNlL0AP42DOSdnqchygGwFxCXujQZyGX5NDpkssav" />
+  </channel>
+  <channel id="CanalTRV.sv@SD">
+    <display-name>Canal TRV (576p)</display-name>
+    <icon src="https://i.imgur.com/g5QKQ2E.png" />
   </channel>
   <channel id="MegavisionCanal19.sv@SD">
     <display-name>Megavision Canal 19 (720p)</display-name>
@@ -367,36 +372,31 @@
   <programme start="20261222224000 +0000" stop="20261222225000 +0000" channel="Canal10.sv@SD">
     <title>Lolalá vamos a cantar</title>
   </programme>
-  <programme start="20261220153000 +0000" stop="20261220170000 +0000" channel="Canal2.sv@SD">
-    <title>L'invité de la semaine</title>
+  <programme start="20261222225000 +0000" stop="20261222230000 +0000" channel="Canal10.sv@SD">
+    <title>La casa de Lula</title>
+  </programme>
+  <programme start="20261222230000 +0000" stop="20261223000000 +0000" channel="Canal10.sv@SD">
+    <title>Documental</title>
+  </programme>
+  <programme start="20261223000000 +0000" stop="20261223010000 +0000" channel="Canal10.sv@SD">
+    <title>+ Deportes</title>
+  </programme>
+  <programme start="20261220160000 +0000" stop="20261220190000 +0000" channel="Canal2.sv@SD">
+    <title>Vivez en direct les évènements de CANAL+</title>
     <date>20261220</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261220170000 +0000" stop="20261220173000 +0000" channel="Canal2.sv@SD">
-    <title>Hey Gospel</title>
+  <programme start="20261220190000 +0000" stop="20261220205500 +0000" channel="Canal2.sv@SD">
+    <title>Vivez en direct les évènements de CANAL+</title>
     <date>20261220</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261220173000 +0000" stop="20261220180000 +0000" channel="Canal2.sv@SD">
-    <title>Africones</title>
-    <date>20261220</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261220180000 +0000" stop="20261220183000 +0000" channel="Canal2.sv@SD">
-    <title>Doc</title>
-    <date>20261220</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261220183000 +0000" stop="20261220210000 +0000" channel="Canal2.sv@SD">
-    <title>Canal presse</title>
+  <programme start="20261220205500 +0000" stop="20261220215500 +0000" channel="Canal2.sv@SD">
+    <title>A venir : Sunderland / Crystal Palace</title>
     <date>20261220</date>
     <audio>
       <stereo>stereo</stereo>
@@ -585,6 +585,15 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
+  <programme start="20261223000000 +0000" stop="20261223000200 +0000" channel="Canal2.sv@SD">
+    <title>Sorteo de Loto</title>
+  </programme>
+  <programme start="20261223000200 +0000" stop="20261223003000 +0000" channel="Canal2.sv@SD">
+    <title>Llevátelo+</title>
+  </programme>
+  <programme start="20261223003000 +0000" stop="20261223010000 +0000" channel="Canal2.sv@SD">
+    <title>Conexión digital</title>
+  </programme>
   <programme start="20261220130000 +0000" stop="20261220190000 +0000" channel="Canal6.sv@SD">
     <title>Vivez en direct les évènements de CANAL+</title>
     <date>20261220</date>
@@ -634,11 +643,8 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261220160000 +0000" stop="20261220170000 +0000" channel="Canal.Univisión.(Latinoamérica).sv">
-    <title>Esta semana</title>
-  </programme>
-  <programme start="20261220170000 +0000" stop="20261220171000 +0000" channel="Canal.Univisión.(Latinoamérica).sv">
-    <title>Más moda, menos filtro</title>
+  <programme start="20261223000000 +0000" stop="20261223010000 +0000" channel="Canal6.sv@SD">
+    <title>Guardián de mi vida</title>
   </programme>
   <programme start="20261220171000 +0000" stop="20261220190000 +0000" channel="Canal.Univisión.(Latinoamérica).sv">
     <title>Veredicto Final</title>
@@ -774,5 +780,14 @@
   </programme>
   <programme start="20261222220000 +0000" stop="20261222230000 +0000" channel="Canal.Univisión.(Latinoamérica).sv">
     <title>Primer Impacto</title>
+  </programme>
+  <programme start="20261222230000 +0000" stop="20261222233000 +0000" channel="Canal.Univisión.(Latinoamérica).sv">
+    <title>Noticiero N+ Univision: Edición digital</title>
+  </programme>
+  <programme start="20261222233000 +0000" stop="20261223000000 +0000" channel="Canal.Univisión.(Latinoamérica).sv">
+    <title>Noticiero N+ Univisión</title>
+  </programme>
+  <programme start="20261223000000 +0000" stop="20261223014500 +0000" channel="Canal.Univisión.(Latinoamérica).sv">
+    <title>La desalmada</title>
   </programme>
 </tv>

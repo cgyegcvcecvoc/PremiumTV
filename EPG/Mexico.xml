@@ -370,10 +370,6 @@
     <display-name>Éxitos del Momento</display-name>
     <icon src="https://provider-static.plex.tv/epg/cms/production/db81c10a-93cb-4966-ae48-5e3f0f741110/Exitos_Del_momento.png" />
   </channel>
-  <channel id="ExpresaTV.mx@SD">
-    <display-name>Expresa TV (720p)</display-name>
-    <icon src="https://i.imgur.com/kFVVGrg.png" />
-  </channel>
   <channel id="608049aefa2b8ae93c2c3a63-635195e9ccee3e1547a8831a">
     <display-name>Farscape</display-name>
     <icon src="https://provider-static.plex.tv/epg/cms/production/77115f01-d00a-4ef0-bb00-dcb3896e1c09/f5c7ee72e5a980b3ac2a31fd94e112e8.png" />
@@ -933,6 +929,10 @@
     <display-name>Canal 5 TV Cozumel (1080p)</display-name>
     <icon src="https://i.imgur.com/0nzNMuP.jpeg" />
   </channel>
+  <channel id="ExpresaTV.mx@SD">
+    <display-name>Expresa TV (720p)</display-name>
+    <icon src="https://i.imgur.com/kFVVGrg.png" />
+  </channel>
   <channel id="MC.mx@SD">
     <display-name>MC (1080p)</display-name>
     <icon src="https://i.imgur.com/TAjbaml.png" />
@@ -1285,9 +1285,6 @@
     <display-name>WeatherSpy (Mexico) (720p)</display-name>
     <icon src="https://i.imgur.com/KIEKOt1.png" />
   </channel>
-  <programme start="20261220164500 +0000" stop="20261220184500 +0000" channel="Azteca7.mx@SD">
-    <title>Después de la Tierra</title>
-  </programme>
   <programme start="20261220184500 +0000" stop="20261220211500 +0000" channel="Azteca7.mx@SD">
     <title>Linterna Verde</title>
   </programme>
@@ -1456,6 +1453,9 @@
   <programme start="20261222223000 +0000" stop="20261223003000 +0000" channel="Azteca7.mx@SD">
     <title>Angry Birds 2: La película</title>
   </programme>
+  <programme start="20261223003000 +0000" stop="20261223024500 +0000" channel="Azteca7.mx@SD">
+    <title>Olé, el viaje de Ferdinand</title>
+  </programme>
   <programme start="20261220130000 +0000" stop="20261220190000 +0000" channel="premiumtv.mexico.canal_5">
     <title>Vivez en direct les évènements de CANAL+</title>
     <date>20261220</date>
@@ -1504,9 +1504,6 @@
     <audio>
       <stereo>stereo</stereo>
     </audio>
-  </programme>
-  <programme start="20261220153000 +0000" stop="20261220170000 +0000" channel="CanalOnce.mx@HD">
-    <title>80 millones</title>
   </programme>
   <programme start="20261220170000 +0000" stop="20261220200000 +0000" channel="CanalOnce.mx@HD">
     <title>Aprender a envejecer</title>
@@ -1700,8 +1697,23 @@
   <programme start="20261222223000 +0000" stop="20261222230000 +0000" channel="CanalOnce.mx@HD">
     <title>Fútbol callejero</title>
   </programme>
-  <programme start="20261220153500 +0000" stop="20261220183000 +0000" channel="DistritoComedia.mx@SD">
-    <title>Vecinos</title>
+  <programme start="20261222230000 +0000" stop="20261222230300 +0000" channel="CanalOnce.mx@HD">
+    <title>Once noticias al minuto</title>
+  </programme>
+  <programme start="20261222230300 +0000" stop="20261222233000 +0000" channel="CanalOnce.mx@HD">
+    <title>Islas de México</title>
+  </programme>
+  <programme start="20261222233000 +0000" stop="20261223000000 +0000" channel="CanalOnce.mx@HD">
+    <title>31 minutos</title>
+  </programme>
+  <programme start="20261223000000 +0000" stop="20261223000300 +0000" channel="CanalOnce.mx@HD">
+    <title>Once noticias al minuto</title>
+  </programme>
+  <programme start="20261223000300 +0000" stop="20261223003000 +0000" channel="CanalOnce.mx@HD">
+    <title>Carrera panamericana</title>
+  </programme>
+  <programme start="20261223003000 +0000" stop="20261223010000 +0000" channel="CanalOnce.mx@HD">
+    <title>Crónicas de barrio</title>
   </programme>
   <programme start="20261220183000 +0000" stop="20261220201500 +0000" channel="DistritoComedia.mx@SD">
     <title>Esta Libre</title>
@@ -1808,8 +1820,8 @@
   <programme start="20261222221500 +0000" stop="20261223004500 +0000" channel="DistritoComedia.mx@SD">
     <title>Vecinos</title>
   </programme>
-  <programme start="20261220153200 +0000" stop="20261220171400 +0000" channel="Golden.mx@Panregional">
-    <title>Turbo</title>
+  <programme start="20261223004500 +0000" stop="20261223020000 +0000" channel="DistritoComedia.mx@SD">
+    <title>Nosotros los guapos</title>
   </programme>
   <programme start="20261220171400 +0000" stop="20261220191800 +0000" channel="Golden.mx@Panregional">
     <title>Sing 2</title>
@@ -1895,8 +1907,11 @@
   <programme start="20261222202400 +0000" stop="20261222230000 +0000" channel="Golden.mx@Panregional">
     <title>Mundo Jurásico: Dominio</title>
   </programme>
-  <programme start="20261220152200 +0000" stop="20261220170000 +0000" channel="GoldenPlus.mx@SD">
-    <title>Veinteañera, divorciada y fantástica</title>
+  <programme start="20261222230000 +0000" stop="20261223003700 +0000" channel="Golden.mx@Panregional">
+    <title>Los Picapiedra</title>
+  </programme>
+  <programme start="20261223003700 +0000" stop="20261223023000 +0000" channel="Golden.mx@Panregional">
+    <title>Jumanji</title>
   </programme>
   <programme start="20261220170000 +0000" stop="20261220192500 +0000" channel="GoldenPlus.mx@SD">
     <title>Divergente</title>
@@ -1994,36 +2009,8 @@
   <programme start="20261222223400 +0000" stop="20261223003000 +0000" channel="GoldenPlus.mx@SD">
     <title>Señora influencer</title>
   </programme>
-  <programme start="20261220163000 +0000" stop="20261220170000 +0000" channel="premiumtv.mexico.hola_tv">
-    <title>Tendencias SXXI</title>
-    <desc>La creatividad francesa siempre ha sido fértil en los terrenos de la moda, la artesanía, el diseño, la belleza y la gastronomía.</desc>
-    <date>20261220</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261220170000 +0000" stop="20261220173000 +0000" channel="premiumtv.mexico.hola_tv">
-    <title>Hashtag ¡Hola! TV</title>
-    <date>20261220</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261220173000 +0000" stop="20261220180000 +0000" channel="premiumtv.mexico.hola_tv">
-    <title>Coronas y palacios</title>
-    <desc>Un recorrido por el mundo de la realeza. Una mirada a la vida de los representantes más importantes de las monarquías.</desc>
-    <date>20261220</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261220180000 +0000" stop="20261220183000 +0000" channel="premiumtv.mexico.hola_tv">
-    <title>La lista VIP</title>
-    <desc>Una mirada íntima a los hobbies, rutinas de belleza, vacaciones y todo lo que los ricos y famosos disfrutan en su vida cotidiana.</desc>
-    <date>20261220</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261223003000 +0000" stop="20261223020000 +0000" channel="GoldenPlus.mx@SD">
+    <title>Heroico</title>
   </programme>
   <programme start="20261220183000 +0000" stop="20261220190000 +0000" channel="premiumtv.mexico.hola_tv">
     <title>Tendencias SXXI</title>
@@ -2720,12 +2707,6 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261220160000 +0000" stop="20261220170000 +0000" channel="TeleFormula.mx@SD">
-    <title>La Mujer Actual</title>
-  </programme>
-  <programme start="20261220170000 +0000" stop="20261220180000 +0000" channel="TeleFormula.mx@SD">
-    <title>Autocosmos</title>
-  </programme>
   <programme start="20261220180000 +0000" stop="20261220190000 +0000" channel="TeleFormula.mx@SD">
     <title>Formula Autotrend</title>
   </programme>
@@ -2870,37 +2851,11 @@
   <programme start="20261222220000 +0000" stop="20261222230000 +0000" channel="TeleFormula.mx@SD">
     <title>Eduardo Ruiz Healy</title>
   </programme>
-  <programme start="20261220163000 +0000" stop="20261220170000 +0000" channel="premiumtv.mexico.video_rola">
-    <title>Música para tus ojos</title>
-    <desc>Un programa que muestra los videos musicales de los artistas favoritos del momento.</desc>
-    <date>20261220</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261222230000 +0000" stop="20261223000000 +0000" channel="TeleFormula.mx@SD">
+    <title>La Fórmula es</title>
   </programme>
-  <programme start="20261220170000 +0000" stop="20261220173000 +0000" channel="premiumtv.mexico.video_rola">
-    <title>La regadera</title>
-    <desc>Un concepto creado para divertirse y reírse de la vida.</desc>
-    <date>20261220</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261220173000 +0000" stop="20261220180000 +0000" channel="premiumtv.mexico.video_rola">
-    <title>Música para tus ojos</title>
-    <desc>Un programa que muestra los videos musicales de los artistas favoritos del momento.</desc>
-    <date>20261220</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261220180000 +0000" stop="20261220183000 +0000" channel="premiumtv.mexico.video_rola">
-    <title>Música para tus ojos</title>
-    <desc>Un programa que muestra los videos musicales de los artistas favoritos del momento.</desc>
-    <date>20261220</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261223000000 +0000" stop="20261223010000 +0000" channel="TeleFormula.mx@SD">
+    <title>José Cárdenas informa</title>
   </programme>
   <programme start="20261220183000 +0000" stop="20261220190000 +0000" channel="premiumtv.mexico.video_rola">
     <title>Videografía</title>
@@ -3454,14 +3409,6 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261220160000 +0000" stop="20261220180000 +0000" channel="XHIJTDT.mx@SD">
-    <title>Contacto en movimiento</title>
-    <desc>Se aborda el acontecer diario de Ciudad Juárez, incluyendo reportes del clima, seguridad y política local.</desc>
-    <date>20261220</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
   <programme start="20261220180000 +0000" stop="20261220210000 +0000" channel="XHIJTDT.mx@SD">
     <title>Lo Mejor del Cafecito</title>
     <date>20261220</date>
@@ -3791,12 +3738,6 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261220151500 +0000" stop="20261220171000 +0000" channel="CineLatino.mx@SD">
-    <title>La Diosa del Mar</title>
-  </programme>
-  <programme start="20261220171000 +0000" stop="20261220184000 +0000" channel="CineLatino.mx@SD">
-    <title>Quinto piso</title>
-  </programme>
   <programme start="20261220184000 +0000" stop="20261220201500 +0000" channel="CineLatino.mx@SD">
     <title>La última gira</title>
   </programme>
@@ -3853,30 +3794,6 @@
   </programme>
   <programme start="20261221235000 +0000" stop="20261222012500 +0000" channel="CineLatino.mx@SD">
     <title>U.S. citizen de corazón</title>
-  </programme>
-  <programme start="20261220150000 +0000" stop="20261220170000 +0000" channel="Bandamax.mx@SD">
-    <title>Programa pagado</title>
-    <desc>Programa que muestra diversos productos para la venta.</desc>
-    <date>20261220</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261220170000 +0000" stop="20261220180000 +0000" channel="Bandamax.mx@SD">
-    <title>Bandamáximo dolor</title>
-    <desc>Una selección de videos para ayudar a quitar el mal de amores.</desc>
-    <date>20261220</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261220180000 +0000" stop="20261220183000 +0000" channel="Bandamax.mx@SD">
-    <title>Viejitas pero sabrosas</title>
-    <desc>Videos que a pesar del tiempo aún se recuerdan.</desc>
-    <date>20261220</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
   </programme>
   <programme start="20261220183000 +0000" stop="20261220190000 +0000" channel="Bandamax.mx@SD">
     <title>Viejitas pero sabrosas</title>
@@ -4245,12 +4162,6 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261220163500 +0000" stop="20261220173000 +0000" channel="TeleHit.mx@SD">
-    <title>Rainbowlist</title>
-  </programme>
-  <programme start="20261220173000 +0000" stop="20261220182500 +0000" channel="TeleHit.mx@SD">
-    <title>Time to Music</title>
-  </programme>
   <programme start="20261220182500 +0000" stop="20261220190000 +0000" channel="TeleHit.mx@SD">
     <title>PlayHit</title>
   </programme>
@@ -4461,8 +4372,14 @@
   <programme start="20261222223500 +0000" stop="20261222233000 +0000" channel="TeleHit.mx@SD">
     <title>Dale Play</title>
   </programme>
-  <programme start="20261220160000 +0000" stop="20261220180000 +0000" channel="ADN40.mx@SD">
-    <title>Esta mañana contigo con Brenda Peña</title>
+  <programme start="20261222233000 +0000" stop="20261223000000 +0000" channel="TeleHit.mx@SD">
+    <title>PlayHit</title>
+  </programme>
+  <programme start="20261223000000 +0000" stop="20261223003000 +0000" channel="TeleHit.mx@SD">
+    <title>Qué News Telehit</title>
+  </programme>
+  <programme start="20261223003000 +0000" stop="20261223005500 +0000" channel="TeleHit.mx@SD">
+    <title>Mood: Perreo</title>
   </programme>
   <programme start="20261220180000 +0000" stop="20261220190000 +0000" channel="ADN40.mx@SD">
     <title>ADN Noticias con Max Espejel</title>
@@ -4683,11 +4600,11 @@
   <programme start="20261222220000 +0000" stop="20261222230000 +0000" channel="ADN40.mx@SD">
     <title>ADN Noticias con Alejandro Brofft y Claudia Echeverry</title>
   </programme>
-  <programme start="20261220130000 +0000" stop="20261220170000 +0000" channel="JusticiaTV.mx@SD">
-    <title>Barra infantil</title>
+  <programme start="20261222230000 +0000" stop="20261223000000 +0000" channel="ADN40.mx@SD">
+    <title>ADN noticias con Otoniel Martínez</title>
   </programme>
-  <programme start="20261220170000 +0000" stop="20261220183000 +0000" channel="JusticiaTV.mx@SD">
-    <title>OSX</title>
+  <programme start="20261223000000 +0000" stop="20261223010000 +0000" channel="ADN40.mx@SD">
+    <title>ADN Noticias con Brenda Peña</title>
   </programme>
   <programme start="20261220183000 +0000" stop="20261220190000 +0000" channel="JusticiaTV.mx@SD">
     <title>México bajo reserva</title>
@@ -4808,12 +4725,6 @@
   </programme>
   <programme start="20261222133000 +0000" stop="20261222140000 +0000" channel="JusticiaTV.mx@SD">
     <title>En forma</title>
-  </programme>
-  <programme start="20261220164400 +0000" stop="20261220174400 +0000" channel="NationalGeographic.mx@SD">
-    <title>Alerta aeropuerto</title>
-  </programme>
-  <programme start="20261220174400 +0000" stop="20261220184500 +0000" channel="NationalGeographic.mx@SD">
-    <title>Gordon Ramsay: sabores extremos</title>
   </programme>
   <programme start="20261220184500 +0000" stop="20261220194400 +0000" channel="NationalGeographic.mx@SD">
     <title>Los mejores trenes de la historia</title>
@@ -4968,14 +4879,11 @@
   <programme start="20261222215900 +0000" stop="20261222225800 +0000" channel="NationalGeographic.mx@SD">
     <title>Mayday: catástrofes aéreas</title>
   </programme>
-  <programme start="20261220161000 +0000" stop="20261220165700 +0000" channel="History.mx@SD">
-    <title>Lo mejor de El precio de la historia</title>
+  <programme start="20261222225800 +0000" stop="20261222235900 +0000" channel="NationalGeographic.mx@SD">
+    <title>Secreto en los océanos</title>
   </programme>
-  <programme start="20261220165700 +0000" stop="20261220174400 +0000" channel="History.mx@SD">
-    <title>Lo mejor de El precio de la historia</title>
-  </programme>
-  <programme start="20261220174400 +0000" stop="20261220183100 +0000" channel="History.mx@SD">
-    <title>El precio de la historia</title>
+  <programme start="20261222235900 +0000" stop="20261223005800 +0000" channel="NationalGeographic.mx@SD">
+    <title>Ciudades encontradas con Albert Lin</title>
   </programme>
   <programme start="20261220183100 +0000" stop="20261220191800 +0000" channel="History.mx@SD">
     <title>El precio de la historia</title>
@@ -5180,5 +5088,14 @@
   </programme>
   <programme start="20261222221900 +0000" stop="20261222230600 +0000" channel="History.mx@SD">
     <title>No identificado</title>
+  </programme>
+  <programme start="20261222230600 +0000" stop="20261222235300 +0000" channel="History.mx@SD">
+    <title>Inexplicable</title>
+  </programme>
+  <programme start="20261222235300 +0000" stop="20261223004000 +0000" channel="History.mx@SD">
+    <title>Inexplicable</title>
+  </programme>
+  <programme start="20261223004000 +0000" stop="20261223012700 +0000" channel="History.mx@SD">
+    <title>Increíble con Dan Aykroyd</title>
   </programme>
 </tv>
