@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Portugal.xml"
-# Portugal working channels (60) - updated 2026-12-21 07:18 UTC (2026-12-21 02:18 AM EST) - 8:17 PM recheck
+# Portugal working channels (63) - updated 2026-12-21 11:33 UTC (2026-12-21 06:33 AM EST) - 6:23 AM recheck (catch-up +9m)
 #EXTINF:-1 tvg-id="FUELTV.pt@EMEA" tvg-logo="https://i.imgur.com/I8mviBy.png" group-title="Sports" x-top-first="1" tvg-name="ספורט אקסטרים (FUEL TV)" tvg-chno="572" tvg-country="PT",FUEL TV (1080p)
 https://amg01074-fueltv-fueltvemeaen-rakuten-b6j62.amagi.tv/hls/amagi_hls_data_rakutenAA-fueltvemeaen/CDN/master.m3u8
 #EXTINF:-1 tvg-id="FUELTV.pt@AU" tvg-logo="https://i.imgur.com/I8mviBy.png" group-title="Sports" tvg-name="Fuel TV" tvg-chno="497" channel-id="custom.fueltv" tvg-country="PT" tvg-language="eng",FUEL TV AU (1080p)
@@ -10,6 +10,8 @@ https://amg01074-fueltv-amg01074c1-firetv-us-3150.playouts.now.amagi.tv/playlist
 https://amg01074-fueltv-fueltvnz-samsungnz-i8ani.amagi.tv/playlist/amg01074-fueltv-fueltvnz-samsungnz/playlist.m3u8
 #EXTINF:-1 tvg-id="FUELTV.pt@EMEA" tvg-name="Fuel TV" tvg-logo="https://i.imgur.com/I8mviBy.png" channel-id="custom.fueltv" tvg-country="PT" tvg-language="eng" group-title="Sports Backups",FUEL TV (Backup 1)
 https://amg01074-fueltv-fueltvemeaen-sportstribal-n7krp.amagi.tv/ts-eu-w1-n2/playlist/amg01074-fueltv-fueltvemeaen-sportstribal/playlist.m3u8
+#EXTINF:-1 channel-id="10b859e5e8a1e710680c11dfdfb85c11" tvg-id="FUELTV.pt@EMEA" tvg-chno="1207" tvg-name="FUEL TV" tvg-logo="https://i.imgur.com/I8mviBy.png" group-title="Sports Backups",FUEL TV (Backup 2)
+https://jmp2.uk/rok-10b859e5e8a1e710680c11dfdfb85c11.m3u8
 #EXTINF:-1 tvg-id="ADBTV.pt@SD" tvg-logo="https://i.ibb.co/HGfTJwt/ADBTV.jpg" group-title="Religious" tvg-name="ADB TV" tvg-country="PT" tvg-language="Portuguese" x-tier="community" x-status="verified" x-quality="1080p",ADB TV (1080p)
 https://live-tv.waytv.pt/adbtv/adbtv/playlist.m3u8
 #EXTINF:-1 tvg-id="KuriakosTV.pt@SD" tvg-logo="https://i.imgur.com/xdAW0D5.png" group-title="Religious" tvg-name="Kuriakos TV" tvg-country="PT" tvg-language="Portuguese" x-tier="community" x-status="verified" x-quality="1080p",Kuriakos TV (1080p)
@@ -170,3 +172,10 @@ https://w2.manasat.com/kkids/smil:kkids.smil/playlist.m3u8
 #EXTINF:-1 group-title="Kids Backups" tvg-id="KuriakosKids.pt@SD" tvg-logo="https://i.imgur.com/SRX6EPY.png" tvg-country="PT",Kuriakos Kids (Backup 1)
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
 https://w2.manasat.com/kkids/kkids.smil/manifest.mpd
+#EXTINF:-1 tvg-id="ARTV.pt@SD" tvg-logo="https://i.imgur.com/y00t9hr.png" group-title="Legislative" tvg-name="ARTV" tvg-country="PT" tvg-language="Portuguese" x-tier="community" x-status="verified" x-quality="720p",ARTV (720p) [Not 24/7]
+https://playout172.livextend.cloud/liveiframe/_definst_/liveartvabr/playlist.m3u8
+#EXTINF:-1 group-title="Legislative Backups" tvg-id="ARTV.pt@SD" tvg-logo="https://i.imgur.com/y00t9hr.png" tvg-country="PT",ARTV (Backup 1)
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
+#EXTVLCOPT:http-origin=https://canal.parlamento.pt
+#EXTVLCOPT:http-referrer=https://canal.parlamento.pt/
+https://playout172.livextend.cloud/liveiframe/_definst_/liveartvabr/manifest.mpd
