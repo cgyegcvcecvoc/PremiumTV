@@ -1,15 +1,15 @@
 # Live-event pre-publish gate
 
 - **Playlist:** `playlists/PremiumTV.m3u`
-- **Run:** 2026-12-21T15:13:29Z
-- **Entries / fixtures:** 0 / 0
-- **Working:** 0
+- **Run:** 2026-12-22T13:53:33Z
+- **Entries / fixtures:** 5 / 5
+- **Working:** 5
 - **Non-matchup event feeds:** 0 (0 working)
 - **Dropped:** 0 (403: 0, 404/410: 0, other: 0, retired: 0)
-- **Publishable fixtures:** 0
+- **Publishable fixtures:** 5
 - **Refused fixtures (no working feed):** 0
 
-No live-event entries were found; no entries were removed.
+No live-event entry was dropped; every entry had a working feed.
 
 ## Interpretation
 
