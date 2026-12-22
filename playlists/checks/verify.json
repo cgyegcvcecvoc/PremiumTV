@@ -1,6 +1,6 @@
 {
-  "run_id": "20261222T033519Z",
-  "generated_utc": "2026-12-22T03:35:19+00:00",
+  "run_id": "20261222T120605Z",
+  "generated_utc": "2026-12-22T12:06:05+00:00",
   "group_order": [
     "Sports",
     "Sports Backups",
@@ -58,11 +58,11 @@
     "Canada Backups",
     "Comedy",
     "Comedy Backups",
+    "Weather",
     "Backup",
     "Backup Backups",
     "United States",
     "United States Backups",
-    "Weather",
     "Andaluc\u00eda",
     "Australia",
     "Australia Backups",
@@ -103,10 +103,10 @@
   "max_header_guides": 2,
   "totals": {
     "playlists": 183,
-    "entries": 39395,
-    "playlists_with_issues": 73,
-    "playlists_with_warnings": 79,
-    "dead_links_published": 1,
+    "entries": 39394,
+    "playlists_with_issues": 0,
+    "playlists_with_warnings": 78,
+    "dead_links_published": 0,
     "frozen_legacy_feeds": [
       "playlists/countries/USA.m3u"
     ],
@@ -361,13 +361,13 @@
       "out_of_order": 0,
       "dead_links": [],
       "epg": {
-        "declared_ids": 15557,
+        "declared_ids": 15556,
         "playlist_ids": 14970,
         "matched_ids": 14970,
         "coverage": 1.0,
-        "ids_with_programmes": 3302,
-        "programme_coverage": 0.2206,
-        "guide_programmes": 148229,
+        "ids_with_programmes": 3323,
+        "programme_coverage": 0.222,
+        "guide_programmes": 137359,
         "problem": ""
       },
       "issues": [],
@@ -497,25 +497,23 @@
       "out_of_order": 0,
       "dead_links": [],
       "epg": {
-        "declared_ids": 15557,
+        "declared_ids": 15556,
         "playlist_ids": 134,
         "matched_ids": 134,
         "coverage": 1.0,
         "ids_with_programmes": 55,
         "programme_coverage": 0.4104,
-        "guide_programmes": 148229,
+        "guide_programmes": 137359,
         "problem": ""
       },
-      "issues": [
-        "header says 249 channels, but playlists/AE_Channels.m3u holds 247 channels"
-      ],
+      "issues": [],
       "warnings": []
     },
     {
       "file": "playlists/Priority_Channels.m3u",
-      "entries": 16,
+      "entries": 15,
       "sanctioned_notice": 0,
-      "unique_urls": 16,
+      "unique_urls": 15,
       "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/PremiumTV.xml",
@@ -529,49 +527,42 @@
       "missing_tvg_id": 0,
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {
+        "premiumtv.international.metv_toons": [
+          "MeTV Toons (Backup 1)",
+          "MeTV Toons (Backup 2)"
+        ],
         "METV.bd": [
-          "ME TV"
+          "ME TV (Backup 1)"
         ]
       },
       "groups": {
-        "Kids": 6,
-        "Cartoons": 4,
+        "Cartoons": 5,
+        "Kids": 4,
         "Sports": 2,
-        "United States": 2,
-        "Backup": 1,
-        "International": 1
+        "Cartoons Backups": 2,
+        "International": 1,
+        "International Backups": 1
       },
       "non_canonical_groups": {},
       "categories": {
         "Sports": 2,
-        "Cartoons": 4,
-        "Kids": 6,
-        "United States": 2,
-        "Backup": 1,
-        "International": 1
+        "Cartoons": 7,
+        "Kids": 4,
+        "International": 2
       },
       "out_of_order": 0,
-      "dead_links": [
-        {
-          "name": "MeTV",
-          "url": "http://12.186.20.98:5004/auto/v30.3",
-          "reason": "quarantined: dash manifest has no representations"
-        }
-      ],
+      "dead_links": [],
       "epg": {
-        "declared_ids": 15557,
-        "playlist_ids": 15,
-        "matched_ids": 15,
+        "declared_ids": 15556,
+        "playlist_ids": 12,
+        "matched_ids": 12,
         "coverage": 1.0,
-        "ids_with_programmes": 7,
-        "programme_coverage": 0.4667,
-        "guide_programmes": 148229,
+        "ids_with_programmes": 4,
+        "programme_coverage": 0.3333,
+        "guide_programmes": 137359,
         "problem": ""
       },
-      "issues": [
-        "header has no channel count; 16 channels parsed",
-        "1 published link(s) confirmed dead by the last deep check"
-      ],
+      "issues": [],
       "warnings": []
     },
     {
@@ -669,7 +660,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 4,
         "programme_coverage": 0.1667,
-        "guide_programmes": 55,
+        "guide_programmes": 84,
         "problem": ""
       },
       "issues": [],
@@ -719,7 +710,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 4,
         "programme_coverage": 0.3077,
-        "guide_programmes": 68,
+        "guide_programmes": 64,
         "problem": ""
       },
       "issues": [],
@@ -993,12 +984,10 @@
         "coverage": 1.0,
         "ids_with_programmes": 25,
         "programme_coverage": 0.1656,
-        "guide_programmes": 1044,
+        "guide_programmes": 1047,
         "problem": ""
       },
-      "issues": [
-        "header says 166 channels, but playlists/countries/Argentina.m3u holds 164 channels"
-      ],
+      "issues": [],
       "warnings": []
     },
     {
@@ -1040,7 +1029,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 1,
         "programme_coverage": 0.2,
-        "guide_programmes": 17,
+        "guide_programmes": 16,
         "problem": ""
       },
       "issues": [],
@@ -1137,16 +1126,16 @@
           "9Rush \u24bc (Backup 3)",
           "9Rush \u24bc (Backup 4)"
         ],
-        "697140a85d851f5e69414688-5f6b8e7900b0950040d0f2b2": [
-          "The World Poker Tour (Backup 1)"
-        ],
         "Channel44.au@SD": [
           "Channel 44 (Backup 1)"
+        ],
+        "697140a85d851f5e69414688-5f6b8e7900b0950040d0f2b2": [
+          "The World Poker Tour (Backup 1)"
         ]
       },
       "groups": {
         "Australia": 155,
-        "Australia Backups": 17,
+        "Australia Backups": 18,
         "Sports": 16,
         "News": 10,
         "Music": 9,
@@ -1162,15 +1151,14 @@
         "International": 1,
         "Kids": 1,
         "Kids Backups": 1,
-        "Other Backups": 1,
-        "Adelaide Backups": 1
+        "Other Backups": 1
       },
       "non_canonical_groups": {},
       "categories": {
         "Sports": 21,
         "Lifestyle": 7,
         "Cartoons": 3,
-        "Australia": 172,
+        "Australia": 173,
         "News": 10,
         "Music": 9,
         "Movies": 6,
@@ -1181,8 +1169,7 @@
         "Entertainment": 1,
         "International": 1,
         "Kids": 2,
-        "Other": 1,
-        "Adelaide": 1
+        "Other": 1
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -1193,12 +1180,10 @@
         "coverage": 1.0,
         "ids_with_programmes": 20,
         "programme_coverage": 0.0897,
-        "guide_programmes": 1365,
+        "guide_programmes": 1511,
         "problem": ""
       },
-      "issues": [
-        "header says 257 channels, but playlists/countries/Australia.m3u holds 246 channels"
-      ],
+      "issues": [],
       "warnings": []
     },
     {
@@ -1286,12 +1271,10 @@
         "coverage": 1.0,
         "ids_with_programmes": 11,
         "programme_coverage": 0.0576,
-        "guide_programmes": 886,
+        "guide_programmes": 866,
         "problem": ""
       },
-      "issues": [
-        "header says 201 channels, but playlists/countries/Austria.m3u holds 199 channels"
-      ],
+      "issues": [],
       "warnings": []
     },
     {
@@ -1576,7 +1559,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 1,
         "programme_coverage": 0.0147,
-        "guide_programmes": 39,
+        "guide_programmes": 37,
         "problem": ""
       },
       "issues": [],
@@ -1644,9 +1627,7 @@
         "guide_programmes": 0,
         "problem": ""
       },
-      "issues": [
-        "header says 31 channels, but playlists/countries/Belarus.m3u holds 28 channels"
-      ],
+      "issues": [],
       "warnings": [
         "the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared"
       ]
@@ -1702,7 +1683,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 1,
         "programme_coverage": 0.0588,
-        "guide_programmes": 70,
+        "guide_programmes": 73,
         "problem": ""
       },
       "issues": [],
@@ -1788,7 +1769,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 1,
         "programme_coverage": 0.125,
-        "guide_programmes": 74,
+        "guide_programmes": 76,
         "problem": ""
       },
       "issues": [],
@@ -1875,7 +1856,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 2,
         "programme_coverage": 0.027,
-        "guide_programmes": 116,
+        "guide_programmes": 121,
         "problem": ""
       },
       "issues": [],
@@ -1920,9 +1901,7 @@
         "guide_programmes": 0,
         "problem": ""
       },
-      "issues": [
-        "header says 10 channels, but playlists/countries/Bosnia_and_Herzegovina.m3u holds 8 channels"
-      ],
+      "issues": [],
       "warnings": [
         "the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared"
       ]
@@ -2017,12 +1996,10 @@
         "coverage": 1.0,
         "ids_with_programmes": 44,
         "programme_coverage": 0.2353,
-        "guide_programmes": 2645,
+        "guide_programmes": 2638,
         "problem": ""
       },
-      "issues": [
-        "header says 202 channels, but playlists/countries/Brazil.m3u holds 195 channels"
-      ],
+      "issues": [],
       "warnings": []
     },
     {
@@ -2136,9 +2113,9 @@
         "playlist_ids": 65,
         "matched_ids": 65,
         "coverage": 1.0,
-        "ids_with_programmes": 29,
-        "programme_coverage": 0.4462,
-        "guide_programmes": 1666,
+        "ids_with_programmes": 31,
+        "programme_coverage": 0.4769,
+        "guide_programmes": 1812,
         "problem": ""
       },
       "issues": [],
@@ -2277,12 +2254,10 @@
         "coverage": 1.0,
         "ids_with_programmes": 1,
         "programme_coverage": 0.0556,
-        "guide_programmes": 67,
+        "guide_programmes": 56,
         "problem": ""
       },
-      "issues": [
-        "header says 26 channels, but playlists/countries/Cambodia.m3u holds 19 channels"
-      ],
+      "issues": [],
       "warnings": []
     },
     {
@@ -2332,9 +2307,7 @@
         "guide_programmes": 0,
         "problem": ""
       },
-      "issues": [
-        "header says 12 channels, but playlists/countries/Cameroon.m3u holds 11 channels"
-      ],
+      "issues": [],
       "warnings": [
         "the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared"
       ]
@@ -2480,12 +2453,10 @@
         "coverage": 1.0,
         "ids_with_programmes": 89,
         "programme_coverage": 0.1996,
-        "guide_programmes": 4035,
+        "guide_programmes": 4492,
         "problem": ""
       },
-      "issues": [
-        "header says 548 channels, but playlists/countries/Canada.m3u holds 540 channels"
-      ],
+      "issues": [],
       "warnings": []
     },
     {
@@ -2730,12 +2701,10 @@
         "coverage": 1.0,
         "ids_with_programmes": 18,
         "programme_coverage": 0.1047,
-        "guide_programmes": 755,
+        "guide_programmes": 766,
         "problem": ""
       },
-      "issues": [
-        "header says 194 channels, but playlists/countries/Chile.m3u holds 190 channels"
-      ],
+      "issues": [],
       "warnings": []
     },
     {
@@ -2841,12 +2810,10 @@
         "coverage": 1.0,
         "ids_with_programmes": 22,
         "programme_coverage": 0.2268,
-        "guide_programmes": 1794,
+        "guide_programmes": 1937,
         "problem": ""
       },
-      "issues": [
-        "header says 123 channels, but playlists/countries/China.m3u holds 115 channels"
-      ],
+      "issues": [],
       "warnings": []
     },
     {
@@ -2978,12 +2945,10 @@
         "coverage": 1.0,
         "ids_with_programmes": 24,
         "programme_coverage": 0.2105,
-        "guide_programmes": 1724,
+        "guide_programmes": 1740,
         "problem": ""
       },
-      "issues": [
-        "header says 145 channels, but playlists/countries/Colombia.m3u holds 143 channels"
-      ],
+      "issues": [],
       "warnings": []
     },
     {
@@ -3067,7 +3032,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 6,
         "programme_coverage": 0.1224,
-        "guide_programmes": 213,
+        "guide_programmes": 335,
         "problem": ""
       },
       "issues": [],
@@ -3115,12 +3080,10 @@
         "coverage": 1.0,
         "ids_with_programmes": 7,
         "programme_coverage": 0.4667,
-        "guide_programmes": 531,
+        "guide_programmes": 553,
         "problem": ""
       },
-      "issues": [
-        "header says 18 channels, but playlists/countries/Croatia.m3u holds 15 channels"
-      ],
+      "issues": [],
       "warnings": []
     },
     {
@@ -3160,9 +3123,7 @@
         "guide_programmes": 0,
         "problem": ""
       },
-      "issues": [
-        "header says 4 channels, but playlists/countries/Cuba.m3u holds 2 channels"
-      ],
+      "issues": [],
       "warnings": [
         "the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared"
       ]
@@ -3369,12 +3330,10 @@
         "coverage": 1.0,
         "ids_with_programmes": 56,
         "programme_coverage": 0.56,
-        "guide_programmes": 3898,
+        "guide_programmes": 3917,
         "problem": ""
       },
-      "issues": [
-        "header says 118 channels, but playlists/countries/Czechia.m3u holds 116 channels"
-      ],
+      "issues": [],
       "warnings": []
     },
     {
@@ -3457,12 +3416,10 @@
         "coverage": 1.0,
         "ids_with_programmes": 5,
         "programme_coverage": 0.7143,
-        "guide_programmes": 330,
+        "guide_programmes": 344,
         "problem": ""
       },
-      "issues": [
-        "header says 8 channels, but playlists/countries/Denmark.m3u holds 7 channels"
-      ],
+      "issues": [],
       "warnings": []
     },
     {
@@ -3547,12 +3504,10 @@
         "coverage": 1.0,
         "ids_with_programmes": 1,
         "programme_coverage": 0.0047,
-        "guide_programmes": 44,
+        "guide_programmes": 49,
         "problem": ""
       },
-      "issues": [
-        "header says 224 channels, but playlists/countries/Dominican_Republic.m3u holds 219 channels"
-      ],
+      "issues": [],
       "warnings": []
     },
     {
@@ -3614,12 +3569,10 @@
         "coverage": 1.0,
         "ids_with_programmes": 7,
         "programme_coverage": 0.1061,
-        "guide_programmes": 250,
+        "guide_programmes": 277,
         "problem": ""
       },
-      "issues": [
-        "header says 69 channels, but playlists/countries/Ecuador.m3u holds 68 channels"
-      ],
+      "issues": [],
       "warnings": []
     },
     {
@@ -3669,12 +3622,10 @@
         "coverage": 1.0,
         "ids_with_programmes": 4,
         "programme_coverage": 0.1538,
-        "guide_programmes": 166,
+        "guide_programmes": 155,
         "problem": ""
       },
-      "issues": [
-        "header says 27 channels, but playlists/countries/Egypt.m3u holds 26 channels"
-      ],
+      "issues": [],
       "warnings": []
     },
     {
@@ -3721,7 +3672,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 4,
         "programme_coverage": 0.1818,
-        "guide_programmes": 208,
+        "guide_programmes": 184,
         "problem": ""
       },
       "issues": [],
@@ -3870,7 +3821,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 6,
         "programme_coverage": 0.25,
-        "guide_programmes": 171,
+        "guide_programmes": 148,
         "problem": ""
       },
       "issues": [],
@@ -4040,7 +3991,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 7,
         "programme_coverage": 0.3043,
-        "guide_programmes": 464,
+        "guide_programmes": 479,
         "problem": ""
       },
       "issues": [],
@@ -4189,14 +4140,12 @@
         "playlist_ids": 510,
         "matched_ids": 510,
         "coverage": 1.0,
-        "ids_with_programmes": 130,
-        "programme_coverage": 0.2549,
-        "guide_programmes": 9012,
+        "ids_with_programmes": 131,
+        "programme_coverage": 0.2569,
+        "guide_programmes": 9137,
         "problem": ""
       },
-      "issues": [
-        "header says 606 channels, but playlists/countries/France.m3u holds 602 channels"
-      ],
+      "issues": [],
       "warnings": []
     },
     {
@@ -4325,15 +4274,13 @@
         "playlist_ids": 12,
         "matched_ids": 12,
         "coverage": 1.0,
-        "ids_with_programmes": 0,
-        "programme_coverage": 0.0,
-        "guide_programmes": 0,
+        "ids_with_programmes": 1,
+        "programme_coverage": 0.0833,
+        "guide_programmes": 211,
         "problem": ""
       },
       "issues": [],
-      "warnings": [
-        "the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared"
-      ]
+      "warnings": []
     },
     {
       "file": "playlists/countries/Germany.m3u",
@@ -4469,12 +4416,10 @@
         "coverage": 1.0,
         "ids_with_programmes": 72,
         "programme_coverage": 0.1437,
-        "guide_programmes": 4983,
+        "guide_programmes": 4957,
         "problem": ""
       },
-      "issues": [
-        "header says 555 channels, but playlists/countries/Germany.m3u holds 528 channels"
-      ],
+      "issues": [],
       "warnings": []
     },
     {
@@ -4517,7 +4462,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 1,
         "programme_coverage": 0.1429,
-        "guide_programmes": 29,
+        "guide_programmes": 27,
         "problem": ""
       },
       "issues": [],
@@ -4606,7 +4551,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 9,
         "programme_coverage": 0.1084,
-        "guide_programmes": 305,
+        "guide_programmes": 321,
         "problem": ""
       },
       "issues": [],
@@ -4758,7 +4703,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 2,
         "programme_coverage": 0.0625,
-        "guide_programmes": 73,
+        "guide_programmes": 72,
         "problem": ""
       },
       "issues": [],
@@ -4963,12 +4908,10 @@
         "coverage": 1.0,
         "ids_with_programmes": 6,
         "programme_coverage": 0.1132,
-        "guide_programmes": 338,
+        "guide_programmes": 331,
         "problem": ""
       },
-      "issues": [
-        "header says 58 channels, but playlists/countries/Honduras.m3u holds 56 channels"
-      ],
+      "issues": [],
       "warnings": []
     },
     {
@@ -5013,7 +4956,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 5,
         "programme_coverage": 0.8333,
-        "guide_programmes": 349,
+        "guide_programmes": 339,
         "problem": ""
       },
       "issues": [],
@@ -5113,12 +5056,10 @@
         "coverage": 1.0,
         "ids_with_programmes": 67,
         "programme_coverage": 0.4621,
-        "guide_programmes": 4713,
+        "guide_programmes": 4676,
         "problem": ""
       },
-      "issues": [
-        "header says 162 channels, but playlists/countries/Hungary.m3u holds 154 channels"
-      ],
+      "issues": [],
       "warnings": []
     },
     {
@@ -5155,7 +5096,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 2,
         "programme_coverage": 0.6667,
-        "guide_programmes": 89,
+        "guide_programmes": 99,
         "problem": ""
       },
       "issues": [],
@@ -5300,12 +5241,10 @@
         "coverage": 1.0,
         "ids_with_programmes": 310,
         "programme_coverage": 0.3103,
-        "guide_programmes": 16977,
+        "guide_programmes": 16430,
         "problem": ""
       },
-      "issues": [
-        "header says 1600 channels, but playlists/countries/India.m3u holds 1576 channels"
-      ],
+      "issues": [],
       "warnings": []
     },
     {
@@ -5376,12 +5315,10 @@
         "coverage": 1.0,
         "ids_with_programmes": 41,
         "programme_coverage": 0.3796,
-        "guide_programmes": 3151,
+        "guide_programmes": 3225,
         "problem": ""
       },
-      "issues": [
-        "header says 121 channels, but playlists/countries/Indonesia.m3u holds 111 channels"
-      ],
+      "issues": [],
       "warnings": []
     },
     {
@@ -5479,14 +5416,14 @@
         ]
       },
       "groups": {
-        "Other": 448,
+        "Other": 449,
         "News": 214,
         "Beachcam": 153,
         "L\u1d0f\u1d04\u1d00\u029fN\u1d0f\u1d21: More Cities": 131,
         "Lifestyle": 116,
         "Sports": 114,
         "Movies": 113,
-        "Entertainment": 109,
+        "Entertainment": 110,
         "Music": 109,
         "Sports Backups": 74,
         "Other Backups": 74,
@@ -5515,7 +5452,7 @@
         "Beachcam": 153,
         "L\u1d0f\u1d04\u1d00\u029fN\u1d0f\u1d21: More Cities": 131,
         "Movies": 162,
-        "Entertainment": 138,
+        "Entertainment": 139,
         "Music": 125,
         "International": 127,
         "NZ": 87,
@@ -5575,9 +5512,7 @@
         "R. de Murcia": 2,
         "Spanish Language": 2,
         "Animals & Nature": 6,
-        "Brisbane": 1,
-        "Eventuales": 1,
-        "Other": 522,
+        "Other": 523,
         "Bowling": 2,
         "C. Foral de Navarra": 2
       },
@@ -5588,14 +5523,12 @@
         "playlist_ids": 2349,
         "matched_ids": 2349,
         "coverage": 1.0,
-        "ids_with_programmes": 449,
-        "programme_coverage": 0.1911,
-        "guide_programmes": 13313,
+        "ids_with_programmes": 466,
+        "programme_coverage": 0.1984,
+        "guide_programmes": 17127,
         "problem": ""
       },
-      "issues": [
-        "header says 3219 channels, but playlists/countries/International.m3u holds 3100 channels"
-      ],
+      "issues": [],
       "warnings": []
     },
     {
@@ -5656,12 +5589,10 @@
         "coverage": 1.0,
         "ids_with_programmes": 1,
         "programme_coverage": 0.012,
-        "guide_programmes": 100,
+        "guide_programmes": 105,
         "problem": ""
       },
-      "issues": [
-        "header says 122 channels, but playlists/countries/Iran.m3u holds 84 channels"
-      ],
+      "issues": [],
       "warnings": []
     },
     {
@@ -5751,9 +5682,7 @@
         "guide_programmes": 0,
         "problem": ""
       },
-      "issues": [
-        "header says 65 channels, but playlists/countries/Iraq.m3u holds 60 channels"
-      ],
+      "issues": [],
       "warnings": [
         "the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared"
       ]
@@ -5805,12 +5734,10 @@
         "coverage": 1.0,
         "ids_with_programmes": 10,
         "programme_coverage": 0.4348,
-        "guide_programmes": 750,
+        "guide_programmes": 816,
         "problem": ""
       },
-      "issues": [
-        "header says 28 channels, but playlists/countries/Ireland.m3u holds 24 channels"
-      ],
+      "issues": [],
       "warnings": []
     },
     {
@@ -5882,7 +5809,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 10,
         "programme_coverage": 0.1136,
-        "guide_programmes": 375,
+        "guide_programmes": 366,
         "problem": ""
       },
       "issues": [],
@@ -6027,12 +5954,10 @@
         "coverage": 1.0,
         "ids_with_programmes": 74,
         "programme_coverage": 0.1151,
-        "guide_programmes": 5126,
+        "guide_programmes": 5102,
         "problem": ""
       },
-      "issues": [
-        "header says 738 channels, but playlists/countries/Italy.m3u holds 731 channels"
-      ],
+      "issues": [],
       "warnings": []
     },
     {
@@ -6117,12 +6042,10 @@
         "coverage": 1.0,
         "ids_with_programmes": 1,
         "programme_coverage": 0.1667,
-        "guide_programmes": 92,
+        "guide_programmes": 89,
         "problem": ""
       },
-      "issues": [
-        "header says 7 channels, but playlists/countries/Jamaica.m3u holds 6 channels"
-      ],
+      "issues": [],
       "warnings": []
     },
     {
@@ -6181,12 +6104,10 @@
         "coverage": 1.0,
         "ids_with_programmes": 6,
         "programme_coverage": 0.3333,
-        "guide_programmes": 436,
+        "guide_programmes": 440,
         "problem": ""
       },
-      "issues": [
-        "header says 27 channels, but playlists/countries/Japan.m3u holds 22 channels"
-      ],
+      "issues": [],
       "warnings": []
     },
     {
@@ -6210,24 +6131,22 @@
         ]
       },
       "groups": {
+        "International": 4,
         "Music": 4,
-        "International": 3,
         "News": 3,
         "Lifestyle": 2,
         "Entertainment": 2,
         "Sports": 1,
-        "International Backups": 1,
-        "Asia": 1
+        "International Backups": 1
       },
       "non_canonical_groups": {},
       "categories": {
         "Sports": 1,
         "Lifestyle": 2,
+        "International": 5,
         "Music": 4,
-        "International": 4,
         "News": 3,
-        "Entertainment": 2,
-        "Asia": 1
+        "Entertainment": 2
       },
       "out_of_order": 0,
       "dead_links": [],
@@ -6241,9 +6160,7 @@
         "guide_programmes": 0,
         "problem": ""
       },
-      "issues": [
-        "header says 20 channels, but playlists/countries/Jordan.m3u holds 17 channels"
-      ],
+      "issues": [],
       "warnings": [
         "the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared"
       ]
@@ -6294,7 +6211,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 2,
         "programme_coverage": 0.2,
-        "guide_programmes": 159,
+        "guide_programmes": 140,
         "problem": ""
       },
       "issues": [],
@@ -6445,9 +6362,7 @@
         "guide_programmes": 0,
         "problem": ""
       },
-      "issues": [
-        "header says 15 channels, but playlists/countries/Kuwait.m3u holds 14 channels"
-      ],
+      "issues": [],
       "warnings": [
         "the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared"
       ]
@@ -6625,7 +6540,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 3,
         "programme_coverage": 0.75,
-        "guide_programmes": 223,
+        "guide_programmes": 227,
         "problem": ""
       },
       "issues": [],
@@ -6686,12 +6601,10 @@
         "coverage": 1.0,
         "ids_with_programmes": 1,
         "programme_coverage": 0.0385,
-        "guide_programmes": 19,
+        "guide_programmes": 18,
         "problem": ""
       },
-      "issues": [
-        "header says 31 channels, but playlists/countries/Lebanon.m3u holds 29 channels"
-      ],
+      "issues": [],
       "warnings": []
     },
     {
@@ -6788,7 +6701,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 6,
         "programme_coverage": 0.5455,
-        "guide_programmes": 305,
+        "guide_programmes": 256,
         "problem": ""
       },
       "issues": [],
@@ -6839,12 +6752,10 @@
         "coverage": 1.0,
         "ids_with_programmes": 2,
         "programme_coverage": 0.1667,
-        "guide_programmes": 156,
+        "guide_programmes": 146,
         "problem": ""
       },
-      "issues": [
-        "header says 17 channels, but playlists/countries/Luxembourg.m3u holds 13 channels"
-      ],
+      "issues": [],
       "warnings": []
     },
     {
@@ -6882,9 +6793,7 @@
         "guide_programmes": 0,
         "problem": ""
       },
-      "issues": [
-        "header says 3 channels, but playlists/countries/Macau.m3u holds 2 channels"
-      ],
+      "issues": [],
       "warnings": [
         "the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared"
       ]
@@ -6967,7 +6876,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 4,
         "programme_coverage": 0.5714,
-        "guide_programmes": 350,
+        "guide_programmes": 356,
         "problem": ""
       },
       "issues": [],
@@ -7009,7 +6918,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 1,
         "programme_coverage": 0.2,
-        "guide_programmes": 53,
+        "guide_programmes": 47,
         "problem": ""
       },
       "issues": [],
@@ -7089,7 +6998,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 1,
         "programme_coverage": 0.5,
-        "guide_programmes": 38,
+        "guide_programmes": 41,
         "problem": ""
       },
       "issues": [],
@@ -7307,12 +7216,10 @@
         "coverage": 1.0,
         "ids_with_programmes": 20,
         "programme_coverage": 0.0743,
-        "guide_programmes": 927,
+        "guide_programmes": 1026,
         "problem": ""
       },
-      "issues": [
-        "header says 294 channels, but playlists/countries/Mexico.m3u holds 289 channels"
-      ],
+      "issues": [],
       "warnings": []
     },
     {
@@ -7364,7 +7271,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 4,
         "programme_coverage": 0.1905,
-        "guide_programmes": 228,
+        "guide_programmes": 193,
         "problem": ""
       },
       "issues": [],
@@ -7406,7 +7313,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 1,
         "programme_coverage": 0.3333,
-        "guide_programmes": 86,
+        "guide_programmes": 82,
         "problem": ""
       },
       "issues": [],
@@ -7512,7 +7419,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 2,
         "programme_coverage": 0.0303,
-        "guide_programmes": 101,
+        "guide_programmes": 99,
         "problem": ""
       },
       "issues": [],
@@ -7552,7 +7459,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 1,
         "programme_coverage": 0.3333,
-        "guide_programmes": 131,
+        "guide_programmes": 144,
         "problem": ""
       },
       "issues": [],
@@ -7605,7 +7512,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 2,
         "programme_coverage": 0.1333,
-        "guide_programmes": 82,
+        "guide_programmes": 74,
         "problem": ""
       },
       "issues": [],
@@ -7649,7 +7556,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 1,
         "programme_coverage": 0.1667,
-        "guide_programmes": 69,
+        "guide_programmes": 60,
         "problem": ""
       },
       "issues": [],
@@ -7786,9 +7693,7 @@
         "guide_programmes": 0,
         "problem": ""
       },
-      "issues": [
-        "header says 5 channels, but playlists/countries/Nepal.m3u holds 4 channels"
-      ],
+      "issues": [],
       "warnings": [
         "the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared"
       ]
@@ -7908,12 +7813,10 @@
         "coverage": 1.0,
         "ids_with_programmes": 23,
         "programme_coverage": 0.1742,
-        "guide_programmes": 1971,
+        "guide_programmes": 1853,
         "problem": ""
       },
-      "issues": [
-        "header says 163 channels, but playlists/countries/Netherlands.m3u holds 151 channels"
-      ],
+      "issues": [],
       "warnings": []
     },
     {
@@ -7970,7 +7873,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 7,
         "programme_coverage": 0.875,
-        "guide_programmes": 425,
+        "guide_programmes": 430,
         "problem": ""
       },
       "issues": [],
@@ -8111,7 +8014,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 1,
         "programme_coverage": 0.0294,
-        "guide_programmes": 50,
+        "guide_programmes": 49,
         "problem": ""
       },
       "issues": [],
@@ -8197,12 +8100,10 @@
         "coverage": 1.0,
         "ids_with_programmes": 3,
         "programme_coverage": 0.2727,
-        "guide_programmes": 213,
+        "guide_programmes": 218,
         "problem": ""
       },
-      "issues": [
-        "header says 12 channels, but playlists/countries/North_Macedonia.m3u holds 11 channels"
-      ],
+      "issues": [],
       "warnings": []
     },
     {
@@ -8261,12 +8162,10 @@
         "coverage": 1.0,
         "ids_with_programmes": 7,
         "programme_coverage": 0.7778,
-        "guide_programmes": 589,
+        "guide_programmes": 610,
         "problem": ""
       },
-      "issues": [
-        "header says 14 channels, but playlists/countries/Norway.m3u holds 13 channels"
-      ],
+      "issues": [],
       "warnings": []
     },
     {
@@ -8310,9 +8209,7 @@
         "guide_programmes": 0,
         "problem": ""
       },
-      "issues": [
-        "header says 7 channels, but playlists/countries/Oman.m3u holds 6 channels"
-      ],
+      "issues": [],
       "warnings": [
         "the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared"
       ]
@@ -8409,12 +8306,10 @@
         "coverage": 1.0,
         "ids_with_programmes": 2,
         "programme_coverage": 0.0312,
-        "guide_programmes": 97,
+        "guide_programmes": 102,
         "problem": ""
       },
-      "issues": [
-        "header says 76 channels, but playlists/countries/Pakistan.m3u holds 75 channels"
-      ],
+      "issues": [],
       "warnings": []
     },
     {
@@ -8626,12 +8521,10 @@
         "coverage": 1.0,
         "ids_with_programmes": 3,
         "programme_coverage": 0.1,
-        "guide_programmes": 192,
+        "guide_programmes": 178,
         "problem": ""
       },
-      "issues": [
-        "header says 34 channels, but playlists/countries/Paraguay.m3u holds 32 channels"
-      ],
+      "issues": [],
       "warnings": []
     },
     {
@@ -8755,12 +8648,10 @@
         "coverage": 1.0,
         "ids_with_programmes": 10,
         "programme_coverage": 0.0709,
-        "guide_programmes": 471,
+        "guide_programmes": 481,
         "problem": ""
       },
-      "issues": [
-        "header says 166 channels, but playlists/countries/Peru.m3u holds 163 channels"
-      ],
+      "issues": [],
       "warnings": []
     },
     {
@@ -8807,12 +8698,10 @@
         "coverage": 1.0,
         "ids_with_programmes": 5,
         "programme_coverage": 0.3846,
-        "guide_programmes": 134,
+        "guide_programmes": 147,
         "problem": ""
       },
-      "issues": [
-        "header says 14 channels, but playlists/countries/Philippines.m3u holds 13 channels"
-      ],
+      "issues": [],
       "warnings": []
     },
     {
@@ -8938,12 +8827,10 @@
         "coverage": 1.0,
         "ids_with_programmes": 91,
         "programme_coverage": 0.5385,
-        "guide_programmes": 6509,
+        "guide_programmes": 6520,
         "problem": ""
       },
-      "issues": [
-        "header says 196 channels, but playlists/countries/Poland.m3u holds 194 channels"
-      ],
+      "issues": [],
       "warnings": []
     },
     {
@@ -9031,12 +8918,10 @@
         "coverage": 1.0,
         "ids_with_programmes": 13,
         "programme_coverage": 0.2889,
-        "guide_programmes": 636,
+        "guide_programmes": 627,
         "problem": ""
       },
-      "issues": [
-        "header says 63 channels, but playlists/countries/Portugal.m3u holds 56 channels"
-      ],
+      "issues": [],
       "warnings": []
     },
     {
@@ -9092,7 +8977,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 1,
         "programme_coverage": 0.037,
-        "guide_programmes": 47,
+        "guide_programmes": 53,
         "problem": ""
       },
       "issues": [],
@@ -9209,12 +9094,10 @@
         "coverage": 1.0,
         "ids_with_programmes": 13,
         "programme_coverage": 0.2131,
-        "guide_programmes": 566,
+        "guide_programmes": 546,
         "problem": ""
       },
-      "issues": [
-        "header says 96 channels, but playlists/countries/Qatar.m3u holds 95 channels"
-      ],
+      "issues": [],
       "warnings": []
     },
     {
@@ -9347,12 +9230,10 @@
         "coverage": 1.0,
         "ids_with_programmes": 101,
         "programme_coverage": 0.5179,
-        "guide_programmes": 5732,
+        "guide_programmes": 5823,
         "problem": ""
       },
-      "issues": [
-        "header says 203 channels, but playlists/countries/Romania.m3u holds 202 channels"
-      ],
+      "issues": [],
       "warnings": []
     },
     {
@@ -9488,12 +9369,10 @@
         "coverage": 1.0,
         "ids_with_programmes": 33,
         "programme_coverage": 0.1078,
-        "guide_programmes": 3240,
+        "guide_programmes": 2884,
         "problem": ""
       },
-      "issues": [
-        "header says 355 channels, but playlists/countries/Russia.m3u holds 336 channels"
-      ],
+      "issues": [],
       "warnings": []
     },
     {
@@ -9732,12 +9611,10 @@
         "coverage": 1.0,
         "ids_with_programmes": 5,
         "programme_coverage": 0.0862,
-        "guide_programmes": 146,
+        "guide_programmes": 147,
         "problem": ""
       },
-      "issues": [
-        "header says 79 channels, but playlists/countries/Saudi_Arabia.m3u holds 71 channels"
-      ],
+      "issues": [],
       "warnings": []
     },
     {
@@ -9837,12 +9714,10 @@
         "coverage": 1.0,
         "ids_with_programmes": 12,
         "programme_coverage": 0.4138,
-        "guide_programmes": 819,
+        "guide_programmes": 809,
         "problem": ""
       },
-      "issues": [
-        "header says 31 channels, but playlists/countries/Serbia.m3u holds 30 channels"
-      ],
+      "issues": [],
       "warnings": []
     },
     {
@@ -9949,12 +9824,10 @@
         "coverage": 1.0,
         "ids_with_programmes": 10,
         "programme_coverage": 0.3571,
-        "guide_programmes": 726,
+        "guide_programmes": 761,
         "problem": ""
       },
-      "issues": [
-        "header says 33 channels, but playlists/countries/Singapore.m3u holds 32 channels"
-      ],
+      "issues": [],
       "warnings": []
     },
     {
@@ -10073,12 +9946,10 @@
         "coverage": 1.0,
         "ids_with_programmes": 4,
         "programme_coverage": 0.0833,
-        "guide_programmes": 1104,
+        "guide_programmes": 947,
         "problem": ""
       },
-      "issues": [
-        "header says 57 channels, but playlists/countries/Slovakia.m3u holds 56 channels"
-      ],
+      "issues": [],
       "warnings": []
     },
     {
@@ -10213,7 +10084,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 8,
         "programme_coverage": 0.5,
-        "guide_programmes": 449,
+        "guide_programmes": 419,
         "problem": ""
       },
       "issues": [],
@@ -10321,12 +10192,10 @@
         "coverage": 1.0,
         "ids_with_programmes": 8,
         "programme_coverage": 0.0377,
-        "guide_programmes": 696,
+        "guide_programmes": 704,
         "problem": ""
       },
-      "issues": [
-        "header says 237 channels, but playlists/countries/South_Korea.m3u holds 230 channels"
-      ],
+      "issues": [],
       "warnings": []
     },
     {
@@ -10513,12 +10382,10 @@
         "coverage": 1.0,
         "ids_with_programmes": 45,
         "programme_coverage": 0.0886,
-        "guide_programmes": 2379,
+        "guide_programmes": 2383,
         "problem": ""
       },
-      "issues": [
-        "header says 580 channels, but playlists/countries/Spain.m3u holds 551 channels"
-      ],
+      "issues": [],
       "warnings": []
     },
     {
@@ -10559,12 +10426,10 @@
         "coverage": 1.0,
         "ids_with_programmes": 1,
         "programme_coverage": 0.1429,
-        "guide_programmes": 22,
+        "guide_programmes": 19,
         "problem": ""
       },
-      "issues": [
-        "header says 8 channels, but playlists/countries/Sri_Lanka.m3u holds 7 channels"
-      ],
+      "issues": [],
       "warnings": []
     },
     {
@@ -10609,9 +10474,7 @@
         "guide_programmes": 0,
         "problem": ""
       },
-      "issues": [
-        "header says 5 channels, but playlists/countries/Sudan.m3u holds 4 channels"
-      ],
+      "issues": [],
       "warnings": [
         "the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared"
       ]
@@ -10733,7 +10596,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 28,
         "programme_coverage": 0.0943,
-        "guide_programmes": 1099,
+        "guide_programmes": 1103,
         "problem": ""
       },
       "issues": [],
@@ -10815,12 +10678,10 @@
         "coverage": 1.0,
         "ids_with_programmes": 10,
         "programme_coverage": 0.0457,
-        "guide_programmes": 921,
+        "guide_programmes": 891,
         "problem": ""
       },
-      "issues": [
-        "header says 225 channels, but playlists/countries/Switzerland.m3u holds 224 channels"
-      ],
+      "issues": [],
       "warnings": []
     },
     {
@@ -10866,7 +10727,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 1,
         "programme_coverage": 0.0909,
-        "guide_programmes": 17,
+        "guide_programmes": 15,
         "problem": ""
       },
       "issues": [],
@@ -10912,7 +10773,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 2,
         "programme_coverage": 0.1429,
-        "guide_programmes": 168,
+        "guide_programmes": 178,
         "problem": ""
       },
       "issues": [],
@@ -11095,12 +10956,10 @@
         "coverage": 1.0,
         "ids_with_programmes": 2,
         "programme_coverage": 0.0308,
-        "guide_programmes": 117,
+        "guide_programmes": 119,
         "problem": ""
       },
-      "issues": [
-        "header says 81 channels, but playlists/countries/Thailand.m3u holds 80 channels"
-      ],
+      "issues": [],
       "warnings": []
     },
     {
@@ -11189,7 +11048,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 1,
         "programme_coverage": 0.1429,
-        "guide_programmes": 32,
+        "guide_programmes": 31,
         "problem": ""
       },
       "issues": [],
@@ -11233,7 +11092,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 1,
         "programme_coverage": 0.1111,
-        "guide_programmes": 17,
+        "guide_programmes": 15,
         "problem": ""
       },
       "issues": [],
@@ -11348,12 +11207,10 @@
         "coverage": 1.0,
         "ids_with_programmes": 42,
         "programme_coverage": 0.2561,
-        "guide_programmes": 2605,
+        "guide_programmes": 2963,
         "problem": ""
       },
-      "issues": [
-        "header says 189 channels, but playlists/countries/Turkey.m3u holds 178 channels"
-      ],
+      "issues": [],
       "warnings": []
     },
     {
@@ -11579,12 +11436,10 @@
         "coverage": 1.0,
         "ids_with_programmes": 106,
         "programme_coverage": 0.1853,
-        "guide_programmes": 8282,
+        "guide_programmes": 8552,
         "problem": ""
       },
-      "issues": [
-        "header says 717 channels, but playlists/countries/UK.m3u holds 704 channels"
-      ],
+      "issues": [],
       "warnings": []
     },
     {
@@ -11625,7 +11480,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 1,
         "programme_coverage": 0.0625,
-        "guide_programmes": 69,
+        "guide_programmes": 71,
         "problem": ""
       },
       "issues": [],
@@ -11718,12 +11573,10 @@
         "coverage": 1.0,
         "ids_with_programmes": 5,
         "programme_coverage": 0.0532,
-        "guide_programmes": 377,
+        "guide_programmes": 323,
         "problem": ""
       },
-      "issues": [
-        "header says 107 channels, but playlists/countries/Ukraine.m3u holds 105 channels"
-      ],
+      "issues": [],
       "warnings": []
     },
     {
@@ -11814,12 +11667,10 @@
         "coverage": 1.0,
         "ids_with_programmes": 4,
         "programme_coverage": 0.0615,
-        "guide_programmes": 220,
+        "guide_programmes": 223,
         "problem": ""
       },
-      "issues": [
-        "header says 79 channels, but playlists/countries/United_Arab_Emirates.m3u holds 74 channels"
-      ],
+      "issues": [],
       "warnings": []
     },
     {
@@ -11921,7 +11772,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 2,
         "programme_coverage": 0.0909,
-        "guide_programmes": 83,
+        "guide_programmes": 71,
         "problem": ""
       },
       "issues": [],
@@ -11959,7 +11810,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 1,
         "programme_coverage": 1.0,
-        "guide_programmes": 51,
+        "guide_programmes": 55,
         "problem": ""
       },
       "issues": [],
@@ -12035,12 +11886,10 @@
         "coverage": 1.0,
         "ids_with_programmes": 3,
         "programme_coverage": 0.0526,
-        "guide_programmes": 252,
+        "guide_programmes": 249,
         "problem": ""
       },
-      "issues": [
-        "header says 64 channels, but playlists/countries/Venezuela.m3u holds 62 channels"
-      ],
+      "issues": [],
       "warnings": []
     },
     {
@@ -12117,12 +11966,10 @@
         "coverage": 1.0,
         "ids_with_programmes": 46,
         "programme_coverage": 0.5111,
-        "guide_programmes": 2011,
+        "guide_programmes": 2021,
         "problem": ""
       },
-      "issues": [
-        "header says 106 channels, but playlists/countries/Vietnam.m3u holds 95 channels"
-      ],
+      "issues": [],
       "warnings": []
     },
     {
@@ -12167,9 +12014,7 @@
         "guide_programmes": 0,
         "problem": ""
       },
-      "issues": [
-        "header says 4 channels, but playlists/countries/Western_Sahara.m3u holds 3 channels"
-      ],
+      "issues": [],
       "warnings": [
         "the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared"
       ]
@@ -12215,9 +12060,7 @@
         "guide_programmes": 0,
         "problem": ""
       },
-      "issues": [
-        "header says 8 channels, but playlists/countries/Yemen.m3u holds 7 channels"
-      ],
+      "issues": [],
       "warnings": [
         "the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared"
       ]
@@ -12439,12 +12282,10 @@
         "coverage": 1.0,
         "ids_with_programmes": 1182,
         "programme_coverage": 0.441,
-        "guide_programmes": 42819,
+        "guide_programmes": 49363,
         "problem": ""
       },
-      "issues": [
-        "header says 4344 channels, but playlists/live/USA.m3u holds 4293 channels"
-      ],
+      "issues": [],
       "warnings": []
     }
   ],

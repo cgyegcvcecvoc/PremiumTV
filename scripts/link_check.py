@@ -189,6 +189,27 @@ def blocks_to_text(header: list, blocks: list) -> str:
     return "\n".join(out) + "\n"
 
 
+HEADER_COUNT_RES = (
+    re.compile(r"working channels \((\d+)\)"),
+    re.compile(r"^# (\d+) channels\b"),
+    re.compile(r"\((\d+) channels\)"),
+    re.compile(r" - (\d+) channels\b"),
+)
+
+
+def sync_header_channel_count(header: list, count: int) -> list:
+    """Keep a playlist's stated channel count equal to its surviving entries."""
+    if len(header) < 2 or str(header[1]).startswith("#EXTINF"):
+        return header
+    line = str(header[1])
+    for pattern in HEADER_COUNT_RES:
+        match = pattern.search(line)
+        if match:
+            header[1] = line[:match.start(1)] + str(count) + line[match.end(1):]
+            break
+    return header
+
+
 EXTINF_GROUP_RE = re.compile(r'\s*group-title="[^"]*"')
 
 
@@ -936,6 +957,7 @@ def patch_playlists(loaded: dict, results: dict, min_working_ratio: float,
         # legacy build shows the top of its channel list first.
         kept = notices + kept
         if not dry_run:
+            sync_header_channel_count(data["header"], surviving_channels)
             path.write_text(blocks_to_text(data["header"], kept), encoding="utf-8")
         patch_report["regrouped"] = patch_report.get("regrouped", 0) + regrouped
         patch_report["removed_total"] += len(removed)

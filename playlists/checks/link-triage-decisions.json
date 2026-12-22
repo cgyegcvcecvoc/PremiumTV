@@ -1,10 +1,10 @@
 {
-  "updated_utc": "2026-12-20T22:37:29Z",
+  "updated_utc": "2026-12-22T11:55:18Z",
   "note": "Decisions for the 63 lost stations with candidate links in the 20261220T205039Z-3256 LINK-TRIAGE sheet plus the 2 new lost-station candidates in the 20261220T220509Z-3058 sheet. Each candidate was checked with scripts/link_check.verify_link(deep=True); transient failures were retried sequentially before a drop.",
   "probe": "link_check.verify_link timeout=8/12s, retries=1/2, deep=True (HLS variant and media segment)",
-  "total_stations": 65,
+  "total_stations": 88,
   "restored": 4,
-  "dropped": 61,
+  "dropped": 84,
   "decisions": [
     {
       "key": "jalshamovies|INDIA",
@@ -1320,6 +1320,467 @@
       "decision": "dropped",
       "decision_reason": "Dropped: candidate failed deep probe (HTTP 458).",
       "restored_url": null
+    },
+    {
+      "key": "cctv5|CHINA",
+      "name": "CCTV-5+",
+      "country": "China",
+      "source": "BDIX-IPTV",
+      "dead_reason": "quarantined: variant HTTP 404 (failed the deep check 1x, last 2026-12-18T12:50:30Z)",
+      "dead_url": "http://cdn5.163189.xyz/163189/cctv5p",
+      "triage_run_id": "20261221T120730Z-3060",
+      "also_in_run_id": null,
+      "candidates": [
+        {
+          "url": "https://php.jdshipin.com/TVOD/iptv.php?id=cctv5p",
+          "status": "offline",
+          "reason": "variant HTTP 404"
+        }
+      ],
+      "decision": "dropped",
+      "decision_reason": "Dropped: candidate failed deep probe (variant HTTP 404).",
+      "restored_url": null
+    },
+    {
+      "key": "nfllionsvikingsmainfeedfutbolx|USA",
+      "name": "[NFL] Lions @ Vikings | Main Feed (FUTBOLX)",
+      "country": "USA",
+      "source": "doms9",
+      "dead_reason": "HTTP 404",
+      "dead_url": "https://ji.futbolx.ryzn.pro/lions/index.m3u8?token=%5Bredacted%5D&remote=209.6.179.197",
+      "triage_run_id": "20261221T120730Z-3060",
+      "also_in_run_id": null,
+      "candidates": [
+        {
+          "url": "https://ji.futbolx.ryzn.pro/lions/index.m3u8?token=2221322d8e2fecbd08e43606e8383fc96de0e250-5aa49ded2899cb8fd768f6cc2a9c9cf9-1797829206-1797814506&remote=209.6.179.197",
+          "status": "offline",
+          "reason": "HTTP 404"
+        }
+      ],
+      "decision": "dropped",
+      "decision_reason": "Dropped: candidate failed deep probe (HTTP 404).",
+      "restored_url": null
+    },
+    {
+      "key": "pbskids|INTERNATIONAL",
+      "name": "PBS Kids",
+      "country": "International",
+      "source": "xtemus",
+      "dead_reason": "HTTP 404",
+      "dead_url": "https://playlist.xtemus.com/play.php?ch=t256y454t415c41586s21323",
+      "triage_run_id": "20261221T120730Z-3060",
+      "also_in_run_id": null,
+      "candidates": [
+        {
+          "url": "https://2-fss-2.streamhoster.com/pl_140/amlst:200914-1298290/playlist.m3u8",
+          "status": "offline",
+          "reason": "empty HLS playlist"
+        }
+      ],
+      "decision": "dropped",
+      "decision_reason": "Dropped: candidate failed deep probe (empty HLS playlist).",
+      "restored_url": null
+    },
+    {
+      "key": "|NORTH MACEDONIA",
+      "name": "Вистел",
+      "country": "North Macedonia",
+      "source": "free-tv",
+      "dead_reason": "HTTP 404",
+      "dead_url": "https://live.vtv.mk/live/vtv/chunks.m3u8",
+      "triage_run_id": "20261221T120730Z-3060",
+      "also_in_run_id": null,
+      "candidates": [
+        {
+          "url": "http://tvorbis.hugo.mk:1935/live/orbis/index.m3u8",
+          "status": "offline",
+          "reason": "connection refused"
+        }
+      ],
+      "decision": "dropped",
+      "decision_reason": "Dropped: candidate failed deep probe (connection refused).",
+      "restored_url": null
+    },
+    {
+      "key": "hrt3|CROATIA",
+      "name": "HRT 3",
+      "country": "Croatia",
+      "source": "free-tv",
+      "dead_reason": "HTTP 404",
+      "dead_url": "https://webtvstream.bhtelecom.ba/hls9/hrt3_1200.m3u8",
+      "triage_run_id": "20261221T120730Z-3060",
+      "also_in_run_id": null,
+      "candidates": [
+        {
+          "url": "https://webtvstream.bhtelecom.ba/hrt3.m3u8",
+          "status": "offline",
+          "reason": "variant HTTP 403"
+        }
+      ],
+      "decision": "dropped",
+      "decision_reason": "Dropped: candidate failed deep probe (variant HTTP 403).",
+      "restored_url": null
+    },
+    {
+      "key": "iribamoozesh|IRAN",
+      "name": "IRIB Amoozesh",
+      "country": "Iran",
+      "source": "aria-plus",
+      "dead_reason": "HTTP 404",
+      "dead_url": "https://lenz.splus.ir/PLTV/88888888/224/3221226151/1.m3u8",
+      "triage_run_id": "20261221T120730Z-3060",
+      "also_in_run_id": null,
+      "candidates": [
+        {
+          "url": "https://ncdn.telewebion.ir/amouzesh/live/playlist.m3u8",
+          "status": "offline",
+          "reason": "playlist only, HTTP 403"
+        }
+      ],
+      "decision": "dropped",
+      "decision_reason": "Dropped: candidate failed deep probe (playlist only, HTTP 403).",
+      "restored_url": null
+    },
+    {
+      "key": "iribmostanad|IRAN",
+      "name": "IRIB Mostanad",
+      "country": "Iran",
+      "source": "aria-plus",
+      "dead_reason": "HTTP 404",
+      "dead_url": "https://lenz.splus.ir/PLTV/88888888/224/3221226901/1.m3u8",
+      "triage_run_id": "20261221T120730Z-3060",
+      "also_in_run_id": null,
+      "candidates": [
+        {
+          "url": "https://ncdn.telewebion.ir/mostanad/live/playlist.m3u8",
+          "status": "offline",
+          "reason": "playlist only, HTTP 403"
+        }
+      ],
+      "decision": "dropped",
+      "decision_reason": "Dropped: candidate failed deep probe (playlist only, HTTP 403).",
+      "restored_url": null
+    },
+    {
+      "key": "iribnamayesh|IRAN",
+      "name": "IRIB Namayesh",
+      "country": "Iran",
+      "source": "aria-plus",
+      "dead_reason": "HTTP 404",
+      "dead_url": "https://lenz.splus.ir/PLTV/88888888/224/3221226148/1.m3u8",
+      "triage_run_id": "20261221T120730Z-3060",
+      "also_in_run_id": null,
+      "candidates": [
+        {
+          "url": "https://ncdn.telewebion.ir/namayesh/live/playlist.m3u8",
+          "status": "offline",
+          "reason": "playlist only, HTTP 403"
+        }
+      ],
+      "decision": "dropped",
+      "decision_reason": "Dropped: candidate failed deep probe (playlist only, HTTP 403).",
+      "restored_url": null
+    },
+    {
+      "key": "iribnasim|IRAN",
+      "name": "IRIB Nasim",
+      "country": "Iran",
+      "source": "aria-plus",
+      "dead_reason": "HTTP 404",
+      "dead_url": "https://lenz.splus.ir/PLTV/88888888/224/3221226653/1.m3u8",
+      "triage_run_id": "20261221T120730Z-3060",
+      "also_in_run_id": null,
+      "candidates": [
+        {
+          "url": "https://ncdn.telewebion.ir/nasim/live/playlist.m3u8",
+          "status": "offline",
+          "reason": "playlist only, HTTP 403"
+        }
+      ],
+      "decision": "dropped",
+      "decision_reason": "Dropped: candidate failed deep probe (playlist only, HTTP 403).",
+      "restored_url": null
+    },
+    {
+      "key": "iribofogh|IRAN",
+      "name": "IRIB Ofogh",
+      "country": "Iran",
+      "source": "aria-plus",
+      "dead_reason": "HTTP 404",
+      "dead_url": "https://lenz.splus.ir/PLTV/88888888/224/3221226143/1.m3u8",
+      "triage_run_id": "20261221T120730Z-3060",
+      "also_in_run_id": null,
+      "candidates": [
+        {
+          "url": "https://ncdn.telewebion.ir/ofogh/live/playlist.m3u8",
+          "status": "offline",
+          "reason": "playlist only, HTTP 403"
+        }
+      ],
+      "decision": "dropped",
+      "decision_reason": "Dropped: candidate failed deep probe (playlist only, HTTP 403).",
+      "restored_url": null
+    },
+    {
+      "key": "iribomid|IRAN",
+      "name": "IRIB Omid",
+      "country": "Iran",
+      "source": "aria-plus",
+      "dead_reason": "HTTP 404",
+      "dead_url": "https://lenz.splus.ir/PLTV/88888888/224/3221226159/1.m3u8",
+      "triage_run_id": "20261221T120730Z-3060",
+      "also_in_run_id": null,
+      "candidates": [
+        {
+          "url": "https://ncdn.telewebion.ir/omid/live/playlist.m3u8",
+          "status": "offline",
+          "reason": "playlist only, HTTP 403"
+        }
+      ],
+      "decision": "dropped",
+      "decision_reason": "Dropped: candidate failed deep probe (playlist only, HTTP 403).",
+      "restored_url": null
+    },
+    {
+      "key": "iribtamasha|IRAN",
+      "name": "IRIB Tamasha",
+      "country": "Iran",
+      "source": "aria-plus",
+      "dead_reason": "HTTP 404",
+      "dead_url": "https://lenz.splus.ir/PLTV/88888888/224/3221226879/1.m3u8",
+      "triage_run_id": "20261221T120730Z-3060",
+      "also_in_run_id": null,
+      "candidates": [
+        {
+          "url": "https://ncdn.telewebion.ir/hdtest/live/playlist.m3u8",
+          "status": "offline",
+          "reason": "playlist only, HTTP 403"
+        }
+      ],
+      "decision": "dropped",
+      "decision_reason": "Dropped: candidate failed deep probe (playlist only, HTTP 403).",
+      "restored_url": null
+    },
+    {
+      "key": "iribtv4|IRAN",
+      "name": "IRIB TV4",
+      "country": "Iran",
+      "source": "aria-plus",
+      "dead_reason": "HTTP 404",
+      "dead_url": "https://lenz.splus.ir/PLTV/88888888/224/3221226140/1.m3u8",
+      "triage_run_id": "20261221T120730Z-3060",
+      "also_in_run_id": null,
+      "candidates": [
+        {
+          "url": "https://ncdn.telewebion.ir/tv4/live/playlist.m3u8",
+          "status": "offline",
+          "reason": "playlist only, HTTP 403"
+        }
+      ],
+      "decision": "dropped",
+      "decision_reason": "Dropped: candidate failed deep probe (playlist only, HTTP 403).",
+      "restored_url": null
+    },
+    {
+      "key": "iribvarzesh|IRAN",
+      "name": "IRIB Varzesh (Backup)",
+      "country": "Iran",
+      "source": "aria-plus",
+      "dead_reason": "HTTP 404",
+      "dead_url": "https://lenz.splus.ir/PLTV/88888888/224/3221226845/1.m3u8",
+      "triage_run_id": "20261221T120730Z-3060",
+      "also_in_run_id": null,
+      "candidates": [
+        {
+          "url": "https://ncdn.telewebion.ir/varzesh/live/playlist.m3u8",
+          "status": "offline",
+          "reason": "playlist only, HTTP 403"
+        }
+      ],
+      "decision": "dropped",
+      "decision_reason": "Dropped: candidate failed deep probe (playlist only, HTTP 403).",
+      "restored_url": null
+    },
+    {
+      "key": "rtpmemoria|PORTUGAL",
+      "name": "RTP Memória",
+      "country": "Portugal",
+      "source": "m3upt",
+      "dead_reason": "quarantined: empty response (failed the deep check 1x, last 2026-12-17T13:08:45Z)",
+      "dead_url": "https://streaming-live.rtp.pt/liverepeater/rtpmem.smil/manifest.mpd",
+      "triage_run_id": "20261221T120730Z-3060",
+      "also_in_run_id": null,
+      "candidates": [
+        {
+          "url": "https://streaming-live.rtp.pt/liverepeater/smil:rtpmem.smil/playlist.m3u8",
+          "status": "offline",
+          "reason": "empty response"
+        }
+      ],
+      "decision": "dropped",
+      "decision_reason": "Dropped: candidate failed deep probe (empty response).",
+      "restored_url": null
+    },
+    {
+      "key": "tgrthaber|TURKEY",
+      "name": "TGRT Haber (720p)",
+      "country": "Turkey",
+      "source": "iptv-org",
+      "dead_reason": "quarantined: playlist only, HTTP 404 (failed the deep check 1x, last 2026-12-15T01:43:18Z)",
+      "dead_url": "https://canli.tgrthaber.com/tgrt.m3u8",
+      "triage_run_id": "20261221T120730Z-3060",
+      "also_in_run_id": null,
+      "candidates": [
+        {
+          "url": "https://b01c02nl.mediatriple.net/videoonlylive/mtsxxkzwwuqtglive/broadcast_5fe4598be8e5d.smil/playlist.m3u8",
+          "status": "offline",
+          "reason": "variant HTTP 404"
+        }
+      ],
+      "decision": "dropped",
+      "decision_reason": "Dropped: candidate failed deep probe (variant HTTP 404).",
+      "restored_url": null
+    },
+    {
+      "key": "servustv|AUSTRIA",
+      "name": "ServusTV (576p)",
+      "country": "Austria",
+      "source": "iptv-org",
+      "dead_reason": "HTTP 441",
+      "dead_url": "https://wer.hopslan.com/servuz1/index.m3u8",
+      "triage_run_id": "20261221T120730Z-3060",
+      "also_in_run_id": null,
+      "candidates": [
+        {
+          "url": "https://rbmn-live.akamaized.net/hls/live/2002825/geoSTVATweb/master.m3u8",
+          "status": "offline",
+          "reason": "variant HTTP 404"
+        }
+      ],
+      "decision": "dropped",
+      "decision_reason": "Dropped: candidate failed deep probe (variant HTTP 404).",
+      "restored_url": null
+    },
+    {
+      "key": "iribquran|IRAN",
+      "name": "IRIB Quran",
+      "country": "Iran",
+      "source": "aria-plus",
+      "dead_reason": "HTTP 404",
+      "dead_url": "https://lenz.splus.ir/PLTV/88888888/224/3221226144/1.m3u8",
+      "triage_run_id": "20261221T120730Z-3060",
+      "also_in_run_id": null,
+      "candidates": [
+        {
+          "url": "https://ncdn.telewebion.ir/quran/live/playlist.m3u8",
+          "status": "offline",
+          "reason": "playlist only, HTTP 403"
+        }
+      ],
+      "decision": "dropped",
+      "decision_reason": "Dropped: candidate failed deep probe (playlist only, HTTP 403).",
+      "restored_url": null
+    },
+    {
+      "key": "stv|UK",
+      "name": "STV Ⓖ",
+      "country": "UK",
+      "source": "free-tv",
+      "dead_reason": "HTTP 400",
+      "dead_url": "https://csm-e-stv-eb.tls1.yospace.com/csm/live/139900483.m3u8",
+      "triage_run_id": "20261221T120730Z-3060",
+      "also_in_run_id": null,
+      "candidates": [
+        {
+          "url": "https://csm-e-stv-eb.tls1.yospace.com/csm/extlive/stv01,prd-ml-stv-edi-subs.m3u8",
+          "status": "offline",
+          "reason": "playlist only, HTTP 403"
+        }
+      ],
+      "decision": "dropped",
+      "decision_reason": "Dropped: candidate failed deep probe (playlist only, HTTP 403).",
+      "restored_url": null
+    },
+    {
+      "key": "tdp|INTERNATIONAL",
+      "name": "+tdp",
+      "country": "International",
+      "source": "tdtchannels",
+      "dead_reason": "HTTP 404",
+      "dead_url": "https://ztnr.rtve.es/ztnr/6712402.m3u8",
+      "triage_run_id": "20261221T120730Z-3060",
+      "also_in_run_id": null,
+      "candidates": [
+        {
+          "url": "https://ztnr.rtve.es/ztnr/6712411.m3u8",
+          "status": "offline",
+          "reason": "playlist only, HTTP 403"
+        }
+      ],
+      "decision": "dropped",
+      "decision_reason": "Dropped: candidate failed deep probe (playlist only, HTTP 403).",
+      "restored_url": null
+    },
+    {
+      "key": "la1canarias|SPAIN",
+      "name": "La 1 Canarias (720p) [Geo-blocked]",
+      "country": "Spain",
+      "source": "iptv-org",
+      "dead_reason": "quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-17T13:08:45Z)",
+      "dead_url": "https://rtvelivestream.rtve.es/rtvesec/can/la1_can_main.m3u8",
+      "triage_run_id": "20261221T120730Z-3060",
+      "also_in_run_id": null,
+      "candidates": [
+        {
+          "url": "https://rtvelivestream.rtve.es/rtvesec/can/la1_can_main_dvr.m3u8",
+          "status": "offline",
+          "reason": "playlist only, HTTP 403"
+        }
+      ],
+      "decision": "dropped",
+      "decision_reason": "Dropped: candidate failed deep probe (playlist only, HTTP 403).",
+      "restored_url": null
+    },
+    {
+      "key": "la1catalunya|SPAIN",
+      "name": "La 1 Catalunya (720p) [Geo-blocked]",
+      "country": "Spain",
+      "source": "iptv-org",
+      "dead_reason": "quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-17T13:08:45Z)",
+      "dead_url": "https://rtvelivestream.rtve.es/rtvesec/cat/la1_cat_main.m3u8",
+      "triage_run_id": "20261221T120730Z-3060",
+      "also_in_run_id": null,
+      "candidates": [
+        {
+          "url": "https://rtvelivestream.rtve.es/rtvesec/cat/la1_cat_main_dvr.m3u8",
+          "status": "offline",
+          "reason": "playlist only, HTTP 403"
+        }
+      ],
+      "decision": "dropped",
+      "decision_reason": "Dropped: candidate failed deep probe (playlist only, HTTP 403).",
+      "restored_url": null
+    },
+    {
+      "key": "tveinternacionaleuropa|INTERNATIONAL",
+      "name": "TVE Internacional Europa",
+      "country": "International",
+      "source": "tdtchannels",
+      "dead_reason": "quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-17T13:08:45Z)",
+      "dead_url": "https://rtvelivestream.rtve.es/rtvesec/int/tvei_eu_main_dvr.m3u8",
+      "triage_run_id": "20261221T120730Z-3060",
+      "also_in_run_id": null,
+      "candidates": [
+        {
+          "url": "https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_eu_main_dvr_1080.m3u8",
+          "status": "offline",
+          "reason": "playlist only, HTTP 403"
+        }
+      ],
+      "decision": "dropped",
+      "decision_reason": "Dropped: candidate failed deep probe (playlist only, HTTP 403).",
+      "restored_url": null
     }
-  ]
+  ],
+  "working": 0
 }

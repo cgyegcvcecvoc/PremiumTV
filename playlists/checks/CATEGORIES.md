@@ -1,25 +1,25 @@
 # Category and guide audit
 
-- **Rebuilt:** 2026-12-21 15:15 UTC (2026-12-21 10:15 AM EST)
+- **Rebuilt:** 2026-12-22 12:05 UTC (2026-12-22 07:05 AM EST)
 - **Channels in the main playlist:** 19550
 - **Channels in the category files:** 19506 (groups smaller than 3 stay in the main playlist only)
-- **With guide data:** 5993 (30.7%)
+- **With guide data:** 5983 (30.7%)
 - **Categories:** 142 groups (56 backup groups)
 
 ## Published category order
 
 | # | Category | Channels | With guide |
 |---|---|---:|---:|
-| 1 | Sports | 748 | 291 |
-| 2 | Sports Backups | 295 | 218 |
+| 1 | Sports | 748 | 292 |
+| 2 | Sports Backups | 295 | 219 |
 | 3 | Lifestyle | 619 | 212 |
 | 4 | Lifestyle Backups | 221 | 150 |
-| 5 | Fox Channels | 107 | 15 |
+| 5 | Fox Channels | 107 | 21 |
 | 6 | Fox Channels Backups | 17 | 17 |
 | 7 | CBS | 75 | 19 |
 | 8 | CBS Backups | 48 | 48 |
-| 9 | NBC | 124 | 42 |
-| 10 | NBC Backups | 37 | 33 |
+| 9 | NBC | 124 | 41 |
+| 10 | NBC Backups | 37 | 30 |
 | 11 | NBC Sports Channels | 8 | 6 |
 | 12 | NBC Sports Channels Backups | 5 | 5 |
 | 13 | Cartoons | 244 | 59 |
@@ -28,27 +28,27 @@
 | 16 | PBS Backups | 31 | 24 |
 | 17 | Game Shows | 41 | 21 |
 | 18 | Game Shows Backups | 51 | 41 |
-| 19 | International | 3136 | 488 |
+| 19 | International | 3136 | 484 |
 | 20 | International Backups | 381 | 152 |
-| 21 | News | 1149 | 279 |
-| 22 | News Backups | 410 | 242 |
+| 21 | News | 1149 | 290 |
+| 22 | News Backups | 410 | 241 |
 | 23 | Music | 1048 | 208 |
 | 24 | Music Backups | 289 | 164 |
-| 25 | Movies | 1005 | 292 |
-| 26 | Movies Backups | 357 | 251 |
+| 25 | Movies | 1005 | 286 |
+| 26 | Movies Backups | 357 | 245 |
 | 27 | Entertainment | 871 | 221 |
-| 28 | Entertainment Backups | 332 | 181 |
+| 28 | Entertainment Backups | 332 | 182 |
 | 29 | Religious | 650 | 78 |
 | 30 | Religious Backups | 90 | 27 |
 | 31 | United States | 646 | 288 |
 | 32 | United States Backups | 159 | 111 |
-| 33 | Documentary | 407 | 137 |
-| 34 | Documentary Backups | 174 | 115 |
+| 33 | Documentary | 407 | 136 |
+| 34 | Documentary Backups | 174 | 114 |
 | 35 | Europe | 405 | 66 |
 | 36 | Europe Backups | 10 | 3 |
 | 37 | Kids | 337 | 104 |
 | 38 | Kids Backups | 117 | 71 |
-| 39 | Asia | 263 | 63 |
+| 39 | Asia | 263 | 62 |
 | 40 | Asia Backups | 3 | 0 |
 | 41 | South America | 246 | 34 |
 | 42 | South America Backups | 7 | 0 |
@@ -56,7 +56,7 @@
 | 44 | United Kingdom Backups | 28 | 10 |
 | 45 | Series | 237 | 76 |
 | 46 | Series Backups | 208 | 177 |
-| 47 | Canada | 233 | 36 |
+| 47 | Canada | 233 | 35 |
 | 48 | Canada Backups | 43 | 15 |
 | 49 | North America | 163 | 10 |
 | 50 | North America Backups | 4 | 0 |
@@ -66,7 +66,7 @@
 | 54 | India | 131 | 25 |
 | 55 | India Backups | 30 | 13 |
 | 56 | LᴏᴄᴀʟNᴏᴡ: More Cities | 130 | 12 |
-| 57 | A&E Networks | 129 | 52 |
+| 57 | A&E Networks | 129 | 51 |
 | 58 | A&E Networks Backups | 110 | 80 |
 | 59 | Education | 123 | 10 |
 | 60 | Education Backups | 13 | 0 |
@@ -74,8 +74,8 @@
 | 62 | Culture Backups | 8 | 4 |
 | 63 | Legislative | 111 | 7 |
 | 64 | Legislative Backups | 4 | 1 |
-| 65 | Comedy | 110 | 30 |
-| 66 | Comedy Backups | 87 | 63 |
+| 65 | Comedy | 110 | 29 |
+| 66 | Comedy Backups | 87 | 62 |
 | 67 | Business | 72 | 30 |
 | 68 | Business Backups | 32 | 26 |
 | 69 | NZ | 62 | 1 |
@@ -88,8 +88,8 @@
 | 76 | Andalucía Backups | 4 | 0 |
 | 77 | En Español | 35 | 25 |
 | 78 | En Español Backups | 20 | 15 |
-| 79 | Local TV | 33 | 1 |
-| 80 | Local TV Backups | 4 | 1 |
+| 79 | Local TV | 33 | 2 |
+| 80 | Local TV Backups | 4 | 2 |
 | 81 | Family | 29 | 16 |
 | 82 | Family Backups | 10 | 9 |
 | 83 | Africa | 28 | 1 |
@@ -99,8 +99,8 @@
 | 87 | Reality Backups | 39 | 32 |
 | 88 | Cataluña | 21 | 0 |
 | 89 | CREATORS | 17 | 1 |
-| 90 | Crime | 16 | 10 |
-| 91 | Crime Backups | 18 | 14 |
+| 90 | Crime | 16 | 7 |
+| 91 | Crime Backups | 18 | 13 |
 | 92 | C. Valenciana | 15 | 1 |
 | 93 | Musicales | 14 | 0 |
 | 94 | Musicales Backups | 8 | 0 |
@@ -158,13 +158,13 @@
 | Playlist | Channels | Groups | Backups |
 |---|---:|---:|---:|
 | [`PremiumTV.m3u`](../PremiumTV.m3u) | 19550 | 164 | 4112 |
-| [`Priority_Channels.m3u`](../Priority_Channels.m3u) | 14 | 4 | 3 |
+| [`Priority_Channels.m3u`](../Priority_Channels.m3u) | 15 | 6 | 3 |
 
 ## Guide matching
 
 | Match | Channels |
 |---|---:|
-| already declared in the guide | 19564 (100.0%) |
+| already declared in the guide | 19565 (100.0%) |
 
 ## Channels with no schedule yet
 
