@@ -29,7 +29,7 @@ window.SITE_DATA = {
    "name": "Priority_Channels.m3u",
    "description": "Nickelodeon, NickToons, MeTV, MeTV Toons, NFL Network, NFL RedZone - verified links only.",
    "url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/Priority_Channels.m3u",
-   "count": 16
+   "count": 15
   },
   "usa": {
    "name": "categories/USA.m3u",
