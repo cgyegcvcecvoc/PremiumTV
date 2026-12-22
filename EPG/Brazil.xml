@@ -56,6 +56,8 @@
     <display-name>FashionTV (720p)</display-name>
     <display-name>BR - FashionTV</display-name>
     <display-name>FashionTV.br</display-name>
+    <display-name>FashionTV (Backup 1)</display-name>
+    <display-name>FashionTV</display-name>
     <icon src="https://iptv-epg.org/images/mJy6YPg2fdHgk4r6zd-SmbRs51VRVnpC_kwJ_zv7mgQ7l4yavlZjhkf28eAWyWsxlxP51_kRLY_2rIa6wukqzmUUdCkpMxX394o1ubkutqwsZg" />
   </channel>
   <channel id="FishTV.br@SD">
@@ -370,6 +372,10 @@
     <display-name>TVACritica.br</display-name>
     <icon src="https://i.imgur.com/j51rBro.png" />
   </channel>
+  <channel id="TVArapuan.br@SD">
+    <display-name>TV Arapuan (720p)</display-name>
+    <icon src="https://i.imgur.com/3395A2h.png" />
+  </channel>
   <channel id="TVBoqueirao.br@SD">
     <display-name>TV Boqueirão (720p)</display-name>
   </channel>
@@ -545,6 +551,7 @@
   <channel id="CINDIETV.br@HD">
     <display-name>CINDIE TV (1080p)</display-name>
     <display-name>CINDIE TV (Backup 1)</display-name>
+    <display-name>Cindie TV</display-name>
     <icon src="https://a.jsrdn.com/hls/23208/cindie-tv/logo_20250225_222520_68.png" />
   </channel>
   <channel id="Cinemax.br@SD">
@@ -783,10 +790,6 @@
   <channel id="TimesBrasil.br@SD">
     <display-name>Times Brasil (720p)</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Times_Brasil_CNBC_logo_2025.svg/960px-Times_Brasil_CNBC_logo_2025.svg.png" />
-  </channel>
-  <channel id="TVAFolha.br@SD">
-    <display-name>TV A Folha (720p)</display-name>
-    <icon src="https://i.imgur.com/I7XGMhj.png" />
   </channel>
   <channel id="TVBrusque.br@SD">
     <display-name>TV Brusque (720p)</display-name>
@@ -1527,13 +1530,6 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261222044000 +0000" stop="20261222064500 +0000" channel="ESPN4.br@HD">
-    <title>Famalicão x Porto - Ao Vivo</title>
-    <date>20261222</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
   <programme start="20261222064500 +0000" stop="20261222070000 +0000" channel="ESPN4.br@HD">
     <title>Momento ESPN</title>
     <date>20261222</date>
@@ -2079,13 +2075,6 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261222063000 +0000" stop="20261222064500 +0000" channel="CanalRural.br@SD">
-    <title>Interligados</title>
-    <date>20261222</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
   <programme start="20261222064500 +0000" stop="20261222070000 +0000" channel="CanalRural.br@SD">
     <title>Terra Pecuária</title>
     <date>20261222</date>
@@ -2491,15 +2480,6 @@
     <audio>
       <stereo>stereo</stereo>
     </audio>
-  </programme>
-  <programme start="20261222064000 +0000" stop="20261222064500 +0000" channel="FashionTV.br@SD">
-    <title>YouFashion</title>
-  </programme>
-  <programme start="20261222064500 +0000" stop="20261222065000 +0000" channel="FashionTV.br@SD">
-    <title>YouFashion</title>
-  </programme>
-  <programme start="20261222065000 +0000" stop="20261222065500 +0000" channel="FashionTV.br@SD">
-    <title>YouFashion</title>
   </programme>
   <programme start="20261222065500 +0000" stop="20261222070000 +0000" channel="FashionTV.br@SD">
     <title>YouFashion</title>
@@ -3475,13 +3455,6 @@
   </programme>
   <programme start="20261224123000 +0000" stop="20261224130000 +0000" channel="FishTV.br@SD">
     <title>Natureza Urbana</title>
-  </programme>
-  <programme start="20261222055000 +0000" stop="20261222065500 +0000" channel="Record.TV.br">
-    <title>Cidade Alerta</title>
-    <date>20261222</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
   </programme>
   <programme start="20261222065500 +0000" stop="20261222080000 +0000" channel="Record.TV.br">
     <title>Jornal da Record</title>
@@ -8805,13 +8778,6 @@
   <programme start="20261224120000 +0000" stop="20261224130000 +0000" channel="TVJustica.br@SD">
     <title>Sessão TST</title>
   </programme>
-  <programme start="20261222063000 +0000" stop="20261222064500 +0000" channel="WooHoo.br@SD">
-    <title>Woohoo Music</title>
-    <date>20261222</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
   <programme start="20261222064500 +0000" stop="20261222070000 +0000" channel="WooHoo.br@SD">
     <title>Check Point</title>
     <date>20261222</date>
@@ -10946,69 +10912,33 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261222061600 +0000" stop="20261222064200 +0000" channel="HBOPlus.br@SD">
-    <title>Um Tanto Familiar com Pedro Andrade</title>
-    <desc>O que acontece quando o desejo de ser pai ou mãe supera qualquer outro sonho? Pedro Andrade conhece Melissa, uma mulher que decidiu ter um filho sem estar em um relacionamento.</desc>
+  <programme start="20261222063100 +0000" stop="20261222070100 +0000" channel="HBOPlus.br@SD">
+    <title>Astronauta</title>
+    <desc>De volta à Terra, Pereira continua tomado por lembranças, sem saber o que é o passado e o que é presente. Enquanto isso, General Alvez e Cabral disputam o comando da BRASA.</desc>
     <date>20261222</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261222064200 +0000" stop="20261222065100 +0000" channel="HBOPlus.br@SD">
-    <title>Beekeeper: Rede de Vingança</title>
+  <programme start="20261222070100 +0000" stop="20261222093600 +0000" channel="HBOPlus.br@SD">
+    <title>Batman - O Cavaleiro das Trevas</title>
+    <desc>Com a ajuda do tenente Gordon e do promotor Havey Kent, Batman busca deter a vilania do Curinga, combater a corrupção e enfrentar a chegada na cidade do chefão do crime Salvatore Maroni.</desc>
     <date>20261222</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261222065100 +0000" stop="20261222083000 +0000" channel="HBOPlus.br@SD">
-    <title>Beekeeper: Rede de Vingança</title>
-    <desc>A tentativa brutal de vingança de um homem gera riscos para toda a nação depois que ele é revelado como sendo ex-agente de uma organização poderosa e clandestina conhecida como "Beekeepers".</desc>
+  <programme start="20261222093600 +0000" stop="20261222123600 +0000" channel="HBOPlus.br@SD">
+    <title>Batman</title>
+    <desc>Um assassino ameaça a elite de Gotham e chama a atenção do Batman. Com a investigação esquentando, ele precisará fazer aliados, revelar o culpado e trazer justiça em meio à corrupção.</desc>
     <date>20261222</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261222083000 +0000" stop="20261222083200 +0000" channel="HBOPlus.br@SD">
-    <title>Oobah Butler: Trapaças por um Futuro Melhor</title>
-    <desc>Intrigado pela fascinação que a realeza desperta, Oobah decide tornar-se príncipe e pede princesas de todo o mundo em casamento.</desc>
-    <date>20261222</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261222083200 +0000" stop="20261222090600 +0000" channel="HBOPlus.br@SD">
-    <title>Oobah Butler: Trapaças por um Futuro Melhor</title>
-    <date>20261222</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261222090600 +0000" stop="20261222091600 +0000" channel="HBOPlus.br@SD">
-    <title>O Fim da Rua</title>
-    <date>20261222</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261222091600 +0000" stop="20261222105200 +0000" channel="HBOPlus.br@SD">
-    <title>O Fim da Rua</title>
-    <desc>Uma família nos anos 80 começa a notar acontecimentos bizarros em sua vizinhança.</desc>
-    <date>20261222</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261222105200 +0000" stop="20261222110100 +0000" channel="HBOPlus.br@SD">
-    <title>Premonição 6: Laços de Sangue</title>
-    <date>20261222</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261222110100 +0000" stop="20261222125600 +0000" channel="HBOPlus.br@SD">
-    <title>Premonição 6: Laços de Sangue</title>
-    <desc>Atormentada por um pesadelo violento e recorrente, uma estudante universitária volta para casa em busca da única pessoa que pode ser capaz de quebrar o ciclo de morte e salvar sua família do terrível destino.</desc>
+  <programme start="20261222123600 +0000" stop="20261222140100 +0000" channel="HBOPlus.br@SD">
+    <title>Quando as Luzes se Apagam</title>
+    <desc>Quando pequena, Rebecca tinha muitos medos, especialmente quando as luzes se apagavam. Ela acreditava ser perseguida por uma mulher e anos mais tarde seu irmão mais novo começa a sofrer do mesmo problema.</desc>
     <date>20261222</date>
     <audio>
       <stereo>stereo</stereo>
@@ -11209,6 +11139,14 @@
   <programme start="20261224110000 +0000" stop="20261224124500 +0000" channel="HBOPlus.br@SD">
     <title>O Demônio dos Mares</title>
     <desc>Presos em uma plataforma em ruínas em Baja, uma família enfrenta um tubarão megalodonte vingativo.</desc>
+    <date>20261224</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261224124500 +0000" stop="20261224144500 +0000" channel="HBOPlus.br@SD">
+    <title>O Exorcismo de Emily Rose</title>
+    <desc>Emily é submetida a um exorcismo, que acaba resultando em sua morte. Começa então um interminável debate entre fé e ciência.</desc>
     <date>20261224</date>
     <audio>
       <stereo>stereo</stereo>
@@ -12238,69 +12176,41 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261222061600 +0000" stop="20261222064200 +0000" channel="HBO.br@HD">
-    <title>Um Tanto Familiar com Pedro Andrade</title>
-    <desc>O que acontece quando o desejo de ser pai ou mãe supera qualquer outro sonho? Pedro Andrade conhece Melissa, uma mulher que decidiu ter um filho sem estar em um relacionamento.</desc>
+  <programme start="20261224124500 +0000" stop="20261224131500 +0000" channel="HBOFamily.br@SD">
+    <title>HAPPILY EVER AFTER: FAIRY TALES FOR EVERY CHILD S1</title>
+    <desc>David Alan Grier is the voice of the giant-vanquishing tailor in this African version of the fairy tale. With James Earl Jones.</desc>
+    <date>20261224</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261222063100 +0000" stop="20261222070100 +0000" channel="HBO.br@HD">
+    <title>Astronauta</title>
+    <desc>De volta à Terra, Pereira continua tomado por lembranças, sem saber o que é o passado e o que é presente. Enquanto isso, General Alvez e Cabral disputam o comando da BRASA.</desc>
     <date>20261222</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261222064200 +0000" stop="20261222065100 +0000" channel="HBO.br@HD">
-    <title>Beekeeper: Rede de Vingança</title>
+  <programme start="20261222070100 +0000" stop="20261222093600 +0000" channel="HBO.br@HD">
+    <title>Batman - O Cavaleiro das Trevas</title>
+    <desc>Com a ajuda do tenente Gordon e do promotor Havey Kent, Batman busca deter a vilania do Curinga, combater a corrupção e enfrentar a chegada na cidade do chefão do crime Salvatore Maroni.</desc>
     <date>20261222</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261222065100 +0000" stop="20261222083000 +0000" channel="HBO.br@HD">
-    <title>Beekeeper: Rede de Vingança</title>
-    <desc>A tentativa brutal de vingança de um homem gera riscos para toda a nação depois que ele é revelado como sendo ex-agente de uma organização poderosa e clandestina conhecida como "Beekeepers".</desc>
+  <programme start="20261222093600 +0000" stop="20261222123600 +0000" channel="HBO.br@HD">
+    <title>Batman</title>
+    <desc>Um assassino ameaça a elite de Gotham e chama a atenção do Batman. Com a investigação esquentando, ele precisará fazer aliados, revelar o culpado e trazer justiça em meio à corrupção.</desc>
     <date>20261222</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261222083000 +0000" stop="20261222083200 +0000" channel="HBO.br@HD">
-    <title>Oobah Butler: Trapaças por um Futuro Melhor</title>
-    <desc>Intrigado pela fascinação que a realeza desperta, Oobah decide tornar-se príncipe e pede princesas de todo o mundo em casamento.</desc>
-    <date>20261222</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261222083200 +0000" stop="20261222090600 +0000" channel="HBO.br@HD">
-    <title>Oobah Butler: Trapaças por um Futuro Melhor</title>
-    <date>20261222</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261222090600 +0000" stop="20261222091600 +0000" channel="HBO.br@HD">
-    <title>O Fim da Rua</title>
-    <date>20261222</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261222091600 +0000" stop="20261222105200 +0000" channel="HBO.br@HD">
-    <title>O Fim da Rua</title>
-    <desc>Uma família nos anos 80 começa a notar acontecimentos bizarros em sua vizinhança.</desc>
-    <date>20261222</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261222105200 +0000" stop="20261222110100 +0000" channel="HBO.br@HD">
-    <title>Premonição 6: Laços de Sangue</title>
-    <date>20261222</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261222110100 +0000" stop="20261222125600 +0000" channel="HBO.br@HD">
-    <title>Premonição 6: Laços de Sangue</title>
-    <desc>Atormentada por um pesadelo violento e recorrente, uma estudante universitária volta para casa em busca da única pessoa que pode ser capaz de quebrar o ciclo de morte e salvar sua família do terrível destino.</desc>
+  <programme start="20261222123600 +0000" stop="20261222140100 +0000" channel="HBO.br@HD">
+    <title>Quando as Luzes se Apagam</title>
+    <desc>Quando pequena, Rebecca tinha muitos medos, especialmente quando as luzes se apagavam. Ela acreditava ser perseguida por uma mulher e anos mais tarde seu irmão mais novo começa a sofrer do mesmo problema.</desc>
     <date>20261222</date>
     <audio>
       <stereo>stereo</stereo>
@@ -12506,8 +12416,13 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261222045500 +0000" stop="20261222065800 +0000" channel="HBOMundi.br@SD">
-    <title>A Outra História Americana</title>
+  <programme start="20261224124500 +0000" stop="20261224144500 +0000" channel="HBO.br@HD">
+    <title>O Exorcismo de Emily Rose</title>
+    <desc>Emily é submetida a um exorcismo, que acaba resultando em sua morte. Começa então um interminável debate entre fé e ciência.</desc>
+    <date>20261224</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
   <programme start="20261222065800 +0000" stop="20261222090000 +0000" channel="HBOMundi.br@SD">
     <title>Spencer</title>
@@ -12604,9 +12519,6 @@
   </programme>
   <programme start="20261224114500 +0000" stop="20261224141400 +0000" channel="HBOMundi.br@SD">
     <title>Hook - A Volta do Capitão Gancho</title>
-  </programme>
-  <programme start="20261222044500 +0000" stop="20261222064200 +0000" channel="HBOPop.br@SD">
-    <title>As Branquelas</title>
   </programme>
   <programme start="20261222064200 +0000" stop="20261222090000 +0000" channel="HBOPop.br@SD">
     <title>Garota, Interrompida</title>
@@ -12712,14 +12624,6 @@
   </programme>
   <programme start="20261224113000 +0000" stop="20261224133000 +0000" channel="HBOPop.br@SD">
     <title>Assassino por Acaso</title>
-  </programme>
-  <programme start="20261222052000 +0000" stop="20261222065000 +0000" channel="HBOSignature.br@SD">
-    <title>THE IMMORTAL LIFE OF HENRIETTA LACKS</title>
-    <desc>Based on the book of the same name, this HBO Original film tells the true story of a woman whose cells were used to create the first immortal human cell line.</desc>
-    <date>20261222</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
   </programme>
   <programme start="20261222065000 +0000" stop="20261222081500 +0000" channel="HBOSignature.br@SD">
     <title>A DANGEROUS SON</title>
@@ -15545,13 +15449,6 @@
   <programme start="20261224103000 +0000" stop="20261225000000 +0000" channel="RecordNews.br">
     <title>Aldeia News</title>
     <date>20261224</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261222060900 +0000" stop="20261222065500 +0000" channel="AnimalPlanet.br@HD">
-    <title>Dra. Dee: Veterinária do Alasca</title>
-    <date>20261222</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
