@@ -138,7 +138,7 @@ jobs:
           ls -la android/app/src/main/assets/bundle
 
       - name: Set up Gradle
-        uses: gradle/actions/setup-gradle@v5
+        uses: gradle/actions/setup-gradle@v6
 
       - name: Build the debug APK
         id: gradle
