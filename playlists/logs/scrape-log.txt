@@ -1,23 +1,23 @@
 ========================================================================================
 PREMIUMTV1 SCRAPER RUN LOG (.TXT)
 ========================================================================================
-Run ID:                  20261221T071836Z-3378
-Run Label:               8:17 PM recheck (recheck)
-Started (UTC):           2026-12-21T07:18:36Z
-Finished (UTC):          2026-12-21T07:28:19Z
-Local Time (New York):   2026-12-21 02:28 AM EST
-Duration:                583.56 seconds
+Run ID:                  20261221T120730Z-3060
+Run Label:               11:29 PM overnight recheck (recheck)
+Started (UTC):           2026-12-21T12:07:30Z
+Finished (UTC):          2026-12-21T12:15:51Z
+Local Time (New York):   2026-12-21 07:15 AM EST
+Duration:                501.21 seconds
 Outcome Status:          WARNING
 Link Check Completed:    True
 Player Playlist Updated: YES
-Total Input Entries:     38656
-Total Unique URLs:       28300
-Confirmed Working:       19096
-Confirmed Dead:          2855
-Unverified:              6349
-Log Edits (vs PremiumTV_all.m3u): +477 added / -475 removed
+Total Input Entries:     38620
+Total Unique URLs:       28273
+Confirmed Working:       19013
+Confirmed Dead:          2768
+Unverified:              6492
+Log Edits (vs PremiumTV_all.m3u): +477 added / -477 removed
 Countries Separated:     182 country playlists in playlists/countries/
-A&E Working Channels:    244 / 307 unique links (playlists/AE_Channels.m3u)
+A&E Working Channels:    236 / 301 unique links (playlists/AE_Channels.m3u)
 
 ----------------------------------------------------------------------------------------
 1. PLAYLIST SOURCES
@@ -25,79 +25,71 @@ A&E Working Channels:    244 / 307 unique links (playlists/AE_Channels.m3u)
 Source                     Status           Entries   Unique  Overlap  Working     Dead  Unverif
 -----------------------------------------------------------------------------------------------
 local-channels             ok                     5        5        1        5        0        0
-priority-channels          ok                    16       16       11       12        2        0
+priority-channels          ok                    16       16       11       13        3        0
 ae-networks                ok                    51       51       20       46        2        0
 curated-channels           ok                     5        5        3        4        1        0
-aria                       ok                   216      204      204      148        5       51
-aria-plus                  ok                  2048     1991      324      464      236      333
-doms9                      ok                   450      448      110      146       63      226
+aria                       ok                   216      204      204      147        5       52
+aria-plus                  ok                  2048     1991      323      422      235      387
+doms9                      ok                   450      448      110      136       72      230
 doms9-events               disabled               0        0        0        0        0        0
-xtemus                     ok                   236      236        0       31      173        3
-iptv-org                   ok                 11593    11593     6077     8416     1096      941
-free-tv                    ok                  2202     2178      912     1216      415      220
+xtemus                     ok                   236      236        0       31       50        3
+iptv-org                   ok                 11593    11593     6074     8416     1073      942
+free-tv                    ok                  2202     2178      912     1215      396      222
 eja-tv-feed                not_configured         0        0        0        0        0        0
 stepdaddylivehd-instance   not_configured         0        0        0        0        0        0
 dlive-sx-feed              not_configured         0        0        0        0        0        0
 pluto-us                   ok                   477      477        0      477        0        0
 aria-overseas              ok                    41       41       22       40        1        0
-vbskycn-iptv               ok                   330      328       10      296        4        3
-m3upt                      ok                   457      457       93      355       75       11
-tdtchannels                ok                   575      575      284      411       88       62
-nexonic-iptv               ok                  4686     4686     4301     4184      209      250
-samsung-tv-plus            ok                  2708     2708       29     2338      168      202
-plex-live                  ok                  2888     2888        0      911      374        0
+vbskycn-iptv               ok                   311      309       12      287        0        3
+m3upt                      ok                   457      457       93      357       72       11
+tdtchannels                ok                   575      575      284      412       87       63
+nexonic-iptv               ok                  4689     4689     4304     4194      189      254
+samsung-tv-plus            ok                  2708     2708       29     2334      168      206
+plex-live                  ok                  2888     2888        0      903      445        0
 roku-channel               ok                   258      258        4      258        0        0
 tubi-live                  ok                   177      177        2       38        0      139
 localnow                   ok                   542      542        0      538        0        0
-vizio-watchfree            ok                   482      478        0      469        8        0
+vizio-watchfree            ok                   482      478        0      468        8        1
 lg-channels                ok                   201      183        7      179        4        0
-BDIX-IPTV                  ok                  1610     1610      808     1448      128       31
-VIP-m3u-playlist           ok                   219      215      178      208        7        0
-israel-tv-plus             ok                   477      468      359      397       11       58
+BDIX-IPTV                  ok                  1590     1590      794     1409      135       32
+VIP-m3u-playlist           ok                   219      215      178      207        8        0
+israel-tv-plus             ok                   477      468      359      390       13       62
 matthuisman-mjh            ok                   278      278       35      207       27       44
-openstream                 ok                  5428     5428     3281     4938      332       25
+openstream                 ok                  5428     5428     3281     4961      311       25
 
 ----------------------------------------------------------------------------------------
-2. A&E AND A+E NETWORKS CHANNELS (244 WORKING / 307 UNIQUE)
+2. A&E AND A+E NETWORKS CHANNELS (236 WORKING / 301 UNIQUE)
 ----------------------------------------------------------------------------------------
-  [WORKING] [USA] FYI (1080p) -> https://chunk.tvnow247.today/api/proxy/playlist?token=%5Bredacted%5D
   [WORKING] [USA] Home.Made.Nation (Backup 3) -> https://aenetworks.global.transmit.live/hls/68b729088da3641997c664b0/v1/aenetworks_ae_1/lg_us/latest/main/hls/playlist.m3u8
   [WORKING] [International] Tiny House Nation (Backup 1) -> https://aenetworks.global.transmit.live/hls/68b780622bcf083f5d65623d/v1/aenetworks_tinyhousenation_1/lg_us/latest/main/hls/playlist.m3u8
-  [WORKING] [USA] Alaska State Troopers (Backup 2) -> https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6a024c8e981d28c38fb16f21/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
-  [WORKING] [USA] Alaska State Troopers (Backup 3) -> https://jmp2.uk/stvp-US1900023QQ
-  [WORKING] [USA] Crime 360 (Backup 5) -> https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-5f74cf7effbe690040689f41/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
+  [WORKING] [USA] Alaska State Troopers (Backup 2) -> https://jmp2.uk/stvp-US1900023QQ
   [WORKING] [USA] A&E Latin America (Backup 2) -> https://cdnbarinas.tvzamora.com/aye/index.m3u8
-  [WORKING] [USA] Live PD Greatest Shifts (Backup 2) -> https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-698a79b4c2d4abeac5f2ce1f/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
-  [WORKING] [USA] Live PD Greatest Shifts (Backup 4) -> https://jmp2.uk/stvp-US900059YT
+  [WORKING] [USA] Live PD Greatest Shifts (Backup 3) -> https://jmp2.uk/stvp-US900059YT
   [WORKING] [USA] Alone By History -> https://jmp2.uk/stvp-USBD27000156I
   [WORKING] [USA] American Pickers by History -> https://jmp2.uk/stvp-USBD3500041ZF
-  [WORKING] [USA] American Pickers Plus (Backup 1) -> https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6ae284312db2c23c6e881095/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
-  [WORKING] [USA] Ax Men (Backup 6) -> https://jmp2.uk/stvp-USBB5200020Z0
-  [WORKING] [USA] Ax Men (Backup 5) -> https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-63c1ec0e0aa23f984207af82/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
+  [WORKING] [USA] Ax Men (Backup 5) -> https://jmp2.uk/stvp-USBB5200020Z0
   [WORKING] [USA] Biography: The Icons -> https://jmp2.uk/stvp-US26000201N
-  [WORKING] [USA] Chaos on Cam (Backup 1) -> https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-67be3cc41a98aab3729899ba/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
-  [WORKING] [USA] Classic Car Auctions (Backup 1) -> https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-67c614985908ba2cc8775bf5/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
-  [WORKING] [USA] Cold Case Files (Backup 8) -> https://jmp2.uk/stvp-USBC390002256
-  [WORKING] [USA] Crime ThrillHer (Backup 3) -> https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-63c97b45187b3c9f3581fdfb/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
-  [WORKING] [USA] Crime ThrillHer (Backup 4) -> https://jmp2.uk/stvp-USBB52000236D
-  [WORKING] [USA] Crimes Cults Killers (Backup 3) -> https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-63c97410187b3c9f3581fdf4/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
-  [WORKING] [USA] Crimes Cults Killers (Backup 4) -> https://jmp2.uk/stvp-USBB5200022PY
-  [WORKING] [USA] Dance Moms (Backup 3) -> https://jmp2.uk/stvp-USBC3900021HS
+  [WORKING] [USA] Cold Case Files (Backup 7) -> https://jmp2.uk/stvp-USBC390002256
+  [WORKING] [USA] Crime ThrillHer (Backup 3) -> https://jmp2.uk/stvp-USBB52000236D
+  [WORKING] [USA] Crimes Cults Killers (Backup 3) -> https://jmp2.uk/stvp-USBB5200022PY
+  [WORKING] [USA] Dance Moms -> https://jmp2.uk/stvp-USBC3900021HS
   [WORKING] [USA] Deal Zone (Backup 3) -> https://jmp2.uk/stvp-USBB52000246M
-  [WORKING] [USA] Dog the Bounty Hunter (Backup 5) -> https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-66428faa5116d565e63ae32a/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
   [WORKING] [USA] Dog the Bounty Hunter (Backup 6) -> https://jmp2.uk/stvp-US900002IH
   [WORKING] [USA] Dog the Bounty Hunter (UK) -> https://amg00276-amg00276c11-samsung-gb-3484.playouts.now.amagi.tv/playlist.m3u8
   [WORKING] [USA] Duck Dynasty (Backup 4) -> https://jmp2.uk/stvp-USBC4400002GF
-  [WORKING] [USA] Duck Dynasty (Backup 3) -> https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-63f688faf615dc7d3f9071f7/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
   [WORKING] [USA] Flipping Nation (Backup 1) -> https://jmp2.uk/stvp-USBD4200008RS
   [WORKING] [USA] History 2 Latin America (Backup 1) -> https://cdnbarinas.tvzamora.com/history2/index.m3u8
   [WORKING] [USA] History 2 Latin America (Brazil) -> https://cdn-6.nxplay.com.br/HISTORY_2/index.m3u8
   [WORKING] [USA] History 365 -> https://jmp2.uk/stvp-USBD35000428O
   [WORKING] [USA] History Latin America (Backup 1) -> https://cdnbarinas.tvzamora.com/history/index.m3u8
+  [WORKING] [USA] History's Mysteries -> https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6ae285042db2c23c6e881097/?X-Plex-Token=kmvy52C7837vyZMvTGW5
+  [WORKING] [USA] History & Warfare -> https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-635c5c6ac3585aefbd236576/?X-Plex-Token=kmvy52C7837vyZMvTGW5
   [WORKING] [USA] History & Warfare Now (Backup 1) -> https://jmp2.uk/stvp-USBD1200009JI
   [WORKING] [USA] Hoarders (Backup 1) -> https://jmp2.uk/stvp-USBD4200009Y4
+  [WORKING] [USA] Home.Made.Nation (Backup 6) -> https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-5f74cf82ffbe690040689f47/?X-Plex-Token=kmvy52C7837vyZMvTGW5
   [WORKING] [USA] Home.Made.Nation (Backup 8) -> https://jmp2.uk/stvp-USAJ3000006X5
   [WORKING] [USA] I Survived... (Backup 1) -> https://jmp2.uk/stvp-USBD1700008H9
+  [WORKING] [USA] Ice Road Truckers -> https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-63c97610187b3c9f3581fdf6/?X-Plex-Token=kmvy52C7837vyZMvTGW5
   [WORKING] [USA] Ice Road Truckers (Backup 4) -> https://jmp2.uk/stvp-USBB520002173
   [WORKING] [USA] Intervention by A&E -> https://jmp2.uk/stvp-USBD3500040WX
   [WORKING] [USA] Lifetime Cine Selecto -> https://jmp2.uk/stvp-US19000247F
@@ -105,17 +97,19 @@ openstream                 ok                  5428     5428     3281     4938  
   [WORKING] [USA] Lifetime Latin America (Backup 1) -> https://cdnbarinas.tvzamora.com/lifetime/index.m3u8
   [WORKING] [USA] Lifetime Movies: Love & Drama (Backup 2) -> https://jmp2.uk/stvp-US1600002OK
   [WORKING] [USA] Live PD Presents (Backup 4) -> https://jmp2.uk/stvp-US160000159
+  [WORKING] [USA] Modern Innovations (Backup 1) -> https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-67ae8ad1a9b2dfa7f83e17d6/?X-Plex-Token=kmvy52C7837vyZMvTGW5
+  [WORKING] [USA] Modern Marvels by History -> https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-63c97da7187b3c9f3581fdfd/?X-Plex-Token=kmvy52C7837vyZMvTGW5
   [WORKING] [USA] Modern Marvels (Backup 5) -> https://jmp2.uk/stvp-USBB5200025DO
   [WORKING] [USA] Mysteries Xplored (Backup 2) -> https://jmp2.uk/stvp-USBB5200028MM
+  [WORKING] [USA] Pawn Stars Plus (Backup 1) -> https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6ae282fe73700d3e4f499bf3/?X-Plex-Token=kmvy52C7837vyZMvTGW5
   [WORKING] [USA] Perform (Backup 2) -> https://jmp2.uk/stvp-USBB520002604
+  [WORKING] [USA] Perform (Backup 1) -> https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-63c1ddfaf0f132afc3afbaae/?X-Plex-Token=kmvy52C7837vyZMvTGW5
   [WORKING] [USA] Storage Wars: LA -> https://jmp2.uk/stvp-USBD1700006T2
-  [WORKING] [USA] The First 48 (Backup 7) -> https://jmp2.uk/stvp-US3300011V9
-  [WORKING] [USA] VICE -> https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-62c47062085f5c338b9c6360/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
-  [WORKING] [USA] VICE (Backup 1) -> https://jmp2.uk/stvp-USBB1900006NY
+  [WORKING] [USA] The First 48 (Backup 6) -> https://jmp2.uk/stvp-US3300011V9
+  [WORKING] [USA] VICE -> https://jmp2.uk/stvp-USBB1900006NY
   [WORKING] [USA] VICE TV (Backup 1) -> https://vicetv-vicefast1-firetv.amagi.tv/playlist.m3u8
   [WORKING] [USA] Witness to Justice (Backup 2) -> https://jmp2.uk/stvp-US700010XK
-  [WORKING] [USA] Xtreme Outdoor by HISTORY -> https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-5f74cf7effbe690040689f3e/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
-  [WORKING] [USA] Xtreme Outdoor (Backup 3) -> https://jmp2.uk/stvp-USAK3508706A
+  [WORKING] [USA] Xtreme Outdoor Presented by HISTORY -> https://jmp2.uk/stvp-USAK3508706A
   [WORKING] [Russia] ANTENNA History Movies -> https://live.antenna-tv.com/istoriya/index.m3u8
   [WORKING] [USA] 60 Days In by A&E (1080p) -> https://jmp2.uk/stvp-USBD42000073E
   [WORKING] [USA] A&E Latin America Brazil (720p) -> http://79.127.238.228:14551
@@ -129,7 +123,6 @@ openstream                 ok                  5428     5428     3281     4938  
   [WORKING] [Canada] Ax Men -> https://jmp2.uk/stvp-CA900009VP
   [WORKING] [Canada] Dance Moms -> https://jmp2.uk/stvp-CA900005B8
   [WORKING] [Canada] Dog the Bounty Hunter -> https://jmp2.uk/stvp-CA900006X7
-  [WORKING] [Canada] Duck Dynasty -> https://jmp2.uk/stvp-CA9000118M
   [WORKING] [Canada] Flipping Nation -> https://jmp2.uk/stvp-CA900008L6
   [WORKING] [Canada] History & Warfare -> https://jmp2.uk/stvp-CA600001C3
   [WORKING] [Canada] Intervention -> https://jmp2.uk/stvp-CA9000027P
@@ -168,7 +161,7 @@ openstream                 ok                  5428     5428     3281     4938  
   [WORKING] [USA] Duck Dynasty (1080p) -> https://amg00276-amg00276c2-samsung-gb-3485.playouts.now.amagi.tv/playlist.m3u8
   [WORKING] [USA] Home.Made.Nation (1080p) -> https://3cfa9d89.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fTGl2ZWx5UGxhY2VfSExT/playlist.m3u8
   [WORKING] [International] Lifetime Love & Drama -> https://jmp2.uk/rok-8d8befc9060e861eb1bdd5b21c0403b3.m3u8
-  [WORKING] [USA] Crime 360 (Backup 10) -> https://live-manifest.production-public.tubi.io/live/520220a7-f8c9-488b-b311-0654a1d3c1b8/playlist.m3u8
+  [WORKING] [USA] Crime 360 (Backup 9) -> https://live-manifest.production-public.tubi.io/live/520220a7-f8c9-488b-b311-0654a1d3c1b8/playlist.m3u8
   [WORKING] [International] Ax Men (Backup 4) -> https://live-manifest.production-public.tubi.io/live/f5cdc6d4-6e9b-4a1a-8d5c-07759cd27389/playlist.m3u8
   [WORKING] [International] Ice Road Truckers (Backup 3) -> https://live-manifest.production-public.tubi.io/live/ce30e46c-100c-40e3-9dc6-7e9a71f7cf44/playlist.m3u8
   [WORKING] [International] 24 Hours in A&E -> https://i.mjh.nz/.r/cas39-fast.m3u8
@@ -177,9 +170,9 @@ openstream                 ok                  5428     5428     3281     4938  
   [WORKING] [USA] 60 Days In (Backup 1) -> https://d2b8jic9gadlvy.cloudfront.net/v1/aenetworks_60daysin_1/samsungheadend_us/latest/main/hls/playlist.m3u8
   [WORKING] [International] Alaska State Troopers (Backup 1) -> https://bdddaddb.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fQWxhc2thU3RhdGVUcm9vcGVyc19ITFM/playlist.m3u8?ads.wurl_channel=2181&ads.wurl_name=AlaskaStateTroopers&ads.coppa=0&ads.psid=%7BADID%7D&ads.targetopt=%7BTARGETOPT%7D&ads.us_privacy=%7BUSPRIVACY%7D&ads.ifa_type=%7BIFATYPE%7D&ads.lmt=%7BLMT%7D&ads.app_bundle=%7BAPP_BUNDLE%7D&ads.app_name=%7BAPP_NAME%7D&ads.app_store_url=%7BAPP_STORE_URL%7D&ads.url=%7BDOMAIN%7D&ads.w=%7BWIDTH%7D&ads.h=%7BHEIGHT%7D&ads.device_make=%7BDEVICE_MAKE%7D&ads.vizio_network_name=%7BVIZIO_NETWORK_NAME%7D&ads.vizdartoken=eyJhdWQiOiI5OCIsIndmcGNpZCI6NDk4OTk2MzIwNn0
   [WORKING] [USA] Crime 360 (Backup 3) -> https://aenetworks.global.transmit.live/hls/68b76f7c793640e982cd670c/v1/aenetworks_crime360_1/lg_us/latest/main/hls/playlist.m3u8
-  [WORKING] [USA] Crime 360 (Backup 8) -> https://jmp2.uk/plu-6000a5a9e767980007b497ca.m3u8
-  [WORKING] [USA] Crime 360 (Backup 9) -> https://jmp2.uk/plu-657880c46e4f6a00087404d0.m3u8
-  [WORKING] [USA] Crime 360 (Backup 6) -> https://f82e592c.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fQ3JpbWUzNjBfSExT/playlist.m3u8
+  [WORKING] [USA] Crime 360 (Backup 7) -> https://jmp2.uk/plu-6000a5a9e767980007b497ca.m3u8
+  [WORKING] [USA] Crime 360 (Backup 8) -> https://jmp2.uk/plu-657880c46e4f6a00087404d0.m3u8
+  [WORKING] [USA] Crime 360 (Backup 5) -> https://f82e592c.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fQ3JpbWUzNjBfSExT/playlist.m3u8
   [WORKING] [USA] A&E Latin America (1080p) -> http://138.121.15.230:9002/A&E/index.m3u8
   [WORKING] [USA] A&E Latin America (Backup 1) -> http://190.93.224.42/AYE/index.m3u8
   [WORKING] [Brazil] A&E Latin America Brazil (720p) -> http://170.83.16.50/AeE/index.m3u8
@@ -191,10 +184,10 @@ openstream                 ok                  5428     5428     3281     4938  
   [WORKING] [USA] Ax Men by History / A&E (720p) -> https://d3kx0b11i5yg0n.cloudfront.net/v1/aenetworks_axmen_1/samsungheadend_us/latest/main/hls/playlist.m3u8
   [WORKING] [Germany] Ax Men - Die Holzfäller -> https://jmp2.uk/stvp-DE46000025H
   [WORKING] [USA] Chaos on Cam by A&E (LG) -> https://amg00276-aenetwork-amg00276c25-lg-us-7267.playouts.now.amagi.tv/playlist/amg00276-aetelevisionnetworksfast-chaoscam-lgus/playlist.m3u8
-  [WORKING] [USA] Chaos on Cam (Backup 2) -> https://jmp2.uk/rok-99e44ea6699928b32c444dce774b9b32.m3u8
+  [WORKING] [USA] Chaos on Cam (Backup 1) -> https://jmp2.uk/rok-99e44ea6699928b32c444dce774b9b32.m3u8
   [WORKING] [International] Classic Car Auctions by History -> https://amg00276-amg00276c52-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg00276-amg00276c52-amgplt0022/playlist.m3u8?app_name=%7BAPP_NAME%7D&device_make=%7BDEVICE_MAKE%7D&iu=%7BIU%7D&vizio_network_name=%7BVIZIO_NETWORK_NAME%7D&dnt=%7BDNT%7D&gpp_sid=%7BGPP_SID%7D&lmt=%7BLMT%7D&coppa=%7BCOPPA%7D&ic=%7BIC%7D&idtype=%7BIDTYPE%7D&prodq=%7BPRODQ%7D&schain=%7BSCHAIN%7D&url=%7BDOMAIN%7D&w=%7BWIDTH%7D&us_privacy=%7BUSPRIVACY%7D&ad_pos=%7BAD_POS%7D&gpp=%7BGPP%7D&h=%7BHEIGHT%7D&is_lat=%7BIS_LAT%7D&pod_ad_slots=%7BPOD_AD_SLOTS%7D&skip=%7BSKIPPABLE%7D&tv_ad_id=%7BTV_AD_ID%7D&app_bundle=%7BAPP_BUNDLE%7D&app_store_url=%7BAPP_STORE_URL%7D&content_livestream=%7BCONTENT_LIVESTREAM%7D&did=%7BADID%7D&ifa_type=%7BIFATYPE%7D&vizdartoken=eyJhdWQiOiI5MyIsIndmcGNpZCI6NTAwNjE2ODUxNn0
   [WORKING] [USA] Cold Case Files (Backup 1) -> http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5c37d6712de254456f7ec340/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c280715-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=fd8b3bcc-fbd9-4795-b86b-dfb2b2c8addd
-  [WORKING] [USA] Cold Case Files (Backup 7) -> https://jmp2.uk/plu-5c37d6712de254456f7ec340.m3u8
+  [WORKING] [USA] Cold Case Files (Backup 6) -> https://jmp2.uk/plu-5c37d6712de254456f7ec340.m3u8
   [WORKING] [USA] Cold Case Files (Backup 3) -> https://amg00276-amg00276c3-vizio-us-4063.playouts.now.amagi.tv/playlist/amg00276-aetelevisionnetworksfast-coldcasefiles-vizious/playlist.m3u8
   [WORKING] [USA] Crime 360 (1080p) -> https://dbrb49pjoymg4.cloudfront.net/10001/99951471/hls/playlist.m3u8?ads.xumo_channelId=99951471&ads.xumo_streamId=99951471&ads.channelId=99951471&ads.channelName=AECrime360byAE_us&ads.caid=AECrime360byAE&ads.csid=xumo_%5BPLATFORM%5D_AECrime360byAE_ssai&ads._fw_coppa=0&ads.xumo_contentId=4317&ads.xumo_contentName=AECrime360byAE&ads.xumo_providerId=4317&ads.xumo_providerName=AECrime360byAE&ads.appName=XumoPlay
   [WORKING] [USA] Crime 360 (Backup 1) -> https://94a3e237.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0NyaW1lMzYwX0hMUw/playlist.m3u8
@@ -243,16 +236,15 @@ openstream                 ok                  5428     5428     3281     4938  
   [WORKING] [USA] Pluto TV History (Backup 2) -> http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5d767b1c126c65d0a307355f/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=84aea081-4b92-11ef-aece-533610f1ea34&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=8d66523d-c59b-4354-aedb-17d13edf0d26
   [WORKING] [USA] Pluto TV History (Backup 3) -> http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5d767b1c126c65d0a307355f/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=bc855317-4b91-11ef-8a44-83c5e90e038f&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=4501eafa-6139-46c8-821f-a9a1465f54b4
   [WORKING] [USA] Pluto TV History (Backup 4) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5a4d35dfa5c02e717a234f86/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=39.0300&deviceLon=-77.4900&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
-  [WORKING] [USA] Storage Wars (Backup 5) -> https://jmp2.uk/plu-6887aaf4e3703b7d42b71a1e.m3u8
-  [WORKING] [USA] Storage Wars (Backup 6) -> https://jmp2.uk/rok-091bf303c7fd2bc2ec6683b1dbbadae1.m3u8
+  [WORKING] [USA] Storage Wars (Backup 4) -> https://jmp2.uk/plu-6887aaf4e3703b7d42b71a1e.m3u8
+  [WORKING] [USA] Storage Wars (Backup 5) -> https://jmp2.uk/rok-091bf303c7fd2bc2ec6683b1dbbadae1.m3u8
   [WORKING] [USA] Storage Wars by A&E (Vizio) -> https://4f756c5c.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fU3RvcmFnZVdhcnNfSExT/playlist.m3u8
   [WORKING] [USA] Storage Wars (Backup 3) -> https://dbrb49pjoymg4.cloudfront.net/10001/99951475/hls/playlist.m3u8?ads.xumo_channelId=99951475&ads.xumo_streamId=99951475&ads.channelId=99951475&ads.channelName=AEStorageWars_us&ads.caid=AEStorageWars&ads.csid=xumo_%5BPLATFORM%5D_AEStorageWars_ssai&ads._fw_coppa=0&ads.xumo_contentId=4321&ads.xumo_contentName=AEStorageWars&ads.xumo_providerId=4321&ads.xumo_providerName=AEStorageWars&ads.appName=XumoPlay
-  [WORKING] [USA] The First 48 (Backup 5) -> https://jmp2.uk/plu-6887aaade3703b7d42b64be8.m3u8
-  [WORKING] [USA] The First 48 (Backup 6) -> https://jmp2.uk/rok-add7a09bd437e6598057a7c7fc55a81d.m3u8
+  [WORKING] [USA] The First 48 (Backup 4) -> https://jmp2.uk/plu-6887aaade3703b7d42b64be8.m3u8
+  [WORKING] [USA] The First 48 (Backup 5) -> https://jmp2.uk/rok-add7a09bd437e6598057a7c7fc55a81d.m3u8
   [WORKING] [USA] The First 48 by A&E (Vizio) -> https://9cf535ad.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fRmlyc3Q0OF9ITFM/playlist.m3u8
   [WORKING] [USA] The First 48 (Backup 3) -> https://dbrb49pjoymg4.cloudfront.net/10001/99951490/hls/playlist.m3u8?ads.xumo_channelId=99951490&ads.xumo_streamId=99951490&ads.channelId=99951490&ads.channelName=AETheFirst48_us&ads.caid=AETheFirst48&ads.csid=xumo_%5BPLATFORM%5D_AETheFirst48_ssai&ads._fw_coppa=0&ads.xumo_contentId=4330&ads.xumo_contentName=AETheFirst48&ads.xumo_providerId=4330&ads.xumo_providerName=AETheFirst48&ads.appName=XumoPlay
   [WORKING] [USA] TVS Hollywood History (582p) -> https://rpn.bozztv.com/gusa/gusa-tvshollywoohistory/index.m3u8
-  [WORKING] [USA] VICE TV -> http://23.237.104.106:8080/USA_VICETV/index.m3u8
   [WORKING] [USA] Witness to Justice (Backup 1) -> https://dxwldsv8fdzik.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-l2dz2a7mdvmzc/v1/aenetworks_witnesstojustice_1/samsungheadend_us/latest/main/hls/playlist.m3u8
   [WORKING] [USA] Witness to Justice by A&E (720p) -> https://dxwldsv8fdzik.cloudfront.net/v1/aenetworks_witnesstojustice_1/samsungheadend_us/latest/main/hls/playlist.m3u8
   [WORKING] [UK] World War TV by A+E Networks (Rakuten UK) -> https://aenetworks-worldwartv-rakuten.amagi.tv/playlist.m3u8
@@ -280,9 +272,9 @@ openstream                 ok                  5428     5428     3281     4938  
   [WORKING] [International] UnXplained Zone (Backup 2) -> https://aenetworks.global.transmit.live/hls/68b782252bcf083f5d656241/v1/aenetworks_unxplainedzone_1/lg_us/latest/main/hls/playlist.m3u8
   [WORKING] [International] Xtreme Outdoor (Backup 2) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/6000a6f4c3f8550008fc9b91/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=39.0300&deviceLon=-77.4900&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
   [WORKING] [International] A&E Alaska State Troopers -> https://aenetworks.global.transmit.live/hls/69f513e9b1fc478d8423d39a/v1/ae_networks_alaskastatetroopers_1/lg_us/latest/main/hls/playlist.m3u8
-  [WORKING] [USA] Crime 360 (Backup 7) -> https://f82e592c.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fQ3JpbWUzNjBfSExT/playlist.m3u8?ads.wurl_channel=393&ads.wurl_name=Crime360&ads.coppa=0&ads.psid=%7BADID%7D&ads.targetopt=%7BTARGETOPT%7D&ads.us_privacy=%7BUSPRIVACY%7D&ads.ifa_type=%7BIFATYPE%7D&ads.lmt=%7BLMT%7D&ads.app_bundle=%7BAPP_BUNDLE%7D&ads.app_name=%7BAPP_NAME%7D&ads.app_store_url=%7BAPP_STORE_URL%7D&ads.url=%7BDOMAIN%7D&ads.w=%7BWIDTH%7D&ads.h=%7BHEIGHT%7D&ads.device_make=%7BDEVICE_MAKE%7D&ads.vizdartoken=eyJhdWQiOiI5OCIsIndmcGNpZCI6MzIzOTY3Mjg1M30
+  [WORKING] [USA] Crime 360 (Backup 6) -> https://f82e592c.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fQ3JpbWUzNjBfSExT/playlist.m3u8?ads.wurl_channel=393&ads.wurl_name=Crime360&ads.coppa=0&ads.psid=%7BADID%7D&ads.targetopt=%7BTARGETOPT%7D&ads.us_privacy=%7BUSPRIVACY%7D&ads.ifa_type=%7BIFATYPE%7D&ads.lmt=%7BLMT%7D&ads.app_bundle=%7BAPP_BUNDLE%7D&ads.app_name=%7BAPP_NAME%7D&ads.app_store_url=%7BAPP_STORE_URL%7D&ads.url=%7BDOMAIN%7D&ads.w=%7BWIDTH%7D&ads.h=%7BHEIGHT%7D&ads.device_make=%7BDEVICE_MAKE%7D&ads.vizdartoken=eyJhdWQiOiI5OCIsIndmcGNpZCI6MzIzOTY3Mjg1M30
   [WORKING] [International] A&E Live PD Greatest Shifts -> https://aenetworks.global.transmit.live/hls/699df462a2ce108b1d2557f3/v1/ae_networks_livepdgreatestshifts_1/lg_us/latest/main/hls/playlist.m3u8
-  [WORKING] [International] Live PD Greatest Shifts (Backup 3) -> https://fc88f384.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fTGl2ZVBER3JlYXRlc3RTaGlmdHNfSExT/playlist.m3u8?ads.wurl_channel=2183&ads.wurl_name=LivePDGreatestShifts&ads.coppa=0&ads.psid=%7BADID%7D&ads.targetopt=%7BTARGETOPT%7D&ads.us_privacy=%7BUSPRIVACY%7D&ads.ifa_type=%7BIFATYPE%7D&ads.lmt=%7BLMT%7D&ads.app_bundle=%7BAPP_BUNDLE%7D&ads.app_name=%7BAPP_NAME%7D&ads.app_store_url=%7BAPP_STORE_URL%7D&ads.url=%7BDOMAIN%7D&ads.w=%7BWIDTH%7D&ads.h=%7BHEIGHT%7D&ads.device_make=%7BDEVICE_MAKE%7D&ads.vizio_network_name=%7BVIZIO_NETWORK_NAME%7D&ads.vizdartoken=eyJhdWQiOiI5OCIsIndmcGNpZCI6NDk4OTk2MzIwN30
+  [WORKING] [International] Live PD Greatest Shifts (Backup 2) -> https://fc88f384.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fTGl2ZVBER3JlYXRlc3RTaGlmdHNfSExT/playlist.m3u8?ads.wurl_channel=2183&ads.wurl_name=LivePDGreatestShifts&ads.coppa=0&ads.psid=%7BADID%7D&ads.targetopt=%7BTARGETOPT%7D&ads.us_privacy=%7BUSPRIVACY%7D&ads.ifa_type=%7BIFATYPE%7D&ads.lmt=%7BLMT%7D&ads.app_bundle=%7BAPP_BUNDLE%7D&ads.app_name=%7BAPP_NAME%7D&ads.app_store_url=%7BAPP_STORE_URL%7D&ads.url=%7BDOMAIN%7D&ads.w=%7BWIDTH%7D&ads.h=%7BHEIGHT%7D&ads.device_make=%7BDEVICE_MAKE%7D&ads.vizio_network_name=%7BVIZIO_NETWORK_NAME%7D&ads.vizdartoken=eyJhdWQiOiI5OCIsIndmcGNpZCI6NDk4OTk2MzIwN30
   [WORKING] [International] Chaos on Cam by A&E -> https://amg00276-amg00276c19-amgplt0022.playout.now3.amagi.tv/ts-us-w2-n2/playlist/amg00276-amg00276c19-amgplt0022/playlist.m3u8?app_name=%7BAPP_NAME%7D&device_make=%7BDEVICE_MAKE%7D&iu=%7BIU%7D&vizio_network_name=%7BVIZIO_NETWORK_NAME%7D&dnt=%7BDNT%7D&gpp_sid=%7BGPP_SID%7D&lmt=%7BLMT%7D&coppa=%7BCOPPA%7D&ic=%7BIC%7D&idtype=%7BIDTYPE%7D&prodq=%7BPRODQ%7D&schain=%7BSCHAIN%7D&url=%7BDOMAIN%7D&w=%7BWIDTH%7D&us_privacy=%7BUSPRIVACY%7D&ad_pos=%7BAD_POS%7D&gpp=%7BGPP%7D&h=%7BHEIGHT%7D&is_lat=%7BIS_LAT%7D&pod_ad_slots=%7BPOD_AD_SLOTS%7D&skip=%7BSKIPPABLE%7D&tv_ad_id=%7BTV_AD_ID%7D&app_bundle=%7BAPP_BUNDLE%7D&app_store_url=%7BAPP_STORE_URL%7D&content_livestream=%7BCONTENT_LIVESTREAM%7D&did=%7BADID%7D&ifa_type=%7BIFATYPE%7D&vizdartoken=eyJhdWQiOiI5MyIsIndmcGNpZCI6NTAwNjE2ODUxNH0
   [WORKING] [USA] Cold Case Files (Backup 2) -> https://amg00276-aenetwork-amg00276c3-lg-us-1235.playouts.now.amagi.tv/playlist/amg00276-aetelevisionnetworksfast-coldcasefiles-lgus/playlist.m3u8
   [WORKING] [USA] Cold Case Files (Backup 4) -> https://amg00276-amg00276c3-vizio-us-4063.playouts.now.amagi.tv/playlist/amg00276-aetelevisionnetworksfast-coldcasefiles-vizious/playlist.m3u8?did=%7BADID%7D&us_privacy=%7BUSPRIVACY%7D&ifa_type=%7BIFATYPE%7D&lmt=%7BLMT%7D&app_name=%7BAPP_NAME%7D&app_bundle=%7BAPP_BUNDLE%7D&app_store_url=%7BAPP_STORE_URL%7D&url=%7BDOMAIN%7D&dnt=%7BDNT%7D&coppa=%7BCOPPA%7D&device_make=%7BDEVICE_MAKE%7D&w=%7BWIDTH%7D&h=%7BHEIGHT%7D&skip=%7BSKIPPABLE%7D&vizdartoken=eyJhdWQiOiI5MyIsIndmcGNpZCI6NDI4NzUyMjg5OH0
@@ -304,12 +296,18 @@ openstream                 ok                  5428     5428     3281     4938  
   [WORKING] [International] History & Warfare -> https://amg01515-amg01515c89-amgplt0022.playout.now3.amagi.tv/ts-us-w2-n1/playlist/amg01515-amg01515c89-amgplt0022/playlist.m3u8?app_name=%7BAPP_NAME%7D&device_make=%7BDEVICE_MAKE%7D&inv_partner_domain=%7BINV_PARTNER_DOMAIN%7D&iu=%7BIU%7D&vizio_network_name=%7B%7BVIZIO_NETWORK_NAME%7D%7D&dnt=%7BDNT%7D&gpp_sid=%7BGPP_SID%7D&lmt=%7BLMT%7D&coppa=0&ic=%7BIC%7D&idtype=%7BIDTYPE%7D&prodq=%7BPRODQ%7D&schain=%7BSCHAIN%7D&url=%7BDOMAIN%7D&w=%7BWIDTH%7D&us_privacy=%7BUSPRIVACY%7D&ad_pos=%7BAD_POS%7D&gpp=%7BGPP%7D&h=%7BHEIGHT%7D&is_lat=%7BIS_LAT%7D&pod_ad_slots=%7BPOD_AD_SLOTS%7D&skip=%7BSKIPPABLE%7D&tv_ad_id=%7BTV_AD_ID%7D&app_bundle=%7BAPP_BUNDLE%7D&app_store_url=%7BAPP_STORE_URL%7D&channel_name=%7BCHANNEL_NAME%7D&content_livestream=%7BCONTENT_LIVESTREAM%7D&did=%7BADID%7D&ifa_type=%7BIFATYPE%7D&network_name=%7BNETWORK_NAME%7D&vizdartoken=eyJhdWQiOiI5MyIsIndmcGNpZCI6NDk0NjU5NzQwMH0
   [WORKING] [International] Military Heroes -> https://amg00276-amg00276c5-vizio-us-4059.playouts.now.amagi.tv/playlist/amg00276-aetelevisionnetworksfast-militaryheroes-vizious/playlist.m3u8?did=%7BADID%7D&us_privacy=%7BUSPRIVACY%7D&ifa_type=%7BIFATYPE%7D&lmt=%7BLMT%7D&app_name=%7BAPP_NAME%7D&app_bundle=%7BAPP_BUNDLE%7D&app_store_url=%7BAPP_STORE_URL%7D&url=%7BDOMAIN%7D&dnt=%7BDNT%7D&coppa=%7BCOPPA%7D&device_make=%7BDEVICE_MAKE%7D&w=%7BWIDTH%7D&h=%7BHEIGHT%7D&skip=%7BSKIPPABLE%7D&vizdartoken=eyJhdWQiOiI5MyIsIndmcGNpZCI6NDI4NzUyMjkwMX0
   [WORKING] [International] Modern Innovations by History -> https://amg00276-amg00276c4-amgplt0022.playout.now3.amagi.tv/ts-us-w2-n1/playlist/amg00276-amg00276c4-amgplt0022/playlist.m3u8?app_name=%7BAPP_NAME%7D&device_make=%7BDEVICE_MAKE%7D&iu=%7BIU%7D&vizio_network_name=%7BVIZIO_NETWORK_NAME%7D&dnt=%7BDNT%7D&gpp_sid=%7BGPP_SID%7D&lmt=%7BLMT%7D&coppa=%7BCOPPA%7D&ic=%7BIC%7D&idtype=%7BIDTYPE%7D&prodq=%7BPRODQ%7D&schain=%7BSCHAIN%7D&url=%7BDOMAIN%7D&w=%7BWIDTH%7D&us_privacy=%7BUSPRIVACY%7D&ad_pos=%7BAD_POS%7D&gpp=%7BGPP%7D&h=%7BHEIGHT%7D&is_lat=%7BIS_LAT%7D&pod_ad_slots=%7BPOD_AD_SLOTS%7D&skip=%7BSKIPPABLE%7D&tv_ad_id=%7BTV_AD_ID%7D&app_bundle=%7BAPP_BUNDLE%7D&app_store_url=%7BAPP_STORE_URL%7D&content_livestream=%7BCONTENT_LIVESTREAM%7D&did=%7BADID%7D&ifa_type=%7BIFATYPE%7D&vizdartoken=eyJhdWQiOiI5MyIsIndmcGNpZCI6NTAwNjE2ODUxNX0
-  [DEAD: HTTP 404] [Canada] Crime 360 -> https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-69b16eaf8d39e5cd6a10621b/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
-  [DEAD: HTTP 404] [Canada] Duck Dynasty -> https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-67291bde7f55143b23b66c4f/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
+  [DEAD: HTTP 404] [Canada] Crime 360 -> https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-69b16eaf8d39e5cd6a10621b/?X-Plex-Token=kmvy52C7837vyZMvTGW5
+  [DEAD: HTTP 404] [Canada] Dog the Bounty Hunter -> https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6729199a7f55143b23b66c4d/?X-Plex-Token=kmvy52C7837vyZMvTGW5
+  [DEAD: HTTP 404] [Canada] Duck Dynasty -> https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-67291bde7f55143b23b66c4f/?X-Plex-Token=kmvy52C7837vyZMvTGW5
   [DEAD: quarantined: playlist only, HTTP 403 (failed the deep check 2x, last 2026-12-17T13:08:45Z)] [Canada] The First 48 -> https://jmp2.uk/stvp-CA4700017S7
-  [DEAD: HTTP 404] [UK] The First 48 & Beyond -> https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-6abd525ba9d133322be5f943/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
-  [DEAD: HTTP 404] [International] Crime 360 -> https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-6a2ebde0768abcd6b78052a9/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
-  [DEAD: HTTP 404] [International] Dog The Bounty Hunter -> https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-69ad8b244f342aa128c21abe/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
+  [DEAD: HTTP 404] [UK] 60 Days In Jail -> https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-6a2ab3dce6a243c85608e4b2/?X-Plex-Token=kmvy52C7837vyZMvTGW5
+  [DEAD: HTTP 404] [UK] Chaos on Cam -> https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-69dfefffb1533a88c65eac46/?X-Plex-Token=kmvy52C7837vyZMvTGW5
+  [DEAD: HTTP 404] [UK] Hoarders -> https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-69b16dcb87340e48b7b7224b/?X-Plex-Token=kmvy52C7837vyZMvTGW5
+  [DEAD: HTTP 404] [UK] INSIDE CRIME -> https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-66c3d1abd263903b4c6d991e/?X-Plex-Token=kmvy52C7837vyZMvTGW5
+  [DEAD: HTTP 404] [UK] MYSTERY TV -> https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-66c3cd45d263903b4c6d991c/?X-Plex-Token=kmvy52C7837vyZMvTGW5
+  [DEAD: HTTP 404] [Australia] After the First 48 -> https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-6ad2667e5374a1e72d134626/?X-Plex-Token=kmvy52C7837vyZMvTGW5
+  [DEAD: HTTP 404] [Australia] Dog The Bounty Hunter -> https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-69ad8b244f342aa128c21abe/?X-Plex-Token=kmvy52C7837vyZMvTGW5
+  [DEAD: HTTP 404] [Australia] Duck Dynasty -> https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-69ac3ea3e657bab5f7a9b7df/?X-Plex-Token=kmvy52C7837vyZMvTGW5
   [DEAD: HTTP 404] [USA] Cold Case Files by A&E (Tubi) -> https://aegis-cloudfront-1.tubi.video/1e764712-0649-4946-bd7e-f1bbba3be6fa/playlist.m3u8
   [DEAD: quarantined: playlist only, HTTP 403 (failed the deep check 2x, last 2026-12-17T13:08:45Z)] [Canada] Crime 360 Canada -> https://jmp2.uk/stvp-CA4700015P1
   [DEAD: HTTP 404] [Czechia] CS History -> https://sktv.mxnticek.eu/new/stream.php?ch=CS+History
@@ -317,38 +315,33 @@ openstream                 ok                  5428     5428     3281     4938  
   [DEAD: HTTP 404] [USA] Lifetime -> http://41.205.93.154/LIFETIME/index.m3u8
   [DEAD: HTTP 404] [USA] Lifetime Movie Network -> http://23.237.104.106:8080/USA_LMN/index.m3u8
   [DEAD: HTTP 404] [USA] Lifetime Movie Network -> http://23.237.104.27:8080/USA_LMN/index.m3u8
-  [DEAD: HTTP 404] [France] Love Crime & History -> https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-671ff65b29bcfe7b69d4fef7/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
-  [UNVERIFIED: HTTP 429] [USA] Cold Case Files (Backup 6) -> https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-63f693a3fff2b53dc9ddc8f4/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
-  [UNVERIFIED: HTTP 429] [USA] Dance Moms by Lifetime -> https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-63ec13cb290593c3fc279f48/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
-  [UNVERIFIED: HTTP 429] [USA] Deal Zone Presented By History -> https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-63c9724c5feb7b9655cb1950/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
-  [UNVERIFIED: HTTP 429] [USA] History's Mysteries -> https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6ae285042db2c23c6e881097/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
-  [UNVERIFIED: HTTP 429] [USA] History & Warfare -> https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-635c5c6ac3585aefbd236576/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
-  [UNVERIFIED: HTTP 429] [USA] Home.Made.Nation (Backup 6) -> https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-5f74cf82ffbe690040689f47/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
-  [UNVERIFIED: HTTP 429] [USA] Ice Road Truckers -> https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-63c97610187b3c9f3581fdf6/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
-  [UNVERIFIED: HTTP 429] [USA] Lifetime Holiday Movie Favorites (Backup 3) -> https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-63c1e47ef0f132afc3afbab2/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
-  [UNVERIFIED: HTTP 429] [USA] Lifetime Movies: Love & Drama (Backup 1) -> https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-680adc83ea62ac6a05a626e6/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
-  [UNVERIFIED: HTTP 429] [USA] Live PD Presents -> https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-67d06764f14e6c3252dc70eb/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
-  [UNVERIFIED: HTTP 429] [USA] Modern Innovations (Backup 1) -> https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-67ae8ad1a9b2dfa7f83e17d6/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
-  [UNVERIFIED: HTTP 429] [USA] Modern Marvels by History -> https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-63c97da7187b3c9f3581fdfd/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
-  [UNVERIFIED: HTTP 429] [USA] Pawn Stars Plus (Backup 1) -> https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6ae282fe73700d3e4f499bf3/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
-  [UNVERIFIED: HTTP 429] [USA] Perform (Backup 1) -> https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-63c1ddfaf0f132afc3afbaae/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
-  [UNVERIFIED: HTTP 429] [USA] Storage Wars (Backup 4) -> https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-67a37720786c8a28ae4965bb/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
-  [UNVERIFIED: HTTP 429] [USA] The First 48 (Backup 4) -> https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-681620c4a11533c312abacbe/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
-  [UNVERIFIED: HTTP 429] [Canada] Dog the Bounty Hunter -> https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6729199a7f55143b23b66c4d/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
-  [UNVERIFIED: HTTP 429] [Canada] The First 48 -> https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-69b16d559ce2ee93be911d43/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
+  [DEAD: HTTP 404] [France] Love Crime & History -> https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-671ff65b29bcfe7b69d4fef7/?X-Plex-Token=kmvy52C7837vyZMvTGW5
+  [UNVERIFIED: HTTP 503] [USA] FYI (1080p) -> https://chunk.tvnow247.today/api/proxy/playlist?token=%5Bredacted%5D
+  [UNVERIFIED: HTTP 429] [USA] A&E Alaska State Troopers -> https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6a024c8e981d28c38fb16f21/?X-Plex-Token=kmvy52C7837vyZMvTGW5
+  [UNVERIFIED: HTTP 429] [USA] A&E Crime 360 -> https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-5f74cf7effbe690040689f41/?X-Plex-Token=kmvy52C7837vyZMvTGW5
+  [UNVERIFIED: HTTP 429] [USA] A&E Live PD Greatest Shifts -> https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-698a79b4c2d4abeac5f2ce1f/?X-Plex-Token=kmvy52C7837vyZMvTGW5
+  [UNVERIFIED: HTTP 429] [USA] Chaos on Cam by A&E -> https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-67be3cc41a98aab3729899ba/?X-Plex-Token=kmvy52C7837vyZMvTGW5
+  [UNVERIFIED: HTTP 429] [USA] Cold Case Files by A&E -> https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-63f693a3fff2b53dc9ddc8f4/?X-Plex-Token=kmvy52C7837vyZMvTGW5
+  [UNVERIFIED: HTTP 429] [USA] Crime ThrillHer -> https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-63c97b45187b3c9f3581fdfb/?X-Plex-Token=kmvy52C7837vyZMvTGW5
+  [UNVERIFIED: HTTP 429] [USA] Crimes Cults Killers -> https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-63c97410187b3c9f3581fdf4/?X-Plex-Token=kmvy52C7837vyZMvTGW5
+  [UNVERIFIED: HTTP 429] [USA] Deal Zone Presented By History -> https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-63c9724c5feb7b9655cb1950/?X-Plex-Token=kmvy52C7837vyZMvTGW5
+  [UNVERIFIED: HTTP 429] [USA] Dog the Bounty Hunter (Backup 5) -> https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-66428faa5116d565e63ae32a/?X-Plex-Token=kmvy52C7837vyZMvTGW5
+  [UNVERIFIED: HTTP 429] [USA] Duck Dynasty (Backup 3) -> https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-63f688faf615dc7d3f9071f7/?X-Plex-Token=kmvy52C7837vyZMvTGW5
+  [UNVERIFIED: HTTP 429] [USA] Lifetime Holiday Movie Favorites (Backup 3) -> https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-63c1e47ef0f132afc3afbab2/?X-Plex-Token=kmvy52C7837vyZMvTGW5
+  [UNVERIFIED: HTTP 429] [USA] Lifetime Movies: Love & Drama (Backup 1) -> https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-680adc83ea62ac6a05a626e6/?X-Plex-Token=kmvy52C7837vyZMvTGW5
+  [UNVERIFIED: HTTP 429] [USA] Live PD Presents -> https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-67d06764f14e6c3252dc70eb/?X-Plex-Token=kmvy52C7837vyZMvTGW5
+  [UNVERIFIED: HTTP 429] [USA] Storage Wars by A&E -> https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-67a37720786c8a28ae4965bb/?X-Plex-Token=kmvy52C7837vyZMvTGW5
+  [UNVERIFIED: HTTP 429] [USA] The First 48 by A&E -> https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-681620c4a11533c312abacbe/?X-Plex-Token=kmvy52C7837vyZMvTGW5
+  [UNVERIFIED: HTTP 403] [Canada] Duck Dynasty -> https://jmp2.uk/stvp-CA9000118M
+  [UNVERIFIED: HTTP 429] [Canada] The First 48 -> https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-69b16d559ce2ee93be911d43/?X-Plex-Token=kmvy52C7837vyZMvTGW5
   [UNVERIFIED: HTTP 403] [Canada] Xtreme Outdoor -> https://jmp2.uk/stvp-CA470001245
-  [UNVERIFIED: HTTP 429] [UK] 60 Days In Jail -> https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-6a2ab3dce6a243c85608e4b2/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
-  [UNVERIFIED: HTTP 429] [UK] Chaos on Cam -> https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-69dfefffb1533a88c65eac46/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
-  [UNVERIFIED: HTTP 429] [UK] Dog The Bounty Hunter -> https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-69ad89654f342aa128c21abc/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
-  [UNVERIFIED: HTTP 429] [UK] Duck Dynasty -> https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-69ad87a9e657bab5f7a9b7e4/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
-  [UNVERIFIED: HTTP 429] [UK] Hoarders -> https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-69b16dcb87340e48b7b7224b/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
-  [UNVERIFIED: HTTP 429] [UK] INSIDE CRIME -> https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-66c3d1abd263903b4c6d991e/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
-  [UNVERIFIED: HTTP 429] [UK] MYSTERY TV -> https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-66c3cd45d263903b4c6d991c/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
-  [UNVERIFIED: HTTP 429] [Australia] After the First 48 -> https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-6ad2667e5374a1e72d134626/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
-  [UNVERIFIED: HTTP 429] [Australia] Crime 360 -> https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-6a2ebc83e11aec3ec320becc/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
-  [UNVERIFIED: HTTP 429] [Australia] Dog The Bounty Hunter -> https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-69ad8b244f342aa128c21abe/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
-  [UNVERIFIED: HTTP 429] [Australia] Duck Dynasty -> https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-69ac3ea3e657bab5f7a9b7df/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
-  [UNVERIFIED: HTTP 429] [International] Duck Dynasty -> https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-69ac3ea3e657bab5f7a9b7df/?X-Plex-Token=N6-CnV4PxqDPrrsDjUs8
+  [UNVERIFIED: HTTP 429] [UK] Dog The Bounty Hunter -> https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-69ad89654f342aa128c21abc/?X-Plex-Token=kmvy52C7837vyZMvTGW5
+  [UNVERIFIED: HTTP 429] [UK] Duck Dynasty -> https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-69ad87a9e657bab5f7a9b7e4/?X-Plex-Token=kmvy52C7837vyZMvTGW5
+  [UNVERIFIED: HTTP 429] [UK] The First 48 & Beyond -> https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-6abd525ba9d133322be5f943/?X-Plex-Token=kmvy52C7837vyZMvTGW5
+  [UNVERIFIED: HTTP 429] [Australia] Crime 360 -> https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-6a2ebc83e11aec3ec320becc/?X-Plex-Token=kmvy52C7837vyZMvTGW5
+  [UNVERIFIED: HTTP 429] [International] Crime 360 -> https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-6a2ebde0768abcd6b78052a9/?X-Plex-Token=kmvy52C7837vyZMvTGW5
+  [UNVERIFIED: HTTP 429] [International] Dog The Bounty Hunter -> https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-69ad8b244f342aa128c21abe/?X-Plex-Token=kmvy52C7837vyZMvTGW5
+  [UNVERIFIED: HTTP 429] [International] Duck Dynasty -> https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-69ac3ea3e657bab5f7a9b7df/?X-Plex-Token=kmvy52C7837vyZMvTGW5
   [UNVERIFIED: HTTP 403] [International] Cold Case Files -> https://live-manifest.production-public.tubi.io/live/22e85147-dbbf-4e68-8f53-6d6169cd40c4/playlist.m3u8
   [UNVERIFIED: HTTP 403] [International] Crime ThrillHer -> https://live-manifest.production-public.tubi.io/live/2bd0df23-4a14-46ca-b598-0e7895ebbeee/playlist.m3u8
   [UNVERIFIED: HTTP 403] [International] Dog the Bounty Hunter -> https://live-manifest.production-public.tubi.io/live/d6872865-27e6-4f9c-9e63-ced3057a741c/playlist.m3u8
@@ -367,121 +360,121 @@ openstream                 ok                  5428     5428     3281     4938  
   [UNVERIFIED: TimeoutError] [Poland] History (Poland) (576i) Ⓢ -> http://92.114.85.87:8015/play/a00c/index.m3u8
   [UNVERIFIED: OSError] [Latin America] Lifetime -> http://181.78.4.250:8098/play/a091/index.m3u8
   [UNVERIFIED: HTTP 401] [Canada] Lifetime -> http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/21200.ts
+  [UNVERIFIED: TimeoutError] [USA] VICE TV -> http://23.237.104.106:8080/USA_VICETV/index.m3u8
 
 ----------------------------------------------------------------------------------------
 3. COUNTRY PLAYLISTS SUMMARY (182 COUNTRIES IN playlists/countries/)
 ----------------------------------------------------------------------------------------
 Country                               Working   Playlist Path
 --------------------------------------------------------------------------------
-USA                                      4736   playlists/countries/USA.m3u
-International                            3294   playlists/countries/International.m3u
-India                                    1616   playlists/countries/India.m3u
-UK                                        786   playlists/countries/UK.m3u
-Italy                                     737   playlists/countries/Italy.m3u
-Canada                                    707   playlists/countries/Canada.m3u
-France                                    633   playlists/countries/France.m3u
-Spain                                     608   playlists/countries/Spain.m3u
+USA                                      4344   playlists/countries/USA.m3u
+International                            3219   playlists/countries/International.m3u
+India                                    1600   playlists/countries/India.m3u
+Italy                                     738   playlists/countries/Italy.m3u
+UK                                        717   playlists/countries/UK.m3u
+France                                    606   playlists/countries/France.m3u
+Spain                                     580   playlists/countries/Spain.m3u
 Germany                                   555   playlists/countries/Germany.m3u
-Russia                                    356   playlists/countries/Russia.m3u
-Mexico                                    325   playlists/countries/Mexico.m3u
+Canada                                    548   playlists/countries/Canada.m3u
+Russia                                    355   playlists/countries/Russia.m3u
 Sweden                                    301   playlists/countries/Sweden.m3u
+Mexico                                    294   playlists/countries/Mexico.m3u
 Australia                                 257   playlists/countries/Australia.m3u
 South Korea                               237   playlists/countries/South_Korea.m3u
 Switzerland                               225   playlists/countries/Switzerland.m3u
-Dominican Republic                        220   playlists/countries/Dominican_Republic.m3u
-Romania                                   202   playlists/countries/Romania.m3u
+Dominican Republic                        224   playlists/countries/Dominican_Republic.m3u
+Romania                                   203   playlists/countries/Romania.m3u
+Brazil                                    202   playlists/countries/Brazil.m3u
 Austria                                   201   playlists/countries/Austria.m3u
-Brazil                                    200   playlists/countries/Brazil.m3u
 Poland                                    196   playlists/countries/Poland.m3u
-Chile                                     193   playlists/countries/Chile.m3u
-Turkey                                    190   playlists/countries/Turkey.m3u
+Chile                                     194   playlists/countries/Chile.m3u
+Turkey                                    189   playlists/countries/Turkey.m3u
 Argentina                                 166   playlists/countries/Argentina.m3u
+Peru                                      166   playlists/countries/Peru.m3u
 Netherlands                               163   playlists/countries/Netherlands.m3u
-Hungary                                   161   playlists/countries/Hungary.m3u
-Peru                                      153   playlists/countries/Peru.m3u
-Colombia                                  142   playlists/countries/Colombia.m3u
+Hungary                                   162   playlists/countries/Hungary.m3u
+Colombia                                  145   playlists/countries/Colombia.m3u
 China                                     123   playlists/countries/China.m3u
-Indonesia                                 123   playlists/countries/Indonesia.m3u
 Iran                                      122   playlists/countries/Iran.m3u
-Czechia                                   120   playlists/countries/Czechia.m3u
-Bangladesh                                115   playlists/countries/Bangladesh.m3u
-Vietnam                                   108   playlists/countries/Vietnam.m3u
+Indonesia                                 121   playlists/countries/Indonesia.m3u
+Czechia                                   118   playlists/countries/Czechia.m3u
+Bangladesh                                112   playlists/countries/Bangladesh.m3u
 Ukraine                                   107   playlists/countries/Ukraine.m3u
+Vietnam                                   106   playlists/countries/Vietnam.m3u
 Qatar                                      96   playlists/countries/Qatar.m3u
 Greece                                     92   playlists/countries/Greece.m3u
 Israel                                     90   playlists/countries/Israel.m3u
+Bolivia                                    83   playlists/countries/Bolivia.m3u
 Thailand                                   81   playlists/countries/Thailand.m3u
 Mongolia                                   79   playlists/countries/Mongolia.m3u
 Saudi Arabia                               79   playlists/countries/Saudi_Arabia.m3u
 United Arab Emirates                       79   playlists/countries/United_Arab_Emirates.m3u
-Bolivia                                    78   playlists/countries/Bolivia.m3u
-Pakistan                                   74   playlists/countries/Pakistan.m3u
+Pakistan                                   76   playlists/countries/Pakistan.m3u
 Ecuador                                    69   playlists/countries/Ecuador.m3u
 Bulgaria                                   66   playlists/countries/Bulgaria.m3u
-Iraq                                       64   playlists/countries/Iraq.m3u
+Iraq                                       65   playlists/countries/Iraq.m3u
 Venezuela                                  64   playlists/countries/Venezuela.m3u
-Portugal                                   60   playlists/countries/Portugal.m3u
-Costa Rica                                 59   playlists/countries/Costa_Rica.m3u
+Portugal                                   63   playlists/countries/Portugal.m3u
+Costa Rica                                 58   playlists/countries/Costa_Rica.m3u
+Honduras                                   58   playlists/countries/Honduras.m3u
 Slovakia                                   57   playlists/countries/Slovakia.m3u
-Honduras                                   56   playlists/countries/Honduras.m3u
 Finland                                    37   playlists/countries/Finland.m3u
 Guatemala                                  35   playlists/countries/Guatemala.m3u
-Nigeria                                    34   playlists/countries/Nigeria.m3u
-Paraguay                                   33   playlists/countries/Paraguay.m3u
+Nigeria                                    35   playlists/countries/Nigeria.m3u
+Paraguay                                   34   playlists/countries/Paraguay.m3u
 Singapore                                  33   playlists/countries/Singapore.m3u
-Ireland                                    32   playlists/countries/Ireland.m3u
 Belarus                                    31   playlists/countries/Belarus.m3u
 Lebanon                                    31   playlists/countries/Lebanon.m3u
 Serbia                                     31   playlists/countries/Serbia.m3u
 Estonia                                    29   playlists/countries/Estonia.m3u
 Puerto Rico                                29   playlists/countries/Puerto_Rico.m3u
+Ireland                                    28   playlists/countries/Ireland.m3u
 Egypt                                      27   playlists/countries/Egypt.m3u
 Japan                                      27   playlists/countries/Japan.m3u
 Albania                                    26   playlists/countries/Albania.m3u
 Cambodia                                   26   playlists/countries/Cambodia.m3u
 Uzbekistan                                 24   playlists/countries/Uzbekistan.m3u
+El Salvador                                23   playlists/countries/El_Salvador.m3u
 Moldova                                    22   playlists/countries/Moldova.m3u
-Norway                                     22   playlists/countries/Norway.m3u
-Palestine                                  22   playlists/countries/Palestine.m3u
-El Salvador                                21   playlists/countries/El_Salvador.m3u
 Jordan                                     20   playlists/countries/Jordan.m3u
-Belgium                                    19   playlists/countries/Belgium.m3u
+Palestine                                  20   playlists/countries/Palestine.m3u
+Belgium                                    18   playlists/countries/Belgium.m3u
 Croatia                                    18   playlists/countries/Croatia.m3u
 South Africa                               18   playlists/countries/South_Africa.m3u
 Luxembourg                                 17   playlists/countries/Luxembourg.m3u
 Panama                                     17   playlists/countries/Panama.m3u
 Morocco                                    16   playlists/countries/Morocco.m3u
 Turkmenistan                               16   playlists/countries/Turkmenistan.m3u
+Uganda                                     16   playlists/countries/Uganda.m3u
 Kuwait                                     15   playlists/countries/Kuwait.m3u
-Uganda                                     15   playlists/countries/Uganda.m3u
 Algeria                                    14   playlists/countries/Algeria.m3u
 Arab World                                 14   playlists/countries/Arab_World.m3u
 Georgia                                    14   playlists/countries/Georgia.m3u
+Norway                                     14   playlists/countries/Norway.m3u
+Philippines                                14   playlists/countries/Philippines.m3u
 Taiwan                                     14   playlists/countries/Taiwan.m3u
 Azerbaijan                                 13   playlists/countries/Azerbaijan.m3u
-Cameroon                                   13   playlists/countries/Cameroon.m3u
 Myanmar                                    13   playlists/countries/Myanmar.m3u
-Philippines                                13   playlists/countries/Philippines.m3u
+Cameroon                                   12   playlists/countries/Cameroon.m3u
+Cyprus                                     12   playlists/countries/Cyprus.m3u
 Kazakhstan                                 12   playlists/countries/Kazakhstan.m3u
 Lithuania                                  12   playlists/countries/Lithuania.m3u
 North Macedonia                            12   playlists/countries/North_Macedonia.m3u
 Syria                                      12   playlists/countries/Syria.m3u
-Cyprus                                     11   playlists/countries/Cyprus.m3u
 New Zealand                                11   playlists/countries/New_Zealand.m3u
 Uruguay                                    11   playlists/countries/Uruguay.m3u
 Bosnia and Herzegovina                     10   playlists/countries/Bosnia_and_Herzegovina.m3u
-Kenya                                      10   playlists/countries/Kenya.m3u
 Rwanda                                     10   playlists/countries/Rwanda.m3u
 Afghanistan                                 9   playlists/countries/Afghanistan.m3u
-Montenegro                                  9   playlists/countries/Montenegro.m3u
+Guyana                                      9   playlists/countries/Guyana.m3u
+Kenya                                       9   playlists/countries/Kenya.m3u
 Tunisia                                     9   playlists/countries/Tunisia.m3u
 Benin                                       8   playlists/countries/Benin.m3u
 Denmark                                     8   playlists/countries/Denmark.m3u
-Guyana                                      8   playlists/countries/Guyana.m3u
 Kosovo                                      8   playlists/countries/Kosovo.m3u
 Laos                                        8   playlists/countries/Laos.m3u
-Malta                                       8   playlists/countries/Malta.m3u
 Sri Lanka                                   8   playlists/countries/Sri_Lanka.m3u
+Yemen                                       8   playlists/countries/Yemen.m3u
 Aruba                                       7   playlists/countries/Aruba.m3u
 Bahrain                                     7   playlists/countries/Bahrain.m3u
 Ghana                                       7   playlists/countries/Ghana.m3u
@@ -491,15 +484,14 @@ Ivory Coast                                 7   playlists/countries/Ivory_Coast.
 Jamaica                                     7   playlists/countries/Jamaica.m3u
 Malaysia                                    7   playlists/countries/Malaysia.m3u
 Oman                                        7   playlists/countries/Oman.m3u
+Senegal                                     7   playlists/countries/Senegal.m3u
 Togo                                        7   playlists/countries/Togo.m3u
 Trinidad and Tobago                         7   playlists/countries/Trinidad_and_Tobago.m3u
-Yemen                                       7   playlists/countries/Yemen.m3u
 Armenia                                     6   playlists/countries/Armenia.m3u
+Guinea                                      6   playlists/countries/Guinea.m3u
 Latvia                                      6   playlists/countries/Latvia.m3u
 Mozambique                                  6   playlists/countries/Mozambique.m3u
-Senegal                                     6   playlists/countries/Senegal.m3u
 Guadeloupe                                  5   playlists/countries/Guadeloupe.m3u
-Guinea                                      5   playlists/countries/Guinea.m3u
 Libya                                       5   playlists/countries/Libya.m3u
 Maldives                                    5   playlists/countries/Maldives.m3u
 Nepal                                       5   playlists/countries/Nepal.m3u
@@ -521,6 +513,7 @@ Caribbean Netherlands                       3   playlists/countries/Caribbean_Ne
 Iceland                                     3   playlists/countries/Iceland.m3u
 Macau                                       3   playlists/countries/Macau.m3u
 Monaco                                      3   playlists/countries/Monaco.m3u
+Montenegro                                  3   playlists/countries/Montenegro.m3u
 Tajikistan                                  3   playlists/countries/Tajikistan.m3u
 Tanzania                                    3   playlists/countries/Tanzania.m3u
 British Virgin Islands                      2   playlists/countries/British_Virgin_Islands.m3u
@@ -528,6 +521,7 @@ Burkina Faso                                2   playlists/countries/Burkina_Faso
 Equatorial Guinea                           2   playlists/countries/Equatorial_Guinea.m3u
 Faroe Islands                               2   playlists/countries/Faroe_Islands.m3u
 Guam                                        2   playlists/countries/Guam.m3u
+Malta                                       2   playlists/countries/Malta.m3u
 Niger                                       2   playlists/countries/Niger.m3u
 Saint Kitts and Nevis                       2   playlists/countries/Saint_Kitts_and_Nevis.m3u
 Saint Lucia                                 2   playlists/countries/Saint_Lucia.m3u
@@ -561,7 +555,7 @@ Zimbabwe                                    1   playlists/countries/Zimbabwe.m3u
 ----------------------------------------------------------------------------------------
 Baseline: PremiumTV_all.m3u
 Added:    +477 channels
-Removed:  -475 channels
+Removed:  -477 channels
 
 Added Channels (sample):
   + [International] Little Stars Universe (source=pluto-us, group=Kids) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/51c75f7bb6f26ba1cd00002f/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=39.0300&deviceLon=-77.4900&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
@@ -596,66 +590,66 @@ Added Channels (sample):
   + [International] Pluto TV Romance (source=pluto-us, group=Movies) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5a66795ef91fef2c7031c599/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=39.0300&deviceLon=-77.4900&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
 
 Removed Channels (sample):
-  - [International] Little Stars Universe (source=previous, group=Kids) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/51c75f7bb6f26ba1cd00002f/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=41.7800&deviceLon=-87.7100&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
-  - [International] CNN HEADLINES (source=previous, group=News) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5421f71da6af422839419cb3/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=41.7800&deviceLon=-87.7100&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
-  - [International] MST3K (source=previous, group=Comedy) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/545943f1c9f133a519bbac92/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=41.7800&deviceLon=-87.7100&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
-  - [International] Scripps News (source=previous, group=News) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5459795fc9f133a519bc0bef/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=41.7800&deviceLon=-87.7100&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
-  - [International] Bloomberg TV+ (source=previous, group=Business) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/54ff7ba69222cb1c2624c584/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=41.7800&deviceLon=-87.7100&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
-  - [International] FailArmy (source=previous, group=Comedy) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/554158e864526b29254ff105/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=41.7800&deviceLon=-87.7100&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
-  - [International] Newsmax2 (source=previous, group=News) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/55b179af994403942f3061d6/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=41.7800&deviceLon=-87.7100&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
-  - [International] Sky News (source=previous, group=News) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/55b285cd2665de274553d66f/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=41.7800&deviceLon=-87.7100&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
-  - [International] World Poker Tour (source=previous, group=Sports) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5616f9c0ada51f8004c4b091/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=41.7800&deviceLon=-87.7100&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
-  - [International] Y2Kids TV (source=previous, group=Kids) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/56171fafada51f8004c4b40f/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=41.7800&deviceLon=-87.7100&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
-  - [International] Classic Movies Channel (source=previous, group=Movies) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/561c5b0dada51f8004c4d855/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=41.7800&deviceLon=-87.7100&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
-  - [International] Pluto TV Action (source=previous, group=Movies) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/561d7d484dc7c8770484914a/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=41.7800&deviceLon=-87.7100&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
-  - [International] Pluto TV Science (source=previous, group=Documentary) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/563a970aa1a1f7fe7c9daad7/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=41.7800&deviceLon=-87.7100&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
-  - [International] Pluto TV Horror (source=previous, group=Movies) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/569546031a619b8f07ce6e25/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=41.7800&deviceLon=-87.7100&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
-  - [International] Funny AF (source=previous, group=Comedy) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/580e87ff497c73ba2f321dd3/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=41.7800&deviceLon=-87.7100&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
-  - [International] Pluto TV Cars (source=previous, group=Reality) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5812b3a4249444e05d09cc46/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=41.7800&deviceLon=-87.7100&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
-  - [International] Pluto TV Anime (source=previous, group=Anime) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5812b7d3249444e05d09cc49/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=41.7800&deviceLon=-87.7100&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
-  - [International] Spike Pluto TV (source=previous, group=Reality) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5812bcc8237a6ff45d16c407/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=41.7800&deviceLon=-87.7100&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
-  - [International] Naturescape (source=previous, group=Animals & Nature) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5812bd9f249444e05d09cc4e/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=41.7800&deviceLon=-87.7100&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
-  - [International] Pluto TV True Crime (source=previous, group=True Crime) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5812be1c249444e05d09cc50/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=41.7800&deviceLon=-87.7100&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
-  - [International] BUZZR (source=previous, group=Daytime + Game Shows) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5812bfbe4ced4f7b601b12e6/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=41.7800&deviceLon=-87.7100&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
-  - [International] Live Music (source=previous, group=Entertainment) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5873fc21cad696fb37aa9054/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=41.7800&deviceLon=-87.7100&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
-  - [International] Pluto TV Food (source=previous, group=Home + Food) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5877ac8cb791f4eb4a140d81/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=41.7800&deviceLon=-87.7100&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
-  - [International] BET Cinema (source=previous, group=Movies) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/58af4c093a41ca9d4ecabe96/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=41.7800&deviceLon=-87.7100&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
-  - [International] RiffTrax (source=previous, group=Comedy) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/58d947b9e420d8656ee101ab/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=41.7800&deviceLon=-87.7100&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
-  - [International] Flicks of Fury (source=previous, group=Movies) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/58e55b14ad8e9c364d55f717/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=41.7800&deviceLon=-87.7100&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
-  - [International] TNA Wrestling (source=previous, group=Sports) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/59b722526996084038c01e1b/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=41.7800&deviceLon=-87.7100&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
-  - [International] Pluto TV History (source=previous, group=A&E Networks) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5a4d35dfa5c02e717a234f86/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=41.7800&deviceLon=-87.7100&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
-  - [International] Pluto TV Comedy (source=previous, group=Movies) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5a4d3a00ad95e4718ae8d8db/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=41.7800&deviceLon=-87.7100&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
-  - [International] Pluto TV Romance (source=previous, group=Movies) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5a66795ef91fef2c7031c599/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=41.7800&deviceLon=-87.7100&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
+  - [International] Little Stars Universe (source=previous, group=Kids) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/51c75f7bb6f26ba1cd00002f/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=36.6600&deviceLon=-78.3800&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
+  - [International] CNN HEADLINES (source=previous, group=News) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5421f71da6af422839419cb3/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=36.6600&deviceLon=-78.3800&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
+  - [International] MST3K (source=previous, group=Comedy) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/545943f1c9f133a519bbac92/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=36.6600&deviceLon=-78.3800&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
+  - [International] Scripps News (source=previous, group=News) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5459795fc9f133a519bc0bef/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=36.6600&deviceLon=-78.3800&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
+  - [International] Bloomberg TV+ (source=previous, group=Business) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/54ff7ba69222cb1c2624c584/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=36.6600&deviceLon=-78.3800&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
+  - [International] FailArmy (source=previous, group=Comedy) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/554158e864526b29254ff105/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=36.6600&deviceLon=-78.3800&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
+  - [International] Newsmax2 (source=previous, group=News) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/55b179af994403942f3061d6/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=36.6600&deviceLon=-78.3800&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
+  - [International] Sky News (source=previous, group=News) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/55b285cd2665de274553d66f/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=36.6600&deviceLon=-78.3800&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
+  - [International] World Poker Tour (source=previous, group=Sports) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5616f9c0ada51f8004c4b091/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=36.6600&deviceLon=-78.3800&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
+  - [International] Y2Kids TV (source=previous, group=Kids) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/56171fafada51f8004c4b40f/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=36.6600&deviceLon=-78.3800&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
+  - [International] Classic Movies Channel (source=previous, group=Movies) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/561c5b0dada51f8004c4d855/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=36.6600&deviceLon=-78.3800&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
+  - [International] Pluto TV Action (source=previous, group=Movies) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/561d7d484dc7c8770484914a/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=36.6600&deviceLon=-78.3800&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
+  - [International] Pluto TV Science (source=previous, group=Documentary) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/563a970aa1a1f7fe7c9daad7/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=36.6600&deviceLon=-78.3800&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
+  - [International] Pluto TV Horror (source=previous, group=Movies) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/569546031a619b8f07ce6e25/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=36.6600&deviceLon=-78.3800&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
+  - [International] Funny AF (source=previous, group=Comedy) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/580e87ff497c73ba2f321dd3/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=36.6600&deviceLon=-78.3800&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
+  - [International] Pluto TV Cars (source=previous, group=Reality) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5812b3a4249444e05d09cc46/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=36.6600&deviceLon=-78.3800&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
+  - [International] Pluto TV Anime (source=previous, group=Anime) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5812b7d3249444e05d09cc49/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=36.6600&deviceLon=-78.3800&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
+  - [International] Spike Pluto TV (source=previous, group=Reality) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5812bcc8237a6ff45d16c407/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=36.6600&deviceLon=-78.3800&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
+  - [International] Naturescape (source=previous, group=Animals & Nature) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5812bd9f249444e05d09cc4e/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=36.6600&deviceLon=-78.3800&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
+  - [International] Pluto TV True Crime (source=previous, group=True Crime) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5812be1c249444e05d09cc50/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=36.6600&deviceLon=-78.3800&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
+  - [International] BUZZR (source=previous, group=Daytime + Game Shows) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5812bfbe4ced4f7b601b12e6/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=36.6600&deviceLon=-78.3800&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
+  - [International] Live Music (source=previous, group=Entertainment) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5873fc21cad696fb37aa9054/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=36.6600&deviceLon=-78.3800&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
+  - [International] Pluto TV Food (source=previous, group=Home + Food) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5877ac8cb791f4eb4a140d81/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=36.6600&deviceLon=-78.3800&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
+  - [International] BET Cinema (source=previous, group=Movies) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/58af4c093a41ca9d4ecabe96/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=36.6600&deviceLon=-78.3800&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
+  - [International] RiffTrax (source=previous, group=Comedy) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/58d947b9e420d8656ee101ab/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=36.6600&deviceLon=-78.3800&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
+  - [International] Flicks of Fury (source=previous, group=Movies) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/58e55b14ad8e9c364d55f717/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=36.6600&deviceLon=-78.3800&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
+  - [International] TNA Wrestling (source=previous, group=Sports) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/59b722526996084038c01e1b/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=36.6600&deviceLon=-78.3800&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
+  - [International] Pluto TV History (source=previous, group=A&E Networks) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5a4d35dfa5c02e717a234f86/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=36.6600&deviceLon=-78.3800&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
+  - [International] Pluto TV Comedy (source=previous, group=Movies) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5a4d3a00ad95e4718ae8d8db/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=36.6600&deviceLon=-78.3800&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
+  - [International] Pluto TV Romance (source=previous, group=Movies) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5a66795ef91fef2c7031c599/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=36.6600&deviceLon=-78.3800&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
 
 ----------------------------------------------------------------------------------------
 5. DIAGNOSTICS & RUN/SOURCE ISSUES
 ----------------------------------------------------------------------------------------
 Reason                                     Dead   Unverified   Guidance
 ----------------------------------------------------------------------------------------------------
-HTTP 403                                      0         1920   Access denied, authentication, referrer, or geo restrictions may be involved; verify the source headers and test from the intended region.
-HTTP 404                                   1721            0   The upstream path is missing or expired; check the source playlist and replace the URL if the publisher has a current one.
-HTTP 429                                      0         1604   The host rate-limited the check; this scraper now limits parallel requests per host and retries with Retry-After/backoff.
-TimeoutError                                  0         1517   Likely transient DNS, TLS, connection, or network trouble; compare the next run and test from another network.
-gaierror                                      0          388   Likely transient DNS, TLS, connection, or network trouble; compare the next run and test from another network.
-html page, not a stream                     357            0   The URL returned a web page rather than media; the source may need a direct stream URL or player-specific redirect.
-HTTP 401                                      0          263   Access denied, authentication, referrer, or geo restrictions may be involved; verify the source headers and test from the intended region.
-ConnectionRefusedError                        0          240   Likely transient DNS, TLS, connection, or network trouble; compare the next run and test from another network.
+HTTP 403                                      0         1982   Access denied, authentication, referrer, or geo restrictions may be involved; verify the source headers and test from the intended region.
+HTTP 404                                   1773            0   The upstream path is missing or expired; check the source playlist and replace the URL if the publisher has a current one.
+HTTP 429                                      0         1678   The host rate-limited the check; this scraper now limits parallel requests per host and retries with Retry-After/backoff.
+TimeoutError                                  0         1549   Likely transient DNS, TLS, connection, or network trouble; compare the next run and test from another network.
+gaierror                                      0          380   Likely transient DNS, TLS, connection, or network trouble; compare the next run and test from another network.
+HTTP 401                                      0          265   Access denied, authentication, referrer, or geo restrictions may be involved; verify the source headers and test from the intended region.
+ConnectionRefusedError                        0          228   Likely transient DNS, TLS, connection, or network trouble; compare the next run and test from another network.
+html page, not a stream                     218            0   The URL returned a web page rather than media; the source may need a direct stream URL or player-specific redirect.
 quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-17T13:08:45Z)      177            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
-HTTP 400                                    126            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
-OSError                                       0          107   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
-SSLError                                      0           95   Likely transient DNS, TLS, connection, or network trouble; compare the next run and test from another network.
-quarantined: HTTP 404 (failed the deep check 1x, last 2026-12-15T01:43:18Z)       58            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
-HTTP 503                                      0           55   The upstream server or gateway returned a temporary error; review it on the next scheduled check before removing the source link.
-quarantined: HTTP 404 (failed the deep check 1x, last 2026-12-17T13:08:45Z)       50            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
-HTTP 502                                      0           35   The upstream server or gateway returned a temporary error; review it on the next scheduled check before removing the source link.
+HTTP 400                                    123            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
+OSError                                       0          105   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
+SSLError                                      0           94   Likely transient DNS, TLS, connection, or network trouble; compare the next run and test from another network.
+quarantined: HTTP 404 (failed the deep check 1x, last 2026-12-15T01:43:18Z)       60            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
+HTTP 503                                      0           56   The upstream server or gateway returned a temporary error; review it on the next scheduled check before removing the source link.
+quarantined: HTTP 404 (failed the deep check 1x, last 2026-12-17T13:08:45Z)       54            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
 RemoteDisconnected                            0           33   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
+HTTP 502                                      0           31   The upstream server or gateway returned a temporary error; review it on the next scheduled check before removing the source link.
 quarantined: variant HTTP 404 (failed the deep check 1x, last 2026-12-17T13:08:45Z)       31            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
-HTTP 504                                      0           21   The upstream server or gateway returned a temporary error; review it on the next scheduled check before removing the source link.
+HTTP 504                                      0           22   The upstream server or gateway returned a temporary error; review it on the next scheduled check before removing the source link.
+HTTP 500                                      0           20   The upstream server or gateway returned a temporary error; review it on the next scheduled check before removing the source link.
 quarantined: playlist only, HTTP 404 (failed the deep check 1x, last 2026-12-18T12:50:30Z)       19            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
 quarantined: playlist only, HTTP 400 (failed the deep check 1x, last 2026-12-17T13:08:45Z)       18            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
 HTTP 451                                     17            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
 HTTP 410                                     15            0   The upstream path is missing or expired; check the source playlist and replace the URL if the publisher has a current one.
-HTTP 500                                      0           15   The upstream server or gateway returned a temporary error; review it on the next scheduled check before removing the source link.
 quarantined: playlist only, HTTP 404 (failed the deep check 1x, last 2026-12-17T13:08:45Z)       15            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
 HTTP 444                                     14            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
 empty response                               14            0   The server returned no stream data; check whether the source requires an active session or has expired.
@@ -667,7 +661,6 @@ quarantined: variant HTTP 403 (failed the deep check 1x, last 2026-12-15T01:43:1
 quarantined: connection refused (failed the deep check 1x, last 2026-12-17T13:08:45Z)       10            0   Likely transient DNS, TLS, connection, or network trouble; compare the next run and test from another network.
 live-event gate: offline (empty HLS playlist)        9            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
 quarantined: html page, not a stream (failed the deep check 1x, last 2026-12-15T01:43:18Z)        9            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
-HTTP 511                                      0            8   The upstream server or gateway returned a temporary error; review it on the next scheduled check before removing the source link.
 quarantined: empty HLS playlist (failed the deep check 1x, last 2026-12-15T01:43:18Z)        8            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
 quarantined: empty HLS playlist (failed the deep check 1x, last 2026-12-17T13:08:45Z)        8            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
 quarantined: empty HLS playlist (failed the deep check 2x, last 2026-12-18T12:50:30Z)        8            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
@@ -680,12 +673,12 @@ quarantined: connection refused (failed the deep check 1x, last 2026-12-15T01:43
 quarantined: playlist only, HTTP 400 (failed the deep check 2x, last 2026-12-18T12:50:30Z)        6            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
 quarantined: playlist only, HTTP 403 (failed the deep check 2x, last 2026-12-15T01:43:18Z)        6            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
 quarantined: playlist only, HTTP 404 (failed the deep check 1x, last 2026-12-15T01:43:18Z)        6            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
+ConnectionResetError                          0            5   Likely transient DNS, TLS, connection, or network trouble; compare the next run and test from another network.
 HTTP 567                                      0            5   The upstream server or gateway returned a temporary error; review it on the next scheduled check before removing the source link.
 invalid URL                                   5            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
 quarantined: HTTP 404 (failed the deep check 2x, last 2026-12-18T12:50:30Z)        5            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
 quarantined: playlist only, HTTP 403 (failed the deep check 2x, last 2026-12-17T13:08:45Z)        5            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
 quarantined: playlist only, HTTP 404 (failed the deep check 2x, last 2026-12-18T12:50:30Z)        5            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
-ConnectionResetError                          0            4   Likely transient DNS, TLS, connection, or network trouble; compare the next run and test from another network.
 quarantined: connection refused (failed the deep check 2x, last 2026-12-15T01:43:18Z)        4            0   Likely transient DNS, TLS, connection, or network trouble; compare the next run and test from another network.
 quarantined: dns lookup failed (failed the deep check 1x, last 2026-12-17T13:08:45Z)        4            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
 quarantined: empty HLS playlist (failed the deep check 2x, last 2026-12-17T13:08:45Z)        4            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
@@ -697,7 +690,6 @@ quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-18T
 quarantined: playlist only, HTTP 404 (failed the deep check 2x, last 2026-12-15T01:43:18Z)        3            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
 HTTP 302                                      2            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
 HTTP 421                                      2            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
-HTTP 523                                      0            2   The upstream server or gateway returned a temporary error; review it on the next scheduled check before removing the source link.
 not probed: unsupported scheme srt            0            2   This scheme cannot be validated with HTTP; it is retained in the all-links playlist but is not advertised as confirmed working.
 quarantined: connection refused (failed the deep check 1x, last 2026-12-18T12:50:30Z)        2            0   Likely transient DNS, TLS, connection, or network trouble; compare the next run and test from another network.
 quarantined: dns lookup failed (failed the deep check 1x, last 2026-12-15T01:43:18Z)        2            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
@@ -706,15 +698,13 @@ quarantined: html page, not a stream (failed the deep check 2x, last 2026-12-18T
 quarantined: variant HTTP 403 (failed the deep check 1x, last 2026-12-17T13:08:45Z)        2            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
 quarantined: variant HTTP 404 (failed the deep check 2x, last 2026-12-15T01:43:18Z)        2            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
 quarantined: variant HTTP 404 (failed the deep check 2x, last 2026-12-17T13:08:45Z)        2            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
-HTTP 405                                      1            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
 HTTP 406                                      1            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
-HTTP 407                                      1            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
 HTTP 424                                      1            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
+HTTP 511                                      0            1   The upstream server or gateway returned a temporary error; review it on the next scheduled check before removing the source link.
 HTTP 521                                      0            1   The upstream server or gateway returned a temporary error; review it on the next scheduled check before removing the source link.
+HTTP 523                                      0            1   The upstream server or gateway returned a temporary error; review it on the next scheduled check before removing the source link.
 HTTP 530                                      0            1   The upstream server or gateway returned a temporary error; review it on the next scheduled check before removing the source link.
 deep check: offline (html page, not a stream)        1            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
-live-event gate: offline (html page, not a stream)        1            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
-live-event gate: retired dead event URL        1            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
 quarantined: dash manifest has no representations (failed the deep check 2x, last 2026-12-18T12:50:30Z)        1            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
 quarantined: dns lookup failed (failed the deep check 2x, last 2026-12-17T13:08:45Z)        1            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
 quarantined: empty response (failed the deep check 1x, last 2026-12-15T01:43:18Z)        1            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
@@ -722,13 +712,16 @@ quarantined: empty response (failed the deep check 1x, last 2026-12-17T13:08:45Z
 quarantined: playlist only, HTTP 400 (failed the deep check 1x, last 2026-12-18T12:50:30Z)        1            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
 quarantined: playlist only, HTTP 401 (failed the deep check 1x, last 2026-12-17T13:08:45Z)        1            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
 quarantined: playlist only, HTTP 403 (failed the deep check 2x, last 2026-12-18T12:50:30Z)        1            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
+quarantined: playlist only, HTTP 404 (failed the deep check 2x, last 2026-12-17T13:08:45Z)        1            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
 quarantined: playlist only, HTTP 416 (failed the deep check 2x, last 2026-12-17T13:08:45Z)        1            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
 quarantined: playlist only, segment too small (148 bytes) (failed the deep check 1x, last 2026-12-17T13:08:45Z)        1            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
 quarantined: variant HTTP 403 (failed the deep check 2x, last 2026-12-15T01:43:18Z)        1            0   Inspect the channel URL and source entry in report.json; this result was not confirmed as playable.
 
 Run / Source Issues:
+  * Reference check 'Easy-Web-TV-M3u8' failed: GET https://api.github.com/repos/zhangboheng/Easy-Web-TV-M3u8 failed: HTTP Error 403: rate limit exceeded
   * Reference check 'gradetv' failed: GET https://gradetv.net/ failed: HTTP Error 402: Payment Required
-  * Live-event gate refused 7 fixture(s) with no working feed.
-  * 6349 links could not be confirmed after retries (see unverified details).
-  * 2855 links returned a confirmed failure (see dead details).
-  * This run started +6h 02m after its scheduled time (2026-12-21T01:17:00Z); GitHub's scheduler delayed it. The schedule guard (.github/workflows/schedule-guard.yml) now catches up on delayed or dropped slots.
+  * Reference check 'pflix' failed: GET https://pflix.net/live failed: HTTP Error 429: Too Many Requests
+  * Live-event gate refused 8 fixture(s) with no working feed.
+  * 6492 links could not be confirmed after retries (see unverified details).
+  * 2768 links returned a confirmed failure (see dead details).
+  * This run started +7h 38m after its scheduled time (2026-12-21T04:29:00Z); GitHub's scheduler delayed it. The schedule guard (.github/workflows/schedule-guard.yml) now catches up on delayed or dropped slots.

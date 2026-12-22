@@ -1,29 +1,21 @@
 # Live-event reliability audit
 
-- **Scrape snapshot:** 2026-12-21T07:28:19Z
-- **Scrape run:** `20261221T071836Z-3378` — health check completed
+- **Scrape snapshot:** 2026-12-21T12:15:51Z
+- **Scrape run:** `20261221T120730Z-3060` — health check completed
 - **Exact-URL evidence:** available
 - **Policy:** 3 confirmed, distinct feeds per fixture (two primaries + one dedicated backup), across at least 2 origin families
-- **Fixtures meeting policy:** 0/5
-- **Fixtures with a redundancy deficit:** 5
+- **Fixtures meeting policy:** 0/0
+- **Fixtures with a redundancy deficit:** 0
 
 > Duplicate URLs count once. Provider labels, origin families, and ingest source files are reported separately; a mirror of the same feed is never padded into another backup.
 
 | Fixture | Confirmed feeds | Primaries | Dedicated backup | Origins | Providers | Ingest sources | Result |
 |---|---:|---|---|---:|---|---|---|
-| Missouri vs. Illinois (College Football) | 1/1 | 1/2 | 0/1 | 1 | FAWA | doms9 | **DEFICIT** |
-| Canada vs. Sweden (Hockey Junior WC) | 1/1 | 1/2 | 0/1 | 1 | FAWA | doms9 | **DEFICIT** |
-| Boston Celtics vs. Detroit Pistons (NBA Basketball) | 1/1 | 1/2 | 0/1 | 1 | FAWA | doms9 | **DEFICIT** |
-| Los Angeles Clippers vs. Indiana Pacers (NBA Basketball) | 1/1 | 1/2 | 0/1 | 1 | FAWA | doms9 | **DEFICIT** |
-| New Orleans Pelicans vs. San Antonio Spurs (NBA Basketball) | 1/1 | 1/2 | 0/1 | 1 | FAWA | doms9 | **DEFICIT** |
+| No live fixtures published | 0 | 0/2 | 0/1 | 0 | - | - | - |
 
 ## Deficits
 
-- **Missouri vs. Illinois** — needs 1 more confirmed primary feed(s); needs 1 more confirmed dedicated backup feed(s); needs 1 more independent origin family/families.
-- **Canada vs. Sweden** — needs 1 more confirmed primary feed(s); needs 1 more confirmed dedicated backup feed(s); needs 1 more independent origin family/families.
-- **Boston Celtics vs. Detroit Pistons** — needs 1 more confirmed primary feed(s); needs 1 more confirmed dedicated backup feed(s); needs 1 more independent origin family/families.
-- **Los Angeles Clippers vs. Indiana Pacers** — needs 1 more confirmed primary feed(s); needs 1 more confirmed dedicated backup feed(s); needs 1 more independent origin family/families.
-- **New Orleans Pelicans vs. San Antonio Spurs** — needs 1 more confirmed primary feed(s); needs 1 more confirmed dedicated backup feed(s); needs 1 more independent origin family/families.
+No live fixtures are published; redundancy cannot be assessed.
 
 ## Interpretation
 

@@ -21,6 +21,7 @@ USA_GUIDE = "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/
 # Two sports channels with a spare feed, two news channels, one cartoon, and one
 # channel in a group so small it should not get a file of its own.
 MAIN = f"""#EXTM3U x-tvg-url="{GUIDE}"
+# 7 channels - categories rebuilt 2026-12-20 22:15 UTC (2026-12-20 05:15 PM EST) - test
 #EXTINF:-1 tvg-id="ESPN.us" group-title="Sports",ESPN
 http://example.test/espn.m3u8
 #EXTINF:-1 tvg-id="ESPN.us" group-title="Sports",ESPN (Backup 1)
@@ -38,6 +39,7 @@ http://example.test/placid.m3u8
 """
 
 USA = f"""#EXTM3U x-tvg-url="{USA_GUIDE}"
+# USA working channels (3) - updated 2026-12-20 22:05 UTC (2026-12-20 05:05 PM EST) - test
 #EXTINF:-1 tvg-id="ESPN.us" group-title="Sports",ESPN
 http://example.test/espn.m3u8
 #EXTINF:-1 tvg-id="ESPN.us" group-title="Sports",ESPN (Backup 1)
@@ -186,6 +188,15 @@ class ShelfTest(unittest.TestCase):
         self.assertEqual({row["status"] for row in result["files"] if row["status"] != "ok"},
                          {"stale"})
 
+    def test_verifier_catches_a_stale_header_count(self):
+        self.build()
+        target = self.shelf / "USA" / "Sports.m3u"
+        text = target.read_text(encoding="utf-8")
+        target.write_text(text.replace("(2 channels)", "(9 channels)", 1), encoding="utf-8")
+        result = verify_playlists.verify_category_shelf(self.shelf, self.main, self.usa)
+        self.assertTrue(any("header says 9 channels" in issue for issue in result["issues"]),
+                        result["issues"])
+
     def test_verifier_catches_a_missing_file(self):
         self.build()
         (self.shelf / "USA" / "News.m3u").unlink()
@@ -238,8 +249,9 @@ class VerifyRunTest(unittest.TestCase):
         target = self.dir / "categories" / "USA.m3u"
         target.write_text(target.read_text(encoding="utf-8") + "", encoding="utf-8")
         (self.playlists / "countries" / "USA.m3u").write_text(
-            USA + '#EXTINF:-1 tvg-id="KTTV.us" group-title="News",KTTV\n'
-                  "http://example.test/kttv.m3u8\n", encoding="utf-8")
+            USA.replace("# USA working channels (3)", "# USA working channels (4)")
+            + '#EXTINF:-1 tvg-id="KTTV.us" group-title="News",KTTV\n'
+              "http://example.test/kttv.m3u8\n", encoding="utf-8")
         self.assertEqual(self.run_verify("--strict", "--require-shelf"), 1)
         build_categories.build(self.dir / "categories", self.playlists / "PremiumTV.m3u",
                                self.playlists / "countries" / "USA.m3u", label="unit")

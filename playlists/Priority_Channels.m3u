@@ -1,13 +1,9 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/PremiumTV.xml,https://raw.githubusercontent.com/doms9/iptv/refs/heads/default/M3U8/TV.xml,https://epg.kanya.io/us/guide.xml.gz"
-# 16 channels - categories rebuilt 2026-12-21 07:28 UTC (2026-12-21 02:28 AM EST) - 8:17 PM recheck - 4 groups
-#EXTINF:-1 tvg-id="Big.Ten.Network.HD.us2" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/big-ten-network-us.png" group-title="Sports" tvg-status="unstable" tvg-chno="16" tvg-name="Big Ten Network" tvg-country="US",Big Ten Network
-http://23.237.104.106:8080/USA_BTN/index.m3u8
+# 15 channels - categories rebuilt 2026-12-22 12:05 UTC (2026-12-22 07:05 AM EST) - 1.1.41 singleton fold fix - 6 groups
 #EXTINF:-1 tvg-chno="114" tvg-id="NFL.Network.HD.us2" tvg-name="NFL Network" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s34710_dark_360w_270h.png" group-title="Sports" tvg-country="US",NFL Network
 http://23.237.104.27:8080/USA_NFL_NETWORK/index.m3u8
 #EXTINF:-1 group-title="Sports" tvg-id="premiumtv.international.nfl_network_hd_alliptvlinks_com",NFL Network HD alliptvlinks.com
 http://saveukraine.only4.tv/7927/video.m3u8?token=saveUkrain&checkedby:alliptvlinks.com
-#EXTINF:-1 tvg-id="METV.bd" tvg-name="ME TV" tvg-logo="logos/me-tv.png" tvg-chno="46" channel-id="METV.bd" tvg-country="BD" tvg-language="ben" group-title="Cartoons",ME TV
-https://iptvbd.live/metv1080/1080.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/metv_toons.png" group-title="Cartoons" tvg-last-checked="2026-11-22T06:11:26+00:00" tvg-id="premiumtv.international.metv_toons",MeTV Toons
 https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeStreams/StreamsTV-BD/metv_toons_2440275e.m3u8
 #EXTINF:-1 tvg-chno="129" tvg-id="Nicktoons.us2" tvg-name="Nicktoons" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s30420_dark_360w_270h.png" group-title="Cartoons" tvg-country="US" channel-id="custom.nicktoons" tvg-language="und",Nicktoons
@@ -18,8 +14,6 @@ http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/65
 http://85.237.89.159:3342/ar-s/OSN-Nick-Toons-HD/index.m3u8
 #EXTINF:-1 tvg-id="Nicktoons.us@CA" tvg-logo="https://images.pluto.tv/channels/654ca7f92c1d3300086b608c/colorLogoPNG_1751457678592.png" group-title="Cartoons" tvg-country="US",Nicktoons (United States) CA
 https://jmp2.uk/plu-654ca7f92c1d3300086b608c.m3u8
-#EXTINF:-1 tvg-id="METV.bd" tvg-name="ME TV" tvg-logo="logos/me-tv.png" channel-id="METV.bd" tvg-country="BD" tvg-language="ben" group-title="Cartoons Backups",ME TV (Backup 1)
-https://iptvlive.ahmed-bd-org.workers.dev/me-tv-1/index.m3u8
 #EXTINF:-1 tvg-chno="105" tvg-id="premiumtv.international.metv_toons" tvg-name="MeTV Toons" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/metv_toons.png" group-title="Cartoons Backups" tvg-country="US" tvg-language="English" x-tier="community" x-status="verified" x-quality="sd" channel-id="MeTVToons.us",MeTV Toons (Backup 1)
 https://sr-live-weigel1.akamaized.net/out/v1/0d1dbf29e64e47bc991796cc24fbeb97/index_2.m3u8
 #EXTINF:-1 tvg-id="premiumtv.international.metv_toons" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/metv_toons.png" group-title="Cartoons Backups" tvg-country="US",MeTV Toons (Backup 2)
@@ -28,11 +22,15 @@ https://sr-live-weigel1.akamaized.net/out/v1/0d1dbf29e64e47bc991796cc24fbeb97/in
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=df9071d1a149fe61eef6e6b4c4922a12:56c69aae13a844b5a6b3820239e22deb
 https://sr-live-weigel1.akamaized.net/out/v1/48a208050eed4a9785e9d1a4a3f2e4f0/index.mpd
-#EXTINF:-1 tvg-chno="118" tvg-id="Nickelodeon.HD.us2" tvg-name="Nickelodeon" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s11006_dark_360w_270h.png" group-title="Kids" tvg-country="US",Nickelodeon
-http://23.237.104.27:8080/USA_NICKELODEON/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="NickelodeonClasico.us@LatAm" tvg-logo="https://images.pluto.tv/channels/5ddd7c348520b40009c347e2/colorLogoPNG_1750157294622.png" group-title="Kids" tvg-country="US",Nickelodeon Clasico (720p)
+https://jmp2.uk/plu-6824cda00101510f9eeaa011.m3u8
 #EXTINF:-1 tvg-id="NickelodeonClassico.us@BR" tvg-logo="https://images.pluto.tv/channels/5f12151794c1800007a8ae63/colorLogoPNG_1750157164414.png" group-title="Kids" tvg-country="US",Nickelodeon Classico (720p)
 https://jmp2.uk/plu-6824ce10c5d53e1351ceb8d1.m3u8
 #EXTINF:-1 tvg-id="Nickelodeonenespanol.us@SD" tvg-logo="https://images.pluto.tv/channels/5d8d08395f39465da6fb3ec4/colorLogoPNG.png" group-title="Kids" tvg-country="US",Nickelodeon en espanol
 https://jmp2.uk/plu-5d8d08395f39465da6fb3ec4.m3u8
 #EXTINF:-1 tvg-id="NickelodeonLatinAmerica.us@Panregional" tvg-name="Nickelodeon Latin America" tvg-country="US" tvg-language="Spanish" tvg-logo="https://i.imgur.com/E84jnP8.png" group-title="Kids" x-tier="community" x-status="verified" x-quality="1080p",Nickelodeon Latin America
 https://cdnbarinas.tvzamora.com/nickelodeon/index.m3u8
+#EXTINF:-1 tvg-id="METV.bd" tvg-name="ME TV" tvg-logo="logos/me-tv.png" tvg-chno="46" channel-id="METV.bd" tvg-country="BD" tvg-language="ben" group-title="International",ME TV
+https://iptvbd.live/metv1080/1080.m3u8
+#EXTINF:-1 tvg-id="METV.bd" tvg-name="ME TV" tvg-logo="logos/me-tv.png" channel-id="METV.bd" tvg-country="BD" tvg-language="ben" group-title="International Backups",ME TV (Backup 1)
+https://iptvlive.ahmed-bd-org.workers.dev/me-tv-1/index.m3u8

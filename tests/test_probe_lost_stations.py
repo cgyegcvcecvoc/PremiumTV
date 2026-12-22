@@ -7,6 +7,7 @@ from pathlib import Path
 from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
+import legacy_sunset  # noqa: E402
 import probe_lost_stations as probe  # noqa: E402
 import triage_links as triage  # noqa: E402
 
@@ -250,6 +251,48 @@ class RestoreWorkingTest(unittest.TestCase):
         self.assertIn("Total confirmed working channels: **4**", readme)
         self.assertIn("| Slovakia | 2 |", readme)
 
+    def test_restore_fails_when_country_header_has_no_channel_count(self):
+        path = self.root / "playlists" / "countries" / "Slovakia.m3u"
+        text = path.read_text(encoding="utf-8")
+        path.write_text(text.replace("working channels (1)", "working channels"),
+                        encoding="utf-8")
+        pending = [{"row": self.row, "urls": [self.CANDIDATE_URL]}]
+        results = {self.CANDIDATE_URL: {"status": "working", "reason": "hls, segment ok"}}
+        with self.assertRaisesRegex(RuntimeError, "Slovakia.m3u header has no channel count"):
+            probe.restore_working_candidates(
+                pending, results, root=self.root, run_generators=False,
+                logger=lambda *a: None)
+
+    def test_restore_updates_ae_playlist_for_ae_channel(self):
+        ae_url = "https://stream.example/ae360.m3u8"
+        ae_entry = ('#EXTINF:-1 tvg-id="ae.us.crime360" group-title="A&E Networks" '
+                    'tvg-country="SK",Crime 360\n' + ae_url)
+        all_path = self.root / "playlists" / "PremiumTV_all.m3u"
+        all_path.write_text(all_path.read_text(encoding="utf-8") + ae_entry + "\n",
+                            encoding="utf-8")
+        ae_existing = ('#EXTINF:-1 tvg-id="ae.us.other" group-title="A&E Networks" '
+                       'tvg-country="SK",Other A&E\nhttps://stream.example/other.m3u8')
+        ae_path = self.root / "playlists" / "AE_Channels.m3u"
+        ae_path.write_text("\n".join([
+            self.header,
+            "# A&E and A+E Networks working channels (1) - updated 2026-12-20 22:05 UTC",
+            ae_existing,
+        ]) + "\n", encoding="utf-8")
+        row = {"key": "crime360|SLOVAKIA", "name": "Crime 360", "country": "Slovakia",
+               "source": "ae-networks", "reason": "HTTP 404",
+               "url": "https://dead/crime360", "candidates": [ae_url]}
+        pending = [{"row": row, "urls": [ae_url]}]
+        results = {ae_url: {"status": "working", "reason": "hls, segment ok"}}
+        restored = probe.restore_working_candidates(
+            pending, results, root=self.root, run_generators=False, logger=lambda *a: None)
+        self.assertEqual(restored, {"crime360|SLOVAKIA": ae_url})
+        ae_text = ae_path.read_text(encoding="utf-8")
+        self.assertIn(ae_url, ae_text)
+        self.assertIn("https://stream.example/other.m3u8", ae_text)
+        self.assertIn("# A&E and A+E Networks working channels (2)", ae_text)
+        premium = (self.root / "playlists" / "PremiumTV.m3u").read_text(encoding="utf-8")
+        self.assertIn(ae_url, premium)
+
     def test_main_marks_restored_after_publishing_and_records_ledger(self):
         fake = fake_probe({"https://pool/1a": "working",
                            "https://pool/1b": "offline",
@@ -284,6 +327,109 @@ class RestoreWorkingTest(unittest.TestCase):
         self.assertEqual(code, 0)
         restore.assert_not_called()
         self.assertEqual(self.ledger.read_text(encoding="utf-8"), before)
+
+
+class UsaLegacyRestoreTest(unittest.TestCase):
+    """Restore paths for the USA feed that the legacy sunset script mirrors."""
+
+    CANDIDATE_URL = "https://stream.example/usa-restored.m3u8"
+
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.root = Path(self.tmp.name)
+        playlists = self.root / "playlists"
+        for name in ("sources", "checks", "categories", "countries", "live"):
+            (playlists / name).mkdir(parents=True)
+        (playlists / "sources" / "curated-channels.m3u").write_text(
+            "#EXTM3U\n# Curated channels\n", encoding="utf-8")
+        self.header = "#EXTM3U x-tvg-url=\"https://epg.example/PremiumTV.xml\""
+        existing = ("#EXTINF:-1 tvg-id=\"one.us\" group-title=\"News\" tvg-country=\"US\",One News\n"
+                    "https://existing/one.m3u8")
+        candidate_entry = (
+            "#EXTINF:-1 tvg-id=\"two.us\" group-title=\"Sports\" tvg-country=\"US\",Two Sports\n"
+            + self.CANDIDATE_URL)
+        title = ("# 1 channels - categories rebuilt 2026-12-20 22:15 UTC "
+                 "(2026-12-20 05:15 PM EST) - old - 1 groups")
+        (playlists / "PremiumTV.m3u").write_text(
+            "\n".join([self.header, title, existing]) + "\n", encoding="utf-8")
+        (playlists / "PremiumTV_all.m3u").write_text(
+            "\n".join([self.header, title, existing, candidate_entry]) + "\n",
+            encoding="utf-8")
+        self.legacy_channels = "\n".join([
+            self.header,
+            "# USA working channels (1) - updated 2026-12-20 22:05 UTC (2026-12-20 05:05 PM EST) - old",
+            existing,
+        ]) + "\n"
+        (playlists / "countries" / "USA.m3u").write_text(self.legacy_channels, encoding="utf-8")
+        (playlists / "countries" / "README.md").write_text(
+            "# Country Playlists\n\nTotal countries: **1**  |  Total confirmed working channels: **1**\n\n"
+            "| Country | Working channels |\n|---|---:|\n"
+            "| USA | 1 | [`USA.m3u`](USA.m3u) |\n", encoding="utf-8")
+        self.notice = self.root / "app-update-notice.json"
+        self.row = {"key": "twosports|USA", "name": "Two Sports", "country": "USA",
+                    "source": "free-tv", "reason": "HTTP 404",
+                    "url": "https://dead/two", "candidates": [self.CANDIDATE_URL]}
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def _write_notice(self, support_ends: str) -> None:
+        self.notice.write_text(json.dumps({
+            "enabled": True,
+            "releases_url": "https://github.com/example/releases/latest",
+            "first_warning_utc": "2026-01-01T00:00:00Z",
+            "support_ends_utc": support_ends,
+            "grace_days": 0,
+            "rules": [],
+        }), encoding="utf-8")
+
+    def _restore(self):
+        pending = [{"row": self.row, "urls": [self.CANDIDATE_URL]}]
+        results = {self.CANDIDATE_URL: {"status": "working", "reason": "hls, segment ok"}}
+        return probe.restore_working_candidates(
+            pending, results, root=self.root, run_generators=False, logger=lambda *a: None)
+
+    def test_live_legacy_usa_restore_updates_legacy_and_mirrors_to_live(self):
+        self._write_notice("2099-12-31T23:59:59Z")
+        self.assertEqual(probe._country_playlist_path(self.root, "USA"),
+                         self.root / "playlists" / "countries" / "USA.m3u")
+        restored = self._restore()
+        self.assertEqual(restored, {"twosports|USA": self.CANDIDATE_URL})
+        legacy = (self.root / "playlists" / "countries" / "USA.m3u").read_text(encoding="utf-8")
+        live = (self.root / "playlists" / "live" / "USA.m3u").read_text(encoding="utf-8")
+        self.assertFalse(legacy_sunset.is_frozen(self.root / "playlists" / "countries" / "USA.m3u"))
+        self.assertIn(self.CANDIDATE_URL, legacy)
+        self.assertIn("# USA working channels (2)", legacy)
+        self.assertTrue(legacy_sunset.is_notice_entry_text(legacy))
+        self.assertIn(self.CANDIDATE_URL, live)
+        self.assertFalse(legacy_sunset.is_notice_entry_text(live))
+        self.assertEqual(live, legacy_sunset.strip_notice_entries(legacy))
+        readme = (self.root / "playlists" / "countries" / "README.md").read_text(encoding="utf-8")
+        self.assertIn("| USA | 2 |", readme)
+
+    def test_frozen_legacy_usa_restore_updates_live_mirror_only(self):
+        self._write_notice("2020-01-01T00:00:00Z")
+        applied = legacy_sunset.apply(root=self.root)
+        self.assertTrue(applied["ok"], applied["problems"])
+        legacy_path = self.root / "playlists" / "countries" / "USA.m3u"
+        pinned_path = self.root / "playlists" / "legacy" / "USA.m3u"
+        live_path = self.root / "playlists" / "live" / "USA.m3u"
+        self.assertTrue(legacy_sunset.is_frozen(legacy_path))
+        legacy_before = legacy_path.read_text(encoding="utf-8")
+        pinned_before = pinned_path.read_text(encoding="utf-8")
+        self.assertEqual(probe._country_playlist_path(self.root, "USA"), live_path)
+        restored = self._restore()
+        self.assertEqual(restored, {"twosports|USA": self.CANDIDATE_URL})
+        legacy_after = legacy_path.read_text(encoding="utf-8")
+        live_after = live_path.read_text(encoding="utf-8")
+        self.assertEqual(legacy_after, legacy_before)
+        self.assertEqual(pinned_path.read_text(encoding="utf-8"), pinned_before)
+        self.assertNotIn(self.CANDIDATE_URL, legacy_after)
+        self.assertIn(self.CANDIDATE_URL, live_after)
+        self.assertIn("# USA working channels (2)", live_after)
+        self.assertFalse(legacy_sunset.is_notice_entry_text(live_after))
+        readme = (self.root / "playlists" / "countries" / "README.md").read_text(encoding="utf-8")
+        self.assertIn("| USA | 2 |", readme)
 
 
 if __name__ == "__main__":

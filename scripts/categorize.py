@@ -1347,6 +1347,10 @@ SINGLETON_FOLDS: dict[str, str] = {
     # 24h filed itself under the Spanish "news bulletins" label after the
     # 2026-12-15 07:42 EST publish; the shelf it belongs on has 1,100+.
     "informativos": "News",
+    # NBC Sports Channels is an offshoot of the NBC shelf. A lone entry (or a
+    # lone spare feed) joins the NBC shelf instead of spending a one-channel
+    # rail row on it in a small country list (issue #211).
+    "nbc sports channels": "NBC",
     # Spanish and regional one-offs seen in the 2026-12-20 re-check of the
     # country playlists. "Musicales" holds music channels and "Int. América"
     # holds Latin American channels; the regional labels follow the other

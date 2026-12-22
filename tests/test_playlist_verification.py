@@ -299,7 +299,7 @@ class VerifyPlaylistTest(unittest.TestCase):
         repo = "https://raw.githubusercontent.com/o/r/main/EPG/PremiumTV.xml"
         return "\n".join([
             f'#EXTM3U x-tvg-url="{repo}"',
-            "# working links",
+            "# 2 channels - categories rebuilt 2026-12-20 22:15 UTC (2026-12-20 05:15 PM EST) - test",
             '#EXTINF:-1 tvg-id="ESPN.us" group-title="Sports",ESPN (1080p)',
             "http://x.test/espn.m3u8",
             '#EXTINF:-1 tvg-id="CNN.us" group-title="News",CNN',
@@ -348,6 +348,20 @@ class VerifyPlaylistTest(unittest.TestCase):
         self.assertIn("advertises 21 guides", joined)
         self.assertEqual(len(report["dead_links"]), 1)
         self.assertGreater(report["out_of_order"], 0)
+
+    def test_stale_header_count_is_reported(self):
+        text = self.good_playlist().replace("# 2 channels", "# 5 channels")
+        report = self.report_for(text)
+        joined = " | ".join(report["issues"])
+        self.assertIn("header says 5 channels, but list.m3u holds 2 channels", joined)
+
+    def test_missing_header_count_is_reported(self):
+        text = self.good_playlist().replace(
+            "# 2 channels - categories rebuilt 2026-12-20 22:15 UTC (2026-12-20 05:15 PM EST) - test",
+            "# working links")
+        report = self.report_for(text)
+        joined = " | ".join(report["issues"])
+        self.assertIn("header has no channel count; 2 channels parsed", joined)
 
     def test_missing_ids_are_reported(self):
         text = "\n".join(['#EXTM3U', '#EXTINF:-1 group-title="News",No Id', "http://x.test/a.m3u8", ""])
