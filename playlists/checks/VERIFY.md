@@ -1,9 +1,9 @@
 # Playlist and guide verification
 
-- **Generated:** 2026-12-22T12:32:15+00:00 UTC
+- **Generated:** 2026-12-22T12:44:30+00:00 UTC
 - **Playlists checked:** 183 (39690 entries)
 - **Playlists with problems:** 0
-- **Playlists with guide-coverage notes:** 128
+- **Playlists with guide-coverage notes:** 79
 - **Links published that the deep check called dead:** 0
 - **Category shelf files:** 206 (0 problem(s))
 - **Curated categories (in the published order):** Sports, Sports Backups, Lifestyle, Lifestyle Backups, Fox Channels, CBS, NBC, Cartoons, Cartoons Backups, PBS, PBS Backups, Game Shows, Game Shows Backups, International, International Backups, News, News Backups, Music, Music Backups, Religious, Religious Backups, Entertainment, Entertainment Backups, Movies, Movies Backups, Kids, Kids Backups, Culture, Culture Backups, Documentary, Documentary Backups, Europe, Europe Backups, Education, Education Backups, Asia, Business, Business Backups, Legislative, Legislative Backups, Africa, Series, Series Backups, North America, North America Backups, A&E Networks, A&E Networks Backups, South America, South America Backups, Classic TV, Family, Canada, Canada Backups, Comedy, Comedy Backups, United States, United States Backups, Weather, Backup, Backup Backups, Andalucía, Australia, Australia Backups, Beachcam, Bonaire, C. Valenciana, Cataluña, DLTV, India, India Backups, Indian Bangla, Int. América, LᴏᴄᴀʟNᴏᴡ: More Cities, NZ, NZ Backups, Online TV, Pakistani, Pakistani Backups, Reality, Reality Backups, Review, Romance, UK, United Kingdom, United Kingdom Backups, Other, Other Backups
@@ -13,101 +13,101 @@
 
 | Playlist | Entries | Groups in use | Out of order | Groups to normalise | Header guides | Dead links | EPG ids declared | EPG ids with listings |
 |---|---:|---|---:|---:|---:|---:|---:|---:|
-| `playlists/PremiumTV.m3u` | 19719 | Sports, Lifestyle, Fox Channels, CBS, NBC, NBC Sports Channels, Cartoons, PBS, Game Shows, International, News, Music, Movies, Entertainment, Religious, United States, Documentary, Europe, Kids, Canada, Series, Asia, South America, United Kingdom, Beachcam, North America, LᴏᴄᴀʟNᴏᴡ: More Cities, A&E Networks, Culture, Education, India, Legislative, Australia, Comedy, Business, NZ, Classic TV, Andalucía, Backup, En Español, Local TV, Family, Reality, Au, Africa, Cataluña, CREATORS, C. Valenciana, Crime, Musicales, Indian Bangla, Aria Web Channels, Drama, Int. América, Nz, Weather, Online TV, Sci-Fi, UK, DLTV, Pakistani, Canarias, Galicia, Int. Europa, Religiosos, C. de Madrid, Infantiles, Int. Otros, Review, País Vasco, True Crime, Cantabria, Rádios, Season's Greetings, Westerns, 100 ou Mais, Castilla-La Mancha, Extremadura, Generalistas, Global TV, Int. Asia, R. de Murcia, Relax, Romance, Sydney, Animals & Nature, Bonaire, C. Foral de Navarra, Crime Drama, Educational, FEATURED, HISTORY + DOCS, Int. África, La Rioja, LᴏᴄᴀʟNᴏᴡ: Action, LᴏᴄᴀʟNᴏᴡ: Crime & Drama, LᴏᴄᴀʟNᴏᴡ: True Crime, Spanish Language, Other | 0 | 0 | 3 | 0 | 14883/15219 (97.8%) | 3295 (21.6%) |
-| `playlists/AE_Channels.m3u` | 237 | Lifestyle, Game Shows, A&E Networks, Reality, Documentary | 0 | 0 | 3 | 0 | 130/132 (98.5%) | 54 (40.9%) |
+| `playlists/PremiumTV.m3u` | 19719 | Sports, Lifestyle, Fox Channels, CBS, NBC, NBC Sports Channels, Cartoons, PBS, Game Shows, International, News, Music, Movies, Entertainment, Religious, United States, Documentary, Europe, Kids, Canada, Series, Asia, South America, United Kingdom, Beachcam, North America, LᴏᴄᴀʟNᴏᴡ: More Cities, A&E Networks, Culture, Education, India, Legislative, Australia, Comedy, Business, NZ, Classic TV, Andalucía, Backup, En Español, Local TV, Family, Reality, Au, Africa, Cataluña, CREATORS, C. Valenciana, Crime, Musicales, Indian Bangla, Aria Web Channels, Drama, Int. América, Nz, Weather, Online TV, Sci-Fi, UK, DLTV, Pakistani, Canarias, Galicia, Int. Europa, Religiosos, C. de Madrid, Infantiles, Int. Otros, Review, País Vasco, True Crime, Cantabria, Rádios, Season's Greetings, Westerns, 100 ou Mais, Castilla-La Mancha, Extremadura, Generalistas, Global TV, Int. Asia, R. de Murcia, Relax, Romance, Sydney, Animals & Nature, Bonaire, C. Foral de Navarra, Crime Drama, Educational, FEATURED, HISTORY + DOCS, Int. África, La Rioja, LᴏᴄᴀʟNᴏᴡ: Action, LᴏᴄᴀʟNᴏᴡ: Crime & Drama, LᴏᴄᴀʟNᴏᴡ: True Crime, Spanish Language, Other | 0 | 0 | 3 | 0 | 15219/15219 (100.0%) | 3386 (22.2%) |
+| `playlists/AE_Channels.m3u` | 237 | Lifestyle, Game Shows, A&E Networks, Reality, Documentary | 0 | 0 | 3 | 0 | 132/132 (100.0%) | 57 (43.2%) |
 | `playlists/Priority_Channels.m3u` | 15 | Sports, Cartoons, Kids, International | 0 | 0 | 3 | 0 | 12/12 (100.0%) | 4 (33.3%) |
 | `playlists/countries/Afghanistan.m3u` | 9 | International, Education, Movies, Music, Religious | 0 | 0 | 1 | 0 | 9/9 (100.0%) | 0 (0.0%) |
-| `playlists/countries/Albania.m3u` | 29 | International, News, Kids, Movies, Music | 0 | 0 | 1 | 0 | 23/26 (88.5%) | 4 (15.4%) |
-| `playlists/countries/Algeria.m3u` | 22 | International, News, Entertainment, Kids | 0 | 0 | 1 | 0 | 13/14 (92.9%) | 4 (28.6%) |
+| `playlists/countries/Albania.m3u` | 29 | International, News, Kids, Movies, Music | 0 | 0 | 1 | 0 | 26/26 (100.0%) | 7 (26.9%) |
+| `playlists/countries/Algeria.m3u` | 22 | International, News, Entertainment, Kids | 0 | 0 | 1 | 0 | 14/14 (100.0%) | 4 (28.6%) |
 | `playlists/countries/Andorra.m3u` | 1 | International | 0 | 0 | 1 | 0 | 1/1 (100.0%) | 0 (0.0%) |
 | `playlists/countries/Angola.m3u` | 3 | International, Music, Religious | 0 | 0 | 1 | 0 | 3/3 (100.0%) | 0 (0.0%) |
 | `playlists/countries/Antigua_and_Barbuda.m3u` | 1 | International | 0 | 0 | 1 | 0 | 1/1 (100.0%) | 0 (0.0%) |
 | `playlists/countries/Arab_World.m3u` | 14 | International, Entertainment, Kids, Movies | 0 | 0 | 1 | 0 | 14/14 (100.0%) | 0 (0.0%) |
-| `playlists/countries/Argentina.m3u` | 165 | Sports, Lifestyle, Cartoons, South America, International, Music, News, Entertainment, Movies, Kids, Religious, Culture, Classic TV, Documentary, Education | 0 | 0 | 1 | 0 | 148/154 (96.1%) | 25 (16.2%) |
+| `playlists/countries/Argentina.m3u` | 165 | Sports, Lifestyle, Cartoons, South America, International, Music, News, Entertainment, Movies, Kids, Religious, Culture, Classic TV, Documentary, Education | 0 | 0 | 1 | 0 | 154/154 (100.0%) | 26 (16.9%) |
 | `playlists/countries/Armenia.m3u` | 6 | International, News | 0 | 0 | 1 | 0 | 5/5 (100.0%) | 1 (20.0%) |
 | `playlists/countries/Aruba.m3u` | 7 | Lifestyle, Music, International | 0 | 0 | 1 | 0 | 7/7 (100.0%) | 0 (0.0%) |
-| `playlists/countries/Australia.m3u` | 178 | Sports, Lifestyle, Cartoons, Australia, News, Movies, Music, Documentary, Religious, Weather, International, Kids, NZ | 0 | 0 | 1 | 0 | 155/156 (99.4%) | 19 (12.2%) |
+| `playlists/countries/Australia.m3u` | 178 | Sports, Lifestyle, Cartoons, Australia, News, Movies, Music, Documentary, Religious, Weather, International, Kids, NZ | 0 | 0 | 1 | 0 | 156/156 (100.0%) | 20 (12.8%) |
 | `playlists/countries/Austria.m3u` | 199 | Sports, Lifestyle, Cartoons, International, Music, Documentary, News, Movies, Entertainment, Kids, Religious, Business, Culture, Europe | 0 | 0 | 1 | 0 | 191/191 (100.0%) | 11 (5.8%) |
 | `playlists/countries/Azerbaijan.m3u` | 13 | International | 0 | 0 | 1 | 0 | 11/11 (100.0%) | 0 (0.0%) |
 | `playlists/countries/Bahamas.m3u` | 3 | Entertainment, International, Music | 0 | 0 | 1 | 0 | 3/3 (100.0%) | 0 (0.0%) |
 | `playlists/countries/Bahrain.m3u` | 9 | Sports, International, Religious | 0 | 0 | 1 | 0 | 5/5 (100.0%) | 0 (0.0%) |
-| `playlists/countries/Bangladesh.m3u` | 116 | Sports, International, Backup, News, Religious, Entertainment, Review, Culture, Movies, Music | 0 | 0 | 1 | 0 | 61/64 (95.3%) | 0 (0.0%) |
-| `playlists/countries/Belarus.m3u` | 28 | Sports, International, Europe, Music, News, Culture, Entertainment, Other | 0 | 0 | 1 | 0 | 23/24 (95.8%) | 0 (0.0%) |
-| `playlists/countries/Belgium.m3u` | 20 | Cartoons, Music, International, Europe, Legislative, Culture, Entertainment, News | 0 | 0 | 1 | 0 | 15/18 (83.3%) | 1 (5.6%) |
+| `playlists/countries/Bangladesh.m3u` | 116 | Sports, International, Backup, News, Religious, Entertainment, Review, Culture, Movies, Music | 0 | 0 | 1 | 0 | 64/64 (100.0%) | 0 (0.0%) |
+| `playlists/countries/Belarus.m3u` | 28 | Sports, International, Europe, Music, News, Culture, Entertainment, Other | 0 | 0 | 1 | 0 | 24/24 (100.0%) | 0 (0.0%) |
+| `playlists/countries/Belgium.m3u` | 20 | Cartoons, Music, International, Europe, Legislative, Culture, Entertainment, News | 0 | 0 | 1 | 0 | 18/18 (100.0%) | 2 (11.1%) |
 | `playlists/countries/Belize.m3u` | 1 | Religious | 0 | 0 | 1 | 0 | 1/1 (100.0%) | 0 (0.0%) |
-| `playlists/countries/Benin.m3u` | 9 | International, Africa, News, Business, Kids | 0 | 0 | 1 | 0 | 8/9 (88.9%) | 1 (11.1%) |
-| `playlists/countries/Bolivia.m3u` | 84 | Sports, Lifestyle, South America, International, Music, Religious, Entertainment, Business, Culture, Documentary, Education | 0 | 0 | 1 | 0 | 73/76 (96.0%) | 2 (2.6%) |
+| `playlists/countries/Benin.m3u` | 9 | International, Africa, News, Business, Kids | 0 | 0 | 1 | 0 | 9/9 (100.0%) | 1 (11.1%) |
+| `playlists/countries/Bolivia.m3u` | 84 | Sports, Lifestyle, South America, International, Music, Religious, Entertainment, Business, Culture, Documentary, Education | 0 | 0 | 1 | 0 | 76/76 (100.0%) | 2 (2.6%) |
 | `playlists/countries/Bosnia_and_Herzegovina.m3u` | 8 | International, Europe, News | 0 | 0 | 1 | 0 | 8/8 (100.0%) | 0 (0.0%) |
-| `playlists/countries/Brazil.m3u` | 196 | Sports, Lifestyle, Cartoons, International, South America, Entertainment, Movies, Religious, News, Culture, Documentary, Education, Kids, Music, A&E Networks, Classic TV, Legislative | 0 | 0 | 1 | 0 | 184/189 (97.4%) | 43 (22.8%) |
+| `playlists/countries/Brazil.m3u` | 196 | Sports, Lifestyle, Cartoons, International, South America, Entertainment, Movies, Religious, News, Culture, Documentary, Education, Kids, Music, A&E Networks, Classic TV, Legislative | 0 | 0 | 1 | 0 | 189/189 (100.0%) | 43 (22.8%) |
 | `playlists/countries/British_Virgin_Islands.m3u` | 2 | International, Religious | 0 | 0 | 1 | 0 | 2/2 (100.0%) | 0 (0.0%) |
-| `playlists/countries/Bulgaria.m3u` | 69 | Sports, Lifestyle, Cartoons, Movies, Documentary, International, Music, Kids, Europe, News, Religious, Entertainment, A&E Networks, Business, Classic TV, Culture, Family, Series | 0 | 0 | 1 | 0 | 65/68 (95.6%) | 31 (45.6%) |
+| `playlists/countries/Bulgaria.m3u` | 69 | Sports, Lifestyle, Cartoons, Movies, Documentary, International, Music, Kids, Europe, News, Religious, Entertainment, A&E Networks, Business, Classic TV, Culture, Family, Series | 0 | 0 | 1 | 0 | 68/68 (100.0%) | 32 (47.1%) |
 | `playlists/countries/Burkina_Faso.m3u` | 2 | Culture, News | 0 | 0 | 1 | 0 | 2/2 (100.0%) | 0 (0.0%) |
 | `playlists/countries/Burundi.m3u` | 3 | Entertainment, International | 0 | 0 | 1 | 0 | 3/3 (100.0%) | 0 (0.0%) |
-| `playlists/countries/Cambodia.m3u` | 18 | Lifestyle, Education, International, Asia, News, Religious, Entertainment | 0 | 0 | 1 | 0 | 17/18 (94.4%) | 1 (5.6%) |
-| `playlists/countries/Cameroon.m3u` | 11 | Sports, News, International, Africa, Culture, Entertainment, Movies | 0 | 0 | 1 | 0 | 10/11 (90.9%) | 0 (0.0%) |
-| `playlists/countries/Canada.m3u` | 575 | Sports, Lifestyle, NBC, Cartoons, PBS, Game Shows, Canada, Music, News, Documentary, Entertainment, Movies, Religious, Culture, International, A&E Networks, Kids, Business, Education, Series, Animals & Nature, Legislative, Weather, Comedy, NZ | 0 | 0 | 1 | 0 | 429/473 (90.7%) | 87 (18.4%) |
+| `playlists/countries/Cambodia.m3u` | 18 | Lifestyle, Education, International, Asia, News, Religious, Entertainment | 0 | 0 | 1 | 0 | 18/18 (100.0%) | 1 (5.6%) |
+| `playlists/countries/Cameroon.m3u` | 11 | Sports, News, International, Africa, Culture, Entertainment, Movies | 0 | 0 | 1 | 0 | 11/11 (100.0%) | 0 (0.0%) |
+| `playlists/countries/Canada.m3u` | 575 | Sports, Lifestyle, NBC, Cartoons, PBS, Game Shows, Canada, Music, News, Documentary, Entertainment, Movies, Religious, Culture, International, A&E Networks, Kids, Business, Education, Series, Animals & Nature, Legislative, Weather, Comedy, NZ | 0 | 0 | 1 | 0 | 473/473 (100.0%) | 98 (20.7%) |
 | `playlists/countries/Cape_Verde.m3u` | 1 | Music | 0 | 0 | 1 | 0 | 1/1 (100.0%) | 0 (0.0%) |
-| `playlists/countries/Caribbean_Netherlands.m3u` | 4 | Bonaire, Culture, Music | 0 | 0 | 1 | 0 | 3/4 (75.0%) | 0 (0.0%) |
+| `playlists/countries/Caribbean_Netherlands.m3u` | 4 | Bonaire, Culture, Music | 0 | 0 | 1 | 0 | 4/4 (100.0%) | 0 (0.0%) |
 | `playlists/countries/Chad.m3u` | 1 | International | 0 | 0 | 1 | 0 | 1/1 (100.0%) | 0 (0.0%) |
-| `playlists/countries/Chile.m3u` | 198 | Sports, Lifestyle, Cartoons, International, Music, South America, Entertainment, News, Religious, Culture, Education, Kids, Movies, Business, Classic TV, Comedy, Series | 0 | 0 | 1 | 0 | 170/177 (96.0%) | 17 (9.6%) |
-| `playlists/countries/China.m3u` | 117 | Sports, Lifestyle, International, News, Asia, Culture, Kids, Documentary, Movies, Business, Education, Music, Entertainment, Classic TV, Legislative, Religious | 0 | 0 | 1 | 0 | 96/98 (98.0%) | 22 (22.4%) |
-| `playlists/countries/Colombia.m3u` | 138 | Sports, Lifestyle, NBC, Cartoons, South America, International, Music, Religious, Entertainment, News, Culture, Movies, Int. América, Classic TV, Education, Family, Legislative | 0 | 0 | 1 | 0 | 112/114 (98.2%) | 24 (21.1%) |
-| `playlists/countries/Costa_Rica.m3u` | 60 | Sports, Lifestyle, North America, International, Music, Religious, Entertainment, Kids, News | 0 | 0 | 1 | 0 | 49/50 (98.0%) | 6 (12.0%) |
+| `playlists/countries/Chile.m3u` | 198 | Sports, Lifestyle, Cartoons, International, Music, South America, Entertainment, News, Religious, Culture, Education, Kids, Movies, Business, Classic TV, Comedy, Series | 0 | 0 | 1 | 0 | 177/177 (100.0%) | 17 (9.6%) |
+| `playlists/countries/China.m3u` | 117 | Sports, Lifestyle, International, News, Asia, Culture, Kids, Documentary, Movies, Business, Education, Music, Entertainment, Classic TV, Legislative, Religious | 0 | 0 | 1 | 0 | 98/98 (100.0%) | 22 (22.4%) |
+| `playlists/countries/Colombia.m3u` | 138 | Sports, Lifestyle, NBC, Cartoons, South America, International, Music, Religious, Entertainment, News, Culture, Movies, Int. América, Classic TV, Education, Family, Legislative | 0 | 0 | 1 | 0 | 114/114 (100.0%) | 24 (21.1%) |
+| `playlists/countries/Costa_Rica.m3u` | 60 | Sports, Lifestyle, North America, International, Music, Religious, Entertainment, Kids, News | 0 | 0 | 1 | 0 | 50/50 (100.0%) | 6 (12.0%) |
 | `playlists/countries/Croatia.m3u` | 15 | Lifestyle, International, Music, News, Entertainment, Other | 0 | 0 | 1 | 0 | 15/15 (100.0%) | 7 (46.7%) |
 | `playlists/countries/Cuba.m3u` | 2 | International, News | 0 | 0 | 1 | 0 | 2/2 (100.0%) | 0 (0.0%) |
 | `playlists/countries/Curacao.m3u` | 3 | Entertainment, International, Music | 0 | 0 | 1 | 0 | 3/3 (100.0%) | 0 (0.0%) |
-| `playlists/countries/Cyprus.m3u` | 13 | International, Religious, Entertainment, Kids | 0 | 0 | 1 | 0 | 10/11 (90.9%) | 0 (0.0%) |
-| `playlists/countries/Czechia.m3u` | 117 | Sports, Lifestyle, Cartoons, International, Movies, Documentary, Music, Europe, Kids, News, A&E Networks, Canada, Other | 0 | 0 | 1 | 0 | 98/100 (98.0%) | 55 (55.0%) |
+| `playlists/countries/Cyprus.m3u` | 13 | International, Religious, Entertainment, Kids | 0 | 0 | 1 | 0 | 11/11 (100.0%) | 1 (9.1%) |
+| `playlists/countries/Czechia.m3u` | 117 | Sports, Lifestyle, Cartoons, International, Movies, Documentary, Music, Europe, Kids, News, A&E Networks, Canada, Other | 0 | 0 | 1 | 0 | 100/100 (100.0%) | 56 (56.0%) |
 | `playlists/countries/DR_Congo.m3u` | 3 | Entertainment, Movies, News | 0 | 0 | 1 | 0 | 3/3 (100.0%) | 0 (0.0%) |
-| `playlists/countries/Denmark.m3u` | 11 | International, Legislative | 0 | 0 | 1 | 0 | 7/11 (63.6%) | 5 (45.5%) |
-| `playlists/countries/Dominican_Republic.m3u` | 230 | Sports, Lifestyle, Cartoons, North America, International, Entertainment, News, Music, Religious, Kids, Movies, Culture, Family, Other | 0 | 0 | 1 | 0 | 208/222 (93.7%) | 1 (0.4%) |
-| `playlists/countries/Ecuador.m3u` | 70 | Sports, Music, South America, International, Entertainment, Religious, Culture, Education, News, Legislative | 0 | 0 | 1 | 0 | 65/68 (95.6%) | 7 (10.3%) |
+| `playlists/countries/Denmark.m3u` | 11 | International, Legislative | 0 | 0 | 1 | 0 | 11/11 (100.0%) | 7 (63.6%) |
+| `playlists/countries/Dominican_Republic.m3u` | 230 | Sports, Lifestyle, Cartoons, North America, International, Entertainment, News, Music, Religious, Kids, Movies, Culture, Family, Other | 0 | 0 | 1 | 0 | 222/222 (100.0%) | 0 (0.0%) |
+| `playlists/countries/Ecuador.m3u` | 70 | Sports, Music, South America, International, Entertainment, Religious, Culture, Education, News, Legislative | 0 | 0 | 1 | 0 | 68/68 (100.0%) | 7 (10.3%) |
 | `playlists/countries/Egypt.m3u` | 37 | Lifestyle, Entertainment, International, Religious, News, Music, Kids | 0 | 0 | 1 | 0 | 26/26 (100.0%) | 4 (15.4%) |
 | `playlists/countries/El_Salvador.m3u` | 23 | Cartoons, Religious, International, North America, Legislative | 0 | 0 | 1 | 0 | 22/22 (100.0%) | 4 (18.2%) |
 | `playlists/countries/Equatorial_Guinea.m3u` | 2 | Entertainment, International | 0 | 0 | 1 | 0 | 2/2 (100.0%) | 0 (0.0%) |
 | `playlists/countries/Eritrea.m3u` | 1 | International | 0 | 0 | 1 | 0 | 1/1 (100.0%) | 0 (0.0%) |
-| `playlists/countries/Estonia.m3u` | 29 | Music, International, Religious, Culture, Entertainment, Movies, Series | 0 | 0 | 1 | 0 | 23/24 (95.8%) | 6 (25.0%) |
+| `playlists/countries/Estonia.m3u` | 29 | Music, International, Religious, Culture, Entertainment, Movies, Series | 0 | 0 | 1 | 0 | 24/24 (100.0%) | 6 (25.0%) |
 | `playlists/countries/Ethiopia.m3u` | 1 | Religious | 0 | 0 | 1 | 0 | 1/1 (100.0%) | 0 (0.0%) |
 | `playlists/countries/Faroe_Islands.m3u` | 2 | International | 0 | 0 | 1 | 0 | 2/2 (100.0%) | 0 (0.0%) |
-| `playlists/countries/Finland.m3u` | 44 | Lifestyle, International, Music, Religious, Europe, Movies, News | 0 | 0 | 1 | 0 | 23/27 (85.2%) | 7 (25.9%) |
-| `playlists/countries/France.m3u` | 630 | Sports, Lifestyle, Cartoons, International, News, Music, Movies, Entertainment, Documentary, Europe, Kids, Religious, Culture, Series, A&E Networks, Business, Education, Classic TV, Legislative | 0 | 0 | 1 | 0 | 503/521 (96.5%) | 130 (24.9%) |
+| `playlists/countries/Finland.m3u` | 44 | Lifestyle, International, Music, Religious, Europe, Movies, News | 0 | 0 | 1 | 0 | 27/27 (100.0%) | 8 (29.6%) |
+| `playlists/countries/France.m3u` | 630 | Sports, Lifestyle, Cartoons, International, News, Music, Movies, Entertainment, Documentary, Europe, Kids, Religious, Culture, Series, A&E Networks, Business, Education, Classic TV, Legislative | 0 | 0 | 1 | 0 | 521/521 (100.0%) | 135 (25.9%) |
 | `playlists/countries/French_Guiana.m3u` | 1 | International | 0 | 0 | 1 | 0 | 1/1 (100.0%) | 0 (0.0%) |
 | `playlists/countries/Gambia.m3u` | 1 | Africa | 0 | 0 | 1 | 0 | 1/1 (100.0%) | 0 (0.0%) |
 | `playlists/countries/Georgia.m3u` | 14 | Sports, International, News, Business, Religious | 0 | 0 | 1 | 0 | 12/12 (100.0%) | 1 (8.3%) |
-| `playlists/countries/Germany.m3u` | 535 | Sports, Lifestyle, Cartoons, International, Movies, Documentary, Entertainment, Music, Europe, Kids, News, Series, Comedy, Religious, Classic TV, A&E Networks, Business, Culture, Education, Legislative | 0 | 0 | 1 | 0 | 497/505 (98.4%) | 69 (13.7%) |
-| `playlists/countries/Ghana.m3u` | 8 | International, Religious, Africa, Entertainment, News | 0 | 0 | 1 | 0 | 7/8 (87.5%) | 1 (12.5%) |
-| `playlists/countries/Greece.m3u` | 95 | Sports, Lifestyle, International, Europe, News, Music, Movies, Entertainment, Religious, Kids, Legislative | 0 | 0 | 1 | 0 | 82/85 (96.5%) | 9 (10.6%) |
+| `playlists/countries/Germany.m3u` | 535 | Sports, Lifestyle, Cartoons, International, Movies, Documentary, Entertainment, Music, Europe, Kids, News, Series, Comedy, Religious, Classic TV, A&E Networks, Business, Culture, Education, Legislative | 0 | 0 | 1 | 0 | 505/505 (100.0%) | 76 (15.0%) |
+| `playlists/countries/Ghana.m3u` | 8 | International, Religious, Africa, Entertainment, News | 0 | 0 | 1 | 0 | 8/8 (100.0%) | 2 (25.0%) |
+| `playlists/countries/Greece.m3u` | 95 | Sports, Lifestyle, International, Europe, News, Music, Movies, Entertainment, Religious, Kids, Legislative | 0 | 0 | 1 | 0 | 85/85 (100.0%) | 9 (10.6%) |
 | `playlists/countries/Guadeloupe.m3u` | 5 | Music, International | 0 | 0 | 1 | 0 | 5/5 (100.0%) | 0 (0.0%) |
 | `playlists/countries/Guam.m3u` | 2 | Music, News | 0 | 0 | 1 | 0 | 2/2 (100.0%) | 0 (0.0%) |
-| `playlists/countries/Guatemala.m3u` | 35 | North America, Religious, International, Entertainment, Music, Canada, Classic TV, Education, Legislative, News | 0 | 0 | 1 | 0 | 31/32 (96.9%) | 2 (6.2%) |
+| `playlists/countries/Guatemala.m3u` | 35 | North America, Religious, International, Entertainment, Music, Canada, Classic TV, Education, Legislative, News | 0 | 0 | 1 | 0 | 32/32 (100.0%) | 2 (6.2%) |
 | `playlists/countries/Guinea.m3u` | 6 | International, News, Africa, Movies | 0 | 0 | 1 | 0 | 6/6 (100.0%) | 0 (0.0%) |
 | `playlists/countries/Guyana.m3u` | 9 | Lifestyle, International, Education, South America | 0 | 0 | 1 | 0 | 9/9 (100.0%) | 0 (0.0%) |
-| `playlists/countries/Haiti.m3u` | 8 | Music, News, North America, Religious | 0 | 0 | 1 | 0 | 7/8 (87.5%) | 0 (0.0%) |
-| `playlists/countries/Honduras.m3u` | 58 | Sports, International, Religious, News, North America, Entertainment, Music, Education, Kids | 0 | 0 | 1 | 0 | 52/54 (96.3%) | 6 (11.1%) |
+| `playlists/countries/Haiti.m3u` | 8 | Music, News, North America, Religious | 0 | 0 | 1 | 0 | 8/8 (100.0%) | 0 (0.0%) |
+| `playlists/countries/Honduras.m3u` | 58 | Sports, International, Religious, News, North America, Entertainment, Music, Education, Kids | 0 | 0 | 1 | 0 | 54/54 (100.0%) | 6 (11.1%) |
 | `playlists/countries/Hong_Kong.m3u` | 7 | Sports, Entertainment, International | 0 | 0 | 1 | 0 | 6/6 (100.0%) | 5 (83.3%) |
-| `playlists/countries/Hungary.m3u` | 155 | Sports, Lifestyle, NBC, Cartoons, International, Europe, Documentary, Entertainment, Movies, Music, Kids, Religious, Culture, News, A&E Networks, Education | 0 | 0 | 1 | 0 | 135/138 (97.8%) | 66 (47.8%) |
+| `playlists/countries/Hungary.m3u` | 155 | Sports, Lifestyle, NBC, Cartoons, International, Europe, Documentary, Entertainment, Movies, Music, Kids, Religious, Culture, News, A&E Networks, Education | 0 | 0 | 1 | 0 | 138/138 (100.0%) | 67 (48.5%) |
 | `playlists/countries/Iceland.m3u` | 3 | International, News | 0 | 0 | 1 | 0 | 3/3 (100.0%) | 2 (66.7%) |
-| `playlists/countries/India.m3u` | 1588 | Sports, Lifestyle, NBC, Cartoons, PBS, News, Entertainment, India, Religious, Movies, Music, Backup, Documentary, Indian Bangla, Kids, Education, Culture, Business, International, Legislative, Comedy, Weather | 0 | 0 | 1 | 0 | 984/991 (99.3%) | 304 (30.7%) |
-| `playlists/countries/Indonesia.m3u` | 115 | Sports, Lifestyle, NBC, Asia, International, Religious, Music, News, Entertainment, Kids, Culture, Movies, Other | 0 | 0 | 1 | 0 | 108/112 (96.4%) | 41 (36.6%) |
-| `playlists/countries/International.m3u` | 3109 | Sports, Lifestyle, Fox Channels, CBS, NBC, NBC Sports Channels, Cartoons, PBS, Game Shows, News, Beachcam, LᴏᴄᴀʟNᴏᴡ: More Cities, Movies, Entertainment, Music, International, NZ, Documentary, Kids, Comedy, Local TV, A&E Networks, En Español, Andalucía, Au, Reality, CREATORS, Cataluña, Crime, Drama, Nz, Musicales, Series, Business, Classic TV, Sci-Fi, Int. América, Int. Europa, Infantiles, Online TV, Religiosos, Religious, Int. Otros, True Crime, Galicia, País Vasco, Rádios, Season's Greetings, Westerns, 100 ou Mais, Aria Web Channels, C. de Madrid, C. Valenciana, Canarias, Cantabria, Castilla-La Mancha, Extremadura, Int. Asia, R. de Murcia, Sydney, Brisbane, Crime Drama, Educational, Europe, Family, FEATURED, Generalistas, Global TV, HISTORY + DOCS, La Rioja, LᴏᴄᴀʟNᴏᴡ: Action, LᴏᴄᴀʟNᴏᴡ: Crime & Drama, LᴏᴄᴀʟNᴏᴡ: True Crime, Spanish Language, Animals & Nature, Other, Bowling, C. Foral de Navarra | 0 | 0 | 1 | 0 | 2317/2365 (98.0%) | 454 (19.2%) |
-| `playlists/countries/Iran.m3u` | 87 | Sports, Lifestyle, NBC, Asia, International, Religious, Movies, News, Entertainment, Music, Culture | 0 | 0 | 1 | 0 | 81/85 (95.3%) | 1 (1.2%) |
-| `playlists/countries/Iraq.m3u` | 62 | Sports, Religious, International, News, Asia, Kids, Culture, Documentary, Entertainment, Family | 0 | 0 | 1 | 0 | 50/52 (96.2%) | 0 (0.0%) |
-| `playlists/countries/Ireland.m3u` | 28 | Sports, International, News, Europe, Kids, Movies, Music | 0 | 0 | 1 | 0 | 22/26 (84.6%) | 9 (34.6%) |
+| `playlists/countries/India.m3u` | 1588 | Sports, Lifestyle, NBC, Cartoons, PBS, News, Entertainment, India, Religious, Movies, Music, Backup, Documentary, Indian Bangla, Kids, Education, Culture, Business, International, Legislative, Comedy, Weather | 0 | 0 | 1 | 0 | 991/991 (100.0%) | 310 (31.3%) |
+| `playlists/countries/Indonesia.m3u` | 115 | Sports, Lifestyle, NBC, Asia, International, Religious, Music, News, Entertainment, Kids, Culture, Movies, Other | 0 | 0 | 1 | 0 | 112/112 (100.0%) | 40 (35.7%) |
+| `playlists/countries/International.m3u` | 3109 | Sports, Lifestyle, Fox Channels, CBS, NBC, NBC Sports Channels, Cartoons, PBS, Game Shows, News, Beachcam, LᴏᴄᴀʟNᴏᴡ: More Cities, Movies, Entertainment, Music, International, NZ, Documentary, Kids, Comedy, Local TV, A&E Networks, En Español, Andalucía, Au, Reality, CREATORS, Cataluña, Crime, Drama, Nz, Musicales, Series, Business, Classic TV, Sci-Fi, Int. América, Int. Europa, Infantiles, Online TV, Religiosos, Religious, Int. Otros, True Crime, Galicia, País Vasco, Rádios, Season's Greetings, Westerns, 100 ou Mais, Aria Web Channels, C. de Madrid, C. Valenciana, Canarias, Cantabria, Castilla-La Mancha, Extremadura, Int. Asia, R. de Murcia, Sydney, Brisbane, Crime Drama, Educational, Europe, Family, FEATURED, Generalistas, Global TV, HISTORY + DOCS, La Rioja, LᴏᴄᴀʟNᴏᴡ: Action, LᴏᴄᴀʟNᴏᴡ: Crime & Drama, LᴏᴄᴀʟNᴏᴡ: True Crime, Spanish Language, Animals & Nature, Other, Bowling, C. Foral de Navarra | 0 | 0 | 1 | 0 | 2365/2365 (100.0%) | 476 (20.1%) |
+| `playlists/countries/Iran.m3u` | 87 | Sports, Lifestyle, NBC, Asia, International, Religious, Movies, News, Entertainment, Music, Culture | 0 | 0 | 1 | 0 | 85/85 (100.0%) | 1 (1.2%) |
+| `playlists/countries/Iraq.m3u` | 62 | Sports, Religious, International, News, Asia, Kids, Culture, Documentary, Entertainment, Family | 0 | 0 | 1 | 0 | 52/52 (100.0%) | 0 (0.0%) |
+| `playlists/countries/Ireland.m3u` | 28 | Sports, International, News, Europe, Kids, Movies, Music | 0 | 0 | 1 | 0 | 26/26 (100.0%) | 11 (42.3%) |
 | `playlists/countries/Israel.m3u` | 91 | Sports, Lifestyle, International, Kids, Asia, Movies, Entertainment, News, Music, Religious, Series, Business, Classic TV, Education, Legislative | 0 | 0 | 1 | 0 | 88/88 (100.0%) | 10 (11.4%) |
-| `playlists/countries/Italy.m3u` | 749 | Sports, Lifestyle, CBS, NBC, Cartoons, International, Movies, Music, Europe, News, Documentary, Kids, Entertainment, Religious, Culture, Education, Legislative, Series, Business, Canada, Other | 0 | 0 | 1 | 0 | 629/645 (97.5%) | 70 (10.8%) |
+| `playlists/countries/Italy.m3u` | 749 | Sports, Lifestyle, CBS, NBC, Cartoons, International, Movies, Music, Europe, News, Documentary, Kids, Entertainment, Religious, Culture, Education, Legislative, Series, Business, Canada, Other | 0 | 0 | 1 | 0 | 645/645 (100.0%) | 74 (11.5%) |
 | `playlists/countries/Ivory_Coast.m3u` | 6 | Religious, International, Music | 0 | 0 | 1 | 0 | 6/6 (100.0%) | 0 (0.0%) |
 | `playlists/countries/Jamaica.m3u` | 6 | Lifestyle, Religious, North America | 0 | 0 | 1 | 0 | 6/6 (100.0%) | 1 (16.7%) |
 | `playlists/countries/Japan.m3u` | 22 | Lifestyle, International, News, Kids, Music, Religious, Weather | 0 | 0 | 1 | 0 | 18/18 (100.0%) | 6 (33.3%) |
 | `playlists/countries/Jordan.m3u` | 19 | Sports, Lifestyle, International, Music, News, Entertainment | 0 | 0 | 1 | 0 | 16/16 (100.0%) | 0 (0.0%) |
-| `playlists/countries/Kazakhstan.m3u` | 13 | Sports, Asia, International, Kids | 0 | 0 | 1 | 0 | 10/11 (90.9%) | 2 (18.2%) |
-| `playlists/countries/Kenya.m3u` | 10 | International, Religious, Africa, Kids | 0 | 0 | 1 | 0 | 8/9 (88.9%) | 0 (0.0%) |
+| `playlists/countries/Kazakhstan.m3u` | 13 | Sports, Asia, International, Kids | 0 | 0 | 1 | 0 | 11/11 (100.0%) | 3 (27.3%) |
+| `playlists/countries/Kenya.m3u` | 10 | International, Religious, Africa, Kids | 0 | 0 | 1 | 0 | 9/9 (100.0%) | 0 (0.0%) |
 | `playlists/countries/Kosovo.m3u` | 10 | International, Europe, News | 0 | 0 | 1 | 0 | 8/8 (100.0%) | 0 (0.0%) |
 | `playlists/countries/Kuwait.m3u` | 14 | Sports, International, Culture, Entertainment, Religious, News | 0 | 0 | 1 | 0 | 13/13 (100.0%) | 0 (0.0%) |
 | `playlists/countries/Kyrgyzstan.m3u` | 1 | Culture | 0 | 0 | 1 | 0 | 1/1 (100.0%) | 0 (0.0%) |
 | `playlists/countries/Laos.m3u` | 8 | Lifestyle, International, Entertainment, Music, News | 0 | 0 | 1 | 0 | 8/8 (100.0%) | 0 (0.0%) |
 | `playlists/countries/Latin_America.m3u` | 1 | International | 0 | 0 | 1 | 0 | 1/1 (100.0%) | 0 (0.0%) |
 | `playlists/countries/Latvia.m3u` | 6 | International, Entertainment, Music | 0 | 0 | 1 | 0 | 4/4 (100.0%) | 3 (75.0%) |
-| `playlists/countries/Lebanon.m3u` | 30 | Music, News, Religious, Asia, International, Kids | 0 | 0 | 1 | 0 | 26/27 (96.3%) | 1 (3.7%) |
+| `playlists/countries/Lebanon.m3u` | 30 | Music, News, Religious, Asia, International, Kids | 0 | 0 | 1 | 0 | 27/27 (100.0%) | 1 (3.7%) |
 | `playlists/countries/Libya.m3u` | 5 | International, Africa, News | 0 | 0 | 1 | 0 | 4/4 (100.0%) | 0 (0.0%) |
 | `playlists/countries/Lithuania.m3u` | 12 | Music, International, News, Entertainment | 0 | 0 | 1 | 0 | 11/11 (100.0%) | 6 (54.5%) |
 | `playlists/countries/Luxembourg.m3u` | 13 | Lifestyle, Europe, International, Music, Entertainment | 0 | 0 | 1 | 0 | 12/12 (100.0%) | 2 (16.7%) |
@@ -116,58 +116,58 @@
 | `playlists/countries/Malaysia.m3u` | 7 | International, Movies, Kids, News | 0 | 0 | 1 | 0 | 7/7 (100.0%) | 4 (57.1%) |
 | `playlists/countries/Maldives.m3u` | 5 | International, News | 0 | 0 | 1 | 0 | 5/5 (100.0%) | 1 (20.0%) |
 | `playlists/countries/Mali.m3u` | 1 | Religious | 0 | 0 | 1 | 0 | 1/1 (100.0%) | 0 (0.0%) |
-| `playlists/countries/Malta.m3u` | 9 | Sports, International, Culture | 0 | 0 | 1 | 0 | 2/8 (25.0%) | 1 (12.5%) |
+| `playlists/countries/Malta.m3u` | 9 | Sports, International, Culture | 0 | 0 | 1 | 0 | 8/8 (100.0%) | 3 (37.5%) |
 | `playlists/countries/Martinique.m3u` | 4 | Music, International | 0 | 0 | 1 | 0 | 4/4 (100.0%) | 0 (0.0%) |
 | `playlists/countries/Mauritania.m3u` | 1 | News | 0 | 0 | 1 | 0 | 1/1 (100.0%) | 0 (0.0%) |
-| `playlists/countries/Mexico.m3u` | 290 | Sports, Lifestyle, Fox Channels, Cartoons, International, North America, Movies, Music, Entertainment, News, Religious, Education, Legislative, Culture, Documentary, Series, A&E Networks, Kids, Weather, En Español | 0 | 0 | 1 | 0 | 258/271 (95.2%) | 19 (7.0%) |
+| `playlists/countries/Mexico.m3u` | 290 | Sports, Lifestyle, Fox Channels, Cartoons, International, North America, Movies, Music, Entertainment, News, Religious, Education, Legislative, Culture, Documentary, Series, A&E Networks, Kids, Weather, En Español | 0 | 0 | 1 | 0 | 271/271 (100.0%) | 20 (7.4%) |
 | `playlists/countries/Moldova.m3u` | 22 | Sports, Lifestyle, Music, International, Europe, News, Legislative | 0 | 0 | 1 | 0 | 21/21 (100.0%) | 4 (19.1%) |
 | `playlists/countries/Monaco.m3u` | 3 | Lifestyle, International, News | 0 | 0 | 1 | 0 | 3/3 (100.0%) | 1 (33.3%) |
-| `playlists/countries/Mongolia.m3u` | 79 | Sports, Lifestyle, NBC, International, Asia, News, Movies, Business, Education, Entertainment, Culture, Legislative, Music, United States | 0 | 0 | 1 | 0 | 59/59 (100.0%) | 1 (1.7%) |
-| `playlists/countries/Montenegro.m3u` | 9 | International, Europe | 0 | 0 | 1 | 0 | 3/9 (33.3%) | 1 (11.1%) |
-| `playlists/countries/Morocco.m3u` | 19 | Sports, International, News, Culture, Africa, Movies, Int. África | 0 | 0 | 1 | 0 | 15/16 (93.8%) | 2 (12.5%) |
+| `playlists/countries/Mongolia.m3u` | 79 | Sports, Lifestyle, NBC, International, Asia, News, Movies, Business, Education, Entertainment, Culture, Legislative, Music, United States | 0 | 0 | 1 | 0 | 59/59 (100.0%) | 2 (3.4%) |
+| `playlists/countries/Montenegro.m3u` | 9 | International, Europe | 0 | 0 | 1 | 0 | 9/9 (100.0%) | 1 (11.1%) |
+| `playlists/countries/Morocco.m3u` | 19 | Sports, International, News, Culture, Africa, Movies, Int. África | 0 | 0 | 1 | 0 | 16/16 (100.0%) | 2 (12.5%) |
 | `playlists/countries/Mozambique.m3u` | 6 | International, Religious, Africa, Education | 0 | 0 | 1 | 0 | 6/6 (100.0%) | 1 (16.7%) |
-| `playlists/countries/Myanmar.m3u` | 14 | Sports, Lifestyle, Entertainment, International, News, Culture, Documentary, Legislative, Movies | 0 | 0 | 1 | 0 | 13/14 (92.9%) | 0 (0.0%) |
+| `playlists/countries/Myanmar.m3u` | 14 | Sports, Lifestyle, Entertainment, International, News, Culture, Documentary, Legislative, Movies | 0 | 0 | 1 | 0 | 14/14 (100.0%) | 0 (0.0%) |
 | `playlists/countries/Namibia.m3u` | 1 | Music | 0 | 0 | 1 | 0 | 1/1 (100.0%) | 0 (0.0%) |
 | `playlists/countries/Nepal.m3u` | 4 | Entertainment, Religious | 0 | 0 | 1 | 0 | 4/4 (100.0%) | 0 (0.0%) |
 | `playlists/countries/Netherlands.m3u` | 150 | Sports, Lifestyle, Cartoons, International, Europe, Music, Entertainment, Documentary, Culture, Kids, Movies, Classic TV, News | 0 | 0 | 1 | 0 | 131/131 (100.0%) | 23 (17.6%) |
-| `playlists/countries/New_Zealand.m3u` | 11 | Sports, Lifestyle, International, Music, Religious, Nz | 0 | 0 | 1 | 0 | 8/8 (100.0%) | 7 (87.5%) |
+| `playlists/countries/New_Zealand.m3u` | 11 | Sports, Lifestyle, International, Music, Religious, Nz | 0 | 0 | 1 | 0 | 8/8 (100.0%) | 6 (75.0%) |
 | `playlists/countries/Nicaragua.m3u` | 5 | International, Music, Religious | 0 | 0 | 1 | 0 | 5/5 (100.0%) | 0 (0.0%) |
 | `playlists/countries/Niger.m3u` | 2 | Entertainment, International | 0 | 0 | 1 | 0 | 2/2 (100.0%) | 0 (0.0%) |
 | `playlists/countries/Nigeria.m3u` | 35 | International, Religious, Culture, News, Africa, Movies | 0 | 0 | 1 | 0 | 34/34 (100.0%) | 1 (2.9%) |
 | `playlists/countries/North_Korea.m3u` | 4 | Sports, Asia, Education | 0 | 0 | 1 | 0 | 4/4 (100.0%) | 0 (0.0%) |
-| `playlists/countries/North_Macedonia.m3u` | 12 | International, Music, Europe | 0 | 0 | 1 | 0 | 11/12 (91.7%) | 3 (25.0%) |
-| `playlists/countries/Norway.m3u` | 20 | Sports, Lifestyle, International, Documentary, Europe, Kids | 0 | 0 | 1 | 0 | 9/13 (69.2%) | 7 (53.8%) |
-| `playlists/countries/Oman.m3u` | 7 | Sports, Romance, International, News, Religious | 0 | 0 | 1 | 0 | 6/7 (85.7%) | 0 (0.0%) |
+| `playlists/countries/North_Macedonia.m3u` | 12 | International, Music, Europe | 0 | 0 | 1 | 0 | 12/12 (100.0%) | 3 (25.0%) |
+| `playlists/countries/Norway.m3u` | 20 | Sports, Lifestyle, International, Documentary, Europe, Kids | 0 | 0 | 1 | 0 | 13/13 (100.0%) | 7 (53.8%) |
+| `playlists/countries/Oman.m3u` | 7 | Sports, Romance, International, News, Religious | 0 | 0 | 1 | 0 | 7/7 (100.0%) | 0 (0.0%) |
 | `playlists/countries/Pakistan.m3u` | 75 | Sports, Lifestyle, Cartoons, Religious, News, International, Pakistani, Kids, Entertainment, Education, Music, Other | 0 | 0 | 1 | 0 | 64/64 (100.0%) | 2 (3.1%) |
-| `playlists/countries/Palestine.m3u` | 22 | Asia, International, News, Music, Education | 0 | 0 | 1 | 0 | 17/18 (94.4%) | 0 (0.0%) |
+| `playlists/countries/Palestine.m3u` | 22 | Asia, International, News, Music, Education | 0 | 0 | 1 | 0 | 18/18 (100.0%) | 0 (0.0%) |
 | `playlists/countries/Panama.m3u` | 17 | Cartoons, Music, Religious, North America, Entertainment, International | 0 | 0 | 1 | 0 | 17/17 (100.0%) | 0 (0.0%) |
 | `playlists/countries/Papua_New_Guinea.m3u` | 1 | NBC | 0 | 0 | 1 | 0 | 1/1 (100.0%) | 0 (0.0%) |
-| `playlists/countries/Paraguay.m3u` | 33 | Lifestyle, Music, South America, International, News, Legislative, Business, Entertainment, Movies | 0 | 0 | 1 | 0 | 23/32 (71.9%) | 3 (9.4%) |
-| `playlists/countries/Peru.m3u` | 165 | Sports, Lifestyle, International, South America, Music, News, Entertainment, Culture, Kids, Religious, Family, Series | 0 | 0 | 1 | 0 | 138/143 (96.5%) | 9 (6.3%) |
-| `playlists/countries/Philippines.m3u` | 13 | Sports, Lifestyle, Religious, International, News, Movies, Music | 0 | 0 | 1 | 0 | 12/13 (92.3%) | 4 (30.8%) |
-| `playlists/countries/Poland.m3u` | 204 | Sports, Lifestyle, Fox Channels, CBS, Cartoons, International, Movies, Music, Entertainment, Documentary, Kids, News, Europe, A&E Networks, Religious, Business, Canada, Comedy, Family, United States | 0 | 0 | 1 | 0 | 167/173 (96.5%) | 89 (51.4%) |
-| `playlists/countries/Portugal.m3u` | 68 | Sports, Lifestyle, Religious, Europe, International, Music, Movies, News, Kids, Legislative, Series | 0 | 0 | 1 | 0 | 45/52 (86.5%) | 13 (25.0%) |
-| `playlists/countries/Puerto_Rico.m3u` | 30 | NBC, Religious, International, North America, Music, Business, Entertainment | 0 | 0 | 1 | 0 | 27/28 (96.4%) | 1 (3.6%) |
+| `playlists/countries/Paraguay.m3u` | 33 | Lifestyle, Music, South America, International, News, Legislative, Business, Entertainment, Movies | 0 | 0 | 1 | 0 | 32/32 (100.0%) | 5 (15.6%) |
+| `playlists/countries/Peru.m3u` | 165 | Sports, Lifestyle, International, South America, Music, News, Entertainment, Culture, Kids, Religious, Family, Series | 0 | 0 | 1 | 0 | 143/143 (100.0%) | 9 (6.3%) |
+| `playlists/countries/Philippines.m3u` | 13 | Sports, Lifestyle, Religious, International, News, Movies, Music | 0 | 0 | 1 | 0 | 13/13 (100.0%) | 5 (38.5%) |
+| `playlists/countries/Poland.m3u` | 204 | Sports, Lifestyle, Fox Channels, CBS, Cartoons, International, Movies, Music, Entertainment, Documentary, Kids, News, Europe, A&E Networks, Religious, Business, Canada, Comedy, Family, United States | 0 | 0 | 1 | 0 | 173/173 (100.0%) | 95 (54.9%) |
+| `playlists/countries/Portugal.m3u` | 68 | Sports, Lifestyle, Religious, Europe, International, Music, Movies, News, Kids, Legislative, Series | 0 | 0 | 1 | 0 | 52/52 (100.0%) | 17 (32.7%) |
+| `playlists/countries/Puerto_Rico.m3u` | 30 | NBC, Religious, International, North America, Music, Business, Entertainment | 0 | 0 | 1 | 0 | 28/28 (100.0%) | 1 (3.6%) |
 | `playlists/countries/Qatar.m3u` | 95 | Sports, Cartoons, News, International, Kids, Religious | 0 | 0 | 1 | 0 | 61/61 (100.0%) | 13 (21.3%) |
-| `playlists/countries/Republic_of_the_Congo.m3u` | 2 | Africa, Religious | 0 | 0 | 1 | 0 | 1/2 (50.0%) | 0 (0.0%) |
-| `playlists/countries/Romania.m3u` | 210 | Sports, Lifestyle, Cartoons, International, Music, Europe, News, Movies, Entertainment, Kids, Religious, Documentary, Comedy, A&E Networks, Culture, Business, Education, Series | 0 | 0 | 1 | 0 | 193/201 (96.0%) | 100 (49.8%) |
-| `playlists/countries/Russia.m3u` | 355 | Sports, Lifestyle, Cartoons, Europe, International, Movies, News, Music, Entertainment, Series, Documentary, Kids, Culture, Religious, Business, Classic TV, A&E Networks, Comedy, Family, Legislative, Other | 0 | 0 | 1 | 0 | 304/325 (93.5%) | 32 (9.8%) |
-| `playlists/countries/Rwanda.m3u` | 11 | Sports, International, Music, Entertainment | 0 | 0 | 1 | 0 | 8/9 (88.9%) | 0 (0.0%) |
-| `playlists/countries/Saint_Kitts_and_Nevis.m3u` | 3 | North America | 0 | 0 | 1 | 0 | 2/3 (66.7%) | 0 (0.0%) |
+| `playlists/countries/Republic_of_the_Congo.m3u` | 2 | Africa, Religious | 0 | 0 | 1 | 0 | 2/2 (100.0%) | 0 (0.0%) |
+| `playlists/countries/Romania.m3u` | 210 | Sports, Lifestyle, Cartoons, International, Music, Europe, News, Movies, Entertainment, Kids, Religious, Documentary, Comedy, A&E Networks, Culture, Business, Education, Series | 0 | 0 | 1 | 0 | 201/201 (100.0%) | 101 (50.2%) |
+| `playlists/countries/Russia.m3u` | 355 | Sports, Lifestyle, Cartoons, Europe, International, Movies, News, Music, Entertainment, Series, Documentary, Kids, Culture, Religious, Business, Classic TV, A&E Networks, Comedy, Family, Legislative, Other | 0 | 0 | 1 | 0 | 325/325 (100.0%) | 32 (9.8%) |
+| `playlists/countries/Rwanda.m3u` | 11 | Sports, International, Music, Entertainment | 0 | 0 | 1 | 0 | 9/9 (100.0%) | 0 (0.0%) |
+| `playlists/countries/Saint_Kitts_and_Nevis.m3u` | 3 | North America | 0 | 0 | 1 | 0 | 3/3 (100.0%) | 0 (0.0%) |
 | `playlists/countries/Saint_Lucia.m3u` | 2 | North America | 0 | 0 | 1 | 0 | 2/2 (100.0%) | 0 (0.0%) |
-| `playlists/countries/Saudi_Arabia.m3u` | 74 | Sports, Music, Religious, International, Movies, News, Asia, Documentary, Entertainment, Series, Culture, Kids | 0 | 0 | 1 | 0 | 57/59 (96.6%) | 4 (6.8%) |
-| `playlists/countries/Senegal.m3u` | 8 | Africa, International, Religious, Music | 0 | 0 | 1 | 0 | 7/8 (87.5%) | 0 (0.0%) |
+| `playlists/countries/Saudi_Arabia.m3u` | 74 | Sports, Music, Religious, International, Movies, News, Asia, Documentary, Entertainment, Series, Culture, Kids | 0 | 0 | 1 | 0 | 59/59 (100.0%) | 5 (8.5%) |
+| `playlists/countries/Senegal.m3u` | 8 | Africa, International, Religious, Music | 0 | 0 | 1 | 0 | 8/8 (100.0%) | 0 (0.0%) |
 | `playlists/countries/Serbia.m3u` | 30 | Sports, Lifestyle, International, Music, Europe, News, Religious, Series | 0 | 0 | 1 | 0 | 29/29 (100.0%) | 12 (41.4%) |
 | `playlists/countries/Sierra_Leone.m3u` | 1 | Religious | 0 | 0 | 1 | 0 | 1/1 (100.0%) | 0 (0.0%) |
 | `playlists/countries/Singapore.m3u` | 31 | Lifestyle, NBC, Cartoons, International, Movies, Entertainment, Documentary, News, A&E Networks | 0 | 0 | 1 | 0 | 25/25 (100.0%) | 7 (28.0%) |
 | `playlists/countries/Sint_Maarten.m3u` | 5 | Entertainment, Kids, Movies, Music, Religious | 0 | 0 | 1 | 0 | 5/5 (100.0%) | 0 (0.0%) |
-| `playlists/countries/Slovakia.m3u` | 55 | Sports, Europe, International, Kids, News, Comedy, Documentary, Legislative, Religious | 0 | 0 | 1 | 0 | 46/47 (97.9%) | 4 (8.5%) |
+| `playlists/countries/Slovakia.m3u` | 55 | Sports, Europe, International, Kids, News, Comedy, Documentary, Legislative, Religious | 0 | 0 | 1 | 0 | 47/47 (100.0%) | 4 (8.5%) |
 | `playlists/countries/Slovenia.m3u` | 4 | Europe, International | 0 | 0 | 1 | 0 | 4/4 (100.0%) | 0 (0.0%) |
 | `playlists/countries/Somalia.m3u` | 5 | International | 0 | 0 | 1 | 0 | 5/5 (100.0%) | 0 (0.0%) |
-| `playlists/countries/South_Africa.m3u` | 19 | Sports, Lifestyle, Entertainment, Religious, International, News, Music | 0 | 0 | 1 | 0 | 16/17 (94.1%) | 8 (47.1%) |
+| `playlists/countries/South_Africa.m3u` | 19 | Sports, Lifestyle, Entertainment, Religious, International, News, Music | 0 | 0 | 1 | 0 | 17/17 (100.0%) | 8 (47.1%) |
 | `playlists/countries/South_Korea.m3u` | 230 | Sports, Lifestyle, Cartoons, International, Education, Asia, News, Religious, Movies, Business, Music, Documentary, Entertainment, Kids, Legislative | 0 | 0 | 1 | 0 | 212/212 (100.0%) | 8 (3.8%) |
 | `playlists/countries/South_Sudan.m3u` | 1 | International | 0 | 0 | 1 | 0 | 1/1 (100.0%) | 0 (0.0%) |
-| `playlists/countries/Spain.m3u` | 560 | Sports, Lifestyle, CBS, NBC, Cartoons, PBS, International, Europe, Music, Movies, News, Andalucía, Entertainment, C. Valenciana, Kids, Religious, Documentary, Cataluña, Series, Canarias, C. de Madrid, Galicia, Business, Classic TV, Culture, Education, Legislative, Other, Generalistas | 0 | 0 | 1 | 0 | 488/511 (95.5%) | 42 (8.2%) |
+| `playlists/countries/Spain.m3u` | 560 | Sports, Lifestyle, CBS, NBC, Cartoons, PBS, International, Europe, Music, Movies, News, Andalucía, Entertainment, C. Valenciana, Kids, Religious, Documentary, Cataluña, Series, Canarias, C. de Madrid, Galicia, Business, Classic TV, Culture, Education, Legislative, Other, Generalistas | 0 | 0 | 1 | 0 | 511/511 (100.0%) | 46 (9.0%) |
 | `playlists/countries/Sri_Lanka.m3u` | 7 | International, Entertainment, Religious | 0 | 0 | 1 | 0 | 7/7 (100.0%) | 1 (14.3%) |
 | `playlists/countries/Sudan.m3u` | 4 | International, Education | 0 | 0 | 1 | 0 | 3/3 (100.0%) | 0 (0.0%) |
 | `playlists/countries/Suriname.m3u` | 2 | Culture, Religious | 0 | 0 | 1 | 0 | 2/2 (100.0%) | 0 (0.0%) |
@@ -177,25 +177,25 @@
 | `playlists/countries/Taiwan.m3u` | 14 | Asia, Religious, Entertainment, International, News | 0 | 0 | 1 | 0 | 14/14 (100.0%) | 2 (14.3%) |
 | `playlists/countries/Tajikistan.m3u` | 3 | Sports, Asia | 0 | 0 | 1 | 0 | 3/3 (100.0%) | 0 (0.0%) |
 | `playlists/countries/Tanzania.m3u` | 3 | Religious | 0 | 0 | 1 | 0 | 3/3 (100.0%) | 0 (0.0%) |
-| `playlists/countries/Thailand.m3u` | 81 | Sports, PBS, International, Education, DLTV, Asia, News, Entertainment, Online TV, Religious, Legislative | 0 | 0 | 1 | 0 | 65/66 (98.5%) | 2 (3.0%) |
+| `playlists/countries/Thailand.m3u` | 81 | Sports, PBS, International, Education, DLTV, Asia, News, Entertainment, Online TV, Religious, Legislative | 0 | 0 | 1 | 0 | 66/66 (100.0%) | 2 (3.0%) |
 | `playlists/countries/Togo.m3u` | 7 | Entertainment, News, Business, International, Religious | 0 | 0 | 1 | 0 | 7/7 (100.0%) | 0 (0.0%) |
 | `playlists/countries/Trinidad_and_Tobago.m3u` | 7 | Lifestyle, Religious, Music, Entertainment | 0 | 0 | 1 | 0 | 7/7 (100.0%) | 1 (14.3%) |
-| `playlists/countries/Tunisia.m3u` | 10 | International, Africa, Music, News | 0 | 0 | 1 | 0 | 9/10 (90.0%) | 1 (10.0%) |
-| `playlists/countries/Turkey.m3u` | 176 | Sports, Lifestyle, NBC, Cartoons, International, News, Music, Asia, Entertainment, Culture, Religious, Kids, Movies, Business, Education, Other | 0 | 0 | 1 | 0 | 159/160 (99.4%) | 40 (25.0%) |
+| `playlists/countries/Tunisia.m3u` | 10 | International, Africa, Music, News | 0 | 0 | 1 | 0 | 10/10 (100.0%) | 1 (10.0%) |
+| `playlists/countries/Turkey.m3u` | 176 | Sports, Lifestyle, NBC, Cartoons, International, News, Music, Asia, Entertainment, Culture, Religious, Kids, Movies, Business, Education, Other | 0 | 0 | 1 | 0 | 160/160 (100.0%) | 39 (24.4%) |
 | `playlists/countries/Turkmenistan.m3u` | 16 | Sports, International, Culture, Education, Music | 0 | 0 | 1 | 0 | 8/8 (100.0%) | 0 (0.0%) |
-| `playlists/countries/UK.m3u` | 651 | Sports, Lifestyle, NBC, Cartoons, PBS, Game Shows, United Kingdom, News, Religious, Movies, Entertainment, Music, A&E Networks, Documentary, Kids, UK, International, Backup, Aria Web Channels, Business, Education, Series, Comedy, Culture | 0 | 0 | 1 | 0 | 514/524 (98.1%) | 102 (19.5%) |
-| `playlists/countries/Uganda.m3u` | 17 | International, Religious, Entertainment, Africa | 0 | 0 | 1 | 0 | 16/17 (94.1%) | 1 (5.9%) |
-| `playlists/countries/Ukraine.m3u` | 106 | Sports, Lifestyle, International, Europe, News, Movies, Entertainment, Music, Religious, Kids, Documentary, Legislative | 0 | 0 | 1 | 0 | 93/94 (98.9%) | 5 (5.3%) |
-| `playlists/countries/United_Arab_Emirates.m3u` | 77 | Lifestyle, NBC, Cartoons, International, Entertainment, Movies, News, Religious, Music, Kids, Documentary, Family, Business, Culture | 0 | 0 | 1 | 0 | 65/67 (97.0%) | 4 (6.0%) |
+| `playlists/countries/UK.m3u` | 651 | Sports, Lifestyle, NBC, Cartoons, PBS, Game Shows, United Kingdom, News, Religious, Movies, Entertainment, Music, A&E Networks, Documentary, Kids, UK, International, Backup, Aria Web Channels, Business, Education, Series, Comedy, Culture | 0 | 0 | 1 | 0 | 524/524 (100.0%) | 106 (20.2%) |
+| `playlists/countries/Uganda.m3u` | 17 | International, Religious, Entertainment, Africa | 0 | 0 | 1 | 0 | 17/17 (100.0%) | 1 (5.9%) |
+| `playlists/countries/Ukraine.m3u` | 106 | Sports, Lifestyle, International, Europe, News, Movies, Entertainment, Music, Religious, Kids, Documentary, Legislative | 0 | 0 | 1 | 0 | 94/94 (100.0%) | 5 (5.3%) |
+| `playlists/countries/United_Arab_Emirates.m3u` | 77 | Lifestyle, NBC, Cartoons, International, Entertainment, Movies, News, Religious, Music, Kids, Documentary, Family, Business, Culture | 0 | 0 | 1 | 0 | 67/67 (100.0%) | 4 (6.0%) |
 | `playlists/countries/Uruguay.m3u` | 11 | Sports, International, Religious, Entertainment, Music | 0 | 0 | 1 | 0 | 10/10 (100.0%) | 1 (10.0%) |
 | `playlists/countries/Uzbekistan.m3u` | 24 | Sports, Asia, International, Movies, Other | 0 | 0 | 1 | 0 | 22/22 (100.0%) | 2 (9.1%) |
 | `playlists/countries/Vatican_City.m3u` | 1 | International | 0 | 0 | 1 | 0 | 1/1 (100.0%) | 1 (100.0%) |
-| `playlists/countries/Venezuela.m3u` | 64 | Sports, Lifestyle, Cartoons, International, South America, Entertainment, News, Education, Music, Culture, Religious, Kids | 0 | 0 | 1 | 0 | 53/58 (91.4%) | 1 (1.7%) |
-| `playlists/countries/Vietnam.m3u` | 97 | Sports, Lifestyle, International, Asia, Entertainment, Culture, Music, Education, Kids, News, Business, Movies, Series | 0 | 0 | 1 | 0 | 89/91 (97.8%) | 46 (50.5%) |
+| `playlists/countries/Venezuela.m3u` | 64 | Sports, Lifestyle, Cartoons, International, South America, Entertainment, News, Education, Music, Culture, Religious, Kids | 0 | 0 | 1 | 0 | 58/58 (100.0%) | 1 (1.7%) |
+| `playlists/countries/Vietnam.m3u` | 97 | Sports, Lifestyle, International, Asia, Entertainment, Culture, Music, Education, Kids, News, Business, Movies, Series | 0 | 0 | 1 | 0 | 91/91 (100.0%) | 48 (52.8%) |
 | `playlists/countries/Western_Sahara.m3u` | 3 | Other, Int. África | 0 | 0 | 1 | 0 | 1/1 (100.0%) | 0 (0.0%) |
 | `playlists/countries/Yemen.m3u` | 6 | International, Culture, Religious | 0 | 0 | 1 | 0 | 6/6 (100.0%) | 0 (0.0%) |
 | `playlists/countries/Zimbabwe.m3u` | 1 | Religious | 0 | 0 | 1 | 0 | 1/1 (100.0%) | 0 (0.0%) |
-| `playlists/live/USA.m3u` | 4242 | Sports, Lifestyle, Fox Channels, CBS, NBC, NBC Sports Channels, Cartoons, PBS, Game Shows, United States, Movies, Entertainment, Series, Music, Religious, Documentary, Kids, News, Legislative, A&E Networks, Education, International, Comedy, Classic TV, Business, Culture, Family, En Español, Aria Web Channels, Weather, Backup, Canada, Review, United Kingdom, Other, Reality, Sci-Fi, Westerns, Crime, NZ, Au, Drama | 0 | 0 | 1 | 0 | 2547/2662 (95.7%) | 1120 (42.1%) |
+| `playlists/live/USA.m3u` | 4242 | Sports, Lifestyle, Fox Channels, CBS, NBC, NBC Sports Channels, Cartoons, PBS, Game Shows, United States, Movies, Entertainment, Series, Music, Religious, Documentary, Kids, News, Legislative, A&E Networks, Education, International, Comedy, Classic TV, Business, Culture, Family, En Español, Aria Web Channels, Weather, Backup, Canada, Review, United Kingdom, Other, Reality, Sci-Fi, Westerns, Crime, NZ, Au, Drama | 0 | 0 | 1 | 0 | 2662/2662 (100.0%) | 1187 (44.6%) |
 
 ## Problems
 
@@ -419,143 +419,81 @@ Each file is a slice of an already published playlist, so its sorting is the pub
 ## Guide coverage notes
 
 - `playlists/countries/Afghanistan.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
-- `playlists/countries/Albania.m3u`: the advertised guide declares 24 of 26 playlist ids; the next EPG build adds the rest
-- `playlists/countries/Algeria.m3u`: the advertised guide declares 13 of 14 playlist ids; the next EPG build adds the rest
 - `playlists/countries/Andorra.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
 - `playlists/countries/Angola.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
 - `playlists/countries/Antigua_and_Barbuda.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
 - `playlists/countries/Arab_World.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
-- `playlists/countries/Argentina.m3u`: the advertised guide declares 151 of 154 playlist ids; the next EPG build adds the rest
 - `playlists/countries/Aruba.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
 - `playlists/countries/Azerbaijan.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
 - `playlists/countries/Bahamas.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
 - `playlists/countries/Bahrain.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
-- `playlists/countries/Belarus.m3u`: the advertised guide declares 23 of 24 playlist ids; the next EPG build adds the rest
+- `playlists/countries/Bangladesh.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
 - `playlists/countries/Belarus.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
-- `playlists/countries/Belgium.m3u`: the advertised guide declares 17 of 18 playlist ids; the next EPG build adds the rest
 - `playlists/countries/Belize.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
-- `playlists/countries/Benin.m3u`: the advertised guide declares 8 of 9 playlist ids; the next EPG build adds the rest
-- `playlists/countries/Bolivia.m3u`: the advertised guide declares 74 of 76 playlist ids; the next EPG build adds the rest
 - `playlists/countries/Bosnia_and_Herzegovina.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
-- `playlists/countries/Brazil.m3u`: the advertised guide declares 187 of 189 playlist ids; the next EPG build adds the rest
 - `playlists/countries/British_Virgin_Islands.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
-- `playlists/countries/Bulgaria.m3u`: the advertised guide declares 65 of 68 playlist ids; the next EPG build adds the rest
 - `playlists/countries/Burkina_Faso.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
 - `playlists/countries/Burundi.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
 - `playlists/countries/Cameroon.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
-- `playlists/countries/Canada.m3u`: the advertised guide declares 446 of 473 playlist ids; the next EPG build adds the rest
 - `playlists/countries/Cape_Verde.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
-- `playlists/countries/Caribbean_Netherlands.m3u`: the advertised guide declares 3 of 4 playlist ids; the next EPG build adds the rest
 - `playlists/countries/Caribbean_Netherlands.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
 - `playlists/countries/Chad.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
-- `playlists/countries/Chile.m3u`: the advertised guide declares 172 of 177 playlist ids; the next EPG build adds the rest
-- `playlists/countries/China.m3u`: the advertised guide declares 97 of 98 playlist ids; the next EPG build adds the rest
-- `playlists/countries/Costa_Rica.m3u`: the advertised guide declares 49 of 50 playlist ids; the next EPG build adds the rest
 - `playlists/countries/Cuba.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
 - `playlists/countries/Curacao.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
-- `playlists/countries/Cyprus.m3u`: the advertised guide declares 10 of 11 playlist ids; the next EPG build adds the rest
-- `playlists/countries/Cyprus.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
 - `playlists/countries/DR_Congo.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
-- `playlists/countries/Denmark.m3u`: the advertised guide declares 7 of 11 playlist ids; the next EPG build adds the rest
-- `playlists/countries/Dominican_Republic.m3u`: the advertised guide declares 212 of 222 playlist ids; the next EPG build adds the rest
-- `playlists/countries/Ecuador.m3u`: the advertised guide declares 66 of 68 playlist ids; the next EPG build adds the rest
+- `playlists/countries/Dominican_Republic.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
 - `playlists/countries/Equatorial_Guinea.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
 - `playlists/countries/Eritrea.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
 - `playlists/countries/Ethiopia.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
 - `playlists/countries/Faroe_Islands.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
-- `playlists/countries/Finland.m3u`: the advertised guide declares 23 of 27 playlist ids; the next EPG build adds the rest
-- `playlists/countries/France.m3u`: the advertised guide declares 510 of 521 playlist ids; the next EPG build adds the rest
 - `playlists/countries/French_Guiana.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
 - `playlists/countries/Gambia.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
-- `playlists/countries/Germany.m3u`: the advertised guide declares 501 of 505 playlist ids; the next EPG build adds the rest
-- `playlists/countries/Ghana.m3u`: the advertised guide declares 7 of 8 playlist ids; the next EPG build adds the rest
-- `playlists/countries/Greece.m3u`: the advertised guide declares 83 of 85 playlist ids; the next EPG build adds the rest
 - `playlists/countries/Guadeloupe.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
 - `playlists/countries/Guam.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
 - `playlists/countries/Guinea.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
 - `playlists/countries/Guyana.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
-- `playlists/countries/Haiti.m3u`: the advertised guide declares 7 of 8 playlist ids; the next EPG build adds the rest
 - `playlists/countries/Haiti.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
-- `playlists/countries/Honduras.m3u`: the advertised guide declares 53 of 54 playlist ids; the next EPG build adds the rest
-- `playlists/countries/Indonesia.m3u`: the advertised guide declares 108 of 112 playlist ids; the next EPG build adds the rest
-- `playlists/countries/International.m3u`: the advertised guide declares 2349 of 2365 playlist ids; the next EPG build adds the rest
-- `playlists/countries/Iran.m3u`: the advertised guide declares 83 of 85 playlist ids; the next EPG build adds the rest
-- `playlists/countries/Iraq.m3u`: the advertised guide declares 50 of 52 playlist ids; the next EPG build adds the rest
 - `playlists/countries/Iraq.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
-- `playlists/countries/Ireland.m3u`: the advertised guide declares 23 of 26 playlist ids; the next EPG build adds the rest
-- `playlists/countries/Italy.m3u`: the advertised guide declares 643 of 645 playlist ids; the next EPG build adds the rest
 - `playlists/countries/Ivory_Coast.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
 - `playlists/countries/Jordan.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
-- `playlists/countries/Kazakhstan.m3u`: the advertised guide declares 10 of 11 playlist ids; the next EPG build adds the rest
-- `playlists/countries/Kenya.m3u`: the advertised guide declares 8 of 9 playlist ids; the next EPG build adds the rest
 - `playlists/countries/Kenya.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
 - `playlists/countries/Kosovo.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
 - `playlists/countries/Kuwait.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
 - `playlists/countries/Kyrgyzstan.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
 - `playlists/countries/Laos.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
 - `playlists/countries/Latin_America.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
-- `playlists/countries/Lebanon.m3u`: the advertised guide declares 26 of 27 playlist ids; the next EPG build adds the rest
 - `playlists/countries/Libya.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
 - `playlists/countries/Macau.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
 - `playlists/countries/Malawi.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
 - `playlists/countries/Mali.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
-- `playlists/countries/Malta.m3u`: the advertised guide declares 2 of 8 playlist ids; the next EPG build adds the rest
 - `playlists/countries/Martinique.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
 - `playlists/countries/Mauritania.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
-- `playlists/countries/Mexico.m3u`: the advertised guide declares 269 of 271 playlist ids; the next EPG build adds the rest
-- `playlists/countries/Montenegro.m3u`: the advertised guide declares 3 of 9 playlist ids; the next EPG build adds the rest
-- `playlists/countries/Morocco.m3u`: the advertised guide declares 15 of 16 playlist ids; the next EPG build adds the rest
-- `playlists/countries/Myanmar.m3u`: the advertised guide declares 13 of 14 playlist ids; the next EPG build adds the rest
 - `playlists/countries/Myanmar.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
 - `playlists/countries/Namibia.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
 - `playlists/countries/Nepal.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
 - `playlists/countries/Nicaragua.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
 - `playlists/countries/Niger.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
 - `playlists/countries/North_Korea.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
-- `playlists/countries/North_Macedonia.m3u`: the advertised guide declares 11 of 12 playlist ids; the next EPG build adds the rest
-- `playlists/countries/Norway.m3u`: the advertised guide declares 9 of 13 playlist ids; the next EPG build adds the rest
-- `playlists/countries/Oman.m3u`: the advertised guide declares 6 of 7 playlist ids; the next EPG build adds the rest
 - `playlists/countries/Oman.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
-- `playlists/countries/Palestine.m3u`: the advertised guide declares 17 of 18 playlist ids; the next EPG build adds the rest
 - `playlists/countries/Palestine.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
 - `playlists/countries/Panama.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
 - `playlists/countries/Papua_New_Guinea.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
-- `playlists/countries/Paraguay.m3u`: the advertised guide declares 30 of 32 playlist ids; the next EPG build adds the rest
-- `playlists/countries/Peru.m3u`: the advertised guide declares 141 of 143 playlist ids; the next EPG build adds the rest
-- `playlists/countries/Poland.m3u`: the advertised guide declares 169 of 173 playlist ids; the next EPG build adds the rest
-- `playlists/countries/Portugal.m3u`: the advertised guide declares 45 of 52 playlist ids; the next EPG build adds the rest
-- `playlists/countries/Puerto_Rico.m3u`: the advertised guide declares 27 of 28 playlist ids; the next EPG build adds the rest
-- `playlists/countries/Republic_of_the_Congo.m3u`: the advertised guide declares 1 of 2 playlist ids; the next EPG build adds the rest
 - `playlists/countries/Republic_of_the_Congo.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
-- `playlists/countries/Romania.m3u`: the advertised guide declares 195 of 201 playlist ids; the next EPG build adds the rest
-- `playlists/countries/Russia.m3u`: the advertised guide declares 306 of 325 playlist ids; the next EPG build adds the rest
-- `playlists/countries/Rwanda.m3u`: the advertised guide declares 8 of 9 playlist ids; the next EPG build adds the rest
 - `playlists/countries/Rwanda.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
-- `playlists/countries/Saint_Kitts_and_Nevis.m3u`: the advertised guide declares 2 of 3 playlist ids; the next EPG build adds the rest
 - `playlists/countries/Saint_Kitts_and_Nevis.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
 - `playlists/countries/Saint_Lucia.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
-- `playlists/countries/Saudi_Arabia.m3u`: the advertised guide declares 58 of 59 playlist ids; the next EPG build adds the rest
-- `playlists/countries/Senegal.m3u`: the advertised guide declares 7 of 8 playlist ids; the next EPG build adds the rest
 - `playlists/countries/Senegal.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
 - `playlists/countries/Sierra_Leone.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
 - `playlists/countries/Sint_Maarten.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
 - `playlists/countries/Slovenia.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
 - `playlists/countries/Somalia.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
-- `playlists/countries/South_Africa.m3u`: the advertised guide declares 16 of 17 playlist ids; the next EPG build adds the rest
 - `playlists/countries/South_Sudan.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
-- `playlists/countries/Spain.m3u`: the advertised guide declares 508 of 511 playlist ids; the next EPG build adds the rest
 - `playlists/countries/Sudan.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
 - `playlists/countries/Suriname.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
 - `playlists/countries/Tajikistan.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
 - `playlists/countries/Tanzania.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
-- `playlists/countries/Thailand.m3u`: the advertised guide declares 65 of 66 playlist ids; the next EPG build adds the rest
 - `playlists/countries/Togo.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
-- `playlists/countries/Tunisia.m3u`: the advertised guide declares 9 of 10 playlist ids; the next EPG build adds the rest
 - `playlists/countries/Turkmenistan.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
-- `playlists/countries/Uganda.m3u`: the advertised guide declares 16 of 17 playlist ids; the next EPG build adds the rest
-- `playlists/countries/United_Arab_Emirates.m3u`: the advertised guide declares 65 of 67 playlist ids; the next EPG build adds the rest
-- `playlists/countries/Venezuela.m3u`: the advertised guide declares 57 of 58 playlist ids; the next EPG build adds the rest
-- `playlists/countries/Vietnam.m3u`: the advertised guide declares 90 of 91 playlist ids; the next EPG build adds the rest
 - `playlists/countries/Western_Sahara.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
 - `playlists/countries/Yemen.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
 - `playlists/countries/Zimbabwe.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared

@@ -71,7 +71,8 @@ GUIDE_NAME = "PremiumTV"
 DEFAULT_PLAYLISTS = ("PremiumTV.m3u", "AE_Channels.m3u", "Priority_Channels.m3u")
 AHEAD_HOURS = 48
 KEEP_PAST_HOURS = 6
-MAX_PLAIN_MB = 60
+# GitHub warns when a committed file is larger than 50 MB (MiB).
+MAX_PLAIN_MB = 50
 MAX_GUIDE_MB = 400
 MAX_PROGRAMMES = 1_500_000
 MIN_CHANNELS = 25
