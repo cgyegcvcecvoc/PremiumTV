@@ -16,7 +16,7 @@
     <icon src="https://epg.pw/media/images/epg/2025/02/14/20250214020739986975_47.png" />
   </channel>
   <channel id="PremierSports2.ie@SD">
-    <display-name>Premier Sports 2 (Ireland) (720p)</display-name>
+    <display-name>Premier Sports 2 (720p)</display-name>
     <display-name>IE - Premier Sports 2</display-name>
     <display-name>PremierSports2.ie</display-name>
     <icon src="https://iptv-epg.org/images/VP5ON_jJRTGtCV5z6Zw1OYqJQO7nCYxDKwrVP1YmKzaP4e9-6giVJw2rFFzpBhmUZ9A1lPgKgm2TZOODElatlWmzTK8zbsw7_YL7WCSP0v7ZXHk" />
@@ -51,11 +51,10 @@
     <display-name>RTÉ One +1</display-name>
     <icon src="https://static.wikia.nocookie.net/logopedia/images/e/e4/RT%C3%89_One_2014.svg/revision/latest?cb=20210310103914" />
   </channel>
-  <channel id="RTE2.ie">
+  <channel id="premiumtv.ireland.rte2">
     <display-name>RTÉ2</display-name>
-    <display-name>IE - RTÉ2</display-name>
-    <display-name>RTE2.ie</display-name>
-    <icon src="https://iptv-epg.org/images/_63OIzKK2ED-bX2LOPvI_A1u0IJtktNPESuGilGYHV8HHTqpaenUAjmE7n0Mw8_Y0ljLcD5wQ1KNuLP67a-Ng3o_iuH-YUox6Q" />
+    <display-name>RTÉ2 (Backup 1)</display-name>
+    <icon src="https://static.wikia.nocookie.net/logopedia/images/e/e0/RT%C3%892.svg/revision/latest?cb=20220529161203" />
   </channel>
   <channel id="premiumtv.ireland.rte2_1">
     <display-name>RTÉ2 +1</display-name>
@@ -85,10 +84,22 @@
     <display-name>564533</display-name>
     <icon src="https://static.wikia.nocookie.net/logopedia/images/b/b7/Virgin_Media_Four.svg/revision/latest?cb=20240825184606" />
   </channel>
+  <channel id="premiumtv.ireland.virgin_media_one">
+    <display-name>Virgin Media One</display-name>
+    <display-name>Virgin Media One HD</display-name>
+    <display-name>564559</display-name>
+    <icon src="https://upload.wikimedia.org/wikipedia/en/4/4a/Virgin_Media_One_logo_2018.svg.png" />
+  </channel>
   <channel id="premiumtv.ireland.virgin_media_three">
     <display-name>Virgin Media Three</display-name>
     <display-name>564567</display-name>
     <icon src="https://www.virginmediatelevision.ie/graphics/2018/tv-guide-three-logo.png" />
+  </channel>
+  <channel id="premiumtv.ireland.virgin_media_two">
+    <display-name>Virgin Media Two</display-name>
+    <display-name>Virgin Media Two HD</display-name>
+    <display-name>564541</display-name>
+    <icon src="https://upload.wikimedia.org/wikipedia/en/thumb/c/c5/Virgin_Media_Two_logo_2018.svg/250px-Virgin_Media_Two_logo_2018.svg.png" />
   </channel>
   <channel id="RTENews.ie">
     <display-name>RTE News</display-name>
@@ -106,6 +117,10 @@
     <display-name>RTEjr.ie</display-name>
     <icon src="https://iptv-epg.org/images/Lr05ypSqKSm716MaZ5hZMzhFXaedVAtXeewqoZqHh0Mgm8FAh7jdrgFdHpw3f6de23DwmKQuFl6FeenniY_kzImCDik6ef6vD10" />
   </channel>
+  <channel id="premiumtv.ireland.rte_kids_jr">
+    <display-name>RTÈ Kids Jr</display-name>
+    <icon src="https://upload.wikimedia.org/wikipedia/en/thumb/d/d9/RT%C3%89_KIDSjr.svg/1280px-RT%C3%89_KIDSjr.svg.png" />
+  </channel>
   <channel id="classichits.ie">
     <display-name>Classic Hits</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/3/31/Classichits2023.jpg" />
@@ -114,13 +129,6 @@
     <display-name>Radio Nova</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/en/a/a1/Nova-web1-228x150.jpg" />
   </channel>
-  <programme start="20261222034825 +0000" stop="20261222061142 +0000" channel="F1Channel.ie@US">
-    <title>2004 Belgian Grand Prix</title>
-    <desc>2004 Belgian Grand Prix</desc>
-    <category lang="en">Sports</category>
-    <date>20261025</date>
-    <rating><value>TV-14</value></rating>
-  </programme>
   <programme start="20261222061142 +0000" stop="20261222071518 +0000" channel="F1Channel.ie@US">
     <title>Micharl Schumacher: The Making of a Legend</title>
     <desc>An intimate portrait of the Formula 1 legend who rewrote the record books.</desc>
@@ -246,14 +254,6 @@
     <category lang="en">Sports</category>
     <date>20240201</date>
     <rating><value>TV-14</value></rating>
-  </programme>
-  <programme start="20261222060000 +0000" stop="20261222063000 +0000" channel="PremierSports1.ie@SD">
-    <title>Football's Greatest ┊ 6</title>
-    <desc>Watch the greatest players from past years talk about their careers</desc>
-    <date>20261222</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
   </programme>
   <programme start="20261222063000 +0000" stop="20261222083000 +0000" channel="PremierSports1.ie@SD">
     <title>Celta Vigo – Atlético Madrid. LaLiga</title>
@@ -829,8 +829,8 @@
   <programme start="20261224120000 +0000" stop="20261224123000 +0000" channel="PremierSports2.ie@SD">
     <title>Temples of Sport</title>
   </programme>
-  <programme start="20261222060200 +0000" stop="20261222062800 +0000" channel="Cula4.ie@SD">
-    <title>Tabby McTat</title>
+  <programme start="20261224123000 +0000" stop="20261224143000 +0000" channel="PremierSports2.ie@SD">
+    <title>Top 14</title>
   </programme>
   <programme start="20261222062800 +0000" stop="20261222063500 +0000" channel="Cula4.ie@SD">
     <title>Garáiste Gecko</title>
@@ -1306,243 +1306,6 @@
   <programme start="20261224120000 +0000" stop="20261224133000 +0000" channel="Cula4.ie@SD">
     <title>Sherlock Gnomes</title>
   </programme>
-  <programme start="20261222060000 +0000" stop="20261222080000 +0000" channel="RTE2.ie">
-    <title>Euronews</title>
-  </programme>
-  <programme start="20261222080000 +0000" stop="20261222083000 +0000" channel="RTE2.ie">
-    <title>Superworm</title>
-  </programme>
-  <programme start="20261222083000 +0000" stop="20261222085500 +0000" channel="RTE2.ie">
-    <title>Tiddler</title>
-  </programme>
-  <programme start="20261222085500 +0000" stop="20261222091000 +0000" channel="RTE2.ie">
-    <title>Dizzy Deliveries</title>
-  </programme>
-  <programme start="20261222091000 +0000" stop="20261222092000 +0000" channel="RTE2.ie">
-    <title>Dizzy Deliveries</title>
-  </programme>
-  <programme start="20261222092000 +0000" stop="20261222095000 +0000" channel="RTE2.ie">
-    <title>The Big Pet Project</title>
-  </programme>
-  <programme start="20261222095000 +0000" stop="20261222102500 +0000" channel="RTE2.ie">
-    <title>The Big Pet Project</title>
-  </programme>
-  <programme start="20261222102500 +0000" stop="20261222105000 +0000" channel="RTE2.ie">
-    <title>Journeycam International</title>
-  </programme>
-  <programme start="20261222105000 +0000" stop="20261222111500 +0000" channel="RTE2.ie">
-    <title>Journeycam International</title>
-  </programme>
-  <programme start="20261222111500 +0000" stop="20261222113500 +0000" channel="RTE2.ie">
-    <title>Bush Kids</title>
-  </programme>
-  <programme start="20261222113500 +0000" stop="20261222115500 +0000" channel="RTE2.ie">
-    <title>Bush Kids</title>
-  </programme>
-  <programme start="20261222115500 +0000" stop="20261222122000 +0000" channel="RTE2.ie">
-    <title>A Kind of Spark</title>
-  </programme>
-  <programme start="20261222122000 +0000" stop="20261222123500 +0000" channel="RTE2.ie">
-    <title>Will Sliney's Storytellers</title>
-  </programme>
-  <programme start="20261222123500 +0000" stop="20261222125000 +0000" channel="RTE2.ie">
-    <title>Will Sliney's Storytellers</title>
-  </programme>
-  <programme start="20261222125000 +0000" stop="20261222132500 +0000" channel="RTE2.ie">
-    <title>Jamie Johnson</title>
-  </programme>
-  <programme start="20261222132500 +0000" stop="20261222135500 +0000" channel="RTE2.ie">
-    <title>The Unreal</title>
-  </programme>
-  <programme start="20261222135500 +0000" stop="20261222141500 +0000" channel="RTE2.ie">
-    <title>Do Not Watch Alone</title>
-  </programme>
-  <programme start="20261222141500 +0000" stop="20261222161000 +0000" channel="RTE2.ie">
-    <title>Sonic the Hedgehog 3</title>
-  </programme>
-  <programme start="20261222161000 +0000" stop="20261222163000 +0000" channel="RTE2.ie">
-    <title>Cáca Cáca Boom Boom</title>
-  </programme>
-  <programme start="20261222163000 +0000" stop="20261222170000 +0000" channel="RTE2.ie">
-    <title>The Simpsons</title>
-  </programme>
-  <programme start="20261222170000 +0000" stop="20261222173000 +0000" channel="RTE2.ie">
-    <title>Young Sheldon</title>
-  </programme>
-  <programme start="20261222173000 +0000" stop="20261222180000 +0000" channel="RTE2.ie">
-    <title>The Big Bang Theory</title>
-  </programme>
-  <programme start="20261222180000 +0000" stop="20261222183000 +0000" channel="RTE2.ie">
-    <title>Shortland Street</title>
-  </programme>
-  <programme start="20261222183000 +0000" stop="20261222190000 +0000" channel="RTE2.ie">
-    <title>The Simpsons</title>
-  </programme>
-  <programme start="20261222190000 +0000" stop="20261222200000 +0000" channel="RTE2.ie">
-    <title>North Atlantic</title>
-  </programme>
-  <programme start="20261222200000 +0000" stop="20261222210000 +0000" channel="RTE2.ie">
-    <title>Asia: Making Of</title>
-  </programme>
-  <programme start="20261222210000 +0000" stop="20261222230000 +0000" channel="RTE2.ie">
-    <title>Meet the Parents</title>
-  </programme>
-  <programme start="20261222230000 +0000" stop="20261223000500 +0000" channel="RTE2.ie">
-    <title>Other Voices Presents Foo Fighters</title>
-  </programme>
-  <programme start="20261223000500 +0000" stop="20261223010000 +0000" channel="RTE2.ie">
-    <title>Futureville Ireland</title>
-  </programme>
-  <programme start="20261223010000 +0000" stop="20261223020500 +0000" channel="RTE2.ie">
-    <title>Home Rescue: The Big Fix</title>
-  </programme>
-  <programme start="20261223020500 +0000" stop="20261223030000 +0000" channel="RTE2.ie">
-    <title>The Money List</title>
-  </programme>
-  <programme start="20261223030000 +0000" stop="20261223035000 +0000" channel="RTE2.ie">
-    <title>Dermot Bannon's Celebrity Super Spaces</title>
-  </programme>
-  <programme start="20261223035000 +0000" stop="20261223044500 +0000" channel="RTE2.ie">
-    <title>Na Féilte Tine</title>
-  </programme>
-  <programme start="20261223044500 +0000" stop="20261223060000 +0000" channel="RTE2.ie">
-    <title>Big Life Fix</title>
-  </programme>
-  <programme start="20261223060000 +0000" stop="20261223080000 +0000" channel="RTE2.ie">
-    <title>Euronews</title>
-  </programme>
-  <programme start="20261223080000 +0000" stop="20261223083000 +0000" channel="RTE2.ie">
-    <title>Stick Man</title>
-  </programme>
-  <programme start="20261223083000 +0000" stop="20261223085500 +0000" channel="RTE2.ie">
-    <title>We're Going on a Bear Hunt</title>
-  </programme>
-  <programme start="20261223085500 +0000" stop="20261223092500 +0000" channel="RTE2.ie">
-    <title>The Highway Rat</title>
-  </programme>
-  <programme start="20261223092500 +0000" stop="20261223095000 +0000" channel="RTE2.ie">
-    <title>The Scarecrow's Wedding</title>
-  </programme>
-  <programme start="20261223095000 +0000" stop="20261223102500 +0000" channel="RTE2.ie">
-    <title>The Big Pet Project</title>
-  </programme>
-  <programme start="20261223102500 +0000" stop="20261223105000 +0000" channel="RTE2.ie">
-    <title>Journeycam International</title>
-  </programme>
-  <programme start="20261223105000 +0000" stop="20261223111500 +0000" channel="RTE2.ie">
-    <title>Journeycam International</title>
-  </programme>
-  <programme start="20261223111500 +0000" stop="20261223113500 +0000" channel="RTE2.ie">
-    <title>Bush Kids</title>
-  </programme>
-  <programme start="20261223113500 +0000" stop="20261223115500 +0000" channel="RTE2.ie">
-    <title>Bush Kids</title>
-  </programme>
-  <programme start="20261223115500 +0000" stop="20261223122500 +0000" channel="RTE2.ie">
-    <title>A Kind of Spark</title>
-  </programme>
-  <programme start="20261223122500 +0000" stop="20261223124000 +0000" channel="RTE2.ie">
-    <title>Will Sliney's Storytellers</title>
-  </programme>
-  <programme start="20261223124000 +0000" stop="20261223125500 +0000" channel="RTE2.ie">
-    <title>Will Sliney's Storytellers</title>
-  </programme>
-  <programme start="20261223125500 +0000" stop="20261223131000 +0000" channel="RTE2.ie">
-    <title>Will Sliney's Storytellers</title>
-  </programme>
-  <programme start="20261223131000 +0000" stop="20261223134500 +0000" channel="RTE2.ie">
-    <title>Jamie Johnson</title>
-  </programme>
-  <programme start="20261223134500 +0000" stop="20261223141500 +0000" channel="RTE2.ie">
-    <title>The Unreal</title>
-  </programme>
-  <programme start="20261223141500 +0000" stop="20261223143000 +0000" channel="RTE2.ie">
-    <title>Do Not Watch Alone</title>
-  </programme>
-  <programme start="20261223143000 +0000" stop="20261223161000 +0000" channel="RTE2.ie">
-    <title>Whale Shark Jack</title>
-  </programme>
-  <programme start="20261223161000 +0000" stop="20261223163000 +0000" channel="RTE2.ie">
-    <title>Cáca Cáca Boom Boom</title>
-  </programme>
-  <programme start="20261223163000 +0000" stop="20261223170000 +0000" channel="RTE2.ie">
-    <title>The Simpsons</title>
-  </programme>
-  <programme start="20261223170000 +0000" stop="20261223173000 +0000" channel="RTE2.ie">
-    <title>Young Sheldon</title>
-  </programme>
-  <programme start="20261223173000 +0000" stop="20261223180000 +0000" channel="RTE2.ie">
-    <title>The Big Bang Theory</title>
-  </programme>
-  <programme start="20261223180000 +0000" stop="20261223183000 +0000" channel="RTE2.ie">
-    <title>Shortland Street</title>
-  </programme>
-  <programme start="20261223183000 +0000" stop="20261223190000 +0000" channel="RTE2.ie">
-    <title>The Simpsons</title>
-  </programme>
-  <programme start="20261223190000 +0000" stop="20261223200000 +0000" channel="RTE2.ie">
-    <title>Human</title>
-  </programme>
-  <programme start="20261223200000 +0000" stop="20261223210000 +0000" channel="RTE2.ie">
-    <title>From that Small Island</title>
-  </programme>
-  <programme start="20261223210000 +0000" stop="20261223225500 +0000" channel="RTE2.ie">
-    <title>Non-Stop</title>
-  </programme>
-  <programme start="20261223225500 +0000" stop="20261224003000 +0000" channel="RTE2.ie">
-    <title>Ali's Comeback</title>
-  </programme>
-  <programme start="20261224003000 +0000" stop="20261224012000 +0000" channel="RTE2.ie">
-    <title>NCIS</title>
-  </programme>
-  <programme start="20261224012000 +0000" stop="20261224021500 +0000" channel="RTE2.ie">
-    <title>Grey's Anatomy</title>
-  </programme>
-  <programme start="20261224021500 +0000" stop="20261224060000 +0000" channel="RTE2.ie">
-    <title>Euronews</title>
-  </programme>
-  <programme start="20261224060000 +0000" stop="20261224063000 +0000" channel="RTE2.ie">
-    <title>Euronews</title>
-  </programme>
-  <programme start="20261224063000 +0000" stop="20261224065500 +0000" channel="RTE2.ie">
-    <title>Hungry Bear Tales to the Poles</title>
-  </programme>
-  <programme start="20261224065500 +0000" stop="20261224075500 +0000" channel="RTE2.ie">
-    <title>Thomas &amp; Friends: The Christmas Letter Express</title>
-  </programme>
-  <programme start="20261224075500 +0000" stop="20261224081500 +0000" channel="RTE2.ie">
-    <title>The Curse of Clara: A Holiday Tale</title>
-  </programme>
-  <programme start="20261224081500 +0000" stop="20261224084500 +0000" channel="RTE2.ie">
-    <title>The Snail and the Whale</title>
-  </programme>
-  <programme start="20261224084500 +0000" stop="20261224091000 +0000" channel="RTE2.ie">
-    <title>The Gruffalo</title>
-  </programme>
-  <programme start="20261224091000 +0000" stop="20261224094000 +0000" channel="RTE2.ie">
-    <title>The Gruffalo's Child</title>
-  </programme>
-  <programme start="20261224094000 +0000" stop="20261224101500 +0000" channel="RTE2.ie">
-    <title>The Big Pet Project</title>
-  </programme>
-  <programme start="20261224101500 +0000" stop="20261224104000 +0000" channel="RTE2.ie">
-    <title>Journeycam International</title>
-  </programme>
-  <programme start="20261224104000 +0000" stop="20261224110500 +0000" channel="RTE2.ie">
-    <title>Journeycam International</title>
-  </programme>
-  <programme start="20261224110500 +0000" stop="20261224112000 +0000" channel="RTE2.ie">
-    <title>Bush Kids</title>
-  </programme>
-  <programme start="20261224112000 +0000" stop="20261224114000 +0000" channel="RTE2.ie">
-    <title>Bush Kids</title>
-  </programme>
-  <programme start="20261224114000 +0000" stop="20261224120500 +0000" channel="RTE2.ie">
-    <title>A Kind of Spark</title>
-  </programme>
-  <programme start="20261222060200 +0000" stop="20261222062800 +0000" channel="TG4.ie@SD">
-    <title>Tabby McTat</title>
-  </programme>
   <programme start="20261222062800 +0000" stop="20261222063500 +0000" channel="TG4.ie@SD">
     <title>Garáiste Gecko</title>
   </programme>
@@ -1938,6 +1701,9 @@
   </programme>
   <programme start="20261224095500 +0000" stop="20261224121500 +0000" channel="TG4.ie@SD">
     <title>It's a Wonderful Life</title>
+  </programme>
+  <programme start="20261224121500 +0000" stop="20261224124500 +0000" channel="TG4.ie@SD">
+    <title>Planda Go Pláta</title>
   </programme>
   <programme start="20261222060000 +0000" stop="20261222070000 +0000" channel="premiumtv.ireland.virgin_media_four">
     <title>The Chase</title>
@@ -2345,10 +2111,395 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261222060000 +0000" stop="20261222063000 +0000" channel="premiumtv.ireland.virgin_media_three">
+  <programme start="20261222060000 +0000" stop="20261222070000 +0000" channel="premiumtv.ireland.virgin_media_one">
+    <title>Monday with Gavan Reilly</title>
+    <desc>A break down of the week's political diary, key Cabinet issues, major stories shaping the national agenda, and the impact of upcoming decisions.</desc>
+    <date>20261222</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261222070000 +0000" stop="20261222080000 +0000" channel="premiumtv.ireland.virgin_media_one">
+    <title>The 1% Club Christmas Special 2024</title>
+    <desc>Festive edition of Lee Mack's quiz, in which the questions are all about logic and common sense, with 100 contestants having a chance of winning up to £100,000.</desc>
+    <date>20261222</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261222080000 +0000" stop="20261222090000 +0000" channel="premiumtv.ireland.virgin_media_one">
+    <title>Living with Lucy</title>
+    <desc>Musician Christy Dignam invites Lucy Kennedy to spend 48 hours with him, but she finds herself hard-pressed to keep up with the Aslan frontman, both physically and verbally.</desc>
+    <date>20261222</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261222090000 +0000" stop="20261222095300 +0000" channel="premiumtv.ireland.virgin_media_one">
+    <title>Posh Pawn</title>
+    <desc>From helicopters to Lamborghinis, mini-submarines and Hermes handbags, Posh Pawn uncovers the hidden world of high-end pawnbroking.</desc>
+    <date>20261222</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261222095300 +0000" stop="20261222141500 +0000" channel="premiumtv.ireland.virgin_media_one">
+    <title>Close</title>
+    <date>20261222</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261222141500 +0000" stop="20261222150000 +0000" channel="premiumtv.ireland.virgin_media_one">
+    <title>The Six O'Clock Show</title>
+    <desc>Chat show featuring celebrity interviews, food from leading chefs and guidance on a wide range of topics.</desc>
+    <date>20261222</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261222150000 +0000" stop="20261222180000 +0000" channel="premiumtv.ireland.virgin_media_one">
+    <title>Ireland AM</title>
+    <desc>Magazine programme blending lifestyle interviews and news content with human interest stories, consumer affairs, health, politics, gardening, education, finance, food and fashion.</desc>
+    <date>20261222</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261222180000 +0000" stop="20261222203000 +0000" channel="premiumtv.ireland.virgin_media_one">
+    <title>This Morning</title>
+    <desc>A mix of celebrity chat, lifestyle features, advice and competitions.</desc>
+    <date>20261222</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261222203000 +0000" stop="20261222210000 +0000" channel="premiumtv.ireland.virgin_media_one">
+    <title>News at 12:30</title>
+    <desc>The latest national and international news stories from the Virgin Media News team, followed by sport and weather.</desc>
+    <date>20261222</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261222210000 +0000" stop="20261222220000 +0000" channel="premiumtv.ireland.virgin_media_one">
+    <title>The Chase</title>
+    <desc>Bradley Walsh presents as contestants Rowland, Anya, Heather and Kodi work as a team to take on one of the ruthless Chasers and secure a cash prize.</desc>
+    <date>20261222</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261222220000 +0000" stop="20261222230000 +0000" channel="premiumtv.ireland.virgin_media_one">
+    <title>The Chase</title>
+    <desc>Bradley Walsh presents as Nick from Bishop Auckland, Kirstie from Ware, Ali from Manchester and Gwen from Swansea work as a team to take on one of the ruthless Chasers.</desc>
+    <date>20261222</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261222230000 +0000" stop="20261223000000 +0000" channel="premiumtv.ireland.virgin_media_one">
+    <title>Loose Women</title>
+    <desc>More celebrity interviews and topical debate from a female perspective.</desc>
+    <date>20261222</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223000000 +0000" stop="20261223003000 +0000" channel="premiumtv.ireland.virgin_media_one">
     <title>Coronation Street</title>
     <desc>Ross keeps control of his lies, Abi admits she is struggling to Kevin, and Brody offers to spy on Idris for Carla.</desc>
-    <date>20261222</date>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223003000 +0000" stop="20261223010000 +0000" channel="premiumtv.ireland.virgin_media_one">
+    <title>Judge Judy</title>
+    <desc>Real-life small-claims cases on issues affecting family life, presided over by outspoken former New York judge Judy Sheindlin.</desc>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223010000 +0000" stop="20261223013000 +0000" channel="premiumtv.ireland.virgin_media_one">
+    <title>Judge Judy</title>
+    <desc>Real-life small-claims cases on issues affecting family life, presided over by outspoken former New York judge Judy Sheindlin.</desc>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223013000 +0000" stop="20261223020500 +0000" channel="premiumtv.ireland.virgin_media_one">
+    <title>News at 5.30</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223020500 +0000" stop="20261223030000 +0000" channel="premiumtv.ireland.virgin_media_one">
+    <title>The Six O'Clock Show</title>
+    <desc>Chat show featuring celebrity interviews, food from leading chefs and guidance on a wide range of topics.</desc>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223030000 +0000" stop="20261223033000 +0000" channel="premiumtv.ireland.virgin_media_one">
+    <title>News at 7</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223033000 +0000" stop="20261223040000 +0000" channel="premiumtv.ireland.virgin_media_one">
+    <title>Friends</title>
+    <desc>Ross's pet monkey reaches puberty and drives everyone crazy with its uncontrollable antics, while Monica searches for the thief who stole her credit card.</desc>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223040000 +0000" stop="20261223043000 +0000" channel="premiumtv.ireland.virgin_media_one">
+    <title>Emmerdale</title>
+    <desc>The depot hosts its Christmas party, while Kev and Ross carry out their plan and Tom finds out more from Paddy.</desc>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223043000 +0000" stop="20261223050000 +0000" channel="premiumtv.ireland.virgin_media_one">
+    <title>Coronation Street</title>
+    <desc>Lisa interviews Brody about the factory flood, Ross bribes the girls, and Mary is intrigued by Abi and Kevin's closeness.</desc>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223050000 +0000" stop="20261223060000 +0000" channel="premiumtv.ireland.virgin_media_one">
+    <title>Sophie: 30 Years On</title>
+    <desc>The murder of French film producer Sophie Toscan du Plantier, who in December 1996 was killed near her holiday home in Toormore, West Cork.</desc>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223060000 +0000" stop="20261223070000 +0000" channel="premiumtv.ireland.virgin_media_one">
+    <title>The Big Interview: Nikki Hayes</title>
+    <desc>Colette Fitzpatrick talks to Nikki Hayes about her fall from prime-time radio to homelessness on Dublin's streets and her recovery.</desc>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223070000 +0000" stop="20261223075500 +0000" channel="premiumtv.ireland.virgin_media_one">
+    <title>Faith and Courage: Sinéad O'Connor</title>
+    <desc>A look back at the career achievements and personal conflicts experienced by musician Sinéad O'Connor, who died in July 2023 at the age of 56.</desc>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223075500 +0000" stop="20261223085500 +0000" channel="premiumtv.ireland.virgin_media_one">
+    <title>Living with Lucy</title>
+    <desc>Presenter Lucy Kennedy moves in with ex-boxing promoter Kellie Maloney for 48 hours.</desc>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223085500 +0000" stop="20261223094500 +0000" channel="premiumtv.ireland.virgin_media_one">
+    <title>Hatton Garden Heist</title>
+    <desc>The gang is desperate to split up the stolen goods, but more delays frustrate them. However, now it is not only the police who are chasing them, Brian Reader also wants his share.</desc>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223094500 +0000" stop="20261223132500 +0000" channel="premiumtv.ireland.virgin_media_one">
+    <title>Close</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223132500 +0000" stop="20261223141500 +0000" channel="premiumtv.ireland.virgin_media_one">
+    <title>The Tonight Show</title>
+    <desc>Comment and analysis on the big stories of the day in Ireland and abroad with a panel of guests covering the key issues.</desc>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223141500 +0000" stop="20261223150000 +0000" channel="premiumtv.ireland.virgin_media_one">
+    <title>The Six O'Clock Show</title>
+    <desc>Chat show featuring celebrity interviews, food from leading chefs and guidance on a wide range of topics.</desc>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223150000 +0000" stop="20261223180000 +0000" channel="premiumtv.ireland.virgin_media_one">
+    <title>Ireland AM</title>
+    <desc>Magazine programme blending lifestyle interviews and news content with human interest stories, consumer affairs, health, politics, gardening, education, finance, food and fashion.</desc>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223180000 +0000" stop="20261223203000 +0000" channel="premiumtv.ireland.virgin_media_one">
+    <title>This Morning</title>
+    <desc>A mix of celebrity chat, lifestyle features, advice and competitions.</desc>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223203000 +0000" stop="20261223210000 +0000" channel="premiumtv.ireland.virgin_media_one">
+    <title>News at 12:30</title>
+    <desc>The latest national and international news stories from the Virgin Media News team, followed by sport and weather.</desc>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223210000 +0000" stop="20261223220000 +0000" channel="premiumtv.ireland.virgin_media_one">
+    <title>The Chase</title>
+    <desc>Melanie from Worcestershire, Matt from Manchester, Phil from London and Lisa from Ellesmere Port take part. Bradley Walsh asks the questions.</desc>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223220000 +0000" stop="20261223230000 +0000" channel="premiumtv.ireland.virgin_media_one">
+    <title>The Chase</title>
+    <desc>Bradley Walsh presents as Craig from Glasgow, David from London, Jo from Cheshire and Anoushka from Surrey work as a team to take on one of the ruthless Chasers.</desc>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223230000 +0000" stop="20261224000000 +0000" channel="premiumtv.ireland.virgin_media_one">
+    <title>Loose Women</title>
+    <desc>Another helping of topical studio discussion from a female perspective, featuring celebrity interviews.</desc>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261224000000 +0000" stop="20261224003000 +0000" channel="premiumtv.ireland.virgin_media_one">
+    <title>Coronation Street</title>
+    <desc>Lisa interviews Brody about the factory flood, Ross bribes the girls, and Mary is intrigued by Abi and Kevin's closeness.</desc>
+    <date>20261224</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261224003000 +0000" stop="20261224010000 +0000" channel="premiumtv.ireland.virgin_media_one">
+    <title>Judge Judy</title>
+    <desc>Real-life small-claims cases on issues affecting family life, presided over by outspoken former New York judge Judy Sheindlin.</desc>
+    <date>20261224</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261224010000 +0000" stop="20261224013000 +0000" channel="premiumtv.ireland.virgin_media_one">
+    <title>Judge Judy</title>
+    <desc>Real-life small-claims cases on issues affecting family life, presided over by outspoken former New York judge Judy Sheindlin.</desc>
+    <date>20261224</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261224013000 +0000" stop="20261224020500 +0000" channel="premiumtv.ireland.virgin_media_one">
+    <title>News at 5.30</title>
+    <date>20261224</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261224020500 +0000" stop="20261224030000 +0000" channel="premiumtv.ireland.virgin_media_one">
+    <title>The Six O'Clock Show</title>
+    <desc>Chat show featuring celebrity interviews, food from leading chefs and guidance on a wide range of topics.</desc>
+    <date>20261224</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261224030000 +0000" stop="20261224033000 +0000" channel="premiumtv.ireland.virgin_media_one">
+    <title>News at 7</title>
+    <date>20261224</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261224033000 +0000" stop="20261224040000 +0000" channel="premiumtv.ireland.virgin_media_one">
+    <title>Friends</title>
+    <desc>Chandler finds his workmates treat him differently since his promotion. Monica dates a high-school senior, and Ross's ex-wife goes into labour.</desc>
+    <date>20261224</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261224040000 +0000" stop="20261224043000 +0000" channel="premiumtv.ireland.virgin_media_one">
+    <title>Emmerdale</title>
+    <desc>Everyone in the room is waiting with bated breath, while there is a confession and Tom learns the truth.</desc>
+    <date>20261224</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261224043000 +0000" stop="20261224050000 +0000" channel="premiumtv.ireland.virgin_media_one">
+    <title>Coronation Street</title>
+    <desc>Abi falls off the wagon, Fiz has had enough of Ross's blackmail, Betsy questions Brody's loyalty, and Tim bags a bargain.</desc>
+    <date>20261224</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261224050000 +0000" stop="20261224060000 +0000" channel="premiumtv.ireland.virgin_media_one">
+    <title>The 1% Club Christmas Special</title>
+    <desc>Lee Mack hosts an edition in which every question is Christmas-themed and the 100 contestants are hoping to make the holiday season even more special by winning up to £100,000.</desc>
+    <date>20261224</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261224060000 +0000" stop="20261224070000 +0000" channel="premiumtv.ireland.virgin_media_one">
+    <title>The Big Interview: Peter O'Mahony</title>
+    <desc>Former Ireland captain Peter O'Mahony sits down with Colette Fitzpatrick to discuss his career with Ireland and Munster and life after rugby.</desc>
+    <date>20261224</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261224070000 +0000" stop="20261224080000 +0000" channel="premiumtv.ireland.virgin_media_one">
+    <title>Fanning at Whelan's</title>
+    <desc>Dave Fanning showcases the very best of the Irish music scene from Dublin's iconic venue, Whelan's of Wexford Street.</desc>
+    <date>20261224</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261224080000 +0000" stop="20261224090000 +0000" channel="premiumtv.ireland.virgin_media_one">
+    <title>Living with Lucy</title>
+    <desc>Presenter Lucy Kennedy moves in with fellow broadcaster Ivan Yates for 48 hours.</desc>
+    <date>20261224</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261224090000 +0000" stop="20261224094900 +0000" channel="premiumtv.ireland.virgin_media_one">
+    <title>Hatton Garden Heist</title>
+    <desc>The gang members squabble over who should receive a cut of the takings, prompting Perkins to organise another meeting. But the police are hot on their tails.</desc>
+    <date>20261224</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261224094900 +0000" stop="20261225000000 +0000" channel="premiumtv.ireland.virgin_media_one">
+    <title>Close</title>
+    <date>20261224</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
@@ -2682,6 +2833,404 @@
   <programme start="20261224090000 +0000" stop="20261225000000 +0000" channel="premiumtv.ireland.virgin_media_three">
     <title>Black Work</title>
     <desc>Jo decides to abandon her investigation for the sake of her children - but when another body is discovered, she realises the killer is still at large.</desc>
+    <date>20261224</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261222060000 +0000" stop="20261222064000 +0000" channel="premiumtv.ireland.virgin_media_two">
+    <title>Friends</title>
+    <desc>Ross mocks Rachel's decision to hire a sensitive male nanny (guest star Freddie Prinze Jr), while Phoebe's love life is complicated by the return of a former boyfriend.</desc>
+    <date>20261222</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261222064000 +0000" stop="20261222071000 +0000" channel="premiumtv.ireland.virgin_media_two">
+    <title>Friends</title>
+    <desc>Ross amuses Emma by singing Baby Got Back, while Joey and Chandler find an incriminating video in Richard's old apartment.</desc>
+    <date>20261222</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261222071000 +0000" stop="20261222080500 +0000" channel="premiumtv.ireland.virgin_media_two">
+    <title>Dark Side of Reality TV</title>
+    <desc>The story of the Real Housewives franchise, which has gone on to spawn versions on almost every continent, asking how a show about housewives has become so popular.</desc>
+    <date>20261222</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261222080500 +0000" stop="20261222090500 +0000" channel="premiumtv.ireland.virgin_media_two">
+    <title>My Boyfriend Made Me Do It</title>
+    <desc>A woman who spent almost a year in a Hong Kong prison for smuggling cocaine and a mother who tricked her husband and others into thinking her daughter had leukaemia.</desc>
+    <date>20261222</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261222090500 +0000" stop="20261222094600 +0000" channel="premiumtv.ireland.virgin_media_two">
+    <title>The Real Housewives of New Jersey</title>
+    <desc>US reality series. It's the last full day in Ireland for the Jersey lasses as Paul's family stops by the castle for a visit and Jennifer plans a hen party.</desc>
+    <date>20261222</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261222094600 +0000" stop="20261222145000 +0000" channel="premiumtv.ireland.virgin_media_two">
+    <title>Close</title>
+    <date>20261222</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261222145000 +0000" stop="20261222155000 +0000" channel="premiumtv.ireland.virgin_media_two">
+    <title>Cooking with the Stars</title>
+    <desc>Emma Willis and Tom Allen host as Jason Watkins, Chris Eubank, Joanna Page, Samia Longchambon, Peter Andre, Matt Willis, Claire Richards and Indiyah Polack take part.</desc>
+    <date>20261222</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261222155000 +0000" stop="20261222165000 +0000" channel="premiumtv.ireland.virgin_media_two">
+    <title>Tipping Point</title>
+    <desc>Ben Shephard hosts the arcade-themed quiz in which contestants drop tokens down a choice of four chutes in the hope of winning a £10,000 jackpot.</desc>
+    <date>20261222</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261222165000 +0000" stop="20261222175000 +0000" channel="premiumtv.ireland.virgin_media_two">
+    <title>The Chase</title>
+    <desc>Bradley Walsh presents as four contestants answer general knowledge questions and work as a team to take on one of the ruthless Chasers and secure a cash prize.</desc>
+    <date>20261222</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261222175000 +0000" stop="20261222185000 +0000" channel="premiumtv.ireland.virgin_media_two">
+    <title>The Chase</title>
+    <desc>Bradley Walsh presents as Ollie from London, Ellen from Manchester, Sophie from St Albans and Steve from Silsden take on one of the ruthless Chasers and secure a cash prize.</desc>
+    <date>20261222</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261222185000 +0000" stop="20261222195000 +0000" channel="premiumtv.ireland.virgin_media_two">
+    <title>Riddiculous</title>
+    <desc>Mike and Michelle, Heather and Jamie, and Zaki and Harpreet take on Riddlemaster Henry Lewis as they attempt to answer general knowledge questions and confusing conundrums.</desc>
+    <date>20261222</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261222195000 +0000" stop="20261222205000 +0000" channel="premiumtv.ireland.virgin_media_two">
+    <title>Pressure Pad</title>
+    <desc>General knowledge quiz, hosted by John Barrowman, in which two teams of five players are pitted against each other for a chance to win £2,000.</desc>
+    <date>20261222</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261222205000 +0000" stop="20261222213000 +0000" channel="premiumtv.ireland.virgin_media_two">
+    <title>Friends</title>
+    <desc>Ross mocks Rachel's decision to hire a sensitive male nanny (guest star Freddie Prinze Jr), while Phoebe's love life is complicated by the return of a former boyfriend.</desc>
+    <date>20261222</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261222213000 +0000" stop="20261222220000 +0000" channel="premiumtv.ireland.virgin_media_two">
+    <title>Friends</title>
+    <desc>Ross amuses Emma by singing Baby Got Back, while Joey and Chandler find an incriminating video in Richard's old apartment.</desc>
+    <date>20261222</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261222220000 +0000" stop="20261222223000 +0000" channel="premiumtv.ireland.virgin_media_two">
+    <title>Paul O'Grady: For the Love of Dogs</title>
+    <desc>The comedian struggles to help an excitable dog to calm down long enough for its broken leg to heal, before meeting two lonely rescue dogs.</desc>
+    <date>20261222</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261222223000 +0000" stop="20261222230000 +0000" channel="premiumtv.ireland.virgin_media_two">
+    <title>Paul O'Grady: For the Love of Dogs</title>
+    <desc>The comedian helps a poodle overcome separation anxiety before meeting a plummer terrier with extreme guarding issues.</desc>
+    <date>20261222</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261222230000 +0000" stop="20261223000000 +0000" channel="premiumtv.ireland.virgin_media_two">
+    <title>Beat the Chasers</title>
+    <desc>Contestants from across the UK take on Jenny Ryan, Anne Hegerty, Shaun Wallace, Mark Labbett, Paul Sinha and Darragh Ennis, hoping to win big money. Bradley Walsh hosts.</desc>
+    <date>20261222</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223000000 +0000" stop="20261223010000 +0000" channel="premiumtv.ireland.virgin_media_two">
+    <title>Tipping Point</title>
+    <desc>Ben Shephard hosts the arcade-themed quiz in which contestants drop tokens down a choice of four chutes in the hope of winning a £10,000 jackpot.</desc>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223010000 +0000" stop="20261223020100 +0000" channel="premiumtv.ireland.virgin_media_two">
+    <title>Tipping Point</title>
+    <desc>Ben Shephard hosts the arcade-themed quiz in which contestants drop tokens down a choice of four chutes in the hope of winning a £10,000 jackpot.</desc>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223020100 +0000" stop="20261223030000 +0000" channel="premiumtv.ireland.virgin_media_two">
+    <title>The Chase</title>
+    <desc>Bradley Walsh presents as contestants Frank, Felicity, Sarah and Ryan work as a team to take on one of the ruthless Chasers and secure a cash prize.</desc>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223030000 +0000" stop="20261223040000 +0000" channel="premiumtv.ireland.virgin_media_two">
+    <title>The Chase</title>
+    <desc>Faisal from West Lothian, Sarah from Belper, Carole from Flintshire and Jamie from Glasgow take on a Chaser, while Bradley Walsh asks the questions.</desc>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223040000 +0000" stop="20261223050000 +0000" channel="premiumtv.ireland.virgin_media_two">
+    <title>Who Wants to Be a Millionaire?</title>
+    <desc>Big-prize quiz hosted by Jeremy Clarkson in which another line-up of contestants answer questions that could change their lives.</desc>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223050000 +0000" stop="20261223060000 +0000" channel="premiumtv.ireland.virgin_media_two">
+    <title>The 1% Club</title>
+    <desc>Quiz game show hosted by Lee Mack in which the questions are all about logic and common sense, with 100 contestants in every show having a chance of winning up to £100,000.</desc>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223060000 +0000" stop="20261223063000 +0000" channel="premiumtv.ireland.virgin_media_two">
+    <title>Friends</title>
+    <desc>Rachel's sister Amy joins the gang for Thanksgiving, and Monica worries about her best china getting damaged. Guest starring Christina Applegate.</desc>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223063000 +0000" stop="20261223070000 +0000" channel="premiumtv.ireland.virgin_media_two">
+    <title>Friends</title>
+    <desc>Chandler returns from Tulsa to visit Monica, and Rachel goes out with Phoebe for a night on the town, while Ross and Mike find they have nothing in common.</desc>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223070000 +0000" stop="20261223081500 +0000" channel="premiumtv.ireland.virgin_media_two">
+    <title>The Graham Norton Show</title>
+    <desc>A compilation of highlights from the recent series, featuring stars including Demi Moore, Timothée Chalamet, Cher, Denzel Washington and Nicole Kidman.</desc>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223081500 +0000" stop="20261223091500 +0000" channel="premiumtv.ireland.virgin_media_two">
+    <title>Monday with Gavan Reilly</title>
+    <desc>A break down of the week's political diary, key Cabinet issues, major stories shaping the national agenda, and the impact of upcoming decisions.</desc>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223091500 +0000" stop="20261223100500 +0000" channel="premiumtv.ireland.virgin_media_two">
+    <title>Sydney Harbour Shark Invasion</title>
+    <desc>A battle is looming in the city's iconic harbour as sharks are returning to the metropolis on a scale never witnessed before. Deadly encounters with humans are rocketing.</desc>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223100500 +0000" stop="20261223150000 +0000" channel="premiumtv.ireland.virgin_media_two">
+    <title>Close</title>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223150000 +0000" stop="20261223160000 +0000" channel="premiumtv.ireland.virgin_media_two">
+    <title>Cooking with the Stars</title>
+    <desc>Chris Eubank, Jason Watkins, Claire Richards and Indiyah Polack turn their attention to Indian cuisine. Presented by Emma Willis and Tom Allen.</desc>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223160000 +0000" stop="20261223170000 +0000" channel="premiumtv.ireland.virgin_media_two">
+    <title>Tipping Point</title>
+    <desc>Ben Shephard hosts the arcade-themed quiz in which contestants drop tokens down a choice of four chutes in the hope of winning a £10,000 jackpot.</desc>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223170000 +0000" stop="20261223180000 +0000" channel="premiumtv.ireland.virgin_media_two">
+    <title>The Chase</title>
+    <desc>Bradley Walsh presents as contestants Brendan, Matthew, Ruby and Joann work as a team to take on one of the ruthless Chasers and secure a cash prize.</desc>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223180000 +0000" stop="20261223190000 +0000" channel="premiumtv.ireland.virgin_media_two">
+    <title>The Chase</title>
+    <desc>Bradley Walsh presents as Sarah from Altrincham, Jack from Sheffield, Ellie from Bedfordshire and Mo from Bristol take on one of the ruthless Chasers.</desc>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223190000 +0000" stop="20261223200000 +0000" channel="premiumtv.ireland.virgin_media_two">
+    <title>Riddiculous</title>
+    <desc>Quiz hosted by Ranvir Singh in which Hasan and Rabiya, Lauren and Alex and Holly and Dawn take on Riddlemaster Henry Lewis.</desc>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223200000 +0000" stop="20261223210000 +0000" channel="premiumtv.ireland.virgin_media_two">
+    <title>Pressure Pad</title>
+    <desc>General knowledge quiz, hosted by John Barrowman, in which two teams of five players are pitted against each other for a chance to win £2,000.</desc>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223210000 +0000" stop="20261223213000 +0000" channel="premiumtv.ireland.virgin_media_two">
+    <title>Friends</title>
+    <desc>Rachel's sister Amy joins the gang for Thanksgiving, and Monica worries about her best china getting damaged. Guest starring Christina Applegate.</desc>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223213000 +0000" stop="20261223220000 +0000" channel="premiumtv.ireland.virgin_media_two">
+    <title>Friends</title>
+    <desc>Chandler returns from Tulsa to visit Monica, and Rachel goes out with Phoebe for a night on the town, while Ross and Mike find they have nothing in common.</desc>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223220000 +0000" stop="20261223223000 +0000" channel="premiumtv.ireland.virgin_media_two">
+    <title>Paul O'Grady: For the Love of Dogs</title>
+    <desc>Paul meets a Shar Pei cross that needs surgery to correct its sight problems, before coming across a lonely Bichon Frise cross suffering from severe separation anxiety.</desc>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223223000 +0000" stop="20261223230000 +0000" channel="premiumtv.ireland.virgin_media_two">
+    <title>Paul O'Grady: For the Love of Dogs</title>
+    <desc>Paul meets a scary-looking Spanish Mastiff that is struggling to send the right signals, a stressed Staffie with a tennis ball addiction, and a pair of timid Chihuahuas.</desc>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261223230000 +0000" stop="20261224000000 +0000" channel="premiumtv.ireland.virgin_media_two">
+    <title>Beat the Chasers</title>
+    <desc>Contestants from across the UK take on Jenny Ryan, Anne Hegerty, Shaun Wallace, Mark Labbett, Paul Sinha and Darragh Ennis, hoping to win big money. Bradley Walsh hosts.</desc>
+    <date>20261223</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261224000000 +0000" stop="20261224010000 +0000" channel="premiumtv.ireland.virgin_media_two">
+    <title>Tipping Point</title>
+    <desc>Ben Shephard hosts the arcade-themed quiz in which contestants drop tokens down a choice of four chutes in the hope of winning a £10,000 jackpot.</desc>
+    <date>20261224</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261224010000 +0000" stop="20261224020100 +0000" channel="premiumtv.ireland.virgin_media_two">
+    <title>Tipping Point</title>
+    <desc>Ben Shephard hosts the arcade-themed quiz in which contestants drop tokens down a choice of four chutes in the hope of winning a £10,000 jackpot.</desc>
+    <date>20261224</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261224020100 +0000" stop="20261224030000 +0000" channel="premiumtv.ireland.virgin_media_two">
+    <title>The Chase</title>
+    <desc>David from Glasgow, Lynn from Newport Pagnell, Sunny from Horncastle and Nathalie from London take on a Chaser, while Bradley Walsh asks the questions.</desc>
+    <date>20261224</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261224030000 +0000" stop="20261224040000 +0000" channel="premiumtv.ireland.virgin_media_two">
+    <title>The Chase</title>
+    <desc>Bradley Walsh hosts as Michael from Chipping Campden, Philip from Radlett, Nichole from London and Ajay from Chalfont St Peter pit their wits against one of the ruthless experts.</desc>
+    <date>20261224</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261224040000 +0000" stop="20261224050000 +0000" channel="premiumtv.ireland.virgin_media_two">
+    <title>Luke Thomas &amp; The Swing Cats: Live in Cork</title>
+    <desc>Ireland's King of Swing Luke Thomas and the Swing Cats light up Cork's Everyman Theatre with classics, big band hits and fresh takes on hits by Oasis and Thin Lizzy.</desc>
+    <date>20261224</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261224050000 +0000" stop="20261224073500 +0000" channel="premiumtv.ireland.virgin_media_two">
+    <title>The National Television Awards 2026</title>
+    <desc>Joel Dommett hosts the 31st edition of the ceremony as stars and a host of fans celebrate the UK's favourite TV shows and talent as voted for by viewers across the country.</desc>
+    <date>20261224</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261224073500 +0000" stop="20261224080000 +0000" channel="premiumtv.ireland.virgin_media_two">
+    <title>Friends</title>
+    <desc>Chandler feels glum at having to spend Christmas in Tulsa, so a workmate (guest star Selma Blair) stays behind to keep him company - and ends up making a pass at him.</desc>
+    <date>20261224</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261224080000 +0000" stop="20261224083000 +0000" channel="premiumtv.ireland.virgin_media_two">
+    <title>Friends</title>
+    <desc>Rachel visits work to show off her baby and immediately clashes with the temp standing in for her, convinced he is trying to steal her job. Guest starring Dermot Mulroney.</desc>
+    <date>20261224</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261224083000 +0000" stop="20261224092500 +0000" channel="premiumtv.ireland.virgin_media_two">
+    <title>Is Your Smartphone Spying on You?</title>
+    <desc>Alexis Conran investigates whether smartphones secretly listen and harvest data, using experiments, expert insights and real stories to reveal how tracking works.</desc>
+    <date>20261224</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261224092500 +0000" stop="20261225000000 +0000" channel="premiumtv.ireland.virgin_media_two">
+    <title>The Real Housewives of New Jersey</title>
+    <desc>The women reflect on their trip to Ireland with mixed emotions, but Danielle only wants to let Melissa know what tea was spilled.</desc>
     <date>20261224</date>
     <audio>
       <stereo>stereo</stereo>
@@ -3388,5 +3937,11 @@
   </programme>
   <programme start="20261224115500 +0000" stop="20261224120500 +0000" channel="RTEjr.ie@SD">
     <title>Thomas &amp; Friends: All Engines Go</title>
+  </programme>
+  <programme start="20261224120500 +0000" stop="20261224123000 +0000" channel="RTEjr.ie@SD">
+    <title>Stick Man</title>
+  </programme>
+  <programme start="20261224123000 +0000" stop="20261224135000 +0000" channel="RTEjr.ie@SD">
+    <title>Puffin Rock and the New Friends</title>
   </programme>
 </tv>

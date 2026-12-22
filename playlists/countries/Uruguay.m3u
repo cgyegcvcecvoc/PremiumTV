@@ -1,9 +1,17 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Uruguay.xml"
-# Uruguay working channels (11) - updated 2026-12-21 12:07 UTC (2026-12-21 07:07 AM EST) - 11:29 PM overnight recheck
+# Uruguay working channels (11) - updated 2026-12-22 12:23 UTC (2026-12-22 07:23 AM EST) - 6:23 AM recheck (catch-up +59m)
 #EXTINF:-1 tvg-id="DSportsUruguayPremium.uy@SD" tvg-logo="https://i.imgur.com/d2ZVpVo.png" group-title="Sports" tvg-country="UY",DSports Uruguay Premium (1080p)
 http://186.33.57.100:8000/play/a2o3/index.m3u8
 #EXTINF:-1 tvg-id="VTVPlus.uy@SD" tvg-logo="https://i.imgur.com/nlHDv90.png" group-title="Sports" tvg-country="UY",VTV Plus (1080p)
 http://186.33.57.100:8000/play/a1st/index.m3u8
+#EXTINF:-1 tvg-id="Canal4.uy@SD" tvg-logo="https://i.imgur.com/E4gotbu.png" group-title="International" tvg-country="UY",Canal 4 (1080p)
+http://186.33.57.100:8000/play/a2s8/index.m3u8
+#EXTINF:-1 tvg-id="CanalALMA.uy@SD" tvg-logo="https://i.imgur.com/rB7iFUF.jpg" http-referrer="https://canalalma.tv" group-title="International" tvg-name="Canal ALMA" tvg-country="UY" tvg-language="Spanish" x-tier="community" x-status="verified" x-quality="sd",Canal ALMA
+#EXTVLCOPT:http-referrer=https://canalalma.tv
+https://stmv1.voxtvhd.com.br/canalalmatv/canalalmatv/playlist.m3u8
+#EXTINF:-1 tvg-id="CanalOncePlus.uy@SD" tvg-logo="https://i.imgur.com/TYiMGUD.png" http-referrer="https://canal11.uy" group-title="International" tvg-name="Canal Once Plus" tvg-country="UY" tvg-language="Spanish" x-tier="community" x-status="verified" x-quality="720p",Canal Once Plus (720p)
+#EXTVLCOPT:http-referrer=https://canal11.uy
+https://5e50264bd6766.streamlock.net/canal11ury/videocanal11ury/playlist.m3u8
 #EXTINF:-1 tvg-id="CanalMas.uy@SD" tvg-logo="https://i.imgur.com/gs1L1mW.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36" group-title="Religious" tvg-country="UY",Canal Mas (720p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36
 https://canalmasuruguay.com/hls/720p/index.m3u8
@@ -13,15 +21,7 @@ https://5bf8041cb3fed.streamlock.net/zoefm/zoefm/playlist.m3u8
 https://stream.universal.org.uy/hls/0/stream.m3u8
 #EXTINF:-1 tvg-id="CanalMas.uy@SD" tvg-name="Canal Mas" tvg-country="UY" tvg-language="Spanish" tvg-logo="https://i.imgur.com/gs1L1mW.png" group-title="Religious Backups" x-tier="community" x-status="verified" x-quality="720p",Canal Mas (Backup 1)
 https://canalmasuruguay.com/hls/master-abr.m3u8
-#EXTINF:-1 tvg-id="CanalALMA.uy@SD" tvg-logo="https://i.imgur.com/rB7iFUF.jpg" http-referrer="https://canalalma.tv" group-title="International" tvg-name="Canal ALMA" tvg-country="UY" tvg-language="Spanish" x-tier="community" x-status="verified" x-quality="sd",Canal ALMA
-#EXTVLCOPT:http-referrer=https://canalalma.tv
-https://stmv1.voxtvhd.com.br/canalalmatv/canalalmatv/playlist.m3u8
-#EXTINF:-1 tvg-id="CanalOncePlus.uy@SD" tvg-logo="https://i.imgur.com/TYiMGUD.png" http-referrer="https://canal11.uy" group-title="International" tvg-name="Canal Once Plus" tvg-country="UY" tvg-language="Spanish" x-tier="community" x-status="verified" x-quality="720p",Canal Once Plus (720p)
-#EXTVLCOPT:http-referrer=https://canal11.uy
-https://5e50264bd6766.streamlock.net/canal11ury/videocanal11ury/playlist.m3u8
 #EXTINF:-1 tvg-id="DesdeElSurTV.uy@SD" tvg-logo="https://i.imgur.com/y3vNkEU.jpeg" group-title="Entertainment" tvg-name="Desde El Sur TV" tvg-country="UY" tvg-language="Spanish" x-tier="community" x-status="verified" x-quality="sd",Desde El Sur TV
 https://stmv.gmpro.top/surtv/surtv/playlist.m3u8
 #EXTINF:-1 tvg-id="LaElegidaTelevision.uy@SD" tvg-logo="https://i.imgur.com/zdrbjDc.png" group-title="Music" tvg-name="La Elegida Television" tvg-country="UY" tvg-language="Spanish" x-tier="community" x-status="verified" x-quality="sd",La Elegida Television
 https://stmv.gmpro.top/laelegidatv/laelegidatv/playlist.m3u8
-#EXTINF:-1 tvg-id="Canal4.uy@SD" tvg-logo="https://i.imgur.com/E4gotbu.png" group-title="South America" tvg-country="UY",Canal 4 (Uruguay) (1080p)
-http://186.33.57.100:8000/play/a2s8/index.m3u8

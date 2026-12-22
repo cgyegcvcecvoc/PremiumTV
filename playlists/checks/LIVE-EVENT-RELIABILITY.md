@@ -1,21 +1,29 @@
 # Live-event reliability audit
 
-- **Scrape snapshot:** 2026-12-21T12:15:51Z
-- **Scrape run:** `20261221T120730Z-3060` — health check completed
+- **Scrape snapshot:** 2026-12-22T12:31:58Z
+- **Scrape run:** `20261222T122230Z-3028` — health check completed
 - **Exact-URL evidence:** available
 - **Policy:** 3 confirmed, distinct feeds per fixture (two primaries + one dedicated backup), across at least 2 origin families
-- **Fixtures meeting policy:** 0/0
-- **Fixtures with a redundancy deficit:** 0
+- **Fixtures meeting policy:** 0/5
+- **Fixtures with a redundancy deficit:** 5
 
 > Duplicate URLs count once. Provider labels, origin families, and ingest source files are reported separately; a mirror of the same feed is never padded into another backup.
 
 | Fixture | Confirmed feeds | Primaries | Dedicated backup | Origins | Providers | Ingest sources | Result |
 |---|---:|---|---|---:|---|---|---|
-| No live fixtures published | 0 | 0/2 | 0/1 | 0 | - | - | - |
+| Brooklyn Nets vs. Portland Trail Blazers (NBA Basketball) | 1/1 | 1/2 | 0/1 | 1 | FAWA | doms9 | **DEFICIT** |
+| Charlotte Hornets vs. Philadelphia 76ers (NBA Basketball) | 1/1 | 1/2 | 0/1 | 1 | FAWA | doms9 | **DEFICIT** |
+| Miami Heat vs. Chicago Bulls (NBA Basketball) | 1/1 | 1/2 | 0/1 | 1 | FAWA | doms9 | **DEFICIT** |
+| New Orleans Pelicans vs. Memphis Grizzlies (NBA Basketball) | 1/1 | 1/2 | 0/1 | 1 | FAWA | doms9 | **DEFICIT** |
+| Orlando Magic vs. Sacramento Kings (NBA Basketball) | 1/1 | 1/2 | 0/1 | 1 | FAWA | doms9 | **DEFICIT** |
 
 ## Deficits
 
-No live fixtures are published; redundancy cannot be assessed.
+- **Brooklyn Nets vs. Portland Trail Blazers** — needs 1 more confirmed primary feed(s); needs 1 more confirmed dedicated backup feed(s); needs 1 more independent origin family/families.
+- **Charlotte Hornets vs. Philadelphia 76ers** — needs 1 more confirmed primary feed(s); needs 1 more confirmed dedicated backup feed(s); needs 1 more independent origin family/families.
+- **Miami Heat vs. Chicago Bulls** — needs 1 more confirmed primary feed(s); needs 1 more confirmed dedicated backup feed(s); needs 1 more independent origin family/families.
+- **New Orleans Pelicans vs. Memphis Grizzlies** — needs 1 more confirmed primary feed(s); needs 1 more confirmed dedicated backup feed(s); needs 1 more independent origin family/families.
+- **Orlando Magic vs. Sacramento Kings** — needs 1 more confirmed primary feed(s); needs 1 more confirmed dedicated backup feed(s); needs 1 more independent origin family/families.
 
 ## Interpretation
 
