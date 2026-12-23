@@ -34,6 +34,8 @@ jobs:
           python-version: "3.12"
 
       - name: Run probe script
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set -euo pipefail
           bash .github/agent-probe.sh 2>&1 | tee .github/agent-probe-out.txt

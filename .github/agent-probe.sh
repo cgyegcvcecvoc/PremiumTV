@@ -1,68 +1,138 @@
 #!/usr/bin/env bash
-# Probe 1 - livelive24 trial (Order A, step 2). Count the tv.json entries and
-# inspect the three required embed pages plus four US-relevant extras, recording
-# HTTP status, iframe/player presence, inner player URLs and frame headers.
-set -euo pipefail
+# Probe 2 - Order A steps 4-6 on a real network:
+#   A) raw HTML of the NFLREDZONE embed page (find the inner player URL)
+#   B) deep re-probe of the two published NFL Network feeds (link_check)
+#   C) channel_hunt for NFLREDZONE + skysportsaction (report-only)
+#   D) measurement + sample checks of four candidate M3U repos (step 5)
+#   E) full deep link check with confirmed-dead patching (step 6)
+set -uo pipefail
 
-echo "===== tv.json ====="
-curl -sS -m 60 https://livelive24.com/tv.json -o /tmp/tv.json
-ls -la /tmp/tv.json
+echo "===== A) raw embed page: NFLREDZONE ====="
+curl -sS -m 30 "https://livelive24.com/live24tv.html?id=NFLREDZONE" -o /tmp/nflrz.html
+echo "--- full raw HTML (3.5 KB) ---"
+cat /tmp/nflrz.html
+echo
+echo "--- script srcs ---"
+grep -oiE '<script[^>]*src="[^"]+"' /tmp/nflrz.html || echo "(no external scripts)"
+for src in $(grep -oiE 'src="[^"]+\.js[^"]*"' /tmp/nflrz.html | sed -E 's/src="([^"]+)"/\1/' | head -3); do
+  case "$src" in
+    /*) url="https://livelive24.com${src}" ;;
+    http*) url="$src" ;;
+    *) url="https://livelive24.com/${src}" ;;
+  esac
+  echo "--- script body: $url ---"
+  curl -sS -m 20 "$url" | head -c 4000 || true
+  echo
+done
+
+echo
+echo "===== B) NFL Network published feeds (link_check.verify_link, deep) ====="
 python3 - <<'PY'
-import json, re, collections
-data = json.load(open('/tmp/tv.json'))
-print('entries:', len(data))
-print('keys used:', sorted({k for e in data for k in e}))
-print('countries:', dict(collections.Counter(e.get('country', '') for e in data)))
-print('categories:', dict(collections.Counter(e.get('category', '') for e in data)))
-
-def vid(e):
-    m = re.search(r'[?&]id=([^&"\']+)', e.get('url', ''))
-    return m.group(1) if m else ''
-
-ids = [vid(e) for e in data]
-print('entries with id= url:', sum(1 for i in ids if i))
-print('unique ids:', len(set(i for i in ids if i)))
-print('non-livelive24 urls:', [e.get('url') for e in data
-                               if not e.get('url', '').startswith('https://livelive24.com/')])
-print('--- entries of interest (NFL / Sky NFL / CBS) ---')
-for e in data:
-    u = e.get('url', '')
-    if any(t in u for t in ('NFLREDZONE', 'NFLNETWORK', 'CBSSPORTSNETWORK', 'skysportsaction')):
-        print(f"{e.get('channel_name')!r} -> {u} | {e.get('country')} | {e.get('category')}")
+import json, sys
+sys.path.insert(0, 'scripts')
+import link_check, scraper
+feeds = [
+    ("http://23.237.104.27:8080/USA_NFL_NETWORK/index.m3u8", "NFL Network"),
+    ("http://saveukraine.only4.tv/7927/video.m3u8?token=saveUkrain&checkedby:alliptvlinks.com", "NFL Network HD alliptvlinks.com"),
+]
+for url, name in feeds:
+    ch = scraper.Channel(name=name, url=url, source='priority-channels.m3u')
+    r = link_check.verify_link(ch, timeout=12, retries=1, deep=True)
+    print(json.dumps(r))
 PY
 
 echo
-echo "===== embed pages ====="
-for id in NFLREDZONE NFLNETWORK CBSSPORTSNETWORK skysportsaction beINSPORTSUS USANETEAST ESPNDEPORTES; do
-  url="https://livelive24.com/live24tv.html?id=${id}"
-  echo "----- ${id} ----- ${url}"
-  code=$(curl -sS -m 30 -o "/tmp/page-${id}.html" -w '%{http_code}' "$url" || echo 000)
-  echo "http_status: ${code}"
-  echo "bytes: $(wc -c < "/tmp/page-${id}.html" 2>/dev/null || echo 0)"
-  hdrs=$(curl -sS -m 30 -D - -o /dev/null "$url" 2>/dev/null | tr -d '\r' || true)
-  echo "x_frame_options: $(printf '%s\n' "$hdrs" | grep -i '^x-frame-options:' | head -1 || echo '(none)')"
-  csp=$(printf '%s\n' "$hdrs" | grep -i '^content-security-policy:' | head -1 || true)
-  echo "csp_header: ${csp:-(none)}"
-  echo "frame_ancestors: $(printf '%s' "$csp" | grep -io 'frame-ancestors[^;]*' || echo '(none in CSP header)')"
-  python3 - "$id" <<'PY'
-import re, sys, pathlib
-page_id = sys.argv[1]
-text = pathlib.Path(f'/tmp/page-{page_id}.html').read_text(errors='replace')
-iframes = re.findall(r'<iframe[^>]*>', text, re.I)
-print(f'iframes: {len(iframes)}')
-for tag in iframes[:6]:
-    print('  iframe:', tag[:300])
-srcs = re.findall(r'<iframe[^>]*\ssrc=["\']([^"\']+)', text, re.I)
-print('iframe_srcs:', srcs[:6])
-m3u8 = sorted(set(re.findall(r'https?://[^"\'\s\\]+?\.m3u8[^"\'\s\\]*', text)))
-print('m3u8_urls:', m3u8[:8])
-mp4 = sorted(set(re.findall(r'https?://[^"\'\s\\]+?\.mp4[^"\'\s\\]*', text)))
-print('mp4_urls:', mp4[:4])
-players = sorted(set(re.findall(r'(?:src|href)=["\']([^"\']*(?:player|embed|stream|video)[^"\']*)["\']', text, re.I)))
-print('player_refs:', players[:8])
-meta_csp = re.findall(r'<meta[^>]+http-equiv=["\']Content-Security-Policy["\'][^>]*>', text, re.I)
-print('csp_meta:', meta_csp[:2])
-low = text.lower()
-print('has_jwplayer:', 'jwplayer' in low, '| has_videojs:', 'videojs' in low, '| has_plyr:', 'plyr' in low)
+echo "===== C) channel_hunt NFLREDZONE + skysportsaction (report-only) ====="
+python3 scripts/channel_hunt.py \
+  --channel NFLREDZONE --channel skysportsaction \
+  --report-only --github-search --workers 24 --timeout 12 \
+  --label "agent order NFL hunt 2026-12-23" || true
+echo "--- hunt report ---"
+cat playlists/checks/CHANNEL-HUNT.md 2>/dev/null || echo "(no CHANNEL-HUNT.md)"
+
+echo
+echo "===== D) candidate M3U repos: measure + sample-check ====="
+python3 - <<'PY'
+import json, re, sys, urllib.request, concurrent.futures as cf
+sys.path.insert(0, 'scripts')
+import link_check, scraper
+
+CANDIDATES = [
+    ("jnk22/kodinerds-iptv", "master", "iptv/clean/clean.m3u"),
+    ("IamJony/IPTVListaLibre", "main", "es_unificado.m3u"),
+    ("xN1ckuz/OpenIPTVItaly", "main", "OpenIPTVItaly.m3u"),
+    ("iptv-com/iptv", "main", "lists/world.m3u"),
+]
+
+def fetch(url, timeout=40):
+    req = urllib.request.Request(url, headers={"User-Agent": scraper.DEFAULT_UA})
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        return r.read().decode("utf-8", "replace")
+
+def corpus_urls():
+    urls = set()
+    for path in ("playlists/PremiumTV_all.m3u", "playlists/PremiumTV.m3u"):
+        try:
+            text = open(path, encoding="utf-8", errors="replace").read()
+        except OSError:
+            continue
+        channels, _ = scraper.parse_m3u(text, path)
+        urls.update(c.url for c in channels if c.url)
+    return urls
+
+corpus = corpus_urls()
+print(f"corpus urls: {len(corpus)}")
+
+def check(ch):
+    return link_check.verify_link(ch, timeout=10, retries=1, deep=True)
+
+for repo, ref, path in CANDIDATES:
+    raw = f"https://raw.githubusercontent.com/{repo}/{ref}/{path}"
+    print(f"--- {repo} ({path}) ---")
+    try:
+        text = fetch(raw)
+    except Exception as exc:
+        print(f"FETCH FAILED: {exc}")
+        continue
+    channels, _ = scraper.parse_m3u(text, repo)
+    urls = [c.url for c in channels if c.url and c.url.startswith(("http://", "https://"))]
+    unique = list(dict.fromkeys(urls))
+    new = [u for u in unique if u not in corpus]
+    # last upstream commit touching this file
+    try:
+        api = f"https://api.github.com/repos/{repo}/commits?path={urllib.parse.quote(path)}&per_page=1"
+        commits = json.loads(fetch(api, timeout=20))
+        last = commits[0]["commit"]["committer"]["date"] if commits else "unknown"
+    except Exception:
+        last = "unknown"
+    print(f"entries: {len(channels)} | http(s) urls: {len(urls)} | unique: {len(unique)} | new-to-corpus: {len(new)} | last file commit: {last}")
+    sample = new[:12] if len(new) >= 12 else unique[:12]
+    sample_ch = [scraper.Channel(name=c.name or repo, url=c.url, source=repo)
+                 for c in channels if c.url in set(sample)]
+    seen = set()
+    sample_ch = [c for c in sample_ch if not (c.url in seen or seen.add(c.url))]
+    with cf.ThreadPoolExecutor(max_workers=6) as pool:
+        results = list(pool.map(check, sample_ch[:12]))
+    tally = {}
+    for r in results:
+        tally[r.get("status", "?")] = tally.get(r.get("status", "?"), 0) + 1
+    print(f"sample check ({len(results)}): {tally}")
+    for r in results[:12]:
+        print(f"  {r.get('status'):>11} | {scraper.safe_url(r.get('url',''))[:100]} | {r.get('reason','')[:60]}")
+
+print()
+print("===== E) deep link check (patch confirmed-dead only) =====")
 PY
-done
+
+python3 scripts/link_check.py --all --deep --patch \
+  --workers 96 --per-host-workers 8 --timeout 10 --retries 1 \
+  --min-working-ratio 0.25 --max-remove-ratio 0.35 \
+  --label "deep link check (2026-12-23 agent order)"
+rc=$?
+echo "link_check exit=$rc"
+
+echo
+echo "===== verify after patch ====="
+python3 scripts/verify_playlists.py --strict || true
+echo "done"
+exit $rc
