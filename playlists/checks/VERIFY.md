@@ -1,7 +1,7 @@
 # Playlist and guide verification
 
-- **Generated:** 2026-12-23T03:00:27+00:00 UTC
-- **Playlists checked:** 183 (40413 entries)
+- **Generated:** 2026-12-23T16:18:16+00:00 UTC
+- **Playlists checked:** 184 (44791 entries)
 - **Playlists with problems:** 0
 - **Playlists with guide-coverage notes:** 80
 - **Links published that the deep check called dead:** 0
@@ -184,6 +184,7 @@
 | `playlists/countries/Turkey.m3u` | 177 | Sports, Lifestyle, NBC, Cartoons, International, News, Music, Asia, Entertainment, Culture, Religious, Kids, Movies, Business, Education, Other | 0 | 0 | 1 | 0 | 161/161 (100.0%) | 40 (24.8%) |
 | `playlists/countries/Turkmenistan.m3u` | 16 | Sports, International, Culture, Education, Music | 0 | 0 | 1 | 0 | 8/8 (100.0%) | 0 (0.0%) |
 | `playlists/countries/UK.m3u` | 650 | Sports, Lifestyle, NBC, Cartoons, PBS, Game Shows, United Kingdom, News, Religious, Movies, Entertainment, Music, A&E Networks, Documentary, Kids, UK, International, Backup, Aria Web Channels, Business, Education, Series, Comedy, Culture | 0 | 0 | 1 | 0 | 524/524 (100.0%) | 103 (19.7%) |
+| `playlists/countries/USA.m3u` | 4378 | Sports, Lifestyle, Fox Channels, CBS, NBC, NBC Sports Channels, Cartoons, PBS, Game Shows, United States, Movies, Entertainment, Series, Music, Religious, Documentary, Kids, News, Legislative, A&E Networks, Education, International, Comedy, Classic TV, Business, Culture, Family, En Español, Aria Web Channels, Weather, Backup, Canada, Review, United Kingdom, Other, Reality, Sci-Fi, Westerns, Crime, Au, Drama | 0 | 0 | 1 | 0 | 2738/2738 (100.0%) | 1195 (43.6%) |
 | `playlists/countries/Uganda.m3u` | 17 | International, Religious, Entertainment, Africa | 0 | 0 | 1 | 0 | 17/17 (100.0%) | 1 (5.9%) |
 | `playlists/countries/Ukraine.m3u` | 106 | Sports, Lifestyle, International, Europe, News, Movies, Entertainment, Music, Religious, Kids, Documentary, Legislative | 0 | 0 | 1 | 0 | 94/94 (100.0%) | 6 (6.4%) |
 | `playlists/countries/United_Arab_Emirates.m3u` | 77 | Lifestyle, NBC, Cartoons, International, Entertainment, Movies, News, Religious, Music, Kids, Documentary, Family, Business, Culture | 0 | 0 | 1 | 0 | 67/67 (100.0%) | 4 (6.0%) |
@@ -227,7 +228,7 @@ The `categories/` shelf is re-planned from the published playlists on every run:
 | 18 | `categories/USA/Game_Shows.m3u` | USA | Game Shows | 15 | ok |
 | 19 | `categories/USA/Game_Shows_Backups.m3u` | USA | Game Shows Backups | 35 | ok |
 | 20 | `categories/USA/United_States.m3u` | USA | United States | 664 | ok |
-| 21 | `categories/USA/United_States_Backups.m3u` | USA | United States Backups | 152 | ok |
+| 21 | `categories/USA/United_States_Backups.m3u` | USA | United States Backups | 153 | ok |
 | 22 | `categories/USA/Movies.m3u` | USA | Movies | 243 | ok |
 | 23 | `categories/USA/Movies_Backups.m3u` | USA | Movies Backups | 193 | ok |
 | 24 | `categories/USA/Entertainment.m3u` | USA | Entertainment | 151 | ok |
