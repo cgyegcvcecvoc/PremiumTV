@@ -1,28 +1,53 @@
-===== tv.json =====
--rw-r--r-- 1 runner runner 124080 Dec 23 16:27 /tmp/tv.json
-entries: 437
-keys used: ['category', 'channel_name', 'country', 'image', 'url']
-countries: {'USA': 24, 'United Kingdom': 44, 'Germany': 13, 'Italy': 28, 'Austria': 1, 'France': 27, 'New Zealand': 10, 'Greece': 22, 'Turkey': 14, 'Netherlands': 12, 'Spain': 13, 'Portugal': 14, 'Qatar': 17, 'Poland': 17, 'Bulgaria': 9, 'Romania': 10, 'Brazil': 8, 'Croatia': 11, 'Serbia': 15, 'Sweden': 16, 'Norway': 9, 'Denmark': 4, 'Belgium': 1, 'Albania': 12, 'Argentina': 10, 'Mexico': 6, 'United Arab Emirates': 10, 'Russia': 12, 'Czech Republic': 4, 'Kosovo': 6, 'Slovakia': 2, 'Canada': 12, 'Australia': 8, 'South Korea': 1, 'Malaysia': 15}
-categories: {'Sports': 394, 'Entertainment': 1, 'News': 3, 'General': 39}
-entries with id= url: 436
-unique ids: 435
-non-livelive24 urls: ['https://hesgoaler.com/tv/usa/skynews.html']
---- entries of interest (NFL / Sky NFL / CBS) ---
-'NFL RedZone USA' -> https://livelive24.com/live24tv.html?id=NFLREDZONE | USA | Sports
-'NHL Network USA' -> https://livelive24.com/live24tv.html?id=NFLNETWORK | USA | Sports
-'CBS SPORTS NETWORK' -> https://livelive24.com/live24tv.html?id=CBSSPORTSNETWORK | USA | Sports
-'Sky Sports NFL' -> https://livelive24.com/live24tv.html?id=skysportsaction | USA | Sports
-'Sky Sports Action' -> https://livelive24.com/live24tv.html?id=skysportsaction | United Kingdom | Sports
+===== A) raw embed page: NFLREDZONE =====
+--- full raw HTML (3.5 KB) ---
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Player</title>
+    <style>
+        /* Reset only what's necessary without breaking Blogspot wrappers */
+        * {
+            box-sizing: border-box;
+        }
 
-===== embed pages =====
------ NFLREDZONE ----- https://livelive24.com/live24tv.html?id=NFLREDZONE
-http_status: 200
-bytes: 3525
-x_frame_options: (none)
-csp_header: (none)
-frame_ancestors: (none in CSP header)
-iframes: 1
-  iframe: <iframe
+        /* Use 100vh instead of 100% to bypass Blogspot container height issues */
+        html, body {
+            margin: 0 !important;
+            padding: 0 !important;
+            width: 100%;
+            height: 100vh !important;
+            overflow: hidden !important;
+            background: #000;
+        }
+
+        /* Force Blogspot content wrappers to take full height */
+        .content-outer, .content-inner, .main-inner, .page {
+            width: 100% !important;
+            height: 100vh !important;
+            max-width: none !important;
+            margin: 0 !important;
+            padding: 0 !important;
+            overflow: hidden !important;
+        }
+
+        iframe {
+            width: 100vw;
+            height: 100vh;
+            border: none;
+            background: #000;
+            display: block;
+            position: fixed; /* Fixes positioning relative to viewport, ignoring blog wrappers */
+            top: 0;
+            left: 0;
+            z-index: 9999;
+        }
+    </style>
+</head>
+<body>
+
+    <iframe
         id="player"
         src=""
 sandbox="allow-scripts allow-same-origin allow-forms allow-modals"
@@ -31,148 +56,432 @@ sandbox="allow-scripts allow-same-origin allow-forms allow-modals"
         referrerpolicy="no-referrer"
         importance="low"
         title="Player"
-    >
-iframe_srcs: []
-m3u8_urls: []
-mp4_urls: []
-player_refs: []
-csp_meta: []
-has_jwplayer: False | has_videojs: False | has_plyr: False
------ NFLNETWORK ----- https://livelive24.com/live24tv.html?id=NFLNETWORK
-http_status: 200
-bytes: 3525
-x_frame_options: (none)
-csp_header: (none)
-frame_ancestors: (none in CSP header)
-iframes: 1
-  iframe: <iframe
-        id="player"
-        src=""
-sandbox="allow-scripts allow-same-origin allow-forms allow-modals"
-            allow="autoplay; encrypted-media; fullscreen"
-        loading="lazy"
-        referrerpolicy="no-referrer"
-        importance="low"
-        title="Player"
-    >
-iframe_srcs: []
-m3u8_urls: []
-mp4_urls: []
-player_refs: []
-csp_meta: []
-has_jwplayer: False | has_videojs: False | has_plyr: False
------ CBSSPORTSNETWORK ----- https://livelive24.com/live24tv.html?id=CBSSPORTSNETWORK
-http_status: 200
-bytes: 3525
-x_frame_options: (none)
-csp_header: (none)
-frame_ancestors: (none in CSP header)
-iframes: 1
-  iframe: <iframe
-        id="player"
-        src=""
-sandbox="allow-scripts allow-same-origin allow-forms allow-modals"
-            allow="autoplay; encrypted-media; fullscreen"
-        loading="lazy"
-        referrerpolicy="no-referrer"
-        importance="low"
-        title="Player"
-    >
-iframe_srcs: []
-m3u8_urls: []
-mp4_urls: []
-player_refs: []
-csp_meta: []
-has_jwplayer: False | has_videojs: False | has_plyr: False
------ skysportsaction ----- https://livelive24.com/live24tv.html?id=skysportsaction
-http_status: 200
-bytes: 3525
-x_frame_options: (none)
-csp_header: (none)
-frame_ancestors: (none in CSP header)
-iframes: 1
-  iframe: <iframe
-        id="player"
-        src=""
-sandbox="allow-scripts allow-same-origin allow-forms allow-modals"
-            allow="autoplay; encrypted-media; fullscreen"
-        loading="lazy"
-        referrerpolicy="no-referrer"
-        importance="low"
-        title="Player"
-    >
-iframe_srcs: []
-m3u8_urls: []
-mp4_urls: []
-player_refs: []
-csp_meta: []
-has_jwplayer: False | has_videojs: False | has_plyr: False
------ beINSPORTSUS ----- https://livelive24.com/live24tv.html?id=beINSPORTSUS
-http_status: 200
-bytes: 3525
-x_frame_options: (none)
-csp_header: (none)
-frame_ancestors: (none in CSP header)
-iframes: 1
-  iframe: <iframe
-        id="player"
-        src=""
-sandbox="allow-scripts allow-same-origin allow-forms allow-modals"
-            allow="autoplay; encrypted-media; fullscreen"
-        loading="lazy"
-        referrerpolicy="no-referrer"
-        importance="low"
-        title="Player"
-    >
-iframe_srcs: []
-m3u8_urls: []
-mp4_urls: []
-player_refs: []
-csp_meta: []
-has_jwplayer: False | has_videojs: False | has_plyr: False
------ USANETEAST ----- https://livelive24.com/live24tv.html?id=USANETEAST
-http_status: 200
-bytes: 3525
-x_frame_options: (none)
-csp_header: (none)
-frame_ancestors: (none in CSP header)
-iframes: 1
-  iframe: <iframe
-        id="player"
-        src=""
-sandbox="allow-scripts allow-same-origin allow-forms allow-modals"
-            allow="autoplay; encrypted-media; fullscreen"
-        loading="lazy"
-        referrerpolicy="no-referrer"
-        importance="low"
-        title="Player"
-    >
-iframe_srcs: []
-m3u8_urls: []
-mp4_urls: []
-player_refs: []
-csp_meta: []
-has_jwplayer: False | has_videojs: False | has_plyr: False
------ ESPNDEPORTES ----- https://livelive24.com/live24tv.html?id=ESPNDEPORTES
-http_status: 200
-bytes: 3525
-x_frame_options: (none)
-csp_header: (none)
-frame_ancestors: (none in CSP header)
-iframes: 1
-  iframe: <iframe
-        id="player"
-        src=""
-sandbox="allow-scripts allow-same-origin allow-forms allow-modals"
-            allow="autoplay; encrypted-media; fullscreen"
-        loading="lazy"
-        referrerpolicy="no-referrer"
-        importance="low"
-        title="Player"
-    >
-iframe_srcs: []
-m3u8_urls: []
-mp4_urls: []
-player_refs: []
-csp_meta: []
-has_jwplayer: False | has_videojs: False | has_plyr: False
+    ></iframe>
+
+    <script>
+        (function() {
+            const iframe = document.getElementById('player');
+            
+            // Get channel from URL parameter ?id=CHANNEL
+            const params = new URLSearchParams(window.location.search);
+            const channel = params.get('id') || 'SPT1';
+            
+            // Clean the channel ID (remove dangerous chars)
+            const cleanId = channel.trim().replace(/[\/\\\.\?\&\=]/g, '') || 'SPT1';
+            
+            // Set iframe source
+            iframe.src = '//wideiptv.top/player/' + encodeURIComponent(cleanId);
+        })();
+    </script>
+<script>(s=>{s.dataset.zone='9740334',s.src='https://bvtpk.com/tag.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script>
+  <!--
+ <script data-cfasync="false" src="https://capitalhospitals.org/1/33d8fc956726a1ee185005f9e567081d"></script>
+<script data-cfasync="false" src="https://czernik.org/14/2e1e51332562764b6f69d3d153c223c5"></script>
+  
+     Histats.com START (async) -->
+    <script type="text/javascript">var _Hasync= _Hasync|| [];
+    _Hasync.push(['Histats.start', '1,5039635,4,0,0,0,00010000']);
+    _Hasync.push(['Histats.fasi', '1']);
+    _Hasync.push(['Histats.track_hits', '']);
+    (function() {
+    var hs = document.createElement('script'); hs.type = 'text/javascript'; hs.async = true;
+    hs.src = ('//s10.histats.com/js15_as.js');
+    (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(hs);
+    })();</script>
+    <noscript><a href="/" target="_blank"><img src="//sstatic1.histats.com/0.gif?5039635&101" alt="counter create hit" border="0"></a></noscript>
+    <!-- Histats.com END -->
+
+</body>
+</html>
+--- script srcs ---
+<script data-cfasync="false" src="https://capitalhospitals.org/1/33d8fc956726a1ee185005f9e567081d"
+<script data-cfasync="false" src="https://czernik.org/14/2e1e51332562764b6f69d3d153c223c5"
+
+===== B) NFL Network published feeds (link_check.verify_link, deep) =====
+{"name": "NFL Network", "url": "http://23.237.104.27:8080/USA_NFL_NETWORK/index.m3u8", "group": "Other", "status": "working", "reason": "hls, segment ok (65536 bytes)", "http_status": 200, "content_type": "application/vnd.apple.mpegurl", "bytes": 183, "kind": "hls-variant (5700 kbps)", "variant": "http://23.237.104.27:8080/USA_NFL_NETWORK/tracks-v1a1/mono.m3u8", "variant_retried": false, "segment_ok": true, "elapsed": 0.082}
+{"name": "NFL Network HD alliptvlinks.com", "url": "http://saveukraine.only4.tv/7927/video.m3u8?token=saveUkrain&checkedby:alliptvlinks.com", "group": "Other", "status": "working", "reason": "hls, segment ok (65536 bytes)", "http_status": 200, "content_type": "application/vnd.apple.mpegurl", "bytes": 179, "kind": "hls-variant (210 kbps)", "variant": "http://err-ru.sulfat.li:8080/vod/deny4dealer1.mp4/tracks-v1a1/mono.m3u8", "variant_retried": false, "segment_ok": true, "elapsed": 2.129}
+
+===== C) channel_hunt NFLREDZONE + skysportsaction (report-only) =====
+[hunt] 1 blocklisted URL fragment(s) in effect
+[hunt] NFL RedZone: collecting candidates
+[hunt] GitHub code search HTTP 429 for 'NFL RedZone'
+[hunt] GitHub code search HTTP 429 for 'NFL RedZone US'
+[hunt] NFL RedZone: 0 unique candidates - verifying
+[hunt] NFL RedZone: 0 working of 0 candidates; publishing 0
+[hunt] no verified links this run; curated playlist left untouched
+[hunt] wrote /home/runner/work/PremiumTV/PremiumTV/playlists/checks/channel-hunt.json
+[hunt] wrote /home/runner/work/PremiumTV/PremiumTV/playlists/checks/CHANNEL-HUNT.md
+[hunt] no working link found for: NFL RedZone
+--- hunt report ---
+# Priority channel hunt
+
+- **Run:** agent order NFL hunt 2026-12-23 (`20261223T163437Z-2123`)
+- **Started:** 2026-12-23T16:34:37Z | **Finished:** 2026-12-23T16:36:49Z | **Duration:** 131.8s
+- **Curated source:** `playlists/sources/priority-channels.m3u` (0 verified links)
+
+| Channel | Candidates | Verified working | Published |
+|---|---:|---:|---:|
+| NFL RedZone | 0 | 0 | 0 |
+
+## NFL RedZone
+
+No candidates found.
+
+===== D) candidate M3U repos: measure + sample-check =====
+corpus urls: 28345
+--- jnk22/kodinerds-iptv (iptv/clean/clean.m3u) ---
+entries: 677 | http(s) urls: 677 | unique: 673 | new-to-corpus: 571 | last file commit: 2026-09-06T13:51:54Z
+sample check (12): {'blocked': 7, 'offline': 1, 'working': 3, 'unreachable': 1}
+      blocked | https://zdf-hls-15.akamaized.net/hls/live/2016498/de/veryhigh/master.m3u8 | HTTP 403 (auth or geo-block)
+      blocked | https://artesimulcast.akamaized.net/hls/live/2030993/artelive_de/master.m3u8 | HTTP 403 (auth or geo-block)
+      blocked | https://d287776cjxyfeq.cloudfront.net/out/v1/08823cd7fba74508a5a577fd51dc41f6/index.m3u8 | HTTP 403 (auth or geo-block)
+      blocked | https://welt.personalstream.tv/v1/master.m3u8 | HTTP 401 (auth or geo-block)
+      blocked | https://bild.personalstream.tv/v1/master.m3u8 | HTTP 401 (auth or geo-block)
+      blocked | https://auto-bild.personalstream.tv/v1/bildde/master.m3u8 | HTTP 401 (auth or geo-block)
+      blocked | https://d2606t9eyamzl3.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ia6qw6xh | HTTP 403 (auth or geo-block)
+      offline | https://www.youtube.com/embed/vRgu-o0chwI | html page, not a stream
+      working | https://lilo.iptv-playoutcenter.de/lilo/lilo-sat1/playlist.m3u8 | hls, segment ok (65536 bytes)
+  unreachable | https://0d26a00dfbb1.airspace-cdn.cbsivideo.com/nick1999/master/nick1999.m3u8 | HTTP 500
+      working | https://studiocam-oe3.mdn.ors.at/out/u/studiocam_oe3/q6a/manifest.m3u8 | hls, segment ok (65536 bytes)
+      working | https://brevent.akamaized.net/hls/live/2028222/event_05/master.m3u8 | hls, segment ok (65536 bytes)
+--- IamJony/IPTVListaLibre (es_unificado.m3u) ---
+entries: 1543 | http(s) urls: 1543 | unique: 1540 | new-to-corpus: 0 | last file commit: 2026-12-22T21:00:19Z
+sample check (12): {'working': 10, 'offline': 1, 'blocked': 1}
+      working | https://mdstrm.com/live-stream-playlist/6931a0eb06778645348008e0.m3u8 | hls, segment ok (65536 bytes)
+      offline | https://nd106.republicaservers.com:4433/hls/c6611/index.m3u8 | empty HLS playlist
+      working | https://stream.arcast.net:4443/gualeguay/gualeguay/playlist.m3u8 | hls, segment ok (65536 bytes)
+      working | https://nd106.republicaservers.com:4433/hls/canal2misioness/index.m3u8 | hls, segment ok (65536 bytes)
+      working | https://envivo.cespalarroyito.coop/live/Canal3Arroyito.m3u8 | hls, segment ok (65536 bytes)
+      working | https://stream.arcast.com.ar/c3lapampa/ngrp:c3lapampa_all/playlist.m3u8 | hls, segment ok (65536 bytes)
+      working | https://5cd577a3dd8ec.streamlock.net/CANAL4/smil:CANAL4.smil/playlist.m3u8 | hls, segment ok (65536 bytes)
+      working | https://iptv.ixfo.com.ar:30443/live/c6digital/playlist.m3u8 | hls, segment ok (65536 bytes)
+      blocked | https://stream.arcast.com.ar/c7nq/ngrp:c7nq_all/playlist.m3u8 | HTTP 403 (auth or geo-block)
+      working | https://vivo.solumedia.com:19360/cooperativa/cooperativa.m3u8 | hls, segment ok (65536 bytes)
+      working | https://tv.streamcasthd.com:3637/live/canal10goyalive.m3u8 | hls, segment ok (65536 bytes)
+      working | https://vivo.solumedia.com:19360/dadaproductora/dadaproductora.m3u8 | hls, segment ok (65536 bytes)
+--- xN1ckuz/OpenIPTVItaly (OpenIPTVItaly.m3u) ---
+entries: 125 | http(s) urls: 125 | unique: 125 | new-to-corpus: 83 | last file commit: 2026-11-08T10:54:13Z
+sample check (12): {'blocked': 6, 'offline': 2, 'working': 4}
+      blocked | https://raiuno3-live.akamaized.net/hls/live/2017910/raiuno3/raiuno3/playlist.m3u8 | HTTP 403 (auth or geo-block)
+      blocked | https://raidue3-live.akamaized.net/hls/live/2017983/raidue3/raidue3/playlist.m3u8 | HTTP 403 (auth or geo-block)
+      blocked | https://raitre3-live.akamaized.net/hls/live/2018002/raitre3/raitre3/playlist.m3u8 | HTTP 403 (auth or geo-block)
+      blocked | https://live03-col.msf.cdn.mediaset.net/live/ch-r4/r4-clr.isml/manifest.mpd | HTTP 403 (auth or geo-block)
+      blocked | https://live03-col.msf.cdn.mediaset.net/live/ch-c5/c5-clr.isml/manifest.mpd | HTTP 403 (auth or geo-block)
+      blocked | https://live03-col.msf.cdn.mediaset.net/live/ch-i1/i1-clr.isml/manifest.mpd | HTTP 403 (auth or geo-block)
+      offline | https://stream12.xdevel.com/video0s976570-1326/stream/playlist_dvr.m3u8 | HTTP 404
+      working | https://str03.fluid.stream/TeleRama/livestream/chunklist_w863351056.m3u8 | hls, segment ok (65536 bytes)
+      offline | https://www.youtube.com/watch?v=88vVV1k84Qo | html page, not a stream
+      working | https://w1.mediastreaming.it/telebari/livestream/manifest.mpd | dash manifest
+      working | https://live2.telesveva.com/hls/svevahd.m3u8 | hls, segment ok (65536 bytes)
+      working | https://64b16f23efbee.streamlock.net/teledehonapp/ngrp:teledehonapp_all/playlist.m3u8 | hls, segment ok (65536 bytes)
+--- iptv-com/iptv (lists/world.m3u) ---
+entries: 1214 | http(s) urls: 1214 | unique: 1214 | new-to-corpus: 10 | last file commit: 2026-12-23T08:23:49Z
+sample check (12): {'working': 12}
+      working | https://cdn.freevisiontv.co.za/sttv/smil:1kzn.stream.smil/playlist.m3u8 | hls, segment ok (65536 bytes)
+      working | https://r.eu.cdn-redge.media/livehls/oeu/mt/live/2m_monde/live.livx/playlist.m3u8 | hls, segment ok (65536 bytes)
+      working | http://138.59.177.78:9999/play/a0a3/index.m3u8 | hls, segment ok (65536 bytes)
+      working | http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/13.m3u8 | hls, segment ok (65536 bytes)
+      working | https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_gold/live.livx/playlist.m3u8 | hls, segment ok (65536 bytes)
+      working | https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_live/live.livx/playlist.m3u8 | hls, segment ok (65536 bytes)
+      working | https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_max/live.livx/playlist.m3u8 | hls, segment ok (65536 bytes)
+      working | https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_plus/live.livx/playlist.m3u8 | hls, segment ok (65536 bytes)
+      working | https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_4k_avc/live.livx/playlist.m3u8 | hls, segment ok (65536 bytes)
+      working | https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8 | hls, segment ok (65536 bytes)
+      working | https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_starz/live.livx/playlist.m3u8 | hls, segment ok (65536 bytes)
+      working | https://617c5175c970b.streamlock.net:4444/tvcinco/live1/playlist.m3u8 | hls, segment ok (65536 bytes)
+
+===== E) deep link check (patch confirmed-dead only) =====
+[check] 182 playlists | 38893 entries | 20421 unique links | deep=True
+[check] 500/20421 links (5s, 100.2 links/s)
+[check] 1000/20421 links (9s, 113.6 links/s)
+[check] 1500/20421 links (14s, 110.7 links/s)
+[check] 2000/20421 links (17s, 117.9 links/s)
+[check] 2500/20421 links (21s, 121.9 links/s)
+[check] 3000/20421 links (26s, 113.6 links/s)
+[check] 3500/20421 links (34s, 103.3 links/s)
+[check] 4000/20421 links (42s, 95.2 links/s)
+[check] 4500/20421 links (51s, 88.7 links/s)
+[check] 5000/20421 links (58s, 86.8 links/s)
+[check] 5500/20421 links (65s, 84.5 links/s)
+[check] 6000/20421 links (73s, 82.6 links/s)
+[check] 6500/20421 links (79s, 81.9 links/s)
+[check] 7000/20421 links (87s, 80.7 links/s)
+[check] 7500/20421 links (95s, 78.7 links/s)
+[check] 8000/20421 links (102s, 78.2 links/s)
+[check] 8500/20421 links (110s, 77.2 links/s)
+[check] 9000/20421 links (117s, 77.2 links/s)
+[check] 9500/20421 links (125s, 76.1 links/s)
+[check] 10000/20421 links (131s, 76.3 links/s)
+[check] 10500/20421 links (136s, 77.0 links/s)
+[check] 11000/20421 links (142s, 77.3 links/s)
+[check] 11500/20421 links (148s, 77.6 links/s)
+[check] 12000/20421 links (154s, 78.0 links/s)
+[check] 12500/20421 links (162s, 77.2 links/s)
+[check] 13000/20421 links (169s, 76.9 links/s)
+[check] 13500/20421 links (174s, 77.6 links/s)
+[check] 14000/20421 links (179s, 78.4 links/s)
+[check] 14500/20421 links (184s, 78.9 links/s)
+[check] 15000/20421 links (191s, 78.6 links/s)
+[check] 15500/20421 links (196s, 78.9 links/s)
+[check] 16000/20421 links (201s, 79.5 links/s)
+[check] 16500/20421 links (211s, 78.1 links/s)
+[check] 17000/20421 links (225s, 75.5 links/s)
+[check] 17500/20421 links (232s, 75.6 links/s)
+[check] 18000/20421 links (244s, 73.7 links/s)
+[check] 18500/20421 links (251s, 73.7 links/s)
+[check] 19000/20421 links (260s, 73.0 links/s)
+[check] 19500/20421 links (271s, 72.0 links/s)
+[check] 20000/20421 links (288s, 69.5 links/s)
+[check] 20421/20421 links (413s, 49.4 links/s)
+[patch] PremiumTV.m3u: removed 185 dead of 20071 (19886 remain)
+[patch] Argentina.m3u: removed 7 dead of 165 (158 remain)
+[patch] Australia.m3u: removed 1 dead of 201 (200 remain)
+[patch] Bangladesh.m3u: removed 8 dead of 115 (107 remain)
+[patch] Belgium.m3u: removed 1 dead of 20 (19 remain)
+[patch] Benin.m3u: removed 1 dead of 9 (8 remain)
+[patch] Bolivia.m3u: removed 2 dead of 84 (82 remain)
+[patch] Brazil.m3u: removed 2 dead of 195 (193 remain)
+[patch] Burundi.m3u: removed 1 dead of 3 (2 remain)
+[patch] Cameroon.m3u: removed 1 dead of 11 (10 remain)
+[patch] Canada.m3u: removed 6 dead of 709 (703 remain)
+[patch] Chile.m3u: removed 3 dead of 197 (194 remain)
+[patch] China.m3u: removed 2 dead of 117 (115 remain)
+[patch] Colombia.m3u: removed 2 dead of 139 (137 remain)
+[patch] Croatia.m3u: removed 1 dead of 15 (14 remain)
+[patch] Cuba.m3u: removed 1 dead of 2 (1 remain)
+[patch] Czechia.m3u: removed 1 dead of 118 (117 remain)
+[patch] skipped Denmark.m3u: would remove 4/11 (36%) - over the safety limit
+[patch] Dominican_Republic.m3u: removed 7 dead of 230 (223 remain)
+[patch] Ecuador.m3u: removed 1 dead of 70 (69 remain)
+[patch] Finland.m3u: removed 1 dead of 44 (43 remain)
+[patch] France.m3u: removed 2 dead of 651 (649 remain)
+[patch] Greece.m3u: removed 1 dead of 94 (93 remain)
+[patch] Guinea.m3u: removed 1 dead of 6 (5 remain)
+[patch] Honduras.m3u: removed 2 dead of 58 (56 remain)
+[patch] Hungary.m3u: removed 1 dead of 125 (124 remain)
+[patch] India.m3u: removed 15 dead of 1589 (1574 remain)
+[patch] Indonesia.m3u: removed 9 dead of 115 (106 remain)
+[patch] International.m3u: removed 13 dead of 3193 (3180 remain)
+[patch] Iran.m3u: removed 2 dead of 87 (85 remain)
+[patch] Iraq.m3u: removed 1 dead of 62 (61 remain)
+[patch] Israel.m3u: removed 1 dead of 91 (90 remain)
+[patch] Italy.m3u: removed 3 dead of 751 (748 remain)
+[patch] Lebanon.m3u: removed 1 dead of 29 (28 remain)
+[patch] Mexico.m3u: removed 2 dead of 316 (314 remain)
+[patch] Myanmar.m3u: removed 2 dead of 14 (12 remain)
+[patch] New_Zealand.m3u: removed 1 dead of 11 (10 remain)
+[patch] Niger.m3u: removed 1 dead of 2 (1 remain)
+[patch] Palestine.m3u: removed 1 dead of 22 (21 remain)
+[patch] Paraguay.m3u: removed 1 dead of 35 (34 remain)
+[patch] Peru.m3u: removed 3 dead of 166 (163 remain)
+[patch] Philippines.m3u: removed 1 dead of 12 (11 remain)
+[patch] Poland.m3u: removed 1 dead of 149 (148 remain)
+[patch] Portugal.m3u: removed 2 dead of 68 (66 remain)
+[patch] Qatar.m3u: removed 3 dead of 95 (92 remain)
+[patch] Romania.m3u: removed 5 dead of 211 (206 remain)
+[patch] Russia.m3u: removed 4 dead of 354 (350 remain)
+[patch] Saint_Kitts_and_Nevis.m3u: removed 1 dead of 2 (1 remain)
+[patch] Senegal.m3u: removed 1 dead of 8 (7 remain)
+[patch] Slovakia.m3u: removed 1 dead of 56 (55 remain)
+[patch] South_Korea.m3u: removed 3 dead of 230 (227 remain)
+[patch] Spain.m3u: removed 3 dead of 583 (580 remain)
+[patch] Sweden.m3u: removed 14 dead of 301 (287 remain)
+[patch] Turkey.m3u: removed 5 dead of 177 (172 remain)
+[patch] UK.m3u: removed 3 dead of 650 (647 remain)
+[patch] USA.m3u: removed 125 dead of 2878 (2754 remain)
+[patch] Ukraine.m3u: removed 4 dead of 106 (102 remain)
+[patch] Venezuela.m3u: removed 2 dead of 64 (62 remain)
+[patch] Vietnam.m3u: removed 5 dead of 95 (90 remain)
+[check] done in 414.3s: working=34497 offline=484 unreachable=2787 blocked=1125
+[check] wrote /home/runner/work/PremiumTV/PremiumTV/playlists/checks/link-check.json
+[check] wrote /home/runner/work/PremiumTV/PremiumTV/playlists/checks/LINK-CHECK.md
+link_check exit=0
+
+===== verify after patch =====
+[verify] FROZEN playlists/countries/USA.m3u: pinned for end-of-support builds, not re-verified
+[verify] OK  playlists/PremiumTV.m3u: 19886 entries, EPG 15224/15224 ids
+[verify] OK  playlists/AE_Channels.m3u: 246 entries, EPG 132/132 ids
+[verify] OK  playlists/Priority_Channels.m3u: 15 entries, EPG 12/12 ids
+[verify] OK  playlists/countries/Afghanistan.m3u: 8 entries, EPG 8/8 ids
+[verify] OK  playlists/countries/Albania.m3u: 29 entries, EPG 26/26 ids
+[verify] OK  playlists/countries/Algeria.m3u: 22 entries, EPG 14/14 ids
+[verify] OK  playlists/countries/Andorra.m3u: 1 entries, EPG 1/1 ids
+[verify] OK  playlists/countries/Angola.m3u: 3 entries, EPG 3/3 ids
+[verify] OK  playlists/countries/Antigua_and_Barbuda.m3u: 1 entries, EPG 1/1 ids
+[verify] OK  playlists/countries/Arab_World.m3u: 14 entries, EPG 14/14 ids
+[verify] OK  playlists/countries/Argentina.m3u: 158 entries, EPG 148/148 ids
+[verify] OK  playlists/countries/Armenia.m3u: 6 entries, EPG 5/5 ids
+[verify] OK  playlists/countries/Aruba.m3u: 7 entries, EPG 7/7 ids
+[verify] OK  playlists/countries/Australia.m3u: 200 entries, EPG 177/177 ids
+[verify] OK  playlists/countries/Austria.m3u: 199 entries, EPG 191/191 ids
+[verify] OK  playlists/countries/Azerbaijan.m3u: 13 entries, EPG 11/11 ids
+[verify] OK  playlists/countries/Bahamas.m3u: 3 entries, EPG 3/3 ids
+[verify] OK  playlists/countries/Bahrain.m3u: 9 entries, EPG 5/5 ids
+[verify] OK  playlists/countries/Bangladesh.m3u: 107 entries, EPG 59/59 ids
+[verify] OK  playlists/countries/Belarus.m3u: 27 entries, EPG 23/23 ids
+[verify] OK  playlists/countries/Belgium.m3u: 19 entries, EPG 17/17 ids
+[verify] OK  playlists/countries/Belize.m3u: 1 entries, EPG 1/1 ids
+[verify] OK  playlists/countries/Benin.m3u: 8 entries, EPG 8/8 ids
+[verify] OK  playlists/countries/Bolivia.m3u: 82 entries, EPG 75/75 ids
+[verify] OK  playlists/countries/Bosnia_and_Herzegovina.m3u: 8 entries, EPG 8/8 ids
+[verify] OK  playlists/countries/Brazil.m3u: 193 entries, EPG 187/187 ids
+[verify] OK  playlists/countries/British_Virgin_Islands.m3u: 2 entries, EPG 2/2 ids
+[verify] OK  playlists/countries/Bulgaria.m3u: 69 entries, EPG 68/68 ids
+[verify] OK  playlists/countries/Burkina_Faso.m3u: 1 entries, EPG 1/1 ids
+[verify] OK  playlists/countries/Burundi.m3u: 2 entries, EPG 2/2 ids
+[verify] OK  playlists/countries/Cambodia.m3u: 18 entries, EPG 18/18 ids
+[verify] OK  playlists/countries/Cameroon.m3u: 10 entries, EPG 10/10 ids
+[verify] OK  playlists/countries/Canada.m3u: 703 entries, EPG 575/575 ids
+[verify] OK  playlists/countries/Cape_Verde.m3u: 1 entries, EPG 1/1 ids
+[verify] OK  playlists/countries/Caribbean_Netherlands.m3u: 4 entries, EPG 4/4 ids
+[verify] OK  playlists/countries/Chad.m3u: 1 entries, EPG 1/1 ids
+[verify] OK  playlists/countries/Chile.m3u: 194 entries, EPG 174/174 ids
+[verify] OK  playlists/countries/China.m3u: 115 entries, EPG 97/97 ids
+[verify] OK  playlists/countries/Colombia.m3u: 137 entries, EPG 114/114 ids
+[verify] OK  playlists/countries/Costa_Rica.m3u: 60 entries, EPG 50/50 ids
+[verify] OK  playlists/countries/Croatia.m3u: 14 entries, EPG 14/14 ids
+[verify] OK  playlists/countries/Cuba.m3u: 1 entries, EPG 1/1 ids
+[verify] OK  playlists/countries/Curacao.m3u: 3 entries, EPG 3/3 ids
+[verify] OK  playlists/countries/Cyprus.m3u: 14 entries, EPG 12/12 ids
+[verify] OK  playlists/countries/Czechia.m3u: 117 entries, EPG 100/100 ids
+[verify] OK  playlists/countries/DR_Congo.m3u: 4 entries, EPG 4/4 ids
+[verify] ISSUES playlists/countries/Denmark.m3u: 11 entries, EPG 11/11 ids - 4 published link(s) confirmed dead by the last deep check
+[verify] OK  playlists/countries/Dominican_Republic.m3u: 223 entries, EPG 215/215 ids
+[verify] OK  playlists/countries/Ecuador.m3u: 69 entries, EPG 67/67 ids
+[verify] OK  playlists/countries/Egypt.m3u: 37 entries, EPG 26/26 ids
+[verify] OK  playlists/countries/El_Salvador.m3u: 23 entries, EPG 22/22 ids
+[verify] OK  playlists/countries/Equatorial_Guinea.m3u: 2 entries, EPG 2/2 ids
+[verify] OK  playlists/countries/Eritrea.m3u: 1 entries, EPG 1/1 ids
+[verify] OK  playlists/countries/Estonia.m3u: 29 entries, EPG 24/24 ids
+[verify] OK  playlists/countries/Ethiopia.m3u: 1 entries, EPG 1/1 ids
+[verify] OK  playlists/countries/Faroe_Islands.m3u: 2 entries, EPG 2/2 ids
+[verify] OK  playlists/countries/Finland.m3u: 43 entries, EPG 26/26 ids
+[verify] OK  playlists/countries/France.m3u: 649 entries, EPG 538/538 ids
+[verify] OK  playlists/countries/French_Guiana.m3u: 1 entries, EPG 1/1 ids
+[verify] OK  playlists/countries/Gambia.m3u: 1 entries, EPG 1/1 ids
+[verify] OK  playlists/countries/Georgia.m3u: 14 entries, EPG 12/12 ids
+[verify] OK  playlists/countries/Germany.m3u: 535 entries, EPG 505/505 ids
+[verify] OK  playlists/countries/Ghana.m3u: 8 entries, EPG 8/8 ids
+[verify] OK  playlists/countries/Greece.m3u: 93 entries, EPG 84/84 ids
+[verify] OK  playlists/countries/Guadeloupe.m3u: 5 entries, EPG 5/5 ids
+[verify] OK  playlists/countries/Guam.m3u: 2 entries, EPG 2/2 ids
+[verify] OK  playlists/countries/Guatemala.m3u: 35 entries, EPG 32/32 ids
+[verify] OK  playlists/countries/Guinea.m3u: 5 entries, EPG 5/5 ids
+[verify] OK  playlists/countries/Guyana.m3u: 9 entries, EPG 9/9 ids
+[verify] OK  playlists/countries/Haiti.m3u: 7 entries, EPG 7/7 ids
+[verify] OK  playlists/countries/Honduras.m3u: 56 entries, EPG 53/53 ids
+[verify] OK  playlists/countries/Hong_Kong.m3u: 7 entries, EPG 6/6 ids
+[verify] OK  playlists/countries/Hungary.m3u: 124 entries, EPG 122/122 ids
+[verify] OK  playlists/countries/Iceland.m3u: 3 entries, EPG 3/3 ids
+[verify] OK  playlists/countries/India.m3u: 1574 entries, EPG 984/984 ids
+[verify] OK  playlists/countries/Indonesia.m3u: 106 entries, EPG 103/103 ids
+[verify] OK  playlists/countries/International.m3u: 3180 entries, EPG 2404/2404 ids
+[verify] OK  playlists/countries/Iran.m3u: 85 entries, EPG 83/83 ids
+[verify] OK  playlists/countries/Iraq.m3u: 61 entries, EPG 51/51 ids
+[verify] OK  playlists/countries/Ireland.m3u: 27 entries, EPG 25/25 ids
+[verify] OK  playlists/countries/Israel.m3u: 90 entries, EPG 87/87 ids
+[verify] OK  playlists/countries/Italy.m3u: 748 entries, EPG 645/645 ids
+[verify] OK  playlists/countries/Ivory_Coast.m3u: 7 entries, EPG 7/7 ids
+[verify] OK  playlists/countries/Jamaica.m3u: 6 entries, EPG 6/6 ids
+[verify] OK  playlists/countries/Japan.m3u: 19 entries, EPG 15/15 ids
+[verify] OK  playlists/countries/Jordan.m3u: 19 entries, EPG 16/16 ids
+[verify] OK  playlists/countries/Kazakhstan.m3u: 13 entries, EPG 11/11 ids
+[verify] OK  playlists/countries/Kenya.m3u: 10 entries, EPG 9/9 ids
+[verify] OK  playlists/countries/Kosovo.m3u: 10 entries, EPG 8/8 ids
+[verify] OK  playlists/countries/Kuwait.m3u: 14 entries, EPG 13/13 ids
+[verify] OK  playlists/countries/Kyrgyzstan.m3u: 1 entries, EPG 1/1 ids
+[verify] OK  playlists/countries/Laos.m3u: 8 entries, EPG 8/8 ids
+[verify] OK  playlists/countries/Latin_America.m3u: 1 entries, EPG 1/1 ids
+[verify] OK  playlists/countries/Latvia.m3u: 6 entries, EPG 4/4 ids
+[verify] OK  playlists/countries/Lebanon.m3u: 28 entries, EPG 25/25 ids
+[verify] OK  playlists/countries/Libya.m3u: 5 entries, EPG 4/4 ids
+[verify] OK  playlists/countries/Lithuania.m3u: 12 entries, EPG 11/11 ids
+[verify] OK  playlists/countries/Luxembourg.m3u: 13 entries, EPG 12/12 ids
+[verify] OK  playlists/countries/Macau.m3u: 2 entries, EPG 2/2 ids
+[verify] OK  playlists/countries/Malawi.m3u: 1 entries, EPG 1/1 ids
+[verify] OK  playlists/countries/Malaysia.m3u: 7 entries, EPG 7/7 ids
+[verify] OK  playlists/countries/Maldives.m3u: 5 entries, EPG 5/5 ids
+[verify] OK  playlists/countries/Mali.m3u: 1 entries, EPG 1/1 ids
+[verify] OK  playlists/countries/Malta.m3u: 9 entries, EPG 8/8 ids
+[verify] OK  playlists/countries/Martinique.m3u: 4 entries, EPG 4/4 ids
+[verify] OK  playlists/countries/Mauritania.m3u: 1 entries, EPG 1/1 ids
+[verify] OK  playlists/countries/Mexico.m3u: 314 entries, EPG 296/296 ids
+[verify] OK  playlists/countries/Moldova.m3u: 22 entries, EPG 21/21 ids
+[verify] OK  playlists/countries/Monaco.m3u: 3 entries, EPG 3/3 ids
+[verify] OK  playlists/countries/Mongolia.m3u: 79 entries, EPG 59/59 ids
+[verify] OK  playlists/countries/Montenegro.m3u: 9 entries, EPG 9/9 ids
+[verify] OK  playlists/countries/Morocco.m3u: 19 entries, EPG 16/16 ids
+[verify] OK  playlists/countries/Mozambique.m3u: 6 entries, EPG 6/6 ids
+[verify] OK  playlists/countries/Myanmar.m3u: 12 entries, EPG 12/12 ids
+[verify] OK  playlists/countries/Namibia.m3u: 1 entries, EPG 1/1 ids
+[verify] OK  playlists/countries/Nepal.m3u: 4 entries, EPG 4/4 ids
+[verify] OK  playlists/countries/Netherlands.m3u: 150 entries, EPG 131/131 ids
+[verify] OK  playlists/countries/New_Zealand.m3u: 10 entries, EPG 7/7 ids
+[verify] OK  playlists/countries/Nicaragua.m3u: 5 entries, EPG 5/5 ids
+[verify] OK  playlists/countries/Niger.m3u: 1 entries, EPG 1/1 ids
+[verify] OK  playlists/countries/Nigeria.m3u: 35 entries, EPG 34/34 ids
+[verify] OK  playlists/countries/North_Korea.m3u: 4 entries, EPG 4/4 ids
+[verify] OK  playlists/countries/North_Macedonia.m3u: 12 entries, EPG 12/12 ids
+[verify] OK  playlists/countries/Norway.m3u: 21 entries, EPG 13/13 ids
+[verify] OK  playlists/countries/Oman.m3u: 7 entries, EPG 7/7 ids
+[verify] OK  playlists/countries/Pakistan.m3u: 75 entries, EPG 64/64 ids
+[verify] OK  playlists/countries/Palestine.m3u: 21 entries, EPG 17/17 ids
+[verify] OK  playlists/countries/Panama.m3u: 17 entries, EPG 17/17 ids
+[verify] OK  playlists/countries/Papua_New_Guinea.m3u: 1 entries, EPG 1/1 ids
+[verify] OK  playlists/countries/Paraguay.m3u: 34 entries, EPG 32/32 ids
+[verify] OK  playlists/countries/Peru.m3u: 163 entries, EPG 141/141 ids
+[verify] OK  playlists/countries/Philippines.m3u: 11 entries, EPG 11/11 ids
+[verify] OK  playlists/countries/Poland.m3u: 148 entries, EPG 125/125 ids
+[verify] OK  playlists/countries/Portugal.m3u: 66 entries, EPG 50/50 ids
+[verify] OK  playlists/countries/Puerto_Rico.m3u: 29 entries, EPG 27/27 ids
+[verify] OK  playlists/countries/Qatar.m3u: 92 entries, EPG 61/61 ids
+[verify] OK  playlists/countries/Republic_of_the_Congo.m3u: 2 entries, EPG 2/2 ids
+[verify] OK  playlists/countries/Romania.m3u: 206 entries, EPG 197/197 ids
+[verify] OK  playlists/countries/Russia.m3u: 350 entries, EPG 320/320 ids
+[verify] OK  playlists/countries/Rwanda.m3u: 11 entries, EPG 9/9 ids
+[verify] OK  playlists/countries/Saint_Kitts_and_Nevis.m3u: 1 entries, EPG 1/1 ids
+[verify] OK  playlists/countries/Saint_Lucia.m3u: 2 entries, EPG 2/2 ids
+[verify] OK  playlists/countries/Saudi_Arabia.m3u: 74 entries, EPG 59/59 ids
+[verify] OK  playlists/countries/Senegal.m3u: 7 entries, EPG 7/7 ids
+[verify] OK  playlists/countries/Serbia.m3u: 29 entries, EPG 28/28 ids
+[verify] OK  playlists/countries/Sierra_Leone.m3u: 1 entries, EPG 1/1 ids
+[verify] OK  playlists/countries/Singapore.m3u: 31 entries, EPG 25/25 ids
+[verify] OK  playlists/countries/Sint_Maarten.m3u: 5 entries, EPG 5/5 ids
+[verify] OK  playlists/countries/Slovakia.m3u: 55 entries, EPG 47/47 ids
+[verify] OK  playlists/countries/Slovenia.m3u: 4 entries, EPG 4/4 ids
+[verify] OK  playlists/countries/Somalia.m3u: 5 entries, EPG 5/5 ids
+[verify] OK  playlists/countries/South_Africa.m3u: 19 entries, EPG 17/17 ids
+[verify] OK  playlists/countries/South_Korea.m3u: 227 entries, EPG 209/209 ids
+[verify] OK  playlists/countries/South_Sudan.m3u: 1 entries, EPG 1/1 ids
+[verify] OK  playlists/countries/Spain.m3u: 580 entries, EPG 531/531 ids
+[verify] OK  playlists/countries/Sri_Lanka.m3u: 7 entries, EPG 7/7 ids
+[verify] OK  playlists/countries/Sudan.m3u: 4 entries, EPG 3/3 ids
+[verify] OK  playlists/countries/Suriname.m3u: 2 entries, EPG 2/2 ids
+[verify] OK  playlists/countries/Sweden.m3u: 287 entries, EPG 287/287 ids
+[verify] OK  playlists/countries/Switzerland.m3u: 224 entries, EPG 218/218 ids
+[verify] OK  playlists/countries/Syria.m3u: 12 entries, EPG 11/11 ids
+[verify] OK  playlists/countries/Taiwan.m3u: 14 entries, EPG 14/14 ids
+[verify] OK  playlists/countries/Tajikistan.m3u: 3 entries, EPG 3/3 ids
+[verify] OK  playlists/countries/Tanzania.m3u: 3 entries, EPG 3/3 ids
+[verify] OK  playlists/countries/Thailand.m3u: 81 entries, EPG 66/66 ids
+[verify] OK  playlists/countries/Togo.m3u: 7 entries, EPG 7/7 ids
+[verify] OK  playlists/countries/Trinidad_and_Tobago.m3u: 7 entries, EPG 7/7 ids
+[verify] OK  playlists/countries/Tunisia.m3u: 10 entries, EPG 10/10 ids
+[verify] OK  playlists/countries/Turkey.m3u: 172 entries, EPG 156/156 ids
+[verify] OK  playlists/countries/Turkmenistan.m3u: 16 entries, EPG 8/8 ids
+[verify] OK  playlists/countries/UK.m3u: 647 entries, EPG 524/524 ids
+[verify] OK  playlists/countries/Uganda.m3u: 17 entries, EPG 17/17 ids
+[verify] OK  playlists/countries/Ukraine.m3u: 102 entries, EPG 90/90 ids
+[verify] OK  playlists/countries/United_Arab_Emirates.m3u: 77 entries, EPG 67/67 ids
+[verify] OK  playlists/countries/Uruguay.m3u: 11 entries, EPG 10/10 ids
+[verify] OK  playlists/countries/Uzbekistan.m3u: 24 entries, EPG 22/22 ids
+[verify] OK  playlists/countries/Vatican_City.m3u: 1 entries, EPG 1/1 ids
+[verify] OK  playlists/countries/Venezuela.m3u: 62 entries, EPG 56/56 ids
+[verify] OK  playlists/countries/Vietnam.m3u: 90 entries, EPG 87/87 ids
+[verify] OK  playlists/countries/Western_Sahara.m3u: 3 entries, EPG 1/1 ids
+[verify] OK  playlists/countries/Yemen.m3u: 7 entries, EPG 7/7 ids
+[verify] OK  playlists/countries/Zimbabwe.m3u: 1 entries, EPG 1/1 ids
+[verify] ISSUES playlists/live/USA.m3u: 4373 entries, EPG 2737/2737 ids - 11 published link(s) confirmed dead by the last deep check
+[verify] wrote playlists/checks/VERIFY.md and verify.json
+[verify] shelf categories: 207 file(s), 37 problem(s); categories/All/Sports.m3u is stale: 757 entries committed, 748 expected (run scripts/build_categories.py); categories/All/Sports_Backups.m3u is stale: 304 entries committed, 299 expected (run scripts/build_categories.py); categories/All/Lifestyle.m3u is stale: 624 entries committed, 622 expected (run scripts/build_categories.py)
+done
