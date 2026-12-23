@@ -3769,6 +3769,18 @@ window.SITE_DATA = {
    "provider": "livelive24",
    "backup_for": "CBS Sports Network",
    "backs_up": "CBS Sports Network"
+  },
+  {
+   "id": "skysportsaction",
+   "name": "Sky Sports Action",
+   "group": "Sports",
+   "logo": "",
+   "embed": "https://livelive24.com/live24tv.html?id=skysportsaction",
+   "embed_kind": "iframe",
+   "provider": "livelive24",
+   "backup_for": null,
+   "note": "The catalogue publishes this id twice (also as 'Sky Sports NFL'); this row uses the UK record's name. No direct feed is published (docs/NFL-STATUS-2026-12-23.md).",
+   "backs_up": null
   }
  ],
  "changelog": [

@@ -140,9 +140,11 @@ class EmbedCheckTests(unittest.TestCase):
 
     def test_load_embed_targets_reads_the_repo_file(self):
         targets = link_check.load_embed_targets()
-        self.assertEqual(3, len(targets))
+        self.assertEqual(4, len(targets))
         self.assertEqual("NFL RedZone USA", targets[0]["name"])
         self.assertIsNone(targets[0]["backup_for"])
+        self.assertEqual("Sky Sports Action",
+                         next(t for t in targets if t["id"] == "skysportsaction")["name"])
 
 
 class SitePayloadTests(unittest.TestCase):
