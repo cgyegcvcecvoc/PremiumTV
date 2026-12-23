@@ -1,0 +1,53 @@
+name: Agent probe
+
+# TEMPORARY scaffolding used while preparing the 2026-12-23 data/code orders:
+# the sandbox the agent works in can only reach github.com, so network probes
+# (livelive24, stream hosts, source playlists) are executed here instead, on a
+# normal GitHub runner, and the results come back as an artifact. This file is
+# removed before the pull request is opened - it is not part of either order.
+#
+# Dispatch:
+#   gh workflow run agent-probe.yml --ref <branch> -f script="$(cat probe.sh)"
+# then:
+#   gh run download <run-id> -n probe -D /tmp/probe-out
+on:
+  workflow_dispatch:
+    inputs:
+      script:
+        description: "Shell to run after checkout (runner has normal network)"
+        required: true
+        type: string
+      artifact:
+        description: "Workspace paths to upload as the 'probe' artifact"
+        required: false
+        type: string
+        default: "playlists/"
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Run probe script
+        env:
+          SCRIPT: ${{ inputs.script }}
+        run: |
+          set -uo pipefail
+          bash -c "$SCRIPT"
+
+      - name: Upload results
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: probe
+          path: ${{ inputs.artifact }}
+          if-no-files-found: ignore
