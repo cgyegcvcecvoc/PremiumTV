@@ -1,12 +1,12 @@
 # Playlist and guide verification
 
-- **Generated:** 2026-12-23T22:35:48+00:00 UTC
-- **Playlists checked:** 179 (37040 entries)
+- **Generated:** 2026-12-23T22:53:39+00:00 UTC
+- **Playlists checked:** 180 (41260 entries)
 - **Playlists with problems:** 0
 - **Playlists with guide-coverage notes:** 70
 - **Links published that the deep check called dead:** 0
 - **Category shelf files:** 201 (0 problem(s))
-- **Curated categories (in the published order):** Sports, Sports Backups, Lifestyle, Lifestyle Backups, Fox Channels, CBS, NBC, Cartoons, Cartoons Backups, PBS, PBS Backups, Game Shows, Game Shows Backups, International, International Backups, News, News Backups, Religious, Religious Backups, Music, Music Backups, Entertainment, Entertainment Backups, Movies, Movies Backups, Kids, Kids Backups, Culture, Culture Backups, Documentary, Documentary Backups, Europe, Europe Backups, Education, Education Backups, Asia, Business, Business Backups, Legislative, Legislative Backups, Africa, A&E Networks, A&E Networks Backups, North America, North America Backups, Series, Series Backups, South America, South America Backups, Classic TV, Comedy, Comedy Backups, Family, Canada, Canada Backups, United States, United States Backups, Weather, Weather Backups, Backup, Backup Backups, Andalucía, Australia, Australia Backups, Beachcam, Bonaire, C. Valenciana, Cataluña, DLTV, India, India Backups, Indian Bangla, LᴏᴄᴀʟNᴏᴡ: More Cities, NZ, Online TV, Reality, Reality Backups, Review, Romance, United Kingdom, United Kingdom Backups, Other, Other Backups
+- **Curated categories (in the published order):** Sports, Sports Backups, Lifestyle, Lifestyle Backups, Fox Channels, CBS, NBC, Cartoons, Cartoons Backups, PBS, PBS Backups, Game Shows, Game Shows Backups, International, International Backups, News, News Backups, Religious, Religious Backups, Music, Music Backups, Entertainment, Entertainment Backups, Movies, Movies Backups, Kids, Kids Backups, Culture, Culture Backups, Documentary, Documentary Backups, Europe, Europe Backups, Education, Education Backups, Asia, Business, Business Backups, Legislative, Legislative Backups, Africa, Series, Series Backups, A&E Networks, A&E Networks Backups, North America, North America Backups, South America, South America Backups, Classic TV, Comedy, Comedy Backups, Family, United States, United States Backups, Canada, Canada Backups, Weather, Weather Backups, Backup, Backup Backups, Andalucía, Australia, Australia Backups, Beachcam, Bonaire, C. Valenciana, Cataluña, DLTV, India, India Backups, Indian Bangla, LᴏᴄᴀʟNᴏᴡ: More Cities, NZ, Online TV, Reality, Reality Backups, Review, Romance, United Kingdom, United Kingdom Backups, Other, Other Backups
 - **Maximum guides a header may advertise:** 2
 
 ## Playlists
@@ -180,6 +180,7 @@
 | `playlists/countries/Turkey.m3u` | 166 | Sports, Lifestyle, NBC, Cartoons, International, News, Music, Asia, Entertainment, Religious, Culture, Kids, Movies, Business, Education, Other | 0 | 0 | 1 | 0 | 150/150 (100.0%) | 37 (24.7%) |
 | `playlists/countries/Turkmenistan.m3u` | 16 | Sports, International, Culture, Education, Music | 0 | 0 | 1 | 0 | 8/8 (100.0%) | 0 (0.0%) |
 | `playlists/countries/UK.m3u` | 622 | Sports, Lifestyle, NBC, Cartoons, Game Shows, United Kingdom, News, Religious, Movies, A&E Networks, Music, Entertainment, Documentary, Kids, UK, International, Aria Web Channels, Backup, Business, Education, Series, Comedy, Culture, Other | 0 | 0 | 1 | 0 | 501/501 (100.0%) | 89 (17.8%) |
+| `playlists/countries/USA.m3u` | 4220 | Sports, Lifestyle, Fox Channels, CBS, NBC, NBC Sports Channels, Cartoons, PBS, Game Shows, United States, Movies, Entertainment, Series, Music, Religious, Documentary, News, Legislative, Kids, A&E Networks, Education, International, Comedy, Classic TV, Business, Culture, Family, En Español, Aria Web Channels, Weather, Backup, Canada, United Kingdom, Other, Reality, Sci-Fi, Westerns, Crime, Au, Drama | 0 | 0 | 1 | 0 | 2622/2622 (100.0%) | 1178 (44.9%) |
 | `playlists/countries/Uganda.m3u` | 12 | International, Religious, Africa | 0 | 0 | 1 | 0 | 12/12 (100.0%) | 1 (8.3%) |
 | `playlists/countries/Ukraine.m3u` | 80 | Sports, Lifestyle, International, Europe, Entertainment, News, Movies, Music, Religious, Documentary, Kids, Legislative | 0 | 0 | 1 | 0 | 73/73 (100.0%) | 6 (8.2%) |
 | `playlists/countries/United_Arab_Emirates.m3u` | 69 | Lifestyle, NBC, Cartoons, International, Entertainment, Movies, News, Music, Religious, Documentary, Family, Kids, Business, Culture | 0 | 0 | 1 | 0 | 60/60 (100.0%) | 28 (46.7%) |
