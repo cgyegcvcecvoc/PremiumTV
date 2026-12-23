@@ -1,18 +1,20 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Mozambique.xml"
-# Mozambique working channels (6) - updated 2026-12-22 12:49 UTC (2026-12-22 07:49 AM EST) - 3:07 AM daily scrape (catch-up +4h 41m)
+# Mozambique working channels (7) - updated 2026-12-23 22:51 UTC (2026-12-23 05:51 PM EST) - 4:41 PM final check (catch-up +1h 09m)
 #EXTINF:-1 tvg-id="EcoTV.mz@SD" tvg-logo="https://i.imgur.com/1V6VENw.png" http-referrer="https://site.ecotv.co.mz/ecotv-mocambique-online" group-title="International" tvg-country="MZ",EcoTV (1080i)
 #EXTVLCOPT:http-referrer=https://site.ecotv.co.mz/ecotv-mocambique-online
 https://streaming.ecotv.co.mz/hls/index.m3u8
 #EXTINF:-1 group-title="International" tvg-id="TVM.mz" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/TVM.mz.png" tvg-name="TVM" tvg-country="MZ" tvg-language="Portuguese",TVM
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
 https://stream.tvm.co.mz/hls/tvm/playlist.m3u8
+#EXTINF:-1 group-title="International" tvg-id="TVMInternacional.mz" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/TVMInternacional.mz.png" tvg-name="TVM Internacional" tvg-country="MZ" tvg-language="Portuguese" x-tier="community" x-status="verified" x-quality="1080p",TVM Internacional
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
+https://stream.tvm.co.mz/hls/tvmi/playlist.m3u8
 #EXTINF:-1 group-title="Religious" tvg-id="TVManaMocambique.mz" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/TVManaMocambique.mz.png" tvg-country="MZ",TV Maná Moçambique
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
 https://w2.manasat.com/tvmana-mz/smil:tvmana-mz.smil/manifest.mpd
 #EXTINF:-1 tvg-id="TVManaMocambique.mz@SD" tvg-logo="https://i.imgur.com/R5YrV5s.png" group-title="Religious" tvg-name="TV Mana Mocambique" tvg-country="MZ" tvg-language="Portuguese" x-tier="community" x-status="verified" x-quality="1080p",TV Mana Mocambique (1080p)
 https://w2.manasat.com/tvmana-mz/smil:tvmana-mz.smil/playlist.m3u8
-#EXTINF:-1 group-title="Africa" tvg-id="TVMInternacional.mz" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/TVMInternacional.mz.png" tvg-country="MZ",TVM Internacional
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-https://stream.tvm.co.mz/hls/tvmi/playlist.m3u8
 #EXTINF:-1 tvg-id="TelevisaoAcademica.mz@SD" tvg-logo="https://i.imgur.com/YmxGoPW.png" group-title="Education" tvg-name="Televisao Academica" tvg-country="MZ" tvg-language="Portuguese" x-tier="community" x-status="verified" x-quality="720p",Televisao Academica (576i)
 https://stream-hls.castr-cdn.com/696393a1681ed8469d37aba8/live_9fb9b070eeea11f088034b4b9dd1fd84/index.m3u8
+#EXTINF:-1 tvg-id="ReinoInfantil.mz@SD" tvg-logo="https://i.imgur.com/oAygpDw.png" group-title="Kids" tvg-name="Reino Infantil" tvg-country="MZ" tvg-language="Portuguese" x-tier="community" x-status="verified" x-quality="sd",Reino Infantil
+https://www.khuwemultimedia.com/hls/reinoinfantiltv/reinoinfantiltv.m3u8
