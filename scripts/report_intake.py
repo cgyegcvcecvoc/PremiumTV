@@ -123,6 +123,27 @@ def published_feeds(playlist_text: str, channel: str, source: str = "published")
     return [item for item in channels if same_channel(channel, item.name)]
 
 
+def embed_feeds(channel: str, embed_targets: list[dict]) -> list[scraper.Channel]:
+    """Embed pages that back this channel up (or are this channel).
+
+    An embed-only channel such as NFL RedZone is in no playlist, so its embed
+    record is the only feed there is; a backup channel gets its embed after
+    the published streams, so a working direct feed still wins.
+    """
+    feeds = []
+    for target in embed_targets:
+        name = str(target.get("name") or "")
+        backup = str(target.get("backup_for") or "")
+        if same_channel(channel, name) or (backup and same_channel(channel, backup)):
+            feeds.append(scraper.Channel(
+                name=name or channel,
+                url=str(target.get("url") or ""),
+                source="embed",
+                attrs={"group-title": str(target.get("group") or "")},
+            ))
+    return feeds
+
+
 def reported_feed(report: dict) -> scraper.Channel:
     return scraper.Channel(
         name=report["channel"],
@@ -144,13 +165,18 @@ def evaluate(report: dict, feeds: list[scraper.Channel], probe) -> dict:
     """
     reported_url = (report.get("url") or "").strip()
     session_fault = bool(SESSION_FAULT.search(report.get("error") or ""))
+    # An embed page that answers is as good as a stream that answers: the
+    # viewer watched something on screen either way.
+    def is_working(result: dict) -> bool:
+        return str(result.get("status") or "") in ("working", "embed-working")
+
     evidence = []
     same_feed_plays = False
     for feed in feeds:
         result = probe(feed)
         status = str(result.get("status") or "unknown")
         evidence.append({"url": feed.url, "name": feed.name, "status": status, "reason": result.get("reason", "")})
-        if status != "working":
+        if not is_working(result):
             continue
         if session_fault and reported_url and feed.url.strip() == reported_url:
             same_feed_plays = True
@@ -162,7 +188,7 @@ def evaluate(report: dict, feeds: list[scraper.Channel], probe) -> dict:
         evidence.append(
             {"url": reported_url, "name": report["channel"], "status": status, "reason": result.get("reason", "")}
         )
-        if status == "working" and not session_fault:
+        if is_working(result) and not session_fault:
             return {"resolved": True, "evidence": evidence, "reason": "the reported feed plays again"}
     reason = "no published feed plays yet" if feeds else "the channel has no published feed yet"
     if same_feed_plays:
@@ -300,6 +326,13 @@ def main(argv: list[str] | None = None) -> int:
     summary = {"checked": 0, "resolved": 0, "open": 0, "skipped": 0, "issues": []}
 
     def probe(channel: scraper.Channel) -> dict:
+        # An embed page is checked as a page (200 + player + frameable), not
+        # as a stream: there is no m3u8 on it to probe.
+        embed_targets = link_check.load_embed_targets()
+        embed_urls = {str(t.get("url") or "") for t in embed_targets}
+        if (channel.url or "").strip() in embed_urls or channel.source == "embed":
+            return link_check.verify_embed(channel.name, channel.url, channel.group,
+                                           timeout=args.timeout, retries=0)
         return link_check.verify_link(channel, timeout=args.timeout, retries=0, deep=True)
 
     for issue in issues:
@@ -311,6 +344,10 @@ def main(argv: list[str] | None = None) -> int:
             continue
         summary["checked"] += 1
         feeds = published_feeds(playlist_text, report["channel"])
+        # Embed channels are checked exactly like stream channels: their page
+        # joins the feed list after the published streams (or stands alone
+        # when the channel has no direct stream at all).
+        feeds = feeds + embed_feeds(report["channel"], link_check.load_embed_targets())
         outcome = evaluate(report, feeds, probe)
         entry = {
             "issue": number,
@@ -338,8 +375,13 @@ def main(argv: list[str] | None = None) -> int:
                     [
                         "### Fixed in the published playlist",
                         "",
-                        f"**{report['channel']}** now has a feed that played end to end "
-                        "(HLS variant plus a real media segment).",
+                        (
+                            f"**{report['channel']}** now has a feed that played end to end "
+                            "(HLS variant plus a real media segment)."
+                            if any(e.get("status") == "working" for e in outcome["evidence"])
+                            else f"**{report['channel']}** now has an embed page that loads, "
+                                 "carries a player, and accepts being framed."
+                        ),
                         "",
                         *evidence_lines(outcome["evidence"]),
                         "",

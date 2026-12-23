@@ -634,6 +634,48 @@ def read_playlist_entries(path: Path) -> list[dict]:
     return entries
 
 
+def read_embed_channels() -> list[dict]:
+    """Live-TV backup embed channels from ``playlists/embed-channels.json``.
+
+    The scraper never reads that file: these are iframe pages, not streams
+    (see playlists/vod/EMBEDS.md). The site payload carries them so the
+    download page can sit them next to the direct channel they back up.
+    """
+    path = ROOT / "playlists" / "embed-channels.json"
+    if not path.is_file():
+        return []
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return []
+    if not isinstance(data, dict):
+        return []
+    channels = data.get("channels")
+    return [c for c in channels or []
+            if isinstance(c, dict) and c.get("embed")]
+
+
+def build_embed_channels() -> list[dict]:
+    """Embed entries with ``backs_up`` resolved against the published lineup.
+
+    ``backs_up`` repeats the ``backup_for`` name only when that channel is
+    actually in the published playlist, so a dropped direct channel leaves
+    the embed saying so instead of pointing at nothing.
+    """
+    entries = read_embed_channels()
+    if not entries:
+        return []
+    published = {e["name"] for e in
+                 read_playlist_entries(ROOT / "playlists" / "PremiumTV.m3u")}
+    rows = []
+    for entry in entries:
+        row = dict(entry)
+        target = row.get("backup_for")
+        row["backs_up"] = target if target in published else None
+        rows.append(row)
+    return rows
+
+
 def clean_channel_name(name: str) -> str:
     """Display name without quality/status/backup decoration."""
     text = (name or "").strip()
@@ -989,6 +1031,7 @@ def build_payload() -> tuple[dict, list[dict]]:
         "apps": {"channels": channels, "older": older},
         "countries": countries,
         "lineup": build_lineup(),
+        "embed_channels": build_embed_channels(),
         "changelog": changelog,
     }
     return payload, changelog
