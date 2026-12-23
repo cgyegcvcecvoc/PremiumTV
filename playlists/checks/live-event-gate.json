@@ -1,43 +1,74 @@
 {
   "schema": 1,
-  "generated_utc": "2026-12-22T13:53:33Z",
+  "generated_utc": "2026-12-23T13:38:01Z",
   "entries": 5,
   "fixtures": 5,
   "non_fixture_entries": 0,
   "non_fixture_working": 0,
   "non_fixture_dropped": 0,
-  "working_entries": 5,
-  "published_entries": 5,
-  "published_fixtures": 5,
-  "refused_fixtures": 0,
-  "dropped_entries": 0,
+  "working_entries": 0,
+  "published_entries": 0,
+  "published_fixtures": 0,
+  "refused_fixtures": 5,
+  "dropped_entries": 5,
   "dropped_403": 0,
-  "dropped_404": 0,
+  "dropped_404": 5,
   "dropped_other": 0,
   "dropped_retired": 0,
   "status_counts": {
-    "working": 5
+    "offline": 5
   },
-  "refused": [],
+  "refused": [
+    {
+      "key": "nbabasketball|brooklynnets|portlandtrailblazers",
+      "title": "Brooklyn Nets vs. Portland Trail Blazers",
+      "sport": "NBA Basketball",
+      "entries": 1
+    },
+    {
+      "key": "nbabasketball|charlottehornets|philadelphia76ers",
+      "title": "Charlotte Hornets vs. Philadelphia 76ers",
+      "sport": "NBA Basketball",
+      "entries": 1
+    },
+    {
+      "key": "nbabasketball|chicagobulls|miamiheat",
+      "title": "Miami Heat vs. Chicago Bulls",
+      "sport": "NBA Basketball",
+      "entries": 1
+    },
+    {
+      "key": "nbabasketball|memphisgrizzlies|neworleanspelicans",
+      "title": "New Orleans Pelicans vs. Memphis Grizzlies",
+      "sport": "NBA Basketball",
+      "entries": 1
+    },
+    {
+      "key": "nbabasketball|orlandomagic|sacramentokings",
+      "title": "Orlando Magic vs. Sacramento Kings",
+      "sport": "NBA Basketball",
+      "entries": 1
+    }
+  ],
   "fixtures_detail": [
     {
       "key": "nbabasketball|brooklynnets|portlandtrailblazers",
       "title": "Brooklyn Nets vs. Portland Trail Blazers",
       "sport": "NBA Basketball",
       "entries": 1,
-      "working": 1,
-      "refused": false,
+      "working": 0,
+      "refused": true,
       "feeds": [
         {
           "name": "[NBA Basketball] Brooklyn Nets vs Portland Trail Blazers 1 (FAWA)",
           "url": "http://193.47.62.41/hls/LMLMLMAA.m3u8",
           "sha256": "ed2093f17cda1c13cd0356e91eda722b23e836827bc9feab16aa4a72182d70bb",
-          "status": "working",
-          "outcome": "working",
-          "http_status": 200,
-          "reason": "hls, segment ok (65536 bytes)",
-          "segment_ok": true,
-          "kind": "hls-media"
+          "status": "offline",
+          "outcome": "dropped_404",
+          "http_status": 404,
+          "reason": "HTTP 404",
+          "segment_ok": null,
+          "kind": ""
         }
       ]
     },
@@ -46,19 +77,19 @@
       "title": "Charlotte Hornets vs. Philadelphia 76ers",
       "sport": "NBA Basketball",
       "entries": 1,
-      "working": 1,
-      "refused": false,
+      "working": 0,
+      "refused": true,
       "feeds": [
         {
           "name": "[NBA Basketball] Charlotte Hornets vs Philadelphia 76ers 1 (FAWA)",
           "url": "http://193.47.62.41/hls/LMLMLMA.m3u8",
           "sha256": "d75a94e7bed76f59903fdd95b5be1cf6c67a2e3d56727f4489cea86ccf0fe350",
-          "status": "working",
-          "outcome": "working",
-          "http_status": 200,
-          "reason": "hls, segment ok (65536 bytes)",
-          "segment_ok": true,
-          "kind": "hls-media"
+          "status": "offline",
+          "outcome": "dropped_404",
+          "http_status": 404,
+          "reason": "HTTP 404",
+          "segment_ok": null,
+          "kind": ""
         }
       ]
     },
@@ -67,19 +98,19 @@
       "title": "Miami Heat vs. Chicago Bulls",
       "sport": "NBA Basketball",
       "entries": 1,
-      "working": 1,
-      "refused": false,
+      "working": 0,
+      "refused": true,
       "feeds": [
         {
           "name": "[NBA Basketball] Miami Heat vs Chicago Bulls 1 (FAWA)",
           "url": "http://193.47.62.44/hls/J66A6.m3u8",
           "sha256": "a3c6b438f6f1db81e3ecbc12b9b876a51619dee12beb528c7cd1c06e19cafe37",
-          "status": "working",
-          "outcome": "working",
-          "http_status": 200,
-          "reason": "hls, segment ok (65536 bytes)",
-          "segment_ok": true,
-          "kind": "hls-media"
+          "status": "offline",
+          "outcome": "dropped_404",
+          "http_status": 404,
+          "reason": "HTTP 404",
+          "segment_ok": null,
+          "kind": ""
         }
       ]
     },
@@ -88,19 +119,19 @@
       "title": "New Orleans Pelicans vs. Memphis Grizzlies",
       "sport": "NBA Basketball",
       "entries": 1,
-      "working": 1,
-      "refused": false,
+      "working": 0,
+      "refused": true,
       "feeds": [
         {
           "name": "[NBA Basketball] New Orleans Pelicans vs Memphis Grizzlies 1 (FAWA)",
           "url": "http://193.47.62.41/hls/LMLMLMAAA.m3u8",
           "sha256": "15913c9d547a17174d838f07f2f4947aa7a73d13e61522d279d0518e5ee4ae40",
-          "status": "working",
-          "outcome": "working",
-          "http_status": 200,
-          "reason": "hls, segment ok (65536 bytes)",
-          "segment_ok": true,
-          "kind": "hls-media"
+          "status": "offline",
+          "outcome": "dropped_404",
+          "http_status": 404,
+          "reason": "HTTP 404",
+          "segment_ok": null,
+          "kind": ""
         }
       ]
     },
@@ -109,29 +140,47 @@
       "title": "Orlando Magic vs. Sacramento Kings",
       "sport": "NBA Basketball",
       "entries": 1,
-      "working": 1,
-      "refused": false,
+      "working": 0,
+      "refused": true,
       "feeds": [
         {
           "name": "[NBA Basketball] Orlando Magic vs Sacramento Kings 1 (FAWA)",
           "url": "http://193.47.62.59/hls/L333.m3u8",
           "sha256": "7704338e4ebbd9a3e330bf5082f9f611153f6ca3e4d109f29ab4776d20542258",
-          "status": "working",
-          "outcome": "working",
-          "http_status": 200,
-          "reason": "hls, segment ok (65536 bytes)",
-          "segment_ok": true,
-          "kind": "hls-media"
+          "status": "offline",
+          "outcome": "dropped_404",
+          "http_status": 404,
+          "reason": "HTTP 404",
+          "segment_ok": null,
+          "kind": ""
         }
       ]
     }
   ],
   "singleton_feeds": [],
-  "dropped_event_url_sha256": [],
+  "dropped_event_url_sha256": [
+    "15913c9d547a17174d838f07f2f4947aa7a73d13e61522d279d0518e5ee4ae40",
+    "7704338e4ebbd9a3e330bf5082f9f611153f6ca3e4d109f29ab4776d20542258",
+    "a3c6b438f6f1db81e3ecbc12b9b876a51619dee12beb528c7cd1c06e19cafe37",
+    "d75a94e7bed76f59903fdd95b5be1cf6c67a2e3d56727f4489cea86ccf0fe350",
+    "ed2093f17cda1c13cd0356e91eda722b23e836827bc9feab16aa4a72182d70bb"
+  ],
   "retired_event_url_sha256": [],
-  "newly_retired_event_url_sha256": [],
-  "playlist_entries": 20076,
+  "newly_retired_event_url_sha256": [
+    "15913c9d547a17174d838f07f2f4947aa7a73d13e61522d279d0518e5ee4ae40",
+    "7704338e4ebbd9a3e330bf5082f9f611153f6ca3e4d109f29ab4776d20542258",
+    "a3c6b438f6f1db81e3ecbc12b9b876a51619dee12beb528c7cd1c06e19cafe37",
+    "d75a94e7bed76f59903fdd95b5be1cf6c67a2e3d56727f4489cea86ccf0fe350",
+    "ed2093f17cda1c13cd0356e91eda722b23e836827bc9feab16aa4a72182d70bb"
+  ],
+  "playlist_entries": 20071,
   "playlist": "playlists/PremiumTV.m3u",
-  "applied": false,
-  "derived": []
+  "applied": true,
+  "derived": [
+    {
+      "file": "playlists/live/USA.m3u",
+      "removed": 5,
+      "entries": 4373
+    }
+  ]
 }

@@ -1,15 +1,39 @@
 # Live-event pre-publish gate
 
 - **Playlist:** `playlists/PremiumTV.m3u`
-- **Run:** 2026-12-22T13:53:33Z
+- **Run:** 2026-12-23T13:38:01Z
 - **Entries / fixtures:** 5 / 5
-- **Working:** 5
+- **Working:** 0
 - **Non-matchup event feeds:** 0 (0 working)
-- **Dropped:** 0 (403: 0, 404/410: 0, other: 0, retired: 0)
-- **Publishable fixtures:** 5
-- **Refused fixtures (no working feed):** 0
+- **Dropped:** 5 (403: 0, 404/410: 5, other: 0, retired: 0)
+- **Publishable fixtures:** 0
+- **Refused fixtures (no working feed):** 5
 
-No live-event entry was dropped; every entry had a working feed.
+## Refused fixtures
+
+| Fixture | Sport | Entries |
+|---|---|---:|
+| Brooklyn Nets vs. Portland Trail Blazers | NBA Basketball | 1 |
+| Charlotte Hornets vs. Philadelphia 76ers | NBA Basketball | 1 |
+| Miami Heat vs. Chicago Bulls | NBA Basketball | 1 |
+| New Orleans Pelicans vs. Memphis Grizzlies | NBA Basketball | 1 |
+| Orlando Magic vs. Sacramento Kings | NBA Basketball | 1 |
+
+## Dropped fixture entries
+
+| Fixture | Feed | Outcome | HTTP | Reason |
+|---|---|---|---:|---|
+| Brooklyn Nets vs. Portland Trail Blazers | [NBA Basketball] Brooklyn Nets vs Portland Trail Blazers 1 (FAWA) | dropped_404 | 404 | HTTP 404 |
+| Charlotte Hornets vs. Philadelphia 76ers | [NBA Basketball] Charlotte Hornets vs Philadelphia 76ers 1 (FAWA) | dropped_404 | 404 | HTTP 404 |
+| Miami Heat vs. Chicago Bulls | [NBA Basketball] Miami Heat vs Chicago Bulls 1 (FAWA) | dropped_404 | 404 | HTTP 404 |
+| New Orleans Pelicans vs. Memphis Grizzlies | [NBA Basketball] New Orleans Pelicans vs Memphis Grizzlies 1 (FAWA) | dropped_404 | 404 | HTTP 404 |
+| Orlando Magic vs. Sacramento Kings | [NBA Basketball] Orlando Magic vs Sacramento Kings 1 (FAWA) | dropped_404 | 404 | HTTP 404 |
+
+## Derived playlists synchronized
+
+| Playlist | Removed | Entries left |
+|---|---:|---:|
+| playlists/live/USA.m3u | 5 | 4373 |
 
 ## Interpretation
 
