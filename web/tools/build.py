@@ -116,6 +116,10 @@ def build(out: Path, scope: str = "usa") -> dict:
                 group["count"] = int(group.get("count") or 0) + 1
             else:
                 groups.append({"name": row["group"], "count": 1})
+        # Standalone embed rows join the library after build_bundle computed
+        # its counts, so keep the meta totals in step with channels/groups.
+        meta["channel_count"] = len(channels)
+        meta["group_count"] = len(groups)
         extras = {key: meta.pop(key, {}) for key in ("team_logos", "live_schedule", "vod_catalog")}
         if out.exists():
             shutil.rmtree(out)
