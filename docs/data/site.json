@@ -1353,16 +1353,6 @@
    "epg_present": true
   },
   {
-   "slug": "Denmark",
-   "name": "Denmark",
-   "iso2": "DK",
-   "region": false,
-   "count": 11,
-   "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Denmark.m3u",
-   "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Denmark.xml",
-   "epg_present": true
-  },
-  {
    "slug": "Philippines",
    "name": "Philippines",
    "iso2": "PH",
@@ -1540,6 +1530,16 @@
    "count": 7,
    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Aruba.m3u",
    "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Aruba.xml",
+   "epg_present": true
+  },
+  {
+   "slug": "Denmark",
+   "name": "Denmark",
+   "iso2": "DK",
+   "region": false,
+   "count": 7,
+   "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Denmark.m3u",
+   "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Denmark.xml",
    "epg_present": true
   },
   {
@@ -3735,6 +3735,41 @@
    }
   ]
  },
+ "embed_channels": [
+  {
+   "id": "NFLREDZONE",
+   "name": "NFL RedZone USA",
+   "group": "Sports",
+   "logo": "",
+   "embed": "https://livelive24.com/live24tv.html?id=NFLREDZONE",
+   "embed_kind": "iframe",
+   "provider": "livelive24",
+   "backup_for": null,
+   "backs_up": null
+  },
+  {
+   "id": "NFLNETWORK",
+   "name": "NHL Network USA",
+   "group": "Sports",
+   "logo": "https://logos.json.schedulesdirect.org/stationLogos/s34710_dark_360w_270h.png",
+   "embed": "https://livelive24.com/live24tv.html?id=NFLNETWORK",
+   "embed_kind": "iframe",
+   "provider": "livelive24",
+   "backup_for": "NFL Network",
+   "backs_up": "NFL Network"
+  },
+  {
+   "id": "CBSSPORTSNETWORK",
+   "name": "CBS SPORTS NETWORK",
+   "group": "Sports",
+   "logo": "https://logos.json.schedulesdirect.org/stationLogos/s59250_dark_360w_270h.png",
+   "embed": "https://livelive24.com/live24tv.html?id=CBSSPORTSNETWORK",
+   "embed_kind": "iframe",
+   "provider": "livelive24",
+   "backup_for": "CBS Sports Network",
+   "backs_up": "CBS Sports Network"
+  }
+ ],
  "changelog": [
   {
    "id": "2026-12-20",
