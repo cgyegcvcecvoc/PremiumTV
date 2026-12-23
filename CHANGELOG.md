@@ -10,6 +10,11 @@ This GitHub file is the short index. The detailed Doc and the append-only [`play
 > [Atom feed](https://cgyegcvcecvoc.github.io/PremiumTV/data/feed.xml) show it.
 > If the site does not show a change, the generator was not re-run.
 
+## 2026-12-23 — Version 1.1.42: Live events restored
+
+- **Follow-up release on the 1.1.41 theme.** The 2026-12-22 scrape brought a fresh EPG and the deep check patched dead links; the live-event gate kept refusing 6 fixtures with no working feed (5 of 11 entries published). Short release notes and the app build targets now name 1.1.42. The lone USA spare feed is filed under United States Backups so no published playlist has a one-channel category, and the frozen legacy USA banner names the updated notice window.
+- **Release plumbing.** VERSION 1.1.41 → 1.1.42 (`versionCode 101420000`); short release notes under the short-notes rule, and `PUBLISHED_VERSION`, `SITE_VERSION`, the README, both app READMEs, download site, blocked-build page, Hub and update notice (`update-below-newest` now covers through 1.1.41) moved together; `docs/data/site.*` regenerated.
+
 ## 2026-12-20 — Version 1.1.41: Live events restored
 
 - **The Live Events tab was empty in the 1.1.40 installers.** The 1.1.40 release was built from merge commit `574178577`, whose `playlists/live/USA.m3u` had no game feeds and whose `playlists/live-schedule.json` had zero fixtures (`live/USA.m3u` held one `Chef vs Chef` channel only). The deep checks on 19–20 Dec had pruned expiry-dead live-event feeds, and the scheduled scrapes that would have added fresh games were blocked by the failing offline test. A fresh scrape on 20 Dec (run `50658815855`, publish `b13264066`) restored 21 event entries/17 fixtures, and the 13:40 catch-up (`51551ec00`, run `20261220T182852Z-3059`) restored 32 entries/27 fixtures; the rebuilt web bundle from that tree carries all 32 event channels and 27 schedule games.
