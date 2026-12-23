@@ -1,6 +1,6 @@
 # Category shelf
 
-- **Shelf rebuilt:** 2026-12-23 13:28 UTC (2026-12-23 08:28 AM EST) — _category shelf_
+- **Shelf rebuilt:** 2026-12-23 13:43 UTC (2026-12-23 08:43 AM EST) — _category shelf_
 - **Sources:** [`playlists/PremiumTV.m3u`](../playlists/PremiumTV.m3u) for `All/`, [`playlists/live/USA.m3u`](../playlists/live/USA.m3u) for `USA.m3u` and `USA/`
 - **Order:** Sports -> Lifestyle -> Fox Channels -> CBS -> NBC -> NBC Sports Channels -> Cartoons -> PBS -> Game Shows (each followed by its own Backups group), then the long tail by size, `Other` last — the published order from `scripts/categorize.py`.
 - **One entry per channel:** a channel's spare feeds sit right after it in its `<category> Backups` group, best quality first.
@@ -32,7 +32,7 @@ Every file here is a slice of an already published playlist: same channels, same
 | 17 | Game Shows | 15 | [`Game_Shows.m3u`](USA/Game_Shows.m3u) |
 | 18 | Game Shows Backups | 35 | [`Game_Shows_Backups.m3u`](USA/Game_Shows_Backups.m3u) |
 | 19 | United States | 647 | [`United_States.m3u`](USA/United_States.m3u) |
-| 20 | United States Backups | 152 | [`United_States_Backups.m3u`](USA/United_States_Backups.m3u) |
+| 20 | United States Backups | 153 | [`United_States_Backups.m3u`](USA/United_States_Backups.m3u) |
 | 21 | Movies | 221 | [`Movies.m3u`](USA/Movies.m3u) |
 | 22 | Movies Backups | 193 | [`Movies_Backups.m3u`](USA/Movies_Backups.m3u) |
 | 23 | Entertainment | 143 | [`Entertainment.m3u`](USA/Entertainment.m3u) |
@@ -54,7 +54,7 @@ Every file here is a slice of an already published playlist: same channels, same
 | 39 | A&E Networks Backups | 86 | [`A_E_Networks_Backups.m3u`](USA/A_E_Networks_Backups.m3u) |
 | 40 | Education | 36 | [`Education.m3u`](USA/Education.m3u) |
 | 41 | Education Backups | 3 | [`Education_Backups.m3u`](USA/Education_Backups.m3u) |
-| 42 | International | 29 | [`International.m3u`](USA/International.m3u) |
+| 42 | International | 30 | [`International.m3u`](USA/International.m3u) |
 | 43 | International Backups | 39 | [`International_Backups.m3u`](USA/International_Backups.m3u) |
 | 44 | Comedy | 27 | [`Comedy.m3u`](USA/Comedy.m3u) |
 | 45 | Comedy Backups | 48 | [`Comedy_Backups.m3u`](USA/Comedy_Backups.m3u) |
@@ -221,7 +221,7 @@ One file per category for the whole library (US channels first inside a category
 | 135 | HISTORY + DOCS Backups | 6 | [`HISTORY_DOCS_Backups.m3u`](All/HISTORY_DOCS_Backups.m3u) |
 | 136 | Int. África Backups | 3 | [`Int_frica_Backups.m3u`](All/Int_frica_Backups.m3u) |
 | 137 | Other | 424 | [`Other.m3u`](All/Other.m3u) |
-| 138 | Other Backups | 66 | [`Other_Backups.m3u`](All/Other_Backups.m3u) |
+| 138 | Other Backups | 68 | [`Other_Backups.m3u`](All/Other_Backups.m3u) |
 
 Groups smaller than 3 channels keep no file of their own; they stay in `playlists/PremiumTV.m3u`.
 

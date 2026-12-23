@@ -75,6 +75,15 @@ Then ran `rebuild_playlists.py`, `build_categories.py`,
 `STATUS.md` counts (3,253 dead / 6,165 unverified) still match
 `logs/errors.txt`.
 
+## One-channel category folds
+
+Pruning dead links left a few one-channel groups. To keep the published
+playlists free of them (the `test_release_1137` rule), the lone backups
+`WRUA-DT1 (Tiva TV) (Backup 1)` and `Horse and Country (Backup 1)` in
+`PremiumTV.m3u` were filed under `Other Backups`; in `playlists/live/USA.m3u`
+the lone `Review` channel folded to `International` and the orphan USA spare
+`Jade Fever (Backup 1)` was filed under `United States Backups`.
+
 ## Live-event gate
 
 The 2026-12-22 scrape gate processed 11 entries / 11 fixtures: 5 working and 6

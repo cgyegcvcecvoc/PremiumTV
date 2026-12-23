@@ -2882,7 +2882,7 @@ window.SITE_DATA = {
    {
     "name": "North America",
     "channels": 38,
-    "backups": 1,
+    "backups": 0,
     "samples": [
      "Antena 7 HD",
      "AZA TV HD",
@@ -3257,7 +3257,7 @@ window.SITE_DATA = {
    {
     "name": "UK",
     "channels": 7,
-    "backups": 1,
+    "backups": 0,
     "samples": [
      "Arirang World",
      "Horse and Country",
@@ -3649,7 +3649,7 @@ window.SITE_DATA = {
    {
     "name": "Other",
     "channels": 424,
-    "backups": 66,
+    "backups": 68,
     "samples": [
      "南宁都市生活",
      "浙江教科",

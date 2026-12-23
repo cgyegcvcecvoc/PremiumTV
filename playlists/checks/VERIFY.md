@@ -1,6 +1,6 @@
 # Playlist and guide verification
 
-- **Generated:** 2026-12-23T13:28:51+00:00 UTC
+- **Generated:** 2026-12-23T13:44:02+00:00 UTC
 - **Playlists checked:** 179 (37040 entries)
 - **Playlists with problems:** 0
 - **Playlists with guide-coverage notes:** 76
@@ -191,7 +191,7 @@
 | `playlists/countries/Western_Sahara.m3u` | 3 | Other, Int. África | 0 | 0 | 1 | 0 | 1/1 (100.0%) | 0 (0.0%) |
 | `playlists/countries/Yemen.m3u` | 7 | International, Culture, News, Religious | 0 | 0 | 1 | 0 | 7/7 (100.0%) | 0 (0.0%) |
 | `playlists/countries/Zimbabwe.m3u` | 1 | Religious | 0 | 0 | 1 | 0 | 1/1 (100.0%) | 0 (0.0%) |
-| `playlists/live/USA.m3u` | 4220 | Sports, Lifestyle, Fox Channels, CBS, NBC, NBC Sports Channels, Cartoons, PBS, Game Shows, United States, Movies, Entertainment, Series, Music, Religious, Documentary, News, Legislative, Kids, A&E Networks, Education, International, Comedy, Classic TV, Business, Culture, Family, En Español, Aria Web Channels, Weather, Backup, Canada, United Kingdom, Review, Other, Reality, Sci-Fi, Westerns, Crime, Au, Drama | 0 | 0 | 1 | 0 | 2622/2622 (100.0%) | 1175 (44.8%) |
+| `playlists/live/USA.m3u` | 4220 | Sports, Lifestyle, Fox Channels, CBS, NBC, NBC Sports Channels, Cartoons, PBS, Game Shows, United States, Movies, Entertainment, Series, Music, Religious, Documentary, News, Legislative, Kids, A&E Networks, Education, International, Comedy, Classic TV, Business, Culture, Family, En Español, Aria Web Channels, Weather, Backup, Canada, United Kingdom, Other, Reality, Sci-Fi, Westerns, Crime, Au, Drama | 0 | 0 | 1 | 0 | 2622/2622 (100.0%) | 1175 (44.8%) |
 
 ## Problems
 
@@ -223,7 +223,7 @@ The `categories/` shelf is re-planned from the published playlists on every run:
 | 18 | `categories/USA/Game_Shows.m3u` | USA | Game Shows | 15 | ok |
 | 19 | `categories/USA/Game_Shows_Backups.m3u` | USA | Game Shows Backups | 35 | ok |
 | 20 | `categories/USA/United_States.m3u` | USA | United States | 647 | ok |
-| 21 | `categories/USA/United_States_Backups.m3u` | USA | United States Backups | 152 | ok |
+| 21 | `categories/USA/United_States_Backups.m3u` | USA | United States Backups | 153 | ok |
 | 22 | `categories/USA/Movies.m3u` | USA | Movies | 221 | ok |
 | 23 | `categories/USA/Movies_Backups.m3u` | USA | Movies Backups | 193 | ok |
 | 24 | `categories/USA/Entertainment.m3u` | USA | Entertainment | 143 | ok |
@@ -245,7 +245,7 @@ The `categories/` shelf is re-planned from the published playlists on every run:
 | 40 | `categories/USA/A_E_Networks_Backups.m3u` | USA | A&E Networks Backups | 86 | ok |
 | 41 | `categories/USA/Education.m3u` | USA | Education | 36 | ok |
 | 42 | `categories/USA/Education_Backups.m3u` | USA | Education Backups | 3 | ok |
-| 43 | `categories/USA/International.m3u` | USA | International | 29 | ok |
+| 43 | `categories/USA/International.m3u` | USA | International | 30 | ok |
 | 44 | `categories/USA/International_Backups.m3u` | USA | International Backups | 39 | ok |
 | 45 | `categories/USA/Comedy.m3u` | USA | Comedy | 27 | ok |
 | 46 | `categories/USA/Comedy_Backups.m3u` | USA | Comedy Backups | 48 | ok |
@@ -403,7 +403,7 @@ The `categories/` shelf is re-planned from the published playlists on every run:
 | 198 | `categories/All/HISTORY_DOCS_Backups.m3u` | World | HISTORY + DOCS Backups | 6 | ok |
 | 199 | `categories/All/Int_frica_Backups.m3u` | World | Int. África Backups | 3 | ok |
 | 200 | `categories/All/Other.m3u` | World | Other | 424 | ok |
-| 201 | `categories/All/Other_Backups.m3u` | World | Other Backups | 66 | ok |
+| 201 | `categories/All/Other_Backups.m3u` | World | Other Backups | 68 | ok |
 
 Each file is a slice of an already published playlist, so its sorting is the published sorting: curated categories in order, each followed by its own Backups group, the long tail by size, `Other` last, and a channel's feeds side by side with the best quality first. `scripts/build_categories.py` writes the shelf and `scripts/verify_playlists.py --require-shelf` fails a run that leaves it stale.
 
