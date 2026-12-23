@@ -1,165 +1,748 @@
 ===== Denmark: remove the four confirmed-dead links =====
-usage: link_check.py [-h] [--out OUT] [--playlist PLAYLIST] [--all]
-                     [--countries] [--archives] [--workers WORKERS]
-                     [--per-host-workers PER_HOST_WORKERS] [--timeout TIMEOUT]
-                     [--retries RETRIES] [--deep] [--no-deep] [--patch]
-                     [--dry-run] [--min-working-ratio MIN_WORKING_RATIO]
-                     [--max-remove-ratio MAX_REMOVE_RATIO]
-                     [--quarantine-days QUARANTINE_DAYS] [--label LABEL]
-                     [--report-suffix REPORT_SUFFIX]
-                     [--categories-dir CATEGORIES_DIR]
-link_check.py: error: argument --report-suffix: expected one argument
-denmark exit=2
+[check] 1 playlists | 11 entries | 11 unique links | deep=True
+[check] 11/11 links (3s, 3.2 links/s)
+[patch] Denmark.m3u: removed 4 dead of 11 (7 remain)
+[check] done in 3.4s: working=6 offline=4 unreachable=0 blocked=1
+[check] wrote /home/runner/work/PremiumTV/PremiumTV/playlists/checks/link-check-denmark.json
+[check] wrote /home/runner/work/PremiumTV/PremiumTV/playlists/checks/LINK-CHECK-DENMARK.md
+denmark exit=0
 
-===== playlists/live/USA.m3u: repair the eleven dead links =====
-[update] pool: 28345 candidates from playlists/PremiumTV_all.m3u
-[update] pool: 1536 candidates from playlists/sources/BDIX-IPTV.m3u
-[update] pool: 217 candidates from playlists/sources/VIP-m3u-playlist.m3u
-[update] pool: 51 candidates from playlists/sources/ae-networks.m3u
-[update] pool: 41 candidates from playlists/sources/aria-overseas.m3u
-[update] pool: 2048 candidates from playlists/sources/aria-plus.m3u
-[update] pool: 216 candidates from playlists/sources/aria.m3u
-[update] pool: 5 candidates from playlists/sources/curated-channels.m3u
-[update] pool: 238 candidates from playlists/sources/doms9-events.m3u
-[update] pool: 395 candidates from playlists/sources/doms9.m3u
-[update] pool: 2202 candidates from playlists/sources/free-tv.m3u
-[update] pool: 11597 candidates from playlists/sources/iptv-org.m3u
-[update] pool: 477 candidates from playlists/sources/israel-tv-plus.m3u
-[update] pool: 201 candidates from playlists/sources/lg-channels.m3u
-[update] pool: 5 candidates from playlists/sources/local-channels.m3u
-[update] pool: 542 candidates from playlists/sources/localnow.m3u
-[update] pool: 852 candidates from playlists/sources/m3u.m3u
-[update] pool: 457 candidates from playlists/sources/m3upt.m3u
-[update] pool: 278 candidates from playlists/sources/matthuisman-mjh.m3u
-[update] pool: 4723 candidates from playlists/sources/nexonic-iptv.m3u
-[update] pool: 5428 candidates from playlists/sources/openstream.m3u
-[update] pool: 2888 candidates from playlists/sources/plex-live.m3u
-[update] pool: 473 candidates from playlists/sources/pluto-us.m3u
-[update] pool: 15 candidates from playlists/sources/priority-channels.m3u
-[update] pool: 258 candidates from playlists/sources/roku-channel.m3u
-[update] pool: 2708 candidates from playlists/sources/samsung-tv-plus.m3u
-[update] pool: 575 candidates from playlists/sources/tdtchannels.m3u
-[update] pool: 276 candidates from playlists/sources/tubi-live.m3u
-[update] pool: 317 candidates from playlists/sources/vbskycn-iptv.m3u
-[update] pool: 482 candidates from playlists/sources/vizio-watchfree.m3u
-[update] pool: 236 candidates from playlists/sources/xtemus.m3u
-  ...checked 250/4373
-  ...checked 500/4373
-  ...checked 750/4373
-  ...checked 1000/4373
-  ...checked 1250/4373
-  ...checked 1500/4373
-  ...checked 1750/4373
-  ...checked 2000/4373
-  ...checked 2250/4373
-  ...checked 2500/4373
-  ...checked 2750/4373
-  ...checked 3000/4373
-  ...checked 3250/4373
-  ...checked 3500/4373
-  ...checked 3750/4373
-  ...checked 4000/4373
-  ...checked 4250/4373
-[update] checked 4373 links in 68.6s
-[update] playlists/live/USA.m3u: 4359 channels, 70 groups, 4359 answered, 14 confirmed dead, 345 unreachable (kept), 4 backup(s) promoted, 0 replaced from pool, 10 removed
-[update] report: /home/runner/work/PremiumTV/PremiumTV/playlists/checks/live-usa-repair.json
-update_m3u exit=0
---- repair report (head) ---
-{
-  "updated_utc": "2026-12-23T16:56:56+00:00",
-  "options": {
-    "pool": [
-      "playlists/PremiumTV_all.m3u",
-      "playlists/sources/*.m3u"
-    ],
-    "no_pool": false,
-    "pool_candidates": 4,
-    "workers": 48,
-    "per_host_workers": 6,
-    "timeout": 10.0,
-    "retries": 1,
-    "deep": true,
-    "offline": false,
-    "no_recategorize": false,
-    "no_corpus": false,
-    "max_backups": 0,
-    "min_working_ratio": 0.5,
-    "max_remove_ratio": 0.1,
-    "output_dir": "",
-    "report": "playlists/checks/live-usa-repair.json",
-    "quarantine": "playlists/checks/quarantine.json",
-    "quarantine_days": 7.0,
-    "dry_run": false
-  },
-  "files": [
-    {
-      "file": "playlists/live/USA.m3u",
-      "output": "playlists/live/USA.m3u",
-      "channels": 4359,
-      "groups": 70,
-      "status": "updated",
-      "written": true,
-      "stats": {
-        "status_working": 3959,
-        "status_unreachable": 345,
-        "status_offline": 14,
-        "status_blocked": 55,
-        "playable": 4359,
-        "dead": 14,
-        "promoted": 4,
-        "replaced": 0,
-        "removed": 10,
-        "promoted_done": 4
-      },
-      "removed": [
-        "http://23.237.104.106:8080/USA_NESN/index.m3u8",
-        "http://27.124.71.27/Willow_Extra/index.m3u8",
-        "http://45.70.201.81:8000/play/a010/index.m3u8",
-        "https://31u.duckdns.org/hls/stream.m3u8",
-        "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https|user-agent=Mozilla",
-        "https://cdn3.wowza.com/5/M0lyamVmM2JWcjhQ/lfucg/G0264_005/playlist.m3u8",
-        "https://livefta.malimarcdn.com/ftaedge00/hmongstartv.sdp/playlist.m3u8",
-        "https://playout.vidiyo.com/api/v1/streams/m9a4ueygv2dtetpxmjicauwey8mn3e0c/playlist/1080p.m3u8",
-        "https://vs20.live.opencaster.com/remanente_5925b089/index.m3u8",
-        "https://www.woxtv.net/senal/woxtv.m3u8"
-      ],
-      "counts": {
-        "Sports": 139,
-        "Sports Backups": 124,
-        "Lifestyle": 173,
-        "Lifestyle Backups": 120,
-        "Fox Channels": 41,
-        "Fox Channels Backups": 18,
-        "CBS": 42,
-        "CBS Backups": 47,
-        "NBC": 51,
-        "NBC Backups": 16,
-        "NBC Sports Channels": 5,
-        "NBC Sports Channels Backups": 4,
-        "Cartoons": 98,
-        "Cartoons Backups": 48,
-        "PBS": 24,
-        "PBS Backups": 13,
-        "Game Shows": 18,
-        "Game Shows Backups": 32,
-        "United States": 663,
-        "United States Backups": 151,
-        "Movies": 273,
-        "Movies Backups": 163,
-        "Entertainment": 170,
-        "Entertainment Backups": 108,
-        "Series": 138,
-        "Series Backups": 166,
-        "Documentary": 133,
-        "Documentary Backups": 90,
-        "Music": 130,
-        "Music Backups": 66,
-        "Religious": 123,
-        "Religious Backups": 20,
-        "Kids": 94,
-        "Kids Backups": 67,
-        "News": 86,
-        "News Backups": 84,
-        "Legislative": 78
+===== Rebuild the merged and country TV guides =====
+[epg-build] playlists/PremiumTV.m3u: 19886 entries
+[epg-build] playlists/AE_Channels.m3u: 246 entries
+[epg-build] playlists/Priority_Channels.m3u: 15 entries
+[epg-build] playlists/countries/Afghanistan.m3u: 8 entries
+[epg-build] playlists/countries/Albania.m3u: 29 entries
+[epg-build] playlists/countries/Algeria.m3u: 22 entries
+[epg-build] playlists/countries/Andorra.m3u: 1 entries
+[epg-build] playlists/countries/Angola.m3u: 3 entries
+[epg-build] playlists/countries/Antigua_and_Barbuda.m3u: 1 entries
+[epg-build] playlists/countries/Arab_World.m3u: 14 entries
+[epg-build] playlists/countries/Argentina.m3u: 158 entries
+[epg-build] playlists/countries/Armenia.m3u: 6 entries
+[epg-build] playlists/countries/Aruba.m3u: 7 entries
+[epg-build] playlists/countries/Australia.m3u: 200 entries
+[epg-build] playlists/countries/Austria.m3u: 199 entries
+[epg-build] playlists/countries/Azerbaijan.m3u: 13 entries
+[epg-build] playlists/countries/Bahamas.m3u: 3 entries
+[epg-build] playlists/countries/Bahrain.m3u: 9 entries
+[epg-build] playlists/countries/Bangladesh.m3u: 107 entries
+[epg-build] playlists/countries/Belarus.m3u: 27 entries
+[epg-build] playlists/countries/Belgium.m3u: 19 entries
+[epg-build] playlists/countries/Belize.m3u: 1 entries
+[epg-build] playlists/countries/Benin.m3u: 8 entries
+[epg-build] playlists/countries/Bolivia.m3u: 82 entries
+[epg-build] playlists/countries/Bosnia_and_Herzegovina.m3u: 8 entries
+[epg-build] playlists/countries/Brazil.m3u: 193 entries
+[epg-build] playlists/countries/British_Virgin_Islands.m3u: 2 entries
+[epg-build] playlists/countries/Bulgaria.m3u: 69 entries
+[epg-build] playlists/countries/Burkina_Faso.m3u: 1 entries
+[epg-build] playlists/countries/Burundi.m3u: 2 entries
+[epg-build] playlists/countries/Cambodia.m3u: 18 entries
+[epg-build] playlists/countries/Cameroon.m3u: 10 entries
+[epg-build] playlists/countries/Canada.m3u: 703 entries
+[epg-build] playlists/countries/Cape_Verde.m3u: 1 entries
+[epg-build] playlists/countries/Caribbean_Netherlands.m3u: 4 entries
+[epg-build] playlists/countries/Chad.m3u: 1 entries
+[epg-build] playlists/countries/Chile.m3u: 194 entries
+[epg-build] playlists/countries/China.m3u: 115 entries
+[epg-build] playlists/countries/Colombia.m3u: 137 entries
+[epg-build] playlists/countries/Costa_Rica.m3u: 60 entries
+[epg-build] playlists/countries/Croatia.m3u: 14 entries
+[epg-build] playlists/countries/Cuba.m3u: 1 entries
+[epg-build] playlists/countries/Curacao.m3u: 3 entries
+[epg-build] playlists/countries/Cyprus.m3u: 14 entries
+[epg-build] playlists/countries/Czechia.m3u: 117 entries
+[epg-build] playlists/countries/DR_Congo.m3u: 4 entries
+[epg-build] playlists/countries/Denmark.m3u: 7 entries
+[epg-build] playlists/countries/Dominican_Republic.m3u: 223 entries
+[epg-build] playlists/countries/Ecuador.m3u: 69 entries
+[epg-build] playlists/countries/Egypt.m3u: 37 entries
+[epg-build] playlists/countries/El_Salvador.m3u: 23 entries
+[epg-build] playlists/countries/Equatorial_Guinea.m3u: 2 entries
+[epg-build] playlists/countries/Eritrea.m3u: 1 entries
+[epg-build] playlists/countries/Estonia.m3u: 29 entries
+[epg-build] playlists/countries/Ethiopia.m3u: 1 entries
+[epg-build] playlists/countries/Faroe_Islands.m3u: 2 entries
+[epg-build] playlists/countries/Finland.m3u: 43 entries
+[epg-build] playlists/countries/France.m3u: 649 entries
+[epg-build] playlists/countries/French_Guiana.m3u: 1 entries
+[epg-build] playlists/countries/Gambia.m3u: 1 entries
+[epg-build] playlists/countries/Georgia.m3u: 14 entries
+[epg-build] playlists/countries/Germany.m3u: 535 entries
+[epg-build] playlists/countries/Ghana.m3u: 8 entries
+[epg-build] playlists/countries/Greece.m3u: 93 entries
+[epg-build] playlists/countries/Guadeloupe.m3u: 5 entries
+[epg-build] playlists/countries/Guam.m3u: 2 entries
+[epg-build] playlists/countries/Guatemala.m3u: 35 entries
+[epg-build] playlists/countries/Guinea.m3u: 5 entries
+[epg-build] playlists/countries/Guyana.m3u: 9 entries
+[epg-build] playlists/countries/Haiti.m3u: 7 entries
+[epg-build] playlists/countries/Honduras.m3u: 56 entries
+[epg-build] playlists/countries/Hong_Kong.m3u: 7 entries
+[epg-build] playlists/countries/Hungary.m3u: 124 entries
+[epg-build] playlists/countries/Iceland.m3u: 3 entries
+[epg-build] playlists/countries/India.m3u: 1574 entries
+[epg-build] playlists/countries/Indonesia.m3u: 106 entries
+[epg-build] playlists/countries/International.m3u: 3180 entries
+[epg-build] playlists/countries/Iran.m3u: 85 entries
+[epg-build] playlists/countries/Iraq.m3u: 61 entries
+[epg-build] playlists/countries/Ireland.m3u: 27 entries
+[epg-build] playlists/countries/Israel.m3u: 90 entries
+[epg-build] playlists/countries/Italy.m3u: 748 entries
+[epg-build] playlists/countries/Ivory_Coast.m3u: 7 entries
+[epg-build] playlists/countries/Jamaica.m3u: 6 entries
+[epg-build] playlists/countries/Japan.m3u: 19 entries
+[epg-build] playlists/countries/Jordan.m3u: 19 entries
+[epg-build] playlists/countries/Kazakhstan.m3u: 13 entries
+[epg-build] playlists/countries/Kenya.m3u: 10 entries
+[epg-build] playlists/countries/Kosovo.m3u: 10 entries
+[epg-build] playlists/countries/Kuwait.m3u: 14 entries
+[epg-build] playlists/countries/Kyrgyzstan.m3u: 1 entries
+[epg-build] playlists/countries/Laos.m3u: 8 entries
+[epg-build] playlists/countries/Latin_America.m3u: 1 entries
+[epg-build] playlists/countries/Latvia.m3u: 6 entries
+[epg-build] playlists/countries/Lebanon.m3u: 28 entries
+[epg-build] playlists/countries/Libya.m3u: 5 entries
+[epg-build] playlists/countries/Lithuania.m3u: 12 entries
+[epg-build] playlists/countries/Luxembourg.m3u: 13 entries
+[epg-build] playlists/countries/Macau.m3u: 2 entries
+[epg-build] playlists/countries/Malawi.m3u: 1 entries
+[epg-build] playlists/countries/Malaysia.m3u: 7 entries
+[epg-build] playlists/countries/Maldives.m3u: 5 entries
+[epg-build] playlists/countries/Mali.m3u: 1 entries
+[epg-build] playlists/countries/Malta.m3u: 9 entries
+[epg-build] playlists/countries/Martinique.m3u: 4 entries
+[epg-build] playlists/countries/Mauritania.m3u: 1 entries
+[epg-build] playlists/countries/Mexico.m3u: 314 entries
+[epg-build] playlists/countries/Moldova.m3u: 22 entries
+[epg-build] playlists/countries/Monaco.m3u: 3 entries
+[epg-build] playlists/countries/Mongolia.m3u: 79 entries
+[epg-build] playlists/countries/Montenegro.m3u: 9 entries
+[epg-build] playlists/countries/Morocco.m3u: 19 entries
+[epg-build] playlists/countries/Mozambique.m3u: 6 entries
+[epg-build] playlists/countries/Myanmar.m3u: 12 entries
+[epg-build] playlists/countries/Namibia.m3u: 1 entries
+[epg-build] playlists/countries/Nepal.m3u: 4 entries
+[epg-build] playlists/countries/Netherlands.m3u: 150 entries
+[epg-build] playlists/countries/New_Zealand.m3u: 10 entries
+[epg-build] playlists/countries/Nicaragua.m3u: 5 entries
+[epg-build] playlists/countries/Niger.m3u: 1 entries
+[epg-build] playlists/countries/Nigeria.m3u: 35 entries
+[epg-build] playlists/countries/North_Korea.m3u: 4 entries
+[epg-build] playlists/countries/North_Macedonia.m3u: 12 entries
+[epg-build] playlists/countries/Norway.m3u: 21 entries
+[epg-build] playlists/countries/Oman.m3u: 7 entries
+[epg-build] playlists/countries/Pakistan.m3u: 75 entries
+[epg-build] playlists/countries/Palestine.m3u: 21 entries
+[epg-build] playlists/countries/Panama.m3u: 17 entries
+[epg-build] playlists/countries/Papua_New_Guinea.m3u: 1 entries
+[epg-build] playlists/countries/Paraguay.m3u: 34 entries
+[epg-build] playlists/countries/Peru.m3u: 163 entries
+[epg-build] playlists/countries/Philippines.m3u: 11 entries
+[epg-build] playlists/countries/Poland.m3u: 148 entries
+[epg-build] playlists/countries/Portugal.m3u: 66 entries
+[epg-build] playlists/countries/Puerto_Rico.m3u: 29 entries
+[epg-build] playlists/countries/Qatar.m3u: 92 entries
+[epg-build] playlists/countries/Republic_of_the_Congo.m3u: 2 entries
+[epg-build] playlists/countries/Romania.m3u: 206 entries
+[epg-build] playlists/countries/Russia.m3u: 350 entries
+[epg-build] playlists/countries/Rwanda.m3u: 11 entries
+[epg-build] playlists/countries/Saint_Kitts_and_Nevis.m3u: 1 entries
+[epg-build] playlists/countries/Saint_Lucia.m3u: 2 entries
+[epg-build] playlists/countries/Saudi_Arabia.m3u: 74 entries
+[epg-build] playlists/countries/Senegal.m3u: 7 entries
+[epg-build] playlists/countries/Serbia.m3u: 29 entries
+[epg-build] playlists/countries/Sierra_Leone.m3u: 1 entries
+[epg-build] playlists/countries/Singapore.m3u: 31 entries
+[epg-build] playlists/countries/Sint_Maarten.m3u: 5 entries
+[epg-build] playlists/countries/Slovakia.m3u: 55 entries
+[epg-build] playlists/countries/Slovenia.m3u: 4 entries
+[epg-build] playlists/countries/Somalia.m3u: 5 entries
+[epg-build] playlists/countries/South_Africa.m3u: 19 entries
+[epg-build] playlists/countries/South_Korea.m3u: 227 entries
+[epg-build] playlists/countries/South_Sudan.m3u: 1 entries
+[epg-build] playlists/countries/Spain.m3u: 580 entries
+[epg-build] playlists/countries/Sri_Lanka.m3u: 7 entries
+[epg-build] playlists/countries/Sudan.m3u: 4 entries
+[epg-build] playlists/countries/Suriname.m3u: 2 entries
+[epg-build] playlists/countries/Sweden.m3u: 287 entries
+[epg-build] playlists/countries/Switzerland.m3u: 224 entries
+[epg-build] playlists/countries/Syria.m3u: 12 entries
+[epg-build] playlists/countries/Taiwan.m3u: 14 entries
+[epg-build] playlists/countries/Tajikistan.m3u: 3 entries
+[epg-build] playlists/countries/Tanzania.m3u: 3 entries
+[epg-build] playlists/countries/Thailand.m3u: 81 entries
+[epg-build] playlists/countries/Togo.m3u: 7 entries
+[epg-build] playlists/countries/Trinidad_and_Tobago.m3u: 7 entries
+[epg-build] playlists/countries/Tunisia.m3u: 10 entries
+[epg-build] playlists/countries/Turkey.m3u: 172 entries
+[epg-build] playlists/countries/Turkmenistan.m3u: 16 entries
+[epg-build] playlists/countries/UK.m3u: 647 entries
+[epg-build] playlists/countries/USA.m3u: 2878 entries
+[epg-build] playlists/countries/Uganda.m3u: 17 entries
+[epg-build] playlists/countries/Ukraine.m3u: 102 entries
+[epg-build] playlists/countries/United_Arab_Emirates.m3u: 77 entries
+[epg-build] playlists/countries/Uruguay.m3u: 11 entries
+[epg-build] playlists/countries/Uzbekistan.m3u: 24 entries
+[epg-build] playlists/countries/Vatican_City.m3u: 1 entries
+[epg-build] playlists/countries/Venezuela.m3u: 62 entries
+[epg-build] playlists/countries/Vietnam.m3u: 90 entries
+[epg-build] playlists/countries/Western_Sahara.m3u: 3 entries
+[epg-build] playlists/countries/Yemen.m3u: 7 entries
+[epg-build] playlists/countries/Zimbabwe.m3u: 1 entries
+[epg-build] 38549 playlist entries, 15690 unique tvg-ids, 14467 id keys, 0 entries without tvg-id
+[epg-build] 359 curated per-country guides from sources.json
+[epg-build] playlists/checks/epg-check.json: 542 guides from the last guide check
+[epg-build] merging 361 upstream guides
+[epg-build] 1/361 tubi_epg.xml: ok - 111 of 276 channels matched, 4501 programmes kept
+[epg-build] 2/361 epg_CA.xml.gz: ok - 88 of 696 channels matched, 4963 programmes kept
+[epg-build] 3/361 epg_GB.xml.gz: ok - 185 of 744 channels matched, 12494 programmes kept
+[epg-build] 4/361 epg_AU.xml.gz: ok - 74 of 206 channels matched, 3119 programmes kept
+[epg-build] 5/361 epg_IN.xml.gz: ok - 284 of 527 channels matched, 6602 programmes kept
+[epg-build] 6/361 us.xml.gz: ok - 401 of 466 channels matched, 8067 programmes kept
+[epg-build] 7/361 us.xml.gz: ok - 464 of 593 channels matched, 3824 programmes kept
+[epg-build] 8/361 lg_channels_us.xml: ok - truncated at 192 KB (not well-formed (invalid token): line 2132, column 32); kept 365 programmes
+[epg-build] 9/361 epg-af.xml.gz: offline - HTTP 404
+[epg-build] 10/361 epg-al.xml.gz: ok - 7 of 188 channels matched, 260 programmes kept
+[epg-build] 11/361 epg-dz.xml.gz: offline - HTTP 404
+[epg-build] 12/361 epg-ad.xml.gz: offline - HTTP 404
+[epg-build] 13/361 epg-ao.xml.gz: offline - HTTP 404
+[epg-build] 14/361 epg-ag.xml.gz: offline - HTTP 404
+[epg-build] 15/361 epg-ar.xml.gz: ok - 21 of 137 channels matched, 800 programmes kept
+[epg-build] 16/361 epg-am.xml.gz: nomatch - 68 channels, none matched the published playlists
+[epg-build] 17/361 epg-aw.xml.gz: offline - HTTP 404
+[epg-build] 18/361 epg_US.xml.gz: ok - 312 of 5548 channels matched, 17802 programmes kept
+[epg-build] 19/361 epg-at.xml.gz: ok - 9 of 261 channels matched, 655 programmes kept
+[epg-build] 20/361 epg-az.xml.gz: offline - HTTP 404
+[epg-build] 21/361 epg-au.xml.gz: ok - 2 of 481 channels matched, 138 programmes kept
+[epg-build] 22/361 epg-bs.xml.gz: nomatch - 24 channels, none matched the published playlists
+[epg-build] 23/361 epg-bh.xml.gz: offline - HTTP 404
+[epg-build] 24/361 epg-bd.xml.gz: ok - 5 of 7 channels matched, 247 programmes kept
+[epg-build] 25/361 epg-by.xml.gz: nomatch - 89 channels, none matched the published playlists
+[epg-build] 26/361 epg-bz.xml.gz: offline - HTTP 404
+[epg-build] 27/361 epg-bj.xml.gz: offline - HTTP 404
+[epg-build] 28/361 epg-bo.xml.gz: nomatch - 85 channels, none matched the published playlists
+[epg-build] 29/361 epg-be.xml.gz: ok - 2 of 136 channels matched, 163 programmes kept
+[epg-build] 30/361 epg-ba.xml.gz: nomatch - 171 channels, none matched the published playlists
+[epg-build] 31/361 epg-vg.xml.gz: offline - HTTP 404
+[epg-build] 32/361 epg-bg.xml.gz: ok - 32 of 102 channels matched, 1809 programmes kept
+[epg-build] 33/361 epg-bf.xml.gz: offline - HTTP 404
+[epg-build] 34/361 epg-bi.xml.gz: offline - HTTP 404
+[epg-build] 35/361 epg-br.xml.gz: ok - 35 of 138 channels matched, 2237 programmes kept
+[epg-build] 36/361 epg-cm.xml.gz: offline - HTTP 404
+[epg-build] 37/361 epg-kh.xml.gz: offline - HTTP 404
+[epg-build] 38/361 epg-cv.xml.gz: offline - HTTP 404
+[epg-build] 39/361 epg-bq.xml.gz: offline - HTTP 404
+[epg-build] 40/361 epg-td.xml.gz: offline - HTTP 404
+[epg-build] 41/361 epg-cl.xml.gz: ok - 15 of 135 channels matched, 705 programmes kept
+[epg-build] 42/361 epg-cn.xml.gz: ok - 46 of 126 channels matched, 1706 programmes kept
+[epg-build] 43/361 epg-co.xml.gz: ok - 20 of 141 channels matched, 1515 programmes kept
+[epg-build] 44/361 epg-ca.xml.gz: ok - 41 of 737 channels matched, 2295 programmes kept
+[epg-build] 45/361 epg-cr.xml.gz: ok - 6 of 78 channels matched, 324 programmes kept
+[epg-build] 46/361 epg-cu.xml.gz: offline - HTTP 404
+[epg-build] 47/361 epg-hr.xml.gz: ok - 8 of 209 channels matched, 599 programmes kept
+[epg-build] 48/361 epg-cw.xml.gz: nomatch - 110 channels, none matched the published playlists
+[epg-build] 49/361 epg-cy.xml.gz: offline - HTTP 404
+[epg-build] 50/361 epg-cd.xml.gz: ok - 4 of 22 channels matched, 141 programmes kept
+[epg-build] 51/361 epg-dk.xml.gz: ok - 5 of 165 channels matched, 288 programmes kept
+[epg-build] 52/361 epg-cz.xml.gz: ok - 44 of 221 channels matched, 3265 programmes kept
+[epg-build] 53/361 epg-do.xml.gz: nomatch - 93 channels, none matched the published playlists
+[epg-build] 54/361 epg-ec.xml.gz: ok - 7 of 91 channels matched, 279 programmes kept
+[epg-build] 55/361 epg-eg.xml.gz: ok - 1 of 19 channels matched, 78 programmes kept
+[epg-build] 56/361 epg.xml.gz: ok - 1857 of 15886 channels matched, 87643 programmes kept
+[epg-build] 57/361 epg-gq.xml.gz: offline - HTTP 404
+[epg-build] 58/361 epg-us.xml.gz: ok - 244 of 12215 channels matched, 15815 programmes kept
+[epg-build] 59/361 epg-sv.xml.gz: ok - 3 of 79 channels matched, 188 programmes kept
+[epg-build] 60/361 epg-er.xml.gz: offline - HTTP 404
+[epg-build] 61/361 epg-ee.xml.gz: ok - 12 of 36 channels matched, 461 programmes kept
+[epg-build] 62/361 epg-fo.xml.gz: offline - HTTP 404
+[epg-build] 63/361 epg-et.xml.gz: ok - 1 of 4 channels matched, 5 programmes kept
+[epg-build] 64/361 epg-gf.xml.gz: offline - HTTP 404
+[epg-build] 65/361 epg-gm.xml.gz: offline - HTTP 404
+[epg-build] 66/361 epg-fi.xml.gz: ok - 7 of 111 channels matched, 466 programmes kept
+[epg-build] 67/361 epg-ge.xml.gz: ok - 1 of 49 channels matched, 220 programmes kept
+[epg-build] 68/361 epg-fr.xml.gz: ok - 75 of 376 channels matched, 5162 programmes kept
+[epg-build] 69/361 epg-gh.xml.gz: ok - 2 of 112 channels matched, 38 programmes kept
+[epg-build] 70/361 epg-gr.xml.gz: ok - 8 of 137 channels matched, 309 programmes kept
+[epg-build] 71/361 epg-gp.xml.gz: offline - HTTP 404
+[epg-build] 72/361 epg-gu.xml.gz: offline - HTTP 404
+[epg-build] 73/361 epg-gn.xml.gz: offline - HTTP 404
+[epg-build] 74/361 epg-gy.xml.gz: offline - HTTP 404
+[epg-build] 75/361 epg-ht.xml.gz: offline - HTTP 404
+[epg-build] 76/361 epg-gt.xml.gz: ok - 2 of 88 channels matched, 96 programmes kept
+[epg-build] 77/361 epg-de.xml.gz: ok - 53 of 385 channels matched, 3755 programmes kept
+[epg-build] 78/361 epg-hn.xml.gz: ok - 6 of 107 channels matched, 331 programmes kept
+[epg-build] 79/361 epg-hk.xml.gz: ok - 1 of 126 channels matched, 44 programmes kept
+[epg-build] 80/361 epg-is.xml.gz: ok - 2 of 46 channels matched, 83 programmes kept
+[epg-build] 81/361 epg-ir.xml.gz: ok - 1 of 4 channels matched, 39 programmes kept
+[epg-build] 82/361 epg-id.xml.gz: ok - 5 of 132 channels matched, 317 programmes kept
+[epg-build] 83/361 epg-iq.xml.gz: offline - HTTP 404
+[epg-build] 84/361 epg-hu.xml.gz: ok - 56 of 131 channels matched, 4077 programmes kept
+[epg-build] 85/361 epg-ie.xml.gz: ok - 17 of 54 channels matched, 1344 programmes kept
+[epg-build] 86/361 epg-ci.xml.gz: offline - HTTP 404
+[epg-build] 87/361 epg-in.xml.gz: ok - 170 of 268 channels matched, 14488 programmes kept
+[epg-build] 88/361 epg-il.xml.gz: ok - 5 of 130 channels matched, 237 programmes kept
+[epg-build] 89/361 epg-jo.xml.gz: offline - HTTP 404
+[epg-build] 90/361 epg-jm.xml.gz: ok - 1 of 125 channels matched, 81 programmes kept
+[epg-build] 91/361 epg-it.xml.gz: ok - 56 of 263 channels matched, 4313 programmes kept
+[epg-build] 92/361 epg-jp.xml.gz: ok - 7 of 115 channels matched, 585 programmes kept
+[epg-build] 93/361 epg-ke.xml.gz: ok - 3 of 9 channels matched, 184 programmes kept
+[epg-build] 94/361 epg-kz.xml.gz: offline - HTTP 404
+[epg-build] 95/361 epg-kw.xml.gz: offline - HTTP 404
+[epg-build] 96/361 epg-xk.xml.gz: ok - 9 of 46 channels matched, 604 programmes kept
+[epg-build] 97/361 epg-kg.xml.gz: offline - HTTP 404
+[epg-build] 98/361 epg-la.xml.gz: offline - HTTP 404
+[epg-build] 99/361 epg-lv.xml.gz: ok - 3 of 82 channels matched, 234 programmes kept
+[epg-build] 100/361 epg-lb.xml.gz: invalid - no XMLTV elements found
+[epg-build] 101/361 epg-ly.xml.gz: offline - HTTP 404
+[epg-build] 102/361 epg-lt.xml.gz: ok - 1 of 94 channels matched, 18 programmes kept
+[epg-build] 103/361 epg-mw.xml.gz: offline - HTTP 404
+[epg-build] 104/361 epg-mo.xml.gz: offline - HTTP 404
+[epg-build] 105/361 epg-mv.xml.gz: offline - HTTP 404
+[epg-build] 106/361 epg-ml.xml.gz: offline - HTTP 404
+[epg-build] 107/361 epg-mq.xml.gz: offline - HTTP 404
+[epg-build] 108/361 epg-my.xml.gz: ok - 2 of 129 channels matched, 152 programmes kept
+[epg-build] 109/361 epg-lu.xml.gz: ok - 1 of 249 channels matched, 57 programmes kept
+[epg-build] 110/361 epg-mt.xml.gz: ok - 2 of 113 channels matched, 121 programmes kept
+[epg-build] 111/361 epg-mr.xml.gz: offline - HTTP 404
+[epg-build] 112/361 epg-md.xml.gz: offline - HTTP 404
+[epg-build] 113/361 epg-mc.xml.gz: offline - HTTP 404
+[epg-build] 114/361 epg-mn.xml.gz: offline - HTTP 404
+[epg-build] 115/361 epg-mx.xml.gz: ok - 12 of 136 channels matched, 605 programmes kept
+[epg-build] 116/361 epg-mz.xml.gz: offline - HTTP 404
+[epg-build] 117/361 epg-mm.xml.gz: ok - 2 of 4 channels matched, 101 programmes kept
+[epg-build] 118/361 epg-na.xml.gz: offline - HTTP 404
+[epg-build] 119/361 epg-ma.xml.gz: offline - HTTP 404
+[epg-build] 120/361 epg-me.xml.gz: ok - 1 of 196 channels matched, 142 programmes kept
+[epg-build] 121/361 epg-np.xml.gz: offline - HTTP 404
+[epg-build] 122/361 epg-ne.xml.gz: offline - HTTP 404
+[epg-build] 123/361 epg-ni.xml.gz: nomatch - 102 channels, none matched the published playlists
+[epg-build] 124/361 epg-nz.xml.gz: ok - 3 of 93 channels matched, 266 programmes kept
+[epg-build] 125/361 epg-ng.xml.gz: ok - 8 of 24 channels matched, 440 programmes kept
+[epg-build] 126/361 epg-kp.xml.gz: offline - HTTP 404
+[epg-build] 127/361 epg-om.xml.gz: offline - HTTP 404
+[epg-build] 128/361 epg-nl.xml.gz: ok - 18 of 136 channels matched, 1759 programmes kept
+[epg-build] 129/361 epg-mk.xml.gz: ok - 3 of 83 channels matched, 211 programmes kept
+[epg-build] 130/361 epg-ps.xml.gz: offline - HTTP 404
+[epg-build] 131/361 epg-no.xml.gz: ok - 6 of 83 channels matched, 439 programmes kept
+[epg-build] 132/361 epg-pk.xml.gz: ok - 7 of 15 channels matched, 502 programmes kept
+[epg-build] 133/361 epg-pa.xml.gz: nomatch - 113 channels, none matched the published playlists
+[epg-build] 134/361 epg-pg.xml.gz: offline - HTTP 404
+[epg-build] 135/361 epg-py.xml.gz: ok - 3 of 70 channels matched, 123 programmes kept
+[epg-build] 136/361 epg-ph.xml.gz: ok - 5 of 18 channels matched, 165 programmes kept
+[epg-build] 137/361 epg-pr.xml.gz: offline - HTTP 404
+[epg-build] 138/361 epg-qa.xml.gz: offline - HTTP 404
+[epg-build] 139/361 epg-pe.xml.gz: ok - 7 of 100 channels matched, 348 programmes kept
+[epg-build] 140/361 epg-cg.xml.gz: offline - HTTP 404
+[epg-build] 141/361 epg-ro.xml.gz: ok - 88 of 257 channels matched, 6418 programmes kept
+[epg-build] 142/361 epg-pt.xml.gz: ok - 14 of 146 channels matched, 595 programmes kept
+[epg-build] 143/361 epg-rw.xml.gz: offline - HTTP 404
+[epg-build] 144/361 epg-kn.xml.gz: offline - HTTP 404
+[epg-build] 145/361 epg-lc.xml.gz: offline - HTTP 404
+[epg-build] 146/361 epg-sa.xml.gz: nomatch - 18 channels, none matched the published playlists
+[epg-build] 147/361 epg-sn.xml.gz: offline - HTTP 404
+[epg-build] 148/361 epg-pl.xml.gz: ok - 40 of 398 channels matched, 3115 programmes kept
+[epg-build] 149/361 epg-ru.xml.gz: ok - 12 of 198 channels matched, 895 programmes kept
+[epg-build] 150/361 epg-sl.xml.gz: offline - HTTP 404
+[epg-build] 151/361 epg-rs.xml.gz: ok - 12 of 239 channels matched, 876 programmes kept
+[epg-build] 152/361 epg-sg.xml.gz: ok - 2 of 149 channels matched, 156 programmes kept
+[epg-build] 153/361 epg-sx.xml.gz: offline - HTTP 404
+[epg-build] 154/361 epg-so.xml.gz: offline - HTTP 404
+[epg-build] 155/361 epg-sk.xml.gz: ok - 21 of 42 channels matched, 2381 programmes kept
+[epg-build] 156/361 epg-si.xml.gz: ok - 9 of 91 channels matched, 522 programmes kept
+[epg-build] 157/361 epg-ss.xml.gz: offline - HTTP 404
+[epg-build] 158/361 epg-za.xml.gz: nomatch - 23 channels, none matched the published playlists
+[epg-build] 159/361 epg-kr.xml.gz: ok - 28 of 62 channels matched, 998 programmes kept
+[epg-build] 160/361 epg-sr.xml.gz: offline - HTTP 404
+[epg-build] 161/361 epg-sd.xml.gz: offline - HTTP 404
+[epg-build] 162/361 epg-lk.xml.gz: invalid - no XMLTV elements found
+[epg-build] 163/361 epg-se.xml.gz: ok - 28 of 80 channels matched, 1170 programmes kept
+[epg-build] 164/361 epg-es.xml.gz: ok - 33 of 271 channels matched, 1952 programmes kept
+[epg-build] 165/361 epg-tj.xml.gz: offline - HTTP 404
+[epg-build] 166/361 epg-tw.xml.gz: nomatch - 176 channels, none matched the published playlists
+[epg-build] 167/361 epg-sy.xml.gz: offline - HTTP 404
+[epg-build] 168/361 epg-tz.xml.gz: ok - 3 of 14 channels matched, 66 programmes kept
+[epg-build] 169/361 epg-th.xml.gz: ok - 1 of 62 channels matched, 84 programmes kept
+[epg-build] 170/361 epg-ch.xml.gz: ok - 6 of 484 channels matched, 571 programmes kept
+[epg-build] 171/361 epg-tt.xml.gz: ok - 1 of 7 channels matched, 39 programmes kept
+[epg-build] 172/361 epg-tg.xml.gz: offline - HTTP 404
+[epg-build] 173/361 epg-tn.xml.gz: offline - HTTP 404
+[epg-build] 174/361 epg-tm.xml.gz: offline - HTTP 404
+[epg-build] 175/361 epg-ua.xml.gz: invalid - no XMLTV elements found
+[epg-build] 176/361 epg-tr.xml.gz: ok - 31 of 80 channels matched, 2719 programmes kept
+[epg-build] 177/361 epg-ug.xml.gz: ok - 1 of 126 channels matched, 10 programmes kept
+[epg-build] 178/361 epg-ae.xml.gz: ok - 34 of 47 channels matched, 2182 programmes kept
+[epg-build] 179/361 epg-uz.xml.gz: offline - HTTP 404
+[epg-build] 180/361 epg-va.xml.gz: offline - HTTP 404
+[epg-build] 181/361 epg-uy.xml.gz: ok - 1 of 132 channels matched, 36 programmes kept
+[epg-build] 182/361 epg-eh.xml.gz: offline - HTTP 404
+[epg-build] 183/361 epg-vn.xml.gz: ok - 16 of 40 channels matched, 1537 programmes kept
+[epg-build] 184/361 epg-ve.xml.gz: nomatch - 34 channels, none matched the published playlists
+[epg-build] 185/361 epg-ye.xml.gz: offline - HTTP 404
+[epg-build] 186/361 epg_AF.xml.gz: offline - HTTP 404
+[epg-build] 187/361 epg_AL.xml.gz: offline - HTTP 404
+[epg-build] 188/361 epg-zw.xml.gz: invalid - no XMLTV elements found
+[epg-build] 189/361 epg_DZ.xml.gz: offline - HTTP 404
+[epg-build] 190/361 epg_AO.xml.gz: offline - HTTP 404
+[epg-build] 191/361 epg_AD.xml.gz: offline - HTTP 404
+[epg-build] 192/361 epg-gb.xml.gz: ok - 58 of 865 channels matched, 4226 programmes kept
+[epg-build] 193/361 epg_AR.xml.gz: offline - HTTP 404
+[epg-build] 194/361 epg_AG.xml.gz: offline - HTTP 404
+[epg-build] 195/361 epg_AM.xml.gz: offline - HTTP 404
+[epg-build] 196/361 epg_AW.xml.gz: offline - HTTP 404
+[epg-build] 197/361 epg_AT.xml.gz: offline - HTTP 404
+[epg-build] 198/361 epg_AZ.xml.gz: offline - HTTP 404
+[epg-build] 199/361 epg_BS.xml.gz: offline - HTTP 404
+[epg-build] 200/361 epg_BH.xml.gz: offline - HTTP 404
+[epg-build] 201/361 epg_BD.xml.gz: offline - HTTP 404
+[epg-build] 202/361 epg_BY.xml.gz: offline - HTTP 404
+[epg-build] 203/361 epg_BE.xml.gz: offline - HTTP 404
+[epg-build] 204/361 epg_BJ.xml.gz: offline - HTTP 404
+[epg-build] 205/361 epg_BO.xml.gz: offline - HTTP 404
+[epg-build] 206/361 epg_BA.xml.gz: offline - HTTP 404
+[epg-build] 207/361 epg_BR.xml.gz: ok - 41 of 339 channels matched, 2721 programmes kept
+[epg-build] 208/361 epg_BZ.xml.gz: offline - HTTP 404
+[epg-build] 209/361 epg_BG.xml.gz: offline - HTTP 404
+[epg-build] 210/361 epg_BF.xml.gz: offline - HTTP 404
+[epg-build] 211/361 epg_KH.xml.gz: offline - HTTP 404
+[epg-build] 212/361 epg_VG.xml.gz: offline - HTTP 404
+[epg-build] 213/361 epg_CM.xml.gz: offline - HTTP 404
+[epg-build] 214/361 epg_CV.xml.gz: offline - HTTP 404
+[epg-build] 215/361 epg_BI.xml.gz: offline - HTTP 404
+[epg-build] 216/361 epg_BQ.xml.gz: offline - HTTP 404
+[epg-build] 217/361 epg_TD.xml.gz: offline - HTTP 404
+[epg-build] 218/361 epg_CL.xml.gz: offline - HTTP 404
+[epg-build] 219/361 epg_CO.xml.gz: offline - HTTP 404
+[epg-build] 220/361 epg_CR.xml.gz: offline - HTTP 404
+[epg-build] 221/361 epg_HR.xml.gz: offline - HTTP 404
+[epg-build] 222/361 epg_CN.xml.gz: ok - 63 of 695 channels matched, 4177 programmes kept
+[epg-build] 223/361 epg_CZ.xml.gz: offline - HTTP 404
+[epg-build] 224/361 epg_CU.xml.gz: offline - HTTP 404
+[epg-build] 225/361 epg_CW.xml.gz: offline - HTTP 404
+[epg-build] 226/361 epg_CY.xml.gz: offline - HTTP 404
+[epg-build] 227/361 epg_DK.xml.gz: offline - HTTP 404
+[epg-build] 228/361 epg_CD.xml.gz: offline - HTTP 404
+[epg-build] 229/361 epg_DO.xml.gz: offline - HTTP 404
+[epg-build] 230/361 epg_EG.xml.gz: offline - HTTP 404
+[epg-build] 231/361 epg_GQ.xml.gz: offline - HTTP 404
+[epg-build] 232/361 epg_SV.xml.gz: offline - HTTP 404
+[epg-build] 233/361 epg_EE.xml.gz: offline - HTTP 404
+[epg-build] 234/361 epg_ET.xml.gz: offline - HTTP 404
+[epg-build] 235/361 epg_ER.xml.gz: offline - HTTP 404
+[epg-build] 236/361 epg_FI.xml.gz: offline - HTTP 404
+[epg-build] 237/361 epg_EC.xml.gz: offline - HTTP 404
+[epg-build] 238/361 epg_FO.xml.gz: offline - HTTP 404
+[epg-build] 239/361 epg_GF.xml.gz: offline - HTTP 404
+[epg-build] 240/361 epg_GM.xml.gz: offline - HTTP 404
+[epg-build] 241/361 epg_GE.xml.gz: offline - HTTP 404
+[epg-build] 242/361 epg_FR.xml.gz: ok - 141 of 409 channels matched, 7592 programmes kept
+[epg-build] 243/361 epg_GH.xml.gz: offline - HTTP 404
+[epg-build] 244/361 epg_GR.xml.gz: offline - HTTP 404
+[epg-build] 245/361 epg_GP.xml.gz: offline - HTTP 404
+[epg-build] 246/361 epg_GU.xml.gz: offline - HTTP 404
+[epg-build] 247/361 epg_GT.xml.gz: offline - HTTP 404
+[epg-build] 248/361 epg_DE.xml.gz: ok - 76 of 250 channels matched, 5296 programmes kept
+[epg-build] 249/361 epg_GN.xml.gz: offline - HTTP 404
+[epg-build] 250/361 epg_GY.xml.gz: offline - HTTP 404
+[epg-build] 251/361 epg_HT.xml.gz: offline - HTTP 404
+[epg-build] 252/361 epg_HU.xml.gz: offline - HTTP 404
+[epg-build] 253/361 epg_HN.xml.gz: offline - HTTP 404
+[epg-build] 254/361 epg_IS.xml.gz: offline - HTTP 404
+[epg-build] 255/361 epg_IR.xml.gz: offline - HTTP 404
+[epg-build] 256/361 epg_IQ.xml.gz: offline - HTTP 404
+[epg-build] 257/361 epg_ID.xml.gz: ok - 34 of 155 channels matched, 2093 programmes kept
+[epg-build] 258/361 epg_IE.xml.gz: offline - HTTP 404
+[epg-build] 259/361 epg_HK.xml.gz: ok - 43 of 236 channels matched, 2703 programmes kept
+[epg-build] 260/361 epg_IL.xml.gz: offline - HTTP 404
+[epg-build] 261/361 epg_IT.xml.gz: offline - HTTP 404
+[epg-build] 262/361 epg_CI.xml.gz: offline - HTTP 404
+[epg-build] 263/361 epg_JM.xml.gz: offline - HTTP 404
+[epg-build] 264/361 epg_JO.xml.gz: offline - HTTP 404
+[epg-build] 265/361 epg_KZ.xml.gz: offline - HTTP 404
+[epg-build] 266/361 epg_KE.xml.gz: offline - HTTP 404
+[epg-build] 267/361 epg_JP.xml.gz: ok - 7 of 229 channels matched, 465 programmes kept
+[epg-build] 268/361 epg_XK.xml.gz: offline - HTTP 404
+[epg-build] 269/361 epg_KW.xml.gz: offline - HTTP 404
+[epg-build] 270/361 epg_KG.xml.gz: offline - HTTP 404
+[epg-build] 271/361 epg_LV.xml.gz: offline - HTTP 404
+[epg-build] 272/361 epg_LA.xml.gz: offline - HTTP 404
+[epg-build] 273/361 epg_LB.xml.gz: offline - HTTP 404
+[epg-build] 274/361 epg_LY.xml.gz: offline - HTTP 404
+[epg-build] 275/361 epg_LT.xml.gz: offline - HTTP 404
+[epg-build] 276/361 epg_LU.xml.gz: offline - HTTP 404
+[epg-build] 277/361 epg_MO.xml.gz: offline - HTTP 404
+[epg-build] 278/361 epg_MW.xml.gz: offline - HTTP 404
+[epg-build] 279/361 epg_MV.xml.gz: offline - HTTP 404
+[epg-build] 280/361 epg_ML.xml.gz: offline - HTTP 404
+[epg-build] 281/361 epg_MT.xml.gz: offline - HTTP 404
+[epg-build] 282/361 epg_MQ.xml.gz: offline - HTTP 404
+[epg-build] 283/361 epg_MR.xml.gz: offline - HTTP 404
+[epg-build] 284/361 epg_MY.xml.gz: ok - 49 of 342 channels matched, 3291 programmes kept
+[epg-build] 285/361 epg_MX.xml.gz: offline - HTTP 404
+[epg-build] 286/361 epg_MD.xml.gz: offline - HTTP 404
+[epg-build] 287/361 epg_MC.xml.gz: offline - HTTP 404
+[epg-build] 288/361 epg_MN.xml.gz: offline - HTTP 404
+[epg-build] 289/361 epg_ME.xml.gz: offline - HTTP 404
+[epg-build] 290/361 epg_MA.xml.gz: offline - HTTP 404
+[epg-build] 291/361 epg_MZ.xml.gz: offline - HTTP 404
+[epg-build] 292/361 epg_MM.xml.gz: offline - HTTP 404
+[epg-build] 293/361 epg_NP.xml.gz: offline - HTTP 404
+[epg-build] 294/361 epg_NA.xml.gz: offline - HTTP 404
+[epg-build] 295/361 epg_NL.xml.gz: offline - HTTP 404
+[epg-build] 296/361 epg_NZ.xml.gz: ok - 17 of 38 channels matched, 688 programmes kept
+[epg-build] 297/361 epg_NI.xml.gz: offline - HTTP 404
+[epg-build] 298/361 epg_NG.xml.gz: offline - HTTP 404
+[epg-build] 299/361 epg_KP.xml.gz: offline - HTTP 404
+[epg-build] 300/361 epg_MK.xml.gz: offline - HTTP 404
+[epg-build] 301/361 epg_NO.xml.gz: offline - HTTP 404
+[epg-build] 302/361 epg_NE.xml.gz: offline - HTTP 404
+[epg-build] 303/361 epg_OM.xml.gz: offline - HTTP 404
+[epg-build] 304/361 epg_PK.xml.gz: offline - HTTP 404
+[epg-build] 305/361 epg_PS.xml.gz: offline - HTTP 404
+[epg-build] 306/361 epg_PA.xml.gz: offline - HTTP 404
+[epg-build] 307/361 epg_PH.xml.gz: ok - 13 of 74 channels matched, 295 programmes kept
+[epg-build] 308/361 epg_PY.xml.gz: offline - HTTP 404
+[epg-build] 309/361 epg_PG.xml.gz: offline - HTTP 404
+[epg-build] 310/361 epg_PE.xml.gz: offline - HTTP 404
+[epg-build] 311/361 epg_PL.xml.gz: offline - HTTP 404
+[epg-build] 312/361 epg_PT.xml.gz: offline - HTTP 404
+[epg-build] 313/361 epg_QA.xml.gz: offline - HTTP 404
+[epg-build] 314/361 epg_CG.xml.gz: offline - HTTP 404
+[epg-build] 315/361 epg_RO.xml.gz: offline - HTTP 404
+[epg-build] 316/361 epg_PR.xml.gz: offline - HTTP 404
+[epg-build] 317/361 epg_RW.xml.gz: offline - HTTP 404
+[epg-build] 318/361 epg_KN.xml.gz: offline - HTTP 404
+[epg-build] 319/361 epg_LC.xml.gz: offline - HTTP 404
+[epg-build] 320/361 epg_SA.xml.gz: offline - HTTP 404
+[epg-build] 321/361 epg_SN.xml.gz: offline - HTTP 404
+[epg-build] 322/361 epg_RS.xml.gz: offline - HTTP 404
+[epg-build] 323/361 epg_SL.xml.gz: offline - HTTP 404
+[epg-build] 324/361 epg_SK.xml.gz: offline - HTTP 404
+[epg-build] 325/361 epg_SX.xml.gz: offline - HTTP 404
+[epg-build] 326/361 epg_SI.xml.gz: offline - HTTP 404
+[epg-build] 327/361 epg_SO.xml.gz: offline - HTTP 404
+[epg-build] 328/361 epg_KR.xml.gz: invalid - no XMLTV elements found
+[epg-build] 329/361 epg_SS.xml.gz: offline - HTTP 404
+[epg-build] 330/361 epg_ES.xml.gz: invalid - no XMLTV elements found
+[epg-build] 331/361 epg_SG.xml.gz: ok - 90 of 354 channels matched, 4518 programmes kept
+[epg-build] 332/361 epg_SD.xml.gz: offline - HTTP 404
+[epg-build] 333/361 epg_ZA.xml.gz: ok - 49 of 275 channels matched, 2603 programmes kept
+[epg-build] 334/361 epg_SE.xml.gz: offline - HTTP 404
+[epg-build] 335/361 epg_SR.xml.gz: offline - HTTP 404
+[epg-build] 336/361 epg_LK.xml.gz: offline - HTTP 404
+[epg-build] 337/361 epg_CH.xml.gz: offline - HTTP 404
+[epg-build] 338/361 epg_SY.xml.gz: offline - HTTP 404
+[epg-build] 339/361 epg_TZ.xml.gz: offline - HTTP 404
+[epg-build] 340/361 epg_TJ.xml.gz: offline - HTTP 404
+[epg-build] 341/361 epg_TH.xml.gz: invalid - no XMLTV elements found
+[epg-build] 342/361 epg_TG.xml.gz: offline - HTTP 404
+[epg-build] 343/361 epg_TW.xml.gz: ok - 13 of 329 channels matched, 1149 programmes kept
+[epg-build] 344/361 epg_TT.xml.gz: offline - HTTP 404
+[epg-build] 345/361 epg_TR.xml.gz: offline - HTTP 404
+[epg-build] 346/361 epg_TM.xml.gz: offline - HTTP 404
+[epg-build] 347/361 epg_TN.xml.gz: offline - HTTP 404
+[epg-build] 348/361 epg_UG.xml.gz: offline - HTTP 404
+[epg-build] 349/361 epg_UA.xml.gz: offline - HTTP 404
+[epg-build] 350/361 epg_AE.xml.gz: offline - HTTP 404
+[epg-build] 351/361 epg_UY.xml.gz: offline - HTTP 404
+[epg-build] 352/361 epg_UZ.xml.gz: offline - HTTP 404
+[epg-build] 353/361 epg_VA.xml.gz: offline - HTTP 404
+[epg-build] 354/361 epg_VE.xml.gz: offline - HTTP 404
+[epg-build] 355/361 epg_RU.xml.gz: ok - 380 of 4300 channels matched, 15338 programmes kept
+[epg-build] 356/361 epg_VN.xml.gz: ok - 48 of 140 channels matched, 200 programmes kept
+[epg-build] 357/361 epg_EH.xml.gz: offline - HTTP 404
+[epg-build] 358/361 epg_YE.xml.gz: offline - HTTP 404
+[epg-build] 359/361 epg_ZW.xml.gz: offline - HTTP 404
+[epg-build] 360/361 TV.xml: ok - 163 of 193 channels matched, 10552 programmes kept
+[epg-build] 361/361 guide.xml.gz: ok - 1026 of 1401 channels matched, 38335 programmes kept
+[epg-build] wrote EPG/PremiumTV.xml (50527 KB, 15690 channels, 109954 programmes)
+[epg-build] wrote EPG/PremiumTV.xml.gz (6509 KB)
+[epg-build] country Afghanistan: 0/8 channels with programmes, 0 programmes, 1 KB
+[epg-build] country Albania: 7/26 channels with programmes, 260 programmes, 43 KB
+[epg-build] country Algeria: 4/14 channels with programmes, 60 programmes, 17 KB
+[epg-build] country Andorra: 0/1 channels with programmes, 0 programmes, 0 KB
+[epg-build] country Angola: 0/3 channels with programmes, 0 programmes, 0 KB
+[epg-build] country Antigua_and_Barbuda: 0/1 channels with programmes, 0 programmes, 0 KB
+[epg-build] country Arab_World: 1/14 channels with programmes, 65 programmes, 38 KB
+[epg-build] country Argentina: 24/148 channels with programmes, 908 programmes, 181 KB
+[epg-build] country Armenia: 1/5 channels with programmes, 15 programmes, 4 KB
+[epg-build] country Aruba: 0/7 channels with programmes, 0 programmes, 1 KB
+[epg-build] country Australia: 16/177 channels with programmes, 1280 programmes, 524 KB
+[epg-build] country Austria: 11/191 channels with programmes, 796 programmes, 267 KB
+[epg-build] country Azerbaijan: 0/11 channels with programmes, 0 programmes, 2 KB
+[epg-build] country Bahamas: 0/3 channels with programmes, 0 programmes, 0 KB
+[epg-build] country Bahrain: 0/5 channels with programmes, 0 programmes, 1 KB
+[epg-build] country Bangladesh: 5/59 channels with programmes, 247 programmes, 130 KB
+[epg-build] country Belarus: 0/23 channels with programmes, 0 programmes, 5 KB
+[epg-build] country Belgium: 2/17 channels with programmes, 163 programmes, 26 KB
+[epg-build] country Belize: 0/1 channels with programmes, 0 programmes, 0 KB
+[epg-build] country Benin: 1/8 channels with programmes, 78 programmes, 32 KB
+[epg-build] country Bolivia: 2/75 channels with programmes, 112 programmes, 38 KB
+[epg-build] country Bosnia_and_Herzegovina: 0/8 channels with programmes, 0 programmes, 1 KB
+[epg-build] country Brazil: 42/187 channels with programmes, 2381 programmes, 590 KB
+[epg-build] country British_Virgin_Islands: 0/2 channels with programmes, 0 programmes, 0 KB
+[epg-build] country Bulgaria: 32/68 channels with programmes, 1727 programmes, 412 KB
+[epg-build] country Burkina_Faso: 0/1 channels with programmes, 0 programmes, 0 KB
+[epg-build] country Burundi: 0/2 channels with programmes, 0 programmes, 0 KB
+[epg-build] country Cambodia: 1/18 channels with programmes, 54 programmes, 16 KB
+[epg-build] country Cameroon: 0/10 channels with programmes, 0 programmes, 1 KB
+[epg-build] country Canada: 109/575 channels with programmes, 5345 programmes, 2382 KB
+[epg-build] country Cape_Verde: 0/1 channels with programmes, 0 programmes, 0 KB
+[epg-build] country Caribbean_Netherlands: 0/4 channels with programmes, 0 programmes, 0 KB
+[epg-build] country Chad: 0/1 channels with programmes, 0 programmes, 0 KB
+[epg-build] country Chile: 17/174 channels with programmes, 741 programmes, 170 KB
+[epg-build] country China: 46/97 channels with programmes, 2923 programmes, 674 KB
+[epg-build] country Colombia: 24/114 channels with programmes, 1703 programmes, 371 KB
+[epg-build] country Costa_Rica: 6/50 channels with programmes, 324 programmes, 56 KB
+[epg-build] country Croatia: 7/14 channels with programmes, 529 programmes, 78 KB
+[epg-build] country Cuba: 0/1 channels with programmes, 0 programmes, 0 KB
+[epg-build] country Curacao: 0/3 channels with programmes, 0 programmes, 0 KB
+[epg-build] country Cyprus: 1/12 channels with programmes, 41 programmes, 8 KB
+[epg-build] country Czechia: 56/100 channels with programmes, 3944 programmes, 654 KB
+[epg-build] country DR_Congo: 0/4 channels with programmes, 0 programmes, 0 KB
+[epg-build] country Denmark: 5/7 channels with programmes, 293 programmes, 69 KB
+[epg-build] country Dominican_Republic: 0/215 channels with programmes, 0 programmes, 36 KB
+[epg-build] country Ecuador: 7/67 channels with programmes, 276 programmes, 52 KB
+[epg-build] country Egypt: 4/26 channels with programmes, 169 programmes, 38 KB
+[epg-build] country El_Salvador: 4/22 channels with programmes, 193 programmes, 37 KB
+[epg-build] country Equatorial_Guinea: 0/2 channels with programmes, 0 programmes, 0 KB
+[epg-build] country Eritrea: 0/1 channels with programmes, 0 programmes, 0 KB
+[epg-build] country Estonia: 10/24 channels with programmes, 346 programmes, 110 KB
+[epg-build] country Ethiopia: 0/1 channels with programmes, 0 programmes, 0 KB
+[epg-build] country Faroe_Islands: 0/2 channels with programmes, 0 programmes, 0 KB
+[epg-build] country Finland: 7/26 channels with programmes, 466 programmes, 74 KB
+[epg-build] country France: 137/538 channels with programmes, 8580 programmes, 3158 KB
+[epg-build] country French_Guiana: 0/1 channels with programmes, 0 programmes, 0 KB
+[epg-build] country Gambia: 0/1 channels with programmes, 0 programmes, 0 KB
+[epg-build] country Georgia: 1/12 channels with programmes, 220 programmes, 36 KB
+[epg-build] country Germany: 76/505 channels with programmes, 5266 programmes, 1994 KB
+[epg-build] country Ghana: 2/8 channels with programmes, 38 programmes, 7 KB
+[epg-build] country Greece: 11/84 channels with programmes, 386 programmes, 102 KB
+[epg-build] country Guadeloupe: 0/5 channels with programmes, 0 programmes, 0 KB
+[epg-build] country Guam: 0/2 channels with programmes, 0 programmes, 0 KB
+[epg-build] country Guatemala: 2/32 channels with programmes, 67 programmes, 16 KB
+[epg-build] country Guinea: 0/5 channels with programmes, 0 programmes, 0 KB
+[epg-build] country Guyana: 0/9 channels with programmes, 0 programmes, 1 KB
+[epg-build] country Haiti: 0/7 channels with programmes, 0 programmes, 1 KB
+[epg-build] country Honduras: 6/53 channels with programmes, 331 programmes, 57 KB
+[epg-build] country Hong_Kong: 5/6 channels with programmes, 332 programmes, 116 KB
+[epg-build] country Hungary: 46/122 channels with programmes, 3669 programmes, 599 KB
+[epg-build] country Iceland: 2/3 channels with programmes, 83 programmes, 12 KB
+[epg-build] country India: 308/984 channels with programmes, 15952 programmes, 4772 KB
+[epg-build] country Indonesia: 40/103 channels with programmes, 3070 programmes, 589 KB
+[epg-build] country International: 469/2404 channels with programmes, 15278 programmes, 9959 KB
+[epg-build] country Iran: 2/83 channels with programmes, 145 programmes, 62 KB
+[epg-build] country Iraq: 0/51 channels with programmes, 0 programmes, 8 KB
+[epg-build] country Ireland: 14/25 channels with programmes, 944 programmes, 402 KB
+[epg-build] country Israel: 10/87 channels with programmes, 371 programmes, 101 KB
+[epg-build] country Italy: 75/645 channels with programmes, 5268 programmes, 1401 KB
+[epg-build] country Ivory_Coast: 0/7 channels with programmes, 0 programmes, 1 KB
+[epg-build] country Jamaica: 1/6 channels with programmes, 81 programmes, 12 KB
+[epg-build] country Japan: 6/15 channels with programmes, 573 programmes, 253 KB
+[epg-build] country Jordan: 0/16 channels with programmes, 0 programmes, 2 KB
+[epg-build] country Kazakhstan: 3/11 channels with programmes, 199 programmes, 67 KB
+[epg-build] country Kenya: 1/9 channels with programmes, 34 programmes, 14 KB
+[epg-build] country Kosovo: 7/8 channels with programmes, 541 programmes, 126 KB
+[epg-build] country Kuwait: 0/13 channels with programmes, 0 programmes, 2 KB
+[epg-build] country Kyrgyzstan: 0/1 channels with programmes, 0 programmes, 0 KB
+[epg-build] country Laos: 0/8 channels with programmes, 0 programmes, 1 KB
+[epg-build] country Latin_America: 0/1 channels with programmes, 0 programmes, 0 KB
+[epg-build] country Latvia: 3/4 channels with programmes, 224 programmes, 55 KB
+[epg-build] country Lebanon: 1/25 channels with programmes, 16 programmes, 7 KB
+[epg-build] country Libya: 0/4 channels with programmes, 0 programmes, 0 KB
+[epg-build] country Lithuania: 6/11 channels with programmes, 234 programmes, 73 KB
+[epg-build] country Luxembourg: 2/12 channels with programmes, 127 programmes, 39 KB
+[epg-build] country Macau: 0/2 channels with programmes, 0 programmes, 0 KB
+[epg-build] country Malawi: 0/1 channels with programmes, 0 programmes, 0 KB
+[epg-build] country Malaysia: 4/7 channels with programmes, 364 programmes, 135 KB
+[epg-build] country Maldives: 1/5 channels with programmes, 40 programmes, 22 KB
+[epg-build] country Mali: 0/1 channels with programmes, 0 programmes, 0 KB
+[epg-build] country Malta: 2/8 channels with programmes, 121 programmes, 18 KB
+[epg-build] country Martinique: 0/4 channels with programmes, 0 programmes, 0 KB
+[epg-build] country Mauritania: 0/1 channels with programmes, 0 programmes, 0 KB
+[epg-build] country Mexico: 19/296 channels with programmes, 981 programmes, 340 KB
+[epg-build] country Moldova: 4/21 channels with programmes, 183 programmes, 100 KB
+[epg-build] country Monaco: 1/3 channels with programmes, 67 programmes, 27 KB
+[epg-build] country Mongolia: 2/59 channels with programmes, 92 programmes, 56 KB
+[epg-build] country Montenegro: 1/9 channels with programmes, 142 programmes, 22 KB
+[epg-build] country Morocco: 2/16 channels with programmes, 66 programmes, 18 KB
+[epg-build] country Mozambique: 0/6 channels with programmes, 0 programmes, 1 KB
+[epg-build] country Myanmar: 1/12 channels with programmes, 13 programmes, 3 KB
+[epg-build] country Namibia: 0/1 channels with programmes, 0 programmes, 0 KB
+[epg-build] country Nepal: 0/4 channels with programmes, 0 programmes, 0 KB
+[epg-build] country Netherlands: 23/131 channels with programmes, 1973 programmes, 480 KB
+[epg-build] country New_Zealand: 6/7 channels with programmes, 378 programmes, 118 KB
+[epg-build] country Nicaragua: 0/5 channels with programmes, 0 programmes, 0 KB
+[epg-build] country Niger: 0/1 channels with programmes, 0 programmes, 0 KB
+[epg-build] country Nigeria: 2/34 channels with programmes, 105 programmes, 54 KB
+[epg-build] country North_Korea: 0/4 channels with programmes, 0 programmes, 1 KB
+[epg-build] country North_Macedonia: 3/12 channels with programmes, 211 programmes, 36 KB
+[epg-build] country Norway: 8/13 channels with programmes, 608 programmes, 155 KB
+[epg-build] country Oman: 0/7 channels with programmes, 0 programmes, 1 KB
+[epg-build] country Pakistan: 6/64 channels with programmes, 505 programmes, 226 KB
+[epg-build] country Palestine: 0/17 channels with programmes, 0 programmes, 3 KB
+[epg-build] country Panama: 0/17 channels with programmes, 0 programmes, 2 KB
+[epg-build] country Papua_New_Guinea: 0/1 channels with programmes, 0 programmes, 0 KB
+[epg-build] country Paraguay: 5/32 channels with programmes, 246 programmes, 101 KB
+[epg-build] country Peru: 10/141 channels with programmes, 523 programmes, 122 KB
+[epg-build] country Philippines: 5/11 channels with programmes, 171 programmes, 50 KB
+[epg-build] country Poland: 58/125 channels with programmes, 4080 programmes, 1259 KB
+[epg-build] country Portugal: 16/50 channels with programmes, 718 programmes, 180 KB
+[epg-build] country Puerto_Rico: 1/27 channels with programmes, 42 programmes, 10 KB
+[epg-build] country Qatar: 13/61 channels with programmes, 494 programmes, 164 KB
+[epg-build] country Republic_of_the_Congo: 0/2 channels with programmes, 0 programmes, 0 KB
+[epg-build] country Romania: 101/197 channels with programmes, 7000 programmes, 1346 KB
+[epg-build] country Russia: 32/320 channels with programmes, 2732 programmes, 1590 KB
+[epg-build] country Rwanda: 0/9 channels with programmes, 0 programmes, 1 KB
+[epg-build] country Saint_Kitts_and_Nevis: 0/1 channels with programmes, 0 programmes, 0 KB
+[epg-build] country Saint_Lucia: 0/2 channels with programmes, 0 programmes, 0 KB
+[epg-build] country Saudi_Arabia: 5/59 channels with programmes, 136 programmes, 45 KB
+[epg-build] country Senegal: 0/7 channels with programmes, 0 programmes, 1 KB
+[epg-build] country Serbia: 12/28 channels with programmes, 827 programmes, 123 KB
+[epg-build] country Sierra_Leone: 0/1 channels with programmes, 0 programmes, 0 KB
+[epg-build] country Singapore: 7/25 channels with programmes, 531 programmes, 260 KB
+[epg-build] country Sint_Maarten: 0/5 channels with programmes, 0 programmes, 1 KB
+[epg-build] country Slovakia: 22/47 channels with programmes, 4176 programmes, 933 KB
+[epg-build] country Slovenia: 3/4 channels with programmes, 220 programmes, 128 KB
+[epg-build] country Somalia: 0/5 channels with programmes, 0 programmes, 0 KB
+[epg-build] country South_Africa: 8/17 channels with programmes, 382 programmes, 153 KB
+[epg-build] country South_Korea: 72/209 channels with programmes, 2511 programmes, 1336 KB
+[epg-build] country South_Sudan: 0/1 channels with programmes, 0 programmes, 0 KB
+[epg-build] country Spain: 45/531 channels with programmes, 2395 programmes, 573 KB
+[epg-build] country Sri_Lanka: 1/7 channels with programmes, 14 programmes, 6 KB
+[epg-build] country Sudan: 0/3 channels with programmes, 0 programmes, 0 KB
+[epg-build] country Suriname: 0/2 channels with programmes, 0 programmes, 0 KB
+[epg-build] country Sweden: 28/287 channels with programmes, 1125 programmes, 242 KB
+[epg-build] country Switzerland: 9/218 channels with programmes, 706 programmes, 228 KB
+[epg-build] country Syria: 1/11 channels with programmes, 14 programmes, 5 KB
+[epg-build] country Taiwan: 2/14 channels with programmes, 182 programmes, 72 KB
+[epg-build] country Tajikistan: 0/3 channels with programmes, 0 programmes, 0 KB
+[epg-build] country Tanzania: 0/3 channels with programmes, 0 programmes, 0 KB
+[epg-build] country Thailand: 2/66 channels with programmes, 115 programmes, 32 KB
+[epg-build] country Togo: 0/7 channels with programmes, 0 programmes, 1 KB
+[epg-build] country Trinidad_and_Tobago: 1/7 channels with programmes, 39 programmes, 7 KB
+[epg-build] country Tunisia: 1/10 channels with programmes, 14 programmes, 4 KB
+[epg-build] country Turkey: 40/156 channels with programmes, 2824 programmes, 581 KB
+[epg-build] country Turkmenistan: 0/8 channels with programmes, 0 programmes, 1 KB
+[epg-build] country UK: 103/524 channels with programmes, 7097 programmes, 2711 KB
+[epg-build] country USA: 1196/2727 channels with programmes, 47518 programmes, 28295 KB
+[epg-build] country Uganda: 1/17 channels with programmes, 68 programmes, 26 KB
+[epg-build] country Ukraine: 7/90 channels with programmes, 494 programmes, 154 KB
+[epg-build] country United_Arab_Emirates: 34/67 channels with programmes, 2166 programmes, 1253 KB
+[epg-build] country Uruguay: 1/10 channels with programmes, 36 programmes, 7 KB
+[epg-build] country Uzbekistan: 2/22 channels with programmes, 53 programmes, 17 KB
+[epg-build] country Vatican_City: 1/1 channels with programmes, 55 programmes, 10 KB
+[epg-build] country Venezuela: 1/56 channels with programmes, 102 programmes, 57 KB
+[epg-build] country Vietnam: 50/87 channels with programmes, 1515 programmes, 338 KB
+[epg-build] country Western_Sahara: 0/1 channels with programmes, 0 programmes, 0 KB
+[epg-build] country Yemen: 0/7 channels with programmes, 0 programmes, 1 KB
+[epg-build] country Zimbabwe: 0/1 channels with programmes, 0 programmes, 0 KB
+[epg-build] 3692/15690 playlist channels have a guide (23.5%), 109954 programmes, 109/361 guides merged
+[epg-build] country guides published: 180/180
+[epg-build] link: https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/PremiumTV.xml
+[epg-build] wrote playlists/checks/epg-build.json
+[epg-build] wrote playlists/checks/EPG-BUILD.md
+epg_build exit=0
 
-===== done ===== (denmark=2 update_m3u=0) =====
+===== done (denmark=0 epg_build=0) =====

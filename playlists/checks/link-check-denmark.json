@@ -1,0 +1,160 @@
+{
+  "run_id": "20261223T172348Z-2557",
+  "label": "denmark confirmed-dead patch (2026-12-23 agent order)",
+  "started_utc": "2026-12-23T17:23:48Z",
+  "finished_utc": "2026-12-23T17:23:52Z",
+  "duration_seconds": 3.4,
+  "deep": true,
+  "playlist_count": 1,
+  "entry_count": 11,
+  "unique_links": 11,
+  "workers": 8,
+  "timeout": 10.0,
+  "retries": 1,
+  "per_playlist": {
+    "/home/runner/work/PremiumTV/PremiumTV/playlists/countries/Denmark.m3u": {
+      "file": "playlists/countries/Denmark.m3u",
+      "entries": 11,
+      "counts": {
+        "working": 6,
+        "offline": 4,
+        "unreachable": 0,
+        "blocked": 1,
+        "unsupported": 0,
+        "invalid": 0,
+        "unchecked": 0
+      },
+      "dead": [
+        {
+          "name": "TV 2/Nord",
+          "url": "http://grevsen.dk/live/catchuptv/catchuptv/14.m3u8",
+          "group": "International",
+          "status": "offline",
+          "reason": "playlist only, dns lookup failed",
+          "http_status": 200,
+          "content_type": "application/x-mpegurl",
+          "bytes": 632,
+          "kind": "hls-variant (3599 kbps)",
+          "variant": "http://grevsen.dk/DRTV/63a52dee09ebf4f2f3a3a1208fef7e62/tv2nord.dk/s32.m3u8",
+          "variant_retried": false,
+          "segment_ok": false,
+          "elapsed": 2.13
+        },
+        {
+          "name": "TV 2/\u00d8st",
+          "url": "http://grevsen.dk/live/catchuptv/catchuptv/16.m3u8",
+          "group": "International",
+          "status": "offline",
+          "reason": "playlist only, dns lookup failed",
+          "http_status": 200,
+          "content_type": "application/x-mpegurl",
+          "bytes": 631,
+          "kind": "hls-variant (10476 kbps)",
+          "variant": "http://grevsen.dk/DRTV/279ce5a5ad6c404b03751cda2e6ea68a/tveast.dk/s32.m3u8",
+          "variant_retried": false,
+          "segment_ok": false,
+          "elapsed": 2.158
+        },
+        {
+          "name": "TV 2/\u00d8stjylland",
+          "url": "http://grevsen.dk/live/catchuptv/catchuptv/17.m3u8",
+          "group": "International",
+          "status": "offline",
+          "reason": "playlist only, dns lookup failed",
+          "http_status": 200,
+          "content_type": "application/x-mpegurl",
+          "bytes": 816,
+          "kind": "hls-variant (1896 kbps)",
+          "variant": "http://grevsen.dk/DRTV/afb104cd0a9610adf833d6ce29a4e82f/tv2oj.dk/s32.m3u8",
+          "variant_retried": false,
+          "segment_ok": false,
+          "elapsed": 2.107
+        },
+        {
+          "name": "TV/Midt-Vest",
+          "url": "http://grevsen.dk/live/catchuptv/catchuptv/13.m3u8",
+          "group": "International",
+          "status": "offline",
+          "reason": "playlist only, dns lookup failed",
+          "http_status": 200,
+          "content_type": "application/x-mpegurl",
+          "bytes": 1036,
+          "kind": "hls-variant (8755 kbps)",
+          "variant": "http://grevsen.dk/DRTV/458d4fc9ce5bd237df384da71bfa49f6/tvmidtvest.dk/s32.m3u8",
+          "variant_retried": false,
+          "segment_ok": false,
+          "elapsed": 1.873
+        }
+      ]
+    }
+  },
+  "totals": {
+    "working": 6,
+    "offline": 4,
+    "unreachable": 0,
+    "blocked": 1,
+    "unsupported": 0,
+    "invalid": 0,
+    "unchecked": 0
+  },
+  "host_failures": {
+    "grevsen.dk": {
+      "offline": 4,
+      "unreachable": 0
+    }
+  },
+  "patch": {
+    "patched_files": [
+      {
+        "file": "/home/runner/work/PremiumTV/PremiumTV/playlists/countries/Denmark.m3u",
+        "entries_before": 11,
+        "entries_after": 7,
+        "removed": 4,
+        "ratio": 0.3636
+      }
+    ],
+    "skipped_files": [],
+    "removed_total": 4,
+    "removed": [
+      {
+        "name": "TV 2/Nord",
+        "url": "http://grevsen.dk/live/catchuptv/catchuptv/14.m3u8",
+        "status": "offline",
+        "reason": "playlist only, dns lookup failed",
+        "file": "Denmark.m3u"
+      },
+      {
+        "name": "TV 2/\u00d8st",
+        "url": "http://grevsen.dk/live/catchuptv/catchuptv/16.m3u8",
+        "status": "offline",
+        "reason": "playlist only, dns lookup failed",
+        "file": "Denmark.m3u"
+      },
+      {
+        "name": "TV 2/\u00d8stjylland",
+        "url": "http://grevsen.dk/live/catchuptv/catchuptv/17.m3u8",
+        "status": "offline",
+        "reason": "playlist only, dns lookup failed",
+        "file": "Denmark.m3u"
+      },
+      {
+        "name": "TV/Midt-Vest",
+        "url": "http://grevsen.dk/live/catchuptv/catchuptv/13.m3u8",
+        "status": "offline",
+        "reason": "playlist only, dns lookup failed",
+        "file": "Denmark.m3u"
+      }
+    ],
+    "aborted": false,
+    "abort_reason": "",
+    "reported_only": [],
+    "working_ratio": 0.5455,
+    "regrouped": 0,
+    "quarantine": {
+      "file": "playlists/checks/quarantine.json",
+      "count": 1333,
+      "days": 7.0
+    },
+    "edit_log": "playlists/logs/link-check-edits.txt"
+  }
+}
