@@ -308,17 +308,23 @@ def fetch(url: str, headers: dict, timeout: float, limit: int = PLAYLIST_READ_BY
             final_url = response.geturl() or url
             return {"ok": True, "status": status, "content_type": content_type,
                     "body": body, "bytes": len(body), "elapsed": time.time() - started,
-                    "error": "", "url": final_url}
+                    "error": "", "url": final_url,
+                    # Response headers travel with the result: the embed check
+                    # reads X-Frame-Options / CSP frame-ancestors from them.
+                    "headers": dict(response.headers or {})}
     except urllib.error.HTTPError as exc:
+        error_headers = dict(getattr(exc, "headers", None) or {})
         try:
             exc.close()
         except Exception:  # noqa: BLE001
             pass
         return {"ok": False, "status": int(exc.code), "content_type": "", "body": b"",
-                "bytes": 0, "elapsed": time.time() - started, "error": f"HTTP {exc.code}"}
+                "bytes": 0, "elapsed": time.time() - started, "error": f"HTTP {exc.code}",
+                "headers": error_headers}
     except Exception as exc:  # noqa: BLE001 - network classification happens below
         return {"ok": False, "status": 0, "content_type": "", "body": b"", "bytes": 0,
-                "elapsed": time.time() - started, "error": _error_reason(exc), "exception": exc}
+                "elapsed": time.time() - started, "error": _error_reason(exc), "exception": exc,
+                "headers": {}}
 
 
 def _error_reason(exc: Exception) -> str:
@@ -834,6 +840,169 @@ def run_checks(loaded: dict, workers: int, per_host_workers: int, timeout: float
     return results, {}
 
 
+# --------------------------------------------------------------------------- #
+# Embed pages (live-TV backup channels)
+# --------------------------------------------------------------------------- #
+# An embed channel is an HTML player page, not a stream: it has no m3u8 to
+# probe, so it gets its own status family and its own checks. It also never
+# appears in a playlist (playlists/embed-channels.json only), which is why
+# none of these statuses feed the patcher or the quarantine.
+EMBED_WORKING = "embed-working"
+EMBED_OFFLINE = "embed-offline"
+EMBED_UNREACHABLE = "embed-unreachable"
+EMBED_BLOCKED = "embed-blocked"
+EMBED_INVALID = "embed-invalid"
+DEFAULT_EMBED_PATH = ROOT / "playlists" / "embed-channels.json"
+
+
+def load_embed_targets(path: Path | None = None) -> list[dict]:
+    """Embed pages from ``playlists/embed-channels.json`` (never a playlist).
+
+    The scraper does not read that file - these are iframe pages with no
+    stream to scrape - so the checker picks them up here instead.
+    """
+    path = path or DEFAULT_EMBED_PATH
+    if not path.is_file():
+        return []
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return []
+    if not isinstance(data, dict):
+        return []
+    targets = []
+    for entry in data.get("channels") or []:
+        if not isinstance(entry, dict) or not entry.get("embed"):
+            continue
+        targets.append({
+            "id": entry.get("id") or "",
+            "name": entry.get("name") or entry.get("id") or entry["embed"],
+            "url": entry["embed"],
+            "group": entry.get("group") or "Other",
+            "provider": entry.get("provider") or "",
+            "backup_for": entry.get("backup_for"),
+        })
+    return targets
+
+
+def _frame_denial(headers: dict) -> str:
+    """Non-empty when the response headers refuse to frame this page."""
+    xfo = (headers.get("X-Frame-Options") or "").strip().lower().replace("_", "-")
+    if xfo == "deny":
+        return "X-Frame-Options: deny"
+    if xfo == "sameorigin":
+        return "X-Frame-Options: sameorigin"
+    csp = (headers.get("Content-Security-Policy")
+           or headers.get("content-security-policy") or "")
+    match = re.search(r"frame-ancestors([^;]*)", csp, re.IGNORECASE)
+    if not match:
+        return ""
+    value = match.group(1).strip().lower()
+    # Allowed when the policy plainly admits any https origin (or anything at
+    # all). 'self' only, or a fixed origin list, refuses the player page.
+    if "*" in value or "https:" in value:
+        return ""
+    if value in ("", "'none'"):
+        return "frame-ancestors " + (value or "empty")
+    return f"Content-Security-Policy frame-ancestors{value}"
+
+
+def verify_embed(name: str, url: str, group: str, timeout: float, retries: int,
+                 host_limiter: scraper.HostLimiter | None = None) -> dict:
+    """Classify one embed page. Never raises.
+
+    The contract (2026-12-23 order): HTTP 200, the page contains a player or
+    iframe, and the response does not deny framing - no m3u8 probe. Statuses
+    stay in the embed-* family so the report lists them apart from streams.
+    """
+    result = {
+        "name": name, "url": url, "group": group, "kind": "embed",
+        "status": EMBED_UNREACHABLE, "reason": "", "http_status": 0,
+        "content_type": "", "bytes": 0, "frameable": False, "elapsed": 0.0,
+    }
+    url = (url or "").strip()
+    if not url or any(ch.isspace() for ch in url):
+        result.update(status=EMBED_INVALID, reason="empty or malformed URL")
+        return result
+    parsed = urllib.parse.urlsplit(url)
+    if parsed.scheme.lower() not in ("http", "https") or not parsed.netloc:
+        result.update(status=EMBED_INVALID, reason="not an http(s) URL")
+        return result
+    attempts = max(0, retries) + 1
+    last_error = ""
+    for _attempt in range(attempts):
+        semaphore = host_limiter.semaphore_for(url) if host_limiter else None
+        if semaphore:
+            semaphore.acquire()
+        try:
+            response = fetch(url, {}, timeout)
+        finally:
+            if semaphore:
+                semaphore.release()
+        result["elapsed"] = round(response.get("elapsed", 0.0), 3)
+        result["http_status"] = response["status"]
+        result["content_type"] = response["content_type"]
+        headers = response.get("headers") or {}
+        if not response["ok"]:
+            code = response["status"]
+            if code in (401, 403, 451):
+                result.update(status=EMBED_BLOCKED,
+                              reason=f"HTTP {code} (auth or geo-block)")
+                return result
+            if code and 400 <= code < 500:
+                result.update(status=EMBED_OFFLINE, reason=f"HTTP {code}")
+                return result
+            last_error = response.get("error") or "network error"
+            continue
+        lower = (response.get("body") or b"").decode("utf-8", "replace").lower()
+        denial = _frame_denial(headers)
+        if denial:
+            result.update(status=EMBED_BLOCKED,
+                          reason=f"framing refused: {denial}", frameable=False)
+            return result
+        if "<iframe" not in lower and "player" not in lower:
+            result.update(status=EMBED_OFFLINE, frameable=True,
+                          reason="HTTP 200 but no player or iframe in the page")
+            return result
+        result.update(status=EMBED_WORKING, reason="", frameable=True)
+        return result
+    result.update(status=EMBED_UNREACHABLE,
+                  reason=last_error or "no response after retries")
+    return result
+
+
+def check_embeds(targets: list, workers: int, timeout: float,
+                 retries: int) -> list[dict]:
+    """Verify every embed page concurrently; sorted for a stable report."""
+    if not targets:
+        return []
+    host_limiter = scraper.HostLimiter(max(1, workers))
+    results: list[dict] = []
+    with cf.ThreadPoolExecutor(max_workers=max(1, workers)) as pool:
+        by_future = {
+            pool.submit(verify_embed, target["name"], target["url"],
+                        target["group"], timeout, retries, host_limiter): target
+            for target in targets
+        }
+        for future in cf.as_completed(by_future):
+            target = by_future[future]
+            try:
+                row = future.result()
+            except Exception as exc:  # noqa: BLE001 - never lose the whole run
+                row = {"name": target["name"], "url": target["url"],
+                       "group": target["group"], "kind": "embed",
+                       "status": EMBED_UNREACHABLE,
+                       "reason": f"checker error: {type(exc).__name__}",
+                       "http_status": 0, "content_type": "", "bytes": 0,
+                       "frameable": False, "elapsed": 0.0}
+            row["id"] = target.get("id", "")
+            row["provider"] = target.get("provider", "")
+            row["backup_for"] = target.get("backup_for")
+            results.append(row)
+    return sorted(results, key=lambda row: (row.get("group") or "",
+                                            row.get("name") or ""))
+
+
 def summarize(loaded: dict, results: dict) -> dict:
     per_playlist = {}
     totals = {"working": 0, "offline": 0, "unreachable": 0, "blocked": 0,
@@ -1019,6 +1188,28 @@ def write_reports(out_dir: Path, report: dict, suffix: str = "") -> list:
         if totals.get(status):
             lines.append(f"| {status} | {totals[status]} | {totals[status] / total_links:.1%} "
                          f"| {meaning[status]} |")
+    embeds = report.get("embeds") or {}
+    if embeds.get("checked"):
+        lines += ["", "## Embed pages", "",
+                  "Live-TV backup channels (`playlists/embed-channels.json`): "
+                  "fetched as pages, not streams - HTTP 200, a player/iframe in "
+                  "the page, and no framing refusal. Never patched: they are "
+                  "not in any playlist.", "",
+                  "| Channel | Provider | Status | HTTP | Frameable | Reason |",
+                  "|---|---|---|---:|---|---|"]
+        for row in embeds.get("results", []):
+            lines.append(
+                f"| {row.get('name', '')} | {row.get('provider', '') or '—'} | "
+                f"{row.get('status', '')} | {row.get('http_status', 0)} | "
+                f"{'yes' if row.get('frameable') else 'no'} | "
+                f"{row.get('reason') or '—'} |")
+        lines += ["",
+                  f"- Embed totals: **{embeds.get('working', 0)} working**, "
+                  f"{embeds.get('offline', 0)} offline, "
+                  f"{embeds.get('unreachable', 0)} unreachable, "
+                  f"{embeds.get('blocked', 0)} blocked, "
+                  f"{embeds.get('invalid', 0)} invalid "
+                  f"(of {embeds.get('checked', 0)} checked)."]
     lines += ["", "## Per playlist", "",
               "| Playlist | Entries | Working | Offline | Unreachable | Blocked | Other |",
               "|---|---:|---:|---:|---:|---:|---:|"]
@@ -1244,6 +1435,8 @@ def main(argv=None) -> int:
     results, _ = run_checks(loaded, args.workers, args.per_host_workers, args.timeout,
                             args.retries, args.deep)
     summary = summarize(loaded, results)
+    embed_results = check_embeds(load_embed_targets(), args.workers,
+                                 args.timeout, args.retries)
     finished = dt.datetime.now(dt.timezone.utc)
     report = {
         "run_id": f"{started.strftime('%Y%m%dT%H%M%S')}Z-{os.getpid()}",
@@ -1260,6 +1453,16 @@ def main(argv=None) -> int:
         "timeout": args.timeout,
         "retries": args.retries,
         **summary,
+        "embeds": {
+            "checked": len(embed_results),
+            "working": sum(1 for r in embed_results if r["status"] == EMBED_WORKING),
+            "offline": sum(1 for r in embed_results if r["status"] == EMBED_OFFLINE),
+            "unreachable": sum(1 for r in embed_results
+                               if r["status"] == EMBED_UNREACHABLE),
+            "blocked": sum(1 for r in embed_results if r["status"] == EMBED_BLOCKED),
+            "invalid": sum(1 for r in embed_results if r["status"] == EMBED_INVALID),
+            "results": embed_results,
+        },
     }
     if args.patch:
         report["patch"] = patch_playlists(
@@ -1278,9 +1481,12 @@ def main(argv=None) -> int:
                 display_path(append_edit_log(out_dir, report, report["patch"])))
     written = write_reports(out_dir, report, args.report_suffix)
     totals = report["totals"]
+    embeds = report.get("embeds") or {}
     log(f"[check] done in {report['duration_seconds']}s: "
         f"working={totals.get('working', 0)} offline={totals.get('offline', 0)} "
-        f"unreachable={totals.get('unreachable', 0)} blocked={totals.get('blocked', 0)}")
+        f"unreachable={totals.get('unreachable', 0)} blocked={totals.get('blocked', 0)} "
+        f"| embeds: checked={embeds.get('checked', 0)} "
+        f"working={embeds.get('working', 0)}")
     for path in written:
         log(f"[check] wrote {path}")
     return 0

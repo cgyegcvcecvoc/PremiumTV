@@ -38,6 +38,27 @@ def dump(path: Path, value) -> None:
     path.with_suffix(path.suffix + ".gz").write_bytes(gzip.compress(data, mtime=0))
 
 
+def load_embed_channels() -> list[dict]:
+    """Live-TV backup embed channels (playlists/embed-channels.json).
+
+    The scraper never reads that file - these pages are iframes, not streams,
+    and Android cannot frame them - so the web build is the only place that
+    merges them in: onto the direct channel they back up, or as their own
+    row when ``backup_for`` is null (a channel with no direct stream at all).
+    """
+    path = ROOT / "playlists" / "embed-channels.json"
+    if not path.is_file():
+        return []
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return []
+    if not isinstance(data, dict):
+        return []
+    return [c for c in data.get("channels") or []
+            if isinstance(c, dict) and c.get("embed") and c.get("name")]
+
+
 def read_jsonl(path: Path) -> list[dict]:
     return [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines() if line]
 
@@ -60,6 +81,45 @@ def build(out: Path, scope: str = "usa") -> dict:
             raise ValueError("The web library is empty")
         if any(not c.get("name") or not c.get("url", "").startswith(("https://", "http://")) for c in channels):
             raise ValueError("Invalid channel in source bundle")
+        # Live-TV backup embeds: attach the iframe page to the channel it
+        # backs up (the player tries the direct stream first and falls back
+        # to this), or publish it as its own row when backup_for is null.
+        embeds = load_embed_channels()
+        by_name = {c.get("name"): c for c in channels}
+        for entry in embeds:
+            fields = {
+                "embed": entry["embed"],
+                "embed_kind": entry.get("embed_kind") or "iframe",
+                "provider": entry.get("provider") or "",
+                "backup_for": entry.get("backup_for"),
+            }
+            if entry.get("backup_for"):
+                target = by_name.get(entry["backup_for"])
+                if target is not None:
+                    target.update(fields)
+                # The direct channel is gone: the backup goes with it rather
+                # than publishing an orphan embed row.
+                continue
+            if any(c.get("name") == entry["name"] for c in channels):
+                continue
+            row = {
+                "id": entry.get("id") or "",
+                "name": entry["name"],
+                "url": entry["embed"],
+                "group": entry.get("group") or "Sports",
+                "logo": entry.get("logo") or "",
+                **fields,
+            }
+            channels.append(row)
+            group = next((g for g in groups if g.get("name") == row["group"]), None)
+            if group is not None:
+                group["count"] = int(group.get("count") or 0) + 1
+            else:
+                groups.append({"name": row["group"], "count": 1})
+        # Standalone embed rows join the library after build_bundle computed
+        # its counts, so keep the meta totals in step with channels/groups.
+        meta["channel_count"] = len(channels)
+        meta["group_count"] = len(groups)
         extras = {key: meta.pop(key, {}) for key in ("team_logos", "live_schedule", "vod_catalog")}
         if out.exists():
             shutil.rmtree(out)

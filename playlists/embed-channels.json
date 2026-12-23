@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "note": [
+    "Live-TV backup embed channels (playlists/vod/EMBEDS.md, 2026-12-23 rule",
+    "change). Every embed is an HTTPS iframe of a provider page sampled from",
+    "livelive24.com by docs/SOURCE-HUNT-2026-12-23-livelive24.md: the page",
+    "loaded, carried no X-Frame-Options and no frame-ancestors restriction,",
+    "and exposes no direct stream of its own. backup_for names the direct-",
+    "stream channel this entry backs up (null = standalone, no direct stream",
+    "exists - e.g. NFL RedZone has zero published feeds). The scraper never",
+    "reads this file; web/tools/build.py merges it into the web library and",
+    "scripts/build_site_data.py carries it in the site payload. Android's",
+    "ExoPlayer cannot frame a page, so build_bundle.py never reads it either.",
+    "The NFLNETWORK display name is the source catalogue's mislabel (it says",
+    "'NHL Network USA' for id=NFLNETWORK); when the backup_for row matches,",
+    "the merged row keeps the direct channel's own name so the wrong label",
+    "never renders."
+  ],
+  "channels": [
+    {
+      "id": "NFLREDZONE",
+      "name": "NFL RedZone USA",
+      "group": "Sports",
+      "logo": "",
+      "embed": "https://livelive24.com/live24tv.html?id=NFLREDZONE",
+      "embed_kind": "iframe",
+      "provider": "livelive24",
+      "backup_for": null
+    },
+    {
+      "id": "NFLNETWORK",
+      "name": "NHL Network USA",
+      "group": "Sports",
+      "logo": "https://logos.json.schedulesdirect.org/stationLogos/s34710_dark_360w_270h.png",
+      "embed": "https://livelive24.com/live24tv.html?id=NFLNETWORK",
+      "embed_kind": "iframe",
+      "provider": "livelive24",
+      "backup_for": "NFL Network"
+    },
+    {
+      "id": "CBSSPORTSNETWORK",
+      "name": "CBS SPORTS NETWORK",
+      "group": "Sports",
+      "logo": "https://logos.json.schedulesdirect.org/stationLogos/s59250_dark_360w_270h.png",
+      "embed": "https://livelive24.com/live24tv.html?id=CBSSPORTSNETWORK",
+      "embed_kind": "iframe",
+      "provider": "livelive24",
+      "backup_for": "CBS Sports Network"
+    },
+    {
+      "id": "skysportsaction",
+      "name": "Sky Sports Action",
+      "group": "Sports",
+      "logo": "",
+      "embed": "https://livelive24.com/live24tv.html?id=skysportsaction",
+      "embed_kind": "iframe",
+      "provider": "livelive24",
+      "backup_for": null,
+      "note": "The catalogue publishes this id twice (also as 'Sky Sports NFL'); this row uses the UK record's name. No direct feed is published (docs/NFL-STATUS-2026-12-23.md)."
+    }
+  ]
+}

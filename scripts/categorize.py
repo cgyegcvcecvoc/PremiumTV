@@ -1360,6 +1360,12 @@ SINGLETON_FOLDS: dict[str, str] = {
     "int. américa": "International",
     "indian bangla": "International",
     "nz": "Oceania",
+    # The 2026-12-23 deep link check removed a dead S4C spare and left one
+    # feed alone in "UK Backups" while dozens of primaries kept the UK shelf.
+    # Like the communities above, a lone UK entry files on Europe, so the
+    # spare joins Europe Backups instead of spending a one-channel rail row
+    # (issue #211).
+    "uk": "Europe",
     "andalucía": "Europe",
     "canarias": "Europe",
     "cantabria": "Europe",

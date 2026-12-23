@@ -130,7 +130,11 @@
     queue = [],
     serverIndex = 0,
     current = null,
-    playerSerial = 0;
+    playerSerial = 0,
+    // True only while an iframe owns the stage (live-TV backup embeds): the
+    // transport, the "Open original" target and the report url all follow the
+    // surface actually on screen, not merely a channel that has an embed.
+    embedActive = false;
   let expanded = false,
     lastProgressSave = 0,
     sleepDeadline = Number(S.read(S.KEYS.sleep, 0)) || 0;
@@ -957,16 +961,20 @@
     renderChannels();
   }
   // ---- HTML embeds -------------------------------------------------------
-  // A Movies & Shows entry can publish an embed (an iframe player) next to its
-  // direct MP4. The web player opens the embed first because it needs no CORS,
-  // no codec support and no range requests, and falls back to the streams the
-  // video element can read. Everything below keeps the two paths inside the
-  // same stage, the same transport and the same close path.
+  // A channel can carry an embed (an iframe player) beside its direct stream.
+  // For a live-TV backup channel (playlists/vod/EMBEDS.md) the direct stream
+  // always goes first and the embed takes the stage only when no stream plays
+  // - or immediately, when the channel has no direct stream at all (an
+  // embed-only row such as NFL RedZone, whose url is the embed page). An old
+  // Movies & Shows row with only an embed keeps working the same way. The two
+  // paths stay inside the same stage, the same transport and the same close
+  // path; embedActive is what tells them apart.
   function embedHost() {
     return $("player-embed");
   }
   function clearEmbed() {
     const host = embedHost();
+    embedActive = false;
     if (!host) return;
     // Dropping the nodes is what stops audio in a frame we are discarding;
     // hiding it alone would leave it playing behind the video.
@@ -1019,6 +1027,7 @@
     clearEmbed();
     host.appendChild(node);
     host.hidden = false;
+    embedActive = true;
     video.hidden = true;
     $("player-loading").hidden = true;
     $("player-gesture").hidden = true;
@@ -1032,14 +1041,19 @@
     const serial = ++playerSerial;
     lastProgressSave = 0;
     $("player-error").hidden = true;
-    // An embed owns the stage until the player is closed or another server is
-    // chosen; a normal stream takes the stage back.
-    if ((source.embed || source.embed_html) && playEmbed(source)) {
+    // An embed owns the stage only when the channel has no direct stream to
+    // try (url is the embed page itself) - a backup channel with a working
+    // url plays its stream first and falls back to the embed in advanceServer
+    // when every server fails.
+    const embedOnly =
+      Boolean(source.embed || source.embed_html) &&
+      (!source.url || source.url === source.embed);
+    if (embedOnly && playEmbed(source)) {
       renderPlayerMeta();
       $("player-browser-note").hidden = false;
       $("player-browser-note").textContent =
         (source.provider ? source.provider + " embed" : "Embedded player") +
-        " · use the controls inside the picture. Next server plays the direct stream.";
+        " · use the controls inside the picture.";
       syncTransport();
       return;
     }
@@ -1154,6 +1168,28 @@
   function advanceServer(auto) {
     if (!queue.length) return;
     if (auto && serverIndex + 1 >= queue.length) {
+      // A live-TV backup channel: when every direct server failed, the embed
+      // takes the stage instead of giving up. The dead walk is NOT recorded
+      // here - the channel is still watchable through its embed, so it must
+      // not be hidden from the grid for seven days.
+      if (
+        current &&
+        (current.embed || current.embed_html) &&
+        current.url !== current.embed &&
+        !embedActive &&
+        playEmbed(current)
+      ) {
+        renderPlayerMeta();
+        $("player-error").hidden = true;
+        $("player-browser-note").hidden = false;
+        $("player-browser-note").textContent =
+          "Every direct server failed — playing the " +
+          (current.provider ? current.provider + " embed" : "embedded player") +
+          " instead. Use the controls inside the picture.";
+        syncTransport();
+        toast("Direct servers failed. Trying the embedded player…");
+        return;
+      }
       if (!current.vod) {
         // Remember the whole failed walk, not just the last feed, so the next
         // open does not lead with a URL the player already exhausted.
@@ -1191,8 +1227,13 @@
       $("player-next").disabled =
       $("player-next-error").disabled =
         queue.length < 2;
-    // For an embed the "original" is the provider's own player page.
-    const target = current.embed || current.url || "";
+    // While an iframe owns the stage the "original" is the provider's own
+    // player page; with a direct stream on screen (or before either starts)
+    // it is the stream itself.
+    const target =
+      embedActive && current.embed
+        ? current.embed
+        : current.url || current.embed || "";
     $("player-original").href = /^https?:\/\//i.test(target) ? target : "#";
     $("player-favorite").hidden = Boolean(current.vod);
     const fav = P.isFavorite(favorites, P.keyFor(current));
@@ -1219,7 +1260,9 @@
   function syncTransport(info) {
     if (!current) return;
     const video = player.element,
-      embedded = Boolean(current.embed || current.embed_html),
+      // Only an iframe that is actually on stage hides the transport: a
+      // backup channel whose direct stream is playing keeps every control.
+      embedded = embedActive,
       finite = Boolean(
         current.vod &&
           !embedded &&
@@ -1299,8 +1342,9 @@
   function saveCurrentProgress() {
     // An embed keeps its own clock: the page cannot read a position out of a
     // cross-origin iframe, and guessing one would leave a wrong "Resume at"
-    // badge on the card. Only the direct stream records a position.
-    if (current && current.vod && !current.embed && !current.embed_html)
+    // badge on the card. Only the direct stream records a position, and never
+    // while an iframe owns the stage.
+    if (current && current.vod && !embedActive && !current.embed && !current.embed_html)
       S.savePosition(
         current.id,
         player.element.currentTime,
@@ -1585,7 +1629,10 @@
       const result = await window.PremiumReport.submit({
         channel: current.name,
         group: current.group,
-        url: current.embed || current.url || "",
+        url:
+          embedActive && current.embed
+            ? current.embed
+            : current.url || current.embed || "",
         serverIndex,
         serverCount: queue.length,
         error: $("player-error-text").textContent,

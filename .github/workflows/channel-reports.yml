@@ -54,15 +54,19 @@ jobs:
           {
             echo "### Channel report intake"
             echo ""
+            # The heredoc body and its PY terminator must sit at column 0 of
+            # the script (the YAML block's own indent): an indented PY never
+            # closes the heredoc, bash dies with a parse error before a single
+            # command runs, and the step exits 2 with no output at all.
             python3 - <<'PY'
-            import json
-            data = json.load(open("report-intake.json"))
-            print(f"- checked: **{data['checked']}**")
-            print(f"- fixed and closed: **{data['resolved']}**")
-            print(f"- still open: **{data['open']}**")
-            print(f"- skipped (no report block): **{data['skipped']}**")
-            for item in data["issues"]:
-                state = "fixed" if item["resolved"] else "open"
-                print(f"- #{item['issue']} {item['channel']}: {state} — {item['reason']}")
-            PY
+          import json
+          data = json.load(open("report-intake.json"))
+          print(f"- checked: **{data['checked']}**")
+          print(f"- fixed and closed: **{data['resolved']}**")
+          print(f"- still open: **{data['open']}**")
+          print(f"- skipped (no report block): **{data['skipped']}**")
+          for item in data["issues"]:
+              state = "fixed" if item["resolved"] else "open"
+              print(f"- #{item['issue']} {item['channel']}: {state} — {item['reason']}")
+          PY
           } >> "$GITHUB_STEP_SUMMARY"

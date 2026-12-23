@@ -428,6 +428,18 @@
       ],
       "mirror_note": "The identical file is fetched from jsDelivr when raw.githubusercontent.com does not answer; a run that used a backup address says so in its report.",
       "note": "LG Channels US, generated from LG's own channel API by BuddyChewChew/lg-playlist-generator and rebuilt every six hours. Measured 2026-12-04: 200 entries in 18 groups, 34 channel names no published playlist carried, and 8 of 8 deep-probed feeds produced media. The project also publishes a matching XMLTV guide (lg_channels_us.xml, 200 channels), now listed in epg_sources.fixed, so this is the first provider source whose guide comes from the same generator as its playlist."
+    },
+    {
+      "name": "iptv-com",
+      "type": "m3u",
+      "enabled": true,
+      "url": "https://raw.githubusercontent.com/iptv-com/iptv/HEAD/lists/world.m3u",
+      "github": {
+        "repo": "iptv-com/iptv",
+        "path": "lists/world.m3u",
+        "ref": "HEAD"
+      },
+      "note": "1214-entry world list, committed daily, 12/12 sample worked and 10 URLs were new to the corpus when added 2026-12-23 (docs/SOURCE-HUNT-2026-12-23-fresh-m3u.md)."
     }
   ],
   "priority_channels": {
@@ -681,6 +693,13 @@
         "type": "m3u",
         "url": "https://raw.githubusercontent.com/felixiptv/streams/main/playlist.m3u",
         "note": "felixiptv/streams (ZeroStreams) publishes validated live HLS feeds with clean event titles and alternate feeds. Measured on 2026-11-27: 51 entries and 51 URLs, all 51 new to this corpus, mostly motorsport, baseball and basketball events. Its status.json was last written 2026-10-19, so the repository's refresh claim is not proven by that file; the monthly discovery engine's sample check is what decides, and nothing is promoted unless it answers."
+      },
+      {
+        "name": "xN1ckuz/OpenIPTVItaly",
+        "enabled": true,
+        "type": "m3u",
+        "url": "https://raw.githubusercontent.com/xN1ckuz/OpenIPTVItaly/HEAD/playlist.m3u",
+        "note": "New URLs but a stale file (last commit 2026-11-08) and a 4-working/6-geo-blocked sample, added 2026-12-23 as a discovery candidate: sampled monthly, promoted only if its commits resume (docs/SOURCE-HUNT-2026-12-23-fresh-m3u.md)."
       }
     ],
     "github_search": {
