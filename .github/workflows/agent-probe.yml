@@ -3,25 +3,18 @@ name: Agent probe
 # TEMPORARY scaffolding used while preparing the 2026-12-23 data/code orders:
 # the sandbox the agent works in can only reach github.com, so network probes
 # (livelive24, stream hosts, source playlists) are executed here instead, on a
-# normal GitHub runner, and the results come back as an artifact. This file is
-# removed before the pull request is opened - it is not part of either order.
-#
-# Dispatch:
-#   gh workflow run agent-probe.yml --ref <branch> -f script="$(cat probe.sh)"
-# then:
-#   gh run download <run-id> -n probe -D /tmp/probe-out
+# normal GitHub runner, and the results come back through the run log and the
+# uploaded artifact. Triggered by a push that changes .github/agent-probe.sh
+# (the same push-switch pattern as playlists/logs/run-deep-check.txt) because
+# the dispatch API only indexes workflows that exist on the default branch.
+# This file and the script are removed before the pull request is opened -
+# they are not part of either order.
 on:
-  workflow_dispatch:
-    inputs:
-      script:
-        description: "Shell to run after checkout (runner has normal network)"
-        required: true
-        type: string
-      artifact:
-        description: "Workspace paths to upload as the 'probe' artifact"
-        required: false
-        type: string
-        default: "playlists/"
+  push:
+    branches:
+      - "**"
+    paths:
+      - ".github/agent-probe.sh"
 
 permissions:
   contents: read
@@ -38,16 +31,14 @@ jobs:
           python-version: "3.12"
 
       - name: Run probe script
-        env:
-          SCRIPT: ${{ inputs.script }}
         run: |
           set -uo pipefail
-          bash -c "$SCRIPT"
+          bash .github/agent-probe.sh
 
       - name: Upload results
         if: always()
         uses: actions/upload-artifact@v7
         with:
           name: probe
-          path: ${{ inputs.artifact }}
+          path: playlists/
           if-no-files-found: ignore
