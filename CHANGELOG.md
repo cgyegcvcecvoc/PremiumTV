@@ -10,6 +10,14 @@ This GitHub file is the short index. The detailed Doc and the append-only [`play
 > [Atom feed](https://cgyegcvcecvoc.github.io/PremiumTV/data/feed.xml) show it.
 > If the site does not show a change, the generator was not re-run.
 
+## 2026-12-22 — Source audit (VERSION remains 1.1.41)
+
+- Network probe to VipoTV returned HTTP `000` (`SSL_ERROR_SYSCALL`); VipoTV inspection and Xumo/Whale TV+/STIRR replacement measurements are BLOCKED-NETWORK. No speculative feeds were added.
+
+- Ran `scripts/source_audit.py --probe 6` and `scripts/source_verification.py check`; recorded the full measurement in `docs/SOURCE-AUDIT-2026-12-22.md`. The audit host reported 0/N for all deep samples, so health is inconclusive; verification recorded zero demotions.
+- VipoTV and replacement feeds could not be fetched from this environment's restricted outbound network. No speculative source or playlist was added. The audit documents the evidence gap and deferred measurements.
+- Confirmed `VERSION` is 1.1.41; no version bump.
+
 ## 2026-12-20 — Version 1.1.41: Live events restored
 
 - **The Live Events tab was empty in the 1.1.40 installers.** The 1.1.40 release was built from merge commit `574178577`, whose `playlists/live/USA.m3u` had no game feeds and whose `playlists/live-schedule.json` had zero fixtures (`live/USA.m3u` held one `Chef vs Chef` channel only). The deep checks on 19–20 Dec had pruned expiry-dead live-event feeds, and the scheduled scrapes that would have added fresh games were blocked by the failing offline test. A fresh scrape on 20 Dec (run `50658815855`, publish `b13264066`) restored 21 event entries/17 fixtures, and the 13:40 catch-up (`51551ec00`, run `20261220T182852Z-3059`) restored 32 entries/27 fixtures; the rebuilt web bundle from that tree carries all 32 event channels and 27 schedule games.
