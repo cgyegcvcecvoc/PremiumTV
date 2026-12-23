@@ -601,9 +601,9 @@
     {
       "name": "gradetv",
       "type": "website",
-      "enabled": true,
+      "enabled": false,
       "url": "https://gradetv.net/",
-      "note": "Grade TV (iptv-org Providers discussion #769) is a browser catalogue and M3U exporter over the iptv-org channel data - its ids are iptv-org ids such as 00sReplay.us and 3ABNEnglish.us - so it duplicates the iptv-org source already configured. Checked for reachability only and never imported."
+      "note": "Retired 2026-12-23: the site returned HTTP 402 Payment Required (last probed 2026-12-22), and it was only a reference check that duplicates the configured iptv-org source (it is a browser catalogue and M3U exporter over the iptv-org channel data, with iptv-org ids such as 00sReplay.us and 3ABNEnglish.us). It was checked for reachability only and never imported; with no unique coverage and a paywall error on every run it is disabled instead of adding a recurring failure. See docs/SOURCE-HUNT-2026-12-23.md."
     },
     {
       "name": "broadcast-atlas",

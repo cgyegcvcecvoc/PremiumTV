@@ -1,52 +1,59 @@
 {
   "schema": 1,
-  "generated_utc": "2026-12-23T13:38:01Z",
-  "entries": 5,
-  "fixtures": 5,
+  "generated_utc": "2026-12-22T12:58:17Z",
+  "entries": 11,
+  "fixtures": 11,
   "non_fixture_entries": 0,
   "non_fixture_working": 0,
   "non_fixture_dropped": 0,
-  "working_entries": 0,
-  "published_entries": 0,
-  "published_fixtures": 0,
-  "refused_fixtures": 5,
-  "dropped_entries": 5,
+  "working_entries": 5,
+  "published_entries": 5,
+  "published_fixtures": 5,
+  "refused_fixtures": 6,
+  "dropped_entries": 6,
   "dropped_403": 0,
-  "dropped_404": 5,
-  "dropped_other": 0,
+  "dropped_404": 0,
+  "dropped_other": 6,
   "dropped_retired": 0,
   "status_counts": {
-    "offline": 5
+    "offline": 6,
+    "working": 5
   },
   "refused": [
     {
-      "key": "nbabasketball|brooklynnets|portlandtrailblazers",
-      "title": "Brooklyn Nets vs. Portland Trail Blazers",
+      "key": "nbabasketball|denvernuggets|losangelesclippers",
+      "title": "Los Angeles Clippers vs. Denver Nuggets",
       "sport": "NBA Basketball",
       "entries": 1
     },
     {
-      "key": "nbabasketball|charlottehornets|philadelphia76ers",
-      "title": "Charlotte Hornets vs. Philadelphia 76ers",
+      "key": "nbabasketball|indianapacers|losangeleslakers",
+      "title": "Los Angeles Lakers vs. Indiana Pacers",
       "sport": "NBA Basketball",
       "entries": 1
     },
     {
-      "key": "nbabasketball|chicagobulls|miamiheat",
-      "title": "Miami Heat vs. Chicago Bulls",
-      "sport": "NBA Basketball",
+      "key": "nhlhockey|floridapanthers|stlouisblues",
+      "title": "Florida Panthers vs. St Louis Blues",
+      "sport": "NHL Hockey",
       "entries": 1
     },
     {
-      "key": "nbabasketball|memphisgrizzlies|neworleanspelicans",
-      "title": "New Orleans Pelicans vs. Memphis Grizzlies",
-      "sport": "NBA Basketball",
+      "key": "nhlhockey|columbusbluejackets|philadelphiaflyers",
+      "title": "Philadelphia Flyers vs. Columbus Blue Jackets",
+      "sport": "NHL Hockey",
       "entries": 1
     },
     {
-      "key": "nbabasketball|orlandomagic|sacramentokings",
-      "title": "Orlando Magic vs. Sacramento Kings",
-      "sport": "NBA Basketball",
+      "key": "nhlhockey|utahmammoth|vancouvercanucks",
+      "title": "Vancouver Canucks vs. Utah Mammoth",
+      "sport": "NHL Hockey",
+      "entries": 1
+    },
+    {
+      "key": "nhlhockey|carolinahurricanes|vegasgoldenknights",
+      "title": "Vegas Golden Knights vs. Carolina Hurricanes",
+      "sport": "NHL Hockey",
       "entries": 1
     }
   ],
@@ -90,6 +97,48 @@
           "reason": "HTTP 404",
           "segment_ok": null,
           "kind": ""
+        }
+      ]
+    },
+    {
+      "key": "nbabasketball|denvernuggets|losangelesclippers",
+      "title": "Los Angeles Clippers vs. Denver Nuggets",
+      "sport": "NBA Basketball",
+      "entries": 1,
+      "working": 0,
+      "refused": true,
+      "feeds": [
+        {
+          "name": "[NBA Basketball] Los Angeles Clippers vs Denver Nuggets 2 (FAWA)",
+          "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/a5cd77bf-6265-4636-a29f-22965b1d3c5f/master.m3u8",
+          "sha256": "1327fdf5b5b9a491521e83d585ae19adba4b253b516290b21353c3448084d3d6",
+          "status": "offline",
+          "outcome": "dropped_other",
+          "http_status": 200,
+          "reason": "empty HLS playlist",
+          "segment_ok": null,
+          "kind": "empty HLS playlist"
+        }
+      ]
+    },
+    {
+      "key": "nbabasketball|indianapacers|losangeleslakers",
+      "title": "Los Angeles Lakers vs. Indiana Pacers",
+      "sport": "NBA Basketball",
+      "entries": 1,
+      "working": 0,
+      "refused": true,
+      "feeds": [
+        {
+          "name": "[NBA Basketball] Los Angeles Lakers vs Indiana Pacers 2 (FAWA)",
+          "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/98bd8cec-38fa-4e66-8528-b3cd054ed0ba/master.m3u8",
+          "sha256": "c035437475489372658121b0c0cfa18195091e9db9fee1f823766b584295a979",
+          "status": "offline",
+          "outcome": "dropped_other",
+          "http_status": 200,
+          "reason": "empty HLS playlist",
+          "segment_ok": null,
+          "kind": "empty HLS playlist"
         }
       ]
     },
@@ -155,32 +204,101 @@
           "kind": ""
         }
       ]
+    },
+    {
+      "key": "nhlhockey|floridapanthers|stlouisblues",
+      "title": "Florida Panthers vs. St Louis Blues",
+      "sport": "NHL Hockey",
+      "entries": 1,
+      "working": 0,
+      "refused": true,
+      "feeds": [
+        {
+          "name": "[NHL Hockey] Florida Panthers vs St Louis Blues (FAWA)",
+          "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/bd047ffd-fb9a-4f24-9b97-809e5183e5c3/master.m3u8",
+          "sha256": "e33642fe10fef639daff42c96968b226acf69765b770a82d91a2cfd6f78564fc",
+          "status": "offline",
+          "outcome": "dropped_other",
+          "http_status": 200,
+          "reason": "empty HLS playlist",
+          "segment_ok": null,
+          "kind": "empty HLS playlist"
+        }
+      ]
+    },
+    {
+      "key": "nhlhockey|columbusbluejackets|philadelphiaflyers",
+      "title": "Philadelphia Flyers vs. Columbus Blue Jackets",
+      "sport": "NHL Hockey",
+      "entries": 1,
+      "working": 0,
+      "refused": true,
+      "feeds": [
+        {
+          "name": "[NHL Hockey] Philadelphia Flyers vs Columbus Blue Jackets (FAWA)",
+          "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/80d08aee-6f47-4e7e-b7e1-165fe1a7429c/master.m3u8",
+          "sha256": "14e73c97282668fde3332edb43b6cda8da1080ad183d2393bd8d7d473020416a",
+          "status": "offline",
+          "outcome": "dropped_other",
+          "http_status": 200,
+          "reason": "empty HLS playlist",
+          "segment_ok": null,
+          "kind": "empty HLS playlist"
+        }
+      ]
+    },
+    {
+      "key": "nhlhockey|utahmammoth|vancouvercanucks",
+      "title": "Vancouver Canucks vs. Utah Mammoth",
+      "sport": "NHL Hockey",
+      "entries": 1,
+      "working": 0,
+      "refused": true,
+      "feeds": [
+        {
+          "name": "[NHL Hockey] Vancouver Canucks vs Utah Mammoth (FAWA)",
+          "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/1e583425-b3bd-4de2-aa2c-0bb935b3e12b/master.m3u8",
+          "sha256": "cd9ae6023e9f84f897534f1892f173c7afed0962924cb98bd774cc766b638a70",
+          "status": "offline",
+          "outcome": "dropped_other",
+          "http_status": 200,
+          "reason": "empty HLS playlist",
+          "segment_ok": null,
+          "kind": "empty HLS playlist"
+        }
+      ]
+    },
+    {
+      "key": "nhlhockey|carolinahurricanes|vegasgoldenknights",
+      "title": "Vegas Golden Knights vs. Carolina Hurricanes",
+      "sport": "NHL Hockey",
+      "entries": 1,
+      "working": 0,
+      "refused": true,
+      "feeds": [
+        {
+          "name": "[NHL Hockey] Vegas Golden Knights vs Carolina Hurricanes (FAWA)",
+          "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/d5f19e46-3848-42d2-b317-030b28c196f2/master.m3u8",
+          "sha256": "202134169ba76fbb41cb7fa323a3dca20e142c5e42108a77ac64250252d4952d",
+          "status": "offline",
+          "outcome": "dropped_other",
+          "http_status": 200,
+          "reason": "empty HLS playlist",
+          "segment_ok": null,
+          "kind": "empty HLS playlist"
+        }
+      ]
     }
   ],
   "singleton_feeds": [],
   "dropped_event_url_sha256": [
-    "15913c9d547a17174d838f07f2f4947aa7a73d13e61522d279d0518e5ee4ae40",
-    "7704338e4ebbd9a3e330bf5082f9f611153f6ca3e4d109f29ab4776d20542258",
-    "a3c6b438f6f1db81e3ecbc12b9b876a51619dee12beb528c7cd1c06e19cafe37",
-    "d75a94e7bed76f59903fdd95b5be1cf6c67a2e3d56727f4489cea86ccf0fe350",
-    "ed2093f17cda1c13cd0356e91eda722b23e836827bc9feab16aa4a72182d70bb"
+    "1327fdf5b5b9a491521e83d585ae19adba4b253b516290b21353c3448084d3d6",
+    "14e73c97282668fde3332edb43b6cda8da1080ad183d2393bd8d7d473020416a",
+    "202134169ba76fbb41cb7fa323a3dca20e142c5e42108a77ac64250252d4952d",
+    "c035437475489372658121b0c0cfa18195091e9db9fee1f823766b584295a979",
+    "cd9ae6023e9f84f897534f1892f173c7afed0962924cb98bd774cc766b638a70",
+    "e33642fe10fef639daff42c96968b226acf69765b770a82d91a2cfd6f78564fc"
   ],
   "retired_event_url_sha256": [],
-  "newly_retired_event_url_sha256": [
-    "15913c9d547a17174d838f07f2f4947aa7a73d13e61522d279d0518e5ee4ae40",
-    "7704338e4ebbd9a3e330bf5082f9f611153f6ca3e4d109f29ab4776d20542258",
-    "a3c6b438f6f1db81e3ecbc12b9b876a51619dee12beb528c7cd1c06e19cafe37",
-    "d75a94e7bed76f59903fdd95b5be1cf6c67a2e3d56727f4489cea86ccf0fe350",
-    "ed2093f17cda1c13cd0356e91eda722b23e836827bc9feab16aa4a72182d70bb"
-  ],
-  "playlist_entries": 20071,
-  "playlist": "playlists/PremiumTV.m3u",
-  "applied": true,
-  "derived": [
-    {
-      "file": "playlists/live/USA.m3u",
-      "removed": 5,
-      "entries": 4373
-    }
-  ]
+  "newly_retired_event_url_sha256": []
 }

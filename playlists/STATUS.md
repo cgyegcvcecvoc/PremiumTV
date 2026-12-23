@@ -534,3 +534,9 @@ All confirmed working channels are separated by country into [`playlists/countri
 - 6165 links could not be confirmed after retries (see unverified details).
 - 3253 links returned a confirmed failure (see dead details).
 - This run started +4h 42m after its scheduled time (2026-12-22T08:07:00Z); GitHub's scheduler delayed it. The schedule guard (.github/workflows/schedule-guard.yml) now catches up on delayed or dropped slots.
+
+## Report notes (2026-12-23)
+
+- **Three optional sources are still `not_configured`:** `eja-tv-feed` (`EJA_M3U_URL`), `stepdaddylivehd-instance` (`STEPDADDYLIVEHD_PLAYLIST_URL`) and `dlive-sx-feed` (`DLIVE_M3U_URL`). Each one is skipped and reported until its GitHub Actions secret holds an authorized direct M3U URL; this is expected, not a scrape failure. The reference checks behind the last two (StepDaddyLiveHD and dlive.sx) were retired on 2026-12-16. See `docs/SOURCE-HUNT-2026-12-23.md`.
+- **`localnow` is no longer pending:** the 2026-12-04 source audit marked it pending until its first scrape. The 2026-12-22 scrape fetched 542 entries (537 confirmed working, 1 dead, 4 throttled); 538 of its 542 URLs are in `PremiumTV.m3u`. The old pending note is superseded.
+- **`gradetv` reference check retired:** `https://gradetv.net/` returned HTTP 402 Payment Required (2026-12-22). It is a reference check only and duplicates the configured `iptv-org` source, so it is disabled in `sources.json` and no longer adds a run issue.

@@ -1,43 +1,25 @@
 # Live-event pre-publish gate
 
-- **Playlist:** `playlists/PremiumTV.m3u`
-- **Run:** 2026-12-23T13:38:01Z
-- **Entries / fixtures:** 5 / 5
-- **Working:** 0
+- **Playlist:** `playlists/PremiumTV.m3u` (2026-12-22 scrape gate record)
+- **Run:** 2026-12-22T12:58:17Z
+- **Entries / fixtures:** 11 / 11
+- **Working:** 5
 - **Non-matchup event feeds:** 0 (0 working)
-- **Dropped:** 5 (403: 0, 404/410: 5, other: 0, retired: 0)
-- **Publishable fixtures:** 0
-- **Refused fixtures (no working feed):** 5
+- **Dropped:** 6 (403: 0, 404/410: 0, other: 6, retired: 0)
+- **Publishable fixtures:** 5
+- **Refused fixtures (no working feed):** 6
 
 ## Refused fixtures
 
-| Fixture | Sport | Entries |
-|---|---|---:|
-| Brooklyn Nets vs. Portland Trail Blazers | NBA Basketball | 1 |
-| Charlotte Hornets vs. Philadelphia 76ers | NBA Basketball | 1 |
-| Miami Heat vs. Chicago Bulls | NBA Basketball | 1 |
-| New Orleans Pelicans vs. Memphis Grizzlies | NBA Basketball | 1 |
-| Orlando Magic vs. Sacramento Kings | NBA Basketball | 1 |
-
-## Dropped fixture entries
-
-| Fixture | Feed | Outcome | HTTP | Reason |
-|---|---|---|---:|---|
-| Brooklyn Nets vs. Portland Trail Blazers | [NBA Basketball] Brooklyn Nets vs Portland Trail Blazers 1 (FAWA) | dropped_404 | 404 | HTTP 404 |
-| Charlotte Hornets vs. Philadelphia 76ers | [NBA Basketball] Charlotte Hornets vs Philadelphia 76ers 1 (FAWA) | dropped_404 | 404 | HTTP 404 |
-| Miami Heat vs. Chicago Bulls | [NBA Basketball] Miami Heat vs Chicago Bulls 1 (FAWA) | dropped_404 | 404 | HTTP 404 |
-| New Orleans Pelicans vs. Memphis Grizzlies | [NBA Basketball] New Orleans Pelicans vs Memphis Grizzlies 1 (FAWA) | dropped_404 | 404 | HTTP 404 |
-| Orlando Magic vs. Sacramento Kings | [NBA Basketball] Orlando Magic vs Sacramento Kings 1 (FAWA) | dropped_404 | 404 | HTTP 404 |
-
-## Derived playlists synchronized
-
-| Playlist | Removed | Entries left |
-|---|---:|---:|
-| playlists/live/USA.m3u | 5 | 4373 |
+- **Los Angeles Clippers vs. Denver Nuggets** (`nbabasketball|denvernuggets|losangelesclippers`, NBA Basketball, 1 entry)
+- **Los Angeles Lakers vs. Indiana Pacers** (`nbabasketball|indianapacers|losangeleslakers`, NBA Basketball, 1 entry)
+- **Florida Panthers vs. St Louis Blues** (`nhlhockey|floridapanthers|stlouisblues`, NHL Hockey, 1 entry)
+- **Philadelphia Flyers vs. Columbus Blue Jackets** (`nhlhockey|columbusbluejackets|philadelphiaflyers`, NHL Hockey, 1 entry)
+- **Vancouver Canucks vs. Utah Mammoth** (`nhlhockey|utahmammoth|vancouvercanucks`, NHL Hockey, 1 entry)
+- **Vegas Golden Knights vs. Carolina Hurricanes** (`nhlhockey|carolinahurricanes|vegasgoldenknights`, NHL Hockey, 1 entry)
 
 ## Interpretation
 
 - Every entry was re-tested with its own `#EXTVLCOPT` headers and a deep HLS variant/media-segment probe.
 - Only `working` feeds are publishable. A fixture with zero working feeds is refused entirely; no entry from it is published.
-- 403 and 404/410 are counted separately because they are conclusive; other probe failures are also withheld rather than published unverified.
-- Confirmed 403/404/410 hashes are retired permanently and are withheld without probing if a later scrape re-adds the URL.
+- The six refused fixtures had offline feeds (empty HLS playlist) at the 2026-12-22T12:58Z scrape; their refusal records come from `playlists/report.json` and are logged here in `live-event-gate.json`.
