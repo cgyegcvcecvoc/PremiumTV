@@ -1,5 +1,17 @@
 [
  {
+  "id": "2026-12-22",
+  "date": "2026-12-22",
+  "title": "Source audit (VERSION remains 1.1.41)",
+  "body_md": "- Network probe to VipoTV returned HTTP `000` (`SSL_ERROR_SYSCALL`); VipoTV inspection and Xumo/Whale TV+/STIRR replacement measurements are BLOCKED-NETWORK. No speculative feeds were added.\n\n- Ran `scripts/source_audit.py --probe 6` and `scripts/source_verification.py check`; recorded the full measurement in `docs/SOURCE-AUDIT-2026-12-22.md`. The audit host reported 0/N for all deep samples, so health is inconclusive; verification recorded zero demotions.\n- VipoTV and replacement feeds could not be fetched from this environment's restricted outbound network. No speculative source or playlist was added. The audit documents the evidence gap and deferred measurements.\n- Confirmed `VERSION` is 1.1.41; no version bump.",
+  "bullets": [
+   "Network probe to VipoTV returned HTTP `000` (`SSL_ERROR_SYSCALL`); VipoTV inspection and Xumo/Whale TV+/STIRR replacement measurements are BLOCKED-NETWORK. No speculative feeds were added.",
+   "Ran `scripts/source_audit.py --probe 6` and `scripts/source_verification.py check`; recorded the full measurement in `docs/SOURCE-AUDIT-2026-12-22.md`. The audit host reported 0/N for all deep samples, so health is inconclusive; verification recorded zero demotions.",
+   "VipoTV and replacement feeds could not be fetched from this environment's restricted outbound network. No speculative source or playlist was added. The audit documents the evidence gap and deferred measurements.",
+   "Confirmed `VERSION` is 1.1.41; no version bump."
+  ]
+ },
+ {
   "id": "2026-12-20",
   "date": "2026-12-20",
   "title": "Version 1.1.41: Live events restored",

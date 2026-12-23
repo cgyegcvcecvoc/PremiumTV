@@ -4,8 +4,15 @@
   <id>https://cgyegcvcecvoc.github.io/PremiumTV/data/feed.xml</id>
   <link rel="self" href="https://cgyegcvcecvoc.github.io/PremiumTV/data/feed.xml"/>
   <link rel="alternate" href="https://github.com/cgyegcvcecvoc/PremiumTV/blob/main/CHANGELOG.md"/>
-  <updated>2026-12-20T12:00:00Z</updated>
+  <updated>2026-12-22T12:00:00Z</updated>
   <subtitle>Every change recorded in the PremiumTV repository: playlist fixes, app releases, and site updates.</subtitle>
+  <entry>
+    <title>Source audit (VERSION remains 1.1.41)</title>
+    <id>urn:premiumtv1:changelog:2026-12-22:source-audit-version-remains-1-1-41</id>
+    <link href="https://github.com/cgyegcvcecvoc/PremiumTV/blob/main/CHANGELOG.md"/>
+    <updated>2026-12-22T12:00:00Z</updated>
+    <summary>Network probe to VipoTV returned HTTP `000` (`SSL_ERROR_SYSCALL`); VipoTV inspection and Xumo/Whale TV+/STIRR replacement measurements are BLOCKED-NETWORK. No speculative feeds were added. Ran `scripts/source_audit.py --probe 6` and `scripts/source_verification.py check`; recorded the full measurement in `docs/SOURCE-AUDIT-2026-12-22.md`. The audit host reported 0/N for all deep samples, so health is inconclusive; verification recorded zero demotions. VipoTV and replacement feeds could not be fetched from this environment's restricted outbound network. No speculative source or playlist was add</summary>
+  </entry>
   <entry>
     <title>Version 1.1.41: Live events restored</title>
     <id>urn:premiumtv1:changelog:2026-12-20:version-1-1-41-live-events-restored</id>

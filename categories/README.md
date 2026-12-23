@@ -1,6 +1,6 @@
 # Category shelf
 
-- **Shelf rebuilt:** 2026-12-23 17:40 UTC (2026-12-23 12:40 PM EST) — _scheduled guide build_
+- **Shelf rebuilt:** 2026-12-23 22:17 UTC (2026-12-23 05:17 PM EST) — _category shelf_
 - **Sources:** [`playlists/PremiumTV.m3u`](../playlists/PremiumTV.m3u) for `All/`, [`playlists/live/USA.m3u`](../playlists/live/USA.m3u) for `USA.m3u` and `USA/`
 - **Order:** Sports -> Lifestyle -> Fox Channels -> CBS -> NBC -> NBC Sports Channels -> Cartoons -> PBS -> Game Shows (each followed by its own Backups group), then the long tail by size, `Other` last — the published order from `scripts/categorize.py`.
 - **One entry per channel:** a channel's spare feeds sit right after it in its `<category> Backups` group, best quality first.
@@ -32,7 +32,7 @@ Every file here is a slice of an already published playlist: same channels, same
 | 17 | Game Shows | 15 | [`Game_Shows.m3u`](USA/Game_Shows.m3u) |
 | 18 | Game Shows Backups | 35 | [`Game_Shows_Backups.m3u`](USA/Game_Shows_Backups.m3u) |
 | 19 | United States | 664 | [`United_States.m3u`](USA/United_States.m3u) |
-| 20 | United States Backups | 152 | [`United_States_Backups.m3u`](USA/United_States_Backups.m3u) |
+| 20 | United States Backups | 153 | [`United_States_Backups.m3u`](USA/United_States_Backups.m3u) |
 | 21 | Movies | 243 | [`Movies.m3u`](USA/Movies.m3u) |
 | 22 | Movies Backups | 193 | [`Movies_Backups.m3u`](USA/Movies_Backups.m3u) |
 | 23 | Entertainment | 151 | [`Entertainment.m3u`](USA/Entertainment.m3u) |
