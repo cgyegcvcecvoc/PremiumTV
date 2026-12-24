@@ -1439,6 +1439,28 @@ def _singleton_destination(group: str, counts: collections.Counter) -> str | Non
     return bucket
 
 
+def _promote_orphan_spare(channel, primaries: set) -> str | None:
+    """Turn a lone spare with no primary left into the channel itself.
+
+    Returns the primary shelf it now sits on, or None when a primary with the
+    same display name still exists (the spare has something to fail over from).
+    """
+    display = clean_display_name(_get(channel, "name"))
+    if not display or display.casefold() in primaries:
+        return None
+    category = classify(display, "", channel.attrs.get("tvg-id", ""),
+                        _get(channel, "url"), country_of(channel)) or OTHER
+    if is_backup_group(category):
+        category = OTHER
+    channel.name = display
+    channel.category = category
+    channel.attrs["group-title"] = category
+    tvg_name = channel.attrs.get("tvg-name")
+    if tvg_name:
+        channel.attrs["tvg-name"] = clean_display_name(tvg_name)
+    return category
+
+
 def fold_singleton_groups(channels: list) -> list[tuple[str, str]]:
     """Fold one-channel upstream labels onto a parent shelf or the Other bucket.
 
@@ -1457,12 +1479,30 @@ def fold_singleton_groups(channels: list) -> list[tuple[str, str]]:
     """
     counts = category_counts(channels)
     moved: list[tuple[str, str]] = []
+    primaries = {
+        clean_display_name(_get(channel, "name")).casefold()
+        for channel in channels
+        if not _BACKUP_TAG.search(_get(channel, "name"))
+    }
     for channel in channels:
         group = channel.attrs.get("group-title", OTHER)
         if counts.get(group) != 1:
             continue
         if group == OTHER or is_app_notice(channel):
             continue
+        if group == backup_group(OTHER):
+            # A spare fails over to a primary. When the primary has left the
+            # playlist (a dead feed dropped by the link check) the spare is the
+            # only way to watch the channel, so it becomes the primary instead
+            # of shipping alone in the Other Backups bucket, which viewers
+            # never see because a spare is only shown under its own channel.
+            promoted = _promote_orphan_spare(channel, primaries)
+            if promoted:
+                counts[group] -= 1
+                counts[promoted] = counts.get(promoted, 0) + 1
+                moved.append((group, promoted))
+                primaries.add(clean_display_name(_get(channel, "name")).casefold())
+                continue
         destination = _singleton_destination(group, counts)
         if not destination:
             continue
