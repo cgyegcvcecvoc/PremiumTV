@@ -1,11 +1,11 @@
 # Live-event reliability audit
 
-- **Scrape snapshot:** 2026-12-24T13:49:10Z
-- **Scrape run:** `20261224T133846Z-3042` — health check completed
+- **Scrape snapshot:** 2026-12-24T14:19:49Z
+- **Scrape run:** `20261224T141006Z-3323` — health check completed
 - **Exact-URL evidence:** available
 - **Policy:** 3 confirmed, distinct feeds per fixture (two primaries + one dedicated backup), across at least 2 origin families
-- **Fixtures meeting policy:** 0/7
-- **Fixtures with a redundancy deficit:** 7
+- **Fixtures meeting policy:** 0/6
+- **Fixtures with a redundancy deficit:** 6
 
 > Duplicate URLs count once. Provider labels, origin families, and ingest source files are reported separately; a mirror of the same feed is never padded into another backup.
 
@@ -15,7 +15,6 @@
 | Melbourne Renegades vs. Hobart Hurricanes (Cricket BBL) | 1/1 | 1/2 | 0/1 | 1 | FAWA | doms9 | **DEFICIT** |
 | Gaziantep vs. Balikesirspor (Soccer) | 1/1 | 1/2 | 0/1 | 1 | FAWA | doms9 | **DEFICIT** |
 | Goztepe vs. Corum (Soccer) | 1/1 | 1/2 | 0/1 | 1 | FAWA | doms9 | **DEFICIT** |
-| Lamphun Warrior vs. Ratchaburi (Soccer) | 1/1 | 1/2 | 0/1 | 1 | FAWA | doms9 | **DEFICIT** |
 | Al Nasr vs. Khorfakkan (UAE League) | 1/1 | 1/2 | 0/1 | 1 | FAWA | doms9 | **DEFICIT** |
 | Jake Paul vs. Cedric Doumbe (UFC / MMA) | 1/1 | 1/2 | 0/1 | 1 | STRMGATE | doms9 | **DEFICIT** |
 
@@ -25,7 +24,6 @@
 - **Melbourne Renegades vs. Hobart Hurricanes** — needs 1 more confirmed primary feed(s); needs 1 more confirmed dedicated backup feed(s); needs 1 more independent origin family/families.
 - **Gaziantep vs. Balikesirspor** — needs 1 more confirmed primary feed(s); needs 1 more confirmed dedicated backup feed(s); needs 1 more independent origin family/families.
 - **Goztepe vs. Corum** — needs 1 more confirmed primary feed(s); needs 1 more confirmed dedicated backup feed(s); needs 1 more independent origin family/families.
-- **Lamphun Warrior vs. Ratchaburi** — needs 1 more confirmed primary feed(s); needs 1 more confirmed dedicated backup feed(s); needs 1 more independent origin family/families.
 - **Al Nasr vs. Khorfakkan** — needs 1 more confirmed primary feed(s); needs 1 more confirmed dedicated backup feed(s); needs 1 more independent origin family/families.
 - **Jake Paul vs. Cedric Doumbe** — needs 1 more confirmed primary feed(s); needs 1 more confirmed dedicated backup feed(s); needs 1 more independent origin family/families.
 
