@@ -25,6 +25,11 @@ from pathlib import Path
 REPO_ROOT = Path(__file__).resolve().parents[1]
 PLAYLIST = REPO_ROOT / "playlists" / "PremiumTV.m3u"
 OUT = REPO_ROOT / "playlists" / "live-schedule.json"
+# The publish gate's report (scripts/live_event_gate.py). A refused fixture has
+# its dead entries removed from the playlist, so this is the only place that
+# still knows the game exists. 1.1.43 lists it as `offline` instead of
+# dropping it from the Live Events tab.
+GATE_REPORT = REPO_ROOT / "playlists" / "checks" / "live-event-gate.json"
 
 VERSUS = re.compile(r"\s+vs\.?\s+", re.IGNORECASE)
 TRAILER = re.compile(r"\s*\|.*$")
@@ -212,10 +217,47 @@ def assign_kickoffs(events):
     )
 
 
-def build_document(text: str, existing: dict | None = None) -> dict:
+def offline_fixtures(path: Path | None = None) -> list[dict]:
+    """Fixtures the publish gate refused, as schedule games marked offline.
+
+    They have no feed left to play, so they carry `offline: true` and no
+    kickoff. The apps list them as "stream offline" and never click them.
+    """
+    source = Path(path or GATE_REPORT)
+    try:
+        document = json.loads(source.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return []
+    fixtures = []
+    for item in document.get("refused") or []:
+        key = (item or {}).get("key")
+        title = (item or {}).get("title")
+        if not key or not title:
+            continue
+        fixtures.append({
+            "sport": item.get("sport") or "Sports",
+            "league": item.get("sport") or "Sports",
+            "home": "",
+            "away": "",
+            "title": title,
+            "key": key,
+            "kickoff_utc": None,
+            "offline": True,
+        })
+    return fixtures
+
+
+def build_document(text: str, existing: dict | None = None,
+                   offline: list[dict] | None = None) -> dict:
     """Return the schedule document, preserving a data-identical timestamp."""
     events = parse_events(text)
     games = assign_kickoffs(events)
+    known = {game["key"] for game in games}
+    for fixture in offline or []:
+        if fixture["key"] not in known:
+            games.append(fixture)
+            known.add(fixture["key"])
+    games.sort(key=lambda game: game["title"])
     document = {
         "schema": 1,
         "generated_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
@@ -242,6 +284,8 @@ def main(argv: list[str] | None = None) -> int:
                         help="published M3U whose fixture names are indexed")
     parser.add_argument("--out", default=str(OUT),
                         help="schedule document to write or check")
+    parser.add_argument("--gate-report", default=str(GATE_REPORT),
+                        help="publish-gate report whose refused fixtures are listed offline")
     parser.add_argument("--check", action="store_true",
                         help="exit 1 when the published document is out of date; never write")
     args = parser.parse_args(argv)
@@ -255,7 +299,11 @@ def main(argv: list[str] | None = None) -> int:
             existing = json.loads(out.read_text(encoding="utf-8"))
         except (OSError, ValueError):
             existing = None
-    document = build_document(text, existing)
+    # The gate's refused fixtures belong to the repository playlist only. A
+    # synthetic --source (a test fixture) has no gate report of its own.
+    published = source.resolve() == PLAYLIST.resolve()
+    offline = offline_fixtures(Path(args.gate_report)) if published else []
+    document = build_document(text, existing, offline)
     wanted = render(document)
     current = out.read_text(encoding="utf-8") if out.is_file() else None
     unchanged = current == wanted

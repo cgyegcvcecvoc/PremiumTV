@@ -254,6 +254,107 @@ window.PremiumLive = (function () {
     return sections;
   }
 
+  /**
+   * How long one fixture stays on the tab after its kickoff (1.1.43).
+   * The schedule carries kickoffs, not final whistles, so this is the honest
+   * window a game is still worth showing: four hours covers a long match plus
+   * stoppage, and a game older than that is treated as ended and hidden.
+   */
+  const EVENT_WINDOW_MS = 4 * 60 * 60 * 1000;
+
+  /**
+   * Where one game stands on the tab right now.
+   * 'live' - kickoff reached (or no verified kickoff), still in the window;
+   * 'upcoming' - kickoff is still in the future; 'ended' - past the window.
+   */
+  function eventPhase(event, nowMs) {
+    const now = Number.isFinite(nowMs) ? nowMs : Date.now();
+    const kickoff = Number((event && event.kickoffMs) || 0);
+    // No verified kickoff: the scrapers list a feed that is playing now, and
+    // dropping it because the time is unknown is exactly the bug this release
+    // fixes. It is shown under Live Now.
+    if (!kickoff) return 'live';
+    if (kickoff > now) return 'upcoming';
+    return kickoff + EVENT_WINDOW_MS > now ? 'live' : 'ended';
+  }
+
+  /**
+   * Every scheduled fixture for the tab, from the playlist and the schedule.
+   *
+   * A fixture with no working feed is still a fixture: the publish gate keeps
+   * it out of the playlist but records it as `offline` in the schedule, and it
+   * is listed here with `servers: []` so the tab can say "stream offline"
+   * instead of silently dropping the game. Items are returned in playlist
+   * order of their first feed, then by title.
+   */
+  function buildSchedule(channels, scheduleDoc) {
+    const games = (scheduleDoc && scheduleDoc.games) || [];
+    const seconds = {};
+    const offline = new Set();
+    const byKey = new Map();
+    for (const game of games) {
+      if (!game || !game.key) continue;
+      byKey.set(game.key, game);
+      if (game.offline) offline.add(game.key);
+      const at = Date.parse(game.kickoff_utc || '') / 1000;
+      if (Number.isFinite(at)) seconds[game.key] = at;
+    }
+    const events = [];
+    const seen = new Set();
+    for (const section of buildSections(channels, seconds)) {
+      for (const event of section.events) {
+        seen.add(event.key);
+        events.push({
+          ...event,
+          phase: 'live',
+          offline: offline.has(event.key) || event.servers.length === 0,
+        });
+      }
+    }
+    // A fixture the gate refused has no playlist entry left, so it is rebuilt
+    // from the schedule document alone: listed, never clickable.
+    for (const [key, game] of byKey) {
+      if (seen.has(key) || !offline.has(key)) continue;
+      const at = Date.parse(game.kickoff_utc || '') / 1000;
+      events.push({
+        sport: game.sport || 'Sports',
+        title: game.title || key,
+        key,
+        servers: [],
+        kickoffMs: Number.isFinite(at) ? at * 1000 : null,
+        phase: 'live',
+        offline: true,
+      });
+    }
+    return events;
+  }
+
+  /**
+   * The tab's two time sections: "Live Now", then "Upcoming". Ended games are
+   * hidden. Each list keeps the sport order the cards were grouped in, and
+   * upcoming games run from the next kickoff forward.
+   */
+  function eventSections(events, nowMs) {
+    const now = Number.isFinite(nowMs) ? nowMs : Date.now();
+    const live = [];
+    const upcoming = [];
+    for (const event of events || []) {
+      const phase = eventPhase(event, now);
+      if (phase === 'live') live.push({ ...event, phase });
+      else if (phase === 'upcoming') upcoming.push({ ...event, phase });
+    }
+    const rank = (sport) => {
+      const index = SPORT_ORDER.indexOf(sport);
+      return index < 0 ? SPORT_ORDER.length : index;
+    };
+    live.sort((a, b) => rank(a.sport) - rank(b.sport) || a.title.localeCompare(b.title));
+    upcoming.sort((a, b) => (a.kickoffMs || 0) - (b.kickoffMs || 0) || a.title.localeCompare(b.title));
+    const sections = [];
+    if (live.length) sections.push({ phase: 'live', title: 'Live Now', events: live });
+    if (upcoming.length) sections.push({ phase: 'upcoming', title: 'Upcoming', events: upcoming });
+    return sections;
+  }
+
   /** Maps every event feed's URL to its game, for the LIVE labels. */
   function indexByChannel(channels) {
     const index = new Map();
@@ -490,10 +591,33 @@ window.PremiumLive = (function () {
     return logos[teamKey(name)] || null;
   }
 
+  /** "Mon 24 Dec · 5:45 PM GMT-5" - a kickoff with its date, for Upcoming. */
+  function kickoffDateTime(kickoffMs, timeZone) {
+    if (!kickoffMs) return '';
+    const zone = String(timeZone || '') || deviceTimeZone();
+    const options = {
+      weekday: 'short', day: 'numeric', month: 'short',
+      hour: 'numeric', minute: '2-digit',
+    };
+    if (zone) options.timeZone = zone;
+    let df;
+    try {
+      df = new Intl.DateTimeFormat(undefined, options);
+    } catch (_error) {
+      df = new Intl.DateTimeFormat(undefined, { hour: 'numeric', minute: '2-digit' });
+    }
+    return df.format(new Date(kickoffMs));
+  }
+
   return {
+    EVENT_WINDOW_MS,
     sportOfEvent,
     parseLiveEvent,
     buildSections,
+    buildSchedule,
+    eventSections,
+    eventPhase,
+    kickoffDateTime,
     indexByChannel,
     serversFor,
     baseDisplayName,

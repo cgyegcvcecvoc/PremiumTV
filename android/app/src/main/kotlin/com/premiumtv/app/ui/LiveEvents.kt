@@ -379,6 +379,51 @@ internal fun baseDisplayName(name: String): String {
     return text.replace(Regex("""\s{2,}"""), " ").trim().lowercase()
 }
 
+/**
+ * How long one fixture stays on the tab after its kickoff (1.1.43).
+ *
+ * The schedule carries kickoffs, not final whistles, so four hours is the
+ * window a game is still worth showing. Older than that is ended and hidden.
+ */
+internal const val EVENT_WINDOW_SECONDS = 4L * 60L * 60L
+
+/**
+ * Where one game stands right now (1.1.43): "live", "upcoming" or "ended".
+ * A game with no verified kickoff is listed as live: the scrapers publish a
+ * feed that is playing now, and hiding it because the time is unknown is the
+ * bug this release fixes.
+ */
+internal fun eventPhase(kickoffUtc: Long?, nowEpochSeconds: Long): String = when {
+    kickoffUtc == null || kickoffUtc <= 0 -> "live"
+    kickoffUtc > nowEpochSeconds -> "upcoming"
+    kickoffUtc + EVENT_WINDOW_SECONDS > nowEpochSeconds -> "live"
+    else -> "ended"
+}
+
+/**
+ * The tab's two time sections: "Live Now", then "Upcoming" (soonest kickoff
+ * first). Ended games are hidden. The section's [LiveEventSection.sport] holds
+ * the section title, which is what the screen draws as its heading.
+ */
+internal fun eventTimeSections(
+    events: List<LiveEvent>,
+    nowEpochSeconds: Long,
+): List<LiveEventSection> {
+    val live = events
+        .filter { eventPhase(it.kickoffUtc, nowEpochSeconds) == "live" }
+        .sortedBy { it.title.lowercase() }
+    val upcoming = events
+        .filter { eventPhase(it.kickoffUtc, nowEpochSeconds) == "upcoming" }
+        .sortedWith(compareBy({ it.kickoffUtc ?: Long.MAX_VALUE }, { it.title.lowercase() }))
+    return buildList {
+        if (live.isNotEmpty()) add(LiveEventSection("Live Now", live))
+        if (upcoming.isNotEmpty()) add(LiveEventSection("Upcoming", upcoming))
+    }
+}
+
+/** True when this game has no working feed to play: listed, not clickable. */
+internal fun LiveEvent.isOffline(): Boolean = servers.isEmpty()
+
 /** How many seconds until [kickoffUtc], or null when it is in the past or unknown. */
 internal fun secondsUntilKickoff(kickoffUtc: Long?, nowEpochSeconds: Long): Long? =
     kickoffUtc?.let { it - nowEpochSeconds }?.takeIf { it > 0 }

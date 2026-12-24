@@ -84,6 +84,8 @@
   // The same market-aware local-channel logic the native apps use, copied in
   // unchanged at build time (shared/local-channels.js).
   const local = window.PremiumLocalChannels;
+  // 1.1.43 category order and backup folding, shared with the desktop app.
+  const categories = window.PremiumCategories;
   // The Live Events clock, shared with the desktop apps (shared/live-clock.js).
   const liveClock = window.PremiumLiveClock;
   const P = personal,
@@ -318,35 +320,28 @@
     });
     return map;
   }
-  function rebuildEvents() {
-    // Event extras are lazy; until they arrive, grouping works without them.
-    const schedule = scheduleMap(library.meta.live_schedule);
-    const sections = live.buildSections(library.channels, schedule);
-    events = sections.flatMap((section) => section.events);
+  function setEvents(scheduleDoc) {
+    // 1.1.43: every scheduled fixture, including one the publish gate refused
+    // (listed as "stream offline" instead of being dropped from the tab).
+    events = live.buildSchedule(library.channels, scheduleDoc || {});
     eventIndex = new Map();
-    sections.forEach((section) =>
-      section.events.forEach((event) =>
-        event.servers.forEach((server) => eventIndex.set(server.url, event)),
-      ),
+    events.forEach((event) =>
+      event.servers.forEach((server) => eventIndex.set(server.url, event)),
     );
+    const sections = live.buildSections(library.channels, scheduleMap(scheduleDoc));
     $("live-subtitle").textContent =
       `${events.length} matchups · ${sections.length} sports · ${events.reduce((n, e) => n + e.servers.length, 0)} listed feeds`;
     $("live-empty").hidden = events.length > 0;
     if (state.tab === "live") renderLive();
+  }
+  function rebuildEvents() {
+    // Event extras are lazy; until they arrive, grouping works without them.
+    setEvents(library.meta.live_schedule);
     json("data/events.json?v=" + library.meta.build_id)
       .then((doc) => {
         library.meta.live_schedule = doc.live_schedule;
         library.meta.team_logos = doc.team_logos;
-        const mapped = scheduleMap(doc.live_schedule);
-        const sections = live.buildSections(library.channels, mapped);
-        events = sections.flatMap((s) => s.events);
-        eventIndex = new Map();
-        sections.forEach((s) =>
-          s.events.forEach((e) =>
-            e.servers.forEach((c) => eventIndex.set(c.url, e)),
-          ),
-        );
-        if (state.tab === "live") renderLive();
+        setEvents(doc.live_schedule);
       })
       .catch(() => {});
   }
@@ -399,14 +394,17 @@
   // produced the same list. Both inputs are replaced, never mutated in place
   // (loadLibrary assigns a new library, health.* returns a new Set), so holding
   // the references is enough to know the answer is still current.
-  let availableCache = { channels: null, dead: null, list: [] };
+  let availableCache = { channels: null, dead: null, categories: null, list: [] };
   function available() {
     if (
       availableCache.channels === library.channels &&
-      availableCache.dead === dead
+      availableCache.dead === dead &&
+      availableCache.categories === categories
     )
       return availableCache.list;
-    const list = health.filterChannels(library.channels, dead);
+    const healthy = health.filterChannels(library.channels, dead);
+    // 1.1.43: a backup feed is a server of its primary channel, not a row.
+    const list = categories ? categories.primaryChannels(healthy) : healthy;
     availableCache = { channels: library.channels, dead, list };
     return list;
   }
@@ -630,10 +628,28 @@
     $("channel-more").hidden = browsing || channels.length <= state.limit;
     $("channel-grid").setAttribute("aria-busy", "false");
     if (browsing) {
-      $("channel-grid").innerHTML = S.sortGroups(groups, state.sort)
-        .map(
-          (group) =>
-            `<button class="category-card" data-category="${esc(group.name)}"><span class="category-art">${icon(group.name)}</span><span class="category-text"><h3>${esc(group.name.replace(/_/g, " "))}</h3><p>${number(group.count)} channels</p></span><span class="category-arrow" aria-hidden="true">›</span></button>`,
+      // 1.1.43 order: All Channels first, Recently Watched pinned second, then
+      // every other category A-Z. A "<Category> Backups" playlist is folded
+      // into its parent and is never a category of its own.
+      const folded = categories
+        ? categories.sidebarGroups(groups)
+        : S.sortGroups(groups, state.sort);
+      const ordered = state.sort === "published" ? folded : S.sortGroups(folded, state.sort);
+      const card = (name, count, detail, attributes) =>
+        `<button class="category-card" ${attributes}><span class="category-art">${icon(name)}</span><span class="category-text"><h3>${esc(name)}</h3><p>${detail}</p></span><span class="category-arrow" aria-hidden="true">›</span></button>`;
+      $("channel-grid").innerHTML = [
+        card("All Channels", channels.length, `${number(channels.length)} channels`, 'data-all-channels'),
+        card("Recently Watched", recents.length, `${number(recents.length)} recently watched`, 'data-shelf="recent"'),
+      ]
+        .concat(
+          ordered.map((group) =>
+            card(
+              group.name.replace(/_/g, " "),
+              group.count,
+              `${number(group.count)} channels`,
+              `data-category="${esc(group.name)}"`,
+            ),
+          ),
         )
         .join("");
     } else {
@@ -716,37 +732,57 @@
     return clockWidget;
   }
 
+  /** One crest: the drawn badge, with the curated logo over it when there is one. */
+  function eventCrest(name) {
+    const colors = live.crestColorsFor(name);
+    const logoDoc = library.meta.team_logos || {};
+    const logo = live.teamLogoUrl({ team_logos: logoDoc.logos || logoDoc }, name);
+    return `<span class="team-crest" style="background:linear-gradient(145deg,${colors[0]},${colors[1]})">${esc(live.initialsFor(name))}${logo && /^https:\/\//.test(logo) ? `<img class="team-crest-img" src="${esc(logo)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : ""}</span>`;
+  }
+  /**
+   * One event card. A game the gate refused keeps its place on the tab: it is
+   * marked "stream offline" and has no play button, because there is nothing
+   * to play (1.1.43). It is never dropped.
+   */
+  function eventMarkup(event) {
+    const offline = Boolean(event.offline) || event.servers.length === 0;
+    const upcoming = event.phase === "upcoming";
+    const teams = live.teamsOf(event.title) || [event.title, ""];
+    const when = event.kickoffMs
+      ? esc(
+          upcoming
+            ? "Starts " + live.kickoffDateTime(event.kickoffMs, clockZone) +
+                " · in " + live.countdownText((event.kickoffMs - Date.now()) / 1000)
+            : "Kickoff " + live.kickoffDateTime(event.kickoffMs, clockZone),
+        )
+      : "Kickoff time not listed";
+    const status = offline
+      ? "STREAM OFFLINE"
+      : upcoming
+        ? "UPCOMING"
+        : "LISTED FEED · NOT PRE-CHECKED";
+    const action = offline
+      ? `<p class="event-offline-note">No working stream right now. This game stays listed.</p>`
+      : `<button class="button" data-event="${esc(event.key)}">▶ Try this matchup</button>`;
+    return `<article class="event-card${offline ? " offline" : ""}"${offline ? ' aria-disabled="true"' : ""}><div class="event-status${offline ? " offline" : upcoming ? " upcoming" : ""}">${status}</div><div class="event-teams"><div class="team">${eventCrest(teams[0])}<strong>${esc(teams[0])}</strong></div><span class="versus">VS</span><div class="team">${eventCrest(teams[1])}<strong>${esc(teams[1])}</strong></div></div><p class="event-kickoff" data-kickoff="${event.kickoffMs || ""}">${when} · ${event.servers.length} server${event.servers.length === 1 ? "" : "s"}</p>${action}</article>`;
+  }
   function renderLive() {
     ensureLiveClock();
-    const schedule = scheduleMap(library.meta.live_schedule);
-    const sections = live.buildSections(available(), schedule);
+    // 1.1.43: "Live Now", then "Upcoming" with the kickoff date and time.
+    // Ended games are hidden; a game with no working feed is listed offline.
+    const sections = live.eventSections(events, Date.now());
     $("live-empty").hidden = sections.length > 0;
     $("live-grid").innerHTML = sections
       .map(
         (section) =>
-          `<section class="event-section"><h2>${esc(section.sport)} <span class="muted small">· ${section.events.length}</span></h2><div class="event-grid">${section.events
-            .map((event) => {
-              const upcoming = event.kickoffMs > Date.now();
-              const teams = live.teamsOf(event.title) || [event.title, ""];
-              const crest = (name) => {
-                const colors = live.crestColorsFor(name);
-                const logoDoc = library.meta.team_logos || {};
-                const logo = live.teamLogoUrl(
-                  { team_logos: logoDoc.logos || logoDoc },
-                  name,
-                );
-                return `<span class="team-crest" style="background:linear-gradient(145deg,${colors[0]},${colors[1]})">${esc(live.initialsFor(name))}${logo && /^https:\/\//.test(logo) ? `<img class="team-crest-img" src="${esc(logo)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : ""}</span>`;
-              };
-              return `<article class="event-card"><div class="event-status${upcoming ? " upcoming" : ""}">${upcoming ? "UPCOMING" : "LISTED FEED · NOT PRE-CHECKED"}</div><div class="event-teams"><div class="team">${crest(teams[0])}<strong>${esc(teams[0])}</strong></div><span class="versus">VS</span><div class="team">${crest(teams[1])}<strong>${esc(teams[1])}</strong></div></div><p class="event-kickoff" data-kickoff="${event.kickoffMs || ""}">${event.kickoffMs ? esc((upcoming ? "Starts in " + live.countdownText((event.kickoffMs - Date.now()) / 1000) + " · " : "Listed kickoff ") + new Date(event.kickoffMs).toLocaleString([], { month: "short", day: "numeric", ...(clockZone ? { timeZone: clockZone } : {}), hour: "numeric", minute: "2-digit" })) : "Kickoff time not listed"} · ${event.servers.length} server${event.servers.length === 1 ? "" : "s"}</p><button class="button" data-event="${esc(event.key)}">▶ Try this matchup</button></article>`;
-            })
-            .join("")}</div></section>`,
+          `<section class="event-section"><h2>${esc(section.title)} <span class="muted small">· ${section.events.length}</span></h2><div class="event-grid">${section.events.map(eventMarkup).join("")}</div></section>`,
       )
       .join("");
   }
   function renderGuideControls() {
     $("guide-category").innerHTML =
       '<option value="">All categories</option>' +
-      library.groups
+      (categories ? categories.sidebarGroups(library.groups) : library.groups)
         .map((g) => `<option value="${esc(g.name)}">${esc(g.name)}</option>`)
         .join("");
   }
@@ -1220,8 +1256,10 @@
     $("player-detail").textContent = current.vod
       ? current.vodDetail || "On demand"
       : [current.group, current.country].filter(Boolean).join(" · ");
+    // 1.1.43: the small "Server 1/2" indicator, only when a backup exists.
+    const serverLabel = categories ? categories.serverLabel(serverIndex, queue.length) : "";
     $("player-server").textContent =
-      `Server ${serverIndex + 1} / ${queue.length}` +
+      (serverLabel || `Server ${serverIndex + 1} / ${queue.length}`) +
       (current.provider ? ` · ${current.provider}` : "");
     $("player-prev").disabled =
       $("player-next").disabled =
@@ -1476,6 +1514,7 @@
     if (!button) return;
     if (button.dataset.tab) setTab(button.dataset.tab);
     if (button.dataset.go) setTab(button.dataset.go);
+    if ("allChannels" in button.dataset) chooseCategory("");
     if (button.dataset.category) chooseCategory(button.dataset.category);
     if (button.dataset.shelf) chooseShelf(button.dataset.shelf);
     if (button.dataset.channel) watchKey(button.dataset.channel);

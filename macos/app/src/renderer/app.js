@@ -184,16 +184,23 @@
 
   // ------------------------------------------------------- 1.0.8 sorting
 
-  /** The sidebar's category list in the viewer's chosen order. */
+  /**
+   * The sidebar's category list (1.1.43).
+   *
+   * A "<Category> Backups" playlist is folded into its parent and never listed
+   * on its own; the published order is every remaining category A-Z, compared
+   * case-insensitively. The other sort chips still work on that folded list.
+   */
   function sortedGroups() {
-    const groups = [...(snapshot.library.groups || [])];
+    const groups = categories
+      ? categories.sidebarGroups(snapshot.library.groups || [])
+      : [...(snapshot.library.groups || [])];
     const byName = (a, b) => channelCollator.compare(a.name, b.name);
-    if (ui.categorySort === 'az') return groups.sort(byName);
     if (ui.categorySort === 'za') return groups.sort((a, b) => byName(b, a));
     if (ui.categorySort === 'big') {
       return groups.sort((a, b) => b.count - a.count || byName(a, b));
     }
-    return groups; // 'published': the order the repository publishes
+    return groups; // 'published' and 'az': A-Z, case-insensitive
   }
 
   /** The channel page's grid in the viewer's chosen order. */
@@ -255,6 +262,8 @@
   // 1.1.7 local channels: the viewer's area (location, ZIP, state or country),
   // stored on this machine and matched against the bundled station directory.
   const local = window.PremiumLocalChannels;
+  // 1.1.43 category order and backup folding, shared with the web player.
+  const categories = window.PremiumCategories;
   let localSelection = local ? local.load(window.localStorage) : null;
   // The Live Events clock (live-clock.js). The viewer's pick is remembered;
   // with no pick the device's own zone is used, and the saved local market's
@@ -374,6 +383,9 @@
     programmeIndex = buildProgrammeIndex((library && library.programmes) || []);
     const channels = (library && library.channels) || [];
     liveSections = window.PremiumLive.buildSections(channels, ui.schedule || {});
+    // 1.1.43: the tab's own list, including the fixtures the publish gate
+    // refused (listed as "stream offline" instead of being dropped).
+    ui.liveEvents = window.PremiumLive.buildSchedule(channels, ui.scheduleDoc || {});
     liveIndex = window.PremiumLive.indexByChannel(channels);
   }
 
@@ -457,9 +469,15 @@
   // -------------------------------------------------------------- rendering
 
   /** Every published channel the browser is allowed to show right now. */
+  /**
+   * The channels a viewer can browse: every primary feed, without the backup
+   * rows (1.1.43). Backup feeds stay in the library so the player can still
+   * fall through to them; they are just not rows of their own.
+   */
   function liveChannels() {
     const channels = snapshot.library.channels || [];
-    return health ? health.filterChannels(channels, deadFeeds) : channels;
+    const healthy = health ? health.filterChannels(channels, deadFeeds) : channels;
+    return categories ? categories.primaryChannels(healthy) : healthy;
   }
 
   // ------------------------------------------------------- 1.1.7 local channels
@@ -581,6 +599,16 @@
     all.addEventListener('click', () => selectCategory(null));
     els.categories.appendChild(all);
 
+    // Recently watched is pinned second at the top (1.1.43), in front of every
+    // published category, so the way back into the last channel never moves.
+    const pinnedRecent = document.createElement('button');
+    pinnedRecent.className = 'cat';
+    pinnedRecent.setAttribute('aria-current', String(ui.category === RECENT_CATEGORY));
+    pinnedRecent.innerHTML = '<span class="cat-name">◷ Recently watched</span>' +
+      `<span class="cat-count">${personal.resolve(recentKeys, snapshot.library.channels || []).length}</span>`;
+    pinnedRecent.addEventListener('click', () => selectCategory(RECENT_CATEGORY));
+    els.categories.appendChild(pinnedRecent);
+
     for (const group of groups) {
       const button = document.createElement('button');
       button.className = 'cat';
@@ -600,7 +628,6 @@
       : '⌖ Local channels';
     const shelves = [
       [LOCAL_CATEGORY, localName, localCount],
-      [RECENT_CATEGORY, '◷ Recently watched', personal.resolve(recentKeys, snapshot.library.channels || []).length],
       [FAVORITE_CATEGORY, '★ Favorites', personal.resolve(favoriteKeys, snapshot.library.channels || []).length],
     ];
     for (const [key, label, count] of shelves) {
@@ -723,10 +750,10 @@
         els.channelsGrid.appendChild(button);
       };
       add('All channels', liveChannels().length, null);
+      // Pinned second, the same place the sidebar gives it (1.1.43).
+      add('Recently watched', personal.resolve(recentKeys, liveChannels()).length, RECENT_CATEGORY);
       add('Local channels', localChannels().length, LOCAL_CATEGORY);
-      const recent = personal.resolve(recentKeys, liveChannels()).length;
       const favorites = personal.resolve(favoriteKeys, liveChannels()).length;
-      if (recent) add('Recently watched', recent, RECENT_CATEGORY);
       if (favorites) add('Favorites', favorites, FAVORITE_CATEGORY);
       for (const group of sortedGroups()) add(group.name, group.count, group.name);
       return;
@@ -939,9 +966,10 @@
   /** The live-or-not pill: red while a feed answers, grey once none does. */
   function livePill(status) {
     const pill = document.createElement('span');
-    pill.className = `now-pill${status === 'silent' ? ' silent' : status === 'checking' ? ' checking' : status === 'notlive' ? ' upcoming' : ''}`;
+    pill.className = `now-pill${status === 'silent' ? ' silent' : status === 'checking' ? ' checking' : status === 'notlive' ? ' upcoming' : status === 'offline' ? ' offline' : ''}`;
     pill.textContent = status === 'silent' ? 'NO SIGNAL'
       : status === 'checking' ? 'CHECKING'
+      : status === 'offline' ? 'Stream offline'
       : status === 'notlive' ? 'Not live yet'
       : 'LIVE';
     return pill;
@@ -953,15 +981,30 @@
     card.className = 'event-card';
     const servers = event.servers.length > 1
       ? `${event.servers.length} streams · switchable in the player`
-      : '1 stream';
+      : event.servers.length === 1 ? '1 stream' : 'no feed';
     card.innerHTML = '<div class="event-head"></div>' +
       '<span class="event-teams"></span>' +
       `<span class="event-sport">${window.PremiumIcons.svgForGroup(event.sport, 'ph-icon event-icon')}</span>` +
       '<span class="event-servers"></span>';
-    const status = window.PremiumLive.eventStatus(
-      ui.liveStatus.get(event.key), event.kickoffMs, Date.now(),
-    );
+    // A game with no working feed is still listed; it is marked, not dropped,
+    // and it cannot be opened because there is nothing to play (1.1.43).
+    if (event.offline || event.phase === 'offline') {
+      card.disabled = true;
+      card.classList.add('offline');
+      card.setAttribute('aria-disabled', 'true');
+    }
+    const status = event.offline
+      ? 'offline'
+      : window.PremiumLive.eventStatus(
+        ui.liveStatus.get(event.key), event.kickoffMs, Date.now(),
+      );
     card.querySelector('.event-head').append(livePill(status));
+    if (event.kickoffMs && event.phase === 'upcoming') {
+      const kickoff = document.createElement('span');
+      kickoff.className = 'event-kickoff';
+      kickoff.textContent = window.PremiumLive.kickoffDateTime(event.kickoffMs, clockZone);
+      card.querySelector('.event-head').append(kickoff);
+    }
     card.querySelector('.event-sport').insertAdjacentText('beforeend', event.sport);
     if (status === 'notlive') {
       const kickoff = document.createElement('span');
@@ -996,8 +1039,12 @@
       title.textContent = event.title;
       teamsHost.append(title);
     }
-    card.querySelector('.event-servers').textContent = servers;
-    card.addEventListener('click', () => openPlayer(event.servers[0], event.servers));
+    card.querySelector('.event-servers').textContent = event.offline
+      ? 'Stream offline · no working feed'
+      : servers;
+    if (!event.offline && event.servers.length) {
+      card.addEventListener('click', () => openPlayer(event.servers[0], event.servers));
+    }
     return card;
   }
 
@@ -1056,14 +1103,15 @@
   function renderLive() {
     ensureLiveClock();
     const query = ui.query.trim().toLowerCase();
-    const sections = liveSections
-      .map((section) => ({
-        sport: section.sport,
-        events: section.events.filter((event) => !query ||
-          event.title.toLowerCase().includes(query) ||
-          event.sport.toLowerCase().includes(query)),
-      }))
-      .filter((section) => section.events.length);
+    // 1.1.43: one list of every scheduled fixture (a refused one included),
+    // split by time into "Live Now" and "Upcoming". Ended games are hidden.
+    const all = (ui.liveEvents && ui.liveEvents.length)
+      ? ui.liveEvents
+      : liveSections.flatMap((section) => section.events);
+    const matching = all.filter((event) => !query ||
+      event.title.toLowerCase().includes(query) ||
+      event.sport.toLowerCase().includes(query));
+    const sections = window.PremiumLive.eventSections(matching, Date.now());
 
     const games = sections.reduce((total, section) => total + section.events.length, 0);
     const feeds = sections.reduce(
@@ -1101,9 +1149,10 @@
     for (const section of sections) {
       const header = document.createElement('div');
       header.className = 'event-section';
-      header.innerHTML = `<span class="event-section-icon">${window.PremiumIcons.svgForGroup(section.sport, 'ph-icon')}</span>` +
+      const sport = (section.events[0] && section.events[0].sport) || 'Sports';
+      header.innerHTML = `<span class="event-section-icon">${window.PremiumIcons.svgForGroup(sport, 'ph-icon')}</span>` +
         '<span class="event-section-name"></span><span class="event-section-count"></span>';
-      header.querySelector('.event-section-name').textContent = section.sport;
+      header.querySelector('.event-section-name').textContent = section.title;
       header.querySelector('.event-section-count').textContent =
         `${section.events.length} ${section.events.length === 1 ? 'game' : 'games'}`;
       els.liveList.appendChild(header);
@@ -2263,8 +2312,12 @@
     renderFavoriteButton();
     if (!els.playerServer) return;
     if (multi) {
+      // 1.1.43: the compact "Server 1/2" indicator first, then the controls.
+      const label = categories
+        ? categories.serverLabel(playQueueIndex, playQueue.length)
+        : `Server ${playQueueIndex + 1}/${playQueue.length}`;
       els.playerServer.textContent =
-        `Server ${playQueueIndex + 1} of ${playQueue.length} · use ◀ Server / Server ▶ to switch · automatic fallback on`;
+        `${label} · use ◀ Server / Server ▶ to switch · automatic fallback on`;
       els.playerServer.hidden = false;
     } else {
       els.playerServer.hidden = true;
@@ -3110,6 +3163,7 @@
     const logoDoc = meta.team_logos || meta['team-logos'] || {};
     ui.teamLogos = logoDoc.logos || logoDoc;
     const scheduleDoc = meta.live_schedule || meta['live-schedule'] || {};
+    ui.scheduleDoc = scheduleDoc;
     ui.schedule = {};
     for (const game of scheduleDoc.games || []) {
       const kickoff = game && game.kickoff_utc ? Date.parse(game.kickoff_utc) : NaN;

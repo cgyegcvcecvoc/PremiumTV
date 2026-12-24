@@ -10,6 +10,13 @@ This GitHub file is the short index. The detailed Doc and the append-only [`play
 > [Atom feed](https://cgyegcvcecvoc.github.io/PremiumTV/data/feed.xml) show it.
 > If the site does not show a change, the generator was not re-run.
 
+## 2026-12-24 — Version 1.1.43: Live events fixed
+
+- **The shipped bundles carried no fixtures.** Counted on `main`: `playlists/live/USA.m3u` has 4252 entries, 7 of them matchup names, and `playlists/live-schedule.json` has 6 fixtures. The `v1.1.42` tag's schedule document has **0** games, and its playlist has no game feeds, so the installers and the web bundle shipped an empty Live Events tab. `main` and 1.1.43 carry 13 fixtures: the 6 playing games plus the 7 the gate refused. A new test fails when a built bundle has 0 fixtures or the tab renders 0 rows while fixtures exist.
+- **A game with no working feed stays listed.** `scripts/live_event_gate.py` still keeps dead feeds out of the playlist, but `scripts/build_live_schedule.py` now merges its refused fixtures back into the schedule as `offline`, and all three clients list them as "stream offline" and do not let them be opened. The tab is therefore never emptied by the gate again.
+- **Time filter and servers.** The Live Events tab shows "Live Now", then "Upcoming" with the kickoff date and time; a game older than four hours is hidden. Backup feeds from the "<Category> Backups" playlists now belong to their primary channel as fallback servers; the sidebar order on web, macOS and Android is All Channels, recently watched second, then every other category A-Z, with no Backups category.
+- **Release plumbing.** VERSION 1.1.42 → 1.1.43 (`versionCode 101430000`); `PUBLISHED_VERSION`, `SITE_VERSION`, the README, both app READMEs, download site, blocked-build page, Hub and update notice moved together; `docs/data/site.*` regenerated.
+
 ## 2026-12-23 — Version 1.1.42: Live events restored
 
 - **Follow-up release on the 1.1.41 theme.** The 2026-12-22 scrape brought a fresh EPG and the deep check patched dead links; the live-event gate kept refusing 6 fixtures with no working feed (5 of 11 entries published). Short release notes and the app build targets now name 1.1.42. The lone USA spare feed is filed under United States Backups so no published playlist has a one-channel category, and the frozen legacy USA banner names the updated notice window.

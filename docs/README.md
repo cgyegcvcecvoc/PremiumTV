@@ -8,7 +8,7 @@ server, no build step — published with GitHub Pages.
 
 ## What the page does
 
-- **Download the apps.** The latest complete Stable release (currently **1.1.42** — live events restored, with fresh EPG and dead-link patches, on Android TV, macOS, Linux and web). Every asset (Android APK, macOS .dmg/.pkg for Intel and Apple Silicon, Linux AppImage/.deb/tarball), file sizes, SHA-256 checksums and install help — all linking at the GitHub release assets. The build is promoted only after its APK and all four Mac installers are published, so the page never replaces working downloads with empty links. Retired preview builds are never listed.
+- **Download the apps.** The latest complete Stable release (currently **1.1.43** — live events fixed, with backup servers folded into their category, on Android TV, macOS, Linux and web). Every asset (Android APK, macOS .dmg/.pkg for Intel and Apple Silicon, Linux AppImage/.deb/tarball), file sizes, SHA-256 checksums and install help — all linking at the GitHub release assets. The build is promoted only after its APK and all four Mac installers are published, so the page never replaces working downloads with empty links. Retired preview builds are never listed.
 - **The best working M3U for your country.** The page detects the visitor's
   country in their browser (ipwho.is / ipapi.co / country.is — nothing is sent
   to us), preselects it, and offers the country's confirmed-working playlist:
@@ -26,13 +26,13 @@ server, no build step — published with GitHub Pages.
   to. The page also re-fetches `docs/data/changelog.json` from the repository
   and picks up entries added after the page was deployed.
 
-## Current stable: 1.1.42
+## Current stable: 1.1.43
 
-1.1.42 is a follow-up on the Live events restored theme: the 2026-12-22 scrape brought a fresh EPG and dead-link patches, and the live-event gate kept refusing 6 fixtures. Everything from 1.1.41 is included. Full notes: [`release-notes-1.1.42.md`](../release-notes-1.1.42.md).
+1.1.43 fixes the empty Live Events tab for good: the 1.1.42 installers carried an empty fixture list, so the tab shipped blank. Every scheduled game is now listed, a game with no working feed stays listed as "stream offline", categories run A-Z with the Backups groups folded in, and a backup feed is a fallback server of its channel. Everything from 1.1.42 is included. Full notes: [`release-notes-1.1.43.md`](../release-notes-1.1.43.md).
 
-It installs in place over every earlier build: Android `101420000` is above
+It installs in place over every earlier build: Android `101430000` is above
 every released versionCode, and the Mac DMG replaces the old copy. Builds from
-1.1.0 on (and every 1.0.4–1.0.9 build through their own updater) find 1.1.42 in
+1.1.0 on (and every 1.0.4–1.0.9 build through their own updater) find 1.1.43 in
 **Settings → App updates**; the downloaded installer is checksum-verified before
 it is opened.
 
@@ -57,7 +57,7 @@ download links were removed; any old link goes to
 [`blocked/`](blocked/index.html), which now points at the current stable release
 and explains how to replace the preview without uninstalling on Android. **The `1.1.0` and `1.1.1` names are ordinary stable releases** — the deleted preview
 shared those names, and the project promoted them back, so a device on either is
-on a supported build and simply updates to 1.1.42 in-app. The Netlify Drop hub
+on a supported build and simply updates to 1.1.43 in-app. The Netlify Drop hub
 under `hub/` uses the same complete-release gate and never renders a preview
 card. Rebuild and re-upload its export to refresh an existing Netlify
 deployment.

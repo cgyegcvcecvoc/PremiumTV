@@ -261,9 +261,10 @@ internal fun HomeScreen(
         // visible stall the moment the browser drew. All that is left here is
         // the cheap merge that adds the bundled kickoff times.
         val index = channelIndex
-        val liveSections = remember(index, schedule) {
+        val offlineFixtures = remember { context.readOfflineFixtures() }
+        val liveSections = remember(index, schedule, offlineFixtures) {
             val sections = index?.sections.orEmpty()
-            if (schedule.isEmpty()) {
+            val withKickoffs = if (schedule.isEmpty()) {
                 sections
             } else {
                 sections.map { section ->
@@ -274,6 +275,11 @@ internal fun HomeScreen(
                     )
                 }
             }
+            // 1.1.43: a fixture the publish gate refused has no playlist entry
+            // left, so it is rebuilt from the schedule document and listed as
+            // "stream offline". It is never dropped from the tab.
+            if (offlineFixtures.isEmpty()) withKickoffs
+            else withKickoffs + LiveEventSection("Offline", offlineFixtures)
         }
         val liveIndex = remember(index) { index?.byUrl.orEmpty() }
         // Opening the Live Events tab asks each game's feed whether it still
@@ -770,7 +776,8 @@ private fun CategoryRail(
     onCycleSort: () -> Unit,
     modifier: Modifier = Modifier,
 ) {
-    val byGroup = remember(library.channels) { library.channels.groupBy { it.group } }
+    // 1.1.43: backup feeds are servers of their primary, not rows of their own.
+    val byGroup = remember(library.channels) { primaryChannels(library.channels).groupBy { it.group } }
     val categories = remember(library.groups, sort) { sort.sort(library.groups) }
     Column(modifier = modifier) {
         Row(
@@ -1232,30 +1239,11 @@ private fun EventsScreen(
     val upcomingCount = sections.sumOf { section ->
         section.events.count { it.kickoffUtc != null && it.kickoffUtc > now }
     }
-    // Live games first, then games counted down to kickoff, then the rest;
-    // within each group the sooner kickoff wins.
-    // Ordering changes at most once a minute (live/upcoming), even while the
-    // countdown text updates every second.
+    // 1.1.43 time filter: "Live Now", then "Upcoming" with its kickoff; ended
+    // games are hidden. Rebuilt at most once a minute, even while the countdown
+    // text updates every second.
     val ordered = remember(sections, feedStatus, now / 60) {
-        sections.map { section ->
-            val ordered = section.events.sortedWith(
-                compareBy(
-                    { event ->
-                        val status = feedStatus[event.key]
-                        val upcoming = event.kickoffUtc != null && event.kickoffUtc > now
-                        when {
-                            status == Answering -> 0
-                            upcoming -> 1
-                            status == Checking -> 2
-                            else -> 3
-                        }
-                    },
-                    { event -> event.kickoffUtc ?: Long.MAX_VALUE },
-                    { event -> event.title.lowercase() },
-                )
-            )
-            section.copy(events = ordered)
-        }
+        eventTimeSections(sections.flatMap { section -> section.events }, now)
     }
     val answering = feedStatus.values.count { it == Answering }
     val decided = feedStatus.values.count { it != Checking }
@@ -1282,7 +1270,7 @@ private fun EventsScreen(
                             probeRunning -> "Checking which games are still on air…"
                             decided > 0 -> "$totalGames games across $totalFeeds streams · " +
                                 "$answering live · $upcomingCount not live yet"
-                            else -> "$totalGames games across $totalFeeds streams · grouped by sport · " +
+                            else -> "$totalGames games across $totalFeeds streams · Live Now, then Upcoming · " +
                                 "a game with more than one stream switches servers by itself"
                         },
                         style = MaterialTheme.typography.labelSmall,
@@ -1354,7 +1342,8 @@ private fun EventsScreen(
                             now = now,
                             teamLogos = teamLogos,
                             clockZone = LiveClock.resolveZone(clockChoice, deviceZone),
-                            onClick = { onSelect(event.servers.first()) },
+                            // A game with no working feed is listed but not clickable (1.1.43).
+                            onClick = { event.servers.firstOrNull()?.let(onSelect) },
                         )
                     }
                 }
@@ -1404,7 +1393,10 @@ private fun EventCard(
                 .padding(12.dp),
         ) {
             Row(verticalAlignment = Alignment.CenterVertically) {
+                // A refused fixture keeps its place on the tab (1.1.43).
+                val offline = event.servers.isEmpty()
                 val (pillColor, pillText) = when {
+                    offline -> Color(0xFF57626F) to "Stream offline"
                     status == Answering -> LiveRed to "LIVE"
                     upcoming -> Color(0xFF3E5066) to "Not live yet"
                     status == Silent -> Color(0xFF57626F) to "NO SIGNAL"
@@ -1474,15 +1466,15 @@ private fun EventCard(
                 Icon(
                     imageVector = Icons.Filled.PlayArrow,
                     contentDescription = null,
-                    tint = PremiumGold,
+                    tint = if (event.servers.isEmpty()) MutedText else PremiumGold,
                     modifier = Modifier.size(14.dp),
                 )
                 Spacer(modifier = Modifier.width(6.dp))
                 Text(
-                    text = if (event.servers.size > 1) {
-                        "${event.servers.size} streams · automatic fallback"
-                    } else {
-                        "1 stream"
+                    text = when {
+                        event.servers.isEmpty() -> "No working stream right now"
+                        event.servers.size > 1 -> "${event.servers.size} streams · automatic fallback"
+                        else -> "1 stream"
                     },
                     style = MaterialTheme.typography.labelSmall,
                     color = MutedText,
@@ -2438,6 +2430,37 @@ private fun Context.readTeamLogos(): Map<String, String> {
         }
     } catch (_: Exception) {
         emptyMap()
+    }
+}
+
+/**
+ * The fixtures the publish gate refused: no playlist entry is left, but the
+ * schedule document records each one as `offline` so the tab can list it with
+ * no streams instead of dropping it (1.1.43).
+ */
+private fun Context.readOfflineFixtures(): List<LiveEvent> {
+    val text = readAsset("live-schedule.json") ?: return emptyList()
+    return try {
+        val games = JSONObject(text).getJSONArray("games")
+        buildList {
+            for (i in 0 until games.length()) {
+                val game = games.getJSONObject(i)
+                if (!game.optBoolean("offline", false)) continue
+                val key = game.optString("key")
+                if (key.isBlank()) continue
+                add(
+                    LiveEvent(
+                        sport = game.optString("sport").ifBlank { "Sports" },
+                        title = game.optString("title").ifBlank { key },
+                        key = key,
+                        servers = emptyList(),
+                        kickoffUtc = parseKickoff(game.optString("kickoff_utc")),
+                    ),
+                )
+            }
+        }
+    } catch (_: Exception) {
+        emptyList()
     }
 }
 
