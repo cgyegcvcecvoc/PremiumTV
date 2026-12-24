@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/PremiumTV.xml,https://raw.githubusercontent.com/doms9/iptv/refs/heads/default/M3U8/TV.xml,https://epg.kanya.io/us/guide.xml.gz"
-# 17756 channels - categories rebuilt 2026-12-23 22:59 UTC (2026-12-23 05:59 PM EST) - 4:41 PM final check (catch-up +1h 09m) - 164 groups
+# 17756 channels - categories rebuilt 2026-12-24 13:23 UTC (2026-12-24 08:23 AM EST) - repair: fold lone region backups - 162 groups
 #EXTINF:-1 tvg-id="30AGolfKingdom.us@SD" tvg-logo="https://i.imgur.com/Lv53nh4.png" group-title="Sports" tvg-name="30A Golf Kingdom" tvg-country="US" tvg-language="English" x-tier="community" x-status="verified" x-quality="720p" tvg-chno="439" channel-id="custom.30agolfkingdom",30A Golf Kingdom (720p)
 https://30a-tv.com/feeds/vidaa/golf.m3u8
 #EXTINF:-1 tvg-id="5Gold.il@SD" tvg-logo="https://i.imgur.com/zFLRfXh.png" group-title="Sports" tvg-name="5Gold" tvg-country="IL" tvg-language="Hebrew" x-tier="community" x-status="verified" x-quality="1080p" tvg-chno="103",5Gold (1080p)
@@ -32326,9 +32326,6 @@ http://170.83.16.50/WOOHOO/index.m3u8
 https://srs.unsj.edu.ar/live/xama/xama.flv
 #EXTINF:-1 tvg-id="XTOTV.bo@SD" tvg-logo="https://i.imgur.com/MLwLlWl.png" group-title="South America" tvg-country="BO",XTOTV (720p)
 https://www.sccbolivia.com/dash/720p.mpd
-#EXTINF:-1 group-title="South America Backups" tvg-id="TVBRICSPortuguese.br@SD" tvg-logo="https://i.imgur.com/vLpm8tN.png" tvg-country="BR",TV BRICS Portuguese (Backup 1)
-#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
-https://porbrics.mediacdn.ru/cdn/brics/portuguese/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-id="AlHiwarTV.uk@SD" tvg-logo="https://i.imgur.com/UjOxwdd.png" group-title="Education" tvg-name="Al Hiwar TV" tvg-country="UK" tvg-language="Arabic" x-tier="community" x-status="verified" x-quality="1080p",Al Hiwar TV (1080p) [Not 24/7]
 https://mn-nl.mncdn.com/alhiwar_live/smil:alhiwar.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Animaux.fr@SD" tvg-logo="https://i.imgur.com/FM9FVAG.png" group-title="Education" tvg-name="Animaux" tvg-country="FR" tvg-language="French" x-tier="community" x-status="verified" x-quality="720p" tvg-chno="740",Animaux (720p)
@@ -33518,8 +33515,6 @@ https://streamwipr.pr/hls/stream/index.m3u8
 https://fl496518-exthls-p1.flovp.com/fl496518/live/live.m3u8
 #EXTINF:-1 tvg-id="ZonavisionTV.do@SD" tvg-logo="https://imgur.com/B3PrrMH.png" group-title="North America" tvg-country="DO",Zonavision TV (720p) [Not 24/7]
 https://ds.tvabierta.net/memfs/b295f254-7af9-45e4-bfc6-7e0bba41929d.m3u8
-#EXTINF:-1 tvg-id="WRUADT1.pr@SD" tvg-country="PR" group-title="North America Backups" tvg-logo="",WRUA-DT1 (Tiva TV) (Backup 1)
-https://link.frontlayer.com/services/hls2/fl496518/index.m3u8
 #EXTINF:-1 tvg-id="3CatPlatsbruts.es@SD" tvg-logo="https://i.imgur.com/49ZENis.png" group-title="Classic TV" tvg-name="3Cat Plats bruts" tvg-country="ES" tvg-language="Catalan" tvg-chno="644",3Cat Plats bruts (1080p)
 https://fast-tailor.3catdirectes.cat/v1/channel/ccma-channel2/hls.m3u8
 #EXTINF:-1 tvg-id="ANTENNANoir.ru@HD" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/noir/picon.png" group-title="Classic TV" tvg-name="ANTENNA Noir" tvg-country="RU" tvg-language="Russian",ANTENNA Noir
@@ -36430,6 +36425,9 @@ http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/64
 http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/643683519b32b400094e0a40/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=84afb1f1-4b92-11ef-aece-533610f1ea34&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=aeb85f53-a136-4d6f-8952-43fda8f5ce47
 #EXTINF:-1 tvg-id="premiumtv.international.transformers_tv" group-title="Other Backups" tvg-logo="",Transformers TV (Backup 3)
 http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/643683519b32b400094e0a40/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=bc868b97-4b91-11ef-8a44-83c5e90e038f&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=c718dccd-f55c-4d8e-b37d-b2e476a439be
+#EXTINF:-1 group-title="Other Backups" tvg-id="TVBRICSPortuguese.br@SD" tvg-logo="https://i.imgur.com/vLpm8tN.png" tvg-country="BR",TV BRICS Portuguese (Backup 1)
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
+https://porbrics.mediacdn.ru/cdn/brics/portuguese/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-id="premiumtv.international.unentdeckt_morder_unter_uns" group-title="Other Backups" tvg-logo="",Unentdeckt – Mörder unter uns (Backup 1)
 http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/650adc3198020f000862eed4/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=84afb1f3-4b92-11ef-aece-533610f1ea34&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=e4e2413c-4529-473f-854c-6aa3c0528da8
 #EXTINF:-1 tvg-id="premiumtv.international.unentdeckt_morder_unter_uns" group-title="Other Backups" tvg-logo="",Unentdeckt – Mörder unter uns (Backup 2)
@@ -36446,6 +36444,8 @@ http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/62
 http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/65b38e310d9ab400082bdec2/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=84afd905-4b92-11ef-aece-533610f1ea34&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=7925cf55-0cda-4685-beb7-5d7be25d1556
 #EXTINF:-1 tvg-id="premiumtv.international.wings_die_uberflieger" group-title="Other Backups" tvg-logo="",Wings – Die Überflieger (Backup 2)
 http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/65b38e310d9ab400082bdec2/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=bc86d9b2-4b91-11ef-8a44-83c5e90e038f&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=76de74af-ffdf-4118-8ab5-330f75070275
+#EXTINF:-1 tvg-id="WRUADT1.pr@SD" tvg-country="PR" group-title="Other Backups" tvg-logo="",WRUA-DT1 (Tiva TV) (Backup 1)
+https://link.frontlayer.com/services/hls2/fl496518/index.m3u8
 #EXTINF:-1 tvg-id="premiumtv.international.x_factor_das_unfassbare" group-title="Other Backups" tvg-logo="",X-Factor: Das Unfassbare (Backup 1)
 http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/642d7e029189ce0008958af5/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=84b00011-4b92-11ef-aece-533610f1ea34&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=b0a16fea-9491-49e8-8a50-ca6716fb7976
 #EXTINF:-1 tvg-id="premiumtv.international.x_factor_das_unfassbare" group-title="Other Backups" tvg-logo="",X-Factor: Das Unfassbare (Backup 2)

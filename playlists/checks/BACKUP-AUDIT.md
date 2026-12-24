@@ -1,6 +1,6 @@
 # Backup and channel integrity audit
 
-- **Generated:** 2026-12-23T22:59:33Z
+- **Generated:** 2026-12-24T13:30:07Z
 - **Playlist:** `playlists/PremiumTV.m3u`
 - **Entries:** 17,756 — **13,925 unique channels**, **3,831 backup feeds**
 - **Channels with at least one backup:** 2,008
@@ -173,7 +173,7 @@
 | `Nz.m3u` | Nz | 12 | 0 | yes | 0 | yes |
 | `Online_TV.m3u` | Online TV | 10 | 0 | yes | 0 | yes |
 | `Other.m3u` | Other | 414 | 0 | yes | 0 | yes |
-| `Other_Backups.m3u` | Other Backups | 0 | 69 | yes | 0 | yes |
+| `Other_Backups.m3u` | Other Backups | 0 | 71 | yes | 0 | yes |
 | `PBS.m3u` | PBS | 49 | 0 | yes | 0 | yes |
 | `PBS_Backups.m3u` | PBS Backups | 0 | 30 | yes | 0 | yes |
 | `Pa_s_Vasco.m3u` | País Vasco | 6 | 0 | yes | 0 | yes |
