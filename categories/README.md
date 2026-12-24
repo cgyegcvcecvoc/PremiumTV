@@ -1,6 +1,6 @@
 # Category shelf
 
-- **Shelf rebuilt:** 2026-12-24 14:19 UTC (2026-12-24 09:19 AM EST) — _6:23 AM recheck (catch-up +2h 46m)_
+- **Shelf rebuilt:** 2026-12-24 17:50 UTC (2026-12-24 12:50 PM EST) — _category shelf_
 - **Sources:** [`playlists/PremiumTV.m3u`](../playlists/PremiumTV.m3u) for `All/`, [`playlists/live/USA.m3u`](../playlists/live/USA.m3u) for `USA.m3u` and `USA/`
 - **Order:** Sports -> Lifestyle -> Fox Channels -> CBS -> NBC -> NBC Sports Channels -> Cartoons -> PBS -> Game Shows (each followed by its own Backups group), then the long tail by size, `Other` last — the published order from `scripts/categorize.py`.
 - **One entry per channel:** a channel's spare feeds sit right after it in its `<category> Backups` group, best quality first.
@@ -74,7 +74,7 @@ Every file here is a slice of an already published playlist: same channels, same
 | 59 | Canada | 3 | [`Canada.m3u`](USA/Canada.m3u) |
 | 60 | Canada Backups | 13 | [`Canada_Backups.m3u`](USA/Canada_Backups.m3u) |
 | 61 | United Kingdom Backups | 4 | [`United_Kingdom_Backups.m3u`](USA/United_Kingdom_Backups.m3u) |
-| 62 | Other | 6 | [`Other.m3u`](USA/Other.m3u) |
+| 62 | Other | 7 | [`Other.m3u`](USA/Other.m3u) |
 
 Groups smaller than 3 channels keep no file of their own (they would be a one-link playlist) - they stay in `USA.m3u`, which always holds every US channel.
 
