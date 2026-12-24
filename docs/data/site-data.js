@@ -12,7 +12,7 @@ window.SITE_DATA = {
   "changelog_doc": "https://docs.google.com/document/d/1anjXfhv6qXz9ZsSldHBMqsfDt8d44W8N_ayqYAloeNM/edit?usp=drivesdk"
  },
  "stats": {
-  "confirmed_channels": 17756,
+  "confirmed_channels": 17747,
   "unique_links": 28033,
   "countries": 177,
   "last_run_utc": "2026-12-23 22:59 UTC",
@@ -23,7 +23,7 @@ window.SITE_DATA = {
    "name": "PremiumTV.m3u",
    "description": "Every confirmed-working channel, grouped by category.",
    "url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/PremiumTV.m3u",
-   "count": 17756
+   "count": 17747
   },
   "priority": {
    "name": "Priority_Channels.m3u",
@@ -2225,8 +2225,8 @@ window.SITE_DATA = {
   }
  ],
  "lineup": {
-  "entries": 17756,
-  "unique_channels": 13925,
+  "entries": 17747,
+  "unique_channels": 13916,
   "backup_feeds": 3831,
   "channels_with_backups": 2008,
   "categories": 99,
@@ -2239,7 +2239,7 @@ window.SITE_DATA = {
    "480p": 245,
    "lower": 173,
    "generic_hd_sd": 0,
-   "unlabelled": 7852
+   "unlabelled": 7843
   },
   "hd_channels": 5100,
   "featured": [
@@ -2337,7 +2337,7 @@ window.SITE_DATA = {
   "groups": [
    {
     "name": "Sports",
-    "channels": 675,
+    "channels": 666,
     "backups": 267,
     "samples": [
      "ESPN",
