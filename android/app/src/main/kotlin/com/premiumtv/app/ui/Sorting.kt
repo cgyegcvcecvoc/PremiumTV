@@ -29,7 +29,10 @@ enum class CategorySort(val label: String) {
 
     /** Returns [groups] in this order; ties break alphabetically. */
     fun sort(groups: List<CategoryGroup>): List<CategoryGroup> = when (this) {
-        Published -> groups
+        // 1.1.42's published order put "<Category> Backups" groups in the
+        // sidebar. 1.1.43 folds them into their parent and lists what is left
+        // A-Z, case-insensitively (see CategoryOrder.kt).
+        Published -> sidebarGroups(groups)
         Alpha -> groups.sortedBy { it.name.lowercase() }
         AlphaDesc -> groups.sortedByDescending { it.name.lowercase() }
         Biggest -> groups.sortedWith(

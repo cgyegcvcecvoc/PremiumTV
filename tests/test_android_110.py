@@ -283,10 +283,20 @@ class LiveEvents111Tests(unittest.TestCase):
         events = build_live_schedule.parse_events(
             text(ROOT / "playlists/PremiumTV.m3u")
         )
+        # 1.1.43: the publish gate refuses a fixture with no working feed and
+        # removes its entries from the playlist. The schedule keeps it with
+        # `offline: true` so the tab can list it, so the playing fixtures are
+        # compared without those, and every offline key must be a refused one.
+        playing = [g for g in schedule["games"] if not g.get("offline")]
         self.assertEqual(
-            sorted(g["key"] for g in schedule["games"]),
+            sorted(g["key"] for g in playing),
             sorted({event["key"] for event in events}),
             "live-schedule.json must be regenerated after the playlist changes",
+        )
+        offline = {g["key"] for g in schedule["games"] if g.get("offline")}
+        self.assertFalse(
+            offline & {event["key"] for event in events},
+            "a fixture with a published feed must not be marked offline",
         )
 
     def test_the_data_workflows_rebuild_the_schedule_they_publish(self):
