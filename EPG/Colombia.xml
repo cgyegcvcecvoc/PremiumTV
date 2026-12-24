@@ -22,6 +22,11 @@
     <display-name>Aupur Television (1080p)</display-name>
     <icon src="https://i.imgur.com/FTv7zpJ.jpeg" />
   </channel>
+  <channel id="BUMTelevision.co@SD">
+    <display-name>BUM Television (720p) [Not 24/7]</display-name>
+    <display-name>BUM Television (Backup 1)</display-name>
+    <icon src="https://i.imgur.com/I0eGYI0.png" />
+  </channel>
   <channel id="CaliTV.co@SD">
     <display-name>CaliTV (1080p)</display-name>
     <display-name>CO - CaliTV</display-name>
@@ -57,6 +62,11 @@
     <display-name>Canal Mas Television (720p)</display-name>
     <display-name>Canal Mas Television (Backup 1)</display-name>
     <icon src="https://i.imgur.com/ODMa27W.jpg" />
+  </channel>
+  <channel id="CNCBugavision.co@SD">
+    <display-name>CNC Bugavision (720p)</display-name>
+    <display-name>CNC Bugavision (Backup 1)</display-name>
+    <icon src="https://i.imgur.com/zJAwnvd.png" />
   </channel>
   <channel id="CNCSantanderdeQuilichao.co@SD">
     <display-name>CNC Santander de Quilichao (480p)</display-name>
@@ -117,10 +127,6 @@
     <display-name>Telepacifico.co</display-name>
     <display-name>Telepacífico (1080p) [Geo-blocked]</display-name>
     <icon src="https://iptv-epg.org/images/wY_fDzGZrXfqiw-iYjW5Hu61FBjkZUUzFB7tb9XJCTeyXIlniwfI4cjlL7gBC995u1enA0-YJlVf1Ii4M2eRRdGhfz9Ih9RfXVx66tmayG0eONcnC-eq" />
-  </channel>
-  <channel id="VeoTelevision.co@SD">
-    <display-name>Veo Television</display-name>
-    <icon src="https://i.imgur.com/9tZae88.png" />
   </channel>
   <channel id="BluRadio.co@SD">
     <display-name>Blu Radio (720p)</display-name>
@@ -206,36 +212,6 @@
     <display-name>TV Ipiales (720p)</display-name>
     <icon src="https://i.imgur.com/ONkLzdn.jpg" />
   </channel>
-  <channel id="TVGracia.co@SD">
-    <display-name>TVGracia</display-name>
-    <icon src="https://i.imgur.com/tMl4ISO.png" />
-  </channel>
-  <channel id="BUMTelevision.co@SD">
-    <display-name>BUM Television (720p) [Not 24/7]</display-name>
-    <display-name>BUM Televisión (720p) [Not 24/7]</display-name>
-    <icon src="https://i.imgur.com/I0eGYI0.png" />
-  </channel>
-  <channel id="Canal9Cosespu.co@SD">
-    <display-name>Canal 9 Cosespu</display-name>
-    <icon src="https://i.imgur.com/w5e1d8k.png" />
-  </channel>
-  <channel id="CanalDos.co@SD">
-    <display-name>Canal Dos (720p)</display-name>
-    <icon src="https://i.imgur.com/BYsyNHZ.jpg" />
-  </channel>
-  <channel id="CNCBugavision.co@SD">
-    <display-name>CNC Bugavision (720p)</display-name>
-    <display-name>CNC Bugavisión (720p)</display-name>
-    <icon src="https://i.imgur.com/zJAwnvd.png" />
-  </channel>
-  <channel id="MarsellaTV.co@SD">
-    <display-name>Marsella TV</display-name>
-    <icon src="https://i.imgur.com/wwYOa00.png" />
-  </channel>
-  <channel id="TelecaribePlus.co@SD">
-    <display-name>like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160" group-title="South America" tvg-country="CO",Telecaribe Plus (720p)</display-name>
-    <icon src="https://i.imgur.com/su7Y5bC.png" />
-  </channel>
   <channel id="CanalNets.co@SD">
     <display-name>Canal Nets (720p) [Not 24/7]</display-name>
     <display-name>Canal Nets (Backup 1)</display-name>
@@ -285,6 +261,22 @@
     <display-name>CO - NTN24</display-name>
     <display-name>NTN24.co</display-name>
     <icon src="https://iptv-epg.org/images/YNimUE65GCbsxvnJGzjK59E686DMN2xY71H5MTf6t2tEumfTv4zRhkxlglpIlPV3vhdJ0NFR5uwAl92Ar4rvMQj6S2E7gfEV4bSJK8k3Oc4" />
+  </channel>
+  <channel id="Canal9Cosespu.co@SD">
+    <display-name>Canal 9 Cosespu</display-name>
+    <icon src="https://i.imgur.com/w5e1d8k.png" />
+  </channel>
+  <channel id="CanalDos.co@SD">
+    <display-name>Canal Dos (720p)</display-name>
+    <icon src="https://i.imgur.com/BYsyNHZ.jpg" />
+  </channel>
+  <channel id="MarsellaTV.co@SD">
+    <display-name>Marsella TV</display-name>
+    <icon src="https://i.imgur.com/wwYOa00.png" />
+  </channel>
+  <channel id="TelecaribePlus.co@SD">
+    <display-name>like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160" group-title="South America" tvg-country="CO",Telecaribe Plus (720p)</display-name>
+    <icon src="https://i.imgur.com/su7Y5bC.png" />
   </channel>
   <channel id="OrigenChannel.co@SD">
     <display-name>Origen Channel (1080p) [Geo-blocked]</display-name>
@@ -2100,6 +2092,9 @@
   </programme>
   <programme start="20261226133000 +0000" stop="20261226134500 +0000" channel="SenalColombia.co@SD">
     <title>Geniales, niñas y niños en acción</title>
+  </programme>
+  <programme start="20261226134500 +0000" stop="20261226140000 +0000" channel="SenalColombia.co@SD">
+    <title>Cuento viajero</title>
   </programme>
   <programme start="20261224073000 +0000" stop="20261224080000 +0000" channel="Telepacifico.co@SD">
     <title>Convergencias</title>

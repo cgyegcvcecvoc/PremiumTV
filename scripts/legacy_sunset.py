@@ -20,10 +20,12 @@ live one carries on:
 
 * **before** ``support_ends_utc`` - ``playlists/live/USA.m3u`` is refreshed from
   ``playlists/countries/USA.m3u`` and every build, old and new, keeps getting
-  the scraped channel list.  The legacy feed also carries the sanctioned notice
-  entry from the first publishing run after the warning date, because a build
-  with no updater can be told about the new release no other way; the live feed
-  is stripped of it, so 1.0.5+ never sees a fake channel.
+  the scraped channel list.  If the live feed already carries a newer update
+  stamp than the legacy copy, it is kept and the stale legacy feed is rebuilt
+  from it instead.  The legacy feed also carries the sanctioned notice entry
+  from the first publishing run after the warning date, because a build with no
+  updater can be told about the new release no other way; the live feed is
+  stripped of it, so 1.0.5+ never sees a fake channel.
 * **on and after** ``support_ends_utc`` - the last scraped USA channel list is
   pinned once to ``playlists/legacy/USA.m3u``, and ``playlists/countries/USA.m3u``
   is rewritten from that pin with one sanctioned notice entry on top.  Legacy
@@ -35,6 +37,11 @@ live one carries on:
 The frozen feed keeps advertising the live ``EPG/USA.xml``.  What ends is the
 channel scrape, not the listings for the channels a legacy build still has.
 
+If ``app-update-notice.json`` is renewed after a freeze, so ``support_ends_utc``
+moves into the future again, the next ``apply`` reopens the warning window.  It
+rebuilds ``playlists/countries/USA.m3u`` from the live feed with the new notice,
+removes the old pin in ``playlists/legacy/USA.m3u``, and needs no manual copy.
+
 The notice entry is marked ``tvg-notice="app-update"`` and both apps' parsers
 drop an entry carrying that marker, so it is a message and never a channel: it
 cannot reach a channel list, a category, the shelf or the download site.  Only
@@ -43,7 +50,7 @@ builds too old to know the marker show it - which is exactly who it is for.
 Usage (every publishing workflow runs this after the playlists are written and
 before the shelf is built)::
 
-    python scripts/legacy_sunset.py apply           # mirror, warn, freeze if due
+    python scripts/legacy_sunset.py apply           # mirror, warn, freeze, or reopen a renewal
     python scripts/legacy_sunset.py status          # what phase, how long left
     python scripts/legacy_sunset.py check           # CI guard, exit 1 on a problem
     python scripts/legacy_sunset.py apply --dry-run # report without writing
@@ -75,6 +82,9 @@ RAW_BASE = "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main"
 # A frozen legacy feed says so in its header, which is how every other script
 # tells a pinned artifact from a playlist that is still being published.
 FROZEN_MARKER = "PremiumTV legacy feed - FROZEN"
+# The frozen banner also records the exact instant, so a same-day renewal that
+# only moves the time (not the calendar day) is still detected.
+FROZEN_END_PREFIX = "# Support window ends "
 
 # The marker both apps' M3U parsers drop, so the notice is never a channel.
 NOTICE_ATTR = "tvg-notice"
@@ -135,6 +145,14 @@ def format_day(epoch_seconds: int | None) -> str:
         return "the published date"
     when = dt.datetime.fromtimestamp(epoch_seconds, dt.timezone.utc)
     return f"{when.strftime('%b')} {when.day}, {when.year}"
+
+
+def format_instant(epoch_seconds: int | None) -> str:
+    """"2027-01-22T23:59:59Z" - the exact support end stored in the frozen banner."""
+    if epoch_seconds is None:
+        return ""
+    when = dt.datetime.fromtimestamp(epoch_seconds, dt.timezone.utc)
+    return when.strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
 def now_seconds(now: str | None = None) -> int:
@@ -228,6 +246,96 @@ def is_frozen(path: Path) -> bool:
     return False
 
 
+def frozen_window_end(path: Path) -> int | None:
+    """The exact support end stamped in a frozen banner, if it has one."""
+    try:
+        lines = path.read_text(encoding="utf-8", errors="replace").splitlines()[:14]
+    except OSError:
+        return None
+    for line in lines:
+        if line.startswith(FROZEN_END_PREFIX):
+            return parse_instant(line[len(FROZEN_END_PREFIX):].strip())
+    return None
+
+
+PLAYLIST_UPDATED_RE = re.compile(
+    r"\bupdated\s+(\d{4}-\d{2}-\d{2} \d{2}:\d{2})\s+UTC\b")
+
+
+def playlist_updated_at(text: str) -> str | None:
+    """The UTC update stamp from a playlist header, or None when absent."""
+    for line in text.splitlines()[:10]:
+        match = PLAYLIST_UPDATED_RE.search(line)
+        if match:
+            return match.group(1)
+    return None
+
+
+def live_is_fresher(live: Path, legacy: Path) -> bool:
+    """True when the live USA feed has a newer scrape stamp than the legacy one.
+
+    The scraper normally writes ``countries/USA.m3u`` and the sunset step
+    mirrors it to ``live/USA.m3u``. If a run or a concurrent publish updated the
+    live feed first, the legacy copy can still carry an older stamp; mirroring
+    it would overwrite the new channel list with stale data. Missing or equal
+    stamps keep the original legacy-to-live direction so existing fixtures do
+    not change behavior.
+    """
+    try:
+        live_stamp = playlist_updated_at(live.read_text(encoding="utf-8", errors="replace"))
+        legacy_stamp = playlist_updated_at(legacy.read_text(encoding="utf-8", errors="replace"))
+    except OSError:
+        return False
+    return bool(live_stamp and legacy_stamp and live_stamp > legacy_stamp)
+
+
+def frozen_window_matches(path: Path, notice: dict) -> bool:
+    """True when the frozen feed belongs to the notice's current support window.
+
+    The banner stores the exact support end, so a renewal that moves only the
+    time on the same calendar day is still detected as a new window.  Feeds
+    written before that line existed fall back to the banner's calendar day.
+    """
+    ends = notice["support_ends"]
+    if ends is None:
+        return False
+    stored = frozen_window_end(path)
+    if stored is not None:
+        return stored == ends
+    expected = f"# {FROZEN_MARKER} {format_day(ends)} (UTC)"
+    try:
+        lines = path.read_text(encoding="utf-8", errors="replace").splitlines()[:13]
+    except OSError:
+        return False
+    return any(line.strip() == expected for line in lines)
+
+
+def window_state(legacy: Path, notice: dict, now: int) -> dict:
+    """One source of truth for how the feed on disk relates to the notice.
+
+    ``phase`` is ``warning`` while the window is open, ``due`` when it has
+    closed but the feed is not frozen yet, ``frozen`` for the closed window,
+    and ``renewal`` when a frozen feed belongs to an older window and the
+    notice has been renewed into the future.
+    """
+    ends = notice["support_ends"]
+    ended = ends is not None and now >= ends
+    frozen = is_frozen(legacy) if legacy.is_file() else False
+    renewal = (frozen and ends is not None and not ended
+               and not frozen_window_matches(legacy, notice))
+    premature = frozen and not ended and not renewal
+    if renewal:
+        phase = "renewal"
+    elif frozen:
+        phase = "frozen"
+    elif ended:
+        phase = "due"
+    else:
+        phase = "warning"
+    return {"frozen": frozen, "ended": ended, "renewal": renewal,
+            "premature": premature, "phase": phase}
+
+
 def live_usa_path(root: Path = ROOT) -> Path:
     """The USA playlist that is still being updated.
 
@@ -268,6 +376,21 @@ def strip_notice_entries(text: str) -> str:
     return "\n".join(kept) + ("\n" if kept else "")
 
 
+def channel_body(text: str) -> str:
+    """The channel entries of a playlist, without its header or notice."""
+    lines = strip_notice_entries(text).splitlines()
+    for index, line in enumerate(lines):
+        if line.startswith("#EXTINF"):
+            return "\n".join(lines[index:])
+    return ""
+
+
+def strip_window_meta(text: str) -> str:
+    """Drop the optional exact-end comment so older frozen feeds still compare."""
+    return "\n".join(line for line in text.splitlines()
+                     if not line.startswith(FROZEN_END_PREFIX))
+
+
 def count_entries(text: str) -> int:
     return sum(1 for line in text.splitlines()
                if line.strip() and not line.strip().startswith("#"))
@@ -303,6 +426,8 @@ def frozen_header(text: str, notice: dict) -> list[str]:
     # workflow happens to re-run `apply`. A real timestamp made every data job
     # rewrite the frozen feed and made `check` race the minute it rendered.
     head.append(f"# {FROZEN_MARKER} {format_day(notice['support_ends'])} (UTC)")
+    if notice["support_ends"] is not None:
+        head.append(f"{FROZEN_END_PREFIX}{format_instant(notice['support_ends'])}")
     head.append(f"# Support for PremiumTV {notice['max_version'] or '1.0.4'} and older ended "
                 f"{format_day(notice['support_ends'])}. This feed is pinned: it no longer "
                 f"receives the GitHub channel scrape updates.")
@@ -365,7 +490,7 @@ def write_if_changed(path: Path, text: str, dry_run: bool) -> bool:
 
 
 def apply(root: Path = ROOT, now: int | None = None, dry_run: bool = False) -> dict:
-    """The publishing step: refresh the live feed, then freeze if the date has passed."""
+    """The publishing step: refresh the live feed, warn, freeze, or reopen a renewed window."""
     now = now if now is not None else now_seconds()
     notice = read_notice(root)
     legacy = root / LEGACY_USA
@@ -374,39 +499,65 @@ def apply(root: Path = ROOT, now: int | None = None, dry_run: bool = False) -> d
     # A wording-level problem in the notice document is reported but does not
     # stop the feeds being published; `check` is the guard that fails a run.
     result = {"ok": True, "problems": list(notice["problems"]), "frozen": False,
-              "wrote": [], "phase": "unknown", "days_left": None}
+              "wrote": [], "removed": [], "phase": "unknown", "days_left": None}
 
     if not legacy.is_file() and not live.is_file():
         result.update(ok=False, problems=result["problems"] +
                       [f"neither {LEGACY_USA} nor {LIVE_USA} exists"])
         return result
 
-    already_frozen = is_frozen(legacy)
+    state = window_state(legacy, notice, now)
+    already_frozen = state["frozen"]
     # When the legacy feed is frozen it is this script's own artifact, so the
     # live feed is already the freshest USA list.  Otherwise the scrape pipeline
     # has just written fresh channels to the legacy path: mirror them first,
-    # before anything overwrites them.
-    source = live if already_frozen else legacy
-    if source.is_file():
-        mirrored = strip_notice_entries(source.read_text(encoding="utf-8"))
-        if write_if_changed(live, mirrored, dry_run):
+    # before anything overwrites them.  If the live feed already carries a newer
+    # scrape stamp, keep it and rebuild the stale legacy copy from it instead.
+    live_fresher = (not already_frozen and live.is_file() and legacy.is_file()
+                    and live_is_fresher(live, legacy))
+    if live_fresher:
+        clean_live = strip_notice_entries(live.read_text(encoding="utf-8"))
+        if write_if_changed(live, clean_live, dry_run):
             result["wrote"].append(LIVE_USA)
+    else:
+        source = live if already_frozen else legacy
+        if source.is_file():
+            mirrored = strip_notice_entries(source.read_text(encoding="utf-8"))
+            if write_if_changed(live, mirrored, dry_run):
+                result["wrote"].append(LIVE_USA)
 
-    due = notice["support_ends"] is not None and now >= notice["support_ends"]
+    due = state["ended"]
     if notice["support_ends"] is not None:
         result["days_left"] = max(0, (notice["support_ends"] - now) // 86_400)
-    result["phase"] = "frozen" if (due or already_frozen) else "warning"
 
-    if already_frozen and not due:
+    # Renewing app-update-notice.json moves support_ends_utc into the future
+    # while the legacy feed still carries the old freeze banner.  That is not a
+    # broken freeze: the window is open again, so rebuild the legacy feed from
+    # the fresh live one and drop the old pin.
+    renewed = state["renewal"]
+    if renewed and not live.is_file():
+        result["problems"].append(
+            f"{LIVE_USA} is missing: cannot rebuild {LEGACY_USA} for the renewed support window")
+        result.update(ok=False, phase="frozen", frozen=True)
+        return result
+
+    frozen_phase = due or (already_frozen and not renewed)
+    result["phase"] = "frozen" if frozen_phase else "warning"
+
+    if state["premature"]:
         result["problems"].append(
             f"{LEGACY_USA} is frozen but the published support window has not closed")
         result["ok"] = False
 
-    if due or already_frozen:
+    if renewed or (live_fresher and not due):
+        clean_live = strip_notice_entries(live.read_text(encoding="utf-8"))
+        if write_if_changed(legacy, inject_notice(clean_live, notice), dry_run):
+            result["wrote"].append(LEGACY_USA)
+    elif due or already_frozen:
         # Pin the last scraped channel list once: this is what legacy builds
         # keep after support ends.
         if not pinned.is_file():
-            donor = legacy if not already_frozen else live
+            donor = live if already_frozen or live_fresher else legacy
             if donor.is_file():
                 if write_if_changed(pinned, strip_notice_entries(
                         donor.read_text(encoding="utf-8")), dry_run):
@@ -426,6 +577,17 @@ def apply(root: Path = ROOT, now: int | None = None, dry_run: bool = False) -> d
         warned = inject_notice(legacy.read_text(encoding="utf-8"), notice)
         if write_if_changed(legacy, warned, dry_run):
             result["wrote"].append(LEGACY_USA)
+
+    if not frozen_phase and pinned.is_file():
+        # An open support window has nothing pinned.  This also clears the pin
+        # left by the closed window when the notice is renewed and the legacy
+        # feed goes back to the warning phase.
+        result["removed"].append(PINNED_USA)
+        if dry_run:
+            log(f"[sunset] would remove {relative(pinned)} (support window is open)")
+        else:
+            pinned.unlink()
+            log(f"[sunset] removed {relative(pinned)} (support window is open)")
 
     return result
 
@@ -449,35 +611,48 @@ def check(root: Path = ROOT, now: int | None = None) -> list[str]:
     if live.is_file() and is_notice_entry_text(live.read_text(encoding="utf-8")):
         problems.append(f"{LIVE_USA} carries a notice entry: the live feed must stay clean")
 
-    due = notice["support_ends"] is not None and now >= notice["support_ends"]
-    frozen = is_frozen(legacy) if legacy.is_file() else False
+    state = window_state(legacy, notice, now)
+    due = state["ended"]
+    frozen = state["frozen"]
+    renewal_pending = state["renewal"]
 
     if due and not frozen:
         problems.append(
             f"support ended {format_day(notice['support_ends'])} but {LEGACY_USA} is still "
             f"live: run scripts/legacy_sunset.py apply")
+    if renewal_pending:
+        problems.append(
+            f"{LEGACY_USA} is frozen from the previous support window: "
+            f"{NOTICE_FILE} was renewed (run scripts/legacy_sunset.py apply)")
     if frozen:
+        actual = legacy.read_text(encoding="utf-8")
         if not pinned.is_file():
             problems.append(f"{LEGACY_USA} is frozen but the pin {PINNED_USA} is missing")
-        else:
-            expected = render_frozen(pinned.read_text(encoding="utf-8"), notice)
-            actual = legacy.read_text(encoding="utf-8")
-            if strip_notice_entries(actual) != strip_notice_entries(expected):
+        elif renewal_pending:
+            if channel_body(actual) != channel_body(pinned.read_text(encoding="utf-8")):
                 problems.append(
                     f"{LEGACY_USA} no longer matches the pinned feed: a frozen legacy "
                     f"file must not be edited by hand or by a scrape run")
-            if not is_notice_entry_text(actual):
+        else:
+            expected = render_frozen(pinned.read_text(encoding="utf-8"), notice)
+            if (strip_window_meta(strip_notice_entries(actual))
+                    != strip_window_meta(strip_notice_entries(expected))):
                 problems.append(
-                    f"{LEGACY_USA} is frozen but carries no notice entry, so a legacy "
-                    f"build would never learn why its channels stopped updating")
-    if not due and frozen:
+                    f"{LEGACY_USA} no longer matches the pinned feed: a frozen legacy "
+                    f"file must not be edited by hand or by a scrape run")
+        if not is_notice_entry_text(actual):
+            problems.append(
+                f"{LEGACY_USA} is frozen but carries no notice entry, so a legacy "
+                f"build would never learn why its channels stopped updating")
+    if state["premature"]:
         problems.append(
             f"{LEGACY_USA} is frozen {format_day(notice['support_ends'])} before support ends")
     if legacy.is_file() and not frozen:
         # The warning phase has to actually warn: this entry is the only message
         # an installed 1.0.0-1.0.4 can receive, so its absence means the update
         # was never pushed to the builds that need it.
-        count = count_notice_entries(legacy.read_text(encoding="utf-8"))
+        legacy_text = legacy.read_text(encoding="utf-8")
+        count = count_notice_entries(legacy_text)
         if count == 0:
             problems.append(
                 f"{LEGACY_USA} carries no notice entry: legacy builds would never learn "
@@ -485,6 +660,10 @@ def check(root: Path = ROOT, now: int | None = None) -> list[str]:
         elif count > 1:
             problems.append(
                 f"{LEGACY_USA} carries {count} notice entries; exactly one is allowed")
+        if live.is_file() and strip_notice_entries(legacy_text) != live.read_text(encoding="utf-8"):
+            problems.append(
+                f"{LIVE_USA} and {LEGACY_USA} disagree while support lasts: "
+                f"run scripts/legacy_sunset.py apply")
     return problems
 
 
@@ -503,14 +682,13 @@ def status(root: Path = ROOT, now: int | None = None) -> dict:
     legacy = root / LEGACY_USA
     live = root / LIVE_USA
     pinned = root / PINNED_USA
-    frozen = is_frozen(legacy) if legacy.is_file() else False
-    due = notice["support_ends"] is not None and now >= notice["support_ends"]
+    state = window_state(legacy, notice, now)
 
     def entries(path: Path) -> int:
         return count_entries(path.read_text(encoding="utf-8")) if path.is_file() else 0
 
     return {
-        "phase": "frozen" if frozen else ("due" if due else "warning"),
+        "phase": state["phase"],
         "enabled": notice["enabled"],
         "first_warning": format_day(notice["first_warning"]),
         "support_ends": format_day(notice["support_ends"]),
@@ -532,8 +710,9 @@ def main(argv=None) -> int:
         description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("action", nargs="?", default="apply",
                         choices=("apply", "status", "check"),
-                        help="apply: mirror, attach the notice, freeze if due (default). "
-                             "status: report the phase. check: CI guard, exit 1 on a problem.")
+                        help="apply: mirror, attach the notice, freeze if due, or reopen a "
+                             "renewed window (default). status: report the phase. "
+                             "check: CI guard, exit 1 on a problem.")
     parser.add_argument("--root", default=str(ROOT), help="repository root")
     parser.add_argument("--now", default="", help="pretend it is this UTC date (testing)")
     parser.add_argument("--dry-run", action="store_true", help="report without writing")
@@ -550,7 +729,7 @@ def main(argv=None) -> int:
         log(f"[sunset] {result['phase']} phase: support ends "
             f"{format_day(read_notice(root)['support_ends'])}"
             + (f" ({result['days_left']} day(s) left)" if result["days_left"] is not None else ""))
-        if not result["wrote"]:
+        if not result["wrote"] and not result["removed"]:
             log("[sunset] nothing to write; the published feeds are already correct")
         return 0 if result["ok"] else 1
 

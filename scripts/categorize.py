@@ -1245,10 +1245,12 @@ def split_primary_backups(channels: list, max_backups: int = 0) -> tuple[list, l
 #
 # A shelf the taxonomy defines is deliberate: a single channel on it is kept
 # there, so a small country list still shows its one movie or news channel on
-# the right shelf. The fold only acts on upstream one-off labels. A label in the
-# table below moves to its named parent shelf when that shelf exists; any other
-# unfiled label goes to the Other bucket, never to whichever shelf happens to be
-# largest.
+# the right shelf. A lone region spare is kept only while that region shelf has
+# at most one primary (the small-country case); on a populated region shelf the
+# spare joins Other Backups instead of becoming a one-channel rail group. A
+# label in the table below moves to its named parent shelf when that shelf
+# exists; any other unfiled label goes to the Other bucket, never to whichever
+# shelf happens to be largest.
 SINGLETON_FOLDS: dict[str, str] = {
     "ambiance": "Lifestyle",
     "mood + ambiance": "Lifestyle",
@@ -1404,15 +1406,19 @@ def _fold_key(label: str) -> str:
 def _singleton_destination(group: str, counts: collections.Counter) -> str | None:
     """The shelf or bucket a one-channel group should move onto, or None.
 
-    A deliberate shelf (CURATED_SHELVES) is left alone. A mapped label moves to
-    its named parent shelf when that shelf already holds channels; otherwise it
-    goes to the Other bucket instead of inventing an empty shelf. An unmapped
-    label goes to the Other bucket as well. Spare feeds always use a Backups
-    shelf, never a primary shelf, so audit_backups.py still sees the
-    primary/backup split it checks.
+    A deliberate primary shelf (CURATED_SHELVES) is left alone. A lone spare
+    on a deliberate regional shelf is kept only while that shelf has at most one
+    primary (the small-country case); on a populated regional shelf the lone
+    spare joins Other Backups so the shelf never ships as a one-channel rail
+    group. A mapped label moves to its named parent shelf when that shelf
+    already holds channels; otherwise it goes to the Other bucket instead of
+    inventing an empty shelf. An unmapped label goes to the Other bucket as
+    well. Spare feeds always use a Backups shelf, never a primary shelf, so
+    audit_backups.py still sees the primary/backup split it checks.
     """
     backup = is_backup_group(group)
     bucket = backup_group(OTHER) if backup else OTHER
+    base = base_category(group)
     target = SINGLETON_FOLDS.get(_fold_key(group))
     if target:
         # An explicit mapping is a deliberate filing decision, even when the
@@ -1421,8 +1427,9 @@ def _singleton_destination(group: str, counts: collections.Counter) -> str | Non
         mapped = backup_group(target) if backup else target
         if mapped != group and counts.get(mapped):
             return mapped
-    elif base_category(group) in CURATED_SHELVES:
-        return None
+    elif base in CURATED_SHELVES:
+        if not (backup and base in region_labels() and counts.get(base, 0) > 1):
+            return None
     # A playlist with no other shelf keeps its only shelf: renaming it to the
     # bucket would not remove the one-channel rail row.
     if not any(count and name != group for name, count in counts.items()):

@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generated_utc": "2026-12-24T02:56:16Z",
+  "generated_utc": "2026-12-24T13:51:22Z",
   "source": "playlists/live/USA.m3u",
   "reference": [
     "data/local-markets/us-tv-markets.csv",
@@ -262,6 +262,17 @@
           "chno": "",
           "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Logo_Univision_2019.svg/960px-Logo_Univision_2019.svg.png",
           "url": "https://streaming-live-fcdn.api.prd.univisionnow.com/kmex/kmex.isml/hls/kmex.m3u8",
+          "backup_urls": []
+        },
+        {
+          "callsign": "KNBC",
+          "city": "Los Angeles",
+          "network": "",
+          "name": "KNBC-DT1 (1080p)",
+          "channel_id": "KNBCDT1.us@SD",
+          "chno": "",
+          "logo": "",
+          "url": "https://nbculocallive.akamaized.net/hls/live/2037084/losangeles/stream1/master.m3u8",
           "backup_urls": []
         },
         {
@@ -642,27 +653,6 @@
       ]
     },
     {
-      "id": "USFTLAUDER",
-      "city": "Fort Lauderdale",
-      "state": "FL",
-      "state_name": "Florida",
-      "latitude": 26.1276,
-      "longitude": -80.2122,
-      "stations": [
-        {
-          "callsign": "",
-          "city": "Fort Lauderdale",
-          "network": "",
-          "name": "Fort Lauderdale FLTV (Fort Lauderdale FL) (720p)",
-          "channel_id": "FLTV.us@SD",
-          "chno": "",
-          "logo": "",
-          "url": "https://cdn3.wowza.com/5/cFh0V0QwUVc4SDl2/fortlauderdale/G1118_002/playlist.m3u8",
-          "backup_urls": []
-        }
-      ]
-    },
-    {
       "id": "USJAX",
       "city": "Jacksonville",
       "state": "FL",
@@ -706,7 +696,7 @@
           "callsign": "WSBS",
           "city": "Key West",
           "network": "",
-          "name": "Mega TV WSBS-TV (1080p)",
+          "name": "Mega TV (United States) WSBS-TV (1080p)",
           "channel_id": "MegaTV.us@WSBSTV",
           "chno": "",
           "logo": "https://i.imgur.com/MiPdjSX.png",
@@ -748,10 +738,10 @@
           "callsign": "WLTV",
           "city": "Miami",
           "network": "",
-          "name": "Univision WLTV-DT (Backup 1)",
+          "name": "Univision (WLTV-DT)",
           "channel_id": "Univision.us@WLTVDT",
           "chno": "",
-          "logo": "https://i.imgur.com/Sr3EoK5.png",
+          "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Logo_Univision_2019.svg/960px-Logo_Univision_2019.svg.png",
           "url": "https://streaming-live-fcdn.api.prd.univisionnow.com/wltv/wltv.isml/hls/wltv.m3u8",
           "backup_urls": []
         },
@@ -1745,6 +1735,7 @@
           "logo": "https://i.imgur.com/pvXZ8DX.png",
           "url": "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00327-coxmediagroup-wsocbreaking-ono/playlist.m3u8",
           "backup_urls": [
+            "https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-61f9a6aec68d91e31d4cc86e/?X-Plex-Token=2PWY9hdysby8Rus648NE",
             "https://amg00327-coxmediagroup-wsocbreaking-plex-t51et.amagi.tv/playlist/amg00327-coxmediagroup-wsocbreaking-plex/playlist.m3u8"
           ]
         }
@@ -1837,6 +1828,29 @@
       ]
     },
     {
+      "id": "USNWN",
+      "city": "Newton",
+      "state": "NJ",
+      "state_name": "New Jersey",
+      "latitude": 41.0695,
+      "longitude": -74.8069,
+      "stations": [
+        {
+          "callsign": "WMBC",
+          "city": "Newton",
+          "network": "",
+          "name": "WMBC-DT1 (720p)",
+          "channel_id": "WMBCDT1.us@SD",
+          "chno": "",
+          "logo": "",
+          "url": "http://d029dcec.kazmazpaz.ru/iptv/GVR4V8HYAGBS5V/1098/manifest.m3u8",
+          "backup_urls": [
+            "http://61ce5915.amazzin.pw/iptv/FF38ZQWZHTSV8T4XX9RDZYLB/1098/index.m3u8"
+          ]
+        }
+      ]
+    },
+    {
       "id": "USPAT",
       "city": "Paterson",
       "state": "NJ",
@@ -1899,7 +1913,8 @@
             "https://2-fss-1.streamhoster.com/pl_122/206858-4405346-1/playlist.m3u8",
             "https://2-fss-1.streamhoster.com/pl_122/206858-4412976-1/playlist.m3u8",
             "https://2-fss-1.streamhoster.com/pl_122/206858-4412960-1/playlist.m3u8",
-            "https://2-fss-2.streamhoster.com/pl_120/206858-4404556-1/playlist.m3u8"
+            "https://2-fss-2.streamhoster.com/pl_120/206858-4404556-1/playlist.m3u8",
+            "https://2-fss-2.streamhoster.com/pl_118/206858-4404458-1/playlist.m3u8"
           ]
         },
         {
@@ -3041,7 +3056,6 @@
       "longitude": -82.4,
       "markets": [
         "USCC2",
-        "USFTLAUDER",
         "USJAX",
         "USEYW",
         "USLEE",
@@ -3225,6 +3239,7 @@
       "longitude": -74.7,
       "markets": [
         "USEWR",
+        "USNWN",
         "USPAT"
       ]
     },
@@ -4142,7 +4157,7 @@
     {
       "prefix": "078",
       "state": "NJ",
-      "market": "USPAT",
+      "market": "USNWN",
       "latitude": 40.935,
       "longitude": -74.76
     },
@@ -5843,7 +5858,7 @@
     {
       "prefix": "333",
       "state": "FL",
-      "market": "USFTLAUDER",
+      "market": "USMIA",
       "latitude": 26.128,
       "longitude": -80.213
     },
@@ -10094,7 +10109,7 @@
       "state": "CA",
       "state_name": "California",
       "market": "USLAX",
-      "stations": 5,
+      "stations": 6,
       "latitude": 34.0337,
       "longitude": -118.2813
     },
@@ -10241,15 +10256,6 @@
       "stations": 1,
       "latitude": 26.6253,
       "longitude": -81.9712
-    },
-    {
-      "city": "Fort Lauderdale",
-      "state": "FL",
-      "state_name": "Florida",
-      "market": "USFTLAUDER",
-      "stations": 1,
-      "latitude": 26.1276,
-      "longitude": -80.2122
     },
     {
       "city": "Jacksonville",
@@ -10675,6 +10681,15 @@
       "longitude": -74.1982
     },
     {
+      "city": "Newton",
+      "state": "NJ",
+      "state_name": "New Jersey",
+      "market": "USNWN",
+      "stations": 1,
+      "latitude": 41.0695,
+      "longitude": -74.8069
+    },
+    {
       "city": "Paterson",
       "state": "NJ",
       "state_name": "New Jersey",
@@ -11063,5 +11078,5 @@
     }
   ],
   "market_count": 114,
-  "station_count": 155
+  "station_count": 156
 }

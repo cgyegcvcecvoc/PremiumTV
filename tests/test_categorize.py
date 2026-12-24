@@ -660,6 +660,23 @@ class SingletonCategoryTest(unittest.TestCase):
         self.assertEqual(movie.attrs["group-title"], "Movies")
         self.assertEqual(spare.attrs["group-title"], "Movies Backups")
 
+    def test_a_lone_spare_of_a_populated_region_shelf_joins_other_backups(self):
+        # The 2026-12-23 scrape left one spare in North America Backups while
+        # dozens of North America primaries kept their shelf. The populated
+        # regional shelf is deliberate, but the lone spare must not spend a rail
+        # row on itself; it joins Other Backups instead.
+        spare = channel("WRUA-DT1 (Backup 1)", "North America Backups")
+        primaries = [channel("Antena 7", "North America"),
+                     channel("Canal 10", "North America")]
+        buckets = [channel("Unfiled One (Backup 1)", "Other Backups"),
+                   channel("Unfiled Two (Backup 1)", "Other Backups")]
+        moved = categorize.fold_singleton_groups([spare] + primaries + buckets)
+        self.assertEqual([("North America Backups", "Other Backups")], moved)
+        self.assertEqual(spare.attrs["group-title"], "Other Backups")
+        self.assertEqual(spare.category, "Other Backups")
+        self.assertEqual({item.attrs["group-title"] for item in primaries},
+                         {"North America"})
+
     def test_a_lone_local_tv_station_files_onto_news_and_its_spare_onto_news_backups(self):
         # The USA-only lists carry one local station (Boston 25) and its spare.
         # Issue #211: the station stays discoverable under the News parent

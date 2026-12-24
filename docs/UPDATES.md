@@ -133,8 +133,14 @@ channel scrape, not the listings for the channels a legacy build still has.
 
 `scripts/legacy_sunset.py apply` runs on every publishing pass: it refreshes the
 live feed, attaches exactly one fresh notice entry to the legacy feed (replacing
-any earlier one), and freezes on the published date. The deep check, the verifier
-and the guide builder all skip that entry, so a message can never be counted as a
+any earlier one), and freezes on the published date. If the live feed already
+has a newer update stamp than the legacy copy, it keeps the live list and
+rebuilds the stale legacy feed from it instead of overwriting live. If
+`app-update-notice.json`
+is renewed to a new future `support_ends_utc` after a freeze, the next `apply`
+reopens the warning window: it rebuilds the legacy feed from the live feed with
+the new notice and removes the old pin. The deep check, the verifier and the
+guide builder all skip that entry, so a message can never be counted as a
 channel, probed as a dead link or added to a guide.
 
 The notice entry is marked `tvg-notice="app-update"`, and both apps' parsers drop

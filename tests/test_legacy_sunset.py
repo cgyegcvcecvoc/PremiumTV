@@ -11,6 +11,8 @@ contract ``scripts/legacy_sunset.py`` implements:
     receiving scrape updates;
   * the freeze is idempotent, survives a scrape run rewriting the file, and is
     reported by the CI guard when it does not;
+  * renewing the notice after a freeze rebuilds the legacy feed from the live
+    feed, removes the old pin, and returns to the warning phase;
   * every consumer that must not go stale resolves the live feed, not the pin;
   * the notice entry is marked so both apps drop it instead of playing it.
 """
@@ -64,6 +66,7 @@ class FixtureTree:
     def __init__(self, notice: dict | None = None) -> None:
         self.root = Path(tempfile.mkdtemp(prefix="premiumtv-sunset-"))
         (self.root / "playlists" / "countries").mkdir(parents=True)
+        (self.root / "playlists" / "live").mkdir(parents=True)
         document = json.loads(NOTICE_PATH.read_text(encoding="utf-8"))
         if notice:
             document.update(notice)
@@ -202,6 +205,69 @@ class WarningPhaseTests(unittest.TestCase):
         self.assertTrue(any("has not closed" in problem for problem in result["problems"]),
                         result["problems"])
 
+    def test_a_newer_live_feed_is_not_overwritten_by_a_stale_legacy_feed(self):
+        # A scrape or concurrent publish can update live/USA first while
+        # countries/USA still carries yesterday's list. The warning-phase
+        # self-heal must keep the fresh live feed and rebuild legacy from it.
+        fresh = self.tree.channels.replace(
+            "updated 2026-10-17 18:54 UTC", "updated 2026-10-23 22:51 UTC"
+        ).replace("https://example.com/two.m3u8", "https://example.com/two-fresh.m3u8")
+        self.tree.live.write_text(fresh, encoding="utf-8")
+
+        result = self.tree.apply(day_before_support_ends())
+        self.assertTrue(result["ok"], result["problems"])
+        self.assertEqual(result["phase"], "warning")
+        self.assertEqual(self.tree.live.read_text(encoding="utf-8"), fresh,
+                         "the freshly scraped live feed must not be replaced by stale legacy")
+        legacy = self.tree.legacy.read_text(encoding="utf-8")
+        self.assertEqual(legacy_sunset.strip_notice_entries(legacy), fresh,
+                         "the stale legacy feed is rebuilt from the newer live one")
+        self.assertIn("two-fresh.m3u8", legacy)
+        self.assertNotIn("https://example.com/two.m3u8", legacy)
+        self.assertEqual(legacy_sunset.count_notice_entries(legacy), 1)
+        self.assertEqual(legacy_sunset.check(self.tree.root,
+                                             now=day_before_support_ends()), [])
+
+    def test_check_reports_stale_legacy_until_apply_rebuilds_it(self):
+        fresh = self.tree.channels.replace(
+            "updated 2026-10-17 18:54 UTC", "updated 2026-10-23 22:51 UTC")
+        self.tree.live.write_text(fresh, encoding="utf-8")
+        problems = legacy_sunset.check(self.tree.root, now=day_before_support_ends())
+        self.assertTrue(any("disagree while support lasts" in problem
+                            for problem in problems), problems)
+        self.tree.apply(day_before_support_ends())
+        self.assertEqual(legacy_sunset.check(self.tree.root,
+                                             now=day_before_support_ends()), [])
+
+    def test_a_newer_legacy_scrape_still_refreshes_an_older_live_feed(self):
+        fresh = self.tree.channels.replace(
+            "updated 2026-10-17 18:54 UTC", "updated 2026-10-23 22:51 UTC"
+        ).replace("https://example.com/one.m3u8", "https://example.com/one-fresh.m3u8")
+        self.tree.live.write_text(self.tree.channels, encoding="utf-8")
+        self.tree.legacy.write_text(fresh, encoding="utf-8")
+
+        result = self.tree.apply(day_before_support_ends())
+        self.assertTrue(result["ok"], result["problems"])
+        self.assertEqual(self.tree.live.read_text(encoding="utf-8"), fresh)
+        self.assertEqual(legacy_sunset.strip_notice_entries(
+            self.tree.legacy.read_text(encoding="utf-8")), fresh)
+
+    def test_a_newer_live_feed_is_pinned_when_the_freeze_is_due(self):
+        fresh = self.tree.channels.replace(
+            "updated 2026-10-17 18:54 UTC", "updated 2026-10-23 22:51 UTC"
+        ).replace("https://example.com/one.m3u8", "https://example.com/one-fresh.m3u8")
+        self.tree.live.write_text(fresh, encoding="utf-8")
+
+        result = self.tree.apply(day_after_support_ends())
+        self.assertTrue(result["ok"], result["problems"])
+        self.assertEqual(result["phase"], "frozen")
+        self.assertEqual(self.tree.pinned.read_text(encoding="utf-8"), fresh,
+                         "the pin takes the freshest available feed, not the stale legacy copy")
+        legacy = self.tree.legacy.read_text(encoding="utf-8")
+        self.assertIn("https://example.com/one-fresh.m3u8", legacy)
+        self.assertEqual(legacy_sunset.check(self.tree.root,
+                                             now=day_after_support_ends()), [])
+
 
 class FreezeTests(unittest.TestCase):
     """On and after the sunset: the legacy feed is pinned and stops updating."""
@@ -301,6 +367,169 @@ class FreezeTests(unittest.TestCase):
         self.assertIn("https://example.com/one-v2.m3u8",
                       self.tree.live.read_text(encoding="utf-8"),
                       "current builds keep getting fresh channels after the sunset")
+
+
+class RenewalTests(unittest.TestCase):
+    """Renewing the notice after a freeze opens the warning window again."""
+
+    def setUp(self):
+        self.tree = FixtureTree()
+        self.addCleanup(self.tree.close)
+
+    def renew_notice(self, days: int = 30) -> int:
+        """Move both notice dates forward and return one day before the new sunset."""
+        import datetime as dt
+
+        path = self.tree.root / legacy_sunset.NOTICE_FILE
+        document = json.loads(path.read_text(encoding="utf-8"))
+        for key in ("first_warning_utc", "support_ends_utc"):
+            when = dt.datetime.fromtimestamp(
+                legacy_sunset.parse_instant(document[key]) + days * 86_400,
+                dt.timezone.utc)
+            document[key] = when.strftime("%Y-%m-%dT%H:%M:%SZ")
+        path.write_text(json.dumps(document, indent=2), encoding="utf-8")
+        return legacy_sunset.parse_instant(document["support_ends_utc"]) - 86_400
+
+    def test_a_renewed_notice_rebuilds_legacy_from_live_and_drops_the_pin(self):
+        self.tree.apply(day_after_support_ends())
+        self.assertTrue(self.tree.pinned.is_file())
+        now = self.renew_notice()
+        fresh_live = self.tree.channels.replace(
+            "https://example.com/one.m3u8", "https://example.com/one-renewed.m3u8")
+        self.tree.live.write_text(fresh_live, encoding="utf-8")
+
+        result = self.tree.apply(now)
+        self.assertTrue(result["ok"], result["problems"])
+        self.assertEqual(result["phase"], "warning")
+        self.assertFalse(result["frozen"])
+        self.assertFalse(self.tree.pinned.exists(),
+                         "the old pin must go when the support window reopens")
+
+        legacy = self.tree.legacy.read_text(encoding="utf-8")
+        self.assertFalse(legacy_sunset.is_frozen(self.tree.legacy))
+        self.assertNotIn(legacy_sunset.FROZEN_MARKER, legacy)
+        self.assertEqual(legacy_sunset.strip_notice_entries(legacy), fresh_live,
+                         "the renewed legacy feed must be rebuilt from the live feed")
+        self.assertIn("https://example.com/one-renewed.m3u8", legacy)
+        self.assertNotIn("https://example.com/one.m3u8", legacy)
+        self.assertEqual(legacy_sunset.count_notice_entries(legacy), 1)
+        notice = legacy_sunset.read_notice(self.tree.root)
+        self.assertIn(legacy_sunset.format_day(notice["support_ends"]), legacy)
+        first_entry = next(line for line in legacy.splitlines()
+                           if line.startswith("#EXTINF"))
+        self.assertTrue(legacy_sunset.is_notice_entry(first_entry))
+        self.assertIn(" and older ends ", first_entry)
+        self.assertNotIn(" and older ended ", first_entry)
+        self.assertFalse(legacy_sunset.is_notice_entry_text(
+            self.tree.live.read_text(encoding="utf-8")))
+        self.assertEqual(legacy_sunset.check(self.tree.root, now=now), [])
+
+    def test_the_second_apply_after_renewal_changes_nothing(self):
+        self.tree.apply(day_after_support_ends())
+        now = self.renew_notice()
+        self.tree.apply(now)
+        before_legacy = self.tree.legacy.read_text(encoding="utf-8")
+        before_live = self.tree.live.read_text(encoding="utf-8")
+
+        result = self.tree.apply(now)
+        self.assertTrue(result["ok"], result["problems"])
+        self.assertEqual(result["wrote"], [])
+        self.assertEqual(result["removed"], [])
+        self.assertEqual(self.tree.legacy.read_text(encoding="utf-8"), before_legacy)
+        self.assertEqual(self.tree.live.read_text(encoding="utf-8"), before_live)
+
+    def test_check_reports_a_pending_renewal_until_apply_reopens_the_window(self):
+        self.tree.apply(day_after_support_ends())
+        now = self.renew_notice()
+        problems = legacy_sunset.check(self.tree.root, now=now)
+        self.assertTrue(any("was renewed" in problem for problem in problems), problems)
+        self.assertFalse(any("must not be edited" in problem for problem in problems),
+                         problems)
+
+    def test_a_same_day_time_extension_is_still_a_renewal(self):
+        path = self.tree.root / legacy_sunset.NOTICE_FILE
+        document = json.loads(path.read_text(encoding="utf-8"))
+        document["first_warning_utc"] = "2026-12-23T12:00:00Z"
+        document["support_ends_utc"] = "2027-01-22T12:00:00Z"
+        path.write_text(json.dumps(document, indent=2), encoding="utf-8")
+        self.tree.apply(legacy_sunset.parse_instant("2027-01-22T13:00:00Z"))
+        self.assertTrue(legacy_sunset.is_frozen(self.tree.legacy))
+
+        document["support_ends_utc"] = "2027-01-22T23:59:59Z"
+        path.write_text(json.dumps(document, indent=2), encoding="utf-8")
+        now = legacy_sunset.parse_instant("2027-01-22T14:00:00Z")
+        problems = legacy_sunset.check(self.tree.root, now=now)
+        self.assertTrue(any("was renewed" in problem for problem in problems), problems)
+
+        result = self.tree.apply(now)
+        self.assertTrue(result["ok"], result["problems"])
+        self.assertEqual(result["phase"], "warning")
+        self.assertFalse(legacy_sunset.is_frozen(self.tree.legacy))
+        self.assertIn("Jan 22, 2027", self.tree.legacy.read_text(encoding="utf-8"))
+        self.assertEqual(legacy_sunset.check(self.tree.root, now=now), [])
+
+    def test_a_renewal_works_when_the_old_pin_is_already_missing(self):
+        self.tree.apply(day_after_support_ends())
+        self.tree.pinned.unlink()
+        now = self.renew_notice()
+
+        result = self.tree.apply(now)
+        self.assertTrue(result["ok"], result["problems"])
+        self.assertEqual(result["phase"], "warning")
+        self.assertFalse(self.tree.pinned.exists())
+        self.assertFalse(legacy_sunset.is_frozen(self.tree.legacy))
+        self.assertEqual(legacy_sunset.check(self.tree.root, now=now), [])
+
+    def test_check_still_reports_tampering_during_a_pending_renewal(self):
+        self.tree.apply(day_after_support_ends())
+        now = self.renew_notice()
+        tampered = self.tree.legacy.read_text(encoding="utf-8").replace(
+            "one.m3u8", "tampered.m3u8")
+        self.tree.legacy.write_text(tampered, encoding="utf-8")
+
+        problems = legacy_sunset.check(self.tree.root, now=now)
+        self.assertTrue(any("was renewed" in problem for problem in problems), problems)
+        self.assertTrue(any("pinned feed" in problem for problem in problems), problems)
+
+    def test_status_reports_a_pending_renewal(self):
+        self.tree.apply(day_after_support_ends())
+        now = self.renew_notice()
+        self.assertEqual(legacy_sunset.status(self.tree.root, now=now)["phase"],
+                         "renewal")
+        self.tree.apply(now)
+        self.assertEqual(legacy_sunset.status(self.tree.root, now=now)["phase"],
+                         "warning")
+
+    def test_a_dry_run_after_renewal_writes_and_removes_nothing(self):
+        self.tree.apply(day_after_support_ends())
+        now = self.renew_notice()
+        frozen = self.tree.legacy.read_text(encoding="utf-8")
+        pinned = self.tree.pinned.read_text(encoding="utf-8")
+
+        result = legacy_sunset.apply(self.tree.root, now=now, dry_run=True)
+        self.assertEqual(result["phase"], "warning")
+        self.assertIn(legacy_sunset.LEGACY_USA, result["wrote"])
+        self.assertIn(legacy_sunset.PINNED_USA, result["removed"])
+        self.assertEqual(self.tree.legacy.read_text(encoding="utf-8"), frozen)
+        self.assertTrue(self.tree.pinned.is_file())
+        self.assertEqual(self.tree.pinned.read_text(encoding="utf-8"), pinned)
+
+    def test_a_renewal_after_a_scrape_overwrote_the_freeze_clears_the_old_pin(self):
+        self.tree.apply(day_after_support_ends())
+        fresh = self.tree.channels.replace(
+            "https://example.com/two.m3u8", "https://example.com/two-fresh.m3u8")
+        self.tree.legacy.write_text(fresh, encoding="utf-8")
+        now = self.renew_notice()
+
+        result = self.tree.apply(now)
+        self.assertTrue(result["ok"], result["problems"])
+        self.assertEqual(result["phase"], "warning")
+        self.assertFalse(self.tree.pinned.exists())
+        legacy = self.tree.legacy.read_text(encoding="utf-8")
+        self.assertEqual(legacy_sunset.strip_notice_entries(legacy), fresh)
+        self.assertEqual(self.tree.live.read_text(encoding="utf-8"), fresh)
+        self.assertEqual(legacy_sunset.count_notice_entries(legacy), 1)
+        self.assertEqual(legacy_sunset.check(self.tree.root, now=now), [])
 
 
 class NoticeEntryTests(unittest.TestCase):

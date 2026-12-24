@@ -32,13 +32,25 @@
     <display-name>Efarina TV (720p)</display-name>
     <icon src="https://i.imgur.com/iYTimXh.png" />
   </channel>
+  <channel id="MaduTV.id@SD">
+    <display-name>Madu TV (1080p) [Not 24/7]</display-name>
+    <icon src="https://i.imgur.com/cKpgbgW.png" />
+  </channel>
   <channel id="PKTV.id@SD">
     <display-name>PKTV (480p)</display-name>
     <icon src="https://i.imgur.com/mldv8Sf.png" />
   </channel>
+  <channel id="PujaTVAceh.id@SD">
+    <display-name>Puja TV Aceh (1080p) [Not 24/7]</display-name>
+    <icon src="https://i.imgur.com/0TqABCL.png" />
+  </channel>
   <channel id="RadarLampungTV.id@SD">
     <display-name>Radar Lampung TV (480p)</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/id/4/42/Logo_RadarTV_Lampung.png" />
+  </channel>
+  <channel id="RCTV.id@SD">
+    <display-name>RCTV (Indonesia) (720p) [Not 24/7]</display-name>
+    <icon src="https://i.imgur.com/CyIlt0y.png" />
   </channel>
   <channel id="SalamTV.id@SD">
     <display-name>Salam TV (720p)</display-name>
@@ -76,9 +88,8 @@
     <display-name>Stara TV Parahyangan (720p)</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/9/91/Stara_TV_Sumedang_fix.png" />
   </channel>
-  <channel id="SultraTV.id@SD">
-    <display-name>Sultra TV (720p) [Not 24/7]</display-name>
-    <icon src="https://i.imgur.com/cmpbNJz.png" />
+  <channel id="TimorTV.id@HD">
+    <display-name>Timor TV (1080p)</display-name>
   </channel>
   <channel id="TransTV.id@HD">
     <display-name>Trans TV HD (720p)</display-name>
@@ -306,6 +317,10 @@
     <display-name>BMS TV (720p) [Not 24/7]</display-name>
     <icon src="https://i.imgur.com/snMxng5.png" />
   </channel>
+  <channel id="BungoTV.id@SD">
+    <display-name>Bungo TV (480p) [Not 24/7]</display-name>
+    <icon src="https://i.imgur.com/OrCrtDA.png" />
+  </channel>
   <channel id="DhohoTV.id@SD">
     <display-name>Dhoho TV (720p)</display-name>
     <icon src="https://i.imgur.com/4Khyyfh.png" />
@@ -314,9 +329,17 @@
     <display-name>Duta TV (360p) [Not 24/7]</display-name>
     <icon src="https://i.imgur.com/B4JW54M.png" />
   </channel>
+  <channel id="IzzahTV.id@SD">
+    <display-name>Izzah TV</display-name>
+    <icon src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/izzah-tv-e578af7094d088aeb7f1.png" />
+  </channel>
   <channel id="JambiTV.id@SD">
     <display-name>Jambi TV</display-name>
     <icon src="https://static.wikia.nocookie.net/logopedia/images/1/15/Jambi_TV.png" />
+  </channel>
+  <channel id="JogjaTV.id@SD">
+    <display-name>Jogja TV (720p) [Not 24/7]</display-name>
+    <icon src="https://static.wikia.nocookie.net/logopedia/images/4/40/Jogjatvnew.png" />
   </channel>
   <channel id="KilisuciTV.id@SD">
     <display-name>Kilisuci TV</display-name>
@@ -413,19 +436,6 @@
     <display-name>Indonesiana.TV (720p)</display-name>
     <icon src="https://i.imgur.com/192wiS1.png" />
   </channel>
-  <channel id="KidsTV.id@SD">
-    <display-name>Kids TV</display-name>
-    <display-name>СТС Kids HD</display-name>
-    <display-name>7514</display-name>
-    <display-name>408147</display-name>
-    <display-name>Шант Kids HD</display-name>
-    <display-name>444564</display-name>
-    <icon src="https://epg.pw/media/images/epg/2024/06/08/20240608034511715636_77.png" />
-  </channel>
-  <channel id="VTV.id@SD">
-    <display-name>VTV (Indonesia) (720p)</display-name>
-    <icon src="https://i.postimg.cc/cJRJr3BR/2560px-VTV-Indonesia-White-2023-svg.png" />
-  </channel>
   <channel id="BTV.id@SD">
     <display-name>BTV (Indonesia) (1080p)</display-name>
     <display-name>BTV</display-name>
@@ -441,6 +451,15 @@
     <display-name>The Indonesia Channel (免費)</display-name>
     <display-name>548544</display-name>
     <icon src="https://i.imgur.com/jAAPgpV.png" />
+  </channel>
+  <channel id="KidsTV.id@SD">
+    <display-name>Kids TV</display-name>
+    <display-name>СТС Kids HD</display-name>
+    <display-name>7514</display-name>
+    <display-name>408147</display-name>
+    <display-name>Шант Kids HD</display-name>
+    <display-name>444564</display-name>
+    <icon src="https://epg.pw/media/images/epg/2024/06/08/20240608034511715636_77.png" />
   </channel>
   <channel id="My Cinema">
     <display-name>My Cinema</display-name>
@@ -9799,13 +9818,6 @@
   <programme start="20261226133000 +0000" stop="20261226140000 +0000" channel="TVRI.id@HD">
     <title>TVRI</title>
   </programme>
-  <programme start="20261224073000 +0000" stop="20261224074500 +0000" channel="DAAITV.id@SD">
-    <title>Master Cheng Yen Bercerita</title>
-    <date>20261224</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
   <programme start="20261224074500 +0000" stop="20261224080000 +0000" channel="DAAITV.id@SD">
     <title>Kartun Petualangan Xiao Li Zi</title>
     <date>20261224</date>
@@ -10366,169 +10378,841 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261224070100 +0000" stop="20261224074500 +0000" channel="KidsTV.id@SD">
-    <title>м/ф Вулливуд Минуточку ┊ 46 – Балетная пачка и 2 др</title>
-    <desc>Пять вязаных гномов, живущих в шерстяном мире, отправляются в безумные приключения, которые оживляют двое детей в своей игровой комнате – Лила и Марко. Они превращают повседневные эмоции в весёлые шалости. Реж: Эммануэль Линдерер. 2025</desc>
+  <programme start="20261224070300 +0000" stop="20261224083000 +0000" channel="BTV.id@SD">
+    <title>Jalan Dakwah</title>
     <date>20261224</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261224074500 +0000" stop="20261224075200 +0000" channel="KidsTV.id@SD">
-    <title>м/ф Чуч-Мяуч 2 ┊ 13 – Нескучный двор</title>
-    <desc>Цирковое представление настолько впечатляет детей, что они мечтают его продлить. В итоге двор превращается в арену с жонглирующей фантиками мусоркой, гогочущей метлой и весёлым удавом-шлангом. Реж.: Мария Вселенская, Катерина Савчук, Александра Беспалова, Анастасия Чижикова, Галина Шахова, Анастасия Воронина, Валерия Каспирович, Полина Никифорова, Ольга Шаман, Ольга Громова, Кирилл Гарманов, Татья</desc>
+  <programme start="20261224083000 +0000" stop="20261224091500 +0000" channel="BTV.id@SD">
+    <title>Pecah Telur</title>
     <date>20261224</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261224075200 +0000" stop="20261224075900 +0000" channel="KidsTV.id@SD">
-    <title>м/ф Чуч-Мяуч 2 ┊ 14 – Раз тарелка, два тарелка</title>
-    <desc>Цирковое представление настолько впечатляет детей, что они мечтают его продлить. В итоге двор превращается в арену с жонглирующей фантиками мусоркой, гогочущей метлой и весёлым удавом-шлангом. Реж.: Мария Вселенская, Катерина Савчук, Александра Беспалова, Анастасия Чижикова, Галина Шахова, Анастасия Воронина, Валерия Каспирович, Полина Никифорова, Ольга Шаман, Ольга Громова, Кирилл Гарманов, Татья</desc>
+  <programme start="20261224091500 +0000" stop="20261224094500 +0000" channel="BTV.id@SD">
+    <title>Kuyliner</title>
     <date>20261224</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261224075900 +0000" stop="20261224080600 +0000" channel="KidsTV.id@SD">
-    <title>м/ф Чуч-Мяуч 2 ┊ 15 – Свистать всех наверх!</title>
-    <desc>Цирковое представление настолько впечатляет детей, что они мечтают его продлить. В итоге двор превращается в арену с жонглирующей фантиками мусоркой, гогочущей метлой и весёлым удавом-шлангом. Реж.: Мария Вселенская, Катерина Савчук, Александра Беспалова, Анастасия Чижикова, Галина Шахова, Анастасия Воронина, Валерия Каспирович, Полина Никифорова, Ольга Шаман, Ольга Громова, Кирилл Гарманов, Татья</desc>
+  <programme start="20261224094500 +0000" stop="20261224103000 +0000" channel="BTV.id@SD">
+    <title>Masak Ala Devina Hermawan</title>
     <date>20261224</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261224080600 +0000" stop="20261224081400 +0000" channel="KidsTV.id@SD">
-    <title>м/ф Чуч-Мяуч 2 ┊ 16 – Осторожно, пингвины!</title>
-    <desc>Цирковое представление настолько впечатляет детей, что они мечтают его продлить. В итоге двор превращается в арену с жонглирующей фантиками мусоркой, гогочущей метлой и весёлым удавом-шлангом. Реж.: Мария Вселенская, Катерина Савчук, Александра Беспалова, Анастасия Чижикова, Галина Шахова, Анастасия Воронина, Валерия Каспирович, Полина Никифорова, Ольга Шаман, Ольга Громова, Кирилл Гарманов, Татья</desc>
+  <programme start="20261224103000 +0000" stop="20261224120000 +0000" channel="BTV.id@SD">
+    <title>Film Spesial Natal: Joseph</title>
     <date>20261224</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261224081400 +0000" stop="20261224082100 +0000" channel="KidsTV.id@SD">
-    <title>м/ф Чуч-Мяуч 2 ┊ 17 – Суперигра</title>
-    <desc>Цирковое представление настолько впечатляет детей, что они мечтают его продлить. В итоге двор превращается в арену с жонглирующей фантиками мусоркой, гогочущей метлой и весёлым удавом-шлангом. Реж.: Мария Вселенская, Катерина Савчук, Александра Беспалова, Анастасия Чижикова, Галина Шахова, Анастасия Воронина, Валерия Каспирович, Полина Никифорова, Ольга Шаман, Ольга Громова, Кирилл Гарманов, Татья</desc>
+  <programme start="20261224120000 +0000" stop="20261224130000 +0000" channel="BTV.id@SD">
+    <title>Jendela Dunia</title>
     <date>20261224</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261224082100 +0000" stop="20261224082800 +0000" channel="KidsTV.id@SD">
-    <title>м/ф Чуч-Мяуч 2 ┊ 18 – Древняя ракушка</title>
-    <desc>Цирковое представление настолько впечатляет детей, что они мечтают его продлить. В итоге двор превращается в арену с жонглирующей фантиками мусоркой, гогочущей метлой и весёлым удавом-шлангом. Реж.: Мария Вселенская, Катерина Савчук, Александра Беспалова, Анастасия Чижикова, Галина Шахова, Анастасия Воронина, Валерия Каспирович, Полина Никифорова, Ольга Шаман, Ольга Громова, Кирилл Гарманов, Татья</desc>
+  <programme start="20261224130000 +0000" stop="20261224150000 +0000" channel="BTV.id@SD">
+    <title>Berita Satu Siang</title>
     <date>20261224</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261224082800 +0000" stop="20261224083500 +0000" channel="KidsTV.id@SD">
-    <title>м/ф Чуч-Мяуч 2 ┊ 19 – Друг из прошлого</title>
-    <desc>Цирковое представление настолько впечатляет детей, что они мечтают его продлить. В итоге двор превращается в арену с жонглирующей фантиками мусоркой, гогочущей метлой и весёлым удавом-шлангом. Реж.: Мария Вселенская, Катерина Савчук, Александра Беспалова, Анастасия Чижикова, Галина Шахова, Анастасия Воронина, Валерия Каспирович, Полина Никифорова, Ольга Шаман, Ольга Громова, Кирилл Гарманов, Татья</desc>
+  <programme start="20261224150000 +0000" stop="20261224160000 +0000" channel="BTV.id@SD">
+    <title>Jalan Dakwah</title>
     <date>20261224</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261224083500 +0000" stop="20261224084200 +0000" channel="KidsTV.id@SD">
-    <title>м/ф Чуч-Мяуч 2 ┊ 20 – Одна команда</title>
-    <desc>Цирковое представление настолько впечатляет детей, что они мечтают его продлить. В итоге двор превращается в арену с жонглирующей фантиками мусоркой, гогочущей метлой и весёлым удавом-шлангом. Реж.: Мария Вселенская, Катерина Савчук, Александра Беспалова, Анастасия Чижикова, Галина Шахова, Анастасия Воронина, Валерия Каспирович, Полина Никифорова, Ольга Шаман, Ольга Громова, Кирилл Гарманов, Татья</desc>
+  <programme start="20261224160000 +0000" stop="20261224170000 +0000" channel="BTV.id@SD">
+    <title>Ruang Tengah</title>
     <date>20261224</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261224084200 +0000" stop="20261224084900 +0000" channel="KidsTV.id@SD">
-    <title>м/ф Чуч-Мяуч 2 ┊ 21 – Побежали!</title>
-    <desc>Цирковое представление настолько впечатляет детей, что они мечтают его продлить. В итоге двор превращается в арену с жонглирующей фантиками мусоркой, гогочущей метлой и весёлым удавом-шлангом. Реж.: Мария Вселенская, Катерина Савчук, Александра Беспалова, Анастасия Чижикова, Галина Шахова, Анастасия Воронина, Валерия Каспирович, Полина Никифорова, Ольга Шаман, Ольга Громова, Кирилл Гарманов, Татья</desc>
+  <programme start="20261224170000 +0000" stop="20261224190000 +0000" channel="BTV.id@SD">
+    <title>Berita Satu Utama</title>
     <date>20261224</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261224084900 +0000" stop="20261224085800 +0000" channel="KidsTV.id@SD">
-    <title>м/ф Чуч-Мяуч 2 ┊ 22 – Снежный человек</title>
-    <desc>Цирковое представление настолько впечатляет детей, что они мечтают его продлить. В итоге двор превращается в арену с жонглирующей фантиками мусоркой, гогочущей метлой и весёлым удавом-шлангом. Реж.: Мария Вселенская, Катерина Савчук, Александра Беспалова, Анастасия Чижикова, Галина Шахова, Анастасия Воронина, Валерия Каспирович, Полина Никифорова, Ольга Шаман, Ольга Громова, Кирилл Гарманов, Татья</desc>
+  <programme start="20261224190000 +0000" stop="20261224200000 +0000" channel="BTV.id@SD">
+    <title>Berita Satu Malam</title>
     <date>20261224</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261224085800 +0000" stop="20261224090900 +0000" channel="KidsTV.id@SD">
-    <title>м/ф Робокар Поли и его друзья 4 ┊ 11 – В гостях у Трэки</title>
-    <desc>Мини, Бенни и Роди учатся морскому делу. Оказавшись на побережье впервые в жизни, любопытный Роди мечтает узнать, что находится за горизонтом. Чтобы отправиться в далекое путешествие, он решает тайком пробраться на корабль Марин. Реж.: Рой Вижл, Ем Джун Янг. В ролях: Марк Томпсон, Джейсон Гриффит, Ребекка Солер, Вероника Тейлор, Эйлин Стивенс, Дэйв Уиллис. Южная Корея</desc>
+  <programme start="20261224200000 +0000" stop="20261224220000 +0000" channel="BTV.id@SD">
+    <title>Energi Mineral Forum</title>
     <date>20261224</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261224090900 +0000" stop="20261224092000 +0000" channel="KidsTV.id@SD">
-    <title>м/ф Робокар Поли и его друзья 4 ┊ 12 – Хочу пересечь море</title>
-    <desc>Мини, Бенни и Роди учатся морскому делу. Оказавшись на побережье впервые в жизни, любопытный Роди мечтает узнать, что находится за горизонтом. Чтобы отправиться в далекое путешествие, он решает тайком пробраться на корабль Марин. Реж.: Рой Вижл, Ем Джун Янг. В ролях: Марк Томпсон, Джейсон Гриффит, Ребекка Солер, Вероника Тейлор, Эйлин Стивенс, Дэйв Уиллис. Южная Корея</desc>
+  <programme start="20261224220000 +0000" stop="20261224224500 +0000" channel="BTV.id@SD">
+    <title>Berita Satu Utama</title>
     <date>20261224</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261224092000 +0000" stop="20261224093100 +0000" channel="KidsTV.id@SD">
-    <title>м/ф Робокар Поли и его друзья 4 ┊ 13 – Битва в лесу ┊ 1</title>
-    <desc>Мини, Бенни и Роди учатся морскому делу. Оказавшись на побережье впервые в жизни, любопытный Роди мечтает узнать, что находится за горизонтом. Чтобы отправиться в далекое путешествие, он решает тайком пробраться на корабль Марин. Реж.: Рой Вижл, Ем Джун Янг. В ролях: Марк Томпсон, Джейсон Гриффит, Ребекка Солер, Вероника Тейлор, Эйлин Стивенс, Дэйв Уиллис. Южная Корея</desc>
+  <programme start="20261224224500 +0000" stop="20261224233000 +0000" channel="BTV.id@SD">
+    <title>Berita Satu Malam</title>
     <date>20261224</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261224093100 +0000" stop="20261224094200 +0000" channel="KidsTV.id@SD">
-    <title>м/ф Робокар Поли и его друзья 4 ┊ 14 – Битва в лесу ┊ 2</title>
-    <desc>Мини, Бенни и Роди учатся морскому делу. Оказавшись на побережье впервые в жизни, любопытный Роди мечтает узнать, что находится за горизонтом. Чтобы отправиться в далекое путешествие, он решает тайком пробраться на корабль Марин. Реж.: Рой Вижл, Ем Джун Янг. В ролях: Марк Томпсон, Джейсон Гриффит, Ребекка Солер, Вероника Тейлор, Эйлин Стивенс, Дэйв Уиллис. Южная Корея</desc>
+  <programme start="20261224233000 +0000" stop="20261225003000 +0000" channel="BTV.id@SD">
+    <title>Mitos Tengah Malam</title>
     <date>20261224</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261224094200 +0000" stop="20261224094800 +0000" channel="KidsTV.id@SD">
-    <title>м/ф Робокар Поли: Рой и пожарная безопасность Очень страшное землетрясение</title>
-    <desc>Землетрясение – природная катастрофа, способная вызвать серьезные разрушения! А теперь Рой расскажет нам, что делать в случае землетряения! Реж: Юнг Кванг Су. В ролях: Кейт Бристоль, Джейсон Гриффит, Ребекка Солер, Марк Томпсон. Южная Корея, 2017</desc>
+  <programme start="20261225003000 +0000" stop="20261225013000 +0000" channel="BTV.id@SD">
+    <title>Supercar Championship</title>
+    <date>20261225</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261225013000 +0000" stop="20261225022700 +0000" channel="BTV.id@SD">
+    <title>UIPM 2026</title>
+    <date>20261225</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261225022700 +0000" stop="20261225023000 +0000" channel="BTV.id@SD">
+    <title>Tanah Airku</title>
+    <date>20261225</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261225023000 +0000" stop="20261225030000 +0000" channel="BTV.id@SD">
+    <title>Jendela Dunia</title>
+    <date>20261225</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261225030000 +0000" stop="20261225033000 +0000" channel="BTV.id@SD">
+    <title>Saksi Mata</title>
+    <date>20261225</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261225033000 +0000" stop="20261225040000 +0000" channel="BTV.id@SD">
+    <title>Indonesia Update: Ekspos</title>
+    <date>20261225</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261225040000 +0000" stop="20261225050000 +0000" channel="BTV.id@SD">
+    <title>Berita Satu Malam</title>
+    <date>20261225</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261225050000 +0000" stop="20261225060000 +0000" channel="BTV.id@SD">
+    <title>Berita Satu Utama</title>
+    <date>20261225</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261225060000 +0000" stop="20261225070000 +0000" channel="BTV.id@SD">
+    <title>Berita Satu Pagi</title>
+    <date>20261225</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261225070000 +0000" stop="20261225070300 +0000" channel="BTV.id@SD">
+    <title>Indonesia Raya</title>
+    <date>20261225</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261225070300 +0000" stop="20261225080000 +0000" channel="BTV.id@SD">
+    <title>Film Pendek Spesial Natal</title>
+    <date>20261225</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261225080000 +0000" stop="20261225100000 +0000" channel="BTV.id@SD">
+    <title>Ibadah Natal GMS 2026</title>
+    <date>20261225</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261225100000 +0000" stop="20261225120000 +0000" channel="BTV.id@SD">
+    <title>Film Spesial Natal: Savior</title>
+    <date>20261225</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261225120000 +0000" stop="20261225130000 +0000" channel="BTV.id@SD">
+    <title>Jendela Dunia</title>
+    <date>20261225</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261225130000 +0000" stop="20261225150000 +0000" channel="BTV.id@SD">
+    <title>Berita Satu Siang</title>
+    <date>20261225</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261225150000 +0000" stop="20261225160000 +0000" channel="BTV.id@SD">
+    <title>Jalan Dakwah</title>
+    <date>20261225</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261225160000 +0000" stop="20261225170000 +0000" channel="BTV.id@SD">
+    <title>Ruang Tengah</title>
+    <date>20261225</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261225170000 +0000" stop="20261225190000 +0000" channel="BTV.id@SD">
+    <title>Berita Satu Utama</title>
+    <date>20261225</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261225190000 +0000" stop="20261225200000 +0000" channel="BTV.id@SD">
+    <title>Berita Satu Malam</title>
+    <date>20261225</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261225200000 +0000" stop="20261225210000 +0000" channel="BTV.id@SD">
+    <title>Energi Mineral Forum</title>
+    <date>20261225</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261225210000 +0000" stop="20261225223000 +0000" channel="BTV.id@SD">
+    <title>Berita Satu Utama</title>
+    <date>20261225</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261225223000 +0000" stop="20261225233000 +0000" channel="BTV.id@SD">
+    <title>Berita Satu Malam</title>
+    <date>20261225</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261225233000 +0000" stop="20261226003000 +0000" channel="BTV.id@SD">
+    <title>Mitos Tengah Malam</title>
+    <date>20261225</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261226003000 +0000" stop="20261226013000 +0000" channel="BTV.id@SD">
+    <title>Supercar Championship</title>
+    <date>20261226</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261226013000 +0000" stop="20261226022700 +0000" channel="BTV.id@SD">
+    <title>UIPM 2026</title>
+    <date>20261226</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261226022700 +0000" stop="20261226023000 +0000" channel="BTV.id@SD">
+    <title>Tanah Airku</title>
+    <date>20261226</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261226023000 +0000" stop="20261226030000 +0000" channel="BTV.id@SD">
+    <title>Jendela Dunia</title>
+    <date>20261226</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261226030000 +0000" stop="20261226033000 +0000" channel="BTV.id@SD">
+    <title>Saksi Mata</title>
+    <date>20261226</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261226033000 +0000" stop="20261226040000 +0000" channel="BTV.id@SD">
+    <title>Indonesia Update: Ekspos</title>
+    <date>20261226</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261226040000 +0000" stop="20261226050000 +0000" channel="BTV.id@SD">
+    <title>Berita Satu Malam</title>
+    <date>20261226</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261226050000 +0000" stop="20261226060000 +0000" channel="BTV.id@SD">
+    <title>Berita Satu Utama</title>
+    <date>20261226</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261226060000 +0000" stop="20261226070000 +0000" channel="BTV.id@SD">
+    <title>Berita Satu Pagi</title>
+    <date>20261226</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261226070000 +0000" stop="20261226070300 +0000" channel="BTV.id@SD">
+    <title>Indonesia Raya</title>
+    <date>20261226</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261226070300 +0000" stop="20261226083000 +0000" channel="BTV.id@SD">
+    <title>Jalan Dakwah</title>
+    <date>20261226</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261226083000 +0000" stop="20261226091500 +0000" channel="BTV.id@SD">
+    <title>Pecah Telur</title>
+    <date>20261226</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261226091500 +0000" stop="20261226094500 +0000" channel="BTV.id@SD">
+    <title>Kuyliner</title>
+    <date>20261226</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261226094500 +0000" stop="20261226103000 +0000" channel="BTV.id@SD">
+    <title>Masak Ala Devina Hermawan</title>
+    <date>20261226</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261226103000 +0000" stop="20261226113000 +0000" channel="BTV.id@SD">
+    <title>Film Spesial Natal: Noah</title>
+    <date>20261226</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261226113000 +0000" stop="20261226123000 +0000" channel="BTV.id@SD">
+    <title>Cuan Iki</title>
+    <date>20261226</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261226123000 +0000" stop="20261226130000 +0000" channel="BTV.id@SD">
+    <title>Jendela Dunia</title>
+    <date>20261226</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261226130000 +0000" stop="20261226150000 +0000" channel="BTV.id@SD">
+    <title>Berita Satu Siang</title>
+    <date>20261226</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261224073000 +0000" stop="20261224090300 +0000" channel="TheIndonesiaChannel.id@SD">
+    <title>The Home Team</title>
+    <desc>golden moments in Indonesias sports history including Olympic matches and regional competition.</desc>
     <date>20261224</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261224094800 +0000" stop="20261224095300 +0000" channel="KidsTV.id@SD">
-    <title>м/ф Робокар Поли: Рой и пожарная безопасность Пожарные учения в школе</title>
-    <desc>Землетрясение – природная катастрофа, способная вызвать серьезные разрушения! А теперь Рой расскажет нам, что делать в случае землетряения! Реж: Юнг Кванг Су. В ролях: Кейт Бристоль, Джейсон Гриффит, Ребекка Солер, Марк Томпсон. Южная Корея, 2017</desc>
+  <programme start="20261224090300 +0000" stop="20261224100300 +0000" channel="TheIndonesiaChannel.id@SD">
+    <title>Drive Time</title>
+    <desc>a camera placed on a motorcycle taxi delivers a live-streamed look at traffic, people and weather conditions during citys rush hour with real-time interactive comments. Delivered via TIC and social media platforms.</desc>
     <date>20261224</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261224095300 +0000" stop="20261224101400 +0000" channel="KidsTV.id@SD">
-    <title>м/ф Робокар Поли: Рой и пожарная безопасность Бадди – нарушитель спокойствия, Спасибо, мистер пожарн</title>
-    <desc>Рой – пожарная машина. Он следит за пожарной безопасностью в городе и молниеносно мчится на помощь, если кто-то попал в беду. Наблюдая за приключениями бесстрашного героя, дети с легкостью запомнят важные правила пожарной безопасности. Реж.: Юнг Кванг Су. В ролях: Кейт Бристоль, Джейсон Гриффит, Ребекка Солер, Марк Томпсон. Южная Корея, 2017</desc>
+  <programme start="20261224100300 +0000" stop="20261224110300 +0000" channel="TheIndonesiaChannel.id@SD">
+    <title>I-Pop Playlist</title>
+    <desc>an MTV-style video rundown of the countrys hottest music and artists, along with special concert and club performances hosted by VJ Ardina Glenda. (Original)</desc>
     <date>20261224</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261224101400 +0000" stop="20261224102500 +0000" channel="KidsTV.id@SD">
-    <title>м/ф Робокар Поли. Музей песен ┊ 25–26</title>
-    <desc>Для малышей и вместе с малышами песни поют полицейский автомобиль-робот Робокар Поли и его дружная команда: пожарный грузовичок Рой, скорая помощь Эмбер и спасательный вертолёт Холли. Реж.: Ом Джун-ен. В ролях: Джейсон Гриффит, Марк Томпсон, Ребекка Солер, Кейт Бристоль. Южная Корея, 2020</desc>
+  <programme start="20261224110300 +0000" stop="20261224130300 +0000" channel="TheIndonesiaChannel.id@SD">
+    <title>IndoCinema</title>
+    <desc>Indonesian movies subtitled for TIC broadcast (Acquired)</desc>
     <date>20261224</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261224102500 +0000" stop="20261224103100 +0000" channel="KidsTV.id@SD">
-    <title>м/ф ЧиЧи ПингПинг Песенки про динозавров Непобедимые дино-следопыты, Звезды мира динозавров и 1 др</title>
-    <desc>Вместе с командой ЧиЧи и ПингПинг мы знакомимся с дружелюбными динозаврами: тираннозаврами, брахиозаврами, птеродонами и многими другими. Наши весёлые песни и танцы непременно понравятся не только детям, но и родителям! Реж.: Кан Ен Су. Южная Корея, 2021</desc>
+  <programme start="20261224130300 +0000" stop="20261224140300 +0000" channel="TheIndonesiaChannel.id@SD">
+    <title>Replay of “Drive Time</title>
+    <desc>a camera placed on a motorcycle taxi delivers a live-streamed look at traffic, people and weather conditions during citys rush hour with real-time interactive comments. Delivered via TIC and social media platforms.</desc>
     <date>20261224</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261224103100 +0000" stop="20261224110000 +0000" channel="KidsTV.id@SD">
-    <title>м/ф Хранители Земли. Лотти и друзья ┊ 3–4</title>
-    <desc>Хранители Земли путешествуют по удивительным землям, спасают редких животных и собирают ДНК-койны. На их пути встают опасности, но новые друзья и взаимовыручка помогают справиться с любой бедой. Южная Корея, 2025</desc>
+  <programme start="20261224140300 +0000" stop="20261224150300 +0000" channel="TheIndonesiaChannel.id@SD">
+    <title>Replay of “I-Pop Playlist</title>
+    <desc>an MTV-style video rundown of the countrys hottest music and artists, along with special concert and club performances hosted by VJ Ardina Glenda. (Original)</desc>
+    <date>20261224</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261224150300 +0000" stop="20261224153000 +0000" channel="TheIndonesiaChannel.id@SD">
+    <title>Yoga Bliss</title>
+    <desc>a lifestyle program featuring Caitlin Turner, one of the worlds most popular yoga masters, on-location in Indonesias scenic destinations (Original)</desc>
+    <date>20261224</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261224153000 +0000" stop="20261224170300 +0000" channel="TheIndonesiaChannel.id@SD">
+    <title>The Home Team</title>
+    <desc>golden moments in Indonesias sports history including Olympic matches and regional competition.</desc>
+    <date>20261224</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261224170300 +0000" stop="20261224180300 +0000" channel="TheIndonesiaChannel.id@SD">
+    <title>Drive Time</title>
+    <desc>a camera placed on a motorcycle taxi delivers a live-streamed look at traffic, people and weather conditions during citys rush hour with real-time interactive comments. Delivered via TIC and social media platforms.</desc>
+    <date>20261224</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261224180300 +0000" stop="20261224190300 +0000" channel="TheIndonesiaChannel.id@SD">
+    <title>I-Pop Playlist</title>
+    <desc>an MTV-style video rundown of the countrys hottest music and artists, along with special concert and club performances hosted by VJ Ardina Glenda. (Original)</desc>
+    <date>20261224</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261224190300 +0000" stop="20261224210300 +0000" channel="TheIndonesiaChannel.id@SD">
+    <title>IndoCinema</title>
+    <desc>Indonesian movies subtitled for TIC broadcast (Acquired)</desc>
+    <date>20261224</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261224210300 +0000" stop="20261224220300 +0000" channel="TheIndonesiaChannel.id@SD">
+    <title>Replay of “Drive Time</title>
+    <desc>a camera placed on a motorcycle taxi delivers a live-streamed look at traffic, people and weather conditions during citys rush hour with real-time interactive comments. Delivered via TIC and social media platforms.</desc>
+    <date>20261224</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261224220300 +0000" stop="20261224230300 +0000" channel="TheIndonesiaChannel.id@SD">
+    <title>I-Pop Playlist</title>
+    <desc>an MTV-style video rundown of the countrys hottest music and artists, along with special concert and club performances hosted by VJ Ardina Glenda. (Original)</desc>
+    <date>20261224</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261224230300 +0000" stop="20261224233000 +0000" channel="TheIndonesiaChannel.id@SD">
+    <title>Indonesia Hotspots</title>
+    <desc>A travel information guide to the countrys popular as well as hidden secrets (Acquired)</desc>
+    <date>20261224</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261224233000 +0000" stop="20261225010300 +0000" channel="TheIndonesiaChannel.id@SD">
+    <title>The Home Team</title>
+    <desc>golden moments in Indonesias sports history including Olympic matches and regional competition.</desc>
+    <date>20261224</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261225010300 +0000" stop="20261225020300 +0000" channel="TheIndonesiaChannel.id@SD">
+    <title>Drive Time</title>
+    <desc>a camera placed on a motorcycle taxi delivers a live-streamed look at traffic, people and weather conditions during citys rush hour with real-time interactive comments. Delivered via TIC and social media platforms.</desc>
+    <date>20261225</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261225020300 +0000" stop="20261225030300 +0000" channel="TheIndonesiaChannel.id@SD">
+    <title>I-Pop Playlist</title>
+    <desc>an MTV-style video rundown of the countrys hottest music and artists, along with special concert and club performances hosted by VJ Ardina Glenda. (Original)</desc>
+    <date>20261225</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261225030300 +0000" stop="20261225050300 +0000" channel="TheIndonesiaChannel.id@SD">
+    <title>IndoCinema</title>
+    <desc>Indonesian movies subtitled for TIC broadcast (Acquired)</desc>
+    <date>20261225</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261225050300 +0000" stop="20261225060000 +0000" channel="TheIndonesiaChannel.id@SD">
+    <title>Replay of “Drive Time</title>
+    <desc>a camera placed on a motorcycle taxi delivers a live-streamed look at traffic, people and weather conditions during citys rush hour with real-time interactive comments. Delivered via TIC and social media platforms.</desc>
+    <date>20261225</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261225060000 +0000" stop="20261225060300 +0000" channel="TheIndonesiaChannel.id@SD">
+    <title>Replay of “Drive Time</title>
+    <desc>a camera placed on a motorcycle taxi delivers a live-streamed look at traffic, people and weather conditions during citys rush hour with real-time interactive comments. Delivered via TIC and social media platforms.</desc>
+    <date>20261225</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261225060300 +0000" stop="20261225070000 +0000" channel="TheIndonesiaChannel.id@SD">
+    <title>Replay of “I-Pop Playlist</title>
+    <desc>an MTV-style video rundown of the countrys hottest music and artists, along with special concert and club performances hosted by VJ Ardina Glenda. (Original)</desc>
+    <date>20261225</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261225070000 +0000" stop="20261225070300 +0000" channel="TheIndonesiaChannel.id@SD">
+    <title>Indonesia NewsBreak (Once every hour)</title>
+    <desc>A quick news summary of the top news stories, business/market report and weather, updated throughout the day as needed. Presented by TIC news anchors and posted on all digital platforms. (Original)</desc>
+    <date>20261225</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261225070300 +0000" stop="20261225073000 +0000" channel="TheIndonesiaChannel.id@SD">
+    <title>Indonesia Hotspots</title>
+    <desc>a travel information guide to the countrys popular as well as hidden secrets (Acquired)</desc>
+    <date>20261225</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261225073000 +0000" stop="20261225090300 +0000" channel="TheIndonesiaChannel.id@SD">
+    <title>The Home Team</title>
+    <desc>golden moments in Indonesias sports history including Olympic matches and regional competition.</desc>
+    <date>20261225</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261225090300 +0000" stop="20261225100300 +0000" channel="TheIndonesiaChannel.id@SD">
+    <title>Drive Time</title>
+    <desc>a camera placed on a motorcycle taxi delivers a live-streamed look at traffic, people and weather conditions during citys rush hour with real-time interactive comments. Delivered via TIC and social media platforms.</desc>
+    <date>20261225</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261225100300 +0000" stop="20261225110300 +0000" channel="TheIndonesiaChannel.id@SD">
+    <title>I-Pop Playlist</title>
+    <desc>an MTV-style video rundown of the countrys hottest music and artists, along with special concert and club performances hosted by VJ Ardina Glenda. (Original)</desc>
+    <date>20261225</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261225110300 +0000" stop="20261225130300 +0000" channel="TheIndonesiaChannel.id@SD">
+    <title>IndoCinema</title>
+    <desc>Indonesian movies subtitled for TIC broadcast (Acquired)</desc>
+    <date>20261225</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261225130300 +0000" stop="20261225140300 +0000" channel="TheIndonesiaChannel.id@SD">
+    <title>Replay of “Drive Time</title>
+    <desc>a camera placed on a motorcycle taxi delivers a live-streamed look at traffic, people and weather conditions during citys rush hour with real-time interactive comments. Delivered via TIC and social media platforms.</desc>
+    <date>20261225</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261225140300 +0000" stop="20261225150300 +0000" channel="TheIndonesiaChannel.id@SD">
+    <title>Replay of “I-Pop Playlist</title>
+    <desc>an MTV-style video rundown of the countrys hottest music and artists, along with special concert and club performances hosted by VJ Ardina Glenda. (Original)</desc>
+    <date>20261225</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261225150300 +0000" stop="20261225153000 +0000" channel="TheIndonesiaChannel.id@SD">
+    <title>Indonesia Hotspots</title>
+    <desc>a travel information guide to the countrys popular as well as hidden secrets (Acquired)</desc>
+    <date>20261225</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261225153000 +0000" stop="20261225170300 +0000" channel="TheIndonesiaChannel.id@SD">
+    <title>The Home Team</title>
+    <desc>golden moments in Indonesias sports history including Olympic matches and regional competition.</desc>
+    <date>20261225</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261225170300 +0000" stop="20261225180300 +0000" channel="TheIndonesiaChannel.id@SD">
+    <title>Drive Time</title>
+    <desc>a camera placed on a motorcycle taxi delivers a live-streamed look at traffic, people and weather conditions during citys rush hour with real-time interactive comments. Delivered via TIC and social media platforms.</desc>
+    <date>20261225</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261225180300 +0000" stop="20261225190300 +0000" channel="TheIndonesiaChannel.id@SD">
+    <title>I-Pop Playlist</title>
+    <desc>an MTV-style video rundown of the countrys hottest music and artists, along with special concert and club performances hosted by VJ Ardina Glenda. (Original)</desc>
+    <date>20261225</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261225190300 +0000" stop="20261225210300 +0000" channel="TheIndonesiaChannel.id@SD">
+    <title>IndoCinema</title>
+    <desc>Indonesian movies subtitled for TIC broadcast (Acquired)</desc>
+    <date>20261225</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261225210300 +0000" stop="20261225220300 +0000" channel="TheIndonesiaChannel.id@SD">
+    <title>Replay of “Drive Time</title>
+    <desc>a camera placed on a motorcycle taxi delivers a live-streamed look at traffic, people and weather conditions during citys rush hour with real-time interactive comments. Delivered via TIC and social media platforms.</desc>
+    <date>20261225</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261225220300 +0000" stop="20261225230300 +0000" channel="TheIndonesiaChannel.id@SD">
+    <title>Replay I-Pop Playlist</title>
+    <desc>an MTV-style video rundown of the countrys hottest music and artists, along with special concert and club performances hosted by VJ Ardina Glenda. (Original)</desc>
+    <date>20261225</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261225230300 +0000" stop="20261225233000 +0000" channel="TheIndonesiaChannel.id@SD">
+    <title>Hot Indonesia</title>
+    <desc>an opinionated talk show on the weeks hottest issues with a regular line-up of diverse co-hosts anchored by Dalton Tanonaka (Original)</desc>
+    <date>20261225</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261225233000 +0000" stop="20261226010300 +0000" channel="TheIndonesiaChannel.id@SD">
+    <title>The Home Team</title>
+    <desc>golden moments in Indonesias sports history including Olympic matches and regional competition.</desc>
+    <date>20261225</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261226010300 +0000" stop="20261226020300 +0000" channel="TheIndonesiaChannel.id@SD">
+    <title>Drive Time</title>
+    <desc>a camera placed on a motorcycle taxi delivers a live-streamed look at traffic, people and weather conditions during citys rush hour with real-time interactive comments. Delivered via TIC and social media platforms.</desc>
+    <date>20261226</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261226020300 +0000" stop="20261226030300 +0000" channel="TheIndonesiaChannel.id@SD">
+    <title>I-Pop Playlist</title>
+    <desc>an MTV-style video rundown of the countrys hottest music and artists, along with special concert and club performances hosted by VJ Ardina Glenda. (Original)</desc>
+    <date>20261226</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261226030300 +0000" stop="20261226050300 +0000" channel="TheIndonesiaChannel.id@SD">
+    <title>IndoCinema</title>
+    <desc>Indonesian movies subtitled for TIC broadcast (Acquired)</desc>
+    <date>20261226</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261226050300 +0000" stop="20261226060000 +0000" channel="TheIndonesiaChannel.id@SD">
+    <title>Replay of “Drive Time</title>
+    <desc>a camera placed on a motorcycle taxi delivers a live-streamed look at traffic, people and weather conditions during citys rush hour with real-time interactive comments. Delivered via TIC and social media platforms.</desc>
+    <date>20261226</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261226060000 +0000" stop="20261226060300 +0000" channel="TheIndonesiaChannel.id@SD">
+    <title>Replay of “Drive Time</title>
+    <desc>a camera placed on a motorcycle taxi delivers a live-streamed look at traffic, people and weather conditions during citys rush hour with real-time interactive comments. Delivered via TIC and social media platforms.</desc>
+    <date>20261226</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261226060300 +0000" stop="20261226070300 +0000" channel="TheIndonesiaChannel.id@SD">
+    <title>Replay of “I-Pop Playlist</title>
+    <desc>an MTV-style video rundown of the countrys hottest music and artists, along with special concert and club performances hosted by VJ Ardina Glenda. (Original)</desc>
+    <date>20261226</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261226070300 +0000" stop="20261226073000 +0000" channel="TheIndonesiaChannel.id@SD">
+    <title>Hot Indonesia</title>
+    <desc>an opinionated talk show on the weeks hottest issues with a regular line-up of diverse co-hosts anchored by Dalton Tanonaka (Original)</desc>
+    <date>20261226</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261226073000 +0000" stop="20261226090300 +0000" channel="TheIndonesiaChannel.id@SD">
+    <title>The Home Team</title>
+    <desc>golden moments in Indonesias sports history including Olympic matches and regional competition. (Acquired)</desc>
+    <date>20261226</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261226090300 +0000" stop="20261226100300 +0000" channel="TheIndonesiaChannel.id@SD">
+    <title>Replay of “Drive Time</title>
+    <desc>a camera placed on a motorcycle taxi delivers a live-streamed look at traffic, people and weather conditions during citys rush hour with real-time interactive comments. Delivered via TIC and social media platforms.</desc>
+    <date>20261226</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261226100300 +0000" stop="20261226110300 +0000" channel="TheIndonesiaChannel.id@SD">
+    <title>I-Pop Playlist</title>
+    <desc>an MTV-style video rundown of the countrys hottest music and artists, along with special concert and club performances hosted by VJ Ardina Glenda. (Original)</desc>
+    <date>20261226</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261226110300 +0000" stop="20261226130300 +0000" channel="TheIndonesiaChannel.id@SD">
+    <title>IndoCinema</title>
+    <desc>Indonesian movies subtitled for TIC broadcast (Acquired)</desc>
+    <date>20261226</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261226130300 +0000" stop="20261226133000 +0000" channel="TheIndonesiaChannel.id@SD">
+    <title>ASEAN Today</title>
+    <desc>a topical look at the people stories of the dynamic Southeast Asia region hosted by Raissa Chentami (Original)</desc>
+    <date>20261226</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261226133000 +0000" stop="20261226140300 +0000" channel="TheIndonesiaChannel.id@SD">
+    <title>Indonesia Hotspots</title>
+    <desc>a travel information guide to the countrys popular as well as hidden secrets (acquired)</desc>
+    <date>20261226</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261224071000 +0000" stop="20261224075500 +0000" channel="KidsTV.id@SD">
+    <title>м/ф Клуб Винкс ┊ 42</title>
+    <desc>Когда-то Блум была самой обычной девочкой. Но в один прекрасный день с ней произошло самое настоящее чудо: сумев случайно спасти жизнь фее, Блум осознала, что сама обладает магическими способностями. После этого она отправилась в школу под названием Алфея – специальное учебное заведение для фей. Там Блум найдет верных друзей и встретит первых врагов, ей придется столкнуться с радостями и трудностя</desc>
+    <date>20261224</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261224075500 +0000" stop="20261224080000 +0000" channel="KidsTV.id@SD">
+    <title>м/ф Развлечеба (Профессии)</title>
+    <desc>Учеба с интересом и с удовольствием, когда каждый школьный предмет – любимый, а каждый мини-урок превращается в веселую игру. Ученый рыжий кот Кубокот приглашает ребят в мир знаний, который уже не захочется покидать. С таким учителем и другом не соскучишься: в доступной игровой форме, легко и красочно Кубокот объясняет программу младших классов. Каждый короткий выпуск мультсериала посвящен одной т</desc>
+    <date>20261224</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261224080000 +0000" stop="20261224082000 +0000" channel="KidsTV.id@SD">
+    <title>м/ф Отель у овечек (Сборник 96)</title>
+    <desc>Первые гости – Волк среди овец – Волшебные копытца – Кто воет на луну – Аквапарк – Тайная жизнь Берти – Младшая сестра – Семейный суп – Спектакль – Танец Юки – Авиаторы – Магазин на колесиках – Работник месяца – День на море – Крутой Беня – Заботливая Сьюзи – Суперспособности. Реж.: Дмитрий Высоцкий. В ролях: Агата Левина, Иван Трубин, Геннадий Смирнов, Светлана Кузнецова, Регина Щукина, Иван Чаба</desc>
+    <date>20261224</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261224082000 +0000" stop="20261224093000 +0000" channel="KidsTV.id@SD">
+    <title>м/ф Простоквашино (Сборник 80)</title>
+    <desc>Магазин на лежанке – Корпоратив – Исчезновение коров – Все включено – Подмена – Доить или не доить – Лесной дух – Банный день – Распорядок дня – Мотопочтальон – Папа, не горюй! – Бобровый мех – Недолетные птицы. Реж.: Михаил Солошенко. В ролях: Иван Охлобыстин, Гарик Сукачев, Юлия Меньшова, Алексей Онежен, Антон Табаков, Андрей Тенетко, Ольга Голованова, Энджел Жуков, Татьяна Васильева, Никита Вол</desc>
+    <date>20261224</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261224093000 +0000" stop="20261224110000 +0000" channel="KidsTV.id@SD">
+    <title>м/ф Три кота (Сборник 240)</title>
+    <desc>Будь здоров – Пугало – Папин брат – День страшилок – Откуда берется мед – Договор – Возвращение домой – Зарядка с Коржиком – Желтая подводная лодка. Реж.: Дмитрий Высоцкий. Россия, 2015, приключения, детский, анимация</desc>
     <date>20261224</date>
     <audio>
       <stereo>stereo</stereo>
@@ -11755,806 +12439,6 @@
   </programme>
   <programme start="20261226133000 +0000" stop="20261226140000 +0000" channel="KidsTV.id@SD">
     <title>Dunia Laluna Spc. Liburan</title>
-    <date>20261226</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261224070300 +0000" stop="20261224083000 +0000" channel="BTV.id@SD">
-    <title>Jalan Dakwah</title>
-    <date>20261224</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261224083000 +0000" stop="20261224091500 +0000" channel="BTV.id@SD">
-    <title>Pecah Telur</title>
-    <date>20261224</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261224091500 +0000" stop="20261224094500 +0000" channel="BTV.id@SD">
-    <title>Kuyliner</title>
-    <date>20261224</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261224094500 +0000" stop="20261224103000 +0000" channel="BTV.id@SD">
-    <title>Masak Ala Devina Hermawan</title>
-    <date>20261224</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261224103000 +0000" stop="20261224120000 +0000" channel="BTV.id@SD">
-    <title>Film Spesial Natal: Joseph</title>
-    <date>20261224</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261224120000 +0000" stop="20261224130000 +0000" channel="BTV.id@SD">
-    <title>Jendela Dunia</title>
-    <date>20261224</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261224130000 +0000" stop="20261224150000 +0000" channel="BTV.id@SD">
-    <title>Berita Satu Siang</title>
-    <date>20261224</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261224150000 +0000" stop="20261224160000 +0000" channel="BTV.id@SD">
-    <title>Jalan Dakwah</title>
-    <date>20261224</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261224160000 +0000" stop="20261224170000 +0000" channel="BTV.id@SD">
-    <title>Ruang Tengah</title>
-    <date>20261224</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261224170000 +0000" stop="20261224190000 +0000" channel="BTV.id@SD">
-    <title>Berita Satu Utama</title>
-    <date>20261224</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261224190000 +0000" stop="20261224200000 +0000" channel="BTV.id@SD">
-    <title>Berita Satu Malam</title>
-    <date>20261224</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261224200000 +0000" stop="20261224220000 +0000" channel="BTV.id@SD">
-    <title>Energi Mineral Forum</title>
-    <date>20261224</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261224220000 +0000" stop="20261224224500 +0000" channel="BTV.id@SD">
-    <title>Berita Satu Utama</title>
-    <date>20261224</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261224224500 +0000" stop="20261224233000 +0000" channel="BTV.id@SD">
-    <title>Berita Satu Malam</title>
-    <date>20261224</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261224233000 +0000" stop="20261225003000 +0000" channel="BTV.id@SD">
-    <title>Mitos Tengah Malam</title>
-    <date>20261224</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261225003000 +0000" stop="20261225013000 +0000" channel="BTV.id@SD">
-    <title>Supercar Championship</title>
-    <date>20261225</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261225013000 +0000" stop="20261225022700 +0000" channel="BTV.id@SD">
-    <title>UIPM 2026</title>
-    <date>20261225</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261225022700 +0000" stop="20261225023000 +0000" channel="BTV.id@SD">
-    <title>Tanah Airku</title>
-    <date>20261225</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261225023000 +0000" stop="20261225030000 +0000" channel="BTV.id@SD">
-    <title>Jendela Dunia</title>
-    <date>20261225</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261225030000 +0000" stop="20261225033000 +0000" channel="BTV.id@SD">
-    <title>Saksi Mata</title>
-    <date>20261225</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261225033000 +0000" stop="20261225040000 +0000" channel="BTV.id@SD">
-    <title>Indonesia Update: Ekspos</title>
-    <date>20261225</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261225040000 +0000" stop="20261225050000 +0000" channel="BTV.id@SD">
-    <title>Berita Satu Malam</title>
-    <date>20261225</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261225050000 +0000" stop="20261225060000 +0000" channel="BTV.id@SD">
-    <title>Berita Satu Utama</title>
-    <date>20261225</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261225060000 +0000" stop="20261225070000 +0000" channel="BTV.id@SD">
-    <title>Berita Satu Pagi</title>
-    <date>20261225</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261225070000 +0000" stop="20261225070300 +0000" channel="BTV.id@SD">
-    <title>Indonesia Raya</title>
-    <date>20261225</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261225070300 +0000" stop="20261225080000 +0000" channel="BTV.id@SD">
-    <title>Film Pendek Spesial Natal</title>
-    <date>20261225</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261225080000 +0000" stop="20261225100000 +0000" channel="BTV.id@SD">
-    <title>Ibadah Natal GMS 2026</title>
-    <date>20261225</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261225100000 +0000" stop="20261225120000 +0000" channel="BTV.id@SD">
-    <title>Film Spesial Natal: Savior</title>
-    <date>20261225</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261225120000 +0000" stop="20261225130000 +0000" channel="BTV.id@SD">
-    <title>Jendela Dunia</title>
-    <date>20261225</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261225130000 +0000" stop="20261225150000 +0000" channel="BTV.id@SD">
-    <title>Berita Satu Siang</title>
-    <date>20261225</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261225150000 +0000" stop="20261225160000 +0000" channel="BTV.id@SD">
-    <title>Jalan Dakwah</title>
-    <date>20261225</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261225160000 +0000" stop="20261225170000 +0000" channel="BTV.id@SD">
-    <title>Ruang Tengah</title>
-    <date>20261225</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261225170000 +0000" stop="20261225190000 +0000" channel="BTV.id@SD">
-    <title>Berita Satu Utama</title>
-    <date>20261225</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261225190000 +0000" stop="20261225200000 +0000" channel="BTV.id@SD">
-    <title>Berita Satu Malam</title>
-    <date>20261225</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261225200000 +0000" stop="20261225210000 +0000" channel="BTV.id@SD">
-    <title>Energi Mineral Forum</title>
-    <date>20261225</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261225210000 +0000" stop="20261225223000 +0000" channel="BTV.id@SD">
-    <title>Berita Satu Utama</title>
-    <date>20261225</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261225223000 +0000" stop="20261225233000 +0000" channel="BTV.id@SD">
-    <title>Berita Satu Malam</title>
-    <date>20261225</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261225233000 +0000" stop="20261226003000 +0000" channel="BTV.id@SD">
-    <title>Mitos Tengah Malam</title>
-    <date>20261225</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261226003000 +0000" stop="20261226013000 +0000" channel="BTV.id@SD">
-    <title>Supercar Championship</title>
-    <date>20261226</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261226013000 +0000" stop="20261226022700 +0000" channel="BTV.id@SD">
-    <title>UIPM 2026</title>
-    <date>20261226</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261226022700 +0000" stop="20261226023000 +0000" channel="BTV.id@SD">
-    <title>Tanah Airku</title>
-    <date>20261226</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261226023000 +0000" stop="20261226030000 +0000" channel="BTV.id@SD">
-    <title>Jendela Dunia</title>
-    <date>20261226</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261226030000 +0000" stop="20261226033000 +0000" channel="BTV.id@SD">
-    <title>Saksi Mata</title>
-    <date>20261226</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261226033000 +0000" stop="20261226040000 +0000" channel="BTV.id@SD">
-    <title>Indonesia Update: Ekspos</title>
-    <date>20261226</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261226040000 +0000" stop="20261226050000 +0000" channel="BTV.id@SD">
-    <title>Berita Satu Malam</title>
-    <date>20261226</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261226050000 +0000" stop="20261226060000 +0000" channel="BTV.id@SD">
-    <title>Berita Satu Utama</title>
-    <date>20261226</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261226060000 +0000" stop="20261226070000 +0000" channel="BTV.id@SD">
-    <title>Berita Satu Pagi</title>
-    <date>20261226</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261226070000 +0000" stop="20261226070300 +0000" channel="BTV.id@SD">
-    <title>Indonesia Raya</title>
-    <date>20261226</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261226070300 +0000" stop="20261226083000 +0000" channel="BTV.id@SD">
-    <title>Jalan Dakwah</title>
-    <date>20261226</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261226083000 +0000" stop="20261226091500 +0000" channel="BTV.id@SD">
-    <title>Pecah Telur</title>
-    <date>20261226</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261226091500 +0000" stop="20261226094500 +0000" channel="BTV.id@SD">
-    <title>Kuyliner</title>
-    <date>20261226</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261226094500 +0000" stop="20261226103000 +0000" channel="BTV.id@SD">
-    <title>Masak Ala Devina Hermawan</title>
-    <date>20261226</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261226103000 +0000" stop="20261226113000 +0000" channel="BTV.id@SD">
-    <title>Film Spesial Natal: Noah</title>
-    <date>20261226</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261226113000 +0000" stop="20261226123000 +0000" channel="BTV.id@SD">
-    <title>Cuan Iki</title>
-    <date>20261226</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261226123000 +0000" stop="20261226130000 +0000" channel="BTV.id@SD">
-    <title>Jendela Dunia</title>
-    <date>20261226</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261226130000 +0000" stop="20261226150000 +0000" channel="BTV.id@SD">
-    <title>Berita Satu Siang</title>
-    <date>20261226</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261224073000 +0000" stop="20261224090300 +0000" channel="TheIndonesiaChannel.id@SD">
-    <title>The Home Team</title>
-    <desc>golden moments in Indonesias sports history including Olympic matches and regional competition.</desc>
-    <date>20261224</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261224090300 +0000" stop="20261224100300 +0000" channel="TheIndonesiaChannel.id@SD">
-    <title>Drive Time</title>
-    <desc>a camera placed on a motorcycle taxi delivers a live-streamed look at traffic, people and weather conditions during citys rush hour with real-time interactive comments. Delivered via TIC and social media platforms.</desc>
-    <date>20261224</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261224100300 +0000" stop="20261224110300 +0000" channel="TheIndonesiaChannel.id@SD">
-    <title>I-Pop Playlist</title>
-    <desc>an MTV-style video rundown of the countrys hottest music and artists, along with special concert and club performances hosted by VJ Ardina Glenda. (Original)</desc>
-    <date>20261224</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261224110300 +0000" stop="20261224130300 +0000" channel="TheIndonesiaChannel.id@SD">
-    <title>IndoCinema</title>
-    <desc>Indonesian movies subtitled for TIC broadcast (Acquired)</desc>
-    <date>20261224</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261224130300 +0000" stop="20261224140300 +0000" channel="TheIndonesiaChannel.id@SD">
-    <title>Replay of “Drive Time</title>
-    <desc>a camera placed on a motorcycle taxi delivers a live-streamed look at traffic, people and weather conditions during citys rush hour with real-time interactive comments. Delivered via TIC and social media platforms.</desc>
-    <date>20261224</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261224140300 +0000" stop="20261224150300 +0000" channel="TheIndonesiaChannel.id@SD">
-    <title>Replay of “I-Pop Playlist</title>
-    <desc>an MTV-style video rundown of the countrys hottest music and artists, along with special concert and club performances hosted by VJ Ardina Glenda. (Original)</desc>
-    <date>20261224</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261224150300 +0000" stop="20261224153000 +0000" channel="TheIndonesiaChannel.id@SD">
-    <title>Yoga Bliss</title>
-    <desc>a lifestyle program featuring Caitlin Turner, one of the worlds most popular yoga masters, on-location in Indonesias scenic destinations (Original)</desc>
-    <date>20261224</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261224153000 +0000" stop="20261224170300 +0000" channel="TheIndonesiaChannel.id@SD">
-    <title>The Home Team</title>
-    <desc>golden moments in Indonesias sports history including Olympic matches and regional competition.</desc>
-    <date>20261224</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261224170300 +0000" stop="20261224180300 +0000" channel="TheIndonesiaChannel.id@SD">
-    <title>Drive Time</title>
-    <desc>a camera placed on a motorcycle taxi delivers a live-streamed look at traffic, people and weather conditions during citys rush hour with real-time interactive comments. Delivered via TIC and social media platforms.</desc>
-    <date>20261224</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261224180300 +0000" stop="20261224190300 +0000" channel="TheIndonesiaChannel.id@SD">
-    <title>I-Pop Playlist</title>
-    <desc>an MTV-style video rundown of the countrys hottest music and artists, along with special concert and club performances hosted by VJ Ardina Glenda. (Original)</desc>
-    <date>20261224</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261224190300 +0000" stop="20261224210300 +0000" channel="TheIndonesiaChannel.id@SD">
-    <title>IndoCinema</title>
-    <desc>Indonesian movies subtitled for TIC broadcast (Acquired)</desc>
-    <date>20261224</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261224210300 +0000" stop="20261224220300 +0000" channel="TheIndonesiaChannel.id@SD">
-    <title>Replay of “Drive Time</title>
-    <desc>a camera placed on a motorcycle taxi delivers a live-streamed look at traffic, people and weather conditions during citys rush hour with real-time interactive comments. Delivered via TIC and social media platforms.</desc>
-    <date>20261224</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261224220300 +0000" stop="20261224230300 +0000" channel="TheIndonesiaChannel.id@SD">
-    <title>I-Pop Playlist</title>
-    <desc>an MTV-style video rundown of the countrys hottest music and artists, along with special concert and club performances hosted by VJ Ardina Glenda. (Original)</desc>
-    <date>20261224</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261224230300 +0000" stop="20261224233000 +0000" channel="TheIndonesiaChannel.id@SD">
-    <title>Indonesia Hotspots</title>
-    <desc>A travel information guide to the countrys popular as well as hidden secrets (Acquired)</desc>
-    <date>20261224</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261224233000 +0000" stop="20261225010300 +0000" channel="TheIndonesiaChannel.id@SD">
-    <title>The Home Team</title>
-    <desc>golden moments in Indonesias sports history including Olympic matches and regional competition.</desc>
-    <date>20261224</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261225010300 +0000" stop="20261225020300 +0000" channel="TheIndonesiaChannel.id@SD">
-    <title>Drive Time</title>
-    <desc>a camera placed on a motorcycle taxi delivers a live-streamed look at traffic, people and weather conditions during citys rush hour with real-time interactive comments. Delivered via TIC and social media platforms.</desc>
-    <date>20261225</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261225020300 +0000" stop="20261225030300 +0000" channel="TheIndonesiaChannel.id@SD">
-    <title>I-Pop Playlist</title>
-    <desc>an MTV-style video rundown of the countrys hottest music and artists, along with special concert and club performances hosted by VJ Ardina Glenda. (Original)</desc>
-    <date>20261225</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261225030300 +0000" stop="20261225050300 +0000" channel="TheIndonesiaChannel.id@SD">
-    <title>IndoCinema</title>
-    <desc>Indonesian movies subtitled for TIC broadcast (Acquired)</desc>
-    <date>20261225</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261225050300 +0000" stop="20261225060000 +0000" channel="TheIndonesiaChannel.id@SD">
-    <title>Replay of “Drive Time</title>
-    <desc>a camera placed on a motorcycle taxi delivers a live-streamed look at traffic, people and weather conditions during citys rush hour with real-time interactive comments. Delivered via TIC and social media platforms.</desc>
-    <date>20261225</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261225060000 +0000" stop="20261225060300 +0000" channel="TheIndonesiaChannel.id@SD">
-    <title>Replay of “Drive Time</title>
-    <desc>a camera placed on a motorcycle taxi delivers a live-streamed look at traffic, people and weather conditions during citys rush hour with real-time interactive comments. Delivered via TIC and social media platforms.</desc>
-    <date>20261225</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261225060300 +0000" stop="20261225070000 +0000" channel="TheIndonesiaChannel.id@SD">
-    <title>Replay of “I-Pop Playlist</title>
-    <desc>an MTV-style video rundown of the countrys hottest music and artists, along with special concert and club performances hosted by VJ Ardina Glenda. (Original)</desc>
-    <date>20261225</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261225070000 +0000" stop="20261225070300 +0000" channel="TheIndonesiaChannel.id@SD">
-    <title>Indonesia NewsBreak (Once every hour)</title>
-    <desc>A quick news summary of the top news stories, business/market report and weather, updated throughout the day as needed. Presented by TIC news anchors and posted on all digital platforms. (Original)</desc>
-    <date>20261225</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261225070300 +0000" stop="20261225073000 +0000" channel="TheIndonesiaChannel.id@SD">
-    <title>Indonesia Hotspots</title>
-    <desc>a travel information guide to the countrys popular as well as hidden secrets (Acquired)</desc>
-    <date>20261225</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261225073000 +0000" stop="20261225090300 +0000" channel="TheIndonesiaChannel.id@SD">
-    <title>The Home Team</title>
-    <desc>golden moments in Indonesias sports history including Olympic matches and regional competition.</desc>
-    <date>20261225</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261225090300 +0000" stop="20261225100300 +0000" channel="TheIndonesiaChannel.id@SD">
-    <title>Drive Time</title>
-    <desc>a camera placed on a motorcycle taxi delivers a live-streamed look at traffic, people and weather conditions during citys rush hour with real-time interactive comments. Delivered via TIC and social media platforms.</desc>
-    <date>20261225</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261225100300 +0000" stop="20261225110300 +0000" channel="TheIndonesiaChannel.id@SD">
-    <title>I-Pop Playlist</title>
-    <desc>an MTV-style video rundown of the countrys hottest music and artists, along with special concert and club performances hosted by VJ Ardina Glenda. (Original)</desc>
-    <date>20261225</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261225110300 +0000" stop="20261225130300 +0000" channel="TheIndonesiaChannel.id@SD">
-    <title>IndoCinema</title>
-    <desc>Indonesian movies subtitled for TIC broadcast (Acquired)</desc>
-    <date>20261225</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261225130300 +0000" stop="20261225140300 +0000" channel="TheIndonesiaChannel.id@SD">
-    <title>Replay of “Drive Time</title>
-    <desc>a camera placed on a motorcycle taxi delivers a live-streamed look at traffic, people and weather conditions during citys rush hour with real-time interactive comments. Delivered via TIC and social media platforms.</desc>
-    <date>20261225</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261225140300 +0000" stop="20261225150300 +0000" channel="TheIndonesiaChannel.id@SD">
-    <title>Replay of “I-Pop Playlist</title>
-    <desc>an MTV-style video rundown of the countrys hottest music and artists, along with special concert and club performances hosted by VJ Ardina Glenda. (Original)</desc>
-    <date>20261225</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261225150300 +0000" stop="20261225153000 +0000" channel="TheIndonesiaChannel.id@SD">
-    <title>Indonesia Hotspots</title>
-    <desc>a travel information guide to the countrys popular as well as hidden secrets (Acquired)</desc>
-    <date>20261225</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261225153000 +0000" stop="20261225170300 +0000" channel="TheIndonesiaChannel.id@SD">
-    <title>The Home Team</title>
-    <desc>golden moments in Indonesias sports history including Olympic matches and regional competition.</desc>
-    <date>20261225</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261225170300 +0000" stop="20261225180300 +0000" channel="TheIndonesiaChannel.id@SD">
-    <title>Drive Time</title>
-    <desc>a camera placed on a motorcycle taxi delivers a live-streamed look at traffic, people and weather conditions during citys rush hour with real-time interactive comments. Delivered via TIC and social media platforms.</desc>
-    <date>20261225</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261225180300 +0000" stop="20261225190300 +0000" channel="TheIndonesiaChannel.id@SD">
-    <title>I-Pop Playlist</title>
-    <desc>an MTV-style video rundown of the countrys hottest music and artists, along with special concert and club performances hosted by VJ Ardina Glenda. (Original)</desc>
-    <date>20261225</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261225190300 +0000" stop="20261225210300 +0000" channel="TheIndonesiaChannel.id@SD">
-    <title>IndoCinema</title>
-    <desc>Indonesian movies subtitled for TIC broadcast (Acquired)</desc>
-    <date>20261225</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261225210300 +0000" stop="20261225220300 +0000" channel="TheIndonesiaChannel.id@SD">
-    <title>Replay of “Drive Time</title>
-    <desc>a camera placed on a motorcycle taxi delivers a live-streamed look at traffic, people and weather conditions during citys rush hour with real-time interactive comments. Delivered via TIC and social media platforms.</desc>
-    <date>20261225</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261225220300 +0000" stop="20261225230300 +0000" channel="TheIndonesiaChannel.id@SD">
-    <title>Replay I-Pop Playlist</title>
-    <desc>an MTV-style video rundown of the countrys hottest music and artists, along with special concert and club performances hosted by VJ Ardina Glenda. (Original)</desc>
-    <date>20261225</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261225230300 +0000" stop="20261225233000 +0000" channel="TheIndonesiaChannel.id@SD">
-    <title>Hot Indonesia</title>
-    <desc>an opinionated talk show on the weeks hottest issues with a regular line-up of diverse co-hosts anchored by Dalton Tanonaka (Original)</desc>
-    <date>20261225</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261225233000 +0000" stop="20261226010300 +0000" channel="TheIndonesiaChannel.id@SD">
-    <title>The Home Team</title>
-    <desc>golden moments in Indonesias sports history including Olympic matches and regional competition.</desc>
-    <date>20261225</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261226010300 +0000" stop="20261226020300 +0000" channel="TheIndonesiaChannel.id@SD">
-    <title>Drive Time</title>
-    <desc>a camera placed on a motorcycle taxi delivers a live-streamed look at traffic, people and weather conditions during citys rush hour with real-time interactive comments. Delivered via TIC and social media platforms.</desc>
-    <date>20261226</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261226020300 +0000" stop="20261226030300 +0000" channel="TheIndonesiaChannel.id@SD">
-    <title>I-Pop Playlist</title>
-    <desc>an MTV-style video rundown of the countrys hottest music and artists, along with special concert and club performances hosted by VJ Ardina Glenda. (Original)</desc>
-    <date>20261226</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261226030300 +0000" stop="20261226050300 +0000" channel="TheIndonesiaChannel.id@SD">
-    <title>IndoCinema</title>
-    <desc>Indonesian movies subtitled for TIC broadcast (Acquired)</desc>
-    <date>20261226</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261226050300 +0000" stop="20261226060000 +0000" channel="TheIndonesiaChannel.id@SD">
-    <title>Replay of “Drive Time</title>
-    <desc>a camera placed on a motorcycle taxi delivers a live-streamed look at traffic, people and weather conditions during citys rush hour with real-time interactive comments. Delivered via TIC and social media platforms.</desc>
-    <date>20261226</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261226060000 +0000" stop="20261226060300 +0000" channel="TheIndonesiaChannel.id@SD">
-    <title>Replay of “Drive Time</title>
-    <desc>a camera placed on a motorcycle taxi delivers a live-streamed look at traffic, people and weather conditions during citys rush hour with real-time interactive comments. Delivered via TIC and social media platforms.</desc>
-    <date>20261226</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261226060300 +0000" stop="20261226070300 +0000" channel="TheIndonesiaChannel.id@SD">
-    <title>Replay of “I-Pop Playlist</title>
-    <desc>an MTV-style video rundown of the countrys hottest music and artists, along with special concert and club performances hosted by VJ Ardina Glenda. (Original)</desc>
-    <date>20261226</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261226070300 +0000" stop="20261226073000 +0000" channel="TheIndonesiaChannel.id@SD">
-    <title>Hot Indonesia</title>
-    <desc>an opinionated talk show on the weeks hottest issues with a regular line-up of diverse co-hosts anchored by Dalton Tanonaka (Original)</desc>
-    <date>20261226</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261226073000 +0000" stop="20261226090300 +0000" channel="TheIndonesiaChannel.id@SD">
-    <title>The Home Team</title>
-    <desc>golden moments in Indonesias sports history including Olympic matches and regional competition. (Acquired)</desc>
-    <date>20261226</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261226090300 +0000" stop="20261226100300 +0000" channel="TheIndonesiaChannel.id@SD">
-    <title>Replay of “Drive Time</title>
-    <desc>a camera placed on a motorcycle taxi delivers a live-streamed look at traffic, people and weather conditions during citys rush hour with real-time interactive comments. Delivered via TIC and social media platforms.</desc>
-    <date>20261226</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261226100300 +0000" stop="20261226110300 +0000" channel="TheIndonesiaChannel.id@SD">
-    <title>I-Pop Playlist</title>
-    <desc>an MTV-style video rundown of the countrys hottest music and artists, along with special concert and club performances hosted by VJ Ardina Glenda. (Original)</desc>
-    <date>20261226</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261226110300 +0000" stop="20261226130300 +0000" channel="TheIndonesiaChannel.id@SD">
-    <title>IndoCinema</title>
-    <desc>Indonesian movies subtitled for TIC broadcast (Acquired)</desc>
-    <date>20261226</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261226130300 +0000" stop="20261226133000 +0000" channel="TheIndonesiaChannel.id@SD">
-    <title>ASEAN Today</title>
-    <desc>a topical look at the people stories of the dynamic Southeast Asia region hosted by Raissa Chentami (Original)</desc>
-    <date>20261226</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261226133000 +0000" stop="20261226140300 +0000" channel="TheIndonesiaChannel.id@SD">
-    <title>Indonesia Hotspots</title>
-    <desc>a travel information guide to the countrys popular as well as hidden secrets (acquired)</desc>
     <date>20261226</date>
     <audio>
       <stereo>stereo</stereo>
