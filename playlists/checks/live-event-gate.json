@@ -1,75 +1,80 @@
 {
   "schema": 1,
-  "generated_utc": "2026-12-22T12:58:17Z",
-  "entries": 11,
-  "fixtures": 11,
-  "non_fixture_entries": 0,
+  "generated_utc": "2026-12-24T13:42:58Z",
+  "entries": 9,
+  "fixtures": 7,
+  "non_fixture_entries": 2,
   "non_fixture_working": 0,
-  "non_fixture_dropped": 0,
-  "working_entries": 5,
-  "published_entries": 5,
-  "published_fixtures": 5,
-  "refused_fixtures": 6,
-  "dropped_entries": 6,
+  "non_fixture_dropped": 2,
+  "working_entries": 0,
+  "published_entries": 0,
+  "published_fixtures": 0,
+  "refused_fixtures": 7,
+  "dropped_entries": 9,
   "dropped_403": 0,
-  "dropped_404": 0,
-  "dropped_other": 6,
+  "dropped_404": 9,
+  "dropped_other": 0,
   "dropped_retired": 0,
   "status_counts": {
-    "offline": 6,
-    "working": 5
+    "offline": 9
   },
   "refused": [
     {
-      "key": "nbabasketball|denvernuggets|losangelesclippers",
-      "title": "Los Angeles Clippers vs. Denver Nuggets",
-      "sport": "NBA Basketball",
+      "key": "basketballeuroleague|baskonia|crvenazvezda",
+      "title": "Crvena Zvezda vs. Baskonia",
+      "sport": "Basketball Euroleague",
       "entries": 1
     },
     {
-      "key": "nbabasketball|indianapacers|losangeleslakers",
-      "title": "Los Angeles Lakers vs. Indiana Pacers",
-      "sport": "NBA Basketball",
+      "key": "basketballeuroleague|anadoluefes|maccabitelaviv",
+      "title": "Maccabi Tel Aviv vs. Anadolu Efes",
+      "sport": "Basketball Euroleague",
       "entries": 1
     },
     {
-      "key": "nhlhockey|floridapanthers|stlouisblues",
-      "title": "Florida Panthers vs. St Louis Blues",
-      "sport": "NHL Hockey",
+      "key": "basketballeuroleague|olimpiamilano|paris",
+      "title": "Olimpia Milano vs. Paris",
+      "sport": "Basketball Euroleague",
       "entries": 1
     },
     {
-      "key": "nhlhockey|columbusbluejackets|philadelphiaflyers",
-      "title": "Philadelphia Flyers vs. Columbus Blue Jackets",
-      "sport": "NHL Hockey",
+      "key": "soccer|amaltiznit|farrabat",
+      "title": "FAR Rabat vs. Amal Tiznit",
+      "sport": "Soccer",
       "entries": 1
     },
     {
-      "key": "nhlhockey|utahmammoth|vancouvercanucks",
-      "title": "Vancouver Canucks vs. Utah Mammoth",
-      "sport": "NHL Hockey",
+      "key": "collegefootball|airforce|utsa",
+      "title": "Air Force vs. UTSA",
+      "sport": "College Football",
       "entries": 1
     },
     {
-      "key": "nhlhockey|carolinahurricanes|vegasgoldenknights",
-      "title": "Vegas Golden Knights vs. Carolina Hurricanes",
-      "sport": "NHL Hockey",
+      "key": "soccer|benficab|tondela",
+      "title": "Tondela vs. Benfica B",
+      "sport": "Soccer",
+      "entries": 1
+    },
+    {
+      "key": "soccer|galatasaray|musspor",
+      "title": "Galatasaray vs. Musspor",
+      "sport": "Soccer",
       "entries": 1
     }
   ],
   "fixtures_detail": [
     {
-      "key": "nbabasketball|brooklynnets|portlandtrailblazers",
-      "title": "Brooklyn Nets vs. Portland Trail Blazers",
-      "sport": "NBA Basketball",
+      "key": "basketballeuroleague|baskonia|crvenazvezda",
+      "title": "Crvena Zvezda vs. Baskonia",
+      "sport": "Basketball Euroleague",
       "entries": 1,
       "working": 0,
       "refused": true,
       "feeds": [
         {
-          "name": "[NBA Basketball] Brooklyn Nets vs Portland Trail Blazers 1 (FAWA)",
-          "url": "http://193.47.62.41/hls/LMLMLMAA.m3u8",
-          "sha256": "ed2093f17cda1c13cd0356e91eda722b23e836827bc9feab16aa4a72182d70bb",
+          "name": "[Basketball Euroleague] Crvena Zvezda vs Baskonia (FAWA)",
+          "url": "http://193.47.62.50/hls/LFFFA.m3u8",
+          "sha256": "f3eb906c344b2e44cc5ce1ec6c820aba252dae5d3032b6e2586959db14218ce5",
           "status": "offline",
           "outcome": "dropped_404",
           "http_status": 404,
@@ -80,17 +85,17 @@
       ]
     },
     {
-      "key": "nbabasketball|charlottehornets|philadelphia76ers",
-      "title": "Charlotte Hornets vs. Philadelphia 76ers",
-      "sport": "NBA Basketball",
+      "key": "basketballeuroleague|anadoluefes|maccabitelaviv",
+      "title": "Maccabi Tel Aviv vs. Anadolu Efes",
+      "sport": "Basketball Euroleague",
       "entries": 1,
       "working": 0,
       "refused": true,
       "feeds": [
         {
-          "name": "[NBA Basketball] Charlotte Hornets vs Philadelphia 76ers 1 (FAWA)",
-          "url": "http://193.47.62.41/hls/LMLMLMA.m3u8",
-          "sha256": "d75a94e7bed76f59903fdd95b5be1cf6c67a2e3d56727f4489cea86ccf0fe350",
+          "name": "[Basketball Euroleague] Maccabi Tel Aviv vs Anadolu Efes (FAWA)",
+          "url": "http://193.47.62.50/hls/LFFFAA.m3u8",
+          "sha256": "c9ded52c6b4b9aec7972405358f6510c051d5dcd49d0240168166d6c33917368",
           "status": "offline",
           "outcome": "dropped_404",
           "http_status": 404,
@@ -101,59 +106,17 @@
       ]
     },
     {
-      "key": "nbabasketball|denvernuggets|losangelesclippers",
-      "title": "Los Angeles Clippers vs. Denver Nuggets",
-      "sport": "NBA Basketball",
+      "key": "basketballeuroleague|olimpiamilano|paris",
+      "title": "Olimpia Milano vs. Paris",
+      "sport": "Basketball Euroleague",
       "entries": 1,
       "working": 0,
       "refused": true,
       "feeds": [
         {
-          "name": "[NBA Basketball] Los Angeles Clippers vs Denver Nuggets 2 (FAWA)",
-          "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/a5cd77bf-6265-4636-a29f-22965b1d3c5f/master.m3u8",
-          "sha256": "1327fdf5b5b9a491521e83d585ae19adba4b253b516290b21353c3448084d3d6",
-          "status": "offline",
-          "outcome": "dropped_other",
-          "http_status": 200,
-          "reason": "empty HLS playlist",
-          "segment_ok": null,
-          "kind": "empty HLS playlist"
-        }
-      ]
-    },
-    {
-      "key": "nbabasketball|indianapacers|losangeleslakers",
-      "title": "Los Angeles Lakers vs. Indiana Pacers",
-      "sport": "NBA Basketball",
-      "entries": 1,
-      "working": 0,
-      "refused": true,
-      "feeds": [
-        {
-          "name": "[NBA Basketball] Los Angeles Lakers vs Indiana Pacers 2 (FAWA)",
-          "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/98bd8cec-38fa-4e66-8528-b3cd054ed0ba/master.m3u8",
-          "sha256": "c035437475489372658121b0c0cfa18195091e9db9fee1f823766b584295a979",
-          "status": "offline",
-          "outcome": "dropped_other",
-          "http_status": 200,
-          "reason": "empty HLS playlist",
-          "segment_ok": null,
-          "kind": "empty HLS playlist"
-        }
-      ]
-    },
-    {
-      "key": "nbabasketball|chicagobulls|miamiheat",
-      "title": "Miami Heat vs. Chicago Bulls",
-      "sport": "NBA Basketball",
-      "entries": 1,
-      "working": 0,
-      "refused": true,
-      "feeds": [
-        {
-          "name": "[NBA Basketball] Miami Heat vs Chicago Bulls 1 (FAWA)",
-          "url": "http://193.47.62.44/hls/J66A6.m3u8",
-          "sha256": "a3c6b438f6f1db81e3ecbc12b9b876a51619dee12beb528c7cd1c06e19cafe37",
+          "name": "[Basketball Euroleague] Olimpia Milano vs Paris (FAWA)",
+          "url": "http://193.47.62.50/hls/LFFFAAAQ.m3u8",
+          "sha256": "13b5d19e9528db6fa6e333f15261571d3a28c26344b59024b9b6ed6ec38830be",
           "status": "offline",
           "outcome": "dropped_404",
           "http_status": 404,
@@ -164,17 +127,17 @@
       ]
     },
     {
-      "key": "nbabasketball|memphisgrizzlies|neworleanspelicans",
-      "title": "New Orleans Pelicans vs. Memphis Grizzlies",
-      "sport": "NBA Basketball",
+      "key": "soccer|amaltiznit|farrabat",
+      "title": "FAR Rabat vs. Amal Tiznit",
+      "sport": "Soccer",
       "entries": 1,
       "working": 0,
       "refused": true,
       "feeds": [
         {
-          "name": "[NBA Basketball] New Orleans Pelicans vs Memphis Grizzlies 1 (FAWA)",
-          "url": "http://193.47.62.41/hls/LMLMLMAAA.m3u8",
-          "sha256": "15913c9d547a17174d838f07f2f4947aa7a73d13e61522d279d0518e5ee4ae40",
+          "name": "[Morocco Botola Pro] FAR Rabat vs Amal Tiznit (FAWA)",
+          "url": "http://193.47.62.47/hls/kzzzAAq.m3u8",
+          "sha256": "a4c3b321d4a26bc9c2b295e796247f353b1f106ae7bf057e838c8e0563a5dc10",
           "status": "offline",
           "outcome": "dropped_404",
           "http_status": 404,
@@ -185,17 +148,17 @@
       ]
     },
     {
-      "key": "nbabasketball|orlandomagic|sacramentokings",
-      "title": "Orlando Magic vs. Sacramento Kings",
-      "sport": "NBA Basketball",
+      "key": "collegefootball|airforce|utsa",
+      "title": "Air Force vs. UTSA",
+      "sport": "College Football",
       "entries": 1,
       "working": 0,
       "refused": true,
       "feeds": [
         {
-          "name": "[NBA Basketball] Orlando Magic vs Sacramento Kings 1 (FAWA)",
-          "url": "http://193.47.62.59/hls/L333.m3u8",
-          "sha256": "7704338e4ebbd9a3e330bf5082f9f611153f6ca3e4d109f29ab4776d20542258",
+          "name": "[NCAA American Football] Air Force vs UTSA (FAWA)",
+          "url": "http://193.47.62.50/hls/LFFF.m3u8",
+          "sha256": "08a4beed748ba8f142ec2b9b13e0321cbadba107edf27c068417bbea1b9f2569",
           "status": "offline",
           "outcome": "dropped_404",
           "http_status": 404,
@@ -206,99 +169,97 @@
       ]
     },
     {
-      "key": "nhlhockey|floridapanthers|stlouisblues",
-      "title": "Florida Panthers vs. St Louis Blues",
-      "sport": "NHL Hockey",
+      "key": "soccer|benficab|tondela",
+      "title": "Tondela vs. Benfica B",
+      "sport": "Soccer",
       "entries": 1,
       "working": 0,
       "refused": true,
       "feeds": [
         {
-          "name": "[NHL Hockey] Florida Panthers vs St Louis Blues (FAWA)",
-          "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/bd047ffd-fb9a-4f24-9b97-809e5183e5c3/master.m3u8",
-          "sha256": "e33642fe10fef639daff42c96968b226acf69765b770a82d91a2cfd6f78564fc",
+          "name": "[Portugal Liga 2] Tondela vs Benfica B (FAWA)",
+          "url": "http://193.47.62.50/hls/LFFFAAAQAA.m3u8",
+          "sha256": "7af162048e823624a3f360667beb81aed04c2f59560e280d29185d8cfc68bc18",
           "status": "offline",
-          "outcome": "dropped_other",
-          "http_status": 200,
-          "reason": "empty HLS playlist",
+          "outcome": "dropped_404",
+          "http_status": 404,
+          "reason": "HTTP 404",
           "segment_ok": null,
-          "kind": "empty HLS playlist"
+          "kind": ""
         }
       ]
     },
     {
-      "key": "nhlhockey|columbusbluejackets|philadelphiaflyers",
-      "title": "Philadelphia Flyers vs. Columbus Blue Jackets",
-      "sport": "NHL Hockey",
+      "key": "soccer|galatasaray|musspor",
+      "title": "Galatasaray vs. Musspor",
+      "sport": "Soccer",
       "entries": 1,
       "working": 0,
       "refused": true,
       "feeds": [
         {
-          "name": "[NHL Hockey] Philadelphia Flyers vs Columbus Blue Jackets (FAWA)",
-          "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/80d08aee-6f47-4e7e-b7e1-165fe1a7429c/master.m3u8",
-          "sha256": "14e73c97282668fde3332edb43b6cda8da1080ad183d2393bd8d7d473020416a",
+          "name": "[Turkey Cup] Galatasaray vs Musspor (FAWA)",
+          "url": "http://193.47.62.55/hls/sjjj.m3u8",
+          "sha256": "731567b804d9bfa21f8cb35c0947616c35c1b27ac0d3544bce921c8c31b9f7d9",
           "status": "offline",
-          "outcome": "dropped_other",
-          "http_status": 200,
-          "reason": "empty HLS playlist",
+          "outcome": "dropped_404",
+          "http_status": 404,
+          "reason": "HTTP 404",
           "segment_ok": null,
-          "kind": "empty HLS playlist"
-        }
-      ]
-    },
-    {
-      "key": "nhlhockey|utahmammoth|vancouvercanucks",
-      "title": "Vancouver Canucks vs. Utah Mammoth",
-      "sport": "NHL Hockey",
-      "entries": 1,
-      "working": 0,
-      "refused": true,
-      "feeds": [
-        {
-          "name": "[NHL Hockey] Vancouver Canucks vs Utah Mammoth (FAWA)",
-          "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/1e583425-b3bd-4de2-aa2c-0bb935b3e12b/master.m3u8",
-          "sha256": "cd9ae6023e9f84f897534f1892f173c7afed0962924cb98bd774cc766b638a70",
-          "status": "offline",
-          "outcome": "dropped_other",
-          "http_status": 200,
-          "reason": "empty HLS playlist",
-          "segment_ok": null,
-          "kind": "empty HLS playlist"
-        }
-      ]
-    },
-    {
-      "key": "nhlhockey|carolinahurricanes|vegasgoldenknights",
-      "title": "Vegas Golden Knights vs. Carolina Hurricanes",
-      "sport": "NHL Hockey",
-      "entries": 1,
-      "working": 0,
-      "refused": true,
-      "feeds": [
-        {
-          "name": "[NHL Hockey] Vegas Golden Knights vs Carolina Hurricanes (FAWA)",
-          "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/d5f19e46-3848-42d2-b317-030b28c196f2/master.m3u8",
-          "sha256": "202134169ba76fbb41cb7fa323a3dca20e142c5e42108a77ac64250252d4952d",
-          "status": "offline",
-          "outcome": "dropped_other",
-          "http_status": 200,
-          "reason": "empty HLS playlist",
-          "segment_ok": null,
-          "kind": "empty HLS playlist"
+          "kind": ""
         }
       ]
     }
   ],
-  "singleton_feeds": [],
+  "singleton_feeds": [
+    {
+      "name": "[Alpine Skiing] Alpine Skiing World Cup (FAWA)",
+      "url": "http://193.47.62.55/hls/GIIIA.m3u8",
+      "sha256": "aae9b7c533ec0db7ec8173997096a5d828fbfe04832fae213b31647bc22c0a5d",
+      "status": "offline",
+      "outcome": "dropped_404",
+      "http_status": 404,
+      "reason": "HTTP 404",
+      "segment_ok": null,
+      "kind": ""
+    },
+    {
+      "name": "[Darts] Darts PDC World Championship (FAWA)",
+      "url": "http://193.47.62.41/hls/EEEEAAAAAA.m3u8",
+      "sha256": "fa27764cd066d0e53216cebd31da9200e267c23136f1a7063c9dc547495ee0e6",
+      "status": "offline",
+      "outcome": "dropped_404",
+      "http_status": 404,
+      "reason": "HTTP 404",
+      "segment_ok": null,
+      "kind": ""
+    }
+  ],
   "dropped_event_url_sha256": [
-    "1327fdf5b5b9a491521e83d585ae19adba4b253b516290b21353c3448084d3d6",
-    "14e73c97282668fde3332edb43b6cda8da1080ad183d2393bd8d7d473020416a",
-    "202134169ba76fbb41cb7fa323a3dca20e142c5e42108a77ac64250252d4952d",
-    "c035437475489372658121b0c0cfa18195091e9db9fee1f823766b584295a979",
-    "cd9ae6023e9f84f897534f1892f173c7afed0962924cb98bd774cc766b638a70",
-    "e33642fe10fef639daff42c96968b226acf69765b770a82d91a2cfd6f78564fc"
+    "08a4beed748ba8f142ec2b9b13e0321cbadba107edf27c068417bbea1b9f2569",
+    "13b5d19e9528db6fa6e333f15261571d3a28c26344b59024b9b6ed6ec38830be",
+    "731567b804d9bfa21f8cb35c0947616c35c1b27ac0d3544bce921c8c31b9f7d9",
+    "7af162048e823624a3f360667beb81aed04c2f59560e280d29185d8cfc68bc18",
+    "a4c3b321d4a26bc9c2b295e796247f353b1f106ae7bf057e838c8e0563a5dc10",
+    "aae9b7c533ec0db7ec8173997096a5d828fbfe04832fae213b31647bc22c0a5d",
+    "c9ded52c6b4b9aec7972405358f6510c051d5dcd49d0240168166d6c33917368",
+    "f3eb906c344b2e44cc5ce1ec6c820aba252dae5d3032b6e2586959db14218ce5",
+    "fa27764cd066d0e53216cebd31da9200e267c23136f1a7063c9dc547495ee0e6"
   ],
   "retired_event_url_sha256": [],
-  "newly_retired_event_url_sha256": []
+  "newly_retired_event_url_sha256": [
+    "08a4beed748ba8f142ec2b9b13e0321cbadba107edf27c068417bbea1b9f2569",
+    "13b5d19e9528db6fa6e333f15261571d3a28c26344b59024b9b6ed6ec38830be",
+    "731567b804d9bfa21f8cb35c0947616c35c1b27ac0d3544bce921c8c31b9f7d9",
+    "7af162048e823624a3f360667beb81aed04c2f59560e280d29185d8cfc68bc18",
+    "a4c3b321d4a26bc9c2b295e796247f353b1f106ae7bf057e838c8e0563a5dc10",
+    "aae9b7c533ec0db7ec8173997096a5d828fbfe04832fae213b31647bc22c0a5d",
+    "c9ded52c6b4b9aec7972405358f6510c051d5dcd49d0240168166d6c33917368",
+    "f3eb906c344b2e44cc5ce1ec6c820aba252dae5d3032b6e2586959db14218ce5",
+    "fa27764cd066d0e53216cebd31da9200e267c23136f1a7063c9dc547495ee0e6"
+  ],
+  "playlist_entries": 17747,
+  "playlist": "playlists/PremiumTV.m3u",
+  "applied": true,
+  "derived": []
 }

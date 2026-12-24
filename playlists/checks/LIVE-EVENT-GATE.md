@@ -1,25 +1,48 @@
 # Live-event pre-publish gate
 
-- **Playlist:** `playlists/PremiumTV.m3u` (2026-12-22 scrape gate record)
-- **Run:** 2026-12-22T12:58:17Z
-- **Entries / fixtures:** 11 / 11
-- **Working:** 5
-- **Non-matchup event feeds:** 0 (0 working)
-- **Dropped:** 6 (403: 0, 404/410: 0, other: 6, retired: 0)
-- **Publishable fixtures:** 5
-- **Refused fixtures (no working feed):** 6
+- **Playlist:** `playlists/PremiumTV.m3u`
+- **Run:** 2026-12-24T13:42:58Z
+- **Entries / fixtures:** 9 / 7
+- **Working:** 0
+- **Non-matchup event feeds:** 2 (0 working)
+- **Dropped:** 9 (403: 0, 404/410: 9, other: 0, retired: 0)
+- **Publishable fixtures:** 0
+- **Refused fixtures (no working feed):** 7
 
 ## Refused fixtures
 
-- **Los Angeles Clippers vs. Denver Nuggets** (`nbabasketball|denvernuggets|losangelesclippers`, NBA Basketball, 1 entry)
-- **Los Angeles Lakers vs. Indiana Pacers** (`nbabasketball|indianapacers|losangeleslakers`, NBA Basketball, 1 entry)
-- **Florida Panthers vs. St Louis Blues** (`nhlhockey|floridapanthers|stlouisblues`, NHL Hockey, 1 entry)
-- **Philadelphia Flyers vs. Columbus Blue Jackets** (`nhlhockey|columbusbluejackets|philadelphiaflyers`, NHL Hockey, 1 entry)
-- **Vancouver Canucks vs. Utah Mammoth** (`nhlhockey|utahmammoth|vancouvercanucks`, NHL Hockey, 1 entry)
-- **Vegas Golden Knights vs. Carolina Hurricanes** (`nhlhockey|carolinahurricanes|vegasgoldenknights`, NHL Hockey, 1 entry)
+| Fixture | Sport | Entries |
+|---|---|---:|
+| Crvena Zvezda vs. Baskonia | Basketball Euroleague | 1 |
+| Maccabi Tel Aviv vs. Anadolu Efes | Basketball Euroleague | 1 |
+| Olimpia Milano vs. Paris | Basketball Euroleague | 1 |
+| FAR Rabat vs. Amal Tiznit | Soccer | 1 |
+| Air Force vs. UTSA | College Football | 1 |
+| Tondela vs. Benfica B | Soccer | 1 |
+| Galatasaray vs. Musspor | Soccer | 1 |
+
+## Dropped fixture entries
+
+| Fixture | Feed | Outcome | HTTP | Reason |
+|---|---|---|---:|---|
+| Crvena Zvezda vs. Baskonia | [Basketball Euroleague] Crvena Zvezda vs Baskonia (FAWA) | dropped_404 | 404 | HTTP 404 |
+| Maccabi Tel Aviv vs. Anadolu Efes | [Basketball Euroleague] Maccabi Tel Aviv vs Anadolu Efes (FAWA) | dropped_404 | 404 | HTTP 404 |
+| Olimpia Milano vs. Paris | [Basketball Euroleague] Olimpia Milano vs Paris (FAWA) | dropped_404 | 404 | HTTP 404 |
+| FAR Rabat vs. Amal Tiznit | [Morocco Botola Pro] FAR Rabat vs Amal Tiznit (FAWA) | dropped_404 | 404 | HTTP 404 |
+| Air Force vs. UTSA | [NCAA American Football] Air Force vs UTSA (FAWA) | dropped_404 | 404 | HTTP 404 |
+| Tondela vs. Benfica B | [Portugal Liga 2] Tondela vs Benfica B (FAWA) | dropped_404 | 404 | HTTP 404 |
+| Galatasaray vs. Musspor | [Turkey Cup] Galatasaray vs Musspor (FAWA) | dropped_404 | 404 | HTTP 404 |
+
+## Non-matchup event feeds
+
+| Feed | Outcome | HTTP | Reason |
+|---|---|---:|---|
+| [Alpine Skiing] Alpine Skiing World Cup (FAWA) | dropped_404 | 404 | HTTP 404 |
+| [Darts] Darts PDC World Championship (FAWA) | dropped_404 | 404 | HTTP 404 |
 
 ## Interpretation
 
 - Every entry was re-tested with its own `#EXTVLCOPT` headers and a deep HLS variant/media-segment probe.
 - Only `working` feeds are publishable. A fixture with zero working feeds is refused entirely; no entry from it is published.
-- The six refused fixtures had offline feeds (empty HLS playlist) at the 2026-12-22T12:58Z scrape; their refusal records come from `playlists/report.json` and are logged here in `live-event-gate.json`.
+- 403 and 404/410 are counted separately because they are conclusive; other probe failures are also withheld rather than published unverified.
+- Confirmed 403/404/410 hashes are retired permanently and are withheld without probing if a later scrape re-adds the URL.
