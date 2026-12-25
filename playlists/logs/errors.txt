@@ -1,67 +1,67 @@
 ========================================================================================
 PREMIUMTV1 ERRORS & DIAGNOSTICS LOG (.TXT)
 ========================================================================================
-Run ID:      20261225T063759Z-3308
-Timestamp:   2026-12-25 01:46 AM EST (2026-12-25 06:46 UTC)
-Label:       11:29 PM overnight recheck (catch-up +2h 08m) (recheck)
+Run ID:      20261225T070800Z-3060
+Timestamp:   2026-12-25 02:17 AM EST (2026-12-25 07:17 UTC)
+Label:       4:41 PM final check (catch-up +9h 26m) (final_check)
 Outcome:     WARNING
-Dead Links:  4512  |  Unverified Links: 5554
+Dead Links:  4442  |  Unverified Links: 5751
 
 ----------------------------------------------------------------------------------------
 1. RUN & SOURCE ISSUES
 ----------------------------------------------------------------------------------------
-  * 5554 links could not be confirmed after retries (see unverified details).
-  * 4512 links returned a confirmed failure (see dead details).
-  * This run started +2h 09m after its scheduled time (2026-12-25T04:29:00Z); GitHub's scheduler delayed it. The schedule guard (.github/workflows/schedule-guard.yml) now catches up on delayed or dropped slots.
+  * 5751 links could not be confirmed after retries (see unverified details).
+  * 4442 links returned a confirmed failure (see dead details).
+  * This run started +9h 27m after its scheduled time (2026-12-24T21:41:00Z); GitHub's scheduler delayed it. The schedule guard (.github/workflows/schedule-guard.yml) now catches up on delayed or dropped slots.
 
 ----------------------------------------------------------------------------------------
 2. ERROR REASON BREAKDOWN
 ----------------------------------------------------------------------------------------
 Reason                                     Dead   Unverified      Total
 --------------------------------------------------------------------------
-HTTP 404                                   1764            0       1764
-HTTP 403                                      0         1526       1526
-TimeoutError                                  0         1493       1493
-HTTP 429                                      0         1374       1374
-quarantined: connection refused (failed the deep check 2x, last 2026-12-23T13:21:21Z)      792            0        792
-quarantined: connection refused (failed the deep check 2x, last 2026-12-23T13:27:25Z)      585            0        585
+HTTP 404                                   1704            0       1704
+HTTP 429                                      0         1579       1579
+TimeoutError                                  0         1529       1529
+HTTP 403                                      0         1486       1486
+quarantined: connection refused (failed the deep check 2x, last 2026-12-23T13:21:21Z)      794            0        794
+quarantined: connection refused (failed the deep check 2x, last 2026-12-23T13:27:25Z)      586            0        586
 gaierror                                      0          352        352
-html page, not a stream                     350            0        350
-ConnectionRefusedError                        0          235        235
-HTTP 401                                      0          225        225
+html page, not a stream                     338            0        338
+ConnectionRefusedError                        0          227        227
+HTTP 401                                      0          223        223
 quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-21T15:13:06Z)      194            0        194
-HTTP 400                                    122            0        122
+HTTP 400                                    116            0        116
 quarantined: variant HTTP 404 (failed the deep check 1x, last 2026-12-21T15:13:06Z)      106            0        106
-SSLError                                      0           99         99
+SSLError                                      0           98         98
 quarantined: connection refused (failed the deep check 3x, last 2026-12-23T13:27:25Z)       97            0         97
-HTTP 503                                      0           69         69
+HTTP 503                                      0           68         68
 quarantined: playlist only, HTTP 404 (failed the deep check 1x, last 2026-12-21T15:13:06Z)       56            0         56
 HTTP 502                                      0           55         55
-RemoteDisconnected                            0           35         35
-quarantined: HTTP 404 (failed the deep check 2x, last 2026-12-23T13:21:21Z)       35            0         35
+quarantined: HTTP 404 (failed the deep check 2x, last 2026-12-23T13:21:21Z)       37            0         37
+RemoteDisconnected                            0           34         34
 quarantined: empty HLS playlist (failed the deep check 1x, last 2026-12-21T15:13:06Z)       34            0         34
-quarantined: HTTP 404 (failed the deep check 1x, last 2026-12-21T15:13:06Z)       31            0         31
+quarantined: HTTP 404 (failed the deep check 1x, last 2026-12-21T15:13:06Z)       32            0         32
+HTTP 500                                      0           20         20
+OSError                                       0           20         20
 HTTP 451                                     19            0         19
-OSError                                       0           19         19
 quarantined: playlist only, HTTP 404 (failed the deep check 1x, last 2026-12-18T12:50:30Z)       17            0         17
 quarantined: empty HLS playlist (failed the deep check 2x, last 2026-12-23T13:21:21Z)       15            0         15
 HTTP 444                                     14            0         14
 empty response                               14            0         14
 not probed: unsupported scheme rtmp           0           14         14
 HTTP 504                                      0           13         13
+quarantined: HTTP 404 (failed the deep check 2x, last 2026-12-21T15:13:06Z)       13            0         13
 quarantined: connection refused (failed the deep check 1x, last 2026-12-23T13:21:21Z)       13            0         13
 SSLEOFError                                   0           12         12
-HTTP 500                                      0           11         11
-quarantined: HTTP 404 (failed the deep check 2x, last 2026-12-21T15:13:06Z)       11            0         11
 quarantined: variant HTTP 403 (failed the deep check 1x, last 2026-12-21T15:13:06Z)       11            0         11
 quarantined: variant HTTP dns lookup failed (failed the deep check 1x, last 2026-12-21T15:13:06Z)       11            0         11
 quarantined: variant HTTP 404 (failed the deep check 2x, last 2026-12-23T13:21:21Z)       10            0         10
 HTTP 441                                      9            0          9
 quarantined: empty HLS playlist (failed the deep check 2x, last 2026-12-18T12:50:30Z)        8            0          8
+HTTP 511                                      0            7          7
 quarantined: empty HLS playlist (failed the deep check 1x, last 2026-12-18T12:50:30Z)        7            0          7
 quarantined: playlist only, HTTP 403 (failed the deep check 2x, last 2026-12-21T15:13:06Z)        7            0          7
 quarantined: playlist only, connection refused (failed the deep check 2x, last 2026-12-23T13:21:21Z)        7            0          7
-HTTP 511                                      0            6          6
 quarantined: dns lookup failed (failed the deep check 1x, last 2026-12-23T13:21:21Z)        6            0          6
 quarantined: empty HLS playlist (failed the deep check 2x, last 2026-12-21T15:13:06Z)        6            0          6
 quarantined: playlist only, HTTP 400 (failed the deep check 2x, last 2026-12-18T12:50:30Z)        6            0          6
@@ -81,25 +81,26 @@ quarantined: variant HTTP 404 (failed the deep check 1x, last 2026-12-18T12:50:3
 quarantined: variant HTTP connection refused (failed the deep check 2x, last 2026-12-23T13:21:21Z)        5            0          5
 quarantined: HTTP 404 (failed the deep check 1x, last 2026-12-18T12:50:30Z)        4            0          4
 quarantined: HTTP 404 (failed the deep check 2x, last 2026-12-18T12:50:30Z)        4            0          4
-quarantined: HTTP 404 (failed the deep check 2x, last 2026-12-23T13:27:25Z)        4            0          4
 quarantined: connection refused (failed the deep check 4x, last 2026-12-23T13:27:25Z)        4            0          4
 quarantined: playlist only, HTTP 404 (failed the deep check 2x, last 2026-12-21T15:13:06Z)        4            0          4
 quarantined: playlist only, dns lookup failed (failed the deep check 2x, last 2026-12-23T13:27:25Z)        4            0          4
-ConnectionResetError                          0            3          3
-HTTP 408                                      0            3          3
 deep check: offline (HTTP 404)                3            0          3
+quarantined: HTTP 404 (failed the deep check 2x, last 2026-12-23T13:27:25Z)        3            0          3
 quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-18T12:50:30Z)        3            0          3
 quarantined: playlist only, dns lookup failed (failed the deep check 2x, last 2026-12-23T13:21:21Z)        3            0          3
+ConnectionResetError                          0            2          2
 HTTP 302                                      2            0          2
 HTTP 407                                      2            0          2
 HTTP 421                                      2            0          2
 HTTP 424                                      2            0          2
+HTTP 523                                      0            2          2
 not probed: unsupported scheme srt            0            2          2
 quarantined: connection refused (failed the deep check 1x, last 2026-12-18T12:50:30Z)        2            0          2
 quarantined: connection refused (failed the deep check 2x, last 2026-12-21T15:13:06Z)        2            0          2
 quarantined: dash manifest has no representations (failed the deep check 2x, last 2026-12-21T15:13:06Z)        2            0          2
 quarantined: empty HLS playlist (failed the deep check 2x, last 2026-12-23T13:27:25Z)        2            0          2
 quarantined: html page, not a stream (failed the deep check 1x, last 2026-12-21T15:13:06Z)        2            0          2
+quarantined: html page, not a stream (failed the deep check 2x, last 2026-12-18T12:50:30Z)        2            0          2
 quarantined: playlist only, HTTP 400 (failed the deep check 1x, last 2026-12-23T13:27:25Z)        2            0          2
 quarantined: playlist only, HTTP 400 (failed the deep check 2x, last 2026-12-23T13:21:21Z)        2            0          2
 quarantined: playlist only, HTTP 401 (failed the deep check 1x, last 2026-12-21T15:13:06Z)        2            0          2
@@ -108,8 +109,8 @@ quarantined: playlist only, empty segment (failed the deep check 1x, last 2026-1
 quarantined: variant HTTP 404 (failed the deep check 2x, last 2026-12-23T13:27:25Z)        2            0          2
 HTTP 405                                      1            0          1
 HTTP 406                                      1            0          1
+HTTP 408                                      0            1          1
 HTTP 521                                      0            1          1
-HTTP 523                                      0            1          1
 HTTP 530                                      0            1          1
 deep check: offline (empty HLS playlist)        1            0          1
 quarantined: HTTP 400 (failed the deep check 1x, last 2026-12-21T15:13:06Z)        1            0          1
@@ -120,7 +121,6 @@ quarantined: dash manifest has no representations (failed the deep check 2x, las
 quarantined: dns lookup failed (failed the deep check 2x, last 2026-12-23T13:27:25Z)        1            0          1
 quarantined: dns lookup failed (failed the deep check 3x, last 2026-12-23T13:27:25Z)        1            0          1
 quarantined: empty HLS playlist (failed the deep check 1x, last 2026-12-23T13:27:25Z)        1            0          1
-quarantined: html page, not a stream (failed the deep check 2x, last 2026-12-18T12:50:30Z)        1            0          1
 quarantined: html page, not a stream (failed the deep check 2x, last 2026-12-21T15:13:06Z)        1            0          1
 quarantined: playlist only, HTTP 400 (failed the deep check 1x, last 2026-12-18T12:50:30Z)        1            0          1
 quarantined: playlist only, HTTP 403 (failed the deep check 2x, last 2026-12-18T12:50:30Z)        1            0          1
@@ -137,7 +137,7 @@ quarantined: variant HTTP 410 (failed the deep check 1x, last 2026-12-21T15:13:0
 quarantined: variant HTTP connection refused (failed the deep check 2x, last 2026-12-23T13:27:25Z)        1            0          1
 
 ----------------------------------------------------------------------------------------
-3. CONFIRMED DEAD LINKS (4512)
+3. CONFIRMED DEAD LINKS (4442)
 ----------------------------------------------------------------------------------------
   [DEAD] [HTTP 404] [Israel] ספורט 1 HD (Sport 1) (source=israel-tv-plus) -> https://2lacasaba.site/yessport1/index.m3u8?token=%5Bredacted%5D&expires=1797377276
   [DEAD] [HTTP 404] [Israel] ספורט 2 HD (Sport 2) (source=israel-tv-plus) -> https://2lacasaba.site/yessport2/index.m3u8?token=%5Bredacted%5D&expires=1797377288
@@ -256,7 +256,6 @@ quarantined: variant HTTP connection refused (failed the deep check 2x, last 202
   [DEAD] [quarantined: connection refused (failed the deep check 2x, last 2026-12-23T13:21:21Z)] [Romania] Prima Sport 3 (576p) (source=iptv-org) -> http://91.235.165.117:8001/play/a07z/index.m3u8
   [DEAD] [quarantined: connection refused (failed the deep check 2x, last 2026-12-23T13:21:21Z)] [Romania] Prima Sport 4 (576p) (source=iptv-org) -> http://91.235.165.117:8001/play/a080/index.m3u8
   [DEAD] [quarantined: connection refused (failed the deep check 2x, last 2026-12-23T13:27:25Z)] [Pakistan] PTV Sports (source=BDIX-IPTV) -> http://103.16.24.4:8083/4.m3u8
-  [DEAD] [html page, not a stream] [Italy] Rai Sport (source=nexonic-iptv) -> https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=358025
   [DEAD] [quarantined: connection refused (failed the deep check 2x, last 2026-12-23T13:21:21Z)] [Spain] Real Madrid TV (1080p) (source=iptv-org) -> http://90.163.85.113:8093/stream/26/index.m3u8
   [DEAD] [quarantined: variant HTTP 404 (failed the deep check 1x, last 2026-12-21T15:13:06Z)] [Austria] Red Bull TV SD (1080p) (source=iptv-org) -> https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
   [DEAD] [HTTP 444] [International] RUSH Sports (Any Caribbean Country) (source=aria-plus) -> http://1tv41.icu:8080/5ZCJFs/416986/100043
@@ -281,8 +280,6 @@ quarantined: variant HTTP connection refused (failed the deep check 2x, last 202
   [DEAD] [HTTP 400] [Slovakia] Sport 2 (Slovakia) (source=iptv-org) -> http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-sport2-sk/live_fullhd
   [DEAD] [quarantined: connection refused (failed the deep check 2x, last 2026-12-23T13:21:21Z)] [Romania] Sport Extra (576p) (source=iptv-org) -> http://91.235.165.117:8001/play/a087/index.m3u8
   [DEAD] [quarantined: connection refused (failed the deep check 2x, last 2026-12-21T15:13:06Z)] [Italy] Sportitalia (1080p) (source=iptv-org) -> https://distribution.sportitalialive.it/sportitalia/sihd_abr2/playlist.m3u8
-  [DEAD] [HTTP 404] [Italy] Sportitalia 24 (720p) [Geo-blocked] (source=iptv-org) -> https://di-yx2saj20.vo.lswcdn.net/sportitalia/smil:silive24.smil/playlist.m3u8
-  [DEAD] [HTTP 404] [Italy] Sportitalia Motori (720p) [Geo-blocked] (source=iptv-org) -> https://di-yx2saj20.vo.lswcdn.net/sportitalia/smil:simotori.smil/playlist.m3u8
   [DEAD] [quarantined: connection refused (failed the deep check 2x, last 2026-12-21T15:13:06Z)] [Italy] Sportitalia Solocalcio (1080p) (source=iptv-org) -> https://distribution.sportitalialive.it/sportitalia/sisolocalcio_abr/playlist.m3u8
   [DEAD] [HTTP 404] [USA] Sportsnet New York (source=aria-plus) -> http://212.102.60.231/SNY/index.m3u8
   [DEAD] [HTTP 400] [USA] Stadium (source=free-tv) -> https://bcovlive-a.akamaihd.net/e64d564b9275484f85981d8c146fb915/us-east-1/5994000126001/profile_1/976f34cf5a614518b7b539cbf9812080/chunklist_ssaiV.m3u8
@@ -489,6 +486,7 @@ quarantined: variant HTTP connection refused (failed the deep check 2x, last 202
   [DEAD] [quarantined: playlist only, HTTP 404 (failed the deep check 1x, last 2026-12-21T15:13:06Z)] [Russia] Север (source=free-tv) -> https://live.mediacdn.ru/sr1/sever/playlist.m3u8
   [DEAD] [quarantined: variant HTTP 404 (failed the deep check 1x, last 2026-12-21T15:13:06Z)] [Belarus] ОНТ Ⓢ (source=free-tv) -> https://ngtrk.dc.beltelecom.by/ngtrk/smil:ont.smil/playlist.m3u8
   [DEAD] [html page, not a stream] [Russia] РТР-Планета Ⓢ (source=free-tv) -> https://player.smotrim.ru/iframe/stream/live_id/63251
+  [DEAD] [html page, not a stream] [International] 欧美大片1 (source=openstream) -> http://epg.112114.xyz/douyu/20415
   [DEAD] [HTTP 404] [Chile] 13 Entretención (source=free-tv) -> https://origin.dpsgo.com/ssai/event/BBp0VeP6QtOOlH8nu3bWTg/master.m3u8
   [DEAD] [HTTP 404] [Chile] 13 Prime (source=free-tv) -> https://origin.dpsgo.com/ssai/event/p4mmBxEzSmKAxY1GusOHrw/master.m3u8
   [DEAD] [quarantined: connection refused (failed the deep check 2x, last 2026-12-23T13:21:21Z)] [Chile] 13C (source=aria) -> http://190.83.15.112:8000/play/a052/index.m3u8
@@ -503,7 +501,6 @@ quarantined: variant HTTP connection refused (failed the deep check 2x, last 202
   [DEAD] [HTTP 404] [Poland] 4 Fun TV Ⓢ (source=free-tv) -> https://stream.4fun.tv:8888/sd/4fun_sd_high.m3u8
   [DEAD] [quarantined: connection refused (failed the deep check 2x, last 2026-12-23T13:21:21Z)] [Italy] 4 You Tv (source=free-tv) -> https://streamsrv2.nets-sr.com:19360/4youtv/4youtv.m3u8
   [DEAD] [quarantined: connection refused (failed the deep check 2x, last 2026-12-23T13:27:25Z)] [Greece] 4E (source=free-tv) -> http://eu2.tv4e.gr:1935/live/myStream.sdp/playlist.m3u8
-  [DEAD] [HTTP 404] [Mexico] 4Fangs (source=plex-live) -> https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-6a6a83ad7c207c80661b6c1e/?X-Plex-Token=2PWY9hdysby8Rus648NE
   [DEAD] [quarantined: variant HTTP 404 (failed the deep check 1x, last 2026-12-21T15:13:06Z)] [Belarus] Беларусь 5 Интернет (1080p) [Not 24/7] (source=openstream) -> https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus5int.smil/playlist.m3u8
   [DEAD] [HTTP 404] [Russia] Небеса ТВ7 Ⓢ (source=free-tv) -> https://vod.tv7.fi/tv7-ru/tv7-ru.smil/playlist.m3u8
   [DEAD] [html page, not a stream] [Israel] 9 канал Ⓨ (source=free-tv) -> https://www.youtube.com/@israel9tv/live
@@ -517,12 +514,9 @@ quarantined: variant HTTP connection refused (failed the deep check 2x, last 202
   [DEAD] [html page, not a stream] [Paraguay] ABC TV Ⓨ (source=free-tv) -> https://www.youtube.com/user/canalabctv/live
   [DEAD] [HTTP 404] [Peru] ABTelevision (720p) (source=iptv-org) -> https://live-evg8.tv360.bitel.com.pe/bitel/abctelevisionSRT/playlist.m3u8
   [DEAD] [quarantined: connection refused (failed the deep check 2x, last 2026-12-23T13:27:25Z)] [Arab World] Abu Dhabi TV (source=aria) -> http://149.100.11.252:8000/play/a00m/index.m3u8
-  [DEAD] [HTTP 404] [Spain] Actualidad 360 (source=plex-live) -> https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-682510ec0f741b077c360512/?X-Plex-Token=2PWY9hdysby8Rus648NE
   [DEAD] [HTTP 404] [Cyprus] Ada TV (source=iptv-org) -> https://yayin1.canlitv.fun/live/kibrisadatv.stream/playlist.m3u8
-  [DEAD] [HTTP 404] [France] ADRENALINE SPICA LIFE (source=plex-live) -> https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-6a285269915c7c0d3211be8b/?X-Plex-Token=2PWY9hdysby8Rus648NE
   [DEAD] [HTTP 404] [Portugal] ADtv Ⓢ (source=free-tv) -> https://playout172.livextend.cloud/liveiframe/_definst_/ngrp:liveartvabr_abr/playlist.m3u8
   [DEAD] [HTTP 404] [France] Africanews (source=openstream) -> https://c3c275b999764df8a2dd55ffe2996818.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6576/bitok/eyJzdGlkIjoiOTU0NDAyODQtOTU0My00Yzc2LThmZjQtNDRhY2YwYmQxYTYwIiwibWt0IjoicGwiLCJjaCI6NjYwNiwicHRmIjo1fQ==/26036/africanews-en.m3u8
-  [DEAD] [HTTP 404] [France] Africanews (source=m3upt) -> https://mumbai-edge.smartplaytv.in/AfricaNews/manifest.mpd
   [DEAD] [html page, not a stream] [France] Africanews Ⓨ (source=free-tv) -> https://www.youtube.com/c/Africanewsfr/live
   [DEAD] [HTTP 404] [Brazil] Agro Canal (source=aria-plus) -> https://aovivo.equipea.com.br:5443/aovivort/streams/RmvrJTkqJYoGD6gD1725309082818.m3u8
   [DEAD] [quarantined: variant HTTP 404 (failed the deep check 1x, last 2026-12-21T15:13:06Z)] [United Arab Emirates] Al Arabiya (1080p) (source=openstream) -> https://mbc1-enc.edgenextcdn.net/out/v1/f5f319206ed740f9a831f2097c2ead23/index.m3u8
@@ -538,8 +532,6 @@ quarantined: variant HTTP connection refused (failed the deep check 2x, last 202
   [DEAD] [HTTP 404] [Peru] Amazonica TV (720p) (source=iptv-org) -> https://live-evg8.tv360.bitel.com.pe/bitel/amazonicatvSRT/playlist.m3u8
   [DEAD] [HTTP 404] [Peru] América Televisión (source=aria-plus) -> http://45.173.72.12:8002/AMERICATV/index.m3u8
   [DEAD] [HTTP 404] [Nigeria] AMusic Channel (source=nexonic-iptv) -> https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_021/Stream/playlist.m3u8
-  [DEAD] [HTTP 404] [Mexico] Andromeda (source=plex-live) -> https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-656236cc5dbccec83a87b647/?X-Plex-Token=2PWY9hdysby8Rus648NE
-  [DEAD] [HTTP 404] [Spain] Andromeda (source=plex-live) -> https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-656236cc5dbccec83a87b647/?X-Plex-Token=2PWY9hdysby8Rus648NE
   [DEAD] [quarantined: variant HTTP 404 (failed the deep check 1x, last 2026-12-21T15:13:06Z)] [South Korea] Anibox (source=aria) -> https://live-th10.myjktv.com/watch/live.m3u8?video=childrens_tv_540&sid=wFdJ4QMT2oZBXwymF3VHa465rjFtIHKl4GKeb8tA&secret=%5Bredacted%5D&time=1771648802
   [DEAD] [quarantined: connection refused (failed the deep check 2x, last 2026-12-23T13:21:21Z)] [Spain] Antena 3 Internacional (1080p) (source=iptv-org) -> http://138.59.177.78:9999/play/a08q/index.m3u8
   [DEAD] [HTTP 404] [Peru] Antena SUR (source=nexonic-iptv) -> https://live-evg8.tv360.bitel.com.pe/bitel/antenasurtv/playlist.m3u8
@@ -550,7 +542,6 @@ quarantined: variant HTTP connection refused (failed the deep check 2x, last 202
   [DEAD] [HTTP 404] [Azerbaijan] ARB (source=aria-plus) -> https://raw.githubusercontent.com/UzunMuhalefet/streams/main/myvideo-az/arb.m3u8
   [DEAD] [HTTP 404] [Azerbaijan] ARB 24 (source=aria-plus) -> https://raw.githubusercontent.com/UzunMuhalefet/streams/main/myvideo-az/arb-24.m3u8
   [DEAD] [HTTP 404] [Azerbaijan] ARB Gunes (source=aria-plus) -> https://raw.githubusercontent.com/UzunMuhalefet/streams/main/myvideo-az/arb-gunes.m3u8
-  [DEAD] [HTTP 404] [Spain] Archivos Forenses (source=plex-live) -> https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-656fbd05cb7e8e6a9bc3f372/?X-Plex-Token=2PWY9hdysby8Rus648NE
   [DEAD] [html page, not a stream] [Argentina] Argentina 12 Ⓨ (source=free-tv) -> https://www.youtube.com/c/IPNoticiasEnVivo/live
   [DEAD] [quarantined: connection refused (failed the deep check 2x, last 2026-12-23T13:21:21Z)] [Italy] Aristanis SuperTv (source=free-tv) -> https://video2.azotosolutions.com:1936/supertvoristano/supertvoristano/playlist.m3u8
   [DEAD] [HTTP 404] [Peru] Arpegio TV (720p) (source=iptv-org) -> https://live-evg8.tv360.bitel.com.pe/bitel/arpegioSRT/playlist.m3u8
@@ -565,7 +556,6 @@ quarantined: variant HTTP connection refused (failed the deep check 2x, last 202
   [DEAD] [quarantined: connection refused (failed the deep check 2x, last 2026-12-23T13:21:21Z)] [Mexico] Azteca 7 (1080p) (source=iptv-org) -> http://187.245.231.226:8000/play/a0uz/index.m3u8
   [DEAD] [quarantined: HTTP 404 (failed the deep check 2x, last 2026-12-23T13:21:21Z)] [Honduras] Azteca Honduras (source=nexonic-iptv) -> https://streaming.onnethn.com/AZTECA_HONDURAS/playlist.m3u8
   [DEAD] [quarantined: connection refused (failed the deep check 2x, last 2026-12-23T13:21:21Z)] [Mexico] Azteca Uno (source=aria-plus) -> http://38.59.135.250:8001/play/a0l1/index.m3u8
-  [DEAD] [HTTP 404] [Mexico] AZTECA UNO -1 hora (source=plex-live) -> https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-64693c3f4ead8fb86120d8db/?X-Plex-Token=2PWY9hdysby8Rus648NE
   [DEAD] [quarantined: connection refused (failed the deep check 2x, last 2026-12-23T13:27:25Z)] [Rwanda] B+ TV (480p) (source=openstream) -> https://tv.btnrwanda.com:3432/live/bpluslive.m3u8
   [DEAD] [quarantined: connection refused (failed the deep check 2x, last 2026-12-23T13:21:21Z)] [Hungary] Bajai TV (720p) (source=iptv-org) -> https://cloudfront41.lexanetwork.com:1344/relay01/livestream002.sdp/playlist.m3u8
   [DEAD] [html page, not a stream] [Somalia] Banaadir TV Ⓨ (source=free-tv) -> https://www.youtube.com/channel/UC_IzgGt0bVMXBR_Eu6AcqRw/live
@@ -574,17 +564,13 @@ quarantined: variant HTTP connection refused (failed the deep check 2x, last 202
   [DEAD] [HTTP 404] [Italy] Basilicata 1 Tv (source=free-tv) -> http://77.68.40.210:8888/hls/basilicata1.m3u8
   [DEAD] [HTTP 404] [Belarus] Belarus-4 Vitebsk (1080p) (source=iptv-org) -> https://ngtrk.dc.beltelecom.by/vtv/bt4.stream/playlist.m3u8
   [DEAD] [quarantined: playlist only, HTTP 404 (failed the deep check 1x, last 2026-12-21T15:13:06Z)] [Belarus] Belros Ⓢ (source=free-tv) -> https://live2.mediacdn.ru/sr1/tro/playlist.m3u8
-  [DEAD] [HTTP 404] [Spain] Beyblade (source=plex-live) -> https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-66fd331e216b603e031725f6/?X-Plex-Token=2PWY9hdysby8Rus648NE
-  [DEAD] [HTTP 404] [France] Beyblade (source=plex-live) -> https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-66fd31f4216b603e031725f4/?X-Plex-Token=2PWY9hdysby8Rus648NE
   [DEAD] [quarantined: HTTP 404 (failed the deep check 2x, last 2026-12-18T12:50:30Z)] [Vietnam] Binh Thuan TV (720p) (source=iptv-org) -> https://dethich.pw/lamdong2/index.m3u8
-  [DEAD] [HTTP 404] [France] Blacklist (source=plex-live) -> https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-69222c105cbe620c1f9b6bbf/?X-Plex-Token=2PWY9hdysby8Rus648NE
   [DEAD] [html page, not a stream] [Greece] Blue Sky (source=free-tv) -> https://www.youtube.com/channel/UCBuEruzW_f-Qpj_sABmuYSg/live
   [DEAD] [quarantined: connection refused (failed the deep check 2x, last 2026-12-23T13:21:21Z)] [Spain] Boing (source=aria-plus) -> http://213.97.163.175:4022/udp/239.10.20.50:1234
   [DEAD] [HTTP 400] [Spain] Boing (source=free-tv) -> https://mdslivehls-i.akamaihd.net/hls/live/571647/boing/bitrate_1.m3u8
   [DEAD] [quarantined: playlist only, HTTP 404 (failed the deep check 1x, last 2026-12-21T15:13:06Z)] [Germany] BR Fernsehen (720p) (source=iptv-org) -> https://mcdn.br.de/br/fs/bfs_nord/hls/de/master.m3u8
   [DEAD] [quarantined: playlist only, HTTP 404 (failed the deep check 1x, last 2026-12-21T15:13:06Z)] [Germany] BR Fernsehen Sud (1080p) (source=iptv-org) -> https://mcdn.br.de/br/fs/bfs_sued/hls/de/master.m3u8
   [DEAD] [html page, not a stream] [Hungary] Budakalász Ⓨ (source=free-tv) -> https://www.youtube.com/tvbudakalasz/live
-  [DEAD] [HTTP 404] [Spain] Buen Viaje (source=plex-live) -> https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-666e1624d91d13cb4c8cbb67/?X-Plex-Token=2PWY9hdysby8Rus648NE
   [DEAD] [html page, not a stream] [Somalia] Bulsho TV Ⓨ (source=free-tv) -> https://www.youtube.com/@Bulshotv/live
   [DEAD] [html page, not a stream] [Argentina] C5N Ⓨ (source=free-tv) -> https://www.youtube.com/c/c5n/live
   [DEAD] [HTTP 404] [Bolivia] Cadena A (La Paz) (source=nexonic-iptv) -> https://5fe2654d6127d.streamlock.net/cadenaa/videocadenaa/playlist.m3u8
@@ -599,7 +585,6 @@ quarantined: variant HTTP connection refused (failed the deep check 2x, last 202
   [DEAD] [HTTP 404] [Spain] Canal 4 Tenerife (source=iptv-org) -> https://videoserver.tmcreativos.com:19360/hkbpjryheu/hkbpjryheu.m3u8
   [DEAD] [quarantined: connection refused (failed the deep check 2x, last 2026-12-23T13:21:21Z)] [Mexico] Canal 5 (source=aria-plus) -> http://38.59.135.250:8001/play/a0ll/index.m3u8
   [DEAD] [HTTP 400] [Honduras] Canal 5 El Lider (720p) [Not 24/7] (source=iptv-org) -> https://mdstrm.com/live-stream-playlist/6287fda8ea3b8b397d1ca2ed.m3u8
-  [DEAD] [HTTP 404] [Mexico] Canal 6 CDMX (source=plex-live) -> https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-65b14f4752aa31b8f64da062/?X-Plex-Token=2PWY9hdysby8Rus648NE
   [DEAD] [HTTP 404] [Dominican Republic] Canal 70 (1080p) (source=iptv-org) -> https://183.giatvcdn.com/giatv/giatv-cnal70tv/cnal70tv/playlist.m3u8
   [DEAD] [HTTP 404] [Austria] Canal+ Action (source=aria-plus) -> http://5.231.70.95/CanalActionHDMax/index.m3u8
   [DEAD] [HTTP 404] [Colombia] Canal Calima TV (720p) (source=iptv-org) -> https://movil.ejeserver.com/live/calimatv.m3u8
@@ -622,7 +607,6 @@ quarantined: variant HTTP connection refused (failed the deep check 2x, last 202
   [DEAD] [quarantined: connection refused (failed the deep check 2x, last 2026-12-23T13:27:25Z)] [Dominican Republic] CDN (480p) (source=iptv-org) -> http://187.245.231.226:8000/play/a0ss/index.m3u8
   [DEAD] [HTTP 404] [Dominican Republic] Cenovision HD (720p) (source=iptv-org) -> https://5790d294af2dc.streamlock.net/cenovision/cenovision/playlist.m3u8
   [DEAD] [quarantined: connection refused (failed the deep check 2x, last 2026-12-23T13:27:25Z)] [Greece] Center TV (1080p) (source=iptv-org) -> https://eu1.streams.gr:8081/centertv/index.m3u8
-  [DEAD] [HTTP 404] [France] Ces't Pas Sorcier (source=plex-live) -> https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-6a951e3ff534d4312a699c2b/?X-Plex-Token=2PWY9hdysby8Rus648NE
   [DEAD] [quarantined: variant HTTP dns lookup failed (failed the deep check 1x, last 2026-12-21T15:13:06Z)] [France] CGTN Français (source=free-tv) -> https://news.cgtn.com/resource/live/french/cgtn-f.m3u8
   [DEAD] [quarantined: variant HTTP dns lookup failed (failed the deep check 1x, last 2026-12-21T15:13:06Z)] [Russia] CGTN Pусский (source=free-tv) -> https://news.cgtn.com/resource/live/russian/cgtn-r.m3u8
   [DEAD] [quarantined: connection refused (failed the deep check 2x, last 2026-12-23T13:21:21Z)] [Russia] Channel-16 (406p) [Not 24/7] (source=iptv-org) -> http://serv25.vintera.tv:8081/test/k16/playlist.m3u8
@@ -630,19 +614,35 @@ quarantined: variant HTTP connection refused (failed the deep check 2x, last 202
   [DEAD] [html page, not a stream] [Nigeria] Channels TV Ⓨ (source=free-tv) -> https://www.youtube.com/@ChannelsTelevision/live
   [DEAD] [quarantined: connection refused (failed the deep check 2x, last 2026-12-23T13:21:21Z)] [Lebanon] CharityTV (source=free-tv) -> http://185.105.4.236:1935/live/ngrp:livestream_all/live.m3u8
   [DEAD] [quarantined: playlist only, HTTP 403 (failed the deep check 2x, last 2026-12-23T13:21:21Z)] [Germany] Christmas Vibes (source=samsung-tv-plus) -> https://jmp2.uk/stvp-DE41000037H
-  [DEAD] [HTTP 404] [Mexico] Cindie TV (source=plex-live) -> https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-6685abbe59703916799193a7/?X-Plex-Token=2PWY9hdysby8Rus648NE
   [DEAD] [HTTP 404] [Argentina] Cine.AR (source=free-tv) -> https://5fb24b460df87.streamlock.net/live-cont.ar/cinear/playlist.m3u8
-  [DEAD] [HTTP 404] [Spain] Cine Friki (source=plex-live) -> https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-6490e17c18a55242eea95991/?X-Plex-Token=2PWY9hdysby8Rus648NE
-  [DEAD] [HTTP 404] [Mexico] Cine Friki Latino (source=plex-live) -> https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-686464b519cc2e163e38d165/?X-Plex-Token=2PWY9hdysby8Rus648NE
-  [DEAD] [HTTP 404] [France] Ciné Nanar (source=plex-live) -> https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-6490e44818a55242eea95993/?X-Plex-Token=2PWY9hdysby8Rus648NE
-  [DEAD] [HTTP 404] [Spain] Cine Western (source=plex-live) -> https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-66ea174c9502c5778b828d47/?X-Plex-Token=2PWY9hdysby8Rus648NE
-  [DEAD] [HTTP 404] [France] Ciné Western (source=plex-live) -> https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-65847f56d60830ce4d4f303c/?X-Plex-Token=2PWY9hdysby8Rus648NE
-  [DEAD] [HTTP 404] [Mexico] CINEPRIDE (source=plex-live) -> https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-62167144ab2095ca85353ad6/?X-Plex-Token=2PWY9hdysby8Rus648NE
-  [DEAD] [HTTP 404] [Spain] CINEPRIDE (source=plex-live) -> https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-62167144ab2095ca85353ad6/?X-Plex-Token=2PWY9hdysby8Rus648NE
-  ... and 4012 more dead links (see report.json).
+  [DEAD] [html page, not a stream] [Kenya] Citizen TV (source=free-tv) -> https://citizentv.co.ke/live
+  [DEAD] [quarantined: connection refused (failed the deep check 2x, last 2026-12-23T13:27:25Z)] [Colombia] CityTV (source=aria-plus) -> http://138.121.15.230:9002/CITY-TV/index.m3u8
+  [DEAD] [quarantined: connection refused (failed the deep check 2x, last 2026-12-23T13:21:21Z)] [Ukraine] CK 1 (source=free-tv) -> http://cdn10.live-tv.od.ua:8081/sk1zt/sk1zt-abr/playlist.m3u8
+  [DEAD] [quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-21T15:13:06Z)] [Spain] clan (source=free-tv) -> https://rtvelivestream.rtve.es/rtvesec/clan/clan_main_dvr.m3u8
+  [DEAD] [html page, not a stream] [France] CNews Ⓓ (source=free-tv) -> https://www.dailymotion.com/video/x3b68jn
+  [DEAD] [quarantined: empty HLS playlist (failed the deep check 1x, last 2026-12-21T15:13:06Z)] [France] CNews (1080p) [Geo-blocked] (source=openstream) -> https://raw.githubusercontent.com/LeBazarDeBryan/XTVZ_/main/Stream/Live/CNews.m3u8
+  [DEAD] [quarantined: connection refused (failed the deep check 2x, last 2026-12-23T13:21:21Z)] [Romania] Columna TV (720p) (source=openstream) -> http://live.columnatv.ro:1935/columnatv/live/playlist.m3u8
+  [DEAD] [quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-21T15:13:06Z)] [Brazil] COM Brasil (720p) (source=iptv-org) -> https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/NewCo/New_Brasil_BR/New_Brasil.m3u8
+  [DEAD] [html page, not a stream] [Argentina] Comarca TV (source=free-tv) -> https://www.youtube.com/c/ComarcaTV/live
+  [DEAD] [quarantined: HTTP 404 (failed the deep check 2x, last 2026-12-23T13:21:21Z)] [Brazil] ConecTV Brasil (720p) (source=iptv-org) -> https://stream01.msolutionbrasil.com.br/hls/conectv/live.m3u8
+  [DEAD] [html page, not a stream] [Taiwan] Congress Channel 1 Ⓨ (source=free-tv) -> https://www.youtube.com/watch?v=x6XVbD7Ln78
+  [DEAD] [html page, not a stream] [Taiwan] Congress Channel 2 Ⓨ (source=free-tv) -> https://www.youtube.com/watch?v=Lj8OWF6nzcg
+  [DEAD] [html page, not a stream] [Argentina] Crónica TV Ⓨ (source=free-tv) -> https://www.youtube.com/c/cronicatv/live
+  [DEAD] [HTTP 404] [Czechia] CS Mystery (source=aria-plus) -> https://sktv.mxnticek.eu/new/stream.php?ch=CS+Mystery
+  [DEAD] [quarantined: html page, not a stream (failed the deep check 2x, last 2026-12-21T15:13:06Z)] [Czechia] ČT1 (source=aria-plus) -> https://sktv.mxnticek.eu/new/stream.php?ch=CT1
+  [DEAD] [deep check: offline (HTTP 404)] [Dominican Republic] CTT Canal 49 (1080p) [Not 24/7] (source=iptv-org) -> https://cdnfox.hostlagarto.com/cct49/index.m3u8
+  [DEAD] [html page, not a stream] [Taiwan] CTV (中視) Ⓨ (source=free-tv) -> https://www.youtube.com/c/twctvnews/live
+  [DEAD] [quarantined: connection refused (failed the deep check 2x, last 2026-12-23T13:21:21Z)] [Spain] Cuatro (source=aria-plus) -> http://213.97.163.175:4022/udp/239.10.20.20:1234
+  [DEAD] [HTTP 400] [Spain] Cuatro (source=free-tv) -> https://livehlsdai-i.akamaihd.net/hls/live/571643/cuatro/bitrate_1.m3u8
+  [DEAD] [quarantined: connection refused (failed the deep check 2x, last 2026-12-23T13:21:21Z)] [Spain] Cubavisión Internacional (source=doms9) -> http://90.183.52.46:4000/play/a04a/index.m3u8
+  [DEAD] [quarantined: empty HLS playlist (failed the deep check 2x, last 2026-12-23T13:21:21Z)] [Cuba] Cubavisión Internacional (source=m3upt) -> https://cdn.teveo.cu/live/video/A36pWmuWvZBQskuZ/ngrp:gppfydfzpSUn9Udy.stream/playlist.m3u8
+  [DEAD] [quarantined: connection refused (failed the deep check 2x, last 2026-12-23T13:21:21Z)] [Ireland] Cúla4 (source=aria-plus) -> http://41.180.140.146:4200/bysid/2106
+  [DEAD] [HTTP 444] [International] CVM (Jamaica) (source=aria-plus) -> http://1tv41.icu:8080/5ZCJFs/416986/66371
+  [DEAD] [quarantined: playlist only, dns lookup failed (failed the deep check 2x, last 2026-12-23T13:21:21Z)] [Peru] Dac TV (720p) (source=iptv-org) -> https://live-evg8.tv360.bitel.com.pe/bitel/dactvSRT/playlist.m3u8
+  ... and 3942 more dead links (see report.json).
 
 ----------------------------------------------------------------------------------------
-4. UNVERIFIED LINKS (5554)
+4. UNVERIFIED LINKS (5751)
 ----------------------------------------------------------------------------------------
   [UNVERIFIED] [SSLError] [United Arab Emirates] Abu Dhabi Sports 1 (source=free-tv) -> https://vo-live.cdb.cdn.orange.com/Content/Channel/AbuDhabiSportsChannel1/HLS/index.m3u8
   [UNVERIFIED] [SSLError] [United Arab Emirates] Abu Dhabi Sports 2 (source=free-tv) -> https://vo-live.cdb.cdn.orange.com/Content/Channel/AbuDhabiSportsChannel2/HLS/index.m3u8
@@ -713,14 +713,12 @@ quarantined: variant HTTP connection refused (failed the deep check 2x, last 202
   [UNVERIFIED] [HTTP 403] [Italy] EQUtv (576p) (source=iptv-org) -> https://livestream-epiqa.akamaized.net/hls/live/2039453/EQUTV/master.m3u8
   [UNVERIFIED] [TimeoutError] [Greece] ERT 2 Sport (source=aria-plus) -> http://188.4.226.203:666/stream/channelid/1499176004?ticket=DF021CB38B51DB42707BFB94461017D61AEFD6FA&profile=pass
   [UNVERIFIED] [TimeoutError] [Latin America] ESPN (source=aria-plus) -> http://177.93.46.178:8001/play/a07e/index.m3u8
-  [UNVERIFIED] [HTTP 403] [USA] ESPN (source=BDIX-IPTV) -> http://212.5.144.156:8080/espn/index.m3u8
   [UNVERIFIED] [TimeoutError] [Netherlands] ESPN (source=aria-plus) -> http://46.149.191.219:9100/play/a00e
   [UNVERIFIED] [HTTP 401] [USA] ESPN (source=aria) -> http://95.143.42.59:1234/stream/fubochannels/espn/master.m3u8
   [UNVERIFIED] [gaierror] [Australia] ESPN (source=aria-plus) -> http://groundhogday.in/live/Jok123/Jok123/1003707.ts
   [UNVERIFIED] [TimeoutError] [Latin America] ESPN 2 (source=aria-plus) -> http://209.61.12.77:9000/play/a08p/index.m3u8
   [UNVERIFIED] [HTTP 401] [USA] ESPN 2 (source=aria-plus) -> http://95.143.42.59:1234/stream/fubochannels/espn2/master.m3u8
   [UNVERIFIED] [gaierror] [Australia] ESPN 2 (source=aria-plus) -> http://groundhogday.in/live/Jok123/Jok123/1003706.ts
-  [UNVERIFIED] [ConnectionRefusedError] [USA] ESPN 2 (1080p) (source=iptv-org) -> http://23.237.104.27:8080/USA_ESPN2/index.m3u8
   [UNVERIFIED] [HTTP 403] [USA] ESPN 2 Latin America Argentina (source=iptv-org) -> https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/espn2-mux/playlist.m3u8
   [UNVERIFIED] [TimeoutError] [Latin America] ESPN 3 (source=aria-plus) -> http://209.61.12.77:9000/play/a08x/index.m3u8
   [UNVERIFIED] [TimeoutError] [Brazil] ESPN 3 (1080p) (source=iptv-org) -> http://190.83.2.182:8090/ESPN3/index.m3u8
@@ -736,7 +734,6 @@ quarantined: variant HTTP connection refused (failed the deep check 2x, last 202
   [UNVERIFIED] [HTTP 401] [USA] ESPN News (source=aria-plus) -> http://95.143.42.59:1234/stream/fubochannels/espnews/master.m3u8
   [UNVERIFIED] [TimeoutError] [Latin America] ESPN Premium (source=aria-plus) -> http://209.61.12.77:9000/play/a09d/index.m3u8
   [UNVERIFIED] [HTTP 401] [USA] ESPN U (source=aria-plus) -> http://95.143.42.59:1234/stream/fubochannels/espnu/master.m3u8
-  [UNVERIFIED] [ConnectionRefusedError] [USA] ESPN (United States) (1080p) (source=iptv-org) -> http://23.237.104.27:8080/USA_ESPN1/index.m3u8
   [UNVERIFIED] [HTTP 403] [Spain] Esport3 (1080p) [Geo-blocked] (source=iptv-org) -> https://directes-tv-cat.3catdirectes.cat/live-content/esport3-hls/master.m3u8
   [UNVERIFIED] [ConnectionRefusedError] [Slovenia] Eurosport (source=aria-plus) -> http://93.103.246.35:10206/
   [UNVERIFIED] [TimeoutError] [Hungary] Eurosport 1 HD (source=aria-plus) -> http://94.21.17.223:9981/stream/channelid/966260730?profile=pass
@@ -761,7 +758,6 @@ quarantined: variant HTTP connection refused (failed the deep check 2x, last 202
   [UNVERIFIED] [HTTP 401] [USA] Fox Soccer Plus (source=aria-plus) -> http://95.143.42.59:1234/stream/fubochannels/foxsoccerplus/master.m3u8
   [UNVERIFIED] [HTTP 403] [Mexico] Fox Sports (source=aria) -> https://netplay.sv/multimedia/live/canal-010/playlist.m3u8
   [UNVERIFIED] [HTTP 403] [Mexico] Fox Sports 2 (source=aria) -> https://netplay.sv/multimedia/live/canal-031/playlist.m3u8
-  [UNVERIFIED] [ConnectionRefusedError] [USA] Fox Sports 2 (1080p) (source=iptv-org) -> http://23.237.104.27:8080/USA_FS1/index.m3u8
   [UNVERIFIED] [HTTP 403] [Mexico] Fox Sports 3 (source=aria) -> https://netplay.sv/multimedia/live/canal-108/playlist.m3u8
   [UNVERIFIED] [gaierror] [Australia] Fox Sports 503 (source=aria-plus) -> https://a1xs.vip/700003
   [UNVERIFIED] [gaierror] [Australia] Fox Sports 504 (source=aria-plus) -> https://a1xs.vip/700004
@@ -781,7 +777,6 @@ quarantined: variant HTTP connection refused (failed the deep check 2x, last 202
   [UNVERIFIED] [TimeoutError] [Lithuania] Go3 Sports 2 (source=aria-plus) -> http://94.130.204.43:1234/stream/tet/go3sport2/master.m3u8
   [UNVERIFIED] [TimeoutError] [Lithuania] Go3 Sports 3 (source=aria-plus) -> http://94.130.204.43:1234/stream/tet/go3sport3/master.m3u8
   [UNVERIFIED] [TimeoutError] [Lithuania] Go3 Sports Open (source=aria-plus) -> http://94.130.204.43:1234/stream/tet/go3sportopen/master.m3u8
-  [UNVERIFIED] [HTTP 403] [USA] Golf Channel Latin America (1080p) (source=iptv-org) -> http://15.204.246.24:8080/GolfChannelHD/index.m3u8
   [UNVERIFIED] [HTTP 403] [Canada] Hard Knocks (1080p) [Not 24/7] (source=iptv-org) -> https://d3uyzhwvmemdyf.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/HardKnocks-SportsTribal/121.m3u8
   [UNVERIFIED] [HTTP 429] [Mexico] ITV Deportes (Backup 2) (source=plex-live) -> https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-688d3402a6fe30698ab42007/?X-Plex-Token=2PWY9hdysby8Rus648NE
   [UNVERIFIED] [HTTP 429] [Spain] ITV Deportes (source=plex-live) -> https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-688d3402a6fe30698ab42007/?X-Plex-Token=2PWY9hdysby8Rus648NE
@@ -836,7 +831,6 @@ quarantined: variant HTTP connection refused (failed the deep check 2x, last 202
   [UNVERIFIED] [HTTP 429] [Spain] NFL Channel (source=plex-live) -> https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-69f4f6c2647c1d14cc38677b/?X-Plex-Token=2PWY9hdysby8Rus648NE
   [UNVERIFIED] [HTTP 429] [France] NFL Channel (source=plex-live) -> https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-69f4f6c2647c1d14cc38677b/?X-Plex-Token=2PWY9hdysby8Rus648NE
   [UNVERIFIED] [HTTP 403] [USA] [NFL] Houston Texans vs Philadelphia Eagles | ESPN 5 (STRMXHD) (source=doms9) -> https://khala.futvivosk.com/global/espn5/index.m3u8?token=%5Bredacted%5D
-  [UNVERIFIED] [ConnectionRefusedError] [USA] NFL Network (source=priority-channels) -> http://23.237.104.27:8080/USA_NFL_NETWORK/index.m3u8
   [UNVERIFIED] [HTTP 401] [USA] NFL Network (source=aria-plus) -> http://95.143.42.59:1234/stream/rocketchannels/rocket_7838/master.m3u8
   [UNVERIFIED] [HTTP 403] [USA] [NFL] Texans vs Eagles (WEBCAST) (source=doms9) -> https://webcast-origin.b-cdn.net/bcdn_token=qgxjIK6foNU1LdQxImaCBSdKI9KdNaOfmxqkXkKjCNE&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhEuRxSIvCE3gUaR1lZPQJwR%2F&expires=1798117328/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhEuRxSIvCE3gUaR1lZPQJwR/63.m3u8
   [UNVERIFIED] [HTTP 403] [USA] [NHL] Canucks vs Flames (WEBCAST) (source=doms9) -> https://webcast-origin.b-cdn.net/bcdn_token=dR5kGlEy_BQUTk9q1IXU7NfdOsL8IgSwejTdNvBOuOs&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHjyqzVD3OO_O4bVu-oxuOW%2F&expires=1798117331/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHjyqzVD3OO_O4bVu-oxuOW/91.m3u8
@@ -868,16 +862,13 @@ quarantined: variant HTTP connection refused (failed the deep check 2x, last 202
   [UNVERIFIED] [TimeoutError] [Poland] Polsat Sport 1 (1080p) (source=iptv-org) -> http://57.128.210.196:8080/193/index.m3u8
   [UNVERIFIED] [TimeoutError] [Poland] Polsat Sport 2 (1080p) (source=iptv-org) -> http://57.128.210.196:8080/195/index.m3u8
   [UNVERIFIED] [TimeoutError] [Poland] Polsat Sport 3 (1080p) (source=iptv-org) -> http://57.128.210.196:8080/192/index.m3u8
-  [UNVERIFIED] [HTTP 403] [Romania] Prima Sport 4 HD (source=iptv-org) -> https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fpuk4%2Fusergendx3j2x4tqrnd-got.htm
+  [UNVERIFIED] [TimeoutError] [Romania] Prima Sport 4 HD (source=iptv-org) -> https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fpuk4%2Fusergendx3j2x4tqrnd-got.htm
   [UNVERIFIED] [gaierror] [Iran] Pro Sport International (source=aria-plus) -> https://proshls.wns.live/hls/stream.m3u8
   [UNVERIFIED] [TimeoutError] [Pakistan] PTV Sports (1080p) (source=iptv-org) -> http://103.250.28.74:8000/play/a019/index.m3u8
   [UNVERIFIED] [HTTP 429] [Mexico] Racing America (source=plex-live) -> https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-61a945156547ba4d6d238dc9/?X-Plex-Token=2PWY9hdysby8Rus648NE
-  [UNVERIFIED] [HTTP 429] [Spain] Racing America (source=plex-live) -> https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-61a945156547ba4d6d238dc9/?X-Plex-Token=2PWY9hdysby8Rus648NE
-  [UNVERIFIED] [HTTP 429] [France] Racing America (source=plex-live) -> https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-61a945156547ba4d6d238dc9/?X-Plex-Token=2PWY9hdysby8Rus648NE
   [UNVERIFIED] [ConnectionRefusedError] [Australia] Racing.com (source=aria-plus) -> http://44.32.200.142:5004/auto/v78
   [UNVERIFIED] [gaierror] [Costa Rica] Radio Turrialba TV Sports (720p) [Not 24/7] (source=iptv-org) -> https://live-stream.iblups.com/live/a5ae024a1bbc4a05a68debbc9d379db6bb6a6da3.m3u8
   [UNVERIFIED] [TimeoutError] [Italy] Rai Sport (source=aria-plus) -> http://79.127.207.193/RaiSport/playlist.m3u8
-  [UNVERIFIED] [HTTP 403] [Italy] Rai Sport (Backup 1) (source=free-tv) -> https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=358025&output=7&forceUserAgent=rainet%2F4.0.5
   [UNVERIFIED] [HTTP 401] [Canada] RDS (source=aria-plus) -> http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/29268.ts
   [UNVERIFIED] [HTTP 401] [Canada] RDS 2 (source=aria-plus) -> http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/29363.ts
   [UNVERIFIED] [HTTP 401] [Canada] RDS Info (source=aria-plus) -> http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/49001.ts
@@ -938,6 +929,8 @@ quarantined: variant HTTP connection refused (failed the deep check 2x, last 202
   [UNVERIFIED] [TimeoutError] [Portugal] Sport TV5 (source=iptv-org) -> http://znty.dyndns.org:5010/hls/stv5.m3u8
   [UNVERIFIED] [TimeoutError] [Portugal] Sport TV6 (source=iptv-org) -> http://zntx.dyndns.org:8085/hls/stv6.m3u8
   [UNVERIFIED] [TimeoutError] [Portugal] Sport TV7 (source=iptv-org) -> http://zntx.dyndns.org:8085/hls/stv7.m3u8
+  [UNVERIFIED] [HTTP 403] [Italy] Sportitalia 24 (720p) [Geo-blocked] (source=iptv-org) -> https://di-yx2saj20.vo.lswcdn.net/sportitalia/smil:silive24.smil/playlist.m3u8
+  [UNVERIFIED] [HTTP 403] [Italy] Sportitalia Motori (720p) [Geo-blocked] (source=iptv-org) -> https://di-yx2saj20.vo.lswcdn.net/sportitalia/smil:simotori.smil/playlist.m3u8
   [UNVERIFIED] [TimeoutError] [Venezuela] SportsMax News (1080p) (source=iptv-org) -> http://181.79.86.130:8000/play/a081/index.m3u8
   [UNVERIFIED] [HTTP 401] [Canada] Sportsnet 360 (source=aria-plus) -> http://kstv.us:8080/live/Felix12/3330312491/40618.ts
   [UNVERIFIED] [HTTP 401] [Canada] Sportsnet East (source=aria-plus) -> http://kstv.us:8080/live/Felix12/3330312491/40617.ts
@@ -981,6 +974,7 @@ quarantined: variant HTTP connection refused (failed the deep check 2x, last 202
   [UNVERIFIED] [HTTP 403] [UK] TNT Sports Ultimate (source=aria-plus) -> https://xemzi.short.gy/2000031
   [UNVERIFIED] [TimeoutError] [Dominican Republic] Tour Spot TV (1280p) [Not 24/7] (source=iptv-org) -> https://fox.hostlagarto.com:8081/toursporttv/playlist.m3u8
   [UNVERIFIED] [HTTP 403] [Turkey] TRT Spor (1440p) [Geo-blocked] (source=iptv-org) -> https://tv-trtspor1.medya.trt.com.tr/master.m3u8
+  [UNVERIFIED] [HTTP 429] [Canada] TSN 3 (source=aria-plus) -> http://cdn98.com:80/play/live.php?mac=00%3A1A%3A79%3A10%3AA8%3AB5&stream=904214&extension=ts&play_token=xi9S42zK4U
   [UNVERIFIED] [HTTP 403] [Mexico] TV Cuatro 4.3 (1080p) (source=iptv-org) -> https://5ca3e84a76d30.streamlock.net/tv43gto/tv43gto.smil/.m3u8
   [UNVERIFIED] [HTTP 401] [Canada] TVA Sport 2 (source=aria-plus) -> http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/61732.ts
   [UNVERIFIED] [HTTP 401] [Canada] TVA Sports (source=aria-plus) -> http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/29336.ts
@@ -1018,17 +1012,14 @@ quarantined: variant HTTP connection refused (failed the deep check 2x, last 202
   [UNVERIFIED] [TimeoutError] [Brazil] Discovery Home and Health (source=aria-plus) -> http://45.185.11.126:8000/play/a07y/index.m3u8
   [UNVERIFIED] [TimeoutError] [Germany] DMAX (Germany) (576p) [Geo-blocked] (source=iptv-org) -> http://5.180.164.197:8080/DMAX/index.m3u8
   [UNVERIFIED] [TimeoutError] [Russia] Doctor (1080p) (source=iptv-org) -> http://31.148.48.15/Doktor/index.m3u8
-  [UNVERIFIED] [HTTP 403] [Argentina] El Gourmet (1080p) (source=iptv-org) -> http://15.204.246.24:8080/ElGourmetHD/index.m3u8
   [UNVERIFIED] [TimeoutError] [Russia] Fashion&LifeStyle (1080p) (source=iptv-org) -> http://31.148.48.15/Fashion_One_HD/index.m3u8
   [UNVERIFIED] [gaierror] [France] Fashion TV (source=free-tv) -> https://fashiontv-fashiontv-3-it.samsung.wurl.com/manifest/playlist.m3u8
   [UNVERIFIED] [TimeoutError] [China] Fengshang Shopping Channel (1080p) (source=iptv-org) -> http://183.207.248.71/cntv/live1/fengshanggw/fengshanggw
   [UNVERIFIED] [TimeoutError] [Brazil] Food Network (source=aria-plus) -> http://143.244.35.74:8880/IgorRangelXX/IgorRangel3/13723
   [UNVERIFIED] [TimeoutError] [Latin America] Food Network (source=aria-plus) -> http://209.61.12.77:9000/play/a08g/index.m3u8
   [UNVERIFIED] [TimeoutError] [Arab World] Food Network (Arabic subtitles) (source=aria-plus) -> http://77.69.131.40:1234/stream/stc/foodnetwork/master.m3u8
-  [UNVERIFIED] [HTTP 503] [USA] FYI (1080p) (source=iptv-org) -> https://chunk.tvnow247.today/api/proxy/playlist?token=%5Bredacted%5D
   [UNVERIFIED] [HTTP 403] [Italy] Gambero Rosso Channel (1080p) (source=iptv-org) -> https://amg14891-amg14891c3-amgplt0033.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg14891-amg14891c3-amgplt0033/playlist.m3u8
   [UNVERIFIED] [TimeoutError] [China] Guangxi Variety & Travel Channel (source=iptv-org) -> http://111.59.24.227:8181/tsfile/live/1001_1.m3u8?authid=0&key=%5Bredacted%5D&playlive=1
-  [UNVERIFIED] [ConnectionRefusedError] [USA] Hallmark Channel (source=doms9) -> http://23.237.104.27:8080/USA_HALLMARK/index.m3u8
   [UNVERIFIED] [HTTP 401] [USA] Hallmark Channel (source=aria-plus) -> http://95.143.42.59:1234/stream/fubochannels/hallmarkchannel/master.m3u8
   [UNVERIFIED] [HTTP 401] [USA] Hallmark Family (source=aria-plus) -> http://95.143.42.59:1234/stream/fubochannels/hallmarkfamily/master.m3u8
   [UNVERIFIED] [HTTP 401] [USA] Hallmark Mystery (source=aria-plus) -> http://95.143.42.59:1234/stream/fubochannels/hallmarkmystery/master.m3u8
@@ -1097,15 +1088,14 @@ quarantined: variant HTTP connection refused (failed the deep check 2x, last 202
   [UNVERIFIED] [TimeoutError] [France] TV5Monde Style (source=iptv-org) -> http://103.190.232.129/stream/tvb/style/master.m3u8?p=967e33767f592e1aaf3d4019f38f380bf784e113b193d89c412d047059d6300d&u=Oleg
   [UNVERIFIED] [HTTP 403] [Portugal] TVI Reality (source=aria) -> https://video-auth4.iol.pt/live_tvi_reality/live_tvi_reality/edge_servers/tvireality-720_passthrough/playlist.m3u8
   [UNVERIFIED] [TimeoutError] [Latin America] Universal Reality (source=aria-plus) -> http://168.228.44.241:9998/play/a056/index.m3u8
-  [UNVERIFIED] [TimeoutError] [China] Yichang Sanxia Travel & Life Channel (source=iptv-org) -> https://liveplay.ycrmt.cn/sxgd/lysh.m3u8
   [UNVERIFIED] [TimeoutError] [Russia] Zdorovoe TV (576p) (source=iptv-org) -> http://31.148.48.15/Zdorovoe_TV/index.m3u8
   [UNVERIFIED] [TimeoutError] [Russia] Zhivi! (1080p) (source=iptv-org) -> http://31.148.48.15/Zhivi/index.m3u8
   [UNVERIFIED] [HTTP 401] [USA] Fox Buisness (source=aria-plus) -> http://95.143.42.59:1234/stream/fubochannels/foxbusinessnetwork/master.m3u8
   [UNVERIFIED] [HTTP 401] [USA] FOX (Eastern Feed) (source=aria-plus) -> http://95.143.42.59:1234/stream/fubochannels/fox/master.m3u8
+  [UNVERIFIED] [HTTP 403] [International] FOX LOCAL Phoenix (source=vizio-watchfree) -> https://amg00488-foxdigital-amg00488c2-vizio-us-898.playouts.now.amagi.tv/playlist/amg00488-foxdigitalfast-fox10ksazphoenix-vizious/playlist.m3u8?did=%7BADID%7D&us_privacy=%7BUSPRIVACY%7D&ifa_type=%7BIFATYPE%7D&lmt=%7BLMT%7D&app_name=%7BAPP_NAME%7D&app_bundle=%7BAPP_BUNDLE%7D&app_store_url=%7BAPP_STORE_URL%7D&url=%7BDOMAIN%7D&dnt=%7BDNT%7D&coppa=%7BCOPPA%7D&device_make=%7BDEVICE_MAKE%7D&w=%7BWIDTH%7D&h=%7BHEIGHT%7D&skip=%7BSKIPPABLE%7D&vizdartoken=eyJhdWQiOiI5MyIsIndmcGNpZCI6Mzk3MjA5NzM3OH0
   [UNVERIFIED] [TimeoutError] [USA] FOX (Mountain Feed) (source=aria-plus) -> http://38.175.167.27:5004/auto/v27.1
   [UNVERIFIED] [HTTP 401] [USA] Fox News Channel (source=aria-plus) -> http://95.143.42.59:1234/stream/rocketchannels/rocket_102/master.m3u8
   [UNVERIFIED] [TimeoutError] [Poland] Fox (Poland) (576i) Ⓢ (source=free-tv) -> http://92.114.85.87:8015/play/a00a/index.m3u8
-  [UNVERIFIED] [ConnectionRefusedError] [USA] Fox (United States) (1080p) (source=iptv-org) -> http://23.237.104.27:8080/USA_FOX/index.m3u8
   [UNVERIFIED] [TimeoutError] [USA] Fox (United States) West (720p) (source=iptv-org) -> http://stream.cammonitorplus.net/1799/index.m3u8
   [UNVERIFIED] [HTTP 401] [USA] MyNetworkTV (Eastern Feed) (source=aria-plus) -> http://95.143.42.59:1234/stream/fubochannels/mynetworktv/master.m3u8
   [UNVERIFIED] [TimeoutError] [USA] CBS (Mountain Feed) (source=aria-plus) -> http://38.175.167.27:5004/auto/v4.1
@@ -1144,4 +1134,14 @@ quarantined: variant HTTP connection refused (failed the deep check 2x, last 202
   [UNVERIFIED] [TimeoutError] [Latin America] Cartoon Network (source=aria-plus) -> http://209.61.12.77:9000/play/a090/index.m3u8
   [UNVERIFIED] [ConnectionRefusedError] [France] Cartoon Network (source=aria-plus) -> http://45.90.106.7:9790/play/VrQl2079K0@Y5B
   [UNVERIFIED] [TimeoutError] [Turkey] Cartoon Network (source=aria-plus) -> http://95.70.222.188:1234/stream/tivibucocuk/cartoonnetwork/master.m3u8
-  ... and 5054 more unverified links (see report.json).
+  [UNVERIFIED] [TimeoutError] [Japan] Cartoon Network (source=aria-plus) -> https://43.100.9.67/api/streams/live/cs331/1080p/mpegts
+  [UNVERIFIED] [HTTP 403] [USA] Cartoon Network/Adult Swim (source=aria-plus) -> http://72.92.102.16:8090/devices/ANY/channels/921/hls/stream.m3u8?abr=false&acodec=copy&bitrate=copy&dvr_client_name=Web+Player&indexed=true&ssize=1&vcodec=copy
+  [UNVERIFIED] [ConnectionRefusedError] [Singapore] Cartoon Network Asia Thailand (source=iptv-org) -> http://103.148.210.190:8000/play/a14r
+  [UNVERIFIED] [HTTP 403] [UK] Cartoon Network CEE Germany (source=iptv-org) -> http://94.130.48.67:8042/stream/109/index.m3u8
+  [UNVERIFIED] [HTTP 403] [Italy] Cartoon Network (Italy) (source=iptv-org) -> http://185.227.34.104/stream/122/index.m3u8
+  [UNVERIFIED] [HTTP 403] [USA] Cartoon Network Latin America (source=iptv-org) -> https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/cartoonnetwork.stream/chunks.m3u8
+  [UNVERIFIED] [ConnectionRefusedError] [India] Cartoon Network (SD Feed) (source=aria-plus) -> http://103.157.45.196:9091/play/107
+  [UNVERIFIED] [ConnectionRefusedError] [Brazil] Cartoonito (source=aria-plus) -> http://170.83.49.66:8083/BOOMERANG/index.m3u8
+  [UNVERIFIED] [TimeoutError] [Latin America] Cartoonito (source=aria-plus) -> http://181.78.4.250:8098/play/a067/index.m3u8
+  [UNVERIFIED] [HTTP 511] [UK] Cartoonito (source=aria-plus) -> http://204.52.191.254:80/play/live.php?mac=00%3A1A%3A79%3AE6%3A15%3A73&stream=162238&extension=ts
+  ... and 5251 more unverified links (see report.json).

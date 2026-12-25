@@ -12599,3 +12599,17 @@ ISSUES / ERRORS:
   * 4512 links returned a confirmed failure (see dead details).
   * This run started +2h 09m after its scheduled time (2026-12-25T04:29:00Z); GitHub's scheduler delayed it. The schedule guard (.github/workflows/schedule-guard.yml) now catches up on delayed or dropped slots.
 
+========================================================================================
+RUN ID:       20261225T070800Z-3060
+TIMESTAMP:    2026-12-25 02:17 AM EST (2026-12-25T07:08:00Z -> 2026-12-25T07:17:21Z)
+LABEL / TYPE: 4:41 PM final check (catch-up +9h 26m) [final_check]
+STATUS:       WARNING (checked=True, duration=560.39s)
+PLAYLISTS:    working=17750 / unique=27943 (dead=4442, unverified=5751)
+COUNTRIES:    176 country playlists updated in playlists/countries/
+A&E CHANNELS: 240 working / 303 unique (playlists/AE_Channels.m3u)
+LOG EDITS:    +0 channels added / -0 channels removed (baseline: PremiumTV_all.m3u)
+ISSUES / ERRORS:
+  * 5751 links could not be confirmed after retries (see unverified details).
+  * 4442 links returned a confirmed failure (see dead details).
+  * This run started +9h 27m after its scheduled time (2026-12-24T21:41:00Z); GitHub's scheduler delayed it. The schedule guard (.github/workflows/schedule-guard.yml) now catches up on delayed or dropped slots.
+

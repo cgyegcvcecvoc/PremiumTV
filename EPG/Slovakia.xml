@@ -141,6 +141,18 @@
     <display-name>Senzi.sk@SD</display-name>
     <icon src="https://epg.pw/media/images/epg/2026/04/22/20260422023623804323_56.png" />
   </channel>
+  <channel id="RTVS24.sk">
+    <display-name>STVR :24</display-name>
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/slovakia/rtvs-24-sk.png" />
+  </channel>
+  <channel id="premiumtv.slovakia.stvr_live">
+    <display-name>STVR Live</display-name>
+    <icon src="Liv" />
+  </channel>
+  <channel id="premiumtv.slovakia.stvr_o">
+    <display-name>STVR :O</display-name>
+    <icon src=":" />
+  </channel>
   <channel id="TA3.sk">
     <display-name>TA3</display-name>
     <display-name>TA3 HD</display-name>
@@ -227,13 +239,6 @@
     <display-name>LifeTv.sk</display-name>
     <icon src="https://iptv-epg.org/images/a63WU_v1bp_HeSjmeTa9devU2mmN0HeDmFYloTS7_-eJddHN-nuZC7in0wPHmAnC9O9wLI2VeqHKwwo" />
   </channel>
-  <programme start="20261225003000 +0000" stop="20261225011000 +0000" channel="Sport.sk@SD">
-    <title>Športové ozveny</title>
-    <desc>E40 Magazín</desc>
-    <category lang="sk">Šport</category>
-    <category lang="sk">Magazín pre noviny</category>
-    <date>20260101</date>
-  </programme>
   <programme start="20261225011000 +0000" stop="20261225020500 +0000" channel="Sport.sk@SD">
     <title>FutbalSK</title>
     <desc>E34 Magazín</desc>
@@ -708,11 +713,6 @@
     <category lang="sk">Šport</category>
     <category lang="sk">Magazín pre noviny</category>
     <date>20260101</date>
-  </programme>
-  <programme start="20261225003000 +0000" stop="20261225010000 +0000" channel="RegioTV.sk@SD">
-    <title>Regio TV Schwaben Journal</title>
-    <desc>Regio TV Schwaben Journal - Das Nachrichtenjournal berichtet über die tagesaktuellen Geschehnisse in den Sendegebieten in Baden-Württemberg und dem bayrischen Neu-Ulm. Dabei werden sowohl Themen aus Politik und Wirtschaft als auch das Neuste aus Kultur und Sport besprochen.</desc>
-    <icon src="https://iptv-epg.org/images/lo6-1liN5i-QOqhQQJ2b5OU4kHmHas_16CSxHtmzgHoBqyILHW8RiPICdMRIJP0O1oa6MZR2SGJlo0lbBBMK2TbxvTPKIzPicPzoSy4vOnItYYGIRbuARff1U3Idv8lMrl897lFMQJsvaiF5NdAeEwej" />
   </programme>
   <programme start="20261225010000 +0000" stop="20261225013000 +0000" channel="RegioTV.sk@SD">
     <title>Regio TV Schwaben Journal</title>
@@ -1264,6 +1264,11 @@
     <desc>Die Woche Schwaben mit Eva Reuter -</desc>
     <icon src="https://iptv-epg.org/images/jNC6fpIK5RSH0ZsYbe0JkeH1dyOS5aD7XajFW63umTG0KoIdebNYc0i7qBAvHNemozhN5OQaOsgLIL-YAW-vVTx09AZBBnb8THF61eTMy-ASk4PemWg6IqOesZei1YVWbEV0JQE1c1gcmYwsD7yACn-Y" />
   </programme>
+  <programme start="20261227070000 +0000" stop="20261227073000 +0000" channel="RegioTV.sk@SD">
+    <title>Die Woche Schwaben mit Eva Reuter</title>
+    <desc>Die Woche Schwaben mit Eva Reuter -</desc>
+    <icon src="https://iptv-epg.org/images/jNC6fpIK5RSH0ZsYbe0JkeH1dyOS5aD7XajFW63umTG0KoIdebNYc0i7qBAvHNemozhN5OQaOsgLIL-YAW-vVTx09AZBBnb8THF61eTMy-ASk4PemWg6IqOesZei1YVWbEV0JQE1c1gcmYwsD7yACn-Y" />
+  </programme>
   <programme start="20261224230000 +0000" stop="20261225050000 +0000" channel="TurboTV.sk@SD">
     <title>Zajko Turbo sníva. Prajeme Vám dobrú noc</title>
     <desc>Školská televízia</desc>
@@ -1742,6 +1747,21 @@
     <category lang="sk">Aktuálne záležitosti</category>
     <category lang="sk">Politika</category>
   </programme>
+  <programme start="20261227065000 +0000" stop="20261227070500 +0000" channel="TurboTV.sk@SD">
+    <title>Štaflík a Špagetka</title>
+    <desc>Animácia</desc>
+    <category lang="sk">Detský</category>
+    <category lang="sk">Animácia</category>
+    <credits>
+      <director>Václav Bedrich</director>
+    </credits>
+  </programme>
+  <programme start="20261227070500 +0000" stop="20261227081000 +0000" channel="TurboTV.sk@SD">
+    <title>Bojnické rozprávky</title>
+    <desc>Detské/Mládežnícke</desc>
+    <category lang="sk">Detský</category>
+    <date>20260101</date>
+  </programme>
   <programme start="20261224230000 +0000" stop="20261225020000 +0000" channel="TVRomana.sk@SD">
     <title>Vysielanie TV Romana</title>
     <desc>Spoločnosť/Politika</desc>
@@ -2079,8 +2099,21 @@
     <title>Tanyalah Ustaz</title>
     <desc>Rancangan interaktif secara langsung ini bakal membincangkan soal jawab agama berkaitan feqah, akidah, munakahat, tasawuf, sirah, hadis dan tafsir Al-Quran.</desc>
   </programme>
-  <programme start="20261224223000 +0000" stop="20261225005700 +0000" channel="TVT.sk@SD">
-    <title>Kolędowanie z TVT</title>
+  <programme start="20261227003000 +0000" stop="20261227040000 +0000" channel="TV9.sk@SD">
+    <title>Wow Shop</title>
+    <desc>Rangkaian membeli-belah dari rumah yang inovatif, yang boleh diakses di platform televisyen, dalam talian dan aplikasi mudah alih, pengalaman visual, interaktif dan menyeluruh yang unik.</desc>
+  </programme>
+  <programme start="20261227040000 +0000" stop="20261227050000 +0000" channel="TV9.sk@SD">
+    <title>My #Qurantime 2.0</title>
+    <desc>My #QuranTime akan meneroka isi kandungan Al-Quran dan mengenali kitab suci bagi umat Islam dengan lebih mendalam.</desc>
+  </programme>
+  <programme start="20261227050000 +0000" stop="20261227060000 +0000" channel="TV9.sk@SD">
+    <title>Wow Shop</title>
+    <desc>Rangkaian membeli-belah dari rumah yang inovatif, yang boleh diakses di platform televisyen, dalam talian dan aplikasi mudah alih, pengalaman visual, interaktif dan menyeluruh yang unik.</desc>
+  </programme>
+  <programme start="20261227060000 +0000" stop="20261227073000 +0000" channel="TV9.sk@SD">
+    <title>Gajet Mak Dah</title>
+    <desc>Mak Dah menjadi obses di laman sosial setelah cucunya Tutti, menghadiahkan telefon bimbit pintar kepadanya.</desc>
   </programme>
   <programme start="20261225005700 +0000" stop="20261225030800 +0000" channel="TVT.sk@SD">
     <title>Przebojowa noc</title>
@@ -2265,13 +2298,13 @@
     <title>Śpiewaj z TVT</title>
     <desc>Show ze śląskimi przebojami, w którym na ekranie wyświetlane są teksty piosenek. Każdy utwór prowadzi linijka po linijce, tak by łatwo było dołączyć do śpiewania w domu. Liczy się wspólna zabawa.</desc>
   </programme>
-  <programme start="20261225000000 +0000" stop="20261225010000 +0000" channel="VIATV.sk@SD">
-    <title>Herman Se Fees</title>
-    <desc>In dié spesiale feesbonanza nooi die SARIE-kosredakteur, Herman Lensing, ons sy kombuis binne en deel hy oulike idees vir 'n feestyd-okkasie waaroor jou gaste vir weke sal skinder.</desc>
-    <date>20261225</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261227065200 +0000" stop="20261227070500 +0000" channel="TVT.sk@SD">
+    <title>Przygody Myszki</title>
+    <desc>Niezwykłe przygody myszki mieszkającej w pięknym domku na leśnej polanie.</desc>
+  </programme>
+  <programme start="20261227070500 +0000" stop="20261227072100 +0000" channel="TVT.sk@SD">
+    <title>Ballady</title>
+    <desc>Animacje oparte na motywach utworów Wiery Badalskiej przenoszą widzów do świata rycerzy i królów, pełnego niezwykłych przygód. To seria nastrojowych historii z fantastyczną oprawą graficzną.</desc>
   </programme>
   <programme start="20261225010000 +0000" stop="20261225020000 +0000" channel="VIATV.sk@SD">
     <title>Bertus Vier Fees</title>
@@ -2569,10 +2602,6 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261224235000 +0000" stop="20261225005500 +0000" channel="BTV.sk@SD">
-    <title>Вкусът на България</title>
-    <desc>кулинарна поредица с Мария Жекова.</desc>
-  </programme>
   <programme start="20261225005500 +0000" stop="20261225032000 +0000" channel="BTV.sk@SD">
     <title>Преди обед</title>
     <desc>токшоу с Петър Дочев, Екатерина Лазаревска, Оля Малинова и Яна Донева.</desc>
@@ -2701,12 +2730,9 @@
     <title>Калифорнийска Коледа: Светлините на града</title>
     <desc>романтичен, комедия, драм...</desc>
   </programme>
-  <programme start="20261225003200 +0000" stop="20261225011000 +0000" channel="Jednotka.sk@SD">
-    <title>Deň štedrovečerný</title>
-    <desc>Vianočné zvyky v dedinke Zuberec na Orave.</desc>
-    <category lang="sk">Šport</category>
-    <category lang="sk">Magazín pre noviny</category>
-    <date>20240101</date>
+  <programme start="20261227065000 +0000" stop="20261227090000 +0000" channel="BTV.sk@SD">
+    <title>Тази събота и неделя</title>
+    <desc>уикенд блок с Митьо Маринов.</desc>
   </programme>
   <programme start="20261225011000 +0000" stop="20261225022500 +0000" channel="Jednotka.sk@SD">
     <title>Vianočné oblátky</title>
@@ -3903,6 +3929,44 @@
       <actor>Rayk Gaida</actor>
     </credits>
     <date>20120101</date>
+  </programme>
+  <programme start="20261227071500 +0000" stop="20261227084500 +0000" channel="Jednotka.sk@SD">
+    <title>"O princezně Jasněnce a létajícím ševci"</title>
+    <desc>Ešte pred narodením kráľovskej dcéry odchádzajú kráľ s kráľovnou za kráľovninou sestrou Melániou. Tá už roky žije odlúčená od sveta v spustnutej krajine od chvíle, keď dal kráľ prednosť jej sestre Eliške. Ani teraz však nestojí o zmierenie a neustále myslí na pomstu. Pri narodení dcéry Ruženky vyriekne kliatbu, podľa ktorej jediné pichnutie do prstu Ruženku uspí a spolu s ňou aj celé kráľovstvo, ktoré sa tak ponorí do hlbokého večného spánku.</desc>
+    <category lang="sk">Film</category>
+    <category lang="sk">Family</category>
+    <credits>
+      <director>Kryštof Hanzlík</director>
+      <director>Jirí Ivanov</director>
+      <director>Helena Rohanova</director>
+      <director>Zdeněk Troška</director>
+      <actor>Michaela Kuklová</actor>
+      <actor>Jan Potměšil</actor>
+      <actor>Venuse Humhey</actor>
+      <actor>Helena Růžičková</actor>
+      <actor>Yvetta Blanarovicová</actor>
+      <actor>Lubor Tokoš</actor>
+      <actor>Antonie Hegerlíková</actor>
+      <actor>Otto Ševčík</actor>
+      <actor>Václav Kankovský</actor>
+      <actor>Jaroslav Cejka</actor>
+      <actor>Zdenek Podhurský</actor>
+      <actor>Josef Vaidis</actor>
+      <actor>Karel Belohradský</actor>
+      <actor>Stanislav Tríska</actor>
+      <actor>Oleg Dupal</actor>
+      <actor>Jiri Postranecky</actor>
+      <actor>Dusan Vodák</actor>
+      <actor>Ivo Cerný</actor>
+      <actor>Lenka Vejmanová</actor>
+      <actor>Vladimír Huber</actor>
+      <actor>David Voverka</actor>
+      <actor>Ondrej Starý</actor>
+      <actor>Vlastimila Vlková</actor>
+      <actor>Vladimír Svabík</actor>
+      <actor>Miroslav Grác</actor>
+    </credits>
+    <date>19870101</date>
   </programme>
   <programme start="20261224225500 +0000" stop="20261225022500 +0000" channel="Markiza.sk">
     <title>Želanie pre Ježiška</title>
@@ -5254,11 +5318,6 @@
     </credits>
     <date>20040101</date>
   </programme>
-  <programme start="20261225000000 +0000" stop="20261225010000 +0000" channel="Senzi.sk@SD">
-    <title>Hráme na dobrú noc</title>
-    <desc>Hudba</desc>
-    <category lang="sk">Hudba a umenie</category>
-  </programme>
   <programme start="20261225010000 +0000" stop="20261225030000 +0000" channel="Senzi.sk@SD">
     <title>Najlepšie ľudovky a dychovky</title>
     <desc>Urobte si čas pre seba a započúvajte sa do hudby v podaní najlepších dychoviek. Pôvodné ľudové piesne, ale aj originálne úpravy známych hitov v dychovom prevedení</desc>
@@ -5481,12 +5540,6 @@
     <title>Senzi ráno</title>
     <desc>Hudba</desc>
     <category lang="sk">Hudba a umenie</category>
-  </programme>
-  <programme start="20261225003000 +0000" stop="20261225010000 +0000" channel="TA3.sk">
-    <title>Hlavné správy</title>
-    <desc>Správy</desc>
-    <category lang="sk">Novinky</category>
-    <date>20260101</date>
   </programme>
   <programme start="20261225010000 +0000" stop="20261225023000 +0000" channel="TA3.sk">
     <title>Vianočná omša z Vatikánu</title>
@@ -6147,6 +6200,18 @@
     <category lang="sk">Aktuálne záležitosti</category>
     <category lang="sk">Politika</category>
     <date>20260101</date>
+  </programme>
+  <programme start="20261227070000 +0000" stop="20261227071500 +0000" channel="TA3.sk">
+    <title>Správy</title>
+    <desc>Správy</desc>
+    <category lang="sk">Novinky</category>
+    <date>20260101</date>
+  </programme>
+  <programme start="20261227071500 +0000" stop="20261227073000 +0000" channel="TA3.sk">
+    <title>Šport z blízka</title>
+    <desc>Magazín</desc>
+    <category lang="sk">Šport</category>
+    <category lang="sk">Magazín pre noviny</category>
   </programme>
   <programme start="20261225003000 +0000" stop="20261225012500 +0000" channel="TVLux.sk@SD">
     <title>Na rovinu s biskupom</title>
@@ -6955,6 +7020,13 @@
     <episode-num system="onscreen">S24E181</episode-num>
     <date>20240101</date>
   </programme>
+  <programme start="20261227070000 +0000" stop="20261227073000 +0000" channel="TVLux.sk@SD">
+    <title>50 rokov Jasličkovej pobožnosti v Terchovej</title>
+    <desc>Jedinečná Jasličková pobožnosť v Terchovej vznikla v roku 1975 z iniciatívy verbistu pátra Jozefa Šabu SVD. Podarilo sa mu spojiť ľudové prvky z okolitých lazov s chrámovou liturgiou a vytvoriť tak tradíciu typickú pre kraj pod Rozsutcom. Dodnes sa odovzdáva z generácie na generáciu a spája veriacich všetkých vekových kategórií v radostnej oslave narodenia Spasiteľa.</desc>
+    <category lang="sk">Aktuálne záležitosti</category>
+    <category lang="sk">Politika</category>
+    <date>20250101</date>
+  </programme>
   <programme start="20261224230000 +0000" stop="20261225020000 +0000" channel="TVRuzinov.sk@SD">
     <title>Program TV Ružinov</title>
     <desc>Spoločnosť/Politika</desc>
@@ -7390,73 +7462,6 @@
     <desc>Správy</desc>
     <category lang="sk">Novinky</category>
     <date>20260101</date>
-  </programme>
-  <programme start="20261225004700 +0000" stop="20261225005000 +0000" channel="ducktv.sk@SD">
-    <title>Zeleninkovia</title>
-    <desc>Animácia</desc>
-    <category lang="sk">Detský</category>
-    <category lang="sk">Animácia</category>
-    <date>20170101</date>
-  </programme>
-  <programme start="20261225005000 +0000" stop="20261225005200 +0000" channel="ducktv.sk@SD">
-    <title>Svet zvierat</title>
-    <desc>Školská televízia</desc>
-    <category lang="sk">Detský</category>
-    <category lang="sk">Vzdelávanie</category>
-  </programme>
-  <programme start="20261225005200 +0000" stop="20261225005400 +0000" channel="ducktv.sk@SD">
-    <title>Kúpeľňa</title>
-    <desc>Školská televízia</desc>
-    <category lang="sk">Detský</category>
-    <category lang="sk">Vzdelávanie</category>
-  </programme>
-  <programme start="20261225005400 +0000" stop="20261225005900 +0000" channel="ducktv.sk@SD">
-    <title>Šport, šport, šport</title>
-    <desc>Školská televízia</desc>
-    <category lang="sk">Detský</category>
-    <category lang="sk">Vzdelávanie</category>
-  </programme>
-  <programme start="20261225005900 +0000" stop="20261225010100 +0000" channel="ducktv.sk@SD">
-    <title>Podmorské dobrodružstvá</title>
-    <desc>Školská televízia</desc>
-    <category lang="sk">Detský</category>
-    <category lang="sk">Vzdelávanie</category>
-  </programme>
-  <programme start="20261225010100 +0000" stop="20261225010400 +0000" channel="ducktv.sk@SD">
-    <title>Bobríci</title>
-    <desc>Školská televízia</desc>
-    <category lang="sk">Detský</category>
-    <category lang="sk">Vzdelávanie</category>
-  </programme>
-  <programme start="20261225010400 +0000" stop="20261225010700 +0000" channel="ducktv.sk@SD">
-    <title>Dopravné prostriedky</title>
-    <desc>Školská televízia</desc>
-    <category lang="sk">Detský</category>
-    <category lang="sk">Vzdelávanie</category>
-  </programme>
-  <programme start="20261225010700 +0000" stop="20261225010900 +0000" channel="ducktv.sk@SD">
-    <title>Slnečná dedinka</title>
-    <desc>Školská televízia</desc>
-    <category lang="sk">Detský</category>
-    <category lang="sk">Vzdelávanie</category>
-  </programme>
-  <programme start="20261225010900 +0000" stop="20261225011200 +0000" channel="ducktv.sk@SD">
-    <title>Safari</title>
-    <desc>Školská televízia</desc>
-    <category lang="sk">Detský</category>
-    <category lang="sk">Vzdelávanie</category>
-  </programme>
-  <programme start="20261225011200 +0000" stop="20261225011500 +0000" channel="ducktv.sk@SD">
-    <title>Farebné kolieska</title>
-    <desc>Školská televízia</desc>
-    <category lang="sk">Detský</category>
-    <category lang="sk">Vzdelávanie</category>
-  </programme>
-  <programme start="20261225011500 +0000" stop="20261225011700 +0000" channel="ducktv.sk@SD">
-    <title>Miyu a Litto</title>
-    <desc>Školská televízia</desc>
-    <category lang="sk">Detský</category>
-    <category lang="sk">Vzdelávanie</category>
   </programme>
   <programme start="20261225011700 +0000" stop="20261225012000 +0000" channel="ducktv.sk@SD">
     <title>Safari</title>
@@ -14651,69 +14656,74 @@
     <category lang="sk">Detský</category>
     <category lang="sk">Vzdelávanie</category>
   </programme>
-  <programme start="20261225004700 +0000" stop="20261225005000 +0000" channel="ducktv.sk@HD">
-    <title>Zeleninkovia</title>
-    <desc>Animácia</desc>
-    <category lang="sk">Detský</category>
-    <category lang="sk">Animácia</category>
-    <date>20170101</date>
-  </programme>
-  <programme start="20261225005000 +0000" stop="20261225005200 +0000" channel="ducktv.sk@HD">
+  <programme start="20261227064900 +0000" stop="20261227065100 +0000" channel="ducktv.sk@SD">
     <title>Svet zvierat</title>
     <desc>Školská televízia</desc>
     <category lang="sk">Detský</category>
     <category lang="sk">Vzdelávanie</category>
   </programme>
-  <programme start="20261225005200 +0000" stop="20261225005400 +0000" channel="ducktv.sk@HD">
-    <title>Kúpeľňa</title>
+  <programme start="20261227065100 +0000" stop="20261227065400 +0000" channel="ducktv.sk@SD">
+    <title>Albert</title>
     <desc>Školská televízia</desc>
     <category lang="sk">Detský</category>
     <category lang="sk">Vzdelávanie</category>
   </programme>
-  <programme start="20261225005400 +0000" stop="20261225005900 +0000" channel="ducktv.sk@HD">
+  <programme start="20261227065400 +0000" stop="20261227065700 +0000" channel="ducktv.sk@SD">
+    <title>Mimov svet</title>
+    <desc>Školská televízia</desc>
+    <category lang="sk">Detský</category>
+    <category lang="sk">Vzdelávanie</category>
+  </programme>
+  <programme start="20261227065700 +0000" stop="20261227065900 +0000" channel="ducktv.sk@SD">
+    <title>Dobrodružstvá malej Ducky</title>
+    <desc>Animácia</desc>
+    <category lang="sk">Detský</category>
+    <category lang="sk">Animácia</category>
+  </programme>
+  <programme start="20261227065900 +0000" stop="20261227070100 +0000" channel="ducktv.sk@SD">
+    <title>Hop-hop</title>
+    <desc>Školská televízia</desc>
+    <category lang="sk">Detský</category>
+    <category lang="sk">Vzdelávanie</category>
+  </programme>
+  <programme start="20261227070100 +0000" stop="20261227070300 +0000" channel="ducktv.sk@SD">
+    <title>Afrika</title>
+    <desc>Školská televízia</desc>
+    <category lang="sk">Detský</category>
+    <category lang="sk">Vzdelávanie</category>
+  </programme>
+  <programme start="20261227070300 +0000" stop="20261227070600 +0000" channel="ducktv.sk@SD">
+    <title>Zack &amp; Ziggy</title>
+    <desc>Detské/Mládežnícke</desc>
+    <category lang="sk">Detský</category>
+    <date>20160101</date>
+  </programme>
+  <programme start="20261227070600 +0000" stop="20261227070900 +0000" channel="ducktv.sk@SD">
+    <title>Svet zvierat</title>
+    <desc>Školská televízia</desc>
+    <category lang="sk">Detský</category>
+    <category lang="sk">Vzdelávanie</category>
+  </programme>
+  <programme start="20261227070900 +0000" stop="20261227071300 +0000" channel="ducktv.sk@SD">
+    <title>Vesmírne dobrodružstvá</title>
+    <desc>Školská televízia</desc>
+    <category lang="sk">Detský</category>
+    <category lang="sk">Vzdelávanie</category>
+  </programme>
+  <programme start="20261227071300 +0000" stop="20261227071500 +0000" channel="ducktv.sk@SD">
+    <title>Teraz sa hráme</title>
+    <desc>Školská televízia</desc>
+    <category lang="sk">Detský</category>
+    <category lang="sk">Vzdelávanie</category>
+  </programme>
+  <programme start="20261227071500 +0000" stop="20261227071700 +0000" channel="ducktv.sk@SD">
     <title>Šport, šport, šport</title>
     <desc>Školská televízia</desc>
     <category lang="sk">Detský</category>
     <category lang="sk">Vzdelávanie</category>
   </programme>
-  <programme start="20261225005900 +0000" stop="20261225010100 +0000" channel="ducktv.sk@HD">
-    <title>Podmorské dobrodružstvá</title>
-    <desc>Školská televízia</desc>
-    <category lang="sk">Detský</category>
-    <category lang="sk">Vzdelávanie</category>
-  </programme>
-  <programme start="20261225010100 +0000" stop="20261225010400 +0000" channel="ducktv.sk@HD">
-    <title>Bobríci</title>
-    <desc>Školská televízia</desc>
-    <category lang="sk">Detský</category>
-    <category lang="sk">Vzdelávanie</category>
-  </programme>
-  <programme start="20261225010400 +0000" stop="20261225010700 +0000" channel="ducktv.sk@HD">
-    <title>Dopravné prostriedky</title>
-    <desc>Školská televízia</desc>
-    <category lang="sk">Detský</category>
-    <category lang="sk">Vzdelávanie</category>
-  </programme>
-  <programme start="20261225010700 +0000" stop="20261225010900 +0000" channel="ducktv.sk@HD">
-    <title>Slnečná dedinka</title>
-    <desc>Školská televízia</desc>
-    <category lang="sk">Detský</category>
-    <category lang="sk">Vzdelávanie</category>
-  </programme>
-  <programme start="20261225010900 +0000" stop="20261225011200 +0000" channel="ducktv.sk@HD">
-    <title>Safari</title>
-    <desc>Školská televízia</desc>
-    <category lang="sk">Detský</category>
-    <category lang="sk">Vzdelávanie</category>
-  </programme>
-  <programme start="20261225011200 +0000" stop="20261225011500 +0000" channel="ducktv.sk@HD">
-    <title>Farebné kolieska</title>
-    <desc>Školská televízia</desc>
-    <category lang="sk">Detský</category>
-    <category lang="sk">Vzdelávanie</category>
-  </programme>
-  <programme start="20261225011500 +0000" stop="20261225011700 +0000" channel="ducktv.sk@HD">
-    <title>Miyu a Litto</title>
+  <programme start="20261227071700 +0000" stop="20261227072100 +0000" channel="ducktv.sk@SD">
+    <title>Teraz sa hráme</title>
     <desc>Školská televízia</desc>
     <category lang="sk">Detský</category>
     <category lang="sk">Vzdelávanie</category>
@@ -21911,96 +21921,77 @@
     <category lang="sk">Detský</category>
     <category lang="sk">Vzdelávanie</category>
   </programme>
-  <programme start="20261225004700 +0000" stop="20261225004900 +0000" channel="ducktvPLUS.sk@SD">
-    <title>Мы играем</title>
-    <date>20261225</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261227064900 +0000" stop="20261227065100 +0000" channel="ducktv.sk@HD">
+    <title>Svet zvierat</title>
+    <desc>Školská televízia</desc>
+    <category lang="sk">Detský</category>
+    <category lang="sk">Vzdelávanie</category>
   </programme>
-  <programme start="20261225004900 +0000" stop="20261225005100 +0000" channel="ducktvPLUS.sk@SD">
-    <title>Мы играем</title>
-    <date>20261225</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261227065100 +0000" stop="20261227065400 +0000" channel="ducktv.sk@HD">
+    <title>Albert</title>
+    <desc>Školská televízia</desc>
+    <category lang="sk">Detský</category>
+    <category lang="sk">Vzdelávanie</category>
   </programme>
-  <programme start="20261225005100 +0000" stop="20261225005400 +0000" channel="ducktvPLUS.sk@SD">
-    <title>Уголок развития</title>
-    <date>20261225</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261227065400 +0000" stop="20261227065700 +0000" channel="ducktv.sk@HD">
+    <title>Mimov svet</title>
+    <desc>Školská televízia</desc>
+    <category lang="sk">Detský</category>
+    <category lang="sk">Vzdelávanie</category>
   </programme>
-  <programme start="20261225005400 +0000" stop="20261225005500 +0000" channel="ducktvPLUS.sk@SD">
-    <title>Дом, милый дом</title>
-    <date>20261225</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261227065700 +0000" stop="20261227065900 +0000" channel="ducktv.sk@HD">
+    <title>Dobrodružstvá malej Ducky</title>
+    <desc>Animácia</desc>
+    <category lang="sk">Detský</category>
+    <category lang="sk">Animácia</category>
   </programme>
-  <programme start="20261225005500 +0000" stop="20261225005900 +0000" channel="ducktvPLUS.sk@SD">
-    <title>Дотти и Китти</title>
-    <date>20261225</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261227065900 +0000" stop="20261227070100 +0000" channel="ducktv.sk@HD">
+    <title>Hop-hop</title>
+    <desc>Školská televízia</desc>
+    <category lang="sk">Detský</category>
+    <category lang="sk">Vzdelávanie</category>
   </programme>
-  <programme start="20261225005900 +0000" stop="20261225010100 +0000" channel="ducktvPLUS.sk@SD">
-    <title>Группы</title>
-    <date>20261225</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261227070100 +0000" stop="20261227070300 +0000" channel="ducktv.sk@HD">
+    <title>Afrika</title>
+    <desc>Školská televízia</desc>
+    <category lang="sk">Detský</category>
+    <category lang="sk">Vzdelávanie</category>
   </programme>
-  <programme start="20261225010100 +0000" stop="20261225010400 +0000" channel="ducktvPLUS.sk@SD">
-    <title>В музее</title>
-    <date>20261225</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261227070300 +0000" stop="20261227070600 +0000" channel="ducktv.sk@HD">
+    <title>Zack &amp; Ziggy</title>
+    <desc>Detské/Mládežnícke</desc>
+    <category lang="sk">Detský</category>
+    <date>20160101</date>
   </programme>
-  <programme start="20261225010400 +0000" stop="20261225010600 +0000" channel="ducktvPLUS.sk@SD">
-    <title>Уголок развития</title>
-    <date>20261225</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261227070600 +0000" stop="20261227070900 +0000" channel="ducktv.sk@HD">
+    <title>Svet zvierat</title>
+    <desc>Školská televízia</desc>
+    <category lang="sk">Detský</category>
+    <category lang="sk">Vzdelávanie</category>
   </programme>
-  <programme start="20261225010600 +0000" stop="20261225010700 +0000" channel="ducktvPLUS.sk@SD">
-    <title>Пикси 2</title>
-    <date>20261225</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261227070900 +0000" stop="20261227071300 +0000" channel="ducktv.sk@HD">
+    <title>Vesmírne dobrodružstvá</title>
+    <desc>Školská televízia</desc>
+    <category lang="sk">Detský</category>
+    <category lang="sk">Vzdelávanie</category>
   </programme>
-  <programme start="20261225010700 +0000" stop="20261225010800 +0000" channel="ducktvPLUS.sk@SD">
-    <title>Дом, милый дом</title>
-    <date>20261225</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261227071300 +0000" stop="20261227071500 +0000" channel="ducktv.sk@HD">
+    <title>Teraz sa hráme</title>
+    <desc>Školská televízia</desc>
+    <category lang="sk">Detský</category>
+    <category lang="sk">Vzdelávanie</category>
   </programme>
-  <programme start="20261225010800 +0000" stop="20261225011200 +0000" channel="ducktvPLUS.sk@SD">
-    <title>Дотти и Китти</title>
-    <date>20261225</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261227071500 +0000" stop="20261227071700 +0000" channel="ducktv.sk@HD">
+    <title>Šport, šport, šport</title>
+    <desc>Školská televízia</desc>
+    <category lang="sk">Detský</category>
+    <category lang="sk">Vzdelávanie</category>
   </programme>
-  <programme start="20261225011200 +0000" stop="20261225011300 +0000" channel="ducktvPLUS.sk@SD">
-    <title>Пикси 2</title>
-    <date>20261225</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261225011300 +0000" stop="20261225011600 +0000" channel="ducktvPLUS.sk@SD">
-    <title>Дотти и Китти</title>
-    <date>20261225</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20261227071700 +0000" stop="20261227072100 +0000" channel="ducktv.sk@HD">
+    <title>Teraz sa hráme</title>
+    <desc>Školská televízia</desc>
+    <category lang="sk">Detský</category>
+    <category lang="sk">Vzdelávanie</category>
   </programme>
   <programme start="20261225011600 +0000" stop="20261225011800 +0000" channel="ducktvPLUS.sk@SD">
     <title>Лола и Цифры</title>
@@ -29193,6 +29184,21 @@
     </credits>
     <date>20220101</date>
   </programme>
+  <programme start="20261227070000 +0000" stop="20261227071500 +0000" channel="24.sk@SD">
+    <title>Správy :24</title>
+    <desc>E113 Správy</desc>
+    <category lang="sk">Novinky</category>
+    <episode-num system="xmltv_ns">0.112.0/1</episode-num>
+    <episode-num system="onscreen">S01E113</episode-num>
+    <date>20260101</date>
+  </programme>
+  <programme start="20261227071500 +0000" stop="20261227073000 +0000" channel="24.sk@SD">
+    <title>Moja bublina</title>
+    <desc>E52 Už ako chlapec pozoroval Peter Kormoš svojho starého otca ako vyrába drevenné šindle. A toto takmer zabudnuté remeslo sa neskôr rozhodol obnoviť. Dnes patrí k pár ľuďom, ktorí dnes na Slovensku ešte dokážu ručne vystrúhať šindeľ tak, ako sa to robilo aj pred viac ako sto rokmi.</desc>
+    <episode-num system="xmltv_ns">0.51.0/1</episode-num>
+    <episode-num system="onscreen">S01E52</episode-num>
+    <date>20260101</date>
+  </programme>
   <programme start="20261225000500 +0000" stop="20261225021900 +0000" channel="Dvojka.sk@SD">
     <title>Keby tisíc klarinetov</title>
     <desc>Česká hudobná komédia rozvádzajúca paradoxnú situáciu, v ktorej sa zbrane zmenili na hudobné nástroje. Film bol koncipovaný ako veľký televízny prenos z liečebného mestečka Alkalis, kde v miestnej posádke k tejto zázračnej premene došlo a uviedol najpopulárnejšie súdobé spevácke osobnosti akými boli Waldemar Matuška, Karel Gott, Eva Pilarová, či Hana Hegerová.</desc>
@@ -29898,30 +29904,19 @@
     <episode-num system="onscreen">S01E361</episode-num>
     <date>20260101</date>
   </programme>
-  <programme start="20261225003000 +0000" stop="20261225012500 +0000" channel="LifeTv.sk@SD">
-    <title>Vacsorakirály</title>
-    <desc>magyar szórakoztató műsor, 10. rész</desc>
-    <category lang="hu">szorakoztato-musor</category>
+  <programme start="20261227071500 +0000" stop="20261227081000 +0000" channel="Dvojka.sk@SD">
+    <title>Divoká Poľana</title>
+    <desc>E02 Nádherné hlboké lesy kde vládne božský kľud a miesta kde skorej ako človeka stretnete medveďa. Taká je Poľana. Masová turistika sa jej aj z dôvodu absencie ďalekých výhľadov zatiaľ vyhýba, čo prospieva divokým zvieratám a obzvlášť predátorom. Už oddávna je to najideálnejšie teritórium pre neohrozeného vládcu našich hôr - medveďa hnedého. Pod snehovou prikrývkou s ním budeme vyhrabávať bukvice. Na jar s medveďou rodinkou vyhľadáme mŕtve obete, ktoré neprežili zimu a zažijeme búrlivé obdobie rozmnožovania. Vyšplháme do korún stromov, kde sa matky snažia chrániť mláďatka pred roztúženými samcami a nazrieme, ako v najtuhšej zime trávia v brlohoch čas zimným spánkom.</desc>
+    <episode-num system="xmltv_ns">0.1.0/1</episode-num>
+    <episode-num system="onscreen">S01E02</episode-num>
+    <date>20210101</date>
   </programme>
-  <programme start="20261225012500 +0000" stop="20261225015000 +0000" channel="LifeTv.sk@SD">
-    <title>Keverd újra, Buday!</title>
-    <desc>magyar magazinműsor, 34. rész</desc>
-    <category lang="hu">gasztronomiai-musor</category>
+  <programme start="20261225011500 +0000" stop="20261225023000 +0000" channel="LifeTv.sk@SD">
+    <title>Le grand talk</title>
   </programme>
-  <programme start="20261225015000 +0000" stop="20261225021500 +0000" channel="LifeTv.sk@SD">
-    <title>Keverd újra, Buday!</title>
-    <desc>magyar magazinműsor, 35. rész</desc>
-    <category lang="hu">gasztronomiai-musor</category>
-  </programme>
-  <programme start="20261225021500 +0000" stop="20261225024000 +0000" channel="LifeTv.sk@SD">
-    <title>Keverd újra, Buday!</title>
-    <desc>magyar magazinműsor, 36. rész</desc>
-    <category lang="hu">gasztronomiai-musor</category>
-  </programme>
-  <programme start="20261225024000 +0000" stop="20261225030000 +0000" channel="LifeTv.sk@SD">
-    <title>Keverd újra, Buday!</title>
-    <desc>magyar magazinműsor, 37. rész</desc>
-    <category lang="hu">gasztronomiai-musor</category>
+  <programme start="20261225023000 +0000" stop="20261225030000 +0000" channel="LifeTv.sk@SD">
+    <title>Angels in my life</title>
+    <date>20260101</date>
   </programme>
   <programme start="20261225030000 +0000" stop="20261225040000 +0000" channel="LifeTv.sk@SD">
     <title>Teleproshop</title>
@@ -30132,5 +30127,10 @@
     <title>Összezárva Hajdú Péterrel</title>
     <desc>magyar szórakoztató műsor, IV / 4. rész</desc>
     <category lang="hu">szorakoztato-musor</category>
+  </programme>
+  <programme start="20261227070000 +0000" stop="20261227120000 +0000" channel="LifeTv.sk@SD">
+    <title>MediaShop</title>
+    <desc>televíziós vásárlási műsorablak, 247. rész</desc>
+    <category lang="hu">szabadidos-musor</category>
   </programme>
 </tv>
