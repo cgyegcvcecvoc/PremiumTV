@@ -1,6 +1,6 @@
 {
-  "updated_utc": "2026-12-25T17:43:07Z",
-  "note": "Decisions for the 63 lost stations with candidate links in the 20261220T205039Z-3256 LINK-TRIAGE sheet plus the 2 new lost-station candidates in the 20261220T220509Z-3058 sheet. Each candidate was checked with scripts/link_check.verify_link(deep=True); transient failures were retried sequentially before a drop.",
+  "updated_utc": "2026-12-25T17:57:58Z",
+  "note": "Decisions for lost stations with candidate links from the 20261220T205039Z-3256, 20261220T220509Z-3058, 20261221T120730Z-3060 and 20261225T114213Z-3165 triage sheets. Each candidate was checked with scripts/link_check.verify_link(deep=True); transient failures were retried sequentially before a drop. Restored total 13 = 4 restored in earlier runs (NR SR, Nascar, Miami TV Fashion, STVR :24) + 9 restored in run 20261225T114213Z-3165 (Major League Cricket, Food Network, RTP Memoria, Colors Super, Novelisima, Cricket Gold, Escape to the Country, Ghost Hunters, 12TV Alicante); RTP Memoria was first triaged on 2026-12-21 (last_triaged_run_id 20261225T114213Z-3165). Escape to the Country, Ghost Hunters and 12TV Alicante publish under UK, USA and Spain instead of the report's International key, so their restored_url is published but the published channel_key differs; triage_links.py counts a dead row as served when its restored_url is in the published playlist.",
   "probe": "link_check.verify_link timeout=8/12s, retries=1/2, deep=True (HLS variant and media segment)",
   "total_stations": 143,
   "restored": 13,
@@ -8417,5 +8417,29 @@
       "srt://87.245.216.208:5001"
     ],
     "updated_utc": "2026-12-25T17:41:51Z"
+  },
+  "restored_total": 13,
+  "restored_this_run": 9,
+  "restored_prior_runs": 4,
+  "restored_this_run_stations": [
+    "RTP Memória",
+    "Major League Cricket",
+    "Food Network",
+    "Colors Super (396p)",
+    "Novelisima (1080p)",
+    "Cricket Gold",
+    "Escape to the Country",
+    "Ghost Hunters",
+    "12TV Alicante"
+  ],
+  "restored_prior_stations": [
+    "NR SR",
+    "Nascar (1080p) [Geo-blocked]",
+    "Miami TV Fashion",
+    "STVR :24"
+  ],
+  "restored_by_run": {
+    "20261225T114213Z-3165": 9,
+    "prior_runs (20261220T205039Z-3256, 20261220T220509Z-3058, 20261221T120730Z-3060)": 4
   }
 }

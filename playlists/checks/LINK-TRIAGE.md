@@ -7,8 +7,8 @@
 ## Confirmed-dead links (fix these first)
 
 - **Dead links in the report:** 4520
-- **Still served by another link of the same station:** 718 links
-- **Dead links whose station is not published:** 3802 links across 3603 stations
+- **Still served by another link of the same station:** 721 links (including 3 restored feeds published under another country key)
+- **Dead links whose station is not published:** 3799 links across 3600 stations
 - **Lost stations with untried replacement candidates in the pool:** 75
 
 All confirmed-dead links are already out of the published playlist. The
