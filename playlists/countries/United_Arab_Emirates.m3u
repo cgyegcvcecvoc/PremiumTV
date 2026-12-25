@@ -1,9 +1,11 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/United_Arab_Emirates.xml"
-# United Arab Emirates working channels (70) - updated 2026-12-25 11:42 UTC (2026-12-25 06:42 AM EST) - 11:29 PM overnight recheck
+# United Arab Emirates working channels (73) - updated 2026-12-25 18:06 UTC (2026-12-25 01:06 PM EST) - manual re-scrape (run-scrape.txt)
 #EXTINF:-1 tvg-id="Fatafeat.ae@SD" tvg-logo="https://i.imgur.com/jCsUXTk.png" group-title="Lifestyle" tvg-name="Fatafeat" tvg-country="AE" tvg-language="Arabic" x-tier="community" x-status="verified" x-quality="720p",Fatafeat (720p)
 http://edge02.cdn.omxx.net/live/ar/ae/osn/fatafeat/index.m3u8
 #EXTINF:-1 tvg-id="CNBCArabiya.ae@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/CNBC_Arabia_2025.svg/960px-CNBC_Arabia_2025.svg.png" group-title="NBC" tvg-name="CNBC Arabiya" tvg-country="AE" tvg-language="Arabic" x-tier="community" x-status="verified" x-quality="1080p",CNBC Arabiya (1080p)
 https://cnbc-live.akamaized.net/cnbc/master.m3u8
+#EXTINF:-1 tvg-id="NicktoonsArabia.ae@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d8/Nicktoons_UK_Logo_2014.png" group-title="Cartoons" tvg-country="AE",Nicktoons Arabia (1080i)
+http://85.237.89.159:3342/ar-s/OSN-Nick-Toons-HD/index.m3u8
 #EXTINF:-1 tvg-id="SpacetoonArabic.ae@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/2/2b/Spacetoon_logo.png" http-referrer="https://spacetoon.com" group-title="Cartoons" tvg-name="Spacetoon Arabic" tvg-chno="933" channel-id="SpacetoonArabic.ae@SD" tvg-country="AE" tvg-language="ara",Spacetoon Arabic (576p)
 #EXTVLCOPT:http-referrer=https://spacetoon.com
 https://live-uae-next.spacetoongo.com/ST_MENA_NEXT/hls/r9p2hjipmw2kl.m3u8
@@ -45,6 +47,8 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama/2c28a458e2f3253e678
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-persia/818ee8e4b592dc497608f066d825bfb4/index.m3u8
 #EXTINF:-1 tvg-id="MBCPlusVariety.ae@SD" tvg-logo="https://i.imgur.com/SfA0YaR.png" group-title="Entertainment" tvg-name="MBC+ Variety" tvg-country="AE" tvg-language="English;Arabic" x-tier="community" x-status="verified" x-quality="720p",MBC+ Variety (1080p)
 http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_variety/index.m3u8
+#EXTINF:-1 tvg-id="NTVUAEHD.ae@SD" tvg-logo="https://play-lh.googleusercontent.com/YwH6c1AqIM7LFOIBx0taFOmdHeoyIhLChk8PZCEHMtdm06-fK4fmpmsTl9tMjDRHSvOtz6gFKQygccgXQgAVSTE" group-title="Entertainment" tvg-country="AE",NTV UAE HD (720p)
+https://stream.logichost.in/NTV/live/chunklist_w833817414.m3u8
 #EXTINF:-1 tvg-id="OSNSeriesPrime.ae@SD" tvg-logo="https://i.imgur.com/5UO3QHi.png" group-title="Entertainment" tvg-name="OSN Series Prime" tvg-country="AE" tvg-language="English" x-tier="community" x-status="verified" x-quality="1080p",OSN Series Prime (1080p)
 http://edge02.cdn.omxx.net/live/ar/ae/osn/crime/index.m3u8
 #EXTINF:-1 tvg-id="OSNYahala.ae@SD" tvg-logo="https://i.imgur.com/FHyYEDC.png" group-title="Entertainment" tvg-name="OSN Yahala" tvg-country="AE" tvg-language="Arabic;Turkish" x-tier="community" x-status="verified" x-quality="1080p",OSN Yahala (1080p)
@@ -125,6 +129,12 @@ https://dzkyvlfyge.erbvr.com/PeaceTvEnglish/tracks-v4a1/mono.m3u8
 https://dzkyvlfyge.erbvr.com/PeaceTvUrdu/tracks-v4a1/mono.m3u8
 #EXTINF:-1 tvg-id="SharjahTV.ae@SD" tvg-country="AE" group-title="Religious Backups" tvg-logo="https://i.imgur.com/Oz2bPOt.png",Sharjah TV (Backup 1)
 https://cdn-globecast.akamaized.net/live/eds/sharjah_tv/hls_roku/index.m3u8
+#EXTINF:-1 tvg-id="MBC3.ae@SD" tvg-logo="https://i.imgur.com/PVt8OPN.png" group-title="Kids" tvg-name="MBC 3" tvg-country="AE" tvg-language="Arabic" x-tier="community" x-status="verified" x-quality="1080p",MBC 3 (1080p)
+http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_3/index.m3u8
+#EXTINF:-1 tvg-id="MBC3USA.us@SD" tvg-logo="https://i.imgur.com/PVt8OPN.png" group-title="Kids" tvg-name="MBC 3" tvg-chno="5" tvg-country="AE" tvg-language="Arabic;English" x-tier="community" x-status="verified" x-quality="1080p" channel-id="MBC3USA.us@SD",MBC 3 USA (1080p) [Geo-blocked]
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f97694addb5ded/index.m3u8
+#EXTINF:-1 tvg-id="NickelodeonArabia.ae@SD" tvg-logo="https://i.imgur.com/E84jnP8.png" group-title="Kids" tvg-name="Nickelodeon Arabia" tvg-chno="919" channel-id="custom.nickelodeonarabia" tvg-country="INT" tvg-language="ara;eng",Nickelodeon Arabia (1080i)
+http://85.237.89.159:3342/ar-s/Nickelodeon/index.m3u8
 #EXTINF:-1 tvg-id="AlArabiyaPrograms.ae@SD" tvg-logo="https://i.imgur.com/Hoc3cfO.png" group-title="Documentary" tvg-name="Al Arabiya Programs" tvg-country="AE" tvg-language="Arabic" tvg-chno="674",Al Arabiya Programs (1280p)
 https://live.alarabiya.net/alarabiapublish/aaprograms.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="OSNMezze.ae@SD" tvg-logo="https://i.imgur.com/BGypWYj.png" group-title="Documentary" tvg-name="OSN Mezze" tvg-country="AE" tvg-language="English" x-tier="community" x-status="verified" x-quality="1080p",OSN Mezze (1080p)
@@ -133,10 +143,6 @@ http://edge02.cdn.omxx.net/live/ar/ae/osn/mezze/index.m3u8
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-5/ee6b000cee0629411b666ab26cb13e9b/index.m3u8
 #EXTINF:-1 tvg-id="OSNFamily.ae@SD" tvg-logo="https://i.imgur.com/UHKrdBL.png" group-title="Family" tvg-name="OSN Family" tvg-country="AE" tvg-language="English;Arabic" x-tier="community" x-status="verified" x-quality="720p",OSN Family (1080p)
 http://edge02.cdn.omxx.net/live/ar/ae/osn/movies_Family/index.m3u8
-#EXTINF:-1 tvg-id="MBC3.ae@SD" tvg-logo="https://i.imgur.com/PVt8OPN.png" group-title="Kids" tvg-name="MBC 3" tvg-country="AE" tvg-language="Arabic" x-tier="community" x-status="verified" x-quality="1080p",MBC 3 (1080p)
-http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_3/index.m3u8
-#EXTINF:-1 tvg-id="MBC3USA.us@SD" tvg-logo="https://i.imgur.com/PVt8OPN.png" group-title="Kids" tvg-name="MBC 3" tvg-chno="5" tvg-country="AE" tvg-language="Arabic;English" x-tier="community" x-status="verified" x-quality="1080p" channel-id="MBC3USA.us@SD",MBC 3 USA (1080p) [Geo-blocked]
-https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f97694addb5ded/index.m3u8
 #EXTINF:-1 tvg-id="AlArabiyaBusiness.ae@SD" tvg-logo="https://shahid.mbc.net/mediaObject/73142189-aeca-4f65-8977-d769c91e2573?height=auto&width=600&croppingPoint=&version=1&type=png" group-title="Business" tvg-name="Al Arabiya Business" tvg-chno="2" tvg-country="AE" tvg-language="Arabic",Al Arabiya Business (1080p)
 https://live.alarabiya.net/alarabiapublish/aswaaq.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AlSafwa.ae@SD" tvg-logo="https://i.imgur.com/bMk4O5E.png" group-title="Culture" tvg-name="Al Safwa" tvg-country="AE" tvg-language="Arabic" x-tier="community" x-status="verified" x-quality="sd",Al Safwa (540p)
