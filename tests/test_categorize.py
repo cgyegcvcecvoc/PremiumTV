@@ -622,6 +622,28 @@ class SingletonCategoryTest(unittest.TestCase):
         self.assertEqual({item.attrs["group-title"] for item in primaries},
                          {"Season's Greetings"})
 
+    def test_an_orphan_spare_in_other_backups_becomes_the_channel(self):
+        # The 2026-12-24 USA lists held one spare, "Entertains (Backup 1)",
+        # after its primary feed left the playlist. A spare only ever shows
+        # under its own channel, so alone in Other Backups it was unreachable;
+        # it is published as the channel instead (issue #211).
+        orphan = channel("Entertains (Backup 1)", "Other Backups",
+                         "5e20b730f2f8d5003d739db7-69d57d295a891b1ff36c0c5c")
+        shelves = [channel("CW", "Other"), channel("Laff TV", "Other")]
+        moved = categorize.fold_singleton_groups([orphan] + shelves)
+        self.assertEqual([("Other Backups", "Other")], moved)
+        self.assertEqual(orphan.name, "Entertains")
+        self.assertEqual(orphan.attrs["group-title"], "Other")
+        self.assertFalse(categorize.is_backup_group(orphan.attrs["group-title"]))
+
+    def test_a_spare_in_other_backups_stays_a_spare_while_its_primary_is_listed(self):
+        spare = channel("Entertains (Backup 1)", "Other Backups")
+        primary = channel("Entertains", "Other")
+        shelves = [channel("CW", "Other"), channel("Laff TV", "Other"), primary]
+        self.assertEqual([], categorize.fold_singleton_groups([spare] + shelves))
+        self.assertEqual(spare.attrs["group-title"], "Other Backups")
+        self.assertTrue(categorize.is_backup_group(spare.attrs["group-title"]))
+
     def test_an_empty_destination_folds_onto_the_other_bucket_not_a_largest_shelf(self):
         # The USA playlist has no "Australia" shelf: folding there would just
         # invent another one-channel category, and picking the largest shelf

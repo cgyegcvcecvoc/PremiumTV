@@ -1,6 +1,6 @@
 # Playlist and guide verification
 
-- **Generated:** 2026-12-24T17:30:20+00:00 UTC
+- **Generated:** 2026-12-24T23:06:40+00:00 UTC
 - **Playlists checked:** 181 (42129 entries)
 - **Playlists with problems:** 0
 - **Playlists with guide-coverage notes:** 70
@@ -267,7 +267,7 @@ The `categories/` shelf is re-planned from the published playlists on every run:
 | 60 | `categories/USA/Canada.m3u` | USA | Canada | 3 | ok |
 | 61 | `categories/USA/Canada_Backups.m3u` | USA | Canada Backups | 13 | ok |
 | 62 | `categories/USA/United_Kingdom_Backups.m3u` | USA | United Kingdom Backups | 4 | ok |
-| 63 | `categories/USA/Other.m3u` | USA | Other | 6 | ok |
+| 63 | `categories/USA/Other.m3u` | USA | Other | 7 | ok |
 | 64 | `categories/All/Sports.m3u` | World | Sports | 711 | ok |
 | 65 | `categories/All/Sports_Backups.m3u` | World | Sports Backups | 279 | ok |
 | 66 | `categories/All/Lifestyle.m3u` | World | Lifestyle | 591 | ok |
