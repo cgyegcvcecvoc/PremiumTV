@@ -18,10 +18,13 @@ name: Schedule guard
 # playlists.
 #
 # Issue #209: GitHub throttled the old 20-minute cron so hard that the guard
-# could go 1h30m without a run while a slot waited. The off-peak cron now has
-# twelve chances an hour instead of three, and the guard also wakes when any
-# other data workflow finishes, so a delayed cron has many more ways to be
-# replaced by a timely run.
+# could go 1h30m without a run while a slot waited, and a dropped `schedule:`
+# event left a catch-up 14h 14m late (run 5eccd7d). Two independent schedule
+# registrations now fire at different minute phases, so a throttled or dropped
+# tick usually has a second one within a few minutes. The guard also wakes on
+# completion of every data and build workflow, on a push to main, on a release
+# and on the repository dispatch it sends itself, so a delayed cron has many
+# more ways to be replaced by a timely run.
 #
 # The job is idempotent: a slot stops being overdue as soon as the scrape it
 # triggered records itself in run-history.jsonl, and it will not dispatch while a
@@ -46,11 +49,17 @@ name: Schedule guard
 # alternative, which is a day with no verified refresh at all.
 on:
   schedule:
-    # Every 5 minutes, off minute 0 for the same reason as scrape.yml: GitHub's
-    # scheduler is busiest at minute 0. A throttled schedule trigger can still
-    # drop one of these, but with twelve attempts an hour a slot due at minute
-    # :07, :23, :41 or :53 has a guard tick within a few minutes of its grace.
+    # Two registrations at different minute phases, both off minute 0 for the
+    # same reason as scrape.yml: GitHub's scheduler is busiest at minute 0.
+    # GitHub treats each cron line as its own schedule, so a throttled or
+    # dropped tick on one line still has the other line as a backup, and a slot
+    # due at :07, :23, :41 or :53 has a guard tick within a couple of minutes
+    # of its grace on at least one of them. Together they are eighteen chances
+    # an hour, which is the most this repository can ask for without turning
+    # the guard into a five-minute job on its own.
     - cron: "3,8,13,18,23,28,33,38,43,48,53,58 * * * *"
+      timezone: "America/New_York"
+    - cron: "1,11,21,31,41,51 * * * *"
       timezone: "America/New_York"
   # Independent of cron: a throttled schedule: trigger was noticed about a day
   # late. Check as soon as a scrape run or another scheduled data workflow
@@ -68,11 +77,27 @@ on:
       - Build PremiumTV Linux AppImage + DEB
       - PremiumTV Web checks and static artifact
       - Repository checks
+      - Deploy download site (GitHub Pages)
+      - Verify a release is complete
+      - Publish a release
+      - Release version guard
+      - Repair a release's Android asset
+      - Monthly discovery
+      - Biweekly deep cleanup
+      - End legacy build support
     types: [completed]
     branches: [main]
   push:
     branches:
       - main
+  # A release being published means the scrape cadence starts again for that
+  # version; the guard checks coverage at once instead of waiting for a cron.
+  release:
+    types: [published]
+  # scrape.yml sends `scrape-now`; other automations send `data-refresh` when
+  # they finish a data change. Either one is a free reason to check coverage.
+  repository_dispatch:
+    types: [scrape-now, data-refresh]
   workflow_dispatch:
     inputs:
       dry_run:
