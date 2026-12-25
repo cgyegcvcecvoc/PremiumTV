@@ -11,12 +11,12 @@ streams playable in a browser — without turning into an open proxy.
 
 ## Why it exists
 
-Measured on `playlists/live/USA.m3u` (4,141 unique published feeds; the feed count
+Measured on `playlists/live/USA.m3u` (4,450 unique published feeds; the feed count
 is checked against the playlist by `tests/test_relay_descriptor.py`):
 
 | Browser blocker | Feeds | Why the browser cannot fix it |
 |---|---|---|
-| Plain `http://` | 717 (17%) | An HTTPS page cannot load insecure media; it is blocked as mixed content. |
+| Plain `http://` | 716 (16%) | An HTTPS page cannot load insecure media; it is blocked as mixed content. |
 | Publishes a Referer / UA / Origin | 40 (a feed that publishes any of these headers) | `Referer`, `User-Agent` and `Origin` are forbidden request headers in `fetch` and cannot be set from a `<video>` element. |
 | No CORS header on the media host | varies | Even when the bytes arrive, the player may not be allowed to read them. |
 
@@ -68,7 +68,7 @@ docker build -f relay/Dockerfile -t premiumtv-relay .
 docker run -p 8099:8099 -e PUBLIC_ORIGIN=https://relay.example.com premiumtv-relay
 ```
 
-`GET /healthz` returns `{"ok":true,"channels":4141,"sessions":0}`. The count is
+`GET /healthz` returns `{"ok":true,"channels":4450,"sessions":0}`. The count is
 the unique published feeds in the playlist; `relay/relay.json` carries the same
 number, and `node relay/relay.js --descriptor` regenerates it from the playlist.
 
