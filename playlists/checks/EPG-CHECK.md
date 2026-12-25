@@ -1,265 +1,260 @@
 # TV guide (EPG) check
 
-- **Run:** nightly guide check (`20261221T151308Z-3559`)
-- **Started:** 2026-12-21T15:13:08Z | **Finished:** 2026-12-21T15:13:29Z | **Duration:** 20.1s
-- **Guides checked:** 542 across 182 playlists (181 of them are this repository's own published guides)
+- **Run:** nightly guide check (`20261225T134917Z-3589`)
+- **Started:** 2026-12-25T13:49:17Z | **Finished:** 2026-12-25T13:49:37Z | **Duration:** 19.9s
+- **Guides checked:** 527 across 177 playlists (176 of them are this repository's own published guides)
 - **Working share of upstream guides:** 100.0%
 
 | Result | Guides |
 |---|---:|
-| ok | 216 |
-| empty | 81 |
-| offline | 245 |
-| own guide (excluded from the share above) | 181 |
+| ok | 263 |
+| empty | 84 |
+| offline | 180 |
+| own guide (excluded from the share above) | 176 |
 
 ## Working guides (kept)
 
 | Guide | Channels | Programmes sampled | Newest programme | Size read |
 |---|---:|---:|---|---:|
-| `TV.xml` | 182 | 8309 | 2026-12-26 00:00 UTC | 4096 KB |
-| `guide.xml.gz` | 1401 | 7122 | 2026-12-26 23:30 UTC | 4096 KB |
-| `tubi_epg.xml` | 177 | 8524 | 2026-12-23 03:07 UTC | 2185 KB |
-| `epg.xml.gz` | 15854 | 5344 | 2026-12-29 00:00 UTC | 4096 KB |
-| `epg-us.xml.gz` | 12595 | 2758 | 2027-01-21 08:00 UTC | 4096 KB |
-| `epg_US.xml.gz` | 5549 | 9602 | 2026-12-24 00:00 UTC | 4096 KB |
-| `epg_CA.xml.gz` | 696 | 10814 | 2026-12-25 00:00 UTC | 2854 KB |
-| `epg_GB.xml.gz` | 748 | 10932 | 2026-12-24 00:00 UTC | 2382 KB |
-| `epg_AU.xml.gz` | 206 | 10438 | 2026-12-28 00:00 UTC | 654 KB |
-| `epg_IN.xml.gz` | 527 | 10864 | 2026-12-25 00:00 UTC | 701 KB |
-| `us.xml.gz` | 466 | 4890 | 2026-12-22 09:45 UTC | 970 KB |
-| `us.xml.gz` | 593 | 5020 | 2026-12-22 02:11 UTC | 504 KB |
-| `lg_channels_us.xml` | 200 | 1870 | 2026-12-22 02:32 UTC | 574 KB |
-| `epg-al.xml.gz` | 195 | 7923 | 2026-12-23 07:00 UTC | 582 KB |
-| `epg-ar.xml.gz` | 183 | 6763 | 2026-12-27 03:00 UTC | 3173 KB |
-| `epg-am.xml.gz` | 74 | 10858 | 2026-12-27 19:55 UTC | 427 KB |
-| `epg-au.xml.gz` | 485 | 6840 | 2026-12-31 13:00 UTC | 4096 KB |
-| `epg-at.xml.gz` | 286 | 6107 | 2026-12-27 01:05 UTC | 4096 KB |
-| `epg-bs.xml.gz` | 26 | 3748 | 2026-12-28 03:00 UTC | 368 KB |
-| `epg-by.xml.gz` | 114 | 4109 | 2026-12-27 01:10 UTC | 2332 KB |
-| `epg-be.xml.gz` | 258 | 4408 | 2026-12-27 23:59 UTC | 4096 KB |
-| `epg-bo.xml.gz` | 92 | 10499 | 2026-12-26 23:46 UTC | 272 KB |
-| `epg-ba.xml.gz` | 201 | 7251 | 2026-12-28 03:50 UTC | 1307 KB |
-| `epg-br.xml.gz` | 182 | 7127 | 2026-12-27 01:30 UTC | 3448 KB |
-| `epg-bg.xml.gz` | 116 | 17781 | 2026-12-26 21:45 UTC | 386 KB |
-| `epg-ca.xml.gz` | 741 | 6796 | 2026-12-28 03:00 UTC | 4096 KB |
-| `epg-cl.xml.gz` | 179 | 7107 | 2026-12-28 01:00 UTC | 3636 KB |
-| `epg-co.xml.gz` | 179 | 7033 | 2026-12-28 01:04 UTC | 3533 KB |
-| `epg-cr.xml.gz` | 84 | 8857 | 2026-12-26 01:00 UTC | 214 KB |
-| `epg-hr.xml.gz` | 248 | 5929 | 2026-12-27 01:00 UTC | 3222 KB |
-| `epg-cw.xml.gz` | 110 | 8001 | 2026-12-26 04:00 UTC | 1359 KB |
-| `epg-cz.xml.gz` | 258 | 6469 | 2026-12-28 21:00 UTC | 4096 KB |
-| `epg-dk.xml.gz` | 223 | 5756 | 2026-12-28 23:20 UTC | 2424 KB |
-| `epg-do.xml.gz` | 97 | 8248 | 2026-12-26 00:45 UTC | 204 KB |
-| `epg-ec.xml.gz` | 104 | 9142 | 2026-12-24 15:00 UTC | 147 KB |
-| `epg-eg.xml.gz` | 88 | 8628 | 2026-12-26 00:53 UTC | 147 KB |
-| `epg-sv.xml.gz` | 87 | 6569 | 2026-12-26 04:00 UTC | 1729 KB |
-| `epg-fi.xml.gz` | 133 | 6226 | 2026-12-27 02:20 UTC | 1676 KB |
-| `epg-fr.xml.gz` | 485 | 8090 | 2027-01-18 08:00 UTC | 3578 KB |
-| `epg-ge.xml.gz` | 53 | 3995 | 2026-12-31 02:00 UTC | 57 KB |
-| `epg-de.xml.gz` | 437 | 6026 | 2026-12-30 23:00 UTC | 4096 KB |
-| `epg-gh.xml.gz` | 142 | 7621 | 2026-12-26 23:57 UTC | 1095 KB |
-| `epg-gr.xml.gz` | 151 | 5785 | 2026-12-28 01:00 UTC | 1598 KB |
-| `epg-gt.xml.gz` | 95 | 6511 | 2026-12-26 03:30 UTC | 1747 KB |
-| `epg-hn.xml.gz` | 127 | 6714 | 2026-12-26 02:00 UTC | 1770 KB |
-| `epg-hk.xml.gz` | 175 | 9131 | 2026-12-27 01:50 UTC | 908 KB |
-| `epg-hu.xml.gz` | 152 | 8481 | 2026-12-27 00:25 UTC | 2790 KB |
-| `epg-is.xml.gz` | 70 | 9592 | 2026-12-28 02:10 UTC | 1111 KB |
-| `epg-in.xml.gz` | 411 | 7027 | 2026-12-26 22:00 UTC | 2674 KB |
-| `epg-id.xml.gz` | 141 | 19849 | 2026-12-31 14:00 UTC | 217 KB |
-| `epg-il.xml.gz` | 154 | 9692 | 2026-12-27 00:55 UTC | 1609 KB |
-| `epg-it.xml.gz` | 306 | 7652 | 2026-12-28 05:00 UTC | 1744 KB |
-| `epg-jm.xml.gz` | 125 | 13106 | 2026-12-31 03:00 UTC | 375 KB |
-| `epg-jp.xml.gz` | 190 | 11288 | 2026-12-17 23:00 UTC | 88 KB |
-| `epg-lv.xml.gz` | 83 | 10779 | 2026-12-27 21:10 UTC | 615 KB |
-| `epg-lb.xml.gz` | 58 | 4176 | 2026-12-17 23:00 UTC | 25 KB |
-| `epg-lt.xml.gz` | 184 | 9728 | 2026-12-26 19:10 UTC | 1094 KB |
-| `epg-lu.xml.gz` | 324 | 5831 | 2026-12-28 01:40 UTC | 4096 KB |
-| `epg-my.xml.gz` | 148 | 6489 | 2026-12-27 04:00 UTC | 1341 KB |
-| `epg-mt.xml.gz` | 129 | 12085 | 2026-12-27 17:10 UTC | 1118 KB |
-| `epg-mx.xml.gz` | 174 | 7415 | 2026-12-26 22:00 UTC | 2047 KB |
-| `epg-me.xml.gz` | 212 | 5256 | 2026-12-28 00:00 UTC | 4096 KB |
-| `epg-nl.xml.gz` | 167 | 4673 | 2026-12-27 23:50 UTC | 4096 KB |
-| `epg-nz.xml.gz` | 100 | 10114 | 2026-12-27 17:00 UTC | 598 KB |
-| `epg-ni.xml.gz` | 107 | 12407 | 2026-12-27 00:49 UTC | 345 KB |
-| `epg-ng.xml.gz` | 157 | 11304 | 2026-12-17 23:00 UTC | 69 KB |
-| `epg-mk.xml.gz` | 109 | 6327 | 2026-12-27 05:00 UTC | 2585 KB |
-| `epg-no.xml.gz` | 96 | 4242 | 2026-12-27 00:00 UTC | 3807 KB |
-| `epg-pa.xml.gz` | 121 | 13338 | 2026-12-27 01:00 UTC | 351 KB |
-| `epg-py.xml.gz` | 79 | 6448 | 2026-12-27 05:00 UTC | 1653 KB |
-| `epg-pe.xml.gz` | 125 | 6931 | 2026-12-26 01:30 UTC | 1808 KB |
-| `epg-ph.xml.gz` | 80 | 5760 | 2026-12-17 23:00 UTC | 36 KB |
-| `epg-pl.xml.gz` | 443 | 4543 | 2026-12-27 02:00 UTC | 4096 KB |
-| `epg-pt.xml.gz` | 195 | 4814 | 2026-12-27 08:53 UTC | 4096 KB |
-| `epg-ro.xml.gz` | 282 | 9719 | 2026-12-27 04:59 UTC | 2042 KB |
-| `epg-ru.xml.gz` | 223 | 1617 | 2026-12-27 21:30 UTC | 4096 KB |
-| `epg-sa.xml.gz` | 138 | 9720 | 2026-12-31 01:00 UTC | 54 KB |
-| `epg-rs.xml.gz` | 265 | 11995 | 2026-12-24 16:01 UTC | 982 KB |
-| `epg-sg.xml.gz` | 205 | 11023 | 2026-12-27 15:58 UTC | 1027 KB |
-| `epg-si.xml.gz` | 435 | 13582 | 2026-12-17 23:00 UTC | 174 KB |
-| `epg-za.xml.gz` | 174 | 9469 | 2026-12-27 17:30 UTC | 299 KB |
-| `epg-kr.xml.gz` | 251 | 13365 | 2026-12-17 23:00 UTC | 119 KB |
-| `epg-es.xml.gz` | 295 | 5431 | 2026-12-27 04:59 UTC | 3989 KB |
-| `epg-lk.xml.gz` | 129 | 9288 | 2026-12-17 23:00 UTC | 55 KB |
-| `epg-se.xml.gz` | 90 | 7952 | 2026-12-28 05:00 UTC | 1183 KB |
-| `epg-ch.xml.gz` | 705 | 6321 | 2026-12-27 05:00 UTC | 4096 KB |
-| `epg-tw.xml.gz` | 182 | 18815 | 2026-12-27 01:57 UTC | 470 KB |
-| `epg-th.xml.gz` | 70 | 6394 | 2026-12-25 16:57 UTC | 487 KB |
-| `epg-tt.xml.gz` | 8 | 2069 | 2026-12-28 04:30 UTC | 55 KB |
-| `epg-tr.xml.gz` | 107 | 7956 | 2026-12-28 02:00 UTC | 2432 KB |
-| `epg-gb.xml.gz` | 924 | 11688 | 2027-01-21 08:00 UTC | 4096 KB |
-| `epg-ug.xml.gz` | 154 | 7519 | 2026-12-26 20:55 UTC | 1103 KB |
-| `epg-ua.xml.gz` | 231 | 10994 | 2026-12-23 15:00 UTC | 90 KB |
-| `epg-ae.xml.gz` | 58 | 4176 | 2026-12-17 23:00 UTC | 25 KB |
-| `epg-uy.xml.gz` | 148 | 9287 | 2026-12-26 02:00 UTC | 1358 KB |
-| `epg-ve.xml.gz` | 56 | 5513 | 2026-12-27 23:00 UTC | 144 KB |
-| `epg-vn.xml.gz` | 186 | 12644 | 2026-12-25 16:20 UTC | 145 KB |
-| `epg-zw.xml.gz` | 130 | 9360 | 2026-12-17 23:00 UTC | 59 KB |
-| `epg_BR.xml.gz` | 339 | 13599 | 2026-12-24 00:00 UTC | 651 KB |
-| `epg_CN.xml.gz` | 699 | 16662 | 2026-12-28 00:00 UTC | 465 KB |
-| `epg_FR.xml.gz` | 411 | 12194 | 2026-12-25 00:00 UTC | 1251 KB |
-| `epg_DE.xml.gz` | 250 | 9438 | 2026-12-25 00:00 UTC | 1612 KB |
-| `epg_HK.xml.gz` | 236 | 10725 | 2026-12-29 00:00 UTC | 1600 KB |
-| `epg_ID.xml.gz` | 155 | 11133 | 2026-12-25 00:00 UTC | 145 KB |
-| `epg_JP.xml.gz` | 228 | 9745 | 2026-12-28 00:00 UTC | 2160 KB |
-| `epg_MY.xml.gz` | 341 | 10930 | 2026-12-28 00:00 UTC | 1339 KB |
-| `epg_NZ.xml.gz` | 38 | 4956 | 2026-12-29 00:00 UTC | 217 KB |
-| `epg_PH.xml.gz` | 73 | 4801 | 2026-12-25 00:00 UTC | 139 KB |
-| `epg_RU.xml.gz` | 4261 | 5017 | 2026-12-22 00:00 UTC | 4096 KB |
-| `epg_SG.xml.gz` | 354 | 10348 | 2026-12-29 00:00 UTC | 1167 KB |
-| `epg_ZA.xml.gz` | 275 | 10595 | 2026-12-24 00:00 UTC | 972 KB |
-| `epg_TW.xml.gz` | 329 | 12676 | 2026-12-29 00:00 UTC | 1540 KB |
-| `epg_VN.xml.gz` | 139 | 3483 | 2026-12-22 00:00 UTC | 80 KB |
+| `TV.xml` | 177 | 8126 | 2026-12-30 01:00 UTC | 4096 KB |
+| `guide.xml.gz` | 1401 | 7092 | 2026-12-30 23:30 UTC | 4096 KB |
+| `tubi_epg.xml` | 177 | 8583 | 2026-12-27 07:31 UTC | 2199 KB |
+| `epg.xml.gz` | 15867 | 5398 | 2027-01-02 00:00 UTC | 4096 KB |
+| `epg-us.xml.gz` | 12951 | 833 | 2026-12-31 23:45 UTC | 4096 KB |
+| `epg_US.xml.gz` | 5548 | 9655 | 2026-12-28 00:00 UTC | 4096 KB |
+| `epg_CA.xml.gz` | 696 | 10904 | 2026-12-29 00:00 UTC | 2920 KB |
+| `epg_GB.xml.gz` | 744 | 10899 | 2026-12-28 00:00 UTC | 2304 KB |
+| `epg_AU.xml.gz` | 205 | 10283 | 2027-01-01 00:00 UTC | 784 KB |
+| `epg_IN.xml.gz` | 527 | 10893 | 2026-12-29 00:00 UTC | 686 KB |
+| `us.xml.gz` | 466 | 4864 | 2026-12-26 08:45 UTC | 965 KB |
+| `us.xml.gz` | 593 | 4918 | 2026-12-26 00:02 UTC | 491 KB |
+| `lg_channels_us.xml` | 207 | 1920 | 2026-12-25 23:30 UTC | 587 KB |
+| `epg-al.xml.gz` | 206 | 7504 | 2026-12-27 07:00 UTC | 742 KB |
+| `epg-dz.xml.gz` | 5 | 190 | 2026-12-28 05:00 UTC | 11 KB |
+| `epg-ao.xml.gz` | 13 | 850 | 2026-12-31 23:00 UTC | 47 KB |
+| `epg-ar.xml.gz` | 162 | 6567 | 2026-12-31 01:30 UTC | 3787 KB |
+| `epg-am.xml.gz` | 91 | 10029 | 2026-12-31 20:00 UTC | 464 KB |
+| `epg-aw.xml.gz` | 2 | 252 | 2027-01-01 00:00 UTC | 28 KB |
+| `epg-au.xml.gz` | 554 | 4192 | 2026-12-31 08:00 UTC | 4096 KB |
+| `epg-at.xml.gz` | 289 | 4654 | 2026-12-31 02:30 UTC | 4096 KB |
+| `epg-az.xml.gz` | 14 | 1353 | 2026-12-29 04:00 UTC | 23 KB |
+| `epg-bs.xml.gz` | 26 | 4110 | 2027-01-01 03:30 UTC | 443 KB |
+| `epg-bd.xml.gz` | 2 | 337 | 2026-12-31 21:30 UTC | 63 KB |
+| `epg-bb.xml.gz` | 4 | 326 | 2026-12-29 07:30 UTC | 23 KB |
+| `epg-by.xml.gz` | 96 | 4139 | 2026-12-28 03:55 UTC | 1572 KB |
+| `epg-be.xml.gz` | 150 | 3738 | 2026-12-31 23:54 UTC | 4096 KB |
+| `epg-bz.xml.gz` | 1 | 152 | 2026-12-31 20:15 UTC | 3 KB |
+| `epg-bj.xml.gz` | 123 | 27124 | 2027-01-01 08:00 UTC | 300 KB |
+| `epg-bo.xml.gz` | 102 | 10110 | 2026-12-30 23:35 UTC | 442 KB |
+| `epg-ba.xml.gz` | 171 | 7295 | 2026-12-28 19:00 UTC | 1343 KB |
+| `epg-br.xml.gz` | 264 | 7565 | 2026-12-31 01:30 UTC | 4096 KB |
+| `epg-bg.xml.gz` | 168 | 18147 | 2026-12-30 23:25 UTC | 510 KB |
+| `epg-bf.xml.gz` | 123 | 25891 | 2027-01-01 07:00 UTC | 262 KB |
+| `epg-bi.xml.gz` | 123 | 27127 | 2027-01-01 05:00 UTC | 300 KB |
+| `epg-kh.xml.gz` | 1 | 73 | 2026-12-26 08:30 UTC | 2 KB |
+| `epg-cm.xml.gz` | 5 | 539 | 2026-12-31 22:59 UTC | 12 KB |
+| `epg-ca.xml.gz` | 947 | 4613 | 2027-01-01 01:30 UTC | 4096 KB |
+| `epg-cv.xml.gz` | 1 | 155 | 2026-12-31 01:00 UTC | 29 KB |
+| `epg-td.xml.gz` | 123 | 27124 | 2027-01-01 08:00 UTC | 300 KB |
+| `epg-cl.xml.gz` | 149 | 6933 | 2027-01-01 01:00 UTC | 4040 KB |
+| `epg-cn.xml.gz` | 23 | 2444 | 2026-12-31 23:40 UTC | 54 KB |
+| `epg-co.xml.gz` | 160 | 6526 | 2027-01-01 04:00 UTC | 3761 KB |
+| `epg-cr.xml.gz` | 103 | 12747 | 2026-12-31 19:00 UTC | 314 KB |
+| `epg-hr.xml.gz` | 225 | 5090 | 2026-12-31 00:25 UTC | 1392 KB |
+| `epg-cw.xml.gz` | 111 | 7279 | 2026-12-30 03:00 UTC | 1619 KB |
+| `epg-cy.xml.gz` | 22 | 2339 | 2027-01-01 04:00 UTC | 50 KB |
+| `epg-cz.xml.gz` | 293 | 6031 | 2027-01-01 04:40 UTC | 4096 KB |
+| `epg-cd.xml.gz` | 22 | 2599 | 2027-01-01 12:00 UTC | 120 KB |
+| `epg-dk.xml.gz` | 181 | 5393 | 2027-01-01 01:00 UTC | 2736 KB |
+| `epg-do.xml.gz` | 117 | 12474 | 2026-12-30 02:07 UTC | 399 KB |
+| `epg-ec.xml.gz` | 106 | 10925 | 2026-12-31 23:00 UTC | 266 KB |
+| `epg-eg.xml.gz` | 39 | 5813 | 2026-12-31 23:00 UTC | 199 KB |
+| `epg-sv.xml.gz` | 80 | 6070 | 2026-12-30 04:00 UTC | 2012 KB |
+| `epg-gq.xml.gz` | 123 | 27124 | 2027-01-01 08:00 UTC | 300 KB |
+| `epg-er.xml.gz` | 124 | 27116 | 2027-01-01 03:25 UTC | 303 KB |
+| `epg-ee.xml.gz` | 32 | 4323 | 2027-01-01 05:35 UTC | 960 KB |
+| `epg-et.xml.gz` | 10 | 91 | 2026-12-29 22:00 UTC | 1 KB |
+| `epg-fi.xml.gz` | 132 | 5695 | 2026-12-31 04:00 UTC | 2138 KB |
+| `epg-fr.xml.gz` | 489 | 7258 | 2026-12-29 06:00 UTC | 4096 KB |
+| `epg-ge.xml.gz` | 90 | 7781 | 2027-01-04 02:00 UTC | 124 KB |
+| `epg-de.xml.gz` | 513 | 4577 | 2026-12-31 05:00 UTC | 4096 KB |
+| `epg-gh.xml.gz` | 116 | 6510 | 2026-12-30 23:55 UTC | 1254 KB |
+| `epg-gr.xml.gz` | 240 | 4375 | 2026-12-31 02:00 UTC | 2618 KB |
+| `epg-gt.xml.gz` | 91 | 6165 | 2026-12-30 03:00 UTC | 2036 KB |
+| `epg-gn.xml.gz` | 123 | 27124 | 2027-01-01 07:00 UTC | 299 KB |
+| `epg-ht.xml.gz` | 2 | 85 | 2026-12-27 10:00 UTC | 5 KB |
+| `epg-hn.xml.gz` | 107 | 6214 | 2026-12-30 04:00 UTC | 2077 KB |
+| `epg-hk.xml.gz` | 146 | 7984 | 2026-12-31 01:40 UTC | 1081 KB |
+| `epg-hu.xml.gz` | 182 | 4565 | 2026-12-31 00:45 UTC | 3579 KB |
+| `epg-is.xml.gz` | 47 | 8585 | 2027-01-01 09:45 UTC | 1125 KB |
+| `epg-in.xml.gz` | 757 | 6382 | 2026-12-31 01:00 UTC | 4096 KB |
+| `epg-id.xml.gz` | 172 | 20422 | 2027-01-04 07:00 UTC | 282 KB |
+| `epg-ir.xml.gz` | 4 | 267 | 2026-12-27 06:30 UTC | 8 KB |
+| `epg-iq.xml.gz` | 15 | 736 | 2026-12-28 11:00 UTC | 25 KB |
+| `epg-ie.xml.gz` | 55 | 8130 | 2027-01-01 02:00 UTC | 1652 KB |
+| `epg-il.xml.gz` | 221 | 6572 | 2026-12-30 23:32 UTC | 2765 KB |
+| `epg-it.xml.gz` | 277 | 6855 | 2027-01-01 05:00 UTC | 1953 KB |
+| `epg-ci.xml.gz` | 4 | 339 | 2026-12-30 03:22 UTC | 14 KB |
+| `epg-jm.xml.gz` | 130 | 12309 | 2027-01-04 03:00 UTC | 392 KB |
+| `epg-jp.xml.gz` | 61 | 7457 | 2026-12-31 23:30 UTC | 589 KB |
+| `epg-jo.xml.gz` | 6 | 900 | 2026-12-28 10:00 UTC | 21 KB |
+| `epg-kz.xml.gz` | 38 | 2554 | 2026-12-28 02:00 UTC | 107 KB |
+| `epg-ke.xml.gz` | 11 | 188 | 2026-12-29 23:00 UTC | 3 KB |
+| `epg-xk.xml.gz` | 46 | 7695 | 2027-01-01 09:00 UTC | 181 KB |
+| `epg-kg.xml.gz` | 2 | 80 | 2026-12-27 08:30 UTC | 8 KB |
+| `epg-lv.xml.gz` | 116 | 10677 | 2026-12-29 04:18 UTC | 997 KB |
+| `epg-lb.xml.gz` | 5 | 585 | 2026-12-31 17:00 UTC | 85 KB |
+| `epg-lt.xml.gz` | 111 | 7205 | 2026-12-30 19:10 UTC | 1406 KB |
+| `epg-lu.xml.gz` | 254 | 5463 | 2027-01-01 05:00 UTC | 4096 KB |
+| `epg-mw.xml.gz` | 121 | 27002 | 2027-01-01 02:25 UTC | 302 KB |
+| `epg-my.xml.gz` | 148 | 6419 | 2026-12-31 04:00 UTC | 1708 KB |
+| `epg-ml.xml.gz` | 2 | 333 | 2027-01-01 02:00 UTC | 8 KB |
+| `epg-mt.xml.gz` | 119 | 12389 | 2026-12-31 18:00 UTC | 1312 KB |
+| `epg-mq.xml.gz` | 1 | 12 | 2026-12-26 05:00 UTC | 0 KB |
+| `epg-mx.xml.gz` | 214 | 5919 | 2026-12-30 05:00 UTC | 3029 KB |
+| `epg-md.xml.gz` | 19 | 1326 | 2026-12-31 21:00 UTC | 44 KB |
+| `epg-mc.xml.gz` | 1 | 113 | 2026-12-27 19:15 UTC | 14 KB |
+| `epg-mn.xml.gz` | 1 | 30 | 2026-12-27 03:00 UTC | 0 KB |
+| `epg-me.xml.gz` | 202 | 4988 | 2027-01-01 00:00 UTC | 4096 KB |
+| `epg-ma.xml.gz` | 14 | 1000 | 2026-12-31 05:25 UTC | 44 KB |
+| `epg-mz.xml.gz` | 11 | 364 | 2026-12-31 22:00 UTC | 16 KB |
+| `epg-mm.xml.gz` | 4 | 607 | 2027-01-02 03:00 UTC | 29 KB |
+| `epg-na.xml.gz` | 3 | 37 | 2026-12-28 22:00 UTC | 0 KB |
+| `epg-nl.xml.gz` | 220 | 3797 | 2026-12-31 23:55 UTC | 4096 KB |
+| `epg-nz.xml.gz` | 100 | 8295 | 2026-12-31 17:00 UTC | 672 KB |
+| `epg-ni.xml.gz` | 103 | 10931 | 2026-12-30 23:35 UTC | 343 KB |
+| `epg-ng.xml.gz` | 7 | 554 | 2026-12-31 22:00 UTC | 72 KB |
+| `epg-mk.xml.gz` | 92 | 5537 | 2026-12-31 03:00 UTC | 2572 KB |
+| `epg-no.xml.gz` | 104 | 4442 | 2026-12-31 01:30 UTC | 4096 KB |
+| `epg-pk.xml.gz` | 47 | 4883 | 2026-12-31 23:00 UTC | 201 KB |
+| `epg-pa.xml.gz` | 118 | 11554 | 2026-12-30 23:35 UTC | 351 KB |
+| `epg-py.xml.gz` | 71 | 5944 | 2026-12-31 05:00 UTC | 1725 KB |
+| `epg-pe.xml.gz` | 118 | 6375 | 2026-12-31 03:00 UTC | 2244 KB |
+| `epg-ph.xml.gz` | 22 | 2340 | 2026-12-31 23:50 UTC | 52 KB |
+| `epg-pl.xml.gz` | 522 | 4044 | 2026-12-31 01:50 UTC | 4096 KB |
+| `epg-pt.xml.gz` | 165 | 3934 | 2026-12-31 03:45 UTC | 4096 KB |
+| `epg-pr.xml.gz` | 3 | 152 | 2026-12-27 06:30 UTC | 5 KB |
+| `epg-qa.xml.gz` | 46 | 3713 | 2026-12-31 23:00 UTC | 82 KB |
+| `epg-ro.xml.gz` | 266 | 12012 | 2026-12-30 07:45 UTC | 1930 KB |
+| `epg-ru.xml.gz` | 331 | 1895 | 2026-12-31 22:10 UTC | 4096 KB |
+| `epg-rw.xml.gz` | 105 | 26285 | 2027-01-01 03:00 UTC | 264 KB |
+| `epg-sa.xml.gz` | 134 | 4749 | 2025-07-25 19:57 UTC | 1711 KB |
+| `epg-sn.xml.gz` | 6 | 876 | 2026-12-31 23:00 UTC | 28 KB |
+| `epg-rs.xml.gz` | 270 | 11404 | 2026-12-28 15:57 UTC | 1210 KB |
+| `epg-sl.xml.gz` | 114 | 27131 | 2027-01-01 07:00 UTC | 283 KB |
+| `epg-sg.xml.gz` | 172 | 10584 | 2026-12-31 15:59 UTC | 1178 KB |
+| `epg-sk.xml.gz` | 43 | 3068 | 2026-12-31 03:15 UTC | 202 KB |
+| `epg-si.xml.gz` | 462 | 6409 | 2026-09-16 16:05 UTC | 906 KB |
+| `epg-so.xml.gz` | 114 | 23402 | 2027-01-01 03:25 UTC | 236 KB |
+| `epg-za.xml.gz` | 39 | 5527 | 2027-01-01 08:00 UTC | 476 KB |
+| `epg-kr.xml.gz` | 35 | 1769 | 2026-12-28 17:00 UTC | 85 KB |
+| `epg-ss.xml.gz` | 116 | 23912 | 2027-01-01 05:00 UTC | 240 KB |
+| `epg-es.xml.gz` | 340 | 5605 | 2026-12-31 04:58 UTC | 4096 KB |
+| `epg-sd.xml.gz` | 92 | 21794 | 2027-01-01 05:00 UTC | 224 KB |
+| `epg-se.xml.gz` | 231 | 7017 | 2027-01-01 23:00 UTC | 1912 KB |
+| `epg-ch.xml.gz` | 523 | 5619 | 2026-12-31 04:00 UTC | 4096 KB |
+| `epg-tw.xml.gz` | 186 | 18629 | 2026-12-31 01:57 UTC | 486 KB |
+| `epg-tz.xml.gz` | 14 | 422 | 2026-12-31 23:25 UTC | 6 KB |
+| `epg-th.xml.gz` | 74 | 6938 | 2026-12-30 16:57 UTC | 623 KB |
+| `epg-tg.xml.gz` | 123 | 27124 | 2027-01-01 07:00 UTC | 299 KB |
+| `epg-tt.xml.gz` | 13 | 3009 | 2027-01-01 04:30 UTC | 98 KB |
+| `epg-tn.xml.gz` | 2 | 72 | 2026-12-31 02:00 UTC | 2 KB |
+| `epg-tr.xml.gz` | 254 | 6658 | 2027-01-01 03:30 UTC | 4096 KB |
+| `epg-gb.xml.gz` | 881 | 3183 | 2026-12-31 02:35 UTC | 4096 KB |
+| `epg-ug.xml.gz` | 132 | 7109 | 2026-12-30 20:55 UTC | 1275 KB |
+| `epg-ua.xml.gz` | 98 | 5599 | 2026-12-29 23:30 UTC | 112 KB |
+| `epg-ae.xml.gz` | 43 | 3966 | 2026-12-31 23:30 UTC | 194 KB |
+| `epg-uy.xml.gz` | 139 | 7789 | 2026-12-31 02:00 UTC | 1554 KB |
+| `epg-uz.xml.gz` | 24 | 1457 | 2026-12-28 02:00 UTC | 49 KB |
+| `epg-ve.xml.gz` | 60 | 6778 | 2026-12-31 23:30 UTC | 313 KB |
+| `epg-vn.xml.gz` | 69 | 6189 | 2026-12-31 22:59 UTC | 111 KB |
+| `epg-zw.xml.gz` | 2 | 117 | 2026-12-29 22:00 UTC | 1 KB |
+| `epg_BR.xml.gz` | 339 | 13838 | 2026-12-28 00:00 UTC | 606 KB |
+| `epg_CN.xml.gz` | 693 | 16776 | 2027-01-01 00:00 UTC | 395 KB |
+| `epg_FR.xml.gz` | 408 | 11514 | 2026-12-28 00:00 UTC | 696 KB |
+| `epg_DE.xml.gz` | 250 | 9496 | 2026-12-30 00:00 UTC | 1628 KB |
+| `epg_HK.xml.gz` | 235 | 11086 | 2027-01-02 00:00 UTC | 1631 KB |
+| `epg_ID.xml.gz` | 155 | 11767 | 2026-12-29 00:00 UTC | 173 KB |
+| `epg_JP.xml.gz` | 229 | 9615 | 2027-01-01 00:00 UTC | 2220 KB |
+| `epg_MY.xml.gz` | 342 | 10925 | 2027-01-01 00:00 UTC | 1373 KB |
+| `epg_NZ.xml.gz` | 37 | 4992 | 2027-01-02 00:00 UTC | 217 KB |
+| `epg_PH.xml.gz` | 72 | 4930 | 2026-12-29 00:00 UTC | 145 KB |
+| `epg_RU.xml.gz` | 4285 | 4418 | 2026-12-27 00:00 UTC | 4096 KB |
+| `epg_SG.xml.gz` | 357 | 10313 | 2027-01-02 00:00 UTC | 1225 KB |
+| `epg_ZA.xml.gz` | 276 | 10466 | 2026-12-28 00:00 UTC | 996 KB |
+| `epg_TW.xml.gz` | 329 | 12466 | 2027-01-02 00:00 UTC | 1581 KB |
+| `epg_VN.xml.gz` | 140 | 2163 | 2026-12-26 00:00 UTC | 50 KB |
 
 ## Curated per-country sources
 
-359 guide URL(s) from `sources.json` (`epg_sources`) are verified on every run and merged by `scripts/epg_build.py` ahead of the guides found in playlist headers. They are never advertised in an `x-tvg-url` header - the merged guide already carries their listings. Status this run: empty=3, offline=245, ok=111.
+349 guide URL(s) from `sources.json` (`epg_sources`) are verified on every run and merged by `scripts/epg_build.py` ahead of the guides found in playlist headers. They are never advertised in an `x-tvg-url` header - the merged guide already carries their listings. Status this run: empty=3, offline=180, ok=166.
 
 | Source | Status | Channels | Programmes sampled |
 |---|---|---:|---:|
-| `tubi_epg.xml` | ok | 177 | 8524 |
-| `epg.xml.gz` | ok | 15854 | 5344 |
-| `epg-us.xml.gz` | ok | 12595 | 2758 |
-| `epg_US.xml.gz` | ok | 5549 | 9602 |
-| `epg_CA.xml.gz` | ok | 696 | 10814 |
-| `epg_GB.xml.gz` | ok | 748 | 10932 |
-| `epg_AU.xml.gz` | ok | 206 | 10438 |
-| `epg_IN.xml.gz` | ok | 527 | 10864 |
-| `us.xml.gz` | ok | 466 | 4890 |
-| `us.xml.gz` | ok | 593 | 5020 |
-| `lg_channels_us.xml` | ok | 200 | 1870 |
+| `tubi_epg.xml` | ok | 177 | 8583 |
+| `epg.xml.gz` | ok | 15867 | 5398 |
+| `epg-us.xml.gz` | ok | 12951 | 833 |
+| `epg_US.xml.gz` | ok | 5548 | 9655 |
+| `epg_CA.xml.gz` | ok | 696 | 10904 |
+| `epg_GB.xml.gz` | ok | 744 | 10899 |
+| `epg_AU.xml.gz` | ok | 205 | 10283 |
+| `epg_IN.xml.gz` | ok | 527 | 10893 |
+| `us.xml.gz` | ok | 466 | 4864 |
+| `us.xml.gz` | ok | 593 | 4918 |
+| `lg_channels_us.xml` | ok | 207 | 1920 |
 | `epg-af.xml.gz` | offline | 0 | 0 |
-| `epg-al.xml.gz` | ok | 195 | 7923 |
-| `epg-dz.xml.gz` | offline | 0 | 0 |
+| `epg-al.xml.gz` | ok | 206 | 7504 |
+| `epg-dz.xml.gz` | ok | 5 | 190 |
 | `epg-ad.xml.gz` | offline | 0 | 0 |
-| `epg-ao.xml.gz` | offline | 0 | 0 |
+| `epg-ao.xml.gz` | ok | 13 | 850 |
 | `epg-ag.xml.gz` | offline | 0 | 0 |
-| `epg-ar.xml.gz` | ok | 183 | 6763 |
-| `epg-am.xml.gz` | ok | 74 | 10858 |
-| `epg-aw.xml.gz` | offline | 0 | 0 |
-| `epg-au.xml.gz` | ok | 485 | 6840 |
-| `epg-at.xml.gz` | ok | 286 | 6107 |
-| `epg-az.xml.gz` | offline | 0 | 0 |
-| `epg-bs.xml.gz` | ok | 26 | 3748 |
+| `epg-ar.xml.gz` | ok | 162 | 6567 |
+| `epg-am.xml.gz` | ok | 91 | 10029 |
+| `epg-aw.xml.gz` | ok | 2 | 252 |
+| `epg-au.xml.gz` | ok | 554 | 4192 |
+| `epg-at.xml.gz` | ok | 289 | 4654 |
+| `epg-az.xml.gz` | ok | 14 | 1353 |
+| `epg-bs.xml.gz` | ok | 26 | 4110 |
 | `epg-bh.xml.gz` | offline | 0 | 0 |
-| `epg-bd.xml.gz` | offline | 0 | 0 |
-| `epg-by.xml.gz` | ok | 114 | 4109 |
-| `epg-be.xml.gz` | ok | 258 | 4408 |
-| `epg-bz.xml.gz` | offline | 0 | 0 |
-| `epg-bj.xml.gz` | offline | 0 | 0 |
-| … 329 more | | | |
+| `epg-bd.xml.gz` | ok | 2 | 337 |
+| `epg-bb.xml.gz` | ok | 4 | 326 |
+| `epg-by.xml.gz` | ok | 96 | 4139 |
+| `epg-be.xml.gz` | ok | 150 | 3738 |
+| `epg-bz.xml.gz` | ok | 1 | 152 |
+| … 319 more | | | |
 
 ## Guides that failed
 
 | Guide | Status | Reason |
 |---|---|---|
 | `https://iptv-epg.org/files/epg-af.xml.gz` | offline | HTTP 404 |
-| `https://iptv-epg.org/files/epg-dz.xml.gz` | offline | HTTP 404 |
 | `https://iptv-epg.org/files/epg-ad.xml.gz` | offline | HTTP 404 |
-| `https://iptv-epg.org/files/epg-ao.xml.gz` | offline | HTTP 404 |
 | `https://iptv-epg.org/files/epg-ag.xml.gz` | offline | HTTP 404 |
-| `https://iptv-epg.org/files/epg-aw.xml.gz` | offline | HTTP 404 |
-| `https://iptv-epg.org/files/epg-az.xml.gz` | offline | HTTP 404 |
 | `https://iptv-epg.org/files/epg-bh.xml.gz` | offline | HTTP 404 |
-| `https://iptv-epg.org/files/epg-bd.xml.gz` | offline | HTTP 404 |
-| `https://iptv-epg.org/files/epg-bz.xml.gz` | offline | HTTP 404 |
-| `https://iptv-epg.org/files/epg-bj.xml.gz` | offline | HTTP 404 |
 | `https://iptv-epg.org/files/epg-vg.xml.gz` | offline | HTTP 404 |
-| `https://iptv-epg.org/files/epg-bf.xml.gz` | offline | HTTP 404 |
-| `https://iptv-epg.org/files/epg-bi.xml.gz` | offline | HTTP 404 |
-| `https://iptv-epg.org/files/epg-kh.xml.gz` | offline | HTTP 404 |
-| `https://iptv-epg.org/files/epg-cm.xml.gz` | offline | HTTP 404 |
-| `https://iptv-epg.org/files/epg-cv.xml.gz` | offline | HTTP 404 |
 | `https://iptv-epg.org/files/epg-bq.xml.gz` | offline | HTTP 404 |
-| `https://iptv-epg.org/files/epg-td.xml.gz` | offline | HTTP 404 |
-| `https://iptv-epg.org/files/epg-cn.xml.gz` | offline | HTTP 404 |
-| `https://iptv-epg.org/files/epg-cu.xml.gz` | offline | HTTP 404 |
-| `https://iptv-epg.org/files/epg-cy.xml.gz` | offline | HTTP 404 |
-| `https://iptv-epg.org/files/epg-cd.xml.gz` | offline | HTTP 404 |
-| `https://iptv-epg.org/files/epg-gq.xml.gz` | offline | HTTP 404 |
-| `https://iptv-epg.org/files/epg-er.xml.gz` | offline | HTTP 404 |
-| `https://iptv-epg.org/files/epg-ee.xml.gz` | offline | HTTP 404 |
-| `https://iptv-epg.org/files/epg-et.xml.gz` | offline | HTTP 404 |
 | `https://iptv-epg.org/files/epg-fo.xml.gz` | offline | HTTP 404 |
 | `https://iptv-epg.org/files/epg-gf.xml.gz` | offline | HTTP 404 |
-| `https://iptv-epg.org/files/epg-gm.xml.gz` | offline | HTTP 404 |
 | `https://iptv-epg.org/files/epg-gp.xml.gz` | offline | HTTP 404 |
 | `https://iptv-epg.org/files/epg-gu.xml.gz` | offline | HTTP 404 |
-| `https://iptv-epg.org/files/epg-gn.xml.gz` | offline | HTTP 404 |
 | `https://iptv-epg.org/files/epg-gy.xml.gz` | offline | HTTP 404 |
-| `https://iptv-epg.org/files/epg-ht.xml.gz` | offline | HTTP 404 |
-| `https://iptv-epg.org/files/epg-ir.xml.gz` | offline | HTTP 404 |
-| `https://iptv-epg.org/files/epg-iq.xml.gz` | offline | HTTP 404 |
-| `https://iptv-epg.org/files/epg-ie.xml.gz` | offline | HTTP 404 |
-| `https://iptv-epg.org/files/epg-ci.xml.gz` | offline | HTTP 404 |
-| `https://iptv-epg.org/files/epg-jo.xml.gz` | offline | HTTP 404 |
-| `https://iptv-epg.org/files/epg-kz.xml.gz` | offline | HTTP 404 |
-| `https://iptv-epg.org/files/epg-ke.xml.gz` | offline | HTTP 404 |
-| `https://iptv-epg.org/files/epg-xk.xml.gz` | offline | HTTP 404 |
 | `https://iptv-epg.org/files/epg-kw.xml.gz` | offline | HTTP 404 |
-| `https://iptv-epg.org/files/epg-kg.xml.gz` | offline | HTTP 404 |
 | `https://iptv-epg.org/files/epg-la.xml.gz` | offline | HTTP 404 |
 | `https://iptv-epg.org/files/epg-ly.xml.gz` | offline | HTTP 404 |
 | `https://iptv-epg.org/files/epg-mo.xml.gz` | offline | HTTP 404 |
-| `https://iptv-epg.org/files/epg-mw.xml.gz` | offline | HTTP 404 |
 | `https://iptv-epg.org/files/epg-mv.xml.gz` | offline | HTTP 404 |
-| `https://iptv-epg.org/files/epg-ml.xml.gz` | offline | HTTP 404 |
-| `https://iptv-epg.org/files/epg-mq.xml.gz` | offline | HTTP 404 |
-| `https://iptv-epg.org/files/epg-mr.xml.gz` | offline | HTTP 404 |
-| `https://iptv-epg.org/files/epg-md.xml.gz` | offline | HTTP 404 |
-| `https://iptv-epg.org/files/epg-mc.xml.gz` | offline | HTTP 404 |
-| `https://iptv-epg.org/files/epg-mn.xml.gz` | offline | HTTP 404 |
-| `https://iptv-epg.org/files/epg-ma.xml.gz` | offline | HTTP 404 |
-| `https://iptv-epg.org/files/epg-mz.xml.gz` | offline | HTTP 404 |
-| `https://iptv-epg.org/files/epg-mm.xml.gz` | offline | HTTP 404 |
-| `https://iptv-epg.org/files/epg-na.xml.gz` | offline | HTTP 404 |
 | `https://iptv-epg.org/files/epg-np.xml.gz` | offline | HTTP 404 |
-| `https://iptv-epg.org/files/epg-ne.xml.gz` | offline | HTTP 404 |
 | `https://iptv-epg.org/files/epg-kp.xml.gz` | offline | HTTP 404 |
 | `https://iptv-epg.org/files/epg-om.xml.gz` | offline | HTTP 404 |
-| `https://iptv-epg.org/files/epg-pk.xml.gz` | offline | HTTP 404 |
 | `https://iptv-epg.org/files/epg-ps.xml.gz` | offline | HTTP 404 |
 | `https://iptv-epg.org/files/epg-pg.xml.gz` | offline | HTTP 404 |
-| `https://iptv-epg.org/files/epg-pr.xml.gz` | offline | HTTP 404 |
-| `https://iptv-epg.org/files/epg-qa.xml.gz` | offline | HTTP 404 |
-| `https://iptv-epg.org/files/epg-cg.xml.gz` | offline | HTTP 404 |
-| `https://iptv-epg.org/files/epg-rw.xml.gz` | offline | HTTP 404 |
 | `https://iptv-epg.org/files/epg-kn.xml.gz` | offline | HTTP 404 |
 | `https://iptv-epg.org/files/epg-lc.xml.gz` | offline | HTTP 404 |
-| `https://iptv-epg.org/files/epg-sn.xml.gz` | offline | HTTP 404 |
-| `https://iptv-epg.org/files/epg-sl.xml.gz` | offline | HTTP 404 |
 | `https://iptv-epg.org/files/epg-sx.xml.gz` | offline | HTTP 404 |
-| `https://iptv-epg.org/files/epg-sk.xml.gz` | offline | HTTP 404 |
-| `https://iptv-epg.org/files/epg-so.xml.gz` | offline | HTTP 404 |
-| `https://iptv-epg.org/files/epg-ss.xml.gz` | offline | HTTP 404 |
-| `https://iptv-epg.org/files/epg-sd.xml.gz` | offline | HTTP 404 |
+| `https://iptv-epg.org/files/epg-lk.xml.gz` | offline | HTTP 404 |
 | `https://iptv-epg.org/files/epg-sr.xml.gz` | offline | HTTP 404 |
 | `https://iptv-epg.org/files/epg-sy.xml.gz` | offline | HTTP 404 |
-| `https://iptv-epg.org/files/epg-tj.xml.gz` | offline | HTTP 404 |
-| `https://iptv-epg.org/files/epg-tz.xml.gz` | offline | HTTP 404 |
-| `https://iptv-epg.org/files/epg-tg.xml.gz` | offline | HTTP 404 |
-| `https://iptv-epg.org/files/epg-tn.xml.gz` | offline | HTTP 404 |
 | `https://iptv-epg.org/files/epg-tm.xml.gz` | offline | HTTP 404 |
-| `https://iptv-epg.org/files/epg-uz.xml.gz` | offline | HTTP 404 |
 | `https://iptv-epg.org/files/epg-va.xml.gz` | offline | HTTP 404 |
 | `https://iptv-epg.org/files/epg-eh.xml.gz` | offline | HTTP 404 |
 | `https://iptv-epg.org/files/epg-ye.xml.gz` | offline | HTTP 404 |
@@ -277,6 +272,7 @@
 | `https://epg.pw/xmltv/epg_BS.xml.gz` | offline | HTTP 404 |
 | `https://epg.pw/xmltv/epg_BH.xml.gz` | offline | HTTP 404 |
 | `https://epg.pw/xmltv/epg_BD.xml.gz` | offline | HTTP 404 |
+| `https://epg.pw/xmltv/epg_BB.xml.gz` | offline | HTTP 404 |
 | `https://epg.pw/xmltv/epg_BY.xml.gz` | offline | HTTP 404 |
 | `https://epg.pw/xmltv/epg_BE.xml.gz` | offline | HTTP 404 |
 | `https://epg.pw/xmltv/epg_BZ.xml.gz` | offline | HTTP 404 |
@@ -296,7 +292,6 @@
 | `https://epg.pw/xmltv/epg_CO.xml.gz` | offline | HTTP 404 |
 | `https://epg.pw/xmltv/epg_CR.xml.gz` | offline | HTTP 404 |
 | `https://epg.pw/xmltv/epg_HR.xml.gz` | offline | HTTP 404 |
-| `https://epg.pw/xmltv/epg_CU.xml.gz` | offline | HTTP 404 |
 | `https://epg.pw/xmltv/epg_CW.xml.gz` | offline | HTTP 404 |
 | `https://epg.pw/xmltv/epg_CY.xml.gz` | offline | HTTP 404 |
 | `https://epg.pw/xmltv/epg_CZ.xml.gz` | offline | HTTP 404 |
@@ -313,7 +308,6 @@
 | `https://epg.pw/xmltv/epg_FO.xml.gz` | offline | HTTP 404 |
 | `https://epg.pw/xmltv/epg_FI.xml.gz` | offline | HTTP 404 |
 | `https://epg.pw/xmltv/epg_GF.xml.gz` | offline | HTTP 404 |
-| `https://epg.pw/xmltv/epg_GM.xml.gz` | offline | HTTP 404 |
 | `https://epg.pw/xmltv/epg_GE.xml.gz` | offline | HTTP 404 |
 | `https://epg.pw/xmltv/epg_GH.xml.gz` | offline | HTTP 404 |
 | `https://epg.pw/xmltv/epg_GR.xml.gz` | offline | HTTP 404 |
@@ -351,7 +345,6 @@
 | `https://epg.pw/xmltv/epg_ML.xml.gz` | offline | HTTP 404 |
 | `https://epg.pw/xmltv/epg_MT.xml.gz` | offline | HTTP 404 |
 | `https://epg.pw/xmltv/epg_MQ.xml.gz` | offline | HTTP 404 |
-| `https://epg.pw/xmltv/epg_MR.xml.gz` | offline | HTTP 404 |
 | `https://epg.pw/xmltv/epg_MX.xml.gz` | offline | HTTP 404 |
 | `https://epg.pw/xmltv/epg_MD.xml.gz` | offline | HTTP 404 |
 | `https://epg.pw/xmltv/epg_MC.xml.gz` | offline | HTTP 404 |
@@ -364,7 +357,6 @@
 | `https://epg.pw/xmltv/epg_NP.xml.gz` | offline | HTTP 404 |
 | `https://epg.pw/xmltv/epg_NL.xml.gz` | offline | HTTP 404 |
 | `https://epg.pw/xmltv/epg_NI.xml.gz` | offline | HTTP 404 |
-| `https://epg.pw/xmltv/epg_NE.xml.gz` | offline | HTTP 404 |
 | `https://epg.pw/xmltv/epg_NG.xml.gz` | offline | HTTP 404 |
 | `https://epg.pw/xmltv/epg_KP.xml.gz` | offline | HTTP 404 |
 | `https://epg.pw/xmltv/epg_MK.xml.gz` | offline | HTTP 404 |
@@ -380,7 +372,6 @@
 | `https://epg.pw/xmltv/epg_PT.xml.gz` | offline | HTTP 404 |
 | `https://epg.pw/xmltv/epg_PR.xml.gz` | offline | HTTP 404 |
 | `https://epg.pw/xmltv/epg_QA.xml.gz` | offline | HTTP 404 |
-| `https://epg.pw/xmltv/epg_CG.xml.gz` | offline | HTTP 404 |
 | `https://epg.pw/xmltv/epg_RO.xml.gz` | offline | HTTP 404 |
 | `https://epg.pw/xmltv/epg_RW.xml.gz` | offline | HTTP 404 |
 | `https://epg.pw/xmltv/epg_KN.xml.gz` | offline | HTTP 404 |
@@ -400,7 +391,6 @@
 | `https://epg.pw/xmltv/epg_SE.xml.gz` | offline | HTTP 404 |
 | `https://epg.pw/xmltv/epg_CH.xml.gz` | offline | HTTP 404 |
 | `https://epg.pw/xmltv/epg_SY.xml.gz` | offline | HTTP 404 |
-| `https://epg.pw/xmltv/epg_TJ.xml.gz` | offline | HTTP 404 |
 | `https://epg.pw/xmltv/epg_TZ.xml.gz` | offline | HTTP 404 |
 | `https://epg.pw/xmltv/epg_TG.xml.gz` | offline | HTTP 404 |
 | `https://epg.pw/xmltv/epg_TT.xml.gz` | offline | HTTP 404 |
@@ -420,26 +410,26 @@
 
 ## This repository's own guides
 
-181 advertised guide URL(s) are files this repository publishes itself (`EPG/*.xml`), so they are never counted as upstream guides and never removed. Status of those: empty=78, ok=103. A `404` here means the repository is private - GitHub only serves raw files to readers who can see it (see the note at the top of `README.md`); it does not mean the guide is gone for someone who can.
+176 advertised guide URL(s) are files this repository publishes itself (`EPG/*.xml`), so they are never counted as upstream guides and never removed. Status of those: empty=81, ok=95. A `404` here means the repository is private - GitHub only serves raw files to readers who can see it (see the note at the top of `README.md`); it does not mean the guide is gone for someone who can.
 
 | Own guide | Status | Reason |
 |---|---|---|
-| `PremiumTV.xml` | ok | 15651 channels, 3372 programmes sampled |
+| `PremiumTV.xml` | ok | 14262 channels, 3057 programmes sampled |
 | `Afghanistan.xml` | empty | valid XMLTV but no programmes in the sampled window |
-| `Albania.xml` | ok | 24 channels, 84 programmes sampled |
-| `Algeria.xml` | ok | 13 channels, 64 programmes sampled |
+| `Albania.xml` | empty | valid XMLTV but no programmes in the sampled window |
+| `Algeria.xml` | ok | 13 channels, 36 programmes sampled |
 | `Andorra.xml` | empty | valid XMLTV but no programmes in the sampled window |
-| `Angola.xml` | empty | valid XMLTV but no programmes in the sampled window |
+| `Angola.xml` | ok | 3 channels, 12 programmes sampled |
 | `Antigua_and_Barbuda.xml` | empty | valid XMLTV but no programmes in the sampled window |
 | `Arab_World.xml` | empty | valid XMLTV but no programmes in the sampled window |
-| `Argentina.xml` | ok | 153 channels, 1057 programmes sampled |
-| `Armenia.xml` | ok | 5 channels, 16 programmes sampled |
-| `Aruba.xml` | empty | valid XMLTV but no programmes in the sampled window |
-| `Australia.xml` | ok | 234 channels, 1909 programmes sampled |
-| `Austria.xml` | ok | 193 channels, 870 programmes sampled |
+| `Argentina.xml` | ok | 97 channels, 78 programmes sampled |
+| `Armenia.xml` | ok | 5 channels, 9 programmes sampled |
+| `Aruba.xml` | ok | 6 channels, 58 programmes sampled |
+| `Australia.xml` | ok | 195 channels, 1509 programmes sampled |
+| `Austria.xml` | ok | 204 channels, 298 programmes sampled |
 | `Azerbaijan.xml` | empty | valid XMLTV but no programmes in the sampled window |
 | `Bahamas.xml` | empty | valid XMLTV but no programmes in the sampled window |
-| … 166 more (one per country playlist) | | |
+| … 161 more (one per country playlist) | | |
 
 ## Patch
 
