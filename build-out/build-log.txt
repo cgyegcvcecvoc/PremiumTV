@@ -22,8 +22,8 @@ Daemon will be stopped at the end of the build
 > Task :app:compileDebugJavaWithJavac FROM-CACHE
 > Task :app:preDebugUnitTestBuild UP-TO-DATE
 > Task :app:javaPreCompileDebugUnitTest FROM-CACHE
-> Task :app:bundleDebugClassesToCompileJar
 > Task :app:bundleDebugClassesToRuntimeJar
+> Task :app:bundleDebugClassesToCompileJar
 
 > Task :app:copyRobolectricSdk
 [robolectric] android-all-instrumented-15-robolectric-12650502-i7.jar (199527464 bytes)
@@ -53,7 +53,7 @@ com.premiumtv.app.ui.SortingTest > publishedKeepsTheRepositoryOrder FAILED
 155 tests completed, 1 failed
 
 > Task :app:testDebugUnitTest FAILED
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/gradle-1798221341288.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/gradle-1798224050650.json
 
 FAILURE: Build failed with an exception.
 
@@ -234,5 +234,5 @@ Caused by: org.gradle.api.internal.exceptions.MarkedVerificationException: There
 	at org.gradle.internal.concurrent.AbstractManagedExecutor$1.run(AbstractManagedExecutor.java:47)
 
 
-BUILD FAILED in 28s
+BUILD FAILED in 21s
 29 actionable tasks: 13 executed, 16 from cache
