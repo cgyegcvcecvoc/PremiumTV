@@ -41,6 +41,10 @@
     <display-name>Oromar TV+ (Backup 1)</display-name>
     <icon src="https://oromartv.com/images/OTV400.png" />
   </channel>
+  <channel id="PlanetaChannel.ec@SD">
+    <display-name>Planeta Channel [Not 24/7]</display-name>
+    <icon src="https://i.imgur.com/XyBKaXI.png" />
+  </channel>
   <channel id="RTRTV.ec@SD">
     <display-name>RTRTV (1080p)</display-name>
     <icon src="https://i.imgur.com/dvP2yqB.png" />
@@ -154,17 +158,6 @@
     <display-name>TV Legislativa (1080p) [Not 24/7]</display-name>
     <icon src="https://i.imgur.com/3Y6Lp5l.png" />
   </channel>
-  <programme start="20261225110000 +0000" stop="20261225113000 +0000" channel="EcuadorTV.ec@SD">
-    <title>DW</title>
-    <category lang="es">default</category>
-  </programme>
-  <programme start="20261225113000 +0000" stop="20261225123000 +0000" channel="EcuadorTV.ec@SD">
-    <title>Papa León XIV en Uruguay</title>
-    <category lang="es">Religion</category>
-    <rating system="MPAA">TVG
-          <value>TVG</value>
-    </rating>
-  </programme>
   <programme start="20261225123000 +0000" stop="20261225130000 +0000" channel="EcuadorTV.ec@SD">
     <title>A mí también me pasa</title>
     <category lang="es">Children</category>
@@ -399,9 +392,16 @@
     <title>Honores policiales</title>
     <category lang="es">default</category>
   </programme>
-  <programme start="20261225100000 +0000" stop="20261225120000 +0000" channel="Ecuavisa.ec@Quito">
-    <title>Dr. Dolittle</title>
-    <category lang="es">Comedy</category>
+  <programme start="20261227180000 +0000" stop="20261227183000 +0000" channel="EcuadorTV.ec@SD">
+    <title>Ciudadanos inteligentes</title>
+    <category lang="es">default</category>
+  </programme>
+  <programme start="20261227183000 +0000" stop="20261227190000 +0000" channel="EcuadorTV.ec@SD">
+    <title>Eco Latinoamérica</title>
+    <category lang="es">Weather</category>
+    <rating system="MPAA">TVPG
+          <value>TVPG</value>
+    </rating>
   </programme>
   <programme start="20261225120000 +0000" stop="20261225140000 +0000" channel="Ecuavisa.ec@Quito">
     <title>Hada por accidente</title>
@@ -571,11 +571,9 @@
           <value>TV14</value>
     </rating>
   </programme>
-  <programme start="20261225100000 +0000" stop="20261225120000 +0000" channel="Ecuavisa.ec@Guayaquil">
-    <title>Doctor Dolittle</title>
-    <desc>John Dolittle es un peculiar veterinario que tiene el don de comprender lo que dicen los animales. Mientras su sala de espera se desborda de mascotas de todas las especies, sus colegas piensan que se ha vuelto completamente loco.</desc>
-    <category>movie</category>
-    <icon src="https://iptv-epg.org/images/sa7hxMpa63n9FgWgMpIofzrXFy8OrvmELYWGF4vB_XrFx4mXjL2rVDsgPPJYXOO4NnSly50QgGyy1b8LDfkQ0w4E3mvb7pgzAvcKRd79rbRz4vw" />
+  <programme start="20261227180000 +0000" stop="20261227200000 +0000" channel="Ecuavisa.ec@Quito">
+    <title>Una pareja explosiva 3</title>
+    <category lang="es">Action/Adventure</category>
   </programme>
   <programme start="20261225120000 +0000" stop="20261225140000 +0000" channel="Ecuavisa.ec@Guayaquil">
     <title>Hada por accidente</title>
@@ -849,6 +847,13 @@
     <rating system="MPAA">TV14
           <value>TV14</value>
     </rating>
+  </programme>
+  <programme start="20261227180000 +0000" stop="20261227200000 +0000" channel="Ecuavisa.ec@Guayaquil">
+    <title>Una pareja explosiva 3</title>
+    <desc>El detective Carter, del departamento de policía de Los Ángeles, y el inspector chino Lee viajan a París para detener una conspiración criminal a nivel global y salvar la vida de una vieja amiga, la hija del embajador Han, Soo Yung.</desc>
+    <category>movie</category>
+    <category lang="es">Action/Adventure</category>
+    <icon src="https://iptv-epg.org/images/RA2OMbP8xjwH3QmNtdoosuXb-rjSu2dU4rKLnAtmmyk3Gs5GwJLQ7yJiRd5PgMyIgW4kjiDlkYScObgSNRzqeWXduO1PtAJWlpLWWNZTS0jo3W-R" />
   </programme>
   <programme start="20261225110000 +0000" stop="20261225130000 +0000" channel="Telerama.ec@SD">
     <title>Club 700 hoy</title>
@@ -1289,6 +1294,20 @@
     <desc>Espacio donde se discuten cuestiones relacionadas con la comunidad, política y cultura de la ciudad de Cuenca.</desc>
     <category>Comunidad</category>
     <icon src="https://iptv-epg.org/images/fllARalxwLFPgwoMNlz9OCtWuxScJx5xyrsKZI1ygNFWcPid7vZD89kgghWe7ohr7Xd-JWaXuEnb5_qM06eoKDrYOzwysRLy55VtG4UAN4U" />
+  </programme>
+  <programme start="20261227180000 +0000" stop="20261227183000 +0000" channel="Telerama.ec@SD">
+    <title>N'Boga</title>
+    <desc>Un programa que presenta los lanzamientos, los servicios y las innovaciones de las empresas nacionales y multinacionales.</desc>
+    <category>Negocios y finanzas</category>
+    <category>Noticias</category>
+    <icon src="https://iptv-epg.org/images/3l4apO2Vwi-HD0o0f_gLzDF9tlLY17p_3m0vZY0au4k4ifkvaS3tc9v3Ub6kobpGBGIdDyRJ2TivETQgCdLOIDifSD-aRuKcyE2XWTBH" />
+  </programme>
+  <programme start="20261227183000 +0000" stop="20261227193000 +0000" channel="Telerama.ec@SD">
+    <title>Esta es tu casa</title>
+    <desc>Programa matutino donde se abordan temas de interés para toda la familia, actualidad, entretenimiento, música en vivo y mucho más.</desc>
+    <category>Entretenimiento</category>
+    <category>Variedades</category>
+    <icon src="https://iptv-epg.org/images/R19qdpdFyTSkrnR6ZOUwBotRk3W_j1dFu5vhYXcY7CXb9c8mvoI_L377SGBMLazprnbMyhqvNRoXy8ZSWpuB7pSjbl6joXYgo91_6U6rTHQ" />
   </programme>
   <programme start="20261225110000 +0000" stop="20261225130000 +0000" channel="Manavision.ec@SD">
     <title>Noticias en la comunidad</title>
@@ -1879,23 +1898,19 @@
     <category>Entretenimiento</category>
     <icon src="https://iptv-epg.org/images/mw-v-ZdwDP-dkJka9wvE3iADhBg08i8h--8GMbYe6DgWbf8SUhwnmdRods6u5RmKHjomBRIs8xqn2Ht8zS5n3gPOW2utqshWssWMm-0O" />
   </programme>
-  <programme start="20261225110000 +0000" stop="20261225113000 +0000" channel="Asomavision.ec@SD">
-    <title>Alli Willay</title>
-    <desc>Un espacio interactivo entre la iglesia, líderes y pastores que es acompañado de música cristiana y anuncios de las actividades y eventos más significativos de la comunidad Kichwa.</desc>
-    <category>Religious</category>
-    <icon src="https://iptv-epg.org/images/ygjDh-bnVP4T6JmXaeLyvPEYz6fAhy1bTlGbnxwdRImIpwCA-fePmXjCtXL4RSgNy4KwMDYFB9R_HnVjPS-Oa47-m43u255TAAoZdf5nFHnlwq21snUa" />
+  <programme start="20261227173000 +0000" stop="20261227180000 +0000" channel="Manavision.ec@SD">
+    <title>Pregunta o desafío</title>
+    <desc>Los presentadores salen a diversos sectores de Portoviejo y Manta para poner a prueba los conocimientos de los ciudadanos.</desc>
+    <category>Familiar</category>
+    <category>Competition Reality</category>
+    <icon src="https://iptv-epg.org/images/jagRl4-MOUCOClZu2e2JmtIeg-b38CSet9TnMDpbWYJ-paUjp8CqoJposUXoLoSrvdJLgv2RlcisVvqewaOe69qG3asCvKM4Fbvm7tBEdg" />
   </programme>
-  <programme start="20261225113000 +0000" stop="20261225120000 +0000" channel="Asomavision.ec@SD">
-    <title>El Amor que Vale</title>
-    <desc>Es un ministerio que enfatiza la verdad y los valores familiares combinando la compasión y la convicción bíblica.</desc>
-    <category>Religious</category>
-    <icon src="https://iptv-epg.org/images/DRs-lpeJakg3urOmE6WNWPfPr2oul1_UzzLZIv2nGPyVSodaMAUOg0eiKrCShhKsDV5QReobv6lhH5BRTViIBhsmGwg0WnTNIS2HZKCJZZQZvm_RXQ" />
-  </programme>
-  <programme start="20261225120000 +0000" stop="20261225123000 +0000" channel="Asomavision.ec@SD">
-    <title>En Contacto</title>
-    <desc>La riqueza del corazón orientado a servir a los demás.</desc>
-    <category>Religious</category>
-    <icon src="https://iptv-epg.org/images/ZxUoEFHRpguEYxzLqFzhDn8vbyM-1_PUxoMQruo6AdGol3ollCQQBdSG0aJ-CQYm9q4Kh2Sb0L2xmen4U14wwRwMNDcsnN1reOEG4CeWMdQpGeDm" />
+  <programme start="20261227180000 +0000" stop="20261227190000 +0000" channel="Manavision.ec@SD">
+    <title>Educa</title>
+    <desc>Televisión para aprender. Una nueva mirada donde el protagonista es el televidente.</desc>
+    <category>Educativo</category>
+    <category>Entretenimiento</category>
+    <icon src="https://iptv-epg.org/images/mw-v-ZdwDP-dkJka9wvE3iADhBg08i8h--8GMbYe6DgWbf8SUhwnmdRods6u5RmKHjomBRIs8xqn2Ht8zS5n3gPOW2utqshWssWMm-0O" />
   </programme>
   <programme start="20261225123000 +0000" stop="20261225130000 +0000" channel="Asomavision.ec@SD">
     <title>Joyce Meyer</title>
@@ -2372,5 +2387,11 @@
     <desc>Alabanza al nombre de Dios, esperando que venga su reino, en un tiempo especial de compartir en pan de vida con gratitud y regocijo en medio de himnos y salmos, para aquellos que no pueden asistir a la iglesia.</desc>
     <category>Religious</category>
     <icon src="https://iptv-epg.org/images/IxuOxcTZWPjgMFI0fOrwC1CuahVLEmKmLyfpYrQiErpoaT5RVTaKoagwgZKzkoYKm6PuAXZ0OsEK8ulTPhrBQH5Qy4TIt7B11kLX_uaLe6ztllDeVR5W" />
+  </programme>
+  <programme start="20261227183000 +0000" stop="20261227193000 +0000" channel="Asomavision.ec@SD">
+    <title>De sobremesa</title>
+    <desc>Temas cotidianos y de interés general son tratados con claridad y profundidad para lograr un mejor entendimiento y aprovechamiento de los mismos.</desc>
+    <category>Religious</category>
+    <icon src="https://iptv-epg.org/images/OpSbCu6d36CjQKebepNlpi_6ZXGkMPepAHeggbaPznupVhE8tucHHa2reg-e34XZK2egQheG6PY5lSA5Xmf0PB7gV6VkBBV7hvKycELQrH7a-DUmx5E" />
   </programme>
 </tv>

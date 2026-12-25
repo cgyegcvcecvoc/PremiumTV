@@ -111,8 +111,20 @@ def summarize(report: dict, playlist: Path, pool_patterns=DEFAULT_POOL,
     for entry in dead + unverified:
         tried.add(str(entry.get("url") or "").strip())
 
-    dead_kept = [entry for entry in dead if entry_key(entry) in pub_keys]
-    dead_lost = [entry for entry in dead if entry_key(entry) not in pub_keys]
+    # A restored feed can be published under the country its channel metadata
+    # resolves to (for example a report row filed under International that the
+    # playlist now carries in UK/USA/Spain). The restored URL is in the
+    # published playlist, so its report row is served, not lost.
+    restored_keys = {str(row.get("key") or "") for row in decisions
+                     if row.get("decision") == "restored"
+                     and str(row.get("restored_url") or "").strip() in pub_urls}
+    dead_kept = [entry for entry in dead
+                 if entry_key(entry) in pub_keys or entry_key(entry) in restored_keys]
+    dead_kept_by_restored_url = [entry for entry in dead
+                                 if entry_key(entry) not in pub_keys
+                                 and entry_key(entry) in restored_keys]
+    dead_lost = [entry for entry in dead
+                 if entry_key(entry) not in pub_keys and entry_key(entry) not in restored_keys]
     dead_lost_keys = {entry_key(entry) for entry in dead_lost}
     lost_rows = []
     with_candidates = 0
@@ -161,6 +173,7 @@ def summarize(report: dict, playlist: Path, pool_patterns=DEFAULT_POOL,
         "dead_total": len(dead),
         "unverified_total": len(unverified),
         "dead_kept_by_other_link": len(dead_kept),
+        "dead_kept_by_restored_url": len(dead_kept_by_restored_url),
         "dead_lost_entries": len(dead_lost),
         "dead_lost_stations": len(dead_lost_keys),
         "dead_lost_stations_with_candidates": len({entry_key(entry) for entry in dead_lost
@@ -199,7 +212,10 @@ def render_markdown(summary: dict) -> str:
         "",
         f"- **Dead links in the report:** {summary['dead_total']}",
         f"- **Still served by another link of the same station:** "
-        f"{summary['dead_kept_by_other_link']} links",
+        f"{summary['dead_kept_by_other_link']} links"
+        + (f" (including {summary['dead_kept_by_restored_url']} restored feeds "
+           f"published under another country key)"
+           if summary.get('dead_kept_by_restored_url') else ""),
         f"- **Dead links whose station is not published:** "
         f"{summary['dead_lost_entries']} links across "
         f"{summary['dead_lost_stations']} stations",

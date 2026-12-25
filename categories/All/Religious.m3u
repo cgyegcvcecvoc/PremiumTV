@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/PremiumTV.xml,https://raw.githubusercontent.com/doms9/iptv/refs/heads/default/M3U8/TV.xml,https://epg.kanya.io/us/guide.xml.gz"
-# World - Religious (559 channels) - rebuilt 2026-12-25 13:52 UTC (2026-12-25 08:52 AM EST) - nightly deep link check
+# World - Religious (570 channels) - rebuilt 2026-12-25 18:15 UTC (2026-12-25 01:15 PM EST) - manual re-scrape (run-scrape.txt)
 #EXTINF:-1 tvg-id="151BPB.cl@SD" tvg-logo="https://i.imgur.com/hyxkJYV.png" group-title="Religious" tvg-name="15.1 BPB" tvg-country="CL" tvg-language="Spanish" x-tier="community" x-status="verified" x-quality="720p",15.1 BPB (720p)
 https://v2.tustreaming.cl/enlacebpbtv/index.m3u8
 #EXTINF:-1 tvg-id="3ABNCanada.ca@SD" tvg-logo="https://i.imgur.com/U99CsEc.png" group-title="Religious" tvg-name="3ABN Canada" tvg-country="CA" tvg-language="English" x-tier="community" x-status="verified" x-quality="1080p",3ABN Canada (720p)
@@ -86,8 +86,6 @@ https://cdn-globecast.akamaized.net/live/eds/saudi_quran/hls_roku/index.m3u8
 https://assahat.b-cdn.net/Assahat/assahatobs/index.m3u8
 #EXTINF:-1 tvg-id="custom.alsunnahalnabawiyah" tvg-name="Al Sunnah Al Nabawiyah" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sunnah-tv.png" tvg-chno="949" channel-id="custom.alsunnahalnabawiyah" tvg-country="SA" tvg-language="ara" group-title="Religious",Al Sunnah Al Nabawiyah
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/madina.stream/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="AlSunnahAlNabawiyahTV.sa@SD" tvg-logo="https://aloula.faulio.com/storage/mediagallery/33/92/fullhd_879e557011826f507a045b4e0b4c3b57ba93edae.png" group-title="Religious" tvg-name="Al Sunnah Al Nabawiyah TV" tvg-country="SA" tvg-language="Arabic" x-tier="community" x-status="verified" x-quality="1080p",Al Sunnah Al Nabawiyah TV (1080p)
-https://m3u8-byte.alwaysdata.net/live/6.m3u8
 #EXTINF:-1 tvg-id="AlWafaTarim.id@SD" tvg-logo="https://i.ibb.co/3yfMjmf/logo-3.png" group-title="Religious" tvg-name="Al Wafa Tarim" tvg-country="ID" tvg-language="Indonesian;Malay" x-tier="community" x-status="verified" x-quality="720p" tvg-chno="950" channel-id="AlWafaTarim.ye",Al Wafa Tarim (720p)
 https://ammedia.siar.us/ammedia/live/playlist.m3u8
 #EXTINF:-1 tvg-id="AlWilayah.ir@SD" tvg-logo="https://i.imgur.com/OI1HQv5.png" group-title="Religious" tvg-name="Al Wilayah" tvg-country="IR" tvg-language="Arabic" x-tier="community" x-status="verified" x-quality="720p",Al Wilayah (720p)
@@ -185,6 +183,8 @@ https://aryqtvm.aryzap.com/v1/0183ea2a0eec0b8ed5941a38bc76/0183ea2a4e470b8ed5aa4
 https://asomatv.cloud-ip.cc/livestream/stream.m3u8
 #EXTINF:-1 tvg-id="ATVSat.us@SD" tvg-logo="https://i.imgur.com/pwM5txv.png" group-title="Religious" tvg-name="ATVSat" tvg-country="US" tvg-language="Arabic" x-tier="community" x-status="verified" x-quality="1080p",ATVSat (1080p) [Not 24/7]
 https://stream.atvsat.com/atvsatlive/smil:atvsatlive.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="AvivamientoTV.co@SD" tvg-logo="https://i.imgur.com/ydoBp3b.png" group-title="Religious" tvg-name="Avivamiento TV" tvg-country="CO" tvg-language="Spanish" x-tier="community" x-status="verified" x-quality="1080p",Avivamiento TV (1080p) [Not 24/7]
+https://s1.abntelevision.com/avivamientoabr/stream/avivamientohd/avivamientohd/playlist.m3u8
 #EXTINF:-1 tvg-id="AwakeningTV.in@SD" tvg-logo="https://i.imgur.com/p26iWOi.png" group-title="Religious" tvg-country="IN",Awakening TV (576p)
 https://d2gvyg6lvauoko.cloudfront.net/230226/awakeningtv/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 tvg-id="custom.azantv" tvg-name="Azan TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/azan-tv-15e8ac79.png" tvg-chno="956" channel-id="custom.azantv" tvg-country="BD" tvg-language="ben" group-title="Religious",Azan TV
@@ -299,18 +299,38 @@ https://pull.daaiplus.com/live-DAAIPLUS/live-DAAIPLUS_HD.m3u8
 https://3abn.bozztv.com/3abn2/d2d_live/smil:d2d_live.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Darshan24.in@SD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Darshan_24.png" group-title="Religious" tvg-name="Darshan 24" tvg-country="IN" tvg-language="Hindi" x-tier="community" x-status="verified" x-quality="720p",Darshan 24 (576p)
 https://mumt05.tangotv.in/87NeALx2DARSHAN24/index.m3u8
+#EXTINF:-1 channel-id="5e20b730f2f8d5003d739db7-63c75ae68da49c3e117b7fb5" tvg-id="5e20b730f2f8d5003d739db7-63c75ae68da49c3e117b7fb5" tvg-chno="" tvg-name="Daystar Español" tvg-logo="https://provider-static.plex.tv/8/epg/channels/logos/gracenote/8b321b2d7da2d375039654f8a5adbe89.png" group-title="Religious",Daystar Español
+https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-63c75ae68da49c3e117b7fb5/?X-Plex-Token=xAyvsDoaqPJjdpwzuv82
+#EXTINF:-1 channel-id="608049aefa2b8ae93c2c3a63-63c75ae68da49c3e117b7fb5" tvg-id="608049aefa2b8ae93c2c3a63-63c75ae68da49c3e117b7fb5" tvg-chno="" tvg-name="Daystar Español" tvg-logo="https://provider-static.plex.tv/8/epg/channels/logos/gracenote/8b321b2d7da2d375039654f8a5adbe89.png" group-title="Religious" tvg-country="MX",Daystar Español
+https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-63c75ae68da49c3e117b7fb5/?X-Plex-Token=xAyvsDoaqPJjdpwzuv82
 #EXTINF:-1 channel-id="64305451fc3be5947773c339-63c75ae68da49c3e117b7fb5" tvg-id="64305451fc3be5947773c339-63c75ae68da49c3e117b7fb5" tvg-chno="" tvg-name="Daystar Español" tvg-logo="https://provider-static.plex.tv/8/epg/channels/logos/gracenote/8b321b2d7da2d375039654f8a5adbe89.png" group-title="Religious" tvg-country="GB",Daystar Español
 https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-63c75ae68da49c3e117b7fb5/?X-Plex-Token=xAyvsDoaqPJjdpwzuv82
+#EXTINF:-1 channel-id="643054b1fc3be59477853717-63c75ae68da49c3e117b7fb5" tvg-id="643054b1fc3be59477853717-63c75ae68da49c3e117b7fb5" tvg-chno="" tvg-name="Daystar Español" tvg-logo="https://provider-static.plex.tv/8/epg/channels/logos/gracenote/8b321b2d7da2d375039654f8a5adbe89.png" group-title="Religious" tvg-country="ES",Daystar Español
+https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-63c75ae68da49c3e117b7fb5/?X-Plex-Token=xAyvsDoaqPJjdpwzuv82
+#EXTINF:-1 channel-id="6430aa45fc3be5947780904e-63c75ae68da49c3e117b7fb5" tvg-id="6430aa45fc3be5947780904e-63c75ae68da49c3e117b7fb5" tvg-chno="" tvg-name="Daystar Español" tvg-logo="https://provider-static.plex.tv/8/epg/channels/logos/gracenote/8b321b2d7da2d375039654f8a5adbe89.png" group-title="Religious" tvg-country="FR",Daystar Español
+https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-63c75ae68da49c3e117b7fb5/?X-Plex-Token=xAyvsDoaqPJjdpwzuv82
 #EXTINF:-1 channel-id="647f8d22a2fc3fadb4721685-63c75ae68da49c3e117b7fb5" tvg-id="647f8d22a2fc3fadb4721685-63c75ae68da49c3e117b7fb5" tvg-chno="" tvg-name="Daystar Español" tvg-logo="https://provider-static.plex.tv/8/epg/channels/logos/gracenote/8b321b2d7da2d375039654f8a5adbe89.png" group-title="Religious" tvg-country="CA",Daystar Español
 https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-63c75ae68da49c3e117b7fb5/?X-Plex-Token=xAyvsDoaqPJjdpwzuv82
 #EXTINF:-1 channel-id="697140a85d851f5e69414688-63c75ae68da49c3e117b7fb5" tvg-id="697140a85d851f5e69414688-63c75ae68da49c3e117b7fb5" tvg-chno="" tvg-name="Daystar Español" tvg-logo="https://provider-static.plex.tv/8/epg/channels/logos/gracenote/8b321b2d7da2d375039654f8a5adbe89.png" group-title="Religious" tvg-country="AU",Daystar Español
 https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-63c75ae68da49c3e117b7fb5/?X-Plex-Token=xAyvsDoaqPJjdpwzuv82
+#EXTINF:-1 channel-id="6a1610bebdf296985fd95603-63c75ae68da49c3e117b7fb5" tvg-id="6a1610bebdf296985fd95603-63c75ae68da49c3e117b7fb5" tvg-chno="" tvg-name="Daystar Español" tvg-logo="https://provider-static.plex.tv/8/epg/channels/logos/gracenote/8b321b2d7da2d375039654f8a5adbe89.png" group-title="Religious" tvg-country="US",Daystar Español
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-63c75ae68da49c3e117b7fb5/?X-Plex-Token=xAyvsDoaqPJjdpwzuv82
+#EXTINF:-1 channel-id="5e20b730f2f8d5003d739db7-5fc705d7598c41002da3d4dc" tvg-id="5e20b730f2f8d5003d739db7-5fc705d7598c41002da3d4dc" tvg-chno="" tvg-name="Daystar Television Network" tvg-logo="https://provider-static.plex.tv/4/epg/channels/logos/gracenote/4dfb4beb2309c25f40e1dfc66a41fde7.png" group-title="Religious",Daystar Television Network
+https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-5fc705d7598c41002da3d4dc/?X-Plex-Token=xAyvsDoaqPJjdpwzuv82
+#EXTINF:-1 channel-id="608049aefa2b8ae93c2c3a63-5fc705d7598c41002da3d4dc" tvg-id="608049aefa2b8ae93c2c3a63-5fc705d7598c41002da3d4dc" tvg-chno="" tvg-name="Daystar Television Network" tvg-logo="https://provider-static.plex.tv/4/epg/channels/logos/gracenote/4dfb4beb2309c25f40e1dfc66a41fde7.png" group-title="Religious" tvg-country="MX",Daystar Television Network
+https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-5fc705d7598c41002da3d4dc/?X-Plex-Token=xAyvsDoaqPJjdpwzuv82
 #EXTINF:-1 channel-id="64305451fc3be5947773c339-5fc705d7598c41002da3d4dc" tvg-id="64305451fc3be5947773c339-5fc705d7598c41002da3d4dc" tvg-chno="" tvg-name="Daystar Television Network" tvg-logo="https://provider-static.plex.tv/4/epg/channels/logos/gracenote/4dfb4beb2309c25f40e1dfc66a41fde7.png" group-title="Religious" tvg-country="GB",Daystar Television Network
 https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-5fc705d7598c41002da3d4dc/?X-Plex-Token=xAyvsDoaqPJjdpwzuv82
+#EXTINF:-1 channel-id="643054b1fc3be59477853717-5fc705d7598c41002da3d4dc" tvg-id="643054b1fc3be59477853717-5fc705d7598c41002da3d4dc" tvg-chno="" tvg-name="Daystar Television Network" tvg-logo="https://provider-static.plex.tv/4/epg/channels/logos/gracenote/4dfb4beb2309c25f40e1dfc66a41fde7.png" group-title="Religious" tvg-country="ES",Daystar Television Network
+https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-5fc705d7598c41002da3d4dc/?X-Plex-Token=xAyvsDoaqPJjdpwzuv82
+#EXTINF:-1 channel-id="6430aa45fc3be5947780904e-5fc705d7598c41002da3d4dc" tvg-id="6430aa45fc3be5947780904e-5fc705d7598c41002da3d4dc" tvg-chno="" tvg-name="Daystar Television Network" tvg-logo="https://provider-static.plex.tv/4/epg/channels/logos/gracenote/4dfb4beb2309c25f40e1dfc66a41fde7.png" group-title="Religious" tvg-country="FR",Daystar Television Network
+https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-5fc705d7598c41002da3d4dc/?X-Plex-Token=xAyvsDoaqPJjdpwzuv82
 #EXTINF:-1 channel-id="647f8d22a2fc3fadb4721685-5fc705d7598c41002da3d4dc" tvg-id="647f8d22a2fc3fadb4721685-5fc705d7598c41002da3d4dc" tvg-chno="" tvg-name="Daystar Television Network" tvg-logo="https://provider-static.plex.tv/4/epg/channels/logos/gracenote/4dfb4beb2309c25f40e1dfc66a41fde7.png" group-title="Religious" tvg-country="CA",Daystar Television Network
 https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-5fc705d7598c41002da3d4dc/?X-Plex-Token=xAyvsDoaqPJjdpwzuv82
 #EXTINF:-1 channel-id="697140a85d851f5e69414688-5fc705d7598c41002da3d4dc" tvg-id="697140a85d851f5e69414688-5fc705d7598c41002da3d4dc" tvg-chno="" tvg-name="Daystar Television Network" tvg-logo="https://provider-static.plex.tv/4/epg/channels/logos/gracenote/4dfb4beb2309c25f40e1dfc66a41fde7.png" group-title="Religious" tvg-country="AU",Daystar Television Network
 https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-5fc705d7598c41002da3d4dc/?X-Plex-Token=xAyvsDoaqPJjdpwzuv82
+#EXTINF:-1 channel-id="6a1610bebdf296985fd95603-5fc705d7598c41002da3d4dc" tvg-id="6a1610bebdf296985fd95603-5fc705d7598c41002da3d4dc" tvg-chno="" tvg-name="Daystar Television Network" tvg-logo="https://provider-static.plex.tv/4/epg/channels/logos/gracenote/4dfb4beb2309c25f40e1dfc66a41fde7.png" group-title="Religious" tvg-country="US",Daystar Television Network
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-5fc705d7598c41002da3d4dc/?X-Plex-Token=xAyvsDoaqPJjdpwzuv82
 #EXTINF:-1 tvg-id="DaystarTV.us@SD" tvg-logo="https://i.imgur.com/uVdKHMG.png" group-title="Religious" tvg-name="Daystar TV" tvg-country="US" tvg-language="English" x-tier="community" x-status="verified" x-quality="1080p",Daystar TV (1080p)
 https://live-mcl.cdn01.net/smarttv/48vy43564/playlist.m3u8
 #EXTINF:-1 tvg-id="DaystarTVEspanol.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Daystar_(2008%E2%80%93present)_unmodified_logo.svg/960px-Daystar_(2008%E2%80%93present)_unmodified_logo.svg.png" group-title="Religious" tvg-name="Daystar TV Espanol" tvg-country="US" tvg-language="Spanish" x-tier="community" x-status="verified" x-quality="720p",Daystar TV Espanol (720p)
@@ -437,8 +457,6 @@ https://gttv-cdn.cybercdn.live/GTTV/Live/playlist.m3u8
 https://na.linear.zype.com/bf94f9f4-383c-40e0-9d49-279a4f33ab8d/f29b8836-d990-4c8d-b421-192a8f43edc4-zype/live.m3u8
 #EXTINF:-1 tvg-id="GODTV.uk@Asia" tvg-logo="https://i.imgur.com/hW4g2oe.png" group-title="Religious" tvg-country="GB",GOD TV Asia (576p)
 https://cdn.pishow.tv/ott/live/1391/master.m3u8
-#EXTINF:-1 tvg-id="GODTV.uk@USA" tvg-logo="https://i.imgur.com/hW4g2oe.png" group-title="Religious" tvg-name="GOD TV (USA)" tvg-country="UK" tvg-language="English" x-tier="community" x-status="verified" x-quality="720p",GOD TV USA (720p)
-https://ott.god.tv/live/us/master.m3u8
 #EXTINF:-1 tvg-id="Good2.tw@SD" tvg-logo="https://i.imgur.com/YxFRoft.png" group-title="Religious" tvg-name="Good 2" tvg-country="TW" tvg-language="Chinese" x-tier="community" x-status="verified" x-quality="1080p",Good 2 (720p)
 https://live.streamingfast.net/osmflivech2.m3u8
 #EXTINF:-1 tvg-id="GoodTV.tw@SD" tvg-logo="https://i.imgur.com/k28Kc3o.png" group-title="Religious" tvg-name="Good TV" tvg-country="TW" tvg-language="Chinese" x-tier="community" x-status="verified" x-quality="1080p",Good TV (Taiwan) (720p) [Not 24/7]
@@ -468,7 +486,7 @@ http://cdn12.henico.net:8080/live/gsctv/index.m3u8
 https://bucharest.zeuscdn724.com/lb0/H1/index.m3u8
 #EXTINF:-1 tvg-id="HareKrsnaPravachan.in@SD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Hare_Krsna_Pravachan.png" group-title="Religious" tvg-name="Hare Krsna Pravachan" tvg-country="IN" tvg-language="Hindi" x-tier="community" x-status="verified" x-quality="1080p",Hare Krsna Pravachan (1080p)
 https://dcn72a38509t.cloudfront.net/v1/master/071c0467fcd02420cdf0d8a1ca3524b96c27a151/hkpravachan/HKTV/HKPravachan/playlist.m3u8
-#EXTINF:-1 tvg-id="HareKrsnaTV.in@SD" tvg-name="Hare Krsna TV" tvg-country="IN" tvg-language="Hindi" tvg-logo="https://dtil.tmsimg.com/assets/s143102_ld_h15_aa.png?lock=720x540" group-title="Religious" x-tier="community" x-status="verified" x-quality="1080p",Hare Krsna TV
+#EXTINF:-1 tvg-id="HareKrsnaTV.in@SD" tvg-logo="https://dtil.tmsimg.com/assets/s143102_ld_h15_aa.png?lock=720x540" group-title="Religious" tvg-country="IN",Hare Krsna TV (1080p)
 https://de3osy3rc63bo.cloudfront.net/v1/master/071c0467fcd02420cdf0d8a1ca3524b96c27a151/hktv/HKTV/HKWebApp/playlist.m3u8
 #EXTINF:-1 tvg-id="HarvestTV.in@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_HARVEST_TV_24X7/images/LOGO_HD/image.png" group-title="Religious" tvg-name="Harvest TV" tvg-country="IN" tvg-language="Malayalam" x-tier="community" x-status="verified" x-quality="720p",Harvest TV (720p)
 https://7mbd4ogkr3gx-hls-live.wmncdn.net/harvesttvlive1/bbb19eae240ec100af921d511efc86a0.sdp/index.m3u8
@@ -596,6 +614,8 @@ https://linear-860.frequency.stream/mt/vizio/860/hls/master/playlist.m3u8
 https://livecdn.live247stream.com/joshua/tv/playlist.m3u8
 #EXTINF:-1 tvg-id="JubiloTV.gt@SD" tvg-logo="https://i.ibb.co/R4QSfYd/Ba073d3280959c5ba7d25d40052a7349.png" group-title="Religious" tvg-country="GT",Jubilo TV (720p)
 http://173.249.60.54/hls/jubilotv.m3u8
+#EXTINF:-1 channel-id="647f8d22a2fc3fadb4721685-5f5132da62fe160040f26b5b" tvg-id="JudgeFaith.us@SD" tvg-chno="" tvg-name="Judge Faith" tvg-logo="https://provider-static.plex.tv/epg/cms/production/7d32af01-5d94-4992-809c-4dd54b7099ea/judge_faith_White.png" group-title="Religious" tvg-country="CA",Judge Faith
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-5f5132da62fe160040f26b5b/?X-Plex-Token=xAyvsDoaqPJjdpwzuv82
 #EXTINF:-1 tvg-id="JudgeFaith.us@SD" tvg-logo="https://i.imgur.com/BXgfOzW.png" group-title="Religious" tvg-country="US",Judge Faith (1080p) [Geo-blocked]
 https://amg18477-mycode-amg18477c1-vizio-us-9644.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="KTV.at@SD" tvg-logo="https://i.imgur.com/RYbR4Sf.png" group-title="Religious" tvg-country="AT",K-TV (720p)
@@ -618,10 +638,6 @@ https://knocktv2.wiseplayout.com/Knock_Bhakti_EST/master.m3u8
 https://2-fss-2.streamhoster.com/pl_138/200226-1359204-1/playlist.m3u8
 #EXTINF:-1 tvg-id="KSCE383.us@HD" tvg-logo="https://i.imgur.com/P0vZXU0.png" group-title="Religious" tvg-name="KSCE 38.3" tvg-country="US" tvg-language="English;Spanish" x-tier="community" x-status="verified" x-quality="sd",KSCE 38.3 (360p)
 https://2-fss-1.streamhoster.com/pl_122/200226-1427780-1/playlist.m3u8
-#EXTINF:-1 tvg-id="KTVAlQurain.kw@SD" tvg-logo="https://i.imgur.com/naVEZtj.png" group-title="Religious" tvg-country="KW",KTV Al Qurain (1080p)
-https://kwtktvaqta.cdn.mangomolo.com/ktvaq/smil:tktvaq.stream.smil/chunklist.m3u8
-#EXTINF:-1 tvg-id="KTVEthraa.kw@SD" tvg-logo="https://i.imgur.com/hqEbc49.png" group-title="Religious" tvg-country="KW",KTV Ethraa (1080p)
-https://kwtethta.cdn.mangomolo.com/eth/smil:eth.stream.smil/chunklist.m3u8
 #EXTINF:-1 tvg-id="KuriakosTV.pt@SD" tvg-logo="https://i.imgur.com/xdAW0D5.png" group-title="Religious" tvg-name="Kuriakos TV" tvg-country="PT" tvg-language="Portuguese" x-tier="community" x-status="verified" x-quality="1080p",Kuriakos TV (1080p)
 https://w1.manasat.com/ktv/smil:ktv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="KVTNDT251.us@HD" tvg-logo="https://i.imgur.com/CjKQuEP.png" group-title="Religious" tvg-name="KVTN-DT 25.1" tvg-country="US" tvg-language="English" x-tier="community" x-status="verified" x-quality="720p",KVTN-DT 25.1 (720p)
@@ -725,6 +741,12 @@ https://content.uplynk.com/channel/9d35b73c264946d5945db6cdff26336e.m3u8
 https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_030/Stream/playlist.m3u8
 #EXTINF:-1 tvg-id="MiracleTVPlus.ci@SD" tvg-logo="https://i.imgur.com/AQ60OYO.png" group-title="Religious" tvg-country="CI",Miracle TV+ (720p)
 https://strhlslb01.streamakaci.tv/str_mtv_mtv/str_mtv_multi/playlist.m3u8
+#EXTINF:-1 tvg-id="MISATV.ro@SD" tvg-logo="https://i.imgur.com/2RxQNm6.png" group-title="Religious" tvg-country="RO",MISA TV (720p)
+https://vidl.misatv.ro:5050/MSTV/romanian_720p_baseline/playlist.m3u8
+#EXTINF:-1 tvg-id="MISATV.ro@Czech" tvg-logo="https://i.imgur.com/2RxQNm6.png" group-title="Religious" tvg-country="RO",MISA TV Czech (576i) [Not 24/7]
+https://vidl.youniverse.name:5050/MSTV/czech_360p/playlist.m3u8
+#EXTINF:-1 tvg-id="MISATV.ro@Hungarian" tvg-logo="https://i.imgur.com/2RxQNm6.png" group-title="Religious" tvg-country="RO",MISA TV Hungarian (576i)
+https://vidl.youniverse.name:5050/MSTV/hungarian_360p/playlist.m3u8
 #EXTINF:-1 tvg-id="MisionELTV.do@SD" tvg-logo="https://i.imgur.com/hwC1stN.png" group-title="Religious" tvg-name="Mision ELTV" tvg-country="DO" tvg-language="Spanish" x-tier="community" x-status="verified" x-quality="720p",Mision ELTV (720p)
 https://rd.tvabierta.net/live/misioneltv.m3u8
 #EXTINF:-1 tvg-id="MisionVidaTV.uy@SD" tvg-logo="https://i.imgur.com/8JgBuTm.png" group-title="Religious" tvg-name="Mision Vida TV" tvg-country="UY" tvg-language="Spanish" x-tier="community" x-status="verified" x-quality="720p",Mision Vida TV (1080p)
@@ -827,8 +849,6 @@ https://mumbai-edge.smartplaytv.in/PowerVision/index.m3u8
 https://livecdn.live247stream.com/praise/tv/playlist.m3u8
 #EXTINF:-1 tvg-id="PTCSimran.in@SD" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG002NG05K.png?lock=720x540" group-title="Religious" tvg-country="IN",PTC Simran (1080p)
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/3bc92ffb55814535801f929a1ac96c57/index.m3u8
-#EXTINF:-1 tvg-name="Qatar Television The Holy Quran" tvg-logo="https://i.imgur.com/N5RB4sp.png" tvg-id="QatarTelevisionTheHolyQuran.qa" tvg-chno="3" tvg-country="QA" group-title="Religious" tvg-language="Arabic",Qatar Television The Holy Quran
-https://qatartv.akamaized.net/hls/live/20000612/qtvquran/master1080p.m3u8
 #EXTINF:-1 tvg-id="QatarTVTheHolyQuran.qa@HD" tvg-logo="https://www.qmc.qa/img/LiveChannels/1ca67a44-9290-4b2a-8a16-d8c6e2260816.jpg" group-title="Religious" tvg-name="Qatar Quran TV" tvg-chno="988" channel-id="QatarQuranTV.qa" tvg-country="QA" tvg-language="ara",Qatar TV The Holy Quran (1080p)
 https://qatartv.akamaized.net/hls/live/20000612/qtvquran/master.m3u8
 #EXTINF:-1 tvg-id="QuoVadisTV.ca@SD" tvg-logo="https://i.imgur.com/pEqDDHl.png" group-title="Religious" tvg-name="Quo Vadis TV" tvg-country="CA" tvg-language="English" x-tier="community" x-status="verified" x-quality="720p",Quo Vadis TV (720p)
@@ -973,8 +993,6 @@ https://vod.tv7.fi/tv7-fi/smil:tv7-fi.smil/playlist.m3u8
 https://5d2733224ac48.streamlock.net/taroteame/tarot_web/playlist.m3u8
 #EXTINF:-1 tvg-id="bd.tbn.24.usa.bd" tvg-name="TBN 24 USA" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tbn-24.png" tvg-chno="64" channel-id="bd.tbn.24.usa.bd" tvg-country="BD" tvg-language="ben" group-title="Religious",TBN 24 USA
 http://cdn01.palki.tv/live/TBN24-M/index.m3u8
-#EXTINF:-1 tvg-id="TBNArmenia.us@SD" tvg-logo="https://i.imgur.com/U5XsT3j.png" group-title="Religious" tvg-country="US",TBN Armenia (1080p)
-https://164475.gvideo.io/mpegts/164475_650646/master_mpegts.m3u8
 #EXTINF:-1 tvg-id="TBNEspana.es@SD" tvg-logo="https://i.imgur.com/oGvsUH9.png" group-title="Religious" tvg-name="TBN España" tvg-country="ES" tvg-language="Spanish" x-tier="community" x-status="verified" x-quality="sd",TBN Espana (576p)
 https://edge.xn--tbnespaa-j3a.es/LiveApp/streams/tbnlive.m3u8
 #EXTINF:-1 tvg-id="TBNNejatTV.ir@SD" tvg-logo="https://i.imgur.com/e4WffQA.png" group-title="Religious" tvg-name="TBN Nejat TV" tvg-country="IR" tvg-language="Persian" x-tier="community" x-status="verified" x-quality="sd",TBN Nejat TV
@@ -1132,6 +1150,10 @@ https://597865f6e4114.streamlock.net/live/leseaorigin.stream/playlist.m3u8
 https://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8
 #EXTINF:-1 tvg-id="premiumtv.international.xite_gospel" group-title="Religious",XITE Gospel
 http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/623b93628e6ded0007337d4d/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2d3733-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=d4552432-fb18-4599-b869-34839da45a05
+#EXTINF:-1 channel-id="647f8d22a2fc3fadb4721685-68965dc258a6658b3d6a501c" tvg-id="647f8d22a2fc3fadb4721685-68965dc258a6658b3d6a501c" tvg-chno="" tvg-name="XITE Gospel" tvg-logo="https://provider-static.plex.tv/epg/cms/production/688fbc64-ff4f-4059-888d-9db1a2967ad3/xitechristianhits_logo_light_-_Arlette_FiranRDX.png" group-title="Religious" tvg-country="CA",XITE Gospel
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-68965dc258a6658b3d6a501c/?X-Plex-Token=xAyvsDoaqPJjdpwzuv82
+#EXTINF:-1 channel-id="6a1610bebdf296985fd95603-68965dc258a6658b3d6a501c" tvg-id="6a1610bebdf296985fd95603-68965dc258a6658b3d6a501c" tvg-chno="" tvg-name="XITE Gospel" tvg-logo="https://provider-static.plex.tv/epg/cms/production/688fbc64-ff4f-4059-888d-9db1a2967ad3/xitechristianhits_logo_light_-_Arlette_FiranRDX.png" group-title="Religious" tvg-country="US",XITE Gospel
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-68965dc258a6658b3d6a501c/?X-Plex-Token=xAyvsDoaqPJjdpwzuv82
 #EXTINF:-1 tvg-id="YadahTV.zw@SD" tvg-logo="https://i.imgur.com/4BNVhoC.png" group-title="Religious" tvg-name="Yadah TV" tvg-country="ZW" tvg-language="English" x-tier="community" x-status="verified" x-quality="sd",Yadah TV (576p) [Not 24/7]
 https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_018/Stream/playlist.m3u8
 #EXTINF:-1 tvg-id="YuppTVVeda.in@SD" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yupptvnew/content/common/channel/logos/cbjodg.png" group-title="Religious" tvg-country="IN",YuppTV Veda (720p)
