@@ -1,6 +1,6 @@
 {
-  "run_id": "20261225T135206Z",
-  "generated_utc": "2026-12-25T13:52:06+00:00",
+  "run_id": "20261225T172720Z",
+  "generated_utc": "2026-12-25T17:27:20+00:00",
   "group_order": [
     "Sports",
     "Sports Backups",
@@ -57,9 +57,9 @@
     "Canada Backups",
     "United States",
     "United States Backups",
-    "Weather",
     "Backup",
     "Backup Backups",
+    "Weather",
     "Andaluc\u00eda",
     "Australia",
     "Australia Backups",
@@ -97,9 +97,9 @@
   "max_header_guides": 2,
   "totals": {
     "playlists": 179,
-    "entries": 40413,
-    "playlists_with_issues": 1,
-    "playlists_with_warnings": 58,
+    "entries": 40423,
+    "playlists_with_issues": 2,
+    "playlists_with_warnings": 47,
     "dead_links_published": 4,
     "frozen_legacy_feeds": [],
     "shelf_files": 201,
@@ -337,13 +337,13 @@
       "out_of_order": 0,
       "dead_links": [],
       "epg": {
-        "declared_ids": 14013,
+        "declared_ids": 14019,
         "playlist_ids": 13879,
         "matched_ids": 13879,
         "coverage": 1.0,
-        "ids_with_programmes": 4235,
-        "programme_coverage": 0.3051,
-        "guide_programmes": 59058,
+        "ids_with_programmes": 4444,
+        "programme_coverage": 0.3202,
+        "guide_programmes": 60498,
         "problem": ""
       },
       "issues": [],
@@ -472,13 +472,13 @@
       "out_of_order": 0,
       "dead_links": [],
       "epg": {
-        "declared_ids": 14013,
+        "declared_ids": 14019,
         "playlist_ids": 131,
         "matched_ids": 131,
         "coverage": 1.0,
         "ids_with_programmes": 61,
         "programme_coverage": 0.4656,
-        "guide_programmes": 59058,
+        "guide_programmes": 60498,
         "problem": ""
       },
       "issues": [],
@@ -486,9 +486,9 @@
     },
     {
       "file": "playlists/Priority_Channels.m3u",
-      "entries": 14,
+      "entries": 24,
       "sanctioned_notice": 0,
-      "unique_urls": 14,
+      "unique_urls": 24,
       "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/PremiumTV.xml",
@@ -499,45 +499,52 @@
       "local_guide_files": [
         "EPG/PremiumTV.xml"
       ],
-      "missing_tvg_id": 0,
-      "missing_tvg_id_sample": [],
+      "missing_tvg_id": 4,
+      "missing_tvg_id_sample": [
+        "NFL Network US",
+        "NFL Network US",
+        "NFL Network US",
+        "NFL Network US"
+      ],
       "duplicate_tvg_ids": {
-        "premiumtv.international.metv_toons": [
-          "MeTV Toons (Backup 1)",
-          "MeTV Toons (Backup 2)"
-        ],
         "METV.bd": [
-          "ME TV (Backup 1)"
+          "ME TV"
         ]
       },
       "groups": {
+        "Sports": 8,
+        "Kids": 6,
         "Cartoons": 4,
-        "Kids": 4,
-        "Sports": 2,
-        "Cartoons Backups": 2,
-        "International": 1,
-        "International Backups": 1
+        "International": 2,
+        "United States": 2,
+        "Backup": 1,
+        "Entertainment": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Sports": 2,
-        "Cartoons": 6,
-        "Kids": 4,
-        "International": 2
+        "Sports": 8,
+        "Cartoons": 4,
+        "Kids": 6,
+        "International": 2,
+        "United States": 2,
+        "Backup": 1,
+        "Entertainment": 1
       },
       "out_of_order": 0,
       "dead_links": [],
       "epg": {
-        "declared_ids": 14013,
-        "playlist_ids": 11,
-        "matched_ids": 11,
+        "declared_ids": 14019,
+        "playlist_ids": 19,
+        "matched_ids": 19,
         "coverage": 1.0,
-        "ids_with_programmes": 4,
-        "programme_coverage": 0.3636,
-        "guide_programmes": 59058,
+        "ids_with_programmes": 14,
+        "programme_coverage": 0.7368,
+        "guide_programmes": 60498,
         "problem": ""
       },
-      "issues": [],
+      "issues": [
+        "header has no channel count; 24 channels parsed"
+      ],
       "warnings": []
     },
     {
@@ -636,9 +643,9 @@
         "playlist_ids": 26,
         "matched_ids": 26,
         "coverage": 1.0,
-        "ids_with_programmes": 13,
-        "programme_coverage": 0.5,
-        "guide_programmes": 543,
+        "ids_with_programmes": 16,
+        "programme_coverage": 0.6154,
+        "guide_programmes": 641,
         "problem": ""
       },
       "issues": [],
@@ -686,9 +693,9 @@
         "playlist_ids": 13,
         "matched_ids": 13,
         "coverage": 1.0,
-        "ids_with_programmes": 4,
-        "programme_coverage": 0.3077,
-        "guide_programmes": 95,
+        "ids_with_programmes": 7,
+        "programme_coverage": 0.5385,
+        "guide_programmes": 268,
         "problem": ""
       },
       "issues": [],
@@ -768,15 +775,13 @@
         "playlist_ids": 3,
         "matched_ids": 3,
         "coverage": 1.0,
-        "ids_with_programmes": 0,
-        "programme_coverage": 0.0,
-        "guide_programmes": 0,
+        "ids_with_programmes": 1,
+        "programme_coverage": 0.3333,
+        "guide_programmes": 42,
         "problem": ""
       },
       "issues": [],
-      "warnings": [
-        "the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared"
-      ]
+      "warnings": []
     },
     {
       "file": "playlists/countries/Antigua_and_Barbuda.m3u",
@@ -927,9 +932,9 @@
         "playlist_ids": 97,
         "matched_ids": 97,
         "coverage": 1.0,
-        "ids_with_programmes": 17,
-        "programme_coverage": 0.1753,
-        "guide_programmes": 666,
+        "ids_with_programmes": 20,
+        "programme_coverage": 0.2062,
+        "guide_programmes": 747,
         "problem": ""
       },
       "issues": [],
@@ -974,7 +979,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 3,
         "programme_coverage": 0.75,
-        "guide_programmes": 260,
+        "guide_programmes": 245,
         "problem": ""
       },
       "issues": [],
@@ -1016,7 +1021,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 1,
         "programme_coverage": 0.1667,
-        "guide_programmes": 59,
+        "guide_programmes": 62,
         "problem": ""
       },
       "issues": [],
@@ -1118,9 +1123,9 @@
         "playlist_ids": 195,
         "matched_ids": 195,
         "coverage": 1.0,
-        "ids_with_programmes": 28,
-        "programme_coverage": 0.1436,
-        "guide_programmes": 1954,
+        "ids_with_programmes": 32,
+        "programme_coverage": 0.1641,
+        "guide_programmes": 2415,
         "problem": ""
       },
       "issues": [],
@@ -1213,9 +1218,9 @@
         "playlist_ids": 191,
         "matched_ids": 191,
         "coverage": 1.0,
-        "ids_with_programmes": 20,
-        "programme_coverage": 0.1047,
-        "guide_programmes": 1441,
+        "ids_with_programmes": 38,
+        "programme_coverage": 0.199,
+        "guide_programmes": 2814,
         "problem": ""
       },
       "issues": [],
@@ -1261,9 +1266,9 @@
         "playlist_ids": 15,
         "matched_ids": 15,
         "coverage": 1.0,
-        "ids_with_programmes": 7,
-        "programme_coverage": 0.4667,
-        "guide_programmes": 512,
+        "ids_with_programmes": 5,
+        "programme_coverage": 0.3333,
+        "guide_programmes": 458,
         "problem": ""
       },
       "issues": [],
@@ -1353,15 +1358,13 @@
         "playlist_ids": 5,
         "matched_ids": 5,
         "coverage": 1.0,
-        "ids_with_programmes": 0,
-        "programme_coverage": 0.0,
-        "guide_programmes": 0,
+        "ids_with_programmes": 2,
+        "programme_coverage": 0.4,
+        "guide_programmes": 210,
         "problem": ""
       },
       "issues": [],
-      "warnings": [
-        "the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared"
-      ]
+      "warnings": []
     },
     {
       "file": "playlists/countries/Bangladesh.m3u",
@@ -1494,9 +1497,9 @@
         "playlist_ids": 63,
         "matched_ids": 63,
         "coverage": 1.0,
-        "ids_with_programmes": 1,
-        "programme_coverage": 0.0159,
-        "guide_programmes": 50,
+        "ids_with_programmes": 3,
+        "programme_coverage": 0.0476,
+        "guide_programmes": 63,
         "problem": ""
       },
       "issues": [],
@@ -1586,7 +1589,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 3,
         "programme_coverage": 0.1765,
-        "guide_programmes": 221,
+        "guide_programmes": 229,
         "problem": ""
       },
       "issues": [],
@@ -1648,9 +1651,9 @@
         "playlist_ids": 17,
         "matched_ids": 17,
         "coverage": 1.0,
-        "ids_with_programmes": 2,
-        "programme_coverage": 0.1176,
-        "guide_programmes": 160,
+        "ids_with_programmes": 3,
+        "programme_coverage": 0.1765,
+        "guide_programmes": 233,
         "problem": ""
       },
       "issues": [],
@@ -1732,9 +1735,9 @@
         "playlist_ids": 8,
         "matched_ids": 8,
         "coverage": 1.0,
-        "ids_with_programmes": 1,
-        "programme_coverage": 0.125,
-        "guide_programmes": 80,
+        "ids_with_programmes": 2,
+        "programme_coverage": 0.25,
+        "guide_programmes": 92,
         "problem": ""
       },
       "issues": [],
@@ -1792,9 +1795,9 @@
         "playlist_ids": 40,
         "matched_ids": 40,
         "coverage": 1.0,
-        "ids_with_programmes": 6,
-        "programme_coverage": 0.15,
-        "guide_programmes": 187,
+        "ids_with_programmes": 5,
+        "programme_coverage": 0.125,
+        "guide_programmes": 148,
         "problem": ""
       },
       "issues": [],
@@ -1922,9 +1925,9 @@
         "playlist_ids": 147,
         "matched_ids": 147,
         "coverage": 1.0,
-        "ids_with_programmes": 41,
-        "programme_coverage": 0.2789,
-        "guide_programmes": 2696,
+        "ids_with_programmes": 46,
+        "programme_coverage": 0.3129,
+        "guide_programmes": 2994,
         "problem": ""
       },
       "issues": [],
@@ -1964,7 +1967,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 1,
         "programme_coverage": 0.5,
-        "guide_programmes": 37,
+        "guide_programmes": 35,
         "problem": ""
       },
       "issues": [],
@@ -2020,9 +2023,9 @@
         "playlist_ids": 31,
         "matched_ids": 31,
         "coverage": 1.0,
-        "ids_with_programmes": 16,
-        "programme_coverage": 0.5161,
-        "guide_programmes": 842,
+        "ids_with_programmes": 13,
+        "programme_coverage": 0.4194,
+        "guide_programmes": 788,
         "problem": ""
       },
       "issues": [],
@@ -2104,15 +2107,13 @@
         "playlist_ids": 3,
         "matched_ids": 3,
         "coverage": 1.0,
-        "ids_with_programmes": 0,
-        "programme_coverage": 0.0,
-        "guide_programmes": 0,
+        "ids_with_programmes": 1,
+        "programme_coverage": 0.3333,
+        "guide_programmes": 54,
         "problem": ""
       },
       "issues": [],
-      "warnings": [
-        "the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared"
-      ]
+      "warnings": []
     },
     {
       "file": "playlists/countries/Cambodia.m3u",
@@ -2156,7 +2157,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 1,
         "programme_coverage": 0.0769,
-        "guide_programmes": 52,
+        "guide_programmes": 69,
         "problem": ""
       },
       "issues": [],
@@ -2202,13 +2203,15 @@
         "playlist_ids": 6,
         "matched_ids": 6,
         "coverage": 1.0,
-        "ids_with_programmes": 1,
-        "programme_coverage": 0.1667,
-        "guide_programmes": 25,
+        "ids_with_programmes": 0,
+        "programme_coverage": 0.0,
+        "guide_programmes": 0,
         "problem": ""
       },
       "issues": [],
-      "warnings": []
+      "warnings": [
+        "the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared"
+      ]
     },
     {
       "file": "playlists/countries/Canada.m3u",
@@ -2348,9 +2351,9 @@
         "playlist_ids": 461,
         "matched_ids": 461,
         "coverage": 1.0,
-        "ids_with_programmes": 120,
-        "programme_coverage": 0.2603,
-        "guide_programmes": 6265,
+        "ids_with_programmes": 139,
+        "programme_coverage": 0.3015,
+        "guide_programmes": 7591,
         "problem": ""
       },
       "issues": [],
@@ -2386,15 +2389,13 @@
         "playlist_ids": 1,
         "matched_ids": 1,
         "coverage": 1.0,
-        "ids_with_programmes": 0,
-        "programme_coverage": 0.0,
-        "guide_programmes": 0,
+        "ids_with_programmes": 1,
+        "programme_coverage": 1.0,
+        "guide_programmes": 46,
         "problem": ""
       },
       "issues": [],
-      "warnings": [
-        "the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared"
-      ]
+      "warnings": []
     },
     {
       "file": "playlists/countries/Caribbean_Netherlands.m3u",
@@ -2590,9 +2591,9 @@
         "playlist_ids": 133,
         "matched_ids": 133,
         "coverage": 1.0,
-        "ids_with_programmes": 11,
-        "programme_coverage": 0.0827,
-        "guide_programmes": 430,
+        "ids_with_programmes": 14,
+        "programme_coverage": 0.1053,
+        "guide_programmes": 568,
         "problem": ""
       },
       "issues": [],
@@ -2679,9 +2680,9 @@
         "playlist_ids": 63,
         "matched_ids": 63,
         "coverage": 1.0,
-        "ids_with_programmes": 11,
-        "programme_coverage": 0.1746,
-        "guide_programmes": 1038,
+        "ids_with_programmes": 15,
+        "programme_coverage": 0.2381,
+        "guide_programmes": 1259,
         "problem": ""
       },
       "issues": [],
@@ -2843,9 +2844,9 @@
         "playlist_ids": 26,
         "matched_ids": 26,
         "coverage": 1.0,
-        "ids_with_programmes": 8,
-        "programme_coverage": 0.3077,
-        "guide_programmes": 422,
+        "ids_with_programmes": 4,
+        "programme_coverage": 0.1538,
+        "guide_programmes": 285,
         "problem": ""
       },
       "issues": [],
@@ -2887,9 +2888,9 @@
         "playlist_ids": 8,
         "matched_ids": 8,
         "coverage": 1.0,
-        "ids_with_programmes": 1,
-        "programme_coverage": 0.125,
-        "guide_programmes": 93,
+        "ids_with_programmes": 4,
+        "programme_coverage": 0.5,
+        "guide_programmes": 284,
         "problem": ""
       },
       "issues": [],
@@ -2984,7 +2985,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 3,
         "programme_coverage": 0.25,
-        "guide_programmes": 123,
+        "guide_programmes": 164,
         "problem": ""
       },
       "issues": [],
@@ -3069,9 +3070,9 @@
         "playlist_ids": 101,
         "matched_ids": 101,
         "coverage": 1.0,
-        "ids_with_programmes": 80,
-        "programme_coverage": 0.7921,
-        "guide_programmes": 5498,
+        "ids_with_programmes": 77,
+        "programme_coverage": 0.7624,
+        "guide_programmes": 5643,
         "problem": ""
       },
       "issues": [],
@@ -3155,7 +3156,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 6,
         "programme_coverage": 0.8571,
-        "guide_programmes": 385,
+        "guide_programmes": 389,
         "problem": ""
       },
       "issues": [],
@@ -3229,9 +3230,9 @@
         "playlist_ids": 133,
         "matched_ids": 133,
         "coverage": 1.0,
-        "ids_with_programmes": 17,
-        "programme_coverage": 0.1278,
-        "guide_programmes": 623,
+        "ids_with_programmes": 15,
+        "programme_coverage": 0.1128,
+        "guide_programmes": 644,
         "problem": ""
       },
       "issues": [],
@@ -3287,9 +3288,9 @@
         "playlist_ids": 35,
         "matched_ids": 35,
         "coverage": 1.0,
-        "ids_with_programmes": 7,
-        "programme_coverage": 0.2,
-        "guide_programmes": 365,
+        "ids_with_programmes": 6,
+        "programme_coverage": 0.1714,
+        "guide_programmes": 360,
         "problem": ""
       },
       "issues": [],
@@ -3339,9 +3340,9 @@
         "playlist_ids": 27,
         "matched_ids": 27,
         "coverage": 1.0,
-        "ids_with_programmes": 13,
-        "programme_coverage": 0.4815,
-        "guide_programmes": 595,
+        "ids_with_programmes": 16,
+        "programme_coverage": 0.5926,
+        "guide_programmes": 872,
         "problem": ""
       },
       "issues": [],
@@ -3537,7 +3538,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 8,
         "programme_coverage": 0.5,
-        "guide_programmes": 257,
+        "guide_programmes": 298,
         "problem": ""
       },
       "issues": [],
@@ -3573,15 +3574,13 @@
         "playlist_ids": 1,
         "matched_ids": 1,
         "coverage": 1.0,
-        "ids_with_programmes": 0,
-        "programme_coverage": 0.0,
-        "guide_programmes": 0,
+        "ids_with_programmes": 1,
+        "programme_coverage": 1.0,
+        "guide_programmes": 1,
         "problem": ""
       },
       "issues": [],
-      "warnings": [
-        "the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared"
-      ]
+      "warnings": []
     },
     {
       "file": "playlists/countries/Faroe_Islands.m3u",
@@ -3719,7 +3718,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 13,
         "programme_coverage": 0.4815,
-        "guide_programmes": 818,
+        "guide_programmes": 822,
         "problem": ""
       },
       "issues": [],
@@ -3867,9 +3866,9 @@
         "playlist_ids": 495,
         "matched_ids": 495,
         "coverage": 1.0,
-        "ids_with_programmes": 141,
-        "programme_coverage": 0.2848,
-        "guide_programmes": 9536,
+        "ids_with_programmes": 163,
+        "programme_coverage": 0.3293,
+        "guide_programmes": 11077,
         "problem": ""
       },
       "issues": [],
@@ -3961,9 +3960,9 @@
         "playlist_ids": 12,
         "matched_ids": 12,
         "coverage": 1.0,
-        "ids_with_programmes": 7,
-        "programme_coverage": 0.5833,
-        "guide_programmes": 598,
+        "ids_with_programmes": 8,
+        "programme_coverage": 0.6667,
+        "guide_programmes": 711,
         "problem": ""
       },
       "issues": [],
@@ -4101,9 +4100,9 @@
         "playlist_ids": 505,
         "matched_ids": 505,
         "coverage": 1.0,
-        "ids_with_programmes": 126,
-        "programme_coverage": 0.2495,
-        "guide_programmes": 7240,
+        "ids_with_programmes": 198,
+        "programme_coverage": 0.3921,
+        "guide_programmes": 11126,
         "problem": ""
       },
       "issues": [],
@@ -4225,9 +4224,9 @@
         "playlist_ids": 43,
         "matched_ids": 43,
         "coverage": 1.0,
-        "ids_with_programmes": 27,
-        "programme_coverage": 0.6279,
-        "guide_programmes": 953,
+        "ids_with_programmes": 25,
+        "programme_coverage": 0.5814,
+        "guide_programmes": 1088,
         "problem": ""
       },
       "issues": [],
@@ -4359,7 +4358,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 2,
         "programme_coverage": 0.1538,
-        "guide_programmes": 68,
+        "guide_programmes": 61,
         "problem": ""
       },
       "issues": [],
@@ -4556,7 +4555,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 8,
         "programme_coverage": 0.1951,
-        "guide_programmes": 397,
+        "guide_programmes": 412,
         "problem": ""
       },
       "issues": [],
@@ -4611,7 +4610,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 6,
         "programme_coverage": 0.6,
-        "guide_programmes": 366,
+        "guide_programmes": 362,
         "problem": ""
       },
       "issues": [],
@@ -4675,9 +4674,9 @@
         "playlist_ids": 97,
         "matched_ids": 97,
         "coverage": 1.0,
-        "ids_with_programmes": 76,
-        "programme_coverage": 0.7835,
-        "guide_programmes": 5275,
+        "ids_with_programmes": 69,
+        "programme_coverage": 0.7113,
+        "guide_programmes": 4876,
         "problem": ""
       },
       "issues": [],
@@ -4717,7 +4716,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 2,
         "programme_coverage": 0.6667,
-        "guide_programmes": 101,
+        "guide_programmes": 92,
         "problem": ""
       },
       "issues": [],
@@ -4859,9 +4858,9 @@
         "playlist_ids": 958,
         "matched_ids": 958,
         "coverage": 1.0,
-        "ids_with_programmes": 537,
-        "programme_coverage": 0.5605,
-        "guide_programmes": 36775,
+        "ids_with_programmes": 476,
+        "programme_coverage": 0.4969,
+        "guide_programmes": 34693,
         "problem": ""
       },
       "issues": [],
@@ -4926,7 +4925,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 46,
         "programme_coverage": 0.5055,
-        "guide_programmes": 3420,
+        "guide_programmes": 3268,
         "problem": ""
       },
       "issues": [],
@@ -5129,9 +5128,9 @@
         "playlist_ids": 2247,
         "matched_ids": 2247,
         "coverage": 1.0,
-        "ids_with_programmes": 474,
-        "programme_coverage": 0.2109,
-        "guide_programmes": 16579,
+        "ids_with_programmes": 716,
+        "programme_coverage": 0.3186,
+        "guide_programmes": 20759,
         "problem": ""
       },
       "issues": [],
@@ -5199,9 +5198,9 @@
         "playlist_ids": 84,
         "matched_ids": 84,
         "coverage": 1.0,
-        "ids_with_programmes": 4,
-        "programme_coverage": 0.0476,
-        "guide_programmes": 288,
+        "ids_with_programmes": 2,
+        "programme_coverage": 0.0238,
+        "guide_programmes": 208,
         "problem": ""
       },
       "issues": [],
@@ -5286,9 +5285,9 @@
         "playlist_ids": 51,
         "matched_ids": 51,
         "coverage": 1.0,
-        "ids_with_programmes": 7,
-        "programme_coverage": 0.1373,
-        "guide_programmes": 173,
+        "ids_with_programmes": 9,
+        "programme_coverage": 0.1765,
+        "guide_programmes": 482,
         "problem": ""
       },
       "issues": [],
@@ -5346,9 +5345,9 @@
         "playlist_ids": 22,
         "matched_ids": 22,
         "coverage": 1.0,
-        "ids_with_programmes": 11,
-        "programme_coverage": 0.5,
-        "guide_programmes": 589,
+        "ids_with_programmes": 14,
+        "programme_coverage": 0.6364,
+        "guide_programmes": 729,
         "problem": ""
       },
       "issues": [],
@@ -5422,9 +5421,9 @@
         "playlist_ids": 86,
         "matched_ids": 86,
         "coverage": 1.0,
-        "ids_with_programmes": 55,
-        "programme_coverage": 0.6395,
-        "guide_programmes": 3515,
+        "ids_with_programmes": 48,
+        "programme_coverage": 0.5581,
+        "guide_programmes": 3052,
         "problem": ""
       },
       "issues": [],
@@ -5567,9 +5566,9 @@
         "playlist_ids": 612,
         "matched_ids": 612,
         "coverage": 1.0,
-        "ids_with_programmes": 77,
-        "programme_coverage": 0.1258,
-        "guide_programmes": 5771,
+        "ids_with_programmes": 98,
+        "programme_coverage": 0.1601,
+        "guide_programmes": 6730,
         "problem": ""
       },
       "issues": [],
@@ -5613,7 +5612,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 1,
         "programme_coverage": 0.125,
-        "guide_programmes": 14,
+        "guide_programmes": 17,
         "problem": ""
       },
       "issues": [],
@@ -5653,9 +5652,9 @@
         "playlist_ids": 5,
         "matched_ids": 5,
         "coverage": 1.0,
-        "ids_with_programmes": 2,
-        "programme_coverage": 0.4,
-        "guide_programmes": 130,
+        "ids_with_programmes": 1,
+        "programme_coverage": 0.2,
+        "guide_programmes": 80,
         "problem": ""
       },
       "issues": [],
@@ -5711,9 +5710,9 @@
         "playlist_ids": 15,
         "matched_ids": 15,
         "coverage": 1.0,
-        "ids_with_programmes": 8,
-        "programme_coverage": 0.5333,
-        "guide_programmes": 830,
+        "ids_with_programmes": 10,
+        "programme_coverage": 0.6667,
+        "guide_programmes": 1025,
         "problem": ""
       },
       "issues": [],
@@ -5767,9 +5766,9 @@
         "playlist_ids": 16,
         "matched_ids": 16,
         "coverage": 1.0,
-        "ids_with_programmes": 1,
-        "programme_coverage": 0.0625,
-        "guide_programmes": 52,
+        "ids_with_programmes": 4,
+        "programme_coverage": 0.25,
+        "guide_programmes": 264,
         "problem": ""
       },
       "issues": [],
@@ -5821,7 +5820,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 6,
         "programme_coverage": 0.6,
-        "guide_programmes": 365,
+        "guide_programmes": 416,
         "problem": ""
       },
       "issues": [],
@@ -5868,9 +5867,9 @@
         "playlist_ids": 6,
         "matched_ids": 6,
         "coverage": 1.0,
-        "ids_with_programmes": 1,
-        "programme_coverage": 0.1667,
-        "guide_programmes": 23,
+        "ids_with_programmes": 3,
+        "programme_coverage": 0.5,
+        "guide_programmes": 10,
         "problem": ""
       },
       "issues": [],
@@ -5910,9 +5909,9 @@
         "playlist_ids": 7,
         "matched_ids": 7,
         "coverage": 1.0,
-        "ids_with_programmes": 7,
-        "programme_coverage": 1.0,
-        "guide_programmes": 556,
+        "ids_with_programmes": 2,
+        "programme_coverage": 0.2857,
+        "guide_programmes": 112,
         "problem": ""
       },
       "issues": [],
@@ -5966,15 +5965,13 @@
         "playlist_ids": 13,
         "matched_ids": 13,
         "coverage": 1.0,
-        "ids_with_programmes": 0,
-        "programme_coverage": 0.0,
-        "guide_programmes": 0,
+        "ids_with_programmes": 1,
+        "programme_coverage": 0.0769,
+        "guide_programmes": 105,
         "problem": ""
       },
       "issues": [],
-      "warnings": [
-        "the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared"
-      ]
+      "warnings": []
     },
     {
       "file": "playlists/countries/Kyrgyzstan.m3u",
@@ -6157,7 +6154,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 4,
         "programme_coverage": 0.4,
-        "guide_programmes": 254,
+        "guide_programmes": 247,
         "problem": ""
       },
       "issues": [],
@@ -6209,9 +6206,9 @@
         "playlist_ids": 26,
         "matched_ids": 26,
         "coverage": 1.0,
-        "ids_with_programmes": 4,
-        "programme_coverage": 0.1538,
-        "guide_programmes": 135,
+        "ids_with_programmes": 7,
+        "programme_coverage": 0.2692,
+        "guide_programmes": 279,
         "problem": ""
       },
       "issues": [],
@@ -6257,15 +6254,13 @@
         "playlist_ids": 4,
         "matched_ids": 4,
         "coverage": 1.0,
-        "ids_with_programmes": 0,
-        "programme_coverage": 0.0,
-        "guide_programmes": 0,
+        "ids_with_programmes": 1,
+        "programme_coverage": 0.25,
+        "guide_programmes": 76,
         "problem": ""
       },
       "issues": [],
-      "warnings": [
-        "the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared"
-      ]
+      "warnings": []
     },
     {
       "file": "playlists/countries/Lithuania.m3u",
@@ -6310,7 +6305,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 7,
         "programme_coverage": 0.875,
-        "guide_programmes": 370,
+        "guide_programmes": 320,
         "problem": ""
       },
       "issues": [],
@@ -6360,9 +6355,9 @@
         "playlist_ids": 12,
         "matched_ids": 12,
         "coverage": 1.0,
-        "ids_with_programmes": 2,
-        "programme_coverage": 0.1667,
-        "guide_programmes": 111,
+        "ids_with_programmes": 3,
+        "programme_coverage": 0.25,
+        "guide_programmes": 117,
         "problem": ""
       },
       "issues": [],
@@ -6486,7 +6481,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 4,
         "programme_coverage": 0.6667,
-        "guide_programmes": 363,
+        "guide_programmes": 369,
         "problem": ""
       },
       "issues": [],
@@ -6528,7 +6523,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 1,
         "programme_coverage": 0.2,
-        "guide_programmes": 51,
+        "guide_programmes": 48,
         "problem": ""
       },
       "issues": [],
@@ -6610,9 +6605,9 @@
         "playlist_ids": 9,
         "matched_ids": 9,
         "coverage": 1.0,
-        "ids_with_programmes": 5,
-        "programme_coverage": 0.5556,
-        "guide_programmes": 335,
+        "ids_with_programmes": 3,
+        "programme_coverage": 0.3333,
+        "guide_programmes": 237,
         "problem": ""
       },
       "issues": [],
@@ -6652,15 +6647,13 @@
         "playlist_ids": 3,
         "matched_ids": 3,
         "coverage": 1.0,
-        "ids_with_programmes": 0,
-        "programme_coverage": 0.0,
-        "guide_programmes": 0,
+        "ids_with_programmes": 1,
+        "programme_coverage": 0.3333,
+        "guide_programmes": 67,
         "problem": ""
       },
       "issues": [],
-      "warnings": [
-        "the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared"
-      ]
+      "warnings": []
     },
     {
       "file": "playlists/countries/Mexico.m3u",
@@ -6767,9 +6760,9 @@
         "playlist_ids": 213,
         "matched_ids": 213,
         "coverage": 1.0,
-        "ids_with_programmes": 26,
-        "programme_coverage": 0.1221,
-        "guide_programmes": 1327,
+        "ids_with_programmes": 30,
+        "programme_coverage": 0.1408,
+        "guide_programmes": 1535,
         "problem": ""
       },
       "issues": [],
@@ -6825,9 +6818,9 @@
         "playlist_ids": 18,
         "matched_ids": 18,
         "coverage": 1.0,
-        "ids_with_programmes": 6,
-        "programme_coverage": 0.3333,
-        "guide_programmes": 231,
+        "ids_with_programmes": 5,
+        "programme_coverage": 0.2778,
+        "guide_programmes": 222,
         "problem": ""
       },
       "issues": [],
@@ -6869,7 +6862,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 1,
         "programme_coverage": 0.3333,
-        "guide_programmes": 40,
+        "guide_programmes": 61,
         "problem": ""
       },
       "issues": [],
@@ -6973,9 +6966,9 @@
         "playlist_ids": 66,
         "matched_ids": 66,
         "coverage": 1.0,
-        "ids_with_programmes": 3,
-        "programme_coverage": 0.0455,
-        "guide_programmes": 117,
+        "ids_with_programmes": 2,
+        "programme_coverage": 0.0303,
+        "guide_programmes": 105,
         "problem": ""
       },
       "issues": [],
@@ -7013,9 +7006,9 @@
         "playlist_ids": 9,
         "matched_ids": 9,
         "coverage": 1.0,
-        "ids_with_programmes": 3,
-        "programme_coverage": 0.3333,
-        "guide_programmes": 227,
+        "ids_with_programmes": 5,
+        "programme_coverage": 0.5556,
+        "guide_programmes": 470,
         "problem": ""
       },
       "issues": [],
@@ -7068,9 +7061,9 @@
         "playlist_ids": 14,
         "matched_ids": 14,
         "coverage": 1.0,
-        "ids_with_programmes": 9,
-        "programme_coverage": 0.6429,
-        "guide_programmes": 386,
+        "ids_with_programmes": 4,
+        "programme_coverage": 0.2857,
+        "guide_programmes": 295,
         "problem": ""
       },
       "issues": [],
@@ -7112,13 +7105,15 @@
         "playlist_ids": 7,
         "matched_ids": 7,
         "coverage": 1.0,
-        "ids_with_programmes": 1,
-        "programme_coverage": 0.1429,
-        "guide_programmes": 44,
+        "ids_with_programmes": 0,
+        "programme_coverage": 0.0,
+        "guide_programmes": 0,
         "problem": ""
       },
       "issues": [],
-      "warnings": []
+      "warnings": [
+        "the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared"
+      ]
     },
     {
       "file": "playlists/countries/Myanmar.m3u",
@@ -7166,13 +7161,15 @@
         "playlist_ids": 13,
         "matched_ids": 13,
         "coverage": 1.0,
-        "ids_with_programmes": 1,
-        "programme_coverage": 0.0769,
-        "guide_programmes": 16,
+        "ids_with_programmes": 0,
+        "programme_coverage": 0.0,
+        "guide_programmes": 0,
         "problem": ""
       },
       "issues": [],
-      "warnings": []
+      "warnings": [
+        "the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared"
+      ]
     },
     {
       "file": "playlists/countries/Namibia.m3u",
@@ -7271,7 +7268,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 2,
         "programme_coverage": 0.2,
-        "guide_programmes": 30,
+        "guide_programmes": 26,
         "problem": ""
       },
       "issues": [
@@ -7390,9 +7387,9 @@
         "playlist_ids": 125,
         "matched_ids": 125,
         "coverage": 1.0,
-        "ids_with_programmes": 51,
-        "programme_coverage": 0.408,
-        "guide_programmes": 3676,
+        "ids_with_programmes": 64,
+        "programme_coverage": 0.512,
+        "guide_programmes": 4690,
         "problem": ""
       },
       "issues": [],
@@ -7450,7 +7447,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 6,
         "programme_coverage": 0.8571,
-        "guide_programmes": 321,
+        "guide_programmes": 319,
         "problem": ""
       },
       "issues": [],
@@ -7492,7 +7489,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 1,
         "programme_coverage": 0.3333,
-        "guide_programmes": 42,
+        "guide_programmes": 27,
         "problem": ""
       },
       "issues": [],
@@ -7543,9 +7540,9 @@
         "playlist_ids": 29,
         "matched_ids": 29,
         "coverage": 1.0,
-        "ids_with_programmes": 2,
-        "programme_coverage": 0.069,
-        "guide_programmes": 109,
+        "ids_with_programmes": 3,
+        "programme_coverage": 0.1034,
+        "guide_programmes": 155,
         "problem": ""
       },
       "issues": [],
@@ -7627,9 +7624,9 @@
         "playlist_ids": 8,
         "matched_ids": 8,
         "coverage": 1.0,
-        "ids_with_programmes": 4,
-        "programme_coverage": 0.5,
-        "guide_programmes": 183,
+        "ids_with_programmes": 5,
+        "programme_coverage": 0.625,
+        "guide_programmes": 184,
         "problem": ""
       },
       "issues": [],
@@ -7691,9 +7688,9 @@
         "playlist_ids": 12,
         "matched_ids": 12,
         "coverage": 1.0,
-        "ids_with_programmes": 6,
-        "programme_coverage": 0.5,
-        "guide_programmes": 461,
+        "ids_with_programmes": 7,
+        "programme_coverage": 0.5833,
+        "guide_programmes": 506,
         "problem": ""
       },
       "issues": [],
@@ -7737,15 +7734,13 @@
         "playlist_ids": 7,
         "matched_ids": 7,
         "coverage": 1.0,
-        "ids_with_programmes": 0,
-        "programme_coverage": 0.0,
-        "guide_programmes": 0,
+        "ids_with_programmes": 2,
+        "programme_coverage": 0.2857,
+        "guide_programmes": 209,
         "problem": ""
       },
       "issues": [],
-      "warnings": [
-        "the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared"
-      ]
+      "warnings": []
     },
     {
       "file": "playlists/countries/Pakistan.m3u",
@@ -7822,7 +7817,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 6,
         "programme_coverage": 0.24,
-        "guide_programmes": 413,
+        "guide_programmes": 371,
         "problem": ""
       },
       "issues": [],
@@ -7872,15 +7867,13 @@
         "playlist_ids": 12,
         "matched_ids": 12,
         "coverage": 1.0,
-        "ids_with_programmes": 0,
-        "programme_coverage": 0.0,
-        "guide_programmes": 0,
+        "ids_with_programmes": 3,
+        "programme_coverage": 0.25,
+        "guide_programmes": 227,
         "problem": ""
       },
       "issues": [],
-      "warnings": [
-        "the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared"
-      ]
+      "warnings": []
     },
     {
       "file": "playlists/countries/Panama.m3u",
@@ -8018,7 +8011,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 2,
         "programme_coverage": 0.0833,
-        "guide_programmes": 91,
+        "guide_programmes": 98,
         "problem": ""
       },
       "issues": [],
@@ -8104,9 +8097,9 @@
         "playlist_ids": 107,
         "matched_ids": 107,
         "coverage": 1.0,
-        "ids_with_programmes": 10,
-        "programme_coverage": 0.0935,
-        "guide_programmes": 514,
+        "ids_with_programmes": 11,
+        "programme_coverage": 0.1028,
+        "guide_programmes": 585,
         "problem": ""
       },
       "issues": [],
@@ -8156,7 +8149,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 8,
         "programme_coverage": 0.5714,
-        "guide_programmes": 311,
+        "guide_programmes": 304,
         "problem": ""
       },
       "issues": [],
@@ -8274,9 +8267,9 @@
         "playlist_ids": 122,
         "matched_ids": 122,
         "coverage": 1.0,
-        "ids_with_programmes": 81,
-        "programme_coverage": 0.6639,
-        "guide_programmes": 5234,
+        "ids_with_programmes": 75,
+        "programme_coverage": 0.6148,
+        "guide_programmes": 4927,
         "problem": ""
       },
       "issues": [],
@@ -8384,9 +8377,9 @@
         "playlist_ids": 53,
         "matched_ids": 53,
         "coverage": 1.0,
-        "ids_with_programmes": 20,
-        "programme_coverage": 0.3774,
-        "guide_programmes": 1088,
+        "ids_with_programmes": 22,
+        "programme_coverage": 0.4151,
+        "guide_programmes": 1196,
         "problem": ""
       },
       "issues": [],
@@ -8445,7 +8438,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 1,
         "programme_coverage": 0.05,
-        "guide_programmes": 33,
+        "guide_programmes": 31,
         "problem": ""
       },
       "issues": [],
@@ -8550,9 +8543,9 @@
         "playlist_ids": 63,
         "matched_ids": 63,
         "coverage": 1.0,
-        "ids_with_programmes": 35,
-        "programme_coverage": 0.5556,
-        "guide_programmes": 1741,
+        "ids_with_programmes": 40,
+        "programme_coverage": 0.6349,
+        "guide_programmes": 2530,
         "problem": ""
       },
       "issues": [],
@@ -8647,9 +8640,9 @@
         "playlist_ids": 162,
         "matched_ids": 162,
         "coverage": 1.0,
-        "ids_with_programmes": 81,
-        "programme_coverage": 0.5,
-        "guide_programmes": 4414,
+        "ids_with_programmes": 80,
+        "programme_coverage": 0.4938,
+        "guide_programmes": 4398,
         "problem": ""
       },
       "issues": [],
@@ -8788,9 +8781,9 @@
         "playlist_ids": 304,
         "matched_ids": 304,
         "coverage": 1.0,
-        "ids_with_programmes": 57,
-        "programme_coverage": 0.1875,
-        "guide_programmes": 4002,
+        "ids_with_programmes": 37,
+        "programme_coverage": 0.1217,
+        "guide_programmes": 2813,
         "problem": ""
       },
       "issues": [],
@@ -8828,15 +8821,13 @@
         "playlist_ids": 5,
         "matched_ids": 5,
         "coverage": 1.0,
-        "ids_with_programmes": 0,
-        "programme_coverage": 0.0,
-        "guide_programmes": 0,
+        "ids_with_programmes": 2,
+        "programme_coverage": 0.4,
+        "guide_programmes": 116,
         "problem": ""
       },
       "issues": [],
-      "warnings": [
-        "the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared"
-      ]
+      "warnings": []
     },
     {
       "file": "playlists/countries/Saint_Kitts_and_Nevis.m3u",
@@ -9008,9 +8999,9 @@
         "playlist_ids": 56,
         "matched_ids": 56,
         "coverage": 1.0,
-        "ids_with_programmes": 13,
-        "programme_coverage": 0.2321,
-        "guide_programmes": 447,
+        "ids_with_programmes": 16,
+        "programme_coverage": 0.2857,
+        "guide_programmes": 773,
         "problem": ""
       },
       "issues": [],
@@ -9050,15 +9041,13 @@
         "playlist_ids": 4,
         "matched_ids": 4,
         "coverage": 1.0,
-        "ids_with_programmes": 0,
-        "programme_coverage": 0.0,
-        "guide_programmes": 0,
+        "ids_with_programmes": 1,
+        "programme_coverage": 0.25,
+        "guide_programmes": 95,
         "problem": ""
       },
       "issues": [],
-      "warnings": [
-        "the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared"
-      ]
+      "warnings": []
     },
     {
       "file": "playlists/countries/Serbia.m3u",
@@ -9105,9 +9094,9 @@
         "playlist_ids": 28,
         "matched_ids": 28,
         "coverage": 1.0,
-        "ids_with_programmes": 12,
-        "programme_coverage": 0.4286,
-        "guide_programmes": 688,
+        "ids_with_programmes": 14,
+        "programme_coverage": 0.5,
+        "guide_programmes": 908,
         "problem": ""
       },
       "issues": [],
@@ -9219,9 +9208,9 @@
         "playlist_ids": 22,
         "matched_ids": 22,
         "coverage": 1.0,
-        "ids_with_programmes": 10,
-        "programme_coverage": 0.4545,
-        "guide_programmes": 877,
+        "ids_with_programmes": 9,
+        "programme_coverage": 0.4091,
+        "guide_programmes": 669,
         "problem": ""
       },
       "issues": [],
@@ -9339,9 +9328,9 @@
         "playlist_ids": 47,
         "matched_ids": 47,
         "coverage": 1.0,
-        "ids_with_programmes": 20,
-        "programme_coverage": 0.4255,
-        "guide_programmes": 1311,
+        "ids_with_programmes": 19,
+        "programme_coverage": 0.4043,
+        "guide_programmes": 1341,
         "problem": ""
       },
       "issues": [],
@@ -9379,9 +9368,9 @@
         "playlist_ids": 4,
         "matched_ids": 4,
         "coverage": 1.0,
-        "ids_with_programmes": 4,
-        "programme_coverage": 1.0,
-        "guide_programmes": 192,
+        "ids_with_programmes": 2,
+        "programme_coverage": 0.5,
+        "guide_programmes": 180,
         "problem": ""
       },
       "issues": [],
@@ -9477,7 +9466,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 8,
         "programme_coverage": 0.4706,
-        "guide_programmes": 315,
+        "guide_programmes": 299,
         "problem": ""
       },
       "issues": [],
@@ -9577,9 +9566,9 @@
         "playlist_ids": 205,
         "matched_ids": 205,
         "coverage": 1.0,
-        "ids_with_programmes": 19,
-        "programme_coverage": 0.0927,
-        "guide_programmes": 956,
+        "ids_with_programmes": 11,
+        "programme_coverage": 0.0537,
+        "guide_programmes": 814,
         "problem": ""
       },
       "issues": [],
@@ -9617,7 +9606,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 1,
         "programme_coverage": 1.0,
-        "guide_programmes": 6,
+        "guide_programmes": 4,
         "problem": ""
       },
       "issues": [],
@@ -9762,9 +9751,9 @@
         "playlist_ids": 467,
         "matched_ids": 467,
         "coverage": 1.0,
-        "ids_with_programmes": 67,
-        "programme_coverage": 0.1435,
-        "guide_programmes": 3680,
+        "ids_with_programmes": 84,
+        "programme_coverage": 0.1799,
+        "guide_programmes": 4492,
         "problem": ""
       },
       "issues": [],
@@ -9806,7 +9795,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 1,
         "programme_coverage": 0.1429,
-        "guide_programmes": 14,
+        "guide_programmes": 10,
         "problem": ""
       },
       "issues": [],
@@ -9850,15 +9839,13 @@
         "playlist_ids": 3,
         "matched_ids": 3,
         "coverage": 1.0,
-        "ids_with_programmes": 0,
-        "programme_coverage": 0.0,
-        "guide_programmes": 0,
+        "ids_with_programmes": 1,
+        "programme_coverage": 0.3333,
+        "guide_programmes": 45,
         "problem": ""
       },
       "issues": [],
-      "warnings": [
-        "the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared"
-      ]
+      "warnings": []
     },
     {
       "file": "playlists/countries/Suriname.m3u",
@@ -9958,9 +9945,9 @@
         "playlist_ids": 287,
         "matched_ids": 287,
         "coverage": 1.0,
-        "ids_with_programmes": 171,
-        "programme_coverage": 0.5958,
-        "guide_programmes": 5237,
+        "ids_with_programmes": 30,
+        "programme_coverage": 0.1045,
+        "guide_programmes": 1246,
         "problem": ""
       },
       "issues": [],
@@ -10040,9 +10027,9 @@
         "playlist_ids": 218,
         "matched_ids": 218,
         "coverage": 1.0,
-        "ids_with_programmes": 15,
-        "programme_coverage": 0.0688,
-        "guide_programmes": 1020,
+        "ids_with_programmes": 36,
+        "programme_coverage": 0.1651,
+        "guide_programmes": 2095,
         "problem": ""
       },
       "issues": [],
@@ -10089,9 +10076,9 @@
         "playlist_ids": 11,
         "matched_ids": 11,
         "coverage": 1.0,
-        "ids_with_programmes": 1,
-        "programme_coverage": 0.0909,
-        "guide_programmes": 8,
+        "ids_with_programmes": 3,
+        "programme_coverage": 0.2727,
+        "guide_programmes": 122,
         "problem": ""
       },
       "issues": [],
@@ -10141,7 +10128,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 2,
         "programme_coverage": 0.1053,
-        "guide_programmes": 163,
+        "guide_programmes": 154,
         "problem": ""
       },
       "issues": [],
@@ -10179,7 +10166,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 1,
         "programme_coverage": 0.3333,
-        "guide_programmes": 53,
+        "guide_programmes": 55,
         "problem": ""
       },
       "issues": [],
@@ -10277,7 +10264,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 4,
         "programme_coverage": 0.0656,
-        "guide_programmes": 230,
+        "guide_programmes": 253,
         "problem": ""
       },
       "issues": [],
@@ -10369,7 +10356,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 1,
         "programme_coverage": 0.1667,
-        "guide_programmes": 36,
+        "guide_programmes": 38,
         "problem": ""
       },
       "issues": [],
@@ -10411,9 +10398,9 @@
         "playlist_ids": 9,
         "matched_ids": 9,
         "coverage": 1.0,
-        "ids_with_programmes": 1,
-        "programme_coverage": 0.1111,
-        "guide_programmes": 8,
+        "ids_with_programmes": 2,
+        "programme_coverage": 0.2222,
+        "guide_programmes": 66,
         "problem": ""
       },
       "issues": [],
@@ -10529,9 +10516,9 @@
         "playlist_ids": 150,
         "matched_ids": 150,
         "coverage": 1.0,
-        "ids_with_programmes": 72,
-        "programme_coverage": 0.48,
-        "guide_programmes": 4201,
+        "ids_with_programmes": 68,
+        "programme_coverage": 0.4533,
+        "guide_programmes": 4183,
         "problem": ""
       },
       "issues": [],
@@ -10760,9 +10747,9 @@
         "playlist_ids": 569,
         "matched_ids": 569,
         "coverage": 1.0,
-        "ids_with_programmes": 100,
-        "programme_coverage": 0.1757,
-        "guide_programmes": 8457,
+        "ids_with_programmes": 109,
+        "programme_coverage": 0.1916,
+        "guide_programmes": 7611,
         "problem": ""
       },
       "issues": [],
@@ -10936,13 +10923,13 @@
       "out_of_order": 0,
       "dead_links": [],
       "epg": {
-        "declared_ids": 2583,
+        "declared_ids": 2579,
         "playlist_ids": 2579,
         "matched_ids": 2579,
         "coverage": 1.0,
-        "ids_with_programmes": 1269,
-        "programme_coverage": 0.4921,
-        "guide_programmes": 54900,
+        "ids_with_programmes": 1250,
+        "programme_coverage": 0.4847,
+        "guide_programmes": 51054,
         "problem": ""
       },
       "issues": [],
@@ -10982,9 +10969,9 @@
         "playlist_ids": 11,
         "matched_ids": 11,
         "coverage": 1.0,
-        "ids_with_programmes": 1,
-        "programme_coverage": 0.0909,
-        "guide_programmes": 71,
+        "ids_with_programmes": 2,
+        "programme_coverage": 0.1818,
+        "guide_programmes": 68,
         "problem": ""
       },
       "issues": [],
@@ -11066,9 +11053,9 @@
         "playlist_ids": 76,
         "matched_ids": 76,
         "coverage": 1.0,
-        "ids_with_programmes": 20,
-        "programme_coverage": 0.2632,
-        "guide_programmes": 1185,
+        "ids_with_programmes": 23,
+        "programme_coverage": 0.3026,
+        "guide_programmes": 1713,
         "problem": ""
       },
       "issues": [],
@@ -11160,9 +11147,9 @@
         "playlist_ids": 61,
         "matched_ids": 61,
         "coverage": 1.0,
-        "ids_with_programmes": 27,
-        "programme_coverage": 0.4426,
-        "guide_programmes": 1663,
+        "ids_with_programmes": 20,
+        "programme_coverage": 0.3279,
+        "guide_programmes": 1363,
         "problem": ""
       },
       "issues": [],
@@ -11253,9 +11240,9 @@
         "playlist_ids": 22,
         "matched_ids": 22,
         "coverage": 1.0,
-        "ids_with_programmes": 17,
-        "programme_coverage": 0.7727,
-        "guide_programmes": 738,
+        "ids_with_programmes": 15,
+        "programme_coverage": 0.6818,
+        "guide_programmes": 603,
         "problem": ""
       },
       "issues": [],
@@ -11355,9 +11342,9 @@
         "playlist_ids": 38,
         "matched_ids": 38,
         "coverage": 1.0,
-        "ids_with_programmes": 10,
-        "programme_coverage": 0.2632,
-        "guide_programmes": 812,
+        "ids_with_programmes": 5,
+        "programme_coverage": 0.1316,
+        "guide_programmes": 553,
         "problem": ""
       },
       "issues": [],
@@ -11430,9 +11417,9 @@
         "playlist_ids": 84,
         "matched_ids": 84,
         "coverage": 1.0,
-        "ids_with_programmes": 35,
-        "programme_coverage": 0.4167,
-        "guide_programmes": 1568,
+        "ids_with_programmes": 36,
+        "programme_coverage": 0.4286,
+        "guide_programmes": 1627,
         "problem": ""
       },
       "issues": [],
@@ -11519,15 +11506,13 @@
         "playlist_ids": 6,
         "matched_ids": 6,
         "coverage": 1.0,
-        "ids_with_programmes": 0,
-        "programme_coverage": 0.0,
-        "guide_programmes": 0,
+        "ids_with_programmes": 3,
+        "programme_coverage": 0.5,
+        "guide_programmes": 180,
         "problem": ""
       },
       "issues": [],
-      "warnings": [
-        "the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared"
-      ]
+      "warnings": []
     },
     {
       "file": "playlists/countries/Zimbabwe.m3u",
@@ -11737,13 +11722,13 @@
       "out_of_order": 0,
       "dead_links": [],
       "epg": {
-        "declared_ids": 2583,
+        "declared_ids": 2579,
         "playlist_ids": 2579,
         "matched_ids": 2579,
         "coverage": 1.0,
-        "ids_with_programmes": 1269,
-        "programme_coverage": 0.4921,
-        "guide_programmes": 54900,
+        "ids_with_programmes": 1250,
+        "programme_coverage": 0.4847,
+        "guide_programmes": 51054,
         "problem": ""
       },
       "issues": [],
@@ -13166,5 +13151,5 @@
     "issues": [],
     "note": "every shelf file matches the published order"
   },
-  "quarantine_entries": 2679
+  "quarantine_entries": 2675
 }
