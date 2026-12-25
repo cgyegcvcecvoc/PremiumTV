@@ -98,6 +98,11 @@ PASSTHROUGH_TAGS = (
     "country", "video", "audio", "previously-shown", "last-chance", "premiere",
     "new", "live", "subtitles", "rating", "star-rating", "review",
 )
+# Optional programme fields that take a lot of bytes but add little to a
+# channel guide. Programme icons are dropped too; channel <icon> rows stay.
+LOW_VALUE_EXTRA_TAGS = {
+    "icon", "rating", "star-rating", "date", "audio", "keyword",
+}
 # Titles that carry no information at all. Guides use them for dead air, and a
 # grid full of them makes the real events harder to find.
 PLACEHOLDER_TITLES = {
@@ -616,7 +621,8 @@ class GuideHarvest:
 def harvest_guide(url: str, index: int, wanted: Wanted, timeout: float, retries: int,
                   max_bytes: int, window_start: dt.datetime, window_end: dt.datetime,
                   match_names: bool, fanout: bool, counters: dict, lock: threading.Lock,
-                  channels: dict, programmes: dict) -> GuideHarvest:
+                  channels: dict, programmes: dict,
+                  preset_matches: dict | None = None) -> GuideHarvest:
     """Download one guide and fold its wanted channels/programmes into the merge."""
     harvest = GuideHarvest(url, index)
     started = time.time()
@@ -626,7 +632,10 @@ def harvest_guide(url: str, index: int, wanted: Wanted, timeout: float, retries:
         stream, gzipped, raw, response = guide_streams(url, timeout, retries, max_bytes)
         opener = raw
         seen_something = False
-        matched_ids: dict = {}   # guide channel id -> [playlist ids]
+        # guide channel id -> [playlist ids]. A second pass (programmes listed
+        # before channels) receives the map found by the first pass.
+        matched_ids: dict = dict(preset_matches) if preset_matches else {}
+        late_order = False
 
         context = ET.iterparse(stream, events=("start", "end"))
         event, root = next(context)
@@ -697,6 +706,18 @@ def harvest_guide(url: str, index: int, wanted: Wanted, timeout: float, retries:
                                 record["icon"] = icon
                 seen_something = True
             elif tag == "programme":
+                if preset_matches is None and harvest.channels_seen == 0:
+                    # Programmes come before any <channel> definitions. Their
+                    # channel ids cannot be resolved yet, so skip this pass and
+                    # re-read the guide after the channel map is known.
+                    late_order = True
+                if late_order:
+                    harvest.programmes_seen += 1
+                    harvest.programmes_dropped += 1
+                    seen_something = True
+                    element.clear()
+                    root.clear()
+                    continue
                 harvest.programmes_seen += 1
                 guide_id = (element.get("channel") or "").strip()
                 targets = matched_ids.get(guide_id)
@@ -726,6 +747,14 @@ def harvest_guide(url: str, index: int, wanted: Wanted, timeout: float, retries:
             element.clear()
             root.clear()
 
+        if late_order and matched_ids:
+            retry = harvest_guide(url, index, wanted, timeout, retries, max_bytes,
+                                  window_start, window_end, match_names, fanout,
+                                  counters, lock, channels, programmes,
+                                  preset_matches=dict(matched_ids))
+            if retry.channels_seen:
+                retry.elapsed = round(time.time() - started, 2)
+                return retry
         harvest.downloaded = opener.read_bytes if opener else 0
         harvest.truncated = bool(opener and opener.truncated)
         if not seen_something:
@@ -945,7 +974,9 @@ def serialize(path: Path, channels: dict, merged: dict, order: list, window_end:
                      f"stop={quoteattr(format_xmltv_time(programme.stop))} "
                      f"channel={quoteattr(cid)}>\n")
                 emit(f"    <title>{escape(programme.title)}</title>\n")
-                if programme.sub_title:
+                if (programme.sub_title
+                        and programme.sub_title.strip().casefold()
+                        != programme.title.strip().casefold()):
                     emit(f"    <sub-title>{escape(programme.sub_title)}</sub-title>\n")
                 if programme.desc:
                     emit(f"    <desc>{escape(programme.desc)}</desc>\n")
@@ -958,6 +989,10 @@ def serialize(path: Path, channels: dict, merged: dict, order: list, window_end:
                 for episode in programme.episode_nums[:4]:
                     emit(f"    {episode}\n")
                 for item in programme.extra[:12]:
+                    # Keep the listing useful without decorative or technical
+                    # extras that make the merged guide much larger.
+                    if raw_tag(item) in LOW_VALUE_EXTRA_TAGS:
+                        continue
                     emit(f"    {item}\n")
                 emit("  </programme>\n")
                 programmes_written += 1
@@ -1628,8 +1663,10 @@ def build(args) -> dict:
                     f"{size / 1048576:.1f} MB over the {args.max_mb:g} MB budget: "
                     f"window cut from {ahead_left:.0f}h to {new_ahead:.1f}h ahead")
                 continue
-        if cap == 0 or cap > 12:
-            cap = max(12, (cap or 64) // 2)
+        if cap == 0 or cap > 1:
+            # Thin event density before dropping any channel: even one event
+            # keeps the channel in players that list guide channels.
+            cap = max(1, (cap or 64) // 2)
             report["trim"].append(
                 f"still {size // 1024 // 1024} MB: capped at {cap} events per channel")
             continue

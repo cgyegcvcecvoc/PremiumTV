@@ -59,7 +59,10 @@ GUIDE_A = (
     '<channel id="NotInPlaylist.us"><display-name>Not In Playlist</display-name></channel>\n'
     + programme("AE.us", 0, "Morning Movie", 2,
                 extra='<desc>A long film.</desc><category lang="en">Movie</category>'
-                      '<episode-num system="xmltv_ns">0.1.0/1</episode-num><new />')
+                      '<episode-num system="xmltv_ns">0.1.0/1</episode-num><new />'
+                      '<icon src="https://example.com/movie.png" />'
+                      '<sub-title>Morning Movie</sub-title>'
+                      '<rating><value>PG</value></rating><date>2020</date>')
     + programme("AE.us", 2, "Afternoon Show",
                 extra='<desc>Documentary about television.</desc><category>Documentary</category>')
     + programme("MeTV.us", 0, "Classic Sitcom")
@@ -118,6 +121,16 @@ NEWS_GUIDE = (
     + "</tv>\n"
 ).encode("utf-8")
 
+# Some iptv-epg.org files now put every <programme> before the <channel>
+# definitions. Listings must still be kept after the channel map is known.
+PROGRAMMES_FIRST_GUIDE = (
+    '<?xml version="1.0" encoding="UTF-8"?>\n'
+    '<tv generator-info-name="programmes-first">\n'
+    + programme("ProgFirst.us", 0, "Late Channel Show", 2)
+    + '<channel id="ProgFirst.us"><display-name>Prog First</display-name></channel>\n'
+    + "</tv>\n"
+).encode("utf-8")
+
 
 class Handler(BaseHTTPRequestHandler):
     def log_message(self, *args):
@@ -143,6 +156,8 @@ class Handler(BaseHTTPRequestHandler):
             self._send(200, gzip.compress(HTML), "text/html")
         elif path == "/news.xml":
             self._send(200, NEWS_GUIDE)
+        elif path == "/programmes-first.xml":
+            self._send(200, PROGRAMMES_FIRST_GUIDE)
         elif path == "/truncated.xml.gz":
             packed = gzip.compress(BIG_GUIDE)
             self._send(200, packed[: len(packed) // 2])
@@ -264,6 +279,12 @@ class BuildTest(unittest.TestCase):
         self.assertEqual(categories[0].get("lang"), "en")
         self.assertEqual(movie.findtext("episode-num"), "0.1.0/1")
         self.assertIsNotNone(movie.find("new"))
+        # Low-value extras and a sub-title that repeats the title are dropped
+        # to keep the guide small. Channel icons stay (checked above).
+        self.assertIsNone(movie.find("icon"))
+        self.assertIsNone(movie.find("sub-title"))
+        self.assertIsNone(movie.find("rating"))
+        self.assertIsNone(movie.find("date"))
 
         # MeTV: the placeholder, the ancient and the far-future events are gone;
         # the name-matched event from guide B survived.
@@ -569,6 +590,21 @@ class BuildTest(unittest.TestCase):
         ahead = report["window"]["ahead_hours"]
         self.assertGreater(ahead, 40, report["trim"])
         self.assertLess(ahead, 48)
+
+    def test_programmes_before_channels_are_kept(self):
+        playlist = self.out / "PremiumTV.m3u"
+        playlist.write_text(
+            playlist.read_text(encoding="utf-8")
+            + '#EXTINF:-1 tvg-id="ProgFirst.us" tvg-country="US" group-title="Test",Prog First\n'
+            'https://example.com/prog-first.m3u8\n', encoding="utf-8")
+        code, output = self.run_build([
+            "--guide", f"http://127.0.0.1:{self.port}/programmes-first.xml"])
+        self.assertEqual(code, 0, output)
+        root, channels, programmes = self.load_guide()
+        self.assertIn("ProgFirst.us", channels)
+        titles = [item.findtext("title") for item in programmes
+                  if item.get("channel") == "ProgFirst.us"]
+        self.assertEqual(titles, ["Late Channel Show"])
 
     def test_guide_list_prefers_the_verified_report(self):
         checks = self.out / "checks"
