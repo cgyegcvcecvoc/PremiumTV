@@ -1291,6 +1291,13 @@ SINGLETON_FOLDS: dict[str, str] = {
     "tv celebrities": "Entertainment",
     "asia": "International",
     "oceania": "International",
+    # The merged playlist's North/South America shelves are curated while they
+    # have primaries, but a scrape can leave one spare in their Backups group.
+    # File that spare with the shared International shelf instead of shipping
+    # a one-channel rail row (issue #211). Country playlists use the same rule;
+    # where no International shelf exists, the structural Other fallback applies.
+    "north america": "International",
+    "south america": "International",
     # City/region labels that only ever held one stream in the merged playlist:
     # the station broadcasts in Australia or Europe, so it is filed there.
     "adelaide": "Australia",
@@ -1370,6 +1377,23 @@ SINGLETON_FOLDS: dict[str, str] = {
     "canarias": "Europe",
     "cantabria": "Europe",
     "país vasco": "Europe",
+    # The 2026-12-23 scrape (20261223T225112Z-3519) also exposed these
+    # upstream one-off labels before the final primary/backup split. Where the
+    # same feed's URL is present in the published playlist, use that destination:
+    # sports channels join Sports, the Roku Bob Ross feed joins Classic TV,
+    # children's music joins Kids, holiday music joins Music, the Lionsgate
+    # holiday channel joins Lifestyle, and the M3UPT fallback news feed joins News.
+    # Home Improvement is deliberately not mapped to Season's Greetings: the
+    # Roku URL publishes as Other Backups, while a different Pluto URL uses the
+    # Season's Greetings label. With conflicting evidence, use Other/Other Backups.
+    "3x3 basketball": "Sports",
+    "pro wrestling": "Sports",
+    "art": "Classic TV",
+    "home improvement": OTHER,
+    "holiday": "Lifestyle",
+    "children-music": "Kids",
+    "halloween hits": "Music",
+    "fallback": "News",
     "backup": OTHER,
 }
 

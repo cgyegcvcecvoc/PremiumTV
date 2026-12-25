@@ -489,6 +489,13 @@ def http_error_detail(exc: urllib.error.HTTPError) -> str:
 
 
 ACTIVE_STATES = {"queued", "in_progress", "requested", "waiting", "pending"}
+# A completed run in one of these states never published a checked playlist.
+# It must not put the guard into the successful-scrape cooldown: doing so can
+# postpone a catch-up for 25 minutes after a run that failed in its offline
+# tests (the 2026-12-23 +1h09m catch-up is the concrete regression).
+UNSUCCESSFUL_CONCLUSIONS = {
+    "failure", "timed_out", "startup_failure", "cancelled", "action_required",
+}
 
 
 def scrape_is_busy(repo: str, token: str, workflow: str = "scrape.yml",
@@ -529,13 +536,19 @@ def scrape_is_busy(repo: str, token: str, workflow: str = "scrape.yml",
                 return True, f"run {run.get('id')} is {status}{detail}"
             stale_pending.append(f"{run.get('id')} ({status} {int(age)} min)")
             continue
+        conclusion = str(run.get("conclusion") or "").lower()
+        if status == "completed" and conclusion in UNSUCCESSFUL_CONCLUSIONS:
+            # The run is already over and wrote no successful publish. Keep it
+            # in last_completed for the diagnostic below, but do not let its
+            # start time block a catch-up that can recover the missed slot.
+            continue
         if started and 0 <= age < cooldown_minutes:
             return True, f"run {run.get('id')} started {int(age)} min ago"
     if stale_pending:
         return False, "stale pending run(s) will be superseded: " + ", ".join(stale_pending)
     if last_completed is not None:
         conclusion = str(last_completed.get("conclusion") or "").lower()
-        if conclusion in {"failure", "timed_out", "startup_failure", "cancelled"}:
+        if conclusion in UNSUCCESSFUL_CONCLUSIONS:
             when = parse_iso(last_completed.get("run_started_at") or "")
             stamp = f" started {when:%Y-%m-%dT%H:%MZ}" if when else ""
             return False, (f"idle; last run {last_completed.get('id')}{stamp} ended "

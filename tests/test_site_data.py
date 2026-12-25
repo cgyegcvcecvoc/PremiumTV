@@ -122,12 +122,16 @@ class BuildSiteDataTest(unittest.TestCase):
             build_site_data.ensure_newest_release_complete([older, incomplete])
         message = str(caught.exception)
         self.assertIn(f"v{version}", message)
-        self.assertIn(f"PremiumTV-{version}-mac-arm64.dmg", message)
+        for missing in names[1:]:
+            self.assertIn(missing, message)
         # build_payload (what the site workflows run) must refuse, not fall
-        # back to 9.9.8 without saying which release is incomplete.
+        # back to 9.9.8 without saying which release is incomplete or which
+        # assets are missing.
         with mock.patch.object(build_site_data, "load_releases", return_value=[older, incomplete]):
-            with self.assertRaises(build_site_data.IncompleteReleaseError):
+            with self.assertRaises(build_site_data.IncompleteReleaseError) as build_caught:
                 build_site_data.build_payload()
+            for missing in names[1:]:
+                self.assertIn(missing, str(build_caught.exception))
         # A complete newest release passes the gate.
         complete = release(version, names)
         build_site_data.ensure_newest_release_complete([older, complete])

@@ -346,6 +346,20 @@ class BusyWorkflowTest(unittest.TestCase):
         self.assertTrue(busy)
         self.assertIn("12 min", reason)
 
+    def test_recent_failed_run_does_not_block_catch_up(self):
+        # Issue #209: a failed scrape never reaches run-history.jsonl and did
+        # not publish. Its 25-minute cooldown must not delay the guard's
+        # recovery dispatch (the 2026-12-23 catch-up was +1h09m).
+        for conclusion in ("failure", "cancelled", "timed_out", "startup_failure", "action_required"):
+            with self.subTest(conclusion=conclusion):
+                busy, reason = self.status([{
+                    "id": 16, "status": "completed", "conclusion": conclusion,
+                    "run_started_at": "2026-09-29T14:48:00Z",
+                }])
+                self.assertFalse(busy)
+                self.assertIn("16", reason)
+                self.assertIn(conclusion, reason)
+
     def test_api_failure_fails_closed_until_the_next_guard_cycle(self):
         with patch.object(guard, "gh_api", side_effect=OSError("offline")):
             busy, reason = guard.scrape_is_busy("owner/repo", "token", now=self.now)

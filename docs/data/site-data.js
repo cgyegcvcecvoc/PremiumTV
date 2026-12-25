@@ -2473,7 +2473,7 @@ window.SITE_DATA = {
    {
     "name": "International",
     "channels": 2941,
-    "backups": 323,
+    "backups": 325,
     "samples": [
      "Суспільне Суми Ⓢ",
      "Суспільне Хмельницький Ⓢ",
@@ -2773,7 +2773,7 @@ window.SITE_DATA = {
    {
     "name": "South America",
     "channels": 114,
-    "backups": 1,
+    "backups": 0,
     "samples": [
      "ABC Teleshow",
      "Adesso TV",
@@ -2848,7 +2848,7 @@ window.SITE_DATA = {
    {
     "name": "North America",
     "channels": 57,
-    "backups": 1,
+    "backups": 0,
     "samples": [
      "Antena 7",
      "Antena 7 HD",

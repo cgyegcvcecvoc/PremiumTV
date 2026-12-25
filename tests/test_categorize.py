@@ -740,6 +740,79 @@ class SingletonCategoryTest(unittest.TestCase):
         self.assertEqual(spare.attrs["group-title"], "Europe Backups")
         self.assertEqual({c.attrs["group-title"] for c in primaries}, {"Cataluña"})
 
+    def test_lone_american_regional_backups_join_international_backups(self):
+        # The 2026-12-23 merged playlist left one spare in each of the
+        # North/South America Backups shelves while their primary shelves had
+        # dozens of channels. Both regions share International as their parent
+        # shelf, so the spare feeds must not ship as one-channel rail rows.
+        north = channel("WRUA-DT1 (Tiva TV) (Backup 1)", "North America Backups")
+        south = channel("TV BRICS Portuguese (Backup 1)", "South America Backups")
+        shelves = [
+            channel("RTVE", "International"),
+            channel("Al Jazeera", "International"),
+            channel("RTVE (Backup 1)", "International Backups"),
+            channel("Al Jazeera (Backup 1)", "International Backups"),
+        ]
+        moved = categorize.fold_singleton_groups([north, south] + shelves)
+        self.assertEqual([
+            ("North America Backups", "International Backups"),
+            ("South America Backups", "International Backups"),
+        ], moved)
+        self.assertEqual(north.attrs["group-title"], "International Backups")
+        self.assertEqual(south.attrs["group-title"], "International Backups")
+
+    def test_latest_scrape_one_off_labels_have_explicit_destinations(self):
+        # Audit every singleton label in run 20261223T225112Z-3519. Parent
+        # mappings are used only where the feed's published URL supports them;
+        # Home Improvement has conflicting source labels and uses Other.
+        expected = {
+            "3X3 Basketball": "Sports",
+            "Ambiance": "Lifestyle",
+            "Art": "Classic TV",
+            "Bowling": "Sports",
+            "Card Games": "Game Shows",
+            "Castilla y León": "Europe",
+            "Children-Music": "Kids",
+            "Democratic Republic of the Congo": "Africa",
+            "Fallback": "News",
+            "Gaming & Tech": "Entertainment",
+            "Halloween Hits": "Music",
+            "Holiday": "Lifestyle",
+            "Home Improvement": categorize.OTHER,
+            "La Rioja": "Lifestyle",
+            "LᴏᴄᴀʟNᴏᴡ: My City": "Local TV",
+            "Pro Wrestling": "Sports",
+            "R. de Murcia": "Europe",
+        }
+        self.assertEqual(17, len(expected))
+        for label, target in expected.items():
+            with self.subTest(label=label):
+                self.assertEqual(
+                    target, categorize.SINGLETON_FOLDS[categorize._fold_key(label)])
+                source = channel("Upstream " + label, label)
+                siblings = [channel("Sibling One", target),
+                            channel("Sibling Two", target)]
+                moved = categorize.fold_singleton_groups([source] + siblings)
+                self.assertEqual([(label, target)], moved)
+                self.assertEqual(target, source.attrs["group-title"])
+
+    def test_unmapped_singleton_and_spare_use_other_buckets(self):
+        # A new upstream label is not a reason to invent a parent shelf or fail
+        # the audit: the structural fallback is Other for a primary and Other
+        # Backups for a spare (issue #211 policy).
+        lone = channel("New upstream station", "New upstream label")
+        spare = channel("New upstream station (Backup 1)", "New upstream label Backups")
+        shelves = [channel("News One", "News"), channel("News Two", "News"),
+                   channel("Sport One", "Sports"), channel("Sport Two", "Sports")]
+        moved = categorize.fold_singleton_groups([lone, spare] + shelves)
+        self.assertEqual([
+            ("New upstream label", categorize.OTHER),
+            ("New upstream label Backups", categorize.backup_group(categorize.OTHER)),
+        ], moved)
+        self.assertEqual(categorize.OTHER, lone.attrs["group-title"])
+        self.assertEqual(categorize.backup_group(categorize.OTHER),
+                         spare.attrs["group-title"])
+
     def test_city_and_region_one_offs_fold_onto_their_shelf(self):
         # The merged playlist carried one rail row each for an Adelaide station,
         # a Brisbane station, a New Zealand stream filed under its continent and
