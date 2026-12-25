@@ -19,7 +19,7 @@ This GitHub file is the short index. The detailed Doc and the append-only [`play
 
 ## 2026-12-23 — Version 1.1.42: Live events restored
 
-- **Follow-up release on the 1.1.41 theme.** The 2026-12-22 scrape brought a fresh EPG and the deep check patched dead links; the live-event gate kept refusing 6 fixtures with no working feed (5 of 11 entries published). Short release notes and the app build targets now name 1.1.42. The lone USA spare feed is filed under United States Backups so no published playlist has a one-channel category, and the frozen legacy USA banner names the updated notice window.
+- **Follow-up release on the 1.1.41 theme.** The 2026-12-22 scrape brought a fresh EPG and the deep check patched dead links; the live-event gate kept refusing 6 fixtures with no working feed (5 of 11 entries published). Short release notes and the app build targets now name 1.1.42. The lone USA spare feed is filed under United States Backups so no published playlist has a one-channel category, and the legacy USA feed stays in the warning phase with the notice entry for the updated support window instead of a frozen banner.
 - **Release plumbing.** VERSION 1.1.41 → 1.1.42 (`versionCode 101420000`); short release notes under the short-notes rule, and `PUBLISHED_VERSION`, `SITE_VERSION`, the README, both app READMEs, download site, blocked-build page, Hub and update notice (`update-below-newest` now covers through 1.1.41) moved together; `docs/data/site.*` regenerated.
 
 ## 2026-12-22 — Source audit (VERSION remains 1.1.41)
