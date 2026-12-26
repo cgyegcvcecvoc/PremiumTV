@@ -18,10 +18,19 @@ name: Schedule guard
 # playlists.
 #
 # Issue #209: GitHub throttled the old 20-minute cron so hard that the guard
-# could go 1h30m without a run while a slot waited. The off-peak cron now has
-# twelve chances an hour instead of three, and the guard also wakes when any
-# other data workflow finishes, so a delayed cron has many more ways to be
-# replaced by a timely run.
+# could go 1h30m without a run while a slot waited, and a dropped `schedule:`
+# event left a catch-up 14h 14m late (run 5eccd7d). The cron is now every five
+# minutes, which equals GRACE_MINUTES: a due slot is noticed within one grace
+# period, so a faster or second cron line cannot detect it any sooner. What does
+# help is waking on something other than the throttled schedule: the guard now
+# also runs on completion of every data and build workflow and on a push to
+# main, so a delayed cron has many more ways to be replaced by a timely run.
+#
+# Deliberately not triggers: `release: published` and `repository_dispatch`.
+# A published release already wakes the guard through `workflow_run: Publish a
+# release`, `data-refresh` is sent by nobody, and `scrape-now` is sent by this
+# guard itself, so subscribing to it only produced one extra no-op guard run per
+# catch-up dispatch.
 #
 # The job is idempotent: a slot stops being overdue as soon as the scrape it
 # triggered records itself in run-history.jsonl, and it will not dispatch while a
@@ -46,10 +55,10 @@ name: Schedule guard
 # alternative, which is a day with no verified refresh at all.
 on:
   schedule:
-    # Every 5 minutes, off minute 0 for the same reason as scrape.yml: GitHub's
-    # scheduler is busiest at minute 0. A throttled schedule trigger can still
-    # drop one of these, but with twelve attempts an hour a slot due at minute
-    # :07, :23, :41 or :53 has a guard tick within a few minutes of its grace.
+    # One registration, every five minutes, off minute 0 for the same reason as
+    # scrape.yml: GitHub's scheduler is busiest at minute 0. This matches
+    # GRACE_MINUTES, so a second cron line at another minute phase would only
+    # add runs that find nothing, not earlier catch-ups.
     - cron: "3,8,13,18,23,28,33,38,43,48,53,58 * * * *"
       timezone: "America/New_York"
   # Independent of cron: a throttled schedule: trigger was noticed about a day
@@ -68,6 +77,14 @@ on:
       - Build PremiumTV Linux AppImage + DEB
       - PremiumTV Web checks and static artifact
       - Repository checks
+      - Deploy download site (GitHub Pages)
+      - Verify a release is complete
+      - Publish a release
+      - Release version guard
+      - Repair a release's Android asset
+      - Monthly discovery
+      - Biweekly deep cleanup
+      - End legacy build support
     types: [completed]
     branches: [main]
   push:
