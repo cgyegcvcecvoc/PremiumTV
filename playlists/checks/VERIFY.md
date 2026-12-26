@@ -1,6 +1,6 @@
 # Playlist and guide verification
 
-- **Generated:** 2026-12-26T12:57:53+00:00 UTC
+- **Generated:** 2026-12-26T13:57:39+00:00 UTC
 - **Playlists checked:** 179 (42644 entries)
 - **Playlists with problems:** 0
 - **Playlists with guide-coverage notes:** 63
@@ -146,7 +146,7 @@
 | `playlists/countries/Portugal.m3u` | 68 | Sports, Lifestyle, Religious, International, Europe, Music, Movies, News, Kids, Legislative, Series, Other | 0 | 0 | 1 | 0 | 54/54 (100.0%) | 19 (35.2%) |
 | `playlists/countries/Puerto_Rico.m3u` | 22 | NBC, International, Music, North America, Religious, Business, Entertainment, Other | 0 | 0 | 1 | 0 | 20/20 (100.0%) | 1 (5.0%) |
 | `playlists/countries/Qatar.m3u` | 91 | Sports, Cartoons, News, International, Religious, Kids | 0 | 0 | 1 | 0 | 63/63 (100.0%) | 32 (50.8%) |
-| `playlists/countries/Romania.m3u` | 180 | Sports, Lifestyle, Cartoons, International, Europe, Music, News, Movies, Religious, Entertainment, Comedy, Documentary, Kids, A&E Networks, Business, Culture, Education, Series, Other | 0 | 0 | 1 | 0 | 166/166 (100.0%) | 81 (48.8%) |
+| `playlists/countries/Romania.m3u` | 180 | Sports, Lifestyle, Cartoons, International, Europe, Music, News, Movies, Religious, Entertainment, Comedy, Documentary, Kids, A&E Networks, Business, Culture, Education, Series | 0 | 0 | 1 | 0 | 166/166 (100.0%) | 81 (48.8%) |
 | `playlists/countries/Russia.m3u` | 323 | Sports, Lifestyle, Cartoons, Europe, International, Movies, News, Entertainment, Music, Culture, Documentary, Kids, Religious, Series, Classic TV, Comedy, A&E Networks, Business, Family, Legislative, Other | 0 | 0 | 1 | 0 | 293/293 (100.0%) | 29 (9.9%) |
 | `playlists/countries/Rwanda.m3u` | 5 | International, Africa | 0 | 0 | 1 | 0 | 5/5 (100.0%) | 0 (0.0%) |
 | `playlists/countries/Saint_Kitts_and_Nevis.m3u` | 1 | North America | 0 | 0 | 1 | 0 | 1/1 (100.0%) | 0 (0.0%) |
@@ -223,7 +223,7 @@ The `categories/` shelf is re-planned from the published playlists on every run:
 | 18 | `categories/USA/Game_Shows.m3u` | USA | Game Shows | 14 | ok |
 | 19 | `categories/USA/Game_Shows_Backups.m3u` | USA | Game Shows Backups | 40 | ok |
 | 20 | `categories/USA/United_States.m3u` | USA | United States | 774 | ok |
-| 21 | `categories/USA/United_States_Backups.m3u` | USA | United States Backups | 264 | ok |
+| 21 | `categories/USA/United_States_Backups.m3u` | USA | United States Backups | 265 | ok |
 | 22 | `categories/USA/Movies.m3u` | USA | Movies | 216 | ok |
 | 23 | `categories/USA/Movies_Backups.m3u` | USA | Movies Backups | 201 | ok |
 | 24 | `categories/USA/Entertainment.m3u` | USA | Entertainment | 148 | ok |
