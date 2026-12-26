@@ -346,6 +346,38 @@ class BusyWorkflowTest(unittest.TestCase):
         self.assertTrue(busy)
         self.assertIn("12 min", reason)
 
+    def test_recent_failed_run_does_not_arm_the_cooldown(self):
+        # 2026-12-24/25: failed scrapes started every few minutes and kept the
+        # guard "busy", deferring the catch-up for hours (+9h 26m, +14h 14m).
+        busy, reason = self.status([{
+            "id": 16, "status": "completed", "conclusion": "failure",
+            "run_started_at": "2026-09-29T14:48:00Z",
+            "created_at": "2026-09-29T14:47:00Z",
+        }])
+        self.assertFalse(busy)
+        self.assertIn("failure", reason)
+        self.assertIn("not landing", reason)
+
+    def test_recent_cancelled_and_timed_out_runs_do_not_arm_the_cooldown(self):
+        for conclusion in ("cancelled", "timed_out", "startup_failure",
+                           "action_required"):
+            with self.subTest(conclusion=conclusion):
+                busy, _reason = self.status([{
+                    "id": 17, "status": "completed", "conclusion": conclusion,
+                    "run_started_at": "2026-09-29T14:48:00Z",
+                }])
+                self.assertFalse(busy)
+
+    def test_a_running_or_queued_run_still_blocks_after_a_failure(self):
+        busy, reason = self.status([
+            {"id": 18, "status": "completed", "conclusion": "failure",
+             "run_started_at": "2026-09-29T14:40:00Z"},
+            {"id": 19, "status": "in_progress",
+             "run_started_at": "2026-09-29T14:57:00Z"},
+        ])
+        self.assertTrue(busy)
+        self.assertIn("in_progress", reason)
+
     def test_api_failure_fails_closed_until_the_next_guard_cycle(self):
         with patch.object(guard, "gh_api", side_effect=OSError("offline")):
             busy, reason = guard.scrape_is_busy("owner/repo", "token", now=self.now)
@@ -627,21 +659,27 @@ class ScheduledDispatchContractTest(unittest.TestCase):
             "41 16 * * *", "17 20 * * *", "29 23 * * *"])
         self.assertTrue(all(slot.timezone == "America/New_York" for slot in slots))
 
-    def test_the_guard_cron_checks_at_least_every_ten_minutes_off_peak(self):
-        # Issue #209: GitHub throttled the old 20-minute cron. The guard now has
-        # more off-peak minutes, so a due slot waits minutes instead of hours.
-        match = re.search(r'- cron: "([^"]+)"', self.WORKFLOW)
-        self.assertIsNotNone(match, "schedule-guard.yml has no cron entry")
-        spec = guard.parse_cron(match.group(1))
-        self.assertNotIn(0, spec.minutes, "the guard cron must avoid minute 0")
+    def test_the_guard_cron_checks_every_five_minutes_off_peak(self):
+        # Issue #209: the guard's every-5-minute off-peak cron already matches
+        # GRACE_MINUTES, so a due slot is noticed within one grace period. More
+        # coverage comes from workflow_run completions, not more cron lines.
+        matches = re.findall(r'- cron: "([^"]+)"', self.WORKFLOW)
+        self.assertEqual(len(matches), 1,
+                         "one every-5-minute cron already matches the five-minute grace")
+        spec = guard.parse_cron(matches[0])
+        for busy in (0, 15, 30, 45):
+            self.assertNotIn(busy, spec.minutes,
+                             f"the guard cron must avoid minute {busy}")
         ordered = sorted(spec.minutes)
         gaps = [b - a for a, b in zip(ordered, ordered[1:])]
         gaps.append(60 - ordered[-1] + ordered[0])
-        self.assertLessEqual(max(gaps), 10)
+        self.assertLessEqual(max(gaps), 5)
+        self.assertEqual(guard.GRACE_MINUTES, 5)
 
     def test_other_workflow_completions_also_wake_the_guard(self):
-        # Issue #209: keep push + workflow_run triggers and cover other data
-        # workflows that finish between two scrape slots.
+        # Issue #209: keep push + workflow_run triggers and wake on every other
+        # repository workflow, not only the scrape, so any completion between
+        # two scrape slots is another chance to catch up.
         self.assertIn("workflow_run:", self.WORKFLOW)
         self.assertIn("push:", self.WORKFLOW)
         for name in ("Scrape playlists", "Quick playlist update",
@@ -650,6 +688,15 @@ class ScheduledDispatchContractTest(unittest.TestCase):
                      "Channel reports"):
             with self.subTest(workflow=name):
                 self.assertIn(f"- {name}", self.WORKFLOW)
+        names = set()
+        for workflow in sorted((REPO / ".github" / "workflows").glob("*.yml")):
+            match = re.search(r"^name:\s*(.+)$", workflow.read_text(encoding="utf-8"), re.M)
+            if match:
+                names.add(match.group(1).strip())
+        names.discard("Schedule guard")
+        missing = sorted(name for name in names if f"- {name}" not in self.WORKFLOW)
+        self.assertEqual([], missing,
+                         "every other workflow completion should wake the guard")
 
 
 class CatchUpLabelTest(unittest.TestCase):
