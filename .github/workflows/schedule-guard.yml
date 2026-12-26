@@ -8,20 +8,22 @@ name: Schedule guard
 # produced a run at all - so the playlist could go a whole day without a refresh
 # while the Actions tab still showed "success".
 #
-# This workflow starts every 5 minutes, on completion of the scrape workflow,
-# on completion of the other scheduled data workflows, and on a push to main,
-# then asks scripts/schedule_guard.py whether any slot that has already come
-# due is still uncovered in playlists/run-history.jsonl. If one is, it fires
-# the `scrape-now` repository_dispatch that scrape.yml already listens for,
-# labelled with the slot it is catching up on. It never scrapes or commits
-# anything itself, so there is still exactly one code path that publishes
-# playlists.
+# This workflow starts every 5 minutes, on completion of the scrape workflow
+# and every other repository workflow, and on a push to main, then asks
+# scripts/schedule_guard.py whether any slot that has already come due is still
+# uncovered in playlists/run-history.jsonl. If one is, it fires the `scrape-now`
+# repository_dispatch that scrape.yml already listens for, labelled with the
+# slot it is catching up on. It never scrapes or commits anything itself, so
+# there is still exactly one code path that publishes playlists.
 #
-# Issue #209: GitHub throttled the old 20-minute cron so hard that the guard
-# could go 1h30m without a run while a slot waited. The off-peak cron now has
-# twelve chances an hour instead of three, and the guard also wakes when any
-# other data workflow finishes, so a delayed cron has many more ways to be
-# replaced by a timely run.
+# Issue #209: GitHub throttled the guard's off-peak cron, and overnight scrapes
+# still caught up at +9h 26m and +14h 14m. A single every-5-minute cron already
+# matches GRACE_MINUTES, so a second cron line cannot notice a due slot sooner;
+# what helps is waking on something other than the throttled scheduler. The
+# guard now runs on completion of every other repository workflow as well as a
+# push to main. The other half of the delay was failed scrapes re-arming the
+# 25-minute cooldown; schedule_guard.py now ignores completed unsuccessful runs
+# for that check.
 #
 # The job is idempotent: a slot stops being overdue as soon as the scrape it
 # triggered records itself in run-history.jsonl, and it will not dispatch while a
@@ -46,15 +48,16 @@ name: Schedule guard
 # alternative, which is a day with no verified refresh at all.
 on:
   schedule:
-    # Every 5 minutes, off minute 0 for the same reason as scrape.yml: GitHub's
-    # scheduler is busiest at minute 0. A throttled schedule trigger can still
-    # drop one of these, but with twelve attempts an hour a slot due at minute
-    # :07, :23, :41 or :53 has a guard tick within a few minutes of its grace.
+    # Every 5 minutes, off minutes 0, 15, 30 and 45 for the same reason as
+    # scrape.yml: GitHub's scheduler is busiest at those minutes. This matches
+    # GRACE_MINUTES, so one registration is already the earliest a due slot can
+    # be noticed; extra workflow completions are what add coverage.
     - cron: "3,8,13,18,23,28,33,38,43,48,53,58 * * * *"
       timezone: "America/New_York"
   # Independent of cron: a throttled schedule: trigger was noticed about a day
-  # late. Check as soon as a scrape run or another scheduled data workflow
-  # completes, and on any push to main.
+  # late. Check as soon as a scrape run or ANY other repository workflow
+  # completes, and on any push to main. Every completion is a free wake-up that
+  # does not depend on GitHub's delayed scheduler.
   workflow_run:
     workflows:
       - Scrape playlists
@@ -68,6 +71,14 @@ on:
       - Build PremiumTV Linux AppImage + DEB
       - PremiumTV Web checks and static artifact
       - Repository checks
+      - Monthly discovery
+      - Biweekly deep cleanup
+      - End legacy build support
+      - Deploy download site (GitHub Pages)
+      - Publish a release
+      - Release version guard
+      - Verify a release is complete
+      - Repair a release's Android asset
     types: [completed]
     branches: [main]
   push:

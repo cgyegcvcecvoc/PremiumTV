@@ -1461,6 +1461,39 @@ def _promote_orphan_spare(channel, primaries: set) -> str | None:
     return category
 
 
+def _lone_spare_backups_shelf(channel, primary_groups: dict[str, str],
+                              counts: collections.Counter,
+                              exclude: set[str]) -> str | None:
+    """A populated Backups shelf a lone spare may join, or None.
+
+    A spare whose primary is still listed stays a spare, but it cannot stay
+    alone in Other Backups: that ships a one-channel rail row (issue #211).
+    Prefer the Backups shelf of the primary's own group, then the Backups shelf
+    of the category the channel classifies onto; both must already hold
+    channels so the move never creates another singleton.
+    """
+    display = clean_display_name(_get(channel, "name"))
+    if not display:
+        return None
+    candidates: list[str] = []
+    primary_group = primary_groups.get(display.casefold())
+    if primary_group:
+        candidates.append(backup_group(base_category(primary_group)))
+    # The scraper's resolved country can be the three-letter "USA"; classify
+    # only recognises two-letter codes (or full country names), so normalise the
+    # common short aliases before asking it for a region fallback.
+    country = country_of(channel).strip()
+    country = {"usa": "US", "uk": "GB"}.get(country.casefold(), country)
+    category = classify(display, "", channel.attrs.get("tvg-id", ""),
+                        _get(channel, "url"), country) or OTHER
+    if not is_backup_group(category):
+        candidates.append(backup_group(category))
+    for destination in candidates:
+        if destination not in exclude and counts.get(destination):
+            return destination
+    return None
+
+
 def fold_singleton_groups(channels: list) -> list[tuple[str, str]]:
     """Fold one-channel upstream labels onto a parent shelf or the Other bucket.
 
@@ -1479,11 +1512,17 @@ def fold_singleton_groups(channels: list) -> list[tuple[str, str]]:
     """
     counts = category_counts(channels)
     moved: list[tuple[str, str]] = []
-    primaries = {
-        clean_display_name(_get(channel, "name")).casefold()
-        for channel in channels
-        if not _BACKUP_TAG.search(_get(channel, "name"))
-    }
+    primaries: set[str] = set()
+    primary_groups: dict[str, str] = {}
+    for channel in channels:
+        name = _get(channel, "name")
+        if _BACKUP_TAG.search(name):
+            continue
+        display = clean_display_name(name)
+        if display:
+            primaries.add(display.casefold())
+            primary_groups.setdefault(display.casefold(),
+                                      channel.attrs.get("group-title", OTHER))
     for channel in channels:
         group = channel.attrs.get("group-title", OTHER)
         if counts.get(group) != 1:
@@ -1503,9 +1542,33 @@ def fold_singleton_groups(channels: list) -> list[tuple[str, str]]:
                 moved.append((group, promoted))
                 primaries.add(clean_display_name(_get(channel, "name")).casefold())
                 continue
+            # Its primary is still listed, so keep it a spare - but a lone
+            # Other Backups entry would still spend a one-channel rail row on
+            # itself (Trace Latina (Backup 6), 2026-12-25). Move it to a
+            # populated Backups shelf of its own channel instead.
+            alternative = _lone_spare_backups_shelf(channel, primary_groups, counts,
+                                                    {group})
+            if alternative:
+                channel.category = alternative
+                channel.attrs["group-title"] = alternative
+                counts[group] -= 1
+                counts[alternative] = counts.get(alternative, 0) + 1
+                moved.append((group, alternative))
+                continue
         destination = _singleton_destination(group, counts)
         if not destination:
             continue
+        if destination == backup_group(OTHER) and not counts.get(destination):
+            # Folding into an empty Other Backups bucket would create the same
+            # one-channel group; use a populated spare shelf when its primary is
+            # still listed. An orphan spare keeps the existing bucket fallback:
+            # it must not be filed under an unrelated channel's Backups shelf.
+            display = clean_display_name(_get(channel, "name"))
+            if display and display.casefold() in primaries:
+                alternative = _lone_spare_backups_shelf(channel, primary_groups, counts,
+                                                        {group, destination})
+                if alternative:
+                    destination = alternative
         channel.category = destination
         channel.attrs["group-title"] = destination
         counts[group] -= 1
