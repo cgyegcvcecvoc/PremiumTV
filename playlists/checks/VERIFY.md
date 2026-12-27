@@ -1,11 +1,11 @@
 # Playlist and guide verification
 
-- **Generated:** 2026-12-27T21:07:47+00:00 UTC
+- **Generated:** 2026-12-27T21:14:11+00:00 UTC
 - **Playlists checked:** 179 (42646 entries)
 - **Playlists with problems:** 0
 - **Playlists with guide-coverage notes:** 64
 - **Links published that the deep check called dead:** 0
-- **Category shelf files:** 205 (1 problem(s))
+- **Category shelf files:** 205 (3 problem(s))
 - **Curated categories (in the published order):** Sports, Sports Backups, Lifestyle, Lifestyle Backups, Fox Channels, CBS, NBC, Cartoons, Cartoons Backups, PBS, PBS Backups, Game Shows, Game Shows Backups, International, International Backups, News, News Backups, Music, Music Backups, Religious, Religious Backups, Entertainment, Entertainment Backups, Movies, Movies Backups, Kids, Kids Backups, Culture, Culture Backups, Documentary, Documentary Backups, Europe, Europe Backups, Education, Education Backups, Asia, Legislative, Legislative Backups, Business, Business Backups, Africa, North America, Series, Series Backups, South America, A&E Networks, A&E Networks Backups, Family, Classic TV, Comedy, Comedy Backups, United States, United States Backups, Canada, Canada Backups, Weather, Backup, Backup Backups, United Kingdom, United Kingdom Backups, Andalucía, Australia, Australia Backups, Beachcam, Bonaire, C. Valenciana, Cataluña, DLTV, India, India Backups, Indian Bangla, LᴏᴄᴀʟNᴏᴡ: More Cities, NZ, Online TV, Reality, Romance, UK, Other, Other Backups
 - **Maximum guides a header may advertise:** 2
 
@@ -197,16 +197,18 @@
 
 ### Category shelf
 
+- categories/USA.m3u is stale: 4583 entries committed, 4583 expected (run scripts/build_categories.py)
+- categories/USA/United_States_Backups.m3u is stale: 264 entries committed, 265 expected (run scripts/build_categories.py); e.g. 'Trace Latina (Backup 6)' is not in it
 - categories/All/International.m3u is stale: 3057 entries committed, 3058 expected (run scripts/build_categories.py); e.g. 'NRK 1' is not in it
 
 
 ## Category shelf
 
-The `categories/` shelf is re-planned from the published playlists on every run: **205 of 205 file(s) present**, 204 in step with the published order.
+The `categories/` shelf is re-planned from the published playlists on every run: **205 of 205 file(s) present**, 202 in step with the published order.
 
 | # | Shelf file | Scope | Category | Channels | Status |
 |---|---|---|---|---:|---|
-| 1 | `categories/USA.m3u` | USA | USA | 4583 | ok |
+| 1 | `categories/USA.m3u` | USA | USA | 4583 | stale |
 | 2 | `categories/USA/Sports.m3u` | USA | Sports | 141 | ok |
 | 3 | `categories/USA/Sports_Backups.m3u` | USA | Sports Backups | 157 | ok |
 | 4 | `categories/USA/Lifestyle.m3u` | USA | Lifestyle | 158 | ok |
@@ -226,7 +228,7 @@ The `categories/` shelf is re-planned from the published playlists on every run:
 | 18 | `categories/USA/Game_Shows.m3u` | USA | Game Shows | 14 | ok |
 | 19 | `categories/USA/Game_Shows_Backups.m3u` | USA | Game Shows Backups | 40 | ok |
 | 20 | `categories/USA/United_States.m3u` | USA | United States | 774 | ok |
-| 21 | `categories/USA/United_States_Backups.m3u` | USA | United States Backups | 264 | ok |
+| 21 | `categories/USA/United_States_Backups.m3u` | USA | United States Backups | 265 | stale |
 | 22 | `categories/USA/Movies.m3u` | USA | Movies | 216 | ok |
 | 23 | `categories/USA/Movies_Backups.m3u` | USA | Movies Backups | 201 | ok |
 | 24 | `categories/USA/Entertainment.m3u` | USA | Entertainment | 148 | ok |

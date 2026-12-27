@@ -1,6 +1,6 @@
 {
-  "run_id": "20261227T210747Z",
-  "generated_utc": "2026-12-27T21:07:47+00:00",
+  "run_id": "20261227T211411Z",
+  "generated_utc": "2026-12-27T21:14:11+00:00",
   "group_order": [
     "Sports",
     "Sports Backups",
@@ -102,7 +102,7 @@
     "dead_links_published": 0,
     "frozen_legacy_feeds": [],
     "shelf_files": 205,
-    "shelf_problems": 1,
+    "shelf_problems": 3,
     "epg_sources": {
       "finished_utc": "2026-12-25T13:49:37Z",
       "counts": {
@@ -10847,7 +10847,7 @@
       },
       "groups": {
         "United States": 774,
-        "United States Backups": 264,
+        "United States Backups": 265,
         "Movies": 216,
         "Movies Backups": 201,
         "Series Backups": 178,
@@ -10878,7 +10878,7 @@
         "Cartoons": 140,
         "PBS": 39,
         "Game Shows": 54,
-        "United States": 1038,
+        "United States": 1039,
         "Movies": 417,
         "Entertainment": 288,
         "Music": 201,
@@ -10902,7 +10902,7 @@
         "Weather": 16,
         "Backup": 3,
         "United Kingdom": 11,
-        "Other": 8,
+        "Other": 7,
         "Au": 5,
         "Reality": 12,
         "Sci-Fi": 3,
@@ -11638,7 +11638,7 @@
       },
       "groups": {
         "United States": 774,
-        "United States Backups": 264,
+        "United States Backups": 265,
         "Movies": 216,
         "Movies Backups": 201,
         "Series Backups": 178,
@@ -11669,7 +11669,7 @@
         "Cartoons": 140,
         "PBS": 39,
         "Game Shows": 54,
-        "United States": 1038,
+        "United States": 1039,
         "Movies": 417,
         "Entertainment": 288,
         "Music": 201,
@@ -11693,7 +11693,7 @@
         "Weather": 16,
         "Backup": 3,
         "United Kingdom": 11,
-        "Other": 8,
+        "Other": 7,
         "Au": 5,
         "Reality": 12,
         "Sci-Fi": 3,
@@ -11728,7 +11728,8 @@
         "scope": "USA",
         "category": "USA",
         "channels": 4583,
-        "status": "ok"
+        "status": "stale",
+        "committed": 4583
       },
       {
         "file": "categories/USA/Sports.m3u",
@@ -11867,8 +11868,9 @@
         "file": "categories/USA/United_States_Backups.m3u",
         "scope": "USA",
         "category": "United States Backups",
-        "channels": 264,
-        "status": "ok"
+        "channels": 265,
+        "status": "stale",
+        "committed": 264
       },
       {
         "file": "categories/USA/Movies.m3u",
@@ -13162,6 +13164,8 @@
     ],
     "expected_files": 205,
     "issues": [
+      "categories/USA.m3u is stale: 4583 entries committed, 4583 expected (run scripts/build_categories.py)",
+      "categories/USA/United_States_Backups.m3u is stale: 264 entries committed, 265 expected (run scripts/build_categories.py); e.g. 'Trace Latina (Backup 6)' is not in it",
       "categories/All/International.m3u is stale: 3057 entries committed, 3058 expected (run scripts/build_categories.py); e.g. 'NRK 1' is not in it"
     ],
     "note": ""
