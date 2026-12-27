@@ -1,26 +1,26 @@
 # Category and guide audit
 
-- **Rebuilt:** 2026-12-26 12:57 UTC (2026-12-26 07:57 AM EST)
+- **Rebuilt:** 2026-12-27 13:08 UTC (2026-12-27 08:08 AM EST)
 - **Channels in the main playlist:** 18893
 - **Channels in the category files:** 18853 (groups smaller than 3 stay in the main playlist only)
-- **With guide data:** 6712 (35.6%)
+- **With guide data:** 6735 (35.7%)
 - **Categories:** 141 groups (57 backup groups)
 
 ## Published category order
 
 | # | Category | Channels | With guide |
 |---|---|---:|---:|
-| 1 | Sports | 721 | 288 |
-| 2 | Sports Backups | 293 | 216 |
-| 3 | Lifestyle | 591 | 213 |
+| 1 | Sports | 721 | 291 |
+| 2 | Sports Backups | 293 | 217 |
+| 3 | Lifestyle | 591 | 214 |
 | 4 | Lifestyle Backups | 235 | 169 |
-| 5 | Fox Channels | 103 | 16 |
+| 5 | Fox Channels | 103 | 17 |
 | 6 | Fox Channels Backups | 18 | 18 |
 | 7 | CBS | 75 | 21 |
 | 8 | CBS Backups | 49 | 49 |
 | 9 | NBC | 125 | 44 |
 | 10 | NBC Backups | 34 | 29 |
-| 11 | NBC Sports Channels | 9 | 6 |
+| 11 | NBC Sports Channels | 9 | 7 |
 | 12 | NBC Sports Channels Backups | 5 | 5 |
 | 13 | Cartoons | 225 | 58 |
 | 14 | Cartoons Backups | 85 | 50 |
@@ -28,29 +28,29 @@
 | 16 | PBS Backups | 31 | 25 |
 | 17 | Game Shows | 46 | 22 |
 | 18 | Game Shows Backups | 61 | 50 |
-| 19 | International | 3057 | 509 |
+| 19 | International | 3057 | 501 |
 | 20 | International Backups | 324 | 121 |
-| 21 | News | 1078 | 351 |
-| 22 | News Backups | 419 | 295 |
-| 23 | Movies | 939 | 297 |
-| 24 | Movies Backups | 379 | 276 |
-| 25 | Music | 910 | 213 |
-| 26 | Music Backups | 274 | 177 |
-| 27 | Entertainment | 799 | 267 |
-| 28 | Entertainment Backups | 336 | 207 |
+| 21 | News | 1078 | 353 |
+| 22 | News Backups | 419 | 294 |
+| 23 | Movies | 939 | 300 |
+| 24 | Movies Backups | 379 | 282 |
+| 25 | Music | 910 | 212 |
+| 26 | Music Backups | 274 | 178 |
+| 27 | Entertainment | 799 | 269 |
+| 28 | Entertainment Backups | 336 | 208 |
 | 29 | United States | 781 | 317 |
 | 30 | United States Backups | 268 | 178 |
-| 31 | Religious | 574 | 114 |
+| 31 | Religious | 574 | 115 |
 | 32 | Religious Backups | 76 | 26 |
-| 33 | Documentary | 390 | 149 |
+| 33 | Documentary | 390 | 151 |
 | 34 | Documentary Backups | 178 | 129 |
 | 35 | Canada | 332 | 38 |
 | 36 | Canada Backups | 56 | 23 |
-| 37 | Europe | 325 | 90 |
+| 37 | Europe | 325 | 89 |
 | 38 | Europe Backups | 11 | 3 |
-| 39 | Kids | 309 | 112 |
-| 40 | Kids Backups | 121 | 76 |
-| 41 | United Kingdom | 281 | 8 |
+| 39 | Kids | 309 | 115 |
+| 40 | Kids Backups | 121 | 77 |
+| 41 | United Kingdom | 281 | 9 |
 | 42 | United Kingdom Backups | 38 | 11 |
 | 43 | Series | 223 | 74 |
 | 44 | Series Backups | 198 | 170 |
@@ -68,8 +68,8 @@
 | 56 | Education | 113 | 16 |
 | 57 | Education Backups | 14 | 2 |
 | 58 | South America | 112 | 25 |
-| 59 | Comedy | 108 | 27 |
-| 60 | Comedy Backups | 80 | 55 |
+| 59 | Comedy | 108 | 28 |
+| 60 | Comedy Backups | 80 | 56 |
 | 61 | Legislative | 106 | 12 |
 | 62 | Legislative Backups | 4 | 2 |
 | 63 | NZ | 103 | 0 |
@@ -91,11 +91,11 @@
 | 79 | Family Backups | 10 | 10 |
 | 80 | Au | 29 | 17 |
 | 81 | Au Backups | 14 | 11 |
-| 82 | Africa | 23 | 2 |
+| 82 | Africa | 23 | 3 |
 | 83 | Cataluña | 20 | 0 |
 | 84 | Reality | 20 | 16 |
 | 85 | Reality Backups | 39 | 32 |
-| 86 | CREATORS | 17 | 1 |
+| 86 | CREATORS | 17 | 2 |
 | 87 | CREATORS Backups | 4 | 1 |
 | 88 | C. Valenciana | 15 | 1 |
 | 89 | Drama | 15 | 15 |
