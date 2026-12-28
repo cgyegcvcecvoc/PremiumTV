@@ -210,6 +210,25 @@ def parse_events(text: str):
     return events
 
 
+def parse_event_entries(text: str):
+    """Yield each parsed event with the URL line that follows its EXTINF."""
+    pending = None
+    for line in text.splitlines():
+        if line.startswith("#EXTINF"):
+            parts = split_extinf(line)
+            pending = None
+            if parts is not None:
+                attrs, display = parts
+                id_match = TVG_ID.search(attrs)
+                pending = parse_event(display, id_match.group(1) if id_match else "")
+            continue
+        if not line.strip() or line.startswith("#"):
+            continue
+        if pending is not None:
+            yield pending, line.strip()
+        pending = None
+
+
 def assign_kickoffs(events):
     """Collapse duplicate fixture entries without inventing kickoff times."""
     by_key = {}
@@ -262,6 +281,8 @@ def pool_offline_fixtures(published_text: str, patterns=None) -> list[dict]:
     schedule empty, which blocked every scheduled scrape).
     """
     seen = {event["key"] for event in parse_events(published_text)}
+    published_urls = {line.strip() for line in published_text.splitlines()
+                      if line.strip().startswith(("http://", "https://"))}
     patterns = POOL_PATTERNS if patterns is None else patterns
     fixtures = []
     for pattern in patterns:
@@ -277,8 +298,8 @@ def pool_offline_fixtures(published_text: str, patterns=None) -> list[dict]:
                 pool_text = path.read_text(encoding="utf-8", errors="replace")
             except OSError:
                 continue
-            for event in parse_events(pool_text):
-                if event["key"] in seen:
+            for event, url in parse_event_entries(pool_text):
+                if event["key"] in seen or url in published_urls:
                     continue
                 seen.add(event["key"])
                 fixtures.append({
