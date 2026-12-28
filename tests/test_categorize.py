@@ -640,7 +640,58 @@ class SingletonCategoryTest(unittest.TestCase):
         spare = channel("Entertains (Backup 1)", "Other Backups")
         primary = channel("Entertains", "Other")
         shelves = [channel("CW", "Other"), channel("Laff TV", "Other"), primary]
+        # No populated spare shelf exists in this fixture, so it stays where it
+        # is; once a matching Backups shelf exists it moves there instead of
+        # shipping as a one-channel Other Backups group (see the next test).
         self.assertEqual([], categorize.fold_singleton_groups([spare] + shelves))
+        self.assertEqual(spare.attrs["group-title"], "Other Backups")
+        self.assertTrue(categorize.is_backup_group(spare.attrs["group-title"]))
+
+    def test_a_lone_non_orphan_spare_in_other_backups_joins_its_channel_backups_shelf(self):
+        # The 2026-12-25 USA lists held Trace Latina (Backup 6) alone in Other
+        # Backups while its primary was still listed. Issue #211: the spare
+        # stays a spare, but moves to the populated United States Backups shelf
+        # instead of spending a one-channel rail row on Other Backups.
+        spare = channel("Trace Latina (Backup 6)", "Other Backups",
+                        "TraceLatina.fr", country="US")
+        primary = channel("Trace Latina", "Other", "TraceLatina.fr", country="US")
+        shelves = [channel("CW", "Other"), channel("Laff TV", "Other"), primary,
+                   channel("WGN America", "United States"),
+                   channel("TBS", "United States"),
+                   channel("WGN America (Backup 1)", "United States Backups"),
+                   channel("TBS (Backup 1)", "United States Backups")]
+        moved = categorize.fold_singleton_groups([spare] + shelves)
+        self.assertEqual([("Other Backups", "United States Backups")], moved)
+        self.assertEqual(spare.attrs["group-title"], "United States Backups")
+        self.assertEqual(spare.category, "United States Backups")
+        self.assertTrue(categorize.is_backup_group(spare.attrs["group-title"]))
+        self.assertEqual(spare.name, "Trace Latina (Backup 6)", "it stays a spare")
+
+    def test_a_spare_folded_into_an_empty_other_backups_uses_a_populated_backups_shelf(self):
+        # A lone spare arriving from an unfiled Backups label must not create a
+        # one-channel Other Backups group while its primary is still listed.
+        spare = channel("Trace Latina (Backup 6)", "A Label Nobody Filed Backups",
+                        "TraceLatina.fr", country="US")
+        primary = channel("Trace Latina", "Other", "TraceLatina.fr", country="US")
+        shelves = [channel("TBS", "United States"),
+                   channel("WGN America", "United States"),
+                   channel("TBS (Backup 1)", "United States Backups"),
+                   channel("WGN America (Backup 1)", "United States Backups"), primary]
+        moved = categorize.fold_singleton_groups([spare] + shelves)
+        self.assertEqual([("A Label Nobody Filed Backups", "United States Backups")], moved)
+        self.assertEqual(spare.attrs["group-title"], "United States Backups")
+
+    def test_an_orphan_spare_from_an_unfiled_label_is_not_filed_under_another_backups_shelf(self):
+        # With no primary listed it is an orphan, so it must keep the Other
+        # Backups fallback rather than being dropped onto United States Backups.
+        spare = channel("Mystery Box (Backup 1)", "A Label Nobody Filed Backups",
+                        "MysteryBox.us", country="US")
+        shelves = [channel("TBS", "United States"),
+                   channel("WGN America", "United States"),
+                   channel("TBS (Backup 1)", "United States Backups"),
+                   channel("WGN America (Backup 1)", "United States Backups")]
+        moved = categorize.fold_singleton_groups([spare] + shelves)
+        self.assertEqual([("A Label Nobody Filed Backups", "Other Backups")], moved)
         self.assertEqual(spare.attrs["group-title"], "Other Backups")
         self.assertTrue(categorize.is_backup_group(spare.attrs["group-title"]))
 

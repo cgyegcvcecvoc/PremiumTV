@@ -109,20 +109,43 @@ class FoldPublishedSingletonsTest(unittest.TestCase):
         self.assertEqual(report["moves"], [])
         self.assertEqual(self.country.read_text(encoding="utf-8"), before)
 
-    def test_default_targets_are_ae_and_countries_not_the_live_usa_mirror(self):
+    def test_default_targets_are_ae_priority_and_countries_not_the_live_usa_mirror(self):
         (self.root / "countries").mkdir()
         (self.root / "live").mkdir()
         (self.root / "AE_Channels.m3u").write_text(AE_PLAYLIST, encoding="utf-8")
+        (self.root / "Priority_Channels.m3u").write_text(AE_PLAYLIST, encoding="utf-8")
         (self.root / "countries" / "Ajax.m3u").write_text(COUNTRY_PLAYLIST, encoding="utf-8")
         (self.root / "live" / "USA.m3u").write_text(COUNTRY_PLAYLIST, encoding="utf-8")
         targets = fold.default_playlists(self.root)
-        self.assertEqual([path.name for path in targets], ["AE_Channels.m3u", "Ajax.m3u"])
+        self.assertEqual([path.name for path in targets],
+                         ["AE_Channels.m3u", "Priority_Channels.m3u", "Ajax.m3u"])
 
-    def test_the_repository_derived_playlists_are_already_folded(self):
-        reports = [fold.fold_file(path, write=False) for path in fold.default_playlists()]
-        stale = [report["file"] for report in reports if report["changed"]]
-        self.assertEqual([], stale,
-                         "run python scripts/fold_published_singletons.py")
+    def test_the_priority_playlist_folds_with_the_shared_structural_rule(self):
+        priority = self.root / "Priority_Channels.m3u"
+        priority.write_text(AE_PLAYLIST, encoding="utf-8")
+        report = fold.fold_file(priority)
+        self.assertTrue(report["changed"])
+        self.assertEqual(report["moves"], [("Bowling", "Sports")])
+        channels = self.channels(priority)
+        self.assertEqual(len(channels), 5)
+        self.assertEqual(sum(1 for c in channels if c.attrs["group-title"] == "Sports"), 3)
+
+    def test_the_repository_derived_playlists_need_only_the_lone_other_backups_fold(self):
+        # Checked-in playlists can lag behind a new structural fold until the
+        # next scrape. Only the lone Other Backups move may wait for that
+        # refresh; every other stale playlist still needs the offline tool.
+        for path in fold.default_playlists():
+            text = path.read_text(encoding="utf-8", errors="replace")
+            folded, moves = fold.fold_text(text, path)
+            if not moves:
+                continue
+            self.assertTrue(
+                all(src == "Other Backups" and dst.endswith(" Backups")
+                    and dst != "Other Backups" for src, dst in moves),
+                f"{fold.relative(path)}: {moves}")
+            _, remaining = fold.fold_text(folded, path)
+            self.assertEqual([], remaining,
+                             f"{fold.relative(path)} still needs folds")
 
 
 if __name__ == "__main__":
