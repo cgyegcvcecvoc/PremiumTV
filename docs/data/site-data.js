@@ -12,7 +12,7 @@ window.SITE_DATA = {
   "changelog_doc": "https://docs.google.com/document/d/1anjXfhv6qXz9ZsSldHBMqsfDt8d44W8N_ayqYAloeNM/edit?usp=drivesdk"
  },
  "stats": {
-  "confirmed_channels": 18894,
+  "confirmed_channels": 18936,
   "unique_links": 27961,
   "countries": 175,
   "last_run_utc": "2026-12-25 19:42 UTC",
@@ -23,7 +23,7 @@ window.SITE_DATA = {
    "name": "PremiumTV.m3u",
    "description": "Every confirmed-working channel, grouped by category.",
    "url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/PremiumTV.m3u",
-   "count": 18894
+   "count": 18936
   },
   "priority": {
    "name": "Priority_Channels.m3u",
@@ -2205,23 +2205,23 @@ window.SITE_DATA = {
   }
  ],
  "lineup": {
-  "entries": 18894,
-  "unique_channels": 14678,
-  "backup_feeds": 4216,
-  "channels_with_backups": 2141,
+  "entries": 18936,
+  "unique_channels": 14692,
+  "backup_feeds": 4244,
+  "channels_with_backups": 2149,
   "categories": 97,
   "countries": 176,
   "qualities": {
    "4k": 6,
-   "1080p": 2901,
-   "720p": 2181,
+   "1080p": 2906,
+   "720p": 2185,
    "576p": 574,
    "480p": 246,
    "lower": 180,
    "generic_hd_sd": 0,
-   "unlabelled": 8590
+   "unlabelled": 8595
   },
-  "hd_channels": 5088,
+  "hd_channels": 5097,
   "featured": [
    {
     "name": "ESPN",
@@ -2317,7 +2317,7 @@ window.SITE_DATA = {
   "groups": [
    {
     "name": "Sports",
-    "channels": 721,
+    "channels": 723,
     "backups": 293,
     "samples": [
      "ESPN",
@@ -2333,7 +2333,7 @@ window.SITE_DATA = {
    {
     "name": "Lifestyle",
     "channels": 591,
-    "backups": 235,
+    "backups": 238,
     "samples": [
      "Food Network",
      "HGTV",
@@ -2408,7 +2408,7 @@ window.SITE_DATA = {
    {
     "name": "Cartoons",
     "channels": 225,
-    "backups": 85,
+    "backups": 86,
     "samples": [
      "Cartoon Network",
      "ADN TV+",
@@ -2437,7 +2437,7 @@ window.SITE_DATA = {
    },
    {
     "name": "Game Shows",
-    "channels": 46,
+    "channels": 47,
     "backups": 61,
     "samples": [
      "America Says",
@@ -2452,8 +2452,8 @@ window.SITE_DATA = {
    },
    {
     "name": "International",
-    "channels": 3058,
-    "backups": 324,
+    "channels": 3060,
+    "backups": 325,
     "samples": [
      "Суспільне Суми Ⓢ",
      "Суспільне Хмельницький Ⓢ",
@@ -2467,8 +2467,8 @@ window.SITE_DATA = {
    },
    {
     "name": "News",
-    "channels": 1078,
-    "backups": 419,
+    "channels": 1081,
+    "backups": 421,
     "samples": [
      "CNN",
      "Sky News",
@@ -2483,7 +2483,7 @@ window.SITE_DATA = {
    {
     "name": "Movies",
     "channels": 939,
-    "backups": 379,
+    "backups": 383,
     "samples": [
      "AMC",
      "00s Replay",
@@ -2497,8 +2497,8 @@ window.SITE_DATA = {
    },
    {
     "name": "Music",
-    "channels": 910,
-    "backups": 274,
+    "channels": 911,
+    "backups": 283,
     "samples": [
      "MTV",
      "הרדיו הטוב 106.4FM (The Best Radio)",
@@ -2512,7 +2512,7 @@ window.SITE_DATA = {
    },
    {
     "name": "Entertainment",
-    "channels": 799,
+    "channels": 802,
     "backups": 336,
     "samples": [
      "Comedy Central",
@@ -2528,7 +2528,7 @@ window.SITE_DATA = {
    {
     "name": "United States",
     "channels": 781,
-    "backups": 268,
+    "backups": 274,
     "samples": [
      "123GO!",
      "21 Jump Street",
@@ -2572,8 +2572,8 @@ window.SITE_DATA = {
    },
    {
     "name": "Canada",
-    "channels": 332,
-    "backups": 56,
+    "channels": 333,
+    "backups": 57,
     "samples": [
      "123GO!",
      "21 Jump Street",
@@ -2603,7 +2603,7 @@ window.SITE_DATA = {
    {
     "name": "Kids",
     "channels": 309,
-    "backups": 121,
+    "backups": 122,
     "samples": [
      "Nickelodeon",
      "Nick Jr",
@@ -2723,7 +2723,7 @@ window.SITE_DATA = {
    {
     "name": "A&E Networks",
     "channels": 124,
-    "backups": 119,
+    "backups": 120,
     "samples": [
      "A&E",
      "60 Days In by A&E",
@@ -2872,15 +2872,15 @@ window.SITE_DATA = {
    },
    {
     "name": "Backup",
-    "channels": 44,
-    "backups": 66,
+    "channels": 43,
+    "backups": 62,
     "samples": [
-     "9XM",
      "Asianet",
      "ATN Bangla UK",
      "B4U Bhojpuri",
      "Channel 9",
-     "Channel S"
+     "Channel S",
+     "Channel S UK"
     ],
     "file": "categories/All/Backup.m3u",
     "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/Backup.m3u"
@@ -2962,7 +2962,7 @@ window.SITE_DATA = {
    },
    {
     "name": "Africa",
-    "channels": 23,
+    "channels": 24,
     "backups": 0,
     "samples": [
      "2M Monde HD",
@@ -2993,7 +2993,7 @@ window.SITE_DATA = {
    {
     "name": "Reality",
     "channels": 20,
-    "backups": 39,
+    "backups": 40,
     "samples": [
      "Bachelor Nation",
      "Bad Girls Club",
@@ -3053,7 +3053,7 @@ window.SITE_DATA = {
    {
     "name": "Crime",
     "channels": 13,
-    "backups": 14,
+    "backups": 15,
     "samples": [
      "Chasing Criminals",
      "COPS en Español",
@@ -3362,6 +3362,19 @@ window.SITE_DATA = {
     "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/Westerns.m3u"
    },
    {
+    "name": "Review",
+    "channels": 4,
+    "backups": 2,
+    "samples": [
+     "BTV Chattogram",
+     "Channel 16",
+     "NTV Malayalam",
+     "Thikana TV"
+    ],
+    "file": "categories/All/Review.m3u",
+    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/Review.m3u"
+   },
+   {
     "name": "Rádios",
     "channels": 4,
     "backups": 0,
@@ -3438,7 +3451,7 @@ window.SITE_DATA = {
    {
     "name": "Fallback",
     "channels": 3,
-    "backups": 10,
+    "backups": 11,
     "samples": [
      "Trace Brasil",
      "Trace Latina",
@@ -3470,18 +3483,6 @@ window.SITE_DATA = {
     ],
     "file": "categories/All/Relax.m3u",
     "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/Relax.m3u"
-   },
-   {
-    "name": "Review",
-    "channels": 3,
-    "backups": 2,
-    "samples": [
-     "BTV Chattogram",
-     "NTV Malayalam",
-     "Thikana TV"
-    ],
-    "file": "categories/All/Review.m3u",
-    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/Review.m3u"
    },
    {
     "name": "Romance",

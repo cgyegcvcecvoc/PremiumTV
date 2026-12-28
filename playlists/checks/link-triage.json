@@ -5,11 +5,11 @@
   "published_playlist": "playlists/PremiumTV.m3u",
   "dead_total": 4804,
   "unverified_total": 5441,
-  "dead_kept_by_other_link": 742,
+  "dead_kept_by_other_link": 743,
   "dead_kept_by_restored_url": 2,
-  "dead_lost_entries": 4062,
-  "dead_lost_stations": 3821,
-  "dead_lost_stations_with_candidates": 87,
+  "dead_lost_entries": 4061,
+  "dead_lost_stations": 3820,
+  "dead_lost_stations_with_candidates": 86,
   "dead_by_source": [
     {
       "name": "iptv-org",
@@ -210,9 +210,9 @@
       "count": 18
     }
   ],
-  "unverified_retained_urls": 1175,
-  "unverified_station_kept": 1970,
-  "unverified_station_lost": 3471,
+  "unverified_retained_urls": 1204,
+  "unverified_station_kept": 1983,
+  "unverified_station_lost": 3458,
   "lost_stations": [
     {
       "key": "1hdsport1|ISRAEL",
@@ -634,19 +634,6 @@
       "candidates": [],
       "decision": "",
       "decision_reason": ""
-    },
-    {
-      "key": "ctsportplus|CZECHIA",
-      "name": "\u010cT sport Plus",
-      "country": "Czechia",
-      "source": "aria-plus",
-      "reason": "html page, not a stream",
-      "url": "https://sktv.mxnticek.eu/new/stream.php?ch=%C4%8CT+sport+Plus",
-      "candidates": [
-        "https://sktv.mxnticek.eu/new/stream.php?ch=%C4%8CT%20sport%20Plus"
-      ],
-      "decision": "dropped",
-      "decision_reason": "Dropped: candidate failed deep probe (html page, not a stream)."
     },
     {
       "key": "dsport|INTERNATIONAL",
@@ -42423,10 +42410,10 @@
       "decision_reason": ""
     }
   ],
-  "lost_stations_with_candidates": 97,
+  "lost_stations_with_candidates": 96,
   "decisions_total": 145,
-  "decisions_restored": 14,
-  "decisions_dropped": 131,
+  "decisions_restored": 15,
+  "decisions_dropped": 130,
   "decisions_working": 0,
   "decisions": [
     {
@@ -43256,13 +43243,14 @@
       "candidates": [
         {
           "url": "https://sktv.mxnticek.eu/new/stream.php?ch=%C4%8CT%20sport%20Plus",
-          "status": "offline",
-          "reason": "html page, not a stream"
+          "status": "working",
+          "reason": "hls, segment ok"
         }
       ],
-      "decision": "dropped",
-      "decision_reason": "Dropped: candidate failed deep probe (html page, not a stream).",
-      "restored_url": null
+      "decision": "restored",
+      "decision_reason": "Deep probe played HLS segments; restored to curated-channels.m3u and published.",
+      "restored_url": "https://sktv.mxnticek.eu/new/stream.php?ch=%C4%8CT%20sport%20Plus",
+      "last_triaged_run_id": "20261225T193328Z-3072"
     },
     {
       "key": "italyserieaatalantavsnapoli2fawa|USA",
