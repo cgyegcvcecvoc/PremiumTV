@@ -2,7 +2,7 @@
 
 Updated: **2026-12-25 02:34 PM EST** (2026-12-25 19:34 UTC) — _9:41 AM recheck (catch-up +4h 51m)_
 
-Total countries: **175**  |  Total confirmed working channels: **18893**
+Total countries: **175**  |  Total confirmed working channels: **18894**
 
 | Country | Working channels | Playlist file | Country EPG (`.xml`) | Raw M3U URL | Raw EPG URL |
 |---|---:|---|---|---|---|
@@ -95,7 +95,7 @@ Total countries: **175**  |  Total confirmed working channels: **18893**
 | Guatemala | 11 | [`Guatemala.m3u`](Guatemala.m3u) | [`Guatemala.xml`](../../EPG/Guatemala.xml) | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Guatemala.m3u` | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Guatemala.xml` |
 | Guyana | 10 | [`Guyana.m3u`](Guyana.m3u) | [`Guyana.xml`](../../EPG/Guyana.xml) | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Guyana.m3u` | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Guyana.xml` |
 | New Zealand | 10 | [`New_Zealand.m3u`](New_Zealand.m3u) | [`New_Zealand.xml`](../../EPG/New_Zealand.xml) | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/New_Zealand.m3u` | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/New_Zealand.xml` |
-| Norway | 10 | [`Norway.m3u`](Norway.m3u) | [`Norway.xml`](../../EPG/Norway.xml) | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Norway.m3u` | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Norway.xml` |
+| Norway | 11 | [`Norway.m3u`](Norway.m3u) | [`Norway.xml`](../../EPG/Norway.xml) | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Norway.m3u` | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Norway.xml` |
 | Ghana | 9 | [`Ghana.m3u`](Ghana.m3u) | [`Ghana.xml`](../../EPG/Ghana.xml) | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Ghana.m3u` | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Ghana.xml` |
 | Lithuania | 9 | [`Lithuania.m3u`](Lithuania.m3u) | [`Lithuania.xml`](../../EPG/Lithuania.xml) | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Lithuania.m3u` | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Lithuania.xml` |
 | Tunisia | 9 | [`Tunisia.m3u`](Tunisia.m3u) | [`Tunisia.xml`](../../EPG/Tunisia.xml) | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Tunisia.m3u` | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Tunisia.xml` |

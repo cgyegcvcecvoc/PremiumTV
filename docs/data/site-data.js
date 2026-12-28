@@ -12,7 +12,7 @@ window.SITE_DATA = {
   "changelog_doc": "https://docs.google.com/document/d/1anjXfhv6qXz9ZsSldHBMqsfDt8d44W8N_ayqYAloeNM/edit?usp=drivesdk"
  },
  "stats": {
-  "confirmed_channels": 18893,
+  "confirmed_channels": 18894,
   "unique_links": 27961,
   "countries": 175,
   "last_run_utc": "2026-12-25 19:42 UTC",
@@ -23,7 +23,7 @@ window.SITE_DATA = {
    "name": "PremiumTV.m3u",
    "description": "Every confirmed-working channel, grouped by category.",
    "url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/PremiumTV.m3u",
-   "count": 18893
+   "count": 18894
   },
   "priority": {
    "name": "Priority_Channels.m3u",
@@ -1314,6 +1314,16 @@ window.SITE_DATA = {
    "epg_present": true
   },
   {
+   "slug": "Norway",
+   "name": "Norway",
+   "iso2": "NO",
+   "region": false,
+   "count": 11,
+   "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Norway.m3u",
+   "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Norway.xml",
+   "epg_present": true
+  },
+  {
    "slug": "Guyana",
    "name": "Guyana",
    "iso2": "GY",
@@ -1331,16 +1341,6 @@ window.SITE_DATA = {
    "count": 10,
    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/New_Zealand.m3u",
    "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/New_Zealand.xml",
-   "epg_present": true
-  },
-  {
-   "slug": "Norway",
-   "name": "Norway",
-   "iso2": "NO",
-   "region": false,
-   "count": 10,
-   "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Norway.m3u",
-   "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Norway.xml",
    "epg_present": true
   },
   {
@@ -2205,8 +2205,8 @@ window.SITE_DATA = {
   }
  ],
  "lineup": {
-  "entries": 18893,
-  "unique_channels": 14677,
+  "entries": 18894,
+  "unique_channels": 14678,
   "backup_feeds": 4216,
   "channels_with_backups": 2141,
   "categories": 97,
@@ -2219,7 +2219,7 @@ window.SITE_DATA = {
    "480p": 246,
    "lower": 180,
    "generic_hd_sd": 0,
-   "unlabelled": 8589
+   "unlabelled": 8590
   },
   "hd_channels": 5088,
   "featured": [
@@ -2452,7 +2452,7 @@ window.SITE_DATA = {
    },
    {
     "name": "International",
-    "channels": 3057,
+    "channels": 3058,
     "backups": 324,
     "samples": [
      "Суспільне Суми Ⓢ",
