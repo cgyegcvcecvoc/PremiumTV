@@ -8,7 +8,7 @@ produced a run at all. The cron expressions and their `timezone:` keys were
 correct; GitHub simply queued or dropped them under load.
 
 This script makes the schedule self-healing. It is started often (every 5
-minutes, and on completion of the data workflows) by
+minutes off-peak, and on completion of every other workflow) by
 `.github/workflows/schedule-guard.yml` and asks one question:
 
     "Is any slot from today's schedule still uncovered, and is it late enough
@@ -489,6 +489,13 @@ def http_error_detail(exc: urllib.error.HTTPError) -> str:
 
 
 ACTIVE_STATES = {"queued", "in_progress", "requested", "waiting", "pending"}
+# A completed run with one of these conclusions published nothing useful. It
+# must not arm the 25-minute cooldown for the next catch-up: on 2026-12-24/25
+# failed scrapes every few minutes kept the guard "busy" for hours, which is
+# why catch-ups waited +9h 26m and +14h 14m. A completed run with no conclusion
+# (older API shapes, test fixtures) still counts as a normal recent run.
+UNSUCCESSFUL_CONCLUSIONS = {"failure", "cancelled", "timed_out",
+                            "startup_failure", "action_required"}
 
 
 def scrape_is_busy(repo: str, token: str, workflow: str = "scrape.yml",
@@ -529,6 +536,13 @@ def scrape_is_busy(repo: str, token: str, workflow: str = "scrape.yml",
                 return True, f"run {run.get('id')} is {status}{detail}"
             stale_pending.append(f"{run.get('id')} ({status} {int(age)} min)")
             continue
+        if status == "completed":
+            conclusion = str(run.get("conclusion") or "").lower()
+            if conclusion in UNSUCCESSFUL_CONCLUSIONS:
+                # It published nothing, so it must not defer the catch-up that
+                # answers the slot it failed to cover. The failure is still
+                # reported below when the workflow is otherwise idle.
+                continue
         if started and 0 <= age < cooldown_minutes:
             return True, f"run {run.get('id')} started {int(age)} min ago"
     if stale_pending:
