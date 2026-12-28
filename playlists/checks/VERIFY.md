@@ -1,11 +1,11 @@
 # Playlist and guide verification
 
-- **Generated:** 2026-12-28T16:28:14+00:00 UTC
-- **Playlists checked:** 179 (42644 entries)
+- **Generated:** 2026-12-28T17:04:03+00:00 UTC
+- **Playlists checked:** 179 (42646 entries)
 - **Playlists with problems:** 0
-- **Playlists with guide-coverage notes:** 66
+- **Playlists with guide-coverage notes:** 67
 - **Links published that the deep check called dead:** 0
-- **Category shelf files:** 205 (0 problem(s))
+- **Category shelf files:** 205 (1 problem(s))
 - **Curated categories (in the published order):** Sports, Sports Backups, Lifestyle, Lifestyle Backups, Fox Channels, CBS, NBC, Cartoons, Cartoons Backups, PBS, PBS Backups, Game Shows, Game Shows Backups, International, International Backups, News, News Backups, Music, Music Backups, Religious, Religious Backups, Entertainment, Entertainment Backups, Movies, Movies Backups, Kids, Kids Backups, Culture, Culture Backups, Documentary, Documentary Backups, Europe, Europe Backups, Education, Education Backups, Asia, Legislative, Legislative Backups, Business, Business Backups, Africa, North America, Series, Series Backups, South America, A&E Networks, A&E Networks Backups, Family, Classic TV, Comedy, Comedy Backups, United States, United States Backups, Canada, Canada Backups, Weather, Backup, Backup Backups, United Kingdom, United Kingdom Backups, Andalucía, Australia, Australia Backups, Beachcam, Bonaire, C. Valenciana, Cataluña, DLTV, India, India Backups, Indian Bangla, LᴏᴄᴀʟNᴏᴡ: More Cities, NZ, Online TV, Reality, Romance, UK, Other, Other Backups
 - **Maximum guides a header may advertise:** 2
 
@@ -13,7 +13,7 @@
 
 | Playlist | Entries | Groups in use | Out of order | Groups to normalise | Header guides | Dead links | EPG ids declared | EPG ids with listings |
 |---|---:|---|---:|---:|---:|---:|---:|---:|
-| `playlists/PremiumTV.m3u` | 18893 | Sports, Lifestyle, Fox Channels, CBS, NBC, NBC Sports Channels, Cartoons, PBS, Game Shows, International, News, Movies, Music, Entertainment, United States, Religious, Documentary, Canada, Europe, Kids, United Kingdom, Series, Asia, Australia, Beachcam, India, LᴏᴄᴀʟNᴏᴡ: More Cities, A&E Networks, Culture, Education, South America, Comedy, Legislative, NZ, Business, North America, Classic TV, Backup, Andalucía, Local TV, En Español, Family, Au, Africa, Cataluña, Reality, CREATORS, C. Valenciana, Drama, Crime, Aria Web Channels, Musicales, Nz, Weather, Indian Bangla, Online TV, Sci-Fi, UK, DLTV, Int. América, Galicia, Int. Europa, Religiosos, Infantiles, Int. Otros, País Vasco, C. de Madrid, Canarias, True Crime, Westerns, Rádios, Season's Greetings, 100 ou Mais, Cantabria, Castilla-La Mancha, Extremadura, Fallback, Int. Asia, Relax, Review, Romance, Spanish Language, Sydney, Animals & Nature, Bonaire, Brisbane, C. Foral de Navarra, Crime Drama, Educational, Eventuales, FEATURED, Generalistas, Global TV, HISTORY + DOCS, Int. África, LᴏᴄᴀʟNᴏᴡ: Action, Other | 0 | 0 | 3 | 0 | 14474/14474 (100.0%) | 3545 (24.5%) |
+| `playlists/PremiumTV.m3u` | 18894 | Sports, Lifestyle, Fox Channels, CBS, NBC, NBC Sports Channels, Cartoons, PBS, Game Shows, International, News, Movies, Music, Entertainment, United States, Religious, Documentary, Canada, Europe, Kids, United Kingdom, Series, Asia, Australia, Beachcam, India, LᴏᴄᴀʟNᴏᴡ: More Cities, A&E Networks, Culture, Education, South America, Comedy, Legislative, NZ, Business, North America, Classic TV, Backup, Andalucía, Local TV, En Español, Family, Au, Africa, Cataluña, Reality, CREATORS, C. Valenciana, Drama, Crime, Aria Web Channels, Musicales, Nz, Weather, Indian Bangla, Online TV, Sci-Fi, UK, DLTV, Int. América, Galicia, Int. Europa, Religiosos, Infantiles, Int. Otros, País Vasco, C. de Madrid, Canarias, True Crime, Westerns, Rádios, Season's Greetings, 100 ou Mais, Cantabria, Castilla-La Mancha, Extremadura, Fallback, Int. Asia, Relax, Review, Romance, Spanish Language, Sydney, Animals & Nature, Bonaire, Brisbane, C. Foral de Navarra, Crime Drama, Educational, Eventuales, FEATURED, Generalistas, Global TV, HISTORY + DOCS, Int. África, LᴏᴄᴀʟNᴏᴡ: Action, Other | 0 | 0 | 3 | 0 | 14474/14475 (100.0%) | 3545 (24.5%) |
 | `playlists/AE_Channels.m3u` | 251 | Lifestyle, Game Shows, A&E Networks, Reality, Documentary, United States | 0 | 0 | 3 | 0 | 130/130 (100.0%) | 57 (43.9%) |
 | `playlists/Priority_Channels.m3u` | 24 | Sports, Cartoons, Kids, Entertainment, International | 0 | 0 | 3 | 0 | 12/12 (100.0%) | 8 (66.7%) |
 | `playlists/countries/Afghanistan.m3u` | 8 | International, Education, Movies, Music, Religious | 0 | 0 | 1 | 0 | 8/8 (100.0%) | 0 (0.0%) |
@@ -133,7 +133,7 @@
 | `playlists/countries/Nigeria.m3u` | 31 | International, Religious, Africa, News, Culture, Movies | 0 | 0 | 1 | 0 | 30/30 (100.0%) | 2 (6.7%) |
 | `playlists/countries/North_Korea.m3u` | 4 | Sports, Asia, Education | 0 | 0 | 1 | 0 | 4/4 (100.0%) | 0 (0.0%) |
 | `playlists/countries/North_Macedonia.m3u` | 8 | International, Music | 0 | 0 | 1 | 0 | 8/8 (100.0%) | 2 (25.0%) |
-| `playlists/countries/Norway.m3u` | 10 | Sports, Lifestyle, International, Documentary, Kids | 0 | 0 | 1 | 0 | 7/7 (100.0%) | 6 (85.7%) |
+| `playlists/countries/Norway.m3u` | 11 | Sports, Lifestyle, International, Documentary, Kids | 0 | 0 | 1 | 0 | 7/8 (87.5%) | 6 (75.0%) |
 | `playlists/countries/Oman.m3u` | 7 | Sports, Romance, International, News, Religious | 0 | 0 | 1 | 0 | 7/7 (100.0%) | 0 (0.0%) |
 | `playlists/countries/Pakistan.m3u` | 34 | Sports, Lifestyle, Religious, International, News, Music, Other | 0 | 0 | 1 | 0 | 25/25 (100.0%) | 3 (12.0%) |
 | `playlists/countries/Palestine.m3u` | 13 | International, Music, News, Asia, Education, Other | 0 | 0 | 1 | 0 | 12/12 (100.0%) | 0 (0.0%) |
@@ -195,11 +195,14 @@
 
 ## Problems
 
-None: every playlist is canonical, in order, and free of links the deep check confirmed dead.
+### Category shelf
+
+- categories/All/International.m3u is stale: 3057 entries committed, 3058 expected (run scripts/build_categories.py); e.g. 'NRK 1' is not in it
+
 
 ## Category shelf
 
-The `categories/` shelf is re-planned from the published playlists on every run: **205 of 205 file(s) present**, 205 in step with the published order.
+The `categories/` shelf is re-planned from the published playlists on every run: **205 of 205 file(s) present**, 204 in step with the published order.
 
 | # | Shelf file | Scope | Category | Channels | Status |
 |---|---|---|---|---:|---|
@@ -285,7 +288,7 @@ The `categories/` shelf is re-planned from the published playlists on every run:
 | 80 | `categories/All/PBS_Backups.m3u` | World | PBS Backups | 31 | ok |
 | 81 | `categories/All/Game_Shows.m3u` | World | Game Shows | 46 | ok |
 | 82 | `categories/All/Game_Shows_Backups.m3u` | World | Game Shows Backups | 61 | ok |
-| 83 | `categories/All/International.m3u` | World | International | 3057 | ok |
+| 83 | `categories/All/International.m3u` | World | International | 3058 | stale |
 | 84 | `categories/All/International_Backups.m3u` | World | International Backups | 324 | ok |
 | 85 | `categories/All/News.m3u` | World | News | 1078 | ok |
 | 86 | `categories/All/News_Backups.m3u` | World | News Backups | 419 | ok |
@@ -457,6 +460,7 @@ Each file is a slice of an already published playlist, so its sorting is the pub
 - `playlists/countries/Myanmar.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
 - `playlists/countries/Namibia.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
 - `playlists/countries/North_Korea.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
+- `playlists/countries/Norway.m3u`: the advertised guide declares 7 of 8 playlist ids; the next EPG build adds the rest
 - `playlists/countries/Oman.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
 - `playlists/countries/Palestine.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared
 - `playlists/countries/Panama.m3u`: the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared

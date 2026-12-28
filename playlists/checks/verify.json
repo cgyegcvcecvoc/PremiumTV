@@ -1,6 +1,6 @@
 {
-  "run_id": "20261228T162814Z",
-  "generated_utc": "2026-12-28T16:28:14+00:00",
+  "run_id": "20261228T170403Z",
+  "generated_utc": "2026-12-28T17:04:03+00:00",
   "group_order": [
     "Sports",
     "Sports Backups",
@@ -96,13 +96,13 @@
   "max_header_guides": 2,
   "totals": {
     "playlists": 179,
-    "entries": 42644,
+    "entries": 42646,
     "playlists_with_issues": 0,
-    "playlists_with_warnings": 66,
+    "playlists_with_warnings": 67,
     "dead_links_published": 0,
     "frozen_legacy_feeds": [],
     "shelf_files": 205,
-    "shelf_problems": 0,
+    "shelf_problems": 1,
     "epg_sources": {
       "finished_utc": "2026-12-25T13:49:37Z",
       "counts": {
@@ -118,9 +118,9 @@
   "playlists": [
     {
       "file": "playlists/PremiumTV.m3u",
-      "entries": 18893,
+      "entries": 18894,
       "sanctioned_notice": 0,
-      "unique_urls": 18893,
+      "unique_urls": 18894,
       "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/PremiumTV.xml",
@@ -210,7 +210,7 @@
         ]
       },
       "groups": {
-        "International": 3057,
+        "International": 3058,
         "News": 1078,
         "Movies": 939,
         "Music": 910,
@@ -242,7 +242,7 @@
         "Cartoons": 310,
         "PBS": 80,
         "Game Shows": 107,
-        "International": 3381,
+        "International": 3382,
         "News": 1497,
         "Movies": 1318,
         "Music": 1184,
@@ -335,9 +335,9 @@
       "dead_links": [],
       "epg": {
         "declared_ids": 14481,
-        "playlist_ids": 14474,
+        "playlist_ids": 14475,
         "matched_ids": 14474,
-        "coverage": 1.0,
+        "coverage": 0.9999,
         "ids_with_programmes": 3545,
         "programme_coverage": 0.2449,
         "guide_programmes": 79128,
@@ -7628,9 +7628,9 @@
     },
     {
       "file": "playlists/countries/Norway.m3u",
-      "entries": 10,
+      "entries": 11,
       "sanctioned_notice": 0,
-      "unique_urls": 10,
+      "unique_urls": 11,
       "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Norway.xml"
@@ -7651,9 +7651,9 @@
         ]
       },
       "groups": {
+        "International": 3,
         "Sports Backups": 2,
         "Lifestyle": 2,
-        "International": 2,
         "Sports": 1,
         "Lifestyle Backups": 1,
         "Documentary": 1,
@@ -7663,7 +7663,7 @@
       "categories": {
         "Sports": 3,
         "Lifestyle": 3,
-        "International": 2,
+        "International": 3,
         "Documentary": 1,
         "Kids": 1
       },
@@ -7671,16 +7671,18 @@
       "dead_links": [],
       "epg": {
         "declared_ids": 7,
-        "playlist_ids": 7,
+        "playlist_ids": 8,
         "matched_ids": 7,
-        "coverage": 1.0,
+        "coverage": 0.875,
         "ids_with_programmes": 6,
-        "programme_coverage": 0.8571,
+        "programme_coverage": 0.75,
         "guide_programmes": 502,
         "problem": ""
       },
       "issues": [],
-      "warnings": []
+      "warnings": [
+        "the advertised guide declares 7 of 8 playlist ids; the next EPG build adds the rest"
+      ]
     },
     {
       "file": "playlists/countries/Oman.m3u",
@@ -12305,8 +12307,9 @@
         "file": "categories/All/International.m3u",
         "scope": "World",
         "category": "International",
-        "channels": 3057,
-        "status": "ok"
+        "channels": 3058,
+        "status": "stale",
+        "committed": 3057
       },
       {
         "file": "categories/All/International_Backups.m3u",
@@ -13164,8 +13167,10 @@
       }
     ],
     "expected_files": 205,
-    "issues": [],
-    "note": "every shelf file matches the published order"
+    "issues": [
+      "categories/All/International.m3u is stale: 3057 entries committed, 3058 expected (run scripts/build_categories.py); e.g. 'NRK 1' is not in it"
+    ],
+    "note": ""
   },
   "quarantine_entries": 2136
 }
