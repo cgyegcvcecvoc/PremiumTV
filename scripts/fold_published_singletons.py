@@ -3,8 +3,9 @@
 
 The scraper runs ``categorize.fold_singleton_groups`` while it builds each
 playlist. When the taxonomy changes after a publish, the checked-in country
-lists and ``playlists/AE_Channels.m3u`` need the same fold again without a full
-scrape. This tool applies that one rule to the files on disk:
+lists, ``playlists/AE_Channels.m3u`` and ``playlists/Priority_Channels.m3u``
+need the same fold again without a full scrape. This tool applies that one rule
+to the files on disk:
 
 * read each derived playlist and keep its header and title lines exactly;
 * fold one-channel groups with ``categorize.fold_singleton_groups`` (curated
@@ -49,8 +50,8 @@ def relative(path: Path) -> str:
 
 
 def default_playlists(out_dir: Path = PLAYLISTS) -> list[Path]:
-    """The derived playlists this tool folds: A&E plus every country list."""
-    targets = [out_dir / "AE_Channels.m3u"]
+    """The derived playlists this tool folds: A&E, Priority and every country list."""
+    targets = [out_dir / "AE_Channels.m3u", out_dir / "Priority_Channels.m3u"]
     targets += sorted((out_dir / "countries").glob("*.m3u"))
     return [path for path in targets if path.is_file()]
 
@@ -98,7 +99,7 @@ def main(argv=None) -> int:
     parser = argparse.ArgumentParser(
         description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("files", nargs="*",
-                        help="specific playlists to fold (default: AE_Channels.m3u and countries/*.m3u)")
+                        help="specific playlists to fold (default: AE_Channels.m3u, Priority_Channels.m3u and countries/*.m3u)")
     parser.add_argument("--check", action="store_true",
                         help="write nothing; exit 1 when a playlist is not folded")
     parser.add_argument("--dry-run", action="store_true",
