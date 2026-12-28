@@ -20,8 +20,19 @@ class SortingTest {
         CategoryGroup("Beta", 40),
     )
 
-    @Test fun publishedKeepsTheRepositoryOrder() {
-        assertEquals(listOf("Zoo", "Alpha", "News", "Beta"), CategorySort.Published.sort(groups).map { it.name })
+    @Test fun publishedSortsSidebarAlphabetically() {
+        assertEquals(
+            listOf("Alpha", "Beta", "News", "Zoo"),
+            CategorySort.Published.sort(groups).map { it.name },
+        )
+    }
+
+    @Test fun publishedFoldsBackupGroupsIntoTheirParents() {
+        val withBackups = groups + CategoryGroup("Alpha Backups", 5)
+        assertEquals(
+            listOf("Alpha", "Beta", "News", "Zoo"),
+            CategorySort.Published.sort(withBackups).map { it.name },
+        )
     }
 
     @Test fun alphabeticalSortsCaseInsensitivelyBothWays() {
