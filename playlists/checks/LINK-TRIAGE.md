@@ -1,15 +1,15 @@
 # Link triage
 
-- **Run:** `20261225T180545Z-3099` — manual re-scrape (run-scrape.txt)
-- **Started:** 2026-12-25T18:05:45Z
+- **Run:** `20261225T193328Z-3072` — 9:41 AM recheck (catch-up +4h 51m)
+- **Started:** 2026-12-25T19:33:28Z
 - **Published playlist compared:** `playlists/PremiumTV.m3u`
 
 ## Confirmed-dead links (fix these first)
 
-- **Dead links in the report:** 4496
-- **Still served by another link of the same station:** 682 links (including 2 restored feeds published under another country key)
-- **Dead links whose station is not published:** 3814 links across 3585 stations
-- **Lost stations with untried replacement candidates in the pool:** 62
+- **Dead links in the report:** 4804
+- **Still served by another link of the same station:** 742 links (including 2 restored feeds published under another country key)
+- **Dead links whose station is not published:** 4062 links across 3821 stations
+- **Lost stations with untried replacement candidates in the pool:** 87
 
 All confirmed-dead links are already out of the published playlist. The
 triage task is the stations in the third line: replace a dead link from the
@@ -19,14 +19,14 @@ pool or the sources, or accept the drop knowingly (never silently).
 
 | Source | Dead links |
 |---|---:|
-| `iptv-org` | 2286 |
-| `free-tv` | 418 |
-| `plex-live` | 343 |
-| `openstream` | 291 |
-| `aria-plus` | 289 |
-| `BDIX-IPTV` | 169 |
+| `iptv-org` | 2303 |
+| `plex-live` | 504 |
+| `free-tv` | 428 |
+| `aria-plus` | 334 |
+| `openstream` | 293 |
+| `xtemus` | 174 |
+| `BDIX-IPTV` | 173 |
 | `samsung-tv-plus` | 168 |
-| `xtemus` | 104 |
 | `matthuisman-mjh` | 103 |
 | `tdtchannels` | 98 |
 | `m3upt` | 83 |
@@ -36,59 +36,59 @@ pool or the sources, or accept the drop knowingly (never silently).
 
 | Reason | Dead links |
 |---|---:|
-| HTTP 404 | 1620 |
-| quarantined: connection refused | 1500 |
+| HTTP 404 | 1797 |
+| quarantined: connection refused | 1501 |
 | quarantined: playlist only, HTTP 403 | 390 |
-| html page, not a stream | 272 |
-| quarantined: variant HTTP 404 | 151 |
-| HTTP 400 | 121 |
-| quarantined: playlist only, HTTP 404 | 90 |
-| quarantined: HTTP 404 | 82 |
+| html page, not a stream | 337 |
+| quarantined: variant HTTP 404 | 152 |
+| HTTP 400 | 126 |
+| quarantined: HTTP 404 | 92 |
+| quarantined: playlist only, HTTP 404 | 89 |
 | quarantined: empty HLS playlist | 81 |
 | quarantined: playlist only, HTTP 400 | 35 |
+| HTTP 458 | 31 |
 | HTTP 451 | 19 |
-| quarantined: dns lookup failed | 18 |
 
 ## Unverified links (work these with retries)
 
-- **Unverified links in the report:** 6022
-- **Already retained in the published playlist by the grace window:** 1393 links
-- **Station still published under another link:** 2291 links
-- **Station not published (at risk when grace expires):** 3731 links
+- **Unverified links in the report:** 5441
+- **Already retained in the published playlist by the grace window:** 1175 links
+- **Station still published under another link:** 1970 links
+- **Station not published (at risk when grace expires):** 3471 links
 
 ### Unverified by reason
 
 | Reason | Links |
 |---|---:|
-| HTTP 429 | 1819 |
-| HTTP 403 | 1501 |
-| TimeoutError | 1495 |
-| gaierror | 356 |
-| ConnectionRefusedError | 217 |
-| HTTP 401 | 183 |
-| SSLError | 95 |
-| OSError | 95 |
-| HTTP 503 | 76 |
-| HTTP 502 | 63 |
-| RemoteDisconnected | 34 |
+| TimeoutError | 1503 |
+| HTTP 403 | 1475 |
+| HTTP 429 | 1307 |
+| gaierror | 353 |
+| HTTP 401 | 224 |
+| ConnectionRefusedError | 221 |
+| SSLError | 98 |
+| HTTP 503 | 74 |
+| HTTP 502 | 52 |
+| RemoteDisconnected | 36 |
+| OSError | 20 |
 | HTTP 500 | 18 |
 
 ### Unverified by source
 
 | Source | Links |
 |---|---:|
-| `iptv-org` | 1713 |
-| `aria-plus` | 1283 |
-| `plex-live` | 1054 |
-| `curated-channels` | 694 |
-| `free-tv` | 467 |
+| `iptv-org` | 1749 |
+| `aria-plus` | 1213 |
+| `curated-channels` | 894 |
+| `free-tv` | 455 |
+| `plex-live` | 422 |
 | `samsung-tv-plus` | 200 |
 | `tubi-live` | 139 |
-| `xtemus` | 103 |
 | `israel-tv-plus` | 56 |
-| `tdtchannels` | 53 |
-| `openstream` | 51 |
+| `openstream` | 49 |
 | `aria` | 38 |
+| `matthuisman-mjh` | 37 |
+| `tdtchannels` | 35 |
 
 ## Lost stations to triage
 
@@ -106,7 +106,9 @@ source; publish it only after it plays.
 | CCTV-Billiards (1080p) | `iptv-org` | quarantined: connection refused (failed the deep check 2x, last 2026-12-23T13:21:21Z) | `http://38.75.136.137:98/gslb/dsdqpub/ystq.m3u8?auth=testpub` | dropped |
 | CCTV-Golf & Tennis (1080p) | `iptv-org` | quarantined: connection refused (failed the deep check 2x, last 2026-12-23T13:21:21Z) | `http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub` | dropped |
 | CCTV-Storm Football (1080p) | `iptv-org` | quarantined: connection refused (failed the deep check 2x, last 2026-12-23T13:21:21Z) | `http://38.75.136.137:98/gslb/dsdqpub/fyzq.m3u8?auth=testpub` | dropped |
+| ČT sport Plus | `aria-plus` | html page, not a stream | `https://sktv.mxnticek.eu/new/stream.php?ch=%C4%8CT%20sport%20Plus` | dropped |
 | JOJ Šport | `aria-plus` | HTTP 404 | `https://sktv.mxnticek.eu/new/stream.php?ch=JOJ%20%C5%A0port` | dropped |
+| TVM Sport+ | `aria-plus` | HTTP 458 | `http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=1055766&extension=ts&play_token=Zjn3rCkJXB` | dropped |
 | CCTV-Health (1080p) | `iptv-org` | quarantined: connection refused (failed the deep check 2x, last 2026-12-23T13:21:21Z) | `http://38.75.136.137:98/gslb/dsdqpub/wsjk.m3u8?auth=testpub` | dropped |
 | CCTV-Women's Fashion SD (1080p) | `iptv-org` | quarantined: connection refused (failed the deep check 2x, last 2026-12-23T13:21:21Z) | `http://38.75.136.137:98/gslb/dsdqpub/nxss.m3u8?auth=testpub` | dropped |
 | CBS (Eastern Feed) | `aria-plus` | quarantined: connection refused (failed the deep check 2x, last 2026-12-23T13:27:25Z) | `http://4.30.180.36:8420/cbs/index.m3u8?token=test` | dropped |
@@ -115,36 +117,34 @@ source; publish it only after it plays.
 | Anibox | `aria` | quarantined: variant HTTP 404 (failed the deep check 1x, last 2026-12-21T15:13:06Z) | `https://live-th10.myjktv.com/watch/live.m3u8?video=childrens_tv_540&sid=wFdJ4QMT2oZBXwymF3VHa465rjFtIHKl4GKeb8tA&secret=1fac8b353644c226b9b4120f289afa86&time=1771648802` | dropped |
 | CS Mystery | `aria-plus` | HTTP 404 | `https://sktv.mxnticek.eu/new/stream.php?ch=CS%20Mystery` | dropped |
 | JEI TV | `aria` | quarantined: variant HTTP 404 (failed the deep check 1x, last 2026-12-21T15:13:06Z) | `https://live-th10.myjktv.com/watch/live.m3u8?video=jei_jenung_540&sid=0U5gGVD8MUVHzIdG1JINTEXBzFPw1TS9XkiLqQM0&secret=8aabea762716b38bbc4b6c6fa0bbe509&time=1771648766` | dropped |
-| JOJ 24 | `aria-plus` | html page, not a stream | `https://sktv.mxnticek.eu/new/stream.php?ch=JOJ%2024` | dropped |
+| JOJ 24 | `aria-plus` | HTTP 404 | `https://sktv.mxnticek.eu/new/stream.php?ch=JOJ%2024` | dropped |
 | JOJ Family | `aria-plus` | HTTP 400 | `https://sktv.mxnticek.eu/new/stream.php?ch=JOJ%20Family` | dropped |
 | JOJ Plus | `aria-plus` | HTTP 404 | `https://sktv.mxnticek.eu/new/stream.php?ch=JOJ%20Plus` | dropped |
 | KBS 1TV | `free-tv` | html page, not a stream | `https://tving-live-o2-skcdn.tving.com/o2/v1/01a0a8531d5c1eb80e791db1d96030/01a0a85320b41eb80e791db1d96033/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLXNrY2RuLnR2aW5nLmNvbS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk0OTk1Mzk5fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=eCgmroZ2jbeafn4iYcyq5OIIOsSjmFCp97l9px-JuAr07rNhP2ffeQxmuVYo0Wbgtc2DklKQ7keBbe9I~LVWQNrnuA7lJReh~en3arwLL291bMkUXMWT9XKkSt1fsGSlz5dXJBl2Hr7kvZo1-mmW7eYXJqV1FpENpLzlKl31f0~ZVtIJZ5PYNmEPCoklBBoPwj2120quMF8aalBzMeMzmJUKrTxt0GjlY7LtIcPDY9kz7~STJEEAK0ekD5YIhgmD1wQRknbqoNzyVpEKVx5DJTBoins57yBs7jS3E~yJMjgUM4N4Ku3mUarRgMa~KmvA3AF5TEdnusrNlHF9i9jS8A__&Key-Pair-Id=APKAIXCIJCFRGOUEZDWA` | dropped |
 | Markíza TN Live | `aria-plus` | HTTP 404 | `https://sktv.mxnticek.eu/new/stream.php?ch=Mark%C3%ADza%20TN%20Live` | dropped |
+| Nova M | `aria-plus` | HTTP 458 | `http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=110831&extension=ts&play_token=9CK54D3c1U` | dropped |
+| NRK 3/NRK Super | `aria-plus` | HTTP 458 | `http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=247416&extension=ts&play_token=Jeggh7r4L9` | dropped |
+| One | `aria-plus` | HTTP 458 | `http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=450746&extension=ts&play_token=nbfX7IVu0m` | dropped |
+| Parliament TV | `aria-plus` | HTTP 458 | `http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=301957&extension=ts&play_token=ZuqGvOjvMU` | dropped |
+| Pink M | `aria-plus` | HTTP 458 | `http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=161987&extension=ts&play_token=fxDqR1gSUt` | dropped |
+| Prva | `aria-plus` | HTTP 458 | `http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=1600471&extension=ts&play_token=PiLQLd9ls9` | dropped |
 | Sky Atlantic | `aria-plus` | quarantined: connection refused (failed the deep check 2x, last 2026-12-23T13:21:21Z) | `http://main.light-ott.net:80/play/live.php?mac=00:1A:79:1D:12:35&stream=177654&extension=ts&play_token=wAewzgUq9E` | dropped |
 | Sky Uno | `aria-plus` | quarantined: connection refused (failed the deep check 2x, last 2026-12-23T13:21:21Z) | `http://main.light-ott.net:80/play/live.php?mac=00:1A:79:1D:12:35&stream=177743&extension=ts&play_token=Z68UBOMXTr` | dropped |
+| Smash | `aria-plus` | HTTP 458 | `http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=450730&extension=ts&play_token=zG1pZ4KihJ` | dropped |
 | Stryk TV | `free-tv` | quarantined: dns lookup failed (failed the deep check 1x, last 2026-12-23T13:21:21Z) | `https://FFFFFFF110156200.tvustream.com/ryfy.m3u8` | dropped |
 | Tooniverse | `aria` | quarantined: variant HTTP 404 (failed the deep check 1x, last 2026-12-21T15:13:06Z) | `https://live-th10.myjktv.com/watch/live.m3u8?video=tooniverse_540&sid=1UJHEirDzlX6b0U2JY7vH7DGkPolJyz1eb9pjKwU&secret=47b667ee1999652cb92cf9cb73c4e654&time=1771648662` | dropped |
+| TV 2 | `aria-plus` | HTTP 458 | `http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=247421&extension=ts&play_token=Xb5nKEjfRM` | dropped |
+| TV 3+ | `aria-plus` | HTTP 458 | `http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=557422&extension=ts&play_token=DcI8Baa9f8` | dropped |
+| TV Vijesti | `aria-plus` | HTTP 458 | `http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=162082&extension=ts&play_token=br1FSIQQBd` | dropped |
+| TV6 | `aria-plus` | HTTP 458 | `http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=247439&extension=ts&play_token=CQ0l56v3iJ` | dropped |
 | TV8 | `aria` | quarantined: connection refused (failed the deep check 2x, last 2026-12-23T13:21:21Z) | `https://hlslive-web-gcdn-skycdn-it.akamaized.net/TACT/11223/tv8web/master.m3u8?hdnts=st=1764666351~exp=1829466206~acl=/*~hmac=b0e9165b6c55027903ad103c8219f363d8765eb300c0d9a339e9767fc3509556` | dropped |
-| tvN Show | `aria` | quarantined: variant HTTP 404 (failed the deep check 1x, last 2026-12-21T15:13:06Z) | `https://live-th10.myjktv.com/watch/live.m3u8?video=xtm_540&sid=PFAIITxvW0TtUOE7GDqh12d5WYdLdrMlPprSkxzy&secret=5c986f90b21bf48ab94c72fda0e9a216&time=1771650213` | dropped |
-| ABC (Eastern feed) | `aria-plus` | quarantined: connection refused (failed the deep check 2x, last 2026-12-23T13:27:25Z) | `http://4.30.180.36:8420/abc/index.m3u8?token=test` | dropped |
-| PixL TV (720p) | `iptv-org` | quarantined: variant HTTP 404 (failed the deep check 1x, last 2026-12-21T15:13:06Z) | `https://frndlymsl.akamaized.net/hls/live/2006426/pixlmsl/pixlmsl/playlist.m3u8?hdnts=st=1606053234~exp=3216054041~acl=*~hmac=208d261d9f98d76a5ac30aa2ce51751f88ee50cfc24812b7cbea8b0397489a07` | dropped |
-| TeleXitos | `aria-plus` | quarantined: connection refused (failed the deep check 2x, last 2026-12-23T13:27:25Z) | `http://4.30.180.36:8420/telex/index.m3u8?token=test` | dropped |
-| Unimás | `aria-plus` | quarantined: connection refused (failed the deep check 2x, last 2026-12-23T13:27:25Z) | `http://4.30.180.36:8420/wfutdt/index.m3u8?token=test` | dropped |
-| CCTV-Storm Theater (1080p) | `iptv-org` | quarantined: connection refused (failed the deep check 2x, last 2026-12-23T13:21:21Z) | `http://38.75.136.137:98/gslb/dsdqpub/fyjc.m3u8?auth=testpub` | dropped |
-| CCTV-The First Theater (1080p) | `iptv-org` | quarantined: connection refused (failed the deep check 2x, last 2026-12-23T13:21:21Z) | `http://38.75.136.137:98/gslb/dsdqpub/dyjc.m3u8?auth=testpub` | dropped |
-| CS Film | `aria-plus` | HTTP 404 | `https://sktv.mxnticek.eu/new/stream.php?ch=CS%20Film` | dropped |
-| HBO Hits | `aria-plus` | quarantined: connection refused (failed the deep check 2x, last 2026-12-23T13:27:25Z) | `http://4.30.180.36:8420/hbo2/index.m3u8?token=test` | dropped |
-| JOJ Cinema | `aria-plus` | HTTP 404 | `https://sktv.mxnticek.eu/new/stream.php?ch=JOJ%20Cinema` | dropped |
-| Paranormal Files | `vizio-watchfree` | HTTP 400 | `https://dp86zvvitxks3.cloudfront.net/10901/88885527/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=88885527&ads.xumo_streamId=88885527&ads.channelId=88885527&ads.supply_id=30002&withResolution=true&ads.csid=viziowatchfree_us_paranormalfiles_ssai&ads.caid=ParanormalFiles&ads._fw_coppa=0&ads._fw_content_category=IAB1-7&ads._fw_content_genre=Entertainment%2cDocumentary%2cGV%2cDO&ads._fw_content_language=en&ads._fw_content_rating=tv-pg&ads._fw_h_x_country=US&ads.xumo_contentId=2623&ads.xumo_contentName=ParanormalFiles&ads.xumo_providerId=2623&ads.xumo_providerName=ParanormalFiles&ads.xumo_channelName=ParanormalFiles&ads._fw_content_programmer_brand=ParanormalFiles&ads.xumo_adsystem=mediatailor&ads.tpcl=MIDROLL&ads.channelName=ParanormalFiles&ads.xumo_imdb_genre=&ads.amznslotId=&ads.xumo_platform=viziowatchfree&ads._fw_player_width=%7bWIDTH%7d&ads._fw_player_height=%7bHEIGHT%7d&ads._fw_is_lat=%7bLMT%7d&ads._fw_us_privacy=%7bUSPRIVACY%7d&ads._fw_app_bundle=%7bAPP_BUNDLE%7d&ads._fw_deviceMake=%7bDEVICE_MAKE%7d&ads._fw_device_model=%7bDEVICE_MODEL%7d&ads._fw_devicetype=%7bDEVICE_TYPE%7d&ads.domain=%7bDOMAIN%7d&ads.gpp=%7bGPP%7d&ads.gpp_sid=%7bGPP_SID%7d&ads.appName=%7bAPP_NAME%7d&ads.xumo_ifa=%7bADID%7d&ads.xumo_ifaType=%7bIFATYPE%7d&ads._fw_app_store_url=%7bAPP_STORE_URL%7d&ads.appVersion=%7bAPP_VERSION%7d&ads.vizdartoken=eyJhdWQiOiI5NiIsIndmcGNpZCI6MzI2MzQ4OTI4NH0` | dropped |
-| CCTV-Storm Music (1080p) | `iptv-org` | quarantined: connection refused (failed the deep check 2x, last 2026-12-23T13:21:21Z) | `http://38.75.136.137:98/gslb/dsdqpub/fyyy.m3u8?auth=testpub` | dropped |
-| Hot Wheels Action | `vizio-watchfree` | HTTP 400 | `https://api-ott-mat-bf.ottera.tv/loggingmediaurlpassthrough/a.m3u8?version=12&id=918&partner=vizio_syndication&device_id=%7bADID%7d&us_privacy=%7bUSPRIVACY%7d&lmt=%7bLMT%7d&ifa_type=%7bIFATYPE%7d&app_bundle=%7bAPP_BUNDLE%7d&app_name=%7bAPP_NAME%7d&app_store_url=%7bAPP_STORE_URL%7d&app_domain=%7bDOMAIN%7d&device_height=%7bHEIGHT%7d&device_width=%7bWIDTH%7d&device_make=%7bDEVICE_MAKE%7d&vizdartoken=eyJhdWQiOiIyNDMiLCJ3ZnBjaWQiOjQzNjExNDg4MTB9` | dropped |
-| CCTV-Weapon & Technology (1080p) | `iptv-org` | quarantined: connection refused (failed the deep check 2x, last 2026-12-23T13:21:21Z) | `http://38.75.136.137:98/gslb/dsdqpub/gfjs.m3u8?auth=testpub` | dropped |
+| TVCG 1 | `aria-plus` | HTTP 458 | `http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=162080&extension=ts&play_token=nuxqIxEjN2` | dropped |
 
-… and 22 more in `link-triage.json`.
+… and 47 more in `link-triage.json`.
 
 ## Recorded triage decisions
 
-- **Stations decided:** 143 — 13 restored, 130 dropped
+- **Stations decided:** 145 — 14 restored, 131 dropped
 
 Kept in `playlists/checks/link-triage-decisions.json` so an accepted
 drop stays on record across later runs.
@@ -294,3 +294,5 @@ drop stays on record across later runs.
 | 12TV Alicante | `tdtchannels` | restored | Deep probe played HLS segments; restored to curated-channels.m3u and published. |
 | Futsalmafer.tv | `tdtchannels` | dropped | Dropped: candidate failed deep probe (connection refused). |
 | Telemundo | `aria-plus` | dropped | Dropped: candidate failed deep probe (connection refused). |
+| NRK 1 | `aria-plus` | restored | Deep probe played HLS segments; restored to curated-channels.m3u and published. |
+| WTAP Parkersburg WV | `localnow` | dropped | Dropped: candidate failed deep probe (playlist only, HTTP 404). |

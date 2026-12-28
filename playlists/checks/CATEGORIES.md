@@ -1,8 +1,8 @@
 # Category and guide audit
 
 - **Rebuilt:** 2026-12-28 16:28 UTC (2026-12-28 11:28 AM EST)
-- **Channels in the main playlist:** 18893
-- **Channels in the category files:** 18853 (groups smaller than 3 stay in the main playlist only)
+- **Channels in the main playlist:** 18894
+- **Channels in the category files:** 18854 (groups smaller than 3 stay in the main playlist only)
 - **With guide data:** 6350 (33.7%)
 - **Categories:** 141 groups (57 backup groups)
 
@@ -28,7 +28,7 @@
 | 16 | PBS Backups | 31 | 25 |
 | 17 | Game Shows | 46 | 22 |
 | 18 | Game Shows Backups | 61 | 50 |
-| 19 | International | 3057 | 473 |
+| 19 | International | 3058 | 473 |
 | 20 | International Backups | 324 | 120 |
 | 21 | News | 1078 | 335 |
 | 22 | News Backups | 419 | 291 |
@@ -156,7 +156,7 @@
 
 | Playlist | Channels | Groups | Backups |
 |---|---:|---:|---:|
-| [`PremiumTV.m3u`](../PremiumTV.m3u) | 18893 | 161 | 4216 |
+| [`PremiumTV.m3u`](../PremiumTV.m3u) | 18894 | 161 | 4216 |
 | [`Priority_Channels.m3u`](../Priority_Channels.m3u) | 24 | 9 | 11 |
 
 ## Guide matching
@@ -164,6 +164,7 @@
 | Match | Channels |
 |---|---:|
 | already declared in the guide | 18917 (100.0%) |
+| no guide entry (upstream publishes no schedule for it) | 1 (0.0%) |
 
 ## Channels with no schedule yet
 

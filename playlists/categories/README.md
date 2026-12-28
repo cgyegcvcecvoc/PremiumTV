@@ -24,7 +24,7 @@
 | 16 | PBS Backups | 31 | 25 | [`PBS_Backups.m3u`](PBS_Backups.m3u) |
 | 17 | Game Shows | 46 | 22 | [`Game_Shows.m3u`](Game_Shows.m3u) |
 | 18 | Game Shows Backups | 61 | 50 | [`Game_Shows_Backups.m3u`](Game_Shows_Backups.m3u) |
-| 19 | International | 3057 | 473 | [`International.m3u`](International.m3u) |
+| 19 | International | 3058 | 473 | [`International.m3u`](International.m3u) |
 | 20 | International Backups | 324 | 120 | [`International_Backups.m3u`](International_Backups.m3u) |
 | 21 | News | 1078 | 335 | [`News.m3u`](News.m3u) |
 | 22 | News Backups | 419 | 291 | [`News_Backups.m3u`](News_Backups.m3u) |
