@@ -13,6 +13,7 @@ import json
 import re
 import subprocess
 import sys
+import tempfile
 import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -325,6 +326,34 @@ class LiveEvents111Tests(unittest.TestCase):
                 workflow.index("Rebuild the Live Events schedule"), workflow.index("git commit"),
                 f"{name}: the schedule has to be rebuilt before the run commits",
             )
+
+    def test_a_refused_fixture_is_recovered_from_the_pre_gate_pool(self):
+        # Issue #233: a no-op gate re-run on the cleaned playlist left
+        # live-schedule.json empty. Fixtures that exist in the pre-gate pool
+        # but not in the published playlist must still be listed offline.
+        sys.path.insert(0, str(ROOT / "scripts"))
+        import build_live_schedule
+
+        with tempfile.TemporaryDirectory() as tmp:
+            pool = Path(tmp) / "pool.m3u"
+            pool.write_text(
+                "#EXTM3U\n"
+                "#EXTINF:-1 group-title=\"Live Events\",[Cricket] Alpha vs Beta (FAWA)\n"
+                "http://example.test/alpha.m3u8\n"
+                "#EXTINF:-1 group-title=\"Live Events\",[Cricket] Gamma vs Delta (FAWA)\n"
+                "http://example.test/gamma.m3u8\n",
+                encoding="utf-8",
+            )
+            published = (
+                "#EXTM3U\n"
+                "#EXTINF:-1 group-title=\"Sports\",Gamma\n"
+                "http://example.test/gamma.m3u8\n"
+            )
+            fixtures = build_live_schedule.pool_offline_fixtures(published, [pool])
+            self.assertEqual([item["key"] for item in fixtures],
+                             ["cricket|alpha|beta"])
+            self.assertTrue(fixtures[0]["offline"])
+            self.assertIsNone(fixtures[0]["kickoff_utc"])
 
     def test_the_live_schedule_generator_is_deterministic(self):
         sys.path.insert(0, str(ROOT / "scripts"))
