@@ -1,6 +1,6 @@
 # Category shelf
 
-- **Shelf rebuilt:** 2026-12-28 16:28 UTC (2026-12-28 11:28 AM EST) — _nightly deep link check_
+- **Shelf rebuilt:** 2026-12-28 21:13 UTC (2026-12-28 04:13 PM EST) — _scheduled guide build_
 - **Sources:** [`playlists/PremiumTV.m3u`](../playlists/PremiumTV.m3u) for `All/`, [`playlists/live/USA.m3u`](../playlists/live/USA.m3u) for `USA.m3u` and `USA/`
 - **Order:** Sports -> Lifestyle -> Fox Channels -> CBS -> NBC -> NBC Sports Channels -> Cartoons -> PBS -> Game Shows (each followed by its own Backups group), then the long tail by size, `Other` last — the published order from `scripts/categorize.py`.
 - **One entry per channel:** a channel's spare feeds sit right after it in its `<category> Backups` group, best quality first.
@@ -103,7 +103,7 @@ One file per category for the whole library (US channels first inside a category
 | 16 | PBS Backups | 31 | [`PBS_Backups.m3u`](All/PBS_Backups.m3u) |
 | 17 | Game Shows | 46 | [`Game_Shows.m3u`](All/Game_Shows.m3u) |
 | 18 | Game Shows Backups | 61 | [`Game_Shows_Backups.m3u`](All/Game_Shows_Backups.m3u) |
-| 19 | International | 3057 | [`International.m3u`](All/International.m3u) |
+| 19 | International | 3058 | [`International.m3u`](All/International.m3u) |
 | 20 | International Backups | 324 | [`International_Backups.m3u`](All/International_Backups.m3u) |
 | 21 | News | 1078 | [`News.m3u`](All/News.m3u) |
 | 22 | News Backups | 419 | [`News_Backups.m3u`](All/News_Backups.m3u) |
