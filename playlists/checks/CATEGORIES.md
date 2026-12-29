@@ -1,25 +1,25 @@
 # Category and guide audit
 
-- **Rebuilt:** 2026-12-29 19:26 UTC (2026-12-29 02:26 PM EST)
-- **Channels in the main playlist:** 21868
-- **Channels in the category files:** 21832 (groups smaller than 3 stay in the main playlist only)
-- **With guide data:** 6339 (29.0%)
+- **Rebuilt:** 2026-12-29 20:02 UTC (2026-12-29 03:02 PM EST)
+- **Channels in the main playlist:** 21975
+- **Channels in the category files:** 21939 (groups smaller than 3 stay in the main playlist only)
+- **With guide data:** 6365 (29.0%)
 - **Categories:** 159 groups (63 backup groups)
 
 ## Published category order
 
 | # | Category | Channels | With guide |
 |---|---|---:|---:|
-| 1 | Sports | 731 | 242 |
-| 2 | Sports Backups | 378 | 228 |
-| 3 | Lifestyle | 639 | 197 |
-| 4 | Lifestyle Backups | 311 | 197 |
-| 5 | Fox Channels | 103 | 26 |
-| 6 | Fox Channels Backups | 31 | 31 |
+| 1 | Sports | 743 | 251 |
+| 2 | Sports Backups | 390 | 233 |
+| 3 | Lifestyle | 640 | 197 |
+| 4 | Lifestyle Backups | 317 | 198 |
+| 5 | Fox Channels | 104 | 26 |
+| 6 | Fox Channels Backups | 32 | 32 |
 | 7 | CBS | 74 | 19 |
 | 8 | CBS Backups | 66 | 66 |
 | 9 | NBC | 135 | 45 |
-| 10 | NBC Backups | 43 | 32 |
+| 10 | NBC Backups | 42 | 31 |
 | 11 | NBC Sports Channels | 6 | 4 |
 | 12 | NBC Sports Channels Backups | 6 | 6 |
 | 13 | Cartoons | 224 | 52 |
@@ -27,79 +27,79 @@
 | 15 | PBS | 56 | 20 |
 | 16 | PBS Backups | 38 | 27 |
 | 17 | Game Shows | 49 | 22 |
-| 18 | Game Shows Backups | 86 | 61 |
-| 19 | International | 3661 | 390 |
-| 20 | International Backups | 495 | 137 |
-| 21 | News | 1153 | 317 |
-| 22 | News Backups | 502 | 294 |
-| 23 | United States | 984 | 351 |
-| 24 | United States Backups | 558 | 327 |
-| 25 | Music | 971 | 177 |
-| 26 | Music Backups | 357 | 185 |
-| 27 | Movies | 949 | 230 |
-| 28 | Movies Backups | 472 | 293 |
-| 29 | Entertainment | 808 | 193 |
-| 30 | Entertainment Backups | 375 | 187 |
+| 18 | Game Shows Backups | 88 | 62 |
+| 19 | International | 3663 | 388 |
+| 20 | International Backups | 496 | 138 |
+| 21 | News | 1153 | 316 |
+| 22 | News Backups | 502 | 295 |
+| 23 | United States | 983 | 353 |
+| 24 | United States Backups | 579 | 333 |
+| 25 | Music | 968 | 177 |
+| 26 | Music Backups | 362 | 186 |
+| 27 | Movies | 947 | 229 |
+| 28 | Movies Backups | 481 | 297 |
+| 29 | Entertainment | 811 | 193 |
+| 30 | Entertainment Backups | 381 | 191 |
 | 31 | Religious | 596 | 75 |
-| 32 | Religious Backups | 101 | 24 |
+| 32 | Religious Backups | 103 | 25 |
 | 33 | Documentary | 409 | 136 |
-| 34 | Documentary Backups | 219 | 127 |
-| 35 | Canada | 335 | 38 |
-| 36 | Canada Backups | 179 | 18 |
-| 37 | United Kingdom | 297 | 19 |
-| 38 | United Kingdom Backups | 113 | 7 |
+| 34 | Documentary Backups | 224 | 130 |
+| 35 | Canada | 336 | 38 |
+| 36 | Canada Backups | 179 | 15 |
+| 37 | United Kingdom | 298 | 20 |
+| 38 | United Kingdom Backups | 124 | 7 |
 | 39 | Kids | 291 | 84 |
-| 40 | Kids Backups | 134 | 78 |
-| 41 | Europe | 267 | 62 |
+| 40 | Kids Backups | 133 | 78 |
+| 41 | Europe | 270 | 63 |
 | 42 | Europe Backups | 10 | 3 |
-| 43 | Asia | 249 | 65 |
+| 43 | Asia | 251 | 65 |
 | 44 | Asia Backups | 5 | 0 |
-| 45 | Australia | 225 | 29 |
-| 46 | Australia Backups | 90 | 44 |
-| 47 | Series | 220 | 69 |
+| 45 | Australia | 226 | 28 |
+| 46 | Australia Backups | 93 | 48 |
+| 47 | Series | 221 | 70 |
 | 48 | Series Backups | 212 | 182 |
-| 49 | Beachcam | 158 | 0 |
+| 49 | Beachcam | 159 | 0 |
 | 50 | India | 158 | 34 |
 | 51 | India Backups | 50 | 25 |
 | 52 | A&E Networks | 156 | 49 |
-| 53 | A&E Networks Backups | 163 | 109 |
+| 53 | A&E Networks Backups | 162 | 108 |
 | 54 | NZ | 127 | 2 |
-| 55 | NZ Backups | 168 | 2 |
+| 55 | NZ Backups | 184 | 2 |
 | 56 | LᴏᴄᴀʟNᴏᴡ: More Cities | 126 | 10 |
 | 57 | Culture | 124 | 13 |
 | 58 | Culture Backups | 10 | 5 |
 | 59 | Legislative | 122 | 8 |
 | 60 | Legislative Backups | 4 | 2 |
-| 61 | Education | 115 | 9 |
+| 61 | Education | 114 | 9 |
 | 62 | Education Backups | 15 | 2 |
 | 63 | Comedy | 109 | 26 |
-| 64 | Comedy Backups | 81 | 54 |
-| 65 | South America | 99 | 18 |
-| 66 | Business | 77 | 22 |
+| 64 | Comedy Backups | 83 | 54 |
+| 65 | South America | 98 | 18 |
+| 66 | Business | 78 | 22 |
 | 67 | Business Backups | 56 | 40 |
 | 68 | North America | 58 | 4 |
-| 69 | Au | 56 | 37 |
-| 70 | Au Backups | 11 | 6 |
+| 69 | Au | 53 | 36 |
+| 70 | Au Backups | 9 | 4 |
 | 71 | Classic TV | 48 | 16 |
 | 72 | Classic TV Backups | 32 | 30 |
 | 73 | Backup | 39 | 18 |
 | 74 | Backup Backups | 49 | 22 |
 | 75 | Andalucía | 36 | 0 |
 | 76 | Andalucía Backups | 4 | 0 |
-| 77 | Local TV | 35 | 5 |
-| 78 | Local TV Backups | 5 | 4 |
-| 79 | En Español | 33 | 24 |
-| 80 | En Español Backups | 18 | 11 |
+| 77 | En Español | 33 | 24 |
+| 78 | En Español Backups | 18 | 11 |
+| 79 | Local TV | 33 | 4 |
+| 80 | Local TV Backups | 3 | 2 |
 | 81 | Family | 28 | 14 |
 | 82 | Family Backups | 10 | 10 |
 | 83 | FI | 22 | 0 |
 | 84 | FI Backups | 15 | 0 |
-| 85 | Africa | 20 | 1 |
-| 86 | Cataluña | 20 | 0 |
+| 85 | Cataluña | 20 | 0 |
+| 86 | Africa | 19 | 1 |
 | 87 | BE | 19 | 1 |
 | 88 | BE Backups | 26 | 1 |
 | 89 | Reality | 19 | 15 |
-| 90 | Reality Backups | 51 | 40 |
+| 90 | Reality Backups | 52 | 40 |
 | 91 | AE | 18 | 0 |
 | 92 | AE Backups | 20 | 0 |
 | 93 | NL | 18 | 0 |
@@ -108,15 +108,15 @@
 | 96 | Drama Backups | 22 | 22 |
 | 97 | C. Valenciana | 15 | 1 |
 | 98 | Crime | 14 | 8 |
-| 99 | Crime Backups | 20 | 15 |
-| 100 | UK | 14 | 6 |
-| 101 | Musicales | 13 | 0 |
-| 102 | Online TV | 13 | 0 |
+| 99 | Crime Backups | 19 | 14 |
+| 100 | Musicales | 13 | 0 |
+| 101 | Online TV | 13 | 0 |
+| 102 | UK | 13 | 5 |
 | 103 | Aria Web Channels | 12 | 0 |
-| 104 | Brisbane | 12 | 1 |
-| 105 | Brisbane Backups | 10 | 4 |
-| 106 | Weather | 12 | 5 |
-| 107 | Weather Backups | 12 | 11 |
+| 104 | Weather | 12 | 5 |
+| 105 | Weather Backups | 12 | 11 |
+| 106 | Brisbane | 11 | 0 |
+| 107 | Brisbane Backups | 6 | 0 |
 | 108 | Nz | 11 | 7 |
 | 109 | Indian Bangla | 10 | 2 |
 | 110 | Indian Bangla Backups | 3 | 2 |
@@ -126,7 +126,7 @@
 | 114 | Int. Europa Backups | 3 | 0 |
 | 115 | DLTV | 9 | 0 |
 | 116 | Sci-Fi | 9 | 9 |
-| 117 | Sci-Fi Backups | 6 | 6 |
+| 117 | Sci-Fi Backups | 7 | 7 |
 | 118 | Galicia | 7 | 1 |
 | 119 | Galicia Backups | 5 | 1 |
 | 120 | Infantiles | 7 | 0 |
@@ -140,7 +140,7 @@
 | 128 | CREATORS Backups | 3 | 0 |
 | 129 | LU | 5 | 0 |
 | 130 | True Crime | 5 | 5 |
-| 131 | True Crime Backups | 14 | 14 |
+| 131 | True Crime Backups | 15 | 15 |
 | 132 | Rádios | 4 | 0 |
 | 133 | SA | 4 | 0 |
 | 134 | Season's Greetings | 4 | 4 |
@@ -174,18 +174,18 @@
 
 | Playlist | Channels | Groups | Backups |
 |---|---:|---:|---:|
-| [`PremiumTV.m3u`](../PremiumTV.m3u) | 21868 | 177 | 5886 |
+| [`PremiumTV.m3u`](../PremiumTV.m3u) | 21975 | 177 | 5979 |
 | [`Priority_Channels.m3u`](../Priority_Channels.m3u) | 24 | 9 | 11 |
 
 ## Guide matching
 
 | Match | Channels |
 |---|---:|
-| already declared in the guide | 21667 (99.0%) |
+| already declared in the guide | 21772 (99.0%) |
 | matched on the base id (feed qualifier dropped) | 2 (0.0%) |
-| matched on the display name | 71 (0.3%) |
+| matched on the display name | 61 (0.3%) |
 | matched on a looser spelling of the name | 1 (0.0%) |
-| no guide entry (upstream publishes no schedule for it) | 151 (0.7%) |
+| no guide entry (upstream publishes no schedule for it) | 163 (0.7%) |
 
 ## Channels with no schedule yet
 

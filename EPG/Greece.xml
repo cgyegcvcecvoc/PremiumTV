@@ -72,10 +72,6 @@
     <display-name>ERT Cosmos (Backup 1)</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/ERT_Cosmos_Logo_2026.svg/960px-ERT_Cosmos_Logo_2026.svg.png" />
   </channel>
-  <channel id="FarosTV2.gr@SD">
-    <display-name>Faros TV2 (480p) [Geo-blocked]</display-name>
-    <icon src="https://i.imgur.com/7xtz1Jo.png" />
-  </channel>
   <channel id="hightv.gr">
     <display-name>High TV</display-name>
     <icon src="https://i.imgur.com/wHzCGry.png" />
@@ -187,6 +183,10 @@
     <display-name>Aeolos TV (1080p)</display-name>
     <icon src="https://i.imgur.com/4G9VvUg.png" />
   </channel>
+  <channel id="FarosTV2.gr@SD">
+    <display-name>Faros TV2 (480p) [Geo-blocked]</display-name>
+    <icon src="https://i.imgur.com/7xtz1Jo.png" />
+  </channel>
   <channel id="HlektraTV.gr@SD">
     <display-name>Hlektra TV (1080p)</display-name>
     <icon src="https://i.imgur.com/sbgWQEo.jpg" />
@@ -240,13 +240,6 @@
     <display-name>Hellenic Parliament TV (1080p)</display-name>
     <icon src="https://i.imgur.com/o2cvqv3.png" />
   </channel>
-  <programme start="20261229120000 +0000" stop="20261229134500 +0000" channel="premiumtv.greece.alpha">
-    <title>Ela STH Thesh Mou</title>
-    <date>20261229</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
   <programme start="20261229134500 +0000" stop="20261229160000 +0000" channel="premiumtv.greece.alpha">
     <title>Happy Day Ston Alpha</title>
     <date>20261229</date>
@@ -534,9 +527,10 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261229120000 +0000" stop="20261229134500 +0000" channel="AlphaTV.gr@SD">
-    <title>Ela STH Thesh Mou</title>
-    <date>20261229</date>
+  <programme start="20261231200000 +0000" stop="20261231204500 +0000" channel="premiumtv.greece.alpha">
+    <title>Alpha News</title>
+    <desc>Top news stories of the day.</desc>
+    <date>20261231</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
@@ -823,6 +817,14 @@
   </programme>
   <programme start="20261231190000 +0000" stop="20261231200000 +0000" channel="AlphaTV.gr@SD">
     <title>Oikogeneiakes Istories</title>
+    <date>20261231</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261231200000 +0000" stop="20261231204500 +0000" channel="AlphaTV.gr@SD">
+    <title>Alpha News</title>
+    <desc>Top news stories of the day.</desc>
     <date>20261231</date>
     <audio>
       <stereo>stereo</stereo>
@@ -1256,6 +1258,16 @@
     <rating>PG
     
       <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20261231193000 +0000" stop="20261231203000 +0000" channel="ENAChannel.gr@SD">
+    <title>Ιστορικά Γεγονότα</title>
+    <desc>Μεγάλα ιστορικά γεγονότα που σημάδεψαν και άλλαξαν την ιστορία του τόπου μας. Ιστορικά γεγονότα που μας ταξιδεύουν στις ρίζες μας, μας κάνουν υπερήφανους και μας γεμίζουν γνώση για τον τόπο μας και την ιστορία του.</desc>
+    <category lang="el">Interview Review</category>
+    <icon src="https://iptv-epg.org/images/UYHIi0MJJfTfC2Gt9skGBg_wCKojAKHhDiQbwHFpmfz6geuLZUJtITvYrNprFORz0NR39rWPKWu7XOaKrXV_SVx1BB83QaI-n1YKLsRqwmFa8VEMZOGoEqZk577vcWyQ1FXxVGXqglKP3IllmuW3E6C8GV_OFeCY46s" />
+    <rating>G
+    
+      <value>G</value>
     </rating>
   </programme>
   <programme start="20261229130000 +0000" stop="20261229150000 +0000" channel="ioniantv.gr">
@@ -1737,14 +1749,6 @@
       <value>8+</value>
     </rating>
   </programme>
-  <programme start="20261229090000 +0000" stop="20261229140000 +0000" channel="KontraChannel.gr@SD">
-    <title>Kontra Shopping Zone</title>
-    <desc>Τηλεαγορές. Το Kontra Shopping Zone φέρνει στην οθόνη σου έξυπνες αγορές, μοναδικές προσφορές και χρήσιμα προϊόντα για κάθε ανάγκη. Ανακάλυψε καθημερινά νέες προτάσεις για το σπίτι, την ομορφιά, την υγεία, την τεχνολογία και την καθημερινότητά σου.</desc>
-    <rating system="GR">8+
-    
-      <value>8+</value>
-    </rating>
-  </programme>
   <programme start="20261229140000 +0000" stop="20261229155000 +0000" channel="KontraChannel.gr@SD">
     <title>Kontra Shopping Zone</title>
     <desc>Τηλεαγορές. Το Kontra Shopping Zone φέρνει στην οθόνη σου έξυπνες αγορές, μοναδικές προσφορές και χρήσιμα προϊόντα για κάθε ανάγκη. Ανακάλυψε καθημερινά νέες προτάσεις για το σπίτι, την ομορφιά, την υγεία, την τεχνολογία και την καθημερινότητά σου.</desc>
@@ -1990,6 +1994,16 @@
   <programme start="20261231190000 +0000" stop="20261231200000 +0000" channel="KontraChannel.gr@SD">
     <title>Κόκκινη Ζώνη</title>
     <desc>Μαγκαζίνο. Ο Πάνος Παναγιωτόπουλος φωτίζει την επικαιρότητα με τη ματιά της εμπειρίας, τη δύναμη της πληροφορίας και την ευθύτητα του πολιτικού λόγου.</desc>
+    <category lang="el">Επικαιρότητα</category>
+    <date>2026</date>
+    <rating system="GR">8+
+    
+      <value>8+</value>
+    </rating>
+  </programme>
+  <programme start="20261231200000 +0000" stop="20261231220500 +0000" channel="KontraChannel.gr@SD">
+    <title>Kontra 24</title>
+    <desc>Μαγκαζίνο. Πολιτική εκπομπή επικαιρότητας με τη Λουκία Γκάτσου.</desc>
     <category lang="el">Επικαιρότητα</category>
     <date>2026</date>
     <rating system="GR">8+
@@ -2351,6 +2365,28 @@
     
       <value>8+</value>
     </rating>
+  </programme>
+  <programme start="20261231200000 +0000" stop="20261231220000 +0000" channel="OneChannel.gr@HD">
+    <title>Τα 12 Σκυλιά των Χριστουγέννων</title>
+    <desc>Οικογενειακή ταινία. Ξένη ταινία. Οικογενειακή αμερικάνικης παραγωγής 2005. Η Εμα μαζεύει παλιούς και νέους φίλους και διοργανώνει μια φαντασμαγορική μουσική γιορτή για να σώσει ένα "ορφανοτροφείο" κουταβιών.</desc>
+    <category lang="el">Οικογενειακή</category>
+    <credits>Mindy Sterling
+    
+      <actor>Jordan-Claire Green</actor>
+      <actor>Tom Kemp</actor>
+      <actor>Susan Wood</actor>
+      <actor>Adam Hicks</actor>
+      <actor>Jim Jackman</actor>
+      <actor>Richard Riehle</actor>
+      <actor>Roland Pelletier</actor>
+      <actor>John Billingsley</actor>
+      <actor>Cathy Worthington</actor>
+      <actor>Bonita Friedericy</actor>
+      <actor>Dorothy Brodesser</actor>
+      <actor>Michael Howard</actor>
+      <actor>Mindy Sterling</actor>
+    </credits>
+    <date>2005</date>
   </programme>
   <programme start="20261229110000 +0000" stop="20261229150000 +0000" channel="AlertTV.gr@SD">
     <title>Alert</title>
@@ -2881,6 +2917,22 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
+  <programme start="20261231193000 +0000" stop="20261231200000 +0000" channel="TV100.gr@SD">
+    <title>七海ひろき スペシャル</title>
+    <desc>七海ひろきのミュージックビデオ特集！ www.mjtv.jp</desc>
+    <date>20261231</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261231200000 +0000" stop="20261231203000 +0000" channel="TV100.gr@SD">
+    <title>[ア]ReoNa スペシャル(9月放送分)</title>
+    <desc>シングル「Amore」「Lv.1 職業：人間」を連続リリース、ReoNaがミュージック・ジャパンTVに初登場！ www.mjtv.jp</desc>
+    <date>20261231</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
   <programme start="20261229130000 +0000" stop="20261229144500 +0000" channel="Action24.gr@SD">
     <title>Merry &amp; Bright</title>
     <desc>Ρομαντική κομεντί. Η μαμά της Κέιτ κανονίζει ραντεβού για τη διευθύνουσα σύμβουλο κόρη της. Οταν συναντά τον Γκέιμπ μια εβδομάδα πριν τα Χριστούγεννα, υποθέτει ότι είναι ραντεβού, αλλά είναι σύμβουλος εταιρικής ανάκαμψης για την εταιρεία της.</desc>
@@ -3382,6 +3434,27 @@
       <actor>Brooklyn Hislop</actor>
     </credits>
     <date>2018</date>
+    <rating system="GR">8+
+    
+      <value>8+</value>
+    </rating>
+  </programme>
+  <programme start="20261231194000 +0000" stop="20261231213000 +0000" channel="Action24.gr@SD">
+    <title>Love on the Road</title>
+    <desc>Ρομαντική κομεντί. Η παρουσιάστρια της εκπομπής 'ανακαίνιση εστιατορίου', Αμπι, αναλαμβάνει μια νέα αποστολή να μετατρέψει ένα εστιατόριο σε μια μικρή πόλη σε ένα από τα πιο δημοφιλή γαστρονομικά μέρη.</desc>
+    <category lang="el">Κωμωδία</category>
+    <credits>Anthony Santiago
+    
+      <actor>Erin Cahill</actor>
+      <actor>Jesse Hutch</actor>
+      <actor>Francesca Bianchi</actor>
+      <actor>Tanja Dixon-Warren</actor>
+      <actor>Mila Bursac</actor>
+      <actor>Scott Bellis</actor>
+      <actor>Eva De Viveiros</actor>
+      <actor>Anthony Santiago</actor>
+    </credits>
+    <date>2020</date>
     <rating system="GR">8+
     
       <value>8+</value>

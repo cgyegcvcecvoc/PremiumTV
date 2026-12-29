@@ -13303,14 +13303,14 @@ ISSUES / ERRORS:
   * This run started +9h 51m after its scheduled time (2026-12-29T08:07:00Z); GitHub's scheduler delayed it. The schedule guard (.github/workflows/schedule-guard.yml) now catches up on delayed or dropped slots.
 
 ========================================================================================
-RUN ID:       20261229T185629Z-3282
-TIMESTAMP:    2026-12-29 02:26 PM EST (2026-12-29T18:56:29Z -> 2026-12-29T19:26:10Z)
-LABEL / TYPE: 11:29 PM overnight recheck (catch-up +14h 26m) [recheck]
-STATUS:       WARNING (checked=True, duration=1780.68s)
-PLAYLISTS:    working=17016 / unique=32002 (dead=4444, unverified=10542)
+RUN ID:       20261229T193054Z-3229
+TIMESTAMP:    2026-12-29 03:02 PM EST (2026-12-29T19:30:54Z -> 2026-12-29T20:02:15Z)
+LABEL / TYPE: 6:23 AM recheck [recheck]
+STATUS:       WARNING (checked=True, duration=1880.6s)
+PLAYLISTS:    working=16834 / unique=32064 (dead=4323, unverified=10907)
 COUNTRIES:    176 country playlists updated in playlists/countries/
-A&E CHANNELS: 228 working / 388 unique (playlists/AE_Channels.m3u)
-LOG EDITS:    +646 channels added / -562 channels removed (baseline: PremiumTV_all.m3u)
+A&E CHANNELS: 218 working / 388 unique (playlists/AE_Channels.m3u)
+LOG EDITS:    +236 channels added / -90 channels removed (baseline: PremiumTV_all.m3u)
 ADDED CHANNELS (SAMPLE):
   + [USA] [Basketball Euroleague] Baskonia vs Valencia (FAWA) (doms9) -> http://193.47.62.41/hls/DHHH.m3u8
   + [USA] [Basketball Euroleague] Partizan vs Zalgiris Kaunas (FAWA) (doms9) -> http://193.47.62.41/hls/DHHHA.m3u8
@@ -13374,8 +13374,10 @@ REMOVED CHANNELS (SAMPLE):
   - [USA] [Primeira Liga] Benfica vs Sporting CP | DSports | OP2 (TVF90) (previous) -> https://6.ftlly.com:443/dsports/mono.m3u8?token=%5Bredacted%5D
   - [USA] [Championship] Southampton vs West Ham United | ESPN 5 (TVF90) (previous) -> https://6.ftlly.com:443/espn5/mono.m3u8?token=%5Bredacted%5D
 ISSUES / ERRORS:
-  * Live-event gate refused 2 fixture(s) with no working feed.
-  * 10542 links could not be confirmed after retries (see unverified details).
-  * 4444 links returned a confirmed failure (see dead details).
-  * This run started +14h 28m after its scheduled time (2026-12-29T04:29:00Z); GitHub's scheduler delayed it. The schedule guard (.github/workflows/schedule-guard.yml) now catches up on delayed or dropped slots.
+  * Reference check 'Easy-Web-TV-M3u8' failed: GET https://api.github.com/repos/zhangboheng/Easy-Web-TV-M3u8 failed: HTTP Error 403: rate limit exceeded
+  * Reference check 'pflix' failed: GET https://pflix.net/live failed: HTTP Error 429: Too Many Requests
+  * Live-event gate refused 6 fixture(s) with no working feed.
+  * 10907 links could not be confirmed after retries (see unverified details).
+  * 4323 links returned a confirmed failure (see dead details).
+  * This run started +8h 08m after its scheduled time (2026-12-29T11:23:00Z); GitHub's scheduler delayed it. The schedule guard (.github/workflows/schedule-guard.yml) now catches up on delayed or dropped slots.
 
