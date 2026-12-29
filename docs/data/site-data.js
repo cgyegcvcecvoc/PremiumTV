@@ -3882,6 +3882,15 @@ window.SITE_DATA = {
   {
    "id": "2026-12-29",
    "date": "2026-12-29",
+   "title": "Bound stale offline schedule recovery",
+   "body_md": "- **Recovered offline games no longer stay under Live Now indefinitely.** `scripts/build_live_schedule.py` now records a first-seen time for fixture names recovered from the pool or refused by the gate. A recovered game drops out of `playlists/live-schedule.json` after 24 hours; its key stays tracked while the recovery source still names it, so a later rebuild cannot treat it as new and list it again. Tests cover expiry, the no-return rebuild, fresh entries, and schedules written before this change.",
+   "bullets": [
+    "**Recovered offline games no longer stay under Live Now indefinitely.** `scripts/build_live_schedule.py` now records a first-seen time for fixture names recovered from the pool or refused by the gate. A recovered game drops out of `playlists/live-schedule.json` after 24 hours; its key stays tracked while the recovery source still names it, so a later rebuild cannot treat it as new and list it again. Tests cover expiry, the no-return rebuild, fresh entries, and schedules written before this change."
+   ]
+  },
+  {
+   "id": "2026-12-29",
+   "date": "2026-12-29",
    "title": "Version 1.1.44: Live events fixed",
    "body_md": "- **The Live Events schedule was empty on `main` and in the 1.1.43 builds.** `playlists/live-schedule.json` had 0 games, so the web, Android and macOS bundles shipped an empty Live Events tab. A no-op deep-check gate run had erased the refused-fixture list after the gate removed every event entry from the published playlist; the remaining games sat only in the pre-gate pool (`playlists/PremiumTV_all.m3u` and `playlists/sources/doms9-events.m3u`).\n- **The schedule now recovers refused games and keeps them offline.** `scripts/build_live_schedule.py` lists pool-only fixtures as `offline`, and `scripts/live_event_gate.py` keeps the previous refused list when a re-run finds 0 event entries. Regenerating the schedule restored 39 fixtures for the current lineup with no invented kickoff times; the web build carries those 39 fixtures and replaces the whole list when a refreshed schedule arrives.\n- **Offline suite and scrapes can run again.** The four failing `tests/test_release_1143.py` checks pass with the restored schedule, so the scheduled scrape is no longer stopped before it starts. The schedule rebuild remains on every scrape, quick update and deep check.\n- **Draft release plumbing.** VERSION 1.1.43 → 1.1.44 (`versionCode 101440000`); short release notes under the short-notes rule, README build target, both app READMEs and generated version surfaces moved together. `PUBLISHED_VERSION` and `SITE_VERSION` stay at 1.1.43 until 1.1.44 is published; the support notice and download copy move with publication.",
    "bullets": [

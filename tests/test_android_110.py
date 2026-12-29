@@ -355,6 +355,69 @@ class LiveEvents111Tests(unittest.TestCase):
             self.assertTrue(fixtures[0]["offline"])
             self.assertIsNone(fixtures[0]["kickoff_utc"])
 
+    def test_offline_recovery_drops_old_games_and_does_not_readd_them(self):
+        sys.path.insert(0, str(ROOT / "scripts"))
+        import build_live_schedule
+        from datetime import datetime, timedelta, timezone
+
+        def fixture(key, title):
+            home, away = title.split(" vs. ")
+            return {
+                "sport": "Soccer", "league": "Soccer",
+                "home": home, "away": away,
+                "title": title, "key": key,
+                "kickoff_utc": None, "offline": True,
+            }
+
+        published = (
+            "#EXTM3U\n"
+            "#EXTINF:-1 group-title=\"Sports\",News One\n"
+            "http://example.test/news.m3u8\n"
+        )
+        old = fixture("soccer|old|game", "Old vs. Game")
+        fresh = fixture("soccer|fresh|game", "Fresh vs. Game")
+        now = datetime(2026, 12, 29, 16, 0, tzinfo=timezone.utc)
+
+        first = build_live_schedule.build_document(
+            published, offline=[old], now=now)
+        self.assertEqual([game["key"] for game in first["games"]],
+                         ["soccer|old|game"])
+        self.assertEqual(first["offline_first_seen_utc"]["soccer|old|game"],
+                         "2026-12-29T16:00:00Z")
+        self.assertEqual(first["games"][0]["first_seen_utc"],
+                         "2026-12-29T16:00:00Z")
+
+        later = (
+            now + build_live_schedule.OFFLINE_RECOVERY_MAX_AGE
+            + timedelta(minutes=1)
+        )
+        expired = build_live_schedule.build_document(
+            published, existing=first, offline=[old], now=later)
+        self.assertEqual([game["key"] for game in expired["games"]], [])
+        self.assertIn("soccer|old|game", expired["offline_first_seen_utc"])
+
+        # A later rebuild must keep the expired game out, not treat it as new.
+        rebuilt = build_live_schedule.build_document(
+            published, existing=expired, offline=[old, fresh],
+            now=later + timedelta(minutes=5))
+        self.assertEqual([game["key"] for game in rebuilt["games"]],
+                         ["soccer|fresh|game"])
+        self.assertIn("soccer|old|game", rebuilt["offline_first_seen_utc"])
+        self.assertEqual(rebuilt["offline_first_seen_utc"]["soccer|fresh|game"],
+                         "2026-12-30T16:06:00Z")
+
+        # A legacy schedule without the map anchors its offline games at its
+        # generated time, so an already-old game drops on the first rebuild.
+        legacy = {
+            "schema": 1,
+            "generated_utc": "2026-12-28T00:00:00Z",
+            "games": [old],
+        }
+        migrated = build_live_schedule.build_document(
+            published, existing=legacy, offline=[old], now=now)
+        self.assertEqual([game["key"] for game in migrated["games"]], [])
+        self.assertIn("soccer|old|game", migrated["offline_first_seen_utc"])
+
     def test_the_live_schedule_generator_is_deterministic(self):
         sys.path.insert(0, str(ROOT / "scripts"))
         import build_live_schedule

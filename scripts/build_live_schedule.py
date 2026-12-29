@@ -19,7 +19,7 @@ import argparse
 import json
 import re
 import sys
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
@@ -34,6 +34,13 @@ GATE_REPORT = REPO_ROOT / "playlists" / "checks" / "live-event-gate.json"
 # cleaned playlist writes a report with no refused rows, so the archive and the
 # source copies are the durable place that still names a refused fixture.
 POOL_PATTERNS = ("playlists/PremiumTV_all.m3u", "playlists/sources/*.m3u")
+# Recovered fixtures have no verified kickoff, so clients list them under
+# "Live Now". Bound how long a pool-only or gate-refused game can stay there.
+# `offline_first_seen_utc` keeps the first-seen time for every recovered key,
+# including expired ones, while a recovery source still names it, so the next
+# rebuild cannot treat the game as new and list it again.
+OFFLINE_RECOVERY_MAX_AGE = timedelta(hours=24)
+TIMESTAMP_FORMAT = "%Y-%m-%dT%H:%M:%SZ"
 
 VERSUS = re.compile(r"\s+vs\.?\s+", re.IGNORECASE)
 TRAILER = re.compile(r"\s*\|.*$")
@@ -315,22 +322,90 @@ def pool_offline_fixtures(published_text: str, patterns=None) -> list[dict]:
     return fixtures
 
 
+def _parse_utc(value: str | None) -> datetime | None:
+    if not value:
+        return None
+    text = str(value).strip()
+    if not text:
+        return None
+    try:
+        parsed = datetime.strptime(text, TIMESTAMP_FORMAT)
+    except ValueError:
+        try:
+            parsed = datetime.fromisoformat(text.replace("Z", "+00:00"))
+        except ValueError:
+            return None
+    if parsed.tzinfo is None:
+        parsed = parsed.replace(tzinfo=timezone.utc)
+    return parsed.astimezone(timezone.utc)
+
+
+def _format_utc(value: datetime) -> str:
+    return value.astimezone(timezone.utc).strftime(TIMESTAMP_FORMAT)
+
+
 def build_document(text: str, existing: dict | None = None,
-                   offline: list[dict] | None = None) -> dict:
-    """Return the schedule document, preserving a data-identical timestamp."""
+                   offline: list[dict] | None = None,
+                   now: datetime | None = None) -> dict:
+    """Return the schedule document, preserving a data-identical timestamp.
+
+    Recovered offline games have no kickoff, so bound how long they can stay
+    in the schedule. Their first-seen time is tracked by key; expired games
+    stay tracked while a recovery source still names them so they do not come
+    back as new on the next run.
+    """
+    current = now or datetime.now(timezone.utc)
+    if current.tzinfo is None:
+        current = current.replace(tzinfo=timezone.utc)
+    current = current.astimezone(timezone.utc)
     events = parse_events(text)
     games = assign_kickoffs(events)
     known = {game["key"] for game in games}
+    prior = existing if isinstance(existing, dict) else {}
+    prior_first_seen: dict[str, datetime] = {}
+    stored = prior.get("offline_first_seen_utc")
+    if isinstance(stored, dict):
+        for key, value in stored.items():
+            when = _parse_utc(value)
+            if key and when:
+                prior_first_seen[key] = when
+    # Schedules written before the age bound have no first-seen map; anchor
+    # their offline games at the document's generated time.
+    fallback = _parse_utc(prior.get("generated_utc"))
+    for game in prior.get("games") or []:
+        if not isinstance(game, dict) or not game.get("offline"):
+            continue
+        key = game.get("key")
+        if not key or key in prior_first_seen:
+            continue
+        seen = _parse_utc(game.get("first_seen_utc")) or fallback
+        if seen:
+            prior_first_seen[key] = seen
+    offline_first_seen: dict[str, str] = {}
+    handled: set[str] = set()
     for fixture in offline or []:
-        if fixture["key"] not in known:
-            games.append(fixture)
-            known.add(fixture["key"])
+        key = (fixture or {}).get("key")
+        if not key or key in known or key in handled:
+            continue
+        handled.add(key)
+        seen = prior_first_seen.get(key)
+        if seen is None or seen > current:
+            seen = current
+        # Track expired keys too while the recovery source still names them.
+        offline_first_seen[key] = _format_utc(seen)
+        if current - seen > OFFLINE_RECOVERY_MAX_AGE:
+            continue
+        game = dict(fixture)
+        game["first_seen_utc"] = _format_utc(seen)
+        games.append(game)
+        known.add(key)
     games.sort(key=lambda game: game["title"])
     document = {
         "schema": 1,
-        "generated_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "generated_utc": _format_utc(current),
         "source": "Fixture names from the published playlist; verified kickoff times are unavailable.",
         "games": games,
+        "offline_first_seen_utc": dict(sorted(offline_first_seen.items())),
     }
     # `generated_utc` changes on every run; it must not make a data-identical
     # document look stale, or --check (and CI) could never pass.
