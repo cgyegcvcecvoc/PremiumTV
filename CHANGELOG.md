@@ -10,6 +10,14 @@ This GitHub file is the short index. The detailed Doc and the append-only [`play
 > [Atom feed](https://cgyegcvcecvoc.github.io/PremiumTV/data/feed.xml) show it.
 > If the site does not show a change, the generator was not re-run.
 
+## 2026-12-29 — Link triage for the 11:06 AM scrape (data only)
+
+- **The triage sheet matches the 11:06 AM scrape.** Regenerated `playlists/checks/LINK-TRIAGE.md` and `playlists/checks/link-triage.json` for run `20261229T155049Z-3072`: 4,116 confirmed-dead links and 10,715 unverified links, both equal to `playlists/report.json`. No app code or version changed.
+- **Every lost station on the six worst dead-link servers is decided.** The servers are epg.provider.plex.tv (422 dead links), jmp2.uk (166), www.youtube.com (126), youtu.be (123), tvsen6.aynaott.com (55) and playlist.xtemus.com (50 dead links; the xtemus source has 236 entries with 174 dead). Nine new lost-station candidates were deep-probed: Adventure Earth, CinePride and COPS played and were restored to `playlists/sources/curated-channels.m3u` and published; Fem, NRK 2, Sky Arte, TV Norge, Documentary+ and Barbie and Friends failed and were dropped. The 623 remaining lost stations on those six servers had no untried candidate; each is recorded as dropped in `playlists/checks/link-triage-decisions.json` (777 stations in the ledger: 18 restored, 759 dropped).
+- **The two largest unverified piles were re-probed.** All 5,168 jmp2.uk unverified links were deep-probed with one retry: 172 now play, 4,981 still return HTTP 429 (the host throttle returns Retry-After: 10 after about five requests), 14 return HTTP 403 and 1 returns HTTP 401. All 1,434 epg.provider.plex.tv unverified links were deep-probed, then the 1,233 transient failures were retried: 442 now play, 285 confirm dead (HTTP 404), 706 still return HTTP 429 and 1 returns HTTP 503. HTTP 429 was the only reason in the report for both piles (5,103 of 5,168 jmp2.uk links; 1,434 of 1,434 plex links) and remains the dominant result; per-host counts are in the ledger's `unverified_retry`.
+- **The three optional sources are intentionally off.** `eja-tv-feed`, `stepdaddylivehd-instance` and `dlive-sx-feed` reported `not_configured` with zero entries because `EJA_M3U_URL`, `STEPDADDYLIVEHD_PLAYLIST_URL` and `DLIVE_M3U_URL` are unset, as documented in `docs/SOURCE-HUNT-2026-12-23.md`. No source was enabled or disabled.
+- **Site data refreshed.** `python scripts/build_site_data.py` was re-run for this entry and `--check` passes.
+
 ## 2026-12-29 — Fold singleton categories after the live-event gate
 
 - **Late link checks no longer leave one-channel shelves after the live-event gate.** `quick-update.yml` and `link-check.yml` now run `scripts/fold_published_singletons.py` right after the gate, before the USA mirror and category shelf are built. A removed event entry can no longer leave a singleton category that fails the offline checks.

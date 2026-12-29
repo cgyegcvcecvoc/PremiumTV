@@ -1,6 +1,6 @@
 # Category shelf
 
-- **Shelf rebuilt:** 2026-12-29 16:06 UTC (2026-12-29 11:06 AM EST) — _9:41 AM recheck (catch-up +1h 09m)_
+- **Shelf rebuilt:** 2026-12-29 17:14 UTC (2026-12-29 12:14 PM EST) — _category shelf_
 - **Sources:** [`playlists/PremiumTV.m3u`](../playlists/PremiumTV.m3u) for `All/`, [`playlists/live/USA.m3u`](../playlists/live/USA.m3u) for `USA.m3u` and `USA/`
 - **Order:** Sports -> Lifestyle -> Fox Channels -> CBS -> NBC -> NBC Sports Channels -> Cartoons -> PBS -> Game Shows (each followed by its own Backups group), then the long tail by size, `Other` last — the published order from `scripts/categorize.py`.
 - **One entry per channel:** a channel's spare feeds sit right after it in its `<category> Backups` group, best quality first.
@@ -237,7 +237,7 @@ One file per category for the whole library (US channels first inside a category
 | 153 | Animals & Nature Backups | 6 | [`Animals_Nature_Backups.m3u`](All/Animals_Nature_Backups.m3u) |
 | 154 | HISTORY + DOCS Backups | 8 | [`HISTORY_DOCS_Backups.m3u`](All/HISTORY_DOCS_Backups.m3u) |
 | 155 | Int. África Backups | 4 | [`Int_frica_Backups.m3u`](All/Int_frica_Backups.m3u) |
-| 156 | Other | 371 | [`Other.m3u`](All/Other.m3u) |
+| 156 | Other | 374 | [`Other.m3u`](All/Other.m3u) |
 | 157 | Other Backups | 76 | [`Other_Backups.m3u`](All/Other_Backups.m3u) |
 
 Groups smaller than 3 channels keep no file of their own; they stay in `playlists/PremiumTV.m3u`.

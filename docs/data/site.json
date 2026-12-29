@@ -11,7 +11,7 @@
   "changelog_doc": "https://docs.google.com/document/d/1anjXfhv6qXz9ZsSldHBMqsfDt8d44W8N_ayqYAloeNM/edit?usp=drivesdk"
  },
  "stats": {
-  "confirmed_channels": 21223,
+  "confirmed_channels": 21226,
   "unique_links": 31882,
   "countries": 176,
   "last_run_utc": "2026-12-29 16:06 UTC",
@@ -22,7 +22,7 @@
    "name": "PremiumTV.m3u",
    "description": "Every confirmed-working channel, grouped by category.",
    "url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/PremiumTV.m3u",
-   "count": 21223
+   "count": 21226
   },
   "priority": {
    "name": "Priority_Channels.m3u",
@@ -2137,7 +2137,7 @@
    "name": "International",
    "iso2": null,
    "region": true,
-   "count": 3428,
+   "count": 3431,
    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/International.m3u",
    "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/International.xml",
    "epg_present": true
@@ -2214,8 +2214,8 @@
   }
  ],
  "lineup": {
-  "entries": 21223,
-  "unique_channels": 15604,
+  "entries": 21226,
+  "unique_channels": 15607,
   "backup_feeds": 5619,
   "channels_with_backups": 2623,
   "categories": 107,
@@ -2228,7 +2228,7 @@
    "480p": 240,
    "lower": 182,
    "generic_hd_sd": 0,
-   "unlabelled": 9545
+   "unlabelled": 9548
   },
   "hd_channels": 5056,
   "featured": [
@@ -3815,7 +3815,7 @@
    },
    {
     "name": "Other",
-    "channels": 371,
+    "channels": 374,
     "backups": 76,
     "samples": [
      "山西卫视",
@@ -3878,6 +3878,19 @@
   }
  ],
  "changelog": [
+  {
+   "id": "2026-12-29",
+   "date": "2026-12-29",
+   "title": "Link triage for the 11:06 AM scrape (data only)",
+   "body_md": "- **The triage sheet matches the 11:06 AM scrape.** Regenerated `playlists/checks/LINK-TRIAGE.md` and `playlists/checks/link-triage.json` for run `20261229T155049Z-3072`: 4,116 confirmed-dead links and 10,715 unverified links, both equal to `playlists/report.json`. No app code or version changed.\n- **Every lost station on the six worst dead-link servers is decided.** The servers are epg.provider.plex.tv (422 dead links), jmp2.uk (166), www.youtube.com (126), youtu.be (123), tvsen6.aynaott.com (55) and playlist.xtemus.com (50 dead links; the xtemus source has 236 entries with 174 dead). Nine new lost-station candidates were deep-probed: Adventure Earth, CinePride and COPS played and were restored to `playlists/sources/curated-channels.m3u` and published; Fem, NRK 2, Sky Arte, TV Norge, Documentary+ and Barbie and Friends failed and were dropped. The 623 remaining lost stations on those six servers had no untried candidate; each is recorded as dropped in `playlists/checks/link-triage-decisions.json` (777 stations in the ledger: 18 restored, 759 dropped).\n- **The two largest unverified piles were re-probed.** All 5,168 jmp2.uk unverified links were deep-probed with one retry: 172 now play, 4,981 still return HTTP 429 (the host throttle returns Retry-After: 10 after about five requests), 14 return HTTP 403 and 1 returns HTTP 401. All 1,434 epg.provider.plex.tv unverified links were deep-probed, then the 1,233 transient failures were retried: 442 now play, 285 confirm dead (HTTP 404), 706 still return HTTP 429 and 1 returns HTTP 503. HTTP 429 was the only reason in the report for both piles (5,103 of 5,168 jmp2.uk links; 1,434 of 1,434 plex links) and remains the dominant result; per-host counts are in the ledger's `unverified_retry`.\n- **The three optional sources are intentionally off.** `eja-tv-feed`, `stepdaddylivehd-instance` and `dlive-sx-feed` reported `not_configured` with zero entries because `EJA_M3U_URL`, `STEPDADDYLIVEHD_PLAYLIST_URL` and `DLIVE_M3U_URL` are unset, as documented in `docs/SOURCE-HUNT-2026-12-23.md`. No source was enabled or disabled.\n- **Site data refreshed.** `python scripts/build_site_data.py` was re-run for this entry and `--check` passes.",
+   "bullets": [
+    "**The triage sheet matches the 11:06 AM scrape.** Regenerated `playlists/checks/LINK-TRIAGE.md` and `playlists/checks/link-triage.json` for run `20261229T155049Z-3072`: 4,116 confirmed-dead links and 10,715 unverified links, both equal to `playlists/report.json`. No app code or version changed.",
+    "**Every lost station on the six worst dead-link servers is decided.** The servers are epg.provider.plex.tv (422 dead links), jmp2.uk (166), www.youtube.com (126), youtu.be (123), tvsen6.aynaott.com (55) and playlist.xtemus.com (50 dead links; the xtemus source has 236 entries with 174 dead). Nine new lost-station candidates were deep-probed: Adventure Earth, CinePride and COPS played and were restored to `playlists/sources/curated-channels.m3u` and published; Fem, NRK 2, Sky Arte, TV Norge, Documentary+ and Barbie and Friends failed and were dropped. The 623 remaining lost stations on those six servers had no untried candidate; each is recorded as dropped in `playlists/checks/link-triage-decisions.json` (777 stations in the ledger: 18 restored, 759 dropped).",
+    "**The two largest unverified piles were re-probed.** All 5,168 jmp2.uk unverified links were deep-probed with one retry: 172 now play, 4,981 still return HTTP 429 (the host throttle returns Retry-After: 10 after about five requests), 14 return HTTP 403 and 1 returns HTTP 401. All 1,434 epg.provider.plex.tv unverified links were deep-probed, then the 1,233 transient failures were retried: 442 now play, 285 confirm dead (HTTP 404), 706 still return HTTP 429 and 1 returns HTTP 503. HTTP 429 was the only reason in the report for both piles (5,103 of 5,168 jmp2.uk links; 1,434 of 1,434 plex links) and remains the dominant result; per-host counts are in the ledger's `unverified_retry`.",
+    "**The three optional sources are intentionally off.** `eja-tv-feed`, `stepdaddylivehd-instance` and `dlive-sx-feed` reported `not_configured` with zero entries because `EJA_M3U_URL`, `STEPDADDYLIVEHD_PLAYLIST_URL` and `DLIVE_M3U_URL` are unset, as documented in `docs/SOURCE-HUNT-2026-12-23.md`. No source was enabled or disabled.",
+    "**Site data refreshed.** `python scripts/build_site_data.py` was re-run for this entry and `--check` passes."
+   ]
+  },
   {
    "id": "2026-12-29",
    "date": "2026-12-29",
