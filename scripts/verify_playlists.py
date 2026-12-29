@@ -55,7 +55,6 @@ import epg_check  # noqa: E402  (knows which guide URLs this repository publishe
 import legacy_sunset  # noqa: E402  (which USA feed is live and which is pinned)
 import link_check  # noqa: E402
 import scraper  # noqa: E402
-import triage_links  # noqa: E402  (the committed lost-station decisions)
 
 ROOT = Path(__file__).resolve().parent.parent
 GUIDE_HEADER_RE = re.compile(r'x-tvg-url="([^"]*)"')
@@ -448,8 +447,25 @@ def verify_restored_decisions(decisions_path: Path, main_path: Path) -> dict:
         return {"file": relative(decisions_path), "skipped": True, "restored": 0,
                 "missing": [], "issues": [],
                 "note": "no triage decision ledger to check"}
-    rows = [row for row in triage_links.load_decisions(decisions_path)
-            if row.get("decision") == "restored"]
+
+    def ledger_error(message: str) -> dict:
+        return {"file": relative(decisions_path), "skipped": False, "restored": 0,
+                "missing": [], "issues": [message], "error": message,
+                "note": "triage decision ledger could not be checked"}
+
+    try:
+        data = json.loads(decisions_path.read_text(encoding="utf-8"))
+    except (OSError, ValueError) as exc:
+        return ledger_error(f"cannot read triage decision ledger "
+                            f"{relative(decisions_path)}: {exc}")
+    raw_rows = data.get("decisions") if isinstance(data, dict) else data
+    if not isinstance(raw_rows, list):
+        return ledger_error(f"invalid triage decision ledger "
+                            f"{relative(decisions_path)}: expected a list of decisions")
+    if any(not isinstance(row, dict) for row in raw_rows):
+        return ledger_error(f"invalid triage decision ledger "
+                            f"{relative(decisions_path)}: every decision must be an object")
+    rows = [row for row in raw_rows if row.get("decision") == "restored"]
     published: set[str] = set()
     if main_path.is_file():
         channels, _ = scraper.parse_m3u(
@@ -475,6 +491,7 @@ def verify_restored_decisions(decisions_path: Path, main_path: Path) -> dict:
             f"in {relative(main_path)}: {detail}{more}")
     return {"file": relative(decisions_path), "skipped": False,
             "restored": len(rows), "missing": missing, "issues": issues,
+            "error": "",
             "note": "" if not issues else "restored decisions must be published"}
 
 
@@ -627,7 +644,9 @@ def main(argv=None) -> int:
         f"- **Links published that the deep check called dead:** {totals['dead_links_published']}",
         f"- **Category shelf files:** {totals['shelf_files']} "
         f"({totals['shelf_problems']} problem(s))",
-        (f"- **Restored triage decisions missing from the published playlist:** "
+        (f"- **Restored triage decisions:** ledger error: {restored['error']}"
+         if restored.get("error") else
+         f"- **Restored triage decisions missing from the published playlist:** "
          f"{len(restored.get('missing') or [])}"
          if not restored.get("skipped") else
          "- **Restored triage decisions:** not checked (no decision ledger)"),
@@ -753,6 +772,8 @@ def main(argv=None) -> int:
             + ("; " + "; ".join(shelf_issues[:3]) if shelf_issues else ""))
     if restored.get("skipped"):
         log(f"[verify] restored triage decisions not checked: {restored.get('note')}")
+    elif restored.get("error"):
+        log(f"[verify] restored triage decisions: ERROR {restored['error']}")
     else:
         log(f"[verify] restored triage decisions: {restored['restored']} restored, "
             f"{len(restored.get('missing') or [])} missing from the published playlist"

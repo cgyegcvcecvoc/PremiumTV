@@ -482,6 +482,48 @@ class RestoredDecisionDriftTest(unittest.TestCase):
             self.assertIn("Restored triage decisions",
                           (root / "checks" / "VERIFY.md").read_text(encoding="utf-8"))
 
+    def test_corrupt_or_mis_shaped_ledger_fails_instead_of_passing(self):
+        from unittest import mock
+        cases = [
+            ("not json at all", "cannot read triage decision ledger"),
+            ("{\"decisions\": 5}", "expected a list of decisions"),
+            ("[1, 2]", "every decision must be an object"),
+        ]
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            main = self.make_playlist(root)
+            ledger = root / "checks" / "link-triage-decisions.json"
+            root.joinpath("checks").mkdir()
+            for text, expected in cases:
+                with self.subTest(text=text):
+                    ledger.write_text(text, encoding="utf-8")
+                    result = verify_playlists.verify_restored_decisions(ledger, main)
+                    self.assertTrue(result["error"])
+                    self.assertIn(expected, result["issues"][0])
+            with mock.patch.object(Path, "read_text", side_effect=OSError("permission denied")):
+                result = verify_playlists.verify_restored_decisions(ledger, main)
+            self.assertIn("cannot read triage decision ledger", result["issues"][0])
+            self.assertIn("permission denied", result["issues"][0])
+
+    def test_strict_run_fails_when_the_ledger_is_corrupt(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "countries").mkdir()
+            self.make_playlist(root)
+            ledger = self.write_ledger(root, [{
+                "key": "espn|USA", "name": "ESPN", "decision": "restored",
+                "restored_url": "http://x.test/espn.m3u8",
+            }])
+            ledger.write_text("{broken", encoding="utf-8")
+            code = verify_playlists.main(["--out", str(root), "--no-epg-parse",
+                                         "--strict"])
+            self.assertEqual(code, 1)
+            payload = json.loads((root / "checks" / "verify.json").read_text(encoding="utf-8"))
+            self.assertIn("cannot read triage decision ledger",
+                          payload["restored_decisions"]["error"])
+            self.assertIn("ledger error",
+                          (root / "checks" / "VERIFY.md").read_text(encoding="utf-8"))
+
 
 class EpgBuildHeaderPatchTest(unittest.TestCase):
     """The guide build patches headers too, and must honour the same allowance."""

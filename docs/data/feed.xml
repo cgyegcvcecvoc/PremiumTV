@@ -7,6 +7,13 @@
   <updated>2026-12-29T12:00:00Z</updated>
   <subtitle>Every change recorded in the PremiumTV repository: playlist fixes, app releases, and site updates.</subtitle>
   <entry>
+    <title>Fail the restored-link check on a corrupt ledger</title>
+    <id>urn:premiumtv1:changelog:2026-12-29:fail-the-restored-link-check-on-a-corrupt-ledger</id>
+    <link href="https://github.com/cgyegcvcecvoc/PremiumTV/blob/main/CHANGELOG.md"/>
+    <updated>2026-12-29T12:00:00Z</updated>
+    <summary>**A bad decision ledger cannot pass the gate.** `scripts/verify_playlists.py` now reports a problem when `playlists/checks/link-triage-decisions.json` exists but cannot be read or parsed. It also fails when the JSON has the wrong shape (not a list of decision objects). The check previously returned an empty decision list on those errors, so `--strict` passed without checking anything. **The report and tests cover the failure.** The ledger error appears in `playlists/checks/verify.json` (`restored_decisions.error`) and in the Problems section of `playlists/checks/VERIFY.md`. `--strict` exits 1.</summary>
+  </entry>
+  <entry>
     <title>Fail the playlist check when a restored link is unpublished</title>
     <id>urn:premiumtv1:changelog:2026-12-29:fail-the-playlist-check-when-a-restored-link-is-unpublished</id>
     <link href="https://github.com/cgyegcvcecvoc/PremiumTV/blob/main/CHANGELOG.md"/>

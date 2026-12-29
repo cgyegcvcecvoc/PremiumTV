@@ -10,6 +10,12 @@ This GitHub file is the short index. The detailed Doc and the append-only [`play
 > [Atom feed](https://cgyegcvcecvoc.github.io/PremiumTV/data/feed.xml) show it.
 > If the site does not show a change, the generator was not re-run.
 
+## 2026-12-29 — Fail the restored-link check on a corrupt ledger
+
+- **A bad decision ledger cannot pass the gate.** `scripts/verify_playlists.py` now reports a problem when `playlists/checks/link-triage-decisions.json` exists but cannot be read or parsed. It also fails when the JSON has the wrong shape (not a list of decision objects). The check previously returned an empty decision list on those errors, so `--strict` passed without checking anything.
+- **The report and tests cover the failure.** The ledger error appears in `playlists/checks/verify.json` (`restored_decisions.error`) and in the Problems section of `playlists/checks/VERIFY.md`. `--strict` exits 1. Offline tests in `tests/test_playlist_verification.py` cover unreadable files, invalid JSON, wrong shapes and the strict run failure. The current ledger is valid and has 26 restored decisions with 0 missing.
+- **Site data refreshed.** `python3 scripts/build_site_data.py` was re-run for this entry.
+
 ## 2026-12-29 — Fail the playlist check when a restored link is unpublished
 
 - **Restored triage links must be in the published playlist.** `scripts/verify_playlists.py` now reads `playlists/checks/link-triage-decisions.json` and checks every `restored` decision: its `restored_url` must be in `playlists/PremiumTV.m3u`. A missing or empty `restored_url` is a problem, and `--strict` exits 1. CI and the data workflows already run `python scripts/verify_playlists.py --strict --require-shelf`, so this drift fails before it can merge or publish.
