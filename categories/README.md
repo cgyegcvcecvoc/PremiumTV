@@ -1,6 +1,6 @@
 # Category shelf
 
-- **Shelf rebuilt:** 2026-12-29 19:00 UTC (2026-12-29 02:00 PM EST) — _category shelf_
+- **Shelf rebuilt:** 2026-12-29 19:06 UTC (2026-12-29 02:06 PM EST) — _category shelf_
 - **Sources:** [`playlists/PremiumTV.m3u`](../playlists/PremiumTV.m3u) for `All/`, [`playlists/live/USA.m3u`](../playlists/live/USA.m3u) for `USA.m3u` and `USA/`
 - **Order:** Sports -> Lifestyle -> Fox Channels -> CBS -> NBC -> NBC Sports Channels -> Cartoons -> PBS -> Game Shows (each followed by its own Backups group), then the long tail by size, `Other` last — the published order from `scripts/categorize.py`.
 - **One entry per channel:** a channel's spare feeds sit right after it in its `<category> Backups` group, best quality first.
@@ -90,7 +90,7 @@ One file per category for the whole library (US channels first inside a category
 | 6 | Fox Channels Backups | 30 | [`Fox_Channels_Backups.m3u`](All/Fox_Channels_Backups.m3u) |
 | 7 | CBS | 74 | [`CBS.m3u`](All/CBS.m3u) |
 | 8 | CBS Backups | 66 | [`CBS_Backups.m3u`](All/CBS_Backups.m3u) |
-| 9 | NBC | 134 | [`NBC.m3u`](All/NBC.m3u) |
+| 9 | NBC | 135 | [`NBC.m3u`](All/NBC.m3u) |
 | 10 | NBC Backups | 42 | [`NBC_Backups.m3u`](All/NBC_Backups.m3u) |
 | 11 | NBC Sports Channels | 6 | [`NBC_Sports_Channels.m3u`](All/NBC_Sports_Channels.m3u) |
 | 12 | NBC Sports Channels Backups | 6 | [`NBC_Sports_Channels_Backups.m3u`](All/NBC_Sports_Channels_Backups.m3u) |
@@ -116,7 +116,7 @@ One file per category for the whole library (US channels first inside a category
 | 32 | Religious Backups | 101 | [`Religious_Backups.m3u`](All/Religious_Backups.m3u) |
 | 33 | Documentary | 405 | [`Documentary.m3u`](All/Documentary.m3u) |
 | 34 | Documentary Backups | 216 | [`Documentary_Backups.m3u`](All/Documentary_Backups.m3u) |
-| 35 | Canada | 334 | [`Canada.m3u`](All/Canada.m3u) |
+| 35 | Canada | 337 | [`Canada.m3u`](All/Canada.m3u) |
 | 36 | Canada Backups | 169 | [`Canada_Backups.m3u`](All/Canada_Backups.m3u) |
 | 37 | United Kingdom | 299 | [`United_Kingdom.m3u`](All/United_Kingdom.m3u) |
 | 38 | United Kingdom Backups | 105 | [`United_Kingdom_Backups.m3u`](All/United_Kingdom_Backups.m3u) |

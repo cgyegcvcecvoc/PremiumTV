@@ -10,6 +10,13 @@ This GitHub file is the short index. The detailed Doc and the append-only [`play
 > [Atom feed](https://cgyegcvcecvoc.github.io/PremiumTV/data/feed.xml) show it.
 > If the site does not show a change, the generator was not re-run.
 
+## 2026-12-29 — Triage the current scrape and resolve 73 undecided stations
+
+- **The triage sheet matches run `20261229T175739Z-3242`.** `python3 scripts/triage_links.py` regenerated `playlists/checks/LINK-TRIAGE.md` and `playlists/checks/link-triage.json`: 4,294 confirmed-dead links (4,058 in the report plus 236 unverified links with active quarantine evidence), 10,611 unverified links and 3,390 lost stations. Every lost station has a recorded decision.
+- **Four lost stations had working candidates.** USA Network, ICI Artv, JoyTV and W Network (Canada) had archive candidates that differed only by URL-encoded colons; the old links returned `HTTP 458`. Deep probes played MPEG-TS transport streams (262,144 bytes) for all four, so they were restored in the ledger, added to `playlists/sources/curated-channels.m3u` and published in `playlists/PremiumTV.m3u`, `playlists/countries/Canada.m3u` and the category shelves. The old dead ICI Artv entry was removed from the curated source.
+- **The other 69 undecided lost stations are dropped.** They had no untried candidate in the archive or source copies, so each is recorded as dropped with that reason. The ledger now holds 3,650 decisions (24 restored, 3,626 dropped).
+- **Site data refreshed.** `python scripts/build_site_data.py` was re-run for this entry.
+
 ## 2026-12-29 — Re-probe the last 337 unreachable plex links
 
 - **The last 337 `epg.provider.plex.tv` unreachable links were re-probed.** This covers the 336 HTTP 429 links and the 1 HTTP 503 link left after pass 3. A deep probe (timeout 15s, retries 2, 8 workers, 2 per host; finished 2026-12-29T18:56:20Z) found 149 now play (`hls, segment ok`), 9 confirm dead (`HTTP 404`), and 179 stay unreachable: 173 return `variant HTTP 429`, 5 return `HTTP 429`, and 1 returns `HTTP 500`. The former `HTTP 503` link now returns `variant HTTP 429`. `unverified_retry` now records 1,048 working, 379 offline, 15 blocked and 5,160 unreachable across the 6,602 re-probed report rows.
