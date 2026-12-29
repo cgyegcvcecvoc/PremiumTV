@@ -523,8 +523,9 @@ def verify_link(channel: scraper.Channel, timeout: float, retries: int, deep: bo
     attempts = max(0, retries) + 1
     last_error = ""
     for attempt in range(attempts):
-        if host_limiter:
-            host_limiter.wait_for_slot(url)
+        if host_limiter and not host_limiter.wait_for_slot(url):
+            result.update(status="unreachable", reason=host_limiter.deferred_reason(url))
+            return result
         semaphore = host_limiter.semaphore_for(url) if host_limiter else None
         if semaphore:
             semaphore.acquire()

@@ -282,6 +282,15 @@ class LinkCheckTest(unittest.TestCase):
         self.assertEqual(result["variant"],
                          f"{self.base}/stitch/hls/channel/123/variant.m3u8?token=abc")
 
+    def test_jmp2_budget_defers_probe_as_unreachable_without_a_request(self):
+        limiter = scraper.HostLimiter(4, run_budgets={"jmp2.uk": (0, 0.0)})
+        channel = scraper.Channel(name="paced", url="https://jmp2.uk/plu-budget.m3u8",
+                                 source="unit")
+        result = link_check.verify_link(channel, 2.0, 0, True, host_limiter=limiter)
+        self.assertEqual(result["status"], "unreachable")
+        self.assertIn("HTTP 429", result["reason"])
+        self.assertIn("budget", result["reason"])
+
     def test_429_retry_after_waits_the_header_delay_before_retrying(self):
         Handler.retry_after_fetches = 0
         with patch.object(link_check.time, "sleep") as sleep:

@@ -3883,6 +3883,18 @@
   {
    "id": "2026-12-29",
    "date": "2026-12-29",
+   "title": "Bound jmp2.uk probes per scrape run",
+   "body_md": "- **Per-run budget for paced hosts.** `scripts/scraper.py` now caps `jmp2.uk` at 600 probes or 20 minutes per run in `HostLimiter` (`HOST_RUN_BUDGETS`). At one probe every two seconds, the 5,168 jmp2.uk links seen on 2026-12-29 would need about 2.9 hours, longer than the scrape's 60-minute timeout. When the budget is spent, `wait_for_slot()` returns `False`; `check_channel()` marks the link `unverified` with reason `HTTP 429 (jmp2.uk per-run probe budget reached; deferred as unverified)` instead of waiting, and `scripts/link_check.py` classifies it `unreachable`. The scrape log names the deferred count, and the run finishes and publishes within its timeout. Previously published links stay in the playlist through the normal retention grace.\n- **Rotation across runs.** Budgeted links are rotated after the last URL that got a probe slot, stored in `playlists/checks/paced-host-cursor.json`. Successive runs probe successive slices, so deferred links are not starved.\n- **Tests.** Offline tests cover the probe and time budgets, `check_channel` and `link_check` deferral, cursor rotation, and a scrape run that publishes while jmp2.uk links are deferred.\n- **Site data refreshed.** `python scripts/build_site_data.py` was re-run for this entry.",
+   "bullets": [
+    "**Per-run budget for paced hosts.** `scripts/scraper.py` now caps `jmp2.uk` at 600 probes or 20 minutes per run in `HostLimiter` (`HOST_RUN_BUDGETS`). At one probe every two seconds, the 5,168 jmp2.uk links seen on 2026-12-29 would need about 2.9 hours, longer than the scrape's 60-minute timeout. When the budget is spent, `wait_for_slot()` returns `False`; `check_channel()` marks the link `unverified` with reason `HTTP 429 (jmp2.uk per-run probe budget reached; deferred as unverified)` instead of waiting, and `scripts/link_check.py` classifies it `unreachable`. The scrape log names the deferred count, and the run finishes and publishes within its timeout. Previously published links stay in the playlist through the normal retention grace.",
+    "**Rotation across runs.** Budgeted links are rotated after the last URL that got a probe slot, stored in `playlists/checks/paced-host-cursor.json`. Successive runs probe successive slices, so deferred links are not starved.",
+    "**Tests.** Offline tests cover the probe and time budgets, `check_channel` and `link_check` deferral, cursor rotation, and a scrape run that publishes while jmp2.uk links are deferred.",
+    "**Site data refreshed.** `python scripts/build_site_data.py` was re-run for this entry."
+   ]
+  },
+  {
+   "id": "2026-12-29",
+   "date": "2026-12-29",
    "title": "Exclude the notice entry from restored playlist counts",
    "body_md": "- **Restored USA counts no longer include the update notice.** `scripts/probe_lost_stations.py` now drops the sanctioned `tvg-notice=\"app-update\"` entry before folding, ordering and counting a restored country or A&E playlist, keeps the notice line in the file, and makes `assert_header_count()` ignore it. This prevents a restored USA feed from writing one channel too many in its header and README row. An offline test in `tests/test_probe_lost_stations.py` covers a USA playlist that already carries the notice.\n- **Site data refreshed.** `python scripts/build_site_data.py` was re-run for this entry.",
    "bullets": [
