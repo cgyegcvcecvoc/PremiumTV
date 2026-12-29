@@ -32,8 +32,9 @@ The scheme needs no signing for the simulator or for an unsigned device
 build: the target sets `CODE_SIGNING_ALLOWED = NO`, so no certificate,
 provisioning profile or Apple team is involved. `ios-release.yml` builds an
 unsigned Release IPA for `generic/platform=iOS` and attaches it to the release.
-Signed device or App Store builds remain a maintainer's job with an identity
-that never enters Git.
+`ios-testflight.yml` builds a signed archive and uploads it to TestFlight for
+internal testing only, with the signing material read from GitHub Actions
+secrets (see "Signed TestFlight build" below). No identity ever enters Git.
 
 ## Layout
 
@@ -222,6 +223,146 @@ the app every 7 days). It needs iOS 17 or later. The publish workflow dispatches
 this job at the release tag, and the release verifier requires the three files
 from 1.1.46 onward so a release cannot advertise an iPhone download that is not
 attached.
+
+## Signed TestFlight build (private, internal testing only)
+
+`.github/workflows/ios-testflight.yml` builds a **signed** Release archive on a
+macOS runner, exports an App Store Connect IPA and uploads it to TestFlight for
+**internal testing only**. It is started by hand (Actions → **PremiumTV iOS
+TestFlight (signed, internal)** → Run workflow); it does not run on a release,
+a push or a schedule. It never submits the app for App Store review, never
+creates an external testing group and never makes a public TestFlight link.
+The unsigned IPA in `ios-release.yml` is unchanged and still carries no
+secrets.
+
+All signing values come from GitHub Actions secrets. Nothing (certificate,
+profile, key or password) is stored in this repository.
+
+### One-time setup in Apple Developer and App Store Connect
+
+Brett (the Apple Developer account holder) does these once:
+
+1. **Register the App ID** — Apple Developer portal → **Certificates,
+   Identifiers & Profiles** → **Identifiers** → **+** → **App IDs** → **App**,
+   description `PremiumTV`, bundle ID `com.premiumtv.app`. No extra
+   capabilities are needed.
+2. **Create the app record** — App Store Connect → **Apps** → **+** → **New
+   App**: platform **iOS**, a name (`PremiumTV`, or another name if the App
+   Store name is taken — this is not a public listing and can be changed),
+   primary language, bundle ID `com.premiumtv.app`, SKU `premiumtv`, user
+   access **Full Access**. The upload fails with "no suitable application
+   record" until this record exists. Do **not** submit it for review.
+3. **Apple Distribution certificate** — Apple Developer portal →
+   **Certificates** → **+** → **Apple Distribution** (create the CSR in
+   Keychain Access → Certificate Assistant → Request a Certificate from a
+   Certificate Authority). Download the `.cer`, import it into Keychain
+   Access, then export the certificate **and its private key** as a `.p12`
+   with a password:
+   right-click the certificate → Export → Personal Information Exchange
+   (`.p12`). Encode it for the secret:
+
+   ```bash
+   base64 -i Distribution.p12 | tr -d '\n' | pbcopy
+   ```
+
+4. **App Store provisioning profile** — Apple Developer portal → **Profiles**
+   → **+** → **App Store Connect** (or **App Store**) distribution → App ID
+   `com.premiumtv.app` → the Apple Distribution certificate above → Generate
+   → Download `.mobileprovision`:
+
+   ```bash
+   base64 -i PremiumTV_App_Store.mobileprovision | tr -d '\n' | pbcopy
+   ```
+
+   It must be an App Store distribution profile (not Development, not Ad Hoc)
+   and must not be expired.
+5. **App Store Connect API key** — App Store Connect → **Users and Access** →
+   **Integrations** → **App Store Connect API** → **Team Keys** → **+**:
+   name `PremiumTV CI`, permission **App Manager** (or **Admin**). Create it,
+   copy the **Key ID** and **Issuer ID**, and download the `.p8` file (Apple
+   shows it only once):
+
+   ```bash
+   base64 -i AuthKey_XXXXXXXXXX.p8 | tr -d '\n' | pbcopy
+   ```
+
+6. **Team ID** — Apple Developer portal → **Membership details** → **Team
+   ID** (10 characters).
+7. **Internal tester** — App Store Connect → **Users and Access** → add
+   Brett's own Apple ID as an **Admin** (or App Manager or Developer) user.
+   Internal testers must be App Store Connect users on the team; there are up
+   to 100 of them and no review and no public link is involved.
+
+### GitHub Actions secrets
+
+Add these in the repository: **Settings → Secrets and variables → Actions →
+New repository secret**. Secret names are fixed; the workflow reads exactly
+these names.
+
+| Secret name | Value | Where to get it |
+| --- | --- | --- |
+| `IOS_DISTRIBUTION_CERTIFICATE_P12` | base64 text of the `.p12` | Step 3 above |
+| `IOS_DISTRIBUTION_CERTIFICATE_PASSWORD` | the `.p12` export password | chosen when exporting the `.p12` |
+| `IOS_PROVISIONING_PROFILE` | base64 text of the `.mobileprovision` | Step 4 above |
+| `IOS_TEAM_ID` | 10-character Team ID | Step 6 above |
+| `IOS_APP_STORE_CONNECT_KEY_ID` | API Key ID | Step 5 above |
+| `IOS_APP_STORE_CONNECT_ISSUER_ID` | API Issuer ID | Step 5 above |
+| `IOS_APP_STORE_CONNECT_PRIVATE_KEY` | base64 text of `AuthKey_<KEY_ID>.p8` | Step 5 above |
+
+On Linux, use `base64 -w0 <file>` instead of `base64 -i <file>`.
+
+### Run the upload
+
+1. GitHub → **Actions** → **PremiumTV iOS TestFlight (signed, internal)** →
+   **Run workflow**.
+2. Choose **Use workflow from: `main`** (or any tag that contains this
+   workflow). Tag `v1.1.47` was created before this workflow existed, so run
+   it from `main` for 1.1.47; from the next release on, the release tag works
+   too. The build carries the version in `VERSION` on the chosen ref, and the
+   build number is the version code derived from it
+   (`scripts/release_version.py`, currently `101470000`).
+3. Wait about 5–10 minutes. The job checks the project and the ATS list,
+   imports the certificate, profile and API key into a temporary keychain,
+   archives and signs the app, exports `PremiumTV-<version>-ios-testflight.ipa`,
+   checks its signature and embedded profile, uploads it with `xcrun altool`
+   and App Store Connect API key authentication, then removes the temporary
+   keychain, profile and key from the runner. The signed IPA, the dSYMs and
+   the logs stay as the workflow artifact `PremiumTV-ios-testflight`.
+
+A version and build number can be uploaded only once. To upload again, ship a
+new version (bump `VERSION`), which gives a new build number.
+
+### Install on your own iPhone or iPad (no computer needed)
+
+1. Install **TestFlight** from the App Store on the iPhone or iPad (iOS 17 or
+   later), and open it.
+2. Sign in with the Apple ID that is an App Store Connect user on the team
+   (step 7). Accept the TestFlight invitation if one arrives by email.
+3. After the workflow succeeds, App Store Connect shows the build as
+   **Processing** for a few minutes. When processing finishes it appears in
+   TestFlight under **PremiumTV** → **Internal Testing** (the default group
+   **App Store Connect Users**).
+4. Tap **Install**. The app installs straight onto the device.
+
+TestFlight internal builds expire after 90 days; run the workflow with a new
+version to get a fresh build. `ITSAppUsesNonExemptEncryption` is `false` in
+`Info.plist` (the app uses standard HTTPS/TLS only), so each upload is
+installable without answering an export-compliance question in App Store
+Connect.
+
+### If the job fails
+
+- `GitHub Actions secret ... is missing or empty`: add the named secret above.
+- `No Apple Distribution signing identity`: the `.p12` must contain both the
+  certificate and its private key.
+- `IOS_PROVISIONING_PROFILE is not usable`: the profile is the wrong type
+  (Development or Ad Hoc), for another team or bundle ID, or expired.
+- `altool` says the app record is missing: create the app record in step 2.
+- `altool` says the build number was already used: bump `VERSION` and run
+  again.
+- `altool` rejects the API key: use a **Team** key with role App Manager or
+  Admin, and make sure `IOS_APP_STORE_CONNECT_KEY_ID` matches the
+  `AuthKey_<KEY_ID>.p8` file name.
 
 ## CI
 

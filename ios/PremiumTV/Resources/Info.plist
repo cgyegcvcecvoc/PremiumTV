@@ -270,6 +270,14 @@
 	</dict>
 	<key>NSLocationWhenInUseUsageDescription</key>
 	<string>PremiumTV uses your location once, on this iPhone, to find the local stations published for your area. Nothing is uploaded.</string>
+	<!--
+	  Standard HTTPS/TLS only: no custom or proprietary encryption, so this app
+	  qualifies for the export-compliance exemption. Declaring it lets the
+	  TestFlight build become installable for internal testers without a
+	  manual compliance answer in App Store Connect for each upload.
+	-->
+	<key>ITSAppUsesNonExemptEncryption</key>
+	<false/>
 	<key>UIApplicationSupportsIndirectInputEvents</key>
 	<true/>
 	<!--

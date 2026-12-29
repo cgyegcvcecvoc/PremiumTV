@@ -1,0 +1,347 @@
+name: PremiumTV iOS TestFlight (signed, internal)
+
+# Builds a signed Release archive of the SwiftUI app, exports an App Store
+# Connect IPA and uploads it to TestFlight for INTERNAL testing only.
+#
+# Every signing value comes from GitHub Actions secrets, never from the
+# repository and never from a file in Git:
+#
+#   IOS_DISTRIBUTION_CERTIFICATE_P12       base64 of the Apple Distribution .p12
+#   IOS_DISTRIBUTION_CERTIFICATE_PASSWORD  password for that .p12
+#   IOS_PROVISIONING_PROFILE               base64 of the App Store .mobileprovision
+#   IOS_TEAM_ID                            10-character Apple Developer team ID
+#   IOS_APP_STORE_CONNECT_KEY_ID           App Store Connect API key ID
+#   IOS_APP_STORE_CONNECT_ISSUER_ID        App Store Connect API issuer ID
+#   IOS_APP_STORE_CONNECT_PRIVATE_KEY      base64 of AuthKey_<KEY_ID>.p8
+#
+# One-time App Store Connect setup, the secrets table and how to install the
+# build with the TestFlight app are in ios/README.md, section "Signed TestFlight
+# build (private, internal testing only)".
+#
+# This workflow is manual on purpose: it does not run on a release, a push, a
+# pull request or a schedule. It never submits the app for App Store review,
+# never creates an external testing group and never makes a public TestFlight
+# link. The unsigned release IPA stays in ios-release.yml, which holds no
+# secrets and keeps attaching the public release assets.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ios-testflight-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  testflight:
+    name: Signed archive and TestFlight upload
+    runs-on: macos-15
+    timeout-minutes: 60
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v7
+
+      - name: Check the generated project and the ATS exception list
+        run: python3 ios/tools/build_project.py --check
+
+      - name: Show the toolchain
+        run: |
+          xcodebuild -version
+          xcrun --sdk iphoneos --show-sdk-version
+
+      - name: Check the signing secrets are present
+        env:
+          IOS_DISTRIBUTION_CERTIFICATE_P12: ${{ secrets.IOS_DISTRIBUTION_CERTIFICATE_P12 }}
+          IOS_DISTRIBUTION_CERTIFICATE_PASSWORD: ${{ secrets.IOS_DISTRIBUTION_CERTIFICATE_PASSWORD }}
+          IOS_PROVISIONING_PROFILE: ${{ secrets.IOS_PROVISIONING_PROFILE }}
+          IOS_TEAM_ID: ${{ secrets.IOS_TEAM_ID }}
+          IOS_APP_STORE_CONNECT_KEY_ID: ${{ secrets.IOS_APP_STORE_CONNECT_KEY_ID }}
+          IOS_APP_STORE_CONNECT_ISSUER_ID: ${{ secrets.IOS_APP_STORE_CONNECT_ISSUER_ID }}
+          IOS_APP_STORE_CONNECT_PRIVATE_KEY: ${{ secrets.IOS_APP_STORE_CONNECT_PRIVATE_KEY }}
+        run: |
+          set -euo pipefail
+          missing=0
+          check() {
+            if [ -z "$2" ]; then
+              echo "::error::GitHub Actions secret $1 is missing or empty. See ios/README.md, section 'Signed TestFlight build'."
+              missing=1
+            fi
+          }
+          check IOS_DISTRIBUTION_CERTIFICATE_P12 "${IOS_DISTRIBUTION_CERTIFICATE_P12:-}"
+          check IOS_DISTRIBUTION_CERTIFICATE_PASSWORD "${IOS_DISTRIBUTION_CERTIFICATE_PASSWORD:-}"
+          check IOS_PROVISIONING_PROFILE "${IOS_PROVISIONING_PROFILE:-}"
+          check IOS_TEAM_ID "${IOS_TEAM_ID:-}"
+          check IOS_APP_STORE_CONNECT_KEY_ID "${IOS_APP_STORE_CONNECT_KEY_ID:-}"
+          check IOS_APP_STORE_CONNECT_ISSUER_ID "${IOS_APP_STORE_CONNECT_ISSUER_ID:-}"
+          check IOS_APP_STORE_CONNECT_PRIVATE_KEY "${IOS_APP_STORE_CONNECT_PRIVATE_KEY:-}"
+          [ "$missing" -eq 0 ] || exit 1
+          echo "All 7 signing secrets are present."
+
+      - name: Import the signing certificate, profile and API key
+        env:
+          P12_BASE64: ${{ secrets.IOS_DISTRIBUTION_CERTIFICATE_P12 }}
+          P12_PASSWORD: ${{ secrets.IOS_DISTRIBUTION_CERTIFICATE_PASSWORD }}
+          PROFILE_BASE64: ${{ secrets.IOS_PROVISIONING_PROFILE }}
+          TEAM_ID: ${{ secrets.IOS_TEAM_ID }}
+          ASC_KEY_ID: ${{ secrets.IOS_APP_STORE_CONNECT_KEY_ID }}
+          ASC_KEY_BASE64: ${{ secrets.IOS_APP_STORE_CONNECT_PRIVATE_KEY }}
+        run: |
+          set -euo pipefail
+          umask 077
+          signing="$RUNNER_TEMP/ios-signing"
+          rm -rf "$signing"
+          mkdir -p "$signing"
+          chmod 700 "$signing"
+
+          keychain="$signing/local-signing.keychain-db"
+          rm -f "$keychain"
+          keychain_password="$(openssl rand -base64 32)"
+          security create-keychain -p "$keychain_password" "$keychain"
+          security set-keychain-settings -lut 21600 "$keychain"
+          security unlock-keychain -p "$keychain_password" "$keychain"
+          search_list="$(security list-keychains -d user | tr -d '"' | sed 's/^ *//' | tr '\n' ' ')"
+          # shellcheck disable=SC2086
+          security list-keychains -d user -s "$keychain" $search_list
+          echo "SIGNING_KEYCHAIN=$keychain" >> "$GITHUB_ENV"
+
+          printf '%s' "$P12_BASE64" | tr -d ' \n\r\t' | base64 --decode > "$signing/certificate.p12"
+          security import "$signing/certificate.p12" -k "$keychain" -P "$P12_PASSWORD" \
+            -T /usr/bin/codesign -T /usr/bin/security >/dev/null
+          security set-key-partition-list -S apple-tool:,apple:,codesign: \
+            -s -k "$keychain_password" "$keychain" >/dev/null
+          rm -f "$signing/certificate.p12"
+
+          identities="$(security find-identity -v -p codesigning "$keychain")"
+          identity="$(printf '%s\n' "$identities" \
+            | sed -n 's/^ *[0-9][0-9]*) [0-9A-F]* "\(.*\)"/\1/p' \
+            | grep -E '^(Apple|iPhone) Distribution' | head -n 1 || true)"
+          if [ -z "$identity" ]; then
+            echo "::error::No Apple Distribution signing identity was found in IOS_DISTRIBUTION_CERTIFICATE_P12. Export the Apple Distribution certificate and its private key as a .p12 (see ios/README.md)."
+            exit 1
+          fi
+          case "$identity" in
+            "iPhone Distribution"*) cert_type="iPhone Distribution" ;;
+            *) cert_type="Apple Distribution" ;;
+          esac
+          echo "CODE_SIGN_IDENTITY_NAME=$identity" >> "$GITHUB_ENV"
+          echo "SIGNING_CERT_TYPE=$cert_type" >> "$GITHUB_ENV"
+          echo "TEAM_ID=$TEAM_ID" >> "$GITHUB_ENV"
+          echo "Imported signing identity: $identity"
+
+          printf '%s' "$PROFILE_BASE64" | tr -d ' \n\r\t' | base64 --decode > "$signing/profile.mobileprovision"
+          security cms -D -i "$signing/profile.mobileprovision" > "$signing/profile.plist"
+          python3 - "$signing/profile.plist" "$TEAM_ID" "$signing/profile.env" <<'PY'
+          import datetime
+          import plistlib
+          import sys
+
+          plist_path, team_id, out_path = sys.argv[1], sys.argv[2], sys.argv[3]
+          with open(plist_path, "rb") as handle:
+              profile = plistlib.load(handle)
+          entitlements = profile.get("Entitlements") or {}
+          name = profile.get("Name") or ""
+          uuid = profile.get("UUID") or ""
+          teams = profile.get("TeamIdentifier") or []
+          app_id = entitlements.get("application-identifier") or ""
+          get_task_allow = bool(entitlements.get("get-task-allow"))
+          expires = profile.get("ExpirationDate")
+
+          problems = []
+          if not name or not uuid:
+              problems.append("the profile has no Name or UUID")
+          if team_id not in teams:
+              problems.append(f"profile team {teams} does not match IOS_TEAM_ID {team_id!r}")
+          expected_app_id = f"{team_id}.com.premiumtv.app"
+          if app_id != expected_app_id:
+              problems.append(
+                  f"profile application-identifier is {app_id!r}; expected {expected_app_id!r}"
+              )
+          if get_task_allow:
+              problems.append(
+                  "get-task-allow is true: this is a Development or Ad Hoc profile, "
+                  "not an App Store distribution profile"
+              )
+          if isinstance(expires, datetime.datetime):
+              if expires.tzinfo is None:
+                  expires = expires.replace(tzinfo=datetime.timezone.utc)
+              expired = expires <= datetime.datetime.now(datetime.timezone.utc)
+          else:
+              expired = True
+          if expired:
+              problems.append(f"the profile is expired or has no expiry date ({expires!r})")
+          if problems:
+              for problem in problems:
+                  print(f"::error::IOS_PROVISIONING_PROFILE is not usable: {problem}. See ios/README.md.")
+              sys.exit(1)
+
+          with open(out_path, "w", encoding="utf-8") as handle:
+              handle.write(f"PROFILE_NAME={name}\n")
+              handle.write(f"PROFILE_UUID={uuid}\n")
+          print(f"Provisioning profile OK: {name} ({uuid}), expires {expires:%Y-%m-%d}")
+          PY
+          cat "$signing/profile.env" >> "$GITHUB_ENV"
+
+          profile_uuid="$(sed -n 's/^PROFILE_UUID=//p' "$signing/profile.env")"
+          mkdir -p "$HOME/Library/MobileDevice/Provisioning Profiles"
+          cp "$signing/profile.mobileprovision" "$HOME/Library/MobileDevice/Provisioning Profiles/$profile_uuid.mobileprovision"
+
+          key_dir="$HOME/.appstoreconnect/private_keys"
+          mkdir -p "$key_dir"
+          key_path="$key_dir/AuthKey_${ASC_KEY_ID}.p8"
+          printf '%s' "$ASC_KEY_BASE64" | tr -d ' \n\r\t' | base64 --decode > "$key_path"
+          chmod 600 "$key_path"
+          echo "ASC_KEY_PATH=$key_path" >> "$GITHUB_ENV"
+
+      - name: Archive the signed app
+        working-directory: ios
+        run: |
+          set -o pipefail
+          xcodebuild -project PremiumTV.xcodeproj -scheme PremiumTV -configuration Release \
+            -destination 'generic/platform=iOS' \
+            -archivePath "$PWD/build/PremiumTV.xcarchive" \
+            CODE_SIGN_STYLE=Manual \
+            CODE_SIGNING_ALLOWED=YES CODE_SIGNING_REQUIRED=YES \
+            CODE_SIGN_IDENTITY="$CODE_SIGN_IDENTITY_NAME" \
+            DEVELOPMENT_TEAM="$TEAM_ID" \
+            PROVISIONING_PROFILE_SPECIFIER="$PROFILE_NAME" \
+            OTHER_CODE_SIGN_FLAGS="--keychain $SIGNING_KEYCHAIN" \
+            archive 2>&1 | tee archive.log
+
+      - name: Surface compiler errors as annotations
+        if: failure()
+        run: |
+          [ -f ios/archive.log ] || exit 0
+          grep -E "error: " ios/archive.log | awk '!seen[$0]++' > ios/errors.txt || true
+          head -12 ios/errors.txt | while IFS= read -r line; do echo "::error::${line}"; done
+          awk '/The following build commands failed:/{flag=1} flag' ios/archive.log | head -6 \
+            | while IFS= read -r line; do echo "::error::failed command: ${line##*[-*] }"; done
+
+      - name: Export the signed IPA and check its signature
+        run: |
+          set -euo pipefail
+          archive="ios/build/PremiumTV.xcarchive"
+          app="$archive/Products/Applications/PremiumTV.app"
+          version="$(python3 scripts/release_version.py --current)"
+          expected_build="$(python3 scripts/release_version.py --code "$version")"
+          built_version="$(/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' "$app/Info.plist")"
+          built_build="$(/usr/libexec/PlistBuddy -c 'Print :CFBundleVersion' "$app/Info.plist")"
+          if [ "$built_version" != "$version" ]; then
+            echo "::error::built Info.plist version $built_version does not match VERSION $version"
+            exit 1
+          fi
+          if [ "$built_build" != "$expected_build" ]; then
+            echo "::error::built build number $built_build does not match the version code $expected_build for $version"
+            exit 1
+          fi
+
+          signature="$(codesign -dv --verbose=4 "$app" 2>&1)"
+          if ! printf '%s\n' "$signature" | grep -q "^Authority=$SIGNING_CERT_TYPE"; then
+            echo "::error::the archived app is not signed with an $SIGNING_CERT_TYPE certificate"
+            printf '%s\n' "$signature"
+            exit 1
+          fi
+          if ! printf '%s\n' "$signature" | grep -q "^TeamIdentifier=$TEAM_ID$"; then
+            echo "::error::the archived app is not signed for team $TEAM_ID"
+            printf '%s\n' "$signature"
+            exit 1
+          fi
+          codesign --verify --deep --strict --verbose=2 "$app"
+
+          embedded_uuid="$(security cms -D -i "$app/embedded.mobileprovision" \
+            | python3 -c 'import plistlib, sys; print(plistlib.load(sys.stdin.buffer)["UUID"])')"
+          if [ "$embedded_uuid" != "$PROFILE_UUID" ]; then
+            echo "::error::the embedded profile $embedded_uuid is not the imported profile $PROFILE_UUID"
+            exit 1
+          fi
+
+          python3 - "$PROFILE_NAME" "$TEAM_ID" "$SIGNING_CERT_TYPE" "$archive/ExportOptions.plist" <<'PY'
+          import plistlib
+          import sys
+
+          profile_name, team_id, cert_type, out_path = sys.argv[1], sys.argv[2], sys.argv[3], sys.argv[4]
+          options = {
+              "method": "app-store-connect",
+              "destination": "export",
+              "signingStyle": "manual",
+              "signingCertificate": cert_type,
+              "provisioningProfiles": {"com.premiumtv.app": profile_name},
+              "teamID": team_id,
+              "uploadSymbols": True,
+              "manageAppVersionAndBuildNumber": False,
+              "stripSwiftSymbols": True,
+          }
+          with open(out_path, "wb") as handle:
+              plistlib.dump(options, handle)
+          PY
+
+          rm -rf build-out-testflight
+          mkdir -p build-out-testflight
+          xcodebuild -exportArchive \
+            -archivePath "$archive" \
+            -exportOptionsPlist "$archive/ExportOptions.plist" \
+            -exportPath "$PWD/build-out-testflight" 2>&1 | tee ios/export.log
+          exported="$(find build-out-testflight -maxdepth 1 -name '*.ipa' | head -n 1)"
+          if [ -z "$exported" ]; then
+            echo "::error::xcodebuild -exportArchive did not write an IPA"
+            exit 1
+          fi
+          ipa="build-out-testflight/PremiumTV-${version}-ios-testflight.ipa"
+          mv "$exported" "$ipa"
+          (cd build-out-testflight && shasum -a 256 "$(basename "$ipa")" > SHA256SUMS-ios-testflight.txt)
+          {
+            echo "TESTFLIGHT_VERSION=$version"
+            echo "TESTFLIGHT_BUILD=$built_build"
+            echo "TESTFLIGHT_IPA=$ipa"
+          } >> "$GITHUB_ENV"
+          ls -l build-out-testflight
+
+      - name: Upload the signed IPA to TestFlight (internal testing only)
+        env:
+          ASC_KEY_ID: ${{ secrets.IOS_APP_STORE_CONNECT_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.IOS_APP_STORE_CONNECT_ISSUER_ID }}
+        run: |
+          set -euo pipefail
+          xcrun altool --upload-app --type ios --file "$TESTFLIGHT_IPA" \
+            --apiKey "$ASC_KEY_ID" --apiIssuer "$ASC_ISSUER_ID" \
+            --output-format json > upload-result.json
+          cat upload-result.json
+          {
+            echo "### PremiumTV $TESTFLIGHT_VERSION ($TESTFLIGHT_BUILD) uploaded to TestFlight"
+            echo ""
+            echo "- This upload is for **internal testing only**."
+            echo "- No App Store review was submitted and no public TestFlight link was created."
+            echo "- App Store Connect processes the build for a few minutes, then it appears in TestFlight, internal testing group \"App Store Connect Users\"."
+            echo "- Install it on your own iPhone or iPad with the TestFlight app, signed in with the Apple ID that is an App Store Connect user on the team."
+            echo "- Signed IPA artifact: PremiumTV-$TESTFLIGHT_VERSION-ios-testflight.ipa"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload the signed IPA, dSYMs and logs
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: PremiumTV-ios-testflight
+          path: |
+            build-out-testflight/PremiumTV-*-ios-testflight.ipa
+            build-out-testflight/SHA256SUMS-ios-testflight.txt
+            ios/build/PremiumTV.xcarchive/dSYMs
+            ios/build/PremiumTV.xcarchive/Info.plist
+            ios/archive.log
+            ios/export.log
+            upload-result.json
+          if-no-files-found: ignore
+
+      - name: Remove the signing material from the runner
+        if: always()
+        run: |
+          set -uo pipefail
+          if [ -n "${SIGNING_KEYCHAIN:-}" ]; then
+            security delete-keychain "$SIGNING_KEYCHAIN" >/dev/null 2>&1 || true
+          fi
+          rm -rf "$RUNNER_TEMP/ios-signing"
+          if [ -n "${ASC_KEY_PATH:-}" ]; then rm -f "$ASC_KEY_PATH"; fi
+          if [ -n "${PROFILE_UUID:-}" ]; then
+            rm -f "$HOME/Library/MobileDevice/Provisioning Profiles/$PROFILE_UUID.mobileprovision"
+          fi
+          rm -f ios/build/PremiumTV.xcarchive/ExportOptions.plist

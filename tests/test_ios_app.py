@@ -11,6 +11,8 @@ These are the rules a reviewer would otherwise have to check by eye:
     same limits as `ChannelReport.kt`;
   * the CI workflow builds for the simulator on `macos-15` with no signing and
     no secret;
+  * the signed TestFlight workflow is manual, keeps its signing material in
+    GitHub Actions secrets and never submits for App Store review;
   * the version comes from `VERSION`, not from a literal in a Swift file;
   * no third-party package manager, no token and no relay host ships with the
     app.
@@ -34,6 +36,8 @@ SCHEME = IOS / "PremiumTV.xcodeproj" / "xcshareddata" / "xcschemes" / "PremiumTV
 INFO_PLIST = SOURCES / "Resources" / "Info.plist"
 WORKFLOW = ROOT / ".github" / "workflows" / "ios-build.yml"
 RELEASE_WORKFLOW = ROOT / ".github" / "workflows" / "ios-release.yml"
+TESTFLIGHT_WORKFLOW = ROOT / ".github" / "workflows" / "ios-testflight.yml"
+README = IOS / "README.md"
 GENERATOR = IOS / "tools" / "build_project.py"
 
 SWIFT = sorted(SOURCES.rglob("*.swift"))
@@ -373,6 +377,72 @@ class ReleaseWorkflowTests(unittest.TestCase):
         verify = read(ROOT / ".github" / "workflows" / "release-verify.yml")
         self.assertIn('gh workflow run ios-release.yml --ref "$TAG"', publish)
         self.assertIn("Build PremiumTV iOS IPA", verify)
+
+
+class TestFlightWorkflowTests(unittest.TestCase):
+    """The signed build is manual, secret-fed and internal testing only."""
+
+    SECRETS = (
+        "IOS_DISTRIBUTION_CERTIFICATE_P12",
+        "IOS_DISTRIBUTION_CERTIFICATE_PASSWORD",
+        "IOS_PROVISIONING_PROFILE",
+        "IOS_TEAM_ID",
+        "IOS_APP_STORE_CONNECT_KEY_ID",
+        "IOS_APP_STORE_CONNECT_ISSUER_ID",
+        "IOS_APP_STORE_CONNECT_PRIVATE_KEY",
+    )
+
+    def setUp(self):
+        self.workflow = read(TESTFLIGHT_WORKFLOW)
+
+    def test_it_is_manual_only_and_stays_on_macos(self):
+        self.assertIn("workflow_dispatch:", self.workflow)
+        self.assertIn("runs-on: macos-15", self.workflow)
+        # No automatic trigger: a signed upload must never start on its own.
+        self.assertIsNone(re.search(r"^  (push|pull_request|release|schedule):", self.workflow, re.M))
+        # No code-signing secret may reach the unsigned release build.
+        release = read(RELEASE_WORKFLOW)
+        for name in self.SECRETS:
+            self.assertNotIn(name, release)
+
+    def test_it_reads_every_signing_value_from_secrets(self):
+        for name in self.SECRETS:
+            self.assertIn(f"secrets.{name}", self.workflow, f"{name} must come from GitHub Actions secrets")
+        # The secrets reach only temporary runner paths, never the checkout.
+        self.assertIn('signing="$RUNNER_TEMP/ios-signing"', self.workflow)
+        self.assertIn('key_dir="$HOME/.appstoreconnect/private_keys"', self.workflow)
+
+    def test_it_archives_signs_and_uploads_with_the_api_key(self):
+        for needle in (
+            "security create-keychain",
+            "security import",
+            "security cms -D",
+            "archive",
+            "-exportArchive",
+            "codesign --verify --deep --strict",
+            "xcrun altool --upload-app",
+            "--apiKey",
+            "--apiIssuer",
+            "if: always()",
+            "security delete-keychain",
+        ):
+            self.assertIn(needle, self.workflow)
+
+    def test_it_never_submits_for_review_or_creates_external_links(self):
+        lowered = self.workflow.lower()
+        for forbidden in ("submit-for-review", "submit_for_review", "app-store-version",
+                          "beta-app-review", "public-link", "external-testers",
+                          "appstoreversion"):
+            self.assertNotIn(forbidden.lower(), lowered)
+        self.assertIn("internal testing only", lowered)
+
+    def test_the_readme_names_every_secret_and_the_install_steps(self):
+        readme = read(README)
+        for name in self.SECRETS:
+            self.assertIn(name, readme, f"ios/README.md must explain {name}")
+        self.assertIn("Signed TestFlight build", readme)
+        self.assertIn("TestFlight", readme)
+        self.assertIn("App Store Connect", readme)
 
 
 if __name__ == "__main__":
