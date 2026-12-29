@@ -1,0 +1,84 @@
+name: Build PremiumTV iOS (simulator)
+
+# Compiles the iOS app the way a developer would: on a real macOS runner with
+# the Xcode that ships there, against the iOS Simulator SDK, with no signing.
+#
+# Signing is deliberately absent. A simulator build needs no certificate, no
+# provisioning profile and no Apple team, so this workflow holds no secrets at
+# all - which is the only way the repository's client stays buildable by anyone
+# who clones it. Device and App Store builds are a maintainer's job, with a
+# signing identity that never enters Git.
+#
+# The project file is generated from the sources (ios/tools/build_project.py),
+# so the first step refuses to build a project that has forgotten a screen.
+
+on:
+  push:
+    branches:
+      - "**"
+    paths:
+      - "ios/**"
+      - "VERSION"
+      - ".github/workflows/ios-build.yml"
+  pull_request:
+    # A pull request that touches a published playlist has to bring the ATS
+    # exception list with it, so the playlists are a trigger here. On push they
+    # are not: the scheduled scrape and quick-update jobs regenerate the block
+    # before they commit (`.github/workflows/scrape.yml`,
+    # `.github/workflows/quick-update.yml`), and a macOS runner several times a
+    # day just to re-derive one plist is runner time nobody gets back.
+    paths:
+      - "ios/**"
+      - "categories/USA.m3u"
+      - "playlists/live/USA.m3u"
+      - "playlists/local-channels.json"
+      - "VERSION"
+      - ".github/workflows/ios-build.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ios-build-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    name: xcodebuild (iOS Simulator, no signing)
+    runs-on: macos-15
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Check the generated project and the ATS exception list
+        # Fails when a Swift file exists that the project does not compile, or
+        # when a published plain-HTTP host is missing from Info.plist.
+        run: python3 ios/tools/build_project.py --check
+
+      - name: Show the toolchain
+        run: |
+          xcodebuild -version
+          xcrun --sdk iphonesimulator --show-sdk-version
+
+      - name: Build for the iOS Simulator
+        working-directory: ios
+        run: |
+          set -o pipefail
+          xcodebuild -scheme PremiumTV -destination 'generic/platform=iOS Simulator' build 2>&1 | tee build.log
+
+      - name: Upload the build log
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: premiumtv-ios-build-log
+          path: ios/build.log
+          if-no-files-found: ignore
+
+      - name: Upload the simulator app
+        if: success()
+        uses: actions/upload-artifact@v7
+        with:
+          name: PremiumTV-ios-simulator
+          path: ~/Library/Developer/Xcode/DerivedData/*/Build/Products/Debug-iphonesimulator/PremiumTV.app
+          if-no-files-found: ignore
