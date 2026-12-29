@@ -12,7 +12,7 @@ window.SITE_DATA = {
   "changelog_doc": "https://docs.google.com/document/d/1anjXfhv6qXz9ZsSldHBMqsfDt8d44W8N_ayqYAloeNM/edit?usp=drivesdk"
  },
  "stats": {
-  "confirmed_channels": 21975,
+  "confirmed_channels": 22104,
   "unique_links": 32064,
   "countries": 176,
   "last_run_utc": "2026-12-29 20:02 UTC",
@@ -23,7 +23,7 @@ window.SITE_DATA = {
    "name": "PremiumTV.m3u",
    "description": "Every confirmed-working channel, grouped by category.",
    "url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/PremiumTV.m3u",
-   "count": 21975
+   "count": 22104
   },
   "priority": {
    "name": "Priority_Channels.m3u",
@@ -35,13 +35,13 @@ window.SITE_DATA = {
    "name": "categories/USA.m3u",
    "description": "Every US channel in category order.",
    "url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/USA.m3u",
-   "count": 5571
+   "count": 5581
   },
   "ae": {
    "name": "AE_Channels.m3u",
    "description": "A&E and A+E Networks channels, linear and FAST.",
    "url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/AE_Channels.m3u",
-   "count": 331
+   "count": 332
   },
   "guide": {
    "name": "EPG/PremiumTV.xml",
@@ -458,7 +458,7 @@ window.SITE_DATA = {
    "name": "United States",
    "iso2": "US",
    "region": false,
-   "count": 5571,
+   "count": 5581,
    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/live/USA.m3u",
    "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/USA.xml",
    "epg_present": true
@@ -488,7 +488,7 @@ window.SITE_DATA = {
    "name": "Canada",
    "iso2": "CA",
    "region": false,
-   "count": 919,
+   "count": 924,
    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Canada.m3u",
    "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Canada.xml",
    "epg_present": true
@@ -498,7 +498,7 @@ window.SITE_DATA = {
    "name": "Italy",
    "iso2": "IT",
    "region": false,
-   "count": 691,
+   "count": 692,
    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Italy.m3u",
    "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Italy.xml",
    "epg_present": true
@@ -514,6 +514,16 @@ window.SITE_DATA = {
    "epg_present": true
   },
   {
+   "slug": "Spain",
+   "name": "Spain",
+   "iso2": "ES",
+   "region": false,
+   "count": 615,
+   "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Spain.m3u",
+   "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Spain.xml",
+   "epg_present": true
+  },
+  {
    "slug": "Germany",
    "name": "Germany",
    "iso2": "DE",
@@ -524,21 +534,11 @@ window.SITE_DATA = {
    "epg_present": true
   },
   {
-   "slug": "Spain",
-   "name": "Spain",
-   "iso2": "ES",
-   "region": false,
-   "count": 584,
-   "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Spain.m3u",
-   "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Spain.xml",
-   "epg_present": true
-  },
-  {
    "slug": "Australia",
    "name": "Australia",
    "iso2": "AU",
    "region": false,
-   "count": 438,
+   "count": 440,
    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Australia.m3u",
    "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Australia.xml",
    "epg_present": true
@@ -548,7 +548,7 @@ window.SITE_DATA = {
    "name": "Mexico",
    "iso2": "MX",
    "region": false,
-   "count": 411,
+   "count": 412,
    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Mexico.m3u",
    "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Mexico.xml",
    "epg_present": true
@@ -658,7 +658,7 @@ window.SITE_DATA = {
    "name": "Dominican Republic",
    "iso2": "DO",
    "region": false,
-   "count": 152,
+   "count": 150,
    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Dominican_Republic.m3u",
    "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Dominican_Republic.xml",
    "epg_present": true
@@ -814,16 +814,6 @@ window.SITE_DATA = {
    "epg_present": true
   },
   {
-   "slug": "Vietnam",
-   "name": "Vietnam",
-   "iso2": "VN",
-   "region": false,
-   "count": 78,
-   "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Vietnam.m3u",
-   "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Vietnam.xml",
-   "epg_present": true
-  },
-  {
    "slug": "Mongolia",
    "name": "Mongolia",
    "iso2": "MN",
@@ -848,7 +838,7 @@ window.SITE_DATA = {
    "name": "Vietnam",
    "iso2": "VN",
    "region": false,
-   "count": 74,
+   "count": 73,
    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Vietnam.m3u",
    "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Vietnam.xml",
    "epg_present": true
@@ -938,7 +928,7 @@ window.SITE_DATA = {
    "name": "Bolivia",
    "iso2": "BO",
    "region": false,
-   "count": 45,
+   "count": 46,
    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Bolivia.m3u",
    "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Bolivia.xml",
    "epg_present": true
@@ -958,7 +948,7 @@ window.SITE_DATA = {
    "name": "Honduras",
    "iso2": "HN",
    "region": false,
-   "count": 43,
+   "count": 42,
    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Honduras.m3u",
    "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Honduras.xml",
    "epg_present": true
@@ -1354,6 +1344,16 @@ window.SITE_DATA = {
    "epg_present": true
   },
   {
+   "slug": "Guatemala",
+   "name": "Guatemala",
+   "iso2": "GT",
+   "region": false,
+   "count": 10,
+   "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Guatemala.m3u",
+   "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Guatemala.xml",
+   "epg_present": true
+  },
+  {
    "slug": "Guyana",
    "name": "Guyana",
    "iso2": "GY",
@@ -1404,16 +1404,6 @@ window.SITE_DATA = {
    "epg_present": true
   },
   {
-   "slug": "Ivory_Coast",
-   "name": "Ivory Coast",
-   "iso2": "CI",
-   "region": false,
-   "count": 9,
-   "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Ivory_Coast.m3u",
-   "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Ivory_Coast.xml",
-   "epg_present": true
-  },
-  {
    "slug": "Lithuania",
    "name": "Lithuania",
    "iso2": "LT",
@@ -1431,16 +1421,6 @@ window.SITE_DATA = {
    "count": 9,
    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Nepal.m3u",
    "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Nepal.xml",
-   "epg_present": true
-  },
-  {
-   "slug": "Benin",
-   "name": "Benin",
-   "iso2": "BJ",
-   "region": false,
-   "count": 8,
-   "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Benin.m3u",
-   "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Benin.xml",
    "epg_present": true
   },
   {
@@ -1924,16 +1904,6 @@ window.SITE_DATA = {
    "epg_present": true
   },
   {
-   "slug": "Yemen",
-   "name": "Yemen",
-   "iso2": "YE",
-   "region": false,
-   "count": 3,
-   "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Yemen.m3u",
-   "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Yemen.xml",
-   "epg_present": true
-  },
-  {
    "slug": "Bahamas",
    "name": "Bahamas",
    "iso2": "BS",
@@ -2168,7 +2138,7 @@ window.SITE_DATA = {
    "name": "International",
    "iso2": null,
    "region": true,
-   "count": 3629,
+   "count": 3643,
    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/International.m3u",
    "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/International.xml",
    "epg_present": true
@@ -2245,23 +2215,23 @@ window.SITE_DATA = {
   }
  ],
  "lineup": {
-  "entries": 21975,
-  "unique_channels": 15996,
-  "backup_feeds": 5979,
-  "channels_with_backups": 2674,
+  "entries": 22104,
+  "unique_channels": 16067,
+  "backup_feeds": 6037,
+  "channels_with_backups": 2680,
   "categories": 109,
   "countries": 177,
   "qualities": {
    "4k": 6,
-   "1080p": 2826,
-   "720p": 2221,
+   "1080p": 2839,
+   "720p": 2230,
    "576p": 579,
-   "480p": 240,
-   "lower": 184,
+   "480p": 242,
+   "lower": 185,
    "generic_hd_sd": 0,
-   "unlabelled": 9940
+   "unlabelled": 9986
   },
-  "hd_channels": 5053,
+  "hd_channels": 5075,
   "featured": [
    {
     "name": "ESPN",
@@ -2358,7 +2328,7 @@ window.SITE_DATA = {
    {
     "name": "Sports",
     "channels": 743,
-    "backups": 390,
+    "backups": 389,
     "samples": [
      "ESPN",
      "NFL Network",
@@ -2373,7 +2343,7 @@ window.SITE_DATA = {
    {
     "name": "Lifestyle",
     "channels": 640,
-    "backups": 317,
+    "backups": 318,
     "samples": [
      "Food Network",
      "HGTV",
@@ -2387,7 +2357,7 @@ window.SITE_DATA = {
    },
    {
     "name": "Fox Channels",
-    "channels": 104,
+    "channels": 103,
     "backups": 32,
     "samples": [
      "Fox News",
@@ -2418,7 +2388,7 @@ window.SITE_DATA = {
    {
     "name": "NBC",
     "channels": 135,
-    "backups": 42,
+    "backups": 43,
     "samples": [
      "CNBC",
      "USA Network",
@@ -2492,8 +2462,8 @@ window.SITE_DATA = {
    },
    {
     "name": "International",
-    "channels": 3663,
-    "backups": 496,
+    "channels": 3661,
+    "backups": 497,
     "samples": [
      "Суспільне Суми Ⓢ",
      "Суспільне Хмельницький Ⓢ",
@@ -2507,8 +2477,8 @@ window.SITE_DATA = {
    },
    {
     "name": "News",
-    "channels": 1153,
-    "backups": 502,
+    "channels": 1152,
+    "backups": 503,
     "samples": [
      "CNN",
      "Sky News",
@@ -2522,8 +2492,8 @@ window.SITE_DATA = {
    },
    {
     "name": "United States",
-    "channels": 983,
-    "backups": 579,
+    "channels": 984,
+    "backups": 583,
     "samples": [
      "11ALIVE",
      "123GO!",
@@ -2537,8 +2507,8 @@ window.SITE_DATA = {
    },
    {
     "name": "Music",
-    "channels": 968,
-    "backups": 362,
+    "channels": 969,
+    "backups": 363,
     "samples": [
      "MTV",
      "הרדיו הטוב 106.4FM (The Best Radio)",
@@ -2552,8 +2522,8 @@ window.SITE_DATA = {
    },
    {
     "name": "Movies",
-    "channels": 947,
-    "backups": 481,
+    "channels": 948,
+    "backups": 482,
     "samples": [
      "AMC",
      "00s Replay",
@@ -2612,8 +2582,8 @@ window.SITE_DATA = {
    },
    {
     "name": "Canada",
-    "channels": 336,
-    "backups": 179,
+    "channels": 339,
+    "backups": 181,
     "samples": [
      "123GO!",
      "21 Jump Street",
@@ -2642,8 +2612,8 @@ window.SITE_DATA = {
    },
    {
     "name": "Kids",
-    "channels": 291,
-    "backups": 133,
+    "channels": 292,
+    "backups": 134,
     "samples": [
      "Nickelodeon",
      "100% Kidz",
@@ -2657,7 +2627,7 @@ window.SITE_DATA = {
    },
    {
     "name": "Europe",
-    "channels": 270,
+    "channels": 269,
     "backups": 10,
     "samples": [
      "ЕГЭ ТВ",
@@ -2688,7 +2658,7 @@ window.SITE_DATA = {
    {
     "name": "Australia",
     "channels": 226,
-    "backups": 93,
+    "backups": 94,
     "samples": [
      "10 +1",
      "10 Bold",
@@ -2703,7 +2673,7 @@ window.SITE_DATA = {
    {
     "name": "Series",
     "channels": 220,
-    "backups": 212,
+    "backups": 213,
     "samples": [
      "13T",
      "2900 Happiness",
@@ -2748,7 +2718,7 @@ window.SITE_DATA = {
    {
     "name": "A&E Networks",
     "channels": 156,
-    "backups": 162,
+    "backups": 163,
     "samples": [
      "24 Hours in A&E",
      "60 Days In by A&E",
@@ -2763,7 +2733,7 @@ window.SITE_DATA = {
    {
     "name": "NZ",
     "channels": 127,
-    "backups": 184,
+    "backups": 188,
     "samples": [
      "123GO!",
      "21 Jump Street",
@@ -2956,6 +2926,21 @@ window.SITE_DATA = {
     "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/Andaluc_a.m3u"
    },
    {
+    "name": "En Español",
+    "channels": 66,
+    "backups": 36,
+    "samples": [
+     "Acapulco Shore",
+     "Aqui y Ahora",
+     "Camino al Cielo",
+     "Canela.TV Clásicos",
+     "Celia",
+     "Cine Amor"
+    ],
+    "file": "categories/All/En_Espa_ol.m3u",
+    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/En_Espa_ol.m3u"
+   },
+   {
     "name": "Local TV",
     "channels": 35,
     "backups": 5,
@@ -2969,21 +2954,6 @@ window.SITE_DATA = {
     ],
     "file": "categories/All/Local_TV.m3u",
     "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/Local_TV.m3u"
-   },
-   {
-    "name": "En Español",
-    "channels": 33,
-    "backups": 18,
-    "samples": [
-     "Acapulco Shore",
-     "Aqui y Ahora",
-     "Camino al Cielo",
-     "Canela.TV Clásicos",
-     "Celia",
-     "Cine Amor"
-    ],
-    "file": "categories/All/En_Espa_ol.m3u",
-    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/En_Espa_ol.m3u"
    },
    {
     "name": "Family",
@@ -3017,7 +2987,7 @@ window.SITE_DATA = {
    },
    {
     "name": "Africa",
-    "channels": 20,
+    "channels": 39,
     "backups": 0,
     "samples": [
      "2M Monde HD",
@@ -3044,21 +3014,6 @@ window.SITE_DATA = {
     ],
     "file": "categories/All/Catalu_a.m3u",
     "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/Catalu_a.m3u"
-   },
-   {
-    "name": "Africa",
-    "channels": 19,
-    "backups": 0,
-    "samples": [
-     "2M Monde HD",
-     "ADO TV",
-     "BBS TV (Uganda)",
-     "CRTV (Cameroon)",
-     "CTV Afrique",
-     "Espoir TV"
-    ],
-    "file": "categories/All/Africa.m3u",
-    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/Africa.m3u"
    },
    {
     "name": "BE",
@@ -3181,21 +3136,6 @@ window.SITE_DATA = {
     "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/Musicales.m3u"
    },
    {
-    "name": "Musicales",
-    "channels": 13,
-    "backups": 0,
-    "samples": [
-     "1Muz Bielorrusia SD",
-     "Dance TV Estonia",
-     "Expres Chequia",
-     "Ocko Chequia",
-     "On TV Portugal PT",
-     "Power TV Turquía"
-    ],
-    "file": "categories/All/Musicales.m3u",
-    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/Musicales.m3u"
-   },
-   {
     "name": "Online TV",
     "channels": 13,
     "backups": 0,
@@ -3242,8 +3182,8 @@ window.SITE_DATA = {
    },
    {
     "name": "Weather",
-    "channels": 12,
-    "backups": 12,
+    "channels": 24,
+    "backups": 24,
     "samples": [
      "AccuWeather NOW",
      "Meteonews",
@@ -3254,6 +3194,21 @@ window.SITE_DATA = {
     ],
     "file": "categories/All/Weather.m3u",
     "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/Weather.m3u"
+   },
+   {
+    "name": "Brisbane",
+    "channels": 12,
+    "backups": 10,
+    "samples": [
+     "10",
+     "7mate Regional",
+     "7two Regional",
+     "Channel 9",
+     "Channel 9 (Gold Coast)",
+     "Seven"
+    ],
+    "file": "categories/All/Brisbane.m3u",
+    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/Brisbane.m3u"
    },
    {
     "name": "Nz",
@@ -3946,6 +3901,19 @@ window.SITE_DATA = {
   }
  ],
  "changelog": [
+  {
+   "id": "2026-12-29",
+   "date": "2026-12-29",
+   "title": "Version 1.1.46: iPhone and iPad app",
+   "body_md": "- **Every release now carries an iOS package.** `.github/workflows/ios-release.yml` builds the SwiftUI app for `generic/platform=iOS` in Release with `CODE_SIGNING_ALLOWED=NO`, `CODE_SIGNING_REQUIRED=NO`, an empty identity and an empty team, packages `Payload/PremiumTV.app`, and attaches `PremiumTV-<version>-ios.ipa`, `SHA256SUMS-ios.txt` and `BUILD-SOURCE-ios.txt` to the release at its exact tag SHA. No certificate, provisioning profile or secret is stored in the repository; viewers sideload the unsigned IPA with AltStore or Sideloadly. `publish-release.yml` dispatches the build at the tag, and the release verifier requires the three files from 1.1.46 onward while earlier releases keep their historical expected set.\n- **The download page and docs list the iPhone/iPad app.** `build_site_data.py` classifies `.ipa` as `ios-ipa`, the stable card shows the IPA in its own group when it is attached, and `docs/index.html`, `README.md`, `ios/README.md` and `docs/RELEASING.md` explain the iOS 17+ sideload steps. The source of truth for expected files is still the one `PLATFORM_ASSETS` table.\n- **Duplicate live-event games removed.** `playlists/live-schedule.json` was regenerated with `scripts/build_live_schedule.py`: 224 rows with 5 duplicate offline keys became 219 unique fixtures, fixing the offline test failure in the main repository checks and scrape runs.\n- **Crash and build log review.** Checked the available Android/macOS logs and CI failures in the repository; there are no device crash logs in the tree, and the Android `CrashLog` uncaught-exception handler and macOS crash-log hooks remain in place. The iOS compiler errors recorded in run 52613531243 (`XmlTvParser` escaping closure and `LocalChannels` `distanceKM:` label) were already fixed on main before this release.\n- **Release plumbing.** VERSION 1.1.45 → 1.1.46 (`versionCode 101460000`); short release notes, app READMEs, version surfaces, update notice, download pages, blocked page and Hub moved together, and `python scripts/build_site_data.py` was re-run for this entry.",
+   "bullets": [
+    "**Every release now carries an iOS package.** `.github/workflows/ios-release.yml` builds the SwiftUI app for `generic/platform=iOS` in Release with `CODE_SIGNING_ALLOWED=NO`, `CODE_SIGNING_REQUIRED=NO`, an empty identity and an empty team, packages `Payload/PremiumTV.app`, and attaches `PremiumTV-<version>-ios.ipa`, `SHA256SUMS-ios.txt` and `BUILD-SOURCE-ios.txt` to the release at its exact tag SHA. No certificate, provisioning profile or secret is stored in the repository; viewers sideload the unsigned IPA with AltStore or Sideloadly. `publish-release.yml` dispatches the build at the tag, and the release verifier requires the three files from 1.1.46 onward while earlier releases keep their historical expected set.",
+    "**The download page and docs list the iPhone/iPad app.** `build_site_data.py` classifies `.ipa` as `ios-ipa`, the stable card shows the IPA in its own group when it is attached, and `docs/index.html`, `README.md`, `ios/README.md` and `docs/RELEASING.md` explain the iOS 17+ sideload steps. The source of truth for expected files is still the one `PLATFORM_ASSETS` table.",
+    "**Duplicate live-event games removed.** `playlists/live-schedule.json` was regenerated with `scripts/build_live_schedule.py`: 224 rows with 5 duplicate offline keys became 219 unique fixtures, fixing the offline test failure in the main repository checks and scrape runs.",
+    "**Crash and build log review.** Checked the available Android/macOS logs and CI failures in the repository; there are no device crash logs in the tree, and the Android `CrashLog` uncaught-exception handler and macOS crash-log hooks remain in place. The iOS compiler errors recorded in run 52613531243 (`XmlTvParser` escaping closure and `LocalChannels` `distanceKM:` label) were already fixed on main before this release.",
+    "**Release plumbing.** VERSION 1.1.45 → 1.1.46 (`versionCode 101460000`); short release notes, app READMEs, version surfaces, update notice, download pages, blocked page and Hub moved together, and `python scripts/build_site_data.py` was re-run for this entry."
+   ]
+  },
   {
    "id": "2026-12-29",
    "date": "2026-12-29",

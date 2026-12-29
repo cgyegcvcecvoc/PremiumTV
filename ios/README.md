@@ -28,10 +28,12 @@ open ios/PremiumTV.xcodeproj          # then run the PremiumTV scheme
 cd ios && xcodebuild -scheme PremiumTV -destination 'generic/platform=iOS Simulator' build
 ```
 
-The scheme needs no signing for the simulator: the target sets
-`CODE_SIGNING_ALLOWED = NO`, so no certificate, provisioning profile or Apple
-team is involved. A device build is a maintainer's job with an identity that
-never enters Git.
+The scheme needs no signing for the simulator or for an unsigned device
+build: the target sets `CODE_SIGNING_ALLOWED = NO`, so no certificate,
+provisioning profile or Apple team is involved. `ios-release.yml` builds an
+unsigned Release IPA for `generic/platform=iOS` and attaches it to the release.
+Signed device or App Store builds remain a maintainer's job with an identity
+that never enters Git.
 
 ## Layout
 
@@ -193,9 +195,37 @@ python3 ios/tools/build_project.py --check    # what ios-build.yml runs
 (`scripts/release_version.py`). Nothing in the Swift sources contains a version
 literal.
 
+## Release IPA
+
+`.github/workflows/ios-release.yml` builds the device app as a Release IPA and
+attaches it to the matching release (`v<version>`):
+
+```bash
+cd ios && xcodebuild -scheme PremiumTV -configuration Release \
+  -destination 'generic/platform=iOS' -derivedDataPath build/DerivedData \
+  CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO \
+  CODE_SIGN_IDENTITY="" DEVELOPMENT_TEAM="" build
+```
+
+The release assets are:
+
+| File | What it is |
+|---|---|
+| `PremiumTV-<version>-ios.ipa` | Unsigned IPA containing `Payload/PremiumTV.app` |
+| `SHA256SUMS-ios.txt` | SHA-256 of the IPA |
+| `BUILD-SOURCE-ios.txt` | Version, source commit and Actions run |
+
+The IPA is deliberately unsigned: the repository holds no certificate or
+provisioning profile. Install it with AltStore or Sideloadly, which sign it on
+the iPhone or iPad with the viewer's own Apple ID (a free Apple ID must refresh
+the app every 7 days). It needs iOS 17 or later. The publish workflow dispatches
+this job at the release tag, and the release verifier requires the three files
+from 1.1.46 onward so a release cannot advertise an iPhone download that is not
+attached.
+
 ## CI
 
-`.github/workflows/ios-build.yml` runs on `macos-15`:
+`.github/workflows/ios-build.yml` runs on `macos-15` for the simulator:
 
 ```bash
 python3 ios/tools/build_project.py --check
@@ -206,7 +236,8 @@ No signing, no secrets. The log and the built `.app` are uploaded as artifacts.
 A push to `main` runs it for `ios/**`, `VERSION` and the workflow itself; every
 pull request runs it, also when a published playlist changes, because that is
 when the ATS block can go stale. One run per pull request on purpose: a macOS
-runner is the scarcest thing this repository asks for.
+runner is the scarcest thing this repository asks for. The device IPA is built
+separately by `ios-release.yml`, once per release tag.
 
 ## Verifying playback in the simulator
 

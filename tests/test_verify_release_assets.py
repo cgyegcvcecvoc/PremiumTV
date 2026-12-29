@@ -56,6 +56,17 @@ class ExpectedSetTests(unittest.TestCase):
             "BUILD-SOURCE-macos.txt",
         })
 
+    def test_the_ios_ipa_is_required_from_1_1_46(self):
+        before = set(verify.required_assets("1.1.45"))
+        self.assertNotIn("PremiumTV-1.1.45-ios.ipa", before)
+        self.assertNotIn("SHA256SUMS-ios.txt", before)
+        names = set(verify.required_assets("1.1.46"))
+        self.assertIn("PremiumTV-1.1.46-ios.ipa", names)
+        self.assertIn("SHA256SUMS-ios.txt", names)
+        self.assertIn("BUILD-SOURCE-ios.txt", names)
+        self.assertEqual([group["key"] for group in verify.required_groups("1.1.46")],
+                         ["android", "macos", "ios"])
+
     def test_a_four_part_release_is_checked_against_its_mac_alias(self):
         # macOS packaging accepted three-part versions only; 1.0.6.1's Mac
         # installers live on v1.0.7 and must still satisfy the canonical tag.
@@ -122,6 +133,13 @@ class VerifyTests(unittest.TestCase):
         self.assertTrue(any("not attached" in problem for problem in report["problems"]))
         self.assertEqual(report["tag"], "v1.1.29")
         self.assertIn("/releases/tag/v1.1.29", report["url"])
+
+    def test_a_release_missing_only_its_ios_ipa_is_not_complete(self):
+        present = [name for name in verify.required_assets("1.1.46")
+                   if name != "PremiumTV-1.1.46-ios.ipa"]
+        report = verify.verify([release("1.1.46", names=present)], "1.1.46")
+        self.assertFalse(report["complete"])
+        self.assertEqual(report["missing"], ["PremiumTV-1.1.46-ios.ipa"])
 
     def test_an_unpublished_version_is_not_complete(self):
         report = verify.verify([release("1.1.28")], "1.1.29")
@@ -270,6 +288,15 @@ class RequiredCliTests(unittest.TestCase):
         self.assertEqual([group["build_workflow"] for group in payload["groups"]],
                          ["Build PremiumTV Android APK", "Build PremiumTV macOS DMG + PKG"])
 
+    def test_the_ios_build_asks_for_its_own_files_offline(self):
+        result = self.run_cli("--version", "1.1.46", "--required", "--group", "ios")
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+        self.assertEqual(result.stdout.split(), [
+            "PremiumTV-1.1.46-ios.ipa",
+            "SHA256SUMS-ios.txt",
+            "BUILD-SOURCE-ios.txt",
+        ])
+
     def test_an_unknown_group_is_refused(self):
         result = self.run_cli("--version", "1.1.29", "--required", "--group", "beos")
         self.assertEqual(result.returncode, 2)
@@ -295,7 +322,7 @@ class WorkflowWiringTests(unittest.TestCase):
         self.assertIn("cron:", workflow)
         self.assertIn("workflow_dispatch:", workflow)
         for name in ("Build PremiumTV Android APK", "Build PremiumTV macOS DMG + PKG",
-                     "Build PremiumTV Linux AppImage + DEB"):
+                     "Build PremiumTV Linux AppImage + DEB", "Build PremiumTV iOS IPA"):
             self.assertIn(name, workflow)
         for marker in ("verify_release_assets.py", "--latest", "issues: write",
                        "gh issue create", "steps.verify.outputs.tag"):
@@ -305,6 +332,11 @@ class WorkflowWiringTests(unittest.TestCase):
         workflow = text(".github/workflows/pages.yml")
         self.assertIn('scripts/verify_release_assets.py --tag "$TAG" --wait', workflow)
         self.assertNotIn('required="PremiumTV-$version-debug.apk"', workflow)
+
+    def test_publish_starts_the_ios_build_at_the_release_tag(self):
+        workflow = text(".github/workflows/publish-release.yml")
+        self.assertIn('gh workflow run ios-release.yml --ref "$TAG"', workflow)
+        self.assertIn("ios-release.yml", workflow)
 
     def test_the_publish_gate_cannot_end_green_on_an_incomplete_report(self):
         workflow = text(".github/workflows/publish-release.yml")
@@ -316,7 +348,8 @@ class WorkflowWiringTests(unittest.TestCase):
 
     def test_each_build_checks_its_own_upload_and_fails_a_tag_build_loudly(self):
         for path, group in ((".github/workflows/android-build.yml", "android"),
-                            (".github/workflows/macos-build.yml", "macos")):
+                            (".github/workflows/macos-build.yml", "macos"),
+                            (".github/workflows/ios-release.yml", "ios")):
             with self.subTest(workflow=path):
                 workflow = text(path)
                 attach = workflow[workflow.index("Attach the"):]
@@ -342,6 +375,7 @@ class WorkflowWiringTests(unittest.TestCase):
         for path in (".github/workflows/publish-release.yml",
                      ".github/workflows/android-build.yml",
                      ".github/workflows/macos-build.yml",
+                     ".github/workflows/ios-release.yml",
                      ".github/workflows/release-verify.yml"):
             with self.subTest(workflow=path):
                 workflow = text(path)

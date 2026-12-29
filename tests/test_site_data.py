@@ -105,6 +105,7 @@ class BuildSiteDataTest(unittest.TestCase):
             f"PremiumTV-{version}-mac-arm64.pkg",
             f"PremiumTV-{version}-mac-x64.dmg",
             f"PremiumTV-{version}-mac-x64.pkg",
+            f"PremiumTV-{version}-ios.ipa",
         ]
         def release(v, assets):
             return {
@@ -138,6 +139,34 @@ class BuildSiteDataTest(unittest.TestCase):
         # A complete newest release passes the gate.
         complete = release(version, names)
         build_site_data.ensure_newest_release_complete([older, complete])
+
+    def test_a_new_release_without_its_ios_ipa_is_not_promoted(self):
+        version = "1.1.46"
+        assets = [
+            {"name": f"PremiumTV-{version}-debug.apk", "size": 100},
+            {"name": f"PremiumTV-{version}-mac-arm64.dmg", "size": 100},
+            {"name": f"PremiumTV-{version}-mac-arm64.pkg", "size": 100},
+            {"name": f"PremiumTV-{version}-mac-x64.dmg", "size": 100},
+            {"name": f"PremiumTV-{version}-mac-x64.pkg", "size": 100},
+        ]
+        release = {
+            "tag_name": f"v{version}", "draft": False, "prerelease": False,
+            "assets": assets,
+        }
+        self.assertIsNone(build_site_data.latest_complete_stable_release([release]))
+        self.assertEqual(
+            build_site_data.missing_release_assets(release, [release]),
+            [f"PremiumTV-{version}-ios.ipa"],
+        )
+        with_ipa = {**release, "assets": assets + [
+            {"name": f"PremiumTV-{version}-ios.ipa", "size": 100},
+        ]}
+        channels, _ = build_site_data.build_apps({}, [with_ipa])
+        self.assertEqual(channels[0]["version"], version)
+        kinds = {asset["name"]: asset["kind"] for asset in channels[0]["assets"]}
+        self.assertEqual(kinds[f"PremiumTV-{version}-ios.ipa"], "ios-ipa")
+        self.assertEqual(build_site_data.classify_asset("PremiumTV-1.1.46-ios.ipa"),
+                         ("ios-ipa", "universal"))
 
     def test_release_digest_beats_a_stale_build_out_checksum(self):
         digest = "b" * 64
@@ -218,9 +247,12 @@ class BuildSiteDataTest(unittest.TestCase):
             newer = build_site_data.release_version.compare_versions(tag[1:], promoted[1:]) or 0
             if newer <= 0:
                 continue
+            names = {a.get("name") for a in release.get("assets") or []}
             complete = (
-                f"PremiumTV-{tag[1:]}-debug.apk" in {a.get("name") for a in release.get("assets") or []}
+                f"PremiumTV-{tag[1:]}-debug.apk" in names
                 and build_site_data.mac_assets_for(tag[1:], releases)[1] is not None
+                and (not build_site_data.requires_ios_ipa(tag[1:])
+                     or f"PremiumTV-{tag[1:]}-ios.ipa" in names)
             )
             self.assertFalse(complete, f"{tag} is complete and downloadable but not promoted")
 
@@ -347,6 +379,7 @@ class BuildSiteDataTest(unittest.TestCase):
             f"PremiumTV-{version}-mac-arm64.pkg",
             f"PremiumTV-{version}-mac-x64.dmg",
             f"PremiumTV-{version}-mac-x64.pkg",
+            f"PremiumTV-{version}-ios.ipa",
         ]
         release = {
             "tag_name": f"v{version}", "prerelease": False, "draft": False,

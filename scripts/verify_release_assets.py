@@ -12,8 +12,11 @@ release page noticed. This script is the one definition of "complete":
     PremiumTV-<version>-debug.apk
     PremiumTV-<mac>-mac-arm64.dmg      PremiumTV-<mac>-mac-arm64.pkg
     PremiumTV-<mac>-mac-x64.dmg        PremiumTV-<mac>-mac-x64.pkg
+    PremiumTV-<version>-ios.ipa
     SHA256SUMS-android.txt             SHA256SUMS-macos.txt
+    SHA256SUMS-ios.txt
     BUILD-SOURCE-android.txt           BUILD-SOURCE-macos.txt
+    BUILD-SOURCE-ios.txt
 
 ``<mac>`` is the three-part version the Mac build can carry
 (``release_version.macos_version``), so a historical four-part release is
@@ -94,6 +97,10 @@ class PlatformGroup:
     key: str
     build_workflow: str
     files: tuple[str, ...]
+    # The first release that had to carry this platform's files. Releases cut
+    # before it never had them (1.1.45 and earlier had no iOS IPA), so checking
+    # a historical release must not invent a file that never existed.
+    min_version: str = ""
 
 
 # THE ONE LIST. required_assets() derives the required set from this table, the
@@ -122,7 +129,25 @@ PLATFORM_ASSETS: tuple[PlatformGroup, ...] = (
             "BUILD-SOURCE-macos.txt",
         ),
     ),
+    PlatformGroup(
+        key="ios",
+        build_workflow="Build PremiumTV iOS IPA",
+        files=(
+            "PremiumTV-{version}-ios.ipa",
+            "SHA256SUMS-ios.txt",
+            "BUILD-SOURCE-ios.txt",
+        ),
+        min_version="1.1.46",
+    ),
 )
+
+
+def group_applies(group: PlatformGroup, version: str) -> bool:
+    """Whether ``group`` was part of a complete release at ``version``."""
+    if not group.min_version:
+        return True
+    comparison = release_version.compare_versions(version, group.min_version)
+    return comparison is None or comparison >= 0
 
 
 def required_groups(version: str) -> list[dict]:
@@ -135,6 +160,7 @@ def required_groups(version: str) -> list[dict]:
             "files": [name.format(version=version, mac=mac) for name in group.files],
         }
         for group in PLATFORM_ASSETS
+        if group_applies(group, version)
     ]
 
 

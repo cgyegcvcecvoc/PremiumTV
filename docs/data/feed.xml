@@ -7,6 +7,13 @@
   <updated>2026-12-29T12:00:00Z</updated>
   <subtitle>Every change recorded in the PremiumTV repository: playlist fixes, app releases, and site updates.</subtitle>
   <entry>
+    <title>Version 1.1.46: iPhone and iPad app</title>
+    <id>urn:premiumtv1:changelog:2026-12-29:version-1-1-46-iphone-and-ipad-app</id>
+    <link href="https://github.com/cgyegcvcecvoc/PremiumTV/blob/main/CHANGELOG.md"/>
+    <updated>2026-12-29T12:00:00Z</updated>
+    <summary>**Every release now carries an iOS package.** `.github/workflows/ios-release.yml` builds the SwiftUI app for `generic/platform=iOS` in Release with `CODE_SIGNING_ALLOWED=NO`, `CODE_SIGNING_REQUIRED=NO`, an empty identity and an empty team, packages `Payload/PremiumTV.app`, and attaches `PremiumTV-&lt;version&gt;-ios.ipa`, `SHA256SUMS-ios.txt` and `BUILD-SOURCE-ios.txt` to the release at its exact tag SHA. No certificate, provisioning profile or secret is stored in the repository; viewers sideload the unsigned IPA with AltStore or Sideloadly. `publish-release.yml` dispatches the build at the ta</summary>
+  </entry>
+  <entry>
     <title>Restore Smurf TV with a working Samsung stream</title>
     <id>urn:premiumtv1:changelog:2026-12-29:restore-smurf-tv-with-a-working-samsung-stream</id>
     <link href="https://github.com/cgyegcvcecvoc/PremiumTV/blob/main/CHANGELOG.md"/>
