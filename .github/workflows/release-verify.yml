@@ -7,13 +7,13 @@ name: Verify a release is complete
 # re-ran the deploy by hand.
 #
 # scripts/verify_release_assets.py is the one definition of the expected set
-# (APK, both Mac formats for both architectures, their checksums and their
-# BUILD-SOURCE files; Linux reported but optional). The publish workflow waits
+# (APK, both Mac formats for both architectures, the iOS IPA, their checksums
+# and their BUILD-SOURCE files; Linux reported but optional). The publish workflow waits
 # with it and the Pages redeploy uses it too. This workflow runs it after every
 # installer build and once a day, fails with the missing file names, and opens
 # an issue so the gap does not depend on someone reading a log.
 #
-# A release has three builds, and `workflow_run` fires when *any* of them
+# A release has four builds, and `workflow_run` fires when *any* of them
 # finishes. Judging the release at that moment reports the builds that are
 # still running as missing: 1.1.33's issue was filed six minutes before the
 # Mac installers landed, and 1.1.34's eleven seconds before the APK did. The
@@ -37,6 +37,7 @@ on:
       - Build PremiumTV Android APK
       - Build PremiumTV macOS DMG + PKG
       - Build PremiumTV Linux AppImage + DEB
+      - Build PremiumTV iOS IPA
     types: [completed]
 
 permissions:
@@ -86,7 +87,8 @@ jobs:
               --jq '[.workflow_runs[]
                      | select((.name == "Build PremiumTV Android APK"
                                or .name == "Build PremiumTV macOS DMG + PKG"
-                               or .name == "Build PremiumTV Linux AppImage + DEB")
+                               or .name == "Build PremiumTV Linux AppImage + DEB"
+                               or .name == "Build PremiumTV iOS IPA")
                               and (.status == "queued" or .status == "requested"
                                    or .status == "waiting" or .status == "in_progress"))]
                      | length')

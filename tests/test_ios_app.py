@@ -33,6 +33,7 @@ PBXPROJ = IOS / "PremiumTV.xcodeproj" / "project.pbxproj"
 SCHEME = IOS / "PremiumTV.xcodeproj" / "xcshareddata" / "xcschemes" / "PremiumTV.xcscheme"
 INFO_PLIST = SOURCES / "Resources" / "Info.plist"
 WORKFLOW = ROOT / ".github" / "workflows" / "ios-build.yml"
+RELEASE_WORKFLOW = ROOT / ".github" / "workflows" / "ios-release.yml"
 GENERATOR = IOS / "tools" / "build_project.py"
 
 SWIFT = sorted(SOURCES.rglob("*.swift"))
@@ -330,6 +331,48 @@ class WorkflowTests(unittest.TestCase):
         for forbidden in ("secrets.", "security import", "codesign", ".p12",
                           "P12_", "provisioningProfiles", "allowProvisioningUpdates"):
             self.assertNotIn(forbidden, self.workflow, f"{forbidden} has no place in a simulator build")
+
+
+class ReleaseWorkflowTests(unittest.TestCase):
+    """The release workflow must produce a real, attachable, unsigned IPA."""
+
+    def setUp(self):
+        self.workflow = read(RELEASE_WORKFLOW)
+
+    def test_it_builds_a_release_device_app_without_signing(self):
+        self.assertIn("Build PremiumTV iOS IPA", self.workflow)
+        self.assertIn("runs-on: macos-15", self.workflow)
+        self.assertIn("workflow_dispatch:", self.workflow)
+        self.assertIn("types: [published]", self.workflow)
+        self.assertIn("-configuration Release", self.workflow)
+        self.assertIn("-destination 'generic/platform=iOS'", self.workflow)
+        self.assertIn("CODE_SIGNING_ALLOWED=NO", self.workflow)
+        self.assertIn("CODE_SIGNING_REQUIRED=NO", self.workflow)
+        self.assertIn("CODE_SIGN_IDENTITY=\"\"", self.workflow)
+        self.assertIn("DEVELOPMENT_TEAM=\"\"", self.workflow)
+        self.assertIn("python3 ios/tools/build_project.py --check", self.workflow)
+
+    def test_it_packages_the_ipa_and_attaches_it_with_the_shared_table(self):
+        self.assertIn("Payload", self.workflow)
+        self.assertIn("PremiumTV-${version}-ios.ipa", self.workflow)
+        self.assertIn("SHA256SUMS-ios.txt", self.workflow)
+        self.assertIn("BUILD-SOURCE-ios.txt", self.workflow)
+        self.assertIn("--required --group ios", self.workflow)
+        self.assertIn("gh release upload \"$tag\"", self.workflow)
+        self.assertIn("tag_build=true", self.workflow)
+        self.assertIn("after the upload", self.workflow)
+        self.assertIn("PremiumTV-ios-ipa", self.workflow)
+
+    def test_it_holds_no_signing_material_or_secret(self):
+        for forbidden in ("secrets.", "security import", "codesign", ".p12",
+                          "P12_", "provisioningProfiles", "allowProvisioningUpdates"):
+            self.assertNotIn(forbidden, self.workflow, f"{forbidden} has no place in an unsigned IPA build")
+
+    def test_publish_and_verify_include_the_ios_build(self):
+        publish = read(ROOT / ".github" / "workflows" / "publish-release.yml")
+        verify = read(ROOT / ".github" / "workflows" / "release-verify.yml")
+        self.assertIn('gh workflow run ios-release.yml --ref "$TAG"', publish)
+        self.assertIn("Build PremiumTV iOS IPA", verify)
 
 
 if __name__ == "__main__":

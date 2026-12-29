@@ -39,8 +39,8 @@ discovery that will not promote this repository. The next release is the next
 patch and its own theme (`python scripts/new_version.py --next` prints both);
 the standard themes this tooling already knows are `local-channels`, `a-and-e`,
 `version-scheme`, `resilient-playback`, `hardened-sources`,
-`channel-surfing` and `player-info` (the 1.1.29 name, reused by a fix to that
-card).
+`channel-surfing`, `player-info` (the 1.1.29 name, reused by a fix to that
+card) and `ios-app`.
 
 ## The naming system
 
@@ -112,7 +112,8 @@ of shipping.
 `.github/workflows/publish-release.yml` creates the GitHub release from
 `VERSION` and `release-notes-<version>.md`. It refuses a tag that already
 exists, runs the version-drift check first, and the Android and macOS build
-workflows then attach the APK and the four Mac installers. **Settings → App
+workflows then attach the APK, the four Mac installers and, from 1.1.46, the
+unsigned iOS IPA. **Settings → App
 updates** only offers a release that is published (not draft, not pre-release),
 numerically above the installed version, and whose installer for that platform
 is already attached. Once published, the next daily check — or pressing
@@ -122,9 +123,11 @@ installs it.
 ## A release without installers cannot stay quiet
 
 `scripts/verify_release_assets.py` is the one definition of a complete release:
-the APK, both Mac formats for both architectures, their `SHA256SUMS-*.txt` and
-their `BUILD-SOURCE-*.txt` files. Linux is reported as a note, never required,
-because its build is not waited for.
+the APK, both Mac formats for both architectures, the iOS IPA (from 1.1.46),
+their `SHA256SUMS-*.txt` and their `BUILD-SOURCE-*.txt` files. Linux is
+reported as a note, never required, because its build is not waited for.
+Releases before 1.1.46 never had an IPA, so their historical checks stay
+the same.
 
 ```bash
 python scripts/verify_release_assets.py --version 1.1.29   # the live release
@@ -175,8 +178,9 @@ What changed:
   only definition of a complete release. `required_assets()` derives from it,
   and the build workflows ask for their own share with
   `python scripts/verify_release_assets.py --version <v> --required --group
-  macos|android`. Adding a platform is one entry there; a test appends one and
-  proves it joins the gate with no other edit.
+  macos|android|ios`. Adding a platform is one entry there (with the first
+  version that must carry it); a test appends one and proves it joins the gate
+  with no other edit.
 - **Uploading is not attaching.** After `gh release upload`, each build reads
   the release back and fails with `::error::` when a file it owes is missing.
 - **No silent skip on a tag build.** The three `exit 0` paths now fail the job

@@ -58,6 +58,7 @@ KNOWN_RELEASE_NAMES = {
     # 1.1.31 finishes 1.1.29's on-demand card, so it reuses that release's name
     # (docs/RELEASING.md: a follow-up reuses the name it fixes).
     "player-info": "Player info on demand",
+    "ios-app": "iPhone and iPad app",
 }
 
 # Standard one-line notes for the features whose wording must not drift.
@@ -90,6 +91,10 @@ STANDARD_NOTES = {
         "Recalling the card restarts its ten-second countdown, so it stays up where it used to vanish.",
         "Any remote key still brings the card back with the same full ten seconds on the clock.",
     ),
+    "ios-app": (
+        "The iPhone and iPad app now ships as a release IPA for iOS 17 and later.",
+        "The IPA is unsigned: sideload it with AltStore or Sideloadly on your device.",
+    ),
 }
 
 
@@ -111,7 +116,7 @@ def release_notes(version: str, name: str, notes: list[str]) -> str:
     lines = [
         f"# {release_title(version, name)}",
         "",
-        f"Android `{version}` / versionCode `{code}` · macOS `{version}`.",
+        f"Android `{version}` / versionCode `{code}` · macOS `{version}` · iOS `{version}` (unsigned IPA).",
         "",
     ]
     lines += [f"- {note.strip()}" for note in notes if note.strip()]
@@ -327,13 +332,13 @@ def main(argv: list[str] | None = None) -> int:
 
     code = release_version.android_version_code(version)
     print()
-    print(f"Next: publish PremiumTV {version} (Android {code}, macOS {version}).")
+    print(f"Next: publish PremiumTV {version} (Android {code}, macOS {version}, iOS IPA).")
     print("  1. Add a short CHANGELOG.md entry (a dated heading and a few lines).")
     print("  2. Commit and push this branch to main.")
     print("  3. GitHub -> Actions -> 'Publish a release' -> Run workflow.")
     print("     It publishes VERSION, refuses an existing tag, builds and attaches")
-    print("     the APK and both Mac installers, and installed apps see it on their")
-    print("     next update check once the release is published.")
+    print("     the APK, both Mac installers and the unsigned iOS IPA, and installed")
+    print("     apps see it on their next update check once the release is published.")
     print("  4. After publication, record it (see docs/RELEASING.md step 5).")
     return 0
 

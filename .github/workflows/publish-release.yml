@@ -10,6 +10,7 @@ name: Publish a release
 #   Release version guard   fails a version that is not above the newest stable
 #   Build PremiumTV Android APK   builds, smoke-tests and attaches the APK
 #   Build PremiumTV macOS DMG + PKG   builds and attaches both arch installers
+#   Build PremiumTV iOS IPA   builds the unsigned device app and attaches the IPA
 #   Wait for the full installer set   scripts/verify_release_assets.py
 #   Deploy download site    waits for those files, then promotes the version,
 #                           and this job reads the live page back to prove it
@@ -151,7 +152,7 @@ jobs:
             --target "$GITHUB_SHA" \
             --title "$RELEASE_TITLE" \
             --notes-file "${{ steps.release.outputs.notes }}"
-          echo "Published $tag. The Android and macOS builds will attach their installers,"
+          echo "Published $tag. The Android, macOS and iOS builds will attach their installers,"
           echo "and the download site deploys once every installer exists."
           gh release view "$tag" --json url --jq .url >> "$GITHUB_STEP_SUMMARY"
 
@@ -168,6 +169,7 @@ jobs:
           gh workflow run android-build.yml --ref "$TAG" -f channel=stable
           gh workflow run macos-build.yml --ref "$TAG" -f channel=stable
           gh workflow run linux-build.yml --ref "$TAG" -f channel=stable
+          gh workflow run ios-release.yml --ref "$TAG"
 
       - name: Wait for the full installer set
         if: ${{ !inputs.dry_run }}
@@ -177,8 +179,8 @@ jobs:
         run: |
           set -euo pipefail
           # One definition of "complete" - the APK, both Mac formats for both
-          # architectures, their checksum files and their BUILD-SOURCE
-          # provenance files - shared with the scheduled release check and the
+          # architectures, the iOS IPA, their checksum files and their
+          # BUILD-SOURCE provenance files - shared with the scheduled check and the
           # download page's own promotion rule. A bare release (1.1.14/1.1.15)
           # used to stop here with an error nobody saw; now the same script
           # fails the publish job, annotates the run and names every file.

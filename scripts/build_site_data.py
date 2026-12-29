@@ -46,6 +46,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import legacy_sunset  # noqa: E402  (which USA feed is still being updated)
 import release_version  # noqa: E402  (the single source of the current version)
+import verify_release_assets  # noqa: E402  (the one table of platform files)
 
 ROOT = Path(__file__).resolve().parent.parent
 DOCS = ROOT / "docs"
@@ -199,7 +200,7 @@ def count_entries(path: Path) -> int:
 
 def load_checksums() -> dict[str, str]:
     sums: dict[str, str] = {}
-    for name in ("SHA256SUMS.txt", "SHA256SUMS-android.txt"):
+    for name in ("SHA256SUMS.txt", "SHA256SUMS-android.txt", "SHA256SUMS-ios.txt"):
         path = ROOT / "build-out" / name
         if not path.is_file():
             continue
@@ -229,6 +230,8 @@ def classify_asset(name: str) -> tuple[str, str]:
     lower = name.lower()
     if lower.endswith(".apk"):
         return "android", "universal"
+    if lower.endswith(".ipa"):
+        return "ios-ipa", "universal"
     if "mac-arm64" in lower:
         return ("macos-dmg" if lower.endswith(".dmg") else "macos-pkg"), "arm64"
     if "mac-x64" in lower:
@@ -270,6 +273,17 @@ def asset_digest(asset: dict) -> str | None:
 
 
 MAC_ASSET_SUFFIXES = ("mac-arm64.dmg", "mac-arm64.pkg", "mac-x64.dmg", "mac-x64.pkg")
+
+
+def requires_ios_ipa(version: str) -> bool:
+    """Whether a complete release of ``version`` must carry the iOS IPA.
+
+    The threshold lives in the one platform table (verify_release_assets.py):
+    releases before 1.1.46 had no iOS package and must stay complete as they
+    were published.
+    """
+    return any(group["key"] == "ios"
+               for group in verify_release_assets.required_groups(version))
 
 
 def mac_assets_for(version: str, releases: list[dict]) -> tuple[set[str], dict | None, str | None]:
@@ -318,8 +332,11 @@ def latest_complete_stable_release(releases: list[dict]) -> dict | None:
         # compatibility alias, because macOS packaging needs three parts.
         mac_required, mac_release, _ = mac_assets_for(version, releases)
         mac_available = {a.get("name", "") for a in (mac_release or {}).get("assets") or []}
+        ios_ok = (not requires_ios_ipa(version)
+                  or f"PremiumTV-{version}-ios.ipa" in available)
         if (f"PremiumTV-{version}-debug.apk" in available
-                and mac_release is not None and mac_required <= mac_available):
+                and mac_release is not None and mac_required <= mac_available
+                and ios_ok):
             numbers = tuple(int(part) for part in match.groups() if part is not None)
             candidates.append((numbers + (0,) * (4 - len(numbers)), release))
     return max(candidates, key=lambda item: item[0])[1] if candidates else None
@@ -365,6 +382,10 @@ def missing_release_assets(release: dict, releases: list[dict]) -> list[str]:
             missing.extend(sorted(required) or sorted(
                 f"PremiumTV-{mac_version}-{suffix}" for suffix in MAC_ASSET_SUFFIXES
             ))
+    if requires_ios_ipa(version):
+        ipa = f"PremiumTV-{version}-ios.ipa"
+        if ipa not in available:
+            missing.append(ipa)
     return missing
 
 

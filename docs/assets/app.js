@@ -92,12 +92,13 @@
   /* release channels                                                   */
   /* ------------------------------------------------------------------ */
   var KIND_ICON = {
-    "android": "🤖", "macos-dmg": "💽", "macos-pkg": "📦",
+    "android": "🤖", "ios-ipa": "📱", "macos-dmg": "💽", "macos-pkg": "📦",
     "linux-appimage": "🐧", "linux-deb": "💿", "linux-tar": "🗜️",
     "checksum": "🔐", "other": "📎"
   };
   var KIND_LABEL = {
     "android": "Android APK",
+    "ios-ipa": "iPhone / iPad app (unsigned IPA)",
     "macos-dmg": "macOS disk image",
     "macos-pkg": "macOS installer",
     // 1.1.18: the Linux edition is one app in three install formats, and a
@@ -121,6 +122,7 @@
       }
     }
     if (asset.kind === "android") sub += " · Android TV / Fire TV / tablet";
+    if (asset.kind === "ios-ipa") sub += " · iOS 17+ · sideload with AltStore or Sideloadly";
     var sha = asset.sha256
       ? "<br>SHA-256: <code title=\"Click to copy\" data-copy=\"" + esc(asset.sha256) + "\">" +
         esc(asset.sha256.slice(0, 16)) + "…</code>"
@@ -147,6 +149,7 @@
     if (!ch) { host.innerHTML = "<p class='muted'>Release data missing.</p>"; return; }
     var groups = [
       { title: "Android", kinds: ["android"] },
+      { title: "iPhone / iPad — unsigned IPA (sideload)", kinds: ["ios-ipa"] },
       { title: "macOS — drag to Applications (.dmg)", kinds: ["macos-dmg"] },
       { title: "macOS — installer (.pkg)", kinds: ["macos-pkg"] },
       { title: "Linux — AppImage (.AppImage)", kinds: ["linux-appimage"] },

@@ -10,6 +10,14 @@ This GitHub file is the short index. The detailed Doc and the append-only [`play
 > [Atom feed](https://cgyegcvcecvoc.github.io/PremiumTV/data/feed.xml) show it.
 > If the site does not show a change, the generator was not re-run.
 
+## 2026-12-29 — Version 1.1.46: iPhone and iPad app
+
+- **Every release now carries an iOS package.** `.github/workflows/ios-release.yml` builds the SwiftUI app for `generic/platform=iOS` in Release with `CODE_SIGNING_ALLOWED=NO`, `CODE_SIGNING_REQUIRED=NO`, an empty identity and an empty team, packages `Payload/PremiumTV.app`, and attaches `PremiumTV-<version>-ios.ipa`, `SHA256SUMS-ios.txt` and `BUILD-SOURCE-ios.txt` to the release at its exact tag SHA. No certificate, provisioning profile or secret is stored in the repository; viewers sideload the unsigned IPA with AltStore or Sideloadly. `publish-release.yml` dispatches the build at the tag, and the release verifier requires the three files from 1.1.46 onward while earlier releases keep their historical expected set.
+- **The download page and docs list the iPhone/iPad app.** `build_site_data.py` classifies `.ipa` as `ios-ipa`, the stable card shows the IPA in its own group when it is attached, and `docs/index.html`, `README.md`, `ios/README.md` and `docs/RELEASING.md` explain the iOS 17+ sideload steps. The source of truth for expected files is still the one `PLATFORM_ASSETS` table.
+- **Duplicate live-event games removed.** `playlists/live-schedule.json` was regenerated with `scripts/build_live_schedule.py`: 224 rows with 5 duplicate offline keys became 219 unique fixtures, fixing the offline test failure in the main repository checks and scrape runs.
+- **Crash and build log review.** Checked the available Android/macOS logs and CI failures in the repository; there are no device crash logs in the tree, and the Android `CrashLog` uncaught-exception handler and macOS crash-log hooks remain in place. The iOS compiler errors recorded in run 52613531243 (`XmlTvParser` escaping closure and `LocalChannels` `distanceKM:` label) were already fixed on main before this release.
+- **Release plumbing.** VERSION 1.1.45 → 1.1.46 (`versionCode 101460000`); short release notes, app READMEs, version surfaces, update notice, download pages, blocked page and Hub moved together, and `python scripts/build_site_data.py` was re-run for this entry.
+
 ## 2026-12-29 — Restore Smurf TV with a working Samsung stream
 
 - **The archive candidate stays blocked.** The lost station `smurftv|INTERNATIONAL` had one archive candidate, `https://is.gd/V0cHd5?profile=GBBD1300001WA.m3u8`, and it still returns `HTTP 403` from a Cloudflare challenge page.
