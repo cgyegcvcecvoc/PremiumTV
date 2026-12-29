@@ -41,6 +41,7 @@ SWIFT = sorted(SOURCES.rglob("*.swift"))
 APPLE_MODULES = {
     "AVFoundation",
     "AVKit",
+    "Combine",
     "CoreLocation",
     "Foundation",
     "SwiftUI",
