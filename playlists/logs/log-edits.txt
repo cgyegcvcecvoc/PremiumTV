@@ -13223,3 +13223,82 @@ ISSUES / ERRORS:
   * 4116 links returned a confirmed failure (see dead details).
   * This run started +1h 10m after its scheduled time (2026-12-29T14:41:00Z); GitHub's scheduler delayed it. The schedule guard (.github/workflows/schedule-guard.yml) now catches up on delayed or dropped slots.
 
+========================================================================================
+RUN ID:       20261229T175739Z-3242
+TIMESTAMP:    2026-12-29 01:12 PM EST (2026-12-29T17:57:39Z -> 2026-12-29T18:12:29Z)
+LABEL / TYPE: 3:07 AM daily scrape (catch-up +9h 49m) [regular_check]
+STATUS:       WARNING (checked=True, duration=889.96s)
+PLAYLISTS:    working=17010 / unique=31915 (dead=4058, unverified=10847)
+COUNTRIES:    177 country playlists updated in playlists/countries/
+A&E CHANNELS: 238 working / 387 unique (playlists/AE_Channels.m3u)
+LOG EDITS:    +567 channels added / -534 channels removed (baseline: PremiumTV_all.m3u)
+ADDED CHANNELS (SAMPLE):
+  + [International] 西藏卫视 (vbskycn-iptv) -> http://112.27.5.218:9901/tsfile/live/0111_1.m3u8?key=%5Bredacted%5D&playlive=1&authid=0
+  + [International] 江西卫视 (vbskycn-iptv) -> http://112.27.5.218:9901/tsfile/live/faacts/0138_1.m3u8?key=%5Bredacted%5D&playlive=1&authid=0
+  + [Greece] MEGA (aria-plus) -> http://130.43.5.124:666/stream/channelid/127572322?ticket=2CEA6B0144CEA146009E397E83B8013652010033&profile=pass
+  + [Greece] ERT 2 Sport (aria-plus) -> http://130.43.5.124:666/stream/channelid/1499176004?ticket=93B0062B39530F599E7835F9C8066A8D8DE6A98D&profile=pass
+  + [Greece] Alpha (aria-plus) -> http://130.43.5.124:666/stream/channelid/1580933784?ticket=5BF1A7A31484C138AF4820EF13756A90D90ED224&profile=pass
+  + [Greece] Star (aria-plus) -> http://130.43.5.124:666/stream/channelid/1724988607?ticket=8C57D87534FA5D6EDBDA744B95D44B70C7D43003&profile=pass
+  + [Greece] ANT1 (aria-plus) -> http://130.43.5.124:666/stream/channelid/1798735192?ticket=5FB10AF64509BF3C784476094960458EF46DD8BB&profile=pass
+  + [Greece] ERT 3 (aria-plus) -> http://130.43.5.124:666/stream/channelid/1916392614?ticket=8A9F70008C3EB14DE03A0A71B43AD6C9796E0BEA&profile=pass
+  + [Greece] OPEN Beyond (aria-plus) -> http://130.43.5.124:666/stream/channelid/2093067483?ticket=62957817EDD703C475EB6DA80AABF796D07B675E&profile=pass
+  + [Greece] Keedo (aria-plus) -> http://130.43.5.124:666/stream/channelid/332003718?ticket=06C04F6BAAE3C570FB5ED67021FD2A9C72F81E00&profile=pass
+  + [Greece] ERT News (aria-plus) -> http://130.43.5.124:666/stream/channelid/602121040?ticket=ABCBF5596BAB7EA2A19D946DDFE1ED7F289213D3&profile=pass
+  + [Greece] Skai TV (aria-plus) -> http://130.43.5.124:666/stream/channelid/991752849?ticket=93F4DE6C46BC5B38A2FDAE18C66D61526A9D649D&profile=pass
+  + [Greece] ERT 1 (aria-plus) -> http://130.43.5.124:666/stream/channelid/995341409?ticket=14319CB6DB78C94503C1CF077B763740FB2205F9&profile=pass
+  + [USA] [Iraq Stars League] Al Talaba vs Mosul FC (FAWA) (doms9) -> http://193.47.62.41/hls/QQQQ.m3u8
+  + [USA] [Algeria Ligue 1] Temouchent vs USM Alger (FAWA) (doms9) -> http://193.47.62.41/hls/QQQQA.m3u8
+  + [USA] [Israel Ligat ha'Al] Ironi Tiberias vs Maccabi Petah Tikva (FAWA) (doms9) -> http://193.47.62.41/hls/QQQQAA.m3u8
+  + [USA] [Israel Ligat ha'Al] Kiryat Shmona vs Hapoel Jerusalem (FAWA) (doms9) -> http://193.47.62.41/hls/QQQQAAA.m3u8
+  + [USA] [Israel Ligat ha'Al] Hapoel Petah Tikva vs Maccabi Haifa (FAWA) (doms9) -> http://193.47.62.41/hls/QQQQAAAA.m3u8
+  + [USA] [Basketball Euroleague] Fenerbahce vs Panathinaikos (FAWA) (doms9) -> http://193.47.62.41/hls/QQQQAAAAQ.m3u8
+  + [USA] [Cricket] India W vs South Africa W (FAWA) (doms9) -> http://193.47.62.44/hls/55666.m3u8
+  + [Armenia] Armenia TV (aria-plus) -> http://217.113.17.129:80/Armenia/index.m3u8
+  + [Armenia] Kentron TV (aria-plus) -> http://217.113.17.129:80/Kentron/index.m3u8
+  + [Armenia] Shant TV (aria-plus) -> http://217.113.17.129:80/Shant/index.m3u8
+  + [International] 甘肃卫视 (vbskycn-iptv) -> http://218.13.170.98:9901/tsfile/live/0141_1.m3u8
+  + [International] CCTV3 (vbskycn-iptv) -> http://222.169.85.8:9901/tsfile/live/0003_1.m3u8?key=%5Bredacted%5D&playlive=1&authid=0
+  + [International] 天津卫视 (vbskycn-iptv) -> http://222.169.85.8:9901/tsfile/live/0135_1.m3u8?key=%5Bredacted%5D&playlive=1&authid=0
+  + [International] 音乐欣赏 (vbskycn-iptv) -> http://61.221.215.25:8800/hls/49/index.m3u8
+  + [UK] ITV4 (aria) -> http://85.237.89.70:9590/uk-s/ITV-4/index.m3u8
+  + [UK] ITV Quiz (aria) -> http://85.237.89.70:9590/uk-s/ITV-Be/index.m3u8
+  + [International] 浙江经济 (vbskycn-iptv) -> http://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8
+REMOVED CHANNELS (SAMPLE):
+  - [Greece] Keedo (previous) -> http://185.102.171.218/Nickelodeon/index.m3u8
+  - [Greece] ERT News (previous) -> http://188.4.226.203:666/stream/channelid/1138069875?ticket=30FDA339FEB56BEBE521CA80D39DB7E93476FDB6&profile=pass
+  - [Greece] OPEN Beyond (previous) -> http://188.4.226.203:666/stream/channelid/1197354829?ticket=DA3E80BB9500108665889C550EFC5DBE8EB8BCC4&profile=pass
+  - [Greece] Star (previous) -> http://188.4.226.203:666/stream/channelid/1303485435?ticket=84005CC8D894FC35518FBA9ECEB0B98A0EC9798B&profile=pass
+  - [Greece] ERT 2 Sport (previous) -> http://188.4.226.203:666/stream/channelid/1499176004?ticket=DF021CB38B51DB42707BFB94461017D61AEFD6FA&profile=pass
+  - [Greece] ANT1 (previous) -> http://188.4.226.203:666/stream/channelid/1555911640?ticket=007268F8E18DA6A800078B56F05AD488EE356CE2&profile=pass
+  - [Greece] MEGA (previous) -> http://188.4.226.203:666/stream/channelid/1854338428?ticket=84E0CF3EEC2FA6CDD3BB54D68E4B175842D73056&profile=pass
+  - [Greece] ERT 3 (previous) -> http://188.4.226.203:666/stream/channelid/1916392614?ticket=14394566E3EC7388B1756EE337F29B7F8D0C708C&profile=pass
+  - [Greece] Alpha (previous) -> http://188.4.226.203:666/stream/channelid/316270598?ticket=DF401E112134EA8EBB34FE314C93FF199F874CE6&profile=pass
+  - [Greece] Skai TV (previous) -> http://188.4.226.203:666/stream/channelid/989785308?ticket=1C2B48DBFD55204714F71BB256181AD69AF116A5&profile=pass
+  - [Greece] ERT 1 (previous) -> http://188.4.226.203:666/stream/channelid/995341409?ticket=E7DA94BB4F18CE5B4358645A72518A4CFEDF7D98&profile=pass
+  - [USA] Lifetime Movie Network (previous) -> http://23.237.104.106:8080/USA_LMN/index.m3u8
+  - [USA] ABC (Eastern feed) (previous) -> http://4.30.180.36:8420/abc/index.m3u8?token=%5Bredacted%5D
+  - [USA] FXM (previous) -> http://47.40.181.39:9981/stream/channelid/6404291?profile=pass
+  - [UK] ITV2 (previous) -> http://81.78.186.155:7000/stream/channelid/1128346749?ticket=5D2AC9A6C0C48E9D4E7E8CF958060879FD64795F&profile=pass
+  - [UK] ITV4 (previous) -> http://81.78.186.155:7000/stream/channelid/1298265077?ticket=9A720EC120D919C59C145AFD35B22A81AFEA25F4&profile=pass
+  - [UK] Channel 5 (previous) -> http://81.78.186.155:7000/stream/channelid/1535545267?ticket=31FBC7540F4CFEC1EB37C64C8F123510A9E84D86&profile=pass
+  - [UK] ITV3 (previous) -> http://81.78.186.155:7000/stream/channelid/255292638?ticket=E7902E3F2BE70D08DA443456869C400699FF9229&profile=pass
+  - [UK] ITV1 (previous) -> http://81.78.186.155:7000/stream/channelid/258981055?ticket=2F092BB9347E9BE6DA5C42832CA799FE49F22BCE&profile=pass
+  - [UK] E4 (previous) -> http://81.78.186.155:7000/stream/channelid/265935771?ticket=F703B32BD7B5CDA0D39A0A2CDCE43CF4C812A6C8&profile=pass
+  - [USA] FOX (Eastern Feed) (previous) -> http://95.143.42.59:1234/stream/fubochannels/fox/master.m3u8
+  - [International] 浙江经济生活 (previous) -> http://ali-m-l.cztv.com/channels/lantian/channel03/1080p.m3u8
+  - [International] 浙江经济 (previous) -> http://ali-m-l.cztv.com/channels/lantian/channel03/720p.m3u8
+  - [International] 浙江民生 (previous) -> http://ali-m-l.cztv.com/channels/lantian/channel06/720p.m3u8
+  - [International] 浙江新闻 (previous) -> http://ali-m-l.cztv.com/channels/lantian/channel07/720p.m3u8
+  - [International] 浙江卫视 (previous) -> http://ali-m-l.cztv.com:80/channels/lantian/channel001/1080p.m3u8
+  - [International] 浙江少儿 (previous) -> http://ali-vl.cztv.com/channels/lantian/channel008/360p.m3u8
+  - [Armenia] Armenia TV (previous) -> http://ilvip.net:80/live/0546556529/0546556529/256213.ts
+  - [Armenia] Kentron TV (previous) -> http://ilvip.net:80/live/0546556529/0546556529/256218.ts
+  - [International] 洞头综合 (previous) -> http://l.cztvcloud.com/channels/lantian/SXdongtou1/720p.m3u8?zzhed%3F=
+ISSUES / ERRORS:
+  * Reference check 'Easy-Web-TV-M3u8' failed: GET https://api.github.com/repos/zhangboheng/Easy-Web-TV-M3u8 failed: HTTP Error 403: rate limit exceeded
+  * Reference check 'iptvcat' failed: GET https://iptvcat.net/united_states_of_america__1 failed: <urlopen error timed out>
+  * Reference check 'pflix' failed: GET https://pflix.net/live failed: HTTP Error 429: Too Many Requests
+  * 10847 links could not be confirmed after retries (see unverified details).
+  * 4058 links returned a confirmed failure (see dead details).
+  * This run started +9h 51m after its scheduled time (2026-12-29T08:07:00Z); GitHub's scheduler delayed it. The schedule guard (.github/workflows/schedule-guard.yml) now catches up on delayed or dropped slots.
+

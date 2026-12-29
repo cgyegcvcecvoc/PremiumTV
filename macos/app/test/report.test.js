@@ -80,7 +80,12 @@ test('a report is posted to the report service, not to GitHub', async () => {
   assert.equal(body.channel, 'Big Ten Network');
   assert.equal(body.serverIndex, 0);
   assert.equal(body.serverCount, 2);
-  assert.equal(report.statusMessage(result), 'Report sent — thank you.');
+  assert.equal(
+    report.statusMessage(result),
+    "Reported — we'll close it when the feed plays again",
+  );
+  assert.equal(report.statusMessage({ status: 'duplicate' }), 'Already reported');
+  assert.equal(report.statusMessage({ status: 'resolved' }), 'Already reported');
 });
 
 test('a failed report says so instead of opening a browser', async () => {

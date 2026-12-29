@@ -89,10 +89,9 @@
   /** One short line the player can put on the report button. */
   function statusMessage(result) {
     const status = result && result.status;
-    if (status === 'created') return 'Report sent — thank you.';
-    if (status === 'duplicate') return 'Already reported; your sighting was added.';
-    if (status === 'resolved') return 'This one is already fixed.';
-    return 'Report sent.';
+    if (status === 'created') return "Reported — we'll close it when the feed plays again";
+    if (status === 'duplicate' || status === 'resolved') return 'Already reported';
+    return "Reported — we'll close it when the feed plays again";
   }
 
   function failureMessage(error) {

@@ -10,6 +10,13 @@ This GitHub file is the short index. The detailed Doc and the append-only [`play
 > [Atom feed](https://cgyegcvcecvoc.github.io/PremiumTV/data/feed.xml) show it.
 > If the site does not show a change, the generator was not re-run.
 
+## 2026-12-29 — Version 1.1.45: Report from the guide
+
+- **The TV guide can now report a problem.** Every channel row and card on the web guide (On now list and Timeline rows) has a **Report problem** button. It reuses `PremiumReport.submit` with the channel, category, feed, app version and platform, so it posts to the same report service as the player button.
+- **The reply is the service's answer.** The button shows `Reported — we'll close it when the feed plays again` for a new issue and `Already reported` for a duplicate or a resolved feed. A `503` still shows `Reporting is not set up yet.` and sends nothing. The shared `statusMessage` wording in `macos/app/src/renderer/report.js` (copied to the web build) carries the same two replies.
+- **Live report test is pending `GITHUB_TOKEN`.** `/healthz` still answered `{"ok":true,"configured":false}`; the worker was not redeployed and no live issue was filed. Offline checks passed (`node --test report/test/report.test.js`, `node --check report/worker.js`, `python3 -m unittest tests.test_report_intake`), and a manual **Channel reports** dry run (`apply` unchecked) finished green with `APPLY: false` and 0 open channel-report issues to read.
+- **Release plumbing.** VERSION 1.1.44 → 1.1.45 (`versionCode 101450000`); short release notes under the short-notes rule, README build target, both app READMEs and generated version surfaces moved together. `PUBLISHED_VERSION` and `SITE_VERSION` move to 1.1.45 with the update notice, download site, blocked-build page and Hub.
+
 ## 2026-12-29 — Record the re-probe's 285 dead links in quarantine and triage
 
 - **The 285 confirmed HTTP 404 links are recorded.** All 285 `epg.provider.plex.tv` links that the run `20261229T155049Z-3072` re-probe confirmed offline with HTTP 404 (finished 2026-12-29T17:27:25Z) are now offline entries with reason `HTTP 404` in `playlists/checks/quarantine.json`. None was in `playlists/PremiumTV.m3u`; the scraper and deep check now hold them dead instead of probing them again. The ledger's `unverified_retry` records 285 quarantined dead links, 200 lost stations and 195 new dropped decisions.
