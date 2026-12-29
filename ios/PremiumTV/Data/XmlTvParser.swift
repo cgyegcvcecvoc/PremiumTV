@@ -35,7 +35,7 @@ enum XmlTvParser {
     ///   skipped without reading its text.
     static func parse(
         stream: InputStream,
-        keep: (String, Int64, Int64) -> Bool
+        keep: @escaping (String, Int64, Int64) -> Bool
     ) throws -> Result {
         let parser = XMLParser(stream: stream)
         let delegate = Delegate(keep: keep)

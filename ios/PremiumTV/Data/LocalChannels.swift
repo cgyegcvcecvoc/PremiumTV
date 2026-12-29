@@ -294,7 +294,7 @@ struct LocalDirectory: Sendable {
             longitude: entry.longitude,
             state: state(forZip: zip)
         ) else { return nil }
-        return marketIsNear(hit.distance) ? hit.market : nil
+        return marketIsNear(distanceKM: hit.distance) ? hit.market : nil
     }
 
     // MARK: - Distance

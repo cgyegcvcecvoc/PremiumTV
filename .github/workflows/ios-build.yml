@@ -15,7 +15,7 @@ name: Build PremiumTV iOS (simulator)
 on:
   push:
     branches:
-      - "**"
+      - "main"
     paths:
       - "ios/**"
       - "VERSION"
@@ -72,19 +72,33 @@ jobs:
         # The job log is a zip behind a signed blob URL, and some CI mirrors and
         # sandboxes cannot fetch it. Check-run annotations come back through the
         # normal API and in the pull request's Files-changed view, so the lines
-        # that actually matter are re-emitted here, in two batches because
-        # GitHub caps annotations per step.
+        # that actually matter are re-emitted here. GitHub caps annotations per
+        # step, so the same one-liner is repeated in four batches rather than
+        # losing the fourth error in a list of thirty.
         run: |
           [ -f ios/build.log ] || exit 0
-          grep -E "(:| )error: " ios/build.log | grep -v "^ld: " | awk '!seen[$0]++' > errors.txt || true
+          grep -E "error: " ios/build.log | awk '!seen[$0]++' > errors.txt || true
           head -8 errors.txt | while IFS= read -r line; do echo "::error::${line}"; done
-          tail -6 ios/build.log | sed 's/^/  /' | while IFS= read -r line; do echo "::error::last line: ${line}"; done
+          awk '/The following build commands failed:/{flag=1} flag' ios/build.log | head -6 \
+            | while IFS= read -r line; do echo "::error::failed command: ${line##*[-*] }"; done
 
-      - name: Surface more compiler errors as annotations
+      - name: Surface more compiler errors as annotations (1)
         if: failure()
         run: |
           [ -f errors.txt ] || exit 0
-          tail -n +9 errors.txt | head -8 | while IFS= read -r line; do echo "::error::${line}"; done
+          sed -n '9,16p' errors.txt | while IFS= read -r line; do echo "::error::${line}"; done
+
+      - name: Surface more compiler errors as annotations (2)
+        if: failure()
+        run: |
+          [ -f errors.txt ] || exit 0
+          sed -n '17,24p' errors.txt | while IFS= read -r line; do echo "::error::${line}"; done
+
+      - name: Surface more compiler errors as annotations (3)
+        if: failure()
+        run: |
+          [ -f errors.txt ] || exit 0
+          sed -n '25,32p' errors.txt | while IFS= read -r line; do echo "::error::${line}"; done
 
       - name: Upload the build log
         if: always()

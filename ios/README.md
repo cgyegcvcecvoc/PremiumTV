@@ -203,9 +203,10 @@ cd ios && xcodebuild -scheme PremiumTV -destination 'generic/platform=iOS Simula
 ```
 
 No signing, no secrets. The log and the built `.app` are uploaded as artifacts.
-A push runs it for `ios/**`, `VERSION` and the workflow itself; a pull request
-also runs it when a published playlist changes, because that is when the ATS
-block can go stale.
+A push to `main` runs it for `ios/**`, `VERSION` and the workflow itself; every
+pull request runs it, also when a published playlist changes, because that is
+when the ATS block can go stale. One run per pull request on purpose: a macOS
+runner is the scarcest thing this repository asks for.
 
 ## Verifying playback in the simulator
 
