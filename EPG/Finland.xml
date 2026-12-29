@@ -3,6 +3,10 @@
   <channel id="nx-5-minute-craft.fi">
     <display-name>5-Minute Craft</display-name>
   </channel>
+  <channel id="premiumtv.finland.tlc">
+    <display-name>TLC</display-name>
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/tlc-uk.png" />
+  </channel>
   <channel id="TLCFinland.fi">
     <display-name>TLC Finland</display-name>
     <icon src="https://i.imgur.com/0d5hP3A.png" />
@@ -18,8 +22,19 @@
     <display-name>Eveo (720p) [Not 24/7]</display-name>
     <icon src="https://i.imgur.com/fFIq7tY.png" />
   </channel>
+  <channel id="premiumtv.finland.frii">
+    <display-name>Frii</display-name>
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/nordic/finland/frii-fi.png" />
+  </channel>
   <channel id="nx-ghost.fi">
     <display-name>Ghost</display-name>
+  </channel>
+  <channel id="Hero.fi@SD">
+    <display-name>Hero</display-name>
+    <display-name>FI - Hero</display-name>
+    <display-name>Hero.fi</display-name>
+    <display-name>Hero (Backup 1)</display-name>
+    <icon src="https://iptv-epg.org/images/C3mXY40vxWP9uhB5mfJROi4ZCnN_qLH4aIkOWqp96VXzaXMWm-0oZLqbG83rrHArq_zP7757krIXYIM9tzJl-HJ7tfi9qt1hSwnl3O_V" />
   </channel>
   <channel id="Jim.fi@SD">
     <display-name>Jim</display-name>
@@ -31,7 +46,7 @@
   <channel id="premiumtv.finland.kutonen">
     <display-name>Kutonen</display-name>
     <display-name>Kutonen (Backup 1)</display-name>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/6%27eren_%26_Kutonen_Logo_2024.svg/1200px-6%27eren_%26_Kutonen_Logo_2024.svg.png" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/nordic/finland/kutonen-fi.png" />
   </channel>
   <channel id="Liv.fi@SD">
     <display-name>Liv</display-name>
@@ -78,6 +93,7 @@
   </channel>
   <channel id="STARChannel.fi@SD">
     <display-name>STAR Channel (720p)</display-name>
+    <display-name>STAR Channel (Backup 1)</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png" />
   </channel>
   <channel id="StarChannel.fi">
@@ -90,7 +106,7 @@
   </channel>
   <channel id="premiumtv.finland.tv5">
     <display-name>TV5</display-name>
-    <icon src="https://static.wikia.nocookie.net/logopedia/images/7/72/Kanal_5_TV5_2024.svg/revision/latest?cb=20240115083428" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/nordic/finland/tv5-fi.png" />
   </channel>
   <channel id="TV5.fi">
     <display-name>TV5 Finland</display-name>
@@ -98,18 +114,9 @@
     <display-name>TV5.fi</display-name>
     <icon src="https://iptv-epg.org/images/VL9Li-leVX_nsayDpdXriIauh8juO-ZYJwY1ik6ZdpuPOJ_sCGEYWNhpK-CJX2DaGiJc0ahbeFXm1D3cSoJbQ9l9YTEqkbyM2T2RR3w" />
   </channel>
-  <channel id="premiumtv.finland.viaplay_tv">
-    <display-name>Viaplay TV</display-name>
-    <display-name>Viaplay TV+ [NL]</display-name>
-    <display-name>481075</display-name>
-    <display-name>Viaplay TV [NL]</display-name>
-    <display-name>481079</display-name>
-    <display-name>Viaplay TV (Backup 1)</display-name>
-    <icon src="https://epg.pw/media/images/epg/2025/11/22/20251122021332397258_67.png" />
-  </channel>
   <channel id="premiumtv.finland.yle_teema_fam">
     <display-name>Yle Teema &amp; Fam</display-name>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Yle_Teema_%26_Fem.svg/1200px-Yle_Teema_%26_Fem.svg.png" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/nordic/finland/yle-teema-fem-fi.png" />
   </channel>
   <channel id="YleTeemaFem.fi@SD">
     <display-name>Yle Teema &amp; Fem (1080p) [Not 24/7]</display-name>
@@ -171,69 +178,461 @@
     <display-name>Nopola News (1080p) [Not 24/7]</display-name>
     <icon src="https://i.imgur.com/vDoQaGl.png" />
   </channel>
-  <channel id="Hero.fi@SD">
-    <display-name>Hero (720p) [Not 24/7]</display-name>
-    <display-name>FI - Hero</display-name>
-    <display-name>Hero.fi</display-name>
-    <display-name>Hero (Backup 1)</display-name>
-    <icon src="https://iptv-epg.org/images/C3mXY40vxWP9uhB5mfJROi4ZCnN_qLH4aIkOWqp96VXzaXMWm-0oZLqbG83rrHArq_zP7757krIXYIM9tzJl-HJ7tfi9qt1hSwnl3O_V" />
-  </channel>
-  <programme start="20261229131500 +0000" stop="20261229141500 +0000" channel="Jim.fi@SD">
-    <title>Transportation</title>
-    <sub-title>Ice Warriors</sub-title>
-    <desc>Jääsoturit. Lumenauraustiimi paiskii töitä Eielsonin lentotukikohdassa, NOAA:n tutkijat lentävät hurrikaaniin, helikopterilupakirjaa tavoitteleva Laura kamppailee tuulessa ja Everts Airin uusi lentokone lennetään Englannista Alaskaan. Amerikkalainen realitysarja.</desc>
-    <category lang="en">Documentary</category>
-    <category lang="en">Ice Airport Alaska</category>
-    <episode-num system="onscreen">S4 E6</episode-num>
-    <credits>Adam Boyle
-    
-      <director>Richie Carr</director>
-      <director>Adam Boyle</director>
-    </credits>
-    <date>2023</date>
-  </programme>
-  <programme start="20261229141500 +0000" stop="20261229144500 +0000" channel="Jim.fi@SD">
-    <title>Suomen Tulli</title>
-    <desc>Suskin ja Mikan koirat Dani ja Jörö ovat tänäänkin leikkikentällään postitullissa, josta tulee löytöjä usein. Terminaalissa on matkustaja, jonka reitti on kaikkea muuta kuin tavallinen. Kotimainen dokumentaarinen sarja.</desc>
-    <category lang="en">Finnish</category>
-    <category lang="en">Documentary</category>
-    <category lang="en">Suomen Tulli</category>
-    <episode-num system="onscreen">S1 E11</episode-num>
-    <credits>Harri Kärkkäinen
-    
-      <actor>Johanna Velling</actor>
-      <actor>Harri Kärkkäinen</actor>
-    </credits>
-    <date>2016</date>
-  </programme>
-  <programme start="20261229144500 +0000" stop="20261229151500 +0000" channel="Jim.fi@SD">
-    <title>Suomen Tulli</title>
-    <desc>Kauden viimeisessä jaksossa automatkustajalta Viron-laivalla löytyy salakuljetuskätkö vararenkaasta. Tapausta tutkitaan törkeänä huumausainerikoksena, josta maksimirangaistus on 10 vuotta ehdotonta vankeutta. Kotimainen dokumentaarinen sarja.</desc>
-    <category lang="en">Finnish</category>
-    <category lang="en">Documentary</category>
-    <category lang="en">Suomen Tulli</category>
-    <episode-num system="onscreen">S1 E12</episode-num>
-    <credits>Harri Kärkkäinen
-    
-      <actor>Johanna Velling</actor>
-      <actor>Harri Kärkkäinen</actor>
-    </credits>
-    <date>2016</date>
-  </programme>
-  <programme start="20261229151500 +0000" stop="20261229161000 +0000" channel="Jim.fi@SD">
-    <title>Burgerimiehet Välimerellä</title>
-    <sub-title>Kinkusta kiinni ja puita</sub-title>
-    <desc>Burgerimiehet Akseli Herlevi ja Ossi Lahtinen nostavat taas ankkurin ja purjehtivat tällä kertaa suurelle lihapatojen löytöretkelle Välimeren vanhoihin kulttuurimaisemiin. Grand Tourin alkupalat nautitaan Portugalissa, Espanjassa ja Marokossa. Afrikan taivaan alta singahdetaan Etelä-Ranskan kautta Italiaan ja sieltä hyvin marmoroituneina Kreikkaan ja Turkkiin. Välimerellinen ruokavalio on tunnetusti erittäin terveellistä, joten kaikki syödään mitä vastaan tulee ja loput kokataan itse.</desc>
+  <programme start="20261229160000 +0000" stop="20261229170000 +0000" channel="Hero.fi@SD">
+    <title>Rata auki</title>
+    <sub-title>Huippu-urheilun huipulla</sub-title>
+    <desc>Suur-Hollola kokoaa raviurheilun huiput Lahteen. Hannu valmistautuu puolustamaan asemiaan Tapion janotessa menestystä kotikisassaan. Milla tavoittelee uransa ensimmäistä Monte Tähti -voittoa ja Teemulle aukeaa vihdoin mahdollisuus näyttää taitonsa. Raviurheilun vaatimustaso ja kilpailun armottomuus näyttäytyvät raadollisimmillaan.</desc>
     <category lang="en">Finnish</category>
     <category lang="en">Reality TV</category>
     <category lang="en">Entertainment</category>
     <episode-num system="onscreen">S1 E2</episode-num>
-    <credits>Ossi Lahtinen
+    <date>2026</date>
+  </programme>
+  <programme start="20261229170000 +0000" stop="20261229180500 +0000" channel="Hero.fi@SD">
+    <title>Maailman salatuimmat hotellit</title>
+    <sub-title>Episode 2</sub-title>
+    <desc>Katseilta piilossa. Yllättäviä luksusmajoituksia kätkeytyy sukellusveneeseen irlantilaisen joen rantaan ja konttirakennelmaan Australian takamailla. Luksushotelli keskellä aavikkoa Abu Dhabin lähellä vaalii beduiininen vieraanvaraisia perinteitä. Piilopaikkoja löytyy myös peililasin takaa Norjasta ja puunlatvuksista Englannissa. Englantilainen lifestyleohjelma.</desc>
+    <category lang="en">Education</category>
+    <category lang="en">Documentary</category>
+    <category lang="en">World's Most Secret Hotels</category>
+    <episode-num system="onscreen">S2 E2</episode-num>
+    <credits>Jacques Nel
     
-      <actor>Akseli Herlevi</actor>
-      <actor>Ossi Lahtinen</actor>
+      <director>Fergus Thom</director>
+      <director>Jacques Nel</director>
     </credits>
-    <date>2024</date>
+    <date>2025</date>
+  </programme>
+  <programme start="20261229180500 +0000" stop="20261229190000 +0000" channel="Hero.fi@SD">
+    <title>Kuppilat kuntoon, Gordon Ramsay!</title>
+    <sub-title>Simmer Down</sub-title>
+    <desc>Leikin loppu. Simmer Down -ravintolan omistaja on palanut täysin loppuun vaimon lähdettyä. Gordon päättää yrittää auttaa, vaikka ravintolan henkilökunta ei ota häntä iloiten vastaan. Saako Gordon ravintolan pelastettua? Entä omistajan avioliiton? Amerikkalainen realitysarja.</desc>
+    <category lang="en">Reality TV</category>
+    <category lang="en">Entertainment</category>
+    <category lang="en">Kitchen Nightmares</category>
+    <episode-num system="onscreen">S9 E11</episode-num>
+    <credits>Jay Hunter
+    
+      <director>Jay Hunter</director>
+    </credits>
+    <date>2025</date>
+  </programme>
+  <programme start="20261229190000 +0000" stop="20261229200000 +0000" channel="Hero.fi@SD">
+    <title>Kummeli esittää: Kontio &amp; Parmas</title>
+    <sub-title>Eläkepommi</sub-title>
+    <desc>Valkeakosken perustukset järkkyvät, kun yhteisöä ravistelevat voimanaiset ja murha. Kotimainen draamakomedia.</desc>
+    <category lang="en">Finnish</category>
+    <category lang="en">Comedy</category>
+    <episode-num system="onscreen">S4 E1</episode-num>
+    <credits>Linda Wiklund
+    
+      <actor>Heikki Silvennoinen</actor>
+      <actor>Elsa Saisio</actor>
+      <actor>Mari Perankoski</actor>
+      <actor>Linda Wiklund</actor>
+    </credits>
+    <date>2021</date>
+  </programme>
+  <programme start="20261229200000 +0000" stop="20261229203000 +0000" channel="Hero.fi@SD">
+    <title>Poliisit</title>
+    <sub-title>Helsingin vilkas kesäyö</sub-title>
+    <desc>Helsingin vilkas kesäyö. Vaikka kesäyö on vilkas, partioita laulattaa. Pahoinpitelyn osapuolet eivät halua selvittää tilannetta ja ex-pariskunta tarvitsee ohjeistusta. Huolimattomat mopoilijat ja hurjastelijat työllistävät poliisia.\n Kotimainen realitysarja.</desc>
+    <category lang="en">Finnish</category>
+    <category lang="en">Documentary</category>
+    <episode-num system="onscreen">S10 E21</episode-num>
+    <credits>Marja Halonen
+    
+      <director>Anna Taipale</director>
+      <director>Marja Halonen</director>
+    </credits>
+    <date>2017</date>
+  </programme>
+  <programme start="20261229203000 +0000" stop="20261229210000 +0000" channel="Hero.fi@SD">
+    <title>Poliisit</title>
+    <sub-title>Nuorison menoa Porvoossa</sub-title>
+    <desc>Nuorison menoa Porvoossa. Nuoret nauttivat loman alusta. Epämääräinen tarina hakatusta miehestä työllistää partiota. Eksynyt vanhus aiheuttaa monipartiotehtävän, mutta hukassa taitaa olla myös poliisi. \n Kotimainen realitysarja.</desc>
+    <category lang="en">Finnish</category>
+    <category lang="en">Documentary</category>
+    <episode-num system="onscreen">S10 E22</episode-num>
+    <credits>Marja Halonen
+    
+      <director>Anna Taipale</director>
+      <director>Marja Halonen</director>
+    </credits>
+    <date>2017</date>
+  </programme>
+  <programme start="20261229210000 +0000" stop="20261229220000 +0000" channel="Hero.fi@SD">
+    <title>Arman Pohjantähden alla</title>
+    <sub-title>Suviseurat</sub-title>
+    <desc>Arman Pohjantähden alla on Arman Alizadin uusi dokumenttisarja Suomesta ja suomalaisuudesta. 10-osainen sarja on läpileikkaus suomalaiseen yhteiskuntaan ja aiheisiin, jotka puhuttavat ja pelottavat. Alizad haluaa kohdata silmästä silmään sen, miltä moni muu sulkee silmänsä. Jaksojen teemat ovat: rikos ja rangaistus, asunnottomuus, cannonball, päihderiippuvuus,vanhustyö, oikeus ja kohtuus, turvapaikanhakijat, puolustusvoimat, ravinto ja suomalaisuus.</desc>
+    <category lang="en">Finnish</category>
+    <category lang="en">Documentary</category>
+    <episode-num system="onscreen">S2 E5</episode-num>
+    <credits>Arman Alizad
+    
+      <actor>Arman Alizad</actor>
+    </credits>
+    <date>2016</date>
+  </programme>
+  <programme start="20261229220000 +0000" stop="20261229223500 +0000" channel="Hero.fi@SD">
+    <title>Paratiisihotelli Ruotsi 2.0</title>
+    <sub-title>Mitä kuvun alta paljastuu?</sub-title>
+    <desc>Mitä kuvun alta paljastuu?. Kupuseremonian alla hotellissa vallitsee yksimielisyys siitä, kenen kuva kuvun alla on, mutta yksi kilpailijoista yllättää valinnallaan kaikki. Luottamus on sen jälkeen koetuksella. Ruotsalainen realitysarja.</desc>
+    <category lang="en">Nordic</category>
+    <category lang="en">Reality TV</category>
+    <category lang="en">Entertainment</category>
+    <episode-num system="onscreen">S2 E3</episode-num>
+    <date>2023</date>
+  </programme>
+  <programme start="20261229223500 +0000" stop="20261229231500 +0000" channel="Hero.fi@SD">
+    <title>Paratiisihotelli Ruotsi 2.0</title>
+    <sub-title>Vallanpitäjien päätös</sub-title>
+    <desc>Vallanpitäjien päätös. Vallanpitäjät päättävät yhden kilpailijan kohtalon. Illalla on vuorossa kauden ensimmäinen pariseremonia, jonka alla juonittelu käy kiivaana. Ruotsalainen realitysarja.</desc>
+    <category lang="en">Nordic</category>
+    <category lang="en">Reality TV</category>
+    <category lang="en">Entertainment</category>
+    <episode-num system="onscreen">S2 E4</episode-num>
+    <date>2023</date>
+  </programme>
+  <programme start="20261229231500 +0000" stop="20261230031500 +0000" channel="Hero.fi@SD">
+    <title>Airing Break</title>
+    <desc>The channel is currently not airing.</desc>
+    <category lang="en">Unclassified</category>
+    <category lang="en">Non-recordables</category>
+  </programme>
+  <programme start="20261230031500 +0000" stop="20261230060000 +0000" channel="Hero.fi@SD">
+    <title>Airing Break</title>
+    <desc>The channel is currently not airing.</desc>
+    <category lang="en">Unclassified</category>
+    <category lang="en">Non-recordables</category>
+  </programme>
+  <programme start="20261230060000 +0000" stop="20261230100000 +0000" channel="Hero.fi@SD">
+    <title>Airing Break</title>
+    <desc>The channel is currently not airing.</desc>
+    <category lang="en">Unclassified</category>
+    <category lang="en">Non-recordables</category>
+  </programme>
+  <programme start="20261230100000 +0000" stop="20261230140000 +0000" channel="Hero.fi@SD">
+    <title>Airing Break</title>
+    <desc>The channel is currently not airing.</desc>
+    <category lang="en">Unclassified</category>
+    <category lang="en">Non-recordables</category>
+  </programme>
+  <programme start="20261230140000 +0000" stop="20261230140500 +0000" channel="Hero.fi@SD">
+    <title>Airing Break</title>
+    <desc>The channel is currently not airing.</desc>
+    <category lang="en">Unclassified</category>
+    <category lang="en">Non-recordables</category>
+  </programme>
+  <programme start="20261230140500 +0000" stop="20261230150000 +0000" channel="Hero.fi@SD">
+    <title>MasterChef Australia</title>
+    <sub-title>Episode 19</sub-title>
+    <desc>Kaalihaaste. Rosheen Kaul saapuu emännöimään painetestiä, jossa kilpailijoiden täytyy onnistua tekemään hänen kuuluisa kaaliannoksensa kolmessa tunnissa. Heikoiten pärjännyt kilpailija joutuu jättämään keittiön. Australialainen viihdeohjelma.</desc>
+    <category lang="en">Reality TV</category>
+    <category lang="en">Entertainment</category>
+    <category lang="en">MasterChef Australia</category>
+    <episode-num system="onscreen">S18 E19</episode-num>
+    <credits>Michael Venables
+    
+      <director>Michael Venables</director>
+    </credits>
+    <date>2026</date>
+  </programme>
+  <programme start="20261230150000 +0000" stop="20261230160000 +0000" channel="Hero.fi@SD">
+    <title>Raharemontti</title>
+    <sub-title>Velkaloukku</sub-title>
+    <desc>Velkaloukku. Johanna on pahassa velkakierteessä, joka on vienyt hänet ulosottoon. Masennustausta vaikuttaa Johannan ostoskäyttäytymiseen ja hänen heikkoutenaan ovat kirpputorit. Johannan toive on saada velkaantumiselle loppu ja taloudelle uusi suunta. Keinoja tämän toteuttamiseen etsitään talouden asiantuntija Joni Rintamaan ja juontaja Jaana Pelkosen avulla.</desc>
+    <category lang="en">Finnish</category>
+    <category lang="en">Reality TV</category>
+    <category lang="en">Entertainment</category>
+    <episode-num system="onscreen">S2 E7</episode-num>
+    <date>2025</date>
+  </programme>
+  <programme start="20261230160000 +0000" stop="20261230170000 +0000" channel="Hero.fi@SD">
+    <title>Rata auki</title>
+    <sub-title>Juuret pitävät pystyssä</sub-title>
+    <desc>Jämsän perinteiset kesäravit johdattavat päähenkilöt takaisin juurilleen. Hannu palaa lapsuudenmaisemiinsa perheensä luo. Milla pohtii suhdettaan äitinsä perintöön Tapion tarkastellessa omaa pitkää uraansa. Teemu valmistautuu tärkeään näytönpaikkaan.</desc>
+    <category lang="en">Finnish</category>
+    <category lang="en">Reality TV</category>
+    <category lang="en">Entertainment</category>
+    <episode-num system="onscreen">S1 E3</episode-num>
+    <date>2026</date>
+  </programme>
+  <programme start="20261230170000 +0000" stop="20261230180000 +0000" channel="Hero.fi@SD">
+    <title>Maailman salatuimmat hotellit</title>
+    <sub-title>Episode 3</sub-title>
+    <desc>Yksinäisyyden luksusta. Entisaikojen vankilassa Cornwallissa majoitutaan nykyään vapaaehtoisesti, koska paikka toimii luksushotellina. Nykyihmiselle yksinäisyys on luksusta, ja siitä voi nauttia Walesin maaseudulla järven rannalla tai majakkasaarella Ruotsissa. Eteläafrikkalaisessa vuoristohotellissa ja sademetsän kätköissä Australiassa voi kokea olevansa osa luontoa. Englantilainen lifestyleohjelma.</desc>
+    <category lang="en">Education</category>
+    <category lang="en">Documentary</category>
+    <category lang="en">World's Most Secret Hotels</category>
+    <episode-num system="onscreen">S2 E3</episode-num>
+    <credits>Jacques Nel
+    
+      <director>Fergus Thom</director>
+      <director>Jacques Nel</director>
+    </credits>
+    <date>2025</date>
+  </programme>
+  <programme start="20261230180000 +0000" stop="20261230190000 +0000" channel="Hero.fi@SD">
+    <title>Michelin-kokkien keittiöissä</title>
+    <sub-title>Alex Dilling</sub-title>
+    <desc>Alex Dilling. Lontoolaisen Hotel Café Royalin keittiömestari Alex Dilling esittelee kaksi nimikkoannostaan, joista toinen nojaa ranskalaiseen ja toinen hieman yllättäen amerikkalaiseen keittiöön. Kanadalainen ruokareality.</desc>
+    <category lang="en">Cookery</category>
+    <category lang="en">Lifestyle</category>
+    <category lang="en">Into the Kitchen</category>
+    <episode-num system="onscreen">S1 E1</episode-num>
+    <credits>Tadeusz Kolodziejczyk
+    
+      <director>Tadeusz Kolodziejczyk</director>
+    </credits>
+    <date>2025</date>
+  </programme>
+  <programme start="20261230190000 +0000" stop="20261230195500 +0000" channel="Hero.fi@SD">
+    <title>Kummeli esittää: Kontio &amp; Parmas</title>
+    <sub-title>Saija, Valkeakosken Platon</sub-title>
+    <desc>Ruudun alkuperäissarjojen tarjonta sai näyttävän lisäyksen, kun legendaarisesta Kummeli-sketsiryhmästä tutut koomikot toivat uuden sarjansa Ruutuun. Kummeli esittää: Kontio &amp; Parmas on hulvaton draamakomedia Valkeakosken poliisilaitoksen arjesta. Sarjan tekijöinä ja rooleissa nähdään Kummelista tutut koomikot Heikki Silvennoinen, Timo Kahilainen, Heikki Vihinen ja Heikki Hela.</desc>
+    <category lang="en">Finnish</category>
+    <category lang="en">Comedy</category>
+    <episode-num system="onscreen">S4 E2</episode-num>
+    <credits>Linda Wiklund
+    
+      <actor>Heikki Silvennoinen</actor>
+      <actor>Elsa Saisio</actor>
+      <actor>Mari Perankoski</actor>
+      <actor>Linda Wiklund</actor>
+    </credits>
+    <date>2021</date>
+  </programme>
+  <programme start="20261230195500 +0000" stop="20261230200000 +0000" channel="Hero.fi@SD">
+    <title>Tulossa: Pelkokerroin - Kauhujen Kartano</title>
+    <desc>Tulossa Nelonen Median kanavilla. Kotimainen ohjelma.</desc>
+    <category lang="en">Finnish</category>
+    <category lang="en">Other</category>
+    <category lang="en">Entertainment</category>
+    <date>2026</date>
+  </programme>
+  <programme start="20261230200000 +0000" stop="20261230203000 +0000" channel="Hero.fi@SD">
+    <title>Poliisit</title>
+    <sub-title>Kielimuuria Helsingissä</sub-title>
+    <desc>Kielimuuria Helsingissä. Söderit suuntaavat jumppatuokion kautta kiireiseen työvuoroon. Partio kohtaa kielimuurin leiriytyjiä jututtaessaan. Aamuyöllä tappelut työllistävät kaupungilla.\n Kotimainen realitysarja.</desc>
+    <category lang="en">Finnish</category>
+    <category lang="en">Documentary</category>
+    <episode-num system="onscreen">S10 E23</episode-num>
+    <credits>Marja Halonen
+    
+      <director>Anna Taipale</director>
+      <director>Marja Halonen</director>
+    </credits>
+    <date>2017</date>
+  </programme>
+  <programme start="20261230203000 +0000" stop="20261230210000 +0000" channel="Hero.fi@SD">
+    <title>Poliisit</title>
+    <sub-title>Tulipalo Joensuussa</sub-title>
+    <desc>Tulipalo Joensuussa. Miika haastaa Ollin otteluun, jonka lopputulos yllättää kaikki. Karkuun lähteneen mopon omistaja selvitetään sherlockmaisella päättelyllä. Aamuyöllä suuri rakennus loimuaa tulessa\n Kotimainen realitysarja.</desc>
+    <category lang="en">Finnish</category>
+    <category lang="en">Documentary</category>
+    <episode-num system="onscreen">S10 E24</episode-num>
+    <credits>Marja Halonen
+    
+      <director>Anna Taipale</director>
+      <director>Marja Halonen</director>
+    </credits>
+    <date>2017</date>
+  </programme>
+  <programme start="20261230210000 +0000" stop="20261230220000 +0000" channel="Hero.fi@SD">
+    <title>Arman Pohjantähden alla</title>
+    <sub-title>Metsästys</sub-title>
+    <desc>Arman Pohjantähden alla on Arman Alizadin uusi dokumenttisarja Suomesta ja suomalaisuudesta. 10-osainen sarja on läpileikkaus suomalaiseen yhteiskuntaan ja aiheisiin, jotka puhuttavat ja pelottavat. Alizad haluaa kohdata silmästä silmään sen, miltä moni muu sulkee silmänsä. Jaksojen teemat ovat: rikos ja rangaistus, asunnottomuus, cannonball, päihderiippuvuus,vanhustyö, oikeus ja kohtuus, turvapaikanhakijat, puolustusvoimat, ravinto ja suomalaisuus.</desc>
+    <category lang="en">Finnish</category>
+    <category lang="en">Documentary</category>
+    <episode-num system="onscreen">S2 E6</episode-num>
+    <credits>Arman Alizad
+    
+      <actor>Arman Alizad</actor>
+    </credits>
+    <date>2016</date>
+  </programme>
+  <programme start="20261230220000 +0000" stop="20261230223500 +0000" channel="Hero.fi@SD">
+    <title>Paratiisihotelli Ruotsi 2.0</title>
+    <sub-title>Tervetuloa kauhutivoliin</sub-title>
+    <desc>Tervetuloa kauhutivoliin. Paratiisi muuttuu kauhutivoliksi. Pariseremonian tuolit ratkaistaan kauhupyörällä, ja hotelliin saapuu kauhistuttava klovni, joka säikäyttää yhden asukkaista pahanpäiväisesti. Ruotsalainen realitysarja.</desc>
+    <category lang="en">Nordic</category>
+    <category lang="en">Reality TV</category>
+    <category lang="en">Entertainment</category>
+    <episode-num system="onscreen">S2 E5</episode-num>
+    <date>2023</date>
+  </programme>
+  <programme start="20261230223500 +0000" stop="20261230231500 +0000" channel="Hero.fi@SD">
+    <title>Paratiisihotelli Ruotsi 2.0</title>
+    <sub-title>Huono pila</sub-title>
+    <desc>Huono pila. Klovni nappaa yhden suklaalevyistä, ja muutama asukas päättää kostaa sen pienellä pilalla. Jälkimainingeissa tunteet ovat pinnassa, ja selviteltävää jää seuraavaan aamuunkin. Ruotsalainen realitysarja.</desc>
+    <category lang="en">Nordic</category>
+    <category lang="en">Reality TV</category>
+    <category lang="en">Entertainment</category>
+    <episode-num system="onscreen">S2 E6</episode-num>
+    <date>2023</date>
+  </programme>
+  <programme start="20261230231500 +0000" stop="20261231031500 +0000" channel="Hero.fi@SD">
+    <title>Airing Break</title>
+    <desc>The channel is currently not airing.</desc>
+    <category lang="en">Unclassified</category>
+    <category lang="en">Non-recordables</category>
+  </programme>
+  <programme start="20261231031500 +0000" stop="20261231060000 +0000" channel="Hero.fi@SD">
+    <title>Airing Break</title>
+    <desc>The channel is currently not airing.</desc>
+    <category lang="en">Unclassified</category>
+    <category lang="en">Non-recordables</category>
+  </programme>
+  <programme start="20261231060000 +0000" stop="20261231100000 +0000" channel="Hero.fi@SD">
+    <title>Airing Break</title>
+    <desc>The channel is currently not airing.</desc>
+    <category lang="en">Unclassified</category>
+    <category lang="en">Non-recordables</category>
+  </programme>
+  <programme start="20261231100000 +0000" stop="20261231135500 +0000" channel="Hero.fi@SD">
+    <title>Airing Break</title>
+    <desc>The channel is currently not airing.</desc>
+    <category lang="en">Unclassified</category>
+    <category lang="en">Non-recordables</category>
+  </programme>
+  <programme start="20261231135500 +0000" stop="20261231150000 +0000" channel="Hero.fi@SD">
+    <title>MasterChef Australia</title>
+    <sub-title>Episode 20</sub-title>
+    <desc>Höyry hurmaa. Sometähti ja ravintoloitsija Vincent Yeow Lim saapuu vierailevaksi tuomariksi koskemattomuushaasteeseen. Hän haluaa nähdä höyryn nousevan, eli kilpailijat pääsevät tutustumaan höyrytyksen saloihin. Haasteen kaksi parasta saa koskemattomuuden. Australialainen viihdeohjelma.</desc>
+    <category lang="en">Reality TV</category>
+    <category lang="en">Entertainment</category>
+    <category lang="en">MasterChef Australia</category>
+    <episode-num system="onscreen">S18 E20</episode-num>
+    <credits>Michael Venables
+    
+      <director>Michael Venables</director>
+    </credits>
+    <date>2026</date>
+  </programme>
+  <programme start="20261231150000 +0000" stop="20261231160000 +0000" channel="Hero.fi@SD">
+    <title>Raharemontti</title>
+    <sub-title>Perheen pelastaja</sub-title>
+    <desc>Perheen pelastaja. Tiina tuntee häpeää taloustilanteestaan, sillä hän otti pakkotilanteessa kalliin lainan perheensä hyväksi. Vesivahinko ja auton moottoririkko kärjistivät rahaongelmat ja Tiina pelkää miten hänen ja lasten käy. Ratkaisuja tilanteeseen etsivät juontaja Jaana Pelkonen, talousasiantuntija Joni Rintamaa sekä psykologi Karoliina Mellanen.</desc>
+    <category lang="en">Finnish</category>
+    <category lang="en">Reality TV</category>
+    <category lang="en">Entertainment</category>
+    <episode-num system="onscreen">S2 E8</episode-num>
+    <date>2025</date>
+  </programme>
+  <programme start="20261231160000 +0000" stop="20261231170000 +0000" channel="Hero.fi@SD">
+    <title>Rata auki</title>
+    <sub-title>Kuninkuuden kynnyksellä</sub-title>
+    <desc>Ravikesä lähestyy huipennustaan. Vermon keskiviikkoravit ja Mikkelin St Michel tarjoavat viimeiset mahdollisuudet hioa kuntoa ennen Kuninkuusraveja. Teemu saa Ninalta uuden mahdollisuuden. Hevosten hoito, valmistautuminen ja ratkaisevat\nkilpailut nostavat paineita entisestään. Kaikki tietävät, että pian koittaa hetki johon koko kausi huipentuu.</desc>
+    <category lang="en">Finnish</category>
+    <category lang="en">Reality TV</category>
+    <category lang="en">Entertainment</category>
+    <episode-num system="onscreen">S1 E4</episode-num>
+    <date>2026</date>
+  </programme>
+  <programme start="20261231170000 +0000" stop="20261231180000 +0000" channel="Hero.fi@SD">
+    <title>Maailman salatuimmat hotellit</title>
+    <sub-title>Episode 4</sub-title>
+    <desc>Elämyksiä etsimässä. Nykymatkailijat hakevat lomakohteiltaan elämyksiä. Niitä tarjoavat majakkahotelli Kanariansaarilla, moderni mestariteos Meksikossa ja kelluva pakopaikka Englannin maaseudulla. Historiallisia elämyksiä voi hakea keskiaikaisesta majatalosta Ryessa tai vanhasta loistohotellista Alpeilla. Englantilainen lifestyleohjelma.</desc>
+    <category lang="en">Education</category>
+    <category lang="en">Documentary</category>
+    <category lang="en">World's Most Secret Hotels</category>
+    <episode-num system="onscreen">S2 E4</episode-num>
+    <credits>Jacques Nel
+    
+      <director>Fergus Thom</director>
+      <director>Jacques Nel</director>
+    </credits>
+    <date>2025</date>
+  </programme>
+  <programme start="20261231180000 +0000" stop="20261231190000 +0000" channel="Hero.fi@SD">
+    <title>Michelin-kokkien keittiöissä</title>
+    <sub-title>Ambition</sub-title>
+    <desc>Kirk Westaway. Singaporessa toimiva keittiömestari Kirk Westaway tekee brittiläistyylistä ruokaa modernilla otteella. Singaporelaisittain eksoottinen linja on saanut osakseen paljon ihailua sekä kaksi Michelin-tähteä. Kanadalainen ruokareality.</desc>
+    <category lang="en">Cookery</category>
+    <category lang="en">Lifestyle</category>
+    <category lang="en">Into the Kitchen</category>
+    <episode-num system="onscreen">S1 E2</episode-num>
+    <credits>Tadeusz Kolodziejczyk
+    
+      <director>Tadeusz Kolodziejczyk</director>
+    </credits>
+    <date>2025</date>
+  </programme>
+  <programme start="20261231190000 +0000" stop="20261231190500 +0000" channel="Hero.fi@SD">
+    <title>Tulossa: Pelkokerroin - Kauhujen Kartano</title>
+    <desc>Tulossa Nelonen Median kanavilla. Kotimainen ohjelma.</desc>
+    <category lang="en">Finnish</category>
+    <category lang="en">Other</category>
+    <category lang="en">Entertainment</category>
+    <date>2026</date>
+  </programme>
+  <programme start="20261231190500 +0000" stop="20261231200000 +0000" channel="Hero.fi@SD">
+    <title>Kummeli esittää: Kontio &amp; Parmas</title>
+    <sub-title>Keke tulee Koskiin</sub-title>
+    <desc>Tasa-arvovaltuutettu Keijo-Sinikka Kahvipannu-Varsiselleri saapuu sekavaan tilanteeseen. Kotimainen draamakomedia.</desc>
+    <category lang="en">Finnish</category>
+    <category lang="en">Comedy</category>
+    <episode-num system="onscreen">S4 E3</episode-num>
+    <credits>Linda Wiklund
+    
+      <actor>Heikki Silvennoinen</actor>
+      <actor>Elsa Saisio</actor>
+      <actor>Mari Perankoski</actor>
+      <actor>Linda Wiklund</actor>
+    </credits>
+    <date>2021</date>
+  </programme>
+  <programme start="20261231200000 +0000" stop="20261231203000 +0000" channel="Hero.fi@SD">
+    <title>Poliisit</title>
+    <sub-title>Kissavaras liikkeellä Turussa</sub-title>
+    <desc>Kissavaras liikkeellä Turussa. Eero ja Tomas kutsutaan hätiin, kun kissavaras retuuttaa eläintä metsässä. Oudosti ajelevan auton kuljettajalla on oma näkemys partion toimenpiteistä.\n Kotimainen realitysarja.</desc>
+    <category lang="en">Finnish</category>
+    <category lang="en">Documentary</category>
+    <episode-num system="onscreen">S10 E25</episode-num>
+    <credits>Marja Halonen
+    
+      <director>Anna Taipale</director>
+      <director>Marja Halonen</director>
+    </credits>
+    <date>2017</date>
+  </programme>
+  <programme start="20261231203000 +0000" stop="20261231210000 +0000" channel="Hero.fi@SD">
+    <title>Poliisit</title>
+    <sub-title>Takaa-ajo Helsingissä</sub-title>
+    <desc>Takaa-ajo Helsingissä. Moottoripyöräpoliisien vuoro käynnistyy takaa-ajolla. Söderit selvittävät kuolleen kissan mysteeriä. Päihtynyt isä herättää kansalaisten huolen.\n Kotimainen realitysarja.</desc>
+    <category lang="en">Finnish</category>
+    <category lang="en">Documentary</category>
+    <episode-num system="onscreen">S10 E26</episode-num>
+    <credits>Marja Halonen
+    
+      <director>Anna Taipale</director>
+      <director>Marja Halonen</director>
+    </credits>
+    <date>2017</date>
+  </programme>
+  <programme start="20261231210000 +0000" stop="20261231220000 +0000" channel="Hero.fi@SD">
+    <title>Arman Pohjantähden alla</title>
+    <sub-title>Kauneusihanteet</sub-title>
+    <desc>Kauneusihanteet. Kuinka paljon aikaa ja rahaa käytämme ulkonäköön, tai kuinka pitkälle olemme valmiita menemään muiden hyväksynnän ja ihailun eteen? Illan dokumentissa Arman pohtii yhteiskunnan sekä median luomia kauneusihanteita ja niiden vaikutusta minäkuvaamme.\n Kotimainen dokumentaarinen sarja.</desc>
+    <category lang="en">Finnish</category>
+    <category lang="en">Documentary</category>
+    <episode-num system="onscreen">S2 E7</episode-num>
+    <credits>Arman Alizad
+    
+      <actor>Arman Alizad</actor>
+    </credits>
+    <date>2016</date>
+  </programme>
+  <programme start="20261231220000 +0000" stop="20261231224000 +0000" channel="Hero.fi@SD">
+    <title>Paratiisihotelli Ruotsi 2.0</title>
+    <sub-title>Viikatenainen</sub-title>
+    <desc>Uudistunut Ruotsin Paratiisihotelli on täällä! Tästä lähin osallistujat muun muassa nukkuvat omissa yhden hengen sängyissään, pariutua saa sukupuolesta riippumatta ja kaikkien osallistujien tulee olla yli 20-vuotiaita. Ohjelmaa juontaa Tone Sekelius.</desc>
+    <category lang="en">Nordic</category>
+    <category lang="en">Reality TV</category>
+    <category lang="en">Entertainment</category>
+    <episode-num system="onscreen">S2 E7</episode-num>
+    <date>2023</date>
   </programme>
   <programme start="20261229161000 +0000" stop="20261229164000 +0000" channel="Jim.fi@SD">
     <title>Poliisit</title>
@@ -1036,31 +1435,51 @@
     <episode-num system="onscreen">S1 E6</episode-num>
     <date>2026</date>
   </programme>
-  <programme start="20261229140000 +0000" stop="20261229150000 +0000" channel="Liv.fi@SD">
-    <title>Koti koiralle UK</title>
-    <sub-title>Episode 8 of Season 5</sub-title>
-    <desc>Kolmijalkaiselle kaveri. Kolmijalkainen labradorinnoutaja Dave tulee omistajiensa kanssa etsimään uutta kämppistä. Lorraine etsii autistisen poikansa Oliverin kanssa koiraa, josta Oliver saisi luotettavan ystävän. Ex-sotilas Mike kaipaa koiraa viemään ajatuksensa muualle raskaista kokemuksistaan. Englantilainen realitysarja.</desc>
-    <category lang="en">Reality TV</category>
-    <category lang="en">Entertainment</category>
-    <category lang="en">The Dog House</category>
-    <episode-num system="onscreen">S2 E6</episode-num>
-    <credits>Phil Broadhurst
+  <programme start="20261231210000 +0000" stop="20261231213500 +0000" channel="Jim.fi@SD">
+    <title>Ketonen &amp; Myllyrinne</title>
+    <sub-title>Onko sulla toinen nainen?</sub-title>
+    <desc>Legendaarinen sketsisarja Ketonen &amp; Myllyrinne on täynnä yön mustaa huumoria, jossa on jännittävänä lisukkeena piristäviä harmaan sävyjä. Suomalaisen sketsiviihteen pieni suuri mies ja suuri pieni mies samassa ohjelmassa. Pääosissa ja käsikirjoittajina toimivat itseoikeutetusti Kari Ketonen ja Ville Myllyrinne. Sivuosissa nähdään Ria Kataja, Pirjo Lonka ja Panu Vauhkonen. Kotimainen komediasarja.</desc>
+    <category lang="en">Finnish</category>
+    <category lang="en">Comedy</category>
+    <episode-num system="onscreen">S1 E7</episode-num>
+    <credits>Pirjo Lonka
     
-      <director>Jordan Maloy</director>
-      <director>Phil Broadhurst</director>
+      <actor>Ria Kataja</actor>
+      <actor>Panu Vauhkonen</actor>
+      <actor>Kari Ketonen</actor>
+      <actor>Ville Myllyrinne</actor>
+      <actor>Pirjo Lonka</actor>
     </credits>
-    <date>2021</date>
+    <date>2006</date>
   </programme>
-  <programme start="20261229150000 +0000" stop="20261229160000 +0000" channel="Liv.fi@SD">
-    <title>Kiinteistöveljekset: Kohti unelmakotia</title>
-    <sub-title>His Past, Their Future</sub-title>
-    <desc>Menneisyys on tulevaisuus. Erinin ja Tedin käsiin on päätynyt talo, jossa Ted kasvatti lapsensa sittemmin edesmenneen ex-vaimonsa kanssa. Erin pelkää, että kaikki talossa muistuttaa Tedin eksästä, ja pari arpoo myynnin ja remontin välillä. Amerikkalainen lifestyleohjelma.</desc>
+  <programme start="20261231213500 +0000" stop="20261231221000 +0000" channel="Jim.fi@SD">
+    <title>Ketonen &amp; Myllyrinne</title>
+    <sub-title>Ensin valmistut ja sitten bailaat takki auki</sub-title>
+    <desc>Legendaarinen sketsisarja Ketonen &amp; Myllyrinne on täynnä yön mustaa huumoria, jossa on jännittävänä lisukkeena piristäviä harmaan sävyjä. Suomalaisen sketsiviihteen pieni suuri mies ja suuri pieni mies samassa ohjelmassa. Pääosissa ja käsikirjoittajina toimivat itseoikeutetusti Kari Ketonen ja Ville Myllyrinne. Sivuosissa nähdään Ria Kataja, Pirjo Lonka ja Panu Vauhkonen. Kotimainen komediasarja.</desc>
+    <category lang="en">Finnish</category>
+    <category lang="en">Comedy</category>
+    <episode-num system="onscreen">S1 E8</episode-num>
+    <credits>Pirjo Lonka
+    
+      <actor>Ria Kataja</actor>
+      <actor>Panu Vauhkonen</actor>
+      <actor>Kari Ketonen</actor>
+      <actor>Ville Myllyrinne</actor>
+      <actor>Pirjo Lonka</actor>
+    </credits>
+    <date>2006</date>
+  </programme>
+  <programme start="20261231221000 +0000" stop="20261231231000 +0000" channel="Jim.fi@SD">
+    <title>Kuppilat kuntoon, Gordon Ramsay!</title>
+    <sub-title>Wick ‘n Ore Kitchen &amp; Tap</sub-title>
+    <desc>Maltillinen menu. Wick ?n Ore -ravintolan identiteetti on täysin hukassa, ja kokki joutuu raatamaan loputtoman ruokalistan parissa. Ramsay saapuu hätiin, mutta suostuuko jääräpäinen omistaja kuuntelemaan häntä? Amerikkalainen realitysarja.</desc>
     <category lang="en">Reality TV</category>
     <category lang="en">Entertainment</category>
-    <episode-num system="onscreen">S1 E2</episode-num>
-    <credits>Jim MacPherson
+    <category lang="en">Kitchen Nightmares</category>
+    <episode-num system="onscreen">S10 E11</episode-num>
+    <credits>Jay Hunter
     
-      <director>Jim MacPherson</director>
+      <director>Jay Hunter</director>
     </credits>
     <date>2026</date>
   </programme>
@@ -1655,45 +2074,56 @@
     <episode-num system="onscreen">S1 E7</episode-num>
     <date>2026</date>
   </programme>
-  <programme start="20261229140000 +0000" stop="20261229150000 +0000" channel="MTV3.fi@HD">
-    <title>Janne Katajan Uskoisitko?</title>
-    <sub-title>Jehovan todistajat</sub-title>
-    <desc>Millainen on maanpäällinen paratiisi, jota Jehovan todistajat odottavat? Janne Kataja vierailee Betelissä, jossa joukko jäseniä asuu ja tekee vapaaehtoistyötä sanan levittämiseksi.</desc>
+  <programme start="20261231210000 +0000" stop="20261231213500 +0000" channel="Liv.fi@SD">
+    <title>Kumman kaa</title>
+    <sub-title>Rakkautta ilmassa</sub-title>
+    <desc>Kumman kaa -komediasarja valottaa ruotsinopettaja Annen (Heli Sutela) ja kouluterveydenhoitaja Ellun (Minna Koskela) yksityiselämää. Anne ja Ellu työskentelevät samassa koulussa. He viihtyvät parhaiten Ellun terveydenhoitohuoneessa, jossa viettävät välitunnit ja suuren osan tunneistakin. Välillä terveydenhoitohuoneen rauhaa häiritsevät oppilaat, rehtori Aki (Robin Svartström) ja koulukuraattori Tarja (Tiina Pirhonen). Oppilaat yrittävät saada Ellulta hoitoa, Tarja yrittää saada Ellua lopettamaan oppilaiden psykoterapoinnin ja rehtori Aki yrittää saada Annea kursseille, työntekoon ja askartelutalkoisiin. Koulun ulkopuolista ajanviettoa eli ankaraa biletystä ja.</desc>
     <category lang="en">Finnish</category>
-    <category lang="en">Reality TV</category>
-    <category lang="en">Entertainment</category>
-    <episode-num system="onscreen">S1 E2</episode-num>
-    <date>2023</date>
-  </programme>
-  <programme start="20261229150000 +0000" stop="20261229160000 +0000" channel="MTV3.fi@HD">
-    <title>Stadi vs. Lande</title>
-    <sub-title>Julkkis-erikoisjakso</sub-title>
-    <desc>Julkkis-erikoisjaksossa lande miettii, onko Kumpulassa maa- vai kuu-uimala. Stadin puolella päänvaivaa tuottaa tunnettu Esakallio – ja sehän onkin aika keissi! Juontajina Jaakko Saariluoma ja Joonas Nordman.</desc>
-    <category lang="en">Finnish</category>
-    <category lang="en">Entertainment</category>
-    <episode-num system="onscreen">S8 E2</episode-num>
-    <date>2025</date>
-  </programme>
-  <programme start="20261229160000 +0000" stop="20261229163000 +0000" channel="MTV3.fi@HD">
-    <title>Kauniit ja rohkeat (S)</title>
-    <sub-title>Uskomaton uutispommi</sub-title>
-    <desc>Siskonsa toimien suhteen epätoivoinen Brooke kääntyy Billin puoleen. Katie puolestaan pui tapahtunutta Wyattin kanssa. Vaimonsa ja Carterin touhuista tietämätön Finn tivaa uutispommin pudottaneelta Steffyltä syytä salailuun.</desc>
-    <category lang="en">Soap</category>
-    <category lang="en">Drama</category>
-    <category lang="en">The Bold and the Beautiful</category>
-    <episode-num system="onscreen">S2025 E9890</episode-num>
-    <credits>Scott Clifton
+    <category lang="en">Comedy</category>
+    <episode-num system="onscreen">S2 E5</episode-num>
+    <credits>Tiina Pirhonen
     
-      <director>Michael Stich</director>
-      <actor>John McCook</actor>
-      <actor>Katherine Kelly Lang</actor>
-      <actor>Darin Brooks</actor>
-      <actor>Ronn Moss</actor>
-      <actor>Thorsten Kaye</actor>
-      <actor>Susan Flannery</actor>
-      <actor>Scott Clifton</actor>
+      <actor>Heli Sutela</actor>
+      <actor>Minna Koskela</actor>
+      <actor>Ilkka Merivaara</actor>
+      <actor>Robin Svartström</actor>
+      <actor>Tiina Pirhonen</actor>
     </credits>
-    <date>2025</date>
+    <date>2003</date>
+  </programme>
+  <programme start="20261231213500 +0000" stop="20261231220500 +0000" channel="Liv.fi@SD">
+    <title>Kumman kaa</title>
+    <sub-title>Synttärit</sub-title>
+    <desc>Kumman kaa -komediasarja valottaa ruotsinopettaja Annen (Heli Sutela) ja kouluterveydenhoitaja Ellun (Minna Koskela) yksityiselämää. Anne ja Ellu työskentelevät samassa koulussa. He viihtyvät parhaiten Ellun terveydenhoitohuoneessa, jossa viettävät välitunnit ja suuren osan tunneistakin. Välillä terveydenhoitohuoneen rauhaa häiritsevät oppilaat, rehtori Aki (Robin Svartström) ja koulukuraattori Tarja (Tiina Pirhonen). Oppilaat yrittävät saada Ellulta hoitoa, Tarja yrittää saada Ellua lopettamaan oppilaiden psykoterapoinnin ja rehtori Aki yrittää saada Annea kursseille, työntekoon ja askartelutalkoisiin. Koulun ulkopuolista ajanviettoa eli ankaraa biletystä ja.</desc>
+    <category lang="en">Finnish</category>
+    <category lang="en">Comedy</category>
+    <episode-num system="onscreen">S2 E6</episode-num>
+    <credits>Tiina Pirhonen
+    
+      <actor>Heli Sutela</actor>
+      <actor>Minna Koskela</actor>
+      <actor>Ilkka Merivaara</actor>
+      <actor>Robin Svartström</actor>
+      <actor>Tiina Pirhonen</actor>
+    </credits>
+    <date>2003</date>
+  </programme>
+  <programme start="20261231220500 +0000" stop="20261231224000 +0000" channel="Liv.fi@SD">
+    <title>Kumman kaa</title>
+    <sub-title>Puhtaalta pöydältä</sub-title>
+    <desc>Kumman kaa -komediasarja valottaa ruotsinopettaja Annen (Heli Sutela) ja kouluterveydenhoitaja Ellun (Minna Koskela) yksityiselämää. Anne ja Ellu työskentelevät samassa koulussa. He viihtyvät parhaiten Ellun terveydenhoitohuoneessa, jossa viettävät välitunnit ja suuren osan tunneistakin. Välillä terveydenhoitohuoneen rauhaa häiritsevät oppilaat, rehtori Aki (Robin Svartström) ja koulukuraattori Tarja (Tiina Pirhonen). Oppilaat yrittävät saada Ellulta hoitoa, Tarja yrittää saada Ellua lopettamaan oppilaiden psykoterapoinnin ja rehtori Aki yrittää saada Annea kursseille, työntekoon ja askartelutalkoisiin. Koulun ulkopuolista ajanviettoa eli ankaraa biletystä ja.</desc>
+    <category lang="en">Finnish</category>
+    <category lang="en">Comedy</category>
+    <episode-num system="onscreen">S2 E7</episode-num>
+    <credits>Tiina Pirhonen
+    
+      <actor>Heli Sutela</actor>
+      <actor>Minna Koskela</actor>
+      <actor>Ilkka Merivaara</actor>
+      <actor>Robin Svartström</actor>
+      <actor>Tiina Pirhonen</actor>
+    </credits>
+    <date>2003</date>
   </programme>
   <programme start="20261229163000 +0000" stop="20261229170000 +0000" channel="MTV3.fi@HD">
     <title>Emmerdale (7)</title>
@@ -2638,66 +3068,72 @@
     <episode-num system="onscreen">S2026 E313</episode-num>
     <date>2026</date>
   </programme>
-  <programme start="20261229140000 +0000" stop="20261229150000 +0000" channel="Nelonen.fi@SD">
-    <title>Uusi alku etelässä</title>
-    <sub-title>Telttaoperaatio</sub-title>
-    <desc>Telttaoperaatio. Bulgariassa pystytetään kellotelttoja reiki- ja joogaretriittivieraille, Kataloniassa remontoidaan vanhaa luostaria hyvinvointiretriitiksi ja yritetään kokkailla sähköjen reistaillessa ja Ranskassa puolestaan muunnetaan toimistotilaa unelmien teehuoneeksi. Englantilainen realitysarja.</desc>
+  <programme start="20261231201500 +0000" stop="20261231201600 +0000" channel="MTV3.fi@HD">
+    <title>Milli arvontalähetys</title>
+    <desc>Milli joka päivä MTV3-kanavalla Kymmenen uutisten jälkeen. Lauantaisin Millin arvonta on osana Loton arvontalähetystä.</desc>
+    <category lang="en">Unclassified</category>
+    <episode-num system="onscreen">S2026 E313</episode-num>
+    <date>2026</date>
+  </programme>
+  <programme start="20261231201600 +0000" stop="20261231202000 +0000" channel="MTV3.fi@HD">
+    <title>Päivän sää</title>
+    <sub-title>31.12.2026 22:16</sub-title>
+    <desc>Tuore sääennuste MTV:n meteorologeilta.</desc>
+    <category lang="en">Finnish</category>
+    <category lang="en">Weather</category>
+    <category lang="en">News and Magazine</category>
+    <episode-num system="onscreen">S2026 E560</episode-num>
+    <date>2026</date>
+  </programme>
+  <programme start="20261231202000 +0000" stop="20261231203000 +0000" channel="MTV3.fi@HD">
+    <title>Tulosruutu</title>
+    <desc>Arkkitehti Anthony Burke ja sisustussuunnittelija Yasmine Ghoniem seuraavat rohkeita remonttiprojekteja eri puolilla Australiaa.</desc>
+    <category lang="en">Finnish</category>
+    <category lang="en">Sports News</category>
+    <category lang="en">News and Magazine</category>
+    <category>Sports</category>
+    <episode-num system="onscreen">S2026 E624</episode-num>
+    <date>2026</date>
+  </programme>
+  <programme start="20261231203000 +0000" stop="20261231212500 +0000" channel="MTV3.fi@HD">
+    <title>Big Brother Suomi</title>
+    <sub-title>Episode 5</sub-title>
+    <desc>Big Brother Suomi tekee odotetun paluun MTV:lle! Joukko toisilleen vieraita ihmisiä muuttaa saman katon alle kokemaan haasteita, yllätyksiä ja ihmissuhteiden käänteitä. Katsojat seuraavat talon tapahtumia 24/7-live streamissa, päivittäisissä koostelähetyksissä ja sunnuntai-iltojen suorissa lähetyksissä sekä päättävät, kuka kruunataan voittajaksi.</desc>
     <category lang="en">Finnish</category>
     <category lang="en">Reality TV</category>
     <category lang="en">Entertainment</category>
-    <category lang="en">A New Life In The Sun</category>
-    <episode-num system="onscreen">S9 E16</episode-num>
-    <credits>Piero Sfredda
-    
-      <director>Jenna Hall</director>
-      <director>Piero Sfredda</director>
-    </credits>
-    <date>2024</date>
+    <episode-num system="onscreen">S11 E5</episode-num>
+    <date>2026</date>
   </programme>
-  <programme start="20261229150000 +0000" stop="20261229160000 +0000" channel="Nelonen.fi@SD">
-    <title>Kuppilat kuntoon, Gordon Ramsay!</title>
-    <sub-title>Iberville: The Nightmare Continues</sub-title>
-    <desc>Kuin yhtä perhettä 2/2. Gordon Ramsay jatkaa Iberville-ravintolan auttamista New Orleansissa. Hän on järkyttynyt omistajien vastuuttomuudesta, eikä aikaakaan, kun toinen heistä saa porttikiellon omaan ravintolaansa. Onnistuuko Gordon takomaan järkeä jäljelle jääneen omistajan päähän? Amerikkalainen realitysarja.</desc>
-    <category lang="en">Reality TV</category>
+  <programme start="20261231212500 +0000" stop="20261231222000 +0000" channel="MTV3.fi@HD">
+    <title>Suurmestari: Comeback</title>
+    <sub-title>Parempaa elämänlaatua</sub-title>
+    <desc>Toinen kerta toden sanoo? Suurmestarin historiallisella Comeback -kaudella kartanolle palaa aikaisemmilta kausilta tuttuja kilpailijoita, jotka saavat uuden mahdollisuuden nousta legendaaristen voittajien joukkoon. Tiedossa on hervotonta koheltamista, nerokkaita oivalluksia, eikä yllätyksiltä säästytä tälläkään kerralla. Ylintä valtaa käyttää tutusti Jaakko Saariluoma apukätenään Pilvi Hämäläinen.</desc>
+    <category lang="en">Finnish</category>
     <category lang="en">Entertainment</category>
-    <category lang="en">Kitchen Nightmares</category>
-    <episode-num system="onscreen">S9 E2</episode-num>
-    <credits>Jay Hunter
+    <episode-num system="onscreen">S1 E3</episode-num>
+    <credits>Pilvi Hämäläinen
     
-      <director>Jay Hunter</director>
+      <actor>Jaakko Saariluoma</actor>
+      <actor>Pilvi Hämäläinen</actor>
     </credits>
     <date>2025</date>
   </programme>
-  <programme start="20261229160000 +0000" stop="20261229160500 +0000" channel="Nelonen.fi@SD">
-    <title>Music and Arts</title>
-    <desc>Ilta-Sanomissa julkaistaan kuukausittain kymmeniä lukijoiden kuvaamia videoita. Näistä videoista kootaan viikoittain Sain sen videolle -ohjelma, jota voi seurata Neloselta ja Ruudusta.</desc>
-    <category lang="en">Finnish</category>
+  <programme start="20261231222000 +0000" stop="20261231231500 +0000" channel="MTV3.fi@HD">
+    <title>Taskmaster UK's New Year Treat</title>
+    <desc>Palkintotehtävässä esitellään suurinta ylpeyden lähdettä. Lisäksi puetaan hanskoja, tehdään jotain, mitä kadutaan ja kuljetetaan vettä astiasta toiseen. Kilpailijoiden on piirrettävä mahdollisimman yksityiskohtainen kuva mallista, jonka voi nähdä vain välähdyksen ajan.</desc>
+    <category lang="en">Comedy</category>
     <category lang="en">Entertainment</category>
-    <episode-num system="onscreen">S6 E14</episode-num>
-    <date>2026</date>
-  </programme>
-  <programme start="20261229160500 +0000" stop="20261229161000 +0000" channel="Nelonen.fi@SD">
-    <title>Korisliiga 360</title>
-    <sub-title>Korisliiga 2020-2021</sub-title>
-    <desc>Korisliiga 360.</desc>
-    <category lang="en">Finnish</category>
-    <category lang="en">Basketball</category>
-    <category lang="en">Sport</category>
-    <category lang="en">Season</category>
-    <category>Sports</category>
-    <episode-num system="onscreen">S1</episode-num>
-    <date>2026</date>
-  </programme>
-  <programme start="20261229161000 +0000" stop="20261229161500 +0000" channel="Nelonen.fi@SD">
-    <title>Tulossa</title>
-    <sub-title>The Voice of Finland</sub-title>
-    <desc>Tulossa Nelonen Median kanavilla. Kotimainen ohjelma.</desc>
-    <category lang="en">Finnish</category>
-    <category lang="en">Other</category>
-    <category lang="en">Entertainment</category>
-    <category lang="en">Season</category>
-    <episode-num system="onscreen">S1</episode-num>
-    <date>2026</date>
+    <credits>Greg Davies
+    
+      <actor>Melanie Blatt</actor>
+      <actor>Martin Lewis</actor>
+      <actor>Hannah Fry</actor>
+      <actor>David James</actor>
+      <actor>Sue Johnston</actor>
+      <actor>Greg Davies</actor>
+    </credits>
+    <date>2024</date>
   </programme>
   <programme start="20261229161500 +0000" stop="20261229180000 +0000" channel="Nelonen.fi@SD">
     <title>Pertsa ja Kilu</title>
@@ -3664,25 +4100,27 @@
     <episode-num system="onscreen">S1</episode-num>
     <date>2024</date>
   </programme>
-  <programme start="20261229132500 +0000" stop="20261229160500 +0000" channel="TV5.fi">
-    <title>Harry Potter and the Half-Blood Prince</title>
-    <desc>Harry Potter -elokuvasarjan kuudes osa. Voldemort tiukentaa otettaan niin jästien kuin velhojenkin keskuudessa, eikä edes Tylypahka ole enää samanlainen turvasatama kuin ennen. Harry aavistelee vaaran piilevän myös linnan sisäpuolella, mutta Dumbledore haluaa keskittyä valmistelemaan Harrya viimeiseen taisteluun, jonka tietää olevan pian käsillä. Harry ja Dumbledore ponnistelevat yhdessä löytääkseen keinon, jolla murtaa Voldemortin puolustus. Juuri siitä syystä Dumbledore värvää Tylypahkaan opettajaksi vanhan ystävänsä ja kollegansa, hyvistä yhteyksistään tunnetun, pahaa-aavistamattoman ja nautiskeluun taipuvaisen professori Horatius Kuhnusarvion, jonka hallussa Dumbledore uskoo olevan ratkaisevaa tietoa.</desc>
-    <category lang="en">Sci-fi and Fantasy</category>
-    <category lang="en">Children's</category>
-    <category lang="en">Adventure</category>
-    <category lang="en">Movies</category>
-    <credits>Warwick Davis
-    
-      <director>David Yates</director>
-      <actor>Daniel Radcliffe</actor>
-      <actor>Rupert Grint</actor>
-      <actor>Emma Watson</actor>
-      <actor>Helena Bonham Carter</actor>
-      <actor>Jim Broadbent</actor>
-      <actor>Robbie Coltrane</actor>
-      <actor>Warwick Davis</actor>
-    </credits>
-    <date>2009</date>
+  <programme start="20261231203000 +0000" stop="20261231203500 +0000" channel="Nelonen.fi@SD">
+    <title>Tulossa: Pelkokerroin - Kauhujen Kartano</title>
+    <desc>Tulossa Nelonen Median kanavilla. Kotimainen ohjelma.</desc>
+    <category lang="en">Finnish</category>
+    <category lang="en">Other</category>
+    <category lang="en">Entertainment</category>
+    <date>2026</date>
+  </programme>
+  <programme start="20261231203500 +0000" stop="20261231214000 +0000" channel="Nelonen.fi@SD">
+    <title>Haloo Helsinki! - Voiko enkelitkin eksyä -musiikkidokumentti</title>
+    <desc>Haloo Helsinki! - Voiko enkelitkin eksyä -musiikkidokumentti kertoo tarinan yhtyeen kahdeksannen albumin levytyssessioista. Dokumentti seuraa bändin matkaa Englantiin Peter Gabrielin omistamille Real World -studioille, sekä Kaliforniaan ja Las Vegasiin musiikkivideoiden kuvauksiin.</desc>
+    <category lang="en">Finnish</category>
+    <category lang="en">Documentary</category>
+    <date>2025</date>
+  </programme>
+  <programme start="20261231214000 +0000" stop="20270101003000 +0000" channel="Nelonen.fi@SD">
+    <title>Vilkku-Maa Nokia Arenalla</title>
+    <desc>Maija Vilkkumaan tähänastisen uran suurin esiintyminen, Vilkku-Maa-niminen jättikeikka järjestettiin Suomen itsenäisyyspäivän aattona, torstaina 5.12.2024 Nokia Arenalla Tampereella.</desc>
+    <category lang="en">Finnish</category>
+    <category lang="en">Entertainment</category>
+    <date>2024</date>
   </programme>
   <programme start="20261229160500 +0000" stop="20261229175500 +0000" channel="TV5.fi">
     <title>Zoolander 2</title>
@@ -4477,159 +4915,16 @@
     <episode-num system="onscreen">S38 E7</episode-num>
     <date>2026</date>
   </programme>
-  <programme start="20261229073000 +0000" stop="20261229192500 +0000" channel="premiumtv.finland.viaplay_tv">
-    <title>Viaplay TV gids</title>
-    <desc>Een overzicht van de programma's op ViaPlay TV</desc>
-    <date>20261229</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261229192500 +0000" stop="20261229212500 +0000" channel="premiumtv.finland.viaplay_tv">
-    <title>Everton – Sunderland. Voetbal: Premier League</title>
-    <desc>Verslag van de Premier League-wedstrijd Everton – Sunderland, gespeeld in het Hill Dickinson Stadium</desc>
-    <date>20261229</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261229212500 +0000" stop="20261229232500 +0000" channel="premiumtv.finland.viaplay_tv">
-    <title>Coventry City – Chelsea. Voetbal: Premier League</title>
-    <desc>Verslag van de Premier League-wedstrijd Coventry City – Chelsea, gespeeld in de Coventry Building Society Arena</desc>
-    <date>20261229</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261229232500 +0000" stop="20261230012500 +0000" channel="premiumtv.finland.viaplay_tv">
-    <title>Crystal Palace – Arsenal. Voetbal: Premier League</title>
-    <desc>Verslag van een voetbalwedstrijd in de Engelse Premier League</desc>
-    <date>20261229</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261230012500 +0000" stop="20261230015500 +0000" channel="premiumtv.finland.viaplay_tv">
-    <title>PL30 – Iconic stories</title>
-    <desc>Reportages over voetballers en coaches uit de Premier League</desc>
-    <date>20261230</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261230015500 +0000" stop="20261230041000 +0000" channel="premiumtv.finland.viaplay_tv">
-    <title>⋗ Wrexham – Blackburn Rovers. EFL Championship</title>
-    <desc>Verslag van de Championship-wedstrijd Wrexham – Blackburn Rovers, gespeeld op de Racecourse Ground</desc>
-    <date>20261230</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261230041000 +0000" stop="20261230061500 +0000" channel="premiumtv.finland.viaplay_tv">
-    <title>⋗ Southampton – West Ham United. EFL Championship</title>
-    <desc>Verslag van de Championship-wedstrijd Southampton – West Ham United, gespeeld in het St</desc>
-    <date>20261230</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261230061500 +0000" stop="20261230064500 +0000" channel="premiumtv.finland.viaplay_tv">
-    <title>PL30 – Iconic stories. Dean Ashton</title>
-    <desc>Reportages over voetballers en coaches uit de Premier League</desc>
-    <date>20261230</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261230064500 +0000" stop="20261230071500 +0000" channel="premiumtv.finland.viaplay_tv">
-    <title>PL30 – Iconic stories</title>
-    <desc>Reportages over voetballers en coaches uit de Premier League</desc>
-    <date>20261230</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261230071500 +0000" stop="20261230130000 +0000" channel="premiumtv.finland.viaplay_tv">
-    <title>Viaplay TV gids</title>
-    <desc>Een overzicht van de programma's op ViaPlay TV</desc>
-    <date>20261230</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261230130000 +0000" stop="20261231000000 +0000" channel="premiumtv.finland.viaplay_tv">
-    <title>Viaplay TV gids</title>
-    <desc>Een overzicht van de programma's op ViaPlay TV</desc>
-    <date>20261230</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261229140000 +0000" stop="20261229141000 +0000" channel="YleTeemaFem.fi@SD">
-    <title>RSO esittää: 100 toive-elokuvaa</title>
-    <desc>Musiikkia katsojien rakastamista kotimaisista elokuvista yli sadan vuoden ajalta Radion sinfoniaorkesterin esittämänä. Suomi 2026.</desc>
-    <category lang="en">Finnish</category>
-    <category lang="en">Music</category>
-    <category lang="en">Entertainment</category>
-    <credits>Elisar Riddelin
-    
-      <director>Mikael Raivio</director>
-      <actor>Elisar Riddelin</actor>
-    </credits>
-    <date>2026</date>
-  </programme>
-  <programme start="20261229141000 +0000" stop="20261229145500 +0000" channel="YleTeemaFem.fi@SD">
-    <title>Haave Välimerestä</title>
-    <desc>Dokumentti Göran Schildtistä ja hänen suhteestaan Välimeren kulttuuriin. Ohjaaja: Pekka Mandart. Tuotanto: Mandart Production.</desc>
-    <category lang="en">Finnish</category>
-    <category lang="en">Travel and Culture</category>
-    <category lang="en">Lifestyle</category>
-    <date>2001</date>
-  </programme>
-  <programme start="20261229145500 +0000" stop="20261229155500 +0000" channel="YleTeemaFem.fi@SD">
-    <title>Pikku Kakkonen</title>
-    <sub-title>Tiistai.2026</sub-title>
-    <desc>Arvuutteluleikki, jossa Olli ja Ransu arvuuttelevat ja esittelevät erilaisia ammatteja. Toimittaja Jukka Nurminen. (23.3.1994).</desc>
-    <category lang="en">Animation</category>
-    <category lang="en">Children's</category>
-    <category lang="en">Children</category>
+  <programme start="20261231203000 +0000" stop="20261231230000 +0000" channel="TV5.fi">
+    <title>Jääkiekon nuorten MM: Suomi-Slovakia: Suomi-Slovakia, 31.12.2026 22:30.</title>
+    <sub-title>Suomi-Slovakia,.2026 22:30</sub-title>
+    <desc>Suora lähetys Red Deerista, Kanadasta. Selostajana Oskari Saari, kommentaattorina Lennart Petrell.</desc>
+    <category lang="en">Ice Hockey</category>
+    <category lang="en">Sport</category>
+    <category lang="en">IIHF World Junior Hockey Championship</category>
     <category lang="en">Season</category>
+    <category>Sports</category>
     <episode-num system="onscreen">S1</episode-num>
-    <credits>Olli Mononen
-    
-      <actor>Jukka Nurminen</actor>
-      <actor>Marita Porrassalmi</actor>
-      <actor>Anna-Liisa Kirsi</actor>
-      <actor>Vuokko Järvilehto</actor>
-      <actor>Olli Mononen</actor>
-    </credits>
-    <date>1977</date>
-  </programme>
-  <programme start="20261229155500 +0000" stop="20261229160000 +0000" channel="YleTeemaFem.fi@SD">
-    <title>Yle Nyheter TV-nytt</title>
-    <sub-title>Yle Nyheter TV-nytt,.2026</sub-title>
-    <desc>Viimeisimmät uutiset, uutisanalyysit ja reportaasit ruotsinkieliseltä rannikkoseudulta, muualta Suomesta ja maailmalta.</desc>
-    <category lang="en">Finnish</category>
-    <category lang="en">News</category>
-    <category lang="en">News and Magazine</category>
-    <episode-num system="onscreen">S2026</episode-num>
-    <date>2026</date>
-  </programme>
-  <programme start="20261229160000 +0000" stop="20261229161000 +0000" channel="YleTeemaFem.fi@SD">
-    <title>Sata päivää kotona</title>
-    <sub-title>Psykologilla</sub-title>
-    <desc>Nike ei voi mennä kouluun vaikka haluaisikin. Mutta kun paikkakunnan uimahalli palaa, Nike ja hänen paras ystävänsä Mia alkavat ratkaista kiehtovaa mysteeriä. Lisäksi koulun koviksesta Staffanista paljastuu uusia puolia. Tuotanto: Jamedia Production &amp; Character House.</desc>
-    <category lang="en">Children's</category>
-    <category lang="en">Children</category>
-    <episode-num system="onscreen">S1 E4</episode-num>
-    <credits>Amanda George
-    
-      <actor>Alma Pöysti</actor>
-      <actor>Pelle Heikkilä</actor>
-      <actor>Emilia Peltola</actor>
-      <actor>Robert Helle</actor>
-      <actor>Amanda George</actor>
-    </credits>
     <date>2026</date>
   </programme>
   <programme start="20261229161000 +0000" stop="20261229164000 +0000" channel="YleTeemaFem.fi@SD">
@@ -5515,114 +5810,11 @@
     </credits>
     <date>2025</date>
   </programme>
-  <programme start="20261229135500 +0000" stop="20261229144400 +0000" channel="YleTV1.fi@SD">
-    <title>Kieltolaki</title>
-    <sub-title>Uho</sub-title>
-    <desc>Kieltolaki tulee voimaan kesällä 1919. Väkivaltainen salakuljetusralli alkaa. Laiton pirtu virtaa rannikolta kaikkialle Suomeen.</desc>
+  <programme start="20261231210000 +0000" stop="20261231230100 +0000" channel="YleTeemaFem.fi@SD">
+    <title>Eppu Normaali: jäähyväiset Ratinassa</title>
+    <desc>Suomirockin kivijalka Eppu Normaali esiintyi viimeistä kertaa elokuussa 2026 Tampereella, Ratinan stadionilla. Konsertissa kuultiin keskeiset Eppu-biisit kuten Kitara, Taivas ja tähdet ja Poliisi pamputtaa taas.</desc>
     <category lang="en">Finnish</category>
-    <category lang="en">Documentary</category>
-    <category lang="en">Season</category>
-    <episode-num system="onscreen">S1 E2</episode-num>
-    <credits>Juha-Pekka Mikkola
-    
-      <director>Atro Lahtela</director>
-      <actor>Juha-Pekka Mikkola</actor>
-    </credits>
-    <date>2022</date>
-  </programme>
-  <programme start="20261229144400 +0000" stop="20261229145000 +0000" channel="YleTV1.fi@SD">
-    <title>Digitreenit</title>
-    <sub-title>Viranomaisposti siirtyy sähköiseksi - näin Suomi.fi-viestit toimivat</sub-title>
-    <desc>14.4.26 alkaen viranomaisviestit lähetetään ensisijaisesti Suomi.fi-palveluun. Tässä videossa opit, miten otat Suomi.fi-viestit käyttöön, mistä tunnistat aidon viranomaisviestin huijauksen sijaan ja kenen postit tulevat jatkossakin perinteisenä kirjeenä.</desc>
-    <category lang="en">Education</category>
-    <category lang="en">Finnish</category>
-    <category lang="en">Science and Technology</category>
-    <category lang="en">Documentary</category>
-    <category lang="en">Season</category>
-    <episode-num system="onscreen">S1</episode-num>
-    <date>2026</date>
-  </programme>
-  <programme start="20261229145000 +0000" stop="20261229145500 +0000" channel="YleTV1.fi@SD">
-    <title>Novosti Yle</title>
-    <sub-title>Yle Novosti</sub-title>
-    <desc>Новости о Финляндии на русском языке. Uutisia Suomesta venäjän kielellä.</desc>
-    <category lang="en">Finnish</category>
-    <category lang="en">News</category>
-    <category lang="en">News and Magazine</category>
-    <category lang="en">Season</category>
-    <episode-num system="onscreen">S1</episode-num>
-    <date>2026</date>
-  </programme>
-  <programme start="20261229145500 +0000" stop="20261229150000 +0000" channel="YleTV1.fi@SD">
-    <title>Yle Uutiset viittomakielellä</title>
-    <sub-title>Yle Uutiset viittomakielellä,.2026</sub-title>
-    <desc>Yle Uutiset viittomakielellä kertoo päivän tärkeimmät uutisaiheet viittomakielellä. Ohjelma käsittelee myös kuuroihin ja viittomakieleen liittyviä aiheita. Uutisankkureina toimivat äidinkieleltään viittomakieliset kuurot. Uutiset toimitetaan vuoden jokaisena päivänä.</desc>
-    <category lang="en">Finnish</category>
-    <category lang="en">News</category>
-    <category lang="en">News and Magazine</category>
-    <episode-num system="onscreen">S2026</episode-num>
-    <date>2026</date>
-  </programme>
-  <programme start="20261229150000 +0000" stop="20261229151000 +0000" channel="YleTV1.fi@SD">
-    <title>Yle Uutiset</title>
-    <sub-title>Yle Uutiset,.2026</sub-title>
-    <desc>Yle Uutiset toimittaa uutislähetyksiä TV1:ssä ja Areenassa varhaisesta aamusta alkaen. Illan päälähetykset klo 18:00 ja 20.30 kokoavat sinulle päivän tärkeimmät uutiset Suomesta ja maailmalta.</desc>
-    <category lang="en">Finnish</category>
-    <category lang="en">News</category>
-    <category lang="en">News and Magazine</category>
-    <episode-num system="onscreen">S2026</episode-num>
-    <date>2026</date>
-  </programme>
-  <programme start="20261229151000 +0000" stop="20261229155100 +0000" channel="YleTV1.fi@SD">
-    <title>Joulukaupan mysteerit (12)</title>
-    <sub-title>Jääkylmää 1/2</sub-title>
-    <desc>Emily ja Sam tapaavat vuoden erossaolon jälkeen. Samin harmiksi ja kielloista huolimatta Emily ei voi olla tutkimatta shakkivalmentajan katoamista. Violet puolestaan unelmoi pääsevänsä koulun tanssiaisiin ihastuksensa kanssa.</desc>
-    <category lang="en">Drama</category>
-    <category lang="en">Thriller</category>
-    <category lang="en">Mistletoe Murders</category>
-    <episode-num system="onscreen">S2 E1</episode-num>
-    <credits>Sierra Marilyn Riley
-    
-      <director>Melanie Orr</director>
-      <director>James Genn</director>
-      <actor>Sarah Drew</actor>
-      <actor>Peter Mooney</actor>
-      <actor>Quincy Kirkwood</actor>
-      <actor>Sierra Marilyn Riley</actor>
-    </credits>
-    <date>2025</date>
-  </programme>
-  <programme start="20261229155100 +0000" stop="20261229160000 +0000" channel="YleTV1.fi@SD">
-    <title>Kuinka nainen sai housut</title>
-    <sub-title>Pula-ajan pojat</sub-title>
-    <desc>Housut naisten päivittäisenä vaatevarusteena ei ole ollut mikään itsestäänselvyys. Martti Lyyran ohjaama neliosainen sarja Kuinka nainen sai housut kertoo, miten monen mutkan kautta suomalaisnaiset saivat käyttää housuja ihan luvan kanssa – ja ilman paheksuntaa.</desc>
-    <category lang="en">Finnish</category>
-    <category lang="en">Documentary</category>
-    <episode-num system="onscreen">S1 E2</episode-num>
-    <credits>Martti Lyyra
-    
-      <director>Martti Lyyra</director>
-    </credits>
-    <date>2012</date>
-  </programme>
-  <programme start="20261229160000 +0000" stop="20261229162100 +0000" channel="YleTV1.fi@SD">
-    <title>Yle Uutiset</title>
-    <sub-title>Yle Uutiset,.2026</sub-title>
-    <desc>Yle Uutiset toimittaa uutislähetyksiä TV1:ssä ja Areenassa varhaisesta aamusta alkaen. Illan päälähetykset klo 18:00 ja 20.30 kokoavat sinulle päivän tärkeimmät uutiset Suomesta ja maailmalta.</desc>
-    <category lang="en">Finnish</category>
-    <category lang="en">News</category>
-    <category lang="en">News and Magazine</category>
-    <episode-num system="onscreen">S2026</episode-num>
-    <date>2026</date>
-  </programme>
-  <programme start="20261229162100 +0000" stop="20261229163000 +0000" channel="YleTV1.fi@SD">
-    <title>Yle Uutiset Uutis-Suomi</title>
-    <sub-title>29.12.2026</sub-title>
-    <desc>Kiinnostavia uutisia eri puolelta Suomea.</desc>
-    <category lang="en">Finnish</category>
-    <category lang="en">News</category>
-    <category lang="en">News and Magazine</category>
-    <episode-num system="onscreen">S2026</episode-num>
+    <category lang="en">Entertainment</category>
     <date>2026</date>
   </programme>
   <programme start="20261229163000 +0000" stop="20261229170000 +0000" channel="YleTV1.fi@SD">
@@ -6528,37 +6720,30 @@
     </credits>
     <date>2024</date>
   </programme>
-  <programme start="20261229135000 +0000" stop="20261229142000 +0000" channel="YleTV2.fi@SD">
-    <title>Unelmakoti: dokumentti</title>
-    <sub-title>Ilman alkuperäisosia, osa 3</sub-title>
-    <desc>Alexander herää leikkauksen jälkeen ja ymmärtää, että edessä on paljon treeniä. Hänen tavoitteenaan on päästä taas wakeboard-harrastuksen pariin, mutta juuri nyt mikään ei ole varmaa. Potilaan toipuessa perheen koti valmistuu ja rinnetontista tehdään aiempaa esteettömämpi. Emmy testaa salaluukkua, ja Alexanderille alkaa valjeta, miksi elämä on mennyt niin kuin se on mennyt.</desc>
-    <category lang="en">Nordic</category>
-    <category lang="en">Leisure</category>
-    <category lang="en">Lifestyle</category>
-    <episode-num system="onscreen">S2 E6</episode-num>
-    <credits>Göran Gentele
-    
-      <director>Göran Gentele</director>
-    </credits>
-    <date>2025</date>
-  </programme>
-  <programme start="20261229142000 +0000" stop="20261229145200 +0000" channel="YleTV2.fi@SD">
-    <title>Unelmakoti Sisiliassa</title>
-    <sub-title>Kuin jouluaatto kertaa tuhat</sub-title>
-    <desc>Marien ja Susannen reissu halki Euroopan alkaa lähetä loppuaan. Viimeinen pysähdyspaikka ennen Sisiliaa on kiivaana sykkivä Napoli. Kaupunki kuitenkin yllättää siskokset, sillä vain muutaman portaan päässä kaupungin vilinästä on maan alle jäänyt osa historiallista Napolia. Napolin jälkeen siskokset ovat lopulta perillä Palazzo Cirillossa Sisiliassa. Heillä on mukanaan kaikki löytönsä, mutta myös matkan aikana luodut muistot. Nyt on aika järjestää ystävien kanssa juhlat, ja siellä siskoksia odottaakin liikuttava yllätys.</desc>
-    <category lang="en">Nordic</category>
-    <category lang="en">Reality TV</category>
-    <category lang="en">Entertainment</category>
-    <episode-num system="onscreen">S4 E6</episode-num>
-    <date>2023</date>
-  </programme>
-  <programme start="20261229145200 +0000" stop="20261229152500 +0000" channel="YleTV2.fi@SD">
-    <title>Katsojien kesken Hoopi</title>
-    <desc>Hannu-Pekka Hänninen tuli tv-katsojille tutuksi Urheiluruudusta ja unohtumattomista selostuksistaan. Hoopin viiden vuosikymmenen mittaiseen uraan Yleisradiossa mahtuukin runsaasti muistoja. Toimittaja Marko Terva-aho.</desc>
+  <programme start="20261231203500 +0000" stop="20261231221500 +0000" channel="YleTV1.fi@SD">
+    <title>Music and Arts</title>
+    <sub-title>Vuosi vaihtuu 2026</sub-title>
+    <desc>Uudenvuoden parhaimmat juhlat pidetään Helsingin Kansalaistorilla! Jasmin Belouedin ja Riku Salmisen juontamassa lähetyksessä piipahdetaan eri puolella suomea, esitetään villejä toivomuksia ja nautitaan mukaansatempaavista esityksistä. Ilotulitusten rinnalla illassa säkenöivät tähtiartistit, jotka julkaistaan 9.12.</desc>
     <category lang="en">Finnish</category>
-    <category lang="en">Documentary</category>
-    <category lang="en">Movies</category>
+    <category lang="en">Entertainment</category>
+    <category lang="en">Season</category>
+    <episode-num system="onscreen">S1</episode-num>
+    <credits>Mikko Hänninen
+    
+      <director>Mikko Hänninen</director>
+    </credits>
     <date>2026</date>
+  </programme>
+  <programme start="20261231221500 +0000" stop="20261231231700 +0000" channel="YleTV1.fi@SD">
+    <title>Keikalla Vesterinen Yhtyeineen</title>
+    <desc>Suurta keikkasuosiota nauttiva Vesterinen Yhtyeineen koko kolmentoista hengen komeudessaan ylen studiossa innokkaan faniyleisön edessä. Keikalla kuullaan ensiesityksinä aivan uusia kappaleita ja tottakai yhtyeen suurimpia hittejä.</desc>
+    <category lang="en">Finnish</category>
+    <category lang="en">Music</category>
+    <category lang="en">Entertainment</category>
+    <category lang="en">Yle Live</category>
+    <category lang="en">Season</category>
+    <episode-num system="onscreen">S1</episode-num>
+    <date>2022</date>
   </programme>
   <programme start="20261229152500 +0000" stop="20261229173000 +0000" channel="YleTV2.fi@SD">
     <title>Mäkihypyn maailmancup, miesten suurmäki</title>
@@ -7939,453 +8124,65 @@
     </credits>
     <date>2026</date>
   </programme>
-  <programme start="20261229140000 +0000" stop="20261229140500 +0000" channel="Hero.fi@SD">
-    <title>Airing Break</title>
-    <desc>The channel is currently not airing.</desc>
-    <category lang="en">Unclassified</category>
-    <category lang="en">Non-recordables</category>
-  </programme>
-  <programme start="20261229140500 +0000" stop="20261229150000 +0000" channel="Hero.fi@SD">
-    <title>MasterChef Australia</title>
-    <sub-title>Fuusiokeittiön viemää</sub-title>
-    <desc>Fuusiokeittiön viemää. Maailman ruokiin tutustuminen jatkuu fuusiohaasteella. Luovuustestissä kilpailijoiden täytyy yhdistää kahden eri ruokakulttuurin parhaat puolet annoksissaan. Neljän heikoimman annoksen tekijät joutuvat painetestiin. Australialainen viihdeohjelma.</desc>
-    <category lang="en">Reality TV</category>
-    <category lang="en">Entertainment</category>
-    <category lang="en">MasterChef Australia</category>
-    <episode-num system="onscreen">S18 E18</episode-num>
-    <credits>Michael Venables
+  <programme start="20261231201000 +0000" stop="20261231203000 +0000" channel="YleTV2.fi@SD">
+    <title>Räjähdysherkkä</title>
+    <sub-title>Pikku Perhe</sub-title>
+    <desc>Jännittävä draama ulkokehälle ajautuneista ystävistä. Janita on rakastunut intohimoisesti, mutta missä kulkee rakkauden ja väkivallan raja? Kristian joutuu pettymään ja Meri on vaikeiden päätösten edessä. Kuinka pitkälle ystävyys kannattelee?</desc>
+    <category lang="en">Finnish</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Thriller</category>
+    <episode-num system="onscreen">S3 E6</episode-num>
+    <credits>Karoliina Blackburn
     
-      <director>Michael Venables</director>
+      <director>Petra Lumioksa</director>
+      <actor>Minttu Halttula</actor>
+      <actor>Elsa Lagerstedt</actor>
+      <actor>Pyry Rautiainen</actor>
+      <actor>Eero Löövi</actor>
+      <actor>Mikko Nousiainen</actor>
+      <actor>Aron Syrjä</actor>
+      <actor>Karoliina Blackburn</actor>
     </credits>
     <date>2026</date>
   </programme>
-  <programme start="20261229150000 +0000" stop="20261229160000 +0000" channel="Hero.fi@SD">
-    <title>Raharemontti</title>
-    <sub-title>Vaikuttaja-yrittäjän epäsäännöllinen palkka</sub-title>
-    <desc>Vaikuttaja-yrittäjän epäsäännöllinen palkka. Yousran taloustilannetta vaikeuttavat epätasaiset tulot. Hän tykkää käyttää rahaa vaikuttajaelämäntyyliinsä, mutta varat ovat tiukilla. Yksi veloista on päätynyt ulosottoon ja Yousra tahtoo saada taloudelleen järkevän pohjan. Sen suunnittelussa apuna ovat juontaja Jaana Pelkonen, talousasiantuntija Joni Rintamaa ja psykologi Karoliina Mellanen.</desc>
-    <category lang="en">Finnish</category>
-    <category lang="en">Reality TV</category>
-    <category lang="en">Entertainment</category>
-    <episode-num system="onscreen">S2 E6</episode-num>
-    <date>2025</date>
-  </programme>
-  <programme start="20261229160000 +0000" stop="20261229170000 +0000" channel="Hero.fi@SD">
-    <title>Rata auki</title>
-    <sub-title>Huippu-urheilun huipulla</sub-title>
-    <desc>Suur-Hollola kokoaa raviurheilun huiput Lahteen. Hannu valmistautuu puolustamaan asemiaan Tapion janotessa menestystä kotikisassaan. Milla tavoittelee uransa ensimmäistä Monte Tähti -voittoa ja Teemulle aukeaa vihdoin mahdollisuus näyttää taitonsa. Raviurheilun vaatimustaso ja kilpailun armottomuus näyttäytyvät raadollisimmillaan.</desc>
-    <category lang="en">Finnish</category>
-    <category lang="en">Reality TV</category>
-    <category lang="en">Entertainment</category>
-    <episode-num system="onscreen">S1 E2</episode-num>
-    <date>2026</date>
-  </programme>
-  <programme start="20261229170000 +0000" stop="20261229180500 +0000" channel="Hero.fi@SD">
-    <title>Maailman salatuimmat hotellit</title>
-    <sub-title>Episode 2</sub-title>
-    <desc>Katseilta piilossa. Yllättäviä luksusmajoituksia kätkeytyy sukellusveneeseen irlantilaisen joen rantaan ja konttirakennelmaan Australian takamailla. Luksushotelli keskellä aavikkoa Abu Dhabin lähellä vaalii beduiininen vieraanvaraisia perinteitä. Piilopaikkoja löytyy myös peililasin takaa Norjasta ja puunlatvuksista Englannissa. Englantilainen lifestyleohjelma.</desc>
-    <category lang="en">Education</category>
-    <category lang="en">Documentary</category>
-    <category lang="en">World's Most Secret Hotels</category>
-    <episode-num system="onscreen">S2 E2</episode-num>
-    <credits>Jacques Nel
-    
-      <director>Fergus Thom</director>
-      <director>Jacques Nel</director>
-    </credits>
-    <date>2025</date>
-  </programme>
-  <programme start="20261229180500 +0000" stop="20261229190000 +0000" channel="Hero.fi@SD">
-    <title>Kuppilat kuntoon, Gordon Ramsay!</title>
-    <sub-title>Simmer Down</sub-title>
-    <desc>Leikin loppu. Simmer Down -ravintolan omistaja on palanut täysin loppuun vaimon lähdettyä. Gordon päättää yrittää auttaa, vaikka ravintolan henkilökunta ei ota häntä iloiten vastaan. Saako Gordon ravintolan pelastettua? Entä omistajan avioliiton? Amerikkalainen realitysarja.</desc>
-    <category lang="en">Reality TV</category>
-    <category lang="en">Entertainment</category>
-    <category lang="en">Kitchen Nightmares</category>
-    <episode-num system="onscreen">S9 E11</episode-num>
-    <credits>Jay Hunter
-    
-      <director>Jay Hunter</director>
-    </credits>
-    <date>2025</date>
-  </programme>
-  <programme start="20261229190000 +0000" stop="20261229200000 +0000" channel="Hero.fi@SD">
-    <title>Kummeli esittää: Kontio &amp; Parmas</title>
-    <sub-title>Eläkepommi</sub-title>
-    <desc>Valkeakosken perustukset järkkyvät, kun yhteisöä ravistelevat voimanaiset ja murha. Kotimainen draamakomedia.</desc>
-    <category lang="en">Finnish</category>
-    <category lang="en">Comedy</category>
-    <episode-num system="onscreen">S4 E1</episode-num>
-    <credits>Linda Wiklund
-    
-      <actor>Heikki Silvennoinen</actor>
-      <actor>Elsa Saisio</actor>
-      <actor>Mari Perankoski</actor>
-      <actor>Linda Wiklund</actor>
-    </credits>
-    <date>2021</date>
-  </programme>
-  <programme start="20261229200000 +0000" stop="20261229203000 +0000" channel="Hero.fi@SD">
-    <title>Poliisit</title>
-    <sub-title>Helsingin vilkas kesäyö</sub-title>
-    <desc>Helsingin vilkas kesäyö. Vaikka kesäyö on vilkas, partioita laulattaa. Pahoinpitelyn osapuolet eivät halua selvittää tilannetta ja ex-pariskunta tarvitsee ohjeistusta. Huolimattomat mopoilijat ja hurjastelijat työllistävät poliisia.\n Kotimainen realitysarja.</desc>
+  <programme start="20261231203000 +0000" stop="20261231210100 +0000" channel="YleTV2.fi@SD">
+    <title>Älä koske!</title>
+    <sub-title>Mies haluaa aina</sub-title>
+    <desc>Juontaja Sami Kuronen puhuu Wilman kanssa siitä, millaista seksuaalista häirintää hän on kohdannut miehenä. Mikä saa miehet usein vaikenemaan aiheesta? Wilma kohtaa Helsingin yössä erikoisia iskuyrityksiä. Yksi esittelee pankkitilinsä saldoa, toinen tuijottaa pitkään sanomatta sanaa.</desc>
     <category lang="en">Finnish</category>
     <category lang="en">Documentary</category>
-    <episode-num system="onscreen">S10 E21</episode-num>
-    <credits>Marja Halonen
-    
-      <director>Anna Taipale</director>
-      <director>Marja Halonen</director>
-    </credits>
-    <date>2017</date>
-  </programme>
-  <programme start="20261229203000 +0000" stop="20261229210000 +0000" channel="Hero.fi@SD">
-    <title>Poliisit</title>
-    <sub-title>Nuorison menoa Porvoossa</sub-title>
-    <desc>Nuorison menoa Porvoossa. Nuoret nauttivat loman alusta. Epämääräinen tarina hakatusta miehestä työllistää partiota. Eksynyt vanhus aiheuttaa monipartiotehtävän, mutta hukassa taitaa olla myös poliisi. \n Kotimainen realitysarja.</desc>
-    <category lang="en">Finnish</category>
-    <category lang="en">Documentary</category>
-    <episode-num system="onscreen">S10 E22</episode-num>
-    <credits>Marja Halonen
-    
-      <director>Anna Taipale</director>
-      <director>Marja Halonen</director>
-    </credits>
-    <date>2017</date>
-  </programme>
-  <programme start="20261229210000 +0000" stop="20261229220000 +0000" channel="Hero.fi@SD">
-    <title>Arman Pohjantähden alla</title>
-    <sub-title>Suviseurat</sub-title>
-    <desc>Arman Pohjantähden alla on Arman Alizadin uusi dokumenttisarja Suomesta ja suomalaisuudesta. 10-osainen sarja on läpileikkaus suomalaiseen yhteiskuntaan ja aiheisiin, jotka puhuttavat ja pelottavat. Alizad haluaa kohdata silmästä silmään sen, miltä moni muu sulkee silmänsä. Jaksojen teemat ovat: rikos ja rangaistus, asunnottomuus, cannonball, päihderiippuvuus,vanhustyö, oikeus ja kohtuus, turvapaikanhakijat, puolustusvoimat, ravinto ja suomalaisuus.</desc>
-    <category lang="en">Finnish</category>
-    <category lang="en">Documentary</category>
-    <episode-num system="onscreen">S2 E5</episode-num>
-    <credits>Arman Alizad
-    
-      <actor>Arman Alizad</actor>
-    </credits>
-    <date>2016</date>
-  </programme>
-  <programme start="20261229220000 +0000" stop="20261229223500 +0000" channel="Hero.fi@SD">
-    <title>Paratiisihotelli Ruotsi 2.0</title>
-    <sub-title>Mitä kuvun alta paljastuu?</sub-title>
-    <desc>Mitä kuvun alta paljastuu?. Kupuseremonian alla hotellissa vallitsee yksimielisyys siitä, kenen kuva kuvun alla on, mutta yksi kilpailijoista yllättää valinnallaan kaikki. Luottamus on sen jälkeen koetuksella. Ruotsalainen realitysarja.</desc>
-    <category lang="en">Nordic</category>
-    <category lang="en">Reality TV</category>
-    <category lang="en">Entertainment</category>
-    <episode-num system="onscreen">S2 E3</episode-num>
-    <date>2023</date>
-  </programme>
-  <programme start="20261229223500 +0000" stop="20261229231500 +0000" channel="Hero.fi@SD">
-    <title>Paratiisihotelli Ruotsi 2.0</title>
-    <sub-title>Vallanpitäjien päätös</sub-title>
-    <desc>Vallanpitäjien päätös. Vallanpitäjät päättävät yhden kilpailijan kohtalon. Illalla on vuorossa kauden ensimmäinen pariseremonia, jonka alla juonittelu käy kiivaana. Ruotsalainen realitysarja.</desc>
-    <category lang="en">Nordic</category>
-    <category lang="en">Reality TV</category>
-    <category lang="en">Entertainment</category>
-    <episode-num system="onscreen">S2 E4</episode-num>
-    <date>2023</date>
-  </programme>
-  <programme start="20261229231500 +0000" stop="20261230031500 +0000" channel="Hero.fi@SD">
-    <title>Airing Break</title>
-    <desc>The channel is currently not airing.</desc>
-    <category lang="en">Unclassified</category>
-    <category lang="en">Non-recordables</category>
-  </programme>
-  <programme start="20261230031500 +0000" stop="20261230060000 +0000" channel="Hero.fi@SD">
-    <title>Airing Break</title>
-    <desc>The channel is currently not airing.</desc>
-    <category lang="en">Unclassified</category>
-    <category lang="en">Non-recordables</category>
-  </programme>
-  <programme start="20261230060000 +0000" stop="20261230100000 +0000" channel="Hero.fi@SD">
-    <title>Airing Break</title>
-    <desc>The channel is currently not airing.</desc>
-    <category lang="en">Unclassified</category>
-    <category lang="en">Non-recordables</category>
-  </programme>
-  <programme start="20261230100000 +0000" stop="20261230140000 +0000" channel="Hero.fi@SD">
-    <title>Airing Break</title>
-    <desc>The channel is currently not airing.</desc>
-    <category lang="en">Unclassified</category>
-    <category lang="en">Non-recordables</category>
-  </programme>
-  <programme start="20261230140000 +0000" stop="20261230140500 +0000" channel="Hero.fi@SD">
-    <title>Airing Break</title>
-    <desc>The channel is currently not airing.</desc>
-    <category lang="en">Unclassified</category>
-    <category lang="en">Non-recordables</category>
-  </programme>
-  <programme start="20261230140500 +0000" stop="20261230150000 +0000" channel="Hero.fi@SD">
-    <title>MasterChef Australia</title>
-    <sub-title>Episode 19</sub-title>
-    <desc>Kaalihaaste. Rosheen Kaul saapuu emännöimään painetestiä, jossa kilpailijoiden täytyy onnistua tekemään hänen kuuluisa kaaliannoksensa kolmessa tunnissa. Heikoiten pärjännyt kilpailija joutuu jättämään keittiön. Australialainen viihdeohjelma.</desc>
-    <category lang="en">Reality TV</category>
-    <category lang="en">Entertainment</category>
-    <category lang="en">MasterChef Australia</category>
-    <episode-num system="onscreen">S18 E19</episode-num>
-    <credits>Michael Venables
-    
-      <director>Michael Venables</director>
-    </credits>
-    <date>2026</date>
-  </programme>
-  <programme start="20261230150000 +0000" stop="20261230160000 +0000" channel="Hero.fi@SD">
-    <title>Raharemontti</title>
-    <sub-title>Velkaloukku</sub-title>
-    <desc>Velkaloukku. Johanna on pahassa velkakierteessä, joka on vienyt hänet ulosottoon. Masennustausta vaikuttaa Johannan ostoskäyttäytymiseen ja hänen heikkoutenaan ovat kirpputorit. Johannan toive on saada velkaantumiselle loppu ja taloudelle uusi suunta. Keinoja tämän toteuttamiseen etsitään talouden asiantuntija Joni Rintamaan ja juontaja Jaana Pelkosen avulla.</desc>
-    <category lang="en">Finnish</category>
-    <category lang="en">Reality TV</category>
-    <category lang="en">Entertainment</category>
-    <episode-num system="onscreen">S2 E7</episode-num>
-    <date>2025</date>
-  </programme>
-  <programme start="20261230160000 +0000" stop="20261230170000 +0000" channel="Hero.fi@SD">
-    <title>Rata auki</title>
-    <sub-title>Juuret pitävät pystyssä</sub-title>
-    <desc>Jämsän perinteiset kesäravit johdattavat päähenkilöt takaisin juurilleen. Hannu palaa lapsuudenmaisemiinsa perheensä luo. Milla pohtii suhdettaan äitinsä perintöön Tapion tarkastellessa omaa pitkää uraansa. Teemu valmistautuu tärkeään näytönpaikkaan.</desc>
-    <category lang="en">Finnish</category>
-    <category lang="en">Reality TV</category>
-    <category lang="en">Entertainment</category>
     <episode-num system="onscreen">S1 E3</episode-num>
-    <date>2026</date>
-  </programme>
-  <programme start="20261230170000 +0000" stop="20261230180000 +0000" channel="Hero.fi@SD">
-    <title>Maailman salatuimmat hotellit</title>
-    <sub-title>Episode 3</sub-title>
-    <desc>Yksinäisyyden luksusta. Entisaikojen vankilassa Cornwallissa majoitutaan nykyään vapaaehtoisesti, koska paikka toimii luksushotellina. Nykyihmiselle yksinäisyys on luksusta, ja siitä voi nauttia Walesin maaseudulla järven rannalla tai majakkasaarella Ruotsissa. Eteläafrikkalaisessa vuoristohotellissa ja sademetsän kätköissä Australiassa voi kokea olevansa osa luontoa. Englantilainen lifestyleohjelma.</desc>
-    <category lang="en">Education</category>
-    <category lang="en">Documentary</category>
-    <category lang="en">World's Most Secret Hotels</category>
-    <episode-num system="onscreen">S2 E3</episode-num>
-    <credits>Jacques Nel
+    <credits>Nonna Tähtinen
     
-      <director>Fergus Thom</director>
-      <director>Jacques Nel</director>
-    </credits>
-    <date>2025</date>
-  </programme>
-  <programme start="20261230180000 +0000" stop="20261230190000 +0000" channel="Hero.fi@SD">
-    <title>Michelin-kokkien keittiöissä</title>
-    <sub-title>Alex Dilling</sub-title>
-    <desc>Alex Dilling. Lontoolaisen Hotel Café Royalin keittiömestari Alex Dilling esittelee kaksi nimikkoannostaan, joista toinen nojaa ranskalaiseen ja toinen hieman yllättäen amerikkalaiseen keittiöön. Kanadalainen ruokareality.</desc>
-    <category lang="en">Cookery</category>
-    <category lang="en">Lifestyle</category>
-    <category lang="en">Into the Kitchen</category>
-    <episode-num system="onscreen">S1 E1</episode-num>
-    <credits>Tadeusz Kolodziejczyk
-    
-      <director>Tadeusz Kolodziejczyk</director>
-    </credits>
-    <date>2025</date>
-  </programme>
-  <programme start="20261230190000 +0000" stop="20261230195500 +0000" channel="Hero.fi@SD">
-    <title>Kummeli esittää: Kontio &amp; Parmas</title>
-    <sub-title>Saija, Valkeakosken Platon</sub-title>
-    <desc>Ruudun alkuperäissarjojen tarjonta sai näyttävän lisäyksen, kun legendaarisesta Kummeli-sketsiryhmästä tutut koomikot toivat uuden sarjansa Ruutuun. Kummeli esittää: Kontio &amp; Parmas on hulvaton draamakomedia Valkeakosken poliisilaitoksen arjesta. Sarjan tekijöinä ja rooleissa nähdään Kummelista tutut koomikot Heikki Silvennoinen, Timo Kahilainen, Heikki Vihinen ja Heikki Hela.</desc>
-    <category lang="en">Finnish</category>
-    <category lang="en">Comedy</category>
-    <episode-num system="onscreen">S4 E2</episode-num>
-    <credits>Linda Wiklund
-    
-      <actor>Heikki Silvennoinen</actor>
-      <actor>Elsa Saisio</actor>
-      <actor>Mari Perankoski</actor>
-      <actor>Linda Wiklund</actor>
-    </credits>
-    <date>2021</date>
-  </programme>
-  <programme start="20261230195500 +0000" stop="20261230200000 +0000" channel="Hero.fi@SD">
-    <title>Tulossa: Pelkokerroin - Kauhujen Kartano</title>
-    <desc>Tulossa Nelonen Median kanavilla. Kotimainen ohjelma.</desc>
-    <category lang="en">Finnish</category>
-    <category lang="en">Other</category>
-    <category lang="en">Entertainment</category>
-    <date>2026</date>
-  </programme>
-  <programme start="20261230200000 +0000" stop="20261230203000 +0000" channel="Hero.fi@SD">
-    <title>Poliisit</title>
-    <sub-title>Kielimuuria Helsingissä</sub-title>
-    <desc>Kielimuuria Helsingissä. Söderit suuntaavat jumppatuokion kautta kiireiseen työvuoroon. Partio kohtaa kielimuurin leiriytyjiä jututtaessaan. Aamuyöllä tappelut työllistävät kaupungilla.\n Kotimainen realitysarja.</desc>
-    <category lang="en">Finnish</category>
-    <category lang="en">Documentary</category>
-    <episode-num system="onscreen">S10 E23</episode-num>
-    <credits>Marja Halonen
-    
-      <director>Anna Taipale</director>
-      <director>Marja Halonen</director>
-    </credits>
-    <date>2017</date>
-  </programme>
-  <programme start="20261230203000 +0000" stop="20261230210000 +0000" channel="Hero.fi@SD">
-    <title>Poliisit</title>
-    <sub-title>Tulipalo Joensuussa</sub-title>
-    <desc>Tulipalo Joensuussa. Miika haastaa Ollin otteluun, jonka lopputulos yllättää kaikki. Karkuun lähteneen mopon omistaja selvitetään sherlockmaisella päättelyllä. Aamuyöllä suuri rakennus loimuaa tulessa\n Kotimainen realitysarja.</desc>
-    <category lang="en">Finnish</category>
-    <category lang="en">Documentary</category>
-    <episode-num system="onscreen">S10 E24</episode-num>
-    <credits>Marja Halonen
-    
-      <director>Anna Taipale</director>
-      <director>Marja Halonen</director>
-    </credits>
-    <date>2017</date>
-  </programme>
-  <programme start="20261230210000 +0000" stop="20261230220000 +0000" channel="Hero.fi@SD">
-    <title>Arman Pohjantähden alla</title>
-    <sub-title>Metsästys</sub-title>
-    <desc>Arman Pohjantähden alla on Arman Alizadin uusi dokumenttisarja Suomesta ja suomalaisuudesta. 10-osainen sarja on läpileikkaus suomalaiseen yhteiskuntaan ja aiheisiin, jotka puhuttavat ja pelottavat. Alizad haluaa kohdata silmästä silmään sen, miltä moni muu sulkee silmänsä. Jaksojen teemat ovat: rikos ja rangaistus, asunnottomuus, cannonball, päihderiippuvuus,vanhustyö, oikeus ja kohtuus, turvapaikanhakijat, puolustusvoimat, ravinto ja suomalaisuus.</desc>
-    <category lang="en">Finnish</category>
-    <category lang="en">Documentary</category>
-    <episode-num system="onscreen">S2 E6</episode-num>
-    <credits>Arman Alizad
-    
-      <actor>Arman Alizad</actor>
-    </credits>
-    <date>2016</date>
-  </programme>
-  <programme start="20261230220000 +0000" stop="20261230223500 +0000" channel="Hero.fi@SD">
-    <title>Paratiisihotelli Ruotsi 2.0</title>
-    <sub-title>Tervetuloa kauhutivoliin</sub-title>
-    <desc>Tervetuloa kauhutivoliin. Paratiisi muuttuu kauhutivoliksi. Pariseremonian tuolit ratkaistaan kauhupyörällä, ja hotelliin saapuu kauhistuttava klovni, joka säikäyttää yhden asukkaista pahanpäiväisesti. Ruotsalainen realitysarja.</desc>
-    <category lang="en">Nordic</category>
-    <category lang="en">Reality TV</category>
-    <category lang="en">Entertainment</category>
-    <episode-num system="onscreen">S2 E5</episode-num>
-    <date>2023</date>
-  </programme>
-  <programme start="20261230223500 +0000" stop="20261230231500 +0000" channel="Hero.fi@SD">
-    <title>Paratiisihotelli Ruotsi 2.0</title>
-    <sub-title>Huono pila</sub-title>
-    <desc>Huono pila. Klovni nappaa yhden suklaalevyistä, ja muutama asukas päättää kostaa sen pienellä pilalla. Jälkimainingeissa tunteet ovat pinnassa, ja selviteltävää jää seuraavaan aamuunkin. Ruotsalainen realitysarja.</desc>
-    <category lang="en">Nordic</category>
-    <category lang="en">Reality TV</category>
-    <category lang="en">Entertainment</category>
-    <episode-num system="onscreen">S2 E6</episode-num>
-    <date>2023</date>
-  </programme>
-  <programme start="20261230231500 +0000" stop="20261231031500 +0000" channel="Hero.fi@SD">
-    <title>Airing Break</title>
-    <desc>The channel is currently not airing.</desc>
-    <category lang="en">Unclassified</category>
-    <category lang="en">Non-recordables</category>
-  </programme>
-  <programme start="20261231031500 +0000" stop="20261231060000 +0000" channel="Hero.fi@SD">
-    <title>Airing Break</title>
-    <desc>The channel is currently not airing.</desc>
-    <category lang="en">Unclassified</category>
-    <category lang="en">Non-recordables</category>
-  </programme>
-  <programme start="20261231060000 +0000" stop="20261231100000 +0000" channel="Hero.fi@SD">
-    <title>Airing Break</title>
-    <desc>The channel is currently not airing.</desc>
-    <category lang="en">Unclassified</category>
-    <category lang="en">Non-recordables</category>
-  </programme>
-  <programme start="20261231100000 +0000" stop="20261231135500 +0000" channel="Hero.fi@SD">
-    <title>Airing Break</title>
-    <desc>The channel is currently not airing.</desc>
-    <category lang="en">Unclassified</category>
-    <category lang="en">Non-recordables</category>
-  </programme>
-  <programme start="20261231135500 +0000" stop="20261231150000 +0000" channel="Hero.fi@SD">
-    <title>MasterChef Australia</title>
-    <sub-title>Episode 20</sub-title>
-    <desc>Höyry hurmaa. Sometähti ja ravintoloitsija Vincent Yeow Lim saapuu vierailevaksi tuomariksi koskemattomuushaasteeseen. Hän haluaa nähdä höyryn nousevan, eli kilpailijat pääsevät tutustumaan höyrytyksen saloihin. Haasteen kaksi parasta saa koskemattomuuden. Australialainen viihdeohjelma.</desc>
-    <category lang="en">Reality TV</category>
-    <category lang="en">Entertainment</category>
-    <category lang="en">MasterChef Australia</category>
-    <episode-num system="onscreen">S18 E20</episode-num>
-    <credits>Michael Venables
-    
-      <director>Michael Venables</director>
+      <director>Nonna Tähtinen</director>
     </credits>
     <date>2026</date>
   </programme>
-  <programme start="20261231150000 +0000" stop="20261231160000 +0000" channel="Hero.fi@SD">
-    <title>Raharemontti</title>
-    <sub-title>Perheen pelastaja</sub-title>
-    <desc>Perheen pelastaja. Tiina tuntee häpeää taloustilanteestaan, sillä hän otti pakkotilanteessa kalliin lainan perheensä hyväksi. Vesivahinko ja auton moottoririkko kärjistivät rahaongelmat ja Tiina pelkää miten hänen ja lasten käy. Ratkaisuja tilanteeseen etsivät juontaja Jaana Pelkonen, talousasiantuntija Joni Rintamaa sekä psykologi Karoliina Mellanen.</desc>
+  <programme start="20261231210100 +0000" stop="20261231212500 +0000" channel="YleTV2.fi@SD">
+    <title>Olaus ja amerikkalainen unelma</title>
+    <sub-title>Ikinä ei tiedä milloin kaikki loppuu</sub-title>
+    <desc>Pudotuspelit eivät etene toivotusti, ja Olaus tekee suuren päätöksen: hän vaihtaa joukkuetta Kentuckyn yliopistojoukkueen Wildcatsin riveihin. Kuinka tuore pari kestää etäsuhteen? Voimaa ja varmuutta päätöksiin Olaus saa uskosta ja seurakunnasta.</desc>
     <category lang="en">Finnish</category>
-    <category lang="en">Reality TV</category>
-    <category lang="en">Entertainment</category>
-    <episode-num system="onscreen">S2 E8</episode-num>
-    <date>2025</date>
-  </programme>
-  <programme start="20261231160000 +0000" stop="20261231170000 +0000" channel="Hero.fi@SD">
-    <title>Rata auki</title>
-    <sub-title>Kuninkuuden kynnyksellä</sub-title>
-    <desc>Ravikesä lähestyy huipennustaan. Vermon keskiviikkoravit ja Mikkelin St Michel tarjoavat viimeiset mahdollisuudet hioa kuntoa ennen Kuninkuusraveja. Teemu saa Ninalta uuden mahdollisuuden. Hevosten hoito, valmistautuminen ja ratkaisevat\nkilpailut nostavat paineita entisestään. Kaikki tietävät, että pian koittaa hetki johon koko kausi huipentuu.</desc>
-    <category lang="en">Finnish</category>
-    <category lang="en">Reality TV</category>
-    <category lang="en">Entertainment</category>
+    <category lang="en">Documentary</category>
     <episode-num system="onscreen">S1 E4</episode-num>
     <date>2026</date>
   </programme>
-  <programme start="20261231170000 +0000" stop="20261231180000 +0000" channel="Hero.fi@SD">
-    <title>Maailman salatuimmat hotellit</title>
-    <sub-title>Episode 4</sub-title>
-    <desc>Elämyksiä etsimässä. Nykymatkailijat hakevat lomakohteiltaan elämyksiä. Niitä tarjoavat majakkahotelli Kanariansaarilla, moderni mestariteos Meksikossa ja kelluva pakopaikka Englannin maaseudulla. Historiallisia elämyksiä voi hakea keskiaikaisesta majatalosta Ryessa tai vanhasta loistohotellista Alpeilla. Englantilainen lifestyleohjelma.</desc>
-    <category lang="en">Education</category>
-    <category lang="en">Documentary</category>
-    <category lang="en">World's Most Secret Hotels</category>
-    <episode-num system="onscreen">S2 E4</episode-num>
-    <credits>Jacques Nel
-    
-      <director>Fergus Thom</director>
-      <director>Jacques Nel</director>
-    </credits>
-    <date>2025</date>
-  </programme>
-  <programme start="20261231180000 +0000" stop="20261231190000 +0000" channel="Hero.fi@SD">
-    <title>Michelin-kokkien keittiöissä</title>
-    <sub-title>Ambition</sub-title>
-    <desc>Kirk Westaway. Singaporessa toimiva keittiömestari Kirk Westaway tekee brittiläistyylistä ruokaa modernilla otteella. Singaporelaisittain eksoottinen linja on saanut osakseen paljon ihailua sekä kaksi Michelin-tähteä. Kanadalainen ruokareality.</desc>
-    <category lang="en">Cookery</category>
-    <category lang="en">Lifestyle</category>
-    <category lang="en">Into the Kitchen</category>
-    <episode-num system="onscreen">S1 E2</episode-num>
-    <credits>Tadeusz Kolodziejczyk
-    
-      <director>Tadeusz Kolodziejczyk</director>
-    </credits>
-    <date>2025</date>
-  </programme>
-  <programme start="20261231190000 +0000" stop="20261231190500 +0000" channel="Hero.fi@SD">
-    <title>Tulossa: Pelkokerroin - Kauhujen Kartano</title>
-    <desc>Tulossa Nelonen Median kanavilla. Kotimainen ohjelma.</desc>
-    <category lang="en">Finnish</category>
-    <category lang="en">Other</category>
-    <category lang="en">Entertainment</category>
-    <date>2026</date>
-  </programme>
-  <programme start="20261231190500 +0000" stop="20261231200000 +0000" channel="Hero.fi@SD">
-    <title>Kummeli esittää: Kontio &amp; Parmas</title>
-    <sub-title>Keke tulee Koskiin</sub-title>
-    <desc>Tasa-arvovaltuutettu Keijo-Sinikka Kahvipannu-Varsiselleri saapuu sekavaan tilanteeseen. Kotimainen draamakomedia.</desc>
-    <category lang="en">Finnish</category>
-    <category lang="en">Comedy</category>
-    <episode-num system="onscreen">S4 E3</episode-num>
-    <credits>Linda Wiklund
-    
-      <actor>Heikki Silvennoinen</actor>
-      <actor>Elsa Saisio</actor>
-      <actor>Mari Perankoski</actor>
-      <actor>Linda Wiklund</actor>
-    </credits>
-    <date>2021</date>
-  </programme>
-  <programme start="20261231200000 +0000" stop="20261231203000 +0000" channel="Hero.fi@SD">
-    <title>Poliisit</title>
-    <sub-title>Kissavaras liikkeellä Turussa</sub-title>
-    <desc>Kissavaras liikkeellä Turussa. Eero ja Tomas kutsutaan hätiin, kun kissavaras retuuttaa eläintä metsässä. Oudosti ajelevan auton kuljettajalla on oma näkemys partion toimenpiteistä.\n Kotimainen realitysarja.</desc>
+  <programme start="20261231212500 +0000" stop="20261231220400 +0000" channel="YleTV2.fi@SD">
+    <title>Metsuri</title>
+    <desc>Raportti metsätyömiehen toiveista ja todellisuudesta. Todellisuutena on raskas työ, niukka toimeentulo ja ammattitaudit. Toiveina koulutus, sosiaaliturva ja paremmat työolot.</desc>
     <category lang="en">Finnish</category>
     <category lang="en">Documentary</category>
-    <episode-num system="onscreen">S10 E25</episode-num>
-    <credits>Marja Halonen
+    <category lang="en">Movies</category>
+    <credits>Pekka Patosaari
     
-      <director>Anna Taipale</director>
-      <director>Marja Halonen</director>
+      <director>Pekka Patosaari</director>
     </credits>
-    <date>2017</date>
+    <date>1971</date>
+  </programme>
+  <programme start="20261231220400 +0000" stop="20270101020400 +0000" channel="YleTV2.fi@SD">
+    <title>Airing Break</title>
+    <desc>The channel is currently not airing.</desc>
+    <category lang="en">Unclassified</category>
+    <category lang="en">Non-recordables</category>
   </programme>
 </tv>

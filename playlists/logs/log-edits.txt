@@ -13381,3 +13381,81 @@ ISSUES / ERRORS:
   * 4323 links returned a confirmed failure (see dead details).
   * This run started +8h 08m after its scheduled time (2026-12-29T11:23:00Z); GitHub's scheduler delayed it. The schedule guard (.github/workflows/schedule-guard.yml) now catches up on delayed or dropped slots.
 
+========================================================================================
+RUN ID:       20261229T220555Z-3153
+TIMESTAMP:    2026-12-29 05:38 PM EST (2026-12-29T22:05:55Z -> 2026-12-29T22:38:13Z)
+LABEL / TYPE: 4:41 PM final check (catch-up +24m) [final_check]
+STATUS:       WARNING (checked=True, duration=1937.65s)
+PLAYLISTS:    working=16538 / unique=32035 (dead=4231, unverified=11266)
+COUNTRIES:    176 country playlists updated in playlists/countries/
+A&E CHANNELS: 217 working / 389 unique (playlists/AE_Channels.m3u)
+LOG EDITS:    +553 channels added / -585 channels removed (baseline: PremiumTV_all.m3u)
+ADDED CHANNELS (SAMPLE):
+  + [Finland] MTV Ava (aria-plus) -> (https://live-fi.tvkaista.net/ava/live.m3u8?hd=true
+  + [USA] [Portugal Primeira Liga] Benfica vs Sporting Lisbon 1 (FAWA) (doms9) -> http://193.47.62.41/hls/K555AAACC.m3u8
+  + [USA] [Hockey World Cup U20] Finland U20 vs USA U20 (FAWA) (doms9) -> http://193.47.62.41/hls/K555AACC.m3u8
+  + [USA] [English League One] Reading vs Peterborough (FAWA) (doms9) -> http://193.47.62.41/hls/K555AX.m3u8
+  + [USA] [NCAA American Football] Oklahoma State vs Clemson (FAWA) (doms9) -> http://193.47.62.41/hls/rrrrr.m3u8
+  + [USA] [Darts] Darts PDC World Championship (FAWA) (doms9) -> http://193.47.62.47/hls/LTTTAAAAAAQQQQX.m3u8
+  + [USA] [Premier League] Everton vs Manchester City | Español 2 (LA18) (doms9) -> https://am91cm5leq.fubo18.com/disney4/mono.m3u8?token=%5Bredacted%5D
+  + [USA] [Primeira Liga] Benfica vs Sporting de Lisboa | Español 3 (LA18) (doms9) -> https://am91cm5leq.fubo18.com/dsports/mono.m3u8?token=%5Bredacted%5D
+  + [USA] [Primeira Liga] Benfica vs Sporting de Lisboa | Español 1 (LA18) (doms9) -> https://am91cm5leq.fubo18.com/dsportsar/mono.m3u8?token=%5Bredacted%5D
+  + [USA] [Premier League] Everton vs Manchester City | Español 3 (LA18) (doms9) -> https://am91cm5leq.fubo18.com/universo/mono.m3u8?token=%5Bredacted%5D
+  + [USA] [Liga Portugal] Benfica vs Sporting CP | Main Feed (FUTBOLX) (doms9) -> https://bsj.futx.nx.kg/ben/index.m3u8?token=%5Bredacted%5D
+  + [USA] [EFL Championship] Southampton vs West Ham | Main Feed (FUTBOLX) (doms9) -> https://bsj.futx.nx.kg/sou/index.m3u8?token=%5Bredacted%5D
+  + [USA] [ENG 5] Solihull Moors vs Forest Green Rovers | English (STRMGATE) (doms9) -> https://candyshop.st/live3/tv401889119/index.m3u8?st=FDAFkLFNSWynDktiAvCzyw&e=1798590609
+  + [USA] [CLUB FRIENDLY] Rayo Cantabria vs Tropezón | English (STRMGATE) (doms9) -> https://candyshop.st/live3/tv401953458/index.m3u8?st=Cn5bhl1ZdwcEudS_FpBtsQ&e=1798588806
+  + [International] Little Stars Universe (pluto-us) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/51c75f7bb6f26ba1cd00002f/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=39.0300&deviceLon=-77.4900&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
+  + [International] CNN HEADLINES (pluto-us) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5421f71da6af422839419cb3/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=39.0300&deviceLon=-77.4900&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
+  + [International] MST3K (pluto-us) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/545943f1c9f133a519bbac92/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=39.0300&deviceLon=-77.4900&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
+  + [International] Scripps News (pluto-us) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5459795fc9f133a519bc0bef/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=39.0300&deviceLon=-77.4900&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
+  + [International] Bloomberg TV+ (pluto-us) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/54ff7ba69222cb1c2624c584/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=39.0300&deviceLon=-77.4900&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
+  + [International] FailArmy (pluto-us) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/554158e864526b29254ff105/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=39.0300&deviceLon=-77.4900&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
+  + [International] Newsmax2 (pluto-us) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/55b179af994403942f3061d6/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=39.0300&deviceLon=-77.4900&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
+  + [International] Sky News (pluto-us) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/55b285cd2665de274553d66f/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=39.0300&deviceLon=-77.4900&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
+  + [International] World Poker Tour (pluto-us) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5616f9c0ada51f8004c4b091/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=39.0300&deviceLon=-77.4900&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
+  + [International] Y2Kids TV (pluto-us) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/56171fafada51f8004c4b40f/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=39.0300&deviceLon=-77.4900&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
+  + [International] Classic Movies Channel (pluto-us) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/561c5b0dada51f8004c4d855/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=39.0300&deviceLon=-77.4900&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
+  + [International] Pluto TV Action (pluto-us) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/561d7d484dc7c8770484914a/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=39.0300&deviceLon=-77.4900&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
+  + [International] Pluto TV Science (pluto-us) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/563a970aa1a1f7fe7c9daad7/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=39.0300&deviceLon=-77.4900&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
+  + [International] Pluto TV Horror (pluto-us) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/569546031a619b8f07ce6e25/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=39.0300&deviceLon=-77.4900&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
+  + [International] Funny AF (pluto-us) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/580e87ff497c73ba2f321dd3/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=39.0300&deviceLon=-77.4900&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
+  + [International] Pluto TV Cars (pluto-us) -> https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5812b3a4249444e05d09cc46/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=39.0300&deviceLon=-77.4900&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0
+REMOVED CHANNELS (SAMPLE):
+  - [Canada] NTV (CJON-DT) (previous) -> http://143.244.43.215:49893/ghLs2zdZSnFvSS00146d1d313e3e877129258db5c1707579b746f27f75f2f7efba8a/tracks-v1a1/mono.m3u8?token=%5Bredacted%5D
+  - [USA] [Basketball Euroleague] Baskonia vs Valencia (FAWA) (previous) -> http://193.47.62.41/hls/DHHH.m3u8
+  - [USA] [Basketball Euroleague] Partizan vs Zalgiris Kaunas (FAWA) (previous) -> http://193.47.62.41/hls/DHHHA.m3u8
+  - [USA] [Saudi Division 1] Al Bukiryah vs Al Najma (FAWA) (previous) -> http://193.47.62.41/hls/DJJJ.m3u8
+  - [USA] [Saudi Division 1] Al Okhdood vs Al Orubah (FAWA) (previous) -> http://193.47.62.41/hls/DJJJA.m3u8
+  - [USA] [UAE League] Al Sharjah vs Al Nasr (FAWA) (previous) -> http://193.47.62.41/hls/DJJJAA.m3u8
+  - [USA] [UAE League] United FC vs Khorfakkan (FAWA) (previous) -> http://193.47.62.41/hls/DJJJAAA.m3u8
+  - [USA] [Hockey Spengler Cup] Ilves vs Davos (FAWA) (previous) -> http://193.47.62.41/hls/DJJJAAAA.m3u8
+  - [USA] [Hockey World Cup U20] Switzerland U20 vs Czech Republic U20 (FAWA) (previous) -> http://193.47.62.41/hls/FRRR.m3u8
+  - [USA] [Basketball Eurocup] PAOK vs Bahcesehir Kol (FAWA) (previous) -> http://193.47.62.41/hls/FRRRA.m3u8
+  - [USA] [Portugal Primeira Liga] Casa Pia vs Famalicao (FAWA) (previous) -> http://193.47.62.41/hls/FRRRAA.m3u8
+  - [USA] [English National League] Forest Green vs Solihull Moors (FAWA) (previous) -> http://193.47.62.41/hls/FRRRAAA.m3u8
+  - [USA] [Basketball Euroleague] Hapoel Tel Aviv vs Maccabi Tel Aviv (FAWA) (previous) -> http://193.47.62.41/hls/FRRRAAAA.m3u8
+  - [USA] [Hockey Spengler Cup] Collegiate Selects vs Adler Mannheim (FAWA) (previous) -> http://193.47.62.41/hls/FRRRAAAAQ.m3u8
+  - [USA] [Egypt Premier League] El Gaish vs Ceramica Cleopatra (FAWA) (previous) -> http://193.47.62.41/hls/HEEEE.m3u8
+  - [USA] [Egypt Premier League] Wadi Degla vs Asyut Petroleum (FAWA) (previous) -> http://193.47.62.41/hls/HEEEEA.m3u8
+  - [USA] [Saudi Division 1] Al Wehda vs Jeddah (FAWA) (previous) -> http://193.47.62.41/hls/HEEEEAA.m3u8
+  - [USA] [Tanzania Ligi Kuu Bara] Kagera Sugar vs Pamba (FAWA) (previous) -> http://193.47.62.41/hls/HEEEEAAA.m3u8
+  - [USA] [UAE League] Al Ain vs Ajman (FAWA) (previous) -> http://193.47.62.41/hls/HEEEEAAAA.m3u8
+  - [USA] [English League One] Wycombe vs Stevenage (FAWA) (previous) -> http://193.47.62.41/hls/K555.m3u8
+  - [USA] [English League One] Reading vs Peterborough (FAWA) (previous) -> http://193.47.62.41/hls/K555A.m3u8
+  - [USA] [English League Two] Walsall vs Chesterfield (FAWA) (previous) -> http://193.47.62.41/hls/K555AA.m3u8
+  - [USA] [English League Two] York City vs Fleetwood (FAWA) (previous) -> http://193.47.62.41/hls/K555AAA.m3u8
+  - [USA] [English National League] Boston Utd vs Harrogate (FAWA) (previous) -> http://193.47.62.41/hls/P333.m3u8
+  - [USA] [English National League] Wealdstone vs Eastleigh (FAWA) (previous) -> http://193.47.62.41/hls/P333A.m3u8
+  - [USA] [English League Two] Accrington vs Rotherham (FAWA) (previous) -> http://193.47.62.41/hls/P333AA.m3u8
+  - [USA] [English League Two] Colchester vs Crawley (FAWA) (previous) -> http://193.47.62.41/hls/P333AAA.m3u8
+  - [USA] [English League Two] Crewe vs Tranmere (FAWA) (previous) -> http://193.47.62.41/hls/P333AAAA.m3u8
+  - [USA] [English League Two] Gillingham vs Barnet (FAWA) (previous) -> http://193.47.62.41/hls/P333AAAAA.m3u8
+  - [USA] [English League Two] Grimsby vs Oldham (FAWA) (previous) -> http://193.47.62.41/hls/P333AAAAAQ.m3u8
+ISSUES / ERRORS:
+  * Reference check 'pflix' failed: GET https://pflix.net/live failed: HTTP Error 429: Too Many Requests
+  * Live-event gate refused 8 fixture(s) with no working feed.
+  * 11266 links could not be confirmed after retries (see unverified details).
+  * 4231 links returned a confirmed failure (see dead details).
+  * This run started +25m after its scheduled time (2026-12-29T21:41:00Z); GitHub's scheduler delayed it. The schedule guard (.github/workflows/schedule-guard.yml) now catches up on delayed or dropped slots.
+
