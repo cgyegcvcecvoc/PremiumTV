@@ -1,6 +1,6 @@
 # Playlist and guide verification
 
-- **Generated:** 2026-12-29T14:58:21+00:00 UTC
+- **Generated:** 2026-12-29T15:42:29+00:00 UTC
 - **Playlists checked:** 182 (46473 entries)
 - **Playlists with problems:** 0
 - **Playlists with guide-coverage notes:** 78
@@ -47,7 +47,7 @@
 | `playlists/countries/Burundi.m3u` | 3 | Entertainment, International | 0 | 0 | 1 | 0 | 3/3 (100.0%) | 0 (0.0%) |
 | `playlists/countries/Cambodia.m3u` | 20 | International, Education, Asia, Entertainment, Religious | 0 | 0 | 1 | 0 | 15/15 (100.0%) | 1 (6.7%) |
 | `playlists/countries/Cameroon.m3u` | 6 | Africa, Culture, International, Movies, News | 0 | 0 | 1 | 0 | 6/6 (100.0%) | 0 (0.0%) |
-| `playlists/countries/Canada.m3u` | 711 | Sports, Lifestyle, NBC, Cartoons, PBS, Game Shows, Canada, Music, Documentary, Movies, News, Religious, Entertainment, Culture, A&E Networks, International, Kids, Business, Education, Series, Animals & Nature, Legislative, Weather, Other, Crime | 0 | 0 | 1 | 0 | 490/490 (100.0%) | 92 (18.8%) |
+| `playlists/countries/Canada.m3u` | 711 | Sports, Lifestyle, NBC, Cartoons, PBS, Game Shows, Canada, Music, Documentary, Movies, News, Religious, Entertainment, Culture, A&E Networks, International, Kids, Business, Education, Series, Legislative, Weather, Other, Crime | 0 | 0 | 1 | 0 | 490/490 (100.0%) | 92 (18.8%) |
 | `playlists/countries/Cape_Verde.m3u` | 1 | Music | 0 | 0 | 1 | 0 | 1/1 (100.0%) | 0 (0.0%) |
 | `playlists/countries/Caribbean_Netherlands.m3u` | 3 | Bonaire, Culture | 0 | 0 | 1 | 0 | 3/3 (100.0%) | 0 (0.0%) |
 | `playlists/countries/Chad.m3u` | 1 | International | 0 | 0 | 1 | 0 | 1/1 (100.0%) | 0 (0.0%) |
@@ -90,7 +90,7 @@
 | `playlists/countries/Iceland.m3u` | 3 | International, News | 0 | 0 | 1 | 0 | 3/3 (100.0%) | 2 (66.7%) |
 | `playlists/countries/India.m3u` | 1571 | Sports, Lifestyle, NBC, Cartoons, PBS, News, India, Entertainment, Religious, Movies, Music, Documentary, Backup, Indian Bangla, Kids, Culture, Education, Business, Legislative, International, New, Review, Comedy, Weather, Other | 0 | 0 | 1 | 0 | 970/970 (100.0%) | 312 (32.2%) |
 | `playlists/countries/Indonesia.m3u` | 100 | Sports, Lifestyle, NBC, Asia, International, Religious, News, Music, Entertainment, Culture, Kids, Legislative, Movies | 0 | 0 | 1 | 0 | 99/99 (100.0%) | 43 (43.4%) |
-| `playlists/countries/International.m3u` | 3193 | Sports, Lifestyle, Fox Channels, CBS, NBC, NBC Sports Channels, Cartoons, PBS, Game Shows, News, Beachcam, LᴏᴄᴀʟNᴏᴡ: More Cities, NZ, Movies, Entertainment, Music, International, Documentary, Au, Local TV, Kids, A&E Networks, Comedy, En Español, Andalucía, Reality, Drama, AE, BE, Cataluña, Crime, FI, Nz, Classic TV, Musicales, Business, Int. Europa, Online TV, Sci-Fi, Series, Infantiles, Religious, Int. América, NL, Religiosos, SA, CREATORS, Int. Otros, País Vasco, PH, Canarias, Rádios, Season's Greetings, True Crime, Westerns, 100 ou Mais, Aria Web Channels, C. de Madrid, C. Valenciana, Castilla-La Mancha, Eventuales, Extremadura, Galicia, IE, Int. Asia, PT, Spanish Language, Sydney, Brisbane, Cantabria, Crime Drama, Educational, Europe, Global TV, HISTORY + DOCS, LU, LᴏᴄᴀʟNᴏᴡ: Action, SG, TH, Animals & Nature, Family, Other, C. Foral de Navarra | 0 | 0 | 1 | 0 | 2335/2335 (100.0%) | 466 (20.0%) |
+| `playlists/countries/International.m3u` | 3193 | Sports, Lifestyle, Fox Channels, CBS, NBC, NBC Sports Channels, Cartoons, PBS, Game Shows, News, Beachcam, LᴏᴄᴀʟNᴏᴡ: More Cities, NZ, Movies, Entertainment, Music, International, Documentary, Au, Local TV, Kids, A&E Networks, Comedy, En Español, Andalucía, Reality, Drama, AE, BE, Cataluña, Crime, FI, Nz, Classic TV, Musicales, Business, Int. Europa, Online TV, Sci-Fi, Series, Infantiles, Religious, Int. América, NL, Religiosos, SA, CREATORS, Int. Otros, País Vasco, PH, Canarias, Rádios, Season's Greetings, True Crime, Westerns, 100 ou Mais, Aria Web Channels, C. de Madrid, C. Valenciana, Castilla-La Mancha, Eventuales, Extremadura, Galicia, IE, Int. Asia, PT, Spanish Language, Sydney, Brisbane, Cantabria, Crime Drama, Educational, Europe, Global TV, HISTORY + DOCS, LU, LᴏᴄᴀʟNᴏᴡ: Action, SG, TH, Family, Other, Animals & Nature, C. Foral de Navarra | 0 | 0 | 1 | 0 | 2335/2335 (100.0%) | 466 (20.0%) |
 | `playlists/countries/Iran.m3u` | 119 | Sports, Lifestyle, NBC, Asia, International, Movies, News, Religious, Entertainment, Kids, Music, Culture, United States, Other | 0 | 0 | 1 | 0 | 115/115 (100.0%) | 2 (1.7%) |
 | `playlists/countries/Iraq.m3u` | 66 | Sports, International, Religious, News, Asia, Kids, Culture, Documentary, Entertainment, Family | 0 | 0 | 1 | 0 | 60/60 (100.0%) | 0 (0.0%) |
 | `playlists/countries/Ireland.m3u` | 27 | Sports, International, News, Movies, Music | 0 | 0 | 1 | 0 | 27/27 (100.0%) | 1 (3.7%) |
@@ -103,7 +103,7 @@
 | `playlists/countries/Kazakhstan.m3u` | 17 | Sports, International, Asia, Culture, Kids, Movies | 0 | 0 | 1 | 0 | 14/14 (100.0%) | 5 (35.7%) |
 | `playlists/countries/Kenya.m3u` | 7 | International, Kids, Religious | 0 | 0 | 1 | 0 | 6/6 (100.0%) | 0 (0.0%) |
 | `playlists/countries/Kosovo.m3u` | 7 | International, Europe, News | 0 | 0 | 1 | 0 | 7/7 (100.0%) | 0 (0.0%) |
-| `playlists/countries/Kuwait.m3u` | 13 | Sports, Culture, International, Religious, Documentary, Entertainment, News | 0 | 0 | 1 | 0 | 11/11 (100.0%) | 0 (0.0%) |
+| `playlists/countries/Kuwait.m3u` | 13 | Sports, Culture, International, Religious, Documentary, Entertainment, News, Other | 0 | 0 | 1 | 0 | 11/11 (100.0%) | 0 (0.0%) |
 | `playlists/countries/Kyrgyzstan.m3u` | 4 | Culture, International, Kids | 0 | 0 | 1 | 0 | 4/4 (100.0%) | 0 (0.0%) |
 | `playlists/countries/Laos.m3u` | 8 | Lifestyle, International, Entertainment, Music, News | 0 | 0 | 1 | 0 | 8/8 (100.0%) | 0 (0.0%) |
 | `playlists/countries/Latin_America.m3u` | 1 | International | 0 | 0 | 1 | 0 | 1/1 (100.0%) | 0 (0.0%) |
@@ -181,8 +181,8 @@
 | `playlists/countries/Tunisia.m3u` | 7 | International, Africa, Music, News | 0 | 0 | 1 | 0 | 5/5 (100.0%) | 0 (0.0%) |
 | `playlists/countries/Turkey.m3u` | 178 | Sports, Lifestyle, NBC, Cartoons, International, News, Asia, Music, Entertainment, Religious, Culture, Kids, Movies, Business, Education, Other | 0 | 0 | 1 | 0 | 159/159 (100.0%) | 39 (24.5%) |
 | `playlists/countries/Turkmenistan.m3u` | 16 | Sports, International, Culture, Education, Music | 0 | 0 | 1 | 0 | 8/8 (100.0%) | 0 (0.0%) |
-| `playlists/countries/UK.m3u` | 820 | Sports, Lifestyle, NBC, Cartoons, Game Shows, United Kingdom, News, Entertainment, Movies, Religious, A&E Networks, Music, Documentary, UK, Kids, International, Backup, Aria Web Channels, Comedy, Education, Series, Business, Culture, Other, Europe | 0 | 0 | 1 | 0 | 596/596 (100.0%) | 95 (15.9%) |
-| `playlists/countries/USA.m3u` | 5329 | Sports, Lifestyle, Fox Channels, CBS, NBC, NBC Sports Channels, Cartoons, PBS, Game Shows, United States, Movies, Entertainment, Music, Series, Religious, Documentary, News, Kids, Legislative, A&E Networks, International, Education, Comedy, Classic TV, Business, Culture, Family, Canada, En Español, Aria Web Channels, Weather, Backup, India, Other, Au, Reality, Sci-Fi, Paranormal, Westerns, NZ, Spanish Language, Drama, Animals & Nature, Crime, True Crime | 0 | 0 | 1 | 0 | 3059/3059 (100.0%) | 1295 (42.3%) |
+| `playlists/countries/UK.m3u` | 820 | Sports, Lifestyle, NBC, Cartoons, Game Shows, United Kingdom, News, Entertainment, Movies, Religious, A&E Networks, Music, UK, Documentary, Kids, International, Backup, Aria Web Channels, Comedy, Education, Series, Business, Culture, Europe | 0 | 0 | 1 | 0 | 596/596 (100.0%) | 95 (15.9%) |
+| `playlists/countries/USA.m3u` | 5329 | Sports, Lifestyle, Fox Channels, CBS, NBC, NBC Sports Channels, Cartoons, PBS, Game Shows, United States, Movies, Entertainment, Music, Series, Religious, Documentary, News, Kids, Legislative, A&E Networks, International, Education, Comedy, Classic TV, Business, Culture, Family, Canada, En Español, Aria Web Channels, Weather, Backup, Other, Au, Reality, Sci-Fi, Paranormal, Westerns, NZ, Spanish Language, Drama, Crime, True Crime | 0 | 0 | 1 | 0 | 3059/3059 (100.0%) | 1295 (42.3%) |
 | `playlists/countries/Uganda.m3u` | 13 | International, Africa, Religious, Entertainment | 0 | 0 | 1 | 0 | 13/13 (100.0%) | 2 (15.4%) |
 | `playlists/countries/Ukraine.m3u` | 85 | Sports, Lifestyle, International, Europe, News, Entertainment, Movies, Music, Religious, Documentary, Kids, Legislative, Other | 0 | 0 | 1 | 0 | 77/77 (100.0%) | 6 (7.8%) |
 | `playlists/countries/United_Arab_Emirates.m3u` | 56 | NBC, Cartoons, International, News, Entertainment, Music, Religious, Kids, Movies, Business, Documentary, Family | 0 | 0 | 1 | 0 | 45/45 (100.0%) | 2 (4.4%) |
@@ -194,7 +194,7 @@
 | `playlists/countries/Western_Sahara.m3u` | 4 | Other, Int. África | 0 | 0 | 1 | 0 | 1/1 (100.0%) | 0 (0.0%) |
 | `playlists/countries/Yemen.m3u` | 3 | International, News, Religious | 0 | 0 | 1 | 0 | 3/3 (100.0%) | 0 (0.0%) |
 | `playlists/countries/Zimbabwe.m3u` | 1 | Religious | 0 | 0 | 1 | 0 | 1/1 (100.0%) | 0 (0.0%) |
-| `playlists/live/USA.m3u` | 5329 | Sports, Lifestyle, Fox Channels, CBS, NBC, NBC Sports Channels, Cartoons, PBS, Game Shows, United States, Movies, Entertainment, Music, Series, Religious, Documentary, News, Kids, Legislative, A&E Networks, International, Education, Comedy, Classic TV, Business, Culture, Family, Canada, En Español, Aria Web Channels, Weather, Backup, India, Other, Au, Reality, Sci-Fi, Paranormal, Westerns, NZ, Spanish Language, Drama, Animals & Nature, Crime, True Crime | 0 | 0 | 1 | 0 | 3059/3059 (100.0%) | 1295 (42.3%) |
+| `playlists/live/USA.m3u` | 5329 | Sports, Lifestyle, Fox Channels, CBS, NBC, NBC Sports Channels, Cartoons, PBS, Game Shows, United States, Movies, Entertainment, Music, Series, Religious, Documentary, News, Kids, Legislative, A&E Networks, International, Education, Comedy, Classic TV, Business, Culture, Family, Canada, En Español, Aria Web Channels, Weather, Backup, Other, Au, Reality, Sci-Fi, Paranormal, Westerns, NZ, Spanish Language, Drama, Crime, True Crime | 0 | 0 | 1 | 0 | 3059/3059 (100.0%) | 1295 (42.3%) |
 
 ## Problems
 
@@ -237,7 +237,7 @@ The `categories/` shelf is re-planned from the published playlists on every run:
 | 29 | `categories/USA/Religious.m3u` | USA | Religious | 115 | ok |
 | 30 | `categories/USA/Religious_Backups.m3u` | USA | Religious Backups | 18 | ok |
 | 31 | `categories/USA/Documentary.m3u` | USA | Documentary | 111 | ok |
-| 32 | `categories/USA/Documentary_Backups.m3u` | USA | Documentary Backups | 113 | ok |
+| 32 | `categories/USA/Documentary_Backups.m3u` | USA | Documentary Backups | 114 | ok |
 | 33 | `categories/USA/News.m3u` | USA | News | 101 | ok |
 | 34 | `categories/USA/News_Backups.m3u` | USA | News Backups | 103 | ok |
 | 35 | `categories/USA/Kids.m3u` | USA | Kids | 82 | ok |
@@ -265,7 +265,7 @@ The `categories/` shelf is re-planned from the published playlists on every run:
 | 57 | `categories/USA/Aria_Web_Channels.m3u` | USA | Aria Web Channels | 5 | ok |
 | 58 | `categories/USA/Weather.m3u` | USA | Weather | 5 | ok |
 | 59 | `categories/USA/Weather_Backups.m3u` | USA | Weather Backups | 11 | ok |
-| 60 | `categories/USA/Other.m3u` | USA | Other | 7 | ok |
+| 60 | `categories/USA/Other.m3u` | USA | Other | 8 | ok |
 | 61 | `categories/All/Sports.m3u` | World | Sports | 679 | ok |
 | 62 | `categories/All/Sports_Backups.m3u` | World | Sports Backups | 337 | ok |
 | 63 | `categories/All/Lifestyle.m3u` | World | Lifestyle | 609 | ok |

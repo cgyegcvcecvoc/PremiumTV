@@ -1,6 +1,6 @@
 # Category shelf
 
-- **Shelf rebuilt:** 2026-12-29 14:58 UTC (2026-12-29 09:58 AM EST) — _nightly deep link check_
+- **Shelf rebuilt:** 2026-12-29 15:42 UTC (2026-12-29 10:42 AM EST) — _category shelf_
 - **Sources:** [`playlists/PremiumTV.m3u`](../playlists/PremiumTV.m3u) for `All/`, [`playlists/live/USA.m3u`](../playlists/live/USA.m3u) for `USA.m3u` and `USA/`
 - **Order:** Sports -> Lifestyle -> Fox Channels -> CBS -> NBC -> NBC Sports Channels -> Cartoons -> PBS -> Game Shows (each followed by its own Backups group), then the long tail by size, `Other` last — the published order from `scripts/categorize.py`.
 - **One entry per channel:** a channel's spare feeds sit right after it in its `<category> Backups` group, best quality first.
@@ -43,7 +43,7 @@ Every file here is a slice of an already published playlist: same channels, same
 | 28 | Religious | 115 | [`Religious.m3u`](USA/Religious.m3u) |
 | 29 | Religious Backups | 18 | [`Religious_Backups.m3u`](USA/Religious_Backups.m3u) |
 | 30 | Documentary | 111 | [`Documentary.m3u`](USA/Documentary.m3u) |
-| 31 | Documentary Backups | 113 | [`Documentary_Backups.m3u`](USA/Documentary_Backups.m3u) |
+| 31 | Documentary Backups | 114 | [`Documentary_Backups.m3u`](USA/Documentary_Backups.m3u) |
 | 32 | News | 101 | [`News.m3u`](USA/News.m3u) |
 | 33 | News Backups | 103 | [`News_Backups.m3u`](USA/News_Backups.m3u) |
 | 34 | Kids | 82 | [`Kids.m3u`](USA/Kids.m3u) |
@@ -71,7 +71,7 @@ Every file here is a slice of an already published playlist: same channels, same
 | 56 | Aria Web Channels | 5 | [`Aria_Web_Channels.m3u`](USA/Aria_Web_Channels.m3u) |
 | 57 | Weather | 5 | [`Weather.m3u`](USA/Weather.m3u) |
 | 58 | Weather Backups | 11 | [`Weather_Backups.m3u`](USA/Weather_Backups.m3u) |
-| 59 | Other | 7 | [`Other.m3u`](USA/Other.m3u) |
+| 59 | Other | 8 | [`Other.m3u`](USA/Other.m3u) |
 
 Groups smaller than 3 channels keep no file of their own (they would be a one-link playlist) - they stay in `USA.m3u`, which always holds every US channel.
 
