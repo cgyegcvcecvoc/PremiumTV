@@ -798,6 +798,21 @@ def main(argv: list[str] | None = None) -> int:
             main_entries=report.get("playlist_entries"),
         )
 
+    # A re-run on a playlist the earlier gate already cleaned finds no event
+    # entries. Keep the previous report's refused fixtures so that no-op run
+    # does not erase the record of games that are still offline (issue #233).
+    if args.json_path != "-" and report.get("entries", 0) == 0:
+        prior_path = Path(args.json_path)
+        if prior_path.is_file():
+            try:
+                prior = json.loads(prior_path.read_text(encoding="utf-8"))
+            except (OSError, ValueError):
+                prior = {}
+            prior_refused = prior.get("refused") if isinstance(prior, dict) else None
+            if prior_refused:
+                report["refused"] = prior_refused
+                report["refused_fixtures"] = len(prior_refused)
+
     payload = json.dumps(report, indent=2, ensure_ascii=False) + "\n"
     markdown = render_markdown(report, str(args.playlist))
     if args.json_path == "-":

@@ -30,6 +30,10 @@ OUT = REPO_ROOT / "playlists" / "live-schedule.json"
 # still knows the game exists. 1.1.43 lists it as `offline` instead of
 # dropping it from the Live Events tab.
 GATE_REPORT = REPO_ROOT / "playlists" / "checks" / "live-event-gate.json"
+# The pre-gate pool. A later deep check that re-runs the gate on the already
+# cleaned playlist writes a report with no refused rows, so the archive and the
+# source copies are the durable place that still names a refused fixture.
+POOL_PATTERNS = ("playlists/PremiumTV_all.m3u", "playlists/sources/*.m3u")
 
 VERSUS = re.compile(r"\s+vs\.?\s+", re.IGNORECASE)
 TRAILER = re.compile(r"\s*\|.*$")
@@ -206,6 +210,25 @@ def parse_events(text: str):
     return events
 
 
+def parse_event_entries(text: str):
+    """Yield each parsed event with the URL line that follows its EXTINF."""
+    pending = None
+    for line in text.splitlines():
+        if line.startswith("#EXTINF"):
+            parts = split_extinf(line)
+            pending = None
+            if parts is not None:
+                attrs, display = parts
+                id_match = TVG_ID.search(attrs)
+                pending = parse_event(display, id_match.group(1) if id_match else "")
+            continue
+        if not line.strip() or line.startswith("#"):
+            continue
+        if pending is not None:
+            yield pending, line.strip()
+        pending = None
+
+
 def assign_kickoffs(events):
     """Collapse duplicate fixture entries without inventing kickoff times."""
     by_key = {}
@@ -244,6 +267,51 @@ def offline_fixtures(path: Path | None = None) -> list[dict]:
             "kickoff_utc": None,
             "offline": True,
         })
+    return fixtures
+
+
+def pool_offline_fixtures(published_text: str, patterns=None) -> list[dict]:
+    """Fixtures in the pre-gate pool that the published playlist does not carry.
+
+    The publish gate removes every entry of a refused fixture from
+    PremiumTV.m3u, so the published playlist no longer names the game. Any
+    event fixture that still exists in the archive or a source copy but not in
+    the published playlist has no feed left to play and is listed offline
+    (issue #233: a no-op gate re-run erased the refused list and left the
+    schedule empty, which blocked every scheduled scrape).
+    """
+    seen = {event["key"] for event in parse_events(published_text)}
+    published_urls = {line.strip() for line in published_text.splitlines()
+                      if line.strip().startswith(("http://", "https://"))}
+    patterns = POOL_PATTERNS if patterns is None else patterns
+    fixtures = []
+    for pattern in patterns:
+        base = Path(pattern)
+        if not base.is_absolute():
+            base = REPO_ROOT / base
+        paths = (sorted(base.parent.glob(base.name))
+                 if any(char in base.name for char in "*?[") else [base])
+        for path in paths:
+            if not path.is_file():
+                continue
+            try:
+                pool_text = path.read_text(encoding="utf-8", errors="replace")
+            except OSError:
+                continue
+            for event, url in parse_event_entries(pool_text):
+                if event["key"] in seen or url in published_urls:
+                    continue
+                seen.add(event["key"])
+                fixtures.append({
+                    "sport": event["sport"],
+                    "league": event["league"],
+                    "home": event["home"],
+                    "away": event["away"],
+                    "title": event["title"],
+                    "key": event["key"],
+                    "kickoff_utc": None,
+                    "offline": True,
+                })
     return fixtures
 
 
@@ -303,6 +371,8 @@ def main(argv: list[str] | None = None) -> int:
     # synthetic --source (a test fixture) has no gate report of its own.
     published = source.resolve() == PLAYLIST.resolve()
     offline = offline_fixtures(Path(args.gate_report)) if published else []
+    if published:
+        offline = offline + pool_offline_fixtures(text)
     document = build_document(text, existing, offline)
     wanted = render(document)
     current = out.read_text(encoding="utf-8") if out.is_file() else None

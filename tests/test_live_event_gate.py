@@ -1,6 +1,7 @@
 """Offline tests for the pre-publish live-event health gate."""
 from __future__ import annotations
 
+import json
 import sys
 import tempfile
 import unittest
@@ -463,6 +464,41 @@ class LiveEventGateTest(unittest.TestCase):
             report = json.loads((out / "report.json").read_text(encoding="utf-8"))
             self.assertEqual(report["live_event_gate"]["dropped_404"], 1)
             self.assertEqual(report["live_event_gate"]["refused_fixtures"], 1)
+
+
+class EmptyGateRerunTest(unittest.TestCase):
+    def test_no_event_entries_keeps_the_previous_refused_fixtures(self):
+        # Issue #233: the nightly deep check re-runs the gate on the already
+        # cleaned playlist. The empty report must not erase the refused list.
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            playlist = root / "PremiumTV.m3u"
+            playlist.write_text(
+                "#EXTM3U\n"
+                "#EXTINF:-1 group-title=\"News\",News One\n"
+                "http://example.test/news.m3u8\n",
+                encoding="utf-8",
+            )
+            report_path = root / "live-event-gate.json"
+            prior = {
+                "generated_utc": "2026-12-25T17:42:29Z",
+                "entries": 43, "refused_fixtures": 1,
+                "refused": [{"key": "cricket|alpha|beta",
+                             "title": "Alpha vs. Beta",
+                             "sport": "Cricket", "entries": 1}],
+            }
+            report_path.write_text(json.dumps(prior), encoding="utf-8")
+            code = gate.main([
+                "--playlist", str(playlist),
+                "--json", str(report_path),
+                "--md", "-",
+                "--retired-urls", str(root / "retired.json"),
+            ])
+            self.assertEqual(code, 0)
+            updated = json.loads(report_path.read_text(encoding="utf-8"))
+            self.assertEqual(updated["entries"], 0)
+            self.assertEqual(updated["refused"], prior["refused"])
+            self.assertEqual(updated["refused_fixtures"], 1)
 
 
 if __name__ == "__main__":
