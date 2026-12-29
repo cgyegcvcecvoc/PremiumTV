@@ -407,6 +407,25 @@ class UsaLegacyRestoreTest(unittest.TestCase):
         readme = (self.root / "playlists" / "countries" / "README.md").read_text(encoding="utf-8")
         self.assertIn("| USA | 2 |", readme)
 
+    def test_restore_excludes_the_existing_notice_from_the_usa_count_and_header(self):
+        self._write_notice("2099-12-31T23:59:59Z")
+        self.assertTrue(legacy_sunset.apply(root=self.root)["ok"])
+        legacy_path = self.root / "playlists" / "countries" / "USA.m3u"
+        self.assertEqual(legacy_sunset.count_notice_entries(
+            legacy_path.read_text(encoding="utf-8")), 1)
+        restored = self._restore()
+        self.assertEqual(restored, {"twosports|USA": self.CANDIDATE_URL})
+        legacy = legacy_path.read_text(encoding="utf-8")
+        self.assertEqual(legacy_sunset.count_notice_entries(legacy), 1)
+        self.assertIn("# USA working channels (2)", legacy)
+        self.assertIn(self.CANDIDATE_URL, legacy)
+        live = (self.root / "playlists" / "live" / "USA.m3u").read_text(encoding="utf-8")
+        self.assertFalse(legacy_sunset.is_notice_entry_text(live))
+        self.assertIn("# USA working channels (2)", live)
+        self.assertEqual(live, legacy_sunset.strip_notice_entries(legacy))
+        readme = (self.root / "playlists" / "countries" / "README.md").read_text(encoding="utf-8")
+        self.assertIn("| USA | 2 |", readme)
+
     def test_frozen_legacy_usa_restore_updates_live_mirror_only(self):
         self._write_notice("2020-01-01T00:00:00Z")
         applied = legacy_sunset.apply(root=self.root)

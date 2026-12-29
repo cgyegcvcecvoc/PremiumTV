@@ -302,13 +302,17 @@ def assert_header_count(path: Path, pattern: str, label: str) -> int:
     header = lines[1] if len(lines) > 1 else ""
     match = re.search(pattern, header)
     channels, _ = scraper.parse_m3u(text, path.name)
+    # The sanctioned end-of-support notice is a message, not a channel: the
+    # legacy USA feed carries it, and its count must stay out of the header.
+    real_channels = [channel for channel in channels
+                     if not categorize.is_app_notice(channel)]
     if not match:
         raise RuntimeError(f"{label} header has no channel count: {path}")
     stated = int(match.group(1))
-    if stated != len(channels):
+    if stated != len(real_channels):
         raise RuntimeError(
             f"{label} header says {stated} channels, but {path} holds "
-            f"{len(channels)} channels")
+            f"{len(real_channels)} channels")
     return stated
 
 
@@ -405,7 +409,11 @@ def restore_working_candidates(pending: list[dict], results: dict[str, dict],
         if path.is_file():
             text = path.read_text(encoding="utf-8")
             lines = text.splitlines()
-            old_channels, _ = scraper.parse_m3u(text, path.name)
+            parsed_channels, _ = scraper.parse_m3u(text, path.name)
+            notices = [channel for channel in parsed_channels
+                       if categorize.is_app_notice(channel)]
+            old_channels = [channel for channel in parsed_channels
+                            if not categorize.is_app_notice(channel)]
             have = {channel.url for channel in old_channels}
             combined = old_channels + [_clone_channel(channel) for channel in new_channels
                                        if channel.url not in have]
@@ -415,6 +423,7 @@ def restore_working_candidates(pending: list[dict], results: dict[str, dict],
             title_line = re.sub(r"working channels \(\d+\)",
                                 f"working channels ({len(ordered_country)})", title_line)
             path.write_text("\n".join([lines[0] if lines else "#EXTM3U", title_line,
+                                       *[channel.to_m3u() for channel in notices],
                                        *[channel.to_m3u() for channel in ordered_country]]) + "\n",
                             encoding="utf-8")
             assert_header_count(path, r"working channels \((\d+)\)", path.name)
@@ -448,7 +457,11 @@ def restore_working_candidates(pending: list[dict], results: dict[str, dict],
     if ae_path.is_file() and ae_new:
         text = ae_path.read_text(encoding="utf-8")
         lines = text.splitlines()
-        old_channels, _ = scraper.parse_m3u(text, ae_path.name)
+        parsed_channels, _ = scraper.parse_m3u(text, ae_path.name)
+        notices = [channel for channel in parsed_channels
+                   if categorize.is_app_notice(channel)]
+        old_channels = [channel for channel in parsed_channels
+                        if not categorize.is_app_notice(channel)]
         have = {channel.url for channel in old_channels}
         combined = old_channels + [_clone_channel(channel) for channel in ae_new
                                    if channel.url not in have]
@@ -458,6 +471,7 @@ def restore_working_candidates(pending: list[dict], results: dict[str, dict],
         title_line = re.sub(r"working channels \(\d+\)",
                             f"working channels ({len(ordered_ae)})", title_line)
         ae_path.write_text("\n".join([lines[0] if lines else "#EXTM3U", title_line,
+                                      *[channel.to_m3u() for channel in notices],
                                       *[channel.to_m3u() for channel in ordered_ae]]) + "\n",
                            encoding="utf-8")
         assert_header_count(ae_path, r"working channels \((\d+)\)", ae_path.name)

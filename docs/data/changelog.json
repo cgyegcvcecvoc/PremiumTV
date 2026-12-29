@@ -2,6 +2,16 @@
  {
   "id": "2026-12-29",
   "date": "2026-12-29",
+  "title": "Exclude the notice entry from restored playlist counts",
+  "body_md": "- **Restored USA counts no longer include the update notice.** `scripts/probe_lost_stations.py` now drops the sanctioned `tvg-notice=\"app-update\"` entry before folding, ordering and counting a restored country or A&E playlist, keeps the notice line in the file, and makes `assert_header_count()` ignore it. This prevents a restored USA feed from writing one channel too many in its header and README row. An offline test in `tests/test_probe_lost_stations.py` covers a USA playlist that already carries the notice.\n- **Site data refreshed.** `python scripts/build_site_data.py` was re-run for this entry.",
+  "bullets": [
+   "**Restored USA counts no longer include the update notice.** `scripts/probe_lost_stations.py` now drops the sanctioned `tvg-notice=\"app-update\"` entry before folding, ordering and counting a restored country or A&E playlist, keeps the notice line in the file, and makes `assert_header_count()` ignore it. This prevents a restored USA feed from writing one channel too many in its header and README row. An offline test in `tests/test_probe_lost_stations.py` covers a USA playlist that already carries the notice.",
+   "**Site data refreshed.** `python scripts/build_site_data.py` was re-run for this entry."
+  ]
+ },
+ {
+  "id": "2026-12-29",
+  "date": "2026-12-29",
   "title": "Restore working links from the unverified re-probe",
   "body_md": "- **102 missing stations from the re-probe are published again.** The run `20261229T155049Z-3072` re-probe found 303 working links that were not published. 102 of them (31 from jmp2.uk, 71 from epg.provider.plex.tv) belonged to 102 stations missing from `playlists/PremiumTV.m3u`: Canada 19, Mexico 15, UK 13, Australia 13, International 9, Spain 8, France 6, Brazil 5, USA 5, and Sweden, Denmark and Norway 3 each. Each link was added to `playlists/sources/curated-channels.m3u` and published in `playlists/PremiumTV.m3u`, its country playlist, and the category shelves. The other 201 working links belong to stations already served by another published link, so they stay unpublished.\n- **PBS Kids restored and its decision updated.** `pbskids|INTERNATIONAL` was also a dropped ledger decision. Its working re-probe link is now published, and its ledger decision is restored: the ledger holds 3,326 decisions (19 restored, 3,307 dropped). The triage sheet for run `20261229T155049Z-3072` still shows 4,116 dead and 10,715 unverified links (matching `playlists/report.json`), 3,278 lost stations (down from 3,279), and every lost station has a recorded decision. `unverified_retry` records the 102 promoted links and the 201 left unpublished.\n- **Shelves, site data and checks refreshed.** `build_categories.py`, `triage_links.py`, `build_site_data.py` and `verify_playlists.py --require-shelf` were re-run; the USA playlist header count was corrected to exclude the notice entry.",
   "bullets": [

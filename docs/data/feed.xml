@@ -7,6 +7,13 @@
   <updated>2026-12-29T12:00:00Z</updated>
   <subtitle>Every change recorded in the PremiumTV repository: playlist fixes, app releases, and site updates.</subtitle>
   <entry>
+    <title>Exclude the notice entry from restored playlist counts</title>
+    <id>urn:premiumtv1:changelog:2026-12-29:exclude-the-notice-entry-from-restored-playlist-counts</id>
+    <link href="https://github.com/cgyegcvcecvoc/PremiumTV/blob/main/CHANGELOG.md"/>
+    <updated>2026-12-29T12:00:00Z</updated>
+    <summary>**Restored USA counts no longer include the update notice.** `scripts/probe_lost_stations.py` now drops the sanctioned `tvg-notice="app-update"` entry before folding, ordering and counting a restored country or A&amp;E playlist, keeps the notice line in the file, and makes `assert_header_count()` ignore it. This prevents a restored USA feed from writing one channel too many in its header and README row. An offline test in `tests/test_probe_lost_stations.py` covers a USA playlist that already carries the notice. **Site data refreshed.** `python scripts/build_site_data.py` was re-run for this en</summary>
+  </entry>
+  <entry>
     <title>Restore working links from the unverified re-probe</title>
     <id>urn:premiumtv1:changelog:2026-12-29:restore-working-links-from-the-unverified-re-probe</id>
     <link href="https://github.com/cgyegcvcecvoc/PremiumTV/blob/main/CHANGELOG.md"/>

@@ -10,6 +10,11 @@ This GitHub file is the short index. The detailed Doc and the append-only [`play
 > [Atom feed](https://cgyegcvcecvoc.github.io/PremiumTV/data/feed.xml) show it.
 > If the site does not show a change, the generator was not re-run.
 
+## 2026-12-29 — Exclude the notice entry from restored playlist counts
+
+- **Restored USA counts no longer include the update notice.** `scripts/probe_lost_stations.py` now drops the sanctioned `tvg-notice="app-update"` entry before folding, ordering and counting a restored country or A&E playlist, keeps the notice line in the file, and makes `assert_header_count()` ignore it. This prevents a restored USA feed from writing one channel too many in its header and README row. An offline test in `tests/test_probe_lost_stations.py` covers a USA playlist that already carries the notice.
+- **Site data refreshed.** `python scripts/build_site_data.py` was re-run for this entry.
+
 ## 2026-12-29 — Restore working links from the unverified re-probe
 
 - **102 missing stations from the re-probe are published again.** The run `20261229T155049Z-3072` re-probe found 303 working links that were not published. 102 of them (31 from jmp2.uk, 71 from epg.provider.plex.tv) belonged to 102 stations missing from `playlists/PremiumTV.m3u`: Canada 19, Mexico 15, UK 13, Australia 13, International 9, Spain 8, France 6, Brazil 5, USA 5, and Sweden, Denmark and Norway 3 each. Each link was added to `playlists/sources/curated-channels.m3u` and published in `playlists/PremiumTV.m3u`, its country playlist, and the category shelves. The other 201 working links belong to stations already served by another published link, so they stay unpublished.
