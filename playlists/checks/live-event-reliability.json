@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generated_utc": "2026-12-29T16:06:30Z",
+  "generated_utc": "2026-12-29T18:12:29Z",
   "playlist": "playlists/PremiumTV.m3u",
-  "scrape_run_id": "20261229T155049Z-3072",
+  "scrape_run_id": "20261229T175739Z-3242",
   "health_check_completed": true,
   "exact_url_evidence_available": true,
   "policy": {
@@ -18,12 +18,12 @@
   "deficit_count": 5,
   "fixtures": [
     {
-      "sport": "Hockey Spengler Cup",
-      "league": "Hockey Spengler Cup",
-      "home": "Ilves",
-      "away": "Davos",
-      "title": "Ilves vs. Davos",
-      "key": "hockeyspenglercup|davos|ilves",
+      "sport": "Basketball Euroleague",
+      "league": "Basketball Euroleague",
+      "home": "Fenerbahce",
+      "away": "Panathinaikos",
+      "title": "Fenerbahce vs. Panathinaikos",
+      "key": "basketballeuroleague|fenerbahce|panathinaikos",
       "feed_count": 1,
       "confirmed_feed_count": 1,
       "confirmed_primary_count": 1,
@@ -47,7 +47,89 @@
       ],
       "feeds": [
         {
-          "fingerprint": "2a4673a783b0",
+          "fingerprint": "98da3d030599",
+          "role": "primary",
+          "status": "reachable",
+          "provider": "FAWA",
+          "origin_family": "193.47.62.41",
+          "ingest_sources": [
+            "doms9"
+          ]
+        }
+      ]
+    },
+    {
+      "sport": "Cricket",
+      "league": "Cricket",
+      "home": "India W",
+      "away": "South Africa W",
+      "title": "India W vs. South Africa W",
+      "key": "cricket|indiaw|southafricaw",
+      "feed_count": 1,
+      "confirmed_feed_count": 1,
+      "confirmed_primary_count": 1,
+      "confirmed_backup_count": 0,
+      "primary_ready": false,
+      "backup_ready": false,
+      "origin_families": [
+        "193.47.62.44"
+      ],
+      "providers": [
+        "FAWA"
+      ],
+      "ingest_sources": [
+        "doms9"
+      ],
+      "policy_met": false,
+      "deficits": [
+        "needs 1 more confirmed primary feed(s)",
+        "needs 1 more confirmed dedicated backup feed(s)",
+        "needs 1 more independent origin family/families"
+      ],
+      "feeds": [
+        {
+          "fingerprint": "a2072fcc219d",
+          "role": "primary",
+          "status": "reachable",
+          "provider": "FAWA",
+          "origin_family": "193.47.62.44",
+          "ingest_sources": [
+            "doms9"
+          ]
+        }
+      ]
+    },
+    {
+      "sport": "Soccer",
+      "league": "Israel Ligat ha'Al",
+      "home": "Hapoel Petah Tikva",
+      "away": "Maccabi Haifa",
+      "title": "Hapoel Petah Tikva vs. Maccabi Haifa",
+      "key": "soccer|hapoelpetahtikva|maccabihaifa",
+      "feed_count": 1,
+      "confirmed_feed_count": 1,
+      "confirmed_primary_count": 1,
+      "confirmed_backup_count": 0,
+      "primary_ready": false,
+      "backup_ready": false,
+      "origin_families": [
+        "193.47.62.41"
+      ],
+      "providers": [
+        "FAWA"
+      ],
+      "ingest_sources": [
+        "doms9"
+      ],
+      "policy_met": false,
+      "deficits": [
+        "needs 1 more confirmed primary feed(s)",
+        "needs 1 more confirmed dedicated backup feed(s)",
+        "needs 1 more independent origin family/families"
+      ],
+      "feeds": [
+        {
+          "fingerprint": "7864d2545edb",
           "role": "primary",
           "status": "reachable",
           "provider": "FAWA",
@@ -60,11 +142,11 @@
     },
     {
       "sport": "Soccer",
-      "league": "Saudi Division 1",
-      "home": "Al Wehda",
-      "away": "Jeddah",
-      "title": "Al Wehda vs. Jeddah",
-      "key": "soccer|alwehda|jeddah",
+      "league": "Israel Ligat ha'Al",
+      "home": "Ironi Tiberias",
+      "away": "Maccabi Petah Tikva",
+      "title": "Ironi Tiberias vs. Maccabi Petah Tikva",
+      "key": "soccer|ironitiberias|maccabipetahtikva",
       "feed_count": 1,
       "confirmed_feed_count": 1,
       "confirmed_primary_count": 1,
@@ -88,7 +170,7 @@
       ],
       "feeds": [
         {
-          "fingerprint": "1ad35d1fb40a",
+          "fingerprint": "307f344dc6f7",
           "role": "primary",
           "status": "reachable",
           "provider": "FAWA",
@@ -101,11 +183,11 @@
     },
     {
       "sport": "Soccer",
-      "league": "Egypt Premier League",
-      "home": "El Gaish",
-      "away": "Ceramica Cleopatra",
-      "title": "El Gaish vs. Ceramica Cleopatra",
-      "key": "soccer|ceramicacleopatra|elgaish",
+      "league": "Israel Ligat ha'Al",
+      "home": "Kiryat Shmona",
+      "away": "Hapoel Jerusalem",
+      "title": "Kiryat Shmona vs. Hapoel Jerusalem",
+      "key": "soccer|hapoeljerusalem|kiryatshmona",
       "feed_count": 1,
       "confirmed_feed_count": 1,
       "confirmed_primary_count": 1,
@@ -129,89 +211,7 @@
       ],
       "feeds": [
         {
-          "fingerprint": "8ad3f474fc07",
-          "role": "primary",
-          "status": "reachable",
-          "provider": "FAWA",
-          "origin_family": "193.47.62.41",
-          "ingest_sources": [
-            "doms9"
-          ]
-        }
-      ]
-    },
-    {
-      "sport": "Soccer",
-      "league": "Egypt Premier League",
-      "home": "Wadi Degla",
-      "away": "Asyut Petroleum",
-      "title": "Wadi Degla vs. Asyut Petroleum",
-      "key": "soccer|asyutpetroleum|wadidegla",
-      "feed_count": 1,
-      "confirmed_feed_count": 1,
-      "confirmed_primary_count": 1,
-      "confirmed_backup_count": 0,
-      "primary_ready": false,
-      "backup_ready": false,
-      "origin_families": [
-        "193.47.62.41"
-      ],
-      "providers": [
-        "FAWA"
-      ],
-      "ingest_sources": [
-        "doms9"
-      ],
-      "policy_met": false,
-      "deficits": [
-        "needs 1 more confirmed primary feed(s)",
-        "needs 1 more confirmed dedicated backup feed(s)",
-        "needs 1 more independent origin family/families"
-      ],
-      "feeds": [
-        {
-          "fingerprint": "f0d702789f5f",
-          "role": "primary",
-          "status": "reachable",
-          "provider": "FAWA",
-          "origin_family": "193.47.62.41",
-          "ingest_sources": [
-            "doms9"
-          ]
-        }
-      ]
-    },
-    {
-      "sport": "UAE League",
-      "league": "UAE League",
-      "home": "Al Ain",
-      "away": "Ajman",
-      "title": "Al Ain vs. Ajman",
-      "key": "uaeleague|ajman|alain",
-      "feed_count": 1,
-      "confirmed_feed_count": 1,
-      "confirmed_primary_count": 1,
-      "confirmed_backup_count": 0,
-      "primary_ready": false,
-      "backup_ready": false,
-      "origin_families": [
-        "193.47.62.41"
-      ],
-      "providers": [
-        "FAWA"
-      ],
-      "ingest_sources": [
-        "doms9"
-      ],
-      "policy_met": false,
-      "deficits": [
-        "needs 1 more confirmed primary feed(s)",
-        "needs 1 more confirmed dedicated backup feed(s)",
-        "needs 1 more independent origin family/families"
-      ],
-      "feeds": [
-        {
-          "fingerprint": "02cff101c5de",
+          "fingerprint": "5d7e1195435a",
           "role": "primary",
           "status": "reachable",
           "provider": "FAWA",
