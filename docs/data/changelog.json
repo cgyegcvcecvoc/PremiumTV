@@ -2,6 +2,16 @@
  {
   "id": "2026-12-29",
   "date": "2026-12-29",
+  "title": "Correct the dead links on four restored Canada decisions",
+  "body_md": "- **The four restored Canada decisions now name their old HTTP 458 links.** The ledger entries for `usanetwork|CANADA`, `iciartv|CANADA`, `joytv|CANADA` and `wnetwork|CANADA` had stored the working replacement in `dead_url`; each `dead_url` now carries the old percent-encoded HTTP 458 link. Their `restored_url` values and tested working candidates stay unchanged.\n- **Triage and site data refreshed.** `scripts/triage_links.py` and `scripts/build_site_data.py` were re-run for this fix; triage totals stay 4,294 confirmed-dead links, 10,611 unverified links and 3,390 lost stations, all decided.",
+  "bullets": [
+   "**The four restored Canada decisions now name their old HTTP 458 links.** The ledger entries for `usanetwork|CANADA`, `iciartv|CANADA`, `joytv|CANADA` and `wnetwork|CANADA` had stored the working replacement in `dead_url`; each `dead_url` now carries the old percent-encoded HTTP 458 link. Their `restored_url` values and tested working candidates stay unchanged.",
+   "**Triage and site data refreshed.** `scripts/triage_links.py` and `scripts/build_site_data.py` were re-run for this fix; triage totals stay 4,294 confirmed-dead links, 10,611 unverified links and 3,390 lost stations, all decided."
+  ]
+ },
+ {
+  "id": "2026-12-29",
+  "date": "2026-12-29",
   "title": "Triage the current scrape and resolve 73 undecided stations",
   "body_md": "- **The triage sheet matches run `20261229T175739Z-3242`.** `python3 scripts/triage_links.py` regenerated `playlists/checks/LINK-TRIAGE.md` and `playlists/checks/link-triage.json`: 4,294 confirmed-dead links (4,058 in the report plus 236 unverified links with active quarantine evidence), 10,611 unverified links and 3,390 lost stations. Every lost station has a recorded decision.\n- **Four lost stations had working candidates.** USA Network, ICI Artv, JoyTV and W Network (Canada) had archive candidates that differed only by URL-encoded colons; the old links returned `HTTP 458`. Deep probes played MPEG-TS transport streams (262,144 bytes) for all four, so they were restored in the ledger, added to `playlists/sources/curated-channels.m3u` and published in `playlists/PremiumTV.m3u`, `playlists/countries/Canada.m3u` and the category shelves. The old dead ICI Artv entry was removed from the curated source.\n- **The other 69 undecided lost stations are dropped.** They had no untried candidate in the archive or source copies, so each is recorded as dropped with that reason. The ledger now holds 3,650 decisions (24 restored, 3,626 dropped).\n- **Site data refreshed.** `python scripts/build_site_data.py` was re-run for this entry.",
   "bullets": [

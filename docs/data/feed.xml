@@ -7,6 +7,13 @@
   <updated>2026-12-29T12:00:00Z</updated>
   <subtitle>Every change recorded in the PremiumTV repository: playlist fixes, app releases, and site updates.</subtitle>
   <entry>
+    <title>Correct the dead links on four restored Canada decisions</title>
+    <id>urn:premiumtv1:changelog:2026-12-29:correct-the-dead-links-on-four-restored-canada-decisions</id>
+    <link href="https://github.com/cgyegcvcecvoc/PremiumTV/blob/main/CHANGELOG.md"/>
+    <updated>2026-12-29T12:00:00Z</updated>
+    <summary>**The four restored Canada decisions now name their old HTTP 458 links.** The ledger entries for `usanetwork|CANADA`, `iciartv|CANADA`, `joytv|CANADA` and `wnetwork|CANADA` had stored the working replacement in `dead_url`; each `dead_url` now carries the old percent-encoded HTTP 458 link. Their `restored_url` values and tested working candidates stay unchanged. **Triage and site data refreshed.** `scripts/triage_links.py` and `scripts/build_site_data.py` were re-run for this fix; triage totals stay 4,294 confirmed-dead links, 10,611 unverified links and 3,390 lost stations, all decided.</summary>
+  </entry>
+  <entry>
     <title>Triage the current scrape and resolve 73 undecided stations</title>
     <id>urn:premiumtv1:changelog:2026-12-29:triage-the-current-scrape-and-resolve-73-undecided-stations</id>
     <link href="https://github.com/cgyegcvcecvoc/PremiumTV/blob/main/CHANGELOG.md"/>

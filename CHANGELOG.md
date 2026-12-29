@@ -10,6 +10,11 @@ This GitHub file is the short index. The detailed Doc and the append-only [`play
 > [Atom feed](https://cgyegcvcecvoc.github.io/PremiumTV/data/feed.xml) show it.
 > If the site does not show a change, the generator was not re-run.
 
+## 2026-12-29 — Correct the dead links on four restored Canada decisions
+
+- **The four restored Canada decisions now name their old HTTP 458 links.** The ledger entries for `usanetwork|CANADA`, `iciartv|CANADA`, `joytv|CANADA` and `wnetwork|CANADA` had stored the working replacement in `dead_url`; each `dead_url` now carries the old percent-encoded HTTP 458 link. Their `restored_url` values and tested working candidates stay unchanged.
+- **Triage and site data refreshed.** `scripts/triage_links.py` and `scripts/build_site_data.py` were re-run for this fix; triage totals stay 4,294 confirmed-dead links, 10,611 unverified links and 3,390 lost stations, all decided.
+
 ## 2026-12-29 — Triage the current scrape and resolve 73 undecided stations
 
 - **The triage sheet matches run `20261229T175739Z-3242`.** `python3 scripts/triage_links.py` regenerated `playlists/checks/LINK-TRIAGE.md` and `playlists/checks/link-triage.json`: 4,294 confirmed-dead links (4,058 in the report plus 236 unverified links with active quarantine evidence), 10,611 unverified links and 3,390 lost stations. Every lost station has a recorded decision.

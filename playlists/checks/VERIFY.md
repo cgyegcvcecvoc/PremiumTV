@@ -1,6 +1,6 @@
 # Playlist and guide verification
 
-- **Generated:** 2026-12-29T19:06:41+00:00 UTC
+- **Generated:** 2026-12-29T19:09:08+00:00 UTC
 - **Playlists checked:** 181 (49199 entries)
 - **Playlists with problems:** 0
 - **Playlists with guide-coverage notes:** 90
