@@ -822,7 +822,7 @@
           const pct = now
             ? Math.max(0, Math.min(100, ((at - now.s) / (now.e - now.s)) * 100))
             : 0;
-          return `<article class="guide-channel${now ? " has-now" : ""}"><div class="guide-logo">${icon(channel.group)}${/^https:\/\//.test(channel.logo || "") ? `<img src="${esc(channel.logo)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : ""}</div><div class="guide-content"><h3>${esc(channel.name)}</h3><p>${esc(now ? now.t : "No current listing")}</p>${now ? `<div class="guide-progress"><span style="width:${pct}%"></span></div>` : ""}<p class="guide-next">${next ? "Next · " + clock(next.s) + " · " + esc(next.t) : "Nothing next listed"}</p></div><span class="guide-time">${now ? clock(now.s) + " – " + clock(now.e) : ""}</span><button class="button quiet small" data-channel="${esc(P.keyFor(channel))}" aria-label="Watch ${esc(channel.name)}">▶ Watch</button></article>`;
+          return `<article class="guide-channel${now ? " has-now" : ""}"><div class="guide-logo">${icon(channel.group)}${/^https:\/\//.test(channel.logo || "") ? `<img src="${esc(channel.logo)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : ""}</div><div class="guide-content"><h3>${esc(channel.name)}</h3><p>${esc(now ? now.t : "No current listing")}</p>${now ? `<div class="guide-progress"><span style="width:${pct}%"></span></div>` : ""}<p class="guide-next">${next ? "Next · " + clock(next.s) + " · " + esc(next.t) : "Nothing next listed"}</p></div><span class="guide-time">${now ? clock(now.s) + " – " + clock(now.e) : ""}</span><div class="guide-actions"><button class="button quiet small" data-channel="${esc(P.keyFor(channel))}" aria-label="Watch ${esc(channel.name)}">▶ Watch</button><button class="button quiet small" data-report="${esc(P.keyFor(channel))}" aria-label="Report a problem with ${esc(channel.name)}">Report problem</button></div></article>`;
         })
         .join("");
     } else {
@@ -839,7 +839,7 @@
         `<div class="timeline-inner"><div class="timeline-header"><div class="timeline-label">Channel / local time</div><div class="timeline-hours">${hours}</div></div>${visible
           .map(
             (channel) =>
-              `<div class="timeline-row"><div class="timeline-label">${esc(channel.name)}</div><div class="timeline-track">${listings(
+              `<div class="timeline-row"><div class="timeline-label"><span class="timeline-channel">${esc(channel.name)}</span><button class="button quiet small" data-report="${esc(P.keyFor(channel))}" aria-label="Report a problem with ${esc(channel.name)}">Report problem</button></div><div class="timeline-track">${listings(
                 channel,
               )
                 .filter((p) => p.e > start && p.s < end)
@@ -1432,6 +1432,43 @@
     const channel = library.channels.find((c) => P.keyFor(c) === key);
     if (channel) openPlayer(channel);
   }
+  // 1.2: a guide row can report its own channel without opening the player.
+  // The shared helper posts to the report service and the button shows the
+  // service's answer, including the 503 "not set up yet" sentence.
+  async function reportChannel(key, button) {
+    if (!button || !window.PremiumReport) return;
+    const channel = library.channels.find((c) => P.keyFor(c) === key);
+    if (!channel) return;
+    const label = button.textContent;
+    button.disabled = true;
+    button.textContent = "Sending…";
+    let message;
+    try {
+      const result = await window.PremiumReport.submit({
+        channel: channel.name,
+        group: channel.group,
+        url: channel.url || channel.embed || "",
+        appVersion:
+          "PremiumTV Web " +
+          (library.meta.web_version || "0.1.0") +
+          " (library " +
+          (library.meta.version || "unknown") +
+          ")",
+        platform: navigator.userAgent,
+      });
+      message = window.PremiumReport.statusMessage(result);
+    } catch (error) {
+      message = window.PremiumReport.failureMessage(error);
+    }
+    button.textContent = message;
+    toast(message);
+    window.setTimeout(() => {
+      if (button.isConnected) {
+        button.textContent = label;
+        button.disabled = false;
+      }
+    }, 6000);
+  }
   /**
    * 1.1.37: Surprise me. Picks from exactly what is on screen — the category,
    * shelf or search the viewer is browsing — and skips the channel already
@@ -1518,6 +1555,7 @@
     if (button.dataset.category) chooseCategory(button.dataset.category);
     if (button.dataset.shelf) chooseShelf(button.dataset.shelf);
     if (button.dataset.channel) watchKey(button.dataset.channel);
+    if (button.dataset.report) reportChannel(button.dataset.report, button);
     if (button.dataset.favorite) toggleFavorite(button.dataset.favorite);
     if (button.dataset.event) {
       const item = events.find((e) => e.key === button.dataset.event);
