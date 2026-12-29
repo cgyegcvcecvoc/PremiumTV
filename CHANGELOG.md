@@ -10,6 +10,12 @@ This GitHub file is the short index. The detailed Doc and the append-only [`play
 > [Atom feed](https://cgyegcvcecvoc.github.io/PremiumTV/data/feed.xml) show it.
 > If the site does not show a change, the generator was not re-run.
 
+## 2026-12-29 — Ignore ledger-tested URLs in triage candidate lists
+
+- **Triage no longer lists tested candidates as untried.** `scripts/triage_links.py` now adds candidate and restored URLs from `playlists/checks/link-triage-decisions.json` to its tested URL set. The lost-station candidate lists and both untried counts now ignore those URLs.
+- **The 82 decided lost stations leave the candidate list.** After the 88-candidate deep probe, all 82 stations that still listed pool candidates had tested URLs in the ledger. The refreshed triage sheet now shows 0 lost stations with untried replacement candidates and 0 in `lost_stations_with_candidates`.
+- **Triage and site data refreshed.** `python3 scripts/triage_links.py` and `python3 scripts/build_site_data.py` were re-run for this entry; the offline test in `tests/test_triage_links.py` covers ledger-tested candidates.
+
 ## 2026-12-29 — Deep-probe candidates for the 85 decided lost stations
 
 - **Triage offered 88 pool candidate links for 85 lost stations that already had ledger decisions.** I deep-probed all 88 links again. Three previously dropped candidates now play:

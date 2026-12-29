@@ -7,6 +7,13 @@
   <updated>2026-12-29T12:00:00Z</updated>
   <subtitle>Every change recorded in the PremiumTV repository: playlist fixes, app releases, and site updates.</subtitle>
   <entry>
+    <title>Ignore ledger-tested URLs in triage candidate lists</title>
+    <id>urn:premiumtv1:changelog:2026-12-29:ignore-ledger-tested-urls-in-triage-candidate-lists</id>
+    <link href="https://github.com/cgyegcvcecvoc/PremiumTV/blob/main/CHANGELOG.md"/>
+    <updated>2026-12-29T12:00:00Z</updated>
+    <summary>**Triage no longer lists tested candidates as untried.** `scripts/triage_links.py` now adds candidate and restored URLs from `playlists/checks/link-triage-decisions.json` to its tested URL set. The lost-station candidate lists and both untried counts now ignore those URLs. **The 82 decided lost stations leave the candidate list.** After the 88-candidate deep probe, all 82 stations that still listed pool candidates had tested URLs in the ledger. The refreshed triage sheet now shows 0 lost stations with untried replacement candidates and 0 in `lost_stations_with_candidates`. **Triage and site da</summary>
+  </entry>
+  <entry>
     <title>Deep-probe candidates for the 85 decided lost stations</title>
     <id>urn:premiumtv1:changelog:2026-12-29:deep-probe-candidates-for-the-85-decided-lost-stations</id>
     <link href="https://github.com/cgyegcvcecvoc/PremiumTV/blob/main/CHANGELOG.md"/>

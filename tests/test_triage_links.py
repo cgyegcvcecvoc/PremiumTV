@@ -91,6 +91,22 @@ class TriageTest(unittest.TestCase):
         self.assertIn("Recorded triage decisions", markdown)
         self.assertIn("Dropped: candidate failed deep probe", markdown)
 
+    def test_ledger_tested_candidates_are_not_listed_as_untried(self):
+        base = self.summarize()
+        key = base["lost_stations"][0]["key"]
+        candidate = base["lost_stations"][0]["candidates"][0]
+        decisions = [{
+            "key": key, "name": "Lost Channel", "source": "free-tv",
+            "decision": "dropped", "candidates": [
+                {"url": candidate, "status": "offline", "reason": "HTTP 404"},
+            ],
+        }]
+        summary = triage.summarize(REPORT, self.playlist, [str(self.pool)],
+                                   decisions=decisions)
+        self.assertEqual(summary["dead_lost_stations_with_candidates"], 0)
+        self.assertEqual(summary["lost_stations_with_candidates"], 0)
+        self.assertEqual(summary["lost_stations"][0]["candidates"], [])
+
     def test_active_quarantine_moves_unverified_rows_to_confirmed_dead(self):
         url = "https://slow.example/gone.m3u8"
         quarantine = {url: {"name": "Gone Channel", "reason": "HTTP 404",

@@ -99,6 +99,25 @@ def load_decisions(path: Path) -> list[dict]:
     return [row for row in rows if isinstance(row, dict)] if isinstance(rows, list) else []
 
 
+def tested_ledger_urls(decisions) -> set[str]:
+    """Return candidate and restored URLs already tested in the ledger."""
+    tested: set[str] = set()
+    for row in decisions or []:
+        if not isinstance(row, dict):
+            continue
+        for candidate in row.get("candidates") or []:
+            if isinstance(candidate, dict):
+                url = str(candidate.get("url") or "").strip()
+            else:
+                url = str(candidate or "").strip()
+            if url:
+                tested.add(url)
+        restored = str(row.get("restored_url") or "").strip()
+        if restored:
+            tested.add(restored)
+    return tested
+
+
 def summarize(report: dict, playlist: Path, pool_patterns=DEFAULT_POOL,
               decisions=None, quarantine=None) -> dict:
     """Build the triage summary for one scrape report.
@@ -130,6 +149,7 @@ def summarize(report: dict, playlist: Path, pool_patterns=DEFAULT_POOL,
     decision_map = {str(row.get("key") or ""): row for row in decisions if row.get("key")}
 
     tried = set(pub_urls)
+    tried.update(tested_ledger_urls(decisions))
     for entry in dead + unverified:
         tried.add(str(entry.get("url") or "").strip())
 
@@ -200,8 +220,8 @@ def summarize(report: dict, playlist: Path, pool_patterns=DEFAULT_POOL,
         "dead_kept_by_restored_url": len(dead_kept_by_restored_url),
         "dead_lost_entries": len(dead_lost),
         "dead_lost_stations": len(dead_lost_keys),
-        "dead_lost_stations_with_candidates": len({entry_key(entry) for entry in dead_lost
-                                                   if any(url not in tried for url in pool.get(entry_key(entry), []))}),
+        "dead_lost_stations_with_candidates": sum(1 for row in lost_rows
+                                                   if row["candidates"]),
         "dead_by_source": counts_by(dead, "source"),
         "dead_by_reason": counts_by([{"reason": reason_head(str(entry.get("reason") or ""))}
                                      for entry in dead], "reason"),
