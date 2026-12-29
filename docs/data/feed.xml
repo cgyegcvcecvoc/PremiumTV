@@ -7,6 +7,13 @@
   <updated>2026-12-29T12:00:00Z</updated>
   <subtitle>Every change recorded in the PremiumTV repository: playlist fixes, app releases, and site updates.</subtitle>
   <entry>
+    <title>Audit restored triage decisions against the published playlist</title>
+    <id>urn:premiumtv1:changelog:2026-12-29:audit-restored-triage-decisions-against-the-published-playlist</id>
+    <link href="https://github.com/cgyegcvcecvoc/PremiumTV/blob/main/CHANGELOG.md"/>
+    <updated>2026-12-29T12:00:00Z</updated>
+    <summary>**Two restored decisions were missing from the published playlist.** A check of all 27 `restored` rows in `playlists/checks/link-triage-decisions.json` found `nrk1|NORWAY` (NRK 1) and `foodnetwork|ITALY` (Food Network) with a `restored_url` absent from `playlists/PremiumTV.m3u`. **NRK 1 plays again and is published.** The deep re-probe returned `working` with an MPEG-TS transport stream (262,144 bytes). The feed is back in `playlists/PremiumTV.m3u`, `playlists/countries/Norway.m3u` (88 channels), the International category shelves and the derived lists. Its ledger decision stays `restored`, an</summary>
+  </entry>
+  <entry>
     <title>Ignore ledger-tested URLs in triage candidate lists</title>
     <id>urn:premiumtv1:changelog:2026-12-29:ignore-ledger-tested-urls-in-triage-candidate-lists</id>
     <link href="https://github.com/cgyegcvcecvoc/PremiumTV/blob/main/CHANGELOG.md"/>

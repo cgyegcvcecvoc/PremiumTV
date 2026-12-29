@@ -12,7 +12,7 @@ window.SITE_DATA = {
   "changelog_doc": "https://docs.google.com/document/d/1anjXfhv6qXz9ZsSldHBMqsfDt8d44W8N_ayqYAloeNM/edit?usp=drivesdk"
  },
  "stats": {
-  "confirmed_channels": 21693,
+  "confirmed_channels": 21694,
   "unique_links": 31915,
   "countries": 177,
   "last_run_utc": "2026-12-29 18:12 UTC",
@@ -23,7 +23,7 @@ window.SITE_DATA = {
    "name": "PremiumTV.m3u",
    "description": "Every confirmed-working channel, grouped by category.",
    "url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/PremiumTV.m3u",
-   "count": 21693
+   "count": 21694
   },
   "priority": {
    "name": "Priority_Channels.m3u",
@@ -778,7 +778,7 @@ window.SITE_DATA = {
    "name": "Norway",
    "iso2": "NO",
    "region": false,
-   "count": 87,
+   "count": 88,
    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Norway.m3u",
    "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Norway.xml",
    "epg_present": true
@@ -2225,8 +2225,8 @@ window.SITE_DATA = {
   }
  ],
  "lineup": {
-  "entries": 21693,
-  "unique_channels": 15926,
+  "entries": 21694,
+  "unique_channels": 15927,
   "backup_feeds": 5767,
   "channels_with_backups": 2650,
   "categories": 108,
@@ -2239,7 +2239,7 @@ window.SITE_DATA = {
    "480p": 239,
    "lower": 185,
    "generic_hd_sd": 0,
-   "unlabelled": 9885
+   "unlabelled": 9886
   },
   "hd_channels": 5039,
   "featured": [
@@ -2472,7 +2472,7 @@ window.SITE_DATA = {
    },
    {
     "name": "International",
-    "channels": 3636,
+    "channels": 3637,
     "backups": 489,
     "samples": [
      "Суспільне Суми Ⓢ",
@@ -3901,6 +3901,18 @@ window.SITE_DATA = {
   }
  ],
  "changelog": [
+  {
+   "id": "2026-12-29",
+   "date": "2026-12-29",
+   "title": "Audit restored triage decisions against the published playlist",
+   "body_md": "- **Two restored decisions were missing from the published playlist.** A check of all 27 `restored` rows in `playlists/checks/link-triage-decisions.json` found `nrk1|NORWAY` (NRK 1) and `foodnetwork|ITALY` (Food Network) with a `restored_url` absent from `playlists/PremiumTV.m3u`.\n- **NRK 1 plays again and is published.** The deep re-probe returned `working` with an MPEG-TS transport stream (262,144 bytes). The feed is back in `playlists/PremiumTV.m3u`, `playlists/countries/Norway.m3u` (88 channels), the International category shelves and the derived lists. Its ledger decision stays `restored`, and the stale `tvg-status=\"not-working\"` marker was removed from the curated and archive entries.\n- **Food Network (Italy) is dropped.** Its restored link, `https://jmp2.uk/stvp-IT90001094`, failed the deep re-probe with `playlist only, HTTP 403`. The ledger decision changed to `dropped`, `restored_url` is now `null`, and the candidate is marked `offline` with that reason. The stale Food Network entry was removed from `playlists/sources/curated-channels.m3u`.\n- **Triage and site data refreshed.** All restored decisions now name a published URL. The regenerated triage sheet shows 4,294 confirmed-dead links, 10,611 unverified links and 3,386 lost stations, all decided. The ledger holds 3,650 decisions (26 restored, 3,624 dropped). `python3 scripts/build_site_data.py` was re-run for this entry.",
+   "bullets": [
+    "**Two restored decisions were missing from the published playlist.** A check of all 27 `restored` rows in `playlists/checks/link-triage-decisions.json` found `nrk1|NORWAY` (NRK 1) and `foodnetwork|ITALY` (Food Network) with a `restored_url` absent from `playlists/PremiumTV.m3u`.",
+    "**NRK 1 plays again and is published.** The deep re-probe returned `working` with an MPEG-TS transport stream (262,144 bytes). The feed is back in `playlists/PremiumTV.m3u`, `playlists/countries/Norway.m3u` (88 channels), the International category shelves and the derived lists. Its ledger decision stays `restored`, and the stale `tvg-status=\"not-working\"` marker was removed from the curated and archive entries.",
+    "**Food Network (Italy) is dropped.** Its restored link, `https://jmp2.uk/stvp-IT90001094`, failed the deep re-probe with `playlist only, HTTP 403`. The ledger decision changed to `dropped`, `restored_url` is now `null`, and the candidate is marked `offline` with that reason. The stale Food Network entry was removed from `playlists/sources/curated-channels.m3u`.",
+    "**Triage and site data refreshed.** All restored decisions now name a published URL. The regenerated triage sheet shows 4,294 confirmed-dead links, 10,611 unverified links and 3,386 lost stations, all decided. The ledger holds 3,650 decisions (26 restored, 3,624 dropped). `python3 scripts/build_site_data.py` was re-run for this entry."
+   ]
+  },
   {
    "id": "2026-12-29",
    "date": "2026-12-29",

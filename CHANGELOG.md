@@ -10,6 +10,13 @@ This GitHub file is the short index. The detailed Doc and the append-only [`play
 > [Atom feed](https://cgyegcvcecvoc.github.io/PremiumTV/data/feed.xml) show it.
 > If the site does not show a change, the generator was not re-run.
 
+## 2026-12-29 — Audit restored triage decisions against the published playlist
+
+- **Two restored decisions were missing from the published playlist.** A check of all 27 `restored` rows in `playlists/checks/link-triage-decisions.json` found `nrk1|NORWAY` (NRK 1) and `foodnetwork|ITALY` (Food Network) with a `restored_url` absent from `playlists/PremiumTV.m3u`.
+- **NRK 1 plays again and is published.** The deep re-probe returned `working` with an MPEG-TS transport stream (262,144 bytes). The feed is back in `playlists/PremiumTV.m3u`, `playlists/countries/Norway.m3u` (88 channels), the International category shelves and the derived lists. Its ledger decision stays `restored`, and the stale `tvg-status="not-working"` marker was removed from the curated and archive entries.
+- **Food Network (Italy) is dropped.** Its restored link, `https://jmp2.uk/stvp-IT90001094`, failed the deep re-probe with `playlist only, HTTP 403`. The ledger decision changed to `dropped`, `restored_url` is now `null`, and the candidate is marked `offline` with that reason. The stale Food Network entry was removed from `playlists/sources/curated-channels.m3u`.
+- **Triage and site data refreshed.** All restored decisions now name a published URL. The regenerated triage sheet shows 4,294 confirmed-dead links, 10,611 unverified links and 3,386 lost stations, all decided. The ledger holds 3,650 decisions (26 restored, 3,624 dropped). `python3 scripts/build_site_data.py` was re-run for this entry.
+
 ## 2026-12-29 — Ignore ledger-tested URLs in triage candidate lists
 
 - **Triage no longer lists tested candidates as untried.** `scripts/triage_links.py` now adds candidate and restored URLs from `playlists/checks/link-triage-decisions.json` to its tested URL set. The lost-station candidate lists and both untried counts now ignore those URLs.

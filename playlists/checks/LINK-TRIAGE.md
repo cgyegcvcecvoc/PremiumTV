@@ -9,8 +9,8 @@
 - **Dead links in the report:** 4058
 - **Also confirmed dead by active quarantine evidence (moved out of the report's unverified list):** 236 links
 - **Confirmed-dead links in this triage:** 4294
-- **Still served by another link of the same station:** 775 links
-- **Dead links whose station is not published:** 3519 links across 3387 stations
+- **Still served by another link of the same station:** 777 links
+- **Dead links whose station is not published:** 3517 links across 3386 stations
 - **Lost stations with untried replacement candidates in the pool:** 0
 
 All confirmed-dead links are already out of the published playlist. The
@@ -55,8 +55,8 @@ pool or the sources, or accept the drop knowingly (never silently).
 
 - **Unverified links after quarantine evidence:** 10611
 - **Already retained in the published playlist by the grace window:** 4645 links
-- **Station still published under another link:** 6372 links
-- **Station not published (at risk when grace expires):** 4239 links
+- **Station still published under another link:** 6373 links
+- **Station not published (at risk when grace expires):** 4238 links
 
 ### Unverified by reason
 
@@ -98,7 +98,7 @@ No lost station has an untried replacement candidate.
 
 ## Recorded triage decisions
 
-- **Stations decided:** 3650 — 27 restored, 3623 dropped
+- **Stations decided:** 3650 — 26 restored, 3624 dropped
 
 Kept in `playlists/checks/link-triage-decisions.json` so an accepted
 drop stays on record across later runs.
@@ -199,7 +199,7 @@ drop stays on record across later runs.
 | Major League Cricket | `BDIX-IPTV` | restored | Deep probe played HLS segments; restored to curated-channels.m3u and published. |
 | CCTV-Health (1080p) | `iptv-org` | dropped | Dropped: candidate failed deep probe (connection refused). |
 | CCTV-Women's Fashion SD (1080p) | `iptv-org` | dropped | Dropped: candidate failed deep probe (connection refused). |
-| Food Network | `aria-plus` | restored | Deep probe played HLS segments; restored to curated-channels.m3u and published. |
+| Food Network | `aria-plus` | dropped | Dropped: restored link failed re-probe (playlist only, HTTP 403). |
 | CBS (Eastern Feed) | `aria-plus` | dropped | Dropped: candidate failed deep probe (connection refused). |
 | NBC (Eastern Feed) | `aria-plus` | dropped | Dropped: candidate failed deep probe (connection refused). |
 | Anibox | `aria` | dropped | Dropped: candidate failed deep probe (variant HTTP 404). |

@@ -7,10 +7,10 @@
   "dead_report_total": 4058,
   "dead_from_quarantine": 236,
   "unverified_total": 10611,
-  "dead_kept_by_other_link": 775,
+  "dead_kept_by_other_link": 777,
   "dead_kept_by_restored_url": 0,
-  "dead_lost_entries": 3519,
-  "dead_lost_stations": 3387,
+  "dead_lost_entries": 3517,
+  "dead_lost_stations": 3386,
   "dead_lost_stations_with_candidates": 0,
   "dead_by_source": [
     {
@@ -213,8 +213,8 @@
     }
   ],
   "unverified_retained_urls": 4645,
-  "unverified_station_kept": 6372,
-  "unverified_station_lost": 4239,
+  "unverified_station_kept": 6373,
+  "unverified_station_lost": 4238,
   "lost_stations": [
     {
       "key": "1hdsport1|ISRAEL",
@@ -2105,8 +2105,8 @@
       "reason": "quarantined: connection refused (failed the deep check 2x, last 2026-12-23T13:21:21Z)",
       "url": "http://93.49.98.215:55555/Food%20Network",
       "candidates": [],
-      "decision": "restored",
-      "decision_reason": "Deep probe played HLS segments; restored to curated-channels.m3u and published."
+      "decision": "dropped",
+      "decision_reason": "Dropped: restored link failed re-probe (playlist only, HTTP 403)."
     },
     {
       "key": "guidelovetv|IVORY COAST",
@@ -7761,17 +7761,6 @@
       "candidates": [],
       "decision": "dropped",
       "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies."
-    },
-    {
-      "key": "nrk1|NORWAY",
-      "name": "NRK 1",
-      "country": "Norway",
-      "source": "curated-channels",
-      "reason": "HTTP 458",
-      "url": "http://line.iptvhunt.com:80/play/live.php?mac=00%3A1A%3A79%3A53%3A70%3A7D&stream=247417&extension=ts&play_token=r9LHGnkQCC",
-      "candidates": [],
-      "decision": "restored",
-      "decision_reason": "Deep probe played HLS segments; restored to curated-channels.m3u and published."
     },
     {
       "key": "nrk2|NORWAY",
@@ -37476,8 +37465,8 @@
   ],
   "lost_stations_with_candidates": 0,
   "decisions_total": 3650,
-  "decisions_restored": 27,
-  "decisions_dropped": 3623,
+  "decisions_restored": 26,
+  "decisions_dropped": 3624,
   "decisions_working": 0,
   "decisions": [
     {
@@ -39424,13 +39413,13 @@
       "candidates": [
         {
           "url": "https://jmp2.uk/stvp-IT90001094",
-          "status": "working",
-          "reason": "hls, segment ok (65536 bytes)"
+          "status": "offline",
+          "reason": "playlist only, HTTP 403"
         }
       ],
-      "decision": "restored",
-      "decision_reason": "Deep probe played HLS segments; restored to curated-channels.m3u and published.",
-      "restored_url": "https://jmp2.uk/stvp-IT90001094"
+      "decision": "dropped",
+      "decision_reason": "Dropped: restored link failed re-probe (playlist only, HTTP 403).",
+      "restored_url": null
     },
     {
       "key": "cbseasternfeed|USA",

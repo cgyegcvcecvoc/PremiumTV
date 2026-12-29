@@ -2,7 +2,7 @@
 
 Updated: **2026-12-29 12:58 PM EST** (2026-12-29 17:58 UTC) — _3:07 AM daily scrape (catch-up +9h 49m)_
 
-Total countries: **177**  |  Total confirmed working channels: **21693**
+Total countries: **177**  |  Total confirmed working channels: **21694**
 
 | Country | Working channels | Playlist file | Country EPG (`.xml`) | Raw M3U URL | Raw EPG URL |
 |---|---:|---|---|---|---|
@@ -39,7 +39,7 @@ Total countries: **177**  |  Total confirmed working channels: **21693**
 | Bangladesh | 92 | [`Bangladesh.m3u`](Bangladesh.m3u) | [`Bangladesh.xml`](../../EPG/Bangladesh.xml) | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Bangladesh.m3u` | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Bangladesh.xml` |
 | Israel | 90 | [`Israel.m3u`](Israel.m3u) | [`Israel.xml`](../../EPG/Israel.xml) | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Israel.m3u` | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Israel.xml` |
 | China | 88 | [`China.m3u`](China.m3u) | [`China.xml`](../../EPG/China.xml) | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/China.m3u` | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/China.xml` |
-| Norway | 87 | [`Norway.m3u`](Norway.m3u) | [`Norway.xml`](../../EPG/Norway.xml) | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Norway.m3u` | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Norway.xml` |
+| Norway | 88 | [`Norway.m3u`](Norway.m3u) | [`Norway.xml`](../../EPG/Norway.xml) | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Norway.m3u` | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Norway.xml` |
 | Denmark | 86 | [`Denmark.m3u`](Denmark.m3u) | [`Denmark.xml`](../../EPG/Denmark.xml) | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Denmark.m3u` | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Denmark.xml` |
 | Ukraine | 82 | [`Ukraine.m3u`](Ukraine.m3u) | [`Ukraine.xml`](../../EPG/Ukraine.xml) | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Ukraine.m3u` | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Ukraine.xml` |
 | Colombia | 81 | [`Colombia.m3u`](Colombia.m3u) | [`Colombia.xml`](../../EPG/Colombia.xml) | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Colombia.m3u` | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Colombia.xml` |
