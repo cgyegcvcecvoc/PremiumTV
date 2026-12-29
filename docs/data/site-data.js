@@ -2606,21 +2606,6 @@ window.SITE_DATA = {
     "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/Canada.m3u"
    },
    {
-    "name": "Kids",
-    "channels": 290,
-    "backups": 133,
-    "samples": [
-     "Nickelodeon",
-     "100% Kidz",
-     "13 Kids",
-     "3ABN Kids",
-     "90's Kids",
-     "90s Kids TV 2"
-    ],
-    "file": "categories/All/Kids.m3u",
-    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/Kids.m3u"
-   },
-   {
     "name": "United Kingdom",
     "channels": 293,
     "backups": 105,
@@ -2634,6 +2619,21 @@ window.SITE_DATA = {
     ],
     "file": "categories/All/United_Kingdom.m3u",
     "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/United_Kingdom.m3u"
+   },
+   {
+    "name": "Kids",
+    "channels": 290,
+    "backups": 133,
+    "samples": [
+     "Nickelodeon",
+     "100% Kidz",
+     "13 Kids",
+     "3ABN Kids",
+     "90's Kids",
+     "90s Kids TV 2"
+    ],
+    "file": "categories/All/Kids.m3u",
+    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/Kids.m3u"
    },
    {
     "name": "Europe",
@@ -2666,21 +2666,6 @@ window.SITE_DATA = {
     "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/Asia.m3u"
    },
    {
-    "name": "Series",
-    "channels": 221,
-    "backups": 212,
-    "samples": [
-     "13T",
-     "2900 Happiness",
-     "48 Hours",
-     "48 Hours CA",
-     "5 Cops",
-     "5 minut tishiny"
-    ],
-    "file": "categories/All/Series.m3u",
-    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/Series.m3u"
-   },
-   {
     "name": "Australia",
     "channels": 222,
     "backups": 86,
@@ -2694,6 +2679,21 @@ window.SITE_DATA = {
     ],
     "file": "categories/All/Australia.m3u",
     "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/Australia.m3u"
+   },
+   {
+    "name": "Series",
+    "channels": 221,
+    "backups": 212,
+    "samples": [
+     "13T",
+     "2900 Happiness",
+     "48 Hours",
+     "48 Hours CA",
+     "5 Cops",
+     "5 minut tishiny"
+    ],
+    "file": "categories/All/Series.m3u",
+    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/Series.m3u"
    },
    {
     "name": "Beachcam",
@@ -2741,21 +2741,6 @@ window.SITE_DATA = {
     "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/A_E_Networks.m3u"
    },
    {
-    "name": "LᴏᴄᴀʟNᴏᴡ: More Cities",
-    "channels": 126,
-    "backups": 0,
-    "samples": [
-     "KALB Alexandria LA",
-     "KAVU Crossroads Today Victoria TX",
-     "KBJR Duluth MN",
-     "KCBD NewsChannel 11 Lubbock TX",
-     "KCEN Waco TX",
-     "KCRG Cedar Rapids IA"
-    ],
-    "file": "categories/All/L_N_More_Cities.m3u",
-    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/L_N_More_Cities.m3u"
-   },
-   {
     "name": "NZ",
     "channels": 128,
     "backups": 144,
@@ -2769,6 +2754,21 @@ window.SITE_DATA = {
     ],
     "file": "categories/All/NZ.m3u",
     "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/NZ.m3u"
+   },
+   {
+    "name": "LᴏᴄᴀʟNᴏᴡ: More Cities",
+    "channels": 126,
+    "backups": 0,
+    "samples": [
+     "KALB Alexandria LA",
+     "KAVU Crossroads Today Victoria TX",
+     "KBJR Duluth MN",
+     "KCBD NewsChannel 11 Lubbock TX",
+     "KCEN Waco TX",
+     "KCRG Cedar Rapids IA"
+    ],
+    "file": "categories/All/L_N_More_Cities.m3u",
+    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/L_N_More_Cities.m3u"
    },
    {
     "name": "Culture",
@@ -3056,21 +3056,6 @@ window.SITE_DATA = {
     "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/Africa.m3u"
    },
    {
-    "name": "NL",
-    "channels": 18,
-    "backups": 3,
-    "samples": [
-     "100% NL Clips",
-     "Autoblog",
-     "Chateau Meiland",
-     "De Bondgenoten",
-     "Documentaires - Rakuten TV",
-     "Fireplace Vibes"
-    ],
-    "file": "categories/All/NL.m3u",
-    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/NL.m3u"
-   },
-   {
     "name": "BE",
     "channels": 18,
     "backups": 23,
@@ -3084,6 +3069,21 @@ window.SITE_DATA = {
     ],
     "file": "categories/All/BE.m3u",
     "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/BE.m3u"
+   },
+   {
+    "name": "NL",
+    "channels": 18,
+    "backups": 3,
+    "samples": [
+     "100% NL Clips",
+     "Autoblog",
+     "Chateau Meiland",
+     "De Bondgenoten",
+     "Documentaires - Rakuten TV",
+     "Fireplace Vibes"
+    ],
+    "file": "categories/All/NL.m3u",
+    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/NL.m3u"
    },
    {
     "name": "Drama",
@@ -3472,6 +3472,19 @@ window.SITE_DATA = {
     "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/True_Crime.m3u"
    },
    {
+    "name": "PT",
+    "channels": 4,
+    "backups": 0,
+    "samples": [
+     "Ocean Vibes",
+     "Piel Salvaje",
+     "Pingu",
+     "Top Movies - Rakuten TV"
+    ],
+    "file": "categories/All/PT.m3u",
+    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/PT.m3u"
+   },
+   {
     "name": "Rádios",
     "channels": 4,
     "backups": 0,
@@ -3642,19 +3655,6 @@ window.SITE_DATA = {
     ],
     "file": "categories/All/PH.m3u",
     "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/PH.m3u"
-   },
-   {
-    "name": "PT",
-    "channels": 4,
-    "backups": 0,
-    "samples": [
-     "Ocean Vibes",
-     "Piel Salvaje",
-     "Pingu",
-     "Top Movies - Rakuten TV"
-    ],
-    "file": "categories/All/PT.m3u",
-    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/PT.m3u"
    },
    {
     "name": "Relax",
