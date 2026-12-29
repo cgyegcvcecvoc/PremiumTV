@@ -82,7 +82,9 @@ test("library, categories, search, sorting, favorites and history work", async (
   await expect(page.locator(".channel-card")).toHaveCount(1);
   await page.reload();
   await expect(page.locator("#favorite-count")).toHaveText("1");
-  await page.locator('[data-shelf="recent"]:visible').click();
+  // Both the top-bar button and the pinned Recently Watched card own this
+  // marker; the top bar comes first in the DOM.
+  await page.locator('[data-shelf="recent"]:visible').first().click();
   await expect(page.locator(".channel-card")).toHaveCount(1);
   await page.locator("#channel-search").fill("no-such-channel-987654");
   await expect(page.locator("#channel-empty")).toBeVisible();
@@ -154,7 +156,13 @@ test.describe("live listings with a fixture", () => {
     await expect(page.locator(".category-card").first()).toBeVisible();
     await page.getByRole("tab", { name: "Live events", exact: true }).click();
     await expect(page.locator(".event-card").first()).toBeVisible();
-    await expect(page.locator(".event-status").first()).toContainText(
+    // Offline games from the current lineup can sort ahead of this fixture, so
+    // assert the injected game's own card, not whichever card comes first.
+    const fixtureCard = page.locator(".event-card", {
+      hasText: "Test A vs. Test B",
+    });
+    await expect(fixtureCard).toBeVisible();
+    await expect(fixtureCard.locator(".event-status")).toContainText(
       "NOT PRE-CHECKED",
     );
     await expect(page.locator("#live-empty")).toBeHidden();
