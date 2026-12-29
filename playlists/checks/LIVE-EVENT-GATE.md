@@ -1,15 +1,42 @@
 # Live-event pre-publish gate
 
 - **Playlist:** `playlists/PremiumTV.m3u`
-- **Run:** 2026-12-28T16:25:39Z
-- **Entries / fixtures:** 0 / 0
-- **Working:** 0
-- **Non-matchup event feeds:** 0 (0 working)
-- **Dropped:** 0 (403: 0, 404/410: 0, other: 0, retired: 0)
-- **Publishable fixtures:** 0
-- **Refused fixtures (no working feed):** 0
+- **Run:** 2026-12-29T14:56:06Z
+- **Entries / fixtures:** 10 / 7
+- **Working:** 8
+- **Non-matchup event feeds:** 3 (3 working)
+- **Dropped:** 2 (403: 0, 404/410: 2, other: 0, retired: 0)
+- **Publishable fixtures:** 5
+- **Refused fixtures (no working feed):** 2
 
-No live-event entries were found; no entries were removed.
+## Refused fixtures
+
+| Fixture | Sport | Entries |
+|---|---|---:|
+| Al Bukiryah vs. Al Najma | Soccer | 1 |
+| Al Okhdood vs. Al Orubah | Soccer | 1 |
+
+## Dropped fixture entries
+
+| Fixture | Feed | Outcome | HTTP | Reason |
+|---|---|---|---:|---|
+| Al Bukiryah vs. Al Najma | [Saudi Division 1] Al Bukiryah vs Al Najma (FAWA) | dropped_404 | 404 | HTTP 404 |
+| Al Okhdood vs. Al Orubah | [Saudi Division 1] Al Okhdood vs Al Orubah (FAWA) | dropped_404 | 404 | HTTP 404 |
+
+## Non-matchup event feeds
+
+| Feed | Outcome | HTTP | Reason |
+|---|---|---:|---|
+| [Alpine Skiing] Alpine Skiing World Cup Austria (FAWA) | working | 200 | hls, segment ok (65536 bytes) |
+| [Alpine Skiing] Alpine Skiing World Cup Italy (FAWA) | working | 200 | hls, segment ok (65536 bytes) |
+| [Darts] Darts PDC World Championship (FAWA) | working | 200 | hls, segment ok (65536 bytes) |
+
+## Derived playlists synchronized
+
+| Playlist | Removed | Entries left |
+|---|---:|---:|
+| playlists/countries/USA.m3u | 2 | 5329 |
+| playlists/live/USA.m3u | 2 | 5329 |
 
 ## Interpretation
 
