@@ -10,6 +10,13 @@ This GitHub file is the short index. The detailed Doc and the append-only [`play
 > [Atom feed](https://cgyegcvcecvoc.github.io/PremiumTV/data/feed.xml) show it.
 > If the site does not show a change, the generator was not re-run.
 
+## 2026-12-29 — Re-probe the remaining plex HTTP 429 links
+
+- **The remaining 706 `epg.provider.plex.tv` HTTP 429 links were re-probed.** A deep probe (timeout 15s, retries 2, 8 workers, 2 per host) finished 2026-12-29T18:33:25Z: 285 now play (`hls, segment ok`), 85 confirm dead (`HTTP 404`), and 336 still return HTTP 429 (304 on a variant URL, 32 on the master). The plex 429 pile drops from 706 to 336, plus the 1 HTTP 503 link. `unverified_retry` now records 899 working, 370 offline, 15 blocked and 5,318 unreachable across the 6,602 re-probed rows.
+- **Working links recorded.** Of the 285 working links, 138 were already in `playlists/PremiumTV.m3u`, 120 belong to stations served by another published link and stay unpublished, and 27 missing stations (UK 6, Mexico 5, Canada 4, France 4, Spain 4, USA 4) were added to `playlists/sources/curated-channels.m3u` and published in the merged playlist, country slices, category shelves and local channels. `restored_via_reprobe` now lists 129 promoted links (102 earlier + 27 new).
+- **Conclusive dead links quarantined and triage moved forward.** All 85 HTTP 404 links were added to `playlists/checks/quarantine.json` as offline entries with reason `HTTP 404` (3,041 entries total; 2,506 active). The regenerated triage sheet shows 4,486 confirmed-dead links (4,116 in the report plus 370 from active quarantine), 10,345 unverified links (down from 10,430) and 3,525 lost stations. The 85 dead links leave 33 stations served by another published link and 52 newly lost stations; none had an untried candidate, so 52 dropped decisions were added. The ledger now holds 3,573 decisions (19 restored, 3,554 dropped), and every lost station has a decision.
+- **Site data refreshed.** `python scripts/build_site_data.py` was re-run for this entry.
+
 ## 2026-12-29 — Record the re-probe's 285 dead links in quarantine and triage
 
 - **The 285 confirmed HTTP 404 links are recorded.** All 285 `epg.provider.plex.tv` links that the run `20261229T155049Z-3072` re-probe confirmed offline with HTTP 404 (finished 2026-12-29T17:27:25Z) are now offline entries with reason `HTTP 404` in `playlists/checks/quarantine.json`. None was in `playlists/PremiumTV.m3u`; the scraper and deep check now hold them dead instead of probing them again. The ledger's `unverified_retry` records 285 quarantined dead links, 200 lost stations and 195 new dropped decisions.

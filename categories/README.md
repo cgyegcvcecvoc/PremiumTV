@@ -1,6 +1,6 @@
 # Category shelf
 
-- **Shelf rebuilt:** 2026-12-29 18:10 UTC (2026-12-29 01:10 PM EST) — _category shelf_
+- **Shelf rebuilt:** 2026-12-29 18:37 UTC (2026-12-29 01:37 PM EST) — _category shelf_
 - **Sources:** [`playlists/PremiumTV.m3u`](../playlists/PremiumTV.m3u) for `All/`, [`playlists/live/USA.m3u`](../playlists/live/USA.m3u) for `USA.m3u` and `USA/`
 - **Order:** Sports -> Lifestyle -> Fox Channels -> CBS -> NBC -> NBC Sports Channels -> Cartoons -> PBS -> Game Shows (each followed by its own Backups group), then the long tail by size, `Other` last — the published order from `scripts/categorize.py`.
 - **One entry per channel:** a channel's spare feeds sit right after it in its `<category> Backups` group, best quality first.
@@ -9,7 +9,7 @@ Every file here is a slice of an already published playlist: same channels, same
 
 ## USA
 
-[`USA.m3u`](USA.m3u) — every one of the **5398** working US channels in one file, in category order. The per-category files below are the same list cut up.
+[`USA.m3u`](USA.m3u) — every one of the **5402** working US channels in one file, in category order. The per-category files below are the same list cut up.
 
 | # | Category | Channels | Playlist |
 |---|---|---:|---|
@@ -31,7 +31,7 @@ Every file here is a slice of an already published playlist: same channels, same
 | 16 | PBS Backups | 19 | [`PBS_Backups.m3u`](USA/PBS_Backups.m3u) |
 | 17 | Game Shows | 15 | [`Game_Shows.m3u`](USA/Game_Shows.m3u) |
 | 18 | Game Shows Backups | 53 | [`Game_Shows_Backups.m3u`](USA/Game_Shows_Backups.m3u) |
-| 19 | United States | 959 | [`United_States.m3u`](USA/United_States.m3u) |
+| 19 | United States | 963 | [`United_States.m3u`](USA/United_States.m3u) |
 | 20 | United States Backups | 523 | [`United_States_Backups.m3u`](USA/United_States_Backups.m3u) |
 | 21 | Movies | 223 | [`Movies.m3u`](USA/Movies.m3u) |
 | 22 | Movies Backups | 228 | [`Movies_Backups.m3u`](USA/Movies_Backups.m3u) |
@@ -100,11 +100,11 @@ One file per category for the whole library (US channels first inside a category
 | 16 | PBS Backups | 37 | [`PBS_Backups.m3u`](All/PBS_Backups.m3u) |
 | 17 | Game Shows | 44 | [`Game_Shows.m3u`](All/Game_Shows.m3u) |
 | 18 | Game Shows Backups | 85 | [`Game_Shows_Backups.m3u`](All/Game_Shows_Backups.m3u) |
-| 19 | International | 3575 | [`International.m3u`](All/International.m3u) |
+| 19 | International | 3588 | [`International.m3u`](All/International.m3u) |
 | 20 | International Backups | 471 | [`International_Backups.m3u`](All/International_Backups.m3u) |
 | 21 | News | 1137 | [`News.m3u`](All/News.m3u) |
 | 22 | News Backups | 497 | [`News_Backups.m3u`](All/News_Backups.m3u) |
-| 23 | United States | 963 | [`United_States.m3u`](All/United_States.m3u) |
+| 23 | United States | 967 | [`United_States.m3u`](All/United_States.m3u) |
 | 24 | United States Backups | 530 | [`United_States_Backups.m3u`](All/United_States_Backups.m3u) |
 | 25 | Music | 962 | [`Music.m3u`](All/Music.m3u) |
 | 26 | Music Backups | 354 | [`Music_Backups.m3u`](All/Music_Backups.m3u) |
@@ -116,12 +116,12 @@ One file per category for the whole library (US channels first inside a category
 | 32 | Religious Backups | 101 | [`Religious_Backups.m3u`](All/Religious_Backups.m3u) |
 | 33 | Documentary | 405 | [`Documentary.m3u`](All/Documentary.m3u) |
 | 34 | Documentary Backups | 212 | [`Documentary_Backups.m3u`](All/Documentary_Backups.m3u) |
-| 35 | Canada | 335 | [`Canada.m3u`](All/Canada.m3u) |
+| 35 | Canada | 339 | [`Canada.m3u`](All/Canada.m3u) |
 | 36 | Canada Backups | 169 | [`Canada_Backups.m3u`](All/Canada_Backups.m3u) |
-| 37 | Kids | 290 | [`Kids.m3u`](All/Kids.m3u) |
-| 38 | Kids Backups | 133 | [`Kids_Backups.m3u`](All/Kids_Backups.m3u) |
-| 39 | United Kingdom | 287 | [`United_Kingdom.m3u`](All/United_Kingdom.m3u) |
-| 40 | United Kingdom Backups | 101 | [`United_Kingdom_Backups.m3u`](All/United_Kingdom_Backups.m3u) |
+| 37 | United Kingdom | 293 | [`United_Kingdom.m3u`](All/United_Kingdom.m3u) |
+| 38 | United Kingdom Backups | 101 | [`United_Kingdom_Backups.m3u`](All/United_Kingdom_Backups.m3u) |
+| 39 | Kids | 290 | [`Kids.m3u`](All/Kids.m3u) |
+| 40 | Kids Backups | 133 | [`Kids_Backups.m3u`](All/Kids_Backups.m3u) |
 | 41 | Europe | 267 | [`Europe.m3u`](All/Europe.m3u) |
 | 42 | Europe Backups | 10 | [`Europe_Backups.m3u`](All/Europe_Backups.m3u) |
 | 43 | Asia | 251 | [`Asia.m3u`](All/Asia.m3u) |
