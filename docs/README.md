@@ -8,7 +8,7 @@ server, no build step — published with GitHub Pages.
 
 ## What the page does
 
-- **Download the apps.** The latest complete Stable release (currently **1.1.44** — live events fixed, with backup servers folded into their category, on Android TV, macOS, Linux and web). Every asset (Android APK, macOS .dmg/.pkg for Intel and Apple Silicon, Linux AppImage/.deb/tarball), file sizes, SHA-256 checksums and install help — all linking at the GitHub release assets. The build is promoted only after its APK and all four Mac installers are published, so the page never replaces working downloads with empty links. Retired preview builds are never listed.
+- **Download the apps.** The latest complete Stable release (currently **1.1.45** — report a problem from the web guide, on Android TV, macOS, Linux and web). Every asset (Android APK, macOS .dmg/.pkg for Intel and Apple Silicon, Linux AppImage/.deb/tarball), file sizes, SHA-256 checksums and install help — all linking at the GitHub release assets. The build is promoted only after its APK and all four Mac installers are published, so the page never replaces working downloads with empty links. Retired preview builds are never listed.
 - **The best working M3U for your country.** The page detects the visitor's
   country in their browser (ipwho.is / ipapi.co / country.is — nothing is sent
   to us), preselects it, and offers the country's confirmed-working playlist:
@@ -26,13 +26,13 @@ server, no build step — published with GitHub Pages.
   to. The page also re-fetches `docs/data/changelog.json` from the repository
   and picks up entries added after the page was deployed.
 
-## Current stable: 1.1.44
+## Current stable: 1.1.45
 
-1.1.44 fixes the empty Live Events list in the 1.1.43 builds: the schedule rebuilds from the latest lineup, so games that have left the lineup drop out on refresh. Games with no working feed stay listed as "stream offline", and the offline checks pass so scheduled scrapes can publish again. Everything from 1.1.43 is included. Full notes: [`release-notes-1.1.44.md`](../release-notes-1.1.44.md).
+1.1.45 adds a Report problem button to the web TV guide: every channel row on the On now list and the Timeline reports a dead feed through the same service as the player button, and the reply says when the feed plays again. Everything from 1.1.44 is included. Full notes: [`release-notes-1.1.45.md`](../release-notes-1.1.45.md).
 
-It installs in place over every earlier build: Android `101440000` is above
+It installs in place over every earlier build: Android `101450000` is above
 every released versionCode, and the Mac DMG replaces the old copy. Builds from
-1.1.0 on (and every 1.0.4–1.0.9 build through their own updater) find 1.1.44 in
+1.1.0 on (and every 1.0.4–1.0.9 build through their own updater) find 1.1.45 in
 **Settings → App updates**; the downloaded installer is checksum-verified before
 it is opened.
 
@@ -57,7 +57,7 @@ download links were removed; any old link goes to
 [`blocked/`](blocked/index.html), which now points at the current stable release
 and explains how to replace the preview without uninstalling on Android. **The `1.1.0` and `1.1.1` names are ordinary stable releases** — the deleted preview
 shared those names, and the project promoted them back, so a device on either is
-on a supported build and simply updates to 1.1.44 in-app. The Netlify Drop hub
+on a supported build and simply updates to 1.1.45 in-app. The Netlify Drop hub
 under `hub/` uses the same complete-release gate and never renders a preview
 card. Rebuild and re-upload its export to refresh an existing Netlify
 deployment.
