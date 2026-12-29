@@ -41,10 +41,15 @@ module.exports = async function smokeTest(window, repository, proxy) {
   await waitFor("document.getElementById('splash').classList.contains('done')");
   await evalInPage("document.getElementById('setup-skip').click()");
   assert.equal(await evalInPage("document.getElementById('channels-title').textContent"), 'Categories');
+  // The footer and the "All channels" tile both count browsable channels:
+  // 1.1.43 hides backup rows from the grid while keeping them in the library.
+  const allChannels = await evalInPage(
+    "Number(document.querySelector('#channels-grid .category-tile span').textContent.match(/\\d+/)[0])");
+  assert.ok(allChannels > 0 && allChannels <= repository.library.channels.length);
   await evalInPage("document.querySelector('#channels-grid .category-tile').click()");
   await waitFor("document.querySelectorAll('#channels-grid .card').length > 0");
   const count = await evalInPage("document.getElementById('foot-count').textContent");
-  assert.ok(count.includes(`${repository.library.channels.length} channels`), count);
+  assert.ok(count.includes(`${allChannels} channels`), count);
   assert.equal(await evalInPage('document.getElementById("player").hidden'), true);
   assert.equal(await evalInPage('Boolean(window.Hls && window.mpegts)'), true);
 
@@ -176,6 +181,6 @@ module.exports = async function smokeTest(window, repository, proxy) {
       console.log(`screenshot skipped: ${error.message}`);
     }
   }
-  console.log(`PACKAGED SMOKE PASS: ${repository.library.channels.length} channels, bridge, players, refresh, reset ` +
+  console.log(`PACKAGED SMOKE PASS: ${allChannels} channels, bridge, players, refresh, reset ` +
     `and the ${cableGuide ? `cable guide (${guide.rows} rows, ${guide.shows} shows)` : 'guide list'}`);
 };
