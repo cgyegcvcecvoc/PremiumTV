@@ -12,7 +12,7 @@ window.SITE_DATA = {
   "changelog_doc": "https://docs.google.com/document/d/1anjXfhv6qXz9ZsSldHBMqsfDt8d44W8N_ayqYAloeNM/edit?usp=drivesdk"
  },
  "stats": {
-  "confirmed_channels": 21226,
+  "confirmed_channels": 21328,
   "unique_links": 31882,
   "countries": 176,
   "last_run_utc": "2026-12-29 16:06 UTC",
@@ -23,7 +23,7 @@ window.SITE_DATA = {
    "name": "PremiumTV.m3u",
    "description": "Every confirmed-working channel, grouped by category.",
    "url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/PremiumTV.m3u",
-   "count": 21226
+   "count": 21328
   },
   "priority": {
    "name": "Priority_Channels.m3u",
@@ -35,7 +35,7 @@ window.SITE_DATA = {
    "name": "categories/USA.m3u",
    "description": "Every US channel in category order.",
    "url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/USA.m3u",
-   "count": 5393
+   "count": 5398
   },
   "ae": {
    "name": "AE_Channels.m3u",
@@ -458,7 +458,7 @@ window.SITE_DATA = {
    "name": "United States",
    "iso2": "US",
    "region": false,
-   "count": 5393,
+   "count": 5398,
    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/live/USA.m3u",
    "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/USA.xml",
    "epg_present": true
@@ -478,7 +478,7 @@ window.SITE_DATA = {
    "name": "Canada",
    "iso2": "CA",
    "region": false,
-   "count": 877,
+   "count": 896,
    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Canada.m3u",
    "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Canada.xml",
    "epg_present": true
@@ -488,7 +488,7 @@ window.SITE_DATA = {
    "name": "United Kingdom",
    "iso2": "GB",
    "region": false,
-   "count": 865,
+   "count": 878,
    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/UK.m3u",
    "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/UK.xml",
    "epg_present": true
@@ -508,7 +508,7 @@ window.SITE_DATA = {
    "name": "France",
    "iso2": "FR",
    "region": false,
-   "count": 647,
+   "count": 653,
    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/France.m3u",
    "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/France.xml",
    "epg_present": true
@@ -528,19 +528,9 @@ window.SITE_DATA = {
    "name": "Spain",
    "iso2": "ES",
    "region": false,
-   "count": 555,
+   "count": 563,
    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Spain.m3u",
    "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Spain.xml",
-   "epg_present": true
-  },
-  {
-   "slug": "Australia",
-   "name": "Australia",
-   "iso2": "AU",
-   "region": false,
-   "count": 364,
-   "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Australia.m3u",
-   "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Australia.xml",
    "epg_present": true
   },
   {
@@ -548,9 +538,19 @@ window.SITE_DATA = {
    "name": "Mexico",
    "iso2": "MX",
    "region": false,
-   "count": 363,
+   "count": 378,
    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Mexico.m3u",
    "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Mexico.xml",
+   "epg_present": true
+  },
+  {
+   "slug": "Australia",
+   "name": "Australia",
+   "iso2": "AU",
+   "region": false,
+   "count": 377,
+   "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Australia.m3u",
+   "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Australia.xml",
    "epg_present": true
   },
   {
@@ -568,7 +568,7 @@ window.SITE_DATA = {
    "name": "Sweden",
    "iso2": "SE",
    "region": false,
-   "count": 342,
+   "count": 345,
    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Sweden.m3u",
    "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Sweden.xml",
    "epg_present": true
@@ -578,7 +578,7 @@ window.SITE_DATA = {
    "name": "Brazil",
    "iso2": "BR",
    "region": false,
-   "count": 242,
+   "count": 247,
    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Brazil.m3u",
    "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Brazil.xml",
    "epg_present": true
@@ -804,6 +804,26 @@ window.SITE_DATA = {
    "epg_present": true
   },
   {
+   "slug": "Norway",
+   "name": "Norway",
+   "iso2": "NO",
+   "region": false,
+   "count": 78,
+   "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Norway.m3u",
+   "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Norway.xml",
+   "epg_present": true
+  },
+  {
+   "slug": "Denmark",
+   "name": "Denmark",
+   "iso2": "DK",
+   "region": false,
+   "count": 76,
+   "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Denmark.m3u",
+   "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Denmark.xml",
+   "epg_present": true
+  },
+  {
    "slug": "Portugal",
    "name": "Portugal",
    "iso2": "PT",
@@ -821,26 +841,6 @@ window.SITE_DATA = {
    "count": 76,
    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Vietnam.m3u",
    "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Vietnam.xml",
-   "epg_present": true
-  },
-  {
-   "slug": "Norway",
-   "name": "Norway",
-   "iso2": "NO",
-   "region": false,
-   "count": 75,
-   "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Norway.m3u",
-   "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Norway.xml",
-   "epg_present": true
-  },
-  {
-   "slug": "Denmark",
-   "name": "Denmark",
-   "iso2": "DK",
-   "region": false,
-   "count": 73,
-   "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Denmark.m3u",
-   "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Denmark.xml",
    "epg_present": true
   },
   {
@@ -2138,7 +2138,7 @@ window.SITE_DATA = {
    "name": "International",
    "iso2": null,
    "region": true,
-   "count": 3431,
+   "count": 3440,
    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/International.m3u",
    "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/International.xml",
    "epg_present": true
@@ -2215,8 +2215,8 @@ window.SITE_DATA = {
   }
  ],
  "lineup": {
-  "entries": 21226,
-  "unique_channels": 15607,
+  "entries": 21328,
+  "unique_channels": 15709,
   "backup_feeds": 5619,
   "channels_with_backups": 2623,
   "categories": 107,
@@ -2229,7 +2229,7 @@ window.SITE_DATA = {
    "480p": 240,
    "lower": 182,
    "generic_hd_sd": 0,
-   "unlabelled": 9548
+   "unlabelled": 9650
   },
   "hd_channels": 5056,
   "featured": [
@@ -2327,7 +2327,7 @@ window.SITE_DATA = {
   "groups": [
    {
     "name": "Sports",
-    "channels": 701,
+    "channels": 702,
     "backups": 357,
     "samples": [
      "ESPN",
@@ -2462,7 +2462,7 @@ window.SITE_DATA = {
    },
    {
     "name": "International",
-    "channels": 3536,
+    "channels": 3575,
     "backups": 471,
     "samples": [
      "Суспільне Суми Ⓢ",
@@ -2491,23 +2491,8 @@ window.SITE_DATA = {
     "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/News.m3u"
    },
    {
-    "name": "Music",
-    "channels": 961,
-    "backups": 354,
-    "samples": [
-     "MTV",
-     "הרדיו הטוב 106.4FM (The Best Radio)",
-     "13 Festival",
-     "30A Music",
-     "30A Music USA EN",
-     "360TuneBox"
-    ],
-    "file": "categories/All/Music.m3u",
-    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/Music.m3u"
-   },
-   {
     "name": "United States",
-    "channels": 958,
+    "channels": 963,
     "backups": 530,
     "samples": [
      "11ALIVE",
@@ -2521,8 +2506,23 @@ window.SITE_DATA = {
     "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/United_States.m3u"
    },
    {
+    "name": "Music",
+    "channels": 962,
+    "backups": 354,
+    "samples": [
+     "MTV",
+     "הרדיו הטוב 106.4FM (The Best Radio)",
+     "13 Festival",
+     "30A Music",
+     "30A Music USA EN",
+     "360TuneBox"
+    ],
+    "file": "categories/All/Music.m3u",
+    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/Music.m3u"
+   },
+   {
     "name": "Movies",
-    "channels": 936,
+    "channels": 938,
     "backups": 452,
     "samples": [
      "AMC",
@@ -2582,7 +2582,7 @@ window.SITE_DATA = {
    },
    {
     "name": "Canada",
-    "channels": 316,
+    "channels": 335,
     "backups": 169,
     "samples": [
      "123GO!",
@@ -2612,7 +2612,7 @@ window.SITE_DATA = {
    },
    {
     "name": "United Kingdom",
-    "channels": 274,
+    "channels": 287,
     "backups": 101,
     "samples": [
      "100% Christmas - Rakuten TV",
@@ -2672,7 +2672,7 @@ window.SITE_DATA = {
    },
    {
     "name": "Australia",
-    "channels": 187,
+    "channels": 200,
     "backups": 77,
     "samples": [
      "10 +1",
@@ -2746,6 +2746,21 @@ window.SITE_DATA = {
     "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/L_N_More_Cities.m3u"
    },
    {
+    "name": "NZ",
+    "channels": 126,
+    "backups": 118,
+    "samples": [
+     "123GO!",
+     "21 Jump Street",
+     "5-Minute Crafts",
+     "ACL Cornhole TV",
+     "AddictaTV",
+     "AfroLandTV"
+    ],
+    "file": "categories/All/NZ.m3u",
+    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/NZ.m3u"
+   },
+   {
     "name": "Culture",
     "channels": 124,
     "backups": 10,
@@ -2774,21 +2789,6 @@ window.SITE_DATA = {
     ],
     "file": "categories/All/Legislative.m3u",
     "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/Legislative.m3u"
-   },
-   {
-    "name": "NZ",
-    "channels": 122,
-    "backups": 118,
-    "samples": [
-     "123GO!",
-     "21 Jump Street",
-     "5-Minute Crafts",
-     "ACL Cornhole TV",
-     "AddictaTV",
-     "AfroLandTV"
-    ],
-    "file": "categories/All/NZ.m3u",
-    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/NZ.m3u"
    },
    {
     "name": "Education",
@@ -3031,6 +3031,21 @@ window.SITE_DATA = {
     "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/AE.m3u"
    },
    {
+    "name": "BE",
+    "channels": 17,
+    "backups": 19,
+    "samples": [
+     "BFM Grands Reportages",
+     "Brut.",
+     "Ciné Western",
+     "Conan O'Brien TV",
+     "Cool Summer Channel",
+     "Cozy Vibes"
+    ],
+    "file": "categories/All/BE.m3u",
+    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/BE.m3u"
+   },
+   {
     "name": "FI",
     "channels": 17,
     "backups": 9,
@@ -3061,21 +3076,6 @@ window.SITE_DATA = {
     "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/UK.m3u"
    },
    {
-    "name": "BE",
-    "channels": 16,
-    "backups": 19,
-    "samples": [
-     "BFM Grands Reportages",
-     "Brut.",
-     "Ciné Western",
-     "Conan O'Brien TV",
-     "Cool Summer Channel",
-     "Cozy Vibes"
-    ],
-    "file": "categories/All/BE.m3u",
-    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/BE.m3u"
-   },
-   {
     "name": "Drama",
     "channels": 16,
     "backups": 20,
@@ -3092,15 +3092,15 @@ window.SITE_DATA = {
    },
    {
     "name": "NL",
-    "channels": 15,
+    "channels": 16,
     "backups": 2,
     "samples": [
      "100% NL Clips",
      "Autoblog",
      "De Bondgenoten",
+     "Documentaires - Rakuten TV",
      "Fireplace Vibes",
-     "Homes Under the Hammer",
-     "Keeping Up With..."
+     "Homes Under the Hammer"
     ],
     "file": "categories/All/NL.m3u",
     "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/NL.m3u"
@@ -3475,6 +3475,32 @@ window.SITE_DATA = {
     "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/IE.m3u"
    },
    {
+    "name": "PH",
+    "channels": 4,
+    "backups": 3,
+    "samples": [
+     "Aniplus",
+     "essential;",
+     "@K-MUSIC",
+     "The Hotel Inspector"
+    ],
+    "file": "categories/All/PH.m3u",
+    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/PH.m3u"
+   },
+   {
+    "name": "PT",
+    "channels": 4,
+    "backups": 0,
+    "samples": [
+     "Ocean Vibes",
+     "Piel Salvaje",
+     "Pingu",
+     "Top Movies - Rakuten TV"
+    ],
+    "file": "categories/All/PT.m3u",
+    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/PT.m3u"
+   },
+   {
     "name": "Rádios",
     "channels": 4,
     "backups": 0,
@@ -3609,30 +3635,6 @@ window.SITE_DATA = {
     ],
     "file": "categories/All/LU.m3u",
     "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/LU.m3u"
-   },
-   {
-    "name": "PH",
-    "channels": 3,
-    "backups": 3,
-    "samples": [
-     "Aniplus",
-     "essential;",
-     "The Hotel Inspector"
-    ],
-    "file": "categories/All/PH.m3u",
-    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/PH.m3u"
-   },
-   {
-    "name": "PT",
-    "channels": 3,
-    "backups": 0,
-    "samples": [
-     "Ocean Vibes",
-     "Piel Salvaje",
-     "Pingu"
-    ],
-    "file": "categories/All/PT.m3u",
-    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/PT.m3u"
    },
    {
     "name": "Relax",
@@ -3816,7 +3818,7 @@ window.SITE_DATA = {
    },
    {
     "name": "Other",
-    "channels": 374,
+    "channels": 375,
     "backups": 76,
     "samples": [
      "山西卫视",
@@ -3879,6 +3881,17 @@ window.SITE_DATA = {
   }
  ],
  "changelog": [
+  {
+   "id": "2026-12-29",
+   "date": "2026-12-29",
+   "title": "Restore working links from the unverified re-probe",
+   "body_md": "- **102 missing stations from the re-probe are published again.** The run `20261229T155049Z-3072` re-probe found 303 working links that were not published. 102 of them (31 from jmp2.uk, 71 from epg.provider.plex.tv) belonged to 102 stations missing from `playlists/PremiumTV.m3u`: Canada 19, Mexico 15, UK 13, Australia 13, International 9, Spain 8, France 6, Brazil 5, USA 5, and Sweden, Denmark and Norway 3 each. Each link was added to `playlists/sources/curated-channels.m3u` and published in `playlists/PremiumTV.m3u`, its country playlist, and the category shelves. The other 201 working links belong to stations already served by another published link, so they stay unpublished.\n- **PBS Kids restored and its decision updated.** `pbskids|INTERNATIONAL` was also a dropped ledger decision. Its working re-probe link is now published, and its ledger decision is restored: the ledger holds 3,326 decisions (19 restored, 3,307 dropped). The triage sheet for run `20261229T155049Z-3072` still shows 4,116 dead and 10,715 unverified links (matching `playlists/report.json`), 3,278 lost stations (down from 3,279), and every lost station has a recorded decision. `unverified_retry` records the 102 promoted links and the 201 left unpublished.\n- **Shelves, site data and checks refreshed.** `build_categories.py`, `triage_links.py`, `build_site_data.py` and `verify_playlists.py --require-shelf` were re-run; the USA playlist header count was corrected to exclude the notice entry.",
+   "bullets": [
+    "**102 missing stations from the re-probe are published again.** The run `20261229T155049Z-3072` re-probe found 303 working links that were not published. 102 of them (31 from jmp2.uk, 71 from epg.provider.plex.tv) belonged to 102 stations missing from `playlists/PremiumTV.m3u`: Canada 19, Mexico 15, UK 13, Australia 13, International 9, Spain 8, France 6, Brazil 5, USA 5, and Sweden, Denmark and Norway 3 each. Each link was added to `playlists/sources/curated-channels.m3u` and published in `playlists/PremiumTV.m3u`, its country playlist, and the category shelves. The other 201 working links belong to stations already served by another published link, so they stay unpublished.",
+    "**PBS Kids restored and its decision updated.** `pbskids|INTERNATIONAL` was also a dropped ledger decision. Its working re-probe link is now published, and its ledger decision is restored: the ledger holds 3,326 decisions (19 restored, 3,307 dropped). The triage sheet for run `20261229T155049Z-3072` still shows 4,116 dead and 10,715 unverified links (matching `playlists/report.json`), 3,278 lost stations (down from 3,279), and every lost station has a recorded decision. `unverified_retry` records the 102 promoted links and the 201 left unpublished.",
+    "**Shelves, site data and checks refreshed.** `build_categories.py`, `triage_links.py`, `build_site_data.py` and `verify_playlists.py --require-shelf` were re-run; the USA playlist header count was corrected to exclude the notice entry."
+   ]
+  },
   {
    "id": "2026-12-29",
    "date": "2026-12-29",

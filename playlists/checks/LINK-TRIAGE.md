@@ -7,8 +7,8 @@
 ## Confirmed-dead links (fix these first)
 
 - **Dead links in the report:** 4116
-- **Still served by another link of the same station:** 656 links
-- **Dead links whose station is not published:** 3460 links across 3279 stations
+- **Still served by another link of the same station:** 657 links
+- **Dead links whose station is not published:** 3459 links across 3278 stations
 - **Lost stations with untried replacement candidates in the pool:** 82
 
 All confirmed-dead links are already out of the published playlist. The
@@ -52,9 +52,9 @@ pool or the sources, or accept the drop knowingly (never silently).
 ## Unverified links (work these with retries)
 
 - **Unverified links in the report:** 10715
-- **Already retained in the published playlist by the grace window:** 4144 links
-- **Station still published under another link:** 6075 links
-- **Station not published (at risk when grace expires):** 4640 links
+- **Already retained in the published playlist by the grace window:** 4246 links
+- **Station still published under another link:** 6192 links
+- **Station not published (at risk when grace expires):** 4523 links
 
 ### Unverified by reason
 
@@ -144,7 +144,7 @@ source; publish it only after it plays.
 
 ## Recorded triage decisions
 
-- **Stations decided:** 3326 — 18 restored, 3308 dropped
+- **Stations decided:** 3326 — 19 restored, 3307 dropped
 
 Kept in `playlists/checks/link-triage-decisions.json` so an accepted
 drop stays on record across later runs.
@@ -218,7 +218,7 @@ drop stays on record across later runs.
 | Virgin Media Two | `aria-plus` | dropped | Dropped: candidate failed deep probe (HTTP 458). |
 | CCTV-5+ | `BDIX-IPTV` | dropped | Dropped: candidate failed deep probe (variant HTTP 404). |
 | [NFL] Lions @ Vikings | Main Feed (FUTBOLX) | `doms9` | dropped | Dropped: candidate failed deep probe (HTTP 404). |
-| PBS Kids | `xtemus` | dropped | Dropped: candidate failed deep probe (empty HLS playlist). |
+| PBS Kids | `xtemus` | restored | Deep probe played HLS segments; restored from the unverified re-probe and published. |
 | Вистел | `free-tv` | dropped | Dropped: candidate failed deep probe (connection refused). |
 | HRT 3 | `free-tv` | dropped | Dropped: candidate failed deep probe (variant HTTP 403). |
 | IRIB Amoozesh | `aria-plus` | dropped | Dropped: candidate failed deep probe (playlist only, HTTP 403). |

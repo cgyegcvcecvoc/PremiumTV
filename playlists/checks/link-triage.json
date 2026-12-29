@@ -5,10 +5,10 @@
   "published_playlist": "playlists/PremiumTV.m3u",
   "dead_total": 4116,
   "unverified_total": 10715,
-  "dead_kept_by_other_link": 656,
+  "dead_kept_by_other_link": 657,
   "dead_kept_by_restored_url": 0,
-  "dead_lost_entries": 3460,
-  "dead_lost_stations": 3279,
+  "dead_lost_entries": 3459,
+  "dead_lost_stations": 3278,
   "dead_lost_stations_with_candidates": 82,
   "dead_by_source": [
     {
@@ -210,9 +210,9 @@
       "count": 18
     }
   ],
-  "unverified_retained_urls": 4144,
-  "unverified_station_kept": 6075,
-  "unverified_station_lost": 4640,
+  "unverified_retained_urls": 4246,
+  "unverified_station_kept": 6192,
+  "unverified_station_lost": 4523,
   "lost_stations": [
     {
       "key": "1hdsport1|ISRAEL",
@@ -3011,17 +3011,6 @@
       "candidates": [],
       "decision": "dropped",
       "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies."
-    },
-    {
-      "key": "pbskids|INTERNATIONAL",
-      "name": "PBS Kids",
-      "country": "International",
-      "source": "xtemus",
-      "reason": "HTTP 404",
-      "url": "https://playlist.xtemus.com/play.php?ch=t256y454t415c41586s21323",
-      "candidates": [],
-      "decision": "dropped",
-      "decision_reason": "Dropped: candidate failed deep probe (empty HLS playlist)."
     },
     {
       "key": "pbskidseasterncentral|USA",
@@ -36453,8 +36442,8 @@
   ],
   "lost_stations_with_candidates": 91,
   "decisions_total": 3326,
-  "decisions_restored": 18,
-  "decisions_dropped": 3308,
+  "decisions_restored": 19,
+  "decisions_dropped": 3307,
   "decisions_working": 0,
   "decisions": [
     {
@@ -37827,11 +37816,17 @@
           "url": "https://2-fss-2.streamhoster.com/pl_140/amlst:200914-1298290/playlist.m3u8",
           "status": "offline",
           "reason": "empty HLS playlist"
+        },
+        {
+          "url": "https://jmp2.uk/stvp-NZBD800004YH",
+          "status": "working",
+          "reason": "hls, segment ok (65536 bytes)"
         }
       ],
-      "decision": "dropped",
-      "decision_reason": "Dropped: candidate failed deep probe (empty HLS playlist).",
-      "restored_url": null
+      "decision": "restored",
+      "decision_reason": "Deep probe played HLS segments; restored from the unverified re-probe and published.",
+      "restored_url": "https://jmp2.uk/stvp-NZBD800004YH",
+      "last_triaged_run_id": "20261229T155049Z-3072"
     },
     {
       "key": "|NORTH MACEDONIA",

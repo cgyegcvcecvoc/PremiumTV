@@ -1,10 +1,10 @@
 {
-  "updated_utc": "2026-12-29T17:56:38Z",
-  "note": "Decisions for lost stations with candidate links from the 20261220T205039Z-3256, 20261220T220509Z-3058, 20261221T120730Z-3060, 20261225T114213Z-3165 and 20261225T193328Z-3072 triage sheets. Each candidate was checked with scripts/link_check.verify_link(deep=True); transient failures were retried sequentially before a drop. Restored total 18 = 4 in earlier runs (NR SR, Nascar, Miami TV Fashion, STVR :24) + 9 in run 20261225T114213Z-3165 (Major League Cricket, Food Network, RTP Memoria, Colors Super, Novelisima, Cricket Gold, Escape to the Country, Ghost Hunters, 12TV Alicante) + 1 in run 20261225T193328Z-3072 (NRK 1) + 1 on 2026-12-28 (ČT sport Plus) + 3 in run 20261229T155049Z-3072 (Adventure Earth, CinePride, COPS). WTAP Parkersburg WV was dropped in run 20261225T193328Z-3072 after its candidate returned HTTP 404. RTP Memoria was first triaged on 2026-12-21 (last_triaged_run_id 20261225T114213Z-3165). Escape to the Country, Ghost Hunters and 12TV Alicante publish under UK, USA and Spain instead of the report's International key, so their restored_url is published but the published channel_key differs; triage_links.py counts a dead row as served when its restored_url is in the published playlist. ČT sport Plus was re-probed in run 20261225T193328Z-3072 and restored to curated-channels.m3u and published; the lost-dead count drops by one. Dominant unverified reasons (TimeoutError, HTTP 403, HTTP 429) were retried in two deep-probe passes: working URLs were promoted or kept, and 12 lost channels got a working replacement candidate from the pre-gate pool. Links that only failed unverified probes were not dropped: they are transient reasons and stay under the scraper's grace window. Run 20261229T155049Z-3072 (2026-12-29): 9 new lost-station candidates were deep-probed; Adventure Earth, CinePride and COPS played and were restored to curated-channels.m3u and published; Fem, NRK 2, Sky Arte, TV Norge, Documentary+ and Barbie and Friends failed and were dropped. The 623 remaining lost stations from the six servers with the most dead links (epg.provider.plex.tv, jmp2.uk, www.youtube.com, youtu.be, tvsen6.aynaott.com, playlist.xtemus.com) had no untried candidate in the archive or source copies; each is recorded here as dropped with that reason. Unverified re-probe for run 20261229T155049Z-3072: all 5,168 jmp2.uk links and all 1,434 epg.provider.plex.tv links were deep-probed with retries. jmp2.uk: 172 working, 4,981 HTTP 429 (host throttling, Retry-After 10 after about five requests), 14 HTTP 403, 1 HTTP 401. epg.provider.plex.tv: 442 working, 285 HTTP 404, 706 HTTP 429, 1 HTTP 503 after two passes. HTTP 429 dominated both report rows and remains the dominant result; counts per host are in unverified_retry. No playlist entry was changed by the re-probe. The remaining 2,549 lost stations from the other sources in run 20261229T155049Z-3072 (iptv-org 1,795; aria-plus 191; free-tv 175; openstream 138; m3upt 68; BDIX-IPTV 66; tdtchannels 46; aria 26; doms9 16; nexonic-iptv 12; matthuisman-mjh 10; lg-channels 3; VIP-m3u-playlist, xtemus and israel-tv-plus 1 each) also had no untried candidate in the archive or source copies; each is recorded here as dropped with that reason. All 3,279 lost stations in the run 20261229T155049Z-3072 triage sheet now have a recorded decision.",
+  "updated_utc": "2026-12-29T18:10:01Z",
+  "note": "Decisions for lost stations with candidate links from the 20261220T205039Z-3256, 20261220T220509Z-3058, 20261221T120730Z-3060, 20261225T114213Z-3165 and 20261225T193328Z-3072 triage sheets. Each candidate was checked with scripts/link_check.verify_link(deep=True); transient failures were retried sequentially before a drop. Restored total 18 = 4 in earlier runs (NR SR, Nascar, Miami TV Fashion, STVR :24) + 9 in run 20261225T114213Z-3165 (Major League Cricket, Food Network, RTP Memoria, Colors Super, Novelisima, Cricket Gold, Escape to the Country, Ghost Hunters, 12TV Alicante) + 1 in run 20261225T193328Z-3072 (NRK 1) + 1 on 2026-12-28 (ČT sport Plus) + 3 in run 20261229T155049Z-3072 (Adventure Earth, CinePride, COPS). WTAP Parkersburg WV was dropped in run 20261225T193328Z-3072 after its candidate returned HTTP 404. RTP Memoria was first triaged on 2026-12-21 (last_triaged_run_id 20261225T114213Z-3165). Escape to the Country, Ghost Hunters and 12TV Alicante publish under UK, USA and Spain instead of the report's International key, so their restored_url is published but the published channel_key differs; triage_links.py counts a dead row as served when its restored_url is in the published playlist. ČT sport Plus was re-probed in run 20261225T193328Z-3072 and restored to curated-channels.m3u and published; the lost-dead count drops by one. Dominant unverified reasons (TimeoutError, HTTP 403, HTTP 429) were retried in two deep-probe passes: working URLs were promoted or kept, and 12 lost channels got a working replacement candidate from the pre-gate pool. Links that only failed unverified probes were not dropped: they are transient reasons and stay under the scraper's grace window. Run 20261229T155049Z-3072 (2026-12-29): 9 new lost-station candidates were deep-probed; Adventure Earth, CinePride and COPS played and were restored to curated-channels.m3u and published; Fem, NRK 2, Sky Arte, TV Norge, Documentary+ and Barbie and Friends failed and were dropped. The 623 remaining lost stations from the six servers with the most dead links (epg.provider.plex.tv, jmp2.uk, www.youtube.com, youtu.be, tvsen6.aynaott.com, playlist.xtemus.com) had no untried candidate in the archive or source copies; each is recorded here as dropped with that reason. Unverified re-probe for run 20261229T155049Z-3072: all 5,168 jmp2.uk links and all 1,434 epg.provider.plex.tv links were deep-probed with retries. jmp2.uk: 172 working, 4,981 HTTP 429 (host throttling, Retry-After 10 after about five requests), 14 HTTP 403, 1 HTTP 401. epg.provider.plex.tv: 442 working, 285 HTTP 404, 706 HTTP 429, 1 HTTP 503 after two passes. HTTP 429 dominated both report rows and remains the dominant result; counts per host are in unverified_retry. No playlist entry was changed by the re-probe. The remaining 2,549 lost stations from the other sources in run 20261229T155049Z-3072 (iptv-org 1,795; aria-plus 191; free-tv 175; openstream 138; m3upt 68; BDIX-IPTV 66; tdtchannels 46; aria 26; doms9 16; nexonic-iptv 12; matthuisman-mjh 10; lg-channels 3; VIP-m3u-playlist, xtemus and israel-tv-plus 1 each) also had no untried candidate in the archive or source copies; each is recorded here as dropped with that reason. All 3,279 lost stations in the run 20261229T155049Z-3072 triage sheet now have a recorded decision. PBS Kids (pbskids|INTERNATIONAL) was restored from a working link found by the 20261229T155049Z-3072 unverified re-probe (https://jmp2.uk/stvp-NZBD800004YH); its decision is restored, so the ledger now has 19 restored and 3,307 dropped decisions.",
   "probe": "link_check.verify_link timeout=8/12s, retries=1/2, deep=True (HLS variant and media segment)",
   "total_stations": 3326,
-  "restored": 18,
-  "dropped": 3308,
+  "restored": 19,
+  "dropped": 3307,
   "decisions": [
     {
       "key": "jalshamovies|INDIA",
@@ -1376,11 +1376,17 @@
           "url": "https://2-fss-2.streamhoster.com/pl_140/amlst:200914-1298290/playlist.m3u8",
           "status": "offline",
           "reason": "empty HLS playlist"
+        },
+        {
+          "url": "https://jmp2.uk/stvp-NZBD800004YH",
+          "status": "working",
+          "reason": "hls, segment ok (65536 bytes)"
         }
       ],
-      "decision": "dropped",
-      "decision_reason": "Dropped: candidate failed deep probe (empty HLS playlist).",
-      "restored_url": null
+      "decision": "restored",
+      "decision_reason": "Deep probe played HLS segments; restored from the unverified re-probe and published.",
+      "restored_url": "https://jmp2.uk/stvp-NZBD800004YH",
+      "last_triaged_run_id": "20261229T155049Z-3072"
     },
     {
       "key": "|NORTH MACEDONIA",
@@ -47532,7 +47538,7 @@
   "working": 0,
   "unverified_retry": {
     "run_id": "20261229T155049Z-3072",
-    "updated_utc": "2026-12-29T17:29:07Z",
+    "updated_utc": "2026-12-29T18:10:01Z",
     "probe": "link_check.verify_link deep=True (HLS variant and media segment). Pass 1 on every unverified row of both hosts: timeout 12s, retries 1 (2 attempts), 20 workers, 4 per host. Pass 2 for epg.provider.plex.tv transient failures: timeout 15s, retries 2 (3 attempts), 8 workers, 2 per host.",
     "retried": 6602,
     "passes": 2,
@@ -47542,9 +47548,9 @@
     "unreachable": 5688,
     "verified_already_published": 311,
     "verified_not_published": 303,
-    "verified_promoted": 0,
+    "verified_promoted": 102,
     "dead_removed_from_published": 0,
-    "playlist_action": "Data only: this re-probe changed no playlist entry. Working links already in the published playlist stay served; working links that are not published and the 285 newly confirmed HTTP 404 rows are left for the next scrape and deep check.",
+    "playlist_action": "Restored 102 of the 303 working-but-unpublished links (31 jmp2.uk, 71 epg.provider.plex.tv) whose station was missing from the published playlists: each was added to curated-channels.m3u and published with its country slice and category shelf. The other 201 working links belong to stations already served by another published link, so they stay unpublished. The 285 newly confirmed HTTP 404 rows were left for the next scrape and deep check.",
     "dominant_reasons": [
       {
         "name": "HTTP 429",
@@ -47635,7 +47641,9 @@
         "working_already_published": 116,
         "working_not_published": 56,
         "finished_utc": "2026-12-29T17:18:40Z",
-        "note": "jmp2.uk throttles this host: after about five requests it returns HTTP 429 with Retry-After: 10 seconds, then serves another burst after the cooldown. The 4,981 HTTP 429 results are host-level rate limiting, not proof that the link is dead. Every one of the 5,168 report rows was deep-probed with one retry in pass 1; a full second pass was not run because the host limit would need about 2.8 hours for the remaining links."
+        "note": "jmp2.uk throttles this host: after about five requests it returns HTTP 429 with Retry-After: 10 seconds, then serves another burst after the cooldown. The 4,981 HTTP 429 results are host-level rate limiting, not proof that the link is dead. Every one of the 5,168 report rows was deep-probed with one retry in pass 1; a full second pass was not run because the host limit would need about 2.8 hours for the remaining links.",
+        "promoted": 31,
+        "working_not_published_remaining": 25
       },
       "epg.provider.plex.tv": {
         "host": "epg.provider.plex.tv",
@@ -47712,18 +47720,937 @@
         "working_already_published": 195,
         "working_not_published": 247,
         "finished_utc": "2026-12-29T17:27:25Z",
-        "note": "All 1,434 report rows were HTTP 429. Pass 1 deep-probed every row; pass 2 re-probed the 1,233 transient failures with two retries. 442 now play, 285 now confirm dead (HTTP 404), 706 are still HTTP 429 and 1 is HTTP 503."
+        "note": "All 1,434 report rows were HTTP 429. Pass 1 deep-probed every row; pass 2 re-probed the 1,233 transient failures with two retries. 442 now play, 285 now confirm dead (HTTP 404), 706 are still HTTP 429 and 1 is HTTP 503.",
+        "promoted": 71,
+        "working_not_published_remaining": 176
       }
-    }
+    },
+    "verified_not_published_remaining": 201,
+    "restored_via_reprobe": [
+      {
+        "key": "daznringside|SWEDEN",
+        "name": "DAZN Ringside",
+        "country": "Sweden",
+        "host": "jmp2.uk",
+        "source": "samsung-tv-plus",
+        "url": "https://jmp2.uk/stvp-SE1700005T8",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "andromeda|DENMARK",
+        "name": "Andromeda",
+        "country": "Denmark",
+        "host": "jmp2.uk",
+        "source": "samsung-tv-plus",
+        "url": "https://jmp2.uk/stvp-DKBD33000012N",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "avatar|NORWAY",
+        "name": "Avatar",
+        "country": "Norway",
+        "host": "jmp2.uk",
+        "source": "samsung-tv-plus",
+        "url": "https://jmp2.uk/stvp-NOBC1800005E1",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "deathnote|BRAZIL",
+        "name": "Death Note",
+        "country": "Brazil",
+        "host": "jmp2.uk",
+        "source": "samsung-tv-plus",
+        "url": "https://jmp2.uk/stvp-BR360001314",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "hunterxhunter|BRAZIL",
+        "name": "Hunter x Hunter",
+        "country": "Brazil",
+        "host": "jmp2.uk",
+        "source": "samsung-tv-plus",
+        "url": "https://jmp2.uk/stvp-BR300051KB",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "mashathebear|SWEDEN",
+        "name": "Masha & the Bear",
+        "country": "Sweden",
+        "host": "jmp2.uk",
+        "source": "samsung-tv-plus",
+        "url": "https://jmp2.uk/stvp-SE2200023KV",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "naruto|BRAZIL",
+        "name": "Naruto",
+        "country": "Brazil",
+        "host": "jmp2.uk",
+        "source": "samsung-tv-plus",
+        "url": "https://jmp2.uk/stvp-BRBA3800085M9",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "projectrunway|DENMARK",
+        "name": "Project Runway",
+        "country": "Denmark",
+        "host": "jmp2.uk",
+        "source": "samsung-tv-plus",
+        "url": "https://jmp2.uk/stvp-DK500003C6",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "projectrunway|NORWAY",
+        "name": "Project Runway",
+        "country": "Norway",
+        "host": "jmp2.uk",
+        "source": "samsung-tv-plus",
+        "url": "https://jmp2.uk/stvp-NO500005JI",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "quantummakers|DENMARK",
+        "name": "Quantum Makers",
+        "country": "Denmark",
+        "host": "jmp2.uk",
+        "source": "samsung-tv-plus",
+        "url": "https://jmp2.uk/stvp-DK1200002BT",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "portatv|BRAZIL",
+        "name": "PORTATV",
+        "country": "Brazil",
+        "host": "jmp2.uk",
+        "source": "samsung-tv-plus",
+        "url": "https://jmp2.uk/stvp-BR1500004LR",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "teleritmo|MEXICO",
+        "name": "Teleritmo",
+        "country": "Mexico",
+        "host": "jmp2.uk",
+        "source": "samsung-tv-plus",
+        "url": "https://jmp2.uk/stvp-MXBB26000023I",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "telediarionow|MEXICO",
+        "name": "Telediario Now",
+        "country": "Mexico",
+        "host": "jmp2.uk",
+        "source": "samsung-tv-plus",
+        "url": "https://jmp2.uk/stvp-MX4200005QI",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "wildearth|BRAZIL",
+        "name": "WildEarth",
+        "country": "Brazil",
+        "host": "jmp2.uk",
+        "source": "samsung-tv-plus",
+        "url": "https://jmp2.uk/stvp-BRBD1100010LS",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "cbs2newssaltlake|USA",
+        "name": "CBS2 News Salt Lake",
+        "country": "USA",
+        "host": "jmp2.uk",
+        "source": "samsung-tv-plus",
+        "url": "https://jmp2.uk/stvp-USBD5100001W6",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "foxlocalhouston|USA",
+        "name": "FOX LOCAL Houston",
+        "country": "USA",
+        "host": "jmp2.uk",
+        "source": "samsung-tv-plus",
+        "url": "https://jmp2.uk/stvp-USBD2700008BI",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "keyenewsaustin|USA",
+        "name": "KEYE News Austin",
+        "country": "USA",
+        "host": "jmp2.uk",
+        "source": "samsung-tv-plus",
+        "url": "https://jmp2.uk/stvp-US600002XZ",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "lex18lexington|USA",
+        "name": "LEX18 Lexington",
+        "country": "USA",
+        "host": "jmp2.uk",
+        "source": "samsung-tv-plus",
+        "url": "https://jmp2.uk/stvp-US380000501",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "krtvgreatfalls|USA",
+        "name": "KRTV Great Falls",
+        "country": "USA",
+        "host": "jmp2.uk",
+        "source": "samsung-tv-plus",
+        "url": "https://jmp2.uk/stvp-US20007204",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "grjngowesternmovies|SWEDEN",
+        "name": "Grjngo - Western Movies",
+        "country": "Sweden",
+        "host": "jmp2.uk",
+        "source": "samsung-tv-plus",
+        "url": "https://jmp2.uk/stvp-SEBC9000092C",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "viasatnatureclassic|NORWAY",
+        "name": "Viasat Nature Classic",
+        "country": "Norway",
+        "host": "jmp2.uk",
+        "source": "samsung-tv-plus",
+        "url": "https://jmp2.uk/stvp-NOBD2700001YH",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "stingraypopmexicano80s|MEXICO",
+        "name": "Stingray Pop Mexicano 80s",
+        "country": "Mexico",
+        "host": "jmp2.uk",
+        "source": "samsung-tv-plus",
+        "url": "https://jmp2.uk/stvp-MX3600018BN",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "copsreloaded|INTERNATIONAL",
+        "name": "COPS Reloaded",
+        "country": "International",
+        "host": "jmp2.uk",
+        "source": "samsung-tv-plus",
+        "url": "https://jmp2.uk/stvp-NZ34000092S",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "obsessivecompulsivecleaners|INTERNATIONAL",
+        "name": "Obsessive Compulsive Cleaners",
+        "country": "International",
+        "host": "jmp2.uk",
+        "source": "samsung-tv-plus",
+        "url": "https://jmp2.uk/stvp-NZ200057WS",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "pbskids|INTERNATIONAL",
+        "name": "PBS Kids",
+        "country": "International",
+        "host": "jmp2.uk",
+        "source": "samsung-tv-plus",
+        "url": "https://jmp2.uk/stvp-NZBD800004YH",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "outdoorchannel|INTERNATIONAL",
+        "name": "Outdoor Channel",
+        "country": "International",
+        "host": "jmp2.uk",
+        "source": "samsung-tv-plus",
+        "url": "https://jmp2.uk/stvp-NZBC17000103M",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "documentairesrakutentv|INTERNATIONAL",
+        "name": "Documentaires - Rakuten TV",
+        "country": "International",
+        "host": "jmp2.uk",
+        "source": "samsung-tv-plus",
+        "url": "https://jmp2.uk/stvp-NL2600008DA",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "kmusic|INTERNATIONAL",
+        "name": "@K-MUSIC",
+        "country": "International",
+        "host": "jmp2.uk",
+        "source": "samsung-tv-plus",
+        "url": "https://jmp2.uk/stvp-PH1700013FL",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "younghollywood|INTERNATIONAL",
+        "name": "Young Hollywood",
+        "country": "International",
+        "host": "jmp2.uk",
+        "source": "samsung-tv-plus",
+        "url": "https://jmp2.uk/stvp-BEBB7000029C",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "hilife|INTERNATIONAL",
+        "name": "Hi Life",
+        "country": "International",
+        "host": "jmp2.uk",
+        "source": "samsung-tv-plus",
+        "url": "https://jmp2.uk/stvp-TH2100006XP",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "topmoviesrakutentv|INTERNATIONAL",
+        "name": "Top Movies - Rakuten TV",
+        "country": "International",
+        "host": "jmp2.uk",
+        "source": "samsung-tv-plus",
+        "url": "https://jmp2.uk/stvp-PT500002ZM",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "canelatvclasicos|MEXICO",
+        "name": "Canela.TV Clásicos",
+        "country": "Mexico",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-64fba469bb3e0baa5dcc0947/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "cesarspackleadertv|MEXICO",
+        "name": "Cesar's Pack Leader TV",
+        "country": "Mexico",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-693cbba358076a970420f597/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "cesarspackleadertv|SPAIN",
+        "name": "Cesar's Pack Leader TV",
+        "country": "Spain",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-693cbba358076a970420f597/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "cesarspackleadertv|FRANCE",
+        "name": "Cesar's Pack Leader TV",
+        "country": "France",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-693cbba358076a970420f597/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "cheatersenespanol|SPAIN",
+        "name": "Cheaters en Español",
+        "country": "Spain",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-65623e0eb7d737841f30a4ff/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "cheatersenespanol|MEXICO",
+        "name": "Cheaters en Español",
+        "country": "Mexico",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-65623e0eb7d737841f30a4ff/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "cineenespanol|MEXICO",
+        "name": "Cine en Español",
+        "country": "Mexico",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-64e6e46f27a915f9b5184e9a/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "cineromantico|MEXICO",
+        "name": "Cine Romántico",
+        "country": "Mexico",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-67db0a3892cb453db28ab020/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "clic|MEXICO",
+        "name": "Clic",
+        "country": "Mexico",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-6469502df73356567a64ce8e/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "clic|SPAIN",
+        "name": "Clic",
+        "country": "Spain",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-6469502df73356567a64ce8e/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "combatv|MEXICO",
+        "name": "CombaTV",
+        "country": "Mexico",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-63f0ca427b78030ed9990309/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "combatv|FRANCE",
+        "name": "CombaTV",
+        "country": "France",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-63f0ca427b78030ed9990309/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "corazon|MEXICO",
+        "name": "Corazón",
+        "country": "Mexico",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-64694d52f73356567a64ce8c/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "craftsytv|SPAIN",
+        "name": "CraftsyTV",
+        "country": "Spain",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-6365779dde08f8eec6c3f21f/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "creatortv|SPAIN",
+        "name": "Creator TV",
+        "country": "Spain",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-67884bd6d37f2fd48d6220db/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "craftsytv|FRANCE",
+        "name": "CraftsyTV",
+        "country": "France",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-6365779dde08f8eec6c3f21f/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "craftsytv|MEXICO",
+        "name": "CraftsyTV",
+        "country": "Mexico",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-6365779dde08f8eec6c3f21f/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "combatv|SPAIN",
+        "name": "CombaTV",
+        "country": "Spain",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-63f0ca427b78030ed9990309/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "creatortv|FRANCE",
+        "name": "Creator TV",
+        "country": "France",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-67884bd6d37f2fd48d6220db/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "creatortv|MEXICO",
+        "name": "Creator TV",
+        "country": "Mexico",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-67884bd6d37f2fd48d6220db/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "legacy|MEXICO",
+        "name": "Legacy",
+        "country": "Mexico",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-69bb1f002028859eafc637e1/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "legacy|SPAIN",
+        "name": "Legacy",
+        "country": "Spain",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-69bb1f002028859eafc637e1/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "legacy|FRANCE",
+        "name": "Legacy",
+        "country": "France",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-69bb1f002028859eafc637e1/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "lonestar|MEXICO",
+        "name": "Lone Star",
+        "country": "Mexico",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-6196c9241d310bf925e02616/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "lonestar|SPAIN",
+        "name": "Lone Star",
+        "country": "Spain",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-6196c9241d310bf925e02616/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "lonestar|FRANCE",
+        "name": "Lone Star",
+        "country": "France",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-6196c9241d310bf925e02616/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "highwaytoheaven|CANADA",
+        "name": "Highway to Heaven",
+        "country": "Canada",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-64f1177d79fd56092f9061bf/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "historyhit|CANADA",
+        "name": "History Hit",
+        "country": "Canada",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-5f74cf83ffbe690040689f50/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "hitlist|CANADA",
+        "name": "Hit List",
+        "country": "Canada",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-61aaa014784a2161d3caf7fd/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "hotbench|CANADA",
+        "name": "HOT BENCH",
+        "country": "Canada",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6a3c23ec97845f69835ac533/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "hongkongfightclub|CANADA",
+        "name": "Hong Kong Fight Club",
+        "country": "Canada",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-687e47c33f6f86f29359b2c7/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "hotones|CANADA",
+        "name": "Hot Ones",
+        "country": "Canada",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6582a1316b91be4547aa153c/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "icepilotsnwt|CANADA",
+        "name": "Ice Pilots NWT",
+        "country": "Canada",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-666e1820ce73ed6023b55a11/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "ideasen5minutos|CANADA",
+        "name": "Ideas En 5 Minutos",
+        "country": "Canada",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-64a355697d24564fba37bab8/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "inter247|CANADA",
+        "name": "INTER 24/7",
+        "country": "Canada",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-69011e71d320237a5a2d9f63/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "intheheatofthenightbymgm|CANADA",
+        "name": "In The Heat Of The Night by MGM",
+        "country": "Canada",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6876f8e2e50e77c59c8940c0/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "ironchef|CANADA",
+        "name": "Iron Chef",
+        "country": "Canada",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6707cfa5da81682f2d1e6837/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "johnnycarsontv|CANADA",
+        "name": "Johnny Carson TV",
+        "country": "Canada",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-60d4edd6b2fdec002c141123/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "joysauce|CANADA",
+        "name": "JoySauce",
+        "country": "Canada",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6a0373bd58b72ffa94d84b6a/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "judgejudy|CANADA",
+        "name": "Judge Judy",
+        "country": "Canada",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6a3c23ef776737893b3d488f/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "judgenosey|CANADA",
+        "name": "Judge Nosey",
+        "country": "Canada",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-5f0ff262d71dcb00449ec018/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "luchaplus|CANADA",
+        "name": "Lucha Plus",
+        "country": "Canada",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-67a1a8ef2358ef4dd5c3018e/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "mcleodsdaughters|CANADA",
+        "name": "McLeods Daughters",
+        "country": "Canada",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6515fd4f2ff655e77635c628/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "maverickblackcinema|CANADA",
+        "name": "Maverick Black Cinema",
+        "country": "Canada",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-5ef4e1b40d9ad000423c4430/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "mancity247|CANADA",
+        "name": "Man City 24/7",
+        "country": "Canada",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6aa9c4a3083227098739435b/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "legacy|UK",
+        "name": "Legacy",
+        "country": "UK",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-69bb1f002028859eafc637e1/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "kimsconvenience|UK",
+        "name": "Kim's Convenience",
+        "country": "UK",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-6707d359da81682f2d1e683c/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "lonestar|UK",
+        "name": "Lone Star",
+        "country": "UK",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-6196c9241d310bf925e02616/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "luchaplus|UK",
+        "name": "Lucha Plus",
+        "country": "UK",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-67a1a8ef2358ef4dd5c3018e/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "madeinhollywood|UK",
+        "name": "Made In Hollywood",
+        "country": "UK",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-60db63d29ec966002c9ea6f0/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "mancity247|UK",
+        "name": "Man City 24/7",
+        "country": "UK",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-6aa9c4a3083227098739435b/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "popularscience|UK",
+        "name": "Popular Science",
+        "country": "UK",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-656fb850cb7e8e6a9bc3f36e/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "popadult|UK",
+        "name": "Pop Adult",
+        "country": "UK",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-62ee7992271f393d2d9f709c/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "powernation|UK",
+        "name": "Powernation",
+        "country": "UK",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-69814bbff871095eafc65925/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "pursuitup|UK",
+        "name": "PursuitUP",
+        "country": "UK",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-63628eb88e4b18ca22f897dc/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "prestonbrianna|UK",
+        "name": "Preston & Brianna",
+        "country": "UK",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-68e0388d8bbd79d66c631ab4/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "qwesttv|UK",
+        "name": "Qwest TV",
+        "country": "UK",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-60b0f65c0c8ffb002c821a75/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "racingamerica|UK",
+        "name": "Racing America",
+        "country": "UK",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-61a945156547ba4d6d238dc9/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "billiardtv|AUSTRALIA",
+        "name": "Billiard TV",
+        "country": "Australia",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-6334a8e48a7b2a349d903b8c/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "beyblade|AUSTRALIA",
+        "name": "Beyblade",
+        "country": "Australia",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-69a1f84e8d9f2822f6f50639/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "brattv|AUSTRALIA",
+        "name": "Brat TV",
+        "country": "Australia",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-63d6f6c5a9e88ee909e7ee1f/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "billboardespanoltv|AUSTRALIA",
+        "name": "Billboard Español TV",
+        "country": "Australia",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-6a3c2c8c14e447db7984cc3a/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "bizaar|AUSTRALIA",
+        "name": "Bizaar",
+        "country": "Australia",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-689e1f0dd84bfb3d54b6756f/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "bowlingtv|AUSTRALIA",
+        "name": "Bowling TV",
+        "country": "Australia",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-6970fdabbde579fb71262401/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "c4enalerta|AUSTRALIA",
+        "name": "C4 en Alerta",
+        "country": "Australia",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-65b1568052aa31b8f64da064/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "campspoopy|AUSTRALIA",
+        "name": "Camp Spoopy",
+        "country": "Australia",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-6164a963766ab4f9f57e81b1/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "cbcnews|AUSTRALIA",
+        "name": "CBC News",
+        "country": "Australia",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-64c91830ea7db2f52688c52c/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "ghosthunterschannel|AUSTRALIA",
+        "name": "Ghost Hunters Channel",
+        "country": "Australia",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-64e405b42b16ff56feb98444/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "gowild|AUSTRALIA",
+        "name": "Go Wild",
+        "country": "Australia",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-6615360a8423b8d7e61a099b/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "gustotv|AUSTRALIA",
+        "name": "GUSTOTV",
+        "country": "Australia",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-5f8746eabd529300418246d9/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "hardknocks|AUSTRALIA",
+        "name": "Hard Knocks",
+        "country": "Australia",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-5fd115bdb7ef8d002dcf1820/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      }
+    ]
   },
-  "restored_total": 18,
-  "restored_this_run": 3,
+  "restored_total": 19,
+  "restored_this_run": 4,
   "restored_prior_runs": 15,
-  "restored_this_run_stations": [
-    "Adventure Earth",
-    "CINEPRIDE",
-    "COPS"
-  ],
+  "restored_this_run_stations": "Adventure Earth, CinePride, COPS, PBS Kids",
   "restored_prior_stations": [
     "NR SR",
     "ČT sport Plus",
@@ -47743,7 +48670,7 @@
   ],
   "restored_by_run": {
     "prior runs (20261220-20261228)": 15,
-    "20261229T155049Z-3072": 3
+    "20261229T155049Z-3072": 4
   },
   "unverified_retry_prior": {
     "run_id": "20261225T193328Z-3072",
