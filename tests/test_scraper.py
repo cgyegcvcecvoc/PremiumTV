@@ -186,6 +186,147 @@ class SourceFetchRetryTest(unittest.TestCase):
         self.assertIn("attempt 2/3 failed", log_lines)
 
 
+class HostRateLimitTest(unittest.TestCase):
+    """jmp2.uk answers HTTP 429 with Retry-After: 10 after about five requests."""
+
+    class Response:
+        headers = {"Content-Type": "application/vnd.apple.mpegurl"}
+
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *_args):
+            return False
+
+        def read(self, limit=-1):
+            return b"#EXTM3U\n#EXTINF:4,\nseg.ts\n"[:limit]
+
+    def make_limiter(self, run_budgets=None):
+        clock = [0.0]
+        slept = []
+
+        def sleeper(delay):
+            slept.append(delay)
+            clock[0] += delay
+
+        limiter = scraper.HostLimiter(8, clock=lambda: clock[0], sleeper=sleeper,
+                                      run_budgets=run_budgets)
+        return limiter, clock, slept
+
+    def test_jmp2_probes_are_paced_to_five_requests_per_ten_seconds(self):
+        limiter, _clock, slept = self.make_limiter()
+        limiter.wait_for_slot("https://jmp2.uk/plu-0.m3u8")
+        for index in range(1, 5):
+            limiter.wait_for_slot(f"https://jmp2.uk/plu-{index}.m3u8")
+        self.assertEqual(slept, [2.0, 2.0, 2.0, 2.0])
+        # The sixth probe waits for its own slot; jmp2.uk is no longer handed
+        # the 32-connection high-capacity burst.
+        limiter.wait_for_slot("https://jmp2.uk/plu-5.m3u8")
+        self.assertEqual(slept, [2.0, 2.0, 2.0, 2.0, 2.0])
+        self.assertEqual(limiter._limit_for_key(limiter._host_key("https://jmp2.uk/plu-0.m3u8")), 1)
+        self.assertEqual(limiter._limit_for_key(limiter._host_key("https://pluto.tv/x")), 32)
+
+    def test_jmp2_429_honours_retry_after_and_retries(self):
+        limiter, clock, slept = self.make_limiter()
+        error = urllib.error.HTTPError(
+            "https://jmp2.uk/plu-1.m3u8", 429, "Too Many Requests",
+            {"Retry-After": "10"}, None,
+        )
+        retry_sleeps = []
+
+        def fake_sleep(delay):
+            retry_sleeps.append(delay)
+            clock[0] += delay
+
+        channel = scraper.Channel("JMP2", "https://jmp2.uk/plu-1.m3u8", "unit")
+        with patch.object(scraper.urllib.request, "urlopen",
+                          side_effect=[error, self.Response()]) as request, \
+             patch.object(scraper.time, "sleep", side_effect=fake_sleep):
+            result = scraper.check_channel(channel, timeout=2, retries=1,
+                                           host_limiter=limiter)
+        self.assertEqual(result.status, "alive", result.reason)
+        self.assertEqual(request.call_count, 2)
+        self.assertEqual(retry_sleeps, [10.0])
+        # The Retry-After cooldown also holds back other jmp2.uk probes.
+        limiter.record_rate_limit("https://jmp2.uk/plu-2.m3u8", 10.0)
+        limiter.wait_for_slot("https://jmp2.uk/plu-2.m3u8")
+        self.assertEqual(slept, [10.0])
+
+    def test_jmp2_probe_budget_defers_remaining_links_without_waiting(self):
+        limiter, clock, slept = self.make_limiter(run_budgets={"jmp2.uk": (2, 1200.0)})
+        self.assertTrue(limiter.wait_for_slot("https://jmp2.uk/plu-0.m3u8"))
+        self.assertTrue(limiter.wait_for_slot("https://jmp2.uk/plu-1.m3u8"))
+        self.assertEqual(slept, [2.0])
+        before = list(slept)
+        self.assertFalse(limiter.wait_for_slot("https://jmp2.uk/plu-2.m3u8"))
+        self.assertEqual(slept, before)
+        reason = limiter.deferred_reason("https://jmp2.uk/plu-2.m3u8")
+        self.assertIn("HTTP 429", reason)
+        self.assertIn("jmp2.uk", reason)
+        self.assertIn("budget", reason)
+        self.assertEqual(limiter.deferred_summary(), [("jmp2.uk", 1)])
+        # Only the budgeted host defers; other hosts keep their normal slots.
+        self.assertTrue(limiter.wait_for_slot("https://pluto.tv/x"))
+
+    def test_jmp2_time_budget_defers_after_its_deadline(self):
+        limiter, clock, _slept = self.make_limiter(run_budgets={"jmp2.uk": (None, 5.0)})
+        self.assertTrue(limiter.wait_for_slot("https://jmp2.uk/plu-0.m3u8"))
+        clock[0] = 5.0
+        self.assertFalse(limiter.wait_for_slot("https://jmp2.uk/plu-1.m3u8"))
+        self.assertEqual(limiter.deferred_summary(), [("jmp2.uk", 1)])
+
+    def test_check_channel_defers_a_jmp2_probe_as_unverified(self):
+        limiter, _clock, _slept = self.make_limiter(
+            run_budgets={"jmp2.uk": (1, 1200.0)})
+        first = scraper.Channel("JMP2 One", "https://jmp2.uk/plu-1.m3u8", "unit")
+        second = scraper.Channel("JMP2 Two", "https://jmp2.uk/plu-2.m3u8", "unit")
+        with patch.object(scraper.urllib.request, "urlopen",
+                          return_value=self.Response()) as request:
+            one = scraper.check_channel(first, timeout=2, retries=0,
+                                        host_limiter=limiter)
+            two = scraper.check_channel(second, timeout=2, retries=0,
+                                        host_limiter=limiter)
+        self.assertEqual(one.status, "alive", one.reason)
+        self.assertEqual(request.call_count, 1)
+        self.assertEqual(two.status, "unverified")
+        self.assertIn("HTTP 429", two.reason)
+        self.assertIn("budget", two.reason)
+
+    def test_budgeted_channels_rotate_past_the_cursor_and_keep_other_slots(self):
+        channels = [
+            scraper.Channel("Pluto", "https://pluto.tv/a", "unit"),
+            scraper.Channel("Jmp2 B", "https://jmp2.uk/plu-b.m3u8", "unit"),
+            scraper.Channel("Jmp2 C", "https://jmp2.uk/plu-c.m3u8", "unit"),
+            scraper.Channel("Jmp2 A", "https://jmp2.uk/plu-a.m3u8", "unit"),
+        ]
+        rotated = scraper.rotate_budgeted_channels(
+            channels, {"jmp2.uk": "https://jmp2.uk/plu-b.m3u8"})
+        self.assertEqual(rotated[0].url, "https://pluto.tv/a")
+        self.assertEqual([ch.url for ch in rotated[1:]], [
+            "https://jmp2.uk/plu-c.m3u8",
+            "https://jmp2.uk/plu-a.m3u8",
+            "https://jmp2.uk/plu-b.m3u8",
+        ])
+
+    def test_budget_cursor_advances_to_the_last_jmp2_url_given_a_slot(self):
+        with tempfile.TemporaryDirectory() as temp:
+            path = Path(temp) / scraper.BUDGET_CURSOR_FILENAME
+            channels = [
+                scraper.Channel("One", "https://jmp2.uk/plu-1.m3u8", "unit"),
+                scraper.Channel("Two", "https://jmp2.uk/plu-2.m3u8", "unit"),
+                scraper.Channel("Three", "https://jmp2.uk/plu-3.m3u8", "unit"),
+                scraper.Channel("Pluto", "https://pluto.tv/a", "unit"),
+            ]
+            limiter, _clock, _slept = self.make_limiter(
+                run_budgets={"jmp2.uk": (2, 1200.0)})
+            self.assertTrue(limiter.wait_for_slot(channels[0].url))
+            self.assertTrue(limiter.wait_for_slot(channels[1].url))
+            self.assertFalse(limiter.wait_for_slot(channels[2].url))
+            scraper.update_budget_cursors(path, channels, {}, limiter)
+            self.assertEqual(scraper.load_budget_cursors(path),
+                             {"jmp2.uk": "https://jmp2.uk/plu-2.m3u8"})
+
+
 class ScraperIntegrationTest(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
@@ -257,6 +398,42 @@ class ScraperIntegrationTest(unittest.TestCase):
                  redirect_stdout(StringIO()):
                 self.assertEqual(scraper.main(), 1)
             self.assertEqual((out / "PremiumTV.m3u").read_text(encoding="utf-8"), retained)
+
+    def test_scrape_publishes_when_the_jmp2_budget_defers_remaining_links(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            base = f"http://127.0.0.1:{self.server.server_port}"
+            source = root / "source.m3u"
+            source.write_text(
+                "#EXTM3U\n"
+                "#EXTINF:-1 group-title=\"News\",Jmp2 Deferred\n"
+                "https://jmp2.uk/plu-budget-test.m3u8\n"
+                "#EXTINF:-1 group-title=\"News\",Local Live\n"
+                f"{base}/live.m3u8\n",
+                encoding="utf-8",
+            )
+            cfg = root / "sources.json"
+            cfg.write_text(json.dumps({"sources": [
+                {"name": "m3u", "type": "m3u", "local_path": str(source),
+                 "url": "https://example.test/source.m3u"},
+            ]}), encoding="utf-8")
+            out = root / "playlists"
+            args = ["scraper.py", "--sources", str(cfg), "--out", str(out),
+                    "--workers", "2", "--timeout", "2"]
+            with patch.object(sys, "argv", args), \
+                 patch.object(scraper, "HOST_RUN_BUDGETS", {"jmp2.uk": (0, 0.0)}), \
+                 redirect_stdout(StringIO()) as captured:
+                self.assertEqual(scraper.main(), 0)
+            published = (out / "PremiumTV.m3u").read_text(encoding="utf-8")
+            report = json.loads((out / "report.json").read_text(encoding="utf-8"))
+            self.assertIn("Local Live", published)
+            self.assertNotIn("jmp2.uk", published)
+            self.assertTrue(report["final_playlist_written"])
+            self.assertEqual(report["working"], 1)
+            self.assertIn("deferred by the per-run budget", captured.getvalue())
+            deferred = [row for row in report["unverified"] if "jmp2.uk" in row["url"]]
+            self.assertEqual(len(deferred), 1)
+            self.assertIn("per-run probe budget reached", deferred[0]["reason"])
 
     def test_a_degraded_source_is_named_in_a_warning_and_the_run_publishes(self):
         with tempfile.TemporaryDirectory() as temp:

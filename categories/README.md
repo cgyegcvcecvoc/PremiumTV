@@ -1,6 +1,6 @@
 # Category shelf
 
-- **Shelf rebuilt:** 2026-12-29 18:21 UTC (2026-12-29 01:21 PM EST) — _scheduled guide build_
+- **Shelf rebuilt:** 2026-12-29 18:50 UTC (2026-12-29 01:50 PM EST) — _category shelf_
 - **Sources:** [`playlists/PremiumTV.m3u`](../playlists/PremiumTV.m3u) for `All/`, [`playlists/live/USA.m3u`](../playlists/live/USA.m3u) for `USA.m3u` and `USA/`
 - **Order:** Sports -> Lifestyle -> Fox Channels -> CBS -> NBC -> NBC Sports Channels -> Cartoons -> PBS -> Game Shows (each followed by its own Backups group), then the long tail by size, `Other` last — the published order from `scripts/categorize.py`.
 - **One entry per channel:** a channel's spare feeds sit right after it in its `<category> Backups` group, best quality first.
@@ -9,7 +9,7 @@ Every file here is a slice of an already published playlist: same channels, same
 
 ## USA
 
-[`USA.m3u`](USA.m3u) — every one of the **5442** working US channels in one file, in category order. The per-category files below are the same list cut up.
+[`USA.m3u`](USA.m3u) — every one of the **5451** working US channels in one file, in category order. The per-category files below are the same list cut up.
 
 | # | Category | Channels | Playlist |
 |---|---|---:|---|
@@ -31,7 +31,7 @@ Every file here is a slice of an already published playlist: same channels, same
 | 16 | PBS Backups | 19 | [`PBS_Backups.m3u`](USA/PBS_Backups.m3u) |
 | 17 | Game Shows | 15 | [`Game_Shows.m3u`](USA/Game_Shows.m3u) |
 | 18 | Game Shows Backups | 53 | [`Game_Shows_Backups.m3u`](USA/Game_Shows_Backups.m3u) |
-| 19 | United States | 973 | [`United_States.m3u`](USA/United_States.m3u) |
+| 19 | United States | 982 | [`United_States.m3u`](USA/United_States.m3u) |
 | 20 | United States Backups | 540 | [`United_States_Backups.m3u`](USA/United_States_Backups.m3u) |
 | 21 | Movies | 223 | [`Movies.m3u`](USA/Movies.m3u) |
 | 22 | Movies Backups | 230 | [`Movies_Backups.m3u`](USA/Movies_Backups.m3u) |
@@ -100,15 +100,15 @@ One file per category for the whole library (US channels first inside a category
 | 16 | PBS Backups | 38 | [`PBS_Backups.m3u`](All/PBS_Backups.m3u) |
 | 17 | Game Shows | 49 | [`Game_Shows.m3u`](All/Game_Shows.m3u) |
 | 18 | Game Shows Backups | 86 | [`Game_Shows_Backups.m3u`](All/Game_Shows_Backups.m3u) |
-| 19 | International | 3612 | [`International.m3u`](All/International.m3u) |
+| 19 | International | 3635 | [`International.m3u`](All/International.m3u) |
 | 20 | International Backups | 489 | [`International_Backups.m3u`](All/International_Backups.m3u) |
 | 21 | News | 1147 | [`News.m3u`](All/News.m3u) |
 | 22 | News Backups | 503 | [`News_Backups.m3u`](All/News_Backups.m3u) |
-| 23 | United States | 977 | [`United_States.m3u`](All/United_States.m3u) |
+| 23 | United States | 986 | [`United_States.m3u`](All/United_States.m3u) |
 | 24 | United States Backups | 547 | [`United_States_Backups.m3u`](All/United_States_Backups.m3u) |
-| 25 | Music | 967 | [`Music.m3u`](All/Music.m3u) |
+| 25 | Music | 968 | [`Music.m3u`](All/Music.m3u) |
 | 26 | Music Backups | 356 | [`Music_Backups.m3u`](All/Music_Backups.m3u) |
-| 27 | Movies | 945 | [`Movies.m3u`](All/Movies.m3u) |
+| 27 | Movies | 947 | [`Movies.m3u`](All/Movies.m3u) |
 | 28 | Movies Backups | 464 | [`Movies_Backups.m3u`](All/Movies_Backups.m3u) |
 | 29 | Entertainment | 804 | [`Entertainment.m3u`](All/Entertainment.m3u) |
 | 30 | Entertainment Backups | 372 | [`Entertainment_Backups.m3u`](All/Entertainment_Backups.m3u) |
@@ -116,28 +116,28 @@ One file per category for the whole library (US channels first inside a category
 | 32 | Religious Backups | 101 | [`Religious_Backups.m3u`](All/Religious_Backups.m3u) |
 | 33 | Documentary | 405 | [`Documentary.m3u`](All/Documentary.m3u) |
 | 34 | Documentary Backups | 216 | [`Documentary_Backups.m3u`](All/Documentary_Backups.m3u) |
-| 35 | Canada | 319 | [`Canada.m3u`](All/Canada.m3u) |
+| 35 | Canada | 334 | [`Canada.m3u`](All/Canada.m3u) |
 | 36 | Canada Backups | 169 | [`Canada_Backups.m3u`](All/Canada_Backups.m3u) |
-| 37 | Kids | 290 | [`Kids.m3u`](All/Kids.m3u) |
-| 38 | Kids Backups | 133 | [`Kids_Backups.m3u`](All/Kids_Backups.m3u) |
-| 39 | United Kingdom | 280 | [`United_Kingdom.m3u`](All/United_Kingdom.m3u) |
-| 40 | United Kingdom Backups | 105 | [`United_Kingdom_Backups.m3u`](All/United_Kingdom_Backups.m3u) |
+| 37 | United Kingdom | 299 | [`United_Kingdom.m3u`](All/United_Kingdom.m3u) |
+| 38 | United Kingdom Backups | 105 | [`United_Kingdom_Backups.m3u`](All/United_Kingdom_Backups.m3u) |
+| 39 | Kids | 290 | [`Kids.m3u`](All/Kids.m3u) |
+| 40 | Kids Backups | 133 | [`Kids_Backups.m3u`](All/Kids_Backups.m3u) |
 | 41 | Europe | 268 | [`Europe.m3u`](All/Europe.m3u) |
 | 42 | Europe Backups | 10 | [`Europe_Backups.m3u`](All/Europe_Backups.m3u) |
 | 43 | Asia | 249 | [`Asia.m3u`](All/Asia.m3u) |
 | 44 | Asia Backups | 5 | [`Asia_Backups.m3u`](All/Asia_Backups.m3u) |
-| 45 | Series | 221 | [`Series.m3u`](All/Series.m3u) |
-| 46 | Series Backups | 212 | [`Series_Backups.m3u`](All/Series_Backups.m3u) |
-| 47 | Australia | 209 | [`Australia.m3u`](All/Australia.m3u) |
-| 48 | Australia Backups | 86 | [`Australia_Backups.m3u`](All/Australia_Backups.m3u) |
+| 45 | Australia | 222 | [`Australia.m3u`](All/Australia.m3u) |
+| 46 | Australia Backups | 86 | [`Australia_Backups.m3u`](All/Australia_Backups.m3u) |
+| 47 | Series | 221 | [`Series.m3u`](All/Series.m3u) |
+| 48 | Series Backups | 212 | [`Series_Backups.m3u`](All/Series_Backups.m3u) |
 | 49 | Beachcam | 158 | [`Beachcam.m3u`](All/Beachcam.m3u) |
 | 50 | India | 158 | [`India.m3u`](All/India.m3u) |
 | 51 | India Backups | 49 | [`India_Backups.m3u`](All/India_Backups.m3u) |
 | 52 | A&E Networks | 155 | [`A_E_Networks.m3u`](All/A_E_Networks.m3u) |
 | 53 | A&E Networks Backups | 160 | [`A_E_Networks_Backups.m3u`](All/A_E_Networks_Backups.m3u) |
-| 54 | LᴏᴄᴀʟNᴏᴡ: More Cities | 126 | [`L_N_More_Cities.m3u`](All/L_N_More_Cities.m3u) |
-| 55 | NZ | 125 | [`NZ.m3u`](All/NZ.m3u) |
-| 56 | NZ Backups | 144 | [`NZ_Backups.m3u`](All/NZ_Backups.m3u) |
+| 54 | NZ | 129 | [`NZ.m3u`](All/NZ.m3u) |
+| 55 | NZ Backups | 144 | [`NZ_Backups.m3u`](All/NZ_Backups.m3u) |
+| 56 | LᴏᴄᴀʟNᴏᴡ: More Cities | 126 | [`L_N_More_Cities.m3u`](All/L_N_More_Cities.m3u) |
 | 57 | Culture | 123 | [`Culture.m3u`](All/Culture.m3u) |
 | 58 | Culture Backups | 10 | [`Culture_Backups.m3u`](All/Culture_Backups.m3u) |
 | 59 | Legislative | 122 | [`Legislative.m3u`](All/Legislative.m3u) |
@@ -172,10 +172,10 @@ One file per category for the whole library (US channels first inside a category
 | 88 | AE | 18 | [`AE.m3u`](All/AE.m3u) |
 | 89 | AE Backups | 20 | [`AE_Backups.m3u`](All/AE_Backups.m3u) |
 | 90 | Africa | 18 | [`Africa.m3u`](All/Africa.m3u) |
-| 91 | NL | 18 | [`NL.m3u`](All/NL.m3u) |
-| 92 | NL Backups | 3 | [`NL_Backups.m3u`](All/NL_Backups.m3u) |
-| 93 | BE | 17 | [`BE.m3u`](All/BE.m3u) |
-| 94 | BE Backups | 23 | [`BE_Backups.m3u`](All/BE_Backups.m3u) |
+| 91 | BE | 18 | [`BE.m3u`](All/BE.m3u) |
+| 92 | BE Backups | 23 | [`BE_Backups.m3u`](All/BE_Backups.m3u) |
+| 93 | NL | 18 | [`NL.m3u`](All/NL.m3u) |
+| 94 | NL Backups | 3 | [`NL_Backups.m3u`](All/NL_Backups.m3u) |
 | 95 | Drama | 16 | [`Drama.m3u`](All/Drama.m3u) |
 | 96 | Drama Backups | 22 | [`Drama_Backups.m3u`](All/Drama_Backups.m3u) |
 | 97 | C. Valenciana | 14 | [`C_Valenciana.m3u`](All/C_Valenciana.m3u) |
@@ -213,25 +213,25 @@ One file per category for the whole library (US channels first inside a category
 | 129 | LU | 5 | [`LU.m3u`](All/LU.m3u) |
 | 130 | True Crime | 5 | [`True_Crime.m3u`](All/True_Crime.m3u) |
 | 131 | True Crime Backups | 14 | [`True_Crime_Backups.m3u`](All/True_Crime_Backups.m3u) |
-| 132 | Rádios | 4 | [`R_dios.m3u`](All/R_dios.m3u) |
-| 133 | SA | 4 | [`SA.m3u`](All/SA.m3u) |
-| 134 | Season's Greetings | 4 | [`Season_s_Greetings.m3u`](All/Season_s_Greetings.m3u) |
-| 135 | SG | 4 | [`SG.m3u`](All/SG.m3u) |
-| 136 | Westerns | 4 | [`Westerns.m3u`](All/Westerns.m3u) |
-| 137 | Westerns Backups | 3 | [`Westerns_Backups.m3u`](All/Westerns_Backups.m3u) |
-| 138 | 100 ou Mais | 3 | [`100_ou_Mais.m3u`](All/100_ou_Mais.m3u) |
-| 139 | Animals & Nature | 3 | [`Animals_Nature.m3u`](All/Animals_Nature.m3u) |
-| 140 | Animals & Nature Backups | 5 | [`Animals_Nature_Backups.m3u`](All/Animals_Nature_Backups.m3u) |
-| 141 | Cantabria | 3 | [`Cantabria.m3u`](All/Cantabria.m3u) |
-| 142 | Castilla-La Mancha | 3 | [`Castilla_La_Mancha.m3u`](All/Castilla_La_Mancha.m3u) |
-| 143 | Eventuales | 3 | [`Eventuales.m3u`](All/Eventuales.m3u) |
-| 144 | Eventuales Backups | 4 | [`Eventuales_Backups.m3u`](All/Eventuales_Backups.m3u) |
-| 145 | Extremadura | 3 | [`Extremadura.m3u`](All/Extremadura.m3u) |
-| 146 | IE | 3 | [`IE.m3u`](All/IE.m3u) |
-| 147 | Int. Asia | 3 | [`Int_Asia.m3u`](All/Int_Asia.m3u) |
-| 148 | PH | 3 | [`PH.m3u`](All/PH.m3u) |
-| 149 | PH Backups | 3 | [`PH_Backups.m3u`](All/PH_Backups.m3u) |
-| 150 | PT | 3 | [`PT.m3u`](All/PT.m3u) |
+| 132 | PT | 4 | [`PT.m3u`](All/PT.m3u) |
+| 133 | Rádios | 4 | [`R_dios.m3u`](All/R_dios.m3u) |
+| 134 | SA | 4 | [`SA.m3u`](All/SA.m3u) |
+| 135 | Season's Greetings | 4 | [`Season_s_Greetings.m3u`](All/Season_s_Greetings.m3u) |
+| 136 | SG | 4 | [`SG.m3u`](All/SG.m3u) |
+| 137 | Westerns | 4 | [`Westerns.m3u`](All/Westerns.m3u) |
+| 138 | Westerns Backups | 3 | [`Westerns_Backups.m3u`](All/Westerns_Backups.m3u) |
+| 139 | 100 ou Mais | 3 | [`100_ou_Mais.m3u`](All/100_ou_Mais.m3u) |
+| 140 | Animals & Nature | 3 | [`Animals_Nature.m3u`](All/Animals_Nature.m3u) |
+| 141 | Animals & Nature Backups | 5 | [`Animals_Nature_Backups.m3u`](All/Animals_Nature_Backups.m3u) |
+| 142 | Cantabria | 3 | [`Cantabria.m3u`](All/Cantabria.m3u) |
+| 143 | Castilla-La Mancha | 3 | [`Castilla_La_Mancha.m3u`](All/Castilla_La_Mancha.m3u) |
+| 144 | Eventuales | 3 | [`Eventuales.m3u`](All/Eventuales.m3u) |
+| 145 | Eventuales Backups | 4 | [`Eventuales_Backups.m3u`](All/Eventuales_Backups.m3u) |
+| 146 | Extremadura | 3 | [`Extremadura.m3u`](All/Extremadura.m3u) |
+| 147 | IE | 3 | [`IE.m3u`](All/IE.m3u) |
+| 148 | Int. Asia | 3 | [`Int_Asia.m3u`](All/Int_Asia.m3u) |
+| 149 | PH | 3 | [`PH.m3u`](All/PH.m3u) |
+| 150 | PH Backups | 3 | [`PH_Backups.m3u`](All/PH_Backups.m3u) |
 | 151 | Relax | 3 | [`Relax.m3u`](All/Relax.m3u) |
 | 152 | Romance | 3 | [`Romance.m3u`](All/Romance.m3u) |
 | 153 | Spanish Language | 3 | [`Spanish_Language.m3u`](All/Spanish_Language.m3u) |
@@ -239,7 +239,7 @@ One file per category for the whole library (US channels first inside a category
 | 155 | Sydney | 3 | [`Sydney.m3u`](All/Sydney.m3u) |
 | 156 | HISTORY + DOCS Backups | 9 | [`HISTORY_DOCS_Backups.m3u`](All/HISTORY_DOCS_Backups.m3u) |
 | 157 | Int. África Backups | 4 | [`Int_frica_Backups.m3u`](All/Int_frica_Backups.m3u) |
-| 158 | Other | 372 | [`Other.m3u`](All/Other.m3u) |
+| 158 | Other | 376 | [`Other.m3u`](All/Other.m3u) |
 | 159 | Other Backups | 76 | [`Other_Backups.m3u`](All/Other_Backups.m3u) |
 
 Groups smaller than 3 channels keep no file of their own; they stay in `playlists/PremiumTV.m3u`.

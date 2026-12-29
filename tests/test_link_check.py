@@ -11,6 +11,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from io import StringIO
 from pathlib import Path
 from contextlib import redirect_stdout
+from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 import link_check  # noqa: E402
@@ -44,6 +45,7 @@ class Handler(BaseHTTPRequestHandler):
     # ask for the master a second time before it records a failure.
     token_master_fetches = 0
     fixed_refusal_fetches = 0
+    retry_after_fetches = 0
 
     def log_message(self, *args):
         pass
@@ -112,6 +114,16 @@ class Handler(BaseHTTPRequestHandler):
             self._send(200, MEDIA_PLAYLIST_LIMITED.encode())
         elif path == "/ratelimited.ts":
             self._send(429, b"slow down", "text/plain")
+        elif path == "/retryafter.m3u8":
+            Handler.retry_after_fetches += 1
+            if Handler.retry_after_fetches == 1:
+                self.send_response(429)
+                self.send_header("Retry-After", "10")
+                self.send_header("Content-Length", "9")
+                self.end_headers()
+                self.wfile.write(b"slow down")
+            else:
+                self._send(200, MEDIA_PLAYLIST.encode())
         elif path == "/busyvariant.m3u8":
             self._send(200, MASTER_BUSY_VARIANT.encode())
         elif path == "/busy.m3u8":
@@ -269,6 +281,23 @@ class LinkCheckTest(unittest.TestCase):
         self.assertTrue(result["segment_ok"])
         self.assertEqual(result["variant"],
                          f"{self.base}/stitch/hls/channel/123/variant.m3u8?token=abc")
+
+    def test_jmp2_budget_defers_probe_as_unreachable_without_a_request(self):
+        limiter = scraper.HostLimiter(4, run_budgets={"jmp2.uk": (0, 0.0)})
+        channel = scraper.Channel(name="paced", url="https://jmp2.uk/plu-budget.m3u8",
+                                 source="unit")
+        result = link_check.verify_link(channel, 2.0, 0, True, host_limiter=limiter)
+        self.assertEqual(result["status"], "unreachable")
+        self.assertIn("HTTP 429", result["reason"])
+        self.assertIn("budget", result["reason"])
+
+    def test_429_retry_after_waits_the_header_delay_before_retrying(self):
+        Handler.retry_after_fetches = 0
+        with patch.object(link_check.time, "sleep") as sleep:
+            result = self.check(f"{self.base}/retryafter.m3u8", retries=1)
+        self.assertEqual(result["status"], "working", result["reason"])
+        self.assertEqual(Handler.retry_after_fetches, 2)
+        sleep.assert_called_once_with(10.0)
 
     def test_rate_limited_segment_is_unreachable_not_offline(self):
         # HTTP 429 means the CDN was busy during the sweep, not that the

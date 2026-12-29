@@ -1392,7 +1392,6 @@ def audit_reference_sources(items: list[dict], issues: list[str]) -> dict[str, d
 # Link checking
 # --------------------------------------------------------------------------- #
 HIGH_CAPACITY_HOSTS = (
-    "jmp2.uk",
     "pluto.tv",
     "cloudfront.net",
     "akamaized.net",
@@ -1403,15 +1402,42 @@ HIGH_CAPACITY_HOSTS = (
     "playlist.xtemus.com",
 )
 
+# Measured host request limits: host suffix -> (requests, window seconds).
+# jmp2.uk answers HTTP 429 with Retry-After: 10 after about five requests
+# (measured by the 2026-12-29 re-probe of run 20261229T155049Z-3072), so pace
+# it to that budget with one connection slot instead of the high-capacity burst.
+HOST_RATE_LIMITS = {
+    "jmp2.uk": (5, 10.0),
+}
+
+# Per-run limits for paced hosts: host suffix -> (max probes, max seconds from
+# limiter start). At one probe every two seconds, the 5,168 jmp2.uk links seen
+# on 2026-12-29 would take about 2.9 hours, longer than the scrape's 60-minute
+# timeout. Cap jmp2.uk at 600 probes or 20 minutes per run (whichever comes
+# first) and defer the rest as unverified so the scrape still finishes and
+# publishes. ``None`` disables either part of a limit.
+HOST_RUN_BUDGETS = {
+    "jmp2.uk": (600, 1200.0),
+}
+
 
 class HostLimiter:
     """Keep a burst of parallel checks from overwhelming any single host, and fast-fail dead hosts."""
-    def __init__(self, per_host_workers: int):
+    def __init__(self, per_host_workers: int, *, clock=None, sleeper=None, run_budgets=None):
         self.per_host_workers = max(1, per_host_workers)
+        self._clock = clock or time.monotonic
+        self._sleeper = sleeper or time.sleep
         self._lock = threading.Lock()
         self._semaphores: dict[str, threading.BoundedSemaphore] = {}
         self._consecutive_failures: collections.Counter = collections.Counter()
         self._responses: collections.Counter = collections.Counter()
+        self._next_slot: dict[str, float] = {}
+        self._cooldown_until: dict[str, float] = {}
+        self._run_budgets = dict(HOST_RUN_BUDGETS if run_budgets is None else run_budgets)
+        self._started = self._clock()
+        self._granted: collections.Counter = collections.Counter()
+        self._granted_urls: dict[str, set[str]] = collections.defaultdict(set)
+        self._deferred: dict[str, set[str]] = collections.defaultdict(set)
 
     @staticmethod
     def _host_key(url: str) -> str:
@@ -1419,8 +1445,30 @@ class HostLimiter:
         netloc = parsed.netloc.lower().rsplit("@", 1)[-1]
         return f"{parsed.scheme.lower()}://{netloc}"
 
+    @staticmethod
+    def _host_from_key(key: str) -> str:
+        return key.split("://", 1)[-1].split(":", 1)[0]
+
+    def _rate_limit_for_key(self, key: str) -> tuple[int, float] | None:
+        host = self._host_from_key(key)
+        for suffix, limit in HOST_RATE_LIMITS.items():
+            if host == suffix or host.endswith("." + suffix):
+                return limit
+        return None
+
+    def _budget_for_key(self, key: str) -> tuple[int | None, float | None] | None:
+        host = self._host_from_key(key)
+        for suffix, budget in self._run_budgets.items():
+            if host == suffix or host.endswith("." + suffix):
+                return budget
+        return None
+
     def _limit_for_key(self, key: str) -> int:
-        host = key.split("://", 1)[-1].split(":", 1)[0]
+        if self._rate_limit_for_key(key):
+            # A paced host serialises requests and waits for its own slots;
+            # handing it the high-capacity burst would only trigger 429s.
+            return 1
+        host = self._host_from_key(key)
         if any(host == suffix or host.endswith("." + suffix) for suffix in HIGH_CAPACITY_HOSTS):
             return max(self.per_host_workers, 32)
         return self.per_host_workers
@@ -1431,6 +1479,77 @@ class HostLimiter:
             if key not in self._semaphores:
                 self._semaphores[key] = threading.BoundedSemaphore(self._limit_for_key(key))
             return self._semaphores[key]
+
+    def wait_for_slot(self, url: str) -> bool:
+        """Wait for this host's paced slot or its Retry-After cooldown.
+
+        A paced host gets one request per ``window / requests`` seconds
+        (jmp2.uk: one every 2 s for its measured five requests per 10 s).
+        ``record_rate_limit`` pauses every probe of the host, not only the
+        request that saw HTTP 429.
+
+        Returns ``False`` once the host has used its per-run probe or time
+        budget. The caller then defers the link as unverified instead of
+        holding the run open past its job timeout.
+        """
+        key = self._host_key(url)
+        limit = self._rate_limit_for_key(key)
+        interval = (limit[1] / limit[0]) if limit and limit[0] > 0 else 0.0
+        budget = self._budget_for_key(key)
+        max_probes = budget[0] if budget else None
+        max_seconds = budget[1] if budget else None
+        while True:
+            with self._lock:
+                now = self._clock()
+                if budget is not None:
+                    if (max_probes is not None and self._granted[key] >= max_probes) or (
+                        max_seconds is not None and now - self._started >= max_seconds
+                    ):
+                        self._deferred[key].add(url)
+                        return False
+                wait = max(0.0, self._cooldown_until.get(key, 0.0) - now)
+                if wait <= 0.0 and interval:
+                    wait = max(0.0, self._next_slot.get(key, 0.0) - now)
+                if wait <= 0.0:
+                    if interval:
+                        self._next_slot[key] = now + interval
+                    if budget is not None:
+                        self._granted[key] += 1
+                        self._granted_urls[key].add(url)
+                    return True
+            self._sleeper(wait)
+
+    def deferred_reason(self, url: str) -> str:
+        host = self._host_from_key(self._host_key(url))
+        return f"HTTP 429 ({host} per-run probe budget reached; deferred as unverified)"
+
+    def deferred_summary(self) -> list[tuple[str, int]]:
+        with self._lock:
+            return sorted((self._host_from_key(key), len(urls))
+                          for key, urls in self._deferred.items() if urls)
+
+    def granted_urls(self, suffix: str) -> set[str]:
+        """URLs of ``suffix`` that received at least one probe slot this run."""
+        with self._lock:
+            urls: set[str] = set()
+            for key, granted in self._granted_urls.items():
+                host = self._host_from_key(key)
+                if host == suffix or host.endswith("." + suffix):
+                    urls.update(granted)
+            return urls
+
+    def record_rate_limit(self, url: str, delay: float) -> None:
+        """Pause every probe of this host for ``delay`` seconds (Retry-After)."""
+        try:
+            seconds = max(0.0, float(delay))
+        except (TypeError, ValueError):
+            return
+        if seconds <= 0.0:
+            return
+        key = self._host_key(url)
+        until = self._clock() + seconds
+        with self._lock:
+            self._cooldown_until[key] = max(self._cooldown_until.get(key, 0.0), until)
 
     def record_response(self, url: str) -> None:
         key = self._host_key(url)
@@ -1447,6 +1566,82 @@ class HostLimiter:
         key = self._host_key(url)
         with self._lock:
             return self._responses[key] == 0 and self._consecutive_failures[key] >= threshold
+
+
+BUDGET_CURSOR_FILENAME = "paced-host-cursor.json"
+
+
+def budget_host_for_url(url: str) -> str | None:
+    """Return the per-run-budget host suffix that applies to ``url``."""
+    try:
+        host = (urllib.parse.urlsplit(url).hostname or "").lower()
+    except ValueError:
+        return None
+    for suffix in HOST_RUN_BUDGETS:
+        if host == suffix or host.endswith("." + suffix):
+            return suffix
+    return None
+
+
+def load_budget_cursors(path: Path) -> dict[str, str]:
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+    cursors = data.get("cursors") if isinstance(data, dict) else None
+    if not isinstance(cursors, dict):
+        return {}
+    return {str(host): str(url) for host, url in cursors.items() if url}
+
+
+def rotate_budgeted_channels(channels: list, cursors: dict[str, str]) -> list:
+    """Rotate each budgeted host's channels to spread the per-run budget.
+
+    A budgeted host keeps its slots in the check queue, but its channels are
+    sorted by URL and start just after the cursor URL. Successive runs probe
+    successive slices instead of rechecking the same first links every run.
+    """
+    ordered = list(channels)
+    slots: dict[str, list[int]] = collections.defaultdict(list)
+    by_url: dict[str, Channel] = {}
+    for index, channel in enumerate(ordered):
+        suffix = budget_host_for_url(channel.url)
+        if suffix is None:
+            continue
+        slots[suffix].append(index)
+        by_url[channel.url] = channel
+    for suffix, indexes in slots.items():
+        urls = sorted({ordered[index].url for index in indexes})
+        cursor = cursors.get(suffix, "")
+        start = (urls.index(cursor) + 1) % len(urls) if cursor in urls else 0
+        rotated = urls[start:] + urls[:start]
+        for index, url in zip(indexes, rotated):
+            ordered[index] = by_url[url]
+    return ordered
+
+
+def update_budget_cursors(path: Path, channels: list, previous: dict[str, str],
+                          limiter: HostLimiter) -> dict[str, str]:
+    """Advance each budgeted host's cursor past its last probed URL."""
+    cursors = dict(previous)
+    for suffix in HOST_RUN_BUDGETS:
+        granted = limiter.granted_urls(suffix)
+        if not granted:
+            continue
+        for channel in reversed(channels):
+            if budget_host_for_url(channel.url) == suffix and channel.url in granted:
+                cursors[suffix] = channel.url
+                break
+    if cursors:
+        payload = {"updated_utc": dt.datetime.now(dt.timezone.utc).isoformat(),
+                   "cursors": cursors}
+        try:
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_text(json.dumps(payload, indent=2, ensure_ascii=False) + "\n",
+                            encoding="utf-8")
+        except OSError:
+            pass
+    return cursors
 
 
 def _connection_reason(exc: Exception) -> str:
@@ -1487,21 +1682,44 @@ def probe_failure_is_throttled(reason: str) -> bool:
     return any(word in low for word in TRANSIENT_REASON_WORDS)
 
 
-def _retry_delay(error: urllib.error.HTTPError, attempt: int) -> float:
-    retry_after = error.headers.get("Retry-After") if error.headers else None
-    if retry_after:
-        try:
-            return min(10.0, max(0.0, float(retry_after)))
-        except ValueError:
-            try:
-                retry_at = email.utils.parsedate_to_datetime(retry_after)
-                if retry_at.tzinfo is None:
-                    retry_at = retry_at.replace(tzinfo=dt.timezone.utc)
-                seconds = (retry_at - dt.datetime.now(dt.timezone.utc)).total_seconds()
-                return min(10.0, max(0.0, seconds))
-            except (TypeError, ValueError, OverflowError):
-                pass
+MAX_RETRY_AFTER = 10.0
+
+
+def _retry_after_value(headers) -> float | None:
+    """Seconds requested by a Retry-After header (numeric or HTTP date)."""
+    if not headers:
+        return None
+    retry_after = headers.get("Retry-After")
+    if retry_after is None:
+        for name, value in headers.items():
+            if str(name).lower() == "retry-after":
+                retry_after = value
+                break
+    if retry_after is None:
+        return None
+    try:
+        return max(0.0, float(retry_after))
+    except (TypeError, ValueError):
+        pass
+    try:
+        retry_at = email.utils.parsedate_to_datetime(str(retry_after))
+        if retry_at.tzinfo is None:
+            retry_at = retry_at.replace(tzinfo=dt.timezone.utc)
+        return max(0.0, (retry_at - dt.datetime.now(dt.timezone.utc)).total_seconds())
+    except (TypeError, ValueError, OverflowError):
+        return None
+
+
+def retry_delay_for_headers(headers, attempt: int) -> float:
+    """Delay before retrying a transient failure: Retry-After or jittered backoff."""
+    retry_after = _retry_after_value(headers)
+    if retry_after is not None:
+        return min(MAX_RETRY_AFTER, retry_after)
     return _backoff_delay(attempt, cap=8.0)
+
+
+def _retry_delay(error: urllib.error.HTTPError, attempt: int) -> float:
+    return retry_delay_for_headers(getattr(error, "headers", None), attempt)
 
 
 def _classify_stream_body(channel: Channel, body: bytes, content_type: str) -> Channel:
@@ -1901,6 +2119,10 @@ def check_channel(
     attempts = effective_retries + 1
 
     for attempt in range(attempts):
+        if host_limiter and not host_limiter.wait_for_slot(channel.url):
+            channel.status = "unverified"
+            channel.reason = host_limiter.deferred_reason(channel.url)
+            return channel
         try:
             request = urllib.request.Request(channel.url, headers=headers)
             semaphore = host_limiter.semaphore_for(channel.url) if host_limiter else None
@@ -1935,9 +2157,13 @@ def check_channel(
                 channel.status, channel.reason = "unverified", f"HTTP {code}"
                 return channel
             retryable = code in (408, 425, 429) or code >= 500
-            if retryable and attempt + 1 < attempts:
-                time.sleep(_retry_delay(exc, attempt))
-                continue
+            if retryable:
+                delay = _retry_delay(exc, attempt)
+                if host_limiter:
+                    host_limiter.record_rate_limit(channel.url, delay)
+                if attempt + 1 < attempts:
+                    time.sleep(delay)
+                    continue
             channel.status = "unverified" if retryable else "dead"
             channel.reason = f"HTTP {code}"
             return channel
@@ -3421,6 +3647,9 @@ def main() -> int:
                 log(f"[links] checking {len(channels)} unique links with {args.workers} workers "
                     f"({args.per_host_workers} per host, timeout={args.timeout:g}s, retries={args.retries})")
                 check_start = time.monotonic()
+                budget_cursor_path = out_dir / "checks" / BUDGET_CURSOR_FILENAME
+                budget_cursors = load_budget_cursors(budget_cursor_path)
+                channels = rotate_budgeted_channels(channels, budget_cursors)
                 limiter = HostLimiter(args.per_host_workers)
                 with cf.ThreadPoolExecutor(max_workers=args.workers) as pool:
                     futures = {
@@ -3438,6 +3667,10 @@ def main() -> int:
                             log(f"  ...{index}/{len(channels)}")
                 check_completed = True
                 checked = True
+                update_budget_cursors(budget_cursor_path, channels, budget_cursors, limiter)
+                for host, count in limiter.deferred_summary():
+                    log(f"[links] {count} {host} probe(s) deferred by the per-run "
+                        f"budget; kept unverified")
                 log(f"[links] checks completed in {time.monotonic() - check_start:.1f}s")
                 quarantine_path = out_dir / "checks" / QUARANTINE_FILENAME
                 quarantined = apply_quarantine(channels, quarantine_path,
