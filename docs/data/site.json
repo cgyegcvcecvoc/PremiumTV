@@ -11,7 +11,7 @@
   "changelog_doc": "https://docs.google.com/document/d/1anjXfhv6qXz9ZsSldHBMqsfDt8d44W8N_ayqYAloeNM/edit?usp=drivesdk"
  },
  "stats": {
-  "confirmed_channels": 21658,
+  "confirmed_channels": 21659,
   "unique_links": 31915,
   "countries": 177,
   "last_run_utc": "2026-12-29 18:12 UTC",
@@ -22,7 +22,7 @@
    "name": "PremiumTV.m3u",
    "description": "Every confirmed-working channel, grouped by category.",
    "url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/PremiumTV.m3u",
-   "count": 21658
+   "count": 21659
   },
   "priority": {
    "name": "Priority_Channels.m3u",
@@ -2147,7 +2147,7 @@
    "name": "International",
    "iso2": null,
    "region": true,
-   "count": 3559,
+   "count": 3560,
    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/International.m3u",
    "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/International.xml",
    "epg_present": true
@@ -2224,8 +2224,8 @@
   }
  ],
  "lineup": {
-  "entries": 21658,
-  "unique_channels": 15891,
+  "entries": 21659,
+  "unique_channels": 15892,
   "backup_feeds": 5767,
   "channels_with_backups": 2650,
   "categories": 108,
@@ -2238,7 +2238,7 @@
    "480p": 239,
    "lower": 185,
    "generic_hd_sd": 0,
-   "unlabelled": 9850
+   "unlabelled": 9851
   },
   "hd_channels": 5039,
   "featured": [
@@ -2741,7 +2741,7 @@
    },
    {
     "name": "NZ",
-    "channels": 128,
+    "channels": 129,
     "backups": 144,
     "samples": [
      "123GO!",
@@ -3900,6 +3900,18 @@
   }
  ],
  "changelog": [
+  {
+   "id": "2026-12-29",
+   "date": "2026-12-29",
+   "title": "Restore Smurf TV with a working Samsung stream",
+   "body_md": "- **The archive candidate stays blocked.** The lost station `smurftv|INTERNATIONAL` had one archive candidate, `https://is.gd/V0cHd5?profile=GBBD1300001WA.m3u8`, and it still returns `HTTP 403` from a Cloudflare challenge page.\n- **A working replacement plays and is published.** The Samsung TV Plus feed for service `GBBD1300001WA` was confirmed at `https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-ad1bm7cft13zz.m3u8?service_id=GBBD1300001WA`: the deep probe returned `working` with `hls, segment ok (65536 bytes)` and a played segment. The ledger decision for `smurftv|INTERNATIONAL` is now restored, with the working URL recorded as a candidate and `restored_url`. The feed was added to `playlists/sources/curated-channels.m3u` and published in `playlists/PremiumTV.m3u`, `playlists/countries/International.m3u` and the category shelves.\n- **Triage and ledger moved by one.** The triage sheet for run `20261229T155049Z-3072` now shows 3,524 lost stations (down from 3,525), 776 dead links served by another link, and 3,573 decisions (20 restored, 3,553 dropped); all lost stations have a decision.\n- **Site data refreshed.** `python scripts/build_site_data.py` was re-run for this entry.",
+   "bullets": [
+    "**The archive candidate stays blocked.** The lost station `smurftv|INTERNATIONAL` had one archive candidate, `https://is.gd/V0cHd5?profile=GBBD1300001WA.m3u8`, and it still returns `HTTP 403` from a Cloudflare challenge page.",
+    "**A working replacement plays and is published.** The Samsung TV Plus feed for service `GBBD1300001WA` was confirmed at `https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-ad1bm7cft13zz.m3u8?service_id=GBBD1300001WA`: the deep probe returned `working` with `hls, segment ok (65536 bytes)` and a played segment. The ledger decision for `smurftv|INTERNATIONAL` is now restored, with the working URL recorded as a candidate and `restored_url`. The feed was added to `playlists/sources/curated-channels.m3u` and published in `playlists/PremiumTV.m3u`, `playlists/countries/International.m3u` and the category shelves.",
+    "**Triage and ledger moved by one.** The triage sheet for run `20261229T155049Z-3072` now shows 3,524 lost stations (down from 3,525), 776 dead links served by another link, and 3,573 decisions (20 restored, 3,553 dropped); all lost stations have a decision.",
+    "**Site data refreshed.** `python scripts/build_site_data.py` was re-run for this entry."
+   ]
+  },
   {
    "id": "2026-12-29",
    "date": "2026-12-29",

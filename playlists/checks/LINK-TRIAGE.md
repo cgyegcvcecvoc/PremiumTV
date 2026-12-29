@@ -9,9 +9,9 @@
 - **Dead links in the report:** 4116
 - **Also confirmed dead by active quarantine evidence (moved out of the report's unverified list):** 370 links
 - **Confirmed-dead links in this triage:** 4486
-- **Still served by another link of the same station:** 775 links
-- **Dead links whose station is not published:** 3711 links across 3525 stations
-- **Lost stations with untried replacement candidates in the pool:** 83
+- **Still served by another link of the same station:** 776 links
+- **Dead links whose station is not published:** 3710 links across 3524 stations
+- **Lost stations with untried replacement candidates in the pool:** 87
 
 All confirmed-dead links are already out of the published playlist. The
 triage task is the stations in the third line: replace a dead link from the
@@ -108,6 +108,7 @@ source; publish it only after it plays.
 | CCTV-Billiards (1080p) | `iptv-org` | quarantined: connection refused (failed the deep check 2x, last 2026-12-23T13:21:21Z) | `http://38.75.136.137:98/gslb/dsdqpub/ystq.m3u8?auth=testpub` | dropped |
 | CCTV-Golf & Tennis (1080p) | `iptv-org` | quarantined: connection refused (failed the deep check 2x, last 2026-12-23T13:21:21Z) | `http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub` | dropped |
 | CCTV-Storm Football (1080p) | `iptv-org` | quarantined: connection refused (failed the deep check 2x, last 2026-12-23T13:21:21Z) | `http://38.75.136.137:98/gslb/dsdqpub/fyzq.m3u8?auth=testpub` | dropped |
+| [CLUB FRIENDLY] Operário MS vs Londrina | English (STRMGATE) | `doms9` | HTTP 404 | `https://edge2.candyshop.st/live3/tv401950492/index.m3u8?st=1ScTdWO_TGFp2XUdC6tJ_A&e=1798570805` | dropped |
 | JOJ Šport | `aria-plus` | HTTP 404 | `https://sktv.mxnticek.eu/new/stream.php?ch=JOJ%20%C5%A0port` | dropped |
 | TVM Sport+ | `aria-plus` | HTTP 458 | `http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=1055766&extension=ts&play_token=Zjn3rCkJXB` | dropped |
 | CCTV-Health (1080p) | `iptv-org` | quarantined: connection refused (failed the deep check 2x, last 2026-12-23T13:21:21Z) | `http://38.75.136.137:98/gslb/dsdqpub/wsjk.m3u8?auth=testpub` | dropped |
@@ -115,6 +116,8 @@ source; publish it only after it plays.
 | CBS (Eastern Feed) | `aria-plus` | quarantined: connection refused (failed the deep check 2x, last 2026-12-23T13:27:25Z) | `http://4.30.180.36:8420/cbs/index.m3u8?token=test` | dropped |
 | NBC (Eastern Feed) | `aria-plus` | quarantined: connection refused (failed the deep check 2x, last 2026-12-23T13:27:25Z) | `http://4.30.180.36:8420/nbc/index.m3u8?token=test` | dropped |
 | CS Mystery | `aria-plus` | HTTP 404 | `https://sktv.mxnticek.eu/new/stream.php?ch=CS%20Mystery` | dropped |
+| ERT 1 Ⓖ | `free-tv` | HTTP 404 | `http://130.43.5.124:666/stream/channelid/995341409?ticket=14319CB6DB78C94503C1CF077B763740FB2205F9&profile=pass` | dropped |
+| ERT 3 Ⓖ | `free-tv` | HTTP 404 | `http://130.43.5.124:666/stream/channelid/1916392614?ticket=8A9F70008C3EB14DE03A0A71B43AD6C9796E0BEA&profile=pass` | dropped |
 | Fem | `aria-plus` | HTTP 458 | `http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=306388&extension=ts&play_token=pxL4YyP3Nj` | dropped |
 | JOJ Family | `aria-plus` | HTTP 400 | `https://sktv.mxnticek.eu/new/stream.php?ch=JOJ%20Family` | dropped |
 | KBS 1TV | `free-tv` | html page, not a stream | `https://tving-live-o2-skcdn.tving.com/o2/v1/01a0a8531d5c1eb80e791db1d96030/01a0a85320b41eb80e791db1d96033/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLXNrY2RuLnR2aW5nLmNvbS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk0OTk1Mzk5fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=eCgmroZ2jbeafn4iYcyq5OIIOsSjmFCp97l9px-JuAr07rNhP2ffeQxmuVYo0Wbgtc2DklKQ7keBbe9I~LVWQNrnuA7lJReh~en3arwLL291bMkUXMWT9XKkSt1fsGSlz5dXJBl2Hr7kvZo1-mmW7eYXJqV1FpENpLzlKl31f0~ZVtIJZ5PYNmEPCoklBBoPwj2120quMF8aalBzMeMzmJUKrTxt0GjlY7LtIcPDY9kz7~STJEEAK0ekD5YIhgmD1wQRknbqoNzyVpEKVx5DJTBoins57yBs7jS3E~yJMjgUM4N4Ku3mUarRgMa~KmvA3AF5TEdnusrNlHF9i9jS8A__&Key-Pair-Id=APKAIXCIJCFRGOUEZDWA` | dropped |
@@ -138,15 +141,12 @@ source; publish it only after it plays.
 | TV8 | `aria` | quarantined: connection refused (failed the deep check 2x, last 2026-12-23T13:21:21Z) | `https://hlslive-web-gcdn-skycdn-it.akamaized.net/TACT/11223/tv8web/master.m3u8?hdnts=st=1764666351~exp=1829466206~acl=/*~hmac=b0e9165b6c55027903ad103c8219f363d8765eb300c0d9a339e9767fc3509556` | dropped |
 | TVCG 1 | `aria-plus` | HTTP 458 | `http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=162080&extension=ts&play_token=nuxqIxEjN2` | dropped |
 | TVCG 2 | `aria-plus` | HTTP 458 | `http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=162081&extension=ts&play_token=9cYB0Y4GuY` | dropped |
-| TVM+ | `aria-plus` | HTTP 458 | `http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=301960&extension=ts&play_token=Rz5DvvHYWR` | dropped |
-| Virgin Media One | `aria-plus` | HTTP 458 | `http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=79944&extension=ts&play_token=n1uYnwFWko` | dropped |
-| Virgin Media Two | `aria-plus` | HTTP 458 | `http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=79943&extension=ts&play_token=YTUh7jaIoo` | dropped |
 
-… and 43 more in `link-triage.json`.
+… and 47 more in `link-triage.json`.
 
 ## Recorded triage decisions
 
-- **Stations decided:** 3573 — 19 restored, 3554 dropped
+- **Stations decided:** 3573 — 20 restored, 3553 dropped
 
 Kept in `playlists/checks/link-triage-decisions.json` so an accepted
 drop stays on record across later runs.
@@ -3579,7 +3579,7 @@ drop stays on record across later runs.
 | Relic Hunter | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
 | Revry | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
 | SKWAD | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
-| Smurf TV | `plex-live` | dropped | Dropped: candidate failed deep probe (HTTP 403 (auth or geo-block)). |
+| Smurf TV | `plex-live` | restored | Deep probe played HLS segments; restored to curated-channels.m3u and published. |
 | Stars Central | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
 | Swamp People | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
 | TG Junior | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |

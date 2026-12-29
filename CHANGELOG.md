@@ -10,6 +10,13 @@ This GitHub file is the short index. The detailed Doc and the append-only [`play
 > [Atom feed](https://cgyegcvcecvoc.github.io/PremiumTV/data/feed.xml) show it.
 > If the site does not show a change, the generator was not re-run.
 
+## 2026-12-29 — Restore Smurf TV with a working Samsung stream
+
+- **The archive candidate stays blocked.** The lost station `smurftv|INTERNATIONAL` had one archive candidate, `https://is.gd/V0cHd5?profile=GBBD1300001WA.m3u8`, and it still returns `HTTP 403` from a Cloudflare challenge page.
+- **A working replacement plays and is published.** The Samsung TV Plus feed for service `GBBD1300001WA` was confirmed at `https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-ad1bm7cft13zz.m3u8?service_id=GBBD1300001WA`: the deep probe returned `working` with `hls, segment ok (65536 bytes)` and a played segment. The ledger decision for `smurftv|INTERNATIONAL` is now restored, with the working URL recorded as a candidate and `restored_url`. The feed was added to `playlists/sources/curated-channels.m3u` and published in `playlists/PremiumTV.m3u`, `playlists/countries/International.m3u` and the category shelves.
+- **Triage and ledger moved by one.** The triage sheet for run `20261229T155049Z-3072` now shows 3,524 lost stations (down from 3,525), 776 dead links served by another link, and 3,573 decisions (20 restored, 3,553 dropped); all lost stations have a decision.
+- **Site data refreshed.** `python scripts/build_site_data.py` was re-run for this entry.
+
 ## 2026-12-29 — Version 1.1.45: Report from the guide
 
 - **The TV guide can now report a problem.** Every channel row and card on the web guide (On now list and Timeline rows) has a **Report problem** button. It reuses `PremiumReport.submit` with the channel, category, feed, app version and platform, so it posts to the same report service as the player button.
