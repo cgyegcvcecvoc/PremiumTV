@@ -1,4 +1,5 @@
 """Offline tests for scripts/triage_links.py (issue #210)."""
+import datetime as dt
 import json
 import sys
 import tempfile
@@ -89,6 +90,48 @@ class TriageTest(unittest.TestCase):
         markdown = triage.render_markdown(summary)
         self.assertIn("Recorded triage decisions", markdown)
         self.assertIn("Dropped: candidate failed deep probe", markdown)
+
+    def test_active_quarantine_moves_unverified_rows_to_confirmed_dead(self):
+        url = "https://slow.example/gone.m3u8"
+        quarantine = {url: {"name": "Gone Channel", "reason": "HTTP 404",
+                            "status": "offline", "last_seen_utc": "2026-12-29T17:27:25Z"}}
+        summary = triage.summarize(REPORT, self.playlist, [str(self.pool)],
+                                   quarantine=quarantine)
+        self.assertEqual(summary["dead_report_total"], 2)
+        self.assertEqual(summary["dead_from_quarantine"], 1)
+        self.assertEqual(summary["dead_total"], 3)
+        self.assertEqual(summary["unverified_total"], 2)
+        self.assertEqual(summary["dead_lost_stations"], 2)
+        reasons = {row["name"]: row["count"] for row in summary["dead_by_reason"]}
+        self.assertEqual(reasons["HTTP 404"], 3)
+        u_reasons = {row["name"]: row["count"] for row in summary["unverified_by_reason"]}
+        self.assertNotIn("HTTP 403", u_reasons)
+        self.assertIn("Gone Channel", [row["name"] for row in summary["lost_stations"]])
+        markdown = triage.render_markdown(summary)
+        self.assertIn("active quarantine evidence", markdown)
+
+    def test_cli_reads_quarantine_evidence_next_to_the_report(self):
+        report_path = self.dir / "report.json"
+        report_path.write_text(json.dumps(REPORT), encoding="utf-8")
+        checks = self.dir / "checks"
+        checks.mkdir()
+        now = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+        checks.joinpath("quarantine.json").write_text(json.dumps({
+            "entries": {"https://slow.example/gone.m3u8": {
+                "name": "Gone Channel", "reason": "HTTP 404", "status": "offline",
+                "first_seen_utc": now, "last_seen_utc": now, "hits": 1, "rules": 2,
+            }}
+        }), encoding="utf-8")
+        out_md = self.dir / "triage.md"
+        out_json = self.dir / "triage.json"
+        code = triage.main(["--report", str(report_path), "--playlist", str(self.playlist),
+                            "--pool", str(self.pool), "--out-md", str(out_md),
+                            "--out-json", str(out_json), "--decisions", ""])
+        self.assertEqual(code, 0)
+        data = json.loads(out_json.read_text(encoding="utf-8"))
+        self.assertEqual(data["dead_from_quarantine"], 1)
+        self.assertEqual(data["dead_total"], 3)
+        self.assertEqual(data["unverified_total"], 2)
 
     def test_unverified_retention_and_station_status_are_counted(self):
         summary = self.summarize()

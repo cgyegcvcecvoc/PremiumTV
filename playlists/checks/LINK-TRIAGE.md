@@ -7,9 +7,11 @@
 ## Confirmed-dead links (fix these first)
 
 - **Dead links in the report:** 4116
-- **Still served by another link of the same station:** 657 links
-- **Dead links whose station is not published:** 3459 links across 3278 stations
-- **Lost stations with untried replacement candidates in the pool:** 82
+- **Also confirmed dead by active quarantine evidence (moved out of the report's unverified list):** 285 links
+- **Confirmed-dead links in this triage:** 4401
+- **Still served by another link of the same station:** 742 links
+- **Dead links whose station is not published:** 3659 links across 3473 stations
+- **Lost stations with untried replacement candidates in the pool:** 83
 
 All confirmed-dead links are already out of the published playlist. The
 triage task is the stations in the third line: replace a dead link from the
@@ -20,7 +22,7 @@ pool or the sources, or accept the drop knowingly (never silently).
 | Source | Dead links |
 |---|---:|
 | `iptv-org` | 1979 |
-| `plex-live` | 422 |
+| `plex-live` | 707 |
 | `free-tv` | 364 |
 | `aria-plus` | 311 |
 | `openstream` | 214 |
@@ -36,7 +38,7 @@ pool or the sources, or accept the drop knowingly (never silently).
 
 | Reason | Dead links |
 |---|---:|
-| HTTP 404 | 1684 |
+| HTTP 404 | 1969 |
 | quarantined: connection refused | 1459 |
 | html page, not a stream | 338 |
 | quarantined: playlist only, HTTP 403 | 188 |
@@ -51,16 +53,16 @@ pool or the sources, or accept the drop knowingly (never silently).
 
 ## Unverified links (work these with retries)
 
-- **Unverified links in the report:** 10715
+- **Unverified links after quarantine evidence:** 10430
 - **Already retained in the published playlist by the grace window:** 4246 links
-- **Station still published under another link:** 6192 links
-- **Station not published (at risk when grace expires):** 4523 links
+- **Station still published under another link:** 6107 links
+- **Station not published (at risk when grace expires):** 4323 links
 
 ### Unverified by reason
 
 | Reason | Links |
 |---|---:|
-| HTTP 429 | 6563 |
+| HTTP 429 | 6278 |
 | TimeoutError | 1540 |
 | HTTP 403 | 1521 |
 | gaierror | 349 |
@@ -79,8 +81,8 @@ pool or the sources, or accept the drop knowingly (never silently).
 |---|---:|
 | `samsung-tv-plus` | 4145 |
 | `iptv-org` | 2473 |
-| `plex-live` | 1402 |
 | `aria-plus` | 1186 |
+| `plex-live` | 1117 |
 | `free-tv` | 467 |
 | `tubi-live` | 238 |
 | `roku-channel` | 195 |
@@ -140,11 +142,11 @@ source; publish it only after it plays.
 | Virgin Media One | `aria-plus` | HTTP 458 | `http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=79944&extension=ts&play_token=n1uYnwFWko` | dropped |
 | Virgin Media Two | `aria-plus` | HTTP 458 | `http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=79943&extension=ts&play_token=YTUh7jaIoo` | dropped |
 
-… and 42 more in `link-triage.json`.
+… and 43 more in `link-triage.json`.
 
 ## Recorded triage decisions
 
-- **Stations decided:** 3326 — 19 restored, 3307 dropped
+- **Stations decided:** 3521 — 19 restored, 3502 dropped
 
 Kept in `playlists/checks/link-triage-decisions.json` so an accepted
 drop stays on record across later runs.
@@ -3477,3 +3479,198 @@ drop stays on record across later runs.
 | Rakuten TV Thrillers Spain (1080p) | `openstream` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
 | Rakuten TV Thrillers UK (1080p) | `openstream` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
 | RTV Rijnmond Extra (1080p) | `openstream` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Adventure Earth | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Andromeda | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Antiques Road Trip | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Arthur | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Ax Men | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| beIN SPORTS XTRA | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Bloomberg Originals | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Bloomberg TV | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Bon Voyage | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Breaking Sports News | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Bring It! | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Carwow | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| CINEPRIDE | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Cooking Panda | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| COPS Reloaded | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| COPS | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Counting Cars+ | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Crime 360 | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Deal Or No Deal | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Documentary+ | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Duck Dynasty | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Eddie's Wonderland | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Euronews Deutsch | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Euronews Español | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Euronews Français | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Euronews Italiano | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Euronews Portuguese | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| FIFA+ | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Forensic Files | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Forged in Fire | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| FUEL TV | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Galxy TV | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| GB News | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Ghost | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Gone Fishing | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| History & Warfare | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| MOVIESPHERE | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Mutant X | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| NFL Super Bowl Champions | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| JAIL | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Journy | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Kids | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Let's Make a Deal | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Life Down Under | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Life+Style | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| MagellanTV Wildest | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Mega Machines | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Most Haunted | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| MOVIESPHERE | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Murdoch Mysteries | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| NEWSMAX | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| NFL Channel | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| NFL Super Bowl Champions | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| OUTflix Proud | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Pitufo TV | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Portlandia | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Powder TV | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Private Eyes | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Project Runway | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Q With Tom Power | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Radio-Canada INFO | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Real Crime Uncovered | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Real Wild | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Revry | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| River Monsters | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Schitts Creek | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| CINEPRIDE | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| COPS | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Cosmic Frontiers | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| JAIL | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| JDS.TV | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Journy | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Life Down Under | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Masha and the Bear | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Ma Sorcière Bien-Aimée | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Mayday: Catastrophe Aérienne | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| MOVIESPHERE | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Euronews Italiano | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Factual | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Gone Fishing | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Journy | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Kids | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Life Down Under | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Life+Style | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Little Women: LA | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Mega Machines | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Most Haunted | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Mountain Men | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Mutant X | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| NEWSMAX | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| NewsWorld | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| NFL Super Bowl Champions | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| PBS Science | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Powder TV | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Q With Tom Power | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| RACER International | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Real Crime Uncovered | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Relic Hunter | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Revry | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| SKWAD | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Smurf TV | `plex-live` | dropped | Dropped: candidate failed deep probe (HTTP 403 (auth or geo-block)). |
+| Stars Central | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Swamp People | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| TG Junior | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| TRACE UK | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| True Crime Now | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| TV5MONDE Chefs | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| TV5MONDE Voyage | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Unbeaten | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Watch it Kid | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| XFC TV | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Xtreme Caution | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Cindie TV | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Cine Friki Latino | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| CINEPRIDE | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Comercio TV | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| COPS | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| JAIL en Español | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| JAIL | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Journy | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Life Down Under | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Los asesinatos de Midsomer | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| MagellanTV Wildest | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Masha y el Oso | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Monstruos De Rio | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Todo Novelas | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| CINEPRIDE | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Comercio TV | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| COPS en Español | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| COPS | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Cosmic Frontiers | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Crimen Y Historia | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| JAIL en Español | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| JAIL | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Journy | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Life Down Under | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Masha and the Bear | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Merli | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Milenio Television | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| MOVIESPHERE | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| The Blacklist | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Arthur | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Christmas Movies by Lifetime | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Cooking Panda | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| COPS Reloaded | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| COPS | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Counting Cars+ | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Deal Or No Deal | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Documentary+ | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Euronews Español | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Euronews Français | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Life Down Under | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Life+Style | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Little Women: LA | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| MagellanTV Wildest | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Masha and the Bear | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Mega Machines | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Mountain Men | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| MOVIESPHERE | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Mutant X | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| NEWSMAX | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| NewsWorld | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| NFL Channel | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| NFL Super Bowl Champions | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| OUTflix Proud | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| PBS History | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| PBS Science | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Pitufo TV | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Pointless | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| POP UP | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Powder TV | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Qello Concerts | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Q With Tom Power | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| RACER International | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Rachael Ray Presents | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Real Crime Uncovered | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Relic Hunter | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Revry | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Rookie Blue | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| SKWAD | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| soap | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Sparkle Movies - Light & Love | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Stars Central | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Stingray Karaoke | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Stingray Naturescape | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Survivorman on Plex | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Swamp People | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| TG Junior | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| The First 48 & Beyond | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Toon Goggles | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Watch it Kid | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Wedotv Cars | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| Western Bound | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| XITE Hits | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |
+| ZenLIFE by Stingray | `plex-live` | dropped | Dropped: no untried replacement candidate in the archive or source copies. |

@@ -11,6 +11,8 @@ report into a triage sheet that answers the two questions the issue asks:
   local source copies? Those are the links to replace rather than drop.
 * **Unverified next.** How many unverified links are already retained by the
   grace window, and which reasons dominate the rest so retries can target them?
+  Unverified rows whose URL has active quarantine evidence were confirmed dead
+  by a later deep check or re-probe; they move to the confirmed-dead section.
 
 It reads only local files and never probes the network. Output is a Markdown
 sheet and a JSON document under ``playlists/checks/``.
@@ -98,10 +100,30 @@ def load_decisions(path: Path) -> list[dict]:
 
 
 def summarize(report: dict, playlist: Path, pool_patterns=DEFAULT_POOL,
-              decisions=None) -> dict:
-    """Build the triage summary for one scrape report."""
-    dead = list(report.get("dead") or [])
-    unverified = list(report.get("unverified") or [])
+              decisions=None, quarantine=None) -> dict:
+    """Build the triage summary for one scrape report.
+
+    ``quarantine`` maps a URL to its active quarantine entry. An unverified
+    report row for a quarantined URL was confirmed dead by a later deep check
+    or re-probe, so it is counted with the confirmed-dead links (using the
+    quarantine reason) instead of the unverified links.
+    """
+    report_dead = list(report.get("dead") or [])
+    quarantine = quarantine or {}
+    quarantine_dead = []
+    unverified = []
+    for entry in report.get("unverified") or []:
+        url = str(entry.get("url") or "").strip()
+        evidence = quarantine.get(url)
+        if isinstance(evidence, dict):
+            moved = dict(entry)
+            moved["status"] = "dead"
+            moved["reason"] = str(evidence.get("reason") or
+                                "served no media on the deep check")
+            quarantine_dead.append(moved)
+        else:
+            unverified.append(entry)
+    dead = report_dead + quarantine_dead
     pub_keys, pub_urls, pub_names = load_published(playlist)
     pool = load_pool(pool_patterns)
     decisions = list(decisions or [])
@@ -171,6 +193,8 @@ def summarize(report: dict, playlist: Path, pool_patterns=DEFAULT_POOL,
         "started_utc": report.get("started_utc_iso") or report.get("started_utc") or "",
         "published_playlist": str(playlist),
         "dead_total": len(dead),
+        "dead_report_total": len(report_dead),
+        "dead_from_quarantine": len(quarantine_dead),
         "unverified_total": len(unverified),
         "dead_kept_by_other_link": len(dead_kept),
         "dead_kept_by_restored_url": len(dead_kept_by_restored_url),
@@ -210,7 +234,11 @@ def render_markdown(summary: dict) -> str:
         "",
         "## Confirmed-dead links (fix these first)",
         "",
-        f"- **Dead links in the report:** {summary['dead_total']}",
+        f"- **Dead links in the report:** {summary['dead_report_total']}",
+        *([f"- **Also confirmed dead by active quarantine evidence (moved out of the "
+            f"report's unverified list):** {summary['dead_from_quarantine']} links"]
+          if summary.get("dead_from_quarantine") else []),
+        f"- **Confirmed-dead links in this triage:** {summary['dead_total']}",
         f"- **Still served by another link of the same station:** "
         f"{summary['dead_kept_by_other_link']} links"
         + (f" (including {summary['dead_kept_by_restored_url']} restored feeds "
@@ -238,7 +266,9 @@ def render_markdown(summary: dict) -> str:
         lines.append(f"| {row['name']} | {row['count']} |")
 
     lines += ["", "## Unverified links (work these with retries)", "",
-              f"- **Unverified links in the report:** {summary['unverified_total']}",
+              (f"- **Unverified links after quarantine evidence:** {summary['unverified_total']}"
+               if summary.get("dead_from_quarantine") else
+               f"- **Unverified links in the report:** {summary['unverified_total']}"),
               f"- **Already retained in the published playlist by the grace window:** "
               f"{summary['unverified_retained_urls']} links",
               f"- **Station still published under another link:** "
@@ -313,6 +343,8 @@ def main(argv=None) -> int:
     parser.add_argument("--out-json", default=DEFAULT_OUT_JSON, help="JSON output ('-' for stdout)")
     parser.add_argument("--decisions", default=DEFAULT_DECISIONS,
                         help="committed decision ledger (default: playlists/checks/link-triage-decisions.json)")
+    parser.add_argument("--quarantine", default="",
+                        help="quarantine evidence JSON (default: checks/quarantine.json next to --report)")
     args = parser.parse_args(argv)
 
     report_path = Path(args.report)
@@ -321,8 +353,12 @@ def main(argv=None) -> int:
         return 1
     report = json.loads(report_path.read_text(encoding="utf-8"))
     decisions = load_decisions(Path(args.decisions)) if args.decisions else []
+    quarantine_path = (Path(args.quarantine) if args.quarantine
+                       else report_path.parent / "checks" / "quarantine.json")
+    quarantine = (scraper.load_quarantine(quarantine_path, 7.0)
+                  if quarantine_path.is_file() else {})
     summary = summarize(report, Path(args.playlist), args.pool or DEFAULT_POOL,
-                        decisions=decisions)
+                        decisions=decisions, quarantine=quarantine)
     markdown = render_markdown(summary)
 
     if args.out_md == "-":

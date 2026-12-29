@@ -7,6 +7,13 @@
   <updated>2026-12-29T12:00:00Z</updated>
   <subtitle>Every change recorded in the PremiumTV repository: playlist fixes, app releases, and site updates.</subtitle>
   <entry>
+    <title>Record the re-probe's 285 dead links in quarantine and triage</title>
+    <id>urn:premiumtv1:changelog:2026-12-29:record-the-re-probe-s-285-dead-links-in-quarantine-and-triage</id>
+    <link href="https://github.com/cgyegcvcecvoc/PremiumTV/blob/main/CHANGELOG.md"/>
+    <updated>2026-12-29T12:00:00Z</updated>
+    <summary>**The 285 confirmed HTTP 404 links are recorded.** All 285 `epg.provider.plex.tv` links that the run `20261229T155049Z-3072` re-probe confirmed offline with HTTP 404 (finished 2026-12-29T17:27:25Z) are now offline entries with reason `HTTP 404` in `playlists/checks/quarantine.json`. None was in `playlists/PremiumTV.m3u`; the scraper and deep check now hold them dead instead of probing them again. The ledger's `unverified_retry` records 285 quarantined dead links, 200 lost stations and 195 new dropped decisions. **Triage data moved forward.** `scripts/triage_links.py` now counts an unverified r</summary>
+  </entry>
+  <entry>
     <title>Bound jmp2.uk probes per scrape run</title>
     <id>urn:premiumtv1:changelog:2026-12-29:bound-jmp2-uk-probes-per-scrape-run</id>
     <link href="https://github.com/cgyegcvcecvoc/PremiumTV/blob/main/CHANGELOG.md"/>

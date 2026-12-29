@@ -10,6 +10,13 @@ This GitHub file is the short index. The detailed Doc and the append-only [`play
 > [Atom feed](https://cgyegcvcecvoc.github.io/PremiumTV/data/feed.xml) show it.
 > If the site does not show a change, the generator was not re-run.
 
+## 2026-12-29 — Record the re-probe's 285 dead links in quarantine and triage
+
+- **The 285 confirmed HTTP 404 links are recorded.** All 285 `epg.provider.plex.tv` links that the run `20261229T155049Z-3072` re-probe confirmed offline with HTTP 404 (finished 2026-12-29T17:27:25Z) are now offline entries with reason `HTTP 404` in `playlists/checks/quarantine.json`. None was in `playlists/PremiumTV.m3u`; the scraper and deep check now hold them dead instead of probing them again. The ledger's `unverified_retry` records 285 quarantined dead links, 200 lost stations and 195 new dropped decisions.
+- **Triage data moved forward.** `scripts/triage_links.py` now counts an unverified report row as confirmed dead when its URL has active quarantine evidence. The regenerated triage sheet shows 4,401 confirmed-dead links (4,116 in the report plus 285 from quarantine) and 10,430 unverified links (down from 10,715). The 285 links belonged to 200 lost stations: 5 already had a dropped decision, 194 had no untried candidate, and Smurf TV's one archive candidate returned HTTP 403 (auth or geo-block), so all 195 newly lost stations are recorded as dropped. The ledger now holds 3,521 decisions (19 restored, 3,502 dropped), and every lost station in the sheet has a decision.
+- **Tests.** Offline tests in `tests/test_triage_links.py` cover active quarantine evidence moving unverified rows to confirmed dead and the CLI reading `checks/quarantine.json` next to the report.
+- **Site data refreshed.** `python scripts/build_site_data.py` was re-run for this entry.
+
 ## 2026-12-29 — Bound jmp2.uk probes per scrape run
 
 - **Per-run budget for paced hosts.** `scripts/scraper.py` now caps `jmp2.uk` at 600 probes or 20 minutes per run in `HostLimiter` (`HOST_RUN_BUDGETS`). At one probe every two seconds, the 5,168 jmp2.uk links seen on 2026-12-29 would need about 2.9 hours, longer than the scrape's 60-minute timeout. When the budget is spent, `wait_for_slot()` returns `False`; `check_channel()` marks the link `unverified` with reason `HTTP 429 (jmp2.uk per-run probe budget reached; deferred as unverified)` instead of waiting, and `scripts/link_check.py` classifies it `unreachable`. The scrape log names the deferred count, and the run finishes and publishes within its timeout. Previously published links stay in the playlist through the normal retention grace.
