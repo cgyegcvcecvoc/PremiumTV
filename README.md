@@ -384,6 +384,28 @@ sanctioned notice entry on top, and stops receiving scrape updates. `python
 scripts/legacy_sunset.py status` reports the phase and the days left. See
 [`docs/UPDATES.md`](docs/UPDATES.md) and [`playlists/live/README.md`](playlists/live/README.md).
 
+### iPhone and iPad app
+
+The iOS app is a native SwiftUI client (iOS 17+, AVPlayer/AVKit, no
+third-party packages) for the same USA playlist and merged guide. It exists for
+the three things a browser cannot do: send the `Referer` and `User-Agent` a feed
+demands, load the plain-HTTP feeds an HTTPS page refuses, and decode past what a
+`<video>` element supports. Channels, Live events, TV guide and Settings match
+the web player, with favorites, recents, a sleep timer and the published local
+stations.
+
+| Item | Where |
+|---|---|
+| Project and build docs | [`ios/`](ios/README.md) |
+| Build workflow | [`.github/workflows/ios-build.yml`](.github/workflows/ios-build.yml) |
+| Bundle identifier | `com.premiumtv.app` |
+
+Simulator builds need no signing: the target builds with `CODE_SIGNING_ALLOWED =
+NO`, so no certificate, provisioning profile or secret is stored here. The app's
+App Transport Security exception names only the hosts the published playlists
+reach over plain HTTP, and is regenerated from them by
+`ios/tools/build_project.py`.
+
 ### Keeping the categories and the order honest
 
 The taxonomy below is not only applied at scrape time: `scripts/link_check.py --patch`

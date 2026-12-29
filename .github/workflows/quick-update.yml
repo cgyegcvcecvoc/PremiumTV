@@ -81,6 +81,8 @@ jobs:
           python3 scripts/build_live_schedule.py --check
           python3 scripts/build_local_channels.py --check
           python3 scripts/build_site_data.py --check
+          python3 ios/tools/build_project.py --write
+          python3 ios/tools/build_project.py --check
 
       - name: Run offline tests
         run: python -m unittest discover -s tests -v
@@ -202,6 +204,8 @@ jobs:
           python3 scripts/build_live_schedule.py --check
           python3 scripts/build_local_channels.py --check
           python3 scripts/build_site_data.py --check
+          python3 ios/tools/build_project.py --write
+          python3 ios/tools/build_project.py --check
 
       - name: Commit the repaired playlists
         if: always() && inputs.write != false
@@ -210,9 +214,10 @@ jobs:
           # scripts/build_local_channels.py, so regenerate the market directory
           # before committing or the next run's offline suite fails on it.
           python scripts/build_local_channels.py
+          python3 ios/tools/build_project.py --write
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add EPG playlists/ categories/ docs/data/site.json docs/data/site-data.js docs/data/changelog.json docs/data/feed.xml
+          git add EPG playlists/ categories/ ios/ docs/data/site.json docs/data/site-data.js docs/data/changelog.json docs/data/feed.xml
           if git diff --cached --quiet; then
             echo "No playlist changes to commit."
             exit 0
