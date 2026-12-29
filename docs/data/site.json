@@ -11,7 +11,7 @@
   "changelog_doc": "https://docs.google.com/document/d/1anjXfhv6qXz9ZsSldHBMqsfDt8d44W8N_ayqYAloeNM/edit?usp=drivesdk"
  },
  "stats": {
-  "confirmed_channels": 22104,
+  "confirmed_channels": 22023,
   "unique_links": 32064,
   "countries": 176,
   "last_run_utc": "2026-12-29 20:02 UTC",
@@ -22,7 +22,7 @@
    "name": "PremiumTV.m3u",
    "description": "Every confirmed-working channel, grouped by category.",
    "url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/PremiumTV.m3u",
-   "count": 22104
+   "count": 22023
   },
   "priority": {
    "name": "Priority_Channels.m3u",
@@ -34,7 +34,7 @@
    "name": "categories/USA.m3u",
    "description": "Every US channel in category order.",
    "url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/USA.m3u",
-   "count": 5581
+   "count": 5580
   },
   "ae": {
    "name": "AE_Channels.m3u",
@@ -457,7 +457,7 @@
    "name": "United States",
    "iso2": "US",
    "region": false,
-   "count": 5581,
+   "count": 5580,
    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/live/USA.m3u",
    "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/USA.xml",
    "epg_present": true
@@ -513,16 +513,6 @@
    "epg_present": true
   },
   {
-   "slug": "Spain",
-   "name": "Spain",
-   "iso2": "ES",
-   "region": false,
-   "count": 615,
-   "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Spain.m3u",
-   "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Spain.xml",
-   "epg_present": true
-  },
-  {
    "slug": "Germany",
    "name": "Germany",
    "iso2": "DE",
@@ -530,6 +520,16 @@
    "count": 588,
    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Germany.m3u",
    "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Germany.xml",
+   "epg_present": true
+  },
+  {
+   "slug": "Spain",
+   "name": "Spain",
+   "iso2": "ES",
+   "region": false,
+   "count": 585,
+   "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Spain.m3u",
+   "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Spain.xml",
    "epg_present": true
   },
   {
@@ -2137,7 +2137,7 @@
    "name": "International",
    "iso2": null,
    "region": true,
-   "count": 3643,
+   "count": 3639,
    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/International.m3u",
    "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/International.xml",
    "epg_present": true
@@ -2214,23 +2214,23 @@
   }
  ],
  "lineup": {
-  "entries": 22104,
-  "unique_channels": 16067,
-  "backup_feeds": 6037,
+  "entries": 22023,
+  "unique_channels": 16018,
+  "backup_feeds": 6005,
   "channels_with_backups": 2680,
   "categories": 109,
   "countries": 177,
   "qualities": {
    "4k": 6,
-   "1080p": 2839,
-   "720p": 2230,
-   "576p": 579,
-   "480p": 242,
+   "1080p": 2826,
+   "720p": 2218,
+   "576p": 578,
+   "480p": 239,
    "lower": 185,
    "generic_hd_sd": 0,
-   "unlabelled": 9986
+   "unlabelled": 9966
   },
-  "hd_channels": 5075,
+  "hd_channels": 5050,
   "featured": [
    {
     "name": "ESPN",
@@ -2462,7 +2462,7 @@
    {
     "name": "International",
     "channels": 3661,
-    "backups": 497,
+    "backups": 496,
     "samples": [
      "Суспільне Суми Ⓢ",
      "Суспільне Хмельницький Ⓢ",
@@ -2492,7 +2492,7 @@
    {
     "name": "United States",
     "channels": 984,
-    "backups": 583,
+    "backups": 582,
     "samples": [
      "11ALIVE",
      "123GO!",
@@ -2880,6 +2880,21 @@
     "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/Au.m3u"
    },
    {
+    "name": "En Español",
+    "channels": 49,
+    "backups": 22,
+    "samples": [
+     "Acapulco Shore",
+     "Aqui y Ahora",
+     "Camino al Cielo",
+     "Canela.TV Clásicos",
+     "Celia",
+     "Cine Amor"
+    ],
+    "file": "categories/All/En_Espa_ol.m3u",
+    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/En_Espa_ol.m3u"
+   },
+   {
     "name": "Classic TV",
     "channels": 48,
     "backups": 32,
@@ -2923,21 +2938,6 @@
     ],
     "file": "categories/All/Andaluc_a.m3u",
     "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/Andaluc_a.m3u"
-   },
-   {
-    "name": "En Español",
-    "channels": 66,
-    "backups": 36,
-    "samples": [
-     "Acapulco Shore",
-     "Aqui y Ahora",
-     "Camino al Cielo",
-     "Canela.TV Clásicos",
-     "Celia",
-     "Cine Amor"
-    ],
-    "file": "categories/All/En_Espa_ol.m3u",
-    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/En_Espa_ol.m3u"
    },
    {
     "name": "Local TV",
@@ -2986,7 +2986,7 @@
    },
    {
     "name": "Africa",
-    "channels": 39,
+    "channels": 20,
     "backups": 0,
     "samples": [
      "2M Monde HD",
@@ -3181,8 +3181,8 @@
    },
    {
     "name": "Weather",
-    "channels": 24,
-    "backups": 24,
+    "channels": 12,
+    "backups": 12,
     "samples": [
      "AccuWeather NOW",
      "Meteonews",
@@ -3196,15 +3196,15 @@
    },
    {
     "name": "Brisbane",
-    "channels": 12,
-    "backups": 10,
+    "channels": 11,
+    "backups": 6,
     "samples": [
      "10",
      "7mate Regional",
      "7two Regional",
      "Channel 9",
      "Channel 9 (Gold Coast)",
-     "Seven"
+     "Seven Mackay"
     ],
     "file": "categories/All/Brisbane.m3u",
     "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/Brisbane.m3u"
@@ -3900,6 +3900,19 @@
   }
  ],
  "changelog": [
+  {
+   "id": "2026-12-29",
+   "date": "2026-12-29",
+   "title": "Version 1.1.47: iPhone and iPad app",
+   "body_md": "- **1.1.47 is the first publishable 1.1.46 release.** The 1.1.46 tag was withdrawn before any installer attached because the Android build's bundle tests failed on stale playlist and guide data that was already on main. The iOS release workflow, unsigned IPA packaging and version surfaces from 1.1.46 are included here unchanged.\n- **Playlist and guide data repaired offline.** `scripts/resort_playlists.py --no-prune` removed 81 duplicate URLs from `PremiumTV.m3u`, 30 from Spain and 1 from the USA lists, restored canonical group order and folds, and `legacy_sunset.py apply` mirrored the cleaned live USA feed. `build_categories.py` rebuilt the shelf, `EPG/USA.xml` dropped 150 channel/programme blocks for IDs the live USA playlist no longer carries, header channel counts were corrected across playlists and categories, and `sync_relay_descriptor.py` moved the relay descriptor to 5,580 unique feeds.\n- **Checks pass again.** `tests.test_android_bundle`, the guide-matching tests, fold/relay/playlist checks, `verify_playlists.py --strict --require-shelf`, the schedule/local-channel/site generators and the full offline suite now pass (1,384 tests, 1 skipped). `build_live_schedule.py` keeps the 219 unique fixtures.\n- **iPhone and iPad app on the release page.** From 1.1.47 every release carries `PremiumTV-<version>-ios.ipa`, `SHA256SUMS-ios.txt` and `BUILD-SOURCE-ios.txt`, built unsigned for iOS 17+ and sideloaded with AltStore or Sideloadly. The download site lists it in its own iOS group.\n- **Release plumbing.** VERSION 1.1.46 → 1.1.47 (`versionCode 101470000`); short release notes, app READMEs, version surfaces, update notice, download pages, blocked page and Hub moved together, and `python scripts/build_site_data.py` was re-run for this entry.",
+   "bullets": [
+    "**1.1.47 is the first publishable 1.1.46 release.** The 1.1.46 tag was withdrawn before any installer attached because the Android build's bundle tests failed on stale playlist and guide data that was already on main. The iOS release workflow, unsigned IPA packaging and version surfaces from 1.1.46 are included here unchanged.",
+    "**Playlist and guide data repaired offline.** `scripts/resort_playlists.py --no-prune` removed 81 duplicate URLs from `PremiumTV.m3u`, 30 from Spain and 1 from the USA lists, restored canonical group order and folds, and `legacy_sunset.py apply` mirrored the cleaned live USA feed. `build_categories.py` rebuilt the shelf, `EPG/USA.xml` dropped 150 channel/programme blocks for IDs the live USA playlist no longer carries, header channel counts were corrected across playlists and categories, and `sync_relay_descriptor.py` moved the relay descriptor to 5,580 unique feeds.",
+    "**Checks pass again.** `tests.test_android_bundle`, the guide-matching tests, fold/relay/playlist checks, `verify_playlists.py --strict --require-shelf`, the schedule/local-channel/site generators and the full offline suite now pass (1,384 tests, 1 skipped). `build_live_schedule.py` keeps the 219 unique fixtures.",
+    "**iPhone and iPad app on the release page.** From 1.1.47 every release carries `PremiumTV-<version>-ios.ipa`, `SHA256SUMS-ios.txt` and `BUILD-SOURCE-ios.txt`, built unsigned for iOS 17+ and sideloaded with AltStore or Sideloadly. The download site lists it in its own iOS group.",
+    "**Release plumbing.** VERSION 1.1.46 → 1.1.47 (`versionCode 101470000`); short release notes, app READMEs, version surfaces, update notice, download pages, blocked page and Hub moved together, and `python scripts/build_site_data.py` was re-run for this entry."
+   ]
+  },
   {
    "id": "2026-12-29",
    "date": "2026-12-29",
