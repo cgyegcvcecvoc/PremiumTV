@@ -7,6 +7,13 @@
   <updated>2026-12-29T12:00:00Z</updated>
   <subtitle>Every change recorded in the PremiumTV repository: playlist fixes, app releases, and site updates.</subtitle>
   <entry>
+    <title>Version 1.1.47: iPhone and iPad app</title>
+    <id>urn:premiumtv1:changelog:2026-12-29:version-1-1-47-iphone-and-ipad-app</id>
+    <link href="https://github.com/cgyegcvcecvoc/PremiumTV/blob/main/CHANGELOG.md"/>
+    <updated>2026-12-29T12:00:00Z</updated>
+    <summary>**1.1.47 is the first publishable 1.1.46 release.** The 1.1.46 tag was withdrawn before any installer attached because the Android build's bundle tests failed on stale playlist and guide data that was already on main. The iOS release workflow, unsigned IPA packaging and version surfaces from 1.1.46 are included here unchanged. **Playlist and guide data repaired offline.** `scripts/resort_playlists.py --no-prune` removed 81 duplicate URLs from `PremiumTV.m3u`, 30 from Spain and 1 from the USA lists, restored canonical group order and folds, and `legacy_sunset.py apply` mirrored the cleaned live</summary>
+  </entry>
+  <entry>
     <title>Version 1.1.46: iPhone and iPad app</title>
     <id>urn:premiumtv1:changelog:2026-12-29:version-1-1-46-iphone-and-ipad-app</id>
     <link href="https://github.com/cgyegcvcecvoc/PremiumTV/blob/main/CHANGELOG.md"/>

@@ -10,6 +10,14 @@ This GitHub file is the short index. The detailed Doc and the append-only [`play
 > [Atom feed](https://cgyegcvcecvoc.github.io/PremiumTV/data/feed.xml) show it.
 > If the site does not show a change, the generator was not re-run.
 
+## 2026-12-29 — Version 1.1.47: iPhone and iPad app
+
+- **1.1.47 is the first publishable 1.1.46 release.** The 1.1.46 tag was withdrawn before any installer attached because the Android build's bundle tests failed on stale playlist and guide data that was already on main. The iOS release workflow, unsigned IPA packaging and version surfaces from 1.1.46 are included here unchanged.
+- **Playlist and guide data repaired offline.** `scripts/resort_playlists.py --no-prune` removed 81 duplicate URLs from `PremiumTV.m3u`, 30 from Spain and 1 from the USA lists, restored canonical group order and folds, and `legacy_sunset.py apply` mirrored the cleaned live USA feed. `build_categories.py` rebuilt the shelf, `EPG/USA.xml` dropped 150 channel/programme blocks for IDs the live USA playlist no longer carries, header channel counts were corrected across playlists and categories, and `sync_relay_descriptor.py` moved the relay descriptor to 5,580 unique feeds.
+- **Checks pass again.** `tests.test_android_bundle`, the guide-matching tests, fold/relay/playlist checks, `verify_playlists.py --strict --require-shelf`, the schedule/local-channel/site generators and the full offline suite now pass (1,384 tests, 1 skipped). `build_live_schedule.py` keeps the 219 unique fixtures.
+- **iPhone and iPad app on the release page.** From 1.1.47 every release carries `PremiumTV-<version>-ios.ipa`, `SHA256SUMS-ios.txt` and `BUILD-SOURCE-ios.txt`, built unsigned for iOS 17+ and sideloaded with AltStore or Sideloadly. The download site lists it in its own iOS group.
+- **Release plumbing.** VERSION 1.1.46 → 1.1.47 (`versionCode 101470000`); short release notes, app READMEs, version surfaces, update notice, download pages, blocked page and Hub moved together, and `python scripts/build_site_data.py` was re-run for this entry.
+
 ## 2026-12-29 — Version 1.1.46: iPhone and iPad app
 
 - **Every release now carries an iOS package.** `.github/workflows/ios-release.yml` builds the SwiftUI app for `generic/platform=iOS` in Release with `CODE_SIGNING_ALLOWED=NO`, `CODE_SIGNING_REQUIRED=NO`, an empty identity and an empty team, packages `Payload/PremiumTV.app`, and attaches `PremiumTV-<version>-ios.ipa`, `SHA256SUMS-ios.txt` and `BUILD-SOURCE-ios.txt` to the release at its exact tag SHA. No certificate, provisioning profile or secret is stored in the repository; viewers sideload the unsigned IPA with AltStore or Sideloadly. `publish-release.yml` dispatches the build at the tag, and the release verifier requires the three files from 1.1.46 onward while earlier releases keep their historical expected set.
