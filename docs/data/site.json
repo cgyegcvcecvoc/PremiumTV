@@ -11,7 +11,7 @@
   "changelog_doc": "https://docs.google.com/document/d/1anjXfhv6qXz9ZsSldHBMqsfDt8d44W8N_ayqYAloeNM/edit?usp=drivesdk"
  },
  "stats": {
-  "confirmed_channels": 21659,
+  "confirmed_channels": 21686,
   "unique_links": 31915,
   "countries": 177,
   "last_run_utc": "2026-12-29 18:12 UTC",
@@ -22,7 +22,7 @@
    "name": "PremiumTV.m3u",
    "description": "Every confirmed-working channel, grouped by category.",
    "url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/PremiumTV.m3u",
-   "count": 21659
+   "count": 21686
   },
   "priority": {
    "name": "Priority_Channels.m3u",
@@ -34,7 +34,7 @@
    "name": "categories/USA.m3u",
    "description": "Every US channel in category order.",
    "url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/USA.m3u",
-   "count": 5451
+   "count": 5467
   },
   "ae": {
    "name": "AE_Channels.m3u",
@@ -457,7 +457,7 @@
    "name": "United States",
    "iso2": "US",
    "region": false,
-   "count": 5451,
+   "count": 5467,
    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/live/USA.m3u",
    "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/USA.xml",
    "epg_present": true
@@ -537,7 +537,7 @@
    "name": "Australia",
    "iso2": "AU",
    "region": false,
-   "count": 424,
+   "count": 434,
    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Australia.m3u",
    "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Australia.xml",
    "epg_present": true
@@ -547,7 +547,7 @@
    "name": "Mexico",
    "iso2": "MX",
    "region": false,
-   "count": 405,
+   "count": 406,
    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Mexico.m3u",
    "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Mexico.xml",
    "epg_present": true
@@ -2224,8 +2224,8 @@
   }
  ],
  "lineup": {
-  "entries": 21659,
-  "unique_channels": 15892,
+  "entries": 21686,
+  "unique_channels": 15919,
   "backup_feeds": 5767,
   "channels_with_backups": 2650,
   "categories": 108,
@@ -2238,7 +2238,7 @@
    "480p": 239,
    "lower": 185,
    "generic_hd_sd": 0,
-   "unlabelled": 9851
+   "unlabelled": 9878
   },
   "hd_channels": 5039,
   "featured": [
@@ -2471,7 +2471,7 @@
    },
    {
     "name": "International",
-    "channels": 3635,
+    "channels": 3636,
     "backups": 489,
     "samples": [
      "Суспільне Суми Ⓢ",
@@ -2501,7 +2501,7 @@
    },
    {
     "name": "United States",
-    "channels": 986,
+    "channels": 1002,
     "backups": 547,
     "samples": [
      "11ALIVE",
@@ -2666,15 +2666,15 @@
    },
    {
     "name": "Australia",
-    "channels": 222,
+    "channels": 232,
     "backups": 86,
     "samples": [
      "10 +1",
      "10 Bold",
      "10 HD",
      "10 Peach",
-     "2GB Sydney",
-     "3AW Melbourne"
+     "123GO!",
+     "21 Jump Street"
     ],
     "file": "categories/All/Australia.m3u",
     "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/Australia.m3u"
@@ -3900,6 +3900,18 @@
   }
  ],
  "changelog": [
+  {
+   "id": "2026-12-29",
+   "date": "2026-12-29",
+   "title": "Re-probe the last 337 unreachable plex links",
+   "body_md": "- **The last 337 `epg.provider.plex.tv` unreachable links were re-probed.** This covers the 336 HTTP 429 links and the 1 HTTP 503 link left after pass 3. A deep probe (timeout 15s, retries 2, 8 workers, 2 per host; finished 2026-12-29T18:56:20Z) found 149 now play (`hls, segment ok`), 9 confirm dead (`HTTP 404`), and 179 stay unreachable: 173 return `variant HTTP 429`, 5 return `HTTP 429`, and 1 returns `HTTP 500`. The former `HTTP 503` link now returns `variant HTTP 429`. `unverified_retry` now records 1,048 working, 379 offline, 15 blocked and 5,160 unreachable across the 6,602 re-probed report rows.\n- **Working links recorded.** Of the 149 working links, 62 were already in `playlists/PremiumTV.m3u`, 60 belong to stations served by another published link, and 27 missing stations (USA 16, Australia 10, Mexico 1) were added to `curated-channels.m3u` and published in the merged playlist, country slices and category shelves. `restored_via_reprobe` now lists 156 promoted links (129 earlier + 27 new).\n- **Conclusive dead links quarantined and triage moved.** All 9 `HTTP 404` links were added to `playlists/checks/quarantine.json` (3,050 entries total). The run `20261229T155049Z-3072` triage sheet now shows 4,495 confirmed-dead links (4,116 in the report plus 379 from active quarantine), 10,336 unverified links (down from 10,345), and 3,528 lost stations, all decided. Four newly lost stations in that run's view (3 in the merged current playlist) had no untried candidate and are recorded as dropped. The ledger now holds 3,577 decisions (20 restored, 3,557 dropped).\n- **Site data refreshed.** `python scripts/build_site_data.py` was re-run for this entry.",
+   "bullets": [
+    "**The last 337 `epg.provider.plex.tv` unreachable links were re-probed.** This covers the 336 HTTP 429 links and the 1 HTTP 503 link left after pass 3. A deep probe (timeout 15s, retries 2, 8 workers, 2 per host; finished 2026-12-29T18:56:20Z) found 149 now play (`hls, segment ok`), 9 confirm dead (`HTTP 404`), and 179 stay unreachable: 173 return `variant HTTP 429`, 5 return `HTTP 429`, and 1 returns `HTTP 500`. The former `HTTP 503` link now returns `variant HTTP 429`. `unverified_retry` now records 1,048 working, 379 offline, 15 blocked and 5,160 unreachable across the 6,602 re-probed report rows.",
+    "**Working links recorded.** Of the 149 working links, 62 were already in `playlists/PremiumTV.m3u`, 60 belong to stations served by another published link, and 27 missing stations (USA 16, Australia 10, Mexico 1) were added to `curated-channels.m3u` and published in the merged playlist, country slices and category shelves. `restored_via_reprobe` now lists 156 promoted links (129 earlier + 27 new).",
+    "**Conclusive dead links quarantined and triage moved.** All 9 `HTTP 404` links were added to `playlists/checks/quarantine.json` (3,050 entries total). The run `20261229T155049Z-3072` triage sheet now shows 4,495 confirmed-dead links (4,116 in the report plus 379 from active quarantine), 10,336 unverified links (down from 10,345), and 3,528 lost stations, all decided. Four newly lost stations in that run's view (3 in the merged current playlist) had no untried candidate and are recorded as dropped. The ledger now holds 3,577 decisions (20 restored, 3,557 dropped).",
+    "**Site data refreshed.** `python scripts/build_site_data.py` was re-run for this entry."
+   ]
+  },
   {
    "id": "2026-12-29",
    "date": "2026-12-29",

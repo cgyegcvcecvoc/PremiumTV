@@ -7,6 +7,13 @@
   <updated>2026-12-29T12:00:00Z</updated>
   <subtitle>Every change recorded in the PremiumTV repository: playlist fixes, app releases, and site updates.</subtitle>
   <entry>
+    <title>Re-probe the last 337 unreachable plex links</title>
+    <id>urn:premiumtv1:changelog:2026-12-29:re-probe-the-last-337-unreachable-plex-links</id>
+    <link href="https://github.com/cgyegcvcecvoc/PremiumTV/blob/main/CHANGELOG.md"/>
+    <updated>2026-12-29T12:00:00Z</updated>
+    <summary>**The last 337 `epg.provider.plex.tv` unreachable links were re-probed.** This covers the 336 HTTP 429 links and the 1 HTTP 503 link left after pass 3. A deep probe (timeout 15s, retries 2, 8 workers, 2 per host; finished 2026-12-29T18:56:20Z) found 149 now play (`hls, segment ok`), 9 confirm dead (`HTTP 404`), and 179 stay unreachable: 173 return `variant HTTP 429`, 5 return `HTTP 429`, and 1 returns `HTTP 500`. The former `HTTP 503` link now returns `variant HTTP 429`. `unverified_retry` now records 1,048 working, 379 offline, 15 blocked and 5,160 unreachable across the 6,602 re-probed repor</summary>
+  </entry>
+  <entry>
     <title>Restore Smurf TV with a working Samsung stream</title>
     <id>urn:premiumtv1:changelog:2026-12-29:restore-smurf-tv-with-a-working-samsung-stream</id>
     <link href="https://github.com/cgyegcvcecvoc/PremiumTV/blob/main/CHANGELOG.md"/>

@@ -2,11 +2,11 @@
 
 Updated: **2026-12-29 12:58 PM EST** (2026-12-29 17:58 UTC) — _3:07 AM daily scrape (catch-up +9h 49m)_
 
-Total countries: **177**  |  Total confirmed working channels: **21659**
+Total countries: **177**  |  Total confirmed working channels: **21686**
 
 | Country | Working channels | Playlist file | Country EPG (`.xml`) | Raw M3U URL | Raw EPG URL |
 |---|---:|---|---|---|---|
-| USA | 5451 | [`USA.m3u`](USA.m3u) | [`USA.xml`](../../EPG/USA.xml) | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/USA.m3u` | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/USA.xml` |
+| USA | 5467 | [`USA.m3u`](USA.m3u) | [`USA.xml`](../../EPG/USA.xml) | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/USA.m3u` | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/USA.xml` |
 | International | 3560 | [`International.m3u`](International.m3u) | [`International.xml`](../../EPG/International.xml) | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/International.m3u` | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/International.xml` |
 | India | 1567 | [`India.m3u`](India.m3u) | [`India.xml`](../../EPG/India.xml) | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/India.m3u` | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/India.xml` |
 | Canada | 895 | [`Canada.m3u`](Canada.m3u) | [`Canada.xml`](../../EPG/Canada.xml) | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Canada.m3u` | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Canada.xml` |
@@ -15,8 +15,8 @@ Total countries: **177**  |  Total confirmed working channels: **21659**
 | France | 664 | [`France.m3u`](France.m3u) | [`France.xml`](../../EPG/France.xml) | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/France.m3u` | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/France.xml` |
 | Germany | 588 | [`Germany.m3u`](Germany.m3u) | [`Germany.xml`](../../EPG/Germany.xml) | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Germany.m3u` | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Germany.xml` |
 | Spain | 576 | [`Spain.m3u`](Spain.m3u) | [`Spain.xml`](../../EPG/Spain.xml) | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Spain.m3u` | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Spain.xml` |
-| Australia | 424 | [`Australia.m3u`](Australia.m3u) | [`Australia.xml`](../../EPG/Australia.xml) | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Australia.m3u` | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Australia.xml` |
-| Mexico | 405 | [`Mexico.m3u`](Mexico.m3u) | [`Mexico.xml`](../../EPG/Mexico.xml) | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Mexico.m3u` | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Mexico.xml` |
+| Australia | 434 | [`Australia.m3u`](Australia.m3u) | [`Australia.xml`](../../EPG/Australia.xml) | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Australia.m3u` | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Australia.xml` |
+| Mexico | 406 | [`Mexico.m3u`](Mexico.m3u) | [`Mexico.xml`](../../EPG/Mexico.xml) | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Mexico.m3u` | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Mexico.xml` |
 | Russia | 355 | [`Russia.m3u`](Russia.m3u) | [`Russia.xml`](../../EPG/Russia.xml) | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Russia.m3u` | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Russia.xml` |
 | Sweden | 355 | [`Sweden.m3u`](Sweden.m3u) | [`Sweden.xml`](../../EPG/Sweden.xml) | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Sweden.m3u` | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Sweden.xml` |
 | Brazil | 264 | [`Brazil.m3u`](Brazil.m3u) | [`Brazil.xml`](../../EPG/Brazil.xml) | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Brazil.m3u` | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Brazil.xml` |

@@ -1,10 +1,10 @@
 {
-  "updated_utc": "2026-12-29T18:49:13Z",
-  "note": "Decisions for lost stations with candidate links from the 20261220T205039Z-3256, 20261220T220509Z-3058, 20261221T120730Z-3060, 20261225T114213Z-3165 and 20261225T193328Z-3072 triage sheets. Each candidate was checked with scripts/link_check.verify_link(deep=True); transient failures were retried sequentially before a drop. Restored total 18 = 4 in earlier runs (NR SR, Nascar, Miami TV Fashion, STVR :24) + 9 in run 20261225T114213Z-3165 (Major League Cricket, Food Network, RTP Memoria, Colors Super, Novelisima, Cricket Gold, Escape to the Country, Ghost Hunters, 12TV Alicante) + 1 in run 20261225T193328Z-3072 (NRK 1) + 1 on 2026-12-28 (ČT sport Plus) + 3 in run 20261229T155049Z-3072 (Adventure Earth, CinePride, COPS). WTAP Parkersburg WV was dropped in run 20261225T193328Z-3072 after its candidate returned HTTP 404. RTP Memoria was first triaged on 2026-12-21 (last_triaged_run_id 20261225T114213Z-3165). Escape to the Country, Ghost Hunters and 12TV Alicante publish under UK, USA and Spain instead of the report's International key, so their restored_url is published but the published channel_key differs; triage_links.py counts a dead row as served when its restored_url is in the published playlist. ČT sport Plus was re-probed in run 20261225T193328Z-3072 and restored to curated-channels.m3u and published; the lost-dead count drops by one. Dominant unverified reasons (TimeoutError, HTTP 403, HTTP 429) were retried in two deep-probe passes: working URLs were promoted or kept, and 12 lost channels got a working replacement candidate from the pre-gate pool. Links that only failed unverified probes were not dropped: they are transient reasons and stay under the scraper's grace window. Run 20261229T155049Z-3072 (2026-12-29): 9 new lost-station candidates were deep-probed; Adventure Earth, CinePride and COPS played and were restored to curated-channels.m3u and published; Fem, NRK 2, Sky Arte, TV Norge, Documentary+ and Barbie and Friends failed and were dropped. The 623 remaining lost stations from the six servers with the most dead links (epg.provider.plex.tv, jmp2.uk, www.youtube.com, youtu.be, tvsen6.aynaott.com, playlist.xtemus.com) had no untried candidate in the archive or source copies; each is recorded here as dropped with that reason. Unverified re-probe for run 20261229T155049Z-3072: all 5,168 jmp2.uk links and all 1,434 epg.provider.plex.tv links were deep-probed with retries. jmp2.uk: 172 working, 4,981 HTTP 429 (host throttling, Retry-After 10 after about five requests), 14 HTTP 403, 1 HTTP 401. epg.provider.plex.tv: 442 working, 285 HTTP 404, 706 HTTP 429, 1 HTTP 503 after two passes. HTTP 429 dominated both report rows and remains the dominant result; counts per host are in unverified_retry. No playlist entry was changed by the re-probe. The remaining 2,549 lost stations from the other sources in run 20261229T155049Z-3072 (iptv-org 1,795; aria-plus 191; free-tv 175; openstream 138; m3upt 68; BDIX-IPTV 66; tdtchannels 46; aria 26; doms9 16; nexonic-iptv 12; matthuisman-mjh 10; lg-channels 3; VIP-m3u-playlist, xtemus and israel-tv-plus 1 each) also had no untried candidate in the archive or source copies; each is recorded here as dropped with that reason. All 3,279 lost stations in the run 20261229T155049Z-3072 triage sheet now have a recorded decision. PBS Kids (pbskids|INTERNATIONAL) was restored from a working link found by the 20261229T155049Z-3072 unverified re-probe (https://jmp2.uk/stvp-NZBD800004YH); its decision is restored, so the ledger now has 19 restored and 3,307 dropped decisions. Follow-up on 2026-12-29: the 285 HTTP 404 links confirmed by the epg.provider.plex.tv re-probe (finished 2026-12-29T17:27:25Z) were recorded as offline entries in playlists/checks/quarantine.json. The triage sheet now counts them as confirmed dead from that active quarantine evidence: 200 stations lost their last link, 5 already had a dropped decision, and the other 195 are recorded here as dropped (the one untried candidate, Smurf TV's archive link, returned HTTP 403 (auth or geo-block)). The ledger holds 3,521 decisions (19 restored, 3,502 dropped). Follow-up on the remaining 706 epg.provider.plex.tv HTTP 429 links (finished 2026-12-29T18:33:25Z): 285 now play, 85 confirm dead (HTTP 404) and 336 still return HTTP 429 (plus 1 HTTP 503 from the earlier pass). Of the 285 working links, 138 were already in the published playlist, 120 belong to stations served by another published link, and 27 missing stations were restored to curated-channels.m3u and published. The 85 dead links were recorded in quarantine.json; 52 newly lost stations had no untried candidate and are recorded here as dropped. The ledger now holds 3,573 decisions (19 restored, 3,554 dropped). Smurf TV (smurftv|INTERNATIONAL) was restored on 2026-12-29 after its archive candidate (https://is.gd/V0cHd5?profile=GBBD1300001WA.m3u8) still returned HTTP 403 (Cloudflare challenge). The underlying Samsung TV Plus stream was confirmed at https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-ad1bm7cft13zz.m3u8?service_id=GBBD1300001WA (deep probe: hls, segment ok (65536 bytes)); it was added to curated-channels.m3u and published, and the ledger decision is restored. The ledger now holds 3,573 decisions (20 restored, 3,553 dropped).",
+  "updated_utc": "2026-12-29T18:59:39Z",
+  "note": "Decisions for lost stations with candidate links from the 20261220T205039Z-3256, 20261220T220509Z-3058, 20261221T120730Z-3060, 20261225T114213Z-3165 and 20261225T193328Z-3072 triage sheets. Each candidate was checked with scripts/link_check.verify_link(deep=True); transient failures were retried sequentially before a drop. Restored total 18 = 4 in earlier runs (NR SR, Nascar, Miami TV Fashion, STVR :24) + 9 in run 20261225T114213Z-3165 (Major League Cricket, Food Network, RTP Memoria, Colors Super, Novelisima, Cricket Gold, Escape to the Country, Ghost Hunters, 12TV Alicante) + 1 in run 20261225T193328Z-3072 (NRK 1) + 1 on 2026-12-28 (ČT sport Plus) + 3 in run 20261229T155049Z-3072 (Adventure Earth, CinePride, COPS). WTAP Parkersburg WV was dropped in run 20261225T193328Z-3072 after its candidate returned HTTP 404. RTP Memoria was first triaged on 2026-12-21 (last_triaged_run_id 20261225T114213Z-3165). Escape to the Country, Ghost Hunters and 12TV Alicante publish under UK, USA and Spain instead of the report's International key, so their restored_url is published but the published channel_key differs; triage_links.py counts a dead row as served when its restored_url is in the published playlist. ČT sport Plus was re-probed in run 20261225T193328Z-3072 and restored to curated-channels.m3u and published; the lost-dead count drops by one. Dominant unverified reasons (TimeoutError, HTTP 403, HTTP 429) were retried in two deep-probe passes: working URLs were promoted or kept, and 12 lost channels got a working replacement candidate from the pre-gate pool. Links that only failed unverified probes were not dropped: they are transient reasons and stay under the scraper's grace window. Run 20261229T155049Z-3072 (2026-12-29): 9 new lost-station candidates were deep-probed; Adventure Earth, CinePride and COPS played and were restored to curated-channels.m3u and published; Fem, NRK 2, Sky Arte, TV Norge, Documentary+ and Barbie and Friends failed and were dropped. The 623 remaining lost stations from the six servers with the most dead links (epg.provider.plex.tv, jmp2.uk, www.youtube.com, youtu.be, tvsen6.aynaott.com, playlist.xtemus.com) had no untried candidate in the archive or source copies; each is recorded here as dropped with that reason. Unverified re-probe for run 20261229T155049Z-3072: all 5,168 jmp2.uk links and all 1,434 epg.provider.plex.tv links were deep-probed with retries. jmp2.uk: 172 working, 4,981 HTTP 429 (host throttling, Retry-After 10 after about five requests), 14 HTTP 403, 1 HTTP 401. epg.provider.plex.tv: 442 working, 285 HTTP 404, 706 HTTP 429, 1 HTTP 503 after two passes. HTTP 429 dominated both report rows and remains the dominant result; counts per host are in unverified_retry. No playlist entry was changed by the re-probe. The remaining 2,549 lost stations from the other sources in run 20261229T155049Z-3072 (iptv-org 1,795; aria-plus 191; free-tv 175; openstream 138; m3upt 68; BDIX-IPTV 66; tdtchannels 46; aria 26; doms9 16; nexonic-iptv 12; matthuisman-mjh 10; lg-channels 3; VIP-m3u-playlist, xtemus and israel-tv-plus 1 each) also had no untried candidate in the archive or source copies; each is recorded here as dropped with that reason. All 3,279 lost stations in the run 20261229T155049Z-3072 triage sheet now have a recorded decision. PBS Kids (pbskids|INTERNATIONAL) was restored from a working link found by the 20261229T155049Z-3072 unverified re-probe (https://jmp2.uk/stvp-NZBD800004YH); its decision is restored, so the ledger now has 19 restored and 3,307 dropped decisions. Follow-up on 2026-12-29: the 285 HTTP 404 links confirmed by the epg.provider.plex.tv re-probe (finished 2026-12-29T17:27:25Z) were recorded as offline entries in playlists/checks/quarantine.json. The triage sheet now counts them as confirmed dead from that active quarantine evidence: 200 stations lost their last link, 5 already had a dropped decision, and the other 195 are recorded here as dropped (the one untried candidate, Smurf TV's archive link, returned HTTP 403 (auth or geo-block)). The ledger holds 3,521 decisions (19 restored, 3,502 dropped). Follow-up on the remaining 706 epg.provider.plex.tv HTTP 429 links (finished 2026-12-29T18:33:25Z): 285 now play, 85 confirm dead (HTTP 404) and 336 still return HTTP 429 (plus 1 HTTP 503 from the earlier pass). Of the 285 working links, 138 were already in the published playlist, 120 belong to stations served by another published link, and 27 missing stations were restored to curated-channels.m3u and published. The 85 dead links were recorded in quarantine.json; 52 newly lost stations had no untried candidate and are recorded here as dropped. The ledger now holds 3,573 decisions (19 restored, 3,554 dropped). Smurf TV (smurftv|INTERNATIONAL) was restored on 2026-12-29 after its archive candidate (https://is.gd/V0cHd5?profile=GBBD1300001WA.m3u8) still returned HTTP 403 (Cloudflare challenge). The underlying Samsung TV Plus stream was confirmed at https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-ad1bm7cft13zz.m3u8?service_id=GBBD1300001WA (deep probe: hls, segment ok (65536 bytes)); it was added to curated-channels.m3u and published, and the ledger decision is restored. The ledger now holds 3,573 decisions (20 restored, 3,553 dropped). Follow-up on the remaining 337 epg.provider.plex.tv unreachable links (336 HTTP 429 + 1 HTTP 503; finished 2026-12-29T18:56:20Z): 149 now play, 9 confirm dead (HTTP 404) and 179 stay unreachable (173 variant HTTP 429, 5 HTTP 429, 1 HTTP 500; the former HTTP 503 link now returns variant HTTP 429). Of the 149 working links, 62 were already published, 60 belong to stations served by another published link, and 27 missing stations were restored to curated-channels.m3u and published. The 9 dead links were recorded in quarantine.json; 4 lost stations in the run-3072 triage view (3 in the merged current playlist) had no untried candidate and are recorded as dropped. The ledger now holds 3,577 decisions (20 restored, 3,557 dropped).",
   "probe": "link_check.verify_link timeout=8/12s, retries=1/2, deep=True (HLS variant and media segment)",
-  "total_stations": 3573,
+  "total_stations": 3577,
   "restored": 20,
-  "dropped": 3553,
+  "dropped": 3557,
   "decisions": [
     {
       "key": "jalshamovies|INDIA",
@@ -51002,40 +51002,96 @@
       "decision": "dropped",
       "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
       "restored_url": null
+    },
+    {
+      "key": "zenlifebystingray|AUSTRALIA",
+      "name": "ZenLIFE by Stingray",
+      "country": "Australia",
+      "source": "plex-live",
+      "dead_reason": "HTTP 404",
+      "dead_url": "https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-66fd3e25216b603e031725fe/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+      "triage_run_id": "20261229T155049Z-3072",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
+    },
+    {
+      "key": "crimescenetv|FRANCE",
+      "name": "Crime Scene TV",
+      "country": "France",
+      "source": "plex-live",
+      "dead_reason": "HTTP 404",
+      "dead_url": "https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-685f150c593aba51f211823f/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+      "triage_run_id": "20261229T155049Z-3072",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
+    },
+    {
+      "key": "bloombergoriginals|MEXICO",
+      "name": "Bloomberg Originals",
+      "country": "Mexico",
+      "source": "plex-live",
+      "dead_reason": "HTTP 404",
+      "dead_url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-61d73c3ca7b7c7f703418518/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+      "triage_run_id": "20261229T155049Z-3072",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
+    },
+    {
+      "key": "tgjunior|MEXICO",
+      "name": "TG Junior",
+      "country": "Mexico",
+      "source": "plex-live",
+      "dead_reason": "HTTP 404",
+      "dead_url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-5f123330eca6a20040b328e8/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+      "triage_run_id": "20261229T155049Z-3072",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
     }
   ],
   "working": 0,
   "unverified_retry": {
     "run_id": "20261229T155049Z-3072",
-    "updated_utc": "2026-12-29T18:36:31Z",
-    "probe": "link_check.verify_link deep=True (HLS variant and media segment). Pass 1 on every unverified row of both hosts: timeout 12s, retries 1 (2 attempts), 20 workers, 4 per host. Pass 2 for epg.provider.plex.tv transient failures: timeout 15s, retries 2 (3 attempts), 8 workers, 2 per host. Follow-up for epg.provider.plex.tv: the remaining 706 HTTP 429 links were deep-probed with timeout 15s, retries 2 (3 attempts), 8 workers, 2 per host.",
+    "updated_utc": "2026-12-29T18:59:39Z",
+    "probe": "link_check.verify_link deep=True (HLS variant and media segment). Pass 1 on every unverified row of both hosts: timeout 12s, retries 1 (2 attempts), 20 workers, 4 per host. Pass 2 for epg.provider.plex.tv transient failures: timeout 15s, retries 2 (3 attempts), 8 workers, 2 per host. Follow-up for epg.provider.plex.tv: the remaining 706 HTTP 429 links were deep-probed with timeout 15s, retries 2 (3 attempts), 8 workers, 2 per host. Follow-up for epg.provider.plex.tv: the remaining 337 unreachable links (336 HTTP 429 plus 1 HTTP 503) were deep-probed with timeout 15s, retries 2 (3 attempts), 8 workers, 2 per host.",
     "retried": 6602,
-    "passes": 3,
-    "working": 899,
-    "offline": 370,
+    "passes": 4,
+    "working": 1048,
+    "offline": 379,
     "blocked": 15,
-    "unreachable": 5318,
-    "verified_already_published": 449,
-    "verified_not_published": 450,
-    "verified_promoted": 129,
+    "unreachable": 5160,
+    "verified_already_published": 511,
+    "verified_not_published": 537,
+    "verified_promoted": 156,
     "dead_removed_from_published": 0,
-    "playlist_action": "Restored 129 of the 450 working-but-unpublished links (31 jmp2.uk, 98 epg.provider.plex.tv) whose station was missing from the published playlists: each was added to curated-channels.m3u and published with its country slice and category shelf. The other 321 working links belong to stations already served by another published link, so they stay unpublished. The 370 newly confirmed HTTP 404 links (285 + 85) were recorded in playlists/checks/quarantine.json (none was in the published playlist); triage counts them as dead from that active quarantine evidence, and 247 newly lost stations were recorded as dropped in the ledger.",
+    "playlist_action": "Restored 156 of the 537 working-but-unpublished links (31 jmp2.uk, 125 epg.provider.plex.tv) whose station was missing from the published playlists: each was added to curated-channels.m3u and published with its country slice and category shelf. The other 381 working links belong to stations already served by another published link, so they stay unpublished. The 379 newly confirmed HTTP 404 links (285 + 85 + 9) were recorded in playlists/checks/quarantine.json (none was in the published playlist); triage counts them as dead from that active quarantine evidence, and 251 newly lost stations were recorded as dropped in the ledger.",
     "dominant_reasons": [
       {
         "name": "HTTP 429",
-        "count": 5013
+        "count": 4986
       },
       {
         "name": "hls, segment ok",
-        "count": 899
+        "count": 1048
       },
       {
         "name": "HTTP 404",
-        "count": 370
+        "count": 379
       },
       {
         "name": "variant HTTP 429",
-        "count": 304
+        "count": 173
       },
       {
         "name": "HTTP 403",
@@ -51046,7 +51102,7 @@
         "count": 1
       },
       {
-        "name": "HTTP 503",
+        "name": "HTTP 500",
         "count": 1
       }
     ],
@@ -51153,60 +51209,72 @@
             "delay": 0.0,
             "finished_utc": "2026-12-29T18:33:25Z",
             "targets": "remaining HTTP 429 links"
+          },
+          {
+            "pass": 4,
+            "probed": 337,
+            "workers": 8,
+            "per_host": 2,
+            "timeout": 15,
+            "retries": 2,
+            "seconds": 211.1,
+            "delay": 0.0,
+            "finished_utc": "2026-12-29T18:56:20Z",
+            "targets": "remaining 336 HTTP 429 + 1 HTTP 503 links"
           }
         ],
         "final_status": {
-          "unreachable": 337,
-          "working": 727,
-          "offline": 370
+          "unreachable": 179,
+          "working": 876,
+          "offline": 379
         },
         "final_reasons": {
-          "HTTP 429": 32,
-          "hls, segment ok": 727,
-          "HTTP 404": 370,
-          "variant HTTP 429": 304,
-          "HTTP 503": 1
+          "HTTP 429": 5,
+          "hls, segment ok": 876,
+          "HTTP 404": 379,
+          "variant HTTP 429": 173,
+          "HTTP 500": 1
         },
         "final_status_reason": {
-          "unreachable: HTTP 429": 32,
-          "working: hls, segment ok": 727,
-          "offline: HTTP 404": 370,
-          "unreachable: variant HTTP 429": 304,
-          "unreachable: HTTP 503": 1
+          "unreachable: HTTP 429": 5,
+          "working: hls, segment ok": 876,
+          "offline: HTTP 404": 379,
+          "unreachable: variant HTTP 429": 173,
+          "unreachable: HTTP 500": 1
         },
         "dominant_reasons": [
           {
             "name": "hls, segment ok",
-            "count": 727
+            "count": 876
           },
           {
             "name": "HTTP 404",
-            "count": 370
+            "count": 379
           },
           {
             "name": "variant HTTP 429",
-            "count": 304
+            "count": 173
           },
           {
             "name": "HTTP 429",
-            "count": 32
+            "count": 5
           },
           {
-            "name": "HTTP 503",
+            "name": "HTTP 500",
             "count": 1
           }
         ],
         "already_published": 449,
         "not_published": 985,
-        "working_already_published": 333,
-        "working_not_published": 394,
-        "finished_utc": "2026-12-29T18:33:25Z",
-        "note": "All 1,434 report rows were HTTP 429. Pass 1 deep-probed every row; pass 2 re-probed the 1,233 transient failures with two retries; follow-up pass 3 re-probed the remaining 706 HTTP 429 links. 727 now play, 370 confirm dead (HTTP 404), 336 are still HTTP 429 and 1 is HTTP 503.",
-        "promoted": 98,
-        "working_not_published_remaining": 296
+        "working_already_published": 395,
+        "working_not_published": 481,
+        "finished_utc": "2026-12-29T18:56:20Z",
+        "note": "All 1,434 report rows were HTTP 429. Pass 1 deep-probed every row; pass 2 re-probed the 1,233 transient failures with two retries; pass 3 re-probed the remaining 706 HTTP 429 links; pass 4 re-probed the remaining 336 HTTP 429 links and the 1 HTTP 503 link. 876 now play, 379 confirm dead (HTTP 404), 173 return a variant HTTP 429, 5 return HTTP 429 and 1 returns HTTP 500.",
+        "promoted": 125,
+        "working_not_published_remaining": 356
       }
     },
-    "verified_not_published_remaining": 321,
+    "verified_not_published_remaining": 381,
     "restored_via_reprobe": [
       {
         "key": "daznringside|SWEDEN",
@@ -52368,12 +52436,255 @@
         "source": "plex-live",
         "url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-5f0ff262d71dcb00449ec018/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
         "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "bondirescue|MEXICO",
+        "name": "Bondi Rescue",
+        "country": "Mexico",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-69ae4f38e657bab5f7a9b7ec/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "afrolandtv|AUSTRALIA",
+        "name": "AfroLandTV",
+        "country": "Australia",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-60e737a4ebef9d002c4d0a0c/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "alternative|AUSTRALIA",
+        "name": "Alternative",
+        "country": "Australia",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-62efbb8652f7d73061eec498/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "aclcornholetv|AUSTRALIA",
+        "name": "ACL Cornhole TV",
+        "country": "Australia",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-63504925a97bd70eaef54f01/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "5minutecrafts|AUSTRALIA",
+        "name": "5-Minute Crafts",
+        "country": "Australia",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-63894c1965b848bf2c8a7800/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "123go|AUSTRALIA",
+        "name": "123GO!",
+        "country": "Australia",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-63eecb32ac23d1ee072087cb/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "21jumpstreet|AUSTRALIA",
+        "name": "21 Jump Street",
+        "country": "Australia",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-66f6b947515e742745f5ca34/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "animation|AUSTRALIA",
+        "name": "Animation+",
+        "country": "Australia",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-674f6a6cf44561420465f9f3/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "bassmaster|AUSTRALIA",
+        "name": "Bassmaster",
+        "country": "Australia",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-68caada21fabab6eb2e99331/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "babyeinstein|AUSTRALIA",
+        "name": "Baby Einstein",
+        "country": "Australia",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-69333216ac5b3f9f53442374/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "addictatv|AUSTRALIA",
+        "name": "AddictaTV",
+        "country": "Australia",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-69d6d88b1790acff6189dea5/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "thereuters60|USA",
+        "name": "The Reuters 60",
+        "country": "USA",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-5eea71d65252710041e0ccbc/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "theworldpokertour|USA",
+        "name": "The World Poker Tour",
+        "country": "USA",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-5f6b8e7900b0950040d0f2b2/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "thesherlockholmeschannel|USA",
+        "name": "The Sherlock Holmes Channel",
+        "country": "USA",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-66ce3fc059062698a13c39e1/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "thekidsinthehall|USA",
+        "name": "The Kids in the Hall",
+        "country": "USA",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-670858335b42d01c9391e325/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "theoutpost|USA",
+        "name": "The Outpost",
+        "country": "USA",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6762ec6a4a292357428c1b59/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "thewalkingdeadespanol|USA",
+        "name": "The Walking Dead Espanol",
+        "country": "USA",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6848269efd17cd629e5df2ea/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "tododrama|USA",
+        "name": "Todo Drama",
+        "country": "USA",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-685f195f6c220c4e9e333a04/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "theouterlimits|USA",
+        "name": "The Outer Limits",
+        "country": "USA",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-689fb59eba3be0bafe349d35/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "thegrahamnortonshow|USA",
+        "name": "The Graham Norton Show",
+        "country": "USA",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-68dcbb869beaa3a402966dba/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "thewiggles|USA",
+        "name": "The Wiggles",
+        "country": "USA",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-68e0371d8bbd79d66c631ab2/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "therepairshop|USA",
+        "name": "The Repair Shop",
+        "country": "USA",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-69d93af4e907240662067861/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "thefbi|USA",
+        "name": "The FBI",
+        "country": "USA",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-69d94123a5c870fb1e88f879/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "theprofgchannel|USA",
+        "name": "The Prof G Channel",
+        "country": "USA",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-69f52ffb6e5708fb20d36d9c/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "swactv|USA",
+        "name": "SWAC TV",
+        "country": "USA",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6a9512a7f534d4312a699c22/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "tocktockmovies|USA",
+        "name": "Tock Tock Movies",
+        "country": "USA",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6ad2b7bf301d72f12e9d1c03/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
+      },
+      {
+        "key": "tribunaljustice|USA",
+        "name": "Tribunal Justice",
+        "country": "USA",
+        "host": "epg.provider.plex.tv",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6ae2870f8b2d1b54c8679f87/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+        "reason": "hls, segment ok (65536 bytes)"
       }
     ],
-    "dead_reprobe_finished_utc": "2026-12-29T18:33:25Z",
-    "dead_recorded_in_quarantine": 370,
-    "dead_lost_stations": 252,
-    "dead_new_dropped_decisions": 247,
+    "dead_reprobe_finished_utc": "2026-12-29T18:56:20Z",
+    "dead_recorded_in_quarantine": 379,
+    "dead_lost_stations": 256,
+    "dead_new_dropped_decisions": 251,
     "followup_429_reprobe": {
       "run_id": "20261229T155049Z-3072",
       "started_utc": "2026-12-29T18:28:42Z",
@@ -52637,6 +52948,276 @@
           "host": "epg.provider.plex.tv",
           "source": "plex-live",
           "url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-5f0ff262d71dcb00449ec018/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+          "reason": "hls, segment ok (65536 bytes)"
+        }
+      ]
+    },
+    "remaining_337_reprobe": {
+      "run_id": "20261229T155049Z-3072",
+      "started_utc": "2026-12-29T18:52:14Z",
+      "finished_utc": "2026-12-29T18:56:20Z",
+      "seconds": 211.1,
+      "probe": "link_check.verify_link deep=True timeout 15s, retries 2 (3 attempts), 8 workers, 2 per host",
+      "targets": 337,
+      "working": 149,
+      "offline": 9,
+      "blocked": 0,
+      "unreachable": 179,
+      "remaining_reasons": {
+        "variant HTTP 429": 173,
+        "HTTP 429": 5,
+        "HTTP 500": 1
+      },
+      "working_already_published": 62,
+      "working_not_published": 60,
+      "working_served_by_other_link": 60,
+      "working_restored": 27,
+      "offline_recorded_in_quarantine": 9,
+      "offline_lost_stations": 4,
+      "offline_lost_stations_current_published": 3,
+      "offline_new_dropped_decisions": 4,
+      "restored_via_reprobe": [
+        {
+          "key": "bondirescue|MEXICO",
+          "name": "Bondi Rescue",
+          "country": "Mexico",
+          "host": "epg.provider.plex.tv",
+          "source": "plex-live",
+          "url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-69ae4f38e657bab5f7a9b7ec/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+          "reason": "hls, segment ok (65536 bytes)"
+        },
+        {
+          "key": "afrolandtv|AUSTRALIA",
+          "name": "AfroLandTV",
+          "country": "Australia",
+          "host": "epg.provider.plex.tv",
+          "source": "plex-live",
+          "url": "https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-60e737a4ebef9d002c4d0a0c/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+          "reason": "hls, segment ok (65536 bytes)"
+        },
+        {
+          "key": "alternative|AUSTRALIA",
+          "name": "Alternative",
+          "country": "Australia",
+          "host": "epg.provider.plex.tv",
+          "source": "plex-live",
+          "url": "https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-62efbb8652f7d73061eec498/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+          "reason": "hls, segment ok (65536 bytes)"
+        },
+        {
+          "key": "aclcornholetv|AUSTRALIA",
+          "name": "ACL Cornhole TV",
+          "country": "Australia",
+          "host": "epg.provider.plex.tv",
+          "source": "plex-live",
+          "url": "https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-63504925a97bd70eaef54f01/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+          "reason": "hls, segment ok (65536 bytes)"
+        },
+        {
+          "key": "5minutecrafts|AUSTRALIA",
+          "name": "5-Minute Crafts",
+          "country": "Australia",
+          "host": "epg.provider.plex.tv",
+          "source": "plex-live",
+          "url": "https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-63894c1965b848bf2c8a7800/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+          "reason": "hls, segment ok (65536 bytes)"
+        },
+        {
+          "key": "123go|AUSTRALIA",
+          "name": "123GO!",
+          "country": "Australia",
+          "host": "epg.provider.plex.tv",
+          "source": "plex-live",
+          "url": "https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-63eecb32ac23d1ee072087cb/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+          "reason": "hls, segment ok (65536 bytes)"
+        },
+        {
+          "key": "21jumpstreet|AUSTRALIA",
+          "name": "21 Jump Street",
+          "country": "Australia",
+          "host": "epg.provider.plex.tv",
+          "source": "plex-live",
+          "url": "https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-66f6b947515e742745f5ca34/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+          "reason": "hls, segment ok (65536 bytes)"
+        },
+        {
+          "key": "animation|AUSTRALIA",
+          "name": "Animation+",
+          "country": "Australia",
+          "host": "epg.provider.plex.tv",
+          "source": "plex-live",
+          "url": "https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-674f6a6cf44561420465f9f3/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+          "reason": "hls, segment ok (65536 bytes)"
+        },
+        {
+          "key": "bassmaster|AUSTRALIA",
+          "name": "Bassmaster",
+          "country": "Australia",
+          "host": "epg.provider.plex.tv",
+          "source": "plex-live",
+          "url": "https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-68caada21fabab6eb2e99331/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+          "reason": "hls, segment ok (65536 bytes)"
+        },
+        {
+          "key": "babyeinstein|AUSTRALIA",
+          "name": "Baby Einstein",
+          "country": "Australia",
+          "host": "epg.provider.plex.tv",
+          "source": "plex-live",
+          "url": "https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-69333216ac5b3f9f53442374/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+          "reason": "hls, segment ok (65536 bytes)"
+        },
+        {
+          "key": "addictatv|AUSTRALIA",
+          "name": "AddictaTV",
+          "country": "Australia",
+          "host": "epg.provider.plex.tv",
+          "source": "plex-live",
+          "url": "https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-69d6d88b1790acff6189dea5/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+          "reason": "hls, segment ok (65536 bytes)"
+        },
+        {
+          "key": "thereuters60|USA",
+          "name": "The Reuters 60",
+          "country": "USA",
+          "host": "epg.provider.plex.tv",
+          "source": "plex-live",
+          "url": "https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-5eea71d65252710041e0ccbc/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+          "reason": "hls, segment ok (65536 bytes)"
+        },
+        {
+          "key": "theworldpokertour|USA",
+          "name": "The World Poker Tour",
+          "country": "USA",
+          "host": "epg.provider.plex.tv",
+          "source": "plex-live",
+          "url": "https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-5f6b8e7900b0950040d0f2b2/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+          "reason": "hls, segment ok (65536 bytes)"
+        },
+        {
+          "key": "thesherlockholmeschannel|USA",
+          "name": "The Sherlock Holmes Channel",
+          "country": "USA",
+          "host": "epg.provider.plex.tv",
+          "source": "plex-live",
+          "url": "https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-66ce3fc059062698a13c39e1/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+          "reason": "hls, segment ok (65536 bytes)"
+        },
+        {
+          "key": "thekidsinthehall|USA",
+          "name": "The Kids in the Hall",
+          "country": "USA",
+          "host": "epg.provider.plex.tv",
+          "source": "plex-live",
+          "url": "https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-670858335b42d01c9391e325/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+          "reason": "hls, segment ok (65536 bytes)"
+        },
+        {
+          "key": "theoutpost|USA",
+          "name": "The Outpost",
+          "country": "USA",
+          "host": "epg.provider.plex.tv",
+          "source": "plex-live",
+          "url": "https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6762ec6a4a292357428c1b59/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+          "reason": "hls, segment ok (65536 bytes)"
+        },
+        {
+          "key": "thewalkingdeadespanol|USA",
+          "name": "The Walking Dead Espanol",
+          "country": "USA",
+          "host": "epg.provider.plex.tv",
+          "source": "plex-live",
+          "url": "https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6848269efd17cd629e5df2ea/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+          "reason": "hls, segment ok (65536 bytes)"
+        },
+        {
+          "key": "tododrama|USA",
+          "name": "Todo Drama",
+          "country": "USA",
+          "host": "epg.provider.plex.tv",
+          "source": "plex-live",
+          "url": "https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-685f195f6c220c4e9e333a04/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+          "reason": "hls, segment ok (65536 bytes)"
+        },
+        {
+          "key": "theouterlimits|USA",
+          "name": "The Outer Limits",
+          "country": "USA",
+          "host": "epg.provider.plex.tv",
+          "source": "plex-live",
+          "url": "https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-689fb59eba3be0bafe349d35/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+          "reason": "hls, segment ok (65536 bytes)"
+        },
+        {
+          "key": "thegrahamnortonshow|USA",
+          "name": "The Graham Norton Show",
+          "country": "USA",
+          "host": "epg.provider.plex.tv",
+          "source": "plex-live",
+          "url": "https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-68dcbb869beaa3a402966dba/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+          "reason": "hls, segment ok (65536 bytes)"
+        },
+        {
+          "key": "thewiggles|USA",
+          "name": "The Wiggles",
+          "country": "USA",
+          "host": "epg.provider.plex.tv",
+          "source": "plex-live",
+          "url": "https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-68e0371d8bbd79d66c631ab2/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+          "reason": "hls, segment ok (65536 bytes)"
+        },
+        {
+          "key": "therepairshop|USA",
+          "name": "The Repair Shop",
+          "country": "USA",
+          "host": "epg.provider.plex.tv",
+          "source": "plex-live",
+          "url": "https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-69d93af4e907240662067861/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+          "reason": "hls, segment ok (65536 bytes)"
+        },
+        {
+          "key": "thefbi|USA",
+          "name": "The FBI",
+          "country": "USA",
+          "host": "epg.provider.plex.tv",
+          "source": "plex-live",
+          "url": "https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-69d94123a5c870fb1e88f879/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+          "reason": "hls, segment ok (65536 bytes)"
+        },
+        {
+          "key": "theprofgchannel|USA",
+          "name": "The Prof G Channel",
+          "country": "USA",
+          "host": "epg.provider.plex.tv",
+          "source": "plex-live",
+          "url": "https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-69f52ffb6e5708fb20d36d9c/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+          "reason": "hls, segment ok (65536 bytes)"
+        },
+        {
+          "key": "swactv|USA",
+          "name": "SWAC TV",
+          "country": "USA",
+          "host": "epg.provider.plex.tv",
+          "source": "plex-live",
+          "url": "https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6a9512a7f534d4312a699c22/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+          "reason": "hls, segment ok (65536 bytes)"
+        },
+        {
+          "key": "tocktockmovies|USA",
+          "name": "Tock Tock Movies",
+          "country": "USA",
+          "host": "epg.provider.plex.tv",
+          "source": "plex-live",
+          "url": "https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6ad2b7bf301d72f12e9d1c03/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
+          "reason": "hls, segment ok (65536 bytes)"
+        },
+        {
+          "key": "tribunaljustice|USA",
+          "name": "Tribunal Justice",
+          "country": "USA",
+          "host": "epg.provider.plex.tv",
+          "source": "plex-live",
+          "url": "https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6ae2870f8b2d1b54c8679f87/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk",
           "reason": "hls, segment ok (65536 bytes)"
         }
       ]

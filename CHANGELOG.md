@@ -10,6 +10,13 @@ This GitHub file is the short index. The detailed Doc and the append-only [`play
 > [Atom feed](https://cgyegcvcecvoc.github.io/PremiumTV/data/feed.xml) show it.
 > If the site does not show a change, the generator was not re-run.
 
+## 2026-12-29 — Re-probe the last 337 unreachable plex links
+
+- **The last 337 `epg.provider.plex.tv` unreachable links were re-probed.** This covers the 336 HTTP 429 links and the 1 HTTP 503 link left after pass 3. A deep probe (timeout 15s, retries 2, 8 workers, 2 per host; finished 2026-12-29T18:56:20Z) found 149 now play (`hls, segment ok`), 9 confirm dead (`HTTP 404`), and 179 stay unreachable: 173 return `variant HTTP 429`, 5 return `HTTP 429`, and 1 returns `HTTP 500`. The former `HTTP 503` link now returns `variant HTTP 429`. `unverified_retry` now records 1,048 working, 379 offline, 15 blocked and 5,160 unreachable across the 6,602 re-probed report rows.
+- **Working links recorded.** Of the 149 working links, 62 were already in `playlists/PremiumTV.m3u`, 60 belong to stations served by another published link, and 27 missing stations (USA 16, Australia 10, Mexico 1) were added to `curated-channels.m3u` and published in the merged playlist, country slices and category shelves. `restored_via_reprobe` now lists 156 promoted links (129 earlier + 27 new).
+- **Conclusive dead links quarantined and triage moved.** All 9 `HTTP 404` links were added to `playlists/checks/quarantine.json` (3,050 entries total). The run `20261229T155049Z-3072` triage sheet now shows 4,495 confirmed-dead links (4,116 in the report plus 379 from active quarantine), 10,336 unverified links (down from 10,345), and 3,528 lost stations, all decided. Four newly lost stations in that run's view (3 in the merged current playlist) had no untried candidate and are recorded as dropped. The ledger now holds 3,577 decisions (20 restored, 3,557 dropped).
+- **Site data refreshed.** `python scripts/build_site_data.py` was re-run for this entry.
+
 ## 2026-12-29 — Restore Smurf TV with a working Samsung stream
 
 - **The archive candidate stays blocked.** The lost station `smurftv|INTERNATIONAL` had one archive candidate, `https://is.gd/V0cHd5?profile=GBBD1300001WA.m3u8`, and it still returns `HTTP 403` from a Cloudflare challenge page.
