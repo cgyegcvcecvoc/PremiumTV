@@ -1,6 +1,6 @@
 # Category shelf
 
-- **Shelf rebuilt:** 2026-12-29 19:06 UTC (2026-12-29 02:06 PM EST) — _category shelf_
+- **Shelf rebuilt:** 2026-12-29 19:12 UTC (2026-12-29 02:12 PM EST) — _category shelf_
 - **Sources:** [`playlists/PremiumTV.m3u`](../playlists/PremiumTV.m3u) for `All/`, [`playlists/live/USA.m3u`](../playlists/live/USA.m3u) for `USA.m3u` and `USA/`
 - **Order:** Sports -> Lifestyle -> Fox Channels -> CBS -> NBC -> NBC Sports Channels -> Cartoons -> PBS -> Game Shows (each followed by its own Backups group), then the long tail by size, `Other` last — the published order from `scripts/categorize.py`.
 - **One entry per channel:** a channel's spare feeds sit right after it in its `<category> Backups` group, best quality first.
@@ -82,7 +82,7 @@ One file per category for the whole library (US channels first inside a category
 
 | # | Category | Channels | Playlist |
 |---|---|---:|---|
-| 1 | Sports | 707 | [`Sports.m3u`](All/Sports.m3u) |
+| 1 | Sports | 708 | [`Sports.m3u`](All/Sports.m3u) |
 | 2 | Sports Backups | 369 | [`Sports_Backups.m3u`](All/Sports_Backups.m3u) |
 | 3 | Lifestyle | 637 | [`Lifestyle.m3u`](All/Lifestyle.m3u) |
 | 4 | Lifestyle Backups | 302 | [`Lifestyle_Backups.m3u`](All/Lifestyle_Backups.m3u) |
@@ -116,7 +116,7 @@ One file per category for the whole library (US channels first inside a category
 | 32 | Religious Backups | 101 | [`Religious_Backups.m3u`](All/Religious_Backups.m3u) |
 | 33 | Documentary | 405 | [`Documentary.m3u`](All/Documentary.m3u) |
 | 34 | Documentary Backups | 216 | [`Documentary_Backups.m3u`](All/Documentary_Backups.m3u) |
-| 35 | Canada | 337 | [`Canada.m3u`](All/Canada.m3u) |
+| 35 | Canada | 338 | [`Canada.m3u`](All/Canada.m3u) |
 | 36 | Canada Backups | 169 | [`Canada_Backups.m3u`](All/Canada_Backups.m3u) |
 | 37 | United Kingdom | 299 | [`United_Kingdom.m3u`](All/United_Kingdom.m3u) |
 | 38 | United Kingdom Backups | 105 | [`United_Kingdom_Backups.m3u`](All/United_Kingdom_Backups.m3u) |
@@ -137,7 +137,7 @@ One file per category for the whole library (US channels first inside a category
 | 53 | A&E Networks Backups | 160 | [`A_E_Networks_Backups.m3u`](All/A_E_Networks_Backups.m3u) |
 | 54 | NZ | 129 | [`NZ.m3u`](All/NZ.m3u) |
 | 55 | NZ Backups | 144 | [`NZ_Backups.m3u`](All/NZ_Backups.m3u) |
-| 56 | LᴏᴄᴀʟNᴏᴡ: More Cities | 126 | [`L_N_More_Cities.m3u`](All/L_N_More_Cities.m3u) |
+| 56 | LᴏᴄᴀʟNᴏᴡ: More Cities | 127 | [`L_N_More_Cities.m3u`](All/L_N_More_Cities.m3u) |
 | 57 | Culture | 123 | [`Culture.m3u`](All/Culture.m3u) |
 | 58 | Culture Backups | 10 | [`Culture_Backups.m3u`](All/Culture_Backups.m3u) |
 | 59 | Legislative | 122 | [`Legislative.m3u`](All/Legislative.m3u) |

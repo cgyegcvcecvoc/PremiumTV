@@ -10,6 +10,16 @@ This GitHub file is the short index. The detailed Doc and the append-only [`play
 > [Atom feed](https://cgyegcvcecvoc.github.io/PremiumTV/data/feed.xml) show it.
 > If the site does not show a change, the generator was not re-run.
 
+## 2026-12-29 — Deep-probe candidates for the 85 decided lost stations
+
+- **Triage offered 88 pool candidate links for 85 lost stations that already had ledger decisions.** I deep-probed all 88 links again. Three previously dropped candidates now play:
+  - **TSN 2** (Canada) — MPEG-TS transport stream, 262,144 bytes.
+  - **ICI Explora** (Canada) — MPEG-TS transport stream, 262,144 bytes.
+  - **WTAP Parkersburg WV** (International) — HLS with a working segment, 65,536 bytes.
+- **Three stations restored.** All three were added to `playlists/sources/curated-channels.m3u` and published in `playlists/PremiumTV.m3u`, `playlists/countries/Canada.m3u` or `playlists/countries/International.m3u`, the category shelves and the derived lists. Their ledger decisions changed from `dropped` to `restored` with the working candidate recorded, and the old dead TSN 2 entry was removed from the curated source. The WTAP candidate was cleared from quarantine.
+- **Failed candidates kept their decisions.** The other 81 dropped decisions stay dropped. The pre-existing `restored` decision for NRK 1 (Norway) failed its probe with `HTTP 458`; its URL is not in the current published playlist, and its ledger record is unchanged.
+- **Triage and site data refreshed.** The triage sheet now shows 4,294 confirmed-dead links, 10,611 unverified links and 3,387 lost stations, all decided. The ledger holds 3,650 decisions (27 restored, 3,623 dropped). I re-ran `scripts/build_site_data.py`, `scripts/verify_playlists.py --require-shelf` and `scripts/build_local_channels.py --check`.
+
 ## 2026-12-29 — Correct the dead links on four restored Canada decisions
 
 - **The four restored Canada decisions now name their old HTTP 458 links.** The ledger entries for `usanetwork|CANADA`, `iciartv|CANADA`, `joytv|CANADA` and `wnetwork|CANADA` had stored the working replacement in `dead_url`; each `dead_url` now carries the old percent-encoded HTTP 458 link. Their `restored_url` values and tested working candidates stay unchanged.

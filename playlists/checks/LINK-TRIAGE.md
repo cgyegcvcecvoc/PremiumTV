@@ -9,9 +9,9 @@
 - **Dead links in the report:** 4058
 - **Also confirmed dead by active quarantine evidence (moved out of the report's unverified list):** 236 links
 - **Confirmed-dead links in this triage:** 4294
-- **Still served by another link of the same station:** 771 links
-- **Dead links whose station is not published:** 3523 links across 3390 stations
-- **Lost stations with untried replacement candidates in the pool:** 85
+- **Still served by another link of the same station:** 775 links
+- **Dead links whose station is not published:** 3519 links across 3387 stations
+- **Lost stations with untried replacement candidates in the pool:** 82
 
 All confirmed-dead links are already out of the published playlist. The
 triage task is the stations in the third line: replace a dead link from the
@@ -109,7 +109,6 @@ source; publish it only after it plays.
 | CCTV-Golf & Tennis (1080p) | `iptv-org` | quarantined: connection refused (failed the deep check 2x, last 2026-12-23T13:21:21Z) | `http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub` | dropped |
 | CCTV-Storm Football (1080p) | `iptv-org` | quarantined: connection refused (failed the deep check 2x, last 2026-12-23T13:21:21Z) | `http://38.75.136.137:98/gslb/dsdqpub/fyzq.m3u8?auth=testpub` | dropped |
 | JOJ Šport | `aria-plus` | HTTP 404 | `https://sktv.mxnticek.eu/new/stream.php?ch=JOJ%20%C5%A0port` | dropped |
-| TSN 2 | `curated-channels` | HTTP 458 | `http://cdn98.com:80/play/live.php?mac=00:1A:79:10:A8:B5&stream=904215&extension=ts&play_token=gy7HJAWzS5` | dropped |
 | TVM Sport+ | `aria-plus` | HTTP 458 | `http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=1055766&extension=ts&play_token=Zjn3rCkJXB` | dropped |
 | CCTV-Health (1080p) | `iptv-org` | quarantined: connection refused (failed the deep check 2x, last 2026-12-23T13:21:21Z) | `http://38.75.136.137:98/gslb/dsdqpub/wsjk.m3u8?auth=testpub` | dropped |
 | CCTV-Women's Fashion SD (1080p) | `iptv-org` | quarantined: connection refused (failed the deep check 2x, last 2026-12-23T13:21:21Z) | `http://38.75.136.137:98/gslb/dsdqpub/nxss.m3u8?auth=testpub` | dropped |
@@ -141,12 +140,13 @@ source; publish it only after it plays.
 | TV Vijesti | `aria-plus` | HTTP 458 | `http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=162082&extension=ts&play_token=br1FSIQQBd` | dropped |
 | TV6 | `aria-plus` | HTTP 458 | `http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=247439&extension=ts&play_token=CQ0l56v3iJ` | dropped |
 | TV8 | `aria` | quarantined: connection refused (failed the deep check 2x, last 2026-12-23T13:21:21Z) | `https://hlslive-web-gcdn-skycdn-it.akamaized.net/TACT/11223/tv8web/master.m3u8?hdnts=st=1764666351~exp=1829466206~acl=/*~hmac=b0e9165b6c55027903ad103c8219f363d8765eb300c0d9a339e9767fc3509556` | dropped |
+| TVCG 1 | `aria-plus` | HTTP 458 | `http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=162080&extension=ts&play_token=nuxqIxEjN2` | dropped |
 
-… and 45 more in `link-triage.json`.
+… and 42 more in `link-triage.json`.
 
 ## Recorded triage decisions
 
-- **Stations decided:** 3650 — 24 restored, 3626 dropped
+- **Stations decided:** 3650 — 27 restored, 3623 dropped
 
 Kept in `playlists/checks/link-triage-decisions.json` so an accepted
 drop stays on record across later runs.
@@ -159,7 +159,7 @@ drop stays on record across later runs.
 | CS History | `aria-plus` | dropped | Dropped: candidate failed deep probe (HTTP 404). |
 | CS Mystery | `aria-plus` | dropped | Dropped: candidate failed deep probe (HTTP 404). |
 | Frisson TV | `aria-plus` | dropped | Dropped: candidate failed deep probe (HTTP 458). |
-| ICI Explora | `aria-plus` | dropped | Dropped: candidate failed deep probe (HTTP 458). |
+| ICI Explora | `aria-plus` | restored | Deep probe played HLS segments; restored to curated-channels.m3u and published. |
 | JOJ 24 | `aria-plus` | dropped | Dropped: candidate failed deep probe (html page, not a stream). |
 | JOJ Cinema | `aria-plus` | dropped | Dropped: candidate failed deep probe (HTTP 404). |
 | JOJ Family | `aria-plus` | dropped | Dropped: candidate failed deep probe (HTTP 404). |
@@ -196,7 +196,7 @@ drop stays on record across later runs.
 | ČT sport Plus | `aria-plus` | restored | Deep probe played HLS segments; restored to curated-channels.m3u and published. |
 | [Italy Serie A] Atalanta vs Napoli 2 (FAWA) | `doms9` | dropped | Dropped: candidate failed deep probe (HTTP 403 (auth or geo-block)). |
 | [Spanish La Liga] Deportivo la Coruna vs Real Madrid 2 (FAWA) | `doms9` | dropped | Dropped: candidate failed deep probe (HTTP 403 (auth or geo-block)). |
-| TSN 2 | `doms9` | dropped | Dropped: candidate failed deep probe (HTTP 458). |
+| TSN 2 | `doms9` | restored | Deep probe played HLS segments; restored to curated-channels.m3u and published. |
 | KBS 1TV | `free-tv` | dropped | Dropped: candidate failed deep probe (HTTP 403 (auth or geo-block)). |
 | CETV-3 | `iptv-org` | dropped | Dropped: candidate failed deep probe (connection refused). |
 | Paravision | `iptv-org` | dropped | Dropped: candidate failed deep probe (connection refused). |
@@ -297,7 +297,7 @@ drop stays on record across later runs.
 | Futsalmafer.tv | `tdtchannels` | dropped | Dropped: candidate failed deep probe (connection refused). |
 | Telemundo | `aria-plus` | dropped | Dropped: candidate failed deep probe (connection refused). |
 | NRK 1 | `aria-plus` | restored | Deep probe played HLS segments; restored to curated-channels.m3u and published. |
-| WTAP Parkersburg WV | `localnow` | dropped | Dropped: candidate failed deep probe (playlist only, HTTP 404). |
+| WTAP Parkersburg WV | `localnow` | restored | Deep probe played HLS segments; restored to curated-channels.m3u and published. |
 | Fem | `aria-plus` | dropped | Dropped: candidate failed deep probe (HTTP 458). |
 | NRK 2 | `aria-plus` | dropped | Dropped: candidate failed deep probe (HTTP 458). |
 | Sky Arte | `aria-plus` | dropped | Dropped: candidate failed deep probe (connection refused). |
