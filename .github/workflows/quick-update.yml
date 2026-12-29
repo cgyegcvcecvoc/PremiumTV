@@ -130,6 +130,12 @@ jobs:
           fi
           python3 scripts/live_event_gate.py "${args[@]}"
 
+      - name: Fold one-channel categories in the derived playlists
+        # The gate can remove an event entry from a country file and leave a
+        # one-channel shelf. Fold those before the USA mirror and shelf are built.
+        if: always()
+        run: python3 scripts/fold_published_singletons.py
+
       - name: Refresh the merged and country-specific TV guides
         # Keeps the guide in step with the ids the rebuild just corrected.
         if: always() && steps.rebuild.outcome == 'success' && inputs.write != false

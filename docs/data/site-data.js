@@ -3882,6 +3882,15 @@ window.SITE_DATA = {
   {
    "id": "2026-12-29",
    "date": "2026-12-29",
+   "title": "Fold singleton categories after the live-event gate",
+   "body_md": "- **Late link checks no longer leave one-channel shelves after the live-event gate.** `quick-update.yml` and `link-check.yml` now run `scripts/fold_published_singletons.py` right after the gate, before the USA mirror and category shelf are built. A removed event entry can no longer leave a singleton category that fails the offline checks.",
+   "bullets": [
+    "**Late link checks no longer leave one-channel shelves after the live-event gate.** `quick-update.yml` and `link-check.yml` now run `scripts/fold_published_singletons.py` right after the gate, before the USA mirror and category shelf are built. A removed event entry can no longer leave a singleton category that fails the offline checks."
+   ]
+  },
+  {
+   "id": "2026-12-29",
+   "date": "2026-12-29",
    "title": "Bound stale offline schedule recovery",
    "body_md": "- **Recovered offline games no longer stay under Live Now indefinitely.** `scripts/build_live_schedule.py` now records a first-seen time for fixture names recovered from the pool or refused by the gate. A recovered game drops out of `playlists/live-schedule.json` after 24 hours; its key stays tracked while the recovery source still names it, so a later rebuild cannot treat it as new and list it again. Tests cover expiry, the no-return rebuild, fresh entries, and schedules written before this change.",
    "bullets": [
