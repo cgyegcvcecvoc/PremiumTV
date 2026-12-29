@@ -158,9 +158,8 @@ test.describe("live listings with a fixture", () => {
     await expect(page.locator(".event-card").first()).toBeVisible();
     // Offline games from the current lineup can sort ahead of this fixture, so
     // assert the injected game's own card, not whichever card comes first.
-    const fixtureCard = page.locator(".event-card", {
-      hasText: "Test A vs. Test B",
-    });
+    // Cards show the teams as "Test A VS Test B", so match one team name.
+    const fixtureCard = page.locator(".event-card", { hasText: "Test A" });
     await expect(fixtureCard).toBeVisible();
     await expect(fixtureCard.locator(".event-status")).toContainText(
       "NOT PRE-CHECKED",
