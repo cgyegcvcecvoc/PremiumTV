@@ -7,6 +7,13 @@
   <updated>2026-12-29T12:00:00Z</updated>
   <subtitle>Every change recorded in the PremiumTV repository: playlist fixes, app releases, and site updates.</subtitle>
   <entry>
+    <title>Pace jmp2.uk probes for its rate limit</title>
+    <id>urn:premiumtv1:changelog:2026-12-29:pace-jmp2-uk-probes-for-its-rate-limit</id>
+    <link href="https://github.com/cgyegcvcecvoc/PremiumTV/blob/main/CHANGELOG.md"/>
+    <updated>2026-12-29T12:00:00Z</updated>
+    <summary>**jmp2.uk probes now wait for the host's limit instead of burning retries.** `scripts/scraper.py` drops jmp2.uk from the 32-connection high-capacity list and paces it to its measured five requests per ten seconds (one request every two seconds, one connection slot). A new host-level cooldown in `HostLimiter` pauses every probe of a host for the Retry-After delay after HTTP 429; `check_channel` and `scripts/link_check.py` both use it and honour Retry-After for retries. Offline tests in `tests/test_scraper.py` and `tests/test_link_check.py` cover the pacing and Retry-After backoff. **Site data r</summary>
+  </entry>
+  <entry>
     <title>Link triage for the 11:06 AM scrape (data only)</title>
     <id>urn:premiumtv1:changelog:2026-12-29:link-triage-for-the-11-06-am-scrape-data-only</id>
     <link href="https://github.com/cgyegcvcecvoc/PremiumTV/blob/main/CHANGELOG.md"/>

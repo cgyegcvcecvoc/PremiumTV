@@ -10,6 +10,11 @@ This GitHub file is the short index. The detailed Doc and the append-only [`play
 > [Atom feed](https://cgyegcvcecvoc.github.io/PremiumTV/data/feed.xml) show it.
 > If the site does not show a change, the generator was not re-run.
 
+## 2026-12-29 — Pace jmp2.uk probes for its rate limit
+
+- **jmp2.uk probes now wait for the host's limit instead of burning retries.** `scripts/scraper.py` drops jmp2.uk from the 32-connection high-capacity list and paces it to its measured five requests per ten seconds (one request every two seconds, one connection slot). A new host-level cooldown in `HostLimiter` pauses every probe of a host for the Retry-After delay after HTTP 429; `check_channel` and `scripts/link_check.py` both use it and honour Retry-After for retries. Offline tests in `tests/test_scraper.py` and `tests/test_link_check.py` cover the pacing and Retry-After backoff.
+- **Site data refreshed.** `python scripts/build_site_data.py` was re-run for this entry.
+
 ## 2026-12-29 — Link triage for the 11:06 AM scrape (data only)
 
 - **The triage sheet matches the 11:06 AM scrape.** Regenerated `playlists/checks/LINK-TRIAGE.md` and `playlists/checks/link-triage.json` for run `20261229T155049Z-3072`: 4,116 confirmed-dead links and 10,715 unverified links, both equal to `playlists/report.json`. No app code or version changed.

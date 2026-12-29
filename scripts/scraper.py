@@ -1392,7 +1392,6 @@ def audit_reference_sources(items: list[dict], issues: list[str]) -> dict[str, d
 # Link checking
 # --------------------------------------------------------------------------- #
 HIGH_CAPACITY_HOSTS = (
-    "jmp2.uk",
     "pluto.tv",
     "cloudfront.net",
     "akamaized.net",
@@ -1403,15 +1402,27 @@ HIGH_CAPACITY_HOSTS = (
     "playlist.xtemus.com",
 )
 
+# Measured host request limits: host suffix -> (requests, window seconds).
+# jmp2.uk answers HTTP 429 with Retry-After: 10 after about five requests
+# (measured by the 2026-12-29 re-probe of run 20261229T155049Z-3072), so pace
+# it to that budget with one connection slot instead of the high-capacity burst.
+HOST_RATE_LIMITS = {
+    "jmp2.uk": (5, 10.0),
+}
+
 
 class HostLimiter:
     """Keep a burst of parallel checks from overwhelming any single host, and fast-fail dead hosts."""
-    def __init__(self, per_host_workers: int):
+    def __init__(self, per_host_workers: int, *, clock=None, sleeper=None):
         self.per_host_workers = max(1, per_host_workers)
+        self._clock = clock or time.monotonic
+        self._sleeper = sleeper or time.sleep
         self._lock = threading.Lock()
         self._semaphores: dict[str, threading.BoundedSemaphore] = {}
         self._consecutive_failures: collections.Counter = collections.Counter()
         self._responses: collections.Counter = collections.Counter()
+        self._next_slot: dict[str, float] = {}
+        self._cooldown_until: dict[str, float] = {}
 
     @staticmethod
     def _host_key(url: str) -> str:
@@ -1419,8 +1430,23 @@ class HostLimiter:
         netloc = parsed.netloc.lower().rsplit("@", 1)[-1]
         return f"{parsed.scheme.lower()}://{netloc}"
 
+    @staticmethod
+    def _host_from_key(key: str) -> str:
+        return key.split("://", 1)[-1].split(":", 1)[0]
+
+    def _rate_limit_for_key(self, key: str) -> tuple[int, float] | None:
+        host = self._host_from_key(key)
+        for suffix, limit in HOST_RATE_LIMITS.items():
+            if host == suffix or host.endswith("." + suffix):
+                return limit
+        return None
+
     def _limit_for_key(self, key: str) -> int:
-        host = key.split("://", 1)[-1].split(":", 1)[0]
+        if self._rate_limit_for_key(key):
+            # A paced host serialises requests and waits for its own slots;
+            # handing it the high-capacity burst would only trigger 429s.
+            return 1
+        host = self._host_from_key(key)
         if any(host == suffix or host.endswith("." + suffix) for suffix in HIGH_CAPACITY_HOSTS):
             return max(self.per_host_workers, 32)
         return self.per_host_workers
@@ -1431,6 +1457,42 @@ class HostLimiter:
             if key not in self._semaphores:
                 self._semaphores[key] = threading.BoundedSemaphore(self._limit_for_key(key))
             return self._semaphores[key]
+
+    def wait_for_slot(self, url: str) -> None:
+        """Wait for this host's paced slot or its Retry-After cooldown.
+
+        A paced host gets one request per ``window / requests`` seconds
+        (jmp2.uk: one every 2 s for its measured five requests per 10 s).
+        ``record_rate_limit`` pauses every probe of the host, not only the
+        request that saw HTTP 429.
+        """
+        key = self._host_key(url)
+        limit = self._rate_limit_for_key(key)
+        interval = (limit[1] / limit[0]) if limit and limit[0] > 0 else 0.0
+        while True:
+            with self._lock:
+                now = self._clock()
+                wait = max(0.0, self._cooldown_until.get(key, 0.0) - now)
+                if wait <= 0.0 and interval:
+                    wait = max(0.0, self._next_slot.get(key, 0.0) - now)
+                if wait <= 0.0:
+                    if interval:
+                        self._next_slot[key] = now + interval
+                    return
+            self._sleeper(wait)
+
+    def record_rate_limit(self, url: str, delay: float) -> None:
+        """Pause every probe of this host for ``delay`` seconds (Retry-After)."""
+        try:
+            seconds = max(0.0, float(delay))
+        except (TypeError, ValueError):
+            return
+        if seconds <= 0.0:
+            return
+        key = self._host_key(url)
+        until = self._clock() + seconds
+        with self._lock:
+            self._cooldown_until[key] = max(self._cooldown_until.get(key, 0.0), until)
 
     def record_response(self, url: str) -> None:
         key = self._host_key(url)
@@ -1487,21 +1549,44 @@ def probe_failure_is_throttled(reason: str) -> bool:
     return any(word in low for word in TRANSIENT_REASON_WORDS)
 
 
-def _retry_delay(error: urllib.error.HTTPError, attempt: int) -> float:
-    retry_after = error.headers.get("Retry-After") if error.headers else None
-    if retry_after:
-        try:
-            return min(10.0, max(0.0, float(retry_after)))
-        except ValueError:
-            try:
-                retry_at = email.utils.parsedate_to_datetime(retry_after)
-                if retry_at.tzinfo is None:
-                    retry_at = retry_at.replace(tzinfo=dt.timezone.utc)
-                seconds = (retry_at - dt.datetime.now(dt.timezone.utc)).total_seconds()
-                return min(10.0, max(0.0, seconds))
-            except (TypeError, ValueError, OverflowError):
-                pass
+MAX_RETRY_AFTER = 10.0
+
+
+def _retry_after_value(headers) -> float | None:
+    """Seconds requested by a Retry-After header (numeric or HTTP date)."""
+    if not headers:
+        return None
+    retry_after = headers.get("Retry-After")
+    if retry_after is None:
+        for name, value in headers.items():
+            if str(name).lower() == "retry-after":
+                retry_after = value
+                break
+    if retry_after is None:
+        return None
+    try:
+        return max(0.0, float(retry_after))
+    except (TypeError, ValueError):
+        pass
+    try:
+        retry_at = email.utils.parsedate_to_datetime(str(retry_after))
+        if retry_at.tzinfo is None:
+            retry_at = retry_at.replace(tzinfo=dt.timezone.utc)
+        return max(0.0, (retry_at - dt.datetime.now(dt.timezone.utc)).total_seconds())
+    except (TypeError, ValueError, OverflowError):
+        return None
+
+
+def retry_delay_for_headers(headers, attempt: int) -> float:
+    """Delay before retrying a transient failure: Retry-After or jittered backoff."""
+    retry_after = _retry_after_value(headers)
+    if retry_after is not None:
+        return min(MAX_RETRY_AFTER, retry_after)
     return _backoff_delay(attempt, cap=8.0)
+
+
+def _retry_delay(error: urllib.error.HTTPError, attempt: int) -> float:
+    return retry_delay_for_headers(getattr(error, "headers", None), attempt)
 
 
 def _classify_stream_body(channel: Channel, body: bytes, content_type: str) -> Channel:
@@ -1901,6 +1986,8 @@ def check_channel(
     attempts = effective_retries + 1
 
     for attempt in range(attempts):
+        if host_limiter:
+            host_limiter.wait_for_slot(channel.url)
         try:
             request = urllib.request.Request(channel.url, headers=headers)
             semaphore = host_limiter.semaphore_for(channel.url) if host_limiter else None
@@ -1935,9 +2022,13 @@ def check_channel(
                 channel.status, channel.reason = "unverified", f"HTTP {code}"
                 return channel
             retryable = code in (408, 425, 429) or code >= 500
-            if retryable and attempt + 1 < attempts:
-                time.sleep(_retry_delay(exc, attempt))
-                continue
+            if retryable:
+                delay = _retry_delay(exc, attempt)
+                if host_limiter:
+                    host_limiter.record_rate_limit(channel.url, delay)
+                if attempt + 1 < attempts:
+                    time.sleep(delay)
+                    continue
             channel.status = "unverified" if retryable else "dead"
             channel.reason = f"HTTP {code}"
             return channel

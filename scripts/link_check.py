@@ -523,6 +523,8 @@ def verify_link(channel: scraper.Channel, timeout: float, retries: int, deep: bo
     attempts = max(0, retries) + 1
     last_error = ""
     for attempt in range(attempts):
+        if host_limiter:
+            host_limiter.wait_for_slot(url)
         semaphore = host_limiter.semaphore_for(url) if host_limiter else None
         if semaphore:
             semaphore.acquire()
@@ -548,10 +550,13 @@ def verify_link(channel: scraper.Channel, timeout: float, retries: int, deep: bo
                 result.update(status="offline", reason=f"HTTP {code}")
                 return result
             last_error = error
+            delay = scraper.retry_delay_for_headers(response.get("headers") or {}, attempt)
             if host_limiter:
+                if code in scraper.TRANSIENT_HTTP_CODES or code >= 500:
+                    host_limiter.record_rate_limit(url, delay)
                 host_limiter.record_connection_failure(url)
             if attempt + 1 < attempts:
-                time.sleep(min(2 ** attempt, 4))
+                time.sleep(delay)
                 continue
             reason = last_error or "no response"
             # A DNS failure or a refused port is a dead host, not a slow one.

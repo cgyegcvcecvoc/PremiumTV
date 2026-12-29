@@ -186,6 +186,72 @@ class SourceFetchRetryTest(unittest.TestCase):
         self.assertIn("attempt 2/3 failed", log_lines)
 
 
+class HostRateLimitTest(unittest.TestCase):
+    """jmp2.uk answers HTTP 429 with Retry-After: 10 after about five requests."""
+
+    class Response:
+        headers = {"Content-Type": "application/vnd.apple.mpegurl"}
+
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *_args):
+            return False
+
+        def read(self, limit=-1):
+            return b"#EXTM3U\n#EXTINF:4,\nseg.ts\n"[:limit]
+
+    def make_limiter(self):
+        clock = [0.0]
+        slept = []
+
+        def sleeper(delay):
+            slept.append(delay)
+            clock[0] += delay
+
+        limiter = scraper.HostLimiter(8, clock=lambda: clock[0], sleeper=sleeper)
+        return limiter, clock, slept
+
+    def test_jmp2_probes_are_paced_to_five_requests_per_ten_seconds(self):
+        limiter, _clock, slept = self.make_limiter()
+        limiter.wait_for_slot("https://jmp2.uk/plu-0.m3u8")
+        for index in range(1, 5):
+            limiter.wait_for_slot(f"https://jmp2.uk/plu-{index}.m3u8")
+        self.assertEqual(slept, [2.0, 2.0, 2.0, 2.0])
+        # The sixth probe waits for its own slot; jmp2.uk is no longer handed
+        # the 32-connection high-capacity burst.
+        limiter.wait_for_slot("https://jmp2.uk/plu-5.m3u8")
+        self.assertEqual(slept, [2.0, 2.0, 2.0, 2.0, 2.0])
+        self.assertEqual(limiter._limit_for_key(limiter._host_key("https://jmp2.uk/plu-0.m3u8")), 1)
+        self.assertEqual(limiter._limit_for_key(limiter._host_key("https://pluto.tv/x")), 32)
+
+    def test_jmp2_429_honours_retry_after_and_retries(self):
+        limiter, clock, slept = self.make_limiter()
+        error = urllib.error.HTTPError(
+            "https://jmp2.uk/plu-1.m3u8", 429, "Too Many Requests",
+            {"Retry-After": "10"}, None,
+        )
+        retry_sleeps = []
+
+        def fake_sleep(delay):
+            retry_sleeps.append(delay)
+            clock[0] += delay
+
+        channel = scraper.Channel("JMP2", "https://jmp2.uk/plu-1.m3u8", "unit")
+        with patch.object(scraper.urllib.request, "urlopen",
+                          side_effect=[error, self.Response()]) as request, \
+             patch.object(scraper.time, "sleep", side_effect=fake_sleep):
+            result = scraper.check_channel(channel, timeout=2, retries=1,
+                                           host_limiter=limiter)
+        self.assertEqual(result.status, "alive", result.reason)
+        self.assertEqual(request.call_count, 2)
+        self.assertEqual(retry_sleeps, [10.0])
+        # The Retry-After cooldown also holds back other jmp2.uk probes.
+        limiter.record_rate_limit("https://jmp2.uk/plu-2.m3u8", 10.0)
+        limiter.wait_for_slot("https://jmp2.uk/plu-2.m3u8")
+        self.assertEqual(slept, [10.0])
+
+
 class ScraperIntegrationTest(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
