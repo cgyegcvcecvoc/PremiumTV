@@ -22,8 +22,8 @@ Daemon will be stopped at the end of the build
 > Task :app:compileDebugJavaWithJavac FROM-CACHE
 > Task :app:preDebugUnitTestBuild UP-TO-DATE
 > Task :app:javaPreCompileDebugUnitTest FROM-CACHE
-> Task :app:bundleDebugClassesToCompileJar
 > Task :app:bundleDebugClassesToRuntimeJar
+> Task :app:bundleDebugClassesToCompileJar
 
 > Task :app:copyRobolectricSdk
 [robolectric] android-all-instrumented-15-robolectric-12650502-i7.jar (199527464 bytes)
@@ -37,8 +37,8 @@ Daemon will be stopped at the end of the build
 > Task :app:generateDebugUnitTestConfig
 > Task :app:processDebugJavaRes
 > Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
-> Task :app:l8DexDesugarLibDebug FROM-CACHE
 > Task :app:compressDebugAssets
+> Task :app:l8DexDesugarLibDebug FROM-CACHE
 > Task :app:desugarDebugFileDependencies FROM-CACHE
 > Task :app:dexBuilderDebug FROM-CACHE
 > Task :app:mergeDebugGlobalSynthetics FROM-CACHE
@@ -48,14 +48,14 @@ Daemon will be stopped at the end of the build
 > Task :app:mergeDebugNativeLibs
 > Task :app:mergeExtDexDebug FROM-CACHE
 > Task :app:mergeLibDexDebug FROM-CACHE
-> Task :app:mergeDebugJavaResource
-> Task :app:validateSigningDebug
-> Task :app:writeDebugAppMetadata
-> Task :app:writeDebugSigningConfigVersions
 
 > Task :app:stripDebugDebugSymbols
 Unable to strip the following libraries, packaging them as they are: libandroidx.graphics.path.so, libffmpegJNI.so.
 
+> Task :app:validateSigningDebug
+> Task :app:writeDebugAppMetadata
+> Task :app:writeDebugSigningConfigVersions
+> Task :app:mergeDebugJavaResource
 > Task :app:mergeProjectDexDebug
 > Task :app:packageDebug
 > Task :app:createDebugApkListingFileRedirect
@@ -64,7 +64,7 @@ Unable to strip the following libraries, packaging them as they are: libandroidx
 > Task :app:compileDebugUnitTestJavaWithJavac NO-SOURCE
 > Task :app:processDebugUnitTestJavaRes
 > Task :app:testDebugUnitTest
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/gradle-1798498343521.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/gradle-1798503577943.json
 
-BUILD SUCCESSFUL in 44s
+BUILD SUCCESSFUL in 32s
 48 actionable tasks: 27 executed, 21 from cache
