@@ -55,6 +55,7 @@ import epg_check  # noqa: E402  (knows which guide URLs this repository publishe
 import legacy_sunset  # noqa: E402  (which USA feed is live and which is pinned)
 import link_check  # noqa: E402
 import scraper  # noqa: E402
+import triage_links  # noqa: E402  (the committed lost-station decisions)
 
 ROOT = Path(__file__).resolve().parent.parent
 GUIDE_HEADER_RE = re.compile(r'x-tvg-url="([^"]*)"')
@@ -434,6 +435,49 @@ def verify_category_shelf(shelf_dir: Path, main_path: Path, usa_path: Path,
             "note": "" if issues else "every shelf file matches the published order"}
 
 
+def verify_restored_decisions(decisions_path: Path, main_path: Path) -> dict:
+    """Every restored triage decision must name a URL in PremiumTV.m3u.
+
+    A restored row says the station was recovered and published. If its
+    ``restored_url`` later falls out of the published playlist - because a
+    scrape dropped it or a replacement was never added - the ledger and the
+    playlist disagree. Catching that here fails the pre-merge check instead
+    of shipping a station that the ledger calls restored but no player sees.
+    """
+    if not decisions_path.is_file():
+        return {"file": relative(decisions_path), "skipped": True, "restored": 0,
+                "missing": [], "issues": [],
+                "note": "no triage decision ledger to check"}
+    rows = [row for row in triage_links.load_decisions(decisions_path)
+            if row.get("decision") == "restored"]
+    published: set[str] = set()
+    if main_path.is_file():
+        channels, _ = scraper.parse_m3u(
+            main_path.read_text(encoding="utf-8", errors="replace"), main_path.name)
+        published = {channel.url.strip() for channel in channels if channel.url}
+    missing: list[dict] = []
+    for row in rows:
+        url = str(row.get("restored_url") or "").strip()
+        if url and url in published:
+            continue
+        missing.append({"key": str(row.get("key") or ""),
+                        "name": str(row.get("name") or ""),
+                        "restored_url": url})
+    issues: list[str] = []
+    if missing:
+        detail = ", ".join(
+            f"{item['key'] or item['name'] or '?'} "
+            f"({'no restored_url' if not item['restored_url'] else item['restored_url']})"
+            for item in missing[:10])
+        more = f" and {len(missing) - 10} more" if len(missing) > 10 else ""
+        issues.append(
+            f"{len(missing)} restored triage decision(s) name a restored_url that is not "
+            f"in {relative(main_path)}: {detail}{more}")
+    return {"file": relative(decisions_path), "skipped": False,
+            "restored": len(rows), "missing": missing, "issues": issues,
+            "note": "" if not issues else "restored decisions must be published"}
+
+
 def epg_source_summary(checks_dir: Path) -> dict:
     """How the last guide check rated the advertised upstream guides."""
     path = checks_dir / "epg-check.json"
@@ -540,6 +584,9 @@ def main(argv=None) -> int:
             shelf_dir, out_dir / "PremiumTV.m3u",
             legacy_sunset.live_usa_path(out_dir.parent),
             allow_missing=not args.require_shelf)
+    restored = verify_restored_decisions(checks_dir / "link-triage-decisions.json",
+                                         out_dir / "PremiumTV.m3u")
+    restored_issues = list(restored.get("issues") or [])
     totals = {
         "playlists": len(reports),
         "entries": sum(item["entries"] for item in reports),
@@ -549,6 +596,7 @@ def main(argv=None) -> int:
         "frozen_legacy_feeds": [relative(path) for path in frozen],
         "shelf_files": len(shelf.get("files") or []),
         "shelf_problems": len(shelf.get("issues") or []),
+        "restored_decisions_missing": len(restored.get("missing") or []),
         "epg_sources": epg_source_summary(checks_dir),
     }
     result = {
@@ -561,6 +609,7 @@ def main(argv=None) -> int:
         "totals": totals,
         "playlists": reports,
         "shelf": shelf,
+        "restored_decisions": restored,
         "quarantine_entries": len(scraper.load_quarantine(
             checks_dir / scraper.QUARANTINE_FILENAME, 7.0) or {}),
     }
@@ -578,6 +627,10 @@ def main(argv=None) -> int:
         f"- **Links published that the deep check called dead:** {totals['dead_links_published']}",
         f"- **Category shelf files:** {totals['shelf_files']} "
         f"({totals['shelf_problems']} problem(s))",
+        (f"- **Restored triage decisions missing from the published playlist:** "
+         f"{len(restored.get('missing') or [])}"
+         if not restored.get("skipped") else
+         "- **Restored triage decisions:** not checked (no decision ledger)"),
         f"- **Curated categories (in the published order):** {', '.join(result['group_order'])}",
         f"- **Maximum guides a header may advertise:** {result['max_header_guides']}",
         "",
@@ -602,7 +655,7 @@ def main(argv=None) -> int:
         )
     lines += ["", "## Problems", ""]
     shelf_issues = list(shelf.get("issues") or [])
-    if violating or shelf_issues:
+    if violating or shelf_issues or restored_issues:
         for item in violating:
             lines.append(f"### `{item['file']}`")
             lines.append("")
@@ -615,9 +668,17 @@ def main(argv=None) -> int:
             lines.append("")
             lines.extend(f"- {issue}" for issue in shelf_issues)
             lines.append("")
+        if restored_issues:
+            lines.append("### Restored triage decisions")
+            lines.append("")
+            lines.extend(f"- {issue}" for issue in restored_issues)
+            for entry in (restored.get("missing") or [])[:20]:
+                lines.append(f"  - {entry['key'] or entry['name']}: "
+                             f"{entry['restored_url'] or 'no restored_url'}")
+            lines.append("")
     else:
-        lines.append("None: every playlist is canonical, in order, and free of links the deep "
-                     "check confirmed dead.")
+        lines.append("None: every playlist is canonical, in order, free of links the deep "
+                     "check confirmed dead, and every restored triage decision is published.")
     lines += ["", "## Category shelf", ""]
     if shelf.get("skipped"):
         lines.append(f"Not checked: {shelf.get('note') or 'no shelf directory'}.")
@@ -690,7 +751,13 @@ def main(argv=None) -> int:
         log(f"[verify] shelf {shelf['dir']}: {len(shelf['files'])} file(s), "
             f"{len(shelf_issues)} problem(s)"
             + ("; " + "; ".join(shelf_issues[:3]) if shelf_issues else ""))
-    if args.strict and (violating or shelf_issues):
+    if restored.get("skipped"):
+        log(f"[verify] restored triage decisions not checked: {restored.get('note')}")
+    else:
+        log(f"[verify] restored triage decisions: {restored['restored']} restored, "
+            f"{len(restored.get('missing') or [])} missing from the published playlist"
+            + ("; " + "; ".join(restored_issues[:3]) if restored_issues else ""))
+    if args.strict and (violating or shelf_issues or restored_issues):
         return 1
     return 0
 

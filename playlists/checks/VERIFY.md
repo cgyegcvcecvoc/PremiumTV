@@ -1,11 +1,12 @@
 # Playlist and guide verification
 
-- **Generated:** 2026-12-29T20:17:55+00:00 UTC
+- **Generated:** 2026-12-29T20:38:47+00:00 UTC
 - **Playlists checked:** 181 (49207 entries)
 - **Playlists with problems:** 0
 - **Playlists with guide-coverage notes:** 90
 - **Links published that the deep check called dead:** 0
 - **Category shelf files:** 220 (0 problem(s))
+- **Restored triage decisions missing from the published playlist:** 0
 - **Curated categories (in the published order):** Sports, Sports Backups, Lifestyle, Lifestyle Backups, Fox Channels, NBC, Cartoons, Cartoons Backups, PBS, PBS Backups, Game Shows, Game Shows Backups, International, International Backups, News, News Backups, Religious, Religious Backups, Music, Music Backups, Entertainment, Entertainment Backups, Movies, Movies Backups, Culture, Culture Backups, Kids, Kids Backups, Documentary, Documentary Backups, Europe, Europe Backups, Asia, Asia Backups, Education, Education Backups, Legislative, Legislative Backups, Business, Business Backups, North America, Africa, A&E Networks, A&E Networks Backups, Family, Series, Series Backups, South America, Comedy, Comedy Backups, Classic TV, United States, United States Backups, Canada, Canada Backups, Weather, Backup, Backup Backups, Andalucía, Australia, Australia Backups, Beachcam, Bonaire, C. Valenciana, Cataluña, DLTV, India, India Backups, Indian Bangla, LᴏᴄᴀʟNᴏᴡ: More Cities, NZ, NZ Backups, Online TV, Reality, Reality Backups, Review, Romance, UK, United Kingdom, United Kingdom Backups, Other, Other Backups
 - **Maximum guides a header may advertise:** 2
 
@@ -197,7 +198,7 @@
 
 ## Problems
 
-None: every playlist is canonical, in order, and free of links the deep check confirmed dead.
+None: every playlist is canonical, in order, free of links the deep check confirmed dead, and every restored triage decision is published.
 
 ## Category shelf
 

@@ -10,6 +10,12 @@ This GitHub file is the short index. The detailed Doc and the append-only [`play
 > [Atom feed](https://cgyegcvcecvoc.github.io/PremiumTV/data/feed.xml) show it.
 > If the site does not show a change, the generator was not re-run.
 
+## 2026-12-29 — Fail the playlist check when a restored link is unpublished
+
+- **Restored triage links must be in the published playlist.** `scripts/verify_playlists.py` now reads `playlists/checks/link-triage-decisions.json` and checks every `restored` decision: its `restored_url` must be in `playlists/PremiumTV.m3u`. A missing or empty `restored_url` is a problem, and `--strict` exits 1. CI and the data workflows already run `python scripts/verify_playlists.py --strict --require-shelf`, so this drift fails before it can merge or publish.
+- **The report and tests cover the check.** `playlists/checks/verify.json` and `playlists/checks/VERIFY.md` now record the restored-decision result (`restored_decisions` and `totals.restored_decisions_missing`). The current ledger has 26 restored decisions and 0 missing. Offline tests in `tests/test_playlist_verification.py` cover a published URL, a missing or empty URL, and the `--strict` failure.
+- **Site data refreshed.** `python3 scripts/build_site_data.py` was re-run for this entry.
+
 ## 2026-12-29 — Audit restored triage decisions against the published playlist
 
 - **Two restored decisions were missing from the published playlist.** A check of all 27 `restored` rows in `playlists/checks/link-triage-decisions.json` found `nrk1|NORWAY` (NRK 1) and `foodnetwork|ITALY` (Food Network) with a `restored_url` absent from `playlists/PremiumTV.m3u`.

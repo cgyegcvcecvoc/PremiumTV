@@ -389,6 +389,100 @@ class VerifyPlaylistTest(unittest.TestCase):
             self.assertIn("curated_categories", payload)
 
 
+class RestoredDecisionDriftTest(unittest.TestCase):
+    """A restored triage decision must name a URL in the published playlist."""
+
+    REPO = "https://raw.githubusercontent.com/o/r/main/EPG/PremiumTV.xml"
+
+    def make_playlist(self, root: Path, url: str = "http://x.test/espn.m3u8") -> Path:
+        main = root / "PremiumTV.m3u"
+        main.write_text("\n".join([
+            f'#EXTM3U x-tvg-url="{self.REPO}"',
+            "# 1 channels - test",
+            '#EXTINF:-1 tvg-id="ESPN.us" group-title="Sports",ESPN (1080p)',
+            url,
+            "",
+        ]), encoding="utf-8")
+        return main
+
+    def write_ledger(self, root: Path, decisions: list[dict]) -> Path:
+        checks = root / "checks"
+        checks.mkdir(parents=True, exist_ok=True)
+        path = checks / "link-triage-decisions.json"
+        path.write_text(json.dumps({"decisions": decisions}), encoding="utf-8")
+        return path
+
+    def test_a_restored_url_in_the_playlist_passes(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            main = self.make_playlist(root)
+            ledger = self.write_ledger(root, [{
+                "key": "espn|USA", "name": "ESPN", "decision": "restored",
+                "restored_url": "http://x.test/espn.m3u8",
+            }])
+            result = verify_playlists.verify_restored_decisions(ledger, main)
+        self.assertFalse(result["skipped"])
+        self.assertEqual(result["restored"], 1)
+        self.assertEqual(result["missing"], [])
+        self.assertEqual(result["issues"], [])
+
+    def test_missing_or_empty_restored_urls_are_reported(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            main = self.make_playlist(root)
+            ledger = self.write_ledger(root, [
+                {"key": "nrk1|NORWAY", "name": "NRK 1", "decision": "restored",
+                 "restored_url": "http://x.test/nrk1.m3u8"},
+                {"key": "ici|CANADA", "name": "ICI", "decision": "restored",
+                 "restored_url": None},
+                {"key": "other|USA", "name": "Other", "decision": "dropped",
+                 "restored_url": "http://x.test/other.m3u8"},
+            ])
+            result = verify_playlists.verify_restored_decisions(ledger, main)
+        self.assertEqual(result["restored"], 2)
+        self.assertEqual([item["key"] for item in result["missing"]],
+                         ["nrk1|NORWAY", "ici|CANADA"])
+        self.assertEqual(result["missing"][1]["restored_url"], "")
+        joined = " | ".join(result["issues"])
+        self.assertIn("2 restored triage decision(s)", joined)
+        self.assertIn("nrk1|NORWAY", joined)
+        self.assertIn("http://x.test/nrk1.m3u8", joined)
+        self.assertIn("ici|CANADA", joined)
+        self.assertIn("no restored_url", joined)
+
+    def test_a_missing_ledger_is_skipped(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            main = self.make_playlist(root)
+            result = verify_playlists.verify_restored_decisions(
+                root / "checks" / "link-triage-decisions.json", main)
+        self.assertTrue(result["skipped"])
+        self.assertEqual(result["issues"], [])
+
+    def test_strict_run_fails_when_a_restored_url_is_unpublished(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "countries").mkdir()
+            self.make_playlist(root)
+            ledger = self.write_ledger(root, [{
+                "key": "espn|USA", "name": "ESPN", "decision": "restored",
+                "restored_url": "http://x.test/espn.m3u8",
+            }])
+            args = ["--out", str(root), "--no-epg-parse", "--strict"]
+            self.assertEqual(verify_playlists.main(args), 0)
+            ledger.write_text(json.dumps({"decisions": [{
+                "key": "nrk1|NORWAY", "name": "NRK 1", "decision": "restored",
+                "restored_url": "http://x.test/unpublished.m3u8",
+            }]}), encoding="utf-8")
+            self.assertEqual(verify_playlists.main(args), 1)
+            payload = json.loads((root / "checks" / "verify.json").read_text(encoding="utf-8"))
+            self.assertEqual(payload["totals"]["restored_decisions_missing"], 1)
+            self.assertEqual(payload["restored_decisions"]["missing"][0]["key"],
+                             "nrk1|NORWAY")
+            self.assertIn("Restored triage decisions",
+                          (root / "checks" / "VERIFY.md").read_text(encoding="utf-8"))
+
+
 class EpgBuildHeaderPatchTest(unittest.TestCase):
     """The guide build patches headers too, and must honour the same allowance."""
 
