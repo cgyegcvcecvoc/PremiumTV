@@ -1258,6 +1258,13 @@ SINGLETON_FOLDS: dict[str, str] = {
     "localnow: relaxation": "Lifestyle",
     "la rioja": "Lifestyle",
     "animals": "Documentary",
+    # The 2026-12-29 deep check left the USA lists with one spare,
+    # "Dog Whisperer with Cesar Millan (Backup 3)", alone in
+    # "Animals & Nature Backups" while its geo-blocked primary sits outside
+    # the USA list. Like the "animals" label above, the lone spare joins
+    # Documentary Backups; in the merged playlist the shelf holds primaries
+    # and spares of its own and is untouched.
+    "animals & nature": "Documentary",
     "environment": "Documentary",
     "crime": "Documentary",
     "history + docs": "Documentary",
@@ -1293,6 +1300,13 @@ SINGLETON_FOLDS: dict[str, str] = {
     "tv celebrities": "Entertainment",
     "asia": "International",
     "oceania": "International",
+    # The 2026-12-29 deep check left one feed, FloRacing 24/7 (filed under
+    # "India" from its IN-country source variant), alone on the India shelf
+    # in the USA-only lists. India files onto its parent region shelf Asia
+    # when that shelf exists there, and onto the Other bucket when it does
+    # not (the USA lists carry no Asia shelf); in the merged playlist the
+    # India shelf holds 150+ channels and is untouched.
+    "india": "Asia",
     # City/region labels that only ever held one stream in the merged playlist:
     # the station broadcasts in Australia or Europe, so it is filed there.
     "adelaide": "Australia",

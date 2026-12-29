@@ -781,6 +781,41 @@ class SingletonCategoryTest(unittest.TestCase):
         self.assertEqual(lone.attrs["group-title"], "International")
         self.assertEqual(spare.attrs["group-title"], "International Backups")
 
+    def test_a_lone_india_channel_files_onto_asia(self):
+        # The 2026-12-29 deep check left FloRacing 24/7 alone on the India
+        # shelf in the USA-only lists: its source variant carries an IN
+        # country, so the merged-playlist grouping files it under India
+        # even in a USA list. A lone India entry files onto the parent
+        # region shelf Asia when that shelf exists; where it does not (the
+        # USA lists carry no Asia shelf) the Other bucket takes it instead,
+        # as in the "Au" test above.
+        lone = channel("FloRacing 24/7", "India")
+        shelves = [channel("NHK World Japan", "Asia"),
+                   channel("Arirang TV", "Asia")]
+        moved = categorize.fold_singleton_groups([lone] + shelves)
+        self.assertEqual([("India", "Asia")], moved)
+        self.assertEqual(lone.attrs["group-title"], "Asia")
+
+    def test_a_lone_animals_and_nature_spare_folds_to_documentary_backups(self):
+        # The same deep check left "Dog Whisperer with Cesar Millan
+        # (Backup 3)" alone in Animals & Nature Backups in the USA lists:
+        # its geo-blocked primary is published outside the USA list, so the
+        # spare is an orphan on a deliberate shelf. It stays a spare and
+        # joins Documentary Backups, like the "animals" label above.
+        spare = channel("Dog Whisperer with Cesar Millan (Backup 3)",
+                        "Animals & Nature Backups")
+        shelves = [channel("Nature Docs", "Documentary"),
+                   channel("Planet Earth", "Documentary"),
+                   channel("Nature Docs (Backup 1)", "Documentary Backups"),
+                   channel("Planet Earth (Backup 1)", "Documentary Backups")]
+        moved = categorize.fold_singleton_groups([spare] + shelves)
+        self.assertEqual([("Animals & Nature Backups",
+                           "Documentary Backups")], moved)
+        self.assertEqual(spare.attrs["group-title"], "Documentary Backups")
+        self.assertTrue(categorize.is_backup_group(spare.attrs["group-title"]))
+        self.assertEqual(spare.name,
+                         "Dog Whisperer with Cesar Millan (Backup 3)")
+
     def test_a_lone_local_now_crime_label_files_onto_drama(self):
         # Local Now's own "Crime & Drama" rail held one channel in the merged
         # playlist: ION Television. It joins the FAST drama shelf instead of

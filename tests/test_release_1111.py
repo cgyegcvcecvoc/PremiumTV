@@ -161,6 +161,8 @@ class AAndEOneCategoryTests(unittest.TestCase):
         # than a fixed channel list: a curated feed whose upstream dies is
         # dropped by the scraper, and the shelf rule is not what broke when
         # Lifetime's own linear feed went quiet in November.
+        sys.path.insert(0, str(ROOT / "scripts"))
+        import categorize
         brands = ("Lifetime", "History Channel", "A&E", "Crime 360", "FYI", "Vice TV",
                   "LMN", "Biography", "Crime & Investigation")
         for path in ("playlists/live/USA.m3u", "playlists/countries/USA.m3u"):
@@ -173,6 +175,15 @@ class AAndEOneCategoryTests(unittest.TestCase):
                             or (" " + brand) in name):
                         continue
                     if re.search(r'group-title="A&E Networks( Backups)?"', line):
+                        continue
+                    # Documentaries that merely use a brand word are other
+                    # broadcasters' channels (categorize.AE_EXCEPTIONS):
+                    # "True History Channel" contains the substring
+                    # " History Channel" but is True History, not A+E's
+                    # History, and belongs on Documentary. The 2026-12-29
+                    # deep check published it in the USA feeds and this
+                    # matcher claimed it for the A&E shelf.
+                    if categorize.AE_EXCEPTIONS.search(name.casefold()):
                         continue
                     # Only the exact A+E-owned brands are claimed; a channel
                     # that merely mentions the word (Lifetime Asia is a separate
