@@ -4,8 +4,15 @@
   <id>https://cgyegcvcecvoc.github.io/PremiumTV/data/feed.xml</id>
   <link rel="self" href="https://cgyegcvcecvoc.github.io/PremiumTV/data/feed.xml"/>
   <link rel="alternate" href="https://github.com/cgyegcvcecvoc/PremiumTV/blob/main/CHANGELOG.md"/>
-  <updated>2026-12-24T12:00:00Z</updated>
+  <updated>2026-12-29T12:00:00Z</updated>
   <subtitle>Every change recorded in the PremiumTV repository: playlist fixes, app releases, and site updates.</subtitle>
+  <entry>
+    <title>Version 1.1.44: Live events fixed</title>
+    <id>urn:premiumtv1:changelog:2026-12-29:version-1-1-44-live-events-fixed</id>
+    <link href="https://github.com/cgyegcvcecvoc/PremiumTV/blob/main/CHANGELOG.md"/>
+    <updated>2026-12-29T12:00:00Z</updated>
+    <summary>**The Live Events schedule was empty on `main` and in the 1.1.43 builds.** `playlists/live-schedule.json` had 0 games, so the web, Android and macOS bundles shipped an empty Live Events tab. A no-op deep-check gate run had erased the refused-fixture list after the gate removed every event entry from the published playlist; the remaining games sat only in the pre-gate pool (`playlists/PremiumTV_all.m3u` and `playlists/sources/doms9-events.m3u`). **The schedule now recovers refused games and keeps them offline.** `scripts/build_live_schedule.py` lists pool-only fixtures as `offline`, and `script</summary>
+  </entry>
   <entry>
     <title>Version 1.1.43: Live events fixed</title>
     <id>urn:premiumtv1:changelog:2026-12-24:version-1-1-43-live-events-fixed</id>

@@ -1,10 +1,23 @@
 "use strict";
 const { test, expect } = require("@playwright/test");
+const fs = require("node:fs");
+const path = require("node:path");
+const vm = require("node:vm");
 // The published channel lineup changes after each scrape. Compare the UI to
 // this build's actual group data instead of pinning a stale scrape's count.
 const channels = require("../../dist/data/channels.json");
 const categories = require("../../dist/data/groups.json");
-const groupCount = categories.length;
+// The built player loads the shared category helper. The grid pins "All
+// Channels" and "Recently Watched" first, then one card per category, with
+// "<Category> Backups" groups folded into their parent (1.1.43).
+const categorySandbox = { window: {} };
+vm.runInNewContext(
+  fs.readFileSync(path.join(__dirname, "../../dist/shared/category-order.js"), "utf8"),
+  categorySandbox,
+);
+const foldedCategories =
+  categorySandbox.window.PremiumCategories.sidebarGroups(categories);
+const groupCount = foldedCategories.length + 2;
 // The channel grid shows one page of results. src/app.js sets state.limit to
 // 60, so a category shows the smaller of its feed count and that page size.
 const PAGE_LIMIT = 60;
@@ -14,7 +27,7 @@ const newsCount = Math.min(
 );
 // Sort "A–Z" the way store.sortGroups does, so the first card is a fact about
 // this build's groups, not the name of one scrape's first category.
-const firstGroupAz = categories
+const firstGroupAz = foldedCategories
   .slice()
   .sort((a, b) => a.name.localeCompare(b.name, undefined, { sensitivity: "base" }))[0]
   .name.replace(/_/g, " ");
@@ -69,14 +82,22 @@ test("library, categories, search, sorting, favorites and history work", async (
   await expect(page.locator(".channel-card")).toHaveCount(1);
   await page.reload();
   await expect(page.locator("#favorite-count")).toHaveText("1");
-  await page.locator('[data-shelf="recent"]:visible').click();
+  // Both the top-bar button and the pinned Recently Watched card own this
+  // marker; the top bar comes first in the DOM.
+  await page.locator('[data-shelf="recent"]:visible').first().click();
   await expect(page.locator(".channel-card")).toHaveCount(1);
   await page.locator("#channel-search").fill("no-such-channel-987654");
   await expect(page.locator("#channel-empty")).toBeVisible();
   await page.locator("#clear-search").click();
   await expect(page.locator(".category-card")).toHaveCount(groupCount);
   await page.locator("#channel-sort").selectOption("az");
-  await expect(page.locator(".category-card").first()).toContainText(
+  await expect(page.locator(".category-card").nth(0)).toContainText(
+    "All Channels",
+  );
+  await expect(page.locator(".category-card").nth(1)).toContainText(
+    "Recently Watched",
+  );
+  await expect(page.locator(".category-card").nth(2)).toContainText(
     firstGroupAz,
   );
   expect(errors).toEqual([]);
@@ -135,7 +156,12 @@ test.describe("live listings with a fixture", () => {
     await expect(page.locator(".category-card").first()).toBeVisible();
     await page.getByRole("tab", { name: "Live events", exact: true }).click();
     await expect(page.locator(".event-card").first()).toBeVisible();
-    await expect(page.locator(".event-status").first()).toContainText(
+    // Offline games from the current lineup can sort ahead of this fixture, so
+    // assert the injected game's own card, not whichever card comes first.
+    // Cards show the teams as "Test A VS Test B", so match one team name.
+    const fixtureCard = page.locator(".event-card", { hasText: "Test A" });
+    await expect(fixtureCard).toBeVisible();
+    await expect(fixtureCard.locator(".event-status")).toContainText(
       "NOT PRE-CHECKED",
     );
     await expect(page.locator("#live-empty")).toBeHidden();
