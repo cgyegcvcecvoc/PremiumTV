@@ -22,13 +22,17 @@
     <display-name>Ecuavisa.ec</display-name>
     <icon src="https://iptv-epg.org/images/MJhnNl3uoZx7j1dZ3fD--dA4hMEnd2ZXhRISBdKhEJgw1_5f4Ql-GznKCtKGYWo7MPQMZ79eRz8JnLyV_-OzzTXQ8wrxzxiRYlZvPwfUktWOIg" />
   </channel>
-  <channel id="LoretoTV.ec@SD">
-    <display-name>Loreto TV (720p)</display-name>
-    <icon src="https://i.imgur.com/3qGSAT3.png" />
-  </channel>
   <channel id="MajestadTelevision.ec@SD">
     <display-name>Majestad Television (720p)</display-name>
     <icon src="https://i.imgur.com/d1GWRnm.png" />
+  </channel>
+  <channel id="MakroDigitalTelevision.ec@SD">
+    <display-name>MakroDigital Television</display-name>
+    <icon src="https://makrodigitaltelevision.com/logo.jpg" />
+  </channel>
+  <channel id="MileniumTvi.ec@SD">
+    <display-name>Milenium Tvi (1080p)</display-name>
+    <icon src="https://i.imgur.com/5aj9LXp.jpeg" />
   </channel>
   <channel id="Nortvision.ec@SD">
     <display-name>Nortvision (720p)</display-name>
@@ -39,10 +43,6 @@
     <display-name>Oromar TV+ (Backup 1)</display-name>
     <icon src="https://oromartv.com/images/OTV400.png" />
   </channel>
-  <channel id="PlanetaChannel.ec@SD">
-    <display-name>Planeta Channel [Not 24/7]</display-name>
-    <icon src="https://i.imgur.com/XyBKaXI.png" />
-  </channel>
   <channel id="RTRTV.ec@SD">
     <display-name>RTRTV (1080p)</display-name>
     <icon src="https://i.imgur.com/dvP2yqB.png" />
@@ -50,10 +50,6 @@
   <channel id="SonoOndaTV.ec@SD">
     <display-name>Sono Onda TV (720p)</display-name>
     <icon src="https://i.imgur.com/HWHeqWY.png" />
-  </channel>
-  <channel id="Sonovision.ec@SD">
-    <display-name>Sonovision (614p)</display-name>
-    <icon src="https://i.imgur.com/W5eOKif.png" />
   </channel>
   <channel id="Telerama.ec@SD">
     <display-name>Telerama (240p) [Not 24/7]</display-name>
@@ -98,21 +94,17 @@
     <display-name>Radio Punto Rojo 89.7 FM Guayaquil (1080p)</display-name>
     <icon src="https://i.imgur.com/x98pulH.png" />
   </channel>
-  <channel id="VosyTV.ec@SD">
-    <display-name>Vos y TV (720p) [Not 24/7]</display-name>
-    <icon src="https://i.imgur.com/294FDCB.png" />
+  <channel id="LoretoTV.ec@SD">
+    <display-name>Loreto TV (720p)</display-name>
+    <icon src="https://i.imgur.com/3qGSAT3.png" />
+  </channel>
+  <channel id="MarcaTV.ec@SD">
+    <display-name>Marca TV (1080p)</display-name>
+    <icon src="https://i.imgur.com/ez1NxwJ.jpg" />
   </channel>
   <channel id="MaxivisionCanal8.ec@SD">
     <display-name>Maxivision Canal 8 (1080p)</display-name>
     <icon src="https://i.imgur.com/rlFAtnO.jpeg" />
-  </channel>
-  <channel id="MileniumTvi.ec@SD">
-    <display-name>Milenium Tvi (1080p)</display-name>
-    <icon src="https://i.imgur.com/5aj9LXp.jpeg" />
-  </channel>
-  <channel id="RTV.ec@SD">
-    <display-name>RTV (Ecuador) (720p) [Not 24/7]</display-name>
-    <icon src="https://i.imgur.com/DzxGHRZ.png" />
   </channel>
   <channel id="CiracuTV.ec@SD">
     <display-name>Ciracu TV (720p) [Not 24/7]</display-name>
@@ -150,30 +142,6 @@
     <display-name>TV Legislativa (1080p) [Not 24/7]</display-name>
     <icon src="https://i.imgur.com/3Y6Lp5l.png" />
   </channel>
-  <programme start="20261228220000 +0000" stop="20261228230000 +0000" channel="EcuadorTV.ec@SD">
-    <title>Dr. 7</title>
-    <category lang="es">Educational</category>
-  </programme>
-  <programme start="20261228230000 +0000" stop="20261229050000 +0000" channel="EcuadorTV.ec@SD">
-    <title>La cocina del chef Bigotes</title>
-    <category lang="es">default</category>
-  </programme>
-  <programme start="20261229050000 +0000" stop="20261229053000 +0000" channel="EcuadorTV.ec@SD">
-    <title>Sexo luego existo</title>
-    <category lang="es">default</category>
-  </programme>
-  <programme start="20261229053000 +0000" stop="20261229063000 +0000" channel="EcuadorTV.ec@SD">
-    <title>Ficción latina</title>
-    <category lang="es">default</category>
-  </programme>
-  <programme start="20261229063000 +0000" stop="20261229070000 +0000" channel="EcuadorTV.ec@SD">
-    <title>Planeta Ciencia</title>
-    <category lang="es">default</category>
-  </programme>
-  <programme start="20261229070000 +0000" stop="20261229080000 +0000" channel="EcuadorTV.ec@SD">
-    <title>Cápsulas Atei</title>
-    <category lang="es">default</category>
-  </programme>
   <programme start="20261229080000 +0000" stop="20261229090000 +0000" channel="EcuadorTV.ec@SD">
     <title>La oveja eléctrica</title>
     <category lang="es">default</category>
@@ -346,17 +314,61 @@
     <title>Dr. 7</title>
     <category lang="es">Educational</category>
   </programme>
-  <programme start="20261228213000 +0000" stop="20261228223000 +0000" channel="Ecuavisa.ec@Quito">
-    <title>Flor salvaje</title>
-    <category lang="es">Soap Opera</category>
-    <rating system="MPAA">TVMA
-    
-      <value>TVMA</value>
-    </rating>
+  <programme start="20261230230000 +0000" stop="20261231050000 +0000" channel="EcuadorTV.ec@SD">
+    <title>La cocina del chef Bigotes</title>
+    <category lang="es">default</category>
   </programme>
-  <programme start="20261228223000 +0000" stop="20261229050000 +0000" channel="Ecuavisa.ec@Quito">
-    <title>La mentira</title>
-    <category lang="es">Drama</category>
+  <programme start="20261231050000 +0000" stop="20261231053000 +0000" channel="EcuadorTV.ec@SD">
+    <title>Sexo luego existo</title>
+    <category lang="es">default</category>
+  </programme>
+  <programme start="20261231053000 +0000" stop="20261231063000 +0000" channel="EcuadorTV.ec@SD">
+    <title>Ficción latina</title>
+    <category lang="es">default</category>
+  </programme>
+  <programme start="20261231063000 +0000" stop="20261231070000 +0000" channel="EcuadorTV.ec@SD">
+    <title>Planeta Ciencia</title>
+    <category lang="es">default</category>
+  </programme>
+  <programme start="20261231070000 +0000" stop="20261231080000 +0000" channel="EcuadorTV.ec@SD">
+    <title>Cápsulas Atei</title>
+    <category lang="es">default</category>
+  </programme>
+  <programme start="20261231080000 +0000" stop="20261231090000 +0000" channel="EcuadorTV.ec@SD">
+    <title>La oveja eléctrica</title>
+    <category lang="es">default</category>
+  </programme>
+  <programme start="20261231090000 +0000" stop="20261231100000 +0000" channel="EcuadorTV.ec@SD">
+    <title>Dr. 7</title>
+    <category lang="es">Educational</category>
+  </programme>
+  <programme start="20261231100000 +0000" stop="20261231110000 +0000" channel="EcuadorTV.ec@SD">
+    <title>Educa TV</title>
+    <category lang="es">default</category>
+  </programme>
+  <programme start="20261231110000 +0000" stop="20261231113000 +0000" channel="EcuadorTV.ec@SD">
+    <title>DW</title>
+    <category lang="es">default</category>
+  </programme>
+  <programme start="20261231113000 +0000" stop="20261231120000 +0000" channel="EcuadorTV.ec@SD">
+    <title>Un café con</title>
+    <category lang="es">default</category>
+  </programme>
+  <programme start="20261231120000 +0000" stop="20261231130000 +0000" channel="EcuadorTV.ec@SD">
+    <title>Noticias 7 matinal</title>
+    <category lang="es">default</category>
+  </programme>
+  <programme start="20261231130000 +0000" stop="20261231140000 +0000" channel="EcuadorTV.ec@SD">
+    <title>Esto Es Ecuador</title>
+    <category lang="es">default</category>
+  </programme>
+  <programme start="20261231140000 +0000" stop="20261231150000 +0000" channel="EcuadorTV.ec@SD">
+    <title>El payaso Plim Plim: Un héroe del corazón</title>
+    <category lang="es">Cartoons</category>
+    <rating system="MPAA">TVY
+    
+      <value>TVY</value>
+    </rating>
   </programme>
   <programme start="20261229050000 +0000" stop="20261229100000 +0000" channel="Ecuavisa.ec@Quito">
     <title>Novela</title>
@@ -474,17 +486,33 @@
       <value>TVMA</value>
     </rating>
   </programme>
-  <programme start="20261228213000 +0000" stop="20261228223000 +0000" channel="Ecuavisa.ec@Guayaquil">
-    <title>Flor salvaje</title>
-    <category lang="es">Soap Opera</category>
-    <rating system="MPAA">TVMA
-    
-      <value>TVMA</value>
-    </rating>
-  </programme>
-  <programme start="20261228223000 +0000" stop="20261229050000 +0000" channel="Ecuavisa.ec@Guayaquil">
+  <programme start="20261230223000 +0000" stop="20261231050000 +0000" channel="Ecuavisa.ec@Quito">
     <title>La mentira</title>
     <category lang="es">Drama</category>
+  </programme>
+  <programme start="20261231050000 +0000" stop="20261231100000 +0000" channel="Ecuavisa.ec@Quito">
+    <title>Novela</title>
+    <category lang="es">default</category>
+  </programme>
+  <programme start="20261231100000 +0000" stop="20261231105000 +0000" channel="Ecuavisa.ec@Quito">
+    <title>Novela</title>
+    <category lang="es">default</category>
+  </programme>
+  <programme start="20261231105000 +0000" stop="20261231115500 +0000" channel="Ecuavisa.ec@Quito">
+    <title>Televistazo en la comunidad</title>
+    <category lang="es">default</category>
+  </programme>
+  <programme start="20261231115500 +0000" stop="20261231123000 +0000" channel="Ecuavisa.ec@Quito">
+    <title>Contacto directo</title>
+    <category lang="es">default</category>
+    <rating system="MPAA">TVPG
+    
+      <value>TVPG</value>
+    </rating>
+  </programme>
+  <programme start="20261231123000 +0000" stop="20261231143000 +0000" channel="Ecuavisa.ec@Quito">
+    <title>Televistazo en la comunidad</title>
+    <category lang="es">default</category>
   </programme>
   <programme start="20261229050000 +0000" stop="20261229100000 +0000" channel="Ecuavisa.ec@Guayaquil">
     <title>Novela</title>
@@ -601,5 +629,33 @@
     
       <value>TVMA</value>
     </rating>
+  </programme>
+  <programme start="20261230223000 +0000" stop="20261231050000 +0000" channel="Ecuavisa.ec@Guayaquil">
+    <title>La mentira</title>
+    <category lang="es">Drama</category>
+  </programme>
+  <programme start="20261231050000 +0000" stop="20261231100000 +0000" channel="Ecuavisa.ec@Guayaquil">
+    <title>Novela</title>
+    <category lang="es">default</category>
+  </programme>
+  <programme start="20261231100000 +0000" stop="20261231105000 +0000" channel="Ecuavisa.ec@Guayaquil">
+    <title>Novela</title>
+    <category lang="es">default</category>
+  </programme>
+  <programme start="20261231105000 +0000" stop="20261231115500 +0000" channel="Ecuavisa.ec@Guayaquil">
+    <title>Televistazo en la comunidad</title>
+    <category lang="es">default</category>
+  </programme>
+  <programme start="20261231115500 +0000" stop="20261231123000 +0000" channel="Ecuavisa.ec@Guayaquil">
+    <title>Contacto directo</title>
+    <category lang="es">default</category>
+    <rating system="MPAA">TVPG
+    
+      <value>TVPG</value>
+    </rating>
+  </programme>
+  <programme start="20261231123000 +0000" stop="20261231143000 +0000" channel="Ecuavisa.ec@Guayaquil">
+    <title>Televistazo en la comunidad</title>
+    <category lang="es">default</category>
   </programme>
 </tv>
