@@ -2,7 +2,7 @@
 
 This audit re-measures every enabled source against the published corpus and
 deep-probes a sample of each source's feeds. It follows the Order A link-triage
-work for issue #210 and the release cut to 1.1.48. No source was added,
+work for issue #210. No source was added,
 demoted or disabled by this pass; the table and the discovery status below are
 the record of what is currently tried, kept and dropped.
 
@@ -86,7 +86,7 @@ does (including `include_groups` / `exclude_groups`) and subtracts its siblings:
 ## New sources tried, kept and dropped
 
 No new source was added in this pass (`sources.json` was last changed
-2026-12-15). The record below covers the discovery candidates and approved
+2026-12-23). The record below covers the discovery candidates and approved
 sources tried since the 2026-12-22 audit, with their latest discovery verdict
 and their status in scrape run `20261230T141443Z-3623`.
 
