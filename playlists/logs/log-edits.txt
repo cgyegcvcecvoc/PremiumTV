@@ -13459,3 +13459,79 @@ ISSUES / ERRORS:
   * 4231 links returned a confirmed failure (see dead details).
   * This run started +25m after its scheduled time (2026-12-29T21:41:00Z); GitHub's scheduler delayed it. The schedule guard (.github/workflows/schedule-guard.yml) now catches up on delayed or dropped slots.
 
+========================================================================================
+RUN ID:       20261230T141443Z-3623
+TIMESTAMP:    2026-12-30 09:45 AM EST (2026-12-30T14:14:43Z -> 2026-12-30T14:45:19Z)
+LABEL / TYPE: 6:23 AM recheck (catch-up +2h 51m) [recheck]
+STATUS:       WARNING (checked=True, duration=1835.42s)
+PLAYLISTS:    working=18391 / unique=31923 (dead=2737, unverified=10795)
+COUNTRIES:    178 country playlists updated in playlists/countries/
+A&E CHANNELS: 230 working / 394 unique (playlists/AE_Channels.m3u)
+LOG EDITS:    +3591 channels added / -3703 channels removed (baseline: PremiumTV_all.m3u)
+ADDED CHANNELS (SAMPLE):
+  + [China] Beijing Satellite TV HD (2160p) (iptv-org) -> http://114.239.70.69:5180/TVOD/play/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%864KHDR
+  + [China] Global Travel Channel (iptv-org) -> http://120.76.248.139/live/bfgd/4200000147.m3u8
+  + [Philippines] GMA TV (576p) (iptv-org) -> http://136.158.97.2:6610/001/2/ch00000090990000001093/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BoLvT86fM74ocVChyFS93HUytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001214&contentid=ch00000000000000001214&videoid=ch00000090990000001093&recommendtype=0&userid=1084724632836&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=FGE3OISG4KGXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO
+  + [Philippines] RPTV (576p) (iptv-org) -> http://136.158.97.2:6610/001/2/ch00000090990000001094/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BplioRPAB6XCf%2FrlkX7xxQZytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001215&contentid=ch00000000000000001215&videoid=ch00000090990000001094&recommendtype=0&userid=1177699247918&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=YBHPP0KWBIFXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO
+  + [Philippines] TV5 (Philippines) (1080p) (iptv-org) -> http://136.239.158.30:6610/001/2/ch00000090990000001088/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2Boh0xOsaoSFLqA0PEh9gVjiytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001213&contentid=ch00000000000000001213&videoid=ch00000090990000001088&recommendtype=0&userid=1150006064464&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=J62NMXIGLTMXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO
+  + [Philippines] Tagalized Movie Channel (576p) (iptv-org) -> http://136.239.159.20:6610/001/2/ch00000090990000001080/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BrHx%2Fyl86rMkFVqtHp1NtQIytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001153&contentid=ch00000000000000001153&videoid=ch00000090990000001080&recommendtype=0&userid=1123674387331&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=OWFM2G9EILPXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO
+  + [Croatia] Doma HD (aria-plus) -> http://188.252.167.222:9981/stream/channelid/1300843533?profile=pass
+  + [Croatia] RTL 2 (aria-plus) -> http://188.252.167.222:9981/stream/channelid/1367283234?profile=pass
+  + [Croatia] RTL Televizija (aria-plus) -> http://188.252.167.222:9981/stream/channelid/1370121079?profile=pass
+  + [Croatia] Nova HD (aria-plus) -> http://188.252.167.222:9981/stream/channelid/1426019979?profile=pass
+  + [Croatia] HRT 4 (aria-plus) -> http://188.252.167.222:9981/stream/channelid/1956094901?profile=pass
+  + [Croatia] RTL Kockica (aria-plus) -> http://188.252.167.222:9981/stream/channelid/352766752?profile=pass
+  + [Croatia] HRT 2 (aria-plus) -> http://188.252.167.222:9981/stream/channelid/462753074?profile=pass
+  + [Croatia] HRT 3 (aria-plus) -> http://188.252.167.222:9981/stream/channelid/578628343?profile=pass
+  + [Croatia] HRT 1 (aria-plus) -> http://188.252.167.222:9981/stream/channelid/966025490?profile=pass
+  + [USA] [Jordan Premier League] Al Buqaa vs Shabab Al Ordon (FAWA) (doms9) -> http://193.47.62.41/hls/JV444.m3u8
+  + [USA] [Iraq Stars League] Al Minaa vs Al Shorta (FAWA) (doms9) -> http://193.47.62.41/hls/JV444A.m3u8
+  + [USA] [Iraq Stars League] Al Naft vs Al Zawraa (FAWA) (doms9) -> http://193.47.62.41/hls/JV444AA.m3u8
+  + [USA] [Darts] Darts PDC World Championship (FAWA) (doms9) -> http://193.47.62.47/hls/F7777.m3u8
+  + [USA] [Tanzania Ligi Kuu Bara] Fountain Gate vs Geita Gold (FAWA) (doms9) -> http://193.47.62.55/hls/JJ777AAA.m3u8
+  + [Lithuania] Go3 Sports Open (aria) -> http://194.76.0.151:1234/stream/allente/go3sportopenlt/master.m3u8
+  + [Lithuania] Go3 Sports 1 (aria) -> http://194.76.0.151:1234/stream/allente/gosport1lt/master.m3u8
+  + [Lithuania] Go3 Sports 2 (aria) -> http://194.76.0.151:1234/stream/allente/gosport2lt/master.m3u8
+  + [Lithuania] Go3 Sports 3 (aria) -> http://194.76.0.151:1234/stream/allente/gosport3lt/master.m3u8
+  + [UK] JimJam MEA (iptv-org) -> http://204.152.198.164:520/stream/pruebas/jimjamme/master.m3u8
+  + [North Korea] Korea Central Television (KCTV) (aria) -> http://204.152.198.164:520/stream/pruebas/kctv/master.m3u8
+  + [USA] Great American Faith & Living (aria-plus) -> http://23.227.132.58:25461/live/cpurvisa122/C1365p2142/235472.m3u8
+  + [USA] MeTV+ (aria-plus) -> http://23.227.132.58:25461/live/cpurvisa122/C1365p2142/235499.m3u8
+  + [USA] Military History (aria-plus) -> http://23.227.132.58:25461/live/cpurvisa122/C1365p2142/235501.m3u8
+  + [China] Chaozhou Comprehensive Channel (iptv-org) -> http://27.41.251.17:1080/hls/503/index.m3u8
+REMOVED CHANNELS (SAMPLE):
+  - [International] 西藏卫视 (previous) -> http://112.27.5.218:9901/tsfile/live/0111_1.m3u8?key=%5Bredacted%5D&playlive=1&authid=0
+  - [International] 江西卫视 (previous) -> http://112.27.5.218:9901/tsfile/live/faacts/0138_1.m3u8?key=%5Bredacted%5D&playlive=1&authid=0
+  - [International] 山西卫视 (previous) -> http://119.39.9.8:9901/tsfile/live/0118_1.m3u8
+  - [USA] [Basketball Euroleague] Real Madrid vs Dubai (FAWA) (previous) -> http://193.47.62.41/hls/DHHHAA.m3u8
+  - [USA] [Portugal Primeira Liga] Benfica vs Sporting Lisbon 1 (FAWA) (previous) -> http://193.47.62.41/hls/K555AAACC.m3u8
+  - [USA] [Hockey World Cup U20] Finland U20 vs USA U20 (FAWA) (previous) -> http://193.47.62.41/hls/K555AACC.m3u8
+  - [USA] [English League One] Reading vs Peterborough (FAWA) (previous) -> http://193.47.62.41/hls/K555AX.m3u8
+  - [USA] [Israel Ligat ha'Al] Ironi Tiberias vs Maccabi Petah Tikva (FAWA) (previous) -> http://193.47.62.41/hls/QQQQAA.m3u8
+  - [USA] [Israel Ligat ha'Al] Kiryat Shmona vs Hapoel Jerusalem (FAWA) (previous) -> http://193.47.62.41/hls/QQQQAAA.m3u8
+  - [USA] [Israel Ligat ha'Al] Hapoel Petah Tikva vs Maccabi Haifa (FAWA) (previous) -> http://193.47.62.41/hls/QQQQAAAA.m3u8
+  - [USA] [Basketball Euroleague] Fenerbahce vs Panathinaikos (FAWA) (previous) -> http://193.47.62.41/hls/QQQQAAAAQ.m3u8
+  - [USA] [MMA Fighting] MMA Oktagon 100 (FAWA) (previous) -> http://193.47.62.41/hls/biii.m3u8
+  - [USA] [NCAA American Football] Oklahoma State vs Clemson (FAWA) (previous) -> http://193.47.62.41/hls/rrrrr.m3u8
+  - [USA] [Darts] Darts PDC World Championship (FAWA) (previous) -> http://193.47.62.47/hls/LTTTAAAAAAQQQQX.m3u8
+  - [USA] [English Championship] Birmingham vs Cardiff City 1 (FAWA) (previous) -> http://193.47.62.50/hls/J222AA.m3u8
+  - [USA] [English Championship] Southampton vs West Ham 1 (FAWA) (previous) -> http://193.47.62.55/hls/L111AA.m3u8
+  - [Bolivia] Bolivision Santa Cruz (1080p) (previous) -> http://200.50.155.180:8010/play/BOLIVISIONHD/index.m3u8
+  - [International] 甘肃卫视 (previous) -> http://218.13.170.98:9901/tsfile/live/0141_1.m3u8
+  - [International] CCTV3 (previous) -> http://222.169.85.8:9901/tsfile/live/0003_1.m3u8?key=%5Bredacted%5D&playlive=1&authid=0
+  - [International] 天津卫视 (previous) -> http://222.169.85.8:9901/tsfile/live/0135_1.m3u8?key=%5Bredacted%5D&playlive=1&authid=0
+  - [International] 江津新闻 (previous) -> http://222.179.155.21:1935/ch1.m3u8?zzhongqd=
+  - [USA] The CW (Mountain Feed) (previous) -> http://38.175.167.27:5004/auto/v2.1
+  - [USA] FOX (Mountain Feed) (previous) -> http://38.175.167.27:5004/auto/v27.1
+  - [USA] CBS (Mountain Feed) (previous) -> http://38.175.167.27:5004/auto/v4.1
+  - [USA] NBC (Mountain Feed) (previous) -> http://38.175.167.27:5004/auto/v9.4
+  - [USA] USA Network (previous) -> http://40.160.24.55/USA_NETWORK/index.m3u8
+  - [Spain] La 1 (previous) -> http://83.33.180.73:9700/stream/newtivify/la1/master.m3u8
+  - [Croatia] Doma HD (previous) -> http://88.207.21.218:9981/stream/channelid/1300843533?profile=pass
+  - [Croatia] RTL 2 (previous) -> http://88.207.21.218:9981/stream/channelid/1367283234?profile=pass
+  - [Croatia] RTL Televizija (previous) -> http://88.207.21.218:9981/stream/channelid/1370121079?profile=pass
+ISSUES / ERRORS:
+  * 10795 links could not be confirmed after retries (see unverified details).
+  * 2737 links returned a confirmed failure (see dead details).
+  * This run started +2h 52m after its scheduled time (2026-12-30T11:23:00Z); GitHub's scheduler delayed it. The schedule guard (.github/workflows/schedule-guard.yml) now catches up on delayed or dropped slots.
+

@@ -177,6 +177,7 @@
     <display-name>RTP Mundo (576p)</display-name>
     <display-name>RTP Mundo (Backup 1)</display-name>
     <display-name>RTP Mundo (Backup 2)</display-name>
+    <display-name>RTP Mundo (Backup 3)</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/RTP_Mundo.svg/1920px-RTP_Mundo.svg.png" />
   </channel>
   <channel id="RTPNoticias.pt">
@@ -246,9 +247,10 @@
     <display-name>V+ TVI (Backup 1)</display-name>
     <icon src="https://i.imgur.com/HHHCHCT.png" />
   </channel>
-  <channel id="KuriakosMusic.pt">
-    <display-name>Kuriakos Music</display-name>
-    <icon src="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/KuriakosMusic.pt.png" />
+  <channel id="KuriakosMusic.pt@SD">
+    <display-name>Kuriakos Music (1080p)</display-name>
+    <display-name>Kuriakos Music (Backup 1)</display-name>
+    <icon src="https://i.imgur.com/Zl40NYi.jpg" />
   </channel>
   <channel id="ONFM.pt@SD">
     <display-name>ON FM (720p)</display-name>
@@ -267,6 +269,13 @@
     <display-name>PT - AXN Movies</display-name>
     <display-name>AXNMovies.pt</display-name>
     <icon src="https://iptv-epg.org/images/vY-CmIuqR6CmZWSiqj2fzT7p08a-j3Vtl4_VXqFGGShlTEyYrHQBm7dohHXKpbiWsu_5_PN1-5EDaDX32RkO8q3xyDqOGTyLKBBAie1q6KIEOixg" />
+  </channel>
+  <channel id="custom.hollywoodhd">
+    <display-name>Hollywood</display-name>
+    <display-name>5951</display-name>
+    <display-name>Hollywood HD</display-name>
+    <display-name>5997</display-name>
+    <icon src="https://epg.pw/media/images/epg/2024/06/08/20240608021622362509_55.png" />
   </channel>
   <channel id="KuriakosCine.pt@SD">
     <display-name>Kuriakos Cine (1080p)</display-name>
@@ -301,16 +310,6 @@
     <display-name>TVI Ficcao (720p)</display-name>
     <icon src="https://cdn.iol.pt/img/logostvi/branco/tvificcao.png" />
   </channel>
-  <programme start="20261230080000 +0000" stop="20261230083000 +0000" channel="FUELTV.pt@EMEA">
-    <title>Built to Shred</title>
-    <sub-title>Busted!</sub-title>
-    <desc>The buses at Zacher's Bus Salvage yard in Harbor City.</desc>
-    <category lang="en">Skateboarding</category>
-    <category lang="en">Bingeworthy</category>
-    <episode-num system="xmltv_ns">3.3.0/1</episode-num>
-    <episode-num system="onscreen">S04E04</episode-num>
-    <date>20120130</date>
-  </programme>
   <programme start="20261230083000 +0000" stop="20261230090000 +0000" channel="FUELTV.pt@EMEA">
     <title>Built to Shred</title>
     <sub-title>Needle in the Hay</sub-title>
@@ -4984,18 +4983,6 @@
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261230073000 +0000" stop="20261230083000 +0000" channel="TVIReality.pt@SD">
-    <title>Big Brother All Stars</title>
-    <sub-title>Big Brother - BB All stars - Direto</sub-title>
-    <desc>Há 26 anos, Portugal parou para assistir à estreia do primeiro reality show do país. Desde então, muitos foram os concorrentes que fizeram história e conquistaram um lugar único na memória do público.Agora, os protagonistas estão de volta.</desc>
-    <category lang="pt">Reality Show</category>
-    <date>2026</date>
-    <icon src="https://iptv-epg.org/images/WwZPZlOWvxElg2WbrdSoYGJr70bcwIqioGcYKIzk6fWxrH5RmyfcbHb5OyJlSD61Ho-29VQrfdrW-uM_zkOJYqJMbojYO31BfT7EgcHBGihYLiV7Hq-KTsEilAhFG_bP8X6KK0zkc6psl4MAzZxVD41Cc95R8Gm7Tt_XOJiKRV1LM6sifePlvIB4YUXQ7x-He65-300YPBAE5X5XPgxO8vc0FIYhkn2w0CPWX7Cb086sNLnz6RgvNx03_pt1mRGNJqg1dZM6dndtel16o92Rou04xl63JR1Eq7A-dOk2bDCs_YLUNIyY8x_bHHs" />
-    <rating system="Imdb">M3
-    
-      <value>M3</value>
-    </rating>
-  </programme>
   <programme start="20261230083000 +0000" stop="20261230100000 +0000" channel="TVIReality.pt@SD">
     <title>Big Brother - Big Brother All stars - Extra</title>
     <sub-title>Big Brother - BB All stars - Extra</sub-title>
@@ -5322,6 +5309,18 @@
     </rating>
   </programme>
   <programme start="20270101134500 +0000" stop="20270101143000 +0000" channel="TVIReality.pt@SD">
+    <title>Big Brother All stars - Gala</title>
+    <sub-title>Big Brother - BB All Stars - Galas</sub-title>
+    <desc>Há 26 anos, Portugal parou para assistir à estreia do primeiro reality show do país. Desde então, muitos foram os concorrentes que fizeram história e conquistaram um lugar único na memória do público.Agora, os protagonistas estão de volta.</desc>
+    <category lang="pt">Entretenimento</category>
+    <date>2026</date>
+    <icon src="https://iptv-epg.org/images/a9Uy1kIZAT-wUmm1Rsfho-s0Wc_lGEDWcg5ESeg0HhnbmIYsYfpISFp3UX7ZWMWwxkhCZeKytmF4xKFChPqPbLgwAFyZhzujDnjQAZg1gKPF1GdoMCjBW61CrYK-an4jo0jpwc5CvgLrjJ85nF6WDghiv5kYiYeuJUaxt-Gm0smlr1MiN2nMkvxBW7ydeJJqrRTMzi3ufKhKq19SPZXpVsDLpvTeEGqo4jVaH9Kl6VU7Xz1oOx65SzjeY5mXgBp9wrirkh2e1ruaofIV0gOzIZMr2UD26leTLtrGu1kxy0LVcq-QA8aJugMY6y4" />
+    <rating system="Imdb">M3
+    
+      <value>M3</value>
+    </rating>
+  </programme>
+  <programme start="20270101143000 +0000" stop="20270101151500 +0000" channel="TVIReality.pt@SD">
     <title>Big Brother All stars - Gala</title>
     <sub-title>Big Brother - BB All Stars - Galas</sub-title>
     <desc>Há 26 anos, Portugal parou para assistir à estreia do primeiro reality show do país. Desde então, muitos foram os concorrentes que fizeram história e conquistaram um lugar único na memória do público.Agora, os protagonistas estão de volta.</desc>
@@ -6520,6 +6519,21 @@
     <category lang="pt">Sociedade e Economia</category>
     <category lang="pt">Documentário</category>
     <episode-num system="onscreen">S1 E4</episode-num>
+    <date>2024</date>
+    <icon src="https://iptv-epg.org/images/z2dqxei4ZmXjG1GBUtzf2g1gLFvwDcHV_So2H-eHxmeAF9s2aMHB6wPL_9rF0qMb-6igp6Yvr7gblmatoqhy8wC9dcMOy9hVZ0_gfRcJYccFQG5yc58tg9qaXB-_OY8K5eHtSJE-GjygDOSyKZcjDz_FhaYSOthzqlbRpu8RX7sUBX-zkaRIx8SqO3QElKLihoILHWJaejjLzzhbLGOtO4rcfLrGqIKVkPaar_SofPVn028bkQ" />
+    <rating system="PT">12
+    
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20270101143000 +0000" stop="20270101150000 +0000" channel="KuriakosTV.pt@SD">
+    <title>Nos Caminhos de Jesus</title>
+    <desc>Em vários episódios, serão revisitados os caminhos que Jesus Cristo percorreu ao longo da sua vida, realçando em cada local, o contexto religioso, político e social da época.</desc>
+    <category lang="pt">Religião</category>
+    <category lang="pt">Arte e cultura</category>
+    <category lang="pt">Sociedade e Economia</category>
+    <category lang="pt">Documentário</category>
+    <episode-num system="onscreen">S1 E5</episode-num>
     <date>2024</date>
     <icon src="https://iptv-epg.org/images/z2dqxei4ZmXjG1GBUtzf2g1gLFvwDcHV_So2H-eHxmeAF9s2aMHB6wPL_9rF0qMb-6igp6Yvr7gblmatoqhy8wC9dcMOy9hVZ0_gfRcJYccFQG5yc58tg9qaXB-_OY8K5eHtSJE-GjygDOSyKZcjDz_FhaYSOthzqlbRpu8RX7sUBX-zkaRIx8SqO3QElKLihoILHWJaejjLzzhbLGOtO4rcfLrGqIKVkPaar_SofPVn028bkQ" />
     <rating system="PT">12
@@ -8929,6 +8943,21 @@
       <value>0</value>
     </rating>
   </programme>
+  <programme start="20270101143000 +0000" stop="20270101163000 +0000" channel="PortoCanal.pt@SD">
+    <title>Tarde Desportiva</title>
+    <sub-title>sex 1-jan, 14:30</sub-title>
+    <desc>A sua dose diária de desporto sem limites. As repetições dos eventos mais marcantes de várias modalidades, condensadas para que possa reviver as vitórias e as emoções que definiram o dia.</desc>
+    <category lang="pt">Magazine de desporto</category>
+    <category lang="pt">Desporto</category>
+    <category lang="pt">Sports</category>
+    <episode-num system="onscreen">S1</episode-num>
+    <date>2026</date>
+    <icon src="https://iptv-epg.org/images/YKptXf8nwZCLe2jZ7swK-vI8EkRifqOvrjwol19XeZrMNz9LzdaxEW8YLR2XHfk0Qc7ktsEthoIdwJORhjv_CGxXQBQbvT2hrlP-vRLFboxcP2fT9a8IgJiZ4Uwxs3us4DRh6-AKO8ec2KilmyaYtyMYLGZhnKfOcdXB5AyAGLt4Y1YO0R3ohSM3Ebb8F1nZbfvTAB6p5jfs-QgJQd-AIrTmjnTU0c3v1KRdH74Jf_yprOVVQQ" />
+    <rating system="PT">12
+    
+      <value>12</value>
+    </rating>
+  </programme>
   <programme start="20261230060000 +0000" stop="20261230100000 +0000" channel="RTP1.pt@HD">
     <title>Bom Dia Portugal</title>
     <sub-title>qua 30-dez, 06:00</sub-title>
@@ -9635,69 +9664,25 @@
       <value>0</value>
     </rating>
   </programme>
-  <programme start="20261230075800 +0000" stop="20261230081100 +0000" channel="RTP2.pt">
-    <title>As Aventuras de Lia</title>
-    <desc>Lia é uma jovem corajosa, astuta e irreverente que vive na Cidade da Névoa, uma cidade medieval. Ao lado dos seus inseparáveis companheiros - um cavaleiro trapalhão, um bobo da corte extravagante com um fantoche falador, e os seus três furões - Lia envolve-se em inúmeras aventuras.[S].</desc>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Infantil</category>
+  <programme start="20270101141500 +0000" stop="20270101151500 +0000" channel="RTP1.pt@HD">
+    <title>A Escrava Isaura</title>
+    <desc>Isaura sugere que Tomásia adote uma criança. Aurora toca piano na festa de Isaura. Geraldo diz a Malvina que a ama. Diogo visita Helena mesmo estando foragido.[S].</desc>
+    <category lang="pt">Telenovela</category>
+    <category lang="pt">Filmes e séries</category>
     <category lang="pt">Série</category>
-    <episode-num system="onscreen">S1 E23</episode-num>
-    <credits>Julien Fournet
+    <episode-num system="onscreen">S1 E139</episode-num>
+    <credits>Jackson Antunes
     
-      <director>Julien Fournet</director>
+      <director>Tiago Santiago</director>
+      <director>Anamaria Nunes</director>
+      <actor>Bianca Rinaldi</actor>
+      <actor>Leopoldo Pacheco</actor>
+      <actor>Theo Becker</actor>
+      <actor>Mayara Magri</actor>
+      <actor>Jackson Antunes</actor>
     </credits>
-    <date>2025</date>
-    <icon src="https://iptv-epg.org/images/2vmZy65-rNO9998gTYKaSVNgsJV5U3GCD7lknz8-lo6TBy3iFZzxWgVoxPMKaxMzR9EHIK0KAAssbXKQskK1UCWwu91899PVhpseI1Y4xe-ktuF7Eeetkhelovlya8hei7oNQiXd6LKIHkqEGUjnQwOTK4nHjMC7XyuI1cTzHt5gsSTUP1JeSaP5tmeovFZySafYvdxZkfIb-JTLsTiX7-A-kZruvIQCHmuvSZet_lvCBIsAsQ" />
-    <rating system="PT">0
-    
-      <value>0</value>
-    </rating>
-  </programme>
-  <programme start="20261230081100 +0000" stop="20261230082000 +0000" channel="RTP2.pt">
-    <title>Radar XS</title>
-    <desc>Radar XS é um telejornal para crianças dos 8 aos 12 anos onde se pretende incentivar o pensamento crítico. Em estúdio vamos juntar a política e a cultura, a economia e o desporto, a ciência e a literatura infantil, a atualidade nacional e internacional numa linguagem simples e objetiva.</desc>
-    <category lang="pt">Programas educativos</category>
-    <category lang="pt">Infantil</category>
-    <episode-num system="onscreen">S9 E46</episode-num>
-    <date>2026</date>
-    <icon src="https://iptv-epg.org/images/hh7hjQT45rLC-W_fzK0XMt2gN7YI2Yfdik_EdHqGMXBWcq2YKdV37HnE20NIGnEdt5cle2C2VTJCWsb7KSRhi0zzdWyGZDjTNqJR0fpkqqQPDOs61DY6yZnGUZs4z35WAN_qe2wwuuqbA6t0bGjHDZfHOr8gBOSNvTiLz9c_cO3FqFyOmtPlkKXLrqkFcfEVbtS7LeHjChM4F1kAazuneWcKPxnifRLldyJapB3xEW8qyZqT3A" />
-    <rating system="PT">0
-    
-      <value>0</value>
-    </rating>
-  </programme>
-  <programme start="20261230082000 +0000" stop="20261230082600 +0000" channel="RTP2.pt">
-    <title>Minúsculo</title>
-    <desc>Imaginem a fusão de um documentário National Geographic com um desenho irresistivelmente humorístico de Tex Avery... Combinando animação CGI e imagens reais, sem diálogo ou comentário, esta série oferece uma visão singular da vida diária dos insetos e uma nova maneira de descobrir a natureza.</desc>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Infantil</category>
-    <category lang="pt">Série</category>
-    <episode-num system="onscreen">S1 E2</episode-num>
-    <credits>Hélène Giraud
-    
-      <director>Thomas Szabo</director>
-      <director>Hélène Giraud</director>
-    </credits>
-    <date>2006</date>
-    <icon src="https://iptv-epg.org/images/9hyERcCJUAhiHl27DcvM9XlDwjngM-f-LKwbnvxdbTaMjwVhsnmtx_IBBp8bwRBd6CF7Cb_udavBLL80NaAGBnfjNYxOqx2klcqE1Afmc-PiQHGLrwL24kKoZgCOo8QC1zcacq9yLn-OqhzP2AvdRakfgo_OwzuGiNvIYD1jwjxDRQYo2jwGN6Sib_x2OZr-9oU12rPoDJqhKx9vDYNvcz1sF5ZWHsG-Xu8s3oA4TN9t0e2kFQ" />
-    <rating system="PT">4
-    
-      <value>4</value>
-    </rating>
-  </programme>
-  <programme start="20261230082600 +0000" stop="20261230083700 +0000" channel="RTP2.pt">
-    <title>As Três Irmãs</title>
-    <desc>Três irmãs, uma bruxa e viagens mágicas no tempo e no espaço: prepara-te para aventuras extraordinárias onde a imaginação não tem limites![S].</desc>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Infantil</category>
-    <category lang="pt">Série</category>
-    <episode-num system="onscreen">S1 E1</episode-num>
-    <credits>Javier Galán
-    
-      <director>Javier Galán</director>
-    </credits>
-    <date>2026</date>
-    <icon src="https://iptv-epg.org/images/lHfhQM_clRCGUp9PUaVR6Ahu6-lQM-lAKip-Tfhes9N8Ah6FrL23WgSo-iFhGnv7hrUlmQOkPfjQDltA2vgEKvzBILJ0LiFLcYBIO9KrZc4n5sjf0q1GthFV-7cnPBtTO9XX6DRRDHO5wkTfT0ss6i3mnWHnOlIdKXQkogWoTk91Qw-CJdhIVJMlnQ7AjXb3F53E6hB96rlbbFcwSosAmJGwss2L_Zw8uowcssvOUB6ZcGCw7w" />
+    <date>2004</date>
+    <icon src="https://iptv-epg.org/images/F_QwwWLoRrmU9lcN4NT2zv0-Q4yPbM6a4VoFaT_YeHDBDCvrg0uOaI02dnSjGgXl--xDeGRpFxscIZU3MoYgc3irZVqsBakpvWPf4PMxwZcA1vYkbfA0zeckCWQqTwswdYXyMaOTHki4hXhkvY81-7dMk2yD6G6dEg8LrRWIOctrE-X8sZ60mLlmQxw0JUiGZSktVifg42G7M5JuJR5mLBEB_vWReMNgUIGBpMKxXOvB0e4YBA" />
     <rating system="PT">12
     
       <value>12</value>
@@ -11571,39 +11556,6 @@
       <value>0</value>
     </rating>
   </programme>
-  <programme start="20261230073000 +0000" stop="20261230083000 +0000" channel="RTPAcores.pt">
-    <title>Sociedade Civil</title>
-    <sub-title>Portugal em 2026</sub-title>
-    <desc>O que mudou em Portugal em 2026? Da política à economia, da habitação ao futuro da sociedade, um ano marcado por desafios e transformações que importa analisar... No próximo Sociedade Civil, fazemos o balanço de Portugal este ano.</desc>
-    <category lang="pt">Talk Show</category>
-    <category lang="pt">Entretenimento</category>
-    <category lang="pt">Série</category>
-    <episode-num system="onscreen">S22 E195</episode-num>
-    <credits>Luís Castro
-    
-      <actor>Luís Castro</actor>
-    </credits>
-    <date>2026</date>
-    <icon src="https://iptv-epg.org/images/oKWQr2sTpZC0Q1V3eu-5YIlRLBl3GzYmJsmsKfpfuYhqwDpJfKxJUqVTIWEjYTS6mQo8Eqv39hFx_C9gh048BkCPcEGLEiwWUpxn5zRpBPZIi7-3AxvqOrYngiRFe93kmrPuAWLf2XyJOZU6ZFDa4B2xQmf1fPasJcstyTUfsCuXfoifxc7F3A8651dx6dHy2xaRKn2wB5SFUgW1VT92tX7_ngizDQOyOijBMPqREAEX5b2MUQ" />
-    <rating system="PT">0
-    
-      <value>0</value>
-    </rating>
-  </programme>
-  <programme start="20261230083000 +0000" stop="20261230084500 +0000" channel="RTPAcores.pt">
-    <title>Zig Zag</title>
-    <desc>A magia e a aventura estão na RTP com o ZIG ZAG. Os desenhos animados e as séries mais divertidas. E também os heróis de sempre para brincar e jogar com as crianças.</desc>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Infantil</category>
-    <category lang="pt">Série</category>
-    <episode-num system="onscreen">S21 E157</episode-num>
-    <date>2018</date>
-    <icon src="https://iptv-epg.org/images/OCTnya3SEYK6aC9ZJfFR7MYJokCQfcQc8HQCcbA3RttuC1OrCz6p-c7F-TytBHbmCuwOxEKUeTaXYbexMdEbhGyX2L1g9JMhTqanHGERYnpaWlM0OBWwr9nOoQfqDFQilB65tdqPun-FiHoQMh3vuvvnxqrDdqoIdiwFg1Jic9dQlpznxDb7ykz7Hbk9Myj988Q9WhCTxnccv59KfzojMan9PD-6L9NgYCwdpy5AQHv8_uBanA" />
-    <rating system="PT">0
-    
-      <value>0</value>
-    </rating>
-  </programme>
   <programme start="20261230084500 +0000" stop="20261230085000 +0000" channel="RTPAcores.pt">
     <title>duARTe: Uma Peça de Arte</title>
     <sub-title>A Noite Estrelada</sub-title>
@@ -13416,6 +13368,45 @@
       <value>0</value>
     </rating>
   </programme>
+  <programme start="20270101141500 +0000" stop="20270101144500 +0000" channel="RTPAfrica.pt">
+    <title>Artes &amp; Espetáculos</title>
+    <desc>A agenda cultural dos países africanos de Língua Oficial Portuguesa. Além de exposições, música, dança, teatro, o Artes &amp; Espetáculos traz-lhe o espaço "Livros d'África". Todas as semanas o escritor moçambicano Nelson Saúte dá-nos a conhecer um livro relacionado com o continente.</desc>
+    <category lang="pt">Cultura</category>
+    <category lang="pt">Arte e cultura</category>
+    <category lang="pt">Sociedade e Economia</category>
+    <category lang="pt">Documentário</category>
+    <episode-num system="onscreen">S15 E1</episode-num>
+    <date>2027</date>
+    <icon src="https://iptv-epg.org/images/selDQLTTOH9N1TT9gjLeF94YjREq-V4w_7AyzTGP4jgq5f8WHQg7DGE4vap0aBKXXLewn0TwCcZIlikI666QRGsSID_krp8HPO8HAFXM1klw5LGoj3prDfeO0Dfb-xIjOZ7SDjQNQ4vGYRusrVHRFrIN2spnqp2SpDSiOudQfXIg-tgmn2tpQm0bfeoiTDomtM9zqRe535SwX7gZxNVijEur35jxS-PF8fqLoW0uYK6ZiFjSAA" />
+    <rating system="PT">0
+    
+      <value>0</value>
+    </rating>
+  </programme>
+  <programme start="20270101144500 +0000" stop="20270101154500 +0000" channel="RTPAfrica.pt">
+    <title>Sinais de Vida</title>
+    <desc>Margarida revela a André que Cândida provavelmente vai ficar com a casa que foi ver e, sem mais nem menos começa a despir-lhe a camisa. André fica surpreendido com a reação, mas aceita com agrado a investida.</desc>
+    <category lang="pt">Drama</category>
+    <category lang="pt">Filmes e séries</category>
+    <category lang="pt">Série</category>
+    <episode-num system="onscreen">S1 E71</episode-num>
+    <credits>Francisco Magalhães
+    
+      <actor>Dalila Carmo</actor>
+      <actor>Joaquim Horta</actor>
+      <actor>São José Correia</actor>
+      <actor>Rosa do Canto</actor>
+      <actor>Álvaro Faria</actor>
+      <actor>Maria Carolina Pacheco</actor>
+      <actor>Francisco Magalhães</actor>
+    </credits>
+    <date>2012</date>
+    <icon src="https://iptv-epg.org/images/VPTzWqJmI4gJMDJS2IilwbCFITXyzg-arGxElCpn1C1VAHRHsorU-L7DEkEBWS4ZFFbqRi-YRBv_CFz921L367ySrm43UqsyC-9EuMo_Cpx72YmH0RotQnaXvpfmtmYby6JvL-j6xLulXsbfxv8sjyhEFqy7fwa_lEEj_lSec3JMxAipM-mO7DNvH4Q4_mF6X447LNrpn9zpI08m3kd4CHdSD2GEw41YanaXyU6nRTfS0aF-Hw" />
+    <rating system="PT">12
+    
+      <value>12</value>
+    </rating>
+  </programme>
   <programme start="20261230063000 +0000" stop="20261230170000 +0000" channel="RTPMadeira.pt">
     <title>RTP Notícias (RTP Madeira)</title>
     <sub-title>Emissão em Simultâneo Com RTP Notícias</sub-title>
@@ -13682,29 +13673,6 @@
     <rating system="PT">0
     
       <value>0</value>
-    </rating>
-  </programme>
-  <programme start="20261230074200 +0000" stop="20261230082600 +0000" channel="RTPMemoria.pt">
-    <title>Primeiro Amor</title>
-    <desc>A história de grandes amores, com todos os seus conflitos e contradições.</desc>
-    <category lang="pt">Telenovela</category>
-    <category lang="pt">Filmes e séries</category>
-    <category lang="pt">Série</category>
-    <episode-num system="onscreen">S1 E30</episode-num>
-    <credits>Vera Alves
-    
-      <director>Lourenço de Mello</director>
-      <director>Álvaro Fugulin</director>
-      <actor>André Gago</actor>
-      <actor>Rita Alagão</actor>
-      <actor>António Aldeia</actor>
-      <actor>Vera Alves</actor>
-    </credits>
-    <date>1995</date>
-    <icon src="https://iptv-epg.org/images/7jytJ4wgVHw-JD7O1JG9-0naaqkTaV8gNttSJx5HkmcWgorbXIKf4E9Yv0z_4J7fFwjByxA2RbU07aAiZU4ifLmh7MPltY5jjybo10vZjWJJp93_4SeER9JjtHyru7GAPBclnamDmXtWO1P3NxzMbVWfoBAIgwa1LkKzRfVfe2tfk0vri5VRGPsm3nFhrQQ0AGBmT0ORQYL2KZX2mJBi_pdP9I78YdAUJF_HlykXc9yR1lXqLw" />
-    <rating system="PT">12
-    
-      <value>12</value>
     </rating>
   </programme>
   <programme start="20261230082600 +0000" stop="20261230091400 +0000" channel="RTPMemoria.pt">
@@ -15469,43 +15437,6 @@
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261230073000 +0000" stop="20261230083000 +0000" channel="RTP3.pt">
-    <title>Bom Dia Portugal</title>
-    <sub-title>qua 30-dez, 07:30</sub-title>
-    <desc>O Bom Dia Portugal é um programa de informação apresentado por João Tomé de Carvalho e Carla Trafaria. Todos os dias, o Bom Dia Portugal dedica espaços específicos às notícias da atualidade nacional e internacional, desporto, meteorologia, trânsito e economia.</desc>
-    <category lang="pt">Notícias</category>
-    <episode-num system="onscreen">S1</episode-num>
-    <credits>Carla Trafaria
-    
-      <actor>João Tomé de Carvalho</actor>
-      <actor>Carla Trafaria</actor>
-    </credits>
-    <date>2026</date>
-    <icon src="https://iptv-epg.org/images/eaLOrhT1-UqF6sVs1nmNSwycLYVdpkCwsYCDt2nrUc_qBcIwN6h1scggCwrd9cKzOUB8nyRJNLVA_LDFvHPNMtfOjB_pWxkSqW0p8Q60MuVm354YGrkm5gW13LeRCanVNLunF643-qmw97d8TeaAtgHspZit5bSxeSc_LbDvmeq6gIkJjlV1TrtfHT2dXS68cf50jL9gK4vvVY_Iqs3pLf6vJANvJGkewGGPB-kfwFrfrTY4vw" />
-    <rating system="PT">0
-    
-      <value>0</value>
-    </rating>
-  </programme>
-  <programme start="20261230083000 +0000" stop="20261230083500 +0000" channel="RTP3.pt">
-    <title>Mundo Automóvel</title>
-    <sub-title>qua 30-dez, 08:30</sub-title>
-    <desc>Mundo Automóvel destaca os temas de grande atualidade: automóveis alternativos, segurança, tecnologia, design e concepts assim como o lançamento dos novos modelos nos mercados nacional e internacional.</desc>
-    <category lang="pt">Magazine de desporto</category>
-    <category lang="pt">Desporto</category>
-    <category lang="pt">Sports</category>
-    <episode-num system="onscreen">S1</episode-num>
-    <credits>Jorge Pêgo
-    
-      <actor>Jorge Pêgo</actor>
-    </credits>
-    <date>2026</date>
-    <icon src="https://iptv-epg.org/images/RZ9pjX3QMA6WbQommwcAqKk7isIue-pcTKyLVj8nEcHy6EYD_le02nDAepalG8pWZAmF-p4x6RzJob3dspAx0xxO940jI6HdmsRfgouUZbEWVMjZY7yuD_hO7eDY7YrWfY-us_v6LChcUTR7BI7VRADFhFDi2zGg17_xmng6nnmTzp2lPegv-KXFvhr9fofPleOCIQLFiFfbks0Ib_pRrSnFud4emHRnke47e3VxoqiWPj6vXg" />
-    <rating system="PT">0
-    
-      <value>0</value>
-    </rating>
-  </programme>
   <programme start="20261230083500 +0000" stop="20261230092500 +0000" channel="RTP3.pt">
     <title>Bom Dia Portugal</title>
     <sub-title>qua 30-dez, 08:35</sub-title>
@@ -16968,6 +16899,37 @@
       <value>12</value>
     </rating>
   </programme>
+  <programme start="20270101142000 +0000" stop="20270101143500 +0000" channel="RTP3.pt">
+    <title>Notícias de África</title>
+    <sub-title>sex 1-jan, 14:20</sub-title>
+    <desc>Síntese com atualização da informação no continente africano.</desc>
+    <category lang="pt">Notícias</category>
+    <episode-num system="onscreen">S1</episode-num>
+    <credits>Maurício José
+    
+      <actor>Maurício José</actor>
+    </credits>
+    <date>2026</date>
+    <icon src="https://iptv-epg.org/images/1UuvGyT3Bii0Zp3OCj6aXgSZxR89wLI-0JPcUG4XtBxr4q6wGFab68hQy-oHGO_ruuGRXiHSZjToITRSorda7blu85s4BERTkUq1QZjWOT4AUT_kEgOBxnyHpiOs7gt2J0ihH3Y1X_YazC4JWoleaTMScqKqXzJ0UvUjZ4vduOpNyIU81H-HCfL30nTK2pwL64BoIkTm5gM8Kk3_bSPWNr3DT_8gk6KS1kE5AtgMeVEIgQLMqg" />
+    <rating system="PT">0
+    
+      <value>0</value>
+    </rating>
+  </programme>
+  <programme start="20270101143500 +0000" stop="20270101150000 +0000" channel="RTP3.pt">
+    <title>Esta Língua Que Nos Une - Compacto</title>
+    <sub-title>Compacto</sub-title>
+    <desc>A origem das palavras e curiosidade da língua portuguesa.</desc>
+    <category lang="pt">Magazine de notícias</category>
+    <category lang="pt">Notícias</category>
+    <episode-num system="onscreen">S2 E51</episode-num>
+    <date>2026</date>
+    <icon src="https://iptv-epg.org/images/SrdDSC6lSox_w-cgYiNsr7SYDDTj4nHwhb0U5uodJPRyvQNJsUVfwLc7efu6XY5SiFl_67y_XdXIaADVm2VWjRVg3RMFsSYOrFYTQ0We7w9h_AprMqcCG8dQCdLan0g9zIIHIHUgKvUex8PVUXGUKqRsiw4b6nl1KEYnbMPvosqPjUexqXo-FPhpAwieH4jnK_JczlqvvP3SyIbnadB2BSeU1z7y_atZlI1lZnX-E--yiVPPvg" />
+    <rating system="PT">0
+    
+      <value>0</value>
+    </rating>
+  </programme>
   <programme start="20261230061500 +0000" stop="20261230095000 +0000" channel="TVI.pt@SD">
     <title>Diário da Manhã</title>
     <sub-title>qua 30-dez, 06:15</sub-title>
@@ -17752,6 +17714,31 @@
       <value>12</value>
     </rating>
   </programme>
+  <programme start="20270101141500 +0000" stop="20270101195500 +0000" channel="TVI.pt@SD">
+    <title>Ano Novo Vida Nova</title>
+    <sub-title>sex 1-jan, 14:15</sub-title>
+    <desc>Com o Ano Novo, vem sempre uma nova esperança! E se fosse possível mudar para melhor, a vida de alguém num só dia? Dia 1 de Janeiro estamos juntos, para mudar vidas de forma surpreendente. Durante todo o dia, queremos que nos faça companhia!</desc>
+    <category lang="pt">Talk Show</category>
+    <category lang="pt">Entretenimento</category>
+    <category lang="pt">Série</category>
+    <episode-num system="onscreen">S1</episode-num>
+    <credits>Maria Botelho Moniz
+    
+      <actor>Iva Domingues</actor>
+      <actor>Idevor Mendonça</actor>
+      <actor>João Patrício</actor>
+      <actor>Pedro Granger</actor>
+      <actor>Maria Cerqueira Gomes</actor>
+      <actor>Cláudio Ramos</actor>
+      <actor>Maria Botelho Moniz</actor>
+    </credits>
+    <date>2027</date>
+    <icon src="https://iptv-epg.org/images/0X1w6-_nMAeVGiazlJUUNTc27GeyLnDtWPaJ9CGyqv7n4w9UXznUAxzFdCrt6FHgVYYIP5ICOEHpA7M2LIBweyUQDiKlCxek2L0TobDTvL947zdrJX9riEFAX008VDAQoenWhhEx557vtsV9xOD_B_09x34TKIhUtFb2gbY_e4i3OUQjBJ7lDZ5FTVWFam0eQIuKWYgjc0UU0tZ3DAyA5Y8zQoXgZ04OyG93pagPGvD1qQURjQ" />
+    <rating system="PT">12
+    
+      <value>12</value>
+    </rating>
+  </programme>
   <programme start="20261230075100 +0000" stop="20261230115100 +0000" channel="TVIFiccao.pt">
     <title>Inspetor Max</title>
     <desc>A série centra-se no dia a dia do inspetor da polícia judiciária, Jorge Mendes e do seu colega, cão polícia, Max. Além de ser uma peça fundamental para a resolução de crimes, Max é um elemento fundamental da família de Jorge.</desc>
@@ -18157,25 +18144,6 @@
     <rating system="Imdb">M3
     
       <value>M3</value>
-    </rating>
-  </programme>
-  <programme start="20261230074000 +0000" stop="20261230083500 +0000" channel="Canal11.pt">
-    <title>Cândido On Tour - Melhores Momentos</title>
-    <sub-title>12ª Parte</sub-title>
-    <desc>Cândido Costa dá a volta a Portugal em busca das melhores histórias e dos protagonistas mais carismáticos do futebol nacional. Uma viagem imperdível por todos os campeonatos, na companhia de treinadores, jogadores e adeptos com o mesmo denominador comum: a paixão pelo futebol.</desc>
-    <category lang="pt">Magazine de desporto</category>
-    <category lang="pt">Desporto</category>
-    <category lang="pt">Sports</category>
-    <episode-num system="onscreen">S1 E12</episode-num>
-    <credits>Cândido Costa
-    
-      <actor>Cândido Costa</actor>
-    </credits>
-    <date>2024</date>
-    <icon src="https://iptv-epg.org/images/-GzudUdg8vD0zoIOXMxxXrLlzMV9Wfw9XrBNnV2h7q6Sc178_6UCm8u5KfeH-BzTqpGXA0BzHv8Uc2rxL1SD9PnyLETr3_sEb-ra-QON12LmHU2ZfSuR45f-o6And3_KQeEs-_2MNjegXtN308sJPLdUICirySWwjJ0LEQ7xmfTdzzKfIrtz86jgVAnhIhBs84eLsgTJ-AB8N-ZRwTGXpi08mG3g23k6tz_ry-A1gwdcc6cBpQ" />
-    <rating system="PT">12
-    
-      <value>12</value>
     </rating>
   </programme>
   <programme start="20261230083500 +0000" stop="20261230093000 +0000" channel="Canal11.pt">
@@ -18981,29 +18949,6 @@
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261230064400 +0000" stop="20261230081300 +0000" channel="AXNMovies.pt@SD">
-    <title>Ace Ventura - Detective Animal</title>
-    <sub-title>Detective Animal</sub-title>
-    <desc>Ele é o melhor que existe. Na verdade, ele é o único que existe! Ace Ventura, o "detetive animal.</desc>
-    <category lang="pt">Comédia</category>
-    <category lang="pt">Filmes e séries</category>
-    <category lang="pt">Filme</category>
-    <credits>Noble Willingham
-    
-      <director>Tom Shadyac</director>
-      <actor>Jim Carrey</actor>
-      <actor>Courteney Cox</actor>
-      <actor>Sean Young</actor>
-      <actor>Tone Loc</actor>
-      <actor>Noble Willingham</actor>
-    </credits>
-    <date>1994</date>
-    <icon src="https://iptv-epg.org/images/nvS-d-2YsSSifeV_TE_CDHSjm6URg6zZqPttQoDKGCfHry7kk3CmjekEuiiHaa1O5iF-Bb__oIbVI_sSpCc9hoIj55tDjDniMshH5p9HU5EXobN_g---qRErGP-V0UZ0jT5-8vaJp_llTDd3NoZOwdzrzc6QjU30ctV_Praq7iRxrBobOdKj0lXgoero38hovriMwT5BWTlJL_I1M4g-ryuIwhg37S3J8_vkRd-j1n78VZ_dOw" />
-    <rating system="PT">12
-    
-      <value>12</value>
-    </rating>
-  </programme>
   <programme start="20261230081300 +0000" stop="20261230095000 +0000" channel="AXNMovies.pt@SD">
     <title>Percy Jackson e o Mar dos Monstros</title>
     <desc>Para salvar o mundo, Percy e os amigos têm de encontrar o fantástico Velo de Ouro. Embarcando numa traiçoeira odisseia pelas desconhecidas águas do Mar dos Monstros, vão enfrentar criaturas aterradoras, um exército de zombies e o derradeiro Diabo.</desc>
@@ -19653,6 +19598,190 @@
     
       <value>12</value>
     </rating>
+  </programme>
+  <programme start="20261230080000 +0000" stop="20261230093500 +0000" channel="custom.hollywoodhd">
+    <title>х/ф 10 дней с Сантой</title>
+    <desc>Карло, Джулия и трое их детей отправляются в Швецию на рождественские каникулы. По пути они случайно сбивают на машине странного человека, одетого как Санта-Клаус, и решают подвезти его до ближайшего города. Но у незнакомца свои планы на то, как провести это Рождество, и отделаться от него теперь не так-то просто. Реж.: Алессандро Дженовези. В ролях: Фабио Де Луиджи, Валентина Лодовини, Диего Абат</desc>
+    <date>20261230</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261230093500 +0000" stop="20261230111000 +0000" channel="custom.hollywoodhd">
+    <title>х/ф Мармелад</title>
+    <desc>Недавно оказавшийся в тюрьме Барон заводит дружбу с сокамерником, за плечами которого немало побегов. Теперь они вместе вынашивают план побега, а Барон вспоминает историю о том, как он встретил Мармелад, любовь всей своей жизни, и их план – ограбить банк, чтобы обеспечить нормальный уход для больной матери Барона и дать себе шанс долгой совместной жизни, о которой они всегда мечтали. Реж: Кейр О’Д</desc>
+    <date>20261230</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261230111000 +0000" stop="20261230112500 +0000" channel="custom.hollywoodhd">
+    <title>Новости Голливуда</title>
+    <desc>Свежие события американской киноиндустрии и мира шоу-бизнеса: главные премьеры и ожидаемые проекты, новости съемок, решения крупных студий, фестивальные события, кассовые результаты и изменения в карьерах популярных исполнителей. В центре внимания – самые обсуждаемые происшествия, творческие планы и тенденции, которые определяют развитие экранной индустрии</desc>
+    <date>20261230</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261230112500 +0000" stop="20261230132000 +0000" channel="custom.hollywoodhd">
+    <title>х/ф Планета Ка-Пэкс</title>
+    <desc>Марк Пауэлл – психиатр Манхэттенского психиатрического института, который успешно лечит своих пациентов. К нему попадает странный человек, который появился на вокзале из ниоткуда и утверждает, что прилетел с планеты Ка-Пэкс. Для Марка работа в институте скорее рутина, поэтому на своего нового пациента он смотрит с профессиональной мягкостью психиатра: мало ли пришельцев среди больных. Но скоро его</desc>
+    <date>20261230</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261230132000 +0000" stop="20261230145000 +0000" channel="custom.hollywoodhd">
+    <title>х/ф Бесчестный</title>
+    <desc>В надежде искупить прошлые грехи убийца Нэйтан похищает экстрасенса. Только вот одна проблема: ясновидец – мошенник, готовый использовать похищение, чтобы пробиться на телевидение и стать знаменитостью. Он уверен, что это поможет ему заработать большие деньги и прославиться. Реж: Тревор Уайт. В ролях: Эми Мэдиган, Эд Харрис, Джоанн Фроггатт, Клифтон Коллинз мл., Аманда Крю, Рич Соммер, Майкл Мосли</desc>
+    <date>20261230</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261230145000 +0000" stop="20261230162500 +0000" channel="custom.hollywoodhd">
+    <title>х/ф Рождество в замке</title>
+    <desc>Три сестры владеют замком Шекспира, исторической достопримечательностью маленького городка, но коррумпированный директор банка положил глаз на замок и решил его отнять. Девушкам надо придумать, как спасти замок, что будет довольно нелегко, учитывая, что одна из них влюбляется в банкира, занимающегося делом их дома. Реж.: Джейсон Хадсон. В ролях: Кинси Ли Редмонд, Джастен Джонс, Сара МакГуайр, Джеф</desc>
+    <date>20261230</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261230162500 +0000" stop="20261230180000 +0000" channel="custom.hollywoodhd">
+    <title>х/ф Рождественский переполох</title>
+    <desc>Все с нетерпением ждут Рождества, но владелец крупного рекламного агентства Роберт, к сожалению, столкнулся с неприятностью. Из-за технического сбоя были утеряны все документы компании, и у него остается всего несколько дней, чтобы исправить ситуацию, ведь на кону – его карьера. Он обращается за помощью к актрисе Ноэль, которая осталась без работы по его вине. Роберт предлагает ей роль в новом про</desc>
+    <date>20261230</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261230180000 +0000" stop="20261230192000 +0000" channel="custom.hollywoodhd">
+    <title>х/ф Рождество на Карибах</title>
+    <desc>Театральный критик Рэйчел уже готовилась сказать заветное «да», когда прямо во время свадебной церемонии от нее сбежал жених. Погоревав, она пакует чемоданы и собирается на Карибы: не пропадать же медовому месяцу, который уже оплачен. А чтобы не скучать одной, Рэйчел берет с собой двух лучших подруг – Аманду и Ребекку. В роскошном отеле под ярким солнцем невеста понемногу приходит в себя. Вскоре ж</desc>
+    <date>20261230</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261230192000 +0000" stop="20261230205000 +0000" channel="custom.hollywoodhd">
+    <title>х/ф Хоть раз в жизни</title>
+    <desc>Они живут в сердце музыкального мира, в Нью-Йорке. Дэн – легенда шоу-бизнеса и бывший глава музыкального лейбла. Грета – музыкант и бывшая девушка рок-звезды. Но люди бывшими и оказываются для того, чтобы начать все сначала. Случайная встреча с Гретой дает Дэну новый шанс. Они решают вместе записать альбом. У них нет ни денег, ни профессиональных музыкантов, но все это не важно, потому что Грета и</desc>
+    <date>20261230</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261230205000 +0000" stop="20261230223000 +0000" channel="custom.hollywoodhd">
+    <title>х/ф Галопом к мечте</title>
+    <desc>Джоди мечтает ездить на лошади, но на пути к ее мечте стоят бедность и проблемы со здоровьем. Бриджитт ни в чем не знает отказа, она участвует в конных соревнованиях и унижает соперниц. После травмы она попадает в больницу, где в тот же момент проходит курс лечения Джоди. Между девочками завязывается настоящая дружба, которая изменяет судьбы обоих. Реж: Шон Веллинг. В ролях: Эва Иго, Алексис Арнол</desc>
+    <date>20261230</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261230223000 +0000" stop="20261231000500 +0000" channel="custom.hollywoodhd">
+    <title>х/ф Пенелопа</title>
+    <desc>Восемнадцатилетняя Пенелопа Уилхерн – представительница древнего аристократического рода. Многие годы бедняжка вынуждена жить с родителями в огромном особняке и прятать лицо от окружающих: над ней тяготеет семейное проклятие. Вместо носа у девушки – свиной пятачок, который пропадет только тогда, когда юноша благородных кровей по-настоящему полюбит Пенелопу и женится на ней. Реж: Марк Палански. В р</desc>
+    <date>20261230</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261231000500 +0000" stop="20261231014500 +0000" channel="custom.hollywoodhd">
+    <title>х/ф Война Богов: Бессмертные</title>
+    <desc>Одержимый жаждой власти, царь Гиперион хочет уничтожить род людской и низвергнуть богов. С помощью эпирского лука, сделанного руками бога войны Ареса, он освобождает Титанов от тысячелетнего заточения в горах Тартара. Боги бессильны противостоять безумному царю. Единственная надежда на спасение – герой Тесей, который вступает в неравную войну с Титанами. Боги Олимпа во главе с самим Зевсом, пророч</desc>
+    <date>20261231</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261231014500 +0000" stop="20261231032000 +0000" channel="custom.hollywoodhd">
+    <title>х/ф Сила стихии</title>
+    <desc>В продуктовом магазине возникает конфликт, который привлекает внимание местных полицейских, ведя их к дому, где они обнаруживают упрямого пенсионера Рэя, с трудом покидающего уютное кресло. Лишь когда Кардийо добивается согласия соседа эвакуироваться, в дом врывается вооруженная банда грабителей, навострившая лыжи на легкую добычу. Реж: Майкл Полиш. В ролях: Мэл Гибсон, Кейт Босворт, Стефани Кайо,</desc>
+    <date>20261231</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261231032000 +0000" stop="20261231050000 +0000" channel="custom.hollywoodhd">
+    <title>х/ф Любите Куперов</title>
+    <desc>Большая семья Куперов готовится собраться в родовом поместье, чтобы в очередной раз отметить Рождество. Однако общение с любимыми родственниками ни у кого не вызывает особого восторга. Каждый норовит придумать ловкую отговорку и увернуться. Для старших Куперов этот рождественский ужин станет последним – они трепещут перед объявлением о своем разводе после сорока лет совместной жизни. Их дочь не хо</desc>
+    <date>20261231</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261231050000 +0000" stop="20261231062500 +0000" channel="custom.hollywoodhd">
+    <title>х/ф Хоть раз в жизни</title>
+    <desc>Они живут в сердце музыкального мира, в Нью-Йорке. Дэн – легенда шоу-бизнеса и бывший глава музыкального лейбла. Грета – музыкант и бывшая девушка рок-звезды. Но люди бывшими и оказываются для того, чтобы начать все сначала. Случайная встреча с Гретой дает Дэну новый шанс. Они решают вместе записать альбом. У них нет ни денег, ни профессиональных музыкантов, но все это не важно, потому что Грета и</desc>
+    <date>20261231</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261231062500 +0000" stop="20261231080000 +0000" channel="custom.hollywoodhd">
+    <title>х/ф Пенелопа</title>
+    <desc>Восемнадцатилетняя Пенелопа Уилхерн – представительница древнего аристократического рода. Многие годы бедняжка вынуждена жить с родителями в огромном особняке и прятать лицо от окружающих: над ней тяготеет семейное проклятие. Вместо носа у девушки – свиной пятачок, который пропадет только тогда, когда юноша благородных кровей по-настоящему полюбит Пенелопу и женится на ней. Реж: Марк Палански. В р</desc>
+    <date>20261231</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261231080000 +0000" stop="20261231094500 +0000" channel="custom.hollywoodhd">
+    <title>х/ф Галопом к мечте</title>
+    <desc>Джоди мечтает ездить на лошади, но на пути к ее мечте стоят бедность и проблемы со здоровьем. Бриджитт ни в чем не знает отказа, она участвует в конных соревнованиях и унижает соперниц. После травмы она попадает в больницу, где в тот же момент проходит курс лечения Джоди. Между девочками завязывается настоящая дружба, которая изменяет судьбы обоих. Реж: Шон Веллинг. В ролях: Эва Иго, Алексис Арнол</desc>
+    <date>20261231</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261231094500 +0000" stop="20261231112000 +0000" channel="custom.hollywoodhd">
+    <title>х/ф Война Богов: Бессмертные</title>
+    <desc>Одержимый жаждой власти, царь Гиперион хочет уничтожить род людской и низвергнуть богов. С помощью эпирского лука, сделанного руками бога войны Ареса, он освобождает Титанов от тысячелетнего заточения в горах Тартара. Боги бессильны противостоять безумному царю. Единственная надежда на спасение – герой Тесей, который вступает в неравную войну с Титанами. Боги Олимпа во главе с самим Зевсом, пророч</desc>
+    <date>20261231</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261231112000 +0000" stop="20261231125000 +0000" channel="custom.hollywoodhd">
+    <title>х/ф Неудержимые 4</title>
+    <desc>Неудержимые несут потери: Барни Росс выбывает из строя, а Ли Кристмас отстранен от будущих операций. В команду набирают новых бойцов и отправляют возмещать ущерб. Но и они терпят поражение и попадают в плен. Теперь Ли Кристмас должен в одиночку пробраться в логово противника и освободить команду, попутно предотвратив глобальную катастрофу. Только так можно спасти мир и восстановить репутацию Неуде</desc>
+    <date>20261231</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261231125000 +0000" stop="20261231142500 +0000" channel="custom.hollywoodhd">
+    <title>х/ф 10 дней с Сантой</title>
+    <desc>Карло, Джулия и трое их детей отправляются в Швецию на рождественские каникулы. По пути они случайно сбивают на машине странного человека, одетого как Санта-Клаус, и решают подвезти его до ближайшего города. Но у незнакомца свои планы на то, как провести это Рождество, и отделаться от него теперь не так-то просто. Реж.: Алессандро Дженовези. В ролях: Фабио Де Луиджи, Валентина Лодовини, Диего Абат</desc>
+    <date>20261231</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261231142500 +0000" stop="20261231144000 +0000" channel="custom.hollywoodhd">
+    <title>Новости Голливуда</title>
+    <desc>Свежие события американской киноиндустрии и мира шоу-бизнеса: главные премьеры и ожидаемые проекты, новости съемок, решения крупных студий, фестивальные события, кассовые результаты и изменения в карьерах популярных исполнителей. В центре внимания – самые обсуждаемые происшествия, творческие планы и тенденции, которые определяют развитие экранной индустрии</desc>
+    <date>20261231</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261231144000 +0000" stop="20261231161000 +0000" channel="custom.hollywoodhd">
+    <title>х/ф Шпион по соседству</title>
+    <desc>В Бобе Хо трудно заподозрить секретного агента, который в состоянии обезвредить террориста и даже целые Империи Зла, он выглядит так неуклюже, что все соседи над ним смеются. Они считают, что самое сложное задание для него – посидеть с соседскими ребятишками, пока мама в отъезде. Это и впрямь оказывается невыносимо. «Шпионить легко, с детьми сидеть трудно», – жалуется Боб коллеге. Чтобы справиться</desc>
+    <date>20261231</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261231161000 +0000" stop="20270101000000 +0000" channel="custom.hollywoodhd">
+    <title>х/ф Сила стихии</title>
+    <desc>В продуктовом магазине возникает конфликт, который привлекает внимание местных полицейских, ведя их к дому, где они обнаруживают упрямого пенсионера Рэя, с трудом покидающего уютное кресло. Лишь когда Кардийо добивается согласия соседа эвакуироваться, в дом врывается вооруженная банда грабителей, навострившая лыжи на легкую добычу. Реж: Майкл Полиш. В ролях: Мэл Гибсон, Кейт Босворт, Стефани Кайо,</desc>
+    <date>20261231</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
   <programme start="20261230055800 +0000" stop="20261230095500 +0000" channel="CNNPortugal.pt@SD">
     <title>Novo Dia</title>
