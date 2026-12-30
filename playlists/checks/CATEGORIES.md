@@ -1,24 +1,24 @@
 # Category and guide audit
 
-- **Rebuilt:** 2026-12-29 22:38 UTC (2026-12-29 05:38 PM EST)
-- **Channels in the main playlist:** 22082
-- **Channels in the category files:** 22046 (groups smaller than 3 stay in the main playlist only)
-- **With guide data:** 6380 (28.9%)
+- **Rebuilt:** 2026-12-30 14:12 UTC (2026-12-30 09:12 AM EST)
+- **Channels in the main playlist:** 22070
+- **Channels in the category files:** 22034 (groups smaller than 3 stay in the main playlist only)
+- **With guide data:** 6430 (29.2%)
 - **Categories:** 159 groups (63 backup groups)
 
 ## Published category order
 
 | # | Category | Channels | With guide |
 |---|---|---:|---:|
-| 1 | Sports | 720 | 242 |
-| 2 | Sports Backups | 397 | 233 |
+| 1 | Sports | 708 | 231 |
+| 2 | Sports Backups | 397 | 236 |
 | 3 | Lifestyle | 642 | 196 |
 | 4 | Lifestyle Backups | 320 | 200 |
 | 5 | Fox Channels | 104 | 26 |
 | 6 | Fox Channels Backups | 33 | 33 |
 | 7 | CBS | 75 | 20 |
 | 8 | CBS Backups | 66 | 66 |
-| 9 | NBC | 136 | 45 |
+| 9 | NBC | 136 | 46 |
 | 10 | NBC Backups | 43 | 32 |
 | 11 | NBC Sports Channels | 6 | 4 |
 | 12 | NBC Sports Channels Backups | 6 | 6 |
@@ -28,33 +28,33 @@
 | 16 | PBS Backups | 38 | 27 |
 | 17 | Game Shows | 49 | 22 |
 | 18 | Game Shows Backups | 90 | 64 |
-| 19 | International | 3661 | 374 |
+| 19 | International | 3661 | 400 |
 | 20 | International Backups | 501 | 143 |
-| 21 | News | 1152 | 318 |
-| 22 | News Backups | 509 | 299 |
-| 23 | United States | 997 | 353 |
-| 24 | United States Backups | 619 | 348 |
-| 25 | Music | 970 | 176 |
-| 26 | Music Backups | 363 | 186 |
-| 27 | Movies | 948 | 226 |
+| 21 | News | 1152 | 319 |
+| 22 | News Backups | 509 | 301 |
+| 23 | United States | 997 | 358 |
+| 24 | United States Backups | 619 | 350 |
+| 25 | Music | 970 | 180 |
+| 26 | Music Backups | 363 | 187 |
+| 27 | Movies | 948 | 229 |
 | 28 | Movies Backups | 488 | 300 |
-| 29 | Entertainment | 802 | 191 |
+| 29 | Entertainment | 802 | 193 |
 | 30 | Entertainment Backups | 382 | 190 |
 | 31 | Religious | 596 | 77 |
 | 32 | Religious Backups | 103 | 25 |
-| 33 | Documentary | 411 | 135 |
-| 34 | Documentary Backups | 224 | 129 |
-| 35 | Canada | 342 | 39 |
+| 33 | Documentary | 411 | 136 |
+| 34 | Documentary Backups | 224 | 130 |
+| 35 | Canada | 342 | 43 |
 | 36 | Canada Backups | 187 | 19 |
 | 37 | United Kingdom | 298 | 15 |
 | 38 | United Kingdom Backups | 127 | 7 |
-| 39 | Kids | 292 | 84 |
+| 39 | Kids | 292 | 85 |
 | 40 | Kids Backups | 136 | 80 |
-| 41 | Europe | 270 | 63 |
+| 41 | Europe | 270 | 64 |
 | 42 | Europe Backups | 10 | 3 |
-| 43 | Asia | 242 | 57 |
+| 43 | Asia | 242 | 62 |
 | 44 | Asia Backups | 5 | 0 |
-| 45 | Australia | 228 | 23 |
+| 45 | Australia | 228 | 24 |
 | 46 | Australia Backups | 95 | 48 |
 | 47 | Series | 220 | 69 |
 | 48 | Series Backups | 218 | 188 |
@@ -88,8 +88,8 @@
 | 76 | Andalucía Backups | 4 | 0 |
 | 77 | En Español | 33 | 24 |
 | 78 | En Español Backups | 20 | 13 |
-| 79 | Local TV | 33 | 4 |
-| 80 | Local TV Backups | 5 | 4 |
+| 79 | Local TV | 33 | 3 |
+| 80 | Local TV Backups | 5 | 3 |
 | 81 | Family | 28 | 14 |
 | 82 | Family Backups | 11 | 11 |
 | 83 | FI | 22 | 0 |
@@ -107,7 +107,7 @@
 | 95 | Drama | 16 | 16 |
 | 96 | Drama Backups | 22 | 22 |
 | 97 | C. Valenciana | 15 | 1 |
-| 98 | Crime | 14 | 8 |
+| 98 | Crime | 14 | 7 |
 | 99 | Crime Backups | 18 | 13 |
 | 100 | Musicales | 13 | 0 |
 | 101 | Online TV | 13 | 0 |
@@ -174,18 +174,14 @@
 
 | Playlist | Channels | Groups | Backups |
 |---|---:|---:|---:|
-| [`PremiumTV.m3u`](../PremiumTV.m3u) | 22082 | 177 | 6100 |
+| [`PremiumTV.m3u`](../PremiumTV.m3u) | 22070 | 177 | 6100 |
 | [`Priority_Channels.m3u`](../Priority_Channels.m3u) | 24 | 9 | 11 |
 
 ## Guide matching
 
 | Match | Channels |
 |---|---:|
-| already declared in the guide | 22031 (99.7%) |
-| matched on the base id (feed qualifier dropped) | 1 (0.0%) |
-| matched on the display name | 11 (0.0%) |
-| matched on a looser spelling of the name | 1 (0.0%) |
-| no guide entry (upstream publishes no schedule for it) | 62 (0.3%) |
+| already declared in the guide | 22094 (100.0%) |
 
 ## Channels with no schedule yet
 

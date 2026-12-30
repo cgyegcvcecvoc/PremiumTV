@@ -1,93 +1,140 @@
 {
   "schema": 1,
-  "generated_utc": "2026-12-29T14:56:06Z",
-  "entries": 10,
-  "fixtures": 7,
-  "non_fixture_entries": 3,
-  "non_fixture_working": 3,
-  "non_fixture_dropped": 0,
-  "working_entries": 8,
-  "published_entries": 8,
-  "published_fixtures": 5,
-  "refused_fixtures": 2,
-  "dropped_entries": 2,
+  "generated_utc": "2026-12-30T14:09:52Z",
+  "entries": 12,
+  "fixtures": 10,
+  "non_fixture_entries": 2,
+  "non_fixture_working": 0,
+  "non_fixture_dropped": 2,
+  "working_entries": 0,
+  "published_entries": 0,
+  "published_fixtures": 0,
+  "refused_fixtures": 10,
+  "dropped_entries": 12,
   "dropped_403": 0,
-  "dropped_404": 2,
+  "dropped_404": 12,
   "dropped_other": 0,
   "dropped_retired": 0,
   "status_counts": {
-    "offline": 2,
-    "working": 8
+    "offline": 12
   },
   "refused": [
     {
-      "key": "soccer|albukiryah|alnajma",
-      "title": "Al Bukiryah vs. Al Najma",
+      "key": "collegefootball|eastcarolinapirates|southcarolinagamecocks",
+      "title": "East Carolina Pirates vs. South Carolina Gamecocks",
+      "sport": "College Football",
+      "entries": 1
+    },
+    {
+      "key": "collegefootball|clemsontigers|oklahomastatecowboys",
+      "title": "Oklahoma State Cowboys vs. Clemson Tigers",
+      "sport": "College Football",
+      "entries": 1
+    },
+    {
+      "key": "collegefootball|eastcarolina|southcarolina",
+      "title": "South Carolina vs. East Carolina",
+      "sport": "College Football",
+      "entries": 1
+    },
+    {
+      "key": "eng2|southampton|westhamunited",
+      "title": "West Ham United vs. Southampton",
+      "sport": "ENG 2",
+      "entries": 1
+    },
+    {
+      "key": "hockeyworldcupu20|finlandu20|usau20",
+      "title": "Finland U20 vs. USA U20",
+      "sport": "Hockey World Cup U20",
+      "entries": 1
+    },
+    {
+      "key": "soccer|benfica|sportingcp",
+      "title": "Benfica vs. Sporting CP",
       "sport": "Soccer",
       "entries": 1
     },
     {
-      "key": "soccer|alokhdood|alorubah",
-      "title": "Al Okhdood vs. Al Orubah",
+      "key": "collegefootball|clemson|oklahomastate",
+      "title": "Oklahoma State vs. Clemson",
+      "sport": "College Football",
+      "entries": 1
+    },
+    {
+      "key": "por1|benfica|sportingcp",
+      "title": "Sporting CP vs. Benfica",
+      "sport": "POR 1",
+      "entries": 1
+    },
+    {
+      "key": "soccer|benfica|sportinglisbon",
+      "title": "Benfica vs. Sporting Lisbon",
       "sport": "Soccer",
+      "entries": 1
+    },
+    {
+      "key": "worldjunioricehockeychampionships|finlandu20|usau20",
+      "title": "Finland U20 vs. USA U20",
+      "sport": "World Junior Ice Hockey Championships",
       "entries": 1
     }
   ],
   "fixtures_detail": [
     {
-      "key": "soccer|ceramicacleopatra|elgaish",
-      "title": "El Gaish vs. Ceramica Cleopatra",
-      "sport": "Soccer",
-      "entries": 1,
-      "working": 1,
-      "refused": false,
-      "feeds": [
-        {
-          "name": "[Egypt Premier League] El Gaish vs Ceramica Cleopatra (FAWA)",
-          "url": "http://193.47.62.41/hls/HEEEE.m3u8",
-          "sha256": "8ad3f474fc074f09c805393a00617ac665a0926783cf0f1f5735bcbff85fc328",
-          "status": "working",
-          "outcome": "working",
-          "http_status": 200,
-          "reason": "hls, segment ok (65536 bytes)",
-          "segment_ok": true,
-          "kind": "hls-media"
-        }
-      ]
-    },
-    {
-      "key": "soccer|asyutpetroleum|wadidegla",
-      "title": "Wadi Degla vs. Asyut Petroleum",
-      "sport": "Soccer",
-      "entries": 1,
-      "working": 1,
-      "refused": false,
-      "feeds": [
-        {
-          "name": "[Egypt Premier League] Wadi Degla vs Asyut Petroleum (FAWA)",
-          "url": "http://193.47.62.41/hls/HEEEEA.m3u8",
-          "sha256": "f0d702789f5f5cd052fc23d4536e77aebe70e3c64d70959ed5e8e681d6a75507",
-          "status": "working",
-          "outcome": "working",
-          "http_status": 200,
-          "reason": "hls, segment ok (65536 bytes)",
-          "segment_ok": true,
-          "kind": "hls-media"
-        }
-      ]
-    },
-    {
-      "key": "soccer|albukiryah|alnajma",
-      "title": "Al Bukiryah vs. Al Najma",
-      "sport": "Soccer",
+      "key": "collegefootball|eastcarolinapirates|southcarolinagamecocks",
+      "title": "East Carolina Pirates vs. South Carolina Gamecocks",
+      "sport": "College Football",
       "entries": 1,
       "working": 0,
       "refused": true,
       "feeds": [
         {
-          "name": "[Saudi Division 1] Al Bukiryah vs Al Najma (FAWA)",
-          "url": "http://193.47.62.41/hls/DJJJ.m3u8",
-          "sha256": "d92f9ac15823df1e3155ae1ab8c261961e92eee763d362375fa852908363cd1f",
+          "name": "[CFB] East Carolina Pirates vs South Carolina Gamecocks | English (STRMGATE)",
+          "url": "https://edge2.candyshop.st/live3/tv401874424/index.m3u8?st=pelP1UOVWDFvnG3v6UY_ew&e=1798590607",
+          "sha256": "f18e50d58c6b203938df71323fc8584852d7ce2a9892e73d999c3cbcdffb9fbf",
+          "status": "offline",
+          "outcome": "dropped_404",
+          "http_status": 410,
+          "reason": "HTTP 410",
+          "segment_ok": null,
+          "kind": ""
+        }
+      ]
+    },
+    {
+      "key": "collegefootball|clemsontigers|oklahomastatecowboys",
+      "title": "Oklahoma State Cowboys vs. Clemson Tigers",
+      "sport": "College Football",
+      "entries": 1,
+      "working": 0,
+      "refused": true,
+      "feeds": [
+        {
+          "name": "[CFB] Oklahoma State Cowboys vs Clemson Tigers | English (STRMGATE)",
+          "url": "https://edge.candyshop.st/live3/tv401874425/index.m3u8?st=EHg3UEhMQJFknkm3iWV9mQ&e=1798592406",
+          "sha256": "56d6006fe5122cce418fae650d88bdfbb9afeca04696da424b5de325e38b05b1",
+          "status": "offline",
+          "outcome": "dropped_404",
+          "http_status": 410,
+          "reason": "HTTP 410",
+          "segment_ok": null,
+          "kind": ""
+        }
+      ]
+    },
+    {
+      "key": "collegefootball|eastcarolina|southcarolina",
+      "title": "South Carolina vs. East Carolina",
+      "sport": "College Football",
+      "entries": 1,
+      "working": 0,
+      "refused": true,
+      "feeds": [
+        {
+          "name": "[CFB] South Carolina vs East Carolina (iSTRMEAST)",
+          "url": "https://chatgpt.hereisman.net/playlist/63598/load-playlist",
+          "sha256": "a22837a21aa8db4aff1100f5cc90b5ce21f6c6a674a84bc63514ffd3338b9b95",
           "status": "offline",
           "outcome": "dropped_404",
           "http_status": 404,
@@ -98,17 +145,38 @@
       ]
     },
     {
-      "key": "soccer|alokhdood|alorubah",
-      "title": "Al Okhdood vs. Al Orubah",
-      "sport": "Soccer",
+      "key": "eng2|southampton|westhamunited",
+      "title": "West Ham United vs. Southampton",
+      "sport": "ENG 2",
       "entries": 1,
       "working": 0,
       "refused": true,
       "feeds": [
         {
-          "name": "[Saudi Division 1] Al Okhdood vs Al Orubah (FAWA)",
-          "url": "http://193.47.62.41/hls/DJJJA.m3u8",
-          "sha256": "422f9b1890e4828797c178ddca40772622e82378424876b1f030ecc3d0392683",
+          "name": "[ENG 2] West Ham United vs Southampton | English (STRMGATE)",
+          "url": "https://edge2.candyshop.st/live3/tv401879670/index.m3u8?st=l7VzduyVSltNZdI58yqaZw&e=1798585205",
+          "sha256": "4c29208305650d2f1c838d4ac067e4547095f3c050775da66e63cb0baf69f2c3",
+          "status": "offline",
+          "outcome": "dropped_404",
+          "http_status": 410,
+          "reason": "HTTP 410",
+          "segment_ok": null,
+          "kind": ""
+        }
+      ]
+    },
+    {
+      "key": "hockeyworldcupu20|finlandu20|usau20",
+      "title": "Finland U20 vs. USA U20",
+      "sport": "Hockey World Cup U20",
+      "entries": 1,
+      "working": 0,
+      "refused": true,
+      "feeds": [
+        {
+          "name": "[Hockey World Cup U20] Finland U20 vs USA U20 (FAWA)",
+          "url": "http://193.47.62.41/hls/K555AACC.m3u8",
+          "sha256": "ee1e67abebe825cc8919b78ecfc5b3777186e483e60a6ca65c3d6994dd254da5",
           "status": "offline",
           "outcome": "dropped_404",
           "http_status": 404,
@@ -119,126 +187,177 @@
       ]
     },
     {
-      "key": "soccer|kagerasugar|pamba",
-      "title": "Kagera Sugar vs. Pamba",
+      "key": "soccer|benfica|sportingcp",
+      "title": "Benfica vs. Sporting CP",
       "sport": "Soccer",
       "entries": 1,
-      "working": 1,
-      "refused": false,
+      "working": 0,
+      "refused": true,
       "feeds": [
         {
-          "name": "[Tanzania Ligi Kuu Bara] Kagera Sugar vs Pamba (FAWA)",
-          "url": "http://193.47.62.41/hls/HEEEEAAA.m3u8",
-          "sha256": "eab96e6e5adbacae602807adc5c3ee06ad84f49dd4ff094aa8d6b2eabb390eb4",
-          "status": "working",
-          "outcome": "working",
-          "http_status": 200,
-          "reason": "hls, segment ok (65536 bytes)",
-          "segment_ok": true,
-          "kind": "hls-media"
+          "name": "[Liga Portugal Betclic] Benfica vs Sporting CP (iSTRMEAST)",
+          "url": "https://chatgpt.hereisman.net/playlist/63612/load-playlist-multi",
+          "sha256": "49082d9704ea4a9a1047b4820f8dcc2ae966d1ba3b9a5a1a9526cd531192bb7d",
+          "status": "offline",
+          "outcome": "dropped_404",
+          "http_status": 404,
+          "reason": "HTTP 404",
+          "segment_ok": null,
+          "kind": ""
         }
       ]
     },
     {
-      "key": "uaeleague|alnasr|alsharjah",
-      "title": "Al Sharjah vs. Al Nasr",
-      "sport": "UAE League",
+      "key": "collegefootball|clemson|oklahomastate",
+      "title": "Oklahoma State vs. Clemson",
+      "sport": "College Football",
       "entries": 1,
-      "working": 1,
-      "refused": false,
+      "working": 0,
+      "refused": true,
       "feeds": [
         {
-          "name": "[UAE League] Al Sharjah vs Al Nasr (FAWA)",
-          "url": "http://193.47.62.41/hls/DJJJAA.m3u8",
-          "sha256": "c26d664a14ba4c53e377f535fb75cc072d334cc7170f6baa894f1d6de55e7c21",
-          "status": "working",
-          "outcome": "working",
-          "http_status": 200,
-          "reason": "hls, segment ok (17484 bytes)",
-          "segment_ok": true,
-          "kind": "hls-media"
+          "name": "[NCAA American Football] Oklahoma State vs Clemson (FAWA)",
+          "url": "http://193.47.62.41/hls/rrrrr.m3u8",
+          "sha256": "3f3536efebb5d5b16049d8fd84f9a7795463ab511d080c5af55ea43ef0b95b4a",
+          "status": "offline",
+          "outcome": "dropped_404",
+          "http_status": 404,
+          "reason": "HTTP 404",
+          "segment_ok": null,
+          "kind": ""
         }
       ]
     },
     {
-      "key": "uaeleague|khorfakkan|unitedfc",
-      "title": "United FC vs. Khorfakkan",
-      "sport": "UAE League",
+      "key": "por1|benfica|sportingcp",
+      "title": "Sporting CP vs. Benfica",
+      "sport": "POR 1",
       "entries": 1,
-      "working": 1,
-      "refused": false,
+      "working": 0,
+      "refused": true,
       "feeds": [
         {
-          "name": "[UAE League] United FC vs Khorfakkan (FAWA)",
-          "url": "http://193.47.62.41/hls/DJJJAAA.m3u8",
-          "sha256": "b634a4bc4be11c87e877cf877c14486075c3b4bc69b3b5ffb6f0d95b4a2f6741",
-          "status": "working",
-          "outcome": "working",
-          "http_status": 200,
-          "reason": "hls, segment ok (17296 bytes)",
-          "segment_ok": true,
-          "kind": "hls-media"
+          "name": "[POR 1] Sporting CP vs Benfica | English (STRMGATE)",
+          "url": "https://edge2.candyshop.st/live3/tv401885350/index.m3u8?st=cixXdqkU_1SX7D8h08CaLg&e=1798587005",
+          "sha256": "eceef801b5d0d6801a7683569d874c3f4eead48c2e8891f65bc6d9d81da3ec35",
+          "status": "offline",
+          "outcome": "dropped_404",
+          "http_status": 410,
+          "reason": "HTTP 410",
+          "segment_ok": null,
+          "kind": ""
+        }
+      ]
+    },
+    {
+      "key": "soccer|benfica|sportinglisbon",
+      "title": "Benfica vs. Sporting Lisbon",
+      "sport": "Soccer",
+      "entries": 1,
+      "working": 0,
+      "refused": true,
+      "feeds": [
+        {
+          "name": "[Portugal Primeira Liga] Benfica vs Sporting Lisbon 1 (FAWA)",
+          "url": "http://193.47.62.41/hls/K555AAACC.m3u8",
+          "sha256": "917ae4b60fcffd2833e54ca4bd4e12b262a36306ab6ba30d99255a0fd7ab700b",
+          "status": "offline",
+          "outcome": "dropped_404",
+          "http_status": 404,
+          "reason": "HTTP 404",
+          "segment_ok": null,
+          "kind": ""
+        }
+      ]
+    },
+    {
+      "key": "worldjunioricehockeychampionships|finlandu20|usau20",
+      "title": "Finland U20 vs. USA U20",
+      "sport": "World Junior Ice Hockey Championships",
+      "entries": 1,
+      "working": 0,
+      "refused": true,
+      "feeds": [
+        {
+          "name": "[World Junior Ice Hockey Championships] Finland U20 vs USA U20 (iSTRMEAST)",
+          "url": "https://chatgpt.hereisman.net/playlist/63610/load-playlist",
+          "sha256": "a7f732ee6f51be47f5903f2accb455844eccfece17f0b37d9ff9d15d3c0943fa",
+          "status": "offline",
+          "outcome": "dropped_404",
+          "http_status": 404,
+          "reason": "HTTP 404",
+          "segment_ok": null,
+          "kind": ""
         }
       ]
     }
   ],
   "singleton_feeds": [
     {
-      "name": "[Alpine Skiing] Alpine Skiing World Cup Austria (FAWA)",
-      "url": "http://193.47.62.41/hls/bbbba.m3u8",
-      "sha256": "9e26d88dac71e522e7a8c924a254df92245ada51c1358bf6ab4a59ccc41d6276",
-      "status": "working",
-      "outcome": "working",
-      "http_status": 200,
-      "reason": "hls, segment ok (65536 bytes)",
-      "segment_ok": true,
-      "kind": "hls-media"
-    },
-    {
-      "name": "[Alpine Skiing] Alpine Skiing World Cup Italy (FAWA)",
-      "url": "http://193.47.62.41/hls/bbbb.m3u8",
-      "sha256": "116d02913df4f8769f408b2b44db2cf382f5c03d15889811023d823f8bcbe225",
-      "status": "working",
-      "outcome": "working",
-      "http_status": 200,
-      "reason": "hls, segment ok (65536 bytes)",
-      "segment_ok": true,
-      "kind": "hls-media"
-    },
-    {
       "name": "[Darts] Darts PDC World Championship (FAWA)",
-      "url": "http://193.47.62.47/hls/LTTTAAAAAAQQQQ.m3u8",
-      "sha256": "1ee1362f43893e0cbaa6f8d478e1021fb5885a5a991f4eb001526ecdd5b44f61",
-      "status": "working",
-      "outcome": "working",
-      "http_status": 200,
-      "reason": "hls, segment ok (65536 bytes)",
-      "segment_ok": true,
-      "kind": "hls-media"
+      "url": "http://193.47.62.47/hls/LTTTAAAAAAQQQQX.m3u8",
+      "sha256": "263a65bc966b281ac0bb6c3a641d192ec9516b0bd97d483d83b0c0228d3b6188",
+      "status": "offline",
+      "outcome": "dropped_404",
+      "http_status": 404,
+      "reason": "HTTP 404",
+      "segment_ok": null,
+      "kind": ""
+    },
+    {
+      "name": "[MMA Fighting] MMA Oktagon 100 (FAWA)",
+      "url": "http://193.47.62.41/hls/biii.m3u8",
+      "sha256": "4624d6ea13ed9255f53648b9baea58376895e8fe57678ab64546165401ee0dd3",
+      "status": "offline",
+      "outcome": "dropped_404",
+      "http_status": 404,
+      "reason": "HTTP 404",
+      "segment_ok": null,
+      "kind": ""
     }
   ],
   "dropped_event_url_sha256": [
-    "422f9b1890e4828797c178ddca40772622e82378424876b1f030ecc3d0392683",
-    "d92f9ac15823df1e3155ae1ab8c261961e92eee763d362375fa852908363cd1f"
+    "263a65bc966b281ac0bb6c3a641d192ec9516b0bd97d483d83b0c0228d3b6188",
+    "3f3536efebb5d5b16049d8fd84f9a7795463ab511d080c5af55ea43ef0b95b4a",
+    "4624d6ea13ed9255f53648b9baea58376895e8fe57678ab64546165401ee0dd3",
+    "49082d9704ea4a9a1047b4820f8dcc2ae966d1ba3b9a5a1a9526cd531192bb7d",
+    "4c29208305650d2f1c838d4ac067e4547095f3c050775da66e63cb0baf69f2c3",
+    "56d6006fe5122cce418fae650d88bdfbb9afeca04696da424b5de325e38b05b1",
+    "917ae4b60fcffd2833e54ca4bd4e12b262a36306ab6ba30d99255a0fd7ab700b",
+    "a22837a21aa8db4aff1100f5cc90b5ce21f6c6a674a84bc63514ffd3338b9b95",
+    "a7f732ee6f51be47f5903f2accb455844eccfece17f0b37d9ff9d15d3c0943fa",
+    "eceef801b5d0d6801a7683569d874c3f4eead48c2e8891f65bc6d9d81da3ec35",
+    "ee1e67abebe825cc8919b78ecfc5b3777186e483e60a6ca65c3d6994dd254da5",
+    "f18e50d58c6b203938df71323fc8584852d7ce2a9892e73d999c3cbcdffb9fbf"
   ],
   "retired_event_url_sha256": [],
   "newly_retired_event_url_sha256": [
-    "422f9b1890e4828797c178ddca40772622e82378424876b1f030ecc3d0392683",
-    "d92f9ac15823df1e3155ae1ab8c261961e92eee763d362375fa852908363cd1f"
+    "263a65bc966b281ac0bb6c3a641d192ec9516b0bd97d483d83b0c0228d3b6188",
+    "3f3536efebb5d5b16049d8fd84f9a7795463ab511d080c5af55ea43ef0b95b4a",
+    "4624d6ea13ed9255f53648b9baea58376895e8fe57678ab64546165401ee0dd3",
+    "49082d9704ea4a9a1047b4820f8dcc2ae966d1ba3b9a5a1a9526cd531192bb7d",
+    "4c29208305650d2f1c838d4ac067e4547095f3c050775da66e63cb0baf69f2c3",
+    "56d6006fe5122cce418fae650d88bdfbb9afeca04696da424b5de325e38b05b1",
+    "917ae4b60fcffd2833e54ca4bd4e12b262a36306ab6ba30d99255a0fd7ab700b",
+    "a22837a21aa8db4aff1100f5cc90b5ce21f6c6a674a84bc63514ffd3338b9b95",
+    "a7f732ee6f51be47f5903f2accb455844eccfece17f0b37d9ff9d15d3c0943fa",
+    "eceef801b5d0d6801a7683569d874c3f4eead48c2e8891f65bc6d9d81da3ec35",
+    "ee1e67abebe825cc8919b78ecfc5b3777186e483e60a6ca65c3d6994dd254da5",
+    "f18e50d58c6b203938df71323fc8584852d7ce2a9892e73d999c3cbcdffb9fbf"
   ],
-  "playlist_entries": 20402,
+  "playlist_entries": 22070,
   "playlist": "playlists/PremiumTV.m3u",
   "applied": true,
   "derived": [
     {
       "file": "playlists/countries/USA.m3u",
-      "removed": 2,
-      "entries": 5329
+      "removed": 12,
+      "entries": 5642
     },
     {
       "file": "playlists/live/USA.m3u",
-      "removed": 2,
-      "entries": 5329
+      "removed": 12,
+      "entries": 5642
     }
   ]
 }
