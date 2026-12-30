@@ -1,10 +1,10 @@
 {
-  "updated_utc": "2026-12-29T18:49:13Z",
+  "updated_utc": "2026-12-30T22:17:37Z",
   "note": "Decisions for lost stations with candidate links from the 20261220T205039Z-3256, 20261220T220509Z-3058, 20261221T120730Z-3060, 20261225T114213Z-3165 and 20261225T193328Z-3072 triage sheets. Each candidate was checked with scripts/link_check.verify_link(deep=True); transient failures were retried sequentially before a drop. Restored total 18 = 4 in earlier runs (NR SR, Nascar, Miami TV Fashion, STVR :24) + 9 in run 20261225T114213Z-3165 (Major League Cricket, Food Network, RTP Memoria, Colors Super, Novelisima, Cricket Gold, Escape to the Country, Ghost Hunters, 12TV Alicante) + 1 in run 20261225T193328Z-3072 (NRK 1) + 1 on 2026-12-28 (ČT sport Plus) + 3 in run 20261229T155049Z-3072 (Adventure Earth, CinePride, COPS). WTAP Parkersburg WV was dropped in run 20261225T193328Z-3072 after its candidate returned HTTP 404. RTP Memoria was first triaged on 2026-12-21 (last_triaged_run_id 20261225T114213Z-3165). Escape to the Country, Ghost Hunters and 12TV Alicante publish under UK, USA and Spain instead of the report's International key, so their restored_url is published but the published channel_key differs; triage_links.py counts a dead row as served when its restored_url is in the published playlist. ČT sport Plus was re-probed in run 20261225T193328Z-3072 and restored to curated-channels.m3u and published; the lost-dead count drops by one. Dominant unverified reasons (TimeoutError, HTTP 403, HTTP 429) were retried in two deep-probe passes: working URLs were promoted or kept, and 12 lost channels got a working replacement candidate from the pre-gate pool. Links that only failed unverified probes were not dropped: they are transient reasons and stay under the scraper's grace window. Run 20261229T155049Z-3072 (2026-12-29): 9 new lost-station candidates were deep-probed; Adventure Earth, CinePride and COPS played and were restored to curated-channels.m3u and published; Fem, NRK 2, Sky Arte, TV Norge, Documentary+ and Barbie and Friends failed and were dropped. The 623 remaining lost stations from the six servers with the most dead links (epg.provider.plex.tv, jmp2.uk, www.youtube.com, youtu.be, tvsen6.aynaott.com, playlist.xtemus.com) had no untried candidate in the archive or source copies; each is recorded here as dropped with that reason. Unverified re-probe for run 20261229T155049Z-3072: all 5,168 jmp2.uk links and all 1,434 epg.provider.plex.tv links were deep-probed with retries. jmp2.uk: 172 working, 4,981 HTTP 429 (host throttling, Retry-After 10 after about five requests), 14 HTTP 403, 1 HTTP 401. epg.provider.plex.tv: 442 working, 285 HTTP 404, 706 HTTP 429, 1 HTTP 503 after two passes. HTTP 429 dominated both report rows and remains the dominant result; counts per host are in unverified_retry. No playlist entry was changed by the re-probe. The remaining 2,549 lost stations from the other sources in run 20261229T155049Z-3072 (iptv-org 1,795; aria-plus 191; free-tv 175; openstream 138; m3upt 68; BDIX-IPTV 66; tdtchannels 46; aria 26; doms9 16; nexonic-iptv 12; matthuisman-mjh 10; lg-channels 3; VIP-m3u-playlist, xtemus and israel-tv-plus 1 each) also had no untried candidate in the archive or source copies; each is recorded here as dropped with that reason. All 3,279 lost stations in the run 20261229T155049Z-3072 triage sheet now have a recorded decision. PBS Kids (pbskids|INTERNATIONAL) was restored from a working link found by the 20261229T155049Z-3072 unverified re-probe (https://jmp2.uk/stvp-NZBD800004YH); its decision is restored, so the ledger now has 19 restored and 3,307 dropped decisions. Follow-up on 2026-12-29: the 285 HTTP 404 links confirmed by the epg.provider.plex.tv re-probe (finished 2026-12-29T17:27:25Z) were recorded as offline entries in playlists/checks/quarantine.json. The triage sheet now counts them as confirmed dead from that active quarantine evidence: 200 stations lost their last link, 5 already had a dropped decision, and the other 195 are recorded here as dropped (the one untried candidate, Smurf TV's archive link, returned HTTP 403 (auth or geo-block)). The ledger holds 3,521 decisions (19 restored, 3,502 dropped). Follow-up on the remaining 706 epg.provider.plex.tv HTTP 429 links (finished 2026-12-29T18:33:25Z): 285 now play, 85 confirm dead (HTTP 404) and 336 still return HTTP 429 (plus 1 HTTP 503 from the earlier pass). Of the 285 working links, 138 were already in the published playlist, 120 belong to stations served by another published link, and 27 missing stations were restored to curated-channels.m3u and published. The 85 dead links were recorded in quarantine.json; 52 newly lost stations had no untried candidate and are recorded here as dropped. The ledger now holds 3,573 decisions (19 restored, 3,554 dropped). Smurf TV (smurftv|INTERNATIONAL) was restored on 2026-12-29 after its archive candidate (https://is.gd/V0cHd5?profile=GBBD1300001WA.m3u8) still returned HTTP 403 (Cloudflare challenge). The underlying Samsung TV Plus stream was confirmed at https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-ad1bm7cft13zz.m3u8?service_id=GBBD1300001WA (deep probe: hls, segment ok (65536 bytes)); it was added to curated-channels.m3u and published, and the ledger decision is restored. The ledger now holds 3,573 decisions (20 restored, 3,553 dropped).",
   "probe": "link_check.verify_link timeout=8/12s, retries=1/2, deep=True (HLS variant and media segment)",
-  "total_stations": 3573,
+  "total_stations": 3654,
   "restored": 20,
-  "dropped": 3553,
+  "dropped": 3634,
   "decisions": [
     {
       "key": "jalshamovies|INDIA",
@@ -51002,10 +51002,1400 @@
       "decision": "dropped",
       "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
       "restored_url": null
+    },
+    {
+      "key": "jamaicatravelchannel|JAMAICA",
+      "name": "Jamaica Travel Channel (720p)",
+      "country": "Jamaica",
+      "source": "iptv-org",
+      "dead_reason": "HTTP 404",
+      "dead_url": "https://stream-207076.castr.net/651b2d8bde8119abf5dabf19/live_2e935360c78c11eea7a2615e1a7388f3/index.m3u8",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [
+        {
+          "url": "https://stream.castr.com/651b2d8bde8119abf5dabf19/live_2e935360c78c11eea7a2615e1a7388f3/index.fmp4.m3u8",
+          "status": "blocked",
+          "reason": "HTTP 403 (auth or geo-block)"
+        }
+      ],
+      "decision": "dropped",
+      "decision_reason": "Dropped: candidate failed deep probe (HTTP 403 (auth or geo-block)).",
+      "restored_url": null
+    },
+    {
+      "key": "iciartv|CANADA",
+      "name": "ICI Artv",
+      "country": "Canada",
+      "source": "curated-channels",
+      "dead_reason": "HTTP 458",
+      "dead_url": "http://cdn98.com:80/play/live.php?mac=00%3A1A%3A79%3A10%3AA8%3AB5&stream=177265&extension=ts&play_token=AaJHUOReVc",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [
+        {
+          "url": "http://cdn98.com:80/play/live.php?mac=00:1A:79:10:A8:B5&stream=177265&extension=ts&play_token=AaJHUOReVc",
+          "status": "unreachable",
+          "reason": "HTTP 458"
+        }
+      ],
+      "decision": "dropped",
+      "decision_reason": "Dropped: candidate failed deep probe (HTTP 458).",
+      "restored_url": null
+    },
+    {
+      "key": "joytv|CANADA",
+      "name": "JoyTV",
+      "country": "Canada",
+      "source": "aria-plus",
+      "dead_reason": "HTTP 458",
+      "dead_url": "http://cdn98.com:80/play/live.php?mac=00%3A1A%3A79%3A10%3AA8%3AB5&stream=176839&extension=ts&play_token=T7TrUhHXVS",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [
+        {
+          "url": "http://cdn98.com:80/play/live.php?mac=00:1A:79:10:A8:B5&stream=176839&extension=ts&play_token=T7TrUhHXVS",
+          "status": "unreachable",
+          "reason": "HTTP 458"
+        }
+      ],
+      "decision": "dropped",
+      "decision_reason": "Dropped: candidate failed deep probe (HTTP 458).",
+      "restored_url": null
+    },
+    {
+      "key": "wnetwork|CANADA",
+      "name": "W Network",
+      "country": "Canada",
+      "source": "aria-plus",
+      "dead_reason": "HTTP 458",
+      "dead_url": "http://cdn98.com:80/play/live.php?mac=00%3A1A%3A79%3A10%3AA8%3AB5&stream=176940&extension=ts&play_token=5ZAxvYAdIW",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [
+        {
+          "url": "http://cdn98.com:80/play/live.php?mac=00:1A:79:10:A8:B5&stream=176940&extension=ts&play_token=5ZAxvYAdIW",
+          "status": "unreachable",
+          "reason": "HTTP 458"
+        }
+      ],
+      "decision": "dropped",
+      "decision_reason": "Dropped: candidate failed deep probe (HTTP 458).",
+      "restored_url": null
+    },
+    {
+      "key": "clubfriendlyhercilioluzvsjuventudeenglishstrmgate|USA",
+      "name": "[CLUB FRIENDLY] Hercílio Luz vs Juventude | English (STRMGATE)",
+      "country": "USA",
+      "source": "doms9",
+      "dead_reason": "HTTP 404",
+      "dead_url": "https://candyshop.st/live3/tv401953992/index.m3u8?st=gVW8g_Efa56EHhO-wLyYSA&e=1798650005",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
+    },
+    {
+      "key": "dazn3|SPAIN",
+      "name": "DAZN 3",
+      "country": "Spain",
+      "source": "aria-plus",
+      "dead_reason": "HTTP 407",
+      "dead_url": "https://iptv.andrew999uk.com/live/USER1/kqgkhy0k2det/1343.ts",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
+    },
+    {
+      "key": "mmatv|USA",
+      "name": "MMA TV",
+      "country": "USA",
+      "source": "BDIX-IPTV",
+      "dead_reason": "HTTP 404",
+      "dead_url": "https://streams2.sofast.tv/ptnr-sportstrible/title-MMA_Sportstrible/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/f6b049e4-885e-4551-85ac-8eef0b33d3a2/playlist.m3u8",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
+    },
+    {
+      "key": "foxwest|USA",
+      "name": "Fox West (720p)",
+      "country": "USA",
+      "source": "iptv-org",
+      "dead_reason": "HTTP 404",
+      "dead_url": "http://stream.cammonitorplus.net/1799/index.m3u8",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
+    },
+    {
+      "key": "nbcwest|USA",
+      "name": "NBC West (720p)",
+      "country": "USA",
+      "source": "iptv-org",
+      "dead_reason": "HTTP 404",
+      "dead_url": "http://stream.cammonitorplus.net/1800/index.m3u8",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
+    },
+    {
+      "key": "abcteleshow|PERU",
+      "name": "ABC Teleshow (720p)",
+      "country": "Peru",
+      "source": "iptv-org",
+      "dead_reason": "HTTP 404",
+      "dead_url": "https://live-evg10.tv360.bitel.com.pe/bitel/abctv/playlist.m3u8",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
+    },
+    {
+      "key": "bestthrillertv|INTERNATIONAL",
+      "name": "Best Thriller TV",
+      "country": "International",
+      "source": "BDIX-IPTV",
+      "dead_reason": "HTTP 404",
+      "dead_url": "https://streams2.sofast.tv/ptnr-yupptv/title-BEST_THRILLER_YUPPTV/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/ce168a85-c8d4-41d6-a597-cc8fd7baddd9/manifest.m3u8",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
+    },
+    {
+      "key": "calaclassicsanycaribbeancountry|INTERNATIONAL",
+      "name": "CalaClassics (Any Caribbean Country)",
+      "country": "International",
+      "source": "aria-plus",
+      "dead_reason": "HTTP 407",
+      "dead_url": "https://biptv.s.gy/calaclassics",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
+    },
+    {
+      "key": "canatvdigital|DOMINICAN REPUBLIC",
+      "name": "Cana TV Digital (720p) [Not 24/7]",
+      "country": "Dominican Republic",
+      "source": "iptv-org",
+      "dead_reason": "HTTP 404",
+      "dead_url": "https://cdnfox.hostlagarto.com/canatvdigital/index.m3u8",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
+    },
+    {
+      "key": "durangaldekotelebista|SPAIN",
+      "name": "Durangaldeko Telebista (576p)",
+      "country": "Spain",
+      "source": "iptv-org",
+      "dead_reason": "HTTP 404",
+      "dead_url": "https://nlb2-live.emitstream.com/hls/5f9asjsehd7gmyxsdpzu/master.m3u8",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
+    },
+    {
+      "key": "ena|SOUTH KOREA",
+      "name": "ENA",
+      "country": "South Korea",
+      "source": "aria-plus",
+      "dead_reason": "HTTP 302",
+      "dead_url": "http://43.164.132.11/kakaotv/get_channel.php?channel=ena",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
+    },
+    {
+      "key": "eveo|FINLAND",
+      "name": "Eveo (720p) [Not 24/7]",
+      "country": "Finland",
+      "source": "iptv-org",
+      "dead_reason": "HTTP 404",
+      "dead_url": "https://live-fi.tvkaista.net/eveo/live.m3u8?hd=true",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
+    },
+    {
+      "key": "hlcqdtv|SOUTH KOREA",
+      "name": "HLCQ-DTV (720p) [Not 24/7]",
+      "country": "South Korea",
+      "source": "iptv-org",
+      "dead_reason": "HTTP 404",
+      "dead_url": "https://ns1.tjmbc.co.kr/live/myStream.sdp/playlist.m3u8",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
+    },
+    {
+      "key": "ifilmfarsi|IRAN",
+      "name": "Ifilm Farsi",
+      "country": "Iran",
+      "source": "aria-plus",
+      "dead_reason": "HTTP 404",
+      "dead_url": "https://lenz.splus.ir/PLTV/88888888/224/3221226842/1.m3u8",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
+    },
+    {
+      "key": "joj|SLOVAKIA",
+      "name": "JOJ",
+      "country": "Slovakia",
+      "source": "aria-plus",
+      "dead_reason": "HTTP 404",
+      "dead_url": "https://sktv.mxnticek.eu/new/stream.php?ch=JOJ",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
+    },
+    {
+      "key": "jojko|SLOVAKIA",
+      "name": "Jojko",
+      "country": "Slovakia",
+      "source": "aria-plus",
+      "dead_reason": "HTTP 404",
+      "dead_url": "https://sktv.mxnticek.eu/new/stream.php?ch=Jojko",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
+    },
+    {
+      "key": "kalutv|COLOMBIA",
+      "name": "Kalu TV (1080p)",
+      "country": "Colombia",
+      "source": "iptv-org",
+      "dead_reason": "HTTP 404",
+      "dead_url": "https://tv.kaludecolombia.com/memfs/d71c0104-4752-4690-bdbf-19aa849da6c4.m3u8",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
+    },
+    {
+      "key": "comedydynamics|CANADA",
+      "name": "Comedy Dynamics",
+      "country": "Canada",
+      "source": "samsung-tv-plus",
+      "dead_reason": "quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z)",
+      "dead_url": "https://jmp2.uk/stvp-CABC5200020WJ",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
+    },
+    {
+      "key": "krimi|SLOVAKIA",
+      "name": "Krimi",
+      "country": "Slovakia",
+      "source": "aria-plus",
+      "dead_reason": "HTTP 404",
+      "dead_url": "https://sktv.mxnticek.eu/new/stream.php?ch=Krimi",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
+    },
+    {
+      "key": "mindanownetwork|PHILIPPINES",
+      "name": "Mindanow Network (1080p)",
+      "country": "Philippines",
+      "source": "iptv-org",
+      "dead_reason": "HTTP 404",
+      "dead_url": "https://cdn.vegasplus.us/vegas/mmn01/playlist.m3u8",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
+    },
+    {
+      "key": "nayaritcomunica|MEXICO",
+      "name": "Nayarit Comunica (1080p)",
+      "country": "Mexico",
+      "source": "iptv-org",
+      "dead_reason": "HTTP 404",
+      "dead_url": "https://live.iplanay.gob.mx/hls/nayarittv.m3u8",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
+    },
+    {
+      "key": "nhkg|UK",
+      "name": "NHK G",
+      "country": "UK",
+      "source": "aria-plus",
+      "dead_reason": "HTTP 404",
+      "dead_url": "https://aria.5x0.org/channeldead.mp4",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
+    },
+    {
+      "key": "novaaction|CZECHIA",
+      "name": "Nova Action",
+      "country": "Czechia",
+      "source": "free-tv",
+      "dead_reason": "html page, not a stream",
+      "dead_url": "https://sktv.mxnticek.eu/new/stream.php?ch=NovaAction",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
+    },
+    {
+      "key": "novagold|CZECHIA",
+      "name": "Nova Gold",
+      "country": "Czechia",
+      "source": "aria-plus",
+      "dead_reason": "html page, not a stream",
+      "dead_url": "https://sktv.mxnticek.eu/new/stream.php?ch=NovaGold",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
+    },
+    {
+      "key": "novalady|CZECHIA",
+      "name": "Nova Lady",
+      "country": "Czechia",
+      "source": "aria-plus",
+      "dead_reason": "html page, not a stream",
+      "dead_url": "https://sktv.mxnticek.eu/new/stream.php?ch=NovaLady",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
+    },
+    {
+      "key": "resurrectiontv|GHANA",
+      "name": "Resurrection TV (720p)",
+      "country": "Ghana",
+      "source": "iptv-org",
+      "dead_reason": "HTTP 404",
+      "dead_url": "https://1681360479.rsc.cdn77.org/1681360479/index.m3u8",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
+    },
+    {
+      "key": "rtrstv|BOSNIA AND HERZEGOVINA",
+      "name": "RTRS TV (576p) [Not 24/7]",
+      "country": "Bosnia and Herzegovina",
+      "source": "iptv-org",
+      "dead_reason": "HTTP 404",
+      "dead_url": "https://uzivo.rtrs.tv/tv/live/index.m3u8",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
+    },
+    {
+      "key": "scifi|SPAIN",
+      "name": "SciFi",
+      "country": "Spain",
+      "source": "aria-plus",
+      "dead_reason": "HTTP 404",
+      "dead_url": "http://vipxtv.net/live/tky8080tky/xiptv8899/403336.ts",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
+    },
+    {
+      "key": "simon|UKRAINE",
+      "name": "Simon (720p) [Geo-blocked]",
+      "country": "Ukraine",
+      "source": "iptv-org",
+      "dead_reason": "HTTP 404",
+      "dead_url": "https://hls.simon.ua/live-HD/live/playlist.m3u8",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
+    },
+    {
+      "key": "tapahtumatveveo|FINLAND",
+      "name": "TapahtumaTV Eveo",
+      "country": "Finland",
+      "source": "free-tv",
+      "dead_reason": "HTTP 404",
+      "dead_url": "https://live-fi.tvkaista.net/tapahtumatv-eveo/live.m3u8?src=freetv",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
+    },
+    {
+      "key": "tayninhtv|VIETNAM",
+      "name": "Tay Ninh TV (720p)",
+      "country": "Vietnam",
+      "source": "iptv-org",
+      "dead_reason": "HTTP 404",
+      "dead_url": "https://live-hq.evgcdn.net/live/2851dc2c9af68834814a89e61db0faee561/chunklist.m3u8",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
+    },
+    {
+      "key": "tvmaismarica|BRAZIL",
+      "name": "TV Mais Marica (1080p)",
+      "country": "Brazil",
+      "source": "iptv-org",
+      "dead_reason": "HTTP 404",
+      "dead_url": "https://5cf4a2c2512a2.streamlock.net/tvmaismarica/tvmaismarica/playlist.m3u8",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
+    },
+    {
+      "key": "tvtabalong|INDONESIA",
+      "name": "TV Tabalong (720p) [Not 24/7]",
+      "country": "Indonesia",
+      "source": "iptv-org",
+      "dead_reason": "HTTP 404",
+      "dead_url": "https://5bf7b725107e5.streamlock.net/tvtabalong/tvtabalong/playlist.m3u8",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
+    },
+    {
+      "key": "vinhlongtv2|VIETNAM",
+      "name": "Vinh Long TV 2",
+      "country": "Vietnam",
+      "source": "nexonic-iptv",
+      "dead_reason": "HTTP 404",
+      "dead_url": "https://dethich.pw/thvl2/index.m3u8",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
+    },
+    {
+      "key": "vintv|SPAIN",
+      "name": "VinTV",
+      "country": "Spain",
+      "source": "aria-plus",
+      "dead_reason": "HTTP 404",
+      "dead_url": "http://vipxtv.net/live/tky8080tky/xiptv8899/403315.ts",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
+    },
+    {
+      "key": "vtv10|VIETNAM",
+      "name": "VTV10 (720p)",
+      "country": "Vietnam",
+      "source": "iptv-org",
+      "dead_reason": "HTTP 404",
+      "dead_url": "https://dethich.pw/vtv10/index.m3u8",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
+    },
+    {
+      "key": "vtv2|VIETNAM",
+      "name": "VTV2",
+      "country": "Vietnam",
+      "source": "nexonic-iptv",
+      "dead_reason": "HTTP 404",
+      "dead_url": "https://dethich.pw/vtv2/index.m3u8",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
+    },
+    {
+      "key": "wau|SLOVAKIA",
+      "name": "Wau",
+      "country": "Slovakia",
+      "source": "aria-plus",
+      "dead_reason": "HTTP 404",
+      "dead_url": "https://sktv.mxnticek.eu/new/stream.php?ch=Wau",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
+    },
+    {
+      "key": "filamtvnetwork|USA",
+      "name": "FilAmTV Network (1080p)",
+      "country": "USA",
+      "source": "iptv-org",
+      "dead_reason": "HTTP 404",
+      "dead_url": "https://cdn.vegasplus.us/vegas/ftv/playlist.m3u8",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
+    },
+    {
+      "key": "tvstelevisionnetwork|USA",
+      "name": "TVS Television Network (480p)",
+      "country": "USA",
+      "source": "iptv-org",
+      "dead_reason": "HTTP 404",
+      "dead_url": "https://rpn.bozztv.com/gusa/gusa-tvstn/index.m3u8",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
+    },
+    {
+      "key": "viceland|USA",
+      "name": "Viceland",
+      "country": "USA",
+      "source": "aria-plus",
+      "dead_reason": "HTTP 404",
+      "dead_url": "https://streamer.fibernet-tv.com/VICELAND-1209/index.m3u8",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
+    },
+    {
+      "key": "almasirah|YEMEN",
+      "name": "Al Masirah (720p) [Not 24/7]",
+      "country": "Yemen",
+      "source": "iptv-org",
+      "dead_reason": "HTTP 404",
+      "dead_url": "https://live.cdnbridge.tv/Almasirah/Almasirah_all/playlist.m3u8",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
+    },
+    {
+      "key": "bharatatoz|INDIA",
+      "name": "Bharat AtoZ (720p)",
+      "country": "India",
+      "source": "iptv-org",
+      "dead_reason": "HTTP 404",
+      "dead_url": "https://live.ekamraott.com/4tv/bharata2z/index.m3u8",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
+    },
+    {
+      "key": "radiolatv|COLOMBIA",
+      "name": "Radiola TV (1080p)",
+      "country": "Colombia",
+      "source": "iptv-org",
+      "dead_reason": "HTTP 404",
+      "dead_url": "http://158.172.217.18:8000/play/a01k/index.m3u8",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
+    },
+    {
+      "key": "rararadio|NETHERLANDS",
+      "name": "Rararadio (720p)",
+      "country": "Netherlands",
+      "source": "iptv-org",
+      "dead_reason": "HTTP 404",
+      "dead_url": "https://58c04fb1d143f.streamlock.net/rararadio/rararadio/playlist.m3u8",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
+    },
+    {
+      "key": "venusmedia|PARAGUAY",
+      "name": "Venus Media (1080p)",
+      "country": "Paraguay",
+      "source": "iptv-org",
+      "dead_reason": "HTTP 404",
+      "dead_url": "https://tigocloud.desdeparaguay.net/venusmedia/venusmedia/playlist.m3u8",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
+    },
+    {
+      "key": "vivarussia|RUSSIA",
+      "name": "VIVA Russia (1080p)",
+      "country": "Russia",
+      "source": "iptv-org",
+      "dead_reason": "HTTP 404",
+      "dead_url": "https://183.giatvcdn.com/ssh101/ssh101/vivarussia/playlist.m3u8",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
+    },
+    {
+      "key": "boncetv|CURACAO",
+      "name": "Bonce TV (480p) [Not 24/7]",
+      "country": "Curacao",
+      "source": "iptv-org",
+      "dead_reason": "HTTP 404",
+      "dead_url": "https://seswa.bonce.tv/hls/bonceswa.m3u8",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
+    },
+    {
+      "key": "citychannelhd|INDIA",
+      "name": "City Channel HD (1080p)",
+      "country": "India",
+      "source": "iptv-org",
+      "dead_reason": "HTTP 404",
+      "dead_url": "https://live.skystream.in/live/citytv2924/index.m3u8",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
+    },
+    {
+      "key": "maximatv|VENEZUELA",
+      "name": "Maxima TV",
+      "country": "Venezuela",
+      "source": "iptv-org",
+      "dead_reason": "HTTP 404",
+      "dead_url": "https://maximatv.net/hls/stream.m3u8",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
+    },
+    {
+      "key": "neotvperu|PERU",
+      "name": "Neo TV (Peru) (720p)",
+      "country": "Peru",
+      "source": "iptv-org",
+      "dead_reason": "HTTP 404",
+      "dead_url": "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/DigitalTV/playlist.m3u8",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
+    },
+    {
+      "key": "periyarvision|INDIA",
+      "name": "Periyar Vision (1080p)",
+      "country": "India",
+      "source": "curated-channels",
+      "dead_reason": "HTTP 404",
+      "dead_url": "https://stream.onecloudlive.in/periyarvision/periyarvision/index.m3u8",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
+    },
+    {
+      "key": "ctv2atlantic|CANADA",
+      "name": "CTV 2 Atlantic (720p)",
+      "country": "Canada",
+      "source": "iptv-org",
+      "dead_reason": "HTTP 404",
+      "dead_url": "http://stream.cammonitorplus.net/1731/index.m3u8",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
+    },
+    {
+      "key": "ctvcanadacftodt|CANADA",
+      "name": "CTV (Canada) CFTO-DT (720p)",
+      "country": "Canada",
+      "source": "iptv-org",
+      "dead_reason": "HTTP 404",
+      "dead_url": "http://stream.cammonitorplus.net/1712/index.m3u8",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
+    },
+    {
+      "key": "caribbeangospeltv|JAMAICA",
+      "name": "Caribbean Gospel TV",
+      "country": "Jamaica",
+      "source": "iptv-org",
+      "dead_reason": "HTTP 404",
+      "dead_url": "https://25466019af9b7aed.servers.dvcloud.tv/hls/iptv_providers/fhvtgifbqbcjp0g19mdd76t18tpalu4k.m3u8",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
+    },
+    {
+      "key": "fontetv|BRAZIL",
+      "name": "Fonte TV",
+      "country": "Brazil",
+      "source": "iptv-org",
+      "dead_reason": "HTTP 404",
+      "dead_url": "https://59fb88a1b1108.streamlock.net/fonte/_definst_/fontetv/chunklist_w1224511652.m3u8",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
+    },
+    {
+      "key": "noursatenglish|LEBANON",
+      "name": "Noursat English (576p)",
+      "country": "Lebanon",
+      "source": "iptv-org",
+      "dead_reason": "HTTP 404",
+      "dead_url": "https://svs.itworkscdn.net/noursatenglive/noursateng.smil/playlist.m3u8",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
+    },
+    {
+      "key": "qatartelevisiontheholyquran|QATAR",
+      "name": "Qatar Television The Holy Quran",
+      "country": "Qatar",
+      "source": "free-tv",
+      "dead_reason": "HTTP 404",
+      "dead_url": "https://qatartv.akamaized.net/hls/live/20000612/qtvquran/master1080p.m3u8",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
+    },
+    {
+      "key": "amcreality|UK",
+      "name": "AMC Reality",
+      "country": "UK",
+      "source": "plex-live",
+      "dead_reason": "HTTP 404",
+      "dead_url": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-6a5d4c8fbfb60c398ce03cd7/?X-Plex-Token=CJ-91h4rVXHyZD733sjU",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
+    },
+    {
+      "key": "metrotvindia|INDIA",
+      "name": "Metro TV (India) (1080p)",
+      "country": "India",
+      "source": "iptv-org",
+      "dead_reason": "HTTP 404",
+      "dead_url": "https://mercury.streambridge.link:8042/telugu/metrotv/index.m3u8",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
+    },
+    {
+      "key": "pannontv|SERBIA",
+      "name": "Pannon TV (648p)",
+      "country": "Serbia",
+      "source": "iptv-org",
+      "dead_reason": "HTTP 404",
+      "dead_url": "https://stream.nmih.hu:4102/live.m3u8",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
+    },
+    {
+      "key": "tvopoja|KOSOVO",
+      "name": "TV Opoja (720p) [Not 24/7]",
+      "country": "Kosovo",
+      "source": "iptv-org",
+      "dead_reason": "HTTP 404",
+      "dead_url": "http://ip.opoja.tv:1935/tvopoja/tvopoja/playlist.m3u8",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
+    },
+    {
+      "key": "vtvindonesia|INDONESIA",
+      "name": "VTV (Indonesia) (720p)",
+      "country": "Indonesia",
+      "source": "iptv-org",
+      "dead_reason": "HTTP 404",
+      "dead_url": "https://flv.intechmedia.net/live/ch107.m3u8",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
+    },
+    {
+      "key": "asharqdiscovery|SAUDI ARABIA",
+      "name": "Asharq Discovery (1080p)",
+      "country": "Saudi Arabia",
+      "source": "iptv-org",
+      "dead_reason": "HTTP 404",
+      "dead_url": "https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/playlist_dvr.m3u8",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
+    },
+    {
+      "key": "asharqdocumentary|SAUDI ARABIA",
+      "name": "Asharq Documentary (1080p)",
+      "country": "Saudi Arabia",
+      "source": "iptv-org",
+      "dead_reason": "HTTP 404",
+      "dead_url": "https://svs.itworkscdn.net/asharqdocumentarylive/asharqdocumentary.smil/playlist_dvr.m3u8",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
+    },
+    {
+      "key": "nationalgeographic|FINLAND",
+      "name": "National Geographic",
+      "country": "Finland",
+      "source": "aria-plus",
+      "dead_reason": "HTTP 451",
+      "dead_url": "https://live-fi.tvkaista.net/national-geographic/live.m3u8?hd=true",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
+    },
+    {
+      "key": "ktvindonesia|INDONESIA",
+      "name": "KTV (Indonesia) (720p)",
+      "country": "Indonesia",
+      "source": "iptv-org",
+      "dead_reason": "HTTP 404",
+      "dead_url": "https://flv.intechmedia.net/live/ch118.m3u8",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
+    },
+    {
+      "key": "padangtv|INDONESIA",
+      "name": "Padang TV (720p) [Not 24/7]",
+      "country": "Indonesia",
+      "source": "iptv-org",
+      "dead_reason": "HTTP 404",
+      "dead_url": "http://122.248.43.242:1935/PADANGTV/_definst_/myStream/playlist.m3u8",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
+    },
+    {
+      "key": "canal5tvchepes|ARGENTINA",
+      "name": "Canal 5 TV Chepes",
+      "country": "Argentina",
+      "source": "iptv-org",
+      "dead_reason": "HTTP 404",
+      "dead_url": "https://videostream.shockmedia.com.ar:19360/canal5alfatvchepes/canal5alfatvchepes.m3u8",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
+    },
+    {
+      "key": "telefuturoparaguay|PARAGUAY",
+      "name": "Telefuturo (Paraguay) (1080p)",
+      "country": "Paraguay",
+      "source": "iptv-org",
+      "dead_reason": "HTTP 404",
+      "dead_url": "http://158.172.217.18:8000/play/a0ns/index.m3u8",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
+    },
+    {
+      "key": "cutuputv|DOMINICAN REPUBLIC",
+      "name": "Cutupu TV (720p) [Not 24/7]",
+      "country": "Dominican Republic",
+      "source": "iptv-org",
+      "dead_reason": "HTTP 404",
+      "dead_url": "https://stream.hiesoft.net/memfs/8607424b-0de3-487c-852a-61bcf8136701.m3u8",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
+    },
+    {
+      "key": "eclipsetv|MEXICO",
+      "name": "Eclipse TV (720p)",
+      "country": "Mexico",
+      "source": "iptv-org",
+      "dead_reason": "HTTP 404",
+      "dead_url": "https://vdo6.instainternet.com:3272/live/jobetalborezlive.m3u8",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
+    },
+    {
+      "key": "balchitv|ARUBA",
+      "name": "Balchi TV (1080p)",
+      "country": "Aruba",
+      "source": "iptv-org",
+      "dead_reason": "HTTP 404",
+      "dead_url": "https://rtmpcontrol.com:1936/balchitv-1/ngrp:balchitv-1_all/playlist.m3u8",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
+    },
+    {
+      "key": "fernandinabeachchannel|USA",
+      "name": "Fernandina Beach Channel (720p) [Not 24/7]",
+      "country": "USA",
+      "source": "iptv-org",
+      "dead_reason": "HTTP 404",
+      "dead_url": "https://edge-f.swagit.com/live/fernandinabeachfl/live-1-a/playlist.m3u8",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
+    },
+    {
+      "key": "bloombergoriginals|MEXICO",
+      "name": "Bloomberg Originals",
+      "country": "Mexico",
+      "source": "plex-live",
+      "dead_reason": "HTTP 404",
+      "dead_url": "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-61d73c3ca7b7c7f703418518/?X-Plex-Token=CJ-91h4rVXHyZD733sjU",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
+    },
+    {
+      "key": "telemotril|SPAIN",
+      "name": "Telemotril (1080p)",
+      "country": "Spain",
+      "source": "iptv-org",
+      "dead_reason": "HTTP 404",
+      "dead_url": "https://video.telemotril.com/telemotril-channel-1/index.m3u8",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
+    },
+    {
+      "key": "durangaldekotv|INTERNATIONAL",
+      "name": "Durangaldeko TV",
+      "country": "International",
+      "source": "tdtchannels",
+      "dead_reason": "HTTP 404",
+      "dead_url": "https://live.emitstream.com/hls/5f9asjsehd7gmyxsdpzu/master.m3u8",
+      "triage_run_id": "20261230T141443Z-3623",
+      "also_in_run_id": null,
+      "candidates": [],
+      "decision": "dropped",
+      "decision_reason": "Dropped: no untried replacement candidate in the archive or source copies.",
+      "restored_url": null
     }
   ],
   "working": 0,
   "unverified_retry": {
+    "run_id": "20261230T141443Z-3623",
+    "updated_utc": "2026-12-30T22:17:37Z",
+    "probe": "link_check.verify_link deep=True (HLS variant and media segment). Non-jmp2 hosts: timeout 8s, retries 1, 48 workers, 4 per host, 5,025 unique URLs; offline results confirmed in a second pass (timeout 10s, retries 1, per-host 1). jmp2.uk: timeout 6s, retries 0, 24 workers, 5,758 unique URLs; the host's 429 rate limit kept 5,733 of them unreachable (the paced per-run scraper budget handles this host by design).",
+    "retried": 10783,
+    "passes": 2,
+    "working": 479,
+    "offline": 1979,
+    "blocked": 1318,
+    "unreachable": 6991,
+    "unsupported": 16,
+    "verified_already_published": 187,
+    "verified_not_published": 292,
+    "verified_promoted": 0,
+    "dead_removed_from_published": 0,
+    "unverified_rows_in_report": 10795,
+    "unique_unverified_urls": 10783,
+    "unverified_remaining": 8325,
+    "unverified_remaining_non_jmp2": 2592,
+    "jmp2_budget_deferred_in_report": 5758,
+    "published_offline_flagged": 129,
+    "published_offline_note": "Published links that returned offline in this retry are logged in playlists/checks/link-retry-2026-12-30.json and LINK-TRIAGE.md; they were not deleted here (retry order: retry unverified links rather than deleting them). The next deep-check patch removes or repairs them.",
+    "playlist_action": "No published playlist was edited: the checked run already removed every confirmed-dead link from PremiumTV.m3u, the country files and live/USA.m3u (0 dead URLs published). All 2,016 lost stations have a decision in this ledger (20 restored, 3,634 dropped); the one working unpublished retry link for a lost station (Comedy Dynamics, Canada) is recorded in ready_to_restore for publication with the next scrape.",
+    "dominant_reasons": [
+      {
+        "name": "HTTP 429",
+        "count": 5896
+      },
+      {
+        "name": "connection refused",
+        "count": 1404
+      },
+      {
+        "name": "HTTP 403",
+        "count": 1253
+      },
+      {
+        "name": "hls, segment ok",
+        "count": 476
+      },
+      {
+        "name": "TimeoutError",
+        "count": 455
+      },
+      {
+        "name": "dns lookup failed",
+        "count": 364
+      },
+      {
+        "name": "variant HTTP 429",
+        "count": 264
+      },
+      {
+        "name": "HTTP 404",
+        "count": 158
+      },
+      {
+        "name": "SSLError",
+        "count": 89
+      },
+      {
+        "name": "timeout",
+        "count": 72
+      }
+    ],
+    "top_hosts": {
+      "jmp2.uk": {
+        "probed": 5758,
+        "statuses": {
+          "unreachable": 5733,
+          "working": 25
+        }
+      },
+      "epg.provider.plex.tv": {
+        "probed": 894,
+        "statuses": {
+          "offline": 148,
+          "working": 357,
+          "unreachable": 389
+        }
+      },
+      "i.mjh.nz": {
+        "probed": 163,
+        "statuses": {
+          "blocked": 39,
+          "offline": 52,
+          "working": 37,
+          "unreachable": 35
+        }
+      },
+      "live-manifest.production-public.tubi.io": {
+        "probed": 140,
+        "statuses": {
+          "blocked": 140
+        }
+      },
+      "31.148.48.15": {
+        "probed": 70,
+        "statuses": {
+          "unreachable": 70
+        }
+      },
+      "etvserv.xyz:55337": {
+        "probed": 66,
+        "statuses": {
+          "offline": 66
+        }
+      },
+      "d1zqtf09wb8nt5.cloudfront.net": {
+        "probed": 50,
+        "statuses": {
+          "blocked": 50
+        }
+      },
+      "ranapkz.site": {
+        "probed": 48,
+        "statuses": {
+          "blocked": 48
+        }
+      },
+      "95.143.42.59:1234": {
+        "probed": 37,
+        "statuses": {
+          "offline": 37
+        }
+      },
+      "live20.bozztv.com": {
+        "probed": 37,
+        "statuses": {
+          "unreachable": 37
+        }
+      },
+      "209.61.12.77:9000": {
+        "probed": 34,
+        "statuses": {
+          "offline": 34
+        }
+      },
+      "playlist.xtemus.com": {
+        "probed": 32,
+        "statuses": {
+          "offline": 18,
+          "unreachable": 11,
+          "blocked": 3
+        }
+      },
+      "141.94.193.53:80": {
+        "probed": 31,
+        "statuses": {
+          "unreachable": 31
+        }
+      },
+      "94.21.17.223:9981": {
+        "probed": 27,
+        "statuses": {
+          "offline": 27
+        }
+      },
+      "mumt03.tangotv.in": {
+        "probed": 27,
+        "statuses": {
+          "blocked": 27
+        }
+      },
+      "38.250.174.39:8199": {
+        "probed": 26,
+        "statuses": {
+          "offline": 26
+        }
+      },
+      "khala.futvivosk.com": {
+        "probed": 26,
+        "statuses": {
+          "blocked": 26
+        }
+      },
+      "vs-cmaf-pushb-uk-live.akamaized.net": {
+        "probed": 26,
+        "statuses": {
+          "blocked": 26
+        }
+      },
+      "stream.mcquack.net": {
+        "probed": 24,
+        "statuses": {
+          "blocked": 24
+        }
+      },
+      "94.130.33.171:8089": {
+        "probed": 23,
+        "statuses": {
+          "offline": 23
+        }
+      }
+    },
+    "ready_to_restore": [
+      {
+        "key": "comedydynamics|CANADA",
+        "name": "Comedy Dynamics",
+        "country": "Canada",
+        "source": "plex-live",
+        "url": "https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-5efe1de5e0b3f5003f5d9f76/?X-Plex-Token=CJ-91h4rVXHyZD733sjU",
+        "reason": "hls, segment ok (65536 bytes)"
+      }
+    ],
+    "artifact": "playlists/checks/link-retry-2026-12-30.json"
+  },
+  "restored_total": 19,
+  "restored_this_run": 4,
+  "restored_prior_runs": 15,
+  "restored_this_run_stations": "Adventure Earth, CinePride, COPS, PBS Kids",
+  "restored_prior_stations": [
+    "NR SR",
+    "ČT sport Plus",
+    "Nascar (1080p) [Geo-blocked]",
+    "Miami TV Fashion",
+    "STVR :24",
+    "RTP Memória",
+    "Major League Cricket",
+    "Food Network",
+    "Colors Super (396p)",
+    "Novelisima (1080p)",
+    "Cricket Gold",
+    "Escape to the Country",
+    "Ghost Hunters",
+    "12TV Alicante",
+    "NRK 1"
+  ],
+  "restored_by_run": {
+    "prior runs (20261220-20261228)": 15,
+    "20261229T155049Z-3072": 4
+  },
+  "unverified_retry_prior": {
     "run_id": "20261229T155049Z-3072",
     "updated_utc": "2026-12-29T18:36:31Z",
     "probe": "link_check.verify_link deep=True (HLS variant and media segment). Pass 1 on every unverified row of both hosts: timeout 12s, retries 1 (2 attempts), 20 workers, 4 per host. Pass 2 for epg.provider.plex.tv transient failures: timeout 15s, retries 2 (3 attempts), 8 workers, 2 per host. Follow-up for epg.provider.plex.tv: the remaining 706 HTTP 429 links were deep-probed with timeout 15s, retries 2 (3 attempts), 8 workers, 2 per host.",
@@ -52641,304 +54031,5 @@
         }
       ]
     }
-  },
-  "restored_total": 19,
-  "restored_this_run": 4,
-  "restored_prior_runs": 15,
-  "restored_this_run_stations": "Adventure Earth, CinePride, COPS, PBS Kids",
-  "restored_prior_stations": [
-    "NR SR",
-    "ČT sport Plus",
-    "Nascar (1080p) [Geo-blocked]",
-    "Miami TV Fashion",
-    "STVR :24",
-    "RTP Memória",
-    "Major League Cricket",
-    "Food Network",
-    "Colors Super (396p)",
-    "Novelisima (1080p)",
-    "Cricket Gold",
-    "Escape to the Country",
-    "Ghost Hunters",
-    "12TV Alicante",
-    "NRK 1"
-  ],
-  "restored_by_run": {
-    "prior runs (20261220-20261228)": 15,
-    "20261229T155049Z-3072": 4
-  },
-  "unverified_retry_prior": {
-    "run_id": "20261225T193328Z-3072",
-    "retried": 4279,
-    "passes": 2,
-    "working": 331,
-    "verified_already_published": 302,
-    "verified_promoted": 29,
-    "unverified_failed_twice_kept": 3948,
-    "dead_removed_from_published": 0,
-    "restored_via_pool": [
-      {
-        "key": "worldbilliardstv|INTERNATIONAL",
-        "name": "World Billiards TV",
-        "country": "International",
-        "url": "https://bit.ly/3JYZmO5?profile=inspirationLinks.m3u8",
-        "reason": "hls, segment ok (65536 bytes)"
-      },
-      {
-        "key": "filmriseaction|USA",
-        "name": "FilmRise Action (Backup 1)",
-        "country": "USA",
-        "url": "https://d3is52sgpnlx4c.cloudfront.net/10901/88885508/hls/master.m3u8?withResolution=true&ads.xumo_channelId=88885508",
-        "reason": "hls, segment ok (65536 bytes)"
-      },
-      {
-        "key": "filmrisefreemovies|USA",
-        "name": "FilmRise Free Movies (Backup 1)",
-        "country": "USA",
-        "url": "https://dbrb49pjoymg4.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/master.m3u8?ads.xumo_channelId=99991337",
-        "reason": "hls, segment ok (65536 bytes)"
-      },
-      {
-        "key": "filmrisehorror|USA",
-        "name": "FilmRise Horror (Backup 1)",
-        "country": "USA",
-        "url": "https://d3is52sgpnlx4c.cloudfront.net/10901/88885514/hls/master.m3u8?withResolution=true&ads.xumo_channelId=88885514",
-        "reason": "hls, segment ok (65536 bytes)"
-      },
-      {
-        "key": "filmrisescifi|USA",
-        "name": "FilmRise Sci-Fi (Backup 1)",
-        "country": "USA",
-        "url": "https://d3is52sgpnlx4c.cloudfront.net/10901/88885513/hls/master.m3u8?withResolution=true&ads.xumo_channelId=88885513",
-        "reason": "hls, segment ok (65536 bytes)"
-      },
-      {
-        "key": "dreadtv|USA",
-        "name": "DREAD TV",
-        "country": "USA",
-        "url": "https://144e50b7e9394d05a44271af655445f9.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/TCLTVPlus_DreadTV/playlist.m3u8",
-        "reason": "hls, segment ok (65536 bytes)"
-      },
-      {
-        "key": "mgmpresentswesterns|USA",
-        "name": "MGM Presents: Westerns",
-        "country": "USA",
-        "url": "https://linear-1148.frequency.stream/dist/tcltv/1148/hls/master/playlist.m3u8?ads.dnt=DNT&ads.ic=IC&ads.duration=DURATION&ads.app_bundle=APP_BUNDLE&ads.app_name=APP_NAME&ads.app_store_url=APP_STORE_URL&ads.device_id=DID&ads.device_make=DEVICE_MAKE&ads.device_model=DEVICE_MODEL&ads.brand_name=BRAND_NAME&ads.ifa_type=IFA_TYPE&ads.gdpr_consent=GDPR_CONSENT&ads.gdpr=GDPR&ads.us_privacy=US_PRIVACY&ads.coppa=COPPA&ads.lmt=LMT&ads.gpp_sid=GPP_SID&ads.gpp=GPP&ads.csid=CSID",
-        "reason": "hls, segment ok (65536 bytes)"
-      },
-      {
-        "key": "wired2fish|USA",
-        "name": "Wired2Fish",
-        "country": "USA",
-        "url": "https://linear-80.frequency.stream/dist/localnow/80/hls/master/playlist.m3u8",
-        "reason": "hls, segment ok (65536 bytes)"
-      },
-      {
-        "key": "womenbehindbars|USA",
-        "name": "Women Behind Bars",
-        "country": "USA",
-        "url": "https://d3f4oii5n0oeqi.cloudfront.net/11701/88884592/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=88884592&ads.xumo_streamId=88884592&declaredCC1Language=en&ads.caid=FilmRise&ads.csid=tcl2_us_womenbehindbars_ssai&ads.xumo_ifaType=%5BIFA_TYPE%5D&ads.xumo_ifa=%5BIFA%5D&ads.appName=%5BAPP_NAME%5D&ads.appVersion=%5BAPP_VERSION%5D&ads._fw_app_bundle=%5BTCL_APP_BUNDLE%5D&ads.genre=Action%252CAdventure%252CComedy%252CCrime%252CDrama%252CFamily%252CFantasy%252CHorror%252CMystery%252CRomance%252CSci-Fi%252CThriller%252CWar%252CWestern%252CSuperhero&ads._fw_content_category=IAB1-5&ads._fw_content_genre=television&ads._fw_content_language=en&ads._fw_content_rating=tv-14&ads._fw_deviceMake=%5BDEVICE_MAKE%5D&ads._fw_device_model=%5BDEVICE_MODEL%5D&ads._fw_devicetype=3-Connected_TV&ads._fw_coppa=0&ads._fw_is_lat=%5BLMT%5D&ads._fw_us_privacy=%5BUS_PRIVACY%5D&ads._fw_h_x_country=US&ads._fw_player_width=%5BPLAYER_WIDTH%5D&ads._fw_player_height=%5BPLAYER_HEIGHT%5D&ads.xumo_contentId=5&ads.xumo_contentName=FilmRise&ads.xumo_providerId=5&ads.xumo_providerName=FilmRise&ads.xumo_channelName=FilmRise&ads._fw_app_store_url=%5BTCL_APP_STORE_URL%5D",
-        "reason": "hls, segment ok (65536 bytes)"
-      },
-      {
-        "key": "xite60s70sgroove|USA",
-        "name": "XITE 60s & 70s Groove",
-        "country": "USA",
-        "url": "https://amg01243-xite-amg01243c16-tcl-us-6476.playouts.now.amagi.tv/playlist/amg01243-xitenetworksinternationalfast-xite60sn70sgroove-tclus/playlist.m3u8",
-        "reason": "hls, segment ok (65536 bytes)"
-      },
-      {
-        "key": "traceurban|INTERNATIONAL",
-        "name": "TRACE Urban",
-        "country": "International",
-        "url": "https://lightning-traceurban-samsungau.amagi.tv/playlist1080p.m3u8",
-        "reason": "hls, segment ok (65536 bytes)"
-      },
-      {
-        "key": "jail|USA",
-        "name": "JAIL (Backup 1)",
-        "country": "USA",
-        "url": "https://8748ac67.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctY2FfSmFpbElOVExfSExT/playlist.m3u8",
-        "reason": "hls, segment ok (65536 bytes)"
-      }
-    ],
-    "promoted": [
-      {
-        "name": "Channel 16",
-        "country": "Bangladesh",
-        "group": "Review",
-        "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel16bd.stream/tracks-v1a1/mono.m3u8"
-      },
-      {
-        "name": "Rupashi Bangla TV (720p)",
-        "country": "Bangladesh",
-        "group": "Entertainment",
-        "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ruposhibangla.stream/playlist.m3u8"
-      },
-      {
-        "name": "AION TV (1080p) [Not 24/7]",
-        "country": "Dominican Republic",
-        "group": "International",
-        "url": "https://edge.essastream.com/aiontelevision/playlist.m3u8"
-      },
-      {
-        "name": "Noticias 16 (720p) [Not 24/7]",
-        "country": "Dominican Republic",
-        "group": "News",
-        "url": "https://edge.essastream.com/noticias16/playlist.m3u8"
-      },
-      {
-        "name": "BABY SHARK TV",
-        "country": "USA",
-        "group": "United States",
-        "url": "https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-60d4eddeb2fdec002c141137/?X-Plex-Token=xAyvsDoaqPJjdpwzuv82"
-      },
-      {
-        "name": "BBC Home & Garden",
-        "country": "USA",
-        "group": "United States",
-        "url": "https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6308eda9ac9983739c8a29bb/?X-Plex-Token=xAyvsDoaqPJjdpwzuv82"
-      },
-      {
-        "name": "Antiques Roadshow UK",
-        "country": "USA",
-        "group": "United States",
-        "url": "https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-630902bf0417b7074a4ad95c/?X-Plex-Token=xAyvsDoaqPJjdpwzuv82"
-      },
-      {
-        "name": "Antiques Road Trip",
-        "country": "USA",
-        "group": "United States",
-        "url": "https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6348adc71159f6a5ce819b85/?X-Plex-Token=xAyvsDoaqPJjdpwzuv82"
-      },
-      {
-        "name": "Ax Men by History",
-        "country": "USA",
-        "group": "United States",
-        "url": "https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-63c1ec0e0aa23f984207af82/?X-Plex-Token=xAyvsDoaqPJjdpwzuv82"
-      },
-      {
-        "name": "Baywatch",
-        "country": "USA",
-        "group": "United States",
-        "url": "https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-63e63f20abacad42ed3d1acf/?X-Plex-Token=xAyvsDoaqPJjdpwzuv82"
-      },
-      {
-        "name": "BBC Earth",
-        "country": "USA",
-        "group": "United States",
-        "url": "https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6414a73254c537d12d8073d7/?X-Plex-Token=xAyvsDoaqPJjdpwzuv82"
-      },
-      {
-        "name": "BBC News (North America)",
-        "country": "USA",
-        "group": "United States",
-        "url": "https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-646fab0e43d6d6838db81a6a/?X-Plex-Token=xAyvsDoaqPJjdpwzuv82"
-      },
-      {
-        "name": "BBC Game Shows",
-        "country": "USA",
-        "group": "United States",
-        "url": "https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-656229e4b7d737841f30a4fb/?X-Plex-Token=xAyvsDoaqPJjdpwzuv82"
-      },
-      {
-        "name": "BBC Sci-Fi",
-        "country": "USA",
-        "group": "United States",
-        "url": "https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-65622ac05dbccec83a87b641/?X-Plex-Token=xAyvsDoaqPJjdpwzuv82"
-      },
-      {
-        "name": "BBC Comedy",
-        "country": "USA",
-        "group": "United States",
-        "url": "https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-65622fb65dbccec83a87b643/?X-Plex-Token=xAyvsDoaqPJjdpwzuv82"
-      },
-      {
-        "name": "Baby Einstein",
-        "country": "USA",
-        "group": "United States",
-        "url": "https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-69333216ac5b3f9f53442374/?X-Plex-Token=xAyvsDoaqPJjdpwzuv82"
-      },
-      {
-        "name": "Bachelor Nation",
-        "country": "USA",
-        "group": "United States",
-        "url": "https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-69d94094a5c870fb1e88f877/?X-Plex-Token=xAyvsDoaqPJjdpwzuv82"
-      },
-      {
-        "name": "Cartoonito CEE Romania (576i)",
-        "country": "UK",
-        "group": "Cartoons",
-        "url": "https://rundle.tv/proxy5.php?src=https%3A%2F%2Fflash1.bogulus1.cfd%2Fbomer%2Fusergenrx2c86jey.m3u8"
-      },
-      {
-        "name": "Periyar Vision (1080p)",
-        "country": "India",
-        "group": "Entertainment",
-        "url": "https://stream.onecloudlive.in/periyarvision/periyarvision/index.m3u8"
-      },
-      {
-        "name": "Powran Media (720p) [Not 24/7]",
-        "country": "India",
-        "group": "Entertainment",
-        "url": "https://stream.onecloudlive.in/powranmedia/livestream/index.m3u8"
-      },
-      {
-        "name": "NACTV",
-        "country": "Canada",
-        "group": "Canada",
-        "url": "https://stream2.pivotalelements.com/memfs/2d2e1038-9eb2-44df-a9b9-109de5752f3b_output_0.m3u8"
-      },
-      {
-        "name": "Jawhara TV (720p) [Not 24/7]",
-        "country": "Tunisia",
-        "group": "Africa",
-        "url": "https://streaming.toutech.net/live/jtv/index.m3u8"
-      },
-      {
-        "name": "Gen",
-        "country": "Paraguay",
-        "group": "International",
-        "url": "https://tv.mitvparaguay.com/hls?origin=https%3A%2F%2Fwww.gen.com.py&referer=https%3A%2F%2Fgentv.desdepylabs.com%2FExternal%2Fgentv&type=hls&url=https%3A%2F%2Fcopacogen.desdeparaguay.net%2Fgentv%2Fgentv_py_baja%2Fchunklist_w2016222336.m3u8%3Fk%3D6de8e821fe4afa30bafdeab37d3d09300b830f37e1c3a1499ce23c9220df2ba8%26exp%3D1794402945"
-      },
-      {
-        "name": "Canal 5 TV Max (1080p)",
-        "country": "Paraguay",
-        "group": "International",
-        "url": "https://tvmaxsa.com.py/hls/FB-430927919930380-0-AbzjnbAzAIR0NaFg.m3u8"
-      },
-      {
-        "name": "9XM",
-        "country": "India",
-        "group": "Review",
-        "url": "https://wiselp.wiseplayout.com/9XM/HD1080/HD1080.m3u8"
-      },
-      {
-        "name": "9XM (1080p)",
-        "country": "India",
-        "group": "Music",
-        "url": "https://wiselp.wiseplayout.com/9XM/master.m3u8"
-      },
-      {
-        "name": "9X Jalwa (1080p)",
-        "country": "India",
-        "group": "Music",
-        "url": "https://wiselp.wiseplayout.com/9X_Jalwa/master.m3u8"
-      },
-      {
-        "name": "9X Jhakaas",
-        "country": "India",
-        "group": "Review",
-        "url": "https://wiselp.wiseplayout.com/9X_Jhakaas/master.m3u8"
-      },
-      {
-        "name": "9X Tashan",
-        "country": "India",
-        "group": "Review",
-        "url": "https://wiselp.wiseplayout.com/9X_Tashan/master.m3u8"
-      }
-    ],
-    "updated_utc": "2026-12-28T21:46:12Z",
-    "trim_note": "Full verified_urls list removed to keep this ledger small; summary counts remain. Every promoted/replacement URL is in playlists/sources/curated-channels.m3u and PremiumTV.m3u. The 3,948 links that failed both passes stay published/unverified under the grace window."
   }
 }
