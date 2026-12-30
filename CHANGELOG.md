@@ -10,6 +10,12 @@ This GitHub file is the short index. The detailed Doc and the append-only [`play
 > [Atom feed](https://cgyegcvcecvoc.github.io/PremiumTV/data/feed.xml) show it.
 > If the site does not show a change, the generator was not re-run.
 
+## 2026-12-30 — Version 1.1.48: iPhone and iPad app
+
+- **Finishes the 1.1.47 release.** The v1.1.47 tag was published without its installers; 1.1.48 keeps the iPhone and iPad app release name and attaches the Android APK and all four macOS DMG/PKG installers again, with their SHA256SUMS and BUILD-SOURCE files, plus the unsigned iOS IPA.
+- **Link triage and deep retry.** 2,737 dead links (issue baseline 2,993) with 0 dead URLs published; deep retry of 10,783 unique unverified URLs found 479 working, 1,979 offline, 1,318 blocked, 6,991 unreachable and 16 unsupported, leaving 2,592 non-jmp2 unverified links. Drop log and source audit: `playlists/checks/LINK-TRIAGE.md`, `docs/SOURCE-AUDIT-2026-12-30.md`.
+- **Release plumbing.** VERSION 1.1.47 → 1.1.48 (`versionCode 101480000`); short release notes, app READMEs, version surfaces, update notice, download pages, blocked page and Hub moved together.
+
 ## 2026-12-29 — Version 1.1.47: iPhone and iPad app
 
 - **1.1.47 is the first publishable 1.1.46 release.** The 1.1.46 tag was withdrawn before any installer attached because the Android build's bundle tests failed on stale playlist and guide data that was already on main. The iOS release workflow, unsigned IPA packaging and version surfaces from 1.1.46 are included here unchanged.
