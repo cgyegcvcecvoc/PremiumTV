@@ -1,23 +1,23 @@
 # Merged TV guide build
 
-- **Run:** guide refresh with the scrape (`20261229T223833Z-3584`)
-- **Started:** 2026-12-29T22:38:33Z | **Finished:** 2026-12-29T22:40:31Z | **Duration:** 118.7s
+- **Run:** scheduled guide build (`20261230T030304Z-2154`)
+- **Started:** 2026-12-30T03:03:04Z | **Finished:** 2026-12-30T03:04:51Z | **Duration:** 106.5s
 - **Guide link (`.xml`):** `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/PremiumTV.xml`
 - **Gzipped:** `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/PremiumTV.xml.gz`
-- **Window:** 20261229163833 +0000 to 20261230120509 +0000 UTC (13.44h ahead, 6h back; trimmed from 48h to fit the size budget)
+- **Window:** 20261229210304 +0000 to 20261230163022 +0000 UTC (13.45h ahead, 6h back; trimmed from 48h to fit the size budget)
 
 | Result | Value |
 |---|---:|
 | Guides merged | 88 of 356 |
 | Playlist channels | 15768 |
 | Channels declared in the guide | 15768 (every playlist channel) |
-| Channels with a guide | 3181 (20.2%) |
-| Programmes in the guide | 78881 |
-| Duplicate events merged | 106323 |
-| Overlapping events dropped | 70300 |
-| Events dropped (out of window / placeholder) | 5309403 |
-| XML size | 51176 KB |
-| Gzipped size | 7600 KB |
+| Channels with a guide | 3215 (20.4%) |
+| Programmes in the guide | 78694 |
+| Duplicate events merged | 118100 |
+| Overlapping events dropped | 84556 |
+| Events dropped (out of window / placeholder) | 5292564 |
+| XML size | 50072 KB |
+| Gzipped size | 7521 KB |
 
 Published [`EPG/PremiumTV.xml`](../../EPG/PremiumTV.xml) and [`EPG/PremiumTV.xml.gz`](../../EPG/PremiumTV.xml.gz).
 
@@ -28,281 +28,281 @@ Each guide is a valid XMLTV file scoped to the matching country playlist. Channe
 | Country | Playlist channels | With programmes | Programmes | XML size | Guide | Status |
 |---|---:|---:|---:|---:|---|---|
 | Afghanistan | 6 | 0 | 0 | 1 KB | [`Afghanistan.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Afghanistan.xml) | valid XML; current verified upstream feeds |
-| Albania | 21 | 3 | 56 | 32 KB | [`Albania.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Albania.xml) | valid XML; current verified upstream feeds |
+| Albania | 21 | 3 | 46 | 26 KB | [`Albania.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Albania.xml) | valid XML; current verified upstream feeds |
 | Algeria | 3 | 0 | 0 | 0 KB | [`Algeria.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Algeria.xml) | valid XML; current verified upstream feeds |
 | Andorra | 1 | 0 | 0 | 0 KB | [`Andorra.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Andorra.xml) | valid XML; current verified upstream feeds |
 | Angola | 3 | 0 | 0 | 0 KB | [`Angola.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Angola.xml) | valid XML; current verified upstream feeds |
 | Antigua_and_Barbuda | 1 | 0 | 0 | 0 KB | [`Antigua_and_Barbuda.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Antigua_and_Barbuda.xml) | valid XML; current verified upstream feeds |
 | Arab_World | 1 | 0 | 0 | 0 KB | [`Arab_World.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Arab_World.xml) | valid XML; current verified upstream feeds |
-| Argentina | 104 | 16 | 637 | 381 KB | [`Argentina.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Argentina.xml) | valid XML; current verified upstream feeds |
-| Armenia | 8 | 1 | 41 | 40 KB | [`Armenia.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Armenia.xml) | valid XML; current verified upstream feeds |
+| Argentina | 104 | 16 | 654 | 385 KB | [`Argentina.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Argentina.xml) | valid XML; current verified upstream feeds |
+| Armenia | 8 | 2 | 81 | 69 KB | [`Armenia.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Armenia.xml) | valid XML; current verified upstream feeds |
 | Aruba | 9 | 1 | 55 | 37 KB | [`Aruba.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Aruba.xml) | valid XML; current verified upstream feeds |
-| Australia | 333 | 38 | 2620 | 1267 KB | [`Australia.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Australia.xml) | valid XML; current verified upstream feeds |
-| Austria | 191 | 11 | 816 | 533 KB | [`Austria.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Austria.xml) | valid XML; current verified upstream feeds |
-| Azerbaijan | 28 | 1 | 49 | 16 KB | [`Azerbaijan.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Azerbaijan.xml) | valid XML; current verified upstream feeds |
+| Australia | 333 | 38 | 2563 | 1241 KB | [`Australia.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Australia.xml) | valid XML; current verified upstream feeds |
+| Austria | 191 | 11 | 813 | 524 KB | [`Austria.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Austria.xml) | valid XML; current verified upstream feeds |
+| Azerbaijan | 28 | 1 | 83 | 24 KB | [`Azerbaijan.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Azerbaijan.xml) | valid XML; current verified upstream feeds |
 | Bahamas | 2 | 0 | 0 | 0 KB | [`Bahamas.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Bahamas.xml) | valid XML; current verified upstream feeds |
 | Bahrain | 5 | 0 | 0 | 1 KB | [`Bahrain.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Bahrain.xml) | valid XML; current verified upstream feeds |
 | Bangladesh | 60 | 0 | 0 | 12 KB | [`Bangladesh.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Bangladesh.xml) | valid XML; current verified upstream feeds |
 | Belarus | 20 | 0 | 0 | 4 KB | [`Belarus.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Belarus.xml) | valid XML; current verified upstream feeds |
-| Belgium | 22 | 2 | 134 | 132 KB | [`Belgium.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Belgium.xml) | valid XML; current verified upstream feeds |
+| Belgium | 22 | 2 | 132 | 127 KB | [`Belgium.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Belgium.xml) | valid XML; current verified upstream feeds |
 | Belize | 1 | 0 | 0 | 0 KB | [`Belize.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Belize.xml) | valid XML; current verified upstream feeds |
-| Benin | 8 | 1 | 78 | 31 KB | [`Benin.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Benin.xml) | valid XML; current verified upstream feeds |
+| Benin | 8 | 1 | 73 | 29 KB | [`Benin.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Benin.xml) | valid XML; current verified upstream feeds |
 | Bermuda | 1 | 0 | 0 | 0 KB | [`Bermuda.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Bermuda.xml) | valid XML; current verified upstream feeds |
-| Bolivia | 44 | 2 | 95 | 28 KB | [`Bolivia.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Bolivia.xml) | valid XML; current verified upstream feeds |
+| Bolivia | 44 | 2 | 115 | 33 KB | [`Bolivia.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Bolivia.xml) | valid XML; current verified upstream feeds |
 | Bosnia_and_Herzegovina | 9 | 0 | 0 | 1 KB | [`Bosnia_and_Herzegovina.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Bosnia_and_Herzegovina.xml) | valid XML; current verified upstream feeds |
-| Brazil | 252 | 26 | 1603 | 713 KB | [`Brazil.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Brazil.xml) | valid XML; current verified upstream feeds |
+| Brazil | 252 | 26 | 1758 | 759 KB | [`Brazil.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Brazil.xml) | valid XML; current verified upstream feeds |
 | British_Virgin_Islands | 2 | 0 | 0 | 0 KB | [`British_Virgin_Islands.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/British_Virgin_Islands.xml) | valid XML; current verified upstream feeds |
-| Bulgaria | 29 | 9 | 408 | 109 KB | [`Bulgaria.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Bulgaria.xml) | valid XML; current verified upstream feeds |
+| Bulgaria | 29 | 8 | 403 | 108 KB | [`Bulgaria.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Bulgaria.xml) | valid XML; current verified upstream feeds |
 | Burkina_Faso | 3 | 0 | 0 | 0 KB | [`Burkina_Faso.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Burkina_Faso.xml) | valid XML; current verified upstream feeds |
 | Burundi | 3 | 0 | 0 | 0 KB | [`Burundi.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Burundi.xml) | valid XML; current verified upstream feeds |
-| Cambodia | 15 | 1 | 40 | 12 KB | [`Cambodia.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Cambodia.xml) | valid XML; current verified upstream feeds |
+| Cambodia | 15 | 1 | 60 | 17 KB | [`Cambodia.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Cambodia.xml) | valid XML; current verified upstream feeds |
 | Cameroon | 7 | 0 | 0 | 1 KB | [`Cameroon.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Cameroon.xml) | valid XML; current verified upstream feeds |
-| Canada | 613 | 100 | 5730 | 3540 KB | [`Canada.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Canada.xml) | valid XML; current verified upstream feeds |
+| Canada | 613 | 100 | 5578 | 3481 KB | [`Canada.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Canada.xml) | valid XML; current verified upstream feeds |
 | Cape_Verde | 1 | 0 | 0 | 0 KB | [`Cape_Verde.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Cape_Verde.xml) | valid XML; current verified upstream feeds |
 | Caribbean_Netherlands | 3 | 0 | 0 | 0 KB | [`Caribbean_Netherlands.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Caribbean_Netherlands.xml) | valid XML; current verified upstream feeds |
 | Chad | 1 | 0 | 0 | 0 KB | [`Chad.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Chad.xml) | valid XML; current verified upstream feeds |
-| Chile | 141 | 11 | 413 | 228 KB | [`Chile.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Chile.xml) | valid XML; current verified upstream feeds |
-| China | 72 | 8 | 466 | 152 KB | [`China.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/China.xml) | valid XML; current verified upstream feeds |
-| Colombia | 66 | 13 | 790 | 432 KB | [`Colombia.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Colombia.xml) | valid XML; current verified upstream feeds |
-| Costa_Rica | 29 | 3 | 155 | 34 KB | [`Costa_Rica.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Costa_Rica.xml) | valid XML; current verified upstream feeds |
-| Croatia | 11 | 5 | 378 | 313 KB | [`Croatia.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Croatia.xml) | valid XML; current verified upstream feeds |
+| Chile | 141 | 11 | 416 | 232 KB | [`Chile.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Chile.xml) | valid XML; current verified upstream feeds |
+| China | 72 | 9 | 553 | 188 KB | [`China.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/China.xml) | valid XML; current verified upstream feeds |
+| Colombia | 66 | 13 | 825 | 460 KB | [`Colombia.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Colombia.xml) | valid XML; current verified upstream feeds |
+| Costa_Rica | 29 | 3 | 146 | 33 KB | [`Costa_Rica.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Costa_Rica.xml) | valid XML; current verified upstream feeds |
+| Croatia | 11 | 5 | 372 | 314 KB | [`Croatia.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Croatia.xml) | valid XML; current verified upstream feeds |
 | Cuba | 2 | 0 | 0 | 0 KB | [`Cuba.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Cuba.xml) | valid XML; current verified upstream feeds |
 | Curacao | 2 | 0 | 0 | 0 KB | [`Curacao.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Curacao.xml) | valid XML; current verified upstream feeds |
-| Cyprus | 12 | 1 | 39 | 33 KB | [`Cyprus.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Cyprus.xml) | valid XML; current verified upstream feeds |
-| Czechia | 103 | 55 | 3900 | 2643 KB | [`Czechia.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Czechia.xml) | valid XML; current verified upstream feeds |
+| Cyprus | 12 | 1 | 38 | 32 KB | [`Cyprus.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Cyprus.xml) | valid XML; current verified upstream feeds |
+| Czechia | 103 | 55 | 4036 | 2690 KB | [`Czechia.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Czechia.xml) | valid XML; current verified upstream feeds |
 | DR_Congo | 4 | 0 | 0 | 0 KB | [`DR_Congo.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/DR_Congo.xml) | valid XML; current verified upstream feeds |
-| Denmark | 88 | 5 | 435 | 227 KB | [`Denmark.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Denmark.xml) | valid XML; current verified upstream feeds |
+| Denmark | 88 | 5 | 474 | 242 KB | [`Denmark.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Denmark.xml) | valid XML; current verified upstream feeds |
 | Dominican_Republic | 144 | 0 | 0 | 24 KB | [`Dominican_Republic.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Dominican_Republic.xml) | valid XML; current verified upstream feeds |
-| Ecuador | 35 | 3 | 104 | 27 KB | [`Ecuador.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Ecuador.xml) | valid XML; current verified upstream feeds |
-| Egypt | 13 | 1 | 60 | 36 KB | [`Egypt.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Egypt.xml) | valid XML; current verified upstream feeds |
-| El_Salvador | 17 | 1 | 102 | 54 KB | [`El_Salvador.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/El_Salvador.xml) | valid XML; current verified upstream feeds |
+| Ecuador | 35 | 3 | 93 | 25 KB | [`Ecuador.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Ecuador.xml) | valid XML; current verified upstream feeds |
+| Egypt | 13 | 1 | 63 | 36 KB | [`Egypt.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Egypt.xml) | valid XML; current verified upstream feeds |
+| El_Salvador | 17 | 1 | 105 | 55 KB | [`El_Salvador.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/El_Salvador.xml) | valid XML; current verified upstream feeds |
 | Equatorial_Guinea | 2 | 0 | 0 | 0 KB | [`Equatorial_Guinea.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Equatorial_Guinea.xml) | valid XML; current verified upstream feeds |
-| Estonia | 16 | 5 | 72 | 35 KB | [`Estonia.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Estonia.xml) | valid XML; current verified upstream feeds |
+| Estonia | 16 | 5 | 127 | 58 KB | [`Estonia.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Estonia.xml) | valid XML; current verified upstream feeds |
 | Ethiopia | 1 | 0 | 0 | 0 KB | [`Ethiopia.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Ethiopia.xml) | valid XML; current verified upstream feeds |
 | Faroe_Islands | 2 | 0 | 0 | 0 KB | [`Faroe_Islands.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Faroe_Islands.xml) | valid XML; current verified upstream feeds |
-| Finland | 37 | 9 | 614 | 445 KB | [`Finland.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Finland.xml) | valid XML; current verified upstream feeds |
-| France | 532 | 111 | 7304 | 4040 KB | [`France.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/France.xml) | valid XML; current verified upstream feeds |
+| Finland | 37 | 9 | 589 | 422 KB | [`Finland.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Finland.xml) | valid XML; current verified upstream feeds |
+| France | 532 | 113 | 8196 | 4408 KB | [`France.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/France.xml) | valid XML; current verified upstream feeds |
 | French_Guiana | 1 | 0 | 0 | 0 KB | [`French_Guiana.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/French_Guiana.xml) | valid XML; current verified upstream feeds |
-| Georgia | 12 | 1 | 209 | 44 KB | [`Georgia.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Georgia.xml) | valid XML; current verified upstream feeds |
-| Germany | 546 | 80 | 5979 | 4185 KB | [`Germany.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Germany.xml) | valid XML; current verified upstream feeds |
-| Ghana | 8 | 2 | 23 | 11 KB | [`Ghana.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Ghana.xml) | valid XML; current verified upstream feeds |
-| Greece | 52 | 9 | 363 | 206 KB | [`Greece.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Greece.xml) | valid XML; current verified upstream feeds |
+| Georgia | 12 | 1 | 211 | 44 KB | [`Georgia.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Georgia.xml) | valid XML; current verified upstream feeds |
+| Germany | 546 | 80 | 5870 | 4096 KB | [`Germany.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Germany.xml) | valid XML; current verified upstream feeds |
+| Ghana | 8 | 2 | 25 | 12 KB | [`Ghana.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Ghana.xml) | valid XML; current verified upstream feeds |
+| Greece | 52 | 9 | 329 | 201 KB | [`Greece.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Greece.xml) | valid XML; current verified upstream feeds |
 | Guadeloupe | 4 | 0 | 0 | 0 KB | [`Guadeloupe.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Guadeloupe.xml) | valid XML; current verified upstream feeds |
 | Guam | 2 | 0 | 0 | 0 KB | [`Guam.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Guam.xml) | valid XML; current verified upstream feeds |
-| Guatemala | 10 | 1 | 57 | 30 KB | [`Guatemala.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Guatemala.xml) | valid XML; current verified upstream feeds |
+| Guatemala | 10 | 1 | 55 | 29 KB | [`Guatemala.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Guatemala.xml) | valid XML; current verified upstream feeds |
 | Guinea | 6 | 0 | 0 | 1 KB | [`Guinea.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Guinea.xml) | valid XML; current verified upstream feeds |
 | Guyana | 10 | 0 | 0 | 1 KB | [`Guyana.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Guyana.xml) | valid XML; current verified upstream feeds |
 | Haiti | 7 | 0 | 0 | 1 KB | [`Haiti.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Haiti.xml) | valid XML; current verified upstream feeds |
-| Honduras | 41 | 8 | 425 | 198 KB | [`Honduras.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Honduras.xml) | valid XML; current verified upstream feeds |
-| Hong_Kong | 5 | 4 | 375 | 139 KB | [`Hong_Kong.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Hong_Kong.xml) | valid XML; current verified upstream feeds |
-| Hungary | 103 | 56 | 4509 | 3668 KB | [`Hungary.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Hungary.xml) | valid XML; current verified upstream feeds |
-| Iceland | 3 | 2 | 98 | 45 KB | [`Iceland.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Iceland.xml) | valid XML; current verified upstream feeds |
-| India | 968 | 307 | 16586 | 8897 KB | [`India.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/India.xml) | valid XML; current verified upstream feeds |
-| Indonesia | 94 | 43 | 3120 | 714 KB | [`Indonesia.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Indonesia.xml) | valid XML; current verified upstream feeds |
-| International | 2444 | 486 | 16426 | 10891 KB | [`International.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/International.xml) | valid XML; current verified upstream feeds |
-| Iran | 115 | 2 | 85 | 46 KB | [`Iran.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Iran.xml) | valid XML; current verified upstream feeds |
+| Honduras | 41 | 8 | 445 | 202 KB | [`Honduras.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Honduras.xml) | valid XML; current verified upstream feeds |
+| Hong_Kong | 5 | 4 | 361 | 133 KB | [`Hong_Kong.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Hong_Kong.xml) | valid XML; current verified upstream feeds |
+| Hungary | 103 | 56 | 4515 | 3679 KB | [`Hungary.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Hungary.xml) | valid XML; current verified upstream feeds |
+| Iceland | 3 | 2 | 89 | 41 KB | [`Iceland.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Iceland.xml) | valid XML; current verified upstream feeds |
+| India | 968 | 307 | 19245 | 9505 KB | [`India.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/India.xml) | valid XML; current verified upstream feeds |
+| Indonesia | 94 | 44 | 3206 | 787 KB | [`Indonesia.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Indonesia.xml) | valid XML; current verified upstream feeds |
+| International | 2444 | 486 | 16264 | 10525 KB | [`International.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/International.xml) | valid XML; current verified upstream feeds |
+| Iran | 115 | 2 | 164 | 87 KB | [`Iran.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Iran.xml) | valid XML; current verified upstream feeds |
 | Iraq | 59 | 0 | 0 | 9 KB | [`Iraq.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Iraq.xml) | valid XML; current verified upstream feeds |
-| Ireland | 29 | 2 | 63 | 29 KB | [`Ireland.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Ireland.xml) | valid XML; current verified upstream feeds |
-| Israel | 86 | 9 | 277 | 138 KB | [`Israel.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Israel.xml) | valid XML; current verified upstream feeds |
-| Italy | 607 | 54 | 4024 | 1827 KB | [`Italy.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Italy.xml) | valid XML; current verified upstream feeds |
+| Ireland | 29 | 2 | 66 | 30 KB | [`Ireland.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Ireland.xml) | valid XML; current verified upstream feeds |
+| Israel | 86 | 10 | 370 | 156 KB | [`Israel.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Israel.xml) | valid XML; current verified upstream feeds |
+| Italy | 607 | 54 | 4150 | 1980 KB | [`Italy.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Italy.xml) | valid XML; current verified upstream feeds |
 | Ivory_Coast | 9 | 0 | 0 | 1 KB | [`Ivory_Coast.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Ivory_Coast.xml) | valid XML; current verified upstream feeds |
-| Jamaica | 6 | 1 | 24 | 8 KB | [`Jamaica.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Jamaica.xml) | valid XML; current verified upstream feeds |
-| Japan | 19 | 4 | 316 | 119 KB | [`Japan.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Japan.xml) | valid XML; current verified upstream feeds |
+| Jamaica | 6 | 1 | 14 | 5 KB | [`Jamaica.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Jamaica.xml) | valid XML; current verified upstream feeds |
+| Japan | 19 | 4 | 288 | 110 KB | [`Japan.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Japan.xml) | valid XML; current verified upstream feeds |
 | Jordan | 17 | 0 | 0 | 2 KB | [`Jordan.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Jordan.xml) | valid XML; current verified upstream feeds |
-| Kazakhstan | 14 | 5 | 163 | 76 KB | [`Kazakhstan.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Kazakhstan.xml) | valid XML; current verified upstream feeds |
+| Kazakhstan | 14 | 6 | 302 | 146 KB | [`Kazakhstan.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Kazakhstan.xml) | valid XML; current verified upstream feeds |
 | Kenya | 6 | 0 | 0 | 1 KB | [`Kenya.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Kenya.xml) | valid XML; current verified upstream feeds |
 | Kosovo | 7 | 0 | 0 | 1 KB | [`Kosovo.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Kosovo.xml) | valid XML; current verified upstream feeds |
 | Kuwait | 11 | 0 | 0 | 1 KB | [`Kuwait.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Kuwait.xml) | valid XML; current verified upstream feeds |
 | Kyrgyzstan | 4 | 0 | 0 | 0 KB | [`Kyrgyzstan.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Kyrgyzstan.xml) | valid XML; current verified upstream feeds |
 | Laos | 8 | 0 | 0 | 1 KB | [`Laos.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Laos.xml) | valid XML; current verified upstream feeds |
 | Latin_America | 1 | 0 | 0 | 0 KB | [`Latin_America.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Latin_America.xml) | valid XML; current verified upstream feeds |
-| Latvia | 10 | 4 | 245 | 106 KB | [`Latvia.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Latvia.xml) | valid XML; current verified upstream feeds |
-| Lebanon | 28 | 1 | 6 | 5 KB | [`Lebanon.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Lebanon.xml) | valid XML; current verified upstream feeds |
+| Latvia | 10 | 4 | 243 | 94 KB | [`Latvia.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Latvia.xml) | valid XML; current verified upstream feeds |
+| Lebanon | 28 | 1 | 17 | 8 KB | [`Lebanon.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Lebanon.xml) | valid XML; current verified upstream feeds |
 | Libya | 4 | 0 | 0 | 0 KB | [`Libya.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Libya.xml) | valid XML; current verified upstream feeds |
-| Lithuania | 8 | 5 | 177 | 59 KB | [`Lithuania.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Lithuania.xml) | valid XML; current verified upstream feeds |
-| Luxembourg | 15 | 3 | 95 | 30 KB | [`Luxembourg.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Luxembourg.xml) | valid XML; current verified upstream feeds |
+| Lithuania | 8 | 5 | 294 | 95 KB | [`Lithuania.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Lithuania.xml) | valid XML; current verified upstream feeds |
+| Luxembourg | 15 | 3 | 171 | 60 KB | [`Luxembourg.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Luxembourg.xml) | valid XML; current verified upstream feeds |
 | Macau | 3 | 0 | 0 | 0 KB | [`Macau.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Macau.xml) | valid XML; current verified upstream feeds |
 | Malawi | 1 | 0 | 0 | 0 KB | [`Malawi.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Malawi.xml) | valid XML; current verified upstream feeds |
-| Malaysia | 6 | 4 | 349 | 149 KB | [`Malaysia.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Malaysia.xml) | valid XML; current verified upstream feeds |
-| Maldives | 5 | 1 | 35 | 19 KB | [`Maldives.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Maldives.xml) | valid XML; current verified upstream feeds |
+| Malaysia | 6 | 4 | 347 | 149 KB | [`Malaysia.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Malaysia.xml) | valid XML; current verified upstream feeds |
+| Maldives | 5 | 1 | 52 | 28 KB | [`Maldives.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Maldives.xml) | valid XML; current verified upstream feeds |
 | Mali | 1 | 0 | 0 | 0 KB | [`Mali.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Mali.xml) | valid XML; current verified upstream feeds |
-| Malta | 5 | 2 | 131 | 31 KB | [`Malta.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Malta.xml) | valid XML; current verified upstream feeds |
+| Malta | 5 | 2 | 123 | 29 KB | [`Malta.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Malta.xml) | valid XML; current verified upstream feeds |
 | Martinique | 3 | 0 | 0 | 0 KB | [`Martinique.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Martinique.xml) | valid XML; current verified upstream feeds |
-| Mexico | 350 | 13 | 611 | 480 KB | [`Mexico.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Mexico.xml) | valid XML; current verified upstream feeds |
-| Moldova | 18 | 5 | 163 | 69 KB | [`Moldova.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Moldova.xml) | valid XML; current verified upstream feeds |
-| Monaco | 2 | 1 | 24 | 9 KB | [`Monaco.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Monaco.xml) | valid XML; current verified upstream feeds |
-| Mongolia | 64 | 1 | 25 | 27 KB | [`Mongolia.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Mongolia.xml) | valid XML; current verified upstream feeds |
-| Montenegro | 5 | 1 | 148 | 78 KB | [`Montenegro.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Montenegro.xml) | valid XML; current verified upstream feeds |
-| Morocco | 9 | 1 | 22 | 6 KB | [`Morocco.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Morocco.xml) | valid XML; current verified upstream feeds |
-| Mozambique | 7 | 0 | 0 | 1 KB | [`Mozambique.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Mozambique.xml) | valid XML; current verified upstream feeds |
+| Mexico | 350 | 13 | 643 | 505 KB | [`Mexico.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Mexico.xml) | valid XML; current verified upstream feeds |
+| Moldova | 18 | 7 | 409 | 165 KB | [`Moldova.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Moldova.xml) | valid XML; current verified upstream feeds |
+| Monaco | 2 | 1 | 85 | 34 KB | [`Monaco.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Monaco.xml) | valid XML; current verified upstream feeds |
+| Mongolia | 64 | 1 | 43 | 38 KB | [`Mongolia.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Mongolia.xml) | valid XML; current verified upstream feeds |
+| Montenegro | 5 | 1 | 136 | 72 KB | [`Montenegro.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Montenegro.xml) | valid XML; current verified upstream feeds |
+| Morocco | 9 | 1 | 56 | 14 KB | [`Morocco.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Morocco.xml) | valid XML; current verified upstream feeds |
+| Mozambique | 7 | 1 | 64 | 16 KB | [`Mozambique.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Mozambique.xml) | valid XML; current verified upstream feeds |
 | Myanmar | 13 | 0 | 0 | 2 KB | [`Myanmar.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Myanmar.xml) | valid XML; current verified upstream feeds |
 | Namibia | 1 | 0 | 0 | 0 KB | [`Namibia.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Namibia.xml) | valid XML; current verified upstream feeds |
-| Nepal | 9 | 1 | 95 | 26 KB | [`Nepal.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Nepal.xml) | valid XML; current verified upstream feeds |
-| Netherlands | 138 | 21 | 1987 | 1599 KB | [`Netherlands.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Netherlands.xml) | valid XML; current verified upstream feeds |
-| New_Zealand | 19 | 6 | 407 | 168 KB | [`New_Zealand.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/New_Zealand.xml) | valid XML; current verified upstream feeds |
+| Nepal | 9 | 1 | 87 | 25 KB | [`Nepal.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Nepal.xml) | valid XML; current verified upstream feeds |
+| Netherlands | 138 | 21 | 2062 | 1636 KB | [`Netherlands.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Netherlands.xml) | valid XML; current verified upstream feeds |
+| New_Zealand | 19 | 6 | 395 | 165 KB | [`New_Zealand.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/New_Zealand.xml) | valid XML; current verified upstream feeds |
 | Nicaragua | 3 | 0 | 0 | 0 KB | [`Nicaragua.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Nicaragua.xml) | valid XML; current verified upstream feeds |
-| Nigeria | 32 | 2 | 106 | 52 KB | [`Nigeria.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Nigeria.xml) | valid XML; current verified upstream feeds |
+| Nigeria | 32 | 2 | 106 | 63 KB | [`Nigeria.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Nigeria.xml) | valid XML; current verified upstream feeds |
 | North_Korea | 4 | 0 | 0 | 1 KB | [`North_Korea.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/North_Korea.xml) | valid XML; current verified upstream feeds |
-| North_Macedonia | 8 | 3 | 210 | 161 KB | [`North_Macedonia.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/North_Macedonia.xml) | valid XML; current verified upstream feeds |
-| Norway | 89 | 1 | 135 | 99 KB | [`Norway.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Norway.xml) | valid XML; current verified upstream feeds |
+| North_Macedonia | 8 | 3 | 203 | 156 KB | [`North_Macedonia.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/North_Macedonia.xml) | valid XML; current verified upstream feeds |
+| Norway | 89 | 1 | 127 | 94 KB | [`Norway.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Norway.xml) | valid XML; current verified upstream feeds |
 | Oman | 8 | 0 | 0 | 1 KB | [`Oman.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Oman.xml) | valid XML; current verified upstream feeds |
-| Pakistan | 41 | 1 | 83 | 38 KB | [`Pakistan.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Pakistan.xml) | valid XML; current verified upstream feeds |
+| Pakistan | 41 | 1 | 111 | 50 KB | [`Pakistan.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Pakistan.xml) | valid XML; current verified upstream feeds |
 | Palestine | 12 | 0 | 0 | 2 KB | [`Palestine.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Palestine.xml) | valid XML; current verified upstream feeds |
 | Panama | 7 | 0 | 0 | 1 KB | [`Panama.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Panama.xml) | valid XML; current verified upstream feeds |
 | Papua_New_Guinea | 1 | 0 | 0 | 0 KB | [`Papua_New_Guinea.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Papua_New_Guinea.xml) | valid XML; current verified upstream feeds |
-| Paraguay | 28 | 3 | 133 | 71 KB | [`Paraguay.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Paraguay.xml) | valid XML; current verified upstream feeds |
-| Peru | 126 | 8 | 366 | 205 KB | [`Peru.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Peru.xml) | valid XML; current verified upstream feeds |
-| Philippines | 12 | 4 | 165 | 46 KB | [`Philippines.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Philippines.xml) | valid XML; current verified upstream feeds |
-| Poland | 101 | 38 | 3099 | 2419 KB | [`Poland.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Poland.xml) | valid XML; current verified upstream feeds |
-| Portugal | 59 | 20 | 1179 | 1158 KB | [`Portugal.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Portugal.xml) | valid XML; current verified upstream feeds |
-| Puerto_Rico | 24 | 1 | 54 | 30 KB | [`Puerto_Rico.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Puerto_Rico.xml) | valid XML; current verified upstream feeds |
-| Qatar | 23 | 9 | 374 | 117 KB | [`Qatar.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Qatar.xml) | valid XML; current verified upstream feeds |
+| Paraguay | 28 | 3 | 128 | 69 KB | [`Paraguay.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Paraguay.xml) | valid XML; current verified upstream feeds |
+| Peru | 126 | 8 | 358 | 201 KB | [`Peru.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Peru.xml) | valid XML; current verified upstream feeds |
+| Philippines | 12 | 4 | 165 | 47 KB | [`Philippines.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Philippines.xml) | valid XML; current verified upstream feeds |
+| Poland | 101 | 38 | 3119 | 2414 KB | [`Poland.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Poland.xml) | valid XML; current verified upstream feeds |
+| Portugal | 59 | 20 | 1130 | 1115 KB | [`Portugal.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Portugal.xml) | valid XML; current verified upstream feeds |
+| Puerto_Rico | 24 | 1 | 53 | 29 KB | [`Puerto_Rico.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Puerto_Rico.xml) | valid XML; current verified upstream feeds |
+| Qatar | 23 | 9 | 382 | 121 KB | [`Qatar.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Qatar.xml) | valid XML; current verified upstream feeds |
 | Republic_of_the_Congo | 1 | 0 | 0 | 0 KB | [`Republic_of_the_Congo.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Republic_of_the_Congo.xml) | valid XML; current verified upstream feeds |
-| Romania | 169 | 85 | 4787 | 2317 KB | [`Romania.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Romania.xml) | valid XML; current verified upstream feeds |
-| Russia | 314 | 29 | 1940 | 1820 KB | [`Russia.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Russia.xml) | valid XML; current verified upstream feeds |
+| Romania | 169 | 85 | 4818 | 2360 KB | [`Romania.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Romania.xml) | valid XML; current verified upstream feeds |
+| Russia | 314 | 29 | 3109 | 2682 KB | [`Russia.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Russia.xml) | valid XML; current verified upstream feeds |
 | Rwanda | 5 | 0 | 0 | 0 KB | [`Rwanda.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Rwanda.xml) | valid XML; current verified upstream feeds |
 | Saint_Kitts_and_Nevis | 1 | 0 | 0 | 0 KB | [`Saint_Kitts_and_Nevis.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Saint_Kitts_and_Nevis.xml) | valid XML; current verified upstream feeds |
 | Saint_Lucia | 2 | 0 | 0 | 0 KB | [`Saint_Lucia.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Saint_Lucia.xml) | valid XML; current verified upstream feeds |
 | San_Marino | 2 | 0 | 0 | 0 KB | [`San_Marino.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/San_Marino.xml) | valid XML; current verified upstream feeds |
-| Saudi_Arabia | 55 | 3 | 70 | 29 KB | [`Saudi_Arabia.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Saudi_Arabia.xml) | valid XML; current verified upstream feeds |
+| Saudi_Arabia | 55 | 5 | 149 | 48 KB | [`Saudi_Arabia.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Saudi_Arabia.xml) | valid XML; current verified upstream feeds |
 | Senegal | 4 | 0 | 0 | 0 KB | [`Senegal.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Senegal.xml) | valid XML; current verified upstream feeds |
-| Serbia | 31 | 12 | 666 | 206 KB | [`Serbia.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Serbia.xml) | valid XML; current verified upstream feeds |
+| Serbia | 31 | 12 | 638 | 197 KB | [`Serbia.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Serbia.xml) | valid XML; current verified upstream feeds |
 | Sierra_Leone | 1 | 0 | 0 | 0 KB | [`Sierra_Leone.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Sierra_Leone.xml) | valid XML; current verified upstream feeds |
-| Singapore | 21 | 7 | 559 | 268 KB | [`Singapore.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Singapore.xml) | valid XML; current verified upstream feeds |
+| Singapore | 21 | 7 | 521 | 250 KB | [`Singapore.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Singapore.xml) | valid XML; current verified upstream feeds |
 | Sint_Maarten | 5 | 0 | 0 | 1 KB | [`Sint_Maarten.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Sint_Maarten.xml) | valid XML; current verified upstream feeds |
-| Slovakia | 48 | 4 | 693 | 199 KB | [`Slovakia.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Slovakia.xml) | valid XML; current verified upstream feeds |
+| Slovakia | 48 | 4 | 1137 | 320 KB | [`Slovakia.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Slovakia.xml) | valid XML; current verified upstream feeds |
 | Slovenia | 4 | 0 | 0 | 0 KB | [`Slovenia.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Slovenia.xml) | valid XML; current verified upstream feeds |
 | Somalia | 4 | 0 | 0 | 0 KB | [`Somalia.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Somalia.xml) | valid XML; current verified upstream feeds |
-| South_Africa | 18 | 8 | 343 | 138 KB | [`South_Africa.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/South_Africa.xml) | valid XML; current verified upstream feeds |
-| South_Korea | 233 | 7 | 483 | 218 KB | [`South_Korea.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/South_Korea.xml) | valid XML; current verified upstream feeds |
-| Spain | 500 | 30 | 1266 | 908 KB | [`Spain.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Spain.xml) | valid XML; current verified upstream feeds |
-| Sri_Lanka | 7 | 1 | 10 | 4 KB | [`Sri_Lanka.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Sri_Lanka.xml) | valid XML; current verified upstream feeds |
+| South_Africa | 18 | 8 | 438 | 175 KB | [`South_Africa.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/South_Africa.xml) | valid XML; current verified upstream feeds |
+| South_Korea | 233 | 7 | 583 | 255 KB | [`South_Korea.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/South_Korea.xml) | valid XML; current verified upstream feeds |
+| Spain | 500 | 31 | 1302 | 905 KB | [`Spain.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Spain.xml) | valid XML; current verified upstream feeds |
+| Sri_Lanka | 7 | 1 | 27 | 10 KB | [`Sri_Lanka.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Sri_Lanka.xml) | valid XML; current verified upstream feeds |
 | Sudan | 3 | 0 | 0 | 0 KB | [`Sudan.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Sudan.xml) | valid XML; current verified upstream feeds |
 | Suriname | 1 | 0 | 0 | 0 KB | [`Suriname.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Suriname.xml) | valid XML; current verified upstream feeds |
-| Sweden | 353 | 2 | 154 | 149 KB | [`Sweden.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Sweden.xml) | valid XML; current verified upstream feeds |
-| Switzerland | 216 | 8 | 703 | 493 KB | [`Switzerland.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Switzerland.xml) | valid XML; current verified upstream feeds |
-| Syria | 10 | 1 | 6 | 3 KB | [`Syria.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Syria.xml) | valid XML; current verified upstream feeds |
-| Taiwan | 14 | 2 | 175 | 71 KB | [`Taiwan.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Taiwan.xml) | valid XML; current verified upstream feeds |
+| Sweden | 353 | 2 | 175 | 154 KB | [`Sweden.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Sweden.xml) | valid XML; current verified upstream feeds |
+| Switzerland | 216 | 8 | 674 | 475 KB | [`Switzerland.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Switzerland.xml) | valid XML; current verified upstream feeds |
+| Syria | 10 | 1 | 15 | 5 KB | [`Syria.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Syria.xml) | valid XML; current verified upstream feeds |
+| Taiwan | 14 | 2 | 159 | 64 KB | [`Taiwan.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Taiwan.xml) | valid XML; current verified upstream feeds |
 | Tanzania | 3 | 0 | 0 | 0 KB | [`Tanzania.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Tanzania.xml) | valid XML; current verified upstream feeds |
-| Thailand | 71 | 1 | 71 | 59 KB | [`Thailand.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Thailand.xml) | valid XML; current verified upstream feeds |
+| Thailand | 71 | 1 | 66 | 55 KB | [`Thailand.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Thailand.xml) | valid XML; current verified upstream feeds |
 | Togo | 6 | 0 | 0 | 1 KB | [`Togo.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Togo.xml) | valid XML; current verified upstream feeds |
-| Trinidad_and_Tobago | 6 | 1 | 38 | 14 KB | [`Trinidad_and_Tobago.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Trinidad_and_Tobago.xml) | valid XML; current verified upstream feeds |
+| Trinidad_and_Tobago | 6 | 1 | 36 | 13 KB | [`Trinidad_and_Tobago.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Trinidad_and_Tobago.xml) | valid XML; current verified upstream feeds |
 | Tunisia | 5 | 0 | 0 | 1 KB | [`Tunisia.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Tunisia.xml) | valid XML; current verified upstream feeds |
-| Turkey | 159 | 39 | 2415 | 1544 KB | [`Turkey.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Turkey.xml) | valid XML; current verified upstream feeds |
+| Turkey | 159 | 40 | 2505 | 1554 KB | [`Turkey.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Turkey.xml) | valid XML; current verified upstream feeds |
 | Turkmenistan | 8 | 0 | 0 | 1 KB | [`Turkmenistan.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Turkmenistan.xml) | valid XML; current verified upstream feeds |
-| UK | 632 | 97 | 6040 | 2499 KB | [`UK.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/UK.xml) | valid XML; current verified upstream feeds |
-| USA | 3157 | 1348 | 68696 | 49764 KB | [`USA.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/USA.xml) | valid XML; current verified upstream feeds |
-| Uganda | 13 | 2 | 69 | 25 KB | [`Uganda.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Uganda.xml) | valid XML; current verified upstream feeds |
-| Ukraine | 76 | 6 | 327 | 149 KB | [`Ukraine.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Ukraine.xml) | valid XML; current verified upstream feeds |
-| United_Arab_Emirates | 46 | 2 | 152 | 61 KB | [`United_Arab_Emirates.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/United_Arab_Emirates.xml) | valid XML; current verified upstream feeds |
+| UK | 632 | 97 | 6845 | 2766 KB | [`UK.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/UK.xml) | valid XML; current verified upstream feeds |
+| USA | 3157 | 1349 | 65834 | 47358 KB | [`USA.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/USA.xml) | valid XML; current verified upstream feeds |
+| Uganda | 13 | 2 | 79 | 29 KB | [`Uganda.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Uganda.xml) | valid XML; current verified upstream feeds |
+| Ukraine | 76 | 6 | 421 | 180 KB | [`Ukraine.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Ukraine.xml) | valid XML; current verified upstream feeds |
+| United_Arab_Emirates | 46 | 3 | 179 | 68 KB | [`United_Arab_Emirates.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/United_Arab_Emirates.xml) | valid XML; current verified upstream feeds |
 | Uruguay | 5 | 0 | 0 | 1 KB | [`Uruguay.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Uruguay.xml) | valid XML; current verified upstream feeds |
-| Uzbekistan | 22 | 2 | 45 | 13 KB | [`Uzbekistan.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Uzbekistan.xml) | valid XML; current verified upstream feeds |
-| Vatican_City | 1 | 1 | 55 | 10 KB | [`Vatican_City.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Vatican_City.xml) | valid XML; current verified upstream feeds |
-| Venezuela | 42 | 2 | 272 | 116 KB | [`Venezuela.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Venezuela.xml) | valid XML; current verified upstream feeds |
-| Vietnam | 64 | 11 | 1003 | 237 KB | [`Vietnam.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Vietnam.xml) | valid XML; current verified upstream feeds |
+| Uzbekistan | 22 | 4 | 162 | 57 KB | [`Uzbekistan.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Uzbekistan.xml) | valid XML; current verified upstream feeds |
+| Vatican_City | 1 | 1 | 51 | 9 KB | [`Vatican_City.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Vatican_City.xml) | valid XML; current verified upstream feeds |
+| Venezuela | 42 | 2 | 259 | 112 KB | [`Venezuela.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Venezuela.xml) | valid XML; current verified upstream feeds |
+| Vietnam | 64 | 28 | 1099 | 273 KB | [`Vietnam.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Vietnam.xml) | valid XML; current verified upstream feeds |
 | Western_Sahara | 1 | 0 | 0 | 0 KB | [`Western_Sahara.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Western_Sahara.xml) | valid XML; current verified upstream feeds |
 | Yemen | 2 | 0 | 0 | 0 KB | [`Yemen.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Yemen.xml) | valid XML; current verified upstream feeds |
 | Zimbabwe | 1 | 0 | 0 | 0 KB | [`Zimbabwe.xml`](https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Zimbabwe.xml) | valid XML; current verified upstream feeds |
 
 ## Size trimming
 
-- 106.1 MB over the 50 MB budget: window cut from 48h to 22.2h ahead
-- 66.0 MB over the 50 MB budget: window cut from 22h to 16.5h ahead
-- 55.8 MB over the 50 MB budget: window cut from 16h to 14.4h ahead
-- 51.9 MB over the 50 MB budget: window cut from 14h to 13.4h ahead
+- 106.7 MB over the 50 MB budget: window cut from 48h to 22.0h ahead
+- 66.6 MB over the 50 MB budget: window cut from 22h to 16.2h ahead
+- 55.0 MB over the 50 MB budget: window cut from 16h to 14.5h ahead
+- 51.3 MB over the 50 MB budget: window cut from 14h to 13.5h ahead
 
 ## Upstream guides
 
 | Guide | Status | Channels seen | Matched | By id | By name | Programmes kept | Dropped | Read |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| `epg.xml.gz` | ok | 15954 | 1764 | 1 | 1763 | 74964 | 1060710 | 55991 KB |
-| `guide.xml.gz` | ok | 1401 | 997 | 503 | 494 | 31239 | 31633 | 4626 KB |
-| `us.xml.gz` | ok | 815 | 544 | 263 | 281 | 32201 | 21026 | 3224 KB |
-| `us.xml.gz` | ok | 466 | 396 | 153 | 243 | 8069 | 1561 | 1003 KB |
-| `epg_RU.xml.gz` | ok | 4334 | 342 | 0 | 342 | 11683 | 200250 | 15656 KB |
-| `epg_US.xml.gz` | ok | 5548 | 287 | 0 | 287 | 15102 | 419584 | 20327 KB |
-| `epg_IN.xml.gz` | ok | 523 | 282 | 0 | 282 | 4202 | 16151 | 690 KB |
-| `epg-us.xml.gz` | ok | 12562 | 219 | 219 | 0 | 15002 | 1146661 | 65497 KB |
-| `epg_GB.xml.gz` | ok | 744 | 195 | 0 | 195 | 12544 | 40356 | 2372 KB |
-| `epg-in.xml.gz` | ok | 276 | 175 | 175 | 0 | 14676 | 43675 | 2712 KB |
-| `TV.xml` | ok | 190 | 151 | 120 | 31 | 9975 | 12336 | 20420 KB |
-| `tubi_epg.xml` | ok | 276 | 124 | 3 | 121 | 4151 | 8136 | 3193 KB |
-| `epg_AU.xml.gz` | ok | 205 | 121 | 0 | 121 | 4334 | 9436 | 802 KB |
-| `epg_FR.xml.gz` | ok | 408 | 120 | 0 | 120 | 2650 | 12976 | 707 KB |
-| `epg_CA.xml.gz` | ok | 696 | 101 | 0 | 101 | 6155 | 54613 | 2906 KB |
-| `epg_DE.xml.gz` | ok | 249 | 76 | 0 | 76 | 5674 | 17025 | 1581 KB |
-| `epg-ro.xml.gz` | ok | 257 | 72 | 72 | 0 | 4323 | 38347 | 1616 KB |
-| `epg_SG.xml.gz` | ok | 357 | 69 | 0 | 69 | 3322 | 25526 | 1174 KB |
-| `epg-fr.xml.gz` | ok | 383 | 67 | 67 | 0 | 4543 | 51024 | 4198 KB |
-| `epg-de.xml.gz` | ok | 383 | 55 | 55 | 0 | 4256 | 72084 | 9534 KB |
-| `epg-hu.xml.gz` | ok | 131 | 54 | 54 | 0 | 4161 | 31662 | 3378 KB |
-| `epg-ca.xml.gz` | ok | 804 | 48 | 48 | 0 | 2775 | 117872 | 9756 KB |
-| `epg_ZA.xml.gz` | ok | 276 | 48 | 0 | 48 | 2719 | 16901 | 953 KB |
-| `lg_channels_us.xml` | ok | 59 | 47 | 21 | 26 | 381 | 102 | 192 KB |
-| `epg_MY.xml.gz` | ok | 342 | 46 | 1 | 45 | 3196 | 39477 | 1340 KB |
-| `epg_ID.xml.gz` | ok | 194 | 45 | 0 | 45 | 2740 | 12914 | 204 KB |
-| `epg-cz.xml.gz` | ok | 233 | 44 | 44 | 0 | 3328 | 49629 | 5449 KB |
-| `epg_CN.xml.gz` | ok | 697 | 42 | 0 | 42 | 2528 | 39409 | 501 KB |
-| `epg-it.xml.gz` | ok | 267 | 39 | 39 | 0 | 3310 | 33721 | 1803 KB |
-| `epg_HK.xml.gz` | ok | 235 | 38 | 0 | 38 | 2299 | 43364 | 1655 KB |
-| `epg_VN.xml.gz` | ok | 140 | 34 | 0 | 34 | 0 | 0 | 1 KB |
-| `epg-tr.xml.gz` | ok | 81 | 31 | 31 | 0 | 2040 | 19014 | 2610 KB |
-| `epg_BR.xml.gz` | ok | 339 | 30 | 0 | 30 | 1997 | 13777 | 342 KB |
-| `epg-es.xml.gz` | ok | 283 | 24 | 24 | 0 | 1094 | 37920 | 4564 KB |
-| `epg-pl.xml.gz` | ok | 402 | 23 | 23 | 0 | 2347 | 100992 | 12385 KB |
-| `epg-pt.xml.gz` | ok | 146 | 18 | 17 | 1 | 949 | 33658 | 5091 KB |
-| `epg_NZ.xml.gz` | ok | 37 | 17 | 0 | 17 | 619 | 4350 | 214 KB |
-| `epg_TW.xml.gz` | ok | 329 | 17 | 0 | 17 | 1255 | 48730 | 1582 KB |
-| `epg-nl.xml.gz` | ok | 153 | 15 | 15 | 0 | 1771 | 35542 | 11957 KB |
-| `epg-br.xml.gz` | ok | 138 | 14 | 14 | 0 | 932 | 28155 | 3739 KB |
-| `epg-ar.xml.gz` | ok | 138 | 13 | 13 | 0 | 525 | 26169 | 3491 KB |
-| `epg-rs.xml.gz` | ok | 239 | 12 | 12 | 0 | 712 | 26414 | 995 KB |
-| `epg-vn.xml.gz` | ok | 42 | 11 | 11 | 0 | 1003 | 3916 | 90 KB |
-| `epg-cl.xml.gz` | ok | 138 | 10 | 10 | 0 | 388 | 31513 | 4024 KB |
-| `epg_JP.xml.gz` | ok | 229 | 10 | 0 | 10 | 541 | 32920 | 2053 KB |
-| `epg-at.xml.gz` | ok | 261 | 9 | 9 | 0 | 661 | 40595 | 5705 KB |
-| `epg-bg.xml.gz` | ok | 102 | 9 | 9 | 0 | 408 | 21263 | 461 KB |
-| `epg-fi.xml.gz` | ok | 111 | 9 | 9 | 0 | 614 | 21206 | 1830 KB |
-| `epg-ru.xml.gz` | ok | 198 | 9 | 9 | 0 | 626 | 39372 | 4350 KB |
-| `epg_PH.xml.gz` | ok | 72 | 9 | 0 | 9 | 191 | 4164 | 140 KB |
-| `epg-co.xml.gz` | ok | 142 | 8 | 8 | 0 | 615 | 26606 | 3587 KB |
-| `epg-mx.xml.gz` | ok | 137 | 8 | 8 | 0 | 434 | 20809 | 2309 KB |
-| `epg-pe.xml.gz` | ok | 102 | 8 | 8 | 0 | 410 | 15866 | 2093 KB |
-| `epg-hr.xml.gz` | ok | 220 | 7 | 7 | 0 | 461 | 38440 | 3443 KB |
-| `epg-hn.xml.gz` | ok | 107 | 7 | 7 | 0 | 385 | 15171 | 2025 KB |
+| `epg.xml.gz` | ok | 15966 | 1769 | 1 | 1768 | 97248 | 1044861 | 56467 KB |
+| `guide.xml.gz` | ok | 1401 | 997 | 503 | 494 | 26456 | 36416 | 4626 KB |
+| `us.xml.gz` | ok | 815 | 544 | 263 | 281 | 29263 | 24007 | 3225 KB |
+| `us.xml.gz` | ok | 466 | 396 | 153 | 243 | 8052 | 1562 | 1000 KB |
+| `epg_RU.xml.gz` | ok | 4343 | 347 | 0 | 347 | 19494 | 194721 | 15941 KB |
+| `epg_US.xml.gz` | ok | 5548 | 287 | 0 | 287 | 17001 | 413739 | 19964 KB |
+| `epg_IN.xml.gz` | ok | 523 | 282 | 0 | 282 | 2347 | 18006 | 690 KB |
+| `epg-us.xml.gz` | ok | 12562 | 219 | 219 | 0 | 14947 | 1146392 | 65508 KB |
+| `epg_GB.xml.gz` | ok | 744 | 195 | 0 | 195 | 14606 | 38353 | 2357 KB |
+| `epg-in.xml.gz` | ok | 276 | 175 | 175 | 0 | 14750 | 43601 | 2712 KB |
+| `TV.xml` | ok | 190 | 151 | 120 | 31 | 9874 | 12331 | 20341 KB |
+| `tubi_epg.xml` | ok | 276 | 124 | 3 | 121 | 3565 | 8722 | 3193 KB |
+| `epg_AU.xml.gz` | ok | 205 | 121 | 0 | 121 | 4160 | 9592 | 800 KB |
+| `epg_FR.xml.gz` | ok | 411 | 120 | 0 | 120 | 7743 | 21214 | 1231 KB |
+| `epg_CA.xml.gz` | ok | 696 | 101 | 0 | 101 | 5794 | 54280 | 2909 KB |
+| `epg_DE.xml.gz` | ok | 249 | 76 | 0 | 76 | 5299 | 17149 | 1589 KB |
+| `epg-ro.xml.gz` | ok | 257 | 72 | 72 | 0 | 4312 | 38358 | 1616 KB |
+| `epg_SG.xml.gz` | ok | 357 | 69 | 0 | 69 | 3201 | 26256 | 1198 KB |
+| `epg-fr.xml.gz` | ok | 383 | 67 | 67 | 0 | 4459 | 51108 | 4198 KB |
+| `epg-de.xml.gz` | ok | 383 | 55 | 55 | 0 | 4183 | 72157 | 9534 KB |
+| `epg-hu.xml.gz` | ok | 131 | 54 | 54 | 0 | 4148 | 31675 | 3378 KB |
+| `epg-ca.xml.gz` | ok | 804 | 48 | 48 | 0 | 2765 | 117882 | 9756 KB |
+| `epg_ZA.xml.gz` | ok | 276 | 48 | 0 | 48 | 3799 | 16599 | 992 KB |
+| `lg_channels_us.xml` | ok | 59 | 47 | 21 | 26 | 379 | 108 | 192 KB |
+| `epg_MY.xml.gz` | ok | 342 | 46 | 1 | 45 | 3174 | 39147 | 1344 KB |
+| `epg_ID.xml.gz` | ok | 195 | 45 | 0 | 45 | 2695 | 11711 | 200 KB |
+| `epg-cz.xml.gz` | ok | 233 | 44 | 44 | 0 | 3323 | 49634 | 5449 KB |
+| `epg_CN.xml.gz` | ok | 697 | 42 | 0 | 42 | 2784 | 35326 | 456 KB |
+| `epg-it.xml.gz` | ok | 267 | 39 | 39 | 0 | 3309 | 33722 | 1803 KB |
+| `epg_HK.xml.gz` | ok | 235 | 38 | 0 | 38 | 2157 | 43594 | 1642 KB |
+| `epg_VN.xml.gz` | ok | 140 | 34 | 0 | 34 | 781 | 2751 | 77 KB |
+| `epg-tr.xml.gz` | ok | 81 | 31 | 31 | 0 | 2050 | 19004 | 2610 KB |
+| `epg_BR.xml.gz` | ok | 339 | 30 | 0 | 30 | 2300 | 10033 | 245 KB |
+| `epg-es.xml.gz` | ok | 283 | 24 | 24 | 0 | 1040 | 37974 | 4564 KB |
+| `epg-pl.xml.gz` | ok | 402 | 23 | 23 | 0 | 2305 | 101034 | 12385 KB |
+| `epg-pt.xml.gz` | ok | 146 | 18 | 17 | 1 | 906 | 33701 | 5091 KB |
+| `epg_NZ.xml.gz` | ok | 37 | 17 | 0 | 17 | 739 | 4276 | 217 KB |
+| `epg_TW.xml.gz` | ok | 329 | 17 | 0 | 17 | 1190 | 48726 | 1569 KB |
+| `epg-nl.xml.gz` | ok | 153 | 15 | 15 | 0 | 1709 | 35604 | 11957 KB |
+| `epg-br.xml.gz` | ok | 138 | 14 | 14 | 0 | 950 | 28137 | 3739 KB |
+| `epg-ar.xml.gz` | ok | 138 | 13 | 13 | 0 | 522 | 26172 | 3491 KB |
+| `epg-rs.xml.gz` | ok | 239 | 12 | 12 | 0 | 686 | 26440 | 995 KB |
+| `epg-vn.xml.gz` | ok | 42 | 11 | 11 | 0 | 913 | 4006 | 90 KB |
+| `epg-cl.xml.gz` | ok | 138 | 10 | 10 | 0 | 385 | 31516 | 4024 KB |
+| `epg_JP.xml.gz` | ok | 229 | 10 | 0 | 10 | 487 | 33346 | 2137 KB |
+| `epg-at.xml.gz` | ok | 261 | 9 | 9 | 0 | 649 | 40607 | 5705 KB |
+| `epg-bg.xml.gz` | ok | 102 | 9 | 9 | 0 | 403 | 21268 | 461 KB |
+| `epg-fi.xml.gz` | ok | 111 | 9 | 9 | 0 | 589 | 21231 | 1830 KB |
+| `epg-ru.xml.gz` | ok | 198 | 9 | 9 | 0 | 608 | 39390 | 4350 KB |
+| `epg_PH.xml.gz` | ok | 71 | 9 | 0 | 9 | 169 | 3414 | 115 KB |
+| `epg-co.xml.gz` | ok | 142 | 8 | 8 | 0 | 618 | 26603 | 3587 KB |
+| `epg-mx.xml.gz` | ok | 137 | 8 | 8 | 0 | 423 | 20820 | 2309 KB |
+| `epg-pe.xml.gz` | ok | 102 | 8 | 8 | 0 | 404 | 15872 | 2093 KB |
+| `epg-hr.xml.gz` | ok | 220 | 7 | 7 | 0 | 451 | 38450 | 3443 KB |
+| `epg-hn.xml.gz` | ok | 107 | 7 | 7 | 0 | 389 | 15167 | 2025 KB |
 | `epg-sa.xml.gz` | ok | 111 | 7 | 7 | 0 | 0 | 18587 | 1637 KB |
-| `epg-au.xml.gz` | ok | 487 | 6 | 6 | 0 | 371 | 51218 | 5373 KB |
-| `epg-gr.xml.gz` | ok | 171 | 6 | 6 | 0 | 244 | 16112 | 2008 KB |
-| `epg-id.xml.gz` | ok | 131 | 6 | 6 | 0 | 376 | 14856 | 172 KB |
-| `epg-dk.xml.gz` | ok | 173 | 5 | 5 | 0 | 340 | 26401 | 2453 KB |
-| `epg-il.xml.gz` | ok | 135 | 5 | 5 | 0 | 224 | 29553 | 1888 KB |
-| `epg-ch.xml.gz` | ok | 486 | 5 | 5 | 0 | 554 | 97976 | 8119 KB |
-| `epg-lv.xml.gz` | ok | 106 | 4 | 4 | 0 | 263 | 14632 | 754 KB |
-| `epg-al.xml.gz` | ok | 195 | 3 | 3 | 0 | 56 | 8387 | 626 KB |
-| `epg-cr.xml.gz` | ok | 78 | 3 | 3 | 0 | 178 | 11147 | 256 KB |
-| `epg-nz.xml.gz` | ok | 93 | 3 | 3 | 0 | 298 | 14316 | 628 KB |
-| `epg-mk.xml.gz` | ok | 83 | 3 | 3 | 0 | 210 | 14529 | 2704 KB |
-| `epg-py.xml.gz` | ok | 70 | 3 | 3 | 0 | 133 | 11017 | 1709 KB |
-| `epg-be.xml.gz` | ok | 136 | 2 | 2 | 0 | 134 | 31987 | 10931 KB |
-| `epg-ec.xml.gz` | ok | 91 | 2 | 2 | 0 | 78 | 9715 | 175 KB |
-| `epg-gh.xml.gz` | ok | 112 | 2 | 2 | 0 | 23 | 19913 | 1099 KB |
-| `epg-is.xml.gz` | ok | 46 | 2 | 2 | 0 | 98 | 12899 | 1049 KB |
-| `epg-lu.xml.gz` | ok | 252 | 2 | 2 | 0 | 75 | 54922 | 5792 KB |
+| `epg-au.xml.gz` | ok | 487 | 6 | 6 | 0 | 368 | 51163 | 5381 KB |
+| `epg-gr.xml.gz` | ok | 171 | 6 | 6 | 0 | 237 | 16119 | 2008 KB |
+| `epg-id.xml.gz` | ok | 131 | 6 | 6 | 0 | 347 | 14885 | 172 KB |
+| `epg-dk.xml.gz` | ok | 173 | 5 | 5 | 0 | 316 | 26425 | 2453 KB |
+| `epg-il.xml.gz` | ok | 135 | 5 | 5 | 0 | 219 | 29558 | 1888 KB |
+| `epg-ch.xml.gz` | ok | 486 | 5 | 5 | 0 | 531 | 97999 | 8119 KB |
+| `epg-lv.xml.gz` | ok | 106 | 4 | 4 | 0 | 249 | 14646 | 754 KB |
+| `epg-al.xml.gz` | ok | 195 | 3 | 3 | 0 | 46 | 8397 | 626 KB |
+| `epg-cr.xml.gz` | ok | 78 | 3 | 3 | 0 | 174 | 11151 | 256 KB |
+| `epg-nz.xml.gz` | ok | 93 | 3 | 3 | 0 | 294 | 14320 | 628 KB |
+| `epg-mk.xml.gz` | ok | 83 | 3 | 3 | 0 | 203 | 14536 | 2704 KB |
+| `epg-py.xml.gz` | ok | 70 | 3 | 3 | 0 | 128 | 11022 | 1709 KB |
+| `epg-be.xml.gz` | ok | 136 | 2 | 2 | 0 | 132 | 31989 | 10931 KB |
+| `epg-ec.xml.gz` | ok | 91 | 2 | 2 | 0 | 70 | 9723 | 175 KB |
+| `epg-gh.xml.gz` | ok | 112 | 2 | 2 | 0 | 25 | 19911 | 1099 KB |
+| `epg-is.xml.gz` | ok | 46 | 2 | 2 | 0 | 89 | 12908 | 1049 KB |
+| `epg-lu.xml.gz` | ok | 252 | 2 | 2 | 0 | 74 | 54923 | 5792 KB |
 | `epg-my.xml.gz` | ok | 131 | 2 | 2 | 0 | 153 | 25021 | 1607 KB |
-| `epg-mt.xml.gz` | ok | 113 | 2 | 2 | 0 | 131 | 30253 | 1172 KB |
+| `epg-mt.xml.gz` | ok | 113 | 2 | 2 | 0 | 123 | 30261 | 1172 KB |
 | `epg-ug.xml.gz` | ok | 126 | 2 | 2 | 0 | 20 | 24078 | 1286 KB |
 | `epg-aw.xml.gz` | ok | 1 | 1 | 1 | 0 | 55 | 122 | 28 KB |
-| `epg-eg.xml.gz` | ok | 19 | 1 | 1 | 0 | 60 | 3829 | 126 KB |
-| `epg-sv.xml.gz` | ok | 79 | 1 | 1 | 0 | 102 | 12524 | 1948 KB |
-| `epg-ge.xml.gz` | ok | 50 | 1 | 1 | 0 | 209 | 5217 | 80 KB |
-| `epg-gt.xml.gz` | ok | 88 | 1 | 1 | 0 | 57 | 13747 | 2002 KB |
-| `epg-hk.xml.gz` | ok | 127 | 1 | 1 | 0 | 57 | 25787 | 1003 KB |
-| `epg-jm.xml.gz` | ok | 125 | 1 | 1 | 0 | 24 | 13227 | 402 KB |
-| `epg-me.xml.gz` | ok | 196 | 1 | 1 | 0 | 148 | 43548 | 4736 KB |
-| `epg-sg.xml.gz` | ok | 151 | 1 | 1 | 0 | 100 | 27872 | 973 KB |
-| `epg-se.xml.gz` | ok | 80 | 1 | 1 | 0 | 81 | 15545 | 1199 KB |
-| `epg-th.xml.gz` | ok | 60 | 1 | 1 | 0 | 71 | 8882 | 577 KB |
-| `epg-tt.xml.gz` | ok | 7 | 1 | 1 | 0 | 38 | 2089 | 62 KB |
+| `epg-eg.xml.gz` | ok | 19 | 1 | 1 | 0 | 63 | 3826 | 126 KB |
+| `epg-sv.xml.gz` | ok | 79 | 1 | 1 | 0 | 105 | 12521 | 1948 KB |
+| `epg-ge.xml.gz` | ok | 50 | 1 | 1 | 0 | 211 | 5215 | 80 KB |
+| `epg-gt.xml.gz` | ok | 88 | 1 | 1 | 0 | 55 | 13749 | 2002 KB |
+| `epg-hk.xml.gz` | ok | 127 | 1 | 1 | 0 | 61 | 25783 | 1003 KB |
+| `epg-jm.xml.gz` | ok | 125 | 1 | 1 | 0 | 14 | 13237 | 402 KB |
+| `epg-me.xml.gz` | ok | 196 | 1 | 1 | 0 | 136 | 43560 | 4736 KB |
+| `epg-sg.xml.gz` | ok | 151 | 1 | 1 | 0 | 102 | 27870 | 973 KB |
+| `epg-se.xml.gz` | ok | 80 | 1 | 1 | 0 | 82 | 15544 | 1199 KB |
+| `epg-th.xml.gz` | ok | 60 | 1 | 1 | 0 | 66 | 8887 | 577 KB |
+| `epg-tt.xml.gz` | ok | 7 | 1 | 1 | 0 | 36 | 2091 | 62 KB |
 | `epg-af.xml.gz` | offline | 0 | 0 | 0 | 0 | 0 | 0 | 0 KB |
 | `epg-dz.xml.gz` | offline | 0 | 0 | 0 | 0 | 0 | 0 | 0 KB |
 | `epg-ad.xml.gz` | offline | 0 | 0 | 0 | 0 | 0 | 0 | 0 KB |
