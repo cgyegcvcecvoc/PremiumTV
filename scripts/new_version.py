@@ -20,6 +20,7 @@ Usage:
         --note "A&E channels share one category."
 
     python scripts/new_version.py --check-notes 1.1.7
+    python scripts/new_version.py --check-published
 
 The release name printed by ``--next`` and accepted by ``--name`` is
 ``PremiumTV <version> — <feature name>``: the number is always the next patch,
@@ -33,6 +34,7 @@ from __future__ import annotations
 import argparse
 import subprocess
 import sys
+from collections.abc import Iterable
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -104,6 +106,76 @@ def next_version(current: str) -> str:
         raise ValueError(f"VERSION must be MAJOR.MINOR.PATCH, got {current!r}")
     major, minor, patch = parts
     return f"{major}.{minor}.{patch + 1}"
+
+
+def git_tag_list() -> list[str]:
+    """Read the release tags available in this checkout.
+
+    Keep this as a small, separately injectable function: release tests can
+    supply a tag list without creating or deleting real Git tags.  In
+    particular, a shallow CI checkout must fetch tags before calling the
+    published-release check (the release workflow does that explicitly).
+    """
+    result = subprocess.run(
+        ["git", "tag", "--list", "v*"],
+        cwd=ROOT,
+        capture_output=True,
+        text=True,
+        check=False,
+    )
+    if result.returncode:
+        detail = result.stderr.strip() or result.stdout.strip()
+        raise RuntimeError(f"could not read Git tags: {detail}")
+    return [line.strip() for line in result.stdout.splitlines() if line.strip()]
+
+
+def published_tags(tags: Iterable[str] | None = None) -> set[str]:
+    """Return normalized tag names, using an injected list when supplied."""
+    if tags is None:
+        tags = git_tag_list()
+    return {str(tag).strip() for tag in tags if str(tag).strip()}
+
+
+def newest_published(tags: Iterable[str]) -> str | None:
+    """Return the newest numeric version represented by a ``v*`` tag."""
+    versions = {
+        normalized
+        for tag in published_tags(tags)
+        if (normalized := release_version.normalize_version(tag)) is not None
+    }
+    if not versions:
+        return None
+    return max(
+        versions,
+        key=lambda value: release_version._pad(release_version.parse_version(value) or ()),
+    )
+
+
+def already_published_error(current: str, upcoming: str,
+                            tags: Iterable[str] | None = None) -> str:
+    """Explain why an upcoming version cannot be offered or written."""
+    tag = release_version.tag_for(upcoming)
+    if tag and tag in published_tags(tags):
+        return f"{tag} is already published; main VERSION ({current}) is behind"
+    return ""
+
+
+def published_drift(current: str, tags: Iterable[str] | None = None) -> tuple[int, str]:
+    """Check whether ``main`` is behind the newest published release.
+
+    A version ahead of the published tags is the normal state immediately
+    before a release cut, so only a behind state is a failure.  The caller can
+    inject tags to test both the failing and the unchanged cases.
+    """
+    newest = newest_published(tags if tags is not None else git_tag_list())
+    if newest is None:
+        return 0, "[new-version] no published v* tags found; no release drift to check"
+    comparison = release_version.compare_versions(current, newest)
+    if comparison == -1:
+        return 1, f"main VERSION ({current}) is behind newest published release v{newest}"
+    if comparison == 0:
+        return 0, f"main VERSION ({current}) matches newest published release v{newest}"
+    return 0, f"main VERSION ({current}) is ahead of newest published release v{newest}"
 
 
 def release_title(version: str, name: str) -> str:
@@ -217,7 +289,8 @@ def update_readmes(old: str, version: str) -> list[str]:
     return changed
 
 
-def main(argv: list[str] | None = None) -> int:
+def main(argv: list[str] | None = None,
+         tags: Iterable[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Bump PremiumTV to the next version.")
     parser.add_argument("--name", help='short release name, e.g. "Local channels"')
     parser.add_argument("--note", action="append", default=[],
@@ -234,6 +307,8 @@ def main(argv: list[str] | None = None) -> int:
                         const="version-scheme", help="alias for --feature version-scheme")
     parser.add_argument("--next", action="store_true",
                         help="print the next version, its release name and the themes")
+    parser.add_argument("--check-published", action="store_true",
+                        help="fail when main VERSION is behind the newest published v* tag")
     parser.add_argument("--notes-report", action="store_true",
                         help="list every release-notes file and whether it still follows the rule")
     args = parser.parse_args(argv)
@@ -257,9 +332,27 @@ def main(argv: list[str] | None = None) -> int:
     if args.notes_report:
         return notes_report()
 
+    if args.check_published:
+        try:
+            current = release_version.current_version()
+            status, message = published_drift(current, tags)
+        except (ValueError, RuntimeError) as error:
+            print(f"[new-version] error: {error}", file=sys.stderr)
+            return 1
+        print(message, file=sys.stderr if status else sys.stdout)
+        return status
+
     if args.next:
-        current = release_version.current_version()
-        upcoming = next_version(current)
+        try:
+            current = release_version.current_version()
+            upcoming = next_version(current)
+            published_error = already_published_error(current, upcoming, tags)
+        except (ValueError, RuntimeError) as error:
+            print(f"[new-version] error: {error}", file=sys.stderr)
+            return 1
+        if published_error:
+            print(published_error, file=sys.stderr)
+            return 1
         print(f"[new-version] current {current}; next {upcoming} "
               f"(versionCode {release_version.android_version_code(upcoming)})")
         print("[new-version] release name: PremiumTV <version> — <feature name>, where the")
@@ -304,6 +397,14 @@ def main(argv: list[str] | None = None) -> int:
         print(f"error: {error}", file=sys.stderr)
         return 1
     version = next_version(current)
+    try:
+        published_error = already_published_error(current, version, tags)
+    except RuntimeError as error:
+        print(f"[new-version] error: {error}", file=sys.stderr)
+        return 1
+    if published_error:
+        print(published_error, file=sys.stderr)
+        return 1
     notes_path = ROOT / f"release-notes-{version}.md"
     if notes_path.exists():
         print(f"error: {notes_path.name} already exists; VERSION may already be bumped", file=sys.stderr)

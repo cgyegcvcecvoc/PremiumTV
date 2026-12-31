@@ -2,17 +2,21 @@
 
 from __future__ import annotations
 
+import contextlib
+import io
 import sys
 import subprocess
 import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 
 import release_version  # noqa: E402
 import version_sync  # noqa: E402
+import new_version  # noqa: E402
 
 
 class SingleSourceTests(unittest.TestCase):
@@ -73,6 +77,27 @@ class SingleSourceTests(unittest.TestCase):
         for expected in ("version.properties", "package.json", "README.md",
                          "release-notes-9.9.9.md"):
             self.assertIn(expected, joined)
+
+
+class PublishedReleaseWorkflowTests(unittest.TestCase):
+    def test_check_published_cli_reports_the_drift(self):
+        stdout, stderr = io.StringIO(), io.StringIO()
+        with mock.patch.object(new_version.release_version, "current_version",
+                               return_value="1.1.47"):
+            with contextlib.redirect_stdout(stdout), contextlib.redirect_stderr(stderr):
+                status = new_version.main(["--check-published"], tags=["v1.1.48"])
+        self.assertEqual(status, 1)
+        self.assertIn("main VERSION (1.1.47) is behind newest published release v1.1.48",
+                      stderr.getvalue())
+
+    def test_release_verify_checks_main_with_tags_and_annotates_drift(self):
+        workflow = (ROOT / ".github" / "workflows" / "release-verify.yml").read_text(
+            encoding="utf-8")
+        self.assertIn("ref: main", workflow)
+        self.assertIn("fetch-depth: 0", workflow)
+        self.assertIn("git fetch --tags origin", workflow)
+        self.assertIn("scripts/new_version.py --check-published", workflow)
+        self.assertIn("::error::", workflow)
 
 
 if __name__ == "__main__":
