@@ -246,15 +246,24 @@ def build_retry_context(report: dict, summary: dict, retry_data: dict,
     remaining_keys = ("blocked", "unreachable", "unsupported")
     jmp2_remaining = sum(jmp2_statuses[key] for key in remaining_keys)
     non_jmp2_remaining = sum(non_jmp2_statuses[key] for key in remaining_keys)
-    jmp2_deferred = _int(meta.get("jmp2_budget_deferred_in_report"), jmp2_probed)
+    unverified_entries = [entry for entry in (report.get("unverified") or [])
+                          if isinstance(entry, dict)]
+    report_jmp2_rows = sum(
+        1 for entry in unverified_entries
+        if _host_matches(str(entry.get("url") or ""), "jmp2.uk"))
+    deferred_entries = [
+        entry for entry in unverified_entries
+        if _host_matches(str(entry.get("url") or ""), "jmp2.uk")
+        and "per-run probe budget" in str(entry.get("reason") or "")]
+    if report_jmp2_rows:
+        jmp2_deferred = len(deferred_entries)
+    else:
+        jmp2_deferred = _int(meta.get("jmp2_budget_deferred_in_report"), jmp2_probed)
     budget_entry = getattr(scraper, "HOST_RUN_BUDGETS", {}).get("jmp2.uk")
     budget = (budget_entry[0] if isinstance(budget_entry, (tuple, list)) and budget_entry
               else 600)
     deferred_reasons = collections.Counter(
-        str(entry.get("reason") or "") for entry in (report.get("unverified") or [])
-        if isinstance(entry, dict)
-        and "per-run probe budget" in str(entry.get("reason") or "")
-        and "jmp2.uk" in str(entry.get("reason") or ""))
+        str(entry.get("reason") or "") for entry in deferred_entries)
     deferred_reason = (deferred_reasons.most_common(1)[0][0]
                        if deferred_reasons else "")
     artifact = str(meta.get("artifact") or "").strip() or str(retry_path or "")
@@ -286,6 +295,7 @@ def build_retry_context(report: dict, summary: dict, retry_data: dict,
         "remaining": jmp2_remaining + non_jmp2_remaining,
         "non_jmp2_remaining": non_jmp2_remaining,
         "jmp2_deferred": jmp2_deferred,
+        "jmp2_report_rows": report_jmp2_rows or jmp2_probed,
         "deferred_reason": deferred_reason,
         "budget": budget,
         "artifact": artifact,
@@ -471,12 +481,17 @@ def render_retry_summary(summary: dict, retry: dict) -> list[str]:
                  f"change {_format_change(dead_total - ISSUE_210_DEAD_BASELINE)}).")
     report_rows = _int(retry.get("unverified_rows_in_report"))
     jmp2_deferred = _int(retry.get("jmp2_deferred"))
+    jmp2_report_rows = _int(retry.get("jmp2_report_rows"))
     if jmp2_deferred:
         reason = str(retry.get("deferred_reason") or "")
         reason_text = f" (reason `{reason}`)" if reason else ""
-        lines.append(f"- **Checked-run unverified links:** {report_rows:,}, of which "
-                     f"{jmp2_deferred:,} are `jmp2.uk` links deferred by the scraper's "
-                     f"{retry.get('budget')}-probe per-run pacing budget{reason_text}.")
+        line = (f"- **Checked-run unverified links:** {report_rows:,}, of which "
+                f"{jmp2_deferred:,} are `jmp2.uk` links deferred by the scraper's "
+                f"{retry.get('budget')}-probe per-run pacing budget{reason_text}.")
+        if jmp2_report_rows and jmp2_report_rows != jmp2_deferred:
+            line += (f" The report lists {jmp2_report_rows:,} `jmp2.uk` unverified "
+                     "links in total.")
+        lines.append(line)
     else:
         lines.append(f"- **Checked-run unverified links:** {report_rows:,}.")
     remaining = _int(retry.get("remaining"))
@@ -494,13 +509,14 @@ def render_retry_summary(summary: dict, retry: dict) -> list[str]:
             paced_resolved = _int(paced.get("working")) + _int(paced.get("offline"))
             paced_unprobed = _int(paced.get("unprobed_remaining"))
             line += (f" Paced `jmp2.uk` re-probe: {paced_resolved:,} of the "
-                     f"{paced_target:,} deferred links resolved as working or offline; ")
+                     f"{paced_target:,} `jmp2.uk` links left unreachable after the "
+                     "first deep retry resolved as working or offline; ")
             if paced_unprobed:
                 word = "link remains" if paced_unprobed == 1 else "links remain"
                 line += (f"{paced_unprobed:,} `jmp2.uk` {word} unverified "
                          "(not re-probed in this pass).")
             else:
-                line += "no deferred links remain unprobed."
+                line += "no `jmp2.uk` links remain unprobed."
     lines.append(line)
     dead_still = _int(retry.get("dead_still_published"))
     playlist = str(summary.get("published_playlist") or DEFAULT_PLAYLIST)
@@ -615,14 +631,15 @@ def render_retry_summary(summary: dict, retry: dict) -> list[str]:
             else:
                 links_clause = ""
             sentence = (f"A paced deep re-probe (`link_check.verify_link(deep=True)`{pace_text}) "
-                        f"tested {paced_probed:,} of the {paced_target:,} deferred links"
+                        f"tested {paced_probed:,} of the {paced_target:,} `jmp2.uk` links left "
+                        "unreachable after the first deep retry"
                         f"{links_clause}. {resolved:,} resolved as working or offline, "
                         f"{blocked:,} returned blocked and {unreachable:,} stayed unreachable; ")
             if unprobed:
-                sentence += (f"{unprobed:,} deferred links were not re-probed in this pass "
+                sentence += (f"{unprobed:,} `jmp2.uk` links were not re-probed in this pass "
                              "and stay unverified.")
             else:
-                sentence += "no deferred links remain unprobed."
+                sentence += "no `jmp2.uk` links remain unprobed."
             sentences.append(sentence)
         else:
             sentences.append(f"A paced re-probe is the scraper's job "

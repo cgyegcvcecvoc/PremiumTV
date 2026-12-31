@@ -241,11 +241,14 @@ class TriageTest(unittest.TestCase):
         self.assertIn("## Link-hygiene summary — run test-run", markdown)
         self.assertIn("**Unverified remaining after deep retry:** 2 of 6", markdown)
         self.assertIn("Non-jmp2: 1 of 3.", markdown)
-        self.assertIn("Paced `jmp2.uk` re-probe: 2 of the 3 deferred links", markdown)
+        self.assertIn("Paced `jmp2.uk` re-probe: 2 of the 3 `jmp2.uk` links left "
+                      "unreachable after the first deep retry resolved as working or offline",
+                      markdown)
         self.assertIn("1 `jmp2.uk` link remains unverified", markdown)
         self.assertIn("A paced deep re-probe (`link_check.verify_link(deep=True)`, "
                       "5 requests per 10.6 seconds, 2.12 seconds per slot) tested 2 "
-                      "of the 3 deferred links — all `plu-` links.", markdown)
+                      "of the 3 `jmp2.uk` links left unreachable after the first deep retry "
+                      "— all `plu-` links.", markdown)
         self.assertIn("| working | 3 | 1 | 2 |", markdown)
         self.assertIn("| **total** | **6** | **3** | **3** |", markdown)
         self.assertIn("**Deep retry of unverified links:** 6 unique URLs probed", markdown)
@@ -262,6 +265,36 @@ class TriageTest(unittest.TestCase):
         self.assertIn("### Published links that returned offline in the deep retry",
                       markdown)
         self.assertIn("| Keep News | https://live.example/keep.m3u8 | HTTP 404 |", markdown)
+
+    def test_retry_summary_separates_budget_deferred_from_total_jmp2_rows(self):
+        budget_reason = ("HTTP 429 (jmp2.uk per-run probe budget reached; "
+                         "deferred as unverified)")
+        report = json.loads(json.dumps(REPORT))
+        report["unverified"].extend([
+            {"name": "Budget One", "country": "USA", "source": "iptv-org",
+             "url": "https://jmp2.uk/plu-budget1", "reason": budget_reason},
+            {"name": "Budget Two", "country": "USA", "source": "iptv-org",
+             "url": "https://jmp2.uk/stvp-budget2", "reason": budget_reason},
+            {"name": "Forbidden", "country": "USA", "source": "iptv-org",
+             "url": "https://jmp2.uk/stvp-forbidden", "reason": "HTTP 403"},
+            {"name": "Other Host", "country": "USA", "source": "iptv-org",
+             "url": "https://other.example/stream", "reason": "TimeoutError"},
+        ])
+        retry = json.loads(json.dumps(RETRY))
+        retry["summary"]["unverified_rows_in_report"] = 7
+        summary = triage.summarize(report, self.playlist, [str(self.pool)])
+        retry_ctx = triage.build_retry_context(
+            report, summary, retry, "checks/link-retry-test.json",
+            retry_meta={"run_id": "test-run",
+                        "jmp2_budget_deferred_in_report": 99})
+        self.assertEqual(retry_ctx["jmp2_deferred"], 2)
+        self.assertEqual(retry_ctx["jmp2_report_rows"], 3)
+        self.assertEqual(retry_ctx["deferred_reason"], budget_reason)
+        markdown = triage.render_markdown(summary, retry=retry_ctx)
+        self.assertIn("**Checked-run unverified links:** 7, of which 2 are `jmp2.uk` "
+                      "links deferred by the scraper's", markdown)
+        self.assertIn("The report lists 3 `jmp2.uk` unverified links in total.", markdown)
+        self.assertNotIn("of which 99", markdown)
 
     def test_cli_renders_matching_retry_ledger_and_skips_another_run(self):
         report_path = self.dir / "report.json"

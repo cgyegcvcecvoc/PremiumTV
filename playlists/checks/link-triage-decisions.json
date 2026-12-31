@@ -52166,7 +52166,7 @@
   "unverified_retry": {
     "run_id": "20261230T141443Z-3623",
     "updated_utc": "2026-12-31T00:38:16Z",
-    "probe": "link_check.verify_link deep=True (HLS variant and media segment). Non-jmp2 hosts: timeout 8s, retries 1, 48 workers, 4 per host, 5,025 unique URLs; offline results confirmed in a second pass (timeout 10s, retries 1, per-host 1). jmp2.uk: timeout 6s, retries 0, 24 workers, 5,758 unique URLs; the host's 429 rate limit kept 5,733 of them unreachable (the paced per-run scraper budget handles this host by design). Follow-up paced deep re-probe of the 5,733 deferred jmp2.uk links: link_check.verify_link deep=True, timeout 8s, retries 1, up to 12 workers, HostLimiter 5 requests per 10.6s (2.12s per slot); 1,796 links probed (plu-/rok- first, then US stvp-): 1,792 working, 4 offline, 0 blocked, 0 unreachable; 3,937 deferred links not re-probed in this pass.",
+    "probe": "link_check.verify_link deep=True (HLS variant and media segment). Non-jmp2 hosts: timeout 8s, retries 1, 48 workers, 4 per host, 5,025 unique URLs; offline results confirmed in a second pass (timeout 10s, retries 1, per-host 1). jmp2.uk: timeout 6s, retries 0, 24 workers, 5,758 unique URLs; the host's 429 rate limit kept 5,733 of them unreachable (the paced per-run scraper budget handles this host by design). Follow-up paced deep re-probe of the 5,733 jmp2.uk links left unreachable after the first deep retry: link_check.verify_link deep=True, timeout 8s, retries 1, up to 12 workers, HostLimiter 5 requests per 10.6s (2.12s per slot); 1,796 links probed (plu-/rok- first, then US stvp-): 1,792 working, 4 offline, 0 blocked, 0 unreachable; 3,937 jmp2.uk links not re-probed in this pass.",
     "retried": 10783,
     "passes": 3,
     "working": 2271,
@@ -52182,7 +52182,7 @@
     "unique_unverified_urls": 10783,
     "unverified_remaining": 6529,
     "unverified_remaining_non_jmp2": 2592,
-    "jmp2_budget_deferred_in_report": 5758,
+    "jmp2_budget_deferred_in_report": 5732,
     "published_offline_flagged": 129,
     "published_offline_note": "Published links that returned offline in this retry are logged in playlists/checks/link-retry-2026-12-30.json and LINK-TRIAGE.md; they were not deleted here (retry order: retry unverified links rather than deleting them). The next deep-check patch removes or repairs them.",
     "playlist_action": "No published playlist was edited: the checked run already removed every confirmed-dead link from PremiumTV.m3u, the country files and live/USA.m3u (0 dead URLs published). All 2,016 lost stations have a decision in this ledger (20 restored, 3,634 dropped); the one working unpublished retry link for a lost station (Comedy Dynamics, Canada) is recorded in ready_to_restore for publication with the next scrape.",
