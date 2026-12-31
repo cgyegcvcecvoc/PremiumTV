@@ -148,15 +148,20 @@ class Release1135Tests(unittest.TestCase):
         test = text("macos/app/test/renderer.test.js")
         self.assertIn("the channel search folds each channel once", test)
 
-    def test_the_holiday_polish_is_kept(self):
-        # 1.1.35 changes search only: the date-gated seasonal look from 1.1.32
-        # and the card heights from 1.1.33/1.1.34 stay exactly where they were.
-        self.assertIn("html.christmas body", text("web/src/style.css"))
-        self.assertIn("contain-intrinsic-size: auto 69px;", text("web/src/style.css"))
+    def test_the_card_heights_are_kept_and_the_christmas_look_is_gone(self):
+        # 1.1.35 changes search only: the card heights from 1.1.33/1.1.34 stay
+        # exactly where they were; 1.1.49 removes the seasonal look from every
+        # surface (tests/test_release_1132.py checks the full list).
+        css = text("web/src/style.css")
+        self.assertNotIn("html.christmas", css)
+        self.assertIn("contain-intrinsic-size: auto 69px;", css)
         self.assertIn("contain-intrinsic-size: auto 108px;",
                       text("macos/app/src/renderer/app.css"))
-        self.assertIn("month === 11 || (month === 0 && now.getDate() <= 6)", text("web/src/app.js"))
-        self.assertIn("fun christmasSeason(): Boolean", text("android/app/src/main/kotlin/com/premiumtv/app/ui/Theme.kt"))
+        self.assertNotIn("christmas", text("web/src/app.js").lower())
+        self.assertNotIn("christmasSeason",
+                         text("android/app/src/main/kotlin/com/premiumtv/app/ui/Theme.kt"))
+        self.assertNotIn("month === 11 || (month === 0 && now.getDate() <= 6)",
+                         text("web/src/app.js"))
 
 
 if __name__ == "__main__":

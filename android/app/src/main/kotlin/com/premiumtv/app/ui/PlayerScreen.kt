@@ -34,6 +34,8 @@ import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
+import androidx.compose.animation.core.animateFloatAsState
+import androidx.compose.animation.core.tween
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
@@ -52,6 +54,7 @@ import androidx.compose.ui.focus.focusRequester
 import androidx.compose.ui.focus.onFocusChanged
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.RectangleShape
+import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.input.key.KeyEventType
 import androidx.compose.ui.input.key.onPreviewKeyEvent
 import androidx.compose.ui.input.key.type
@@ -207,8 +210,13 @@ fun PlayerScreen(
     deadUrls: Set<String> = emptySet(),
     onFeedFailed: (Channel) -> Unit = {},
     onChannelDead: (Channel) -> Unit = {},
+    // 1.1.49 XP for watching: called once per playing second; returns the XP
+    // gained (0 or 1), so the player only shows its toast on a real award.
+    onWatchSecond: () -> Int = { 0 },
 ) {
     val context = LocalContext.current
+    val palette = LocalTvPalette.current
+    val resumed by rememberLifecycleResumed()
     val isVodItem = channel.id.startsWith("vod-")
 
     // The feed list is frozen for the life of this channel: health updates
@@ -255,6 +263,10 @@ fun PlayerScreen(
     val feedRetries = remember(channel.url) { mutableStateMapOf<Int, Int>() }
 
     var isPlaying by remember { mutableStateOf(true) }
+    var playerReady by remember(channel.url) { mutableStateOf(false) }
+    var xpToast by remember { mutableStateOf<String?>(null) }
+    var xpToastVisible by remember { mutableStateOf(false) }
+    var xpToastSeq by remember { mutableIntStateOf(0) }
     var isMuted by remember { mutableStateOf(false) }
     var positionMs by remember(channel.url) { mutableLongStateOf(0L) }
     var durationMs by remember(channel.url) { mutableLongStateOf(0L) }
@@ -437,8 +449,10 @@ fun PlayerScreen(
     // and resume persistence. A live channel has no position to show, and the
     // old 2 Hz loop woke the UI thread and recomposed the panel's details
     // twice a second for the whole of every live programme.
-    LaunchedEffect(player, channel.id, isVodItem) {
+    LaunchedEffect(player, channel.id, isVodItem, resumed) {
         if (!isVodItem) return@LaunchedEffect
+        // 1.1.49: no off-screen VOD clock while the app is backgrounded.
+        if (!resumed) return@LaunchedEffect
         var ticks = 0
         while (true) {
             positionMs = player.currentPosition.coerceAtLeast(0L)
@@ -576,6 +590,7 @@ fun PlayerScreen(
 
             override fun onPlaybackStateChanged(playbackState: Int) {
                 buffering = playbackState == Player.STATE_BUFFERING
+                playerReady = playbackState == Player.STATE_READY
                 if (playbackState == Player.STATE_READY) {
                     errorMessage = null
                     switchNotice = null
@@ -671,6 +686,33 @@ fun PlayerScreen(
         }
         player.addListener(listener)
         onDispose { player.removeListener(listener) }
+    }
+
+    // 1.1.49 XP for watching: tick once per second only while a live channel is
+    // really playing (STATE_READY && isPlaying) and the app is RESUMED. VOD
+    // resume screens and the loading screen never tick. A pause ends the loop;
+    // the policy keeps the remainder seconds across it.
+    val currentOnWatchSecond by rememberUpdatedState(onWatchSecond)
+    LaunchedEffect(isPlaying, playerReady, isVodItem, resumed, channel.url) {
+        if (!isPlaying || !playerReady || isVodItem || !resumed) return@LaunchedEffect
+        while (true) {
+            kotlinx.coroutines.delay(1_000L)
+            val gained = currentOnWatchSecond()
+            if (gained > 0) {
+                xpToast = "＋$gained XP"
+                xpToastVisible = true
+                xpToastSeq += 1
+            }
+        }
+    }
+    // The toast holds for about two seconds and fades out.
+    LaunchedEffect(xpToastSeq) {
+        if (xpToast == null) return@LaunchedEffect
+        xpToastVisible = true
+        kotlinx.coroutines.delay(1_600L)
+        xpToastVisible = false
+        kotlinx.coroutines.delay(400L)
+        xpToast = null
     }
 
     val togglePlayPause: () -> Unit = {
@@ -816,8 +858,10 @@ fun PlayerScreen(
                 false
             },
         shape = if (expanded) RectangleShape else RoundedCornerShape(16.dp),
-        color = if (expanded) Color.Black else Color(0xFF0B1017),
-        border = if (expanded) null else BorderStroke(1.dp, PanelStroke),
+        // The video stage stays black in every theme; only the docked panel
+        // takes the themed surface.
+        color = if (expanded) Color.Black else palette.sidePanelBackground,
+        border = if (expanded) null else BorderStroke(1.dp, palette.panelStroke),
     ) {
         // One Column for both layouts, with the same video call site, so the
         // PlayerView is never torn down and re-attached to the player during a
@@ -887,6 +931,28 @@ fun PlayerScreen(
                         },
                         onClose = onClose,
                     )
+                    // 1.1.49: the small "＋1 XP" toast, fading out after two
+                    // seconds, lives in the player's own overlay.
+                    val toastText = xpToast
+                    if (toastText != null) {
+                        val toastAlpha by animateFloatAsState(
+                            targetValue = if (xpToastVisible) 1f else 0f,
+                            animationSpec = tween(durationMillis = 350),
+                            label = "xpToastAlpha",
+                        )
+                        Text(
+                            text = toastText,
+                            style = MaterialTheme.typography.labelMedium,
+                            color = palette.onAccent,
+                            fontWeight = FontWeight.Bold,
+                            modifier = Modifier
+                                .align(Alignment.BottomStart)
+                                .padding(start = 28.dp, bottom = 28.dp)
+                                .graphicsLayer { alpha = toastAlpha }
+                                .background(palette.overlayCard, RoundedCornerShape(8.dp))
+                                .padding(horizontal = 10.dp, vertical = 4.dp),
+                        )
+                    }
                     // The tuner's own overlay, shared with the browser, sits
                     // over the picture while digits are being entered and
                     // while the one-line result is shown.
@@ -987,12 +1053,13 @@ private fun SidePlayerPicture(
     errorMessage: String?,
     onExpand: () -> Unit,
 ) {
+    val palette = LocalTvPalette.current
     var focused by remember { mutableStateOf(false) }
     Box(
         modifier = Modifier
             .fillMaxSize()
             .onFocusChanged { focused = it.isFocused }
-            .focusOutline(focused, RoundedCornerShape(12.dp), restColor = Color(0x33101826))
+            .focusOutline(focused, RoundedCornerShape(12.dp), restColor = palette.restStroke)
             .tvClickable(onExpand),
         contentAlignment = Alignment.Center,
     ) {
@@ -1004,13 +1071,13 @@ private fun SidePlayerPicture(
                 Text(
                     text = "No signal",
                     style = MaterialTheme.typography.labelMedium,
-                    color = Color.White,
+                    color = palette.onAccent,
                     fontWeight = FontWeight.Bold,
                 )
                 Text(
                     text = "All feeds tried",
                     style = MaterialTheme.typography.labelSmall,
-                    color = MutedText,
+                    color = palette.mutedText,
                     textAlign = TextAlign.Center,
                 )
             }
@@ -1018,14 +1085,14 @@ private fun SidePlayerPicture(
             Text(
                 text = "Loading…",
                 style = MaterialTheme.typography.labelSmall,
-                color = Color.White,
+                color = palette.onAccent,
             )
         }
         // The affordance is always visible: a small ⤢ badge in the corner.
         Text(
             text = "⤢",
             style = MaterialTheme.typography.titleMedium,
-            color = PremiumGold,
+            color = palette.gold,
             modifier = Modifier
                 .align(Alignment.TopEnd)
                 .padding(6.dp),
@@ -1067,6 +1134,7 @@ private fun SidePanelDetails(
     onExpand: () -> Unit,
     onClose: () -> Unit,
 ) {
+    val palette = LocalTvPalette.current
     val currentProgramme = nowPlaying(programmes, now)
     // The details get whatever height the picture leaves. A 1280x720 TV leaves
     // little of it, so the column scrolls instead of pushing the two buttons
@@ -1081,7 +1149,7 @@ private fun SidePanelDetails(
             Text(
                 text = if (isVodItem) "ON DEMAND" else "WATCHING NOW",
                 style = MaterialTheme.typography.labelSmall,
-                color = PremiumGold,
+                color = palette.gold,
                 fontWeight = FontWeight.Bold,
                 letterSpacing = 1.2.sp,
                 modifier = Modifier.weight(1f),
@@ -1090,10 +1158,10 @@ private fun SidePanelDetails(
                 Text(
                     text = "AUTO BACKUP",
                     style = MaterialTheme.typography.labelSmall,
-                    color = Color(0xFF12160B),
+                    color = palette.onGold,
                     fontWeight = FontWeight.Bold,
                     modifier = Modifier
-                        .background(FocusRing, RoundedCornerShape(999.dp))
+                        .background(palette.focusRing, RoundedCornerShape(999.dp))
                         .padding(horizontal = 8.dp, vertical = 2.dp),
                 )
             }
@@ -1102,7 +1170,7 @@ private fun SidePanelDetails(
         Text(
             text = channel.name,
             style = MaterialTheme.typography.titleSmall,
-            color = Color.White,
+            color = palette.onSurface,
             fontWeight = FontWeight.Bold,
             maxLines = 2,
             overflow = TextOverflow.Ellipsis,
@@ -1112,7 +1180,7 @@ private fun SidePanelDetails(
             Text(
                 text = "Now · ${currentProgramme.title}",
                 style = MaterialTheme.typography.bodySmall,
-                color = PremiumGold,
+                color = palette.gold,
                 maxLines = 2,
                 overflow = TextOverflow.Ellipsis,
             )
@@ -1121,13 +1189,13 @@ private fun SidePanelDetails(
         Text(
             text = serverStatusLine(serverIndex, playlistSize, playlistSize > 1),
             style = MaterialTheme.typography.labelSmall,
-            color = MutedText,
+            color = palette.mutedText,
         )
         if (backupsUsed > 0 && playlistSize > 1) {
             Text(
                 text = "Switched feeds automatically $backupsUsed×",
                 style = MaterialTheme.typography.labelSmall,
-                color = FocusRing,
+                color = palette.focusRing,
             )
         }
 
@@ -1142,12 +1210,12 @@ private fun SidePanelDetails(
             Text(
                 text = notice,
                 style = MaterialTheme.typography.labelSmall,
-                color = if (errorMessage != null) Color(0xFFFF8A80) else FocusRing,
+                color = if (errorMessage != null) palette.errorText else palette.focusRing,
                 maxLines = 3,
                 overflow = TextOverflow.Ellipsis,
                 modifier = Modifier
                     .fillMaxWidth()
-                    .background(Color(0xFF141C26), RoundedCornerShape(8.dp))
+                    .background(palette.insetBackground, RoundedCornerShape(8.dp))
                     .padding(horizontal = 8.dp, vertical = 6.dp),
             )
             if (errorMessage != null) {
@@ -1191,7 +1259,7 @@ private fun SidePanelDetails(
         Text(
             text = "OK on the picture for full screen · Back closes this panel",
             style = MaterialTheme.typography.labelSmall,
-            color = MutedText,
+            color = palette.mutedText,
             maxLines = 2,
         )
     }
@@ -1212,10 +1280,11 @@ private fun SideTransportBar(
     onSkipByMs: (Long) -> Unit,
     onCycleAudioTrack: () -> Unit,
 ) {
+    val palette = LocalTvPalette.current
     Column(
         modifier = Modifier
             .fillMaxWidth()
-            .background(Color(0xFF121822), RoundedCornerShape(10.dp))
+            .background(palette.panelBackground, RoundedCornerShape(10.dp))
             .padding(horizontal = 10.dp, vertical = 8.dp),
         verticalArrangement = Arrangement.spacedBy(6.dp),
     ) {
@@ -1224,19 +1293,19 @@ private fun SideTransportBar(
             LinearProgressIndicator(
                 progress = { ratio },
                 modifier = Modifier.fillMaxWidth().height(4.dp),
-                color = PremiumGold,
-                trackColor = Color(0x33FFFFFF),
+                color = palette.gold,
+                trackColor = palette.track,
             )
             Text(
                 text = "${formatPlaybackClock(positionMs)} / ${formatPlaybackClock(durationMs)}",
                 style = MaterialTheme.typography.labelSmall,
-                color = MutedText,
+                color = palette.mutedText,
             )
         } else {
             Text(
                 text = "● LIVE STREAM",
                 style = MaterialTheme.typography.labelSmall,
-                color = Color(0xFFFF8076),
+                color = palette.liveText,
                 fontWeight = FontWeight.Bold,
             )
         }
@@ -1288,6 +1357,7 @@ private fun BoxScope.BigScreenChrome(
     onRetryAll: () -> Unit,
     onClose: () -> Unit,
 ) {
+    val palette = LocalTvPalette.current
     // 1.1.29: the card is on demand. The ⓘ Info button and any remote key put
     // it back; it removes itself ten seconds after the last such ask (1.1.31
     // restarts that clock on every recall), so the picture keeps the screen it
@@ -1310,14 +1380,14 @@ private fun BoxScope.BigScreenChrome(
             modifier = Modifier
                 .align(Alignment.Center)
                 .widthIn(max = 640.dp)
-                .background(Color(0xEE101720), RoundedCornerShape(16.dp))
+                .background(palette.overlayCard, RoundedCornerShape(16.dp))
                 .padding(28.dp),
         ) {
             Column(horizontalAlignment = Alignment.CenterHorizontally) {
                 Text(
                     text = "This stream is not playing",
                     style = MaterialTheme.typography.titleMedium,
-                    color = Color.White,
+                    color = palette.onSurface,
                     fontWeight = FontWeight.Bold,
                     textAlign = TextAlign.Center,
                 )
@@ -1325,7 +1395,7 @@ private fun BoxScope.BigScreenChrome(
                 Text(
                     text = exhaustedServerMessage(playlistSize) + " " + errorMessage.orEmpty(),
                     style = MaterialTheme.typography.bodySmall,
-                    color = MutedText,
+                    color = palette.mutedText,
                     textAlign = TextAlign.Center,
                 )
                 Spacer(modifier = Modifier.height(10.dp))
@@ -1334,7 +1404,7 @@ private fun BoxScope.BigScreenChrome(
                         "Most failures are dead upstream links, and the repository's nightly " +
                         "link check removes them.",
                     style = MaterialTheme.typography.bodySmall,
-                    color = MutedText,
+                    color = palette.mutedText,
                     textAlign = TextAlign.Center,
                 )
                 Spacer(modifier = Modifier.height(18.dp))
@@ -1354,13 +1424,13 @@ private fun BoxScope.BigScreenChrome(
             modifier = Modifier
                 .align(Alignment.Center)
                 .widthIn(max = 560.dp)
-                .background(Color(0xEE101720), RoundedCornerShape(14.dp))
+                .background(palette.overlayCard, RoundedCornerShape(14.dp))
                 .padding(horizontal = 24.dp, vertical = 16.dp),
         ) {
             Text(
                 text = switchNotice.orEmpty(),
                 style = MaterialTheme.typography.bodyMedium,
-                color = PremiumGold,
+                color = palette.gold,
                 textAlign = TextAlign.Center,
             )
         }
@@ -1368,7 +1438,7 @@ private fun BoxScope.BigScreenChrome(
         Text(
             text = "Loading…",
             style = MaterialTheme.typography.titleMedium,
-            color = Color.White,
+            color = palette.onAccent,
             modifier = Modifier.align(Alignment.Center),
         )
     }
@@ -1418,6 +1488,7 @@ private fun ChannelInfoCard(
     backupsUsed: Int,
     audioNotice: String?,
 ) {
+    val palette = LocalTvPalette.current
     // "CH 12 · Sports" when the playlist publishes a number for the channel,
     // the category alone when it does not. The number is what the remote's
     // quick tune accepts, so showing it closes that loop.
@@ -1432,7 +1503,7 @@ private fun ChannelInfoCard(
         Text(
             text = channel.name,
             style = MaterialTheme.typography.headlineSmall,
-            color = Color.White,
+            color = palette.onAccent,
             fontWeight = FontWeight.Bold,
             maxLines = 1,
             overflow = TextOverflow.Ellipsis,
@@ -1441,20 +1512,20 @@ private fun ChannelInfoCard(
             Text(
                 text = tuning,
                 style = MaterialTheme.typography.labelSmall,
-                color = MutedText,
+                color = palette.mutedText,
             )
         }
         if (playlistSize > 1) {
             Text(
                 text = serverStatusLine(serverIndex, playlistSize, true),
                 style = MaterialTheme.typography.labelSmall,
-                color = PremiumGold,
+                color = palette.gold,
             )
             if (backupsUsed > 0) {
                 Text(
                     text = "Automatic backup moved you $backupsUsed× this session",
                     style = MaterialTheme.typography.labelSmall,
-                    color = FocusRing,
+                    color = palette.focusRing,
                 )
             }
         }
@@ -1462,14 +1533,14 @@ private fun ChannelInfoCard(
             Text(
                 text = audioNotice,
                 style = MaterialTheme.typography.labelSmall,
-                color = FocusRing,
+                color = palette.focusRing,
             )
         }
         if (currentProgramme != null) {
             Text(
                 text = "Now · ${currentProgramme.title}",
                 style = MaterialTheme.typography.bodyMedium,
-                color = PremiumGold,
+                color = palette.gold,
                 maxLines = 1,
                 overflow = TextOverflow.Ellipsis,
             )
@@ -1477,7 +1548,7 @@ private fun ChannelInfoCard(
                 Text(
                     text = currentProgramme.desc,
                     style = MaterialTheme.typography.bodySmall,
-                    color = MutedText,
+                    color = palette.mutedText,
                     maxLines = 2,
                     overflow = TextOverflow.Ellipsis,
                     modifier = Modifier.fillMaxWidth(0.55f),
@@ -1490,7 +1561,7 @@ private fun ChannelInfoCard(
             Text(
                 text = "Next · ${upcoming.title} · ${formatClock(upcoming.start)}",
                 style = MaterialTheme.typography.labelSmall,
-                color = MutedText,
+                color = palette.mutedText,
                 maxLines = 1,
                 overflow = TextOverflow.Ellipsis,
             )
@@ -1503,7 +1574,7 @@ private fun ChannelInfoCard(
         Text(
             text = "Back tucks this into the side player · it keeps playing",
             style = MaterialTheme.typography.labelSmall,
-            color = MutedText,
+            color = palette.mutedText,
         )
     }
 }

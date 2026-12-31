@@ -111,13 +111,17 @@ class Release1133Tests(unittest.TestCase):
         for selector in (".movie-card {", ".movie-grid {", ".movie-poster {", ".movie-kind {"):
             self.assertNotIn(selector, css)
 
-    def test_android_reads_the_season_once_per_composition_scope(self):
+    def test_the_seasonal_loading_screen_code_is_gone(self):
+        # 1.1.49 removes the temporary look; the calm dark loading screen
+        # (gradient, tagline, gold progress bar) stays.
         components = text("android/app/src/main/kotlin/com/premiumtv/app/ui/Components.kt")
-        self.assertIn("val christmas = remember { christmasSeason() }", components)
-        self.assertNotIn("val christmas = christmasSeason()", components)
-        self.assertIn("private val ChristmasBaubleColors", components)
-        self.assertIn("Season’s greetings", components)
-        self.assertNotIn('Season\'s greetings', components)
+        self.assertNotIn("christmas", components.lower())
+        self.assertNotIn("Season’s greetings", components)
+        self.assertNotIn("Season's greetings", components)
+        theme = text("android/app/src/main/kotlin/com/premiumtv/app/ui/Theme.kt")
+        self.assertNotIn("christmasSeason", theme)
+        self.assertIn('text = "Good TV, quietly ready."', components)
+        self.assertIn("fillMaxWidth(fraction)", components)
 
 
 if __name__ == "__main__":

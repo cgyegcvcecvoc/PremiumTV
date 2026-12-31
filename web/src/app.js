@@ -51,18 +51,6 @@
       button.addEventListener("click", () => set(current === "light" ? "dark" : "light"));
   })();
 
-(function markChristmasSeason() {
-  // 1.1.32: the temporary Christmas look. On from 1 December through
-  // 6 January (viewer's local date); every other day of the year this is a
-  // single class check and nothing else. Remove this block with the CSS.
-  const now = new Date();
-  const month = now.getMonth();
-  if (month === 11 || (month === 0 && now.getDate() <= 6)) {
-    // The skin itself is token-derived in style.css; the theme module owns
-    // theme-color, so the seasonal look still follows the light/dark choice.
-    document.documentElement.classList.add('christmas');
-  }
-})();
   const $ = (id) => document.getElementById(id);
   const store = window.PremiumStore,
     personal = window.PremiumPersonal,

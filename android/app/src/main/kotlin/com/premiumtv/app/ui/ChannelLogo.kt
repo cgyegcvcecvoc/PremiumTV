@@ -17,8 +17,10 @@ import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.graphics.vector.path
 import androidx.compose.ui.graphics.vector.rememberVectorPainter
 import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.dp
 import coil.compose.AsyncImage
+import coil.request.ImageRequest
 import com.premiumtv.app.data.Channel
 
 /*
@@ -70,7 +72,7 @@ private fun icon(name: String, block: androidx.compose.ui.graphics.vector.ImageV
         viewportHeight = VIEWPORT,
     ).apply(block).build()
 
-private val Stroke = SolidColor(Color.White)
+private val Stroke = SolidColor(MutedText)
 
 /** The generic set: a television outline with antennas - the app's own mark. */
 private val TvIcon: ImageVector by lazy(LazyThreadSafetyMode.NONE) {
@@ -308,13 +310,27 @@ internal fun placeholderIconFor(group: String): ImageVector = when (iconKeyForGr
  * A channel's logo with its category placeholder underneath: remote art while
  * it loads or when its URL is dead, the drawn icon when it has none at all.
  */
+/** Logos decode at 96 px (48 dp on a TV at xhdpi), never at source size. */
+private const val LOGO_DECODE_PX = 96
+
 @Composable
 fun ChannelLogoBox(channel: Channel, modifier: Modifier = Modifier) {
+    val palette = LocalTvPalette.current
     val placeholder = remember(channel.group) { placeholderIconFor(channel.group) }
     val placeholderPainter = rememberVectorPainter(placeholder)
     if (channel.logo.isNotBlank()) {
+        // 1.1.49: request a fixed decode size so Coil does not keep a full-res
+        // logo decoded per card, and keep crossfade off for cheap TV GPUs.
+        val context = LocalContext.current
+        val request = remember(channel.logo, context) {
+            ImageRequest.Builder(context)
+                .data(channel.logo)
+                .size(LOGO_DECODE_PX)
+                .crossfade(false)
+                .build()
+        }
         AsyncImage(
-            model = channel.logo,
+            model = request,
             contentDescription = channel.name,
             contentScale = ContentScale.Fit,
             error = placeholderPainter,
@@ -323,13 +339,13 @@ fun ChannelLogoBox(channel: Channel, modifier: Modifier = Modifier) {
         )
     } else {
         Box(
-            modifier = modifier.background(Color(0x14FFFFFF), RoundedCornerShape(10.dp)),
+            modifier = modifier.background(palette.logoBackdrop, RoundedCornerShape(10.dp)),
             contentAlignment = Alignment.Center,
         ) {
             Icon(
                 imageVector = placeholder,
                 contentDescription = null,
-                tint = PremiumGold,
+                tint = palette.gold,
                 modifier = Modifier.fillMaxSize(0.78f),
             )
         }

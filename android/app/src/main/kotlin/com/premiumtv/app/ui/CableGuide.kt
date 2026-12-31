@@ -78,13 +78,8 @@ private val HEADER_HEIGHT = 32.dp
 private val INFO_HEIGHT = 70.dp
 private val MIN_VISIBLE_TITLE = 44.dp
 
-private val GridBackground = Color(0xFF0C1118)
-private val HeaderBackground = Color(0xFF161D27)
-private val GridLine = Color(0x223F4B5A)
-private val CellIdle = Color(0xFF18212B)
-private val CellLive = Color(0xFF2A3326)
-private val CellHighlight = Color(0xFF3A4757)
-private val CellStroke = Color(0x443F4B5A)
+// 1.1.49: every guide colour comes from LocalTvPalette. FocusRing is drawn
+// once, on the highlighted cell (or the highlighted programme), never per row.
 
 /**
  * Where the guide is: the highlighted cell, the horizontal time offset and the
@@ -387,6 +382,7 @@ internal fun CableGuideScreen(
 
 @Composable
 private fun GuideInfoPanel(model: GuideModel, cursor: GuideCursor, focused: Boolean, now: Long) {
+    val palette = LocalTvPalette.current
     val row = model.rows.getOrNull(cursor.row) ?: return
     val programme: Programme? = if (cursor.onChannel) {
         nowPlaying(row.programmes, now)
@@ -398,8 +394,8 @@ private fun GuideInfoPanel(model: GuideModel, cursor: GuideCursor, focused: Bool
             .fillMaxWidth()
             .height(INFO_HEIGHT)
             .clip(RoundedCornerShape(10.dp))
-            .background(HeaderBackground)
-            .border(1.dp, PanelStroke, RoundedCornerShape(10.dp))
+            .background(palette.headerBackground)
+            .border(1.dp, palette.panelStroke, RoundedCornerShape(10.dp))
             .padding(horizontal = 14.dp, vertical = 6.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
@@ -409,13 +405,13 @@ private fun GuideInfoPanel(model: GuideModel, cursor: GuideCursor, focused: Bool
                 if (live) {
                     Box(
                         modifier = Modifier
-                            .background(LiveRed, RoundedCornerShape(4.dp))
+                            .background(palette.liveRed, RoundedCornerShape(4.dp))
                             .padding(horizontal = 6.dp),
                     ) {
                         Text(
                             text = "LIVE",
                             style = MaterialTheme.typography.labelSmall,
-                            color = Color.White,
+                            color = palette.onAccent,
                             fontWeight = FontWeight.Bold,
                             letterSpacing = 0.6.sp,
                         )
@@ -425,7 +421,7 @@ private fun GuideInfoPanel(model: GuideModel, cursor: GuideCursor, focused: Bool
                 Text(
                     text = if (programme == null) "Nothing listed right now" else programmeWhen(programme, now),
                     style = MaterialTheme.typography.labelMedium,
-                    color = PremiumGold,
+                    color = palette.gold,
                     maxLines = 1,
                     overflow = TextOverflow.Ellipsis,
                 )
@@ -437,7 +433,7 @@ private fun GuideInfoPanel(model: GuideModel, cursor: GuideCursor, focused: Bool
                     else -> programme.title
                 },
                 style = MaterialTheme.typography.titleMedium,
-                color = Color.White,
+                color = palette.onSurface,
                 fontWeight = FontWeight.Bold,
                 maxLines = 1,
                 overflow = TextOverflow.Ellipsis,
@@ -446,7 +442,7 @@ private fun GuideInfoPanel(model: GuideModel, cursor: GuideCursor, focused: Bool
                 text = programme?.desc?.takeIf { it.isNotBlank() }
                     ?: if (focused) "OK to watch · ◀ ▶ ▲ ▼ to move through the guide" else "Tap a show to watch it",
                 style = MaterialTheme.typography.bodySmall,
-                color = MutedText,
+                color = palette.mutedText,
                 maxLines = 1,
                 overflow = TextOverflow.Ellipsis,
             )
@@ -456,7 +452,7 @@ private fun GuideInfoPanel(model: GuideModel, cursor: GuideCursor, focused: Bool
             Text(
                 text = if (row.channel.chno.isNotBlank()) "${row.channel.chno} · ${row.channel.name}" else row.channel.name,
                 style = MaterialTheme.typography.labelLarge,
-                color = Color.White,
+                color = palette.onSurface,
                 maxLines = 1,
                 overflow = TextOverflow.Ellipsis,
                 textAlign = TextAlign.End,
@@ -465,7 +461,7 @@ private fun GuideInfoPanel(model: GuideModel, cursor: GuideCursor, focused: Bool
             Text(
                 text = row.channel.group,
                 style = MaterialTheme.typography.labelSmall,
-                color = MutedText,
+                color = palette.mutedText,
                 maxLines = 1,
                 textAlign = TextAlign.End,
                 modifier = Modifier.width(220.dp),
@@ -473,7 +469,7 @@ private fun GuideInfoPanel(model: GuideModel, cursor: GuideCursor, focused: Bool
             Text(
                 text = "${model.rows.size} channels listed",
                 style = MaterialTheme.typography.labelSmall,
-                color = MutedText,
+                color = palette.mutedText,
                 maxLines = 1,
                 textAlign = TextAlign.End,
                 modifier = Modifier.width(220.dp),
@@ -505,12 +501,13 @@ private fun GuideTimeHeader(
     timelineWidth: Dp,
     scrollX: () -> Float,
 ) {
+    val palette = LocalTvPalette.current
     Row(
         modifier = Modifier
             .fillMaxWidth()
             .height(HEADER_HEIGHT)
             .clip(RoundedCornerShape(topStart = 8.dp, topEnd = 8.dp))
-            .background(HeaderBackground),
+            .background(palette.headerBackground),
         verticalAlignment = Alignment.CenterVertically,
     ) {
         Box(
@@ -523,7 +520,7 @@ private fun GuideTimeHeader(
             Text(
                 text = formatGuideDate(windowStart),
                 style = MaterialTheme.typography.labelMedium,
-                color = PremiumGold,
+                color = palette.gold,
                 fontWeight = FontWeight.Bold,
                 maxLines = 1,
             )
@@ -554,7 +551,7 @@ private fun GuideTimeHeader(
                         Text(
                             text = formatClock(tick),
                             style = MaterialTheme.typography.labelMedium,
-                            color = if (slot % 2 == 0) Color.White else MutedText,
+                            color = if (slot % 2 == 0) palette.onSurface else palette.mutedText,
                             fontWeight = if (slot % 2 == 0) FontWeight.SemiBold else FontWeight.Normal,
                             maxLines = 1,
                         )
@@ -564,7 +561,7 @@ private fun GuideTimeHeader(
                             .offset(x = slotWidth * slot.toFloat())
                             .width(1.dp)
                             .fillMaxHeight()
-                            .background(GridLine),
+                            .background(palette.gridLine),
                     )
                 }
                 if (now >= windowStart && now < windowEnd) {
@@ -573,7 +570,7 @@ private fun GuideTimeHeader(
                             .offset(x = slotWidth * ((now - windowStart).toFloat() / GUIDE_SLOT_SECONDS.toFloat()) - 1.dp)
                             .width(3.dp)
                             .fillMaxHeight()
-                            .background(LiveRed),
+                            .background(palette.liveRed),
                     )
                 }
             }
@@ -583,18 +580,19 @@ private fun GuideTimeHeader(
 
 @Composable
 private fun GuideSectionHeading(section: GuideItem.Section, labelWidth: Dp) {
+    val palette = LocalTvPalette.current
     Row(
         modifier = Modifier
             .fillMaxWidth()
             .height(SECTION_HEIGHT)
-            .background(Color(0xFF10161E))
+            .background(palette.sectionBackground)
             .padding(start = 12.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
         Text(
             text = section.name.uppercase(),
             style = MaterialTheme.typography.labelSmall,
-            color = PremiumGold,
+            color = palette.gold,
             fontWeight = FontWeight.Bold,
             letterSpacing = 0.9.sp,
             maxLines = 1,
@@ -604,7 +602,7 @@ private fun GuideSectionHeading(section: GuideItem.Section, labelWidth: Dp) {
         Text(
             text = "${section.count} ${if (section.count == 1) "channel" else "channels"}",
             style = MaterialTheme.typography.labelSmall,
-            color = MutedText,
+            color = palette.mutedText,
             maxLines = 1,
         )
     }
@@ -624,6 +622,7 @@ private fun GuideChannelRow(
     highlightedProgramme: Int,
     onSelect: () -> Unit,
 ) {
+    val palette = LocalTvPalette.current
     Row(
         modifier = Modifier
             .fillMaxWidth()
@@ -641,7 +640,7 @@ private fun GuideChannelRow(
                 .weight(1f)
                 .fillMaxHeight()
                 .clipToBounds()
-                .background(GridBackground),
+                .background(palette.gridBackground),
         ) {
             Box(
                 modifier = Modifier
@@ -656,7 +655,7 @@ private fun GuideChannelRow(
                             .offset(x = slotWidth * slot.toFloat())
                             .width(1.dp)
                             .fillMaxHeight()
-                            .background(GridLine),
+                            .background(palette.gridLine),
                     )
                 }
                 row.programmes.forEachIndexed { index, programme ->
@@ -677,7 +676,7 @@ private fun GuideChannelRow(
                             .offset(x = slotWidth * ((now - windowStart).toFloat() / GUIDE_SLOT_SECONDS.toFloat()))
                             .width(2.dp)
                             .fillMaxHeight()
-                            .background(LiveRed),
+                            .background(palette.liveRed),
                     )
                 }
             }
@@ -687,6 +686,7 @@ private fun GuideChannelRow(
 
 @Composable
 private fun GuideChannelCell(channel: Channel, width: Dp, highlighted: Boolean, onClick: () -> Unit) {
+    val palette = LocalTvPalette.current
     val currentOnClick by rememberUpdatedState(onClick)
     val shape = RoundedCornerShape(topStart = 6.dp, bottomStart = 6.dp)
     Row(
@@ -695,8 +695,8 @@ private fun GuideChannelCell(channel: Channel, width: Dp, highlighted: Boolean, 
             .fillMaxHeight()
             .padding(vertical = 1.dp)
             .clip(shape)
-            .background(if (highlighted) CardBackgroundFocused else CardBackground)
-            .then(if (highlighted) Modifier.border(3.dp, FocusRing, shape) else Modifier)
+            .background(if (highlighted) palette.cardBackgroundFocused else palette.cardBackground)
+            .then(if (highlighted) Modifier.border(3.dp, palette.focusRing, shape) else Modifier)
             .pointerInput(Unit) { detectTapGestures(onTap = { currentOnClick() }) }
             .padding(horizontal = 10.dp),
         verticalAlignment = Alignment.CenterVertically,
@@ -705,7 +705,7 @@ private fun GuideChannelCell(channel: Channel, width: Dp, highlighted: Boolean, 
             Text(
                 text = channel.chno,
                 style = MaterialTheme.typography.labelMedium,
-                color = PremiumGold,
+                color = palette.gold,
                 fontWeight = FontWeight.Bold,
                 maxLines = 1,
                 overflow = TextOverflow.Clip,
@@ -717,7 +717,7 @@ private fun GuideChannelCell(channel: Channel, width: Dp, highlighted: Boolean, 
                 .width(42.dp)
                 .height(32.dp)
                 .clip(RoundedCornerShape(5.dp))
-                .background(Color(0xFF202A36)),
+                .background(palette.logoSlot),
             contentAlignment = Alignment.Center,
         ) {
             // The category placeholder (or a TV set) shows under the remote
@@ -732,7 +732,7 @@ private fun GuideChannelCell(channel: Channel, width: Dp, highlighted: Boolean, 
             Text(
                 text = channel.name,
                 style = MaterialTheme.typography.labelMedium,
-                color = Color.White,
+                color = palette.onSurface,
                 fontWeight = FontWeight.SemiBold,
                 maxLines = 2,
                 overflow = TextOverflow.Ellipsis,
@@ -740,7 +740,7 @@ private fun GuideChannelCell(channel: Channel, width: Dp, highlighted: Boolean, 
             Text(
                 text = if (channel.country.isNotBlank()) "${channel.group} · ${channel.country}" else channel.group,
                 style = MaterialTheme.typography.labelSmall,
-                color = MutedText,
+                color = palette.mutedText,
                 maxLines = 1,
                 overflow = TextOverflow.Ellipsis,
             )
@@ -759,6 +759,7 @@ private fun GuideProgrammeCell(
     highlighted: Boolean,
     onClick: () -> Unit,
 ) {
+    val palette = LocalTvPalette.current
     val visibleStart = maxOf(programme.start, windowStart)
     val visibleEnd = minOf(programme.end, windowEnd)
     if (visibleEnd <= visibleStart) return
@@ -779,17 +780,17 @@ private fun GuideProgrammeCell(
             .clip(shape)
             .background(
                 when {
-                    highlighted -> CellHighlight
-                    live -> CellLive
-                    else -> CellIdle
+                    highlighted -> palette.cellHighlight
+                    live -> palette.cellLive
+                    else -> palette.cellIdle
                 },
             )
             .border(
                 width = if (highlighted) 3.dp else 1.dp,
                 color = when {
-                    highlighted -> FocusRing
-                    live -> PremiumGold
-                    else -> CellStroke
+                    highlighted -> palette.focusRing
+                    live -> palette.gold
+                    else -> palette.cellStroke
                 },
                 shape = shape,
             )
@@ -817,7 +818,7 @@ private fun GuideProgrammeCell(
                 Text(
                     text = (if (programme.start < windowStart) "‹ " else "") + formatClock(programme.start),
                     style = MaterialTheme.typography.labelSmall,
-                    color = if (live || highlighted) PremiumGold else MutedText,
+                    color = if (live || highlighted) palette.gold else palette.mutedText,
                     fontWeight = FontWeight.Bold,
                     maxLines = 1,
                     overflow = TextOverflow.Clip,
@@ -825,7 +826,7 @@ private fun GuideProgrammeCell(
                 Text(
                     text = programme.title,
                     style = MaterialTheme.typography.bodySmall,
-                    color = Color.White,
+                    color = palette.onSurface,
                     fontWeight = if (live || highlighted) FontWeight.SemiBold else FontWeight.Normal,
                     maxLines = 2,
                     overflow = TextOverflow.Ellipsis,
@@ -837,6 +838,7 @@ private fun GuideProgrammeCell(
 
 @Composable
 private fun GuideMessage(message: String) {
+    val palette = LocalTvPalette.current
     Box(
         modifier = Modifier
             .fillMaxSize()
@@ -846,7 +848,7 @@ private fun GuideMessage(message: String) {
         Text(
             text = message,
             style = MaterialTheme.typography.bodyMedium,
-            color = MutedText,
+            color = palette.mutedText,
             textAlign = TextAlign.Center,
         )
     }
