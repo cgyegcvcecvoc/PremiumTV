@@ -37,6 +37,9 @@ const MAX_TITLE = 140;
 const RATE_WINDOW_MS = 60 * 60 * 1000;
 const RATE_MAX_PER_IP = 6;
 const COMMENT_AFTER_MS = 24 * 60 * 60 * 1000;
+const QUEUE_KEEP_MS = 90 * 24 * 60 * 60 * 1000;
+const QUEUE_PAGE = 200;
+const QUEUE_MAX_PAGE = 500;
 
 const CONTROL = /[\u0000-\u0008\u000b\u000c\u000e-\u001f\u007f]/g;
 
@@ -167,7 +170,7 @@ function json(body, status = 200, extraHeaders = {}) {
       'cache-control': 'no-store',
       'access-control-allow-origin': '*',
       'access-control-allow-headers': 'content-type',
-      'access-control-allow-methods': 'POST, OPTIONS',
+      'access-control-allow-methods': 'GET, POST, OPTIONS',
       ...extraHeaders,
     },
   });
@@ -245,6 +248,107 @@ async function createIssue(env, repo, report, fingerprint) {
   return result;
 }
 
+/**
+ * The queue fallback lets a report service with no repository secret still
+ * accept reports. Rows wait in D1 until the GitHub Actions filing job,
+ * which has the workflow's built-in token, turns each one into an issue.
+ */
+function queueConfigured(env) {
+  return Boolean(env && env.DB && typeof env.DB.prepare === 'function');
+}
+
+const queueReady = new WeakSet();
+const QUEUE_SCHEMA = `CREATE TABLE IF NOT EXISTS report_queue (
+    fingerprint TEXT PRIMARY KEY,
+    payload TEXT NOT NULL,
+    title TEXT NOT NULL,
+    body TEXT NOT NULL,
+    sightings INTEGER NOT NULL DEFAULT 1,
+    first_seen TEXT NOT NULL,
+    last_seen TEXT NOT NULL
+  )`;
+
+async function ensureQueue(env) {
+  if (queueReady.has(env.DB)) return;
+  await env.DB.prepare(QUEUE_SCHEMA).run();
+  queueReady.add(env.DB);
+}
+
+async function enqueueReport(env, repo, report) {
+  await ensureQueue(env);
+  const fingerprint = await fingerprintFor(report, repo);
+  const title = issueTitle(report);
+  const body = buildIssueBody(report, fingerprint);
+  const payload = JSON.stringify(report);
+  const now = new Date().toISOString();
+  // INSERT OR IGNORE plus the affected-row count is the atomic check: a real
+  // database error throws instead of being mistaken for a duplicate sighting,
+  // so the viewer never sees success for a report that was not stored.
+  const inserted = await env.DB.prepare(
+    'INSERT OR IGNORE INTO report_queue (fingerprint, payload, title, body, sightings, first_seen, last_seen) VALUES (?, ?, ?, ?, 1, ?, ?)',
+  ).bind(fingerprint, payload, title, body, now, now).run();
+  if (inserted && inserted.meta && Number(inserted.meta.changes) === 1) {
+    const cutoff = new Date(Date.now() - QUEUE_KEEP_MS).toISOString();
+    await env.DB.prepare('DELETE FROM report_queue WHERE last_seen < ?').bind(cutoff).run();
+    return { ok: true, status: 'created', queued: true, fingerprint };
+  }
+  const updated = await env.DB.prepare(
+    'UPDATE report_queue SET payload = ?, title = ?, body = ?, sightings = sightings + 1, last_seen = ? WHERE fingerprint = ?',
+  ).bind(payload, title, body, now, fingerprint).run();
+  if (!updated || !updated.meta || Number(updated.meta.changes) < 1) {
+    throw new Error('the report could not be written to the queue');
+  }
+  return { ok: true, status: 'duplicate', queued: true, fingerprint };
+}
+
+async function readQueue(env, limit = QUEUE_PAGE, offset = 0) {
+  await ensureQueue(env);
+  const cutoff = new Date(Date.now() - QUEUE_KEEP_MS).toISOString();
+  const page = Math.min(Math.max(Math.floor(Number(limit) || QUEUE_PAGE), 1), QUEUE_MAX_PAGE);
+  const start = Math.max(Math.floor(Number(offset) || 0), 0);
+  const result = await env.DB.prepare(
+    'SELECT fingerprint, title, body, payload, sightings, first_seen, last_seen FROM report_queue WHERE last_seen >= ? ORDER BY last_seen DESC LIMIT ? OFFSET ?',
+  ).bind(cutoff, page, start).all();
+  const rows = result && Array.isArray(result.results) ? result.results : [];
+  const totalRow = await env.DB.prepare(
+    'SELECT COUNT(*) AS count FROM report_queue WHERE last_seen >= ?',
+  ).bind(cutoff).first();
+  const total = totalRow ? Number(totalRow.count) || rows.length : rows.length;
+  const reports = rows.map((row) => {
+    let payload = {};
+    try {
+      payload = JSON.parse(String(row.payload || '{}')) || {};
+    } catch (_) {
+      payload = {};
+    }
+    return {
+      fingerprint: row.fingerprint,
+      title: row.title,
+      body: row.body,
+      channel: payload.channel || '',
+      group: payload.group || '',
+      url: payload.url || '',
+      error: payload.error || '',
+      appVersion: payload.appVersion || '',
+      platform: payload.platform || '',
+      server: payload.server || '',
+      reportedAt: payload.reportedAt || '',
+      sightings: Number(row.sightings) || 1,
+      firstSeen: row.first_seen || '',
+      lastSeen: row.last_seen || '',
+    };
+  });
+  return {
+    ok: true,
+    mode: 'queue',
+    count: reports.length,
+    total,
+    offset: start,
+    hasMore: start + reports.length < total,
+    reports,
+  };
+}
+
 /** Keep one open issue per broken feed, but record that it is still happening. */
 async function noteRecurrence(env, repo, issue, report) {
   const updated = Date.parse(issue.updated_at || '');
@@ -271,10 +375,7 @@ function rateLimited(ip) {
 }
 
 async function handleReport(request, env) {
-  if (!env || !env.GITHUB_TOKEN) {
-    return json({ ok: false, error: 'reporting is not configured (GITHUB_TOKEN is missing)' }, 503);
-  }
-  const repo = (env.GITHUB_REPO || DEFAULT_REPO).trim();
+  const repo = ((env && env.GITHUB_REPO) || DEFAULT_REPO).trim();
   const length = Number(request.headers.get('content-length') || 0);
   if (length > MAX_BODY_BYTES) return json({ ok: false, error: 'report is too large' }, 413);
 
@@ -286,6 +387,11 @@ async function handleReport(request, env) {
   }
   const report = normalizePayload(raw);
   if (!report) return json({ ok: false, error: 'a channel name is required' }, 400);
+
+  if (!env || !env.GITHUB_TOKEN) {
+    if (queueConfigured(env)) return json(await enqueueReport(env, repo, report));
+    return json({ ok: false, error: 'reporting is not configured (GITHUB_TOKEN is missing)' }, 503);
+  }
 
   const fingerprint = await fingerprintFor(report, repo);
   const existing = findExisting(await listReports(env, repo), fingerprint);
@@ -318,7 +424,22 @@ export default {
     const url = new URL(request.url);
     if (request.method === 'OPTIONS') return json({ ok: true }, 204);
     if (url.pathname === '/healthz') {
-      return json({ ok: true, configured: Boolean(env && env.GITHUB_TOKEN) });
+      const direct = Boolean(env && env.GITHUB_TOKEN);
+      const queue = queueConfigured(env);
+      return json({ ok: true, configured: direct || queue, mode: direct ? 'direct' : queue ? 'queue' : 'none' });
+    }
+    if (url.pathname === '/queue') {
+      if (request.method !== 'GET') return json({ ok: false, error: 'use GET' }, 405);
+      if (!queueConfigured(env)) return json({ ok: true, mode: 'none', count: 0, total: 0, offset: 0, hasMore: false, reports: [] });
+      try {
+        return json(await readQueue(
+          env,
+          url.searchParams.get('limit') || QUEUE_PAGE,
+          url.searchParams.get('offset') || 0,
+        ));
+      } catch (error) {
+        return json({ ok: false, error: 'the report queue could not be read' }, 502);
+      }
     }
     if (url.pathname !== '/report') return json({ ok: false, error: 'not found' }, 404);
     if (request.method !== 'POST') return json({ ok: false, error: 'use POST' }, 405);
@@ -329,7 +450,7 @@ export default {
     try {
       return await handleReport(request, env);
     } catch (error) {
-      return json({ ok: false, error: 'the report service could not reach GitHub' }, 502);
+      return json({ ok: false, error: 'the report service is unavailable; try again later' }, 502);
     }
   },
 };
