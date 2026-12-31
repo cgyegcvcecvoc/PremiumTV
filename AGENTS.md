@@ -74,9 +74,9 @@ The player's **Report problem** button posts to `report/worker.js` (deployed at
 `https://premiumtv-reports-ceecjc.freebuff.site`), which files the GitHub issue
 for the viewer. When the optional `GITHUB_TOKEN` Sites secret is set it files
 the issue directly; otherwise it queues the report in its D1 binding `DB`, and
-`scripts/report_queue.py` (`.github/workflows/channel-report-file.yml`, every
-ten minutes on the default branch) creates the same labelled issue with the
-workflow's built-in token. The worker and the filer fingerprint channel + feed
+`scripts/report_queue.py` (the filing job in `.github/workflows/channel-reports.yml`,
+every ten minutes on the default branch) creates the same labelled issue with
+the workflow's built-in token. The worker and the filer fingerprint channel + feed
 host/path, so rotating tokens never open a second issue, and a closed report
 suppresses a new one for 30 days. `scripts/report_intake.py`
 (`.github/workflows/channel-reports.yml`) is the reader: it deep-probes the

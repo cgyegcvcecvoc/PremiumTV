@@ -5,14 +5,14 @@ is no browser tab, no GitHub sign-in and no Submit press: the app POSTs the
 channel, feed, player message, app version and platform to this small worker,
 and the worker files the issue. It does that directly when the optional
 `GITHUB_TOKEN` secret is set, or through its D1 queue when it is not: the
-[`channel-report-file.yml`](../.github/workflows/channel-report-file.yml) job
+[`channel-reports.yml`](../.github/workflows/channel-reports.yml) filing job
 runs every ten minutes and creates the same issue with the workflow's built-in
 token. **No repository secret is required for the button to work.**
 
 - **Code:** [`worker.js`](worker.js) (Cloudflare Worker, no dependencies).
 - **Tests:** `node --test report/test/report.test.js`.
 - **Queue filer:** [`scripts/report_queue.py`](../scripts/report_queue.py), run
-  by [`.github/workflows/channel-report-file.yml`](../.github/workflows/channel-report-file.yml).
+  by [`.github/workflows/channel-reports.yml`](../.github/workflows/channel-reports.yml).
 - **Tests:** `python3 -m unittest tests.test_report_queue`.
 - **Production endpoint:** `https://premiumtv-reports-ceecjc.freebuff.site/report`
   (health: `/healthz`, queue: `/queue`), deployed from [`deploy.json`](deploy.json)
@@ -72,9 +72,9 @@ One storage binding is required; the GitHub token is optional:
 `GET /healthz` answers `configured:true` in both modes:
 
 - `{"ok":true,"configured":true,"mode":"queue"}` — reports queue in D1; the
-  `File channel reports` workflow files them with its built-in token every ten
-  minutes (the workflow must be on the default branch for GitHub to schedule
-  it; a manual **Run workflow** dispatches it from any branch).
+  `Channel reports` workflow's filing job files them with its built-in token
+  every ten minutes (the workflow must be on the default branch for GitHub to
+  schedule it; a manual **Run workflow** dispatches it from any branch).
 - `{"ok":true,"configured":true,"mode":"direct"}` — `GITHUB_TOKEN` is set and
   the worker files issues on the spot.
 - `{"ok":true,"configured":false,"mode":"none"}` — no D1 binding or token;
@@ -111,9 +111,10 @@ The checked-in Sites deployment is:
 5. open `/healthz` and confirm `"configured":true` (`"queue"` or `"direct"`).
 
 Redeploy the worker after changing `worker.js`; the D1 queue, issue history and
-labels survive, and the endpoint URL does not change. The `File channel reports`
-workflow runs every ten minutes on the default branch and is idempotent, so a
-redispatched or delayed run never creates a second issue for the same feed.
+labels survive, and the endpoint URL does not change. The `Channel reports`
+workflow's filing job runs every ten minutes on the default branch and is
+idempotent, so a redispatched or delayed run never creates a second issue for
+the same feed.
 
 ## Local checks
 

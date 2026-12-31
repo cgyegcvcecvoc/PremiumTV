@@ -213,18 +213,22 @@ class ListIssuesTests(unittest.TestCase):
 
 
 class WorkflowContractTests(unittest.TestCase):
-    def test_filing_workflow_is_scheduled_and_uses_the_builtin_token(self):
-        workflow = (ROOT / ".github" / "workflows" / "channel-report-file.yml").read_text(encoding="utf-8")
-        self.assertIn("name: File channel reports", workflow)
+    def test_report_workflow_files_queued_reports_with_the_builtin_token(self):
+        workflow = (ROOT / ".github" / "workflows" / "channel-reports.yml").read_text(encoding="utf-8")
+        self.assertIn("name: Channel reports", workflow)
         self.assertIn('cron: "*/10 * * * *"', workflow)
+        self.assertIn('cron: "17 1,5,9,13,17,21 * * *"', workflow)
         self.assertIn("issues: write", workflow)
         self.assertIn("scripts/report_queue.py", workflow)
+        self.assertIn("scripts/report_intake.py", workflow)
         self.assertIn("GITHUB_TOKEN: ${{ github.token }}", workflow)
         self.assertIn("workflow_dispatch:", workflow)
+        # The ten-minute filing schedule must not deep-probe every open feed.
+        self.assertIn("github.event.schedule == '17 1,5,9,13,17,21 * * *'", workflow)
 
-    def test_schedule_guard_wakes_on_the_filing_workflow(self):
+    def test_schedule_guard_wakes_on_channel_reports(self):
         guard = (ROOT / ".github" / "workflows" / "schedule-guard.yml").read_text(encoding="utf-8")
-        self.assertIn("      - File channel reports", guard)
+        self.assertIn("      - Channel reports", guard)
 
 
 if __name__ == "__main__":
