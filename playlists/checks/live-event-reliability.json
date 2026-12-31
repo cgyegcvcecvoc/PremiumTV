@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generated_utc": "2026-12-31T17:56:46Z",
+  "generated_utc": "2026-12-31T20:00:09Z",
   "playlist": "playlists/PremiumTV.m3u",
-  "scrape_run_id": "20261231T172522Z-3087",
+  "scrape_run_id": "20261231T192850Z-3078",
   "health_check_completed": true,
   "exact_url_evidence_available": true,
   "policy": {
@@ -13,10 +13,51 @@
     "minimum_origin_families": 2,
     "duplicate_urls_count_once": true
   },
-  "fixture_count": 5,
-  "compliant_count": 0,
-  "deficit_count": 5,
+  "fixture_count": 14,
+  "compliant_count": 1,
+  "deficit_count": 13,
   "fixtures": [
+    {
+      "sport": "College Football",
+      "league": "NCAA Men",
+      "home": "Appalachian State",
+      "away": "Troy",
+      "title": "Appalachian State vs. Troy",
+      "key": "collegefootball|appalachianstate|troy",
+      "feed_count": 1,
+      "confirmed_feed_count": 1,
+      "confirmed_primary_count": 1,
+      "confirmed_backup_count": 0,
+      "primary_ready": false,
+      "backup_ready": false,
+      "origin_families": [
+        "hereisman.net"
+      ],
+      "providers": [
+        "ISTRMEAST"
+      ],
+      "ingest_sources": [
+        "doms9"
+      ],
+      "policy_met": false,
+      "deficits": [
+        "needs 1 more confirmed primary feed(s)",
+        "needs 1 more confirmed dedicated backup feed(s)",
+        "needs 1 more independent origin family/families"
+      ],
+      "feeds": [
+        {
+          "fingerprint": "75e74a2d2fce",
+          "role": "primary",
+          "status": "reachable",
+          "provider": "ISTRMEAST",
+          "origin_family": "hereisman.net",
+          "ingest_sources": [
+            "doms9"
+          ]
+        }
+      ]
+    },
     {
       "sport": "College Football",
       "league": "CFB",
@@ -52,6 +93,88 @@
           "status": "reachable",
           "provider": "STRMGATE",
           "origin_family": "candyshop.st",
+          "ingest_sources": [
+            "doms9"
+          ]
+        }
+      ]
+    },
+    {
+      "sport": "College Football",
+      "league": "NCAA Women",
+      "home": "Maine Black Bears",
+      "away": "Vermont Catamounts",
+      "title": "Maine Black Bears vs. Vermont Catamounts",
+      "key": "collegefootball|maineblackbears|vermontcatamounts",
+      "feed_count": 1,
+      "confirmed_feed_count": 1,
+      "confirmed_primary_count": 1,
+      "confirmed_backup_count": 0,
+      "primary_ready": false,
+      "backup_ready": false,
+      "origin_families": [
+        "hereisman.net"
+      ],
+      "providers": [
+        "ISTRMEAST"
+      ],
+      "ingest_sources": [
+        "doms9"
+      ],
+      "policy_met": false,
+      "deficits": [
+        "needs 1 more confirmed primary feed(s)",
+        "needs 1 more confirmed dedicated backup feed(s)",
+        "needs 1 more independent origin family/families"
+      ],
+      "feeds": [
+        {
+          "fingerprint": "ddd6006fbf07",
+          "role": "primary",
+          "status": "reachable",
+          "provider": "ISTRMEAST",
+          "origin_family": "hereisman.net",
+          "ingest_sources": [
+            "doms9"
+          ]
+        }
+      ]
+    },
+    {
+      "sport": "College Football",
+      "league": "CFB",
+      "home": "Nebraska",
+      "away": "Florida",
+      "title": "Nebraska vs. Florida",
+      "key": "collegefootball|florida|nebraska",
+      "feed_count": 1,
+      "confirmed_feed_count": 1,
+      "confirmed_primary_count": 1,
+      "confirmed_backup_count": 0,
+      "primary_ready": false,
+      "backup_ready": false,
+      "origin_families": [
+        "hereisman.net"
+      ],
+      "providers": [
+        "ISTRMEAST"
+      ],
+      "ingest_sources": [
+        "doms9"
+      ],
+      "policy_met": false,
+      "deficits": [
+        "needs 1 more confirmed primary feed(s)",
+        "needs 1 more confirmed dedicated backup feed(s)",
+        "needs 1 more independent origin family/families"
+      ],
+      "feeds": [
+        {
+          "fingerprint": "b2ea6b95c209",
+          "role": "primary",
+          "status": "reachable",
+          "provider": "ISTRMEAST",
+          "origin_family": "hereisman.net",
           "ingest_sources": [
             "doms9"
           ]
@@ -100,12 +223,12 @@
       ]
     },
     {
-      "sport": "Iraq Stars League",
-      "league": "Iraq Stars League",
-      "home": "Naft Missan",
-      "away": "Karbala",
-      "title": "Naft Missan vs. Karbala",
-      "key": "iraqstarsleague|karbala|naftmissan",
+      "sport": "College Football",
+      "league": "NCAA American Football",
+      "home": "UCLA",
+      "away": "Southern Methodist",
+      "title": "UCLA vs. Southern Methodist",
+      "key": "collegefootball|southernmethodist|ucla",
       "feed_count": 1,
       "confirmed_feed_count": 1,
       "confirmed_primary_count": 1,
@@ -113,7 +236,7 @@
       "primary_ready": false,
       "backup_ready": false,
       "origin_families": [
-        "193.47.62.41"
+        "193.47.62.55"
       ],
       "providers": [
         "FAWA"
@@ -129,11 +252,11 @@
       ],
       "feeds": [
         {
-          "fingerprint": "fe90300b7705",
+          "fingerprint": "ce08051cc15f",
           "role": "primary",
           "status": "reachable",
           "provider": "FAWA",
-          "origin_family": "193.47.62.41",
+          "origin_family": "193.47.62.55",
           "ingest_sources": [
             "doms9"
           ]
@@ -141,12 +264,12 @@
       ]
     },
     {
-      "sport": "Soccer",
-      "league": "Saudi Premier League",
-      "home": "Al Ittihad",
-      "away": "Al Taawon",
-      "title": "Al Ittihad vs. Al Taawon",
-      "key": "soccer|alittihad|altaawon",
+      "sport": "Hockey World Cup U20",
+      "league": "Hockey World Cup U20",
+      "home": "Latvia U20",
+      "away": "Switzerland U20",
+      "title": "Latvia U20 vs. Switzerland U20",
+      "key": "hockeyworldcupu20|latviau20|switzerlandu20",
       "feed_count": 1,
       "confirmed_feed_count": 1,
       "confirmed_primary_count": 1,
@@ -154,7 +277,7 @@
       "primary_ready": false,
       "backup_ready": false,
       "origin_families": [
-        "193.47.62.59"
+        "193.47.62.55"
       ],
       "providers": [
         "FAWA"
@@ -170,11 +293,11 @@
       ],
       "feeds": [
         {
-          "fingerprint": "ab57c2d404c9",
+          "fingerprint": "152ed221bef4",
           "role": "primary",
           "status": "reachable",
           "provider": "FAWA",
-          "origin_family": "193.47.62.59",
+          "origin_family": "193.47.62.55",
           "ingest_sources": [
             "doms9"
           ]
@@ -182,12 +305,186 @@
       ]
     },
     {
-      "sport": "Soccer",
-      "league": "Tanzania Ligi Kuu Bara",
-      "home": "JKT Tanzania",
-      "away": "Mashujaa",
-      "title": "JKT Tanzania vs. Mashujaa",
-      "key": "soccer|jkttanzania|mashujaa",
+      "sport": "NBA Basketball",
+      "league": "NBA Basketball",
+      "home": "Charlotte Hornets",
+      "away": "San Antonio Spurs",
+      "title": "Charlotte Hornets vs. San Antonio Spurs",
+      "key": "nbabasketball|charlottehornets|sanantoniospurs",
+      "feed_count": 4,
+      "confirmed_feed_count": 4,
+      "confirmed_primary_count": 2,
+      "confirmed_backup_count": 2,
+      "primary_ready": true,
+      "backup_ready": true,
+      "origin_families": [
+        "193.47.62.55",
+        "candyshop.st",
+        "hereisman.net",
+        "kinescopecdn.net"
+      ],
+      "providers": [
+        "FAWA",
+        "ISTRMEAST",
+        "STRMGATE"
+      ],
+      "ingest_sources": [
+        "doms9"
+      ],
+      "policy_met": true,
+      "deficits": [],
+      "feeds": [
+        {
+          "fingerprint": "75ea7c17efc3",
+          "role": "primary",
+          "status": "reachable",
+          "provider": "FAWA",
+          "origin_family": "kinescopecdn.net",
+          "ingest_sources": [
+            "doms9"
+          ]
+        },
+        {
+          "fingerprint": "90fb448904f8",
+          "role": "primary",
+          "status": "reachable",
+          "provider": "FAWA",
+          "origin_family": "193.47.62.55",
+          "ingest_sources": [
+            "doms9"
+          ]
+        },
+        {
+          "fingerprint": "d29563e660d1",
+          "role": "backup",
+          "status": "reachable",
+          "provider": "ISTRMEAST",
+          "origin_family": "hereisman.net",
+          "ingest_sources": [
+            "doms9"
+          ]
+        },
+        {
+          "fingerprint": "bc120a5b0a75",
+          "role": "backup",
+          "status": "reachable",
+          "provider": "STRMGATE",
+          "origin_family": "candyshop.st",
+          "ingest_sources": [
+            "doms9"
+          ]
+        }
+      ]
+    },
+    {
+      "sport": "NHL Hockey",
+      "league": "NHL",
+      "home": "Carolina Hurricanes",
+      "away": "Detroit Red Wings",
+      "title": "Carolina Hurricanes vs. Detroit Red Wings",
+      "key": "nhlhockey|carolinahurricanes|detroitredwings",
+      "feed_count": 2,
+      "confirmed_feed_count": 2,
+      "confirmed_primary_count": 2,
+      "confirmed_backup_count": 0,
+      "primary_ready": true,
+      "backup_ready": false,
+      "origin_families": [
+        "candyshop.st",
+        "kinescopecdn.net"
+      ],
+      "providers": [
+        "FAWA",
+        "STRMGATE"
+      ],
+      "ingest_sources": [
+        "doms9"
+      ],
+      "policy_met": false,
+      "deficits": [
+        "needs 1 more confirmed dedicated backup feed(s)"
+      ],
+      "feeds": [
+        {
+          "fingerprint": "ba28e8132e85",
+          "role": "primary",
+          "status": "reachable",
+          "provider": "STRMGATE",
+          "origin_family": "candyshop.st",
+          "ingest_sources": [
+            "doms9"
+          ]
+        },
+        {
+          "fingerprint": "1b66f9ae26a4",
+          "role": "primary",
+          "status": "reachable",
+          "provider": "FAWA",
+          "origin_family": "kinescopecdn.net",
+          "ingest_sources": [
+            "doms9"
+          ]
+        }
+      ]
+    },
+    {
+      "sport": "NHL Hockey",
+      "league": "NHL Hockey",
+      "home": "Columbus Blue Jackets",
+      "away": "Washington Capitals",
+      "title": "Columbus Blue Jackets vs. Washington Capitals",
+      "key": "nhlhockey|columbusbluejackets|washingtoncapitals",
+      "feed_count": 2,
+      "confirmed_feed_count": 2,
+      "confirmed_primary_count": 2,
+      "confirmed_backup_count": 0,
+      "primary_ready": true,
+      "backup_ready": false,
+      "origin_families": [
+        "candyshop.st",
+        "kinescopecdn.net"
+      ],
+      "providers": [
+        "FAWA",
+        "STRMGATE"
+      ],
+      "ingest_sources": [
+        "doms9"
+      ],
+      "policy_met": false,
+      "deficits": [
+        "needs 1 more confirmed dedicated backup feed(s)"
+      ],
+      "feeds": [
+        {
+          "fingerprint": "0620f9e12688",
+          "role": "primary",
+          "status": "reachable",
+          "provider": "FAWA",
+          "origin_family": "kinescopecdn.net",
+          "ingest_sources": [
+            "doms9"
+          ]
+        },
+        {
+          "fingerprint": "539547e01e5f",
+          "role": "primary",
+          "status": "reachable",
+          "provider": "STRMGATE",
+          "origin_family": "candyshop.st",
+          "ingest_sources": [
+            "doms9"
+          ]
+        }
+      ]
+    },
+    {
+      "sport": "NHL Hockey",
+      "league": "NHL Hockey",
+      "home": "Ottawa Senators",
+      "away": "Pittsburgh Penguins",
+      "title": "Ottawa Senators vs. Pittsburgh Penguins",
+      "key": "nhlhockey|ottawasenators|pittsburghpenguins",
       "feed_count": 1,
       "confirmed_feed_count": 1,
       "confirmed_primary_count": 1,
@@ -195,7 +492,7 @@
       "primary_ready": false,
       "backup_ready": false,
       "origin_families": [
-        "193.47.62.59"
+        "kinescopecdn.net"
       ],
       "providers": [
         "FAWA"
@@ -211,11 +508,144 @@
       ],
       "feeds": [
         {
-          "fingerprint": "0766cea9bba3",
+          "fingerprint": "29ecd96b309f",
           "role": "primary",
           "status": "reachable",
           "provider": "FAWA",
-          "origin_family": "193.47.62.59",
+          "origin_family": "kinescopecdn.net",
+          "ingest_sources": [
+            "doms9"
+          ]
+        }
+      ]
+    },
+    {
+      "sport": "NHL Hockey",
+      "league": "NHL Hockey",
+      "home": "Tampa Bay Lightning",
+      "away": "Montreal Canadiens",
+      "title": "Tampa Bay Lightning vs. Montreal Canadiens",
+      "key": "nhlhockey|montrealcanadiens|tampabaylightning",
+      "feed_count": 2,
+      "confirmed_feed_count": 2,
+      "confirmed_primary_count": 2,
+      "confirmed_backup_count": 0,
+      "primary_ready": true,
+      "backup_ready": false,
+      "origin_families": [
+        "candyshop.st",
+        "kinescopecdn.net"
+      ],
+      "providers": [
+        "FAWA",
+        "STRMGATE"
+      ],
+      "ingest_sources": [
+        "doms9"
+      ],
+      "policy_met": false,
+      "deficits": [
+        "needs 1 more confirmed dedicated backup feed(s)"
+      ],
+      "feeds": [
+        {
+          "fingerprint": "2ef4bebe944c",
+          "role": "primary",
+          "status": "reachable",
+          "provider": "FAWA",
+          "origin_family": "kinescopecdn.net",
+          "ingest_sources": [
+            "doms9"
+          ]
+        },
+        {
+          "fingerprint": "0d0e45e90e75",
+          "role": "primary",
+          "status": "reachable",
+          "provider": "STRMGATE",
+          "origin_family": "candyshop.st",
+          "ingest_sources": [
+            "doms9"
+          ]
+        }
+      ]
+    },
+    {
+      "sport": "NHL Hockey",
+      "league": "NHL Hockey",
+      "home": "Vegas Golden Knights",
+      "away": "St Louis Blues",
+      "title": "Vegas Golden Knights vs. St Louis Blues",
+      "key": "nhlhockey|stlouisblues|vegasgoldenknights",
+      "feed_count": 1,
+      "confirmed_feed_count": 1,
+      "confirmed_primary_count": 1,
+      "confirmed_backup_count": 0,
+      "primary_ready": false,
+      "backup_ready": false,
+      "origin_families": [
+        "kinescopecdn.net"
+      ],
+      "providers": [
+        "FAWA"
+      ],
+      "ingest_sources": [
+        "doms9"
+      ],
+      "policy_met": false,
+      "deficits": [
+        "needs 1 more confirmed primary feed(s)",
+        "needs 1 more confirmed dedicated backup feed(s)",
+        "needs 1 more independent origin family/families"
+      ],
+      "feeds": [
+        {
+          "fingerprint": "3d7e06e19775",
+          "role": "primary",
+          "status": "reachable",
+          "provider": "FAWA",
+          "origin_family": "kinescopecdn.net",
+          "ingest_sources": [
+            "doms9"
+          ]
+        }
+      ]
+    },
+    {
+      "sport": "World Junior Ice Hockey Championships",
+      "league": "World Junior Ice Hockey Championships",
+      "home": "Latvia U20",
+      "away": "Switzerland U20",
+      "title": "Latvia U20 vs. Switzerland U20",
+      "key": "worldjunioricehockeychampionships|latviau20|switzerlandu20",
+      "feed_count": 1,
+      "confirmed_feed_count": 1,
+      "confirmed_primary_count": 1,
+      "confirmed_backup_count": 0,
+      "primary_ready": false,
+      "backup_ready": false,
+      "origin_families": [
+        "hereisman.net"
+      ],
+      "providers": [
+        "ISTRMEAST"
+      ],
+      "ingest_sources": [
+        "doms9"
+      ],
+      "policy_met": false,
+      "deficits": [
+        "needs 1 more confirmed primary feed(s)",
+        "needs 1 more confirmed dedicated backup feed(s)",
+        "needs 1 more independent origin family/families"
+      ],
+      "feeds": [
+        {
+          "fingerprint": "c55feb10f99e",
+          "role": "primary",
+          "status": "reachable",
+          "provider": "ISTRMEAST",
+          "origin_family": "hereisman.net",
           "ingest_sources": [
             "doms9"
           ]

@@ -84,7 +84,6 @@
   </channel>
   <channel id="egnatiatv.gr">
     <display-name>Egnatia</display-name>
-    <display-name>Egnatia TV (576p)</display-name>
     <icon src="https://i.imgur.com/zuyYIca.png" />
   </channel>
   <channel id="ENAChannel.gr@SD">
@@ -113,10 +112,11 @@
     <display-name>ERT 3</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/ERT3_logo_2020.svg/250px-ERT3_logo_2020.svg.png" />
   </channel>
-  <channel id="ERTCosmos.gr@SD">
-    <display-name>ERT Cosmos (1080p)</display-name>
-    <display-name>ERT Cosmos (Backup 1)</display-name>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/ERT_Cosmos_Logo_2026.svg/960px-ERT_Cosmos_Logo_2026.svg.png" />
+  <channel id="ERTWorld.gr">
+    <display-name>ERT Cosmos</display-name>
+    <display-name>GR - ERT WORLD</display-name>
+    <display-name>ERTWORLD.gr</display-name>
+    <icon src="https://iptv-epg.org/images/3z4WaNrSddBxC3qpx7VVoPOpDT3a1JTtRzSmtcuPCER8uIxmKnCdQEw0sa64bv4jbkeIS7TZ_foUhLTRMzzpFaLip2y2rWX8E84QJYQlfqDp" />
   </channel>
   <channel id="FarosTV2.gr@SD">
     <display-name>Faros TV2 (480p) [Geo-blocked]</display-name>
@@ -401,10 +401,6 @@
     <display-name>Groovy TV (360p)</display-name>
     <icon src="https://i.imgur.com/ZYNQuf1.png" />
   </channel>
-  <channel id="ERTKids.gr@HD">
-    <display-name>ERT Kids (1080p) [Geo-blocked]</display-name>
-    <icon src="https://i.imgur.com/XkSR66q.png" />
-  </channel>
   <channel id="HellenicParliamentTV.gr@SD">
     <display-name>Hellenic Parliament TV (1080p)</display-name>
     <icon src="https://i.imgur.com/o2cvqv3.png" />
@@ -414,13 +410,6 @@
     <display-name>4E (Backup 1)</display-name>
     <icon src="https://i.imgur.com/Na0UCV7.png" />
   </channel>
-  <programme start="20261231120000 +0000" stop="20261231134500 +0000" channel="premiumtv.greece.alpha">
-    <title>Ela STH Thesh Mou</title>
-    <date>20261231</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
   <programme start="20261231134500 +0000" stop="20261231160000 +0000" channel="premiumtv.greece.alpha">
     <title>Ta Neoklasika</title>
     <date>20261231</date>
@@ -737,9 +726,16 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261231120000 +0000" stop="20261231134500 +0000" channel="AlphaTV.gr@SD">
-    <title>Ela STH Thesh Mou</title>
-    <date>20261231</date>
+  <programme start="20270102190000 +0000" stop="20270102194500 +0000" channel="premiumtv.greece.alpha">
+    <title>Alpha News</title>
+    <date>20270102</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270102194500 +0000" stop="20270102220000 +0000" channel="premiumtv.greece.alpha">
+    <title>Ta Neoklasika</title>
+    <date>20270102</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
@@ -1060,15 +1056,19 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261231120000 +0000" stop="20261231123000 +0000" channel="ENAChannel.gr@SD">
-    <title>Δελτίο Ειδήσεων</title>
-    <desc>Η δημοσιογραφική ομάδα του Ena Channel παρουσιάζει τις τοπικές και περιφερειακές ειδήσεις της Ανατολικής Μακεδονίας και Θράκης με αξιοπιστία και άποψη, με στόχο την πολύπλευρη ενημέρωση του κοινού.</desc>
-    <category lang="el">News</category>
-    <icon src="https://iptv-epg.org/images/sksYtUaJdlqupfZ6ecyqAxdApsxLVqAtmIlOhJlW683_tFJgP484uRgS5Ybt431LJWRK98kuYnlzmdoeJpOiVvmz0uRjch2bo4hIq25Q-c6CUtwqqR3dqnymcoMSMlh9mF4s8Tpul5l9jeSIKu7dJFOA4cUrWtRdjozX" />
-    <rating>PG
-    
-      <value>PG</value>
-    </rating>
+  <programme start="20270102190000 +0000" stop="20270102194500 +0000" channel="AlphaTV.gr@SD">
+    <title>Alpha News</title>
+    <date>20270102</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270102194500 +0000" stop="20270102220000 +0000" channel="AlphaTV.gr@SD">
+    <title>Ta Neoklasika</title>
+    <date>20270102</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
   <programme start="20261231123000 +0000" stop="20261231143000 +0000" channel="ENAChannel.gr@SD">
     <title>Αναλυτής</title>
@@ -1440,13 +1440,601 @@
       <value>G</value>
     </rating>
   </programme>
-  <programme start="20261231120000 +0000" stop="20261231130000 +0000" channel="ioniantv.gr">
-    <title>Πας Μαγειρεύοντας</title>
-    <desc>Ψυχαγωγική εκπομπή. Ο Βασίλης Πατσής συνεχίζει και φέτος το οδοιπορικό του σε μαγικούς προορισμούς και μας οδηγεί με το δικό του μαγευτικό τρόπο να γευτούμε παραδοσιακές και όχι μόνο συνταγές με εκλεκτές πρώτες ύλες!</desc>
-    <category lang="el">Μαγειρική</category>
-    <rating system="GR">8+
+  <programme start="20270102183000 +0000" stop="20270102193000 +0000" channel="ENAChannel.gr@SD">
+    <title>Δελτίο Ειδήσεων</title>
+    <desc>Η δημοσιογραφική ομάδα του Ena Channel παρουσιάζει τις τοπικές και περιφερειακές ειδήσεις της Ανατολικής Μακεδονίας και Θράκης με αξιοπιστία και άποψη, με στόχο την πολύπλευρη ενημέρωση του κοινού.</desc>
+    <category lang="el">News</category>
+    <icon src="https://iptv-epg.org/images/Y2JyRppiuXsliK7LadPvaRj2S4itx-yN5VcVtP6F9ILO1f1XirmdAB9Iw8JmH9xFE7FS_w-STZL4eJL99rQcklzK53yuFtSIhFiJbVk2lbsCJkbjzhRLN4CHPv6ASbKG5n5oOWxN5uMoa2eGNAP8C-q5DpmsvBIXzfQ" />
+    <rating>PG
     
-      <value>8+</value>
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20270102193000 +0000" stop="20270102213000 +0000" channel="ENAChannel.gr@SD">
+    <title>Ένα Τραγούδι Ακόμα</title>
+    <desc>Η εκπομπή περιλαμβάνει αφιερώματα σε μεγάλους Έλληνες Συνθέτες και στιχουργούς καθώς και εκπομπές για τις μουσικές τάσεις των τελευταίων χρόνων.</desc>
+    <category lang="el">Entertainment Show</category>
+    <icon src="https://iptv-epg.org/images/nVo74mRJeneOuUZiarPuNhgIjuwaN9vhhv__XVSmd-Yg0FjGctnNX4Z5x5_Orha6j7KaqfOmqA1ZJ8HUQ2vWQ5G30dsEraMORgWnI7rxvjYbo3vlu5IJRUWq3Zc8qZ9dtWSAARu3R9KXm7hmqpFY0hUMpARAd3ly1xs" />
+    <rating>G
+    
+      <value>G</value>
+    </rating>
+  </programme>
+  <programme start="20261231140000 +0000" stop="20261231150000 +0000" channel="ERTWorld.gr">
+    <title>Λίστα Γάμου</title>
+    <desc>Η παρέα κανονίζει να πάει σ'ένα στριπτιζάδικο να γλεντήσει. Ο Τζέκος προσποιείται ότι έχει επαγγελματικό δείπνο, για να αποφύγει τον έλεγχο της Φωφώς, της γυναίκας του.</desc>
+    <category lang="el">Comedy</category>
+    <episode-num system="onscreen">E5</episode-num>
+    <icon src="https://iptv-epg.org/images/kgTdgKm8OsvGQGtjbzxtcqnwwGw0jYyyJbHKSTfoxfODbz8Ig7XPPUw9Ebh0co1m450rwh0Ws2JAlywkObJM7TZtup2GQwfCw-CQwV7P5WvDrkuZBHbjXiVZ0e8ThJaDO1j9NEJkr4s27qYSnPN5oagJtYTFpLtfKA" />
+    <rating>PG-13
+    
+      <value>PG-13</value>
+    </rating>
+  </programme>
+  <programme start="20261231150000 +0000" stop="20261231160000 +0000" channel="ERTWorld.gr">
+    <title>ΠΟΠ Μαγειρική</title>
+    <sub-title>Αντώνης Λουδάρος</sub-title>
+    <desc>Λίγες ώρες πριν αποχαιρετήσουμε το 2026, ο Ανδρέας Λαγός υποδέχεται τον αγαπημένο ηθοποιό Αντώνη Λουδάρο και μαζί ετοιμάζουν το τελευταίο γιορτινό τραπέζι της χρονιάς με Καρέ Μαύρου Χοίρου με μήλα Τριπόλεως Πιλαφά &amp; Πολίτικη Βασιλόπιτα.</desc>
+    <category lang="el">Cooking</category>
+    <episode-num system="onscreen">S10</episode-num>
+    <date>2026</date>
+    <icon src="https://iptv-epg.org/images/QQv9J1rC0Vvjn6uWu0vY2AUlTMFc-OIy-IZXqY7AYrFAhDCJ6xH6aCrMWOG_Zm6qlZEIiavwWIkc3EKHVBnwcS5mSQHXPEed3GBIEL00FYu6lSqKZA7bsEwpiAPuE9cjOwmeG71AgPoWyNQY6hhAN-cLZD76NR_cdPJL" />
+    <rating>G
+    
+      <value>G</value>
+    </rating>
+  </programme>
+  <programme start="20261231160000 +0000" stop="20261231170000 +0000" channel="ERTWorld.gr">
+    <title>Κεντρικό Δελτίο Ειδήσεων - Αθλητικά - Καιρός</title>
+    <desc>Με ανταποκριτές σε κάθε γωνιά της Ελλάδας και σε όλο τον κόσμο το κεντρικό δελτίο ειδήσεων της ΕΡΤ μεταφέρει σε κάθε σπίτι το καθημερινό ρεπορτάζ, τις έκτακτες ειδήσεις, αλλά και όσα επηρεάζουν τη ζωή μας.</desc>
+    <category lang="el">News</category>
+    <icon src="https://iptv-epg.org/images/inrdX7V_FVqDHbuTMeMmGoTC66xRWVmpL9kJoZwXimb6mBRjmmKR4aViuxUdaMA0EanzJDjRiGYZ-u6KGyZrzjvAQPAOjmDwc2CGI8KMpG96dwORyPoZBM_sfVPQ08uBLvJP-ONBCGEEWqOnP3fDvLCnoUGE91Hu3ZM" />
+    <rating>PG
+    
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20261231170000 +0000" stop="20261231180000 +0000" channel="ERTWorld.gr">
+    <title>Πλάνα με Ουρά (Ε)</title>
+    <sub-title>Φαντάσματα του Ασπρόπυργου</sub-title>
+    <desc>Συναντάμε τον Στ. Σκαρπαθάκη, τον μοναδικό χειροπράκτη ζώων στην Ελλάδα, γνωρίζουμε τα Φαντάσματα του Ασπρόπυργου, παίρνουμε συμβουλές για τους τετράποδους φίλους μας και μιλάμε με τον καθηγητή Λοιμωξιολογίας Ν. Σύψα.</desc>
+    <category lang="el">Entertainment Show</category>
+    <episode-num system="onscreen">S2 E1</episode-num>
+    <date>2020</date>
+    <icon src="https://iptv-epg.org/images/deaDkDTke2DEv32MHipfRKrODeHEDy7LZQh3IEBIE3pE6uD7E1tIUt1CKVgN3tAfK4etwgGxcsnw-n-jjehw-40GeilNya4sqqQbm0ke8Uvf_IUKx3ukqEGB94uiRZ1EfyD6VtBngCRZ8fcJY58uQTJXErSzaE6J_OY" />
+    <rating>PG
+    
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20261231180000 +0000" stop="20261231190000 +0000" channel="ERTWorld.gr">
+    <title>Κάθε Τόπος και Τραγούδι (Ε)</title>
+    <sub-title>Πρωτοχρονιά στον Ακρίτα Φλώρινας</sub-title>
+    <desc>Έθιμα της Πρωτοχρονιάς στο ακριτικό χωριό Μπούφι (Ακρίτας) στη Φλώρινα, όπου οι κάτοικοι αποχαιρετούν τον παλιό χρόνο και υποδέχονται τον καινούργιο με μεγάλες φωτιές και λαϊκές μεταμφιέσεις.</desc>
+    <category lang="el">Arts Culture</category>
+    <icon src="https://iptv-epg.org/images/NUKEabhacVLVV2LykfPyghGDEcvao3WogJJpDJTEbyZVWiW5h7mfmovzrwnBu6vYETx4FUhG6Wq8j0MpTpEwMtKiI2mYNElrVNPS2Af9vtQkm-KrADh7ZffLa4IgOhAHdCqTBrYavFebg1_M1ivU5CAR8yf4VAQFZQ" />
+    <rating>G
+    
+      <value>G</value>
+    </rating>
+  </programme>
+  <programme start="20261231190000 +0000" stop="20261231200000 +0000" channel="ERTWorld.gr">
+    <title>Ειδήσεις - Αθλητικά - Καιρός</title>
+    <desc>Παρακολουθήστε τις τελευταίες εξελίξεις σε εθνικό αλλά και διεθνές επίπεδο και ενημερωθείτε έγκαιρα και αντικειμενικά για τα σημαντικά ζητήματα της επικαιρότητας από την ειδησεογραφική ομάδα της ΕΡΤ.</desc>
+    <category lang="el">News</category>
+    <icon src="https://iptv-epg.org/images/jgSok8Wnjto8hW_A5TGkI7NaJxCs0ng7ac-G1ORZHmZVawxuJB-8YkYSFSsSyeYAjyusP055EwarBlkIWJnXDyxSWrMpzd8Jt6TX08tmUr6Yb3RyP624BS6nXrjLtXbl154ZoQiRLOvwoWOs0ymW_dj5w46Qb4n_Ow" />
+    <rating>PG
+    
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20261231200000 +0000" stop="20261231203000 +0000" channel="ERTWorld.gr">
+    <title>Μικρές Ιστορίες</title>
+    <desc>Merry Kitschmas. Παραμονή Χριστουγέννων. Ένα νεαρό ζευγάρι καλεί τον Άγιο Βασίλη για δείπνο. Όμως, ποιες είναι οι προθέσεις του;.</desc>
+    <category lang="el">Couldn't Find</category>
+    <credits>Γιώργος Μακρής
+    
+      <director>Ηλίας Δημητρίου</director>
+      <actor>Τίτος Βανδής</actor>
+      <actor>Ανατολή Αθανασιάδου</actor>
+      <actor>Γιώργος Μακρής</actor>
+    </credits>
+    <date>2000</date>
+    <icon src="https://iptv-epg.org/images/gmSK1uCYLQ3-L9fsrgnq5ZcTvBHEJEQ9NBSPMIf-cw4RbQtSU18r70d_lf6KR36BP8oQDYg_HoyaVsdqFtxe5cAbSj5fW3tfkjEIwZ7D8PLthDdJADTAE5toxLF1wGQa619JWo7z4-GfGbL-52IQj64lgIf0Of-I3Hg" />
+    <rating>PG-13
+    
+      <value>PG-13</value>
+    </rating>
+  </programme>
+  <programme start="20261231203000 +0000" stop="20261231215000 +0000" channel="ERTWorld.gr">
+    <title>#Παρέα</title>
+    <sub-title>Εορταστική εκπομπή</sub-title>
+    <desc>Η #Παρέα με τον Γιώργο Κουβαρά υποδέχεται το Νέο Χρόνο, με μια λαμπερή Παραμονή Πρωτοχρονιάς γεμάτη αγαπημένα τραγούδια, αυθόρμητες στιγμές, εκπλήξεις και αστείρευτο κέφι.</desc>
+    <category lang="el">Entertainment Show</category>
+    <episode-num system="onscreen">S3 E11</episode-num>
+    <date>2024</date>
+    <icon src="https://iptv-epg.org/images/uFu2-s7DqV5NL3z48RTCZ6-RAkyKUgwzqMiLlzr97yQfXa8AVM9RTpYqe_iKF64Kb5A27HIQ2NE21LtrgQEorElWq0fFngjJknHCIKHGTBQqFDds7vobq-E-bvNzXeRv3LG5Zo-vbdjvBTsGxo16U_JjLf7QqWYIA7E" />
+    <rating>PG
+    
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20261231215000 +0000" stop="20261231220500 +0000" channel="ERTWorld.gr">
+    <title>Σύνδεση με Δήμο Αθηναίων για την Αλλαγή του Χρόνου</title>
+    <desc>Παρακολουθήστε την αλλαγή του χρόνου, σε απευθείας σύνδεση με το Δήμο Αθηναίων.</desc>
+    <category lang="el">Couldn't Find</category>
+    <icon src="https://iptv-epg.org/images/n_3DIUHHwJ7qCI8EPqceQPsMo_8OgKvLBbLojXDjoocNitED9QPv9ggNN1tr1jqhanER2VuwPQoT0OO8nYdLPCKRPCfDk27onJE7_zn-7PKsqFjlp-t-84fV2YG4_tq09b-32gfjet3Fqe9iOxDsmMicz1BrezyDQag" />
+    <rating>G
+    
+      <value>G</value>
+    </rating>
+  </programme>
+  <programme start="20261231220500 +0000" stop="20270101001000 +0000" channel="ERTWorld.gr">
+    <title>#Παρέα</title>
+    <sub-title>Εορταστική εκπομπή</sub-title>
+    <desc>Η #Παρέα με τον Γιώργο Κουβαρά υποδέχεται το Νέο Χρόνο, με μια λαμπερή Παραμονή Πρωτοχρονιάς γεμάτη αγαπημένα τραγούδια, αυθόρμητες στιγμές, εκπλήξεις και αστείρευτο κέφι.</desc>
+    <category lang="el">Entertainment Show</category>
+    <episode-num system="onscreen">S3 E11</episode-num>
+    <date>2024</date>
+    <icon src="https://iptv-epg.org/images/AcqiuNpW0N8NqT63BEtuEVvNDr_LtSEYTv4pq7gfS-H-t8gV4AP9hXRaDcIxnIS1EUohzGBV4BhwlF3AxF-qUjPT8K57W2OXcTDw35QRAD7AYrfCV3d5-fzae6tMf-IAG6vv3VXvvG4tV0z5wFV7UC4ojfOOzikeaQ" />
+    <rating>PG
+    
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20270101001000 +0000" stop="20270101020000 +0000" channel="ERTWorld.gr">
+    <title>Μουσικό Κουτί (Ε)</title>
+    <sub-title>Το Μουσικό κουτί της δεκαετίας του '60</sub-title>
+    <desc>Ο Νίκος Πορτοκάλογλου και η Ρένα Μόρφη μοιράζονται την αγάπη τους για τους καλλιτέχνες που μεγαλούργησαν τότε με τον Βασίλη Καζούλη, τα Κίτρινα Ποδήλατα, την Αλεξάνδρα Κόνιακ και τον Βασίλη Προδρόμου!</desc>
+    <category lang="el">Music</category>
+    <episode-num system="onscreen">S3</episode-num>
+    <date>2022</date>
+    <icon src="https://iptv-epg.org/images/B8TEdNBGBEgfD_K1KVqzCEaW6jFeJEaVTd-hlOwRhETOuaHgk5GN0nQ2ECPoqORiEo1UEZDERROjBqYONq3u8Uu773cj03GEjWj9JTNK4CZ_21OhvRpGxWel2W82ogoG0IiZmxPBJNymO22dB3LAmsDdyGiDbQ-kBwM" />
+    <rating>PG
+    
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20270101020000 +0000" stop="20270101030000 +0000" channel="ERTWorld.gr">
+    <title>Ειδήσεις - Αθλητικά - Καιρός</title>
+    <desc>Παρακολουθήστε τις τελευταίες εξελίξεις σε εθνικό αλλά και διεθνές επίπεδο και ενημερωθείτε έγκαιρα και αντικειμενικά για τα σημαντικά ζητήματα της επικαιρότητας από την ειδησεογραφική ομάδα της ΕΡΤ.</desc>
+    <category lang="el">News</category>
+    <icon src="https://iptv-epg.org/images/mCtzh0_zMq2hSifWb-9v8owClOk5OufGN8qLaIV2hNv5EL4b4Aa8bdmnlVpdtCHm96Az-24Ug58AudsHBeT3g5RPLijKVil9vnQTqf1qlxXuOl6ujDPooLjuIhgvlGqVsS88KQ3pNCeSDsNiID-HYiWhEUy74y0v-oA" />
+    <rating>PG
+    
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20270101030000 +0000" stop="20270101070000 +0000" channel="ERTWorld.gr">
+    <title>Συνδέσεις</title>
+    <desc>Ο Κώστας Παπαχλιμίντζος και η Στέλλα Παπαμιχαήλ γίνονται η πρώτη ενημερωτική συντροφιά, προσφέροντας όλα όσα χρειάζονται για να μπουν στην καθημερινότητά τους γνωρίζοντας τι συμβαίνει στην Ελλάδα και τον κόσμο.</desc>
+    <category lang="el">Show</category>
+    <date>2026</date>
+    <icon src="https://iptv-epg.org/images/tDklSB7YMHvt-_ysEdDVqVSGr5MQIOk8snVWAR7PYUbbIWigZbXNOC3IWltPZZ2gyR4EWpuCxCUgjUBAjqNMF2LqVTFSzYIDEWrytGENdpt2wUzBNYY6eBmYeQR4d-gne1S8bg57d1i8WD5O2HhlHhxve74uicuP1RE" />
+    <rating>PG
+    
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20270101070000 +0000" stop="20270101080000 +0000" channel="ERTWorld.gr">
+    <title>Ειδήσεις - Αθλητικά - Καιρός</title>
+    <desc>Παρακολουθήστε τις τελευταίες εξελίξεις σε εθνικό αλλά και διεθνές επίπεδο και ενημερωθείτε έγκαιρα και αντικειμενικά για τα σημαντικά ζητήματα της επικαιρότητας από την ειδησεογραφική ομάδα της ΕΡΤ.</desc>
+    <category lang="el">News</category>
+    <icon src="https://iptv-epg.org/images/OrXMKgeqYdvN0MGMJRdU5ThumxyESL4sJQ3sJieQS1SxcK7ikbRo3GDrUAE3AKSA5P6_QHuAAetuF96eArVIFZWfPtCwpvEM9OGP_PYnM6jA7cr2Qga6FCl6Rrhnl2dj_sUIw3Dqj55KF5qJJub64bDoiZcNUqgiZpo" />
+    <rating>PG
+    
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20270101080000 +0000" stop="20270101085500 +0000" channel="ERTWorld.gr">
+    <title>Η Τέχνη του Δρόμου (Ε)</title>
+    <sub-title>Χανιά</sub-title>
+    <desc>Ταξιδιωτική σειρά ντοκιμαντέρ που θα γράψει τη δική της ιστορία δια χειρός του διάσημου street artist Same84 σε πόλεις και νησιά σε όλη την Ελλάδα. Το ταξίδι συναντά την τέχνη του δρόμου αφήνοντας το ξεχωριστό της αποτύπωμα.</desc>
+    <category lang="el">Traveling</category>
+    <episode-num system="onscreen">S2 E2</episode-num>
+    <icon src="https://iptv-epg.org/images/jBRS_UPl0Rf_eJVY2lgQhahJ134eGcC8zFiOZxrD7F9mqcGJRh7v1CWtnb63q3zZ4WEhDTSdbNPdxAYfCmynxMU_zMCkEp1w4MwV8jkVpVmkfaBTEsk0ht6nsoKJPnLqThG4nrYKYGhzVX1PpCzX6P6hykXV38sfhZo" />
+    <rating>PG
+    
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20270101085500 +0000" stop="20270101100000 +0000" channel="ERTWorld.gr">
+    <title>Δοξολογία επί τη Ενάρξει του Έτους</title>
+    <desc>Απευθείας μετάδοση από τον Καθεδρικό Ιερό Ναό Αθηνών.</desc>
+    <category lang="el">Special</category>
+    <icon src="https://iptv-epg.org/images/mhHTvNbRs2K9KiyYhBWhgfmncimJB8c2wvBYTkYgOk9ji2FdA-EgrxoxT6wMvtSQfyVjwYMeTEKSLWwMpb2ucQQJUNM3K3dicELD4X0yrmw8PhyNVOoO0PgzH3eHE7Jd5DzdQKEm6Z4QGDEGDz29pnlH4kNtSppDdkI" />
+    <rating>PG
+    
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20270101100000 +0000" stop="20270101110000 +0000" channel="ERTWorld.gr">
+    <title>Ειδήσεις - Αθλητικά - Καιρός</title>
+    <desc>Παρακολουθήστε τις τελευταίες εξελίξεις σε εθνικό αλλά και διεθνές επίπεδο και ενημερωθείτε έγκαιρα και αντικειμενικά για τα σημαντικά ζητήματα της επικαιρότητας από την ειδησεογραφική ομάδα της ΕΡΤ.</desc>
+    <category lang="el">News</category>
+    <icon src="https://iptv-epg.org/images/RAmL2TUf4ykfvzq_pNvDKO15F8Yji0v4UjPbCR4dZh2efFWkGbReNnSgGbDHMDd5ahv4Su_zXFFeg-u5kMpOpd9WcmFMVPRcg-7mIZKMJfXz9sEMJ9rzvqJl7T_2LmaV09W-IcAtdOT7A-I4oEx2qUCj1lS-Kc1DfyM" />
+    <rating>PG
+    
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20270101110000 +0000" stop="20270101120000 +0000" channel="ERTWorld.gr">
+    <title>24 Ώρες Ελλάδα (Ε)</title>
+    <sub-title>Καρπενήσι</sub-title>
+    <desc>Η Ελβετία της Ελλάδας δεν είναι μόνο τα εντυπωσιακά φαράγγια, οι απόκρημνες βουνοπλαγιές, οι πηγές, οι καταρράκτες και τα πυκνά δάση. Είναι και οι άνθρωποι που φροντίζουν για την ομορφιά του τόπου και την ανάδειξη της ιστορίας του. Μια κοινωνία που ενδιαφέρεται για τον συνάνθρωπο και τον στηρίζει.</desc>
+    <category lang="el">Show</category>
+    <episode-num system="onscreen">S2 E2</episode-num>
+    <credits>Μαρία Μησσήν
+    
+      <director>Μαρία Μησσήν</director>
+    </credits>
+    <icon src="https://iptv-epg.org/images/hUxxnfBfU_U7UcJ7yZHciUW22M6fk-JYp7D9Trqal7iKojp3SOb3kVjGIi6XLdXDEM_cc2mLmB3AqtPlI7Ror1DvTSeVIQBJES3f8nXtjJ0LegXDeE6WbrkD30CR7VhxrLirSZ9Zgi0QPZLAg4ans-2Uk60-a3T64UY" />
+    <rating>PG
+    
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20270101120000 +0000" stop="20270101130000 +0000" channel="ERTWorld.gr">
+    <title>Δώδεκα Μήνες</title>
+    <sub-title>Ιανουάριος</sub-title>
+    <desc>Σειρά που καταγράφει την αρμονική εναλλαγή του χρόνου, των εργασιών των εθίμων. Σχετικές παραστάσεις ανευρίσκονται από τα πρώτα χριστιανικά χρόνια σε ψηφιδωτά δάπεδα, τοιχογραφίες παλατιών και εκκλησιών, μικρογραφίες σε διάφορα μέρη της Ευρώπης και της Ελλάδας.</desc>
+    <category lang="el">Nature Anthropology</category>
+    <icon src="https://iptv-epg.org/images/SyMbUO3xEMIYkpLG808kDP5kMpH1mVNiRGKFf27pZKAUfPJ29fzNcerf2T1WFMSGSZaJpspp9_A2StlxLGGcVjS191Gpgm-VfI8si87ODoYUPiD-BeQ6R1PXPujHusjDFE9GWZ2riWqfkIWjpCQjUvW1np7BmCdWKQI" />
+    <rating>PG
+    
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20270101130000 +0000" stop="20270101140000 +0000" channel="ERTWorld.gr">
+    <title>Ειδήσεις - Αθλητικά - Καιρός</title>
+    <desc>Παρακολουθήστε τις τελευταίες εξελίξεις σε εθνικό αλλά και διεθνές επίπεδο και ενημερωθείτε έγκαιρα και αντικειμενικά για τα σημαντικά ζητήματα της επικαιρότητας από την ειδησεογραφική ομάδα της ΕΡΤ.</desc>
+    <category lang="el">News</category>
+    <icon src="https://iptv-epg.org/images/juYlnj3gQQnUe0QW3YRcB5fdr-RB09P1yoXGw4zzm0dO33PS_CxEOZIe12iaw-A7aFcxXKC4T6RaygWmkxtI9Si0cD-d4352ZFD9YHqjHK8_eWxOUMPSYLTdHKo3ToLr5jFJYT-KSH8-QrHdV4KjqeK1W41w-ALZho0" />
+    <rating>PG
+    
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20270101140000 +0000" stop="20270101150000 +0000" channel="ERTWorld.gr">
+    <title>Λίστα Γάμου</title>
+    <desc>Ο Τζέκος προσποιείται τον άρρωστο στη γυναίκα του για να μην πάει στη δουλειά και να τρέξει στους γιατρούς. Στην πραγματικότητα, τρέχει στην πιτσιρίκα του. Ο Λιακάκος πληροφορεί δήθεν άθελά του τη Φωφώ, ότι ο Τζέκος είναι μια χαρά.</desc>
+    <category lang="el">Comedy</category>
+    <episode-num system="onscreen">E6</episode-num>
+    <icon src="https://iptv-epg.org/images/vie2Ngk-4qHN_vRBB1UeTZPFTXtJ2MQYUOtwipmoIOSfGot4y9fYtwzB-yGFpg4jepLZh7ZRMvzD23DsNXQC2TQkqAQ9s9sIUONg8MRsAsGRM_ZV8IOJPYT77A7R8Gdz-wxIbd34Cxazgq5h0yjS-w972Af9V93nNyM" />
+    <rating>PG-13
+    
+      <value>PG-13</value>
+    </rating>
+  </programme>
+  <programme start="20270101150000 +0000" stop="20270101160000 +0000" channel="ERTWorld.gr">
+    <title>ΠΟΠ Μαγειρική</title>
+    <sub-title>Κωνσταντίνος Καζάκος</sub-title>
+    <desc>Λίγες ώρες πριν από την υποδοχή του νέου χρόνου, ο Ανδρέας Λαγός υποδέχεται στη γιορτινή κουζίνα της εκπομπής τον αγαπημένο ηθοποιό Κωνσταντίνο Καζάκο και μαζί ετοιμάζουν πρασοκιμαδόπιτα και μακαρόνες Σάμου γεμιστές με σύκα και σιρόπι από σαμιώτικο κρασί.</desc>
+    <category lang="el">Cooking</category>
+    <episode-num system="onscreen">S10</episode-num>
+    <date>2026</date>
+    <icon src="https://iptv-epg.org/images/F2d10unKM5XuxKy5Icx0ORnZkk_ULQzal_gP_xifI4O2EgXmJy3udfi1c1qRDprWbFtCA232Fy5jcdzXvNFlchlW3-RdOxYsCE6L5x7VvATffpmQcGna2ApgReVDzpehhMLqNdQ427-qDbfNW4hsEZ9OxLKNl_njsQ" />
+    <rating>G
+    
+      <value>G</value>
+    </rating>
+  </programme>
+  <programme start="20270101160000 +0000" stop="20270101170000 +0000" channel="ERTWorld.gr">
+    <title>Κεντρικό Δελτίο Ειδήσεων - Αθλητικά - Καιρός</title>
+    <desc>Με ανταποκριτές σε κάθε γωνιά της Ελλάδας και σε όλο τον κόσμο το κεντρικό δελτίο ειδήσεων της ΕΡΤ μεταφέρει σε κάθε σπίτι το καθημερινό ρεπορτάζ, τις έκτακτες ειδήσεις, αλλά και όσα επηρεάζουν τη ζωή μας.</desc>
+    <category lang="el">News</category>
+    <icon src="https://iptv-epg.org/images/7_IMob7EqqHmqELDDIL_gHLa1s_I-lvEzNC7JIKADAFes0sHI6_s6KqvYKdK27_PhiNQVpclUKya7nV8m0KOzeJy2vlndVRsIYg0551C6UE3UdLUeGS9EqD6r_00Xfa7E0LOTFTrL0yry-J2D78NKG-TLCxi90ikqWc" />
+    <rating>PG
+    
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20270101170000 +0000" stop="20270101190000 +0000" channel="ERTWorld.gr">
+    <title>Το Αλάτι της Γης (Ε)</title>
+    <sub-title>Πρωτοχρονιά στη Σμύρνη και τη Μ</sub-title>
+    <desc>Ασία! Ένα πρωτοχρονιάτικο μουσικό 'ποδαρικό' μ' ένα γιορταστικό αφιέρωμα στις αλησμόνητες πατρίδες της Ανατολής, στα έθιμα και τα τραγούδια τους.</desc>
+    <category lang="el">Entertainment Show</category>
+    <episode-num system="onscreen">S2</episode-num>
+    <icon src="https://iptv-epg.org/images/zhaS5Mp57OhN2EjdbFuh-ICpVAOAttPDfnHvsJPbKk8nqlmbeBx4geB5s5Zk4adVRax3NP8ALvrHpY_i7V4RVIiNSatafDj9aDqnpKuZceazxadAOJ7xa3H11E3KEDI1gsgb9cUHXci3tx3YF7_xkdMkAwGeQWzG_wY" />
+    <rating>G
+    
+      <value>G</value>
+    </rating>
+  </programme>
+  <programme start="20270101190000 +0000" stop="20270101200000 +0000" channel="ERTWorld.gr">
+    <title>Ειδήσεις - Αθλητικά - Καιρός</title>
+    <desc>Παρακολουθήστε τις τελευταίες εξελίξεις σε εθνικό αλλά και διεθνές επίπεδο και ενημερωθείτε έγκαιρα και αντικειμενικά για τα σημαντικά ζητήματα της επικαιρότητας από την ειδησεογραφική ομάδα της ΕΡΤ.</desc>
+    <category lang="el">News</category>
+    <icon src="https://iptv-epg.org/images/_ub5qwLisLbfcCC5Z1OcyQGVuvWlVRspUntp43bAG2vYRtQKCm-s5DrY8P_WbOV8lc6zjj1FM8yOwDdFV_xXmxBSZPbJXwJgMdnXuf2smrWsoXCAuK0foCL4BmqsPQwRZ0SaRlhVeT_6D6k_bEv_uMiEkW3R1M9Sk0E" />
+    <rating>PG
+    
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20270101200000 +0000" stop="20270101210000 +0000" channel="ERTWorld.gr">
+    <title>Τα Μυστικά της Μουσικής (Ε)</title>
+    <sub-title>Οι επαγγελματίες - Β' Μέρος</sub-title>
+    <desc>'Διευθυντές μουσικών οργανισμών, συνθέτες, χορδιστές, εκδότες'. Πόσα επαγγέλματα και ιδιότητες συναντάμε στο χώρο της μουσικής; Από συνθέτες, αντιγραφείς και εκδότες, σε οργανοποιούς, χορδιστές και ηχολήπτες, μέχρι δασκάλους, μαέστρους και ερμηνευτές.</desc>
+    <category lang="el">Entertainment Show</category>
+    <episode-num system="onscreen">E8</episode-num>
+    <credits>Γιώργος Νούσιας
+    
+      <director>Λουίζος Ασλανίδης</director>
+      <director>Χριστίνα Ιωακειμίδη</director>
+      <director>Γιώργος Νούσιας</director>
+    </credits>
+    <icon src="https://iptv-epg.org/images/_4J5jeux-Zm3gcY5GscPmhZcSlvjjNl9R_GRWU1WDAvt1orEMlRW-_LHCuK3xcY-mqq6jYqkCrBcNnZfIIU-8AxlUeopMdR4CmlUhPuLqOPpqpwiRGyXgw2qQzQSvim0Y3K3scwKUjsVChAkk-l3C_fkGAG2UFIewu0" />
+    <rating>PG
+    
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20270101210000 +0000" stop="20270101223000 +0000" channel="ERTWorld.gr">
+    <title>Μια Τόσο Μακρινή Απουσία</title>
+    <desc>Όταν η οικογένεια της αποφασίζει να την κλείσει στο ψυχιατρείο, μια γυναίκα, με τη βοήθεια της αδελφής της, απομονώνεται σε ένα κλειδαμπαρωμένο σπίτι και αρνείται να παραδοθεί.</desc>
+    <category lang="el">Drama</category>
+    <credits>Μπέτυ Βαλάση
+    
+      <director>Σταύρος Τσιώλης</director>
+      <actor>Πέμη Ζούνη</actor>
+      <actor>Δήμητρα Χατούπη</actor>
+      <actor>Μηνάς Χατζησάββας</actor>
+      <actor>Ζαχαρίας Ρόχας</actor>
+      <actor>Μπέτυ Βαλάση</actor>
+    </credits>
+    <date>1985</date>
+    <icon src="https://iptv-epg.org/images/OYNdXBzxyXGol7p6yONoGNjgSb7qCk7HJ0gNJohmNb14BpsKDBgOM0j95R5kq53rmzSbil4qBgtI-q8HcYBgzvPtAaStiukO0AzPbZkSBTZMvz4NJ7MZItYkC9tMgky5p-G1zXewhJKdV_w70ZI5N1tSnJutRTI3-g" />
+    <rating>PG-13
+    
+      <value>PG-13</value>
+    </rating>
+  </programme>
+  <programme start="20270101223000 +0000" stop="20270101224500 +0000" channel="ERTWorld.gr">
+    <title>Μικρές Ιστορίες</title>
+    <desc>Κίνηση Ομαλή. Η ιστορία δύο συνηθισμένων ανθρώπων που εργάζονται σε ένα σχολικό λεωφορείο. Η Ελένη είναι η πληθωρική οδηγός και ο Νίκος ο εσωστρεφής συνοδός. Η ατμόσφαιρα των Χριστουγέννων τους παρασύρει σε μία εξωτερίκευση των συναισθημάτων τους .</desc>
+    <category lang="el">Couldn't Find</category>
+    <credits>Γιάννης Στάνκογλου
+    
+      <director>Κωνσταντής Φραγκόπουλος</director>
+      <actor>Άννα Μάσχα</actor>
+      <actor>Γιάννης Στάνκογλου</actor>
+    </credits>
+    <date>2006</date>
+    <icon src="https://iptv-epg.org/images/DnaguSIWh03M4Ji8q19c1VEPf1D_uncXkXq3QNQhnO7Tjj34CJyY7rCsqj08BLA8Pw3SMdIVF_NUUGaDsqcra-BWI-4juEImcN8MLGsQwgV8M7oDqPYkdXw3TBup8lMMTpymjjktVQQKJ0I739QHR0dmTT1m_mTp6gI" />
+    <rating>PG-13
+    
+      <value>PG-13</value>
+    </rating>
+  </programme>
+  <programme start="20270101224500 +0000" stop="20270101230000 +0000" channel="ERTWorld.gr">
+    <title>Ιστόρημα (Ε)</title>
+    <sub-title>Ποντιακό πρωτοχρονιάτικο τραπέζι</sub-title>
+    <desc>Η 90χρονη Ελένη Κυριλλίδου κι η Σοφία Κέλογλου-Κυριλλίδου, με καταγωγή από το Ασαρτσούχ, το Εσκητήρ και τη Νικόπολη του Πόντου, φτιάχνουν στη Γαλανόβρυση Ελασσόνας παραδοσιακά ποντιακά εδέσματα για το πρωτοχρονιάτικο τραπέζι.</desc>
+    <category lang="el">History War</category>
+    <icon src="https://iptv-epg.org/images/ducBTc1g34hlYPQIBYLa4VfSYJp6YEuV6xqgr60zCw-sOXBB3Gk8zaeiuoEdTy6oH6dgcykVE0ulZLOPIwzRU24KVNbG-GXfW47ayaRb5FzngtryIXGTsNd9kBt4HjnMeCCcnkjEaQQ2M5Qtrr-52g9aHnQ6hUivvUE" />
+    <rating>PG
+    
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20270101230000 +0000" stop="20270102020000 +0000" channel="ERTWorld.gr">
+    <title>Στούντιο 4</title>
+    <sub-title>Εορταστικό επεισόδιο</sub-title>
+    <desc>Ο Χρήστος Φερεντίνος και η Κατερίνα Καραβάτου είναι η νέα ζεστή, τηλεοπτική παρέα που μας λένε καλησπέρα από το Στούντιο 4. Μαζί τους ο Γιάννης Κορδώνης που έρχεται να δώσει μια ξεχωριστή δυναμική στο ανανεωμένο Στούντιο 4.</desc>
+    <category lang="el">Show</category>
+    <icon src="https://iptv-epg.org/images/HiU2SARtztHAZQaI_IETKXs0iMLyEu49aY3oBvpzVy_Xa4UDU4aheSfwlqyRIOfCo3xAymbkX5Kfd_oHYNnf7JZa1wBX13hb2PwzdsmC3OhX6wRI2x1Fm6cVgFmlb-7DaFTofi5LOvOouhNIepznbGgj4a-tBYzKVmM" />
+    <rating>PG
+    
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20270102020000 +0000" stop="20270102030000 +0000" channel="ERTWorld.gr">
+    <title>Ειδήσεις - Αθλητικά - Καιρός</title>
+    <desc>Παρακολουθήστε τις τελευταίες εξελίξεις σε εθνικό αλλά και διεθνές επίπεδο και ενημερωθείτε έγκαιρα και αντικειμενικά για τα σημαντικά ζητήματα της επικαιρότητας από την ειδησεογραφική ομάδα της ΕΡΤ.</desc>
+    <category lang="el">News</category>
+    <icon src="https://iptv-epg.org/images/793VN-pp4MQOiR39OCSqMXLwyE7hfeK0t22eW3mml20fV6lPEJgiTRjZnh1IY2dN0teEWoJglxXg-rs9DtaKIqgQE4qfOEarNa5RSYATyVqPTwUpNAJr3kUHsNM9GDOgIrgtP_Bpc1lmg5k45o5mCvI1IbTul6HQb1M" />
+    <rating>PG
+    
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20270102030000 +0000" stop="20270102070000 +0000" channel="ERTWorld.gr">
+    <title>Σαββατοκύριακο από τις 5</title>
+    <desc>Ο Δημήτρης Κοτταρίδης και η Νίνα Κασιμάτη καταγράφουν όσα συμβαίνουν στην Ελλάδα και τον κόσμο, δίνοντας παράλληλα χώρο σε θέματα που ενδιαφέρουν, προβληματίζουν αλλά και κάνουν την καθημερινότητά μας καλύτερη.</desc>
+    <category lang="el">Show</category>
+    <date>2026</date>
+    <icon src="https://iptv-epg.org/images/3d8K_QOQ2JsGZe58iXJC5nTb3-uxav_v06k-bI-NCxcYdS9RclzteV2ky0hl0gebh9UhdImZBcQQNBaTQr85wx9GvP2HjqZtTEsg3lL1jkdaMF9_ztRLeM9nhiwZxd8t3AUkC_zfGUHws6zoxjnPP-vQIjJ1g7Vv5Zo" />
+    <rating>PG
+    
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20270102070000 +0000" stop="20270102080000 +0000" channel="ERTWorld.gr">
+    <title>Ειδήσεις - Αθλητικά - Καιρός</title>
+    <desc>Παρακολουθήστε τις τελευταίες εξελίξεις σε εθνικό αλλά και διεθνές επίπεδο και ενημερωθείτε έγκαιρα και αντικειμενικά για τα σημαντικά ζητήματα της επικαιρότητας από την ειδησεογραφική ομάδα της ΕΡΤ.</desc>
+    <category lang="el">News</category>
+    <icon src="https://iptv-epg.org/images/1KytNYKUhC6DHPv0kIKPfo--VdgqKvRDl0brWW_VlmB7Sc4kEF-9AtfXeXjjsHoF663kmOTyqYKEjTcIE3X9KjdznEedJ0JSQB8wxJwCzljR-ZyyXKesxe9QdwnLyuy4v5IeXBLoT3dFO4B3K03wi8YElbqsloWF8gQ" />
+    <rating>PG
+    
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20270102080000 +0000" stop="20270102090000 +0000" channel="ERTWorld.gr">
+    <title>Η Ζωή Αλλιώς (Ε)</title>
+    <sub-title>Στη χαραυγή του Νέου Χρόνου</sub-title>
+    <desc>Αυγή του χρόνου σε ένα τόπο μαγικό και πανέμορφο, ανάμεσα στις Κυκλάδες και τα Δωδεκάνησα. Η ζωή Αλλιώς υποδέχεται το 2022 από την Κίναρο!</desc>
+    <category lang="el">Entertainment Show</category>
+    <episode-num system="onscreen">S4</episode-num>
+    <date>2021</date>
+    <icon src="https://iptv-epg.org/images/XpQBQhO96UoREMMa8ltyci8YVdyA84tK0xROYleCTAYSiNcEf3baaTlz2Kk22JhXbc9IEQZo9xk2IzBmdhv7i7Oy73xdLyAOqA0DHRqWFam8g_VQH8ZKY7u3Eu10r1o45nDjaEEXALl4-d8eu6lInFR3MEKMcp1MnA" />
+    <rating>G
+    
+      <value>G</value>
+    </rating>
+  </programme>
+  <programme start="20270102090000 +0000" stop="20270102100000 +0000" channel="ERTWorld.gr">
+    <title>Εποχές και Συγγραφείς (Ε)</title>
+    <sub-title>Γεώργιος Δροσίνης</sub-title>
+    <desc>Αφιέρωμα στη ζωή και το έργο του Γ. Δροσίνη. Ακούγεται ο Γεώργιος Δροσίνης σε μια μοναδική ηχογράφηση του 1949 του Ηλία Βενέζη να απαγγέλλει ποιήματά του, να διηγείται ιστορίες και να σχολιάζει πρόσωπα της πολιτικής και πολιτιστικής ζωής.</desc>
+    <category lang="el">Arts Culture</category>
+    <icon src="https://iptv-epg.org/images/Ro_FJdCP82IS31VwZF8f3bjowScDrYYcQF3me-ZjXYJ9yWGAqyQCLS2zIc9UkbeH83lZX6aoUCbofTLkqM_f5JFESRE3Vj1wiiC7AhBUzEtB5Y9-F4htAsir5wrR7znouxfHSwVc-RoyCgjMQx-5OK0jDC8ZKJdX1HU" />
+    <rating>PG
+    
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20270102100000 +0000" stop="20270102110000 +0000" channel="ERTWorld.gr">
+    <title>Ειδήσεις - Αθλητικά - Καιρός</title>
+    <desc>Παρακολουθήστε τις τελευταίες εξελίξεις σε εθνικό αλλά και διεθνές επίπεδο και ενημερωθείτε έγκαιρα και αντικειμενικά για τα σημαντικά ζητήματα της επικαιρότητας από την ειδησεογραφική ομάδα της ΕΡΤ.</desc>
+    <category lang="el">News</category>
+    <icon src="https://iptv-epg.org/images/3f-5Ya5rxPo_6y2u1VgUFj409O7Nsb9QaV9F1jTph0vPnewwfgwnEFVKboSPfDiwlEOGcUKYDKz3x_YGcSebvblAOb07gm0a6NmkL9ytdkTe5RbtXiB6GgOIOjMW2847iHNvitbdJn1ZV3v_mZrxnVS7p4-MZn7R3w" />
+    <rating>PG
+    
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20270102110000 +0000" stop="20270102120000 +0000" channel="ERTWorld.gr">
+    <title>Κάθε Τόπος και Τραγούδι (Ε)</title>
+    <sub-title>Πρωτοχρονιάτικη Εκπομπή</sub-title>
+    <desc>'Ενα ειδικό για την ημέρα μουσικοχοχορευτικό ρεπερτόριο προσδίδει στο γεγονός της έλευσης του καινούργιου χρόνου ιδιαίτερη μαγικοθρησκευτική αξία και σημασία με ανάλογες κατά τόπο εκδοχές και εκφάνσεις.</desc>
+    <category lang="el">Arts Culture</category>
+    <episode-num system="onscreen">S2</episode-num>
+    <date>2019</date>
+    <icon src="https://iptv-epg.org/images/LKbSW4AzGec_mZwIN-obFGL5gBfEZpMjQQgMXGOwQl9hQ-rUMZWGV46dioj_EImH9elsn1wo4w__HX4gj_Wnp5_sGi3TSmBq0i1z16B2v98D8IJd1MqMFvB95Ed6Fz4tjrbjtLeKFgOcM7FpU4c5kPvsCia3iFuODq8" />
+    <rating>PG
+    
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20270102120000 +0000" stop="20270102130000 +0000" channel="ERTWorld.gr">
+    <title>Η Ζωή Είναι Αλλού (Ε)</title>
+    <sub-title>Αντώνης Ξυλούρης (Ψαραντώνης)</sub-title>
+    <desc>Η εκπομπή φιλοξενεί προσωπικότητες από τους χώρους της λογοτεχνίας, της τέχνης και του πολιτισμού, που μιλούν για την προσωπική τους διαδρομή αλλά και για τους δικούς τους δρόμους διαφυγής μέσα από την τέχνη.</desc>
+    <category lang="el">Interview</category>
+    <icon src="https://iptv-epg.org/images/kxxweLrXUmejJC3828uKpYClEEpcpIDDNmyptpc-WcqYZoUckHLK2OU4AAF9m8hvxpDHROd1RRNwe6RL2xrRVsFM1UmGWsCAonGcVym-N8y1WnIe1nteiJ2no-vvGVvpHxQplJj14HTSGqWVUDkUOxsFFRKuyjFsng" />
+    <rating>PG
+    
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20270102130000 +0000" stop="20270102140000 +0000" channel="ERTWorld.gr">
+    <title>Ειδήσεις - Αθλητικά - Καιρός</title>
+    <desc>Παρακολουθήστε τις τελευταίες εξελίξεις σε εθνικό αλλά και διεθνές επίπεδο και ενημερωθείτε έγκαιρα και αντικειμενικά για τα σημαντικά ζητήματα της επικαιρότητας από την ειδησεογραφική ομάδα της ΕΡΤ.</desc>
+    <category lang="el">News</category>
+    <icon src="https://iptv-epg.org/images/Y5HxgyF88YE2DegURfk1y53-ip6ASxtB_OpYXJwSFGF2jj7H6fp57RmMseArgfEqnOw9JxT4DCqZem9iOgJc_1YoWMztb_mENtcPDttuFiQJ-gwSB_mUJoprV8HqnHY18hpZNXaapzstht8B4VOnQIq0w4mSxKv0URI" />
+    <rating>PG
+    
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20270102140000 +0000" stop="20270102154000 +0000" channel="ERTWorld.gr">
+    <title>Μια του Κλέφτη</title>
+    <desc>Ένας διαπρεπής δικηγόρος πηγαίνει για διακοπές στην Πάρο, όπου πρόκειται να συναντήσει μια ξετρελαμένη μαζί του παντρεμένη, αλλά αυτός είναι ερωτευμένος με την κόρη ενός καθηγητή Πανεπιστημίου, που τον αποφεύγει συστηματικά.</desc>
+    <category lang="el">Comedy</category>
+    <credits>Κατερίνα Χέλμη
+    
+      <director>Δημήτρης Ιωαννόπουλος</director>
+      <actor>Δημήτρης Χορν</actor>
+      <actor>Κάκια Αναλυτή</actor>
+      <actor>Διονύσης Παπαγιαννόπουλος</actor>
+      <actor>Κώστας Ρηγόπουλος</actor>
+      <actor>Κατερίνα Χέλμη</actor>
+    </credits>
+    <date>1960</date>
+    <icon src="https://iptv-epg.org/images/Wj5KMrEj0mmFdPoeyd0KYTGiGcpX0RZb2R9ywj5ttX9wWQChnFl-fsTmehoWSGCsZvKr_IRcPHM8_fNPW_yQ3stGGgCDxG6JVvIoFTT8kLT7Fere1wYLC2x89GNClqXyceJ8IOXf9vYG8oox999r04iU2sgeeIFzCv8" />
+    <rating>PG
+    
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20270102154000 +0000" stop="20270102160000 +0000" channel="ERTWorld.gr">
+    <title>Μικρές Ιστορίες</title>
+    <desc>Boo! Η Ηλιαχτίδα και η Λίλιαν είναι δύο ερωτευμένα φαντάσματα. Αναζητούν έναν νέο ξενιστή για να στοιχειώσουν, ώστε να καταφέρουν να παραμείνουν μαζί στη Γη. Καθώς ο χρόνος τελειώνει, η Ηλιαχτίδα καλείται να αντιμετωπίσει τους φόβους της.</desc>
+    <category lang="el">Couldn't Find</category>
+    <credits>Αντιγόνη Γρηγοροπούλου
+    
+      <director>Γεωργία Μιχαηλίδη</director>
+      <actor>Μαργαρίτα Σιώτου</actor>
+      <actor>Αντιγόνη Γρηγοροπούλου</actor>
+    </credits>
+    <date>2025</date>
+    <icon src="https://iptv-epg.org/images/Ce8RI9SDDxNzAGI-KxMDA1aAn3I7Qtt8brut5LF59MoNt0QVEcrxUhTSLk18hQ1b1i8-61SQXfpJCpZGI-dWhn-S193BMlzSQrWAhU16l4w8YLoDDVh56DaYCfBGu5ez1RCTmsfyVlhOiQJlHfAcShsp5tML2_qi9pM" />
+    <rating>PG
+    
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20270102160000 +0000" stop="20270102170000 +0000" channel="ERTWorld.gr">
+    <title>Κεντρικό Δελτίο Ειδήσεων - Αθλητικά - Καιρός</title>
+    <desc>Με ανταποκριτές σε κάθε γωνιά της Ελλάδας και σε όλο τον κόσμο το κεντρικό δελτίο ειδήσεων της ΕΡΤ μεταφέρει σε κάθε σπίτι το καθημερινό ρεπορτάζ, τις έκτακτες ειδήσεις, αλλά και όσα επηρεάζουν τη ζωή μας.</desc>
+    <category lang="el">News</category>
+    <icon src="https://iptv-epg.org/images/Ss4LhaqJeycacMwK0YngAVKNG5C9WwvP9_4n9GeeIE_8K6C3czqLaVadNCfkMAYAYXNsO1Q7_G3wZvyBIJ3khAQCimcp9aA_HyLCwYPRDEuiI-gxHjdVLW84ogIS76xR9WOX9vDCswNCX8IylzQ-pH21cQPQw-yvjC0" />
+    <rating>PG
+    
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20270102170000 +0000" stop="20270102180000 +0000" channel="ERTWorld.gr">
+    <title>Χαμένη Άνοιξη</title>
+    <desc>Η θεία Ευανθία συλλαμβάνεται επειδή δεν έχει δηλώσει τη μετακόμιση του Ανδρέα, παρόλο που έχει εγγυηθεί γι' αυτόν. Ο εραστής του Μπέρτι τον δολοφονεί. Ο Ανδρέας γίνεται ζευγάρι με τη Ματθίλδη.</desc>
+    <category lang="el">Drama</category>
+    <episode-num system="onscreen">E15</episode-num>
+    <credits>Κατερίνα Χέλμη
+    
+      <director>Χριστόφορος Χριστοφής</director>
+      <actor>Αντώνης Φραγκάκης</actor>
+      <actor>Όλια Λαζαρίδου</actor>
+      <actor>Κατερίνα Λέχου</actor>
+      <actor>Άγγελος Αντωνόπουλος</actor>
+      <actor>Κατερίνα Χέλμη</actor>
+    </credits>
+    <date>1994</date>
+    <icon src="https://iptv-epg.org/images/E8x19zIMf3So8MMTbhY-oqNjlSNW9CT6biKDHi_E6Rh2ImelP0CMn_889m83H9VeGyO1RBhl5dHHd_X32SLP5GnsvL-J3_hGE1ef0cqTYCzyU_p1qnoJZknUAt0M8ukWfxEqSB33Ink1MUqnVLIuyIbvpq_RmgcEecc" />
+    <rating>PG
+    
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20270102180000 +0000" stop="20270102190000 +0000" channel="ERTWorld.gr">
+    <title>Λωξάντρα</title>
+    <desc>Η Λωξάντρα επιστρέφει στην Πόλη μαζί με την Κλειώ, την κόρη της και τον Τάκη, τον γιατρό. Η Αγαθώ και ο Μανωλιός συζητούν για την επιστροφή της, αλλά και για το πώς θα καταφέρουν να της κρύψουν τον θάνατο του Θεόδωρου.</desc>
+    <category lang="el">Drama</category>
+    <episode-num system="onscreen">E27</episode-num>
+    <credits>Βασίλης Μαυρομάτης
+    
+      <director>Γρηγόρης Γρηγορίου</director>
+      <actor>Μπέτυ Βαλάση</actor>
+      <actor>Γιάννης Αργύρης</actor>
+      <actor>Ανθή Ανδρεοπούλου</actor>
+      <actor>Πάνος Χατζηκουτσέλης</actor>
+      <actor>Αλμπέρτο Εσκενάζυ</actor>
+      <actor>Βασίλης Μαυρομάτης</actor>
+    </credits>
+    <icon src="https://iptv-epg.org/images/jP_USjLY7FnHQCjqAFEc_VfRbm2CD6XB7srii3fS5eICLMon45gHhJDALjRXe5xGeuUDC1pVQYsh5ygetx-Qva8gXAShAKi6nb0M7zEbu2pmPQkWkMdt94aUk3m9L759xLbUpRuxcXnCnUT3HELE8uCWQ2IbRORh9A" />
+    <rating>PG
+    
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20270102190000 +0000" stop="20270102200000 +0000" channel="ERTWorld.gr">
+    <title>Ειδήσεις - Αθλητικά - Καιρός</title>
+    <desc>Παρακολουθήστε τις τελευταίες εξελίξεις σε εθνικό αλλά και διεθνές επίπεδο και ενημερωθείτε έγκαιρα και αντικειμενικά για τα σημαντικά ζητήματα της επικαιρότητας από την ειδησεογραφική ομάδα της ΕΡΤ.</desc>
+    <category lang="el">News</category>
+    <icon src="https://iptv-epg.org/images/CQFwa4B87-oRUf6GRth8-PGntvAyOSQJpyPbi7edUL8A9lyrpQgL3I-I0jf5IIv5xUqdpyxHErndal_ADpa_p_vvZyXAB0F19jxcIYScl1YRexddISNDYnqTjKzeMdhrYGm0dWmCzIDrXr6tsyURv5LVA8gJ65bHLiA" />
+    <rating>PG
+    
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20270102200000 +0000" stop="20270102221000 +0000" channel="ERTWorld.gr">
+    <title>Γιάννης Σπανός: Πίσω απ' τη Μαρκίζα</title>
+    <desc>Ένα ταξίδι στην τεράστια πορεία του Γιάννη Σπανού από το παιδικό σπίτι στο Κιάτο ως τις μεγάλες συνεργασίες στο Παρίσι και την επιτυχία στην Ελλάδα.</desc>
+    <category lang="el">Arts Culture</category>
+    <date>2023</date>
+    <icon src="https://iptv-epg.org/images/quveUn27Dm1j2CBEdl9sK9Vfz3qWwHQpkS7fOR-0H5mNtroh4r7goM3nU1SpAxojFsSiSwOxIkuy3lyQ_szlLUE_ZUPnyvsvouH6OyMUolt1lqeZ8vb9MmxenEYo8ZuSacxRUnhnAZn0FJzIZtSOs2wVkyv0xD_dZno" />
+    <rating>PG
+    
+      <value>PG</value>
     </rating>
   </programme>
   <programme start="20261231130000 +0000" stop="20261231150000 +0000" channel="ioniantv.gr">
@@ -1839,9 +2427,10 @@
       <value>8+</value>
     </rating>
   </programme>
-  <programme start="20261231090000 +0000" stop="20261231140000 +0000" channel="KontraChannel.gr@SD">
-    <title>Kontra Shopping Zone</title>
-    <desc>Τηλεαγορές. Το Kontra Shopping Zone φέρνει στην οθόνη σου έξυπνες αγορές, μοναδικές προσφορές και χρήσιμα προϊόντα για κάθε ανάγκη. Ανακάλυψε καθημερινά νέες προτάσεις για το σπίτι, την ομορφιά, την υγεία, την τεχνολογία και την καθημερινότητά σου.</desc>
+  <programme start="20270102190000 +0000" stop="20270102213000 +0000" channel="ioniantv.gr">
+    <title>Μουσικό Πρόγραμμα</title>
+    <desc>Μουσικό μαγκαζίνο. Μουσικό πρόγραμμα από το αρχείο του ΙΟΝΙΑΝ.</desc>
+    <category lang="el">Μουσική</category>
     <rating system="GR">8+
     
       <value>8+</value>
@@ -2073,19 +2662,23 @@
       <value>8+</value>
     </rating>
   </programme>
-  <programme start="20261231120000 +0000" stop="20261231124500 +0000" channel="OneChannel.gr@HD">
-    <title>Phim Truyện: Bất Động Sản Trừ Tà - Tập 15</title>
-    <date>20261231</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20270102183000 +0000" stop="20270102193000 +0000" channel="KontraChannel.gr@SD">
+    <title>Κόντρα &amp; Ρήξη</title>
+    <desc>Μαγκαζίνο. Εκπομπή πολιτικής αλλά και γεωπολιτικής ανάλυσης με τον Κυριάκο Βελόπουλο.</desc>
+    <category lang="el">Γεωπολιτική</category>
+    <date>2027</date>
+    <rating system="GR">8+
+    
+      <value>8+</value>
+    </rating>
   </programme>
-  <programme start="20261231124500 +0000" stop="20261231130000 +0000" channel="OneChannel.gr@HD">
-    <title>Giải Mã - Tập 8 - P1</title>
-    <date>20261231</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20270102193000 +0000" stop="20270102213000 +0000" channel="KontraChannel.gr@SD">
+    <title>Kontra Shopping Zone</title>
+    <desc>Τηλεαγορές. Το Kontra Shopping Zone φέρνει στην οθόνη σου έξυπνες αγορές, μοναδικές προσφορές και χρήσιμα προϊόντα για κάθε ανάγκη. Ανακάλυψε καθημερινά νέες προτάσεις για το σπίτι, την ομορφιά, την υγεία, την τεχνολογία και την καθημερινότητά σου.</desc>
+    <rating system="GR">8+
+    
+      <value>8+</value>
+    </rating>
   </programme>
   <programme start="20261231150000 +0000" stop="20261231160000 +0000" channel="OneChannel.gr@HD">
     <title>Travel Guide</title>
@@ -2455,6 +3048,42 @@
       <value>8+</value>
     </rating>
   </programme>
+  <programme start="20270102183000 +0000" stop="20270102200000 +0000" channel="OneChannel.gr@HD">
+    <title>Tonight</title>
+    <desc>Μαγκαζίνο. Πολιτικό talk show με τη Βούλα Κεχαγιά. Κορυφαία στελέχη της πολιτικής ζωής απαντούν στις ερωτήσεις της δημοσιογράφου.</desc>
+    <category lang="el">Πολιτική</category>
+    <date>2027</date>
+    <rating system="GR">8+
+    
+      <value>8+</value>
+    </rating>
+  </programme>
+  <programme start="20270102200000 +0000" stop="20270102220000 +0000" channel="OneChannel.gr@HD">
+    <title>Τα Χριστούγεννα της Σεφ</title>
+    <desc>Αισθηματική ταινία. Η σεφ Αλίσια προσκαλείται να διαγωνιστεί σε έναν διαγωνισμό μαγειρικής, όπου οι διαγωνιζόμενοι συνεργάζονται με διάσημους σεφ. Και παρόλο που η Αλίσια και ο διάσημος σεφ Λόγκαν δεν ξεκινούν καλά, σύντομα χτίζουν μια πραγματική σχέση.</desc>
+    <category lang="el">Χριστούγεννα</category>
+    <credits>Buddy Valastro
+    
+      <actor>Rebecca Amzallag</actor>
+      <actor>Raven Dauda</actor>
+      <actor>Scott Gibson</actor>
+      <actor>Rothaford Gray</actor>
+      <actor>Anas Hasan</actor>
+      <actor>Luke Humphrey</actor>
+      <actor>John Koensgen</actor>
+      <actor>Sean Meldrum</actor>
+      <actor>Tia Mowry</actor>
+      <actor>Christopher Omari</actor>
+      <actor>Simon Phillips</actor>
+      <actor>Mekdes Teshome</actor>
+      <actor>Buddy Valastro</actor>
+    </credits>
+    <date>2023</date>
+    <rating system="GR">8+
+    
+      <value>8+</value>
+    </rating>
+  </programme>
   <programme start="20261231110000 +0000" stop="20261231150000 +0000" channel="AlertTV.gr@SD">
     <title>Alert</title>
     <date>20261231</date>
@@ -2553,177 +3182,56 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261231091000 +0000" stop="20261231123000 +0000" channel="TV100.gr@SD">
-    <title>х/ф Самая красивая-2</title>
-    <desc>На одном из телеканалов начинается новый проект «Танцы и бизнес». Ирочка – одна из самых блистательных его участниц. С ней теперь постоянно её личный продюсер – бабушка. Отчим Ирины ставит танцевальные номера в этом проекте. Ира танцует в паре с весьма неуклюжим партнёром Андреем. Но тот богат, и Ирину это не раздражает. Между ними возникает лёгкий флирт</desc>
+  <programme start="20270102190000 +0000" stop="20270102230000 +0000" channel="AlertTV.gr@SD">
+    <title>Alert</title>
+    <date>20270102</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261231111500 +0000" stop="20261231171500 +0000" channel="TV100.gr@SD">
+    <title>Доминанты</title>
+    <desc>Цикл «Доминанты» посвящен истории создания и экранизации легендарных оперных и балетных спектаклей, а также записям памятных концертов. Но, прежде всего, это рассказ о выдающихся хореографах, артистах и музыкантах, которые внесли огромный вклад в развитие отечественного и мирового искусства</desc>
     <date>20261231</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261231123000 +0000" stop="20261231141500 +0000" channel="TV100.gr@SD">
-    <title>х/ф Три желания</title>
-    <desc>Канун Нового года. Самый принципиальный в городе нотариус Екатерина Воронцова – строгая начальница и одинокая женщина. С тех пор, как она сбежала с собственной свадьбы, личная жизнь у неё не складывается. Её сотрудницы уже погружены в приятные праздничные хлопоты, а Катерина Михайловна, как обычно, портит всем настроение рабочими поручениями. Но Новый год – время чудес. Шутка недовольной подчиненн</desc>
+  <programme start="20261231171500 +0000" stop="20270101041500 +0000" channel="TV100.gr@SD">
+    <title>Доминанты</title>
+    <desc>Цикл «Доминанты» посвящен истории создания и экранизации легендарных оперных и балетных спектаклей, а также записям памятных концертов. Но, прежде всего, это рассказ о выдающихся хореографах, артистах и музыкантах, которые внесли огромный вклад в развитие отечественного и мирового искусства</desc>
     <date>20261231</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261231141500 +0000" stop="20261231173500 +0000" channel="TV100.gr@SD">
-    <title>т/с Доярка из Хацапетовки</title>
-    <desc>Катя приезжает в Москву из далекой Хацапетовки. Ее заветная мечта – поступить в пищевой институт и стать шеф-поваром видного ресторана. Но поступить ей не удается, и она остается совсем одна в большом городе. Вдобавок ко всему ее обворовали. По воле случая Кате встретился Дима Булычев – гуляка и выпивоха, которому умирающий дед отписал свои миллионы при одном условии – в течение месяца Дима должен</desc>
-    <date>20261231</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261231173500 +0000" stop="20261231205000 +0000" channel="TV100.gr@SD">
-    <title>т/с Счастье по рецепту</title>
-    <desc>Адвокат Элла Якушева целыми днями крутится как белка в колесе: на работе – бесконечные дела, дома – бестолковый приятель Миша, который не только не помогает ей, но и пытается взвалить на хрупкие женские плечи все свои проблемы. Элле только остается с ностальгией вспоминать то безоблачное время, когда она жила в Одессе с родителями… И, понятно, что такая жизнь не может не сказываться на характере и</desc>
-    <date>20261231</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261231205000 +0000" stop="20261231215000 +0000" channel="TV100.gr@SD">
-    <title>х/ф Агент национальной безопасности 2 ┊ 11</title>
-    <desc>Часовой, охранявший один из секретных объектов в Псковской области, утверждает, что на него напал «снежный» человек. Разобраться в этом непростом деле поручают Андрею Краснову. Позже к делу подключается Алексей… Реж.: Эрнест Ясан, Дмитрий Светозаров, Виталий Аксенов. В ролях: Сергей Горобченко, Андрей Краско, Андрей Толубеев, Константин Хабенский, Зоя Буряк. Россия, 2000, драма, боевик, криминал,</desc>
-    <date>20261231</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261231215000 +0000" stop="20261231225000 +0000" channel="TV100.gr@SD">
-    <title>х/ф Агент национальной безопасности 2 ┊ 12</title>
-    <desc>Неизвестным убийцей-профессионалом «убраны» несколько руководителей охранной фирмы «Защита плюс». Агентам национальной безопасности удается выяснить, что охранная фирма сотрудничала с коммерческим предприятием «Селия Сервис», возглавляемым Еленой Розенфельд. Один из бывших сотрудников спецслужбы вспомнил, что когда-то существовала группа «Омега», занимавшаяся «ликвидацией объектов» по заданию высш</desc>
-    <date>20261231</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261231225000 +0000" stop="20261231235000 +0000" channel="TV100.gr@SD">
-    <title>х/ф Агент национальной безопасности 3 ┊ 1</title>
-    <desc>Полковники Тарасов и Тихомиров получают информацию о том, что ликвидированный десять лет назад секретный объект «Заводск-49» не только продолжает существовать, но и выдает по-прежнему партии алмазов, не учтенные никакими ведомствами. Кто продолжает добычу на рудниках, какими средствами и силами, предстоит выяснить агентам Николаеву и Краснову… Реж.: Эрнест Ясан, Дмитрий Светозаров, Виталий Аксенов</desc>
-    <date>20261231</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261231235000 +0000" stop="20270101005000 +0000" channel="TV100.gr@SD">
-    <title>х/ф Агент национальной безопасности 3 ┊ 2</title>
-    <desc>При перевозке в тюрьму «совершает побег» рецидивист Нос. Операция была подготовлена органами безопасности с целью установления связей Носа с Большим Папой, бандитским авторитетом, уже устранившим с помощью Носа конкурента по нефтяному бизнесу. Но план срывается: Нос совершает настоящий побег, убив сопровождающего и скрывшись от наблюдения… Реж.: Эрнест Ясан, Дмитрий Светозаров, Виталий Аксенов. В</desc>
-    <date>20261231</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270101005000 +0000" stop="20270101014500 +0000" channel="TV100.gr@SD">
-    <title>х/ф Агент национальной безопасности 3 ┊ 5</title>
-    <desc>К Тарасову за помощью в поисках пропавшей внучки обращается судья, ведущий процесс над известным в городе политиком, замешанным в грязных делах. Следы пропавшей девочки ведут в закрытую спецклинику МВД, где содержаться маньяки, людоеды, серийные убийцы. Реж.: Эрнест Ясан, Дмитрий Светозаров, Виталий Аксенов. В ролях: Сергей Горобченко, Андрей Краско, Андрей Толубеев, Константин Хабенский, Зоя Буря</desc>
+  <programme start="20270101041500 +0000" stop="20270101051500 +0000" channel="TV100.gr@SD">
+    <title>Доминанты</title>
+    <desc>Цикл «Доминанты» посвящен истории создания и экранизации легендарных оперных и балетных спектаклей, а также записям памятных концертов. Но, прежде всего, это рассказ о выдающихся хореографах, артистах и музыкантах, которые внесли огромный вклад в развитие отечественного и мирового искусства</desc>
     <date>20270101</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20270101014500 +0000" stop="20270101024000 +0000" channel="TV100.gr@SD">
-    <title>х/ф Агент национальной безопасности 3 ┊ 6</title>
-    <desc>Николаеву удается проникнуть в клинику под видом уголовника, страдающего почечными коликами, но через сутки связь с ним обрывается. А приехавшим в клинику коллегам заявляют, что интересующий их пациент скончался от инсульта, а тело его кремировано. Но такой поворот событий совершенно не устроил соратников Николаева, и они начали поиск… Реж.: Эрнест Ясан, Дмитрий Светозаров, Виталий Аксенов. В роля</desc>
+  <programme start="20270101051500 +0000" stop="20270101111500 +0000" channel="TV100.gr@SD">
+    <title>Доминанты</title>
+    <desc>Цикл «Доминанты» посвящен истории создания и экранизации легендарных оперных и балетных спектаклей, а также записям памятных концертов. Но, прежде всего, это рассказ о выдающихся хореографах, артистах и музыкантах, которые внесли огромный вклад в развитие отечественного и мирового искусства</desc>
     <date>20270101</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20270101024000 +0000" stop="20270101033500 +0000" channel="TV100.gr@SD">
-    <title>х/ф Агент национальной безопасности 3 ┊ 7</title>
-    <desc>К агентам обратился давно разыскиваемый киллер, которому предстоит убрать очередную жертву. К нему приставляют Николаева, который должен контролировать ход операции с подменой жертвы покушения. Но в последний момент киллер обманывает агентов и, сделав выстрел, пытается скрыться на другой машине. Но Алексей настигает его и привозит на место происшествия, где уже собралось все начальство… Реж.: Эрне</desc>
+  <programme start="20270101111500 +0000" stop="20270101134000 +0000" channel="TV100.gr@SD">
+    <title>Энциклопедия загадок</title>
+    <desc>Земля – третья планета от Солнца. Единственная в Солнечной системе, где есть жизнь. Казалось бы, за столько лет истории человечества, когда мы уже обошли, переплыли, облетели её не один раз, трудно столкнуться с чем-то, что было бы нам неизвестно. Но это не так… Каждый год преподносит любителям загадок и приключений все новые сюрпризы. Открываются уникальные археологические памятники и потаенные т</desc>
     <date>20270101</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20270101033500 +0000" stop="20270101043500 +0000" channel="TV100.gr@SD">
-    <title>х/ф Агент национальной безопасности 3 ┊ 8</title>
-    <desc>Из сокровищницы пропал огромный черный алмаз «Падишах», служивший украшением рукояти ятагана, подаренного императору Павлу I турецким пашой. А вскоре стало известно, что «авторитет» Филарет собирается выехать в Израиль. Туда же для проведения операции совместно с тамошними спецслужбами направляют Николаева и Краснова. Здесь в образе правоверного еврея Леха следит за Филаретом. После ряда перипетий</desc>
-    <date>20270101</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270101043500 +0000" stop="20270101053500 +0000" channel="TV100.gr@SD">
-    <title>х/ф Агент национальной безопасности 3 ┊ 9</title>
-    <desc>Один за другим гибнут преуспевающие бизнесмены, причем почерк убийств одинаков и достаточно необычен: убийца помимо стрелкового и холодного оружия использует очень редкие яды. Его не могут остановить ни многочисленные охранники, ни натасканные псы. Просчитав ситуацию, в службе безопасности понимают, что действует суперпрофессионал. Обратившись к архивам, все приходят к выводу, что происходящее как</desc>
-    <date>20270101</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270101053500 +0000" stop="20270101062500 +0000" channel="TV100.gr@SD">
-    <title>х/ф Агент национальной безопасности 3 ┊ 10</title>
-    <desc>В отдел привозят мальчишку Колю Воскресенского, который рассказывает, что сбежал от приемных родителей – итальянцев, которые усыновили их с братом и поместили в какую-то клинику. В клинике его брату сделали операцию, после которой Коля больше его не видел. Николаев с Красновым выходят на подставного «приемного отца». Но кто-то опередил их, и они находят только его труп. Реж.: Эрнест Ясан, Дмитрий</desc>
-    <date>20270101</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270101062500 +0000" stop="20270101071000 +0000" channel="TV100.gr@SD">
-    <title>х/ф Агент национальной безопасности 3 ┊ 11</title>
-    <desc>Агенты догадываются, что дело связано с контрабандой человеческими органами, и прячут Колю в семье Краснова. Но во время поисков описанного Колей дома, где их содержали, мальчик пропадает… Реж.: Эрнест Ясан, Дмитрий Светозаров, Виталий Аксенов. В ролях: Сергей Горобченко, Андрей Краско, Андрей Толубеев, Константин Хабенский, Зоя Буряк. Россия, 2001, драма, боевик, криминал, приключения</desc>
-    <date>20270101</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270101071000 +0000" stop="20270101081000 +0000" channel="TV100.gr@SD">
-    <title>х/ф Агент национальной безопасности 3 ┊ 12</title>
-    <desc>В службу безопасности обратился американский атташе с просьбой разыскать его пропавшую дочь. Вести дело поручают агенту Николаеву. Выйти на след преступников Николаеву помогает найденная в лесу раненая девушка. Она рассказывает о том, что ее вместе с другими похищенными девушками пытались насильно перевезти за рубеж в качестве «живого товара». Среди похищенных она узнала американку. Николаев через</desc>
-    <date>20270101</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270101081000 +0000" stop="20270101091000 +0000" channel="TV100.gr@SD">
-    <title>х/ф Агент национальной безопасности 4 ┊ 1</title>
-    <desc>Чечня. В ходе военной операции обнаружена кассета с записью обращения полевого командира Саида аль Мастафа, на которой он, демонстрируя металлическую капсулу с биологическим вирусом, грозит применить ее во славу Аллаха. А за неделю до этого, из одной секретной частной лаборатории исчезает искусственно выведенный штамм опасного вируса бубонной чумы. Реж.: Эрнест Ясан, Дмитрий Светозаров, Виталий Ак</desc>
-    <date>20270101</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270101091000 +0000" stop="20270101101000 +0000" channel="TV100.gr@SD">
-    <title>х/ф Агент национальной безопасности 4 ┊ 2</title>
-    <desc>Российской военной разведке становится известно, что организация «Единых Братьев мусульман» собирается переправить эту капсулу под видом гуманитарной помощи из Финляндии в Чечню, а далее – в Афганистан, для свержения правящего режима. Копия этой же кассеты попадает и к агентам национальной безопасности. К расследованию подключаются Николаев и Краснов… Реж.: Эрнест Ясан, Дмитрий Светозаров, Виталий</desc>
-    <date>20270101</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270101101000 +0000" stop="20270101105500 +0000" channel="TV100.gr@SD">
-    <title>Приключения поросёнка Фунтика</title>
-    <desc>Фунтик сбежал от своей хозяйки, госпожи Беладонны, потому что не хотел обманывать детей. Хозяйка же думала только о наживе и безжалостно преследовала поросенка, который мог приносить ей неплохой доход</desc>
-    <date>20270101</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270101105500 +0000" stop="20270101110500 +0000" channel="TV100.gr@SD">
-    <title>Месть кота Леопольда</title>
-    <desc>После очередной выходки мышей к коту Леопольду пришёл пёс-врач, который выписал ему «Озверин», чтобы помочь ему справиться с мышами. Но Леопольд вместо того, чтобы принимать по одной таблетке по рецепту, выпил сразу все и озверел. После того как мыши потерпели поражение по-настоящему, он снова стал добрым</desc>
-    <date>20270101</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270101110500 +0000" stop="20270101122500 +0000" channel="TV100.gr@SD">
-    <title>х/ф Денискины рассказы</title>
-    <desc>Смешные и удивительные истории, приключившиеся с маленьким мальчиком Денисом Кораблевым, его родителями и друзьями. По мотивам рассказов Виктора Драгунского «Школьный праздник», «Здоровая мысль», «Шляпа гроссмейстера», «Двадцать лет под кроватью»</desc>
-    <date>20270101</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270101122500 +0000" stop="20270102000000 +0000" channel="TV100.gr@SD">
-    <title>х/ф Каникулы Кроша</title>
-    <desc>Крош и Костя устраивают целое расследование и восстанавливают события прошлого. Много лет назад Владимир Николаевич оказался замешан в истории с грязной анонимкой, которая закончилась смертью отца Кости</desc>
+  <programme start="20270101134000 +0000" stop="20270102000000 +0000" channel="TV100.gr@SD">
+    <title>Энциклопедия загадок</title>
+    <desc>Земля – третья планета от Солнца. Единственная в Солнечной системе, где есть жизнь. Казалось бы, за столько лет истории человечества, когда мы уже обошли, переплыли, облетели её не один раз, трудно столкнуться с чем-то, что было бы нам неизвестно. Но это не так… Каждый год преподносит любителям загадок и приключений все новые сюрпризы. Открываются уникальные археологические памятники и потаенные т</desc>
     <date>20270101</date>
     <audio>
       <stereo>stereo</stereo>
@@ -2953,15 +3461,29 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261231100000 +0000" stop="20261231140000 +0000" channel="PanikTV.gr@SD">
-    <title>All New</title>
-    <desc>Ό,τι πιο νέο παίζει τώρα, όλα τα καινούργια and hot tracks.</desc>
-    <category lang="el">Music</category>
-    <icon src="https://iptv-epg.org/images/rZSqj-y0kGZPjU38a7ltUoXW3yG2uFV2wskBPmhEnwGRXT7bL8Jo-Bf6W9JjznyvHinc_TJxUK56f6htQvdDLnWyDV3vL1ZHgC7TM3LZAdAfpRQtn8yWhcxQXL5nmAnhEmUVY-Q6KR3qiZ4C-UElmDPvoVR6qKjZmhY" />
-    <rating>PG
-    
-      <value>PG</value>
-    </rating>
+  <programme start="20270102183000 +0000" stop="20270102190000 +0000" channel="TV100.gr@SD">
+    <title>情報番組</title>
+    <desc>さまざまな情報をお届けします！</desc>
+    <date>20270102</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270102190000 +0000" stop="20270102200000 +0000" channel="TV100.gr@SD">
+    <title>[ア]GENIC スペシャル(1月放送分)</title>
+    <desc>BEST ALBUM「CIRCLE -BEST of GENIC-」リリース、GENIC スペシャルコメント到着！ www.mjtv.jp</desc>
+    <date>20270102</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270102200000 +0000" stop="20270102203000 +0000" channel="TV100.gr@SD">
+    <title>NMB48 スペシャル</title>
+    <desc>NMB48のミュージックビデオ特集！ www.mjtv.jp</desc>
+    <date>20270102</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
   <programme start="20261231140000 +0000" stop="20261231160000 +0000" channel="PanikTV.gr@SD">
     <title>Viral Hits</title>
@@ -3173,21 +3695,14 @@
       <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261231120000 +0000" stop="20261231130000 +0000" channel="Action24.gr@SD">
-    <title>The Rookies</title>
-    <desc>Αστυνομική σειρά. Μια δημοφιλής και αγαπημένη αμερικάνικη σειρά, με ήρωες τρείς νεαρούς αστυνομικούς σε μια πόλη της Νότιας Καλιφόρνιας.</desc>
-    <category lang="el">Δράσης</category>
-    <credits>Sam Melville
+  <programme start="20270102200000 +0000" stop="20270102220000 +0000" channel="PanikTV.gr@SD">
+    <title>Laika Vibes</title>
+    <desc>Όλες οι λαϊκές επιτυχίες που αγαπάς παίζουν δυνατά!</desc>
+    <category lang="el">Music</category>
+    <icon src="https://iptv-epg.org/images/ImHlIeRjt4oZw8B2uSxCNdBQAtPwfHQ4gdEUj0uL0ZwzB9h-RUnoub1eRyZ_5SULPm3koitanj5YDYqeOz1PhjXjeeXkCNmcg9uPmeT29D2PS4kUPlpQoBXKiEB6jAfsZhLRdvRMdrUVnE4jzzuDBLDwbsDl9s6FsaY" />
+    <rating>PG
     
-      <actor>Kate Jackson</actor>
-      <actor>Michael Ontkean</actor>
-      <actor>Georg Stanford Brown</actor>
-      <actor>Sam Melville</actor>
-    </credits>
-    <date>1972</date>
-    <rating system="GR">8+
-    
-      <value>8+</value>
+      <value>PG</value>
     </rating>
   </programme>
   <programme start="20261231130000 +0000" stop="20261231144500 +0000" channel="Action24.gr@SD">
