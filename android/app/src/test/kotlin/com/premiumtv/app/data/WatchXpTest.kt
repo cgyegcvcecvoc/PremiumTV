@@ -45,7 +45,7 @@ class WatchXpTest {
     fun `the daily cap stops XP at 240 and the next local day resets it`() {
         var state = WatchXpState()
         var total = 0
-        repeat(20) {
+        repeat(240) {
             val result = XpPolicy.award(state, seconds = 15, nowMillis = day1, timeZone = utc)
             state = result.state
             total += result.gained

@@ -31,13 +31,14 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
-import androidx.compose.runtime.key
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.focus.FocusRequester
+import androidx.compose.ui.focus.focusRequester
 import androidx.compose.ui.focus.onFocusChanged
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.text.font.FontWeight
@@ -69,6 +70,15 @@ internal fun ThemeScreen(
     modifier: Modifier = Modifier,
 ) {
     val palette = LocalTvPalette.current
+    // The D-pad needs a target the moment this screen replaces Settings; Back
+    // is the predictable first stop, and Settings re-focuses Themes on return.
+    val backFocus = remember { FocusRequester() }
+    LaunchedEffect(Unit) {
+        repeat(5) {
+            if (backFocus.requestFocusSafely()) return@LaunchedEffect
+            delay(50L)
+        }
+    }
     val currentTheme = themeById(themeId)
     val darkPreview = palette.dark
     val nextLocked = THEME_CATALOG
@@ -99,7 +109,7 @@ internal fun ThemeScreen(
                     .padding(top = 6.dp),
                 verticalAlignment = Alignment.CenterVertically,
             ) {
-                FocusButton("◀ Back") { onBack() }
+                FocusButton("◀ Back", modifier = Modifier.focusRequester(backFocus)) { onBack() }
                 Spacer(modifier = Modifier.width(14.dp))
                 Column(modifier = Modifier.weight(1f)) {
                     Text(
@@ -175,15 +185,13 @@ internal fun ThemeScreen(
             )
         }
         items(items = THEME_CATALOG, key = { it.id }) { theme ->
-            key(theme.id) {
-                ThemeCard(
-                    theme = theme,
-                    selected = theme.id == themeId,
-                    xpState = xpState,
-                    darkPreview = darkPreview,
-                    onChooseTheme = onChooseTheme,
-                )
-            }
+            ThemeCard(
+                theme = theme,
+                selected = theme.id == themeId,
+                xpState = xpState,
+                darkPreview = darkPreview,
+                onChooseTheme = onChooseTheme,
+            )
         }
     }
 }

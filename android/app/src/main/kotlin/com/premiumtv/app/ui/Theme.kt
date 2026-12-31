@@ -596,24 +596,45 @@ private val TvTypography = Typography(
 )
 
 private fun TvPalette.colorScheme(): ColorScheme {
-    val builder = if (dark) ::darkColorScheme else ::lightColorScheme
-    return builder(
-        primary = gold,
-        onPrimary = onGold,
-        primaryContainer = goldDim,
-        onPrimaryContainer = onGold,
-        secondary = gold,
-        onSecondary = onGold,
-        background = background,
-        onBackground = onBackground,
-        surface = surface,
-        onSurface = onSurface,
-        surfaceVariant = surfaceVariant,
-        onSurfaceVariant = onSurfaceVariant,
-        outline = outline,
-        error = error,
-        onError = onGold,
-    )
+    // Kotlin rejects named arguments on a function reference (::darkColorScheme),
+    // so each branch builds its scheme explicitly from the same palette fields.
+    return if (dark) {
+        darkColorScheme(
+            primary = gold,
+            onPrimary = onGold,
+            primaryContainer = goldDim,
+            onPrimaryContainer = onGold,
+            secondary = gold,
+            onSecondary = onGold,
+            background = background,
+            onBackground = onBackground,
+            surface = surface,
+            onSurface = onSurface,
+            surfaceVariant = surfaceVariant,
+            onSurfaceVariant = onSurfaceVariant,
+            outline = outline,
+            error = error,
+            onError = onGold,
+        )
+    } else {
+        lightColorScheme(
+            primary = gold,
+            onPrimary = onGold,
+            primaryContainer = goldDim,
+            onPrimaryContainer = onGold,
+            secondary = gold,
+            onSecondary = onGold,
+            background = background,
+            onBackground = onBackground,
+            surface = surface,
+            onSurface = onSurface,
+            surfaceVariant = surfaceVariant,
+            onSurfaceVariant = onSurfaceVariant,
+            outline = outline,
+            error = error,
+            onError = onGold,
+        )
+    }
 }
 
 @Composable

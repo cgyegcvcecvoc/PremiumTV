@@ -107,6 +107,44 @@ object XpPolicy {
     }
 }
 
+/**
+ * Live session around [XpPolicy]: keeps the per-second remainder off Compose
+ * state, so watching TV does not recompose the home screen every second. Only
+ * durable changes (XP awarded, local day rolled over, a theme unlocked) are
+ * saved and handed back to the caller.
+ */
+class WatchXpSession(private val store: WatchXpStore) {
+    var state: WatchXpState = store.load()
+        private set
+
+    /**
+     * Feeds one second of live playback. Returns the gained XP and the new
+     * state only when the change is durable (XP awarded or a new local day).
+     */
+    fun awardSecond(nowMillis: Long = System.currentTimeMillis()): Pair<Int, WatchXpState?> {
+        val current = state
+        val result = XpPolicy.award(current, 1, nowMillis)
+        state = result.state
+        val durable = result.gained > 0 || result.state.day != current.day
+        if (durable) store.save(result.state)
+        return result.gained to if (durable) result.state else null
+    }
+
+    /** Unlocks [themeId] for [cost]; already-owned and free themes never deduct again. */
+    fun unlock(themeId: String, cost: Int): UnlockResult {
+        val result = if (cost <= 0 || themeId in state.unlockedThemes) {
+            UnlockResult(state, unlocked = true, alreadyOwned = true, shortfall = 0)
+        } else {
+            XpPolicy.unlock(state, themeId, cost)
+        }
+        if (result.unlocked && !result.alreadyOwned) {
+            state = result.state
+            store.save(result.state)
+        }
+        return result
+    }
+}
+
 /** Thin SharedPreferences store for [WatchXpState]. */
 class WatchXpStore(context: Context) {
     private val prefs = context.getSharedPreferences(XP_PREFS, Context.MODE_PRIVATE)

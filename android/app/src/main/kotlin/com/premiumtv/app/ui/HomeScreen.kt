@@ -1877,6 +1877,21 @@ private fun SettingsScreen(
     val palette = LocalTvPalette.current
     val meta = library.meta
     var showDetails by rememberSaveable { mutableStateOf(false) }
+    // Restore the D-pad to the Themes row after ThemeScreen's Back; the row is
+    // the only focus target that left composition when Themes opened.
+    val themesFocus = remember { FocusRequester() }
+    var themesWereOpen by remember { mutableStateOf(false) }
+    LaunchedEffect(themesOpen) {
+        if (themesOpen) {
+            themesWereOpen = true
+        } else if (themesWereOpen) {
+            themesWereOpen = false
+            repeat(5) {
+                if (themesFocus.requestFocusSafely()) return@LaunchedEffect
+                delay(50L)
+            }
+        }
+    }
     val busy = refreshInfo.inProgress || library.guideLoading
     val guideLine = when {
         library.guideLoading -> "loading…"
@@ -2081,6 +2096,7 @@ private fun SettingsScreen(
                 CompactRow(
                     "Themes",
                     "${themeById(themeId).name} · ${themeModeLabel(themeMode)} · ${xpState.xp} XP",
+                    rowModifier = Modifier.focusRequester(themesFocus),
                     onClick = { onThemesOpenChange(true) },
                 )
                 CompactRow("Newest stable release", updateInfo.latestStableVersion ?: "Not checked yet")
@@ -2205,7 +2221,12 @@ private fun CompactStat(label: String, value: String, modifier: Modifier = Modif
 }
 
 @Composable
-private fun CompactRow(label: String, value: String, onClick: (() -> Unit)? = null) {
+private fun CompactRow(
+    label: String,
+    value: String,
+    rowModifier: Modifier = Modifier,
+    onClick: (() -> Unit)? = null,
+) {
     val palette = LocalTvPalette.current
     var focused by remember { mutableStateOf(false) }
     // Two columns fit a TV comfortably; on a narrow window the fixed 190 dp
@@ -2213,7 +2234,7 @@ private fun CompactRow(label: String, value: String, onClick: (() -> Unit)? = nu
     // 1.1.49: a row with onClick is a focusable Settings entry (Themes), on
     // the same two-column pattern as the read-only facts.
     val modifier = if (onClick != null) {
-        Modifier
+        rowModifier
             .fillMaxWidth()
             .padding(vertical = 2.dp)
             .onFocusChanged { focused = it.isFocused }
@@ -2225,7 +2246,7 @@ private fun CompactRow(label: String, value: String, onClick: (() -> Unit)? = nu
             )
             .padding(horizontal = 10.dp, vertical = 4.dp)
     } else {
-        Modifier.fillMaxWidth().padding(vertical = 4.dp)
+        rowModifier.fillMaxWidth().padding(vertical = 4.dp)
     }
     BoxWithConstraints(modifier = modifier) {
         if (maxWidth < 420.dp) {

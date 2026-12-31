@@ -6,7 +6,10 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Icon
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
@@ -15,11 +18,11 @@ import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.StrokeJoin
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.graphics.vector.path
-import androidx.compose.ui.graphics.vector.rememberVectorPainter
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.dp
 import coil.compose.AsyncImage
+import coil.compose.AsyncImagePainter
 import coil.request.ImageRequest
 import com.premiumtv.app.data.Channel
 
@@ -72,7 +75,10 @@ private fun icon(name: String, block: androidx.compose.ui.graphics.vector.ImageV
         viewportHeight = VIEWPORT,
     ).apply(block).build()
 
-private val Stroke = SolidColor(MutedText)
+// The placeholder vectors are drawn tinted at the call site (palette.gold for
+// a logo-less channel, palette.mutedText while remote art loads or fails), so
+// they follow the light/dark theme instead of pinning a dark-palette colour.
+private val Stroke = SolidColor(Color.White)
 
 /** The generic set: a television outline with antennas - the app's own mark. */
 private val TvIcon: ImageVector by lazy(LazyThreadSafetyMode.NONE) {
@@ -317,7 +323,6 @@ private const val LOGO_DECODE_PX = 96
 fun ChannelLogoBox(channel: Channel, modifier: Modifier = Modifier) {
     val palette = LocalTvPalette.current
     val placeholder = remember(channel.group) { placeholderIconFor(channel.group) }
-    val placeholderPainter = rememberVectorPainter(placeholder)
     if (channel.logo.isNotBlank()) {
         // 1.1.49: request a fixed decode size so Coil does not keep a full-res
         // logo decoded per card, and keep crossfade off for cheap TV GPUs.
@@ -329,14 +334,27 @@ fun ChannelLogoBox(channel: Channel, modifier: Modifier = Modifier) {
                 .crossfade(false)
                 .build()
         }
-        AsyncImage(
-            model = request,
-            contentDescription = channel.name,
-            contentScale = ContentScale.Fit,
-            error = placeholderPainter,
-            placeholder = placeholderPainter,
-            modifier = modifier,
-        )
+        var loadState by remember(channel.logo) {
+            mutableStateOf<AsyncImagePainter.State>(AsyncImagePainter.State.Empty)
+        }
+        val showPlaceholder = loadState !is AsyncImagePainter.State.Success
+        Box(modifier = modifier, contentAlignment = Alignment.Center) {
+            if (showPlaceholder) {
+                Icon(
+                    imageVector = placeholder,
+                    contentDescription = null,
+                    tint = palette.mutedText,
+                    modifier = Modifier.fillMaxSize(0.78f),
+                )
+            }
+            AsyncImage(
+                model = request,
+                contentDescription = channel.name,
+                contentScale = ContentScale.Fit,
+                onState = { loadState = it },
+                modifier = Modifier.fillMaxSize(),
+            )
+        }
     } else {
         Box(
             modifier = modifier.background(palette.logoBackdrop, RoundedCornerShape(10.dp)),

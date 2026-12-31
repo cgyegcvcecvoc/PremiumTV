@@ -933,26 +933,13 @@ fun PlayerScreen(
                     )
                     // 1.1.49: the small "＋1 XP" toast, fading out after two
                     // seconds, lives in the player's own overlay.
-                    val toastText = xpToast
-                    if (toastText != null) {
-                        val toastAlpha by animateFloatAsState(
-                            targetValue = if (xpToastVisible) 1f else 0f,
-                            animationSpec = tween(durationMillis = 350),
-                            label = "xpToastAlpha",
-                        )
-                        Text(
-                            text = toastText,
-                            style = MaterialTheme.typography.labelMedium,
-                            color = palette.onAccent,
-                            fontWeight = FontWeight.Bold,
-                            modifier = Modifier
-                                .align(Alignment.BottomStart)
-                                .padding(start = 28.dp, bottom = 28.dp)
-                                .graphicsLayer { alpha = toastAlpha }
-                                .background(palette.overlayCard, RoundedCornerShape(8.dp))
-                                .padding(horizontal = 10.dp, vertical = 4.dp),
-                        )
-                    }
+                    XpToast(
+                        text = xpToast,
+                        visible = xpToastVisible,
+                        modifier = Modifier
+                            .align(Alignment.BottomStart)
+                            .padding(start = 28.dp, bottom = 28.dp),
+                    )
                     // The tuner's own overlay, shared with the browser, sits
                     // over the picture while digits are being entered and
                     // while the one-line result is shown.
@@ -970,6 +957,15 @@ fun PlayerScreen(
                         buffering = buffering,
                         errorMessage = errorMessage,
                         onExpand = onExpand,
+                    )
+                    // The docked side player earns XP too, so it shows the same
+                    // fading toast over its picture.
+                    XpToast(
+                        text = xpToast,
+                        visible = xpToastVisible,
+                        modifier = Modifier
+                            .align(Alignment.BottomStart)
+                            .padding(start = 10.dp, bottom = 10.dp),
                     )
                 }
             }
@@ -1006,6 +1002,28 @@ fun PlayerScreen(
             }
         }
     }
+}
+
+/** The small "＋1 XP" toast, shared by the full-screen and docked players. */
+@Composable
+private fun XpToast(text: String?, visible: Boolean, modifier: Modifier = Modifier) {
+    val palette = LocalTvPalette.current
+    val toastText = text ?: return
+    val toastAlpha by animateFloatAsState(
+        targetValue = if (visible) 1f else 0f,
+        animationSpec = tween(durationMillis = 350),
+        label = "xpToastAlpha",
+    )
+    Text(
+        text = toastText,
+        style = MaterialTheme.typography.labelMedium,
+        color = palette.onAccent,
+        fontWeight = FontWeight.Bold,
+        modifier = modifier
+            .graphicsLayer { alpha = toastAlpha }
+            .background(palette.overlayCard, RoundedCornerShape(8.dp))
+            .padding(horizontal = 10.dp, vertical = 4.dp),
+    )
 }
 
 /**

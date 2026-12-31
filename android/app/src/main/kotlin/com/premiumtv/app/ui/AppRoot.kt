@@ -33,10 +33,9 @@ import com.premiumtv.app.data.LocalDirectory
 import com.premiumtv.app.data.LocalSelection
 import com.premiumtv.app.data.LoadState
 import com.premiumtv.app.data.readLocalChannelDirectory
-import com.premiumtv.app.data.UnlockResult
+import com.premiumtv.app.data.WatchXpSession
 import com.premiumtv.app.data.WatchXpState
 import com.premiumtv.app.data.WatchXpStore
-import com.premiumtv.app.data.XpPolicy
 import com.premiumtv.app.data.hiddenChannelCount
 import com.premiumtv.app.data.visibleChannels
 import kotlinx.coroutines.Dispatchers
@@ -51,8 +50,11 @@ fun AppRoot(viewModel: TvViewModel = viewModel()) {
     val appContext = LocalContext.current.applicationContext
     val themeStore = remember(appContext) { ThemeStore(appContext) }
     val xpStore = remember(appContext) { WatchXpStore(appContext) }
+    // The live session keeps the per-second remainder out of Compose state;
+    // only XP-awarded/day-rollover/unlock changes reach xpState below.
+    val xpSession = remember(xpStore) { WatchXpSession(xpStore) }
     var themePrefs by remember { mutableStateOf(themeStore.load()) }
-    var xpState by remember { mutableStateOf(xpStore.load()) }
+    var xpState by remember { mutableStateOf(xpSession.state) }
     val systemDark = isSystemInDarkTheme()
     val palette = resolveTheme(
         mode = themePrefs.mode,
@@ -64,18 +66,12 @@ fun AppRoot(viewModel: TvViewModel = viewModel()) {
     // Pressing OK on a theme card: unlock exactly once when needed, then
     // select it. False means the card should show "Need N more XP".
     val chooseTheme: (TvTheme) -> Boolean = { theme ->
-        val current = xpState
-        val result = if (theme.cost > 0 && theme.id !in current.unlockedThemes) {
-            XpPolicy.unlock(current, theme.id, theme.cost)
-        } else {
-            UnlockResult(current, unlocked = true, alreadyOwned = true, shortfall = 0)
-        }
+        val result = xpSession.unlock(theme.id, theme.cost)
         if (!result.unlocked) {
             false
         } else {
-            if (result.state != current) {
+            if (!result.alreadyOwned) {
                 xpState = result.state
-                xpStore.save(result.state)
             }
             themePrefs = themePrefs.copy(themeId = theme.id)
             themeStore.saveThemeId(theme.id)
@@ -87,18 +83,15 @@ fun AppRoot(viewModel: TvViewModel = viewModel()) {
         themePrefs = themePrefs.copy(mode = normalized)
         themeStore.saveMode(normalized)
     }
-    // One second of continuous live playback: feed the XP policy and persist
-    // when XP was awarded or the local day rolled over.
+    // One second of continuous live playback: the session persists and returns
+    // a new state only when XP was awarded or the local day rolled over, so
+    // HomeScreen does not recompose every second while something plays.
     val onWatchSecond: () -> Int = {
-        val current = xpState
-        val result = XpPolicy.award(current, 1, System.currentTimeMillis())
-        if (result.gained > 0 || result.state.day != current.day) {
-            xpState = result.state
-            xpStore.save(result.state)
-        } else if (result.state != current) {
-            xpState = result.state
+        val (gained, durable) = xpSession.awardSecond(System.currentTimeMillis())
+        if (durable != null) {
+            xpState = durable
         }
-        result.gained
+        gained
     }
 
     PremiumTvTheme(palette = palette) {
