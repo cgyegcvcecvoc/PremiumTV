@@ -1,25 +1,82 @@
 package com.premiumtv.app.ui
 
+import androidx.compose.material3.ColorScheme
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Typography
 import androidx.compose.material3.darkColorScheme
+import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.sp
 
 /**
- * The Marquee look: cinema gold on midnight blue.
+ * The Marquee look as data (1.1.49): cinema gold on midnight blue, plus a
+ * complete light variant and four unlockable families.
  *
- * New material (dark surfaces, soft strokes, generous radii) with a classic
- * playbill voice (warm gold, tight display lettering, red ON-AIR accents).
- * The colour names below are shared across the UI files; add new accents here
- * rather than inventing raw hex values in screens.
+ * Every screen reads its colours from [LocalTvPalette] instead of hard-coding
+ * hex values, so switching the system/dark/light mode or picking another
+ * theme repaints the whole app in one frame. The dark values below are the
+ * exact palette the app shipped before 1.1.49; the light variant mirrors the
+ * light token set in design/tokens.css.
  */
-val PremiumGold = Color(0xFFF3C24B)
-val PremiumGoldDim = Color(0xFFB8892F)
-val LiveRed = Color(0xFFE2483C)
+data class TvPalette(
+    /** True when this palette is the dark variant of its theme family. */
+    val dark: Boolean,
+    val background: Color,
+    val surface: Color,
+    val surfaceVariant: Color,
+    val cardBackground: Color,
+    val cardBackgroundFocused: Color,
+    val mutedText: Color,
+    val panelStroke: Color,
+    val gold: Color,
+    val goldDim: Color,
+    val liveRed: Color,
+    val focusRing: Color,
+    val focusRingGlow: Color,
+    val onBackground: Color,
+    val onSurface: Color,
+    val onSurfaceVariant: Color,
+    val outline: Color,
+    val error: Color,
+    // Supporting shades used by the cards, overlays, guide and status pills.
+    val onGold: Color,
+    val onAccent: Color,
+    val chipBackground: Color,
+    val chipBackgroundFocused: Color,
+    val selectedRow: Color,
+    val buttonBackground: Color,
+    val insetBackground: Color,
+    val panelBackground: Color,
+    val sidePanelBackground: Color,
+    val overlayBackground: Color,
+    val overlayCard: Color,
+    val loadingGradientCenter: Color,
+    val focusUnderlay: Color,
+    val restStroke: Color,
+    val track: Color,
+    val loadingTrack: Color,
+    val logoBackdrop: Color,
+    val ok: Color,
+    val errorText: Color,
+    val liveText: Color,
+    val offlinePill: Color,
+    val upcomingPill: Color,
+    val teamCrestRing: Color,
+    val gridBackground: Color,
+    val headerBackground: Color,
+    val gridLine: Color,
+    val cellIdle: Color,
+    val cellLive: Color,
+    val cellHighlight: Color,
+    val cellStroke: Color,
+    val sectionBackground: Color,
+    val logoSlot: Color,
+)
 
 /**
  * The remote's pointer (1.1.0): a strong amber outline drawn around whatever
@@ -31,41 +88,489 @@ val LiveRed = Color(0xFFE2483C)
  * and never used for anything except "you are here".
  */
 val FocusRing = Color(0xFFFFB020)
-val FocusRingGlow = Color(0xFFFFB020)
-val CardBackground = Color(0xFF121820)
-val CardBackgroundFocused = Color(0xFF1C2530)
-val MutedText = Color(0xFF9FB0C4)
-val PanelStroke = Color(0x22FFFFFF)
 
-/**
- * The temporary Christmas look (1.1.32): on from 1 December through
- * 6 January (viewer's local date). The Compose palette is compile-time, so
- * the seasonal touch lives in the screens that can carry one, not in a
- * second theme. Remove this with the rest of the Christmas code.
- */
-fun christmasSeason(): Boolean {
-    val now = java.util.Calendar.getInstance()
-    val month = now.get(java.util.Calendar.MONTH) // 0-based
-    val day = now.get(java.util.Calendar.DAY_OF_MONTH)
-    return month == 11 || (month == 0 && day <= 6)
-}
-
-private val TvColors = darkColorScheme(
-    primary = PremiumGold,
-    onPrimary = Color(0xFF12160B),
-    primaryContainer = PremiumGoldDim,
-    onPrimaryContainer = Color(0xFF12160B),
-    secondary = PremiumGold,
-    onSecondary = Color(0xFF12160B),
+/** The 1.1.0 dark palette: today's exact values. */
+val DarkPalette = TvPalette(
+    dark = true,
     background = Color(0xFF070A0F),
-    onBackground = Color(0xFFF2F4F8),
     surface = Color(0xFF11171F),
-    onSurface = Color(0xFFF2F4F8),
     surfaceVariant = Color(0xFF1A222D),
+    cardBackground = Color(0xFF121820),
+    cardBackgroundFocused = Color(0xFF1C2530),
+    mutedText = Color(0xFF9FB0C4),
+    panelStroke = Color(0x22FFFFFF),
+    gold = Color(0xFFF3C24B),
+    goldDim = Color(0xFFB8892F),
+    liveRed = Color(0xFFE2483C),
+    focusRing = FocusRing,
+    focusRingGlow = FocusRing,
+    onBackground = Color(0xFFF2F4F8),
+    onSurface = Color(0xFFF2F4F8),
     onSurfaceVariant = Color(0xFFB9C3D0),
     outline = Color(0xFF3A4552),
-    error = LiveRed,
+    error = Color(0xFFE2483C),
+    onGold = Color(0xFF12160B),
+    onAccent = Color(0xFFFFFFFF),
+    chipBackground = Color(0xFF151C26),
+    chipBackgroundFocused = Color(0xFF1B2531),
+    selectedRow = Color(0xFF19222E),
+    buttonBackground = Color(0xFF1D2733),
+    insetBackground = Color(0xFF0E141B),
+    panelBackground = Color(0xFF121822),
+    sidePanelBackground = Color(0xFF0B1017),
+    overlayBackground = Color(0xF0141C26),
+    overlayCard = Color(0xEE101720),
+    loadingGradientCenter = Color(0xFF0C1320),
+    focusUnderlay = Color(0xE605080C),
+    restStroke = Color(0x22FFFFFF),
+    track = Color(0x33FFFFFF),
+    loadingTrack = Color(0x24FFFFFF),
+    logoBackdrop = Color(0x14FFFFFF),
+    ok = Color(0xFF7EDCA2),
+    errorText = Color(0xFFFF8A80),
+    liveText = Color(0xFFFF8076),
+    offlinePill = Color(0xFF57626F),
+    upcomingPill = Color(0xFF3E5066),
+    teamCrestRing = Color(0x44FFFFFF),
+    gridBackground = Color(0xFF0C1118),
+    headerBackground = Color(0xFF161D27),
+    gridLine = Color(0x223F4B5A),
+    cellIdle = Color(0xFF18212B),
+    cellLive = Color(0xFF2A3326),
+    cellHighlight = Color(0xFF3A4757),
+    cellStroke = Color(0x443F4B5A),
+    sectionBackground = Color(0xFF10161E),
+    logoSlot = Color(0xFF202A36),
 )
+
+/** The light palette: mirrors `:root[data-theme="light"]` in design/tokens.css. */
+val LightPalette = TvPalette(
+    dark = false,
+    background = Color(0xFFF4F3F0),
+    surface = Color(0xFFFFFFFF),
+    surfaceVariant = Color(0xFFFAF9F6),
+    cardBackground = Color(0xFFFFFFFF),
+    cardBackgroundFocused = Color(0xFFF3E7C8),
+    mutedText = Color(0xFF615E57),
+    panelStroke = Color(0xFFD8D5CD),
+    gold = Color(0xFF7C5A10),
+    goldDim = Color(0xFF5F430A),
+    liveRed = Color(0xFFC22E22),
+    focusRing = Color(0xFFA15C07),
+    focusRingGlow = Color(0xFFA15C07),
+    onBackground = Color(0xFF1D1C19),
+    onSurface = Color(0xFF1D1C19),
+    onSurfaceVariant = Color(0xFF67625A),
+    outline = Color(0xFFD8D5CD),
+    error = Color(0xFFC22E22),
+    onGold = Color(0xFFFFFFFF),
+    onAccent = Color(0xFFFFFFFF),
+    chipBackground = Color(0xFFEBEAE5),
+    chipBackgroundFocused = Color(0xFFF3E7C8),
+    selectedRow = Color(0xFFF3E7C8),
+    buttonBackground = Color(0xFFEBEAE5),
+    insetBackground = Color(0xFFF4F3F0),
+    panelBackground = Color(0xFFF4F3F0),
+    sidePanelBackground = Color(0xFFF4F3F0),
+    overlayBackground = Color(0xF0FFFFFF),
+    overlayCard = Color(0xEEFFFFFF),
+    loadingGradientCenter = Color(0xFFEBEAE5),
+    focusUnderlay = Color(0xE6FFFFFF),
+    restStroke = Color(0x1F1D1C19),
+    track = Color(0x1F1D1C19),
+    loadingTrack = Color(0x1F1D1C19),
+    logoBackdrop = Color(0x141D1C19),
+    ok = Color(0xFF167D43),
+    errorText = Color(0xFFC04A3D),
+    liveText = Color(0xFFC22E22),
+    offlinePill = Color(0xFF8A8680),
+    upcomingPill = Color(0xFF5C6B80),
+    teamCrestRing = Color(0x441D1C19),
+    gridBackground = Color(0xFFF4F3F0),
+    headerBackground = Color(0xFFFFFFFF),
+    gridLine = Color(0x33D8D5CD),
+    cellIdle = Color(0xFFFFFFFF),
+    cellLive = Color(0xFFE6F0E4),
+    cellHighlight = Color(0xFFF3E7C8),
+    cellStroke = Color(0xFFD8D5CD),
+    sectionBackground = Color(0xFFEBEAE5),
+    logoSlot = Color(0xFFEBEAE5),
+)
+
+// Unlockable and free theme families. Every family carries a complete dark and
+// light variant, so mode (System/Dark/Light) and theme choice are independent.
+// All hex values live in this file; screens and ThemeStore only read palettes.
+val DaylightDarkPalette = DarkPalette.copy(
+    background = Color(0xFF14120E),
+    surface = Color(0xFF1D1A15),
+    surfaceVariant = Color(0xFF28241D),
+    cardBackground = Color(0xFF1B1813),
+    cardBackgroundFocused = Color(0xFF2A251C),
+    mutedText = Color(0xFFB7AD9B),
+    panelStroke = Color(0x22F5D9A0),
+    gold = Color(0xFFF5C96B),
+    goldDim = Color(0xFFBC912F),
+    onBackground = Color(0xFFF7F2E6),
+    onSurface = Color(0xFFF7F2E6),
+    onSurfaceVariant = Color(0xFFD2C8B5),
+    outline = Color(0xFF4A4335),
+    chipBackground = Color(0xFF221F18),
+    chipBackgroundFocused = Color(0xFF2E2920),
+    selectedRow = Color(0xFF262118),
+    buttonBackground = Color(0xFF2A251C),
+    insetBackground = Color(0xFF191611),
+    panelBackground = Color(0xFF1F1B15),
+    sidePanelBackground = Color(0xFF120F0C),
+    overlayBackground = Color(0xF0201B13),
+    overlayCard = Color(0xEE1F1A12),
+    loadingGradientCenter = Color(0xFF2A2419),
+    focusUnderlay = Color(0xE60C0A07),
+    restStroke = Color(0x22F5D9A0),
+    track = Color(0x33F5D9A0),
+    loadingTrack = Color(0x24F5D9A0),
+    logoBackdrop = Color(0x14F5D9A0),
+    gridBackground = Color(0xFF17140F),
+    headerBackground = Color(0xFF221E17),
+    gridLine = Color(0x224A4335),
+    cellIdle = Color(0xFF201C16),
+    cellLive = Color(0xFF2B3222),
+    cellHighlight = Color(0xFF3A3222),
+    cellStroke = Color(0x444A4335),
+    sectionBackground = Color(0xFF1C1812),
+    logoSlot = Color(0xFF2C2820),
+)
+
+val MidnightBlueDarkPalette = DarkPalette.copy(
+    background = Color(0xFF050B16),
+    surface = Color(0xFF0B1524),
+    surfaceVariant = Color(0xFF122036),
+    cardBackground = Color(0xFF0D192B),
+    cardBackgroundFocused = Color(0xFF15263F),
+    mutedText = Color(0xFF9DB4D4),
+    panelStroke = Color(0x22A9C7FF),
+    onSurfaceVariant = Color(0xFFB9C9E4),
+    outline = Color(0xFF2A4162),
+    chipBackground = Color(0xFF101E33),
+    chipBackgroundFocused = Color(0xFF16283F),
+    selectedRow = Color(0xFF13233B),
+    buttonBackground = Color(0xFF14243B),
+    insetBackground = Color(0xFF081120),
+    panelBackground = Color(0xFF0B1728),
+    sidePanelBackground = Color(0xFF060D18),
+    overlayBackground = Color(0xF00A1626),
+    overlayCard = Color(0xEE0A1626),
+    loadingGradientCenter = Color(0xFF0A1A33),
+    focusUnderlay = Color(0xE602060D),
+    restStroke = Color(0x22A9C7FF),
+    track = Color(0x33A9C7FF),
+    loadingTrack = Color(0x24A9C7FF),
+    logoBackdrop = Color(0x14A9C7FF),
+    ok = Color(0xFF8FD6C8),
+    gridBackground = Color(0xFF071019),
+    headerBackground = Color(0xFF0E1B2E),
+    gridLine = Color(0x224A6A94),
+    cellIdle = Color(0xFF0F1E33),
+    cellLive = Color(0xFF1B3330),
+    cellHighlight = Color(0xFF1D3557),
+    cellStroke = Color(0x445A7CA8),
+    sectionBackground = Color(0xFF081323),
+    logoSlot = Color(0xFF16263F),
+)
+
+val MidnightBlueLightPalette = LightPalette.copy(
+    background = Color(0xFFEEF3FB),
+    surfaceVariant = Color(0xFFF5F8FE),
+    cardBackgroundFocused = Color(0xFFDCE9FA),
+    mutedText = Color(0xFF4E607A),
+    panelStroke = Color(0xFFC9D6E8),
+    gold = Color(0xFF6B4E0C),
+    goldDim = Color(0xFF543C08),
+    focusRing = Color(0xFF1F5FBF),
+    focusRingGlow = Color(0xFF1F5FBF),
+    onBackground = Color(0xFF122033),
+    onSurface = Color(0xFF122033),
+    onSurfaceVariant = Color(0xFF56657C),
+    outline = Color(0xFFC9D6E8),
+    chipBackground = Color(0xFFE3ECF8),
+    chipBackgroundFocused = Color(0xFFDCE9FA),
+    selectedRow = Color(0xFFDCE9FA),
+    buttonBackground = Color(0xFFE3ECF8),
+    insetBackground = Color(0xFFF5F8FE),
+    panelBackground = Color(0xFFEEF3FB),
+    sidePanelBackground = Color(0xFFF5F8FE),
+    loadingGradientCenter = Color(0xFFDCE6F5),
+    restStroke = Color(0x1F122033),
+    track = Color(0x1F122033),
+    loadingTrack = Color(0x1F122033),
+    logoBackdrop = Color(0x14122033),
+    ok = Color(0xFF1F6E8C),
+    errorText = Color(0xFFB03A2E),
+    offlinePill = Color(0xFF7C8798),
+    upcomingPill = Color(0xFF4E6485),
+    teamCrestRing = Color(0x44122033),
+    gridBackground = Color(0xFFEEF3FB),
+    gridLine = Color(0x33C9D6E8),
+    cellLive = Color(0xFFE3F0EF),
+    cellHighlight = Color(0xFFDCE9FA),
+    cellStroke = Color(0xFFC9D6E8),
+    sectionBackground = Color(0xFFE3ECF8),
+    logoSlot = Color(0xFFE3ECF8),
+)
+
+val EmeraldDarkPalette = DarkPalette.copy(
+    background = Color(0xFF06120D),
+    surface = Color(0xFF0B1B14),
+    surfaceVariant = Color(0xFF12271D),
+    cardBackground = Color(0xFF0D2018),
+    cardBackgroundFocused = Color(0xFF153224),
+    mutedText = Color(0xFF9FCBBA),
+    panelStroke = Color(0x2263D6A6),
+    gold = Color(0xFFEFCB6E),
+    goldDim = Color(0xFFB59A45),
+    onSurfaceVariant = Color(0xFFB9D6C9),
+    outline = Color(0xFF2C5545),
+    chipBackground = Color(0xFF10251C),
+    chipBackgroundFocused = Color(0xFF163125),
+    selectedRow = Color(0xFF123024),
+    buttonBackground = Color(0xFF153024),
+    insetBackground = Color(0xFF081710),
+    panelBackground = Color(0xFF0B1E16),
+    sidePanelBackground = Color(0xFF06120D),
+    overlayBackground = Color(0xF00A1A13),
+    overlayCard = Color(0xEE0A1A13),
+    loadingGradientCenter = Color(0xFF0E2A1D),
+    focusUnderlay = Color(0xE6030B07),
+    restStroke = Color(0x2263D6A6),
+    track = Color(0x3363D6A6),
+    loadingTrack = Color(0x2463D6A6),
+    logoBackdrop = Color(0x1463D6A6),
+    ok = Color(0xFF8FE0B4),
+    gridBackground = Color(0xFF07150F),
+    headerBackground = Color(0xFF0E2319),
+    gridLine = Color(0x22407A62),
+    cellIdle = Color(0xFF10241B),
+    cellLive = Color(0xFF1B3B2A),
+    cellHighlight = Color(0xFF1D4634),
+    cellStroke = Color(0x444A8C70),
+    sectionBackground = Color(0xFF0A1D15),
+    logoSlot = Color(0xFF183526),
+)
+
+val EmeraldLightPalette = LightPalette.copy(
+    background = Color(0xFFF0F6F2),
+    surfaceVariant = Color(0xFFF6FAF7),
+    cardBackgroundFocused = Color(0xFFD8EEDF),
+    mutedText = Color(0xFF53695D),
+    panelStroke = Color(0xFFC9DCD0),
+    gold = Color(0xFF6A5010),
+    goldDim = Color(0xFF513D0A),
+    focusRing = Color(0xFF1F7A4D),
+    focusRingGlow = Color(0xFF1F7A4D),
+    onBackground = Color(0xFF13231A),
+    onSurface = Color(0xFF13231A),
+    onSurfaceVariant = Color(0xFF566A5E),
+    outline = Color(0xFFC9DCD0),
+    chipBackground = Color(0xFFE2EEE6),
+    chipBackgroundFocused = Color(0xFFD8EEDF),
+    selectedRow = Color(0xFFD8EEDF),
+    buttonBackground = Color(0xFFE2EEE6),
+    insetBackground = Color(0xFFF6FAF7),
+    panelBackground = Color(0xFFF0F6F2),
+    sidePanelBackground = Color(0xFFF6FAF7),
+    loadingGradientCenter = Color(0xFFDCEBE2),
+    restStroke = Color(0x1F13231A),
+    track = Color(0x1F13231A),
+    loadingTrack = Color(0x1F13231A),
+    logoBackdrop = Color(0x1413231A),
+    errorText = Color(0xFFB03A2E),
+    offlinePill = Color(0xFF7D8A82),
+    upcomingPill = Color(0xFF4F6B5C),
+    teamCrestRing = Color(0x4413231A),
+    gridBackground = Color(0xFFF0F6F2),
+    gridLine = Color(0x33C9DCD0),
+    cellLive = Color(0xFFE3F2E8),
+    cellHighlight = Color(0xFFD8EEDF),
+    cellStroke = Color(0xFFC9DCD0),
+    sectionBackground = Color(0xFFE2EEE6),
+    logoSlot = Color(0xFFE2EEE6),
+)
+
+val SunsetDarkPalette = DarkPalette.copy(
+    background = Color(0xFF160B12),
+    surface = Color(0xFF21121B),
+    surfaceVariant = Color(0xFF2E1926),
+    cardBackground = Color(0xFF24131D),
+    cardBackgroundFocused = Color(0xFF38202F),
+    mutedText = Color(0xFFD0A8BC),
+    panelStroke = Color(0x22FF9E7A),
+    gold = Color(0xFFFFB36B),
+    goldDim = Color(0xFFC9824A),
+    focusRing = Color(0xFFFFC266),
+    focusRingGlow = Color(0xFFFFC266),
+    onSurfaceVariant = Color(0xFFE0C2D1),
+    outline = Color(0xFF5E3A4C),
+    chipBackground = Color(0xFF2A1722),
+    chipBackgroundFocused = Color(0xFF3A2230),
+    selectedRow = Color(0xFF331C2A),
+    buttonBackground = Color(0xFF38202F),
+    insetBackground = Color(0xFF1A0E16),
+    panelBackground = Color(0xFF22121C),
+    sidePanelBackground = Color(0xFF150A11),
+    overlayBackground = Color(0xF01A0D15),
+    overlayCard = Color(0xEE1A0D15),
+    loadingGradientCenter = Color(0xFF3A1B2C),
+    focusUnderlay = Color(0xE60A0508),
+    restStroke = Color(0x22FF9E7A),
+    track = Color(0x33FF9E7A),
+    loadingTrack = Color(0x24FF9E7A),
+    logoBackdrop = Color(0x14FF9E7A),
+    ok = Color(0xFF8ED9A8),
+    gridBackground = Color(0xFF190D14),
+    headerBackground = Color(0xFF2A1622),
+    gridLine = Color(0x224D2E40),
+    cellIdle = Color(0xFF261520),
+    cellLive = Color(0xFF332B22),
+    cellHighlight = Color(0xFF442639),
+    cellStroke = Color(0x445E3A4C),
+    sectionBackground = Color(0xFF1F1019),
+    logoSlot = Color(0xFF35202E),
+)
+
+val SunsetLightPalette = LightPalette.copy(
+    background = Color(0xFFFBF2EE),
+    surfaceVariant = Color(0xFFFDF7F4),
+    cardBackgroundFocused = Color(0xFFFAD9C8),
+    mutedText = Color(0xFF6D5A51),
+    panelStroke = Color(0xFFE6D3C8),
+    gold = Color(0xFF7A4A12),
+    goldDim = Color(0xFF5C360C),
+    focusRing = Color(0xFFB4541E),
+    focusRingGlow = Color(0xFFB4541E),
+    onBackground = Color(0xFF241812),
+    onSurface = Color(0xFF241812),
+    onSurfaceVariant = Color(0xFF6B5A52),
+    outline = Color(0xFFE6D3C8),
+    chipBackground = Color(0xFFF3E4DC),
+    chipBackgroundFocused = Color(0xFFFAD9C8),
+    selectedRow = Color(0xFFFAD9C8),
+    buttonBackground = Color(0xFFF3E4DC),
+    insetBackground = Color(0xFFFDF7F4),
+    panelBackground = Color(0xFFFBF2EE),
+    sidePanelBackground = Color(0xFFFDF7F4),
+    loadingGradientCenter = Color(0xFFF5E1D6),
+    restStroke = Color(0x1F241812),
+    track = Color(0x1F241812),
+    loadingTrack = Color(0x1F241812),
+    logoBackdrop = Color(0x14241812),
+    errorText = Color(0xFFB03A2E),
+    offlinePill = Color(0xFF8C7C74),
+    upcomingPill = Color(0xFF7A5C4E),
+    teamCrestRing = Color(0x44241812),
+    gridBackground = Color(0xFFFBF2EE),
+    gridLine = Color(0x33E6D3C8),
+    cellLive = Color(0xFFF0EBDF),
+    cellHighlight = Color(0xFFFAD9C8),
+    cellStroke = Color(0xFFE6D3C8),
+    sectionBackground = Color(0xFFF3E4DC),
+    logoSlot = Color(0xFFF3E4DC),
+)
+
+val MonoDarkPalette = DarkPalette.copy(
+    background = Color(0xFF0B0B0B),
+    surface = Color(0xFF161616),
+    surfaceVariant = Color(0xFF222222),
+    cardBackground = Color(0xFF141414),
+    cardBackgroundFocused = Color(0xFF262626),
+    mutedText = Color(0xFFABABAB),
+    gold = Color(0xFFE9E9E9),
+    goldDim = Color(0xFFA6A6A6),
+    focusRing = Color(0xFFFFFFFF),
+    focusRingGlow = Color(0xFFFFFFFF),
+    onSurfaceVariant = Color(0xFFC4C4C4),
+    outline = Color(0xFF454545),
+    chipBackground = Color(0xFF1E1E1E),
+    chipBackgroundFocused = Color(0xFF2A2A2A),
+    selectedRow = Color(0xFF252525),
+    buttonBackground = Color(0xFF262626),
+    insetBackground = Color(0xFF111111),
+    panelBackground = Color(0xFF181818),
+    sidePanelBackground = Color(0xFF0C0C0C),
+    overlayBackground = Color(0xF0181818),
+    overlayCard = Color(0xEE181818),
+    loadingGradientCenter = Color(0xFF1E1E1E),
+    focusUnderlay = Color(0xE6000000),
+    ok = Color(0xFF9CD3A6),
+    errorText = Color(0xFFFF9C94),
+    liveText = Color(0xFFFF9C94),
+    offlinePill = Color(0xFF6E6E6E),
+    upcomingPill = Color(0xFF555555),
+    gridBackground = Color(0xFF101010),
+    headerBackground = Color(0xFF1C1C1C),
+    gridLine = Color(0x224A4A4A),
+    cellIdle = Color(0xFF1A1A1A),
+    cellLive = Color(0xFF2A2A2A),
+    cellHighlight = Color(0xFF3A3A3A),
+    cellStroke = Color(0x445A5A5A),
+    sectionBackground = Color(0xFF151515),
+    logoSlot = Color(0xFF262626),
+)
+
+val MonoLightPalette = LightPalette.copy(
+    background = Color(0xFFF6F6F6),
+    surfaceVariant = Color(0xFFFAFAFA),
+    cardBackgroundFocused = Color(0xFFE4E4E4),
+    mutedText = Color(0xFF5C5C5C),
+    panelStroke = Color(0xFFD6D6D6),
+    gold = Color(0xFF262626),
+    goldDim = Color(0xFF141414),
+    focusRing = Color(0xFF141414),
+    focusRingGlow = Color(0xFF141414),
+    onBackground = Color(0xFF141414),
+    onSurface = Color(0xFF141414),
+    onSurfaceVariant = Color(0xFF5E5E5E),
+    outline = Color(0xFFD6D6D6),
+    chipBackground = Color(0xFFEAEAEA),
+    chipBackgroundFocused = Color(0xFFE4E4E4),
+    selectedRow = Color(0xFFE4E4E4),
+    buttonBackground = Color(0xFFEAEAEA),
+    insetBackground = Color(0xFFFAFAFA),
+    panelBackground = Color(0xFFF6F6F6),
+    sidePanelBackground = Color(0xFFFAFAFA),
+    loadingGradientCenter = Color(0xFFE8E8E8),
+    restStroke = Color(0x1F141414),
+    track = Color(0x1F141414),
+    loadingTrack = Color(0x1F141414),
+    logoBackdrop = Color(0x14141414),
+    liveRed = Color(0xFFB3261E),
+    error = Color(0xFFB3261E),
+    ok = Color(0xFF156D3C),
+    errorText = Color(0xFFA83A30),
+    liveText = Color(0xFFB3261E),
+    offlinePill = Color(0xFF828282),
+    upcomingPill = Color(0xFF5E5E5E),
+    teamCrestRing = Color(0x44141414),
+    gridBackground = Color(0xFFF6F6F6),
+    gridLine = Color(0x33D6D6D6),
+    cellLive = Color(0xFFEDEDED),
+    cellHighlight = Color(0xFFE4E4E4),
+    cellStroke = Color(0xFFD6D6D6),
+    sectionBackground = Color(0xFFEAEAEA),
+    logoSlot = Color(0xFFEAEAEA),
+)
+
+// The pre-1.1.49 top-level names remain as aliases to the dark palette so any
+// untouched call site still compiles. New code reads LocalTvPalette instead.
+val PremiumGold = DarkPalette.gold
+val PremiumGoldDim = DarkPalette.goldDim
+val LiveRed = DarkPalette.liveRed
+val FocusRingGlow = DarkPalette.focusRingGlow
+val CardBackground = DarkPalette.cardBackground
+val CardBackgroundFocused = DarkPalette.cardBackgroundFocused
+val MutedText = DarkPalette.mutedText
+val PanelStroke = DarkPalette.panelStroke
+
+/** The palette of the theme currently applied by [PremiumTvTheme]. */
+val LocalTvPalette = staticCompositionLocalOf { DarkPalette }
 
 private val TvTypography = Typography(
     headlineMedium = TextStyle(
@@ -90,11 +595,54 @@ private val TvTypography = Typography(
     ),
 )
 
+private fun TvPalette.colorScheme(): ColorScheme {
+    // Kotlin rejects named arguments on a function reference (::darkColorScheme),
+    // so each branch builds its scheme explicitly from the same palette fields.
+    return if (dark) {
+        darkColorScheme(
+            primary = gold,
+            onPrimary = onGold,
+            primaryContainer = goldDim,
+            onPrimaryContainer = onGold,
+            secondary = gold,
+            onSecondary = onGold,
+            background = background,
+            onBackground = onBackground,
+            surface = surface,
+            onSurface = onSurface,
+            surfaceVariant = surfaceVariant,
+            onSurfaceVariant = onSurfaceVariant,
+            outline = outline,
+            error = error,
+            onError = onGold,
+        )
+    } else {
+        lightColorScheme(
+            primary = gold,
+            onPrimary = onGold,
+            primaryContainer = goldDim,
+            onPrimaryContainer = onGold,
+            secondary = gold,
+            onSecondary = onGold,
+            background = background,
+            onBackground = onBackground,
+            surface = surface,
+            onSurface = onSurface,
+            surfaceVariant = surfaceVariant,
+            onSurfaceVariant = onSurfaceVariant,
+            outline = outline,
+            error = error,
+            onError = onGold,
+        )
+    }
+}
+
 @Composable
-fun PremiumTvTheme(content: @Composable () -> Unit) {
+fun PremiumTvTheme(palette: TvPalette = DarkPalette, content: @Composable () -> Unit) {
     MaterialTheme(
-        colorScheme = TvColors,
+        colorScheme = palette.colorScheme(),
         typography = TvTypography,
-        content = content,
-    )
+    ) {
+        CompositionLocalProvider(LocalTvPalette provides palette, content = content)
+    }
 }

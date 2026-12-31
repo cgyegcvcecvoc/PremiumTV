@@ -1504,29 +1504,6 @@ input:focus-visible,
   color: inherit;
   font-size: 14px;
 }
-/* ----------------------------------- 1.1.32: the temporary Christmas look
-   Date-gated from app.js (1 December – 6 January). Deep pine surfaces keep
-   the marquee voice: gold stays the brand, red reads as holly, green as
-   pine. Nothing here animates; the splash stays as still as 1.1.0 made it. */
-html.christmas {
-  --bg: color-mix(in srgb, var(--pt-bg) 78%, var(--pt-ok) 22%);
-  --bg-elevated: color-mix(in srgb, var(--pt-surface) 80%, var(--pt-ok) 20%);
-  --sidebar: color-mix(in srgb, var(--pt-nav) 90%, var(--pt-ok) 10%);
-  --live: var(--pt-live);
-}
-html.christmas .brand-mark {
-  background: linear-gradient(150deg, color-mix(in srgb, var(--pt-live) 80%, var(--pt-bg)), color-mix(in srgb, var(--pt-live) 55%, var(--pt-bg)));
-  color: var(--pt-paper);
-  box-shadow: 0 0 0 1px color-mix(in srgb, var(--pt-live) 50%, transparent), 0 0 12px color-mix(in srgb, var(--pt-live) 32%, transparent),
-    inset 0 1px 0 color-mix(in srgb, var(--pt-text) 25%, transparent);
-}
-html.christmas .splash-tag::after { content: "  ·  Season’s greetings"; color: var(--gold); }
-html.christmas #splash {
-  background: radial-gradient(1200px 700px at 50% -10%, color-mix(in srgb, var(--pt-live) 14%, transparent), transparent 60%),
-              radial-gradient(900px 600px at 50% 115%, color-mix(in srgb, var(--pt-ok) 16%, transparent), transparent 60%),
-              var(--bg);
-}
-
 /* One switch for the whole sheet, the same one the web player uses: with
    reduced motion requested, nothing eases, slides or spins — states land
    instantly. The targeted blocks above still add their static fallbacks

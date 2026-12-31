@@ -58,6 +58,7 @@ import androidx.compose.runtime.LaunchedEffect
 import kotlinx.coroutines.delay
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.key
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberUpdatedState
@@ -94,6 +95,7 @@ import com.premiumtv.app.data.channelRowKey
 import com.premiumtv.app.data.Programme
 import com.premiumtv.app.data.RefreshInfo
 import com.premiumtv.app.data.RefreshTrigger
+import com.premiumtv.app.data.WatchXpState
 import com.premiumtv.app.ui.LiveFeedStatus.Answering
 import com.premiumtv.app.ui.LiveFeedStatus.Checking
 import com.premiumtv.app.ui.LiveFeedStatus.Silent
@@ -106,6 +108,7 @@ import com.premiumtv.app.update.DiagnosticStatus
 import com.premiumtv.app.update.DiagnosticsReport
 import coil.compose.AsyncImage
 import coil.compose.AsyncImagePainter
+import coil.request.ImageRequest
 import java.text.SimpleDateFormat
 import java.util.Locale
 import java.util.TimeZone
@@ -191,7 +194,15 @@ internal fun HomeScreen(
     sleepTimerEndsAt: Long = 0L,
     onSetSleepTimer: (Int) -> Unit = {},
     onCancelSleepTimer: () -> Unit = {},
+    // 1.1.49 theme system: Settings → Themes edits these; AppRoot persists
+    // them and resolves the palette before recomposing the app.
+    themeMode: String = THEME_MODE_SYSTEM,
+    themeId: String = DEFAULT_THEME_ID,
+    xpState: WatchXpState = WatchXpState(),
+    onThemeModeChange: (String) -> Unit = {},
+    onChooseTheme: (TvTheme) -> Boolean = { true },
 ) {
+    val palette = LocalTvPalette.current
     // Back leaves the Guide or Settings for Channels before it leaves the app,
     // the way a cable box's Back/Exit closes its guide. One ladder, two ways in:
     // the dispatcher (a gesture, or a Back that arrives with nothing focused)
@@ -200,8 +211,15 @@ internal fun HomeScreen(
     // focused control takes the Back key first and Compose spends it clearing
     // focus, so a lone BackHandler only left the tab on the second press (the
     // same defect PlayerScreen fixes for the player's controls).
+    var themesOpen by rememberSaveable { mutableStateOf(false) }
+    LaunchedEffect(tab) { if (tab != HomeTab.Settings) themesOpen = false }
+    // Back closes the Themes screen to Settings before it leaves the tab.
     fun handleTabBack() {
-        onTabChange(HomeTab.Channels)
+        if (tab == HomeTab.Settings && themesOpen) {
+            themesOpen = false
+        } else {
+            onTabChange(HomeTab.Channels)
+        }
     }
     val tabBackEnabled = tab != HomeTab.Channels && !playerDocked
     BackHandler(enabled = tabBackEnabled) { handleTabBack() }
@@ -301,7 +319,7 @@ internal fun HomeScreen(
                 Text(
                     text = "PremiumTV",
                     style = MaterialTheme.typography.headlineSmall,
-                    color = PremiumGold,
+                    color = palette.gold,
                     fontWeight = FontWeight.Bold,
                 )
                 Spacer(modifier = Modifier.width(10.dp))
@@ -310,7 +328,7 @@ internal fun HomeScreen(
                 Text(
                     text = viewerName,
                     style = MaterialTheme.typography.labelMedium,
-                    color = MutedText,
+                    color = palette.mutedText,
                     maxLines = 1,
                     overflow = TextOverflow.Ellipsis,
                     modifier = Modifier.widthIn(max = 100.dp),
@@ -323,7 +341,7 @@ internal fun HomeScreen(
                         else -> "${library.channels.size} channels · ${library.programmes.size} with guide"
                     },
                     style = MaterialTheme.typography.labelMedium,
-                    color = if (library.guideLoading) PremiumGold else MutedText,
+                    color = if (library.guideLoading) palette.gold else palette.mutedText,
                     maxLines = 1,
                     overflow = TextOverflow.Ellipsis,
                     textAlign = TextAlign.End,
@@ -424,6 +442,13 @@ internal fun HomeScreen(
                 localLabel = localLabel,
                 localMarkets = localMarkets,
                 onEditLocalChannels = onEditLocalChannels,
+                themesOpen = themesOpen,
+                onThemesOpenChange = { themesOpen = it },
+                themeMode = themeMode,
+                themeId = themeId,
+                xpState = xpState,
+                onThemeModeChange = onThemeModeChange,
+                onChooseTheme = onChooseTheme,
             )
         }
     }
@@ -776,6 +801,7 @@ private fun CategoryRail(
     onCycleSort: () -> Unit,
     modifier: Modifier = Modifier,
 ) {
+    val palette = LocalTvPalette.current
     // 1.1.43: backup feeds are servers of their primary, not rows of their own.
     val byGroup = remember(library.channels) { primaryChannels(library.channels).groupBy { it.group } }
     val categories = remember(library.groups, sort) { sort.sort(library.groups) }
@@ -789,7 +815,7 @@ private fun CategoryRail(
             Text(
                 text = "CATEGORIES",
                 style = MaterialTheme.typography.labelSmall,
-                color = MutedText,
+                color = palette.mutedText,
                 fontWeight = FontWeight.Bold,
                 letterSpacing = 1.2.sp,
                 modifier = Modifier.weight(1f),
@@ -855,13 +881,18 @@ private fun CategoryRail(
             items(items = categories, key = { it.name }) { group ->
                 val channels = byGroup[group.name].orEmpty()
                 if (channels.isNotEmpty()) {
-                    CategoryListRow(
-                        name = group.name,
-                        count = channels.size,
-                        icon = placeholderIconFor(group.name),
-                        selected = selected == group.name,
-                        onClick = { onSelect(group.name) },
-                    )
+                    // 1.1.49: keyed row + remembered callback, so a focus move
+                    // does not rebuild the rail or re-measure its items.
+                    key(group.name) {
+                        val onRowClick = remember(group.name, onSelect) { { onSelect(group.name) } }
+                        CategoryListRow(
+                            name = group.name,
+                            count = channels.size,
+                            icon = placeholderIconFor(group.name),
+                            selected = selected == group.name,
+                            onClick = onRowClick,
+                        )
+                    }
                 }
             }
         }
@@ -878,6 +909,7 @@ private fun CategoryListRow(
     glyph: String? = null,
     selected: Boolean = false,
 ) {
+    val palette = LocalTvPalette.current
     var focused by remember { mutableStateOf(false) }
     Surface(
         modifier = Modifier
@@ -887,9 +919,9 @@ private fun CategoryListRow(
             .focusOutline(focused, RoundedCornerShape(12.dp)),
         shape = RoundedCornerShape(12.dp),
         color = when {
-            focused -> CardBackgroundFocused
-            selected -> Color(0xFF19222E)
-            else -> CardBackground
+            focused -> palette.cardBackgroundFocused
+            selected -> palette.selectedRow
+            else -> palette.cardBackground
         },
     ) {
         Row(
@@ -900,7 +932,7 @@ private fun CategoryListRow(
                 Icon(
                     imageVector = icon,
                     contentDescription = null,
-                    tint = if (selected || focused) FocusRing else PremiumGold,
+                    tint = if (selected || focused) palette.focusRing else palette.gold,
                     modifier = Modifier.size(22.dp),
                 )
                 Spacer(modifier = Modifier.width(10.dp))
@@ -908,7 +940,7 @@ private fun CategoryListRow(
             if (glyph != null) {
                 Text(
                     text = glyph,
-                    color = if (selected || focused) FocusRing else PremiumGold,
+                    color = if (selected || focused) palette.focusRing else palette.gold,
                     fontWeight = FontWeight.Bold,
                     fontSize = 16.sp,
                 )
@@ -917,7 +949,7 @@ private fun CategoryListRow(
             Text(
                 text = name,
                 style = MaterialTheme.typography.bodyMedium,
-                color = Color.White,
+                color = palette.onSurface,
                 fontWeight = if (selected) FontWeight.Bold else FontWeight.SemiBold,
                 maxLines = 1,
                 overflow = TextOverflow.Ellipsis,
@@ -928,12 +960,12 @@ private fun CategoryListRow(
             Text(
                 text = count.toString(),
                 style = MaterialTheme.typography.labelSmall,
-                color = if (selected) FocusRing else MutedText,
+                color = if (selected) palette.focusRing else palette.mutedText,
             )
             Spacer(modifier = Modifier.width(6.dp))
             Text(
                 text = "❯",
-                color = if (focused) FocusRing else MutedText,
+                color = if (focused) palette.focusRing else palette.mutedText,
                 fontWeight = FontWeight.Bold,
                 fontSize = 12.sp,
             )
@@ -949,6 +981,7 @@ private fun PaneHeader(
     actionLabel: String,
     onAction: () -> Unit,
 ) {
+    val palette = LocalTvPalette.current
     Row(
         modifier = Modifier
             .fillMaxWidth()
@@ -959,7 +992,7 @@ private fun PaneHeader(
             Text(
                 text = title,
                 style = MaterialTheme.typography.titleMedium,
-                color = Color.White,
+                color = palette.onSurface,
                 fontWeight = FontWeight.SemiBold,
                 maxLines = 1,
                 overflow = TextOverflow.Ellipsis,
@@ -967,7 +1000,7 @@ private fun PaneHeader(
             Text(
                 text = subtitle,
                 style = MaterialTheme.typography.labelSmall,
-                color = MutedText,
+                color = palette.mutedText,
             )
         }
         Spacer(modifier = Modifier.width(12.dp))
@@ -978,6 +1011,7 @@ private fun PaneHeader(
 /** One small, focusable chip used for sort controls. Amber ring when focused. */
 @Composable
 private fun MiniAction(label: String, onClick: () -> Unit) {
+    val palette = LocalTvPalette.current
     var focused by remember { mutableStateOf(false) }
     Surface(
         modifier = Modifier
@@ -985,12 +1019,12 @@ private fun MiniAction(label: String, onClick: () -> Unit) {
             .focusOutline(focused, RoundedCornerShape(14.dp), restColor = Color.Transparent)
             .tvClickable(onClick),
         shape = RoundedCornerShape(14.dp),
-        color = if (focused) Color(0xFF243040) else Color(0xFF151C26),
+        color = if (focused) palette.chipBackgroundFocused else palette.chipBackground,
     ) {
         Text(
             text = label,
             style = MaterialTheme.typography.labelSmall,
-            color = if (focused) FocusRing else MutedText,
+            color = if (focused) palette.focusRing else palette.mutedText,
             fontWeight = FontWeight.SemiBold,
             modifier = Modifier.padding(horizontal = 10.dp, vertical = 6.dp),
         )
@@ -1030,19 +1064,31 @@ private fun ChannelGrid(
             // de-duplication that guarantees it is unique (data/LibrarySanitize.kt).
             key = { channelRowKey(it) },
         ) { channel ->
-            val current = nowPlaying(programmes[channel.id].orEmpty(), now)
-            val event = liveIndex[channel.url]
-            ChannelCard(
-                channel = channel,
-                isFavorite = channel.url in favoriteUrls,
-                onToggleFavorite = { onToggleFavorite(channel) },
-                subtitle = when {
-                    current != null -> current.title
+            // 1.1.49 TV smoothness: each card keeps its own identity and its
+            // callbacks are remembered per channel, so a focus move in the grid
+            // does not rebuild or re-measure the rest of the list.
+            key(channelRowKey(channel)) {
+                val listing = remember(channel, programmes[channel.id], now) {
+                    nowPlaying(programmes[channel.id].orEmpty(), now)
+                }
+                val event = liveIndex[channel.url]
+                val subtitle = when {
+                    listing != null -> listing.title
                     event != null -> "LIVE · ${event.sport}"
                     else -> "No listing published"
-                },
-                onClick = { onSelect(channel) },
-            )
+                }
+                val onCardClick = remember(channel, onSelect) { { onSelect(channel) } }
+                val onCardFavorite = remember(channel, onToggleFavorite) {
+                    { onToggleFavorite(channel) }
+                }
+                ChannelCard(
+                    channel = channel,
+                    isFavorite = channel.url in favoriteUrls,
+                    onToggleFavorite = onCardFavorite,
+                    subtitle = subtitle,
+                    onClick = onCardClick,
+                )
+            }
         }
     }
 }
@@ -1062,6 +1108,7 @@ private fun ChannelSearchField(
     onEditingChanged: (Boolean) -> Unit,
     modifier: Modifier = Modifier,
 ) {
+    val palette = LocalTvPalette.current
     var focused by remember { mutableStateOf(false) }
     var editing by remember { mutableStateOf(false) }
     val keyboard = LocalSoftwareKeyboardController.current
@@ -1104,7 +1151,7 @@ private fun ChannelSearchField(
             .then(if (editing) Modifier else Modifier.tvClickable { changeEditing(true) })
             .focusOutline(focused, RoundedCornerShape(24.dp)),
         shape = RoundedCornerShape(24.dp),
-        color = if (focused) CardBackgroundFocused else CardBackground,
+        color = if (focused) palette.cardBackgroundFocused else palette.cardBackground,
     ) {
         Row(
             modifier = Modifier
@@ -1115,7 +1162,7 @@ private fun ChannelSearchField(
             Icon(
                 imageVector = Icons.Filled.Search,
                 contentDescription = null,
-                tint = if (focused) FocusRing else MutedText,
+                tint = if (focused) palette.focusRing else palette.mutedText,
                 modifier = Modifier.size(20.dp),
             )
             Spacer(modifier = Modifier.width(10.dp))
@@ -1124,7 +1171,7 @@ private fun ChannelSearchField(
                     Text(
                         text = if (editing) "Type to search…" else "Search · remote digits tune",
                         style = MaterialTheme.typography.bodyMedium,
-                        color = MutedText,
+                        color = palette.mutedText,
                     )
                 }
                 if (editing) {
@@ -1132,8 +1179,8 @@ private fun ChannelSearchField(
                         value = query,
                         onValueChange = onQueryChange,
                         singleLine = true,
-                        textStyle = MaterialTheme.typography.bodyMedium.copy(color = Color.White),
-                        cursorBrush = SolidColor(PremiumGold),
+                        textStyle = MaterialTheme.typography.bodyMedium.copy(color = palette.onSurface),
+                        cursorBrush = SolidColor(palette.gold),
                         keyboardOptions = KeyboardOptions(imeAction = ImeAction.Search),
                         keyboardActions = KeyboardActions(
                             onSearch = { closeEditing() },
@@ -1146,7 +1193,7 @@ private fun ChannelSearchField(
                     Text(
                         text = query,
                         style = MaterialTheme.typography.bodyMedium,
-                        color = Color.White,
+                        color = palette.onSurface,
                         maxLines = 1,
                         overflow = TextOverflow.Ellipsis,
                     )
@@ -1164,7 +1211,7 @@ private fun ChannelSearchField(
                     Icon(
                         imageVector = Icons.Filled.Clear,
                         contentDescription = "Clear search",
-                        tint = MutedText,
+                        tint = palette.mutedText,
                         modifier = Modifier.size(18.dp),
                     )
                 }
@@ -1191,6 +1238,8 @@ private fun EventsScreen(
     // offers that part of the world's zones next to the device's own.
     marketLongitude: Double? = null,
 ) {
+    val palette = LocalTvPalette.current
+    val resumed by rememberLifecycleResumed()
     // Which clock this screen's kickoff times are read in (data/LiveClock.kt).
     // The device's own zone unless the viewer picked another one; the pick is
     // stored on the device only.
@@ -1223,7 +1272,9 @@ private fun EventsScreen(
     // A one-second clock is only needed while a card shows a kickoff countdown
     // (inside the hour). Otherwise the tab ticked 60 times a minute and rebuilt
     // its whole sorted section list for nothing.
-    LaunchedEffect(sections) {
+    // 1.1.49: the countdown clock only ticks while the app is RESUMED.
+    LaunchedEffect(sections, resumed) {
+        if (!resumed) return@LaunchedEffect
         while (isActive) {
             val clock = System.currentTimeMillis() / 1000L
             now = clock
@@ -1262,7 +1313,7 @@ private fun EventsScreen(
                     Text(
                         text = "Live & upcoming games",
                         style = MaterialTheme.typography.titleMedium,
-                        color = Color.White,
+                        color = palette.onSurface,
                         fontWeight = FontWeight.SemiBold,
                     )
                     Text(
@@ -1274,7 +1325,7 @@ private fun EventsScreen(
                                 "a game with more than one stream switches servers by itself"
                         },
                         style = MaterialTheme.typography.labelSmall,
-                        color = if (probeRunning) PremiumGold else MutedText,
+                        color = if (probeRunning) palette.gold else palette.mutedText,
                     )
                 }
                 Spacer(modifier = Modifier.width(12.dp))
@@ -1310,21 +1361,21 @@ private fun EventsScreen(
                     Icon(
                         imageVector = placeholderIconFor(section.sport),
                         contentDescription = null,
-                        tint = PremiumGold,
+                        tint = palette.gold,
                         modifier = Modifier.size(22.dp),
                     )
                     Spacer(modifier = Modifier.width(10.dp))
                     Text(
                         text = section.sport,
                         style = MaterialTheme.typography.titleMedium,
-                        color = Color.White,
+                        color = palette.onSurface,
                         fontWeight = FontWeight.SemiBold,
                     )
                     Spacer(modifier = Modifier.width(10.dp))
                     Text(
                         text = section.events.size.toString(),
                         style = MaterialTheme.typography.labelMedium,
-                        color = MutedText,
+                        color = palette.mutedText,
                     )
                 }
                 LazyRow(
@@ -1363,6 +1414,7 @@ private fun EventCard(
     clockZone: String = "",
     onClick: () -> Unit,
 ) {
+    val palette = LocalTvPalette.current
     val teams = remember(event.title) { teamsOf(event.title) }
     val kickoffUtc = event.kickoffUtc
     val upcoming = kickoffUtc != null && kickoffUtc > now
@@ -1385,7 +1437,7 @@ private fun EventCard(
             .tvClickable(onClick)
             .focusOutline(focused, RoundedCornerShape(12.dp)),
         shape = RoundedCornerShape(12.dp),
-        color = if (focused) CardBackgroundFocused else CardBackground,
+        color = if (focused) palette.cardBackgroundFocused else palette.cardBackground,
     ) {
         Column(
             modifier = Modifier
@@ -1396,11 +1448,11 @@ private fun EventCard(
                 // A refused fixture keeps its place on the tab (1.1.43).
                 val offline = event.servers.isEmpty()
                 val (pillColor, pillText) = when {
-                    offline -> Color(0xFF57626F) to "Stream offline"
-                    status == Answering -> LiveRed to "LIVE"
-                    upcoming -> Color(0xFF3E5066) to "Not live yet"
-                    status == Silent -> Color(0xFF57626F) to "NO SIGNAL"
-                    else -> PremiumGoldDim to "CHECKING"
+                    offline -> palette.offlinePill to "Stream offline"
+                    status == Answering -> palette.liveRed to "LIVE"
+                    upcoming -> palette.upcomingPill to "Not live yet"
+                    status == Silent -> palette.offlinePill to "NO SIGNAL"
+                    else -> palette.goldDim to "CHECKING"
                 }
                 Box(
                     modifier = Modifier
@@ -1410,7 +1462,7 @@ private fun EventCard(
                     Text(
                         text = pillText,
                         style = MaterialTheme.typography.labelSmall,
-                        color = Color.White,
+                        color = palette.onAccent,
                         fontWeight = FontWeight.Bold,
                         letterSpacing = 0.8.sp,
                     )
@@ -1419,7 +1471,7 @@ private fun EventCard(
                 Text(
                     text = event.sport,
                     style = MaterialTheme.typography.labelSmall,
-                    color = MutedText,
+                    color = palette.mutedText,
                     maxLines = 1,
                     overflow = TextOverflow.Ellipsis,
                 )
@@ -1431,7 +1483,7 @@ private fun EventCard(
                 Text(
                     text = "vs",
                     style = MaterialTheme.typography.labelSmall,
-                    color = MutedText,
+                    color = palette.mutedText,
                     modifier = Modifier.padding(start = 44.dp),
                 )
                 Spacer(modifier = Modifier.height(2.dp))
@@ -1440,7 +1492,7 @@ private fun EventCard(
                 Text(
                     text = event.title,
                     style = MaterialTheme.typography.titleSmall,
-                    color = Color.White,
+                    color = palette.onSurface,
                     maxLines = 2,
                     overflow = TextOverflow.Ellipsis,
                     modifier = Modifier.weight(1f),
@@ -1451,13 +1503,13 @@ private fun EventCard(
                 Text(
                     text = "Kickoff in ${countdownText(secondsLeft ?: 0)}",
                     style = MaterialTheme.typography.labelSmall,
-                    color = PremiumGold,
+                    color = palette.gold,
                     fontWeight = FontWeight.SemiBold,
                 )
                 Text(
                     text = "Starts ${kickoffTime(event.kickoffUtc ?: 0L, clockZone)}",
                     style = MaterialTheme.typography.labelSmall,
-                    color = MutedText,
+                    color = palette.mutedText,
                 )
             } else {
                 Spacer(modifier = Modifier.weight(1f))
@@ -1466,7 +1518,7 @@ private fun EventCard(
                 Icon(
                     imageVector = Icons.Filled.PlayArrow,
                     contentDescription = null,
-                    tint = if (event.servers.isEmpty()) MutedText else PremiumGold,
+                    tint = if (event.servers.isEmpty()) palette.mutedText else palette.gold,
                     modifier = Modifier.size(14.dp),
                 )
                 Spacer(modifier = Modifier.width(6.dp))
@@ -1477,7 +1529,7 @@ private fun EventCard(
                         else -> "1 stream"
                     },
                     style = MaterialTheme.typography.labelSmall,
-                    color = MutedText,
+                    color = palette.mutedText,
                     maxLines = 1,
                 )
             }
@@ -1488,13 +1540,14 @@ private fun EventCard(
 /** One team line of an event card: its crest and its name. */
 @Composable
 private fun EventTeamRow(name: String, logoUrl: String?) {
+    val palette = LocalTvPalette.current
     Row(verticalAlignment = Alignment.CenterVertically) {
         TeamLogo(name = name, logoUrl = logoUrl, size = 34.dp)
         Spacer(modifier = Modifier.width(10.dp))
         Text(
             text = name,
             style = MaterialTheme.typography.bodyMedium,
-            color = Color.White,
+            color = palette.onSurface,
             fontWeight = FontWeight.SemiBold,
             maxLines = 1,
             overflow = TextOverflow.Ellipsis,
@@ -1505,12 +1558,21 @@ private fun EventTeamRow(name: String, logoUrl: String?) {
 /** A team's official crest when the repository has one, the drawn badge otherwise. */
 @Composable
 private fun TeamLogo(name: String, logoUrl: String?, size: Dp = 32.dp) {
+    val context = LocalContext.current
     var failed by remember(name, logoUrl) { mutableStateOf(false) }
     Box(modifier = Modifier.size(size), contentAlignment = Alignment.Center) {
         TeamCrest(name = name, modifier = Modifier.fillMaxSize(), size = size)
         if (logoUrl != null && !failed) {
+            // 1.1.49: crests decode at a fixed 96 px instead of full resolution.
+            val request = remember(logoUrl, context) {
+                ImageRequest.Builder(context)
+                    .data(logoUrl)
+                    .size(96)
+                    .crossfade(false)
+                    .build()
+            }
             AsyncImage(
-                model = logoUrl,
+                model = request,
                 contentDescription = null,
                 contentScale = ContentScale.Fit,
                 modifier = Modifier.fillMaxSize(),
@@ -1532,6 +1594,7 @@ private fun GuideScreen(
     liveIndex: Map<String, LiveEvent>,
     onSelect: (Channel) -> Unit,
 ) {
+    val palette = LocalTvPalette.current
     if (library.guideLoading) {
         CenteredMessage("Channels are ready.\nLoading programme listings…")
         return
@@ -1598,7 +1661,7 @@ private fun GuideScreen(
             Text(
                 text = "What's on now · ${entries.size} channels with listings",
                 style = MaterialTheme.typography.titleMedium,
-                color = Color.White,
+                color = palette.onSurface,
                 modifier = Modifier.padding(bottom = 6.dp),
             )
         }
@@ -1624,6 +1687,7 @@ private fun GuideRow(
     now: Long,
     onClick: () -> Unit,
 ) {
+    val palette = LocalTvPalette.current
     var focused by remember { mutableStateOf(false) }
     val current = nowPlaying(programmes, now)
     val next = nextUp(programmes, now)
@@ -1634,9 +1698,9 @@ private fun GuideRow(
             .heightIn(min = 96.dp)
             .onFocusChanged { focused = it.isFocused }
             .tvClickable(onClick)
-            .focusOutline(focused, RoundedCornerShape(12.dp), restColor = Color(0x1AFFFFFF)),
+            .focusOutline(focused, RoundedCornerShape(12.dp), restColor = palette.restStroke),
         shape = RoundedCornerShape(12.dp),
-        color = if (focused) CardBackgroundFocused else CardBackground,
+        color = if (focused) palette.cardBackgroundFocused else palette.cardBackground,
     ) {
         Row(
             modifier = Modifier
@@ -1660,7 +1724,7 @@ private fun GuideRow(
                 Text(
                     text = channel.name,
                     style = MaterialTheme.typography.titleSmall,
-                    color = Color.White,
+                    color = palette.onSurface,
                     maxLines = 1,
                     overflow = TextOverflow.Ellipsis,
                 )
@@ -1669,13 +1733,13 @@ private fun GuideRow(
                     Row(verticalAlignment = Alignment.CenterVertically) {
                         Box(
                             modifier = Modifier
-                                .background(LiveRed, RoundedCornerShape(4.dp))
+                                .background(palette.liveRed, RoundedCornerShape(4.dp))
                                 .padding(horizontal = 6.dp, vertical = 2.dp),
                         ) {
                             Text(
                                 text = "NOW",
                                 style = MaterialTheme.typography.labelSmall,
-                                color = Color.White,
+                                color = palette.onAccent,
                                 fontWeight = FontWeight.Bold,
                                 letterSpacing = 0.6.sp,
                             )
@@ -1684,7 +1748,7 @@ private fun GuideRow(
                         Text(
                             text = current.title,
                             style = MaterialTheme.typography.bodyMedium,
-                            color = Color.White,
+                            color = palette.onSurface,
                             maxLines = 1,
                             overflow = TextOverflow.Ellipsis,
                             modifier = Modifier.weight(1f, fill = false),
@@ -1693,7 +1757,7 @@ private fun GuideRow(
                         Text(
                             text = formatRange(current.start, current.end),
                             style = MaterialTheme.typography.labelSmall,
-                            color = MutedText,
+                            color = palette.mutedText,
                         )
                     }
                     Spacer(modifier = Modifier.height(6.dp))
@@ -1702,7 +1766,7 @@ private fun GuideRow(
                     Text(
                         text = "Nothing listed at this hour",
                         style = MaterialTheme.typography.bodySmall,
-                        color = MutedText,
+                        color = palette.mutedText,
                     )
                 }
                 if (next != null) {
@@ -1711,14 +1775,14 @@ private fun GuideRow(
                         Text(
                             text = "NEXT",
                             style = MaterialTheme.typography.labelSmall,
-                            color = MutedText,
+                            color = palette.mutedText,
                             fontWeight = FontWeight.Bold,
                         )
                         Spacer(modifier = Modifier.width(8.dp))
                         Text(
                             text = "${formatClock(next.start)} · ${next.title}",
                             style = MaterialTheme.typography.bodySmall,
-                            color = MutedText,
+                            color = palette.mutedText,
                             maxLines = 1,
                             overflow = TextOverflow.Ellipsis,
                         )
@@ -1732,11 +1796,12 @@ private fun GuideRow(
 /** Small playbill-style plaque: the shipped version under the brand name. */
 @Composable
 private fun VersionPlaque(version: String) {
+    val palette = LocalTvPalette.current
     Box(
         modifier = Modifier
             .border(
                 width = 1.dp,
-                color = PremiumGoldDim,
+                color = palette.goldDim,
                 shape = RoundedCornerShape(6.dp),
             )
             .padding(horizontal = 8.dp, vertical = 3.dp),
@@ -1744,7 +1809,7 @@ private fun VersionPlaque(version: String) {
         Text(
             text = version,
             style = MaterialTheme.typography.labelSmall,
-            color = PremiumGoldDim,
+            color = palette.goldDim,
             fontWeight = FontWeight.SemiBold,
             letterSpacing = 0.8.sp,
             maxLines = 1,
@@ -1754,17 +1819,18 @@ private fun VersionPlaque(version: String) {
 
 @Composable
 private fun ProgressLine(fraction: Float) {
+    val palette = LocalTvPalette.current
     Box(
         modifier = Modifier
             .fillMaxWidth()
             .height(4.dp)
-            .background(Color(0x33FFFFFF), RoundedCornerShape(2.dp)),
+            .background(palette.track, RoundedCornerShape(2.dp)),
     ) {
         Box(
             modifier = Modifier
                 .fillMaxWidth(fraction.coerceIn(0f, 1f))
                 .height(4.dp)
-                .background(PremiumGold, RoundedCornerShape(2.dp)),
+                .background(palette.gold, RoundedCornerShape(2.dp)),
         )
     }
 }
@@ -1800,14 +1866,49 @@ private fun SettingsScreen(
     localLabel: String = "",
     localMarkets: List<String> = emptyList(),
     onEditLocalChannels: () -> Unit = {},
+    themesOpen: Boolean = false,
+    onThemesOpenChange: (Boolean) -> Unit = {},
+    themeMode: String = THEME_MODE_SYSTEM,
+    themeId: String = DEFAULT_THEME_ID,
+    xpState: WatchXpState = WatchXpState(),
+    onThemeModeChange: (String) -> Unit = {},
+    onChooseTheme: (TvTheme) -> Boolean = { true },
 ) {
+    val palette = LocalTvPalette.current
     val meta = library.meta
     var showDetails by rememberSaveable { mutableStateOf(false) }
+    // Restore the D-pad to the Themes row after ThemeScreen's Back; the row is
+    // the only focus target that left composition when Themes opened.
+    val themesFocus = remember { FocusRequester() }
+    var themesWereOpen by remember { mutableStateOf(false) }
+    LaunchedEffect(themesOpen) {
+        if (themesOpen) {
+            themesWereOpen = true
+        } else if (themesWereOpen) {
+            themesWereOpen = false
+            repeat(5) {
+                if (themesFocus.requestFocusSafely()) return@LaunchedEffect
+                delay(50L)
+            }
+        }
+    }
     val busy = refreshInfo.inProgress || library.guideLoading
     val guideLine = when {
         library.guideLoading -> "loading…"
         library.guideError != null -> "unavailable"
         else -> "${library.programmes.size} channels with guide"
+    }
+    // 1.1.49: the Themes screen replaces the Settings list until Back.
+    if (themesOpen) {
+        ThemeScreen(
+            mode = themeMode,
+            themeId = themeId,
+            xpState = xpState,
+            onModeChange = onThemeModeChange,
+            onChooseTheme = onChooseTheme,
+            onBack = { onThemesOpenChange(false) },
+        )
+        return
     }
 
     Column(
@@ -1822,8 +1923,8 @@ private fun SettingsScreen(
         Surface(
             modifier = Modifier.fillMaxWidth(),
             shape = RoundedCornerShape(16.dp),
-            color = CardBackground,
-            border = BorderStroke(1.dp, PremiumGoldDim.copy(alpha = 0.45f)),
+            color = palette.cardBackground,
+            border = BorderStroke(1.dp, palette.goldDim.copy(alpha = 0.45f)),
         ) {
             Column(modifier = Modifier.padding(horizontal = 20.dp, vertical = 16.dp)) {
                 Row(verticalAlignment = Alignment.CenterVertically) {
@@ -1831,21 +1932,21 @@ private fun SettingsScreen(
                         Text(
                             text = "PremiumTV",
                             style = MaterialTheme.typography.labelMedium,
-                            color = PremiumGoldDim,
+                            color = palette.goldDim,
                             fontWeight = FontWeight.Bold,
                             letterSpacing = 1.4.sp,
                         )
                         Text(
                             text = "Version ${BuildConfig.VERSION_NAME}",
                             style = MaterialTheme.typography.headlineSmall,
-                            color = Color.White,
+                            color = palette.onSurface,
                             fontWeight = FontWeight.Bold,
                         )
                     }
                     Text(
                         text = if (meta.libraryScope == "all") "GLOBAL LIBRARY" else "STABLE · USA",
                         style = MaterialTheme.typography.labelMedium,
-                        color = if (meta.libraryScope == "all") PremiumGold else MutedText,
+                        color = if (meta.libraryScope == "all") palette.gold else palette.mutedText,
                         fontWeight = FontWeight.Bold,
                         letterSpacing = 1.2.sp,
                     )
@@ -1860,7 +1961,7 @@ private fun SettingsScreen(
                 Text(
                     text = "Library built ${meta.generatedUtc.ifBlank { "unknown" }}",
                     style = MaterialTheme.typography.labelSmall,
-                    color = MutedText,
+                    color = palette.mutedText,
                 )
             }
         }
@@ -1917,9 +2018,9 @@ private fun SettingsScreen(
             text = statusLine,
             style = MaterialTheme.typography.bodySmall,
             color = when {
-                updateInfo.error != null -> Color(0xFFFF8A80)
-                refreshInfo.inProgress || diagnosticsRunning -> PremiumGold
-                else -> MutedText
+                updateInfo.error != null -> palette.errorText
+                refreshInfo.inProgress || diagnosticsRunning -> palette.gold
+                else -> palette.mutedText
             },
             maxLines = 2,
             overflow = TextOverflow.Ellipsis,
@@ -1951,8 +2052,8 @@ private fun SettingsScreen(
         Surface(
             modifier = Modifier.fillMaxWidth(),
             shape = RoundedCornerShape(14.dp),
-            color = CardBackground,
-            border = BorderStroke(1.dp, PanelStroke),
+            color = palette.cardBackground,
+            border = BorderStroke(1.dp, palette.panelStroke),
         ) {
             Column(modifier = Modifier.padding(horizontal = 18.dp, vertical = 12.dp)) {
                 Row(verticalAlignment = Alignment.CenterVertically) {
@@ -1960,7 +2061,7 @@ private fun SettingsScreen(
                         Text(
                             text = "Local channels",
                             style = MaterialTheme.typography.titleSmall,
-                            color = Color.White,
+                            color = palette.onSurface,
                             fontWeight = FontWeight.SemiBold,
                         )
                         Text(
@@ -1973,7 +2074,7 @@ private fun SettingsScreen(
                                     if (localMarkets.isNotEmpty()) " in ${localMarkets.joinToString(", ")}" else ""
                             },
                             style = MaterialTheme.typography.labelSmall,
-                            color = MutedText,
+                            color = palette.mutedText,
                         )
                     }
                     Spacer(modifier = Modifier.width(10.dp))
@@ -1988,10 +2089,16 @@ private fun SettingsScreen(
         Surface(
             modifier = Modifier.fillMaxWidth(),
             shape = RoundedCornerShape(14.dp),
-            color = CardBackground,
-            border = BorderStroke(1.dp, PanelStroke),
+            color = palette.cardBackground,
+            border = BorderStroke(1.dp, palette.panelStroke),
         ) {
             Column(modifier = Modifier.padding(horizontal = 18.dp, vertical = 10.dp)) {
+                CompactRow(
+                    "Themes",
+                    "${themeById(themeId).name} · ${themeModeLabel(themeMode)} · ${xpState.xp} XP",
+                    rowModifier = Modifier.focusRequester(themesFocus),
+                    onClick = { onThemesOpenChange(true) },
+                )
                 CompactRow("Newest stable release", updateInfo.latestStableVersion ?: "Not checked yet")
                 CompactRow(
                     "Last update check",
@@ -2042,7 +2149,7 @@ private fun SettingsScreen(
                     text = "Channels the player watched fail are hidden until the next refresh. " +
                         "Restore them to try again — a dead link may have come back.",
                     style = MaterialTheme.typography.labelSmall,
-                    color = MutedText,
+                    color = palette.mutedText,
                     modifier = Modifier.weight(1f),
                 )
                 Spacer(modifier = Modifier.width(12.dp))
@@ -2063,8 +2170,8 @@ private fun SettingsScreen(
             Surface(
                 modifier = Modifier.fillMaxWidth(),
                 shape = RoundedCornerShape(14.dp),
-                color = Color(0xFF0E141B),
-                border = BorderStroke(1.dp, PanelStroke),
+                color = palette.insetBackground,
+                border = BorderStroke(1.dp, palette.panelStroke),
             ) {
                 Column(modifier = Modifier.padding(horizontal = 18.dp, vertical = 10.dp)) {
                     CompactRow("Source playlist", meta.playlist.ifBlank { "unknown" })
@@ -2088,23 +2195,24 @@ private fun SettingsScreen(
                 "downloads use GitHub only; the bug check stays on this device. " +
                 "PremiumTV ${BuildConfig.VERSION_NAME} — publicly listed streams only.",
             style = MaterialTheme.typography.labelSmall,
-            color = MutedText,
+            color = palette.mutedText,
         )
     }
 }
 
 @Composable
 private fun CompactStat(label: String, value: String, modifier: Modifier = Modifier) {
+    val palette = LocalTvPalette.current
     Column(modifier = modifier.padding(end = 8.dp)) {
         Text(
             text = label,
             style = MaterialTheme.typography.labelSmall,
-            color = MutedText,
+            color = palette.mutedText,
         )
         Text(
             text = value,
             style = MaterialTheme.typography.bodyMedium,
-            color = Color.White,
+            color = palette.onSurface,
             fontWeight = FontWeight.SemiBold,
             maxLines = 1,
             overflow = TextOverflow.Ellipsis,
@@ -2113,21 +2221,45 @@ private fun CompactStat(label: String, value: String, modifier: Modifier = Modif
 }
 
 @Composable
-private fun CompactRow(label: String, value: String) {
+private fun CompactRow(
+    label: String,
+    value: String,
+    rowModifier: Modifier = Modifier,
+    onClick: (() -> Unit)? = null,
+) {
+    val palette = LocalTvPalette.current
+    var focused by remember { mutableStateOf(false) }
     // Two columns fit a TV comfortably; on a narrow window the fixed 190 dp
     // label used to squeeze the value to a few characters. Stack instead.
-    BoxWithConstraints(modifier = Modifier.fillMaxWidth().padding(vertical = 4.dp)) {
+    // 1.1.49: a row with onClick is a focusable Settings entry (Themes), on
+    // the same two-column pattern as the read-only facts.
+    val modifier = if (onClick != null) {
+        rowModifier
+            .fillMaxWidth()
+            .padding(vertical = 2.dp)
+            .onFocusChanged { focused = it.isFocused }
+            .focusOutline(focused, RoundedCornerShape(10.dp), restColor = Color.Transparent)
+            .tvClickable(onClick)
+            .background(
+                if (focused) palette.cardBackgroundFocused else palette.cardBackground,
+                RoundedCornerShape(10.dp),
+            )
+            .padding(horizontal = 10.dp, vertical = 4.dp)
+    } else {
+        rowModifier.fillMaxWidth().padding(vertical = 4.dp)
+    }
+    BoxWithConstraints(modifier = modifier) {
         if (maxWidth < 420.dp) {
             Column {
                 Text(
                     text = label,
                     style = MaterialTheme.typography.labelMedium,
-                    color = MutedText,
+                    color = palette.mutedText,
                 )
                 Text(
                     text = value,
                     style = MaterialTheme.typography.bodySmall,
-                    color = Color.White,
+                    color = palette.onSurface,
                 )
             }
         } else {
@@ -2135,13 +2267,13 @@ private fun CompactRow(label: String, value: String) {
                 Text(
                     text = label,
                     style = MaterialTheme.typography.labelMedium,
-                    color = MutedText,
+                    color = palette.mutedText,
                     modifier = Modifier.width(190.dp),
                 )
                 Text(
                     text = value,
                     style = MaterialTheme.typography.bodySmall,
-                    color = Color.White,
+                    color = palette.onSurface,
                     modifier = Modifier.weight(1f),
                 )
             }
@@ -2162,24 +2294,25 @@ private fun CrashLogCard(
     crash: com.premiumtv.app.update.RecordedCrash,
     onClear: () -> Unit,
 ) {
+    val palette = LocalTvPalette.current
     Surface(
         modifier = Modifier.fillMaxWidth(),
         shape = RoundedCornerShape(14.dp),
-        color = CardBackground,
-        border = BorderStroke(1.dp, Color(0xFFFF8A80).copy(alpha = 0.55f)),
+        color = palette.cardBackground,
+        border = BorderStroke(1.dp, palette.errorText.copy(alpha = 0.55f)),
     ) {
         Column(modifier = Modifier.padding(horizontal = 18.dp, vertical = 12.dp)) {
             Text(
                 text = "Last crash",
                 style = MaterialTheme.typography.titleSmall,
-                color = Color(0xFFFF8A80),
+                color = palette.errorText,
                 fontWeight = FontWeight.Bold,
             )
             Spacer(modifier = Modifier.height(4.dp))
             Text(
                 text = crash.summary,
                 style = MaterialTheme.typography.bodySmall,
-                color = Color.White,
+                color = palette.onSurface,
             )
             val context = listOf(
                 crash.recordedAt,
@@ -2190,14 +2323,14 @@ private fun CrashLogCard(
                 Text(
                     text = context,
                     style = MaterialTheme.typography.labelSmall,
-                    color = MutedText,
+                    color = palette.mutedText,
                 )
             }
             crash.frames.take(6).forEach { frame ->
                 Text(
                     text = frame,
                     style = MaterialTheme.typography.labelSmall,
-                    color = MutedText,
+                    color = palette.mutedText,
                     maxLines = 1,
                     overflow = TextOverflow.Ellipsis,
                 )
@@ -2210,15 +2343,16 @@ private fun CrashLogCard(
 
 @Composable
 private fun DiagnosticsCard(report: DiagnosticsReport) {
+    val palette = LocalTvPalette.current
     val accent = when {
-        report.problemCount > 0 -> Color(0xFFFF8A80)
-        report.warningCount > 0 -> PremiumGold
-        else -> Color(0xFF7EDCA2)
+        report.problemCount > 0 -> palette.errorText
+        report.warningCount > 0 -> palette.gold
+        else -> palette.ok
     }
     Surface(
         modifier = Modifier.fillMaxWidth(),
         shape = RoundedCornerShape(14.dp),
-        color = CardBackground,
+        color = palette.cardBackground,
         border = BorderStroke(1.dp, accent.copy(alpha = 0.55f)),
     ) {
         Column(modifier = Modifier.padding(horizontal = 18.dp, vertical = 12.dp)) {
@@ -2233,15 +2367,15 @@ private fun DiagnosticsCard(report: DiagnosticsReport) {
                 Text(
                     text = "${report.okCount} ok · ${report.warningCount} warn · ${report.problemCount} fail",
                     style = MaterialTheme.typography.labelSmall,
-                    color = MutedText,
+                    color = palette.mutedText,
                 )
             }
             Spacer(modifier = Modifier.height(6.dp))
             for (check in report.checks) {
                 val color = when (check.status) {
-                    DiagnosticStatus.Ok -> Color(0xFF7EDCA2)
-                    DiagnosticStatus.Warning -> PremiumGold
-                    DiagnosticStatus.Problem -> Color(0xFFFF8A80)
+                    DiagnosticStatus.Ok -> palette.ok
+                    DiagnosticStatus.Warning -> palette.gold
+                    DiagnosticStatus.Problem -> palette.errorText
                 }
                 Row(
                     modifier = Modifier
@@ -2263,14 +2397,14 @@ private fun DiagnosticsCard(report: DiagnosticsReport) {
                     Text(
                         text = check.label,
                         style = MaterialTheme.typography.bodySmall,
-                        color = Color.White,
+                        color = palette.onSurface,
                         fontWeight = FontWeight.SemiBold,
                         modifier = Modifier.width(150.dp),
                     )
                     Text(
                         text = check.detail,
                         style = MaterialTheme.typography.bodySmall,
-                        color = MutedText,
+                        color = palette.mutedText,
                         modifier = Modifier.weight(1f),
                     )
                 }
@@ -2313,6 +2447,7 @@ private fun LiveClockRow(
     events: List<LiveEvent>,
     onChoose: (String) -> Unit,
 ) {
+    val palette = LocalTvPalette.current
     val nowMs = now * 1000L
     val zone = remember(choice, deviceZone) { LiveClock.resolveZone(choice, deviceZone) }
     val clock = remember(now, zone) { LiveClock.clockText(nowMs, zone) }
@@ -2352,7 +2487,7 @@ private fun LiveClockRow(
             modifier = Modifier
                 .size(8.dp)
                 .background(
-                    if (upcoming != null && upcoming.first - now in 0..3600) PremiumGold else MutedText,
+                    if (upcoming != null && upcoming.first - now in 0..3600) palette.gold else palette.mutedText,
                     RoundedCornerShape(50),
                 ),
         )
@@ -2362,7 +2497,7 @@ private fun LiveClockRow(
                 Text(
                     text = clock,
                     style = MaterialTheme.typography.titleSmall,
-                    color = Color.White,
+                    color = palette.onSurface,
                     fontWeight = FontWeight.Bold,
                 )
                 Spacer(modifier = Modifier.width(8.dp))
@@ -2370,7 +2505,7 @@ private fun LiveClockRow(
                     text = LiveClock.zoneLabel(zone) + " · " + offset +
                         if (delta.isNotEmpty()) " · $delta" else "",
                     style = MaterialTheme.typography.labelSmall,
-                    color = MutedText,
+                    color = palette.mutedText,
                 )
             }
             if (upcoming != null) {
@@ -2379,7 +2514,7 @@ private fun LiveClockRow(
                         LiveClock.countdownText(upcoming.first - now) + " · " +
                         LiveClock.kickoffStamp(upcoming.first * 1000L, choice, deviceZone),
                     style = MaterialTheme.typography.labelSmall,
-                    color = PremiumGold,
+                    color = palette.gold,
                     fontWeight = FontWeight.SemiBold,
                     maxLines = 1,
                     overflow = TextOverflow.Ellipsis,
@@ -2388,7 +2523,7 @@ private fun LiveClockRow(
             Text(
                 text = summary,
                 style = MaterialTheme.typography.labelSmall,
-                color = MutedText,
+                color = palette.mutedText,
                 maxLines = 2,
                 overflow = TextOverflow.Ellipsis,
             )
@@ -2399,7 +2534,7 @@ private fun LiveClockRow(
         Text(
             text = if (choice.isEmpty()) "Device clock" else LiveClock.zoneLabel(zone),
             style = MaterialTheme.typography.labelMedium,
-            color = Color.White,
+            color = palette.onSurface,
             maxLines = 1,
         )
         Spacer(modifier = Modifier.width(6.dp))

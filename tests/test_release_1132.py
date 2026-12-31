@@ -75,18 +75,27 @@ class Release1132Tests(unittest.TestCase):
                 continue
             self.assertTrue(gh.get("ref"), f"{source['name']} has no explicit github ref")
 
-    def test_the_christmas_look_is_present_and_gated(self):
-        for path, needle in (
-            ("web/src/app.js", "markChristmasSeason"),
-            ("macos/app/src/renderer/app.js", "markChristmasSeason"),
+    def test_no_christmas_code_remains(self):
+        # 1.1.49 removed the temporary seasonal look from every surface:
+        # no gate, no skin, no baubles, no ribbon and no tagline remain.
+        for path in (
+            "web/src/app.js",
+            "web/src/style.css",
+            "macos/app/src/renderer/app.js",
+            "macos/app/src/renderer/app.css",
+            "docs/index.html",
+            "docs/assets/style.css",
+            "hub/static/index.html",
+            "hub/static/assets/style.css",
+            "android/app/src/main/kotlin/com/premiumtv/app/ui/Components.kt",
+            "android/app/src/main/kotlin/com/premiumtv/app/ui/Theme.kt",
         ):
-            self.assertIn(needle, text(path))
-        self.assertIn("html.christmas", text("web/src/style.css"))
-        self.assertIn("html.christmas", text("macos/app/src/renderer/app.css"))
-        components = text("android/app/src/main/kotlin/com/premiumtv/app/ui/Components.kt")
-        self.assertIn("christmasSeason()", components)
-        theme = text("android/app/src/main/kotlin/com/premiumtv/app/ui/Theme.kt")
-        self.assertIn("fun christmasSeason()", theme)
+            with self.subTest(path=path):
+                body = text(path)
+                self.assertNotIn("christmas", body.lower())
+                self.assertNotIn("holiday-ribbon", body)
+                self.assertNotIn("Season’s greetings", body)
+                self.assertNotIn("Season's greetings", body)
 
 
 if __name__ == "__main__":

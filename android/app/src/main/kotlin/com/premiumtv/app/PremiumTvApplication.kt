@@ -1,6 +1,7 @@
 package com.premiumtv.app
 
 import android.app.Application
+import android.graphics.Bitmap
 import coil.ImageLoader
 import coil.ImageLoaderFactory
 import coil.disk.DiskCache
@@ -62,12 +63,16 @@ class PremiumTvApplication : Application(), ImageLoaderFactory {
             // Logos are decorative; avoiding per-card fades keeps focus and
             // scrolling animation work low on inexpensive TV hardware.
             .crossfade(false)
-            // A TV stick's heap is the scarce resource, and the default memory
-            // cache scales with it (largeHeap made that worse). 10% is enough
-            // to keep a grid of logos warm and leaves the guide and player room.
+            // 1.1.49: RGB_565 halves the bytes per logo pixel (16 bit, no
+            // alpha) — logos sit on an opaque card, so nothing is lost visually
+            // and the decoded footprint is much smaller on a TV stick.
+            .bitmapConfig(Bitmap.Config.RGB_565)
+            // A TV stick's heap is the scarce resource. A quarter of the
+            // available memory keeps a grid of logos warm while leaving the
+            // guide and player room.
             .memoryCache {
                 MemoryCache.Builder(app)
-                    .maxSizePercent(0.10)
+                    .maxSizePercent(0.25)
                     .build()
             }
             .diskCache {

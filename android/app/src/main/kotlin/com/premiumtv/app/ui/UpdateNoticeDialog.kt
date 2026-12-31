@@ -28,7 +28,6 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.focus.FocusRequester
 import androidx.compose.ui.focus.focusRequester
-import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.input.key.Key
 import androidx.compose.ui.input.key.KeyEventType
 import androidx.compose.ui.input.key.key
@@ -75,10 +74,12 @@ fun UpdateNoticeDialog(
     onUpdate: () -> Unit,
     onDismiss: () -> Unit,
 ) {
+    val palette = LocalTvPalette.current
+    val LiveRed = palette.liveRed
     val ended = notice.level == NoticeLevel.EndOfSupport
     val blocked = notice.level == NoticeLevel.Blocked
     val alarm = ended || blocked
-    val accent = if (alarm) LiveRed else PremiumGold
+    val accent = if (alarm) LiveRed else palette.gold
     // A dialog window is clipped by the screen, not scrolled by it: on a short
     // TV panel the buttons used to fall off the bottom edge, which left the
     // message with no way to act on it. The card is capped to the screen and
@@ -117,7 +118,7 @@ fun UpdateNoticeDialog(
                     .padding(16.dp)
                     .heightIn(max = (cardMaxHeight - 32.dp).coerceAtLeast(200.dp)),
                 shape = RoundedCornerShape(20.dp),
-                color = CardBackground,
+                color = palette.cardBackground,
                 border = BorderStroke(1.dp, accent.copy(alpha = 0.55f)),
             ) {
                 Column(
@@ -170,7 +171,7 @@ fun UpdateNoticeDialog(
                     Text(
                         text = notice.title,
                         style = MaterialTheme.typography.headlineSmall,
-                        color = Color.White,
+                        color = palette.onSurface,
                         fontWeight = FontWeight.Bold,
                     )
 
@@ -208,7 +209,7 @@ fun UpdateNoticeDialog(
                             Text(
                                 text = notice.message,
                                 style = MaterialTheme.typography.bodyMedium,
-                                color = Color(0xFFE6EBF2),
+                                color = palette.onSurface,
                                 lineHeight = 21.sp,
                             )
                         }
@@ -219,10 +220,10 @@ fun UpdateNoticeDialog(
                             Column(
                                 modifier = Modifier
                                     .fillMaxWidth()
-                                    .background(Color(0xFF1A222D), RoundedCornerShape(12.dp))
+                                    .background(palette.surfaceVariant, RoundedCornerShape(12.dp))
                                     .border(
                                         1.dp,
-                                        PanelStroke,
+                                        palette.panelStroke,
                                         RoundedCornerShape(12.dp),
                                     )
                                     .padding(14.dp),
@@ -230,7 +231,7 @@ fun UpdateNoticeDialog(
                                 Text(
                                     text = if (blocked) "WHAT REPLACES IT" else "THE SURPRISE",
                                     style = MaterialTheme.typography.labelSmall,
-                                    color = if (alarm) accent else PremiumGold,
+                                    color = if (alarm) accent else palette.gold,
                                     fontWeight = FontWeight.Bold,
                                     letterSpacing = 1.4.sp,
                                 )
@@ -238,7 +239,7 @@ fun UpdateNoticeDialog(
                                 Text(
                                     text = notice.surprise,
                                     style = MaterialTheme.typography.bodySmall,
-                                    color = Color(0xFFDCE4EE),
+                                    color = palette.onSurfaceVariant,
                                     lineHeight = 19.sp,
                                 )
                             }
@@ -254,7 +255,7 @@ fun UpdateNoticeDialog(
                         Text(
                             text = "D-pad up on the message for the rest",
                             style = MaterialTheme.typography.labelSmall,
-                            color = PremiumGoldDim,
+                            color = palette.goldDim,
                             textAlign = TextAlign.Center,
                             modifier = Modifier.fillMaxWidth(),
                         )
@@ -265,7 +266,7 @@ fun UpdateNoticeDialog(
                     Text(
                         text = notice.releasesUrl,
                         style = MaterialTheme.typography.bodySmall,
-                        color = PremiumGoldDim,
+                        color = palette.goldDim,
                     )
 
                     Spacer(modifier = Modifier.height(14.dp))
@@ -314,7 +315,7 @@ fun UpdateNoticeDialog(
                             else -> "Back dismisses for now; it returns every launch until you update."
                         },
                         style = MaterialTheme.typography.labelSmall,
-                        color = MutedText,
+                        color = palette.mutedText,
                         textAlign = TextAlign.Center,
                         modifier = Modifier.fillMaxWidth(),
                     )

@@ -66,19 +66,20 @@ fun TeamCrest(
     modifier: Modifier = Modifier,
     size: Dp = 34.dp,
 ) {
+    val palette = LocalTvPalette.current
     val (start, end) = remember(name) { teamColors(name) }
     Box(
         modifier = modifier
             .size(size)
             .clip(CircleShape)
             .background(Brush.linearGradient(listOf(start, end)))
-            .border(1.dp, Color(0x44FFFFFF), CircleShape),
+            .border(1.dp, palette.teamCrestRing, CircleShape),
         contentAlignment = Alignment.Center,
     ) {
         Text(
             text = teamInitials(name),
             style = MaterialTheme.typography.labelSmall,
-            color = Color.White,
+            color = palette.onAccent,
             fontWeight = FontWeight.Bold,
         )
     }

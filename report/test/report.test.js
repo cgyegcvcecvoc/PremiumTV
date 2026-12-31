@@ -29,6 +29,75 @@ function request(body, headers = {}) {
   });
 }
 
+/** A small in-memory stand-in for the D1 queue binding (env.DB). */
+function fakeD1() {
+  const rows = new Map();
+  const db = {
+    prepare(sql) {
+      const statement = {
+        sql,
+        args: [],
+        bind(...args) {
+          this.args = args;
+          return this;
+        },
+        async first() {
+          if (!sql.startsWith('SELECT COUNT(*) AS count FROM report_queue')) {
+            throw new Error(`unexpected first: ${sql}`);
+          }
+          const cutoff = statement.args[0];
+          return { count: [...rows.values()].filter((row) => row.last_seen >= cutoff).length };
+        },
+        async run() {
+          if (sql.startsWith('CREATE TABLE')) return { success: true, meta: { changes: 0 } };
+          if (sql.startsWith('INSERT OR IGNORE INTO report_queue')) {
+            const [fingerprint, payload, title, body, firstSeen, lastSeen] = statement.args;
+            if (rows.has(fingerprint)) return { success: true, meta: { changes: 0 } };
+            rows.set(fingerprint, { fingerprint, payload, title, body, sightings: 1, first_seen: firstSeen, last_seen: lastSeen });
+            return { success: true, meta: { changes: 1 } };
+          }
+          if (sql.startsWith('UPDATE report_queue')) {
+            const [payload, title, body, lastSeen, fingerprint] = statement.args;
+            const row = rows.get(fingerprint);
+            if (!row) return { success: true, meta: { changes: 0 } };
+            row.payload = payload;
+            row.title = title;
+            row.body = body;
+            row.sightings += 1;
+            row.last_seen = lastSeen;
+            return { success: true, meta: { changes: 1 } };
+          }
+          if (sql.startsWith('DELETE FROM report_queue')) {
+            const cutoff = statement.args[0];
+            let changes = 0;
+            for (const [key, row] of rows) {
+              if (row.last_seen < cutoff) {
+                rows.delete(key);
+                changes += 1;
+              }
+            }
+            return { success: true, meta: { changes } };
+          }
+          throw new Error(`unexpected run: ${sql}`);
+        },
+        async all() {
+          if (!sql.startsWith('SELECT fingerprint, title, body, payload')) {
+            throw new Error(`unexpected all: ${sql}`);
+          }
+          const [cutoff, limit, offset] = statement.args;
+          const results = [...rows.values()]
+            .filter((row) => row.last_seen >= cutoff)
+            .sort((a, b) => b.last_seen.localeCompare(a.last_seen))
+            .slice(offset, offset + limit);
+          return { results };
+        },
+      };
+      return statement;
+    },
+  };
+  return { DB: db, rows };
+}
+
 /** A small in-memory stand-in for the GitHub issues API. */
 function fakeGithub(issues = [], options = {}) {
   const calls = [];
@@ -178,4 +247,76 @@ test('an unconfigured service says so instead of failing silently', async () => 
   assert.equal(response.status, 503);
   const health = await worker.default.fetch(new Request('https://reports.test/healthz'), {});
   assert.equal((await health.json()).configured, false);
+});
+
+test('without a token reports queue in D1 and keep the issue block', async () => {
+  const worker = await load();
+  const queue = fakeD1();
+  const env = { DB: queue.DB, GITHUB_REPO: 'acme/app' };
+  const first = await worker.default.fetch(request(report), env);
+  const firstBody = await first.json();
+  assert.equal(first.status, 200);
+  assert.equal(firstBody.status, 'created');
+  assert.equal(firstBody.queued, true);
+  assert.equal(queue.rows.size, 1);
+
+  const again = await worker.default.fetch(
+    request({ ...report, url: 'http://23.237.104.106:8080/USA_BTN/index.m3u8?token=other' }),
+    env,
+  );
+  const againBody = await again.json();
+  assert.equal(againBody.status, 'duplicate');
+  assert.equal(queue.rows.size, 1);
+  assert.equal([...queue.rows.values()][0].sightings, 2);
+
+  const health = await worker.default.fetch(new Request('https://reports.test/healthz'), env);
+  const healthBody = await health.json();
+  assert.equal(healthBody.configured, true);
+  assert.equal(healthBody.mode, 'queue');
+
+  const pending = await worker.default.fetch(new Request('https://reports.test/queue'), env);
+  const pendingBody = await pending.json();
+  assert.equal(pendingBody.ok, true);
+  assert.equal(pendingBody.count, 1);
+  assert.equal(pendingBody.reports[0].channel, 'Big Ten Network');
+  assert.match(pendingBody.reports[0].title, /Big Ten Network/);
+  assert.match(pendingBody.reports[0].body, /premiumtv-fingerprint:/);
+  assert.match(pendingBody.reports[0].body, /"error":"The stream stopped after ten minutes"/);
+  assert.equal(pendingBody.reports[0].sightings, 2);
+  assert.equal(pendingBody.hasMore, false);
+});
+
+test('a queue write failure is an error, never a false duplicate', async () => {
+  const worker = await load();
+  const broken = {
+    prepare() {
+      return {
+        bind() { return this; },
+        async run() { throw new Error('D1 is unavailable'); },
+        async first() { return null; },
+        async all() { return { results: [] }; },
+      };
+    },
+  };
+  const response = await worker.default.fetch(request(report), { DB: broken, GITHUB_REPO: 'acme/app' });
+  const body = await response.json();
+  assert.equal(response.status, 502);
+  assert.equal(body.ok, false);
+  assert.notEqual(body.status, 'duplicate');
+});
+
+test('the queue can be paged so no report is starved', async () => {
+  const worker = await load();
+  const queue = fakeD1();
+  const env = { DB: queue.DB, GITHUB_REPO: 'acme/app' };
+  await worker.default.fetch(request(report), env);
+  await worker.default.fetch(request({ ...report, channel: 'WGAL', url: 'https://example.test/wgal.m3u8' }), env);
+  const page1 = await (await worker.default.fetch(new Request('https://reports.test/queue?limit=1&offset=0'), env)).json();
+  const page2 = await (await worker.default.fetch(new Request('https://reports.test/queue?limit=1&offset=1'), env)).json();
+  assert.equal(page1.total, 2);
+  assert.equal(page1.count, 1);
+  assert.equal(page1.hasMore, true);
+  assert.equal(page2.count, 1);
+  assert.equal(page2.hasMore, false);
+  assert.notEqual(page1.reports[0].fingerprint, page2.reports[0].fingerprint);
 });

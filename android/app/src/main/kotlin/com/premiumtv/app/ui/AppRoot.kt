@@ -1,5 +1,6 @@
 package com.premiumtv.app.ui
 
+import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Row
@@ -32,6 +33,9 @@ import com.premiumtv.app.data.LocalDirectory
 import com.premiumtv.app.data.LocalSelection
 import com.premiumtv.app.data.LoadState
 import com.premiumtv.app.data.readLocalChannelDirectory
+import com.premiumtv.app.data.WatchXpSession
+import com.premiumtv.app.data.WatchXpState
+import com.premiumtv.app.data.WatchXpStore
 import com.premiumtv.app.data.hiddenChannelCount
 import com.premiumtv.app.data.visibleChannels
 import kotlinx.coroutines.Dispatchers
@@ -40,6 +44,79 @@ import kotlinx.coroutines.withContext
 
 @Composable
 fun AppRoot(viewModel: TvViewModel = viewModel()) {
+    // 1.1.49: the theme and XP stores live at the root, so mode/theme changes
+    // repaint the whole app in one frame and XP earned in the player is kept
+    // in the same state Settings → Themes reads.
+    val appContext = LocalContext.current.applicationContext
+    val themeStore = remember(appContext) { ThemeStore(appContext) }
+    val xpStore = remember(appContext) { WatchXpStore(appContext) }
+    // The live session keeps the per-second remainder out of Compose state;
+    // only XP-awarded/day-rollover/unlock changes reach xpState below.
+    val xpSession = remember(xpStore) { WatchXpSession(xpStore) }
+    var themePrefs by remember { mutableStateOf(themeStore.load()) }
+    var xpState by remember { mutableStateOf(xpSession.state) }
+    val systemDark = isSystemInDarkTheme()
+    val palette = resolveTheme(
+        mode = themePrefs.mode,
+        systemDark = systemDark,
+        themeId = themePrefs.themeId,
+        unlockedIds = xpState.unlockedThemes,
+    )
+
+    // Pressing OK on a theme card: unlock exactly once when needed, then
+    // select it. False means the card should show "Need N more XP".
+    val chooseTheme: (TvTheme) -> Boolean = { theme ->
+        val result = xpSession.unlock(theme.id, theme.cost)
+        if (!result.unlocked) {
+            false
+        } else {
+            if (!result.alreadyOwned) {
+                xpState = result.state
+            }
+            themePrefs = themePrefs.copy(themeId = theme.id)
+            themeStore.saveThemeId(theme.id)
+            true
+        }
+    }
+    val changeThemeMode: (String) -> Unit = { mode ->
+        val normalized = normalizeThemeMode(mode)
+        themePrefs = themePrefs.copy(mode = normalized)
+        themeStore.saveMode(normalized)
+    }
+    // One second of continuous live playback: the session persists and returns
+    // a new state only when XP was awarded or the local day rolled over, so
+    // HomeScreen does not recompose every second while something plays.
+    val onWatchSecond: () -> Int = {
+        val (gained, durable) = xpSession.awardSecond(System.currentTimeMillis())
+        if (durable != null) {
+            xpState = durable
+        }
+        gained
+    }
+
+    PremiumTvTheme(palette = palette) {
+        AppRootContent(
+            viewModel = viewModel,
+            themeMode = themePrefs.mode,
+            themeId = themePrefs.themeId,
+            xpState = xpState,
+            onThemeModeChange = changeThemeMode,
+            onChooseTheme = chooseTheme,
+            onWatchSecond = onWatchSecond,
+        )
+    }
+}
+
+@Composable
+private fun AppRootContent(
+    viewModel: TvViewModel,
+    themeMode: String,
+    themeId: String,
+    xpState: WatchXpState,
+    onThemeModeChange: (String) -> Unit,
+    onChooseTheme: (TvTheme) -> Boolean,
+    onWatchSecond: () -> Int,
+) {
     val state by viewModel.state.collectAsState()
     val status by viewModel.status.collectAsState()
     val refreshInfo by viewModel.refreshInfo.collectAsState()
@@ -59,7 +136,11 @@ fun AppRoot(viewModel: TvViewModel = viewModel()) {
     // The guide's "now" has to move on its own; the listings are keyed to real
     // clock times, so a static value would leave yesterday's show on screen.
     var now by remember { mutableStateOf(System.currentTimeMillis() / 1000L) }
-    LaunchedEffect(Unit) {
+    val resumed by rememberLifecycleResumed()
+    // 1.1.49: the one-minute guide clock stops while the app is not RESUMED.
+    LaunchedEffect(resumed) {
+        if (!resumed) return@LaunchedEffect
+        now = System.currentTimeMillis() / 1000L
         while (true) {
             delay(60_000L)
             now = System.currentTimeMillis() / 1000L
@@ -330,6 +411,11 @@ fun AppRoot(viewModel: TvViewModel = viewModel()) {
                                 sleepTimerEndsAt = sleepTimerEndsAt,
                                 onSetSleepTimer = setSleepTimer,
                                 onCancelSleepTimer = cancelSleepTimer,
+                                themeMode = themeMode,
+                                themeId = themeId,
+                                xpState = xpState,
+                                onThemeModeChange = onThemeModeChange,
+                                onChooseTheme = onChooseTheme,
                             )
                         }
                     }
@@ -356,6 +442,7 @@ fun AppRoot(viewModel: TvViewModel = viewModel()) {
                             servers = selection.second,
                             programmes = current.library.programmes[channel.id].orEmpty(),
                             now = now,
+                            onWatchSecond = onWatchSecond,
                             expanded = !sidePlayer,
                             onExpand = { sidePlayer = false },
                             onMinimize = { sidePlayer = true },
