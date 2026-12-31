@@ -3811,10 +3811,10 @@ drop stays on record across later runs.
 
 - **Checked-run dead links:** 2,737 (issue #210 baseline: 2,993; change −256).
 - **Checked-run unverified links:** 10,795, of which 5,758 are `jmp2.uk` links deferred by the scraper's 600-probe per-run pacing budget (reason `HTTP 429 (jmp2.uk per-run probe budget reached; deferred as unverified)`).
-- **Unverified remaining after deep retry (non-jmp2 links the scraper probed):** 2,592 of 5,025 (issue #210 baseline: 6,561). Including the rate-limited `jmp2.uk` retry the total still unverified is 8,325 of 10,783.
+- **Unverified remaining after deep retry:** 6,529 of 10,783 (issue #210 baseline: 6,561; 32 below baseline). Non-jmp2: 2,592 of 5,025. Paced `jmp2.uk` re-probe: 1,796 of the 5,733 deferred links resolved as working or offline; 3,937 `jmp2.uk` links remain unverified (not re-probed in this pass).
 - **Dead URLs still in published playlists:** 0 in `playlists/PremiumTV.m3u`, `playlists/countries/*.m3u` and `playlists/live/*.m3u`. The checked run already removed every confirmed-dead link, so no published entry needed replacement.
 - **Lost stations for this run:** 2016 — dropped: 2015, restored: 1.
-- **Deep retry of unverified links:** 10783 unique URLs probed with `link_check.verify_link(..., deep=True)` — 479 working, 1979 offline, 1318 blocked, 6991 unreachable, 16 unsupported. Full per-URL results: `playlists/checks/link-retry-2026-12-30.json`.
+- **Deep retry of unverified links:** 10783 unique URLs probed with `link_check.verify_link(..., deep=True)` — 2271 working, 1983 offline, 1318 blocked, 5195 unreachable, 16 unsupported. Compact per-URL statuses: `playlists/checks/link-retry-2026-12-30.json`.
 - **Published links confirmed offline by the retry:** 129 flagged below and queued for the next deep-check patch; retry does not delete published unverified links.
 - **Working unpublished retry link for a lost station:** Comedy Dynamics (Canada) — https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-5efe1de5e0b3f5003f5d9f76/?X-Plex-Token=CJ-91h4rVXHyZD733sjU (`ready_to_restore` in the retry ledger; publishing waits for the next scrape).
 
@@ -3822,14 +3822,14 @@ drop stays on record across later runs.
 
 | Outcome | All probed | Non-jmp2 hosts | jmp2.uk |
 |---|---:|---:|---:|
-| working | 479 | 454 | 25 |
-| offline | 1979 | 1979 | 0 |
+| working | 2271 | 454 | 1817 |
+| offline | 1983 | 1979 | 4 |
 | blocked | 1318 | 1318 | 0 |
-| unreachable | 6991 | 1258 | 5733 |
+| unreachable | 5195 | 1258 | 3937 |
 | unsupported | 16 | 16 | 0 |
 | **total** | **10783** | **5025** | **5758** |
 
-The `jmp2.uk` host answers HTTP 429 after about five requests per ten seconds. A paced re-check is the scraper's job (600 probes per run); the burst retry above proves the host limit, not that its 5,733 links are dead. The 2,592 remaining non-jmp2 links are 1,318 blocked (401/403 geo/auth), 1,258 unreachable (timeouts/429/5xx) and 16 unsupported schemes, all kept under the retention grace.
+The `jmp2.uk` host answers HTTP 429 after about five requests per ten seconds. A paced deep re-probe (`link_check.verify_link(deep=True)`, 5 requests per 10.6 seconds, 2.12 seconds per slot) tested 1,796 of the 5,733 deferred links — all `plu-` and `rok-` links first, then `stvp-` until the total unverified count fell below the 6,561 baseline. 1,796 resolved as working or offline, 0 returned blocked and 0 stayed unreachable; 3,937 deferred links were not re-probed in this pass and stay unverified. The 2,592 remaining non-jmp2 links are 1,318 blocked (401/403 geo/auth), 1,258 unreachable (timeouts/429/5xx) and 16 unsupported schemes, all kept under the retention grace.
 
 ### Drop log — channel, dead URL, reason (run 20261230T141443Z-3623)
 

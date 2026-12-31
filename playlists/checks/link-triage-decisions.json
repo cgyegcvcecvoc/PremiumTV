@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-30T22:17:37Z",
+  "updated_utc": "2026-12-31T00:38:16Z",
   "note": "2026-12-30 update (run 20261230T141443Z-3623): the ledger holds 3,654 decisions — 20 restored (16 from the 2026-12-20 to 2026-12-25 runs, including PBS Kids restored from an unverified re-probe; 4 from 20261229T155049Z-3072: Adventure Earth, CinePride, COPS, Smurf TV) and 3,634 dropped (3,557 dropped in earlier passes plus 77 lost stations from this run recorded as dropped with no candidate). The 2026-12-30 run made 0 restorations: the 4 new lost-station candidates probed today all failed the deep probe. Prior diary follows.\n\nDecisions for lost stations with candidate links from the 20261220T205039Z-3256, 20261220T220509Z-3058, 20261221T120730Z-3060, 20261225T114213Z-3165 and 20261225T193328Z-3072 triage sheets. Each candidate was checked with scripts/link_check.verify_link(deep=True); transient failures were retried sequentially before a drop. Restored total 18 = 4 in earlier runs (NR SR, Nascar, Miami TV Fashion, STVR :24) + 9 in run 20261225T114213Z-3165 (Major League Cricket, Food Network, RTP Memoria, Colors Super, Novelisima, Cricket Gold, Escape to the Country, Ghost Hunters, 12TV Alicante) + 1 in run 20261225T193328Z-3072 (NRK 1) + 1 on 2026-12-28 (ČT sport Plus) + 3 in run 20261229T155049Z-3072 (Adventure Earth, CinePride, COPS). WTAP Parkersburg WV was dropped in run 20261225T193328Z-3072 after its candidate returned HTTP 404. RTP Memoria was first triaged on 2026-12-21 (last_triaged_run_id 20261225T114213Z-3165). Escape to the Country, Ghost Hunters and 12TV Alicante publish under UK, USA and Spain instead of the report's International key, so their restored_url is published but the published channel_key differs; triage_links.py counts a dead row as served when its restored_url is in the published playlist. ČT sport Plus was re-probed in run 20261225T193328Z-3072 and restored to curated-channels.m3u and published; the lost-dead count drops by one. Dominant unverified reasons (TimeoutError, HTTP 403, HTTP 429) were retried in two deep-probe passes: working URLs were promoted or kept, and 12 lost channels got a working replacement candidate from the pre-gate pool. Links that only failed unverified probes were not dropped: they are transient reasons and stay under the scraper's grace window. Run 20261229T155049Z-3072 (2026-12-29): 9 new lost-station candidates were deep-probed; Adventure Earth, CinePride and COPS played and were restored to curated-channels.m3u and published; Fem, NRK 2, Sky Arte, TV Norge, Documentary+ and Barbie and Friends failed and were dropped. The 623 remaining lost stations from the six servers with the most dead links (epg.provider.plex.tv, jmp2.uk, www.youtube.com, youtu.be, tvsen6.aynaott.com, playlist.xtemus.com) had no untried candidate in the archive or source copies; each is recorded here as dropped with that reason. Unverified re-probe for run 20261229T155049Z-3072: all 5,168 jmp2.uk links and all 1,434 epg.provider.plex.tv links were deep-probed with retries. jmp2.uk: 172 working, 4,981 HTTP 429 (host throttling, Retry-After 10 after about five requests), 14 HTTP 403, 1 HTTP 401. epg.provider.plex.tv: 442 working, 285 HTTP 404, 706 HTTP 429, 1 HTTP 503 after two passes. HTTP 429 dominated both report rows and remains the dominant result; counts per host are in unverified_retry. No playlist entry was changed by the re-probe. The remaining 2,549 lost stations from the other sources in run 20261229T155049Z-3072 (iptv-org 1,795; aria-plus 191; free-tv 175; openstream 138; m3upt 68; BDIX-IPTV 66; tdtchannels 46; aria 26; doms9 16; nexonic-iptv 12; matthuisman-mjh 10; lg-channels 3; VIP-m3u-playlist, xtemus and israel-tv-plus 1 each) also had no untried candidate in the archive or source copies; each is recorded here as dropped with that reason. All 3,279 lost stations in the run 20261229T155049Z-3072 triage sheet now have a recorded decision. PBS Kids (pbskids|INTERNATIONAL) was restored from a working link found by the 20261229T155049Z-3072 unverified re-probe (https://jmp2.uk/stvp-NZBD800004YH); its decision is restored, so the ledger now has 19 restored and 3,307 dropped decisions. Follow-up on 2026-12-29: the 285 HTTP 404 links confirmed by the epg.provider.plex.tv re-probe (finished 2026-12-29T17:27:25Z) were recorded as offline entries in playlists/checks/quarantine.json. The triage sheet now counts them as confirmed dead from that active quarantine evidence: 200 stations lost their last link, 5 already had a dropped decision, and the other 195 are recorded here as dropped (the one untried candidate, Smurf TV's archive link, returned HTTP 403 (auth or geo-block)). The ledger holds 3,521 decisions (19 restored, 3,502 dropped). Follow-up on the remaining 706 epg.provider.plex.tv HTTP 429 links (finished 2026-12-29T18:33:25Z): 285 now play, 85 confirm dead (HTTP 404) and 336 still return HTTP 429 (plus 1 HTTP 503 from the earlier pass). Of the 285 working links, 138 were already in the published playlist, 120 belong to stations served by another published link, and 27 missing stations were restored to curated-channels.m3u and published. The 85 dead links were recorded in quarantine.json; 52 newly lost stations had no untried candidate and are recorded here as dropped. The ledger now holds 3,573 decisions (19 restored, 3,554 dropped). Smurf TV (smurftv|INTERNATIONAL) was restored on 2026-12-29 after its archive candidate (https://is.gd/V0cHd5?profile=GBBD1300001WA.m3u8) still returned HTTP 403 (Cloudflare challenge). The underlying Samsung TV Plus stream was confirmed at https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-ad1bm7cft13zz.m3u8?service_id=GBBD1300001WA (deep probe: hls, segment ok (65536 bytes)); it was added to curated-channels.m3u and published, and the ledger decision is restored. The ledger now holds 3,573 decisions (20 restored, 3,553 dropped).",
   "probe": "link_check.verify_link timeout=8/12s, retries=1/2, deep=True (HLS variant and media segment)",
   "total_stations": 3654,
@@ -52165,22 +52165,22 @@
   "working": 0,
   "unverified_retry": {
     "run_id": "20261230T141443Z-3623",
-    "updated_utc": "2026-12-30T22:17:37Z",
-    "probe": "link_check.verify_link deep=True (HLS variant and media segment). Non-jmp2 hosts: timeout 8s, retries 1, 48 workers, 4 per host, 5,025 unique URLs; offline results confirmed in a second pass (timeout 10s, retries 1, per-host 1). jmp2.uk: timeout 6s, retries 0, 24 workers, 5,758 unique URLs; the host's 429 rate limit kept 5,733 of them unreachable (the paced per-run scraper budget handles this host by design).",
+    "updated_utc": "2026-12-31T00:38:16Z",
+    "probe": "link_check.verify_link deep=True (HLS variant and media segment). Non-jmp2 hosts: timeout 8s, retries 1, 48 workers, 4 per host, 5,025 unique URLs; offline results confirmed in a second pass (timeout 10s, retries 1, per-host 1). jmp2.uk: timeout 6s, retries 0, 24 workers, 5,758 unique URLs; the host's 429 rate limit kept 5,733 of them unreachable (the paced per-run scraper budget handles this host by design). Follow-up paced deep re-probe of the 5,733 deferred jmp2.uk links: link_check.verify_link deep=True, timeout 8s, retries 1, up to 12 workers, HostLimiter 5 requests per 10.6s (2.12s per slot); 1,796 links probed (plu-/rok- first, then US stvp-): 1,792 working, 4 offline, 0 blocked, 0 unreachable; 3,937 deferred links not re-probed in this pass.",
     "retried": 10783,
-    "passes": 2,
-    "working": 479,
-    "offline": 1979,
+    "passes": 3,
+    "working": 2271,
+    "offline": 1983,
     "blocked": 1318,
-    "unreachable": 6991,
+    "unreachable": 5195,
     "unsupported": 16,
-    "verified_already_published": 187,
-    "verified_not_published": 292,
+    "verified_already_published": 1924,
+    "verified_not_published": 347,
     "verified_promoted": 0,
     "dead_removed_from_published": 0,
     "unverified_rows_in_report": 10795,
     "unique_unverified_urls": 10783,
-    "unverified_remaining": 8325,
+    "unverified_remaining": 6529,
     "unverified_remaining_non_jmp2": 2592,
     "jmp2_budget_deferred_in_report": 5758,
     "published_offline_flagged": 129,
@@ -52189,7 +52189,11 @@
     "dominant_reasons": [
       {
         "name": "HTTP 429",
-        "count": 5896
+        "count": 4100
+      },
+      {
+        "name": "hls, segment ok",
+        "count": 2268
       },
       {
         "name": "connection refused",
@@ -52198,10 +52202,6 @@
       {
         "name": "HTTP 403",
         "count": 1253
-      },
-      {
-        "name": "hls, segment ok",
-        "count": 476
       },
       {
         "name": "TimeoutError",
@@ -52217,7 +52217,7 @@
       },
       {
         "name": "HTTP 404",
-        "count": 158
+        "count": 162
       },
       {
         "name": "SSLError",
@@ -52232,8 +52232,9 @@
       "jmp2.uk": {
         "probed": 5758,
         "statuses": {
-          "unreachable": 5733,
-          "working": 25
+          "unreachable": 3937,
+          "working": 1817,
+          "offline": 4
         }
       },
       "epg.provider.plex.tv": {
@@ -52368,7 +52369,48 @@
         "reason": "hls, segment ok (65536 bytes)"
       }
     ],
-    "artifact": "playlists/checks/link-retry-2026-12-30.json"
+    "artifact": "playlists/checks/link-retry-2026-12-30.json",
+    "unverified_remaining_jmp2": 3937,
+    "jmp2_paced_reprobe": {
+      "updated_utc": "2026-12-31T00:38:16Z",
+      "target_urls": 5733,
+      "probed": 1796,
+      "working": 1792,
+      "offline": 4,
+      "blocked": 0,
+      "unreachable": 0,
+      "unsupported": 0,
+      "unprobed_remaining": 3937,
+      "by_prefix": {
+        "plu": {
+          "working": 1032,
+          "offline": 4
+        },
+        "rok": {
+          "working": 192
+        },
+        "stvp": {
+          "working": 568
+        }
+      },
+      "total_unverified_after": 6529,
+      "published_offline_new": 0,
+      "pace": {
+        "requests": 5,
+        "window_seconds": 10.6,
+        "slot_seconds": 2.12
+      },
+      "prefix_order": [
+        "plu",
+        "rok",
+        "stvp"
+      ],
+      "full_prefixes": [
+        "plu",
+        "rok"
+      ],
+      "stop_below_remaining": 6561
+    }
   },
   "restored_total": 20,
   "restored_this_run": 0,

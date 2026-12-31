@@ -1,5 +1,7 @@
 """Offline tests for scripts/triage_links.py (issue #210)."""
+import contextlib
 import datetime as dt
+import io
 import json
 import sys
 import tempfile
@@ -22,6 +24,34 @@ https://pool.example/lost.m3u8
 #EXTINF:-1 tvg-id="Retained.us" group-title="News" tvg-country="US",Retained Channel
 https://pool.example/already-tried.m3u8
 """
+
+RETRY = {
+    "summary": {
+        "run_id": "test-run",
+        "updated_utc": "2026-12-31T00:38:16Z",
+        "unique_urls_probed": 6,
+        "unverified_rows_in_report": 7,
+        "statuses": {"working": 3, "offline": 1, "blocked": 1,
+                     "unreachable": 1, "unsupported": 0},
+        "top_hosts": {"jmp2.uk": {"probed": 3,
+                                  "statuses": {"working": 2, "unreachable": 1}}},
+    },
+    "published_offline": [{"name": "Keep News",
+                            "url": "https://live.example/keep.m3u8",
+                            "reason": "HTTP 404", "source": "iptv-org"}],
+    "ready_to_restore": [{"key": "lost|USA", "name": "Lost Channel",
+                          "country": "USA", "source": "free-tv",
+                          "url": "https://pool.example/lost.m3u8",
+                          "reason": "hls, segment ok"}],
+    "results": {
+        "https://jmp2.uk/plu-1": "working",
+        "https://jmp2.uk/plu-2": "working",
+        "https://jmp2.uk/plu-3": "unreachable",
+        "https://slow.example/keep.m3u8": "working",
+        "https://slow.example/offline.m3u8": "offline",
+        "https://slow.example/gone.m3u8": "blocked",
+    },
+}
 
 REPORT = {
     "run_id": "test-run",
@@ -161,6 +191,132 @@ class TriageTest(unittest.TestCase):
         self.assertIn("Lost Channel", out_md.read_text(encoding="utf-8"))
         data = json.loads(out_json.read_text(encoding="utf-8"))
         self.assertEqual(data["dead_lost_stations"], 1)
+
+    def test_drop_log_redacts_urls_and_escapes_cells(self):
+        report = {
+            "run_id": "test-run", "label": "manual test run",
+            "started_utc_iso": "2026-12-20T17:47:55Z",
+            "dead": [{"name": "Pipe | Channel", "country": "USA",
+                      "source": "free-tv",
+                      "url": "https://dead.example/lost.m3u8?token=secret",
+                      "reason": "HTTP 404"}],
+            "unverified": [],
+        }
+        summary = triage.summarize(report, self.playlist, [str(self.pool)])
+        markdown = triage.render_markdown(summary)
+        self.assertIn("Drop log — channel, dead URL, reason (run test-run)", markdown)
+        self.assertIn("| Pipe \\| Channel | "
+                      "https://dead.example/lost.m3u8?token=%5Bredacted%5D "
+                      "| HTTP 404 | open |", markdown)
+        self.assertNotIn("secret", markdown)
+
+    def test_retry_summary_and_published_offline_are_rendered(self):
+        base = self.summarize()
+        key = base["lost_stations"][0]["key"]
+        decisions = [{"key": key, "name": "Lost Channel", "source": "free-tv",
+                      "decision": "dropped",
+                      "decision_reason": "Dropped: candidate failed deep probe (HTTP 404)."}]
+        summary = triage.summarize(REPORT, self.playlist, [str(self.pool)],
+                                   decisions=decisions)
+        meta = {
+            "run_id": "test-run",
+            "artifact": "playlists/checks/link-retry-test.json",
+            "jmp2_budget_deferred_in_report": 3,
+            "jmp2_paced_reprobe": {
+                "updated_utc": "2026-12-31T00:38:16Z", "target_urls": 3,
+                "probed": 2, "working": 2, "offline": 0, "blocked": 0,
+                "unreachable": 0, "unsupported": 0, "unprobed_remaining": 1,
+                "by_prefix": {"plu": {"working": 2}},
+                "pace": {"requests": 5, "window_seconds": 10.6,
+                         "slot_seconds": 2.12},
+                "prefix_order": ["plu"], "full_prefixes": ["plu"],
+                "stop_below_remaining": 6561,
+                "total_unverified_after": 2, "published_offline_new": 0,
+            },
+        }
+        retry = triage.build_retry_context(REPORT, summary, RETRY,
+                                           "checks/link-retry-test.json",
+                                           retry_meta=meta)
+        markdown = triage.render_markdown(summary, retry=retry)
+        self.assertIn("## Link-hygiene summary — run test-run", markdown)
+        self.assertIn("**Unverified remaining after deep retry:** 2 of 6", markdown)
+        self.assertIn("Non-jmp2: 1 of 3.", markdown)
+        self.assertIn("Paced `jmp2.uk` re-probe: 2 of the 3 deferred links", markdown)
+        self.assertIn("1 `jmp2.uk` link remains unverified", markdown)
+        self.assertIn("A paced deep re-probe (`link_check.verify_link(deep=True)`, "
+                      "5 requests per 10.6 seconds, 2.12 seconds per slot) tested 2 "
+                      "of the 3 deferred links — all `plu-` links.", markdown)
+        self.assertIn("| working | 3 | 1 | 2 |", markdown)
+        self.assertIn("| **total** | **6** | **3** | **3** |", markdown)
+        self.assertIn("**Deep retry of unverified links:** 6 unique URLs probed", markdown)
+        self.assertIn("Compact per-URL statuses: "
+                      "`playlists/checks/link-retry-test.json`.", markdown)
+        self.assertIn("**Published links confirmed offline by the retry:** 1 flagged below",
+                      markdown)
+        self.assertIn("**Working unpublished retry link for a lost station:** "
+                      "Lost Channel (USA) — https://pool.example/lost.m3u8", markdown)
+        self.assertIn("### Drop log — channel, dead URL, reason (run test-run)", markdown)
+        self.assertIn("| Lost Channel | https://dead.example/lost.m3u8 | HTTP 404 | "
+                      "dropped — Dropped: candidate failed deep probe (HTTP 404). |",
+                      markdown)
+        self.assertIn("### Published links that returned offline in the deep retry",
+                      markdown)
+        self.assertIn("| Keep News | https://live.example/keep.m3u8 | HTTP 404 |", markdown)
+
+    def test_cli_renders_matching_retry_ledger_and_skips_another_run(self):
+        report_path = self.dir / "report.json"
+        report_path.write_text(json.dumps(REPORT), encoding="utf-8")
+        retry_path = self.dir / "link-retry-test.json"
+        retry_path.write_text(json.dumps(RETRY), encoding="utf-8")
+        out_md = self.dir / "triage.md"
+        out_json = self.dir / "triage.json"
+        base_args = ["--report", str(report_path), "--playlist", str(self.playlist),
+                     "--pool", str(self.pool), "--out-md", str(out_md),
+                     "--out-json", str(out_json), "--decisions", "",
+                     "--retry-ledger", str(retry_path)]
+        self.assertEqual(triage.main(base_args), 0)
+        markdown = out_md.read_text(encoding="utf-8")
+        self.assertIn("## Link-hygiene summary — run test-run", markdown)
+        self.assertIn("### Drop log — channel, dead URL, reason (run test-run)", markdown)
+        other = json.loads(json.dumps(RETRY))
+        other["summary"]["run_id"] = "other-run"
+        retry_path.write_text(json.dumps(other), encoding="utf-8")
+        with contextlib.redirect_stdout(io.StringIO()) as output:
+            self.assertEqual(triage.main(base_args), 0)
+        markdown = out_md.read_text(encoding="utf-8")
+        self.assertNotIn("Link-hygiene summary", markdown)
+        self.assertIn("retry summary skipped", output.getvalue())
+        self.assertIn("## Drop log — channel, dead URL, reason (run test-run)", markdown)
+
+    def test_cli_discovers_retry_ledger_from_decision_ledger_artifact(self):
+        report_path = self.dir / "report.json"
+        report_path.write_text(json.dumps(REPORT), encoding="utf-8")
+        retry_path = self.dir / "link-retry-test.json"
+        retry_path.write_text(json.dumps(RETRY), encoding="utf-8")
+        ledger_path = self.dir / "link-triage-decisions.json"
+        ledger_path.write_text(json.dumps({
+            "decisions": [],
+            "unverified_retry": {"run_id": "test-run", "artifact": str(retry_path)},
+        }), encoding="utf-8")
+        out_md = self.dir / "triage.md"
+        out_json = self.dir / "triage.json"
+        code = triage.main(["--report", str(report_path), "--playlist", str(self.playlist),
+                            "--pool", str(self.pool), "--out-md", str(out_md),
+                            "--out-json", str(out_json), "--decisions", str(ledger_path)])
+        self.assertEqual(code, 0)
+        markdown = out_md.read_text(encoding="utf-8")
+        self.assertIn("## Link-hygiene summary — run test-run", markdown)
+
+    def test_count_dead_published_checks_playlist_and_country_files(self):
+        self.assertEqual(triage.count_dead_published(
+            {"https://live.example/keep.m3u8"}, self.playlist), 1)
+        countries = self.dir / "countries"
+        countries.mkdir()
+        (countries / "USA.m3u").write_text(
+            "#EXTM3U\n#EXTINF:-1 group-title=\"News\",Country Only\n"
+            "https://dead.example/country.m3u8\n", encoding="utf-8")
+        self.assertEqual(triage.count_dead_published(
+            {"https://dead.example/country.m3u8"}, self.playlist), 1)
 
 
 if __name__ == "__main__":
