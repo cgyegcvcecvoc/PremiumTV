@@ -66,6 +66,10 @@
     <display-name>Center TV (1080p)</display-name>
     <icon src="https://i.imgur.com/52JW71Q.png" />
   </channel>
+  <channel id="Choice.gr@SD">
+    <display-name>Choice (1080p)</display-name>
+    <icon src="https://i.imgur.com/m7gb941.png" />
+  </channel>
   <channel id="DeltaTV.gr">
     <display-name>Delta Evros</display-name>
     <icon src="https://i.imgur.com/PDfSkRF.png" />
@@ -110,8 +114,11 @@
   </channel>
   <channel id="ERTCosmos.gr@SD">
     <display-name>ERT Cosmos (1080p)</display-name>
-    <display-name>ERT Cosmos (Backup 1)</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/ERT_Cosmos_Logo_2026.svg/960px-ERT_Cosmos_Logo_2026.svg.png" />
+  </channel>
+  <channel id="FarosTV2.gr@SD">
+    <display-name>Faros TV2 (480p) [Geo-blocked]</display-name>
+    <icon src="https://i.imgur.com/7xtz1Jo.png" />
   </channel>
   <channel id="GnomiTV.gr@SD">
     <display-name>Gnomi TV (1080p)</display-name>
@@ -121,7 +128,6 @@
     <display-name>Ionian Channel</display-name>
     <display-name>GR - Ionian TV</display-name>
     <display-name>IonianTV.gr</display-name>
-    <display-name>Ionian TV (1080p) [Not 24/7]</display-name>
     <icon src="https://iptv-epg.org/images/j88IvrPBxQZL8r5KgUzAvRe-4Qp-tgv1ALcq7q0fTEXzLSskj-VzYTR1kl4amWqVK9DbEzZ1KqkCNQJiLsl8iSulyTYymZXTQ37Be7OCoNku" />
   </channel>
   <channel id="IonianTV.gr@SD">
@@ -294,47 +300,6 @@
     <display-name>TRT (Greece) (720p)</display-name>
     <icon src="https://i.imgur.com/g0jPOcC.png" />
   </channel>
-  <channel id="AeolosTV.gr@SD">
-    <display-name>Aeolos TV (1080p)</display-name>
-    <icon src="https://i.imgur.com/4G9VvUg.png" />
-  </channel>
-  <channel id="Channel8.gr@HD">
-    <display-name>Channel 8 (Greece) (1080p)</display-name>
-    <icon src="https://www.channel8.gr/img/channel8.png" />
-  </channel>
-  <channel id="FarosTV2.gr@SD">
-    <display-name>Faros TV2 (480p) [Geo-blocked]</display-name>
-    <icon src="https://i.imgur.com/7xtz1Jo.png" />
-  </channel>
-  <channel id="HlektraTV.gr@SD">
-    <display-name>Hlektra TV (1080p)</display-name>
-    <icon src="https://i.imgur.com/sbgWQEo.jpg" />
-  </channel>
-  <channel id="NotioiTV.gr@SD">
-    <display-name>Notioi TV (1080p)</display-name>
-    <icon src="https://i.imgur.com/Nq00n8h.png" />
-  </channel>
-  <channel id="NRG91.gr">
-    <display-name>NRG 91 TV</display-name>
-    <icon src="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/NRG91.gr.png" />
-  </channel>
-  <channel id="OpenTV.gr@HD">
-    <display-name>Open TV HD (720p)</display-name>
-    <icon src="https://opentv-static.siliconweb.com/images/Mac-512pt.png" />
-  </channel>
-  <channel id="ThrakiNetTV.gr@SD">
-    <display-name>Thraki Net TV (1080p)</display-name>
-    <icon src="https://i.imgur.com/3ITSnqT.png" />
-  </channel>
-  <channel id="TV100.gr@SD">
-    <display-name>TV 100 (Greece) (720p)</display-name>
-    <display-name>100%</display-name>
-    <display-name>365982</display-name>
-    <display-name>Смотрим 100% Праздник</display-name>
-    <display-name>537944</display-name>
-    <display-name>Смотрим 100% Факты</display-name>
-    <icon src="https://epg.pw/media/images/epg/2026/04/16/20260416020908547997_21.png" />
-  </channel>
   <channel id="BarazaTV.gr@SD">
     <display-name>Baraza TV (1080p)</display-name>
     <icon src="https://i.imgur.com/TZ1unwF.png" />
@@ -372,6 +337,43 @@
   <channel id="RealMusicTV.gr@SD">
     <display-name>Real Music TV (720p)</display-name>
     <icon src="https://i.ibb.co/0t1KZR0/331060270-1228498987772287-4242923007504860527-n.jpg" />
+  </channel>
+  <channel id="AeolosTV.gr@SD">
+    <display-name>Aeolos TV (1080p)</display-name>
+    <icon src="https://i.imgur.com/4G9VvUg.png" />
+  </channel>
+  <channel id="Channel8.gr@HD">
+    <display-name>Channel 8 (Greece) (1080p)</display-name>
+    <icon src="https://www.channel8.gr/img/channel8.png" />
+  </channel>
+  <channel id="HlektraTV.gr@SD">
+    <display-name>Hlektra TV (1080p)</display-name>
+    <icon src="https://i.imgur.com/sbgWQEo.jpg" />
+  </channel>
+  <channel id="NotioiTV.gr@SD">
+    <display-name>Notioi TV (1080p)</display-name>
+    <icon src="https://i.imgur.com/Nq00n8h.png" />
+  </channel>
+  <channel id="NRG91.gr">
+    <display-name>NRG 91 TV</display-name>
+    <icon src="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/NRG91.gr.png" />
+  </channel>
+  <channel id="OpenTV.gr@HD">
+    <display-name>Open TV HD (720p)</display-name>
+    <icon src="https://opentv-static.siliconweb.com/images/Mac-512pt.png" />
+  </channel>
+  <channel id="ThrakiNetTV.gr@SD">
+    <display-name>Thraki Net TV (1080p)</display-name>
+    <icon src="https://i.imgur.com/3ITSnqT.png" />
+  </channel>
+  <channel id="TV100.gr@SD">
+    <display-name>TV 100 (Greece) (720p)</display-name>
+    <display-name>100%</display-name>
+    <display-name>365982</display-name>
+    <display-name>Смотрим 100% Праздник</display-name>
+    <display-name>537944</display-name>
+    <display-name>Смотрим 100% Факты</display-name>
+    <icon src="https://epg.pw/media/images/epg/2026/04/16/20260416020908547997_21.png" />
   </channel>
   <channel id="StarChannel.gr@SD">
     <display-name>Star Channel (Greece) (1080p)</display-name>
@@ -414,13 +416,6 @@
     <display-name>4E (Backup 1)</display-name>
     <icon src="https://i.imgur.com/Na0UCV7.png" />
   </channel>
-  <programme start="20261231080000 +0000" stop="20261231090000 +0000" channel="premiumtv.greece.alpha">
-    <title>Na M' Agapas</title>
-    <date>20261231</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
   <programme start="20261231090000 +0000" stop="20261231100000 +0000" channel="premiumtv.greece.alpha">
     <title>Oi Kores Tis Aretis</title>
     <date>20261231</date>
@@ -740,13 +735,6 @@
   <programme start="20270102141500 +0000" stop="20270102151500 +0000" channel="premiumtv.greece.alpha">
     <title>Oi Istories Tou Astinomou Mpeka</title>
     <date>20270102</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261231080000 +0000" stop="20261231090000 +0000" channel="AlphaTV.gr@SD">
-    <title>Na M' Agapas</title>
-    <date>20261231</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
@@ -1434,13 +1422,14 @@
       <value>PG</value>
     </rating>
   </programme>
-  <programme start="20261231080000 +0000" stop="20261231090000 +0000" channel="ioniantv.gr">
-    <title>Metropolis</title>
-    <desc>Μαγκαζίνο. Η Μητρόπολη της Δυτικής Ελλάδας και της Πελοποννήσου στο δικό της τηλεοπτικό σημείο αναφοράς. Η Metropolis, είναι η φωνή και η εικόνα για ότι συμβαίνει σε Πάτρα και Αχαϊα, ζωντανά κάθε απόγευμα.</desc>
-    <category lang="el">Επικαιρότητα</category>
-    <rating system="GR">8+
+  <programme start="20270102143000 +0000" stop="20270102153000 +0000" channel="ENAChannel.gr@SD">
+    <title>Δελτίο Ειδήσεων</title>
+    <desc>Η δημοσιογραφική ομάδα του Ena Channel παρουσιάζει τις τοπικές και περιφερειακές ειδήσεις της Ανατολικής Μακεδονίας και Θράκης με αξιοπιστία και άποψη, με στόχο την πολύπλευρη ενημέρωση του κοινού.</desc>
+    <category lang="el">News</category>
+    <icon src="https://iptv-epg.org/images/Y2JyRppiuXsliK7LadPvaRj2S4itx-yN5VcVtP6F9ILO1f1XirmdAB9Iw8JmH9xFE7FS_w-STZL4eJL99rQcklzK53yuFtSIhFiJbVk2lbsCJkbjzhRLN4CHPv6ASbKG5n5oOWxN5uMoa2eGNAP8C-q5DpmsvBIXzfQ" />
+    <rating>PG
     
-      <value>8+</value>
+      <value>PG</value>
     </rating>
   </programme>
   <programme start="20261231090000 +0000" stop="20261231110000 +0000" channel="ioniantv.gr">
@@ -1837,13 +1826,10 @@
       <value>8+</value>
     </rating>
   </programme>
-  <programme start="20261231040000 +0000" stop="20261231090000 +0000" channel="KontraChannel.gr@SD">
-    <title>Kontra Shopping Zone</title>
-    <desc>Τηλεαγορές. Το Kontra Shopping Zone φέρνει στην οθόνη σου έξυπνες αγορές, μοναδικές προσφορές και χρήσιμα προϊόντα για κάθε ανάγκη. Ανακάλυψε καθημερινά νέες προτάσεις για το σπίτι, την ομορφιά, την υγεία, την τεχνολογία και την καθημερινότητά σου.</desc>
-    <rating system="GR">8+
-    
-      <value>8+</value>
-    </rating>
+  <programme start="20270102150000 +0000" stop="20270102160000 +0000" channel="ioniantv.gr">
+    <title>Συναυλία</title>
+    <desc>Μουσικό μαγκαζίνο. Συναυλία της Συμφωνικής Ορχήστρας Νέων Ελλάδος, με τη συμμετοχή ταλαντούχων μουσικών, σε ένα ξεχωριστό μουσικό ταξίδι γεμάτο αρμονία, συναίσθημα και αγαπημένες μελωδίες.</desc>
+    <category lang="el">Μουσική</category>
   </programme>
   <programme start="20261231090000 +0000" stop="20261231140000 +0000" channel="KontraChannel.gr@SD">
     <title>Kontra Shopping Zone</title>
@@ -2036,6 +2022,16 @@
   <programme start="20270102140000 +0000" stop="20270102150000 +0000" channel="KontraChannel.gr@SD">
     <title>Kontra Shopping Zone</title>
     <desc>Τηλεαγορές. Το Kontra Shopping Zone φέρνει στην οθόνη σου έξυπνες αγορές, μοναδικές προσφορές και χρήσιμα προϊόντα για κάθε ανάγκη. Ανακάλυψε καθημερινά νέες προτάσεις για το σπίτι, την ομορφιά, την υγεία, την τεχνολογία και την καθημερινότητά σου.</desc>
+    <rating system="GR">8+
+    
+      <value>8+</value>
+    </rating>
+  </programme>
+  <programme start="20270102150000 +0000" stop="20270102160000 +0000" channel="KontraChannel.gr@SD">
+    <title>Κόντρα &amp; Ρήξη</title>
+    <desc>Μαγκαζίνο. Εκπομπή πολιτικής αλλά και γεωπολιτικής ανάλυσης με τον Κυριάκο Βελόπουλο.</desc>
+    <category lang="el">Γεωπολιτική</category>
+    <date>2027</date>
     <rating system="GR">8+
     
       <value>8+</value>
@@ -2416,6 +2412,10 @@
     <category lang="el">Τελετή</category>
     <date>2026</date>
   </programme>
+  <programme start="20270102150000 +0000" stop="20270102160000 +0000" channel="OneChannel.gr@HD">
+    <title>Τηλεπωλήσεις</title>
+    <desc>Τηλεαγορές. Πώληση προϊόντων μέσω τηλεοπτικής προβολής.</desc>
+  </programme>
   <programme start="20261231070000 +0000" stop="20261231110000 +0000" channel="AlertTV.gr@SD">
     <title>Alert</title>
     <date>20261231</date>
@@ -2513,6 +2513,223 @@
     <audio>
       <stereo>stereo</stereo>
     </audio>
+  </programme>
+  <programme start="20270102150000 +0000" stop="20270102190000 +0000" channel="AlertTV.gr@SD">
+    <title>Alert</title>
+    <date>20270102</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261231080000 +0000" stop="20261231100000 +0000" channel="PanikTV.gr@SD">
+    <title>PANIK Hits</title>
+    <desc>Non-stop οι μεγαλύτερες PANIK επιτυχίες!</desc>
+    <category lang="el">Music</category>
+    <icon src="https://iptv-epg.org/images/pPZPbAofGS0nk7MHYOEN-hlRBq2GNp0E7fRd7O69jv_jV1qiAjeq_atKenZKau9jZV_Kc108OiGgTWp9UlHSgrAYFLUp-y_XqnOmvRGMNf5M-1KvAHEzNBDAXGXL5bGHhM6JWo8vnG0kyTwYEMu7jf7Cb3w-ARmh4P0" />
+    <rating>PG
+    
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20261231100000 +0000" stop="20261231140000 +0000" channel="PanikTV.gr@SD">
+    <title>All New</title>
+    <desc>Ό,τι πιο νέο παίζει τώρα, όλα τα καινούργια and hot tracks.</desc>
+    <category lang="el">Music</category>
+    <icon src="https://iptv-epg.org/images/rZSqj-y0kGZPjU38a7ltUoXW3yG2uFV2wskBPmhEnwGRXT7bL8Jo-Bf6W9JjznyvHinc_TJxUK56f6htQvdDLnWyDV3vL1ZHgC7TM3LZAdAfpRQtn8yWhcxQXL5nmAnhEmUVY-Q6KR3qiZ4C-UElmDPvoVR6qKjZmhY" />
+    <rating>PG
+    
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20261231140000 +0000" stop="20261231160000 +0000" channel="PanikTV.gr@SD">
+    <title>Viral Hits</title>
+    <desc>PANIK hits που έχουν γίνει Viral και παίζουν παντού.</desc>
+    <category lang="el">Music</category>
+    <icon src="https://iptv-epg.org/images/7jG2ujyzq5sAVOiHb_NtcN7ULFMedjJNn45dyuzvKz9mTUvBUYrBMA3u01ARudz1cgLkf3BAwdtCBfrGOt4KqqF2aKbGF9zs0cZiiVx-O8fmT1SfXCcAfX4lGTELg6PjgG_d29Sr5hP1YQOcrswAYw9hfQrYEjoLuxk" />
+    <rating>PG
+    
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20261231160000 +0000" stop="20261231180000 +0000" channel="PanikTV.gr@SD">
+    <title>PANIK Afternoon</title>
+    <desc>Εδώ τα απογεύματα έχουν ένταση και ρυθμό.</desc>
+    <category lang="el">Music</category>
+    <icon src="https://iptv-epg.org/images/4KpDPahDujCDtoryDqxzx8PDbRm2t5rQAlyrEobwsE49bnggWMIJOJJw_Fp7RpzFmZ1aovrRU31e-QIJmZJcBwAE2U8hEJ-n_HjI_91I8bMiJzkURE8cI-4UrY7Pa3oLPT5dXjUn3rCoUxShdmSnT0AqEbfCrwbZwJ-L" />
+    <rating>PG
+    
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20261231180000 +0000" stop="20261231200000 +0000" channel="PanikTV.gr@SD">
+    <title>PANIK Hits</title>
+    <desc>Non-stop οι μεγαλύτερες PANIK επιτυχίες!</desc>
+    <category lang="el">Music</category>
+    <icon src="https://iptv-epg.org/images/pPZPbAofGS0nk7MHYOEN-hlRBq2GNp0E7fRd7O69jv_jV1qiAjeq_atKenZKau9jZV_Kc108OiGgTWp9UlHSgrAYFLUp-y_XqnOmvRGMNf5M-1KvAHEzNBDAXGXL5bGHhM6JWo8vnG0kyTwYEMu7jf7Cb3w-ARmh4P0" />
+    <rating>PG
+    
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20261231200000 +0000" stop="20261231220000 +0000" channel="PanikTV.gr@SD">
+    <title>Laika Vibes</title>
+    <desc>Όλες οι λαϊκές επιτυχίες που αγαπάς παίζουν δυνατά!</desc>
+    <category lang="el">Music</category>
+    <icon src="https://iptv-epg.org/images/reSH50Khiunz3dsIUoSeGPBVVgZv4qIvAo-gE_pIywNlhmEETjljD1VuBtE2HABzF9nx4knn_HAqbQN8p9idtzL0sZzD7ssVWqSIz46Q12CagdCaaqY1o3Leatjvbn9uewHxNe9kSVvnS1s52NSlGSb2rvPnVkOPbhk" />
+    <rating>PG
+    
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20261231220000 +0000" stop="20270101010000 +0000" channel="PanikTV.gr@SD">
+    <title>After Hours Hits</title>
+    <desc>Τα μεγαλύτερα hits παίζουν μέχρι το πρωί.</desc>
+    <category lang="el">Music</category>
+    <icon src="https://iptv-epg.org/images/T4y8nlC6NgMrDnkE9YitQWs9xz4TOAauw02F5nuaHLrvR994_kHYcTpatLK6BhYUNQEQm6t6635T2oe1Ybq_ovEpZcD9mX50EohaZQmuOLutjlNk7sh-R-T1_DNmk9pJqjizEHZdvYVCiGI55bKDIbcqJWd82jhqTBo" />
+    <rating>PG
+    
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20270101010000 +0000" stop="20270101040000 +0000" channel="PanikTV.gr@SD">
+    <title>After Hours Hits</title>
+    <desc>Τα μεγαλύτερα hits παίζουν μέχρι το πρωί.</desc>
+    <category lang="el">Music</category>
+    <icon src="https://iptv-epg.org/images/T4y8nlC6NgMrDnkE9YitQWs9xz4TOAauw02F5nuaHLrvR994_kHYcTpatLK6BhYUNQEQm6t6635T2oe1Ybq_ovEpZcD9mX50EohaZQmuOLutjlNk7sh-R-T1_DNmk9pJqjizEHZdvYVCiGI55bKDIbcqJWd82jhqTBo" />
+    <rating>PG
+    
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20270101040000 +0000" stop="20270101080000 +0000" channel="PanikTV.gr@SD">
+    <title>Wake Up Hits</title>
+    <desc>Ξεκίνα δυνατά την ημέρα σου με επιτυχίες back to back!</desc>
+    <category lang="el">Music</category>
+    <icon src="https://iptv-epg.org/images/xd4vZ6H4OuKyR0HViX5RInoiZFMGh8WJTzVqN4yytIqyZ7mOozGbr4mr5lgF55tPmqSypUzSmgS5leaLDksmA-sfXr0bi6TA51TlyPAHfpZULdJpvx5BVGyJBfvsx7jcOgSIE-AJz3ZCgYt0UH1XPu77V28hlvVyRhU" />
+    <rating>PG
+    
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20270101080000 +0000" stop="20270101100000 +0000" channel="PanikTV.gr@SD">
+    <title>PANIK Hits</title>
+    <desc>Non-stop οι μεγαλύτερες PANIK επιτυχίες!</desc>
+    <category lang="el">Music</category>
+    <icon src="https://iptv-epg.org/images/l4OWrA5lUx9QNxLCOJS3hFDwyxCOydvp-BO5FHjmgomoVBySFjvG2JDaynbZ1GvCkwji5s341t6BeIOBZ2l_giUKMvK26vDh6HcpNQTlOtWOIpoU9RxwXW4QfJ4BkP7wpavXnr4Qrco_Uc01K-YGBv5L6E_v1jIQeJg" />
+    <rating>PG
+    
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20270101100000 +0000" stop="20270101140000 +0000" channel="PanikTV.gr@SD">
+    <title>All New</title>
+    <desc>Ό,τι πιο νέο παίζει τώρα, όλα τα καινούργια and hot tracks.</desc>
+    <category lang="el">Music</category>
+    <icon src="https://iptv-epg.org/images/p1JcLwAqzQSXjs6ECmdzTDAjQq9YJDGa_Kgt7LVMvRHjKtV-BOgLSjO7HU5XQ7JBSh14-pDfSqipITB9ruM-1xi5uGJwIClQ0Z9jThRf8KJyUHJ9LorJIvKuncA0K92DynCVVB8xWwKqMboPKNHF3FntTW6q3vuvF_w" />
+    <rating>PG
+    
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20270101140000 +0000" stop="20270101160000 +0000" channel="PanikTV.gr@SD">
+    <title>Viral Hits</title>
+    <desc>PANIK hits που έχουν γίνει Viral και παίζουν παντού.</desc>
+    <category lang="el">Music</category>
+    <icon src="https://iptv-epg.org/images/xk-hsphL1v6G1TyEViSDHiAekWS9AqnAb62s4uFa33cy2yj1QzL-x71_sJ-E7N8mQNv1hVBA6oVX44bS1dOMkaCVt3vgq83uS-7Pf0SO3zsowjSHnunRoPG4JkwwsGUtgomSKSX_khTVuSSAQiIJKrf_1TUROnc7Cb4" />
+    <rating>PG
+    
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20270101160000 +0000" stop="20270101180000 +0000" channel="PanikTV.gr@SD">
+    <title>PANIK Afternoon</title>
+    <desc>Εδώ τα απογεύματα έχουν ένταση και ρυθμό.</desc>
+    <category lang="el">Music</category>
+    <icon src="https://iptv-epg.org/images/XQ9MnqxT055LuYbjWmrG3eXi1uLOg5eHEAVCPz618hzx0Yc5E3RmIZ8hw_rURSfq4ynbr61IWKm4XfDHpA4XbOCLVlWgRGuVWxLatKt4sHRqdUdbw-QerbQlvhE5lQg4SjwRstDhkQLFEwi0VPxMm7e7UtfYpVP10UU" />
+    <rating>PG
+    
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20270101180000 +0000" stop="20270101200000 +0000" channel="PanikTV.gr@SD">
+    <title>PANIK Hits</title>
+    <desc>Non-stop οι μεγαλύτερες PANIK επιτυχίες!</desc>
+    <category lang="el">Music</category>
+    <icon src="https://iptv-epg.org/images/l4OWrA5lUx9QNxLCOJS3hFDwyxCOydvp-BO5FHjmgomoVBySFjvG2JDaynbZ1GvCkwji5s341t6BeIOBZ2l_giUKMvK26vDh6HcpNQTlOtWOIpoU9RxwXW4QfJ4BkP7wpavXnr4Qrco_Uc01K-YGBv5L6E_v1jIQeJg" />
+    <rating>PG
+    
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20270101200000 +0000" stop="20270101220000 +0000" channel="PanikTV.gr@SD">
+    <title>Laika Vibes</title>
+    <desc>Όλες οι λαϊκές επιτυχίες που αγαπάς παίζουν δυνατά!</desc>
+    <category lang="el">Music</category>
+    <icon src="https://iptv-epg.org/images/QdRLPClYRJCrOyhu6IBqpskZnYMClI0yvucIsRqVm9Jwcdl_3oZ9An6swdfg5jN2Cb2ViEkPVmQWW2wdFYDgjVMZEY3YI4aZGJ47riHMJXI2QeE4qO-Nz1go62HhyJJf_napL_3QshWNVdhoqx2WUay7M5zjWsxEiw" />
+    <rating>PG
+    
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20270101220000 +0000" stop="20270102010000 +0000" channel="PanikTV.gr@SD">
+    <title>After Hours Hits</title>
+    <desc>Τα μεγαλύτερα hits παίζουν μέχρι το πρωί.</desc>
+    <category lang="el">Music</category>
+    <icon src="https://iptv-epg.org/images/9CgoW-1ASH-cHdM1B9y5LIWHxPD3te_HX8ggwIC8mcyfF1Ug-j21YIdNar8IplbXlv8euizWQm4Uf4gwZEyV8YY5zFkNdwJemqucY5eSXjWJSPXe_3nsSNo3VhD9wFlw5qcjqP9Wq76WnbdfydolCSudNlUukbZqxMk" />
+    <rating>PG
+    
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20270102010000 +0000" stop="20270102040000 +0000" channel="PanikTV.gr@SD">
+    <title>After Hours Hits</title>
+    <desc>Τα μεγαλύτερα hits παίζουν μέχρι το πρωί.</desc>
+    <category lang="el">Music</category>
+    <icon src="https://iptv-epg.org/images/9CgoW-1ASH-cHdM1B9y5LIWHxPD3te_HX8ggwIC8mcyfF1Ug-j21YIdNar8IplbXlv8euizWQm4Uf4gwZEyV8YY5zFkNdwJemqucY5eSXjWJSPXe_3nsSNo3VhD9wFlw5qcjqP9Wq76WnbdfydolCSudNlUukbZqxMk" />
+    <rating>PG
+    
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20270102040000 +0000" stop="20270102080000 +0000" channel="PanikTV.gr@SD">
+    <title>Wake Up Hits</title>
+    <desc>Ξεκίνα δυνατά την ημέρα σου με επιτυχίες back to back!</desc>
+    <category lang="el">Music</category>
+    <icon src="https://iptv-epg.org/images/K5a7nPj5JPyavYfPw2GOU47tysaNYBL97-JCtGb0mQMxzypr-BclNZgkEpW7muKMEy_u28CfswvHDi5U3KNtpYIVPq3BlboR23VxnxPfM-zzr8kF-1lyYcC6zyjL9FW7_J2N5I5aByu2KbA55yhly3fpZlFTCpbA3G0" />
+    <rating>PG
+    
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20270102080000 +0000" stop="20270102100000 +0000" channel="PanikTV.gr@SD">
+    <title>PANIK Hits</title>
+    <desc>Non-stop οι μεγαλύτερες PANIK επιτυχίες!</desc>
+    <category lang="el">Music</category>
+    <icon src="https://iptv-epg.org/images/DeDOu5d3CpKWE5K9MQxPXK4raK9cuhsu_NItRXCOUjRaP2uBwm5WeTUVCNcyaM1D2beHwh0zMn3v8JSKao1_vK6JBZPPCqjRQuJ9Tn04MiaBz2JtBQ52_i72E6kFCepzKFXO3MsSrVDI1Bw0kf3ZusnsjBqWxoe8-g" />
+    <rating>PG
+    
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20270102100000 +0000" stop="20270102140000 +0000" channel="PanikTV.gr@SD">
+    <title>All New</title>
+    <desc>Ό,τι πιο νέο παίζει τώρα, όλα τα καινούργια and hot tracks.</desc>
+    <category lang="el">Music</category>
+    <icon src="https://iptv-epg.org/images/XZmefasswtTzzYlAmvpQxtmw64jbxSYosl3f3fW_UAn_v1TZCSYgKUhsfgQNzWGYB0VY5nsTpsY9nlkb4jVmcSE-L5PrCMiNo46vtbYesKQe8gjAkGb8LJMYyWTlvog1VIqkz3vo38HZCB1Oc9LcwoKijVdFRz3Quzw" />
+    <rating>PG
+    
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20270102140000 +0000" stop="20270102160000 +0000" channel="PanikTV.gr@SD">
+    <title>Viral Hits</title>
+    <desc>PANIK hits που έχουν γίνει Viral και παίζουν παντού.</desc>
+    <category lang="el">Music</category>
+    <icon src="https://iptv-epg.org/images/keHQYDOGV4i6XIsqSeV9KZgAc8i3Ex9N08nwkQRvGyg28ZgArjE1y0VLWLIDIr49loDmCj7vmJb4LZbBYCsEI3xdDl_AYMhFijE1IBSjkFf4pD0XHW_IN-yuRgMHhKvJCQ7Kk_mjDPAqXIHRJTbqo-PfrT-hOEHITvU" />
+    <rating>PG
+    
+      <value>PG</value>
+    </rating>
   </programme>
   <programme start="20261231060000 +0000" stop="20261231091000 +0000" channel="TV100.gr@SD">
     <title>х/ф Три полуграции</title>
@@ -2874,215 +3091,21 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261231080000 +0000" stop="20261231100000 +0000" channel="PanikTV.gr@SD">
-    <title>PANIK Hits</title>
-    <desc>Non-stop οι μεγαλύτερες PANIK επιτυχίες!</desc>
-    <category lang="el">Music</category>
-    <icon src="https://iptv-epg.org/images/pPZPbAofGS0nk7MHYOEN-hlRBq2GNp0E7fRd7O69jv_jV1qiAjeq_atKenZKau9jZV_Kc108OiGgTWp9UlHSgrAYFLUp-y_XqnOmvRGMNf5M-1KvAHEzNBDAXGXL5bGHhM6JWo8vnG0kyTwYEMu7jf7Cb3w-ARmh4P0" />
-    <rating>PG
-    
-      <value>PG</value>
-    </rating>
+  <programme start="20270102144000 +0000" stop="20270102150000 +0000" channel="TV100.gr@SD">
+    <title>Mコレぷち #19</title>
+    <desc>つけっぱなしで楽しめちゃうMコレのぷちサイズ番組！ www.mjtv.jp</desc>
+    <date>20270102</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20261231100000 +0000" stop="20261231140000 +0000" channel="PanikTV.gr@SD">
-    <title>All New</title>
-    <desc>Ό,τι πιο νέο παίζει τώρα, όλα τα καινούργια and hot tracks.</desc>
-    <category lang="el">Music</category>
-    <icon src="https://iptv-epg.org/images/rZSqj-y0kGZPjU38a7ltUoXW3yG2uFV2wskBPmhEnwGRXT7bL8Jo-Bf6W9JjznyvHinc_TJxUK56f6htQvdDLnWyDV3vL1ZHgC7TM3LZAdAfpRQtn8yWhcxQXL5nmAnhEmUVY-Q6KR3qiZ4C-UElmDPvoVR6qKjZmhY" />
-    <rating>PG
-    
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20261231140000 +0000" stop="20261231160000 +0000" channel="PanikTV.gr@SD">
-    <title>Viral Hits</title>
-    <desc>PANIK hits που έχουν γίνει Viral και παίζουν παντού.</desc>
-    <category lang="el">Music</category>
-    <icon src="https://iptv-epg.org/images/7jG2ujyzq5sAVOiHb_NtcN7ULFMedjJNn45dyuzvKz9mTUvBUYrBMA3u01ARudz1cgLkf3BAwdtCBfrGOt4KqqF2aKbGF9zs0cZiiVx-O8fmT1SfXCcAfX4lGTELg6PjgG_d29Sr5hP1YQOcrswAYw9hfQrYEjoLuxk" />
-    <rating>PG
-    
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20261231160000 +0000" stop="20261231180000 +0000" channel="PanikTV.gr@SD">
-    <title>PANIK Afternoon</title>
-    <desc>Εδώ τα απογεύματα έχουν ένταση και ρυθμό.</desc>
-    <category lang="el">Music</category>
-    <icon src="https://iptv-epg.org/images/4KpDPahDujCDtoryDqxzx8PDbRm2t5rQAlyrEobwsE49bnggWMIJOJJw_Fp7RpzFmZ1aovrRU31e-QIJmZJcBwAE2U8hEJ-n_HjI_91I8bMiJzkURE8cI-4UrY7Pa3oLPT5dXjUn3rCoUxShdmSnT0AqEbfCrwbZwJ-L" />
-    <rating>PG
-    
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20261231180000 +0000" stop="20261231200000 +0000" channel="PanikTV.gr@SD">
-    <title>PANIK Hits</title>
-    <desc>Non-stop οι μεγαλύτερες PANIK επιτυχίες!</desc>
-    <category lang="el">Music</category>
-    <icon src="https://iptv-epg.org/images/pPZPbAofGS0nk7MHYOEN-hlRBq2GNp0E7fRd7O69jv_jV1qiAjeq_atKenZKau9jZV_Kc108OiGgTWp9UlHSgrAYFLUp-y_XqnOmvRGMNf5M-1KvAHEzNBDAXGXL5bGHhM6JWo8vnG0kyTwYEMu7jf7Cb3w-ARmh4P0" />
-    <rating>PG
-    
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20261231200000 +0000" stop="20261231220000 +0000" channel="PanikTV.gr@SD">
-    <title>Laika Vibes</title>
-    <desc>Όλες οι λαϊκές επιτυχίες που αγαπάς παίζουν δυνατά!</desc>
-    <category lang="el">Music</category>
-    <icon src="https://iptv-epg.org/images/reSH50Khiunz3dsIUoSeGPBVVgZv4qIvAo-gE_pIywNlhmEETjljD1VuBtE2HABzF9nx4knn_HAqbQN8p9idtzL0sZzD7ssVWqSIz46Q12CagdCaaqY1o3Leatjvbn9uewHxNe9kSVvnS1s52NSlGSb2rvPnVkOPbhk" />
-    <rating>PG
-    
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20261231220000 +0000" stop="20270101010000 +0000" channel="PanikTV.gr@SD">
-    <title>After Hours Hits</title>
-    <desc>Τα μεγαλύτερα hits παίζουν μέχρι το πρωί.</desc>
-    <category lang="el">Music</category>
-    <icon src="https://iptv-epg.org/images/T4y8nlC6NgMrDnkE9YitQWs9xz4TOAauw02F5nuaHLrvR994_kHYcTpatLK6BhYUNQEQm6t6635T2oe1Ybq_ovEpZcD9mX50EohaZQmuOLutjlNk7sh-R-T1_DNmk9pJqjizEHZdvYVCiGI55bKDIbcqJWd82jhqTBo" />
-    <rating>PG
-    
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20270101010000 +0000" stop="20270101040000 +0000" channel="PanikTV.gr@SD">
-    <title>After Hours Hits</title>
-    <desc>Τα μεγαλύτερα hits παίζουν μέχρι το πρωί.</desc>
-    <category lang="el">Music</category>
-    <icon src="https://iptv-epg.org/images/T4y8nlC6NgMrDnkE9YitQWs9xz4TOAauw02F5nuaHLrvR994_kHYcTpatLK6BhYUNQEQm6t6635T2oe1Ybq_ovEpZcD9mX50EohaZQmuOLutjlNk7sh-R-T1_DNmk9pJqjizEHZdvYVCiGI55bKDIbcqJWd82jhqTBo" />
-    <rating>PG
-    
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20270101040000 +0000" stop="20270101080000 +0000" channel="PanikTV.gr@SD">
-    <title>Wake Up Hits</title>
-    <desc>Ξεκίνα δυνατά την ημέρα σου με επιτυχίες back to back!</desc>
-    <category lang="el">Music</category>
-    <icon src="https://iptv-epg.org/images/xd4vZ6H4OuKyR0HViX5RInoiZFMGh8WJTzVqN4yytIqyZ7mOozGbr4mr5lgF55tPmqSypUzSmgS5leaLDksmA-sfXr0bi6TA51TlyPAHfpZULdJpvx5BVGyJBfvsx7jcOgSIE-AJz3ZCgYt0UH1XPu77V28hlvVyRhU" />
-    <rating>PG
-    
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20270101080000 +0000" stop="20270101100000 +0000" channel="PanikTV.gr@SD">
-    <title>PANIK Hits</title>
-    <desc>Non-stop οι μεγαλύτερες PANIK επιτυχίες!</desc>
-    <category lang="el">Music</category>
-    <icon src="https://iptv-epg.org/images/l4OWrA5lUx9QNxLCOJS3hFDwyxCOydvp-BO5FHjmgomoVBySFjvG2JDaynbZ1GvCkwji5s341t6BeIOBZ2l_giUKMvK26vDh6HcpNQTlOtWOIpoU9RxwXW4QfJ4BkP7wpavXnr4Qrco_Uc01K-YGBv5L6E_v1jIQeJg" />
-    <rating>PG
-    
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20270101100000 +0000" stop="20270101140000 +0000" channel="PanikTV.gr@SD">
-    <title>All New</title>
-    <desc>Ό,τι πιο νέο παίζει τώρα, όλα τα καινούργια and hot tracks.</desc>
-    <category lang="el">Music</category>
-    <icon src="https://iptv-epg.org/images/p1JcLwAqzQSXjs6ECmdzTDAjQq9YJDGa_Kgt7LVMvRHjKtV-BOgLSjO7HU5XQ7JBSh14-pDfSqipITB9ruM-1xi5uGJwIClQ0Z9jThRf8KJyUHJ9LorJIvKuncA0K92DynCVVB8xWwKqMboPKNHF3FntTW6q3vuvF_w" />
-    <rating>PG
-    
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20270101140000 +0000" stop="20270101160000 +0000" channel="PanikTV.gr@SD">
-    <title>Viral Hits</title>
-    <desc>PANIK hits που έχουν γίνει Viral και παίζουν παντού.</desc>
-    <category lang="el">Music</category>
-    <icon src="https://iptv-epg.org/images/xk-hsphL1v6G1TyEViSDHiAekWS9AqnAb62s4uFa33cy2yj1QzL-x71_sJ-E7N8mQNv1hVBA6oVX44bS1dOMkaCVt3vgq83uS-7Pf0SO3zsowjSHnunRoPG4JkwwsGUtgomSKSX_khTVuSSAQiIJKrf_1TUROnc7Cb4" />
-    <rating>PG
-    
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20270101160000 +0000" stop="20270101180000 +0000" channel="PanikTV.gr@SD">
-    <title>PANIK Afternoon</title>
-    <desc>Εδώ τα απογεύματα έχουν ένταση και ρυθμό.</desc>
-    <category lang="el">Music</category>
-    <icon src="https://iptv-epg.org/images/XQ9MnqxT055LuYbjWmrG3eXi1uLOg5eHEAVCPz618hzx0Yc5E3RmIZ8hw_rURSfq4ynbr61IWKm4XfDHpA4XbOCLVlWgRGuVWxLatKt4sHRqdUdbw-QerbQlvhE5lQg4SjwRstDhkQLFEwi0VPxMm7e7UtfYpVP10UU" />
-    <rating>PG
-    
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20270101180000 +0000" stop="20270101200000 +0000" channel="PanikTV.gr@SD">
-    <title>PANIK Hits</title>
-    <desc>Non-stop οι μεγαλύτερες PANIK επιτυχίες!</desc>
-    <category lang="el">Music</category>
-    <icon src="https://iptv-epg.org/images/l4OWrA5lUx9QNxLCOJS3hFDwyxCOydvp-BO5FHjmgomoVBySFjvG2JDaynbZ1GvCkwji5s341t6BeIOBZ2l_giUKMvK26vDh6HcpNQTlOtWOIpoU9RxwXW4QfJ4BkP7wpavXnr4Qrco_Uc01K-YGBv5L6E_v1jIQeJg" />
-    <rating>PG
-    
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20270101200000 +0000" stop="20270101220000 +0000" channel="PanikTV.gr@SD">
-    <title>Laika Vibes</title>
-    <desc>Όλες οι λαϊκές επιτυχίες που αγαπάς παίζουν δυνατά!</desc>
-    <category lang="el">Music</category>
-    <icon src="https://iptv-epg.org/images/QdRLPClYRJCrOyhu6IBqpskZnYMClI0yvucIsRqVm9Jwcdl_3oZ9An6swdfg5jN2Cb2ViEkPVmQWW2wdFYDgjVMZEY3YI4aZGJ47riHMJXI2QeE4qO-Nz1go62HhyJJf_napL_3QshWNVdhoqx2WUay7M5zjWsxEiw" />
-    <rating>PG
-    
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20270101220000 +0000" stop="20270102010000 +0000" channel="PanikTV.gr@SD">
-    <title>After Hours Hits</title>
-    <desc>Τα μεγαλύτερα hits παίζουν μέχρι το πρωί.</desc>
-    <category lang="el">Music</category>
-    <icon src="https://iptv-epg.org/images/9CgoW-1ASH-cHdM1B9y5LIWHxPD3te_HX8ggwIC8mcyfF1Ug-j21YIdNar8IplbXlv8euizWQm4Uf4gwZEyV8YY5zFkNdwJemqucY5eSXjWJSPXe_3nsSNo3VhD9wFlw5qcjqP9Wq76WnbdfydolCSudNlUukbZqxMk" />
-    <rating>PG
-    
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20270102010000 +0000" stop="20270102040000 +0000" channel="PanikTV.gr@SD">
-    <title>After Hours Hits</title>
-    <desc>Τα μεγαλύτερα hits παίζουν μέχρι το πρωί.</desc>
-    <category lang="el">Music</category>
-    <icon src="https://iptv-epg.org/images/9CgoW-1ASH-cHdM1B9y5LIWHxPD3te_HX8ggwIC8mcyfF1Ug-j21YIdNar8IplbXlv8euizWQm4Uf4gwZEyV8YY5zFkNdwJemqucY5eSXjWJSPXe_3nsSNo3VhD9wFlw5qcjqP9Wq76WnbdfydolCSudNlUukbZqxMk" />
-    <rating>PG
-    
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20270102040000 +0000" stop="20270102080000 +0000" channel="PanikTV.gr@SD">
-    <title>Wake Up Hits</title>
-    <desc>Ξεκίνα δυνατά την ημέρα σου με επιτυχίες back to back!</desc>
-    <category lang="el">Music</category>
-    <icon src="https://iptv-epg.org/images/K5a7nPj5JPyavYfPw2GOU47tysaNYBL97-JCtGb0mQMxzypr-BclNZgkEpW7muKMEy_u28CfswvHDi5U3KNtpYIVPq3BlboR23VxnxPfM-zzr8kF-1lyYcC6zyjL9FW7_J2N5I5aByu2KbA55yhly3fpZlFTCpbA3G0" />
-    <rating>PG
-    
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20270102080000 +0000" stop="20270102100000 +0000" channel="PanikTV.gr@SD">
-    <title>PANIK Hits</title>
-    <desc>Non-stop οι μεγαλύτερες PANIK επιτυχίες!</desc>
-    <category lang="el">Music</category>
-    <icon src="https://iptv-epg.org/images/DeDOu5d3CpKWE5K9MQxPXK4raK9cuhsu_NItRXCOUjRaP2uBwm5WeTUVCNcyaM1D2beHwh0zMn3v8JSKao1_vK6JBZPPCqjRQuJ9Tn04MiaBz2JtBQ52_i72E6kFCepzKFXO3MsSrVDI1Bw0kf3ZusnsjBqWxoe8-g" />
-    <rating>PG
-    
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20270102100000 +0000" stop="20270102140000 +0000" channel="PanikTV.gr@SD">
-    <title>All New</title>
-    <desc>Ό,τι πιο νέο παίζει τώρα, όλα τα καινούργια and hot tracks.</desc>
-    <category lang="el">Music</category>
-    <icon src="https://iptv-epg.org/images/XZmefasswtTzzYlAmvpQxtmw64jbxSYosl3f3fW_UAn_v1TZCSYgKUhsfgQNzWGYB0VY5nsTpsY9nlkb4jVmcSE-L5PrCMiNo46vtbYesKQe8gjAkGb8LJMYyWTlvog1VIqkz3vo38HZCB1Oc9LcwoKijVdFRz3Quzw" />
-    <rating>PG
-    
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20270102140000 +0000" stop="20270102160000 +0000" channel="PanikTV.gr@SD">
-    <title>Viral Hits</title>
-    <desc>PANIK hits που έχουν γίνει Viral και παίζουν παντού.</desc>
-    <category lang="el">Music</category>
-    <icon src="https://iptv-epg.org/images/keHQYDOGV4i6XIsqSeV9KZgAc8i3Ex9N08nwkQRvGyg28ZgArjE1y0VLWLIDIr49loDmCj7vmJb4LZbBYCsEI3xdDl_AYMhFijE1IBSjkFf4pD0XHW_IN-yuRgMHhKvJCQ7Kk_mjDPAqXIHRJTbqo-PfrT-hOEHITvU" />
-    <rating>PG
-    
-      <value>PG</value>
-    </rating>
+  <programme start="20270102150000 +0000" stop="20270102160000 +0000" channel="TV100.gr@SD">
+    <title>[再]-真天地開闢集団-ジグザグ スペシャル</title>
+    <desc>-真天地開闢集団-ジグザグのミュージックビデオ特集！ www.mjtv.jp</desc>
+    <date>20270102</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
   <programme start="20261231073000 +0000" stop="20261231091500 +0000" channel="Action24.gr@SD">
     <title>Μέσα στα Χιόνια</title>

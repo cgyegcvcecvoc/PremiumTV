@@ -25,7 +25,6 @@
   </channel>
   <channel id="nx-ghost.fi">
     <display-name>Ghost</display-name>
-    <icon src="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AU2300006P6_20260812T040830SQUARE.png&amp;h=250" />
   </channel>
   <channel id="Hero.fi@SD">
     <display-name>Hero</display-name>
@@ -92,13 +91,15 @@
   <channel id="STARChannel.fi@SD">
     <display-name>STAR Channel (720p)</display-name>
     <display-name>STAR Channel (Backup 1)</display-name>
-    <display-name>like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Movies" tvg-country="BG",Star Channel (Bulgaria)</display-name>
-    <display-name>Star Channel (Chile) (720p)</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png" />
   </channel>
   <channel id="StarChannel.fi">
     <display-name>Star Channel Finland</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/500px-Star_Channel_2020.svg.png" />
+  </channel>
+  <channel id="Eveo.fi">
+    <display-name>TapahtumaTV Eveo</display-name>
+    <icon src="https://i.imgur.com/sR8nA8w.png" />
   </channel>
   <channel id="premiumtv.finland.tv5">
     <display-name>TV5</display-name>
@@ -182,6 +183,10 @@
   <channel id="NopolaNews.fi@SD">
     <display-name>Nopola News (1080p) [Not 24/7]</display-name>
     <icon src="https://i.imgur.com/vDoQaGl.png" />
+  </channel>
+  <channel id="Eveo.fi@SD">
+    <display-name>Eveo (720p) [Not 24/7]</display-name>
+    <icon src="https://i.imgur.com/fFIq7tY.png" />
   </channel>
   <programme start="20261231060000 +0000" stop="20261231100000 +0000" channel="Hero.fi@SD">
     <title>Airing Break</title>
@@ -619,19 +624,14 @@
     <episode-num system="onscreen">S2 E6</episode-num>
     <date>2025</date>
   </programme>
-  <programme start="20261231080500 +0000" stop="20261231085500 +0000" channel="Jim.fi@SD">
-    <title>Transportation</title>
-    <sub-title>Wild Ice</sub-title>
-    <desc>Villijäätä etsimässä. Aviopari matkaa pienkoneella erämaahan retkiluistelemaan syrjäisellä järvellä. Reittilento Pribilofsaarille ajautuu vaikeuksiin sään takia. 20 valjakkokoiraa matkustaa lentorahtina harjoittelemaan Iditarod-kisaa varten. Amerikkalainen realitysarja.</desc>
-    <category lang="en">Documentary</category>
-    <category lang="en">Ice Airport Alaska</category>
-    <episode-num system="onscreen">S4 E7</episode-num>
-    <credits>Adam Boyle
-    
-      <director>Richie Carr</director>
-      <director>Adam Boyle</director>
-    </credits>
-    <date>2023</date>
+  <programme start="20270102150000 +0000" stop="20270102153000 +0000" channel="Hero.fi@SD">
+    <title>Home</title>
+    <sub-title>Unelmien perhekodit</sub-title>
+    <desc>Huvila &amp; Huussi suuntaa Asuntomessuille, jossa ensimmäisenä ovat vuorossa monenlaisten perheiden unelmakodit. Näissä kodeissa nähdään yksilöllisiä ratkaisuja, toimivaa arkea ja kodikasta luksusta. Kotimainen sisustusohjelma.</desc>
+    <category lang="en">Finnish</category>
+    <category lang="en">Lifestyle</category>
+    <episode-num system="onscreen">S6 E1</episode-num>
+    <date>2026</date>
   </programme>
   <programme start="20261231085500 +0000" stop="20261231095000 +0000" channel="Jim.fi@SD">
     <title>Burgerimiehet Välimerellä</title>
@@ -1434,24 +1434,6 @@
     </credits>
     <date>2026</date>
   </programme>
-  <programme start="20261231080000 +0000" stop="20261231090000 +0000" channel="Liv.fi@SD">
-    <title>Huvila &amp; Huussi</title>
-    <sub-title>Tyyliä ja turvallisuutta maisemaa kunnioittaen</sub-title>
-    <desc>Tyyliä ja turvallisuutta maisemaa kunnioittaen. Kaija Koo toivoo mökilleen upeaan maisemaan istuvaa kokonaisuutta. Toiveissa on harmoninen kokonaisuus, koska sekä pihalla että talossa on tarkoitus tulevaisuudessa tehdä musiikkia.\nOnnistuuko Laura täyttämään Kaijan kaikki pihatoiveet, tontin haastavuudesta huolimatta?\n Kotimainen sisustusohjelma.</desc>
-    <category lang="en">Finnish</category>
-    <category lang="en">Leisure</category>
-    <category lang="en">Lifestyle</category>
-    <episode-num system="onscreen">S16 E5</episode-num>
-    <credits>Mikko Vesanen
-    
-      <actor>Niko Lindfors</actor>
-      <actor>Taina Nieminen</actor>
-      <actor>Rose-Marie Riihimäki</actor>
-      <actor>Ville Heino</actor>
-      <actor>Mikko Vesanen</actor>
-    </credits>
-    <date>2024</date>
-  </programme>
   <programme start="20261231090000 +0000" stop="20261231095500 +0000" channel="Liv.fi@SD">
     <title>Koti koiralle</title>
     <sub-title>Jakso 9</sub-title>
@@ -2211,14 +2193,23 @@
     </credits>
     <date>2026</date>
   </programme>
-  <programme start="20261231073500 +0000" stop="20261231090000 +0000" channel="MTV3.fi@HD">
-    <title>Pirunpeli</title>
-    <sub-title>'Kaks kirjainta - BS'</sub-title>
-    <desc>Pirunpeli on psykologinen kilpailureality, jossa 12 julkisuudesta tuttua pelaajaa muuttaa asumaan saman katon alle. He antautuvat pelin armoille, eikä kukaan tiedä mikä heitä odottaa. Vain yksi asia on ensi metreistä asti selvää – peli on epäreilu. Pelaajat ottavat toisistaan mittaa erilaisissa älykkyyttä ja loogista päättelyä vaativissa peleissä ja päättävät toistensa kohtalosta äänestämällä.</desc>
-    <category lang="en">Finnish</category>
-    <category lang="en">Reality TV</category>
-    <category lang="en">Entertainment</category>
-    <episode-num system="onscreen">S2 E4</episode-num>
+  <programme start="20270102145500 +0000" stop="20270102155500 +0000" channel="Liv.fi@SD">
+    <title>Uusi elämä Floridassa</title>
+    <sub-title>Episode 12</sub-title>
+    <desc>Sadetta pakoon. Haastavatkin luonnonolosuhteet määrittelevät osaltaan elämää Floridassa: Seán ja Áine kunnostavat kotiaan hurrikaanin jäljiltä, Laura perheineen järjestää itsenäisyyspäivän juhlaa rankkasateessa, ja elokuvaohjaaja Damian etsii kuvauspaikkoja alligaattoreja kuhisevassa Evergladesissa. Englantilainen lifestyleohjelma.</desc>
+    <category lang="en">Docusoap</category>
+    <category lang="en">Documentary</category>
+    <category lang="en">Escape to Florida</category>
+    <episode-num system="onscreen">S1 E12</episode-num>
+    <credits>Sean
+    
+      <director>Gary John Senior</director>
+      <director>Muchengeti Madhovi</director>
+      <actor>Camilla Ohtaën</actor>
+      <actor>Shudie Donnelly</actor>
+      <actor>Laura Saltire</actor>
+      <actor>Sean</actor>
+    </credits>
     <date>2026</date>
   </programme>
   <programme start="20261231090000 +0000" stop="20261231093000 +0000" channel="MTV3.fi@HD">
@@ -3179,34 +3170,14 @@
     <episode-num system="onscreen">S4 E1</episode-num>
     <date>2026</date>
   </programme>
-  <programme start="20261231075000 +0000" stop="20261231085000 +0000" channel="Nelonen.fi@SD">
-    <title>Miraculous World: Shanghai, Lady Dragonin legenda</title>
-    <desc>Fantasia-animaation pääosassa on teini-ikäinen salainen supersankari Marinette, joka matkustaa ihastuksensa perässä Shanghaihin. Heti Kiinaan saavuttuaan hän joutuu kuitenkin ryöstetyksi ja menettää samassa rytäkässä myös maagiset jalokivensä. Kaikeksi onneksi Marinette saa hädän hetkellä uuden neuvokkaan ystävän. Suomenkielisen version äänirooleissa: Emma Louhivuori, Ella Tarvonen, Henri Piispanen, Maija Lang, Taisto Oksanen. Ohjaus: Thomas Astruc.</desc>
-    <category lang="en">Children's</category>
-    <category lang="en">Children</category>
-    <credits>Thomas Astruc
-    
-      <director>Thomas Astruc</director>
-    </credits>
-    <date>2021</date>
-  </programme>
-  <programme start="20261231085000 +0000" stop="20261231085500 +0000" channel="Nelonen.fi@SD">
-    <title>Tulossa</title>
-    <sub-title>The Voice of Finland</sub-title>
-    <desc>Tulossa Nelonen Median kanavilla. Kotimainen ohjelma.</desc>
+  <programme start="20270102143500 +0000" stop="20270102150500 +0000" channel="MTV3.fi@HD">
+    <title>Kolmosvaihde</title>
+    <desc>Kausi 8, 6/11 Jyväskylän MM-rallin tunnelmissa. Sorateiden Grand Prix juhlisti tapahtuman 75-vuotista taivalta elokuussa. Ohjelman vieraana ovat muun muassa Markku Alén, Marcus Grönholm, Ari Vatanen ja Esapekka Lappi.</desc>
     <category lang="en">Finnish</category>
-    <category lang="en">Other</category>
-    <category lang="en">Entertainment</category>
-    <category lang="en">Season</category>
-    <episode-num system="onscreen">S1</episode-num>
-    <date>2026</date>
-  </programme>
-  <programme start="20261231085500 +0000" stop="20261231090000 +0000" channel="Nelonen.fi@SD">
-    <title>Music and Arts</title>
-    <desc>Ilta-Sanomissa julkaistaan kuukausittain kymmeniä lukijoiden kuvaamia videoita. Näistä videoista kootaan viikoittain Sain sen videolle -ohjelma, jota voi seurata Neloselta ja Ruudusta.</desc>
-    <category lang="en">Finnish</category>
-    <category lang="en">Entertainment</category>
-    <episode-num system="onscreen">S6 E3</episode-num>
+    <category lang="en">Motor Sport</category>
+    <category lang="en">Sport</category>
+    <category>Sports</category>
+    <episode-num system="onscreen">S8 E6</episode-num>
     <date>2026</date>
   </programme>
   <programme start="20261231090000 +0000" stop="20261231104500 +0000" channel="Nelonen.fi@SD">
@@ -4285,33 +4256,45 @@
     </credits>
     <date>2025</date>
   </programme>
-  <programme start="20261231081000 +0000" stop="20261231083500 +0000" channel="TV5.fi">
-    <title>Asunnon metsästäjät</title>
-    <sub-title>Country Mouse vs. Uptown Girl</sub-title>
-    <desc>Asunnon ostaminen ei ole helppoa, varsinkaan silloin, kun kaupat tehdään ulkomailla. Sarjassa seurataan asunnonvälittäjien ja asiakkaiden kintereillä ympäri maailmaa.</desc>
-    <category lang="en">Reality TV</category>
-    <category lang="en">Entertainment</category>
-    <category lang="en">House Hunters</category>
-    <episode-num system="onscreen">S274 E6</episode-num>
-    <credits>Brooke Drogmund
+  <programme start="20270102143000 +0000" stop="20270102150000 +0000" channel="Nelonen.fi@SD">
+    <title>Ehtoolehto</title>
+    <sub-title>Jakso 2</sub-title>
+    <desc>Ehtoolehdon asukkaiden huoneista katoaa tavaroita ja asukkaita, mutta lääkkeet vain lisääntyvät. Salaperäinen Mika kertoo Siirille ja Irmalle lääkkeistä jotain hämmentävää. (23') Ohjelmatekstitys.</desc>
+    <category lang="en">Finnish</category>
+    <category lang="en">Drama</category>
+    <episode-num system="onscreen">S1 E2</episode-num>
+    <credits>Heikki Nousiainen
     
-      <director>Brooke Drogmund</director>
+      <director>Taru Mäkelä</director>
+      <actor>Leena Uotila</actor>
+      <actor>Rea Mauranen</actor>
+      <actor>Eeva Litmanen</actor>
+      <actor>Jarkko Niemi</actor>
+      <actor>Vera Kiiskinen</actor>
+      <actor>Minttu Mustakallio</actor>
+      <actor>Heikki Nousiainen</actor>
     </credits>
     <date>2025</date>
   </programme>
-  <programme start="20261231083500 +0000" stop="20261231090000 +0000" channel="TV5.fi">
-    <title>Haaveena Hirsitalo</title>
-    <sub-title>Minnesota Great Plains Cabin</sub-title>
-    <desc>Asunnonostajat lähtevät etsimään hulppeita hirsimökkejä Havaijin tulivuorimökeistä Appalakkien vuoristoon.</desc>
-    <category lang="en">Reality TV</category>
-    <category lang="en">Entertainment</category>
-    <category lang="en">Log Cabin Living</category>
-    <episode-num system="onscreen">S6 E1</episode-num>
-    <credits>Brandon Hanson
+  <programme start="20270102150000 +0000" stop="20270102153000 +0000" channel="Nelonen.fi@SD">
+    <title>Ehtoolehto</title>
+    <sub-title>Jakso 3</sub-title>
+    <desc>Ehtoolehdon pihaan ilmestyy uusi sähköauto ja Siirin ovelle outo paketti. Erkki Hiukkanen remontoi pyytämättä. Siiri ja Irma tekevät Virpi Hiukkasesta kirjallisen valituksen, yllättävin seurauksin. (24') Ohjelmatekstitys.</desc>
+    <category lang="en">Finnish</category>
+    <category lang="en">Drama</category>
+    <episode-num system="onscreen">S1 E3</episode-num>
+    <credits>Heikki Nousiainen
     
-      <director>Brandon Hanson</director>
+      <director>Taru Mäkelä</director>
+      <actor>Leena Uotila</actor>
+      <actor>Rea Mauranen</actor>
+      <actor>Eeva Litmanen</actor>
+      <actor>Jarkko Niemi</actor>
+      <actor>Vera Kiiskinen</actor>
+      <actor>Minttu Mustakallio</actor>
+      <actor>Heikki Nousiainen</actor>
     </credits>
-    <date>2018</date>
+    <date>2025</date>
   </programme>
   <programme start="20261231090000 +0000" stop="20261231092500 +0000" channel="TV5.fi">
     <title>Haaveena Hirsitalo</title>
@@ -6042,17 +6025,19 @@
     </credits>
     <date>2025</date>
   </programme>
-  <programme start="20261231080500 +0000" stop="20261231090000 +0000" channel="YleTV1.fi@SD">
-    <title>Revontulien armoilla</title>
-    <desc>Auringosta tuleva hiukkasmyrsky saa aikaan komeita revontulia. Se voi myös vahingoittaa satelliitteja sekä lamauttaa sähkö- ja tietoliikenneverkkoja. Elokuva kertoo uutta tietoa aurinkomyrskyn vaaroista. O. Simo Sipola.</desc>
+  <programme start="20270102144000 +0000" stop="20270102151200 +0000" channel="YleTeemaFem.fi@SD">
+    <title>Orpojen joulu</title>
+    <desc>Orpojen joulu -dokumentti on tekijänsä henkilökohtainen löytöretki. Anu matkustaa vieraaseen kaupunkiin etsimään isäänsä, josta on nähnyt vain valokuvan. Täyttyykö isän kokoinen aukko sielussa?</desc>
     <category lang="en">Finnish</category>
     <category lang="en">Documentary</category>
     <category lang="en">Movies</category>
-    <credits>Simo Sipola
+    <credits>Juha-Pekka Inkinen
     
-      <director>Simo Sipola</director>
+      <director>Anu Kuivalainen</director>
+      <actor>Anu Kuivalainen</actor>
+      <actor>Juha-Pekka Inkinen</actor>
     </credits>
-    <date>2019</date>
+    <date>1994</date>
   </programme>
   <programme start="20261231090000 +0000" stop="20261231100000 +0000" channel="YleTV1.fi@SD">
     <title>Samaa sukua</title>
@@ -6973,6 +6958,37 @@
       <director>Arto Laukkanen</director>
     </credits>
     <date>2024</date>
+  </programme>
+  <programme start="20270102145000 +0000" stop="20270102145500 +0000" channel="YleTV1.fi@SD">
+    <title>Novosti Yle</title>
+    <sub-title>Yle Novosti</sub-title>
+    <desc>Новости о Финляндии на русском языке. Uutisia Suomesta venäjän kielellä.</desc>
+    <category lang="en">Finnish</category>
+    <category lang="en">News</category>
+    <category lang="en">News and Magazine</category>
+    <category lang="en">Season</category>
+    <episode-num system="onscreen">S1</episode-num>
+    <date>2027</date>
+  </programme>
+  <programme start="20270102145500 +0000" stop="20270102150000 +0000" channel="YleTV1.fi@SD">
+    <title>Yle Uutiset viittomakielellä</title>
+    <sub-title>Viittomakieliset uutiset</sub-title>
+    <desc>Yle Uutiset viittomakielellä kertoo päivän tärkeimmät uutisaiheet viittomakielellä. Ohjelma käsittelee myös kuuroihin ja viittomakieleen liittyviä aiheita. Uutisankkureina toimivat äidinkieleltään viittomakieliset kuurot. Uutiset toimitetaan vuoden jokaisena päivänä.</desc>
+    <category lang="en">Finnish</category>
+    <category lang="en">News</category>
+    <category lang="en">News and Magazine</category>
+    <category lang="en">Season</category>
+    <episode-num system="onscreen">S1</episode-num>
+    <date>2027</date>
+  </programme>
+  <programme start="20270102150000 +0000" stop="20270102151000 +0000" channel="YleTV1.fi@SD">
+    <title>Yle Uutiset</title>
+    <desc>Yle Uutiset toimittaa uutislähetyksiä TV1:ssä ja Areenassa varhaisesta aamusta alkaen. Illan päälähetykset klo 18:00 ja 20.30 kokoavat sinulle päivän tärkeimmät uutiset Suomesta ja maailmalta.</desc>
+    <category lang="en">Finnish</category>
+    <category lang="en">News</category>
+    <category lang="en">News and Magazine</category>
+    <episode-num system="onscreen">S2027</episode-num>
+    <date>2027</date>
   </programme>
   <programme start="20261231080000 +0000" stop="20261231091600 +0000" channel="YleTV2.fi@SD">
     <title>Jungle Book</title>
@@ -8263,5 +8279,45 @@
     <category>Sports</category>
     <episode-num system="onscreen">S1</episode-num>
     <date>2027</date>
+  </programme>
+  <programme start="20270102142500 +0000" stop="20270102145600 +0000" channel="YleTV2.fi@SD">
+    <title>Reinikainen</title>
+    <sub-title>Kun toimeen tartutaan</sub-title>
+    <desc>1/15. Komediasarja konstaapeli Reinikaisesta, joka muuttaa Hämeenperältä kaupunkiin, oppii puhumaan käsillään ja tutustuu järjestyspoliisin työhön. Ensimmäinen osa esitetty alunperin 1982 pitkänä versiona, joka jaettu 1985 kahdeksi erilliseksi osaksi.</desc>
+    <category lang="en">Finnish</category>
+    <category lang="en">Comedy</category>
+    <episode-num system="onscreen">S1 E1</episode-num>
+    <credits>Tuija Vuolle
+    
+      <director>Jouni Tuokkola</director>
+      <actor>Tenho Saurén</actor>
+      <actor>Pentti Kultala</actor>
+      <actor>Mauri Kuosmanen</actor>
+      <actor>Seppo Maijala</actor>
+      <actor>Esko Roine</actor>
+      <actor>Antti Seppä</actor>
+      <actor>Tuija Vuolle</actor>
+    </credits>
+    <date>1982</date>
+  </programme>
+  <programme start="20270102145600 +0000" stop="20270102152600 +0000" channel="YleTV2.fi@SD">
+    <title>Reinikainen</title>
+    <sub-title>Toinen toisemme ja poliisi</sub-title>
+    <desc>Konstaapeli Reinikainen solmii ystävyys-, yhteistyö- ja avunantosopimuksen sosiaalivirkailija Ailin ja tämän 40 orvon kanan kanssa. Ensimmäinen osa esitetty alunperin 1982 pitkänä versiona, joka jaettu 1985 kahdeksi erilliseksi osaksi.</desc>
+    <category lang="en">Finnish</category>
+    <category lang="en">Comedy</category>
+    <episode-num system="onscreen">S1 E2</episode-num>
+    <credits>Tuija Vuolle
+    
+      <director>Jouni Tuokkola</director>
+      <actor>Tenho Saurén</actor>
+      <actor>Pentti Kultala</actor>
+      <actor>Mauri Kuosmanen</actor>
+      <actor>Seppo Maijala</actor>
+      <actor>Esko Roine</actor>
+      <actor>Antti Seppä</actor>
+      <actor>Tuija Vuolle</actor>
+    </credits>
+    <date>1982</date>
   </programme>
 </tv>

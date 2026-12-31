@@ -35,10 +35,6 @@
     <display-name>Bandung TV (360p)</display-name>
     <icon src="https://i.postimg.cc/JzqSzcj9/200px-Logo-bdg-tv-2016.png" />
   </channel>
-  <channel id="BatamTV.id@SD">
-    <display-name>Batam TV (480p) [Not 24/7]</display-name>
-    <icon src="https://i.imgur.com/lo7YXnW.png" />
-  </channel>
   <channel id="BRTV.id@SD">
     <display-name>BRTV (Indonesia) (720p)</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/id/1/1f/Logo_BRTV.png" />
@@ -59,10 +55,6 @@
     <display-name>Jek TV (720p) [Not 24/7]</display-name>
     <icon src="https://i.imgur.com/wh75d1f.png" />
   </channel>
-  <channel id="JTV.id@Kediri">
-    <display-name>JTV Kediri (1080p) [Not 24/7]</display-name>
-    <icon src="https://i.imgur.com/mIDWIQk.png" />
-  </channel>
   <channel id="JTV.id@Madiun">
     <display-name>JTV Madiun (720p)</display-name>
     <icon src="https://i.imgur.com/mIDWIQk.png" />
@@ -74,6 +66,10 @@
   <channel id="MaduTV.id@SD">
     <display-name>Madu TV (1080p) [Not 24/7]</display-name>
     <icon src="https://i.imgur.com/cKpgbgW.png" />
+  </channel>
+  <channel id="MGSTV.id@SD">
+    <display-name>MGSTV (360p) [Not 24/7]</display-name>
+    <icon src="https://i.imgur.com/MYU7dsZ.png" />
   </channel>
   <channel id="PKTV.id@SD">
     <display-name>PKTV (480p)</display-name>
@@ -406,7 +402,6 @@
     <display-name>Moji (480p)</display-name>
     <display-name>Moji</display-name>
     <display-name>572969</display-name>
-    <display-name>Moji TV</display-name>
     <icon src="https://i.imgur.com/mM9zapJ.png" />
   </channel>
   <channel id="NusantaraTV.id@SD">
@@ -436,6 +431,10 @@
   <channel id="TVMu.id@SD">
     <display-name>TV Mu (720p) [Not 24/7]</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/id/d/d0/TvMu.png" />
+  </channel>
+  <channel id="TVTabalong.id@SD">
+    <display-name>TV Tabalong (720p) [Not 24/7]</display-name>
+    <icon src="https://i.imgur.com/2YhDH98.png" />
   </channel>
   <channel id="TVRI.id@HD">
     <display-name>TVRI Nasional</display-name>
@@ -510,7 +509,6 @@
     <display-name>MetroTV.id</display-name>
     <display-name>Metro TV</display-name>
     <display-name>524002</display-name>
-    <display-name>Metro TV (Argentina) (720p)</display-name>
     <icon src="https://iptv-epg.org/images/rbLX-kTVUMwITpvB5rD5Q4FFrGw1Dxdc-9mVCEeJuQ7cRTzWnul5BGWLSGUSgj7zia--JcHNez-cp7VW-k76f4q7N4gqQMKPRSMKngRPNAMBDko" />
   </channel>
   <channel id="LingkarTV.id@SD">
@@ -556,20 +554,6 @@
     <display-name>My Cinema</display-name>
     <icon src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/my-cinema.png" />
   </channel>
-  <programme start="20261231080000 +0000" stop="20261231083000 +0000" channel="DensFoodChannel.id@SD">
-    <title>Masak Bareng</title>
-    <date>20261231</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261231083000 +0000" stop="20261231090000 +0000" channel="DensFoodChannel.id@SD">
-    <title>Ramen(in)</title>
-    <date>20261231</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
   <programme start="20261231090000 +0000" stop="20261231093000 +0000" channel="DensFoodChannel.id@SD">
     <title>Sweet Yummy</title>
     <date>20261231</date>
@@ -790,13 +774,6 @@
   <programme start="20270101130000 +0000" stop="20270102000000 +0000" channel="DensFoodChannel.id@SD">
     <title>Food Stories</title>
     <date>20270101</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261231073000 +0000" stop="20261231083000 +0000" channel="TransTV.id@HD">
-    <title>Insert Pagi</title>
-    <date>20261231</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
@@ -1060,9 +1037,16 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261231073000 +0000" stop="20261231083000 +0000" channel="Trans7.id@HD">
-    <title>Spotlite</title>
-    <date>20261231</date>
+  <programme start="20270102143000 +0000" stop="20270102150000 +0000" channel="TransTV.id@HD">
+    <title>Masak Anti Ribet</title>
+    <date>20270102</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270102150000 +0000" stop="20270102160000 +0000" channel="TransTV.id@HD">
+    <title>Brownis On The Weekend</title>
+    <date>20270102</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
@@ -1308,6 +1292,14 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
+  <programme start="20270102143000 +0000" stop="20270102170000 +0000" channel="Trans7.id@HD">
+    <title>Movievaganza: Sweet 20</title>
+    <desc>Drama komedi musikal Indonesia tahun 2017 yang menceritakan seorang nenek berusia 70 tahun bernama Fatmawati yang secara ajaib kembali ke wujud mudanya pada usia 20 tahun.</desc>
+    <date>20270102</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
   <programme start="20261231073000 +0000" stop="20261231093000 +0000" channel="tvOne.id@HD">
     <title>Apa Kabar Indonesia Pagi</title>
     <date>20261231</date>
@@ -1520,9 +1512,9 @@
     <title>tvOne</title>
     <desc>tvOne.</desc>
   </programme>
-  <programme start="20261231070000 +0000" stop="20261231090000 +0000" channel="TVRI.id@Aceh">
-    <title>TVRI</title>
-    <desc>TVRI.</desc>
+  <programme start="20270102150000 +0000" stop="20270102153000 +0000" channel="tvOne.id@HD">
+    <title>tvOne</title>
+    <desc>tvOne.</desc>
   </programme>
   <programme start="20261231090000 +0000" stop="20261231090300 +0000" channel="TVRI.id@Aceh">
     <title>TVRI</title>
@@ -1748,7 +1740,11 @@
     <title>TVRI</title>
     <desc>TVRI.</desc>
   </programme>
-  <programme start="20261231070000 +0000" stop="20261231090000 +0000" channel="TVRI.id@Bali">
+  <programme start="20270102143000 +0000" stop="20270102150000 +0000" channel="TVRI.id@Aceh">
+    <title>TVRI</title>
+    <desc>TVRI.</desc>
+  </programme>
+  <programme start="20270102150000 +0000" stop="20270102153000 +0000" channel="TVRI.id@Aceh">
     <title>TVRI</title>
     <desc>TVRI.</desc>
   </programme>
@@ -1976,7 +1972,11 @@
     <title>TVRI</title>
     <desc>TVRI.</desc>
   </programme>
-  <programme start="20261231070000 +0000" stop="20261231090000 +0000" channel="TVRI.id@BangkaBelitung">
+  <programme start="20270102143000 +0000" stop="20270102150000 +0000" channel="TVRI.id@Bali">
+    <title>TVRI</title>
+    <desc>TVRI.</desc>
+  </programme>
+  <programme start="20270102150000 +0000" stop="20270102153000 +0000" channel="TVRI.id@Bali">
     <title>TVRI</title>
     <desc>TVRI.</desc>
   </programme>
@@ -2204,7 +2204,11 @@
     <title>TVRI</title>
     <desc>TVRI.</desc>
   </programme>
-  <programme start="20261231070000 +0000" stop="20261231090000 +0000" channel="TVRI.id@Bengkulu">
+  <programme start="20270102143000 +0000" stop="20270102150000 +0000" channel="TVRI.id@BangkaBelitung">
+    <title>TVRI</title>
+    <desc>TVRI.</desc>
+  </programme>
+  <programme start="20270102150000 +0000" stop="20270102153000 +0000" channel="TVRI.id@BangkaBelitung">
     <title>TVRI</title>
     <desc>TVRI.</desc>
   </programme>
@@ -2432,7 +2436,11 @@
     <title>TVRI</title>
     <desc>TVRI.</desc>
   </programme>
-  <programme start="20261231070000 +0000" stop="20261231090000 +0000" channel="TVRI.id@CentralJava">
+  <programme start="20270102143000 +0000" stop="20270102150000 +0000" channel="TVRI.id@Bengkulu">
+    <title>TVRI</title>
+    <desc>TVRI.</desc>
+  </programme>
+  <programme start="20270102150000 +0000" stop="20270102153000 +0000" channel="TVRI.id@Bengkulu">
     <title>TVRI</title>
     <desc>TVRI.</desc>
   </programme>
@@ -2660,7 +2668,11 @@
     <title>TVRI</title>
     <desc>TVRI.</desc>
   </programme>
-  <programme start="20261231070000 +0000" stop="20261231090000 +0000" channel="TVRI.id@CentralKalimantan">
+  <programme start="20270102143000 +0000" stop="20270102150000 +0000" channel="TVRI.id@CentralJava">
+    <title>TVRI</title>
+    <desc>TVRI.</desc>
+  </programme>
+  <programme start="20270102150000 +0000" stop="20270102153000 +0000" channel="TVRI.id@CentralJava">
     <title>TVRI</title>
     <desc>TVRI.</desc>
   </programme>
@@ -2888,7 +2900,11 @@
     <title>TVRI</title>
     <desc>TVRI.</desc>
   </programme>
-  <programme start="20261231070000 +0000" stop="20261231090000 +0000" channel="TVRI.id@CentralSulawesi">
+  <programme start="20270102143000 +0000" stop="20270102150000 +0000" channel="TVRI.id@CentralKalimantan">
+    <title>TVRI</title>
+    <desc>TVRI.</desc>
+  </programme>
+  <programme start="20270102150000 +0000" stop="20270102153000 +0000" channel="TVRI.id@CentralKalimantan">
     <title>TVRI</title>
     <desc>TVRI.</desc>
   </programme>
@@ -3116,7 +3132,11 @@
     <title>TVRI</title>
     <desc>TVRI.</desc>
   </programme>
-  <programme start="20261231070000 +0000" stop="20261231090000 +0000" channel="TVRI.id@EastJava">
+  <programme start="20270102143000 +0000" stop="20270102150000 +0000" channel="TVRI.id@CentralSulawesi">
+    <title>TVRI</title>
+    <desc>TVRI.</desc>
+  </programme>
+  <programme start="20270102150000 +0000" stop="20270102153000 +0000" channel="TVRI.id@CentralSulawesi">
     <title>TVRI</title>
     <desc>TVRI.</desc>
   </programme>
@@ -3344,7 +3364,11 @@
     <title>TVRI</title>
     <desc>TVRI.</desc>
   </programme>
-  <programme start="20261231070000 +0000" stop="20261231090000 +0000" channel="TVRI.id@EastKalimantan">
+  <programme start="20270102143000 +0000" stop="20270102150000 +0000" channel="TVRI.id@EastJava">
+    <title>TVRI</title>
+    <desc>TVRI.</desc>
+  </programme>
+  <programme start="20270102150000 +0000" stop="20270102153000 +0000" channel="TVRI.id@EastJava">
     <title>TVRI</title>
     <desc>TVRI.</desc>
   </programme>
@@ -3572,7 +3596,11 @@
     <title>TVRI</title>
     <desc>TVRI.</desc>
   </programme>
-  <programme start="20261231070000 +0000" stop="20261231090000 +0000" channel="TVRI.id@EastNusaTenggara">
+  <programme start="20270102143000 +0000" stop="20270102150000 +0000" channel="TVRI.id@EastKalimantan">
+    <title>TVRI</title>
+    <desc>TVRI.</desc>
+  </programme>
+  <programme start="20270102150000 +0000" stop="20270102153000 +0000" channel="TVRI.id@EastKalimantan">
     <title>TVRI</title>
     <desc>TVRI.</desc>
   </programme>
@@ -3800,7 +3828,11 @@
     <title>TVRI</title>
     <desc>TVRI.</desc>
   </programme>
-  <programme start="20261231070000 +0000" stop="20261231090000 +0000" channel="TVRI.id@Gorontalo">
+  <programme start="20270102143000 +0000" stop="20270102150000 +0000" channel="TVRI.id@EastNusaTenggara">
+    <title>TVRI</title>
+    <desc>TVRI.</desc>
+  </programme>
+  <programme start="20270102150000 +0000" stop="20270102153000 +0000" channel="TVRI.id@EastNusaTenggara">
     <title>TVRI</title>
     <desc>TVRI.</desc>
   </programme>
@@ -4028,7 +4060,11 @@
     <title>TVRI</title>
     <desc>TVRI.</desc>
   </programme>
-  <programme start="20261231070000 +0000" stop="20261231090000 +0000" channel="TVRI.id@Jakarta">
+  <programme start="20270102143000 +0000" stop="20270102150000 +0000" channel="TVRI.id@Gorontalo">
+    <title>TVRI</title>
+    <desc>TVRI.</desc>
+  </programme>
+  <programme start="20270102150000 +0000" stop="20270102153000 +0000" channel="TVRI.id@Gorontalo">
     <title>TVRI</title>
     <desc>TVRI.</desc>
   </programme>
@@ -4256,7 +4292,11 @@
     <title>TVRI</title>
     <desc>TVRI.</desc>
   </programme>
-  <programme start="20261231070000 +0000" stop="20261231090000 +0000" channel="TVRI.id@Jambi">
+  <programme start="20270102143000 +0000" stop="20270102150000 +0000" channel="TVRI.id@Jakarta">
+    <title>TVRI</title>
+    <desc>TVRI.</desc>
+  </programme>
+  <programme start="20270102150000 +0000" stop="20270102153000 +0000" channel="TVRI.id@Jakarta">
     <title>TVRI</title>
     <desc>TVRI.</desc>
   </programme>
@@ -4484,7 +4524,11 @@
     <title>TVRI</title>
     <desc>TVRI.</desc>
   </programme>
-  <programme start="20261231070000 +0000" stop="20261231090000 +0000" channel="TVRI.id@Lampung">
+  <programme start="20270102143000 +0000" stop="20270102150000 +0000" channel="TVRI.id@Jambi">
+    <title>TVRI</title>
+    <desc>TVRI.</desc>
+  </programme>
+  <programme start="20270102150000 +0000" stop="20270102153000 +0000" channel="TVRI.id@Jambi">
     <title>TVRI</title>
     <desc>TVRI.</desc>
   </programme>
@@ -4712,7 +4756,11 @@
     <title>TVRI</title>
     <desc>TVRI.</desc>
   </programme>
-  <programme start="20261231070000 +0000" stop="20261231090000 +0000" channel="TVRI.id@Maluku">
+  <programme start="20270102143000 +0000" stop="20270102150000 +0000" channel="TVRI.id@Lampung">
+    <title>TVRI</title>
+    <desc>TVRI.</desc>
+  </programme>
+  <programme start="20270102150000 +0000" stop="20270102153000 +0000" channel="TVRI.id@Lampung">
     <title>TVRI</title>
     <desc>TVRI.</desc>
   </programme>
@@ -4940,7 +4988,11 @@
     <title>TVRI</title>
     <desc>TVRI.</desc>
   </programme>
-  <programme start="20261231070000 +0000" stop="20261231090000 +0000" channel="TVRI.id@NorthSulawesi">
+  <programme start="20270102143000 +0000" stop="20270102150000 +0000" channel="TVRI.id@Maluku">
+    <title>TVRI</title>
+    <desc>TVRI.</desc>
+  </programme>
+  <programme start="20270102150000 +0000" stop="20270102153000 +0000" channel="TVRI.id@Maluku">
     <title>TVRI</title>
     <desc>TVRI.</desc>
   </programme>
@@ -5168,7 +5220,11 @@
     <title>TVRI</title>
     <desc>TVRI.</desc>
   </programme>
-  <programme start="20261231070000 +0000" stop="20261231090000 +0000" channel="TVRI.id@NorthSumatra">
+  <programme start="20270102143000 +0000" stop="20270102150000 +0000" channel="TVRI.id@NorthSulawesi">
+    <title>TVRI</title>
+    <desc>TVRI.</desc>
+  </programme>
+  <programme start="20270102150000 +0000" stop="20270102153000 +0000" channel="TVRI.id@NorthSulawesi">
     <title>TVRI</title>
     <desc>TVRI.</desc>
   </programme>
@@ -5396,7 +5452,11 @@
     <title>TVRI</title>
     <desc>TVRI.</desc>
   </programme>
-  <programme start="20261231070000 +0000" stop="20261231090000 +0000" channel="TVRI.id@Papua">
+  <programme start="20270102143000 +0000" stop="20270102150000 +0000" channel="TVRI.id@NorthSumatra">
+    <title>TVRI</title>
+    <desc>TVRI.</desc>
+  </programme>
+  <programme start="20270102150000 +0000" stop="20270102153000 +0000" channel="TVRI.id@NorthSumatra">
     <title>TVRI</title>
     <desc>TVRI.</desc>
   </programme>
@@ -5624,7 +5684,11 @@
     <title>TVRI</title>
     <desc>TVRI.</desc>
   </programme>
-  <programme start="20261231070000 +0000" stop="20261231090000 +0000" channel="TVRI.id@Riau">
+  <programme start="20270102143000 +0000" stop="20270102150000 +0000" channel="TVRI.id@Papua">
+    <title>TVRI</title>
+    <desc>TVRI.</desc>
+  </programme>
+  <programme start="20270102150000 +0000" stop="20270102153000 +0000" channel="TVRI.id@Papua">
     <title>TVRI</title>
     <desc>TVRI.</desc>
   </programme>
@@ -5852,7 +5916,11 @@
     <title>TVRI</title>
     <desc>TVRI.</desc>
   </programme>
-  <programme start="20261231070000 +0000" stop="20261231090000 +0000" channel="TVRI.id@SouthKalimantan">
+  <programme start="20270102143000 +0000" stop="20270102150000 +0000" channel="TVRI.id@Riau">
+    <title>TVRI</title>
+    <desc>TVRI.</desc>
+  </programme>
+  <programme start="20270102150000 +0000" stop="20270102153000 +0000" channel="TVRI.id@Riau">
     <title>TVRI</title>
     <desc>TVRI.</desc>
   </programme>
@@ -6080,7 +6148,11 @@
     <title>TVRI</title>
     <desc>TVRI.</desc>
   </programme>
-  <programme start="20261231070000 +0000" stop="20261231090000 +0000" channel="TVRI.id@SouthSulawesi">
+  <programme start="20270102143000 +0000" stop="20270102150000 +0000" channel="TVRI.id@SouthKalimantan">
+    <title>TVRI</title>
+    <desc>TVRI.</desc>
+  </programme>
+  <programme start="20270102150000 +0000" stop="20270102153000 +0000" channel="TVRI.id@SouthKalimantan">
     <title>TVRI</title>
     <desc>TVRI.</desc>
   </programme>
@@ -6308,7 +6380,11 @@
     <title>TVRI</title>
     <desc>TVRI.</desc>
   </programme>
-  <programme start="20261231070000 +0000" stop="20261231090000 +0000" channel="TVRI.id@SouthSumatra">
+  <programme start="20270102143000 +0000" stop="20270102150000 +0000" channel="TVRI.id@SouthSulawesi">
+    <title>TVRI</title>
+    <desc>TVRI.</desc>
+  </programme>
+  <programme start="20270102150000 +0000" stop="20270102153000 +0000" channel="TVRI.id@SouthSulawesi">
     <title>TVRI</title>
     <desc>TVRI.</desc>
   </programme>
@@ -6536,7 +6612,11 @@
     <title>TVRI</title>
     <desc>TVRI.</desc>
   </programme>
-  <programme start="20261231070000 +0000" stop="20261231090000 +0000" channel="TVRI.id@SoutheastSulawesi">
+  <programme start="20270102143000 +0000" stop="20270102150000 +0000" channel="TVRI.id@SouthSumatra">
+    <title>TVRI</title>
+    <desc>TVRI.</desc>
+  </programme>
+  <programme start="20270102150000 +0000" stop="20270102153000 +0000" channel="TVRI.id@SouthSumatra">
     <title>TVRI</title>
     <desc>TVRI.</desc>
   </programme>
@@ -6764,7 +6844,11 @@
     <title>TVRI</title>
     <desc>TVRI.</desc>
   </programme>
-  <programme start="20261231070000 +0000" stop="20261231090000 +0000" channel="TVRI.id@WestJava">
+  <programme start="20270102143000 +0000" stop="20270102150000 +0000" channel="TVRI.id@SoutheastSulawesi">
+    <title>TVRI</title>
+    <desc>TVRI.</desc>
+  </programme>
+  <programme start="20270102150000 +0000" stop="20270102153000 +0000" channel="TVRI.id@SoutheastSulawesi">
     <title>TVRI</title>
     <desc>TVRI.</desc>
   </programme>
@@ -6992,7 +7076,11 @@
     <title>TVRI</title>
     <desc>TVRI.</desc>
   </programme>
-  <programme start="20261231070000 +0000" stop="20261231090000 +0000" channel="TVRI.id@WestKalimantan">
+  <programme start="20270102143000 +0000" stop="20270102150000 +0000" channel="TVRI.id@WestJava">
+    <title>TVRI</title>
+    <desc>TVRI.</desc>
+  </programme>
+  <programme start="20270102150000 +0000" stop="20270102153000 +0000" channel="TVRI.id@WestJava">
     <title>TVRI</title>
     <desc>TVRI.</desc>
   </programme>
@@ -7220,7 +7308,11 @@
     <title>TVRI</title>
     <desc>TVRI.</desc>
   </programme>
-  <programme start="20261231070000 +0000" stop="20261231090000 +0000" channel="TVRI.id@WestNusaTenggara">
+  <programme start="20270102143000 +0000" stop="20270102150000 +0000" channel="TVRI.id@WestKalimantan">
+    <title>TVRI</title>
+    <desc>TVRI.</desc>
+  </programme>
+  <programme start="20270102150000 +0000" stop="20270102153000 +0000" channel="TVRI.id@WestKalimantan">
     <title>TVRI</title>
     <desc>TVRI.</desc>
   </programme>
@@ -7448,7 +7540,11 @@
     <title>TVRI</title>
     <desc>TVRI.</desc>
   </programme>
-  <programme start="20261231070000 +0000" stop="20261231090000 +0000" channel="TVRI.id@WestPapua">
+  <programme start="20270102143000 +0000" stop="20270102150000 +0000" channel="TVRI.id@WestNusaTenggara">
+    <title>TVRI</title>
+    <desc>TVRI.</desc>
+  </programme>
+  <programme start="20270102150000 +0000" stop="20270102153000 +0000" channel="TVRI.id@WestNusaTenggara">
     <title>TVRI</title>
     <desc>TVRI.</desc>
   </programme>
@@ -7676,7 +7772,11 @@
     <title>TVRI</title>
     <desc>TVRI.</desc>
   </programme>
-  <programme start="20261231070000 +0000" stop="20261231090000 +0000" channel="TVRI.id@WestSulawesi">
+  <programme start="20270102143000 +0000" stop="20270102150000 +0000" channel="TVRI.id@WestPapua">
+    <title>TVRI</title>
+    <desc>TVRI.</desc>
+  </programme>
+  <programme start="20270102150000 +0000" stop="20270102153000 +0000" channel="TVRI.id@WestPapua">
     <title>TVRI</title>
     <desc>TVRI.</desc>
   </programme>
@@ -7904,7 +8004,11 @@
     <title>TVRI</title>
     <desc>TVRI.</desc>
   </programme>
-  <programme start="20261231070000 +0000" stop="20261231090000 +0000" channel="TVRI.id@WestSumatra">
+  <programme start="20270102143000 +0000" stop="20270102150000 +0000" channel="TVRI.id@WestSulawesi">
+    <title>TVRI</title>
+    <desc>TVRI.</desc>
+  </programme>
+  <programme start="20270102150000 +0000" stop="20270102153000 +0000" channel="TVRI.id@WestSulawesi">
     <title>TVRI</title>
     <desc>TVRI.</desc>
   </programme>
@@ -8132,7 +8236,11 @@
     <title>TVRI</title>
     <desc>TVRI.</desc>
   </programme>
-  <programme start="20261231070000 +0000" stop="20261231090000 +0000" channel="TVRI.id@Yogyakarta">
+  <programme start="20270102143000 +0000" stop="20270102150000 +0000" channel="TVRI.id@WestSumatra">
+    <title>TVRI</title>
+    <desc>TVRI.</desc>
+  </programme>
+  <programme start="20270102150000 +0000" stop="20270102153000 +0000" channel="TVRI.id@WestSumatra">
     <title>TVRI</title>
     <desc>TVRI.</desc>
   </programme>
@@ -8360,19 +8468,13 @@
     <title>TVRI</title>
     <desc>TVRI.</desc>
   </programme>
-  <programme start="20261231080000 +0000" stop="20261231083000 +0000" channel="MagnaChannel.id@SD">
-    <title>The Schedule Is Not Available</title>
-    <date>20261231</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20270102143000 +0000" stop="20270102150000 +0000" channel="TVRI.id@Yogyakarta">
+    <title>TVRI</title>
+    <desc>TVRI.</desc>
   </programme>
-  <programme start="20261231083000 +0000" stop="20261231090000 +0000" channel="MagnaChannel.id@SD">
-    <title>The Schedule Is Not Available</title>
-    <date>20261231</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20270102150000 +0000" stop="20270102153000 +0000" channel="TVRI.id@Yogyakarta">
+    <title>TVRI</title>
+    <desc>TVRI.</desc>
   </programme>
   <programme start="20261231090000 +0000" stop="20261231110000 +0000" channel="MagnaChannel.id@SD">
     <title>The Schedule Is Not Available</title>
@@ -8780,10 +8882,9 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261231080000 +0000" stop="20261231085700 +0000" channel="Moji.id@SD">
-    <title>Bisik Pagi</title>
-    <desc>BISIK PAGI.</desc>
-    <date>20261231</date>
+  <programme start="20270102150000 +0000" stop="20270102153000 +0000" channel="MagnaChannel.id@SD">
+    <title>The Schedule Is Not Available</title>
+    <date>20270102</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
@@ -8938,22 +9039,6 @@
   <programme start="20270102000000 +0000" stop="20270103000000 +0000" channel="Moji.id@SD">
     <title>RERUN VNL WOMEN</title>
     <date>20270102</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261231070000 +0000" stop="20261231083000 +0000" channel="NusantaraTV.id@SD">
-    <title>NTV Morning</title>
-    <desc>Sumber informasi yang bisa diakses masyarakat setiap pagi sebelum memulai aktivitas. Menyajikan rangkuman berita utama dari kemarin hingga dini hari.</desc>
-    <date>20261231</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261231083000 +0000" stop="20261231090000 +0000" channel="NusantaraTV.id@SD">
-    <title>Morning Spotlights</title>
-    <desc>Program pagi yang menyoroti current issue setiap harinya, dan dibawakan oleh dua host. Program ini menggabungkan: Hard news yang dikemas secara ringan, Live Report dengan penyajian lebih pop, Info event harian (konser, seminar, workshop, dll), Trending topic &amp; viral content, Lifestyle, Interaksi dengan audiens dan komentar netizen.</desc>
-    <date>20261231</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
@@ -9382,10 +9467,6 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261231070000 +0000" stop="20261231090000 +0000" channel="TVRI.id@HD">
-    <title>TVRI</title>
-    <desc>TVRI.</desc>
-  </programme>
   <programme start="20261231090000 +0000" stop="20261231090300 +0000" channel="TVRI.id@HD">
     <title>TVRI</title>
     <desc>TVRI.</desc>
@@ -9610,19 +9691,13 @@
     <title>TVRI</title>
     <desc>TVRI.</desc>
   </programme>
-  <programme start="20261231080000 +0000" stop="20261231083000 +0000" channel="TVRIWorld.id@SD">
-    <title>The Schedule Is Not Available</title>
-    <date>20261231</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20270102143000 +0000" stop="20270102150000 +0000" channel="TVRI.id@HD">
+    <title>TVRI</title>
+    <desc>TVRI.</desc>
   </programme>
-  <programme start="20261231083000 +0000" stop="20261231090000 +0000" channel="TVRIWorld.id@SD">
-    <title>The Schedule Is Not Available</title>
-    <date>20261231</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20270102150000 +0000" stop="20270102153000 +0000" channel="TVRI.id@HD">
+    <title>TVRI</title>
+    <desc>TVRI.</desc>
   </programme>
   <programme start="20261231090000 +0000" stop="20261231110000 +0000" channel="TVRIWorld.id@SD">
     <title>The Schedule Is Not Available</title>
@@ -9837,20 +9912,6 @@
   <programme start="20270101135900 +0000" stop="20270102000000 +0000" channel="TVRIWorld.id@SD">
     <title>The Schedule Is Not Available</title>
     <date>20270101</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261231080000 +0000" stop="20261231083000 +0000" channel="DAAITV.id@SD">
-    <title>Dr.Panda</title>
-    <date>20261231</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261231083000 +0000" stop="20261231090000 +0000" channel="DAAITV.id@SD">
-    <title>Darwin &amp; Newts</title>
-    <date>20261231</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
@@ -10408,9 +10469,16 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261231070300 +0000" stop="20261231083000 +0000" channel="BTV.id@SD">
-    <title>Jalan Dakwah</title>
-    <date>20261231</date>
+  <programme start="20270102143000 +0000" stop="20270102150000 +0000" channel="DAAITV.id@SD">
+    <title>Tek Tok</title>
+    <date>20270102</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270102150000 +0000" stop="20270102153000 +0000" channel="DAAITV.id@SD">
+    <title>Citraloka</title>
+    <date>20270102</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
@@ -10863,18 +10931,9 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261231080500 +0000" stop="20261231083000 +0000" channel="MetroTV.id@SD">
-    <title>Metro TV</title>
-    <desc>Metro TV.</desc>
-    <date>20261231</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261231083000 +0000" stop="20261231090000 +0000" channel="MetroTV.id@SD">
-    <title>Metro TV</title>
-    <desc>Metro TV.</desc>
-    <date>20261231</date>
+  <programme start="20270102150000 +0000" stop="20270102160000 +0000" channel="BTV.id@SD">
+    <title>Jalan Dakwah</title>
+    <date>20270102</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
@@ -11739,6 +11798,20 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
+  <programme start="20270102143000 +0000" stop="20270102150000 +0000" channel="MetroTV.id@SD">
+    <title>Metro TV</title>
+    <date>20270102</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270102150000 +0000" stop="20270102150500 +0000" channel="MetroTV.id@SD">
+    <title>Metro TV</title>
+    <date>20270102</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
   <programme start="20261231073000 +0000" stop="20261231090300 +0000" channel="TheIndonesiaChannel.id@SD">
     <title>The Home Team</title>
     <desc>golden moments in Indonesias sports history including Olympic matches and regional competition.</desc>
@@ -12155,81 +12228,25 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261231081000 +0000" stop="20261231083500 +0000" channel="KidsTV.id@SD">
-    <title>Ниндзяго: Мастера Кружитцу</title>
-    <desc>Добро пожаловать в Ниндзяго – далёкую волшебную страну, полную тайн и секретов! Здесь вы познакомитесь с искусным ниндзя и его учениками, которые постигают древнее искусство и готовятся стать настоящими ниндзя</desc>
+  <programme start="20270102143000 +0000" stop="20270102150300 +0000" channel="TheIndonesiaChannel.id@SD">
+    <title>Foodiepedia</title>
+    <desc>a culinary show featuring the countrys classic and trendy food and drink items hosted by Indonesia food experts (Original)</desc>
+    <date>20270102</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20261231085700 +0000" stop="20261231090800 +0000" channel="KidsTV.id@SD">
+    <title>м/ф Робокар Поли и его друзья 5 ┊ 13 – Небольшая проблема</title>
+    <desc>Тинтин отказывается играть в мяч, опасаясь разбить очки. Друзья из команды тяжёлой техники придумывают, как помочь ему присоединиться к игре. Реж.: Рой Вижл, Ем Джун Янг. В ролях: Марк Томпсон, Джейсон Гриффит, Ребекка Солер, Вероника Тейлор, Эйлин Стивенс, Дэйв Уиллис. Южная Корея</desc>
     <date>20261231</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261231083500 +0000" stop="20261231084000 +0000" channel="KidsTV.id@SD">
-    <title>м/ф Три кота ┊ 93</title>
-    <desc>История о повседневной жизни, отношениях и приключениях трех маленьких любознательных котят Коржика, Компота и Карамельки. В их большой семье жизнь никогда не стоит на месте: вместе они учатся выражать эмоции, поддерживать друг друга и находить выход из любой ситуации при помощи фантазии и родительского совета. Реж.: Дмитрий Высоцкий. Россия, 2015, приключения, детский, анимация</desc>
-    <date>20261231</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261231084000 +0000" stop="20261231084500 +0000" channel="KidsTV.id@SD">
-    <title>м/ф Три кота ┊ 94</title>
-    <desc>История о повседневной жизни, отношениях и приключениях трех маленьких любознательных котят Коржика, Компота и Карамельки. В их большой семье жизнь никогда не стоит на месте: вместе они учатся выражать эмоции, поддерживать друг друга и находить выход из любой ситуации при помощи фантазии и родительского совета. Реж.: Дмитрий Высоцкий. Россия, 2015, приключения, детский, анимация</desc>
-    <date>20261231</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261231084500 +0000" stop="20261231085000 +0000" channel="KidsTV.id@SD">
-    <title>м/ф Развлечеба</title>
-    <desc>Учеба с интересом и с удовольствием, когда каждый школьный предмет – любимый, а каждый мини-урок превращается в веселую игру. Ученый рыжий кот Кубокот приглашает ребят в мир знаний, который уже не захочется покидать. С таким учителем и другом не соскучишься: в доступной игровой форме, легко и красочно Кубокот объясняет программу младших классов. Каждый короткий выпуск мультсериала посвящен одной т</desc>
-    <date>20261231</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261231085000 +0000" stop="20261231085500 +0000" channel="KidsTV.id@SD">
-    <title>м/ф Простоквашино (Суперцветик)</title>
-    <desc>Шарик, начитавшись книжек, узнает о существовании чудо-цветка «суперцветик», и тот поспорил с Матроскиным, что найдет его. Вера Павловна разрисовала обычный зеленый цветок в разноцветный суперцветик и подкидывает его Шарику. Реж: Михаил Солошенко. В ролях: Иван Охлобыстин, Гарик Сукачев, Юлия Меньшова, Алексей Онежен, Антон Табаков, Андрей Тенетко, Ольга Голованова, Энджел Жуков, Татьяна Васильева</desc>
-    <date>20261231</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261231085500 +0000" stop="20261231090000 +0000" channel="KidsTV.id@SD">
-    <title>м/ф Простоквашино (Неудобный гость)</title>
-    <desc>К дяде Федору в гости приезжает Шарик. Но своим приездом Шарик ставит в неудобную ситуацию Федора перед девочкой Олей. Реж: Михаил Солошенко. В ролях: Иван Охлобыстин, Гарик Сукачев, Юлия Меньшова, Алексей Онежен, Антон Табаков, Андрей Тенетко, Ольга Голованова, Энджел Жуков, Татьяна Васильева, Никита Волков. Россия, 2018, детский, для всей семьи, анимация</desc>
-    <date>20261231</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261231090000 +0000" stop="20261231090500 +0000" channel="KidsTV.id@SD">
-    <title>м/ф Простоквашино (Ужасная тренировка)</title>
-    <desc>Оля находит диск с фильмом ужасов и предлагает всем вместе его посмотреть, но дядя Федор боится и Матроскин с Шариком начинают для Феди «ужасную тренировку» испытывая мальчика на страх. Реж: Михаил Солошенко. В ролях: Иван Охлобыстин, Гарик Сукачев, Юлия Меньшова, Алексей Онежен, Антон Табаков, Андрей Тенетко, Ольга Голованова, Энджел Жуков, Татьяна Васильева, Никита Волков. Россия, 2018, детский,</desc>
-    <date>20261231</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261231090500 +0000" stop="20261231091000 +0000" channel="KidsTV.id@SD">
-    <title>м/ф Простоквашино (Овощной Великан)</title>
-    <desc>Бобер собирается принять участие в ежегодном конкурсе огородников и выращивает большую капусту, Матроскин от страха проиграть решает вырастить большую тыкву, в чем ему помогает Тама Тама которая создала специальную сыворотку. Реж: Михаил Солошенко. В ролях: Иван Охлобыстин, Гарик Сукачев, Юлия Меньшова, Алексей Онежен, Антон Табаков, Андрей Тенетко, Ольга Голованова, Энджел Жуков, Татьяна Васильев</desc>
-    <date>20261231</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261231091000 +0000" stop="20261231091500 +0000" channel="KidsTV.id@SD">
-    <title>м/ф Простоквашино (Золотая карта)</title>
-    <desc>Шарик решает воспользоваться деньгами на карте, которую ему дали в банке вместе с кружкой. Реж: Михаил Солошенко. В ролях: Иван Охлобыстин, Гарик Сукачев, Юлия Меньшова, Алексей Онежен, Антон Табаков, Андрей Тенетко, Ольга Голованова, Энджел Жуков, Татьяна Васильева, Никита Волков. Россия, 2018, детский, для всей семьи, анимация</desc>
-    <date>20261231</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261231091500 +0000" stop="20261231092000 +0000" channel="KidsTV.id@SD">
-    <title>м/ф Простоквашино (Сюрприз)</title>
-    <desc>Мама с папой приезжают ночью в Простоквашино, их замечает дядя Федор и думает, что это воры. Реж: Михаил Солошенко. В ролях: Иван Охлобыстин, Гарик Сукачев, Юлия Меньшова, Алексей Онежен, Антон Табаков, Андрей Тенетко, Ольга Голованова, Энджел Жуков, Татьяна Васильева, Никита Волков. Россия, 2018, детский, для всей семьи, анимация</desc>
+  <programme start="20261231090800 +0000" stop="20261231092000 +0000" channel="KidsTV.id@SD">
+    <title>м/ф Робокар Поли и его друзья Пенная катастрофа</title>
+    <desc>Вместе с героями мультсериала зрители попадут в удивительный город, где живут четверо друзей-спасателей, которые научат маленьких зрителей основным правилам безопасности на дорогах и в городской среде</desc>
     <date>20261231</date>
     <audio>
       <stereo>stereo</stereo>
@@ -13459,6 +13476,21 @@
   </programme>
   <programme start="20270102140000 +0000" stop="20270102143000 +0000" channel="KidsTV.id@SD">
     <title>Morphle</title>
+    <date>20270102</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270102143000 +0000" stop="20270102150000 +0000" channel="KidsTV.id@SD">
+    <title>Blippi Field Trips</title>
+    <date>20270102</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270102150000 +0000" stop="20270102160000 +0000" channel="KidsTV.id@SD">
+    <title>Legenda Telaga Warna</title>
+    <desc>Legenda Telaga Warna.</desc>
     <date>20270102</date>
     <audio>
       <stereo>stereo</stereo>
