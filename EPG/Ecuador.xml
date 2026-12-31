@@ -139,6 +139,10 @@
     <display-name>Oromar TV+ (Backup 1)</display-name>
     <icon src="https://oromartv.com/images/OTV400.png" />
   </channel>
+  <channel id="PlanetaChannel.ec@SD">
+    <display-name>Planeta Channel [Not 24/7]</display-name>
+    <icon src="https://i.imgur.com/XyBKaXI.png" />
+  </channel>
   <channel id="PuruwaTV.ec@SD">
     <display-name>Puruwa TV (1080p)</display-name>
     <icon src="https://i.imgur.com/CYldC2R.png" />
@@ -146,6 +150,10 @@
   <channel id="REYTVCanal39.ec@HD">
     <display-name>REY TV Canal 39 (720p)</display-name>
     <icon src="https://i.imgur.com/Vsa29Jx.jpeg" />
+  </channel>
+  <channel id="RTRTV.ec@SD">
+    <display-name>RTRTV (1080p)</display-name>
+    <icon src="https://i.imgur.com/dvP2yqB.png" />
   </channel>
   <channel id="RTS.ec@SD">
     <display-name>RTS (1080p)</display-name>
@@ -267,18 +275,6 @@
     <display-name>TV Legislativa (1080p) [Not 24/7]</display-name>
     <icon src="https://i.imgur.com/3Y6Lp5l.png" />
   </channel>
-  <programme start="20261231090000 +0000" stop="20261231100000 +0000" channel="EcuadorTV.ec@SD">
-    <title>Dr. 7</title>
-    <category lang="es">Educational</category>
-  </programme>
-  <programme start="20261231100000 +0000" stop="20261231110000 +0000" channel="EcuadorTV.ec@SD">
-    <title>Educa TV</title>
-    <category lang="es">default</category>
-  </programme>
-  <programme start="20261231110000 +0000" stop="20261231113000 +0000" channel="EcuadorTV.ec@SD">
-    <title>DW</title>
-    <category lang="es">default</category>
-  </programme>
   <programme start="20261231113000 +0000" stop="20261231120000 +0000" channel="EcuadorTV.ec@SD">
     <title>Un café con</title>
     <category lang="es">default</category>
@@ -507,16 +503,16 @@
     <title>WeMe</title>
     <category lang="es">default</category>
   </programme>
-  <programme start="20261231050000 +0000" stop="20261231100000 +0000" channel="Ecuavisa.ec@Quito">
-    <title>Novela</title>
+  <programme start="20270102153000 +0000" stop="20270102160000 +0000" channel="EcuadorTV.ec@SD">
+    <title>Calles con historia</title>
     <category lang="es">default</category>
   </programme>
-  <programme start="20261231100000 +0000" stop="20261231105000 +0000" channel="Ecuavisa.ec@Quito">
-    <title>Novela</title>
+  <programme start="20270102160000 +0000" stop="20270102170000 +0000" channel="EcuadorTV.ec@SD">
+    <title>Ficción latina</title>
     <category lang="es">default</category>
   </programme>
-  <programme start="20261231105000 +0000" stop="20261231115500 +0000" channel="Ecuavisa.ec@Quito">
-    <title>Televistazo en la comunidad</title>
+  <programme start="20270102170000 +0000" stop="20270102180000 +0000" channel="EcuadorTV.ec@SD">
+    <title>Honores policiales</title>
     <category lang="es">default</category>
   </programme>
   <programme start="20261231115500 +0000" stop="20261231123000 +0000" channel="Ecuavisa.ec@Quito">
@@ -655,17 +651,21 @@
     <title>Compañía 593</title>
     <category lang="es">Comedy</category>
   </programme>
-  <programme start="20261231050000 +0000" stop="20261231100000 +0000" channel="Ecuavisa.ec@Guayaquil">
-    <title>Novela</title>
-    <category lang="es">default</category>
+  <programme start="20270102153000 +0000" stop="20270102163000 +0000" channel="Ecuavisa.ec@Quito">
+    <title>Historias de la Virgen morena</title>
+    <category lang="es">Religion</category>
+    <rating system="MPAA">TV14
+    
+      <value>TV14</value>
+    </rating>
   </programme>
-  <programme start="20261231100000 +0000" stop="20261231105000 +0000" channel="Ecuavisa.ec@Guayaquil">
-    <title>Novela</title>
+  <programme start="20270102163000 +0000" stop="20270102193000 +0000" channel="Ecuavisa.ec@Quito">
+    <title>Más sabe el diablo</title>
     <category lang="es">default</category>
-  </programme>
-  <programme start="20261231105000 +0000" stop="20261231115500 +0000" channel="Ecuavisa.ec@Guayaquil">
-    <title>Televistazo en la comunidad</title>
-    <category lang="es">default</category>
+    <rating system="MPAA">TVPG
+    
+      <value>TVPG</value>
+    </rating>
   </programme>
   <programme start="20261231115500 +0000" stop="20261231123000 +0000" channel="Ecuavisa.ec@Guayaquil">
     <title>Contacto directo</title>
@@ -803,13 +803,21 @@
     <title>Compañía 593</title>
     <category lang="es">Comedy</category>
   </programme>
-  <programme start="20261231090000 +0000" stop="20261231100000 +0000" channel="RTS.ec@SD">
-    <title>Educa</title>
-    <category lang="es">default</category>
+  <programme start="20270102153000 +0000" stop="20270102163000 +0000" channel="Ecuavisa.ec@Guayaquil">
+    <title>Historias de la Virgen morena</title>
+    <category lang="es">Religion</category>
+    <rating system="MPAA">TV14
+    
+      <value>TV14</value>
+    </rating>
   </programme>
-  <programme start="20261231100000 +0000" stop="20261231110000 +0000" channel="RTS.ec@SD">
-    <title>La noticia</title>
-    <category lang="es">Business</category>
+  <programme start="20270102163000 +0000" stop="20270102193000 +0000" channel="Ecuavisa.ec@Guayaquil">
+    <title>Más sabe el diablo</title>
+    <category lang="es">default</category>
+    <rating system="MPAA">TVPG
+    
+      <value>TVPG</value>
+    </rating>
   </programme>
   <programme start="20261231110000 +0000" stop="20261231120000 +0000" channel="RTS.ec@SD">
     <title>El despertar de la noticia</title>
@@ -1029,17 +1037,13 @@
       <value>TV14</value>
     </rating>
   </programme>
-  <programme start="20261231050000 +0000" stop="20261231103000 +0000" channel="Gamavision.ec@SD">
-    <title>Programación reprise</title>
-    <category lang="es">default</category>
+  <programme start="20270102160000 +0000" stop="20270102170000 +0000" channel="RTS.ec@SD">
+    <title>Hombre al agua</title>
+    <category lang="es">Action/Adventure</category>
   </programme>
-  <programme start="20261231103000 +0000" stop="20261231110000 +0000" channel="Gamavision.ec@SD">
-    <title>Programación reprise</title>
-    <category lang="es">default</category>
-  </programme>
-  <programme start="20261231110000 +0000" stop="20261231113000 +0000" channel="Gamavision.ec@SD">
-    <title>El encanto de Japón, el país del sol naciente</title>
-    <category lang="es">Documentary</category>
+  <programme start="20270102170000 +0000" stop="20270102180000 +0000" channel="RTS.ec@SD">
+    <title>Hombre al agua</title>
+    <category lang="es">Action/Adventure</category>
   </programme>
   <programme start="20261231113000 +0000" stop="20261231120000 +0000" channel="Gamavision.ec@SD">
     <title>NCC: Edición salud</title>
@@ -1261,24 +1265,8 @@
     <title>A la conquista del sabor</title>
     <category lang="es">Cooking</category>
   </programme>
-  <programme start="20261231084500 +0000" stop="20261231091500 +0000" channel="Teleamazonas.ec@Quito">
-    <title>El Chapulín Colorado</title>
-    <category lang="es">Children</category>
-    <rating system="MPAA">TVPG
-    
-      <value>TVPG</value>
-    </rating>
-  </programme>
-  <programme start="20261231091500 +0000" stop="20261231100000 +0000" channel="Teleamazonas.ec@Quito">
-    <title>El Chavo del 8</title>
-    <category lang="es">Comedy</category>
-    <rating system="MPAA">TVG
-    
-      <value>TVG</value>
-    </rating>
-  </programme>
-  <programme start="20261231100000 +0000" stop="20261231104500 +0000" channel="Teleamazonas.ec@Quito">
-    <title>Teleamazonas noticias estelar</title>
+  <programme start="20270102173000 +0000" stop="20270102180000 +0000" channel="Gamavision.ec@SD">
+    <title>Revoluciones por minuto</title>
     <category lang="es">default</category>
   </programme>
   <programme start="20261231104500 +0000" stop="20261231120000 +0000" channel="Teleamazonas.ec@Quito">
@@ -1497,9 +1485,21 @@
       <value>TVPG</value>
     </rating>
   </programme>
-  <programme start="20261231040000 +0000" stop="20261231110000 +0000" channel="RTU.ec@SD">
-    <title>Producción independiente</title>
-    <category lang="es">default</category>
+  <programme start="20270102153000 +0000" stop="20270102173000 +0000" channel="Teleamazonas.ec@Quito">
+    <title>Yo soy Betty, la fea</title>
+    <category lang="es">Soap Opera</category>
+    <rating system="MPAA">TV14
+    
+      <value>TV14</value>
+    </rating>
+  </programme>
+  <programme start="20270102173000 +0000" stop="20270102183000 +0000" channel="Teleamazonas.ec@Quito">
+    <title>Los Simpson</title>
+    <category lang="es">Cartoons</category>
+    <rating system="MPAA">TVPG
+    
+      <value>TVPG</value>
+    </rating>
   </programme>
   <programme start="20261231110000 +0000" stop="20261231130000 +0000" channel="RTU.ec@SD">
     <title>RTU Noticias</title>

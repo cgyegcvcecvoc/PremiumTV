@@ -106,8 +106,6 @@
   </channel>
   <channel id="CitytvBogota.co@SD">
     <display-name>CityTV</display-name>
-    <display-name>Citytv</display-name>
-    <display-name>CityTV East</display-name>
     <icon src="https://cdn.iptvboss.pro/logos/Colombia/Citytv.co.png" />
   </channel>
   <channel id="CNCBugavision.co@SD">
@@ -153,10 +151,6 @@
     <display-name>Satel Canal 4</display-name>
     <icon src="https://i.imgur.com/DCBjzd6.png" />
   </channel>
-  <channel id="SoonaTV.co@SD">
-    <display-name>Soona TV</display-name>
-    <icon src="https://i.imgur.com/Pk8zzTL.jpeg" />
-  </channel>
   <channel id="SuramTV.co@SD">
     <display-name>Suram TV (720p)</display-name>
     <icon src="https://i.imgur.com/2N9LCES.png" />
@@ -164,6 +158,10 @@
   <channel id="TDIColombia.co@SD">
     <display-name>TDI Colombia (1080p)</display-name>
     <icon src="https://i.imgur.com/svNeBNv.png" />
+  </channel>
+  <channel id="TeleMocoaCanal10.co@SD">
+    <display-name>Tele Mocoa Canal 10 (720p)</display-name>
+    <icon src="https://i.imgur.com/XHtpEfu.png" />
   </channel>
   <channel id="TeleSanJacinto.co@SD">
     <display-name>Tele San Jacinto (720p)</display-name>
@@ -368,9 +366,10 @@
     <icon src="https://i.imgur.com/ohCSMhY.png" />
   </channel>
   <channel id="RCNMas.co@SD">
+    <display-name>RCN Más</display-name>
     <display-name>RCN Mas (1080p)</display-name>
     <display-name>RCN Mas (Backup 1)</display-name>
-    <icon src="https://i.imgur.com/MJzuRAN.png" />
+    <icon src="https://provider-static.plex.tv/epg/cms/production/114ff770-db66-459b-bc19-3ef4bfffe712/rcn-mas.png" />
   </channel>
   <channel id="RCNNovelas.co@SD">
     <display-name>RCN Novelas (1080p)</display-name>
@@ -533,11 +532,6 @@
     <display-name>Canal Congreso (1080p)</display-name>
     <icon src="https://i.imgur.com/erJDwtY.jpeg" />
   </channel>
-  <programme start="20261231080000 +0000" stop="20261231100000 +0000" channel="WinSports.co@SD">
-    <title>Deportes Tolima vs. Atlético Nacional</title>
-    <category lang="es">Soccer</category>
-    <category>Sports</category>
-  </programme>
   <programme start="20261231100000 +0000" stop="20261231120000 +0000" channel="WinSports.co@SD">
     <title>Liga I 2026: América de Cali vs. Millonarios</title>
     <category lang="es">Soccer</category>
@@ -681,45 +675,14 @@
     <category lang="es">Soccer</category>
     <category>Sports</category>
   </programme>
-  <programme start="20261231083000 +0000" stop="20261231093000 +0000" channel="HogarTV.co@SD">
-    <title>Documentos TV</title>
-    <desc>Un programa que trata sobre temas de actualidad y los procesos sociales e históricos en profundidad. Un espacio privilegiado para los documentales que no cambiaron después del cambio de periodismo.</desc>
-    <date>20261231</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20270102160000 +0000" stop="20270102170000 +0000" channel="WinSports.co@SD">
+    <title>WIN Noticias</title>
+    <category lang="es">default</category>
   </programme>
-  <programme start="20261231093000 +0000" stop="20261231100000 +0000" channel="HogarTV.co@SD">
-    <title>Hasta el último detalle</title>
-    <desc>Herramientas útiles para tener en cuenta hasta el último detalle del hogar.</desc>
-    <date>20261231</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261231100000 +0000" stop="20261231103000 +0000" channel="HogarTV.co@SD">
-    <title>Jardines y Estilos</title>
-    <desc>Programa dedicado a la jardinería y al diseño de espacios verdes y parques con estilo.</desc>
-    <date>20261231</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261231103000 +0000" stop="20261231110000 +0000" channel="HogarTV.co@SD">
-    <title>Arte en Casa</title>
-    <desc>Programa en donde se realizan manualidades y se diseñan cosas para el hogar de modo fácil y entretenido.</desc>
-    <date>20261231</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261231110000 +0000" stop="20261231113000 +0000" channel="HogarTV.co@SD">
-    <title>Cocina Internacional</title>
-    <desc>Programa que reúne las más deliciosas recetas de la cocina internacional.</desc>
-    <date>20261231</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20270102170000 +0000" stop="20270102190000 +0000" channel="WinSports.co@SD">
+    <title>América de Cali vs. Boyacá Chicó FC</title>
+    <category lang="es">Soccer</category>
+    <category>Sports</category>
   </programme>
   <programme start="20261231113000 +0000" stop="20261231120000 +0000" channel="HogarTV.co@SD">
     <title>Derrota a Bobby Flay</title>
@@ -1409,36 +1372,6 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261231090000 +0000" stop="20261231093000 +0000" channel="TVAgro.co@SD">
-    <title>Cascos y riendas</title>
-    <sub-title>Episodio 1</sub-title>
-    <desc>Este espacio te muestra la interacción entre el hombre y el caballo.</desc>
-    <icon src="https://iptv-epg.org/images/2M6Vps1lpXDQldrlCjWw3fA7XD8Vmz1Qk8unrdWHxYxBfFaqx4aMtOCxkHGEyojIbcKbf4GhNAAy1hE5Ryv4X00ylcANtbaRSeJYzSS2CD_Mk89WEqMjDoTD5Ol9c1yJpCg" />
-  </programme>
-  <programme start="20261231093000 +0000" stop="20261231100000 +0000" channel="TVAgro.co@SD">
-    <title>Vivencias</title>
-    <sub-title>Episodio 1</sub-title>
-    <desc>Historias ocultas dentro de la naturaleza, situaciones vividas por los humanos dentro de la maleza, que pudieron haber tenido un desenlace fatal.</desc>
-    <icon src="https://iptv-epg.org/images/iyI8rKddwubyE5cf-LWiDwk-qCbVafCausy1NoJ7MtBCPFJSDvbioekD0UFOiSp8paSZxcaA71idrSRaUkhawQnWXceT76aFjdX4wmKIJJZ0Mi2X67O6T4NIEQ" />
-  </programme>
-  <programme start="20261231100000 +0000" stop="20261231103000 +0000" channel="TVAgro.co@SD">
-    <title>Desde la raíz, el hombre y la tierra para volver al origen</title>
-    <sub-title>Agro</sub-title>
-    <desc>Espacio que busca hacer visible la relación entre el hombre y la naturaleza, evidenciando las formas más amigables del uso de los recursos naturales y medioambientales, con el fin de reforzar y generar...</desc>
-    <icon src="https://iptv-epg.org/images/XgCO26ONLEOEoOSW6xjK5y0DXKtXHqnssEvF_8mlXK6qEa7J0JnfcpVzoe-IpZC7U4-5-IJvnsQg4P_s0RsTik0ORGW_pvQHlrP4Mw91bGTx1xaV_XC89xV3wa4iyB9cL0J4EsQY3ocUXg8rEmucOHRaF8G3pmzBSAEaVtkuV-_9pfROd3A" />
-  </programme>
-  <programme start="20261231103000 +0000" stop="20261231110000 +0000" channel="TVAgro.co@SD">
-    <title>Transformadores de campo</title>
-    <sub-title>Episodio 1</sub-title>
-    <desc>El esfuerzo y el trabajo en equipo hacen de la tierra y el campo un santuario donde se goza de la naturaleza y el aire puro.</desc>
-    <icon src="https://iptv-epg.org/images/EYaOOW85izS9-YPn3XzO4o09XnSs9s5HKU-3N9wHdH9Dq7mt65KPDWdHV8YJAV3_D730nCJmiyu51jjl7KFCl40cg1F5Hv_eXR4bMxmyWO0-htbR7ie1sHD_K5MxmgD3RhjeLiVRfGnc3g" />
-  </programme>
-  <programme start="20261231110000 +0000" stop="20261231113000 +0000" channel="TVAgro.co@SD">
-    <title>Entre establos y praderas</title>
-    <sub-title>Episodio 2</sub-title>
-    <desc>Un espacio en el podrás conocer sobre los cuidados correctos y necesarios de la industria ganadera, con herramientas que te servirán para mejorar la producción así como sistemas de manejo bovino.</desc>
-    <icon src="https://iptv-epg.org/images/-aeTkCdXc-0rBr3lUvSM_SxIYz-B1fzNYAw-anfGuZE618-qkzV7sXNhmu-igLELIWISKcjU-O-F4eQBqU3AmRJTCy4emxUQmQDE-r3OVEOoqEl4wXaoERAdbDaPxwabVnfZ8r8cclT6CMg" />
-  </programme>
   <programme start="20261231113000 +0000" stop="20261231120000 +0000" channel="TVAgro.co@SD">
     <title>El sembrador y la tierra</title>
     <sub-title>Episodio 1</sub-title>
@@ -2063,35 +1996,35 @@
     <desc>Productos y servicios que dominan el mercado actual y que más se adaptan a tus necesidades. Además, conoce cómo obtenerlos de la manera más rápida y sencilla posible.</desc>
     <icon src="https://iptv-epg.org/images/0xS-wN3aBD_GFHV3GnbENtMxnlI0JLflnWRHeXlMdqyHKVt--vyDKoS2zZ9UD6EOcUYMbp2Uf6GX7ohkchSemc3aBfD0v64Am2MKbiMkwFTB41-9PQ" />
   </programme>
-  <programme start="20261231081500 +0000" stop="20261231091000 +0000" channel="Telemundo.co">
-    <title>Victoria</title>
-    <sub-title>El precio del amor</sub-title>
-    <desc>Valeria le dice a Tatiana que casarse con Enrique es un error, porque cree que volverá a sufrir por él. Paula le pide a su madre que reflexione sobre su futuro y analice si su nueva relación es más importante que su bienestar y el de sus hijos.</desc>
-    <episode-num system="onscreen">E63</episode-num>
-    <date>2008</date>
-    <rating system="MJColombia">
-      <value>+14</value>
-    </rating>
+  <programme start="20270102153000 +0000" stop="20270102160000 +0000" channel="TVAgro.co@SD">
+    <title>Hábitat</title>
+    <sub-title>Documental</sub-title>
+    <desc>En cualquier rincón del planeta hay personas que han forjado un estilo de vida sostenible con relación entre el medio ambiente y la agricultura, con un turismo que promueva la protección y conservación de la naturaleza.</desc>
+    <icon src="https://iptv-epg.org/images/ay3WhFx0qqenY9BmmgE-6_f4gt-0sKKWQRisDb0lFJBtur142PRu1z8V_U67hK2A1Lhh41yj8O3AAh9iEi7KH-FytcaFO4OBOcdMvb44Mhastg" />
   </programme>
-  <programme start="20261231091000 +0000" stop="20261231100500 +0000" channel="Telemundo.co">
-    <title>Victoria</title>
-    <sub-title>Un amor puesto a prueba</sub-title>
-    <desc>Jerónimo invita a Victoria a cenar y, en el restaurante, el mesero piensa que ella es la madre de Jerónimo. Por otro lado, Tatiana vuelve a vivir con Enrique y comienzan a planear su fiesta de bodas.</desc>
-    <episode-num system="onscreen">E64</episode-num>
-    <date>2008</date>
-    <rating system="MJColombia">
-      <value>+14</value>
-    </rating>
+  <programme start="20270102160000 +0000" stop="20270102163000 +0000" channel="TVAgro.co@SD">
+    <title>Universo animal</title>
+    <sub-title>Cultural</sub-title>
+    <desc>Donatela Brisighellli viene acompañada de expertos que nos ayudarán con el cuidado de nuestras mascotas. Además, podremos conocer sobre otras especies y la atención que estas requieren.</desc>
+    <icon src="https://iptv-epg.org/images/RDJhvzdw-0lFPBYmqT8RvicGjZ2vPR2bM9FDQMDtExFGSh6UV4MOH5I1pjdq7yiKVYKqusk-pulPPCcr3xugMUgpb23s-78XIkM2hb_SP7ZJKQNKjXq3fjFf" />
   </programme>
-  <programme start="20261231100500 +0000" stop="20261231110000 +0000" channel="Telemundo.co">
-    <title>Caso cerrado</title>
-    <sub-title>Crimen injustificado; Educación visual</sub-title>
-    <desc>Misael exige que Loreta le pague por haber matado a la serpiente que tenía como mascota. Susan es una maestra con novedosos métodos, la expulsan y pide que la escuela le pague lo que le debe.</desc>
-    <episode-num system="onscreen">E402</episode-num>
-    <date>2026</date>
-    <rating system="MJColombia">
-      <value>+14</value>
-    </rating>
+  <programme start="20270102163000 +0000" stop="20270102170000 +0000" channel="TVAgro.co@SD">
+    <title>En foco</title>
+    <sub-title>Agro</sub-title>
+    <desc>Un espacio que presenta los métodos adecuados para llevar el sistema agropecuario y ganadero de manera exitosa. Además, tambien abarcan con consejos sobre sistemas de riego, técnicas, maquinaria agrícola y más.</desc>
+    <icon src="https://iptv-epg.org/images/n4UgfFHcA-Q8ISFcYlByxLZnxl4j79D-708EPSF0XF-h97vHSSvwiprzCCyQMmFGTtjQlCrKGpTR0x8pVxXN-kFaJIu6ou59laz30BnFeI8Cyg" />
+  </programme>
+  <programme start="20270102170000 +0000" stop="20270102173000 +0000" channel="TVAgro.co@SD">
+    <title>TV agro noticias</title>
+    <sub-title>Noticiero</sub-title>
+    <desc>Un recorrido periodístico a profundidad con los protagonistas del campo y con la información más completa de nuevas crisis que atraviesan los productores, el alza histórica de los precios, grandes exportaciones colombianas y mucho más.</desc>
+    <icon src="https://iptv-epg.org/images/Q8RsZbBaXbtN-5pJW0KAPFz9n9unkxHP5Ae_FeaVd53DYjB5RDYU5gpajQSCl_mH3zLX1-51Kmbb3JemARpLgKc0xe_OSfBVpOljTb-7y-U5L78RcyvAQTkfFA" />
+  </programme>
+  <programme start="20270102173000 +0000" stop="20270102180000 +0000" channel="TVAgro.co@SD">
+    <title>Cascos y riendas</title>
+    <sub-title>Agro</sub-title>
+    <desc>Este espacio te muestra la interacción entre el hombre y el caballo.</desc>
+    <icon src="https://iptv-epg.org/images/rlAy7TqRyETo3C3ZKe3uUEpwpqhRh4-O0yhaRkYoiG7mRjyMRGKxR-LkBYoJ2hP34iMmUHvJd8s6EH0Wu7xHVvGtoO8p-PldF2gdPNK-91DbENlmruLv_3qwcg" />
   </programme>
   <programme start="20261231110000 +0000" stop="20261231120000 +0000" channel="Telemundo.co">
     <title>Caso cerrado</title>
@@ -2654,17 +2587,35 @@
       <value>+14</value>
     </rating>
   </programme>
-  <programme start="20261231050000 +0000" stop="20261231100000 +0000" channel="CaliTV.co@SD">
-    <title>Infomercial</title>
-    <sub-title>Publicidad</sub-title>
-    <desc>Conoce los productos más novedosos que han ingresado al mercado para ayudar en las diversas tareas del hogar, oficina y taller. Además, descubre las maneras más fáciles de obtenerlos, desde la comodidad de tu hogar.</desc>
-    <icon src="https://iptv-epg.org/images/o17DK-GwyOIZZ18vw-OXBMq0R90qm1A3GOAQZU6EzAO2iIVA_43xgVH07g7MmP7HFGaLtc6rULgXT4N93Wdy-8I47pXIp5E7HqLnPgZd3zaZBkKvIy8" />
+  <programme start="20270102155000 +0000" stop="20270102164500 +0000" channel="Telemundo.co">
+    <title>El Conde: Amor y honor</title>
+    <sub-title>Durmiendo con la mafia</sub-title>
+    <desc>Violeta es testigo de una tortura. Desesperada, recurre a Antonio y le exige una respuesta. El conde le encomienda una tarea a Felipe y le hace una propuesta al contrincante de Gerardo.</desc>
+    <episode-num system="onscreen">E31</episode-num>
+    <date>2024</date>
+    <rating system="MJColombia">
+      <value>+14</value>
+    </rating>
   </programme>
-  <programme start="20261231100000 +0000" stop="20261231110000 +0000" channel="CaliTV.co@SD">
-    <title>Infomercial</title>
-    <sub-title>Publicidad</sub-title>
-    <desc>Conoce los productos más novedosos que han ingresado al mercado para ayudar en las diversas tareas del hogar, oficina y taller. Además, descubre las maneras más fáciles de obtenerlos, desde la comodidad de tu hogar.</desc>
-    <icon src="https://iptv-epg.org/images/o17DK-GwyOIZZ18vw-OXBMq0R90qm1A3GOAQZU6EzAO2iIVA_43xgVH07g7MmP7HFGaLtc6rULgXT4N93Wdy-8I47pXIp5E7HqLnPgZd3zaZBkKvIy8" />
+  <programme start="20270102164500 +0000" stop="20270102174000 +0000" channel="Telemundo.co">
+    <title>El Conde: Amor y honor</title>
+    <sub-title>Hipócrita total</sub-title>
+    <desc>Pedro se emociona al escuchar lo que recibirá como herencia, pero una cláusula le borra la sonrisa. Gerardo y Felipe celebran lo que descubrieron sobre el conde. Josefina también se entera.</desc>
+    <episode-num system="onscreen">E32</episode-num>
+    <date>2024</date>
+    <rating system="MJColombia">
+      <value>+14</value>
+    </rating>
+  </programme>
+  <programme start="20270102174000 +0000" stop="20270102183500 +0000" channel="Telemundo.co">
+    <title>El Conde: Amor y honor</title>
+    <sub-title>La maldad de Josefina</sub-title>
+    <desc>El desmayo de Paulina le permite al conde descubrir mucho más de lo que esperaba. Tomará medidas. Pedro, aunque molesto con la imposición del testamento, opta por seguir el consejo de un amigo.</desc>
+    <episode-num system="onscreen">E33</episode-num>
+    <date>2024</date>
+    <rating system="MJColombia">
+      <value>+14</value>
+    </rating>
   </programme>
   <programme start="20261231110000 +0000" stop="20261231120000 +0000" channel="CaliTV.co@SD">
     <title>Infomercial</title>
@@ -2940,29 +2891,29 @@
     <desc>El mejor entretenimiento del fin de semana, que además de llevar diversión a los hogares, también se preocupa por hacer de la televisión una herramienta más de recreación y de unidad familiar.</desc>
     <icon src="https://iptv-epg.org/images/Z_0_SQWEdJEsYnZXXPG2VaqVA2zehNC6sKUB2zJIw9uTcKC0F30iJaAcLqDNSt4Imlv_b8ArctPuXZdwz1rDScWpFDdsmoJx4VmqBqR2GRZMacNQUA" />
   </programme>
-  <programme start="20261231090000 +0000" stop="20261231093000 +0000" channel="CanalInstitucional.co@SD">
-    <title>Camino emprendedor</title>
+  <programme start="20270102160000 +0000" stop="20270102163000 +0000" channel="CaliTV.co@SD">
+    <title>Un minuto de silencio</title>
     <sub-title>Documental</sub-title>
-    <desc>Camino emprendedor es un proyecto en el que se busca exaltar a los emprendedores colombianos, retratar su perseverancia, fuerza mental y amor por lo que hacen, características que los han llevado a hacer realidad sus ideas.</desc>
-    <icon src="https://iptv-epg.org/images/P1loaCkTlL3vCG0x4LTv6JA-a0uEIRI-vDG-M45FlblbJ9YKJG6emrxSRPq94ODvYOC0OmZOVFoD-YhEkX1uTIx_Pc78ZBe4he8PM1OzjD4onFzu7npYyLvu03v-" />
+    <desc>En 2006, Evo Morales se convirtió en el primer presidente de Bolivia de origen indígena, tras la caída del presidente Sánchez de Lozada y la revolución socialista.</desc>
+    <icon src="https://iptv-epg.org/images/BsnCPDBcFX8ZTAjKMRe7t4VvVn5zDy0ogFxXWrPiLPT_CODL8jguPFREky9fpsn6m1FvoqNh0tNd7NFkKQ4x0oiUaYQyHWy7ECBwAV6BkP6eWipfdlGqe7fVBC9CWue4" />
   </programme>
-  <programme start="20261231093000 +0000" stop="20261231100000 +0000" channel="CanalInstitucional.co@SD">
-    <title>RT reporta</title>
-    <sub-title>Interés general</sub-title>
-    <desc>Un programa que permite conocer, a través de la mirada de los periodistas que hacen RT, qué ocurre delante y detrás de las cámaras en cada lugar del mundo donde suceden los hechos que se convierten en noticia.</desc>
-    <icon src="https://iptv-epg.org/images/Gh_leQmxghy6xU7l6ef08vdIv1nOhtQIo_OXYLvP1Nw53oLFO3pVY5zBxnZmyrCr7Xg-OuZznri7LPTSHQylUMPSRnCh8AcYdE-S357ZMmHTsRxgDU2f" />
+  <programme start="20270102163000 +0000" stop="20270102170000 +0000" channel="CaliTV.co@SD">
+    <title>Mujeres poderosas</title>
+    <sub-title>Magazine</sub-title>
+    <desc>Un espacio enfocado en mujeres que rompen barreras y estereotipos, compartiendo historias inspiradoras y empoderadoras. El programa presenta diferentes secciones, incluyendo historias de vida, experimentos sociales y emprendimientos.</desc>
+    <icon src="https://iptv-epg.org/images/iFBRlc3gNHfx5MNfmXZkVPg7AoJtJLu0M2367AfsZHW4APNZGAy2yGIkm0dRlni-RuJB-WC6Wsv4WnvA4SO4IDyH26VAvL-Z2mG9Lyn6pYy5WhE7koxwdEYvJ54" />
   </programme>
-  <programme start="20261231100000 +0000" stop="20261231103000 +0000" channel="CanalInstitucional.co@SD">
-    <title>RT entrevista</title>
-    <sub-title>Entrevista</sub-title>
-    <desc>Políticos, deportistas, artistas y personas de las más variadas esferas son quienes te contarán historias de su vida en una serie de segmentos de entrevista. Descubriremos el lado desconocido de gente famosa y los cuentos de los ídolos.</desc>
-    <icon src="https://iptv-epg.org/images/hlbWOQ2QfoW88xI2ceB0WwkNbVBZHfzrPMxmbTtIbaAUE2F11i0nKLT5pNiaBwKc7qoNosXkNflk9PEkB9PFf8rGhHbrhs5Y7lrit0QpTVwFcgg7mvhHxw" />
+  <programme start="20270102170000 +0000" stop="20270102173000 +0000" channel="CaliTV.co@SD">
+    <title>Caminando con Tumbao</title>
+    <sub-title>Documental</sub-title>
+    <desc>Disfruta de esta aventura desde Cali hasta Salvador Bahía, descubriendo aspectos culturales y sociales de la poblaciones con mayor cantidad de comunidad afro en el sur del continente.</desc>
+    <icon src="https://iptv-epg.org/images/Msc-NK9FEbKWhUX5vd3YGVlaFajFzk5cHNS5kCIJr6lY2n_Xh7oCnjPMxgaQtwNIfS-k2RmelJFp4ZhZ2HqFPy4tZpnNkPQr7DG2wKJyBOZxXFDt_0S-d033yhsf4sM" />
   </programme>
-  <programme start="20261231103000 +0000" stop="20261231110000 +0000" channel="CanalInstitucional.co@SD">
-    <title>NCC</title>
-    <sub-title>Noticiero</sub-title>
-    <desc>El NCC es una ventana para el conocimiento, el progreso y el trabajo que las comunidades de investigación, artísticas y científicas realizan día a día, en su propio campo de acción, para beneficio de las poblaciones iberoamericanas.</desc>
-    <icon src="https://iptv-epg.org/images/A656Id01XfBolk-2ueQAETq5QRkbyVn8pbNp17EBYUAGSV8vRiap4cM1DdWf_eRIZHtniUvlNib6kMUNJTeWDQ_8_vijD0Xea3bMlIzA" />
+  <programme start="20270102173000 +0000" stop="20270102180000 +0000" channel="CaliTV.co@SD">
+    <title>Alma Caribe</title>
+    <sub-title>Documental</sub-title>
+    <desc>Serie que realiza un recorrido que conecta al Caribe con Antioquia: los ríos, el mar, la música, la literatura, el turismo, y la economía.</desc>
+    <icon src="https://iptv-epg.org/images/5iuBMulCVGqeHpmQQ11YTjplB-R-q1rQkSmQp39YY3uy1uTpjthL74qUBsxwBky5XETTbMK0lXWImZbL8iXEh8oRwic012U2WAWCQEx2c3zur_3cJes" />
   </programme>
   <programme start="20261231110000 +0000" stop="20261231120000 +0000" channel="CanalInstitucional.co@SD">
     <title>La hora gourmet</title>
@@ -3480,29 +3431,35 @@
     <desc>Serie documental que rescata y restaura archivos audiovisuales de las décadas de 1950 y 1960 para explorar cómo la televisión pública construyó las primeras imágenes de Colombia.</desc>
     <icon src="https://iptv-epg.org/images/0fP2W1OeYqwQ6xzjTyDAbQnK5cOc08pyfE3gcFgvkl83FOhc5dF6KPBMJadb-QGdWIQBZUfw7dmhiNbn51uonrGioKbKJ64tOQxES9MDe1vqoOLA46vHd9IObEDA9MLdOXhYLg" />
   </programme>
-  <programme start="20261231090000 +0000" stop="20261231100000 +0000" channel="NuestraTeleInternacional.co@SD">
-    <title>Garzón vive</title>
-    <desc>La increíble historia de un hombre increíble. De origen humilde y futuro poco promisorio, Jaime Garzón terminó poniendo a sus pies a todo un país. Y todo gracias a su inteligencia, a su prodigioso talento para imitar y a su agudo sentido del humor.</desc>
-    <date>20261231</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20270102153000 +0000" stop="20270102160000 +0000" channel="CanalInstitucional.co@SD">
+    <title>Cartas sobre la mesa</title>
+    <sub-title>Interés general</sub-title>
+    <desc>Luis Castro se reúne en un informal debate con expertos y especialistas para comentar junto a una taza de café las jugadas políticas de la actualidad latinoamericana.</desc>
+    <icon src="https://iptv-epg.org/images/tboCZtwn7VcdZPJHp53a5Q58c41ih1fmcQR8JTUwmMAlCXOOSeZ1h1J_dRtl7cp6ClWWNUpgz9VvYbnotAJuwlJoHmoYdb4Rk0VtEHQkie94AUxLRAMJr1CV-bXMM7w" />
   </programme>
-  <programme start="20261231100000 +0000" stop="20261231110000 +0000" channel="NuestraTeleInternacional.co@SD">
-    <title>Charla técnica</title>
-    <desc>El análisis, la opinión y el resumen de la jornada deportiva.</desc>
-    <date>20261231</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20270102160000 +0000" stop="20270102163000 +0000" channel="CanalInstitucional.co@SD">
+    <title>Enlaces</title>
+    <sub-title>Tecnología</sub-title>
+    <desc>Riguroso y entretenido a la vez, presenta temas relevantes del mundo digital con un profundo enfoque periodístico: los desafíos de las redes sociales, la seguridad en Internet o la red como plataforma de agitación política.</desc>
+    <icon src="https://iptv-epg.org/images/S1WTKjdx9kJ8GGrjJFLlSZ4p3dNgF4o2rumHDMAGH1QuAnV0Zz2D-Ek4Ks9fvyhy5mo_XrCvCVo9JIJKjDGwXc72fPSQZ1Bz8TEk1qb_K32Wgg" />
   </programme>
-  <programme start="20261231110000 +0000" stop="20261231113000 +0000" channel="NuestraTeleInternacional.co@SD">
-    <title>Noticias RCN</title>
-    <desc>Un espacio para encontrar contenidos de opinión, análisis y debate. Toda la información originada desde el lugar de la noticia.</desc>
-    <date>20261231</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20270102163000 +0000" stop="20270102170000 +0000" channel="CanalInstitucional.co@SD">
+    <title>Global Es</title>
+    <sub-title>Magazine</sub-title>
+    <desc>Vivimos en un mundo interconectado y existen problemáticas como el cambio climático y la pérdida de biodiversidad que nos afectan a todos. Este ciclo plantea soluciones y nuevas perspectivas sobre estos temas a partir de la tecnología.</desc>
+    <icon src="https://iptv-epg.org/images/0fq-e1AKiC3Hurpcf_6HTgOQxW7STWh3brtlX6tEiMAOlh1qeaJRz0LcylsmXRTMjHD2InVoRWnabWlKD_XQqpOJtmLLrGgr-hdcnAFKYtgWp4A6" />
+  </programme>
+  <programme start="20270102170000 +0000" stop="20270102173000 +0000" channel="CanalInstitucional.co@SD">
+    <title>RT entrevista</title>
+    <sub-title>Entrevista</sub-title>
+    <desc>Políticos, deportistas, artistas y personas de las más variadas esferas son quienes te contarán historias de su vida en una serie de segmentos de entrevista. Descubriremos el lado desconocido de gente famosa y los cuentos de los ídolos.</desc>
+    <icon src="https://iptv-epg.org/images/hlbWOQ2QfoW88xI2ceB0WwkNbVBZHfzrPMxmbTtIbaAUE2F11i0nKLT5pNiaBwKc7qoNosXkNflk9PEkB9PFf8rGhHbrhs5Y7lrit0QpTVwFcgg7mvhHxw" />
+  </programme>
+  <programme start="20270102173000 +0000" stop="20270102180000 +0000" channel="CanalInstitucional.co@SD">
+    <title>RT reporta</title>
+    <sub-title>Interés general</sub-title>
+    <desc>Un programa que permite conocer, a través de la mirada de los periodistas que hacen RT, qué ocurre delante y detrás de las cámaras en cada lugar del mundo donde suceden los hechos que se convierten en noticia.</desc>
+    <icon src="https://iptv-epg.org/images/Gh_leQmxghy6xU7l6ef08vdIv1nOhtQIo_OXYLvP1Nw53oLFO3pVY5zBxnZmyrCr7Xg-OuZznri7LPTSHQylUMPSRnCh8AcYdE-S357ZMmHTsRxgDU2f" />
   </programme>
   <programme start="20261231113000 +0000" stop="20261231123000 +0000" channel="NuestraTeleInternacional.co@SD">
     <title>El despecho</title>
@@ -3894,30 +3851,6 @@
     <audio>
       <stereo>stereo</stereo>
     </audio>
-  </programme>
-  <programme start="20261231090000 +0000" stop="20261231093000 +0000" channel="Telepacifico.co@SD">
-    <title>Los saberes del campo</title>
-    <sub-title>Agro</sub-title>
-    <desc>Espacio para que los televidentes tengan la posibilidad de conocer de primera mano las innovaciones en los sectores agropecuario, forestal y ambiental que se desarrollan en la Escuela ECAPMA.</desc>
-    <icon src="https://iptv-epg.org/images/mEN_av5ST0RqP2ccFVIg9sstpjAPsIQUmqQoCI0M7cOHkwHKPM7TGn_aOTXc7o02tAfHIqFabpJpZK-iDSyBUD1WbywKhfMB6yZK48hxJvtNX3oyjG5nj-tj4JMMUVE6" />
-  </programme>
-  <programme start="20261231093000 +0000" stop="20261231100000 +0000" channel="Telepacifico.co@SD">
-    <title>Sin tierra firme</title>
-    <sub-title>Documental</sub-title>
-    <desc>Un documental que explora el trasfondo de la novela Tierra Mojada de Manuel Zapata Olivella. La serie desentraña el suceso histórico en el que el río Sinú desvió su curso y se explora con testimonios, la lucha por la libertad.</desc>
-    <icon src="https://iptv-epg.org/images/EV9YLLf5mfFQ1xsQ7xi5Ed0kK1ZhL7R19KtLODR9tOjCBvNFAn031Gef7FEyh0b5CAnV_ZfjCkMVEDAcGLqZ8LCRUkIc1VCgpiU7C-Ghe0K7W1YH276sOnzBxA" />
-  </programme>
-  <programme start="20261231100000 +0000" stop="20261231110000 +0000" channel="Telepacifico.co@SD">
-    <title>La rebambaramba</title>
-    <sub-title>Espectáculo</sub-title>
-    <desc>Serie que aborda un sentir, guiados musicalmente por el Maestro Edy Martínez, reconocido arreglista, conducido por el cantautor y presentador Mauricio D'La Rosa, quienes hacen un recorrido musical por los diferentes géneros.</desc>
-    <icon src="https://iptv-epg.org/images/vhbhhbrZpZNYp4Wiiszdk-_H6BmVovxI7-n7tioHIKuGAIInxZLrmZpSkQA6uGXDMmrzsuoquMKniWAkhU1tJZwGyljuY8ej7j6EkehnIEqEAh_nLzoTP3nB" />
-  </programme>
-  <programme start="20261231110000 +0000" stop="20261231113000 +0000" channel="Telepacifico.co@SD">
-    <title>Santo Rosario</title>
-    <sub-title>Religioso</sub-title>
-    <desc>Rezo del Santo Rosario y recorrida por diferentes templos.</desc>
-    <icon src="https://iptv-epg.org/images/RI71N_pWvzCGhA4QdEPg4H1AJxa8KrtRfTcNC_VvaPz8BcOdIVlaF1ZpcpWJAkS_arz17fv5vM7M-kLtz5Ne330jbDSZtTkNRNM6-A_86ggp8nZjXMx0EA" />
   </programme>
   <programme start="20261231113000 +0000" stop="20261231120000 +0000" channel="Telepacifico.co@SD">
     <title>Telepacífico noticias</title>
@@ -4502,23 +4435,41 @@
     <desc>Isa, una niña de 15 años de edad, carismática, inquieta y preocupada por el futuro del planeta, indaga, investiga, cuestiona y guía a los televidentes en un recorrido por los diferentes aspectos que la humanidad debe mejorar,.</desc>
     <icon src="https://iptv-epg.org/images/MOI8MW_zpKVBPBCitcst8NhidqrVeFlZSUqO3qSyJCl0v-FT1S2JVTa-PVHS0jHtyEi1w2N9RA7I-fQ1-iBSHjMxvFKYg3TYz7h3A5uGMfXYndd8MXBfdm7br3cvjTHHOoLZDnM6UGH1EA" />
   </programme>
-  <programme start="20261231070000 +0000" stop="20261231100000 +0000" channel="Canal1.co@SD">
-    <title>Fin de transmisión</title>
-    <sub-title>Variedades</sub-title>
-    <desc>Fin de transmisión.</desc>
-    <icon src="https://iptv-epg.org/images/7zae2eLM3txDbjWCcwy3_D_02tlsCxgzjFFrNlsueG0RseO0uiF6AabBwov0XDJmqtihHRg5bf8vGrfrQ1F64h4RYbEacXEGsYiBsuVPhbVW-bTJqrsp_9MjGRjw" />
+  <programme start="20270102153000 +0000" stop="20270102160000 +0000" channel="Telepacifico.co@SD">
+    <title>Chico en la isla de las Jurubebas</title>
+    <sub-title>Infantil</sub-title>
+    <desc>Manu es un ex marinero que tiene un taller de impresión de placas, camisas y carteles. En compañía de su nieto, Chico, vive divertidas aventuras cada vez que atraviesan un portal hacia un mundo imaginario: la Isla de los Jurubebas.</desc>
+    <icon src="https://iptv-epg.org/images/2JT3uoIhFtgH-0w4Cd8CiSWVmBo5dbV8kAAm-G4grBSA8lKLVa1E22gE1xXZGNU7S4uIEQ1QYGIvBiYfgyefZg_zY3zEU4dgTkXS9c_bK2ySTcUwexaDFinLk5OCiIfhyaEX5kv1mu0oCKyN" />
   </programme>
-  <programme start="20261231100000 +0000" stop="20261231110000 +0000" channel="Canal1.co@SD">
-    <title>Despertar de la fe</title>
-    <sub-title>Religioso</sub-title>
-    <desc>Un espacio que muestra como estimular a ejercitar la fe que Dios dejó en Su Palabra.</desc>
-    <icon src="https://iptv-epg.org/images/GVu2Yqqolz2RoqyKWDmzKKmM_3Qf3yshRoUf6-imN7XBLXRCKfdTQ5pMA6L8gHRvfgx1cbVoy6uXwpsPwJ5U6kUWUsuiURz4Rfg28BRrvIIicw_g_701qZ9-xtUm" />
+  <programme start="20270102160000 +0000" stop="20270102163000 +0000" channel="Telepacifico.co@SD">
+    <title>Animalxs</title>
+    <sub-title>Documental</sub-title>
+    <desc>Un grupo diverso de adolescentes de Bogotá relatan las historias de supervivencia y las estrategias que encontraron para afrontar sucesos relacionados con su salud mental.</desc>
+    <icon src="https://iptv-epg.org/images/nGaSZARjqqC2fCN72LxhSsoNCSL0fOA6056a-0tRj_io1prkb04DW_qC1UPAE7d--T6XFW2R7kDTXkhZXpedJxMcFsJOZW8YzjbmC69T3dXkkp8" />
   </programme>
-  <programme start="20261231110000 +0000" stop="20261231113000 +0000" channel="Canal1.co@SD">
-    <title>Buenos días señor Jesús</title>
-    <sub-title>Religioso</sub-title>
-    <desc>Un espacio de contenido religioso para reflexionar y conectar con la fe y la espiritualidad.</desc>
-    <icon src="https://iptv-epg.org/images/KLrIIKroHfYSfA6IFrBd8yP66lGojD4q0itjmUeSeKJ9crsWA7ocf5OQjhQPv6pNLecvcFXnRxlCF5Yo0BjsXo14iihS3QQMliYFyE2t1xxyTRQkLrrb0fEIG5_0U5cN-aQ" />
+  <programme start="20270102163000 +0000" stop="20270102170100 +0000" channel="Telepacifico.co@SD">
+    <title>Qué es lo que somos</title>
+    <sub-title>Interés general</sub-title>
+    <desc>Un espacio de crónicas que recrea historias claves para el desenvolvimiento de la identidad y del sentido de pertenencia en los barrios de Cali.</desc>
+    <icon src="https://iptv-epg.org/images/dKd_pMZXLON8rIeXjnAPVDR4y6VJhAYIm3JoNWfWvllWUfRBw7mt_TOvg-im3_y3BoG_cRESW8SQrXCrhjLy3XhuWAoNEBJNNM-H5WBGhwOuf8Bol3C8BD5jFD99AQ" />
+  </programme>
+  <programme start="20270102170100 +0000" stop="20270102173000 +0000" channel="Telepacifico.co@SD">
+    <title>Mentes curiosas</title>
+    <sub-title>Documental</sub-title>
+    <desc>Docuserie panameña dedicada a las ciencias, dirigida a niñas entre los 8 a los 16 años, con el objetivo de motivar al estudio de carreras científicas. Con testimonios de profesionales científicas, destacadas nacional e internacionalmente.</desc>
+    <icon src="https://iptv-epg.org/images/N1B3KoGQAxKYKaadb7JxZa5ecFuz4QM64Ws8B2-olUvtyirHaQnZdzhKIJI45cb6A5tqCLDWY_QuIeZav9m3OjpHXdXyyYX11dk-e0ixqhvdz9_OMikgKHGm" />
+  </programme>
+  <programme start="20270102173000 +0000" stop="20270102175700 +0000" channel="Telepacifico.co@SD">
+    <title>Mujeres a primera vista</title>
+    <sub-title>Documental</sub-title>
+    <desc>La historia de quince mujeres que han transformado el cine colombiano desde lugares muchas veces invisibles.</desc>
+    <icon src="https://iptv-epg.org/images/K13u1XhgJbi_lzyrQn0Ea_nBtKmgzK0xqESVcMUSfDlkH-v6oe2r1HBBJigAeq-J8KZgoFewIq0gIbMLMNEEGuVVSYFyyXtE1bzpD9B3rFfNKAzJmYssBSF4jrZREfhGJ48" />
+  </programme>
+  <programme start="20270102175700 +0000" stop="20270102180000 +0000" channel="Telepacifico.co@SD">
+    <title>Sorteo chontico millonario</title>
+    <sub-title>Juegos</sub-title>
+    <desc>¡Mira el Sorte Chontico Millonario y conviértete en uno de los ganadores!</desc>
+    <icon src="https://iptv-epg.org/images/UDrYVOcizZ41CVTtGUSHb7sr0AKAPR79XBtFMOlkAScUHpaXTj1FXPxcY6ORBTHvDWRnjL1LevN1hVuVd7-PIA7qxrjeueF6YRLmmEVEEJham9rzg1ypKBa-em-jMOEHbAlKviI" />
   </programme>
   <programme start="20261231113000 +0000" stop="20261231123000 +0000" channel="Canal1.co@SD">
     <title>Cambio total</title>
@@ -4957,11 +4908,29 @@
     <desc>Mantente informado sobre el mundo de la farándula y el entretenimiento internacional.</desc>
     <icon src="https://iptv-epg.org/images/qC5Xojo-4Dpgc-_pGR6j34m2Bg_Q7gGfROV0DFh3zzYjCA38wYp5E7Y6NOMI8A5iqcS_nJbwX_mUH8lIsJmKpjKwJ7E1Ifd_O8JE3QLP48WE2nssyfL9pQaEyCBi0t-jAqIRdrNrou4" />
   </programme>
-  <programme start="20261231050000 +0000" stop="20261231110000 +0000" channel="CanalCapital.co@SD">
-    <title>Fin de transmisión</title>
-    <sub-title>Variedades</sub-title>
-    <desc>Fin de transmisión.</desc>
-    <icon src="https://iptv-epg.org/images/7zae2eLM3txDbjWCcwy3_D_02tlsCxgzjFFrNlsueG0RseO0uiF6AabBwov0XDJmqtihHRg5bf8vGrfrQ1F64h4RYbEacXEGsYiBsuVPhbVW-bTJqrsp_9MjGRjw" />
+  <programme start="20270102153000 +0000" stop="20270102163000 +0000" channel="Canal1.co@SD">
+    <title>Canticuentos</title>
+    <sub-title>Infantil</sub-title>
+    <desc>Un programa para niños con canciones y personajes que transmiten diversos conocimientos. Los más pequeños de la casa podrán bailar y cantar mientras se divierten y descubren el mundo.</desc>
+    <icon src="https://iptv-epg.org/images/qxUsr5QGdkyGFtv-WZ4PyKezHLTHCtqiA8XxkIfpB26jjlsSyTNvNMyPl8rUOkXugF4ZJpFm9dJuUGCRlaJ3crB-oy_wG7Dl9cc14pRkgfxheRQrdcbd" />
+  </programme>
+  <programme start="20270102163000 +0000" stop="20270102170000 +0000" channel="Canal1.co@SD">
+    <title>RT reporta</title>
+    <sub-title>Interés general</sub-title>
+    <desc>Un programa que permite conocer, a través de la mirada de los periodistas que hacen RT, qué ocurre delante y detrás de las cámaras en cada lugar del mundo donde suceden los hechos que se convierten en noticia.</desc>
+    <icon src="https://iptv-epg.org/images/Gh_leQmxghy6xU7l6ef08vdIv1nOhtQIo_OXYLvP1Nw53oLFO3pVY5zBxnZmyrCr7Xg-OuZznri7LPTSHQylUMPSRnCh8AcYdE-S357ZMmHTsRxgDU2f" />
+  </programme>
+  <programme start="20270102170000 +0000" stop="20270102173000 +0000" channel="Canal1.co@SD">
+    <title>El campo no para</title>
+    <sub-title>Cultural</sub-title>
+    <desc>El campo no para, es el informativo del sector agropecuario colombiano, que busca resaltar la labor, planificación, eficiencia y desarrollo del trabajo de los campesinos que trabajan por la seguridad alimentaria, la productividad y.</desc>
+    <icon src="https://iptv-epg.org/images/X_S5OgupJPxZoI4rDEZzkTznzGF3oR55UrHgi3mUeqkcHrcs0suaw1WauMMJE7kfYwLyuNy6hWiW-HqDzN5fsr2Afbdsa85e4fV_jyeuN_0p6VEHICRPCIy69A" />
+  </programme>
+  <programme start="20270102173000 +0000" stop="20270102183000 +0000" channel="Canal1.co@SD">
+    <title>Inaudito</title>
+    <sub-title>Interés general</sub-title>
+    <desc>La periodista Jimena Duarte presenta diversas investigaciones sobre cuestiones paranormales. Leyendas, mitos, los ultimos descubrimientos de la ciencia, la tecnologia en temas femenos paranormales, visitas alienigenas y mucho más.</desc>
+    <icon src="https://iptv-epg.org/images/UDxU2cM52qhMbjnMM7fyBGyu3Hw0XZacmej9uQFXs4Yr1UnwDz54ExmYAuhj0ediHKefrynkGtCq47DzDUkmq8NjQjbSF6Ml47G_79lRrbW0WuI" />
   </programme>
   <programme start="20261231110000 +0000" stop="20261231130000 +0000" channel="CanalCapital.co@SD">
     <title>Portal Eureka</title>
@@ -5339,29 +5308,17 @@
     <desc>El Portal Eureka es un mundo donde la imaginación no tiene límites y es la franja infantil de eureka en Canal Capital. Un espacio de entretenimiento para niños y jóvenes, donde se fomenta la creatividad.</desc>
     <icon src="https://iptv-epg.org/images/ZajRT7Em7Jr5cvFhBoGrUSHX-i2Ff_aKGPoZJi30EQUwcnxVFojIbaIO2yMnVHqF8sBWFKhzYYks-PIe17e1KjxjQzoTAJs8wsYxJKay49wpInq1a8Xt-Q" />
   </programme>
-  <programme start="20261231090000 +0000" stop="20261231093000 +0000" channel="Teleantioquia.co@SD">
-    <title>La sartén por el mango</title>
-    <sub-title>Cocina</sub-title>
-    <desc>Nuestra anfitriona acompañada por un grupo de expertos, se toma la cocina de nuestro canal en compañía de cocineros, nutricionistas e ingenieros de alimentos y comparte con nuestros televidentes diferentes técnicas, recetas y consejos.</desc>
-    <icon src="https://iptv-epg.org/images/54jP-1Oiu3wEmRcbi2oyQBB8lFLqfXuqCig22pevgV_xpLvzGBmWHs4SGK2Ips8n2fYwDVZouFXiXvW0kf4MkBDdeAa6i0WfgKyh0paw1Z_obnxET8DYWAar8k1cYdPMOg" />
+  <programme start="20270102170000 +0000" stop="20270102173000 +0000" channel="CanalCapital.co@SD">
+    <title>Pura plaza</title>
+    <sub-title>Plaza de la Perseverancia</sub-title>
+    <desc>Construida entre 1940 y 1944, para consolidarse en la Carrera Quinta. De puestos provisionales y graneros alrededor evolucionó hacia un epicentro gastronómico donde las cocinas nacionales hoy son protagonistas.</desc>
+    <icon src="https://iptv-epg.org/images/KFf-E6De4Zk05UsTORUknMkQIR8ObnNJS67HzyMyH15938hylC9kJy6k2gnFsA_Vym6CK6PuXdd-lQ_3BhfCtC4_iNi_IMHGPo6zuz0CsFx2IL0THT5XwNudpLA" />
   </programme>
-  <programme start="20261231093000 +0000" stop="20261231100000 +0000" channel="Teleantioquia.co@SD">
-    <title>Doc una consultica</title>
-    <sub-title>Salud</sub-title>
-    <desc>Un programa que aborda diversso tópicos vinculados al ámbito de la salud junto a profesionales. Desde nutrición hasta cambio climático, el espacio amplía el conocimiento médico del público para promover un estilo de vida más sano.</desc>
-    <icon src="https://iptv-epg.org/images/qdbk2AIz_mcUxy7Ue40AhkIu_ZmwVkS0-12tRoCWCtZvKqGNxezcgdZ1_THiZQDLFuGsKu1mVcYnYtMpoIlITBR9sNhMvkLm7vC8xoC9aTMp8RIfh-ATmHHUoloW" />
-  </programme>
-  <programme start="20261231100000 +0000" stop="20261231103000 +0000" channel="Teleantioquia.co@SD">
-    <title>SaberTVer</title>
-    <sub-title>Interés general</sub-title>
-    <desc>Segmento que busca educar al televidente por medio de series pedagógicas, para que los espectadores conozcan sus derechos como audiencia activa.</desc>
-    <icon src="https://iptv-epg.org/images/bxX8wMZitz47wH_c6tKlr7BK1tB8F694wSRO7bfVOQijGTB7JsONFFf_d-0BXfl_kRd9TMzolHIfkdZyN0kBf3Wnr8mZrq9QBG4t4S2fBsnzjOYKl5w" />
-  </programme>
-  <programme start="20261231103000 +0000" stop="20261231110000 +0000" channel="Teleantioquia.co@SD">
-    <title>Las aventuras del profesor Yarumo</title>
-    <sub-title>Interés general</sub-title>
-    <desc>Un segmento didáctico, recreativo e informativo con un objetivo pedagógico: motivar e informar a las familias cafeteras, y al país en general, sobre prácticas progresistas impulsadas por la Federación Nacional de Cafeteros.</desc>
-    <icon src="https://iptv-epg.org/images/-7KxcEdAEbQTH1qNYWY1wnaKw5h1V0kYCnH3bYQt24KQM1PYEBbJ2gvFTBgAHFWfYwvXsZfA_jPxCNfyBB18C3LRgBzbvTZCzERoY68njZXIKJvdmSAUjkp8Stt4mjIvtVdmBydICK5JTny9" />
+  <programme start="20270102173000 +0000" stop="20270102180000 +0000" channel="CanalCapital.co@SD">
+    <title>Rodando caminos</title>
+    <sub-title>Documental</sub-title>
+    <desc>Hacer largos recorridos en bicicleta, conocer historias extraordinarias de personas comunes y llegar a lugares mágicos y escondidos que sorprenden a cualquier viajero, pasiones que se combinan en esta serie documental de 24 episodios.</desc>
+    <icon src="https://iptv-epg.org/images/emB4Bj_r5e51sn0B912PUIl9iAULNdvo1yTM-_Ua_1FszxBl4DtHnyXn9JZhix55A23XyQfnpFybSkdIqs-XubiGVhNDJxEeWARP6PbA77P7n_K-u_i5ElVI" />
   </programme>
   <programme start="20261231110000 +0000" stop="20261231120000 +0000" channel="Teleantioquia.co@SD">
     <title>Lo que no dijimos</title>
@@ -5839,28 +5796,35 @@
     <desc>Antioquia Asombrosa es una serie documental que narra las historias de viajeros que conocen lugares mágicos y desconocidos del departamento de Antioquia, Colombia. Cada capítulo tiene un nuevo viajero y un destino diferente por conocer.</desc>
     <icon src="https://iptv-epg.org/images/b-yz0iRAEZCPHkgP3KBeNmZS3aOEAUxTU3YgDs4gZa5-GS1Rd6LkDTIWEkwlgM1v_Ox-D5ws8SEYnqTUHFPiTYxO_yXqv5esKNan8rQJL6L5QjIM_06MwmCUJb4XYg" />
   </programme>
-  <programme start="20261231090000 +0000" stop="20261231093000 +0000" channel="Telecafe.co@SD">
-    <title>Legado de historias y hallazgos: Eje cafetero</title>
+  <programme start="20270102153000 +0000" stop="20270102160000 +0000" channel="Teleantioquia.co@SD">
+    <title>Cazador de cascadas</title>
+    <sub-title>Cultural</sub-title>
+    <desc>Un programa que le permitirá a los televidentes conocer el esplendor oculto en cavernas, parajes y arboledas espesas en Colombia. El conductor Pedro Gilmore guiará a los televidentes por esta aventura única a través de diversas regiones.</desc>
+    <icon src="https://iptv-epg.org/images/xU3ZVi_BMnntAnH7sYxa73B804BJafQmu_7iIg5LxyKj6ROP1dbM4FFSzYzdkoYJ-PenAkfXuITtNHMoj-7oBKNt4Mg0Y0pLNCwXNUetABJ3XdPaUk8DOBJmPX6Hzw" />
+  </programme>
+  <programme start="20270102160000 +0000" stop="20270102163000 +0000" channel="Teleantioquia.co@SD">
+    <title>Herencia y tradición</title>
     <sub-title>Interés general</sub-title>
-    <icon src="https://iptv-epg.org/images/VsYihS2_ihwZcIzZYWKyQG0PSs_vTweIxV_3zYpdfay2NQsv9iPg5IpQdX7HPH-zy3woQRYJSE4h4ANejYJNWsjdtHE2NxRP1rjqgxFhDXe4aUYSzUAmzjfE3HXVSNq7a_Cu0mgLjX7RxzcVVTN5n8BD5cRmiJI" />
+    <desc>Antioquia guarda en su interior una riqueza cultural incalculable, representada entre muchas otras cosas por un centenar de fiestas y celebraciones tradicionales.</desc>
+    <icon src="https://iptv-epg.org/images/sr7YUE0CxjFG3EIsH8sCgHwryQEkp60EyAOuLjx6guYYrDdG7xjcyN9cV4zwwwn4IaLcV_Lyl7Uud7GgClv5-6p-aDvLhBOq2nweseljovw3DD305eSAynOSydeGBA0" />
   </programme>
-  <programme start="20261231093000 +0000" stop="20261231100000 +0000" channel="Telecafe.co@SD">
-    <title>Latidos del agua</title>
-    <sub-title>Periodístico</sub-title>
-    <desc>Un programa que busca mostrar los testimonios de las personas que viven en regiones contaminadas. Distintos jóvenes son entrevistados y ofrecen su visión sobre la realidad de determinadas regiones y su impacto en la salud.</desc>
-    <icon src="https://iptv-epg.org/images/V9fVddLpVHpa_RqUJ0_LI9LXKdxPjO4vdZy3RE65KkNlf3fFmWY1h8lQihK2dQP13yOOeI6L_-yPzT0L205kNgH28MOaz2fuBYKdisDE6HNt8dIdMBe7rUWDrA" />
+  <programme start="20270102163000 +0000" stop="20270102170000 +0000" channel="Teleantioquia.co@SD">
+    <title>Influenser</title>
+    <sub-title>Interés general</sub-title>
+    <desc>Contenido que explora el mundo de los influencer, sus estrategias de marketing, la relación con las marcas, sus ganancias y qué tanto influyen en sus audiencias.</desc>
+    <icon src="https://iptv-epg.org/images/0IIUAKjQI0SwtDXeceqxxjWqFHKVujEIdvvrq5MGeGCxtkf-TuMCUanK8RtcXZcidTnze9ku_MCsM8lfYVPaUaWZj_hdFGCK-bhkEsfT2ok-XGekvA" />
   </programme>
-  <programme start="20261231100000 +0000" stop="20261231103000 +0000" channel="Telecafe.co@SD">
-    <title>Historia entre líneas</title>
-    <sub-title>Entrevista</sub-title>
-    <desc>Detrás de cada persona, hay una historia y un camino recorrido: el programa cuenta sus relatos. Una conversación inesperada y muchas horas de viaje y producción.</desc>
-    <icon src="https://iptv-epg.org/images/QizXsuisdyFk_A7T8wb_58ypK9TOw9qHpL6wUT3-pXFHzVcQlxW3Z9WBXUQPXr_33NfjOgbwsdgGy8LdGlnLKluftTg5hBQFw3LW56q-04VZBqL1za1ZRVoTDokgw-Ms6HE" />
+  <programme start="20270102170000 +0000" stop="20270102173000 +0000" channel="Teleantioquia.co@SD">
+    <title>SaberTVer</title>
+    <sub-title>Interés general</sub-title>
+    <desc>Segmento que busca educar al televidente por medio de series pedagógicas, para que los espectadores conozcan sus derechos como audiencia activa.</desc>
+    <icon src="https://iptv-epg.org/images/bxX8wMZitz47wH_c6tKlr7BK1tB8F694wSRO7bfVOQijGTB7JsONFFf_d-0BXfl_kRd9TMzolHIfkdZyN0kBf3Wnr8mZrq9QBG4t4S2fBsnzjOYKl5w" />
   </programme>
-  <programme start="20261231103000 +0000" stop="20261231110000 +0000" channel="Telecafe.co@SD">
-    <title>Santo Rosario</title>
-    <sub-title>Religioso</sub-title>
-    <desc>Rezo del Santo Rosario y recorrida por diferentes templos.</desc>
-    <icon src="https://iptv-epg.org/images/RI71N_pWvzCGhA4QdEPg4H1AJxa8KrtRfTcNC_VvaPz8BcOdIVlaF1ZpcpWJAkS_arz17fv5vM7M-kLtz5Ne330jbDSZtTkNRNM6-A_86ggp8nZjXMx0EA" />
+  <programme start="20270102173000 +0000" stop="20270102180000 +0000" channel="Teleantioquia.co@SD">
+    <title>La Dra. Lauvet dejando huella</title>
+    <sub-title>Interés general</sub-title>
+    <desc>Espacio de bienestar animal sobre fauna silvestre, mascotas, caballos, vacas y mucho más. Descubra historias reales y todo lo necesario para entender a los animales y mejorar nuestra convivencia con ellos.</desc>
+    <icon src="https://iptv-epg.org/images/KLDt1B2b315m1lURIhcjUUp_623TixEBzxmD7aRLzLjnLp7qmNHJIlJkjrOPZt1klLohHgFWSFRGY0jiF_w_CmW2z17rXGvyB5yaS7zSTl_l7OkIGvuoRxzV2kLjmvYGkjHPMQz6sA" />
   </programme>
   <programme start="20261231110000 +0000" stop="20261231120000 +0000" channel="Telecafe.co@SD">
     <title>El juego de la vida</title>
@@ -6222,41 +6186,45 @@
     <desc>En Colorico, podrás conocer a Nico, un chico con un gran talento artístico que vive en un mundo imaginario. Junto a él, deja volar tu curiosidad para redescubrir el mundo que nos rodea a través de juegos, historias, magia y mucho arte.</desc>
     <icon src="https://iptv-epg.org/images/AOTUwHgdREe27bna4wEInALtmAIDGp6qbqm4-d3h-b-PyJBsTGszFX2N9MJsNa960ejMKWKgUQj_KlGQtrVGRuhkxf8nwM8UGNZw16NeEkanGfgXRw" />
   </programme>
-  <programme start="20261231090000 +0000" stop="20261231093000 +0000" channel="Telecaribe.co@SD">
-    <title>Mujer de muchas lunas</title>
-    <sub-title>Temporada 2 Episodio 9</sub-title>
-    <desc>Compartimos diversas historias de mujeres de las comunidades ancestrales en nuestro Caribe colombiano. Conocemos experiencias cargadas de sabiduría, valor, ancestralidad, costumbres, de la mano de estas 7 mujeres indígenas.</desc>
-    <episode-num system="onscreen">S2 E9</episode-num>
-    <icon src="https://iptv-epg.org/images/oAskvRrtxaJgK0OQaRZcvqipWBY9a7Sypuk3tVQT0YQwNZKRW5tZCrNGmZbPDbEos2JQhhzyOs6itgrXg8olDTaTt0LOIAkL5axlyUyjYv_x5yrejsy7snp19xDdhZUklwYXrqrpgA" />
+  <programme start="20270102153000 +0000" stop="20270102160000 +0000" channel="Telecafe.co@SD">
+    <title>Aventuras en Yipao</title>
+    <sub-title>Animación</sub-title>
+    <desc>Una animación en homenaje a la cultura del Eje Cafetero y a su icónico vehículo, el Jeep Willys, conocido como Yipao.</desc>
+    <icon src="https://iptv-epg.org/images/m1zrCyuoacfNFmgokxbMJ0GEH8duEKWcXSRLhTD2wp0o9n1Dwt0u1pZ5ml_XPIr17ZwNCBkuS-6ea5YLJMDHvGbr8u173EDlW48FlBpAZRU8YetPa3Cime8J9Q7N" />
   </programme>
-  <programme start="20261231093000 +0000" stop="20261231100000 +0000" channel="Telecaribe.co@SD">
-    <title>El mosaico de la vida</title>
-    <category lang="es">Cortometrajes</category>
-    <icon src="https://iptv-epg.org/images/c5jQxt1rhqJm1VsLs7yRRpokowbHOdrybryIp_MHeaJLMo2Zc102A0cPnJucFoIub8V1Ey9VJTwK4CKECmhyhEsEQiiSuYNTUX_tKQkfKQj-1DfGSPoo-Gr0waa3Nk4hV30" />
+  <programme start="20270102160000 +0000" stop="20270102163000 +0000" channel="Telecafe.co@SD">
+    <title>Pili y el guardián enmascarado</title>
+    <sub-title>Infantil</sub-title>
+    <desc>Pili, una niña muy curiosa, usa toda su inteligencia para ayudar al Guardián Enmascarado, un superhéroe poco convencional, a librarse del malvado D.Sastre y así salvar al planeta Tierra.</desc>
+    <icon src="https://iptv-epg.org/images/EJKm0J-Ri7GyJzpUvIFLreH1POBleOK5JPQpOiMnvRfn57DJhbE3lOWDiEAlwfCsDLU19Q9L7-bIiS2P_TsEwFYcaa01yY-xOXTLbf2MRtfZa1EJSMjA_2z8fa01czq-JiA8pfL7K1l2" />
   </programme>
-  <programme start="20261231100000 +0000" stop="20261231103000 +0000" channel="Telecaribe.co@SD">
-    <title>Rumbo a los 40</title>
-    <sub-title>El canal de la costeñidad</sub-title>
-    <desc>Un recorrido histórico que conmemora los 40 años al aire del canal.</desc>
-    <icon src="https://iptv-epg.org/images/hMwLELNkbHzkYYbyQIHcOnstKoEr3AT8pSHQuVk3r5tBA-CglKxpFMEKpt0DtXK11sjINuzzc7Bco1wJJ-KI-3y4GnhOBPNfEOka0FCgmvPaByj2PpOe1fOj92rk1nw1t5sES1E1_Fvqdf5TGNYLMRj6P-7ShGeGvrM" />
+  <programme start="20270102163000 +0000" stop="20270102164000 +0000" channel="Telecafe.co@SD">
+    <title>Hazte amigo de Jehová</title>
+    <sub-title>¿Contesta Jehová tus oraciones?</sub-title>
+    <desc>Un programa infantil con contenidos para que los niños aprendan lecciones referidas a la Biblia. A través de las aventuras de diversos personajes, los más pequeños podrán ampliar sus conocimientos sobre las enseñanzas de Cristo.</desc>
+    <icon src="https://iptv-epg.org/images/wpE3dCE_SuxN5n-5kXwwW_QlTeqbdLF1rnKWZ3Njbo6l7rG30E0o28nBCdxRJ5yAJQ44PXxRkTiZGgD0jbFiKHyaGdrQloyytMvhC3GnxElsku2fnPTl-F08mw468Nw689LO8zcO53otGAM25Xdzxgh-qnYWq4EJ09TrxoiP" />
   </programme>
-  <programme start="20261231103000 +0000" stop="20261231110000 +0000" channel="Telecaribe.co@SD">
-    <title>Voces, memorias de un migrante</title>
-    <sub-title>Episodio 2</sub-title>
-    <desc>El éxodo se percibe con gran facilidad en las diferentes calles de nuestro país, donde día a día se moviliza numerosos emigrantes en busca de trabajo, estudio, o simplemente de alguna condición que le permita sobrevivir.</desc>
-    <icon src="https://iptv-epg.org/images/4JuNYs7XEkV2HMplvagFrG0eJz9nnTK_WgxPdWszS6mN3LJ7_h0FuTVTjXIwHg0vKPn7QHcHA04IajO9sjidKn0OykaJO1MGUukI6d7fnU4zQeQjUnm8tl09DlaP0DatWpKIAdxVybiC0FGCwnYo" />
+  <programme start="20270102164000 +0000" stop="20270102165000 +0000" channel="Telecafe.co@SD">
+    <title>Pizarra animada</title>
+    <sub-title>Cuando dices la verdad sales ganando</sub-title>
+    <icon src="https://iptv-epg.org/images/ykgAdBBB4ngYwYLEetjVbdrC8tRkQ2pvbAEqXQO1EPxlJ-5SorXdovtcg4q24jHE7BAgRXuJtyQtEyWlpSB3Nl29ASHT49ULsWrEiCqrMknbdnVtRrFI1p8T" />
   </programme>
-  <programme start="20261231110000 +0000" stop="20261231112500 +0000" channel="Telecaribe.co@SD">
-    <title>Somos los mismos</title>
-    <sub-title>Episodio 8</sub-title>
-    <desc>Serie docuficción que maneja la estructura de la educomunicación audiovisual y utiliza los géneros periodísticos para visibilizar las situaciones de los individuos en la sociedad. Diversas realidades distintas comparten múltiples rasgos.</desc>
-    <icon src="https://iptv-epg.org/images/UiBZl1cGcwbhdwrnJzpnomVLEdUJcyHZvteKGmh8rnwXQqd9rnAYHgm7BpmD84olbWrdnSLWPpMMUPjpUMiG09c7z-ECx-FNuBEYD8Nj-ZGM6a7S4Zc2IMTiH9vJ-a8u3n4" />
+  <programme start="20270102165000 +0000" stop="20270102170000 +0000" channel="Telecafe.co@SD">
+    <title>Lo diseñó alguien</title>
+    <sub-title>El sistema circulatorio de la jirafa</sub-title>
+    <icon src="https://iptv-epg.org/images/ykgAdBBB4ngYwYLEetjVbdrC8tRkQ2pvbAEqXQO1EPxlJ-5SorXdovtcg4q24jHE7BAgRXuJtyQtEyWlpSB3Nl29ASHT49ULsWrEiCqrMknbdnVtRrFI1p8T" />
   </programme>
-  <programme start="20261231112500 +0000" stop="20261231113000 +0000" channel="Telecaribe.co@SD">
-    <title>Minuto étnico</title>
-    <sub-title>Periodístico</sub-title>
-    <desc>Cápsula informativa que aborda los temas más relevantes de la agenda nacional e internacional. El público podrá informarse en temas étnicos, ambientales, ciencia, innovación, tecnología, salud mental, cultura y política.</desc>
-    <icon src="https://iptv-epg.org/images/Ac_z0-8h-7p51n1iyKl-sE_0ZwsC5ZHxcTrv57-Xp6WhZ8_pXMWHgd2aQ5mHizEwmr5or9jNrZI4dT_9S7wx-v8d0FblkynTR1xqlNRGKvDzxDYzYaw" />
+  <programme start="20270102170000 +0000" stop="20270102173000 +0000" channel="Telecafe.co@SD">
+    <title>Sabores del mundo en el eje</title>
+    <sub-title>Cocina</sub-title>
+    <desc>Un espacio que muestra los sabores a través del mundo y su gastronomía específica.</desc>
+    <icon src="https://iptv-epg.org/images/t6FhOcs281ZMF2jrehoVmHATARzAnE3sLJPJsD_Ughg_1VwJ8ul6CpdHLxm6fj9D1qCA35W0ZeA1Ov8pAAu8o3FetQ9-ATf6ViFlUZwRu13OfF2g2UNNGitWca7jXv-FBUpbQKj6" />
+  </programme>
+  <programme start="20270102173000 +0000" stop="20270102180000 +0000" channel="Telecafe.co@SD">
+    <title>Áreas protegidas</title>
+    <sub-title>Documental</sub-title>
+    <desc>Una serie que explora los paisajes y la riqueza de fauna y flora del Eje Cafetero.</desc>
+    <icon src="https://iptv-epg.org/images/UMfYc9qmu29DrFavqGTQ-UCsQ1ucsJQ22qhnAyoB620fykGBYBDC5NWAbvPbZTXzcuf4tH3J-xBaIjQDXykR2ErZzlHP8yHqESXrV-yrYlI3rdLKpLcO7mTFkw" />
   </programme>
   <programme start="20261231113000 +0000" stop="20261231120000 +0000" channel="Telecaribe.co@SD">
     <title>Filosofía para todos</title>
@@ -6783,17 +6751,17 @@
     <desc>Contenedor infantil en donde los pequeños podrán ver dibujos animados, recetas de comidas para preparar junto a su familia y muchas enseñanzas.</desc>
     <icon src="https://iptv-epg.org/images/OpXTvDvEABS3oT1KKV3CaxRqbK2hTDwinXq_uzDeMPmjp8hbX0yrU5AHhxZbS3xe3p28pKjq8RcY53GVcRwwG7WZkShsiHTfSDBRfy50IYhGEJY" />
   </programme>
-  <programme start="20261231090000 +0000" stop="20261231100000 +0000" channel="RumbaTV.co@SD">
-    <title>Programación de videos musicales</title>
-    <sub-title>Musical</sub-title>
-    <desc>Una rotación continua de videos musicales programados de forma especial para satisfacer a personas de todas las edades con los éxitos del momento y los videos más destacados de años anteriores.</desc>
-    <icon src="https://iptv-epg.org/images/awaDXTFx9nBSdvA47GzKbTE6-n_or-lJOclOtdP86oQ5Pr-ierzIzE4mSLtRcJTT28ZvxVY76cOh_mGjIWIlW2w37VxobX2Zq_ONzXiQ20_Fi9Hn67nLvW7Csr6cMeKfDylGItDyCPjqvPs" />
+  <programme start="20270102170000 +0000" stop="20270102173000 +0000" channel="Telecaribe.co@SD">
+    <title>Caribe colorido</title>
+    <sub-title>Cultural</sub-title>
+    <desc>Una serie que viaja de pueblo en pueblo mostrando tradiciones, festividades y la esencia de las diversas regiones de Colombia.</desc>
+    <icon src="https://iptv-epg.org/images/8n53ToddA6v1E8NuM8IZF841MgS-Uo5nlJdY0pVKt2bgoMkx4eFcO4lHj8oZq_oBgTmKfORWIqoPfmzEyGk14FH9Bg7NV76Om1nomaTQ-WSHBw3DXa0eUWb9" />
   </programme>
-  <programme start="20261231100000 +0000" stop="20261231110000 +0000" channel="RumbaTV.co@SD">
-    <title>Programación de videos musicales</title>
-    <sub-title>Musical</sub-title>
-    <desc>Una rotación continua de videos musicales programados de forma especial para satisfacer a personas de todas las edades con los éxitos del momento y los videos más destacados de años anteriores.</desc>
-    <icon src="https://iptv-epg.org/images/awaDXTFx9nBSdvA47GzKbTE6-n_or-lJOclOtdP86oQ5Pr-ierzIzE4mSLtRcJTT28ZvxVY76cOh_mGjIWIlW2w37VxobX2Zq_ONzXiQ20_Fi9Hn67nLvW7Csr6cMeKfDylGItDyCPjqvPs" />
+  <programme start="20270102173000 +0000" stop="20270102175800 +0000" channel="Telecaribe.co@SD">
+    <title>Región, paisajes y sabores</title>
+    <sub-title>Interés general</sub-title>
+    <desc>Un espacio para resaltar las maravillas del Caribe colombiano a través de un recorrido lleno de color, sabor, tradiciones y saberes escondidos.</desc>
+    <icon src="https://iptv-epg.org/images/cCMVxbqfjjgPb5_sPYZHVaHbeYW8k5ezKjUh8EHbsCjXSVSW7FWgIRD5LLpliYr5iHdu7rzByeE49KzStAHcY1r0yhd0gDheZtkYAUYYzHRZx9yWrsyqhtHQLcq5wx9cJ9ILfw" />
   </programme>
   <programme start="20261231110000 +0000" stop="20261231120000 +0000" channel="RumbaTV.co@SD">
     <title>Programación de videos musicales</title>
@@ -7113,17 +7081,17 @@
     <desc>Programa dedicado a todos los géneros urbanos, realizado desde Panamá para Latinoamérica.</desc>
     <icon src="https://iptv-epg.org/images/t2dkVCr1T6tbzudROBMueB4jJXj-2EIS6-LOLVUxmbyXP8ppefwnzVs8fhPVhAmZmFfBd1lqBzcbiKguaXb7L8YmU7KQlV_oP8QSGrDuWvPwYMtes1EZKtg_WRzyJAI" />
   </programme>
-  <programme start="20261231090000 +0000" stop="20261231100000 +0000" channel="RCNNovelas.co@SD">
-    <title>Regreso a la Guaca</title>
-    <sub-title>Telenovela</sub-title>
-    <desc>Porras, Venegas, Lloreda y Perlaza, pertenecientes a un grupo de soldados del Ejército Nacional de Colombia, encuentran una caleta con millones de dólares.</desc>
-    <icon src="https://iptv-epg.org/images/_BnN9wc5u7p1RAkliekgjiXZEGI75LsHvyaqQMCUVFyucajR7GcrOY9BPeVVJEglNuZA51sQFKKqhWIOwoIt1WxN8HFqh8EMm5inmYiCyVp76Ym2Z1Ja2_h40dKp" />
+  <programme start="20270102160000 +0000" stop="20270102170000 +0000" channel="RumbaTV.co@SD">
+    <title>Grandes lanzamientos</title>
+    <sub-title>Musical</sub-title>
+    <desc>Conozca las historias detrás de las canciones contadas por sus propios interpretes.</desc>
+    <icon src="https://iptv-epg.org/images/Ac_z0-8h-7p51n1iyKl-sE_0ZwsC5ZHxcTrv57-Xp6WhZ8_pXMWHgd2aQ5mHizEwmr5or9jNrZI4dT_9S7wx-v8d0FblkynTR1xqlNRGKvDzxDYzYaw" />
   </programme>
-  <programme start="20261231100000 +0000" stop="20261231110000 +0000" channel="RCNNovelas.co@SD">
-    <title>Así es la vida</title>
-    <sub-title>Romántica</sub-title>
-    <desc>Celos, amor, infidelidad, engaños y ambición son algunos de los catalizadores detrás de cada historia desarrollada a lo largo de una semana con una intensidad dramática que mantiene a la audiencia en vilo capítulo a capítulo.</desc>
-    <icon src="https://iptv-epg.org/images/Rol3Eb6X_lvnZpTOXdGzWQMm6QSAhCg5xAGI99-e0CrMVGm2a01IfVcgXVUYO5CSjC_m2WsKS74_vBUXxUKJn6qA3U_bGXjJVD5-6f5hzWEgEXrj_f1zlzM" />
+  <programme start="20270102170000 +0000" stop="20270102180000 +0000" channel="RumbaTV.co@SD">
+    <title>El rumbómetro</title>
+    <sub-title>Musical</sub-title>
+    <desc>El conteo semanal con los videos más solicitados, los éxitos del momento y los grandes lanzamientos discográficos, en compañía de un artista invitado hablando de su historia y su presente musical.</desc>
+    <icon src="https://iptv-epg.org/images/1z7hVfVDasutdjNUmFE8crn1Ixay6MGgSf0b46NFDxjZp-Qidmsy21JZu0ASeIOal2RBC3qkLuuEcDMibuOwoEpu4ZzUUxXyVj0tH0hBGOFYv5BPs9nWBQ" />
   </programme>
   <programme start="20261231110000 +0000" stop="20261231120000 +0000" channel="RCNNovelas.co@SD">
     <title>Novia para dos</title>
@@ -7412,34 +7380,6 @@
     <sub-title>Telenovela</sub-title>
     <desc>Porras, Venegas, Lloreda y Perlaza, pertenecientes a un grupo de soldados del Ejército Nacional de Colombia, encuentran una caleta con millones de dólares.</desc>
     <icon src="https://iptv-epg.org/images/_BnN9wc5u7p1RAkliekgjiXZEGI75LsHvyaqQMCUVFyucajR7GcrOY9BPeVVJEglNuZA51sQFKKqhWIOwoIt1WxN8HFqh8EMm5inmYiCyVp76Ym2Z1Ja2_h40dKp" />
-  </programme>
-  <programme start="20261231090000 +0000" stop="20261231100000 +0000" channel="Cristovision.co@SD">
-    <title>Súplica de perdón</title>
-    <sub-title>Vigilia de Oración Comunitaria de Reconciliación Diác. Walter Cabrera</sub-title>
-    <icon src="https://iptv-epg.org/images/ykgAdBBB4ngYwYLEetjVbdrC8tRkQ2pvbAEqXQO1EPxlJ-5SorXdovtcg4q24jHE7BAgRXuJtyQtEyWlpSB3Nl29ASHT49ULsWrEiCqrMknbdnVtRrFI1p8T" />
-  </programme>
-  <programme start="20261231100000 +0000" stop="20261231101000 +0000" channel="Cristovision.co@SD">
-    <title>Pesebre en casa</title>
-    <sub-title>Religioso</sub-title>
-    <icon src="https://iptv-epg.org/images/Ac_z0-8h-7p51n1iyKl-sE_0ZwsC5ZHxcTrv57-Xp6WhZ8_pXMWHgd2aQ5mHizEwmr5or9jNrZI4dT_9S7wx-v8d0FblkynTR1xqlNRGKvDzxDYzYaw" />
-  </programme>
-  <programme start="20261231101000 +0000" stop="20261231104000 +0000" channel="Cristovision.co@SD">
-    <title>Santo Rosario</title>
-    <sub-title>Nuestra señora de Guadalupe</sub-title>
-    <desc>A través del Santo Rosario los Cristovidentes se unen en oración a la Virgen María para pedirle protección, compañía y misericordia durante el día.</desc>
-    <icon src="https://iptv-epg.org/images/F22G4IkIzoHdVxZsyk4A61QScTD0cK1Dsauo0t-XHNOHHE3UoBzrzHniY2ZsF5-WGwQusVHUEu8nErnX76ZPWqG2SLURPZEq5skh4ss1es1KmEbe4b5iLXJde0C24xFztULgcF15gYUHf6OOOWEm8j9_5M4" />
-  </programme>
-  <programme start="20261231104000 +0000" stop="20261231110000 +0000" channel="Cristovision.co@SD">
-    <title>Liturgia de las Horas - Laudes</title>
-    <sub-title>Religioso</sub-title>
-    <desc>Acompáñanos en este momento de fe, reflexión y oración.</desc>
-    <icon src="https://iptv-epg.org/images/iGlEhpenM_f2JJ44wdNXZj-hWbsD717wJGf8hwQvkHUJ-vPHrxe5LdseJCLBGkVaczgZYQ2LFk3uZffDH80snETNB2XXWu9svybybSk8y2ToYTIFmSPSZsvIu28H30tZURGiOc4Ry0pk" />
-  </programme>
-  <programme start="20261231110000 +0000" stop="20261231113000 +0000" channel="Cristovision.co@SD">
-    <title>Coronilla</title>
-    <sub-title>Religioso</sub-title>
-    <desc>Momento de oración y adoración al Santísimo a través del canto y la alabanza al señor de la Misericordia.</desc>
-    <icon src="https://iptv-epg.org/images/8AQJhXtR7aqlvnvJ_yJnx6kMPmSCMVmub_77FRSrKJ9QxFUjKh9HY_zQO1Vq2lrEZ7pr435hKOcapDySzRsUBjKCGOwWU4Hl-bei7ICNUx9nyh9X" />
   </programme>
   <programme start="20261231113000 +0000" stop="20261231123000 +0000" channel="Cristovision.co@SD">
     <title>Abandono en Dios</title>
@@ -7918,17 +7858,29 @@
     <desc>Programación a confirmar.</desc>
     <icon src="https://iptv-epg.org/images/nx08Uv60kh4qF9CYsxaPM5WD7le2m8CTxQvUH0hi6ZypX8LOA68hW51tYSj6zXmLGypvgx0Y_wS2x-NlhQ-N9pOkPD498VCos8w3jocVszFzl-pNFfs" />
   </programme>
-  <programme start="20261231090000 +0000" stop="20261231100000 +0000" channel="Cablenoticias.co@SD">
-    <title>Hoy en el mundo</title>
-    <sub-title>Periodístico</sub-title>
-    <desc>Un segmento dedicado a destacar los hechos informativos más destacados que se generan en el ámbito internacional, de una manera ágil, dinámica y elocuente, de la mano de Johan Rendón.</desc>
-    <icon src="https://iptv-epg.org/images/tAKdAr35LXFxBHI1sSZrOqkDeWn5RswJFJjjGHu28QcJedTs_IjbPONpMBuLItSPoA4DGgO02W6L_ZBiWaIZXVTkesAnBOSWBPTuFAYRkTdHP64jBqAS9z1l" />
+  <programme start="20270102161000 +0000" stop="20270102165000 +0000" channel="Cristovision.co@SD">
+    <title>A confirmar</title>
+    <sub-title>Variedades</sub-title>
+    <desc>Programación a confirmar.</desc>
+    <icon src="https://iptv-epg.org/images/nx08Uv60kh4qF9CYsxaPM5WD7le2m8CTxQvUH0hi6ZypX8LOA68hW51tYSj6zXmLGypvgx0Y_wS2x-NlhQ-N9pOkPD498VCos8w3jocVszFzl-pNFfs" />
   </programme>
-  <programme start="20261231100000 +0000" stop="20261231110000 +0000" channel="Cablenoticias.co@SD">
-    <title>Cable noticias - Edición central</title>
-    <sub-title>Noticiero</sub-title>
-    <desc>Informativo que presenta los hechos que marcaron durante el día la atención de los televidentes, crónicas en desarrollo y los personajes que generan impacto durante el día.</desc>
-    <icon src="https://iptv-epg.org/images/pgNqANjeqkRuGHoaOFIt76qbC1sWjVhuGXKVCUURdna2TS400fqKlmYJ8J3wdttJHLPvlHp5a0KiEnzInAfetHkWE_nqhfAGd04FERK7OeSgQOEd9FtM6P3ikD60xBkWJVTzgmPlEJiUYbw" />
+  <programme start="20270102165000 +0000" stop="20270102170000 +0000" channel="Cristovision.co@SD">
+    <title>Intenciones de eucaristía</title>
+    <sub-title>Religioso</sub-title>
+    <desc>Un espacio de contenido religioso para reflexionar y conectar con la fe, la espiritualidad y la oración.</desc>
+    <icon src="https://iptv-epg.org/images/48Jb6CA0dbKrLXySdXInqtmTrv3Yv0ZBMPrZO3s2pAQN3HBi183OYiL7o6Ag5v4dAE7j7aKswSw__4z-_vu-FXh6vz2B_sb9lCbkyE8nJASU4YVebx89TEueGlzpq1-4A1ZmDQ" />
+  </programme>
+  <programme start="20270102170000 +0000" stop="20270102174000 +0000" channel="Cristovision.co@SD">
+    <title>Sagrada eucaristía</title>
+    <sub-title>Religioso</sub-title>
+    <desc>Espacio de oración en el que se recibe la palabra de Dios con el fin de estar preparados para acoger el cuerpo y sangre de Jesús, y vivir plenamente la reconciliación.</desc>
+    <icon src="https://iptv-epg.org/images/Lr4vEXSOkFL8wLqG6aZucxyKaiIVOxLZywGDXNlnWB6A-p7-0121hHm7PN2iwfIr7Kngf7RozMUudA5ciPM5I0tCPbYFPH5EoEHV8sZ4eDmISGSMDu3qCwDnRyW-" />
+  </programme>
+  <programme start="20270102174000 +0000" stop="20270102180000 +0000" channel="Cristovision.co@SD">
+    <title>Pauta comercial</title>
+    <sub-title>Publicidad</sub-title>
+    <desc>Un espacio que ofrece información sobre productos y servicios disponibles para su adquisición.</desc>
+    <icon src="https://iptv-epg.org/images/9EWAXokwgRyNvP0Yeq8iZwEshfK6goNRw_B6HyccZl3c4NB-PbfioHoj-B3gerh9gNQsLHQVyfMbAoKm4yxSTvV0a0dLXHm_FAcNARPbSPfbiy6vJS7MB8RF" />
   </programme>
   <programme start="20261231110000 +0000" stop="20261231120000 +0000" channel="Cablenoticias.co@SD">
     <title>Hoy en el mundo</title>
@@ -8289,24 +8241,29 @@
     <desc>Un Magazine de Casa Sobre La Roca, Iglesia cristiana integral de pastor Darío Silva Silva. El objetivo es llevar el mensaje del evangelio de una manera sencilla y muy profesional, valiéndose de las herramientas de tecnología de información.</desc>
     <icon src="https://iptv-epg.org/images/onEbFE_JIPv3TaPYqi8f3bK-8FKqZgOWXoLE4P2CwOVu4IYyWX2FEH0bRhw6B6Dm1eENHEkek_WygVUQ3XIEDuZIQOQRhiZ1dhigNhg_FbqyHyJpPNSvQZN_UDEQvA" />
   </programme>
-  <programme start="20261231090000 +0000" stop="20261231100000 +0000" channel="NoticiasRCN.co@SD">
-    <title>Noticias RCN</title>
-    <desc>Todos los sucesos actuales de política, clima, negocios, análisis y los últimos acontecimientos.</desc>
-    <category lang="es">En Español</category>
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <date>20141213</date>
-    <rating><value>TV-14</value></rating>
+  <programme start="20270102160000 +0000" stop="20270102163000 +0000" channel="Cablenoticias.co@SD">
+    <title>Pulso económico</title>
+    <sub-title>Economía</sub-title>
+    <desc>Un espacio periodístico que muestra un contenido detallado de los más importantes movimientos financieros que se presentan en el amplio mundo de los negocios, las industrias y las inversiones.</desc>
+    <icon src="https://iptv-epg.org/images/SpfBktTx5dUxD3Xr2CLMOGqRltCdZxMIFLziP0T9zwGashBorPbw5xxRjC-ZSsQb0tr1WROtaroGhNBcI52uaavWhgYtG6FEcI2VAeewTqrcn9L0h2ZfLuMw" />
   </programme>
-  <programme start="20261231100000 +0000" stop="20261231110000 +0000" channel="NoticiasRCN.co@SD">
-    <title>Charla técnica</title>
-    <sub-title>Episode 1</sub-title>
-    <desc>El análisis, la opinión y el resumen de la jornada deportiva.</desc>
-    <category lang="es">En Español</category>
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <date>20140401</date>
-    <rating><value>A</value></rating>
+  <programme start="20270102163000 +0000" stop="20270102170000 +0000" channel="Cablenoticias.co@SD">
+    <title>Especial de salud</title>
+    <sub-title>Salud</sub-title>
+    <desc>Espacio que te ofrece detalles sobre cómo mantener tu cuerpo en condiciones óptimas y prevenir futuras enfermedades.</desc>
+    <icon src="https://iptv-epg.org/images/XRSVuUWdifsgXIYEf-f6BOrL7TrMZLAWJkrBvY-WhFoK9bNArrlINo4pF2bL3jzjTxNTLXV6VzrFkxnhcSyUaLhhJmCs2yOvwiJXnPpgnv_hBAt9M-cx5h-exdU" />
+  </programme>
+  <programme start="20270102170000 +0000" stop="20270102173000 +0000" channel="Cablenoticias.co@SD">
+    <title>Cablenoticias fin de semana</title>
+    <sub-title>Noticiero</sub-title>
+    <desc>Un resumen de los acontecimientos nacionales e internacionales más importantes de la semana, cubriendo política, orden público y actualidad con énfasis en análisis y reportajes especiales.</desc>
+    <icon src="https://iptv-epg.org/images/4C8IdY2DY7OQJTAeFvmt3nKLHp8U22pQ_6VkHv1z8KnBI27KTipStIupV-e1HSaleUT9YMHyMtXAuRB3zY85Y4JHmFfgxtzZiLy6x8BLux3TZDkzvMGrj4b53FQWmZlpywz-U4Q5" />
+  </programme>
+  <programme start="20270102173000 +0000" stop="20270102180000 +0000" channel="Cablenoticias.co@SD">
+    <title>Enfoque</title>
+    <sub-title>Noticiero</sub-title>
+    <desc>Un programa que analiza los hechos políticos que marcaron la agenda nacional durante la semana. A través del espacio, un equipo de expertos debate con voz crítica, los acontecimientos diarios.</desc>
+    <icon src="https://iptv-epg.org/images/l1nwboIIjkPqm24iIDcyi4RZdKtKvp0786uami703dZ1beGrs8Kzu4ztxnhpLZDBx1tHG4nW6fM50IsKe_JrDvM0Fz_6VnLisWYpyPK3lZMlAQ" />
   </programme>
   <programme start="20261231110000 +0000" stop="20261231130000 +0000" channel="NoticiasRCN.co@SD">
     <title>La FM de RCN</title>
@@ -8646,30 +8603,6 @@
     <episode-num system="onscreen">S01E01</episode-num>
     <date>20110926</date>
     <rating><value>TV-14</value></rating>
-  </programme>
-  <programme start="20261231090000 +0000" stop="20261231100000 +0000" channel="NTN24.co@SD">
-    <title>El informativo</title>
-    <desc>Las noticias de América Latina y el mundo, con los puntos de vista de expertos, analistas y corresponsales.</desc>
-    <date>20261231</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261231100000 +0000" stop="20261231103000 +0000" channel="NTN24.co@SD">
-    <title>El punto clave de la noticia</title>
-    <desc>Espacio de análisis en el que se repasan los temas más relevantes de la agenda internacional y regional latinoamericana.</desc>
-    <date>20261231</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20261231103000 +0000" stop="20261231110000 +0000" channel="NTN24.co@SD">
-    <title>Exclusivas NTN24</title>
-    <desc>Un espacio informativo que reúne las noticias más relevantes, abordadas en las diferentes emisiones semanales.</desc>
-    <date>20261231</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
   </programme>
   <programme start="20261231110000 +0000" stop="20261231120000 +0000" channel="NTN24.co@SD">
     <title>El informativo</title>
@@ -9022,26 +8955,6 @@
     <audio>
       <stereo>stereo</stereo>
     </audio>
-  </programme>
-  <programme start="20261231085500 +0000" stop="20261231110000 +0000" channel="DHE.co@SD">
-    <title>El exorcismo de Emily Rose</title>
-    <desc>Emily Rose es una estudiante de 19 años que empieza a mostrar una inexplicable conducta y sus padres, creyendo que está poseída, autorizan un exorcismo, que terminará en la muerte de Emily y un interminable debate entre la fe y la ciencia.</desc>
-    <category lang="es">Terror</category>
-    <credits>Joshua Close
-    
-      <director>Scott Derrickson</director>
-      <actor>Tom Wilkinson</actor>
-      <actor>Campbell Scott</actor>
-      <actor>Jennifer Carpenter</actor>
-      <actor>Colm Feore</actor>
-      <actor>Joshua Close</actor>
-    </credits>
-    <date>2005</date>
-    <icon src="https://iptv-epg.org/images/Mxkm3A0lbiQC1r2SOxDt2XmkUUIQPLV7kxRhhDWA6Fen2S7Eh2_oxlwBMM0RgD0YHdlPa770b4cAYnTsaEPHXN9ol3EMwdvPAA_FyrC9BUADIfmo3ltdQU73PuTpVixXa303ZXBZggxqcA" />
-    <rating system="IMDB">6.7
-    
-      <value>6.7</value>
-    </rating>
   </programme>
   <programme start="20261231110000 +0000" stop="20261231123500 +0000" channel="DHE.co@SD">
     <title>Un monstruo en París</title>
@@ -9591,28 +9504,21 @@
       <value>5.7</value>
     </rating>
   </programme>
-  <programme start="20261231083000 +0000" stop="20261231093000 +0000" channel="TeleAmiga.co@SD">
-    <title>Viviendo la vida</title>
-    <sub-title>Interés general</sub-title>
-    <desc>Decubra otra forma de vivir la vida en este espacio donde disfrutará de entrevistas, manualidades, recetas y mucho más.</desc>
-    <icon src="https://iptv-epg.org/images/dFGNS7ZtbwrDTsXJvzAE6vrzXSvzxrBGbro34dbei7dZMtDQtzjlfKG_h5NmQd_JCXUv4L-rEddjcdlHpJ-OVS7Li2RIK6kyJMmXFL2iGNIBYR5CybAnls1_sQ" />
-  </programme>
-  <programme start="20261231093000 +0000" stop="20261231100000 +0000" channel="TeleAmiga.co@SD">
-    <title>Adoración al Santísimo - Para mi cura</title>
-    <sub-title>Religioso</sub-title>
-    <icon src="https://iptv-epg.org/images/ILGmkEVT104iDLhg8eA2ubIzCa1iZDYsyh91UvYKankbZSOtpRdzVzJ96EoHyYOvY9pXVOo4fxYGiLG1qaPLXb6faufZ8ByF8Cy1sgGLrs_-PxQnFStDj6c1GP06UVNVMwrOAWNbRgM88oG52ceN5A" />
-  </programme>
-  <programme start="20261231100000 +0000" stop="20261231110000 +0000" channel="TeleAmiga.co@SD">
-    <title>Aprenda y venda</title>
-    <sub-title>Arte</sub-title>
-    <desc>Un programa orientado a la formación y capacitación de la audiencia en las artes manuales y demás aspectos culturales propios de nuestro país, con énfasis en la producción y el trabajo.</desc>
-    <icon src="https://iptv-epg.org/images/tcscaxkILaqsawJntFqOs1Uw09rTMl0bu4AplPkSLKesXZWkPTG4gIZRqyhbXFDJdXY7k25rqOcWEFhvpd55uGa_WgPOXf-D37vx6BKRvq2G5eVtLVrT5gYr" />
-  </programme>
-  <programme start="20261231110000 +0000" stop="20261231113000 +0000" channel="TeleAmiga.co@SD">
-    <title>Ángelus - Santo Rosario - Luminosos - Adoración al Santísimo</title>
-    <sub-title>Religioso</sub-title>
-    <desc>Un espacio de tranquilidad e introspección para rezar juntos los Misterios Luminosos del Santo Rosario.</desc>
-    <icon src="https://iptv-epg.org/images/kh0GGX3aNrDObLuanyQ1i7hrS4TO7trm69449e_SCa3U3oHUNohQ8qIZpDfuw7BK-QwKGT_cen63I5NRQhSy9299snFxiPlxV1onbjHVvg56U5ArtOO-l0x59C_uo8kJHbXwfJK3RTbYT7M-IOZeaO5Mdrsa2VGCivBzEniuITrzSrg" />
+  <programme start="20270102161500 +0000" stop="20270102180500 +0000" channel="DHE.co@SD">
+    <title>Empezar otra vez</title>
+    <desc>Una talentosa cantante se muda a Nueva York en su intento por conseguir el estrellato. Allí, sólo encuentra fracasos, hasta que conoce a antiguo productor musical, el cual hará todo lo posible para que la joven alcance la fama.</desc>
+    <category lang="es">Comedia</category>
+    <credits>Catherine Keener
+    
+      <director>John Carney</director>
+      <actor>Keira Knightley</actor>
+      <actor>Hailee Steinfeld</actor>
+      <actor>James Corden</actor>
+      <actor>Mos Def</actor>
+      <actor>Catherine Keener</actor>
+    </credits>
+    <date>2013</date>
+    <icon src="https://iptv-epg.org/images/KUJVVyJrDRq_ecla6K8Oz8YjuDe1Qov4wAGbyKX_G97U2hjlD2p-DFnLfxwbFjVQhMW1OnghiiQLXXQanwuY9Y17vDlc7_Q04P74oSz73ePr43Gur07MHUVnkWsgkd_M" />
   </programme>
   <programme start="20261231113000 +0000" stop="20261231120000 +0000" channel="TeleAmiga.co@SD">
     <title>Santa misa</title>
@@ -10068,30 +9974,23 @@
     <desc>Un programa de medicina alternativa donde se tratan temas del sistema articular, la salud y el bienestar familiar. Con la participación de médicos y especialistas invitados.</desc>
     <icon src="https://iptv-epg.org/images/lO0mrfhzzH0_9lKt4F5lvN_cLak2XO3H-HUH_EJqb5eSM7zS70zQGbnjrwOoV24ZTBXJ5qSD_TS9jGsBXRMFFJZoEsS2oN1Drae6YeWJWUda18oPZcoy28ITpA" />
   </programme>
-  <programme start="20261231090000 +0000" stop="20261231093000 +0000" channel="SenalColombia.co@SD">
-    <title>Historia central</title>
-    <sub-title>Cali</sub-title>
-    <desc>Disfruta de un entretenido paseo por los principales centros históricos de Colombia. Habitantes y expertos nos cuentan su historia, nos hablan de los usos y transformaciones que han tenido desde su fundación hasta nuestros días.</desc>
-    <episode-num system="onscreen">S1 E4</episode-num>
-    <icon src="https://iptv-epg.org/images/s9HmUBHAFxatbggHiEVyEerZY4JJSFZrsZLiQ0INUM9RxwTbQ_mIE_9Kl296aZ-iglErMdchcNC9-pqc9iNq47LvXP6dXR79Vf0cNsUbpUUFjNzoWiXE-DHXAojEwb4eFvjN1GqkHg" />
+  <programme start="20270102160000 +0000" stop="20270102170000 +0000" channel="TeleAmiga.co@SD">
+    <title>Aprenda y venda</title>
+    <sub-title>Arte</sub-title>
+    <desc>Un programa orientado a la formación y capacitación de la audiencia en las artes manuales y demás aspectos culturales propios de nuestro país, con énfasis en la producción y el trabajo.</desc>
+    <icon src="https://iptv-epg.org/images/tcscaxkILaqsawJntFqOs1Uw09rTMl0bu4AplPkSLKesXZWkPTG4gIZRqyhbXFDJdXY7k25rqOcWEFhvpd55uGa_WgPOXf-D37vx6BKRvq2G5eVtLVrT5gYr" />
   </programme>
-  <programme start="20261231093000 +0000" stop="20261231100000 +0000" channel="SenalColombia.co@SD">
-    <title>País de maravillas</title>
-    <sub-title>Episodio 7</sub-title>
-    <desc>Un recorrido por Colombia, en donde las multiculturalidad es la gran protagonista. Se acercan las fiestas, los hitos históricos y culturales más representativos y la calidad de las personas resaltan en cada destino paradisíaco.</desc>
-    <icon src="https://iptv-epg.org/images/52kUVOMjkiIPmf8ZlRdFmeNZwPb0HXHDiQP7eBGyf6N9WhhqFE0QQk0NSiWyt0NRGD8Px5i2PkPeKSDZhJQ4Ukq2GOV6Djv4iQQ-AeN_LcmZfzMAUEwRtzQpRZnX17miYwXywQ" />
+  <programme start="20270102170000 +0000" stop="20270102173000 +0000" channel="TeleAmiga.co@SD">
+    <title>Santo Rosario - Misterios gozosos</title>
+    <sub-title>Religioso</sub-title>
+    <desc>En los Misterios Gozosos meditamos sobre la vida de Jesús, desde la anunciación-encarnación hasta la alegría del encuentro del niño Jesús que se había perdido en el templo.</desc>
+    <icon src="https://iptv-epg.org/images/VzrRzo-9NyE9s_3ty6-2aCuObQ1tAQlBdvOnN9iPdz9grGu2NCZzBK-PKR1HjXmCt-cdSfl8tc1nTs3rs4xZgNH4pU7MgPK0Uiotev6kj_exm2EN757RBQqcxrl3pzruFMW9nYgY49oeSOXP" />
   </programme>
-  <programme start="20261231100000 +0000" stop="20261231110000 +0000" channel="SenalColombia.co@SD">
-    <title>Protectores de vida</title>
-    <sub-title>5 y 6</sub-title>
-    <desc>Explora la riqueza natural del Eje Cafetero y los desafíos que enfrenta para asegurar su futuro.</desc>
-    <icon src="https://iptv-epg.org/images/gQOVPQvZygl1sIb3Klp-joBOMU5p2eoEVCkPruuRQfaffMKtJLrsgVxsZ1VLLVle06RDVs7251Md7D17yH_JuQqW_nThN6a3Rt6_ISMcHakAkatJQ_qWU4e46AjT5qDzeQ46kA" />
-  </programme>
-  <programme start="20261231110000 +0000" stop="20261231113000 +0000" channel="SenalColombia.co@SD">
-    <title>Increíblemente</title>
-    <sub-title>Episodio 17</sub-title>
-    <desc>Un programa de contenido infantil que promete conquistar a grandes y chicos con juegos, curiosidades, desafíos y un recorrido por distintas regiones de Colombia.</desc>
-    <icon src="https://iptv-epg.org/images/HoDnPgkD9RuVgZIq5Qlxo777ADZb27mdWlSLINSzFSs_viB5nBMn2bTtHTYPlPXKRfFGldpoVpKsGX5sFfz3f-YqY22g89U6QgB1ns9yswRjT-D6G7vDRee4WUtjlQcI" />
+  <programme start="20270102173000 +0000" stop="20270102180000 +0000" channel="TeleAmiga.co@SD">
+    <title>Santa misa</title>
+    <sub-title>Religioso</sub-title>
+    <desc>La misa dominical transmitida desde distintas iglesias católicas de nuestro país.</desc>
+    <icon src="https://iptv-epg.org/images/wrroXALjBcATHjdO1f3Yj-E9K9e_JrxNh4vssTa_MxGQgBkUnxzUE_A2hoay6MjPHiHCc5rmTzuidArOoWJtPc2pkOe8Yxv7nhCwV8G1dQ7oxe3bFjn3" />
   </programme>
   <programme start="20261231113000 +0000" stop="20261231120000 +0000" channel="SenalColombia.co@SD">
     <title>Increíblemente</title>
@@ -10745,6 +10644,36 @@
     <desc>¡Hoy es el cumpleaños de filomeno! Todos estan muy felices o eso parece ya que val no logro dormir porque en su habitación había una espeluznante araña gigante ¿O.. Tal vez era su imaginación?</desc>
     <icon src="https://iptv-epg.org/images/2KFmCJYgkltwEydrVMODSNbU0-ZPdMV9u2V2WqqMD-1pDe9WdfDsX8clI5tf_TmsCrH8icHb-sP8tf4I7IofmfxL4WcSI6F3FrnRqZFRdLbo2dDrjigiYuI9jRyUopHnWmLe7ZE17coK4hFuWtmM4ObizjFW7g" />
   </programme>
+  <programme start="20270102153000 +0000" stop="20270102160000 +0000" channel="SenalColombia.co@SD">
+    <title>Chambi y Max: refugio animal</title>
+    <sub-title>Episodio 17</sub-title>
+    <desc>Max Rodríguez y Chambi administran un refugio de animales abandonados. Aunque trabajar en un refugio es complejo, para ellos dos es toda una hazaña ya que el sentido común no acompaña al jefe y solo cuentancon Dani y la doctora Carolina.</desc>
+    <icon src="https://iptv-epg.org/images/HEXKBfOXzFoofij43JWgvRxzXfZHm4y0z8Fmu06qQkxMEkfAxd7XmfZKwvkx-gIpIYZy25c3rIS85Mk19GoSAOtWjGz-f40sM3Tx1kubxKF1v5rxXB0Eq7q4AS89UqHJ412Ja8cobpVH-Bns4g" />
+  </programme>
+  <programme start="20270102160000 +0000" stop="20270102163000 +0000" channel="SenalColombia.co@SD">
+    <title>Dino exploradores</title>
+    <sub-title>Episodio 8</sub-title>
+    <desc>Valentina, Román y Gaspar, se embarcan en una aventura de aprendizaje y exploración donde encuentran asombrosas criaturas que habitaron América hace millones de años y resuelven un misterio de la mano de niños Dino Exploradores.</desc>
+    <icon src="https://iptv-epg.org/images/bSL4vt3K6Zd1qPMwTy-ScfvvvK9QFhinRE0qRsx5qJz_zinfjAMxzXXw3-KLnM84Ja9JLmX1wBXtWKpy_ieLFNiRjkyc1Flh8fTTqTwS4MP7Rc6_XXNXo7jvY5mQn7pmdqV8" />
+  </programme>
+  <programme start="20270102163000 +0000" stop="20270102170000 +0000" channel="SenalColombia.co@SD">
+    <title>¿Qué harías tú?</title>
+    <sub-title>9 y 10</sub-title>
+    <desc>Niños y niñas de diferentes ciudades de Colombia se ponen en el lugar de los protagonistas de diferentes problemáticas, reflexionan y expresan su opinión frente a cómo actuarían en esos momentos. Si fueras alguno de ellos, ¿Qué harías tú?</desc>
+    <icon src="https://iptv-epg.org/images/7DgTNFTSLnmPM_V3tA8DS1LofQKYPJabWqO4LqFEkG9LgwveYIb4-YBNDbvri6uTEPiS2xbzHZEHLHKMYdGIyTFzgQykXLfWmcgr4sCQDMBQqLFswJiwX1mBQ8MEK3SO24ayNDVFJ84mznSP4CbmU8C7mS12keWoIH0tBfDe" />
+  </programme>
+  <programme start="20270102170000 +0000" stop="20270102173000 +0000" channel="SenalColombia.co@SD">
+    <title>Todo lo que vemos</title>
+    <sub-title>Interés general</sub-title>
+    <desc>Eduardo Arias asume su rol de televidente abordando temáticas generadas por la audiencia. Un espacio que te enseña a comprender la labor en un medio de comunicación audiovisual y escucha las opiniones del público sobre la programación.</desc>
+    <icon src="https://iptv-epg.org/images/gkP4L44IyjjquaSBIda3M0ZvBXVA1RM9rxGSrvBaEIcBv3rRrev12aie4W_2qMKiYSCXupaXmCdSX9hAQ06GroeGXNNa513y9mKVL2qq7Yo5sRedHpe2myRaZg8" />
+  </programme>
+  <programme start="20270102173000 +0000" stop="20270102180000 +0000" channel="SenalColombia.co@SD">
+    <title>Dejémonos de vainas</title>
+    <sub-title>Episodio 45</sub-title>
+    <desc>Acompaña a los Vargas, una típica familia de clase media colombiana que enfrenta las situaciones del diario vivir con humor e ironía, mostrando siempre unión familiar y el lado positivo que tiene la vida.</desc>
+    <icon src="https://iptv-epg.org/images/ZcWScitXUI3__hJKvt4Bx-Lva-ZvYm9lzJyCcCbrMKVlcflWvpH7Crz_ML2SfKST3cTMq6pciUk3r0tRZxKsrgOw71HZjbZumsihj50uGeaMVm-RWox_TrGRgyGz3QyRLRTmiV8" />
+  </programme>
   <programme start="20261231040000 +0000" stop="20261231140000 +0000" channel="TeleNostalgia.co@SD">
     <title>Programación videos</title>
     <sub-title>Musical</sub-title>
@@ -10858,5 +10787,11 @@
     <sub-title>Musical</sub-title>
     <desc>Aquí los protagonistas son los televidentes quienes, a través de Facebook, solicitan y dedican una canción que luego podrán disfrutar durante la transmisión del programa.</desc>
     <icon src="https://iptv-epg.org/images/6sx56fceNGZZ10yIY7kAIMIxfjV3a5KBJMbwve2IHCuIxk9Bzu7nns3D8YxOsbW8Fqkssyt-ehYcj-vGpGOEUhVl5HIk-Xq7AtuioF2qp4CeGpDUo7BiDN3mkw" />
+  </programme>
+  <programme start="20270102160000 +0000" stop="20270102190000 +0000" channel="TeleNostalgia.co@SD">
+    <title>Programación videos</title>
+    <sub-title>Musical</sub-title>
+    <desc>Disfruta de los artistas y canciones favoritas de todos los tiempos con sus videos musicales, en este espacio que te lleva a recordar momentos especiales con hermosas y vibrantes melodías.</desc>
+    <icon src="https://iptv-epg.org/images/R6IiWGkXSuPomotmNNe2g7pUwQAfJjiX-OVbk7eYe8aRYY-O9MU-21uhmRiTWrX0mAfCg5_g-N0nsA495L7rWjzGqxGEHDYqt459hqXBSczIQNUTK0V90FbikDlruw" />
   </programme>
 </tv>
