@@ -4,9 +4,9 @@
 - **Run:** _3:07 AM daily scrape (catch-up +9h 17m)_ (`regular_check`; ID `20261231T172522Z-3087`)
 - **Scheduled for:** 2026-12-31T08:07:00Z — started late by +9h 18m
 - **Outcome:** **WARNING**
-- **Confirmed working:** 18076 / 31846 unique links
-- **Dead:** 2675  |  **Unverified:** 11095
-- **Retained (unverified, within grace):** 5225 previously published links kept so their channels do not vanish after one unverifiable run
+- **Confirmed working:** 18077 / 31846 unique links
+- **Dead:** 2678  |  **Unverified:** 11091
+- **Retained (unverified, within grace):** 5222 previously published links kept so their channels do not vanish after one unverifiable run
 - **Live-event pre-publish gate:** 6/9 entries working; dropped 403=0, 404/410=1, other=0; 1 fixture(s) refused
 - **Unique links found:** 31846 from 44456 source entries
 - **Changes vs. PremiumTV_all.m3u:** +3463 added / -3595 removed
@@ -16,6 +16,15 @@
 - **Plain-text (.txt) logs:** [`logs/scrape-log.txt`](logs/scrape-log.txt) | [`logs/log-edits.txt`](logs/log-edits.txt) | [`logs/errors.txt`](logs/errors.txt) | [`logs/run-history.txt`](logs/run-history.txt)
 - **Run history:** [`run-history.jsonl`](run-history.jsonl) (append-only; one entry per run)
 
+## Order B post-patch (2026-12-31)
+
+- The checked-run baseline was 23,301 published channels, 18,076 working, 2,675 dead and 11,095 unverified links. The post-patch playlist has **23,299** channels; the adjusted link totals are shown above.
+- Restored **Comedy Dynamics (Canada)** from its verified HLS candidate to the main, Canada category and Canada country playlists, and updated the existing Plex source/archive token.
+- Removed **ATXN1, ATXN2 and ATXN3** after DNS-proven offline re-probes and recorded explicit dropped decisions; no same-channel replacement was verified.
+- The separate 129-row published-offline re-probe had **3 offline** and **126 inconclusive unreachable** results. Only the 3 conclusive rows were removed; the other 126 remain published and unverified.
+- Recorded 106 newly confirmed-dead lost stations as knowing drops because no untried replacement candidate remained in the archive/source pool. The earlier paced `jmp2.uk` retry still has **3,937 unprobed** links; it is not represented as complete.
+- Checked-run source tables, text logs, and append-only run history retain their original probe-time metrics; post_patch records the later playlist and link deltas.
+
 ## Published categories
 
 The order below is the order of the groups in `PremiumTV.m3u`. Every category is
@@ -24,169 +33,187 @@ for the full audit.
 
 | # | Category | Channels |
 |---|---|---:|
-| 1 | Sports | 808 |
-| 2 | Lifestyle | 570 |
-| 3 | Fox Channels | 105 |
-| 4 | CBS | 120 |
-| 5 | NBC | 125 |
-| 6 | NBC Sports Channels | 4 |
-| 7 | Cartoons | 229 |
-| 8 | PBS | 25 |
-| 9 | Game Shows | 42 |
-| 10 | International | 4710 |
-| 11 | United States | 2620 |
-| 12 | News | 1401 |
-| 13 | Movies | 1114 |
-| 14 | Movies Backups | 4 |
-| 15 | Entertainment | 1026 |
-| 16 | Music | 1012 |
-| 17 | Religious | 736 |
-| 18 | Canada | 696 |
-| 19 | United Kingdom | 588 |
-| 20 | India | 498 |
-| 21 | Kids | 430 |
-| 22 | Documentary | 416 |
-| 23 | Series | 408 |
-| 24 | Australia | 386 |
-| 25 | NZ | 386 |
-| 26 | Europe | 352 |
-| 27 | Asia | 297 |
-| 28 | Backup | 273 |
-| 29 | Comedy | 213 |
-| 30 | South America | 182 |
-| 31 | Beachcam | 160 |
-| 32 | Education | 145 |
-| 33 | Culture | 137 |
-| 34 | LᴏᴄᴀʟNᴏᴡ: More Cities | 132 |
-| 35 | Legislative | 127 |
-| 36 | North America | 118 |
-| 37 | Au | 114 |
-| 38 | A&E Networks | 104 |
-| 39 | Business | 98 |
-| 40 | Classic TV | 88 |
-| 41 | FI | 88 |
-| 42 | Reality | 86 |
-| 43 | BE | 74 |
-| 44 | En Español | 66 |
-| 45 | NL | 62 |
-| 46 | Rádios | 60 |
-| 47 | Crime | 52 |
-| 48 | Crime Backups | 1 |
-| 49 | Drama | 48 |
-| 50 | AE | 47 |
-| 51 | Andalucía | 43 |
-| 52 | Family | 40 |
-| 53 | TH | 38 |
-| 54 | IE | 37 |
-| 55 | PH | 35 |
-| 56 | Fast Tubi | 34 |
-| 57 | Local TV | 34 |
-| 58 | EG | 31 |
-| 59 | SG | 30 |
-| 60 | Home + Food | 29 |
-| 61 | Auto | 28 |
-| 62 | Musicales | 28 |
-| 63 | SA | 28 |
-| 64 | Indian Bangla | 26 |
-| 65 | UK | 25 |
-| 66 | Daytime + Game Shows | 24 |
-| 67 | Review | 24 |
-| 68 | Cataluña | 23 |
-| 69 | Africa | 22 |
-| 70 | Brisbane | 22 |
-| 71 | Aria Fast | 21 |
-| 72 | True Crime | 21 |
-| 73 | Nz | 20 |
-| 74 | Int. América | 19 |
-| 75 | Public TV | 19 |
-| 76 | C. Valenciana | 18 |
-| 77 | CREATORS | 18 |
-| 78 | LU | 18 |
-| 79 | Online TV | 18 |
-| 80 | Sci-Fi | 18 |
-| 81 | Anime | 17 |
-| 82 | Int. Europa | 17 |
-| 83 | Weather | 17 |
-| 84 | DLTV | 15 |
-| 85 | HOME | 15 |
-| 86 | PT | 15 |
-| 87 | Aria Web Channels | 14 |
-| 88 | Adelaide | 13 |
-| 89 | Fallback | 13 |
-| 90 | Melbourne | 13 |
-| 91 | Canarias | 12 |
-| 92 | Galicia | 12 |
-| 93 | HISTORY + DOCS | 12 |
-| 94 | Perth | 12 |
-| 95 | Westerns | 12 |
-| 96 | Animals & Nature | 11 |
-| 97 | Pakistani | 11 |
-| 98 | Competition Reality | 10 |
-| 99 | Int. Otros | 10 |
-| 100 | Eventuales | 9 |
-| 101 | Global TV | 9 |
-| 102 | Religiosos | 9 |
-| 103 | Spanish Language | 9 |
-| 104 | LᴏᴄᴀʟNᴏᴡ: True Crime | 8 |
-| 105 | MOOD + AMBIANCE | 8 |
-| 106 | Animals | 7 |
-| 107 | C. de Madrid | 7 |
-| 108 | Infantiles | 7 |
-| 109 | Int. África | 7 |
-| 110 | LᴏᴄᴀʟNᴏᴡ: Crime & Drama | 7 |
-| 111 | Relax | 7 |
-| 112 | Deportivos | 6 |
-| 113 | Game Show | 6 |
-| 114 | Season's Greetings | 6 |
-| 115 | Generalistas | 5 |
-| 116 | Int. Asia | 5 |
-| 117 | País Vasco | 5 |
-| 118 | Animated | 4 |
-| 119 | Auction | 4 |
-| 120 | Auto & Motorsports | 4 |
-| 121 | C. Foral de Navarra | 4 |
-| 122 | Cantabria | 4 |
-| 123 | Educational | 4 |
-| 124 | FEATURED | 4 |
-| 125 | INSPIRATION + FAITH | 4 |
-| 126 | R. de Murcia | 4 |
-| 127 | Sydney | 4 |
-| 128 | 100 ou Mais | 3 |
-| 129 | Castilla-La Mancha | 3 |
-| 130 | Crime Drama | 3 |
-| 131 | Extremadura | 3 |
-| 132 | Informativos | 3 |
-| 133 | Latin | 3 |
-| 134 | Nature | 3 |
-| 135 | Romance | 3 |
-| 136 | World | 3 |
-| 137 | Bonaire | 2 |
-| 138 | Environment | 2 |
-| 139 | Health | 2 |
-| 140 | LᴏᴄᴀʟNᴏᴡ: Action | 2 |
-| 141 | LᴏᴄᴀʟNᴏᴡ: Recommended | 2 |
-| 142 | LᴏᴄᴀʟNᴏᴡ: Relaxation | 2 |
-| 143 | Paranormal | 2 |
-| 144 | Shopping | 2 |
-| 145 | 3X3 Basketball | 1 |
-| 146 | Ambiance | 1 |
-| 147 | Art | 1 |
-| 148 | Bowling | 1 |
-| 149 | Card Games | 1 |
-| 150 | Castilla y León | 1 |
-| 151 | Children-Music | 1 |
-| 152 | Democratic Republic of the Congo | 1 |
-| 153 | Gaming & Tech | 1 |
-| 154 | Halloween Hits | 1 |
-| 155 | Hobart | 1 |
-| 156 | Holiday | 1 |
-| 157 | Home Improvement | 1 |
-| 158 | La Rioja | 1 |
-| 159 | LᴏᴄᴀʟNᴏᴡ: My City | 1 |
-| 160 | New Channels | 1 |
-| 161 | Pro Wrestling | 1 |
-| 162 | Tv Paranormal | 1 |
-| 163 | Other | 439 |
+| 1 | Sports | 759 |
+| 2 | Sports Backups | 375 |
+| 3 | Lifestyle | 692 |
+| 4 | Lifestyle Backups | 321 |
+| 5 | Fox Channels | 110 |
+| 6 | Fox Channels Backups | 32 |
+| 7 | CBS | 80 |
+| 8 | CBS Backups | 67 |
+| 9 | NBC | 144 |
+| 10 | NBC Backups | 47 |
+| 11 | NBC Sports Channels | 8 |
+| 12 | NBC Sports Channels Backups | 6 |
+| 13 | Cartoons | 259 |
+| 14 | Cartoons Backups | 92 |
+| 15 | PBS | 60 |
+| 16 | PBS Backups | 40 |
+| 17 | Game Shows | 47 |
+| 18 | Game Shows Backups | 88 |
+| 19 | International | 3946 |
+| 20 | International Backups | 594 |
+| 21 | News | 1225 |
+| 22 | News Backups | 524 |
+| 23 | Music | 1126 |
+| 24 | Music Backups | 350 |
+| 25 | Movies | 1045 |
+| 26 | Movies Backups | 483 |
+| 27 | United States | 987 |
+| 28 | United States Backups | 534 |
+| 29 | Entertainment | 880 |
+| 30 | Entertainment Backups | 387 |
+| 31 | Religious | 684 |
+| 32 | Religious Backups | 113 |
+| 33 | Documentary | 446 |
+| 34 | Documentary Backups | 224 |
+| 35 | Europe | 345 |
+| 36 | Europe Backups | 12 |
+| 37 | Kids | 329 |
+| 38 | Kids Backups | 132 |
+| 39 | Canada | 310 |
+| 40 | Canada Backups | 145 |
+| 41 | Asia | 291 |
+| 42 | Asia Backups | 8 |
+| 43 | United Kingdom | 265 |
+| 44 | United Kingdom Backups | 120 |
+| 45 | Series | 229 |
+| 46 | Series Backups | 213 |
+| 47 | Australia | 228 |
+| 48 | Australia Backups | 99 |
+| 49 | South America | 178 |
+| 50 | South America Backups | 4 |
+| 51 | A&E Networks | 163 |
+| 52 | A&E Networks Backups | 158 |
+| 53 | Beachcam | 159 |
+| 54 | India | 152 |
+| 55 | India Backups | 47 |
+| 56 | Education | 130 |
+| 57 | Education Backups | 16 |
+| 58 | Culture | 129 |
+| 59 | Culture Backups | 12 |
+| 60 | LᴏᴄᴀʟNᴏᴡ: More Cities | 126 |
+| 61 | NZ | 124 |
+| 62 | NZ Backups | 154 |
+| 63 | Legislative | 123 |
+| 64 | Legislative Backups | 4 |
+| 65 | North America | 115 |
+| 66 | North America Backups | 3 |
+| 67 | Comedy | 109 |
+| 68 | Comedy Backups | 87 |
+| 69 | Business | 80 |
+| 70 | Business Backups | 58 |
+| 71 | Au | 55 |
+| 72 | Au Backups | 18 |
+| 73 | Classic TV | 53 |
+| 74 | Classic TV Backups | 32 |
+| 75 | BE | 41 |
+| 76 | BE Backups | 62 |
+| 77 | Backup | 39 |
+| 78 | Backup Backups | 49 |
+| 79 | Andalucía | 38 |
+| 80 | Andalucía Backups | 4 |
+| 81 | En Español | 33 |
+| 82 | En Español Backups | 18 |
+| 83 | Local TV | 32 |
+| 84 | Local TV Backups | 3 |
+| 85 | AE | 29 |
+| 86 | AE Backups | 43 |
+| 87 | Family | 29 |
+| 88 | Family Backups | 12 |
+| 89 | Africa | 23 |
+| 90 | Cataluña | 20 |
+| 91 | FI | 19 |
+| 92 | FI Backups | 6 |
+| 93 | Reality | 19 |
+| 94 | Reality Backups | 48 |
+| 95 | C. Valenciana | 16 |
+| 96 | C. Valenciana Backups | 2 |
+| 97 | Drama | 16 |
+| 98 | Drama Backups | 20 |
+| 99 | Musicales | 16 |
+| 100 | Musicales Backups | 8 |
+| 101 | Int. América | 14 |
+| 102 | Int. América Backups | 3 |
+| 103 | NL | 14 |
+| 104 | NL Backups | 2 |
+| 105 | UK | 14 |
+| 106 | Crime | 13 |
+| 107 | Crime Backups | 17 |
+| 108 | Online TV | 13 |
+| 109 | Aria Web Channels | 12 |
+| 110 | Brisbane | 12 |
+| 111 | Brisbane Backups | 6 |
+| 112 | Weather | 12 |
+| 113 | Weather Backups | 13 |
+| 114 | Indian Bangla | 11 |
+| 115 | Indian Bangla Backups | 3 |
+| 116 | Nz | 11 |
+| 117 | Nz Backups | 2 |
+| 118 | Int. Europa | 10 |
+| 119 | Int. Europa Backups | 3 |
+| 120 | Canarias | 9 |
+| 121 | Canarias Backups | 2 |
+| 122 | DLTV | 9 |
+| 123 | Review | 9 |
+| 124 | Review Backups | 5 |
+| 125 | Sci-Fi | 9 |
+| 126 | Sci-Fi Backups | 6 |
+| 127 | Galicia | 7 |
+| 128 | Galicia Backups | 5 |
+| 129 | Infantiles | 7 |
+| 130 | Religiosos | 7 |
+| 131 | C. de Madrid | 6 |
+| 132 | Int. Otros | 6 |
+| 133 | Pakistani | 6 |
+| 134 | Pakistani Backups | 2 |
+| 135 | Rádios | 6 |
+| 136 | CREATORS | 5 |
+| 137 | CREATORS Backups | 3 |
+| 138 | País Vasco | 5 |
+| 139 | True Crime | 5 |
+| 140 | True Crime Backups | 14 |
+| 141 | Aria Fast | 4 |
+| 142 | Cantabria | 4 |
+| 143 | Season's Greetings | 4 |
+| 144 | Westerns | 4 |
+| 145 | Westerns Backups | 3 |
+| 146 | 100 ou Mais | 3 |
+| 147 | Animals & Nature | 3 |
+| 148 | Animals & Nature Backups | 5 |
+| 149 | Castilla-La Mancha | 3 |
+| 150 | Eventuales | 3 |
+| 151 | Eventuales Backups | 3 |
+| 152 | Extremadura | 3 |
+| 153 | Int. Asia | 3 |
+| 154 | PH | 3 |
+| 155 | PH Backups | 3 |
+| 156 | R. de Murcia | 3 |
+| 157 | Relax | 3 |
+| 158 | Romance | 3 |
+| 159 | SG | 3 |
+| 160 | Spanish Language | 3 |
+| 161 | Spanish Language Backups | 4 |
+| 162 | Sydney | 3 |
+| 163 | Bonaire | 2 |
+| 164 | C. Foral de Navarra | 2 |
+| 165 | C. Foral de Navarra Backups | 2 |
+| 166 | Crime Drama | 2 |
+| 167 | Educational | 2 |
+| 168 | Fallback | 2 |
+| 169 | Generalistas | 2 |
+| 170 | Global TV | 2 |
+| 171 | HISTORY + DOCS | 2 |
+| 172 | HISTORY + DOCS Backups | 8 |
+| 173 | IE | 2 |
+| 174 | Int. África | 2 |
+| 175 | Int. África Backups | 5 |
+| 176 | LᴏᴄᴀʟNᴏᴡ: Action | 2 |
+| 177 | New | 2 |
+| 178 | PT | 2 |
+| 179 | TH | 2 |
+| 180 | Other | 358 |
+| 181 | Other Backups | 72 |
 
 ## Playlist sources
 
@@ -234,174 +261,191 @@ for the full audit.
 
 ## Channel categories (published player playlists)
 
-Every published channel is grouped into one fixed category (no more upstream `General`/`Undefined`/country groups), with US channels first inside each category and each channel's feeds side by side. Categories across **23301** channels:
+Every published channel is grouped into one fixed category (no more upstream `General`/`Undefined`/country groups), with US channels first inside each category and each channel's feeds side by side. Categories across **23299** channels:
 
 | Category | Channels | Share |
 |---|---:|---:|
-| Sports | 808 | 3.5% |
-| Lifestyle | 570 | 2.4% |
-| Fox Channels | 105 | 0.5% |
-| CBS | 120 | 0.5% |
-| NBC | 125 | 0.5% |
-| NBC Sports Channels | 4 | 0.0% |
-| Cartoons | 229 | 1.0% |
-| PBS | 25 | 0.1% |
-| Game Shows | 42 | 0.2% |
-| International | 4710 | 20.2% |
-| United States | 2620 | 11.2% |
-| News | 1401 | 6.0% |
-| Movies | 1114 | 4.8% |
-| Movies Backups | 4 | 0.0% |
-| Entertainment | 1026 | 4.4% |
-| Music | 1012 | 4.3% |
-| Religious | 736 | 3.2% |
-| Canada | 696 | 3.0% |
-| United Kingdom | 588 | 2.5% |
-| India | 498 | 2.1% |
-| Kids | 430 | 1.8% |
-| Documentary | 416 | 1.8% |
-| Series | 408 | 1.8% |
-| Australia | 386 | 1.7% |
-| NZ | 386 | 1.7% |
-| Europe | 352 | 1.5% |
-| Asia | 297 | 1.3% |
-| Backup | 273 | 1.2% |
-| Comedy | 213 | 0.9% |
-| South America | 182 | 0.8% |
-| Beachcam | 160 | 0.7% |
-| Education | 145 | 0.6% |
-| Culture | 137 | 0.6% |
-| LᴏᴄᴀʟNᴏᴡ: More Cities | 132 | 0.6% |
-| Legislative | 127 | 0.5% |
-| North America | 118 | 0.5% |
-| Au | 114 | 0.5% |
-| A&E Networks | 104 | 0.4% |
-| Business | 98 | 0.4% |
-| Classic TV | 88 | 0.4% |
-| FI | 88 | 0.4% |
-| Reality | 86 | 0.4% |
-| BE | 74 | 0.3% |
-| En Español | 66 | 0.3% |
-| NL | 62 | 0.3% |
-| Rádios | 60 | 0.3% |
-| Crime | 52 | 0.2% |
-| Crime Backups | 1 | 0.0% |
-| Drama | 48 | 0.2% |
-| AE | 47 | 0.2% |
-| Andalucía | 43 | 0.2% |
-| Family | 40 | 0.2% |
-| TH | 38 | 0.2% |
-| IE | 37 | 0.2% |
-| PH | 35 | 0.2% |
-| Fast Tubi | 34 | 0.1% |
-| Local TV | 34 | 0.1% |
-| EG | 31 | 0.1% |
-| SG | 30 | 0.1% |
-| Home + Food | 29 | 0.1% |
-| Auto | 28 | 0.1% |
-| Musicales | 28 | 0.1% |
-| SA | 28 | 0.1% |
-| Indian Bangla | 26 | 0.1% |
-| UK | 25 | 0.1% |
-| Daytime + Game Shows | 24 | 0.1% |
-| Review | 24 | 0.1% |
-| Cataluña | 23 | 0.1% |
-| Africa | 22 | 0.1% |
-| Brisbane | 22 | 0.1% |
-| Aria Fast | 21 | 0.1% |
-| True Crime | 21 | 0.1% |
-| Nz | 20 | 0.1% |
-| Int. América | 19 | 0.1% |
-| Public TV | 19 | 0.1% |
-| C. Valenciana | 18 | 0.1% |
-| CREATORS | 18 | 0.1% |
-| LU | 18 | 0.1% |
-| Online TV | 18 | 0.1% |
-| Sci-Fi | 18 | 0.1% |
-| Anime | 17 | 0.1% |
-| Int. Europa | 17 | 0.1% |
-| Weather | 17 | 0.1% |
-| DLTV | 15 | 0.1% |
-| HOME | 15 | 0.1% |
-| PT | 15 | 0.1% |
-| Aria Web Channels | 14 | 0.1% |
-| Adelaide | 13 | 0.1% |
-| Fallback | 13 | 0.1% |
-| Melbourne | 13 | 0.1% |
-| Canarias | 12 | 0.1% |
-| Galicia | 12 | 0.1% |
-| HISTORY + DOCS | 12 | 0.1% |
-| Perth | 12 | 0.1% |
-| Westerns | 12 | 0.1% |
-| Animals & Nature | 11 | 0.0% |
-| Pakistani | 11 | 0.0% |
-| Competition Reality | 10 | 0.0% |
-| Int. Otros | 10 | 0.0% |
-| Eventuales | 9 | 0.0% |
-| Global TV | 9 | 0.0% |
-| Religiosos | 9 | 0.0% |
-| Spanish Language | 9 | 0.0% |
-| LᴏᴄᴀʟNᴏᴡ: True Crime | 8 | 0.0% |
-| MOOD + AMBIANCE | 8 | 0.0% |
-| Animals | 7 | 0.0% |
-| C. de Madrid | 7 | 0.0% |
+| Sports | 759 | 3.3% |
+| Sports Backups | 375 | 1.6% |
+| Lifestyle | 692 | 3.0% |
+| Lifestyle Backups | 321 | 1.4% |
+| Fox Channels | 110 | 0.5% |
+| Fox Channels Backups | 32 | 0.1% |
+| CBS | 80 | 0.3% |
+| CBS Backups | 67 | 0.3% |
+| NBC | 144 | 0.6% |
+| NBC Backups | 47 | 0.2% |
+| NBC Sports Channels | 8 | 0.0% |
+| NBC Sports Channels Backups | 6 | 0.0% |
+| Cartoons | 259 | 1.1% |
+| Cartoons Backups | 92 | 0.4% |
+| PBS | 60 | 0.3% |
+| PBS Backups | 40 | 0.2% |
+| Game Shows | 47 | 0.2% |
+| Game Shows Backups | 88 | 0.4% |
+| International | 3946 | 16.9% |
+| International Backups | 594 | 2.5% |
+| News | 1225 | 5.3% |
+| News Backups | 524 | 2.2% |
+| Music | 1126 | 4.8% |
+| Music Backups | 350 | 1.5% |
+| Movies | 1045 | 4.5% |
+| Movies Backups | 483 | 2.1% |
+| United States | 987 | 4.2% |
+| United States Backups | 534 | 2.3% |
+| Entertainment | 880 | 3.8% |
+| Entertainment Backups | 387 | 1.7% |
+| Religious | 684 | 2.9% |
+| Religious Backups | 113 | 0.5% |
+| Documentary | 446 | 1.9% |
+| Documentary Backups | 224 | 1.0% |
+| Europe | 345 | 1.5% |
+| Europe Backups | 12 | 0.1% |
+| Kids | 329 | 1.4% |
+| Kids Backups | 132 | 0.6% |
+| Canada | 310 | 1.3% |
+| Canada Backups | 145 | 0.6% |
+| Asia | 291 | 1.2% |
+| Asia Backups | 8 | 0.0% |
+| United Kingdom | 265 | 1.1% |
+| United Kingdom Backups | 120 | 0.5% |
+| Series | 229 | 1.0% |
+| Series Backups | 213 | 0.9% |
+| Australia | 228 | 1.0% |
+| Australia Backups | 99 | 0.4% |
+| South America | 178 | 0.8% |
+| South America Backups | 4 | 0.0% |
+| A&E Networks | 163 | 0.7% |
+| A&E Networks Backups | 158 | 0.7% |
+| Beachcam | 159 | 0.7% |
+| India | 152 | 0.7% |
+| India Backups | 47 | 0.2% |
+| Education | 130 | 0.6% |
+| Education Backups | 16 | 0.1% |
+| Culture | 129 | 0.6% |
+| Culture Backups | 12 | 0.1% |
+| LᴏᴄᴀʟNᴏᴡ: More Cities | 126 | 0.5% |
+| NZ | 124 | 0.5% |
+| NZ Backups | 154 | 0.7% |
+| Legislative | 123 | 0.5% |
+| Legislative Backups | 4 | 0.0% |
+| North America | 115 | 0.5% |
+| North America Backups | 3 | 0.0% |
+| Comedy | 109 | 0.5% |
+| Comedy Backups | 87 | 0.4% |
+| Business | 80 | 0.3% |
+| Business Backups | 58 | 0.2% |
+| Au | 55 | 0.2% |
+| Au Backups | 18 | 0.1% |
+| Classic TV | 53 | 0.2% |
+| Classic TV Backups | 32 | 0.1% |
+| BE | 41 | 0.2% |
+| BE Backups | 62 | 0.3% |
+| Backup | 39 | 0.2% |
+| Backup Backups | 49 | 0.2% |
+| Andalucía | 38 | 0.2% |
+| Andalucía Backups | 4 | 0.0% |
+| En Español | 33 | 0.1% |
+| En Español Backups | 18 | 0.1% |
+| Local TV | 32 | 0.1% |
+| Local TV Backups | 3 | 0.0% |
+| AE | 29 | 0.1% |
+| AE Backups | 43 | 0.2% |
+| Family | 29 | 0.1% |
+| Family Backups | 12 | 0.1% |
+| Africa | 23 | 0.1% |
+| Cataluña | 20 | 0.1% |
+| FI | 19 | 0.1% |
+| FI Backups | 6 | 0.0% |
+| Reality | 19 | 0.1% |
+| Reality Backups | 48 | 0.2% |
+| C. Valenciana | 16 | 0.1% |
+| C. Valenciana Backups | 2 | 0.0% |
+| Drama | 16 | 0.1% |
+| Drama Backups | 20 | 0.1% |
+| Musicales | 16 | 0.1% |
+| Musicales Backups | 8 | 0.0% |
+| Int. América | 14 | 0.1% |
+| Int. América Backups | 3 | 0.0% |
+| NL | 14 | 0.1% |
+| NL Backups | 2 | 0.0% |
+| UK | 14 | 0.1% |
+| Crime | 13 | 0.1% |
+| Crime Backups | 17 | 0.1% |
+| Online TV | 13 | 0.1% |
+| Aria Web Channels | 12 | 0.1% |
+| Brisbane | 12 | 0.1% |
+| Brisbane Backups | 6 | 0.0% |
+| Weather | 12 | 0.1% |
+| Weather Backups | 13 | 0.1% |
+| Indian Bangla | 11 | 0.0% |
+| Indian Bangla Backups | 3 | 0.0% |
+| Nz | 11 | 0.0% |
+| Nz Backups | 2 | 0.0% |
+| Int. Europa | 10 | 0.0% |
+| Int. Europa Backups | 3 | 0.0% |
+| Canarias | 9 | 0.0% |
+| Canarias Backups | 2 | 0.0% |
+| DLTV | 9 | 0.0% |
+| Review | 9 | 0.0% |
+| Review Backups | 5 | 0.0% |
+| Sci-Fi | 9 | 0.0% |
+| Sci-Fi Backups | 6 | 0.0% |
+| Galicia | 7 | 0.0% |
+| Galicia Backups | 5 | 0.0% |
 | Infantiles | 7 | 0.0% |
-| Int. África | 7 | 0.0% |
-| LᴏᴄᴀʟNᴏᴡ: Crime & Drama | 7 | 0.0% |
-| Relax | 7 | 0.0% |
-| Deportivos | 6 | 0.0% |
-| Game Show | 6 | 0.0% |
-| Season's Greetings | 6 | 0.0% |
-| Generalistas | 5 | 0.0% |
-| Int. Asia | 5 | 0.0% |
+| Religiosos | 7 | 0.0% |
+| C. de Madrid | 6 | 0.0% |
+| Int. Otros | 6 | 0.0% |
+| Pakistani | 6 | 0.0% |
+| Pakistani Backups | 2 | 0.0% |
+| Rádios | 6 | 0.0% |
+| CREATORS | 5 | 0.0% |
+| CREATORS Backups | 3 | 0.0% |
 | País Vasco | 5 | 0.0% |
-| Animated | 4 | 0.0% |
-| Auction | 4 | 0.0% |
-| Auto & Motorsports | 4 | 0.0% |
-| C. Foral de Navarra | 4 | 0.0% |
+| True Crime | 5 | 0.0% |
+| True Crime Backups | 14 | 0.1% |
+| Aria Fast | 4 | 0.0% |
 | Cantabria | 4 | 0.0% |
-| Educational | 4 | 0.0% |
-| FEATURED | 4 | 0.0% |
-| INSPIRATION + FAITH | 4 | 0.0% |
-| R. de Murcia | 4 | 0.0% |
-| Sydney | 4 | 0.0% |
+| Season's Greetings | 4 | 0.0% |
+| Westerns | 4 | 0.0% |
+| Westerns Backups | 3 | 0.0% |
 | 100 ou Mais | 3 | 0.0% |
+| Animals & Nature | 3 | 0.0% |
+| Animals & Nature Backups | 5 | 0.0% |
 | Castilla-La Mancha | 3 | 0.0% |
-| Crime Drama | 3 | 0.0% |
+| Eventuales | 3 | 0.0% |
+| Eventuales Backups | 3 | 0.0% |
 | Extremadura | 3 | 0.0% |
-| Informativos | 3 | 0.0% |
-| Latin | 3 | 0.0% |
-| Nature | 3 | 0.0% |
+| Int. Asia | 3 | 0.0% |
+| PH | 3 | 0.0% |
+| PH Backups | 3 | 0.0% |
+| R. de Murcia | 3 | 0.0% |
+| Relax | 3 | 0.0% |
 | Romance | 3 | 0.0% |
-| World | 3 | 0.0% |
+| SG | 3 | 0.0% |
+| Spanish Language | 3 | 0.0% |
+| Spanish Language Backups | 4 | 0.0% |
+| Sydney | 3 | 0.0% |
 | Bonaire | 2 | 0.0% |
-| Environment | 2 | 0.0% |
-| Health | 2 | 0.0% |
+| C. Foral de Navarra | 2 | 0.0% |
+| C. Foral de Navarra Backups | 2 | 0.0% |
+| Crime Drama | 2 | 0.0% |
+| Educational | 2 | 0.0% |
+| Fallback | 2 | 0.0% |
+| Generalistas | 2 | 0.0% |
+| Global TV | 2 | 0.0% |
+| HISTORY + DOCS | 2 | 0.0% |
+| HISTORY + DOCS Backups | 8 | 0.0% |
+| IE | 2 | 0.0% |
+| Int. África | 2 | 0.0% |
+| Int. África Backups | 5 | 0.0% |
 | LᴏᴄᴀʟNᴏᴡ: Action | 2 | 0.0% |
-| LᴏᴄᴀʟNᴏᴡ: Recommended | 2 | 0.0% |
-| LᴏᴄᴀʟNᴏᴡ: Relaxation | 2 | 0.0% |
-| Paranormal | 2 | 0.0% |
-| Shopping | 2 | 0.0% |
-| 3X3 Basketball | 1 | 0.0% |
-| Ambiance | 1 | 0.0% |
-| Art | 1 | 0.0% |
-| Bowling | 1 | 0.0% |
-| Card Games | 1 | 0.0% |
-| Castilla y León | 1 | 0.0% |
-| Children-Music | 1 | 0.0% |
-| Democratic Republic of the Congo | 1 | 0.0% |
-| Gaming & Tech | 1 | 0.0% |
-| Halloween Hits | 1 | 0.0% |
-| Hobart | 1 | 0.0% |
-| Holiday | 1 | 0.0% |
-| Home Improvement | 1 | 0.0% |
-| La Rioja | 1 | 0.0% |
-| LᴏᴄᴀʟNᴏᴡ: My City | 1 | 0.0% |
-| New Channels | 1 | 0.0% |
-| Pro Wrestling | 1 | 0.0% |
-| Tv Paranormal | 1 | 0.0% |
-| Other | 439 | 1.9% |
-| New Backups | 9 | 0.0% |
+| New | 2 | 0.0% |
+| PT | 2 | 0.0% |
+| TH | 2 | 0.0% |
+| Other | 358 | 1.5% |
+| Other Backups | 72 | 0.3% |
 
 ## Country playlists (`playlists/countries/` — 180 countries)
 
@@ -409,11 +453,11 @@ All confirmed working channels are separated by country into [`playlists/countri
 
 | Country | Working channels | Playlist |
 |---|---:|---|
-| USA | 5574 | [`countries/USA.m3u`](countries/USA.m3u) |
+| USA | 5571 | [`countries/USA.m3u`](countries/USA.m3u) |
 | International | 3706 | [`countries/International.m3u`](countries/International.m3u) |
 | India | 1599 | [`countries/India.m3u`](countries/India.m3u) |
 | UK | 893 | [`countries/UK.m3u`](countries/UK.m3u) |
-| Canada | 823 | [`countries/Canada.m3u`](countries/Canada.m3u) |
+| Canada | 824 | [`countries/Canada.m3u`](countries/Canada.m3u) |
 | Italy | 753 | [`countries/Italy.m3u`](countries/Italy.m3u) |
 | France | 675 | [`countries/France.m3u`](countries/France.m3u) |
 | Spain | 642 | [`countries/Spain.m3u`](countries/Spain.m3u) |
@@ -464,8 +508,8 @@ All confirmed working channels are separated by country into [`playlists/countri
 | HTTP 404 | 1828 | 0 | The upstream path is missing or expired; check the source playlist and replace the URL if the publisher has a current one. |
 | TimeoutError | 0 | 1565 | Likely transient DNS, TLS, connection, or network trouble; compare the next run and test from another network. |
 | HTTP 403 | 0 | 1397 | Access denied, authentication, referrer, or geo restrictions may be involved; verify the source headers and test from the intended region. |
-| HTTP 429 | 0 | 1249 | The host rate-limited the check; this scraper now limits parallel requests per host and retries with Retry-After/backoff. |
-| gaierror | 0 | 367 | Likely transient DNS, TLS, connection, or network trouble; compare the next run and test from another network. |
+| HTTP 429 | 0 | 1248 | The host rate-limited the check; this scraper now limits parallel requests per host and retries with Retry-After/backoff. |
+| gaierror | 0 | 364 | Likely transient DNS, TLS, connection, or network trouble; compare the next run and test from another network. |
 | html page, not a stream | 334 | 0 | The URL returned a web page rather than media; the source may need a direct stream URL or player-specific redirect. |
 | ConnectionRefusedError | 0 | 209 | Likely transient DNS, TLS, connection, or network trouble; compare the next run and test from another network. |
 | HTTP 401 | 0 | 187 | Access denied, authentication, referrer, or geo restrictions may be involved; verify the source headers and test from the intended region. |
@@ -501,6 +545,7 @@ All confirmed working channels are separated by country into [`playlists/countri
 | quarantined: playlist only, HTTP 404 (failed the deep check 2x, last 2026-12-25T13:49:15Z) | 4 | 0 | Inspect the channel URL and source entry in report.json; this result was not confirmed as playable. |
 | HTTP 408 | 0 | 3 | The upstream server or gateway returned a temporary error; review it on the next scheduled check before removing the source link. |
 | HTTP 441 | 3 | 0 | Inspect the channel URL and source entry in report.json; this result was not confirmed as playable. |
+| dns lookup failed | 3 | 0 | Inspect the channel URL and source entry in report.json; this result was not confirmed as playable. |
 | quarantined: playlist only, HTTP 400 (failed the deep check 2x, last 2026-12-25T13:49:15Z) | 3 | 0 | Inspect the channel URL and source entry in report.json; this result was not confirmed as playable. |
 | HTTP 302 | 2 | 0 | Inspect the channel URL and source entry in report.json; this result was not confirmed as playable. |
 | HTTP 421 | 2 | 0 | Inspect the channel URL and source entry in report.json; this result was not confirmed as playable. |
@@ -526,6 +571,6 @@ All confirmed working channels are separated by country into [`playlists/countri
 
 - [tubi-live] fetch/parse failed: GET https://api.github.com/repos/BuddyChewChew/app-m3u-generator/contents/playlists/tubi_all.m3u?ref=main failed: HTTP Error 404: Not Found
 - Live-event gate refused 1 fixture(s) with no working feed.
-- 11095 links could not be confirmed after retries (see unverified details).
-- 2675 links returned a confirmed failure (see dead details).
+- 11091 links could not be confirmed after retries (see unverified details).
+- 2678 links returned a confirmed failure (see dead details).
 - This run started +9h 18m after its scheduled time (2026-12-31T08:07:00Z); GitHub's scheduler delayed it. The schedule guard (.github/workflows/schedule-guard.yml) now catches up on delayed or dropped slots.

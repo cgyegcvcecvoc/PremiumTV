@@ -10,6 +10,11 @@ This GitHub file is the short index. The detailed Doc and the append-only [`play
 > [Atom feed](https://cgyegcvcecvoc.github.io/PremiumTV/data/feed.xml) show it.
 > If the site does not show a change, the generator was not re-run.
 
+## 2026-12-31 — Version 1.1.50: Dead-first link triage
+
+- **Order B link hygiene.** Applied the canonical playlist order, category shelves and triage decisions; removed confirmed-dead player links, restored verified channels, and retained inconclusive links with their retry evidence.
+- **Reports and release plumbing.** Refreshed reports, verification/status, site and relay artifacts while preserving historical checked-run logs. VERSION 1.1.49 → 1.1.50 (`versionCode 101500000`) with synchronized Android, macOS and iOS build targets; publication remains a separate workflow step.
+
 ## 2026-12-31 — Version 1.1.49: Themes and XP unlocks
 
 - **Christmas is gone from every surface (no leftovers).** Android's `christmasSeason()` helper and the festive `LoadingScreen` branches, `ChristmasBaubles`, the web and macOS `markChristmasSeason()`/`html.christmas` CSS, and the docs/hub `#holiday-ribbon` markup, inline date script and `.holiday-ribbon` styles were deleted. `tests/test_release_1132.py`, `1133` and `1135` now assert that no Christmas code, `holiday-ribbon` or “Season’s greetings” copy remains.

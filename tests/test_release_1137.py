@@ -49,8 +49,14 @@ class Release1137Tests(unittest.TestCase):
         import version_sync  # noqa: E402
 
         self.assertEqual(release_version.android_version_code("1.1.37"), 101_370_000)
-        self.assertEqual(version_sync.PUBLISHED_VERSION, release_version.current_version())
-        self.assertEqual(version_sync.SITE_VERSION, release_version.current_version())
+        # The app target can be prepared one patch before publication.
+        current = release_version.current_version()
+        self.assertGreaterEqual(
+            release_version.compare_versions(current, version_sync.PUBLISHED_VERSION), 0
+        )
+        self.assertGreaterEqual(
+            release_version.compare_versions(current, version_sync.SITE_VERSION), 0
+        )
         self.assertEqual(version_sync.check(), [])
 
         notes = text("release-notes-1.1.37.md")
@@ -108,10 +114,11 @@ class Release1137Tests(unittest.TestCase):
     def test_the_update_notice_moves_one_release_behind(self):
         sys.path.insert(0, str(ROOT / "scripts"))
         import release_version  # noqa: E402
+        import version_sync  # noqa: E402
 
         rules = {rule["id"]: rule for rule in json.loads(text("app-update-notice.json"))["rules"]}
         sunset = rules["update-below-newest"]
-        current_text = release_version.current_version()
+        current_text = version_sync.PUBLISHED_VERSION
         current = release_version.parse_version(current_text)
         behind = release_version.parse_version(sunset["max_version"])
         self.assertEqual(current[:2], behind[:2])

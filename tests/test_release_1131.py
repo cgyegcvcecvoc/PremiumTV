@@ -110,10 +110,15 @@ class Release1131Tests(unittest.TestCase):
 
         self.assertEqual(release_version.android_version_code("1.1.31"), 101_310_000)
         # 1.1.31's notes and changelog entry are historical and stay pinned
-        # here forever. The published target is not: it must simply agree with
-        # VERSION (and with every surface check()) on this release commit, so a
-        # later cut does not have to edit this historical test again.
-        self.assertEqual(version_sync.PUBLISHED_VERSION, release_version.current_version())
+        # here forever. The prepared app target may be ahead of publication;
+        # the published surfaces are validated by version_sync.check().
+        current = release_version.current_version()
+        self.assertGreaterEqual(
+            release_version.compare_versions(current, version_sync.PUBLISHED_VERSION), 0
+        )
+        self.assertGreaterEqual(
+            release_version.compare_versions(current, version_sync.SITE_VERSION), 0
+        )
         self.assertEqual(version_sync.check(), [])
 
         notes = text(ROOT / "release-notes-1.1.31.md")
