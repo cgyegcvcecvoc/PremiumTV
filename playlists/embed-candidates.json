@@ -6,7 +6,13 @@
     "stream: the scraper never reads this file. Order B turns the frameable",
     "records into live-TV backup channels in playlists/embed-channels.json.",
     "frameable = the response carried no X-Frame-Options and no CSP",
-    "frame-ancestors restriction when sampled on 2026-12-23."
+    "frame-ancestors restriction when sampled on 2026-12-23.",
+    "2026-12-31 FMHY pass (docs/SOURCE-HUNT-2026-12-31.md): reachable FMHY",
+    "live-TV/sports entries and confirmed player pages are added with",
+    "\"status\": \"candidate\". The 7 livelive24 records predate that field and",
+    "keep their original shape. A candidate is not imported into any playlist",
+    "until a direct stream URL is confirmed; frameable records only the header",
+    "sample, not approval."
   ],
   "candidates": [
     {
@@ -57,6 +63,248 @@
       "country": "USA",
       "category": "Sports",
       "frameable": true
+    },
+    {
+      "channel_name": "ABC USA (DaddyLive)",
+      "url": "https://dlstreams.pk/player/stream-51.php",
+      "country": "USA",
+      "category": "Live TV",
+      "frameable": true,
+      "status": "candidate",
+      "provider": "dlstreams.pk",
+      "source": "FMHY live-TV/sports pass 2026-12-31",
+      "note": "DaddyLiveHD hub (dlstreams.pk; thedaddy.li redirects here); 24/7 channel id 51; watch.php?id=51 embeds /player/stream-51.php; no static M3U found."
+    },
+    {
+      "channel_name": "NTV",
+      "url": "https://ntv.st/",
+      "country": "International",
+      "category": "Sports",
+      "frameable": true,
+      "status": "candidate",
+      "provider": "ntv.st",
+      "source": "FMHY live-TV/sports pass 2026-12-31",
+      "note": "Match catalogue at /api/get-matches; ntvstream.top and ntvx.link mirrors; no static M3U or direct embed page confirmed."
+    },
+    {
+      "channel_name": "Famelack",
+      "url": "https://famelack.com/",
+      "country": "International",
+      "category": "Live TV",
+      "frameable": true,
+      "status": "candidate",
+      "provider": "famelack.com",
+      "source": "FMHY live-TV/sports pass 2026-12-31",
+      "note": "JSON data API at data.famelack.com/v2/tv/categories/all.json lists channel HLS URLs; no static M3U or embed page confirmed."
+    },
+    {
+      "channel_name": "IPTV Web",
+      "url": "https://iptv-web.app/",
+      "country": "International",
+      "category": "Live TV",
+      "frameable": false,
+      "status": "candidate",
+      "provider": "iptv-web.app",
+      "source": "FMHY live-TV/sports pass 2026-12-31",
+      "note": "IPTV Web is a directory; EasyWebTV (already a reference check) reads the configured iptv-org index. Frame-denied (X-Frame-Options DENY)."
+    },
+    {
+      "channel_name": "kool.to (Vuma TV)",
+      "url": "https://kool.ws/",
+      "country": "Europe",
+      "category": "Live TV",
+      "frameable": true,
+      "status": "candidate",
+      "provider": "vuma",
+      "source": "FMHY live-TV/sports pass 2026-12-31",
+      "note": "Vuma TV web app; kool.to, huhu.to, vavoo.to (to geil.to) and oha.to share it; no static M3U or embed URL confirmed."
+    },
+    {
+      "channel_name": "huhu.to (Vuma TV)",
+      "url": "https://huhu.to/",
+      "country": "Europe",
+      "category": "Live TV",
+      "frameable": true,
+      "status": "candidate",
+      "provider": "vuma",
+      "source": "FMHY live-TV/sports pass 2026-12-31",
+      "note": "Vuma TV web app; no static M3U or embed URL confirmed."
+    },
+    {
+      "channel_name": "vavoo.to (Vuma TV)",
+      "url": "https://vavoo.to/",
+      "country": "Europe",
+      "category": "Live TV",
+      "frameable": true,
+      "status": "candidate",
+      "provider": "vuma",
+      "source": "FMHY live-TV/sports pass 2026-12-31",
+      "note": "Redirects to geil.to; same Vuma TV web app; no static M3U or embed URL confirmed."
+    },
+    {
+      "channel_name": "oha.to (Vuma TV)",
+      "url": "https://oha.to/",
+      "country": "Europe",
+      "category": "Live TV",
+      "frameable": true,
+      "status": "candidate",
+      "provider": "vuma",
+      "source": "FMHY live-TV/sports pass 2026-12-31",
+      "note": "Vuma TV web app; no static M3U or embed URL confirmed."
+    },
+    {
+      "channel_name": "1TUbe",
+      "url": "https://www.1tube.org/live-tv",
+      "country": "International",
+      "category": "Live TV",
+      "frameable": true,
+      "status": "candidate",
+      "provider": "1tube.org",
+      "source": "FMHY live-TV/sports pass 2026-12-31",
+      "note": "The live-tv page loads iptv-org index.m3u (already a configured source); no new feed."
+    },
+    {
+      "channel_name": "Live24",
+      "url": "https://hesgoal.team/",
+      "country": "International",
+      "category": "Live TV",
+      "frameable": true,
+      "status": "candidate",
+      "provider": "hesgoal.team",
+      "source": "FMHY live-TV/sports pass 2026-12-31",
+      "note": "Confirmed direct M3U https://hesgoal.team/api/sports_data/all_sports.m3u8 wired as optional live24-feed; livelive24.st mirror returns the same file."
+    },
+    {
+      "channel_name": "TVNow",
+      "url": "https://tvnow.st/",
+      "country": "International",
+      "category": "Live TV",
+      "frameable": false,
+      "status": "candidate",
+      "provider": "tvnow.st",
+      "source": "FMHY live-TV/sports pass 2026-12-31",
+      "note": "API /api/channels lists 175 channels with direct playback HLS URLs; no static M3U or embed page; frame-denied (XFO DENY)."
+    },
+    {
+      "channel_name": "TNT Sports 5 (Matchora)",
+      "url": "https://matchora.st/embed/channel/1004550",
+      "country": "UK",
+      "category": "Sports",
+      "frameable": true,
+      "status": "candidate",
+      "provider": "matchora.st",
+      "source": "FMHY live-TV/sports pass 2026-12-31",
+      "note": "Confirmed embed page /embed/channel/1004550 with CSP frame-ancestors *; 1,583 channel embed pages follow the same pattern; no static M3U."
+    },
+    {
+      "channel_name": "OnDemand",
+      "url": "https://ondemand.st/livetv",
+      "country": "International",
+      "category": "Sports",
+      "frameable": false,
+      "status": "candidate",
+      "provider": "ondemand.st",
+      "source": "FMHY live-TV/sports pass 2026-12-31",
+      "note": "API /api/streams returns per-event embed URLs but no raw m3u8; CSP restricts framing to provider domains; sample embed returned 403 on a direct probe."
+    },
+    {
+      "channel_name": "FreeTVGarden",
+      "url": "https://freetvgarden.com/",
+      "country": "International",
+      "category": "Live TV",
+      "frameable": true,
+      "status": "candidate",
+      "provider": "freetvgarden.com",
+      "source": "FMHY live-TV/sports pass 2026-12-31",
+      "note": "Reads iptv-org index.m3u (already a configured source); no new feed."
+    },
+    {
+      "channel_name": "TV Explorer",
+      "url": "https://tvexplorer.live/",
+      "country": "International",
+      "category": "Live TV",
+      "frameable": false,
+      "status": "candidate",
+      "provider": "tvexplorer.live",
+      "source": "FMHY live-TV/sports pass 2026-12-31",
+      "note": "Firebase-backed player over iptv-org data; frame-denied (SAMEORIGIN); no M3U or embed URL confirmed."
+    },
+    {
+      "channel_name": "Watched",
+      "url": "https://watched.cx/live",
+      "country": "International",
+      "category": "Sports",
+      "frameable": false,
+      "status": "candidate",
+      "provider": "watched.cx",
+      "source": "FMHY live-TV/sports pass 2026-12-31",
+      "note": "Signup required; frame-denied (SAMEORIGIN plus CSP); no M3U or embed URL confirmed."
+    },
+    {
+      "channel_name": "CXtv",
+      "url": "https://www.cxtvlive.com/",
+      "country": "International",
+      "category": "Live TV",
+      "frameable": false,
+      "status": "candidate",
+      "provider": "cxtvlive.com",
+      "source": "FMHY live-TV/sports pass 2026-12-31",
+      "note": "Cloudflare challenge (HTTP 403 on probe, cf-mitigated: challenge); player not content-verified; candidate only after a browser check."
+    },
+    {
+      "channel_name": "Rive",
+      "url": "https://www.rivestream.app/iptv",
+      "country": "International",
+      "category": "Sports",
+      "frameable": false,
+      "status": "candidate",
+      "provider": "rivestream",
+      "source": "FMHY live-TV/sports pass 2026-12-31",
+      "note": "All four mirrors return a Cloudflare challenge (HTTP 403); player not content-verified; no static M3U or embed URL confirmed."
+    },
+    {
+      "channel_name": "vipotv",
+      "url": "https://vipotv.com/",
+      "country": "International",
+      "category": "Live TV",
+      "frameable": false,
+      "status": "candidate",
+      "provider": "vipotv.com",
+      "source": "FMHY live-TV/sports pass 2026-12-31",
+      "note": "Cloudflare challenge (HTTP 403 on probe); player not content-verified; no static M3U or embed URL confirmed."
+    },
+    {
+      "channel_name": "SportOnTV",
+      "url": "https://sportontv.stream/",
+      "country": "International",
+      "category": "Sports",
+      "frameable": true,
+      "status": "candidate",
+      "provider": "sportontv.stream",
+      "source": "FMHY live-TV/sports pass 2026-12-31",
+      "note": "Match schedule; Watch links open new3/player.html?id=<shareId> (JS player); no static M3U or direct embed URL confirmed."
+    },
+    {
+      "channel_name": "SPELUNKR",
+      "url": "https://spelunkr.tv/",
+      "country": "International",
+      "category": "Classic TV",
+      "frameable": false,
+      "status": "candidate",
+      "provider": "spelunkr.tv",
+      "source": "FMHY live-TV/sports pass 2026-12-31",
+      "note": "Synchronized Internet Archive stream browser; frame-denied (SAMEORIGIN; frame-ancestors 'self'); no M3U. BackWhenTV's own web player is retired and points to RetroGuide."
+    },
+    {
+      "channel_name": "MyAsianTV",
+      "url": "https://myasiantv.com.bz/",
+      "country": "Asia",
+      "category": "Movies & TV",
+      "frameable": true,
+      "status": "candidate",
+      "provider": "myasiantv.com.bz",
+      "source": "FMHY live-TV/sports pass 2026-12-31",
+      "note": "Asian drama and movie streaming site; not a live channel source; no live M3U or embed URL confirmed."
     }
   ]
 }

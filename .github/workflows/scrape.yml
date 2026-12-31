@@ -161,6 +161,9 @@ jobs:
           EJA_M3U_URL: ${{ secrets.EJA_M3U_URL }}
           STEPDADDYLIVEHD_PLAYLIST_URL: ${{ secrets.STEPDADDYLIVEHD_PLAYLIST_URL }}
           DLIVE_M3U_URL: ${{ secrets.DLIVE_M3U_URL }}
+          LIVE24_M3U_URL: ${{ secrets.LIVE24_M3U_URL }}
+          DADDYLIVE_M3U_URL: ${{ secrets.DADDYLIVE_M3U_URL }}
+          MATCHORA_M3U_URL: ${{ secrets.MATCHORA_M3U_URL }}
           SCRAPER_LABEL: ${{ steps.label.outputs.label }}
           SCHEDULED_FOR: ${{ steps.label.outputs.scheduled_for }}
           CATCH_UP: ${{ github.event.client_payload.catch_up }}

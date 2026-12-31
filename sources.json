@@ -231,6 +231,30 @@
       "url_env": "DLIVE_M3U_URL"
     },
     {
+      "name": "live24-feed",
+      "type": "m3u",
+      "enabled": true,
+      "optional": true,
+      "url_env": "LIVE24_M3U_URL",
+      "note": "Confirmed 2026-12-31: https://hesgoal.team/api/sports_data/all_sports.m3u8 returns a valid M3U (10,252 bytes) with per-stream referrer and user-agent options; the same file is served from the Live24 mirror host. Set LIVE24_M3U_URL to that authorized playlist URL."
+    },
+    {
+      "name": "daddylive-feed",
+      "type": "m3u",
+      "enabled": true,
+      "optional": true,
+      "url_env": "DADDYLIVE_M3U_URL",
+      "note": "DaddyLiveHD hub (https://dlstreams.pk/, thedaddy.li redirect target) has 901 24/7 channels and frameable player pages, but no static M3U was found. The confirmed player page is recorded in playlists/embed-candidates.json; set DADDYLIVE_M3U_URL only to a future authorized direct playlist URL, not to an embed page."
+    },
+    {
+      "name": "matchora-feed",
+      "type": "m3u",
+      "enabled": true,
+      "optional": true,
+      "url_env": "MATCHORA_M3U_URL",
+      "note": "Matchora (https://matchora.st/) has 1,583 sports channels and frameable per-channel embed pages, but no static M3U was found. The confirmed embed page is recorded in playlists/embed-candidates.json; set MATCHORA_M3U_URL only to a future authorized direct playlist URL, not to an embed page."
+    },
+    {
       "name": "pluto-us",
       "type": "pluto",
       "enabled": true,
@@ -815,5 +839,5 @@
       }
     ]
   },
-  "updated_utc": "2026-12-15T12:42:30Z"
+  "updated_utc": "2026-12-31T20:00:00Z"
 }
