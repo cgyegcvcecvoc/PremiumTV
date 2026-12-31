@@ -49,7 +49,13 @@ class Version1121Tests(unittest.TestCase):
         self.assertGreaterEqual(release_version.compare_versions(current, "1.1.21"), 0, current)
         self.assertEqual(release_version.android_version_code("1.1.21"), 101_210_000)
         self.assertEqual(version_sync.check(), [])
-        self.assertEqual(version_sync.PUBLISHED_VERSION, current)
+        # The prepared app target may be ahead of the published release.
+        self.assertGreaterEqual(
+            release_version.compare_versions(current, version_sync.PUBLISHED_VERSION), 0
+        )
+        self.assertGreaterEqual(
+            release_version.compare_versions(current, version_sync.SITE_VERSION), 0
+        )
 
         notes = text("release-notes-1.1.21.md")
         self.assertIn("# PremiumTV 1.1.21 — ", notes)

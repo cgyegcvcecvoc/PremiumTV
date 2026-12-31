@@ -135,19 +135,26 @@ class Release1149Tests(unittest.TestCase):
         import release_version  # noqa: E402
         import version_sync  # noqa: E402
 
+        # Keep this release's historical notes pinned. The app target may be
+        # prepared one patch ahead while the published copy remains 1.1.49.
+        release = "1.1.49"
         current = release_version.current_version()
-        self.assertEqual(current, "1.1.49")
-        self.assertEqual(release_version.android_version_code(current), 101_490_000)
-        self.assertEqual(version_sync.PUBLISHED_VERSION, current)
-        self.assertEqual(version_sync.SITE_VERSION, current)
+        self.assertGreaterEqual(release_version.compare_versions(current, release), 0)
+        self.assertEqual(release_version.android_version_code(release), 101_490_000)
+        self.assertGreaterEqual(
+            release_version.compare_versions(current, version_sync.PUBLISHED_VERSION), 0
+        )
+        self.assertGreaterEqual(
+            release_version.compare_versions(current, version_sync.SITE_VERSION), 0
+        )
         self.assertEqual(version_sync.check(), [])
-        notes = text(f"release-notes-{current}.md")
-        self.assertTrue(notes.startswith(f"# PremiumTV {current} — Themes and XP unlocks"))
+        notes = text(f"release-notes-{release}.md")
+        self.assertTrue(notes.startswith(f"# PremiumTV {release} — Themes and XP unlocks"))
         self.assertIn("`101490000`", notes)
         self.assertIn("## 2026-12-31 — Version 1.1.49", text("CHANGELOG.md"))
         result = subprocess.run(
             [sys.executable, str(ROOT / "scripts" / "new_version.py"),
-             "--check-notes", current],
+             "--check-notes", release],
             cwd=ROOT, capture_output=True, text=True, timeout=120,
         )
         self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
@@ -155,8 +162,11 @@ class Release1149Tests(unittest.TestCase):
             rule["id"]: rule
             for rule in json.loads(text("app-update-notice.json"))["rules"]
         }["update-below-newest"]
-        self.assertEqual(notice["max_version"], "1.1.48")
-        self.assertIn("1.1.49", notice["surprise"])
+        published = version_sync.PUBLISHED_VERSION
+        parts = release_version.parse_version(published)
+        expected = f"{parts[0]}.{parts[1]}.{parts[2] - 1}"
+        self.assertEqual(notice["max_version"], expected)
+        self.assertIn(published, notice["surprise"])
 
 
 if __name__ == "__main__":

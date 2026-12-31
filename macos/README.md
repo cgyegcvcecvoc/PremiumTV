@@ -8,7 +8,7 @@ and Apple Silicon.
 
 The release workflow prepares one published channel:
 
-- **1.1.49 stable build (default):** USA playlist + USA guide. It opens to categories, with optional local viewer setup and a TV-only app icon. It keeps the docked side player, built-in transport, mute and audio-track controls. A channel opens
+- **1.1.50 stable build (default):** USA playlist + USA guide. It opens to categories, with optional local viewer setup and a TV-only app icon. It keeps the docked side player, built-in transport, mute and audio-track controls. A channel opens
   in the docked side player with built-in transport, mute and audio-track
   controls and one click on the picture grows it to the full window, stream
   audio recovery handles separated HLS audio renditions and silent tracks, and

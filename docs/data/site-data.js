@@ -12,7 +12,7 @@ window.SITE_DATA = {
   "changelog_doc": "https://docs.google.com/document/d/1anjXfhv6qXz9ZsSldHBMqsfDt8d44W8N_ayqYAloeNM/edit?usp=drivesdk"
  },
  "stats": {
-  "confirmed_channels": 23301,
+  "confirmed_channels": 23299,
   "unique_links": 31846,
   "countries": 180,
   "last_run_utc": "2026-12-31 17:56 UTC",
@@ -23,7 +23,7 @@ window.SITE_DATA = {
    "name": "PremiumTV.m3u",
    "description": "Every confirmed-working channel, grouped by category.",
    "url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/PremiumTV.m3u",
-   "count": 23301
+   "count": 23299
   },
   "priority": {
    "name": "Priority_Channels.m3u",
@@ -35,7 +35,7 @@ window.SITE_DATA = {
    "name": "categories/USA.m3u",
    "description": "Every US channel in category order.",
    "url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/USA.m3u",
-   "count": 5574
+   "count": 5571
   },
   "ae": {
    "name": "AE_Channels.m3u",
@@ -458,7 +458,7 @@ window.SITE_DATA = {
    "name": "United States",
    "iso2": "US",
    "region": false,
-   "count": 5574,
+   "count": 5571,
    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/live/USA.m3u",
    "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/USA.xml",
    "epg_present": true
@@ -488,7 +488,7 @@ window.SITE_DATA = {
    "name": "Canada",
    "iso2": "CA",
    "region": false,
-   "count": 823,
+   "count": 824,
    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Canada.m3u",
    "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Canada.xml",
    "epg_present": true
@@ -2255,23 +2255,23 @@ window.SITE_DATA = {
   }
  ],
  "lineup": {
-  "entries": 23301,
-  "unique_channels": 17236,
+  "entries": 23299,
+  "unique_channels": 17234,
   "backup_feeds": 6065,
   "channels_with_backups": 2831,
   "categories": 109,
   "countries": 181,
   "qualities": {
    "4k": 7,
-   "1080p": 3233,
+   "1080p": 3230,
    "720p": 2608,
    "576p": 651,
    "480p": 296,
    "lower": 233,
    "generic_hd_sd": 0,
-   "unlabelled": 10208
+   "unlabelled": 10209
   },
-  "hd_channels": 5848,
+  "hd_channels": 5845,
   "featured": [
    {
     "name": "ESPN",
@@ -2652,7 +2652,7 @@ window.SITE_DATA = {
    },
    {
     "name": "Canada",
-    "channels": 309,
+    "channels": 310,
     "backups": 145,
     "samples": [
      "123GO!",
@@ -2786,21 +2786,6 @@ window.SITE_DATA = {
     "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/India.m3u"
    },
    {
-    "name": "Culture",
-    "channels": 130,
-    "backups": 12,
-    "samples": [
-     "13C",
-     "Abai TV",
-     "Afroculture TV",
-     "AlternaTV",
-     "AMP 2",
-     "AnimationVideoPhoto WebTV"
-    ],
-    "file": "categories/All/Culture.m3u",
-    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/Culture.m3u"
-   },
-   {
     "name": "Education",
     "channels": 130,
     "backups": 16,
@@ -2814,6 +2799,21 @@ window.SITE_DATA = {
     ],
     "file": "categories/All/Education.m3u",
     "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/Education.m3u"
+   },
+   {
+    "name": "Culture",
+    "channels": 129,
+    "backups": 12,
+    "samples": [
+     "13C",
+     "Abai TV",
+     "Afroculture TV",
+     "AlternaTV",
+     "AMP 2",
+     "AnimationVideoPhoto WebTV"
+    ],
+    "file": "categories/All/Culture.m3u",
+    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/Culture.m3u"
    },
    {
     "name": "LᴏᴄᴀʟNᴏᴡ: More Cities",
@@ -2831,21 +2831,6 @@ window.SITE_DATA = {
     "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/L_N_More_Cities.m3u"
    },
    {
-    "name": "Legislative",
-    "channels": 125,
-    "backups": 4,
-    "samples": [
-     "AccessVision Channel 17",
-     "ACTV (United States)",
-     "ARTV",
-     "ATXN1",
-     "ATXN2",
-     "BATV Government Channel"
-    ],
-    "file": "categories/All/Legislative.m3u",
-    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/Legislative.m3u"
-   },
-   {
     "name": "NZ",
     "channels": 124,
     "backups": 154,
@@ -2859,6 +2844,21 @@ window.SITE_DATA = {
     ],
     "file": "categories/All/NZ.m3u",
     "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/NZ.m3u"
+   },
+   {
+    "name": "Legislative",
+    "channels": 123,
+    "backups": 4,
+    "samples": [
+     "AccessVision Channel 17",
+     "ACTV (United States)",
+     "ARTV",
+     "BATV Government Channel",
+     "BPTV",
+     "Camera dei Deputati"
+    ],
+    "file": "categories/All/Legislative.m3u",
+    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/Legislative.m3u"
    },
    {
     "name": "North America",
@@ -3943,6 +3943,16 @@ window.SITE_DATA = {
   }
  ],
  "changelog": [
+  {
+   "id": "2026-12-31",
+   "date": "2026-12-31",
+   "title": "Version 1.1.50: Dead-first link triage",
+   "body_md": "- **Order B link hygiene.** Applied the canonical playlist order, category shelves and triage decisions; removed confirmed-dead player links, restored verified channels, and retained inconclusive links with their retry evidence.\n- **Reports and release plumbing.** Refreshed reports, verification/status, site and relay artifacts while preserving historical checked-run logs. VERSION 1.1.49 → 1.1.50 (`versionCode 101500000`) with synchronized Android, macOS and iOS build targets; publication remains a separate workflow step.",
+   "bullets": [
+    "**Order B link hygiene.** Applied the canonical playlist order, category shelves and triage decisions; removed confirmed-dead player links, restored verified channels, and retained inconclusive links with their retry evidence.",
+    "**Reports and release plumbing.** Refreshed reports, verification/status, site and relay artifacts while preserving historical checked-run logs. VERSION 1.1.49 → 1.1.50 (`versionCode 101500000`) with synchronized Android, macOS and iOS build targets; publication remains a separate workflow step."
+   ]
+  },
   {
    "id": "2026-12-31",
    "date": "2026-12-31",

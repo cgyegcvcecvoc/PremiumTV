@@ -29,9 +29,15 @@ class Release1134Tests(unittest.TestCase):
 
         self.assertEqual(release_version.android_version_code("1.1.34"), 101_340_000)
         # The current-version surfaces moved to 1.1.35 and are pinned by
-        # test_release_1135.py; these invariants need no edit at the next cut.
-        self.assertEqual(version_sync.PUBLISHED_VERSION, release_version.current_version())
-        self.assertEqual(version_sync.SITE_VERSION, release_version.current_version())
+        # test_release_1135.py. The prepared app target may be ahead of the
+        # published release; version_sync.check validates the published copy.
+        current = release_version.current_version()
+        self.assertGreaterEqual(
+            release_version.compare_versions(current, version_sync.PUBLISHED_VERSION), 0
+        )
+        self.assertGreaterEqual(
+            release_version.compare_versions(current, version_sync.SITE_VERSION), 0
+        )
         self.assertEqual(version_sync.check(), [])
 
         notes = text("release-notes-1.1.34.md")

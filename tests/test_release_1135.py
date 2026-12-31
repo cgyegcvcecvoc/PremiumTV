@@ -39,8 +39,14 @@ class Release1135Tests(unittest.TestCase):
         import version_sync  # noqa: E402
 
         self.assertEqual(release_version.android_version_code("1.1.35"), 101_350_000)
-        self.assertEqual(version_sync.PUBLISHED_VERSION, release_version.current_version())
-        self.assertEqual(version_sync.SITE_VERSION, release_version.current_version())
+        # The app target can be prepared one patch before publication.
+        current = release_version.current_version()
+        self.assertGreaterEqual(
+            release_version.compare_versions(current, version_sync.PUBLISHED_VERSION), 0
+        )
+        self.assertGreaterEqual(
+            release_version.compare_versions(current, version_sync.SITE_VERSION), 0
+        )
         self.assertEqual(version_sync.check(), [])
 
         notes = text("release-notes-1.1.35.md")
@@ -59,10 +65,11 @@ class Release1135Tests(unittest.TestCase):
     def test_the_update_notice_moves_one_release_behind(self):
         sys.path.insert(0, str(ROOT / "scripts"))
         import release_version  # noqa: E402
+        import version_sync  # noqa: E402
 
         sunset = notice_rules()["update-below-newest"]
         parts = release_version.parse_version(sunset["max_version"])
-        current_text = release_version.current_version()
+        current_text = version_sync.PUBLISHED_VERSION
         current = release_version.parse_version(current_text)
         # must cover every build below the current release and sit exactly one
         # patch behind it (a minor/major bump has no single predecessor)
@@ -71,12 +78,13 @@ class Release1135Tests(unittest.TestCase):
         self.assertIn(current_text, sunset["surprise"])
 
     def test_the_public_surfaces_name_the_new_release(self):
-        # These surfaces move with every release; pin them to VERSION so the
-        # check keeps working instead of only passing during 1.1.35.
+        # Public download surfaces follow the published release, which can be
+        # one patch behind the prepared app build target.
         sys.path.insert(0, str(ROOT / "scripts"))
         import release_version  # noqa: E402
+        import version_sync  # noqa: E402
 
-        current = release_version.current_version()
+        current = version_sync.PUBLISHED_VERSION
         code = release_version.android_version_code(current)
         self.assertIn(f"**{current}** (Android `versionCode {code}`)", text("README.md"))
         self.assertIn(f"## Current stable: {current}", text("docs/README.md"))
