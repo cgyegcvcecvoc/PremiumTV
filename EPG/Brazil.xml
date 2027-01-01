@@ -440,7 +440,6 @@
   <channel id="PlayTV.br@SD">
     <display-name>Play TV</display-name>
     <display-name>Play TV (Backup 1)</display-name>
-    <display-name>Play TV (Cameroon) (720p) [Not 24/7]</display-name>
     <icon src="https://i.imgur.com/Ikrj3lk.png" />
   </channel>
   <channel id="BR1200032SW">
@@ -1339,11 +1338,6 @@
     <display-name>TVCamara.br</display-name>
     <icon src="https://iptv-epg.org/images/lzuLmPHfYV9Lb1JxVbl9LjNnEJXhFyR1wcNmgobUWSxxcRU-6S7fGrLkPc4szPVkV-L4cWnuDzKGwy8Oh15iRyoec8MBDmnRx0wx5YHFSNO8" />
   </channel>
-  <programme start="20261231210000 +0000" stop="20261231220000 +0000" channel="BandSports.br@SD">
-    <title>Bola Rolando</title>
-    <desc>As notícias do futebol no Brasil e no mundo, com muita análise e debate.</desc>
-    <icon src="https://iptv-epg.org/images/Epjgc-q4laz7UGmP6qr5-0v2NLcCaLNidmglWevt8djvP8hEg__7iVvhyMyiHiHcR7JwsXRcFwPg6mlDxzIFWBM_BovuUTCHvaxOl4X8cy0nGmaCLyXXK13h3VmEGw" />
-  </programme>
   <programme start="20261231220000 +0000" stop="20261231224500 +0000" channel="BandSports.br@SD">
     <title>Expedicionário do Brasil</title>
     <sub-title>Adventure</sub-title>
@@ -1675,6 +1669,13 @@
   </programme>
   <programme start="20270103033000 +0000" stop="20270103034500 +0000" channel="BandSports.br@SD">
     <title>Vila Bandsports</title>
+    <date>20270103</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270103034500 +0000" stop="20270103074500 +0000" channel="BandSports.br@SD">
+    <title>FIA WEC: 24 Horas de Le Mans - VT</title>
     <date>20270103</date>
     <audio>
       <stereo>stereo</stereo>
@@ -2085,18 +2086,6 @@
     <audio>
       <stereo>stereo</stereo>
     </audio>
-  </programme>
-  <programme start="20261231180000 +0000" stop="20261231220000 +0000" channel="FishTV.br@SD">
-    <title>TV Shopping Brasil</title>
-    <sub-title>Shopping</sub-title>
-    <desc>Acompanhe a venda de artigos de beleza, acessórios e joias pela televisão.</desc>
-    <icon src="https://iptv-epg.org/images/w1m4i9v3oUMuK4MkbEWlEGEJ9qKm9K3X_-eKvD_AzrCw2vxfif0svZoYQHvtevyUMD9h4S7GOebLahzTa76_xRn5XVEV-razKN2kgWB4GsRb47Wu7VMNZft6tBIB" />
-  </programme>
-  <programme start="20261231220000 +0000" stop="20261231223000 +0000" channel="FishTV.br@SD">
-    <title>Pura Pesca</title>
-    <sub-title>Fishing</sub-title>
-    <desc>Dicas, técnicas, materiais, tutoriais e informações sobre operações de pesca por todo o mundo.</desc>
-    <icon src="https://iptv-epg.org/images/ElOGvDd1C3ShbRJSHzp7Jr6zw0IMRJWTFWoTPey715faiZV0YSX5sxv4Kzj70HOUJPl4U8xmlt7R47zl8TEAikYCiKFUD93qpzsXrlAZq8lk5WtinA" />
   </programme>
   <programme start="20261231223000 +0000" stop="20261231230000 +0000" channel="FishTV.br@SD">
     <title>Provas e Torneios</title>
@@ -2604,6 +2593,11 @@
     <desc>Muita pescaria com conteúdo científico, porém de linguagem acessível e didática, para todos os públicos. Nos episódios, o telespectador confere tudo sobre a grande biodiversidade do planeta. Ciência, ecologia e pesca em prol do meio ambiente.</desc>
     <icon src="https://iptv-epg.org/images/kqelqCx9ZK_5UL-QgbvqhzUJGclKOsd1WoeH_DggJ-rhkmJ0xwRVtirm8fj5OkpxqiRTL4L3UOkqQXQqWTZc7JX8uRuQgBSupBCRCpq1xqi4PtQ" />
   </programme>
+  <programme start="20270103040000 +0000" stop="20270103050000 +0000" channel="FishTV.br@SD">
+    <title>Na Pegada do Fly</title>
+    <desc>O pescador e ilustrador mostra toda a técnica do fly em pescarias desafiantes e divertidas. Com seu estilo único, ele pesca e desenha, valorizando sempre a natureza e os peixes nessa pescaria que mais parece uma arte.</desc>
+    <icon src="https://iptv-epg.org/images/UvW3X5jNTzCnBFoHh8DJDTAmm5GUp9cD-LmFyV34oH4mRMxNCrZ3nLAWN8FovMGKbVpNvrIrcYQQBujQBDZF9uQjDKnAqPqx_xL8Gv63wCmqpwYg5SQ5l7FTVmbGKJV-ksHu" />
+  </programme>
   <programme start="20270101023000 +0000" stop="20270101033000 +0000" channel="Record.TV.br">
     <title>Jesus</title>
     <date>20270101</date>
@@ -2912,11 +2906,12 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261231213000 +0000" stop="20261231223000 +0000" channel="RedeBrasil.br@SD">
-    <title>Brasil News</title>
-    <sub-title>News</sub-title>
-    <desc>Os principais destaques do noticiário nacional e internacional, com um formato ágil e dinâmico.</desc>
-    <icon src="https://iptv-epg.org/images/59jx-mJvueWYt1wKqiM4bPDPoeEnpclTaN1z1g4InbtodCQ5D5i4AWg8TZ60e5FpgjUQVlfyjWa-fM58FthibP_tKDXKGiFnINNeEObln-ChNf85zLU" />
+  <programme start="20270103040000 +0000" stop="20270103064500 +0000" channel="Record.TV.br">
+    <title>Cidade Alerta - Edição de Sábado</title>
+    <date>20270103</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
   <programme start="20261231223000 +0000" stop="20261231230000 +0000" channel="RedeBrasil.br@SD">
     <title>Jeannie É um Gênio</title>
@@ -3534,11 +3529,11 @@
     <desc>Bate-papo descontraído com celebridades, influencers e especialistas com histórias diversas.</desc>
     <icon src="https://iptv-epg.org/images/Q0rZi1r1HGGFWn6Wrk2YDpbKsMCHn1lDfzl24UYFQL2stuPiSKcfHHOauKePcdeIXbOJw37_Q-HfRmbsjHRCChV68ZoiX02_bM5T_LjYZcdl0vWuf4I39g" />
   </programme>
-  <programme start="20261231210000 +0000" stop="20261231223000 +0000" channel="Rede.TV.br">
-    <title>RedeTV! Notícias - 2ª Edição</title>
-    <sub-title>News</sub-title>
-    <desc>Telejornal traz as principais notícias do Brasil e do mundo em tempo real.</desc>
-    <icon src="https://iptv-epg.org/images/fsRhktyzSRcpYbMtAjZFPof9bRRPSz-03IbDyoe2hrlGJIgHRiOvurIZCb5uUJiVY-LAFe-nQ-O9MrCyIe7jSbcCnLg_IBGlrE0H8kQJxNeFJuJsC-HYXh6x5k3EJ2vd0t_Tf2w" />
+  <programme start="20270103043000 +0000" stop="20270103053000 +0000" channel="RedeBrasil.br@SD">
+    <title>Séries de Ouro</title>
+    <sub-title>Entertainment</sub-title>
+    <desc>Programa promove uma viagem pelo túnel do tempo com seriados clássicos.</desc>
+    <icon src="https://iptv-epg.org/images/xgJWaQX-2CpMgF3JyulabW-YnEhBst63KKKvX2ythEkckk56etWBSPLCbplbVOJ7xp91CfOpFEKsT800b9BBsdfYHsuWtpG5hv-19j3tSIogV4YOxhP76VI" />
   </programme>
   <programme start="20261231223000 +0000" stop="20261231233000 +0000" channel="Rede.TV.br">
     <title>RedeTV! News</title>
@@ -4153,12 +4148,6 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261231210000 +0000" stop="20261231220000 +0000" channel="TVACritica.br@SD">
-    <title>17 Horas</title>
-    <sub-title>News</sub-title>
-    <desc>Jornal exibe matérias e notícias dos principais acontecimentos do país.</desc>
-    <icon src="https://iptv-epg.org/images/-88rcxhvWpUAd8ahh9mOkRuMfQd3UqDFVESmkUAhiqfDzBBwiqqWULwhNbXvy3echgGiBDY6z3B0C1IogZ__79AlUYjrEUlx5BtQVMsCFtScN90" />
-  </programme>
   <programme start="20261231220000 +0000" stop="20270101000000 +0000" channel="TVACritica.br@SD">
     <title>Alerta com Sikêra Júnior</title>
     <sub-title>News</sub-title>
@@ -4372,6 +4361,12 @@
     <sub-title>Entertainment</sub-title>
     <desc>Exibição dos vídeos mais divertidos e engraçados da internet.</desc>
     <icon src="https://iptv-epg.org/images/c2zZ7VlwUFDl3_qS1pVLY0_VVJubwh3Dp4-Q3MdpsW3mtStSVgyedQqdrQvcuM1bqTzSpiFhB_8YNx3UrnFuCHr4zKMwLrCNQXo7LFV1WNSufW2D6T1qtg" />
+  </programme>
+  <programme start="20270103040000 +0000" stop="20270103051500 +0000" channel="TVACritica.br@SD">
+    <title>Mega Sonho</title>
+    <sub-title>Game show</sub-title>
+    <desc>Seis participantes, divididos em dois grupos, disputam para chegar a eliminatória. O finalista das três fases compete para tentar ganhar até um milhão de reais em um game de adivinhação de palavras por meio da mímica.</desc>
+    <icon src="https://iptv-epg.org/images/bK8o0nDox84kLotUNqpkrUNUJr72Aye5DO04dA22A7s-H-gnb-Nn2azyVkJbtOntUjEdjwEvEzU3hZ7UFE9F5No_CQnQnYbud4Ipcjhjq8nJlsaXow" />
   </programme>
   <programme start="20270101000000 +0000" stop="20270101010000 +0000" channel="TVAparecida.br@SD">
     <title>Sabor de Vida</title>
@@ -4779,10 +4774,19 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261231213000 +0000" stop="20261231220000 +0000" channel="TV.Brasil.br">
-    <title>Stadium</title>
-    <desc>Acompanhe o programa de debates e entrevistas com participação ao vivo de repórteres, atletas, técnicos e comentaristas. Na pauta, esportes de todas as modalidades, dos radicais aos de aventura, passando pelos olímpicos e paralímpicos.</desc>
-    <icon src="https://iptv-epg.org/images/1hDCLxz3ec_8i8KqF57cw9rJtHkXafLNKqa0g47RCWmbEEYHR-_9TACChHFCJdHcfiLxDbj5fYlWu2Ksg7WShmF-9UL0MxjoSBQy48LR1P0bHuWqgd8QI88UFkB7Wg" />
+  <programme start="20270103040000 +0000" stop="20270103043000 +0000" channel="TVAparecida.br@SD">
+    <title>Jornada Bíblica</title>
+    <date>20270103</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270103043000 +0000" stop="20270103045000 +0000" channel="TVAparecida.br@SD">
+    <title>Fortes na Fé</title>
+    <date>20270103</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
   <programme start="20261231220000 +0000" stop="20261231230000 +0000" channel="TV.Brasil.br">
     <title>Repórter Brasil</title>
@@ -5613,6 +5617,18 @@
     <sub-title>History</sub-title>
     <desc>A atração apresenta aspectos históricos, patrimoniais, culturais e memórias de personagens que trabalharam ou viveram no entorno das estações ferroviárias, além de refletir sobre o futuro e a importância destes locais.</desc>
     <icon src="https://iptv-epg.org/images/lOC2xZupTXz_LtAaGP8roqrnOX8tPVNGIH2w_g0RQSRQU-qmslZyFEx6CzWEgNAzMsWgDrLnHGazEPB78nH41W0WYCC7unz1f5WSBw0yxa18LYg" />
+  </programme>
+  <programme start="20270103040000 +0000" stop="20270103043000 +0000" channel="TV.Brasil.br">
+    <title>Afiadas</title>
+    <sub-title>Comedy</sub-title>
+    <desc>O dia a dia de quatro mulheres que trabalham e convivem no mesmo ambiente, transformando situações comuns em ponto de partida para discutir, com leveza e humor, temas como trabalho, afetos, política e os desafios da vida das mulheres brasileiras.</desc>
+    <icon src="https://iptv-epg.org/images/we8GJ1v0b0gU0lX-yMFN0RRED86ycvgIfWjFJlnyc4bK6x4_a1eXCcXISrB3SS3qLmFCul5tKmDDCcQX_DHzHFAjCJig27NmtDH1eBNAXCdG0A" />
+  </programme>
+  <programme start="20270103043000 +0000" stop="20270103053000 +0000" channel="TV.Brasil.br">
+    <title>Um Milagre</title>
+    <sub-title>Drama</sub-title>
+    <desc>Ali, um médico que sofre de um transtorno autista, começa a trabalhar em um hospital de Istambul. Superando os preconceitos de pacientes e colegas, Ali encontra uma família capaz de apreciar o valor de suas habilidades especiais.</desc>
+    <icon src="https://iptv-epg.org/images/Uob3ldSM1RjCzSdsaSeynjHBv-2b1g-71mSX169JCByCmgYtUxo1KKvmFt-1yVRtdzuNpX7qSnh-j-xES-PItwlL7LP0eOVlyaqmy4AsvM6EEqTBKw" />
   </programme>
   <programme start="20270101000000 +0000" stop="20270101001500 +0000" channel="TV.Cultura.br">
     <title>Cocoricó</title>
@@ -6538,6 +6554,27 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
+  <programme start="20270103040000 +0000" stop="20270103041500 +0000" channel="TV.Cultura.br">
+    <title>A Caverna de Petra</title>
+    <date>20270103</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270103041500 +0000" stop="20270103043000 +0000" channel="TV.Cultura.br">
+    <title>Osmar, a Primeira Fatia do Pão de Forma</title>
+    <date>20270103</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270103043000 +0000" stop="20270103050000 +0000" channel="TV.Cultura.br">
+    <title>Irmão do Jorel</title>
+    <date>20270103</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
   <programme start="20270101003000 +0000" stop="20270101010000 +0000" channel="CanaldoBoi.br@SD">
     <title>Terralmo Negócios Rurais</title>
     <date>20270101</date>
@@ -7126,6 +7163,20 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
+  <programme start="20270103035000 +0000" stop="20270103040000 +0000" channel="CanaldoBoi.br@SD">
+    <title>Terralmo Negócios Rurais</title>
+    <date>20270103</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270103040000 +0000" stop="20270103050000 +0000" channel="CanaldoBoi.br@SD">
+    <title>Boi é No Canal Do Boi</title>
+    <date>20270103</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
   <programme start="20270101000000 +0000" stop="20270101020000 +0000" channel="RedeTV.br@SD">
     <title>Igreja Universal do Reino de Deus</title>
     <date>20270101</date>
@@ -7420,11 +7471,6 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261231210000 +0000" stop="20261231220000 +0000" channel="TVGazeta.br@SD">
-    <title>Gazeta Esportiva</title>
-    <desc>Notícias e opiniões de quem mais entende, em conjunto com seu dia a dia, disponibilizando ao telespectador, em primeira mão, as principais novidades do esporte.</desc>
-    <episode-num system="onscreen">S2007</episode-num>
-  </programme>
   <programme start="20261231220000 +0000" stop="20261231230000 +0000" channel="TVGazeta.br@SD">
     <title>Jornal da Gazeta</title>
     <desc>O programa apresenta as principais notícias do dia, reportagens exclusivas e análises feitas por uma equipe de comentaristas especializados em política, economia, sustentabilidade e cultura.</desc>
@@ -7645,17 +7691,12 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261231213000 +0000" stop="20261231220000 +0000" channel="TVJustica.br@SD">
-    <title>Jornal da Justiça</title>
-    <sub-title>News</sub-title>
-    <desc>Notícias dos últimos acontecimentos do mundo político brasileiro.</desc>
-    <icon src="https://iptv-epg.org/images/Shtvfq0unnuAqG8n_tGjLWod-MrkZ_KndmtEbATquWFJ69lyYzZfJ83IGZI1dKyhLX7emAIE8THJgZmW7Zbu6LE34M185tsFMguumKM_QzW1e_pGd8t8nvGKieQ" />
-  </programme>
-  <programme start="20261231220000 +0000" stop="20261231223000 +0000" channel="TVJustica.br@SD">
-    <title>Academia</title>
-    <sub-title>Law</sub-title>
-    <desc>Temas polêmicos relacionados ao universo jurídico são expostos por meio de teses e dissertações, ajudando no aprimoramento da cultura jurídica no Brasil.</desc>
-    <icon src="https://iptv-epg.org/images/_uRCD_IX7JFD3EhjW3y9RkVN5jKhJAOTa8JwzdfNr8HrmM9T7Ap3-A1BMLbnxUgRIx4zS2N_wDfsmLTzDfr1HkProFqW7PscE-mOBrq_BZ4d12w" />
+  <programme start="20270103040000 +0000" stop="20270103050000 +0000" channel="TVGazeta.br@SD">
+    <title>Gazeta Autos</title>
+    <date>20270103</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
   <programme start="20261231223000 +0000" stop="20261231230000 +0000" channel="TVJustica.br@SD">
     <title>Artigo 5º</title>
@@ -8011,17 +8052,11 @@
     <desc>Revista especializada em meio ambiente, com um quadro específico de reportagens sobre a biodiversidade brasileira e programas temáticos a partir de viagens nacionais e internacionais.</desc>
     <icon src="https://iptv-epg.org/images/2gesJ7YnUuluR0HFzKNCNSeeEGu1NAeXepkPiyLHVrrdfnudEnFRWiIkqrFGl8wSogLOI1mglAECFesTOXWevwn7eaeRvnXWquXMpAbXoK2EUqTZp6om" />
   </programme>
-  <programme start="20261231213000 +0000" stop="20261231220000 +0000" channel="TVSenado.br@SD">
-    <title>Cidadania</title>
+  <programme start="20270103040000 +0000" stop="20270103050000 +0000" channel="TVJustica.br@SD">
+    <title>Arena dos Saberes</title>
     <sub-title>Interview</sub-title>
-    <desc>Entrevistas semanais sobre assuntos da atualidade, com a participação de parlamentares, especialistas e representantes de organizações sociais.</desc>
-    <icon src="https://iptv-epg.org/images/pKMAL5Q40eFfOtXc07J5qR2VVFimOwYkUYJnPEZo_ZTD_AnlH1Y6j-hqhq95OSkHn078i3gV_XADXvmM8BRZojJy_a1kB4TlRnfZU-ew1-5Sl84P" />
-  </programme>
-  <programme start="20261231220000 +0000" stop="20261231223000 +0000" channel="TVSenado.br@SD">
-    <title>Agenda Econômica</title>
-    <sub-title>Bus./financial</sub-title>
-    <desc>Economistas, formuladores de políticas públicas, acadêmicos, intelectuais e parlamentares analisam questões das economias nacional e mundial.</desc>
-    <icon src="https://iptv-epg.org/images/nnxZAZSdo3qRF8APtRIjgZhr9nlHTGB9bRcZDrJlSGgsr6ZRFG4FU_BPfCu7fARc89uySy7ZhdZoThAugzZTv9R1RXNB2wsy3xVGmCGTIKym0g7zm0uG-nNTBAih" />
+    <desc>O educador Gabriel Chalita conversa com grandes nomes da cultura nacional e personalidades de diversas áreas que compartilham com o público suas ideias e impressões sobre temas contemporâneos.</desc>
+    <icon src="https://iptv-epg.org/images/LI-5mW85wTSTM8MMPw6DU_9m228X90SXciHTocHwKtY5pzhMXDxluAFqojRohhAa9jrukOqAY2-lqNTxcUe8oLbNSDY0H3h7kvA5-nNWRMnLEiCmtBbBHi9Rn8k" />
   </programme>
   <programme start="20261231223000 +0000" stop="20261231230000 +0000" channel="TVSenado.br@SD">
     <title>Senado Notícias</title>
@@ -8467,22 +8502,11 @@
     <desc>Classes sociais em xeque na América Latina estão representadas nos filmes O Anjo Exterminador (1962), Tudo Bem (1978), Machuca (2004) e Um Lugar ao Sol (2009), comentados pelo cineasta Ugo Giorgetti e pelo psicanalista Tales Ab' Saber.</desc>
     <icon src="https://iptv-epg.org/images/27pLXyZAP-kKefNNrF23w7edaHU6U66LfWstOwCzLCXSDpi5KPyU59xeangtxCJwe2itXlKdT2eO5uK-x6P8hMtqgghWGn6TDrAz-At_8JPXBwhnyK8" />
   </programme>
-  <programme start="20261231213000 +0000" stop="20261231220000 +0000" channel="WooHoo.br@SD">
-    <title>Eu Mega Recomendo</title>
-    <sub-title>Travel</sub-title>
-    <desc>Rick e Laila Werneck exploram o Brasil e o mundo mostrando o que há de melhor em termos de cultura, hospedagem, alimentação e diversão.</desc>
-    <icon src="https://iptv-epg.org/images/rmMUBoUTM1S3TN95YP4DEYAGPXl2za2Pngpt-maJVrghLuCDpxZUVrCCze83wfI_p7zODQ8lJL1UodKZ8zm8Wy1oX26EnfGoxJF54bceuNmBinEFra4bD4B-7K4" />
-  </programme>
-  <programme start="20261231220000 +0000" stop="20261231221500 +0000" channel="WooHoo.br@SD">
-    <title>Caminhos da Sol</title>
-    <sub-title>Travel</sub-title>
-    <desc>A atleta cearense Sol Tostes, campeã brasileira sub-18 de longboard, conhece paisagens incríveis em suas viagens. Uma experiência enriquecedora e de muitas descobertas, explorando novas culturas e paisagens, recheada de muito surfe e natureza.</desc>
-    <icon src="https://iptv-epg.org/images/TiykUAIP4iCQBMLKEkPAvaeBWBHbhNaJ0AZusjBuNk7aMHE0IUII-dcBxKKiGahWJmesdZ67zUoNzHQyeX9KFeTg8zLxTIj2tJhLDHiqdoFuMxYKdms1N5nv" />
-  </programme>
-  <programme start="20261231221500 +0000" stop="20261231223000 +0000" channel="WooHoo.br@SD">
-    <title>Blind Trick</title>
-    <desc>Blind Trick é um programa de TV que traz os esportes de ação e atividades físicas, como forma de desmistificar a inclusão, viabilização e produtividade da pessoa com deficiência, através de ações que colocam pessoas sem deficiência em situações onde suas habilidades são testadas sob a perspectiva de uma pessoa com deficiência visual, levando à reflexão mais profunda sobre o tema.</desc>
-    <icon src="https://iptv-epg.org/images/1iD6aosR-fewU1hVDM5rJPLFUsle7iBWiW_h2wbN4FNImRc5PBg-kNVPHAX-OarsHeH__T1Ddlo6n4uN38ZibquLW3Lz-6CjntjV8bvvNOfVGmoNXooAA5lxCw" />
+  <programme start="20270103035500 +0000" stop="20270103044200 +0000" channel="TVSenado.br@SD">
+    <title>Estúdio A</title>
+    <sub-title>Music</sub-title>
+    <desc>A sanfoneira, cantora e compositora baiana traz a sonoridade da música do circo, onde iniciou sua carreira artística, para as composições do seu primeiro álbum, "Vinha da Ida".</desc>
+    <icon src="https://iptv-epg.org/images/m_Dk8h1W-eKcrXf3CUE92f34JyErKRgskijMnsKOiNBZypge7PeMhZtzKQlrL_1v3fd6kfCiRlJfPLBfQQU3i5NtxtVygAPf2saWl9rkE8ejIdoy" />
   </programme>
   <programme start="20261231223000 +0000" stop="20261231230000 +0000" channel="WooHoo.br@SD">
     <title>D.N.A.</title>
@@ -10201,6 +10225,12 @@
     <desc>Narayanna Borges traz as repercussões das principais notícias no Brasil e no mundo.</desc>
     <icon src="https://iptv-epg.org/images/j-fZnZNssEyKWN52Lr5zGZj3saomQgqH7ICFV1XqOswBhvFZtnsOfKAZTgBTx9ALSlMWKSOE1WaJkmYcz3KPBjnCwX6fY0Zycy-l2LZ15hmNab4IF5jHr1sRnSCDBXa2s2ZSz45ByUNcmlRKQm-9UYk5" />
   </programme>
+  <programme start="20270103043000 +0000" stop="20270103053000 +0000" channel="GloboNews.br@SD">
+    <title>Globo Repórter</title>
+    <sub-title>Newsmagazine</sub-title>
+    <desc>O programa apresenta reportagens especiais sobre atualidades, saúde, ciência, natureza e muita aventura, com destinos exóticos do Brasil e do mundo.</desc>
+    <icon src="https://iptv-epg.org/images/KWIAkygE61hXY9L9nmwHoz1QsJKouxbW0GTLSS7ustvW4pK2k0oINVcYhkDEVWjw66m0KKyShhI6FB6_LfWRsPARJadQAqCijPBIbeyAMXrY2D9GqgvOBlelGw" />
+  </programme>
   <programme start="20261231210000 +0000" stop="20261231231500 +0000" channel="JovemPanNews.br@SD">
     <title>Os Pingos nos Is</title>
     <desc>O programa aborda temas de política e economia em formato de bate-papo e discussão aberta.</desc>
@@ -10855,13 +10885,6 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261231210000 +0000" stop="20261231215000 +0000" channel="AXN.br@SD">
-    <title>S.W.A.T.</title>
-    <sub-title>Local Heroes</sub-title>
-    <desc>A S.W.A.T. persegue um grupo de ladrões de bancos que rouba dos ricos para ajudar os pobres; Deacon pondera sobre o que fazer sobre um grupo de policiais racistas.</desc>
-    <episode-num system="onscreen">S4 E15</episode-num>
-    <icon src="https://iptv-epg.org/images/g_NbBP4PMHyrSbT9QazMWFGWKCLIP9thv3kTtfgoY9jQYTe2q1uSnqB-H8fmxrB3KpORK54O4DxTsc4MxVXCP0KYjoKWTq-zaz1xt5OCtSkh09vl4rc0_EObzyPGHp7tfGKJB4Bg" />
-  </programme>
   <programme start="20261231215000 +0000" stop="20261231224000 +0000" channel="AXN.br@SD">
     <title>S.W.A.T.</title>
     <sub-title>Lockdown</sub-title>
@@ -11303,6 +11326,13 @@
     <desc>Em parceria com Mack Boyle, o esquadrão investiga o caso de um chefão das drogas que busca vingança contra a equipe pela morte do filho.</desc>
     <episode-num system="onscreen">S6 E22</episode-num>
     <icon src="https://iptv-epg.org/images/gJhOkxURsEPWt-Vvs3kblV97zRtXEn17hLjQq60pMRr0cA5HRcNrV5nPUNCJUbcwiE493_hjTxxlGkVokZYZwZ6Kno23M5KQoRUyNpqS4ZDHvU7BkQntDi1m6qAz8QT4" />
+  </programme>
+  <programme start="20270103035000 +0000" stop="20270103044500 +0000" channel="AXN.br@SD">
+    <title>S.W.A.T.</title>
+    <sub-title>Thai Hard</sub-title>
+    <desc>Hondo participa de um treinamento na Tailândia, mas acaba sendo sequestrado por contrabandistas de uma organização que já deveria ter sido exterminada.</desc>
+    <episode-num system="onscreen">S6 E1</episode-num>
+    <icon src="https://iptv-epg.org/images/otoze6uliOYnOVpGGEVIkgH9dMkjHbfGFFerz6N3RJmGRmWHL1rAwXFNi_lUSs-dpGiFPIITyGm-Y1ibbiUEYc2vZZfikYLBozM7FW71kuac38ur25VhKcEgdzETVy8frPf-" />
   </programme>
   <programme start="20261231210500 +0000" stop="20261231231000 +0000" channel="TelecineAction.br@SD">
     <title>A Múmia - Tumba do Imperador Dragão</title>
@@ -12222,21 +12252,6 @@
     <date>1997</date>
     <icon src="https://iptv-epg.org/images/2S80GfVnvdz_5QZtfhIiQcu2OJxdeI2vC14RMeB7Mx7ajvAZr9Lbm3LZ3ZbHqYLeESKdafNzUQR1gxGdD4qgyICo_XhrFQpLXQThhkU8y7RTo8WMACKCJNQgPkES_Ns" />
   </programme>
-  <programme start="20261231204000 +0000" stop="20261231220000 +0000" channel="TelecineFun.br@SD">
-    <title>Roubo do Cão</title>
-    <desc>Luciana e a chihuahua Rita Lee são melhores amigas. Após a cadelinha virar uma celebridade, Luciana precisará enfrentar bandidos atrapalhados contratados para roubá-la.</desc>
-    <category lang="pt">Comedy</category>
-    <credits>Júlia Taubman
-    
-      <actor>Dandara Arcebispo</actor>
-      <actor>Fabiula Nascimento</actor>
-      <actor>Luísa Perissé</actor>
-      <actor>Dhonata Augusto</actor>
-      <actor>Júlia Taubman</actor>
-    </credits>
-    <date>2025</date>
-    <icon src="https://iptv-epg.org/images/JJHHpMr5NKZa3RbPFyQjDnRlSS6MqgvDWlYzjTYgxZQwQpIGb0yAp8Bo-SiiUbtRnp7IrXbWxQXhNBSu0I4eRu1Ses4bsISQ_MVbs4fuH0UP1LbBHA1fC0VBgLc" />
-  </programme>
   <programme start="20261231220000 +0000" stop="20261231232000 +0000" channel="TelecineFun.br@SD">
     <title>Brasil Animado</title>
     <desc>Dois cachorros chamados Stress e Relax, um empresário e um diretor de cinema procuram pela árvore brasileira mais antiga, o grande jequitibá-rosa.</desc>
@@ -12610,6 +12625,21 @@
     <category lang="pt">Children</category>
     <date>2013</date>
     <icon src="https://iptv-epg.org/images/0sixGT7Q7LMY4d-PuxSfmIC5Z1GDzIUf7dQiZ9Fj9umEoIqbleUcj0Xilss49DeapvEwT73XJtAqKb4Jof6PZoNXPzLz6pZdZhwuvINZe0BLI_O6tOVSBcw" />
+  </programme>
+  <programme start="20270103042500 +0000" stop="20270103061500 +0000" channel="TelecineFun.br@SD">
+    <title>O Palestrante</title>
+    <desc>Um homem que não encontra rumo na vida é confundido com famoso palestrante motivacional. Ao tomar seu lugar, ele tenta achar uma razão para viver.</desc>
+    <category lang="pt">Comedy</category>
+    <credits>Evandro Mesquita
+    
+      <actor>Fábio Porchat</actor>
+      <actor>Dani Calabresa</actor>
+      <actor>Antonio Tabet</actor>
+      <actor>Rodrigo Pandolfo</actor>
+      <actor>Evandro Mesquita</actor>
+    </credits>
+    <date>2022</date>
+    <icon src="https://iptv-epg.org/images/qzuKW_sHIT5G4EC_X7MozsGdfIy1XSWxnrvTzA3mJ3h4VhqfMGNHUSTU0LKeOx2d3-qJ9s8DW_He7TX2RiLYZp-TQq5u85tUYoirjODUZ1qEGvziLhFgFXlqMJEt" />
   </programme>
   <programme start="20261231210500 +0000" stop="20261231225500 +0000" channel="TelecinePremium.br@SD">
     <title>Tô Ryca! 2</title>
@@ -13045,6 +13075,20 @@
     </credits>
     <date>2024</date>
     <icon src="https://iptv-epg.org/images/GfAkpUbNQOvYzLwlcD5Zz4gXLudditdiNQr07qTGn1Pb2I1r3jY1weqJ-ZcZg718UiDTZhuj-MYagMpYtBhFZD8BTH1Go8_f-wKCOt0Kd-6fBErDizKMWalHvzHxSw" />
+  </programme>
+  <programme start="20270103043000 +0000" stop="20270103061000 +0000" channel="TelecinePremium.br@SD">
+    <title>Covil</title>
+    <desc>Uma jovem herda uma casa marcada por disputas familiares e, ao lado do marido, descobre uma presença misteriosa em um cômodo trancado, revelando segredos do passado.</desc>
+    <category lang="pt">Horror</category>
+    <credits>Juliana Lourenção
+    
+      <actor>James Turpin</actor>
+      <actor>Daniel Rocha</actor>
+      <actor>Vitória Strada</actor>
+      <actor>Juliana Lourenção</actor>
+    </credits>
+    <date>2025</date>
+    <icon src="https://iptv-epg.org/images/5_On6HnuwaN9h5fwPcfqptDfjsrJAFsxsElTJzuX89YxL-Bm-MAeTLqkRXhIVeoKhr8W35FAu1bkAGagI04LbKWjq3hTJET7fHpNCboqr0c6X3ABFg" />
   </programme>
   <programme start="20261231210000 +0000" stop="20261231231000 +0000" channel="TelecineTouch.br@SD">
     <title>Orgulho e Preconceito</title>
@@ -13511,14 +13555,6 @@
     </credits>
     <date>2019</date>
     <icon src="https://iptv-epg.org/images/l27u4-61_q2NaJ_jbfT42f0xT40bdYUiF2gCVGa__IazyKJXgLiFPD6amAkL9lFnIoYHO4T_UqMzjUA838szis1bb53CdnJM4WLpUj_y0mrZXQx5q1ZEsJZctw7xiEv8UA" />
-  </programme>
-  <programme start="20261231213000 +0000" stop="20261231215500 +0000" channel="RedeVida.br@SD">
-    <title>JCTV</title>
-    <desc>Acompanhe as notícias da Igreja no Brasil e no mundo. O jornal apresenta um noticiário muito dinâmico e valoriza os preceitos religiosos. O público pode acompanhar os acontecimentos primordiais e a atualidade da Igreja Católica.</desc>
-  </programme>
-  <programme start="20261231215500 +0000" stop="20261231220000 +0000" channel="RedeVida.br@SD">
-    <title>Natal com o Papa Leão</title>
-    <desc>Meditações natalinas, mensagens e orações em torno do presépio de Belém, com áudio do Santo Padre.</desc>
   </programme>
   <programme start="20261231220000 +0000" stop="20261231225500 +0000" channel="RedeVida.br@SD">
     <title>Santuário da Vida : Missa</title>
@@ -14088,6 +14124,20 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
+  <programme start="20270103040000 +0000" stop="20270103043000 +0000" channel="RedeVida.br@SD">
+    <title>Novena dos Filhos e Filhas de São José</title>
+    <date>20270103</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270103043000 +0000" stop="20270103044500 +0000" channel="RedeVida.br@SD">
+    <title>Encontro Com Cristo</title>
+    <date>20270103</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
   <programme start="20270101002000 +0000" stop="20270101011000 +0000" channel="TVUniversal.br@SD">
     <title>FBI</title>
     <desc>'S3/E2 of 15 - Unreasonable Doubt'. When the bodies of three women are found at the bottom of a lake, the team goes after a serial killer and Jubal finds clues in an old closed case.</desc>
@@ -14568,6 +14618,14 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
+  <programme start="20270103043500 +0000" stop="20270103052500 +0000" channel="TVUniversal.br@SD">
+    <title>Skymed</title>
+    <desc>'S4/E5 of 8 - Mercury Retrograde'. A benched Stef begins her initial shift at the Whiskey Hatch and connects with a fortune teller. At the same time, Crystal disputes Zay's decision.</desc>
+    <date>20270103</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
   <programme start="20270101010000 +0000" stop="20270101030000 +0000" channel="BRBA3800026BC">
     <title>Bloomberg Balance of Power</title>
     <date>20270101</date>
@@ -14988,6 +15046,13 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
+  <programme start="20270103040000 +0000" stop="20270103050000 +0000" channel="BRBA3800026BC">
+    <title>Post Credits: Shana Stephenson</title>
+    <date>20270103</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
   <programme start="20261231170000 +0000" stop="20261231230000 +0000" channel="TVCamara.br@SD">
     <title>Comissão</title>
     <sub-title>Politics</sub-title>
@@ -15391,5 +15456,11 @@
     <sub-title>Documentary</sub-title>
     <desc>Documentários sobre aspectos importantes da história e da sociedade.</desc>
     <icon src="https://iptv-epg.org/images/jRl4BlnbXOhGSwRz4jmmQ8IL7SHMF7Gq6YRuiEjPNHG74j1HOI7sXuZ4t6NZaD7xCLJe8YQ0WGInZtmhb31mQJVVrFJQQcOjhD5224nopgj6OHbNaoQoIB4xeNv70pInYQ" />
+  </programme>
+  <programme start="20270103040000 +0000" stop="20270103050000 +0000" channel="TVCamara.br@SD">
+    <title>Marco Maciel, a Política do Diálogo</title>
+    <sub-title>Documentary</sub-title>
+    <desc>A história do pernambucano Marco Maciel que fez da política o objetivo maior de sua vida. Discreto, quase tímido, mas extremamente hábil como articulador e gestor público.</desc>
+    <icon src="https://iptv-epg.org/images/gLL6K_gE3VskZv26VQv1UHAQIPEXg7vdvfLUVa3nMZPTwxxSpOtwj0ZQUJkNbMQ5qp9I8pp58O4gfk8JbsA3X0xa9M_sqSd3C3RWtssiygrghMGo0ukn2X9bbC_EuYabAyuB7UW2z5cQJXOLNV-D" />
   </programme>
 </tv>
