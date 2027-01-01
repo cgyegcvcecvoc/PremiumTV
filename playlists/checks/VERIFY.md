@@ -1,8 +1,8 @@
 # Playlist and guide verification
 
-- **Generated:** 2027-01-01T03:48:25+00:00 UTC
+- **Generated:** 2027-01-01T03:57:54+00:00 UTC
 - **Playlists checked:** 184 (54304 entries)
-- **Playlists with problems:** 1
+- **Playlists with problems:** 0
 - **Playlists with guide-coverage notes:** 79
 - **Links published that the deep check called dead:** 0
 - **Category shelf files:** 227 (0 problem(s))
@@ -145,7 +145,7 @@
 | `playlists/countries/Paraguay.m3u` | 49 | Lifestyle, International, Music, News, South America, Entertainment, Business, Legislative, Documentary, Movies, Religious, Other | 0 | 0 | 1 | 0 | 46/46 (100.0%) | 5 (10.9%) |
 | `playlists/countries/Peru.m3u` | 181 | Sports, Lifestyle, International, South America, Music, News, Entertainment, Culture, Kids, Religious, Family, Series | 0 | 0 | 1 | 0 | 152/152 (100.0%) | 10 (6.6%) |
 | `playlists/countries/Philippines.m3u` | 14 | Sports, Lifestyle, International, Religious, News, Music | 0 | 0 | 1 | 0 | 13/13 (100.0%) | 3 (23.1%) |
-| `playlists/countries/Poland.m3u` | 135 | Sports, Lifestyle, Cartoons, International, Movies, Entertainment, Music, Documentary, Europe, News, Kids, Religious, United States, A&E Networks, Business, Comedy, Family, Other | 0 | 0 | 1 | 0 | no local guide | - |
+| `playlists/countries/Poland.m3u` | 135 | Sports, Lifestyle, Cartoons, International, Movies, Entertainment, Music, Documentary, Europe, News, Kids, Religious, United States, A&E Networks, Business, Comedy, Family, Other | 0 | 0 | 1 | 0 | 117/117 (100.0%) | 50 (42.7%) |
 | `playlists/countries/Portugal.m3u` | 79 | Sports, Lifestyle, Religious, International, Europe, Music, Movies, News, Kids, Legislative, Series, Other | 0 | 0 | 1 | 0 | 60/60 (100.0%) | 21 (35.0%) |
 | `playlists/countries/Puerto_Rico.m3u` | 33 | Sports, Lifestyle, NBC, Religious, International, North America, Music, Business, Entertainment, Other | 0 | 0 | 1 | 0 | 31/31 (100.0%) | 1 (3.2%) |
 | `playlists/countries/Qatar.m3u` | 46 | Sports, News, International, Business, Religious | 0 | 0 | 1 | 0 | 22/22 (100.0%) | 10 (45.5%) |
@@ -200,10 +200,7 @@
 
 ## Problems
 
-### `playlists/countries/Poland.m3u`
-
-- EPG/Poland.xml: invalid XML: mismatched tag: line 18224, column 6
-
+None: every playlist is canonical, in order, and free of links the deep check confirmed dead.
 
 ## Category shelf
 
