@@ -1,6 +1,6 @@
 name: Schedule guard
 
-# Safety net for the scrape schedule.
+# Safety net for the scrape schedule and the nightly deep check.
 #
 # GitHub does not guarantee that a `schedule:` cron starts on time. Measured on
 # this repository (2026-09-27 to 2026-09-29), every scheduled scrape started
@@ -12,10 +12,10 @@ name: Schedule guard
 # on completion of the other scheduled data workflows, and on a push to main,
 # then asks scripts/schedule_guard.py whether any slot that has already come
 # due is still uncovered in playlists/run-history.jsonl. If one is, it fires
-# the `scrape-now` repository_dispatch that scrape.yml already listens for,
-# labelled with the slot it is catching up on. It never scrapes or commits
-# anything itself, so there is still exactly one code path that publishes
-# playlists.
+# the `scrape-now` repository_dispatch that scrape.yml already listens for, or
+# the `deep-check-now` dispatch that link-check.yml listens for, labelled with
+# the slot it is catching up on. It never scrapes or commits anything itself,
+# so there is still exactly one code path that publishes playlists.
 #
 # Issue #209: GitHub throttled the old 20-minute cron so hard that the guard
 # could go 1h30m without a run while a slot waited, and a dropped `schedule:`
@@ -38,11 +38,13 @@ name: Schedule guard
 # checked run within 45 minutes of a slot also counts as covering it, so a manual
 # re-scrape next to a slot is not immediately repeated.
 #
-# Coverage is time-bounded. A run covers a slot only if it started within 90
-# minutes of the slot (or within 45 minutes on freshness), and a slot more than
-# six hours old is reported as "missed" instead of being dispatched. The old 24
-# hour rule counted the 2026-12-10 8:17 PM run - started 14h 09m late - as
-# covering a slot it never covered. See docs/SCHEDULE-GUARD-2026-12-10.md.
+# Coverage is time-bounded. A scrape run covers a slot only if it started within
+# 90 minutes of the slot (or within 45 minutes on freshness). A deep check
+# covers the nightly slot when it starts up to 4 hours before it or within 20
+# hours after it, so consecutive nights never overlap. A catch-up dispatched by
+# this guard covers the slot it names however late it runs. The old 24 hour rule
+# counted the 2026-12-10 8:17 PM run - started 14h 09m late - as covering a slot
+# it never covered. See docs/SCHEDULE-GUARD-2026-12-10.md.
 #
 # A scheduled cycle must be able to dispatch. `inputs.*` is empty on a schedule
 # event, so the step derives the mode from github.event_name: schedule means

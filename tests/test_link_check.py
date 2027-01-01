@@ -522,6 +522,34 @@ class LinkCheckTest(unittest.TestCase):
         self.assertNotIn("Bermuda.m3u", readme.read_text(encoding="utf-8"))
         self.assertIn("Total countries: **0**", readme.read_text(encoding="utf-8"))
 
+    def test_country_playlist_is_pruned_even_when_over_the_remove_ratio(self):
+        # A country file is a mirror of PremiumTV.m3u: it must not keep
+        # confirmed-dead links just because they are a large share of a small
+        # file, or strict verification fails on dead URLs the main list dropped.
+        countries_dir = self.out / "countries"
+        countries_dir.mkdir(parents=True, exist_ok=True)
+        main_path = self.out / "PremiumTV.m3u"
+        main_lines = ["#EXTM3U"]
+        for idx in range(5):
+            main_lines += [f"#EXTINF:-1,Alive {idx}", f"{self.base}/direct.ts"]
+        main_path.write_text("\n".join(main_lines) + "\n", encoding="utf-8")
+        cameroon = countries_dir / "Cameroon.m3u"
+        lines = ["#EXTM3U", "# Cameroon working channels (11)"]
+        for idx in range(7):
+            lines += [f"#EXTINF:-1,Alive {idx}", f"{self.base}/direct.ts"]
+        for idx in range(4):
+            lines += [f"#EXTINF:-1,Dead {idx}", f"{self.base}/gone.m3u8"]
+        cameroon.write_text("\n".join(lines) + "\n", encoding="utf-8")
+        loaded = link_check.load_playlists([main_path, cameroon])
+        results, _ = link_check.run_checks(loaded, 8, 4, 5.0, 0, True)
+        patch = link_check.patch_playlists(loaded, results, 0.5, 0.35, dry_run=False)
+        self.assertFalse(patch["aborted"])
+        self.assertEqual(patch["skipped_files"], [])
+        text = cameroon.read_text(encoding="utf-8")
+        self.assertNotIn("gone.m3u8", text)
+        self.assertEqual(text.count("direct.ts"), 7)
+        self.assertIn("working channels (7)", text)
+
     # -- reports ---------------------------------------------------------- #
     def test_main_writes_reports_and_edit_log(self):
         path = self.write_playlist()

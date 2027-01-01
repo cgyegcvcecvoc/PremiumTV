@@ -323,6 +323,32 @@ def pool_offline_fixtures(published_text: str, patterns=None) -> list[dict]:
     return fixtures
 
 
+def merge_offline_fixtures(offline: list[dict] | None,
+                           existing: dict | None) -> list[dict]:
+    """Keep prior offline games when the gate report stops naming them.
+
+    A gate report lists only the fixtures present in the playlist when the gate
+    runs. After a gate run has removed the entries of a refused fixture, a later
+    deep-check rerun sees a cleaned playlist and reports no refused fixtures;
+    without carrying the prior offline games forward the apps' offline rows
+    vanish. The carried games still expire through ``offline_first_seen_utc``.
+    """
+    merged = [dict(item) for item in (offline or []) if isinstance(item, dict)]
+    seen = {item.get("key") for item in merged if item.get("key")}
+    if not isinstance(existing, dict):
+        return merged
+    fields = ("sport", "league", "home", "away", "title", "key", "offline")
+    for game in existing.get("games") or []:
+        if not isinstance(game, dict) or not game.get("offline"):
+            continue
+        key = game.get("key")
+        if not key or key in seen:
+            continue
+        seen.add(key)
+        merged.append({name: game.get(name) for name in fields if name in game})
+    return merged
+
+
 def _parse_utc(value: str | None) -> datetime | None:
     if not value:
         return None
@@ -448,7 +474,8 @@ def main(argv: list[str] | None = None) -> int:
     # the current gate report is trusted: the pre-gate pool holds events from
     # older scrapes, and recovering from it put finished games back on the tab.
     published = source.resolve() == PLAYLIST.resolve()
-    offline = offline_fixtures(Path(args.gate_report)) if published else []
+    offline = (merge_offline_fixtures(offline_fixtures(Path(args.gate_report)), existing)
+               if published else [])
     document = build_document(text, existing, offline)
     wanted = render(document)
     current = out.read_text(encoding="utf-8") if out.is_file() else None

@@ -130,6 +130,14 @@ class DecisionTest(GateCase):
             run("r-old", "2026-12-10T20:00:00Z"),
         )
         self.assertEqual(self.check(), gate.REFUSED)
+
+    def test_a_fresh_deep_check_run_does_not_open_the_scrape_gate(self):
+        # Deep check entries share run-history.jsonl but never run this gate.
+        self.writes(
+            run("deep-now", NOW, status="success", run_type="deep_check"),
+            run("r-old", "2026-12-10T20:00:00Z"),
+        )
+        self.assertEqual(self.check(), gate.REFUSED)
         result = gate.assess(self.history, self.report, now=at(NOW))
         self.assertFalse(result["ok"])
         self.assertEqual(result["run"]["run_id"], "r-old")
