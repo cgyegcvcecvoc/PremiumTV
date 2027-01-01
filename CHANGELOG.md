@@ -10,6 +10,12 @@ This GitHub file is the short index. The detailed Doc and the append-only [`play
 > [Atom feed](https://cgyegcvcecvoc.github.io/PremiumTV/data/feed.xml) show it.
 > If the site does not show a change, the generator was not re-run.
 
+## 2026-12-31 — Version 1.1.51: FMHY live TV sources
+
+- **FMHY live-TV/sports pass.** Audited every entry in FMHY's Live TV and Live Sports sections (`docs/video.md` at commit `100259d`) plus the related entries named in the pass. Wrote `docs/SOURCE-HUNT-2026-12-31.md` with a live/dead/guide-only verdict for each entry, added the reachable pages (and the confirmed DaddyLive and Matchora embed pages) to `playlists/embed-candidates.json` with `"status": "candidate"`, and imported no playlist before a direct stream URL was confirmed.
+- **Optional source feeds.** Added optional `url_env` sources for the confirmed Live24 sports M3U and the confirmed DaddyLive and Matchora embed providers — `live24-feed` (`LIVE24_M3U_URL`), `daddylive-feed` (`DADDYLIVE_M3U_URL`) and `matchora-feed` (`MATCHORA_M3U_URL`) — and wired all three secrets in `.github/workflows/scrape.yml`. Until a secret is set they report `not_configured`.
+- **Rebuild and release plumbing.** Appended the guide-build trigger to `playlists/logs/run-epg-build.txt`, ran the scraper, playlists rebuild, strict verification, status counts and site data; VERSION 1.1.50 → 1.1.51 (`versionCode 101510000`) with short release notes and synchronized Android, macOS and iOS build targets; publication remains a separate workflow step.
+
 ## 2026-12-31 — Version 1.1.50: Dead-first link triage
 
 - **Order B link hygiene.** Applied the canonical playlist order, category shelves and triage decisions; removed confirmed-dead player links, restored verified channels, and retained inconclusive links with their retry evidence.
