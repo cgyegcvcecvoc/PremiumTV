@@ -1,54 +1,33 @@
 {
   "schema": 1,
-  "generated_utc": "2027-01-01T14:53:40Z",
-  "entries": 14,
-  "fixtures": 11,
+  "generated_utc": "2027-01-01T15:32:41Z",
+  "entries": 10,
+  "fixtures": 10,
   "non_fixture_entries": 0,
   "non_fixture_working": 0,
   "non_fixture_dropped": 0,
-  "working_entries": 10,
-  "published_entries": 10,
-  "published_fixtures": 10,
+  "working_entries": 9,
+  "published_entries": 9,
+  "published_fixtures": 9,
   "refused_fixtures": 1,
-  "dropped_entries": 4,
+  "dropped_entries": 1,
   "dropped_403": 0,
-  "dropped_404": 4,
+  "dropped_404": 0,
   "dropped_other": 0,
-  "dropped_retired": 0,
+  "dropped_retired": 1,
   "status_counts": {
-    "offline": 4,
-    "working": 10
+    "dead": 1,
+    "working": 9
   },
   "refused": [
     {
-      "key": "soccer|adelaideunited|aucklandfc",
-      "title": "Auckland FC vs. Adelaide United",
-      "sport": "Soccer",
+      "key": "nbabasketball|losangeleslakers|neworleanspelicans",
+      "title": "New Orleans Pelicans vs. Los Angeles Lakers",
+      "sport": "NBA Basketball",
       "entries": 1
     }
   ],
   "fixtures_detail": [
-    {
-      "key": "soccer|adelaideunited|aucklandfc",
-      "title": "Auckland FC vs. Adelaide United",
-      "sport": "Soccer",
-      "entries": 1,
-      "working": 0,
-      "refused": true,
-      "feeds": [
-        {
-          "name": "[Australia A-League] Auckland FC vs Adelaide United (FAWA)",
-          "url": "http://193.47.62.50/hls/SSSS.m3u8",
-          "sha256": "3c348a27b9d8195051a11d6950227067d717d76a94c76dc0b3273f67a3cb4476",
-          "status": "offline",
-          "outcome": "dropped_404",
-          "http_status": 404,
-          "reason": "HTTP 404",
-          "segment_ok": null,
-          "kind": ""
-        }
-      ]
-    },
     {
       "key": "hockeyworldcupu20|canadau20|czechrepublicu20",
       "title": "Czech Republic U20 vs. Canada U20",
@@ -61,27 +40,6 @@
           "name": "[Hockey World Cup U20] Czech Republic U20 vs Canada U20 2 (FAWA)",
           "url": "https://live-ng.kinescopecdn.net/6fc6ec88-623c-4de9-b11b-38fe7999a94f/master.m3u8",
           "sha256": "610e102e1c3de3fb7294857f1a249af765d966c26d674ea92ea98e453368e12c",
-          "status": "working",
-          "outcome": "working",
-          "http_status": 200,
-          "reason": "hls, segment ok (65536 bytes)",
-          "segment_ok": true,
-          "kind": "hls-variant (2225 kbps)"
-        }
-      ]
-    },
-    {
-      "key": "hockeyworldcupu20|finlandu20|slovakiau20",
-      "title": "Finland U20 vs. Slovakia U20",
-      "sport": "Hockey World Cup U20",
-      "entries": 1,
-      "working": 1,
-      "refused": false,
-      "feeds": [
-        {
-          "name": "[Hockey World Cup U20] Finland U20 vs Slovakia U20 2 (FAWA)",
-          "url": "https://live-ng.kinescopecdn.net/6b17a5ab-d9a2-4884-a177-50ccb93f7eac/master.m3u8",
-          "sha256": "5a6d8592989c4120ff5227729c47e918ca7428f5b17df2008afa47d4f2bec35c",
           "status": "working",
           "outcome": "working",
           "http_status": 200,
@@ -113,6 +71,27 @@
       ]
     },
     {
+      "key": "nbabasketball|losangeleslakers|neworleanspelicans",
+      "title": "New Orleans Pelicans vs. Los Angeles Lakers",
+      "sport": "NBA Basketball",
+      "entries": 1,
+      "working": 0,
+      "refused": true,
+      "feeds": [
+        {
+          "name": "[NBA Basketball] New Orleans Pelicans vs Los Angeles Lakers 2 (FAWA)",
+          "url": "https://live-ng.kinescopecdn.net/fd34effa-a798-4943-861e-631b6c241e3d/master.m3u8",
+          "sha256": "2119adc791dece10a60da99b27de7cae979399dc453cbab9250134988b988b78",
+          "status": "dead",
+          "outcome": "dropped_retired",
+          "http_status": 0,
+          "reason": "retired after a previous dead probe",
+          "segment_ok": null,
+          "kind": "retired"
+        }
+      ]
+    },
+    {
       "key": "nbabasketball|miamiheat|oklahomacitythunder",
       "title": "Oklahoma City Thunder vs. Miami Heat",
       "sport": "NBA Basketball",
@@ -137,21 +116,10 @@
       "key": "nbabasketball|newyorkknicks|phoenixsuns",
       "title": "Phoenix Suns vs. New York Knicks",
       "sport": "NBA Basketball",
-      "entries": 3,
+      "entries": 1,
       "working": 1,
       "refused": false,
       "feeds": [
-        {
-          "name": "[NBA Basketball] Phoenix Suns vs New York Knicks 1 (FAWA)",
-          "url": "http://193.47.62.41/hls/OPPPA.m3u8",
-          "sha256": "4e6eba69b4a1d516f6d7979119311afd1d4d0c5def0cff3bdd6a3a6a0252b363",
-          "status": "offline",
-          "outcome": "dropped_404",
-          "http_status": 404,
-          "reason": "HTTP 404",
-          "segment_ok": null,
-          "kind": ""
-        },
         {
           "name": "[NBA Basketball] Phoenix Suns vs New York Knicks 2 (FAWA)",
           "url": "https://live-ng.kinescopecdn.net/418ed5ea-bca2-4a53-9865-82371d2007dc/master.m3u8",
@@ -162,17 +130,6 @@
           "reason": "hls, segment ok (62299 bytes)",
           "segment_ok": true,
           "kind": "hls-variant (2225 kbps)"
-        },
-        {
-          "name": "[NBA] Phoenix Suns vs New York Knicks (iSTRMEAST)",
-          "url": "https://chatgpt.hereisman.net/playlist/63816/load-playlist",
-          "sha256": "6c640ade11186115fe548c1bcc6655f8cf02aaa20d62eeb2fb3079cfe98116c8",
-          "status": "offline",
-          "outcome": "dropped_404",
-          "http_status": 404,
-          "reason": "HTTP 404",
-          "segment_ok": null,
-          "kind": ""
         }
       ]
     },
@@ -198,38 +155,6 @@
       ]
     },
     {
-      "key": "nhlhockey|dallasstars|newyorkrangers",
-      "title": "Dallas Stars vs. New York Rangers",
-      "sport": "NHL Hockey",
-      "entries": 2,
-      "working": 1,
-      "refused": false,
-      "feeds": [
-        {
-          "name": "[NHL] Dallas Stars vs New York Rangers (iSTRMEAST)",
-          "url": "https://chatgpt.hereisman.net/playlist/63815/load-playlist",
-          "sha256": "c09aeee0fa1534d3016996e0f2c2a7c6ce48c13113a3eb3d0e3d8e63fc4f26fd",
-          "status": "offline",
-          "outcome": "dropped_404",
-          "http_status": 404,
-          "reason": "HTTP 404",
-          "segment_ok": null,
-          "kind": ""
-        },
-        {
-          "name": "[NHL Hockey] Dallas Stars vs New York Rangers (FAWA)",
-          "url": "https://live-ng.kinescopecdn.net/59e63d33-215a-45e9-8533-ade96053086c/master.m3u8",
-          "sha256": "b6de7b8fb3179dc6ac8b6ad6942eb932abfed761b0e144a044d089660e9b7c76",
-          "status": "working",
-          "outcome": "working",
-          "http_status": 200,
-          "reason": "hls, segment ok (65536 bytes)",
-          "segment_ok": true,
-          "kind": "hls-variant (2225 kbps)"
-        }
-      ]
-    },
-    {
       "key": "nhlhockey|calgaryflames|winnipegjets",
       "title": "Calgary Flames vs. Winnipeg Jets",
       "sport": "NHL Hockey",
@@ -245,6 +170,27 @@
           "outcome": "working",
           "http_status": 200,
           "reason": "hls, segment ok (62299 bytes)",
+          "segment_ok": true,
+          "kind": "hls-variant (2225 kbps)"
+        }
+      ]
+    },
+    {
+      "key": "nhlhockey|dallasstars|newyorkrangers",
+      "title": "Dallas Stars vs. New York Rangers",
+      "sport": "NHL Hockey",
+      "entries": 1,
+      "working": 1,
+      "refused": false,
+      "feeds": [
+        {
+          "name": "[NHL Hockey] Dallas Stars vs New York Rangers (FAWA)",
+          "url": "https://live-ng.kinescopecdn.net/59e63d33-215a-45e9-8533-ade96053086c/master.m3u8",
+          "sha256": "b6de7b8fb3179dc6ac8b6ad6942eb932abfed761b0e144a044d089660e9b7c76",
+          "status": "working",
+          "outcome": "working",
+          "http_status": 200,
+          "reason": "hls, segment ok (65536 bytes)",
           "segment_ok": true,
           "kind": "hls-variant (2225 kbps)"
         }
@@ -295,31 +241,12 @@
   ],
   "singleton_feeds": [],
   "dropped_event_url_sha256": [
-    "3c348a27b9d8195051a11d6950227067d717d76a94c76dc0b3273f67a3cb4476",
-    "4e6eba69b4a1d516f6d7979119311afd1d4d0c5def0cff3bdd6a3a6a0252b363",
-    "6c640ade11186115fe548c1bcc6655f8cf02aaa20d62eeb2fb3079cfe98116c8",
-    "c09aeee0fa1534d3016996e0f2c2a7c6ce48c13113a3eb3d0e3d8e63fc4f26fd"
+    "2119adc791dece10a60da99b27de7cae979399dc453cbab9250134988b988b78"
   ],
-  "retired_event_url_sha256": [],
-  "newly_retired_event_url_sha256": [
-    "3c348a27b9d8195051a11d6950227067d717d76a94c76dc0b3273f67a3cb4476",
-    "4e6eba69b4a1d516f6d7979119311afd1d4d0c5def0cff3bdd6a3a6a0252b363",
-    "6c640ade11186115fe548c1bcc6655f8cf02aaa20d62eeb2fb3079cfe98116c8",
-    "c09aeee0fa1534d3016996e0f2c2a7c6ce48c13113a3eb3d0e3d8e63fc4f26fd"
+  "retired_event_url_sha256": [
+    "2119adc791dece10a60da99b27de7cae979399dc453cbab9250134988b988b78"
   ],
-  "playlist_entries": 24336,
-  "playlist": "playlists/PremiumTV.m3u",
-  "applied": true,
-  "derived": [
-    {
-      "file": "playlists/countries/USA.m3u",
-      "removed": 4,
-      "entries": 5770
-    },
-    {
-      "file": "playlists/live/USA.m3u",
-      "removed": 4,
-      "entries": 5770
-    }
-  ]
+  "newly_retired_event_url_sha256": [],
+  "playlist": "/home/runner/work/PremiumTV/PremiumTV/playlists/PremiumTV.m3u",
+  "applied": true
 }

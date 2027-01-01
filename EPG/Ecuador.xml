@@ -12,10 +12,6 @@
     <display-name>El Sol Network TV</display-name>
     <icon src="https://i.imgur.com/TIH3zlP.png" />
   </channel>
-  <channel id="InfinitaTV.ec@SD">
-    <display-name>Infinita TV (1080p)</display-name>
-    <icon src="https://i.imgur.com/1nHxdkR.png" />
-  </channel>
   <channel id="LaPerlaRadioTV.ec@SD">
     <display-name>La Perla Radio TV (720p) [Not 24/7]</display-name>
     <icon src="https://i.imgur.com/8wDMgmB.jpg" />
@@ -138,10 +134,6 @@
     <display-name>Oromar TV+ (720p)</display-name>
     <display-name>Oromar TV+ (Backup 1)</display-name>
     <icon src="https://oromartv.com/images/OTV400.png" />
-  </channel>
-  <channel id="PlanetaChannel.ec@SD">
-    <display-name>Planeta Channel [Not 24/7]</display-name>
-    <icon src="https://i.imgur.com/XyBKaXI.png" />
   </channel>
   <channel id="PuruwaTV.ec@SD">
     <display-name>Puruwa TV (1080p)</display-name>
@@ -275,10 +267,6 @@
     <display-name>TV Legislativa (1080p) [Not 24/7]</display-name>
     <icon src="https://i.imgur.com/3Y6Lp5l.png" />
   </channel>
-  <programme start="20270101080000 +0000" stop="20270101090000 +0000" channel="EcuadorTV.ec@SD">
-    <title>La oveja eléctrica</title>
-    <category lang="es">default</category>
-  </programme>
   <programme start="20270101090000 +0000" stop="20270101100000 +0000" channel="EcuadorTV.ec@SD">
     <title>Dr. 7</title>
     <category lang="es">Educational</category>
@@ -536,6 +524,10 @@
     <title>Colores de América Latina</title>
     <category lang="es">default</category>
   </programme>
+  <programme start="20270103153000 +0000" stop="20270103160000 +0000" channel="EcuadorTV.ec@SD">
+    <title>Calles con historia</title>
+    <category lang="es">default</category>
+  </programme>
   <programme start="20270101074500 +0000" stop="20270101100000 +0000" channel="Ecuavisa.ec@Quito">
     <title>El combo amarillo</title>
     <category lang="es">default</category>
@@ -706,6 +698,10 @@
   </programme>
   <programme start="20270103143000 +0000" stop="20270103153000 +0000" channel="Ecuavisa.ec@Quito">
     <title>Panorama internacional</title>
+    <category lang="es">default</category>
+  </programme>
+  <programme start="20270103153000 +0000" stop="20270103163000 +0000" channel="Ecuavisa.ec@Quito">
+    <title>Vistazo al 2026</title>
     <category lang="es">default</category>
   </programme>
   <programme start="20270101074500 +0000" stop="20270101100000 +0000" channel="Ecuavisa.ec@Guayaquil">
@@ -880,8 +876,8 @@
     <title>Panorama internacional</title>
     <category lang="es">default</category>
   </programme>
-  <programme start="20270101080000 +0000" stop="20270101090000 +0000" channel="RTS.ec@SD">
-    <title>Ecuador multicolor</title>
+  <programme start="20270103153000 +0000" stop="20270103163000 +0000" channel="Ecuavisa.ec@Guayaquil">
+    <title>Vistazo al 2026</title>
     <category lang="es">default</category>
   </programme>
   <programme start="20270101090000 +0000" stop="20270101100000 +0000" channel="RTS.ec@SD">
@@ -1126,6 +1122,14 @@
       <value>TVY</value>
     </rating>
   </programme>
+  <programme start="20270103150000 +0000" stop="20270103170000 +0000" channel="RTS.ec@SD">
+    <title>Reto 4 elementos: Naturaleza extrema</title>
+    <category lang="es">Action/Adventure</category>
+    <rating system="MPAA">TV14
+    
+      <value>TV14</value>
+    </rating>
+  </programme>
   <programme start="20270101050000 +0000" stop="20270101103000 +0000" channel="Gamavision.ec@SD">
     <title>Programación reprise</title>
     <category lang="es">default</category>
@@ -1294,13 +1298,9 @@
       <value>TVG</value>
     </rating>
   </programme>
-  <programme start="20270101084500 +0000" stop="20270101091500 +0000" channel="Teleamazonas.ec@Quito">
-    <title>El Chapulín Colorado</title>
-    <category lang="es">Children</category>
-    <rating system="MPAA">TVPG
-    
-      <value>TVPG</value>
-    </rating>
+  <programme start="20270103153000 +0000" stop="20270103163000 +0000" channel="Gamavision.ec@SD">
+    <title>Educa</title>
+    <category lang="es">default</category>
   </programme>
   <programme start="20270101091500 +0000" stop="20270101100000 +0000" channel="Teleamazonas.ec@Quito">
     <title>El Chavo del 8</title>
@@ -1522,6 +1522,18 @@
     <title>Tventas</title>
     <category lang="es">default</category>
   </programme>
+  <programme start="20270103150000 +0000" stop="20270103153000 +0000" channel="Teleamazonas.ec@Quito">
+    <title>Salud 360</title>
+    <category lang="es">default</category>
+  </programme>
+  <programme start="20270103153000 +0000" stop="20270103173000 +0000" channel="Teleamazonas.ec@Quito">
+    <title>Yo soy Betty, la fea</title>
+    <category lang="es">Soap Opera</category>
+    <rating system="MPAA">TV14
+    
+      <value>TV14</value>
+    </rating>
+  </programme>
   <programme start="20270101040000 +0000" stop="20270101110000 +0000" channel="RTU.ec@SD">
     <title>Producción independiente</title>
     <category lang="es">default</category>
@@ -1591,6 +1603,10 @@
     <category lang="es">default</category>
   </programme>
   <programme start="20270103110000 +0000" stop="20270103150000 +0000" channel="RTU.ec@SD">
+    <title>Producción independiente</title>
+    <category lang="es">default</category>
+  </programme>
+  <programme start="20270103150000 +0000" stop="20270103190000 +0000" channel="RTU.ec@SD">
     <title>Producción independiente</title>
     <category lang="es">default</category>
   </programme>

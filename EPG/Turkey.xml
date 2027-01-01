@@ -57,7 +57,6 @@
     <display-name>Cartoon Network (Turkiye) (1080p)</display-name>
     <display-name>TR - Cartoon Network</display-name>
     <display-name>CartoonNetwork.tr</display-name>
-    <display-name>Cartoon Network (Turkiye) (Backup 1)</display-name>
     <icon src="https://iptv-epg.org/images/cxS9fX0weR3v2arZ02DJOejxT6JUINstDbBa1hcw36Unj-Ie4eX0AgHghEmTuBiLKn57eUrLQ4HnuxgS6SxOr1TSg2PXR2GpNciikPQ7vlTwxmKICbZc" />
   </channel>
   <channel id="SpacetoonTurkey.tr@SD">
@@ -329,8 +328,8 @@
     <display-name>Ton TV (720p) [Not 24/7]</display-name>
     <icon src="https://i.imgur.com/f0Soeob.png" />
   </channel>
-  <channel id="TRT1.tr@SD">
-    <display-name>TRT 1 (1080p)</display-name>
+  <channel id="TRT1.tr@HD">
+    <display-name>TRT 1 (1440p)</display-name>
     <display-name>TRT 1 HD</display-name>
     <display-name>444112</display-name>
     <display-name>TR - TRT1</display-name>
@@ -346,6 +345,14 @@
     <display-name>TRT2.tr</display-name>
     <display-name>TRT 2 (Backup 1)</display-name>
     <icon src="https://epg.pw/media/images/epg/2025/07/08/20250708021803118759_29.png" />
+  </channel>
+  <channel id="TRTAvaz.tr@SD">
+    <display-name>TRT Avaz</display-name>
+    <display-name>TRT Avaz [TR]</display-name>
+    <display-name>580985</display-name>
+    <display-name>TR - TRT AVAZ</display-name>
+    <display-name>TRTAVAZ.tr</display-name>
+    <icon src="https://epg.pw/media/images/epg/2026/11/10/20261110030022331008_21.png" />
   </channel>
   <channel id="TRTDiyanetCocuk.tr@SD">
     <display-name>TRT Diyanet Cocuk</display-name>
@@ -493,6 +500,10 @@
     <display-name>TR - Flash Haber TV</display-name>
     <display-name>FlashHaberTV.tr</display-name>
     <icon src="https://iptv-epg.org/images/Ookj9wVl4_Y14qXZeuVbfjpCL-Dsktn3bg8P-wXUvrKHBlzEa-nqJV3XP5BO4C-p1OxR6DqfQGw3DcYVgXxjVN1hFB-Q9itRcj8zI4dvg-J8Ec96cg" />
+  </channel>
+  <channel id="GuneydoguTV.tr@SD">
+    <display-name>Guneydogu TV (720p)</display-name>
+    <icon src="https://i.imgur.com/JT5pp3Y.png" />
   </channel>
   <channel id="HaberGlobal.tr@SD">
     <display-name>Haber Global (720p) [Not 24/7]</display-name>
@@ -818,13 +829,6 @@
     <display-name>TRT EBA (720p)</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/TRT_EBA_TV_logo.svg/960px-TRT_EBA_TV_logo.svg.png" />
   </channel>
-  <programme start="20270101070000 +0000" stop="20270101090000 +0000" channel="ASpor.tr@SD">
-    <title>Transfer Raporu</title>
-    <date>20270101</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
   <programme start="20270101090000 +0000" stop="20270101100000 +0000" channel="ASpor.tr@SD">
     <title>Avrupa'da Türk Takımları</title>
     <date>20270101</date>
@@ -981,6 +985,11 @@
   <programme start="20270103120000 +0000" stop="20270103150000 +0000" channel="ASpor.tr@SD">
     <title>Spor Gündemi</title>
     <desc>Süper Lig ve Avrupa liglerinden sıcak gelişmeler, kulüplerden son dakika haberleri, transfer kulisleri ve günün öne çıkan manşetleri canlı bağlantılarla Spor Gündemi'nde ekrana geliyor.</desc>
+    <category lang="tr">Haber</category>
+  </programme>
+  <programme start="20270103150000 +0000" stop="20270103160000 +0000" channel="ASpor.tr@SD">
+    <title>Ana Haber</title>
+    <desc>Spor dünyasında yaşanan tüm gelişmeler Ana Haber'de ekrana geliyor.</desc>
     <category lang="tr">Haber</category>
   </programme>
   <programme start="20270101084500 +0000" stop="20270101110000 +0000" channel="FBTV.tr@SD">
@@ -1474,19 +1483,12 @@
     <category lang="tr">Diğer</category>
     <icon src="https://iptv-epg.org/images/J9fQ36autZDy-eH9w81q1ZK1TTRpWzRIL5v7Coqb_QCCNBoJhR2slrwEzIx5fF4r_l4bktYWEOGW3qCRkL-Jg3yE8_kAgdDKNhdQiFOUNGSdfLvs8-nV_XW3w-Jdmbw6Nlgwug4fwb5b6QEQMGpaaTbNbR6jMTXJrxQDNiXHQtxf1XaW83ceAeEWu0X0bdWSVel2M-JZ" />
   </programme>
-  <programme start="20270101083000 +0000" stop="20270101090000 +0000" channel="TivibuSpor.tr@SD">
-    <title>Bir Günlüğüne Futbolcu Oldum</title>
-    <date>20270101</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270101090000 +0000" stop="20270101093000 +0000" channel="TivibuSpor.tr@SD">
-    <title>Nesine 2. Lig'de Atılan En iyi Goller</title>
-    <date>20270101</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20270103153000 +0000" stop="20270103160700 +0000" channel="FBTV.tr@SD">
+    <title>Söz Taraftarda</title>
+    <desc>Söz Taraftarda, Fenerbahçe taraftarının maçlara, gündeme ve kulübe dair düşüncelerini özgürce dile getirdiği bir programdır. Tribünlerin sesi ve taraftarın bakış açısı ekrana yansıtılır.</desc>
+    <category lang="tr">Spor</category>
+    <category lang="tr">Sports</category>
+    <icon src="https://iptv-epg.org/images/9PPxuiaBLWcKb92mt1Oi8TF90lf9-8ZKe_GdA5wGQWGxdWaszdCqTOxxXp5ueHAv31cKP8GZK2z3t14BdLqD5Su6g2ARkMWPsDH_XMe-uReG6_oolp3-kGuAEKtWZ0w_ha4CebWEQ8tdFaGp-9AkWOSevn0TeFdsa8M82DPA9MBmumYC6NEpocjAfFKPe1MWqyBu0Dmh" />
   </programme>
   <programme start="20270101093000 +0000" stop="20270101100000 +0000" channel="TivibuSpor.tr@SD">
     <title>Bir Günlüğüne Futbolcu Oldum</title>
@@ -2432,12 +2434,6 @@
     <category lang="tr">Sports</category>
     <icon src="https://iptv-epg.org/images/tfKHWVusLr-OicTeapJPccV6uxQglpYsT67tZ-SF5x3hWchMw1RAatUlarr91NDVlRr9jDnTSTor0BTM4FXJi51Y2NVFAFGaXkA8-vsJNmjUMf2SrITU-EoJUpduJ-tLJFEv8n0Om4SwAfLHDOqemTsYI01g-OLttO5dk6CuaDWqysIETuW5i6SLbUsivFWTSygKYSET" />
   </programme>
-  <programme start="20270101073300 +0000" stop="20270101092300 +0000" channel="DMAX.tr@SD">
-    <title>Kırsalda Yaşamak Zor</title>
-    <desc>Medeniyetten uzak evlerde yaşamak isteyen ailelerin işleri epey zor. Onları zorlu koşullara hazırlamak ve evlerini korumak için hayatta kalma uzmanlarından yardım alıyorlar.</desc>
-    <category lang="tr">Belgesel</category>
-    <episode-num system="onscreen">S5 E10</episode-num>
-  </programme>
   <programme start="20270101092300 +0000" stop="20270101101300 +0000" channel="DMAX.tr@SD">
     <title>Yaban Evler</title>
     <desc>Alaska'da belediye başkanı en yakın kasabadan 25 km uzakta bir dağ evi inşa ediyor. Dondurucu kış soğuğu ve projenin konumu ekibi zorluyor.</desc>
@@ -2925,10 +2921,17 @@
       <actor>Robert Mruczek</actor>
     </credits>
   </programme>
-  <programme start="20270101080000 +0000" stop="20270101093000 +0000" channel="CartoonNetwork.tr@SD">
-    <title>Scooby-Doo! ve Batman...</title>
-    <desc>Scooby Doo! ve Batman: Cesur ve Gözüpek - Scooby Doo! ve arkadaşları yeni bir kötü adamı yenmek için Batman ve diğer DC Comics süper kahramanlarıyla takım kurarlar.</desc>
-    <category lang="tr">Çocuk</category>
+  <programme start="20270103150000 +0000" stop="20270103152500 +0000" channel="DMAX.tr@SD">
+    <title>Ev Taşıma Operasyonu</title>
+    <desc>Evleri bir yerden diğerine taşıma konusunda uzman olan çılgın marangozlar, mühendisler ve kamyoncuların maceraları.</desc>
+    <category lang="tr">Belgesel</category>
+    <episode-num system="onscreen">S2 E3</episode-num>
+  </programme>
+  <programme start="20270103152500 +0000" stop="20270103163000 +0000" channel="DMAX.tr@SD">
+    <title>Gümrük Muhafaza Türkiye</title>
+    <desc>'Gümrük Muhafaza Türkiye', en ön saflarda görev yapan cesur ekiplerin nefes kesen operasyonlarını ekranlara getiriyor.</desc>
+    <category lang="tr">Belgesel</category>
+    <episode-num system="onscreen">S1 E77</episode-num>
   </programme>
   <programme start="20270101093000 +0000" stop="20270101094500 +0000" channel="CartoonNetwork.tr@SD">
     <title>Teen Titans Go!</title>
@@ -3647,6 +3650,11 @@
     <desc>Robin, Starfire, Cyborg, Beast Boy ve Raven; Teen Titans Go!'ya geri döndüler.</desc>
     <category lang="tr">Çocuk</category>
   </programme>
+  <programme start="20270103150000 +0000" stop="20270103160000 +0000" channel="CartoonNetwork.tr@SD">
+    <title>Tom ve Jerry Sherlock ...</title>
+    <desc>Tom ve Jerry Sherlock Holmes ile Tanışıyor-Bir düzenbaz,daha önce Londrada görülmemiş bir hırsızlıkla,üç kedinin pembe bir elması çalmasıyla başlayan mükemmel komplosunu planlar.</desc>
+    <category lang="tr">Çocuk</category>
+  </programme>
   <programme start="20270101080000 +0000" stop="20270101100000 +0000" channel="BeyazTV.tr@SD">
     <title>Nermin'in Enfes Mutfağı</title>
     <desc>Beyaz TV'de Nermin'in Enfes Mutfağı, Nermin Gül'ün sıcacık sunumuyla lezzet tutkunlarını mutfağa davet ediyor. Pratik tarifler, püf noktaları ve hem geleneksel hem modern lezzetlerle izleyicilere ilham veriyor, yemek yapmak keyifli ve kolay hale geliyor.</desc>
@@ -4344,6 +4352,25 @@
     <category lang="tr">Magazin</category>
     <icon src="https://iptv-epg.org/images/VHBkg5eN7QoUbV3351wn0BU9RIL2O4WYmiEo1vRad98dW2wtgnHQOe5F6dufqBoVyHEqzqS0P4hwR4HR7-AZc9Zb0zxUpA1iOgjGRCjE-lCIYUNvZeBSm99EwOiDAZTGuQYXM3lT8q-mxXa9W8lBIbx_5Qo-KM4046kWIx6cfCIVtw5Jw44Vf2Uis5n8jLjTgGVR5LdP" />
   </programme>
+  <programme start="20270103153000 +0000" stop="20270103163000 +0000" channel="BeyazTV.tr@SD">
+    <title>Kurtlar Vadisi Pusu</title>
+    <desc>Kurtlar Vadisi Pusu, Polat Alemdar ve ekibinin Türkiye'nin güvenliğini tehdit eden güç odaklarına karşı verdiği mücadeleyi konu alır. Devletin derin yapıları, uluslararası örgütler ve çıkar çatışmaları hikâyeyi şekillendirir. Aksiyon, ihanet ve sadakat temaları dizinin dramatik yapısını güçlendirir.</desc>
+    <category lang="tr">Dizi</category>
+    <credits>Raci Sasmaz
+    
+      <actor>Necati Sasmaz</actor>
+      <actor>Erhan Ufak</actor>
+      <actor>Cahit Kayaoglu</actor>
+      <actor>Adnan Erdogan</actor>
+      <actor>Serpil Tamur</actor>
+      <actor>Emin Olcay</actor>
+      <actor>Kenan Çoban</actor>
+      <actor>Umut Tabak</actor>
+      <actor>Görkem Sevindik</actor>
+      <producer>Raci Sasmaz</producer>
+    </credits>
+    <icon src="https://iptv-epg.org/images/mFU6Iw-Z-QyMMTy2Vq4ox-tbfaiC3V8hMy5IZ1iIhg4RhaT8Kh0HaDcgAhoW46QbbyKbmnhcFeCYJBl5Oyjn7G4vF9ew925jWliY_6wC-l0YQnicgUfLSeqeJyX0w-BQWi_XIXsDB9QXW_AcEhzo07X3jFqd18CZkVr5r9DQqS4ahJKMtZvKcc2GqWgD45l1ufbW_gDm" />
+  </programme>
   <programme start="20270101074000 +0000" stop="20270101101000 +0000" channel="EuroD.tr@SD">
     <title>Gelinim Mutfakta</title>
     <desc>Gelinim Mutfakta Kanal D ekranlarında yayınlanan ve gelinler ile kayınvalideleri aynı mutfakta buluşturan keyifli bir yarışma programıdır. Gelinler gün boyunca en lezzetli yemekleri hazırlamak için büyük bir özen gösterirken, kayınvalideler tadım yaparak puanlarını verir. Yemeklerin kime ait olduğu bilinmediği için puanlama tamamen lezzete göre yapılır. Günlük rekabet haftanın sonunda büyük bir he</desc>
@@ -4547,6 +4574,14 @@
   <programme start="20270103133000 +0000" stop="20270103150000 +0000" channel="EuroD.tr@SD">
     <title>Konuştukça</title>
     <desc>Alanında uzman konukların ağırlandığı bu yaşam programında, sağlıklı ve bilinçli bir yaşam için merak edilen konular kapsamlı şekilde ele alınıyor. Sağlık, estetik, psikoloji, beslenme ve kişisel bakım gibi günlük hayatı doğrudan etkileyen başlıklar, bilimsel veriler ve güncel bilgiler ışığında değerlendiriliyor. Uzman görüşleriyle doğru bilinen yanlışlara açıklık getirilirken, izleyicilerin kafas</desc>
+    <date>20270103</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270103150000 +0000" stop="20270103174000 +0000" channel="EuroD.tr@SD">
+    <title>Magazin D Pazar</title>
+    <desc>Hafta sonu magazin gündeminin nabzını tutan program, ünlülerin hayatlarına dair özel detaylar, etkinliklerden renkli görüntüler ve sürpriz röportajları izleyiciyle buluşturuyor. Kamera arkası ve kulis görüntüleriyle desteklenen içerik, eğlenceli ve akıcı sunumuyla hafta sonuna keyifli bir başlangıç sağlıyor. Magazin D Pazar, güncel olayları ve ünlülerin dünyasını izleyicilere hem bilgilendirici he</desc>
     <date>20270103</date>
     <audio>
       <stereo>stereo</stereo>
@@ -4760,14 +4795,6 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20270101061500 +0000" stop="20270101090000 +0000" channel="ShowTurk.tr@SD">
-    <title>Kızılcık Şerbeti</title>
-    <desc>İyi eğitimli, realist ve modern bir kadın olan Kıvılcım, eşinden boşandıktan sonra iki kızını kendi değerleriyle, güçlü ve bağımsız bireyler olarak yetiştirmeye çalışır. Küçük kızı Çimen liseye devam ederken, büyük kızı Doğa üniversitenin ilk yılında ani bir kararla evlenir. Kıvılcım için asıl kırılma noktası, kızının kocasının ailesiyle tanıştığında başlar. Çünkü bu aile, onun yaşam tarzından, ha</desc>
-    <date>20270101</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
   <programme start="20270101090000 +0000" stop="20270101110000 +0000" channel="ShowTurk.tr@SD">
     <title>Aile</title>
     <desc>Show TV'nin Ay Yapım imzalı dizisi 'Aile'nin yeni sezonu bu akşam başlıyor. Heyecanlı bekleyiş sürerken yeni sezonun ilk bölümünden dikkat çeken bir sahne yayınlandı. Aslan ve Cihan'ın karşı karşıya geldiği sahne ikili arasında yaşanacak savaşın ilk sinyallerini veriyor. Show TV'de ilk sezonuyla ekrana damga vuran Ay Yapım'ın dizisi Aile'de Soykanlar içinde büyük bir savaş başlıyor. Soykan ailesin</desc>
@@ -4976,20 +5003,13 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20270101080000 +0000" stop="20270101093000 +0000" channel="ShowTV.tr@SD">
-    <title>Menekşe</title>
-    <desc>Çocukluk yıllarında başlayan ve yıllar boyunca izlerini koruyan bir sevdanın merkezinde yer alan Menekşe ve Murat'ın tüm engellere rağmen aşkları için verdiği mücadele anlatılıyor.</desc>
-    <category lang="tr">Dizi</category>
-    <credits>Zeynep Serpil Bozkurt
-    
-      <director>Fulya Yavuzoğlu</director>
-      <director>Ece Tahtalıoğlu Pertez</director>
-      <actor>Güz Bozkurt</actor>
-      <actor>Batuhan Demir</actor>
-      <actor>Çağrı Baylan</actor>
-      <actor>İlayda Sumak</actor>
-      <actor>Zeynep Serpil Bozkurt</actor>
-    </credits>
+  <programme start="20270101091000 +0000" stop="20270101094000 +0000" channel="ShowTV.tr@SD">
+    <title>Kabaret bez granic 1 ┊ 2 – Kabaret Trzecia Strona Medalu 2</title>
+    <desc>Najpopularniejsi satyrycy prezentują premierowe skecze. Wystąpią kabarety: Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami obyczajowymi. A.: Kabaret Trzecia Strona Medalu. Polska, 2024, program rozrywkowy</desc>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
   <programme start="20270101094000 +0000" stop="20270101094500 +0000" channel="ShowTV.tr@SD">
     <title>Kabaret bez granic 1 ┊ 10 – Kabaret z Konopi 1</title>
@@ -5396,6 +5416,11 @@
       <producer>Faruk Turgut</producer>
     </credits>
   </programme>
+  <programme start="20270103152500 +0000" stop="20270103170000 +0000" channel="ShowTV.tr@SD">
+    <title>Show Ana Haber Hafta Sonu</title>
+    <desc>Türkiye'den ve dünyadan önemli gelişmeler ekrana taşınıyor. Ana Haber Bülteni'nde, canlı bağlantılar ve program konuklarıyla gündemdeki olayların analizi yapılıyor.</desc>
+    <category lang="tr">Haber</category>
+  </programme>
   <programme start="20270101084500 +0000" stop="20270101110000 +0000" channel="premiumtv.turkey.teve2">
     <title>Çocuklar Duymasın</title>
     <date>20270101</date>
@@ -5515,13 +5540,13 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20270101074500 +0000" stop="20270101100000 +0000" channel="TRT1.tr@SD">
+  <programme start="20270101074500 +0000" stop="20270101100000 +0000" channel="TRT1.tr@HD">
     <title>Alişan ile Hayata Gülümse</title>
     <desc>Alişan ile Hayata Gülümse programı, alanında uzman isimler, Yeşilçam ve sahnelerin birbirinden ünlü isimler ile yurdun dört bir yanından konukları ağırlıyor.Programda uzman isimler, sağlıkla ilgili merak edilenleri anlatıyor, önemli noktaların altını çiziyor. Yeşilçam'dan ve sahnelerden birbirinden ünlü isimler ile sıcak ve içten söyleşiler de programda izleyiciyle buluşuyor. Hatıralar, anekdotlar ve yaşanmış ilginç hikayeler ekranlara geliyor. Ayrıca yurdun dört bir yayınından farklı konu ve konuklar, ünlü şef Beyhan Budakçı’dan püf noktalarıyla pratik ve lezzetli yemek tarifleri Alişan ile Hayata Gülümse'de yer alıyor.</desc>
     <category lang="tr">Yaşam</category>
     <icon src="https://iptv-epg.org/images/dO9yKB6dCNsm1t6aeUIyzSZAAvb4GyrBn2NA9UbH2588mOcOTamhIK6S6uXBPxCsvcvKwbJB5elO0NbTm5XfQ_GbR7P1G5pR4IpzEUKuP81JVdpYN5pEbBbmmVZZYQw-KKmZeUojSdH8yRaAw1MrJqXeVCS5SdbwxVi6Ngf4kpFLl-f-HIZa5KfNTd3_V4F2Nxf6OkbJ" />
   </programme>
-  <programme start="20270101100000 +0000" stop="20270101110500 +0000" channel="TRT1.tr@SD">
+  <programme start="20270101100000 +0000" stop="20270101110500 +0000" channel="TRT1.tr@HD">
     <title>Seksenler</title>
     <desc>Klasik bir Türk ailesinin yaşamını konu alan eğlenceli bir dönem sit-com'u... Sosyal hayattaki değişim, hayatımıza giren yeniliklerin bizleri nasıl etkilediği gözler önüne seriliyor. Seksenler dizisi bize kaybettiğimiz insani değerleri yeni nesillere tekrar kazandırmak amacıyla geçmişe yapılmış eğlenceli bir yolculuk... Çocuklar; sobayı, merdaneli makineyi, pul yapıştırıp yolladığımız mektupları, anket defterlerini, siyah önlükleri, kolalı yakaları, sokaklarda koşturarak sürdüğümüz telli arabaları, misket dolu torbaları ilk defa bu dizide görecek.</desc>
     <category lang="tr">Dizi</category>
@@ -5537,7 +5562,7 @@
     </credits>
     <icon src="https://iptv-epg.org/images/qbsj8_Sf0TScEeJZRiYvRAYHSmk-l9u4hMI3eAs_IEeTtoizdpI6mYJZfvXA_yTN9qUlzc-vzdrP7_tXKWE68S_6nKeKcU4ysKzx0Td6W3JDoJy1LpE00NHsNxtDp0LSkMzWbgjx_ZzhaYaCxiBRjrquNo537f7NJ_qY-fsivcr6YdmW-1g0a7kPN249FWt8eXVe7e8" />
   </programme>
-  <programme start="20270101110500 +0000" stop="20270101125500 +0000" channel="TRT1.tr@SD">
+  <programme start="20270101110500 +0000" stop="20270101125500 +0000" channel="TRT1.tr@HD">
     <title>Bana Masal Anlatma</title>
     <desc>Suriçi'nde yaşayan ve geçimini dolmuş şoförlüğü yaparak sağlayan iyi kalpli, çekingen Rıza, mahallenin sevilen gençlerinden biridir. Dokunduğu her şeyi güzelleştiren, masal kahramanlarını andıran Ayperi'yle tanışması, Rıza'nın hayata bakışını değiştirir. Biri kahraman olmayı düşlerken diğeri kendi kahramanını aramaktadır.</desc>
     <category lang="tr">Film</category>
@@ -5551,7 +5576,7 @@
     </credits>
     <icon src="https://iptv-epg.org/images/Z96TsqbkIauguexWf543nukyP-IT1jgEEiB3T4AI_HR0zjgixyvDU5dj72zSuHmQ8Sw9kEU8xSqNig2v_xR1bAciJSNo0VADIcjq7X04MCrMpbM1uWPs-dobVeVKVvr7WW5nBY8HLEHSYmPPIstpHC_-RpkToAGzJApY1AQ3xSxWUr1qrQahL-xEFhqP8KaW-PVo-sSQ" />
   </programme>
-  <programme start="20270101125500 +0000" stop="20270101144500 +0000" channel="TRT1.tr@SD">
+  <programme start="20270101125500 +0000" stop="20270101144500 +0000" channel="TRT1.tr@HD">
     <title>Vizontele</title>
     <desc>Yıl 1974, Van’ın Gevaş ilçesi... Köyün futbol tutkunu gençlerinden Rıfat askere giderken sevgilisi Asiye, üzüntüsünü belli etmemeye çalışır. Sinema tutkunu kasaba halkı, televizyon vericisi kurmak üzere gelen TRT ekibinin çalışmalarını tamamlamadan ayrılmasıyla hayal kırıklığına uğrar. Teknoloji meraklısı Deli Emin ise kasabaya televizyon getirmeyi bir onur meselesi hâline getirir. Bu uğurda en büyük destekçisi Belediye Başkanı Nazmi Bey olur.</desc>
     <category lang="tr">Film</category>
@@ -5566,23 +5591,23 @@
     </credits>
     <icon src="https://iptv-epg.org/images/F9s233J5DFOi5MpddSZUg4eIwjqPDKggq5lE20YTGhbSdSHhsZEXvvaxXosifUP9ITu6mLUXuyeikTQmqk49iuqtgyEIGSy44PtTjEJq7fKoqDWrog2HVPhQNrPG8CLV3kfzJc2FBWWrOpIqL89smPJY-Li1L_uuiIBZ3RTVfA-dAfvWRDizGjqorgIf_SUv8WhsjLTV" />
   </programme>
-  <programme start="20270101144500 +0000" stop="20270101160000 +0000" channel="TRT1.tr@SD">
+  <programme start="20270101144500 +0000" stop="20270101160000 +0000" channel="TRT1.tr@HD">
     <title>Lingo Türkiye</title>
     <desc>Lingo Türkiye'de yarışmacılar, dört harften oluşan kelimeleri bularak ödül kazanmaya başlıyor. Beş harfli kelimelerden oluşan ikinci etapta yarışan üç çift arasında en az ödülü kazanan yarışmacılar eleniyor. Hızlı düşünmenin önemli olduğu Lingo Türkiye'de kaç kelimenin doğru tahmin edildiği değil kasada toplanan ödül miktarı önemli. Kasasında en çok parayı biriktiren çift final etabında yarışmaya hak kazanıyor.</desc>
     <category lang="tr">Yarışma</category>
     <icon src="https://iptv-epg.org/images/f0VwSOtGtRtL_5WMa_JzkPCYe0cNsHG7IApi5mGGeXFXuWEaKDwlX-X0JSJ0d8086Cf6h1Cc4HsfaSbyK_Rg6oJX9W0TfW6xQRHf93qJXaAhBdvJ0BwbusMLVJ_UEIZhemUWLUzGBqdAP6YcSOwwJ8cMKNd3NopiwwphmEIsjoznB_hFsmbTIrtrzZOr2VyK7xydnYng" />
   </programme>
-  <programme start="20270101160000 +0000" stop="20270101165500 +0000" channel="TRT1.tr@SD">
+  <programme start="20270101160000 +0000" stop="20270101165500 +0000" channel="TRT1.tr@HD">
     <title>Ana Haber</title>
     <desc>Gün içinde yaşanan gelişmeler, gündemde yer alan konular izleyicilere aktarılıyor. Siyasetten ekonomiye, kültürden sanata Türkiye ve dünya gündemine ilişkin önemli gelişmeler canlı bağlantılarla ekrana geliyor. Program konuklarıyla gündemdeki olayların analizi yapılıyor.</desc>
     <category lang="tr">Haber</category>
   </programme>
-  <programme start="20270101165500 +0000" stop="20270101170000 +0000" channel="TRT1.tr@SD">
+  <programme start="20270101165500 +0000" stop="20270101170000 +0000" channel="TRT1.tr@HD">
     <title>İddiaların Aksine</title>
     <desc>Her gün farklı mecralarda birçok haberle karşılaşıyoruz. Peki bu haberler ne kadar doğru? Haberlerin doğru mu yoksa çarpıtma mı olduğunu nasıl anlayabiliriz?</desc>
     <category lang="tr">Haber</category>
   </programme>
-  <programme start="20270101170000 +0000" stop="20270101211500 +0000" channel="TRT1.tr@SD">
+  <programme start="20270101170000 +0000" stop="20270101211500 +0000" channel="TRT1.tr@HD">
     <title>Taşacak Bu Deniz</title>
     <desc>İki düşman aile, Furtunalılar ve Koçarililerin bitmek bilmeyen savaşı yıllardır sürüp gitmektedir. Geçmişte çok büyük bir sevda yaşayan Adil Koçari ile Esme Furtuna kan hakkı yüzünden karşı karşıya gelirler, Esme Adil'i vurur. Aralarındaki tüm düşmanlığa rağmen Adil Koçari Esme Furtuna'yı ele vermez ve ben kendimi vurdum der. Tam o sırada çok uzaklardan gelen Yunan bir Doktor Adil'in hayatını kurtarır. Yunanlı bir anne ve İstanbul Rum'u bir babanın kızı olan bu kız büyük bir sırrın peşine düşüp Trabzon'a gelmiştir.</desc>
     <category lang="tr">Dizi</category>
@@ -5595,7 +5620,7 @@
       <actor>Burak Yörük</actor>
     </credits>
   </programme>
-  <programme start="20270101211500 +0000" stop="20270101231500 +0000" channel="TRT1.tr@SD">
+  <programme start="20270101211500 +0000" stop="20270101231500 +0000" channel="TRT1.tr@HD">
     <title>Güneşli Günler</title>
     <desc>Toroslarda keçi sürüleri ve kıl çadırlar arasında konargöçer bir hayat sürdüren Sarıkeçili Yörüğü ailenin yaşamı, Güneş'in üniversite sınavında Türkiye birincisi olmasıyla değişiyor. Kızlarının hayallerini kendi hayalleri bilen aile, onun geleceği için yıllardır sürdürdükleri yaşamı geride bırakmayı göze alıyor. Eşyalarını kırmızı kamyonetlerine yükleyip umutla İstanbul'a doğru yola çıkan aile, şehrin lüks bir apartmanında yaşayan akrabalarının kapısını çalıyor. Bu yolculuk yalnızca onların değil, karşılarına çıkacak insanların da hayatını değiştirecek yepyeni bir hikâyenin başlangıcı oluyor.</desc>
     <category lang="tr">Dizi</category>
@@ -5609,7 +5634,7 @@
     </credits>
     <icon src="https://iptv-epg.org/images/CI9ya-zLB-BY9Lb3jlC8oqfPFBzlZKxN-H_Sv-Pd-ezMAY7xpjaI7lnlWDmXrwHJWigAAklCRhPC6ILbh_rbPCe1c4odJZto4P8nAM-lSTi94WWX798DmcVUNzJek2qgSVNK8yUHfbeernVng9E0ZlS29nQImj7IcPBVozTc7aGPrMjxUEB1eNnChIlInLPWyQmwTHye" />
   </programme>
-  <programme start="20270101231500 +0000" stop="20270102005500 +0000" channel="TRT1.tr@SD">
+  <programme start="20270101231500 +0000" stop="20270102005500 +0000" channel="TRT1.tr@HD">
     <title>Bana Masal Anlatma</title>
     <desc>Suriçi semtinde yaşayan ve hayatını dolmuş şoförlüğü yaparak kazanan iyi kalpli ve çekingen Rıza, mahallenin gözbebeği olan genç bir delikanlıdır. Fakat doğru bildiği her şeyi Ayperi ile tanışınca yeniden gözden geçirecektir. Zira Ayperi, el attığı her şeyi güzelleştiren masal kahramanı tadında bir kızdır. Biri kahraman olmak isterken, diğeri kahramanının peşindedir.</desc>
     <category lang="tr">Film</category>
@@ -5623,7 +5648,7 @@
     </credits>
     <icon src="https://iptv-epg.org/images/tM46Hse8QGgfCYAOaYpF5NeUqxzXwYy0NPJeQYAMayUxElecvFJM_jP1wiudFUgoAhD2iP9-EDMqp0PQ22PkDaPIAGK5RPt3hkuwm2T1NgWEcX72DTG5zNnhGjU42IWDzDbRGtfQqWpCWS_TRwK8zcTZunWqEBQxDDVb_0jhAyVnrkCmZabqpBdY_OorDGtz_LL434TM" />
   </programme>
-  <programme start="20270102005500 +0000" stop="20270102023500 +0000" channel="TRT1.tr@SD">
+  <programme start="20270102005500 +0000" stop="20270102023500 +0000" channel="TRT1.tr@HD">
     <title>Vizontele</title>
     <desc>Sene 1974, Van'ın Gevaş ilçesi... Köyün futbolcu delikanlısı Rıfat askere gider. Sevgilisi Asiye ise gururlu bir kız. Üzüldüğünü göstermek istemez. Kasabanın delisi ise teknoloji meraklısı... Ama kontrol edemediği bir tiki var. Başkalarının hareketlerini tekrar etmek. Tüm kasaba halkı sinemayla yatıp kalkmaktadır. Bir gün TRT'den bir ekip köye TV vericisi getirmek için ilçeye gelir ama işlerini tamamlamadan dönerler. Deli Emin ise televizyon konusunu onur meselesi yapar. Bu yolda tek destekçisi ilçenin belediye başkanı Nazmi Bey'dir.</desc>
     <category lang="tr">Film</category>
@@ -5638,7 +5663,7 @@
     </credits>
     <icon src="https://iptv-epg.org/images/WRxwNUik2sQiVYKSKg4ejpqQv-QZWVC3T09_xt0EekhYEI6L_0tQWFxE70IqZgowKhenYNoLUeR4eBOA-NZm-XGa_hksIfxLua2aqVd8hjTI24iNZ1E25_PxaOeHOnlMTFdMAK5-CWVWBbKXE7JSebviOgyXhy2vS5QQNhi2zgYH43ad2Z7GcfLrBybPOD3Fsc-kYJBg" />
   </programme>
-  <programme start="20270102023500 +0000" stop="20270102033500 +0000" channel="TRT1.tr@SD">
+  <programme start="20270102023500 +0000" stop="20270102033500 +0000" channel="TRT1.tr@HD">
     <title>Seksenler</title>
     <desc>Klasik bir Türk ailesinin yaşamını konu alan eğlenceli bir dönem sit-com'u... Sosyal hayattaki değişim, hayatımıza giren yeniliklerin bizleri nasıl etkilediği gözler önüne seriliyor. Seksenler dizisi bize kaybettiğimiz insani değerleri yeni nesillere tekrar kazandırmak amacıyla geçmişe yapılmış eğlenceli bir yolculuk... Çocuklar; sobayı, merdaneli makineyi, pul yapıştırıp yolladığımız mektupları, anket defterlerini, siyah önlükleri, kolalı yakaları, sokaklarda koşturarak sürdüğümüz telli arabaları, misket dolu torbaları ilk defa bu dizide görecek.</desc>
     <category lang="tr">Dizi</category>
@@ -5654,7 +5679,7 @@
     </credits>
     <icon src="https://iptv-epg.org/images/bGJyiOD78Q_Y9LWMoNcvde2rpNQS_i9xFnOHQkkvchWKk_NdEFnwDnqC2qfSSdDWdxlaomTW9GNWo-nfJZNjbEjAQSd0gj9cbw0t2CJrPd1Por7qMogH2owVc6j9ZttzcCavVAhwQ7ythgGDlSgV5T3BJf7EnGDyivcUnaE8Vq6aDRMxmwCcPbbg5W83IzMKAxUAkv-i" />
   </programme>
-  <programme start="20270102033500 +0000" stop="20270102054000 +0000" channel="TRT1.tr@SD">
+  <programme start="20270102033500 +0000" stop="20270102054000 +0000" channel="TRT1.tr@HD">
     <title>Teşkilat</title>
     <desc>Yedinci sezonuyla yeni bir dönemin kapılarını açan Teşkilatta, Türkiye'ye yönelik tehditlerinfarklı bir boyut kazanmasıyla Özel Operasyonlar Daire Başkanı Tuğrul Aslansoy hareketegeçiyor. Farklı yetenekleri ve sahadaki tecrübeleriyle öne çıkan Defne, Cihan ve Zülküf,Tuğrul Başkan'ın liderliğinde aynı amaç için bir araya geliyor.</desc>
     <category lang="tr">Dizi</category>
@@ -5672,7 +5697,7 @@
     </credits>
     <icon src="https://iptv-epg.org/images/T-_ZzYOtN3wNzkl3UvclJ207tg-vaq5e8reuS7KkLp_mVRsxBI4oQRVylhQuRy132MaLq7oS2OZT8JLsnbLTKkh_uWen_lx8oXhtpQuIcucEHHbSaX4avb9EUW7Cd5kIqoJDdNWOR64lMB8WyPvuxS-8_DMRhaesrZ4-ezzww9GP-sr8hHSCUe-tc6OaNtkwKJcpP2lM" />
   </programme>
-  <programme start="20270102054000 +0000" stop="20270102070000 +0000" channel="TRT1.tr@SD">
+  <programme start="20270102054000 +0000" stop="20270102070000 +0000" channel="TRT1.tr@HD">
     <title>Kod Adı Kırlangıç</title>
     <desc>Aynı mahallede yaşayan çocukların ortak merakı teknolojidir. Drone tasarlamak için bir araya gelen çocuklara yardım edenler de olur, onları engellemeye çalışan kötüler de...</desc>
     <category lang="tr">Çocuk</category>
@@ -5685,19 +5710,19 @@
     </credits>
     <icon src="https://iptv-epg.org/images/If0csZRN6zoh5mxzarQoBB9KUOjX-V2Ish-WC5e6XkUvQm8tGdL6waL7qKRzhhYM80tPDrNR0HzyLnQXQUmK07HfLE-5gGPRAhpAqfx02RvuqpJZiMZL-QOpWJkADPbyLkdR5eSiaSrhm3p__FsfSTQFu1V22Keez-4fyb0IjHN5NBSBUD587UZfEqa2e-zhKP7RqgJ8" />
   </programme>
-  <programme start="20270102070000 +0000" stop="20270102082000 +0000" channel="TRT1.tr@SD">
+  <programme start="20270102070000 +0000" stop="20270102082000 +0000" channel="TRT1.tr@HD">
     <title>Hayallerinin Peşinde</title>
     <desc>Hayallerinin Peşinde programında, cesurca girişimleriyle kendi hikayelerinin başkahramanı olan kadınların başarı yolculuğuna şahitlik ediyoruz. Tüm zorlukları aşan, inatçı, hayalperest kadınlar... Devletin desteği ile büyüyen, bulunduğu coğrafyaya ve Türkiye ekonomisine katkı sağlayan bu kadınlar birçok insana ilham veriyor. Onların inançla ulaştıkları başarının mutluluğuna sizler de ortak olun.</desc>
     <category lang="tr">Belgesel</category>
     <icon src="https://iptv-epg.org/images/9Ud5Boh0GVe7oQYkP1M3W45lMiacQpL7Y6stMfc0WXI1xROdPsfyMaSZg0dvzErmDsuS42deK5Oo6AC-dU2ujTy2dKTOH-lCCpiS4nbNn-Z2cyxwbqbFhgDEkglHyNoDL1q85SoyB7NJPorF7IRD6DcU_YFJYqB1kEiWDQXwYIvQ9IRpbN8kyPtgzJKzLWiv3cEtFOOf" />
   </programme>
-  <programme start="20270102082000 +0000" stop="20270102094000 +0000" channel="TRT1.tr@SD">
+  <programme start="20270102082000 +0000" stop="20270102094000 +0000" channel="TRT1.tr@HD">
     <title>Lingo Türkiye</title>
     <desc>Lingo Türkiye'de yarışmacılar, dört harften oluşan kelimeleri bularak ödül kazanmaya başlıyor. Beş harfli kelimelerden oluşan ikinci etapta yarışan üç çift arasında en az ödülü kazanan yarışmacılar eleniyor. Hızlı düşünmenin önemli olduğu Lingo Türkiye'de kaç kelimenin doğru tahmin edildiği değil kasada toplanan ödül miktarı önemli. Kasasında en çok parayı biriktiren çift final etabında yarışmaya hak kazanıyor.</desc>
     <category lang="tr">Yarışma</category>
     <icon src="https://iptv-epg.org/images/Snrq-711kr5D2WTdnz7g_iwozf2x-eiPSl9RAXidukZnvv8t62nz0XFtSUSmz-b8kHPQrvP18yy6v_DMaKj3LTLUFvM9U_h4xer2bPmtxOE27ZrzR_mI4izqWIm9bIqANlvdeXMjKyfM8P5QfKwAdK0nRWQgy9M_5YTLbGOQoKn4OS2lFY4l1aUsEsyWUGP-2rYlDmHj" />
   </programme>
-  <programme start="20270102094000 +0000" stop="20270102121000 +0000" channel="TRT1.tr@SD">
+  <programme start="20270102094000 +0000" stop="20270102121000 +0000" channel="TRT1.tr@HD">
     <title>Evlilik Güzeldir</title>
     <desc>Hayatı boyunca binlerce çiftin nikâhını kıyan Mesut Bahtiyar, yüz bininci nikâhıyla büyük bir rekora imza atar. Gelgelelim, bu rekortmen nikâh memurunun beş kızının beşi de bekârdır. Kızlarının hazırladığı sürpriz kutlama Mesut'u duygulandırırken, başkalarının mutluluğuna şahitlik eden Mesut Bahtiyar'ın asıl sınavı kendi evinde başlar.Kızı Yasemin'in üç yıldır onunla tanıştırmadığı erkek arkadaşı Sinan'la tesadüfen karşılaşan Mesut, genç adamın niyetini öğrenmek ister. Bu görüşmenin ardından Sinan'ın ailesinin İstanbul'a gelişi, Bahtiyarların eski konağında yaşanacakların ilk habercisi olur.</desc>
     <category lang="tr">Dizi</category>
@@ -5716,7 +5741,7 @@
     </credits>
     <icon src="https://iptv-epg.org/images/F-G9VbPEKZyMOfa1Q_fVxAq6OrjsHVnRj3_D1U0VSrx1rCSAPUgUTGnDaSLLqFMIGSF89joklaONN6VRubVhCVANVhdEx-7UfRarji941MTv7Uh6ox8pNMa41AMH21U6keU-OR0rwt5sefo1qhDZjU9u37YSDhaRh-g-V66fj40gsvs3s2jKQu48Am30494h1aUt4Aeq" />
   </programme>
-  <programme start="20270102121000 +0000" stop="20270102145500 +0000" channel="TRT1.tr@SD">
+  <programme start="20270102121000 +0000" stop="20270102145500 +0000" channel="TRT1.tr@HD">
     <title>Güneşli Günler</title>
     <desc>Toroslarda keçi sürüleri ve kıl çadırlar arasında konargöçer bir hayat sürdüren Sarıkeçili Yörüğü ailenin yaşamı, Güneş'in üniversite sınavında Türkiye birincisi olmasıyla değişiyor. Kızlarının hayallerini kendi hayalleri bilen aile, onun geleceği için yıllardır sürdürdükleri yaşamı geride bırakmayı göze alıyor. Eşyalarını kırmızı kamyonetlerine yükleyip umutla İstanbul'a doğru yola çıkan aile, şehrin lüks bir apartmanında yaşayan akrabalarının kapısını çalıyor. Bu yolculuk yalnızca onların değil, karşılarına çıkacak insanların da hayatını değiştirecek yepyeni bir hikâyenin başlangıcı oluyor.</desc>
     <category lang="tr">Dizi</category>
@@ -5730,18 +5755,18 @@
     </credits>
     <icon src="https://iptv-epg.org/images/9uCZinPrl3kYw2XcrsEykwxccKfzRliKrln9oUC4J4BO43eJFC1Qm2cuFx5H3F4bmPqvWpLZAqw6QBf7NgZVvakHCk5i5zftNi_E9Bqbub1eXSZN0sXGqRTDYU5BJ5TlQsWQ9sKkD3TFdwqlVWkoignbbDIT3OLrCZQQX6b_0MBch9wxGrFMoKD3KHAv5jOuDAZkw2o-" />
   </programme>
-  <programme start="20270102145500 +0000" stop="20270102160000 +0000" channel="TRT1.tr@SD">
+  <programme start="20270102145500 +0000" stop="20270102160000 +0000" channel="TRT1.tr@HD">
     <title>Turgay Başyayla ile Lezzetli Tavsiye</title>
     <desc>Turgay Başyayla ile yurdumuzun yöresel lezzetlerini keşfetmeye hazır mısınız?</desc>
     <category lang="tr">Yaşam</category>
     <icon src="https://iptv-epg.org/images/7GKIuELGQhf8KyP2wS1mPPFBa9cOP0cSNSZ6FJqq81lI-EUo_uNDKyiNzSdnBjo_rQrQtHxkcTV_hYgpURR1_sYggRvSHDVUymsK5RLB666LyqgqkZjKMJpyNvF4cjPxelmJ-ns8QX2uknKouMrDR2bo5HXVu7AOkmHtGJAYAGl7ap-SUTTMaWOAU_jDQ0qzjbzlVgKb" />
   </programme>
-  <programme start="20270102160000 +0000" stop="20270102170000 +0000" channel="TRT1.tr@SD">
+  <programme start="20270102160000 +0000" stop="20270102170000 +0000" channel="TRT1.tr@HD">
     <title>Ana Haber</title>
     <desc>Gün içinde yaşanan gelişmeler, gündemde yer alan konular izleyicilere aktarılıyor. Siyasetten ekonomiye, kültürden sanata Türkiye ve dünya gündemine ilişkin önemli gelişmeler canlı bağlantılarla ekrana geliyor. Program konuklarıyla gündemdeki olayların analizi yapılıyor.</desc>
     <category lang="tr">Haber</category>
   </programme>
-  <programme start="20270102170000 +0000" stop="20270102204000 +0000" channel="TRT1.tr@SD">
+  <programme start="20270102170000 +0000" stop="20270102204000 +0000" channel="TRT1.tr@HD">
     <title>Gönül Dağı</title>
     <desc>Zaman su gibi akıp geçmiş, Gedelli'de çok şey değişmiştir ancak kasabanın canlılığı, renkleri ve samimi bozkır havası hep aynı kalmıştır Anadolu bozkırındaki kasabada geleneklerini, göreneklerini hiç unutmayan, artık hafızalardan silinmeye başlayan değerlerimizi yaşamlarının felsefesi yapan sıcak, samimi, sevecen insanlar, şükrederek hayata tutunmakta, Gönül Dağı'nın kıyısında gönüllerinden geçtiği gibi yaşamaktadır.Hayallerinin peşinden koşarak birçok başarılı icada imza atan amcaoğullarının kurduğu TVR Havacılık ve Teknoloji'nin patronu aradan geçen 11 yılın ardından değişmiştir.</desc>
     <category lang="tr">Dizi</category>
@@ -5755,19 +5780,19 @@
     </credits>
     <icon src="https://iptv-epg.org/images/1xIySzZaolPK0KycWqjSd-08MmEAKl-3NwcHVmV7H4zjKq7x03AEzAmKbuE25kau667H5OskL7f0dE_WsCdrHHecAhzMcAGfkd1JVmclKthaEbDC_hR-aatLWjcQN0OyuvM8s4IKp-b2MhLxhjwyZpGkzs8i-RijgJRJyb3nz3Mc6UlMgSvw4coMmoBuPLwGoumDfYsR" />
   </programme>
-  <programme start="20270102204000 +0000" stop="20270102215500 +0000" channel="TRT1.tr@SD">
+  <programme start="20270102204000 +0000" stop="20270102215500 +0000" channel="TRT1.tr@HD">
     <title>Pelin Çift İle Gündem Ötesi</title>
     <desc>Gündem Ötesi, rutinin dışına çıkıyor ve tüm merak edilenleri araştırıyor. Dinler tarihi, evrenin gizemi, küresel ısınma, komplo teorileri, astronomi, sağlıklı yaşam metotları ve alternatif tıp gibi birbirinden ilginç konuların araştırıldığı programda, dünyanın gizemli tarihinin izi sürülüyor.</desc>
     <category lang="tr">Söyleşi</category>
     <icon src="https://iptv-epg.org/images/UThUhBQRx2Tk-kODoPP0HvDhj-LJxVMQBQXYDZp61Ad3RUtV71gwK-pz07LRiB3Yyu-wQwsKt8DV5BtbILAGTAcOF-w-vCfDYeg8EnUab-O9gTQ4wkNFpIbhWqxAg1DaNz6RIX0YmT5G_B06B55eocrps5FfsWEZDYfIB6h9npfWpMrQ59vdKLsfR6R9amBH4hLmWbk" />
   </programme>
-  <programme start="20270102215500 +0000" stop="20270102221000 +0000" channel="TRT1.tr@SD">
+  <programme start="20270102215500 +0000" stop="20270102221000 +0000" channel="TRT1.tr@HD">
     <title>Pelin Çift İle Gündem Ötesi Artı</title>
     <desc>Gündem Ötesi, rutinin dışına çıkıyor ve tüm merak edilenleri araştırıyor. Dinler tarihi, evrenin gizemi, küresel ısınma, komplo teorileri, astronomi, sağlıklı yaşam metotları ve alternatif tıp gibi birbirinden ilginç konuların araştırıldığı programda, dünyanın gizemli tarihinin izi sürülüyor.</desc>
     <category lang="tr">Söyleşi</category>
     <icon src="https://iptv-epg.org/images/-TUA4lKoW_pWnUkPsmn2q8H07Cdf1HTx_IAhRR_TBF50F14Py93-_AxquOpZTXCvxk2gUYZOOdvi-meGOKKfp_9tjzoM5vK6-7jZF9-i4Bm6X8JRKNq_eTmzrFOxAC8QdCmNxczMdnbtdq10woKN_4Bn_9bSq9sZaWdKxGEa2noPXFyy9NubHcXHfrDdepR0a-JtbrQ-" />
   </programme>
-  <programme start="20270102221000 +0000" stop="20270103004000 +0000" channel="TRT1.tr@SD">
+  <programme start="20270102221000 +0000" stop="20270103004000 +0000" channel="TRT1.tr@HD">
     <title>Güneşli Günler</title>
     <desc>Toroslarda keçi sürüleri ve kıl çadırlar arasında konargöçer bir hayat sürdüren Sarıkeçili Yörüğü ailenin yaşamı, Güneş'in üniversite sınavında Türkiye birincisi olmasıyla değişiyor. Kızlarının hayallerini kendi hayalleri bilen aile, onun geleceği için yıllardır sürdürdükleri yaşamı geride bırakmayı göze alıyor. Eşyalarını kırmızı kamyonetlerine yükleyip umutla İstanbul'a doğru yola çıkan aile, şehrin lüks bir apartmanında yaşayan akrabalarının kapısını çalıyor. Bu yolculuk yalnızca onların değil, karşılarına çıkacak insanların da hayatını değiştirecek yepyeni bir hikâyenin başlangıcı oluyor.</desc>
     <category lang="tr">Dizi</category>
@@ -5781,7 +5806,7 @@
     </credits>
     <icon src="https://iptv-epg.org/images/lATVv5bQFLkQyxmRfgNBi7XTTTXA8-U3Ey4GHgDh5PcGVzgAyueuPyI7B8IhGPopuCF4KTEeLp2Z3-RVJOU3HmAEcx6FYz4I7HTizczZdEsPVsT2DgGYOBK5F1oBwPidGsn-cGbo0-mpsf7jGC-Wdx_sOd72yaPEeTO9RAaQo0kkBQx_qlAnFCeky9js-KCOIRzw7A-m" />
   </programme>
-  <programme start="20270103004000 +0000" stop="20270103024000 +0000" channel="TRT1.tr@SD">
+  <programme start="20270103004000 +0000" stop="20270103024000 +0000" channel="TRT1.tr@HD">
     <title>Teşkilat</title>
     <desc>Yedinci sezonuyla yeni bir dönemin kapılarını açan Teşkilatta, Türkiye'ye yönelik tehditlerinfarklı bir boyut kazanmasıyla Özel Operasyonlar Daire Başkanı Tuğrul Aslansoy hareketegeçiyor. Farklı yetenekleri ve sahadaki tecrübeleriyle öne çıkan Defne, Cihan ve Zülküf,Tuğrul Başkan'ın liderliğinde aynı amaç için bir araya geliyor.</desc>
     <category lang="tr">Dizi</category>
@@ -5799,13 +5824,13 @@
     </credits>
     <icon src="https://iptv-epg.org/images/jQ4LUzCcc_aVyPWgcwrSiL7TkR1GlRGZ6eYxO-XIm9iI36Mdt8WAB-txhb7JRo9BSRyRggEEr44TyNHRPe7Pt0L4fJ8ReQ9bnZV_idbKX0e1L3zr4aj1RVitS_G0_5QBvf5XoB_ANyW7q08B93STuntgbJ7V6-YnV10suTw0MyDbLRmkO_xW6C-20ibWgHkZRGXy1DI" />
   </programme>
-  <programme start="20270103024000 +0000" stop="20270103033500 +0000" channel="TRT1.tr@SD">
+  <programme start="20270103024000 +0000" stop="20270103033500 +0000" channel="TRT1.tr@HD">
     <title>Turgay Başyayla ile Lezzetli Tavsiye</title>
     <desc>Turgay Başyayla ile yurdumuzun yöresel lezzetlerini keşfetmeye hazır mısınız?</desc>
     <category lang="tr">Yaşam</category>
     <icon src="https://iptv-epg.org/images/_kVndpFTkk42MIhrVlXX0rNnMX5FLQAQjeq6Gk2d59WAUxn_5IjI8JCXe9lc3iKad2LFd_GV54bSi-UtYl_AYZrSRFxvjfyxyGQXg_Mr0-eGm1sw4rgvpprboqMvz46CM0EghZlP8VOjt5gf9dsM9G6Jk4KCVz68wGyAb6o0Id6Zp2ueABt7IggI7Xeq8BPaDhzNx1gv" />
   </programme>
-  <programme start="20270103033500 +0000" stop="20270103055000 +0000" channel="TRT1.tr@SD">
+  <programme start="20270103033500 +0000" stop="20270103055000 +0000" channel="TRT1.tr@HD">
     <title>Evlilik Güzeldir</title>
     <desc>Hayatı boyunca binlerce çiftin nikâhını kıyan Mesut Bahtiyar, yüz bininci nikâhıyla büyük bir rekora imza atar. Gelgelelim, bu rekortmen nikâh memurunun beş kızının beşi de bekârdır. Kızlarının hazırladığı sürpriz kutlama Mesut'u duygulandırırken, başkalarının mutluluğuna şahitlik eden Mesut Bahtiyar'ın asıl sınavı kendi evinde başlar.Kızı Yasemin'in üç yıldır onunla tanıştırmadığı erkek arkadaşı Sinan'la tesadüfen karşılaşan Mesut, genç adamın niyetini öğrenmek ister. Bu görüşmenin ardından Sinan'ın ailesinin İstanbul'a gelişi, Bahtiyarların eski konağında yaşanacakların ilk habercisi olur.</desc>
     <category lang="tr">Dizi</category>
@@ -5824,7 +5849,7 @@
     </credits>
     <icon src="https://iptv-epg.org/images/qOgoVr-W47f6JdZLpcpC-dNPo_bwVhzhTHhfFD82cZOFK7VGEXGVwjRh6oGeRWBq7pmnnC8K8s8FG2QZsVYHjqKuUTgx93KuaVmQ8bXszQkYgf0pWo26zbprmboEZLCQTdmG0fo1h1JLxoXOBcL9OJR7y4CSZ6TuudeqlIsOFEhUalvoKaViBMtOxWYBrYH8S7CQ8D0t" />
   </programme>
-  <programme start="20270103055000 +0000" stop="20270103084500 +0000" channel="TRT1.tr@SD">
+  <programme start="20270103055000 +0000" stop="20270103084500 +0000" channel="TRT1.tr@HD">
     <title>Güneşli Günler</title>
     <desc>Toroslarda keçi sürüleri ve kıl çadırlar arasında konargöçer bir hayat sürdüren Sarıkeçili Yörüğü ailenin yaşamı, Güneş'in üniversite sınavında Türkiye birincisi olmasıyla değişiyor. Kızlarının hayallerini kendi hayalleri bilen aile, onun geleceği için yıllardır sürdürdükleri yaşamı geride bırakmayı göze alıyor. Eşyalarını kırmızı kamyonetlerine yükleyip umutla İstanbul'a doğru yola çıkan aile, şehrin lüks bir apartmanında yaşayan akrabalarının kapısını çalıyor. Bu yolculuk yalnızca onların değil, karşılarına çıkacak insanların da hayatını değiştirecek yepyeni bir hikâyenin başlangıcı oluyor.</desc>
     <category lang="tr">Dizi</category>
@@ -5838,18 +5863,18 @@
     </credits>
     <icon src="https://iptv-epg.org/images/0ax1qTFTSOXjWuippDIMf9QeQvNsMANiDZrR4uiPcZ4POysjs2xR3p5H-oVmTOpFTC6Xu99kZwpyb1e8Fuyt2MMe9J8Tg0E3Am94_u4J3eBjIGp0C3leTYUJQKa2UBKG3gQPFHnikLMOVc0XhIDBimVGTejgA7C0MiIutDVI9S6m3tdYkqIySNTDS0QQwv9tafDzbNE4" />
   </programme>
-  <programme start="20270103084500 +0000" stop="20270103100000 +0000" channel="TRT1.tr@SD">
+  <programme start="20270103084500 +0000" stop="20270103100000 +0000" channel="TRT1.tr@HD">
     <title>Enine Boyuna</title>
     <desc>Türkiye ve dünya gündemine yüzeysel değil, derinlikli bir bakış... Zamanın ruhunu yakalayan gerçek analizler... Olayların arka planına ışık tutan entelektüel yaklaşımlar... Türkiye ve Dünya gündemi yeni konu ve konuklarla Enine Boyuna'da masaya yatırılıyor.</desc>
     <category lang="tr">Tartışma</category>
   </programme>
-  <programme start="20270103100000 +0000" stop="20270103113000 +0000" channel="TRT1.tr@SD">
+  <programme start="20270103100000 +0000" stop="20270103113000 +0000" channel="TRT1.tr@HD">
     <title>Rafadan Tayfa: Kapadokya</title>
     <desc>Rafadan Tayfa, bağ bozumu festivalinde gerçekleşecek olan Kapadokya Bilmece Avi etkinliğine katılabilmek için Nevşehir'e doğru yola koyulur. Hayri'nin yolu Bilmece Avı mecerası başladığında gizemli bir çömleğin peşinde olan ajanlarla kesişir. Hayri, ajanlardan önce çömleği ele geçirince kendisini ajanların hedefi halinde bulur. Tayfa ise yaşananlara pek inanmamaktadır. Ancak çok geçmeden Bulmaca avı sırasında keşfedilen yerler ile çömlek arasında bağlantı olduğu ortaya çıkar. Çömlek aslında Zümrüt'ü Anka'nın küllerini saklamaktadır.</desc>
     <category lang="tr">Film</category>
     <icon src="https://iptv-epg.org/images/n4fLT5CEgLpgsuoAJ714alKajyndl8Jt89udVdHrAMKAhkUZnwTdzTWXFsgKrh8x4Y0lMbcbOLXIv6X4ezVgk5Qb9nU73Q536dU8CSiM_CcbKnMKU0FEYnyAQZsQ2RgyL7NEH21_3bVxYRyvW3-FeF6mYQAYU8WQA0T0feFfq-z7gi31jFz1ZFaISG08FUcIPFFfRy3J" />
   </programme>
-  <programme start="20270103113000 +0000" stop="20270103143000 +0000" channel="TRT1.tr@SD">
+  <programme start="20270103113000 +0000" stop="20270103143000 +0000" channel="TRT1.tr@HD">
     <title>Taşacak Bu Deniz</title>
     <desc>İki düşman aile, Furtunalılar ve Koçarililerin bitmek bilmeyen savaşı yıllardır sürüp gitmektedir. Geçmişte çok büyük bir sevda yaşayan Adil Koçari ile Esme Furtuna kan hakkı yüzünden karşı karşıya gelirler, Esme Adil'i vurur. Aralarındaki tüm düşmanlığa rağmen Adil Koçari Esme Furtuna'yı ele vermez ve ben kendimi vurdum der. Tam o sırada çok uzaklardan gelen Yunan bir Doktor Adil'in hayatını kurtarır. Yunanlı bir anne ve İstanbul Rum'u bir babanın kızı olan bu kız büyük bir sırrın peşine düşüp Trabzon'a gelmiştir.</desc>
     <category lang="tr">Dizi</category>
@@ -5862,7 +5887,7 @@
     </credits>
     <icon src="https://iptv-epg.org/images/t0J72GUvJzvSAdtGCb4vYRxn_7bOKRLVZUyh6u6zF3CQKmHeMzB3pQ_BtF6tRve0GvJdo9zgfdwku40IrT9lZWBezyFRD_t2AJTI-BEOT0rfhqt6kLjpAD6zkdhxXPh4eOew2Oi986KylYIRYw0poyZ7YXjqiV7uSzkH8OSQciQ9qQE1KZda4PvVdfUT8WN5xC7sakc" />
   </programme>
-  <programme start="20270103143000 +0000" stop="20270103160000 +0000" channel="TRT1.tr@SD">
+  <programme start="20270103143000 +0000" stop="20270103160000 +0000" channel="TRT1.tr@HD">
     <title>Kod Adı Kırlangıç</title>
     <desc>Aynı mahallede yaşayan çocukların ortak merakı teknolojidir. Drone tasarlamak için bir araya gelen çocuklara yardım edenler de olur, onları engellemeye çalışan kötüler de...</desc>
     <category lang="tr">Çocuk</category>
@@ -5874,12 +5899,6 @@
       <actor>Korhan Herduran</actor>
       <actor>Mine Teber</actor>
     </credits>
-  </programme>
-  <programme start="20270101081500 +0000" stop="20270101090000 +0000" channel="TRT2.tr@SD">
-    <title>Başyapıtın İzinde</title>
-    <desc>Uzmanlardan oluşan bir ekip Johannes Vermeer'in ünlü İnci Küpeli Kız tablosunun ardındaki teknikleri ve gizemleri araştırırken, eserin birebir replikasını üretiyor.</desc>
-    <category lang="tr">Belgesel</category>
-    <icon src="https://iptv-epg.org/images/2t6iE5w4zWvkpQ9onD83FEMmmzIMrO5qJgV34vYagtEh2YcTXomPffoBzrfkhA3-nh3OriaJ0SB0qk6zBDpdwV2PYbwbgxb6HDr-VjypmXMOr0hM_xH8K4jZSlqmtJt-2pifGI3W8lSyYMPIxEgOJMnxcZjLZV9kbMk810RlrMUsZZfIBveJzWDfeDoCLqm2lPdf4n5S" />
   </programme>
   <programme start="20270101090000 +0000" stop="20270101094500 +0000" channel="TRT2.tr@SD">
     <title>Hayat Sanat</title>
@@ -6348,6 +6367,745 @@
     <category lang="tr">Kültür &amp; Sanat</category>
     <icon src="https://iptv-epg.org/images/dCRREjKgzGFfi8ctG2q6cF_DL7OYOx8oOk361XqrXh219r54SV48Rd3TMvemAd4XvvPhdwSsAUN0EPhk8EGJUXOXWKOxejuTUEpNlecJb6kDXFUprJw5PkVbrq98GG3w0CIiquGsEgZGZoMNbZ-gwMrTC93H7YJtwbKGXw8VUCBmTqjEFUHMDz9X2eXeAJ7y5ThHpymd" />
   </programme>
+  <programme start="20270103151500 +0000" stop="20270103154500 +0000" channel="TRT2.tr@SD">
+    <title>Antik Miras</title>
+    <desc>Antik Miras programında bu hafta Türk-İslam dönemi yerleşiminde en önemli merkezlerden biri olan ve erken dönem Anadolu Türk devletlerinden Menteşoğulları'nın başkenti olarak karakteristik ortaçağ Türk kenti niteliğindeki Beçin Kalesindeki kazı ve araştırmaları uzmanlar tarafından anlatılıyor.</desc>
+    <category lang="tr">Yaşam</category>
+    <icon src="https://iptv-epg.org/images/DHMSiLZWad7cmkMSXwr2BIMcuhG4pUcWBPuaD3ubuxiJ6hrtKK5Y-PMYXUqodTbjv0msWJh2VHawz9zlE3AD9lrWSsiFcigEK-ZhBYChjXRIAilrwq12oIv2jSvnWaGFIrrXo96V-CSOchyutYKeCu2LBTE6gX-SRL4JSTat5hvjttgWKN8CXK4smpcmU3Rq5zid3XkD" />
+  </programme>
+  <programme start="20270101090000 +0000" stop="20270101095900 +0000" channel="TRTAvaz.tr@SD">
+    <title>Türkistan Gündemi</title>
+    <desc>Hedef coğrafyamızdaki ulusal ve uluslararası gündemi takip eden ve Temsilciliklerimizle günlük bağlantı yapan haber - stüdyo programı.</desc>
+    <category lang="tr">Diğer</category>
+    <episode-num system="onscreen">S1 E2266</episode-num>
+    <icon src="https://iptv-epg.org/images/7-CJ-ZRmh5DHDNePnrqabdrxc-fNriYq1RWRGhvcFRzk7H2pOOdKxSuCfBLwJQKePpZeDBtUkYWQlEUnIIeyXEalRcneJmBNPLFuvr7qsgMLuwQlS_FQkFCaCMDjqx0fEgh2i1IuHsyDz70HAY20MEkJD5K3HYS9zS6hqBHqHdNZqYQUwkPsR2JL65oQHkKMhFt9ZJpb" />
+  </programme>
+  <programme start="20270101095900 +0000" stop="20270101100000 +0000" channel="TRTAvaz.tr@SD">
+    <title>Hava Durumu</title>
+    <desc>Türkiye ile dünya merkezlerine dair hava tahmin raporu ekrana geliyor.</desc>
+    <category lang="tr">Hava Durumu</category>
+    <icon src="https://iptv-epg.org/images/_jWEWZZe_YBdcSWKvVBBcw4B_dQLS7P4HtBGwVu5ZrMfdUv_re9mlhuCYIsncFwIkpx213d4eEDl6J13Y7D1mOF1rmH_IwmLoAiXeKSj2C6pmFFk3ya1Zy348basMLRUfe-jvAp5McdyOHCSmtVVkdWpGEx5kWJ9CbO0HmENaeKbauJS0YXnszKCfJu4nHmFw8V5EDlb" />
+  </programme>
+  <programme start="20270101100000 +0000" stop="20270101110000 +0000" channel="TRTAvaz.tr@SD">
+    <title>Musikihane</title>
+    <desc>Klasik Türk müziğinin ruhuna açılan kapıda, her bölüm bir eser, bir hikâye ve bir gönül yolculuğu izleyici ile buluşuyor.</desc>
+    <category lang="tr">Diğer</category>
+    <episode-num system="onscreen">S1 E44</episode-num>
+    <icon src="https://iptv-epg.org/images/VYrNHV0I1oBQlnrDbHQtlqA1uUA6Sj06Oft15Dt3gueSiR3kKyDQ3d6T984ueknMKoNa4CSHArmCUCw-DkBr6QK3ptEGejLYL1JsuhmwTvs7sl6_9tJnhQcQSE9zzxOEPxnq4eAEmPqXkvZTAOsGZnFtlw6iwq0loNHCTbMx-VWUcp2cdQaa8TRqW35ShYemwpIqQFM" />
+  </programme>
+  <programme start="20270101110000 +0000" stop="20270101113000 +0000" channel="TRTAvaz.tr@SD">
+    <title>Özbekler Tekkesi</title>
+    <desc>Özbekler Tekkesi, Millî Mücadele'de isimsiz kahramanların yolu oldu. Şimdi o günlerin izini, bu tarihî mekânın tanıklığında sürüyoruz.</desc>
+    <category lang="tr">Yaşam</category>
+    <episode-num system="onscreen">S1 E5</episode-num>
+    <icon src="https://iptv-epg.org/images/5de28NMOEmTmy0d3EIzcYhVIgZ6ACYzHU7stiMgwPvbuxUrPZ5IEuj_E2772O-dLrEfTEMEafM_TwE6-dPiY8GhtHO38NWTbLXG8DjYZLgBv0EpYIKHyBM03L9kkbzlLSd90ZWPlUDZBeIFObx_sjpHPnWr5Z3w4ELXrf2czZri4OjDwzacG_O0Kp2EB1IiIIXDER0tX" />
+  </programme>
+  <programme start="20270101113000 +0000" stop="20270101120000 +0000" channel="TRTAvaz.tr@SD">
+    <title>Gökyüzü Bilgeliği</title>
+    <desc>Türk bozkır kültüründen Türk - İslam medeniyetine ve Osmanlı'ya uzanan süreçte gökyüzü, doğa gözlemleri, astronomi, denizcilik, coğrafya ve mühendislik bilgisini anlatan program.</desc>
+    <category lang="tr">Belgesel</category>
+    <episode-num system="onscreen">S1 E14</episode-num>
+    <icon src="https://iptv-epg.org/images/WBihRpZad71HwqAy6vvKXb0dzysan3fGCKENUL8mQVUqptRPUXMj7uhC6CayGMt4wC-iLGX0GEBpywFZGcaz_YpbyEj8FjjvNyKmW-TDQXROE_kGxhWzcrLk0VgxDsNoTqgO2aTg7kKVYdJbMGdm3PWrETwTjly_KKg1iXvEUn7KJMfJGiZIsrfulG1XZmbvpyKAzh58" />
+  </programme>
+  <programme start="20270101120000 +0000" stop="20270101123000 +0000" channel="TRTAvaz.tr@SD">
+    <title>7'ler</title>
+    <desc>Türk dünyasının renkli mutfak kültürünü tanıtırken gastronomi ve eğlenceyi dinamik bir formatta bir araya getiren program.</desc>
+    <category lang="tr">Yaşam</category>
+    <episode-num system="onscreen">S1 E12</episode-num>
+    <icon src="https://iptv-epg.org/images/NhGD7tI0hvEGOLYedE3eS-RpR76mRzGTTJeN598PgmCcrFdlU6obhkdZ3I1iDv0czzMrqx3g8YOmGQZlA12DKz0YIqRCJqkgb3oe4qg-Sy4f90UBM7pwd40iZExAij0ck3ICeDs_JCjtvBvDCTk7FK5si1edo5C6X3uzCSNT16YmgS3TLrlj44HYaAXN4uMY8qP9VjH-" />
+  </programme>
+  <programme start="20270101123000 +0000" stop="20270101124500 +0000" channel="TRTAvaz.tr@SD">
+    <title>Bir Adım Bin Avaz</title>
+    <desc>Türk dili konuşan halklar ve ülkeler arasında dostane ilişkiler kurarak, ortak Türk kültürüne ait folklorik özellikleri geliştirmeyi, korumayı ve gelecek kuşaklara aktarmayı amaçlayan belgesel serisi...</desc>
+    <category lang="tr">Belgesel</category>
+    <episode-num system="onscreen">S1 E1</episode-num>
+    <icon src="https://iptv-epg.org/images/XSCJubnjXzIA1MkJG6dkYOQ5_kuVqbSP5pIzn1riZvpiHG57DH3JRNfhov3l5inRi98hzFf0VAMQQuS2W64wakWe_4vuS6vyQO34046GweUEq5Awz_CaJe_-1o_FNvLRx4xFVte_2ZQnnJTOYq1v3BGI4Ek9nALezRb-q5Gst80Fl8Qub_8LuX8bo6hi5m4-0kZcg_2j" />
+  </programme>
+  <programme start="20270101124500 +0000" stop="20270101130000 +0000" channel="TRTAvaz.tr@SD">
+    <title>Alperen'in Maceraları</title>
+    <desc>Alperen ve kardeşi Gökalp, Kut Saati ve çeşitli taşların izini sürerek Türkistan, Manas Yurdu, Talas Vadisi, Taraz, Yesi, Taşkent ve Semerkant gibi tarihi coğrafyalarda zorlu bilmeceleri çözer ve yol arkadaşlarıyla birlikte maceralara atılır.</desc>
+    <category lang="tr">Çocuk</category>
+    <icon src="https://iptv-epg.org/images/5jh9KbruegZDQytRDvWWBGMES9toCQSdUenORYfxLDgvMwqJ1qwzR_MqEhqyC21Hs5YIDDqlrlvme2xQn7TlAdEreLyxNFyCM9-xPxc1g_z4swyEgl1lHFouoWl9d6mpmApIVqNUYhhiFQjwV1Ap7K_JSPBpHJ18H5uD-LoqLTElm_f4K7KSUoDvkNra74lRhHyLDgse" />
+  </programme>
+  <programme start="20270101130000 +0000" stop="20270101131000 +0000" channel="TRTAvaz.tr@SD">
+    <title>Masal Otağı</title>
+    <desc>Dede Korkut hikâyelerinden Türk coğrafyasının dört bir yanından derlenen efsanelere uzanan; dostluk, sabır, iyilik ve paylaşma gibi değerleri işleyen masallar anlatılıyor.</desc>
+    <category lang="tr">Çocuk</category>
+    <icon src="https://iptv-epg.org/images/TY0vVqWDHGbii5LXnYvSYOQiwG7zFSIqZ6rTf0IPi0JdEh72OaH56-QP9da7VQ9LrJHN7DEvN_Ar0X1RWUC2FoxIs3DSBEF_mas5Eg0XNcduuOHtc4D3bJW2GSEU1v74ufYYlHSwZ1ADTdIKii4KwaVjfNZuy_GPEB3Ns4wJ_MKucEwJcifYOIwtw4cuQG8sbcLsB4AG" />
+  </programme>
+  <programme start="20270101131000 +0000" stop="20270101132000 +0000" channel="TRTAvaz.tr@SD">
+    <title>Oyun Avcıları Macera Peşinde</title>
+    <desc>Yiğit Alp, Tomris ve Umay'ın da aralarında bulunduğu beş arkadaş ve onlara rehberlik eden bilge kurt Börü, gizemli pusulalar ve kitaplar aracılığıyla zamanda ve Türk dünyası coğrafyasında yolculuklara çıkar.</desc>
+    <category lang="tr">Çocuk</category>
+    <icon src="https://iptv-epg.org/images/wVJDBm_J8GCx88I2Icr_Gf138Ima2qjb3nCisCBgpTj-UX54hI3AI4eEGjf4Uvh7KN4tinW5CuIXQQcoQlKNi9hmtjtm0fzZC-8VeAv_kUG_u8YltNZChydNme6KY6QGRC5SiPKGnpKONoMGKjtjv6bcEl9fFXqW8Fw7posNKYgaLmWzceOPboDCBl5w128jJs94_S66" />
+  </programme>
+  <programme start="20270101132000 +0000" stop="20270101133500 +0000" channel="TRTAvaz.tr@SD">
+    <title>Dedem Korkut'un İzinde</title>
+    <desc>Oğuz obasında geçen serüvenlerde Dede Korkut'un rehberliğindeki çocuklar; dostluk, cesaret, adalet, sabır ve dayanışma gibi değerleri öğrenerek karşılaştıkları gizemleri ve zorlukları birlikte aşıyorlar.</desc>
+    <category lang="tr">Çocuk</category>
+    <icon src="https://iptv-epg.org/images/rVvUfMgclAmTyBfpXuluQjM50LxregRh6kR_4up0uar6YzkOuTP6YkXrD_2Qkx7s4wLMmiTyoat2WyNBVFdZhIu6wGjA0QiQYmOEwaZU-uNdgpVqn65nkNiUNeUV05GlYofBgLiMtZmyU3HJ80NFnL7R_vyYSDd5ybDkjD8aRkbDADFh_QWaNqM3OstB-w7ve1zSKRbt" />
+  </programme>
+  <programme start="20270101133500 +0000" stop="20270101134500 +0000" channel="TRTAvaz.tr@SD">
+    <title>Turanbot Ve Kardeş Takımı</title>
+    <desc>2150'li yıllarda Türk dünyasının ortak dilini ve kültürel hafızasını korumaya çalışan çocukların maceraları ekrana geliyor.</desc>
+    <category lang="tr">Film</category>
+    <icon src="https://iptv-epg.org/images/qNZ2jxLUwzm8CjzZuTqr1tldIzTlv0CCuCpRo8NopqqYaO28MQvtb2-RTJHOxl_IpY6vhBD17JuzO86q-biKbGxn7HmJwFL7sAj9Up9Pey1JPUID-erz4iuA6R6pb5IeDFb6VbIdzoQADv2uw9xYdt4RdaYL_6O98CRr14DOA9EPjOWL3yt9udhqMZrt3n-3xma1Yae9" />
+  </programme>
+  <programme start="20270101134500 +0000" stop="20270101140000 +0000" channel="TRTAvaz.tr@SD">
+    <title>Gülşen'le Nasıl Çizilir?</title>
+    <desc>Gülşen Arslan Akca, çocuklara adım adım resim çizmeyi öğretirken Türk mitolojisindeki ve kültüründeki karakterlerin hikâyelerini aktarıyor.</desc>
+    <category lang="tr">Kültür &amp; Sanat</category>
+    <icon src="https://iptv-epg.org/images/7NQDwsBl00K-m5jvJ4I_0qTh2mP3gs-Jk9OnqjoryQMf-oM_w2mK5YPEoRl8p-HWiLCqeGpIcUAOgZcmQK7qkT4rUTe0UjG7KvLKnkKFBDc1NkxgKsPWjhEIJEqi4G-I7bPy1XNyk00iOeQyTFkzVsmfiVbi1aO2v4UoymkxMAhzl5nMBl3S5NKCmdxDARShsAayGziB" />
+  </programme>
+  <programme start="20270101140000 +0000" stop="20270101145900 +0000" channel="TRTAvaz.tr@SD">
+    <title>Avaz Haber</title>
+    <desc>Türk dünyasından sıcak gelişmeler...</desc>
+    <category lang="tr">Haber</category>
+    <episode-num system="onscreen">S1 E2536</episode-num>
+    <icon src="https://iptv-epg.org/images/e9b5Asc1HNwf6lfdwKldyRIKqTAzxFeElkHs-O9V7iRN5WUdxQQU1RO_A4Tx9CHULeKaV8ir1Z6jAGsdNVZKz2MFqAtMNZZwnVyM_AgV4X4oAbTGMexQqAuHJhBcrg9DUyu1nSdQ6Hnrlo-xvz9cVBwOmUEjovLtsJWW0uCzNtOj0kiDPrE8j6MdS10dnBLSeQVfCv_n" />
+  </programme>
+  <programme start="20270101145900 +0000" stop="20270101150000 +0000" channel="TRTAvaz.tr@SD">
+    <title>Hava Durumu</title>
+    <desc>Türkiye ile dünya merkezlerine dair hava tahmin raporu ekrana geliyor.</desc>
+    <category lang="tr">Hava Durumu</category>
+    <icon src="https://iptv-epg.org/images/LmeM1xcxg8aNMygP4UAuzixJKHRA5Dym6rcTvD-EY7Icbo0HWerlyOCrBLRsWsxIDdkSZH0i_UPGs5A1MY4E2-hQ0p-jowrrdyHlUasmPISzfTVr_G6mtmYirDChjWtTSjSQarYE9diRO6nWFrx2vfbwfeTPEQtLR-Ph5sr3vhET2dbbclZ8d49i7i9IN-SMks1B7mxR" />
+  </programme>
+  <programme start="20270101150000 +0000" stop="20270101150500 +0000" channel="TRTAvaz.tr@SD">
+    <title>Kazakistan Haber</title>
+    <desc>Türki Cumhuriyetler'de yaşanan gelişmeler aktarılıyor.</desc>
+    <category lang="tr">Haber</category>
+    <icon src="https://iptv-epg.org/images/P_fWt9v09RBp8rYmW2IbBviDrBv32y95ngo8Rm1ZPalTP7QiJ7Ck3-rR-_okfNffGxVPRHLdimZOblg0NH8w-PBB7PDUbbzwzhEAkkoyuyItST7fWBDCtVeL8GRs94p1OfiSuKCBQHeneQOueKNtIsq47cO2WKxWcDXZOos415Gonzi2f38D53fx2RL5Xokf4O84Zhhr" />
+  </programme>
+  <programme start="20270101150500 +0000" stop="20270101151000 +0000" channel="TRTAvaz.tr@SD">
+    <title>Kırgızca Haber</title>
+    <desc>Haber Programı.</desc>
+    <category lang="tr">Haber</category>
+    <icon src="https://iptv-epg.org/images/rnryVyaUcPnZxBd8uW6L7lRB_Z8x-lkPKm7ki2Eo-WSdAbB1NLDV0e_br2A5WMoem8yM_t2hrkck0uV9Ufh3q-O6bqRNG9OJBoCVSQNavfEf7E8pstCThnAgHyxEHxDkSeq3HoNJMCRw64V07Q0qTQzHMynfz5hR14N-ytvLhSyVUBdYpHSjZKZULSbt3v-aFuJ2KuWo" />
+  </programme>
+  <programme start="20270101151000 +0000" stop="20270101151500 +0000" channel="TRTAvaz.tr@SD">
+    <title>Özbekçe Haber</title>
+    <desc>Haber Programı.</desc>
+    <category lang="tr">Haber</category>
+    <icon src="https://iptv-epg.org/images/AOqhcP7lR3VyNsDKkaIRRjsYHEyL-is6c3EwR2MwRbwUnIrt4Vugja33hbOYJWMBgl5ORb9tWGOWSe4xxqPOfE49LHQ1e_5YnVs9bCRh_tAJ7BlN8ZB2cEtIDoAl1e1Z0BLUblFO62FhIjr-VrXUTfPMu8MDE8NZvOCY-5Jj6lkkys6XjDTnFEajDtveLW2T4_1TrbBy" />
+  </programme>
+  <programme start="20270101151500 +0000" stop="20270101152000 +0000" channel="TRTAvaz.tr@SD">
+    <title>Türkmence Haber</title>
+    <desc>Haber Programı.</desc>
+    <category lang="tr">Haber</category>
+    <icon src="https://iptv-epg.org/images/PbobjtyIV5_vYCAqMzqJdxzc3n9rixSdjQWfG_-7lEqAlvo3Y8yexBGcQcolObgcFNpIRX1oYbooHV3JFdWZGRfiuS3xt7hbqBIOKm_Wm1twUEn8u1v1N8Emic0-uQ-os9B9vCxy61x4QlIGelGfACQLY0iuBRrkuEDFa_wbRFO3koAP7Edgfv3kmoHtdxw1doXLkSlv" />
+  </programme>
+  <programme start="20270101152000 +0000" stop="20270101152500 +0000" channel="TRTAvaz.tr@SD">
+    <title>Azerbaycan Haber</title>
+    <desc>Türkiye, Azerbaycan, dünya ve Türk dünyası coğrafyasındaki sıcak gelişmeler Azerbaycan Türkçesi ile aktarılıyor.</desc>
+    <category lang="tr">Haber</category>
+    <icon src="https://iptv-epg.org/images/_j77IFj9N88ocrd5xt_WHQZx30MdzLyk6mablDbs_Z0lQp6muGf3NQ315CWAIJRS6Hf5j7fxIvOZHVR4gXVsbUZKjf4OL-WNreqFILefdUodPySjAiKVI2l8sTH-Mfrcx7p1DwXW2kTxiwZF5gT5U48pNVIp63l7OC118c-j2sJvU_TqKIVGJHf4Hzj1JZ502r8-7xDS" />
+  </programme>
+  <programme start="20270101152500 +0000" stop="20270101153000 +0000" channel="TRTAvaz.tr@SD">
+    <title>Rusça Haber</title>
+    <desc>Türkiye'de ve dünyada yaşanan gelişmeler aktarılıyor.</desc>
+    <category lang="tr">Haber</category>
+    <icon src="https://iptv-epg.org/images/9oDwhYzlnlB6aPWJopzb6Jmr_TBo8dnmOMacQIx6S8pZA1NPrliDZzzJuUGsKCm-CVqYICkCZuohwmFHZMEv7rnEG9s8eZnqdyctYTVvCjFX6QC2U709Ihk89iyHGaYaYFVI2g95I9CScLbQplZ8K5bSLrshrE01Z3gFfNFHQxuxwgungcPov9wASMDrhOCwfcTQTgDI" />
+  </programme>
+  <programme start="20270101153000 +0000" stop="20270101161500 +0000" channel="TRTAvaz.tr@SD">
+    <title>Sence Bilir Mi?</title>
+    <desc>İzleyicinin kendisini gözden geçirme, bildiklerini sınama, bilmediklerini öğrenme imkanı sağlayan hafta içi beş gün izleyicisine keyifli, öğretici, eğlenceli bir deneyim sunan yarışma programıdır.</desc>
+    <category lang="tr">Yarışma</category>
+    <episode-num system="onscreen">S1 E152</episode-num>
+    <icon src="https://iptv-epg.org/images/_Y8ufm0aoe-RvFTLsXCShamVI0r2UB0M0-4MTo1-rsg1vR3dpdwvWQVGU7QBujQDGEsz6MyOhWcqS-cnPP53PfL6rDuiENXvRKeqPpjrpTMESblRkWpEubpjOqPs7F2_QRilb6v1RIZlKT9-dDLWcaCLKg-BUXbUreVSEPXD8-M65ebhVDtKSsp5jmPD4NgYVjFJSi_F" />
+  </programme>
+  <programme start="20270101161500 +0000" stop="20270101163000 +0000" channel="TRTAvaz.tr@SD">
+    <title>Bizim Hikayemiz</title>
+    <desc>Türküler, kültürel miras ve ortak hikâyelerin anlatıldığı program.</desc>
+    <category lang="tr">Yaşam</category>
+    <icon src="https://iptv-epg.org/images/Wjb5vJu0mWwUTig7blGikp7dUB2O5zTjJYjpx1QJ_CCWwVx0F0Xnx0M_di1C-gJr1MhUUGmibskKZ6vmA_mKETkeZNKRdZG02YgwK8I5sIDN6S4PshIeBYgz1cKyC60-ejZ3m6nGxU4EzC5p_SQcyhcYCrHGyj4i8O1EFNho_3ir_t_haFn2O3t-ROKJZvLqpsBCTu_4" />
+  </programme>
+  <programme start="20270101163000 +0000" stop="20270101170000 +0000" channel="TRTAvaz.tr@SD">
+    <title>Köydeki Lezzet</title>
+    <desc>Anadolu ve Türk dünyasının farklı coğrafyalarındaki köy yaşamını, yöresel tarifleri ve mutfak kültürünü anlatan program.</desc>
+    <category lang="tr">Belgesel</category>
+    <icon src="https://iptv-epg.org/images/Y9xfBoXItHwaCIQ39v3fy1FgVSmO8o13y27R16rtzxJNDazK0WNL-BgfDYV-n8TSmlGWuW6l7qAbX7U8ZdSY3JdgvwObbRZwICOP3Sexs_EF0RppWa6ao3UEEEMQlHYhkj3bYUoPwa6M9KR2xEu6PZ39lo-4yFJG29tbEg1UibyZiWMIA48XvuHl9YzDOt2s9xlgMBY_" />
+  </programme>
+  <programme start="20270101170000 +0000" stop="20270101173000 +0000" channel="TRTAvaz.tr@SD">
+    <title>Şiir Gibi</title>
+    <desc>Sözün ve ezginin kalbe dokunan gücünü ekrana taşıyan program, şiirlerin ve şarkıların satır aralarındaki gizli hikâyeleri gün yüzüne çıkarıyor. İzleyicisine kimi zaman hüzün, kimi zaman umut, kimi zaman da coşku yaşatan bu özel dinleti, duyguların en saf hâlini izleyicilerle paylaşmaya davet ediyor.</desc>
+    <category lang="tr">Yaşam</category>
+    <episode-num system="onscreen">S1 E46</episode-num>
+    <icon src="https://iptv-epg.org/images/ZbLbHuIP9FgehUJCCYE1QDQXa2R3dEjC6XjMS4wL-zUCCSVeXA8PdDaOUvthNy1_7HEHd_UvLmyvURvUVfRXhszHrmI_DzCr67HdBWsCFoPb3_pp4eR0jp8FUd1kc05hmswJ7qtarMA-gOL4yjfn4JFsDuCCcNweLok4egzQW1PbLUv_MJcGZS5iVVisKKbacx7K4SDP" />
+  </programme>
+  <programme start="20270101173000 +0000" stop="20270101180000 +0000" channel="TRTAvaz.tr@SD">
+    <title>Macar Bozkırından Anadolu'ya</title>
+    <desc>Türk ve Macar halkları arasındaki kadim tarihî bağları, ortak kültürel mirası ve yüzyıllara dayanan dostluğu konu alan belgesel ekrana geliyor.</desc>
+    <category lang="tr">Belgesel</category>
+    <episode-num system="onscreen">S1 E13</episode-num>
+    <icon src="https://iptv-epg.org/images/_ofSCR5hbZvARZ6gGwCtHbG7sVOSDGrEs1DV5qKgYutpgs-KQzG0IMj_PYtvk5vM4eJf6DVGFyCI7GL6NsTb5SVopzOjpZcb6ryCWubDsDInVo4mM6Io2N0Wg-TANaVSUVy07A8zIWf9lP86ZulzgTqmoR4wimUW-KTankXclYUW4zc_nVgMbETEosrMR_S3-RiJHhbT" />
+  </programme>
+  <programme start="20270101180000 +0000" stop="20270101190000 +0000" channel="TRTAvaz.tr@SD">
+    <title>Kendi Gök Kubbemiz</title>
+    <desc>Tufan GÜNDÜZ moderatörlüğünde Türk dünyası ortak tarih anlatısı ekseninde Türk kültürünün ortaklığınıvurgulayarak bağları güçlendirmek hedeflenmiştir.</desc>
+    <category lang="tr">Yaşam</category>
+    <episode-num system="onscreen">S1 E53</episode-num>
+    <icon src="https://iptv-epg.org/images/ixV-1ZRKALQC2dHqIIFzYNwvxF0IqTBn7Kj6onQ02fOrCs1GqiwBSoy3-ObzWuwYn5ZZsuikjEqVS6u7-TatPSX5DJtN7PnqfwK25A2lMOM8qMWs41h01Qjo3AAcTntRQUhiG-Yl_gMIvqqW6vsEh07iDL6LMzw8pmkSMT52tZ77mqcAy6S9GzoctO8Y18lS7nQIXTlW" />
+  </programme>
+  <programme start="20270101190000 +0000" stop="20270101194500 +0000" channel="TRTAvaz.tr@SD">
+    <title>Hilalin Gölgesinde</title>
+    <desc>Anadolu'dan Balkanlar'a, Kafkasya'dan Türkistan'a, Akdeniz'den Afrika'ya uzanan koca ve kadim coğrafyanın tarihi, kültürü, dili ve insan hikayelerianlatan program.</desc>
+    <category lang="tr">Yaşam</category>
+    <episode-num system="onscreen">S1 E53</episode-num>
+    <icon src="https://iptv-epg.org/images/kRY3WBKfzh-ExXE87EMiGUeY_pZorgye39_6AEXF0xF1l19K9FVuYp7tijt_-IuW5bUFQijmZr9StK-vfaxllysIrn_R_PTMsEZj0seIZjsuiwirzQrI699eJ42oG6tbXbB63kE6p5O7SuXz5ubuzzc-bx9L9DiFoJqlvDRe4lUV7U4-FcaBp0lED5qrHewdOUVYq48" />
+  </programme>
+  <programme start="20270101194500 +0000" stop="20270101200000 +0000" channel="TRTAvaz.tr@SD">
+    <title>Bir Adım Bin Avaz</title>
+    <desc>Türk dili konuşan halklar ve ülkeler arasında dostane ilişkiler kurarak, ortak Türk kültürüne ait folklorik özellikleri geliştirmeyi, korumayı ve gelecek kuşaklara aktarmayı amaçlayan belgesel serisi...</desc>
+    <category lang="tr">Belgesel</category>
+    <icon src="https://iptv-epg.org/images/cKOufegC3zmIWnl5pGPUaHGDbMVtjzRh2qO5FDS2spp3kd6iKmZXc9Ipt6gTpFwYTvjdxcIdyYRCgH7Ml3DKv3ywxWCWvajVlZXUCNUm63rNEL0rANIco2MK6OmGVNJBdRo1gMClxkkvdF1D_mXyuaG_cRDaHjTy0sEG5xhe6S-a-Ba51v_cPvuEQiw5TfO3vTUSfu8_" />
+  </programme>
+  <programme start="20270101200000 +0000" stop="20270101203000 +0000" channel="TRTAvaz.tr@SD">
+    <title>Toy Günü</title>
+    <desc>Türk dünyasındaki düğün, nişan, beşik toyu, sünnet ve yaş toyu gibi köklü kutlama geleneklerini ekrana taşıyan belgesel programıdır.</desc>
+    <category lang="tr">Yaşam</category>
+    <episode-num system="onscreen">S1 E1</episode-num>
+    <icon src="https://iptv-epg.org/images/nzHyV2KF0UZgvxofiHbEGEttXItAqr5ntxNHXidJbw020nndB-N81yJkYkNBt2q7MIbWwNdlN7PV64CfjrcLjAJ14ubeO55a7UUeppX_CfCnezcLdMbsQGMQR0LFf0XGnocgsHrJKl4tpRh3KWmFIZnsPIL6z_pcGwJTCPcALOe1paKi1YLWgM-G-CNKMhu5PCqyFMn0" />
+  </programme>
+  <programme start="20270101203000 +0000" stop="20270101211500 +0000" channel="TRTAvaz.tr@SD">
+    <title>Sence Bilir Mi?</title>
+    <desc>İzleyicinin kendisini gözden geçirme, bildiklerini sınama, bilmediklerini öğrenme imkanı sağlayan hafta içi beş gün izleyicisine keyifli, öğretici, eğlenceli bir deneyim sunan yarışma programıdır.</desc>
+    <category lang="tr">Yarışma</category>
+    <icon src="https://iptv-epg.org/images/W6VROjDOZS0kxz74K0HHLSvk6c6aQH3bJ7cCEyrYXD43DGsG8MTrbyK94dNFZFW0Fzgeap1fwCai-efP-RLwMBbymvXVi9Zk_r_c8Yc7meIwQjFYiDf6Fa0vCtqVARSKPloaTjuGhKWJ4Zm9QOhg6rudGvU8cvR37S55dnW7t3skfQq07VWkdcIYwdYGkwSeoGfccZTa" />
+  </programme>
+  <programme start="20270101211500 +0000" stop="20270101213000 +0000" channel="TRTAvaz.tr@SD">
+    <title>Gönül Gözüyle</title>
+    <desc>İnancın, kültürün ve geleneğin izinde. Bu program, tartışmalar, röportajlar ve samimi sohbetlerle, anlam dünyamızı şekillendiren kavramların gündelik hayatımıza nasıl yansıdığını gözler önüne seriyor. İzleyicisini derin düşüncelere davet ederken, hayatın özüne dair yeni kapılar aralıyor.</desc>
+    <category lang="tr">Yaşam</category>
+    <episode-num system="onscreen">S1 E39</episode-num>
+    <icon src="https://iptv-epg.org/images/cCGeAUqwnby0qKu9FMWqbuBXujj5KsP8o4T5bKdLHVuF3HLRdQNZxUzC-gaSMHBUBjcyChD1AZq01HRM7rWmjuWrCsrmIyoh5f9RJw94RKQN7diomvhTwumWHvp2WvB9v8ZW0P1hNVhxCetwIcoRD9g2TmFodHtN5UWsEpjq3-xH0d1QuoFq-OV908Llw2bAgXUWKMnY" />
+  </programme>
+  <programme start="20270101213000 +0000" stop="20270101220000 +0000" channel="TRTAvaz.tr@SD">
+    <title>Avaz Gündem</title>
+    <desc>Türkiye ve dünya gündeminden başlıkların yanı sıra Türk dünyasına ait özel dosyalar, canlı bağlantılar ve bölgesel haberler ekranlara taşınıyor.</desc>
+    <category lang="tr">Haber</category>
+    <icon src="https://iptv-epg.org/images/4gHvKRfbr-soB4DOfLz5WbPLPi08FKRRDR1PMG2tI28UbRPL4wQI7J5U94DqG3nu-kUZ4tuELY7MrOY4Gt_nuCI0SLM4wn_QkXWBH6OmqwiLswYWEx_EDd3ZCYkawQdhnD0zbYYihjytsWAPoSLap-9Lea2qDWjTtJalO6Le4I-EzlaTFXg7LXLDJ9eCdO5pzM9L6cO3" />
+  </programme>
+  <programme start="20270101220000 +0000" stop="20270101223000 +0000" channel="TRTAvaz.tr@SD">
+    <title>Şiir Gibi</title>
+    <desc>Sözün ve ezginin kalbe dokunan gücünü ekrana taşıyan program, şiirlerin ve şarkıların satır aralarındaki gizli hikâyeleri gün yüzüne çıkarıyor. İzleyicisine kimi zaman hüzün, kimi zaman umut, kimi zaman da coşku yaşatan bu özel dinleti, duyguların en saf hâlini izleyicilerle paylaşmaya davet ediyor.</desc>
+    <category lang="tr">Yaşam</category>
+    <icon src="https://iptv-epg.org/images/zVfR1vlSHgXjDGoj5dDaGLkydZvabrzJ9W1ft5o2dy8gk5kHbiXh_WQ7qOFW5Ik6edNOO6Hrl9togHnPT4ozBnZQ4Ixoz67NderqmfntFMXMYgbB-8ox72UW_MrYcb0Pw1aILTgLHHLp33dBbAipOSidJxqKP5tVHSnvJgMB97Z6II6R_lOWlAA3x-jM39-0De8SJAwS" />
+  </programme>
+  <programme start="20270101223000 +0000" stop="20270101230000 +0000" channel="TRTAvaz.tr@SD">
+    <title>Mirasın Rengi</title>
+    <desc>Türk dünyasındaki şehirlerin tarihî ve kültürel mirasını ressamların fırçasıyla tuvale aktaran program.</desc>
+    <category lang="tr">Kültür &amp; Sanat</category>
+    <icon src="https://iptv-epg.org/images/3TN5lhf9ORzfFhZ7MR_yZH2PiWjKSSt5at-wFuOXblbgAqShDllYbnwfGqu95Xd2TZoJ_dOGvSjmdegD37TfDFbXjUAv8lgprPS3H-5GQpPmRIATCpzPRzvKOrqXnLTxwefl_q8YxyhIIzfz9MKexHu1s5LQ32kCvXqG9tIk-OG77BG-_pTMJ_h_Emu_ziJ22InNjuoC" />
+  </programme>
+  <programme start="20270101230000 +0000" stop="20270101233000 +0000" channel="TRTAvaz.tr@SD">
+    <title>Özbekler Tekkesi</title>
+    <desc>Özbekler Tekkesi, Millî Mücadele'de isimsiz kahramanların yolu oldu. Şimdi o günlerin izini, bu tarihî mekânın tanıklığında sürüyoruz.</desc>
+    <category lang="tr">Yaşam</category>
+    <icon src="https://iptv-epg.org/images/vhOWYrYVBioU2Nos_xSO3dsbAy0cGb4fmFUxc983m_6h2TbSixbFNRnde8Cham2QLcgc7dx2Rg5WDVCKOYtvYcrrF13C2g0b-YSZjuamx0-6Vq4gpr0p1Ma11fsMAqIXqdm6aHJ5tFOE53zjkvrQMazOOHBBK0f_igzVKzOWQRThHsuXA7S_fy1LWJGRo35zPlKS-TfY" />
+  </programme>
+  <programme start="20270101233000 +0000" stop="20270102000000 +0000" channel="TRTAvaz.tr@SD">
+    <title>Gökyüzü Bilgeliği</title>
+    <desc>Türk bozkır kültüründen Türk - İslam medeniyetine ve Osmanlı'ya uzanan süreçte gökyüzü, doğa gözlemleri, astronomi, denizcilik, coğrafya ve mühendislik bilgisini anlatan program.</desc>
+    <category lang="tr">Belgesel</category>
+    <icon src="https://iptv-epg.org/images/9xVWcKGTIUfznbIjhj5p_b_puZPr_EacS9fgD0r-Pj3rt98A_16p0iJRbYsz9RwLBwIr0K311z2nn2j2-aaN99kLkt1CeKC9gMafEFXMGMzxJ3OQNyhTIEbx7b9IkXUOmfFcBsmT1g3oOi6VO02_ZuJe12N0nv_01NOqSlJCKdWdUSltFtPfpYc_iG1At-qgAG9iIZGB" />
+  </programme>
+  <programme start="20270102000000 +0000" stop="20270102003000 +0000" channel="TRTAvaz.tr@SD">
+    <title>7'ler</title>
+    <desc>Türk dünyasının renkli mutfak kültürünü tanıtırken gastronomi ve eğlenceyi dinamik bir formatta bir araya getiren program.</desc>
+    <category lang="tr">Yaşam</category>
+    <icon src="https://iptv-epg.org/images/s13BFXD3jQxfbblPCXTF7J77bAhH2V-PGNQekSgZULfsHpPldSY8OVxh6Nf4cST8MLc3JJSdTk5l4_FfwamGXWOvrH1oyThE0cFEkPdqR4ytdVtHqnOc2BmuHlAuKmGjEpQTiSxaTJaLpTcB4a95jmaY4LFrtoWIcWyCuB0oCqdsA9JMj3yloa6NeKjn_MfisKJtQKqN" />
+  </programme>
+  <programme start="20270102003000 +0000" stop="20270102010000 +0000" channel="TRTAvaz.tr@SD">
+    <title>Macar Bozkırından Anadolu'ya</title>
+    <desc>Türk ve Macar halkları arasındaki kadim tarihî bağları, ortak kültürel mirası ve yüzyıllara dayanan dostluğu konu alan belgesel ekrana geliyor.</desc>
+    <category lang="tr">Belgesel</category>
+    <icon src="https://iptv-epg.org/images/mK7pS1pnmAfil1Tf7CDrgBgp-DT5jcHRzUkoPiyvLvxBFRUzdw0tFhV-OEYkSuCvFTzso0iqRE5ecaZIWBoSc2Uv9-zv_PQn4TgN1nOvBVcSqV28oyTSAeMXsqoV9SP-XABPFLI4lcW_vB4cCX9_xCMkS2UWZfDr923_-1QrWu6tl5N4kNAXowGEqIAcf4cHlnL4QquS" />
+  </programme>
+  <programme start="20270102010000 +0000" stop="20270102014500 +0000" channel="TRTAvaz.tr@SD">
+    <title>Hilalin Gölgesinde</title>
+    <desc>Anadolu'dan Balkanlar'a, Kafkasya'dan Türkistan'a, Akdeniz'den Afrika'ya uzanan koca ve kadim coğrafyanın tarihi, kültürü, dili ve insan hikayelerianlatan program.</desc>
+    <category lang="tr">Yaşam</category>
+    <icon src="https://iptv-epg.org/images/YbBFz4RkICC0c9rTKI1ntxD5MYkktz3q0n1p1Oq2xJ0GcsU1Q1bRJi_tr9Xo8tI6eynipFtEA_86cqHhv4KtMmpLB5kPxfGynZvQrcr3sGTud9hPAAL29joZWhJRr0UzaPycqKQyM0gYmlebk4V0s4xZMTNGosPzfIoH6GexBNkUmLuVJ-wh81QJ3ZiNX827K1RFjEcF" />
+  </programme>
+  <programme start="20270102014500 +0000" stop="20270102021500 +0000" channel="TRTAvaz.tr@SD">
+    <title>Yükselen Projeler</title>
+    <desc>Türk mühendisliği ve uluslararası iş birlikleriyle yükselen mimari, teknoloji ve altyapı projelerinin hikâyelerini anlatan program.</desc>
+    <category lang="tr">Belgesel</category>
+    <icon src="https://iptv-epg.org/images/owBM0sDMN4N3e7g991rL9hEx4krB9fa8rcCUKEKLujbeNzU_ALosWU7TCtqOdAQvb5IdIteudzdWSF8089b8uO4KvTaCj6RPBXwWcUeN4KVCFiS5O5JRAFpcYPkMCqaiEYeP-rvBTI0lPt7gQswrGi1jTCHbU67iPHRCYIlTdK4it8O0lyEGpwrdpRIiF8Ty_kQo9Y0h" />
+  </programme>
+  <programme start="20270102021500 +0000" stop="20270102024500 +0000" channel="TRTAvaz.tr@SD">
+    <title>Toy Günü</title>
+    <desc>Türk dünyasındaki düğün, nişan, beşik toyu, sünnet ve yaş toyu gibi köklü kutlama geleneklerini ekrana taşıyan belgesel programıdır.</desc>
+    <category lang="tr">Yaşam</category>
+    <icon src="https://iptv-epg.org/images/e90GjEBp6GUm_-pZ8xz5kQRg0OyMoDjrPl2H8UKpV24AaamLBWVJvNAtW3uTbvxVBCfwbiL_ulrmUr92Xo4afXc9ZO1PLdyNW_S3Vimu5Niq5Tqj-2V4YDo_BzJ1Loz5C0-AzQsvMGuP21WI5fdDoOuED_208lAF0rUpV-mnwqJpZr3c88pqKy2Oz1Gang45lgONy7Zl" />
+  </programme>
+  <programme start="20270102024500 +0000" stop="20270102025800 +0000" channel="TRTAvaz.tr@SD">
+    <title>Anadolu Alperenleri</title>
+    <desc>Orhan Karaağaç'ın sunumuyla TRT Avaz'da yayınlanan ve Hoca Ahmed Yesevi ikliminden beslenip Horasan'dan Anadolu ile Balkanlar'a uzanan gönül erenlerinin hayatlarını ve irfan mirasını ele alan kültür-tarih programıdır.</desc>
+    <category lang="tr">Belgesel</category>
+    <icon src="https://iptv-epg.org/images/ZcUtiESeFadSYLilU-3wZboLY1YhipzfRvY55sPi8WTzUfND4lgOSiwjKPMshGRcqb5b0CDSkb8IaNoeEHTfHOXJzxKHLx2BlXT63N892tk3zC2VTe9Uuh5fyDQHEpEbvya531ZC1fg_-xR5aZL2IGJ3UDudSQ1YS7KM-riB7s1dkcrO627Jjd3nkUo91fsPU61JpbAy" />
+  </programme>
+  <programme start="20270102025800 +0000" stop="20270102030000 +0000" channel="TRTAvaz.tr@SD">
+    <title>İstiklal Marşı</title>
+    <desc>Milli Marşımızın okunması.</desc>
+    <category lang="tr">Yaşam</category>
+    <icon src="https://iptv-epg.org/images/cJX_7yJpUmEygo9pphmYRKZoXV5GGhCKlntw1xoZCxCpYpFAtLdjvotK9DuvHRfj16F2-5SKe91pQgcdWTECZLb-g85NISQq43Pbr5BgT1C2gfGGKeZ0OG2DFMDb7bOvhQsPBFpLjiGzYJnkeXzy-tU8Jku63ha_OIXUDwlKi-g5rhzFbG7Qs3NoqjMxt-BnQhSJYbgL" />
+  </programme>
+  <programme start="20270102030000 +0000" stop="20270102030500 +0000" channel="TRTAvaz.tr@SD">
+    <title>Kazakistan Haber</title>
+    <desc>Türki Cumhuriyetler'de yaşanan gelişmeler aktarılıyor.</desc>
+    <category lang="tr">Haber</category>
+    <icon src="https://iptv-epg.org/images/2DL_RobaWV6IZoUSx9lPsX2eQ14E38Xiie2cfH6gBksh-Y3fVIQocCSC7BY1jkb9jcAYPKJpsg4N5PbkRr7Bdb9qir0zZz5q3DcqndgghOjkC_Nd0t7BVIPs4i49hwRcDu2gc29yqg7TPAIsw2QZJMG_6COc7WwttWr-JC8eA-qdSyHxxSVXX7ZS-YBsRMzFWpHYyPY" />
+  </programme>
+  <programme start="20270102030500 +0000" stop="20270102031000 +0000" channel="TRTAvaz.tr@SD">
+    <title>Kırgızca Haber</title>
+    <desc>Haber Programı.</desc>
+    <category lang="tr">Haber</category>
+    <icon src="https://iptv-epg.org/images/uEJgvXIyI0KaIXTndCU-nUL9-XtG13m_J8Y7Bi3E4znNSUkVpv7DOgxJMRPQtd8Osrqze7RcZl0vDFOLf79SVYskwYdK_LMxFvtAJ-2IjOp1RIJUuXIKvsVSKGlOH6NCrAq_KAdILOU2_hVXjGAknCaB-P3-BJNz-Ar2vWbTewSCIIfEBoW20K9K7JwBGn8LaXp6ZGRp" />
+  </programme>
+  <programme start="20270102031000 +0000" stop="20270102031500 +0000" channel="TRTAvaz.tr@SD">
+    <title>Özbekçe Haber</title>
+    <desc>Haber Programı.</desc>
+    <category lang="tr">Haber</category>
+    <icon src="https://iptv-epg.org/images/eZBAzOJBGmCUh1I_hoGnlSLsUXjvCmBRzb75HiNmHlOG2eJObLEyiVeHdxLRtDnSG7WvZs43yi2zoXiWKRa7d64zro2SCp_axvnQ2UkqC-aiynZFnu23ceR1kds4DWziMAaQQeNPdAiivCxpMJruW8gkP9wJ4ZMRyhKHdwRvIUr7yPEB-hWeY2Bw__0mYeZZI0a12CyI" />
+  </programme>
+  <programme start="20270102031500 +0000" stop="20270102032000 +0000" channel="TRTAvaz.tr@SD">
+    <title>Türkmence Haber</title>
+    <desc>Haber Programı.</desc>
+    <category lang="tr">Haber</category>
+    <icon src="https://iptv-epg.org/images/2PySO8fLRa5qJSP8-IBiDmZoo8OgyTTu5GGSYMU-FDKFhUtGsnklfeujHK8PXQKlugbxG6VQF7oqJGi7tkhu59X3ldEz11yIikVHCKucOJcKZaWeudyWaRn5PptPPudEtWIlt5_ddrFH9kys5JlOgxLs-3Fha90wzY18PLjbof2IznrbiKHBKinjeb9yPDMIJbP-tFAw" />
+  </programme>
+  <programme start="20270102032000 +0000" stop="20270102032500 +0000" channel="TRTAvaz.tr@SD">
+    <title>Azerbaycan Haber</title>
+    <desc>Türkiye, Azerbaycan, dünya ve Türk dünyası coğrafyasındaki sıcak gelişmeler Azerbaycan Türkçesi ile aktarılıyor.</desc>
+    <category lang="tr">Haber</category>
+    <icon src="https://iptv-epg.org/images/4gNP6o7P92ERQOAa5FrBvFaCuvjwgsiS1PNpquYZQvArz7RyfZwjPimvxokM282vx5ZCS6jJyF7cg7nuuOpnEqjLwJAQhF_lIYq3leCrmWs_NHELtehad3BFQZjVMzp3i56iPtXUbYBzVMPy3P35ZuLzBEDAOzHSuJoSqm-EfMTtf1BeOeJTwKQGFE2poeBk0QaZH9tN" />
+  </programme>
+  <programme start="20270102032500 +0000" stop="20270102033000 +0000" channel="TRTAvaz.tr@SD">
+    <title>Rusça Haber</title>
+    <desc>Türkiye'de ve dünyada yaşanan gelişmeler aktarılıyor.</desc>
+    <category lang="tr">Haber</category>
+    <icon src="https://iptv-epg.org/images/X78nnQOkdT_o1wWUDKkgrIYHtV2bvu1f4dn578_L_kPOwKC-Zd7zcKo6un5i7D9LF_em2KPcCg4nSvRXRsbdomm2mjUWrWAl_KWTUKIUFqxq6Fg0PzWWlZxf7M0SPQKonR8Mq4mvQbbvgLmejGTfKvedUBjDmbdXyNR1dypiwKN9YX8Bi3UVAr-72LAefKso4qPODN86" />
+  </programme>
+  <programme start="20270102033000 +0000" stop="20270102040000 +0000" channel="TRTAvaz.tr@SD">
+    <title>Avaz Gündem</title>
+    <desc>Türkiye ve dünya gündeminden başlıkların yanı sıra Türk dünyasına ait özel dosyalar, canlı bağlantılar ve bölgesel haberler ekranlara taşınıyor.</desc>
+    <category lang="tr">Haber</category>
+    <icon src="https://iptv-epg.org/images/q6Kl6CuvFbp3svFP57sL343kl2Vd3uBZ0hcvBktaNq4oqrtub-j134i8REupeXzNL0jErVn6Vdqiy3B4mxbb0mdnPXfWc7dbdDOdy1Ttk5PEGljrHs86lcyMnXWxSmkY04ZqOb8fTpuh_A57LsWR-zDhOW-bIlETa9Y8dojmxkzQD5Xdv0NNeRUrGMxHsITxGCROOfBG" />
+  </programme>
+  <programme start="20270102040000 +0000" stop="20270102041500 +0000" channel="TRTAvaz.tr@SD">
+    <title>Alperen'in Maceraları</title>
+    <desc>Alperen ve kardeşi Gökalp, Kut Saati ve çeşitli taşların izini sürerek Türkistan, Manas Yurdu, Talas Vadisi, Taraz, Yesi, Taşkent ve Semerkant gibi tarihi coğrafyalarda zorlu bilmeceleri çözer ve yol arkadaşlarıyla birlikte maceralara atılır.</desc>
+    <category lang="tr">Çocuk</category>
+    <episode-num system="onscreen">S1 E6</episode-num>
+    <icon src="https://iptv-epg.org/images/1vbkAsVEwGxRgFlJ2wcNfE4SXMxay08E-z5pUvMA3iq7wDFXEjDBkm7415QenuOXt4jOR1HUyWyAITXOeF_1E2-QDudav1UL8AwGm7P48N-Wk-seB2EDnpnslK-65qG-N8q5sKaQbCAh2ZSqf4gTRBFu61E3IhQG_ByWZAWvsZeHwWN8gEVN-Zjx_fvSei82qmBQdohp" />
+  </programme>
+  <programme start="20270102041500 +0000" stop="20270102042500 +0000" channel="TRTAvaz.tr@SD">
+    <title>Masal Otağı</title>
+    <desc>Dede Korkut hikâyelerinden Türk coğrafyasının dört bir yanından derlenen efsanelere uzanan; dostluk, sabır, iyilik ve paylaşma gibi değerleri işleyen masallar anlatılıyor.</desc>
+    <category lang="tr">Çocuk</category>
+    <episode-num system="onscreen">S1 E14</episode-num>
+    <icon src="https://iptv-epg.org/images/Lle0zn-t86KFtRGW15qDgGqbw0vT-HV9KSxYIU9n66R9tCEeRKwTduIY9CxmHzw-QS_v4Cz1ZTW-_n9LSrfk7l4TkpUVGBhpI6VLNdeqLlnrqH_irZQ-TfvCNfOWvqVnXOqttHgGY2jIBKDARZ5RP7jheUUl4ssFYt2EkhaqQHxcEilU99hZmT-jPC8XM1f-K-BTeDa2" />
+  </programme>
+  <programme start="20270102042500 +0000" stop="20270102044000 +0000" channel="TRTAvaz.tr@SD">
+    <title>Dedem Korkut'un İzinde</title>
+    <desc>Oğuz obasında geçen serüvenlerde Dede Korkut'un rehberliğindeki çocuklar; dostluk, cesaret, adalet, sabır ve dayanışma gibi değerleri öğrenerek karşılaştıkları gizemleri ve zorlukları birlikte aşıyorlar.</desc>
+    <category lang="tr">Çocuk</category>
+    <episode-num system="onscreen">S1 E6</episode-num>
+    <icon src="https://iptv-epg.org/images/3LWyw74owAsVNZIVxarlW96Z8R1vl3R2ksbtgx9YMie9NscTltnzXyjvpyu1tlnPBlWDXeXESiUOBUndDM-6-4mc6wUY89VX-JgUDtq-1JIUyJNKo9bxtL9P94u-wAi6q-aEgCXyeNPFC80XrXwdAmjdiBrU1b1cK05sWET2N_v5cWdR26tbKQ0dl1eD5nR4QW74zt-X" />
+  </programme>
+  <programme start="20270102044000 +0000" stop="20270102045000 +0000" channel="TRTAvaz.tr@SD">
+    <title>Turanbot Ve Kardeş Takımı</title>
+    <desc>2150'li yıllarda Türk dünyasının ortak dilini ve kültürel hafızasını korumaya çalışan çocukların maceraları ekrana geliyor.</desc>
+    <category lang="tr">Film</category>
+    <episode-num system="onscreen">S1 E38</episode-num>
+    <icon src="https://iptv-epg.org/images/aeyzCop4_VWkQvC29YANh3iFz5By4WWaV8F7t0hdRzxaxWuPkx8OsrGcmBZI6hNzS60YjtYwNgLLxIiGH3mA34RKh4S5y2FGtGqCOQv7LgpaJfoDIG3PTTnzwaWy-VQDL3M7EhfHwjIccOefnWGZn8GK7iURUUM1nNHmXOv_GYv3OOc994clye7XmS3eL4P7sstvqjPX" />
+  </programme>
+  <programme start="20270102045000 +0000" stop="20270102050000 +0000" channel="TRTAvaz.tr@SD">
+    <title>Oyun Avcıları Macera Peşinde</title>
+    <desc>Yiğit Alp, Tomris ve Umay'ın da aralarında bulunduğu beş arkadaş ve onlara rehberlik eden bilge kurt Börü, gizemli pusulalar ve kitaplar aracılığıyla zamanda ve Türk dünyası coğrafyasında yolculuklara çıkar.</desc>
+    <category lang="tr">Çocuk</category>
+    <episode-num system="onscreen">S1 E32</episode-num>
+    <icon src="https://iptv-epg.org/images/d_6OdKhZr0CjtGkyqKO0fMZWGoxDokXXGeWGJABLRY3ANvYLqK-wkh7UCpW66zREwL65MHAskp2LCjIov8K0AHD9AB6n9fyB5P9tduF9mtOBIvB4QGtlEjFCp-picVsUKh2VZuTzVydfOcGnbm5M5Ua7ZSuGjyGVzrTjuSmwFAtApdKJRwGi-awju7OXhUQGogKfYhJq" />
+  </programme>
+  <programme start="20270102050000 +0000" stop="20270102060000 +0000" channel="TRTAvaz.tr@SD">
+    <title>Bir Kahve Bin Havadis</title>
+    <desc>Hedef coğrafyamızdaki ülkelerin önde gelen gazete başlıklarını ve haftanın öne çıkan haberlerinin yer aldığı hafta sonu haber kuşağı.</desc>
+    <category lang="tr">Diğer</category>
+    <episode-num system="onscreen">S1 E145</episode-num>
+    <icon src="https://iptv-epg.org/images/P6wGexnCCakf-Sj0d22-zc8bsDkn1HdR1sSN46IbURSb2jNQffin3S9u6GQPXbIhd7YydIrSljO-dMfpd0tZOtmzOT2qDeDOas_VaPJ8MxyAY0xXAMyyJKjTKtqsVd6WpKs6XSQNIp6yQQM_yqGHIotHSjKk0Xmym4ciZ_CGW9FNIhaj8cBzktOkUyvGXMbWLY595-dx" />
+  </programme>
+  <programme start="20270102060000 +0000" stop="20270102070000 +0000" channel="TRTAvaz.tr@SD">
+    <title>Türk Sineması Kuşlar Bizim Gibi</title>
+    <desc>Türk Sineması Kuşlar Bizim Gibi.</desc>
+    <category lang="tr">Diğer</category>
+    <icon src="https://iptv-epg.org/images/dSyRzUV1HsZBMvcQP2WQ8-zZ4Pa_YHdXnzYi5AanH-jc2nucrbfpCNOrRJYxQuI67T2jx3beMP3c20omwS07H4cvzIBQuxvxvHGLZnBtBS5aRLNRrEHuVdzn9dUWSyQJeBCuPeUMP0VnkeM9pSbPIBdRcypidW4zlReoTqo5PNtJxop7dqXYRwRCEUSVKd4HcVMSuJLI" />
+  </programme>
+  <programme start="20270102070000 +0000" stop="20270102071500 +0000" channel="TRTAvaz.tr@SD">
+    <title>Gülşen'le Nasıl Çizilir?</title>
+    <desc>Gülşen Arslan Akca, çocuklara adım adım resim çizmeyi öğretirken Türk mitolojisindeki ve kültüründeki karakterlerin hikâyelerini aktarıyor.</desc>
+    <category lang="tr">Kültür &amp; Sanat</category>
+    <episode-num system="onscreen">S1 E14</episode-num>
+    <icon src="https://iptv-epg.org/images/GihoNtunojITZL_ACg3ZRJf25zX5f-Hmc_nmMvIK1UKUfGY5haES0C5tnU4Slgl_Eq5pJbOKFba2vkcv0BJOUfUqid-UpahzMHNsUQxDReuz05khF7kR56GBM2_PUhP9Vvb7JPkHjVQiLatsnvuOaBW6iKWu9MKLhKuzUO8qfwKDK8SAsoGhb5pe9oYIuBdW6AwZ4rfc" />
+  </programme>
+  <programme start="20270102071500 +0000" stop="20270102073000 +0000" channel="TRTAvaz.tr@SD">
+    <title>Gönül Gözüyle</title>
+    <desc>İnancın, kültürün ve geleneğin izinde. Bu program, tartışmalar, röportajlar ve samimi sohbetlerle, anlam dünyamızı şekillendiren kavramların gündelik hayatımıza nasıl yansıdığını gözler önüne seriyor. İzleyicisini derin düşüncelere davet ederken, hayatın özüne dair yeni kapılar aralıyor.</desc>
+    <category lang="tr">Yaşam</category>
+    <episode-num system="onscreen">S1 E39</episode-num>
+    <icon src="https://iptv-epg.org/images/D1Ttjat78e5jlolXGwnyLRJyM6cah4LxD9gQgSkh558VJrnLaXlBYHFTpeEE69osTNrMZYurUhDeafCPm8N5YiBgcr7BnShs7G4Fr-zmsK0urn4sU1TyWEVteG5bX-0z57B8mSeIYcemD13Jt5QBi7GAtujOTgBL7eFzHGw1Kf-yRPdHJWAyb1E3hYXi_pZO-ZRvWLuM" />
+  </programme>
+  <programme start="20270102073000 +0000" stop="20270102080000 +0000" channel="TRTAvaz.tr@SD">
+    <title>12/8</title>
+    <desc>Sık karşılaşılan rahatsızlıklardan acil servise başvurulması gereken durumlara, mevsimsel hastalıklardan sağlıklı yaş alma ve beslenmeye kadar pek çok başlık sade ve anlaşılır bir dille ele alınıyor.</desc>
+    <category lang="tr">Yaşam</category>
+    <episode-num system="onscreen">S1 E95</episode-num>
+    <icon src="https://iptv-epg.org/images/cQT3HPexnm3FE4T2J8i60Y5mwhp0sMxF2pHBd5ZB0rjdqGJS1TlWfXfRchwczs1DvSQ0y01NsK0oO7_LC0Jk601CnVyEYuRf8QabEWFGAC-19q3zNoZoyyw-GtImj5AoNAE8PeGfMsMLla-XVgAooyudn8SxinyjJxd4SBVf_zp31SJ0Rosr8SDSX_X3pckmPqWVylBz" />
+  </programme>
+  <programme start="20270102080000 +0000" stop="20270102084500 +0000" channel="TRTAvaz.tr@SD">
+    <title>Türkçe Sanat</title>
+    <desc>Türk dünyası sanatçılarının eserleri, kültürel kökleri, estetik anlayışları ve sanat yolculukları samimi sohbetlerle ele alınan program.</desc>
+    <category lang="tr">Yaşam</category>
+    <episode-num system="onscreen">S1 E15</episode-num>
+    <icon src="https://iptv-epg.org/images/CR9twF9DLIY5HigdlCYx-aFt1UHSFRu82Mwnxh0n4veti-eTxVA2Q7QwBJTlxVbUaPXC1FCjkFmWTTb66JY_t6NopKwCTzS-w_98NbeWEBkj1VeQ1w4bik9HSVZjqC31oWgFmEG86tTlRR3IQQJasWCHqyv-P9m5b5CwZNiNNAosElbnh2k8uS-e9dn94ZihkGyoZATH" />
+  </programme>
+  <programme start="20270102084500 +0000" stop="20270102090000 +0000" channel="TRTAvaz.tr@SD">
+    <title>Bir Adım Bin Avaz</title>
+    <desc>Türk dili konuşan halklar ve ülkeler arasında dostane ilişkiler kurarak, ortak Türk kültürüne ait folklorik özellikleri geliştirmeyi, korumayı ve gelecek kuşaklara aktarmayı amaçlayan belgesel serisi...</desc>
+    <category lang="tr">Belgesel</category>
+    <episode-num system="onscreen">S1 E2</episode-num>
+    <icon src="https://iptv-epg.org/images/Tv3gJnD8MiumCsTTuOTOLBf070hzy2pFGA_CN_lNMrNtPGzhxmnpp_pD_WcdMdqrCfiOq5xsitZNy0-mDZnzi-s9hxHKbBvzEmu-UEoFJDzLg0bTmOBJGGMW8svaUjbYOoMIsxtm2RCEgGeYnkOsDp7OE6OtzqBHj-FFGhfea7Tq5QHI9qf8kmlUH_xq8Jf0EcBB1BXJ" />
+  </programme>
+  <programme start="20270102090000 +0000" stop="20270102095900 +0000" channel="TRTAvaz.tr@SD">
+    <title>Türkistan Gündemi</title>
+    <desc>Hedef coğrafyamızdaki ulusal ve uluslararası gündemi takip eden ve Temsilciliklerimizle günlük bağlantı yapan haber - stüdyo programı.</desc>
+    <category lang="tr">Diğer</category>
+    <episode-num system="onscreen">S1 E2267</episode-num>
+    <icon src="https://iptv-epg.org/images/T-htc7SF0rOgYAEGPpHp1X5Y96y94shbIygpDyeLI3cJfDeFFNCsU6514QTw7PE7iUmHw-EM_lKqKbjkCnGfk_PLl5vtWtOg6BuSmvZHH9Hve6dI-eRi1LlHbo_qE7_1DC1npAq38tjla5yYheq_GTzdQdRysm6DFpOCwZFL5CA5ZOoPa5wISrUbI1mOzlgiHFIrYCx9" />
+  </programme>
+  <programme start="20270102095900 +0000" stop="20270102100000 +0000" channel="TRTAvaz.tr@SD">
+    <title>Hava Durumu</title>
+    <desc>Türkiye ile dünya merkezlerine dair hava tahmin raporu ekrana geliyor.</desc>
+    <category lang="tr">Hava Durumu</category>
+    <icon src="https://iptv-epg.org/images/bqkf6vT6k-gp0ODc7qkPb0zqw1ZAMMsUKUcaZTXuF5t0_FGXZ3XnOTe_ra7080h8ln9mxRAlOKpIIVp28UafYyi9dtt09r_9g8xuhhbtQTwzDg2ZITnRrxDjIEFYFGOMIFtH9VFT3mGK3Qhyo1lszRtT9isfk375VIPs3OdSo-vfwGyAG0-ke0LX1fD_de5Rnd_sl_DN" />
+  </programme>
+  <programme start="20270102100000 +0000" stop="20270102103000 +0000" channel="TRTAvaz.tr@SD">
+    <title>Bir Millet Bin Tat Küçük Şefler</title>
+    <desc>Genç şef adaylarının Türk dünyası ve geleneksel mutfağından lezzetler hazırladığı yemek programı ekrana geliyor.</desc>
+    <category lang="tr">Yaşam</category>
+    <episode-num system="onscreen">S1 E81</episode-num>
+    <icon src="https://iptv-epg.org/images/ik5jFi8b_5n5a9FbqNYcn-ec_1nyi6j8XK3qjuerwcLSivZp2Gks4FZsEaKYVMWyYpND53cgdcTiB1VIn9ymFg01jYghAbmNctntAqvhrTgpmAWU1KJ_phfB65Ep98vCCisbP_BQwn7Nhr4EWI4bSOVZkzqqqsfU2EygymHR5Ccf8VDrlMCkBT5I3qYoUunJpBj_l6yt" />
+  </programme>
+  <programme start="20270102103000 +0000" stop="20270102110000 +0000" channel="TRTAvaz.tr@SD">
+    <title>Türkiye'de Yetiştim</title>
+    <desc>Türkiye'de edindikleri bilgi ve birikimi kendi ülkelerinde başarıya dönüştürenlerin hikayesi...</desc>
+    <category lang="tr">Belgesel</category>
+    <episode-num system="onscreen">S1 E15</episode-num>
+    <icon src="https://iptv-epg.org/images/1tQjFCxcnb5oTHpe-IpDr6JPk7WZFv5lkfhkkRTohI2uyDGTeqXl7okITYf8ZOexlP1jj7ktBHwIdeHAADXpq2PXAUYEewp1Zjax7-afNqyrEftkXqXdDgqjStV4kltqdMxyJ7HfgDsAUlqMPRv5vyUgvYXvqeBIXK1iloHm6YMHOUyzVlDV-899ja5YuxW_ZJXvK4LY" />
+  </programme>
+  <programme start="20270102110000 +0000" stop="20270102113000 +0000" channel="TRTAvaz.tr@SD">
+    <title>İz Ve Dönüşüm</title>
+    <desc>Kullanım ömrünü tamamlamış ahşap, metal, kumaş ve bitkisel atıkların sanatçılar ve zanaatkârlar elinde yeniden hayat bulma hikâyeleri...</desc>
+    <category lang="tr">Belgesel</category>
+    <episode-num system="onscreen">S1 E1</episode-num>
+    <icon src="https://iptv-epg.org/images/6FF9zzGyItnwAewqVQLpx9wtZMkGe3MPkM3v-OKEc_4372xl6M9cy4uMGnSotRbGL_5-WhqkvmZTIeKorMu8BsgmyeVauYsYob0ajOfxBHQrGM3uvUvJnxXB49GgHMbfmLSD9WdHDtVvAMMvA1BlQjkasj_tWbvYivTbdGslOpY4DGQ1f8SXFG1vBMBoWtq-whTlyoAL" />
+  </programme>
+  <programme start="20270102113000 +0000" stop="20270102120000 +0000" channel="TRTAvaz.tr@SD">
+    <title>Adım Adım Türkistan'da</title>
+    <desc>Şeki'den Taşkent'e, Bişkek'ten Astana ve Balkan şehirlerine uzanan rotalarda simge yapılar, yerel lezzetler, halk kültürü ve dini miras güncel yaşamla harmanlanarak anlatılıyor.</desc>
+    <category lang="tr">Gezi &amp; Seyahat</category>
+    <episode-num system="onscreen">S1 E25</episode-num>
+    <icon src="https://iptv-epg.org/images/avkx1q3hs_BGOjc4f5WGzGh4V_DFHkC2DAdA_5KwG6u5qNFOgz52AgabLDmJms0VFyT6uoAj2eGTTnV5kJp79oG-OGhwprfAw0JwHC1DwuYCW3qMBSYenVdnOMmwCPk8Mu3gLrRBBGV3BOqwG2lShwCtW6JbRAqPYp2wa673eVaHJQl2cLcHLqqpiQy9gpiXLVxoTlrd" />
+  </programme>
+  <programme start="20270102120000 +0000" stop="20270102123000 +0000" channel="TRTAvaz.tr@SD">
+    <title>Ortak Alfabe</title>
+    <desc>Türk dünyasının dil mirasını, alfabe değişimlerini, geleneklerini ve ortak kültürel hafızasını anlatan program.</desc>
+    <category lang="tr">Yaşam</category>
+    <episode-num system="onscreen">S1 E13</episode-num>
+    <icon src="https://iptv-epg.org/images/wtrmtHmzMMzoB2Jpk-60f1-D_p0TZEgkfZVj5KNo9EQj5mmhB0Y4BUJZbhZigbZVYyHUXUd8UctG5cFwmWV_JNV02oPhYsSclue3uziUqw6m6yk1XGK0YxHUvB_ctSFagiaQzZ6Vb7MxEs16Z277KKtTx0A2f98n7xEX6SRFt5f3mcr0AQFrF37a_SrQ9fDMQZhevFw" />
+  </programme>
+  <programme start="20270102123000 +0000" stop="20270102133000 +0000" channel="TRTAvaz.tr@SD">
+    <title>Türk Sineması Kuşlar Bizim Gibi</title>
+    <desc>Türk Sineması Kuşlar Bizim Gibi.</desc>
+    <category lang="tr">Diğer</category>
+    <icon src="https://iptv-epg.org/images/L68DE_Ev0L9xuiMrU47mZ65kIyhMMjF7ksdXRhkTQYrlQi_P8nWygsW-oStYyBWrtgxWvHsqf0zixjHViNN7np9OPB1_zl4ttLK47tym6WlIWeqtGINibL6x7CrLkiUx0AWO87G8nQwGiGXSw_hK9oy3bG7Q6jlr9tZGL5IO77546puPQNnk-_iz2k8r9XQaHnhbkD31" />
+  </programme>
+  <programme start="20270102133000 +0000" stop="20270102140000 +0000" channel="TRTAvaz.tr@SD">
+    <title>İplikten Kumaşa</title>
+    <desc>Pamuğun ve lifin tarladan toplanıp işlenmesinden başlayarak el tezgâhlarında ve fabrikalarda kumaşa dönüşme serüvenini, geleneksel dokuma tekniklerini ve tekstil kültürünüanlatan program.</desc>
+    <category lang="tr">Yaşam</category>
+    <episode-num system="onscreen">S1 E2</episode-num>
+    <icon src="https://iptv-epg.org/images/35T2cx4DWiMIXGLwcStMk6e3IIB4da2aQKrdvQh9uLp20hQ_75MVD2eWTiRAc6GLu2Ffr4Y5MRylQYJMokc_6YcqJ4KE57R6Klz05LbtyzCslTa-m1mZZ3OG4Gfh7Oy4lObw0zfbRZevGBCwo7J3kI9oJERikQaJouWtl04AUDAkraxaWI4rqX5Ri8PLzrlhsIPH5WX-" />
+  </programme>
+  <programme start="20270102140000 +0000" stop="20270102145900 +0000" channel="TRTAvaz.tr@SD">
+    <title>Avaz Haber</title>
+    <desc>Türk dünyasından sıcak gelişmeler...</desc>
+    <category lang="tr">Haber</category>
+    <episode-num system="onscreen">S1 E2537</episode-num>
+    <icon src="https://iptv-epg.org/images/iksQ2c8wiguVz_mzWLJ0dqFNsygaYXE5LBdQNCW4inEOzRPTqHwHyMc8TzYAeIhHTM1EnTbEdeJ8RXJB6QAs7LsZhIkScKvQzKYdh9M_RfoLvHdYIIGzkh_vpyIw9PeR2vXgJe_zE_5KjbUCmmRGUEDuNcJG79AzHbnX_93v_F86iCZ2N8cKaaPzOjVkKlGFJ3xP6Hi0" />
+  </programme>
+  <programme start="20270102145900 +0000" stop="20270102150000 +0000" channel="TRTAvaz.tr@SD">
+    <title>Hava Durumu</title>
+    <desc>Türkiye ile dünya merkezlerine dair hava tahmin raporu ekrana geliyor.</desc>
+    <category lang="tr">Hava Durumu</category>
+    <icon src="https://iptv-epg.org/images/Yv8E4QU8GbLjzQYNOtaESR7qrh1HOzrsXvY_8z4-udPEYrx2EQihILuKQQqlMAem1zeLjHDIr7ZbeX1xPwbRlCA47EZAMhjS0juu3HmSSSFaFZzw-bB3ZtTvtZXEWY54EG9sYmGCYw8OUa8ckDuMf3t4ytZwApgFcTITdQJqqz4_xDtS5hJly-JvsB3buIqvyjSjwbiJ" />
+  </programme>
+  <programme start="20270102150000 +0000" stop="20270102153000 +0000" channel="TRTAvaz.tr@SD">
+    <title>Türk Dünyasının Kalbi Ankara</title>
+    <desc>Programda Ankara Kalesi'nden Beypazarı'na, Kızılcahamam'dan Altındağ, Gölbaşı, Nallıhan, Kalecik ve Ayaş'a kadar başkentin saklı tarihi rotaları dombra ezgileri, Ahilik geleneği, yöresel lezzetler ve geleneksel sanatlar eşliğinde tanıtılıyor.</desc>
+    <category lang="tr">Yaşam</category>
+    <episode-num system="onscreen">S1 E3</episode-num>
+    <icon src="https://iptv-epg.org/images/YgmqfRX9GW8KA8SPwjuEy3Fyimxv_FviK-mWTwctOh1FfYdGuhnk9fRQb5_36COJd23C7FVhVvt_jk7zL_Vjk3oCr3uXNnsS-3FRRrPOlvAqhiImz1my97IrZT1x0Ek4ZchTWoc_6LMmaN6EpmzYwNVJK1yFDYEaJz5c5X87J_xTkHOA_dc1dkeKgrx0DYBtTwWR8LnE" />
+  </programme>
+  <programme start="20270102153000 +0000" stop="20270102160000 +0000" channel="TRTAvaz.tr@SD">
+    <title>Bir Millet Bin Tat Küçük Şefler</title>
+    <desc>Genç şef adaylarının Türk dünyası ve geleneksel mutfağından lezzetler hazırladığı yemek programı ekrana geliyor.</desc>
+    <category lang="tr">Yaşam</category>
+    <icon src="https://iptv-epg.org/images/aGVZIptFxvIGCNDpo-SAnzPdQfrrtzmh3MKoRdyHIgPn1mz2_AIRyV3frUfhRMJCfyYXuoabjUisLVGgxCSNKGZRb_FU5P5rkFisX1tqRqJIIimtpFDzNFrsUQKXvedEXaWDez0glY_BQxmrnbTRhye0hR-MRr1tvx5SPfO4uY_7lYlnac_DIJETL1KitADvCgB_WhwJ" />
+  </programme>
+  <programme start="20270102160000 +0000" stop="20270102180000 +0000" channel="TRTAvaz.tr@SD">
+    <title>Türk Sineması Son Şaka</title>
+    <desc>Serdar, yaptığı şakalarla ünlenen başarılı bir radyocudur. Sevgilisi Ayşen'e evlilik teklifi etmeye karar veren Serdar, bunun unutulmaz olmasını arzu eder. Bu yüzden de evlilik teklifi ederken akıl oyunlarıyla dolu bir şaka yapmaya karar verir ancak beklenmedik bir durumla karşılaşır.</desc>
+    <category lang="tr">Film</category>
+    <icon src="https://iptv-epg.org/images/o90i7B0leSZyZEmOhLYsz43BhB_zZNQXPT7IU-pD5NRXSi6LO7cIl_mRanemohzV03tFurSoYUI2f5_JOzzdqM9D5UpG9KA404nmzkOjxmyeL9ZmArJ55iaELxl4f9KCj0EuXxHjw2s5cKn4wSDv1844-92gXwP7xL6PAPM4n8ddu7L4Qlzn-AStlNVlkzI0-rNfa2Ku" />
+  </programme>
+  <programme start="20270102180000 +0000" stop="20270102183000 +0000" channel="TRTAvaz.tr@SD">
+    <title>Podcast Avaz</title>
+    <desc>Türkiye'de yaşayan farklı Türk Cumhuriyetlerinden konukları ağırlayarak samimi ve eğlenceli sohbetlerin ekranlara taşındığı program, kültürler arası köprü kurmayı hedeflerken, konukların kendi ülkelerinden getirdikleri gelenek, yaşam tarzı ve deneyimleri izleyiciye aktarıyor.</desc>
+    <category lang="tr">Yaşam</category>
+    <episode-num system="onscreen">S1 E41</episode-num>
+    <icon src="https://iptv-epg.org/images/m5ChSJERjq0qLtS5JfDVrOFa99x3W69LP2F_OZhh8w8L_6nOCg3fTjd29ArGuR7Jd3YrqIBiaIpNvSAdxc14dije4aUFddCfDjX2fDo730w4Ets_rp3s_N3nXZj5-qM8EBWSF3QyWWDTqKWmAM_UVnMcpR7FH7E4KOf28VJZ_VHT6ysiLiclPQ1Zezm9N0rX1RCMMJzd" />
+  </programme>
+  <programme start="20270102183000 +0000" stop="20270102190000 +0000" channel="TRTAvaz.tr@SD">
+    <title>Şehrimin Takımı</title>
+    <desc>Türklerin Orta Asya'dan Balkanlara uzanan geniş coğrafyada kurdukları futbol takımlarını, bu takımlar etrafında şekillenen toplumsal ilişkileri ve aidiyet duygusunu anlatan program.</desc>
+    <category lang="tr">Spor</category>
+    <category lang="tr">Sports</category>
+    <episode-num system="onscreen">S1 E3</episode-num>
+    <icon src="https://iptv-epg.org/images/wx8aTqvtd9rY-SStJ-yP1ky2gvvvW2l8WUBcv0SJesA6aat4P5nKrgEOrLUAE7S8w1stUJhG0BBuM22_v57iZ8IqiTIljAtIZeTgQp_fo_vk_KUETn-qqnO2TIQnihnD_xmNFEyVAmGqyClrgLsYesoBLwIi2JWRw7W5LCaThbscR4zXivcXa4c_DPV_MJFvZhl8bN7z" />
+  </programme>
+  <programme start="20270102190000 +0000" stop="20270102193000 +0000" channel="TRTAvaz.tr@SD">
+    <title>Şifa Yolculuğu</title>
+    <desc>Programda, Türklerin binlerce yıllık kültürel birikimiyle harmanlanan şifalı ve aromatik bitkilerin hikayesi anlatılıyor. Halk hekimliğinden modern yaşamın sağlık, lezzet ve koku anlayışına kadar uzanan geniş bir perspektifle izleyicilere bilgi veriliyor.</desc>
+    <category lang="tr">Yaşam</category>
+    <episode-num system="onscreen">S1 E31</episode-num>
+    <icon src="https://iptv-epg.org/images/NnHSApocCn_3ZCDkAnV_jVwPRnmVpQ58sXR8--yVGjiXOua594C3NPT5uCeaU63gywlbxylvGTrORg7KIx2dAbbcYUanjpVvUqr6DpfQDlYGhHUIqKL2rg4QSFbTDa7XTpyvdZPKQ4GZlUApGvVZb77uJiHinYok7SOchX_Rt4K4pjUVzCQqmB3sfVT_DWDgP4RQHbTG" />
+  </programme>
+  <programme start="20270102193000 +0000" stop="20270102200000 +0000" channel="TRTAvaz.tr@SD">
+    <title>Zamana Konuşanlar</title>
+    <desc>Ziya Gökalp, Yavuz Bülent Bâkiler, Tevfik İleri, Abdülhakim Arvâsî ve Mustafa Çalık gibi Türk düşünce ve kültür hayatına iz bırakan şahsiyetlerin yaşam öyküleri, eserleri ve fikir dünyaları uzman konuklarla birlikte değerlendiriliyor.</desc>
+    <category lang="tr">Yaşam</category>
+    <episode-num system="onscreen">S1 E14</episode-num>
+    <icon src="https://iptv-epg.org/images/NiHWpUKiXWBlDj418qb71TQW3TUo-mH_vvU2f2j_i-SXQDNCiPp0qY1NruMA9KGr1JWpXU9cCLq1qEGCZ64ZNpcecQdstPg0RwOrIH-Y1mFD5875BMJJ_PcOm9-_8vr1CxAAF2sUaAYK7WdWbqreEsHVACPSpI1CiayZyGMVPrtYHO5gg-jMwynib8PHbeOANAAZiL8t" />
+  </programme>
+  <programme start="20270102200000 +0000" stop="20270102203000 +0000" channel="TRTAvaz.tr@SD">
+    <title>İplikten Kumaşa</title>
+    <desc>Pamuğun ve lifin tarladan toplanıp işlenmesinden başlayarak el tezgâhlarında ve fabrikalarda kumaşa dönüşme serüvenini, geleneksel dokuma tekniklerini ve tekstil kültürünüanlatan program.</desc>
+    <category lang="tr">Yaşam</category>
+    <icon src="https://iptv-epg.org/images/MZA7fU7Wf_k3ZfGAco77pH2m2Wf2zhz0R1KLzPP23tXDBFRmh22HJJFJcXoPVWFFuQqZxn_yS9St4CIQGoTgtIhZikJL8ouPooyv1nPpUPNUKcFX0w3bqjrazS1gruwaCDKXaD21sTALKiHNWdPohe-rScpQAoYPXFOE2HLRanIXKOhAhX39HZDIBXJV0Wg12oQDaYiC" />
+  </programme>
+  <programme start="20270102203000 +0000" stop="20270102211500 +0000" channel="TRTAvaz.tr@SD">
+    <title>Sence Bilir Mi?</title>
+    <desc>İzleyicinin kendisini gözden geçirme, bildiklerini sınama, bilmediklerini öğrenme imkanı sağlayan hafta içi beş gün izleyicisine keyifli, öğretici, eğlenceli bir deneyim sunan yarışma programıdır.</desc>
+    <category lang="tr">Yarışma</category>
+    <episode-num system="onscreen">S1 E148</episode-num>
+    <icon src="https://iptv-epg.org/images/YOXCN7jCwEiuEJ8-49f8ecb2dHYcuWA7iMAOdT6ZHAc2a5TWjpSb6B8fMmebalIZkNW788BgFAM17BKEd_bv0ESI1DQhxJPOpxn94FYaIndnzIG8GNnl3Vmv79UN27CeSYCfv2UtjG-NbvCyyQkJK3mIdY2DQanwOD1MkgjBTo0F_pofwZbUB6obyHc2B2s1qly5lyw" />
+  </programme>
+  <programme start="20270102211500 +0000" stop="20270102213000 +0000" channel="TRTAvaz.tr@SD">
+    <title>Gönül Gözüyle</title>
+    <desc>İnancın, kültürün ve geleneğin izinde. Bu program, tartışmalar, röportajlar ve samimi sohbetlerle, anlam dünyamızı şekillendiren kavramların gündelik hayatımıza nasıl yansıdığını gözler önüne seriyor. İzleyicisini derin düşüncelere davet ederken, hayatın özüne dair yeni kapılar aralıyor.</desc>
+    <category lang="tr">Yaşam</category>
+  </programme>
+  <programme start="20270102213000 +0000" stop="20270102220000 +0000" channel="TRTAvaz.tr@SD">
+    <title>Avaz Gündem</title>
+    <desc>Türkiye ve dünya gündeminden başlıkların yanı sıra Türk dünyasına ait özel dosyalar, canlı bağlantılar ve bölgesel haberler ekranlara taşınıyor.</desc>
+    <category lang="tr">Haber</category>
+  </programme>
+  <programme start="20270102220000 +0000" stop="20270102223000 +0000" channel="TRTAvaz.tr@SD">
+    <title>Türkiye'de Yetiştim</title>
+    <desc>Türkiye'de edindikleri bilgi ve birikimi kendi ülkelerinde başarıya dönüştürenlerin hikayesi...</desc>
+    <category lang="tr">Belgesel</category>
+  </programme>
+  <programme start="20270102223000 +0000" stop="20270102230000 +0000" channel="TRTAvaz.tr@SD">
+    <title>Bir Millet Bin Tat Küçük Şefler</title>
+    <desc>Genç şef adaylarının Türk dünyası ve geleneksel mutfağından lezzetler hazırladığı yemek programı ekrana geliyor.</desc>
+    <category lang="tr">Yaşam</category>
+  </programme>
+  <programme start="20270102230000 +0000" stop="20270102233000 +0000" channel="TRTAvaz.tr@SD">
+    <title>İz Ve Dönüşüm</title>
+    <desc>Kullanım ömrünü tamamlamış ahşap, metal, kumaş ve bitkisel atıkların sanatçılar ve zanaatkârlar elinde yeniden hayat bulma hikâyeleri...</desc>
+    <category lang="tr">Belgesel</category>
+  </programme>
+  <programme start="20270102233000 +0000" stop="20270103000000 +0000" channel="TRTAvaz.tr@SD">
+    <title>Adım Adım Türkistan'da</title>
+    <desc>Şeki'den Taşkent'e, Bişkek'ten Astana ve Balkan şehirlerine uzanan rotalarda simge yapılar, yerel lezzetler, halk kültürü ve dini miras güncel yaşamla harmanlanarak anlatılıyor.</desc>
+    <category lang="tr">Gezi &amp; Seyahat</category>
+  </programme>
+  <programme start="20270103000000 +0000" stop="20270103003000 +0000" channel="TRTAvaz.tr@SD">
+    <title>Ortak Alfabe</title>
+    <desc>Türk dünyasının dil mirasını, alfabe değişimlerini, geleneklerini ve ortak kültürel hafızasını anlatan program.</desc>
+    <category lang="tr">Yaşam</category>
+  </programme>
+  <programme start="20270103003000 +0000" stop="20270103010000 +0000" channel="TRTAvaz.tr@SD">
+    <title>Şehrimin Takımı</title>
+    <desc>Türklerin Orta Asya'dan Balkanlara uzanan geniş coğrafyada kurdukları futbol takımlarını, bu takımlar etrafında şekillenen toplumsal ilişkileri ve aidiyet duygusunu anlatan program.</desc>
+    <category lang="tr">Spor</category>
+    <category lang="tr">Sports</category>
+  </programme>
+  <programme start="20270103010000 +0000" stop="20270103025800 +0000" channel="TRTAvaz.tr@SD">
+    <title>Türk Sineması Son Şaka</title>
+    <desc>Serdar, yaptığı şakalarla ünlenen başarılı bir radyocudur. Sevgilisi Ayşen'e evlilik teklifi etmeye karar veren Serdar, bunun unutulmaz olmasını arzu eder. Bu yüzden de evlilik teklifi ederken akıl oyunlarıyla dolu bir şaka yapmaya karar verir ancak beklenmedik bir durumla karşılaşır.</desc>
+    <category lang="tr">Film</category>
+  </programme>
+  <programme start="20270103025800 +0000" stop="20270103030000 +0000" channel="TRTAvaz.tr@SD">
+    <title>İstiklal Marşı</title>
+    <desc>Milli Marşımızın okunması.</desc>
+    <category lang="tr">Yaşam</category>
+  </programme>
+  <programme start="20270103030000 +0000" stop="20270103033000 +0000" channel="TRTAvaz.tr@SD">
+    <title>Tanıdık Kalpler</title>
+    <desc>Farklı coğrafyalardan gelip Türkiye'de hayat kuran çiftlerin ve ailelerin tanışma öyküleri, gelenekleri, mutfak kültürleri ve ortak değerler etrafında şekillenen yeni yaşamları samimi bir dille aktarılıyor.</desc>
+    <category lang="tr">Yaşam</category>
+    <episode-num system="onscreen">S1 E26</episode-num>
+  </programme>
+  <programme start="20270103033000 +0000" stop="20270103040000 +0000" channel="TRTAvaz.tr@SD">
+    <title>Avaz Gündem</title>
+    <desc>Türkiye ve dünya gündeminden başlıkların yanı sıra Türk dünyasına ait özel dosyalar, canlı bağlantılar ve bölgesel haberler ekranlara taşınıyor.</desc>
+    <category lang="tr">Haber</category>
+  </programme>
+  <programme start="20270103040000 +0000" stop="20270103041500 +0000" channel="TRTAvaz.tr@SD">
+    <title>Alperen'in Maceraları</title>
+    <desc>Alperen ve kardeşi Gökalp, Kut Saati ve çeşitli taşların izini sürerek Türkistan, Manas Yurdu, Talas Vadisi, Taraz, Yesi, Taşkent ve Semerkant gibi tarihi coğrafyalarda zorlu bilmeceleri çözer ve yol arkadaşlarıyla birlikte maceralara atılır.</desc>
+    <category lang="tr">Çocuk</category>
+    <episode-num system="onscreen">S1 E7</episode-num>
+  </programme>
+  <programme start="20270103041500 +0000" stop="20270103042500 +0000" channel="TRTAvaz.tr@SD">
+    <title>Masal Otağı</title>
+    <desc>Dede Korkut hikâyelerinden Türk coğrafyasının dört bir yanından derlenen efsanelere uzanan; dostluk, sabır, iyilik ve paylaşma gibi değerleri işleyen masallar anlatılıyor.</desc>
+    <category lang="tr">Çocuk</category>
+    <episode-num system="onscreen">S1 E14</episode-num>
+  </programme>
+  <programme start="20270103042500 +0000" stop="20270103044000 +0000" channel="TRTAvaz.tr@SD">
+    <title>Dedem Korkut'un İzinde</title>
+    <desc>Oğuz obasında geçen serüvenlerde Dede Korkut'un rehberliğindeki çocuklar; dostluk, cesaret, adalet, sabır ve dayanışma gibi değerleri öğrenerek karşılaştıkları gizemleri ve zorlukları birlikte aşıyorlar.</desc>
+    <category lang="tr">Çocuk</category>
+    <episode-num system="onscreen">S1 E7</episode-num>
+  </programme>
+  <programme start="20270103044000 +0000" stop="20270103045000 +0000" channel="TRTAvaz.tr@SD">
+    <title>Turanbot Ve Kardeş Takımı</title>
+    <desc>2150'li yıllarda Türk dünyasının ortak dilini ve kültürel hafızasını korumaya çalışan çocukların maceraları ekrana geliyor.</desc>
+    <category lang="tr">Film</category>
+    <episode-num system="onscreen">S1 E38</episode-num>
+  </programme>
+  <programme start="20270103045000 +0000" stop="20270103050000 +0000" channel="TRTAvaz.tr@SD">
+    <title>Oyun Avcıları Macera Peşinde</title>
+    <desc>Yiğit Alp, Tomris ve Umay'ın da aralarında bulunduğu beş arkadaş ve onlara rehberlik eden bilge kurt Börü, gizemli pusulalar ve kitaplar aracılığıyla zamanda ve Türk dünyası coğrafyasında yolculuklara çıkar.</desc>
+    <category lang="tr">Çocuk</category>
+    <episode-num system="onscreen">S1 E33</episode-num>
+  </programme>
+  <programme start="20270103050000 +0000" stop="20270103060000 +0000" channel="TRTAvaz.tr@SD">
+    <title>Bir Kahve Bin Havadis</title>
+    <desc>Hedef coğrafyamızdaki ülkelerin önde gelen gazete başlıklarını ve haftanın öne çıkan haberlerinin yer aldığı hafta sonu haber kuşağı.</desc>
+    <category lang="tr">Diğer</category>
+    <episode-num system="onscreen">S1 E146</episode-num>
+  </programme>
+  <programme start="20270103060000 +0000" stop="20270103072000 +0000" channel="TRTAvaz.tr@SD">
+    <title>Yerli Sinema İbi: Doğu Ekspresi'nin Gizemi</title>
+    <desc>İbi: Doğu Ekspresi'nin Gizemi, ailesi ve arkadaşlarıyla çıktığı yolculukta kendini bir dizi heyecan verici olayın içinde bulan İbi'nin hikayesini konu ediyor. İbi ve sevdikleri, Doğu Ekspresi ile Kars'a doğru yol alırken kendilerini beklenmedik bir serüvenin içinde buluyor.</desc>
+    <category lang="tr">Film</category>
+  </programme>
+  <programme start="20270103072000 +0000" stop="20270103073000 +0000" channel="TRTAvaz.tr@SD">
+    <title>Gülşen'le Nasıl Çizilir?</title>
+    <desc>Gülşen Arslan Akca, çocuklara adım adım resim çizmeyi öğretirken Türk mitolojisindeki ve kültüründeki karakterlerin hikâyelerini aktarıyor.</desc>
+    <category lang="tr">Kültür &amp; Sanat</category>
+    <episode-num system="onscreen">S1 E14</episode-num>
+  </programme>
+  <programme start="20270103073000 +0000" stop="20270103080000 +0000" channel="TRTAvaz.tr@SD">
+    <title>12/8</title>
+    <desc>Sık karşılaşılan rahatsızlıklardan acil servise başvurulması gereken durumlara, mevsimsel hastalıklardan sağlıklı yaş alma ve beslenmeye kadar pek çok başlık sade ve anlaşılır bir dille ele alınıyor.</desc>
+    <category lang="tr">Yaşam</category>
+    <episode-num system="onscreen">S1 E96</episode-num>
+  </programme>
+  <programme start="20270103080000 +0000" stop="20270103084500 +0000" channel="TRTAvaz.tr@SD">
+    <title>Türkçe Sanat</title>
+    <desc>Türk dünyası sanatçılarının eserleri, kültürel kökleri, estetik anlayışları ve sanat yolculukları samimi sohbetlerle ele alınan program.</desc>
+    <category lang="tr">Yaşam</category>
+    <episode-num system="onscreen">S1 E15</episode-num>
+  </programme>
+  <programme start="20270103084500 +0000" stop="20270103090000 +0000" channel="TRTAvaz.tr@SD">
+    <title>Bir Adım Bin Avaz</title>
+    <desc>Türk dili konuşan halklar ve ülkeler arasında dostane ilişkiler kurarak, ortak Türk kültürüne ait folklorik özellikleri geliştirmeyi, korumayı ve gelecek kuşaklara aktarmayı amaçlayan belgesel serisi...</desc>
+    <category lang="tr">Belgesel</category>
+    <episode-num system="onscreen">S1 E3</episode-num>
+  </programme>
+  <programme start="20270103090000 +0000" stop="20270103095900 +0000" channel="TRTAvaz.tr@SD">
+    <title>Türkistan Gündemi</title>
+    <desc>Hedef coğrafyamızdaki ulusal ve uluslararası gündemi takip eden ve Temsilciliklerimizle günlük bağlantı yapan haber - stüdyo programı.</desc>
+    <category lang="tr">Diğer</category>
+    <episode-num system="onscreen">S1 E2268</episode-num>
+  </programme>
+  <programme start="20270103095900 +0000" stop="20270103100000 +0000" channel="TRTAvaz.tr@SD">
+    <title>Hava Durumu</title>
+    <desc>Türkiye ile dünya merkezlerine dair hava tahmin raporu ekrana geliyor.</desc>
+    <category lang="tr">Hava Durumu</category>
+  </programme>
+  <programme start="20270103100000 +0000" stop="20270103103000 +0000" channel="TRTAvaz.tr@SD">
+    <title>Bir Millet Bin Tat Küçük Şefler</title>
+    <desc>Genç şef adaylarının Türk dünyası ve geleneksel mutfağından lezzetler hazırladığı yemek programı ekrana geliyor.</desc>
+    <category lang="tr">Yaşam</category>
+    <episode-num system="onscreen">S1 E81</episode-num>
+  </programme>
+  <programme start="20270103103000 +0000" stop="20270103110000 +0000" channel="TRTAvaz.tr@SD">
+    <title>Oynamayan Kalmasın</title>
+    <desc>Halk oyunlarını, geleneksel ritimleri ve coşkuyu ekranlara taşıyan bir program.</desc>
+    <category lang="tr">Yaşam</category>
+    <episode-num system="onscreen">S1 E14</episode-num>
+  </programme>
+  <programme start="20270103110000 +0000" stop="20270103113000 +0000" channel="TRTAvaz.tr@SD">
+    <title>Yükselen Projeler</title>
+    <desc>Türk mühendisliği ve uluslararası iş birlikleriyle yükselen mimari, teknoloji ve altyapı projelerinin hikâyelerini anlatan program.</desc>
+    <category lang="tr">Belgesel</category>
+    <episode-num system="onscreen">S1 E14</episode-num>
+  </programme>
+  <programme start="20270103113000 +0000" stop="20270103120000 +0000" channel="TRTAvaz.tr@SD">
+    <title>Mirasın Rengi</title>
+    <desc>Türk dünyasındaki şehirlerin tarihî ve kültürel mirasını ressamların fırçasıyla tuvale aktaran program.</desc>
+    <category lang="tr">Kültür &amp; Sanat</category>
+    <episode-num system="onscreen">S1 E1</episode-num>
+  </programme>
+  <programme start="20270103120000 +0000" stop="20270103123000 +0000" channel="TRTAvaz.tr@SD">
+    <title>Macar Bozkırından Anadolu'ya</title>
+    <desc>Türk ve Macar halkları arasındaki kadim tarihî bağları, ortak kültürel mirası ve yüzyıllara dayanan dostluğu konu alan belgesel ekrana geliyor.</desc>
+    <category lang="tr">Belgesel</category>
+    <episode-num system="onscreen">S1 E13</episode-num>
+  </programme>
+  <programme start="20270103123000 +0000" stop="20270103140000 +0000" channel="TRTAvaz.tr@SD">
+    <title>Yerli Sinema İbi: Doğu Ekspresi'nin Gizemi</title>
+    <desc>İbi: Doğu Ekspresi'nin Gizemi, ailesi ve arkadaşlarıyla çıktığı yolculukta kendini bir dizi heyecan verici olayın içinde bulan İbi'nin hikayesini konu ediyor. İbi ve sevdikleri, Doğu Ekspresi ile Kars'a doğru yol alırken kendilerini beklenmedik bir serüvenin içinde buluyor.</desc>
+    <category lang="tr">Film</category>
+  </programme>
+  <programme start="20270103140000 +0000" stop="20270103145900 +0000" channel="TRTAvaz.tr@SD">
+    <title>Avaz Haber</title>
+    <desc>Türk dünyasından sıcak gelişmeler...</desc>
+    <category lang="tr">Haber</category>
+    <episode-num system="onscreen">S1 E2538</episode-num>
+  </programme>
+  <programme start="20270103145900 +0000" stop="20270103150000 +0000" channel="TRTAvaz.tr@SD">
+    <title>Hava Durumu</title>
+    <desc>Türkiye ile dünya merkezlerine dair hava tahmin raporu ekrana geliyor.</desc>
+    <category lang="tr">Hava Durumu</category>
+  </programme>
+  <programme start="20270103150000 +0000" stop="20270103153000 +0000" channel="TRTAvaz.tr@SD">
+    <title>Köydeki Lezzet</title>
+    <desc>Anadolu ve Türk dünyasının farklı coğrafyalarındaki köy yaşamını, yöresel tarifleri ve mutfak kültürünü anlatan program.</desc>
+    <category lang="tr">Belgesel</category>
+    <episode-num system="onscreen">S1 E1</episode-num>
+  </programme>
+  <programme start="20270103153000 +0000" stop="20270103160000 +0000" channel="TRTAvaz.tr@SD">
+    <title>Bir Millet Bin Tat Küçük Şefler</title>
+    <desc>Genç şef adaylarının Türk dünyası ve geleneksel mutfağından lezzetler hazırladığı yemek programı ekrana geliyor.</desc>
+    <category lang="tr">Yaşam</category>
+  </programme>
   <programme start="20270101080000 +0000" stop="20270101095500 +0000" channel="TRTHaber.tr@SD">
     <title>Satır Başı</title>
     <desc>Gündemin öne çıkan başlıkları, sıcak noktalara canlı bağlantılar, dosya haberler ve uzman konuklar eşliğinde izleyiciye aktarılıyor.</desc>
@@ -6639,11 +7397,10 @@
     <desc>Gün içinde yaşanan gelişmeler, gündemde yer alan konular izleyicilere aktarılıyor. Siyasetten ekonomiye, kültürden sanata Türkiye ve dünya gündemine ilişkin önemli gelişmeler canlı bağlantılarla ekrana geliyor.</desc>
     <category lang="tr">Haber</category>
   </programme>
-  <programme start="20270101083000 +0000" stop="20270101093000 +0000" channel="TRTKurdi.tr@SD">
-    <title>Kasidebej (Qesîdebêj)</title>
-    <desc>Birbirinden güzel kasideler ekrana taşınıyor.</desc>
-    <category lang="tr">Dini</category>
-    <icon src="https://iptv-epg.org/images/HmdrmCIUD_9pjQKC3eJEevE2wFMaOCebuWlJDOUlG0z6yNqo-4iWUqivVJOwVsaIajMv6jICQPkpjUUDF5TzhkHbrsOOYqc3_fpZLLX6SKAiMjja7KdUBngFYHDJH3T1U_wAvelHXUG_ACzJqYvSkpcLlfpqceG9KZZZauH5-wf7Cg-RVLVSdJLDnf2m3qOVBuFClXxa" />
+  <programme start="20270103150000 +0000" stop="20270103160000 +0000" channel="TRTHaber.tr@SD">
+    <title>Haber 18</title>
+    <desc>Gün içinde yaşanan gelişmeler, gündemde yer alan konular izleyicilere aktarılıyor. Siyasetten ekonomiye, kültürden sanata Türkiye ve dünya gündemine ilişkin önemli gelişmeler canlı bağlantılarla ekrana geliyor.</desc>
+    <category lang="tr">Haber</category>
   </programme>
   <programme start="20270101093000 +0000" stop="20270101100000 +0000" channel="TRTKurdi.tr@SD">
     <title>Zaman ve Tarz (Dem û Şêwaz)</title>
@@ -7096,27 +7853,11 @@
     <category lang="tr">Gezi &amp; Seyahat</category>
     <icon src="https://iptv-epg.org/images/L0Jdryaomo9phA0leuNnf0KwJkYjhhMKW8xVReyDeIOtyagj6k5AO0JL_TtSGnR8McD1fZcFBi9sGOhsVjlgA3MqKANOtIuvLvNA35l06DbLWE7ZijmNqpLVBX-dSe2xi-0SAk5ztUCUY8cn4z3mOuptPMMZdRRHFYMVKIIrdeww183F1-pocbIJTjKjbFNg8bOa_ipo" />
   </programme>
-  <programme start="20270101073000 +0000" stop="20270101090000 +0000" channel="TRTTurk.tr@SD">
-    <title>Rafadan Tayfa: Galaktik Tayfa</title>
-    <desc>Akın, astronomi kulübünün en parlak üyelerinden biridir. Yörüngemize yerleşmiş olan bir uzay gemisi keşfeden Akın, bu keşfiyle dünyanın gündemine oturur. Hayri de keşfin yapılmasına katkı sağlamıştır ve bu onun ufak da olsa şöhret kazanmasını sağlar. Hayri’nin fotoğraflarının gazetelerde gören ve dikkatini çeken geminin gerçek sahibi olan bir uzaylı, kendisine yardım etmesini sağlamak için onu bulmaya karar verir. Kader arkadaşını bulmak için yola koyulan uzaylı, bu sırada niyetleri hiç de iyi olmayan bir grup insanın peşinde olduğundan bihaberdir.</desc>
-    <category lang="tr">Film</category>
-    <credits>İsmail Fidan
-    
-      <director>İsmail Fidan</director>
-    </credits>
-    <icon src="https://iptv-epg.org/images/YTIDuP7hE46UdwSD8zHBIuHkqJLy6budmCko9i0EroM_PqXcjaLH92wK6ZMH8QWKFtRSpdOoZmUb16ZB4ZpcBWAe6y3O09bN4RdxcVY8xzZ_Z0TMjAe2paxTOexU4d3grbwHXpfk315kbGDmFYiGmIfIQgckzXDFa5lxGtITLdfFXVEHX00oELb4Z2WeVrGv9tYOdy34" />
-  </programme>
-  <programme start="20270101090000 +0000" stop="20270101091500 +0000" channel="TRTTurk.tr@SD">
-    <title>Kitapçı Dükkanı</title>
-    <desc>Kitapçı Dükkanı.</desc>
-    <category lang="tr">Yaşam</category>
-    <icon src="https://iptv-epg.org/images/Rko4MiNXyBPlDLD6W1L_oWGleO1ZSZqxgpSNXGGBf-ARZd6xD3jjvdj07oJz26k2-DNFfOzY0--W61JUphHu5vN8CXG8ZWmdyHewXY7XDZvRENq6wDZWeIkzhF0I0l5vSorY38JqwtxF5aDd2KGWwFhQwetD6UahyS2w5xixJMwhITsAyeGjXe6Rr1sQww_I0f2WcUZk" />
-  </programme>
-  <programme start="20270101091500 +0000" stop="20270101093000 +0000" channel="TRTTurk.tr@SD">
-    <title>Kıbrıs Masalları</title>
-    <desc>Kıbrıs Masalları.</desc>
-    <category lang="tr">Yaşam</category>
-    <icon src="https://iptv-epg.org/images/3isge5ptL7dem2Bad88KKkV_Kj_i7MoYaXmhizsDF_pcA37DjPrlLeMgdL1ZHVxwhMgVRCLZ0y57uwCLO--s_Ta4Ugo476mBydsTX7D91yK-UGvMZAge4TRessoGhlZrSq2E3djHOy9S9Mcq37qUNm3tIsnkpMCdQNOuSShwqQxdWPfCwcftBUA5EIfDVZ8JabC6BZ1c" />
+  <programme start="20270103152000 +0000" stop="20270103160000 +0000" channel="TRTKurdi.tr@SD">
+    <title>Her Şey Olabilir (Her Tışt Dıbe)</title>
+    <desc>Di her skeçeke Her Tişt Dibe de mijareke nas, di her dîmenî de surprîzeke nû heye. Ji jiyana rojane, ji malbatê û ji kolanên me meseleyên herî xweş tên ser dikê. Xem û fikaran li dû xwe bihêlin; hûn ê ji kenan têr nebin!</desc>
+    <category lang="tr">Eğlence</category>
+    <icon src="https://iptv-epg.org/images/W-GVtd1700v9rZUuTF_gyLoUOcHGJL2a9USfYcMuvqjIaFCauJlOzFqz2gQKvPvzakV8EgjxX4Eh_Im-uaONKYx43A6APyYs9kDoFSv1SQpsIWNtUmXOe7KDYA8Z7dq79vEE1z0xHRO5PJFMcEkh2TYWdEAjbB2r6-FWv8Oo_oKPwOuhURyytaW0xyloAvOYvcZg0c2Y" />
   </programme>
   <programme start="20270101093000 +0000" stop="20270101110000 +0000" channel="TRTTurk.tr@SD">
     <title>Rafadan Tayfa 4: Hayrimatör</title>
@@ -7724,21 +8465,11 @@
     <category lang="tr">Yaşam</category>
     <icon src="https://iptv-epg.org/images/aaklAZ6JQYXrHtprmv-NuIujjyWi2jxUpXehJkW4fXx-CNepy2tK3S0wZ95jnLKqw9UNYno4aHtDz152NgdMRb9fDr2kSrsqrjndOi-MHArmWSInR75pEt7r61cm61R8-HBBMNyGwN7aZm6pWeZVArWh67JTE4o5M7k7Q6kwYCQIeBsT5ta3rh7LL4O5u0TTarybIQHd" />
   </programme>
-  <programme start="20270101083000 +0000" stop="20270101090000 +0000" channel="TVDen.tr@SD">
-    <title>Nachrichten</title>
-    <desc>ntv informiert über die aktuellen Top-Themen des Tages. Die Nachrichten zeigt die wichtigsten Entwicklungen in der Welt, liefern Hintergründe und Einschätzungen von Politikern und Experten und fassen zusammen, was die Menschen bewegt.</desc>
-    <category lang="de">Nachrichten</category>
-    <category lang="de">Politik</category>
-    <date>2027</date>
-    <icon src="https://iptv-epg.org/images/rQBCGXpTa0s_mEUyn7QDtswV-OT48eaOtAEhoSU57A1SuNMq3Yr5iBk3kzTn-UB2engaiPk6EE2NT6ANd3NxwOX5V2HBLZZt2lgn_fhJnvEjIJf57mmaOpAAjof5GAOSWo4rzpbvjEpd2bS8hZPpfuoOTX4B_5Fz" />
-  </programme>
-  <programme start="20270101090000 +0000" stop="20270101093000 +0000" channel="TVDen.tr@SD">
-    <title>Nachrichten</title>
-    <desc>ntv informiert über die aktuellen Top-Themen des Tages. Die Nachrichten zeigt die wichtigsten Entwicklungen in der Welt, liefern Hintergründe und Einschätzungen von Politikern und Experten und fassen zusammen, was die Menschen bewegt.</desc>
-    <category lang="de">Nachrichten</category>
-    <category lang="de">Politik</category>
-    <date>2027</date>
-    <icon src="https://iptv-epg.org/images/rQBCGXpTa0s_mEUyn7QDtswV-OT48eaOtAEhoSU57A1SuNMq3Yr5iBk3kzTn-UB2engaiPk6EE2NT6ANd3NxwOX5V2HBLZZt2lgn_fhJnvEjIJf57mmaOpAAjof5GAOSWo4rzpbvjEpd2bS8hZPpfuoOTX4B_5Fz" />
+  <programme start="20270103150000 +0000" stop="20270103154500 +0000" channel="TRTTurk.tr@SD">
+    <title>Haber 18</title>
+    <desc>Gündemin öne çıkanbaşlıkları, sıcak noktalara canlı bağlantılar, dosya haberler ve uzman konuklar eşliğinde izleyiciye aktarılıyor.</desc>
+    <category lang="tr">Haber</category>
+    <icon src="https://iptv-epg.org/images/WXMpH6knJEMOwmYYQzMLWMqHoZWiAtkTv1K_ERfMhYq9Y3gyRnZRHS4LxBnZL7WmzDa-xzUDSkdFl0C3MME5dKYp2ZVlFZrOP8W4Hc42mo8xcJyETA8vgbLo23wWEBKPxxHBvIFjEzl0FY8UKZ8IZb1mH5fDOOgJqcKIEzhrRVTpAbzjSw-qkSMNWx6T4Y-6GClLa20y" />
   </programme>
   <programme start="20270101093000 +0000" stop="20270101100000 +0000" channel="TVDen.tr@SD">
     <title>Nachrichten</title>
@@ -8577,15 +9308,21 @@
     <date>2024</date>
     <icon src="https://iptv-epg.org/images/32u83c4v5OWPPa-xsBMVa13niQuS9srx0lP9uJ4fRemdqhSv1lI6ZzD745ggWaniHjB9PCDKc2abeBVczfoRJdOgY9M_cYjskv6SS-2fo_9zNcnM7n2A-eGwsS16QQDaJ51tymS00eVrRsHgRDDiojZ454UCQjPW" />
   </programme>
-  <programme start="20270101084500 +0000" stop="20270101090000 +0000" channel="VavTV.tr@SD">
-    <title>Hikayelerle 40 Hadis</title>
-    <desc>Kırk önemli hadis hikayeleriyle birlikte ekrana taşınıyor.</desc>
-    <category lang="tr">Haber</category>
+  <programme start="20270103150000 +0000" stop="20270103151000 +0000" channel="TVDen.tr@SD">
+    <title>Nachrichten</title>
+    <desc>ntv informiert über die aktuellen Top-Themen des Tages. Die Nachrichten zeigt die wichtigsten Entwicklungen in der Welt, liefern Hintergründe und Einschätzungen von Politikern und Experten und fassen zusammen, was die Menschen bewegt.</desc>
+    <category lang="de">Nachrichten</category>
+    <category lang="de">Politik</category>
+    <date>2027</date>
+    <icon src="https://iptv-epg.org/images/rQBCGXpTa0s_mEUyn7QDtswV-OT48eaOtAEhoSU57A1SuNMq3Yr5iBk3kzTn-UB2engaiPk6EE2NT6ANd3NxwOX5V2HBLZZt2lgn_fhJnvEjIJf57mmaOpAAjof5GAOSWo4rzpbvjEpd2bS8hZPpfuoOTX4B_5Fz" />
   </programme>
-  <programme start="20270101090000 +0000" stop="20270101091500 +0000" channel="VavTV.tr@SD">
-    <title>Sevgilinin Yolunda</title>
-    <desc>Kimi seversek sevelim 'Sevgili' deyince hepimizin aklına yalnızca Resulallah gelir. Akademik bilginin soğuk yüzünden uzak, eşsiz bir anlatımla Hz. Peygamberi bir de böyle dinleyin.</desc>
-    <category lang="tr">Dini</category>
+  <programme start="20270103151000 +0000" stop="20270103160000 +0000" channel="TVDen.tr@SD">
+    <title>Rohstoff-Rausch</title>
+    <sub-title>Wasser</sub-title>
+    <desc>Wasser ist der Lebensfaden, der unsere Gesellschaften und Kulturen geprägt hat. Wir erkunden den Lebenszyklus des Wassers und seine Rolle bei der Entstehung antiker Zivilisationen und der Industrialisierung.</desc>
+    <category lang="de">Dokumentation</category>
+    <episode-num system="onscreen">S1 E5</episode-num>
+    <icon src="https://iptv-epg.org/images/y8aeOf7_fCsc2DviIS_Eu0N2V6LPg643IwkeFJeakqCJw5EpVlERvRm0_oGMniFcOYtWiWTCqg5yCi4bh42vH5TctIn3l0RY6cQcXQOXbChx13QlhQ3K2x2U_byiuYKpW4MF0itzlOZetwD9dIBeI8eICllwsl0" />
   </programme>
   <programme start="20270101091500 +0000" stop="20270101100000 +0000" channel="VavTV.tr@SD">
     <title>Tarihin İçinden</title>
@@ -8846,20 +9583,6 @@
     <title>Hayata Dokunmak</title>
     <desc>Hayat yolculuğumuzda kederi de mutluluğu da gözyaşını da gülüşleri de yaşıyor ve tadıyoruz. Aslında, derinlerimizde tüm yapıp ettiklerimizde “anlam” arıyoruz. Hayata Dokunmak programında, çeşitli konu ve konuklarla hayata dair soruların izi sürülüyor.</desc>
     <category lang="tr">Haber</category>
-  </programme>
-  <programme start="20270101070000 +0000" stop="20270101093000 +0000" channel="360.tr@SD">
-    <title>Seksenler Yılbaşı Özel</title>
-    <desc>Klasik bir Türk ailesinin yaşamını konu alan eğlenceli bir dönem sit-com'u... Sosyal hayattaki değişim, hayatımıza giren yeniliklerin bizleri nasıl etkilediği gözler önüne seriliyor. Seksenler dizisi bize kaybettiğimiz insani değerleri yeni nesillere tekrar kazandırmak amacıyla geçmişe yapılmış eğlenceli bir yolculuk... Çocuklar; sobayı, merdaneli makineyi, pul yapıştırıp yolladığımız mektupları, anket defterlerini, siyah önlükleri, kolalı yakaları, sokaklarda koşturarak sürdüğümüz telli arabaları ve misket dolu torbaları ilk defa bu dizide görüyor.</desc>
-    <category lang="tr">Dizi</category>
-    <credits>Birol Güven
-    
-      <director>Bora Tekay</director>
-      <actor>Rasim Öztekin</actor>
-      <actor>Özlem Türkad</actor>
-      <actor>Şoray Uzun</actor>
-      <actor>Yasemin Çonka</actor>
-      <producer>Birol Güven</producer>
-    </credits>
   </programme>
   <programme start="20270101093000 +0000" stop="20270101110000 +0000" channel="360.tr@SD">
     <title>Seksenler</title>
@@ -9268,18 +9991,6 @@
       <actor>Nubar Terziyan</actor>
     </credits>
   </programme>
-  <programme start="20270101070000 +0000" stop="20270101085500 +0000" channel="AHaber.tr@SD">
-    <title>Ajans Bugün</title>
-    <desc>Günün öne çıkan haberleri, gündemin önemli aktörleri ile birlikte ele alınıyor. Gündemdeki önemli konular tüm yönleriyle ekrana taşınıyor.</desc>
-    <category lang="tr">Haber</category>
-    <icon src="https://iptv-epg.org/images/5hvAc5tNuAe8QRv8bHwxXHbjNwfP4QLcSqzmIHmm8zGbalO1mDNk3G8pd-2iTG1ZD2ohc5d0UMIMysQkGC7bgt6v1FtGMKR3FvKziEsAyigll1SuGDpYp5WX4ijNHGZfs504t1uYPfOB9uZUVf2dl-v65SDAIZhsh3Get8YCYWBGB9bsFQ_6jodGqhUH0n1WpsMHE-0n" />
-  </programme>
-  <programme start="20270101085500 +0000" stop="20270101090000 +0000" channel="AHaber.tr@SD">
-    <title>Hava Durumu</title>
-    <desc>Türkiye ile dünyanın bazı merkezlerinin hava koşulları ekrana geliyor. İzleyici, gün içerisindeki sıcaklık, rüzgar ve yağış koşullarına dair bilgilendiriliyor.</desc>
-    <category lang="tr">Hava Durumu</category>
-    <icon src="https://iptv-epg.org/images/Xb8GdeoEQFY6bGmmyrW1QEO2gxyC6PHuOkxC83697iZbclQJEzZnHCVGOQl5Y_PLQd5Rw7kCLH2lIKYK2oWv0ZrsBRyJQIpf54Q4cH2b3g5SO7ZPFLDab_WyeDzzHFiDrFE2xAQLlxGVtnMhPzPRRhPXw9L-ZFjnI1zW6Neq8GhGtCDlFa--3H4HEa1M-esnPIbSkxQ" />
-  </programme>
   <programme start="20270101090000 +0000" stop="20270101105500 +0000" channel="AHaber.tr@SD">
     <title>Ajans</title>
     <desc>Günün öne çıkan haberleri, gündemin önemli aktörleri ile birlikte ele alınıyor. Gündemdeki önemli konular tüm yönleriyle ekrana taşınıyor.</desc>
@@ -9515,13 +10226,6 @@
     <title>Akşam Ajansı</title>
     <desc>Günün öne çıkan haberleri, gündemin önemli aktörleri ile birlikte ele alınıyor. Gündemdeki önemli konular tüm yönleriyle ekrana taşınıyor.</desc>
     <category lang="tr">Haber</category>
-  </programme>
-  <programme start="20270101080000 +0000" stop="20270101090000 +0000" channel="ANews.tr@SD">
-    <title>Türkiye's Diplomacy</title>
-    <date>20270101</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
   </programme>
   <programme start="20270101090000 +0000" stop="20270101100000 +0000" channel="ANews.tr@SD">
     <title>Newshour</title>
@@ -10385,6 +11089,26 @@
     <category lang="tr">Spor</category>
     <category lang="tr">Sports</category>
   </programme>
+  <programme start="20270103145500 +0000" stop="20270103150000 +0000" channel="ANews.tr@SD">
+    <title>Weather</title>
+    <desc>All about the weather.</desc>
+    <category lang="tr">Hava Durumu</category>
+  </programme>
+  <programme start="20270103150000 +0000" stop="20270103152500 +0000" channel="ANews.tr@SD">
+    <title>Newshour</title>
+    <desc>Take the pulse of the day with all the latest updates and breaking news on Newshour.</desc>
+    <category lang="tr">Haber</category>
+  </programme>
+  <programme start="20270103152500 +0000" stop="20270103153000 +0000" channel="ANews.tr@SD">
+    <title>Finance And Markets</title>
+    <desc>All about the finance world.</desc>
+    <category lang="tr">Finans</category>
+  </programme>
+  <programme start="20270103153000 +0000" stop="20270103155000 +0000" channel="ANews.tr@SD">
+    <title>Newshour</title>
+    <desc>Take the pulse of the day with all the latest updates and breaking news on Newshour.</desc>
+    <category lang="tr">Haber</category>
+  </programme>
   <programme start="20270101080000 +0000" stop="20270101100000 +0000" channel="APara.tr@SD">
     <title>İzlence</title>
     <desc>Kültür ve sanat dünyasının nabzı İzlence'de tutuluyor. Tiyatro oyunlarından sergilere, konserlerden sinema ve edebiyat dünyasındaki en yeni gelişmelere kadar haftanın öne çıkan kültür-sanat etkinlikleri ve özel röportajlar A Para ekranlarında izleyiciyle buluşuyor.</desc>
@@ -10662,24 +11386,6 @@
     <title>Biz Bize Özel</title>
     <desc>Biz Bize Özel.</desc>
     <category lang="tr">Finans</category>
-  </programme>
-  <programme start="20270101084000 +0000" stop="20270101085500 +0000" channel="FlashHaberTV.tr@SD">
-    <title>Yeşil Hat</title>
-    <desc>Yeşil Hat, çevre ve doğa odaklı içeriğiyle sürdürülebilir yaşamın önemini izleyiciyle buluşturuyor. Programda iklim değişikliği, çevre sorunları, yenilenebilir enerji, geri dönüşüm ve ekolojik yaşam gibi başlıklar ele alınıyor.</desc>
-    <category lang="tr">Magazin</category>
-    <icon src="https://iptv-epg.org/images/9Lzn7Ka7a_2CW-A46oYqi7ZfAMrPFkojoArIdyVyZ1BPY_rXnTKbywPxp8gmn8kRp6lomm-KtfJjNyg0LB_C8d3xUJNU7ypnfxyUXAKMJLegrddsRm9YF7uFiPGJDeN_es-58LcpCAsJ-wwzVHAwAE2kBoDySaO8pkzmym3pLmgHle2vlNcpZKaxZsYtdoXSxftss5KJ" />
-  </programme>
-  <programme start="20270101085500 +0000" stop="20270101090000 +0000" channel="FlashHaberTV.tr@SD">
-    <title>Kuş Bakışı</title>
-    <desc>Kuş Bakışı, doğal yaşam alanlarını, şehirleri ve kültürel mirası benzersiz bir perspektiften ekrana taşıyor. Havadan çekimlerle zenginleşen anlatım, izleyiciyi farklı coğrafyalara götürürken her bölümü görsel bir keşfe dönüştürüyor.</desc>
-    <category lang="tr">Belgesel</category>
-    <icon src="https://iptv-epg.org/images/OjmyKFbTaSk2JegsBF8-fiEDTHylx8w_9vcG9gjxj7JoepKWJWcm4qrnbLwN6jh76gyOl5U7Gk0HQQ7aOtEyEsagtmVnvQsXstBSyqLH575Vn5G8B69D_Hqge05mLtRwNteUoTMxxeQ5Zo-Jgu3Hitf-5k8sdhBOxRw0Iz8K9fjobySKytd3yLGHC4GVejzstHTGHo7u" />
-  </programme>
-  <programme start="20270101090000 +0000" stop="20270101092500 +0000" channel="FlashHaberTV.tr@SD">
-    <title>Donanım Günlüğü</title>
-    <desc>Donanım Günlüğü, teknoloji dünyasındaki en yeni donanımları, performans testlerini ve dikkat çeken yenilikleri izleyiciyle buluşturuyor. Ekran kartlarından işlemcilere, oyun ekipmanlarından aksesuar incelemelerine kadar pek çok başlık sade ve anlaşılır bir dille ele alınıyor.</desc>
-    <category lang="tr">Magazin</category>
-    <icon src="https://iptv-epg.org/images/xfjc5FetB5uDro3km5qtwXHdAsnprnvlwlHbj95gqYArd4ePoOpRNSCUc6OxCUaHUqMqTPLlsq34m01vvLuqcFX-qGCVs2iWy6nqlTAjRqA37zb8LyRZF8hnOMmzN6wDmnJT0AI9S0TPpgmYOJRI5QMx1JRUCdicB3rtT_VVCPFAtOjMeXKad3D2F1NrfjN8h7pvMi4H" />
   </programme>
   <programme start="20270101092500 +0000" stop="20270101095500 +0000" channel="FlashHaberTV.tr@SD">
     <title>Yeşil Hat</title>
@@ -12013,11 +12719,29 @@
     <category lang="tr">Magazin</category>
     <icon src="https://iptv-epg.org/images/mQcU_dgwVVLJHsol-Jwpg_kbIkK3mQ5oT279P0t6opFeg-hl17CW2IRdWU0P-YHtsjWaiVi6r5mW9HmGZVGYraDpkbzsfqKYdKjfodbbws3g6zCNPbDk5VSl8C8W7UVpO3XjBTmxGMej1U7TTRyb1gXj76nLDxEHWKoEK8hPWXwQCQbX4vmpodeOkvVvNmBQaMIOMDKH" />
   </programme>
-  <programme start="20270101070000 +0000" stop="20270101090000 +0000" channel="HaberGlobal.tr@SD">
-    <title>Yeni Gün</title>
-    <desc>Haber Global ekranında hafta içi sabah saatlerinde yayınlanan Yeni Gün programı gece boyunca yaşanan önemli gelişmeleri izleyiciye sunar. Gündemdeki son dakika haberleri, ekonomi, siyaset ve toplumla ilgili başlıklar sade ve akıcı anlatımla ele alınır. İzleyici günün haberlerini kapsamlı bir bakışla takip eder.</desc>
-    <category lang="tr">Haber</category>
-    <icon src="https://iptv-epg.org/images/mkWz5osNoRYdEc59cvd1uZ2rQ4J0zVeHZ1tM8U3gM8-vy2suMAi80njhIChXOA2RhNa3KOoo2TrVkYUnQ0hdTkHAkjOXutp6NPk--qERO2itNLrA6w4QqjRM-zuXzbdgnA_KknrI9oN35bD2yJJK-C2feVOPhbJPf-vRXTNfnRuJa_cD5fpgDTOxq4BOzBrGLfVEm3tL" />
+  <programme start="20270103145500 +0000" stop="20270103150000 +0000" channel="FlashHaberTV.tr@SD">
+    <title>Kuş Bakışı</title>
+    <desc>Kuş Bakışı, doğal yaşam alanlarını, şehirleri ve kültürel mirası benzersiz bir perspektiften ekrana taşıyor. Havadan çekimlerle zenginleşen anlatım, izleyiciyi farklı coğrafyalara götürürken her bölümü görsel bir keşfe dönüştürüyor.</desc>
+    <category lang="tr">Belgesel</category>
+    <icon src="https://iptv-epg.org/images/BHjIhkwQrPzWmRS6_tHNyflwSnBucPXELf6l82nS2OrMgrFHC9grDld5g5tsKgJoBatJ_nDl83KtTjnQkGqEgELFmXTkZdLQ5oZn1E6iSHo9gKyyXCGd-LdbxGN0na8oX8DeHZJl7WRsyDsKRsq-2JA5QqGlrKV_mKILXkK6TBOy5RrQ35OKFMkK-wiX6o3pLKf4J0DR" />
+  </programme>
+  <programme start="20270103150000 +0000" stop="20270103151500 +0000" channel="FlashHaberTV.tr@SD">
+    <title>Oto Flash</title>
+    <desc>Oto Flash, otomobil dünyasındaki en güncel gelişmeleri, yeni çıkan modelleri ve dikkat çeken yenilikleri izleyiciyle buluşturuyor. Test sürüşleri, teknik detaylar ve kullanıcı deneyimleriyle araçlar tüm yönleriyle ele alınıyor.</desc>
+    <category lang="tr">Magazin</category>
+    <icon src="https://iptv-epg.org/images/sOzTJ6rcktJtShoLd1meRDK44R0diJ0G8g-mF_J3aRaGABe06_uZXITatGIa072SPfeezevyH5Se4JYe_S_N8F417fYgincNtiJMgCfcsOTwanTJJ4jRNU_plW-TljUktVnzXIzNgt08uaMevms3uRLwaZqb3GVa782Wj4UIVpI0Wr1zn7q7G0aGbO4dei94vojkarE" />
+  </programme>
+  <programme start="20270103151500 +0000" stop="20270103153000 +0000" channel="FlashHaberTV.tr@SD">
+    <title>Kültür Sanat</title>
+    <desc>Kültür Sanat, tiyatro, sinema, müzik, edebiyat ve görsel sanatlar dünyasındaki yenilikleri, güncel etkinlikleri ve önemli isimlerle yapılan özel röportajları bir araya getiriyor. Her bölümde sanatın toplumsal hayattaki yeri ve etkisi vurgulanırken, ilham veren projeler ve eserler izleyiciye sunuluyor.</desc>
+    <category lang="tr">Magazin</category>
+    <icon src="https://iptv-epg.org/images/qef-_1y_pIfXkDJl9OuEhaE2sIbhX12SQCcJmY_Am5xR_95oFbQIBK_v3N57XZ5fe2sPr_fYlI_jL5S5WV9-ae-A7i8NI_rtldezlAjZhSCnpSXItkidLVgTGn2LmIq_P9VIWz5rxv2RYlPCiaWf577_qH2NDSrGPxeHgEL9phX0_UGq0S5U-oGb33-WG4tlMi1xRSqq" />
+  </programme>
+  <programme start="20270103153000 +0000" stop="20270103154500 +0000" channel="FlashHaberTV.tr@SD">
+    <title>Bushcraft Baycan</title>
+    <desc>Bushcraft Baycan'da Taner Baycan, doğada hayatta kalma tekniklerinden kamp becerilerine, barınak yapımından ateş yakma yöntemlerine kadar pek çok konuyu uygulamalı olarak anlatıyor. Doğanın sunduğu imkânları doğru kullanmayı öğreten program, izleyicilere doğayla uyum içinde yaşamanın ve onu korumanın önemini hatırlatıyor.</desc>
+    <category lang="tr">Magazin</category>
+    <icon src="https://iptv-epg.org/images/g6OdQUmlHVOvNH7G6RBwPVMSoD9AbKD-AiDPYP3qiDHqLIIfCRqQR7IMFdvvIl6AUpCbWQsvpQh7o_ZMh8JJCPwF_J-dcecMi7vuCA7xjwiEGl7qA8D8D9aPrXlk5F71Uw5BWxrDgdT4YnaSXxVmHIl3SHBVvEbJCs3PqHyfQX8g04u4B8mpb8eVU0hyQzARPHgbhjQ1" />
   </programme>
   <programme start="20270101090000 +0000" stop="20270101120000 +0000" channel="HaberGlobal.tr@SD">
     <title>Gündem</title>
@@ -12181,11 +12905,11 @@
     <category lang="tr">Haber</category>
     <icon src="https://iptv-epg.org/images/MU8IQIYXoO3xnTiTZ_SpUm_ZJkfa5nG9Obd5XNGeN5RojqJ7SEQwbGo3FfvogD0sYU7r5bXvnGrSWnQ7X2fnxIZfN5z2MLKx5ZbceCQl7b-eh-aWQk2yY5F5K9j9twI-Oc1mFxeClz-ewCZoJLk_BurvkFa9CTxPFadgWjOYYHT7whES5EfXczHSK67cqVUe7qeeVatk" />
   </programme>
-  <programme start="20270101070000 +0000" stop="20270101090000 +0000" channel="HalkTV.tr@SD">
-    <title>Halk Tv</title>
-    <desc>Halk TV Bant Yayın.</desc>
-    <category lang="tr">Diğer</category>
-    <icon src="https://iptv-epg.org/images/6WZVMZDRGib5WmbdzjkTl12tkvj_HKxXIXbe8QkpGi8GB04NIq8GfGqXQBf891XN2tifpf7qmdCteer8DCKx69B8tvQbSTgm0JAjPOrhzKJASXJiuY7W1I24exFavheGeApoABBlm2YK7UoZGXNh-vw8wzwqIsBf65u3CTesSYB779X7CQx13t3p758hEMOKt5BYc96T" />
+  <programme start="20270103150000 +0000" stop="20270103170000 +0000" channel="HaberGlobal.tr@SD">
+    <title>Hafta Sonu Ana Haber</title>
+    <desc>Hafta Sonu Ana Haber, haftanın en önemli olaylarını derinlikli dosyalar ve özel analizlerle izleyiciye sunar. Siyaset, ekonomi, toplum ve dünyadan başlıklar; canlı bağlantılar ve uzman yorumlarıyla ele alınır. Program, izleyicinin gündemi doğru bağlamda kavramasını ve gelişmeleri takip etmesini amaçlar.</desc>
+    <category lang="tr">Haber</category>
+    <icon src="https://iptv-epg.org/images/ll3bHylzRQICc0v9iQpzel7C3Nx5gZa3WoDUlhRHfx3Fnwm2lZ1lw0hH4yybFYlfeWUvVSbkAQhWCmN89aWiSioElrbh939fOxBpyYOXHEpEbAMHQiRKBKqET-8kA9VyV55r8n4KVr14VXK1FboD2Biizh90e1elsyLDLznF0qXXzXrOcJz8wkTFpDgvdU7RdswLYHd6" />
   </programme>
   <programme start="20270101090000 +0000" stop="20270101120000 +0000" channel="HalkTV.tr@SD">
     <title>Halk Tv</title>
@@ -12307,11 +13031,11 @@
     <category lang="tr">Diğer</category>
     <icon src="https://iptv-epg.org/images/dx-sDjcMTcTcXiWDS3qSqJ2EL9a9hhL5Sdsq_Y-bP8fj34l1nLWEB5NsYq_AppZzv61HvbXNhu8P0Tqq7mV6dMcfZ4_D2rho1hQyrTR9DPeXDOCU3iusbW3FevcwBGn05br4MV98Hj2bNYmdRNELtBnQVctOAHhWZyD21bgr287IXmbMdxECDJHPmdbALX3f-Eov3YHy" />
   </programme>
-  <programme start="20270101085000 +0000" stop="20270101090000 +0000" channel="TGRTHaber.tr@SD">
-    <title>Hayatın içinden</title>
-    <desc>Hayatın içinden gelen gerçek öyküler, insanların sevinçleri, mücadeleleri ve umutları bu programda samimi bir dille anlatılır. Toplumun farklı kesimlerinden renkli portreler ve yaşamdan kesitlerle izleyiciye sıcak ve içten bir dünya sunulur.</desc>
-    <category lang="tr">Magazin</category>
-    <icon src="https://iptv-epg.org/images/kIPy6LfzERlU8uKqFUchHGmbQSsF6d13iVXciG2nKP1lFHGKx87XUmNrZNCKmwf5wE4w7KJPHe7RCC2eqaOvk2GmB73P6Noxq4SFEd5wmSyuPhHjVbhsiKnLLDm4xc7RRmH4kQGbmQHGDQfGJL844Ku9bUE-MzuAj3FyoixclrbzfemUkgOXcLAJCL7tDL5SYqhYSlAD" />
+  <programme start="20270103150000 +0000" stop="20270103180000 +0000" channel="HalkTV.tr@SD">
+    <title>Halk Tv</title>
+    <desc>Halk TV Bant Yayın.</desc>
+    <category lang="tr">Diğer</category>
+    <icon src="https://iptv-epg.org/images/f1CPPB5fHrpZhRprSrw1XDnQ-pye8kuCGK7Gj2l22EUpZRmGqRZN70JdcQGl7FaFqFT0gAYr8Z_EI60f3LDHmRE1hgfaK94po38wtSdEfZ-x29PN0hGqTIofrf5SfBISOBqLiRsefcm-CIjkXar8D2lXKR4FZ-KSEeHEx62Oq6UaFwpYoDPlrFeQm1aoADgfj5klDovo" />
   </programme>
   <programme start="20270101090000 +0000" stop="20270101095000 +0000" channel="TGRTHaber.tr@SD">
     <title>Gün Ortası</title>
@@ -12742,10 +13466,11 @@
     <category lang="tr">Magazin</category>
     <icon src="https://iptv-epg.org/images/o1W5t7qJ-4ZkaAKNvhaI8d8rKqCX5_gEAGlTJgffAK8ekHNTg38CoAXpvHCDhtJ3d6KJ5dNwr77AbxtqLF6hg5WRVk3r_321wI7ow3dcRiCMe9gMXm-hyENn7YnJUZce1zVdW5iaomLIfyDqOt9__1tzZMFh9kFz_siagxhfk9AMDZ6Erlz8mIC6aY1tEfNDonMqnE3p" />
   </programme>
-  <programme start="20270101083000 +0000" stop="20270101090000 +0000" channel="TRTArabi.tr@SD">
-    <title>Athar</title>
-    <desc>Athar documents the experiences of Syrians who studied in Türkiye and later returned to Syria.</desc>
+  <programme start="20270103150000 +0000" stop="20270103155000 +0000" channel="TGRTHaber.tr@SD">
+    <title>Akşam Haberleri</title>
+    <desc>Gün içinde yaşanan siyasi, ekonomik ve toplumsal gelişmeler bu programda derlenerek izleyiciye aktarılır. Son dakika haberleri, öne çıkan başlıklar ve sahadan gelen bilgiler; kısa analizler ve değerlendirmelerle birlikte sunulur. Anlaşılır dili ve net anlatımıyla program, günün temposunu kaçıranlar için kapsamlı bir özet niteliği taşırken, izleyiciye akşam saatlerinde gündemi yakalama imkânı sağlar.</desc>
     <category lang="tr">Haber</category>
+    <icon src="https://iptv-epg.org/images/mZxyXW2_22NTVvYtLtE1ihag4S73KsZPhKZpQ3iqMumpYgKnJfOdSQtcYZxlw2pLIvftIdWEOaWYQXep1-WzoQYztKJHMCGqway0-tqqhrvTa6lMNbOvDavhAnJxQ-zlr6xeogTALSV4YYVLLar-QVWwjQHm2krIBs7C1aztzrUa4adAmFrRxwAeGRXNyjb3t7GVzpW2" />
   </programme>
   <programme start="20270101090000 +0000" stop="20270101094500 +0000" channel="TRTArabi.tr@SD">
     <title>Wa Lana Waqfa</title>
@@ -13254,9 +13979,14 @@
     <desc>TRT Arabi not only brings you the latest from around the globe as it happens but goes deep and beyond to reveal the truth.</desc>
     <category lang="tr">Haber</category>
   </programme>
-  <programme start="20270101080000 +0000" stop="20270101090000 +0000" channel="TRTWorld.tr@SD">
-    <title>Newshour</title>
-    <desc>TRT World brings the latest news from around the globe, when it happens.</desc>
+  <programme start="20270103150000 +0000" stop="20270103153000 +0000" channel="TRTArabi.tr@SD">
+    <title>News</title>
+    <desc>TRT Arabi not only brings you the latest from around the globe as it happens but goes deep and beyond to reveal the truth.</desc>
+    <category lang="tr">Haber</category>
+  </programme>
+  <programme start="20270103153000 +0000" stop="20270103160000 +0000" channel="TRTArabi.tr@SD">
+    <title>Qissa Wa Ma Fiha</title>
+    <desc>TRT arabi correspondents shed light on different events across the globe.</desc>
     <category lang="tr">Haber</category>
   </programme>
   <programme start="20270101090000 +0000" stop="20270101100000 +0000" channel="TRTWorld.tr@SD">
@@ -13818,11 +14548,11 @@
     <desc>As AI data centres eye the shrinking Colorado River, ranchers, farmers, cities and Native American tribes fight for the water 40 million people rely on.</desc>
     <category lang="tr">Haber</category>
   </programme>
-  <programme start="20270101080000 +0000" stop="20270101090000 +0000" channel="TurkHaberTV.tr@SD">
-    <title>Haber Bülteni</title>
-    <desc>Gün içinde yaşanan önemli gelişmeleri ve gündemi belirleyen başlıkları izleyiciyle buluşturan kapsamlı bir programdır. İç ve dış gündeme dair haberler, güncel veriler ve öne çıkan olaylar tarafsız ve anlaşılır bir dille aktarılır. Program, kamuoyunun doğru bilgiye zamanında ulaşmasını hedefler.</desc>
+  <programme start="20270103150000 +0000" stop="20270103155000 +0000" channel="TRTWorld.tr@SD">
+    <title>Storyteller</title>
+    <desc>At the age of 83, David Suzuki takes viewers along on his journey to discover if his longevity is a result of his lifestyle choices or genetics.</desc>
     <category lang="tr">Haber</category>
-    <icon src="https://iptv-epg.org/images/IKtJfQPCK-HlPuUGqtzY8DJjuu8gOo8Nd-GiOlM7we1o1yIm-w1qJ7DlRXpDKPqyWjl4hGE1gKzyKY2KD3b93LF1M5oYS13-sYYb02_E1MqsEc9zpNJsDeedijJOQv5hNzINHZygWFJIcEF70-H-q-TPkpQ8h0GVx1lIkyjJVUA3ltTqGxnfFblTmPtAc0F1_9n5ArKI" />
+    <icon src="https://iptv-epg.org/images/w8Y9CZcyltWQwEcYdjG4J0N3bvNAYhCHOcD20JJqv8Pfc710QiunHiUfhiWR6H3uqxGVcz-hJTXSIZus0UeXqNg60gzJ0qA2CQgGTCqxB8VZ8WKwYQjShS7DN1c0L5qeGceQBvmQ7gGYL4_1V5ejGLXVnB7TQQFWHVkvdV6ZhpWHiM4boaaCtVxEk13D-ES863lBmLIV" />
   </programme>
   <programme start="20270101090000 +0000" stop="20270101100000 +0000" channel="TurkHaberTV.tr@SD">
     <title>Haber Bülteni</title>
@@ -14136,6 +14866,12 @@
     <category lang="tr">Haber</category>
     <icon src="https://iptv-epg.org/images/ST0GmcoQLhPCUt4BwLmCTclUf6LWvQXBtkK0jk4XTWJGbAux43VCKTPqjW6daEP0tw6MFYYdILdHqqaM5Rx6oWnORlW1lDodENWW3d_iBEQ41p_H1LvieRMl76ESkYu2PRGULPxQMFOsCxX1ITxkIPT1bZb1XalOMC_C8SCBclelw8impO5fmdo1_onENW-PHLOZLqhN" />
   </programme>
+  <programme start="20270103150000 +0000" stop="20270103160000 +0000" channel="TurkHaberTV.tr@SD">
+    <title>Yurttan Haberler</title>
+    <desc>Türkiye'nin farklı bölgelerinden günün önemli gelişmeleri ekrana geliyor. Gündemde öne çıkan haberler, son dakika gelişmeleri, yerel olaylar ve toplumun gündemini belirleyen başlıklar, güncel bilgiler ve ayrıntılarla izleyiciye aktarılıyor.</desc>
+    <category lang="tr">Haber</category>
+    <icon src="https://iptv-epg.org/images/wtJnk8zgoaNUeTQbGg-fTf-nlBmHCZTcaswsILY6c5ai9LZiTxypWyXxOkIfhBnPMgxJCymaWDx-2MJzrN6FFxkcnb9PKP5aYsP_mymA9RziSRVeW3FHjJqARVHYOAnMnrzcRXyaeEtvRK83PTFnSoMTIgz68c0HvacWQg0L3XeTWsf2rlQtlwsWznQFQE-OrbCNMRx6" />
+  </programme>
   <programme start="20270101070000 +0000" stop="20270101100000 +0000" channel="ATV.tr@SD">
     <title>Müge Anlı ile Tatlı Sert</title>
     <desc>Cinayetler, kayıplar, adam kaçırma ve miras davaları gibi olaylar bu programda bütün açıklığıyla tartışılıyor ve bir çözüme kavuşturulmaya çalışılıyor. Sorunlarına bir çözüm bulamayan insanlar Müge Anlı'ya başvuruyor. Programda bir hukukçu ve adli tıp uzmanı da yer alıyor.Ayrıca sosyal sorumluluk projelerine yer veriliyor. Özellikle kadın sağlığı, çocuklar ve yaşlılar ile ilgili pek çok yardım kampanyasına da öncülük yapılıyor. Bu programda başlatılan Sevgi İzi kampanyası sayesinde, birçok kayıp bulundu. Ayrıca okuma yazma seferberliği sayesinde birçok vatandaş okur yazar oldu.</desc>
@@ -14403,29 +15139,22 @@
     <category lang="tr">Yarışma</category>
     <icon src="https://iptv-epg.org/images/apbX-D0Xz8Gmfvou-S-h_g0_lHzSGJvUrJfPOtRq3sTiH5AuNtDKoXc9YQme9YIOSMvYryVv-Yhn0xqrX5upuwbTLxXMEfcmv5-6eXLRYJmhmF25CPDyICMHFTPhZiZLFdoVWfoiX0AtzDCoAwWLoVB2iIcG8nRtA44a4mzuYL0arRgQTpJK1Ak1g-Ph-5wHFz2NFoH0" />
   </programme>
-  <programme start="20270101083000 +0000" stop="20270101092500 +0000" channel="BRTV.tr@SD">
-    <title>欢乐二打一</title>
+  <programme start="20270101085800 +0000" stop="20270101100000 +0000" channel="BRTV.tr@SD">
+    <title>卡酷幼儿园</title>
     <date>20270101</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20270101092500 +0000" stop="20270101111200 +0000" channel="BRTV.tr@SD">
-    <title>BRTV 赛场</title>
+  <programme start="20270101100000 +0000" stop="20270101110000 +0000" channel="BRTV.tr@SD">
+    <title>动画片</title>
     <date>20270101</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20270101111200 +0000" stop="20270101112500 +0000" channel="BRTV.tr@SD">
-    <title>奥运精彩时刻</title>
-    <date>20270101</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270101112500 +0000" stop="20270101120000 +0000" channel="BRTV.tr@SD">
-    <title>天天体育</title>
+  <programme start="20270101110000 +0000" stop="20270101120000 +0000" channel="BRTV.tr@SD">
+    <title>动画片</title>
     <date>20270101</date>
     <audio>
       <stereo>stereo</stereo>
@@ -14823,6 +15552,13 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
+  <programme start="20270103151000 +0000" stop="20270103170500 +0000" channel="BRTV.tr@SD">
+    <title>BRTV赛场</title>
+    <date>20270103</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
   <programme start="20270101080000 +0000" stop="20270101104500 +0000" channel="KanalD.tr@SD">
     <title>Yaprak Dökümü</title>
     <desc>Bütün hayatını beş çocuğuna iyi bir ahlak vermeye adayan Ali Rıza Bey, bir haksızlığa göz yumması istenince kaymakamlık görevinden istifa eder. Kızları Necla'nın da üniversiteyi kazanmasıyla Ali Rıza Bey ve ailesi İstanbul'a yerleşmeye karar verir. Fakat Ali Rıza Bey, doğup büyüdüğü şehri çok değişmiş bulur. Bu farklı çevrede çocukların istekleri de değişmeye başlamıştır. Büyük şehir hayatının getirdiği ekonomik krizler kaçınılmazdır. Ali Rıza Bey, ekonomik gücüyle birlikte otoritesini de kaybetmiştir. Darbeler ardarda gelir. Rüzgar sert esmekte, ağacın yaprakları birer birer dökülmektedir...</desc>
@@ -15167,49 +15903,9 @@
     </credits>
     <icon src="https://iptv-epg.org/images/jLJbJvR4FhnIjnmaI6vhAG7IG9mx5ScSiQWXzlvMr580Z1coUxUe3B1kled-0JxeNFM1NOxBnI4PKAd8BvzWLpSG3LIlHW_9KK5o1eQpfQlfJrcUXFkj84adYc80LYDk2_3huuCspgdijBUBqRmWhK9mHmcwi1_r4OgD1hWmSxdqqfMqr7RDehfMh4dj6fqWOY0DulIm" />
   </programme>
-  <programme start="20270101072000 +0000" stop="20270101090000 +0000" channel="NOWTV.tr@SD">
-    <title>通天大盜</title>
-    <desc>楊寧僱用來自各方的職業大盜打劫香港賽馬會解款車, 劫去數千萬元；警方高級督察張頃及國際保險公司代表林沖負責調查此案, 張誓要捉拿楊及尋回贓款...</desc>
-    <date>20270101</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270101090000 +0000" stop="20270101093000 +0000" channel="NOWTV.tr@SD">
-    <title>Now新聞報道[直播]</title>
-    <desc>即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
-    <date>20270101</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270101093000 +0000" stop="20270101100000 +0000" channel="NOWTV.tr@SD">
-    <title>Now新聞報道</title>
-    <desc>即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
-    <date>20270101</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270101100000 +0000" stop="20270101103000 +0000" channel="NOWTV.tr@SD">
-    <title>Now新聞報道[直播]</title>
-    <desc>即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
-    <date>20270101</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270101103000 +0000" stop="20270101110000 +0000" channel="NOWTV.tr@SD">
-    <title>Now新聞報道</title>
-    <desc>即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
-    <date>20270101</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270101110000 +0000" stop="20270101113000 +0000" channel="NOWTV.tr@SD">
-    <title>Now新聞報道[直播]</title>
-    <desc>即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
+  <programme start="20270101090000 +0000" stop="20270101105000 +0000" channel="NOWTV.tr@SD">
+    <title>九品芝麻官</title>
+    <desc>周華星乃一糊塗芝麻官。一次參加婚宴, 提督之子垂涎新娘美色, 欲設計迷姦, 惟事敗竟殺其夫家上下, 更反誣告新娘與人私通。星決替其翻案, 但反被指受賄入獄, 自身難保...</desc>
     <date>20270101</date>
     <audio>
       <stereo>stereo</stereo>
@@ -15764,21 +16460,6 @@
       <actor>Mert Denizmen</actor>
     </credits>
     <icon src="https://iptv-epg.org/images/2S3qzzY_1H-I6IlWz8ulIuq6TcrtoddqeoPsY_UMGBTv5_8ClgR7Dc-9723aA0LseU6nH1rkhlOti5s2YVqc5RZ0PohzqDR-c7fp3ELaUp_8xZReem4dZuzPb28qPnF9TBWvwRMH3PoVFiHCPe51IgzEIIgFVqQJQX3aPM8g_j5U4bV3z2eNOevbf99x3BucK8p89evE" />
-  </programme>
-  <programme start="20270101085000 +0000" stop="20270101085500 +0000" channel="NTV.tr@SD">
-    <title>Bambaşka Sohbetler</title>
-    <desc>Bambaşka Sohbetler.</desc>
-    <category lang="tr">Haber</category>
-  </programme>
-  <programme start="20270101085500 +0000" stop="20270101090000 +0000" channel="NTV.tr@SD">
-    <title>Hava Durumu</title>
-    <desc>Hava durumu bölge bölge ve il il tahminlerle, denizlerimizdeki son durumu ve dünya başkentlerindeki hava koşullarını izleyiciye aktarıyor.</desc>
-    <category lang="tr">Hava Durumu</category>
-  </programme>
-  <programme start="20270101090000 +0000" stop="20270101091000 +0000" channel="NTV.tr@SD">
-    <title>Haber Bülteni</title>
-    <desc>Haber Bülteni, günün en önemli gelişmeleri, dünya ve Türkiye'deki son dakika haberleriyle NTV ekranlarında izleyicilerle buluşuyor.</desc>
-    <category lang="tr">Haber</category>
   </programme>
   <programme start="20270101091000 +0000" stop="20270101095500 +0000" channel="NTV.tr@SD">
     <title>Dçso 20 Yaşında</title>
@@ -16571,6 +17252,31 @@
     <desc>Haber Bülteni, günün en önemli gelişmeleri, dünya ve Türkiye'deki son dakika haberleriyle NTV ekranlarında izleyicilerle buluşuyor.</desc>
     <category lang="tr">Haber</category>
   </programme>
+  <programme start="20270103145500 +0000" stop="20270103150000 +0000" channel="NTV.tr@SD">
+    <title>Hava Durumu</title>
+    <desc>Hava durumu bölge bölge ve il il tahminlerle, denizlerimizdeki son durumu ve dünya başkentlerindeki hava koşullarını izleyiciye aktarıyor.</desc>
+    <category lang="tr">Hava Durumu</category>
+  </programme>
+  <programme start="20270103150000 +0000" stop="20270103151500 +0000" channel="NTV.tr@SD">
+    <title>Haber Bülteni</title>
+    <desc>Haber Bülteni, günün en önemli gelişmeleri, dünya ve Türkiye'deki son dakika haberleriyle NTV ekranlarında izleyicilerle buluşuyor.</desc>
+    <category lang="tr">Haber</category>
+  </programme>
+  <programme start="20270103151500 +0000" stop="20270103152500 +0000" channel="NTV.tr@SD">
+    <title>Spor</title>
+    <desc>Dünyadaki en önemli spor gelişmeleri, maç özetleri, röportajlar, analizler ve değerlendirmelerle spor dünyasına dair her şey izleyicilere aktarılıyor.Futboldan basketbola, tenis ve voleybola kadar geniş bir yelpazede sporun farklı dallarında yaşanan son gelişmeler, uzman yorumlarıyla ekrana geliyor.</desc>
+    <category lang="tr">Haber</category>
+  </programme>
+  <programme start="20270103152500 +0000" stop="20270103153000 +0000" channel="NTV.tr@SD">
+    <title>Uzman Bakışı</title>
+    <desc>Sağlıktan sigortaya, emlaktan estetiğe kadar pek çok farklı alan, uzman görüşleriyle Uzman Bakışı'nda ekranlara taşınıyor.Sektörlerdeki yeni teknikler ve merak edilen detaylar profesyonel bir bakış açısıyla ele alınıyor.</desc>
+    <category lang="tr">Haber</category>
+  </programme>
+  <programme start="20270103153000 +0000" stop="20270103155500 +0000" channel="NTV.tr@SD">
+    <title>0---gt;100</title>
+    <desc>Saffet Üçüncü ile otomotiv dünyasının nabzı NTV'de tutuluyor. Dünyanın en önemli fuarlarından en yeni model araçların test sürüşlerine, sektördeki son gelişmelerden merak edilen teknik detaylara kadar her şey 0--100 programında izleyiciyle buluşuyor.</desc>
+    <category lang="tr">Yaşam</category>
+  </programme>
   <programme start="20270101071500 +0000" stop="20270101100000 +0000" channel="StarTV.tr@SD">
     <title>Sefirin Kızı</title>
     <desc>Yoksul bir yarıcının oğlu olan Sancar, daha çocuk yaştayken Bodrum'a tatile gelen bir büyükelçinin kızı olan Nare'ye sevdalanır.Bu iki zıt çocuk, birbirlerini çok severler, sevdaları için yıllarca mücadele ederler. Sonunda kız oğlana kaçar ama tam kavuştukları gece Nare birden ortadan kaybolur. Bir daha onu gören olmaz.Bir düğün gecesinde ortadan kaybolan sefirin kızı, tam dokuz yıl sonra, başka bir düğün gecesinde ortaya çıkıverir. Üstelik bu düğün, Sancar'ın düğünüdür ve ona kızını getirmiştir.</desc>
@@ -16825,13 +17531,6 @@
     <title>Dizi</title>
     <desc>Star TV'nin sevilen yerli dizileri tekrar bölümleriyle ekrana geliyor.</desc>
     <category lang="tr">Dizi</category>
-  </programme>
-  <programme start="20270101083000 +0000" stop="20270101090000 +0000" channel="TRT3.tr@SD">
-    <title>Trendyol Süper Lig Özetler</title>
-    <date>20270101</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
   </programme>
   <programme start="20270101090000 +0000" stop="20270101100000 +0000" channel="TRT3.tr@SD">
     <title>UEFA Avrupa Ligi Özetler</title>
@@ -17510,12 +18209,11 @@
     <category lang="tr">Magazin</category>
     <icon src="https://iptv-epg.org/images/e7sjFMEsmEYQtndA8qJh0ThOemp0EA0WZ4M2b49oGGFv77mpCXcOuRIGD3zeFxeOH7WZsjvkFKTYzq6mM1JNeUz9JZtqvBU4ov6VGuyFBcBU2HGldlGwXBpkLnLk7wf-MJjH3sBQHpshJfQVpNemIulI6mfs3wzwlNnM0g_WKDx48VSAsfZUDdp29ZVCtBvC0KIuErk" />
   </programme>
-  <programme start="20270101064500 +0000" stop="20270101090000 +0000" channel="Kanal7Avrupa.tr@SD">
-    <title>Gönül Sözüm</title>
-    <date>20270101</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20270103150000 +0000" stop="20270103160000 +0000" channel="Kanal7.tr@SD">
+    <title>Kanal 7 Hafta Sonu Haberleri</title>
+    <desc>Türkiye ve dünyada geçen haftanın önemli gelişmelerini, son dakika haberlerini, özel dosyaları ve dikkat çekici konuları izleyiciyle buluşturuyor. Haftanın öne çıkan olaylarını ve gündeme damga vuran konuları, uzman konukların yorumlarıyla değerlendirmek için ekran başında olmanız gereken program.</desc>
+    <category lang="tr">Haber</category>
+    <icon src="https://iptv-epg.org/images/T_9HdbHtomJdY9ZBOUimKUQ7H0KiaTU6bkRnnSf5ODsrAHyqWaLpF2LWo-dfdf1bOSWqBZrTH5cfeDPEv18M5naknJh_SbO3wNGC5Nim5g4HmKU-WSrqxsJtpu7USrP_MBNNIyNnkijfCLqug597BtjZnhlDVRueMvHE8q5qGDubIXmwH5_C1nl373sjDFid0Q3GFTtD" />
   </programme>
   <programme start="20270101090000 +0000" stop="20270101120000 +0000" channel="Kanal7Avrupa.tr@SD">
     <title>Tekrar</title>
@@ -17601,185 +18299,57 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20270101072000 +0000" stop="20270101090000 +0000" channel="NOW.tr@SD">
-    <title>通天大盜</title>
-    <desc>楊寧僱用來自各方的職業大盜打劫香港賽馬會解款車, 劫去數千萬元；警方高級督察張頃及國際保險公司代表林沖負責調查此案, 張誓要捉拿楊及尋回贓款...</desc>
+  <programme start="20270101090000 +0000" stop="20270101105000 +0000" channel="NOW.tr@SD">
+    <title>九品芝麻官</title>
+    <desc>周華星乃一糊塗芝麻官。一次參加婚宴, 提督之子垂涎新娘美色, 欲設計迷姦, 惟事敗竟殺其夫家上下, 更反誣告新娘與人私通。星決替其翻案, 但反被指受賄入獄, 自身難保...</desc>
     <date>20270101</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20270101090000 +0000" stop="20270101093000 +0000" channel="NOW.tr@SD">
-    <title>Now新聞報道[直播]</title>
-    <desc>即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
+  <programme start="20270101105000 +0000" stop="20270101122000 +0000" channel="NOW.tr@SD">
+    <title>生死決</title>
+    <desc>十年一次之劍術決鬥乃武林盛事, 日本派出柳生族新陰派高手宮本一郎決戰中原武林素有劍聖之稱的青年劍客步青雲。當二人如期赴夏候山莊候戰時, 驚覺夏候少莊主勝男乃二人早前遇見女扮男裝之少俠。勝男情傾青雲, 卻被父親夏候淵責難。淵為使夏候世家再復昔日威名, 不惜勾結日本人, 加害中原武林人士...</desc>
     <date>20270101</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20270101093000 +0000" stop="20270101100000 +0000" channel="NOW.tr@SD">
-    <title>Now新聞報道</title>
-    <desc>即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
+  <programme start="20270101122000 +0000" stop="20270101141000 +0000" channel="NOW.tr@SD">
+    <title>錢作怪</title>
+    <desc>阿英和小胖兩人情同手足, 一起到了汽水廠裡上班。雖然收入卑微, 家境貧寒, 但兩人也其樂融融, 而當紅影星琪琪更一直是阿英的夢中情人。一日, 阿英與小胖合夥一起買彩票, 不料真的中了頭獎, 兩個窮光蛋一夜間變成了百萬富翁。他們在狂歡之際, 阿英突感不適, 頻呼肚痛, 並到蒙醫生診所就診, 卻被告知患癌, 阿英晴天霹靂, 更因而產生自殺之念。正當英徘徊於大廈天台之上, 卻意外救下一位窮男子, 更答應為他還債。及後, 窮男子表示可以收錢為他代請殺手, 使阿英死而無痛苦...</desc>
     <date>20270101</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20270101100000 +0000" stop="20270101103000 +0000" channel="NOW.tr@SD">
-    <title>Now新聞報道[直播]</title>
-    <desc>即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
+  <programme start="20270101141000 +0000" stop="20270101155000 +0000" channel="NOW.tr@SD">
+    <title>老豆唔怕多</title>
+    <desc>七歲的彬仔向來頑皮貪玩, 把老師同學弄得團團轉, 所以其父對他不十分喜愛。相反彬仔之母毛毛對此獨子則十分疼愛。一次彬仔因誤取去黑幫名冊被擄走, 但其父竟一口咬定兒子只是離家出走。毛毛思念愛子情切, 想起兩位親密前男友: 肥寶與記者黃, 於是分別找上二人, 並騙說彬仔正是他們的親生兒子, 希望借二人之力量找彬仔回家。兩人驚聞有子在世, 於是兩個大男人, 分頭尋找「乖仔」。循線索查去, 二人偶然相識, 竟發現原來對方所尋的亦是彬仔, 不禁愕然並且懷疑起毛毛起來...</desc>
     <date>20270101</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20270101103000 +0000" stop="20270101110000 +0000" channel="NOW.tr@SD">
-    <title>Now新聞報道</title>
-    <desc>即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
+  <programme start="20270101155000 +0000" stop="20270101173500 +0000" channel="NOW.tr@SD">
+    <title>黃蜂尾後針</title>
+    <desc>龍與娥結婚多年, 因金錢問題從來互相猜疑, 龍在外更與拍檔朱的妻子有染。一日, 娥無意中發現丈夫替泰國黑幫處理千萬鉅款, 一怒之下把款項收藏。龍知道後大怒, 兩人爭執起來, 龍槍擊娥。娥雖然僥倖生還, 卻失去了記憶。為尋回款項, 龍聘看護珍助娥康復......</desc>
     <date>20270101</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20270101110000 +0000" stop="20270101113000 +0000" channel="NOW.tr@SD">
-    <title>Now新聞報道[直播]</title>
-    <desc>即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
+  <programme start="20270101173500 +0000" stop="20270101191500 +0000" channel="NOW.tr@SD">
+    <title>歌舞昇平</title>
+    <desc>樂壇巨星Jannie痛心經理人James不解溫柔, 毅然決定跳槽。在Jannie跟James最後合作的演唱會上, James被Jannie的新經理人May奚落, 旁觀的Jannie拍檔Russell也替他不值, 兩人頓成莫逆之交。James發覺Russell是可造之材, 決意栽培他, 初時Russell表現浮躁, 自視過高, 經James循循善誘, 很快成為紅歌星。Russell與女友Dionne感情很好, 而且已懷孕。因Russell忙於準備開演唱會, 他們聚少離多。Dionne往找Russell與James談話, 誤會懷孕有礙Russell的事業, 所以打算墮胎...</desc>
     <date>20270101</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20270101113000 +0000" stop="20270101120000 +0000" channel="NOW.tr@SD">
-    <title>Now新聞報道</title>
-    <desc>即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
-    <date>20270101</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270101120000 +0000" stop="20270101123000 +0000" channel="NOW.tr@SD">
-    <title>Now午間新聞[直播]</title>
-    <desc>即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
-    <date>20270101</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270101123000 +0000" stop="20270101130000 +0000" channel="NOW.tr@SD">
-    <title>Now午間新聞</title>
-    <desc>即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
-    <date>20270101</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270101130000 +0000" stop="20270101133000 +0000" channel="NOW.tr@SD">
-    <title>Now新聞報道[直播]</title>
-    <desc>即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
-    <date>20270101</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270101133000 +0000" stop="20270101143000 +0000" channel="NOW.tr@SD">
-    <title>請叫我總監 第30集</title>
-    <desc>寧檬一直有一個成為投資總監的職業夢想，可畢業後做的工作卻與夢想相距甚遠。她的上司陸既明是一個業務能力極強的投資總裁，他不認為寧檬也能成為合格的投資人。某一天寧檬終於下定決心離開陸既明，向他也向自己證明她可以做到。寧檬重新求職，經過種種阻礙，機緣下最終進入了鷹石投資，開始了她的晉升之路。過程中陸既明也在關注着寧檬，起初他不認可，但在重要關頭還是會對寧檬進行提點，幫助她度過難關。陸既明長遠的投資理念使寧檬獲益匪淺，寧檬也改變了陸既明的處世態度。兩人互相影響，攜手並進，經歷了無數的波折和風浪之後，寧檬蜕變成為了獨當一面的金牌投資人，陸既明也歷練得更加成熟有擔當。他們認定彼此就是自己最正確的那個人。</desc>
-    <date>20270101</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270101143000 +0000" stop="20270101153000 +0000" channel="NOW.tr@SD">
-    <title>大唐狄公案 第17集</title>
-    <desc>'大唐初年，象徵皇后權力的鳳印遺失，並引發矯詔殺害當朝官員的事件， 「鳳印案」引起朝中異動，守舊派面上無恙，暗地加緊了串聯密謀。而趕考科舉的狄仁傑（週一圍 飾），正逢此時無意中捲入一樁離奇的殺人案。 本劇由狄仁傑查案發現殺人案與鳳印失落事件暗合開始，透過講述狄仁傑履職各地屢破奇案，懲治貪官、護海防、肅黑惡、申律法、助民安，同時得以勘破自己身世之謎的故事敘述，展現了狄仁傑知行合一的人生信條。'</desc>
-    <date>20270101</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270101153000 +0000" stop="20270101160000 +0000" channel="NOW.tr@SD">
-    <title>Now新聞報道</title>
-    <desc>即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
-    <date>20270101</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270101160000 +0000" stop="20270101163000 +0000" channel="NOW.tr@SD">
-    <title>Now新聞報道[直播]</title>
-    <desc>即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
-    <date>20270101</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270101163000 +0000" stop="20270101170000 +0000" channel="NOW.tr@SD">
-    <title>Now新聞報道</title>
-    <desc>即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
-    <date>20270101</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270101170000 +0000" stop="20270101173000 +0000" channel="NOW.tr@SD">
-    <title>Now新聞報道[直播]</title>
-    <desc>即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
-    <date>20270101</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270101173000 +0000" stop="20270101180000 +0000" channel="NOW.tr@SD">
-    <title>Now新聞報道</title>
-    <desc>即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
-    <date>20270101</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270101180000 +0000" stop="20270101183000 +0000" channel="NOW.tr@SD">
-    <title>Now新聞報道[直播]</title>
-    <desc>即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
-    <date>20270101</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270101183000 +0000" stop="20270101190000 +0000" channel="NOW.tr@SD">
-    <title>Now新聞報道</title>
-    <desc>即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
-    <date>20270101</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270101190000 +0000" stop="20270101193000 +0000" channel="NOW.tr@SD">
-    <title>Now新聞報道[直播]</title>
-    <desc>即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
-    <date>20270101</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270101193000 +0000" stop="20270101200000 +0000" channel="NOW.tr@SD">
-    <title>Now新聞報道</title>
-    <desc>即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
-    <date>20270101</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270101200000 +0000" stop="20270101203000 +0000" channel="NOW.tr@SD">
-    <title>Now新聞報道[直播]</title>
-    <desc>即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
-    <date>20270101</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270101203000 +0000" stop="20270101210000 +0000" channel="NOW.tr@SD">
-    <title>Now新聞報道</title>
-    <desc>即日頭條、突發新聞、政壇動態、國際時局, 本地社會民生新聞, 專業主播同前線記者為你詳盡報道。</desc>
+  <programme start="20270101191500 +0000" stop="20270101210000 +0000" channel="NOW.tr@SD">
+    <title>富貴逼人</title>
+    <desc>驃叔任職電視台當新聞報導員, 與驃嬸及三名女兒居於公共屋邨。驃嬸為典型的家庭主婦, 閒時喜與鄰居搓麻將, 又常常購買六合彩, 希望能有朝一日發達, 可向親戚街坊炫耀。某天, 驃嬸真的中了六合彩頭獎, 正當一家五口萬分興奮, 在計劃怎樣用這筆橫財時...</desc>
     <date>20270101</date>
     <audio>
       <stereo>stereo</stereo>
@@ -18399,11 +18969,6 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20270101073000 +0000" stop="20270101090000 +0000" channel="DiyanetTV.tr@SD">
-    <title>Yeni Güne Merhaba</title>
-    <desc>Birbirinden değerli konukların, alanında uzman isimlerin ağırlandığı programda, izleyicilerin hayatını kolaylaştıracak öneriler ve fikirler ekrana geliyor.</desc>
-    <category lang="tr">Dini</category>
-  </programme>
   <programme start="20270101090000 +0000" stop="20270101094500 +0000" channel="DiyanetTV.tr@SD">
     <title>Cuma Sevinci Vaaz</title>
     <desc>Cuma namazı ile namazın ardından verilen Cuma hutbesi ekrana taşınıyor.</desc>
@@ -18905,19 +19470,10 @@
     <desc>Sunuculuğunu Akademisyen Tahir Yıldız'ın gerçekleştirdiği programda, sömürgecilik, oryantalizm, hukuk, kimlik, modernite ve daha pek çok konu, alanında uzman konuklarla birlikte ele alınıyor.</desc>
     <category lang="tr">Dini</category>
   </programme>
-  <programme start="20270101085200 +0000" stop="20270101090000 +0000" channel="MinikaGo.tr@SD">
-    <title>Ana Pumpkin</title>
-    <desc>Ana ve köpeği Buddy mutfakta, okulda ve dışarıda karşılaştıkları küçük sürprizleri ve olayları renkli fikirlerle eğlenceli maceralara dönüştürürler.</desc>
-    <category lang="tr">Çocuk</category>
-    <episode-num system="onscreen">S1 E29</episode-num>
-    <icon src="https://iptv-epg.org/images/Wk9yqeknHDLK9qRhnvwYfhFEPpkCGxM0DLwjTJYM_IvHmo9VYp-a-6PMtYfjop0m2GXeDBBoTRAJYesRx_RgB25w2CZnanor3UsFaHMTW_ZYgAf279LiT82oRbiEV8Y8UBjwyosU3yfQR48BSws13jo0DfFiSwGkUpD-TaQ2476HYKnagZvhUhVgOPtxxv_7L2unnLiA" />
-  </programme>
-  <programme start="20270101090000 +0000" stop="20270101093000 +0000" channel="MinikaGo.tr@SD">
-    <title>Marsupilamis</title>
-    <desc>Marsupilamis.</desc>
-    <category lang="tr">Çocuk</category>
-    <episode-num system="onscreen">S1 E17</episode-num>
-    <icon src="https://iptv-epg.org/images/IE2-CshCPBk0aylhCL4xcZ-EWqV8N9eaWMZAUQzOVehr4aCm814hXCHssMDWFVcrgqphefSE7vpd61oEoKlr04W9YBR4MIMv3za6hQZ_rMU2QGklUfBvKQxdaR0elVgzXP5uRXjW5Z22nAxGFzQdX4YuMYmTqV6glM3IFborEiwfml_xvgMpKaO0_hSZUfwizd7bnYnX" />
+  <programme start="20270103153000 +0000" stop="20270103160000 +0000" channel="DiyanetTV.tr@SD">
+    <title>Diyanet Ana Haber</title>
+    <desc>Gün içinde yaşanan gelişmeler, gündemde yer alan konular izleyicilere aktarılıyor. Siyasetten ekonomiye, kültürden sanata, Türkiye ve dünya gündemine ilişkin önemli gelişmeler ekrana geliyor.</desc>
+    <category lang="tr">Dini</category>
   </programme>
   <programme start="20270101093000 +0000" stop="20270101094500 +0000" channel="MinikaGo.tr@SD">
     <title>Splat - Harry</title>
@@ -20648,17 +21204,19 @@
     <episode-num system="onscreen">S1 E24</episode-num>
     <icon src="https://iptv-epg.org/images/Xi-US1njFZrwGeHwlgscfwv33-4uiB_3hKOOKycO2jHwD-Y_1B6klXoCMuR5NSMGElmNcCqfbIfh-ryHh38lQOOY9qvg-evY8xrQ7RehumUf3qpVRzaUuF9sQ9Ymy6CxdtmrJLRQcPzdIPw9tl8lYOM-ZYsYWE7F0-Vf6ReqLoRGepZQjVIszQ7Dc2j0EflrO7QnGs3j" />
   </programme>
-  <programme start="20270101080000 +0000" stop="20270101090000 +0000" channel="BloombergHT.tr@SD">
-    <title>Ece Saruhan'la Oyuna Devam</title>
-    <desc>Sanata, sanatçıya ve sosyal hayata dair her şey Ece Saruhan'la Oyuna Devam ile ekranlarda.</desc>
-    <category lang="tr">Magazin</category>
-    <icon src="https://iptv-epg.org/images/S2IWBuoraLuCZYjVzFNWGrtt1DivkeTZzhE8jafofr7CnR657da7cdB09EaI1-KQid0x1FVgeB1yNuN5TcDFVWxnUr76jmhmefPei3bZAZKmRTnCZIM-e6Qnwno9Vxo6ylM2-6rsk5mAN6y_FvAaukFRWYpudUCH_rLulkqHZfVeCNx-dQcAn3mqDPhjxAvcX8IEzNKX" />
+  <programme start="20270103150000 +0000" stop="20270103153000 +0000" channel="MinikaGo.tr@SD">
+    <title>Mechamato</title>
+    <desc>Dünyayı robot istilasından kurtarmak üzere mekanize olan ikilinin kahramanlık hikayesine ortak olmak ister misiniz?</desc>
+    <category lang="tr">Çocuk</category>
+    <episode-num system="onscreen">S1 E11</episode-num>
+    <icon src="https://iptv-epg.org/images/HfABgqpv7S0U5f-m4AASE795YlWgXGers1nsNoP4JKHwQWtpLRK5_AJgnzfDwEkAgKCxdNWXGl3RQza7E2BqhcP_aMUnhZFpeC_VckK2UvHl4XvopgLfmVL1qr9ADfBf1sNedUV8G3y5mQJtzUOY4RBBOKDVVJFjQRvAFGZQq56tdM59C4uH7UotwH9IxrlMapG2XfE1" />
   </programme>
-  <programme start="20270101090000 +0000" stop="20270101093000 +0000" channel="BloombergHT.tr@SD">
-    <title>Leaders With Lacqua</title>
-    <desc>Leaders With Lacqua.</desc>
-    <category lang="tr">Yaşam</category>
-    <icon src="https://iptv-epg.org/images/EjlvX04jLe_xSEV3UsHEmM0oVuSimXJXvZMYZb8bxwBz_HSheqAiEF2u6fayalc8nyPikOdtwogAA4uDA74FPBlvgxWrLDVgzyRC54q4rFwmJ6PnD2xstRY-tixU0xKMm9kyoYHNgS7qwBvXrqkyHIWKRsSMX3PCVWQ3bynWv2CN9bgXJmate20y-0kn-zbHfrW1ANcy" />
+  <programme start="20270103153000 +0000" stop="20270103154500 +0000" channel="MinikaGo.tr@SD">
+    <title>Dinoster</title>
+    <desc>Dört cesur çocuğun gizemli Dino Dünyası'nı (Dino Earth) ve buradaki dinozorları korumak için atıldıkları maceralar konu alınıyor.</desc>
+    <category lang="tr">Çocuk</category>
+    <episode-num system="onscreen">S1 E3</episode-num>
+    <icon src="https://iptv-epg.org/images/1N6n6EhsCxWHdGl60VZzLMtHmHEqTuPFyYqrnBYUJG7R9yT47xE5pgpxicljM75Fc2We1__rwJn6maN_p-ZDF_xUkH__5J6m1vl8IJ99B3OJyJ1fZW5Ug4ltMXlZaGrrYmIVFgk9dE0AMRgugG5v31uO3WE675G4KXii9TqKtKe7JTz2uHCbQEAnfMx5OkyLcQ9RX3dP" />
   </programme>
   <programme start="20270101093000 +0000" stop="20270101100000 +0000" channel="BloombergHT.tr@SD">
     <title>Great British Railway Journeys</title>
@@ -21032,5 +21590,11 @@
     <desc>Ünlü Finansçı David Rubenstein iş dünyasında büyük başarılar elde etmiş işverenlerin ilginç hikayelerini ekrana getiriyor.</desc>
     <category lang="tr">Haber</category>
     <icon src="https://iptv-epg.org/images/evEX_Y4q0Qj9-5Y97vRro4W2STfo3V1OqFGok0wjQU63tb5c0q3OXC68kNyd83mwwVe14YlkuVZj6ySr_bco7Aa0yyMnEXjdRboU3TzEzwL1aJhQbYNx-Pp1qoGi6ArlkrnTRb_I6nyDA1neC-4s2ix9CAIMnksD5cWcA7REL5eD6mi7ucodkdkWkxhP_KHIRHyG3_eJ" />
+  </programme>
+  <programme start="20270103150000 +0000" stop="20270103160000 +0000" channel="BloombergHT.tr@SD">
+    <title>İşin Zirvesinde</title>
+    <desc>Modadan sanata, spordan gastronomiye kadar kendi alanlarında zirveye ulaşmış isimlerin bilinmeyen yönleri, hayatlarını değiştiren dönüm noktaları ve ilham veren başarı hikâyeleri ekrana geliyor.</desc>
+    <category lang="tr">Yaşam</category>
+    <icon src="https://iptv-epg.org/images/SdCthXDNLewW9cXCpqsTosZHt9yzLeVRJSo5qSBrVx6iQc5nXEfF4IQxuBASdkpaxTLEq8y5Y0brtgs6kJs4Lreh0MYyIktU6-Ls-N4IxluBmfTK_NDq3XNJlnkohJpb_WBhSTMq6bScNQ73WOzyNGJ3cqDGcvHkz3LcQpkXU18iT-ioONitYg-i1s2g3grvO7Wjp7NW" />
   </programme>
 </tv>

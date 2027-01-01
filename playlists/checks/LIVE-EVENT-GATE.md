@@ -1,35 +1,25 @@
 # Live-event pre-publish gate
 
-- **Playlist:** `playlists/PremiumTV.m3u`
-- **Run:** 2027-01-01T14:53:40Z
-- **Entries / fixtures:** 14 / 11
-- **Working:** 10
+- **Playlist:** `/home/runner/work/PremiumTV/PremiumTV/playlists/PremiumTV.m3u`
+- **Run:** 2027-01-01T15:32:41Z
+- **Entries / fixtures:** 10 / 10
+- **Working:** 9
 - **Non-matchup event feeds:** 0 (0 working)
-- **Dropped:** 4 (403: 0, 404/410: 4, other: 0, retired: 0)
-- **Publishable fixtures:** 10
+- **Dropped:** 1 (403: 0, 404/410: 0, other: 0, retired: 1)
+- **Publishable fixtures:** 9
 - **Refused fixtures (no working feed):** 1
 
 ## Refused fixtures
 
 | Fixture | Sport | Entries |
 |---|---|---:|
-| Auckland FC vs. Adelaide United | Soccer | 1 |
+| New Orleans Pelicans vs. Los Angeles Lakers | NBA Basketball | 1 |
 
 ## Dropped fixture entries
 
 | Fixture | Feed | Outcome | HTTP | Reason |
 |---|---|---|---:|---|
-| Auckland FC vs. Adelaide United | [Australia A-League] Auckland FC vs Adelaide United (FAWA) | dropped_404 | 404 | HTTP 404 |
-| Phoenix Suns vs. New York Knicks | [NBA Basketball] Phoenix Suns vs New York Knicks 1 (FAWA) | dropped_404 | 404 | HTTP 404 |
-| Phoenix Suns vs. New York Knicks | [NBA] Phoenix Suns vs New York Knicks (iSTRMEAST) | dropped_404 | 404 | HTTP 404 |
-| Dallas Stars vs. New York Rangers | [NHL] Dallas Stars vs New York Rangers (iSTRMEAST) | dropped_404 | 404 | HTTP 404 |
-
-## Derived playlists synchronized
-
-| Playlist | Removed | Entries left |
-|---|---:|---:|
-| playlists/countries/USA.m3u | 4 | 5770 |
-| playlists/live/USA.m3u | 4 | 5770 |
+| New Orleans Pelicans vs. Los Angeles Lakers | [NBA Basketball] New Orleans Pelicans vs Los Angeles Lakers 2 (FAWA) | dropped_retired | 0 | retired after a previous dead probe |
 
 ## Interpretation
 
