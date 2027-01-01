@@ -73,7 +73,7 @@ Android TV, Google TV, Fire TV, tablet and phone. Docs:
 | Item | Where |
 |---|---|
 | Project and build docs | [`android/`](android/README.md) |
-| Stable build target | `1.1.51` (`versionCode 101510000`) — USA library |
+| Stable build target | `1.1.52` (`versionCode 101520000`) — USA library |
 | Build workflow | [`.github/workflows/android-build.yml`](.github/workflows/android-build.yml) |
 
 **macOS and Linux apps** — the same Electron app packages the channels and
