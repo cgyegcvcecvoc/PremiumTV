@@ -1,12 +1,12 @@
 # Live-event pre-publish gate
 
-- **Playlist:** `/home/runner/work/PremiumTV/PremiumTV/playlists/PremiumTV.m3u`
-- **Run:** 2027-01-01T17:08:32Z
-- **Entries / fixtures:** 6 / 6
-- **Working:** 5
+- **Playlist:** `playlists/PremiumTV.m3u`
+- **Run:** 2027-01-01T21:19:11Z
+- **Entries / fixtures:** 0 / 0
+- **Working:** 0
 - **Non-matchup event feeds:** 0 (0 working)
-- **Dropped:** 1 (403: 0, 404/410: 1, other: 0, retired: 0)
-- **Publishable fixtures:** 5
+- **Dropped:** 0 (403: 0, 404/410: 0, other: 0, retired: 0)
+- **Publishable fixtures:** 0
 - **Refused fixtures (no working feed):** 1
 
 ## Refused fixtures
@@ -15,11 +15,7 @@
 |---|---|---:|
 | Al Nassr vs. Al Hilal | Soccer | 1 |
 
-## Dropped fixture entries
-
-| Fixture | Feed | Outcome | HTTP | Reason |
-|---|---|---|---:|---|
-| Al Nassr vs. Al Hilal | [Saudi Premier League] Al Nassr vs Al Hilal (FAWA) | dropped_404 | 404 | HTTP 404 |
+No live-event entries were found; no entries were removed.
 
 ## Interpretation
 
