@@ -199,6 +199,7 @@ jobs:
         # file the apps and download site bundle, then prove each one matches
         # its generator before anything is committed.
         run: |
+          python3 scripts/fold_published_singletons.py
           python3 scripts/build_live_schedule.py
           python3 scripts/build_local_channels.py
           python3 scripts/build_site_data.py

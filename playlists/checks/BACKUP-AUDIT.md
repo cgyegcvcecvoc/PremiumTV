@@ -1,6 +1,6 @@
 # Backup and channel integrity audit
 
-- **Generated:** 2027-01-01T21:57:57Z
+- **Generated:** 2027-01-01T22:13:06Z
 - **Playlist:** `playlists/PremiumTV.m3u`
 - **Entries:** 23,605 — **17,229 unique channels**, **6,376 backup feeds**
 - **Channels with at least one backup:** 2,813
