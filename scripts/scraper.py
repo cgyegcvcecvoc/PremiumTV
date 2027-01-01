@@ -2543,7 +2543,7 @@ def format_delay(minutes: float | None) -> str:
 
 def classify_run(label: str) -> str:
     low = label.lower()
-    if "deep check" in low:
+    if "deep check" in low or "deep link" in low:
         return "deep_check"
     if "monthly" in low or "discovery" in low:
         return "monthly_discovery"

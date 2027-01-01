@@ -886,6 +886,7 @@ class DeepCheckScheduleTest(unittest.TestCase):
         self.assertEqual(slot.label, "1:13 AM nightly deep check")
         self.assertEqual(slot.run_type, "deep_check")
         self.assertEqual(scraper.classify_run(slot.label), "deep_check")
+        self.assertEqual(scraper.classify_run("nightly deep link check"), "deep_check")
         self.assertNotIn(0, slot.spec.minutes)
         self.assertNotIn(15, slot.spec.minutes)
         self.assertNotIn(30, slot.spec.minutes)
@@ -976,6 +977,19 @@ class DeepCheckCoverageTest(unittest.TestCase):
         self.assertEqual(slot.start_utc, at("2027-01-01T06:13:00Z"))
         self.assertEqual(slot.state, "overdue")
 
+    def test_one_deep_check_cannot_cover_two_consecutive_nights(self):
+        # A run started 3h13m before the next midnight slot is fresh enough for
+        # that night, but the 20-hour late window must end before it starts so
+        # the same run cannot also answer the previous night.
+        run = self.deep_run("2027-01-02T03:00:00Z", run_id="deep-once")
+        [previous] = self.states([run], now=at("2027-01-02T03:30:00Z"))
+        self.assertEqual(previous.start_utc, at("2027-01-01T06:13:00Z"))
+        self.assertEqual(previous.state, "overdue")
+        [current] = self.states([run], now=at("2027-01-02T06:20:00Z"))
+        self.assertEqual(current.start_utc, at("2027-01-02T06:13:00Z"))
+        self.assertEqual(current.state, "covered")
+        self.assertEqual(current.covered_by, "deep-once")
+
     def test_a_deep_check_catch_up_covers_its_named_slot(self):
         late = self.deep_run("2027-01-01T05:00:00Z", catch_up=True,
                              scheduled_for_utc="2026-12-31T06:13:00Z")
@@ -1061,6 +1075,18 @@ class DeepCheckCoverageTest(unittest.TestCase):
         self.assertIn("1:13 AM nightly deep check", output)
         self.assertIn("**Deep-check workflow:**", markdown)
         self.assertIn("`13 1 * * *`", markdown)
+
+    def test_single_workflow_report_does_not_print_the_unselected_scrape_line(self):
+        with tempfile.TemporaryDirectory() as temp:
+            history = Path(temp) / "run-history.jsonl"
+            buffer = io.StringIO()
+            with redirect_stdout(buffer):
+                code = guard.main(["--workflow", str(self.WORKFLOW),
+                                   "--history", str(history), "report"])
+        self.assertEqual(code, 0)
+        output = buffer.getvalue()
+        self.assertNotIn("**Scrape workflow:**", output)
+        self.assertIn("**Deep-check workflow:**", output)
 
     def test_deep_check_busy_check_queries_the_link_check_workflow(self):
         with patch.object(guard, "scrape_is_busy",

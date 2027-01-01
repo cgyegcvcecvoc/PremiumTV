@@ -121,7 +121,6 @@ jobs:
           echo "label=${label:-manual deep check}" >> "$GITHUB_OUTPUT"
           echo "scheduled_for=$scheduled_for" >> "$GITHUB_OUTPUT"
           echo "started_utc=$started_utc" >> "$GITHUB_OUTPUT"
-          echo "DEEP_CHECK_STARTED_UTC=$started_utc" >> "$GITHUB_ENV"
           echo "Label: ${label:-manual deep check} | scheduled for: ${scheduled_for:-n/a}"
 
       - name: Self-heal generated data and end-of-support state before tests

@@ -139,8 +139,6 @@ class DecisionTest(GateCase):
         )
         self.assertEqual(self.check(), gate.REFUSED)
         result = gate.assess(self.history, self.report, now=at(NOW))
-        self.assertEqual(result["run"]["run_id"], "r-old")
-        result = gate.assess(self.history, self.report, now=at(NOW))
         self.assertFalse(result["ok"])
         self.assertEqual(result["run"]["run_id"], "r-old")
 

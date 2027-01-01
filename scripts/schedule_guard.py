@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Catch-up guard for the scheduled playlist scrape.
+"""Catch-up guard for the scheduled playlist scrape and nightly deep check.
 
 GitHub's scheduler does not guarantee that a `schedule:` cron fires on time. On
 this repository every scheduled run between 2026-09-27 and 2026-09-29 started
@@ -15,7 +15,8 @@ minutes off-peak, and on completion of every other workflow) by
      that we should start it ourselves?"
 
 If yes, it fires the existing `scrape-now` repository_dispatch that
-`.github/workflows/scrape.yml` already listens for, labelled with the slot that
+`.github/workflows/scrape.yml` already listens for, or `deep-check-now` for the
+nightly slot in `.github/workflows/link-check.yml`, labelled with the slot that
 was missed. The scrape itself, the link check and the commit to `main` stay
 exactly where they were, so there is only ever one code path that publishes
 playlists.
@@ -34,14 +35,15 @@ Two rules keep the coverage table honest (see docs/SCHEDULE-GUARD-2026-12-10.md)
   records `catch_up: true`. That keeps a long outage recoverable without letting
   GitHub's own delayed runs claim coverage they never gave.
 
-Sub-commands (note: the shared options come *before* the sub-command):
+Sub-commands (shared options are accepted before or after the sub-command):
 
     python scripts/schedule_guard.py [--summary-file F] [--dry-run] check
     python scripts/schedule_guard.py report
     python scripts/schedule_guard.py label-for --cron "7 3 * * *"
     python scripts/schedule_guard.py scheduled-for --cron "7 3 * * *"
 
-`check` reports coverage and dispatches a catch-up scrape when one is due.
+`check` reports coverage and dispatches a catch-up scrape or deep check when one
+is due.
 `report` prints the coverage table only and never dispatches. `label-for` prints
 the human label for a cron expression and `scheduled-for` the UTC instant that
 cron most recently fired; scrape.yml uses both so the workflow and the guard can
@@ -110,11 +112,11 @@ LOOKBACK_DAYS = 1
 # catch-up while one is queued or running would only duplicate the work. This
 # cooldown is measured from a completed run; an in-progress run always blocks.
 DEEP_CHECK_COOLDOWN_MINUTES = 180
-# One deep-check slot a day. A successful deep check answers a slot it started
-# after, up to the next daily slot, and one started shortly before the next
-# slot is still fresh enough to answer that night. These stay below 24 hours so
-# one run never stands in for two whole nights.
-DEEP_COVERAGE_WINDOW_MINUTES = 24 * 60
+# One deep-check slot a day. A successful deep check covers the slot when it
+# starts up to 4 hours before the slot or up to 20 hours after it. The two
+# windows cover exactly 24 hours and only touch at the boundary, so one run can
+# never stand in for two whole nights.
+DEEP_COVERAGE_WINDOW_MINUTES = 20 * 60
 DEEP_FRESHNESS_MINUTES = 4 * 60
 
 SLOT_LABELS = {
@@ -429,10 +431,12 @@ def covering_run(slot: Slot, runs: list[dict],
       `freshness_minutes` of the slot, so a manual re-scrape just before or just
       after a slot is not immediately repeated by the guard.
 
-    A deep-check slot is covered only by a successful `deep_check` run: one that
-    started up to `DEEP_FRESHNESS_MINUTES` before the slot or before the next
-    daily slot. A scrape run never deep-checks links, so its freshness cannot
-    stand in for the nightly deep check.
+    A deep-check slot is covered only by a successful `deep_check` run (or its
+    named catch-up): one that started up to `deep_freshness_minutes` before the
+    slot or within `deep_coverage_window_minutes` after it. Those windows add up
+    to 24 hours, so consecutive nights never overlap. A scrape run never
+    deep-checks links, so its freshness cannot stand in for the nightly deep
+    check.
 
     An unchecked `--no-check` merge never publishes `PremiumTV.m3u`, so it cannot
     stand in for a scheduled check however fresh it is; the same goes for a run
@@ -682,13 +686,14 @@ def local_label(moment: dt.datetime | None, tz_name: str) -> str:
 
 def make_report_markdown(slots: list[Slot], now: dt.datetime, busy: bool, busy_reason: str,
                          dispatched: str = "", deep_busy: bool | None = None,
-                         deep_busy_reason: str = "") -> str:
+                         deep_busy_reason: str = "", include_scrape: bool = True) -> str:
     lines = [
         "## Schedule guard",
         "",
         f"- **Checked at:** {now:%Y-%m-%d %H:%M:%S UTC}",
-        f"- **Scrape workflow:** {'busy' if busy else 'idle'} ({busy_reason})",
     ]
+    if include_scrape:
+        lines.append(f"- **Scrape workflow:** {'busy' if busy else 'idle'} ({busy_reason})")
     if deep_busy is not None:
         lines.append(
             f"- **Deep-check workflow:** {'busy' if deep_busy else 'idle'} ({deep_busy_reason})")
@@ -902,7 +907,8 @@ def cmd_check(args: argparse.Namespace) -> int:
         Path(args.summary_file).write_text(
             make_report_markdown(slots, now, busy, busy_reason, "; ".join(dispatched_parts),
                                  deep_busy=deep_busy if deep_slots_present else None,
-                                 deep_busy_reason=deep_busy_reason), encoding="utf-8")
+                                 deep_busy_reason=deep_busy_reason,
+                                 include_scrape=scrape_slots_present), encoding="utf-8")
         log(f"[guard] summary written to {args.summary_file}")
     return exit_code
 
@@ -920,10 +926,12 @@ def cmd_report(args: argparse.Namespace) -> int:
                      deep_coverage_window_minutes=args.deep_coverage_window,
                      deep_freshness_minutes=args.deep_freshness)
     deep_present = any(is_deep_check_slot(slot) for slot in slots)
+    scrape_present = any(not is_deep_check_slot(slot) for slot in slots) or not deep_present
     sys.stdout.write(make_report_markdown(
         slots, now, False, "not checked (--report)",
         deep_busy=False if deep_present else None,
-        deep_busy_reason="not checked (--report)" if deep_present else ""))
+        deep_busy_reason="not checked (--report)" if deep_present else "",
+        include_scrape=scrape_present))
     return 0
 
 
