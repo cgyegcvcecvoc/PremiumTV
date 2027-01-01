@@ -361,6 +361,43 @@ class LiveEvents111Tests(unittest.TestCase):
             self.assertTrue(fixtures[0]["offline"])
             self.assertIsNone(fixtures[0]["kickoff_utc"])
 
+    def test_prior_offline_games_survive_a_gate_rerun_with_other_fixtures(self):
+        sys.path.insert(0, str(ROOT / "scripts"))
+        import build_live_schedule
+        from datetime import datetime, timezone
+
+        old = {
+            "sport": "College Football", "league": "College Football",
+            "home": "", "away": "", "title": "Gonzaga vs. Cornell",
+            "key": "collegefootball|cornell|gonzaga",
+            "kickoff_utc": None, "offline": True,
+        }
+        existing = {
+            "schema": 1,
+            "generated_utc": "2027-01-01T03:33:04Z",
+            "games": [old],
+            "offline_first_seen_utc": {"collegefootball|cornell|gonzaga":
+                                       "2027-01-01T03:33:04Z"},
+        }
+        published = (
+            "#EXTM3U\n"
+            "#EXTINF:-1 group-title=\"Live Events\",[NHL] Gamma vs Delta (FAWA)\n"
+            "http://example.test/gamma.m3u8\n"
+        )
+        now = datetime(2027, 1, 1, 6, 0, tzinfo=timezone.utc)
+        offline = build_live_schedule.merge_offline_fixtures([], existing)
+        document = build_live_schedule.build_document(
+            published, existing=existing, offline=offline, now=now)
+        keys = [game["key"] for game in document["games"]]
+        self.assertIn("collegefootball|cornell|gonzaga", keys)
+        self.assertIn("nhlhockey|delta|gamma", keys)
+        carried = next(game for game in document["games"]
+                       if game["key"] == "collegefootball|cornell|gonzaga")
+        self.assertTrue(carried["offline"])
+        self.assertEqual(document["offline_first_seen_utc"]
+                         ["collegefootball|cornell|gonzaga"],
+                         "2027-01-01T03:33:04Z")
+
     def test_offline_recovery_drops_old_games_and_does_not_readd_them(self):
         sys.path.insert(0, str(ROOT / "scripts"))
         import build_live_schedule
