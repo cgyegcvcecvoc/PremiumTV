@@ -11,7 +11,7 @@
     <id>urn:premiumtv1:changelog:2027-01-01:version-1-1-53-deep-check-catch-up-guard</id>
     <link href="https://github.com/cgyegcvcecvoc/PremiumTV/blob/main/CHANGELOG.md"/>
     <updated>2027-01-01T12:00:00Z</updated>
-    <summary>**Deep link check.** `link-check.yml` runs on the `playlists/logs/run-deep-check.txt` push switch and on `workflow_dispatch`, and writes a `deep_check` entry to `playlists/run-history.jsonl`. **Schedule guard.** `schedule-guard.yml` and `scripts/schedule_guard.py` catch up on late or dropped deep checks. **Country playlists.** Lone-spare category folds applied to Australia, Canada, Kuwait, Romania and Spain (`scripts/fold_published_singletons.py --check` passes). **PR 269 carried forward.** Workflow, script and test changes from PR 269 are on this branch; its generated churn is not. **Release </summary>
+    <summary>**Deep link check.** `link-check.yml` runs on the `playlists/logs/run-deep-check.txt` push switch and on `workflow_dispatch`, and writes a `deep_check` entry to `playlists/run-history.jsonl`. **Schedule guard.** `schedule-guard.yml` and `scripts/schedule_guard.py` catch up on late or dropped deep checks. **Country playlists.** Lone-spare category folds applied to Australia, Canada, Kuwait, Romania and Spain (`scripts/fold_published_singletons.py --check` passes). **PR 269 carried forward.** Workflow, script and test changes from PR 269 are on this branch; its generated churn is not. **Priority</summary>
   </entry>
   <entry>
     <title>Version 1.1.52: NFL reports and link triage</title>
