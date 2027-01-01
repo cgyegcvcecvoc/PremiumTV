@@ -1,7 +1,7 @@
 # Playlist and guide verification
 
-- **Generated:** 2027-01-01T08:12:27+00:00 UTC
-- **Playlists checked:** 182 (52743 entries)
+- **Generated:** 2027-01-01T14:31:58+00:00 UTC
+- **Playlists checked:** 182 (52745 entries)
 - **Playlists with problems:** 0
 - **Playlists with guide-coverage notes:** 77
 - **Links published that the deep check called dead:** 0
@@ -95,7 +95,7 @@
 | `playlists/countries/Ireland.m3u` | 33 | Sports, International, Europe, News, Kids, Movies, Music | 0 | 0 | 1 | 0 | 31/31 (100.0%) | 4 (12.9%) |
 | `playlists/countries/Israel.m3u` | 98 | Sports, Lifestyle, Cartoons, Asia, Kids, Movies, Entertainment, International, News, Music, Religious, Series, Business, Classic TV, Education, Legislative, Other | 0 | 0 | 1 | 0 | 94/94 (100.0%) | 11 (11.7%) |
 | `playlists/countries/Italy.m3u` | 734 | Sports, Lifestyle, CBS, NBC, Cartoons, International, Movies, Music, Europe, News, Documentary, Kids, Religious, Entertainment, Culture, Education, Legislative, Business, Canada, Series, Other | 0 | 0 | 1 | 0 | 645/645 (100.0%) | 62 (9.6%) |
-| `playlists/countries/Ivory_Coast.m3u` | 9 | Religious, Business, Culture, Entertainment, International, Music | 0 | 0 | 1 | 0 | 9/9 (100.0%) | 0 (0.0%) |
+| `playlists/countries/Ivory_Coast.m3u` | 10 | Religious, Business, Culture, Entertainment, International, Music | 0 | 0 | 1 | 0 | 10/10 (100.0%) | 0 (0.0%) |
 | `playlists/countries/Jamaica.m3u` | 6 | Religious, International, Music | 0 | 0 | 1 | 0 | 6/6 (100.0%) | 1 (16.7%) |
 | `playlists/countries/Japan.m3u` | 20 | Lifestyle, International, News, Religious, Weather | 0 | 0 | 1 | 0 | 16/16 (100.0%) | 4 (25.0%) |
 | `playlists/countries/Jordan.m3u` | 16 | Sports, Lifestyle, International, Music, Entertainment, News, Other | 0 | 0 | 1 | 0 | 15/15 (100.0%) | 0 (0.0%) |
@@ -143,7 +143,7 @@
 | `playlists/countries/Papua_New_Guinea.m3u` | 1 | NBC | 0 | 0 | 1 | 0 | 1/1 (100.0%) | 0 (0.0%) |
 | `playlists/countries/Paraguay.m3u` | 47 | Lifestyle, International, Music, News, South America, Business, Entertainment, Legislative, Documentary, Movies, Religious, Other | 0 | 0 | 1 | 0 | 44/44 (100.0%) | 5 (11.4%) |
 | `playlists/countries/Peru.m3u` | 168 | Sports, Lifestyle, International, South America, Music, News, Entertainment, Culture, Kids, Religious, Family, Series | 0 | 0 | 1 | 0 | 141/141 (100.0%) | 10 (7.1%) |
-| `playlists/countries/Philippines.m3u` | 14 | Sports, Lifestyle, International, Religious, News, Music | 0 | 0 | 1 | 0 | 13/13 (100.0%) | 3 (23.1%) |
+| `playlists/countries/Philippines.m3u` | 15 | Sports, Lifestyle, International, Religious, News, Music | 0 | 0 | 1 | 0 | 13/13 (100.0%) | 3 (23.1%) |
 | `playlists/countries/Poland.m3u` | 135 | Sports, Lifestyle, Cartoons, International, Movies, Entertainment, Music, Documentary, Europe, News, Kids, Religious, United States, A&E Networks, Business, Comedy, Family, Other | 0 | 0 | 1 | 0 | 117/117 (100.0%) | 50 (42.7%) |
 | `playlists/countries/Portugal.m3u` | 70 | Sports, Lifestyle, Religious, International, Europe, Music, Movies, News, Kids, Legislative, Series, Other | 0 | 0 | 1 | 0 | 53/53 (100.0%) | 18 (34.0%) |
 | `playlists/countries/Puerto_Rico.m3u` | 31 | Sports, Lifestyle, NBC, Religious, International, North America, Music, Business, Entertainment, Other | 0 | 0 | 1 | 0 | 29/29 (100.0%) | 1 (3.5%) |
