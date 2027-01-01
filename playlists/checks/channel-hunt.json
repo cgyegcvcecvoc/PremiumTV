@@ -1,18 +1,825 @@
 {
-  "run_id": "20270101T041243Z-1566",
-  "label": "2027-01-01 NFL Network work order",
-  "started_utc": "2027-01-01T04:12:43Z",
-  "finished_utc": "2027-01-01T04:13:46Z",
-  "duration_seconds": 62.9,
+  "run_id": "20270101T142447Z-1519",
+  "label": "live-event backup hunt 2027-01-01",
+  "started_utc": "2027-01-01T14:24:47Z",
+  "finished_utc": "2027-01-01T14:30:54Z",
+  "duration_seconds": 367.2,
   "output": "playlists/sources/priority-channels.m3u",
   "playlist": "playlists/Priority_Channels.m3u",
   "published_count": 0,
-  "github_search": true,
+  "github_search": false,
   "targets": [
+    {
+      "name": "Nickelodeon",
+      "country": "us",
+      "candidates": 40,
+      "notes": [
+        "aria: GET https://raw.githubusercontent.com/aria-tv/aria/main/aria.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "aria-plus: GET https://raw.githubusercontent.com/aria-tv/aria/main/aria+.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "doms9: GET https://raw.githubusercontent.com/doms9/iptv/default/M3U8/TV.m3u8 failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "iptv-org: GET https://iptv-org.github.io/iptv/index.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "free-tv: GET https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8 failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "aria-overseas: GET https://raw.githubusercontent.com/akiralereal/iptv/main/IPTV-overseas.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "vbskycn-iptv: GET https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "m3upt: GET https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/M3UPT.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "tdtchannels: GET https://www.tdtchannels.com/lists/tv.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "nexonic-iptv: GET https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/main/playlists/all.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "samsung-tv-plus: GET https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_all.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "plex-live: GET https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plex_all.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "roku-channel: GET https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/roku_all.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "tubi-live: GET https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/tubi_all.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "localnow: GET https://www.apsattv.com/localnow.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "vizio-watchfree: GET https://www.apsattv.com/vizio.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "lg-channels: GET https://raw.githubusercontent.com/BuddyChewChew/lg-playlist-generator/main/lg_channels_us.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "iptv-com: GET https://raw.githubusercontent.com/iptv-com/iptv/HEAD/lists/world.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>"
+      ],
+      "working": 0,
+      "dropped_temporary": 0,
+      "published": 0,
+      "results": [
+        {
+          "name": "Nickelodeon",
+          "url": "http://23.237.104.27:8080/USA_NICKELODEON/index.m3u8",
+          "status": "unreachable",
+          "reason": "ConnectionResetError",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": null,
+          "elapsed": 0.001
+        },
+        {
+          "name": "Nickelodeon",
+          "url": "http://23.237.104.27:8080/USA_NICKELODEON/tracks-v1a1/mono.m3u8",
+          "status": "unreachable",
+          "reason": "ConnectionResetError",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": null,
+          "elapsed": 0.002
+        },
+        {
+          "name": "Nickelodeon Latin America (1080p)",
+          "url": "http://181.78.79.131:8000/play/a0qm",
+          "status": "unreachable",
+          "reason": "ConnectionResetError",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": null,
+          "elapsed": 0.002
+        },
+        {
+          "name": "Nickelodeon Classico (720p)",
+          "url": "https://jmp2.uk/plu-6824ce10c5d53e1351ceb8d1.m3u8",
+          "status": "unreachable",
+          "reason": "SSLZeroReturnError",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": null,
+          "elapsed": 0.004
+        },
+        {
+          "name": "Nickelodeon Clasico (720p)",
+          "url": "https://jmp2.uk/plu-6824cda00101510f9eeaa011.m3u8",
+          "status": "unreachable",
+          "reason": "SSLZeroReturnError",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": null,
+          "elapsed": 0.005
+        },
+        {
+          "name": "Nickelodeon en espanol",
+          "url": "https://jmp2.uk/plu-5d8d08395f39465da6fb3ec4.m3u8",
+          "status": "unreachable",
+          "reason": "SSLZeroReturnError",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": null,
+          "elapsed": 0.013
+        },
+        {
+          "name": "Nickelodeon en Espa\u00f1ol",
+          "url": "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5d8d08395f39465da6fb3ec4/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2a5107-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=919bc5fd-6cce-44a6-bb39-2894dea1c988",
+          "status": "unreachable",
+          "reason": "RemoteDisconnected",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": null,
+          "elapsed": 0.017
+        },
+        {
+          "name": "Nickelodeon Arabia (1080i)",
+          "url": "http://85.237.89.159:3342/ar-s/Nickelodeon/index.m3u8",
+          "status": "unreachable",
+          "reason": "ConnectionResetError",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": null,
+          "elapsed": 0.001
+        },
+        {
+          "name": "Nickelodeon",
+          "url": "http://93.154.131.8:9981/stream/channelid/2070322503?profile=pass",
+          "status": "unreachable",
+          "reason": "ConnectionResetError",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": null,
+          "elapsed": 0.001
+        },
+        {
+          "name": "Nickelodeon",
+          "url": "http://159.196.84.125:9981/stream/channelid/1773436072?profile=pass",
+          "status": "unreachable",
+          "reason": "ConnectionResetError",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": null,
+          "elapsed": 0.002
+        },
+        {
+          "name": "NICKELODEON",
+          "url": "http://185.236.230.212:9981/play/a0co",
+          "status": "unreachable",
+          "reason": "ConnectionResetError",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": null,
+          "elapsed": 0.002
+        },
+        {
+          "name": "Nickelodeon",
+          "url": "http://209.61.12.77:9000/play/a09a/index.m3u8",
+          "status": "unreachable",
+          "reason": "ConnectionResetError",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": null,
+          "elapsed": 0.002
+        },
+        {
+          "name": "Nickelodeon (Bulgaria)",
+          "url": "http://87.120.179.187:8000/play/a00x",
+          "status": "unreachable",
+          "reason": "ConnectionResetError",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": null,
+          "elapsed": 0.002
+        },
+        {
+          "name": "Nickelodeon",
+          "url": "http://77.76.8.12:82/nickelodeon/mpegts",
+          "status": "unreachable",
+          "reason": "ConnectionResetError",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": null,
+          "elapsed": 0.002
+        },
+        {
+          "name": "Nickelodeon",
+          "url": "http://95.70.222.188:1234/stream/tivibucocuk/nickelodeon/master.m3u8",
+          "status": "unreachable",
+          "reason": "ConnectionResetError",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": null,
+          "elapsed": 0.002
+        },
+        {
+          "name": "Nickelodeon",
+          "url": "http://45.189.151.7:8000/play/a00n/index.m3u8",
+          "status": "unreachable",
+          "reason": "ConnectionResetError",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": null,
+          "elapsed": 0.002
+        },
+        {
+          "name": "Nickelodeon (Hungary)",
+          "url": "http://88.212.7.14/live/test_nickelodeon_hu_1200_atk/playlist.m3u8",
+          "status": "unreachable",
+          "reason": "RemoteDisconnected",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": null,
+          "elapsed": 0.002
+        },
+        {
+          "name": "Nickelodeon (Czech Republic)",
+          "url": "http://88.212.15.50/live/test_nickelodeon_hevc_25p/playlist.m3u8",
+          "status": "unreachable",
+          "reason": "RemoteDisconnected",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": null,
+          "elapsed": 0.002
+        },
+        {
+          "name": "Nickelodeon (Croatia) (720p)",
+          "url": "http://5.175.174.49:1234/stream/maxtvhr/nickelodeonhr/master.m3u8",
+          "status": "unreachable",
+          "reason": "ConnectionResetError",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": null,
+          "elapsed": 0.002
+        },
+        {
+          "name": "Nickelodeon (Italy)",
+          "url": "http://185.227.34.104/stream/117/index.m3u8",
+          "status": "unreachable",
+          "reason": "RemoteDisconnected",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": null,
+          "elapsed": 0.002
+        },
+        {
+          "name": "Nickelodeon",
+          "url": "http://platinumxmedia.xyz/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/10856.m3u8",
+          "status": "unreachable",
+          "reason": "RemoteDisconnected",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": null,
+          "elapsed": 0.003
+        },
+        {
+          "name": "Nickelodeon/Comedy Central+1",
+          "url": "https://ma.anixa.tv/clips/stream/nickelodeon/playlist.php",
+          "status": "unreachable",
+          "reason": "SSLZeroReturnError",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": null,
+          "elapsed": 0.003
+        },
+        {
+          "name": "Nickelodeon (Brazil) (480p)",
+          "url": "https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8",
+          "status": "unreachable",
+          "reason": "SSLZeroReturnError",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": null,
+          "elapsed": 0.004
+        },
+        {
+          "name": "Nickelodeon Classics (720p)",
+          "url": "https://jmp2.uk/plu-67f3eb800a1beb98767ca748.m3u8",
+          "status": "unreachable",
+          "reason": "SSLZeroReturnError",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": null,
+          "elapsed": 0.004
+        },
+        {
+          "name": "Nickelodeon Asia Indonesia (720p)",
+          "url": "http://103.165.207.108:8000/play/a00v/index.m3u8",
+          "status": "unreachable",
+          "reason": "ConnectionResetError",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": null,
+          "elapsed": 0.012
+        },
+        {
+          "name": "Nickelodeon (Australia) [Geo-blocked]",
+          "url": "https://i.mjh.nz/.r/10shake-nsw.m3u8",
+          "status": "unreachable",
+          "reason": "SSLZeroReturnError",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": null,
+          "elapsed": 0.012
+        },
+        {
+          "name": "Nickelodeon (Israel)",
+          "url": "http://bethoven.af-stream.com:8080/s/jus4m2r6/yes-nickelodeon-il/video.m3u8",
+          "status": "unreachable",
+          "reason": "ConnectionResetError",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": null,
+          "elapsed": 0.02
+        },
+        {
+          "name": "Nickelodeon",
+          "url": "https://biptv.s.gy/nickelodeonnl",
+          "status": "unreachable",
+          "reason": "SSLZeroReturnError",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": null,
+          "elapsed": 0.022
+        },
+        {
+          "name": "Nickelodeon (Netherlands) HD (1080i)",
+          "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3652339071",
+          "status": "unreachable",
+          "reason": "SSLZeroReturnError",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": null,
+          "elapsed": 0.023
+        },
+        {
+          "name": "Nickelodeon",
+          "url": "http://team-tv.co:81/nick/index.m3u8",
+          "status": "unreachable",
+          "reason": "ConnectionResetError",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": null,
+          "elapsed": 0.037
+        },
+        {
+          "name": "Nickelodeon",
+          "url": "http://str2.iptvhd.ru:8080/Nickelodeon/index.m3u8",
+          "status": "unreachable",
+          "reason": "ConnectionResetError",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": null,
+          "elapsed": 0.044
+        },
+        {
+          "name": "Nickelodeon Junior",
+          "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nickelodeon_junior/live.livx/playlist.m3u8",
+          "status": "unreachable",
+          "reason": "SSLZeroReturnError",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": null,
+          "elapsed": 0.142
+        },
+        {
+          "name": "Nickelodeon",
+          "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nickelodeon/live.livx/playlist.m3u8",
+          "status": "unreachable",
+          "reason": "SSLZeroReturnError",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": null,
+          "elapsed": 0.158
+        },
+        {
+          "name": "Nickelodeon iCarly",
+          "url": "https://jmp2.uk/stvp-MXBA4900085M5",
+          "status": "unreachable",
+          "reason": "SSLZeroReturnError",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": null,
+          "elapsed": 0.003
+        },
+        {
+          "name": "Nickelodeon Toons",
+          "url": "https://jmp2.uk/stvp-DEAJ700002N8",
+          "status": "unreachable",
+          "reason": "SSLZeroReturnError",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": null,
+          "elapsed": 0.003
+        },
+        {
+          "name": "Nickelodeon Toons",
+          "url": "https://jmp2.uk/stvp-CHAJ700003CV",
+          "status": "unreachable",
+          "reason": "SSLZeroReturnError",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": null,
+          "elapsed": 0.004
+        },
+        {
+          "name": "Nickelodeon iCarly",
+          "url": "https://jmp2.uk/stvp-BRBA380008995",
+          "status": "unreachable",
+          "reason": "SSLZeroReturnError",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": null,
+          "elapsed": 0.004
+        },
+        {
+          "name": "Nickelodeon en espa\u00f1ol",
+          "url": "https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5d8d08395f39465da6fb3ec4/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=33.7500&deviceLon=-84.3900&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0",
+          "status": "unreachable",
+          "reason": "SSLZeroReturnError",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": null,
+          "elapsed": 0.005
+        },
+        {
+          "name": "Nickelodeon Toons",
+          "url": "https://jmp2.uk/stvp-ATAJ7000037N",
+          "status": "unreachable",
+          "reason": "SSLZeroReturnError",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": null,
+          "elapsed": 0.012
+        },
+        {
+          "name": "3+ Family/Nickelodeon Schweiz",
+          "url": "https://biptv.s.gy/3plusfamilych",
+          "status": "unreachable",
+          "reason": "SSLZeroReturnError",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": null,
+          "elapsed": 0.021
+        }
+      ]
+    },
+    {
+      "name": "NickToons",
+      "country": "us",
+      "candidates": 22,
+      "notes": [
+        "aria: GET https://raw.githubusercontent.com/aria-tv/aria/main/aria.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "aria-plus: GET https://raw.githubusercontent.com/aria-tv/aria/main/aria+.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "doms9: GET https://raw.githubusercontent.com/doms9/iptv/default/M3U8/TV.m3u8 failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "iptv-org: GET https://iptv-org.github.io/iptv/index.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "free-tv: GET https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8 failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "aria-overseas: GET https://raw.githubusercontent.com/akiralereal/iptv/main/IPTV-overseas.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "vbskycn-iptv: GET https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "m3upt: GET https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/M3UPT.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "tdtchannels: GET https://www.tdtchannels.com/lists/tv.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "nexonic-iptv: GET https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/main/playlists/all.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "samsung-tv-plus: GET https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_all.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "plex-live: GET https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plex_all.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "roku-channel: GET https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/roku_all.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "tubi-live: GET https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/tubi_all.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "localnow: GET https://www.apsattv.com/localnow.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "vizio-watchfree: GET https://www.apsattv.com/vizio.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "lg-channels: GET https://raw.githubusercontent.com/BuddyChewChew/lg-playlist-generator/main/lg_channels_us.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "iptv-com: GET https://raw.githubusercontent.com/iptv-com/iptv/HEAD/lists/world.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>"
+      ],
+      "working": 0,
+      "dropped_temporary": 0,
+      "published": 0,
+      "results": [
+        {
+          "name": "Nicktoons",
+          "url": "http://41.205.93.154/NICKTOONS/index.m3u8",
+          "status": "unreachable",
+          "reason": "RemoteDisconnected",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": null,
+          "elapsed": 0.002
+        },
+        {
+          "name": "Nicktoons (United States) CA",
+          "url": "https://jmp2.uk/plu-654ca7f92c1d3300086b608c.m3u8",
+          "status": "unreachable",
+          "reason": "SSLZeroReturnError",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": null,
+          "elapsed": 0.004
+        },
+        {
+          "name": "Nicktoons",
+          "url": "http://edge02.cdn.omxx.net/live/en/us/unit/nicktoons/index.m3u8",
+          "status": "unreachable",
+          "reason": "RemoteDisconnected",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": null,
+          "elapsed": 0.013
+        },
+        {
+          "name": "Nicktoons",
+          "url": "https://cms.futuretvnow.com:443/play/K4y7mzMKrJUPeBwo2h98L3D2n8-azk2iEDUaXkaK18I/ts",
+          "status": "unreachable",
+          "reason": "SSLZeroReturnError",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": null,
+          "elapsed": 0.065
+        },
+        {
+          "name": "NICKTOONS",
+          "url": "http://185.236.230.212:9981/play/a0b9",
+          "status": "unreachable",
+          "reason": "ConnectionResetError",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": null,
+          "elapsed": 0.001
+        },
+        {
+          "name": "Nicktoons (Romania) (576p)",
+          "url": "http://91.235.165.117:8001/play/a061/index.m3u8",
+          "status": "unreachable",
+          "reason": "ConnectionResetError",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": null,
+          "elapsed": 0.002
+        },
+        {
+          "name": "Nicktoons (Hungary)",
+          "url": "http://88.212.7.14/live/nicktoons_hungary/index.m3u8",
+          "status": "unreachable",
+          "reason": "RemoteDisconnected",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": null,
+          "elapsed": 0.002
+        },
+        {
+          "name": "Nicktoons Adria (528p)",
+          "url": "http://5.175.174.49:1234/stream/maxtvhr/nicktoonshr-1/master.m3u8",
+          "status": "unreachable",
+          "reason": "ConnectionResetError",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": null,
+          "elapsed": 0.002
+        },
+        {
+          "name": "Nicktoons Arabia (1080i)",
+          "url": "http://85.237.89.159:3342/ar-s/OSN-Nick-Toons-HD/index.m3u8",
+          "status": "unreachable",
+          "reason": "ConnectionResetError",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": null,
+          "elapsed": 0.002
+        },
+        {
+          "name": "Nicktoons (Czech Republic)",
+          "url": "http://88.212.15.50/live/test_nicktoons/playlist.m3u8",
+          "status": "unreachable",
+          "reason": "RemoteDisconnected",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": null,
+          "elapsed": 0.002
+        },
+        {
+          "name": "Nicktoons",
+          "url": "http://93.154.131.8:9981/stream/channelid/1152810204?profile=pass",
+          "status": "unreachable",
+          "reason": "ConnectionResetError",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": null,
+          "elapsed": 0.002
+        },
+        {
+          "name": "Nicktoons (Germany)",
+          "url": "http://94.130.48.67:8042/stream/112/index.m3u8",
+          "status": "unreachable",
+          "reason": "ConnectionResetError",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": null,
+          "elapsed": 0.002
+        },
+        {
+          "name": "Nicktoons (Poland) (576i) \u24c8",
+          "url": "http://92.114.85.87:8013/play/a008/index.m3u8",
+          "status": "unreachable",
+          "reason": "ConnectionResetError",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": null,
+          "elapsed": 0.002
+        },
+        {
+          "name": "Nicktoons",
+          "url": "http://77.76.8.12:82/nicktoons/mpegts",
+          "status": "unreachable",
+          "reason": "ConnectionResetError",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": null,
+          "elapsed": 0.002
+        },
+        {
+          "name": "NickToons 90s [Geo-blocked]",
+          "url": "https://i.mjh.nz/.r/10-nicktoons-90s.m3u8",
+          "status": "unreachable",
+          "reason": "SSLZeroReturnError",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": null,
+          "elapsed": 0.004
+        },
+        {
+          "name": "Nicktoons/NickAlvinnn/NickSpongeBob",
+          "url": "http://platinumxmedia.xyz/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/118.m3u8",
+          "status": "unreachable",
+          "reason": "RemoteDisconnected",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": null,
+          "elapsed": 0.011
+        },
+        {
+          "name": "NickToons [Geo-blocked]",
+          "url": "https://i.mjh.nz/.r/10-nicktoons.m3u8",
+          "status": "unreachable",
+          "reason": "SSLZeroReturnError",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": null,
+          "elapsed": 0.013
+        },
+        {
+          "name": "Nicktoons",
+          "url": "https://tvsen5.aynaott.com/nicktoons/index.m3u8",
+          "status": "unreachable",
+          "reason": "SSLZeroReturnError",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": null,
+          "elapsed": 0.019
+        },
+        {
+          "name": "Nicktoons (720p)",
+          "url": "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/654ca7f92c1d3300086b608c/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=2c7b6610-35fc-11ef-a031-2b5d494037a2&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=359ee837-a829-4fe0-9d99-8dc36018ced2",
+          "status": "unreachable",
+          "reason": "RemoteDisconnected",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": null,
+          "elapsed": 0.022
+        },
+        {
+          "name": "Nicktoons",
+          "url": "http://supersonictv.live:8080/Wellshouse/@A1B2C3D4/84454",
+          "status": "offline",
+          "reason": "dns lookup failed",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": null,
+          "elapsed": 0.03
+        },
+        {
+          "name": "Nicktoons",
+          "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nicktoons/live.livx/playlist.m3u8",
+          "status": "unreachable",
+          "reason": "SSLZeroReturnError",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": null,
+          "elapsed": 0.147
+        },
+        {
+          "name": "NickToons Pluto TV HD (\u05e0\u05d9\u05e7\u05d8\u05d5\u05e0\u05e1)",
+          "url": "https://jmp2.uk/plu-645951c0e94c38000802d2cb.m3u8",
+          "status": "unreachable",
+          "reason": "SSLZeroReturnError",
+          "source": "local:israel-tv-plus.m3u",
+          "segment_ok": null,
+          "elapsed": 0.005
+        }
+      ]
+    },
+    {
+      "name": "MeTV",
+      "country": "us",
+      "candidates": 6,
+      "notes": [
+        "aria: GET https://raw.githubusercontent.com/aria-tv/aria/main/aria.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "aria-plus: GET https://raw.githubusercontent.com/aria-tv/aria/main/aria+.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "doms9: GET https://raw.githubusercontent.com/doms9/iptv/default/M3U8/TV.m3u8 failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "iptv-org: GET https://iptv-org.github.io/iptv/index.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "free-tv: GET https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8 failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "aria-overseas: GET https://raw.githubusercontent.com/akiralereal/iptv/main/IPTV-overseas.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "vbskycn-iptv: GET https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "m3upt: GET https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/M3UPT.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "tdtchannels: GET https://www.tdtchannels.com/lists/tv.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "nexonic-iptv: GET https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/main/playlists/all.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "samsung-tv-plus: GET https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_all.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "plex-live: GET https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plex_all.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "roku-channel: GET https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/roku_all.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "tubi-live: GET https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/tubi_all.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "localnow: GET https://www.apsattv.com/localnow.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "vizio-watchfree: GET https://www.apsattv.com/vizio.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "lg-channels: GET https://raw.githubusercontent.com/BuddyChewChew/lg-playlist-generator/main/lg_channels_us.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "iptv-com: GET https://raw.githubusercontent.com/iptv-com/iptv/HEAD/lists/world.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>"
+      ],
+      "working": 0,
+      "dropped_temporary": 0,
+      "published": 0,
+      "results": [
+        {
+          "name": "MeTV+",
+          "url": "http://23.227.132.58:25461/live/cpurvisa122/C1365p2142/235499.m3u8",
+          "status": "unreachable",
+          "reason": "ConnectionResetError",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": null,
+          "elapsed": 0.002
+        },
+        {
+          "name": "MeTV",
+          "url": "https://sr-live-weigel1.akamaized.net/out/v1/ec1a82ca1e6b438daf35445bfbec9ad8/index_5.m3u8",
+          "status": "unreachable",
+          "reason": "SSLZeroReturnError",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": null,
+          "elapsed": 0.013
+        },
+        {
+          "name": "MeTV",
+          "url": "https://82934cf9c8696bd2.mediapackage.us-east-1.amazonaws.com/out/v1/23685237ffbb4047a8143ac2166ead44/index.m3u8",
+          "status": "unreachable",
+          "reason": "SSLZeroReturnError",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": null,
+          "elapsed": 0.033
+        },
+        {
+          "name": "Me TV",
+          "url": "http://103.175.242.10:8080/metv/index.m3u8",
+          "status": "unreachable",
+          "reason": "ConnectionResetError",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": null,
+          "elapsed": 0.002
+        },
+        {
+          "name": "ME TV",
+          "url": "https://iptvlive.ahmed-bd-org.workers.dev/me-tv-1/index.m3u8",
+          "status": "unreachable",
+          "reason": "SSLZeroReturnError",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": null,
+          "elapsed": 0.022
+        },
+        {
+          "name": "ME TV",
+          "url": "https://iptvbd.live/metv1080/1080.m3u8",
+          "status": "unreachable",
+          "reason": "SSLZeroReturnError",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": null,
+          "elapsed": 0.066
+        }
+      ]
+    },
+    {
+      "name": "MeTV Toons",
+      "country": "us",
+      "candidates": 3,
+      "notes": [
+        "aria: GET https://raw.githubusercontent.com/aria-tv/aria/main/aria.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "aria-plus: GET https://raw.githubusercontent.com/aria-tv/aria/main/aria+.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "doms9: GET https://raw.githubusercontent.com/doms9/iptv/default/M3U8/TV.m3u8 failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "iptv-org: GET https://iptv-org.github.io/iptv/index.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "free-tv: GET https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8 failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "aria-overseas: GET https://raw.githubusercontent.com/akiralereal/iptv/main/IPTV-overseas.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "vbskycn-iptv: GET https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "m3upt: GET https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/M3UPT.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "tdtchannels: GET https://www.tdtchannels.com/lists/tv.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "nexonic-iptv: GET https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/main/playlists/all.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "samsung-tv-plus: GET https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_all.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "plex-live: GET https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plex_all.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "roku-channel: GET https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/roku_all.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "tubi-live: GET https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/tubi_all.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "localnow: GET https://www.apsattv.com/localnow.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "vizio-watchfree: GET https://www.apsattv.com/vizio.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "lg-channels: GET https://raw.githubusercontent.com/BuddyChewChew/lg-playlist-generator/main/lg_channels_us.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "iptv-com: GET https://raw.githubusercontent.com/iptv-com/iptv/HEAD/lists/world.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>"
+      ],
+      "working": 0,
+      "dropped_temporary": 0,
+      "published": 0,
+      "results": [
+        {
+          "name": "MeTV Toons",
+          "url": "https://sr-live-weigel1.akamaized.net/out/v1/0d1dbf29e64e47bc991796cc24fbeb97/index_2.m3u8",
+          "status": "unreachable",
+          "reason": "SSLZeroReturnError",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": null,
+          "elapsed": 0.004
+        },
+        {
+          "name": "METV TOONS",
+          "url": "https://sr-live-weigel1.akamaized.net/out/v1/48a208050eed4a9785e9d1a4a3f2e4f0/index.mpd",
+          "status": "unreachable",
+          "reason": "SSLZeroReturnError",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": null,
+          "elapsed": 0.012
+        },
+        {
+          "name": "MeTV Toons",
+          "url": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeStreams/StreamsTV-BD/metv_toons_2440275e.m3u8",
+          "status": "unreachable",
+          "reason": "SSLZeroReturnError",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": null,
+          "elapsed": 0.018
+        }
+      ]
+    },
+    {
+      "name": "Big Ten Network",
+      "country": "us",
+      "candidates": 2,
+      "notes": [
+        "aria: GET https://raw.githubusercontent.com/aria-tv/aria/main/aria.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "aria-plus: GET https://raw.githubusercontent.com/aria-tv/aria/main/aria+.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "doms9: GET https://raw.githubusercontent.com/doms9/iptv/default/M3U8/TV.m3u8 failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "iptv-org: GET https://iptv-org.github.io/iptv/index.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "free-tv: GET https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8 failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "aria-overseas: GET https://raw.githubusercontent.com/akiralereal/iptv/main/IPTV-overseas.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "vbskycn-iptv: GET https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "m3upt: GET https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/M3UPT.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "tdtchannels: GET https://www.tdtchannels.com/lists/tv.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "nexonic-iptv: GET https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/main/playlists/all.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "samsung-tv-plus: GET https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_all.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "plex-live: GET https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plex_all.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "roku-channel: GET https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/roku_all.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "tubi-live: GET https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/tubi_all.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "localnow: GET https://www.apsattv.com/localnow.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "vizio-watchfree: GET https://www.apsattv.com/vizio.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "lg-channels: GET https://raw.githubusercontent.com/BuddyChewChew/lg-playlist-generator/main/lg_channels_us.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "iptv-com: GET https://raw.githubusercontent.com/iptv-com/iptv/HEAD/lists/world.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>"
+      ],
+      "working": 0,
+      "dropped_temporary": 0,
+      "published": 0,
+      "results": [
+        {
+          "name": "Big Ten Network",
+          "url": "http://23.237.104.106:8080/USA_BTN/index.m3u8",
+          "status": "unreachable",
+          "reason": "ConnectionResetError",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": null,
+          "elapsed": 0.002
+        },
+        {
+          "name": "Big Ten Network (1080p)",
+          "url": "http://edge02.cdn.omxx.net/live/en/us/unit/big_ten_network/index.m3u8",
+          "status": "unreachable",
+          "reason": "RemoteDisconnected",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": null,
+          "elapsed": 0.011
+        }
+      ]
+    },
     {
       "name": "NFL Network",
       "country": "us",
-      "candidates": 38,
+      "candidates": 8,
       "notes": [
         "aria: GET https://raw.githubusercontent.com/aria-tv/aria/main/aria.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
         "aria-plus: GET https://raw.githubusercontent.com/aria-tv/aria/main/aria+.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
@@ -39,39 +846,21 @@
       "results": [
         {
           "name": "NFL Network",
-          "url": "http://95.143.42.59:1234/stream/rocketchannels/rocket_7838/master.m3u8",
-          "status": "unreachable",
-          "reason": "ConnectionResetError",
-          "source": "local:PremiumTV_all.m3u",
-          "segment_ok": null,
-          "elapsed": 0.001
-        },
-        {
-          "name": "NFL Network",
-          "url": "http://127.0.0.1:18970/stream/nfl-network.ts",
-          "status": "offline",
-          "reason": "connection refused",
-          "source": "github:euzu/tuliprox/plugins/examples/sports-enricher/demo/playlist.m3u",
-          "segment_ok": null,
-          "elapsed": 0.001
-        },
-        {
-          "name": "NFL Network",
           "url": "http://23.237.104.27:8080/USA_NFL_NETWORK/index.m3u8",
           "status": "unreachable",
           "reason": "ConnectionResetError",
           "source": "local:PremiumTV_all.m3u",
           "segment_ok": null,
-          "elapsed": 0.001
+          "elapsed": 0.002
         },
         {
-          "name": "NFL Network (Backup 4)",
-          "url": "http://weqcffv8.vexiumis.top/iptv/B3VXS594EX7ZAW/31011/index.m3u8",
+          "name": "NFL Network",
+          "url": "http://95.143.42.59:1234/stream/rocketchannels/rocket_7838/master.m3u8",
           "status": "unreachable",
-          "reason": "RemoteDisconnected",
+          "reason": "ConnectionResetError",
           "source": "local:PremiumTV_all.m3u",
           "segment_ok": null,
-          "elapsed": 0.003
+          "elapsed": 0.002
         },
         {
           "name": "NFL Network (Backup 1)",
@@ -80,88 +869,7 @@
           "reason": "RemoteDisconnected",
           "source": "local:PremiumTV_all.m3u",
           "segment_ok": null,
-          "elapsed": 0.003
-        },
-        {
-          "name": "NFL Network (Backup 3)",
-          "url": "http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/NYATPQRGKEU6YS4EESFD97EW/31011/index.m3u8",
-          "status": "unreachable",
-          "reason": "RemoteDisconnected",
-          "source": "local:PremiumTV_all.m3u",
-          "segment_ok": null,
-          "elapsed": 0.003
-        },
-        {
-          "name": "NFL Network US",
-          "url": "http://starott.vip:8080/live/HK63Ukja4y36/BXhr8vneDEPs/67640.m3u8",
-          "status": "unreachable",
-          "reason": "ConnectionResetError",
-          "source": "github:myfriendqaz/LiveTVCollector/SpecialLinks/Unknown/Unknown/SpecialLinks5.m3u",
-          "segment_ok": null,
-          "elapsed": 0.003
-        },
-        {
-          "name": "NFL NETWORK",
-          "url": "https://pixelstream-cdn.b-cdn.net/play/pAVJjXWDXadNqa4ml_eoyKC_Xzx6izbNiZpWlFuGfcqb8_OEw9cExJH2XxYQOVzH/158.m3u8",
-          "status": "unreachable",
-          "reason": "SSLZeroReturnError",
-          "source": "github:judy-gotv/iptv/Pixelsports.m3u",
-          "segment_ok": null,
-          "elapsed": 0.012
-        },
-        {
-          "name": "NFL Network US",
-          "url": "http://clientportal.link:80/6yjrsES6RO/iRWHJn390/9077",
-          "status": "unreachable",
-          "reason": "RemoteDisconnected",
-          "source": "github:eklins/FDTV/zz/IPTV20230304 World-6yjrsES6RO.m3u",
-          "segment_ok": null,
-          "elapsed": 0.012
-        },
-        {
-          "name": "NFL Network US",
-          "url": "http://starott.vip:8080/HK63Ukja4y36/BXhr8vneDEPs/67640",
-          "status": "unreachable",
-          "reason": "ConnectionResetError",
-          "source": "github:myfriendqaz/LiveTVCollector/SpecialLinks/LOCAL/USA/SpecialLinks.m3u",
-          "segment_ok": null,
-          "elapsed": 0.018
-        },
-        {
-          "name": "NFL NETWORK US",
-          "url": "http://client.nodomain.vip:80/live.ts?channelId=2187&uid=51265&deviceUser=IvanPiric&devicePass=VZaH9WnFbQ",
-          "status": "unreachable",
-          "reason": "RemoteDisconnected",
-          "source": "github:gambler65/kongresi1908/kafica.m3u",
-          "segment_ok": null,
-          "elapsed": 0.02
-        },
-        {
-          "name": "NFL NETWORK US",
-          "url": "http://client.nodomain.vip:80/live.ts?channelId=2187&uid=56661&deviceUser=27irenasimic&devicePass=FTvDYXPG38",
-          "status": "unreachable",
-          "reason": "RemoteDisconnected",
-          "source": "github:gambler65/kongresi1908/irena.m3u",
-          "segment_ok": null,
-          "elapsed": 0.022
-        },
-        {
-          "name": "NFL Network US",
-          "url": "https://tv4.live/api/stream/robert.goldsby50@gmail.com/629662/livetv.epg/nfl.network.us.m3u8",
-          "status": "unreachable",
-          "reason": "SSLZeroReturnError",
-          "source": "github:BahyOsama/dinurunn/oo.m3u",
-          "segment_ok": null,
-          "elapsed": 0.062
-        },
-        {
-          "name": "NFL Network US",
-          "url": "http://j.jserv.me:80/live/CodeMonkey/dCheFMNQnF/11154.ts",
-          "status": "offline",
-          "reason": "dns lookup failed",
-          "source": "github:BillOatmanWork/EmbyRefreshLogos/Doc/Emby.m3u",
-          "segment_ok": null,
-          "elapsed": 0.067
+          "elapsed": 0.143
         },
         {
           "name": "NFL Network (Backup 2)",
@@ -170,25 +878,25 @@
           "reason": "RemoteDisconnected",
           "source": "local:PremiumTV_all.m3u",
           "segment_ok": null,
-          "elapsed": 0.161
+          "elapsed": 0.145
         },
         {
-          "name": "NFL Network 1 US",
-          "url": "http://starott.vip:8080/HK63Ukja4y36/BXhr8vneDEPs/67637",
+          "name": "NFL Network (Backup 3)",
+          "url": "http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/NYATPQRGKEU6YS4EESFD97EW/31011/index.m3u8",
           "status": "unreachable",
-          "reason": "ConnectionResetError",
-          "source": "github:myfriendqaz/LiveTVCollector/SpecialLinks/LOCAL/USA/SpecialLinks.m3u",
+          "reason": "RemoteDisconnected",
+          "source": "local:PremiumTV_all.m3u",
           "segment_ok": null,
-          "elapsed": 0.002
+          "elapsed": 0.31
         },
         {
-          "name": "NFL Network 1 US",
-          "url": "http://starott.vip:8080/live/HK63Ukja4y36/BXhr8vneDEPs/67637.m3u8",
+          "name": "NFL Network (Backup 4)",
+          "url": "http://weqcffv8.vexiumis.top/iptv/B3VXS594EX7ZAW/31011/index.m3u8",
           "status": "unreachable",
-          "reason": "ConnectionResetError",
-          "source": "github:myfriendqaz/LiveTVCollector/SpecialLinks/Unknown/Unknown/SpecialLinks5.m3u",
+          "reason": "RemoteDisconnected",
+          "source": "local:PremiumTV_all.m3u",
           "segment_ok": null,
-          "elapsed": 0.002
+          "elapsed": 0.348
         },
         {
           "name": "[NFL] NFL Network (iSTRMEAST)",
@@ -197,79 +905,7 @@
           "reason": "SSLZeroReturnError",
           "source": "local:doms9-events.m3u",
           "segment_ok": null,
-          "elapsed": 0.003
-        },
-        {
-          "name": "NFL Network FHD US",
-          "url": "http://starott.vip:8080/HK63Ukja4y36/BXhr8vneDEPs/67638",
-          "status": "unreachable",
-          "reason": "ConnectionResetError",
-          "source": "github:myfriendqaz/LiveTVCollector/SpecialLinks/LOCAL/USA/SpecialLinks.m3u",
-          "segment_ok": null,
-          "elapsed": 0.003
-        },
-        {
-          "name": "NFL Network HD US",
-          "url": "http://starott.vip:8080/HK63Ukja4y36/BXhr8vneDEPs/67639",
-          "status": "unreachable",
-          "reason": "ConnectionResetError",
-          "source": "github:myfriendqaz/LiveTVCollector/SpecialLinks/LOCAL/USA/SpecialLinks.m3u",
-          "segment_ok": null,
-          "elapsed": 0.003
-        },
-        {
-          "name": "US: NFL Network 1 HD",
-          "url": "http://starott.vip:8080/live/HK63Ukja4y36/BXhr8vneDEPs/135258.m3u8",
-          "status": "unreachable",
-          "reason": "ConnectionResetError",
-          "source": "github:myfriendqaz/LiveTVCollector/SpecialLinks/Unknown/Unknown/SpecialLinks5.m3u",
-          "segment_ok": null,
-          "elapsed": 0.003
-        },
-        {
-          "name": "NFL Network HD US",
-          "url": "http://starott.vip:8080/live/HK63Ukja4y36/BXhr8vneDEPs/67639.m3u8",
-          "status": "unreachable",
-          "reason": "ConnectionResetError",
-          "source": "github:myfriendqaz/LiveTVCollector/SpecialLinks/Unknown/Unknown/SpecialLinks5.m3u",
-          "segment_ok": null,
-          "elapsed": 0.003
-        },
-        {
-          "name": "US: NFL Network HD",
-          "url": "http://starott.vip:8080/live/HK63Ukja4y36/BXhr8vneDEPs/135259.m3u8",
-          "status": "unreachable",
-          "reason": "ConnectionResetError",
-          "source": "github:myfriendqaz/LiveTVCollector/SpecialLinks/Unknown/Unknown/SpecialLinks5.m3u",
-          "segment_ok": null,
-          "elapsed": 0.003
-        },
-        {
-          "name": "NFL Network FHD US",
-          "url": "http://starott.vip:8080/live/HK63Ukja4y36/BXhr8vneDEPs/67638.m3u8",
-          "status": "unreachable",
-          "reason": "ConnectionResetError",
-          "source": "github:myfriendqaz/LiveTVCollector/SpecialLinks/Unknown/Unknown/SpecialLinks5.m3u",
-          "segment_ok": null,
-          "elapsed": 0.003
-        },
-        {
-          "name": "USA NFL NETWORK 2 Backup NO_1 alliptvlinks.com",
-          "url": "http://cord-cutter.net:8080/k4Svp2/645504/159117?checkedby:alliptvlinks.com",
-          "status": "unreachable",
-          "reason": "ConnectionResetError",
-          "source": "github:Jovin69PR/jovinpriptv/USA NFL NETWORK 2 Backup NO_1_alliptvlinks_com.m3u",
-          "segment_ok": null,
-          "elapsed": 0.013
-        },
-        {
-          "name": "NFL Network HD",
-          "url": "https://tvpass.org/live/NFLNetwork/hd",
-          "status": "offline",
-          "reason": "dns lookup failed",
-          "source": "github:judy-gotv/iptv/TVPass.m3u",
-          "segment_ok": null,
-          "elapsed": 0.004
+          "elapsed": 0.011
         },
         {
           "name": "NFL Network",
@@ -278,106 +914,46 @@
           "reason": "SSLZeroReturnError",
           "source": "local:PremiumTV_all.m3u",
           "segment_ok": null,
-          "elapsed": 0.01
-        },
-        {
-          "name": "NFL Network",
-          "url": "http://q.gs/9830047/todokodi16",
-          "status": "unreachable",
-          "reason": "RemoteDisconnected",
-          "source": "github:chwlibre/iptv/abandonadas/todokodi.m3u",
-          "segment_ok": null,
-          "elapsed": 0.013
-        },
-        {
-          "name": "NFL Network HD",
-          "url": "http://listplay4k.live:8080/play/sEqGlXBK924GUbV9yuY_SJAk1DARxgFCRZ8pu6aVoeI/ts",
-          "status": "unreachable",
-          "reason": "ConnectionResetError",
-          "source": "github:BahyOsama/dinurunn/oo.m3u",
-          "segment_ok": null,
-          "elapsed": 0.036
-        },
-        {
-          "name": "NFL Network",
-          "url": "http://iptvcanales.com/xw/cable.php?canal=67&player=playlist.m3u8",
-          "status": "unreachable",
-          "reason": "RemoteDisconnected",
-          "source": "github:chwlibre/iptv/casterlist.m3u",
-          "segment_ok": null,
-          "elapsed": 0.073
-        },
-        {
-          "name": "NFL Network SD",
-          "url": "https://tvpass.org/live/NFLNetwork/sd",
-          "status": "offline",
-          "reason": "dns lookup failed",
-          "source": "github:judy-gotv/iptv/TVPass.m3u",
-          "segment_ok": null,
-          "elapsed": 0.099
-        },
-        {
-          "name": "NFL Network",
-          "url": "https://iptv.852851.xyz/live/stream-f197632d-4d50-4f8e-bd38-f416614719d9/index.m3u8",
-          "status": "unreachable",
-          "reason": "SSLZeroReturnError",
-          "source": "github:judy-gotv/iptv/ceshi.m3u",
-          "segment_ok": null,
-          "elapsed": 0.168
-        },
-        {
-          "name": "NFL Network",
-          "url": "https://tvsen6.aynaott.com/nfl/index.m3u8?e=1784102521&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=b788fb69852f06155761f8a22c9676c4",
-          "status": "unreachable",
-          "reason": "SSLZeroReturnError",
-          "source": "github:judy-gotv/iptv/BD.m3u",
-          "segment_ok": null,
           "elapsed": 0.012
-        },
+        }
+      ]
+    },
+    {
+      "name": "NFL RedZone",
+      "country": "us",
+      "candidates": 1,
+      "notes": [
+        "aria: GET https://raw.githubusercontent.com/aria-tv/aria/main/aria.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "aria-plus: GET https://raw.githubusercontent.com/aria-tv/aria/main/aria+.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "doms9: GET https://raw.githubusercontent.com/doms9/iptv/default/M3U8/TV.m3u8 failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "iptv-org: GET https://iptv-org.github.io/iptv/index.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "free-tv: GET https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8 failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "aria-overseas: GET https://raw.githubusercontent.com/akiralereal/iptv/main/IPTV-overseas.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "vbskycn-iptv: GET https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "m3upt: GET https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/M3UPT.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "tdtchannels: GET https://www.tdtchannels.com/lists/tv.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "nexonic-iptv: GET https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/main/playlists/all.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "samsung-tv-plus: GET https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_all.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "plex-live: GET https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plex_all.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "roku-channel: GET https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/roku_all.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "tubi-live: GET https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/tubi_all.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "localnow: GET https://www.apsattv.com/localnow.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "vizio-watchfree: GET https://www.apsattv.com/vizio.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "lg-channels: GET https://raw.githubusercontent.com/BuddyChewChew/lg-playlist-generator/main/lg_channels_us.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>",
+        "iptv-com: GET https://raw.githubusercontent.com/iptv-com/iptv/HEAD/lists/world.m3u failed: <urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:992)>"
+      ],
+      "working": 0,
+      "dropped_temporary": 0,
+      "published": 0,
+      "results": [
         {
-          "name": "NFL Network HD alliptvlinks.com",
-          "url": "http://saveukraine.only4.tv/7927/video.m3u8?token=saveUkrain&checkedby:alliptvlinks.com",
+          "name": "NFL RedZone (1080p) [Not 24/7]",
+          "url": "http://edge02.cdn.omxx.net/live/en/us/unit/nfl_redzone/index.m3u8",
           "status": "unreachable",
           "reason": "RemoteDisconnected",
-          "source": "github:Jovin69PR/jovinpriptv/NFL Network HD_alliptvlinks_com.m3u",
+          "source": "local:PremiumTV_all.m3u",
           "segment_ok": null,
-          "elapsed": 0.022
-        },
-        {
-          "name": "UK: NFL NETWORK",
-          "url": "http://starott.vip:8080/live/HK63Ukja4y36/BXhr8vneDEPs/129443.m3u8",
-          "status": "unreachable",
-          "reason": "ConnectionResetError",
-          "source": "github:myfriendqaz/LiveTVCollector/SpecialLinks/Unknown/Unknown/SpecialLinks5.m3u",
-          "segment_ok": null,
-          "elapsed": 0.026
-        },
-        {
-          "name": "NFL Network CA",
-          "url": "https://tv4.live/api/stream/robert.goldsby50@gmail.com/629662/livetv.epg/nfl.network.alt.canadian.ca.m3u8",
-          "status": "unreachable",
-          "reason": "SSLZeroReturnError",
-          "source": "github:BahyOsama/dinurunn/oo.m3u",
-          "segment_ok": null,
-          "elapsed": 0.117
-        },
-        {
-          "name": "NFL Network [COLOR blue]HD[/COLOR]",
-          "url": "http://tv-tikilive-hls-live.hls.adaptive.level3.net/hls/72.m3u8",
-          "status": "offline",
-          "reason": "dns lookup failed",
-          "source": "github:chwlibre/iptv/list1.m3u",
-          "segment_ok": null,
-          "elapsed": 0.166
-        },
-        {
-          "name": "NFL Network CA",
-          "url": "http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/NYATPQRGKEU6YS4EESFD97EW/6424/index.m3u8",
-          "status": "unreachable",
-          "reason": "RemoteDisconnected",
-          "source": "github:hassaney701/n/9.m3u",
-          "segment_ok": null,
-          "elapsed": 0.319
+          "elapsed": 0.021
         }
       ]
     }

@@ -42,3 +42,10 @@
 - Older reports without the hash index and URLs not checked in that run remain `published-not-checked`.
 - A provider tag such as `STRMGATE` is provenance metadata, not proof that two URLs are independent.
 - The audit reports deficits instead of publishing dead, expired, private-address, or duplicate mirrors to hit a number.
+
+## Backup-feed hunt, 2027-01-01
+
+- **Command:** `python scripts/channel_hunt.py --report-only` (the hunt covers configured priority channels, not sports fixtures; it does not search these matchups).
+- **Result:** 0 working links. NFL RedZone had 1 candidate, which did not play. The Nickelodeon, NickToons, MeTV, MeTV Toons, Big Ten Network and NFL Network targets found no working link.
+- **Cause:** most upstream index hosts (raw.githubusercontent.com BuddyChewChew and iptv-com, apsattv.com) returned TLS/connection errors from the sandbox, so the hunt could not reach them.
+- **Candidate backup feeds recorded for the 10 deficient fixtures:** none verified. The deficits above stand.

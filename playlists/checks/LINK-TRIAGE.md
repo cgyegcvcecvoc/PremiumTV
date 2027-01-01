@@ -1,16 +1,16 @@
 # Link triage
 
-- **Run:** `20270101T025939Z-3095` — 8:17 PM recheck (catch-up +1h 42m)
-- **Started:** 2027-01-01T02:59:39Z
+- **Run:** `20270101T040409Z-3296` — 4:41 PM final check (catch-up +6h 22m)
+- **Started:** 2027-01-01T04:04:09Z
 - **Published playlist compared:** `playlists/PremiumTV.m3u`
 
 ## Confirmed-dead links (fix these first)
 
-- **Dead links in the report:** 2738
-- **Confirmed-dead links in this triage:** 2738
-- **Still served by another link of the same station:** 545 links (including 1 restored feeds published under another country key)
-- **Dead links whose station is not published:** 2193 links across 2049 stations
-- **Lost stations with untried replacement candidates in the pool:** 32
+- **Dead links in the report:** 2781
+- **Confirmed-dead links in this triage:** 2781
+- **Still served by another link of the same station:** 555 links
+- **Dead links whose station is not published:** 2226 links across 2087 stations
+- **Lost stations with untried replacement candidates in the pool:** 31
 
 All confirmed-dead links are already out of the published playlist. The
 triage task is the stations in the third line: replace a dead link from the
@@ -20,76 +20,76 @@ pool or the sources, or accept the drop knowingly (never silently).
 
 | Source | Dead links |
 |---|---:|
-| `iptv-org` | 842 |
-| `plex-live` | 511 |
-| `free-tv` | 326 |
-| `aria-plus` | 237 |
+| `iptv-org` | 847 |
+| `plex-live` | 531 |
+| `free-tv` | 327 |
+| `aria-plus` | 238 |
 | `xtemus` | 174 |
 | `samsung-tv-plus` | 158 |
-| `openstream` | 151 |
-| `BDIX-IPTV` | 125 |
+| `openstream` | 150 |
+| `BDIX-IPTV` | 126 |
 | `tdtchannels` | 72 |
 | `m3upt` | 53 |
-| `doms9` | 42 |
-| `nexonic-iptv` | 16 |
+| `doms9` | 52 |
+| `nexonic-iptv` | 20 |
 
 ### Dead by reason
 
 | Reason | Dead links |
 |---|---:|
-| HTTP 404 | 1874 |
+| HTTP 404 | 1914 |
 | html page, not a stream | 337 |
 | quarantined: playlist only, HTTP 403 | 183 |
-| HTTP 400 | 122 |
+| HTTP 400 | 118 |
 | quarantined: variant HTTP 404 | 32 |
 | HTTP 410 | 25 |
 | quarantined: empty HLS playlist | 23 |
 | quarantined: playlist only, HTTP 400 | 21 |
-| quarantined: HTTP 404 | 16 |
+| quarantined: HTTP 404 | 17 |
+| quarantined: playlist only, HTTP 404 | 15 |
 | HTTP 451 | 15 |
-| quarantined: playlist only, HTTP 404 | 14 |
 | empty response | 13 |
 
 ## Unverified links (work these with retries)
 
-- **Unverified links in the report:** 10793
-- **Already retained in the published playlist by the grace window:** 5658 links
-- **Station still published under another link:** 7046 links
-- **Station not published (at risk when grace expires):** 3747 links
+- **Unverified links in the report:** 11058
+- **Already retained in the published playlist by the grace window:** 6209 links
+- **Station still published under another link:** 7468 links
+- **Station not published (at risk when grace expires):** 3590 links
 
 ### Unverified by reason
 
 | Reason | Links |
 |---|---:|
-| HTTP 429 | 6813 |
-| TimeoutError | 1535 |
-| HTTP 403 | 1399 |
+| HTTP 429 | 7034 |
+| TimeoutError | 1584 |
+| HTTP 403 | 1421 |
 | gaierror | 353 |
 | ConnectionRefusedError | 207 |
-| HTTP 401 | 161 |
-| SSLError | 88 |
-| HTTP 503 | 57 |
-| RemoteDisconnected | 44 |
-| HTTP 502 | 21 |
+| HTTP 401 | 149 |
+| SSLError | 87 |
+| HTTP 503 | 60 |
+| RemoteDisconnected | 27 |
+| HTTP 502 | 22 |
 | HTTP 511 | 20 |
-| HTTP 500 | 17 |
+| HTTP 500 | 18 |
 
 ### Unverified by source
 
 | Source | Links |
 |---|---:|
-| `samsung-tv-plus` | 4370 |
-| `iptv-org` | 2756 |
-| `aria-plus` | 1131 |
-| `plex-live` | 998 |
-| `free-tv` | 464 |
+| `samsung-tv-plus` | 4507 |
+| `iptv-org` | 2791 |
+| `plex-live` | 1106 |
+| `aria-plus` | 1094 |
+| `free-tv` | 462 |
 | `roku-channel` | 263 |
-| `matthuisman-mjh` | 142 |
+| `matthuisman-mjh` | 144 |
 | `tubi-live` | 139 |
 | `BDIX-IPTV` | 85 |
-| `israel-tv-plus` | 70 |
-| `openstream` | 69 |
-| `doms9` | 55 |
+| `openstream` | 74 |
+| `israel-tv-plus` | 71 |
+| `doms9` | 61 |
 
 ## Lost stations to triage
 
@@ -112,15 +112,15 @@ source; publish it only after it plays.
 | CS Mystery | `aria-plus` | HTTP 404 | `https://sktv.mxnticek.eu/new/stream.php?ch=CS%20Mystery` | dropped |
 | JOJ 24 | `aria-plus` | html page, not a stream | `https://sktv.mxnticek.eu/new/stream.php?ch=JOJ%2024` | dropped |
 | JOJ Family | `aria-plus` | HTTP 400 | `https://sktv.mxnticek.eu/new/stream.php?ch=JOJ%20Family` | dropped |
-| JOJ Plus | `aria-plus` | html page, not a stream | `https://sktv.mxnticek.eu/new/stream.php?ch=JOJ%20Plus` | dropped |
+| JOJ Plus | `aria-plus` | HTTP 404 | `https://sktv.mxnticek.eu/new/stream.php?ch=JOJ%20Plus` | dropped |
 | KBS 1TV | `free-tv` | html page, not a stream | `https://tving-live-o2-skcdn.tving.com/o2/v1/01a0a8531d5c1eb80e791db1d96030/01a0a85320b41eb80e791db1d96033/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLXNrY2RuLnR2aW5nLmNvbS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk0OTk1Mzk5fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=eCgmroZ2jbeafn4iYcyq5OIIOsSjmFCp97l9px-JuAr07rNhP2ffeQxmuVYo0Wbgtc2DklKQ7keBbe9I~LVWQNrnuA7lJReh~en3arwLL291bMkUXMWT9XKkSt1fsGSlz5dXJBl2Hr7kvZo1-mmW7eYXJqV1FpENpLzlKl31f0~ZVtIJZ5PYNmEPCoklBBoPwj2120quMF8aalBzMeMzmJUKrTxt0GjlY7LtIcPDY9kz7~STJEEAK0ekD5YIhgmD1wQRknbqoNzyVpEKVx5DJTBoins57yBs7jS3E~yJMjgUM4N4Ku3mUarRgMa~KmvA3AF5TEdnusrNlHF9i9jS8A__&Key-Pair-Id=APKAIXCIJCFRGOUEZDWA` | dropped |
 | Markíza TN Live | `aria-plus` | HTTP 404 | `https://sktv.mxnticek.eu/new/stream.php?ch=Mark%C3%ADza%20TN%20Live` | dropped |
 | CS Film | `aria-plus` | HTTP 404 | `https://sktv.mxnticek.eu/new/stream.php?ch=CS%20Film` | dropped |
 | JOJ Cinema | `aria-plus` | HTTP 404 | `https://sktv.mxnticek.eu/new/stream.php?ch=JOJ%20Cinema` | dropped |
 | Paranormal Files | `vizio-watchfree` | HTTP 400 | `https://dp86zvvitxks3.cloudfront.net/10901/88885527/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=88885527&ads.xumo_streamId=88885527&ads.channelId=88885527&ads.supply_id=30002&withResolution=true&ads.csid=viziowatchfree_us_paranormalfiles_ssai&ads.caid=ParanormalFiles&ads._fw_coppa=0&ads._fw_content_category=IAB1-7&ads._fw_content_genre=Entertainment%2cDocumentary%2cGV%2cDO&ads._fw_content_language=en&ads._fw_content_rating=tv-pg&ads._fw_h_x_country=US&ads.xumo_contentId=2623&ads.xumo_contentName=ParanormalFiles&ads.xumo_providerId=2623&ads.xumo_providerName=ParanormalFiles&ads.xumo_channelName=ParanormalFiles&ads._fw_content_programmer_brand=ParanormalFiles&ads.xumo_adsystem=mediatailor&ads.tpcl=MIDROLL&ads.channelName=ParanormalFiles&ads.xumo_imdb_genre=&ads.amznslotId=&ads.xumo_platform=viziowatchfree&ads._fw_player_width=%7bWIDTH%7d&ads._fw_player_height=%7bHEIGHT%7d&ads._fw_is_lat=%7bLMT%7d&ads._fw_us_privacy=%7bUSPRIVACY%7d&ads._fw_app_bundle=%7bAPP_BUNDLE%7d&ads._fw_deviceMake=%7bDEVICE_MAKE%7d&ads._fw_device_model=%7bDEVICE_MODEL%7d&ads._fw_devicetype=%7bDEVICE_TYPE%7d&ads.domain=%7bDOMAIN%7d&ads.gpp=%7bGPP%7d&ads.gpp_sid=%7bGPP_SID%7d&ads.appName=%7bAPP_NAME%7d&ads.xumo_ifa=%7bADID%7d&ads.xumo_ifaType=%7bIFATYPE%7d&ads._fw_app_store_url=%7bAPP_STORE_URL%7d&ads.appVersion=%7bAPP_VERSION%7d&ads.vizdartoken=eyJhdWQiOiI5NiIsIndmcGNpZCI6MzI2MzQ4OTI4NH0` | dropped |
+| ICI Explora | `aria-plus` | HTTP 458 | `http://cdn98.com:80/play/live.php?mac=00:1A:79:10:A8:B5&stream=956223&extension=ts&play_token=1fk1HOz1T8` | dropped |
 | JoyTV | `aria-plus` | HTTP 458 | `http://cdn98.com:80/play/live.php?mac=00:1A:79:10:A8:B5&stream=176839&extension=ts&play_token=T7TrUhHXVS` | dropped |
 | W Network | `aria-plus` | HTTP 458 | `http://cdn98.com:80/play/live.php?mac=00:1A:79:10:A8:B5&stream=176940&extension=ts&play_token=5ZAxvYAdIW` | dropped |
-| Documentary+ | `plex-live` | HTTP 404 | `https://linear-887.frequency.stream/mt/documentaryplus/887/hls/master/playlist.m3u8` | dropped |
 | Barbie and Friends | `vizio-watchfree` | HTTP 400 | `https://api-ott-mat-bf.ottera.tv/loggingmediaurlpassthrough/a.m3u8?version=12&id=100&partner=vizio_syndication&device_id=%7bADID%7d&us_privacy=%7bUSPRIVACY%7d&lmt=%7bLMT%7d&ifa_type=%7bIFATYPE%7d&app_bundle=%7bAPP_BUNDLE%7d&app_name=%7bAPP_NAME%7d&app_store_url=%7bAPP_STORE_URL%7d&app_domain=%7bDOMAIN%7d&device_height=%7bHEIGHT%7d&device_width=%7bWIDTH%7d&device_make=%7bDEVICE_MAKE%7d&vizdartoken=eyJhdWQiOiIyNDMiLCJ3ZnBjaWQiOjQzNjExNDg4MDl9` | dropped |
 | Hot Wheels Action | `vizio-watchfree` | HTTP 400 | `https://api-ott-mat-bf.ottera.tv/loggingmediaurlpassthrough/a.m3u8?version=12&id=918&partner=vizio_syndication&device_id=%7bADID%7d&us_privacy=%7bUSPRIVACY%7d&lmt=%7bLMT%7d&ifa_type=%7bIFATYPE%7d&app_bundle=%7bAPP_BUNDLE%7d&app_name=%7bAPP_NAME%7d&app_store_url=%7bAPP_STORE_URL%7d&app_domain=%7bDOMAIN%7d&device_height=%7bHEIGHT%7d&device_width=%7bWIDTH%7d&device_make=%7bDEVICE_MAKE%7d&vizdartoken=eyJhdWQiOiIyNDMiLCJ3ZnBjaWQiOjQzNjExNDg4MTB9` | dropped |
 | CETV-3 | `iptv-org` | html page, not a stream | `http://38.75.136.137:98/gslb/dsdqpub/cetv3.m3u8?auth=testpub` | dropped |
@@ -128,14 +128,13 @@ source; publish it only after it plays.
 | WTAP Parkersburg WV | `localnow` | quarantined: playlist only, HTTP 404 (failed the deep check 2x, last 2026-12-25T13:49:15Z) | `https://s12host5.localnow.api.cms.amdvids.com/v1/master/c189661feba961c19bc5fb60b57879ee9b84548a/config16/wtap-xos1-input-1/wtap-xos1-input-1.isml/index.m3u8?ads.cdnhost=s12host5.localnow.api.cms.amdvids.com&ads.playbackid=0D28EF91-44C8-428C-9E0C-B17923E77826&ads.n1=rule_id&ads.v1=3DD25AFA-F895-4BAA-9D6D-089AAD5E7187-1781621125&ads.n3=qp_content_id&ads.v3=0D28EF91-44C8-428C-9E0C-B17923E77826&ads.n4=content_name&ads.v4=WTAP%20Parkersburg%20WV&ads.n21=h&ads.v21=1080&ads.n22=content_custom_2_param&ads.v22=AMDB013832&ads.n23=gpp_sid&ads.v23=&ads.n24=channel_name&ads.v24=WTAP%20Parkersburg%20WV&ads.n25=app_bundle&ads.v25=&ads.n26=us_privacy&ads.v26=1NYY&ads.n27=app_name&ads.v27=&ads.n28=channel_brand_id&ads.v28=AMDB013832&ads.n29=ifa_type&ads.v29=&ads.n30=content_provider&ads.v30=wtap-parkersburg&ads.n31=channel_corp&ads.v31=Gray%20Local%20Media&ads.n32=device_type&ads.v32=&ads.n33=content_custom_3_param&ads.v33=channel&ads.n34=cust_devicename&ads.v34=desktop_web&ads.n35=device_make&ads.v35=&ads.n36=content_producer_name&ads.v36=Gray%20Local%20Media&ads.n37=content_type&ads.v37=channel&ads.n38=gpp&ads.v38=&ads.n39=channel_rating&ads.v39=TV-PG&ads.n40=channel_company_id&ads.v40=AMDP500580&ads.n41=channel_title&ads.v41=WTAP%20Parkersburg%20WV&ads.n42=channel_ext_id&ads.v42=&ads.n43=channel_id&ads.v43=0D28EF91-44C8-428C-9E0C-B17923E77826&ads.n44=channel_language&ads.v44=en&ads.n45=pos&ads.v45=midroll&ads.n46=app_store_url&ads.v46=&ads.n47=dnt&ads.v47=&ads.n48=channel_genre&ads.v48=News&ads.n49=ip&ads.v49=187.14.239.54&ads.n50=url&ads.v50=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ads.n51=content_livestream&ads.v51=1&ads.n52=ua&ads.v52=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F122.0.0.0%20Safari%2F537.36&ads.n53=app_version&ads.v53=0.0.0&ads.n54=did&ads.v54=&ads.n55=w&ads.v55=1920&ads.n56=content_custom_1_param&ads.v56=0D28EF91-44C8-428C-9E0C-B17923E77826&ads.n57=network_name&ads.v57=wtap-parkersburg&ads.n58=device_model&ads.v58=` | dropped |
 | CS History | `aria-plus` | HTTP 404 | `https://sktv.mxnticek.eu/new/stream.php?ch=CS%20History` | dropped |
 | FreeTV Drama | `vizio-watchfree` | HTTP 400 | `https://api-ott-oly-fv.ottera.tv/loggingmediaurlpassthrough/a.m3u8?version=12&id=19353&partner=vizio_syndication&device_id=%7bADID%7d&us_privacy=%7bUSPRIVACY%7d&lmt=%7bLMT%7d&ifa_type=%7bIFATYPE%7d&app_bundle=%7bAPP_BUNDLE%7d&app_name=%7bAPP_NAME%7d&app_store_url=%7bAPP_STORE_URL%7d&app_domain=%7bDOMAIN%7d&device_height=%7bHEIGHT%7d&device_width=%7bWIDTH%7d&device_make=%7bDEVICE_MAKE%7d&vizdartoken=eyJhdWQiOiIyNDMiLCJ3ZnBjaWQiOjQ5NjM3MzA4Mjd9` | dropped |
-| FreeTV Estelar | `vizio-watchfree` | HTTP 400 | `https://api-ott-oly-fv.ottera.tv/loggingmediaurlpassthrough/a.m3u8?version=12&id=23368&partner=vizio_syndication&device_id=%7bADID%7d&us_privacy=%7bUSPRIVACY%7d&lmt=%7bLMT%7d&ifa_type=%7bIFATYPE%7d&app_bundle=%7bAPP_BUNDLE%7d&app_name=%7bAPP_NAME%7d&app_store_url=%7bAPP_STORE_URL%7d&app_domain=%7bDOMAIN%7d&device_height=%7bHEIGHT%7d&device_width=%7bWIDTH%7d&device_make=%7bDEVICE_MAKE%7d&vizdartoken=eyJhdWQiOiIyNDMiLCJ3ZnBjaWQiOjQ3NTEwNjE4MTd9` | dropped |
 | Combat War Channel | `vizio-watchfree` | HTTP 400 | `https://dp86zvvitxks3.cloudfront.net/10901/88885558/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=88885558&ads.xumo_streamId=88885558&ads.channelId=88885558&ads.supply_id=10301&withResolution=true&ads.csid=viziowatchfree_us_totalcontentdigitalcombatwar_ssai&ads.caid=TotalContentDigitalCombatWar&ads._fw_coppa=0&ads._fw_content_category=IAB1-7&ads._fw_content_genre=Entertainment%2cDocumentary%2cGV%2cDO&ads._fw_content_language=en&ads._fw_content_rating=tv-14&ads._fw_h_x_country=US&ads.xumo_contentId=1080&ads.xumo_contentName=CombatWar&ads.xumo_providerId=1080&ads.xumo_providerName=CombatWar&ads.xumo_channelName=CombatWar&ads._fw_content_programmer_brand=TotalContentDigitalCombatWar&ads.xumo_adsystem=mediatailor&ads.tpcl=MIDROLL&ads.channelName=CombatWar&ads.xumo_imdb_genre=&ads.amznslotId=&ads.xumo_platform=viziowatchfree&ads._fw_player_width=%7bWIDTH%7d&ads._fw_player_height=%7bHEIGHT%7d&ads._fw_is_lat=%7bLMT%7d&ads._fw_us_privacy=%7bUSPRIVACY%7d&ads._fw_app_bundle=%7bAPP_BUNDLE%7d&ads._fw_deviceMake=%7bDEVICE_MAKE%7d&ads._fw_device_model=%7bDEVICE_MODEL%7d&ads._fw_devicetype=%7bDEVICE_TYPE%7d&ads.domain=%7bDOMAIN%7d&ads.gpp=%7bGPP%7d&ads.gpp_sid=%7bGPP_SID%7d&ads.appName=%7bAPP_NAME%7d&ads.xumo_ifa=%7bADID%7d&ads.xumo_ifaType=%7bIFATYPE%7d&ads._fw_app_store_url=%7bAPP_STORE_URL%7d&ads.appVersion=%7bAPP_VERSION%7d&ads.vizdartoken=eyJhdWQiOiI5NiIsIndmcGNpZCI6NDAxODU5NjYwM30` | dropped |
 | Cortes de Castilla y León | `tdtchannels` | quarantined: variant HTTP 404 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | `https://directo.ccyl.es/CortesDeLeon/smil:CortesDeLeon.smil/playlist.m3u8?DVR` | dropped |
 | GrowthDay Network | `vizio-watchfree` | HTTP 404 | `https://linear-1130.frequency.stream/dist/vizio/1130/hls/master/playlist.m3u8?ads.did=%7bADID%7d&ads.us_privacy=%7bUSPRIVACY%7d&ads.lmt=%7bLMT%7d&ads.ifa_type=%7bIFATYPE%7d&vizdartoken=eyJhdWQiOiIxNDkiLCJ3ZnBjaWQiOjQ5OTYwNzA2NTl9` | dropped |
 
 ## Recorded triage decisions
 
-- **Stations decided:** 3763 — 21 restored, 3742 dropped
+- **Stations decided:** 3760 — 21 restored, 3739 dropped
 
 Kept in `playlists/checks/link-triage-decisions.json` so an accepted
 drop stays on record across later runs.
@@ -3902,11 +3901,8 @@ drop stays on record across later runs.
 | ATXN1 (1080p) | `iptv-org` | dropped | Dropped after deep re-probe: dns lookup failed; no same-channel replacement in the archive or source copies. |
 | ATXN3 (1080p) | `iptv-org` | dropped | Dropped after deep re-probe: dns lookup failed; no same-channel replacement in the archive or source copies. |
 | ATXN2 (1080p) | `iptv-org` | dropped | Dropped after deep re-probe: dns lookup failed; no same-channel replacement in the archive or source copies. |
-| TSN 1 | `aria-plus` | dropped | Dropped: candidate failed deep probe (RemoteDisconnected). |
-| TSN 2 | `curated-channels` | dropped | Dropped: candidate failed deep probe (RemoteDisconnected). |
-| TSN 4 | `aria-plus` | dropped | Dropped: candidate failed deep probe (RemoteDisconnected). |
 
-## Drop log — channel, dead URL, reason (run 20270101T025939Z-3095)
+## Drop log — channel, dead URL, reason (run 20270101T040409Z-3296)
 
 Every lost station in this run is listed with the dead URL that failed and the reason the checked run recorded. The decision is the ledger entry: `dropped` means no verified working replacement existed in `playlists/sources/` or the archive, so the station is dropped knowingly; `restored` rows are stations whose ledger decision is restored.
 
@@ -3926,13 +3922,14 @@ Every lost station in this run is listed with the dead URL that failed and the r
 | Awapa Sports TV (1080p) [Not 24/7] | https://mgv-awapa.akamaized.net/hls/live/2104282/MGV_CHANNEL15/master.m3u8 | HTTP 400 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Aym Sports TV | https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-63f0c8c6a9c2ebc9d406dda0/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Azteca Deportes Network | https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-6a4af78195c72f33f18ad29f/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| [Basketball] Brooklyn Nets vs. Sacramento Kings 1 (SPRTSBITE) | https://sportsbite.org/selfhost/cdn/s-9da81b141927246c0200.m3u8?cdn=1 | HTTP 410 | open |
-| [Basketball] Brooklyn Nets vs. Sacramento Kings 2 (SPRTSBITE) | https://sportsbite.org/selfhost/cdn/s-aebdbc87a675cf540617.m3u8?cdn=1 | HTTP 410 | open |
+| [Basketball] Brooklyn Nets vs. Sacramento Kings 3 (SPRTSBITE) | https://sportsbite.org/selfhost/cdn/s-aebdbc87a675cf540617.m3u8?cdn=1 | HTTP 410 | open |
 | [Basketball] Los Angeles Lakers vs. New Orleans Pelicans 1 (SPRTSBITE) | https://sportsbite.org/selfhost/cdn/s-6ea23aefe76cf8ed4821.m3u8?cdn=1 | HTTP 410 | open |
 | [Basketball] Los Angeles Lakers vs. New Orleans Pelicans 2 (SPRTSBITE) | https://sportsbite.org/selfhost/cdn/s-5d80292642b5bbe23cd7.m3u8?cdn=1 | HTTP 410 | open |
 | [Basketball] Miami Heat vs. Oklahoma City Thunder 1 (SPRTSBITE) | https://sportsbite.org/selfhost/cdn/s-a189053b48102143096e.m3u8?cdn=1 | HTTP 410 | open |
 | [Basketball] Miami Heat vs. Oklahoma City Thunder 2 (SPRTSBITE) | https://sportsbite.org/selfhost/cdn/s-d13e79bfc91d47fbe766.m3u8?cdn=1 | HTTP 410 | open |
 | [Basketball] New York Knicks vs. Phoenix Suns 1 (SPRTSBITE) | https://sportsbite.org/selfhost/cdn/s-79d141cc1854187aaeb3.m3u8?cdn=1 | HTTP 410 | open |
+| [Basketball] New York Knicks vs. Phoenix Suns 2 (SPRTSBITE) | https://sportsbite.org/selfhost/cdn/s-6ac0b0927db2db690326.m3u8?cdn=1 | HTTP 410 | open |
+| [Basketball] New York Knicks vs. Phoenix Suns 3 (SPRTSBITE) | https://sportsbite.org/selfhost/cdn/s-23c148e6b5cd317d49b3.m3u8?cdn=1 | HTTP 410 | open |
 | beIN Sports USA | https://tvsen6.aynaott.com/beinsportssftjsfhh/index.m3u8 | HTTP 404 | dropped — Dropped: confirmed dead in checked run 20261231T172522Z-3087; no untried replacement candidate in the archive or source copies. |
 | BEK Sports West (720p) | https://cdn3.wowza.com/5/ZWQ1K2NYTmpFbGsr/BEK-WOWZA-1/smil:BEKPRIMEW.smil/playlist.m3u8 | HTTP 421 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | [Boxing] Mafia Boxing Ratiba ya Vitasa (FAWA) | http://193.47.62.41/hls/S777a.m3u8 | HTTP 404 | open |
@@ -3945,58 +3942,58 @@ Every lost station in this run is listed with the dead URL that failed and the r
 | Canal+ Sport 8 SK | http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport8/live_fullhd?offsetSeconds=0 | HTTP 400 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Canal+ Sport SK | http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport/live_fullhd?offsetSeconds=0 | HTTP 400 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | CCTV-16 HD (1080p) | http://74.91.26.218:82/live/cctv16hd.m3u8 | html page, not a stream | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| [CFB] Baylor Bears vs Missouri Tigers \| English (STRMGATE) | https://edge2.candyshop.st/live3/tv401874431/index.m3u8?st=JNfk2MwdfVW7UMMwUbpNcQ&e=1798772407 | HTTP 410 | open |
+| [CFB] Missouri vs Baylor (iSTRMEAST) | https://chatgpt.hereisman.net/playlist/63802/load-playlist | live-event gate: HTTP 404 | open |
 | Combate (1080p) | https://stream.ads.ottera.tv/playlist.m3u8?network_id=960 | HTTP 400 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | DT Play (720p) | https://stmv1.deportetotal.com.bo/demo/demo/playlist.m3u8 | HTTP 404 | open |
 | El-Heddaf TV (1080p) | https://live.elheddaftv.com:8081/elheddaftv/index.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Fox Sports 501 | https://iptv.andrew999uk.com/ts/USER1/kqgkhy0k2det/2450001.ts | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Fox Sports 502 | https://iptv.andrew999uk.com/ts/USER1/kqgkhy0k2det/2460001.ts | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Fox Sports HD | http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1552.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Sony One Serie da Ridere | https://jmp2.uk/stvp-IT3000035B | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Sony One Film d’azione | https://jmp2.uk/stvp-IT300004KM | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Sony One Film divertenti | https://jmp2.uk/stvp-IT300005J9 | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | GFN Football TV | https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-67c247c345ae99120c071586/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | GFN Football TV | https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-67c247c345ae99120c071586/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Golf Channel (United States) (576p) | https://tvsen6.aynaott.com/golfchannel/index.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Sony One Gli imperdibili | https://jmp2.uk/stvp-IT300006W3 | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| [hockey] Czechia vs. Canada 1 (SPRTSBITE) | https://sportsbite.org/selfhost/cdn/s-eb841aa3ec9699dbc772.m3u8?cdn=1 | HTTP 410 | open |
-| [hockey] Czechia vs. Canada 2 (SPRTSBITE) | https://sportsbite.org/selfhost/cdn/s-6ba3421706630ed5a387.m3u8?cdn=1 | HTTP 410 | open |
+| [hockey] United States vs. Sweden 1 (SPRTSBITE) | https://sportsbite.org/selfhost/cdn/s-5a1ffe46aeb1ff627381.m3u8?cdn=1 | HTTP 410 | open |
+| [hockey] United States vs. Sweden 2 (SPRTSBITE) | https://sportsbite.org/selfhost/cdn/s-282e68961e9fb74d950f.m3u8?cdn=1 | HTTP 410 | open |
+| [Hockey World Cup U20] Czech Republic U20 vs Canada U20 1 (FAWA) | http://193.47.62.59/hls/OPPPAAAA.m3u8 | HTTP 404 | open |
 | [Hockey World Cup U20] Finland U20 vs Slovakia U20 1 (FAWA) | http://193.47.62.55/hls/5UUU.m3u8 | HTTP 404 | open |
-| [Ice Hockey] Colorado Avalanche vs. Utah Mammoth 1 (SPRTSBITE) | https://sportsbite.org/selfhost/cdn/s-a7b271ed9bd20aafb348.m3u8?cdn=1 | HTTP 410 | open |
-| [Ice Hockey] Colorado Avalanche vs. Utah Mammoth 2 (SPRTSBITE) | https://sportsbite.org/selfhost/cdn/s-90c90c154a84b27be1be.m3u8?cdn=1 | HTTP 410 | open |
+| [Hockey World Cup U20] USA U20 vs Sweden U20 1 (FAWA) | http://193.47.62.44/hls/OPPPAAAAA.m3u8 | live-event gate: HTTP 404 | open |
 | [Ice Hockey] New York Rangers vs. Dallas Stars 1 (SPRTSBITE) | https://sportsbite.org/selfhost/cdn/s-7f530d757ea9747bf349.m3u8?cdn=1 | HTTP 410 | open |
+| [Ice Hockey] New York Rangers vs. Dallas Stars 2 (SPRTSBITE) | https://sportsbite.org/selfhost/cdn/s-3d7d34c7a86ed129d0fa.m3u8?cdn=1 | HTTP 410 | open |
 | [Ice Hockey] Winnipeg Jets vs. Calgary Flames 1 (SPRTSBITE) | https://sportsbite.org/selfhost/cdn/s-46cb8dc9bfdc21ca2207.m3u8?cdn=1 | HTTP 410 | open |
+| [Ice Hockey] Winnipeg Jets vs. Calgary Flames 2 (SPRTSBITE) | https://sportsbite.org/selfhost/cdn/s-34268750fefed80b7f94.m3u8?cdn=1 | HTTP 410 | open |
 | Int. Table Soccer Federation | https://stream.ads.ottera.tv/playlist.m3u8?network_id=7333 | HTTP 400 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | JOJ Šport | https://sktv.mxnticek.eu/new/stream.php?ch=JOJ+%C5%A0port | HTTP 404 | dropped — Dropped: candidate failed deep probe (HTTP 404). |
 | Kozoom TV (1080p) | https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/fdd6f243-f971-4a1a-9510-97ac01d6b37f/manifest.m3u8 | quarantined: variant HTTP 404 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | M-Net Sport (720p) | http://ares.mnet.mk/hls/mnet-sport.m3u8 | html page, not a stream | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Marquee Sports Network (576p) | https://tvsen6.aynaott.com/MarqueeSportsNetwork/index.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Meridiano TV (576p) | http://181.78.8.199:8000/play/a0fr/index.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| NBA AntenaPlay (576p) | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8 | HTTP 404 | open |
-| [NBA Basketball] Minnesota Timberwolves vs Denver Nuggets 1 (FAWA) | http://193.47.62.41/hls/SBBBAAA.m3u8 | HTTP 404 | open |
-| [NBA] Los Angeles Lakers vs New Orleans Pelicans (MP66) | https://node-8bba18be.mlb9.com/6b376b17.3ecb80a6i5c3b601d.20dec.aad01606/free.live.nba/master.m3u8 | live-event gate: offline (html page, not a stream) | open |
-| [NBA] Miami Heat vs Oklahoma City Thunder (MP66) | https://node-8bba18be.mlb9.com/6b376b17.dd419d56i5c3b601d.20dfa.348d17aa/free.live.nba/master.m3u8 | live-event gate: offline (html page, not a stream) | open |
+| [NBA Basketball] New Orleans Pelicans vs Los Angeles Lakers 1 (FAWA) | http://193.47.62.59/hls/OPPPAAA.m3u8 | live-event gate: HTTP 404 | open |
+| [NBA Basketball] New Orleans Pelicans vs Los Angeles Lakers 2 (FAWA) | https://live-ng.kinescopecdn.net/fd34effa-a798-4943-861e-631b6c241e3d/master.m3u8 | live-event gate: HTTP 404 | open |
+| [NBA Basketball] Oklahoma City Thunder vs Miami Heat 1 (FAWA) | http://193.47.62.44/hls/OPPPAA.m3u8 | live-event gate: HTTP 404 | open |
+| [NBA Basketball] Sacramento Kings vs Brooklyn Nets 1 (FAWA) | http://193.47.62.41/hls/OPPP.m3u8 | live-event gate: HTTP 404 | open |
+| [NBA] Brooklyn Nets vs Sacramento Kings \| English (STRMGATE) | https://candyshop.st/live3/tv401910231/index.m3u8?st=Qwh_510mcsUs2XkE03nSUw&e=1798777806 | HTTP 404 | open |
+| [NBA] Los Angeles Lakers vs New Orleans Pelicans (MP66) | https://node-8bba18be.mlb9.com/6b376b17.3ecb80a6i5c3b601d.20dec.aad01606/free.live.nba/master.m3u8 | HTTP 404 | open |
+| [NBA] Miami Heat vs Oklahoma City Thunder (MP66) | https://node-8bba18be.mlb9.com/6b376b17.dd419d56i5c3b601d.20dfa.348d17aa/free.live.nba/master.m3u8 | HTTP 404 | open |
+| [NBA] New Orleans Pelicans vs Los Angeles Lakers (iSTRMEAST) | https://chatgpt.hereisman.net/playlist/63809/load-playlist | HTTP 404 | open |
 | [NBA] New York Knicks vs Phoenix Suns (MP66) | https://node-8bba18be.mlb9.com/6b377925.6dfaa229i5c3b601d.20e12.e661b682/free.live.nba/master.m3u8 | live-event gate: offline (html page, not a stream) | open |
-| [NBA] Sacramento Kings vs Brooklyn Nets (iSTRMEAST) | https://chatgpt.hereisman.net/playlist/63795/load-playlist | HTTP 404 | open |
+| [NBA] Oklahoma City Thunder vs Miami Heat (iSTRMEAST) | https://chatgpt.hereisman.net/playlist/63808/load-playlist | HTTP 404 | open |
+| [NCAA American Football] Missouri vs Baylor (FAWA) | http://193.47.62.59/hls/J888.m3u8 | live-event gate: HTTP 404 | open |
 | [NCAA Men] Butler vs UConn (iSTRMEAST) | https://chatgpt.hereisman.net/playlist/63801/load-playlist | HTTP 404 | open |
-| [NCAA Men] FL Atlantic vs Charlotte (iSTRMEAST) | https://chatgpt.hereisman.net/playlist/63792/load-playlist | HTTP 404 | open |
-| [NCAA Men] Gonzaga vs Cornell (iSTRMEAST) | https://chatgpt.hereisman.net/playlist/63804/load-playlist | live-event gate: HTTP 404 | open |
-| [NCAA Men] Kennesaw St. vs W. Kentucky (iSTRMEAST) | https://chatgpt.hereisman.net/playlist/63796/load-playlist | HTTP 404 | open |
+| [NCAA Men] Gonzaga vs Cornell (iSTRMEAST) | https://chatgpt.hereisman.net/playlist/63804/load-playlist | HTTP 404 | open |
+| [NCAA Men] Wichita State vs North Texas (iSTRMEAST) | https://chatgpt.hereisman.net/playlist/63803/load-playlist | HTTP 404 | open |
+| [NCAA Women] Ole Miss Rebels vs Oklahoma Sooners (iSTRMEAST) | https://chatgpt.hereisman.net/playlist/63805/load-playlist | HTTP 404 | open |
 | [NCAA Women] South Carolina Gamecocks vs Alabama Crimson Tide (iSTRMEAST) | https://chatgpt.hereisman.net/playlist/63800/load-playlist | HTTP 404 | open |
-| [NCAA Women] Syracuse Orange vs North Carolina Tar Heels (iSTRMEAST) | https://chatgpt.hereisman.net/playlist/63793/load-playlist | HTTP 404 | open |
-| [NCAA Women] Virginia Cavaliers vs Duke Blue Devils (iSTRMEAST) | https://chatgpt.hereisman.net/playlist/63806/load-playlist | live-event gate: HTTP 404 | open |
-| [NFL] Baltimore Ravens vs Cincinnati Bengals (MP66) | https://node-e4c190ee.4587.website/6b37721e.16367569i5c3b601d.1fc8c.622c204b/free.live.nfl/master.m3u8 | live-event gate: offline (html page, not a stream) | open |
+| [NCAA Women] Vanderbilt Commodores vs Arkansas Razorbacks (iSTRMEAST) | https://chatgpt.hereisman.net/playlist/63813/load-playlist | live-event gate: HTTP 404 | open |
+| [NCAA Women] Virginia Cavaliers vs Duke Blue Devils (iSTRMEAST) | https://chatgpt.hereisman.net/playlist/63806/load-playlist | HTTP 404 | open |
 | NFL Channel | https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-69f4f6c2647c1d14cc38677b/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | NFL Channel | https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-69f4f6c2647c1d14cc38677b/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | NFL Channel | https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-69f4f6c2647c1d14cc38677b/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| [NFL] Cincinnati Bengals vs Baltimore Ravens (iSTRMEAST) | https://chatgpt.hereisman.net/playlist/63797/load-playlist | live-event gate: HTTP 404 | open |
-| [NHL] Colorado Avalanche vs Utah Mammoth (MP66) | https://node-f812d9ee.4587.website/6b374ef7.d9bd9b1ci5c3b601d.217da.2b700059/free.live.sportsnet/master.m3u8 | live-event gate: offline (html page, not a stream) | open |
+| [NFL] Cincinnati Bengals vs Baltimore Ravens (iSTRMEAST) | https://chatgpt.hereisman.net/playlist/63797/load-playlist | live-event gate: retired dead event URL | open |
+| [NHL] Calgary Flames vs Winnipeg Jets (iSTRMEAST) | https://chatgpt.hereisman.net/playlist/63807/load-playlist | HTTP 404 | open |
+| [NHL] Colorado Avalanche vs Utah Mammoth \| English (STRMGATE) | https://edge3.candyshop.st/live3/tv401891812/index.m3u8?st=KIlP8_Z7o_hbELs_xrfLbQ&e=1798777807 | HTTP 404 | open |
 | [NHL] New York Rangers vs Dallas Stars (MP66) | https://node-bc3f5edb.mlb9.com/6b37802d.bd105591i5c3b601d.21a59.71d32ef2/free.live.sportsnet/master.m3u8 | live-event gate: offline (html page, not a stream) | open |
-| [NHL] Utah Mammoth vs Colorado Avalanche (iSTRMEAST) | https://chatgpt.hereisman.net/playlist/63794/load-playlist | HTTP 404 | open |
 | [NHL] Winnipeg Jets vs Calgary Flames (MP66) | https://node-025d151e.mlb9.com/6b37721e.6561fac0i5c3b601d.21a58.3f366e9d/free.live.sportsnet/master.m3u8 | live-event gate: offline (html page, not a stream) | open |
-| Un medico in famiglia | https://jmp2.uk/stvp-IT4000061Q | quarantined: playlist only, HTTP 400 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| LBA Classics | https://jmp2.uk/stvp-IT4000089R | quarantined: playlist only, HTTP 400 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Studio Uno | https://jmp2.uk/stvp-IT700005C9 | quarantined: playlist only, HTTP 400 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| [Professional Women's Hockey League] Minnesota Frost vs Hamilton Havoc (iSTRMEAST) | https://chatgpt.hereisman.net/playlist/63811/load-playlist | HTTP 404 | open |
 | RDS | http://dsaiiiilllliillsad.cdnip.online:8080/14022026/KioAAlYHfn/44251?play_token=uMMek8nQxo | HTTP 404 | open |
 | RDS 2 | http://dsaiiiilllliillsad.cdnip.online:8080/14022026/KioAAlYHfn/44250?play_token=uC6cE8tyDi | HTTP 404 | open |
 | RUSH Sports (Any Caribbean Country) | http://1tv41.icu:8080/5ZCJFs/416986/100043 | HTTP 444 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
@@ -4015,11 +4012,10 @@ Every lost station in this run is listed with the dead URL that failed and the r
 | Sportitalia 24 (720p) [Geo-blocked] | https://di-yx2saj20.vo.lswcdn.net/sportitalia/smil:silive24.smil/playlist.m3u8 | HTTP 404 | open |
 | Sportitalia Motori (720p) [Geo-blocked] | https://di-yx2saj20.vo.lswcdn.net/sportitalia/smil:simotori.smil/playlist.m3u8 | HTTP 404 | open |
 | Sportsnet New York | http://212.102.60.231/SNY/index.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| A tu per tu | https://jmp2.uk/stvp-IT900013AJ | quarantined: playlist only, HTTP 400 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Tour Spot TV (1280p) [Not 24/7] | https://fox.hostlagarto.com:8081/toursporttv/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| TSN 1 | http://cdn98.com:80/play/live.php?mac=00%3A1A%3A79%3A10%3AA8%3AB5&stream=904216&extension=ts&play_token=zBlQXQfAjm | HTTP 458 | dropped — Dropped: candidate failed deep probe (RemoteDisconnected). |
-| TSN 2 | http://cdn98.com:80/play/live.php?mac=00%3A1A%3A79%3A10%3AA8%3AB5&stream=904215&extension=ts&play_token=gy7HJAWzS5 | HTTP 458 | dropped — Dropped: candidate failed deep probe (RemoteDisconnected). |
-| TSN 4 | http://cdn98.com:80/play/live.php?mac=00%3A1A%3A79%3A10%3AA8%3AB5&stream=904213&extension=ts&play_token=OtLoL0OS6R | HTTP 458 | dropped — Dropped: candidate failed deep probe (RemoteDisconnected). |
+| TSN 1 | http://cdn98.com:80/play/live.php?mac=00%3A1A%3A79%3A10%3AA8%3AB5&stream=904216&extension=ts&play_token=zBlQXQfAjm | HTTP 458 | dropped — Dropped: candidate failed deep probe (HTTP 458). |
+| TSN 2 | http://cdn98.com:80/play/live.php?mac=00%3A1A%3A79%3A10%3AA8%3AB5&stream=904215&extension=ts&play_token=gy7HJAWzS5 | HTTP 458 | dropped — Dropped: candidate failed deep probe (HTTP 458). |
+| TSN 4 | http://cdn98.com:80/play/live.php?mac=00%3A1A%3A79%3A10%3AA8%3AB5&stream=904213&extension=ts&play_token=OtLoL0OS6R | HTTP 458 | dropped — Dropped: candidate failed deep probe (HTTP 458). |
 | TSN Tele Sondrio News | https://189790-castr.akamaized.net/633d685a281cd401ae82c2f7/live_bc04bf70449f11ed80952100db9e5fd9/tracks-v1a1/rewind-3600.m3u8 | HTTP 404 | open |
 | TUDN (Mexico) (1080p) | https://streaming.alwaysdata.net/tudn.php | html page, not a stream | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | TV2 Sport | http://212.10.107.47:9981/stream/channelid/135047497?profile=pass | HTTP 400 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
@@ -4030,13 +4026,14 @@ Every lost station in this run is listed with the dead URL that failed and the r
 | Volleyball (1080p) | https://fonbet.mediacdn.ru/live/volleyball/playlist.m3u8 | quarantined: empty HLS playlist (failed the deep check 2x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | VTV Plus (1080p) | http://186.33.57.100:8000/play/a1st/index.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Willow (720p) | https://tvsen5.aynaott.com/willowhd/index.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| [World Junior Ice Hockey Championships] Czechia U20 vs Canada U20 (iSTRMEAST) | https://chatgpt.hereisman.net/playlist/63780/load-playlist | HTTP 404 | open |
+| [World Junior Ice Hockey Championships] USA U20 vs Sweden U20 (iSTRMEAST) | https://chatgpt.hereisman.net/playlist/63812/load-playlist | live-event gate: HTTP 404 | open |
 | YES | https://customer-ujex1meek7koqd9x.cloudflarestream.com/4f0b316cdb0fbb7f8ca93860ed11d38b/manifest/video.m3u8 | empty response | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Project Runway | https://jmp2.uk/stvp-NO500005JI | HTTP 404 | open |
 | BamBarBia.TV (720p) [Not 24/7] | http://cdn1.live-tv.od.ua:8081/bbb/bbbtv-abr/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | BBC Lifestyle | https://liveovh010.cda.pl/zkr7GNESGht4_0Wk12c78A/17538736/2782059/enc114/bbclifestylehdraw/bbclifestylehdraw.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Biznet Adventure (1080p) | http://livestream.biznetvideo.net/biznet_adventure/smil:adventure.smil/playlist.m3u8 | html page, not a stream | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Biznet Lifestyle (1080p) | http://livestream.biznetvideo.net/biznet_lifestyle/smil:lifestyle.smil/index.m3u8 | html page, not a stream | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| DeAPlaneta Kids | https://jmp2.uk/stvp-ITBD3200007SZ | quarantined: playlist only, HTTP 400 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| CEACOM TV (1080p) [Not 24/7] | https://eu1.servers10.com:8081/ceacom/index.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Cooking Panda | https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-5f07e9fdf313eb0041bbecda/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Cooking Panda | https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-5f07e9fdf313eb0041bbecda/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Cooking Panda | https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-5f07e9fdf313eb0041bbecda/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
@@ -4114,6 +4111,7 @@ Every lost station in this run is listed with the dead URL that failed and the r
 | Blue Sky | https://www.youtube.com/channel/UCBuEruzW_f-Qpj_sABmuYSg/live | html page, not a stream | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | BTV Chattogram | https://tvsen6.aynaott.com/TjGR1cgnhxfhxfgnfgnj/index.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Budakalász Ⓨ | https://www.youtube.com/tvbudakalasz/live | html page, not a stream | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Buen Viaje | https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-666e1624d91d13cb4c8cbb67/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Bulsho TV Ⓨ | https://www.youtube.com/@Bulshotv/live | html page, not a stream | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | C5N Ⓨ | https://www.youtube.com/c/c5n/live | html page, not a stream | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | CalaAction (Any Caribbean Country) | https://biptv.s.gy/calaaction | HTTP 407 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
@@ -4129,7 +4127,6 @@ Every lost station in this run is listed with the dead URL that failed and the r
 | Canal Once Plus (720p) | https://5e50264bd6766.streamlock.net/canal11ury/videocanal11ury/playlist.m3u8 | HTTP 404 | open |
 | Canal Vive | https://tr.live.clarovtrcdn.vtrplay.com/vivehdchi/vxfmt=dp/playlist.m3u8?device_profile=STB_HLS_VCAS_LIVE_HD | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Capital TV HD (1080p) | https://streaming.tvnepal.com:19360/capitaltv/capitaltv.m3u8 | quarantined: playlist only, HTTP 404 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Casma TV (1080p) | https://micanal.ovh/livestreams/349.MH2YEGDCHBVR.m3u8 | HTTP 404 | open |
 | Castrovillari Tv | http://msh0062.stream.seeweb.it/live/flv:stream00.sdp/playlist.m3u8 | HTTP 404 | open |
 | Catatumbo TV (406p) | https://cloud.fastchannel.es/manifiest/hls/prog9/catatumbotv.m3u8 | quarantined: HTTP 404 (failed the deep check 2x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Channel S UK | https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/chsukoff.stream/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
@@ -4160,8 +4157,9 @@ Every lost station in this run is listed with the dead URL that failed and the r
 | CTV (中視) Ⓨ | https://www.youtube.com/c/twctvnews/live | html page, not a stream | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Curro Jimenez | https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-66840707cd6f1d3940941153/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | CVM (Jamaica) | http://1tv41.icu:8080/5ZCJFs/416986/66371 | HTTP 444 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Dajto | https://sktv.mxnticek.eu/new/stream.php?ch=Dajto | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Dajto | https://sktv.mxnticek.eu/new/stream.php?ch=Dajto | html page, not a stream | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Decima TV (720p) | https://unlimited2-cl-isp.dps.live/decimatv/decimatv.smil/playlist.m3u8 | quarantined: HTTP 404 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Delta Tv | http://hbbtv-server.zivoli.it:8080/hls/deltatv/deltatv/index.m3u8 | HTTP 404 | open |
 | Deportes13 Ⓖ | https://redirector.rudo.video/hls-video/ey6283je82983je9823je8jowowiekldk9838274/13d/13d.smil/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | DeporTV | https://5fb24b460df87.streamlock.net/live-cont.ar/deportv/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | DION | https://www.youtube.com/@diontileorash/live | html page, not a stream | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
@@ -4169,6 +4167,7 @@ Every lost station in this run is listed with the dead URL that failed and the r
 | dk4 | http://212.10.107.47:9981/stream/channelid/1254619829?profile=pass | HTTP 400 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | dlaCiebie.tv (1080p) | https://6034e09794f07.streamlock.net/tv/dlaCiebieTv/playlist.m3u8 | HTTP 404 | dropped — Dropped: confirmed dead in checked run 20261231T172522Z-3087; no untried replacement candidate in the archive or source copies. |
 | Doma | https://sktv.mxnticek.eu/new/stream.php?ch=Doma | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| douyu19 | http://epg.112114.xyz/douyu/747764 | html page, not a stream | open |
 | DR 2 | http://212.10.107.47:9981/stream/channelid/20794524?profile=pass | HTTP 400 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | DR Ramasjang | http://212.10.107.47:9981/stream/channelid/1571785928?profile=pass | HTTP 400 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Duta TV (360p) [Not 24/7] | https://dutatv.siar.us/dutatv/live/playlist.m3u8 | quarantined: HTTP 404 (failed the deep check 2x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
@@ -4182,6 +4181,7 @@ Every lost station in this run is listed with the dead URL that failed and the r
 | ENA | http://43.164.132.11/kakaotv/get_channel.php?channel=ena | HTTP 302 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Encuentro Ⓨ Ⓖ | https://www.youtube.com/user/encuentro/live | html page, not a stream | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Entella Tv | https://5f22d76e220e1.streamlock.net:443/EntellaTV/EntellaTV/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Enterate RD (1080p) [Not 24/7] | https://5790d294af2dc.streamlock.net/enteraterd/enteraterd/playlist.m3u8 | HTTP 404 | open |
 | ErdélyTV Ⓨ | https://www.youtube.com/channel/UCS5t4xWMT6lIZ9tcPROUd5A/live | html page, not a stream | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | ERi-TV 1 (576p) | https://jmc-live.ercdn.net/eritreatv/eritreatv.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | ERT 2 Ⓖ | https://ert-live.siliconweb.com/bpk-tv/ERT2/default/index.mpd | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
@@ -4197,14 +4197,10 @@ Every lost station in this run is listed with the dead URL that failed and the r
 | FreeTV Clásico | https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-691d582984325d49bfa06ab2/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Frikanalen (720p) | https://frikanalen.no/stream/index.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | FUEL TV | https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-6a951958f534d4312a699c27/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| FUEL TV | https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-62ffc5cfa6cad6f2991745c2/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | FUEL TV | https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-62ffc5cfa6cad6f2991745c2/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Futura | http://168.197.104.22/FUTURA/index.m3u8 | HTTP 400 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | FX | https://tvh.cyn.cz/stream/channelid/560930701?profile=pass | HTTP 400 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Galmudug TV Ⓨ | https://www.youtube.com/channel/UCaEZkCJVKUoQNK42y-bC2Uw/live | html page, not a stream | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Galxy TV | https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-621672e42c2627c068e73ad8/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Galxy TV | https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-621672e42c2627c068e73ad8/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Galxy TV | https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-621672e42c2627c068e73ad8/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Garuda TV (1080p) | https://hgmtv.com:19360/garudatvlivestreaming/garudatvlivestreaming.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Gata Salvaje | https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-67c24d5a45ae99120c07158c/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Gata Salvaje | https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-67c24d5a45ae99120c07158c/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
@@ -4232,6 +4228,7 @@ Every lost station in this run is listed with the dead URL that failed and the r
 | IRIB Isfahan | https://lenz.splus.ir/PLTV/88888888/224/3221226652/1.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | IRIB Kerman | https://lenz.splus.ir/PLTV/88888888/224/3221226856/1.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | IRIB Kurdistan | https://lenz.splus.ir/PLTV/88888888/224/3221226647/1.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| IRIB Namayesh | https://lenz.splus.ir/PLTV/88888888/224/3221226148/1.m3u8 | HTTP 404 | dropped — Dropped: candidate failed deep probe (playlist only, HTTP 403). |
 | IRIB Nasim | https://lenz.splus.ir/PLTV/88888888/224/3221226653/1.m3u8 | HTTP 404 | dropped — Dropped: candidate failed deep probe (playlist only, HTTP 403). |
 | IRIB Ofogh | https://lenz.splus.ir/PLTV/88888888/224/3221226143/1.m3u8 | HTTP 404 | dropped — Dropped: candidate failed deep probe (playlist only, HTTP 403). |
 | IRIB Sahand | https://lenz.splus.ir/PLTV/88888888/224/3221226423/1.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
@@ -4246,13 +4243,21 @@ Every lost station in this run is listed with the dead URL that failed and the r
 | Italia 7 | https://5f11919dca3bd.streamlock.net/italia7/italia7/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Italia 8 Prestige | https://5f22d76e220e1.streamlock.net/italia8prestige/italia8prestige/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Italia Channel | https://stream1.aswifi.it/italiachannel/stream/index.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| JAIL | https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-6ab56966177d989ab41dfd51/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| JAIL | https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-6ab56313177d989ab41dfd3b/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| JAIL | https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-6ab5681e177d989ab41dfd4d/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| JAIL en Español | https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-6ab3fcd55364aa2377195429/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | JBN TV | https://viewhn.com/jbn_live/enlace/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| JDS.TV | https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-6a2325c47928efd63cf15995/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | JNN (Jamaica) | http://1tv41.icu:8080/5ZCJFs/416986/99566 | HTTP 444 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | JOJ | https://sktv.mxnticek.eu/new/stream.php?ch=JOJ | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | JOJ 24 | https://sktv.mxnticek.eu/new/stream.php?ch=JOJ+24 | html page, not a stream | dropped — Dropped: candidate failed deep probe (html page, not a stream). |
 | JOJ Family | http://tvh.cyn.cz/stream/channelid/1693764695?profile=pass | HTTP 400 | dropped — Dropped: candidate failed deep probe (HTTP 404). |
-| JOJ Plus | https://sktv.mxnticek.eu/new/stream.php?ch=JOJ+Plus | html page, not a stream | dropped — Dropped: candidate failed deep probe (HTTP 404). |
+| JOJ Plus | https://sktv.mxnticek.eu/new/stream.php?ch=JOJ+Plus | HTTP 404 | dropped — Dropped: candidate failed deep probe (HTTP 404). |
 | Jojko | https://sktv.mxnticek.eu/new/stream.php?ch=Jojko | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Journy | https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-60a9d105d162b9002d05a60c/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Journy | https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-60a9d105d162b9002d05a60c/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Journy | https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-60a9d105d162b9002d05a60c/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Kaback TV (1080p) | https://broadlio.com/hls/tv/kaback-tv.m3u8 | HTTP 404 | dropped — Dropped: confirmed dead in checked run 20261231T172522Z-3087; no untried replacement candidate in the archive or source copies. |
 | Kalu TV (1080p) | https://tv.kaludecolombia.com/memfs/d71c0104-4752-4690-bdbf-19aa849da6c4.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Kanal 10 Norge Ⓨ | https://www.youtube.com/c/Kanal10Norge/live | html page, not a stream | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
@@ -4276,14 +4281,21 @@ Every lost station in this run is listed with the dead URL that failed and the r
 | Latina Televisión | http://45.173.72.12:8002/LATINA/index.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Laura Dave Media TV (720p) | https://streaming.lauradavemedia.com/ldm/index.m3u8 | quarantined: playlist only, HTTP 404 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Lepanto TV (1080p) | https://fr.crystalweb.net:1936/lepantotv/lepantotv/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Life Down Under | https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-67c2496d45ae99120c071588/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Life Down Under | https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-67c2496d45ae99120c071588/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Life Down Under | https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-67c2496d45ae99120c071588/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Limon TV (1080p) [Not 24/7] | http://k4.usastreams.com/limontv1/limontv1/playlist.m3u8 | HTTP 404 | open |
 | LN+ Ⓨ | https://www.youtube.com/c/LaNacionMas/live | html page, not a stream | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Lokal-TV Uddevalla / Fyrbodal-TV Ⓨ | https://www.youtube.com/@LtvuSeTube/live | html page, not a stream | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Los asesinatos de Midsomer | https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-67f82cc411e2a0ebf4b022d8/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Love in Venice | https://59d7d6f47d7fc.streamlock.net/loveinvenice/loveinvenice.stream/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Lucania Tv | https://cdn15.streamshow.it/cloud-lucaniatv/lucaniatv/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | M-Net | https://m3ufilter.media4u.top/live/media4u/media4u/1765.ts | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | M»Net Info | http://ares.mnet.mk/hls/mnet-info.m3u8 | html page, not a stream | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Ma Sorcière Bien-Aimée | https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-6adf9051cb8d426c748aed35/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Mad Ⓨ | https://www.youtube.com/c/madtvgreece/live | html page, not a stream | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| MagellanTV Wildest | https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-636abc6d4cbc0319a0bd49c0/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Maniel TV (720p) [Not 24/7] | https://5790d294af2dc.streamlock.net/manieltv/manieltv/playlist.m3u8 | HTTP 404 | open |
 | Markíza International | http://tvh.cyn.cz/stream/channelid/1250511667?profile=pass | HTTP 400 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Markíza TN Live | https://sktv.mxnticek.eu/new/stream.php?ch=Mark%C3%ADza+TN+Live | HTTP 404 | dropped — Dropped: candidate failed deep probe (HTTP 404). |
 | Masha and the Bear | https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-69a529f77c245b3390e8a4de/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
@@ -4309,7 +4321,6 @@ Every lost station in this run is listed with the dead URL that failed and the r
 | Mutant X | https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-656237c55dbccec83a87b649/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Muz TV Ⓨ | https://www.youtube.com/channel/UCgHYcHd2SuX0ees5q0OWicQ/live | html page, not a stream | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | MVM NoticiasⓈ | http://dcunilive21-lh.akamaihd.net/i/dclive_1@59479/index_1_av-p.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Nelonen | https://live-fi.tvkaista.net/nelonen/live.m3u8?hd=true | HTTP 404 | open |
 | NewsWorld | https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-66bfb2e6144c201b8b61c10f/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | NewsWorld | https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-66bfb2e6144c201b8b61c10f/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | NewsWorld | https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-66bfb2e6144c201b8b61c10f/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
@@ -4325,10 +4336,10 @@ Every lost station in this run is listed with the dead URL that failed and the r
 | Öppna Kanalen Skövde | https://edg01-prd-de-ixn.solidtango.com/edge/_c6697zkv_/c6697zkv/manifest.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Ora Tv | https://5db313b643fd8.streamlock.net/OraTv/OraTv/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Oviedo TV | https://video.wilohosting.com:19360/oviedotv/oviedotv.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Ozdi Varosi TV (720p) [Not 24/7] | http://stream.nmih.hu:7980/live.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Pakapaka Ⓨ Ⓖ | https://www.youtube.com/user/CanalPakapaka/live | html page, not a stream | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Palestinian Satellite Channel | http://149.100.11.252:8000/play/a012/index.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Parlamenti közvetítés | https://plenaris.parlament.hu:446/edgelive/smil:mkogyplen.smil/playlist.m3u8 | quarantined: variant HTTP 404 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Peravia Vision (480p) [Geo-blocked] | https://ss2.tvrdomi.com:1936/peraviavision/peraviavision/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Pitufo TV | https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-639ba57d3f4612cc150a5723/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Platos Sucios | https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-68645c1f1a2f321847ec0391/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Platos Sucios | https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-68645c1f1a2f321847ec0391/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
@@ -4355,6 +4366,7 @@ Every lost station in this run is listed with the dead URL that failed and the r
 | RCN Noticias | https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-67e6979de1de65be88aeb39f/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | RDE Tv | https://rst2.saiuzwebnetwork.it:8081/rdetrieste/index.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Real TV Ⓨ | https://www.youtube.com/channel/UCjpoTfA8TXO6QfAWiAB67eA/live | html page, not a stream | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Red Uno (Santa Cruz) | https://tv.centaurychile.com/interactiva/streams/KIgB6QvZ0L8XaSLd3211668845221245.m3u8 | HTTP 404 | open |
 | Rejo TV Ⓨ | https://www.youtube.com/channel/UCf_ntY4qKz0jFV2dRTWselQ/live | html page, not a stream | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Rete Veneta | http://wms.shared.streamshow.it/reteveneta/reteveneta/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | RETV (Jamaica) | http://1tv41.icu:8080/5ZCJFs/416986/21094 | HTTP 444 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
@@ -4366,18 +4378,10 @@ Every lost station in this run is listed with the dead URL that failed and the r
 | RTL TVI | https://tvi-live-hls.akamaized.net/hls/live/2038650/TVI-Live-HLS/master.m3u8 | HTTP 400 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | RTRS TV (576p) [Not 24/7] | https://uzivo.rtrs.tv/tv/live/index.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | RTVA | https://github.com/aria-channel-unavailable-final.mp4 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Runtime Ana y los 7 | https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-66841fb8702b9db9f817725a/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Runtime Comedia | https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-66843849a017b7e51aeb28d7/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Runtime Crimen | https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-66840a26cd6f1d3940941155/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Runtime Familia | https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-66843672a017b7e51aeb28d5/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Runtime Familia | https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-66840486cd6f1d3940941151/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Runtime Romance | https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-66842f38cd6f1d394094115d/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Rustavi 2 | http://nue01-edge01.itdc.ge/rustavi2hqnew/mpegts | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Sahan TV Ⓨ | https://www.youtube.com/channel/UCGn3y_geehf1ZgAlwtbNt2w/live | html page, not a stream | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Sakuranbo TV (1080i) | https://tv-stream-test.daydreamer-json.cc/stream/bd2dd29080c36c9b01338d329156febe/master.m3u8 | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Samiaki TV (540p) [Not 24/7] | http://live.cast-control.eu:1935/samiaki/samiaki/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Sangre Fría | https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-66842aa2cd6f1d3940941159/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Sangre Fría | https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-66842aa2cd6f1d3940941159/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | SAT.1 | http://90.183.52.46:4000/play/a03g/index.m3u8 | HTTP 404 | dropped — Dropped: confirmed dead in checked run 20261231T172522Z-3087; no untried replacement candidate in the archive or source copies. |
 | SBT | http://190.83.85.68/sbt/index.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | SCHLAGER DELUXE | https://sdn-global-live-streaming-packager-cache.3qsdn.com/26658/26658_264_live.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
@@ -4385,32 +4389,23 @@ Every lost station in this run is listed with the dead URL that failed and the r
 | See | http://212.10.107.47:9981/stream/channelid/1443435740?profile=pass | HTTP 400 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Sesta Rete | https://stream10.xdevel.com/video0s977089-1792/stream/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Shabelle TV Ⓨ | https://www.youtube.com/channel/UCXSorfoPFZbMraJP4XCtDQw/live | html page, not a stream | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Shark Tank | https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-6922366b50fe592fd6d5b7ec/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Show Plus | https://glb.bozztv.com/glb/ssh101/showplus/index.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | SIC | https://production-fast-sic.content.okast.tv/fa2e8c4385712f9aa54bbe52b1bd9b6b/channels/d9070446-8448-455e-8075-773b1ba12562/fc831b20-f252-4e7d-8cc5-2d05f4d43c1c/media_.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Sicilia Tv | https://stream9.xdevel.com/video0s976441-1226/stream/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Siglo XXI TV (720p) | https://edge.enhdtv.com/sigloxxi/index.m3u8 | quarantined: HTTP 404 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Sjonvarp Simans | https://m3ufilter.media4u.top/live/media4u/media4u/25229.ts | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| SKWAD | https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-5f12332eeca6a20040b328e5/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| SKWAD | https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-5f12332eeca6a20040b328e5/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| SKWAD | https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-5f12332eeca6a20040b328e5/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Šlágr Muzika Ⓢ | https://stream-33.mazana.tv/slagr2.m3u | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Šlágr Originál Ⓢ | https://stream-6.mazana.tv/slagr.m3u | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Smurf TV | https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-639b8d803f4612cc150a5721/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Smurf TV | https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-639b8d803f4612cc150a5721/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Soap | https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-695d48094ba349f255911f92/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Sobrévivi | https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-6a109c56b05301ef36a6a8e4/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Somaliland National TV Ⓨ | https://www.youtube.com/c/SLNTVLIVESTREAM/live | html page, not a stream | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Soundcity TV Ⓨ | https://www.youtube.com/channel/UCGuIbAVY4_O-KOQmLkU0IKQ/live | html page, not a stream | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Spark TV Luz y Amor | https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-6623c03b28a167c6e5b3079a/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| SPC Canal 15 (1080p) | https://183.giatvcdn.com/giatv/giatv-1762252013SPC/1762252013SPC/playlist.m3u8 | HTTP 404 | open |
 | SPORTSMAX 2 (Any Caribbean Country) | http://1tv41.icu:8080/5ZCJFs/416986/119471 | HTTP 444 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | ST Europe Channel | https://5f22d76e220e1.streamlock.net/steuropetv/steuropetv/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Sundom TV Ⓨ | https://www.youtube.com/@SundomTV/live | html page, not a stream | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | SuperTV | https://live.probaj.net/live/mirtv/index.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| TA3 | http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-ta3/live_fullhd?offsetSeconds=0 | HTTP 400 | open |
 | TaiwanPlus Ⓨ | https://www.youtube.com/watch?v=dZp87qnWelE | html page, not a stream | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Tastemade en Español | https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-65cd316a40ab06259e8168a0/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Tele 1 (1080p) | https://tele1-live.ercdn.net/tele1/tele1.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Tele Dajabon TV (720p) [Not 24/7] | https://5790d294af2dc.streamlock.net/dajabon/dajabon/playlist.m3u8 | HTTP 404 | open |
 | Tele Lacco Ameno | https://rst2.saiuzwebnetwork.it:8081/laccoamenotv/tracks-v1a1/mono.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Tele Occidente | https://stream9.xdevel.com/video0s976532-1292/stream/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Tele Pavia | http://wms.shared.streamshow.it:1935/telepavia/telepavia/live.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
@@ -4446,11 +4441,14 @@ Every lost station in this run is listed with the dead URL that failed and the r
 | Televisora de Oriente (406p) | https://cloud.fastchannel.es/manifiest/hls/prog9/tvo.m3u8 | quarantined: HTTP 404 (failed the deep check 2x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Telewizja Relax (1080p) | https://srv1.streamingo.pl/memfs/be50f17e-6579-4bdf-86b1-31207aec85b8.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | TG4 +1 | https://theariatv.github.io/channel.mp4 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| The Blacklist | https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-692235eb50fe592fd6d5b7ea/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Thessalia | https://www.youtube.com/c/thessaliatv1/live | html page, not a stream | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Time Television | https://app.ncare.live/live-orgin/timetvusa.stream/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | TN Todo Noticias Ⓨ | https://www.youtube.com/c/todonoticias/live | html page, not a stream | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Todo Novelas | https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-6490e59918a55242eea95995/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Tooncast | http://162.207.11.109:9981/stream/channelid/146144282?profile=pass | HTTP 400 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| TRACE UK | https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-66be8cd4871131188099527e/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| TRACE UK | https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-66be8cd4871131188099527e/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| TRACE UK | https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-66be8cd4871131188099527e/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | TRG Media | https://www.trgmedia.it/hls/livestreamHD.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | TRM h24 Ⓨ | https://www.youtube.com/user/trmh24/live | html page, not a stream | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | TRT Avaz | https://tv-trtavaz.medya.trt.com.tr/master.m3u8 | quarantined: playlist only, HTTP 404 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
@@ -4459,9 +4457,8 @@ Every lost station in this run is listed with the dead URL that failed and the r
 | TV 2020 Ⓨ | https://www.youtube.com/@TV2020KIBRIS/live | html page, not a stream | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | TV 24 (720p) | https://turkmedya-live.ercdn.net/tv24/tv24.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | TV Argo | http://190.60.32.178:8178/play/a098/index.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| TV Eger (1080p) | http://stream.tveger.hu:8010/live.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| TV Lux | https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/764748cd/index.m3u8 | HTTP 404 | open |
 | TV Mar Los Cabos (1080p) | https://5fc584f3f19c9.streamlock.net/tvmarloscabos/smil:tvmarloscabos.smil/playlist.m3u8 | quarantined: variant HTTP 404 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| TV Norte Chiclayo (720p) | https://live-evg5.tv360.bitel.com.pe/bitel/tvnorte/playlist.m3u8 | HTTP 404 | open |
 | TV Pirveli | http://nue01-edge01.itdc.ge/pirvelitv/mpegts | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | TV Sur Canal 9 (620p) [Not 24/7] | http://tv.ticosmedia.com:1935/TVSUR/TVSUR/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | TV Yes Italia (720p) | https://stream1.aswifi.it/radioyes/live/index.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
@@ -4474,13 +4471,20 @@ Every lost station in this run is listed with the dead URL that failed and the r
 | TV3 Plus | http://212.10.107.47:9981/stream/channelid/560194473?profile=pass | HTTP 400 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | TV5 | https://live-fi.tvkaista.net/tv5/live.m3u8?hd=true | HTTP 404 | dropped — Dropped: confirmed dead in checked run 20261231T172522Z-3087; no untried replacement candidate in the archive or source copies. |
 | TV5 Finland | https://live-fi.tvkaista.net/tv5/live.m3u8?src=freetv | HTTP 404 | dropped — Dropped: confirmed dead in checked run 20261231T172522Z-3087; no untried replacement candidate in the archive or source copies. |
+| TV5MONDE Chefs | https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-68b74890b5b437bf872b6b72/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| TV5MONDE Chefs | https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-68b74890b5b437bf872b6b72/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| TV5MONDE Info | https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-68a799722895f21006e758e4/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| TV5MONDE Voyage | https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-68b74a235dc5413c905efd62/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| TV5MONDE Voyage | https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-68b74a235dc5413c905efd62/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | TV7+ | https://tv7plus.com/hls/tv7_site.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | TVD 13 | https://sincerecloud.stream/loadbalancer/secure/bVA9EtcKMn-6YPw2gR7YdA/1734988540/hPtgrdyt.m3u8 | html page, not a stream | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Tvm Palermo | https://5db313b643fd8.streamlock.net/tvmpa/tvmpa/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | TVN | https://tvh.cyn.cz/stream/channelid/1616667038?profile=pass | HTTP 400 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | TVP Dokument | https://tvh.cyn.cz/stream/channelid/1984451512?profile=pass | HTTP 400 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | TVP HD | https://tvh.cyn.cz/stream/channelid/21392183?profile=pass | HTTP 400 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| UATV | https://unlimited6-cl.dps.live/uatv/uatv.smil/playlist.m3u8 | HTTP 404 | open |
 | Un Village Francais | https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-69a519497c245b3390e8a4d4/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Unbeaten | https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-67f45ef989089d917e1b1634/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Unbeaten | https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-67f45ef989089d917e1b1634/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Unbeaten | https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-67f45ef989089d917e1b1634/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Unifranz | https://live.enhdtv.com:8081/8192/index.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
@@ -4490,9 +4494,11 @@ Every lost station in this run is listed with the dead URL that failed and the r
 | Västmanlands TV | https://edg01-prd-se-dcs.solidtango.com/edge/lo9yf4l5/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | VB33 | https://live.ipstream.it/vb33/vb33.stream/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Viaplay TV | https://live-fi.tvkaista.net/viaplay-tv/live.m3u8?hd=true | HTTP 404 | dropped — Dropped: confirmed dead in checked run 20261231T172522Z-3087; no untried replacement candidate in the archive or source copies. |
+| Video Nola | https://videonola.aswifi.it/videonolaabr/live.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Video Star Tv Sicilia | https://stream9.xdevel.com/video0s976556-1321/stream/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Vidusdaugavas Televizija (576p) | https://straume.vdtv.lv/vdtv2/index.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | VinTV | http://vipxtv.net/live/tky8080tky/xiptv8899/403315.ts | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Vision 3000 (720p) [Geo-blocked] | https://ss2.tvrdomi.com:1936/vision3000/vision3000/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Vuemme Tv | https://5db313b643fd8.streamlock.net/Vuemme/Vuemme/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Watch it Kid | https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-621672612c2627c068e73ad6/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Watch it Kid | https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-621672612c2627c068e73ad6/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
@@ -4500,6 +4506,7 @@ Every lost station in this run is listed with the dead URL that failed and the r
 | Wau | https://sktv.mxnticek.eu/new/stream.php?ch=Wau | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | wedo amor | https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-66ea196ac24d95b51b7cd18b/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | wedo amor | https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-66ea196ac24d95b51b7cd18b/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Wedotv Amor Piel Salvaje | https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-6880001d015fe7e375a1a0a8/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Wedotv Amor Piel Salvaje | https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-6880001d015fe7e375a1a0a8/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Western Bound Español | https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-693ebd85e2cae3f1bc73ae43/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Wineman | https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-68645f7c1a2f321847ec0393/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
@@ -4515,6 +4522,7 @@ Every lost station in this run is listed with the dead URL that failed and the r
 | Ya Que La Vérité La Chaine | https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-63ae3c6c6d1144b79ce12224/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | YTS Yamagata TV (1080i) | https://tv-stream-test.daydreamer-json.cc/stream/407fd00ebd2a059c9cd1ea3fa7156097/master.m3u8 | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Yvii Tv | https://stream.wired-shop.com/hls/yviitv.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Z Nation | https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-6760d828ba503b54def4afd2/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | ZNS-TV (1080p) | https://zns-edge1.streamcomedia.cloud/znstv13/zns1080p_stream/playlist.m3u8 | quarantined: HTTP 404 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Zona Investigación | https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-65f0dbeb046e6131ecc31843/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Atlanta's 57 WATC 57.1 (720p) | https://uni01rtmp.tulix.tv/watc57/watc57/playlist.m3u8 | HTTP 404 | open |
@@ -4529,6 +4537,7 @@ Every lost station in this run is listed with the dead URL that failed and the r
 | Lakewood Channel 8 (720p) | https://live8fd.lakewood.org/live-2/live/live.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Little Guyana TV (1080p) | https://video1.getstreamhosting.com:1936/8122/8122/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Littleton 8 TV (1080p) | https://ch8.littletongov.org/live-2/live/live.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| MGM+ | http://40.160.24.52/EPIX/index.m3u8 | HTTP 404 | open |
 | MGM+ Drive In | http://40.160.24.52/EPIX_DRIVE-IN/index.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | MSG | http://23.237.104.106:8080/USA_MSG/index.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | NAT TV (1080p) | https://livefta.malimarcdn.com/ftaedge00/nat.sdp/playlist.m3u8 | HTTP 404 | open |
@@ -4538,7 +4547,6 @@ Every lost station in this run is listed with the dead URL that failed and the r
 | Sundance | http://40.160.24.52/SUNDANCE/index.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | The Burbank Channel (720p) | https://cdn3.wowza.com/5/djRwZmQvTEJidmZD/burbank/G0240_009/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | TV Land | http://nocable.cc:8080/Darrenshannon76@2.0/Darrenshannon76@2.0/46696 | HTTP 444 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| TVS Television Network (480p) | https://rpn.bozztv.com/gusa/gusa-tvstn/index.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | TVSA Public Channel (720p) | https://edge-f.swagit.com/live/sanantoniotx/live-2-a/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | UP TV | http://nocable.cc:8080/Darrenshannon76@2.0/Darrenshannon76@2.0/10525 | HTTP 444 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | VBS TV (480p) [Not 24/7] | https://tgn.bozztv.com/vbstvcdn/vbstv/ngrp:vbstv_all/playlist.m3u8 | HTTP 404 | dropped — Dropped: confirmed dead in checked run 20261231T172522Z-3087; no untried replacement candidate in the archive or source copies. |
@@ -4557,7 +4565,7 @@ Every lost station in this run is listed with the dead URL that failed and the r
 | AJ Net News (576p) | http://stream.logichost.in:1935/AJNET/live/chunklist_w1891201465.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Al Janoub TV | https://live.alissahost.net/hls/test.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Al Masirah (720p) [Not 24/7] | https://live.cdnbridge.tv/Almasirah/Almasirah_all/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Al Masirah Mubacher (642p) [Not 24/7] | https://live2.cdnbridge.tv/AlmasirahMubasher/Mubasher_All/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Al Masirah Mubacher (642p) [Not 24/7] | https://live2.cdnbridge.tv/AlmasirahMubasher/Mubasher_All/playlist.m3u8 | quarantined: playlist only, HTTP 404 (failed the deep check 2x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Al Qahera News | https://bcovlive-a.akamaihd.net/d30cbb3350af4cb7a6e05b9eb1bfd850/eu-west-1/6057955906001/playlist.m3u8 | HTTP 400 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | ALWifak News TV (720p) | http://alwifaklive.info:1935/live/myStream/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Alzarga TV (1080p) | https://dark-shape-0af9.maburahma21.workers.dev/live/8181.m3u8 | quarantined: playlist only, segment too small (148 bytes) (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
@@ -4582,6 +4590,7 @@ Every lost station in this run is listed with the dead URL that failed and the r
 | Cusano News 7 | https://router.xdevel.com/video1s975363-1596/stream/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | EAC News TV | https://live.eac-news.com/LiveApp/streams/eacnews.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | El Confidencial TV (1080p) | https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-bmo0niz694whx.m3u8 | quarantined: playlist only, HTTP 400 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| ERT News HD (1080p) | https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTNews/default/index.m3u8 | HTTP 404 | open |
 | Etna Espresso Channel (720p) | https://5db313b643fd8.streamlock.net/Etnachannelponte/Etnachannelponte/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | eTv Marche (720p) | https://live.ipstream.it/etvmarche/etvmarche.stream/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | eTv Rete 7 (720p) | https://live.ipstream.it/etv/etv.stream/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
@@ -4608,7 +4617,6 @@ Every lost station in this run is listed with the dead URL that failed and the r
 | Guneydogu TV (720p) | https://edge.taksimbilisim.com/gtv/bant1/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Hebi News Channel (480p) [Not 24/7] | http://pili-live-hls.hebitv.com/hebi/hebi.m3u8 | quarantined: variant HTTP 404 (failed the deep check 2x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | High News (480p) | https://highmedia.livebox.co.in/HIGHNEWShls/LIVE.m3u8 | HTTP 404 | open |
-| Hir TV | https://video11.videa.hu/static/live/8.3754346.2530409.1.0.1.1/index.m3u8 | HTTP 404 | open |
 | HLN Live (720p) | https://dpg-eventstreams.akamaized.net/hlnlivesrt-xmr/streamx/hlnlivesrt_720p.m3u8 | HTTP 400 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | HOY 78 | http://70.39.201.210/gatt?id=gat%3A%3Ahoy78 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | HRT 4 HD (720p) [Geo-blocked] | https://bpcdnmanprod.nexttv.ht.hr/bpk-tv/HRT4/default/index.mpd | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
@@ -4629,10 +4637,8 @@ Every lost station in this run is listed with the dead URL that failed and the r
 | Nablus TV (720p) [Not 24/7] | http://htvmada.mada.ps:8888/nabluslive/index.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | NAN TV (720p) | https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/nantv.stream/live-orgin/nantv.stream/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | News Hour (576p) | https://mumt07.tangotv.in/zHjX9OFlNEWSHOUR/index.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| News12 Bronx (1080p) [Geo-blocked] | https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12XH_A1/index_new.m3u8?omap=https | HTTP 400 | open |
-| News12+ Connecticut (1080p) [Geo-blocked] | https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12PLUS_H_CT_A1/index_new.m3u8 | HTTP 400 | open |
+| News12 Brooklyn (720p) [Geo-blocked] | https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12KH_A1/index_new.m3u8?omap=https | HTTP 400 | open |
 | News12 Hudson Valley (1080p) [Geo-blocked] | https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12HH_A1/index_new.m3u8?omap=https | HTTP 400 | open |
-| News12 New Jersey (1080p) [Geo-blocked] | https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12JH_CENT_A1/index_new.m3u8?omap=https | HTTP 400 | open |
 | News12 Westchester (1080p) [Geo-blocked] | https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12WH_A1/index_new.m3u8?omap=https | HTTP 400 | open |
 | NEWSMAX | https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-6abd4743e1b65dffbc995e44/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | NEWSMAX | https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-6abd4743e1b65dffbc995e44/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
@@ -4768,7 +4774,6 @@ Every lost station in this run is listed with the dead URL that failed and the r
 | Mi Musica Hits (720p) | http://38.188.186.47:4000/play/a04n/index.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | MTV Azerbaijan Ⓢ Ⓨ | https://www.youtube.com/@MTVAzerbaijan/live | html page, not a stream | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | MTV Chontales (720p) [Not 24/7] | https://altair.hostingnica.net/hls/mtv_stream/index.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| MTV Sub | https://live-fi.tvkaista.net/sub/live.m3u8?hd=true | HTTP 404 | open |
 | MusicTop (1080p) | https://stream-gtlc.telecentro.net.ar/hls/musictophls/0/playlist.m3u8 | HTTP 400 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Nande Portetepe TV | https://video.hostingcaaguazu.com:19360/nandeportetepe/nandeportetepe.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Nidae AlIslam Radio (1080p) | https://live.kwikmotion.com/sbrksanedaradiolive/srpksanedaradio/playlist.m3u8 | HTTP 404 | dropped — Dropped: confirmed dead in checked run 20261231T172522Z-3087; no untried replacement candidate in the archive or source copies. |
@@ -4800,22 +4805,32 @@ Every lost station in this run is listed with the dead URL that failed and the r
 | Radio UNIACC (720p) | https://scl.edge.grupoz.cl/uniaccastream/live/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Rararadio (720p) | https://58c04fb1d143f.streamlock.net/rararadio/rararadio/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Rewind TV (1080p) | https://tls-cl.cdnz.cl/rewindtv/live/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Top Filme - Rakuten TV | https://jmp2.uk/stvp-AT260000326 | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Rock TV (North Macedonia) (1080p) [Not 24/7] | https://stream.nasatv.com.mk/rocktv/hls/rocktv_live.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Drama Filme - Rakuten TV | https://jmp2.uk/stvp-AT2600004LH | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Actionfilme - Rakuten TV | https://jmp2.uk/stvp-AT26000054S | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Sharq Radio TV (1080p) | https://59nyqa5elwap-hls-live.5centscdn.com/Sharq/eec89088ee408b80387155272b113256.sdp/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | SONGTOPIA GIRL \| Vol.5 | https://youtu.be/MYOHOOIvu8M | html page, not a stream | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Family - Rakuten TV | https://jmp2.uk/stvp-AT2600007N2 | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: confirmed dead in checked run 20261231T172522Z-3087; no untried replacement candidate in the archive or source copies. |
+| Komödien - Rakuten TV | https://jmp2.uk/stvp-AT2600009ON | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Dating hinter Gittern | https://jmp2.uk/stvp-AT30000053R | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| AMC Stories | https://jmp2.uk/stvp-AT3000006M1 | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Sony One \| Hits Acción | https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-6922322350fe592fd6d5b7e6/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: candidate failed deep probe (playlist only, HTTP 403). |
 | Sony One \| Hits Comedia | https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-692232ee5cbe620c1f9b6bc5/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: candidate failed deep probe (playlist only, HTTP 403). |
+| Sony One Action HITS | https://jmp2.uk/stvp-AT300007S8 | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Sony One Comedy Hits | https://jmp2.uk/stvp-AT300008JS | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | SOY Plancha TV (720p) | https://59ef525c24caa.streamlock.net/vmtv/soyplancha/playlist.m3u8 | HTTP 404 | open |
 | Stingray Karaoke | https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-62f156b1ed056a1db9ef3d67/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Stingray Karaoke | https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-62d7f6904d0067dd4d60d0de/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Stingray Karaoke | https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-62d7f6904d0067dd4d60d0de/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Stingray Naturescape | https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-62fbf36c1567211fdb82e920/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Stingray Naturescape | https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-62fbf36c1567211fdb82e920/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Dhar Mann TV | https://jmp2.uk/stvp-AT3800001SY | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Tele Radio Orte | https://flash2.xdevel.com/ortetv/ortetv/index.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Tele Radio Sciacca | https://5db313b643fd8.streamlock.net/teleradiosciaccatv/teleradiosciaccatv/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | TeleMusik Senegal (720p) | https://58c04fb1d143f.streamlock.net/rezopropartner_1_live/rezopropartner_1_live/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Mark Rober TV | https://jmp2.uk/stvp-AT4100001P2 | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | TikTok Radio Brasil (1080p) | https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99992529 | HTTP 400 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Tropicalia 93.9 FM | http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/67.m3u8 | HTTP 404 | open |
 | TV Arberia 4 Muzike (720p) | https://ssh101.bozztv.com/ssh101/rtvarberia4/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | TV Arberia Retro Hits (720p) | https://ssh101.bozztv.com/ssh101/rtvarberiaretro/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Tv Carigso (720p) | https://183.giatvcdn.com/ssh101/ssh101/carigsotv2026/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
@@ -4863,14 +4878,17 @@ Every lost station in this run is listed with the dead URL that failed and the r
 | Antares Television (720p) [Not 24/7] | https://5c3fb01839654.streamlock.net:1963/iptvantares/liveantarestv/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Bolivia Punto TV (1080p) | https://183.giatvcdn.com/ssh101/ssh101/bolivia2027/chunks.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Bonce TV (480p) [Not 24/7] | https://seswa.bonce.tv/hls/bonceswa.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Buja TV (1080p) | https://cfatunwadigital.streamguys1.com/brilatv/brilatv/playlist.m3u8 | HTTP 404 | open |
 | Chandel TV (720p) | https://kali.vdopanel.com:3660/live/vj6jlam1rlive.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Channel 8 (Russia) (576p) | http://45.11.139.43:8555/8kanal/index.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Channel K (720p) | https://mmtvs.exliatycl.online/channelk/stream.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | City Channel HD (1080p) | https://live.skystream.in/live/citytv2924/index.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | City Vision Kannur (576p) | https://live.skystream.in/live/citykannurcity/index.m3u8 | HTTP 404 | open |
 | CTi Entertainment | http://70.39.201.210/gatt?id=gat%3A%3Acti-yule | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| X-MAS Mix | https://jmp2.uk/stvp-ATBD3700001EH | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | EBC Variety | http://70.39.201.210/gatt?id=gat%3A%3Aebc-metro | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | El Rey | https://stream.ads.ottera.tv/playlist.m3u8?network_id=1544 | HTTP 400 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| DAZN Rise | https://jmp2.uk/stvp-ATBD700001VF | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | FilmRise Series Gratis | https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-65e9d0ad8fe4ef7053c3c869/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | FreeTV Drama | https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-608b7095a09205002da4f295/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | FX Comedy | https://tvh.cyn.cz/stream/channelid/691360825?profile=pass | HTTP 400 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
@@ -4880,6 +4898,7 @@ Every lost station in this run is listed with the dead URL that failed and the r
 | Guinee TV1 (1080p) | https://playtv4k.live/live/gtv1/index.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | HOT Comedy | http://str2.iptvhd.ru:8080/HOTCOMEDY/index.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | It's Showtime at the Apollo | https://d29h829bjuxghm.cloudfront.net/hls/master.m3u8 | HTTP 400 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| K7 Keralam Channel (1080p) | https://live.skystream.in/live/keralam2742/index.m3u8 | HTTP 404 | dropped — Dropped: confirmed dead in checked run 20261231T172522Z-3087; no untried replacement candidate in the archive or source copies. |
 | KCN Kasargod (576p) | https://live.skystream.in/live/kcnksrgod/index.m3u8 | HTTP 404 | dropped — Dropped: confirmed dead in checked run 20261231T172522Z-3087; no untried replacement candidate in the archive or source copies. |
 | Kora TV | https://s3.tvdatta.com:3700/live/jjrtvlive.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | La Tele Tuya (576p) | http://181.78.8.199:8000/play/a0fs/index.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
@@ -4906,6 +4925,7 @@ Every lost station in this run is listed with the dead URL that failed and the r
 | Sonce | https://ext.cdn.nashnet.tv/228.0.0.165/index.m3u8 | HTTP 404 | dropped — Dropped: confirmed dead in checked run 20261231T172522Z-3087; no untried replacement candidate in the archive or source copies. |
 | Sony One \| Series Comedia | https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-6922338150fe592fd6d5b7e8/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: candidate failed deep probe (playlist only, HTTP 403). |
 | Sony One \| Séries Comédie | https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-6922294e5cbe620c1f9b6bbb/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Swantham (576p) | http://cloud.logichost.in:1935/SWANTHAM/live/index.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Tal TV (1080p) | https://mediaserver1.castpin.com/hls/taltv/index.m3u8 | quarantined: empty HLS playlist (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Talkin Live Classics TV (480p) | https://2-fss-1.streamhoster.com/pl_122/206338-3120682-1/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | TBC2 (1080p) | https://stream-134630.castr.net/5fe35eae8c53540cab83659a/live_44ed95e05b6d11f18d5d85805abbdd6f/index.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
@@ -4920,51 +4940,30 @@ Every lost station in this run is listed with the dead URL that failed and the r
 | WTV Canal 20 (1080p) | https://cootv.cootel.com.ni:8095/Canal40_WTV/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Adventure Earth | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6533e27abd43e1c8b1865154/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | All My Children | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-697144cdbde579fb71262405/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| All Reality We TV | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6a2063fe51e93d77d9a65e44/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | APTN Languages | http://jabawalkies.club:8080/live/K1uWWBmaxJ/Xa1TFucw91/113068.ts | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Bloomberg Originals | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6598b92d3c32e5b40440d6c2/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Bloomberg TV | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6598baa010cb8b7793c6b3f8/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Bon Voyage | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-666e10bece73ed6023b55a0d/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Ça c’est drôle | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-668d3ca7164d5df264c08d2b/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Carwow | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6ad25a35b3edba59b49aabbe/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| CBC Docs | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6b0dfa649f74d60f56b042e3/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| CBC News Quebec | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-69a51ffb7c245b3390e8a4d8/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: candidate failed deep probe (playlist only, HTTP 403). |
-| CINEPRIDE | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-62167144ab2095ca85353ad6/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Cooking Panda | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-5f07e9fdf313eb0041bbecda/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| COPS | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6ab191a9e7969627826876a8/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| COPS Reloaded | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6ad26caa5374a1e72d13462c/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Corner Gas | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6685bff32deb7f424133b089/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Cosmic Frontiers | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-635c61cc797a33fa4193cc93/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | CPAC (FR) | https://bcsecurelivehls-i.akamaihd.net/hls/live/680604/1242843915001_3/master.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Crime 360 | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-69b16eaf8d39e5cd6a10621b/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: candidate failed deep probe (playlist only, HTTP 403). |
-| Crime up Close | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-69a2005ebccf10670e5e498a/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | CTV 2 | http://stream.cammonitorplus.net/1731/index.m3u8 | HTTP 404 | dropped — Dropped: confirmed dead in checked run 20261231T172522Z-3087; no untried replacement candidate in the archive or source copies. |
-| CTV Crime | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-68826b5fb6b2b3f8bed60009/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| CTV Movies | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-68826aa6b6b2b3f8bed60007/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| CTV News | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6685c1a1b53e3bc0fd169e1d/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| CTV News Ⓨ | https://www.youtube.com/c/CTVNews/live | html page, not a stream | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | CTV Toronto | http://stream.cammonitorplus.net/1712/index.m3u8 | HTTP 404 | dropped — Dropped: confirmed dead in checked run 20261231T172522Z-3087; no untried replacement candidate in the archive or source copies. |
-| Eddie's Wonderland | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-618ab2f275913b296fbe56dd/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Euronews Deutsch | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6245efe9f137de43897ea1ae/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Euronews Español | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-60089d97f682a3002c34829d/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Euronews Portuguese | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6245cd154f27f4e9c76d67e9/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Euronews Italiano | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6245f13093b402a3d1097789/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Everyday | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-69d57e725a891b1ff36c0c5e/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Factual | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-69d6d67b0b8ab7fff4dc678c/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Fairchild TV 1 | http://theariatv.github.io/channeldead.mp4 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | FilmRise Action | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-65ddf33acf4a43f7017f31c4/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: candidate failed deep probe (playlist only, HTTP 403). |
 | FilmRise Black TV | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-69332df6ac5b3f9f53442370/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | FilmRise Canadien | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-65ddf33c7e7be0a1106cd1bc/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| FilmRise Classic TV | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-65e9d0ad8fe4ef7053c3c874/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | FilmRise Free Movies | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-65ddf33c7e7be0a1106cd1bb/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| FilmRise Horror | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-65ddf33acf4a43f7017f31c3/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | FilmRise Sci-Fi | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6627ab12580825e8a7bc4f06/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | FilmRise True Crime | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-68e037c4c63d8255360a2cd9/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | FilmRise Western | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6627ab12580825e8a7bc4f05/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Fresh Movies | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-65de8ca640b20047b79df1c9/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| FUEL TV | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-62ffc5cfa6cad6f2991745c2/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Galxy TV | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-621672e42c2627c068e73ad8/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | GB News | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-66be955c8711311880995282/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Gone Fishing | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-68645d7719cc2e163e38d163/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Hardcore Pawn | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-65847c56d60830ce4d4f303a/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Hearties Christmas | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-657dd21dc7a367074887310a/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Heartland | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-679425abf343fe9fe16c47a7/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: confirmed dead in checked run 20261231T172522Z-3087; no untried replacement candidate in the archive or source copies. |
+| ICI Explora | http://cdn98.com:80/play/live.php?mac=00%3A1A%3A79%3A10%3AA8%3AB5&stream=956223&extension=ts&play_token=1fk1HOz1T8 | HTTP 458 | dropped — Dropped: candidate failed deep probe (HTTP 458). |
 | ICI Tele East | http://dsaiiiilllliillsad.cdnip.online:8080/14022026/KioAAlYHfn/44260?play_token=eDVEiMqDN8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | JAIL | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6ab56428177d989ab41dfd3f/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Journy | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-60a9d105d162b9002d05a60c/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
@@ -4972,12 +4971,13 @@ Every lost station in this run is listed with the dead URL that failed and the r
 | Kids | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-69d57b7d629e24fac06ae529/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | LCN | http://dsaiiiilllliillsad.cdnip.online:8080/14022026/KioAAlYHfn/44256?play_token=6DdN69hn2N | HTTP 404 | open |
 | Let's Make a Deal | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-66a2df930b91165254efdb46/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Life Down Under | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-67c2496d45ae99120c071588/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Life+Style | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-666e1bc2d91d13cb4c8cbb6f/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| MagellanTV Wildest | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-650b5ea1b2413c46bf584d84/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Mega Machines | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6ad29fe25374a1e72d134649/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Most Haunted | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-692719bf5d6063fc5b96b699/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | MOVIESPHERE | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6663510e7ce166787145c6a9/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Murdoch Mysteries | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-67900a32f9dd14c1a7b5032b/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | NEWSMAX | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6abd4743e1b65dffbc995e44/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| NFL Channel | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-69f4f6c2647c1d14cc38677b/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | NFL Super Bowl Champions | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6a10994ab05301ef36a6a8e2/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | OUTflix Proud | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-66173ae27105ca5aacb0685d/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Pitufo TV | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-639ba57d3f4612cc150a5723/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
@@ -4990,26 +4990,31 @@ Every lost station in this run is listed with the dead URL that failed and the r
 | Radio-Canada INFO | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-65b28dd28f05102bce4a790f/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Real Crime Uncovered | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-68893b831b1a8359c63cf6ee/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Real Wild | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6a1609442476ab8600b1841c/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| River Monsters | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-68dcb62667386a41d59918db/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Revry | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-5ef11487d33ab9004048a1d9/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Schitts Creek | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-69a51cc47c245b3390e8a4d6/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| SKWAD | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-5f12332eeca6a20040b328e5/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Sohail TV (1080p) | https://iptv.sohailtv.com/sohail/playlist/index.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Spark TV Light & Love | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-673d2a870d39ac306d6f2ceb/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| SportsGrid | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6490e78518a55242eea95999/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Super Ecran 1 | http://dsaiiiilllliillsad.cdnip.online:8080/14022026/KioAAlYHfn/44247?play_token=i4wk6PCG6b | HTTP 404 | open |
 | Super Ecran 2 | http://dsaiiiilllliillsad.cdnip.online:8080/14022026/KioAAlYHfn/44246?play_token=AAGOC4yZir | HTTP 404 | open |
 | Super Ecran 3 | http://dsaiiiilllliillsad.cdnip.online:8080/14022026/KioAAlYHfn/44245?play_token=caajUyDBKf | HTTP 404 | open |
 | Super Ecran 4 | http://dsaiiiilllliillsad.cdnip.online:8080/14022026/KioAAlYHfn/44244?play_token=IguMXQN9t8 | HTTP 404 | open |
+| Survivorman on Plex | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-65e89d8b982674772f6f1a55/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Tastemade | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-66311d1a707bae70101ec757/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| TG Junior | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-5f123330eca6a20040b328e8/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| The First 48 | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-69b16d559ce2ee93be911d43/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| The Hotel Inspector | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-68dcb7c667386a41d59918df/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| The Outer Limits | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-68b0b1d296759568b7f1f042/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| The Price is Right Drew Carey | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-66a2de240b91165254efdb44/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| The Walking Dead Universe | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6a206bac6c6354dc02aa8c95/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Three's Company | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-66a2dcfa0b91165254efdb42/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | TVA East | http://dsaiiiilllliillsad.cdnip.online:8080/14022026/KioAAlYHfn/44236?play_token=wglhLG8oys | HTTP 404 | open |
-| Un Si Grand Soleil | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-67f99397bf750bd4ca333ddb/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Unidentified | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6227e0765e753e6288a86f2f/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| UnXplained Zone | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-69b16cbf87340e48b7b72249/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Vie | http://dsaiiiilllliillsad.cdnip.online:8080/14022026/KioAAlYHfn/44233?play_token=ze4v7RSPBi | HTTP 404 | open |
 | W Network | http://cdn98.com:80/play/live.php?mac=00%3A1A%3A79%3A10%3AA8%3AB5&stream=176940&extension=ts&play_token=5ZAxvYAdIW | HTTP 458 | dropped — Dropped: candidate failed deep probe (HTTP 458). |
-| Watch it Kid | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-621672612c2627c068e73ad6/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Wedotv Cars | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6ad29dac5374a1e72d134647/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| XFC TV | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-621670feab2095ca85353ad4/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Xtreme Caution | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-666e16f9d91d13cb4c8cbb69/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Xtreme Outdoor | https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-69b16bdf9ce2ee93be911d41/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Z | http://dsaiiiilllliillsad.cdnip.online:8080/14022026/KioAAlYHfn/44230?play_token=UyPEqdYrMs | HTTP 404 | open |
 | Zeste | http://dsaiiiilllliillsad.cdnip.online:8080/14022026/KioAAlYHfn/44229?play_token=HMhvk9oOuB | HTTP 404 | open |
+| SMTOWN | https://jmp2.uk/stvp-CA1000003PR | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Africa TV3 (720p) [Not 24/7] | http://africatv.live.net.sa:1935/live/africatv3/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Ahasa TV (1080p) | https://ahasatv.lk/live-stream/rewind-3600.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Ahlou Sunnah TV | https://tv.sunnahmediagroupe.com/index.m3u8 | quarantined: connection refused (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
@@ -5041,7 +5046,6 @@ Every lost station in this run is listed with the dead URL that failed and the r
 | Global Buddhist Network (1080p) | https://github.com/BellezaEmporium/IPTV_Exception/raw/master/channels/us/gbnus.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | GNF TV (576p) | https://oqgdrb8my4rm-hls-live.5centscdn.com/GNF02/bcea197d8b00f79cb716c6288a861000.sdp/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Gugudde TV (480p) | https://jk3lzqq4lw79-hls-live.5centscdn.com/gugudde/c9a1fdac6e082dd89e7173244f34d7b3.sdp/chunks.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Hadi TV 1 | https://bucharest.zeuscdn724.com/lb0/H1/index.m3u8 | HTTP 404 | open |
 | Heaven Bound TV (480p) [Not 24/7] | https://goliveafrica.media:9998/live/62580b337c021/index.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Hope Channel Australia (1080p) | https://videodelivery.net/9fb3596948ddf463fde0ec4b85625b24/manifest/video.m3u8 | empty response | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Hope Channel German (1080p) | https://customer-x8zydurm357k8j9p.cloudflarestream.com/5b46490d20cdd87fcac238b0027813e0/manifest/video.m3u8 | empty response | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
@@ -5067,6 +5071,10 @@ Every lost station in this run is listed with the dead URL that failed and the r
 | LLBN TV South Asia (480p) | https://brightstar-southasia-pull-secure.akamaized.net/brightstarsouthasia/stream.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | LM TV French (720p) [Not 24/7] | https://video1.getstreamhosting.com:1936/8282/8282/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | MCN Television (720p) | https://eu1.servers10.com:8081/8338/index.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| MISA TV (720p) | https://vidl.misatv.ro:5050/MSTV/romanian_720p_baseline/playlist.m3u8 | HTTP 404 | open |
+| MISA TV Czech (576i) [Not 24/7] | https://vidl.youniverse.name:5050/MSTV/czech_360p/playlist.m3u8 | HTTP 404 | open |
+| MISA TV English (576i) | https://vidh.youniverse.name:5050/MSTV/english/chunklist_w1133422319.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| MISA TV Hungarian (576i) | https://vidl.youniverse.name:5050/MSTV/hungarian_360p/playlist.m3u8 | HTTP 404 | open |
 | Mision ELTV (720p) | https://rd.tvabierta.net/live/misioneltv.m3u8 | HTTP 404 | dropped — Dropped: confirmed dead in checked run 20261231T172522Z-3087; no untried replacement candidate in the archive or source copies. |
 | MOF TV | https://goliveafrica.media:9998/live/6425a6efa15c8/index.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | MOGPA TV | https://bk7l2r2nyx53-hls-live.5centscdn.com/ablazetv/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
@@ -5083,7 +5091,6 @@ Every lost station in this run is listed with the dead URL that failed and the r
 | Pillar TV (720p) [Not 24/7] | https://goliveafrica.media:9998/live/627e198474bd1/index.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Plenitud TV (360p) | https://stream.oursnetworktv.com/latin/PlenitudGtm/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Presencia Television (720p) [Not 24/7] | https://stream.oursnetworktv.com/latin/remaPresencia/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Qatar Television The Holy Quran | https://qatartv.akamaized.net/hls/live/20000612/qtvquran/master1080p.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Radio Tele Sentinel (720p) | https://59d39900ebfb8.streamlock.net/radiotelesentinel/radiotelesentinel/playlist.m3u8 | HTTP 404 | dropped — Dropped: confirmed dead in checked run 20261231T172522Z-3087; no untried replacement candidate in the archive or source copies. |
 | Radio Tele Wisdom (360p) [Not 24/7] | https://59d39900ebfb8.streamlock.net/daniel/daniel/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Radio TV El Arca del Pacto (1080p) | https://video.wilohosting.com:19360/radiotvelarcadelpacto/radiotvelarcadelpacto.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
@@ -5102,66 +5109,140 @@ Every lost station in this run is listed with the dead URL that failed and the r
 | Velayat TV (720p) | https://ncdn.telewebion.ir/velayat/live/playlist.m3u8 | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Vida Nueva TV | https://mc.servidor.stream:19360/8240/8240.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | WiseHumanTv (1080p) | https://avr.host247.net/live/WiseHumanTv/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| AMC Reality | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-6a5d4c8fbfb60c398ce03cd7/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| American Crime Channel | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-671ab65359ad9a223f0a5dc3/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Andromeda | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-68db63942be6c4ceb7947b98/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Arthur | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-65a061008b6d8fe79ee1ddc9/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Bewitched | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-6adf8f78cb8d426c748aed33/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Winter Vibes | https://jmp2.uk/stvp-CA14000121V | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Rainy Day Vibes | https://jmp2.uk/stvp-CA1400015BB | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Island Vibes | https://jmp2.uk/stvp-CA140001684 | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Storm Vibes | https://jmp2.uk/stvp-CA14000193D | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Beyblade | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-64d78b77e5f67b0fab47ff20/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Beach Bonfire Vibes | https://jmp2.uk/stvp-CA1400020K2 | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Bloomberg Originals | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-61d73c3ca7b7c7f703418518/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Bon Voyage | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-666e10bece73ed6023b55a0d/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Campfire Vibes | https://jmp2.uk/stvp-CA1500003ZR | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Carwow | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-6ad25b115374a1e72d134620/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| CJ ENM K-Food & Travel | https://jmp2.uk/stvp-CA1700003M0 | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| CINEPRIDE | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-62167144ab2095ca85353ad6/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | CNN Headlines International | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-69b164bc87340e48b7b72247/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Counting Cars+ | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-6ad26b965374a1e72d13462a/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| The Ringer from Spotify | https://jmp2.uk/stvp-CA1900002GF | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Sailor Moon | https://jmp2.uk/stvp-CA2000002N3 | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Cooking Panda | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-5f07e9fdf313eb0041bbecda/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Naruto | https://jmp2.uk/stvp-CA20000034S | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| COPS | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-6ab19406e7969627826876ae/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Mark Rober TV | https://jmp2.uk/stvp-CA2000004MI | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| COPS Reloaded | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-6ad26e9c5374a1e72d134630/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Crunchyroll | https://jmp2.uk/stvp-CA2000009WX | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| The Try Guys | https://jmp2.uk/stvp-CA2000010EM | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Blippi | https://jmp2.uk/stvp-CA210000188 | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Smosh | https://jmp2.uk/stvp-CA21000060M | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Documentary+ | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-614e286b2bac097ffd6fd6ab/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Team Liquid | https://jmp2.uk/stvp-CA2400001LE | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Dragons’ Den | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-6920db3650fe592fd6d5b7d5/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Top Filme - Rakuten TV | https://jmp2.uk/stvp-AT260000326 | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Drama Filme - Rakuten TV | https://jmp2.uk/stvp-AT2600004LH | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Actionfilme - Rakuten TV | https://jmp2.uk/stvp-AT26000054S | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Family - Rakuten TV | https://jmp2.uk/stvp-AT2600007N2 | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: confirmed dead in checked run 20261231T172522Z-3087; no untried replacement candidate in the archive or source copies. |
-| Komödien - Rakuten TV | https://jmp2.uk/stvp-AT2600009ON | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Dating hinter Gittern | https://jmp2.uk/stvp-AT30000053R | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| AMC Stories | https://jmp2.uk/stvp-AT3000006M1 | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Sony One Action HITS | https://jmp2.uk/stvp-AT300007S8 | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Sony One Comedy Hits | https://jmp2.uk/stvp-AT300008JS | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Dhar Mann TV | https://jmp2.uk/stvp-AT3800001SY | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Mark Rober TV | https://jmp2.uk/stvp-AT4100001P2 | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Eddie's Wonderland | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-618ab2f275913b296fbe56dd/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Euronews Deutsch | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-6245efe9f137de43897ea1ae/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Euronews Español | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-60089d97f682a3002c34829d/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Euronews Français | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-6245f06793b402a3d1097787/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Euronews Italiano | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-6245f13093b402a3d1097789/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Luxe Fireplace Vibes | https://jmp2.uk/stvp-CA29000043R | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Everyday | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-69d57e725a891b1ff36c0c5e/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Cozy Vibes | https://jmp2.uk/stvp-CA2900005KG | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Factual | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-69d6d67b0b8ab7fff4dc678c/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| FilmRise Anime | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-65ec577b07060fb76a3916bf/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| FilmRise Free Movies | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-65e9d0ad8fe4ef7053c3c86b/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| FilmRise Free Series | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-65e9d0ad8fe4ef7053c3c86e/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| FUEL TV | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-62ffc5cfa6cad6f2991745c2/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Galxy TV | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-621672e42c2627c068e73ad8/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| GFN Football TV | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-67c247c345ae99120c071586/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Scare Tactics | https://jmp2.uk/stvp-CA31000029Z | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Gone Fishing | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-68645d7719cc2e163e38d163/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| GREAT! Christmas | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-6648d6f0a16b3a50177f4dc0/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | open |
+| Hardcore Pawn | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-65847c56d60830ce4d4f303a/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| HauntTV | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-682dfd3947a628d2f56948cc/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| History & Warfare | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-650b60deb2413c46bf584d86/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Homeful | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-682dfbf4dfc9c452b8f98428/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Homicide Hunter | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-6a6cfd2e8f82b5f5c3fc7c35/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Icon Film Channel Christmas Classics | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-656fabcfdbcce28c3a417417/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Iron Chef | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-64d7923c950759afa2523eef/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Journy | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-60a9d105d162b9002d05a60c/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Kids | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-69d57b7d629e24fac06ae529/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Life Down Under | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-67c2496d45ae99120c071588/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Life+Style | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-666e1bc2d91d13cb4c8cbb6f/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Little Women: LA | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-69aed745e657bab5f7a9b7f2/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| CBC News PEI | https://jmp2.uk/stvp-CA4600002Z5 | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| CBC News Newfoundland & Labrador | https://jmp2.uk/stvp-CA4600003GV | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| CBC News Quebec | https://jmp2.uk/stvp-CA4600005WZ | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: candidate failed deep probe (playlist only, HTTP 403). |
+| MagellanTV Wildest | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-650b5ea1b2413c46bf584d84/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| CBC News New Brunswick | https://jmp2.uk/stvp-CA4600006DO | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| CBC News Nova Scotia | https://jmp2.uk/stvp-CA4600007UE | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Masha and the Bear | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-69a529f77c245b3390e8a4de/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Mountain Men | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-6b189fef64a181a6e9811cef/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| MOVIESPHERE | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-606cbf167e9765002c2a6131/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| CBC News Edmonton | https://jmp2.uk/stvp-CA4600008AI | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| CBC News Calgary | https://jmp2.uk/stvp-CA4600010PN | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| CBC News Saskatchewan | https://jmp2.uk/stvp-CA46000116C | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| CBC News Manitoba | https://jmp2.uk/stvp-CA4600012O1 | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Mega Machines | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-6ad29fe25374a1e72d134649/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| CBC News North | https://jmp2.uk/stvp-CA46000135R | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| CBC News Ottawa | https://jmp2.uk/stvp-CA46000149D | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| CBC News Windsor | https://jmp2.uk/stvp-CA4600015MG | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Mutant X | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-68db66b2475aa6420c85f22a/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Stingray Movie Music | https://jmp2.uk/stvp-CA4700002IH | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | NEWSMAX | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-6abd4743e1b65dffbc995e44/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| NewsWorld | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-66bfb2e6144c201b8b61c10f/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| NFL Channel | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-69f4f6c2647c1d14cc38677b/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | NFL Super Bowl Champions | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-6a10994ab05301ef36a6a8e2/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| PBS History | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-65721f23b10e9d22a882bde0/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| PBS Science | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-66469eecdad45e1759c1c06b/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Pointless | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-671ab1dc79fce66281154344/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| POP UP | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-665e48c419c3bb1f606d86ab/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Crime 360 Canada | https://jmp2.uk/stvp-CA4700015P1 | quarantined: playlist only, HTTP 403 (failed the deep check 2x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| UnXplained Zone | https://jmp2.uk/stvp-CA47000169X | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Pitufo TV | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-639ba57d3f4612cc150a5723/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| The Yorkshire Vet | https://jmp2.uk/stvp-CA50000031X | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Price is Right | https://jmp2.uk/stvp-CA5000004ZC | quarantined: playlist only, HTTP 403 (failed the deep check 2x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Ocean Vibes | https://jmp2.uk/stvp-CA7000015K | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Cutlers Court | https://jmp2.uk/stvp-CA700003CI | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Q With Tom Power | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-6aa776a1fc710687a8b4db41/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Qello Concerts | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-62d7f68fb19cbf65dc7bef7c/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| RACER International | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-5f90ebc726350a002d40b136/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Real Crime Uncovered | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-68893b831b1a8359c63cf6ee/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Rookie Blue | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-69012324d320237a5a2da1bc/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| SKWAD | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-5f12332eeca6a20040b328e5/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| X-MAS Mix | https://jmp2.uk/stvp-ATBD3700001EH | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Rachael Ray Presents | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-6b186e4ce0427dfa172c4348/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| The Asylum | https://jmp2.uk/stvp-CAAJ1700002PA | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Relic Hunter | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-68e032fd8bbd79d66c631ab0/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Revry | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-5ef11487d33ab9004048a1d9/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | soap | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-69864df9f937c5afe5a060d6/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Sony One \| Action Hits | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-692111d750fe592fd6d5b7da/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: candidate failed deep probe (playlist only, HTTP 403). |
-| DAZN Rise | https://jmp2.uk/stvp-ATBD700001VF | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Sony One \| FAVES | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-6920df415cbe620c1f9b6bab/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: candidate failed deep probe (playlist only, HTTP 403). |
-| Stars Central | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-68645e804051ba2be659baac/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Sony One \| Thriller TV | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-6920da7250fe592fd6d5b7d3/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: candidate failed deep probe (playlist only, HTTP 403). |
 | Stingray Karaoke | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-62d7f6904d0067dd4d60d0de/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Survivorman on Plex | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-65e89d8b982674772f6f1a55/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Swamp People | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-6b18a5585516ad63ee8c30df/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| TG Junior | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-5f123330eca6a20040b328e8/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| The First 48 & Beyond | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-6abd525ba9d133322be5f943/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Toon Goggles | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-5eea605574085f0040ddc794/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| TV5MONDE Chefs | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-68b74890b5b437bf872b6b72/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| TV5MONDE Info | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-68a799722895f21006e758e4/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| TV5MONDE Voyage | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-68b74a235dc5413c905efd62/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| The Jack Hanna Channel | https://jmp2.uk/stvp-CABC2300001X9 | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Xplore | https://jmp2.uk/stvp-CABC2300002VB | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Bob Ross | https://jmp2.uk/stvp-CABC2300015UM | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Strawberry Shortcake | https://jmp2.uk/stvp-CABC5200004AI | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Divorce Court | https://jmp2.uk/stvp-CABC5200008Q6 | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | U&DaveJaVu | http:\\82.68.56.43:9981\stream\channelid\1021226135?profile=pass | invalid URL | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Unbeaten | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-67f45ef989089d917e1b1634/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| XFC TV | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-621670feab2095ca85353ad4/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| XITE Hits | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-68965bb7e4a79cd0c3f845d8/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Xtreme Caution | https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-666e16f9d91d13cb4c8cbb69/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| American Crime Channel | https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-671ab65359ad9a223f0a5dc3/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Bon Voyage | https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-666e10bece73ed6023b55a0d/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Documentary+ | https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-614e286b2bac097ffd6fd6ab/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: candidate failed deep probe (HTTP 404). |
+| Conan O'Brien TV | https://jmp2.uk/stvp-CABD1700002R4 | quarantined: playlist only, HTTP 403 (failed the deep check 2x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| ZooMoo | https://jmp2.uk/stvp-CABD1700003AY | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Eddie's Wonderland | https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-618ab2f275913b296fbe56dd/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Euronews Deutsch | https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-6245efe9f137de43897ea1ae/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Euronews Italiano | https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-6245f13093b402a3d1097789/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Euronews Portuguese | https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-6245cd154f27f4e9c76d67e9/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Everyday | https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-69d57e725a891b1ff36c0c5e/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Factual | https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-69d6d67b0b8ab7fff4dc678c/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Komödien - Rakuten TV | https://jmp2.uk/stvp-CH2600001UH | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Drama Filme - Rakuten TV | https://jmp2.uk/stvp-CH2600002VE | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Actionfilme - Rakuten TV | https://jmp2.uk/stvp-CH2600004R1 | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Galxy TV | https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-621672e42c2627c068e73ad8/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Family - Rakuten TV | https://jmp2.uk/stvp-CH26000056O | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: confirmed dead in checked run 20261231T172522Z-3087; no untried replacement candidate in the archive or source copies. |
+| Top Filme - Rakuten TV | https://jmp2.uk/stvp-CH2600006TR | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Gone Fishing | https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-68645d7719cc2e163e38d163/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Hardcore Pawn | https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-65847c56d60830ce4d4f303a/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Dating hinter Gittern | https://jmp2.uk/stvp-CH3000003NM | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Dhar Mann TV | https://jmp2.uk/stvp-CH3800001TJ | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Journy | https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-60a9d105d162b9002d05a60c/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Life Down Under | https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-67c2496d45ae99120c071588/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Mark Rober TV | https://jmp2.uk/stvp-CH4100001ZY | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Life+Style | https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-666e1bc2d91d13cb4c8cbb6f/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Mega Machines | https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-6ad29fe25374a1e72d134649/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Most Haunted | https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-692719bf5d6063fc5b96b699/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Mountain Men | https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-6b189fef64a181a6e9811cef/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Mutant X | https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-68db66b2475aa6420c85f22a/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| NEWSMAX | https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-6abd4743e1b65dffbc995e44/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| NewsWorld | https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-66bfb2e6144c201b8b61c10f/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| NFL Super Bowl Champions | https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-6a10994ab05301ef36a6a8e2/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | PBS Science | https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-66469eecdad45e1759c1c06b/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Powder TV | https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-62280162c9f485cc7afe8c46/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | RACER International | https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-5f90ebc726350a002d40b136/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
@@ -5172,32 +5253,40 @@ Every lost station in this run is listed with the dead URL that failed and the r
 | Swamp People | https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-6b18a5585516ad63ee8c30df/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | TG Junior | https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-5f123330eca6a20040b328e8/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | TRACE UK | https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-66be8cd4871131188099527e/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Unbeaten | https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-67f45ef989089d917e1b1634/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| TV5MONDE Chefs | https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-68b74890b5b437bf872b6b72/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| TV5MONDE Voyage | https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-68b74a235dc5413c905efd62/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Undercover Boss | https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-69154308e449c6fdde65a661/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | open |
+| Watch it Kid | https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-621672612c2627c068e73ad6/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| XFC TV | https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-621670feab2095ca85353ad4/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Xtreme Caution | https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-666e16f9d91d13cb4c8cbb69/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Adventure Earth | https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-6533e9b1df3ccc650a965646/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Arthur | https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-65a061008b6d8fe79ee1ddc9/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| beIN SPORTS XTRA | https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-669994d717c9985deeb74e3b/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| After the First 48 | https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-6ad2667e5374a1e72d134626/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| American Crime Channel | https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-671ab65359ad9a223f0a5dc3/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Channel 9 (Australia) (720p) [Geo-blocked] | https://9now-livestreams-fhd-t.akamaized.net/u/prod/simulcast/syd/ch9/hls/r1/index.m3u8 | html page, not a stream | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Channel 9 (Australia) Adelaide (720p) [Geo-blocked] | https://9now-livestreams-fhd-t.akamaized.net/u/prod/simulcast/adl/ch9/hls/r1/index.m3u8 | html page, not a stream | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Channel 9 (Australia) Brisbane (720p) [Geo-blocked] | https://9now-livestreams-fhd-t.akamaized.net/u/prod/simulcast/bne/ch9/hls/r1/index.m3u8 | html page, not a stream | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Channel 9 (Australia) Perth (720p) [Geo-blocked] | https://9now-livestreams-fhd-t.akamaized.net/u/prod/simulcast/per/ch9/hls/r1/index.m3u8 | html page, not a stream | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Cooking Panda | https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-5f07e9fdf313eb0041bbecda/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Counting Cars+ | https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-6ad26abd5374a1e72d134628/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | CTB Perth (720p) | https://live.ctbperth.net.au/hls/0/stream.m3u8 | HTTP 400 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Eddie's Wonderland | https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-618ab2f275913b296fbe56dd/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Euronews Español | https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-60089d97f682a3002c34829d/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Euronews Français | https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-6245f06793b402a3d1097787/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Euronews Portuguese | https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-6245cd154f27f4e9c76d67e9/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Forensic Files | https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-68db6db222efe0c218a90a9d/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Forged in Fire | https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-6abd547da9d133322be5f945/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| RACER International | https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-5f90ebc726350a002d40b136/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Real Crime Uncovered | https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-68893b831b1a8359c63cf6ee/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Relic Hunter | https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-68e032fd8bbd79d66c631ab0/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Revry | https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-5ef11487d33ab9004048a1d9/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Rookie Blue | https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-69012324d320237a5a2da1bc/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| SKWAD | https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-5f12332eeca6a20040b328e5/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Smurf TV | https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-639b8d803f4612cc150a5721/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Sparkle Movies - Light & Love | https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-673d23e6d2bcb259fd6b29ae/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Stars Central | https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-68645e804051ba2be659baac/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Euronews Italiano | https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-6245f13093b402a3d1097789/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Actionfilme - Rakuten TV | https://jmp2.uk/stvp-DE2600005XA | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Komödien - Rakuten TV | https://jmp2.uk/stvp-DE2600006H2 | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Drama Filme - Rakuten TV | https://jmp2.uk/stvp-DE2600007ET | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Family - Rakuten TV | https://jmp2.uk/stvp-DE26000085Y | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: confirmed dead in checked run 20261231T172522Z-3087; no untried replacement candidate in the archive or source copies. |
+| Top Filme - Rakuten TV | https://jmp2.uk/stvp-DE26000096S | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Dating hinter Gittern | https://jmp2.uk/stvp-DE3000008RT | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| AMC Stories | https://jmp2.uk/stvp-DE3000009SE | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Sony One Comedy TV | https://jmp2.uk/stvp-DE3000016Q | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Sony One Comedy HITS | https://jmp2.uk/stvp-DE300002CL | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Sony One Thriller TV | https://jmp2.uk/stvp-DE300003AV | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Sony One Action HITS | https://jmp2.uk/stvp-DE30000489 | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Sony One Best Of | https://jmp2.uk/stvp-DE300005NB | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Dhar Mann TV | https://jmp2.uk/stvp-DE3800003CU | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Mark Rober TV | https://jmp2.uk/stvp-DE4100001GN | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Swamp People | https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-6b18a5585516ad63ee8c30df/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | TG Junior | https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-5f123330eca6a20040b328e8/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Toon Goggles | https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-5eea605574085f0040ddc794/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
@@ -5205,7 +5294,6 @@ Every lost station in this run is listed with the dead URL that failed and the r
 | TV5MONDE Chefs | https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-68b74890b5b437bf872b6b72/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | TV5MONDE Voyage | https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-68b74a235dc5413c905efd62/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Unbeaten | https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-67f45ef989089d917e1b1634/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| SMTOWN | https://jmp2.uk/stvp-CA1000003PR | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Watch it Kid | https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-621672612c2627c068e73ad6/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Wedotv Cars | https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-6ad29dac5374a1e72d134647/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Western Bound | https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-66fd3a76216b603e031725fc/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
@@ -5229,6 +5317,7 @@ Every lost station in this run is listed with the dead URL that failed and the r
 | LINQ TV (480p) | https://ms7.mx-cd.net/dtv-09/246-2090022/Linq_Media_TV.smil/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | M-Net HD (720p) | http://ares.mnet.mk/hls/mnet.m3u8 | html page, not a stream | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | ML5 TV (480p) | https://ms7.mx-cd.net/dtv-02/204-1147034/3ML_TV.smil/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Moselle TV (720p) [Not 24/7] | https://live.creacast.com/mirabelletv/smil:mirabelletv.smil/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Motorvision TV (720p) | https://stream.ads.ottera.tv/playlist.m3u8?network_id=535 | HTTP 400 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | NPO 1 HD (720p) [Geo-blocked] | https://bpm.tv.delta.nl/hls/combined/1/mobile.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | NPO 2 HD (720p) [Geo-blocked] | https://bpm.tv.delta.nl/hls/combined/2/mobile.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
@@ -5288,59 +5377,22 @@ Every lost station in this run is listed with the dead URL that failed and the r
 | TVR La Rioja (360p) [Not 24/7] | https://5924d3ad0efcf.streamlock.net/riojatv/riojatvlive/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | TVRS (576p) [Not 24/7] | http://wms.shared.streamshow.it:1935/tvrs/tvrs/live.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | XON (480p) [Not 24/7] | http://ms2.mx-cd.net/tv/EdeTV.smil/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Winter Vibes | https://jmp2.uk/stvp-CA14000121V | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Rainy Day Vibes | https://jmp2.uk/stvp-CA1400015BB | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Island Vibes | https://jmp2.uk/stvp-CA140001684 | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Storm Vibes | https://jmp2.uk/stvp-CA14000193D | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Beach Bonfire Vibes | https://jmp2.uk/stvp-CA1400020K2 | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Campfire Vibes | https://jmp2.uk/stvp-CA1500003ZR | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| CJ ENM K-Food & Travel | https://jmp2.uk/stvp-CA1700003M0 | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Asianet News Telugu Ⓨ | https://www.youtube.com/@AsianetNewsTelugu/live | html page, not a stream | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| The Ringer from Spotify | https://jmp2.uk/stvp-CA1900002GF | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Sailor Moon | https://jmp2.uk/stvp-CA2000002N3 | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Naruto | https://jmp2.uk/stvp-CA20000034S | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Mark Rober TV | https://jmp2.uk/stvp-CA2000004MI | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Crunchyroll | https://jmp2.uk/stvp-CA2000009WX | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| The Try Guys | https://jmp2.uk/stvp-CA2000010EM | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Blippi | https://jmp2.uk/stvp-CA210000188 | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Smosh | https://jmp2.uk/stvp-CA21000060M | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Team Liquid | https://jmp2.uk/stvp-CA2400001LE | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Luxe Fireplace Vibes | https://jmp2.uk/stvp-CA29000043R | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Cozy Vibes | https://jmp2.uk/stvp-CA2900005KG | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Scare Tactics | https://jmp2.uk/stvp-CA31000029Z | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Metro TV (India) (1080p) | https://mercury.streambridge.link:8042/telugu/metrotv/index.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Namdhari (404p) [Not 24/7] | https://namdhari.tv/live/sbs1.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| CBC News PEI | https://jmp2.uk/stvp-CA4600002Z5 | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| CBC News Newfoundland & Labrador | https://jmp2.uk/stvp-CA4600003GV | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| CBC News New Brunswick | https://jmp2.uk/stvp-CA4600006DO | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| CBC News Nova Scotia | https://jmp2.uk/stvp-CA4600007UE | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | News18 Lokmat | https://nw18live.cdn.jio.com/bpk-tv/News18_Lokmat_NW18_MOB/output01/index.m3u8 | HTTP 451 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| CBC News Edmonton | https://jmp2.uk/stvp-CA4600008AI | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| CBC News Calgary | https://jmp2.uk/stvp-CA4600010PN | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | News18 Telugu Ⓨ | https://www.youtube.com/@News18Telugu/live | html page, not a stream | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | News18 UP Uttarakhand | https://nw18live.cdn.jio.com/bpk-tv/News18_UP_Uttarakhand_NW18_MOB/output01/index.m3u8 | HTTP 451 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| CBC News Saskatchewan | https://jmp2.uk/stvp-CA46000116C | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| CBC News Manitoba | https://jmp2.uk/stvp-CA4600012O1 | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| CBC News North | https://jmp2.uk/stvp-CA46000135R | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| CBC News Ottawa | https://jmp2.uk/stvp-CA46000149D | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| CBC News Windsor | https://jmp2.uk/stvp-CA4600015MG | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Stingray Movie Music | https://jmp2.uk/stvp-CA4700002IH | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Samachar Plus (1080p) | https://samacharplus.livebox.co.in/samacharplushls/live.m3u8 | quarantined: HTTP 404 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Crime 360 Canada | https://jmp2.uk/stvp-CA4700015P1 | quarantined: playlist only, HTTP 403 (failed the deep check 2x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Sanskar Web TV (1080p) | https://deatfcv3xdvi3.cloudfront.net/out/v1/7a43dd2f64e34ec28da1b4bd6923251a/index.m3u8 | quarantined: variant HTTP 404 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Satsang Web TV (1080p) | https://d1ji7e9jbzm5g8.cloudfront.net/out/v1/769f22f64d80442889306b9c4abea63c/index.m3u8 | quarantined: variant HTTP 404 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| The First 48 | https://jmp2.uk/stvp-CA4700017S7 | quarantined: playlist only, HTTP 403 (failed the deep check 2x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Sony Marathi | https://cloudplay-sonyliv.pages.dev/marathi.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Sony Max (HD Feed) | https://cloudplay-sonyliv.pages.dev/maxhd.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Sony Max (SD Feed) | https://cloudplay-sonyliv.pages.dev/max.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Sony SAB (HD Feed) | https://cloudplay-sonyliv.pages.dev/sabhd.m3u8 | HTTP 451 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| The Yorkshire Vet | https://jmp2.uk/stvp-CA50000031X | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Starnet (480p) | https://5a1178b42cc03.streamlock.net/8220/8220/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Price is Right | https://jmp2.uk/stvp-CA5000004ZC | quarantined: playlist only, HTTP 403 (failed the deep check 2x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Ocean Vibes | https://jmp2.uk/stvp-CA7000015K | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Cutlers Court | https://jmp2.uk/stvp-CA700003CI | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| The Asylum | https://jmp2.uk/stvp-CAAJ1700002PA | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | VCV (720p) [Not 24/7] | https://5a1178b42cc03.streamlock.net/8210/8210/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| DW | https://jmp2.uk/stvp-ES1300001QC | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Balapan HD (1080p) | https://balapantv-stream.qazcdn.com/balapantv/balapantv/playlist.m3u8 | quarantined: empty HLS playlist (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Barbie and Friends | https://api-ott-mat-bf.ottera.tv/loggingmediaurlpassthrough/a.m3u8?version=12&id=100&partner=vizio_syndication&device_id=%7BADID%7D&us_privacy=%7BUSPRIVACY%7D&lmt=%7BLMT%7D&ifa_type=%7BIFATYPE%7D&app_bundle=%7BAPP_BUNDLE%7D&app_name=%7BAPP_NAME%7D&app_store_url=%7BAPP_STORE_URL%7D&app_domain=%7BDOMAIN%7D&device_height=%7BHEIGHT%7D&device_width=%7BWIDTH%7D&device_make=%7BDEVICE_MAKE%7D&vizdartoken=eyJhdWQiOiIyNDMiLCJ3ZnBjaWQiOjQzNjExNDg4MDl9 | HTTP 400 | dropped — Dropped: candidate failed deep probe (HTTP 400). |
 | Biznet Kids (1080p) | http://livestream.biznetvideo.net/biznet_kids/smil:kids.smil/index.m3u8 | html page, not a stream | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
@@ -5351,23 +5403,32 @@ Every lost station in this run is listed with the dead URL that failed and the r
 | Hot Wheels Action | https://api-ott-mat-bf.ottera.tv/loggingmediaurlpassthrough/a.m3u8?version=12&id=918&partner=vizio_syndication&device_id=%7BADID%7D&us_privacy=%7BUSPRIVACY%7D&lmt=%7BLMT%7D&ifa_type=%7BIFATYPE%7D&app_bundle=%7BAPP_BUNDLE%7D&app_name=%7BAPP_NAME%7D&app_store_url=%7BAPP_STORE_URL%7D&app_domain=%7BDOMAIN%7D&device_height=%7BHEIGHT%7D&device_width=%7BWIDTH%7D&device_make=%7BDEVICE_MAKE%7D&vizdartoken=eyJhdWQiOiIyNDMiLCJ3ZnBjaWQiOjQzNjExNDg4MTB9 | HTTP 400 | dropped — Dropped: candidate failed deep probe (HTTP 400). |
 | Lale | https://ext.cdn.nashnet.tv/228.0.0.50/index.m3u8 | HTTP 404 | dropped — Dropped: confirmed dead in checked run 20261231T172522Z-3087; no untried replacement candidate in the archive or source copies. |
 | Logos TV Kids (720p) [Not 24/7] | https://streamer1.streamhost.org/salive/logoskidsH/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| The Jack Hanna Channel | https://jmp2.uk/stvp-CABC2300001X9 | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Xplore | https://jmp2.uk/stvp-CABC2300002VB | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Lucas & Friends | https://app.viloud.tv/hls/channel/01e3b17a3605b7c0389411ae3d5dfd6e.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | M-Net Kids (720p) | http://ares.mnet.mk/hls/mnet-kids.m3u8 | html page, not a stream | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Nick Jr. | https://playlist.xtemus.com/play.php?ch=t256y454t415c41586s2u2x2b4 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Bob Ross | https://jmp2.uk/stvp-CABC2300015UM | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Películas de Drama - Rakuten TV | https://jmp2.uk/stvp-ES2600003UM | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Acción - Rakuten TV | https://jmp2.uk/stvp-ES2600004BD | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Nick Jr. (Italy) (720p) | http://102.129.186.182:81/nick/index.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Comedia - Rakuten TV | https://jmp2.uk/stvp-ES260000700 | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Nickelodeon | http://45.189.151.7:8000/play/a00n/index.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Strawberry Shortcake | https://jmp2.uk/stvp-CABC5200004AI | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Divorce Court | https://jmp2.uk/stvp-CABC5200008Q6 | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Nickelodeon | http://team-tv.co:81/nick/index.m3u8 | HTTP 404 | open |
+| Películas Top - Rakuten TV | https://jmp2.uk/stvp-ES2600013H4 | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Planeta de Cine | https://jmp2.uk/stvp-ES2800001G7 | quarantined: playlist only, HTTP 400 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| MyPadel TV | https://jmp2.uk/stvp-ES30000091V | quarantined: playlist only, HTTP 400 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Nicktoons (Romania) (576p) | http://91.235.165.117:8001/play/a061/index.m3u8 | HTTP 404 | open |
-| Conan O'Brien TV | https://jmp2.uk/stvp-CABD1700002R4 | quarantined: playlist only, HTTP 403 (failed the deep check 2x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| ZooMoo | https://jmp2.uk/stvp-CABD1700003AY | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Sony One Shark Tank | https://jmp2.uk/stvp-ES300004C9 | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Sony One The Blacklist | https://jmp2.uk/stvp-ES300005EL | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Anime Visión Classics | https://jmp2.uk/stvp-ES3000288I | quarantined: playlist only, HTTP 400 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Anime Visión | https://jmp2.uk/stvp-ES300029LP | quarantined: playlist only, HTTP 400 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Dhar Mann TV | https://jmp2.uk/stvp-ES3800002V5 | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Mark Rober TV | https://jmp2.uk/stvp-ES4100001XD | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Rugby Challenge | https://jmp2.uk/stvp-ES4300004JP | quarantined: playlist only, HTTP 400 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | TG Junior | https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-5f123330eca6a20040b328e8/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | open |
 | TG Junior | https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-5f123330eca6a20040b328e8/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | TG Junior | https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-5f123330eca6a20040b328e8/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | TiJi (576p) | https://live-3.otcnet.ru/Tiji/index.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Toonee | https://playlist.xtemus.com/play.php?ch=t256y454t415c41586s213x2 | html page, not a stream | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Cry Babies | https://jmp2.uk/stvp-ES4400005EJ | quarantined: playlist only, HTTP 400 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | True Spark Jump | https://playlist.xtemus.com/play.php?ch=t256y454t415c41586s213y2 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | TV Arberia 3 Femije (720p) | https://ssh101.bozztv.com/ssh101/rtvarberia3/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | VTV (Indonesia) (720p) | https://flv.intechmedia.net/live/ch107.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
@@ -5378,27 +5439,22 @@ Every lost station in this run is listed with the dead URL that failed and the r
 | ค้นหาแง่มุม 2001 a Space Odyssey | https://youtu.be/J1rebYoYrqY | html page, not a stream | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | 3 ผู้นำฝ่ายอักษะใน WW2 - Hirohito Mussolini Hitler | https://youtu.be/dPiqpiISXJY | html page, not a stream | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Adolf Hitler - ช่วงชีวิตวัยหนุ่ม Part 1 | https://youtu.be/nX3DUDN5tXY | html page, not a stream | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| BBC Earth Turkiye | https://one.st23.lol/hls/bbc/index.m3u8 | HTTP 404 | open |
 | Benito Mussolini - ลาออกจากครูเพื่อยึดประเทศ | https://youtu.be/lpzyhi0pKRw | html page, not a stream | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | CETV-3 | http://38.75.136.137:98/gslb/dsdqpub/cetv3.m3u8?auth=%5Bredacted%5D | html page, not a stream | dropped — Dropped: candidate failed deep probe (connection refused). |
 | Charlie Chaplin - ชีวิตที่(ไม่)ตลกของราชาตลก | https://youtu.be/u3E1lSuDPIw | html page, not a stream | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Che Guevara จากหมอสู่นักปฏิวัติ | https://youtu.be/JeCpEsY14UM | html page, not a stream | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Communist Leader - รวมผู้นำโลกคอมมิวนิสต์ตอนที่ 1 | https://youtu.be/PAR5n0Ha62g | html page, not a stream | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Crime Scene TV | https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-685f150c593aba51f211823f/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: confirmed dead in checked run 20261231T172522Z-3087; no untried replacement candidate in the archive or source copies. |
-| Komödien - Rakuten TV | https://jmp2.uk/stvp-CH2600001UH | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Drama Filme - Rakuten TV | https://jmp2.uk/stvp-CH2600002VE | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Discovery Family (DFC) | http://nocable.cc:8080/Darrenshannon76@2.0/Darrenshannon76@2.0/57347 | HTTP 444 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Documentary+ | https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-614e286b2bac097ffd6fd6ab/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Documentary+ | https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-614e286b2bac097ffd6fd6ab/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Documentary+ | https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-614e286b2bac097ffd6fd6ab/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Eko TV (720p) | https://ext.cdn.nashnet.tv/228.0.1.60/index.m3u8 | HTTP 404 | dropped — Dropped: confirmed dead in checked run 20261231T172522Z-3087; no untried replacement candidate in the archive or source copies. |
 | EXC TV (720p) [Not 24/7] | https://vcp.myplaytv.com/explosioncreativa/explosioncreativa/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Actionfilme - Rakuten TV | https://jmp2.uk/stvp-CH2600004R1 | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | ค้นหาแง่มุม Fight Club - มนุษย์ ถูกพิพากษาให้มีเสรีภาพ | https://youtu.be/jLKRW3pYPkg | html page, not a stream | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Family - Rakuten TV | https://jmp2.uk/stvp-CH26000056O | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: confirmed dead in checked run 20261231T172522Z-3087; no untried replacement candidate in the archive or source copies. |
 | George Orwell - สู้เผด็จการด้วยปลายปากกา | https://youtu.be/nXeXBLG2sLA | html page, not a stream | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Hirohito - เส้นทางชีวิตจักรพรรดิและบทบาทในสงครามโลกครั้งที่ 2 | https://youtu.be/qzT393p6DZg | html page, not a stream | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Top Filme - Rakuten TV | https://jmp2.uk/stvp-CH2600006TR | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| El Confidencial | https://jmp2.uk/stvp-ESBC1400001L8 | quarantined: playlist only, HTTP 400 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Hitler Rise to Power - วิธีสร้างอาณาจักรไรซ์ที่ 3 | https://youtu.be/PYtzogoRD3w | html page, not a stream | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Joseph Goebbels จอมวางแผนแห่งนาซี | https://youtu.be/M9t0NmQjSz0 | html page, not a stream | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Karl Marx - ชีวิต อุดมการณ์ และความตาย | https://youtu.be/y1z-o_RpWCQ | html page, not a stream | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
@@ -5407,10 +5463,13 @@ Every lost station in this run is listed with the dead URL that failed and the r
 | National Geographic | http://nocable.cc:8080/Darrenshannon76@2.0/Darrenshannon76@2.0/46722 | HTTP 444 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | National Geographic | https://live-fi.tvkaista.net/national-geographic/live.m3u8?hd=true | HTTP 451 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | National Geographic Finland Ⓖ | https://live-fi.tvkaista.net/national-geographic/live.m3u8?src=freetv | HTTP 451 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Dating hinter Gittern | https://jmp2.uk/stvp-CH3000003NM | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Nature Moments | https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-69a524507c245b3390e8a4dc/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Cines Verdi TV | https://jmp2.uk/stvp-ESBC2700011AZ | quarantined: playlist only, HTTP 400 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Cine Feel Good – Verdi TV | https://jmp2.uk/stvp-ESBC2700012RP | quarantined: playlist only, HTTP 400 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Oppenheimer - ชีวิตแสนอาภัพของบิดาปรมาณู | https://youtu.be/G5-7A7ZpA4g | html page, not a stream | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Dhar Mann TV | https://jmp2.uk/stvp-CH3800001TJ | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Mark Rober TV | https://jmp2.uk/stvp-CH4100001ZY | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| El País | https://jmp2.uk/stvp-ESBC39000033J | quarantined: playlist only, HTTP 400 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Pocoyó | https://jmp2.uk/stvp-ESBC3900004ED | quarantined: playlist only, HTTP 400 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| La Abeja Maya | https://jmp2.uk/stvp-ESBD3200002V5 | quarantined: playlist only, HTTP 400 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Podcast เจ้าแห่งการโฆษณาชวนเชื่อ เกิบเบิล | https://youtu.be/DO-vFMIgjic | html page, not a stream | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Pol Pot - กำเนิดพลพต และเขมรแดง Part 1/2 | https://youtu.be/OC4XM7Lz1u0 | html page, not a stream | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Pol Pot - อวสานเขมรแดง Part 2/2 | https://youtu.be/rb2FT7kXs_o | html page, not a stream | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
@@ -5449,7 +5508,6 @@ Every lost station in this run is listed with the dead URL that failed and the r
 | Davika TV (480p) | https://5bf7b725107e5.streamlock.net/davika/davika/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | dTVi | https://e.siar.us/live/dtvi.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Dubai TV International (1080p) | http://185.9.2.18/chid_139/index.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Efarina TV (720p) | https://live.efarinatv.com/hls/bgtaufikganteng.m3u8 | HTTP 404 | open |
 | Erzurum Web TV (720p) | https://win29.yayin.com.tr/erzurumwebtv/erzurumwebtv/iptvdelisi.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Guangdong Satellite TV [Not 24/7] | https://h5cul1yar48um3t.wcetv.com/hls/gdsatellite.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | HOY 77 | http://70.39.201.210/gatt?id=gat%3A%3Ahoy77 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
@@ -5483,25 +5541,14 @@ Every lost station in this run is listed with the dead URL that failed and the r
 | ViuTVsix | http://70.39.201.210/gatt?id=gat%3A%3Aviutv6 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Zee TV Asia Pacific (720p) | https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/sg/YuppTV/ZeeTVHDAPAC.m3u8 | quarantined: variant HTTP 404 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Balabol (1080p) | https://cdn-dvr.ntv.ru/Balabol/index.m3u8 | quarantined: empty HLS playlist (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Actionfilme - Rakuten TV | https://jmp2.uk/stvp-DE2600005XA | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Komödien - Rakuten TV | https://jmp2.uk/stvp-DE2600006H2 | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Drama Filme - Rakuten TV | https://jmp2.uk/stvp-DE2600007ET | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Family - Rakuten TV | https://jmp2.uk/stvp-DE26000085Y | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: confirmed dead in checked run 20261231T172522Z-3087; no untried replacement candidate in the archive or source copies. |
+| Red Bull TV | https://jmp2.uk/stvp-FR1700004PK | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Mega Ficcion (1080p) | http://15.204.196.147:22880/MEGAFICCION-MEGAMEDIA-EE.UU-PROVEEDOR/index.m3u8 | HTTP 400 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Mir Seriala (576p) | http://176.118.197.101/MirSeriala/index.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Top Filme - Rakuten TV | https://jmp2.uk/stvp-DE26000096S | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Dating hinter Gittern | https://jmp2.uk/stvp-DE3000008RT | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| AMC Stories | https://jmp2.uk/stvp-DE3000009SE | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Sony One Comedy TV | https://jmp2.uk/stvp-DE3000016Q | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Sony One Comedy HITS | https://jmp2.uk/stvp-DE300002CL | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Sony One Thriller TV | https://jmp2.uk/stvp-DE300003AV | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Sony One Action HITS | https://jmp2.uk/stvp-DE30000489 | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Sony One Best Of | https://jmp2.uk/stvp-DE300005NB | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Nevskiy (1080p) | https://cdn-dvr.ntv.ru/Nevskiy/index.m3u8 | quarantined: empty HLS playlist (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Novela Channel (720p) [Not 24/7] | https://video1.getstreamhosting.com:1936/8284/8284/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Pes (1080p) | https://cdn-dvr.ntv.ru/Pes/index.m3u8 | quarantined: empty HLS playlist (failed the deep check 2x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Dhar Mann TV | https://jmp2.uk/stvp-DE3800003CU | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Mark Rober TV | https://jmp2.uk/stvp-DE4100001GN | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Sony One Action HITS | https://jmp2.uk/stvp-FR3000139Z | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Dhar Mann TV | https://jmp2.uk/stvp-FR3800005NP | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Saphire (1080p) | http://77.232.131.211/Sapfir/manifest.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Serie Max (720p) | https://video1.getstreamhosting.com:1936/8330/8330/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Videoland Drama | http://70.39.201.210/gatt?id=gat%3A%3Avideoland-drama | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
@@ -5532,6 +5579,7 @@ Every lost station in this run is listed with the dead URL that failed and the r
 | Red Rubi (720p) | https://59d39900ebfb8.streamlock.net/asiesmipueblo/asiesmipueblo/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Rede CNT Salvador (576i) | http://168.205.87.198:8555/live/1368/123456/150.m3u8 | html page, not a stream | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Rial TV (720p) | https://5eaccbab48461.streamlock.net:1936/8124/8124/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| RTP (Peru) (720p) | https://live-evg7.tv360.bitel.com.pe/bitel/rtp/playlist.m3u8 | HTTP 404 | open |
 | RTV (Ecuador) (720p) [Not 24/7] | https://sv72.ecuaradiotv.net/rtvhd/live/manifest.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | San Pedro TV (1080p) [Not 24/7] | https://iptv.ixfo.com.ar:30443/live/sanpedrotv/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | SESC TV (1080p) | https://slbps-ml-sambatech.akamaized.net/samba-live/2472/7424/8a00fe7cc36ac263b2c3e9324497d5ff/video/93a9920d-1b24-4c5e-a7d2-63d5489f59b5_index.m3u8 | HTTP 400 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
@@ -5541,7 +5589,8 @@ Every lost station in this run is listed with the dead URL that failed and the r
 | Teve Empresa (720p) | https://live-evg8.tv360.bitel.com.pe/bitel/tvempresaSRT/playlist.m3u8 | quarantined: HTTP 404 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | TIV Television (720p) | https://videohd.live:19360/8008/8008.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | TransMedia (720p) | https://edge.enhdtv.com/8064/index.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| TV A Folha (720p) | https://video01.logicahost.com.br/tvafolha/tvafolha/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| TRT (Venezuela) (410p) [Not 24/7] | https://vcp12.myplaytv.com/trt/trt/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| TV A Folha (720p) | https://video01.logicahost.com.br/tvafolha/tvafolha/playlist.m3u8 | quarantined: HTTP 404 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | TV Andes (720p) [Not 24/7] | https://vcp3.myplaytv.com/tvandes/tvandes/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | TV Modelo (720p) | https://video09.logicahost.com.br/tvmodelo/tvmodelo/playlist.m3u | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | TV Pantanal MS (360p) [Not 24/7] | https://5a2b083e9f360.streamlock.net/tvpantanal/tvpantanal.sdp/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
@@ -5590,7 +5639,6 @@ Every lost station in this run is listed with the dead URL that failed and the r
 | Q'hubo TV (410p) [Not 24/7] | https://5e85d90130e77.streamlock.net/6024/6024/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Raly TV (720p) | https://cloudvideo.servers10.com:8081/8072/index.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | RCG TV 2 (360p) [Not 24/7] | https://5caf24a595d94.streamlock.net:1937/stream56/stream56/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| RTG (720p) | https://5e50264bd6766.streamlock.net/radtvguerrero/videoradtvguerrero/playlist.m3u8 | HTTP 404 | open |
 | RTTV (720p) [Not 24/7] | https://cloudvideo.servers10.com:19360/8212/8212.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | RTV Católica Canal 40 (1080p) | https://stream.giostreaming.app/canal40/canal40.m3u8 | HTTP 404 | open |
 | Ruta 66 TV (1080p) [Not 24/7] | https://edge.livestreaminggroup.info/ruta66tvlive/index.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
@@ -5618,6 +5666,7 @@ Every lost station in this run is listed with the dead URL that failed and the r
 | XEJ-TDT (614p) | https://stream.oursnetworktv.com/latin/juarez50/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Distrito Comedia (1080p) | http://15.204.142.109:22880/TELEVISA-PROVEEDOR-DISTRITO-COMEDIA/index.m3u8 | HTTP 400 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Fora Tedio TV (720p) | https://stmv2.srvif.com/foratedio/foratedio/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| DW | https://jmp2.uk/stvp-GB1300001RX | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Komedia (576p) | http://176.118.197.101/Komediya/index.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Laff (576p) | https://tvsen3.aynaott.com/UC6a8nsf/index.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Albarquel | https://video-auth1.iol.pt/beachcam/bcalbarquel/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
@@ -5647,6 +5696,7 @@ Every lost station in this run is listed with the dead URL that failed and the r
 | Praia da Calada | https://video-auth1.iol.pt/beachcam/praiadacalada/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Praia da Rocha \| Estática | https://video-auth1.iol.pt/beachcam/bcrochaportimao/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Praia da Torre | https://video-auth1.iol.pt/beachcam/bctorre/playlist.m3u8 | quarantined: variant HTTP 404 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Praia das Maçãs | https://video-auth1.iol.pt/beachcam/praiadasmacas/playlist.m3u8 | HTTP 404 | open |
 | Praia das Moitas | https://video-auth1.iol.pt/beachcam/moitas/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Praia Osso da Baleia | https://video-auth1.iol.pt/beachcam/ossodabaleia/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Ria de Aveiro - Murtosa | https://video-auth1.iol.pt/beachcam/murtosa/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
@@ -5671,6 +5721,7 @@ Every lost station in this run is listed with the dead URL that failed and the r
 | Afro Magic Channel | https://video1.getstreamhosting.com:1936/8306/8306/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | ATXN3 (1080p) | https://cdn-atxn-01.vos360.video/Content/HLS/Live/channel(c55d1594-ad62-7434-aa17-4d71adb80f99)/index.m3u8 | quarantined: dns lookup failed (failed the deep check 1x, last 2026-12-31T19:07:46Z) | dropped — Dropped after deep re-probe: dns lookup failed; no same-channel replacement in the archive or source copies. |
 | Balchi TV (1080p) | https://rtmpcontrol.com:1936/balchitv-1/ngrp:balchitv-1_all/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Capital 21 (1080p) [Not 24/7] | https://video.cdmx.gob.mx/redes/stream.m3u8 | HTTP 404 | open |
 | Diaspora TV | https://s1.tvdatta.com:3978/live/diasporatvlive.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | El Sonorense (1080p) [Not 24/7] | https://s5.mexside.net:1936/elsonorense/elsonorense/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Ev-tele (720p) | https://playtv4k.live/live/EVTELE/index.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
@@ -5684,10 +5735,17 @@ Every lost station in this run is listed with the dead URL that failed and the r
 | Online TV Nusantara (720p) [Not 24/7] | https://5bf7b725107e5.streamlock.net/onlinetvnusantara/onlinetvnusantara/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | TV Vita | https://dash3.antik.sk/live/test_vita/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | UCL (1080p) | https://livedelta.cdn.antel.net.uy/out/u/url_canalu_2.m3u8?m=1670250741 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| DW | https://jmp2.uk/stvp-ES1300001QC | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Películas de Drama - Rakuten TV | https://jmp2.uk/stvp-ES2600003UM | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Acción - Rakuten TV | https://jmp2.uk/stvp-ES2600004BD | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Comedia - Rakuten TV | https://jmp2.uk/stvp-ES260000700 | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Sky Sports Classics | https://jmp2.uk/stvp-GB2700012HS | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Sky Sports Stories | https://jmp2.uk/stvp-GB2700013Y7 | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| PICK Monkey Rescue | https://jmp2.uk/stvp-GB270001473 | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Emergency 24/7 | https://jmp2.uk/stvp-GB270001538 | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Artist of the Year | https://jmp2.uk/stvp-GB2700016H5 | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Poldark | https://jmp2.uk/stvp-GB280000829 | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Sony One Comedy HITS | https://jmp2.uk/stvp-GB300003UI | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: candidate failed deep probe (playlist only, HTTP 403). |
+| Sony One Comedy TV | https://jmp2.uk/stvp-GB300005ZR | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: candidate failed deep probe (playlist only, HTTP 403). |
+| Sony One Dragons Den | https://jmp2.uk/stvp-GB300008I8 | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Dhar Mann TV | https://jmp2.uk/stvp-GB3600003B3 | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Mark Rober TV | https://jmp2.uk/stvp-GB4100001E2 | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | ANTV (Venezuela) (720p) | http://181.78.8.199:8000/play/a0fo/index.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | ATXN1 (1080p) | https://cdn-atxn-01.vos360.video/Content/HLS/Live/channel(616d6f49-eaec-6f7e-7186-2bbaf66c69c0)/index.m3u8 | quarantined: dns lookup failed (failed the deep check 1x, last 2026-12-31T19:07:46Z) | dropped — Dropped after deep re-probe: dns lookup failed; no same-channel replacement in the archive or source copies. |
 | ATXN2 (1080p) | https://cdn-atxn-01.vos360.video/Content/HLS/Live/channel(f97b5ddc-b7e4-dff8-9f10-8c16d0833639)/index.m3u8 | quarantined: dns lookup failed (failed the deep check 1x, last 2026-12-31T19:07:46Z) | dropped — Dropped after deep re-probe: dns lookup failed; no same-channel replacement in the archive or source copies. |
@@ -5704,6 +5762,7 @@ Every lost station in this run is listed with the dead URL that failed and the r
 | Aussie Treasure Hunters | https://i.mjh.nz/.r/aussietreasurehunters-fast.m3u8 | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Have You Been Paying Attention? | https://i.mjh.nz/.r/10-haveyoubeenpayingattention.m3u8 | quarantined: playlist only, HTTP 400 (failed the deep check 2x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Jamie Oliver | https://i.mjh.nz/.r/10-jamieoliver.m3u8 | quarantined: playlist only, HTTP 400 (failed the deep check 2x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Real Renovations | https://i.mjh.nz/.r/real-renovations-fast.m3u8 | html page, not a stream | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Sons and Daughters | https://i.mjh.nz/.r/sonsanddaughters-fast.m3u8 | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | ATN News | https://tvsen6.aynaott.com/da6WMXAk/index.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Bangla Vision | https://tvsen5.aynaott.com/tgUzpPc9r6xw/index.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
@@ -5730,49 +5789,26 @@ Every lost station in this run is listed with the dead URL that failed and the r
 | Willow Extra | http://27.124.71.27/Willow_Extra/index.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | WTAP Parkersburg WV | https://s12host5.localnow.api.cms.amdvids.com/v1/master/c189661feba961c19bc5fb60b57879ee9b84548a/config16/wtap-xos1-input-1/wtap-xos1-input-1.isml/index.m3u8?ads.cdnhost=s12host5.localnow.api.cms.amdvids.com&ads.playbackid=0D28EF91-44C8-428C-9E0C-B17923E77826&ads.n1=rule_id&ads.v1=3DD25AFA-F895-4BAA-9D6D-089AAD5E7187-1781621125&ads.n3=qp_content_id&ads.v3=0D28EF91-44C8-428C-9E0C-B17923E77826&ads.n4=content_name&ads.v4=WTAP+Parkersburg+WV&ads.n21=h&ads.v21=1080&ads.n22=content_custom_2_param&ads.v22=AMDB013832&ads.n23=gpp_sid&ads.v23=&ads.n24=channel_name&ads.v24=WTAP+Parkersburg+WV&ads.n25=app_bundle&ads.v25=&ads.n26=us_privacy&ads.v26=1NYY&ads.n27=app_name&ads.v27=&ads.n28=channel_brand_id&ads.v28=AMDB013832&ads.n29=ifa_type&ads.v29=&ads.n30=content_provider&ads.v30=wtap-parkersburg&ads.n31=channel_corp&ads.v31=Gray+Local+Media&ads.n32=device_type&ads.v32=&ads.n33=content_custom_3_param&ads.v33=channel&ads.n34=cust_devicename&ads.v34=desktop_web&ads.n35=device_make&ads.v35=&ads.n36=content_producer_name&ads.v36=Gray+Local+Media&ads.n37=content_type&ads.v37=channel&ads.n38=gpp&ads.v38=&ads.n39=channel_rating&ads.v39=TV-PG&ads.n40=channel_company_id&ads.v40=AMDP500580&ads.n41=channel_title&ads.v41=WTAP+Parkersburg+WV&ads.n42=channel_ext_id&ads.v42=&ads.n43=channel_id&ads.v43=0D28EF91-44C8-428C-9E0C-B17923E77826&ads.n44=channel_language&ads.v44=en&ads.n45=pos&ads.v45=midroll&ads.n46=app_store_url&ads.v46=&ads.n47=dnt&ads.v47=&ads.n48=channel_genre&ads.v48=News&ads.n49=ip&ads.v49=187.14.239.54&ads.n50=url&ads.v50=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ads.n51=content_livestream&ads.v51=1&ads.n52=ua&ads.v52=Mozilla%2F5.0+%28Windows+NT+10.0%3B+Win64%3B+x64%29+AppleWebKit%2F537.36+%28KHTML%2C+like+Gecko%29+Chrome%2F122.0.0.0+Safari%2F537.36&ads.n53=app_version&ads.v53=0.0.0&ads.n54=did&ads.v54=&ads.n55=w&ads.v55=1920&ads.n56=content_custom_1_param&ads.v56=0D28EF91-44C8-428C-9E0C-B17923E77826&ads.n57=network_name&ads.v57=wtap-parkersburg&ads.n58=device_model&ads.v58= | quarantined: playlist only, HTTP 404 (failed the deep check 2x, last 2026-12-25T13:49:15Z) | dropped — Dropped: candidate failed deep probe (playlist only, HTTP 404). |
 | Aleph Business (1280p) | https://streamw.m.ro/Aleph/ngrp:Alephbiz.stream_all/playlist.m3u8 | quarantined: empty HLS playlist (failed the deep check 2x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Películas Top - Rakuten TV | https://jmp2.uk/stvp-ES2600013H4 | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Bloomberg Originals | https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-61d73c3ca7b7c7f703418518/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Bloomberg Originals | https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-61d73c3ca7b7c7f703418518/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Bloomberg Originals | https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-61d73c3ca7b7c7f703418518/?X-Plex-Token=S4tat1GcF-AoMgCBPD_i | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Planeta de Cine | https://jmp2.uk/stvp-ES2800001G7 | quarantined: playlist only, HTTP 400 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| MyPadel TV | https://jmp2.uk/stvp-ES30000091V | quarantined: playlist only, HTTP 400 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Sony One Shark Tank | https://jmp2.uk/stvp-ES300004C9 | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Sony One The Blacklist | https://jmp2.uk/stvp-ES300005EL | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Anime Visión Classics | https://jmp2.uk/stvp-ES3000288I | quarantined: playlist only, HTTP 400 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Champion TV | https://stream.berosat.live/hls/champion-tv/champion-tv.m3u8 | html page, not a stream | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Fox Business Network (576p) | https://tvsen6.aynaott.com/foxbusiness/index.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | HOY 76 | http://70.39.201.210/gatt?id=gat%3A%3Ahoy76 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Le Nouveau Manager TV | https://lnmlive.com/live/lnmtv.m3u8 | quarantined: HTTP 404 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | MNTV | https://www.khuwemultimedia.com/hls/mntv/mntv.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Anime Visión | https://jmp2.uk/stvp-ES300029LP | quarantined: playlist only, HTTP 400 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | CS History | https://sktv.mxnticek.eu/new/stream.php?ch=CS+History | HTTP 404 | dropped — Dropped: candidate failed deep probe (HTTP 404). |
-| Dhar Mann TV | https://jmp2.uk/stvp-ES3800002V5 | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Mark Rober TV | https://jmp2.uk/stvp-ES4100001XD | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Rugby Challenge | https://jmp2.uk/stvp-ES4300004JP | quarantined: playlist only, HTTP 400 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Cry Babies | https://jmp2.uk/stvp-ES4400005EJ | quarantined: playlist only, HTTP 400 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| El Confidencial | https://jmp2.uk/stvp-ESBC1400001L8 | quarantined: playlist only, HTTP 400 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Cines Verdi TV | https://jmp2.uk/stvp-ESBC2700011AZ | quarantined: playlist only, HTTP 400 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Cine Feel Good – Verdi TV | https://jmp2.uk/stvp-ESBC2700012RP | quarantined: playlist only, HTTP 400 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| El País | https://jmp2.uk/stvp-ESBC39000033J | quarantined: playlist only, HTTP 400 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Pocoyó | https://jmp2.uk/stvp-ESBC3900004ED | quarantined: playlist only, HTTP 400 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| La Abeja Maya | https://jmp2.uk/stvp-ESBD3200002V5 | quarantined: playlist only, HTTP 400 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Red Bull TV | https://jmp2.uk/stvp-FR1700004PK | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Sony One Action HITS | https://jmp2.uk/stvp-FR3000139Z | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Dhar Mann TV | https://jmp2.uk/stvp-FR3800005NP | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| DW | https://jmp2.uk/stvp-GB1300001RX | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| JOJO TV | https://jmp2.uk/stvp-IN800016BA | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Sony One Serie da Ridere | https://jmp2.uk/stvp-IT3000035B | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Sony One Film d’azione | https://jmp2.uk/stvp-IT300004KM | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Sony One Film divertenti | https://jmp2.uk/stvp-IT300005J9 | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Sony One Gli imperdibili | https://jmp2.uk/stvp-IT300006W3 | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Un medico in famiglia | https://jmp2.uk/stvp-IT4000061Q | quarantined: playlist only, HTTP 400 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| LBA Classics | https://jmp2.uk/stvp-IT4000089R | quarantined: playlist only, HTTP 400 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Studio Uno | https://jmp2.uk/stvp-IT700005C9 | quarantined: playlist only, HTTP 400 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| A tu per tu | https://jmp2.uk/stvp-IT900013AJ | quarantined: playlist only, HTTP 400 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Nostalgia (Russia) (576p) | http://176.118.197.101/Nostalgiya/index.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Retro (576p) | http://176.118.197.101/Retro/index.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Sky Sports Classics | https://jmp2.uk/stvp-GB2700012HS | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Sky Sports Stories | https://jmp2.uk/stvp-GB2700013Y7 | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| PICK Monkey Rescue | https://jmp2.uk/stvp-GB270001473 | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Emergency 24/7 | https://jmp2.uk/stvp-GB270001538 | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Artist of the Year | https://jmp2.uk/stvp-GB2700016H5 | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Poldark | https://jmp2.uk/stvp-GB280000829 | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Sony One Comedy HITS | https://jmp2.uk/stvp-GB300003UI | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: candidate failed deep probe (playlist only, HTTP 403). |
-| Sony One Comedy TV | https://jmp2.uk/stvp-GB300005ZR | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: candidate failed deep probe (playlist only, HTTP 403). |
-| Sony One Thriller TV | https://jmp2.uk/stvp-GB3000061H | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: candidate failed deep probe (playlist only, HTTP 403). |
-| Sony One Dragons Den | https://jmp2.uk/stvp-GB300008I8 | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Dhar Mann TV | https://jmp2.uk/stvp-GB3600003B3 | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| DeAPlaneta Kids | https://jmp2.uk/stvp-ITBD3200007SZ | quarantined: playlist only, HTTP 400 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | 3 Stones TV (240p) [Not 24/7] | https://goliveafrica.media:9998/live/64d21e682fd26/index.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | A12 TV | https://video1.getstreamhosting.com:1936/8250/8250/manifest.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Al Maghribia (1080p) | http://185.9.2.18/chid_205/index.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
@@ -5817,9 +5853,8 @@ Every lost station in this run is listed with the dead URL that failed and the r
 | Rádio RTP Ópera | https://streaming-live.rtp.pt/liveradio/antena2opera80a/playlist.m3u8 | quarantined: empty HLS playlist (failed the deep check 2x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Rádio Universitária do Minho | https://centova.radio.com.pt/proxy/558 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Rádio Vale do Minho | http://centova.radio.com.pt:9434 | html page, not a stream | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Mark Rober TV | https://jmp2.uk/stvp-GB4100001E2 | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | FreeTV Drama | https://api-ott-oly-fv.ottera.tv/loggingmediaurlpassthrough/a.m3u8?version=12&id=19353&partner=vizio_syndication&device_id=%7BADID%7D&us_privacy=%7BUSPRIVACY%7D&lmt=%7BLMT%7D&ifa_type=%7BIFATYPE%7D&app_bundle=%7BAPP_BUNDLE%7D&app_name=%7BAPP_NAME%7D&app_store_url=%7BAPP_STORE_URL%7D&app_domain=%7BDOMAIN%7D&device_height=%7BHEIGHT%7D&device_width=%7BWIDTH%7D&device_make=%7BDEVICE_MAKE%7D&vizdartoken=eyJhdWQiOiIyNDMiLCJ3ZnBjaWQiOjQ5NjM3MzA4Mjd9 | HTTP 400 | dropped — Dropped: candidate failed deep probe (HTTP 400). |
-| FreeTV Estelar | https://api-ott-oly-fv.ottera.tv/loggingmediaurlpassthrough/a.m3u8?version=12&id=23368&partner=vizio_syndication&device_id=%7BADID%7D&us_privacy=%7BUSPRIVACY%7D&lmt=%7BLMT%7D&ifa_type=%7BIFATYPE%7D&app_bundle=%7BAPP_BUNDLE%7D&app_name=%7BAPP_NAME%7D&app_store_url=%7BAPP_STORE_URL%7D&app_domain=%7BDOMAIN%7D&device_height=%7BHEIGHT%7D&device_width=%7BWIDTH%7D&device_make=%7BDEVICE_MAKE%7D&vizdartoken=eyJhdWQiOiIyNDMiLCJ3ZnBjaWQiOjQ3NTEwNjE4MTd9 | HTTP 400 | dropped — Dropped: candidate failed deep probe (HTTP 400). |
+| Hala London (1080p) | https://halalondon-live.ercdn.net/halalondon/halalondon.m3u8 | HTTP 404 | dropped — Dropped: confirmed dead in checked run 20261231T172522Z-3087; no untried replacement candidate in the archive or source copies. |
 | QVC Style Ⓢ | https://qvcuk-live.akamaized.net/hls/live/2097112/qst/3/3.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | QVC UK Ⓢ | https://qvcuk-live.akamaized.net/hls/live/2097112/qvc/3/3.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Sheffield Live TV (360p) [Not 24/7] | http://tv.sheffieldlive.org/hls/main.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
@@ -5848,6 +5883,7 @@ Every lost station in this run is listed with the dead URL that failed and the r
 | Canal Luz Televisión | https://5f71743aa95e4.streamlock.net:1936/CanalLuz/enDirecto/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Cartaya TV | https://video3.lhdserver.es/cartayatv/live.m3u8 | HTTP 404 | dropped — Dropped: confirmed dead in checked run 20261231T172522Z-3087; no untried replacement candidate in the archive or source copies. |
 | Onda Cádiz | https://ondacadiztv.es:30443/octv/directo_multi/playlist.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+| Telemotril (1080p) | https://video.telemotril.com/telemotril-channel-1/index.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Z (1080p) | https://stream.ztv.zp.ua/hls/live.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | A3 Bikini | https://playlist.xtemus.com/play.php?ch=t256y454t415941586y21343 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | abc News | https://playlist.xtemus.com/play.php?ch=t256y454t415941586u2z213 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
@@ -5881,7 +5917,6 @@ Every lost station in this run is listed with the dead URL that failed and the r
 | +tdp | https://ztnr.rtve.es/ztnr/6712402.m3u8 | HTTP 404 | dropped — Dropped: candidate failed deep probe (playlist only, HTTP 403). |
 | Beteve (1080p) | https://cdnapisec.kaltura.com/p/2346171/sp/234617100/playManifest/entryId/1_vfibi2fe/protocol/https/format/applehttp/a.m3u8?referrer=aHR0cHM6Ly9iZXRldmUuY2F0 | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Canal 10 Emporda (360p) [Not 24/7] | https://ventdelnord.tv:8080/escala/directe.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| Garage TV Latin America | https://stream1.sersat.com/hls/garagetv.m3u8 | HTTP 404 | open |
 | Shine TV | https://c.mjh.nz/shine-tv.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | 4FUN TV Polonia PL | https://stream.4fun.tv:8888/sd/4fun.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | VM Latino Costa Rica | https://59ef525c24caa.streamlock.net/vmtv/vmlatino/playlist.m3u8 | HTTP 404 | open |
@@ -5893,7 +5928,6 @@ Every lost station in this run is listed with the dead URL that failed and the r
 | 2x2_english | https://mci01.nive.live/18/index.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | 4GTV | https://4gtv.ngrok.app/hls/stream.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Eel Channel | https://mci01.nive.live/28/index.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
-| JOJO TV | https://jmp2.uk/stvp-IN800016BA | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Canal 13 Canarias | https://eu1.servers10.com:8081/8316/index.m3u8 | HTTP 404 | dropped — Dropped: confirmed dead in checked run 20261231T172522Z-3087; no untried replacement candidate in the archive or source copies. |
 | Este Canal TV | http://stream.estecanaltv.com:8009/live/stream/index.m3u8 | HTTP 400 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | La 2 Canarias | https://rtvelivestream.rtve.es/rtvesec/can/la2_can_main_dvr.m3u8 | quarantined: playlist only, HTTP 403 (failed the deep check 1x, last 2026-12-25T13:49:15Z) | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
@@ -5961,3 +5995,10 @@ Every lost station in this run is listed with the dead URL that failed and the r
 | Rakuten TV Thrillers Spain (1080p) | https://thriller-rakuten-tv-es.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6480/master.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | Rakuten TV Thrillers UK (1080p) | https://thriller-rakuten-tv-uk.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6482/master.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
 | RTV Rijnmond Extra (1080p) | http://dcur8bjarl5c2.cloudfront.net/live/rijnmond/tv-extra/index.m3u8 | HTTP 404 | dropped — Dropped: no untried replacement candidate in the archive or source copies. |
+
+## Recheck pass 2027-01-01 (run 20270101T040409Z-3296)
+
+- **Quarantine:** 3,044 entries; 2,358 with last_seen at least 7 days before the run (04:04:09Z). `verify_playlists.py` is read-only for quarantine, so **0 entries expired on this pass**; `quarantine.json` is unchanged.
+- **TSN 1, TSN 2, TSN 4 (cdn98.com, streams 904216/904215/904213):** the three network-layer `dropped` ledger rows were removed from `link-triage-decisions.json`, so they are back to unverified. Network-layer failures (RemoteDisconnected) are never recorded as dead.
+- **Probe dry-run (`probe_lost_stations.py --dry-run`):** 4 new candidate URLs (the three TSN rows plus ICI Explora), all `unreachable` RemoteDisconnected, 0 working, 0 deep-confirmed dead. The non-dry run was not executed: it records every non-working result as `dropped` and has no unverified state, so it would have re-dropped network-layer failures.
+- **Candidate coverage:** the triage JSON lists 31 lost stations with candidates, not 39. Not every candidate has a ledger decision yet; the 4 listed above are still pending.
