@@ -10,6 +10,14 @@ This GitHub file is the short index. The detailed Doc and the append-only [`play
 > [Atom feed](https://cgyegcvcecvoc.github.io/PremiumTV/data/feed.xml) show it.
 > If the site does not show a change, the generator was not re-run.
 
+## 2027-01-01 — Version 1.1.53: Deep-check catch-up guard
+
+- **Deep link check.** `link-check.yml` runs on the `playlists/logs/run-deep-check.txt` push switch and on `workflow_dispatch`, and writes a `deep_check` entry to `playlists/run-history.jsonl`.
+- **Schedule guard.** `schedule-guard.yml` and `scripts/schedule_guard.py` catch up on late or dropped deep checks.
+- **Country playlists.** Lone-spare category folds applied to Australia, Canada, Kuwait, Romania and Spain (`scripts/fold_published_singletons.py --check` passes).
+- **PR 269 carried forward.** Workflow, script and test changes from PR 269 are on this branch; its generated churn is not.
+- **Release plumbing.** VERSION 1.1.52 → 1.1.53 (`versionCode 101530000`); `release-notes-1.1.53.md` added; Android, macOS and iOS version surfaces regenerated from VERSION.
+
 ## 2027-01-01 — Version 1.1.52: NFL reports and link triage
 
 - **NFL Network reports (#264, #265) — nothing could be verified working from this environment.** The five published NFL Network feeds in `playlists/live/USA.m3u` (main `23.237.104.27:8080`; Backups 1–4 `463758a0.ucomist.net`, `b3659824.rossteleccom.net`, `sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw`, `weqcffv8.vexiumis.top`) were deep-probed with `link_check.verify_link(deep=True)`: every one failed at the network layer (connection reset/disconnected; no HTTP verdict) because the agent sandbox can reach GitHub only. The priority-channel hunt ran (`channel_hunt.py --channel "NFL Network" --channel "NFL Network US" --github-search --max-per-channel 6`): 38 candidates, 0 deep-probe-working, nothing published — `playlists/sources/priority-channels.m3u` and `playlists/live/USA.m3u` are unchanged. `report_intake.py` (report only) still lists both issues as broken; `--apply` was not run, and #264 and #265 remain open. The published backups were left in place: a network-layer failure is not a confirmed-dead verdict.
