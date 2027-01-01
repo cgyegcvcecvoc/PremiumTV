@@ -1,252 +1,168 @@
 {
   "schema": 1,
-  "generated_utc": "2027-01-01T15:32:41Z",
-  "entries": 10,
-  "fixtures": 10,
+  "generated_utc": "2027-01-01T17:08:32Z",
+  "entries": 6,
+  "fixtures": 6,
   "non_fixture_entries": 0,
   "non_fixture_working": 0,
   "non_fixture_dropped": 0,
-  "working_entries": 9,
-  "published_entries": 9,
-  "published_fixtures": 9,
+  "working_entries": 5,
+  "published_entries": 5,
+  "published_fixtures": 5,
   "refused_fixtures": 1,
   "dropped_entries": 1,
   "dropped_403": 0,
-  "dropped_404": 0,
+  "dropped_404": 1,
   "dropped_other": 0,
-  "dropped_retired": 1,
+  "dropped_retired": 0,
   "status_counts": {
-    "dead": 1,
-    "working": 9
+    "offline": 1,
+    "working": 5
   },
   "refused": [
     {
-      "key": "nbabasketball|losangeleslakers|neworleanspelicans",
-      "title": "New Orleans Pelicans vs. Los Angeles Lakers",
-      "sport": "NBA Basketball",
+      "key": "soccer|alhilal|alnassr",
+      "title": "Al Nassr vs. Al Hilal",
+      "sport": "Soccer",
       "entries": 1
     }
   ],
   "fixtures_detail": [
     {
-      "key": "hockeyworldcupu20|canadau20|czechrepublicu20",
-      "title": "Czech Republic U20 vs. Canada U20",
-      "sport": "Hockey World Cup U20",
+      "key": "soccer|bristolcity|westhamunited",
+      "title": "Bristol City vs. West Ham United",
+      "sport": "Soccer",
       "entries": 1,
       "working": 1,
       "refused": false,
       "feeds": [
         {
-          "name": "[Hockey World Cup U20] Czech Republic U20 vs Canada U20 2 (FAWA)",
-          "url": "https://live-ng.kinescopecdn.net/6fc6ec88-623c-4de9-b11b-38fe7999a94f/master.m3u8",
-          "sha256": "610e102e1c3de3fb7294857f1a249af765d966c26d674ea92ea98e453368e12c",
+          "name": "[Championship] Bristol City vs West Ham United (iSTRMEAST)",
+          "url": "https://chatgpt.hereisman.net/playlist/63821/load-playlist-multi",
+          "sha256": "27fd43a78b218a70b6cf89fe34348a52ed928c302692df8461480c593bb9c770",
           "status": "working",
           "outcome": "working",
           "http_status": 200,
           "reason": "hls, segment ok (65536 bytes)",
           "segment_ok": true,
-          "kind": "hls-variant (2225 kbps)"
+          "kind": "hls-variant (12000 kbps)"
         }
       ]
     },
     {
-      "key": "hockeyworldcupu20|swedenu20|usau20",
-      "title": "USA U20 vs. Sweden U20",
-      "sport": "Hockey World Cup U20",
+      "key": "soccer|charlton|swanseacity",
+      "title": "Swansea City vs. Charlton",
+      "sport": "Soccer",
       "entries": 1,
       "working": 1,
       "refused": false,
       "feeds": [
         {
-          "name": "[Hockey World Cup U20] USA U20 vs Sweden U20 2 (FAWA)",
-          "url": "https://live-ng.kinescopecdn.net/4e8d11dd-1e69-41a2-85e9-0cca5f807b42/master.m3u8",
-          "sha256": "eb7bff0cd31a173ccbf8002e138f367914d153b28be8cc3313ba7ec6b5bef3fd",
+          "name": "[English Championship] Swansea City vs Charlton (FAWA)",
+          "url": "http://193.47.62.44/hls/J888AA.m3u8",
+          "sha256": "fd1fc58d6646d12933951b5fb48b50980601c1b92f5a3fadfb89b5afa92196b6",
           "status": "working",
           "outcome": "working",
           "http_status": 200,
-          "reason": "hls, segment ok (62299 bytes)",
+          "reason": "hls, segment ok (65536 bytes)",
           "segment_ok": true,
-          "kind": "hls-variant (2225 kbps)"
+          "kind": "hls-media"
         }
       ]
     },
     {
-      "key": "nbabasketball|losangeleslakers|neworleanspelicans",
-      "title": "New Orleans Pelicans vs. Los Angeles Lakers",
-      "sport": "NBA Basketball",
+      "key": "soccer|qpr|watford",
+      "title": "Watford vs. QPR",
+      "sport": "Soccer",
+      "entries": 1,
+      "working": 1,
+      "refused": false,
+      "feeds": [
+        {
+          "name": "[English Championship] Watford vs QPR (FAWA)",
+          "url": "http://193.47.62.59/hls/LVVVAA.m3u8",
+          "sha256": "cf15ec3f6f0009532e7a411cc017d17baaffd412b044be2102cfb50911b49e7e",
+          "status": "working",
+          "outcome": "working",
+          "http_status": 200,
+          "reason": "hls, segment ok (65536 bytes)",
+          "segment_ok": true,
+          "kind": "hls-media"
+        }
+      ]
+    },
+    {
+      "key": "soccer|stokecity|westbromwich",
+      "title": "West Bromwich vs. Stoke City",
+      "sport": "Soccer",
+      "entries": 1,
+      "working": 1,
+      "refused": false,
+      "feeds": [
+        {
+          "name": "[English Championship] West Bromwich vs Stoke City (FAWA)",
+          "url": "http://193.47.62.50/hls/IBBBAA.m3u8",
+          "sha256": "ccc13143dd1ecff1548905cbd33a6aec0f9601379f6e187dbabc739e4faf1fe6",
+          "status": "working",
+          "outcome": "working",
+          "http_status": 200,
+          "reason": "hls, segment ok (65536 bytes)",
+          "segment_ok": true,
+          "kind": "hls-media"
+        }
+      ]
+    },
+    {
+      "key": "soccer|bolton|wrexham",
+      "title": "Wrexham vs. Bolton",
+      "sport": "Soccer",
+      "entries": 1,
+      "working": 1,
+      "refused": false,
+      "feeds": [
+        {
+          "name": "[English Championship] Wrexham vs Bolton (FAWA)",
+          "url": "http://193.47.62.44/hls/J888AAA.m3u8",
+          "sha256": "c421a459babd837ffcfc1e2ab47d9fdfc3dc9a695d9b2ff33edd342e1c8f4792",
+          "status": "working",
+          "outcome": "working",
+          "http_status": 200,
+          "reason": "hls, segment ok (65536 bytes)",
+          "segment_ok": true,
+          "kind": "hls-media"
+        }
+      ]
+    },
+    {
+      "key": "soccer|alhilal|alnassr",
+      "title": "Al Nassr vs. Al Hilal",
+      "sport": "Soccer",
       "entries": 1,
       "working": 0,
       "refused": true,
       "feeds": [
         {
-          "name": "[NBA Basketball] New Orleans Pelicans vs Los Angeles Lakers 2 (FAWA)",
-          "url": "https://live-ng.kinescopecdn.net/fd34effa-a798-4943-861e-631b6c241e3d/master.m3u8",
-          "sha256": "2119adc791dece10a60da99b27de7cae979399dc453cbab9250134988b988b78",
-          "status": "dead",
-          "outcome": "dropped_retired",
-          "http_status": 0,
-          "reason": "retired after a previous dead probe",
+          "name": "[Saudi Premier League] Al Nassr vs Al Hilal (FAWA)",
+          "url": "http://193.47.62.55/hls/BSSSAAAAAQ.m3u8",
+          "sha256": "689ac6e930cf2ec87c2a93b66e7c2c97964847687e93d25de40c4827d4d30261",
+          "status": "offline",
+          "outcome": "dropped_404",
+          "http_status": 404,
+          "reason": "HTTP 404",
           "segment_ok": null,
-          "kind": "retired"
-        }
-      ]
-    },
-    {
-      "key": "nbabasketball|miamiheat|oklahomacitythunder",
-      "title": "Oklahoma City Thunder vs. Miami Heat",
-      "sport": "NBA Basketball",
-      "entries": 1,
-      "working": 1,
-      "refused": false,
-      "feeds": [
-        {
-          "name": "[NBA Basketball] Oklahoma City Thunder vs Miami Heat 2 (FAWA)",
-          "url": "https://live-ng.kinescopecdn.net/8696a979-b055-4817-8076-f99e87032fb6/master.m3u8",
-          "sha256": "6edd681a00ef87c9e41ea092e8359eec3b1e090366f06b4cc25f55f81976f773",
-          "status": "working",
-          "outcome": "working",
-          "http_status": 200,
-          "reason": "hls, segment ok (62299 bytes)",
-          "segment_ok": true,
-          "kind": "hls-variant (2225 kbps)"
-        }
-      ]
-    },
-    {
-      "key": "nbabasketball|newyorkknicks|phoenixsuns",
-      "title": "Phoenix Suns vs. New York Knicks",
-      "sport": "NBA Basketball",
-      "entries": 1,
-      "working": 1,
-      "refused": false,
-      "feeds": [
-        {
-          "name": "[NBA Basketball] Phoenix Suns vs New York Knicks 2 (FAWA)",
-          "url": "https://live-ng.kinescopecdn.net/418ed5ea-bca2-4a53-9865-82371d2007dc/master.m3u8",
-          "sha256": "7d92694a446a37cf8d2b774855893657386f26bd0078258645e6f7464c01ff32",
-          "status": "working",
-          "outcome": "working",
-          "http_status": 200,
-          "reason": "hls, segment ok (62299 bytes)",
-          "segment_ok": true,
-          "kind": "hls-variant (2225 kbps)"
-        }
-      ]
-    },
-    {
-      "key": "nbabasketball|brooklynnets|sacramentokings",
-      "title": "Sacramento Kings vs. Brooklyn Nets",
-      "sport": "NBA Basketball",
-      "entries": 1,
-      "working": 1,
-      "refused": false,
-      "feeds": [
-        {
-          "name": "[NBA Basketball] Sacramento Kings vs Brooklyn Nets 2 (FAWA)",
-          "url": "https://live-ng.kinescopecdn.net/493808aa-4dab-4672-b9c0-47a85b2a5539/master.m3u8",
-          "sha256": "b26b4880d7ec755a01ce728b7aba6fb123bfd437d8b0673bba060a3f56b927b7",
-          "status": "working",
-          "outcome": "working",
-          "http_status": 200,
-          "reason": "hls, segment ok (62299 bytes)",
-          "segment_ok": true,
-          "kind": "hls-variant (2225 kbps)"
-        }
-      ]
-    },
-    {
-      "key": "nhlhockey|calgaryflames|winnipegjets",
-      "title": "Calgary Flames vs. Winnipeg Jets",
-      "sport": "NHL Hockey",
-      "entries": 1,
-      "working": 1,
-      "refused": false,
-      "feeds": [
-        {
-          "name": "[NHL Hockey] Calgary Flames vs Winnipeg Jets (FAWA)",
-          "url": "https://live-ng.kinescopecdn.net/1e94c7a3-c51e-4a73-a274-829b48db16ef/master.m3u8",
-          "sha256": "fac06ec7e63711ed04e26874495cb69de5a7e290f44a5401887d2288d66e898c",
-          "status": "working",
-          "outcome": "working",
-          "http_status": 200,
-          "reason": "hls, segment ok (62299 bytes)",
-          "segment_ok": true,
-          "kind": "hls-variant (2225 kbps)"
-        }
-      ]
-    },
-    {
-      "key": "nhlhockey|dallasstars|newyorkrangers",
-      "title": "Dallas Stars vs. New York Rangers",
-      "sport": "NHL Hockey",
-      "entries": 1,
-      "working": 1,
-      "refused": false,
-      "feeds": [
-        {
-          "name": "[NHL Hockey] Dallas Stars vs New York Rangers (FAWA)",
-          "url": "https://live-ng.kinescopecdn.net/59e63d33-215a-45e9-8533-ade96053086c/master.m3u8",
-          "sha256": "b6de7b8fb3179dc6ac8b6ad6942eb932abfed761b0e144a044d089660e9b7c76",
-          "status": "working",
-          "outcome": "working",
-          "http_status": 200,
-          "reason": "hls, segment ok (65536 bytes)",
-          "segment_ok": true,
-          "kind": "hls-variant (2225 kbps)"
-        }
-      ]
-    },
-    {
-      "key": "nhlhockey|coloradoavalanche|utahmammoth",
-      "title": "Utah Mammoth vs. Colorado Avalanche",
-      "sport": "NHL Hockey",
-      "entries": 1,
-      "working": 1,
-      "refused": false,
-      "feeds": [
-        {
-          "name": "[NHL Hockey] Utah Mammoth vs Colorado Avalanche (FAWA)",
-          "url": "https://live-ng.kinescopecdn.net/8ed5a7dc-9813-48ed-8526-4760873bdd57/master.m3u8",
-          "sha256": "56c7b6bbcddb9bfc1581b742b1218abbc3f3b06db24501a3b54a381befaed386",
-          "status": "working",
-          "outcome": "working",
-          "http_status": 200,
-          "reason": "hls, segment ok (65536 bytes)",
-          "segment_ok": true,
-          "kind": "hls-variant (2225 kbps)"
-        }
-      ]
-    },
-    {
-      "key": "nhlhockey|stlouisblues|vegasgoldenknights",
-      "title": "Vegas Golden Knights vs. St Louis Blues",
-      "sport": "NHL Hockey",
-      "entries": 1,
-      "working": 1,
-      "refused": false,
-      "feeds": [
-        {
-          "name": "[NHL Hockey] Vegas Golden Knights vs St Louis Blues (FAWA)",
-          "url": "https://live-ng.kinescopecdn.net/b05df00e-4cfe-42fa-97d4-63b60da0ca92/master.m3u8",
-          "sha256": "3d7e06e19775863bdbfff0200e3928157cd0259ea3ac49d4b20734881664321f",
-          "status": "working",
-          "outcome": "working",
-          "http_status": 200,
-          "reason": "hls, segment ok (62158 bytes)",
-          "segment_ok": true,
-          "kind": "hls-variant (2225 kbps)"
+          "kind": ""
         }
       ]
     }
   ],
   "singleton_feeds": [],
   "dropped_event_url_sha256": [
-    "2119adc791dece10a60da99b27de7cae979399dc453cbab9250134988b988b78"
+    "689ac6e930cf2ec87c2a93b66e7c2c97964847687e93d25de40c4827d4d30261"
   ],
-  "retired_event_url_sha256": [
-    "2119adc791dece10a60da99b27de7cae979399dc453cbab9250134988b988b78"
+  "retired_event_url_sha256": [],
+  "newly_retired_event_url_sha256": [
+    "689ac6e930cf2ec87c2a93b66e7c2c97964847687e93d25de40c4827d4d30261"
   ],
-  "newly_retired_event_url_sha256": [],
   "playlist": "/home/runner/work/PremiumTV/PremiumTV/playlists/PremiumTV.m3u",
   "applied": true
 }

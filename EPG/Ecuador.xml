@@ -12,6 +12,10 @@
     <display-name>El Sol Network TV</display-name>
     <icon src="https://i.imgur.com/TIH3zlP.png" />
   </channel>
+  <channel id="InfinitaTV.ec@SD">
+    <display-name>Infinita TV (1080p)</display-name>
+    <icon src="https://i.imgur.com/1nHxdkR.png" />
+  </channel>
   <channel id="LaPerlaRadioTV.ec@SD">
     <display-name>La Perla Radio TV (720p) [Not 24/7]</display-name>
     <icon src="https://i.imgur.com/8wDMgmB.jpg" />
@@ -27,10 +31,6 @@
   <channel id="RadioAlegria985FM.ec@SD">
     <display-name>Radio Alegria 98.5 FM</display-name>
     <icon src="https://i.imgur.com/N00aS3x.png" />
-  </channel>
-  <channel id="RadioAmericaEstereoGuayaquil.ec@SD">
-    <display-name>Radio America Estereo Guayaquil (360p)</display-name>
-    <icon src="https://i.imgur.com/gUqKymM.png" />
   </channel>
   <channel id="RadioAmericaEstereoIbarra.ec@SD">
     <display-name>Radio America Estereo Ibarra (720p)</display-name>
@@ -267,14 +267,6 @@
     <display-name>TV Legislativa (1080p) [Not 24/7]</display-name>
     <icon src="https://i.imgur.com/3Y6Lp5l.png" />
   </channel>
-  <programme start="20270101090000 +0000" stop="20270101100000 +0000" channel="EcuadorTV.ec@SD">
-    <title>Dr. 7</title>
-    <category lang="es">Educational</category>
-  </programme>
-  <programme start="20270101100000 +0000" stop="20270101110000 +0000" channel="EcuadorTV.ec@SD">
-    <title>Encuadre latinoamericano</title>
-    <category lang="es">default</category>
-  </programme>
   <programme start="20270101110000 +0000" stop="20270101113000 +0000" channel="EcuadorTV.ec@SD">
     <title>DW</title>
     <category lang="es">default</category>
@@ -528,13 +520,17 @@
     <title>Calles con historia</title>
     <category lang="es">default</category>
   </programme>
-  <programme start="20270101074500 +0000" stop="20270101100000 +0000" channel="Ecuavisa.ec@Quito">
-    <title>El combo amarillo</title>
+  <programme start="20270103160000 +0000" stop="20270103163000 +0000" channel="EcuadorTV.ec@SD">
+    <title>Economía al Día</title>
     <category lang="es">default</category>
-    <rating system="MPAA">TVPG
-    
-      <value>TVPG</value>
-    </rating>
+  </programme>
+  <programme start="20270103163000 +0000" stop="20270103170000 +0000" channel="EcuadorTV.ec@SD">
+    <title>Un gol olvidado</title>
+    <category lang="es">Documentary</category>
+  </programme>
+  <programme start="20270103170000 +0000" stop="20270103180000 +0000" channel="EcuadorTV.ec@SD">
+    <title>Honores policiales</title>
+    <category lang="es">default</category>
   </programme>
   <programme start="20270101100000 +0000" stop="20270101113000 +0000" channel="Ecuavisa.ec@Quito">
     <title>Viaje al centro de la tierra</title>
@@ -704,13 +700,9 @@
     <title>Vistazo al 2026</title>
     <category lang="es">default</category>
   </programme>
-  <programme start="20270101074500 +0000" stop="20270101100000 +0000" channel="Ecuavisa.ec@Guayaquil">
-    <title>El combo amarillo</title>
+  <programme start="20270103163000 +0000" stop="20270103173000 +0000" channel="Ecuavisa.ec@Quito">
+    <title>Esta semana</title>
     <category lang="es">default</category>
-    <rating system="MPAA">TVPG
-    
-      <value>TVPG</value>
-    </rating>
   </programme>
   <programme start="20270101100000 +0000" stop="20270101113000 +0000" channel="Ecuavisa.ec@Guayaquil">
     <title>Viaje al centro de la tierra</title>
@@ -880,13 +872,9 @@
     <title>Vistazo al 2026</title>
     <category lang="es">default</category>
   </programme>
-  <programme start="20270101090000 +0000" stop="20270101100000 +0000" channel="RTS.ec@SD">
-    <title>Educa</title>
+  <programme start="20270103163000 +0000" stop="20270103173000 +0000" channel="Ecuavisa.ec@Guayaquil">
+    <title>Esta semana</title>
     <category lang="es">default</category>
-  </programme>
-  <programme start="20270101100000 +0000" stop="20270101110000 +0000" channel="RTS.ec@SD">
-    <title>Añoranzas musicales</title>
-    <category lang="es">Concert</category>
   </programme>
   <programme start="20270101110000 +0000" stop="20270101130000 +0000" channel="RTS.ec@SD">
     <title>Reto 4 elementos: Naturaleza extrema</title>
@@ -1130,13 +1118,13 @@
       <value>TV14</value>
     </rating>
   </programme>
-  <programme start="20270101050000 +0000" stop="20270101103000 +0000" channel="Gamavision.ec@SD">
-    <title>Programación reprise</title>
-    <category lang="es">default</category>
-  </programme>
-  <programme start="20270101103000 +0000" stop="20270101110000 +0000" channel="Gamavision.ec@SD">
-    <title>Programación reprise</title>
-    <category lang="es">default</category>
+  <programme start="20270103170000 +0000" stop="20270103173000 +0000" channel="RTS.ec@SD">
+    <title>Una familia de diez</title>
+    <category lang="es">Comedy</category>
+    <rating system="MPAA">TVPG
+    
+      <value>TVPG</value>
+    </rating>
   </programme>
   <programme start="20270101110000 +0000" stop="20270101113000 +0000" channel="Gamavision.ec@SD">
     <title>El encanto de Japón, el país del sol naciente</title>
@@ -1302,21 +1290,9 @@
     <title>Educa</title>
     <category lang="es">default</category>
   </programme>
-  <programme start="20270101091500 +0000" stop="20270101100000 +0000" channel="Teleamazonas.ec@Quito">
-    <title>El Chavo del 8</title>
-    <category lang="es">Comedy</category>
-    <rating system="MPAA">TVG
-    
-      <value>TVG</value>
-    </rating>
-  </programme>
-  <programme start="20270101100000 +0000" stop="20270101101500 +0000" channel="Teleamazonas.ec@Quito">
-    <title>El Chavo del 8</title>
-    <category lang="es">Comedy</category>
-    <rating system="MPAA">TVG
-    
-      <value>TVG</value>
-    </rating>
+  <programme start="20270103163000 +0000" stop="20270103173000 +0000" channel="Gamavision.ec@SD">
+    <title>Catadores</title>
+    <category lang="es">Documentary</category>
   </programme>
   <programme start="20270101101500 +0000" stop="20270101114500 +0000" channel="Teleamazonas.ec@Quito">
     <title>Bee Movie: La historia de una abeja</title>
@@ -1533,10 +1509,6 @@
     
       <value>TV14</value>
     </rating>
-  </programme>
-  <programme start="20270101040000 +0000" stop="20270101110000 +0000" channel="RTU.ec@SD">
-    <title>Producción independiente</title>
-    <category lang="es">default</category>
   </programme>
   <programme start="20270101110000 +0000" stop="20270101130000 +0000" channel="RTU.ec@SD">
     <title>RTU Noticias</title>

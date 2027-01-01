@@ -2,6 +2,8 @@
 <tv generator-info-name="PremiumTV epg_build.py" generator-info-url="https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Chile.xml">
   <channel id="CRTV.cl@SD">
     <display-name>CRTV (Chile) (720p)</display-name>
+    <display-name>CRTV</display-name>
+    <display-name>594532</display-name>
     <icon src="https://i2.paste.pics/bf68b159547597c39574aec9dd7c626a.png" />
   </channel>
   <channel id="TNTSportsPremium.cl@ArgentinaHD">
@@ -66,7 +68,6 @@
     <display-name>Canal 13</display-name>
     <display-name>CL - Canal 13</display-name>
     <display-name>Canal13.cl</display-name>
-    <display-name>Canal 13 (Backup 1)</display-name>
     <display-name>Canal 13 (Chile) (1080p)</display-name>
     <icon src="https://iptv-epg.org/images/Bi77AbrIzZZyaUvWqprveE20trdmfEWCJIFj1CDq_UsKrGEE4UmeNRg367HYTBmuA-cXRFGkfZHHO6AqHE2ir1fj1fFWPWDF4rZX2ugeJg" />
   </channel>
@@ -81,10 +82,6 @@
   <channel id="Canal5PuertoMontt.cl@SD">
     <display-name>Canal 5 Puerto Montt (720p)</display-name>
     <icon src="https://i.imgur.com/pLobTRW.png" />
-  </channel>
-  <channel id="Canal9BioBioTelevision.cl@SD">
-    <display-name>Canal 9 Bio-Bio Television (1080p) [Not 24/7]</display-name>
-    <icon src="https://i.imgur.com/J2G1WMs.png" />
   </channel>
   <channel id="CanalClaro.cl@SD">
     <display-name>Canal Claro (720p)</display-name>
@@ -664,36 +661,6 @@
     <display-name>Turno (720p)</display-name>
     <icon src="https://i.imgur.com/XuSeHBt.png" />
   </channel>
-  <channel id="151BPB.cl@SD">
-    <display-name>15.1 BPB (720p)</display-name>
-    <icon src="https://i.imgur.com/hyxkJYV.png" />
-  </channel>
-  <channel id="ADATV.cl@SD">
-    <display-name>ADA TV (720p)</display-name>
-    <display-name>ADA TV (Backup 1)</display-name>
-    <icon src="https://cdn.m3u.cl/logo/1638_ADA_TV.png" />
-  </channel>
-  <channel id="CanalISB.cl@SD">
-    <display-name>Canal ISB (720p)</display-name>
-    <icon src="https://i.imgur.com/cQ4ggTw.png" />
-  </channel>
-  <channel id="FortalezaTV.cl@SD">
-    <display-name>Fortaleza TV (1080p)</display-name>
-    <icon src="https://i.imgur.com/BJpop5n.png" />
-  </channel>
-  <channel id="MTNATV.cl@SD">
-    <display-name>MTNA TV</display-name>
-    <icon src="https://i.imgur.com/v7SA92F.png" />
-  </channel>
-  <channel id="NuevoTiempoTV.cl@SD">
-    <display-name>Nuevo Tiempo TV (1080p)</display-name>
-    <display-name>Nuevo Tiempo TV (Backup 1)</display-name>
-    <icon src="https://i.imgur.com/eCPzibM.png" />
-  </channel>
-  <channel id="TNE.cl@SD">
-    <display-name>TNE (720p) [Not 24/7]</display-name>
-    <icon src="https://i.imgur.com/8QbvXva.png" />
-  </channel>
   <channel id="13C.cl@SD">
     <display-name>13C (1080p)</display-name>
     <display-name>CL - 13C</display-name>
@@ -720,6 +687,32 @@
   <channel id="VersoTV.cl@SD">
     <display-name>Verso TV</display-name>
     <icon src="https://i.imgur.com/zdv4IF8.png" />
+  </channel>
+  <channel id="151BPB.cl@SD">
+    <display-name>15.1 BPB (720p)</display-name>
+    <icon src="https://i.imgur.com/hyxkJYV.png" />
+  </channel>
+  <channel id="ADATV.cl@SD">
+    <display-name>ADA TV (720p)</display-name>
+    <display-name>ADA TV (Backup 1)</display-name>
+    <icon src="https://cdn.m3u.cl/logo/1638_ADA_TV.png" />
+  </channel>
+  <channel id="CanalISB.cl@SD">
+    <display-name>Canal ISB (720p)</display-name>
+    <icon src="https://i.imgur.com/cQ4ggTw.png" />
+  </channel>
+  <channel id="FortalezaTV.cl@SD">
+    <display-name>Fortaleza TV (1080p)</display-name>
+    <icon src="https://i.imgur.com/BJpop5n.png" />
+  </channel>
+  <channel id="MTNATV.cl@SD">
+    <display-name>MTNA TV</display-name>
+    <icon src="https://i.imgur.com/v7SA92F.png" />
+  </channel>
+  <channel id="NuevoTiempoTV.cl@SD">
+    <display-name>Nuevo Tiempo TV (1080p)</display-name>
+    <display-name>Nuevo Tiempo TV (Backup 1)</display-name>
+    <icon src="https://i.imgur.com/eCPzibM.png" />
   </channel>
   <channel id="CampusTV.cl@SD">
     <display-name>CampusTV (720p) [Not 24/7]</display-name>
@@ -776,9 +769,180 @@
     <display-name>13T (720p)</display-name>
     <icon src="https://i.imgur.com/csBNi2L.png" />
   </channel>
-  <programme start="20270101090000 +0000" stop="20270101102000 +0000" channel="TNTSportsPremium.cl@ArgentinaHD">
-    <title>Red Bull Batalla 5 Vidas Chile 2026</title>
-    <category lang="es">Music</category>
+  <programme start="20270101070000 +0000" stop="20270101130000 +0000" channel="CRTV.cl@SD">
+    <title>Journal télévisé bilingue</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101130000 +0000" stop="20270101160000 +0000" channel="CRTV.cl@SD">
+    <title>Cameroun Feeling</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101160000 +0000" stop="20270101163000 +0000" channel="CRTV.cl@SD">
+    <title>12 cas</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101163000 +0000" stop="20270101170000 +0000" channel="CRTV.cl@SD">
+    <title>Family Love</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101170000 +0000" stop="20270101180000 +0000" channel="CRTV.cl@SD">
+    <title>Connaissance de l'Islam</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101180000 +0000" stop="20270101183000 +0000" channel="CRTV.cl@SD">
+    <title>Terre promise</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101183000 +0000" stop="20270101190000 +0000" channel="CRTV.cl@SD">
+    <title>Clip Box</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101190000 +0000" stop="20270101193000 +0000" channel="CRTV.cl@SD">
+    <title>Journal télévisé bilingue</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101193000 +0000" stop="20270101203000 +0000" channel="CRTV.cl@SD">
+    <title>Midi Life</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101203000 +0000" stop="20270101213000 +0000" channel="CRTV.cl@SD">
+    <title>Ex de ma vie</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101213000 +0000" stop="20270101223000 +0000" channel="CRTV.cl@SD">
+    <title>Question économique</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101223000 +0000" stop="20270101224300 +0000" channel="CRTV.cl@SD">
+    <title>Récitation Saint Coran</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101224300 +0000" stop="20270101230000 +0000" channel="CRTV.cl@SD">
+    <title>Culture et tradition</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101230000 +0000" stop="20270101233000 +0000" channel="CRTV.cl@SD">
+    <title>Made in Cameroun</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101233000 +0000" stop="20270102003000 +0000" channel="CRTV.cl@SD">
+    <title>Magazine des régions</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270102003000 +0000" stop="20270102010000 +0000" channel="CRTV.cl@SD">
+    <title>Magazine des régions</title>
+    <date>20270102</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270102010000 +0000" stop="20270102013000 +0000" channel="CRTV.cl@SD">
+    <title>Focus des régions</title>
+    <date>20270102</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270102013000 +0000" stop="20270102020000 +0000" channel="CRTV.cl@SD">
+    <title>12 cas</title>
+    <date>20270102</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270102020000 +0000" stop="20270102023000 +0000" channel="CRTV.cl@SD">
+    <title>Family Love</title>
+    <date>20270102</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270102023000 +0000" stop="20270102030000 +0000" channel="CRTV.cl@SD">
+    <title>The 7:30 News</title>
+    <date>20270102</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270102030000 +0000" stop="20270102033000 +0000" channel="CRTV.cl@SD">
+    <title>Magazine des régions</title>
+    <date>20270102</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270102033000 +0000" stop="20270102041500 +0000" channel="CRTV.cl@SD">
+    <title>Journal télévisé en français</title>
+    <date>20270102</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270102041500 +0000" stop="20270102051500 +0000" channel="CRTV.cl@SD">
+    <title>Sahel sur scène</title>
+    <date>20270102</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270102051500 +0000" stop="20270102070000 +0000" channel="CRTV.cl@SD">
+    <title>Fiction</title>
+    <date>20270102</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270102070000 +0000" stop="20270103000000 +0000" channel="CRTV.cl@SD">
+    <title>Journal télévisé bilingue</title>
+    <date>20270102</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
   <programme start="20270101102000 +0000" stop="20270101111500 +0000" channel="TNTSportsPremium.cl@ArgentinaHD">
     <title>Colo Colo</title>
@@ -924,6 +1088,15 @@
   <programme start="20270103152000 +0000" stop="20270103155000 +0000" channel="TNTSportsPremium.cl@ArgentinaHD">
     <title>Colo Colo</title>
     <category lang="es">Talk</category>
+  </programme>
+  <programme start="20270103155000 +0000" stop="20270103164500 +0000" channel="TNTSportsPremium.cl@ArgentinaHD">
+    <title>Red Bull Hard Enduro</title>
+    <category lang="es">default</category>
+  </programme>
+  <programme start="20270103164500 +0000" stop="20270103185500 +0000" channel="TNTSportsPremium.cl@ArgentinaHD">
+    <title>Universidad de Chile vs. Colo-Colo</title>
+    <category lang="es">Soccer</category>
+    <category>Sports</category>
   </programme>
   <programme start="20270101091500 +0000" stop="20270101124500 +0000" channel="TNTSportsPremium.cl@HD">
     <title>FIFA World Cup Unseen</title>
@@ -1094,17 +1267,14 @@
     <title>Colo Colo</title>
     <category lang="es">Talk</category>
   </programme>
-  <programme start="20270101080500 +0000" stop="20270101101500 +0000" channel="Canal13.cl@SD">
-    <title>T13 en vivo</title>
-    <sub-title>Noticiero</sub-title>
-    <desc>Ponte al día con las noticias más relevantes de la actualidad.</desc>
-    <icon src="https://iptv-epg.org/images/aYuSGN5nBDXUIdkdU6Pl5QG9JcpVBtucAfZhxhwGO0MRWlD8MsXK0Qb_UR_v_zihXbobLY2Km8_BonpXVOocrOzVvLzv_zQsiH4Xyjdnjd-Q6v0SRgw" />
+  <programme start="20270103155000 +0000" stop="20270103164500 +0000" channel="TNTSportsPremium.cl@HD">
+    <title>Red Bull Hard Enduro</title>
+    <category lang="es">default</category>
   </programme>
-  <programme start="20270101101500 +0000" stop="20270101110000 +0000" channel="Canal13.cl@SD">
-    <title>Travesía 13C</title>
-    <sub-title>Interés general</sub-title>
-    <desc>Disfruta de un interesante recorrido donde conocerás a gente especial y verás las costumbres de nuestro país desde otra mirada. Aprendamos de la cultura y sus mejores programas por las pantallas del 13.</desc>
-    <icon src="https://iptv-epg.org/images/iQNBxHsJ0TXZ2D5CZ7UxlUqBVNSKMbDY_i4rvY1_vtRQT3dtilVBxm1pI4RueV2ykprS_63vrN-SsQUUvJ9VrncS5OiJqzTGbAGP_Xx2-J5kruL2LQ5E" />
+  <programme start="20270103164500 +0000" stop="20270103185500 +0000" channel="TNTSportsPremium.cl@HD">
+    <title>Universidad de Chile vs. Colo-Colo</title>
+    <category lang="es">Soccer</category>
+    <category>Sports</category>
   </programme>
   <programme start="20270101110000 +0000" stop="20270101120000 +0000" channel="Canal13.cl@SD">
     <title>Maravillas del mundo</title>
@@ -1357,26 +1527,6 @@
     <desc>Cuando ya ha terminado la mañana, este informativo presenta las informaciones más importantes que están en desarrollo, con móviles en directo y comentarios que dan más contexto a la jornada.</desc>
     <icon src="https://iptv-epg.org/images/T2QVjWHRyPE1spKa8wX4Gk7mmoFytMkt6swWLIxfxh6Bsgi1VG7jmucN1UGxi8qB0khOt0r_tqSRYoipXMG-lyhFkrp_T9-T7fkn7p3SIpfOO76pXEg7VAzG" />
   </programme>
-  <programme start="20270101083000 +0000" stop="20270101101500 +0000" channel="ChileVision.cl@SD">
-    <title>¿Bailamos?</title>
-    <desc>John Clark, un abogado de Chicago, sabe que su vida es casi perfecta. Un día se atreve a concretar un sueño: se anota para tomar clases de danza. Entonces su vida y matrimonio se transforman por completo.</desc>
-    <category lang="es">Comedia</category>
-    <credits>Anita Gillette
-    
-      <director>Peter Chelsom</director>
-      <actor>Richard Gere</actor>
-      <actor>Jennifer Lopez</actor>
-      <actor>Susan Sarandon</actor>
-      <actor>Stanley Tucci</actor>
-      <actor>Anita Gillette</actor>
-    </credits>
-    <date>2004</date>
-    <icon src="https://iptv-epg.org/images/UqiRvmQG1EoIC-4HEE5NrDIwdc8K-yBxZYrR0CJWZ-xA6HSpnp9H2lEWBihN6XC_jpwkptttZOWWAOMwVi7pS0MmJph9B2i7P-Dp8k2elfP0ihEnukC5NQ" />
-    <rating system="IMDB">6.1
-    
-      <value>6.1</value>
-    </rating>
-  </programme>
   <programme start="20270101101500 +0000" stop="20270101120000 +0000" channel="ChileVision.cl@SD">
     <title>Sabingo AM</title>
     <sub-title>Interés general</sub-title>
@@ -1520,17 +1670,11 @@
     <desc>Un magazine noticioso que combina la actualidad de la calle con una mirada analítica sobre tendencias, salud, consumo e internacional. Junto a Matilde Burgos y Mauricio Bustamante, el público se informa sobre los hechos más destacados.</desc>
     <icon src="https://iptv-epg.org/images/5AEZSdwDqZw-VJgNUmt8iWqTfMRrv1FWSosJYvPQpHoh2eaSS4D3kef37ZdIbaMtYz7MYi-X3eAiOvS3wJ_L6nigHI30yXfAwhdI_HRtEBO8" />
   </programme>
-  <programme start="20270101033000 +0000" stop="20270101100000 +0000" channel="LaRed.cl@SD">
-    <title>Fin de transmisión</title>
-    <sub-title>Variedades</sub-title>
-    <desc>Fin de transmisión.</desc>
-    <icon src="https://iptv-epg.org/images/yXQLBkKS_KgjsFZ-27qjUpBFjRo7gywpd8-Z7lw6AEujnU1awjb-pYbK9ORsg1fKMcY78GweHgea8qwnhn3C9nT7dy_WdWFNAuu7kY2tukbTlgmz3rffw8OKh5nv" />
-  </programme>
-  <programme start="20270101100000 +0000" stop="20270101110000 +0000" channel="LaRed.cl@SD">
-    <title>Problemas y soluciones</title>
-    <sub-title>Religioso</sub-title>
-    <desc>Espacio de contenido religioso.</desc>
-    <icon src="https://iptv-epg.org/images/Emh6qGc6rg7N6PFq8DtOIk7M8NnyQ1VAOeEsEaFeb0Zo3ciENC_5mQVGb3ga-U0R1agRwG37zKw5jPAgDcAv8-1M3K9rZskCSODO6GRO5GB3YyKDbIDvWmzGS4a6O1WWoA" />
+  <programme start="20270103160000 +0000" stop="20270103180000 +0000" channel="ChileVision.cl@SD">
+    <title>CHV Noticias tarde</title>
+    <sub-title>Noticiero</sub-title>
+    <desc>La más completa información de los principales acontecimientos que están marcando la jornada, con despachos y móviles en directo desde el lugar de los hechos.</desc>
+    <icon src="https://iptv-epg.org/images/PdcTz42rBYkh2q7J13p-qi-qmaju-Br2_7tZnCgGCG2kKFiVzsAeGF4kU1QE6zA1hR7Oib-KxmQXkBFLernEM0SCJitV71PWl7XHvVU8OACjVeUQ6hl-KRvjkePH" />
   </programme>
   <programme start="20270101110000 +0000" stop="20270101130000 +0000" channel="LaRed.cl@SD">
     <title>Spot Central</title>
@@ -1625,17 +1769,11 @@
     <sub-title>Variedades</sub-title>
     <icon src="https://iptv-epg.org/images/svDqeNi0XM7KRda8XHgjCAl16Le5D-g2SCwnskYhkRc1aj8_GaaHyFFNAjMfhJ87hROoYnRfmslQ1gHBPTmnrn1CCzRyimZtNZmM1G1o7tyDR8rJZNTcwI8" />
   </programme>
-  <programme start="20270101043000 +0000" stop="20270101100000 +0000" channel="Mega.cl@SD">
-    <title>Meganoticias ahora</title>
-    <sub-title>Noticiero</sub-title>
-    <desc>Un programa que acerca las informaciones más relevantes de Chile y el mundo para informar al público. A través del trabajo de periodistas, reporteros y expertos, el público podrá informarse al completo sobre la realidad.</desc>
-    <icon src="https://iptv-epg.org/images/laqDDu59YnAoeeiivBESYjEyzYClDDBMkkhZo9Ch87ViR0S5HsiYWTgjsUR97uYjAGNwXvgly4mW7EhNdaBJoYW93XX2ax0n5pvs8Xjo-61rhfsezzCIeKBRqAkw" />
-  </programme>
-  <programme start="20270101100000 +0000" stop="20270101110000 +0000" channel="Mega.cl@SD">
-    <title>Meganoticias amanece</title>
-    <sub-title>Noticiero</sub-title>
-    <desc>Noticiero con las informaciones más relevantes de Chile y el mundo.</desc>
-    <icon src="https://iptv-epg.org/images/JdjroAQ9aKogqrCQwGZtDA_DedxdJ8uF8SqzOUIZF41LNXiLIbIBE8tjs-glIR_4uVGA-KNfYfpVx9PNo_H25rlTzxefurzuPTHmSvjVF_Hf2AOgEVZtKxj91cFww3A" />
+  <programme start="20270103170000 +0000" stop="20270103180000 +0000" channel="LaRed.cl@SD">
+    <title>Hudson &amp; Rex</title>
+    <sub-title>Drama</sub-title>
+    <desc>El detective Charlie Hudson del Departamento de Policía de St. John forma equipo con Rex, un pastor alemán K9. Con el hábil trabajo detectivesco de Charlie y los agudos sentidos caninos de Rex, esta pareja sale a luchar contra el crimen.</desc>
+    <icon src="https://iptv-epg.org/images/OHan0ccOSm8UAmjvf7fRKYI2QqNQQmvcWlTOZWJrTfCmHQyStp0Y9dT50mOk-50lLYDHoKV9H8pOMzI1sPj2S-9PsR-Fohj6Sers3X7y0mPHe0cofA" />
   </programme>
   <programme start="20270101110000 +0000" stop="20270101160000 +0000" channel="Mega.cl@SD">
     <title>Meganoticias siempre juntos</title>
@@ -1791,20 +1929,11 @@
     <desc>El periodista Luis Ugalde, analiza y comenta las principales noticias de Chile y el mundo.</desc>
     <icon src="https://iptv-epg.org/images/0lTvprHE5y-kfyunumWn8j4hqUZP9i6ZYsh32Sezq-IU0HUIcB8ZvSLnENxOLIoFvxa5eA69kRZyjSu_2RYFb1SX5w3mXRaimSVNXiLxG6JjcXgPuUDVQHwkHd7wXyB-j2Scrkgo" />
   </programme>
-  <programme start="20270101092500 +0000" stop="20270101094000 +0000" channel="TVChile.cl@SD">
-    <title>Bienvenido 2027</title>
-    <date>20270101</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270101094000 +0000" stop="20270101104500 +0000" channel="TVChile.cl@SD">
-    <title>Pampa Ilusión</title>
-    <desc>Una apasionada historia donde el amor no respeta tradiciones y suele quebrar con los esquemas de la época, todo ello enmarcado en la salitrera chilena Pampa Ilusión.</desc>
-    <date>20270101</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20270103160000 +0000" stop="20270103175500 +0000" channel="Mega.cl@SD">
+    <title>Meganoticias actualiza</title>
+    <sub-title>Noticiero</sub-title>
+    <desc>Un programa que aborda los hechos más destacados de la agenda de noticias nacional e internacional. A través del trabajo de periodistas, reporteros y expertos, el público podrá informarse al completo sobre la realidad.</desc>
+    <icon src="https://iptv-epg.org/images/qCf-ilOj_mlGlaB0V0iX2N68CkmB_4h7UGEno11NBO9t646dDxVdzPDtcbuwk5ivhMIGzccTiHHn0R9y2Xy5mvyVEMbtYOvwVJYJNYo-HeTK_9d8T3kUeIkuOltUcSRP6r7O" />
   </programme>
   <programme start="20270101104500 +0000" stop="20270101131500 +0000" channel="TVChile.cl@SD">
     <title>Lleve de lo bueno</title>
@@ -2142,18 +2271,6 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20270101020000 +0000" stop="20270101103000 +0000" channel="TVU.cl@SD">
-    <title>Cartelera nocturna</title>
-    <sub-title>Película</sub-title>
-    <desc>Ciclo con las mejores películas.</desc>
-    <icon src="https://iptv-epg.org/images/t4vRF6OG7LAO6C-BofUGs_JTYe85Iycg3D3WAdHsNQR29EzNzMRmWnjC_WVB1rv_FVS70BPDl3viIjCCXsmc_W0JJ0xFBSOOVrpwf7O2XBROJOB_-QGpxEzevYAS" />
-  </programme>
-  <programme start="20270101103000 +0000" stop="20270101110000 +0000" channel="TVU.cl@SD">
-    <title>Portavoz noticias</title>
-    <sub-title>Noticiero</sub-title>
-    <desc>Portavoz Noticias emite contenidos 100% regionales, mostrando la realidad que viven las personas en los distintos lugares de Chile. Poniendo en pantalla temas de interés, problemáticas comunes y diversidad territorial y cultural.</desc>
-    <icon src="https://iptv-epg.org/images/HTliheLFZ7sX_YVgXTKL0kDSSA5lZG5I6FpAOWtvedAW8hvi4HZ5J-Eum0st9PsN7u5DmktXspySj-xv7IAlS8po900bdbWjHz1JlO_ds0fho11X-wVpDCiO8QU" />
-  </programme>
   <programme start="20270101110000 +0000" stop="20270101120000 +0000" channel="TVU.cl@SD">
     <title>Nuestra pauta</title>
     <sub-title>Variedades</sub-title>
@@ -2301,23 +2418,11 @@
     <desc>Compartimos historias inspiradoras de mujeres y hombres del mundo rural, quienes con sus ideas de negocio lograron modificar su realidad y se convirtieron en verdaderos agentes de cambio e impactaron en la sostenibilidad de su entorno.</desc>
     <icon src="https://iptv-epg.org/images/DkW6qSuuuY3kK8YXXeYF6z_o1yLXsTZfpglO2MVXEBiqyZC65fL4FJFXEZiS7pHuyYjN2X1VTIRcXvnFib_QOmMsEZ96sk8si_OcfSsrCovMkxGrkisBlxQq3_gQQKXZnA" />
   </programme>
-  <programme start="20270101093000 +0000" stop="20270101100000 +0000" channel="UCVTV.cl">
-    <title>Swisslab</title>
-    <sub-title>Publicidad</sub-title>
-    <desc>Productos para la salud - Infomerciales.</desc>
-    <icon src="https://iptv-epg.org/images/ORWedKsWnfdaYMz6Lcuvc6vaIiTtYo7iTqkPSxVzZ0NV_e8TncwR0zntrBZXWO-7nN7VmZnwXojWsNxD9YygGfQT9R9gEqc845D9hNj9Hd-edzA" />
-  </programme>
-  <programme start="20270101100000 +0000" stop="20270101103000 +0000" channel="UCVTV.cl">
-    <title>Swisslab</title>
-    <sub-title>Publicidad</sub-title>
-    <desc>Productos para la salud - Infomerciales.</desc>
-    <icon src="https://iptv-epg.org/images/ORWedKsWnfdaYMz6Lcuvc6vaIiTtYo7iTqkPSxVzZ0NV_e8TncwR0zntrBZXWO-7nN7VmZnwXojWsNxD9YygGfQT9R9gEqc845D9hNj9Hd-edzA" />
-  </programme>
-  <programme start="20270101103000 +0000" stop="20270101110000 +0000" channel="UCVTV.cl">
-    <title>Swisslab</title>
-    <sub-title>Publicidad</sub-title>
-    <desc>Productos para la salud - Infomerciales.</desc>
-    <icon src="https://iptv-epg.org/images/ORWedKsWnfdaYMz6Lcuvc6vaIiTtYo7iTqkPSxVzZ0NV_e8TncwR0zntrBZXWO-7nN7VmZnwXojWsNxD9YygGfQT9R9gEqc845D9hNj9Hd-edzA" />
+  <programme start="20270103160000 +0000" stop="20270103190000 +0000" channel="TVU.cl@SD">
+    <title>Reportajes DW</title>
+    <sub-title>Periodístico</sub-title>
+    <desc>Reporteros de la DW recorren el mundo en busca de historias.</desc>
+    <icon src="https://iptv-epg.org/images/BPLDFKxS-04RQ6Zkbv4ymLYTu4Jlda73fVt44RHLM-7Fa4F5Y4peHzZuf87WGF7wDJDN_jIoj_e6tLB7FsqvEDEAnK9Cs7xekInRSIImcuKug6kemVTIMw" />
   </programme>
   <programme start="20270101110000 +0000" stop="20270101113000 +0000" channel="UCVTV.cl">
     <title>Swisslab</title>
@@ -2715,16 +2820,17 @@
     <desc>Acompaña al chef Álvaro Lois, quien recorre diversos lugares del país buscando diferentes productos para cocinarlos al aire libre y brindarte consejos útiles relacionados con la gastronomía.</desc>
     <icon src="https://iptv-epg.org/images/o3MFRULCYaQT0wWa_U9ymSlpjURxDG26ofdWRJ55kLnfqRXvsput5lm9ZxTQemZrQ9V3TPXfLaZCUV-paTtNyXP69RMNBP963Fp7L3GtXAXIkZHx7aDox2Bha1NLTw" />
   </programme>
-  <programme start="20270101051500 +0000" stop="20270101100000 +0000" channel="TVSenado.cl@SD">
-    <title>Cierre de transmisión</title>
-    <sub-title>Variedades</sub-title>
-    <icon src="https://iptv-epg.org/images/z6b3MBNPVKhkfL4vWawuikNQyGwwvQ2EzUIjoAy6gpwxN6zXimxRILUddWj0IEslinPLS9ltxuiRq4YXzBMcpdofRbZ5yiJu0krjGDzQHM2kfBfe8jMhZwehYbU5pZc9" />
+  <programme start="20270103160000 +0000" stop="20270103170000 +0000" channel="UCVTV.cl">
+    <title>Agenda agrícola</title>
+    <sub-title>Agro</sub-title>
+    <desc>Balances económicos, cifras, nuevas tecnologías, información y todos los temas que involucren a este sector.</desc>
+    <icon src="https://iptv-epg.org/images/3LCSIgzFA2GfVA8nK51dQaPrBJRW1Ai5UtfH8qFT5KLwk9BWIiKpWd3NwlK2np0ClLN2S_Z4GAoL9uOT5WrhjG5NRuDi-JJvs9bf7mQ4GiIJLxb_C0GH7inL" />
   </programme>
-  <programme start="20270101100000 +0000" stop="20270101101500 +0000" channel="TVSenado.cl@SD">
-    <title>Inicio de transmisiones</title>
-    <sub-title>Interés general</sub-title>
-    <desc>Marca el comienzo de nuestra jornada dedicada a mantenerte informado. Desde aquí, te llevamos las noticias locales, nacionales e internacionales más relevantes. Únete.</desc>
-    <icon src="https://iptv-epg.org/images/EvBfHrhagppxRC_qi9uF1qG1L7oR0V9-L79D5oCcjWwSwitKFw0zqQb9NZ3hYB0DlQMtbS0L8Pbs90taPzAtJNF3bNkU_kufiAtKJvzGkWeWahqIawNDpp2pyOoyLdzSBvg" />
+  <programme start="20270103170000 +0000" stop="20270103173000 +0000" channel="UCVTV.cl">
+    <title>Swisslab</title>
+    <sub-title>Publicidad</sub-title>
+    <desc>Productos para la salud - Infomerciales.</desc>
+    <icon src="https://iptv-epg.org/images/ORWedKsWnfdaYMz6Lcuvc6vaIiTtYo7iTqkPSxVzZ0NV_e8TncwR0zntrBZXWO-7nN7VmZnwXojWsNxD9YygGfQT9R9gEqc845D9hNj9Hd-edzA" />
   </programme>
   <programme start="20270101101500 +0000" stop="20270101154000 +0000" channel="TVSenado.cl@SD">
     <title>Sesión de comisión</title>
@@ -2831,11 +2937,6 @@
     <sub-title>Interés general</sub-title>
     <desc>Transmisión de las sesiones, congresos, comisiones y reuniones ordinarias y extraordinarias realizadas en el Senado de la República Chilena, presentando las informaciones y decisiones más recientes.</desc>
     <icon src="https://iptv-epg.org/images/HqAcPJW7y04aEMElWUnebYVKiG54QTpbizmlYer1cCf3aGcRsGB1VEI-O1-EJoE2Err99dtyP2cXLkABG4w4wL3uKfHyZQf18yGaEPc_wa6wVFWv" />
-  </programme>
-  <programme start="20270101090000 +0000" stop="20270101103000 +0000" channel="TVN.cl@SD">
-    <title>Frutos del país</title>
-    <desc>Programa que recuerda importantes hitos deportivos acompañado de todo el contexto que se vivía en cada una de las épocas.</desc>
-    <icon src="https://iptv-epg.org/images/2cuxorAtrhZT2Y8ZHIJuPlMb91xl3UnHGQzFE3zprF7t3jzvTr2W-4J6mfJrvSaEBWuxRX9QqK-ywVqQJTMspc_lD8mxYIsiUc-0dOR0q90KPoxBZMGD2_bNyUJI1hsA5SOps2c" />
   </programme>
   <programme start="20270101103000 +0000" stop="20270101123000 +0000" channel="TVN.cl@SD">
     <title>El Chavo</title>
@@ -3180,19 +3281,11 @@
     <date>1966</date>
     <icon src="https://iptv-epg.org/images/pU1zOBUl3eva3QR2_5S1ifkXOOSlig6PT1blQRSgvJE0AxEF7tkmpOiMfd5Vd_VllYfYVSOVYw46ZrB0BsCaYv5E1ObPkIiFBoPmidKQ-l7rHvsJk4ho911_Xr-j" />
   </programme>
-  <programme start="20270101083000 +0000" stop="20270101100000 +0000" channel="ViaX.cl@SD">
-    <title>Cadena Nacional</title>
-    <sub-title>Temporada 1 Episodio 201</sub-title>
-    <desc>Un programa informativoque da el espacio para debatir sobre la actualidad que atraviesa a los chilenos junto a invitados y personajes destacados con la conducción de Francisco Sagredo.</desc>
-    <episode-num system="onscreen">S1 E201</episode-num>
-    <icon src="https://iptv-epg.org/images/cTsdPQnfI-5OYADx-QIMMHQO2brgQQ6BTkI-tkv6Ez958bVlPk7W0ZH1jyizUOJetV2wpIvinV82uwgIMwJ8BpMj9LgvfWw03e_ilbnr4-Z-oDNnadatY2je50JNuTlOJ80" />
-  </programme>
-  <programme start="20270101100000 +0000" stop="20270101110000 +0000" channel="ViaX.cl@SD">
-    <title>Vivir para contarlo</title>
-    <sub-title>Temporada 1 Episodio 6</sub-title>
-    <desc>Programa de entrevistas conducido por Evelyn Matthei. Cada semana, Evelyn conversa con personajes con historias de superación, indagando en cómo el esfuerzo, el mérito y la resiliencia permiten salir adelante frente a la adversidad.</desc>
-    <episode-num system="onscreen">S1 E6</episode-num>
-    <icon src="https://iptv-epg.org/images/RHr5STvWnMG_FlXwe8bzPIAD-nTXAS4xSa1T6PJMACQLt71Hr24U1Xe8aWGwhFI6CPnjdmKs2sBs1cIKoZnpySzhkwCE0n1i8h5JmQXw4EhpbAwhQXreKw0keua1xKndkBk7WIQ" />
+  <programme start="20270103163000 +0000" stop="20270103183000 +0000" channel="TVN.cl@SD">
+    <title>24 horas al día</title>
+    <sub-title>Noticiero</sub-title>
+    <desc>Conoce los detalles más resaltantes sobre los últimos acontecimientos ocurridos en Chile, América Latina y el mundo, en este segmento especial, donde te presentamos un resumen con informaciones referidas a diversos ámbitos.</desc>
+    <icon src="https://iptv-epg.org/images/ACzUocTRAnqh58jU7iuGjhwILZ-CsCBs-728iF1oERNqUYMfK6BG03FtxnkobhkI5Wuzcx8bbWBHJ8hvdvwibc-PLEvaAs-UHsZMyZGD-dmEmSNQB00-pl_r" />
   </programme>
   <programme start="20270101110000 +0000" stop="20270101123000 +0000" channel="ViaX.cl@SD">
     <title>Not News</title>
@@ -3382,13 +3475,6 @@
     <desc>Programa de entrevistas conducido por Evelyn Matthei. Cada semana, Evelyn conversa con personajes con historias de superación, indagando en cómo el esfuerzo, el mérito y la resiliencia permiten salir adelante frente a la adversidad.</desc>
     <episode-num system="onscreen">S1 E7</episode-num>
     <icon src="https://iptv-epg.org/images/fJlFZftPAHDQhfgtvVVPQl76EGAdG50QRZxDVaCZKTUlZ-Gqy6zJCl27uCkOaKcBaKSTEUnVYiHRNLiIxnMFyxP37BGr2EWHgwyuhw48sQzwzeacz0HXW-DgAyOWPDP_fUiFZv4" />
-  </programme>
-  <programme start="20270101090000 +0000" stop="20270101110000 +0000" channel="ZonaLatina.cl@SD">
-    <title>Que te lo digo</title>
-    <sub-title>Temporada 4 Episodio 209</sub-title>
-    <desc>Entretención, farándula y exclusivas del mundo del espectáculo, donde toda la comunidad puede participar.</desc>
-    <episode-num system="onscreen">S4 E209</episode-num>
-    <icon src="https://iptv-epg.org/images/dqSS2u2wnjpkpnNihhYH0G4j59wPyzSTPe6J7Shx5WZcq3FpWFfA5RiY-FiEMXHgPVs6V4Fc-ch7kNrdkcvtM8D1xg_BRpm1NbIzYGgxwHAMtNjDr4ozdbc6Rbw_Fu84cg" />
   </programme>
   <programme start="20270101110000 +0000" stop="20270101120000 +0000" channel="ZonaLatina.cl@SD">
     <title>Bloque de a dos</title>
@@ -3651,24 +3737,6 @@
     <desc>Lo mejor de la contingencia de la farándula chilena, comentada por el mejor panel.</desc>
     <episode-num system="onscreen">S16 E210</episode-num>
     <icon src="https://iptv-epg.org/images/HPYMY5TKkBIhd2N6wxzebvkRYqSybZ8Z8H8htGJ7KpbjGxU_CPNv1QvHj472zS-EgQxzLWLcEsEkypEHR8dGVHswX-_rQThgxcIxwwX2rLRkG5BgFRKhKKqfxXw5M3EOsnyaQw" />
-  </programme>
-  <programme start="20270101093000 +0000" stop="20270101100000 +0000" channel="24Horas.cl@SD">
-    <title>24 horas a la hora</title>
-    <sub-title>Interés general</sub-title>
-    <desc>Noticiero, con despachos en directo y corresponsalías en todo el mundo.</desc>
-    <icon src="https://iptv-epg.org/images/xYEU3c--IseiTcGvnUpgjiEGFttLj6uwMWusibHbbqJQPV34VmGmSCe7UjsqWG0Ysjq_XA8rTSzU013SAvzuhsh8eR67OJhGRa_1JYWLpn9ctWCiFuECwZH1WXPW" />
-  </programme>
-  <programme start="20270101100000 +0000" stop="20270101103000 +0000" channel="24Horas.cl@SD">
-    <title>24 horas a la hora</title>
-    <sub-title>Interés general</sub-title>
-    <desc>Noticiero, con despachos en directo y corresponsalías en todo el mundo.</desc>
-    <icon src="https://iptv-epg.org/images/xYEU3c--IseiTcGvnUpgjiEGFttLj6uwMWusibHbbqJQPV34VmGmSCe7UjsqWG0Ysjq_XA8rTSzU013SAvzuhsh8eR67OJhGRa_1JYWLpn9ctWCiFuECwZH1WXPW" />
-  </programme>
-  <programme start="20270101103000 +0000" stop="20270101110000 +0000" channel="24Horas.cl@SD">
-    <title>24 horas a la hora</title>
-    <sub-title>Interés general</sub-title>
-    <desc>Noticiero, con despachos en directo y corresponsalías en todo el mundo.</desc>
-    <icon src="https://iptv-epg.org/images/xYEU3c--IseiTcGvnUpgjiEGFttLj6uwMWusibHbbqJQPV34VmGmSCe7UjsqWG0Ysjq_XA8rTSzU013SAvzuhsh8eR67OJhGRa_1JYWLpn9ctWCiFuECwZH1WXPW" />
   </programme>
   <programme start="20270101110000 +0000" stop="20270101113000 +0000" channel="24Horas.cl@SD">
     <title>Chile al día</title>
@@ -4249,19 +4317,23 @@
     <desc>Espacio conducido por el periodista Jose Ignacio Atenas, que busca explorar cómo los campos chilenos enfrentan los desafíos climáticos que cambian día a día. Análisis, entrevistas con expertos, infomración y noticias actualizada para todos.</desc>
     <icon src="https://iptv-epg.org/images/H_YWtuYRte3FCRSJ6E-JcHNMgqzQar2AiLEUNhzxJDXS1KH6xdEiqt09RkMi1Kxl8x1DRemBdm-1554rxntHAfMs1sET1TgNCK0AORLgNvHtLgdStutgzaTiOg" />
   </programme>
-  <programme start="20270101090000 +0000" stop="20270101100000 +0000" channel="13C.cl@SD">
-    <title>Recomiendo Chile</title>
-    <sub-title>San José de la mariquina: gastronomía ancestral viva, con Eugenio Melo</sub-title>
-    <desc>Recomiendo Chile es una serie documental que aporta una mirada moderna hacia la gastronomía tradicional de nuestro país.</desc>
-    <episode-num system="onscreen">S9 E12</episode-num>
-    <icon src="https://iptv-epg.org/images/isyG-f8iKcGJIgbBg0PhK_JQjJ06TIUS0L_tABaq59EokhOT3kTn6goMiFZAuLCrm0DqJTVh2u0eRjdg6lLMdG3KXzWJPYOOYfPv8reM3jhauzwmm07pigbMWzh4xWq9Q827qkGsanUGS-pU99VZLagnRoVFB4lZRtjUquXLNvlX-dVILTlxW6Ryd0dzFIa36AvRnnEtJZEejcXbhz7sdRXVaZ4exE4" />
+  <programme start="20270103160000 +0000" stop="20270103161500 +0000" channel="24Horas.cl@SD">
+    <title>Entrevistas 24 horas</title>
+    <sub-title>Entrevista</sub-title>
+    <desc>Espacio en el que conversamos con un invitado especial quien nos habla de la situación política, social, económica de Chile, o de tan variados temas de interés general para el ciudadano común.</desc>
+    <icon src="https://iptv-epg.org/images/PyCOaxEc7huO9LsRWFISS09fhefHopqPDP2VVYfsQDwBfdg646gGoFAbRjPs7Vxz9-waPjqIUvXxdSIayIFhvwfMXxa4515bGNgZCclV7KhAmqXjimFVM-Ed6ojOtvc" />
   </programme>
-  <programme start="20270101100000 +0000" stop="20270101110000 +0000" channel="13C.cl@SD">
-    <title>Al sur del mundo - Remasterizado</title>
-    <sub-title>Viva husquiña</sub-title>
-    <desc>En un aislado oasis, en la precordillera del desierto nortino, un grupo de diez ancianos, apoyados en su trabajo y la fortaleza que les otorga una extraña y ancestral fiesta, impiden la desaparición de su pueblo.</desc>
-    <episode-num system="onscreen">S6 E1</episode-num>
-    <icon src="https://iptv-epg.org/images/ZTT8SWp_7GO_m06iHsEKEHWkJM9eLv0ht-0hhi-_2VHEGbrU1P2GuiGBxvbmXq8D7YFI3P3G7kriit-dfwxpsQJOUKeD0EnzR4nHkN58Y4XASvGlW1JbV7iBQbh-hpjqQ6XW0MNjTQjDbYKYW4Jlc7_SX98M0hcDOoobq4ZD" />
+  <programme start="20270103161500 +0000" stop="20270103163000 +0000" channel="24Horas.cl@SD">
+    <title>Página 24</title>
+    <sub-title>Cultural</sub-title>
+    <desc>Andrés Vial y Valentina Reyes nos invitan a sumergirnos en el mundo de los libros con conversaciones íntimas, reflexivas y apasionadas sobre literatura.</desc>
+    <icon src="https://iptv-epg.org/images/Ac_z0-8h-7p51n1iyKl-sE_0ZwsC5ZHxcTrv57-Xp6WhZ8_pXMWHgd2aQ5mHizEwmr5or9jNrZI4dT_9S7wx-v8d0FblkynTR1xqlNRGKvDzxDYzYaw" />
+  </programme>
+  <programme start="20270103163000 +0000" stop="20270103183000 +0000" channel="24Horas.cl@SD">
+    <title>24 horas al día</title>
+    <sub-title>Noticiero</sub-title>
+    <desc>Conoce los detalles más resaltantes sobre los últimos acontecimientos ocurridos en Chile, América Latina y el mundo, en este segmento especial, donde te presentamos un resumen con informaciones referidas a diversos ámbitos.</desc>
+    <icon src="https://iptv-epg.org/images/ACzUocTRAnqh58jU7iuGjhwILZ-CsCBs-728iF1oERNqUYMfK6BG03FtxnkobhkI5Wuzcx8bbWBHJ8hvdvwibc-PLEvaAs-UHsZMyZGD-dmEmSNQB00-pl_r" />
   </programme>
   <programme start="20270101110000 +0000" stop="20270101120000 +0000" channel="13C.cl@SD">
     <title>El crucero</title>
@@ -4715,29 +4787,26 @@
     <episode-num system="onscreen">S2 E76</episode-num>
     <icon src="https://iptv-epg.org/images/3rbyPf-M44dR2AdKPb3SoJtsFic9zOmDwlpfm-LYHgRmCd2jTyQaqRMoCKUIcClV2Qj6jkbWnY5TMcj375EDqzi2zmIFl9hSnBgZUYJJ9h8WnP8ZQuoxvNyWr826ACzRrvM" />
   </programme>
-  <programme start="20270101083500 +0000" stop="20270101093500 +0000" channel="FunBox.cl@SD">
-    <title>In Concert ┊ 9 – Sergiu Popa</title>
-    <desc>Sergiu Popa is an acoustic quintet from Montreal, directed by accordionist Tzigane (Roma) Sergiu Popa. The group offers its own musical arrangements of Eastern Europe traditional and composed pieces; they incorporate and mix the rhythms, instruments and typical harmonies from Latin, Caribbean, Jazz and Oriental styles. Each piece played by the ensemble gives place to improvisation, especially for</desc>
-    <date>20270101</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20270103160000 +0000" stop="20270103163000 +0000" channel="13C.cl@SD">
+    <title>El gelatero</title>
+    <sub-title>Lechería / Oggi</sub-title>
+    <desc>Espacio dedicado 100% a la heladería artesanal e industrial chilena.</desc>
+    <episode-num system="onscreen">S1 E1</episode-num>
+    <icon src="https://iptv-epg.org/images/dhRi6iJcLCCBhfUJfK3aiyiJ9IHzP8RtOyiHj6HE3fOinpy6LfrsKT3iT02TzhSiHYDR-HISnlhg61Ysy9cz5_debFPU5tmKpnFWLovMH0d3mrvusE6WbWlhZnn3" />
   </programme>
-  <programme start="20270101093500 +0000" stop="20270101102500 +0000" channel="FunBox.cl@SD">
-    <title>The Red List ┊ 1 – Rhinos</title>
-    <desc>Since 20Since 2008 poachers have killed at least 5,940 African Rhinos…Rhino poaching is currently at a crisis point. By the end of 2015, the number of African Rhinos killed by poachers had increased for the sixth year in a row with at least 1,338 Rhinos killed by poachers across Africa in 2015. These statistics are compiled by International Union for Conservation of Nature (IUCN) Species Survival</desc>
-    <date>20270101</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20270103163000 +0000" stop="20270103170000 +0000" channel="13C.cl@SD">
+    <title>Dieta mediterránea de Italia a Chile</title>
+    <sub-title>Temporada 1 Episodio 8</sub-title>
+    <desc>La dieta mediterránea al alcance del bolsillo: expertas recomiendan qué comprar en la Vega Central, para desmitificar que comer saludable es caro.</desc>
+    <episode-num system="onscreen">S1 E8</episode-num>
+    <icon src="https://iptv-epg.org/images/ll3B111vEn5O_HQK1LloV4YsX7FvLr1VThU6N-s_aJMLuAIPW3wJNPOMyIKY-kb8PoBwxEZfftD7AVq7GwZn4jD918PFrwOvL8raVm9_Ts1nEQvKjetpYDLvQrDg2EjkP2N5wvfsO4pAEvwaK3VXW6CFuywJ8HyN" />
   </programme>
-  <programme start="20270101102500 +0000" stop="20270101105500 +0000" channel="FunBox.cl@SD">
-    <title>Boat Show 7 ┊ 13 – Boat Show 4K</title>
-    <desc>The Boat Show is a program dedicated to nautical lovers, boat owners, or dreamers, like ourselves. The Boat Show covers water tests, reports from international boat shows, visits to shipyards, boat maintenance and technology, everyday boat repair and maintenance tips, races, events, celebrities, cooking, safety, charters and ports. It is made with passion by a team of experts with more than 15 yea</desc>
-    <date>20270101</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
+  <programme start="20270103170000 +0000" stop="20270103180000 +0000" channel="13C.cl@SD">
+    <title>Recomiendo Chile</title>
+    <sub-title>Vicuña: la entrada al Valle Mágico del Elqui, con Álvaro Lois</sub-title>
+    <desc>Recomiendo Chile es una serie documental que aporta una mirada moderna hacia la gastronomía tradicional de nuestro país.</desc>
+    <episode-num system="onscreen">S9 E11</episode-num>
+    <icon src="https://iptv-epg.org/images/2KkFUZSKMSV_XV0LexpuzzRoQrwHA3MyCQuHqJ9HB5NCxDx1uf4oACmSO3Jq-PZeFbEMrqTjXvtkP8AAwp1Bd3dVITPUU8S0l7yGVjzO6MA8iCxM7KeX6iQHmh2vKDp4tmM5Mv49GAcBjmMJQqtczb1AMa4f_nw9vrKIk98WPlZG9IDLHkEByFhr9qMq9p_XTvHzVAWAKQ_ktyLs2_g" />
   </programme>
   <programme start="20270101105500 +0000" stop="20270101112500 +0000" channel="FunBox.cl@SD">
     <title>Boat Show 7 ┊ 14 – Boat Show 4K</title>
@@ -5373,32 +5442,29 @@
     <desc>Todos los días, Sean, Roisin y sus amigos se suben al barco escolar pilotado por el capitán Seamus, la foca, que los lleva a la isla de Inis Spraoi.</desc>
     <icon src="https://iptv-epg.org/images/Zw4ymCAZt8RXmQ1l9BRTdS90K0v669b_h04ugnp-3M4gw6l3N791a9cUD7nbXk02F9RodcT7ZJe7g0J48FOBkerpUNiGm03PSBQ0rK7cbtPWpjI4s-IoIuU" />
   </programme>
-  <programme start="20270101083900 +0000" stop="20270101101500 +0000" channel="StarChannel.cl@SD">
-    <title>Al mejor postor</title>
-    <desc>Kendall es una agente inmobiliaria recién llegada a Nueva York que debe trabajar en conjunto con Brooke, una agente rival, para intentar vender una de las mansiones más costosas de Long Island.</desc>
-    <category lang="es">Comedia</category>
-    <credits>Olga Merediz
-    
-      <director>Ken Kushner</director>
-      <actor>Luisana Lopilato</actor>
-      <actor>Tina Benko</actor>
-      <actor>Wendy Makkena</actor>
-      <actor>Julia Duffy</actor>
-      <actor>Olga Merediz</actor>
-    </credits>
-    <date>2019</date>
-    <icon src="https://iptv-epg.org/images/-tBBw4c0zebQp0hQesWdwqC9rTR7gCNhRB7p4HipP0MihAvSOrXTTzAWkdeBxOVmGOJZysAEBVcX85nH2OfaIqv8YKXsP5ZQQcMN3RG0e1oLkDzI40h31JyRQKps-8Q" />
-    <rating system="IMDB">6.1
-    
-      <value>6.1</value>
-    </rating>
+  <programme start="20270103154500 +0000" stop="20270103160000 +0000" channel="FunBox.cl@SD">
+    <title>Zizi y Hannibal</title>
+    <sub-title>Infantil</sub-title>
+    <desc>Zizi, una niña aventurera y curiosa, y su mejor amigo Hannibal, un divertido hipopótamo, exploran África.</desc>
+    <icon src="https://iptv-epg.org/images/3XvgOPDuM9rzgIk--w2fBnMIPGXPQFO78HQWqfUYzofdaD8BkHsCGH_YLYRR-856casfCSRCOTBPRu0lQ1-Mj7r4nZGrsoYwBsp6z8qUHza_FeBaY2CKxC9b" />
   </programme>
-  <programme start="20270101101500 +0000" stop="20270101105800 +0000" channel="StarChannel.cl@SD">
-    <title>Castle</title>
-    <sub-title>Fidelis Ad Mortem</sub-title>
-    <desc>Beckett debe regresar a su antiguo campo de entrenamiento para investigar la muerte de un oficial de reclutamiento. Mientras tanto, Castle debe tomar una decisión que tendría profundas consecuencias para él y para Beckett.</desc>
-    <episode-num system="onscreen">S8 E15</episode-num>
-    <icon src="https://iptv-epg.org/images/BgZ4GmykVuWkIu1af7V0MBC73S4mxIYAcBw_3W7bG4_-IaGXksyZ1wfmJFIRKUg6pxaIpd2LGn3obItrgAMoOOz8IeMwQaVajLAoTVdMiOERQxIDeoQ4nnGCZgL-EY4VAnwbAvCoidRP2g" />
+  <programme start="20270103160000 +0000" stop="20270103163000 +0000" channel="FunBox.cl@SD">
+    <title>Zoboomafoo</title>
+    <sub-title>Infantil</sub-title>
+    <desc>Los hermanos Martin y Chris Kratt harán que los espectadores conozcan a los animales de cerca y se diviertan haciendo todo lo que les gusta en Animalandia.</desc>
+    <icon src="https://iptv-epg.org/images/zOUszCfUbCx7sWksHy-iHbRL9Po4fRMck68Mu24StZQmKpP7SWeflSa2iU52pAjBJflWZ9UgL3OB9Bosd0WeoD5E3C02o73CFtT7_Z352zijWwiQ6w" />
+  </programme>
+  <programme start="20270103163000 +0000" stop="20270103170000 +0000" channel="FunBox.cl@SD">
+    <title>Bo en acción</title>
+    <sub-title>Infantil</sub-title>
+    <desc>Bo es una pequeña heroína, súper enérgica y curiosa, quien junto a su joven amigo Dezzy motiva a los chicos a unírsele activamente en una variedad de movimientos que la ayudarán a experimentar asombrosas aventuras.</desc>
+    <icon src="https://iptv-epg.org/images/XQ4n0f0nefZJ2vxYqRstPf_GnLdprkzNRRWqqgYzIIr30RMSEI8hA8JqSetJ_ZP2dl_TqLzssAgrVLfDWWFbaK2-bnBNSPLGvaRYbciLZniywl6XPzky" />
+  </programme>
+  <programme start="20270103170000 +0000" stop="20270103173000 +0000" channel="FunBox.cl@SD">
+    <title>Little People</title>
+    <sub-title>Infantil</sub-title>
+    <desc>Narra las aventuras de cinco pequeños amigos y las exploraciones que realizan constantemente a nuevos lugares, donde conocen a personas, culturas y objetos en general, con los cuales realizan diversas dinámicas.</desc>
+    <icon src="https://iptv-epg.org/images/NVVqzo9hM2yXYetWKtfE3Nmt_poGjuQzrhb8TE0GCprKMbsIYzc8WAk28HQfhJkFkdEL_JPMxMHpyUGUV_Zvu1o3yGngs2Kq9HwZSIftWceDr3CuvRUTVg" />
   </programme>
   <programme start="20270101105800 +0000" stop="20270101120000 +0000" channel="StarChannel.cl@SD">
     <title>Castle</title>
@@ -5803,6 +5869,26 @@
     <rating system="IMDB">6.2
     
       <value>6.2</value>
+    </rating>
+  </programme>
+  <programme start="20270103162300 +0000" stop="20270103190200 +0000" channel="StarChannel.cl@SD">
+    <title>El planeta de los simios</title>
+    <desc>En un mundo en el que los simios gobiernan y los humanos son esclavizados, la repentina aparición de un hombre civilizado sirve como un reto al status quo y un catalizador para un revolucionario cambio social.</desc>
+    <category lang="es">C.Ficción</category>
+    <credits>David Warner
+    
+      <director>Tim Burton</director>
+      <actor>Helena Bonham Carter</actor>
+      <actor>Michael Clarke Duncan</actor>
+      <actor>Cary-Hiroyuki Tagawa</actor>
+      <actor>Paul Giamatti</actor>
+      <actor>David Warner</actor>
+    </credits>
+    <date>2001</date>
+    <icon src="https://iptv-epg.org/images/HOwpuu4vYQlp3hVU1Sd61kZVlT8Q4DxBtoP8cojgrc2K2HOVxMLOP18SDUJkWSpwYwoR7grBkGmLkwLnB4eJxwlLyyon9ACcCPYi5lFLpV-DYJET2yUzH29-Dc4-di0eWrmdLAiTA38" />
+    <rating system="IMDB">5.7
+    
+      <value>5.7</value>
     </rating>
   </programme>
 </tv>

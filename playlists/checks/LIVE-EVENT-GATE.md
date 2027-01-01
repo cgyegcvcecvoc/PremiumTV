@@ -1,25 +1,25 @@
 # Live-event pre-publish gate
 
 - **Playlist:** `/home/runner/work/PremiumTV/PremiumTV/playlists/PremiumTV.m3u`
-- **Run:** 2027-01-01T15:32:41Z
-- **Entries / fixtures:** 10 / 10
-- **Working:** 9
+- **Run:** 2027-01-01T17:08:32Z
+- **Entries / fixtures:** 6 / 6
+- **Working:** 5
 - **Non-matchup event feeds:** 0 (0 working)
-- **Dropped:** 1 (403: 0, 404/410: 0, other: 0, retired: 1)
-- **Publishable fixtures:** 9
+- **Dropped:** 1 (403: 0, 404/410: 1, other: 0, retired: 0)
+- **Publishable fixtures:** 5
 - **Refused fixtures (no working feed):** 1
 
 ## Refused fixtures
 
 | Fixture | Sport | Entries |
 |---|---|---:|
-| New Orleans Pelicans vs. Los Angeles Lakers | NBA Basketball | 1 |
+| Al Nassr vs. Al Hilal | Soccer | 1 |
 
 ## Dropped fixture entries
 
 | Fixture | Feed | Outcome | HTTP | Reason |
 |---|---|---|---:|---|
-| New Orleans Pelicans vs. Los Angeles Lakers | [NBA Basketball] New Orleans Pelicans vs Los Angeles Lakers 2 (FAWA) | dropped_retired | 0 | retired after a previous dead probe |
+| Al Nassr vs. Al Hilal | [Saudi Premier League] Al Nassr vs Al Hilal (FAWA) | dropped_404 | 404 | HTTP 404 |
 
 ## Interpretation
 
