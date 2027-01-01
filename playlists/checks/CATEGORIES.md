@@ -1,6 +1,6 @@
 # Category and guide audit
 
-- **Rebuilt:** 2027-01-01 06:21 UTC (2027-01-01 01:21 AM EST)
+- **Rebuilt:** 2027-01-01 06:58 UTC (2027-01-01 01:58 AM EST)
 - **Channels in the main playlist:** 23414
 - **Channels in the category files:** 23374 (groups smaller than 3 stay in the main playlist only)
 - **With guide data:** 6552 (28.0%)

@@ -1,6 +1,6 @@
 # Category shelf
 
-- **Shelf rebuilt:** 2027-01-01 06:21 UTC (2027-01-01 01:21 AM EST) — _manual deep check_
+- **Shelf rebuilt:** 2027-01-01 06:58 UTC (2027-01-01 01:58 AM EST) — _manual deep check_
 - **Sources:** [`playlists/PremiumTV.m3u`](../playlists/PremiumTV.m3u) for `All/`, [`playlists/live/USA.m3u`](../playlists/live/USA.m3u) for `USA.m3u` and `USA/`
 - **Order:** Sports -> Lifestyle -> Fox Channels -> CBS -> NBC -> NBC Sports Channels -> Cartoons -> PBS -> Game Shows (each followed by its own Backups group), then the long tail by size, `Other` last — the published order from `scripts/categorize.py`.
 - **One entry per channel:** a channel's spare feeds sit right after it in its `<category> Backups` group, best quality first.

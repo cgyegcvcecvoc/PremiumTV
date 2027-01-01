@@ -1,7 +1,7 @@
 # TV guide (EPG) check
 
-- **Run:** nightly guide check (`20270101T054751Z-4177`)
-- **Started:** 2027-01-01T05:47:51Z | **Finished:** 2027-01-01T05:48:03Z | **Duration:** 11.5s
+- **Run:** nightly guide check (`20270101T065631Z-3535`)
+- **Started:** 2027-01-01T06:56:31Z | **Finished:** 2027-01-01T06:56:51Z | **Duration:** 19.8s
 - **Guides checked:** 536 across 180 playlists (179 of them are this repository's own published guides)
 - **Working share of upstream guides:** 100.0%
 

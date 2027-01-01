@@ -1,6 +1,6 @@
 {
-  "run_id": "20270101T062325Z",
-  "generated_utc": "2027-01-01T06:23:25+00:00",
+  "run_id": "20270101T065841Z",
+  "generated_utc": "2027-01-01T06:58:41+00:00",
   "group_order": [
     "Sports",
     "Sports Backups",
@@ -107,14 +107,14 @@
   "totals": {
     "playlists": 182,
     "entries": 52958,
-    "playlists_with_issues": 0,
+    "playlists_with_issues": 33,
     "playlists_with_warnings": 77,
-    "dead_links_published": 0,
+    "dead_links_published": 157,
     "frozen_legacy_feeds": [],
     "shelf_files": 223,
     "shelf_problems": 0,
     "epg_sources": {
-      "finished_utc": "2027-01-01T05:48:03Z",
+      "finished_utc": "2027-01-01T06:56:51Z",
       "counts": {
         "ok": 105,
         "offline": 249,
@@ -364,18 +364,301 @@
         "Other": 445
       },
       "out_of_order": 0,
-      "dead_links": [],
+      "dead_links": [
+        {
+          "name": "FON TV (1080p)",
+          "url": "https://fonstreams.mediacdn.ru/stream/fontvclear/playlist.m3u8",
+          "reason": "deep check: offline (empty HLS playlist)"
+        },
+        {
+          "name": "Nasha Tema (1080p)",
+          "url": "https://fonbet.mediacdn.ru/live/nashatema/playlist.m3u8",
+          "reason": "deep check: offline (empty HLS playlist)"
+        },
+        {
+          "name": "ABTelevision (720p)",
+          "url": "https://live-evg8.tv360.bitel.com.pe/bitel/abctelevisionSRT/playlist.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        },
+        {
+          "name": "Al Qamar TV (1080p)",
+          "url": "https://streamer3.premio.link/alqamar/playlist.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        },
+        {
+          "name": "Canal 1 Nuble (1080p)",
+          "url": "https://tls-cl.cdnz.cl/canal21tv/live/playlist.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        },
+        {
+          "name": "G1 TV",
+          "url": "http://61.82.49.4:1935/live/_definst_/tv.stream/playlist.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        },
+        {
+          "name": "HLCG-DTV",
+          "url": "https://media.g1tv.co.kr/live/_definst_/tv.stream/playlist.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        },
+        {
+          "name": "Independent TV",
+          "url": "http://premiumtvs.space/live/YqXTywueEV/damp2purchase/423.ts",
+          "reason": "deep check: offline (empty response)"
+        },
+        {
+          "name": "Karibena",
+          "url": "https://iptv-pe-x-7-g3s-video.egostreaming.pe/karibenatv_685a-pe-a5676-584412/index.fmp4.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        },
+        {
+          "name": "Planeta Channel [Not 24/7]",
+          "url": "https://vs20.live.opencaster.com/planetachannel_089eff6d/index.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        },
+        {
+          "name": "PromarTV (1080p) [Not 24/7]",
+          "url": "http://vcp1.myplaytv.com:1935/promar/promar/playlist.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        },
+        {
+          "name": "RTP 1 (720p) [Not 24/7]",
+          "url": "https://streaming-live.rtp.pt/liverepeater/rtp1HD.smil/playlist.m3u8",
+          "reason": "deep check: offline (empty HLS playlist)"
+        },
+        {
+          "name": "RTRS plus (576p) [Not 24/7]",
+          "url": "https://pluslive.rtrs.tv/plus/plus/playlist.m3u8",
+          "reason": "deep check: offline (playlist only, HTTP 403)"
+        },
+        {
+          "name": "Somoy TV",
+          "url": "https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/422.ts",
+          "reason": "deep check: offline (empty response)"
+        },
+        {
+          "name": "Soona TV",
+          "url": "https://vs20.live.opencaster.com/soonatv_a1a564a9/index.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        },
+        {
+          "name": "Telecolor (480p)",
+          "url": "https://cloud.livescast.com:19360/telecolor/telecolor.m3u8",
+          "reason": "deep check: offline (playlist only, HTTP 404)"
+        },
+        {
+          "name": "TV Panou (720p) [Not 24/7]",
+          "url": "http://tvpanoucom.srfms.com:1935/tvpanoucom/livestream/playlist.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        },
+        {
+          "name": "BBC First",
+          "url": "http://restream-live.realiptv.to:8080/live/ZpxV0yGw0V/U8oTAXxY9I/698467.m3u8",
+          "reason": "deep check: offline (empty response)"
+        },
+        {
+          "name": "RTP Noticias SD (504p) [Not 24/7]",
+          "url": "https://streaming-live.rtp.pt/livetvhlsDVR/rtpndvr.smil/playlist.m3u8",
+          "reason": "deep check: offline (empty HLS playlist)"
+        },
+        {
+          "name": "CNN Prima News (Backup 2)",
+          "url": "https://sktv.mxnticek.eu/new/stream.php?ch=PrimaNews",
+          "reason": "deep check: offline (HTTP 404)"
+        },
+        {
+          "name": "Press TV (Backup 1)",
+          "url": "https://live.presstv.co.uk/hls/presstv.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        },
+        {
+          "name": "88 Stereo (720p) [Not 24/7]",
+          "url": "http://k3.usastreams.com/CableLatino/88stereo/playlist.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        },
+        {
+          "name": "Azahares Radiovisual Multimedia (720p)",
+          "url": "https://streamyes.alsolnet.com/azaharesfm/live/playlist.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        },
+        {
+          "name": "Hindi Hits",
+          "url": "https://samitaorigin.tangotv.in/HINDIHITS/SAMITAORIGIN/index.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        },
+        {
+          "name": "Mas Radio TV (1080p)",
+          "url": "https://iptv.intersurtv.cl/intersur_mauletv/index.m3u8",
+          "reason": "deep check: offline (connection refused)"
+        },
+        {
+          "name": "Punjabi Music HD (720p)",
+          "url": "https://samitaorigin.tangotv.in/PUNJABIMUSICHD/SAMITAORIGIN/index.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        },
+        {
+          "name": "Radio Nuble (720p)",
+          "url": "https://tv.telselec.cl:3376/live/nublefmlive.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        },
+        {
+          "name": "Christmas Movies",
+          "url": "https://i.mjh.nz/.r/10-christmasmovies.m3u8",
+          "reason": "deep check: offline (playlist only, HTTP 400)"
+        },
+        {
+          "name": "Aspire",
+          "url": "https://streamer.fibernet-tv.com/ASPIRE-219/index.m3u8",
+          "reason": "deep check: offline (playlist only, HTTP 404)"
+        },
+        {
+          "name": "Extrema TV (United States) (720p)",
+          "url": "http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        },
+        {
+          "name": "Apna Punjab TV (India) (576p)",
+          "url": "https://samitaorigin.tangotv.in/APNAPUNJAB/SAMITAORIGIN/index.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        },
+        {
+          "name": "La Nuestra (1080p)",
+          "url": "https://redirector.rudo.video/hls-video/339f69c6122f6d8f4574732c235f09b7683e31a5/ln/ln.smil/playlist.m3u8",
+          "reason": "deep check: offline (playlist only, HTTP 404)"
+        },
+        {
+          "name": "MBC Masr Drama",
+          "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-drama/567b703c19ede6598222de81b0e4508b/index.m3u8",
+          "reason": "deep check: offline (empty HLS playlist)"
+        },
+        {
+          "name": "PLEX TV (720p)",
+          "url": "http://connectiktv.ddns.net:5000/plextv/@plextv/playlist.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        },
+        {
+          "name": "Punjabi TV (720p)",
+          "url": "https://samitaorigin.tangotv.in/PUNJABITV/SAMITAORIGIN/index.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        },
+        {
+          "name": "TV Centro 27.2 HD (720p)",
+          "url": "https://cloud2.streaminglivehd.com:1936/8004/8004/playlist.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        },
+        {
+          "name": "Chintpurni Live (720p)",
+          "url": "https://samitaorigin.tangotv.in/CHINTPURNILIVE/SAMITAORIGIN/index.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        },
+        {
+          "name": "Extrema TV (Costa Rica) (720p)",
+          "url": "https://627bb251f23c7.streamlock.net:444/ExtremaTV/ExtremaTV/playlist.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        },
+        {
+          "name": "IBN TV (480p)",
+          "url": "http://138.68.138.119:8080/live/5a8993709ea19/index.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        },
+        {
+          "name": "IBN TV Africa (720p)",
+          "url": "http://68.183.41.209:8080/live/5d9a537c64b9c/index.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        },
+        {
+          "name": "ISA TV (1080p)",
+          "url": "https://scl.edge.grupoz.cl/isatv/live/playlist.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        },
+        {
+          "name": "Nanaksar Live (720p)",
+          "url": "https://samitaorigin.tangotv.in/NANAKSARLIVE/SAMITAORIGIN/index.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        },
+        {
+          "name": "Padharo SA (720p)",
+          "url": "https://samitaorigin.tangotv.in/PADHAROSA/SAMITAORIGIN/index.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        },
+        {
+          "name": "Ragni (360p)",
+          "url": "https://samitaorigin.tangotv.in/RAGNITV/SAMITAORIGIN/index.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        },
+        {
+          "name": "Televida (Chile) (1080p)",
+          "url": "https://tls-cl.cdnz.cl/televida/live/playlist.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        },
+        {
+          "name": "CTV Nature Channel",
+          "url": "http://platinumxmedia.xyz/live/Tagtech2873/RwCXuUgkg8g5/1338.m3u8",
+          "reason": "deep check: offline (playlist only, HTTP 302)"
+        },
+        {
+          "name": "TV Liptov (1080p)",
+          "url": "http://95.105.255.137:1935/tvturiec/tvliptov.stream/playlist.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        },
+        {
+          "name": "Siembra TV (Venezuela) (720p) [Not 24/7]",
+          "url": "https://cloud2.streaminglivehd.com:1936/siembratv/siembratv/playlist.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        },
+        {
+          "name": "Teleguarico (1280p)",
+          "url": "https://streaming5.globalhostla.com/rtplive/teleguarico/playlist.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        },
+        {
+          "name": "Veo Television",
+          "url": "https://movil.ejeserver.com/live/veotv.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        },
+        {
+          "name": "Praia das Ma\u00e7\u00e3s",
+          "url": "https://video-auth1.iol.pt/beachcam/praiadasmacas/playlist.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        },
+        {
+          "name": "S\u00e3o Torpes",
+          "url": "https://video-auth1.iol.pt/beachcam/saotorpes/playlist.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        },
+        {
+          "name": "S\u00e3o Torpes | Est\u00e1tica",
+          "url": "https://video-auth1.iol.pt/beachcam/bcsaotorpes2/playlist.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        },
+        {
+          "name": "Espoir TV (720p)",
+          "url": "https://stream.berosat.live/hls/espoir-tv-stream/espoir-tv-stream.m3u8",
+          "reason": "deep check: offline (html page, not a stream)"
+        },
+        {
+          "name": "Vision (India) (576p)",
+          "url": "http://103.85.204.205:1935/VISIONMEDIA/live/playlist.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        },
+        {
+          "name": "\u5f00\u5316\u56fd\u5bb6\u516c\u56ed",
+          "url": "http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8?zzhed#http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8zzhed#http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        }
+      ],
       "epg": {
-        "declared_ids": 16937,
+        "declared_ids": 16933,
         "playlist_ids": 16796,
         "matched_ids": 16796,
         "coverage": 1.0,
         "ids_with_programmes": 3340,
         "programme_coverage": 0.1989,
-        "guide_programmes": 82641,
+        "guide_programmes": 83286,
         "problem": ""
       },
-      "issues": [],
+      "issues": [
+        "56 published link(s) confirmed dead by the last deep check"
+      ],
       "warnings": []
     },
     {
@@ -512,13 +795,13 @@
       "out_of_order": 0,
       "dead_links": [],
       "epg": {
-        "declared_ids": 16937,
+        "declared_ids": 16933,
         "playlist_ids": 170,
         "matched_ids": 170,
         "coverage": 1.0,
         "ids_with_programmes": 59,
         "programme_coverage": 0.3471,
-        "guide_programmes": 82641,
+        "guide_programmes": 83286,
         "problem": ""
       },
       "issues": [],
@@ -584,13 +867,13 @@
       "out_of_order": 0,
       "dead_links": [],
       "epg": {
-        "declared_ids": 16937,
+        "declared_ids": 16933,
         "playlist_ids": 11,
         "matched_ids": 11,
         "coverage": 1.0,
         "ids_with_programmes": 7,
         "programme_coverage": 0.6364,
-        "guide_programmes": 82641,
+        "guide_programmes": 83286,
         "problem": ""
       },
       "issues": [],
@@ -687,7 +970,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 3,
         "programme_coverage": 0.1304,
-        "guide_programmes": 47,
+        "guide_programmes": 46,
         "problem": ""
       },
       "issues": [],
@@ -986,7 +1269,13 @@
         "Education": 1
       },
       "out_of_order": 0,
-      "dead_links": [],
+      "dead_links": [
+        {
+          "name": "Azahares Radiovisual Multimedia (720p)",
+          "url": "https://streamyes.alsolnet.com/azaharesfm/live/playlist.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        }
+      ],
       "epg": {
         "declared_ids": 150,
         "playlist_ids": 150,
@@ -994,10 +1283,12 @@
         "coverage": 1.0,
         "ids_with_programmes": 20,
         "programme_coverage": 0.1333,
-        "guide_programmes": 762,
+        "guide_programmes": 763,
         "problem": ""
       },
-      "issues": [],
+      "issues": [
+        "1 published link(s) confirmed dead by the last deep check"
+      ],
       "warnings": []
     },
     {
@@ -1039,7 +1330,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 2,
         "programme_coverage": 0.25,
-        "guide_programmes": 76,
+        "guide_programmes": 74,
         "problem": ""
       },
       "issues": [],
@@ -1222,7 +1513,43 @@
         "International": 1
       },
       "out_of_order": 0,
-      "dead_links": [],
+      "dead_links": [
+        {
+          "name": "Seven (Backup 5)",
+          "url": "https://i.mjh.nz/.r/seven-syd.m3u8",
+          "reason": "deep check: offline (playlist only, HTTP 403)"
+        },
+        {
+          "name": "You TV (Backup 1)",
+          "url": "https://i.mjh.nz/.r/10-youtv.m3u8",
+          "reason": "deep check: offline (playlist only, HTTP 404)"
+        },
+        {
+          "name": "10 Comedy (Backup 1)",
+          "url": "https://i.mjh.nz/.r/10peach-qld.m3u8",
+          "reason": "deep check: offline (playlist only, HTTP 403)"
+        },
+        {
+          "name": "10 Comedy (Backup 2)",
+          "url": "https://i.mjh.nz/.r/10peach-sa.m3u8",
+          "reason": "deep check: offline (playlist only, HTTP 403)"
+        },
+        {
+          "name": "10 Comedy (Backup 3)",
+          "url": "https://i.mjh.nz/.r/10peach-vic.m3u8",
+          "reason": "deep check: offline (playlist only, HTTP 403)"
+        },
+        {
+          "name": "10 Comedy (Backup 4)",
+          "url": "https://i.mjh.nz/.r/10peach-wa.m3u8",
+          "reason": "deep check: offline (playlist only, HTTP 403)"
+        },
+        {
+          "name": "10 Drama (Backup 2)",
+          "url": "https://i.mjh.nz/.r/10bold-qld.m3u8",
+          "reason": "deep check: offline (playlist only, HTTP 403)"
+        }
+      ],
       "epg": {
         "declared_ids": 410,
         "playlist_ids": 410,
@@ -1230,10 +1557,12 @@
         "coverage": 1.0,
         "ids_with_programmes": 45,
         "programme_coverage": 0.1098,
-        "guide_programmes": 2957,
+        "guide_programmes": 2967,
         "problem": ""
       },
-      "issues": [],
+      "issues": [
+        "7 published link(s) confirmed dead by the last deep check"
+      ],
       "warnings": []
     },
     {
@@ -1329,7 +1658,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 11,
         "programme_coverage": 0.0582,
-        "guide_programmes": 777,
+        "guide_programmes": 778,
         "problem": ""
       },
       "issues": [],
@@ -1388,7 +1717,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 1,
         "programme_coverage": 0.0357,
-        "guide_programmes": 82,
+        "guide_programmes": 81,
         "problem": ""
       },
       "issues": [],
@@ -1601,7 +1930,23 @@
         "Music": 3
       },
       "out_of_order": 0,
-      "dead_links": [],
+      "dead_links": [
+        {
+          "name": "Independent TV",
+          "url": "http://premiumtvs.space/live/YqXTywueEV/damp2purchase/423.ts",
+          "reason": "deep check: offline (empty response)"
+        },
+        {
+          "name": "Somoy TV",
+          "url": "https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/422.ts",
+          "reason": "deep check: offline (empty response)"
+        },
+        {
+          "name": "Channel 9 (Backup 4)",
+          "url": "https://tvsen6.aynaott.com/kajlsd57jnzxyo/index.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        }
+      ],
       "epg": {
         "declared_ids": 63,
         "playlist_ids": 63,
@@ -1612,7 +1957,9 @@
         "guide_programmes": 0,
         "problem": ""
       },
-      "issues": [],
+      "issues": [
+        "3 published link(s) confirmed dead by the last deep check"
+      ],
       "warnings": [
         "the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared"
       ]
@@ -1789,7 +2136,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 2,
         "programme_coverage": 0.0952,
-        "guide_programmes": 137,
+        "guide_programmes": 135,
         "problem": ""
       },
       "issues": [],
@@ -1871,7 +2218,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 1,
         "programme_coverage": 0.1429,
-        "guide_programmes": 80,
+        "guide_programmes": 81,
         "problem": ""
       },
       "issues": [],
@@ -1982,7 +2329,13 @@
         "News": 1
       },
       "out_of_order": 0,
-      "dead_links": [],
+      "dead_links": [
+        {
+          "name": "RTRS plus (576p) [Not 24/7]",
+          "url": "https://pluslive.rtrs.tv/plus/plus/playlist.m3u8",
+          "reason": "deep check: offline (playlist only, HTTP 403)"
+        }
+      ],
       "epg": {
         "declared_ids": 8,
         "playlist_ids": 8,
@@ -1993,7 +2346,9 @@
         "guide_programmes": 0,
         "problem": ""
       },
-      "issues": [],
+      "issues": [
+        "1 published link(s) confirmed dead by the last deep check"
+      ],
       "warnings": [
         "the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared"
       ]
@@ -2125,7 +2480,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 31,
         "programme_coverage": 0.1003,
-        "guide_programmes": 1915,
+        "guide_programmes": 1921,
         "problem": ""
       },
       "issues": [],
@@ -2249,7 +2604,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 25,
         "programme_coverage": 0.3788,
-        "guide_programmes": 1340,
+        "guide_programmes": 1330,
         "problem": ""
       },
       "issues": [],
@@ -2388,7 +2743,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 1,
         "programme_coverage": 0.0588,
-        "guide_programmes": 65,
+        "guide_programmes": 64,
         "problem": ""
       },
       "issues": [],
@@ -2426,7 +2781,13 @@
         "Movies": 1
       },
       "out_of_order": 0,
-      "dead_links": [],
+      "dead_links": [
+        {
+          "name": "PLEX TV (720p)",
+          "url": "http://connectiktv.ddns.net:5000/plextv/@plextv/playlist.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        }
+      ],
       "epg": {
         "declared_ids": 7,
         "playlist_ids": 7,
@@ -2437,7 +2798,9 @@
         "guide_programmes": 0,
         "problem": ""
       },
-      "issues": [],
+      "issues": [
+        "1 published link(s) confirmed dead by the last deep check"
+      ],
       "warnings": [
         "the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared"
       ]
@@ -2570,7 +2933,18 @@
         "Crime": 2
       },
       "out_of_order": 0,
-      "dead_links": [],
+      "dead_links": [
+        {
+          "name": "CTV Nature Channel",
+          "url": "http://platinumxmedia.xyz/live/Tagtech2873/RwCXuUgkg8g5/1338.m3u8",
+          "reason": "deep check: offline (playlist only, HTTP 302)"
+        },
+        {
+          "name": "BBC First",
+          "url": "http://restream-live.realiptv.to:8080/live/ZpxV0yGw0V/U8oTAXxY9I/698467.m3u8",
+          "reason": "deep check: offline (empty response)"
+        }
+      ],
       "epg": {
         "declared_ids": 606,
         "playlist_ids": 606,
@@ -2578,10 +2952,12 @@
         "coverage": 1.0,
         "ids_with_programmes": 97,
         "programme_coverage": 0.1601,
-        "guide_programmes": 5353,
+        "guide_programmes": 5339,
         "problem": ""
       },
-      "issues": [],
+      "issues": [
+        "2 published link(s) confirmed dead by the last deep check"
+      ],
       "warnings": []
     },
     {
@@ -2827,7 +3203,38 @@
         "Series": 1
       },
       "out_of_order": 0,
-      "dead_links": [],
+      "dead_links": [
+        {
+          "name": "Canal 1 Nuble (1080p)",
+          "url": "https://tls-cl.cdnz.cl/canal21tv/live/playlist.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        },
+        {
+          "name": "Mas Radio TV (1080p)",
+          "url": "https://iptv.intersurtv.cl/intersur_mauletv/index.m3u8",
+          "reason": "deep check: offline (connection refused)"
+        },
+        {
+          "name": "Radio Nuble (720p)",
+          "url": "https://tv.telselec.cl:3376/live/nublefmlive.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        },
+        {
+          "name": "La Nuestra (1080p)",
+          "url": "https://redirector.rudo.video/hls-video/339f69c6122f6d8f4574732c235f09b7683e31a5/ln/ln.smil/playlist.m3u8",
+          "reason": "deep check: offline (playlist only, HTTP 404)"
+        },
+        {
+          "name": "ISA TV (1080p)",
+          "url": "https://scl.edge.grupoz.cl/isatv/live/playlist.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        },
+        {
+          "name": "Televida (Chile) (1080p)",
+          "url": "https://tls-cl.cdnz.cl/televida/live/playlist.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        }
+      ],
       "epg": {
         "declared_ids": 181,
         "playlist_ids": 181,
@@ -2838,7 +3245,9 @@
         "guide_programmes": 749,
         "problem": ""
       },
-      "issues": [],
+      "issues": [
+        "6 published link(s) confirmed dead by the last deep check"
+      ],
       "warnings": []
     },
     {
@@ -2942,7 +3351,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 22,
         "programme_coverage": 0.2115,
-        "guide_programmes": 1784,
+        "guide_programmes": 1707,
         "problem": ""
       },
       "issues": [],
@@ -3066,7 +3475,18 @@
         "Legislative": 1
       },
       "out_of_order": 0,
-      "dead_links": [],
+      "dead_links": [
+        {
+          "name": "Soona TV",
+          "url": "https://vs20.live.opencaster.com/soonatv_a1a564a9/index.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        },
+        {
+          "name": "Veo Television",
+          "url": "https://movil.ejeserver.com/live/veotv.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        }
+      ],
       "epg": {
         "declared_ids": 112,
         "playlist_ids": 112,
@@ -3074,10 +3494,12 @@
         "coverage": 1.0,
         "ids_with_programmes": 24,
         "programme_coverage": 0.2143,
-        "guide_programmes": 1515,
+        "guide_programmes": 1514,
         "problem": ""
       },
-      "issues": [],
+      "issues": [
+        "2 published link(s) confirmed dead by the last deep check"
+      ],
       "warnings": []
     },
     {
@@ -3145,7 +3567,18 @@
         "News": 1
       },
       "out_of_order": 0,
-      "dead_links": [],
+      "dead_links": [
+        {
+          "name": "Extrema TV (Costa Rica) (720p)",
+          "url": "https://627bb251f23c7.streamlock.net:444/ExtremaTV/ExtremaTV/playlist.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        },
+        {
+          "name": "88 Stereo (720p) [Not 24/7]",
+          "url": "http://k3.usastreams.com/CableLatino/88stereo/playlist.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        }
+      ],
       "epg": {
         "declared_ids": 53,
         "playlist_ids": 53,
@@ -3153,10 +3586,12 @@
         "coverage": 1.0,
         "ids_with_programmes": 7,
         "programme_coverage": 0.1321,
-        "guide_programmes": 328,
+        "guide_programmes": 326,
         "problem": ""
       },
-      "issues": [],
+      "issues": [
+        "2 published link(s) confirmed dead by the last deep check"
+      ],
       "warnings": []
     },
     {
@@ -3201,7 +3636,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 6,
         "programme_coverage": 0.4286,
-        "guide_programmes": 351,
+        "guide_programmes": 352,
         "problem": ""
       },
       "issues": [],
@@ -3235,7 +3670,13 @@
         "North America": 1
       },
       "out_of_order": 0,
-      "dead_links": [],
+      "dead_links": [
+        {
+          "name": "Cubavisi\u00f3n Internacional",
+          "url": "https://cdn.teveo.cu/live/video/A36pWmuWvZBQskuZ/ngrp:gppfydfzpSUn9Udy.stream/playlist.m3u8",
+          "reason": "deep check: offline (empty HLS playlist)"
+        }
+      ],
       "epg": {
         "declared_ids": 3,
         "playlist_ids": 3,
@@ -3246,7 +3687,9 @@
         "guide_programmes": 0,
         "problem": ""
       },
-      "issues": [],
+      "issues": [
+        "1 published link(s) confirmed dead by the last deep check"
+      ],
       "warnings": [
         "the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared"
       ]
@@ -3338,7 +3781,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 1,
         "programme_coverage": 0.0833,
-        "guide_programmes": 43,
+        "guide_programmes": 42,
         "problem": ""
       },
       "issues": [],
@@ -3460,7 +3903,13 @@
         "Entertainment": 1
       },
       "out_of_order": 0,
-      "dead_links": [],
+      "dead_links": [
+        {
+          "name": "CNN Prima News (Backup 2)",
+          "url": "https://sktv.mxnticek.eu/new/stream.php?ch=PrimaNews",
+          "reason": "deep check: offline (HTTP 404)"
+        }
+      ],
       "epg": {
         "declared_ids": 109,
         "playlist_ids": 109,
@@ -3468,10 +3917,12 @@
         "coverage": 1.0,
         "ids_with_programmes": 57,
         "programme_coverage": 0.5229,
-        "guide_programmes": 3882,
+        "guide_programmes": 3873,
         "problem": ""
       },
-      "issues": [],
+      "issues": [
+        "1 published link(s) confirmed dead by the last deep check"
+      ],
       "warnings": []
     },
     {
@@ -3504,7 +3955,13 @@
         "Movies": 1
       },
       "out_of_order": 0,
-      "dead_links": [],
+      "dead_links": [
+        {
+          "name": "Espoir TV (720p)",
+          "url": "https://stream.berosat.live/hls/espoir-tv-stream/espoir-tv-stream.m3u8",
+          "reason": "deep check: offline (html page, not a stream)"
+        }
+      ],
       "epg": {
         "declared_ids": 4,
         "playlist_ids": 4,
@@ -3515,7 +3972,9 @@
         "guide_programmes": 0,
         "problem": ""
       },
-      "issues": [],
+      "issues": [
+        "1 published link(s) confirmed dead by the last deep check"
+      ],
       "warnings": [
         "the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared"
       ]
@@ -3736,7 +4195,13 @@
         "Other": 1
       },
       "out_of_order": 0,
-      "dead_links": [],
+      "dead_links": [
+        {
+          "name": "Planeta Channel [Not 24/7]",
+          "url": "https://vs20.live.opencaster.com/planetachannel_089eff6d/index.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        }
+      ],
       "epg": {
         "declared_ids": 63,
         "playlist_ids": 63,
@@ -3747,7 +4212,9 @@
         "guide_programmes": 200,
         "problem": ""
       },
-      "issues": [],
+      "issues": [
+        "1 published link(s) confirmed dead by the last deep check"
+      ],
       "warnings": []
     },
     {
@@ -3794,7 +4261,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 1,
         "programme_coverage": 0.0667,
-        "guide_programmes": 80,
+        "guide_programmes": 79,
         "problem": ""
       },
       "issues": [],
@@ -3850,7 +4317,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 4,
         "programme_coverage": 0.1818,
-        "guide_programmes": 173,
+        "guide_programmes": 171,
         "problem": ""
       },
       "issues": [],
@@ -4130,7 +4597,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 6,
         "programme_coverage": 0.1935,
-        "guide_programmes": 398,
+        "guide_programmes": 400,
         "problem": ""
       },
       "issues": [],
@@ -4269,7 +4736,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 116,
         "programme_coverage": 0.2148,
-        "guide_programmes": 8095,
+        "guide_programmes": 8082,
         "problem": ""
       },
       "issues": [],
@@ -4403,7 +4870,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 1,
         "programme_coverage": 0.0833,
-        "guide_programmes": 210,
+        "guide_programmes": 208,
         "problem": ""
       },
       "issues": [],
@@ -4544,7 +5011,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 82,
         "programme_coverage": 0.1538,
-        "guide_programmes": 5667,
+        "guide_programmes": 5680,
         "problem": ""
       },
       "issues": [],
@@ -4969,7 +5436,13 @@
         "Religious": 1
       },
       "out_of_order": 0,
-      "dead_links": [],
+      "dead_links": [
+        {
+          "name": "TV Panou (720p) [Not 24/7]",
+          "url": "http://tvpanoucom.srfms.com:1935/tvpanoucom/livestream/playlist.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        }
+      ],
       "epg": {
         "declared_ids": 7,
         "playlist_ids": 7,
@@ -4980,7 +5453,9 @@
         "guide_programmes": 0,
         "problem": ""
       },
-      "issues": [],
+      "issues": [
+        "1 published link(s) confirmed dead by the last deep check"
+      ],
       "warnings": [
         "the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared"
       ]
@@ -5040,7 +5515,13 @@
         "Other": 1
       },
       "out_of_order": 0,
-      "dead_links": [],
+      "dead_links": [
+        {
+          "name": "TV Centro 27.2 HD (720p)",
+          "url": "https://cloud2.streaminglivehd.com:1936/8004/8004/playlist.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        }
+      ],
       "epg": {
         "declared_ids": 56,
         "playlist_ids": 56,
@@ -5048,10 +5529,12 @@
         "coverage": 1.0,
         "ids_with_programmes": 7,
         "programme_coverage": 0.125,
-        "guide_programmes": 347,
+        "guide_programmes": 346,
         "problem": ""
       },
-      "issues": [],
+      "issues": [
+        "1 published link(s) confirmed dead by the last deep check"
+      ],
       "warnings": []
     },
     {
@@ -5104,7 +5587,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 5,
         "programme_coverage": 0.7143,
-        "guide_programmes": 457,
+        "guide_programmes": 460,
         "problem": ""
       },
       "issues": [],
@@ -5182,7 +5665,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 55,
         "programme_coverage": 0.4701,
-        "guide_programmes": 4475,
+        "guide_programmes": 4472,
         "problem": ""
       },
       "issues": [],
@@ -5361,7 +5844,53 @@
         "Weather": 1
       },
       "out_of_order": 0,
-      "dead_links": [],
+      "dead_links": [
+        {
+          "name": "Apna Punjab TV (India) (576p)",
+          "url": "https://samitaorigin.tangotv.in/APNAPUNJAB/SAMITAORIGIN/index.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        },
+        {
+          "name": "Punjabi TV (720p)",
+          "url": "https://samitaorigin.tangotv.in/PUNJABITV/SAMITAORIGIN/index.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        },
+        {
+          "name": "Chintpurni Live (720p)",
+          "url": "https://samitaorigin.tangotv.in/CHINTPURNILIVE/SAMITAORIGIN/index.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        },
+        {
+          "name": "Nanaksar Live (720p)",
+          "url": "https://samitaorigin.tangotv.in/NANAKSARLIVE/SAMITAORIGIN/index.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        },
+        {
+          "name": "Padharo SA (720p)",
+          "url": "https://samitaorigin.tangotv.in/PADHAROSA/SAMITAORIGIN/index.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        },
+        {
+          "name": "Ragni (360p)",
+          "url": "https://samitaorigin.tangotv.in/RAGNITV/SAMITAORIGIN/index.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        },
+        {
+          "name": "Hindi Hits",
+          "url": "https://samitaorigin.tangotv.in/HINDIHITS/SAMITAORIGIN/index.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        },
+        {
+          "name": "Punjabi Music HD (720p)",
+          "url": "https://samitaorigin.tangotv.in/PUNJABIMUSICHD/SAMITAORIGIN/index.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        },
+        {
+          "name": "Vision (India) (576p)",
+          "url": "http://103.85.204.205:1935/VISIONMEDIA/live/playlist.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        }
+      ],
       "epg": {
         "declared_ids": 984,
         "playlist_ids": 984,
@@ -5369,10 +5898,12 @@
         "coverage": 1.0,
         "ids_with_programmes": 315,
         "programme_coverage": 0.3201,
-        "guide_programmes": 19398,
+        "guide_programmes": 19323,
         "problem": ""
       },
-      "issues": [],
+      "issues": [
+        "9 published link(s) confirmed dead by the last deep check"
+      ],
       "warnings": []
     },
     {
@@ -5443,7 +5974,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 44,
         "programme_coverage": 0.4074,
-        "guide_programmes": 2864,
+        "guide_programmes": 2863,
         "problem": ""
       },
       "issues": [],
@@ -5650,7 +6181,173 @@
         "Adelaide": 2
       },
       "out_of_order": 0,
-      "dead_links": [],
+      "dead_links": [
+        {
+          "name": "\u2606 Cricket Gold \ud83c\uddec\ud83c\udde7 (Backup 3)",
+          "url": "https://i.mjh.nz/.r/cricketgold-fast.m3u8",
+          "reason": "deep check: offline (playlist only, HTTP 403)"
+        },
+        {
+          "name": "Judge Judy (Backup 3)",
+          "url": "https://i.mjh.nz/.r/judgejudy-fast.m3u8",
+          "reason": "deep check: offline (playlist only, HTTP 403)"
+        },
+        {
+          "name": "Praia das Ma\u00e7\u00e3s",
+          "url": "https://video-auth1.iol.pt/beachcam/praiadasmacas/playlist.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        },
+        {
+          "name": "S\u00e3o Torpes",
+          "url": "https://video-auth1.iol.pt/beachcam/saotorpes/playlist.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        },
+        {
+          "name": "S\u00e3o Torpes | Est\u00e1tica",
+          "url": "https://video-auth1.iol.pt/beachcam/bcsaotorpes2/playlist.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        },
+        {
+          "name": "Highway Thru Hell (Backup 4)",
+          "url": "https://i.mjh.nz/.r/10-highwaythruhell.m3u8",
+          "reason": "deep check: offline (playlist only, HTTP 404)"
+        },
+        {
+          "name": "Christmas Movies",
+          "url": "https://i.mjh.nz/.r/10-christmasmovies.m3u8",
+          "reason": "deep check: offline (playlist only, HTTP 400)"
+        },
+        {
+          "name": "Haunt TV (Backup 1)",
+          "url": "https://i.mjh.nz/.r/10-haunt-tv.m3u8",
+          "reason": "deep check: offline (playlist only, HTTP 404)"
+        },
+        {
+          "name": "Shockwave (Backup 1)",
+          "url": "https://i.mjh.nz/.r/10-shockwave.m3u8",
+          "reason": "deep check: offline (playlist only, HTTP 404)"
+        },
+        {
+          "name": "CSI Crime Scene Investigation",
+          "url": "https://i.mjh.nz/.r/csicrimesceneinvestigation-fast.m3u8",
+          "reason": "deep check: offline (playlist only, HTTP 403)"
+        },
+        {
+          "name": "True Crime Files",
+          "url": "https://i.mjh.nz/.r/truecrimefiles-fast.m3u8",
+          "reason": "deep check: offline (playlist only, HTTP 403)"
+        },
+        {
+          "name": "MovieSphere (Backup 3)",
+          "url": "https://i.mjh.nz/.r/10-moviesphere.m3u8",
+          "reason": "deep check: offline (playlist only, HTTP 404)"
+        },
+        {
+          "name": "7NEWS Spotlight",
+          "url": "https://i.mjh.nz/.r/cas32-fast.m3u8",
+          "reason": "deep check: offline (playlist only, HTTP 403)"
+        },
+        {
+          "name": "Better Homes And Gardens",
+          "url": "https://i.mjh.nz/.r/betterhomesandgardens-fast.m3u8",
+          "reason": "deep check: offline (playlist only, HTTP 403)"
+        },
+        {
+          "name": "Border Security Australia",
+          "url": "https://i.mjh.nz/.r/bordersecurityaustralia-fast.m3u8",
+          "reason": "deep check: offline (playlist only, HTTP 403)"
+        },
+        {
+          "name": "Surveillance Central",
+          "url": "https://i.mjh.nz/.r/surveillancecentral-fast.m3u8",
+          "reason": "deep check: offline (playlist only, HTTP 403)"
+        },
+        {
+          "name": "The Christmas Collection",
+          "url": "https://i.mjh.nz/.r/thechristmascollection-fast.m3u8",
+          "reason": "deep check: offline (playlist only, HTTP 403)"
+        },
+        {
+          "name": "Trucking Hell",
+          "url": "https://i.mjh.nz/.r/truckinghell-fast.m3u8",
+          "reason": "deep check: offline (playlist only, HTTP 403)"
+        },
+        {
+          "name": "Water Rats",
+          "url": "https://i.mjh.nz/.r/waterrats-fast.m3u8",
+          "reason": "deep check: offline (playlist only, HTTP 403)"
+        },
+        {
+          "name": "WNBL 2026/27",
+          "url": "https://i.mjh.nz/.r/wnbl-202627-fast.m3u8",
+          "reason": "deep check: offline (variant HTTP 404)"
+        },
+        {
+          "name": "Wicked Tuna (Backup 5)",
+          "url": "https://i.mjh.nz/.r/10-wicked-tuna.m3u8",
+          "reason": "deep check: offline (playlist only, HTTP 404)"
+        },
+        {
+          "name": "Rookie Blue (Backup 1)",
+          "url": "https://i.mjh.nz/.r/10-rookieblue.m3u8",
+          "reason": "deep check: offline (playlist only, HTTP 404)"
+        },
+        {
+          "name": "NCIS (Backup 1)",
+          "url": "https://i.mjh.nz/.r/ncis-fast.m3u8",
+          "reason": "deep check: offline (playlist only, HTTP 403)"
+        },
+        {
+          "name": "10",
+          "url": "https://i.mjh.nz/.r/10-qld.m3u8",
+          "reason": "deep check: offline (playlist only, HTTP 403)"
+        },
+        {
+          "name": "7mate Regional",
+          "url": "https://i.mjh.nz/.r/7mate-regional.m3u8",
+          "reason": "deep check: offline (playlist only, HTTP 403)"
+        },
+        {
+          "name": "Seven Sunshine Coast",
+          "url": "https://i.mjh.nz/.r/seven-ssc.m3u8",
+          "reason": "deep check: offline (playlist only, HTTP 403)"
+        },
+        {
+          "name": "Seven Wide Bay",
+          "url": "https://i.mjh.nz/.r/seven-wby.m3u8",
+          "reason": "deep check: offline (playlist only, HTTP 403)"
+        },
+        {
+          "name": "10 (Backup 2)",
+          "url": "https://i.mjh.nz/.r/10-vic.m3u8",
+          "reason": "deep check: offline (playlist only, HTTP 403)"
+        },
+        {
+          "name": "10 (Backup 3)",
+          "url": "https://i.mjh.nz/.r/10-wa.m3u8",
+          "reason": "deep check: offline (playlist only, HTTP 403)"
+        },
+        {
+          "name": "\u6d59\u6c5f\u7ecf\u6d4e\u751f\u6d3b",
+          "url": "http://ali-m-l.cztv.com/channels/lantian/channel03/1080p.m3u8#https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8#http://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        },
+        {
+          "name": "\u5f00\u5316\u56fd\u5bb6\u516c\u56ed",
+          "url": "http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8?zzhed#http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8zzhed#http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        },
+        {
+          "name": "Seven (Backup 1)",
+          "url": "https://i.mjh.nz/.r/seven-bri.m3u8",
+          "reason": "deep check: offline (playlist only, HTTP 403)"
+        },
+        {
+          "name": "Seven (Backup 3)",
+          "url": "https://i.mjh.nz/.r/seven-mel.m3u8",
+          "reason": "deep check: offline (playlist only, HTTP 403)"
+        }
+      ],
       "epg": {
         "declared_ids": 2468,
         "playlist_ids": 2468,
@@ -5658,10 +6355,12 @@
         "coverage": 1.0,
         "ids_with_programmes": 441,
         "programme_coverage": 0.1787,
-        "guide_programmes": 14880,
+        "guide_programmes": 14722,
         "problem": ""
       },
-      "issues": [],
+      "issues": [
+        "33 published link(s) confirmed dead by the last deep check"
+      ],
       "warnings": []
     },
     {
@@ -5714,7 +6413,13 @@
         "Other": 1
       },
       "out_of_order": 0,
-      "dead_links": [],
+      "dead_links": [
+        {
+          "name": "Press TV (Backup 1)",
+          "url": "https://live.presstv.co.uk/hls/presstv.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        }
+      ],
       "epg": {
         "declared_ids": 81,
         "playlist_ids": 81,
@@ -5725,7 +6430,9 @@
         "guide_programmes": 100,
         "problem": ""
       },
-      "issues": [],
+      "issues": [
+        "1 published link(s) confirmed dead by the last deep check"
+      ],
       "warnings": []
     },
     {
@@ -5792,7 +6499,13 @@
         "Family": 1
       },
       "out_of_order": 0,
-      "dead_links": [],
+      "dead_links": [
+        {
+          "name": "AVA Media (1080p)",
+          "url": "http://hlspackager.akamaized.net/live/DB/AVA_TV/HLS/AVA_TV-avc1_2500000=10002,mp4a_128000=20000.m3u8",
+          "reason": "deep check: offline (HTTP 400)"
+        }
+      ],
       "epg": {
         "declared_ids": 57,
         "playlist_ids": 57,
@@ -5803,7 +6516,9 @@
         "guide_programmes": 0,
         "problem": ""
       },
-      "issues": [],
+      "issues": [
+        "1 published link(s) confirmed dead by the last deep check"
+      ],
       "warnings": [
         "the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared"
       ]
@@ -5860,7 +6575,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 4,
         "programme_coverage": 0.129,
-        "guide_programmes": 169,
+        "guide_programmes": 167,
         "problem": ""
       },
       "issues": [],
@@ -5945,7 +6660,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 11,
         "programme_coverage": 0.117,
-        "guide_programmes": 424,
+        "guide_programmes": 417,
         "problem": ""
       },
       "issues": [],
@@ -6239,7 +6954,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 4,
         "programme_coverage": 0.25,
-        "guide_programmes": 282,
+        "guide_programmes": 283,
         "problem": ""
       },
       "issues": [],
@@ -6345,7 +7060,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 2,
         "programme_coverage": 0.2,
-        "guide_programmes": 101,
+        "guide_programmes": 100,
         "problem": ""
       },
       "issues": [],
@@ -6688,7 +7403,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 4,
         "programme_coverage": 0.4,
-        "guide_programmes": 204,
+        "guide_programmes": 206,
         "problem": ""
       },
       "issues": [],
@@ -6853,7 +7568,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 6,
         "programme_coverage": 0.4,
-        "guide_programmes": 278,
+        "guide_programmes": 275,
         "problem": ""
       },
       "issues": [],
@@ -6905,7 +7620,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 2,
         "programme_coverage": 0.1667,
-        "guide_programmes": 108,
+        "guide_programmes": 107,
         "problem": ""
       },
       "issues": [],
@@ -7029,7 +7744,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 4,
         "programme_coverage": 0.5714,
-        "guide_programmes": 354,
+        "guide_programmes": 351,
         "problem": ""
       },
       "issues": [],
@@ -7155,7 +7870,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 3,
         "programme_coverage": 0.3333,
-        "guide_programmes": 167,
+        "guide_programmes": 168,
         "problem": ""
       },
       "issues": [],
@@ -7378,7 +8093,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 20,
         "programme_coverage": 0.0455,
-        "guide_programmes": 1021,
+        "guide_programmes": 1017,
         "problem": ""
       },
       "issues": [],
@@ -7436,7 +8151,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 7,
         "programme_coverage": 0.3182,
-        "guide_programmes": 308,
+        "guide_programmes": 301,
         "problem": ""
       },
       "issues": [],
@@ -7630,7 +8345,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 1,
         "programme_coverage": 0.1111,
-        "guide_programmes": 133,
+        "guide_programmes": 132,
         "problem": ""
       },
       "issues": [],
@@ -7726,7 +8441,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 1,
         "programme_coverage": 0.1429,
-        "guide_programmes": 39,
+        "guide_programmes": 38,
         "problem": ""
       },
       "issues": [],
@@ -7991,7 +8706,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 20,
         "programme_coverage": 0.1515,
-        "guide_programmes": 1867,
+        "guide_programmes": 1865,
         "problem": ""
       },
       "issues": [],
@@ -8059,7 +8774,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 6,
         "programme_coverage": 0.3,
-        "guide_programmes": 373,
+        "guide_programmes": 372,
         "problem": ""
       },
       "issues": [],
@@ -8482,7 +9197,13 @@
         "Other": 1
       },
       "out_of_order": 0,
-      "dead_links": [],
+      "dead_links": [
+        {
+          "name": "92 News HD (720p)",
+          "url": "http://92news.vdn.dstreamone.net/92newshd/92hd/playlist.m3u8",
+          "reason": "deep check: offline (variant HTTP 404)"
+        }
+      ],
       "epg": {
         "declared_ids": 67,
         "playlist_ids": 67,
@@ -8493,7 +9214,9 @@
         "guide_programmes": 192,
         "problem": ""
       },
-      "issues": [],
+      "issues": [
+        "1 published link(s) confirmed dead by the last deep check"
+      ],
       "warnings": []
     },
     {
@@ -8830,7 +9553,18 @@
         "Series": 1
       },
       "out_of_order": 0,
-      "dead_links": [],
+      "dead_links": [
+        {
+          "name": "ABTelevision (720p)",
+          "url": "https://live-evg8.tv360.bitel.com.pe/bitel/abctelevisionSRT/playlist.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        },
+        {
+          "name": "Karibena",
+          "url": "https://iptv-pe-x-7-g3s-video.egostreaming.pe/karibenatv_685a-pe-a5676-584412/index.fmp4.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        }
+      ],
       "epg": {
         "declared_ids": 145,
         "playlist_ids": 145,
@@ -8838,10 +9572,12 @@
         "coverage": 1.0,
         "ids_with_programmes": 10,
         "programme_coverage": 0.069,
-        "guide_programmes": 427,
+        "guide_programmes": 430,
         "problem": ""
       },
-      "issues": [],
+      "issues": [
+        "2 published link(s) confirmed dead by the last deep check"
+      ],
       "warnings": []
     },
     {
@@ -8891,7 +9627,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 3,
         "programme_coverage": 0.2308,
-        "guide_programmes": 141,
+        "guide_programmes": 142,
         "problem": ""
       },
       "issues": [],
@@ -8999,7 +9735,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 50,
         "programme_coverage": 0.4274,
-        "guide_programmes": 3514,
+        "guide_programmes": 3527,
         "problem": ""
       },
       "issues": [],
@@ -9108,7 +9844,18 @@
         "Other": 1
       },
       "out_of_order": 0,
-      "dead_links": [],
+      "dead_links": [
+        {
+          "name": "RTP 1 (720p) [Not 24/7]",
+          "url": "https://streaming-live.rtp.pt/liverepeater/rtp1HD.smil/playlist.m3u8",
+          "reason": "deep check: offline (empty HLS playlist)"
+        },
+        {
+          "name": "RTP Noticias SD (504p) [Not 24/7]",
+          "url": "https://streaming-live.rtp.pt/livetvhlsDVR/rtpndvr.smil/playlist.m3u8",
+          "reason": "deep check: offline (empty HLS playlist)"
+        }
+      ],
       "epg": {
         "declared_ids": 54,
         "playlist_ids": 54,
@@ -9116,10 +9863,12 @@
         "coverage": 1.0,
         "ids_with_programmes": 19,
         "programme_coverage": 0.3519,
-        "guide_programmes": 880,
+        "guide_programmes": 883,
         "problem": ""
       },
-      "issues": [],
+      "issues": [
+        "2 published link(s) confirmed dead by the last deep check"
+      ],
       "warnings": []
     },
     {
@@ -9432,7 +10181,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 102,
         "programme_coverage": 0.4976,
-        "guide_programmes": 6246,
+        "guide_programmes": 6232,
         "problem": ""
       },
       "issues": [],
@@ -9564,7 +10313,23 @@
         "Other": 1
       },
       "out_of_order": 0,
-      "dead_links": [],
+      "dead_links": [
+        {
+          "name": "FON TV (1080p)",
+          "url": "https://fonstreams.mediacdn.ru/stream/fontvclear/playlist.m3u8",
+          "reason": "deep check: offline (empty HLS playlist)"
+        },
+        {
+          "name": "Nasha Tema (1080p)",
+          "url": "https://fonbet.mediacdn.ru/live/nashatema/playlist.m3u8",
+          "reason": "deep check: offline (empty HLS playlist)"
+        },
+        {
+          "name": "Perviy otdel (1080p)",
+          "url": "https://cdn-dvr.ntv.ru/Perviy_otdel/index.m3u8",
+          "reason": "deep check: offline (empty HLS playlist)"
+        }
+      ],
       "epg": {
         "declared_ids": 327,
         "playlist_ids": 327,
@@ -9572,10 +10337,12 @@
         "coverage": 1.0,
         "ids_with_programmes": 35,
         "programme_coverage": 0.107,
-        "guide_programmes": 3151,
+        "guide_programmes": 3136,
         "problem": ""
       },
-      "issues": [],
+      "issues": [
+        "3 published link(s) confirmed dead by the last deep check"
+      ],
       "warnings": []
     },
     {
@@ -9793,7 +10560,13 @@
         "Other": 1
       },
       "out_of_order": 0,
-      "dead_links": [],
+      "dead_links": [
+        {
+          "name": "MBC Masr Drama (1080p)",
+          "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-drama/567b703c19ede6598222de81b0e4508b/index.m3u8",
+          "reason": "deep check: offline (empty HLS playlist)"
+        }
+      ],
       "epg": {
         "declared_ids": 56,
         "playlist_ids": 56,
@@ -9801,10 +10574,12 @@
         "coverage": 1.0,
         "ids_with_programmes": 5,
         "programme_coverage": 0.0893,
-        "guide_programmes": 120,
+        "guide_programmes": 119,
         "problem": ""
       },
-      "issues": [],
+      "issues": [
+        "1 published link(s) confirmed dead by the last deep check"
+      ],
       "warnings": []
     },
     {
@@ -9906,7 +10681,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 14,
         "programme_coverage": 0.4375,
-        "guide_programmes": 806,
+        "guide_programmes": 805,
         "problem": ""
       },
       "issues": [],
@@ -10014,7 +10789,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 7,
         "programme_coverage": 0.2692,
-        "guide_programmes": 502,
+        "guide_programmes": 505,
         "problem": ""
       },
       "issues": [],
@@ -10129,7 +10904,13 @@
         "Other": 1
       },
       "out_of_order": 0,
-      "dead_links": [],
+      "dead_links": [
+        {
+          "name": "TV Liptov (1080p)",
+          "url": "http://95.105.255.137:1935/tvturiec/tvliptov.stream/playlist.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        }
+      ],
       "epg": {
         "declared_ids": 47,
         "playlist_ids": 47,
@@ -10137,10 +10918,12 @@
         "coverage": 1.0,
         "ids_with_programmes": 4,
         "programme_coverage": 0.0851,
-        "guide_programmes": 1038,
+        "guide_programmes": 1020,
         "problem": ""
       },
-      "issues": [],
+      "issues": [
+        "1 published link(s) confirmed dead by the last deep check"
+      ],
       "warnings": []
     },
     {
@@ -10280,7 +11063,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 10,
         "programme_coverage": 0.5,
-        "guide_programmes": 591,
+        "guide_programmes": 586,
         "problem": ""
       },
       "issues": [],
@@ -10380,7 +11163,18 @@
         "Legislative": 1
       },
       "out_of_order": 0,
-      "dead_links": [],
+      "dead_links": [
+        {
+          "name": "G1 TV",
+          "url": "http://61.82.49.4:1935/live/_definst_/tv.stream/playlist.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        },
+        {
+          "name": "HLCG-DTV",
+          "url": "https://media.g1tv.co.kr/live/_definst_/tv.stream/playlist.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        }
+      ],
       "epg": {
         "declared_ids": 235,
         "playlist_ids": 235,
@@ -10388,10 +11182,12 @@
         "coverage": 1.0,
         "ids_with_programmes": 7,
         "programme_coverage": 0.0298,
-        "guide_programmes": 623,
+        "guide_programmes": 626,
         "problem": ""
       },
-      "issues": [],
+      "issues": [
+        "2 published link(s) confirmed dead by the last deep check"
+      ],
       "warnings": []
     },
     {
@@ -10541,7 +11337,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 42,
         "programme_coverage": 0.0789,
-        "guide_programmes": 1992,
+        "guide_programmes": 1991,
         "problem": ""
       },
       "issues": [],
@@ -10753,7 +11549,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 2,
         "programme_coverage": 0.0057,
-        "guide_programmes": 141,
+        "guide_programmes": 142,
         "problem": ""
       },
       "issues": [],
@@ -10835,7 +11631,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 10,
         "programme_coverage": 0.0459,
-        "guide_programmes": 612,
+        "guide_programmes": 613,
         "problem": ""
       },
       "issues": [],
@@ -11010,7 +11806,18 @@
         "Africa": 1
       },
       "out_of_order": 0,
-      "dead_links": [],
+      "dead_links": [
+        {
+          "name": "IBN TV (480p)",
+          "url": "http://138.68.138.119:8080/live/5a8993709ea19/index.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        },
+        {
+          "name": "IBN TV Africa (720p)",
+          "url": "http://68.183.41.209:8080/live/5d9a537c64b9c/index.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        }
+      ],
       "epg": {
         "declared_ids": 4,
         "playlist_ids": 4,
@@ -11021,7 +11828,9 @@
         "guide_programmes": 0,
         "problem": ""
       },
-      "issues": [],
+      "issues": [
+        "2 published link(s) confirmed dead by the last deep check"
+      ],
       "warnings": [
         "the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared"
       ]
@@ -11129,7 +11938,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 2,
         "programme_coverage": 0.0278,
-        "guide_programmes": 113,
+        "guide_programmes": 116,
         "problem": ""
       },
       "issues": [],
@@ -11389,7 +12198,13 @@
         "Other": 1
       },
       "out_of_order": 0,
-      "dead_links": [],
+      "dead_links": [
+        {
+          "name": "TGRT Haber (720p)",
+          "url": "https://canli.tgrthaber.com/tgrt.m3u8",
+          "reason": "deep check: offline (playlist only, HTTP 404)"
+        }
+      ],
       "epg": {
         "declared_ids": 155,
         "playlist_ids": 155,
@@ -11400,7 +12215,9 @@
         "guide_programmes": 2494,
         "problem": ""
       },
-      "issues": [],
+      "issues": [
+        "1 published link(s) confirmed dead by the last deep check"
+      ],
       "warnings": []
     },
     {
@@ -11622,7 +12439,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 113,
         "programme_coverage": 0.1744,
-        "guide_programmes": 9047,
+        "guide_programmes": 9001,
         "problem": ""
       },
       "issues": [],
@@ -11801,7 +12618,23 @@
         "True Crime": 4
       },
       "out_of_order": 0,
-      "dead_links": [],
+      "dead_links": [
+        {
+          "name": "HSN West",
+          "url": "https://qvc-amd-live.akamaized.net/hls/live/2034113/lshsn1uswest/master.m3u8",
+          "reason": "deep check: offline (playlist only, HTTP 404)"
+        },
+        {
+          "name": "Aspire",
+          "url": "https://streamer.fibernet-tv.com/ASPIRE-219/index.m3u8",
+          "reason": "deep check: offline (playlist only, HTTP 404)"
+        },
+        {
+          "name": "Extrema TV (United States) (720p)",
+          "url": "http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        }
+      ],
       "epg": {
         "declared_ids": 3229,
         "playlist_ids": 3229,
@@ -11809,10 +12642,12 @@
         "coverage": 1.0,
         "ids_with_programmes": 1344,
         "programme_coverage": 0.4162,
-        "guide_programmes": 64453,
+        "guide_programmes": 63979,
         "problem": ""
       },
-      "issues": [],
+      "issues": [
+        "3 published link(s) confirmed dead by the last deep check"
+      ],
       "warnings": []
     },
     {
@@ -11853,7 +12688,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 2,
         "programme_coverage": 0.125,
-        "guide_programmes": 81,
+        "guide_programmes": 80,
         "problem": ""
       },
       "issues": [],
@@ -11948,7 +12783,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 8,
         "programme_coverage": 0.092,
-        "guide_programmes": 522,
+        "guide_programmes": 520,
         "problem": ""
       },
       "issues": [],
@@ -12031,7 +12866,13 @@
         "Family": 1
       },
       "out_of_order": 0,
-      "dead_links": [],
+      "dead_links": [
+        {
+          "name": "Al Qamar TV (1080p)",
+          "url": "https://streamer3.premio.link/alqamar/playlist.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        }
+      ],
       "epg": {
         "declared_ids": 49,
         "playlist_ids": 49,
@@ -12042,7 +12883,9 @@
         "guide_programmes": 198,
         "problem": ""
       },
-      "issues": [],
+      "issues": [
+        "1 published link(s) confirmed dead by the last deep check"
+      ],
       "warnings": []
     },
     {
@@ -12144,7 +12987,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 4,
         "programme_coverage": 0.1818,
-        "guide_programmes": 148,
+        "guide_programmes": 147,
         "problem": ""
       },
       "issues": [],
@@ -12250,7 +13093,28 @@
         "Kids": 1
       },
       "out_of_order": 0,
-      "dead_links": [],
+      "dead_links": [
+        {
+          "name": "PromarTV (1080p) [Not 24/7]",
+          "url": "http://vcp1.myplaytv.com:1935/promar/promar/playlist.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        },
+        {
+          "name": "Telecolor (480p)",
+          "url": "https://cloud.livescast.com:19360/telecolor/telecolor.m3u8",
+          "reason": "deep check: offline (playlist only, HTTP 404)"
+        },
+        {
+          "name": "Siembra TV (Venezuela) (720p) [Not 24/7]",
+          "url": "https://cloud2.streaminglivehd.com:1936/siembratv/siembratv/playlist.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        },
+        {
+          "name": "Teleguarico (1280p)",
+          "url": "https://streaming5.globalhostla.com/rtplive/teleguarico/playlist.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        }
+      ],
       "epg": {
         "declared_ids": 61,
         "playlist_ids": 61,
@@ -12261,7 +13125,9 @@
         "guide_programmes": 140,
         "problem": ""
       },
-      "issues": [],
+      "issues": [
+        "4 published link(s) confirmed dead by the last deep check"
+      ],
       "warnings": []
     },
     {
@@ -12324,7 +13190,7 @@
         "coverage": 1.0,
         "ids_with_programmes": 26,
         "programme_coverage": 0.5,
-        "guide_programmes": 638,
+        "guide_programmes": 616,
         "problem": ""
       },
       "issues": [],
@@ -12632,7 +13498,23 @@
         "True Crime": 4
       },
       "out_of_order": 0,
-      "dead_links": [],
+      "dead_links": [
+        {
+          "name": "HSN West",
+          "url": "https://qvc-amd-live.akamaized.net/hls/live/2034113/lshsn1uswest/master.m3u8",
+          "reason": "deep check: offline (playlist only, HTTP 404)"
+        },
+        {
+          "name": "Aspire",
+          "url": "https://streamer.fibernet-tv.com/ASPIRE-219/index.m3u8",
+          "reason": "deep check: offline (playlist only, HTTP 404)"
+        },
+        {
+          "name": "Extrema TV (United States) (720p)",
+          "url": "http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u8",
+          "reason": "deep check: offline (HTTP 404)"
+        }
+      ],
       "epg": {
         "declared_ids": 3229,
         "playlist_ids": 3229,
@@ -12640,10 +13522,12 @@
         "coverage": 1.0,
         "ids_with_programmes": 1344,
         "programme_coverage": 0.4162,
-        "guide_programmes": 64453,
+        "guide_programmes": 63979,
         "problem": ""
       },
-      "issues": [],
+      "issues": [
+        "3 published link(s) confirmed dead by the last deep check"
+      ],
       "warnings": []
     }
   ],
