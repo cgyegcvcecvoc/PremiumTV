@@ -2,7 +2,15 @@ import Foundation
 
 /// Where the app's two data files live, and who it says it is when it asks.
 enum LibrarySource {
-    static let repository = "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main"
+    static let defaultRepository = "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main"
+
+    /// The simulator UI test points the app at the checked-out commit so it
+    /// sees the playlists on the branch under test. Normal launches use main.
+    static let repository: String = {
+        guard let override = ProcessInfo.processInfo.environment["PREMIUMTV_REPOSITORY"],
+              !override.isEmpty else { return defaultRepository }
+        return override
+    }()
 
     /// The stable USA lineup, the same file the Android app's bundle is built
     /// from and the web player loads.

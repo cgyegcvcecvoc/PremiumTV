@@ -113,5 +113,8 @@ struct LiveEventRow: View {
             .contentShape(Rectangle())
         }
         .buttonStyle(.plain)
+        .accessibilityIdentifier(
+            event.isOffline ? "live-event-offline-\(event.key)" : "live-event-playable-\(event.key)"
+        )
     }
 }
