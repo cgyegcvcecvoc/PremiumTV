@@ -1,0 +1,3105 @@
+{
+  "probe": "link_check.verify_link(deep=True); timeout=8; retries=1; workers=12",
+  "run_id": "20261231T172522Z-3087",
+  "source_run_id": "20261230T141443Z-3623",
+  "source_artifact": "playlists/checks/link-retry-2026-12-30.json",
+  "updated_utc": "2026-12-31T19:11:58Z",
+  "results": [
+    {
+      "row": {
+        "name": "Me TV",
+        "url": "http://103.175.242.10:8080/metv/index.m3u8",
+        "reason": "connection refused",
+        "source": "priority-channels"
+      },
+      "result": {
+        "name": "Me TV",
+        "url": "http://103.175.242.10:8080/metv/index.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "ConnectionResetError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.002,
+        "elapsed_wall": 0.973
+      }
+    },
+    {
+      "row": {
+        "name": "Public 4K TV HD",
+        "url": "http://103.180.240.141:8080/hls/main1/playlist.m3u8",
+        "reason": "connection refused",
+        "source": "iptv-org"
+      },
+      "result": {
+        "name": "Public 4K TV HD",
+        "url": "http://103.180.240.141:8080/hls/main1/playlist.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "ConnectionResetError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.002,
+        "elapsed_wall": 0.523
+      }
+    },
+    {
+      "row": {
+        "name": "MBC Every1",
+        "url": "http://121.149.218.55:9981/stream/channelid/103?ticket=871BD522CCCFFBB6799ECA5EA359E461C1CDDA34",
+        "reason": "connection refused",
+        "source": "aria-plus"
+      },
+      "result": {
+        "name": "MBC Every1",
+        "url": "http://121.149.218.55:9981/stream/channelid/103?ticket=871BD522CCCFFBB6799ECA5EA359E461C1CDDA34",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "ConnectionResetError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.002,
+        "elapsed_wall": 0.706
+      }
+    },
+    {
+      "row": {
+        "name": "JTBC Sports",
+        "url": "http://121.149.218.55:9981/stream/channelid/109?ticket=3B61D543992E9695D96372BF389985AD8DC4523F",
+        "reason": "connection refused",
+        "source": "aria-plus"
+      },
+      "result": {
+        "name": "JTBC Sports",
+        "url": "http://121.149.218.55:9981/stream/channelid/109?ticket=3B61D543992E9695D96372BF389985AD8DC4523F",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "ConnectionResetError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.002,
+        "elapsed_wall": 0.842
+      }
+    },
+    {
+      "row": {
+        "name": "ENA Play",
+        "url": "http://121.149.218.55:9981/stream/channelid/24?ticket=7901052BC9A3EE62AFA5F8FD4556AFC2B764E93C",
+        "reason": "connection refused",
+        "source": "aria-plus"
+      },
+      "result": {
+        "name": "ENA Play",
+        "url": "http://121.149.218.55:9981/stream/channelid/24?ticket=7901052BC9A3EE62AFA5F8FD4556AFC2B764E93C",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "ConnectionResetError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.002,
+        "elapsed_wall": 0.936
+      }
+    },
+    {
+      "row": {
+        "name": "MBC On",
+        "url": "http://121.149.218.55:9981/stream/channelid/26?ticket=B35FDAE71E07E0D56AD0F46F733BADCEDF7D8975",
+        "reason": "connection refused",
+        "source": "aria-plus"
+      },
+      "result": {
+        "name": "MBC On",
+        "url": "http://121.149.218.55:9981/stream/channelid/26?ticket=B35FDAE71E07E0D56AD0F46F733BADCEDF7D8975",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "ConnectionResetError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.001,
+        "elapsed_wall": 0.505
+      }
+    },
+    {
+      "row": {
+        "name": "SBS Sports",
+        "url": "http://121.149.218.55:9981/stream/channelid/36?ticket=7980B2FE56C6956B44EB2E32C12DCF5E26332E79",
+        "reason": "connection refused",
+        "source": "aria-plus"
+      },
+      "result": {
+        "name": "SBS Sports",
+        "url": "http://121.149.218.55:9981/stream/channelid/36?ticket=7980B2FE56C6956B44EB2E32C12DCF5E26332E79",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "ConnectionResetError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.001,
+        "elapsed_wall": 0.874
+      }
+    },
+    {
+      "row": {
+        "name": "JTBC",
+        "url": "http://121.149.218.55:9981/stream/channelid/42?ticket=8845511601205BAAD524AD5AB1001E8B6824FFEC",
+        "reason": "connection refused",
+        "source": "aria-plus"
+      },
+      "result": {
+        "name": "JTBC",
+        "url": "http://121.149.218.55:9981/stream/channelid/42?ticket=8845511601205BAAD524AD5AB1001E8B6824FFEC",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "ConnectionResetError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.002,
+        "elapsed_wall": 0.663
+      }
+    },
+    {
+      "row": {
+        "name": "OCN",
+        "url": "http://121.149.218.55:9981/stream/channelid/43?ticket=A590D2F4879A4320285489E71E6E00AC6F02E8E0",
+        "reason": "connection refused",
+        "source": "aria-plus"
+      },
+      "result": {
+        "name": "OCN",
+        "url": "http://121.149.218.55:9981/stream/channelid/43?ticket=A590D2F4879A4320285489E71E6E00AC6F02E8E0",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "ConnectionResetError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.002,
+        "elapsed_wall": 0.657
+      }
+    },
+    {
+      "row": {
+        "name": "MBC Sports+",
+        "url": "http://121.149.218.55:9981/stream/channelid/44?ticket=C92116D96E5CFBEE35FF88AD82001781CE87A0EB",
+        "reason": "connection refused",
+        "source": "aria-plus"
+      },
+      "result": {
+        "name": "MBC Sports+",
+        "url": "http://121.149.218.55:9981/stream/channelid/44?ticket=C92116D96E5CFBEE35FF88AD82001781CE87A0EB",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "ConnectionResetError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.002,
+        "elapsed_wall": 0.794
+      }
+    },
+    {
+      "row": {
+        "name": "KBS Joy",
+        "url": "http://121.149.218.55:9981/stream/channelid/53?ticket=9A11AC6A5747DF62D2B89189FFAF31C6FF0FDC0D",
+        "reason": "connection refused",
+        "source": "aria-plus"
+      },
+      "result": {
+        "name": "KBS Joy",
+        "url": "http://121.149.218.55:9981/stream/channelid/53?ticket=9A11AC6A5747DF62D2B89189FFAF31C6FF0FDC0D",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "ConnectionResetError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.002,
+        "elapsed_wall": 0.704
+      }
+    },
+    {
+      "row": {
+        "name": "SBS Golf",
+        "url": "http://121.149.218.55:9981/stream/channelid/60?ticket=F909EAC5CECF8C07F679A7C03E36746C308A1835",
+        "reason": "connection refused",
+        "source": "aria-plus"
+      },
+      "result": {
+        "name": "SBS Golf",
+        "url": "http://121.149.218.55:9981/stream/channelid/60?ticket=F909EAC5CECF8C07F679A7C03E36746C308A1835",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "ConnectionResetError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.002,
+        "elapsed_wall": 0.801
+      }
+    },
+    {
+      "row": {
+        "name": "OCN Movies 2",
+        "url": "http://121.149.218.55:9981/stream/channelid/63?ticket=A0C91F78AFB92855D2B4F669B01AF7FDF7EC8D0A",
+        "reason": "connection refused",
+        "source": "aria-plus"
+      },
+      "result": {
+        "name": "OCN Movies 2",
+        "url": "http://121.149.218.55:9981/stream/channelid/63?ticket=A0C91F78AFB92855D2B4F669B01AF7FDF7EC8D0A",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "ConnectionResetError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.002,
+        "elapsed_wall": 0.591
+      }
+    },
+    {
+      "row": {
+        "name": "KBS Story",
+        "url": "http://121.149.218.55:9981/stream/channelid/65?ticket=100F9D7448E976373991484874A3B0D5B60A5358",
+        "reason": "connection refused",
+        "source": "aria-plus"
+      },
+      "result": {
+        "name": "KBS Story",
+        "url": "http://121.149.218.55:9981/stream/channelid/65?ticket=100F9D7448E976373991484874A3B0D5B60A5358",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "ConnectionResetError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.002,
+        "elapsed_wall": 0.668
+      }
+    },
+    {
+      "row": {
+        "name": "MBC Drama",
+        "url": "http://121.149.218.55:9981/stream/channelid/66?ticket=45B18A5F503BA3D52EFB2D0D6BBA5092787F1482",
+        "reason": "connection refused",
+        "source": "aria-plus"
+      },
+      "result": {
+        "name": "MBC Drama",
+        "url": "http://121.149.218.55:9981/stream/channelid/66?ticket=45B18A5F503BA3D52EFB2D0D6BBA5092787F1482",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "ConnectionResetError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.001,
+        "elapsed_wall": 0.679
+      }
+    },
+    {
+      "row": {
+        "name": "JTBC 2",
+        "url": "http://121.149.218.55:9981/stream/channelid/69?ticket=CDA0E8B812A5DD28DF486E47D8B5E452F0F411C3",
+        "reason": "connection refused",
+        "source": "aria-plus"
+      },
+      "result": {
+        "name": "JTBC 2",
+        "url": "http://121.149.218.55:9981/stream/channelid/69?ticket=CDA0E8B812A5DD28DF486E47D8B5E452F0F411C3",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "ConnectionResetError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.002,
+        "elapsed_wall": 0.58
+      }
+    },
+    {
+      "row": {
+        "name": "OCN Movies",
+        "url": "http://121.149.218.55:9981/stream/channelid/81?ticket=0DEDB93998FD27E9FA22141EAE95DB31B23FDB3B",
+        "reason": "connection refused",
+        "source": "aria-plus"
+      },
+      "result": {
+        "name": "OCN Movies",
+        "url": "http://121.149.218.55:9981/stream/channelid/81?ticket=0DEDB93998FD27E9FA22141EAE95DB31B23FDB3B",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "ConnectionResetError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.001,
+        "elapsed_wall": 0.582
+      }
+    },
+    {
+      "row": {
+        "name": "KBS Life",
+        "url": "http://121.149.218.55:9981/stream/channelid/83?ticket=E89E443455BB9AF0E2554C607CA4C98520E94DD1",
+        "reason": "connection refused",
+        "source": "aria-plus"
+      },
+      "result": {
+        "name": "KBS Life",
+        "url": "http://121.149.218.55:9981/stream/channelid/83?ticket=E89E443455BB9AF0E2554C607CA4C98520E94DD1",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "ConnectionResetError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.002,
+        "elapsed_wall": 0.853
+      }
+    },
+    {
+      "row": {
+        "name": "SBS Biz",
+        "url": "http://121.149.218.55:9981/stream/channelid/86?ticket=3A772C680F130237FD0FA7A6EC27EDA1E909F609",
+        "reason": "connection refused",
+        "source": "aria-plus"
+      },
+      "result": {
+        "name": "SBS Biz",
+        "url": "http://121.149.218.55:9981/stream/channelid/86?ticket=3A772C680F130237FD0FA7A6EC27EDA1E909F609",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "ConnectionResetError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.002,
+        "elapsed_wall": 0.679
+      }
+    },
+    {
+      "row": {
+        "name": "SBS Plus",
+        "url": "http://121.149.218.55:9981/stream/channelid/89?ticket=C5AC40F746E95129ACE89E5DF979B237B690FC51",
+        "reason": "connection refused",
+        "source": "aria-plus"
+      },
+      "result": {
+        "name": "SBS Plus",
+        "url": "http://121.149.218.55:9981/stream/channelid/89?ticket=C5AC40F746E95129ACE89E5DF979B237B690FC51",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "ConnectionResetError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.002,
+        "elapsed_wall": 0.625
+      }
+    },
+    {
+      "row": {
+        "name": "ENA Story",
+        "url": "http://121.149.218.55:9981/stream/channelid/93?ticket=40D60092637787E0D651AD61F3360F1B8411EA17",
+        "reason": "connection refused",
+        "source": "aria-plus"
+      },
+      "result": {
+        "name": "ENA Story",
+        "url": "http://121.149.218.55:9981/stream/channelid/93?ticket=40D60092637787E0D651AD61F3360F1B8411EA17",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "ConnectionResetError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.002,
+        "elapsed_wall": 0.579
+      }
+    },
+    {
+      "row": {
+        "name": "You TV",
+        "url": "http://159.196.84.125:9981/stream/channelid/1039756290?profile=pass",
+        "reason": "connection refused",
+        "source": "aria-plus"
+      },
+      "result": {
+        "name": "You TV",
+        "url": "http://159.196.84.125:9981/stream/channelid/1039756290?profile=pass",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "ConnectionResetError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.003,
+        "elapsed_wall": 0.524
+      }
+    },
+    {
+      "row": {
+        "name": "Network 10",
+        "url": "http://159.196.84.125:9981/stream/channelid/811002629?profile=pass",
+        "reason": "connection refused",
+        "source": "aria-plus"
+      },
+      "result": {
+        "name": "Network 10",
+        "url": "http://159.196.84.125:9981/stream/channelid/811002629?profile=pass",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "ConnectionResetError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.002,
+        "elapsed_wall": 0.636
+      }
+    },
+    {
+      "row": {
+        "name": "Racing.com",
+        "url": "http://159.196.84.125:9981/stream/channelid/908132787?profile=pass",
+        "reason": "connection refused",
+        "source": "aria-plus"
+      },
+      "result": {
+        "name": "Racing.com",
+        "url": "http://159.196.84.125:9981/stream/channelid/908132787?profile=pass",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "ConnectionResetError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.002,
+        "elapsed_wall": 0.78
+      }
+    },
+    {
+      "row": {
+        "name": "Animal Planet Latin America HD (1080p)",
+        "url": "http://200.50.155.180:8010/play/animal/index.m3u8",
+        "reason": "connection refused",
+        "source": "iptv-org"
+      },
+      "result": {
+        "name": "Animal Planet Latin America HD (1080p)",
+        "url": "http://200.50.155.180:8010/play/animal/index.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "ConnectionResetError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.002,
+        "elapsed_wall": 0.879
+      }
+    },
+    {
+      "row": {
+        "name": "Studio Universal Latin America (1080p)",
+        "url": "http://38.250.174.39:8199/play/a010/index.m3u8",
+        "reason": "connection refused",
+        "source": "iptv-org"
+      },
+      "result": {
+        "name": "Studio Universal Latin America (1080p)",
+        "url": "http://38.250.174.39:8199/play/a010/index.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "ConnectionResetError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.002,
+        "elapsed_wall": 0.725
+      }
+    },
+    {
+      "row": {
+        "name": "A&E Latin America (Backup 1)",
+        "url": "http://38.250.174.39:8199/play/a012/index.m3u8",
+        "reason": "connection refused",
+        "source": "iptv-org"
+      },
+      "result": {
+        "name": "A&E Latin America (Backup 1)",
+        "url": "http://38.250.174.39:8199/play/a012/index.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "ConnectionResetError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.002,
+        "elapsed_wall": 0.594
+      }
+    },
+    {
+      "row": {
+        "name": "America Television (1080p)",
+        "url": "http://38.250.174.39:8199/play/a017/index.m3u8",
+        "reason": "connection refused",
+        "source": "iptv-org"
+      },
+      "result": {
+        "name": "America Television (1080p)",
+        "url": "http://38.250.174.39:8199/play/a017/index.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "ConnectionResetError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.002,
+        "elapsed_wall": 0.673
+      }
+    },
+    {
+      "row": {
+        "name": "Comedy Central Latin America (1080p)",
+        "url": "http://38.250.174.39:8199/play/a01d/index.m3u8",
+        "reason": "connection refused",
+        "source": "iptv-org"
+      },
+      "result": {
+        "name": "Comedy Central Latin America (1080p)",
+        "url": "http://38.250.174.39:8199/play/a01d/index.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "ConnectionResetError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.002,
+        "elapsed_wall": 0.767
+      }
+    },
+    {
+      "row": {
+        "name": "Universal TV Latin America (1080p)",
+        "url": "http://38.250.174.39:8199/play/a01f/index.m3u8",
+        "reason": "connection refused",
+        "source": "iptv-org"
+      },
+      "result": {
+        "name": "Universal TV Latin America (1080p)",
+        "url": "http://38.250.174.39:8199/play/a01f/index.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "ConnectionResetError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.002,
+        "elapsed_wall": 0.538
+      }
+    },
+    {
+      "row": {
+        "name": "Discovery World (1080p)",
+        "url": "http://38.250.174.39:8199/play/a01i/index.m3u8",
+        "reason": "connection refused",
+        "source": "iptv-org"
+      },
+      "result": {
+        "name": "Discovery World (1080p)",
+        "url": "http://38.250.174.39:8199/play/a01i/index.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "ConnectionResetError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.002,
+        "elapsed_wall": 0.723
+      }
+    },
+    {
+      "row": {
+        "name": "ESPN 3 Latin America (1080p)",
+        "url": "http://38.250.174.39:8199/play/a01l/index.m3u8",
+        "reason": "connection refused",
+        "source": "iptv-org"
+      },
+      "result": {
+        "name": "ESPN 3 Latin America (1080p)",
+        "url": "http://38.250.174.39:8199/play/a01l/index.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "ConnectionResetError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.002,
+        "elapsed_wall": 0.617
+      }
+    },
+    {
+      "row": {
+        "name": "TNT Latin America Pacific (1080p)",
+        "url": "http://38.250.174.39:8199/play/a03b/index.m3u8",
+        "reason": "connection refused",
+        "source": "iptv-org"
+      },
+      "result": {
+        "name": "TNT Latin America Pacific (1080p)",
+        "url": "http://38.250.174.39:8199/play/a03b/index.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "ConnectionResetError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.002,
+        "elapsed_wall": 0.564
+      }
+    },
+    {
+      "row": {
+        "name": "Cinecanal Pacific (1080p)",
+        "url": "http://38.250.174.39:8199/play/a03c/index.m3u8",
+        "reason": "connection refused",
+        "source": "iptv-org"
+      },
+      "result": {
+        "name": "Cinecanal Pacific (1080p)",
+        "url": "http://38.250.174.39:8199/play/a03c/index.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "ConnectionResetError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.002,
+        "elapsed_wall": 0.806
+      }
+    },
+    {
+      "row": {
+        "name": "AXN Latin America Andes (1080p)",
+        "url": "http://38.250.174.39:8199/play/a03e/index.m3u8",
+        "reason": "connection refused",
+        "source": "iptv-org"
+      },
+      "result": {
+        "name": "AXN Latin America Andes (1080p)",
+        "url": "http://38.250.174.39:8199/play/a03e/index.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "ConnectionResetError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.003,
+        "elapsed_wall": 0.862
+      }
+    },
+    {
+      "row": {
+        "name": "Disney Channel Latin America (1080p)",
+        "url": "http://38.250.174.39:8199/play/a03h/index.m3u8",
+        "reason": "connection refused",
+        "source": "iptv-org"
+      },
+      "result": {
+        "name": "Disney Channel Latin America (1080p)",
+        "url": "http://38.250.174.39:8199/play/a03h/index.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "ConnectionResetError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.002,
+        "elapsed_wall": 0.723
+      }
+    },
+    {
+      "row": {
+        "name": "ESPN 4 Latin America (1080p)",
+        "url": "http://38.250.174.39:8199/play/a03i/index.m3u8",
+        "reason": "connection refused",
+        "source": "iptv-org"
+      },
+      "result": {
+        "name": "ESPN 4 Latin America (1080p)",
+        "url": "http://38.250.174.39:8199/play/a03i/index.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "ConnectionResetError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.002,
+        "elapsed_wall": 0.889
+      }
+    },
+    {
+      "row": {
+        "name": "Plim Plim (1080p)",
+        "url": "http://38.250.174.39:8199/play/a03l/index.m3u8",
+        "reason": "connection refused",
+        "source": "iptv-org"
+      },
+      "result": {
+        "name": "Plim Plim (1080p)",
+        "url": "http://38.250.174.39:8199/play/a03l/index.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "ConnectionResetError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.002,
+        "elapsed_wall": 0.604
+      }
+    },
+    {
+      "row": {
+        "name": "TV Peru (1080p)",
+        "url": "http://38.250.174.39:8199/play/a03n/index.m3u8",
+        "reason": "connection refused",
+        "source": "iptv-org"
+      },
+      "result": {
+        "name": "TV Peru (1080p)",
+        "url": "http://38.250.174.39:8199/play/a03n/index.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "ConnectionResetError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.001,
+        "elapsed_wall": 0.696
+      }
+    },
+    {
+      "row": {
+        "name": "Exitosa TV (Backup 1)",
+        "url": "http://38.250.174.39:8199/play/a03p/index.m3u8",
+        "reason": "connection refused",
+        "source": "iptv-org"
+      },
+      "result": {
+        "name": "Exitosa TV (Backup 1)",
+        "url": "http://38.250.174.39:8199/play/a03p/index.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "ConnectionResetError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.002,
+        "elapsed_wall": 0.531
+      }
+    },
+    {
+      "row": {
+        "name": "Willax TV (1080p)",
+        "url": "http://38.250.174.39:8199/play/a03q/index.m3u8",
+        "reason": "connection refused",
+        "source": "iptv-org"
+      },
+      "result": {
+        "name": "Willax TV (1080p)",
+        "url": "http://38.250.174.39:8199/play/a03q/index.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "ConnectionResetError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.002,
+        "elapsed_wall": 0.755
+      }
+    },
+    {
+      "row": {
+        "name": "Kanal D Drama (1080p)",
+        "url": "http://38.250.174.39:8199/play/a03r/index.m3u8",
+        "reason": "connection refused",
+        "source": "iptv-org"
+      },
+      "result": {
+        "name": "Kanal D Drama (1080p)",
+        "url": "http://38.250.174.39:8199/play/a03r/index.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "ConnectionResetError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.002,
+        "elapsed_wall": 0.624
+      }
+    },
+    {
+      "row": {
+        "name": "Panamericana TV (1080p)",
+        "url": "http://38.250.174.39:8199/play/a03w/index.m3u8",
+        "reason": "connection refused",
+        "source": "iptv-org"
+      },
+      "result": {
+        "name": "Panamericana TV (1080p)",
+        "url": "http://38.250.174.39:8199/play/a03w/index.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "ConnectionResetError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.001,
+        "elapsed_wall": 0.69
+      }
+    },
+    {
+      "row": {
+        "name": "ATV (Peru) (Backup 1)",
+        "url": "http://38.250.174.39:8199/play/a03x/index.m3u8",
+        "reason": "connection refused",
+        "source": "iptv-org"
+      },
+      "result": {
+        "name": "ATV (Peru) (Backup 1)",
+        "url": "http://38.250.174.39:8199/play/a03x/index.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "ConnectionResetError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.002,
+        "elapsed_wall": 0.759
+      }
+    },
+    {
+      "row": {
+        "name": "RPP TV (1080p)",
+        "url": "http://38.250.174.39:8199/play/a03y/index.m3u8",
+        "reason": "connection refused",
+        "source": "iptv-org"
+      },
+      "result": {
+        "name": "RPP TV (1080p)",
+        "url": "http://38.250.174.39:8199/play/a03y/index.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "ConnectionResetError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.002,
+        "elapsed_wall": 0.895
+      }
+    },
+    {
+      "row": {
+        "name": "Global TV (Peru) (1080p)",
+        "url": "http://38.250.174.39:8199/play/a03z/index.m3u8",
+        "reason": "connection refused",
+        "source": "iptv-org"
+      },
+      "result": {
+        "name": "Global TV (Peru) (1080p)",
+        "url": "http://38.250.174.39:8199/play/a03z/index.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "ConnectionResetError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.002,
+        "elapsed_wall": 0.939
+      }
+    },
+    {
+      "row": {
+        "name": "TV5",
+        "url": "http://58.136.40.226:9981/stream/channelid/1027579327?ticket=5A0E59498C14C3C0F19C720E2BDF1917B80D29BE&profile=pass",
+        "reason": "connection refused",
+        "source": "aria-plus"
+      },
+      "result": {
+        "name": "TV5",
+        "url": "http://58.136.40.226:9981/stream/channelid/1027579327?ticket=5A0E59498C14C3C0F19C720E2BDF1917B80D29BE&profile=pass",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "ConnectionResetError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.002,
+        "elapsed_wall": 0.973
+      }
+    },
+    {
+      "row": {
+        "name": "Thai PBS (Backup 2)",
+        "url": "http://58.136.40.226:9981/stream/channelid/1267357243?ticket=6440DC45E3CA4F6D18B31D8619445F2963B43856&profile=pass",
+        "reason": "connection refused",
+        "source": "aria-plus"
+      },
+      "result": {
+        "name": "Thai PBS (Backup 2)",
+        "url": "http://58.136.40.226:9981/stream/channelid/1267357243?ticket=6440DC45E3CA4F6D18B31D8619445F2963B43856&profile=pass",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "ConnectionResetError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.002,
+        "elapsed_wall": 0.594
+      }
+    },
+    {
+      "row": {
+        "name": "Channel 7 HD",
+        "url": "http://58.136.40.226:9981/stream/channelid/1374126650?ticket=D3027DF4BC1E793F41E3FAB826F8840519C86212&profile=pass",
+        "reason": "connection refused",
+        "source": "aria-plus"
+      },
+      "result": {
+        "name": "Channel 7 HD",
+        "url": "http://58.136.40.226:9981/stream/channelid/1374126650?ticket=D3027DF4BC1E793F41E3FAB826F8840519C86212&profile=pass",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "ConnectionResetError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.002,
+        "elapsed_wall": 0.543
+      }
+    },
+    {
+      "row": {
+        "name": "GMM 25",
+        "url": "http://58.136.40.226:9981/stream/channelid/1437681052?ticket=3B6BCC890F62BE95FC4AB955D0613636D1FF1CA9&profile=pass",
+        "reason": "connection refused",
+        "source": "aria-plus"
+      },
+      "result": {
+        "name": "GMM 25",
+        "url": "http://58.136.40.226:9981/stream/channelid/1437681052?ticket=3B6BCC890F62BE95FC4AB955D0613636D1FF1CA9&profile=pass",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "ConnectionResetError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.002,
+        "elapsed_wall": 0.708
+      }
+    },
+    {
+      "row": {
+        "name": "TPTV",
+        "url": "http://58.136.40.226:9981/stream/channelid/1853124045?ticket=0DF57CEA8A7C18B3A291F389C5FFD1C70DF390EA&profile=pass",
+        "reason": "connection refused",
+        "source": "aria-plus"
+      },
+      "result": {
+        "name": "TPTV",
+        "url": "http://58.136.40.226:9981/stream/channelid/1853124045?ticket=0DF57CEA8A7C18B3A291F389C5FFD1C70DF390EA&profile=pass",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "ConnectionResetError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.002,
+        "elapsed_wall": 0.813
+      }
+    },
+    {
+      "row": {
+        "name": "T Sports 7",
+        "url": "http://58.136.40.226:9981/stream/channelid/398987196?ticket=D2B16295BEB1386E4F30B21D6323BA5D33230E82&profile=pass",
+        "reason": "connection refused",
+        "source": "aria-plus"
+      },
+      "result": {
+        "name": "T Sports 7",
+        "url": "http://58.136.40.226:9981/stream/channelid/398987196?ticket=D2B16295BEB1386E4F30B21D6323BA5D33230E82&profile=pass",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "ConnectionResetError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.002,
+        "elapsed_wall": 0.942
+      }
+    },
+    {
+      "row": {
+        "name": "Channel 8 (Backup 1)",
+        "url": "http://58.136.40.226:9981/stream/channelid/999920245?ticket=3358DC26E0F7377A300C3797613BD6A975E0342E&profile=pass",
+        "reason": "connection refused",
+        "source": "aria-plus"
+      },
+      "result": {
+        "name": "Channel 8 (Backup 1)",
+        "url": "http://58.136.40.226:9981/stream/channelid/999920245?ticket=3358DC26E0F7377A300C3797613BD6A975E0342E&profile=pass",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "ConnectionResetError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.002,
+        "elapsed_wall": 0.756
+      }
+    },
+    {
+      "row": {
+        "name": "BBC One (1080p)",
+        "url": "http://94.130.33.171:8089/1/index.m3u8",
+        "reason": "connection refused",
+        "source": "iptv-org"
+      },
+      "result": {
+        "name": "BBC One (1080p)",
+        "url": "http://94.130.33.171:8089/1/index.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "RemoteDisconnected",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.002,
+        "elapsed_wall": 0.877
+      }
+    },
+    {
+      "row": {
+        "name": "Sky Arts (1080p)",
+        "url": "http://94.130.33.171:8089/20/index.m3u8",
+        "reason": "connection refused",
+        "source": "iptv-org"
+      },
+      "result": {
+        "name": "Sky Arts (1080p)",
+        "url": "http://94.130.33.171:8089/20/index.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "ConnectionResetError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.002,
+        "elapsed_wall": 0.534
+      }
+    },
+    {
+      "row": {
+        "name": "ITV4 (1080p)",
+        "url": "http://94.130.33.171:8089/25/index.m3u8",
+        "reason": "connection refused",
+        "source": "iptv-org"
+      },
+      "result": {
+        "name": "ITV4 (1080p)",
+        "url": "http://94.130.33.171:8089/25/index.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "ConnectionResetError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.002,
+        "elapsed_wall": 0.877
+      }
+    },
+    {
+      "row": {
+        "name": "More4 (1080p)",
+        "url": "http://94.130.33.171:8089/28/index.m3u8",
+        "reason": "connection refused",
+        "source": "iptv-org"
+      },
+      "result": {
+        "name": "More4 (1080p)",
+        "url": "http://94.130.33.171:8089/28/index.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "ConnectionResetError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.002,
+        "elapsed_wall": 0.585
+      }
+    },
+    {
+      "row": {
+        "name": "4seven (1080p)",
+        "url": "http://94.130.33.171:8089/29/index.m3u8",
+        "reason": "connection refused",
+        "source": "iptv-org"
+      },
+      "result": {
+        "name": "4seven (1080p)",
+        "url": "http://94.130.33.171:8089/29/index.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "ConnectionResetError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.002,
+        "elapsed_wall": 0.734
+      }
+    },
+    {
+      "row": {
+        "name": "U&W (1080p)",
+        "url": "http://94.130.33.171:8089/30/index.m3u8",
+        "reason": "connection refused",
+        "source": "iptv-org"
+      },
+      "result": {
+        "name": "U&W (1080p)",
+        "url": "http://94.130.33.171:8089/30/index.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "ConnectionResetError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.002,
+        "elapsed_wall": 0.862
+      }
+    },
+    {
+      "row": {
+        "name": "5STAR (1080p)",
+        "url": "http://94.130.33.171:8089/31/index.m3u8",
+        "reason": "connection refused",
+        "source": "iptv-org"
+      },
+      "result": {
+        "name": "5STAR (1080p)",
+        "url": "http://94.130.33.171:8089/31/index.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "ConnectionResetError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.002,
+        "elapsed_wall": 0.927
+      }
+    },
+    {
+      "row": {
+        "name": "5USA (1080p)",
+        "url": "http://94.130.33.171:8089/32/index.m3u8",
+        "reason": "connection refused",
+        "source": "iptv-org"
+      },
+      "result": {
+        "name": "5USA (1080p)",
+        "url": "http://94.130.33.171:8089/32/index.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "ConnectionResetError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.002,
+        "elapsed_wall": 0.543
+      }
+    },
+    {
+      "row": {
+        "name": "TLC (United Kingdom) (720p)",
+        "url": "http://94.130.33.171:8089/37/index.m3u8",
+        "reason": "connection refused",
+        "source": "iptv-org"
+      },
+      "result": {
+        "name": "TLC (United Kingdom) (720p)",
+        "url": "http://94.130.33.171:8089/37/index.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "ConnectionResetError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.002,
+        "elapsed_wall": 0.546
+      }
+    },
+    {
+      "row": {
+        "name": "Sky Mix (1080p)",
+        "url": "http://94.130.33.171:8089/43/index.m3u8",
+        "reason": "connection refused",
+        "source": "iptv-org"
+      },
+      "result": {
+        "name": "Sky Mix (1080p)",
+        "url": "http://94.130.33.171:8089/43/index.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "ConnectionResetError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.002,
+        "elapsed_wall": 0.858
+      }
+    },
+    {
+      "row": {
+        "name": "U&Yesterday (1080p)",
+        "url": "http://94.130.33.171:8089/44/index.m3u8",
+        "reason": "connection refused",
+        "source": "iptv-org"
+      },
+      "result": {
+        "name": "U&Yesterday (1080p)",
+        "url": "http://94.130.33.171:8089/44/index.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "ConnectionResetError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.002,
+        "elapsed_wall": 0.847
+      }
+    },
+    {
+      "row": {
+        "name": "True Crime (1080p)",
+        "url": "http://94.130.33.171:8089/49/index.m3u8",
+        "reason": "connection refused",
+        "source": "iptv-org"
+      },
+      "result": {
+        "name": "True Crime (1080p)",
+        "url": "http://94.130.33.171:8089/49/index.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "ConnectionResetError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.002,
+        "elapsed_wall": 0.718
+      }
+    },
+    {
+      "row": {
+        "name": "5Action (1080p)",
+        "url": "http://94.130.33.171:8089/54/index.m3u8",
+        "reason": "connection refused",
+        "source": "iptv-org"
+      },
+      "result": {
+        "name": "5Action (1080p)",
+        "url": "http://94.130.33.171:8089/54/index.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "ConnectionResetError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.001,
+        "elapsed_wall": 0.99
+      }
+    },
+    {
+      "row": {
+        "name": "Really (576p)",
+        "url": "http://94.130.33.171:8089/55/index.m3u8",
+        "reason": "connection refused",
+        "source": "iptv-org"
+      },
+      "result": {
+        "name": "Really (576p)",
+        "url": "http://94.130.33.171:8089/55/index.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "ConnectionResetError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.002,
+        "elapsed_wall": 0.647
+      }
+    },
+    {
+      "row": {
+        "name": "Challenge (1080p)",
+        "url": "http://94.130.33.171:8089/56/index.m3u8",
+        "reason": "connection refused",
+        "source": "iptv-org"
+      },
+      "result": {
+        "name": "Challenge (1080p)",
+        "url": "http://94.130.33.171:8089/56/index.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "ConnectionResetError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.002,
+        "elapsed_wall": 0.73
+      }
+    },
+    {
+      "row": {
+        "name": "GREAT! tv (1080p)",
+        "url": "http://94.130.33.171:8089/60/index.m3u8",
+        "reason": "connection refused",
+        "source": "iptv-org"
+      },
+      "result": {
+        "name": "GREAT! tv (1080p)",
+        "url": "http://94.130.33.171:8089/60/index.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "ConnectionResetError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.002,
+        "elapsed_wall": 0.598
+      }
+    },
+    {
+      "row": {
+        "name": "U&Drama (1080p)",
+        "url": "http://94.130.33.171:8089/61/index.m3u8",
+        "reason": "connection refused",
+        "source": "iptv-org"
+      },
+      "result": {
+        "name": "U&Drama (1080p)",
+        "url": "http://94.130.33.171:8089/61/index.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "ConnectionResetError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.002,
+        "elapsed_wall": 0.603
+      }
+    },
+    {
+      "row": {
+        "name": "DMAX (United Kingdom) (1080p)",
+        "url": "http://94.130.33.171:8089/72/index.m3u8",
+        "reason": "connection refused",
+        "source": "iptv-org"
+      },
+      "result": {
+        "name": "DMAX (United Kingdom) (1080p)",
+        "url": "http://94.130.33.171:8089/72/index.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "ConnectionResetError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.002,
+        "elapsed_wall": 0.568
+      }
+    },
+    {
+      "row": {
+        "name": "Bloomberg TV Europe (1080p)",
+        "url": "http://94.130.33.171:8089/78/index.m3u8",
+        "reason": "connection refused",
+        "source": "iptv-org"
+      },
+      "result": {
+        "name": "Bloomberg TV Europe (1080p)",
+        "url": "http://94.130.33.171:8089/78/index.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "ConnectionResetError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.002,
+        "elapsed_wall": 0.51
+      }
+    },
+    {
+      "row": {
+        "name": "Ando TV (1080p)",
+        "url": "http://play.kankanlive.com/live/1711956137852982.m3u8",
+        "reason": "dns lookup failed",
+        "source": "iptv-org"
+      },
+      "result": {
+        "name": "Ando TV (1080p)",
+        "url": "http://play.kankanlive.com/live/1711956137852982.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "RemoteDisconnected",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.529,
+        "elapsed_wall": 1.665
+      }
+    },
+    {
+      "row": {
+        "name": "Boishakhi TV",
+        "url": "https://boishakhi.sonarbanglatv.com/boishakhi/boishakhitv/index.m3u8",
+        "reason": "HTTP 404",
+        "source": "iptv-org"
+      },
+      "result": {
+        "name": "Boishakhi TV",
+        "url": "https://boishakhi.sonarbanglatv.com/boishakhi/boishakhitv/index.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "SSLZeroReturnError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.004,
+        "elapsed_wall": 0.753
+      }
+    },
+    {
+      "row": {
+        "name": "ATXN1 (1080p)",
+        "url": "https://cdn-atxn-01.vos360.video/Content/HLS/Live/channel(616d6f49-eaec-6f7e-7186-2bbaf66c69c0)/index.m3u8",
+        "reason": "dns lookup failed",
+        "source": "iptv-org"
+      },
+      "result": {
+        "name": "ATXN1 (1080p)",
+        "url": "https://cdn-atxn-01.vos360.video/Content/HLS/Live/channel(616d6f49-eaec-6f7e-7186-2bbaf66c69c0)/index.m3u8",
+        "group": "Other",
+        "status": "offline",
+        "reason": "dns lookup failed",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.004,
+        "elapsed_wall": 0.641
+      }
+    },
+    {
+      "row": {
+        "name": "ATXN3 (1080p)",
+        "url": "https://cdn-atxn-01.vos360.video/Content/HLS/Live/channel(c55d1594-ad62-7434-aa17-4d71adb80f99)/index.m3u8",
+        "reason": "dns lookup failed",
+        "source": "iptv-org"
+      },
+      "result": {
+        "name": "ATXN3 (1080p)",
+        "url": "https://cdn-atxn-01.vos360.video/Content/HLS/Live/channel(c55d1594-ad62-7434-aa17-4d71adb80f99)/index.m3u8",
+        "group": "Other",
+        "status": "offline",
+        "reason": "dns lookup failed",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.004,
+        "elapsed_wall": 0.989
+      }
+    },
+    {
+      "row": {
+        "name": "ATXN2 (1080p)",
+        "url": "https://cdn-atxn-01.vos360.video/Content/HLS/Live/channel(f97b5ddc-b7e4-dff8-9f10-8c16d0833639)/index.m3u8",
+        "reason": "dns lookup failed",
+        "source": "iptv-org"
+      },
+      "result": {
+        "name": "ATXN2 (1080p)",
+        "url": "https://cdn-atxn-01.vos360.video/Content/HLS/Live/channel(f97b5ddc-b7e4-dff8-9f10-8c16d0833639)/index.m3u8",
+        "group": "Other",
+        "status": "offline",
+        "reason": "dns lookup failed",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.004,
+        "elapsed_wall": 0.708
+      }
+    },
+    {
+      "row": {
+        "name": "Mezokovesdi Televizio (360p)",
+        "url": "https://cloudfront44.lexanetwork.com:1344/freerelay/mezokovesdvtv.sdp/playlist.m3u8",
+        "reason": "connection refused",
+        "source": "iptv-org"
+      },
+      "result": {
+        "name": "Mezokovesdi Televizio (360p)",
+        "url": "https://cloudfront44.lexanetwork.com:1344/freerelay/mezokovesdvtv.sdp/playlist.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "ConnectionResetError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.003,
+        "elapsed_wall": 1.223
+      }
+    },
+    {
+      "row": {
+        "name": "Deadly Women (Backup 1)",
+        "url": "https://i.mjh.nz/.r/10-deadlywomen.m3u8",
+        "reason": "playlist only, HTTP 404",
+        "source": "matthuisman-mjh"
+      },
+      "result": {
+        "name": "Deadly Women (Backup 1)",
+        "url": "https://i.mjh.nz/.r/10-deadlywomen.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "SSLZeroReturnError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.004,
+        "elapsed_wall": 0.56
+      }
+    },
+    {
+      "row": {
+        "name": "Hardcore Pawn (Backup 3)",
+        "url": "https://i.mjh.nz/.r/10-hardcorepawn.m3u8",
+        "reason": "playlist only, HTTP 404",
+        "source": "matthuisman-mjh"
+      },
+      "result": {
+        "name": "Hardcore Pawn (Backup 3)",
+        "url": "https://i.mjh.nz/.r/10-hardcorepawn.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "SSLZeroReturnError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.004,
+        "elapsed_wall": 0.861
+      }
+    },
+    {
+      "row": {
+        "name": "History & Warfare (Backup 2)",
+        "url": "https://i.mjh.nz/.r/10-historyandwarfare.m3u8",
+        "reason": "playlist only, HTTP 404",
+        "source": "matthuisman-mjh"
+      },
+      "result": {
+        "name": "History & Warfare (Backup 2)",
+        "url": "https://i.mjh.nz/.r/10-historyandwarfare.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "SSLZeroReturnError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.005,
+        "elapsed_wall": 0.806
+      }
+    },
+    {
+      "row": {
+        "name": "MovieSphere (Backup 3)",
+        "url": "https://i.mjh.nz/.r/10-moviesphere.m3u8",
+        "reason": "playlist only, HTTP 404",
+        "source": "matthuisman-mjh"
+      },
+      "result": {
+        "name": "MovieSphere (Backup 3)",
+        "url": "https://i.mjh.nz/.r/10-moviesphere.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "SSLZeroReturnError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.003,
+        "elapsed_wall": 0.632
+      }
+    },
+    {
+      "row": {
+        "name": "Project Runway (Backup 4)",
+        "url": "https://i.mjh.nz/.r/10-projectrunway.m3u8",
+        "reason": "playlist only, HTTP 404",
+        "source": "matthuisman-mjh"
+      },
+      "result": {
+        "name": "Project Runway (Backup 4)",
+        "url": "https://i.mjh.nz/.r/10-projectrunway.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "SSLZeroReturnError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.003,
+        "elapsed_wall": 0.574
+      }
+    },
+    {
+      "row": {
+        "name": "10",
+        "url": "https://i.mjh.nz/.r/10-qld.m3u8",
+        "reason": "playlist only, HTTP 403",
+        "source": "matthuisman-mjh"
+      },
+      "result": {
+        "name": "10",
+        "url": "https://i.mjh.nz/.r/10-qld.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "SSLZeroReturnError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.004,
+        "elapsed_wall": 0.683
+      }
+    },
+    {
+      "row": {
+        "name": "10 (Backup 1)",
+        "url": "https://i.mjh.nz/.r/10-sa.m3u8",
+        "reason": "playlist only, HTTP 403",
+        "source": "matthuisman-mjh"
+      },
+      "result": {
+        "name": "10 (Backup 1)",
+        "url": "https://i.mjh.nz/.r/10-sa.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "SSLZeroReturnError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.013,
+        "elapsed_wall": 0.689
+      }
+    },
+    {
+      "row": {
+        "name": "10 (Backup 3)",
+        "url": "https://i.mjh.nz/.r/10-wa.m3u8",
+        "reason": "playlist only, HTTP 403",
+        "source": "matthuisman-mjh"
+      },
+      "result": {
+        "name": "10 (Backup 3)",
+        "url": "https://i.mjh.nz/.r/10-wa.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "SSLZeroReturnError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.004,
+        "elapsed_wall": 0.906
+      }
+    },
+    {
+      "row": {
+        "name": "Wicked Tuna (Backup 1)",
+        "url": "https://i.mjh.nz/.r/10-wicked-tuna.m3u8",
+        "reason": "playlist only, HTTP 404",
+        "source": "matthuisman-mjh"
+      },
+      "result": {
+        "name": "Wicked Tuna (Backup 1)",
+        "url": "https://i.mjh.nz/.r/10-wicked-tuna.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "SSLZeroReturnError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.006,
+        "elapsed_wall": 0.989
+      }
+    },
+    {
+      "row": {
+        "name": "You TV (Backup 1)",
+        "url": "https://i.mjh.nz/.r/10-youtv.m3u8",
+        "reason": "playlist only, HTTP 404",
+        "source": "matthuisman-mjh"
+      },
+      "result": {
+        "name": "You TV (Backup 1)",
+        "url": "https://i.mjh.nz/.r/10-youtv.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "SSLZeroReturnError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.004,
+        "elapsed_wall": 0.882
+      }
+    },
+    {
+      "row": {
+        "name": "10 Drama (Backup 3)",
+        "url": "https://i.mjh.nz/.r/10bold-sa.m3u8",
+        "reason": "playlist only, HTTP 403",
+        "source": "matthuisman-mjh"
+      },
+      "result": {
+        "name": "10 Drama (Backup 3)",
+        "url": "https://i.mjh.nz/.r/10bold-sa.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "SSLZeroReturnError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.004,
+        "elapsed_wall": 0.688
+      }
+    },
+    {
+      "row": {
+        "name": "10 Drama (Backup 5)",
+        "url": "https://i.mjh.nz/.r/10bold-wa.m3u8",
+        "reason": "playlist only, HTTP 403",
+        "source": "matthuisman-mjh"
+      },
+      "result": {
+        "name": "10 Drama (Backup 5)",
+        "url": "https://i.mjh.nz/.r/10bold-wa.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "SSLZeroReturnError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.003,
+        "elapsed_wall": 0.864
+      }
+    },
+    {
+      "row": {
+        "name": "10 Comedy (Backup 2)",
+        "url": "https://i.mjh.nz/.r/10peach-sa.m3u8",
+        "reason": "playlist only, HTTP 403",
+        "source": "matthuisman-mjh"
+      },
+      "result": {
+        "name": "10 Comedy (Backup 2)",
+        "url": "https://i.mjh.nz/.r/10peach-sa.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "SSLZeroReturnError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.003,
+        "elapsed_wall": 0.858
+      }
+    },
+    {
+      "row": {
+        "name": "7flix (Backup 3)",
+        "url": "https://i.mjh.nz/.r/7flix-mel.m3u8",
+        "reason": "playlist only, HTTP 403",
+        "source": "matthuisman-mjh"
+      },
+      "result": {
+        "name": "7flix (Backup 3)",
+        "url": "https://i.mjh.nz/.r/7flix-mel.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "SSLZeroReturnError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.004,
+        "elapsed_wall": 0.98
+      }
+    },
+    {
+      "row": {
+        "name": "7mate (Backup 2)",
+        "url": "https://i.mjh.nz/.r/7mate-bri.m3u8",
+        "reason": "playlist only, HTTP 403",
+        "source": "matthuisman-mjh"
+      },
+      "result": {
+        "name": "7mate (Backup 2)",
+        "url": "https://i.mjh.nz/.r/7mate-bri.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "SSLZeroReturnError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.004,
+        "elapsed_wall": 0.98
+      }
+    },
+    {
+      "row": {
+        "name": "7mate (Backup 4)",
+        "url": "https://i.mjh.nz/.r/7mate-per.m3u8",
+        "reason": "playlist only, HTTP 403",
+        "source": "matthuisman-mjh"
+      },
+      "result": {
+        "name": "7mate (Backup 4)",
+        "url": "https://i.mjh.nz/.r/7mate-per.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "SSLZeroReturnError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.004,
+        "elapsed_wall": 0.844
+      }
+    },
+    {
+      "row": {
+        "name": "7two (Backup 2)",
+        "url": "https://i.mjh.nz/.r/7two-bri.m3u8",
+        "reason": "playlist only, HTTP 403",
+        "source": "matthuisman-mjh"
+      },
+      "result": {
+        "name": "7two (Backup 2)",
+        "url": "https://i.mjh.nz/.r/7two-bri.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "SSLZeroReturnError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.004,
+        "elapsed_wall": 0.602
+      }
+    },
+    {
+      "row": {
+        "name": "7two (Backup 3)",
+        "url": "https://i.mjh.nz/.r/7two-mel.m3u8",
+        "reason": "playlist only, HTTP 403",
+        "source": "matthuisman-mjh"
+      },
+      "result": {
+        "name": "7two (Backup 3)",
+        "url": "https://i.mjh.nz/.r/7two-mel.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "SSLZeroReturnError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.003,
+        "elapsed_wall": 0.711
+      }
+    },
+    {
+      "row": {
+        "name": "A Country Practice",
+        "url": "https://i.mjh.nz/.r/acountrypractice-fast.m3u8",
+        "reason": "playlist only, HTTP 403",
+        "source": "matthuisman-mjh"
+      },
+      "result": {
+        "name": "A Country Practice",
+        "url": "https://i.mjh.nz/.r/acountrypractice-fast.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "SSLZeroReturnError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.004,
+        "elapsed_wall": 0.663
+      }
+    },
+    {
+      "row": {
+        "name": "Air Crash Investigations",
+        "url": "https://i.mjh.nz/.r/aircrashinvestigations-fast.m3u8",
+        "reason": "playlist only, HTTP 403",
+        "source": "matthuisman-mjh"
+      },
+      "result": {
+        "name": "Air Crash Investigations",
+        "url": "https://i.mjh.nz/.r/aircrashinvestigations-fast.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "SSLZeroReturnError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.015,
+        "elapsed_wall": 0.597
+      }
+    },
+    {
+      "row": {
+        "name": "Antiques Road Trip (Backup 1)",
+        "url": "https://i.mjh.nz/.r/art-fast.m3u8",
+        "reason": "playlist only, HTTP 403",
+        "source": "matthuisman-mjh"
+      },
+      "result": {
+        "name": "Antiques Road Trip (Backup 1)",
+        "url": "https://i.mjh.nz/.r/art-fast.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "SSLZeroReturnError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.003,
+        "elapsed_wall": 0.591
+      }
+    },
+    {
+      "row": {
+        "name": "Below Deck Vault",
+        "url": "https://i.mjh.nz/.r/belowdeckvault-fast.m3u8",
+        "reason": "playlist only, HTTP 403",
+        "source": "matthuisman-mjh"
+      },
+      "result": {
+        "name": "Below Deck Vault",
+        "url": "https://i.mjh.nz/.r/belowdeckvault-fast.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "SSLZeroReturnError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.004,
+        "elapsed_wall": 0.661
+      }
+    },
+    {
+      "row": {
+        "name": "Better Homes And Gardens",
+        "url": "https://i.mjh.nz/.r/betterhomesandgardens-fast.m3u8",
+        "reason": "playlist only, HTTP 403",
+        "source": "matthuisman-mjh"
+      },
+      "result": {
+        "name": "Better Homes And Gardens",
+        "url": "https://i.mjh.nz/.r/betterhomesandgardens-fast.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "SSLZeroReturnError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.003,
+        "elapsed_wall": 0.598
+      }
+    },
+    {
+      "row": {
+        "name": "Blue Heelers",
+        "url": "https://i.mjh.nz/.r/blueheelers-fast.m3u8",
+        "reason": "playlist only, HTTP 403",
+        "source": "matthuisman-mjh"
+      },
+      "result": {
+        "name": "Blue Heelers",
+        "url": "https://i.mjh.nz/.r/blueheelers-fast.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "SSLZeroReturnError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.004,
+        "elapsed_wall": 0.653
+      }
+    },
+    {
+      "row": {
+        "name": "Blue Light",
+        "url": "https://i.mjh.nz/.r/bluelight-fast.m3u8",
+        "reason": "playlist only, HTTP 403",
+        "source": "matthuisman-mjh"
+      },
+      "result": {
+        "name": "Blue Light",
+        "url": "https://i.mjh.nz/.r/bluelight-fast.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "SSLZeroReturnError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.005,
+        "elapsed_wall": 0.88
+      }
+    },
+    {
+      "row": {
+        "name": "Border Security Australia",
+        "url": "https://i.mjh.nz/.r/bordersecurityaustralia-fast.m3u8",
+        "reason": "playlist only, HTTP 403",
+        "source": "matthuisman-mjh"
+      },
+      "result": {
+        "name": "Border Security Australia",
+        "url": "https://i.mjh.nz/.r/bordersecurityaustralia-fast.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "SSLZeroReturnError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.005,
+        "elapsed_wall": 0.953
+      }
+    },
+    {
+      "row": {
+        "name": "Botched VAULT",
+        "url": "https://i.mjh.nz/.r/botchedvault-fast.m3u8",
+        "reason": "playlist only, HTTP 403",
+        "source": "matthuisman-mjh"
+      },
+      "result": {
+        "name": "Botched VAULT",
+        "url": "https://i.mjh.nz/.r/botchedvault-fast.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "SSLZeroReturnError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.003,
+        "elapsed_wall": 0.791
+      }
+    },
+    {
+      "row": {
+        "name": "Bondi Vet",
+        "url": "https://i.mjh.nz/.r/cas24-fast.m3u8",
+        "reason": "playlist only, HTTP 403",
+        "source": "matthuisman-mjh"
+      },
+      "result": {
+        "name": "Bondi Vet",
+        "url": "https://i.mjh.nz/.r/cas24-fast.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "SSLZeroReturnError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.003,
+        "elapsed_wall": 0.924
+      }
+    },
+    {
+      "row": {
+        "name": "The Yorkshire Vet",
+        "url": "https://i.mjh.nz/.r/cas33-fast.m3u8",
+        "reason": "playlist only, HTTP 403",
+        "source": "matthuisman-mjh"
+      },
+      "result": {
+        "name": "The Yorkshire Vet",
+        "url": "https://i.mjh.nz/.r/cas33-fast.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "SSLZeroReturnError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.003,
+        "elapsed_wall": 0.783
+      }
+    },
+    {
+      "row": {
+        "name": "Bondi Rescue",
+        "url": "https://i.mjh.nz/.r/cas41-fast.m3u8",
+        "reason": "playlist only, HTTP 403",
+        "source": "matthuisman-mjh"
+      },
+      "result": {
+        "name": "Bondi Rescue",
+        "url": "https://i.mjh.nz/.r/cas41-fast.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "SSLZeroReturnError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.004,
+        "elapsed_wall": 0.627
+      }
+    },
+    {
+      "row": {
+        "name": "☆ Cricket Gold 🇬🇧 (Backup 2)",
+        "url": "https://i.mjh.nz/.r/cricketgold-fast.m3u8",
+        "reason": "playlist only, HTTP 403",
+        "source": "matthuisman-mjh"
+      },
+      "result": {
+        "name": "☆ Cricket Gold 🇬🇧 (Backup 2)",
+        "url": "https://i.mjh.nz/.r/cricketgold-fast.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "SSLZeroReturnError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.004,
+        "elapsed_wall": 0.541
+      }
+    },
+    {
+      "row": {
+        "name": "CSI Crime Scene Investigation",
+        "url": "https://i.mjh.nz/.r/csicrimesceneinvestigation-fast.m3u8",
+        "reason": "playlist only, HTTP 403",
+        "source": "matthuisman-mjh"
+      },
+      "result": {
+        "name": "CSI Crime Scene Investigation",
+        "url": "https://i.mjh.nz/.r/csicrimesceneinvestigation-fast.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "SSLZeroReturnError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.004,
+        "elapsed_wall": 0.636
+      }
+    },
+    {
+      "row": {
+        "name": "Escape to the Country",
+        "url": "https://i.mjh.nz/.r/etc-fast.m3u8",
+        "reason": "playlist only, HTTP 403",
+        "source": "matthuisman-mjh"
+      },
+      "result": {
+        "name": "Escape to the Country",
+        "url": "https://i.mjh.nz/.r/etc-fast.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "SSLZeroReturnError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.004,
+        "elapsed_wall": 0.533
+      }
+    },
+    {
+      "row": {
+        "name": "Kitchen Nightmares",
+        "url": "https://i.mjh.nz/.r/kitchennightmares-fast.m3u8",
+        "reason": "playlist only, HTTP 403",
+        "source": "matthuisman-mjh"
+      },
+      "result": {
+        "name": "Kitchen Nightmares",
+        "url": "https://i.mjh.nz/.r/kitchennightmares-fast.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "SSLZeroReturnError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.004,
+        "elapsed_wall": 0.714
+      }
+    },
+    {
+      "row": {
+        "name": "On The Case",
+        "url": "https://i.mjh.nz/.r/onthecase-fast.m3u8",
+        "reason": "playlist only, HTTP 403",
+        "source": "matthuisman-mjh"
+      },
+      "result": {
+        "name": "On The Case",
+        "url": "https://i.mjh.nz/.r/onthecase-fast.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "SSLZeroReturnError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.003,
+        "elapsed_wall": 0.789
+      }
+    },
+    {
+      "row": {
+        "name": "Outback Truckers",
+        "url": "https://i.mjh.nz/.r/outbacktruckers-fast.m3u8",
+        "reason": "playlist only, HTTP 403",
+        "source": "matthuisman-mjh"
+      },
+      "result": {
+        "name": "Outback Truckers",
+        "url": "https://i.mjh.nz/.r/outbacktruckers-fast.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "SSLZeroReturnError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.004,
+        "elapsed_wall": 0.952
+      }
+    },
+    {
+      "row": {
+        "name": "Seven (Backup 1)",
+        "url": "https://i.mjh.nz/.r/seven-bri.m3u8",
+        "reason": "playlist only, HTTP 403",
+        "source": "matthuisman-mjh"
+      },
+      "result": {
+        "name": "Seven (Backup 1)",
+        "url": "https://i.mjh.nz/.r/seven-bri.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "SSLZeroReturnError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.004,
+        "elapsed_wall": 0.741
+      }
+    },
+    {
+      "row": {
+        "name": "Seven Cairns",
+        "url": "https://i.mjh.nz/.r/seven-cns.m3u8",
+        "reason": "playlist only, HTTP 403",
+        "source": "matthuisman-mjh"
+      },
+      "result": {
+        "name": "Seven Cairns",
+        "url": "https://i.mjh.nz/.r/seven-cns.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "SSLZeroReturnError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.005,
+        "elapsed_wall": 0.935
+      }
+    },
+    {
+      "row": {
+        "name": "Seven (Backup 2)",
+        "url": "https://i.mjh.nz/.r/seven-hob.m3u8",
+        "reason": "playlist only, HTTP 403",
+        "source": "matthuisman-mjh"
+      },
+      "result": {
+        "name": "Seven (Backup 2)",
+        "url": "https://i.mjh.nz/.r/seven-hob.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "SSLZeroReturnError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.004,
+        "elapsed_wall": 0.667
+      }
+    },
+    {
+      "row": {
+        "name": "Seven Mackay",
+        "url": "https://i.mjh.nz/.r/seven-mky.m3u8",
+        "reason": "playlist only, HTTP 403",
+        "source": "matthuisman-mjh"
+      },
+      "result": {
+        "name": "Seven Mackay",
+        "url": "https://i.mjh.nz/.r/seven-mky.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "SSLZeroReturnError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.003,
+        "elapsed_wall": 0.898
+      }
+    },
+    {
+      "row": {
+        "name": "Seven Rockhampton",
+        "url": "https://i.mjh.nz/.r/seven-rky.m3u8",
+        "reason": "playlist only, HTTP 403",
+        "source": "matthuisman-mjh"
+      },
+      "result": {
+        "name": "Seven Rockhampton",
+        "url": "https://i.mjh.nz/.r/seven-rky.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "SSLZeroReturnError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.004,
+        "elapsed_wall": 0.794
+      }
+    },
+    {
+      "row": {
+        "name": "Seven Sunshine Coast",
+        "url": "https://i.mjh.nz/.r/seven-ssc.m3u8",
+        "reason": "playlist only, HTTP 403",
+        "source": "matthuisman-mjh"
+      },
+      "result": {
+        "name": "Seven Sunshine Coast",
+        "url": "https://i.mjh.nz/.r/seven-ssc.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "SSLZeroReturnError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.005,
+        "elapsed_wall": 0.711
+      }
+    },
+    {
+      "row": {
+        "name": "Seven Townsville",
+        "url": "https://i.mjh.nz/.r/seven-tsv.m3u8",
+        "reason": "playlist only, HTTP 403",
+        "source": "matthuisman-mjh"
+      },
+      "result": {
+        "name": "Seven Townsville",
+        "url": "https://i.mjh.nz/.r/seven-tsv.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "SSLZeroReturnError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.004,
+        "elapsed_wall": 0.595
+      }
+    },
+    {
+      "row": {
+        "name": "Seven Toowoomba",
+        "url": "https://i.mjh.nz/.r/seven-twb.m3u8",
+        "reason": "playlist only, HTTP 403",
+        "source": "matthuisman-mjh"
+      },
+      "result": {
+        "name": "Seven Toowoomba",
+        "url": "https://i.mjh.nz/.r/seven-twb.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "SSLZeroReturnError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.003,
+        "elapsed_wall": 0.56
+      }
+    },
+    {
+      "row": {
+        "name": "Seven Wide Bay",
+        "url": "https://i.mjh.nz/.r/seven-wby.m3u8",
+        "reason": "playlist only, HTTP 403",
+        "source": "matthuisman-mjh"
+      },
+      "result": {
+        "name": "Seven Wide Bay",
+        "url": "https://i.mjh.nz/.r/seven-wby.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "SSLZeroReturnError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.004,
+        "elapsed_wall": 0.618
+      }
+    },
+    {
+      "row": {
+        "name": "The Christmas Collection",
+        "url": "https://i.mjh.nz/.r/thechristmascollection-fast.m3u8",
+        "reason": "playlist only, HTTP 403",
+        "source": "matthuisman-mjh"
+      },
+      "result": {
+        "name": "The Christmas Collection",
+        "url": "https://i.mjh.nz/.r/thechristmascollection-fast.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "SSLZeroReturnError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.003,
+        "elapsed_wall": 0.916
+      }
+    },
+    {
+      "row": {
+        "name": "The Real Housewives VAULT",
+        "url": "https://i.mjh.nz/.r/therealhousewivesvault-fast.m3u8",
+        "reason": "playlist only, HTTP 403",
+        "source": "matthuisman-mjh"
+      },
+      "result": {
+        "name": "The Real Housewives VAULT",
+        "url": "https://i.mjh.nz/.r/therealhousewivesvault-fast.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "SSLZeroReturnError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.003,
+        "elapsed_wall": 0.676
+      }
+    },
+    {
+      "row": {
+        "name": "Travel Australia",
+        "url": "https://i.mjh.nz/.r/travelaustralia-fast.m3u8",
+        "reason": "playlist only, HTTP 403",
+        "source": "matthuisman-mjh"
+      },
+      "result": {
+        "name": "Travel Australia",
+        "url": "https://i.mjh.nz/.r/travelaustralia-fast.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "SSLZeroReturnError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.004,
+        "elapsed_wall": 0.692
+      }
+    },
+    {
+      "row": {
+        "name": "Trucking Hell",
+        "url": "https://i.mjh.nz/.r/truckinghell-fast.m3u8",
+        "reason": "playlist only, HTTP 403",
+        "source": "matthuisman-mjh"
+      },
+      "result": {
+        "name": "Trucking Hell",
+        "url": "https://i.mjh.nz/.r/truckinghell-fast.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "SSLZeroReturnError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.004,
+        "elapsed_wall": 0.657
+      }
+    },
+    {
+      "row": {
+        "name": "WNBL 2026/27",
+        "url": "https://i.mjh.nz/.r/wnbl-202627-fast.m3u8",
+        "reason": "variant HTTP 404",
+        "source": "matthuisman-mjh"
+      },
+      "result": {
+        "name": "WNBL 2026/27",
+        "url": "https://i.mjh.nz/.r/wnbl-202627-fast.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "SSLZeroReturnError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.004,
+        "elapsed_wall": 0.613
+      }
+    },
+    {
+      "row": {
+        "name": "Wicked Tuna (Backup 2)",
+        "url": "https://i.mjh.nz/.r/wtn-fast.m3u8",
+        "reason": "playlist only, HTTP 403",
+        "source": "matthuisman-mjh"
+      },
+      "result": {
+        "name": "Wicked Tuna (Backup 2)",
+        "url": "https://i.mjh.nz/.r/wtn-fast.m3u8",
+        "group": "Other",
+        "status": "unreachable",
+        "reason": "SSLZeroReturnError",
+        "http_status": 0,
+        "content_type": "",
+        "bytes": 0,
+        "kind": "",
+        "variant": "",
+        "variant_retried": false,
+        "segment_ok": null,
+        "elapsed": 0.004,
+        "elapsed_wall": 0.891
+      }
+    }
+  ]
+}

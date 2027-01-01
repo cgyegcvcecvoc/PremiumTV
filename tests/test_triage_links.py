@@ -351,6 +351,43 @@ class TriageTest(unittest.TestCase):
         self.assertEqual(triage.count_dead_published(
             {"https://dead.example/country.m3u8"}, self.playlist), 1)
 
+    def test_prior_retry_is_separate_from_the_current_report(self):
+        report_path = self.dir / "report.json"
+        report = json.loads(json.dumps(REPORT))
+        report["run_id"] = "current-run"
+        report["post_patch"] = {
+            "published": 20, "checked_run_published": 22,
+            "removed_offline": [{"name": "Gone"}], "inconclusive_retained": 4,
+            "new_dropped_decisions": 2,
+        }
+        report_path.write_text(json.dumps(report), encoding="utf-8")
+        retry_path = self.dir / "link-retry-prior.json"
+        retry = json.loads(json.dumps(RETRY))
+        retry["summary"]["run_id"] = "prior-run"
+        retry["post_patch"] = {
+            "reprobed_published_offline": 5, "offline_removed": 1,
+            "inconclusive_retained": 4, "published_after_patch": 20,
+            "restored": [{"name": "Lost Channel"}],
+        }
+        retry_path.write_text(json.dumps(retry), encoding="utf-8")
+        out_md = self.dir / "triage.md"
+        out_json = self.dir / "triage.json"
+        code = triage.main([
+            "--report", str(report_path), "--playlist", str(self.playlist),
+            "--pool", str(self.pool), "--out-md", str(out_md),
+            "--out-json", str(out_json), "--decisions", "",
+            "--prior-retry-ledger", str(retry_path),
+        ])
+        self.assertEqual(code, 0)
+        markdown = out_md.read_text(encoding="utf-8")
+        self.assertIn("## Order B post-patch", markdown)
+        self.assertIn("## Prior deep retry — run prior-run", markdown)
+        self.assertIn("current triage run is `current-run`", markdown)
+        self.assertIn("1 conclusive offline rows removed and 4 inconclusive rows retained", markdown)
+        data = json.loads(out_json.read_text(encoding="utf-8"))
+        self.assertEqual(data["prior_retry"]["run_id"], "prior-run")
+        self.assertEqual(data["post_patch"]["published"], 20)
+
 
 if __name__ == "__main__":
     unittest.main()

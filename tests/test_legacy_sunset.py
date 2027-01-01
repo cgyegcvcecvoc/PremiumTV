@@ -28,13 +28,15 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 
-def current_version():
-    return (ROOT / "VERSION").read_text(encoding="utf-8").strip()
+def published_version():
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import version_sync  # noqa: E402
+    return version_sync.PUBLISHED_VERSION
 
 
 def previous_patch():
-    """The newest build the update notice must still nudge is one below VERSION."""
-    major, minor, patch = current_version().split(".")
+    """The newest published build the update notice must still nudge."""
+    major, minor, patch = published_version().split(".")
     return f"{major}.{minor}.{int(patch) - 1}"
 
 sys.path.insert(0, str(ROOT / "scripts"))
@@ -119,7 +121,7 @@ class PublishedNoticeTests(unittest.TestCase):
             "https://github.com/cgyegcvcecvoc/PremiumTV/releases"), notice["releases_url"])
         self.assertEqual(notice["max_version"], previous_patch(),
                          "the sunset targets every stable build below the current stable "
-                         f"({current_version()}); there is no blocked preview rule anymore")
+                         f"({published_version()}); there is no blocked preview rule anymore")
 
     def test_an_impossible_sunset_date_is_rejected_not_rolled_forward(self):
         for value in ["2026-11-31", "2026-13-01", "2026-02-30T00:00:00Z",

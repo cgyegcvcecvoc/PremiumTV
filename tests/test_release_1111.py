@@ -249,7 +249,9 @@ class NamedReleaseTests(unittest.TestCase):
     def test_the_update_notice_nudges_every_build_below_the_release(self):
         document = json.loads(text(ROOT / "app-update-notice.json"))
         rules = {rule["id"]: rule for rule in document["rules"]}
-        version = text(ROOT / "VERSION").strip()
+        sys.path.insert(0, str(ROOT / "scripts"))
+        import version_sync  # noqa: E402
+        version = version_sync.PUBLISHED_VERSION
         major, minor, patch = version.split(".")
         expected = f"{major}.{minor}.{int(patch) - 1}"
         self.assertEqual(rules["update-below-newest"]["max_version"], expected)

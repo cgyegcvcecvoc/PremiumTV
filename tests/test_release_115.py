@@ -65,7 +65,9 @@ class RemoteResponsiveness115Tests(unittest.TestCase):
 
     def test_the_pointer_ring_follows_its_shape_and_has_contrast(self):
         components = text(UI / "Components.kt")
-        self.assertIn(".border(5.dp, Color(0xE605080C), shape)", components)
+        # 1.1.49 moved both ring colours into the palette (LocalTvPalette):
+        # the shape-following 5 dp under-stroke and the 3 dp pointer ring.
+        self.assertIn(".border(5.dp, focusUnderlay, shape)", components)
         self.assertIn(".border(3.dp, FocusRing, shape)", components)
         # A focused selected tab must not be amber-on-gold.
         self.assertIn("selected && !focused -> PremiumGold", components)
@@ -133,7 +135,9 @@ class RenderAndMemory115Tests(unittest.TestCase):
 
     def test_the_logo_cache_is_bounded(self):
         app = text(ROOT / "android/app/src/main/kotlin/com/premiumtv/app/PremiumTvApplication.kt")
-        self.assertIn("maxSizePercent(0.10)", app)
+        # 1.1.49 raises the cap to a quarter of the heap and decodes RGB_565.
+        self.assertIn("maxSizePercent(0.25)", app)
+        self.assertIn("Bitmap.Config.RGB_565", app)
 
     def test_personal_shelves_are_memoised(self):
         root = text(UI / "AppRoot.kt")

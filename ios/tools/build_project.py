@@ -59,6 +59,8 @@ import release_version  # noqa: E402
 
 BUNDLE_ID = "com.premiumtv.app"
 TARGET_NAME = "PremiumTV"
+UITEST_TARGET = "PremiumTVUITests"
+UITEST_SOURCES = IOS / UITEST_TARGET
 DEPLOYMENT_TARGET = "17.0"
 
 ATS_BEGIN = "\t\t<!-- BEGIN GENERATED ATS EXCEPTIONS (ios/tools/build_project.py) -->\n"
@@ -196,6 +198,20 @@ TARGET_SETTINGS = {
     "TARGETED_DEVICE_FAMILY": '"1,2"',
 }
 
+UITEST_SETTINGS = {
+    "CODE_SIGNING_ALLOWED": "NO",
+    "CODE_SIGNING_REQUIRED": "NO",
+    "CODE_SIGN_IDENTITY": '""',
+    "DEVELOPMENT_TEAM": '""',
+    "GENERATE_INFOPLIST_FILE": "YES",
+    "PRODUCT_BUNDLE_IDENTIFIER": BUNDLE_ID + ".uitests",
+    "PRODUCT_NAME": '"$(TARGET_NAME)"',
+    "SUPPORTED_PLATFORMS": '"iphoneos iphonesimulator"',
+    "SWIFT_VERSION": "5.0",
+    "TARGETED_DEVICE_FAMILY": '"1,2"',
+    "TEST_TARGET_NAME": TARGET_NAME,
+}
+
 PROJECT_SETTINGS = {
     "ALWAYS_SEARCH_USER_PATHS": "NO",
     "CLANG_ENABLE_MODULES": "YES",
@@ -244,6 +260,13 @@ def source_files() -> list[Path]:
     return sorted(files, key=lambda path: path.relative_to(SOURCES).as_posix())
 
 
+def uitest_files() -> list[Path]:
+    if not UITEST_SOURCES.is_dir():
+        return []
+    files = [path for path in UITEST_SOURCES.rglob("*.swift") if path.is_file()]
+    return sorted(files, key=lambda path: path.relative_to(UITEST_SOURCES).as_posix())
+
+
 def file_type(path: Path) -> str:
     if path.suffix == ".swift":
         return "sourcecode.swift"
@@ -270,6 +293,7 @@ def render_pbxproj() -> str:
     build_number = release_version.android_version_code(version)
     files = source_files()
     tree = build_tree(files)
+    tests = uitest_files()
 
     swift_files = [path for path in files if path.suffix == ".swift"]
     resource_files = [path for path in files if path.suffix == ".xcassets"]
@@ -288,6 +312,17 @@ def render_pbxproj() -> str:
     project_release = oid("config:project:Release")
     target_debug = oid("config:target:Debug")
     target_release = oid("config:target:Release")
+    uitest_target_id = oid("target:" + UITEST_TARGET)
+    uitest_product_id = oid("product:PremiumTVUITests.xctest")
+    uitest_group_id = oid("group:<uitests>")
+    uitest_sources_phase = oid("phase:UITestSources")
+    uitest_frameworks_phase = oid("phase:UITestFrameworks")
+    uitest_resources_phase = oid("phase:UITestResources")
+    uitest_config_list = oid("configlist:uitest")
+    uitest_debug = oid("config:uitest:Debug")
+    uitest_release = oid("config:uitest:Release")
+    uitest_proxy_id = oid("proxy:uitest")
+    uitest_dependency_id = oid("dependency:uitest")
 
     out: list[str] = []
     out.append("// !$*UTF8*$!\n")
@@ -311,7 +346,26 @@ def render_pbxproj() -> str:
             f"\t\t{oid('build:' + rel)} {comment(path.name + ' in Resources')} = "
             f"{{isa = PBXBuildFile; fileRef = {oid('file:' + rel)} {comment(path.name)}; }};\n"
         )
+    for path in tests:
+        rel = path.relative_to(UITEST_SOURCES).as_posix()
+        out.append(
+            f"\t\t{oid('uitest-build:' + rel)} {comment(path.name + ' in Sources')} = "
+            f"{{isa = PBXBuildFile; fileRef = {oid('uitest-file:' + rel)} {comment(path.name)}; }};\n"
+        )
     out.append("/* End PBXBuildFile section */\n")
+
+    # --- PBXContainerItemProxy
+    out.append("\n/* Begin PBXContainerItemProxy section */\n")
+    out.append(
+        f"\t\t{uitest_proxy_id} {comment('PBXContainerItemProxy')} = {{\n"
+        "\t\t\tisa = PBXContainerItemProxy;\n"
+        f"\t\t\tcontainerPortal = {project_id} {comment('Project object')};\n"
+        "\t\t\tproxyType = 1;\n"
+        f"\t\t\tremoteGlobalIDString = {target_id};\n"
+        f"\t\t\tremoteInfo = {TARGET_NAME};\n"
+        "\t\t};\n"
+    )
+    out.append("/* End PBXContainerItemProxy section */\n")
 
     # --- PBXFileReference
     out.append("\n/* Begin PBXFileReference section */\n")
@@ -322,9 +376,21 @@ def render_pbxproj() -> str:
             f"lastKnownFileType = {file_type(path)}; path = {quote(path.name)}; "
             'sourceTree = "<group>"; };\n'
         )
+    for path in tests:
+        rel = path.relative_to(UITEST_SOURCES).as_posix()
+        out.append(
+            f"\t\t{oid('uitest-file:' + rel)} {comment(path.name)} = {{isa = PBXFileReference; "
+            f"lastKnownFileType = sourcecode.swift; path = {quote(path.name)}; "
+            'sourceTree = "<group>"; };\n'
+        )
     out.append(
         f"\t\t{product_id} {comment('PremiumTV.app')} = {{isa = PBXFileReference; "
         'explicitFileType = wrapper.application; includeInIndex = 0; path = PremiumTV.app; '
+        "sourceTree = BUILT_PRODUCTS_DIR; };\n"
+    )
+    out.append(
+        f"\t\t{uitest_product_id} {comment('PremiumTVUITests.xctest')} = {{isa = PBXFileReference; "
+        'explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PremiumTVUITests.xctest; '
         "sourceTree = BUILT_PRODUCTS_DIR; };\n"
     )
     out.append("/* End PBXFileReference section */\n")
@@ -333,6 +399,14 @@ def render_pbxproj() -> str:
     out.append("\n/* Begin PBXFrameworksBuildPhase section */\n")
     out.append(
         f"\t\t{frameworks_phase} {comment('Frameworks')} = {{\n"
+        "\t\t\tisa = PBXFrameworksBuildPhase;\n"
+        "\t\t\tbuildActionMask = 2147483647;\n"
+        "\t\t\tfiles = (\n\t\t\t);\n"
+        "\t\t\trunOnlyForDeploymentPostprocessing = 0;\n"
+        "\t\t};\n"
+    )
+    out.append(
+        f"\t\t{uitest_frameworks_phase} {comment('Frameworks')} = {{\n"
         "\t\t\tisa = PBXFrameworksBuildPhase;\n"
         "\t\t\tbuildActionMask = 2147483647;\n"
         "\t\t\tfiles = (\n\t\t\t);\n"
@@ -378,6 +452,7 @@ def render_pbxproj() -> str:
         "\t\t\tisa = PBXGroup;\n"
         "\t\t\tchildren = (\n"
         f"\t\t\t\t{oid('group:<sources>')} {comment(TARGET_NAME)},\n"
+        f"\t\t\t\t{uitest_group_id} {comment(UITEST_TARGET)},\n"
         f"\t\t\t\t{products_group} {comment('Products')},\n"
         "\t\t\t);\n"
         '\t\t\tsourceTree = "<group>";\n'
@@ -385,10 +460,25 @@ def render_pbxproj() -> str:
     )
     out.append(render_tree("", "", tree, True))
     out.append(
+        f"\t\t{uitest_group_id} {comment(UITEST_TARGET)} = {{\n"
+        "\t\t\tisa = PBXGroup;\n"
+        "\t\t\tchildren = (\n"
+        + "".join(
+            f"\t\t\t\t{oid('uitest-file:' + path.relative_to(UITEST_SOURCES).as_posix())} "
+            f"{comment(path.name)},\n"
+            for path in tests
+        )
+        + "\t\t\t);\n"
+        f"\t\t\tpath = {quote(UITEST_TARGET)};\n"
+        '\t\t\tsourceTree = "<group>";\n'
+        "\t\t};\n"
+    )
+    out.append(
         f"\t\t{products_group} {comment('Products')} = {{\n"
         "\t\t\tisa = PBXGroup;\n"
         "\t\t\tchildren = (\n"
         f"\t\t\t\t{product_id} {comment('PremiumTV.app')},\n"
+        f"\t\t\t\t{uitest_product_id} {comment('PremiumTVUITests.xctest')},\n"
         "\t\t\t);\n"
         "\t\t\tname = Products;\n"
         '\t\t\tsourceTree = "<group>";\n'
@@ -419,6 +509,26 @@ def render_pbxproj() -> str:
         '\t\t\tproductType = "com.apple.product-type.application";\n'
         "\t\t};\n"
     )
+    uitest_config_comment = comment('Build configuration list for PBXNativeTarget "' + UITEST_TARGET + '"')
+    out.append(
+        f"\t\t{uitest_target_id} {comment(UITEST_TARGET)} = {{\n"
+        "\t\t\tisa = PBXNativeTarget;\n"
+        f"\t\t\tbuildConfigurationList = {uitest_config_list} {uitest_config_comment};\n"
+        "\t\t\tbuildPhases = (\n"
+        f"\t\t\t\t{uitest_sources_phase} {comment('Sources')},\n"
+        f"\t\t\t\t{uitest_frameworks_phase} {comment('Frameworks')},\n"
+        f"\t\t\t\t{uitest_resources_phase} {comment('Resources')},\n"
+        "\t\t\t);\n"
+        "\t\t\tbuildRules = (\n\t\t\t);\n"
+        "\t\t\tdependencies = (\n"
+        f"\t\t\t\t{uitest_dependency_id} {comment('PBXTargetDependency')},\n"
+        "\t\t\t);\n"
+        f"\t\t\tname = {UITEST_TARGET};\n"
+        f"\t\t\tproductName = {UITEST_TARGET};\n"
+        f"\t\t\tproductReference = {uitest_product_id} {comment('PremiumTVUITests.xctest')};\n"
+        '\t\t\tproductType = "com.apple.product-type.bundle.ui-testing";\n'
+        "\t\t};\n"
+    )
     out.append("/* End PBXNativeTarget section */\n")
 
     # --- PBXProject
@@ -434,6 +544,10 @@ def render_pbxproj() -> str:
         f"\t\t\t\t\t{target_id} = {{\n"
         "\t\t\t\t\t\tCreatedOnToolsVersion = 16.0;\n"
         "\t\t\t\t\t};\n"
+        f"\t\t\t\t\t{uitest_target_id} = {{\n"
+        "\t\t\t\t\t\tCreatedOnToolsVersion = 16.0;\n"
+        f"\t\t\t\t\t\tTestTargetID = {target_id};\n"
+        "\t\t\t\t\t};\n"
         "\t\t\t\t};\n"
         "\t\t\t};\n"
         f"\t\t\tbuildConfigurationList = {project_config_list} "
@@ -448,6 +562,7 @@ def render_pbxproj() -> str:
         '\t\t\tprojectRoot = "";\n'
         "\t\t\ttargets = (\n"
         f"\t\t\t\t{target_id} {comment(TARGET_NAME)},\n"
+        f"\t\t\t\t{uitest_target_id} {comment(UITEST_TARGET)},\n"
         "\t\t\t);\n"
         "\t\t};\n"
     )
@@ -468,6 +583,14 @@ def render_pbxproj() -> str:
         "\t\t\trunOnlyForDeploymentPostprocessing = 0;\n"
         "\t\t};\n"
     )
+    out.append(
+        f"\t\t{uitest_resources_phase} {comment('Resources')} = {{\n"
+        "\t\t\tisa = PBXResourcesBuildPhase;\n"
+        "\t\t\tbuildActionMask = 2147483647;\n"
+        "\t\t\tfiles = (\n\t\t\t);\n"
+        "\t\t\trunOnlyForDeploymentPostprocessing = 0;\n"
+        "\t\t};\n"
+    )
     out.append("/* End PBXResourcesBuildPhase section */\n")
 
     # --- PBXSourcesBuildPhase
@@ -485,7 +608,32 @@ def render_pbxproj() -> str:
         "\t\t\trunOnlyForDeploymentPostprocessing = 0;\n"
         "\t\t};\n"
     )
+    out.append(
+        f"\t\t{uitest_sources_phase} {comment('Sources')} = {{\n"
+        "\t\t\tisa = PBXSourcesBuildPhase;\n"
+        "\t\t\tbuildActionMask = 2147483647;\n"
+        "\t\t\tfiles = (\n"
+        + "".join(
+            f"\t\t\t\t{oid('uitest-build:' + path.relative_to(UITEST_SOURCES).as_posix())} "
+            f"{comment(path.name + ' in Sources')},\n"
+            for path in tests
+        )
+        + "\t\t\t);\n"
+        "\t\t\trunOnlyForDeploymentPostprocessing = 0;\n"
+        "\t\t};\n"
+    )
     out.append("/* End PBXSourcesBuildPhase section */\n")
+
+    # --- PBXTargetDependency
+    out.append("\n/* Begin PBXTargetDependency section */\n")
+    out.append(
+        f"\t\t{uitest_dependency_id} {comment('PBXTargetDependency')} = {{\n"
+        "\t\t\tisa = PBXTargetDependency;\n"
+        f"\t\t\ttarget = {target_id} {comment(TARGET_NAME)};\n"
+        f"\t\t\ttargetProxy = {uitest_proxy_id} {comment('PBXContainerItemProxy')};\n"
+        "\t\t};\n"
+    )
+    out.append("/* End PBXTargetDependency section */\n")
 
     # --- XCBuildConfiguration
     def settings_block(settings: dict[str, str]) -> str:
@@ -498,6 +646,7 @@ def render_pbxproj() -> str:
     target_settings = dict(TARGET_SETTINGS)
     target_settings["MARKETING_VERSION"] = version
     target_settings["CURRENT_PROJECT_VERSION"] = str(build_number)
+    uitest_settings = dict(UITEST_SETTINGS)
 
     out.append("\n/* Begin XCBuildConfiguration section */\n")
     for config_id, name, settings in (
@@ -505,6 +654,8 @@ def render_pbxproj() -> str:
         (project_release, "Release", {**project_settings, **RELEASE_SETTINGS}),
         (target_debug, "Debug", target_settings),
         (target_release, "Release", target_settings),
+        (uitest_debug, "Debug", uitest_settings),
+        (uitest_release, "Release", uitest_settings),
     ):
         out.append(
             f"\t\t{config_id} {comment(name)} = {{\n"
@@ -522,6 +673,7 @@ def render_pbxproj() -> str:
     for list_id, owner, debug_id, release_id in (
         (project_config_list, f'Build configuration list for PBXProject "{TARGET_NAME}"', project_debug, project_release),
         (target_config_list, f'Build configuration list for PBXNativeTarget "{TARGET_NAME}"', target_debug, target_release),
+        (uitest_config_list, f'Build configuration list for PBXNativeTarget "{UITEST_TARGET}"', uitest_debug, uitest_release),
     ):
         out.append(
             f"\t\t{list_id} {comment(owner)} = {{\n"
@@ -544,6 +696,7 @@ def render_pbxproj() -> str:
 
 def render_scheme() -> str:
     target_id = oid("target:" + TARGET_NAME)
+    uitest_target_id = oid("target:" + UITEST_TARGET)
     return f"""<?xml version="1.0" encoding="UTF-8"?>
 <Scheme
    LastUpgradeVersion = "1600"
@@ -574,6 +727,16 @@ def render_scheme() -> str:
       selectedLauncherIdentifier = "Xcode.DebuggerFoundation.Launcher.LLDB"
       shouldUseLaunchSchemeArgsEnv = "YES">
       <Testables>
+         <TestableReference
+            skipped = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "{uitest_target_id}"
+               BuildableName = "PremiumTVUITests.xctest"
+               BlueprintName = "{UITEST_TARGET}"
+               ReferencedContainer = "container:PremiumTV.xcodeproj">
+            </BuildableReference>
+         </TestableReference>
       </Testables>
    </TestAction>
    <LaunchAction

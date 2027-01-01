@@ -557,7 +557,19 @@ def main(argv=None) -> int:
                 selected = stable
         keep_count = int(item.get("max_links") or args.max_per_channel)
         publish_now = bool(working) and not args.report_only
+        target_name = normalize(name)
+        bare_target = normalize(bare_name)
+        backup_number = 0
         for channel, _ in selected[:keep_count]:
+            if item.get("alias_backups"):
+                # A working feed found under a different channel name (for
+                # example "NFL Network US") stays a backup of the configured
+                # channel instead of publishing as a second channel. The
+                # published playlist turns these into numbered backup rows.
+                candidate_name = normalize(channel.name)
+                if candidate_name not in (target_name, bare_target):
+                    backup_number += 1
+                    channel.name = f"{name} (Backup {backup_number})"
             if "group-title" not in channel.attrs:
                 channel.attrs["group-title"] = str(item.get("group") or "Priority")
             channel.source = f"priority:{name}"

@@ -27,10 +27,15 @@ class Release1132Tests(unittest.TestCase):
 
         self.assertEqual(release_version.android_version_code("1.1.32"), 101_320_000)
         # The current-version surfaces moved past 1.1.32 and are pinned by
-        # test_release_1133.py; 1.1.32's notes and changelog entry stay here,
-        # and these two invariants need no edit at the next cut.
-        self.assertEqual(version_sync.PUBLISHED_VERSION, release_version.current_version())
-        self.assertEqual(version_sync.SITE_VERSION, release_version.current_version())
+        # test_release_1133.py; 1.1.32's notes and changelog entry stay here.
+        # The prepared app target may be ahead of the published release.
+        current = release_version.current_version()
+        self.assertGreaterEqual(
+            release_version.compare_versions(current, version_sync.PUBLISHED_VERSION), 0
+        )
+        self.assertGreaterEqual(
+            release_version.compare_versions(current, version_sync.SITE_VERSION), 0
+        )
         self.assertEqual(version_sync.check(), [])
 
         notes = text("release-notes-1.1.32.md")
@@ -75,18 +80,27 @@ class Release1132Tests(unittest.TestCase):
                 continue
             self.assertTrue(gh.get("ref"), f"{source['name']} has no explicit github ref")
 
-    def test_the_christmas_look_is_present_and_gated(self):
-        for path, needle in (
-            ("web/src/app.js", "markChristmasSeason"),
-            ("macos/app/src/renderer/app.js", "markChristmasSeason"),
+    def test_no_christmas_code_remains(self):
+        # 1.1.49 removed the temporary seasonal look from every surface:
+        # no gate, no skin, no baubles, no ribbon and no tagline remain.
+        for path in (
+            "web/src/app.js",
+            "web/src/style.css",
+            "macos/app/src/renderer/app.js",
+            "macos/app/src/renderer/app.css",
+            "docs/index.html",
+            "docs/assets/style.css",
+            "hub/static/index.html",
+            "hub/static/assets/style.css",
+            "android/app/src/main/kotlin/com/premiumtv/app/ui/Components.kt",
+            "android/app/src/main/kotlin/com/premiumtv/app/ui/Theme.kt",
         ):
-            self.assertIn(needle, text(path))
-        self.assertIn("html.christmas", text("web/src/style.css"))
-        self.assertIn("html.christmas", text("macos/app/src/renderer/app.css"))
-        components = text("android/app/src/main/kotlin/com/premiumtv/app/ui/Components.kt")
-        self.assertIn("christmasSeason()", components)
-        theme = text("android/app/src/main/kotlin/com/premiumtv/app/ui/Theme.kt")
-        self.assertIn("fun christmasSeason()", theme)
+            with self.subTest(path=path):
+                body = text(path)
+                self.assertNotIn("christmas", body.lower())
+                self.assertNotIn("holiday-ribbon", body)
+                self.assertNotIn("Season’s greetings", body)
+                self.assertNotIn("Season's greetings", body)
 
 
 if __name__ == "__main__":

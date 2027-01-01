@@ -709,13 +709,82 @@ def render_published_offline(retry: dict) -> list[str]:
     return lines
 
 
-def render_markdown(summary: dict, retry: dict | None = None) -> str:
+def render_prior_retry_summary(summary: dict, retry: dict) -> list[str]:
+    """Render a historical retry without mixing it into the current run.
+
+    Order A and the current scrape can have different report run IDs.  Keep the
+    prior per-URL evidence available, but do not describe its probe coverage or
+    probe-time counts as though they belonged to the current report.
+    """
+    if not retry:
+        return []
+    run_id = str(retry.get("run_id") or "")
+    statuses = retry.get("statuses") or {}
+    total = _int(retry.get("unique_urls_probed"))
+    status_text = ", ".join(f"{_int(statuses.get(key))} {key}"
+                            for key in (retry.get("status_fields") or STATUS_FIELDS))
+    lines = [
+        "",
+        f"## Prior deep retry — run {run_id}",
+        "",
+        f"- **Retry artifact:** `{_display_path(Path(str(retry.get('artifact') or '')))}`",
+        f"- **Probe-time outcomes:** {total:,} unique URLs — {status_text}.",
+    ]
+    paced = retry.get("jmp2_paced_reprobe") or {}
+    if paced:
+        probed = _int(paced.get("probed"))
+        target = _int(paced.get("target_urls"))
+        unprobed = _int(paced.get("unprobed_remaining"))
+        lines.append(
+            f"- **Paced `jmp2.uk` re-probe:** {probed:,} of {target:,} links "
+            f"left unreachable after the first deep retry; {unprobed:,} remain "
+            "unprobed and unverified."
+        )
+    patch = retry.get("post_patch") or {}
+    if patch:
+        restored = [str(row.get("name") or "") for row in patch.get("restored") or []
+                    if isinstance(row, dict) and row.get("name")]
+        restored_text = ", ".join(restored) if restored else "none"
+        lines += [
+            f"- **Later published-offline re-probe:** {patch.get('reprobed_published_offline', 0):,} rows; "
+            f"{patch.get('offline_removed', 0):,} conclusive offline rows removed and "
+            f"{patch.get('inconclusive_retained', 0):,} inconclusive rows retained.",
+            f"- **Current patch:** restored {restored_text}; published playlist now has "
+            f"{patch.get('published_after_patch', 0):,} channels.",
+        ]
+    lines.append(
+        f"- **Scope:** this is historical evidence for run `{run_id}`; the current triage "
+        f"run is `{summary.get('run_id') or ''}` and is not claimed to have been fully retried."
+    )
+    return lines
+
+
+def render_markdown(summary: dict, retry: dict | None = None,
+                    prior_retry: dict | None = None) -> str:
     lines = [
         "# Link triage",
         "",
         f"- **Run:** `{summary['run_id']}` — {summary['label']}",
         f"- **Started:** {summary['started_utc']}",
         f"- **Published playlist compared:** `{summary['published_playlist']}`",
+    ]
+    patch = summary.get("post_patch") or {}
+    if patch:
+        removed_offline = patch.get("removed_offline", 0)
+        if isinstance(removed_offline, list):
+            removed_offline = len(removed_offline)
+        lines += [
+            "",
+            "## Order B post-patch",
+            "",
+            f"- **Published after patch:** {patch.get('published', 0):,} channels "
+            f"(checked-run baseline {patch.get('checked_run_published', 0):,}).",
+            f"- **Offline removals:** {removed_offline:,} conclusive rows; "
+            f"**inconclusive retained:** {patch.get('inconclusive_retained', 0):,}.",
+            f"- **New knowing drops:** {patch.get('new_dropped_decisions', 0):,} confirmed-dead "
+            "lost stations with no untried replacement candidate.",
+        ]
+    lines += [
         "",
         "## Confirmed-dead links (fix these first)",
         "",
@@ -819,6 +888,8 @@ def render_markdown(summary: dict, retry: dict | None = None) -> str:
         lines += render_published_offline(retry)
     else:
         lines += render_drop_log(summary, "##")
+    if prior_retry:
+        lines += render_prior_retry_summary(summary, prior_retry)
     lines.append("")
     return "\n".join(lines)
 
@@ -836,6 +907,8 @@ def main(argv=None) -> int:
                         help="committed decision ledger (default: playlists/checks/link-triage-decisions.json)")
     parser.add_argument("--retry-ledger", default="",
                         help="deep-retry ledger JSON (default: playlists/checks/link-retry-*.json matching the report run)")
+    parser.add_argument("--prior-retry-ledger", default="",
+                        help="historical retry ledger to render separately (its run ID may differ)")
     parser.add_argument("--quarantine", default="",
                         help="quarantine evidence JSON (default: checks/quarantine.json next to --report)")
     args = parser.parse_args(argv)
@@ -865,7 +938,24 @@ def main(argv=None) -> int:
     retry = (build_retry_context(report, summary, retry_data, retry_path,
                                  retry_meta=retry_meta, quarantine=quarantine)
              if retry_data else {})
-    markdown = render_markdown(summary, retry=retry)
+    prior_retry = {}
+    if args.prior_retry_ledger:
+        prior_path = Path(args.prior_retry_ledger)
+        prior_data = load_retry_ledger(prior_path)
+        if not prior_data:
+            log(f"[triage] no valid prior retry ledger at {prior_path}")
+            return 1
+        prior_meta = {}
+        prior_run = str((prior_data.get("summary") or {}).get("run_id") or "")
+        if isinstance(meta, dict) and str(meta.get("run_id") or "") == prior_run:
+            prior_meta = meta
+        prior_retry = build_retry_context(report, summary, prior_data, str(prior_path),
+                                          retry_meta=prior_meta, quarantine=quarantine)
+        prior_retry["post_patch"] = prior_data.get("post_patch") or {}
+        summary["prior_retry"] = prior_retry
+    if report.get("post_patch"):
+        summary["post_patch"] = report["post_patch"]
+    markdown = render_markdown(summary, retry=retry, prior_retry=prior_retry)
 
     if args.out_md == "-":
         print(markdown)
