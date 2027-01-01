@@ -2,9 +2,9 @@
   "updated_utc": "2027-01-01T04:16:50Z",
   "note": "2027-01-01 update (NFL Network reports + link triage work order, checked run 20270101T025939Z-3095): the ledger now holds 3,763 decisions — 21 restored and 3,742 dropped. The regenerated triage for run 20270101T025939Z-3095 lists 32 lost stations with untried replacement candidates in the pool. 30 of the 33 pool candidates were deep-probed in earlier runs and are recorded dropped (HTTP 404/400/458, connection refused, dns lookup failed, html page). The remaining three candidates — TSN 1, TSN 2 and TSN 4 at cdn98.com (mac 00:1A:79:10:A8:B5, streams 904216/904215/904213) — were deep-probed 2027-01-01 with link_check.verify_link(deep=True, timeout=12, retries=2); all three answered RemoteDisconnected at the network layer (no HTTP response) from the GitHub-only agent sandbox, where every non-GitHub stream host is unreachable. Recorded as dropped per the deep-probe rule; these are network-layer verdicts, not HTTP verdicts, and should be re-probed from a runner before being considered conclusively dead. No channels were restored this run: the 2027-01-01 priority-channel hunt verified 0 of 38 NFL Network candidates (all network-layer failures) and published nothing, so playlists/sources/priority-channels.m3u and playlists/live/USA.m3u are unchanged; issues #264 and #265 remain open.\n\n2026-12-31 Order B (checked run 20261231T172522Z-3087): the ledger now holds 3,760 decisions — 21 restored and 3,739 dropped. Restored Comedy Dynamics (Canada) from its verified ready candidate. Recorded 106 additional confirmed-dead lost stations as dropped knowingly because the archive/source pool had no untried replacement candidate; this includes ATXN1, ATXN2 and ATXN3 after their DNS-proven offline re-probe. The 129-row published-offline follow-up had 3 offline and 126 inconclusive unreachable results: only the 3 conclusive rows were removed, and the other 126 remain published. The earlier paced jmp2.uk pass still has 3,937 unprobed links; it is not represented as a complete retry.\n\n2026-12-30 update (run 20261230T141443Z-3623): the ledger holds 3,654 decisions — 20 restored (16 from the 2026-12-20 to 2026-12-25 runs, including PBS Kids restored from an unverified re-probe; 4 from 20261229T155049Z-3072: Adventure Earth, CinePride, COPS, Smurf TV) and 3,634 dropped (3,557 dropped in earlier passes plus 77 lost stations from this run recorded as dropped with no candidate). The 2026-12-30 run made 0 restorations: the 4 new lost-station candidates probed today all failed the deep probe. Prior diary follows.\n\nDecisions for lost stations with candidate links from the 20261220T205039Z-3256, 20261220T220509Z-3058, 20261221T120730Z-3060, 20261225T114213Z-3165 and 20261225T193328Z-3072 triage sheets. Each candidate was checked with scripts/link_check.verify_link(deep=True); transient failures were retried sequentially before a drop. Restored total 18 = 4 in earlier runs (NR SR, Nascar, Miami TV Fashion, STVR :24) + 9 in run 20261225T114213Z-3165 (Major League Cricket, Food Network, RTP Memoria, Colors Super, Novelisima, Cricket Gold, Escape to the Country, Ghost Hunters, 12TV Alicante) + 1 in run 20261225T193328Z-3072 (NRK 1) + 1 on 2026-12-28 (ČT sport Plus) + 3 in run 20261229T155049Z-3072 (Adventure Earth, CinePride, COPS). WTAP Parkersburg WV was dropped in run 20261225T193328Z-3072 after its candidate returned HTTP 404. RTP Memoria was first triaged on 2026-12-21 (last_triaged_run_id 20261225T114213Z-3165). Escape to the Country, Ghost Hunters and 12TV Alicante publish under UK, USA and Spain instead of the report's International key, so their restored_url is published but the published channel_key differs; triage_links.py counts a dead row as served when its restored_url is in the published playlist. ČT sport Plus was re-probed in run 20261225T193328Z-3072 and restored to curated-channels.m3u and published; the lost-dead count drops by one. Dominant unverified reasons (TimeoutError, HTTP 403, HTTP 429) were retried in two deep-probe passes: working URLs were promoted or kept, and 12 lost channels got a working replacement candidate from the pre-gate pool. Links that only failed unverified probes were not dropped: they are transient reasons and stay under the scraper's grace window. Run 20261229T155049Z-3072 (2026-12-29): 9 new lost-station candidates were deep-probed; Adventure Earth, CinePride and COPS played and were restored to curated-channels.m3u and published; Fem, NRK 2, Sky Arte, TV Norge, Documentary+ and Barbie and Friends failed and were dropped. The 623 remaining lost stations from the six servers with the most dead links (epg.provider.plex.tv, jmp2.uk, www.youtube.com, youtu.be, tvsen6.aynaott.com, playlist.xtemus.com) had no untried candidate in the archive or source copies; each is recorded here as dropped with that reason. Unverified re-probe for run 20261229T155049Z-3072: all 5,168 jmp2.uk links and all 1,434 epg.provider.plex.tv links were deep-probed with retries. jmp2.uk: 172 working, 4,981 HTTP 429 (host throttling, Retry-After 10 after about five requests), 14 HTTP 403, 1 HTTP 401. epg.provider.plex.tv: 442 working, 285 HTTP 404, 706 HTTP 429, 1 HTTP 503 after two passes. HTTP 429 dominated both report rows and remains the dominant result; counts per host are in unverified_retry. No playlist entry was changed by the re-probe. The remaining 2,549 lost stations from the other sources in run 20261229T155049Z-3072 (iptv-org 1,795; aria-plus 191; free-tv 175; openstream 138; m3upt 68; BDIX-IPTV 66; tdtchannels 46; aria 26; doms9 16; nexonic-iptv 12; matthuisman-mjh 10; lg-channels 3; VIP-m3u-playlist, xtemus and israel-tv-plus 1 each) also had no untried candidate in the archive or source copies; each is recorded here as dropped with that reason. All 3,279 lost stations in the run 20261229T155049Z-3072 triage sheet now have a recorded decision. PBS Kids (pbskids|INTERNATIONAL) was restored from a working link found by the 20261229T155049Z-3072 unverified re-probe (https://jmp2.uk/stvp-NZBD800004YH); its decision is restored, so the ledger now has 19 restored and 3,307 dropped decisions. Follow-up on 2026-12-29: the 285 HTTP 404 links confirmed by the epg.provider.plex.tv re-probe (finished 2026-12-29T17:27:25Z) were recorded as offline entries in playlists/checks/quarantine.json. The triage sheet now counts them as confirmed dead from that active quarantine evidence: 200 stations lost their last link, 5 already had a dropped decision, and the other 195 are recorded here as dropped (the one untried candidate, Smurf TV's archive link, returned HTTP 403 (auth or geo-block)). The ledger holds 3,521 decisions (19 restored, 3,502 dropped). Follow-up on the remaining 706 epg.provider.plex.tv HTTP 429 links (finished 2026-12-29T18:33:25Z): 285 now play, 85 confirm dead (HTTP 404) and 336 still return HTTP 429 (plus 1 HTTP 503 from the earlier pass). Of the 285 working links, 138 were already in the published playlist, 120 belong to stations served by another published link, and 27 missing stations were restored to curated-channels.m3u and published. The 85 dead links were recorded in quarantine.json; 52 newly lost stations had no untried candidate and are recorded here as dropped. The ledger now holds 3,573 decisions (19 restored, 3,554 dropped). Smurf TV (smurftv|INTERNATIONAL) was restored on 2026-12-29 after its archive candidate (https://is.gd/V0cHd5?profile=GBBD1300001WA.m3u8) still returned HTTP 403 (Cloudflare challenge). The underlying Samsung TV Plus stream was confirmed at https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-ad1bm7cft13zz.m3u8?service_id=GBBD1300001WA (deep probe: hls, segment ok (65536 bytes)); it was added to curated-channels.m3u and published, and the ledger decision is restored. The ledger now holds 3,573 decisions (20 restored, 3,553 dropped).",
   "probe": "link_check.verify_link timeout=8/12s, retries=1/2, deep=True (HLS variant and media segment)",
-  "total_stations": 3763,
+  "total_stations": 3760,
   "restored": 21,
-  "dropped": 3742,
+  "dropped": 3739,
   "decisions": [
     {
       "key": "jalshamovies|INDIA",
@@ -53758,66 +53758,6 @@
       "decision_reason": "Dropped after deep re-probe: dns lookup failed; no same-channel replacement in the archive or source copies.",
       "restored_url": null,
       "last_triaged_run_id": "20261231T172522Z-3087"
-    },
-    {
-      "key": "tsn1|CANADA",
-      "name": "TSN 1",
-      "country": "Canada",
-      "source": "aria-plus",
-      "dead_reason": "HTTP 458",
-      "dead_url": "http://cdn98.com:80/play/live.php?mac=00%3A1A%3A79%3A10%3AA8%3AB5&stream=904216&extension=ts&play_token=zBlQXQfAjm",
-      "triage_run_id": "20270101T025939Z-3095",
-      "also_in_run_id": null,
-      "candidates": [
-        {
-          "url": "http://cdn98.com:80/play/live.php?mac=00:1A:79:10:A8:B5&stream=904216&extension=ts&play_token=zBlQXQfAjm",
-          "status": "unreachable",
-          "reason": "RemoteDisconnected"
-        }
-      ],
-      "decision": "dropped",
-      "decision_reason": "Dropped: candidate failed deep probe (RemoteDisconnected).",
-      "restored_url": null
-    },
-    {
-      "key": "tsn2|CANADA",
-      "name": "TSN 2",
-      "country": "Canada",
-      "source": "curated-channels",
-      "dead_reason": "HTTP 458",
-      "dead_url": "http://cdn98.com:80/play/live.php?mac=00%3A1A%3A79%3A10%3AA8%3AB5&stream=904215&extension=ts&play_token=gy7HJAWzS5",
-      "triage_run_id": "20270101T025939Z-3095",
-      "also_in_run_id": null,
-      "candidates": [
-        {
-          "url": "http://cdn98.com:80/play/live.php?mac=00:1A:79:10:A8:B5&stream=904215&extension=ts&play_token=gy7HJAWzS5",
-          "status": "unreachable",
-          "reason": "RemoteDisconnected"
-        }
-      ],
-      "decision": "dropped",
-      "decision_reason": "Dropped: candidate failed deep probe (RemoteDisconnected).",
-      "restored_url": null
-    },
-    {
-      "key": "tsn4|CANADA",
-      "name": "TSN 4",
-      "country": "Canada",
-      "source": "aria-plus",
-      "dead_reason": "HTTP 458",
-      "dead_url": "http://cdn98.com:80/play/live.php?mac=00%3A1A%3A79%3A10%3AA8%3AB5&stream=904213&extension=ts&play_token=OtLoL0OS6R",
-      "triage_run_id": "20270101T025939Z-3095",
-      "also_in_run_id": null,
-      "candidates": [
-        {
-          "url": "http://cdn98.com:80/play/live.php?mac=00:1A:79:10:A8:B5&stream=904213&extension=ts&play_token=OtLoL0OS6R",
-          "status": "unreachable",
-          "reason": "RemoteDisconnected"
-        }
-      ],
-      "decision": "dropped",
-      "decision_reason": "Dropped: candidate failed deep probe (RemoteDisconnected).",
-      "restored_url": null
     }
   ],
   "working": 0,

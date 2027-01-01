@@ -171,7 +171,7 @@ class WorkflowParsingTest(unittest.TestCase):
     def test_every_configured_cron_has_a_known_label(self):
         # Guards against drift between the workflows and SLOT_LABELS: both
         # scrape.yml and discover.yml ask the guard for their run label.
-        for workflow in ("scrape.yml", "discover.yml", "legacy-sunset.yml"):
+        for workflow in ("scrape.yml", "discover.yml", "legacy-sunset.yml", "link-check.yml"):
             for slot in guard.load_schedule(REPO / ".github" / "workflows" / workflow):
                 with self.subTest(workflow=workflow, cron=slot.cron):
                     self.assertIn(slot.cron, guard.SLOT_LABELS)
@@ -870,6 +870,237 @@ class CommandLineTest(unittest.TestCase):
             ])
         self.assertIn("no overdue slots", out)
         self.assertNotIn("would dispatch", out)
+
+
+class DeepCheckScheduleTest(unittest.TestCase):
+    """The nightly deep link/guide check is covered by the same guard."""
+
+    WORKFLOW = REPO / ".github" / "workflows" / "link-check.yml"
+
+    def test_schedule_exposes_one_nightly_deep_check_slot(self):
+        slots = guard.load_schedule(self.WORKFLOW)
+        self.assertEqual(len(slots), 1)
+        slot = slots[0]
+        self.assertEqual(slot.cron, "13 1 * * *")
+        self.assertEqual(slot.timezone, "America/New_York")
+        self.assertEqual(slot.label, "1:13 AM nightly deep check")
+        self.assertEqual(slot.run_type, "deep_check")
+        self.assertEqual(scraper.classify_run(slot.label), "deep_check")
+        self.assertEqual(scraper.classify_run("nightly deep link check"), "deep_check")
+        self.assertNotIn(0, slot.spec.minutes)
+        self.assertNotIn(15, slot.spec.minutes)
+        self.assertNotIn(30, slot.spec.minutes)
+        self.assertNotIn(45, slot.spec.minutes)
+
+    def test_workflow_accepts_deep_check_dispatch_and_records_run_history(self):
+        text = self.WORKFLOW.read_text(encoding="utf-8")
+        self.assertIn("repository_dispatch:", text)
+        self.assertIn("types: [deep-check-now]", text)
+        self.assertIn("github.event.client_payload.label", text)
+        self.assertIn("github.event.client_payload.scheduled_for", text)
+        self.assertIn('"run_type": "deep_check"', text)
+        self.assertIn("playlists/run-history.jsonl", text)
+        self.assertIn("github.run_id", text)
+        self.assertIn('"catch_up"', text)
+
+    def test_label_and_scheduled_for_commands_know_the_deep_check_slot(self):
+        with redirect_stdout(io.StringIO()) as out:
+            self.assertEqual(guard.main(["--workflow", str(self.WORKFLOW), "label-for",
+                                         "--cron", "13 1 * * *"]), 0)
+        self.assertEqual(out.getvalue().strip(), "1:13 AM nightly deep check")
+        with redirect_stdout(io.StringIO()) as out:
+            self.assertEqual(guard.main(["--workflow", str(self.WORKFLOW), "scheduled-for",
+                                         "--cron", "13 1 * * *"]), 0)
+        moment = guard.parse_iso(out.getvalue().strip())
+        self.assertIsNotNone(moment)
+        local = moment.astimezone(guard._timezone("America/New_York"))
+        self.assertEqual((local.hour, local.minute), (1, 13))
+
+
+class DeepCheckCoverageTest(unittest.TestCase):
+    WORKFLOW = REPO / ".github" / "workflows" / "link-check.yml"
+    # 2026-12-31 10:00 EST: the 2026-12-31 01:13 EST (06:13 UTC) slot is 3h47m old.
+    NOW = at("2026-12-31T15:00:00Z")
+
+    def deep_run(self, started: str, run_id: str = "deep-1", **extra) -> dict:
+        entry = {"run_id": run_id, "started_utc": started,
+                 "run_type": "deep_check", "label": "1:13 AM nightly deep check",
+                 "status": "success", "exit_code": 0, "checked": True}
+        entry.update(extra)
+        return entry
+
+    def states(self, runs, now=None, **kwargs):
+        return guard.evaluate(guard.load_schedule(self.WORKFLOW), runs,
+                              now or self.NOW, **kwargs)
+
+    def test_deep_slot_is_overdue_without_a_deep_check_run(self):
+        [slot] = self.states([])
+        self.assertEqual(slot.start_utc, at("2026-12-31T06:13:00Z"))
+        self.assertEqual(slot.state, "overdue")
+        self.assertEqual(slot.covered_by, "")
+
+    def test_a_late_but_successful_deep_check_covers_its_night(self):
+        # The 2026-12-25 run started 7h30m after its slot and still did the job;
+        # a deep check answers the slot it started after, up to the next daily
+        # slot.
+        runs = [self.deep_run("2026-12-31T13:43:23Z", run_id="deep-late")]
+        [slot] = self.states(runs)
+        self.assertEqual(slot.state, "covered")
+        self.assertEqual(slot.covered_by, "deep-late")
+        self.assertAlmostEqual(slot.delay_minutes, 450.4, places=1)
+
+    def test_a_fresh_scrape_run_does_not_cover_the_deep_check_slot(self):
+        # A shallow scrape within the scrape freshness window still did not
+        # probe HLS variants or media segments.
+        scrape = run_entry("2026-12-31T06:30:00Z", "regular_check", run_id="scrape-1")
+        [slot] = self.states([scrape])
+        self.assertEqual(slot.state, "overdue")
+
+    def test_a_failed_deep_check_run_does_not_cover_the_slot(self):
+        runs = [self.deep_run("2026-12-31T07:00:00Z", status="failed", exit_code=1)]
+        [slot] = self.states(runs)
+        self.assertEqual(slot.state, "overdue")
+
+    def test_a_deep_check_up_to_four_hours_before_the_next_slot_covers_it(self):
+        # A manual run just before the nightly slot is fresh enough for that
+        # night, so the guard does not dispatch a duplicate minutes later.
+        now = at("2027-01-01T06:20:00Z")
+        runs = [self.deep_run("2027-01-01T04:45:00Z", run_id="deep-manual")]
+        [slot] = self.states(runs, now=now)
+        self.assertEqual(slot.start_utc, at("2027-01-01T06:13:00Z"))
+        self.assertEqual(slot.state, "covered")
+
+    def test_a_deep_check_older_than_the_freshness_window_does_not_cover(self):
+        now = at("2027-01-01T06:20:00Z")
+        runs = [self.deep_run("2026-12-31T20:00:00Z", run_id="deep-stale")]
+        [slot] = self.states(runs, now=now)
+        self.assertEqual(slot.start_utc, at("2027-01-01T06:13:00Z"))
+        self.assertEqual(slot.state, "overdue")
+
+    def test_one_deep_check_cannot_cover_two_consecutive_nights(self):
+        # A run started 3h13m before the next midnight slot is fresh enough for
+        # that night, but the 20-hour late window must end before it starts so
+        # the same run cannot also answer the previous night.
+        run = self.deep_run("2027-01-02T03:00:00Z", run_id="deep-once")
+        [previous] = self.states([run], now=at("2027-01-02T03:30:00Z"))
+        self.assertEqual(previous.start_utc, at("2027-01-01T06:13:00Z"))
+        self.assertEqual(previous.state, "overdue")
+        [current] = self.states([run], now=at("2027-01-02T06:20:00Z"))
+        self.assertEqual(current.start_utc, at("2027-01-02T06:13:00Z"))
+        self.assertEqual(current.state, "covered")
+        self.assertEqual(current.covered_by, "deep-once")
+
+    def test_a_deep_check_catch_up_covers_its_named_slot(self):
+        late = self.deep_run("2027-01-01T05:00:00Z", catch_up=True,
+                             scheduled_for_utc="2026-12-31T06:13:00Z")
+        # With both windows shrunk to zero only the catch-up claim can cover it.
+        [slot] = self.states([late], deep_coverage_window_minutes=0,
+                             deep_freshness_minutes=0)
+        self.assertEqual(slot.state, "covered")
+        self.assertEqual(slot.covered_by, "deep-1")
+        late["catch_up"] = False
+        [slot] = self.states([late], deep_coverage_window_minutes=0,
+                             deep_freshness_minutes=0)
+        self.assertEqual(slot.state, "overdue")
+
+    def test_deep_check_dispatch_uses_the_deep_check_now_event(self):
+        with patch.object(guard, "gh_api") as api:
+            guard.dispatch_deep_check("owner/repo", "t0ken",
+                                      "1:13 AM nightly deep check (catch-up +22h 00m)",
+                                      "2026-12-31T06:13:00Z")
+        self.assertEqual(api.call_args.kwargs["method"], "POST")
+        payload = api.call_args.kwargs["payload"]
+        self.assertEqual(payload["event_type"], "deep-check-now")
+        self.assertTrue(payload["client_payload"]["catch_up"])
+        self.assertEqual(payload["client_payload"]["scheduled_for"],
+                         "2026-12-31T06:13:00Z")
+        self.assertIn("nightly deep check", payload["client_payload"]["label"])
+
+    def test_overdue_deep_slot_dispatches_deep_check_now(self):
+        slot = guard.Slot(cron="13 1 * * *", timezone="America/New_York",
+                          label="1:13 AM nightly deep check", run_type="deep_check",
+                          workflow="link-check.yml",
+                          start_utc=at("2026-12-31T06:13:00Z"),
+                          delay_minutes=300.0, state="overdue")
+        with tempfile.TemporaryDirectory() as temp:
+            history = Path(temp) / "run-history.jsonl"
+            history.write_text("", encoding="utf-8")
+            with patch.object(guard, "evaluate", return_value=[slot]), \
+                 patch.object(guard, "dispatch_deep_check") as dispatch_deep, \
+                 patch.object(guard, "dispatch_scrape") as dispatch_scrape, \
+                 redirect_stdout(io.StringIO()):
+                code = guard.main(["--workflow", str(self.WORKFLOW),
+                                   "--history", str(history),
+                                   "--repo", "owner/repo", "--token", "t0ken",
+                                   "--no-api", "check"])
+        self.assertEqual(code, 0)
+        dispatch_deep.assert_called_once()
+        dispatch_scrape.assert_not_called()
+        _repo, _token, label, scheduled_for = dispatch_deep.call_args.args
+        self.assertEqual(label, "1:13 AM nightly deep check (catch-up +5h 00m)")
+        self.assertEqual(scheduled_for, "2026-12-31T06:13:00Z")
+
+    def test_check_reports_the_deep_slot_covered_after_a_run(self):
+        now = dt.datetime.now(UTC)
+        started = now.isoformat(timespec="seconds").replace("+00:00", "Z")
+        runs = [self.deep_run(started, run_id="deep-today")]
+        with tempfile.TemporaryDirectory() as temp:
+            history = Path(temp) / "run-history.jsonl"
+            history.write_text(json.dumps(runs[0]) + "\n", encoding="utf-8")
+            buffer = io.StringIO()
+            with redirect_stdout(buffer):
+                # Shared options after the sub-command are accepted too.
+                code = guard.main(["--workflow", str(self.WORKFLOW),
+                                   "--history", str(history),
+                                   "check", "--dry-run", "--no-api"])
+        self.assertEqual(code, 0)
+        output = buffer.getvalue()
+        self.assertIn("1:13 AM nightly deep check", output)
+        self.assertIn("state=covered", output)
+        self.assertNotIn("would dispatch catch-up deep check", output)
+
+    def test_check_dry_run_covers_both_schedules_by_default(self):
+        with tempfile.TemporaryDirectory() as temp:
+            history = Path(temp) / "run-history.jsonl"
+            summary = Path(temp) / "summary.md"
+            buffer = io.StringIO()
+            with redirect_stdout(buffer):
+                code = guard.main(["--history", str(history),
+                                   "--summary-file", str(summary),
+                                   "check", "--dry-run", "--no-api"])
+            markdown = summary.read_text(encoding="utf-8")
+        self.assertEqual(code, 0)
+        output = buffer.getvalue()
+        self.assertIn("3:07 AM daily scrape", output)
+        self.assertIn("1:13 AM nightly deep check", output)
+        self.assertIn("**Deep-check workflow:**", markdown)
+        self.assertIn("`13 1 * * *`", markdown)
+
+    def test_single_workflow_report_does_not_print_the_unselected_scrape_line(self):
+        with tempfile.TemporaryDirectory() as temp:
+            history = Path(temp) / "run-history.jsonl"
+            buffer = io.StringIO()
+            with redirect_stdout(buffer):
+                code = guard.main(["--workflow", str(self.WORKFLOW),
+                                   "--history", str(history), "report"])
+        self.assertEqual(code, 0)
+        output = buffer.getvalue()
+        self.assertNotIn("**Scrape workflow:**", output)
+        self.assertIn("**Deep-check workflow:**", output)
+
+    def test_deep_check_busy_check_queries_the_link_check_workflow(self):
+        with patch.object(guard, "scrape_is_busy",
+                          return_value=(False, "idle")) as busy:
+            self.assertEqual(guard.deep_check_is_busy("owner/repo", "t0ken"),
+                             (False, "idle"))
+        self.assertEqual(busy.call_args.kwargs["workflow"], "link-check.yml")
+        self.assertEqual(busy.call_args.kwargs["cooldown_minutes"],
+                         guard.DEEP_CHECK_COOLDOWN_MINUTES)
+
+    def test_deep_check_catch_up_label_stays_under_80_characters(self):
+        label = "1:13 AM nightly deep check (catch-up +22h 59m)"
+        self.assertEqual(scraper.classify_run(label), "deep_check")
+        self.assertLessEqual(len(label), 80)
 
 
 if __name__ == "__main__":

@@ -2201,7 +2201,7 @@ window.SITE_DATA = {
    "count": 2,
    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/San_Marino.m3u",
    "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/San_Marino.xml",
-   "epg_present": true
+   "epg_present": false
   },
   {
    "slug": "Bermuda",
@@ -2211,7 +2211,7 @@ window.SITE_DATA = {
    "count": 1,
    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Bermuda.m3u",
    "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Bermuda.xml",
-   "epg_present": true
+   "epg_present": false
   },
   {
    "slug": "Latin_America",
@@ -2241,7 +2241,7 @@ window.SITE_DATA = {
    "count": 1,
    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Mauritania.m3u",
    "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Mauritania.xml",
-   "epg_present": true
+   "epg_present": false
   },
   {
    "slug": "Vatican_City",
@@ -3984,6 +3984,19 @@ window.SITE_DATA = {
   }
  ],
  "changelog": [
+  {
+   "id": "2027-01-01",
+   "date": "2027-01-01",
+   "title": "Version 1.1.53: Deep-check catch-up guard",
+   "body_md": "- **Deep link check.** `link-check.yml` runs on the `playlists/logs/run-deep-check.txt` push switch and on `workflow_dispatch`, and writes a `deep_check` entry to `playlists/run-history.jsonl`.\n- **Schedule guard.** `schedule-guard.yml` and `scripts/schedule_guard.py` catch up on late or dropped deep checks.\n- **Country playlists.** Lone-spare category folds applied to Australia, Canada, Kuwait, Romania and Spain (`scripts/fold_published_singletons.py --check` passes).\n- **PR 269 carried forward.** Workflow, script and test changes from PR 269 are on this branch; its generated churn is not.\n- **Release plumbing.** VERSION 1.1.52 → 1.1.53 (`versionCode 101530000`); `release-notes-1.1.53.md` added; Android, macOS and iOS version surfaces regenerated from VERSION.",
+   "bullets": [
+    "**Deep link check.** `link-check.yml` runs on the `playlists/logs/run-deep-check.txt` push switch and on `workflow_dispatch`, and writes a `deep_check` entry to `playlists/run-history.jsonl`.",
+    "**Schedule guard.** `schedule-guard.yml` and `scripts/schedule_guard.py` catch up on late or dropped deep checks.",
+    "**Country playlists.** Lone-spare category folds applied to Australia, Canada, Kuwait, Romania and Spain (`scripts/fold_published_singletons.py --check` passes).",
+    "**PR 269 carried forward.** Workflow, script and test changes from PR 269 are on this branch; its generated churn is not.",
+    "**Release plumbing.** VERSION 1.1.52 → 1.1.53 (`versionCode 101530000`); `release-notes-1.1.53.md` added; Android, macOS and iOS version surfaces regenerated from VERSION."
+   ]
+  },
   {
    "id": "2027-01-01",
    "date": "2027-01-01",
