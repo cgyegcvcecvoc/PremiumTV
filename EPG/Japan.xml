@@ -31,9 +31,20 @@
   <channel id="nx-gaki-no-tsukai-english-subs.jp">
     <display-name>Gaki no Tsukai (English Subs)</display-name>
   </channel>
+  <channel id="nx-jojg-dtv.jp">
+    <display-name>JOJG-DTV</display-name>
+  </channel>
   <channel id="rch_115">
     <display-name>MBSニュース</display-name>
     <icon src="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/106_mbs.png" />
+  </channel>
+  <channel id="NHKGeneralTV.jp@JOJGDTV">
+    <display-name>NHK General TV JOJG-DTV (1080i)</display-name>
+    <icon src="https://i.imgur.com/fAZ2BEZ.png" />
+  </channel>
+  <channel id="SakuranboTV.jp@JOCYDTV">
+    <display-name>Sakuranbo TV (1080i)</display-name>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/a/a8/SAY_logo_1997.svg" />
   </channel>
   <channel id="TVAsahi.jp@JOEXDTV">
     <display-name>TV Asahi [Not 24/7]</display-name>
@@ -46,31 +57,39 @@
     <display-name>365919</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/TV_Tokyo_%28Japanese%29_2023.svg/960px-TV_Tokyo_%28Japanese%29_2023.svg.png" />
   </channel>
+  <channel id="TVUYamagata.jp@JOWIDTV">
+    <display-name>TV-U Yamagata (1080i)</display-name>
+    <icon src="https://i.imgur.com/9yZe76d.png" />
+  </channel>
+  <channel id="YTSYamagataTV.jp@JOYIDTV">
+    <display-name>YTS Yamagata TV (1080i)</display-name>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/e/ec/YTS2024.svg" />
+  </channel>
   <channel id="rch_47">
     <display-name>日テレNEWS</display-name>
     <icon src="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/104_ntvnews.png" />
   </channel>
   <channel id="NHKWorldJapan.jp@SD">
-    <display-name>NHK World-Japan</display-name>
+    <display-name>NHK World-Japan (1080p)</display-name>
     <display-name>NHK World-Japan (Backup 1)</display-name>
     <display-name>NHK World-Japan (Backup 2)</display-name>
-    <display-name>NHK World-Japan (1080p)</display-name>
     <display-name>NHK World-Japan (Backup 3)</display-name>
     <display-name>NHK World-Japan (Backup 4)</display-name>
     <icon src="https://jiotvimages.cdn.jio.com/dare_images/images/NHK_World_Japan.png" />
   </channel>
   <channel id="NHKWorldJapan.jp@HD">
+    <display-name>NHK World-Japan HD (יפן)</display-name>
     <display-name>NHK World-Japan HD (720p)</display-name>
     <display-name>NHK World-Japan HD (Backup 1)</display-name>
     <icon src="https://jiotvimages.cdn.jio.com/dare_images/images/NHK_World_Japan.png" />
   </channel>
   <channel id="NHKWorldPremium.jp@SD">
+    <display-name>NHK World Premium (720p)</display-name>
     <display-name>NHK World Premium</display-name>
     <display-name>3929</display-name>
     <display-name>369634</display-name>
     <display-name>369722</display-name>
     <display-name>410422</display-name>
-    <display-name>524156</display-name>
     <icon src="https://epg.pw/media/images/epg/2024/06/09/20240609104218780600_64.png" />
   </channel>
   <channel id="CGNTVJapan.jp@SD">
@@ -81,6 +100,14 @@
     <display-name>Weathernews (720p)</display-name>
     <icon src="https://i.imgur.com/A8uRSTS.png" />
   </channel>
+  <programme start="20270101090000 +0000" stop="20270101100000 +0000" channel="GSTV.jp@SD">
+    <title>麗しの宝石ショッピングConnect</title>
+    <desc>お気に入りのジュエリー見つかりました？お得なジュエリーをまだまだ紹介しますよ、お見逃しなく。</desc>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
   <programme start="20270101100000 +0000" stop="20270101110000 +0000" channel="GSTV.jp@SD">
     <title>麗しの宝石ショッピングConnect</title>
     <desc>お気に入りのジュエリー見つかりました？お得なジュエリーをまだまだ紹介しますよ、お見逃しなく。</desc>
@@ -481,10 +508,10 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20270103160000 +0000" stop="20270103170000 +0000" channel="GSTV.jp@SD">
-    <title>新春初売りフェアSP</title>
-    <desc>ジェムショッピング</desc>
-    <date>20270103</date>
+  <programme start="20270101090000 +0000" stop="20270101100000 +0000" channel="QVC.jp@SD">
+    <title>Give Re-Collection アパレルカジュアル</title>
+    <desc>QVCで活躍するモデルたちがプロデュース。大人女子が喜ぶアイテムが続々登場！番組でのファッションコーディネートのアドバイスも見逃せません。</desc>
+    <date>20270101</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
@@ -916,14 +943,6 @@
   <programme start="20270103150000 +0000" stop="20270103160000 +0000" channel="QVC.jp@SD">
     <title>大橋タカコの美人バランスメイク</title>
     <desc>“美のカリスマ伝道師”大橋タカコさんのメイクテクニックを大公開！ご本人プロデュースのコスメもお見逃しなく。</desc>
-    <date>20270103</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270103160000 +0000" stop="20270103170000 +0000" channel="QVC.jp@SD">
-    <title>ディズニー ミッキー＆ミニー 新春干支純金メダル</title>
-    <desc>コインペンダンヘッドやチェーンネックレスなど、純金を使用したジュエリーをご紹介します。</desc>
     <date>20270103</date>
     <audio>
       <stereo>stereo</stereo>

@@ -2,6 +2,9 @@
 <tv generator-info-name="PremiumTV epg_build.py" generator-info-url="https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Vietnam.xml">
   <channel id="DongNaiTV2.vn@SD">
     <display-name>Dong Nai TV 2 (720p)</display-name>
+    <display-name>Đồng Nai 2</display-name>
+    <display-name>575754</display-name>
+    <display-name>Đồng Nai 2 (576p) [Not 24/7]</display-name>
     <icon src="https://i.imgur.com/tNKPSkO.png" />
   </channel>
   <channel id="ONSportsPlus.vn@SD">
@@ -75,6 +78,26 @@
     <display-name>Ha Giang TV (720p)</display-name>
     <icon src="https://i.imgur.com/zXqjjUf.png" />
   </channel>
+  <channel id="premiumtv.vietnam.htv1">
+    <display-name>HTV1</display-name>
+    <display-name>HTV1 HD</display-name>
+    <display-name>575833</display-name>
+  </channel>
+  <channel id="premiumtv.vietnam.htv2">
+    <display-name>HTV2</display-name>
+    <display-name>HTV2 HD</display-name>
+    <display-name>575867</display-name>
+  </channel>
+  <channel id="premiumtv.vietnam.htv3">
+    <display-name>HTV3</display-name>
+    <display-name>HTV3 HD</display-name>
+    <display-name>592950</display-name>
+  </channel>
+  <channel id="premiumtv.vietnam.htv7">
+    <display-name>HTV7</display-name>
+    <display-name>HTV7 HD</display-name>
+    <display-name>575855</display-name>
+  </channel>
   <channel id="LangSonTV.vn@SD">
     <display-name>Lang Son TV (720p) [Geo-blocked]</display-name>
     <icon src="https://i.imgur.com/Sj7EjYT.png" />
@@ -87,6 +110,11 @@
     <display-name>Nghe An TV (1080p)</display-name>
     <display-name>Nghe An TV (Backup 1)</display-name>
     <icon src="https://i.imgur.com/d9YEEwC.png" />
+  </channel>
+  <channel id="QPVN.vn@HD">
+    <display-name>QPVN</display-name>
+    <display-name>QPVN (HD)</display-name>
+    <display-name>575748</display-name>
   </channel>
   <channel id="QuangNgaiTV.vn@SD">
     <display-name>Quang Ngai TV (1080p)</display-name>
@@ -180,6 +208,12 @@
     <display-name>Thai Nguyen TV (720p)</display-name>
     <icon src="https://thainguyentv.vn/modules/frontend/themes/ptthtn/images/logo.png" />
   </channel>
+  <channel id="premiumtv.vietnam.thvl3">
+    <display-name>THVL3</display-name>
+  </channel>
+  <channel id="premiumtv.vietnam.thvl4">
+    <display-name>THVL4</display-name>
+  </channel>
   <channel id="TienGiangTV.vn@SD">
     <display-name>Tien Giang TV (540p)</display-name>
     <icon src="https://i.imgur.com/yonKxgZ.png" />
@@ -192,6 +226,14 @@
     <display-name>Vietnam Today</display-name>
     <display-name>575798</display-name>
     <icon src="https://i.imgur.com/xW9rY7s.png" />
+  </channel>
+  <channel id="BacNinhTV.vn@SD">
+    <display-name>Bac Ninh TV (720p)</display-name>
+  </channel>
+  <channel id="CaoBangTV.vn@SD">
+    <display-name>Cao Bang TV (720p)</display-name>
+    <display-name>Cao Bang TV (Backup 1)</display-name>
+    <icon src="https://i.imgur.com/dGonewm.png" />
   </channel>
   <channel id="DongThapTV.vn@SD">
     <display-name>Dong Thap TV (720p)</display-name>
@@ -209,6 +251,13 @@
   </channel>
   <channel id="KienGiangTV1.vn@SD">
     <display-name>KienGiangTV1 (1080p) [Geo-blocked]</display-name>
+  </channel>
+  <channel id="DongNaiTV1.vn@SD">
+    <display-name>Dong Nai TV 1 (720p)</display-name>
+    <display-name>Đồng Nai 1 HD</display-name>
+    <display-name>575864</display-name>
+    <display-name>Đồng Nai 1 (360p) [Not 24/7]</display-name>
+    <icon src="https://i.imgur.com/oQyioVa.png" />
   </channel>
   <channel id="SCTV2.vn@SD">
     <display-name>SCTV2 SD (720p)</display-name>
@@ -276,10 +325,90 @@
     <display-name>575789</display-name>
     <icon src="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/VTVCab8%20-%20ON%20BiBi.png" />
   </channel>
-  <channel id="DongNaiTV1.vn@SD">
-    <display-name>Dong Nai TV 1 (720p)</display-name>
-    <icon src="https://i.imgur.com/oQyioVa.png" />
-  </channel>
+  <programme start="20270101090000 +0000" stop="20270101094500 +0000" channel="DongNaiTV2.vn@SD">
+    <title>Tiếp sóng trực tiếp VTV</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101094500 +0000" stop="20270101100000 +0000" channel="DongNaiTV2.vn@SD">
+    <title>Du lịch Đồng Nai</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101100000 +0000" stop="20270101103000 +0000" channel="DongNaiTV2.vn@SD">
+    <title>Thời sự tối</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101103000 +0000" stop="20270101104000 +0000" channel="DongNaiTV2.vn@SD">
+    <title>Thế giới chuyển động</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101104000 +0000" stop="20270101104500 +0000" channel="DongNaiTV2.vn@SD">
+    <title>Bản tin thể thao tối</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101104500 +0000" stop="20270101110000 +0000" channel="DongNaiTV2.vn@SD">
+    <title>CĐ</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101110000 +0000" stop="20270101112000 +0000" channel="DongNaiTV2.vn@SD">
+    <title>Phim truyện: Bác Ba Phi phiêu lưu ký - Tập 49</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101112000 +0000" stop="20270101115000 +0000" channel="DongNaiTV2.vn@SD">
+    <title>Phim truyện: Hạt giống tâm hồn - Tập 48</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101115000 +0000" stop="20270101122000 +0000" channel="DongNaiTV2.vn@SD">
+    <title>Phim tài liệu</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101122000 +0000" stop="20270101124000 +0000" channel="DongNaiTV2.vn@SD">
+    <title>Thế giới động vật</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101124000 +0000" stop="20270102000000 +0000" channel="DongNaiTV2.vn@SD">
+    <title>Bản tin tiếng Anh + Hoa</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101091500 +0000" stop="20270101100000 +0000" channel="ONSportsPlus.vn@SD">
+    <title>Phim Truyện: Cây Trầu Không - Tập 01</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
   <programme start="20270101100000 +0000" stop="20270101101500 +0000" channel="ONSportsPlus.vn@SD">
     <title>Bản Tin Thể Thao Việt Nam 20H Live</title>
     <date>20270101</date>
@@ -338,6 +467,13 @@
   </programme>
   <programme start="20270101124500 +0000" stop="20270102000000 +0000" channel="ONSportsPlus.vn@SD">
     <title>Bản Tin Thể Thao Việt Nam 20H</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101091500 +0000" stop="20270101100000 +0000" channel="ONSports.vn@HD">
+    <title>Phim Truyện: Cây Trầu Không - Tập 01</title>
     <date>20270101</date>
     <audio>
       <stereo>stereo</stereo>
@@ -646,9 +782,19 @@
     <title>Road To Champ 14-26 - Hành Trình Khẳng Định Ngôi Vị - Số 1 Làng Võ Mã: Cbb - Phân Loại: T18</title>
     <desc>Road To Champ 14-26 - Hành Trình Khẳng Định Ngôi Vị - Số 1 Làng Võ Mã: Cbb - Phân Loại: T18.</desc>
   </programme>
-  <programme start="20270103154500 +0000" stop="20270103160000 +0000" channel="ONSports.vn@HD">
-    <title>Bản Tin Thể Thao Việt Nam 20H</title>
-    <desc>Bản Tin Thể Thao Việt Nam 20H.</desc>
+  <programme start="20270101093000 +0000" stop="20270101094000 +0000" channel="AnGiangTV1.vn@SD">
+    <title>Câu chuyện cảnh giác: Cảnh giác không bao giờ thừa</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101094000 +0000" stop="20270101095000 +0000" channel="AnGiangTV1.vn@SD">
+    <title>Thông báo - Quảng cáo</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
   <programme start="20270101095000 +0000" stop="20270101100500 +0000" channel="AnGiangTV1.vn@SD">
     <title>Chuyên mục: ATV tiếp bước đến trường pl</title>
@@ -706,6 +852,27 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
+  <programme start="20270101090000 +0000" stop="20270101094300 +0000" channel="DakLakTV.vn@SD">
+    <title>Tiếp sóng Thời sự VTV1</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101094300 +0000" stop="20270101094500 +0000" channel="DakLakTV.vn@SD">
+    <title>DRT giới thiệu chương trình tiếp theo</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101094500 +0000" stop="20270101100000 +0000" channel="DakLakTV.vn@SD">
+    <title>24 H cùng DRT</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
   <programme start="20270101100000 +0000" stop="20270101101500 +0000" channel="DakLakTV.vn@SD">
     <title>Sức sống nông thôn mới : Hỗ trợ để hộ nghèo an cư</title>
     <date>20270101</date>
@@ -741,6 +908,279 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
+  <programme start="20270101092500 +0000" stop="20270101094300 +0000" channel="premiumtv.vietnam.htv1">
+    <title>Du lịch và cuộc sống</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101094300 +0000" stop="20270101100000 +0000" channel="premiumtv.vietnam.htv1">
+    <title>Hỏi bác sĩ chuyên khoa</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101100000 +0000" stop="20270101104000 +0000" channel="premiumtv.vietnam.htv1">
+    <title>Chương trình ca nhạc</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101104000 +0000" stop="20270101113000 +0000" channel="premiumtv.vietnam.htv1">
+    <title>Gõ cửa nhà sao</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101113000 +0000" stop="20270101120000 +0000" channel="premiumtv.vietnam.htv1">
+    <title>Thời sự HTV9</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101120000 +0000" stop="20270101123000 +0000" channel="premiumtv.vietnam.htv1">
+    <title>Phóng sự tài liệu</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101123000 +0000" stop="20270101130000 +0000" channel="premiumtv.vietnam.htv1">
+    <title>Chương trình 60 giây</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101130000 +0000" stop="20270101131500 +0000" channel="premiumtv.vietnam.htv1">
+    <title>Thế giới 24G</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101131500 +0000" stop="20270101133000 +0000" channel="premiumtv.vietnam.htv1">
+    <title>Thông tin công cộng</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101133000 +0000" stop="20270102000000 +0000" channel="premiumtv.vietnam.htv1">
+    <title>La cà phố</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101090000 +0000" stop="20270101100000 +0000" channel="premiumtv.vietnam.htv2">
+    <title>Tử dạ quy - Tập 18</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101100000 +0000" stop="20270101110000 +0000" channel="premiumtv.vietnam.htv2">
+    <title>Kẻ phản bội thân mật - Tập 8</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101110000 +0000" stop="20270101120000 +0000" channel="premiumtv.vietnam.htv2">
+    <title>Giữa cơn bão tuyết - Tập 4</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101120000 +0000" stop="20270101130000 +0000" channel="premiumtv.vietnam.htv2">
+    <title>Vân Tương truyện - Tập 2</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101130000 +0000" stop="20270102000000 +0000" channel="premiumtv.vietnam.htv2">
+    <title>Kiến tạo nhịp cầu - Mùa 11 - Tập 10</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101091000 +0000" stop="20270101093500 +0000" channel="premiumtv.vietnam.htv3">
+    <title>Những hộp quà xinh</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101093500 +0000" stop="20270101100000 +0000" channel="premiumtv.vietnam.htv3">
+    <title>Hô biến</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101100000 +0000" stop="20270101104500 +0000" channel="premiumtv.vietnam.htv3">
+    <title>Phim 2</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101104500 +0000" stop="20270101111500 +0000" channel="premiumtv.vietnam.htv3">
+    <title>Phim 3</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101111500 +0000" stop="20270101113000 +0000" channel="premiumtv.vietnam.htv3">
+    <title>Kết nối số</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101113000 +0000" stop="20270101121000 +0000" channel="premiumtv.vietnam.htv3">
+    <title>Vì chất lượng cuộc sống</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101121000 +0000" stop="20270101123000 +0000" channel="premiumtv.vietnam.htv3">
+    <title>Đi để khỏe</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101123000 +0000" stop="20270101124500 +0000" channel="premiumtv.vietnam.htv3">
+    <title>Góc nhỏ kỳ diệu</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101124500 +0000" stop="20270102000000 +0000" channel="premiumtv.vietnam.htv3">
+    <title>Chuyện 4 mùa</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101093000 +0000" stop="20270101100000 +0000" channel="premiumtv.vietnam.htv7">
+    <title>Phim truyện Hàn Quốc: Cuộc hôn nhân thứ ba - Tập 79</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101100000 +0000" stop="20270101103000 +0000" channel="premiumtv.vietnam.htv7">
+    <title>Ai đúng ai sai?</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101103000 +0000" stop="20270101110000 +0000" channel="premiumtv.vietnam.htv7">
+    <title>Ảo thuật sắc đẹp</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101110000 +0000" stop="20270101120600 +0000" channel="premiumtv.vietnam.htv7">
+    <title>Giải mã Gen Alpha</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101120600 +0000" stop="20270102000000 +0000" channel="premiumtv.vietnam.htv7">
+    <title>Các nước bắn pháo hoa mừng năm mới 2027</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101090000 +0000" stop="20270101094500 +0000" channel="QPVN.vn@HD">
+    <title>Thời sự</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101094500 +0000" stop="20270101095000 +0000" channel="QPVN.vn@HD">
+    <title>Dự báo thời tiết</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101095000 +0000" stop="20270101100000 +0000" channel="QPVN.vn@HD">
+    <title>Câu chuyện thể thao</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101100000 +0000" stop="20270101103500 +0000" channel="QPVN.vn@HD">
+    <title>Thời sự quốc phòng</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101103500 +0000" stop="20270101113500 +0000" channel="QPVN.vn@HD">
+    <title>Xây dựng tiềm lực quốc phòng: Tiềm lực quốc phòng nhìn từ tăng trưởng 2 con số</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101113500 +0000" stop="20270101120500 +0000" channel="QPVN.vn@HD">
+    <title>Phim tài liệu: Tự chủ - Hiện đại - Giữ vững hòa bình</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101120500 +0000" stop="20270101124500 +0000" channel="QPVN.vn@HD">
+    <title>Bản tin Radar 360</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101124500 +0000" stop="20270101130000 +0000" channel="QPVN.vn@HD">
+    <title>Hương vị Việt Nam: Khám phá Bảo tàng Y học cổ truyền Việt Nam</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101130000 +0000" stop="20270102000000 +0000" channel="QPVN.vn@HD">
+    <title>Vươn xa Việt Nam: Số 233 - TT - Việt Nam nhân ái</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101090000 +0000" stop="20270101100000 +0000" channel="SCTV11.vn@SD">
+    <title>Phim truyện: Tình yêu bất diệt - Tập 26</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
   <programme start="20270101100000 +0000" stop="20270101104500 +0000" channel="SCTV11.vn@SD">
     <title>Phim truyện: Quá khứ tình thù - Tập 13</title>
     <date>20270101</date>
@@ -764,6 +1204,20 @@
   </programme>
   <programme start="20270101120000 +0000" stop="20270102000000 +0000" channel="SCTV11.vn@SD">
     <title>Phim truyện: Gạo nếp gạo tẻ - Tập 66</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101093000 +0000" stop="20270101095000 +0000" channel="SCTV12.vn@SD">
+    <title>CHÙA MINH THÀNH: KIẾN TRÚC LẠ TRONG LÒNG PHỐ NÚI</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101095000 +0000" stop="20270101100000 +0000" channel="SCTV12.vn@SD">
+    <title>TOUR DE VIETNAM SỐ 121: CẢNH SẮC ĐẦM LONG - BẰNG TẠ</title>
     <date>20270101</date>
     <audio>
       <stereo>stereo</stereo>
@@ -811,6 +1265,13 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
+  <programme start="20270101090000 +0000" stop="20270101100000 +0000" channel="SCTV13.vn@SD">
+    <title>Phim truyện: Trên cả tình thân - Tập 15</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
   <programme start="20270101100000 +0000" stop="20270101110000 +0000" channel="SCTV13.vn@SD">
     <title>Phim truyện: Thiếu niên ca hành - Tập 36</title>
     <date>20270101</date>
@@ -827,6 +1288,13 @@
   </programme>
   <programme start="20270101120000 +0000" stop="20270102000000 +0000" channel="SCTV13.vn@SD">
     <title>Phim truyện: Lời nguyền lúc 0 giờ - Tập 10</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101084500 +0000" stop="20270101094500 +0000" channel="SCTV14.vn@SD">
+    <title>Hoa sơn trà - Tập 8</title>
     <date>20270101</date>
     <audio>
       <stereo>stereo</stereo>
@@ -881,6 +1349,13 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
+  <programme start="20270101093000 +0000" stop="20270101100000 +0000" channel="SCTV18.vn@SD">
+    <title>Nhân tài Đại Việt P1: Tập 219-220-221-222</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
   <programme start="20270101100000 +0000" stop="20270101110000 +0000" channel="SCTV18.vn@SD">
     <title>Phim TQ: Thừa Hoan Ký - Tập 8</title>
     <date>20270101</date>
@@ -930,6 +1405,13 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
+  <programme start="20270101093000 +0000" stop="20270101100000 +0000" channel="SCTV19.vn@SD">
+    <title>Phim truyện: Tiểu thư vào bếp - Tập 9</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
   <programme start="20270101100000 +0000" stop="20270101103000 +0000" channel="SCTV19.vn@SD">
     <title>Khoa giáo: Nhân tài Đại Việt P2 - Tập 157, 158</title>
     <date>20270101</date>
@@ -974,6 +1456,13 @@
   </programme>
   <programme start="20270101130000 +0000" stop="20270102000000 +0000" channel="SCTV19.vn@SD">
     <title>Giải trí: Khoa học cùng Brain Café - Tập 52</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101093000 +0000" stop="20270101100000 +0000" channel="SCTV3.vn@SD">
+    <title>Nhân tài Đại Việt P1 - Tập 801, 802, 803, 804</title>
     <date>20270101</date>
     <audio>
       <stereo>stereo</stereo>
@@ -1049,6 +1538,13 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
+  <programme start="20270101091000 +0000" stop="20270101093500 +0000" channel="SCTV4.vn@SD">
+    <title>Gia đình vô địch - Tập 46</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
   <programme start="20270101093500 +0000" stop="20270101100500 +0000" channel="SCTV4.vn@SD">
     <title>Má ơi tỉnh mộng - Tập 09</title>
     <date>20270101</date>
@@ -1072,6 +1568,13 @@
   </programme>
   <programme start="20270101120000 +0000" stop="20270102000000 +0000" channel="SCTV4.vn@SD">
     <title>Phim truyện: Ngọc Lâu Xuân - Tập 41</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101090000 +0000" stop="20270101100000 +0000" channel="SCTV6.vn@SD">
+    <title>Phim truyện: Mê cung bí ẩn - Tập 20</title>
     <date>20270101</date>
     <audio>
       <stereo>stereo</stereo>
@@ -1337,6 +1840,13 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
+  <programme start="20270101090000 +0000" stop="20270101094500 +0000" channel="GiaLaiTV.vn@SD">
+    <title>Tiếp sóng chương trình thời sự Đài Truyền hình Việt Nam</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
   <programme start="20270101094500 +0000" stop="20270101102500 +0000" channel="GiaLaiTV.vn@SD">
     <title>Thời sự GTV</title>
     <date>20270101</date>
@@ -1358,6 +1868,111 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
+  <programme start="20270101092500 +0000" stop="20270101095000 +0000" channel="DongNaiTV1.vn@SD">
+    <title>Phim Việt của mọi nhà: Hạt giống tâm hồn - Tập 48</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101095000 +0000" stop="20270101100500 +0000" channel="DongNaiTV1.vn@SD">
+    <title>Nông thôn mới</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101100500 +0000" stop="20270101101000 +0000" channel="DongNaiTV1.vn@SD">
+    <title>Bản tin thời tiết</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101101000 +0000" stop="20270101105500 +0000" channel="DongNaiTV1.vn@SD">
+    <title>Phim truyện: Thiên thần may mắn - Tập 8</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101105500 +0000" stop="20270101110000 +0000" channel="DongNaiTV1.vn@SD">
+    <title>Thông báo - Quảng cáo</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101110000 +0000" stop="20270101113000 +0000" channel="DongNaiTV1.vn@SD">
+    <title>Truyền hình Quân khu 7</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101113000 +0000" stop="20270101114000 +0000" channel="DongNaiTV1.vn@SD">
+    <title>Sắc màu văn hóa</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101114000 +0000" stop="20270101120000 +0000" channel="DongNaiTV1.vn@SD">
+    <title>Du lịch Đồng Nai</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101120000 +0000" stop="20270101121000 +0000" channel="DongNaiTV1.vn@SD">
+    <title>Thời sự - Việt Nam trong ngày</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101121000 +0000" stop="20270101121700 +0000" channel="DongNaiTV1.vn@SD">
+    <title>Bản tin tiếng Anh</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101121700 +0000" stop="20270101122400 +0000" channel="DongNaiTV1.vn@SD">
+    <title>Bản tin tiếng Hoa</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101122400 +0000" stop="20270101123100 +0000" channel="DongNaiTV1.vn@SD">
+    <title>Bản tin tiếng Nhật</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101123100 +0000" stop="20270101124000 +0000" channel="DongNaiTV1.vn@SD">
+    <title>Bản tin tiếng Hàn</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101124000 +0000" stop="20270102000000 +0000" channel="DongNaiTV1.vn@SD">
+    <title>Phim truyện: Mưa đầu mùa - Tập 30 hết</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101090000 +0000" stop="20270101100000 +0000" channel="SCTV2.vn@SD">
+    <title>Tòa án tình yêu - Tập 17</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
   <programme start="20270101100000 +0000" stop="20270101110000 +0000" channel="SCTV2.vn@SD">
     <title>Hẹn hò với gia sư - Tập 9</title>
     <date>20270101</date>
@@ -1374,6 +1989,27 @@
   </programme>
   <programme start="20270101120000 +0000" stop="20270102000000 +0000" channel="SCTV2.vn@SD">
     <title>Trái tim kiếm sỹ - Tập 6</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101090000 +0000" stop="20270101094000 +0000" channel="VTV1.vn@HD">
+    <title>Thời sự</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101094000 +0000" stop="20270101095500 +0000" channel="VTV1.vn@HD">
+    <title>Thời tiết - Thể thao 24/7</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101095500 +0000" stop="20270101100000 +0000" channel="VTV1.vn@HD">
+    <title>Thật - Giả kiểm chứng</title>
     <date>20270101</date>
     <audio>
       <stereo>stereo</stereo>
@@ -1752,9 +2388,19 @@
     <title>Tổ quốc trong tim</title>
     <desc>Tổ quốc trong tim.</desc>
   </programme>
-  <programme start="20270103160000 +0000" stop="20270103164500 +0000" channel="VTV1.vn@HD">
-    <title>Giai điệu kết nối</title>
-    <desc>Giai điệu kết nối.</desc>
+  <programme start="20270101093000 +0000" stop="20270101095500 +0000" channel="VTV4.vn@HD">
+    <title>Ký sự đường biên: Miền Tây xứ Nghệ - Tập 2</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101095500 +0000" stop="20270101100000 +0000" channel="VTV4.vn@HD">
+    <title>Rạng rỡ Việt Nam</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
   <programme start="20270101100000 +0000" stop="20270101110000 +0000" channel="VTV4.vn@HD">
     <title>Gala Việt Nam đến và yêu: Gieo những mùa xa</title>
@@ -2201,13 +2847,19 @@
     <title>Nhật ký trên khóa Sol: Ca sĩ Mộc An</title>
     <desc>Nhật ký trên khóa Sol: Ca sĩ Mộc An.</desc>
   </programme>
-  <programme start="20270103154500 +0000" stop="20270103155000 +0000" channel="VTV4.vn@HD">
-    <title>Điểm chạm</title>
-    <desc>Điểm chạm.</desc>
+  <programme start="20270101093000 +0000" stop="20270101095000 +0000" channel="VTV7.vn@HD">
+    <title>Những người bạn cầu vồng: Tàu thuyền - Tập 2</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20270103155000 +0000" stop="20270103162000 +0000" channel="VTV4.vn@HD">
-    <title>Phim truyện: Khúc hát mặt trời - Tập 1</title>
-    <desc>Phim truyện: Khúc hát mặt trời - Tập 1.</desc>
+  <programme start="20270101095000 +0000" stop="20270101100000 +0000" channel="VTV7.vn@HD">
+    <title>Chôm chôm và những người bạn: Hồ Ba Bể - Phần 2</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
   <programme start="20270101100000 +0000" stop="20270101101000 +0000" channel="VTV7.vn@HD">
     <title>Kỹ năng an toàn cho bé: Số 9</title>
@@ -2288,6 +2940,13 @@
   </programme>
   <programme start="20270101131500 +0000" stop="20270102000000 +0000" channel="VTV7.vn@HD">
     <title>Khám phá khoa học: Số 17 - Tập trung lại nào</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101093000 +0000" stop="20270101100000 +0000" channel="VTV8.vn@HD">
+    <title>Phim tài liệu: Đồng bào Cơ Tu làm du lịch cộng đồng</title>
     <date>20270101</date>
     <audio>
       <stereo>stereo</stereo>
@@ -2717,9 +3376,19 @@
     <title>Giao lưu - Tọa đàm: Đà Nẵng hội nhập và công tác quản lý người nước ngoài</title>
     <desc>Giao lưu - Tọa đàm: Đà Nẵng hội nhập và công tác quản lý người nước ngoài.</desc>
   </programme>
-  <programme start="20270103154000 +0000" stop="20270103163000 +0000" channel="VTV8.vn@HD">
-    <title>Trạm 1800</title>
-    <desc>Trạm 1800.</desc>
+  <programme start="20270101093000 +0000" stop="20270101095000 +0000" channel="VTV9.vn@HD">
+    <title>Bước chân khám phá</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101095000 +0000" stop="20270101100000 +0000" channel="VTV9.vn@HD">
+    <title>Con yêu ơi đừng sợ</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
   <programme start="20270101100000 +0000" stop="20270101101000 +0000" channel="VTV9.vn@HD">
     <title>Kính đa chiều</title>
@@ -3181,13 +3850,12 @@
     <title>Cuối tuần kể chuyện</title>
     <desc>Cuối tuần kể chuyện.</desc>
   </programme>
-  <programme start="20270103154500 +0000" stop="20270103160000 +0000" channel="VTV9.vn@HD">
-    <title>Việt Nam ơi - Mình cùng đi: Về miền phù sa</title>
-    <desc>Việt Nam ơi - Mình cùng đi: Về miền phù sa.</desc>
-  </programme>
-  <programme start="20270103160000 +0000" stop="20270103161500 +0000" channel="VTV9.vn@HD">
-    <title>Quả cầu thông thái</title>
-    <desc>Quả cầu thông thái.</desc>
+  <programme start="20270101090000 +0000" stop="20270101100000 +0000" channel="ONVieDramas.vn@SD">
+    <title>Phim truyện: Nhan Tâm Ký - Tập 34</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
   <programme start="20270101100000 +0000" stop="20270101110000 +0000" channel="ONVieDramas.vn@SD">
     <title>Phim truyện: Mỉm Cười Với Cuộc Sống - Tập 11</title>
@@ -3205,6 +3873,13 @@
   </programme>
   <programme start="20270101120000 +0000" stop="20270102000000 +0000" channel="ONVieDramas.vn@SD">
     <title>Phim truyện: Giày Đỏ - Tập 45</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101093000 +0000" stop="20270101100000 +0000" channel="ONBiBi.vn@SD">
+    <title>PHIM HOẠT HÌNH: BÁC SĨ GẤU TRÚC - TẬP 4</title>
     <date>20270101</date>
     <audio>
       <stereo>stereo</stereo>

@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <tv generator-info-name="PremiumTV epg_build.py" generator-info-url="https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Paraguay.xml">
+  <channel id="TIGOSPORTS.sports">
+    <display-name>TIGO SPORTS</display-name>
+    <icon src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tigo-sports-paraguay-35a2af98a0.png" />
+  </channel>
   <channel id="CanalGuapa.py@SD">
     <display-name>Canal Guapa (1080p)</display-name>
     <icon src="https://canalguapa.tv/guapa-isologo.png" />
@@ -11,6 +15,10 @@
   <channel id="RedInteriorTV.py@SD">
     <display-name>Red Interior TV</display-name>
     <icon src="https://i.imgur.com/z89GLCw.png" />
+  </channel>
+  <channel id="AGRFMTV.py@SD">
+    <display-name>AGR FM TV (720p)</display-name>
+    <icon src="https://i.imgur.com/tg6EjTU.png" />
   </channel>
   <channel id="AmericaParaguay.py@SD">
     <display-name>America Paraguay (1080p)</display-name>
@@ -103,10 +111,6 @@
   <channel id="RadioSanCristobal887FM.py@SD">
     <display-name>Radio San Cristobal 88.7 FM</display-name>
     <icon src="https://i.imgur.com/zaJhBdj.png" />
-  </channel>
-  <channel id="Tropicalia939FM.py@SD">
-    <display-name>Tropicalia 93.9 FM</display-name>
-    <icon src="https://i.imgur.com/oMML5Ue.png" />
   </channel>
   <channel id="VenusMedia.py@SD">
     <display-name>Venus Media (1080p)</display-name>
@@ -456,12 +460,6 @@
     <desc>Una iniciativa que comparte documentales de Discovery Channel doblados a la lengua guaraní.</desc>
     <icon src="https://iptv-epg.org/images/eple-qDxCYOMRXEGTr33jpUgEEgw7xz4f4hpYntOnSp8KLXBgNYdsphWY4RK_hTrPkd3XUdhXvETY-wOVlRWgklq4r8CtDlvXW5K0S1QdBQwmkLbtW-bCMJnF66wZMA" />
   </programme>
-  <programme start="20270103160000 +0000" stop="20270103170000 +0000" channel="ParaguayTV.py@SD">
-    <title>Sinfónica nacional</title>
-    <sub-title>Musical</sub-title>
-    <desc>Un espacio donde se presentan variados grupos musicales de la Orquesta Nacional del Paraguay, donde se realiza un espectáculo de música nacional dirigido por la orquesta.</desc>
-    <icon src="https://iptv-epg.org/images/V6nEOq1Wb1JY1bN0V_J6HK_6HsJzAgv5UPPu6zIlco07JPo3sYGzHHPFin33JCLEoTE6gebJZXXR53Cr-dzKn__BE_5VOa_5vV5POYOJYl6Xs2R5rRu72jRtUNPT" />
-  </programme>
   <programme start="20270101080000 +0000" stop="20270101110000 +0000" channel="Unicanal.py@SD">
     <title>Amanece Paraguay</title>
     <sub-title>Magazine</sub-title>
@@ -777,18 +775,6 @@
     <desc>Franja diaria dedicada a lo ultimo de la tecno y tendencias.</desc>
     <icon src="https://iptv-epg.org/images/qa_fautT0j4z5K6TCRzvN5A5H8T74VBku189Xy346dA0wRBJCYtv_LbDWiVh47uYyU-fiyHNNV0wHjWQnDTdrhvmxmB1_JR7jFm9jM7JAPFx5A" />
   </programme>
-  <programme start="20270103154500 +0000" stop="20270103160000 +0000" channel="Unicanal.py@SD">
-    <title>De la claqueta</title>
-    <sub-title>Entrevista</sub-title>
-    <desc>Conversación con diversos personajes que constituyen el cine paraguayo, tales como productores, guionistas, actores, post-productores y más, quienes exponen sus materiales, generalmente inéditos, sobre temas históricos o actuales.</desc>
-    <icon src="https://iptv-epg.org/images/TWR_Ui-nqgyoy2Kt86b38ozgS2vItQMg7X2-dDXm_1EaJmTTvP4rUrKv1WDwSA8Do98q-m9MMcjHss37vhp94b7VIb7fuz-l_H3czwkbcfXq3XIW7BAHBnU" />
-  </programme>
-  <programme start="20270103160000 +0000" stop="20270103170000 +0000" channel="Unicanal.py@SD">
-    <title>Asado Benítez</title>
-    <sub-title>Cocina</sub-title>
-    <desc>Veremos cómo trabajan los mejores parrilleros de Paraguay. Además, conoceremos las técnicas y secretos para que nuestro asado despierte el apetito y el deseo de todos.</desc>
-    <icon src="https://iptv-epg.org/images/y3sIfm2KcO3ZcNx0blHVKtWgYl0rTxQrVs1DfbdwgGiSUWy-fa11DWYw0AxLBdHWcP6lRx9vEuj0o6C8Vkwj6nSBa_EbDi2iOSmKVj1xBKkgWNJ4D3g7BQ" />
-  </programme>
   <programme start="20270101093000 +0000" stop="20270101120000 +0000" channel="Paravision.py@SD">
     <title>Los caballeros del Zodíaco</title>
     <sub-title>Infantil</sub-title>
@@ -1013,12 +999,6 @@
     <title>Correcaminos / Bugs Bunny</title>
     <sub-title>Infantil</sub-title>
     <icon src="https://iptv-epg.org/images/41_i6n1b68SvH6ktNlCGnYwSUjeY4qUFpHbALIha7pZYrRGdSDo3xnrBbWarNtFB5uEhJWy8a160OJOxHwV62vDH0kGsQSfCaZe4Nm_CydQ-j_N3yj6prg5AkdZbX3ikyZq1Zw" />
-  </programme>
-  <programme start="20270103160000 +0000" stop="20270103170000 +0000" channel="Paravision.py@SD">
-    <title>Desafío Súper Humanos</title>
-    <sub-title>Reality Show</sub-title>
-    <desc>Una competencia en la que los participantes deben superar desafíos extremos para seguir en juego. Un concurso que pondrá a prueba la fuerza, destreza y resistencia de los participantes mientras compiten entre sí por ganar.</desc>
-    <icon src="https://iptv-epg.org/images/l_LniFtWuRaE73QWuBSJcPqLyPy2kKendFiBCa5YcdBfZhTitC8pJRhY2qZCl4J7hZ0gzHOqiKDgposJlc3VXI1J8_xxTIi8vFm4xvopmlQrhiZj4GV2khZ_Zg0LtC63Q6k" />
   </programme>
   <programme start="20270101090000 +0000" stop="20270101105000 +0000" channel="Telefuturo.py@SD">
     <title>Rápido y furioso</title>
@@ -1292,6 +1272,14 @@
     <sub-title>Musical</sub-title>
     <desc>Un formato donde vas a disfrutar de un encuentro entre amigos, buena música de la mano de grandes artistas nacionales, un rico asado y mucho tereré. Un programa que brinda espacio al talento paraguayo.</desc>
     <icon src="https://iptv-epg.org/images/VisuTtLXTjRQpBionE0VSUAsoEWu8Rqvq2g3tQGAHVoXEKeIm5-QuM4HfoHXcLrQGlZMwpAvaznVMcMCrt3LArbuhNKOzfniqS0DXR40FOQBKrlMHUw" />
+  </programme>
+  <programme start="20270101092500 +0000" stop="20270101100000 +0000" channel="NextHD.py@SD">
+    <title>д/с Большое кино</title>
+    <desc>Этот цикл программ погружает зрителей в увлекательный мир кино, рассказывая о том, как создавались культовые фильмы, которые полюбились зрителям по всему миру. Вы узнаете много интересных фактов о жизни актеров, а также о тех моментах, которые остались за пределами экранов. Россия</desc>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
   <programme start="20270101100000 +0000" stop="20270101102000 +0000" channel="NextHD.py@SD">
     <title>Ежедневник на русском языке</title>

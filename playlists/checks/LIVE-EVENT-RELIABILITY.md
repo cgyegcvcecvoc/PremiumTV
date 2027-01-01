@@ -1,18 +1,17 @@
 # Live-event reliability audit
 
-- **Scrape snapshot:** 2027-01-01T04:36:19Z
-- **Scrape run:** `20270101T040409Z-3296` — health check completed
+- **Scrape snapshot:** 2027-01-01T15:32:45Z
+- **Scrape run:** `20270101T145908Z-3093` — health check completed
 - **Exact-URL evidence:** available
 - **Policy:** 3 confirmed, distinct feeds per fixture (two primaries + one dedicated backup), across at least 2 origin families
-- **Fixtures meeting policy:** 0/10
-- **Fixtures with a redundancy deficit:** 10
+- **Fixtures meeting policy:** 0/9
+- **Fixtures with a redundancy deficit:** 9
 
 > Duplicate URLs count once. Provider labels, origin families, and ingest source files are reported separately; a mirror of the same feed is never padded into another backup.
 
 | Fixture | Confirmed feeds | Primaries | Dedicated backup | Origins | Providers | Ingest sources | Result |
 |---|---:|---|---|---:|---|---|---|
 | Czech Republic U20 vs. Canada U20 (Hockey World Cup U20) | 1/1 | 1/2 | 0/1 | 1 | FAWA | doms9 | **DEFICIT** |
-| Finland U20 vs. Slovakia U20 (Hockey World Cup U20) | 1/1 | 1/2 | 0/1 | 1 | FAWA | doms9 | **DEFICIT** |
 | USA U20 vs. Sweden U20 (Hockey World Cup U20) | 1/1 | 1/2 | 0/1 | 1 | FAWA | doms9 | **DEFICIT** |
 | Oklahoma City Thunder vs. Miami Heat (NBA Basketball) | 1/1 | 1/2 | 0/1 | 1 | FAWA | doms9 | **DEFICIT** |
 | Phoenix Suns vs. New York Knicks (NBA Basketball) | 1/1 | 1/2 | 0/1 | 1 | FAWA | doms9 | **DEFICIT** |
@@ -25,7 +24,6 @@
 ## Deficits
 
 - **Czech Republic U20 vs. Canada U20** — needs 1 more confirmed primary feed(s); needs 1 more confirmed dedicated backup feed(s); needs 1 more independent origin family/families.
-- **Finland U20 vs. Slovakia U20** — needs 1 more confirmed primary feed(s); needs 1 more confirmed dedicated backup feed(s); needs 1 more independent origin family/families.
 - **USA U20 vs. Sweden U20** — needs 1 more confirmed primary feed(s); needs 1 more confirmed dedicated backup feed(s); needs 1 more independent origin family/families.
 - **Oklahoma City Thunder vs. Miami Heat** — needs 1 more confirmed primary feed(s); needs 1 more confirmed dedicated backup feed(s); needs 1 more independent origin family/families.
 - **Phoenix Suns vs. New York Knicks** — needs 1 more confirmed primary feed(s); needs 1 more confirmed dedicated backup feed(s); needs 1 more independent origin family/families.

@@ -157,6 +157,10 @@
     <display-name>Kriti TV (1080p)</display-name>
     <icon src="https://i.imgur.com/X7jKwYl.png" />
   </channel>
+  <channel id="LepantoTV.gr@SD">
+    <display-name>Lepanto TV (1080p)</display-name>
+    <icon src="https://static-media.streema.com/media/cache/52/5e/525e3ae49d881cb702f2d4156b3c14a3.jpg" />
+  </channel>
   <channel id="lychnostv.gr">
     <display-name>Lychnos</display-name>
     <icon src="hhttps://i.imgur.com/JYSlBfY.png" />
@@ -268,6 +272,10 @@
     <display-name>ERT News</display-name>
     <display-name>ERT News (Backup 1)</display-name>
     <icon src="https://static.wikia.nocookie.net/logopedia/images/5/55/ERT_News_%282022%29.svg/revision/latest/scale-to-width-down/284?cb=20230818083854" />
+  </channel>
+  <channel id="ERTNews.gr@HD">
+    <display-name>ERT News HD (1080p)</display-name>
+    <icon src="https://i.imgur.com/HXbsPfB.png" />
   </channel>
   <channel id="EuroTV.gr@SD">
     <display-name>Euro TV (Greece) (480p)</display-name>
@@ -405,6 +413,14 @@
     <display-name>4E (Backup 1)</display-name>
     <icon src="https://i.imgur.com/Na0UCV7.png" />
   </channel>
+  <programme start="20270101090000 +0000" stop="20270101100000 +0000" channel="premiumtv.greece.alpha">
+    <title>Alpha News</title>
+    <desc>Top news stories of the day.</desc>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
   <programme start="20270101100000 +0000" stop="20270101110000 +0000" channel="premiumtv.greece.alpha">
     <title>Sasmos</title>
     <desc>Two young people from opposing families fall in love and reawaken the vendetta from years ago in a mountain village in Crete.</desc>
@@ -734,6 +750,14 @@
   <programme start="20270103151500 +0000" stop="20270103181500 +0000" channel="premiumtv.greece.alpha">
     <title>60' Ellada</title>
     <date>20270103</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101090000 +0000" stop="20270101100000 +0000" channel="AlphaTV.gr@SD">
+    <title>Alpha News</title>
+    <desc>Top news stories of the day.</desc>
+    <date>20270101</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
@@ -1070,6 +1094,16 @@
     <audio>
       <stereo>stereo</stereo>
     </audio>
+  </programme>
+  <programme start="20270101080000 +0000" stop="20270101100000 +0000" channel="ENAChannel.gr@SD">
+    <title>Smart Shop</title>
+    <desc>Η καθημερινή ζώνη τηλεπωλήσεων, με προϊόντα που συνδυάζουν πρακτικότητα, καινοτομία και έξυπνες λύσεις για το σπίτι και την καθημερινότητα.</desc>
+    <category lang="el">Telemarketing</category>
+    <icon src="https://iptv-epg.org/images/C7OQLnHkjrr1SrOAAco4hynEVCSxrwUtwaRQWkaHWWodLkVL0nN_onsDmraTMDqMYZndbJlNg7Jh9ajy9g7oylL62-CTPr5IH5kDyoWTPHvn1gloKCZzy-rhfXwFmFCcSHadnEWQxxRPhCMTNvjUEJYtXOic_PJs8pA" />
+    <rating>G
+    
+      <value>G</value>
+    </rating>
   </programme>
   <programme start="20270101100000 +0000" stop="20270101120000 +0000" channel="ENAChannel.gr@SD">
     <title>Smart Shop</title>
@@ -1834,15 +1868,6 @@
       <value>8+</value>
     </rating>
   </programme>
-  <programme start="20270103160000 +0000" stop="20270103170000 +0000" channel="ioniantv.gr">
-    <title>Once Upon A Ride</title>
-    <desc>Ψυχαγωγική εκπομπή. Μια εκπομπή από ανθρώπους που αγαπούν τα ταξίδια και τη μοτοσυκλέτα! Σκοπός της είναι η ενημέρωση σε ό,τι αφορά τον κόσμο της μοτοσυκλέτας μέσα από Test Ride, αγωνιστικά θέματα και ρεπορτάζ.</desc>
-    <category lang="el">Μοτοσικλέτες</category>
-    <rating system="GR">8+
-    
-      <value>8+</value>
-    </rating>
-  </programme>
   <programme start="20270101090000 +0000" stop="20270101140000 +0000" channel="KontraChannel.gr@SD">
     <title>Kontra Shopping Zone</title>
     <desc>Τηλεαγορές. Το Kontra Shopping Zone φέρνει στην οθόνη σου έξυπνες αγορές, μοναδικές προσφορές και χρήσιμα προϊόντα για κάθε ανάγκη. Ανακάλυψε καθημερινά νέες προτάσεις για το σπίτι, την ομορφιά, την υγεία, την τεχνολογία και την καθημερινότητά σου.</desc>
@@ -2058,9 +2083,10 @@
       <value>8+</value>
     </rating>
   </programme>
-  <programme start="20270103160000 +0000" stop="20270103163000 +0000" channel="KontraChannel.gr@SD">
-    <title>Kontra Shopping Zone</title>
-    <desc>Τηλεαγορές. Το Kontra Shopping Zone φέρνει στην οθόνη σου έξυπνες αγορές, μοναδικές προσφορές και χρήσιμα προϊόντα για κάθε ανάγκη. Ανακάλυψε καθημερινά νέες προτάσεις για το σπίτι, την ομορφιά, την υγεία, την τεχνολογία και την καθημερινότητά σου.</desc>
+  <programme start="20270101093000 +0000" stop="20270101100000 +0000" channel="OneChannel.gr@HD">
+    <title>Italiana Magazine</title>
+    <desc>Ψυχαγωγική εκπομπή. Ενα τηλεοπτικό πρόγραμμα αφιερωμένο σε ό,τι καλύτερο έχει να προσφέρει η Ιταλία, από τη γαστρονομία και τον τρόπο ζωής μέχρι τον αθλητισμό και το ντιζάιν.</desc>
+    <category lang="el">Χώρα</category>
     <rating system="GR">8+
     
       <value>8+</value>
@@ -2410,15 +2436,6 @@
     <title>Τηλεπωλήσεις</title>
     <desc>Τηλεαγορές. Πώληση προϊόντων μέσω τηλεοπτικής προβολής.</desc>
   </programme>
-  <programme start="20270103160000 +0000" stop="20270103170000 +0000" channel="OneChannel.gr@HD">
-    <title>One News</title>
-    <desc>Ειδήσεις. Το Κεντρικό Δελτίο Ειδήσεων του One Channel. Οι τελευταίες εξελίξεις από την Ελλάδα και τον Κόσμο με έγκυρη ανάλυση.</desc>
-    <category lang="el">Τοπικός</category>
-    <rating system="GR">8+
-    
-      <value>8+</value>
-    </rating>
-  </programme>
   <programme start="20270101070000 +0000" stop="20270101110000 +0000" channel="AlertTV.gr@SD">
     <title>Alert</title>
     <date>20270101</date>
@@ -2511,13 +2528,6 @@
     </audio>
   </programme>
   <programme start="20270103110000 +0000" stop="20270103160000 +0000" channel="AlertTV.gr@SD">
-    <title>Alert</title>
-    <date>20270103</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270103160000 +0000" stop="20270103190000 +0000" channel="AlertTV.gr@SD">
     <title>Alert</title>
     <date>20270103</date>
     <audio>
@@ -2804,6 +2814,16 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
+  <programme start="20270101080000 +0000" stop="20270101100000 +0000" channel="PanikTV.gr@SD">
+    <title>PANIK Hits</title>
+    <desc>Non-stop οι μεγαλύτερες PANIK επιτυχίες!</desc>
+    <category lang="el">Music</category>
+    <icon src="https://iptv-epg.org/images/l4OWrA5lUx9QNxLCOJS3hFDwyxCOydvp-BO5FHjmgomoVBySFjvG2JDaynbZ1GvCkwji5s341t6BeIOBZ2l_giUKMvK26vDh6HcpNQTlOtWOIpoU9RxwXW4QfJ4BkP7wpavXnr4Qrco_Uc01K-YGBv5L6E_v1jIQeJg" />
+    <rating>PG
+    
+      <value>PG</value>
+    </rating>
+  </programme>
   <programme start="20270101100000 +0000" stop="20270101140000 +0000" channel="PanikTV.gr@SD">
     <title>All New</title>
     <desc>Ό,τι πιο νέο παίζει τώρα, όλα τα καινούργια and hot tracks.</desc>
@@ -2999,16 +3019,6 @@
     <desc>PANIK hits που έχουν γίνει Viral και παίζουν παντού.</desc>
     <category lang="el">Music</category>
     <icon src="https://iptv-epg.org/images/RUXAuy_oy5CrvKKtVfLfZA6S7CpzqamDWduQfIXN7HB-CzgLXT6Kzm9BEnzF71xJN3yPvkqvXnNkMxBHNI_ikF25SNxnrhWbWsJ5_5LVi5PeP26YXogirQzBGD--uJnZUsz8JsbdNtwHzew-mvMrr04alx3sdpWxgwA" />
-    <rating>PG
-    
-      <value>PG</value>
-    </rating>
-  </programme>
-  <programme start="20270103160000 +0000" stop="20270103180000 +0000" channel="PanikTV.gr@SD">
-    <title>PANIK Afternoon</title>
-    <desc>Εδώ τα απογεύματα έχουν ένταση και ρυθμό.</desc>
-    <category lang="el">Music</category>
-    <icon src="https://iptv-epg.org/images/fmeKrMO6uE8xmSpqhypaYHnkcQANd6TX78ZJ8EsoK-md0bt2e1EldynQp0hoEMqkSDoDO4ATwWjv4bM_p_-Gx_IjXgip35Sbe8xb6qd1IFGrhCtflfSsOFbDb6tN2p6TQ8sDXss48gzaLGB608GmgZMWYarIxw-Nrz8" />
     <rating>PG
     
       <value>PG</value>
@@ -3622,15 +3632,6 @@
     <rating system="GR">8+
     
       <value>8+</value>
-    </rating>
-  </programme>
-  <programme start="20270103154500 +0000" stop="20270103165000 +0000" channel="Action24.gr@SD">
-    <title>Καλύτερα Αργά</title>
-    <desc>Ψυχαγωγική εκπομπή. Διαφορετικές συνεντεύξεις, διαφορετικές προσεγγίσεις, διαφορετικές συζητήσεις. Ερωτήσεις και απαντήσεις εφ' όλης της ύλης με πρόσωπα που κυριαρχούν στην επικαιρότητα.</desc>
-    <category lang="el">Διάφορα</category>
-    <rating system="GR">12+
-    
-      <value>12+</value>
     </rating>
   </programme>
 </tv>

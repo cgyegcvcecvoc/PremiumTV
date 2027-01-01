@@ -49,8 +49,11 @@
     <display-name>Guatuso TV (720p)</display-name>
     <icon src="https://www.grupodgrajal.com/images/logoguatusochannel.png" />
   </channel>
+  <channel id="LimonTV.cr@SD">
+    <display-name>Limon TV (1080p) [Not 24/7]</display-name>
+    <icon src="https://i.ibb.co/rdpcv7C/1689421727166.jpg" />
+  </channel>
   <channel id="LosSantosTV.cr@SD">
-    <display-name>Los Santos TV</display-name>
     <display-name>Los Santos TV (1080i)</display-name>
     <display-name>Los Santos TV (Backup 1)</display-name>
     <icon src="https://lossantostv.com/logolstv.png" />
@@ -68,7 +71,6 @@
     <icon src="https://i.imgur.com/Yd7JOxr.png" />
   </channel>
   <channel id="SarapiquiTV.cr@SD">
-    <display-name>Sarapiqui TV</display-name>
     <display-name>Sarapiqui TV (720p) [Not 24/7]</display-name>
     <display-name>Sarapiqui TV (Backup 1)</display-name>
     <icon src="https://i.imgur.com/obTnd32.png" />
@@ -80,6 +82,10 @@
   <channel id="TeleUno.cr@SD">
     <display-name>Tele Uno (720p) [Not 24/7]</display-name>
     <icon src="https://i.imgur.com/eRwYxc2.png" />
+  </channel>
+  <channel id="TeleBrunca.cr@SD">
+    <display-name>TeleBrunca (720p) [Not 24/7]</display-name>
+    <icon src="https://i.imgur.com/m3xu6Ms.png" />
   </channel>
   <channel id="TeleredTelevision.cr@SD">
     <display-name>Telered Television (576p) [Geo-blocked]</display-name>
@@ -133,6 +139,10 @@
     <display-name>Extra TV 42 (1080p)</display-name>
     <icon src="https://i.imgur.com/jjTodXj.png" />
   </channel>
+  <channel id="GarabitoTV.cr@SD">
+    <display-name>Garabito TV (720p)</display-name>
+    <icon src="https://i.imgur.com/sAYNKJ8.png" />
+  </channel>
   <channel id="TeleSURCostaRica.cr@SD">
     <display-name>TeleSUR Costa Rica (720p) [Not 24/7]</display-name>
     <icon src="https://i.imgur.com/KUpgeOf.png" />
@@ -161,13 +171,27 @@
     <display-name>La Potente Radio TV</display-name>
     <icon src="https://i.imgur.com/ti5Fg5D.png" />
   </channel>
+  <channel id="SOYPlanchaTV.cr@SD">
+    <display-name>SOY Plancha TV (720p)</display-name>
+    <icon src="https://i.ibb.co/P4kpMgk/1689344714578.jpg" />
+  </channel>
   <channel id="UrbanoTV.cr@SD">
     <display-name>Urbano TV (720p)</display-name>
     <display-name>Urbano TV (Backup 1)</display-name>
     <icon src="https://i.imgur.com/KVVU9PI.png" />
   </channel>
+  <channel id="VideoTourChannel.cr@SD">
+    <display-name>Video Tour Channel (1080p)</display-name>
+    <display-name>Video Tour Channel (Backup 1)</display-name>
+    <icon src="https://i.imgur.com/zEi8eMC.png" />
+  </channel>
+  <channel id="VintageMusic.cr@SD">
+    <display-name>Vintage Music (720p)</display-name>
+    <icon src="https://i.imgur.com/KImqYnN.jpeg" />
+  </channel>
   <channel id="VMLatino.cr@SD">
     <display-name>VM Latino (1080p)</display-name>
+    <display-name>VM Latino Costa Rica</display-name>
     <icon src="https://i.imgur.com/Dvo1b82.png" />
   </channel>
   <channel id="VoiceOverRadioTV.cr@SD">
@@ -212,7 +236,7 @@
   </channel>
   <channel id="SuperCable.cr@SD">
     <display-name>Super Cable</display-name>
-    <icon src="https://i.imgur.com/KYtJp8F.png" />
+    <icon src="https://i.postimg.cc/PJ46GHTH/SC.jpg" />
   </channel>
   <channel id="TeleMas.cr@SD">
     <display-name>TeleMas (720p) [Not 24/7]</display-name>
@@ -234,6 +258,10 @@
     <display-name>Norte Informativo TV (240p)</display-name>
     <icon src="https://i.ibb.co/2MNzXN7/Channels4-profile-9.jpg" />
   </channel>
+  <programme start="20270101090000 +0000" stop="20270101100000 +0000" channel="FUTV.cr@SD">
+    <title>Únicamente fútbol</title>
+    <desc>Únicamente fútbol.</desc>
+  </programme>
   <programme start="20270101100000 +0000" stop="20270101120000 +0000" channel="FUTV.cr@SD">
     <title>A confirmar</title>
     <desc>A confirmar.</desc>
@@ -373,6 +401,10 @@
   <programme start="20270102230000 +0000" stop="20270103000000 +0000" channel="FUTV.cr@SD">
     <title>A confirmar</title>
     <desc>A confirmar.</desc>
+  </programme>
+  <programme start="20270101093000 +0000" stop="20270101100000 +0000" channel="AgrotendenciaTV.cr@SD">
+    <title>Panorama Agropecuario ARG</title>
+    <desc>Panorama Agropecuario ARG.</desc>
   </programme>
   <programme start="20270101100000 +0000" stop="20270101103000 +0000" channel="AgrotendenciaTV.cr@SD">
     <title>Noticias del Agro (NDA)</title>
@@ -987,9 +1019,9 @@
     <title>Scorpion</title>
     <desc>Scorpion.</desc>
   </programme>
-  <programme start="20270103160000 +0000" stop="20270103170000 +0000" channel="Canal6.cr@SD">
-    <title>Wipeout</title>
-    <desc>Wipeout.</desc>
+  <programme start="20270101090000 +0000" stop="20270101100000 +0000" channel="Canal8.cr">
+    <title>Mi casa es su casa</title>
+    <desc>Mi casa es su casa.</desc>
   </programme>
   <programme start="20270101100000 +0000" stop="20270101110000 +0000" channel="Canal8.cr">
     <title>TD Internacional</title>
@@ -1162,6 +1194,10 @@
   <programme start="20270102233000 +0000" stop="20270103000000 +0000" channel="Canal8.cr">
     <title>Sinergia</title>
     <desc>Sinergia.</desc>
+  </programme>
+  <programme start="20270101084500 +0000" stop="20270101100000 +0000" channel="Canal11.cr@SD">
+    <title>Laura sin censura</title>
+    <desc>Laura sin censura.</desc>
   </programme>
   <programme start="20270101100000 +0000" stop="20270101110000 +0000" channel="Canal11.cr@SD">
     <title>El Gordo y la Flaca</title>
@@ -1456,6 +1492,10 @@
   <programme start="20270102210000 +0000" stop="20270103000000 +0000" channel="Canal4.cr@SD">
     <title>Maratón America's Next Top Model</title>
     <desc>Maratón America's Next Top Model.</desc>
+  </programme>
+  <programme start="20270101093000 +0000" stop="20270101100000 +0000" channel="Enlace.cr@SD">
+    <title>Arraigadas en Jesús</title>
+    <desc>Arraigadas en Jesús.</desc>
   </programme>
   <programme start="20270101100000 +0000" stop="20270101110000 +0000" channel="Enlace.cr@SD">
     <title>Aquí entre nos</title>
@@ -1820,9 +1860,5 @@
   <programme start="20270103153000 +0000" stop="20270103160000 +0000" channel="Enlace.cr@SD">
     <title>Arraigadas en Jesús</title>
     <desc>Arraigadas en Jesús.</desc>
-  </programme>
-  <programme start="20270103160000 +0000" stop="20270103163000 +0000" channel="Enlace.cr@SD">
-    <title>Mas vida</title>
-    <desc>Mas vida.</desc>
   </programme>
 </tv>

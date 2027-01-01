@@ -1,15 +1,25 @@
 # Live-event pre-publish gate
 
-- **Playlist:** `playlists/PremiumTV.m3u`
-- **Run:** 2027-01-01T16:03:45Z
+- **Playlist:** `/home/runner/work/PremiumTV/PremiumTV/playlists/PremiumTV.m3u`
+- **Run:** 2027-01-01T15:32:41Z
 - **Entries / fixtures:** 10 / 10
-- **Working:** 10
+- **Working:** 9
 - **Non-matchup event feeds:** 0 (0 working)
-- **Dropped:** 0 (403: 0, 404/410: 0, other: 0, retired: 0)
-- **Publishable fixtures:** 10
-- **Refused fixtures (no working feed):** 0
+- **Dropped:** 1 (403: 0, 404/410: 0, other: 0, retired: 1)
+- **Publishable fixtures:** 9
+- **Refused fixtures (no working feed):** 1
 
-No live-event entry was dropped; every entry had a working feed.
+## Refused fixtures
+
+| Fixture | Sport | Entries |
+|---|---|---:|
+| New Orleans Pelicans vs. Los Angeles Lakers | NBA Basketball | 1 |
+
+## Dropped fixture entries
+
+| Fixture | Feed | Outcome | HTTP | Reason |
+|---|---|---|---:|---|
+| New Orleans Pelicans vs. Los Angeles Lakers | [NBA Basketball] New Orleans Pelicans vs Los Angeles Lakers 2 (FAWA) | dropped_retired | 0 | retired after a previous dead probe |
 
 ## Interpretation
 
