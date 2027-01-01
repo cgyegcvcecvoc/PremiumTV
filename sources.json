@@ -521,6 +521,7 @@
         "enabled": true,
         "group": "Sports",
         "max_links": 6,
+        "alias_backups": true,
         "aliases": [
           "NFL Network US",
           "NFLNetwork.us",
@@ -530,7 +531,7 @@
           "NFL Network (United States)"
         ],
         "country": "us",
-        "note": "The 24/7 league channel. It is categorised into Sports by scripts/categorize.py; up to six verified links are kept so the player always has a backup in 'Sports Backups'."
+        "note": "The 24/7 league channel. It is categorised into Sports by scripts/categorize.py; up to six verified links are kept so the player always has a backup in 'Sports Backups'. Feeds found under the 'NFL Network US' name are published as backups of this channel, so iOS uses the ATS-safe primary and Android/web keep the extra backups."
       },
       {
         "name": "NFL RedZone",

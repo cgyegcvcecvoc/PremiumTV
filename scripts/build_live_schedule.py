@@ -30,9 +30,10 @@ OUT = REPO_ROOT / "playlists" / "live-schedule.json"
 # still knows the game exists. 1.1.43 lists it as `offline` instead of
 # dropping it from the Live Events tab.
 GATE_REPORT = REPO_ROOT / "playlists" / "checks" / "live-event-gate.json"
-# The pre-gate pool. A later deep check that re-runs the gate on the already
-# cleaned playlist writes a report with no refused rows, so the archive and the
-# source copies are the durable place that still names a refused fixture.
+# The pre-gate pool patterns used by `pool_offline_fixtures`. Kept for the
+# recovery helper and its tests only: the schedule itself reads the current
+# gate report, because scanning every source file resurrected games that had
+# long finished and showed old fixtures on the Live Events tabs.
 POOL_PATTERNS = ("playlists/PremiumTV_all.m3u", "playlists/sources/*.m3u")
 # Recovered fixtures have no verified kickoff, so clients list them under
 # "Live Now". Bound how long a pool-only or gate-refused game can stay there.
@@ -443,11 +444,11 @@ def main(argv: list[str] | None = None) -> int:
         except (OSError, ValueError):
             existing = None
     # The gate's refused fixtures belong to the repository playlist only. A
-    # synthetic --source (a test fixture) has no gate report of its own.
+    # synthetic --source (a test fixture) has no gate report of its own. Only
+    # the current gate report is trusted: the pre-gate pool holds events from
+    # older scrapes, and recovering from it put finished games back on the tab.
     published = source.resolve() == PLAYLIST.resolve()
     offline = offline_fixtures(Path(args.gate_report)) if published else []
-    if published:
-        offline = offline + pool_offline_fixtures(text)
     document = build_document(text, existing, offline)
     wanted = render(document)
     current = out.read_text(encoding="utf-8") if out.is_file() else None

@@ -136,7 +136,7 @@ final class LibraryLoader {
             localDirectory = nil
         }
 
-        var schedule: [String: Int64] = [:]
+        var schedule = LiveSchedule()
         do {
             let file = try await cachedFile(
                 LibrarySource.liveSchedule,
@@ -144,9 +144,9 @@ final class LibraryLoader {
                 maxBytes: 8 * 1024 * 1024,
                 maxAge: forceRefresh ? 0 : 6 * 3600
             )
-            schedule = Self.kickoffs(from: try read(file.url))
+            schedule = Self.liveSchedule(from: try read(file.url))
         } catch {
-            schedule = [:]
+            schedule = LiveSchedule()
         }
 
         progress("Building the shelves…")
@@ -154,7 +154,11 @@ final class LibraryLoader {
         let primary = Categories.primaryChannels(channels)
         let groups = Categories.groups(for: primary)
         let index = await Task.detached(priority: .userInitiated) {
-            ChannelIndex.build(channels: channels, schedule: schedule)
+            ChannelIndex.build(
+                channels: channels,
+                schedule: schedule.kickoffs,
+                offline: schedule.offline
+            )
         }.value
 
         return Library(
@@ -170,21 +174,34 @@ final class LibraryLoader {
         )
     }
 
-    /// `playlists/live-schedule.json`: matchup key -> kick-off instant.
-    static func kickoffs(from data: Data) -> [String: Int64] {
+    /// `playlists/live-schedule.json`: matchup key -> kick-off instant, plus
+    /// the fixtures the publish gate refused (no working feed).
+    static func liveSchedule(from data: Data) -> LiveSchedule {
         guard let root = (try? JSONSerialization.jsonObject(with: data)) as? [String: Any],
-              let games = root["games"] as? [Any] else { return [:] }
+              let games = root["games"] as? [Any] else { return LiveSchedule() }
         let formatter = ISO8601DateFormatter()
         formatter.formatOptions = [.withInternetDateTime]
-        var out: [String: Int64] = [:]
+        var schedule = LiveSchedule()
         for entry in games {
             guard let game = entry as? [String: Any],
-                  let key = game["key"] as? String, !key.isEmpty,
-                  let raw = game["kickoff_utc"] as? String,
-                  let date = formatter.date(from: raw) else { continue }
-            out[key] = Int64(date.timeIntervalSince1970)
+                  let key = game["key"] as? String, !key.isEmpty else { continue }
+            if let raw = game["kickoff_utc"] as? String,
+               let date = formatter.date(from: raw) {
+                schedule.kickoffs[key] = Int64(date.timeIntervalSince1970)
+            }
+            if (game["offline"] as? Bool) == true {
+                let sport = (game["sport"] as? String) ?? ""
+                let title = (game["title"] as? String) ?? ""
+                schedule.offline.append(LiveEvent(
+                    sport: sport.isEmpty ? "Sports" : sport,
+                    title: title.isEmpty ? key : title,
+                    key: key,
+                    servers: [],
+                    kickoffUTC: nil
+                ))
+            }
         }
-        return out
+        return schedule
     }
 
     // MARK: - Cache

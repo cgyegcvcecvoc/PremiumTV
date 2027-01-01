@@ -26,6 +26,16 @@ struct LiveEvent: Hashable, Sendable {
     /// Kick-off instant in epoch seconds, when `playlists/live-schedule.json`
     /// knows it.
     let kickoffUTC: Int64?
+
+    /// A fixture the publish gate refused: listed, never clickable.
+    var isOffline: Bool { servers.isEmpty }
+}
+
+/// The bundled live data: kick-off times by matchup key, and the fixtures the
+/// publish gate refused (no working feed).
+struct LiveSchedule: Sendable {
+    var kickoffs: [String: Int64] = [:]
+    var offline: [LiveEvent] = []
 }
 
 struct LiveEventSection: Hashable, Sendable {
@@ -190,7 +200,10 @@ enum LiveEvents {
         // `sportName`, not `sport`: a local named after the function it calls
         // reads like a shadowing bug and compilers have opinions about it.
         guard let sportName = sport(of: channel) else { return nil }
-        let body = firstGroup(bracketTag, in: channel.name) ?? ""
+        // Group 2 is the matchup after the bracket tag. Reading group 1 here
+        // took the sport name as the title, so no matchup ever parsed and the
+        // Live Events tab stayed empty on iOS.
+        let body = group(bracketTag, at: 2, in: channel.name) ?? ""
         let title = cleanTeam(body)
         let parts = split(versus, title)
         guard parts.count >= 2 else { return nil }
@@ -280,10 +293,14 @@ enum LiveEvents {
     // MARK: helpers
 
     private static func firstGroup(_ expression: NSRegularExpression, in value: String) -> String? {
+        group(expression, at: 1, in: value)
+    }
+
+    private static func group(_ expression: NSRegularExpression, at index: Int, in value: String) -> String? {
         let range = NSRange(value.startIndex..<value.endIndex, in: value)
         guard let match = expression.firstMatch(in: value, range: range),
-              match.numberOfRanges > 1,
-              let groupRange = Range(match.range(at: 1), in: value) else { return nil }
+              match.numberOfRanges > index,
+              let groupRange = Range(match.range(at: index), in: value) else { return nil }
         return String(value[groupRange])
     }
 
@@ -435,13 +452,23 @@ struct ChannelIndex: Sendable {
     /// Builds the index for one library: one pass for the backup groups, one
     /// for the live games. Pure, and expensive enough to belong off the main
     /// thread.
-    static func build(channels: [Channel], schedule: [String: Int64]) -> ChannelIndex {
+    static func build(channels: [Channel], schedule: [String: Int64],
+                      offline: [LiveEvent] = []) -> ChannelIndex {
         var byBaseName: [String: [Channel]] = [:]
         byBaseName.reserveCapacity(channels.count * 2)
         for channel in channels {
             byBaseName[LiveEvents.baseDisplayName(channel.name), default: []].append(channel)
         }
-        let sections = LiveEvents.group(channels, schedule: schedule)
+        var sections = LiveEvents.group(channels, schedule: schedule)
+        // A fixture the gate refused has no playlist entry left; list it under
+        // "Offline" with no servers, exactly as the Android and macOS tabs do.
+        let playing = Set(sections.flatMap { $0.events.map(\.key) })
+        let refused = offline
+            .filter { !playing.contains($0.key) }
+            .sorted { $0.title.lowercased() < $1.title.lowercased() }
+        if !refused.isEmpty {
+            sections.append(LiveEventSection(sport: "Offline", events: refused))
+        }
         var byURL: [String: LiveEvent] = [:]
         for section in sections {
             for event in section.events {
