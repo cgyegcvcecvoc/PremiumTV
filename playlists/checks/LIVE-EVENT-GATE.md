@@ -1,56 +1,44 @@
 # Live-event pre-publish gate
 
-- **Playlist:** `/workspace/chats/cfec6d90c2099bc04a98543f/playlists/PremiumTV.m3u`
-- **Run:** 2027-01-01T00:31:15Z
-- **Entries / fixtures:** 21 / 14
-- **Working:** 7
-- **Non-matchup event feeds:** 1 (0 working)
-- **Dropped:** 14 (403: 0, 404/410: 9, other: 5, retired: 0)
-- **Publishable fixtures:** 7
-- **Refused fixtures (no working feed):** 7
+- **Playlist:** `/home/runner/work/PremiumTV/PremiumTV/playlists/PremiumTV.m3u`
+- **Run:** 2027-01-01T03:32:49Z
+- **Entries / fixtures:** 48 / 21
+- **Working:** 30
+- **Non-matchup event feeds:** 0 (0 working)
+- **Dropped:** 18 (403: 0, 404/410: 3, other: 15, retired: 0)
+- **Publishable fixtures:** 18
+- **Refused fixtures (no working feed):** 3
 
 ## Refused fixtures
 
 | Fixture | Sport | Entries |
 |---|---|---:|
-| Florida Gators vs. Nebraska Cornhuskers | College Football | 1 |
-| Nebraska vs. Florida | College Football | 1 |
-| Latvia U20 vs. Switzerland U20 | Hockey World Cup U20 | 1 |
-| UCLA vs. Southern Methodist | College Football | 1 |
-| Appalachian State vs. Troy | College Football | 1 |
-| Maine Black Bears vs. Vermont Catamounts | College Football | 1 |
-| Latvia U20 vs. Switzerland U20 | World Junior Ice Hockey Championships | 1 |
+| Gonzaga vs. Cornell | College Football | 1 |
+| Virginia Cavaliers vs. Duke Blue Devils | College Football | 1 |
+| Baltimore Ravens vs. Cincinnati Bengals | American Football | 3 |
 
 ## Dropped fixture entries
 
 | Fixture | Feed | Outcome | HTTP | Reason |
 |---|---|---|---:|---|
-| Florida Gators vs. Nebraska Cornhuskers | [CFB] Florida Gators vs Nebraska Cornhuskers \| English (STRMGATE) | dropped_other | 0 | signed or expiring URL |
-| Nebraska vs. Florida | [CFB] Nebraska vs Florida (iSTRMEAST) | dropped_404 | 404 | HTTP 404 |
-| Latvia U20 vs. Switzerland U20 | [Hockey World Cup U20] Latvia U20 vs Switzerland U20 (FAWA) | dropped_404 | 404 | HTTP 404 |
-| Charlotte Hornets vs. San Antonio Spurs | [NBA Basketball] Charlotte Hornets vs San Antonio Spurs (FAWA) | dropped_404 | 404 | HTTP 404 |
-| Charlotte Hornets vs. San Antonio Spurs | [NBA] Charlotte Hornets vs San Antonio Spurs (iSTRMEAST) | dropped_404 | 404 | HTTP 404 |
-| Charlotte Hornets vs. San Antonio Spurs | [NBA] San Antonio Spurs vs Charlotte Hornets \| English (STRMGATE) | dropped_other | 0 | signed or expiring URL |
-| UCLA vs. Southern Methodist | [NCAA American Football] UCLA vs Southern Methodist (FAWA) | dropped_404 | 404 | HTTP 404 |
-| Appalachian State vs. Troy | [NCAA Men] Appalachian State vs Troy (iSTRMEAST) | dropped_404 | 404 | HTTP 404 |
-| Maine Black Bears vs. Vermont Catamounts | [NCAA Women] Maine Black Bears vs Vermont Catamounts (iSTRMEAST) | dropped_404 | 404 | HTTP 404 |
-| Carolina Hurricanes vs. Detroit Red Wings | [NHL] Carolina Hurricanes vs Detroit Red Wings \| English (STRMGATE) | dropped_other | 0 | signed or expiring URL |
-| Columbus Blue Jackets vs. Washington Capitals | [NHL] Washington Capitals vs Columbus Blue Jackets \| English (STRMGATE) | dropped_other | 0 | signed or expiring URL |
-| Tampa Bay Lightning vs. Montreal Canadiens | [NHL] Montreal Canadiens vs Tampa Bay Lightning \| English (STRMGATE) | dropped_other | 0 | signed or expiring URL |
-| Latvia U20 vs. Switzerland U20 | [World Junior Ice Hockey Championships] Latvia U20 vs Switzerland U20 (iSTRMEAST) | dropped_404 | 404 | HTTP 404 |
-
-## Non-matchup event feeds
-
-| Feed | Outcome | HTTP | Reason |
-|---|---|---:|---|
-| [Boxing] Mafia Boxing Ratiba ya Vitasa (FAWA) | dropped_404 | 404 | HTTP 404 |
-
-## Derived playlists synchronized
-
-| Playlist | Removed | Entries left |
-|---|---:|---:|
-| playlists/countries/USA.m3u | 14 | 5665 |
-| playlists/live/USA.m3u | 14 | 5665 |
+| New Orleans Pelicans vs. Los Angeles Lakers | [NBA] Los Angeles Lakers vs New Orleans Pelicans \| English (STRMGATE) | dropped_other | 0 | signed or expiring URL |
+| New Orleans Pelicans vs. Los Angeles Lakers | [NBA] Los Angeles Lakers vs New Orleans Pelicans (MP66) | dropped_other | 200 | html page, not a stream |
+| Oklahoma City Thunder vs. Miami Heat | [NBA] Miami Heat vs Oklahoma City Thunder \| English (STRMGATE) | dropped_other | 0 | signed or expiring URL |
+| Oklahoma City Thunder vs. Miami Heat | [NBA] Miami Heat vs Oklahoma City Thunder (MP66) | dropped_other | 200 | html page, not a stream |
+| Phoenix Suns vs. New York Knicks | [NBA] New York Knicks vs Phoenix Suns \| English (STRMGATE) | dropped_other | 0 | signed or expiring URL |
+| Phoenix Suns vs. New York Knicks | [NBA] New York Knicks vs Phoenix Suns (MP66) | dropped_other | 200 | html page, not a stream |
+| Sacramento Kings vs. Brooklyn Nets | [NBA] Brooklyn Nets vs Sacramento Kings \| English (STRMGATE) | dropped_other | 0 | signed or expiring URL |
+| Gonzaga vs. Cornell | [NCAA Men] Gonzaga vs Cornell (iSTRMEAST) | dropped_404 | 404 | HTTP 404 |
+| Virginia Cavaliers vs. Duke Blue Devils | [NCAA Women] Virginia Cavaliers vs Duke Blue Devils (iSTRMEAST) | dropped_404 | 404 | HTTP 404 |
+| Baltimore Ravens vs. Cincinnati Bengals | [NFL] Baltimore Ravens vs Cincinnati Bengals \| English (STRMGATE) | dropped_other | 0 | signed or expiring URL |
+| Baltimore Ravens vs. Cincinnati Bengals | [NFL] Baltimore Ravens vs Cincinnati Bengals (MP66) | dropped_other | 200 | html page, not a stream |
+| Baltimore Ravens vs. Cincinnati Bengals | [NFL] Cincinnati Bengals vs Baltimore Ravens (iSTRMEAST) | dropped_404 | 200 | playlist only, HTTP 404 |
+| Calgary Flames vs. Winnipeg Jets | [NHL] Winnipeg Jets vs Calgary Flames \| English (STRMGATE) | dropped_other | 0 | signed or expiring URL |
+| Calgary Flames vs. Winnipeg Jets | [NHL] Winnipeg Jets vs Calgary Flames (MP66) | dropped_other | 200 | html page, not a stream |
+| Colorado Avalanche vs. Utah Mammoth | [NHL] Colorado Avalanche vs Utah Mammoth \| English (STRMGATE) | dropped_other | 0 | signed or expiring URL |
+| Colorado Avalanche vs. Utah Mammoth | [NHL] Colorado Avalanche vs Utah Mammoth (MP66) | dropped_other | 200 | html page, not a stream |
+| Dallas Stars vs. New York Rangers | [NHL] New York Rangers vs Dallas Stars \| English (STRMGATE) | dropped_other | 0 | signed or expiring URL |
+| Dallas Stars vs. New York Rangers | [NHL] New York Rangers vs Dallas Stars (MP66) | dropped_other | 200 | html page, not a stream |
 
 ## Interpretation
 

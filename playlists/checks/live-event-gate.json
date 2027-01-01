@@ -1,197 +1,67 @@
 {
   "schema": 1,
-  "generated_utc": "2027-01-01T00:31:15Z",
-  "entries": 21,
-  "fixtures": 14,
-  "non_fixture_entries": 1,
+  "generated_utc": "2027-01-01T03:32:49Z",
+  "entries": 48,
+  "fixtures": 21,
+  "non_fixture_entries": 0,
   "non_fixture_working": 0,
-  "non_fixture_dropped": 1,
-  "working_entries": 7,
-  "published_entries": 7,
-  "published_fixtures": 7,
-  "refused_fixtures": 7,
-  "dropped_entries": 14,
+  "non_fixture_dropped": 0,
+  "working_entries": 30,
+  "published_entries": 30,
+  "published_fixtures": 18,
+  "refused_fixtures": 3,
+  "dropped_entries": 18,
   "dropped_403": 0,
-  "dropped_404": 9,
-  "dropped_other": 5,
+  "dropped_404": 3,
+  "dropped_other": 15,
   "dropped_retired": 0,
   "status_counts": {
-    "offline": 9,
-    "unverified": 5,
-    "working": 7
+    "offline": 10,
+    "unverified": 8,
+    "working": 30
   },
   "refused": [
     {
-      "key": "collegefootball|floridagators|nebraskacornhuskers",
-      "title": "Florida Gators vs. Nebraska Cornhuskers",
+      "key": "collegefootball|cornell|gonzaga",
+      "title": "Gonzaga vs. Cornell",
       "sport": "College Football",
       "entries": 1
     },
     {
-      "key": "collegefootball|florida|nebraska",
-      "title": "Nebraska vs. Florida",
+      "key": "collegefootball|dukebluedevils|virginiacavaliers",
+      "title": "Virginia Cavaliers vs. Duke Blue Devils",
       "sport": "College Football",
       "entries": 1
     },
     {
-      "key": "hockeyworldcupu20|latviau20|switzerlandu20",
-      "title": "Latvia U20 vs. Switzerland U20",
-      "sport": "Hockey World Cup U20",
-      "entries": 1
-    },
-    {
-      "key": "collegefootball|southernmethodist|ucla",
-      "title": "UCLA vs. Southern Methodist",
-      "sport": "College Football",
-      "entries": 1
-    },
-    {
-      "key": "collegefootball|appalachianstate|troy",
-      "title": "Appalachian State vs. Troy",
-      "sport": "College Football",
-      "entries": 1
-    },
-    {
-      "key": "collegefootball|maineblackbears|vermontcatamounts",
-      "title": "Maine Black Bears vs. Vermont Catamounts",
-      "sport": "College Football",
-      "entries": 1
-    },
-    {
-      "key": "worldjunioricehockeychampionships|latviau20|switzerlandu20",
-      "title": "Latvia U20 vs. Switzerland U20",
-      "sport": "World Junior Ice Hockey Championships",
-      "entries": 1
+      "key": "americanfootball|baltimoreravens|cincinnatibengals",
+      "title": "Baltimore Ravens vs. Cincinnati Bengals",
+      "sport": "American Football",
+      "entries": 3
     }
   ],
   "fixtures_detail": [
     {
-      "key": "collegefootball|floridagators|nebraskacornhuskers",
-      "title": "Florida Gators vs. Nebraska Cornhuskers",
+      "key": "collegefootball|baylor|missouri",
+      "title": "Missouri vs. Baylor",
       "sport": "College Football",
-      "entries": 1,
-      "working": 0,
-      "refused": true,
-      "feeds": [
-        {
-          "name": "[CFB] Florida Gators vs Nebraska Cornhuskers | English (STRMGATE)",
-          "url": "https://edge3.candyshop.st/live3/tv401874429/index.m3u8?st=epkp21UosKXot22TN-iKTg&e=1798747205",
-          "sha256": "510e16080fe5702577b311316b2f329fae816837dbd632993a75da01125e1af1",
-          "status": "unverified",
-          "outcome": "dropped_other",
-          "http_status": 0,
-          "reason": "signed or expiring URL",
-          "segment_ok": null,
-          "kind": "expiring"
-        }
-      ]
-    },
-    {
-      "key": "collegefootball|florida|nebraska",
-      "title": "Nebraska vs. Florida",
-      "sport": "College Football",
-      "entries": 1,
-      "working": 0,
-      "refused": true,
-      "feeds": [
-        {
-          "name": "[CFB] Nebraska vs Florida (iSTRMEAST)",
-          "url": "https://chatgpt.hereisman.net/playlist/63751/load-playlist",
-          "sha256": "b2ea6b95c2096f506cd5f481fbc85668747b7e47941ab687f83494cd3b62c7b8",
-          "status": "offline",
-          "outcome": "dropped_404",
-          "http_status": 404,
-          "reason": "HTTP 404",
-          "segment_ok": null,
-          "kind": ""
-        }
-      ]
-    },
-    {
-      "key": "hockeyworldcupu20|latviau20|switzerlandu20",
-      "title": "Latvia U20 vs. Switzerland U20",
-      "sport": "Hockey World Cup U20",
-      "entries": 1,
-      "working": 0,
-      "refused": true,
-      "feeds": [
-        {
-          "name": "[Hockey World Cup U20] Latvia U20 vs Switzerland U20 (FAWA)",
-          "url": "http://193.47.62.55/hls/J888AAA.m3u8",
-          "sha256": "152ed221bef4540c2648ba7449fc070374fa3d6507e8ff812fe357336b048ab7",
-          "status": "offline",
-          "outcome": "dropped_404",
-          "http_status": 404,
-          "reason": "HTTP 404",
-          "segment_ok": null,
-          "kind": ""
-        }
-      ]
-    },
-    {
-      "key": "nbabasketball|charlottehornets|sanantoniospurs",
-      "title": "Charlotte Hornets vs. San Antonio Spurs",
-      "sport": "NBA Basketball",
-      "entries": 4,
-      "working": 1,
+      "entries": 2,
+      "working": 2,
       "refused": false,
       "feeds": [
         {
-          "name": "[NBA Basketball] Charlotte Hornets vs San Antonio Spurs 2 (FAWA)",
-          "url": "https://live-ng.kinescopecdn.net/d67425d6-f418-43d7-9726-3a9472e9e892/master.m3u8",
-          "sha256": "75ea7c17efc3e98e4d3651140499ce8afa67a429d4b5eaaab9fac952da5e8488",
+          "name": "[CFB] Missouri vs Baylor (iSTRMEAST)",
+          "url": "https://chatgpt.hereisman.net/playlist/63802/load-playlist",
+          "sha256": "6777ea1caee92a3e51b4e03d99507dc77af34ce9d5ef7d1ff949a1b1d3256c9c",
           "status": "working",
           "outcome": "working",
           "http_status": 200,
-          "reason": "hls, segment ok (62158 bytes)",
+          "reason": "hls, segment ok (65536 bytes)",
           "segment_ok": true,
-          "kind": "hls-variant (2225 kbps)"
+          "kind": "hls-variant (4000 kbps)"
         },
         {
-          "name": "[NBA Basketball] Charlotte Hornets vs San Antonio Spurs (FAWA)",
-          "url": "http://193.47.62.55/hls/J888AAAA.m3u8",
-          "sha256": "90fb448904f8e00a9c53872c83fb450bd7fd775a19d6cfbbeda6943dc893e18e",
-          "status": "offline",
-          "outcome": "dropped_404",
-          "http_status": 404,
-          "reason": "HTTP 404",
-          "segment_ok": null,
-          "kind": ""
-        },
-        {
-          "name": "[NBA] Charlotte Hornets vs San Antonio Spurs (iSTRMEAST)",
-          "url": "https://chatgpt.hereisman.net/playlist/63765/load-playlist",
-          "sha256": "d29563e660d1aed7b0eeafd509511d621e2dcc6416dfac67f7bf01fb480203e6",
-          "status": "offline",
-          "outcome": "dropped_404",
-          "http_status": 404,
-          "reason": "HTTP 404",
-          "segment_ok": null,
-          "kind": ""
-        },
-        {
-          "name": "[NBA] San Antonio Spurs vs Charlotte Hornets | English (STRMGATE)",
-          "url": "https://edge1.candyshop.st/live3/tv401910226/index.m3u8?st=WpxJHUNVBXM-MG_T5cZiaA&e=1798750806",
-          "sha256": "bc120a5b0a75d990c0061d74e4199534dc4085733d2c4e5415207e3faa998a08",
-          "status": "unverified",
-          "outcome": "dropped_other",
-          "http_status": 0,
-          "reason": "signed or expiring URL",
-          "segment_ok": null,
-          "kind": "expiring"
-        }
-      ]
-    },
-    {
-      "key": "collegefootball|floridagators|nebraska",
-      "title": "Nebraska vs. Florida Gators",
-      "sport": "College Football",
-      "entries": 1,
-      "working": 1,
-      "refused": false,
-      "feeds": [
-        {
-          "name": "[NCAA American Football] Nebraska vs Florida Gators (FAWA)",
+          "name": "[NCAA American Football] Missouri vs Baylor (FAWA)",
           "url": "http://193.47.62.59/hls/J888.m3u8",
           "sha256": "8ca60f72025dd1abc565fe80c5e0bec0aaa9732f590ae3647cefc428cd6d581b",
           "status": "working",
@@ -204,112 +74,134 @@
       ]
     },
     {
-      "key": "collegefootball|southernmethodist|ucla",
-      "title": "UCLA vs. Southern Methodist",
-      "sport": "College Football",
-      "entries": 1,
-      "working": 0,
-      "refused": true,
-      "feeds": [
-        {
-          "name": "[NCAA American Football] UCLA vs Southern Methodist (FAWA)",
-          "url": "http://193.47.62.55/hls/5UUUA.m3u8",
-          "sha256": "ce08051cc15f4a12f63050a88ca89a06be4418eba440cef95dd77d9d32a0b3af",
-          "status": "offline",
-          "outcome": "dropped_404",
-          "http_status": 404,
-          "reason": "HTTP 404",
-          "segment_ok": null,
-          "kind": ""
-        }
-      ]
-    },
-    {
-      "key": "collegefootball|appalachianstate|troy",
-      "title": "Appalachian State vs. Troy",
-      "sport": "College Football",
-      "entries": 1,
-      "working": 0,
-      "refused": true,
-      "feeds": [
-        {
-          "name": "[NCAA Men] Appalachian State vs Troy (iSTRMEAST)",
-          "url": "https://chatgpt.hereisman.net/playlist/63766/load-playlist",
-          "sha256": "75e74a2d2fced0b98a0e51af48759796847b6a9aec57af90dc0ad725165b3683",
-          "status": "offline",
-          "outcome": "dropped_404",
-          "http_status": 404,
-          "reason": "HTTP 404",
-          "segment_ok": null,
-          "kind": ""
-        }
-      ]
-    },
-    {
-      "key": "collegefootball|maineblackbears|vermontcatamounts",
-      "title": "Maine Black Bears vs. Vermont Catamounts",
-      "sport": "College Football",
-      "entries": 1,
-      "working": 0,
-      "refused": true,
-      "feeds": [
-        {
-          "name": "[NCAA Women] Maine Black Bears vs Vermont Catamounts (iSTRMEAST)",
-          "url": "https://chatgpt.hereisman.net/playlist/63752/load-playlist",
-          "sha256": "ddd6006fbf07c812810b343226df1bb9e58938bd50d530377dd0595747fd8a81",
-          "status": "offline",
-          "outcome": "dropped_404",
-          "http_status": 404,
-          "reason": "HTTP 404",
-          "segment_ok": null,
-          "kind": ""
-        }
-      ]
-    },
-    {
-      "key": "nhlhockey|carolinahurricanes|detroitredwings",
-      "title": "Carolina Hurricanes vs. Detroit Red Wings",
-      "sport": "NHL Hockey",
+      "key": "hockeyworldcupu20|canadau20|czechrepublicu20",
+      "title": "Czech Republic U20 vs. Canada U20",
+      "sport": "Hockey World Cup U20",
       "entries": 2,
-      "working": 1,
+      "working": 2,
       "refused": false,
       "feeds": [
         {
-          "name": "[NHL] Carolina Hurricanes vs Detroit Red Wings | English (STRMGATE)",
-          "url": "https://candyshop.st/live3/tv401893036/index.m3u8?st=x85cOq2GwgBHTVO_OF0f8g&e=1798752607",
-          "sha256": "ba28e8132e85885eb300ddbd56faf631c7681775c60f4a07cee61a3a685a7e74",
-          "status": "unverified",
-          "outcome": "dropped_other",
-          "http_status": 0,
-          "reason": "signed or expiring URL",
-          "segment_ok": null,
-          "kind": "expiring"
-        },
-        {
-          "name": "[NHL Hockey] Detroit Red Wings vs Carolina Hurricanes (FAWA)",
-          "url": "https://live-ng.kinescopecdn.net/5a08031f-075a-4f77-b2eb-25d20df59b19/master.m3u8",
-          "sha256": "1b66f9ae26a46163f26f04481dec667c28c9b1115d8e7d72eac751def5bf4267",
+          "name": "[Hockey World Cup U20] Czech Republic U20 vs Canada U20 1 (FAWA)",
+          "url": "http://193.47.62.59/hls/OPPPAAAA.m3u8",
+          "sha256": "b73eba359cb1398be1813db8fa387ad4ab818907920215aeeea77d845e87ede7",
           "status": "working",
           "outcome": "working",
           "http_status": 200,
-          "reason": "hls, segment ok (62158 bytes)",
+          "reason": "hls, segment ok (65536 bytes)",
+          "segment_ok": true,
+          "kind": "hls-media"
+        },
+        {
+          "name": "[Hockey World Cup U20] Czech Republic U20 vs Canada U20 2 (FAWA)",
+          "url": "https://live-ng.kinescopecdn.net/6fc6ec88-623c-4de9-b11b-38fe7999a94f/master.m3u8",
+          "sha256": "610e102e1c3de3fb7294857f1a249af765d966c26d674ea92ea98e453368e12c",
+          "status": "working",
+          "outcome": "working",
+          "http_status": 200,
+          "reason": "hls, segment ok (65536 bytes)",
           "segment_ok": true,
           "kind": "hls-variant (2225 kbps)"
         }
       ]
     },
     {
-      "key": "nhlhockey|columbusbluejackets|washingtoncapitals",
-      "title": "Columbus Blue Jackets vs. Washington Capitals",
-      "sport": "NHL Hockey",
-      "entries": 2,
+      "key": "hockeyworldcupu20|finlandu20|slovakiau20",
+      "title": "Finland U20 vs. Slovakia U20",
+      "sport": "Hockey World Cup U20",
+      "entries": 1,
       "working": 1,
       "refused": false,
       "feeds": [
         {
-          "name": "[NHL Hockey] Columbus Blue Jackets vs Washington Capitals (FAWA)",
-          "url": "https://live-ng.kinescopecdn.net/7b808676-7b2d-47aa-8a93-a5c724ecceb3/master.m3u8",
-          "sha256": "0620f9e126882fee70616756a05a34fe515499e818ffcb3ec6c1c2287cf9af61",
+          "name": "[Hockey World Cup U20] Finland U20 vs Slovakia U20 2 (FAWA)",
+          "url": "https://live-ng.kinescopecdn.net/6b17a5ab-d9a2-4884-a177-50ccb93f7eac/master.m3u8",
+          "sha256": "5a6d8592989c4120ff5227729c47e918ca7428f5b17df2008afa47d4f2bec35c",
+          "status": "working",
+          "outcome": "working",
+          "http_status": 200,
+          "reason": "hls, segment ok (65536 bytes)",
+          "segment_ok": true,
+          "kind": "hls-variant (2225 kbps)"
+        }
+      ]
+    },
+    {
+      "key": "hockeyworldcupu20|swedenu20|usau20",
+      "title": "USA U20 vs. Sweden U20",
+      "sport": "Hockey World Cup U20",
+      "entries": 2,
+      "working": 2,
+      "refused": false,
+      "feeds": [
+        {
+          "name": "[Hockey World Cup U20] USA U20 vs Sweden U20 1 (FAWA)",
+          "url": "http://193.47.62.44/hls/OPPPAAAAA.m3u8",
+          "sha256": "a82a6451bd2c507e252c65fcc26a8a0bc982bc80ead4bfc772563a8493815a1e",
+          "status": "working",
+          "outcome": "working",
+          "http_status": 200,
+          "reason": "hls, segment ok (65536 bytes)",
+          "segment_ok": true,
+          "kind": "hls-media"
+        },
+        {
+          "name": "[Hockey World Cup U20] USA U20 vs Sweden U20 2 (FAWA)",
+          "url": "https://live-ng.kinescopecdn.net/4e8d11dd-1e69-41a2-85e9-0cca5f807b42/master.m3u8",
+          "sha256": "eb7bff0cd31a173ccbf8002e138f367914d153b28be8cc3313ba7ec6b5bef3fd",
+          "status": "working",
+          "outcome": "working",
+          "http_status": 200,
+          "reason": "hls, segment ok (65536 bytes)",
+          "segment_ok": true,
+          "kind": "hls-variant (2225 kbps)"
+        }
+      ]
+    },
+    {
+      "key": "nbabasketball|denvernuggets|minnesotatimberwolves",
+      "title": "Minnesota Timberwolves vs. Denver Nuggets",
+      "sport": "NBA Basketball",
+      "entries": 1,
+      "working": 1,
+      "refused": false,
+      "feeds": [
+        {
+          "name": "[NBA Basketball] Minnesota Timberwolves vs Denver Nuggets 2 (FAWA)",
+          "url": "https://live-ng.kinescopecdn.net/37ffcf2c-193d-45c9-ae13-976b3784b51b/master.m3u8",
+          "sha256": "89965a2a93bb8e588b67da0351f66b199d792e5a392e55be0a9fb9321ea1137b",
+          "status": "working",
+          "outcome": "working",
+          "http_status": 200,
+          "reason": "hls, segment ok (65536 bytes)",
+          "segment_ok": true,
+          "kind": "hls-variant (2225 kbps)"
+        }
+      ]
+    },
+    {
+      "key": "nbabasketball|losangeleslakers|neworleanspelicans",
+      "title": "New Orleans Pelicans vs. Los Angeles Lakers",
+      "sport": "NBA Basketball",
+      "entries": 5,
+      "working": 3,
+      "refused": false,
+      "feeds": [
+        {
+          "name": "[NBA Basketball] New Orleans Pelicans vs Los Angeles Lakers 1 (FAWA)",
+          "url": "http://193.47.62.59/hls/OPPPAAA.m3u8",
+          "sha256": "7428581dda497771cfa69d42fdfea20780d7e18b422147f692fd296df95d5fc1",
+          "status": "working",
+          "outcome": "working",
+          "http_status": 200,
+          "reason": "hls, segment ok (65536 bytes)",
+          "segment_ok": true,
+          "kind": "hls-media"
+        },
+        {
+          "name": "[NBA Basketball] New Orleans Pelicans vs Los Angeles Lakers 2 (FAWA)",
+          "url": "https://live-ng.kinescopecdn.net/fd34effa-a798-4943-861e-631b6c241e3d/master.m3u8",
+          "sha256": "2119adc791dece10a60da99b27de7cae979399dc453cbab9250134988b988b78",
           "status": "working",
           "outcome": "working",
           "http_status": 200,
@@ -318,9 +210,204 @@
           "kind": "hls-variant (2225 kbps)"
         },
         {
-          "name": "[NHL] Washington Capitals vs Columbus Blue Jackets | English (STRMGATE)",
-          "url": "https://candyshop.st/live3/tv401893038/index.m3u8?st=KAfXCoIKHcFtqj5Z0SE5Bg&e=1798752609",
-          "sha256": "539547e01e5fcc5b740e95f771baee40783b28ad2af8c73e90691bd5301d46ad",
+          "name": "[NBA] Los Angeles Lakers vs New Orleans Pelicans | English (STRMGATE)",
+          "url": "https://edge3.candyshop.st/live3/tv401910232/index.m3u8?st=r85SJ1F8z-N2_5qHlN-lOg&e=1798774205",
+          "sha256": "64d9cc19571d146fd99926f944a59f6ad96f6daa4fc4012aa27fe87d1c5e6a56",
+          "status": "unverified",
+          "outcome": "dropped_other",
+          "http_status": 0,
+          "reason": "signed or expiring URL",
+          "segment_ok": null,
+          "kind": "expiring"
+        },
+        {
+          "name": "[NBA] Los Angeles Lakers vs New Orleans Pelicans (MP66)",
+          "url": "https://node-8bba18be.mlb9.com/6b376b17.3ecb80a6i5c3b601d.20dec.aad01606/free.live.nba/master.m3u8",
+          "sha256": "adf1e0523ecd3d098d1284100fb820a54099a143e793e4892b41fc0827162711",
+          "status": "offline",
+          "outcome": "dropped_other",
+          "http_status": 200,
+          "reason": "html page, not a stream",
+          "segment_ok": null,
+          "kind": "html/text page, not a stream"
+        },
+        {
+          "name": "[NBA] New Orleans Pelicans vs Los Angeles Lakers (iSTRMEAST)",
+          "url": "https://chatgpt.hereisman.net/playlist/63809/load-playlist",
+          "sha256": "b8f9cef969b5105711db7697e36aa7f73737263c7861c281c30bd239a3c6ce77",
+          "status": "working",
+          "outcome": "working",
+          "http_status": 200,
+          "reason": "hls, segment ok (65536 bytes)",
+          "segment_ok": true,
+          "kind": "hls-variant (4000 kbps)"
+        }
+      ]
+    },
+    {
+      "key": "nbabasketball|miamiheat|oklahomacitythunder",
+      "title": "Oklahoma City Thunder vs. Miami Heat",
+      "sport": "NBA Basketball",
+      "entries": 5,
+      "working": 3,
+      "refused": false,
+      "feeds": [
+        {
+          "name": "[NBA Basketball] Oklahoma City Thunder vs Miami Heat 1 (FAWA)",
+          "url": "http://193.47.62.44/hls/OPPPAA.m3u8",
+          "sha256": "115ebc35c13a280069e3a7ed4e54db8d824d37349a50379cf0884cf3d94c3423",
+          "status": "working",
+          "outcome": "working",
+          "http_status": 200,
+          "reason": "hls, segment ok (65536 bytes)",
+          "segment_ok": true,
+          "kind": "hls-media"
+        },
+        {
+          "name": "[NBA Basketball] Oklahoma City Thunder vs Miami Heat 2 (FAWA)",
+          "url": "https://live-ng.kinescopecdn.net/8696a979-b055-4817-8076-f99e87032fb6/master.m3u8",
+          "sha256": "6edd681a00ef87c9e41ea092e8359eec3b1e090366f06b4cc25f55f81976f773",
+          "status": "working",
+          "outcome": "working",
+          "http_status": 200,
+          "reason": "hls, segment ok (65536 bytes)",
+          "segment_ok": true,
+          "kind": "hls-variant (2225 kbps)"
+        },
+        {
+          "name": "[NBA] Miami Heat vs Oklahoma City Thunder | English (STRMGATE)",
+          "url": "https://edge.candyshop.st/live3/tv401910233/index.m3u8?st=r0NgdUO6c1RaUzcHUk-7aw&e=1798774206",
+          "sha256": "e755d6b3739f94ff9ad93dfb822bd879accfab20a1ba7a90288a388a4ad284e7",
+          "status": "unverified",
+          "outcome": "dropped_other",
+          "http_status": 0,
+          "reason": "signed or expiring URL",
+          "segment_ok": null,
+          "kind": "expiring"
+        },
+        {
+          "name": "[NBA] Miami Heat vs Oklahoma City Thunder (MP66)",
+          "url": "https://node-8bba18be.mlb9.com/6b376b17.dd419d56i5c3b601d.20dfa.348d17aa/free.live.nba/master.m3u8",
+          "sha256": "1b94fd2a5528ca3dee6cd528ae465cf5194ec4572664ab9a2399f5bd5a2fe0a2",
+          "status": "offline",
+          "outcome": "dropped_other",
+          "http_status": 200,
+          "reason": "html page, not a stream",
+          "segment_ok": null,
+          "kind": "html/text page, not a stream"
+        },
+        {
+          "name": "[NBA] Oklahoma City Thunder vs Miami Heat (iSTRMEAST)",
+          "url": "https://chatgpt.hereisman.net/playlist/63808/load-playlist",
+          "sha256": "5113cbece476f3c83c620558ce3359d622b788216051d28e942ba9786b813ee1",
+          "status": "working",
+          "outcome": "working",
+          "http_status": 200,
+          "reason": "hls, segment ok (65536 bytes)",
+          "segment_ok": true,
+          "kind": "hls-variant (4000 kbps)"
+        }
+      ]
+    },
+    {
+      "key": "nbabasketball|newyorkknicks|phoenixsuns",
+      "title": "Phoenix Suns vs. New York Knicks",
+      "sport": "NBA Basketball",
+      "entries": 5,
+      "working": 3,
+      "refused": false,
+      "feeds": [
+        {
+          "name": "[NBA Basketball] Phoenix Suns vs New York Knicks 1 (FAWA)",
+          "url": "http://193.47.62.41/hls/OPPPA.m3u8",
+          "sha256": "4e6eba69b4a1d516f6d7979119311afd1d4d0c5def0cff3bdd6a3a6a0252b363",
+          "status": "working",
+          "outcome": "working",
+          "http_status": 200,
+          "reason": "hls, segment ok (65536 bytes)",
+          "segment_ok": true,
+          "kind": "hls-media"
+        },
+        {
+          "name": "[NBA Basketball] Phoenix Suns vs New York Knicks 2 (FAWA)",
+          "url": "https://live-ng.kinescopecdn.net/418ed5ea-bca2-4a53-9865-82371d2007dc/master.m3u8",
+          "sha256": "7d92694a446a37cf8d2b774855893657386f26bd0078258645e6f7464c01ff32",
+          "status": "working",
+          "outcome": "working",
+          "http_status": 200,
+          "reason": "hls, segment ok (65536 bytes)",
+          "segment_ok": true,
+          "kind": "hls-variant (2225 kbps)"
+        },
+        {
+          "name": "[NBA] New York Knicks vs Phoenix Suns | English (STRMGATE)",
+          "url": "https://edge1.candyshop.st/live3/tv401910234/index.m3u8?st=vhVU2h_0gJlyfz3JZVeTKA&e=1798777806",
+          "sha256": "9f15fe343580e63ce79109214edfc91855c3eae5b83442998467dad1760ac1ee",
+          "status": "unverified",
+          "outcome": "dropped_other",
+          "http_status": 0,
+          "reason": "signed or expiring URL",
+          "segment_ok": null,
+          "kind": "expiring"
+        },
+        {
+          "name": "[NBA] New York Knicks vs Phoenix Suns (MP66)",
+          "url": "https://node-8bba18be.mlb9.com/6b377925.6dfaa229i5c3b601d.20e12.e661b682/free.live.nba/master.m3u8",
+          "sha256": "6d501acccf2568944e9d39150535b3d5ea0b45e731bd3e01326f425fde7dfc9b",
+          "status": "offline",
+          "outcome": "dropped_other",
+          "http_status": 200,
+          "reason": "html page, not a stream",
+          "segment_ok": null,
+          "kind": "html/text page, not a stream"
+        },
+        {
+          "name": "[NBA] Phoenix Suns vs New York Knicks (iSTRMEAST)",
+          "url": "https://chatgpt.hereisman.net/playlist/63816/load-playlist",
+          "sha256": "6c640ade11186115fe548c1bcc6655f8cf02aaa20d62eeb2fb3079cfe98116c8",
+          "status": "working",
+          "outcome": "working",
+          "http_status": 200,
+          "reason": "hls, segment ok (65536 bytes)",
+          "segment_ok": true,
+          "kind": "hls-variant (4000 kbps)"
+        }
+      ]
+    },
+    {
+      "key": "nbabasketball|brooklynnets|sacramentokings",
+      "title": "Sacramento Kings vs. Brooklyn Nets",
+      "sport": "NBA Basketball",
+      "entries": 3,
+      "working": 2,
+      "refused": false,
+      "feeds": [
+        {
+          "name": "[NBA Basketball] Sacramento Kings vs Brooklyn Nets 1 (FAWA)",
+          "url": "http://193.47.62.41/hls/OPPP.m3u8",
+          "sha256": "8e0ec21fbe18bb20e05c16a93dadaaa8e1cee787b096707606a4cfc3ad46fb7b",
+          "status": "working",
+          "outcome": "working",
+          "http_status": 200,
+          "reason": "hls, segment ok (65536 bytes)",
+          "segment_ok": true,
+          "kind": "hls-media"
+        },
+        {
+          "name": "[NBA Basketball] Sacramento Kings vs Brooklyn Nets 2 (FAWA)",
+          "url": "https://live-ng.kinescopecdn.net/493808aa-4dab-4672-b9c0-47a85b2a5539/master.m3u8",
+          "sha256": "b26b4880d7ec755a01ce728b7aba6fb123bfd437d8b0673bba060a3f56b927b7",
+          "status": "working",
+          "outcome": "working",
+          "http_status": 200,
+          "reason": "hls, segment ok (62299 bytes)",
+          "segment_ok": true,
+          "kind": "hls-variant (2225 kbps)"
+        },
+        {
+          "name": "[NBA] Brooklyn Nets vs Sacramento Kings | English (STRMGATE)",
+          "url": "https://candyshop.st/live3/tv401910231/index.m3u8?st=Qwh_510mcsUs2XkE03nSUw&e=1798777806",
+          "sha256": "24be90cc24dd4e54133c0f3bdae2c1b5e609ccc93c23470ccb916815d973a1cc",
           "status": "unverified",
           "outcome": "dropped_other",
           "http_status": 0,
@@ -331,55 +418,301 @@
       ]
     },
     {
-      "key": "nhlhockey|ottawasenators|pittsburghpenguins",
-      "title": "Ottawa Senators vs. Pittsburgh Penguins",
-      "sport": "NHL Hockey",
+      "key": "collegefootball|cornell|gonzaga",
+      "title": "Gonzaga vs. Cornell",
+      "sport": "College Football",
+      "entries": 1,
+      "working": 0,
+      "refused": true,
+      "feeds": [
+        {
+          "name": "[NCAA Men] Gonzaga vs Cornell (iSTRMEAST)",
+          "url": "https://chatgpt.hereisman.net/playlist/63804/load-playlist",
+          "sha256": "8778fb6cab328cff67f28fa2a34801c3a0e842577167c98adb99c063c0619708",
+          "status": "offline",
+          "outcome": "dropped_404",
+          "http_status": 404,
+          "reason": "HTTP 404",
+          "segment_ok": null,
+          "kind": ""
+        }
+      ]
+    },
+    {
+      "key": "collegefootball|northtexas|wichitastate",
+      "title": "Wichita State vs. North Texas",
+      "sport": "College Football",
       "entries": 1,
       "working": 1,
       "refused": false,
       "feeds": [
         {
-          "name": "[NHL Hockey] Ottawa Senators vs Pittsburgh Penguins (FAWA)",
-          "url": "https://live-ng.kinescopecdn.net/ab58df5f-bf33-4b23-8d72-4e152aee7cfb/master.m3u8",
-          "sha256": "29ecd96b309f95e5ad296869879b97370e8eb797119fbc0c633b4617be723d2c",
+          "name": "[NCAA Men] Wichita State vs North Texas (iSTRMEAST)",
+          "url": "https://chatgpt.hereisman.net/playlist/63803/load-playlist",
+          "sha256": "3808d3a2b6913c65f30ceb20c76ae7d82ac810d0d76b0d58175c6b2afa0b7abb",
           "status": "working",
           "outcome": "working",
           "http_status": 200,
-          "reason": "hls, segment ok (62158 bytes)",
+          "reason": "hls, segment ok (65536 bytes)",
           "segment_ok": true,
-          "kind": "hls-variant (2225 kbps)"
+          "kind": "hls-variant (4000 kbps)"
         }
       ]
     },
     {
-      "key": "nhlhockey|montrealcanadiens|tampabaylightning",
-      "title": "Tampa Bay Lightning vs. Montreal Canadiens",
-      "sport": "NHL Hockey",
-      "entries": 2,
+      "key": "collegefootball|oklahomasooners|olemissrebels",
+      "title": "Ole Miss Rebels vs. Oklahoma Sooners",
+      "sport": "College Football",
+      "entries": 1,
       "working": 1,
       "refused": false,
       "feeds": [
         {
-          "name": "[NHL Hockey] Tampa Bay Lightning vs Montreal Canadiens (FAWA)",
-          "url": "https://live-ng.kinescopecdn.net/eeaf663d-1337-425a-8802-bf12ef1efd1a/master.m3u8",
-          "sha256": "2ef4bebe944cf3e91dbabac095de6698900e9e4f0aa4b7902df01aa69703a0d1",
+          "name": "[NCAA Women] Ole Miss Rebels vs Oklahoma Sooners (iSTRMEAST)",
+          "url": "https://chatgpt.hereisman.net/playlist/63805/load-playlist",
+          "sha256": "25c7004fa0799dda397c405f4f917f18bd7a490a84277cee65ca1045d6807489",
           "status": "working",
           "outcome": "working",
           "http_status": 200,
-          "reason": "hls, segment ok (62158 bytes)",
+          "reason": "hls, segment ok (65536 bytes)",
           "segment_ok": true,
-          "kind": "hls-variant (2225 kbps)"
-        },
+          "kind": "hls-variant (4000 kbps)"
+        }
+      ]
+    },
+    {
+      "key": "collegefootball|arkansasrazorbacks|vanderbiltcommodores",
+      "title": "Vanderbilt Commodores vs. Arkansas Razorbacks",
+      "sport": "College Football",
+      "entries": 1,
+      "working": 1,
+      "refused": false,
+      "feeds": [
         {
-          "name": "[NHL] Montreal Canadiens vs Tampa Bay Lightning | English (STRMGATE)",
-          "url": "https://edge2.candyshop.st/live3/tv401893037/index.m3u8?st=UqPLz7TRdJT6uTQThd-KaA&e=1798752608",
-          "sha256": "0d0e45e90e75317d6cb7804346e50ff21202fc264b54e5b80984754915a722ad",
+          "name": "[NCAA Women] Vanderbilt Commodores vs Arkansas Razorbacks (iSTRMEAST)",
+          "url": "https://chatgpt.hereisman.net/playlist/63813/load-playlist",
+          "sha256": "60d8eacc236459d86b7c18c3708633cf9a23c6183ee3bc54025cbd36875ff561",
+          "status": "working",
+          "outcome": "working",
+          "http_status": 200,
+          "reason": "hls, segment ok (65536 bytes)",
+          "segment_ok": true,
+          "kind": "hls-variant (4000 kbps)"
+        }
+      ]
+    },
+    {
+      "key": "collegefootball|dukebluedevils|virginiacavaliers",
+      "title": "Virginia Cavaliers vs. Duke Blue Devils",
+      "sport": "College Football",
+      "entries": 1,
+      "working": 0,
+      "refused": true,
+      "feeds": [
+        {
+          "name": "[NCAA Women] Virginia Cavaliers vs Duke Blue Devils (iSTRMEAST)",
+          "url": "https://chatgpt.hereisman.net/playlist/63806/load-playlist",
+          "sha256": "34ddcebb6bc2ee83e2e944f44bbfd0798d09160c5d756f2cdb848acd2c65e5ca",
+          "status": "offline",
+          "outcome": "dropped_404",
+          "http_status": 404,
+          "reason": "HTTP 404",
+          "segment_ok": null,
+          "kind": ""
+        }
+      ]
+    },
+    {
+      "key": "americanfootball|baltimoreravens|cincinnatibengals",
+      "title": "Baltimore Ravens vs. Cincinnati Bengals",
+      "sport": "American Football",
+      "entries": 3,
+      "working": 0,
+      "refused": true,
+      "feeds": [
+        {
+          "name": "[NFL] Baltimore Ravens vs Cincinnati Bengals | English (STRMGATE)",
+          "url": "https://edge.candyshop.st/live3/tv401873156/index.m3u8?st=MP6LwC2FChmpyvSn_we_AA&e=1798776006",
+          "sha256": "d749b35db2a53ad9b3157f8c1d0e5e8a8da165c3c942dfe23dafcceb2d8d1a12",
           "status": "unverified",
           "outcome": "dropped_other",
           "http_status": 0,
           "reason": "signed or expiring URL",
           "segment_ok": null,
           "kind": "expiring"
+        },
+        {
+          "name": "[NFL] Baltimore Ravens vs Cincinnati Bengals (MP66)",
+          "url": "https://node-e4c190ee.4587.website/6b37721e.16367569i5c3b601d.1fc8c.622c204b/free.live.nfl/master.m3u8",
+          "sha256": "57be05d5c65d71c597b7322525921352d274b6236e08df05321ebc5b6451a51b",
+          "status": "offline",
+          "outcome": "dropped_other",
+          "http_status": 200,
+          "reason": "html page, not a stream",
+          "segment_ok": null,
+          "kind": "html/text page, not a stream"
+        },
+        {
+          "name": "[NFL] Cincinnati Bengals vs Baltimore Ravens (iSTRMEAST)",
+          "url": "https://chatgpt.hereisman.net/playlist/63797/load-playlist",
+          "sha256": "1b7e554ec98e46ceb7cb29d6f33ea3c49fa0b00c51304dc284c67f1fd2b2b9e8",
+          "status": "offline",
+          "outcome": "dropped_404",
+          "http_status": 200,
+          "reason": "playlist only, HTTP 404",
+          "segment_ok": false,
+          "kind": "hls-variant (10000 kbps)"
+        }
+      ]
+    },
+    {
+      "key": "nhlhockey|calgaryflames|winnipegjets",
+      "title": "Calgary Flames vs. Winnipeg Jets",
+      "sport": "NHL Hockey",
+      "entries": 4,
+      "working": 2,
+      "refused": false,
+      "feeds": [
+        {
+          "name": "[NHL] Calgary Flames vs Winnipeg Jets (iSTRMEAST)",
+          "url": "https://chatgpt.hereisman.net/playlist/63807/load-playlist",
+          "sha256": "1ef84f99cb542c03b1de74dd62effff7a92f3f24d5cd628ddbebe0e9845b7d6b",
+          "status": "working",
+          "outcome": "working",
+          "http_status": 200,
+          "reason": "hls, segment ok (65536 bytes)",
+          "segment_ok": true,
+          "kind": "hls-variant (4000 kbps)"
+        },
+        {
+          "name": "[NHL Hockey] Calgary Flames vs Winnipeg Jets (FAWA)",
+          "url": "https://live-ng.kinescopecdn.net/1e94c7a3-c51e-4a73-a274-829b48db16ef/master.m3u8",
+          "sha256": "fac06ec7e63711ed04e26874495cb69de5a7e290f44a5401887d2288d66e898c",
+          "status": "working",
+          "outcome": "working",
+          "http_status": 200,
+          "reason": "hls, segment ok (65536 bytes)",
+          "segment_ok": true,
+          "kind": "hls-variant (2225 kbps)"
+        },
+        {
+          "name": "[NHL] Winnipeg Jets vs Calgary Flames | English (STRMGATE)",
+          "url": "https://edge1.candyshop.st/live3/tv401893040/index.m3u8?st=oqIqklkWr5snFHLcoomRDg&e=1798774206",
+          "sha256": "d5d6d4b72f0fd5f547c12fd7ad42a76884c4ef7789f3c91c6a11175dbd6d9878",
+          "status": "unverified",
+          "outcome": "dropped_other",
+          "http_status": 0,
+          "reason": "signed or expiring URL",
+          "segment_ok": null,
+          "kind": "expiring"
+        },
+        {
+          "name": "[NHL] Winnipeg Jets vs Calgary Flames (MP66)",
+          "url": "https://node-025d151e.mlb9.com/6b37721e.6561fac0i5c3b601d.21a58.3f366e9d/free.live.sportsnet/master.m3u8",
+          "sha256": "a7121ce3240c0ea141464b0dbc844f2f3642819a92fab741041235724f5ebab4",
+          "status": "offline",
+          "outcome": "dropped_other",
+          "http_status": 200,
+          "reason": "html page, not a stream",
+          "segment_ok": null,
+          "kind": "html/text page, not a stream"
+        }
+      ]
+    },
+    {
+      "key": "nhlhockey|coloradoavalanche|utahmammoth",
+      "title": "Colorado Avalanche vs. Utah Mammoth",
+      "sport": "NHL Hockey",
+      "entries": 3,
+      "working": 1,
+      "refused": false,
+      "feeds": [
+        {
+          "name": "[NHL] Colorado Avalanche vs Utah Mammoth | English (STRMGATE)",
+          "url": "https://edge3.candyshop.st/live3/tv401891812/index.m3u8?st=KIlP8_Z7o_hbELs_xrfLbQ&e=1798777807",
+          "sha256": "49fb429926a238126b79c0074c9eaf43ea7ab11a58b4c517b2b892a723f341af",
+          "status": "unverified",
+          "outcome": "dropped_other",
+          "http_status": 0,
+          "reason": "signed or expiring URL",
+          "segment_ok": null,
+          "kind": "expiring"
+        },
+        {
+          "name": "[NHL] Colorado Avalanche vs Utah Mammoth (MP66)",
+          "url": "https://node-f812d9ee.4587.website/6b374ef7.d9bd9b1ci5c3b601d.217da.2b700059/free.live.sportsnet/master.m3u8",
+          "sha256": "9822441ca7d9a0667a2a7ba4654adf6630224fec53cb8c3c3e3c1a656bb3d2f1",
+          "status": "offline",
+          "outcome": "dropped_other",
+          "http_status": 200,
+          "reason": "html page, not a stream",
+          "segment_ok": null,
+          "kind": "html/text page, not a stream"
+        },
+        {
+          "name": "[NHL Hockey] Utah Mammoth vs Colorado Avalanche (FAWA)",
+          "url": "https://live-ng.kinescopecdn.net/8ed5a7dc-9813-48ed-8526-4760873bdd57/master.m3u8",
+          "sha256": "56c7b6bbcddb9bfc1581b742b1218abbc3f3b06db24501a3b54a381befaed386",
+          "status": "working",
+          "outcome": "working",
+          "http_status": 200,
+          "reason": "hls, segment ok (65536 bytes)",
+          "segment_ok": true,
+          "kind": "hls-variant (2225 kbps)"
+        }
+      ]
+    },
+    {
+      "key": "nhlhockey|dallasstars|newyorkrangers",
+      "title": "Dallas Stars vs. New York Rangers",
+      "sport": "NHL Hockey",
+      "entries": 4,
+      "working": 2,
+      "refused": false,
+      "feeds": [
+        {
+          "name": "[NHL] Dallas Stars vs New York Rangers (iSTRMEAST)",
+          "url": "https://chatgpt.hereisman.net/playlist/63815/load-playlist",
+          "sha256": "c09aeee0fa1534d3016996e0f2c2a7c6ce48c13113a3eb3d0e3d8e63fc4f26fd",
+          "status": "working",
+          "outcome": "working",
+          "http_status": 200,
+          "reason": "hls, segment ok (65536 bytes)",
+          "segment_ok": true,
+          "kind": "hls-variant (4000 kbps)"
+        },
+        {
+          "name": "[NHL Hockey] Dallas Stars vs New York Rangers (FAWA)",
+          "url": "https://live-ng.kinescopecdn.net/59e63d33-215a-45e9-8533-ade96053086c/master.m3u8",
+          "sha256": "b6de7b8fb3179dc6ac8b6ad6942eb932abfed761b0e144a044d089660e9b7c76",
+          "status": "working",
+          "outcome": "working",
+          "http_status": 200,
+          "reason": "hls, segment ok (65536 bytes)",
+          "segment_ok": true,
+          "kind": "hls-variant (2225 kbps)"
+        },
+        {
+          "name": "[NHL] New York Rangers vs Dallas Stars | English (STRMGATE)",
+          "url": "https://edge3.candyshop.st/live3/tv401893041/index.m3u8?st=lUTda_r7oG8nmOvhUnotbA&e=1798777808",
+          "sha256": "a797b23d292626a39785be7a8dc1ad39a9156858966a37486ab586d43367f821",
+          "status": "unverified",
+          "outcome": "dropped_other",
+          "http_status": 0,
+          "reason": "signed or expiring URL",
+          "segment_ok": null,
+          "kind": "expiring"
+        },
+        {
+          "name": "[NHL] New York Rangers vs Dallas Stars (MP66)",
+          "url": "https://node-bc3f5edb.mlb9.com/6b37802d.bd105591i5c3b601d.21a59.71d32ef2/free.live.sportsnet/master.m3u8",
+          "sha256": "c2733e03c596e614320822434197c5cd767c13c8dd971d0d926feeddbd67dc24",
+          "status": "offline",
+          "outcome": "dropped_other",
+          "http_status": 200,
+          "reason": "html page, not a stream",
+          "segment_ok": null,
+          "kind": "html/text page, not a stream"
         }
       ]
     },
@@ -405,81 +738,75 @@
       ]
     },
     {
-      "key": "worldjunioricehockeychampionships|latviau20|switzerlandu20",
-      "title": "Latvia U20 vs. Switzerland U20",
-      "sport": "World Junior Ice Hockey Championships",
+      "key": "professionalwomenshockeyleague|hamiltonhavoc|minnesotafrost",
+      "title": "Minnesota Frost vs. Hamilton Havoc",
+      "sport": "Professional Women's Hockey League",
       "entries": 1,
-      "working": 0,
-      "refused": true,
+      "working": 1,
+      "refused": false,
       "feeds": [
         {
-          "name": "[World Junior Ice Hockey Championships] Latvia U20 vs Switzerland U20 (iSTRMEAST)",
-          "url": "https://chatgpt.hereisman.net/playlist/63748/load-playlist",
-          "sha256": "c55feb10f99ed9962a98873abd46b5a1626e2475656c9517b20fc3cf04fd050b",
-          "status": "offline",
-          "outcome": "dropped_404",
-          "http_status": 404,
-          "reason": "HTTP 404",
-          "segment_ok": null,
-          "kind": ""
+          "name": "[Professional Women's Hockey League] Minnesota Frost vs Hamilton Havoc (iSTRMEAST)",
+          "url": "https://chatgpt.hereisman.net/playlist/63811/load-playlist",
+          "sha256": "143c176c886f4c1f0ef8ae9ba8d02fc8c2f4dfe675912f008fa23005b0ba0bc3",
+          "status": "working",
+          "outcome": "working",
+          "http_status": 200,
+          "reason": "hls, segment ok (65536 bytes)",
+          "segment_ok": true,
+          "kind": "hls-variant (4000 kbps)"
+        }
+      ]
+    },
+    {
+      "key": "worldjunioricehockeychampionships|swedenu20|usau20",
+      "title": "USA U20 vs. Sweden U20",
+      "sport": "World Junior Ice Hockey Championships",
+      "entries": 1,
+      "working": 1,
+      "refused": false,
+      "feeds": [
+        {
+          "name": "[World Junior Ice Hockey Championships] USA U20 vs Sweden U20 (iSTRMEAST)",
+          "url": "https://chatgpt.hereisman.net/playlist/63812/load-playlist",
+          "sha256": "c2a228ffff4100739e21f7e29dab98c4e185f7c1db2d39c9369abf5bb3b2e9c4",
+          "status": "working",
+          "outcome": "working",
+          "http_status": 200,
+          "reason": "hls, segment ok (65536 bytes)",
+          "segment_ok": true,
+          "kind": "hls-variant (4000 kbps)"
         }
       ]
     }
   ],
-  "singleton_feeds": [
-    {
-      "name": "[Boxing] Mafia Boxing Ratiba ya Vitasa (FAWA)",
-      "url": "http://193.47.62.41/hls/S777a.m3u8",
-      "sha256": "6c647f40b906ee2f6c05b67a4c8c567872ee18d19286e9c006f5f035c2fd212c",
-      "status": "offline",
-      "outcome": "dropped_404",
-      "http_status": 404,
-      "reason": "HTTP 404",
-      "segment_ok": null,
-      "kind": ""
-    }
-  ],
+  "singleton_feeds": [],
   "dropped_event_url_sha256": [
-    "0d0e45e90e75317d6cb7804346e50ff21202fc264b54e5b80984754915a722ad",
-    "152ed221bef4540c2648ba7449fc070374fa3d6507e8ff812fe357336b048ab7",
-    "510e16080fe5702577b311316b2f329fae816837dbd632993a75da01125e1af1",
-    "539547e01e5fcc5b740e95f771baee40783b28ad2af8c73e90691bd5301d46ad",
-    "6c647f40b906ee2f6c05b67a4c8c567872ee18d19286e9c006f5f035c2fd212c",
-    "75e74a2d2fced0b98a0e51af48759796847b6a9aec57af90dc0ad725165b3683",
-    "90fb448904f8e00a9c53872c83fb450bd7fd775a19d6cfbbeda6943dc893e18e",
-    "b2ea6b95c2096f506cd5f481fbc85668747b7e47941ab687f83494cd3b62c7b8",
-    "ba28e8132e85885eb300ddbd56faf631c7681775c60f4a07cee61a3a685a7e74",
-    "bc120a5b0a75d990c0061d74e4199534dc4085733d2c4e5415207e3faa998a08",
-    "c55feb10f99ed9962a98873abd46b5a1626e2475656c9517b20fc3cf04fd050b",
-    "ce08051cc15f4a12f63050a88ca89a06be4418eba440cef95dd77d9d32a0b3af",
-    "d29563e660d1aed7b0eeafd509511d621e2dcc6416dfac67f7bf01fb480203e6",
-    "ddd6006fbf07c812810b343226df1bb9e58938bd50d530377dd0595747fd8a81"
+    "1b7e554ec98e46ceb7cb29d6f33ea3c49fa0b00c51304dc284c67f1fd2b2b9e8",
+    "1b94fd2a5528ca3dee6cd528ae465cf5194ec4572664ab9a2399f5bd5a2fe0a2",
+    "24be90cc24dd4e54133c0f3bdae2c1b5e609ccc93c23470ccb916815d973a1cc",
+    "34ddcebb6bc2ee83e2e944f44bbfd0798d09160c5d756f2cdb848acd2c65e5ca",
+    "49fb429926a238126b79c0074c9eaf43ea7ab11a58b4c517b2b892a723f341af",
+    "57be05d5c65d71c597b7322525921352d274b6236e08df05321ebc5b6451a51b",
+    "64d9cc19571d146fd99926f944a59f6ad96f6daa4fc4012aa27fe87d1c5e6a56",
+    "6d501acccf2568944e9d39150535b3d5ea0b45e731bd3e01326f425fde7dfc9b",
+    "8778fb6cab328cff67f28fa2a34801c3a0e842577167c98adb99c063c0619708",
+    "9822441ca7d9a0667a2a7ba4654adf6630224fec53cb8c3c3e3c1a656bb3d2f1",
+    "9f15fe343580e63ce79109214edfc91855c3eae5b83442998467dad1760ac1ee",
+    "a7121ce3240c0ea141464b0dbc844f2f3642819a92fab741041235724f5ebab4",
+    "a797b23d292626a39785be7a8dc1ad39a9156858966a37486ab586d43367f821",
+    "adf1e0523ecd3d098d1284100fb820a54099a143e793e4892b41fc0827162711",
+    "c2733e03c596e614320822434197c5cd767c13c8dd971d0d926feeddbd67dc24",
+    "d5d6d4b72f0fd5f547c12fd7ad42a76884c4ef7789f3c91c6a11175dbd6d9878",
+    "d749b35db2a53ad9b3157f8c1d0e5e8a8da165c3c942dfe23dafcceb2d8d1a12",
+    "e755d6b3739f94ff9ad93dfb822bd879accfab20a1ba7a90288a388a4ad284e7"
   ],
   "retired_event_url_sha256": [],
   "newly_retired_event_url_sha256": [
-    "152ed221bef4540c2648ba7449fc070374fa3d6507e8ff812fe357336b048ab7",
-    "6c647f40b906ee2f6c05b67a4c8c567872ee18d19286e9c006f5f035c2fd212c",
-    "75e74a2d2fced0b98a0e51af48759796847b6a9aec57af90dc0ad725165b3683",
-    "90fb448904f8e00a9c53872c83fb450bd7fd775a19d6cfbbeda6943dc893e18e",
-    "b2ea6b95c2096f506cd5f481fbc85668747b7e47941ab687f83494cd3b62c7b8",
-    "c55feb10f99ed9962a98873abd46b5a1626e2475656c9517b20fc3cf04fd050b",
-    "ce08051cc15f4a12f63050a88ca89a06be4418eba440cef95dd77d9d32a0b3af",
-    "d29563e660d1aed7b0eeafd509511d621e2dcc6416dfac67f7bf01fb480203e6",
-    "ddd6006fbf07c812810b343226df1bb9e58938bd50d530377dd0595747fd8a81"
+    "1b7e554ec98e46ceb7cb29d6f33ea3c49fa0b00c51304dc284c67f1fd2b2b9e8",
+    "34ddcebb6bc2ee83e2e944f44bbfd0798d09160c5d756f2cdb848acd2c65e5ca",
+    "8778fb6cab328cff67f28fa2a34801c3a0e842577167c98adb99c063c0619708"
   ],
-  "playlist_entries": 23705,
-  "playlist": "/workspace/chats/cfec6d90c2099bc04a98543f/playlists/PremiumTV.m3u",
-  "applied": true,
-  "derived": [
-    {
-      "file": "playlists/countries/USA.m3u",
-      "removed": 14,
-      "entries": 5665
-    },
-    {
-      "file": "playlists/live/USA.m3u",
-      "removed": 14,
-      "entries": 5665
-    }
-  ]
+  "playlist": "/home/runner/work/PremiumTV/PremiumTV/playlists/PremiumTV.m3u",
+  "applied": true
 }
