@@ -8,7 +8,7 @@ server, no build step — published with GitHub Pages.
 
 ## What the page does
 
-- **Download the apps.** The latest complete Stable release (currently **1.1.49** — Themes and XP unlocks, on Android TV, iOS, macOS, Linux and web). Every asset (Android APK, unsigned iOS IPA from 1.1.47, macOS .dmg/.pkg for Intel and Apple Silicon, Linux AppImage/.deb/tarball), file sizes, SHA-256 checksums and install help — all linking at the GitHub release assets. The build is promoted only after its APK, all four Mac installers and (from 1.1.47) the iOS IPA are published, so the page never replaces working downloads with empty links. Retired preview builds are never listed.
+- **Download the apps.** The latest complete Stable release (currently **1.1.51** — FMHY live TV sources, on Android TV, iOS, macOS, Linux and web). Every asset (Android APK, unsigned iOS IPA from 1.1.47, macOS .dmg/.pkg for Intel and Apple Silicon, Linux AppImage/.deb/tarball), file sizes, SHA-256 checksums and install help — all linking at the GitHub release assets. The build is promoted only after its APK, all four Mac installers and (from 1.1.47) the iOS IPA are published, so the page never replaces working downloads with empty links. Retired preview builds are never listed.
 - **The best working M3U for your country.** The page detects the visitor's
   country in their browser (ipwho.is / ipapi.co / country.is — nothing is sent
   to us), preselects it, and offers the country's confirmed-working playlist:
@@ -26,13 +26,13 @@ server, no build step — published with GitHub Pages.
   to. The page also re-fetches `docs/data/changelog.json` from the repository
   and picks up entries added after the page was deployed.
 
-## Current stable: 1.1.49
+## Current stable: 1.1.51
 
-1.1.49 is the themes and XP release: Christmas is gone from Android, web, macOS, docs and the hub, and Android gains a real theme system — System, Dark and Light modes plus four XP-unlockable themes (Midnight Blue, Emerald, Sunset and Mono). Watching 15 seconds of live TV earns 1 XP, capped at 240 XP a day, and themes unlock on OK with no purchase, network or ads. Android TV focus is smoother and image decoding lighter. Full notes: [`release-notes-1.1.49.md`](../release-notes-1.1.49.md).
+1.1.51 is the FMHY live TV sources release: it audits every FMHY live-TV and sports entry, records live, dead and guide-only verdicts, adds reachable player pages as embed candidates, and wires Live24, DaddyLiveHD and Matchora as optional sources. No playlist is imported without a confirmed stream URL. Full notes: [`release-notes-1.1.51.md`](../release-notes-1.1.51.md).
 
-It installs in place over every earlier build: Android `101490000` is above
+It installs in place over every earlier build: Android `101510000` is above
 every released versionCode, and the Mac DMG replaces the old copy. Builds from
-1.1.0 on (and every 1.0.4–1.0.9 build through their own updater) find 1.1.49 in
+1.1.0 on (and every 1.0.4–1.0.9 build through their own updater) find 1.1.51 in
 **Settings → App updates**; the downloaded installer is checksum-verified before
 it is opened.
 
@@ -57,7 +57,7 @@ download links were removed; any old link goes to
 [`blocked/`](blocked/index.html), which now points at the current stable release
 and explains how to replace the preview without uninstalling on Android. **The `1.1.0` and `1.1.1` names are ordinary stable releases** — the deleted preview
 shared those names, and the project promoted them back, so a device on either is
-on a supported build and simply updates to 1.1.49 in-app. The Netlify Drop hub
+on a supported build and simply updates to 1.1.51 in-app. The Netlify Drop hub
 under `hub/` uses the same complete-release gate and never renders a preview
 card. Rebuild and re-upload its export to refresh an existing Netlify
 deployment.

@@ -10,6 +10,12 @@ This GitHub file is the short index. The detailed Doc and the append-only [`play
 > [Atom feed](https://cgyegcvcecvoc.github.io/PremiumTV/data/feed.xml) show it.
 > If the site does not show a change, the generator was not re-run.
 
+## 2027-01-01 — Version 1.1.51 publication surfaces
+
+- **Published surfaces synced to 1.1.51.** `PUBLISHED_VERSION` and `SITE_VERSION` in `scripts/version_sync.py` moved from 1.1.49 to 1.1.51; the README, download-site README, update policy, blocked-build page, Hub landing page, macOS README and `app-update-notice.json` (`update-below-newest.max_version` 1.1.50) now name the 1.1.51 stable release.
+- **Lone-spare folds applied.** `scripts/fold_published_singletons.py` folded the six stale country playlists left by the 8:17 PM scrape (Australia, Canada, India, Kuwait, Romania and Spain), fixing the offline repository test and unblocking the scrape workflow.
+- **Site data regenerated.** `python scripts/build_site_data.py` was re-run for this entry.
+
 ## 2026-12-31 — Version 1.1.51: FMHY live TV sources
 
 - **FMHY live-TV/sports pass.** Audited every entry in FMHY's Live TV and Live Sports sections (`docs/video.md` at commit `100259d`) plus the related entries named in the pass. Wrote `docs/SOURCE-HUNT-2026-12-31.md` with a live/dead/guide-only verdict for each entry, added the reachable pages (and the confirmed DaddyLive and Matchora embed pages) to `playlists/embed-candidates.json` with `"status": "candidate"`, and imported no playlist before a direct stream URL was confirmed.

@@ -1,5 +1,16 @@
 [
  {
+  "id": "2027-01-01",
+  "date": "2027-01-01",
+  "title": "Version 1.1.51 publication surfaces",
+  "body_md": "- **Published surfaces synced to 1.1.51.** `PUBLISHED_VERSION` and `SITE_VERSION` in `scripts/version_sync.py` moved from 1.1.49 to 1.1.51; the README, download-site README, update policy, blocked-build page, Hub landing page, macOS README and `app-update-notice.json` (`update-below-newest.max_version` 1.1.50) now name the 1.1.51 stable release.\n- **Lone-spare folds applied.** `scripts/fold_published_singletons.py` folded the six stale country playlists left by the 8:17 PM scrape (Australia, Canada, India, Kuwait, Romania and Spain), fixing the offline repository test and unblocking the scrape workflow.\n- **Site data regenerated.** `python scripts/build_site_data.py` was re-run for this entry.",
+  "bullets": [
+   "**Published surfaces synced to 1.1.51.** `PUBLISHED_VERSION` and `SITE_VERSION` in `scripts/version_sync.py` moved from 1.1.49 to 1.1.51; the README, download-site README, update policy, blocked-build page, Hub landing page, macOS README and `app-update-notice.json` (`update-below-newest.max_version` 1.1.50) now name the 1.1.51 stable release.",
+   "**Lone-spare folds applied.** `scripts/fold_published_singletons.py` folded the six stale country playlists left by the 8:17 PM scrape (Australia, Canada, India, Kuwait, Romania and Spain), fixing the offline repository test and unblocking the scrape workflow.",
+   "**Site data regenerated.** `python scripts/build_site_data.py` was re-run for this entry."
+  ]
+ },
+ {
   "id": "2026-12-31",
   "date": "2026-12-31",
   "title": "Version 1.1.51: FMHY live TV sources",
