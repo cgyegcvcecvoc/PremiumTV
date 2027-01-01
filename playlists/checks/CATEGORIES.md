@@ -1,16 +1,16 @@
 # Category and guide audit
 
-- **Rebuilt:** 2027-01-01 04:36 UTC (2026-12-31 11:36 PM EST)
-- **Channels in the main playlist:** 24340
-- **Channels in the category files:** 24310 (groups smaller than 3 stay in the main playlist only)
-- **With guide data:** 6761 (27.8%)
+- **Rebuilt:** 2027-01-01 14:56 UTC (2027-01-01 09:56 AM EST)
+- **Channels in the main playlist:** 24336
+- **Channels in the category files:** 24306 (groups smaller than 3 stay in the main playlist only)
+- **With guide data:** 6759 (27.8%)
 - **Categories:** 168 groups (70 backup groups)
 
 ## Published category order
 
 | # | Category | Channels | With guide |
 |---|---|---:|---:|
-| 1 | Sports | 792 | 258 |
+| 1 | Sports | 788 | 256 |
 | 2 | Sports Backups | 423 | 251 |
 | 3 | Lifestyle | 700 | 215 |
 | 4 | Lifestyle Backups | 343 | 203 |
@@ -28,32 +28,32 @@
 | 16 | PBS Backups | 41 | 28 |
 | 17 | Game Shows | 50 | 21 |
 | 18 | Game Shows Backups | 92 | 63 |
-| 19 | International | 4060 | 432 |
-| 20 | International Backups | 613 | 162 |
-| 21 | News | 1233 | 324 |
-| 22 | News Backups | 536 | 303 |
-| 23 | Music | 1137 | 200 |
+| 19 | International | 4060 | 429 |
+| 20 | International Backups | 613 | 164 |
+| 21 | News | 1233 | 326 |
+| 22 | News Backups | 536 | 304 |
+| 23 | Music | 1137 | 201 |
 | 24 | Music Backups | 377 | 189 |
-| 25 | Movies | 1060 | 258 |
+| 25 | Movies | 1060 | 259 |
 | 26 | Movies Backups | 526 | 309 |
 | 27 | United States | 1001 | 358 |
 | 28 | United States Backups | 621 | 354 |
 | 29 | Entertainment | 889 | 206 |
-| 30 | Entertainment Backups | 404 | 199 |
+| 30 | Entertainment Backups | 404 | 198 |
 | 31 | Religious | 682 | 80 |
 | 32 | Religious Backups | 125 | 34 |
 | 33 | Documentary | 454 | 140 |
 | 34 | Documentary Backups | 251 | 134 |
-| 35 | Canada | 348 | 42 |
-| 36 | Canada Backups | 198 | 16 |
+| 35 | Canada | 348 | 43 |
+| 36 | Canada Backups | 198 | 15 |
 | 37 | Europe | 344 | 70 |
 | 38 | Europe Backups | 12 | 3 |
-| 39 | Kids | 340 | 100 |
+| 39 | Kids | 340 | 98 |
 | 40 | Kids Backups | 136 | 76 |
 | 41 | Asia | 297 | 71 |
 | 42 | Asia Backups | 9 | 1 |
-| 43 | United Kingdom | 297 | 20 |
-| 44 | United Kingdom Backups | 143 | 10 |
+| 43 | United Kingdom | 297 | 19 |
+| 44 | United Kingdom Backups | 143 | 9 |
 | 45 | Australia | 275 | 31 |
 | 46 | Australia Backups | 134 | 50 |
 | 47 | Series | 229 | 69 |
@@ -74,7 +74,7 @@
 | 62 | LᴏᴄᴀʟNᴏᴡ: More Cities | 126 | 10 |
 | 63 | Legislative | 123 | 8 |
 | 64 | Legislative Backups | 4 | 2 |
-| 65 | North America | 112 | 8 |
+| 65 | North America | 112 | 9 |
 | 66 | North America Backups | 3 | 0 |
 | 67 | Comedy | 109 | 24 |
 | 68 | Comedy Backups | 90 | 53 |
@@ -90,7 +90,7 @@
 | 78 | Backup Backups | 49 | 22 |
 | 79 | Andalucía | 37 | 0 |
 | 80 | Andalucía Backups | 4 | 0 |
-| 81 | Local TV | 35 | 4 |
+| 81 | Local TV | 35 | 5 |
 | 82 | Local TV Backups | 5 | 3 |
 | 83 | En Español | 33 | 24 |
 | 84 | En Español Backups | 20 | 12 |
@@ -114,7 +114,7 @@
 | 102 | Int. América | 14 | 4 |
 | 103 | Int. América Backups | 3 | 0 |
 | 104 | UK | 14 | 6 |
-| 105 | Crime | 13 | 7 |
+| 105 | Crime | 13 | 6 |
 | 106 | Crime Backups | 15 | 10 |
 | 107 | Online TV | 13 | 0 |
 | 108 | Aria Web Channels | 12 | 0 |
@@ -183,18 +183,14 @@
 
 | Playlist | Channels | Groups | Backups |
 |---|---:|---:|---:|
-| [`PremiumTV.m3u`](../PremiumTV.m3u) | 24340 | 183 | 6685 |
+| [`PremiumTV.m3u`](../PremiumTV.m3u) | 24336 | 183 | 6685 |
 | [`Priority_Channels.m3u`](../Priority_Channels.m3u) | 23 | 9 | 11 |
 
 ## Guide matching
 
 | Match | Channels |
 |---|---:|
-| already declared in the guide | 24191 (99.3%) |
-| matched on the base id (feed qualifier dropped) | 3 (0.0%) |
-| matched on the display name | 51 (0.2%) |
-| matched on a looser spelling of the name | 2 (0.0%) |
-| no guide entry (upstream publishes no schedule for it) | 116 (0.5%) |
+| already declared in the guide | 24359 (100.0%) |
 
 ## Channels with no schedule yet
 

@@ -1,6 +1,6 @@
 # Category shelf
 
-- **Shelf rebuilt:** 2027-01-01 04:36 UTC (2026-12-31 11:36 PM EST) — _4:41 PM final check (catch-up +6h 22m)_
+- **Shelf rebuilt:** 2027-01-01 14:56 UTC (2027-01-01 09:56 AM EST) — _nightly deep link check_
 - **Sources:** [`playlists/PremiumTV.m3u`](../playlists/PremiumTV.m3u) for `All/`, [`playlists/live/USA.m3u`](../playlists/live/USA.m3u) for `USA.m3u` and `USA/`
 - **Order:** Sports -> Lifestyle -> Fox Channels -> CBS -> NBC -> NBC Sports Channels -> Cartoons -> PBS -> Game Shows (each followed by its own Backups group), then the long tail by size, `Other` last — the published order from `scripts/categorize.py`.
 - **One entry per channel:** a channel's spare feeds sit right after it in its `<category> Backups` group, best quality first.
@@ -9,11 +9,11 @@ Every file here is a slice of an already published playlist: same channels, same
 
 ## USA
 
-[`USA.m3u`](USA.m3u) — every one of the **5774** working US channels in one file, in category order. The per-category files below are the same list cut up.
+[`USA.m3u`](USA.m3u) — every one of the **5770** working US channels in one file, in category order. The per-category files below are the same list cut up.
 
 | # | Category | Channels | Playlist |
 |---|---|---:|---|
-| 1 | Sports | 164 | [`Sports.m3u`](USA/Sports.m3u) |
+| 1 | Sports | 160 | [`Sports.m3u`](USA/Sports.m3u) |
 | 2 | Sports Backups | 188 | [`Sports_Backups.m3u`](USA/Sports_Backups.m3u) |
 | 3 | Lifestyle | 183 | [`Lifestyle.m3u`](USA/Lifestyle.m3u) |
 | 4 | Lifestyle Backups | 181 | [`Lifestyle_Backups.m3u`](USA/Lifestyle_Backups.m3u) |
@@ -82,7 +82,7 @@ One file per category for the whole library (US channels first inside a category
 
 | # | Category | Channels | Playlist |
 |---|---|---:|---|
-| 1 | Sports | 792 | [`Sports.m3u`](All/Sports.m3u) |
+| 1 | Sports | 788 | [`Sports.m3u`](All/Sports.m3u) |
 | 2 | Sports Backups | 423 | [`Sports_Backups.m3u`](All/Sports_Backups.m3u) |
 | 3 | Lifestyle | 700 | [`Lifestyle.m3u`](All/Lifestyle.m3u) |
 | 4 | Lifestyle Backups | 343 | [`Lifestyle_Backups.m3u`](All/Lifestyle_Backups.m3u) |
