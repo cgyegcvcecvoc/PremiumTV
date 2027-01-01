@@ -191,18 +191,23 @@ fun FocusRequester.requestFocusSafely(): Boolean = try {
  * button. Focused items get a 3 dp amber ring plus a soft outer glow; resting
  * items keep the quiet hairline they always had.
  */
+@Composable
 internal fun Modifier.focusOutline(
     focused: Boolean,
     shape: Shape = RoundedCornerShape(12.dp),
-    restColor: Color = Color(0x22FFFFFF),
+    restColor: Color = LocalTvPalette.current.panelStroke,
 ): Modifier {
+    val palette = LocalTvPalette.current
     if (!focused) return this.border(1.dp, restColor, shape)
     // Both rings use the control's own shape, so a 22 dp tab pill no longer
-    // gets a 15 dp-cornered outline that visibly cuts its corners. The dark
-    // 5 dp under-stroke leaves 1 dp of contrast on each side of the amber
-    // ring, which keeps it readable on the gold selected tab and on a card.
+    // gets a 15 dp-cornered outline that visibly cuts its corners. The 5 dp
+    // under-stroke (dark on dark themes, light on light themes) leaves 1 dp
+    // of contrast on each side of the pointer ring, which keeps it readable
+    // on the gold selected tab and on a card. One ring, on the focused item.
+    val focusUnderlay = palette.focusUnderlay
+    val FocusRing = palette.focusRing
     return this
-        .border(5.dp, Color(0xE605080C), shape)
+        .border(5.dp, focusUnderlay, shape)
         .border(3.dp, FocusRing, shape)
 }
 
@@ -215,6 +220,7 @@ fun ChannelCard(
     isFavorite: Boolean = false,
     onToggleFavorite: (() -> Unit)? = null,
 ) {
+    val palette = LocalTvPalette.current
     var focused by remember { mutableStateOf(false) }
     // 1.1.5 smoothness: the 3% lift is applied in the graphics layer and read
     // in the draw phase. `Modifier.scale(scale)` read the animated value during
@@ -237,7 +243,7 @@ fun ChannelCard(
             .tvClickable(onClick, onLongClick = onToggleFavorite)
             .focusOutline(focused, RoundedCornerShape(12.dp)),
         shape = RoundedCornerShape(12.dp),
-        color = if (focused) CardBackgroundFocused else CardBackground,
+        color = if (focused) palette.cardBackgroundFocused else palette.cardBackground,
     ) {
         Column(
             modifier = Modifier
@@ -264,7 +270,7 @@ fun ChannelCard(
             Text(
                 text = channel.name,
                 style = MaterialTheme.typography.bodySmall,
-                color = Color.White,
+                color = palette.onSurface,
                 maxLines = 1,
                 overflow = TextOverflow.Ellipsis,
                 textAlign = TextAlign.Center,
@@ -297,7 +303,7 @@ fun ChannelCard(
                     ) {
                         Text(
                             text = if (isFavorite) "★" else "☆",
-                            color = if (isFavorite) PremiumGold else MutedText,
+                            color = if (isFavorite) palette.gold else palette.mutedText,
                             style = MaterialTheme.typography.bodyMedium,
                         )
                     }
@@ -307,7 +313,7 @@ fun ChannelCard(
                 Text(
                     text = subtitle,
                     style = MaterialTheme.typography.labelSmall,
-                    color = MutedText,
+                    color = palette.mutedText,
                     maxLines = 1,
                     overflow = TextOverflow.Ellipsis,
                     textAlign = TextAlign.Center,
@@ -320,20 +326,22 @@ fun ChannelCard(
 
 @Composable
 fun TabChip(label: String, selected: Boolean, onClick: () -> Unit) {
+    val palette = LocalTvPalette.current
     var focused by remember { mutableStateOf(false) }
     // A focused tab always darkens, including the selected one: the amber
     // pointer ring used to sit on a gold fill with almost no contrast, so
     // "selected" and "you are here" looked the same. Selected-but-not-focused
-    // keeps the gold plaque.
+    // keeps the gold plaque. (Local alias keeps the pinned palette contract.)
+    val PremiumGold = palette.gold
     val background = when {
         selected && !focused -> PremiumGold
-        focused -> Color(0xFF1B2531)
-        else -> Color(0xFF151C26)
+        focused -> palette.chipBackgroundFocused
+        else -> palette.chipBackground
     }
     val foreground = when {
-        selected && !focused -> Color(0xFF12160B)
-        selected -> PremiumGold
-        else -> Color(0xFFE6ECF5)
+        selected && !focused -> palette.onGold
+        selected -> palette.gold
+        else -> palette.onBackground
     }
     Surface(
         modifier = Modifier
@@ -365,6 +373,7 @@ fun TabChip(label: String, selected: Boolean, onClick: () -> Unit) {
 // FocusButton("Refresh") { ... } hand the lambda to the modifier instead.
 @Composable
 fun FocusButton(label: String, modifier: Modifier = Modifier, enabled: Boolean = true, onClick: () -> Unit) {
+    val palette = LocalTvPalette.current
     var focused by remember { mutableStateOf(false) }
     Surface(
         modifier = modifier
@@ -374,7 +383,7 @@ fun FocusButton(label: String, modifier: Modifier = Modifier, enabled: Boolean =
             .then(if (enabled) Modifier.tvClickable(onClick) else Modifier)
             .semantics { if (!enabled) disabled() },
         shape = RoundedCornerShape(26.dp),
-        color = if (focused) PremiumGold else Color(0xFF1D2733),
+        color = if (focused) palette.gold else palette.buttonBackground,
     ) {
         Box(
             modifier = Modifier
@@ -385,7 +394,7 @@ fun FocusButton(label: String, modifier: Modifier = Modifier, enabled: Boolean =
             Text(
                 text = label,
                 style = MaterialTheme.typography.titleSmall,
-                color = if (!enabled) MutedText else if (focused) Color(0xFF12160B) else Color.White,
+                color = if (!enabled) palette.mutedText else if (focused) palette.onGold else palette.onSurface,
             )
         }
     }
@@ -397,11 +406,12 @@ fun FocusButton(label: String, modifier: Modifier = Modifier, enabled: Boolean =
  */
 @Composable
 fun BrandLogo(modifier: Modifier = Modifier) {
+    val palette = LocalTvPalette.current
     Canvas(modifier) {
         val w = size.width
         val h = size.height
         val stroke = minOf(w, h) * 0.055f
-        val gold = PremiumGold
+        val gold = palette.gold
         val cap = StrokeCap.Round
         // antennas
         drawLine(gold, Offset(w * 0.30f, h * 0.04f), Offset(w * 0.50f, h * 0.26f), stroke, cap = cap)
@@ -441,38 +451,11 @@ fun BrandLogo(modifier: Modifier = Modifier) {
  * needs; the line is driven by the loader's own stages instead of a decorative
  * loop.
  */
-private val ChristmasBaubleColors = listOf(Color(0xFFD6453D), PremiumGold, Color(0xFF3FA06E))
-
-/**
- * The temporary Christmas accent (1.1.32): a static row of holly and gold
- * baubles - three drawn dots, no animation - shown under the motto while the
- * season lasts. Drawn, not an emoji, so it renders the same on every TV.
- */
-@Composable
-private fun ChristmasBaubles(modifier: Modifier = Modifier) {
-    Row(
-        modifier = modifier,
-        horizontalArrangement = Arrangement.spacedBy(14.dp),
-        verticalAlignment = Alignment.CenterVertically,
-    ) {
-        // One list for every composition: the baubles are three fixed dots and
-        // the loading screen recomposes for each animation frame.
-        for (color in ChristmasBaubleColors) {
-            Canvas(modifier = Modifier.size(10.dp)) {
-                drawCircle(color = color, radius = size.minDimension / 2f)
-            }
-        }
-    }
-}
-
 @Composable
 fun LoadingScreen(title: String, detail: String, progress: Float? = null) {
     // The determinate bar follows real loader stages. There is no background
     // shimmer ticker while the library is parsing on slower TV hardware.
-    // 1.1.33: read the clock once, not on every animation frame. 1.1.32 built
-    // a Calendar on each of the bar's ~220ms of recompositions, during the
-    // one moment the app is already busy parsing the library on a TV box.
-    val christmas = remember { christmasSeason() }
+    val palette = LocalTvPalette.current
     val rawTarget = (progress ?: 0.10f).coerceIn(0.06f, 1f)
     val fraction by animateFloatAsState(
         targetValue = rawTarget,
@@ -484,11 +467,11 @@ fun LoadingScreen(title: String, detail: String, progress: Float? = null) {
             .fillMaxSize()
             .background(
                 Brush.verticalGradient(
-                    colors = if (christmas) {
-                        listOf(Color(0xFF081410), Color(0xFF122619), Color(0xFF081410))
-                    } else {
-                        listOf(Color(0xFF070A0F), Color(0xFF0C1320), Color(0xFF070A0F))
-                    },
+                    colors = listOf(
+                        palette.background,
+                        palette.loadingGradientCenter,
+                        palette.background,
+                    ),
                 ),
             ),
     ) {
@@ -503,17 +486,16 @@ fun LoadingScreen(title: String, detail: String, progress: Float? = null) {
             Text(
                 text = "PremiumTV",
                 style = MaterialTheme.typography.headlineMedium,
-                color = PremiumGold,
+                color = palette.gold,
                 fontWeight = FontWeight.Bold,
                 letterSpacing = 4.sp,
             )
             Text(
-                text = if (christmas) "Good TV, quietly ready.  Season’s greetings." else "Good TV, quietly ready.",
+                text = "Good TV, quietly ready.",
                 style = MaterialTheme.typography.labelMedium,
-                color = MutedText,
+                color = palette.mutedText,
                 letterSpacing = 2.sp,
             )
-            if (christmas) ChristmasBaubles()
             Spacer(modifier = Modifier.height(14.dp))
             // Determinate gold bar: the fill tracks the loader's real
             // stages and has no continuously invalidated decorative layer.
@@ -521,27 +503,27 @@ fun LoadingScreen(title: String, detail: String, progress: Float? = null) {
                 modifier = Modifier
                     .width(260.dp)
                     .height(5.dp)
-                    .background(Color(0x24FFFFFF), RoundedCornerShape(999.dp)),
+                    .background(palette.loadingTrack, RoundedCornerShape(999.dp)),
             ) {
                 Box(
                     modifier = Modifier
                         .fillMaxHeight()
                         .fillMaxWidth(fraction)
-                        .background(PremiumGold, RoundedCornerShape(999.dp)),
+                        .background(palette.gold, RoundedCornerShape(999.dp)),
                 )
             }
             Spacer(modifier = Modifier.height(8.dp))
             Text(
                 text = title,
                 style = MaterialTheme.typography.titleMedium,
-                color = Color.White,
+                color = palette.onBackground,
                 fontWeight = FontWeight.SemiBold,
                 textAlign = TextAlign.Center,
             )
             Text(
                 text = detail,
                 style = MaterialTheme.typography.bodySmall,
-                color = MutedText,
+                color = palette.mutedText,
                 textAlign = TextAlign.Center,
             )
         }
@@ -549,7 +531,7 @@ fun LoadingScreen(title: String, detail: String, progress: Float? = null) {
         Text(
             text = "Version ${BuildConfig.VERSION_NAME}  ·  TV build",
             style = MaterialTheme.typography.labelSmall,
-            color = PremiumGold.copy(alpha = 0.85f),
+            color = palette.gold.copy(alpha = 0.85f),
             letterSpacing = 1.1.sp,
             modifier = Modifier
                 .align(Alignment.BottomCenter)
@@ -560,10 +542,11 @@ fun LoadingScreen(title: String, detail: String, progress: Float? = null) {
 
 @Composable
 fun LoadErrorScreen(message: String, onRetry: () -> Unit) {
+    val palette = LocalTvPalette.current
     Box(
         modifier = Modifier
             .fillMaxSize()
-            .background(Color(0xFF070A0F)),
+            .background(palette.background),
         contentAlignment = Alignment.Center,
     ) {
         Column(
@@ -574,13 +557,13 @@ fun LoadErrorScreen(message: String, onRetry: () -> Unit) {
             Text(
                 text = "Channels couldn't be loaded",
                 style = MaterialTheme.typography.titleLarge,
-                color = Color.White,
+                color = palette.onBackground,
                 textAlign = TextAlign.Center,
             )
             Text(
                 text = message,
                 style = MaterialTheme.typography.bodyMedium,
-                color = MutedText,
+                color = palette.mutedText,
                 textAlign = TextAlign.Center,
             )
             FocusButton("Retry loading") { onRetry() }
@@ -590,16 +573,17 @@ fun LoadErrorScreen(message: String, onRetry: () -> Unit) {
 
 @Composable
 fun CenteredMessage(message: String) {
+    val palette = LocalTvPalette.current
     Box(
         modifier = Modifier
             .fillMaxSize()
-            .background(Color(0xFF070A0F)),
+            .background(palette.background),
         contentAlignment = Alignment.Center,
     ) {
         Text(
             text = message,
             style = MaterialTheme.typography.titleMedium,
-            color = Color(0xFFE6ECF5),
+            color = palette.onBackground,
             textAlign = TextAlign.Center,
             modifier = Modifier.padding(horizontal = 64.dp),
         )
@@ -608,16 +592,17 @@ fun CenteredMessage(message: String) {
 
 @Composable
 fun InfoRow(label: String, value: String) {
+    val palette = LocalTvPalette.current
     Column(modifier = Modifier.padding(vertical = 6.dp)) {
         Text(
             text = label,
             style = MaterialTheme.typography.labelMedium,
-            color = MutedText,
+            color = palette.mutedText,
         )
         Text(
             text = value,
             style = MaterialTheme.typography.bodyMedium,
-            color = Color.White,
+            color = palette.onSurface,
         )
     }
 }
@@ -643,35 +628,43 @@ private val loadingTips = listOf(
 
 @Composable
 fun LoadingTip() {
+    val palette = LocalTvPalette.current
+    val resumed by rememberLifecycleResumed()
     var index by remember { mutableStateOf(0) }
-    LaunchedEffect(Unit) {
+    // 1.1.49: the tip ticker stops while the app is not resumed.
+    LaunchedEffect(resumed) {
+        if (!resumed) return@LaunchedEffect
         while (true) { delay(8_000L); index = (index + 1) % loadingTips.size }
     }
-    Text(loadingTips[index], color = MutedText, style = MaterialTheme.typography.bodySmall,
+    Text(loadingTips[index], color = palette.mutedText, style = MaterialTheme.typography.bodySmall,
         textAlign = TextAlign.Center, modifier = Modifier.padding(horizontal = 24.dp))
 }
 
 /** Non-modal: do not steal remote focus or hide the last usable library. */
 @Composable
 fun LibraryActivity(active: Boolean, message: String, startedAt: Long) {
+    val palette = LocalTvPalette.current
+    val resumed by rememberLifecycleResumed()
     var elapsed by remember(startedAt) { mutableStateOf(0L) }
-    LaunchedEffect(active, startedAt) {
+    // 1.1.49: the elapsed-seconds ticker only runs while RESUMED.
+    LaunchedEffect(active, startedAt, resumed) {
+        if (!active || !resumed) return@LaunchedEffect
         while (active) {
             elapsed = ((System.currentTimeMillis() - startedAt) / 1000L).coerceAtLeast(0L)
             delay(1_000L)
         }
     }
     Column(
-        Modifier.fillMaxWidth().background(CardBackground).padding(12.dp),
+        Modifier.fillMaxWidth().background(palette.cardBackground).padding(12.dp),
         horizontalAlignment = Alignment.CenterHorizontally,
         verticalArrangement = Arrangement.spacedBy(6.dp),
     ) {
         if (active) androidx.compose.material3.LinearProgressIndicator(
-            modifier = Modifier.fillMaxWidth(), color = PremiumGold,
+            modifier = Modifier.fillMaxWidth(), color = palette.gold,
         )
         Text(
             text = message + if (active) " · ${elapsed}s" else "",
-            color = PremiumGold, style = MaterialTheme.typography.bodySmall,
+            color = palette.gold, style = MaterialTheme.typography.bodySmall,
             modifier = Modifier.semantics { liveRegion = LiveRegionMode.Polite },
         )
         if (active) LoadingTip()

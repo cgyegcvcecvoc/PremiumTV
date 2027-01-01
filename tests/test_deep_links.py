@@ -21,13 +21,21 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 
-def current_version():
-    return (ROOT / "VERSION").read_text(encoding="utf-8").strip()
+def published_version():
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import version_sync  # noqa: E402
+    return version_sync.PUBLISHED_VERSION
+
+
+def site_version():
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import version_sync  # noqa: E402
+    return version_sync.SITE_VERSION
 
 
 def previous_patch():
-    """The newest build the update notice must still nudge is one below VERSION."""
-    major, minor, patch = current_version().split(".")
+    """The newest published build the update notice must still nudge."""
+    major, minor, patch = published_version().split(".")
     return f"{major}.{minor}.{int(patch) - 1}"
 
 sys.path.insert(0, str(ROOT / "scripts"))
@@ -114,7 +122,7 @@ class CanonicalDeepLinkTests(unittest.TestCase):
         self.assertEqual(notice["repo_url"], CANONICAL)
         rules = {rule["id"]: rule for rule in notice["rules"]}
         self.assertEqual(rules["update-below-newest"]["max_version"], previous_patch())
-        self.assertIn(current_version(), rules["update-below-newest"]["surprise"])
+        self.assertIn(published_version(), rules["update-below-newest"]["surprise"])
 
     def test_bundle_builder_publishes_canonical_raw_urls(self):
         builder = text("android/tools/build_bundle.py")
@@ -130,18 +138,19 @@ class CanonicalDeepLinkTests(unittest.TestCase):
 
     def test_blocked_page_links_to_the_current_installers(self):
         page = text("docs/blocked/index.html")
+        published = site_version()
         for asset in (
-            f"PremiumTV-{current_version()}-debug.apk",
-            f"PremiumTV-{current_version()}-mac-arm64.dmg",
-            f"PremiumTV-{current_version()}-mac-x64.dmg",
+            f"PremiumTV-{published}-debug.apk",
+            f"PremiumTV-{published}-mac-arm64.dmg",
+            f"PremiumTV-{published}-mac-x64.dmg",
         ):
             self.assertIn(
-                f"{CANONICAL}/releases/download/v{current_version()}/{asset}", page)
+                f"{CANONICAL}/releases/download/v{published}/{asset}", page)
         self.assertIn(f"{CANONICAL}/releases/latest", page)
         import release_version  # noqa: E402
 
         self.assertIn(
-            f"versionCode {release_version.android_version_code(current_version())}", page)
+            f"versionCode {release_version.android_version_code(published)}", page)
 
     def test_download_page_and_docs_use_the_canonical_repository(self):
         for name in ("README.md", "docs/UPDATES.md", "hub/DEPLOY.md",

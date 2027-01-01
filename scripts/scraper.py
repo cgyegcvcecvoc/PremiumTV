@@ -3941,6 +3941,33 @@ def main() -> int:
         (out_dir / "report.json").write_text(
             json.dumps(report, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
         )
+        # Keep the publish-gate report next to the playlist it describes. The
+        # schedule builder reads this file to list refused fixtures offline; a
+        # report left over from an earlier quick update listed old games and
+        # did not name the fixtures this scrape actually refused.
+        if live_event_gate_report and final_playlist_written:
+            checks_dir = out_dir / "checks"
+            checks_dir.mkdir(parents=True, exist_ok=True)
+            gate_payload = dict(live_event_gate_report)
+            gate_payload["playlist"] = str(out_dir / "PremiumTV.m3u")
+            gate_payload["applied"] = True
+            gate_path = checks_dir / "live-event-gate.json"
+            if gate_payload.get("entries", 0) == 0 and gate_path.is_file():
+                try:
+                    prior = json.loads(gate_path.read_text(encoding="utf-8"))
+                except (OSError, ValueError):
+                    prior = {}
+                if isinstance(prior, dict) and prior.get("refused"):
+                    gate_payload["refused"] = prior["refused"]
+                    gate_payload["refused_fixtures"] = len(prior["refused"])
+            gate_path.write_text(
+                json.dumps(gate_payload, indent=2, ensure_ascii=False) + "\n",
+                encoding="utf-8",
+            )
+            (checks_dir / "LIVE-EVENT-GATE.md").write_text(
+                live_event_gate.render_markdown(gate_payload, str(out_dir / "PremiumTV.m3u")),
+                encoding="utf-8",
+            )
         (out_dir / "STATUS.md").write_text(make_status_markdown(report), encoding="utf-8")
         write_txt_logs(out_dir, report, out_dir / "run-history.jsonl")
     except Exception as exc:  # noqa: BLE001

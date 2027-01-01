@@ -43,9 +43,15 @@ class Release1133Tests(unittest.TestCase):
 
         self.assertEqual(release_version.android_version_code("1.1.33"), 101_330_000)
         # The current-version surfaces moved to 1.1.34 and are pinned by
-        # test_release_1134.py; these invariants need no edit at the next cut.
-        self.assertEqual(version_sync.PUBLISHED_VERSION, release_version.current_version())
-        self.assertEqual(version_sync.SITE_VERSION, release_version.current_version())
+        # test_release_1134.py. The prepared app target may be ahead of the
+        # published release; version_sync.check validates the published copy.
+        current = release_version.current_version()
+        self.assertGreaterEqual(
+            release_version.compare_versions(current, version_sync.PUBLISHED_VERSION), 0
+        )
+        self.assertGreaterEqual(
+            release_version.compare_versions(current, version_sync.SITE_VERSION), 0
+        )
         self.assertEqual(version_sync.check(), [])
 
         notes = text("release-notes-1.1.33.md")
@@ -111,13 +117,17 @@ class Release1133Tests(unittest.TestCase):
         for selector in (".movie-card {", ".movie-grid {", ".movie-poster {", ".movie-kind {"):
             self.assertNotIn(selector, css)
 
-    def test_android_reads_the_season_once_per_composition_scope(self):
+    def test_the_seasonal_loading_screen_code_is_gone(self):
+        # 1.1.49 removes the temporary look; the calm dark loading screen
+        # (gradient, tagline, gold progress bar) stays.
         components = text("android/app/src/main/kotlin/com/premiumtv/app/ui/Components.kt")
-        self.assertIn("val christmas = remember { christmasSeason() }", components)
-        self.assertNotIn("val christmas = christmasSeason()", components)
-        self.assertIn("private val ChristmasBaubleColors", components)
-        self.assertIn("Season’s greetings", components)
-        self.assertNotIn('Season\'s greetings', components)
+        self.assertNotIn("christmas", components.lower())
+        self.assertNotIn("Season’s greetings", components)
+        self.assertNotIn("Season's greetings", components)
+        theme = text("android/app/src/main/kotlin/com/premiumtv/app/ui/Theme.kt")
+        self.assertNotIn("christmasSeason", theme)
+        self.assertIn('text = "Good TV, quietly ready."', components)
+        self.assertIn("fillMaxWidth(fraction)", components)
 
 
 if __name__ == "__main__":

@@ -2270,35 +2270,6 @@ body.player-expanded {
 .provider-options a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
 .provider-options small { display: block; margin-top: 0.25rem; }
 
-/* --------------------------- 1.1.32: the temporary Christmas look
-   Date-gated from app.js (1 December – 6 January, viewer's local date).
-   Deep pine surfaces, holly red for the play marks, evergreen glow on the
-   player chrome. The gold stays the brand. Remove this block with the
-   markChristmasSeason() block in app.js. Nothing here animates. */
-html.christmas {
-  --bg: color-mix(in srgb, var(--pt-bg) 78%, var(--pt-ok) 22%);
-  --surface: color-mix(in srgb, var(--pt-surface) 80%, var(--pt-ok) 20%);
-  --raised: color-mix(in srgb, var(--pt-surface-raised) 78%, var(--pt-ok) 22%);
-  --line: color-mix(in srgb, var(--pt-border) 70%, var(--pt-ok) 30%);
-  --gold: var(--pt-gold);
-  --gold-soft: var(--pt-gold-soft);
-  --green: var(--pt-ok);
-  --red: var(--pt-offline);
-}
-html.christmas .web-label {
-  background: color-mix(in srgb, var(--pt-live) 78%, var(--pt-bg));
-  color: var(--pt-paper);
-  border-color: var(--pt-live);
-}
-html.christmas .notice-banner {
-  border-color: color-mix(in srgb, var(--pt-live) 45%, transparent);
-}
-html.christmas body {
-  background: radial-gradient(1100px 520px at 50% -8%, color-mix(in srgb, var(--pt-live) 12%, transparent), transparent 62%),
-    radial-gradient(900px 480px at 50% 112%, color-mix(in srgb, var(--pt-ok) 12%, transparent), transparent 62%),
-    var(--bg);
-}
-
 /* --------------------------- 1.1.32: cheaper scrolling & browsing
    Long grids skip layout/paint until near the viewport, so tab changes and
    scrolls stay smooth on modest hardware. Same rule the macOS renderer has

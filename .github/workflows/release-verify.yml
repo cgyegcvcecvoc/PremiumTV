@@ -49,6 +49,37 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  main-version:
+    name: Check main against published releases
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Check out main with its release tags
+        uses: actions/checkout@v7
+        with:
+          ref: main
+          # --check-published reads `git tag --list 'v*'`; a shallow checkout
+          # without tags would silently miss a release that main is behind.
+          fetch-depth: 0
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Fetch published release tags
+        run: git fetch --tags origin
+
+      - name: Annotate and fail when main is behind a published release
+        run: |
+          set +e
+          output=$(python3 scripts/new_version.py --check-published 2>&1)
+          status=$?
+          printf '%s\n' "$output"
+          if [ "$status" -ne 0 ]; then
+            echo "::error::main VERSION is behind the newest published release; sync main before cutting another release."
+          fi
+          exit "$status"
+
   verify:
     name: Check the release's installer set
     runs-on: ubuntu-24.04

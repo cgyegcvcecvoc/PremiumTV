@@ -20,7 +20,6 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -82,13 +81,14 @@ internal fun SleepTimerCard(
     onSet: (Int) -> Unit,
     onCancel: () -> Unit,
 ) {
+    val palette = LocalTvPalette.current
     val remaining = endsAtMillis - now * 1000L
     val active = endsAtMillis > 0L && remaining > 0L
     Surface(
         modifier = Modifier.fillMaxWidth(),
         shape = RoundedCornerShape(14.dp),
-        color = CardBackground,
-        border = BorderStroke(1.dp, PanelStroke),
+        color = palette.cardBackground,
+        border = BorderStroke(1.dp, palette.panelStroke),
     ) {
         Column(modifier = Modifier.padding(horizontal = 18.dp, vertical = 12.dp)) {
             Row(verticalAlignment = Alignment.CenterVertically) {
@@ -96,7 +96,7 @@ internal fun SleepTimerCard(
                     Text(
                         text = "SLEEP TIMER",
                         style = MaterialTheme.typography.labelSmall,
-                        color = PremiumGoldDim,
+                        color = palette.goldDim,
                         fontWeight = FontWeight.Bold,
                         letterSpacing = 1.2.sp,
                     )
@@ -107,7 +107,7 @@ internal fun SleepTimerCard(
                             "Off — playback keeps going until you close it"
                         },
                         style = MaterialTheme.typography.bodyMedium,
-                        color = if (active) PremiumGold else Color.White,
+                        color = if (active) palette.gold else palette.onSurface,
                         fontWeight = if (active) FontWeight.SemiBold else FontWeight.Normal,
                         maxLines = 1,
                     )
@@ -135,7 +135,7 @@ internal fun SleepTimerCard(
                 text = "When the timer ends the player closes, so a TV left on does not " +
                     "play all night. The deadline survives a refresh or a restart.",
                 style = MaterialTheme.typography.labelSmall,
-                color = MutedText,
+                color = palette.mutedText,
             )
         }
     }
@@ -144,11 +144,12 @@ internal fun SleepTimerCard(
 /** Shown for a few seconds after a sleep timer stops a playing channel. */
 @Composable
 fun SleepTimerEndedBanner(onDismiss: () -> Unit, modifier: Modifier = Modifier) {
+    val palette = LocalTvPalette.current
     Surface(
         modifier = modifier.widthIn(max = 520.dp),
         shape = RoundedCornerShape(14.dp),
-        color = Color(0xF0111820),
-        border = BorderStroke(1.dp, FocusRing.copy(alpha = 0.7f)),
+        color = palette.overlayCard,
+        border = BorderStroke(1.dp, palette.focusRing.copy(alpha = 0.7f)),
     ) {
         Row(
             modifier = Modifier.padding(start = 18.dp, end = 10.dp, top = 8.dp, bottom = 8.dp),
@@ -157,7 +158,7 @@ fun SleepTimerEndedBanner(onDismiss: () -> Unit, modifier: Modifier = Modifier) 
             Text(
                 text = "Sleep timer ended — playback stopped.",
                 style = MaterialTheme.typography.bodyMedium,
-                color = Color.White,
+                color = palette.onSurface,
                 fontWeight = FontWeight.SemiBold,
                 modifier = Modifier.weight(1f),
             )

@@ -27,6 +27,7 @@ struct LiveEventsScreen: View {
                                     LiveEventRow(event: event, now: model.now) {
                                         if let first = event.servers.first { model.play(first) }
                                     }
+                                    .disabled(event.isOffline)
                                     .listRowBackground(Theme.background)
                                     .listRowSeparatorTint(Theme.border)
                                 }
@@ -80,7 +81,14 @@ struct LiveEventRow: View {
                                 .font(.caption2)
                                 .foregroundStyle(Theme.gold)
                         }
-                        if event.servers.count > 1 {
+                        if event.isOffline {
+                            Text("·")
+                                .font(.caption2)
+                                .foregroundStyle(Theme.dim)
+                            Text("Stream offline")
+                                .font(.caption2)
+                                .foregroundStyle(Theme.offline)
+                        } else if event.servers.count > 1 {
                             Text("·")
                                 .font(.caption2)
                                 .foregroundStyle(Theme.dim)
@@ -91,13 +99,22 @@ struct LiveEventRow: View {
                     }
                 }
                 Spacer(minLength: 6)
-                Image(systemName: "play.circle.fill")
-                    .font(.title2)
-                    .foregroundStyle(Theme.gold)
+                if event.isOffline {
+                    Image(systemName: "slash.circle")
+                        .font(.title2)
+                        .foregroundStyle(Theme.dim)
+                } else {
+                    Image(systemName: "play.circle.fill")
+                        .font(.title2)
+                        .foregroundStyle(Theme.gold)
+                }
             }
             .padding(.vertical, 6)
             .contentShape(Rectangle())
         }
         .buttonStyle(.plain)
+        .accessibilityIdentifier(
+            event.isOffline ? "live-event-offline-\(event.key)" : "live-event-playable-\(event.key)"
+        )
     }
 }

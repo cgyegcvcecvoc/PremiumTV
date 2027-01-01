@@ -8,17 +8,21 @@ increases with the version.
 
 from __future__ import annotations
 
+import contextlib
+import io
 import json
 import subprocess
 import sys
 import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
 import release_version  # noqa: E402
+import new_version  # noqa: E402
 
 SCRIPT = ROOT / "scripts" / "release_version.py"
 
@@ -285,6 +289,41 @@ class ReleaseGuardTests(unittest.TestCase):
             {"tag_name": "v1.0.4", "draft": False, "prerelease": False},
         ]
         self.assertEqual(release_version.newest_stable(releases), "1.0.4")
+
+
+class PublishedReleaseGuardTests(unittest.TestCase):
+    """A local VERSION must never offer a tag that is already published."""
+
+    def run_next(self, tags):
+        stdout, stderr = io.StringIO(), io.StringIO()
+        with mock.patch.object(new_version.release_version, "current_version",
+                               return_value="1.1.47"):
+            with contextlib.redirect_stdout(stdout), contextlib.redirect_stderr(stderr):
+                status = new_version.main(["--next"], tags=tags)
+        return status, stdout.getvalue(), stderr.getvalue()
+
+    def test_next_refuses_an_already_published_tag(self):
+        status, stdout, stderr = self.run_next(["v1.1.47", "v1.1.48"])
+        self.assertEqual(status, 1)
+        self.assertEqual(stdout, "")
+        self.assertIn(
+            "v1.1.48 is already published; main VERSION (1.1.47) is behind",
+            stderr,
+        )
+
+    def test_next_is_unchanged_when_the_next_tag_is_absent(self):
+        status, stdout, stderr = self.run_next(["v1.1.47"])
+        self.assertEqual(status, 0, stderr)
+        self.assertIn("next 1.1.48 (versionCode 101480000)", stdout)
+        self.assertIn("release name: PremiumTV <version>", stdout)
+        self.assertEqual(stderr, "")
+
+    def test_check_published_reports_main_behind_the_newest_tag(self):
+        status, message = new_version.published_drift(
+            "1.1.47", ["v1.1.47", "v1.1.48"])
+        self.assertEqual(status, 1)
+        self.assertIn("main VERSION (1.1.47) is behind", message)
+        self.assertIn("v1.1.48", message)
 
 
 class ReleasePublicationTests(unittest.TestCase):

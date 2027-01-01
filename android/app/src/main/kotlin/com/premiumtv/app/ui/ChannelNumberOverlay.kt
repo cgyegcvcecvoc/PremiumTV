@@ -11,7 +11,6 @@ import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
@@ -30,14 +29,15 @@ internal fun ChannelNumberOverlay(
     message: String?,
     modifier: Modifier = Modifier,
 ) {
+    val palette = LocalTvPalette.current
     val notFound = message?.startsWith("No channel") == true
     Surface(
         modifier = modifier.widthIn(max = 420.dp),
         shape = RoundedCornerShape(14.dp),
-        color = Color(0xF0141C26),
+        color = palette.overlayBackground,
         border = BorderStroke(
             1.dp,
-            if (notFound) Color(0xFFFF8A80) else FocusRing.copy(alpha = 0.85f),
+            if (notFound) palette.errorText else palette.focusRing.copy(alpha = 0.85f),
         ),
     ) {
         Column(
@@ -51,14 +51,14 @@ internal fun ChannelNumberOverlay(
                     else -> "TUNE TO CHANNEL"
                 },
                 style = MaterialTheme.typography.labelSmall,
-                color = if (notFound) Color(0xFFFF8A80) else PremiumGold,
+                color = if (notFound) palette.errorText else palette.gold,
                 fontWeight = FontWeight.Bold,
                 letterSpacing = 1.sp,
             )
             Text(
                 text = message ?: number,
                 style = MaterialTheme.typography.titleMedium,
-                color = Color.White,
+                color = palette.onSurface,
                 maxLines = 1,
                 overflow = TextOverflow.Ellipsis,
             )
@@ -66,7 +66,7 @@ internal fun ChannelNumberOverlay(
                 Text(
                     text = "Press OK to tune now, or wait a moment",
                     style = MaterialTheme.typography.labelSmall,
-                    color = MutedText,
+                    color = palette.mutedText,
                 )
             }
         }

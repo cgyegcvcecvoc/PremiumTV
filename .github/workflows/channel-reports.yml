@@ -1,23 +1,34 @@
 name: Channel reports
 
-# The PremiumTV report service files one issue per broken feed. This job is the
-# reader: it re-checks the channel's published feeds, closes the issue when one
-# plays, and labels it needs-source when none does so the next scrape or
-# channel hunt can fill the gap. Closing is what removes the issue from the
-# viewer's open-reports view and stops a repeat report from filing anything new.
+# The PremiumTV report service files one issue per broken feed. This workflow
+# has two jobs:
 #
-# It writes only issues and labels in its own repository; the playlist itself
-# is still published by the data workflows.
+# - file: turns reports queued in the service's D1 queue into labelled GitHub
+#   issues with the workflow's built-in token. It runs every ten minutes and
+#   again on the six daily slots, so the player's Report problem button works
+#   even when the service has no GITHUB_TOKEN secret. It is idempotent: an open
+#   issue is skipped and a fix closed within 30 days is not filed again.
+# - intake: the reader. It re-checks the channel's published feeds, closes the
+#   issue when one plays, and labels it needs-source when none does so the next
+#   scrape or channel hunt can fill the gap. It runs on the six daily slots and
+#   on a manual dispatch, not every ten minutes.
+#
+# Closing is what removes the issue from the viewer's open-reports view and
+# stops a repeat report from filing anything new. This workflow writes only
+# issues and labels in its own repository; the playlist itself is still
+# published by the data workflows.
 
 on:
   schedule:
     # Six times a day, off the scrape's own quarter-hours so it reads a settled
     # published playlist.
     - cron: "17 1,5,9,13,17,21 * * *"
+    # File reports queued in the service's D1 queue.
+    - cron: "*/10 * * * *"
   workflow_dispatch:
     inputs:
       apply:
-        description: "Comment, label and close issues (uncheck for a dry run)"
+        description: "Create missing issues, comment, label and close issues (uncheck for a dry run)"
         type: boolean
         default: true
 
@@ -30,8 +41,53 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  file:
+    name: File queued channel reports
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: File queued reports with the built-in token
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          APPLY: ${{ github.event_name == 'workflow_dispatch' && inputs.apply || github.event_name == 'schedule' }}
+        run: |
+          set -euo pipefail
+          args=()
+          if [ "$APPLY" = "true" ]; then args+=(--apply); fi
+          python3 scripts/report_queue.py "${args[@]}" --json-out report-queue.json
+          {
+            echo "### Channel report filing"
+            echo ""
+            # The heredoc body and its PY terminator must sit at column 0 of
+            # the script (the YAML block's own indent): an indented PY never
+            # closes the heredoc, bash dies with a parse error before a single
+            # command runs, and the step exits 2 with no output at all.
+            python3 - <<'PY'
+          import json
+          data = json.load(open("report-queue.json"))
+          print(f"- queued: **{data['queued']}**")
+          print(f"- filed: **{data['created']}**")
+          print(f"- already filed: **{data['duplicates']}**")
+          print(f"- already fixed: **{data['resolved']}**")
+          print(f"- errors: **{data['errors']}**")
+          for item in data["items"]:
+              detail = f" (#{item['issue']})" if item.get("issue") else ""
+              print(f"- {item['channel'] or item['fingerprint']}: {item['action']}{detail} — {item['reason']}")
+          PY
+          } >> "$GITHUB_STEP_SUMMARY"
+
   intake:
     name: Verify reports and close fixed ones
+    # The six daily slots and manual runs verify open reports; the ten-minute
+    # filing schedule must not deep-probe every open feed 144 times a day.
+    if: ${{ github.event_name == 'workflow_dispatch' || github.event.schedule == '17 1,5,9,13,17,21 * * *' }}
     runs-on: ubuntu-24.04
     timeout-minutes: 20
     steps:

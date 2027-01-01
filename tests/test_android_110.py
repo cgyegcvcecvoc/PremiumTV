@@ -22,9 +22,15 @@ def current_version():
     return (ROOT / "VERSION").read_text(encoding="utf-8").strip()
 
 
+def published_version():
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import version_sync  # noqa: E402
+    return version_sync.PUBLISHED_VERSION
+
+
 def previous_patch():
-    """The newest build the update notice must still nudge is one below VERSION."""
-    major, minor, patch = current_version().split(".")
+    """The newest published build the update notice must still nudge."""
+    major, minor, patch = published_version().split(".")
     return f"{major}.{minor}.{int(patch) - 1}"
 
 UI = ROOT / "android/app/src/main/kotlin/com/premiumtv/app/ui"
