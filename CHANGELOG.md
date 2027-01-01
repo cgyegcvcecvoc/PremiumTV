@@ -10,6 +10,14 @@ This GitHub file is the short index. The detailed Doc and the append-only [`play
 > [Atom feed](https://cgyegcvcecvoc.github.io/PremiumTV/data/feed.xml) show it.
 > If the site does not show a change, the generator was not re-run.
 
+## 2027-01-01 — Version 1.1.52: Deep-check catch-up guard
+
+- **The schedule guard now covers the nightly deep check.** `scripts/schedule_guard.py` reads the `link-check.yml` slot (1:13 AM America/New_York), dispatches `deep-check-now` when it is overdue, and reports both workflows in `check`; scrape slots and their coverage rules are unchanged.
+- **Deep-check runs can be dispatched and record their history.** `.github/workflows/link-check.yml` accepts `repository_dispatch` type `deep-check-now` and uses `client_payload.label` and `scheduled_for` for the run label and due time; every run appends one `run_type: "deep_check"` line with `run_id`, `started_utc`, `label`, `scheduled_for_utc`, `catch_up`, status and duration to `playlists/run-history.jsonl`.
+- **Deep-check history cannot open the scrape gate.** `scripts/staleness_gate.py` skips `deep_check` entries when it decides whether a scrape may publish, and `scripts/scraper.py` labels deep-check runs as `deep_check`.
+- **Lone country categories self-heal before the deep-check tests.** `link-check.yml` runs `scripts/fold_published_singletons.py` before the offline suite, so the stale one-channel category that failed the December 26–31 deep checks no longer blocks the run.
+- **Run-it-now trigger and release plumbing.** Appended a trigger line to `playlists/logs/run-deep-check.txt`; VERSION 1.1.51 → 1.1.52 (`versionCode 101520000`) with short release notes and synchronized README, Android and macOS build targets. `python scripts/build_site_data.py` was re-run for this entry.
+
 ## 2027-01-01 — Version 1.1.51 publication surfaces
 
 - **Published surfaces synced to 1.1.51.** `PUBLISHED_VERSION` and `SITE_VERSION` in `scripts/version_sync.py` moved from 1.1.49 to 1.1.51; the README, download-site README, update policy, blocked-build page, Hub landing page, macOS README and `app-update-notice.json` (`update-below-newest.max_version` 1.1.50) now name the 1.1.51 stable release.
