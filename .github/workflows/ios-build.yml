@@ -67,6 +67,19 @@ jobs:
           set -o pipefail
           xcodebuild -scheme PremiumTV -destination 'generic/platform=iOS Simulator' build 2>&1 | tee build.log
 
+      - name: Run the UI test in the iOS Simulator
+        working-directory: ios
+        env:
+          # The app reads this override; the UI test passes it through. Using
+          # the head commit makes the run test the branch's own schedule and
+          # playlist, including its offline fixtures.
+          TEST_RUNNER_PREMIUMTV_REPOSITORY: https://raw.githubusercontent.com/${{ github.repository }}/${{ github.event.pull_request.head.sha || github.sha }}
+        run: |
+          set -o pipefail
+          udid=$(xcrun simctl list devices available -j | python3 -c "import json,sys; devices=json.load(sys.stdin)['devices']; phones=sorted((d for runtime in devices for d in devices[runtime] if d.get('isAvailable', True) and d['name'].startswith('iPhone')), key=lambda d: d['name']); print(phones[0]['udid'] if phones else sys.exit('no iPhone simulator available'))")
+          echo "Simulator UDID: $udid"
+          xcodebuild -scheme PremiumTV -destination "platform=iOS Simulator,id=$udid" test 2>&1 | tee ui-test.log
+
       - name: Surface the compiler errors as annotations
         if: failure()
         # The job log is a zip behind a signed blob URL, and some CI mirrors and
@@ -76,10 +89,10 @@ jobs:
         # step, so the same one-liner is repeated in four batches rather than
         # losing the fourth error in a list of thirty.
         run: |
-          [ -f ios/build.log ] || exit 0
-          grep -E "error: " ios/build.log | awk '!seen[$0]++' > errors.txt || true
+          [ -f ios/build.log ] || [ -f ios/ui-test.log ] || exit 0
+          grep -hE "error: " ios/build.log ios/ui-test.log 2>/dev/null | awk '!seen[$0]++' > errors.txt || true
           head -8 errors.txt | while IFS= read -r line; do echo "::error::${line}"; done
-          awk '/The following build commands failed:/{flag=1} flag' ios/build.log | head -6 \
+          cat ios/build.log ios/ui-test.log 2>/dev/null | awk '/The following build commands failed:/{flag=1} flag' | head -6 \
             | while IFS= read -r line; do echo "::error::failed command: ${line##*[-*] }"; done
 
       - name: Surface more compiler errors as annotations (1)
@@ -106,6 +119,14 @@ jobs:
         with:
           name: premiumtv-ios-build-log
           path: ios/build.log
+          if-no-files-found: ignore
+
+      - name: Upload the UI test log
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: premiumtv-ios-ui-test-log
+          path: ios/ui-test.log
           if-no-files-found: ignore
 
       - name: Upload the simulator app

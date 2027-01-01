@@ -123,6 +123,13 @@ class GeneratedProjectTests(unittest.TestCase):
         self.assertIn('BuildableName = "PremiumTV.app"', scheme)
         self.assertIn('ReferencedContainer = "container:PremiumTV.xcodeproj"', scheme)
 
+    def test_the_ui_test_target_is_generated(self):
+        project = read(PBXPROJ)
+        self.assertIn('com.apple.product-type.bundle.ui-testing', project)
+        self.assertIn('TEST_TARGET_NAME = PremiumTV;', project)
+        self.assertIn('BuildableName = "PremiumTVUITests.xctest"', read(SCHEME))
+        self.assertTrue((IOS / "PremiumTVUITests" / "LiveEventsUITests.swift").is_file())
+
 
 class AppIdentityTests(unittest.TestCase):
     def setUp(self):
@@ -324,6 +331,15 @@ class WorkflowTests(unittest.TestCase):
                 self.assertIn("python3 ios/tools/build_project.py --check", text)
                 self.assertIn("ios/", re.search(r"git add (.+)", text).group(1),
                               "the regenerated project has to be committed with the playlist")
+
+    def test_it_runs_the_app_in_the_simulator_to_check_live_events(self):
+        self.assertIn("Run the UI test in the iOS Simulator", self.workflow)
+        self.assertIn("-destination \"platform=iOS Simulator,id=$udid\" test", self.workflow)
+        self.assertIn("TEST_RUNNER_PREMIUMTV_REPOSITORY", self.workflow)
+        test = read(IOS / "PremiumTVUITests" / "LiveEventsUITests.swift")
+        self.assertIn("live-event-playable-", test)
+        self.assertIn("live-event-offline-", test)
+        self.assertIn("Stream offline", test)
 
     def test_it_holds_no_signing_material(self):
         # Prose may *mention* provisioning profiles; the workflow must not use

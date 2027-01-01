@@ -172,6 +172,32 @@ def _url_hash(channel: Any) -> str:
     ).hexdigest()
 
 
+def has_temporary_token(raw_url: str) -> bool:
+    """True when a URL carries a signed, expiring query token.
+
+    A signed event link can pass a probe and still be dead before the next
+    scrape publishes: the daily scrape runs every few hours, and the signed
+    links from event sources expire inside that window. Channel hunting already
+    refuses such links when a stable one exists; live events must never publish
+    them at all, or the Live Events tab shows dead cards an hour after a run.
+    """
+    try:
+        query = urllib.parse.urlsplit(str(raw_url or "")).query
+    except ValueError:
+        return False
+    if not query:
+        return False
+    for key, value in urllib.parse.parse_qsl(query, keep_blank_values=True):
+        name = key.lower()
+        if name in ("expires", "expire", "exp", "e", "hdnea", "auth", "sig",
+                    "signature", "session", "st") or name.endswith("token"):
+            return True
+        if name in ("token", "key", "password", "pwd", "secret"):
+            if len(value) > 24 or re.search(r"\d{10,13}", value):
+                return True
+    return False
+
+
 def load_retired_hashes(path: Path = RETIRED_URLS) -> set[str]:
     """Load the permanent retired-event hash registry.
 
@@ -331,6 +357,15 @@ def gate_channels(
                 "kind": "retired",
                 "retired": True,
             }
+        elif has_temporary_token(getattr(channel, "url", "")):
+            results[id(channel)] = {
+                "status": "unverified",
+                "http_status": 0,
+                "reason": "signed or expiring URL",
+                "segment_ok": None,
+                "kind": "expiring",
+                "expiring": True,
+            }
 
     with cf.ThreadPoolExecutor(max_workers=max(1, int(workers))) as pool:
         futures = {
@@ -360,6 +395,11 @@ def gate_channels(
             channel.status = "dead"
             channel.reason = "live-event gate: retired dead event URL"
             return "dropped_retired"
+        if result.get("expiring"):
+            dropped_other += 1
+            channel.status = "unverified"
+            channel.reason = "live-event gate: signed or expiring event URL withheld"
+            return "dropped_other"
         if status == "working":
             channel.status = "alive"
             channel.reason = f"live-event gate: {result.get('reason') or 'working'}"
@@ -746,6 +786,8 @@ def render_markdown(report: dict, playlist: str = "") -> str:
         "other probe failures are also withheld rather than published unverified.",
         "- Confirmed 403/404/410 hashes are retired permanently and are withheld "
         "without probing if a later scrape re-adds the URL.",
+        "- Event URLs with a signed or expiring query token are withheld without "
+        "probing: they rot before the next scheduled scrape publishes.",
         "",
     ]
     return "\n".join(lines)

@@ -31,7 +31,18 @@
 		A9FC1951B67A773B81FD40DE /* SettingsScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D0F997A611FB0AD67EB9E52 /* SettingsScreen.swift */; };
 		18BE52D62EB5894836E0FFA2 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D4972D20F117F99169E2ACF /* Theme.swift */; };
 		0561B6B779527A2FA058B6AB /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B8FA18644A594FE11B39A425 /* Assets.xcassets */; };
+		E7720E036C92C141B8947D4C /* LiveEventsUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 371A8707051B25E8F9A1F4C3 /* LiveEventsUITests.swift */; };
 /* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		A86E4429D84F2FFEE9B04EC2 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 7913C7C397CE62D80A38652D /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 9549DD865088E0D5E7489381;
+			remoteInfo = PremiumTV;
+		};
+/* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
 		46959664500A110C1D55D8E7 /* AppInfo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppInfo.swift; sourceTree = "<group>"; };
@@ -59,11 +70,20 @@
 		E316B0606B6CE069986330FD /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
 		8D0F997A611FB0AD67EB9E52 /* SettingsScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsScreen.swift; sourceTree = "<group>"; };
 		7D4972D20F117F99169E2ACF /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		371A8707051B25E8F9A1F4C3 /* LiveEventsUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveEventsUITests.swift; sourceTree = "<group>"; };
 		B8319C24FF5B18ACB2F85D3F /* PremiumTV.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PremiumTV.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		EBCE667C70A13CF3380FDAB7 /* PremiumTVUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PremiumTVUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		D48C6C9579EC509703ABA7DC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BD4ECC75D1B7BBDD02830E7E /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -77,6 +97,7 @@
 			isa = PBXGroup;
 			children = (
 				E63FCBE49A1CD25F97D64F21 /* PremiumTV */,
+				9FB114CA2B33D74601B237CC /* PremiumTVUITests */,
 				AE7805B56D1DCAFAA071416F /* Products */,
 			);
 			sourceTree = "<group>";
@@ -153,10 +174,19 @@
 			path = UI;
 			sourceTree = "<group>";
 		};
+		9FB114CA2B33D74601B237CC /* PremiumTVUITests */ = {
+			isa = PBXGroup;
+			children = (
+				371A8707051B25E8F9A1F4C3 /* LiveEventsUITests.swift */,
+			);
+			path = PremiumTVUITests;
+			sourceTree = "<group>";
+		};
 		AE7805B56D1DCAFAA071416F /* Products */ = {
 			isa = PBXGroup;
 			children = (
 				B8319C24FF5B18ACB2F85D3F /* PremiumTV.app */,
+				EBCE667C70A13CF3380FDAB7 /* PremiumTVUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -181,6 +211,24 @@
 			productReference = B8319C24FF5B18ACB2F85D3F /* PremiumTV.app */;
 			productType = "com.apple.product-type.application";
 		};
+		35D4223FA1EBC68B04403EAA /* PremiumTVUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 562D2003580965D5DEE4CD2D /* Build configuration list for PBXNativeTarget "PremiumTVUITests" */;
+			buildPhases = (
+				65D8BB733E30C2FB9C2C786D /* Sources */,
+				BD4ECC75D1B7BBDD02830E7E /* Frameworks */,
+				5E9D10B5B946BB054F283163 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				530CB10833125AEBEB2AF227 /* PBXTargetDependency */,
+			);
+			name = PremiumTVUITests;
+			productName = PremiumTVUITests;
+			productReference = EBCE667C70A13CF3380FDAB7 /* PremiumTVUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -193,6 +241,10 @@
 				TargetAttributes = {
 					9549DD865088E0D5E7489381 = {
 						CreatedOnToolsVersion = 16.0;
+					};
+					35D4223FA1EBC68B04403EAA = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = 9549DD865088E0D5E7489381;
 					};
 				};
 			};
@@ -210,6 +262,7 @@
 			projectRoot = "";
 			targets = (
 				9549DD865088E0D5E7489381 /* PremiumTV */,
+				35D4223FA1EBC68B04403EAA /* PremiumTVUITests */,
 			);
 		};
 /* End PBXProject section */
@@ -220,6 +273,13 @@
 			buildActionMask = 2147483647;
 			files = (
 				0561B6B779527A2FA058B6AB /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5E9D10B5B946BB054F283163 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -256,7 +316,23 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		65D8BB733E30C2FB9C2C786D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E7720E036C92C141B8947D4C /* LiveEventsUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		530CB10833125AEBEB2AF227 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 9549DD865088E0D5E7489381 /* PremiumTV */;
+			targetProxy = A86E4429D84F2FFEE9B04EC2 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		184B519F8E1416CCE38CFFD7 /* Debug */ = {
@@ -268,7 +344,7 @@
 				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
 				CLANG_WARN_UNSAFE_BUFFER_USAGE = YES;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 101500000;
+				CURRENT_PROJECT_VERSION = 101510000;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
@@ -281,7 +357,7 @@
 					"$(inherited)",
 				);
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
-				MARKETING_VERSION = 1.1.50;
+				MARKETING_VERSION = 1.1.51;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = iphoneos;
@@ -301,14 +377,14 @@
 				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
 				CLANG_WARN_UNSAFE_BUFFER_USAGE = YES;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 101500000;
+				CURRENT_PROJECT_VERSION = 101510000;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				GCC_C_LANGUAGE_STANDARD = gnu17;
 				GCC_NO_COMMON_BLOCKS = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
-				MARKETING_VERSION = 1.1.50;
+				MARKETING_VERSION = 1.1.51;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				SDKROOT = iphoneos;
 				SWIFT_COMPILATION_MODE = wholemodule;
@@ -327,7 +403,7 @@
 				CODE_SIGNING_ALLOWED = NO;
 				CODE_SIGNING_REQUIRED = NO;
 				CODE_SIGN_IDENTITY = "";
-				CURRENT_PROJECT_VERSION = 101500000;
+				CURRENT_PROJECT_VERSION = 101510000;
 				DEVELOPMENT_TEAM = "";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = NO;
@@ -336,7 +412,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.1.50;
+				MARKETING_VERSION = 1.1.51;
 				PRODUCT_BUNDLE_IDENTIFIER = com.premiumtv.app;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
@@ -354,7 +430,7 @@
 				CODE_SIGNING_ALLOWED = NO;
 				CODE_SIGNING_REQUIRED = NO;
 				CODE_SIGN_IDENTITY = "";
-				CURRENT_PROJECT_VERSION = 101500000;
+				CURRENT_PROJECT_VERSION = 101510000;
 				DEVELOPMENT_TEAM = "";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = NO;
@@ -363,13 +439,47 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.1.50;
+				MARKETING_VERSION = 1.1.51;
 				PRODUCT_BUNDLE_IDENTIFIER = com.premiumtv.app;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		DD400DE389983B2F4D009686 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_IDENTITY = "";
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.premiumtv.app.uitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = PremiumTV;
+			};
+			name = Debug;
+		};
+		C2EA3CEA15FD877DC6FFD237 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_IDENTITY = "";
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.premiumtv.app.uitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = PremiumTV;
 			};
 			name = Release;
 		};
@@ -390,6 +500,15 @@
 			buildConfigurations = (
 				D33AAFE35EDBC07AD2F20989 /* Debug */,
 				A4F6FDF00412DAC7A3965672 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		562D2003580965D5DEE4CD2D /* Build configuration list for PBXNativeTarget "PremiumTVUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DD400DE389983B2F4D009686 /* Debug */,
+				C2EA3CEA15FD877DC6FFD237 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;

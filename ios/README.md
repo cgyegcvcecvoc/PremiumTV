@@ -230,9 +230,15 @@ attached.
 ```bash
 python3 ios/tools/build_project.py --check
 cd ios && xcodebuild -scheme PremiumTV -destination 'generic/platform=iOS Simulator' build
+cd ios && xcodebuild -scheme PremiumTV -destination "platform=iOS Simulator,id=<simulator>" test
 ```
 
-No signing, no secrets. The log and the built `.app` are uploaded as artifacts.
+The UI test `PremiumTVUITests/LiveEventsUITests.swift` launches the app,
+opens the Live events tab and checks for both a playable row and an offline
+row. It points the app at the checked-out commit's playlists through the
+`PREMIUMTV_REPOSITORY` launch environment.
+
+No signing, no secrets. The logs and the built `.app` are uploaded as artifacts.
 A push to `main` runs it for `ios/**`, `VERSION` and the workflow itself; every
 pull request runs it, also when a published playlist changes, because that is
 when the ATS block can go stale. One run per pull request on purpose: a macOS
