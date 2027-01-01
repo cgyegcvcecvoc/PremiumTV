@@ -28,6 +28,13 @@
     <summary>**Christmas is gone from every surface (no leftovers).** Android's `christmasSeason()` helper and the festive `LoadingScreen` branches, `ChristmasBaubles`, the web and macOS `markChristmasSeason()`/`html.christmas` CSS, and the docs/hub `#holiday-ribbon` markup, inline date script and `.holiday-ribbon` styles were deleted. `tests/test_release_1132.py`, `1133` and `1135` now assert that no Christmas code, `holiday-ribbon` or “Season’s greetings” copy remains. **Android theme system.** `ui/Theme.kt` is now a `TvPalette` data class with `DarkPalette` (the previous exact values), `LightPalette` (m</summary>
   </entry>
   <entry>
+    <title>Version 1.1.48: iPhone and iPad app</title>
+    <id>urn:premiumtv1:changelog:2026-12-30:version-1-1-48-iphone-and-ipad-app</id>
+    <link href="https://github.com/cgyegcvcecvoc/PremiumTV/blob/main/CHANGELOG.md"/>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <summary>**Finishes the 1.1.47 release.** The v1.1.47 tag was published without its installers; 1.1.48 keeps the iPhone and iPad app release name and attaches the Android APK and all four macOS DMG/PKG installers again, with their SHA256SUMS and BUILD-SOURCE files, plus the unsigned iOS IPA. **Link triage and deep retry.** 2,737 dead links (issue baseline 2,993) with 0 dead URLs published; deep retry of 10,783 unique unverified URLs found 479 working, 1,979 offline, 1,318 blocked, 6,991 unreachable and 16 unsupported, leaving 2,592 non-jmp2 unverified links. Drop log and source audit: `playlists/checks</summary>
+  </entry>
+  <entry>
     <title>Version 1.1.47: iPhone and iPad app</title>
     <id>urn:premiumtv1:changelog:2026-12-29:version-1-1-47-iphone-and-ipad-app</id>
     <link href="https://github.com/cgyegcvcecvoc/PremiumTV/blob/main/CHANGELOG.md"/>

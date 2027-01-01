@@ -3982,6 +3982,17 @@ window.SITE_DATA = {
    ]
   },
   {
+   "id": "2026-12-30",
+   "date": "2026-12-30",
+   "title": "Version 1.1.48: iPhone and iPad app",
+   "body_md": "- **Finishes the 1.1.47 release.** The v1.1.47 tag was published without its installers; 1.1.48 keeps the iPhone and iPad app release name and attaches the Android APK and all four macOS DMG/PKG installers again, with their SHA256SUMS and BUILD-SOURCE files, plus the unsigned iOS IPA.\n- **Link triage and deep retry.** 2,737 dead links (issue baseline 2,993) with 0 dead URLs published; deep retry of 10,783 unique unverified URLs found 479 working, 1,979 offline, 1,318 blocked, 6,991 unreachable and 16 unsupported, leaving 2,592 non-jmp2 unverified links. Drop log and source audit: `playlists/checks/LINK-TRIAGE.md`, `docs/SOURCE-AUDIT-2026-12-30.md`.\n- **Release plumbing.** VERSION 1.1.47 → 1.1.48 (`versionCode 101480000`); short release notes, app READMEs, version surfaces, update notice, download pages, blocked page and Hub moved together.",
+   "bullets": [
+    "**Finishes the 1.1.47 release.** The v1.1.47 tag was published without its installers; 1.1.48 keeps the iPhone and iPad app release name and attaches the Android APK and all four macOS DMG/PKG installers again, with their SHA256SUMS and BUILD-SOURCE files, plus the unsigned iOS IPA.",
+    "**Link triage and deep retry.** 2,737 dead links (issue baseline 2,993) with 0 dead URLs published; deep retry of 10,783 unique unverified URLs found 479 working, 1,979 offline, 1,318 blocked, 6,991 unreachable and 16 unsupported, leaving 2,592 non-jmp2 unverified links. Drop log and source audit: `playlists/checks/LINK-TRIAGE.md`, `docs/SOURCE-AUDIT-2026-12-30.md`.",
+    "**Release plumbing.** VERSION 1.1.47 → 1.1.48 (`versionCode 101480000`); short release notes, app READMEs, version surfaces, update notice, download pages, blocked page and Hub moved together."
+   ]
+  },
+  {
    "id": "2026-12-29",
    "date": "2026-12-29",
    "title": "Version 1.1.47: iPhone and iPad app",
