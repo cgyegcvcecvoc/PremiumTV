@@ -90,6 +90,10 @@ def last_successful_run(history: Path = DEFAULT_HISTORY) -> tuple[dt.datetime, d
     """
     best: tuple[dt.datetime, dict] | None = None
     for run in guard.load_run_history(Path(history)):
+        if run.get("run_type") == guard.DEEP_CHECK_RUN_TYPE:
+            # A deep check records itself in the same history file but does not
+            # run this publish gate; it must not mask a stale scrape.
+            continue
         if run.get("status") not in guard.COVERING_STATUSES:
             continue
         if run.get("exit_code", 1) != 0 or not run.get("checked"):

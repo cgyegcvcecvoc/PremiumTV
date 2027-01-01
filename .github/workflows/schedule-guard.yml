@@ -1,6 +1,6 @@
 name: Schedule guard
 
-# Safety net for the scrape schedule.
+# Safety net for the scrape schedule and the nightly deep check.
 #
 # GitHub does not guarantee that a `schedule:` cron starts on time. Measured on
 # this repository (2026-09-27 to 2026-09-29), every scheduled scrape started
@@ -12,10 +12,10 @@ name: Schedule guard
 # on completion of the other scheduled data workflows, and on a push to main,
 # then asks scripts/schedule_guard.py whether any slot that has already come
 # due is still uncovered in playlists/run-history.jsonl. If one is, it fires
-# the `scrape-now` repository_dispatch that scrape.yml already listens for,
-# labelled with the slot it is catching up on. It never scrapes or commits
-# anything itself, so there is still exactly one code path that publishes
-# playlists.
+# the `scrape-now` repository_dispatch that scrape.yml already listens for, or
+# the `deep-check-now` dispatch that link-check.yml listens for, labelled with
+# the slot it is catching up on. It never scrapes or commits anything itself,
+# so there is still exactly one code path that publishes playlists.
 #
 # Issue #209: GitHub throttled the old 20-minute cron so hard that the guard
 # could go 1h30m without a run while a slot waited, and a dropped `schedule:`

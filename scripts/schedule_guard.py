@@ -73,8 +73,12 @@ import scraper  # noqa: E402  (reused so run types can never drift apart)
 
 ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_WORKFLOW = ROOT / ".github" / "workflows" / "scrape.yml"
+DEEP_WORKFLOW_NAME = "link-check.yml"
+DEFAULT_DEEP_WORKFLOW = ROOT / ".github" / "workflows" / DEEP_WORKFLOW_NAME
 DEFAULT_HISTORY = ROOT / "playlists" / "run-history.jsonl"
 DEFAULT_TZ = "America/New_York"
+DEEP_CHECK_RUN_TYPE = "deep_check"
+DEEP_CHECK_EVENT = "deep-check-now"
 
 # A slot is only "overdue" once it is this far past its intended start. Without
 # the grace period the guard would race the real cron, which is usually a few
@@ -102,6 +106,16 @@ COVERAGE_WINDOW_MINUTES = 90
 COVERING_STATUSES = {"success", "warning"}
 # How far back the guard looks for slots that are still uncovered.
 LOOKBACK_DAYS = 1
+# The nightly deep check probes every link and rebuilds guides, so a second
+# catch-up while one is queued or running would only duplicate the work. This
+# cooldown is measured from a completed run; an in-progress run always blocks.
+DEEP_CHECK_COOLDOWN_MINUTES = 180
+# One deep-check slot a day. A successful deep check answers a slot it started
+# after, up to the next daily slot, and one started shortly before the next
+# slot is still fresh enough to answer that night. These stay below 24 hours so
+# one run never stands in for two whole nights.
+DEEP_COVERAGE_WINDOW_MINUTES = 24 * 60
+DEEP_FRESHNESS_MINUTES = 4 * 60
 
 SLOT_LABELS = {
     "7 3 * * *": "3:07 AM daily scrape",
@@ -117,6 +131,8 @@ SLOT_LABELS = {
     # One-shot end-of-support publication. GitHub may run it late, so its
     # label is explicit rather than guessed as another scrape slot.
     "5 0 20 11 *": "Nov 20 legacy support freeze",
+    # The nightly deep link and guide check, covered by the same guard.
+    "13 1 * * *": "1:13 AM nightly deep check",
 }
 
 
@@ -281,10 +297,22 @@ class Slot:
     covered_by: str = ""
     delay_minutes: float | None = None
     state: str = "pending"
+    workflow: str = ""
 
     @property
     def spec(self) -> CronSpec:
         return parse_cron(self.cron)
+
+
+def is_deep_check_slot(slot: Slot) -> bool:
+    return slot.run_type == DEEP_CHECK_RUN_TYPE or slot.workflow == DEEP_WORKFLOW_NAME
+
+
+def classify_slot(label: str, workflow_name: str = "") -> str:
+    """Run type for a slot label; the deep-check workflow uses its own type."""
+    if workflow_name == DEEP_WORKFLOW_NAME or "deep check" in label.lower():
+        return DEEP_CHECK_RUN_TYPE
+    return scraper.classify_run(label)
 
 
 def label_for_cron(cron: str) -> str:
@@ -318,7 +346,8 @@ def load_schedule(workflow_path: Path = DEFAULT_WORKFLOW, tz_default: str = DEFA
         if pending:
             label = label_for_cron(pending)
             slots.append(Slot(cron=pending, timezone=pending_tz, label=label,
-                              run_type=scraper.classify_run(label)))
+                              run_type=classify_slot(label, workflow_path.name),
+                              workflow=workflow_path.name))
         pending, pending_tz = None, tz_default
 
     for raw in lines:
@@ -382,10 +411,12 @@ def load_run_history(path: Path = DEFAULT_HISTORY) -> list[dict]:
 
 def covering_run(slot: Slot, runs: list[dict],
                  freshness_minutes: int = FRESHNESS_MINUTES,
-                 coverage_window_minutes: int = COVERAGE_WINDOW_MINUTES) -> dict | None:
+                 coverage_window_minutes: int = COVERAGE_WINDOW_MINUTES,
+                 deep_coverage_window_minutes: int = DEEP_COVERAGE_WINDOW_MINUTES,
+                 deep_freshness_minutes: int = DEEP_FRESHNESS_MINUTES) -> dict | None:
     """A recorded run that already did this slot's job.
 
-    A run covers a slot in one of three ways:
+    A run covers a scrape slot in one of three ways:
 
     * it has the slot's own run type and started between five minutes before the
       slot and `coverage_window_minutes` after it. The window is deliberately
@@ -398,14 +429,24 @@ def covering_run(slot: Slot, runs: list[dict],
       `freshness_minutes` of the slot, so a manual re-scrape just before or just
       after a slot is not immediately repeated by the guard.
 
+    A deep-check slot is covered only by a successful `deep_check` run: one that
+    started up to `DEEP_FRESHNESS_MINUTES` before the slot or before the next
+    daily slot. A scrape run never deep-checks links, so its freshness cannot
+    stand in for the nightly deep check.
+
     An unchecked `--no-check` merge never publishes `PremiumTV.m3u`, so it cannot
     stand in for a scheduled check however fresh it is; the same goes for a run
     that failed.
     """
     if slot.start_utc is None:
         return None
-    window_end = slot.start_utc + dt.timedelta(minutes=coverage_window_minutes)
-    early_tolerance = slot.start_utc - dt.timedelta(minutes=5)
+    deep = slot.run_type == DEEP_CHECK_RUN_TYPE
+    if deep:
+        early_tolerance = slot.start_utc - dt.timedelta(minutes=deep_freshness_minutes)
+        window_end = slot.start_utc + dt.timedelta(minutes=deep_coverage_window_minutes)
+    else:
+        early_tolerance = slot.start_utc - dt.timedelta(minutes=5)
+        window_end = slot.start_utc + dt.timedelta(minutes=coverage_window_minutes)
     fresh_from = slot.start_utc - dt.timedelta(minutes=freshness_minutes)
     fresh_to = slot.start_utc + dt.timedelta(minutes=freshness_minutes)
     for run in runs:
@@ -417,10 +458,11 @@ def covering_run(slot: Slot, runs: list[dict],
         if run.get("run_type") == slot.run_type and early_tolerance <= started < window_end:
             return run
         scheduled_for = parse_iso(run.get("scheduled_for_utc") or "")
-        if run.get("catch_up") and scheduled_for is not None \
+        if run.get("catch_up") and run.get("run_type") == slot.run_type \
+                and scheduled_for is not None \
                 and abs((scheduled_for - slot.start_utc).total_seconds()) <= 60:
             return run
-        if run.get("checked") and fresh_from <= started <= fresh_to:
+        if not deep and run.get("checked") and fresh_from <= started <= fresh_to:
             return run
     return None
 
@@ -557,10 +599,11 @@ def scrape_is_busy(repo: str, token: str, workflow: str = "scrape.yml",
     return False, "idle"
 
 
-def dispatch_scrape(repo: str, token: str, label: str, scheduled_for: str) -> None:
+def _dispatch(repo: str, token: str, event_type: str, label: str,
+              scheduled_for: str) -> None:
     gh_api(f"/repos/{repo}/dispatches", token, method="POST", payload={
-        "event_type": "scrape-now",
-        # catch_up tells scrape.yml and the run history that this run is the
+        "event_type": event_type,
+        # catch_up tells the workflow and the run history that this run is the
         # guard's deliberate answer to `scheduled_for`, not a scheduled run that
         # GitHub started late. Only the former may cover a slot after the
         # coverage window.
@@ -569,13 +612,30 @@ def dispatch_scrape(repo: str, token: str, label: str, scheduled_for: str) -> No
     })
 
 
+def dispatch_scrape(repo: str, token: str, label: str, scheduled_for: str) -> None:
+    _dispatch(repo, token, "scrape-now", label, scheduled_for)
+
+
+def dispatch_deep_check(repo: str, token: str, label: str, scheduled_for: str) -> None:
+    _dispatch(repo, token, DEEP_CHECK_EVENT, label, scheduled_for)
+
+
+def deep_check_is_busy(repo: str, token: str,
+                       cooldown_minutes: int = DEEP_CHECK_COOLDOWN_MINUTES,
+                       now: dt.datetime | None = None) -> tuple[bool, str]:
+    return scrape_is_busy(repo, token, workflow=DEEP_WORKFLOW_NAME,
+                          cooldown_minutes=cooldown_minutes, now=now)
+
+
 # --------------------------------------------------------------------------- #
 # Evaluation
 # --------------------------------------------------------------------------- #
 def evaluate(slots: list[Slot], runs: list[dict], now: dt.datetime,
              grace_minutes: int = GRACE_MINUTES, lookback_days: int = LOOKBACK_DAYS,
              freshness_minutes: int = FRESHNESS_MINUTES,
-             coverage_window_minutes: int = COVERAGE_WINDOW_MINUTES) -> list[Slot]:
+             coverage_window_minutes: int = COVERAGE_WINDOW_MINUTES,
+             deep_coverage_window_minutes: int = DEEP_COVERAGE_WINDOW_MINUTES,
+             deep_freshness_minutes: int = DEEP_FRESHNESS_MINUTES) -> list[Slot]:
     """Attach today's (and yesterday's late) start time and coverage to each slot."""
     horizon = now - dt.timedelta(days=lookback_days)
     for slot in slots:
@@ -589,7 +649,8 @@ def evaluate(slots: list[Slot], runs: list[dict], now: dt.datetime,
             slot.state = "not-due"
             continue
         slot.start_utc = start
-        run = covering_run(slot, runs, freshness_minutes, coverage_window_minutes)
+        run = covering_run(slot, runs, freshness_minutes, coverage_window_minutes,
+                           deep_coverage_window_minutes, deep_freshness_minutes)
         if run is not None:
             covered_at = parse_iso(run.get("started_utc", ""))
             slot.covered_by = str(run.get("run_id", ""))
@@ -620,13 +681,17 @@ def local_label(moment: dt.datetime | None, tz_name: str) -> str:
 
 
 def make_report_markdown(slots: list[Slot], now: dt.datetime, busy: bool, busy_reason: str,
-                         dispatched: str = "") -> str:
+                         dispatched: str = "", deep_busy: bool | None = None,
+                         deep_busy_reason: str = "") -> str:
     lines = [
         "## Schedule guard",
         "",
         f"- **Checked at:** {now:%Y-%m-%d %H:%M:%S UTC}",
         f"- **Scrape workflow:** {'busy' if busy else 'idle'} ({busy_reason})",
     ]
+    if deep_busy is not None:
+        lines.append(
+            f"- **Deep-check workflow:** {'busy' if deep_busy else 'idle'} ({deep_busy_reason})")
     if dispatched:
         lines.append(f"- **Catch-up dispatched:** {dispatched}")
     lines += [
@@ -656,25 +721,118 @@ def make_report_markdown(slots: list[Slot], now: dt.datetime, busy: bool, busy_r
 # --------------------------------------------------------------------------- #
 # Commands
 # --------------------------------------------------------------------------- #
+COMMANDS = ("check", "report", "label-for", "scheduled-for")
+GLOBAL_VALUE_OPTIONS = {
+    "--workflow", "--history", "--repo", "--token", "--grace", "--cooldown",
+    "--deep-cooldown", "--lookback-days", "--freshness", "--coverage-window",
+    "--deep-coverage-window", "--deep-freshness", "--summary-file",
+}
+GLOBAL_FLAG_OPTIONS = {"--dry-run", "--require-dispatch", "--no-api"}
+
+
+def _find_command_index(argv: list[str]) -> int | None:
+    index = 0
+    while index < len(argv):
+        token = argv[index]
+        name = token.split("=", 1)[0]
+        if name in GLOBAL_VALUE_OPTIONS and "=" not in token:
+            index += 2
+            continue
+        if token in COMMANDS:
+            return index
+        index += 1
+    return None
+
+
+def normalize_argv(argv: list[str]) -> list[str]:
+    """Accept shared options before or after the sub-command."""
+    args = list(argv)
+    index = _find_command_index(args)
+    if index is None:
+        return args
+    before, command, after = args[:index], args[index], args[index + 1:]
+    global_after: list[str] = []
+    command_args: list[str] = []
+    cursor = 0
+    while cursor < len(after):
+        token = after[cursor]
+        name = token.split("=", 1)[0]
+        if name in GLOBAL_VALUE_OPTIONS:
+            global_after.append(token)
+            if "=" not in token and cursor + 1 < len(after):
+                global_after.append(after[cursor + 1])
+                cursor += 2
+            else:
+                cursor += 1
+        elif name in GLOBAL_FLAG_OPTIONS:
+            global_after.append(token)
+            cursor += 1
+        else:
+            command_args.append(token)
+            cursor += 1
+    return before + global_after + [command] + command_args
+
+
+def selected_workflows(args: argparse.Namespace) -> list[Path]:
+    """The workflows to evaluate: explicit --workflow, else scrape + deep check."""
+    configured = getattr(args, "workflow", None)
+    if configured:
+        return [Path(configured)]
+    return [DEFAULT_WORKFLOW, DEFAULT_DEEP_WORKFLOW]
+
+
+def _slot_index(args: argparse.Namespace) -> dict[str, Slot]:
+    slots: dict[str, Slot] = {}
+    for workflow in selected_workflows(args):
+        if not workflow.exists():
+            continue
+        for slot in load_schedule(workflow):
+            slots.setdefault(slot.cron, slot)
+    return slots
+
+
 def cmd_check(args: argparse.Namespace) -> int:
     now = dt.datetime.now(dt.timezone.utc)
-    workflow = Path(args.workflow)
-    if not workflow.exists():
-        log(f"[guard] workflow file not found: {workflow}")
+    workflows = selected_workflows(args)
+    missing = [workflow for workflow in workflows if not workflow.exists()]
+    if missing:
+        log(f"[guard] workflow file not found: {missing[0]}")
         return 1
-    slots = evaluate(load_schedule(workflow), load_run_history(Path(args.history)), now,
+    all_slots: list[Slot] = []
+    for workflow in workflows:
+        all_slots.extend(load_schedule(workflow))
+    slots = evaluate(all_slots, load_run_history(Path(args.history)), now,
                      grace_minutes=args.grace, lookback_days=args.lookback_days,
                      freshness_minutes=args.freshness,
-                     coverage_window_minutes=args.coverage_window)
+                     coverage_window_minutes=args.coverage_window,
+                     deep_coverage_window_minutes=args.deep_coverage_window,
+                     deep_freshness_minutes=args.deep_freshness)
     for slot in slots:
         log(f"[guard] {slot.label:<26} cron='{slot.cron}' tz={slot.timezone} "
             f"state={slot.state} delay={format_delay(slot.delay_minutes)}")
 
     repo = args.repo or os.environ.get("GITHUB_REPOSITORY", "")
     token = args.token or os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN") or ""
-    busy, busy_reason = (False, "skipped (--no-api)") if args.no_api else scrape_is_busy(
-        repo, token, cooldown_minutes=args.cooldown) if repo else (False, "no repository configured")
-    log(f"[guard] scrape workflow: {'busy' if busy else 'idle'} ({busy_reason})")
+    deep_slots_present = any(is_deep_check_slot(slot) for slot in slots)
+    scrape_slots_present = any(not is_deep_check_slot(slot) for slot in slots) or not deep_slots_present
+    if args.no_api:
+        fallback = (False, "skipped (--no-api)")
+    elif not repo:
+        fallback = (False, "no repository configured")
+    else:
+        fallback = None
+    if scrape_slots_present:
+        busy, busy_reason = fallback if fallback is not None else scrape_is_busy(
+            repo, token, cooldown_minutes=args.cooldown)
+        log(f"[guard] scrape workflow: {'busy' if busy else 'idle'} ({busy_reason})")
+    else:
+        busy, busy_reason = False, "not checked"
+    if deep_slots_present:
+        deep_busy, deep_busy_reason = fallback if fallback is not None else deep_check_is_busy(
+            repo, token, cooldown_minutes=args.deep_cooldown)
+        log(f"[guard] deep check workflow: {'busy' if deep_busy else 'idle'} ({deep_busy_reason})")
+    else:
+        deep_busy, deep_busy_reason = None, ""
 
     # A scheduled guard that cannot dispatch is a broken safety net, not a
     # successful check: report it in the exit code so the workflow turns red.
@@ -682,63 +840,96 @@ def cmd_check(args: argparse.Namespace) -> int:
     # events, so every automatic guard cycle was a dry run that exited 0 - the
     # silent failure behind the 2026-12-10 gap.
     exit_code = 0
-    dispatched = ""
-    due = overdue_slots(slots)
-    if due and not busy:
+    dispatched_parts: list[str] = []
+
+    def handle(kind: str, due_slots: list[Slot], is_busy: bool, reason: str) -> None:
+        nonlocal exit_code
+        if not due_slots:
+            return
+        if is_busy:
+            log(f"[guard] {len(due_slots)} slot(s) overdue but the {kind} workflow is busy; will retry next cycle")
+            dispatched_parts.append(f"deferred, {len(due_slots)} slot(s) overdue ({reason})")
+            return
         # Dispatch the NEWEST due slot, not the oldest: a throttled cron can
         # leave a day of slots uncovered, and catching up the oldest one first
         # keeps the label a day stale. The newest slot is minutes old; older
         # slots stay in the coverage table until a newer run covers them.
-        slot = max(due, key=lambda s: s.start_utc)
+        slot = max(due_slots, key=lambda s: s.start_utc)
         label = f"{slot.label} (catch-up {format_delay(slot.delay_minutes)})"[:80]
         scheduled_for = slot.start_utc.isoformat(timespec="seconds").replace("+00:00", "Z")
         if args.dry_run or not repo or not token:
             why = "dry run" if args.dry_run else "no repository/token available"
-            log(f"[guard] would dispatch catch-up for '{slot.label}' -> {label} ({why})")
-            dispatched = f"{label} (not sent: {why})"
+            if kind == "scrape":
+                log(f"[guard] would dispatch catch-up for '{slot.label}' -> {label} ({why})")
+            else:
+                log(f"[guard] would dispatch catch-up deep check for '{slot.label}' -> {label} ({why})")
+            dispatched_parts.append(f"{label} (not sent: {why})")
             if args.require_dispatch and not args.dry_run:
                 log("[guard] ERROR --require-dispatch is set but no dispatch was possible")
                 exit_code = 3
-        else:
-            try:
+            return
+        try:
+            if kind == "scrape":
                 dispatch_scrape(repo, token, label, scheduled_for)
-                dispatched = label
-                log(f"[guard] dispatched catch-up scrape: {label} (scheduled for {scheduled_for})")
-            except urllib.error.HTTPError as exc:
-                detail = http_error_detail(exc)
+            else:
+                dispatch_deep_check(repo, token, label, scheduled_for)
+            dispatched_parts.append(label)
+            log(f"[guard] dispatched catch-up {kind}: {label} (scheduled for {scheduled_for})")
+        except urllib.error.HTTPError as exc:
+            detail = http_error_detail(exc)
+            if kind == "scrape":
                 log(f"[guard] ERROR dispatching catch-up: HTTP {exc.code} {detail}")
-                dispatched = f"{label} (dispatch failed: HTTP {exc.code})"
-                exit_code = 3
-            except (urllib.error.URLError, OSError, ValueError) as exc:
+            else:
+                log(f"[guard] ERROR dispatching catch-up deep check: HTTP {exc.code} {detail}")
+            dispatched_parts.append(f"{label} (dispatch failed: HTTP {exc.code})")
+            exit_code = 3
+        except (urllib.error.URLError, OSError, ValueError) as exc:
+            if kind == "scrape":
                 log(f"[guard] ERROR dispatching catch-up: {exc}")
-                dispatched = f"{label} (dispatch failed: {exc})"
-                exit_code = 3
-    elif due and busy:
-        log(f"[guard] {len(due)} slot(s) overdue but the scrape workflow is busy; will retry next cycle")
-        dispatched = f"deferred, {len(due)} slot(s) overdue ({busy_reason})"
-    elif not due:
+            else:
+                log(f"[guard] ERROR dispatching catch-up deep check: {exc}")
+            dispatched_parts.append(f"{label} (dispatch failed: {exc})")
+            exit_code = 3
+
+    due = overdue_slots(slots)
+    handle("scrape", [s for s in due if not is_deep_check_slot(s)], busy, busy_reason)
+    if deep_slots_present:
+        handle("deep check", [s for s in due if is_deep_check_slot(s)], bool(deep_busy), deep_busy_reason)
+    if not due:
         log("[guard] no overdue slots")
 
     if args.summary_file:
         Path(args.summary_file).write_text(
-            make_report_markdown(slots, now, busy, busy_reason, dispatched), encoding="utf-8")
+            make_report_markdown(slots, now, busy, busy_reason, "; ".join(dispatched_parts),
+                                 deep_busy=deep_busy if deep_slots_present else None,
+                                 deep_busy_reason=deep_busy_reason), encoding="utf-8")
         log(f"[guard] summary written to {args.summary_file}")
     return exit_code
 
 
 def cmd_report(args: argparse.Namespace) -> int:
     now = dt.datetime.now(dt.timezone.utc)
-    slots = evaluate(load_schedule(Path(args.workflow)), load_run_history(Path(args.history)), now,
+    all_slots: list[Slot] = []
+    for workflow in selected_workflows(args):
+        if workflow.exists():
+            all_slots.extend(load_schedule(workflow))
+    slots = evaluate(all_slots, load_run_history(Path(args.history)), now,
                      grace_minutes=args.grace, lookback_days=args.lookback_days,
                      freshness_minutes=args.freshness,
-                     coverage_window_minutes=args.coverage_window)
-    sys.stdout.write(make_report_markdown(slots, now, False, "not checked (--report)"))
+                     coverage_window_minutes=args.coverage_window,
+                     deep_coverage_window_minutes=args.deep_coverage_window,
+                     deep_freshness_minutes=args.deep_freshness)
+    deep_present = any(is_deep_check_slot(slot) for slot in slots)
+    sys.stdout.write(make_report_markdown(
+        slots, now, False, "not checked (--report)",
+        deep_busy=False if deep_present else None,
+        deep_busy_reason="not checked (--report)" if deep_present else ""))
     return 0
 
 
 def cmd_label_for(args: argparse.Namespace) -> int:
     cron = " ".join(args.cron.split())
-    slots = {s.cron: s for s in load_schedule(Path(args.workflow))} if Path(args.workflow).exists() else {}
+    slots = _slot_index(args)
     slot = slots.get(cron)
     print(slot.label if slot else label_for_cron(cron))
     return 0
@@ -748,7 +939,7 @@ def cmd_scheduled_for(args: argparse.Namespace) -> int:
     cron = " ".join(args.cron.split())
     tz_name = args.timezone
     if not tz_name:
-        slots = {s.cron: s for s in load_schedule(Path(args.workflow))} if Path(args.workflow).exists() else {}
+        slots = _slot_index(args)
         tz_name = slots[cron].timezone if cron in slots else DEFAULT_TZ
     now = dt.datetime.now(dt.timezone.utc)
     moment = previous_occurrence(now, parse_cron(cron), tz_name)
@@ -761,8 +952,9 @@ def cmd_scheduled_for(args: argparse.Namespace) -> int:
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__,
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--workflow", default=str(DEFAULT_WORKFLOW),
-                    help="workflow whose on.schedule block defines the slots")
+    ap.add_argument("--workflow", default=None,
+                    help="workflow whose on.schedule block defines the slots "
+                         "(default: scrape.yml and link-check.yml)")
     ap.add_argument("--history", default=str(DEFAULT_HISTORY), help="run-history.jsonl to read")
     ap.add_argument("--repo", default="", help="owner/repo (default: $GITHUB_REPOSITORY)")
     ap.add_argument("--token", default="", help="API token (default: $GITHUB_TOKEN)")
@@ -770,14 +962,22 @@ def main(argv: list[str] | None = None) -> int:
                     help="minutes after a slot before it counts as overdue")
     ap.add_argument("--cooldown", type=int, default=COOLDOWN_MINUTES,
                     help="minutes after a scrape started before another may be dispatched")
+    ap.add_argument("--deep-cooldown", type=int, default=DEEP_CHECK_COOLDOWN_MINUTES,
+                    help="minutes after a deep check started before another may be dispatched")
     ap.add_argument("--lookback-days", type=int, default=LOOKBACK_DAYS,
                     help="how many days back to look for uncovered slots")
     ap.add_argument("--freshness", type=int, default=FRESHNESS_MINUTES,
-                    help="a successful checked run within this many minutes of a slot "
-                         "covers it, whatever its run type")
+                    help="a successful checked run within this many minutes of a scrape "
+                         "slot covers it, whatever its run type")
     ap.add_argument("--coverage-window", type=int, default=COVERAGE_WINDOW_MINUTES,
-                    help="how many minutes after a slot a run of its own type may start "
-                         "and still count as covering it")
+                    help="how many minutes after a scrape slot a run of its own type may "
+                         "start and still count as covering it")
+    ap.add_argument("--deep-coverage-window", type=int, default=DEEP_COVERAGE_WINDOW_MINUTES,
+                    help="how many minutes after the deep-check slot a deep_check run may "
+                         "start and still count as covering it")
+    ap.add_argument("--deep-freshness", type=int, default=DEEP_FRESHNESS_MINUTES,
+                    help="how many minutes before the deep-check slot a deep_check run may "
+                         "start and still count as covering it")
     ap.add_argument("--summary-file", default="", help="write the markdown report here")
     ap.add_argument("--dry-run", action="store_true", help="report only; never dispatch")
     ap.add_argument("--require-dispatch", action="store_true",
@@ -785,7 +985,7 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--no-api", action="store_true", help="do not query the GitHub API")
     sub = ap.add_subparsers(dest="command", required=True)
 
-    sub.add_parser("check", help="report coverage and dispatch a catch-up scrape when due")
+    sub.add_parser("check", help="report coverage and dispatch catch-ups when due")
     sub.add_parser("report", help="print the coverage table only")
     label_cmd = sub.add_parser("label-for", help="print the label for a cron expression")
     label_cmd.add_argument("--cron", required=True)
@@ -793,7 +993,8 @@ def main(argv: list[str] | None = None) -> int:
     sched_cmd.add_argument("--cron", required=True)
     sched_cmd.add_argument("--timezone", default="", help="IANA name (default: from the workflow)")
 
-    args = ap.parse_args(argv)
+    raw_args = sys.argv[1:] if argv is None else list(argv)
+    args = ap.parse_args(normalize_argv(raw_args))
     handlers = {"check": cmd_check, "report": cmd_report,
                 "label-for": cmd_label_for, "scheduled-for": cmd_scheduled_for}
     return handlers[args.command](args)

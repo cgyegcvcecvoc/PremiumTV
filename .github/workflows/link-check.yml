@@ -55,6 +55,12 @@ on:
         description: "Hunt for priority channels (Nickelodeon, NickToons, MeTV, MeTV Toons)"
         type: boolean
         default: true
+  # On-demand deep check without opening the Actions tab, e.g.
+  #   gh api -X POST repos/<owner>/<repo>/dispatches -f event_type=deep-check-now \
+  #     -f 'client_payload[label]=manual deep check'
+  # The schedule guard uses the same event to catch up on a late or dropped slot.
+  repository_dispatch:
+    types: [deep-check-now]
 
 permissions:
   contents: write
@@ -83,15 +89,55 @@ jobs:
         with:
           node-version: "22"
 
+      - name: Pick run label and scheduled time
+        id: label
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          SCHEDULE: ${{ github.event.schedule }}
+          DISPATCH_LABEL: ${{ github.event.client_payload.label }}
+          DISPATCH_SCHEDULED_FOR: ${{ github.event.client_payload.scheduled_for }}
+        run: |
+          started_utc="$(date -u +%FT%TZ)"
+          # Keep every label on one line: it is copied into the commit message.
+          if [ "$EVENT_NAME" = "repository_dispatch" ]; then
+            # The schedule guard sends the slot it is catching up on, including
+            # when that slot was supposed to start.
+            label="$(printf '%s' "${DISPATCH_LABEL:-manual deep check}" | tr -d '\n\r' | cut -c1-80)"
+            scheduled_for="$(printf '%s' "$DISPATCH_SCHEDULED_FOR" | tr -d '\n\r' | cut -c1-40)"
+          elif [ "$EVENT_NAME" = "push" ]; then
+            # The "run it now" switch: a push to playlists/logs/run-deep-check.txt.
+            label="manual deep check (run-deep-check.txt)"
+            scheduled_for=""
+          elif [ -n "$SCHEDULE" ]; then
+            # Derive both from the same schedule the guard reads, so the workflow
+            # and the guard can never disagree about what a slot is called or
+            # when it was due.
+            label="$(python scripts/schedule_guard.py --workflow .github/workflows/link-check.yml label-for --cron "$SCHEDULE" || true)"
+            scheduled_for="$(python scripts/schedule_guard.py --workflow .github/workflows/link-check.yml scheduled-for --cron "$SCHEDULE" || true)"
+          else
+            label="manual deep check"
+            scheduled_for=""
+          fi
+          echo "label=${label:-manual deep check}" >> "$GITHUB_OUTPUT"
+          echo "scheduled_for=$scheduled_for" >> "$GITHUB_OUTPUT"
+          echo "started_utc=$started_utc" >> "$GITHUB_OUTPUT"
+          echo "DEEP_CHECK_STARTED_UTC=$started_utc" >> "$GITHUB_ENV"
+          echo "Label: ${label:-manual deep check} | scheduled for: ${scheduled_for:-n/a}"
+
       - name: Self-heal generated data and end-of-support state before tests
+        id: selfheal
         # A previous publishing run may have committed a playlist without its
-        # generated schedule, local-market directory, site payload or the
-        # published legacy-feed phase. Repair from the committed tree first, so
-        # this run's tests see current data instead of failing for the last
-        # run's drift or the support deadline crossing between jobs.
+        # generated schedule, local-market directory, site payload, folded
+        # singleton categories or the published legacy-feed phase. Repair from
+        # the committed tree first, so this run's tests see current data instead
+        # of failing for the last run's drift or the support deadline crossing
+        # between jobs. The nightly deep checks from 2026-12-26 failed in the
+        # offline suite because a scrape had left a country playlist with one
+        # lone category; folding here fixes that before the tests run.
         run: |
           python3 scripts/legacy_sunset.py apply
           python3 scripts/legacy_sunset.py check
+          python3 scripts/fold_published_singletons.py
           python3 scripts/build_live_schedule.py
           python3 scripts/build_local_channels.py
           python3 scripts/build_site_data.py
@@ -102,6 +148,7 @@ jobs:
           python3 scripts/sync_relay_descriptor.py --check
 
       - name: Run offline tests
+        id: tests
         run: python -m unittest discover -s tests -v
 
       - name: Try verified replacements before removing dead links
@@ -121,10 +168,11 @@ jobs:
         env:
           PATCH: ${{ inputs.patch }}
           DEEP: ${{ inputs.deep }}
+          LABEL: ${{ steps.label.outputs.label }}
         run: |
           args=(--all --workers 96 --per-host-workers 8 --timeout 10 --retries 1
                 --min-working-ratio 0.25 --max-remove-ratio 0.35
-                --label "nightly deep link check")
+                --label "${LABEL:-nightly deep link check}")
           if [ "$DEEP" != "false" ]; then args+=(--deep); fi
           # A scheduled run always patches; a manual run can report only.
           if [ "$PATCH" != "false" ]; then args+=(--patch); fi
@@ -200,7 +248,9 @@ jobs:
         # just retired (1.1.38 found Sports.m3u carrying 44 of them).
         if: always()
         continue-on-error: true
-        run: python scripts/rebuild_playlists.py --label "nightly deep link check"
+        env:
+          LABEL: ${{ steps.label.outputs.label }}
+        run: python scripts/rebuild_playlists.py --label "${LABEL:-nightly deep link check}"
 
       - name: Publish the categories/ shelf
         # The headline file a player is pointed at: categories/USA.m3u (every US
@@ -211,7 +261,9 @@ jobs:
         if: always() && steps.epgbuild.outcome != 'skipped'
         id: shelf
         continue-on-error: true
-        run: python scripts/build_categories.py --label "nightly deep link check"
+        env:
+          LABEL: ${{ steps.label.outputs.label }}
+        run: python scripts/build_categories.py --label "${LABEL:-nightly deep link check}"
 
       - name: Verify the published playlists and guides
         # Offline cross-check of everything this workflow just did: canonical
@@ -281,8 +333,98 @@ jobs:
           python3 scripts/build_site_data.py --check
           python3 scripts/sync_relay_descriptor.py --check
 
+      - name: Record this run in playlists/run-history.jsonl
+        # One run_type="deep_check" line per run, with the same leading shape
+        # as a scrape entry. The schedule guard reads these lines to tell
+        # whether the nightly deep-check slot is covered.
+        if: always()
+        env:
+          RUN_ID: ${{ github.run_id }}
+          LABEL: ${{ steps.label.outputs.label }}
+          SCHEDULED_FOR: ${{ steps.label.outputs.scheduled_for }}
+          STARTED_UTC: ${{ steps.label.outputs.started_utc }}
+          CATCH_UP: ${{ github.event.client_payload.catch_up }}
+          LABEL_OUTCOME: ${{ steps.label.outcome }}
+          SELFHEAL_OUTCOME: ${{ steps.selfheal.outcome }}
+          TESTS_OUTCOME: ${{ steps.tests.outcome }}
+          REPAIR_OUTCOME: ${{ steps.repair.outcome }}
+          LINKS_OUTCOME: ${{ steps.links.outcome }}
+          EPG_OUTCOME: ${{ steps.epg.outcome }}
+          GATE_OUTCOME: ${{ steps.live-event-gate.outcome }}
+          EPGBUILD_OUTCOME: ${{ steps.epgbuild.outcome }}
+          VERIFY_OUTCOME: ${{ steps.verify.outcome }}
+        run: |
+          python3 - <<'PY'
+          import datetime as dt
+          import json
+          import os
+          from pathlib import Path
+          from zoneinfo import ZoneInfo
+
+          now = dt.datetime.now(dt.timezone.utc)
+          started_text = os.environ.get("STARTED_UTC", "").strip()
+          try:
+              started = dt.datetime.fromisoformat(started_text.replace("Z", "+00:00"))
+              if started.tzinfo is None:
+                  started = started.replace(tzinfo=dt.timezone.utc)
+          except ValueError:
+              started = now
+          scheduled = None
+          scheduled_text = os.environ.get("SCHEDULED_FOR", "").strip()
+          if scheduled_text:
+              try:
+                  scheduled = dt.datetime.fromisoformat(scheduled_text.replace("Z", "+00:00"))
+                  if scheduled.tzinfo is None:
+                      scheduled = scheduled.replace(tzinfo=dt.timezone.utc)
+              except ValueError:
+                  scheduled = None
+          label = " ".join(os.environ.get("LABEL", "").split()) or "manual deep check"
+          outcomes = [
+              os.environ.get("LABEL_OUTCOME", ""),
+              os.environ.get("SELFHEAL_OUTCOME", ""),
+              os.environ.get("TESTS_OUTCOME", ""),
+              os.environ.get("REPAIR_OUTCOME", ""),
+              os.environ.get("LINKS_OUTCOME", ""),
+              os.environ.get("EPG_OUTCOME", ""),
+              os.environ.get("GATE_OUTCOME", ""),
+              os.environ.get("EPGBUILD_OUTCOME", ""),
+              os.environ.get("VERIFY_OUTCOME", ""),
+          ]
+          failed = any(outcome == "failure" for outcome in outcomes)
+          stamp = "%Y-%m-%d %I:%M %p %Z"
+          run_number = os.environ.get("RUN_ID", "").strip() or "local"
+          entry = {
+              "run_id": f"{started.strftime('%Y%m%dT%H%M%SZ')}-{run_number}",
+              "started_utc": started.isoformat(timespec="seconds").replace("+00:00", "Z"),
+              "finished_utc": now.isoformat(timespec="seconds").replace("+00:00", "Z"),
+              "updated_local": now.astimezone(ZoneInfo("America/New_York")).strftime(stamp),
+              "label": label,
+              "run_type": "deep_check",
+              "catch_up": os.environ.get("CATCH_UP", "").strip().lower() == "true",
+              "scheduled_for_utc": (
+                  scheduled.astimezone(dt.timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z")
+                  if scheduled else None
+              ),
+              "schedule_delay_minutes": (
+                  round((started - scheduled).total_seconds() / 60.0, 1) if scheduled else None
+              ),
+              "status": "failed" if failed else "success",
+              "exit_code": 1 if failed else 0,
+              "checked": True,
+              "check_completed": True,
+              "duration_seconds": round((now - started).total_seconds(), 1),
+          }
+          path = Path("playlists/run-history.jsonl")
+          path.parent.mkdir(parents=True, exist_ok=True)
+          with path.open("a", encoding="utf-8") as handle:
+              handle.write(json.dumps(entry, ensure_ascii=False, separators=(",", ":")) + "\n")
+          print(f"[history] appended deep_check run {entry['run_id']} status={entry['status']}")
+          PY
+
       - name: Commit the patches and reports
         if: always()
+        env:
+          LABEL: ${{ steps.label.outputs.label }}
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -291,7 +433,7 @@ jobs:
             echo "No link, guide or channel changes to commit."
             exit 0
           fi
-          git commit -m "Deep check: dead links patched, guides verified, priority channels hunted ($(TZ=America/New_York date '+%Y-%m-%d %H:%M %Z'))"
+          git commit -m "Deep check: dead links patched, guides verified, priority channels hunted [${LABEL:-manual deep check}] ($(TZ=America/New_York date '+%Y-%m-%d %H:%M %Z'))"
           # A scheduled scrape or a build-log publish can land on the same
           # branch while this run is probing links. Rebase first; if that
           # conflicts, merge with the deep-check patches winning the
