@@ -76,12 +76,6 @@
     <display-name>Pannon TV (648p)</display-name>
     <icon src="https://i.imgur.com/xQa2idL.png" />
   </channel>
-  <channel id="RTS1.rs@SD">
-    <display-name>RTS 1 (Serbia) (720p) [Not 24/7]</display-name>
-    <display-name>RS - RTS 1</display-name>
-    <display-name>RTS1.rs</display-name>
-    <icon src="https://iptv-epg.org/images/WyZrpfQSLd7lAJ-wzkfyTA5z1XbwPDaBGB3_hjmxpI2k2Dkvnh6aEW6QE1eTC2nz_78aDT_wSxE2Z6-L5KMEQ9mo-e25zhFiyYfmF6I" />
-  </channel>
   <channel id="RTV1.rs@SD">
     <display-name>RTV 1 (Serbia) (1080p)</display-name>
     <display-name>RS - RTV 1</display-name>
@@ -163,16 +157,6 @@
     <display-name>SciFi.rs</display-name>
     <icon src="https://iptv-epg.org/images/D-SkbMNti4NgNkcxFrEvGP-44f2MVY_lnkvNK8At44k4RVulo6trQrUOZoGDLzNvQNu5wNQl-tN_eWcrfnqg_jPLr5i28ng27G-szThr" />
   </channel>
-  <programme start="20261231213000 +0000" stop="20261231220000 +0000" channel="SOSKanalPlus.rs@SD">
-    <title>Fudbal: 180. Večiti Derbi</title>
-    <desc>Za istinske navijače, fudbal je više od sporta. Svaki početak nove sezone propraćen je velikim nadama i očekivanjima. Svi žele da njihov omiljeni klub ima uspešnu sezonu. Bez obzira da li su u ligi, u...</desc>
-    <category lang="sr">Sports</category>
-  </programme>
-  <programme start="20261231220000 +0000" stop="20261231230200 +0000" channel="SOSKanalPlus.rs@SD">
-    <title>Fudbal - Kup Srbije: Finale, C. Zvezda - Vojvodina</title>
-    <desc>Srpski fudbalski kup kao drugo najvažnije fudbalsko takmičenje u zemlji nudi velika uzbuđenja za sve ljubitelje fudbala. Ko će možda iznenaditi u takmičenju gde favoriti ne pobeđuju uvek?</desc>
-    <category lang="sr">Sports</category>
-  </programme>
   <programme start="20261231230200 +0000" stop="20270101000000 +0000" channel="SOSKanalPlus.rs@SD">
     <title>Večiti derbi - večita tema</title>
     <desc>Novinar Dragiša Kovačević vodi nas kroz serijal emisija o večitom derbiju, u kojoj ćete čuti autentične priče i anegdnote sa mnogih derbija.</desc>
@@ -394,30 +378,6 @@
   <programme start="20270103000000 +0000" stop="20270103080000 +0000" channel="SOSKanalPlus.rs@SD">
     <title>Noćni program</title>
     <desc>Noćni program SOS Kanal Plus televizije.</desc>
-  </programme>
-  <programme start="20261231213000 +0000" stop="20261231214500 +0000" channel="KitchenTV.rs@SD">
-    <title>Gastronomad</title>
-    <desc>U čast svih priča za stolom i gde god ima dobar zalogaj, krećemo sa Katarinom Petrović na novo putovanje.</desc>
-  </programme>
-  <programme start="20261231214500 +0000" stop="20261231220000 +0000" channel="KitchenTV.rs@SD">
-    <title>Gastronomad</title>
-    <desc>U čast svih priča za stolom i gde god ima dobar zalogaj, krećemo sa Katarinom Petrović na novo putovanje.</desc>
-  </programme>
-  <programme start="20261231220000 +0000" stop="20261231222000 +0000" channel="KitchenTV.rs@SD">
-    <title>Maxi komšije</title>
-    <desc>Kulinarske avanture glumice i kuvara, kojima je hrana zajednička strast.</desc>
-  </programme>
-  <programme start="20261231222000 +0000" stop="20261231224000 +0000" channel="KitchenTV.rs@SD">
-    <title>Gastronomad</title>
-    <desc>Priča jednog gastronomada započinje prelaskom granica za koju nisu potrebni biometrijski pasoš, vize ili mnogo novca. Njegove uspomene oplemenjuju bojom, ukusom i mirisom, a zavodljivim šarmom tka...</desc>
-  </programme>
-  <programme start="20261231224000 +0000" stop="20261231230000 +0000" channel="KitchenTV.rs@SD">
-    <title>Bojanina radionica kolača</title>
-    <desc>Bojanina radionica kolača upoznaje nas sa tradicionalnim poslasticama pripremljenim na novi način, prilagođen današnjem načinu života. Bojanu Bukvić javnost je upoznala kao učesnicu hrvatskog...</desc>
-  </programme>
-  <programme start="20261231230000 +0000" stop="20261231233500 +0000" channel="KitchenTV.rs@SD">
-    <title>Food Lovers</title>
-    <desc>Porodični šou u kome će se prepoznati mnogi – serijal bračnog para, popularne pevačice Zoe Kida iz grupe Zemlja gruva i njenog muža Predraga, koji je bio kuvar na kruzerima (na istom na kojem je bio...</desc>
   </programme>
   <programme start="20261231233500 +0000" stop="20261231235500 +0000" channel="KitchenTV.rs@SD">
     <title>Masterclass Toma Gretića</title>
@@ -975,9 +935,21 @@
     <title>Mamekovi Recepti</title>
     <desc>S ponosom najavljujemo početak emitiranja serijala "Mamekovi recepti" – kulinarske emisije koja kroz 12 epizoda otkriva bogatstvo zagorske tradicijske kuhinje! Svaka epizoda posvećena je jednom...</desc>
   </programme>
-  <programme start="20261231204500 +0000" stop="20261231223000 +0000" channel="BlicTV.rs">
-    <title>Show Stoperka - Goca Tržan</title>
-    <desc>Show Stoperka je zabavno-muzički format koji na Blic TV donosi smeh, muziku i otvorene razgovore. Goca Tržan, jedna od najharizmatičnijih pevačica domaće scene, na duhovit i iskren način vodi gledaoce...</desc>
+  <programme start="20270103035000 +0000" stop="20270103044500 +0000" channel="KitchenTV.rs@SD">
+    <title>Vege izazov</title>
+    <desc>Najbolji izbor za dug i zdrav život.</desc>
+  </programme>
+  <programme start="20270103044500 +0000" stop="20270103051000 +0000" channel="KitchenTV.rs@SD">
+    <title>Sabihina Sofra</title>
+    <desc>Sabiha Dacić u kulinarskoj emisiji Sabihina sofra, kroz pažljivo osmišljene tematske sofre predstavlja bogatstvo tradicionalne kuhinje.</desc>
+  </programme>
+  <programme start="20270103051000 +0000" stop="20270103053000 +0000" channel="KitchenTV.rs@SD">
+    <title>Novopazarke</title>
+    <desc>Ovo je priča o ženama koje svakodnevno dokazuju da snaga, znanje i posvećenost nemaju granice. Vodimo vas u Novi Pazar, grad bogate tradicije, vrednih ruku i snažnih žena.</desc>
+  </programme>
+  <programme start="20270103053000 +0000" stop="20270103055500 +0000" channel="KitchenTV.rs@SD">
+    <title>Katarinine čarolije</title>
+    <desc>Katarina Lazarević Petrović, popularna voditeljka vremenske prognoze na TV B92 i novinar na ovoj televiziji, u javnosti je poznata i kao veliki gurman i gastronom. Uživa u pripremanju hrane, posebno.</desc>
   </programme>
   <programme start="20261231223000 +0000" stop="20270101001500 +0000" channel="BlicTV.rs">
     <title>Srpska posla</title>
@@ -1157,6 +1129,14 @@
   <programme start="20270103021500 +0000" stop="20270103034500 +0000" channel="BlicTV.rs">
     <title>Balkanskom ulicom</title>
     <desc>Posle dvadeset sezona čuvena emisija "Balkanskom ulicom", autorke i voditeljke Vesne Dedić, ostala je nedeljna porodična tradicija u većini domova širom Srbije i postala kultna zahvaljujući...</desc>
+  </programme>
+  <programme start="20270103034500 +0000" stop="20270103053500 +0000" channel="BlicTV.rs">
+    <title>Šta se zgodi kad se ljubav rodi</title>
+    <desc>Petnaestogodišnji Miša se zaljubljuje u lepu devojku u muzičkoj školi. Njegovi roditelji misle da su još premladi za ljubav, a zaboravljaju na svoje lude godine. Odnos između njih dvoje je još...</desc>
+  </programme>
+  <programme start="20270103053500 +0000" stop="20270103070000 +0000" channel="BlicTV.rs">
+    <title>Jorgovani</title>
+    <desc>Igrani film "Jorgovani" prati dvoje glumaca i supružnika nakon dodele prestižnih televizijskih nagrada. Ubrzo se razotkrivaju brojne pukotine u njihovom odnosu koje su prouzrokovane preljubom, ali i...</desc>
   </programme>
   <programme start="20261231200000 +0000" stop="20270101020000 +0000" channel="NovosadskaTV.rs@SD">
     <title>Novogodišnji program</title>
@@ -1424,14 +1404,6 @@
     <desc>Bilja Krstić i Bistrik, muzički program, r.</desc>
     <category lang="sr">Ostali</category>
   </programme>
-  <programme start="20261231213000 +0000" stop="20261231230400 +0000" channel="RTV2.rs@SD">
-    <title>Multi kutak</title>
-    <desc>"MultiKutak - emisija koja nas spaja. Zajedničkim snagama donosimo sadržaj koji oslikava vojvođanski manir. U našem kutku svi su dobrodošli!</desc>
-  </programme>
-  <programme start="20261231230400 +0000" stop="20261231233400 +0000" channel="RTV2.rs@SD">
-    <title>Collage 2027</title>
-    <desc>Pesme na jezicima nacionalnih zajednica.</desc>
-  </programme>
   <programme start="20261231233400 +0000" stop="20270101013400 +0000" channel="RTV2.rs@SD">
     <title>Amundsen</title>
     <desc>Film prati život norveškog istraživača Roalda Amundsena i bavi se njegovom opsesijom da istraži Severni pol, idejom koja ga je proganjala tokom celog života i na kraju ga donekle i koštala istog...</desc>
@@ -1696,13 +1668,13 @@
     <title>Paleta na rumunskom</title>
     <desc>"Paleta" donosi program na jezicima nacionalnih manjina sa prevodom na srpski. To su emisije o očuvanju i negovanju kulture, tradicije, kao i jezičke i etničke raznolikosti na našim prostorima.</desc>
   </programme>
-  <programme start="20261231190500 +0000" stop="20261231230000 +0000" channel="RTVNoviPazar.rs@SD">
-    <title>Novogodišnji program</title>
-    <desc>Provedite novogodišnje veče i uživajte uz zabavni program koji smo pripremili za vas.</desc>
+  <programme start="20270103034300 +0000" stop="20270103043300 +0000" channel="RTV2.rs@SD">
+    <title>Paleta na slovačkom</title>
+    <desc>"Paleta" donosi program na jezicima nacionalnih manjina sa prevodom na srpski. To su emisije o očuvanju i negovanju kulture, tradicije, kao i jezičke i etničke raznolikosti na našim prostorima.</desc>
   </programme>
-  <programme start="20261231230000 +0000" stop="20261231230100 +0000" channel="RTVNoviPazar.rs@SD">
-    <title>Novogodišnja zurka</title>
-    <desc>Provedite novogodišnje veče i uživajte uz zabavni program koji smo pripremili za vas.</desc>
+  <programme start="20270103043300 +0000" stop="20270103060000 +0000" channel="RTV2.rs@SD">
+    <title>Halló, TV</title>
+    <desc>Zabavni program koji se emituje iz dunavskog studija, sadrži zanimljive izveštaje, upoznaje vas sa gostima studija i začinjen je živom muzikom.</desc>
   </programme>
   <programme start="20261231230100 +0000" stop="20270101002000 +0000" channel="RTVNoviPazar.rs@SD">
     <title>Novogodišnji program</title>
@@ -1870,13 +1842,21 @@
     <title>Moda stil</title>
     <desc>Ravno sa svetskih modnih pista donosimo vam sve o aktuelnim trendovima i dešavanjima u uvek dinamičnom svetu mode.</desc>
   </programme>
-  <programme start="20261231213000 +0000" stop="20261231220000 +0000" channel="TVJefimija.rs@SD">
-    <title>Pobunjene žene</title>
-    <desc>Meksička serija zasnovana na istinitim događajima, donosi izuzetne priče o posebnim ženama. One su majke, radnice, domaćice, studentkinje, koje se godinama bore da budu u toku sa onim što se oko njih...</desc>
+  <programme start="20270103034000 +0000" stop="20270103040000 +0000" channel="RTVNoviPazar.rs@SD">
+    <title>AgroJug</title>
+    <desc>AgroJug je dnevna emisija o poljoprivredi sa informativnim i edukativnim sadržajem. Svakodnevno realno izveštava o poljoprivredi, zaštiti životne sredine i ruralnom turizmu.</desc>
   </programme>
-  <programme start="20261231220000 +0000" stop="20261231222000 +0000" channel="TVJefimija.rs@SD">
-    <title>Agrodan</title>
-    <desc>Informativno-obrazovna emisija kratke forme koja predstavlja aktuelnosti iz poljoprivrede i agrobiznisa.</desc>
+  <programme start="20270103040000 +0000" stop="20270103044000 +0000" channel="RTVNoviPazar.rs@SD">
+    <title>Pet friendly</title>
+    <desc>Emisija o kućnim ljubimcima. Daje savete o nezi životinja i govori o nekim poznatim ličnostima koje posebno vole životinje.</desc>
+  </programme>
+  <programme start="20270103044000 +0000" stop="20270103053000 +0000" channel="RTVNoviPazar.rs@SD">
+    <title>Rijekama ka Zapadu</title>
+    <desc>Serijal o stvaranju savremenog svijeta i širenju civilizacije koja kreće od začeća zemljoradnje, prvih gradova i carstava Mezopotamije, prvih religijskih promišljanja i pokazuje kako je razvoj...</desc>
+  </programme>
+  <programme start="20270103053000 +0000" stop="20270103060000 +0000" channel="RTVNoviPazar.rs@SD">
+    <title>Otvorite atlas</title>
+    <desc>Turistička emisija koja će vam pomoći da otputujete na najlepše svetske lokacije! Osim toga, možete saznati i brojne novosti iz sveta turizma.</desc>
   </programme>
   <programme start="20261231222000 +0000" stop="20270101000000 +0000" channel="TVJefimija.rs@SD">
     <title>Show time</title>
@@ -2067,225 +2047,6 @@
   <programme start="20270103002000 +0000" stop="20270103060000 +0000" channel="TVJefimija.rs@SD">
     <title>Noćni program</title>
     <desc>Budite uz noćni program naše televizije!</desc>
-  </programme>
-  <programme start="20261231210300 +0000" stop="20261231225200 +0000" channel="RTS1.rs@SD">
-    <title>Karta za raj</title>
-    <desc>Oskarovci Džordž Kluni i Džulija Roberts igraju razvedeni par koji kreće na Bali da spreče svoju zaljubljenu ćerku da napravi istu grešku kao oni.</desc>
-  </programme>
-  <programme start="20261231225200 +0000" stop="20261231230900 +0000" channel="RTS1.rs@SD">
-    <title>Zajedno u 2027</title>
-    <desc>Poželimo zajedno dobrodošlicu novoj 2027. godini uz osmehe na licima i toplinu u srcima.</desc>
-  </programme>
-  <programme start="20261231230900 +0000" stop="20270101003900 +0000" channel="RTS1.rs@SD">
-    <title>Andre Riju - White Christmas</title>
-    <desc>U prvim minutima 2027. godine gledaoci Prvog programa Radio-televizije Srbije imaće priliku da uživaju u koncertu "White Christmas" Andrea Rijua. Holandski violinista, kompozitor i osnivač velikog...</desc>
-  </programme>
-  <programme start="20270101003900 +0000" stop="20270101030400 +0000" channel="RTS1.rs@SD">
-    <title>Druga Bolenova kći</title>
-    <desc>Kostimirana drama koja opisuje žestoku konkurenciju između sestara Meri (Skarlet Johanson) i Ane Bolejn (Natali Portman), u borbi za naklonost tjudorskog kralja Henrija VIII (Erik Bana).</desc>
-  </programme>
-  <programme start="20270101030400 +0000" stop="20270101035000 +0000" channel="RTS1.rs@SD">
-    <title>Fantastična planeta</title>
-    <desc>Autor emisije Vladimir Banić vodiće nas kroz 18 novih epizoda - od Kostarike i Paname, preko Afrike i Azije, do Islanda i Irske. Kuda idu veliki grbavi kitovi, a kuda ajkule i da li leopardi napadaju...</desc>
-  </programme>
-  <programme start="20270101035000 +0000" stop="20270101040600 +0000" channel="RTS1.rs@SD">
-    <title>Gastronomad</title>
-    <desc>Priča jednog gastronomada započinje prelaskom granica za koji nisu potrebni ni pasoš, ni vize, kao ni mnogo novca. Priča o putovanju bez granica počela je pre 13 godina. U čast svih gastronomada, onih...</desc>
-  </programme>
-  <programme start="20270101040600 +0000" stop="20270101044900 +0000" channel="RTS1.rs@SD">
-    <title>Hajduk u Beogradu</title>
-    <desc>Nova domaća serija "Hajduk u Beogradu" premijerno će biti emitovana na Prvom programu Radio-televizije Srbije od subote, 19. decembra od 20.00 č, a ova priča nastala kao adaptacija istoimenog...</desc>
-    <episode-num system="onscreen">E1</episode-num>
-  </programme>
-  <programme start="20270101044900 +0000" stop="20270101045500 +0000" channel="RTS1.rs@SD">
-    <title>Praznične pesme</title>
-    <desc>Pesme koje su simbol prazničnih dana. Bezvremenske melodije koje bude osećaj praznične euforije i koje rado slušamo u periodu praznovanja.</desc>
-  </programme>
-  <programme start="20270101045500 +0000" stop="20270101070000 +0000" channel="RTS1.rs@SD">
-    <title>Jutarnji program</title>
-    <desc>Već 25 godina, Jutarnji program Radio-televizije Srbije je jedna od najgledanijih emisija na svim programima sa nacionalnom frekvencijom. Danas, uz prvu jutarnju emisiju, ustaje u proseku tri miliona...</desc>
-  </programme>
-  <programme start="20270101070000 +0000" stop="20270101073000 +0000" channel="RTS1.rs@SD">
-    <title>Jutarnji dnevnik</title>
-    <desc>Vesti iz zemlje i sveta u okviru jutarnjeg programa RTS produkcije.</desc>
-  </programme>
-  <programme start="20270101073000 +0000" stop="20270101080000 +0000" channel="RTS1.rs@SD">
-    <title>Jutarnji program</title>
-    <desc>Već 25 godina, Jutarnji program Radio-televizije Srbije je jedna od najgledanijih emisija na svim programima sa nacionalnom frekvencijom. Danas, uz prvu jutarnju emisiju, ustaje u proseku tri miliona...</desc>
-  </programme>
-  <programme start="20270101080000 +0000" stop="20270101093500 +0000" channel="RTS1.rs@SD">
-    <title>Leto kada sam naučila da letim</title>
-    <desc>Porodični film, Radivoja Andrića iz 2022. godine, koji je pobrao mnoge nagrade po festivalima širom Evrope. Film se temelji se na istoimenom, popularnom romanu Jasminke Petrović.</desc>
-  </programme>
-  <programme start="20270101093500 +0000" stop="20270101101500 +0000" channel="RTS1.rs@SD">
-    <title>Novogodišnji kolaž</title>
-    <desc>Novogodišnji kolaž program. Proslavimo Novu godinu zajedno u dobroj atmosferi.</desc>
-  </programme>
-  <programme start="20270101101500 +0000" stop="20270101124500 +0000" channel="RTS1.rs@SD">
-    <title>Novogodišnji koncert Bečke filharmonije</title>
-    <desc>U Zlatnoj dvorani Muzikferajna, Bečkim filharmoničarima dirigovaće maestro Tugan Sokijev koji će prvi put stati na podijum Novogodišnjeg koncerta. Umetnička saradnja maestra Sokijeva i orkestra Bečke...</desc>
-  </programme>
-  <programme start="20270101124500 +0000" stop="20270101130000 +0000" channel="RTS1.rs@SD">
-    <title>Vesti</title>
-    <desc>Najnovije vesti, analize i izveštaji sa lica mesta iz Srbije, Balkana i sveta. Budite u toku sa političkim, društvenim i poslovnim trendovima.</desc>
-  </programme>
-  <programme start="20270101130000 +0000" stop="20270101140000 +0000" channel="RTS1.rs@SD">
-    <title>Fantastična planeta</title>
-    <desc>U prazničnoj epizodi Fantastične Planete, Vladimir Banić putuje u četiri zemlje kako bi nas podsetio koja je vrednost hrane. Prvo idemo u slovenačke šume. Na islandu sprema tradicionalni božićni kolač...</desc>
-  </programme>
-  <programme start="20270101140000 +0000" stop="20270101145000 +0000" channel="RTS1.rs@SD">
-    <title>Hajduk u Beogradu</title>
-    <desc>Nova domaća serija "Hajduk u Beogradu" premijerno će biti emitovana na Prvom programu Radio-televizije Srbije od subote, 19. decembra od 20.00 č, a ova priča nastala kao adaptacija istoimenog...</desc>
-    <episode-num system="onscreen">E1</episode-num>
-  </programme>
-  <programme start="20270101145000 +0000" stop="20270101152500 +0000" channel="RTS1.rs@SD">
-    <title>Sasvim prirodno: Anadolija</title>
-    <desc>Trodelni novogodišnji serijal emisije "Sasvim prirodno" pod nazivom "Anadolija" biće emitovan 1. i 2. januara od 15.50 časova i 3. januara od 18.25 sati na Prvom programu Radio-televizije Srbije....</desc>
-  </programme>
-  <programme start="20270101152500 +0000" stop="20270101180000 +0000" channel="RTS1.rs@SD">
-    <title>I-TI vanzemaljac</title>
-    <desc>Ovaj film je montiran iz svoje originalne verzije. Vanzemaljac je ostavljen na Zemlji, i sprijatelji se s jednim dečakom i njegovim bratom i sestrom.</desc>
-  </programme>
-  <programme start="20270101180000 +0000" stop="20270101183000 +0000" channel="RTS1.rs@SD">
-    <title>Slagalica</title>
-    <desc>TV Slagalica je kviz sa najdužom tradicijom na Balkanu i jedna od najgledanijih televizijskih emisija u Srbiji.</desc>
-  </programme>
-  <programme start="20270101183000 +0000" stop="20270101190500 +0000" channel="RTS1.rs@SD">
-    <title>Dnevnik 2</title>
-    <desc>Najgledanija informativna emisija u Srbiji.</desc>
-  </programme>
-  <programme start="20270101190500 +0000" stop="20270101200000 +0000" channel="RTS1.rs@SD">
-    <title>Hajduk u Beogradu</title>
-    <desc>U drugoj epizodi Hajduku nedostaje selo, nedostaje mu najbolji drug Toma, od kojeg mu stiže pismo. Nestrpljiv da pročita pismo, ignoriše najstrožu nastavnicu, "Srpkinju", dok drži lekciju o Nušiću....</desc>
-    <episode-num system="onscreen">E2</episode-num>
-  </programme>
-  <programme start="20270101200000 +0000" stop="20270101213500 +0000" channel="RTS1.rs@SD">
-    <title>Moja velika mrsna pravoslavna svadba 3</title>
-    <desc>Živahna, urnebesna i srdačna porodica Portokalos ponovo se okuplja na putovanju u Grčku.</desc>
-  </programme>
-  <programme start="20270101213500 +0000" stop="20270101230500 +0000" channel="RTS1.rs@SD">
-    <title>Vesti</title>
-    <desc>Najnovije vesti, analize i izveštaji sa lica mesta iz Srbije, Balkana i sveta. Budite u toku sa političkim, društvenim i poslovnim trendovima.</desc>
-  </programme>
-  <programme start="20270101230500 +0000" stop="20270101235500 +0000" channel="RTS1.rs@SD">
-    <title>Marija Stjuart kraljica Škotske</title>
-    <desc>Pokušaj Marije Stjuart (Sirša Ronan) da svrgne sa vlasti svoju rođaku Elizabetu I (Margot Robi), englesku kraljicu, osuđuje je na višegodišnju zatvorsku kaznu pre nego što se suoči sa pogubljenjem.</desc>
-  </programme>
-  <programme start="20270101235500 +0000" stop="20270102012500 +0000" channel="RTS1.rs@SD">
-    <title>Leto kada sam naučila da letim</title>
-    <desc>Porodični film, Radivoja Andrića iz 2022. godine, koji je pobrao mnoge nagrade po festivalima širom Evrope. Film se temelji se na istoimenom, popularnom romanu Jasminke Petrović.</desc>
-  </programme>
-  <programme start="20270102012500 +0000" stop="20270102030000 +0000" channel="RTS1.rs@SD">
-    <title>Moja velika mrsna pravoslavna svadba 3</title>
-    <desc>Živahna, urnebesna i srdačna porodica Portokalos ponovo se okuplja na putovanju u Grčku.</desc>
-  </programme>
-  <programme start="20270102030000 +0000" stop="20270102035500 +0000" channel="RTS1.rs@SD">
-    <title>Sasvim prirodno: Anadolija</title>
-    <desc>Trodelni novogodišnji serijal emisije "Sasvim prirodno" pod nazivom "Anadolija" biće emitovan 1. i 2. januara od 15.50 časova i 3. januara od 18.25 sati na Prvom programu Radio-televizije Srbije....</desc>
-  </programme>
-  <programme start="20270102035500 +0000" stop="20270102044300 +0000" channel="RTS1.rs@SD">
-    <title>Hajduk u Beogradu</title>
-    <desc>U drugoj epizodi Hajduku nedostaje selo, nedostaje mu najbolji drug Toma, od kojeg mu stiže pismo. Nestrpljiv da pročita pismo, ignoriše najstrožu nastavnicu, "Srpkinju", dok drži lekciju o Nušiću....</desc>
-    <episode-num system="onscreen">E2</episode-num>
-  </programme>
-  <programme start="20270102044300 +0000" stop="20270102045500 +0000" channel="RTS1.rs@SD">
-    <title>Verski kalendar</title>
-    <desc>"Verski kalendar" je emisija koja se prikazuje svakog dana. Emisija je posvećena verskim ličnostima i događajima, kroz savremeno vizuelno i narativno prikazivanje.</desc>
-  </programme>
-  <programme start="20270102045500 +0000" stop="20270102070000 +0000" channel="RTS1.rs@SD">
-    <title>Jutarnji program</title>
-    <desc>Već 25 godina, Jutarnji program Radio-televizije Srbije je jedna od najgledanijih emisija na svim programima sa nacionalnom frekvencijom. Danas, uz prvu jutarnju emisiju, ustaje u proseku tri miliona...</desc>
-  </programme>
-  <programme start="20270102070000 +0000" stop="20270102073000 +0000" channel="RTS1.rs@SD">
-    <title>Jutarnji dnevnik</title>
-    <desc>Vesti iz zemlje i sveta u okviru jutarnjeg programa RTS produkcije.</desc>
-  </programme>
-  <programme start="20270102073000 +0000" stop="20270102080000 +0000" channel="RTS1.rs@SD">
-    <title>Jutarnji program</title>
-    <desc>Već 25 godina, Jutarnji program Radio-televizije Srbije je jedna od najgledanijih emisija na svim programima sa nacionalnom frekvencijom. Danas, uz prvu jutarnju emisiju, ustaje u proseku tri miliona...</desc>
-  </programme>
-  <programme start="20270102080000 +0000" stop="20270102100000 +0000" channel="RTS1.rs@SD">
-    <title>Šarenica</title>
-    <desc>Emisija kolažnog tipa čiji sadržaj čine zanimljive reportaže snimljene na terenu i dokumentarne priče.</desc>
-  </programme>
-  <programme start="20270102100000 +0000" stop="20270102105500 +0000" channel="RTS1.rs@SD">
-    <title>NTC kviz</title>
-    <desc>o finala su došli timovi kojima je jako stalo do igre. Sa jedne strane tu je ekipa koju čine učenici Osnovne škole "Vasa Živković" iz Pančeva, kojima je Ognjen dao ime Lire. Sa druge strane su učenici...</desc>
-  </programme>
-  <programme start="20270102105500 +0000" stop="20270102110000 +0000" channel="RTS1.rs@SD">
-    <title>Pregrizi jezik</title>
-    <desc>U petnaestoj epizodi, Bogdan je ponovo nestao. Una i Anastazija pokušavaju da otkriju gde je i zašto ga nema, ali bez uspeha. Shvataju da im je, tokom svih njihovih razgovora i rasprava, upravo on...</desc>
-    <episode-num system="onscreen">E15</episode-num>
-  </programme>
-  <programme start="20270102110000 +0000" stop="20270102112000 +0000" channel="RTS1.rs@SD">
-    <title>Vesti</title>
-    <desc>Najnovije vesti, analize i izveštaji sa lica mesta iz Srbije, Balkana i sveta. Budite u toku sa političkim, društvenim i poslovnim trendovima.</desc>
-  </programme>
-  <programme start="20270102112000 +0000" stop="20270102131000 +0000" channel="RTS1.rs@SD">
-    <title>Džejn Ejr</title>
-    <desc>Mlada žena je angažovana da radi kao guvernanta u Tornfild Holu, gde je zapela za oko Edvardu Ročesteru, grubom i strogom vlasniku imanja.</desc>
-  </programme>
-  <programme start="20270102131000 +0000" stop="20270102140000 +0000" channel="RTS1.rs@SD">
-    <title>Hajduk u Beogradu</title>
-    <desc>U drugoj epizodi Hajduku nedostaje selo, nedostaje mu najbolji drug Toma, od kojeg mu stiže pismo. Nestrpljiv da pročita pismo, ignoriše najstrožu nastavnicu, "Srpkinju", dok drži lekciju o Nušiću....</desc>
-    <episode-num system="onscreen">E2</episode-num>
-  </programme>
-  <programme start="20270102140000 +0000" stop="20270102145500 +0000" channel="RTS1.rs@SD">
-    <title>TV lica... Kao sav normalan svet</title>
-    <desc>U 2027. godini serijal "TV lica kao sav normalan svet" puni 25 godina i približava se hiljaditom intervjuu. Novu godinu počinjemo emisijom u kojoj ćemo emitovati neke od najlepših muzičkih numera koje...</desc>
-  </programme>
-  <programme start="20270102145500 +0000" stop="20270102162000 +0000" channel="RTS1.rs@SD">
-    <title>Sasvim prirodno: Anadolija</title>
-    <desc>Trodelni novogodišnji serijal emisije "Sasvim prirodno" pod nazivom "Anadolija" biće emitovan 1. i 2. januara od 15.50 časova i 3. januara od 18.25 sati na Prvom programu Radio-televizije Srbije....</desc>
-  </programme>
-  <programme start="20270102162000 +0000" stop="20270102180000 +0000" channel="RTS1.rs@SD">
-    <title>Čaj sa Musolinijem</title>
-    <desc>Dečak bez roditelja, odrasta u krugu britanskih i američkih žena koje žive u Musolinijevoj Italiji pre i tokom Drugog svetskog rata. U Firenci 1935. godine, grupa ekscentričnih, starijih Britanki,...</desc>
-  </programme>
-  <programme start="20270102180000 +0000" stop="20270102183000 +0000" channel="RTS1.rs@SD">
-    <title>Slagalica</title>
-    <desc>TV Slagalica je kviz sa najdužom tradicijom na Balkanu i jedna od najgledanijih televizijskih emisija u Srbiji.</desc>
-  </programme>
-  <programme start="20270102183000 +0000" stop="20270102190500 +0000" channel="RTS1.rs@SD">
-    <title>Dnevnik 2</title>
-    <desc>Najgledanija informativna emisija u Srbiji.</desc>
-  </programme>
-  <programme start="20270102190500 +0000" stop="20270102200000 +0000" channel="RTS1.rs@SD">
-    <title>Hajduk u Beogradu</title>
-    <desc>Razredna dopušta Hajduku da uzme jedan slobodan dan u školi i da taj dan provede sa Tomom i starom ekipom. Hajduk poziva i Vesnu da ide s njima. Tokom utakmice Vesna i Hajduk samo gledaju jedno u...</desc>
-    <episode-num system="onscreen">E3</episode-num>
-  </programme>
-  <programme start="20270102200000 +0000" stop="20270102210000 +0000" channel="RTS1.rs@SD">
-    <title>Superpotera</title>
-    <desc>Dok se novogodišnje želje još sabiraju, četvoro takmičara prve "Superpotere" u 2027. godini imaće priliku da jednu od svojih i ostvari. Specijalista ortopedije Milovan Vidović ovoga puta će čvrst...</desc>
-  </programme>
-  <programme start="20270102210000 +0000" stop="20270102211000 +0000" channel="RTS1.rs@SD">
-    <title>Vesti</title>
-    <desc>Najnovije vesti, analize i izveštaji sa lica mesta iz Srbije, Balkana i sveta. Budite u toku sa političkim, društvenim i poslovnim trendovima.</desc>
-  </programme>
-  <programme start="20270102211000 +0000" stop="20270102233000 +0000" channel="RTS1.rs@SD">
-    <title>Bartonova akademija</title>
-    <desc>Buntovni učenik, omraženi profesor i glavni kuvar škole neočekivano se zbliže jer su jedini koji su ostali u kampusu tokom božićnog raspusta.</desc>
-  </programme>
-  <programme start="20270102233000 +0000" stop="20270103012000 +0000" channel="RTS1.rs@SD">
-    <title>U Brižu</title>
-    <desc>Slomljeni krivicom posle loše izvedenog zadatka, plaćenik Rej i njegov partner čekaju naređenja svog okrutnog šefa u Brižu, poslednjem mestu na svetu gde Rej želi da bude.</desc>
-  </programme>
-  <programme start="20270103012000 +0000" stop="20270103021500 +0000" channel="RTS1.rs@SD">
-    <title>Zvezdana prašina</title>
-    <desc>Klasičan šou program u kojem popularna ličnost pokazuje sve veštine svog poziva, a povremeni neformalni dijalog sa stalnim voditeljem čini emisiju zanimljivijom, često sa neočekivanim obrtima.</desc>
-  </programme>
-  <programme start="20270103021500 +0000" stop="20270103030000 +0000" channel="RTS1.rs@SD">
-    <title>Ansambl Legende - 35 godina rada</title>
-    <desc>Jubilej povodom 35 godina postojanja i rada, grupa "Legende" obeležila je koncertom održanim u Kombank dvorani. Uživajte uz njihovu muziku.</desc>
-  </programme>
-  <programme start="20270103030000 +0000" stop="20270103040000 +0000" channel="RTS1.rs@SD">
-    <title>Sasvim prirodno: Anadolija</title>
-    <desc>Trodelni novogodišnji serijal emisije "Sasvim prirodno" pod nazivom "Anadolija" biće emitovan 1. i 2. januara od 15.50 časova i 3. januara od 18.25 sati na Prvom programu Radio-televizije Srbije....</desc>
-  </programme>
-  <programme start="20261231210000 +0000" stop="20261231234000 +0000" channel="RTV1.rs@SD">
-    <title>Sve naše ponoći</title>
-    <desc>Radio-televizija Vojvodine i ove godine priprema posebno novogodišnje veče. Centralni novogodišnji program "Sve naše ponoći" biće emitovan 31. decembra, od 22 časa, na Prvom programu RTV-a....</desc>
   </programme>
   <programme start="20261231234000 +0000" stop="20270101012300 +0000" channel="RTV1.rs@SD">
     <title>Futluz</title>
@@ -2518,13 +2279,10 @@
     <title>Ekvilibrijum</title>
     <desc>U totalitarističkom svetu bez osećanja ukinuta je umetnost. Kada glavni policajac zadužen za očuvanje reda i mira ne uzme tabletu za blokiranje emocija, svet kakav je poznavao, počinje se rušiti.</desc>
   </programme>
-  <programme start="20261231213000 +0000" stop="20261231223000 +0000" channel="IDJTV.rs@SD">
-    <title>IDJ Balkan</title>
-    <desc>Vaš omiljeni zvuk Balkana na IDJ TV-u!</desc>
-  </programme>
-  <programme start="20261231223000 +0000" stop="20261231230000 +0000" channel="IDJTV.rs@SD">
-    <title>IDJ Hits</title>
-    <desc>Najveći hitovi sa milionskim pregledima najpopularnijih muzičkih zvezda u jednočasovnom IDJ Hits bloku.</desc>
+  <programme start="20270103045100 +0000" stop="20270103060000 +0000" channel="RTV1.rs@SD">
+    <title>Koncert kod RTV sata</title>
+    <desc>Ciklus koncerata pružiće publici jedinstvenu priliku da uživaju u raznovrsnim muzičkim pravcima i da se upoznaju sa izvođačima koji obogaćuju našu muzičku scenu. Radio-televizija Vojvodine, kroz ovaj...</desc>
+    <episode-num system="onscreen">E8</episode-num>
   </programme>
   <programme start="20261231230000 +0000" stop="20270101000000 +0000" channel="IDJTV.rs@SD">
     <title>IDJ Hits</title>
@@ -2814,10 +2572,6 @@
     <title>IDJ Hits</title>
     <desc>Najveći hitovi sa milionskim pregledima najpopularnijih muzičkih zvezda u jednočasovnom IDJ Hits bloku.</desc>
   </programme>
-  <programme start="20261231200000 +0000" stop="20261231230000 +0000" channel="InformerTV.rs@SD">
-    <title>Specijal</title>
-    <desc>Specijalna emisija o aktuelnim političkim i društvenim temama.</desc>
-  </programme>
   <programme start="20261231230000 +0000" stop="20270101010000 +0000" channel="InformerTV.rs@SD">
     <title>Izbor urednika</title>
     <desc>Donosimo vam pregled emisija i razgovora koji su privukli vašu pažnju u prethodnim danima. Saznajte sve o najvažnijim političkim i društvenim temama prateći program naše televizije.</desc>
@@ -3082,10 +2836,6 @@
     <title>Izbor urednika</title>
     <desc>Donosimo vam pregled emisija i razgovora koji su privukli vašu pažnju u prethodnim danima. Saznajte sve o najvažnijim političkim i društvenim temama prateći program naše televizije.</desc>
   </programme>
-  <programme start="20261231195600 +0000" stop="20261231233000 +0000" channel="KurirTV.rs@SD">
-    <title>Dobra stara vremena</title>
-    <desc>Vratite se uz emisiju "Dobra stara vremena" u godine koje pamtite po velikim hitovima, omiljenim izvođačima i pesmama koje se i danas pevaju. Uživajte u poznatim narodnim i zabavnim melodijama,...</desc>
-  </programme>
   <programme start="20261231233000 +0000" stop="20270101030000 +0000" channel="KurirTV.rs@SD">
     <title>Koncert Halida Muslimovića</title>
     <desc>Koncert Halida Muslimovića prilika je da se ponovo čuju pesme koje su obeležile zlatno doba narodne muzike. Njegove interpretacije, posebno hitovi "Učini bar jedan pogrešan korak" i "Oj, jarane,...</desc>
@@ -3246,9 +2996,9 @@
     <title>Hajde Da Se Volimo 3</title>
     <desc>Australijanac jugoslovenskog porekla dolazi u Jugoslaviju da se oženi Lepom Brenom.</desc>
   </programme>
-  <programme start="20261231211700 +0000" stop="20261231223700 +0000" channel="RTS2.rs@SD">
-    <title>Bunt</title>
-    <desc>Dvadeset tri predstavnika domaće muzičke scene, dvanaest nastupa uživo i praznično izdanje koje slavi život, stvaralaštvo i ljude koji svojim radom daju smisao muzici – emisija Bunt i ovu godinu...</desc>
+  <programme start="20270103050000 +0000" stop="20270103060000 +0000" channel="KurirTV.rs@SD">
+    <title>Sultanija Kosem</title>
+    <desc>Ovo je priča o najmoćnijoj ženi koju je Osmanska imperija ikada upoznala.</desc>
   </programme>
   <programme start="20261231223700 +0000" stop="20270101002400 +0000" channel="RTS2.rs@SD">
     <title>Ne šalji mi cveće</title>
@@ -3510,9 +3260,9 @@
     <title>Veče Morikonea sa Trga San Marko u Veneciji</title>
     <desc>Teatar La Feniče je letos na Trgu Sv. Marka u Veneciji održao koncert posvećen jednom od najznačajnijih kompozitora filmske muzike, Eniju Morikoneu.</desc>
   </programme>
-  <programme start="20261231200000 +0000" stop="20261231220000 +0000" channel="SciFi.rs@SD">
-    <title>Smoking</title>
-    <desc>Šofer dolazi u posed večernjeg odela svog šefa, koji je tajni agent, koje mu daje neverobatno moći za borbu protiv terorista.</desc>
+  <programme start="20270103045500 +0000" stop="20270103063500 +0000" channel="RTS2.rs@SD">
+    <title>Muzika za dobro jutro</title>
+    <desc>Domaći i strani izvođači poželeće nam dobro jutro uz svoje najveće hitove.</desc>
   </programme>
   <programme start="20261231220000 +0000" stop="20261231235500 +0000" channel="SciFi.rs@SD">
     <title>Mrtav ili živ</title>
@@ -3679,5 +3429,15 @@
     <title>Izgubljena devojka</title>
     <desc>Lorenin život je ugrožen. Japanski ratnik čije je ubistvo naručeno traži zaštitu od Bo i Tamsin.</desc>
     <episode-num system="onscreen">S5 E3</episode-num>
+  </programme>
+  <programme start="20270103040000 +0000" stop="20270103050000 +0000" channel="SciFi.rs@SD">
+    <title>Izgubljena devojka</title>
+    <desc>Kada vila zatraži pomoć, Bo i Tamsin se ne slažu oko toga šta je najbolje učiniti. Zagonetni slučaj i neželjeni partner dovode Trika do Dajsona.</desc>
+    <episode-num system="onscreen">S5 E4</episode-num>
+  </programme>
+  <programme start="20270103050000 +0000" stop="20270103060000 +0000" channel="SciFi.rs@SD">
+    <title>Merlin</title>
+    <desc>Artur se suočava sa svojim prvim velikim testom u ulozi kralja kada postane žrtva besa veličanstvene kraljice Anis.</desc>
+    <episode-num system="onscreen">S4 E5</episode-num>
   </programme>
 </tv>

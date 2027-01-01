@@ -1,14 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <tv generator-info-name="PremiumTV epg_build.py" generator-info-url="https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/China.xml">
-  <channel id="CCTV5Plus.cn@SD">
-    <display-name>CCTV-5+ (1080p)</display-name>
-    <display-name>CCTV-5 体育</display-name>
-    <display-name>545936</display-name>
-    <display-name>CCTV-5+ 体育赛事</display-name>
-    <display-name>545937</display-name>
-    <display-name>CCTV5</display-name>
-    <icon src="https://i.imgur.com/OK8mdJV.png" />
-  </channel>
   <channel id="CCTVBilliards.cn@HD">
     <display-name>CCTV-Billiards (1080p)</display-name>
     <icon src="https://i.imgur.com/WK3keM9.png" />
@@ -20,6 +11,15 @@
   <channel id="CCTVStormFootball.cn@HD">
     <display-name>CCTV-Storm Football (1080p)</display-name>
     <icon src="https://i.imgur.com/Fy6HkX0.png" />
+  </channel>
+  <channel id="CCTV5Plus.cn@SD">
+    <display-name>CCTV-5+</display-name>
+    <display-name>CCTV-5 体育</display-name>
+    <display-name>545936</display-name>
+    <display-name>CCTV-5+ 体育赛事</display-name>
+    <display-name>545937</display-name>
+    <display-name>CCTV5</display-name>
+    <icon src="https://i.imgur.com/OK8mdJV.png" />
   </channel>
   <channel id="CCTV12.cn@SD">
     <display-name>CCTV-12 (720p)</display-name>
@@ -67,10 +67,6 @@
     <display-name>Lanzhou Culture &amp; Tourism Channel</display-name>
     <icon src="https://www.tvchinese.net/uploads/tv/lanzhou.jpg" />
   </channel>
-  <channel id="QTV2.cn@SD">
-    <display-name>QTV-2</display-name>
-    <icon src="https://www.tvchinese.net/uploads/tv/qdtv2.jpg" />
-  </channel>
   <channel id="YichangSanxiaTravelLifeChannel.cn@SD">
     <display-name>Yichang Sanxia Travel &amp; Life Channel</display-name>
     <icon src="https://www.tvchinese.net/uploads/tv/ycsxlysh.jpg" />
@@ -116,15 +112,6 @@
     <display-name>369626</display-name>
     <icon src="https://epg.pw/media/images/epg/2024/06/09/20240609093540212401_87.png" />
   </channel>
-  <channel id="CCTV4America.cn">
-    <display-name>CCTV-4 中文国际（美） Ⓢ</display-name>
-    <display-name>CCTV4 HD</display-name>
-    <display-name>3518</display-name>
-    <display-name>CCTV4</display-name>
-    <display-name>6450</display-name>
-    <display-name>369626</display-name>
-    <icon src="https://epg.pw/media/images/epg/2024/06/09/20240609093540212401_87.png" />
-  </channel>
   <channel id="CCTV4America.cn@SD">
     <display-name>CCTV-4 America</display-name>
     <icon src="https://i.imgur.com/gBbLyqh.png" />
@@ -140,6 +127,8 @@
   </channel>
   <channel id="CGTNFrancais.cn">
     <display-name>CGTN Français</display-name>
+    <display-name>CGTN-Français</display-name>
+    <display-name>594586</display-name>
     <icon src="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/CGTNFrancais.cn.png" />
   </channel>
   <channel id="nx-douyu19.cn">
@@ -220,7 +209,7 @@
     <icon src="https://www.tvchinese.net/uploads/tv/anshun.jpg" />
   </channel>
   <channel id="CGTN.cn@SD">
-    <display-name>CGTN (1080p)</display-name>
+    <display-name>CGTN</display-name>
     <display-name>CGTN纪录</display-name>
     <display-name>544390</display-name>
     <display-name>CGTN西语</display-name>
@@ -229,14 +218,11 @@
     <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/CGTN.svg/960px-CGTN.svg.png" />
   </channel>
   <channel id="CGTNArabic.cn@SD">
-    <display-name>CGTN Arabic (1080p)</display-name>
+    <display-name>CGTN Arabic</display-name>
     <display-name>CGTN Arabic (Backup 1)</display-name>
+    <display-name>CGTN Arabic (1080p)</display-name>
     <display-name>CGTN Arabic (Backup 2)</display-name>
     <icon src="https://i.imgur.com/AkFFrS7.png" />
-  </channel>
-  <channel id="CGTNSpanish.cn">
-    <display-name>CGTN Español</display-name>
-    <icon src="https://i.imgur.com/fMsJYzl.png" />
   </channel>
   <channel id="CGTNFrench.cn@SD">
     <display-name>CGTN French (1080p)</display-name>
@@ -423,10 +409,6 @@
     <display-name>502440</display-name>
     <display-name>524088</display-name>
     <icon src="https://epg.pw/media/images/epg/2025/10/01/20251001015018254308_76.png" />
-  </channel>
-  <channel id="CGTNDocumentary.cn">
-    <display-name>CGTN Documentary English Ⓢ</display-name>
-    <icon src="https://i.imgur.com/JHv0WxM.png" />
   </channel>
   <channel id="BRTVKakuChildrensChannel.cn@SD">
     <display-name>BRTV Kaku Childrens Channel (1080p)</display-name>
@@ -886,6 +868,20 @@
   </programme>
   <programme start="20270103023600 +0000" stop="20270103040000 +0000" channel="CCTV5Plus.cn@SD">
     <title>国际足球赛场-26-27赛季英超联赛第15轮 阿森纳—伯恩茅斯（4K）</title>
+    <date>20270103</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270103040000 +0000" stop="20270103053000 +0000" channel="CCTV5Plus.cn@SD">
+    <title>实况录像-2026年世界田联钻石联赛 多哈站</title>
+    <date>20270103</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270103053000 +0000" stop="20270103060000 +0000" channel="CCTV5Plus.cn@SD">
+    <title>实况录像-2026年国际篮联三人篮球世界巡回赛总决赛 1</title>
     <date>20270103</date>
     <audio>
       <stereo>stereo</stereo>
@@ -2333,10 +2329,26 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20261231213400 +0000" stop="20261231220000 +0000" channel="CCTV-13.hk">
-    <title>法治在線</title>
-    <category lang="en">News</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch545_160_115" />
+  <programme start="20270103042000 +0000" stop="20270103045200 +0000" channel="CCTV1.cn@SD">
+    <title>本草流芳-枸杞</title>
+    <date>20270103</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270103045200 +0000" stop="20270103052700 +0000" channel="CCTV1.cn@SD">
+    <title>新闻联播</title>
+    <date>20270103</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270103052700 +0000" stop="20270103060000 +0000" channel="CCTV1.cn@SD">
+    <title>农耕探文明-2026-10</title>
+    <date>20270103</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
   <programme start="20270101000000 +0000" stop="20270101010000 +0000" channel="CCTV-13.hk">
     <title>午夜新闻</title>
@@ -3021,6 +3033,41 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
+  <programme start="20270103033700 +0000" stop="20270103040000 +0000" channel="CCTV-13.hk">
+    <title>军情时间到</title>
+    <date>20270103</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270103040000 +0000" stop="20270103041500 +0000" channel="CCTV-13.hk">
+    <title>新闻直播间</title>
+    <date>20270103</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270103041500 +0000" stop="20270103050000 +0000" channel="CCTV-13.hk">
+    <title>新闻周刊</title>
+    <date>20270103</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270103050000 +0000" stop="20270103051200 +0000" channel="CCTV-13.hk">
+    <title>新闻直播间</title>
+    <date>20270103</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270103051200 +0000" stop="20270103060000 +0000" channel="CCTV-13.hk">
+    <title>新闻调查</title>
+    <date>20270103</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
   <programme start="20270101000000 +0000" stop="20270101004500 +0000" channel="CCTV4Europe.cn">
     <title>Music Fair</title>
     <desc>Music Fair aired weekly on Fuji Television from 31 August 1964 to the present day and it has been loved by fans throughout the years. In fact, the show has been aired over 2, 400 times thus far, in over 48 years, so it is the longest-running Japanese music show</desc>
@@ -3398,390 +3445,6 @@
     </audio>
   </programme>
   <programme start="20270103000000 +0000" stop="20270104000000 +0000" channel="CCTV4Europe.cn">
-    <title>CCTV - 4</title>
-    <desc>CCTV-4 carries news, documentaries, and television series targeting Madarin, Cantonese and English speaking viewers 24 hours a day.</desc>
-    <date>20270103</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270101000000 +0000" stop="20270101004500 +0000" channel="CCTV4America.cn">
-    <title>Music Fair</title>
-    <desc>Music Fair aired weekly on Fuji Television from 31 August 1964 to the present day and it has been loved by fans throughout the years. In fact, the show has been aired over 2, 400 times thus far, in over 48 years, so it is the longest-running Japanese music show</desc>
-    <date>20270101</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270101004500 +0000" stop="20270101013000 +0000" channel="CCTV4America.cn">
-    <title>м/ф Cartoon City</title>
-    <desc>Step into a magical world of timeless stories and vibrant animation crafted to inspire and entertain young minds. This delightful showcase brings together cherished animated tales from across the country, weaving rich cultural traditions, charming humor, and heartwarming life lessons. Each captivating story introduces lovable heroes and unforgettable adventures, celebrating bravery, friendship, an</desc>
-    <date>20270101</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270101013000 +0000" stop="20270101020000 +0000" channel="CCTV4America.cn">
-    <title>Around China</title>
-    <desc>Discover the many faces of China through engaging stories about its people, landscapes, traditions and achievements. Science, education and social insight reveal how communities are changing, how innovation shapes everyday life, and how ancient heritage continues to influence the future. From remarkable places and local customs to major developments and shared aspirations, the journey offers a viv</desc>
-    <date>20270101</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270101020000 +0000" stop="20270101023000 +0000" channel="CCTV4America.cn">
-    <title>Memory of China</title>
-    <desc>Journey through China's past as hidden stories behind pivotal historical events, ambitious mega-projects and transformative national decisions come to light. Drawing on historical evidence and expert analysis, the program explores the forces, challenges and ideas that shaped the country's development, revealing how major achievements were built and why their influence continues to resonate. Fascin</desc>
-    <date>20270101</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270101023000 +0000" stop="20270101030000 +0000" channel="CCTV4America.cn">
-    <title>Across the Strait</title>
-    <desc>In-depth reporting and expert analysis explore the most debated issues across the Taiwan Strait, presenting perspectives from communities on both sides and examining their concerns, expectations and shared interests. The coverage also explains mainland policies, including the «one country, two systems» approach, while providing context on cross-Strait relations, public sentiment and the prospects</desc>
-    <date>20270101</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270101030000 +0000" stop="20270101033000 +0000" channel="CCTV4America.cn">
-    <title>Network News</title>
-    <desc>Stay informed with a broad review of the day’s most important developments, from international affairs and public policy to economics, society and culture. Reports from the field, expert analysis and essential context help explain the forces behind breaking stories and reveal how events around the world affect communities and daily life</desc>
-    <date>20270101</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270101033000 +0000" stop="20270101040000 +0000" channel="CCTV4America.cn">
-    <title>China Showbiz</title>
-    <desc>A richly presented journey through the world of televised art, bringing together remarkable works from across China’s creative landscape. Insightful commentary and careful appreciation reveal the ideas, traditions, visual styles, and cultural influences behind each production, offering viewers an engaging way to explore artistic expression, discover new perspectives, and better understand the stor</desc>
-    <date>20270101</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270101040000 +0000" stop="20270101043000 +0000" channel="CCTV4America.cn">
-    <title>China News</title>
-    <desc>Timely reporting from China and across the globe examines the political, economic and social developments influencing daily life and international relations. News reports, field coverage and informed analysis place major events in context, highlight emerging trends and explain the decisions, conflicts and changes shaping the world today</desc>
-    <date>20270101</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270101043000 +0000" stop="20270101050000 +0000" channel="CCTV4America.cn">
-    <title>Focus Today</title>
-    <desc>A comprehensive look at the events shaping China and the wider world, covering politics, society, international affairs, arts and culture. Timely reports, informed analysis and accessible background help viewers understand the forces behind major headlines and the wider impact of developing stories</desc>
-    <date>20270101</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270101050000 +0000" stop="20270101053000 +0000" channel="CCTV4America.cn">
-    <title>Memory Of China</title>
-    <desc>Memory Of China unveils secrets of important historical events, mega projects and the untold stories behind the crucial decisions of this country.</desc>
-    <date>20270101</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270101053000 +0000" stop="20270101060000 +0000" channel="CCTV4America.cn">
-    <title>Around China</title>
-    <desc>Around China leads viewers into a fabulous world where they may have a full taste of the excellent personality of the Chinese nation and obtain an intimate understanding of its changes and evolution, both in recent times and in future.</desc>
-    <date>20270101</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270101060000 +0000" stop="20270101063000 +0000" channel="CCTV4America.cn">
-    <title>Across The Strait</title>
-    <desc>Across The Strait traces the much-discussed issues across the Strait, reflecting the will of the citizens on two sides of the Strait and detailing the Chinese Government's policy of "one country, two systems".</desc>
-    <date>20270101</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270101063000 +0000" stop="20270101070000 +0000" channel="CCTV4America.cn">
-    <title>Asia Today</title>
-    <desc>CCTV-4 brings you the latest on Asia news, from an Asian perspective.</desc>
-    <date>20270101</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270101070000 +0000" stop="20270101073000 +0000" channel="CCTV4America.cn">
-    <title>Around China</title>
-    <desc>Discover the many faces of China through engaging stories about its people, landscapes, traditions and achievements. Science, education and social insight reveal how communities are changing, how innovation shapes everyday life, and how ancient heritage continues to influence the future. From remarkable places and local customs to major developments and shared aspirations, the journey offers a viv</desc>
-    <date>20270101</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270101073000 +0000" stop="20270101080000 +0000" channel="CCTV4America.cn">
-    <title>Across the Strait</title>
-    <desc>In-depth reporting and expert analysis explore the most debated issues across the Taiwan Strait, presenting perspectives from communities on both sides and examining their concerns, expectations and shared interests. The coverage also explains mainland policies, including the «one country, two systems» approach, while providing context on cross-Strait relations, public sentiment and the prospects</desc>
-    <date>20270101</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270101080000 +0000" stop="20270101090000 +0000" channel="CCTV4America.cn">
-    <title>Global News</title>
-    <desc>A comprehensive morning briefing brings together the latest international and domestic headlines, on-the-ground reports, political and economic developments, and updates from across society. Clear context and informed analysis help explain the forces behind the day’s most significant stories, while focused coverage highlights important events, emerging issues, and the facts viewers need to begin t</desc>
-    <date>20270101</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270101090000 +0000" stop="20270101091500 +0000" channel="CCTV4America.cn">
-    <title>Nostalgia</title>
-    <desc>Nostalgia aims to represent Chinese traditional culture by revealing life in villages in the way of story-telling. In this show, the audience can enjoy the natural and cultural backgrounds of Chinese traditional villages, and will find their knowledge of this oriental country expand through the interviews of Chinese people overseas whose memory and nostalgia can also reveal the very core value of</desc>
-    <date>20270101</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270101091500 +0000" stop="20270101100000 +0000" channel="CCTV4America.cn">
-    <title>On the Way</title>
-    <desc>Travel across China and around the globe through the curious eyes of a traveler, uncovering spectacular landscapes, distinctive traditions and the daily experiences of local communities. Encounters with people from different backgrounds reveal how history, culture, nature and modern life shape the places they call home, offering an informative and inspiring perspective on the diversity of our worl</desc>
-    <date>20270101</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270101100000 +0000" stop="20270101103000 +0000" channel="CCTV4America.cn">
-    <title>Memory of China</title>
-    <desc>Journey through China's past as hidden stories behind pivotal historical events, ambitious mega-projects and transformative national decisions come to light. Drawing on historical evidence and expert analysis, the program explores the forces, challenges and ideas that shaped the country's development, revealing how major achievements were built and why their influence continues to resonate. Fascin</desc>
-    <date>20270101</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270101103000 +0000" stop="20270101111500 +0000" channel="CCTV4America.cn">
-    <title>х/ф TV Drama</title>
-    <desc>This moving and deeply atmospheric dramatic narrative offers an intimate exploration of human relationships, cultural heritage, and personal perseverance. At the center of the story are ordinary individuals who find themselves confronting unforeseen life crises, challenging ethical dilemmas, and complex romantic conflicts. As the characters navigate shifting loyalties, workplace pressures, and gen</desc>
-    <date>20270101</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270101111500 +0000" stop="20270101133000 +0000" channel="CCTV4America.cn">
-    <title>х/ф TV Drama</title>
-    <desc>This moving and deeply atmospheric dramatic narrative offers an intimate exploration of human relationships, cultural heritage, and personal perseverance. At the center of the story are ordinary individuals who find themselves confronting unforeseen life crises, challenging ethical dilemmas, and complex romantic conflicts. As the characters navigate shifting loyalties, workplace pressures, and gen</desc>
-    <date>20270101</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270101133000 +0000" stop="20270101141500 +0000" channel="CCTV4America.cn">
-    <title>х/ф TV Drama</title>
-    <desc>This moving and deeply atmospheric dramatic narrative offers an intimate exploration of human relationships, cultural heritage, and personal perseverance. At the center of the story are ordinary individuals who find themselves confronting unforeseen life crises, challenging ethical dilemmas, and complex romantic conflicts. As the characters navigate shifting loyalties, workplace pressures, and gen</desc>
-    <date>20270101</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270101141500 +0000" stop="20270101233000 +0000" channel="CCTV4America.cn">
-    <title>х/ф TV Drama</title>
-    <desc>This moving and deeply atmospheric dramatic narrative offers an intimate exploration of human relationships, cultural heritage, and personal perseverance. At the center of the story are ordinary individuals who find themselves confronting unforeseen life crises, challenging ethical dilemmas, and complex romantic conflicts. As the characters navigate shifting loyalties, workplace pressures, and gen</desc>
-    <date>20270101</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270101233000 +0000" stop="20270102000000 +0000" channel="CCTV4America.cn">
-    <title>China Showbiz</title>
-    <desc>A richly presented journey through the world of televised art, bringing together remarkable works from across China’s creative landscape. Insightful commentary and careful appreciation reveal the ideas, traditions, visual styles, and cultural influences behind each production, offering viewers an engaging way to explore artistic expression, discover new perspectives, and better understand the stor</desc>
-    <date>20270101</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270102000000 +0000" stop="20270102004500 +0000" channel="CCTV4America.cn">
-    <title>Music Fair</title>
-    <desc>Music Fair aired weekly on Fuji Television from 31 August 1964 to the present day and it has been loved by fans throughout the years. In fact, the show has been aired over 2, 400 times thus far, in over 48 years, so it is the longest-running Japanese music show</desc>
-    <date>20270102</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270102004500 +0000" stop="20270102013000 +0000" channel="CCTV4America.cn">
-    <title>м/ф Cartoon City</title>
-    <desc>Step into a magical world of timeless stories and vibrant animation crafted to inspire and entertain young minds. This delightful showcase brings together cherished animated tales from across the country, weaving rich cultural traditions, charming humor, and heartwarming life lessons. Each captivating story introduces lovable heroes and unforgettable adventures, celebrating bravery, friendship, an</desc>
-    <date>20270102</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270102013000 +0000" stop="20270102020000 +0000" channel="CCTV4America.cn">
-    <title>National Treasures found</title>
-    <desc>China’s most treasured artifacts open a window onto thousands of years of history, art and human achievement. Through careful examination of ancient objects, traditional craftsmanship and remarkable archaeological discoveries, the documentary explores how these cultural relics were created, preserved and passed down through generations. Their materials, symbols and artistic details reveal the beli</desc>
-    <date>20270102</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270102020000 +0000" stop="20270102023000 +0000" channel="CCTV4America.cn">
-    <title>Memory of China</title>
-    <desc>Journey through China's past as hidden stories behind pivotal historical events, ambitious mega-projects and transformative national decisions come to light. Drawing on historical evidence and expert analysis, the program explores the forces, challenges and ideas that shaped the country's development, revealing how major achievements were built and why their influence continues to resonate. Fascin</desc>
-    <date>20270102</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270102023000 +0000" stop="20270102030000 +0000" channel="CCTV4America.cn">
-    <title>Across the Strait</title>
-    <desc>In-depth reporting and expert analysis explore the most debated issues across the Taiwan Strait, presenting perspectives from communities on both sides and examining their concerns, expectations and shared interests. The coverage also explains mainland policies, including the «one country, two systems» approach, while providing context on cross-Strait relations, public sentiment and the prospects</desc>
-    <date>20270102</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270102030000 +0000" stop="20270102033000 +0000" channel="CCTV4America.cn">
-    <title>Network News</title>
-    <desc>Stay informed with a broad review of the day’s most important developments, from international affairs and public policy to economics, society and culture. Reports from the field, expert analysis and essential context help explain the forces behind breaking stories and reveal how events around the world affect communities and daily life</desc>
-    <date>20270102</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270102033000 +0000" stop="20270102040000 +0000" channel="CCTV4America.cn">
-    <title>China Showbiz</title>
-    <desc>A richly presented journey through the world of televised art, bringing together remarkable works from across China’s creative landscape. Insightful commentary and careful appreciation reveal the ideas, traditions, visual styles, and cultural influences behind each production, offering viewers an engaging way to explore artistic expression, discover new perspectives, and better understand the stor</desc>
-    <date>20270102</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270102040000 +0000" stop="20270102043000 +0000" channel="CCTV4America.cn">
-    <title>China News</title>
-    <desc>Timely reporting from China and across the globe examines the political, economic and social developments influencing daily life and international relations. News reports, field coverage and informed analysis place major events in context, highlight emerging trends and explain the decisions, conflicts and changes shaping the world today</desc>
-    <date>20270102</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270102043000 +0000" stop="20270102050000 +0000" channel="CCTV4America.cn">
-    <title>Focus Today</title>
-    <desc>A comprehensive look at the events shaping China and the wider world, covering politics, society, international affairs, arts and culture. Timely reports, informed analysis and accessible background help viewers understand the forces behind major headlines and the wider impact of developing stories</desc>
-    <date>20270102</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270102050000 +0000" stop="20270102053000 +0000" channel="CCTV4America.cn">
-    <title>Memory Of China</title>
-    <desc>Memory Of China unveils secrets of important historical events, mega projects and the untold stories behind the crucial decisions of this country.</desc>
-    <date>20270102</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270102053000 +0000" stop="20270102055800 +0000" channel="CCTV4America.cn">
-    <title>Talk With Lujian</title>
-    <desc>This programme interviews global influencers, outstanding overseas Chinese representatives, as well as domestic celebrities in various fields.</desc>
-    <date>20270102</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270102055800 +0000" stop="20270102063000 +0000" channel="CCTV4America.cn">
-    <title>China Showbiz</title>
-    <desc>China Showbiz gathers a wide range of wonderful TV artistic works and directs viewers into a fabulous world of arts through appreciation and review of these works.</desc>
-    <date>20270102</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270102063000 +0000" stop="20270102070000 +0000" channel="CCTV4America.cn">
-    <title>Across The Strait</title>
-    <desc>Across The Strait traces the much-discussed issues across the Strait, reflecting the will of the citizens on two sides of the Strait and detailing the Chinese Government's policy of "one country, two systems".</desc>
-    <date>20270102</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270102070000 +0000" stop="20270102073000 +0000" channel="CCTV4America.cn">
-    <title>China News</title>
-    <desc>China News focuses on the latest news and social changes happening in China as well as all over the world.</desc>
-    <date>20270102</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270102073000 +0000" stop="20270102080000 +0000" channel="CCTV4America.cn">
-    <title>Across the Strait</title>
-    <desc>In-depth reporting and expert analysis explore the most debated issues across the Taiwan Strait, presenting perspectives from communities on both sides and examining their concerns, expectations and shared interests. The coverage also explains mainland policies, including the «one country, two systems» approach, while providing context on cross-Strait relations, public sentiment and the prospects</desc>
-    <date>20270102</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270102080000 +0000" stop="20270102090000 +0000" channel="CCTV4America.cn">
-    <title>Global News</title>
-    <desc>A comprehensive morning briefing brings together the latest international and domestic headlines, on-the-ground reports, political and economic developments, and updates from across society. Clear context and informed analysis help explain the forces behind the day’s most significant stories, while focused coverage highlights important events, emerging issues, and the facts viewers need to begin t</desc>
-    <date>20270102</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270102090000 +0000" stop="20270102091500 +0000" channel="CCTV4America.cn">
-    <title>Nostalgia</title>
-    <desc>Nostalgia aims to represent Chinese traditional culture by revealing life in villages in the way of story-telling. In this show, the audience can enjoy the natural and cultural backgrounds of Chinese traditional villages, and will find their knowledge of this oriental country expand through the interviews of Chinese people overseas whose memory and nostalgia can also reveal the very core value of</desc>
-    <date>20270102</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270102091500 +0000" stop="20270102100000 +0000" channel="CCTV4America.cn">
-    <title>On the Way</title>
-    <desc>Travel across China and around the globe through the curious eyes of a traveler, uncovering spectacular landscapes, distinctive traditions and the daily experiences of local communities. Encounters with people from different backgrounds reveal how history, culture, nature and modern life shape the places they call home, offering an informative and inspiring perspective on the diversity of our worl</desc>
-    <date>20270102</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270102100000 +0000" stop="20270102103000 +0000" channel="CCTV4America.cn">
-    <title>Memory of China</title>
-    <desc>Journey through China's past as hidden stories behind pivotal historical events, ambitious mega-projects and transformative national decisions come to light. Drawing on historical evidence and expert analysis, the program explores the forces, challenges and ideas that shaped the country's development, revealing how major achievements were built and why their influence continues to resonate. Fascin</desc>
-    <date>20270102</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270102103000 +0000" stop="20270102111500 +0000" channel="CCTV4America.cn">
-    <title>х/ф TV Drama</title>
-    <desc>This moving and deeply atmospheric dramatic narrative offers an intimate exploration of human relationships, cultural heritage, and personal perseverance. At the center of the story are ordinary individuals who find themselves confronting unforeseen life crises, challenging ethical dilemmas, and complex romantic conflicts. As the characters navigate shifting loyalties, workplace pressures, and gen</desc>
-    <date>20270102</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270102111500 +0000" stop="20270102133000 +0000" channel="CCTV4America.cn">
-    <title>х/ф TV Drama</title>
-    <desc>This moving and deeply atmospheric dramatic narrative offers an intimate exploration of human relationships, cultural heritage, and personal perseverance. At the center of the story are ordinary individuals who find themselves confronting unforeseen life crises, challenging ethical dilemmas, and complex romantic conflicts. As the characters navigate shifting loyalties, workplace pressures, and gen</desc>
-    <date>20270102</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270102133000 +0000" stop="20270102141500 +0000" channel="CCTV4America.cn">
-    <title>х/ф TV Drama</title>
-    <desc>This moving and deeply atmospheric dramatic narrative offers an intimate exploration of human relationships, cultural heritage, and personal perseverance. At the center of the story are ordinary individuals who find themselves confronting unforeseen life crises, challenging ethical dilemmas, and complex romantic conflicts. As the characters navigate shifting loyalties, workplace pressures, and gen</desc>
-    <date>20270102</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270102141500 +0000" stop="20270103000000 +0000" channel="CCTV4America.cn">
-    <title>х/ф TV Drama</title>
-    <desc>This moving and deeply atmospheric dramatic narrative offers an intimate exploration of human relationships, cultural heritage, and personal perseverance. At the center of the story are ordinary individuals who find themselves confronting unforeseen life crises, challenging ethical dilemmas, and complex romantic conflicts. As the characters navigate shifting loyalties, workplace pressures, and gen</desc>
-    <date>20270102</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270103000000 +0000" stop="20270104000000 +0000" channel="CCTV4America.cn">
     <title>CCTV - 4</title>
     <desc>CCTV-4 carries news, documentaries, and television series targeting Madarin, Cantonese and English speaking viewers 24 hours a day.</desc>
     <date>20270103</date>
@@ -4205,6 +3868,97 @@
   <programme start="20270103025330 +0000" stop="20270103035400 +0000" channel="CCTV9.cn">
     <title>特别呈现2027-2</title>
     <date>20270103</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270103035400 +0000" stop="20270103041100 +0000" channel="CCTV9.cn">
+    <title>9视频2027-2</title>
+    <date>20270103</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270103041100 +0000" stop="20270103044530 +0000" channel="CCTV9.cn">
+    <title>活力·源2027-2</title>
+    <date>20270103</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270103044530 +0000" stop="20270103054500 +0000" channel="CCTV9.cn">
+    <title>故事中国2027-2</title>
+    <date>20270103</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270103054500 +0000" stop="20270103064600 +0000" channel="CCTV9.cn">
+    <title>全景自然2027-2</title>
+    <date>20270103</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101020000 +0000" stop="20270101050000 +0000" channel="CGTNFrancais.cn">
+    <title>La chaîne francophone de la Télévision Centrale de Chine</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101050000 +0000" stop="20270101080000 +0000" channel="CGTNFrancais.cn">
+    <title>La chaîne francophone de la Télévision Centrale de Chine</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101080000 +0000" stop="20270101140000 +0000" channel="CGTNFrancais.cn">
+    <title>La chaîne francophone de la Télévision Centrale de Chine</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101140000 +0000" stop="20270101170000 +0000" channel="CGTNFrancais.cn">
+    <title>La chaîne francophone de la Télévision Centrale de Chine</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101170000 +0000" stop="20270101200000 +0000" channel="CGTNFrancais.cn">
+    <title>La chaîne francophone de la Télévision Centrale de Chine</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101200000 +0000" stop="20270101230000 +0000" channel="CGTNFrancais.cn">
+    <title>La chaîne francophone de la Télévision Centrale de Chine</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270101230000 +0000" stop="20270102020000 +0000" channel="CGTNFrancais.cn">
+    <title>La chaîne francophone de la Télévision Centrale de Chine</title>
+    <date>20270101</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270102020000 +0000" stop="20270102050000 +0000" channel="CGTNFrancais.cn">
+    <title>La chaîne francophone de la Télévision Centrale de Chine</title>
+    <date>20270102</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270102050000 +0000" stop="20270103000000 +0000" channel="CGTNFrancais.cn">
+    <title>La chaîne francophone de la Télévision Centrale de Chine</title>
+    <date>20270102</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
@@ -8717,6 +8471,13 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
+  <programme start="20270103042308 +0000" stop="20270103055524 +0000" channel="CCTV6.cn@HD">
+    <title>风流理发师</title>
+    <date>20270103</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
   <programme start="20270101000000 +0000" stop="20270101000500 +0000" channel="CCTV8.cn@SD">
     <title>广州风云(32)</title>
     <date>20270101</date>
@@ -9382,6 +9143,34 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
+  <programme start="20270103035500 +0000" stop="20270103044100 +0000" channel="CCTV8.cn@SD">
+    <title>我们的日子2/38</title>
+    <date>20270103</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270103044100 +0000" stop="20270103045900 +0000" channel="CCTV8.cn@SD">
+    <title>插花-2022-4</title>
+    <date>20270103</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270103045900 +0000" stop="20270103050600 +0000" channel="CCTV8.cn@SD">
+    <title>星推荐-2027年1月-2</title>
+    <date>20270103</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270103050600 +0000" stop="20270103055200 +0000" channel="CCTV8.cn@SD">
+    <title>我和我的三个姐姐24/38</title>
+    <date>20270103</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
   <programme start="20270101003100 +0000" stop="20270101012700 +0000" channel="CCTV9.cn@SD">
     <title>全景自然(2)</title>
     <date>20270101</date>
@@ -9797,6 +9586,34 @@
   </programme>
   <programme start="20270103025330 +0000" stop="20270103035400 +0000" channel="CCTV9.cn@SD">
     <title>特别呈现2027-2</title>
+    <date>20270103</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270103035400 +0000" stop="20270103041100 +0000" channel="CCTV9.cn@SD">
+    <title>9视频2027-2</title>
+    <date>20270103</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270103041100 +0000" stop="20270103044530 +0000" channel="CCTV9.cn@SD">
+    <title>活力·源2027-2</title>
+    <date>20270103</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270103044530 +0000" stop="20270103054500 +0000" channel="CCTV9.cn@SD">
+    <title>故事中国2027-2</title>
+    <date>20270103</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270103054500 +0000" stop="20270103064600 +0000" channel="CCTV9.cn@SD">
+    <title>全景自然2027-2</title>
     <date>20270103</date>
     <audio>
       <stereo>stereo</stereo>
@@ -10413,6 +10230,30 @@
   <programme start="20270103031000 +0000" stop="20270103034000 +0000" channel="CGTNDocumentary.cn@SD">
     <title>Hope for the Future: Bernard Loeffke</title>
     <desc>A well-crafted collage of selected short documentaries telling stories about all aspects of China! People, technology, culture, and wildlife, all are showcased in Internet-friendly form.</desc>
+    <date>20270103</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270103034000 +0000" stop="20270103041000 +0000" channel="CGTNDocumentary.cn@SD">
+    <title>The Healers / Wonders of the Human Body / World Heritage Site in China SIII Ep15</title>
+    <desc>A well-crafted collage of selected short documentaries telling stories about all aspects of China! People, technology, culture, and wildlife, all are showcased in Internet-friendly form.</desc>
+    <date>20270103</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270103041000 +0000" stop="20270103051000 +0000" channel="CGTNDocumentary.cn@SD">
+    <title>Splendid Xinjiang Ep01</title>
+    <desc>Documentaries in this slot are rebroadcasts of our most-viewed and most popular stories of the season. They feature important social, economic, environmental affecting lives nationwide.</desc>
+    <date>20270103</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270103051000 +0000" stop="20270103061000 +0000" channel="CGTNDocumentary.cn@SD">
+    <title>Splendid Xinjiang Ep02</title>
+    <desc>Documentaries in this slot are rebroadcasts of our most-viewed and most popular stories of the season. They feature important social, economic, environmental affecting lives nationwide.</desc>
     <date>20270103</date>
     <audio>
       <stereo>stereo</stereo>
@@ -11316,6 +11157,27 @@
   </programme>
   <programme start="20270103033300 +0000" stop="20270103043100 +0000" channel="CCTV2.cn@SD">
     <title>一槌定音</title>
+    <date>20270103</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270103043100 +0000" stop="20270103050000 +0000" channel="CCTV2.cn@SD">
+    <title>回家吃饭</title>
+    <date>20270103</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270103050000 +0000" stop="20270103053200 +0000" channel="CCTV2.cn@SD">
+    <title>消费主张</title>
+    <date>20270103</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270103053200 +0000" stop="20270103063300 +0000" channel="CCTV2.cn@SD">
+    <title>经济信息联播</title>
     <date>20270103</date>
     <audio>
       <stereo>stereo</stereo>
@@ -13143,6 +13005,27 @@
   </programme>
   <programme start="20270103032700 +0000" stop="20270103044400 +0000" channel="CCTV3.cn@SD">
     <title>全民畅舞-22</title>
+    <date>20270103</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270103044400 +0000" stop="20270103051400 +0000" channel="CCTV3.cn@SD">
+    <title>综艺喜乐汇</title>
+    <date>20270103</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270103051400 +0000" stop="20270103051800 +0000" channel="CCTV3.cn@SD">
+    <title>综艺喜乐汇</title>
+    <date>20270103</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270103051800 +0000" stop="20270103064900 +0000" channel="CCTV3.cn@SD">
+    <title>星光歌会-1</title>
     <date>20270103</date>
     <audio>
       <stereo>stereo</stereo>
