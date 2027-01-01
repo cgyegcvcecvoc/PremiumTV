@@ -59,8 +59,7 @@ for current coverage and source health.
 
 | Channel | Version | Library | Status |
 |---|---|---|---|
-| **Stable release** | **1.1.49** (Android `versionCode 101490000`) | USA lineup + USA guide | Published release ([notes](release-notes-1.1.49.md)). |
-| Next app target | `1.1.51` (`versionCode 101510000`) | USA lineup + USA guide | Prepared build ([notes](release-notes-1.1.51.md)); publication is separate. |
+| **Stable release** | **1.1.51** (Android `versionCode 101510000`) | USA lineup + USA guide | Published release ([notes](release-notes-1.1.51.md)). |
 
 The current version lives in [`VERSION`](VERSION) and nowhere else.
 `python scripts/version_sync.py` derives the Android and macOS version files
