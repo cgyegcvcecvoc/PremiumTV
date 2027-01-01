@@ -12,7 +12,7 @@ window.SITE_DATA = {
   "changelog_doc": "https://docs.google.com/document/d/1anjXfhv6qXz9ZsSldHBMqsfDt8d44W8N_ayqYAloeNM/edit?usp=drivesdk"
  },
  "stats": {
-  "confirmed_channels": 23604,
+  "confirmed_channels": 23605,
   "unique_links": 31886,
   "countries": 177,
   "last_run_utc": "2027-01-01 17:08 UTC",
@@ -23,7 +23,7 @@ window.SITE_DATA = {
    "name": "PremiumTV.m3u",
    "description": "Every confirmed-working channel, grouped by category.",
    "url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/PremiumTV.m3u",
-   "count": 23604
+   "count": 23605
   },
   "priority": {
    "name": "Priority_Channels.m3u",
@@ -958,7 +958,7 @@ window.SITE_DATA = {
    "name": "Slovakia",
    "iso2": "SK",
    "region": false,
-   "count": 52,
+   "count": 53,
    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Slovakia.m3u",
    "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Slovakia.xml",
    "epg_present": true
@@ -2215,8 +2215,8 @@ window.SITE_DATA = {
   }
  ],
  "lineup": {
-  "entries": 23604,
-  "unique_channels": 17228,
+  "entries": 23605,
+  "unique_channels": 17229,
   "backup_feeds": 6376,
   "channels_with_backups": 2813,
   "categories": 109,
@@ -2229,7 +2229,7 @@ window.SITE_DATA = {
    "480p": 275,
    "lower": 215,
    "generic_hd_sd": 0,
-   "unlabelled": 10561
+   "unlabelled": 10562
   },
   "hd_channels": 5553,
   "featured": [
@@ -2462,7 +2462,7 @@ window.SITE_DATA = {
    },
    {
     "name": "International",
-    "channels": 3971,
+    "channels": 3972,
     "backups": 584,
     "samples": [
      "Суспільне Суми Ⓢ",
@@ -3916,12 +3916,15 @@ window.SITE_DATA = {
    "id": "2027-01-01",
    "date": "2027-01-01",
    "title": "Version 1.1.53: Deep-check catch-up guard",
-   "body_md": "- **Deep link check.** `link-check.yml` runs on the `playlists/logs/run-deep-check.txt` push switch and on `workflow_dispatch`, and writes a `deep_check` entry to `playlists/run-history.jsonl`.\n- **Schedule guard.** `schedule-guard.yml` and `scripts/schedule_guard.py` catch up on late or dropped deep checks.\n- **Country playlists.** Lone-spare category folds applied to Australia, Canada, Kuwait, Romania and Spain (`scripts/fold_published_singletons.py --check` passes).\n- **PR 269 carried forward.** Workflow, script and test changes from PR 269 are on this branch; its generated churn is not.\n- **Release plumbing.** VERSION 1.1.52 → 1.1.53 (`versionCode 101530000`); `release-notes-1.1.53.md` added; Android, macOS and iOS version surfaces regenerated from VERSION.",
+   "body_md": "- **Deep link check.** `link-check.yml` runs on the `playlists/logs/run-deep-check.txt` push switch and on `workflow_dispatch`, and writes a `deep_check` entry to `playlists/run-history.jsonl`.\n- **Schedule guard.** `schedule-guard.yml` and `scripts/schedule_guard.py` catch up on late or dropped deep checks.\n- **Country playlists.** Lone-spare category folds applied to Australia, Canada, Kuwait, Romania and Spain (`scripts/fold_published_singletons.py --check` passes).\n- **PR 269 carried forward.** Workflow, script and test changes from PR 269 are on this branch; its generated churn is not.\n- **Priority playlist drift fixed.** `scrape.yml`, `quick-update.yml` and `biweekly-cleanup.yml` now run `scripts/fold_published_singletons.py` in the pre-test rebuild and in the final pre-commit rebuild, and `link-check.yml` folds before its final rebuild, so the post-hunt lone `Backup` group in `playlists/Priority_Channels.m3u` no longer fails `test_fold_published_singletons` and blocks publishing. `channel_hunt.py` writes the channel count into the priority header, and the 2027-01-01 hunt's `NFL Network (Backup 5)` entry now carries `tvg-id=\"NFL.Network.HD.us2\"` and group `Sports Backups`.\n- **Link triage refreshed and pending candidates deep-probed (run `20270101T163655Z-3101`).** 2,961 dead / 11,073 unverified / 2,202 lost stations, 56 with untried candidates; all 19 pending stations (23 URLs) were probed. STVR :O was restored; Aspire probed working and is held as ready-to-restore because the last deep check marks its URL dead; the rest are recorded dropped. Ledger: 3,770 decisions (22 restored, 1 working, 3,747 dropped), 0 pending. `verify_playlists.py --strict --require-shelf`, `fold_published_singletons.py --check` and `audit_backups.py --strict` pass.\n- **Live-event backup recheck.** `playlists/checks/live-event-reliability.json` stays at 5 fixtures, 0 compliant, 1 feed each; every archive backup is token-signed (blocked by the gate) or a SPRTSBITE URL that returns HTTP 410, so no backup link was published.\n- **Release plumbing.** VERSION 1.1.52 → 1.1.53 (`versionCode 101530000`); `release-notes-1.1.53.md` added; Android, macOS and iOS version surfaces regenerated from VERSION.",
    "bullets": [
     "**Deep link check.** `link-check.yml` runs on the `playlists/logs/run-deep-check.txt` push switch and on `workflow_dispatch`, and writes a `deep_check` entry to `playlists/run-history.jsonl`.",
     "**Schedule guard.** `schedule-guard.yml` and `scripts/schedule_guard.py` catch up on late or dropped deep checks.",
     "**Country playlists.** Lone-spare category folds applied to Australia, Canada, Kuwait, Romania and Spain (`scripts/fold_published_singletons.py --check` passes).",
     "**PR 269 carried forward.** Workflow, script and test changes from PR 269 are on this branch; its generated churn is not.",
+    "**Priority playlist drift fixed.** `scrape.yml`, `quick-update.yml` and `biweekly-cleanup.yml` now run `scripts/fold_published_singletons.py` in the pre-test rebuild and in the final pre-commit rebuild, and `link-check.yml` folds before its final rebuild, so the post-hunt lone `Backup` group in `playlists/Priority_Channels.m3u` no longer fails `test_fold_published_singletons` and blocks publishing. `channel_hunt.py` writes the channel count into the priority header, and the 2027-01-01 hunt's `NFL Network (Backup 5)` entry now carries `tvg-id=\"NFL.Network.HD.us2\"` and group `Sports Backups`.",
+    "**Link triage refreshed and pending candidates deep-probed (run `20270101T163655Z-3101`).** 2,961 dead / 11,073 unverified / 2,202 lost stations, 56 with untried candidates; all 19 pending stations (23 URLs) were probed. STVR :O was restored; Aspire probed working and is held as ready-to-restore because the last deep check marks its URL dead; the rest are recorded dropped. Ledger: 3,770 decisions (22 restored, 1 working, 3,747 dropped), 0 pending. `verify_playlists.py --strict --require-shelf`, `fold_published_singletons.py --check` and `audit_backups.py --strict` pass.",
+    "**Live-event backup recheck.** `playlists/checks/live-event-reliability.json` stays at 5 fixtures, 0 compliant, 1 feed each; every archive backup is token-signed (blocked by the gate) or a SPRTSBITE URL that returns HTTP 410, so no backup link was published.",
     "**Release plumbing.** VERSION 1.1.52 → 1.1.53 (`versionCode 101530000`); `release-notes-1.1.53.md` added; Android, macOS and iOS version surfaces regenerated from VERSION."
    ]
   },

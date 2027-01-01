@@ -414,7 +414,7 @@ def write_curated_playlist(path: Path, entries: list, label: str,
                            utc_s: str, local_s: str, header: str = "#EXTM3U") -> None:
     """Write the verified priority channels as a normal M3U source playlist."""
     lines = [header,
-             f"# Priority channels verified by channel_hunt.py - {utc_s} ({local_s}) - {label}",
+             f"# {len(entries)} channels - priority channels verified by channel_hunt.py - {utc_s} ({local_s}) - {label}",
              "# Every link here was re-verified (HLS variant + media segment) during the "
              "hunt; the daily scrape re-checks them like any other source."]
     for channel in entries:

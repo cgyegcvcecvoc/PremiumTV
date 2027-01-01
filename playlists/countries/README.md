@@ -2,7 +2,7 @@
 
 Updated: **2027-01-01 11:37 AM EST** (2027-01-01 16:37 UTC) — _6:23 AM recheck (catch-up +5h 13m)_
 
-Total countries: **176**  |  Total confirmed working channels: **23886**
+Total countries: **176**  |  Total confirmed working channels: **23605**
 
 | Country | Working channels | Playlist file | Country EPG (`.xml`) | Raw M3U URL | Raw EPG URL |
 |---|---:|---|---|---|---|
@@ -57,7 +57,7 @@ Total countries: **176**  |  Total confirmed working channels: **23886**
 | Honduras | 61 | [`Honduras.m3u`](Honduras.m3u) | [`Honduras.xml`](../../EPG/Honduras.xml) | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Honduras.m3u` | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Honduras.xml` |
 | Vietnam | 60 | [`Vietnam.m3u`](Vietnam.m3u) | [`Vietnam.xml`](../../EPG/Vietnam.xml) | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Vietnam.m3u` | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Vietnam.xml` |
 | United Arab Emirates | 59 | [`United_Arab_Emirates.m3u`](United_Arab_Emirates.m3u) | [`United_Arab_Emirates.xml`](../../EPG/United_Arab_Emirates.xml) | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/United_Arab_Emirates.m3u` | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/United_Arab_Emirates.xml` |
-| Slovakia | 52 | [`Slovakia.m3u`](Slovakia.m3u) | [`Slovakia.xml`](../../EPG/Slovakia.xml) | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Slovakia.m3u` | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Slovakia.xml` |
+| Slovakia | 53 | [`Slovakia.m3u`](Slovakia.m3u) | [`Slovakia.xml`](../../EPG/Slovakia.xml) | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Slovakia.m3u` | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Slovakia.xml` |
 | Paraguay | 51 | [`Paraguay.m3u`](Paraguay.m3u) | [`Paraguay.xml`](../../EPG/Paraguay.xml) | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Paraguay.m3u` | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Paraguay.xml` |
 | Qatar | 46 | [`Qatar.m3u`](Qatar.m3u) | [`Qatar.xml`](../../EPG/Qatar.xml) | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Qatar.m3u` | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Qatar.xml` |
 | Finland | 41 | [`Finland.m3u`](Finland.m3u) | [`Finland.xml`](../../EPG/Finland.xml) | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Finland.m3u` | `https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Finland.xml` |
