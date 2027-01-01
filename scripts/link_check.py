@@ -733,17 +733,14 @@ def archive_targets(out_dir: Path, shelf_dir: Path | None = None) -> list:
     return [path for path in paths if path.is_file()]
 
 
-SMALL_COUNTRY_MAX_ENTRIES = 5
-
-
 def is_country_playlist(path: Path) -> bool:
     """True for derived per-country slices under ``.../countries/*.m3u``.
 
-    Per-country files are mirrors of ``PremiumTV.m3u``. A tiny country file
-    (1-5 entries) whose few channels all died after a healthy global check
-    must be pruned — and unlinked if empty — rather than skipped by
-    ``--max-remove-ratio`` and left behind with dead URLs that break strict
-    playlist verification.
+    Per-country files are mirrors of ``PremiumTV.m3u``. Once the global
+    working-ratio gate has proved the checker healthy, a country slice must be
+    pruned of every confirmed-dead link — and unlinked if empty — rather than
+    skipped by ``--max-remove-ratio`` and left behind with dead URLs that break
+    strict playlist verification and that the main playlist no longer carries.
     """
     return path.suffix.lower() == ".m3u" and path.parent.name == "countries"
 
@@ -1101,8 +1098,8 @@ def patch_playlists(loaded: dict, results: dict, min_working_ratio: float,
         if not removed:
             continue
         remove_ratio = len(removed) / entries if entries else 0.0
-        small_country = is_country_playlist(path) and entries <= SMALL_COUNTRY_MAX_ENTRIES
-        if remove_ratio > max_remove_ratio and not small_country:
+        country_playlist = is_country_playlist(path)
+        if remove_ratio > max_remove_ratio and not country_playlist:
             patch_report["skipped_files"].append({
                 "file": str(path), "entries": entries, "would_remove": len(removed),
                 "ratio": round(remove_ratio, 4),

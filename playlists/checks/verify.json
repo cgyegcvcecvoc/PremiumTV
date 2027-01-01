@@ -1,6 +1,6 @@
 {
-  "run_id": "20270101T055124Z",
-  "generated_utc": "2027-01-01T05:51:24+00:00",
+  "run_id": "20270101T061702Z",
+  "generated_utc": "2027-01-01T06:17:02+00:00",
   "group_order": [
     "Sports",
     "Sports Backups",
@@ -30,10 +30,10 @@
     "Movies Backups",
     "Kids",
     "Kids Backups",
-    "Culture",
-    "Culture Backups",
     "Documentary",
     "Documentary Backups",
+    "Culture",
+    "Culture Backups",
     "Europe",
     "Europe Backups",
     "Asia",
@@ -106,10 +106,10 @@
   "max_header_guides": 2,
   "totals": {
     "playlists": 182,
-    "entries": 52964,
-    "playlists_with_issues": 1,
+    "entries": 52958,
+    "playlists_with_issues": 0,
     "playlists_with_warnings": 77,
-    "dead_links_published": 4,
+    "dead_links_published": 0,
     "frozen_legacy_feeds": [],
     "shelf_files": 223,
     "shelf_problems": 0,
@@ -526,9 +526,9 @@
     },
     {
       "file": "playlists/Priority_Channels.m3u",
-      "entries": 22,
+      "entries": 20,
       "sanctioned_notice": 0,
-      "unique_urls": 22,
+      "unique_urls": 20,
       "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/PremiumTV.xml",
@@ -542,57 +542,43 @@
       "missing_tvg_id": 0,
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {
-        "BigTenNetwork.us@SD": [
-          "Big Ten Network (Backup 1)"
-        ],
         "NFL.Network.HD.us2": [
           "NFL Network (Backup 1)",
           "NFL Network (Backup 2)",
           "NFL Network (Backup 3)",
           "NFL Network (Backup 4)"
         ],
-        "premiumtv.international.metv_toons": [
-          "MeTV Toons (Backup 1)",
-          "MeTV Toons (Backup 2)"
-        ],
-        "Nicktoons.us2": [
-          "Nicktoons (Backup 1)"
-        ],
-        "Nickelodeon.us@East": [
-          "Nickelodeon (Backup 1)"
-        ],
-        "MeTV.bd": [
-          "Me TV (Backup 1)"
+        "METV.bd": [
+          "ME TV"
         ]
       },
       "groups": {
-        "Sports Backups": 5,
-        "Cartoons": 4,
-        "Sports": 3,
-        "Cartoons Backups": 3,
-        "Kids": 3,
-        "Kids Backups": 1,
+        "Kids": 6,
+        "Cartoons": 5,
+        "Sports Backups": 4,
+        "Sports": 2,
         "Entertainment": 1,
         "International": 1,
-        "International Backups": 1
+        "Other": 1
       },
       "non_canonical_groups": {},
       "categories": {
-        "Sports": 8,
-        "Cartoons": 7,
-        "Kids": 4,
+        "Sports": 6,
+        "Cartoons": 5,
+        "Kids": 6,
         "Entertainment": 1,
-        "International": 2
+        "International": 1,
+        "Other": 1
       },
       "out_of_order": 0,
       "dead_links": [],
       "epg": {
         "declared_ids": 16935,
-        "playlist_ids": 12,
-        "matched_ids": 12,
-        "coverage": 1.0,
-        "ids_with_programmes": 8,
-        "programme_coverage": 0.6667,
+        "playlist_ids": 15,
+        "matched_ids": 9,
+        "coverage": 0.6,
+        "ids_with_programmes": 6,
+        "programme_coverage": 0.4,
         "guide_programmes": 82479,
         "problem": ""
       },
@@ -2399,9 +2385,9 @@
     },
     {
       "file": "playlists/countries/Cameroon.m3u",
-      "entries": 11,
+      "entries": 7,
       "sanctioned_notice": 0,
-      "unique_urls": 11,
+      "unique_urls": 7,
       "duplicate_urls": [],
       "guides": [
         "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Cameroon.xml"
@@ -2414,62 +2400,33 @@
       "missing_tvg_id_sample": [],
       "duplicate_tvg_ids": {},
       "groups": {
-        "News": 4,
+        "News": 3,
         "Sports": 1,
-        "Africa": 1,
-        "Culture": 1,
         "Entertainment": 1,
         "International": 1,
-        "Movies": 1,
-        "Music": 1
+        "Movies": 1
       },
       "non_canonical_groups": {},
       "categories": {
         "Sports": 1,
-        "News": 4,
-        "Africa": 1,
-        "Culture": 1,
+        "News": 3,
         "Entertainment": 1,
         "International": 1,
-        "Movies": 1,
-        "Music": 1
+        "Movies": 1
       },
       "out_of_order": 0,
-      "dead_links": [
-        {
-          "name": "ACN TV (1080p)",
-          "url": "https://cdn.acnlive.net/LiveApp/streams/hold_the_line.m3u8",
-          "reason": "deep check: offline (playlist only, empty segment)"
-        },
-        {
-          "name": "CRTV (Cameroon) (1080p)",
-          "url": "https://10gb1.acangroup.org:1929/crtv/crtv_all/playlist.m3u8",
-          "reason": "deep check: offline (empty HLS playlist)"
-        },
-        {
-          "name": "Dream Channel (1080p)",
-          "url": "https://webtv.dreamtv.cm/memfs/e4f1dd84-8a47-4164-add4-d024efd9a1fa.m3u8",
-          "reason": "deep check: offline (HTTP 404)"
-        },
-        {
-          "name": "Play TV (Cameroon) (720p) [Not 24/7]",
-          "url": "http://connectiktv.ddns.net:5000/playtv/@playtv/playlist.m3u8",
-          "reason": "deep check: offline (HTTP 404)"
-        }
-      ],
+      "dead_links": [],
       "epg": {
         "declared_ids": 11,
-        "playlist_ids": 11,
-        "matched_ids": 11,
+        "playlist_ids": 7,
+        "matched_ids": 7,
         "coverage": 1.0,
         "ids_with_programmes": 0,
         "programme_coverage": 0.0,
         "guide_programmes": 0,
         "problem": ""
       },
-      "issues": [
-        "4 published link(s) confirmed dead by the last deep check"
-      ],
+      "issues": [],
       "warnings": [
         "the advertised local guide has no programme entries (upstream listings were unreachable); channel ids are still declared"
       ]

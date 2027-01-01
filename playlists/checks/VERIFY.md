@@ -1,12 +1,12 @@
 # Playlist and guide verification
 
-- **Generated:** 2027-01-01T05:51:24+00:00 UTC
-- **Playlists checked:** 182 (52964 entries)
-- **Playlists with problems:** 1
+- **Generated:** 2027-01-01T06:17:02+00:00 UTC
+- **Playlists checked:** 182 (52958 entries)
+- **Playlists with problems:** 0
 - **Playlists with guide-coverage notes:** 77
-- **Links published that the deep check called dead:** 4
+- **Links published that the deep check called dead:** 0
 - **Category shelf files:** 223 (0 problem(s))
-- **Curated categories (in the published order):** Sports, Sports Backups, Lifestyle, Lifestyle Backups, Fox Channels, CBS, NBC, NBC Sports Channels, Cartoons, Cartoons Backups, PBS, PBS Backups, Game Shows, Game Shows Backups, International, International Backups, News, News Backups, Music, Music Backups, Religious, Religious Backups, Entertainment, Entertainment Backups, Movies, Movies Backups, Kids, Kids Backups, Culture, Culture Backups, Documentary, Documentary Backups, Europe, Europe Backups, Asia, Education, Education Backups, Business, Business Backups, Legislative, Legislative Backups, Africa, A&E Networks, A&E Networks Backups, North America, North America Backups, Series, Series Backups, South America, South America Backups, Classic TV, Family, Canada, Canada Backups, Comedy, Comedy Backups, United States, United States Backups, Backup, Backup Backups, Weather, Andalucía, Australia, Australia Backups, Beachcam, Bonaire, C. Valenciana, Cataluña, DLTV, India, India Backups, Indian Bangla, Int. América, LᴏᴄᴀʟNᴏᴡ: More Cities, NZ, NZ Backups, Online TV, Pakistani, Pakistani Backups, Reality, Reality Backups, Review, Review Backups, Romance, UK, United Kingdom, United Kingdom Backups, Other, Other Backups
+- **Curated categories (in the published order):** Sports, Sports Backups, Lifestyle, Lifestyle Backups, Fox Channels, CBS, NBC, NBC Sports Channels, Cartoons, Cartoons Backups, PBS, PBS Backups, Game Shows, Game Shows Backups, International, International Backups, News, News Backups, Music, Music Backups, Religious, Religious Backups, Entertainment, Entertainment Backups, Movies, Movies Backups, Kids, Kids Backups, Documentary, Documentary Backups, Culture, Culture Backups, Europe, Europe Backups, Asia, Education, Education Backups, Business, Business Backups, Legislative, Legislative Backups, Africa, A&E Networks, A&E Networks Backups, North America, North America Backups, Series, Series Backups, South America, South America Backups, Classic TV, Family, Canada, Canada Backups, Comedy, Comedy Backups, United States, United States Backups, Backup, Backup Backups, Weather, Andalucía, Australia, Australia Backups, Beachcam, Bonaire, C. Valenciana, Cataluña, DLTV, India, India Backups, Indian Bangla, Int. América, LᴏᴄᴀʟNᴏᴡ: More Cities, NZ, NZ Backups, Online TV, Pakistani, Pakistani Backups, Reality, Reality Backups, Review, Review Backups, Romance, UK, United Kingdom, United Kingdom Backups, Other, Other Backups
 - **Maximum guides a header may advertise:** 2
 
 ## Playlists
@@ -15,7 +15,7 @@
 |---|---:|---|---:|---:|---:|---:|---:|---:|
 | `playlists/PremiumTV.m3u` | 23414 | Sports, Lifestyle, Fox Channels, CBS, NBC, NBC Sports Channels, Cartoons, PBS, Game Shows, International, News, Music, Movies, United States, Entertainment, Religious, Documentary, Canada, Kids, Europe, United Kingdom, Australia, Asia, Series, South America, A&E Networks, Beachcam, India, LᴏᴄᴀʟNᴏᴡ: More Cities, NZ, Education, Culture, Comedy, Legislative, North America, Business, Classic TV, BE, Backup, Andalucía, En Español, Local TV, AE, Au, Family, Africa, Cataluña, NL, FI, Reality, C. Valenciana, Drama, Musicales, UK, Crime, Int. América, Online TV, Aria Web Channels, Weather, Indian Bangla, Nz, Canarias, DLTV, Sci-Fi, Int. Europa, Review, Galicia, IE, Religiosos, C. de Madrid, Infantiles, Int. Otros, Pakistani, CREATORS, Rádios, True Crime, Aria Fast, Cantabria, País Vasco, Season's Greetings, Westerns, 100 ou Mais, Animals & Nature, Castilla-La Mancha, Extremadura, Int. Asia, LU, New, PH, R. de Murcia, Relax, Romance, SG, Spanish Language, Sydney, Bonaire, Brisbane, C. Foral de Navarra, Crime Drama, Educational, Fallback, Generalistas, Global TV, HISTORY + DOCS, Int. África, LᴏᴄᴀʟNᴏᴡ: Action, PT, TH, Other | 0 | 0 | 3 | 0 | 16796/16796 (100.0%) | 3339 (19.9%) |
 | `playlists/AE_Channels.m3u` | 341 | Lifestyle, Game Shows, A&E Networks, Reality, Documentary, United States | 0 | 0 | 3 | 0 | 170/170 (100.0%) | 59 (34.7%) |
-| `playlists/Priority_Channels.m3u` | 22 | Sports, Cartoons, Kids, Entertainment, International | 0 | 0 | 3 | 0 | 12/12 (100.0%) | 8 (66.7%) |
+| `playlists/Priority_Channels.m3u` | 20 | Sports, Cartoons, Kids, Entertainment, International, Other | 0 | 0 | 3 | 0 | 9/15 (60.0%) | 6 (40.0%) |
 | `playlists/countries/Afghanistan.m3u` | 8 | International, Education, Movies, Music, Religious | 0 | 0 | 1 | 0 | 8/8 (100.0%) | 0 (0.0%) |
 | `playlists/countries/Albania.m3u` | 24 | International, News, Movies, Music | 0 | 0 | 1 | 0 | 23/23 (100.0%) | 3 (13.0%) |
 | `playlists/countries/Algeria.m3u` | 4 | Africa, Kids, News, Religious | 0 | 0 | 1 | 0 | 4/4 (100.0%) | 0 (0.0%) |
@@ -45,7 +45,7 @@
 | `playlists/countries/Burkina_Faso.m3u` | 3 | Culture, International, News | 0 | 0 | 1 | 0 | 3/3 (100.0%) | 0 (0.0%) |
 | `playlists/countries/Burundi.m3u` | 2 | Entertainment, International | 0 | 0 | 1 | 0 | 2/2 (100.0%) | 0 (0.0%) |
 | `playlists/countries/Cambodia.m3u` | 18 | International, Education, Asia, Entertainment, News, Religious | 0 | 0 | 1 | 0 | 17/17 (100.0%) | 1 (5.9%) |
-| `playlists/countries/Cameroon.m3u` | 11 | Sports, News, Africa, Culture, Entertainment, International, Movies, Music | 0 | 0 | 1 | 4 | 11/11 (100.0%) | 0 (0.0%) |
+| `playlists/countries/Cameroon.m3u` | 7 | Sports, News, Entertainment, International, Movies | 0 | 0 | 1 | 0 | 7/7 (100.0%) | 0 (0.0%) |
 | `playlists/countries/Canada.m3u` | 930 | Sports, Lifestyle, NBC, Cartoons, PBS, Game Shows, Canada, Music, Documentary, Movies, News, Religious, Entertainment, Culture, A&E Networks, International, Kids, Business, Education, Series, Legislative, Weather, Other, Crime | 0 | 0 | 1 | 0 | 606/606 (100.0%) | 97 (16.0%) |
 | `playlists/countries/Cape_Verde.m3u` | 1 | Music | 0 | 0 | 1 | 0 | 1/1 (100.0%) | 0 (0.0%) |
 | `playlists/countries/Caribbean_Netherlands.m3u` | 4 | Bonaire, Culture, Music | 0 | 0 | 1 | 0 | 4/4 (100.0%) | 0 (0.0%) |
@@ -198,14 +198,7 @@
 
 ## Problems
 
-### `playlists/countries/Cameroon.m3u`
-
-- 4 published link(s) confirmed dead by the last deep check
-  - dead: ACN TV (1080p) — deep check: offline (playlist only, empty segment)
-  - dead: CRTV (Cameroon) (1080p) — deep check: offline (empty HLS playlist)
-  - dead: Dream Channel (1080p) — deep check: offline (HTTP 404)
-  - dead: Play TV (Cameroon) (720p) [Not 24/7] — deep check: offline (HTTP 404)
-
+None: every playlist is canonical, in order, and free of links the deep check confirmed dead.
 
 ## Category shelf
 
