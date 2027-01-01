@@ -1,12 +1,12 @@
 # Playlists by category
 
 - **Source playlist:** [`playlists/PremiumTV.m3u`](../PremiumTV.m3u)
-- **Rebuilt:** 2027-01-01 05:51 UTC
+- **Rebuilt:** 2027-01-01 06:21 UTC
 - **Category order:** Sports -> Lifestyle -> Fox Channels -> CBS -> NBC -> NBC Sports Channels -> Cartoons -> PBS -> Game Shows (each followed by its own Backups group), then the rest by size.
 
 | # | Category | Channels | With guide data | Playlist |
 |---|---|---:|---:|---|
-| 1 | Sports | 763 | 248 | [`Sports.m3u`](Sports.m3u) |
+| 1 | Sports | 763 | 249 | [`Sports.m3u`](Sports.m3u) |
 | 2 | Sports Backups | 402 | 243 | [`Sports_Backups.m3u`](Sports_Backups.m3u) |
 | 3 | Lifestyle | 677 | 210 | [`Lifestyle.m3u`](Lifestyle.m3u) |
 | 4 | Lifestyle Backups | 326 | 199 | [`Lifestyle_Backups.m3u`](Lifestyle_Backups.m3u) |

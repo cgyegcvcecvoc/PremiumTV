@@ -1,16 +1,16 @@
 # Category and guide audit
 
-- **Rebuilt:** 2027-01-01 05:51 UTC (2027-01-01 12:51 AM EST)
+- **Rebuilt:** 2027-01-01 06:21 UTC (2027-01-01 01:21 AM EST)
 - **Channels in the main playlist:** 23414
 - **Channels in the category files:** 23374 (groups smaller than 3 stay in the main playlist only)
-- **With guide data:** 6551 (28.0%)
+- **With guide data:** 6552 (28.0%)
 - **Categories:** 162 groups (66 backup groups)
 
 ## Published category order
 
 | # | Category | Channels | With guide |
 |---|---|---:|---:|
-| 1 | Sports | 763 | 248 |
+| 1 | Sports | 763 | 249 |
 | 2 | Sports Backups | 402 | 243 |
 | 3 | Lifestyle | 677 | 210 |
 | 4 | Lifestyle Backups | 326 | 199 |
@@ -178,13 +178,13 @@
 | Playlist | Channels | Groups | Backups |
 |---|---:|---:|---:|
 | [`PremiumTV.m3u`](../PremiumTV.m3u) | 23414 | 182 | 6325 |
-| [`Priority_Channels.m3u`](../Priority_Channels.m3u) | 22 | 9 | 10 |
+| [`Priority_Channels.m3u`](../Priority_Channels.m3u) | 20 | 9 | 9 |
 
 ## Guide matching
 
 | Match | Channels |
 |---|---:|
-| already declared in the guide | 23436 (100.0%) |
+| already declared in the guide | 23434 (100.0%) |
 
 ## Channels with no schedule yet
 
