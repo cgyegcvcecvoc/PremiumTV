@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generated_utc": "2027-01-02T08:05:47Z",
+  "generated_utc": "2027-01-02T14:53:34Z",
   "source": "playlists/live/USA.m3u",
   "reference": [
     "data/local-markets/us-tv-markets.csv",
@@ -392,27 +392,6 @@
           "chno": "",
           "logo": "https://worldchannel.org/static/images/logo-world-channel.png",
           "url": "https://world.lls.pbs.org/index_720p.m3u8",
-          "backup_urls": []
-        }
-      ]
-    },
-    {
-      "id": "USRAL",
-      "city": "Riverside",
-      "state": "CA",
-      "state_name": "California",
-      "latitude": 33.9507,
-      "longitude": -117.3974,
-      "stations": [
-        {
-          "callsign": "KRCA",
-          "city": "Riverside",
-          "network": "",
-          "name": "KRCA-TV Estrella Los Angeles (720p)",
-          "channel_id": "KRCADT1.us@SD",
-          "chno": "",
-          "logo": "",
-          "url": "https://content.uplynk.com/channel/829a8c85f9e840c6bed963856c231428.m3u8",
           "backup_urls": []
         }
       ]
@@ -865,14 +844,12 @@
           "callsign": "WLTV",
           "city": "Miami",
           "network": "",
-          "name": "Univision WLTV-DT (720p)",
+          "name": "Univision WLTV-DT (Backup 1)",
           "channel_id": "Univision.us@WLTVDT",
           "chno": "",
           "logo": "https://i.imgur.com/Sr3EoK5.png",
-          "url": "http://168.228.44.241:9997/play/a09d/index.m3u8",
-          "backup_urls": [
-            "https://streaming-live-fcdn.api.prd.univisionnow.com/wltv/wltv.isml/hls/wltv.m3u8"
-          ]
+          "url": "https://streaming-live-fcdn.api.prd.univisionnow.com/wltv/wltv.isml/hls/wltv.m3u8",
+          "backup_urls": []
         }
       ]
     },
@@ -3991,7 +3968,6 @@
         "USOAK",
         "USONT",
         "USPSP",
-        "USRAL",
         "USSAC",
         "USSBT",
         "USSAN",
@@ -10624,7 +10600,7 @@
     {
       "prefix": "925",
       "state": "CA",
-      "market": "USRAL",
+      "market": "USSBT",
       "latitude": 33.786,
       "longitude": -117.206
     },
@@ -11190,15 +11166,6 @@
       "stations": 1,
       "latitude": 33.8014,
       "longitude": -116.5292
-    },
-    {
-      "city": "Riverside",
-      "state": "CA",
-      "state_name": "California",
-      "market": "USRAL",
-      "stations": 1,
-      "latitude": 33.9507,
-      "longitude": -117.3974
     },
     {
       "city": "Sacramento",
@@ -12326,6 +12293,6 @@
       "longitude": -87.9529
     }
   ],
-  "market_count": 137,
-  "station_count": 209
+  "market_count": 136,
+  "station_count": 208
 }

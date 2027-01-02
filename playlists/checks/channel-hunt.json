@@ -1,12 +1,12 @@
 {
-  "run_id": "20270102T075322Z-3916",
+  "run_id": "20270102T143516Z-4157",
   "label": "nightly priority channel hunt",
-  "started_utc": "2027-01-02T07:53:22Z",
-  "finished_utc": "2027-01-02T08:05:46Z",
-  "duration_seconds": 743.5,
+  "started_utc": "2027-01-02T14:35:16Z",
+  "finished_utc": "2027-01-02T14:53:32Z",
+  "duration_seconds": 1096.6,
   "output": "playlists/sources/priority-channels.m3u",
   "playlist": "playlists/Priority_Channels.m3u",
-  "published_count": 22,
+  "published_count": 21,
   "github_search": true,
   "targets": [
     {
@@ -18,28 +18,10 @@
         "GitHub code search HTTP 429 for 'Nickelodeon'",
         "GitHub code search HTTP 429 for 'Nickelodeon US'"
       ],
-      "working": 27,
+      "working": 25,
       "dropped_temporary": 0,
       "published": 4,
       "results": [
-        {
-          "name": "Nickelodeon",
-          "url": "http://23.237.104.27:8080/USA_NICKELODEON/index.m3u8",
-          "status": "working",
-          "reason": "hls, segment ok (65536 bytes)",
-          "source": "local:PremiumTV_all.m3u",
-          "segment_ok": true,
-          "elapsed": 0.087
-        },
-        {
-          "name": "Nickelodeon",
-          "url": "http://23.237.104.27:8080/USA_NICKELODEON/tracks-v1a1/mono.m3u8",
-          "status": "working",
-          "reason": "hls, segment ok (65536 bytes)",
-          "source": "local:PremiumTV_all.m3u",
-          "segment_ok": true,
-          "elapsed": 0.089
-        },
         {
           "name": "Nickelodeon en espanol",
           "url": "https://jmp2.uk/plu-5d8d08395f39465da6fb3ec4.m3u8",
@@ -47,16 +29,7 @@
           "reason": "hls, segment ok (65536 bytes)",
           "source": "local:PremiumTV_all.m3u",
           "segment_ok": true,
-          "elapsed": 0.814
-        },
-        {
-          "name": "Nickelodeon Classico (720p)",
-          "url": "https://jmp2.uk/plu-6824ce10c5d53e1351ceb8d1.m3u8",
-          "status": "working",
-          "reason": "hls, segment ok (65536 bytes)",
-          "source": "local:PremiumTV_all.m3u",
-          "segment_ok": true,
-          "elapsed": 0.824
+          "elapsed": 0.171
         },
         {
           "name": "Nickelodeon Clasico (720p)",
@@ -65,7 +38,16 @@
           "reason": "hls, segment ok (65536 bytes)",
           "source": "local:PremiumTV_all.m3u",
           "segment_ok": true,
-          "elapsed": 0.853
+          "elapsed": 0.227
+        },
+        {
+          "name": "Nickelodeon Classico (720p)",
+          "url": "https://jmp2.uk/plu-6824ce10c5d53e1351ceb8d1.m3u8",
+          "status": "working",
+          "reason": "hls, segment ok (65536 bytes)",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": true,
+          "elapsed": 0.661
         },
         {
           "name": "Nickelodeon Latin America (1080p)",
@@ -74,7 +56,25 @@
           "reason": "mpeg-ts transport stream",
           "source": "local:PremiumTV_all.m3u",
           "segment_ok": null,
-          "elapsed": 1.586
+          "elapsed": 2.723
+        },
+        {
+          "name": "Nickelodeon",
+          "url": "http://23.237.104.27:8080/USA_NICKELODEON/index.m3u8",
+          "status": "unreachable",
+          "reason": "TimeoutError",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": null,
+          "elapsed": 12.008
+        },
+        {
+          "name": "Nickelodeon",
+          "url": "http://23.237.104.27:8080/USA_NICKELODEON/tracks-v1a1/mono.m3u8",
+          "status": "unreachable",
+          "reason": "TimeoutError",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": null,
+          "elapsed": 12.013
         },
         {
           "name": "Nickelodeon en Espa\u00f1ol",
@@ -83,7 +83,7 @@
           "reason": "hls, segment ok (65536 bytes)",
           "source": "local:PremiumTV_all.m3u",
           "segment_ok": true,
-          "elapsed": 0.114
+          "elapsed": 0.102
         },
         {
           "name": "Nickelodeon (Brazil) (480p)",
@@ -92,7 +92,7 @@
           "reason": "hls, segment ok (65536 bytes)",
           "source": "local:PremiumTV_all.m3u",
           "segment_ok": true,
-          "elapsed": 0.188
+          "elapsed": 0.256
         },
         {
           "name": "Nickelodeon Arabia (1080i)",
@@ -101,16 +101,7 @@
           "reason": "hls, segment ok (65536 bytes)",
           "source": "local:PremiumTV_all.m3u",
           "segment_ok": true,
-          "elapsed": 0.246
-        },
-        {
-          "name": "Nickelodeon (Czech Republic)",
-          "url": "http://88.212.15.50/live/test_nickelodeon_hevc_25p/playlist.m3u8",
-          "status": "working",
-          "reason": "hls, segment ok (65536 bytes)",
-          "source": "local:PremiumTV_all.m3u",
-          "segment_ok": true,
-          "elapsed": 0.257
+          "elapsed": 0.274
         },
         {
           "name": "Nickelodeon (Hungary)",
@@ -119,7 +110,16 @@
           "reason": "hls, segment ok (65536 bytes)",
           "source": "local:PremiumTV_all.m3u",
           "segment_ok": true,
-          "elapsed": 0.26
+          "elapsed": 0.295
+        },
+        {
+          "name": "Nickelodeon (Czech Republic)",
+          "url": "http://88.212.15.50/live/test_nickelodeon_hevc_25p/playlist.m3u8",
+          "status": "working",
+          "reason": "hls, segment ok (65536 bytes)",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": true,
+          "elapsed": 0.298
         },
         {
           "name": "Nickelodeon",
@@ -128,16 +128,7 @@
           "reason": "hls, segment ok (65536 bytes)",
           "source": "local:PremiumTV_all.m3u",
           "segment_ok": true,
-          "elapsed": 0.358
-        },
-        {
-          "name": "Nickelodeon/Comedy Central+1",
-          "url": "https://ma.anixa.tv/clips/stream/nickelodeon/playlist.php",
-          "status": "working",
-          "reason": "hls, segment ok (65536 bytes)",
-          "source": "local:PremiumTV_all.m3u",
-          "segment_ok": true,
-          "elapsed": 0.779
+          "elapsed": 0.377
         },
         {
           "name": "Nickelodeon Classics (720p)",
@@ -146,7 +137,16 @@
           "reason": "hls, segment ok (65536 bytes)",
           "source": "local:PremiumTV_all.m3u",
           "segment_ok": true,
-          "elapsed": 0.807
+          "elapsed": 0.649
+        },
+        {
+          "name": "Nickelodeon/Comedy Central+1",
+          "url": "https://ma.anixa.tv/clips/stream/nickelodeon/playlist.php",
+          "status": "working",
+          "reason": "hls, segment ok (65536 bytes)",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": true,
+          "elapsed": 0.854
         },
         {
           "name": "Nickelodeon",
@@ -155,7 +155,7 @@
           "reason": "hls, segment ok (65536 bytes)",
           "source": "local:PremiumTV_all.m3u",
           "segment_ok": true,
-          "elapsed": 1.137
+          "elapsed": 1.164
         },
         {
           "name": "Nickelodeon Junior",
@@ -164,7 +164,7 @@
           "reason": "hls, segment ok (65536 bytes)",
           "source": "local:PremiumTV_all.m3u",
           "segment_ok": true,
-          "elapsed": 1.251
+          "elapsed": 1.212
         },
         {
           "name": "Nickelodeon",
@@ -173,7 +173,7 @@
           "reason": "mpeg-ts transport stream",
           "source": "local:PremiumTV_all.m3u",
           "segment_ok": null,
-          "elapsed": 1.74
+          "elapsed": 2.055
         },
         {
           "name": "Nickelodeon",
@@ -182,7 +182,7 @@
           "reason": "hls, segment ok (65536 bytes)",
           "source": "local:PremiumTV_all.m3u",
           "segment_ok": true,
-          "elapsed": 2.902
+          "elapsed": 3.0
         },
         {
           "name": "Nickelodeon (Bulgaria)",
@@ -191,7 +191,7 @@
           "reason": "mpeg-ts transport stream",
           "source": "local:PremiumTV_all.m3u",
           "segment_ok": null,
-          "elapsed": 2.932
+          "elapsed": 3.493
         },
         {
           "name": "Nickelodeon",
@@ -200,7 +200,7 @@
           "reason": "mpeg-ts transport stream",
           "source": "local:PremiumTV_all.m3u",
           "segment_ok": null,
-          "elapsed": 9.176
+          "elapsed": 9.007
         },
         {
           "name": "Nickelodeon",
@@ -218,25 +218,7 @@
           "reason": "HTTP 403 (auth or geo-block)",
           "source": "local:PremiumTV_all.m3u",
           "segment_ok": null,
-          "elapsed": 0.232
-        },
-        {
-          "name": "Nickelodeon",
-          "url": "http://str2.iptvhd.ru:8080/Nickelodeon/index.m3u8",
-          "status": "blocked",
-          "reason": "HTTP 403 (auth or geo-block)",
-          "source": "local:PremiumTV_all.m3u",
-          "segment_ok": null,
-          "elapsed": 0.495
-        },
-        {
-          "name": "Nickelodeon (Israel)",
-          "url": "http://bethoven.af-stream.com:8080/s/jus4m2r6/yes-nickelodeon-il/video.m3u8",
-          "status": "offline",
-          "reason": "HTTP 404",
-          "source": "local:PremiumTV_all.m3u",
-          "segment_ok": null,
-          "elapsed": 0.608
+          "elapsed": 0.273
         },
         {
           "name": "Nickelodeon (Australia) [Geo-blocked]",
@@ -245,29 +227,29 @@
           "reason": "HTTP 403 (auth or geo-block)",
           "source": "local:PremiumTV_all.m3u",
           "segment_ok": null,
-          "elapsed": 0.767
-        },
-        {
-          "name": "Nickelodeon (Croatia) (720p)",
-          "url": "http://5.175.174.49:1234/stream/maxtvhr/nickelodeonhr/master.m3u8",
-          "status": "unreachable",
-          "reason": "TimeoutError",
-          "source": "local:PremiumTV_all.m3u",
-          "segment_ok": null,
-          "elapsed": 12.001
+          "elapsed": 0.44
         },
         {
           "name": "Nickelodeon",
-          "url": "http://93.154.131.8:9981/stream/channelid/2070322503?profile=pass",
-          "status": "unreachable",
-          "reason": "TimeoutError",
+          "url": "http://str2.iptvhd.ru:8080/Nickelodeon/index.m3u8",
+          "status": "blocked",
+          "reason": "HTTP 403 (auth or geo-block)",
           "source": "local:PremiumTV_all.m3u",
           "segment_ok": null,
-          "elapsed": 12.003
+          "elapsed": 0.443
+        },
+        {
+          "name": "Nickelodeon (Israel)",
+          "url": "http://bethoven.af-stream.com:8080/s/jus4m2r6/yes-nickelodeon-il/video.m3u8",
+          "status": "offline",
+          "reason": "HTTP 404",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": null,
+          "elapsed": 0.719
         },
         {
           "name": "Nickelodeon",
-          "url": "http://209.61.12.77:9000/play/a09a/index.m3u8",
+          "url": "http://77.76.8.12:82/nickelodeon/mpegts",
           "status": "unreachable",
           "reason": "TimeoutError",
           "source": "local:PremiumTV_all.m3u",
@@ -281,11 +263,29 @@
           "reason": "TimeoutError",
           "source": "local:PremiumTV_all.m3u",
           "segment_ok": null,
-          "elapsed": 12.009
+          "elapsed": 12.007
+        },
+        {
+          "name": "Nickelodeon (Croatia) (720p)",
+          "url": "http://5.175.174.49:1234/stream/maxtvhr/nickelodeonhr/master.m3u8",
+          "status": "unreachable",
+          "reason": "TimeoutError",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": null,
+          "elapsed": 12.008
+        },
+        {
+          "name": "Nickelodeon Asia Indonesia (720p)",
+          "url": "http://103.165.207.108:8000/play/a00v/index.m3u8",
+          "status": "unreachable",
+          "reason": "TimeoutError",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": null,
+          "elapsed": 12.011
         },
         {
           "name": "Nickelodeon",
-          "url": "http://77.76.8.12:82/nickelodeon/mpegts",
+          "url": "http://93.154.131.8:9981/stream/channelid/2070322503?profile=pass",
           "status": "unreachable",
           "reason": "TimeoutError",
           "source": "local:PremiumTV_all.m3u",
@@ -302,22 +302,13 @@
           "elapsed": 12.013
         },
         {
-          "name": "Nickelodeon Asia Indonesia (720p)",
-          "url": "http://103.165.207.108:8000/play/a00v/index.m3u8",
+          "name": "Nickelodeon",
+          "url": "http://209.61.12.77:9000/play/a09a/index.m3u8",
           "status": "unreachable",
           "reason": "TimeoutError",
           "source": "local:PremiumTV_all.m3u",
           "segment_ok": null,
           "elapsed": 12.013
-        },
-        {
-          "name": "Nickelodeon en espa\u00f1ol",
-          "url": "https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5d8d08395f39465da6fb3ec4/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=33.6200&deviceLon=-112.0000&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0",
-          "status": "working",
-          "reason": "hls, segment ok (65536 bytes)",
-          "source": "local:PremiumTV_all.m3u",
-          "segment_ok": true,
-          "elapsed": 0.085
         },
         {
           "name": "Nickelodeon Pluto TV",
@@ -326,25 +317,16 @@
           "reason": "hls, segment ok (65536 bytes)",
           "source": "local:PremiumTV_all.m3u",
           "segment_ok": true,
-          "elapsed": 0.122
+          "elapsed": 0.086
         },
         {
-          "name": "Nickelodeon iCarly",
-          "url": "https://jmp2.uk/stvp-MXBA4900085M5",
+          "name": "Nickelodeon en espa\u00f1ol",
+          "url": "https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5d8d08395f39465da6fb3ec4/master.m3u8?advertisingId=&architecture=&buildVersion=&clientTime=&deviceDNT=0&deviceId=unknown&deviceLat=33.6200&deviceLon=-112.0000&includeExtendedEvents=false&marketingRegion=US&sid=&userId=&appName=web&appVersion=8.0.0&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=126.0.0",
           "status": "working",
           "reason": "hls, segment ok (65536 bytes)",
           "source": "local:PremiumTV_all.m3u",
           "segment_ok": true,
-          "elapsed": 0.797
-        },
-        {
-          "name": "Nickelodeon Toons",
-          "url": "https://jmp2.uk/stvp-CHAJ700003CV",
-          "status": "working",
-          "reason": "hls, segment ok (65536 bytes)",
-          "source": "local:PremiumTV_all.m3u",
-          "segment_ok": true,
-          "elapsed": 0.827
+          "elapsed": 0.116
         },
         {
           "name": "Nickelodeon iCarly",
@@ -353,7 +335,25 @@
           "reason": "hls, segment ok (65536 bytes)",
           "source": "local:PremiumTV_all.m3u",
           "segment_ok": true,
-          "elapsed": 0.836
+          "elapsed": 0.371
+        },
+        {
+          "name": "Nickelodeon Toons",
+          "url": "https://jmp2.uk/stvp-CHAJ700003CV",
+          "status": "working",
+          "reason": "hls, segment ok (65536 bytes)",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": true,
+          "elapsed": 0.603
+        },
+        {
+          "name": "Nickelodeon iCarly",
+          "url": "https://jmp2.uk/stvp-MXBA4900085M5",
+          "status": "working",
+          "reason": "hls, segment ok (65536 bytes)",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": true,
+          "elapsed": 0.634
         },
         {
           "name": "Nickelodeon Toons",
@@ -362,7 +362,7 @@
           "reason": "hls, segment ok (65536 bytes)",
           "source": "local:PremiumTV_all.m3u",
           "segment_ok": true,
-          "elapsed": 0.85
+          "elapsed": 0.639
         },
         {
           "name": "Nickelodeon Toons",
@@ -371,7 +371,7 @@
           "reason": "hls, segment ok (65536 bytes)",
           "source": "local:PremiumTV_all.m3u",
           "segment_ok": true,
-          "elapsed": 0.851
+          "elapsed": 0.837
         },
         {
           "name": "3+ Family/Nickelodeon Schweiz",
@@ -380,17 +380,18 @@
           "reason": "TimeoutError",
           "source": "local:PremiumTV_all.m3u",
           "segment_ok": null,
-          "elapsed": 12.087
+          "elapsed": 12.184
         }
       ]
     },
     {
       "name": "NickToons",
       "country": "us",
-      "candidates": 35,
+      "candidates": 21,
       "notes": [
         "tubi-live: GET https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/tubi_all.m3u failed: HTTP Error 404: Not Found",
-        "GitHub code search HTTP 429 for 'NickToons'"
+        "GitHub code search HTTP 429 for 'NickToons'",
+        "GitHub code search HTTP 429 for 'NickToons US'"
       ],
       "working": 12,
       "dropped_temporary": 0,
@@ -403,16 +404,7 @@
           "reason": "hls, segment ok (65536 bytes)",
           "source": "local:PremiumTV_all.m3u",
           "segment_ok": true,
-          "elapsed": 0.437
-        },
-        {
-          "name": "Nicktoons",
-          "url": "https://cms.futuretvnow.com:443/play/K4y7mzMKrJUPeBwo2h98L3D2n8-azk2iEDUaXkaK18I/ts",
-          "status": "working",
-          "reason": "mpeg-ts transport stream",
-          "source": "local:PremiumTV_all.m3u",
-          "segment_ok": null,
-          "elapsed": 0.477
+          "elapsed": 0.491
         },
         {
           "name": "Nicktoons (United States) CA",
@@ -421,88 +413,16 @@
           "reason": "hls, segment ok (65536 bytes)",
           "source": "local:PremiumTV_all.m3u",
           "segment_ok": true,
-          "elapsed": 0.797
+          "elapsed": 0.615
         },
         {
-          "name": "Nicktoons US",
-          "url": "https://maldivesn.net/hilaytv/nicktoons",
-          "status": "offline",
-          "reason": "dns lookup failed",
-          "source": "github:rehendi/unservtv/MonochromeTV.m3u",
+          "name": "Nicktoons",
+          "url": "https://cms.futuretvnow.com:443/play/K4y7mzMKrJUPeBwo2h98L3D2n8-azk2iEDUaXkaK18I/ts",
+          "status": "working",
+          "reason": "mpeg-ts transport stream",
+          "source": "local:PremiumTV_all.m3u",
           "segment_ok": null,
-          "elapsed": 0.061
-        },
-        {
-          "name": "Nicktoons USA",
-          "url": "https://fl1.moveonjoy.com/NICKTOONS/index.m3u8",
-          "status": "offline",
-          "reason": "connection refused",
-          "source": "github:gtvservices5/IPTV-LIVE/IPTV/PrimeVision.m3u",
-          "segment_ok": null,
-          "elapsed": 0.11
-        },
-        {
-          "name": "Nicktoons US",
-          "url": "https://tv4.live/api/stream/robert.goldsby50@gmail.com/629662/livetv.epg/nicktoons.east.us.m3u8?checkedby:iptvcat.com",
-          "status": "unreachable",
-          "reason": "RemoteDisconnected",
-          "source": "github:niltim10/Niltimtv/Niltim.m3u",
-          "segment_ok": null,
-          "elapsed": 0.161
-        },
-        {
-          "name": "NickToons US",
-          "url": "http://45.12.1.14:80/e7b6Fxb81/iROrzG21/27457",
-          "status": "offline",
-          "reason": "connection refused",
-          "source": "github:mu51c/m3u/us3.m3u",
-          "segment_ok": null,
-          "elapsed": 0.176
-        },
-        {
-          "name": "NickToons US",
-          "url": "http://clientportal.link:80/6yjrsES6RO/iRWHJn390/27457",
-          "status": "unreachable",
-          "reason": "HTTP 514",
-          "source": "github:eklins/FDTV/zz/IPTV20230304 World-6yjrsES6RO.m3u",
-          "segment_ok": null,
-          "elapsed": 0.271
-        },
-        {
-          "name": "Nicktoons US",
-          "url": "https://tvnow.best/api/stream/ilovetdjakes@icloud.com/647cb6/livetv.epg/nicktoons.east.us.m3u8",
-          "status": "offline",
-          "reason": "dns lookup failed",
-          "source": "github:xerox-xcom/xcomstaticwebpoc/src/basics.m3u",
-          "segment_ok": null,
-          "elapsed": 0.28
-        },
-        {
-          "name": "NickToons US",
-          "url": "http://clientportal.link:80/0K8G7KduNVxY44/msip9o4fdVvr91/27457",
-          "status": "unreachable",
-          "reason": "HTTP 514",
-          "source": "github:aoestudios57/aoestudios57.github.io/aoe-tv/CONTENT/mix/files/UK USA Canada TV.m3u",
-          "segment_ok": null,
-          "elapsed": 0.298
-        },
-        {
-          "name": "Nicktoons USA",
-          "url": "https://sxcce.dpdns.org/live/31947.m3u8",
-          "status": "unreachable",
-          "reason": "HTTP 503",
-          "source": "github:gtvservices5/IPTV-LIVE/PrimeVision.m3u",
-          "segment_ok": null,
-          "elapsed": 0.573
-        },
-        {
-          "name": "NICKTOONS US",
-          "url": "http://tply.000webhostapp.com/pkin.php?id=14440",
-          "status": "offline",
-          "reason": "dns lookup failed",
-          "source": "github:Sonuiptvnew/Sonuiptvnew/fullyfree.m3u",
-          "segment_ok": null,
-          "elapsed": 7.191
+          "elapsed": 0.68
         },
         {
           "name": "Nicktoons (720p)",
@@ -511,7 +431,7 @@
           "reason": "hls, segment ok (65536 bytes)",
           "source": "local:PremiumTV_all.m3u",
           "segment_ok": true,
-          "elapsed": 0.115
+          "elapsed": 0.093
         },
         {
           "name": "Nicktoons Arabia (1080i)",
@@ -520,7 +440,7 @@
           "reason": "hls, segment ok (65536 bytes)",
           "source": "local:PremiumTV_all.m3u",
           "segment_ok": true,
-          "elapsed": 0.233
+          "elapsed": 0.276
         },
         {
           "name": "Nicktoons (Hungary)",
@@ -529,7 +449,7 @@
           "reason": "hls, segment ok (65536 bytes)",
           "source": "local:PremiumTV_all.m3u",
           "segment_ok": true,
-          "elapsed": 0.264
+          "elapsed": 0.287
         },
         {
           "name": "Nicktoons (Czech Republic)",
@@ -538,7 +458,7 @@
           "reason": "hls, segment ok (65536 bytes)",
           "source": "local:PremiumTV_all.m3u",
           "segment_ok": true,
-          "elapsed": 0.274
+          "elapsed": 0.307
         },
         {
           "name": "NickToons [Geo-blocked]",
@@ -547,7 +467,7 @@
           "reason": "hls, segment ok (65536 bytes)",
           "source": "local:PremiumTV_all.m3u",
           "segment_ok": true,
-          "elapsed": 0.743
+          "elapsed": 0.572
         },
         {
           "name": "NickToons 90s [Geo-blocked]",
@@ -556,7 +476,7 @@
           "reason": "hls, segment ok (65536 bytes)",
           "source": "local:PremiumTV_all.m3u",
           "segment_ok": true,
-          "elapsed": 0.745
+          "elapsed": 0.698
         },
         {
           "name": "Nicktoons",
@@ -565,7 +485,7 @@
           "reason": "hls, segment ok (65536 bytes)",
           "source": "local:PremiumTV_all.m3u",
           "segment_ok": true,
-          "elapsed": 0.961
+          "elapsed": 0.969
         },
         {
           "name": "Nicktoons/NickAlvinnn/NickSpongeBob",
@@ -574,16 +494,7 @@
           "reason": "hls, segment ok (65536 bytes)",
           "source": "local:PremiumTV_all.m3u",
           "segment_ok": true,
-          "elapsed": 9.944
-        },
-        {
-          "name": "Nicktoons UK",
-          "url": "https://a1xs.vip/100054",
-          "status": "offline",
-          "reason": "dns lookup failed",
-          "source": "github:gtvservices5/IPTV-LIVE/IPTV/PrimeVision.m3u",
-          "segment_ok": null,
-          "elapsed": 0.037
+          "elapsed": 2.365
         },
         {
           "name": "Nicktoons",
@@ -592,7 +503,7 @@
           "reason": "dns lookup failed",
           "source": "local:PremiumTV_all.m3u",
           "segment_ok": null,
-          "elapsed": 0.062
+          "elapsed": 0.017
         },
         {
           "name": "Nicktoons (Germany)",
@@ -601,7 +512,7 @@
           "reason": "HTTP 403 (auth or geo-block)",
           "source": "local:PremiumTV_all.m3u",
           "segment_ok": null,
-          "elapsed": 0.251
+          "elapsed": 0.282
         },
         {
           "name": "Nicktoons (Romania) (576p)",
@@ -610,7 +521,7 @@
           "reason": "HTTP 404",
           "source": "local:PremiumTV_all.m3u",
           "segment_ok": null,
-          "elapsed": 0.371
+          "elapsed": 0.43
         },
         {
           "name": "Nicktoons",
@@ -619,20 +530,20 @@
           "reason": "HTTP 404",
           "source": "local:PremiumTV_all.m3u",
           "segment_ok": null,
-          "elapsed": 0.81
+          "elapsed": 0.726
         },
         {
-          "name": "NICKTOONS",
-          "url": "http://tply.000webhostapp.com/pkin.php?id=6064",
-          "status": "offline",
-          "reason": "dns lookup failed",
-          "source": "github:Sonuiptvnew/Sonuiptvnew/fullyfree.m3u",
+          "name": "Nicktoons Adria (528p)",
+          "url": "http://5.175.174.49:1234/stream/maxtvhr/nicktoonshr-1/master.m3u8",
+          "status": "unreachable",
+          "reason": "TimeoutError",
+          "source": "local:PremiumTV_all.m3u",
           "segment_ok": null,
-          "elapsed": 7.213
+          "elapsed": 12.003
         },
         {
-          "name": "Nicktoons",
-          "url": "http://93.154.131.8:9981/stream/channelid/1152810204?profile=pass",
+          "name": "Nicktoons (Poland) (576i) \u24c8",
+          "url": "http://92.114.85.87:8013/play/a008/index.m3u8",
           "status": "unreachable",
           "reason": "TimeoutError",
           "source": "local:PremiumTV_all.m3u",
@@ -646,11 +557,11 @@
           "reason": "TimeoutError",
           "source": "local:PremiumTV_all.m3u",
           "segment_ok": null,
-          "elapsed": 12.009
+          "elapsed": 12.013
         },
         {
-          "name": "Nicktoons Adria (528p)",
-          "url": "http://5.175.174.49:1234/stream/maxtvhr/nicktoonshr-1/master.m3u8",
+          "name": "Nicktoons",
+          "url": "http://93.154.131.8:9981/stream/channelid/1152810204?profile=pass",
           "status": "unreachable",
           "reason": "TimeoutError",
           "source": "local:PremiumTV_all.m3u",
@@ -667,58 +578,23 @@
           "elapsed": 12.013
         },
         {
-          "name": "Nicktoons (Poland) (576i) \u24c8",
-          "url": "http://92.114.85.87:8013/play/a008/index.m3u8",
-          "status": "unreachable",
-          "reason": "TimeoutError",
-          "source": "local:PremiumTV_all.m3u",
-          "segment_ok": null,
-          "elapsed": 12.013
-        },
-        {
           "name": "NickToons Pluto TV HD (\u05e0\u05d9\u05e7\u05d8\u05d5\u05e0\u05e1)",
           "url": "https://jmp2.uk/plu-645951c0e94c38000802d2cb.m3u8",
           "status": "working",
           "reason": "hls, segment ok (65536 bytes)",
           "source": "local:israel-tv-plus.m3u",
           "segment_ok": true,
-          "elapsed": 0.815
-        },
-        {
-          "name": "NickToons RO",
-          "url": "http://clientportal.link:80/6yjrsES6RO/iRWHJn390/32823",
-          "status": "unreachable",
-          "reason": "HTTP 514",
-          "source": "github:eklins/FDTV/zz/IPTV20230304 World-6yjrsES6RO.m3u",
-          "segment_ok": null,
-          "elapsed": 0.278
-        },
-        {
-          "name": "NickToons UK",
-          "url": "http://clientportal.link:80/6yjrsES6RO/iRWHJn390/14824",
-          "status": "unreachable",
-          "reason": "HTTP 514",
-          "source": "github:eklins/FDTV/zz/IPTV20230304 World-6yjrsES6RO.m3u",
-          "segment_ok": null,
-          "elapsed": 0.281
-        },
-        {
-          "name": "NickToons UK",
-          "url": "http://clientportal.link:80/0K8G7KduNVxY44/msip9o4fdVvr91/14824",
-          "status": "unreachable",
-          "reason": "HTTP 514",
-          "source": "github:aoestudios57/aoestudios57.github.io/aoe-tv/CONTENT/mix/files/UK USA Canada TV.m3u",
-          "segment_ok": null,
-          "elapsed": 0.293
+          "elapsed": 0.234
         }
       ]
     },
     {
       "name": "MeTV",
       "country": "us",
-      "candidates": 14,
+      "candidates": 6,
       "notes": [
         "tubi-live: GET https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/tubi_all.m3u failed: HTTP Error 404: Not Found",
+        "GitHub code search HTTP 429 for 'MeTV'",
         "GitHub code search HTTP 429 for 'MeTV US'"
       ],
       "working": 4,
@@ -732,7 +608,7 @@
           "reason": "hls, segment ok (65536 bytes)",
           "source": "local:PremiumTV_all.m3u",
           "segment_ok": true,
-          "elapsed": 0.164
+          "elapsed": 0.166
         },
         {
           "name": "MeTV+",
@@ -741,7 +617,7 @@
           "reason": "hls, segment ok (65536 bytes)",
           "source": "local:PremiumTV_all.m3u",
           "segment_ok": true,
-          "elapsed": 0.288
+          "elapsed": 6.373
         },
         {
           "name": "MeTV",
@@ -750,7 +626,7 @@
           "reason": "HTTP 403 (auth or geo-block)",
           "source": "local:PremiumTV_all.m3u",
           "segment_ok": null,
-          "elapsed": 0.177
+          "elapsed": 0.256
         },
         {
           "name": "ME TV",
@@ -759,7 +635,7 @@
           "reason": "hls, segment ok (65536 bytes)",
           "source": "local:PremiumTV_all.m3u",
           "segment_ok": true,
-          "elapsed": 1.224
+          "elapsed": 0.935
         },
         {
           "name": "ME TV",
@@ -768,34 +644,7 @@
           "reason": "hls, segment ok (65536 bytes)",
           "source": "local:PremiumTV_all.m3u",
           "segment_ok": true,
-          "elapsed": 1.92
-        },
-        {
-          "name": "MeTV Wjlp New Jerseynew York HD",
-          "url": "https://tvpass.org/live/metv-wjlp-new-jerseynew-york/hd",
-          "status": "offline",
-          "reason": "dns lookup failed",
-          "source": "github:Sunstar16/MagisTV-AS-A-m3u-PLAYLIST/playlist.m3u",
-          "segment_ok": null,
-          "elapsed": 0.062
-        },
-        {
-          "name": "MeTV Wjlp New Jerseynew York SD",
-          "url": "https://tvpass.org/live/metv-wjlp-new-jerseynew-york/sd",
-          "status": "offline",
-          "reason": "dns lookup failed",
-          "source": "github:Sunstar16/MagisTV-AS-A-m3u-PLAYLIST/playlist.m3u",
-          "segment_ok": null,
-          "elapsed": 0.068
-        },
-        {
-          "name": "MeTV",
-          "url": "https://fl3.moveonjoy.com/ME_TV/index.m3u8",
-          "status": "offline",
-          "reason": "dns lookup failed",
-          "source": "github:Romaxa55/world_ip_tv/output/us-gu.m3u",
-          "segment_ok": null,
-          "elapsed": 0.071
+          "elapsed": 1.114
         },
         {
           "name": "Me TV",
@@ -804,61 +653,18 @@
           "reason": "connection refused",
           "source": "local:PremiumTV_all.m3u",
           "segment_ok": null,
-          "elapsed": 0.242
-        },
-        {
-          "name": "MeTV",
-          "url": "http://192.168.0.37:50960/channels/5212.m3u8",
-          "status": "unreachable",
-          "reason": "TimeoutError",
-          "source": "github:jromero88/iptv/ottplayer.m3u",
-          "segment_ok": null,
-          "elapsed": 12.013
-        },
-        {
-          "name": "MeTV",
-          "url": "https://api.locastnet.org/api/watch/stream/1221/34/-118/?token=eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkdWRlc2VrLnBldGVyQGdtYWlsLmNvbSIsInJvbGUiOjEsImV4cCI6MTU4OTEyNjI3OH0.UmdOQBwiO5JjceZ-WpWKYXZy2v6aooUi1808NTolbIo&fbclid=IwAR3EW3T_ZSm_BwKxzpTSlethc322oxJ_Z5JYgPOkD4SSB08yvxqmsbM_zTU",
-          "status": "offline",
-          "reason": "dns lookup failed",
-          "source": "github:jromero88/iptv/channels/us.m3u",
-          "segment_ok": null,
-          "elapsed": 0.061
-        },
-        {
-          "name": "MeTV HD",
-          "url": "http://192.168.0.37:50960/channels/4086.ts",
-          "status": "unreachable",
-          "reason": "TimeoutError",
-          "source": "github:jromero88/iptv/canales.m3u",
-          "segment_ok": null,
-          "elapsed": 12.001
-        },
-        {
-          "name": "MeTV SD",
-          "url": "http://192.168.0.37:50960/channels/3855.ts",
-          "status": "unreachable",
-          "reason": "TimeoutError",
-          "source": "github:jromero88/iptv/canales.m3u",
-          "segment_ok": null,
-          "elapsed": 12.007
-        },
-        {
-          "name": "MeTV Network HD East",
-          "url": "http://{{ .IPADDRESS }}/play/tuner/108972",
-          "status": "invalid",
-          "reason": "empty or malformed URL",
-          "source": "github:sullrich/ah4c/m3u/spectrum.m3u",
-          "segment_ok": null,
-          "elapsed": 0.0
+          "elapsed": 0.224
         }
       ]
     },
     {
       "name": "MeTV Toons",
       "country": "us",
-      "candidates": 7,
+      "candidates": 3,
       "notes": [
-        "tubi-live: GET https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/tubi_all.m3u failed: HTTP Error 404: Not Found"
+        "tubi-live: GET https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/tubi_all.m3u failed: HTTP Error 404: Not Found",
+        "GitHub code search HTTP 429 for 'MeTV Toons'",
+        "GitHub code search HTTP 429 for 'MeTVToons'"
       ],
       "working": 3,
       "dropped_temporary": 0,
@@ -871,7 +677,7 @@
           "reason": "hls, segment ok (65536 bytes)",
           "source": "local:PremiumTV_all.m3u",
           "segment_ok": true,
-          "elapsed": 0.169
+          "elapsed": 0.081
         },
         {
           "name": "METV TOONS",
@@ -880,25 +686,7 @@
           "reason": "dash manifest",
           "source": "local:PremiumTV_all.m3u",
           "segment_ok": null,
-          "elapsed": 0.214
-        },
-        {
-          "name": "MeTV Toons",
-          "url": "https://live.realms.pub/live/01aec3bf-b9bb-4c3f-93e8-fc76542016f4/index.m3u8",
-          "status": "offline",
-          "reason": "HTTP 404",
-          "source": "github:InsolenceWillow/insolencetvgo/insolencetvgo.m3u",
-          "segment_ok": null,
-          "elapsed": 0.461
-        },
-        {
-          "name": "MeTV Toons (720p)",
-          "url": "http://206.212.244.63/112/index.m3u8",
-          "status": "unreachable",
-          "reason": "TimeoutError",
-          "source": "github:shovo127/IPTV-By-Shovo/streams/us.m3u",
-          "segment_ok": null,
-          "elapsed": 12.013
+          "elapsed": 0.202
         },
         {
           "name": "MeTV Toons",
@@ -907,34 +695,18 @@
           "reason": "hls, segment ok (65536 bytes)",
           "source": "local:PremiumTV_all.m3u",
           "segment_ok": true,
-          "elapsed": 0.134
-        },
-        {
-          "name": "MeTV Toons (WJLP2) New Jersey SD",
-          "url": "https://tvpass.org/live/metv-toons/sd",
-          "status": "offline",
-          "reason": "dns lookup failed",
-          "source": "github:judy-gotv/iptv/TVPass.m3u",
-          "segment_ok": null,
-          "elapsed": 0.023
-        },
-        {
-          "name": "MeTV Toons (WJLP2) New Jersey HD",
-          "url": "https://tvpass.org/live/metv-toons/hd",
-          "status": "offline",
-          "reason": "dns lookup failed",
-          "source": "github:judy-gotv/iptv/TVPass.m3u",
-          "segment_ok": null,
-          "elapsed": 0.058
+          "elapsed": 0.245
         }
       ]
     },
     {
       "name": "Big Ten Network",
       "country": "us",
-      "candidates": 18,
+      "candidates": 1,
       "notes": [
-        "tubi-live: GET https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/tubi_all.m3u failed: HTTP Error 404: Not Found"
+        "tubi-live: GET https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/tubi_all.m3u failed: HTTP Error 404: Not Found",
+        "GitHub code search HTTP 429 for 'Big Ten Network'",
+        "GitHub code search HTTP 429 for 'Big Ten Network US'"
       ],
       "working": 1,
       "dropped_temporary": 0,
@@ -947,200 +719,40 @@
           "reason": "hls, segment ok (65536 bytes)",
           "source": "local:PremiumTV_all.m3u",
           "segment_ok": true,
-          "elapsed": 0.087
-        },
-        {
-          "name": "Big Ten Network",
-          "url": "https://a1xs.vip/40000047",
-          "status": "offline",
-          "reason": "dns lookup failed",
-          "source": "github:BuddyChewChew/My-Streams/Archive/Backup.m3u",
-          "segment_ok": null,
-          "elapsed": 0.034
-        },
-        {
-          "name": "Big Ten Network",
-          "url": "https://fl7.moveonjoy.com/BIG_TEN_NETWORK/index.m3u8",
-          "status": "offline",
-          "reason": "connection refused",
-          "source": "github:judy-gotv/iptv/Moveonjoy.m3u",
-          "segment_ok": null,
-          "elapsed": 0.084
-        },
-        {
-          "name": "BIG TEN NETWORK",
-          "url": "https://fl1.moveonjoy.com/BIG_TEN_NETWORK/mpegts",
-          "status": "offline",
-          "reason": "connection refused",
-          "source": "github:BuddyChewChew/My-Streams/Archive/Backup.m3u",
-          "segment_ok": null,
-          "elapsed": 0.1
-        },
-        {
-          "name": "Big Ten Network",
-          "url": "http://fl3.moveonjoy.com/BIG_TEN_NETWORK/index.m3u8",
-          "status": "offline",
-          "reason": "dns lookup failed",
-          "source": "github:kilirushi/iptv/us_moveonjoy.m3u",
-          "segment_ok": null,
-          "elapsed": 0.112
-        },
-        {
-          "name": "Big Ten Network US",
-          "url": "http://45.12.1.14:80/e7b6Fxb81/iROrzG21/18182",
-          "status": "offline",
-          "reason": "connection refused",
-          "source": "github:mu51c/m3u/us3.m3u",
-          "segment_ok": null,
-          "elapsed": 0.17
-        },
-        {
-          "name": "Big Ten Network US",
-          "url": "http://clientportal.link:80/0K8G7KduNVxY44/msip9o4fdVvr91/18182",
-          "status": "unreachable",
-          "reason": "HTTP 514",
-          "source": "github:aoestudios57/aoestudios57.github.io/aoe-tv/CONTENT/mix/files/UK USA Canada TV.m3u",
-          "segment_ok": null,
-          "elapsed": 0.298
-        },
-        {
-          "name": "Big Ten Network US",
-          "url": "http://clientportal.link:80/6yjrsES6RO/iRWHJn390/18182",
-          "status": "unreachable",
-          "reason": "HTTP 514",
-          "source": "github:eklins/FDTV/zz/IPTV20230304 World-6yjrsES6RO.m3u",
-          "segment_ok": null,
-          "elapsed": 0.303
-        },
-        {
-          "name": "Big Ten Network US",
-          "url": "https://tvnow.best/api/stream/ilovetdjakes@icloud.com/647cb6/livetv.epg/big.ten.network.us.m3u8",
-          "status": "offline",
-          "reason": "dns lookup failed",
-          "source": "github:xerox-xcom/xcomstaticwebpoc/src/basics.m3u",
-          "segment_ok": null,
-          "elapsed": 0.554
-        },
-        {
-          "name": "BIG TEN NETWORK US",
-          "url": "http://p4.giffy.be:8080/live/Mic Buy Premium IPTV | 2000 channels and 1000 vod | www.iptv4free.comlle/Mic Buy Premium IPTV | 2000 channels and 1000 vod | www.iptv4free.comlle/20950.ts",
-          "status": "invalid",
-          "reason": "empty or malformed URL",
-          "source": "github:raieton/IPTV-Global/USA-IPTV.m3u",
-          "segment_ok": null,
-          "elapsed": 0.0
-        },
-        {
-          "name": "USA: Big Ten Network  Buy Premium IPTV | 2000 channels and 1000 vod | www.iptv4free.com",
-          "url": "http://diamondhttps.dnsfor.me:15800/live/rmmkPwTcwc/Vjzg2RjRR3/12834.ts",
-          "status": "offline",
-          "reason": "connection refused",
-          "source": "github:raieton/IPTV-Global/USA-IPTV.m3u",
-          "segment_ok": null,
-          "elapsed": 0.046
-        },
-        {
-          "name": "BIG TEN NETWORK USA",
-          "url": "http://167.114.102.172:2086/1izlQG5f8n/f4pMyOXYEa/22151",
-          "status": "unreachable",
-          "reason": "TimeoutError",
-          "source": "github:xfcheng0122/hello-world/iptv.m3u",
-          "segment_ok": null,
-          "elapsed": 12.006
-        },
-        {
-          "name": "USA: Big Ten Network  Buy Premium IPTV | 2000 channels and 1000 vod | www.iptv4free.com",
-          "url": "http://cdn01.iptvt Buy Premium IPTV | 2000 channels and 1000 vod | www.iptv4free.combest.net:15000/live/UDi2rctV26/hWmjvOUkzb/20478.ts",
-          "status": "invalid",
-          "reason": "empty or malformed URL",
-          "source": "github:raieton/IPTV-Global/USA-IPTV.m3u",
-          "segment_ok": null,
-          "elapsed": 0.0
-        },
-        {
-          "name": "Big Ten Network SD",
-          "url": "https://tvpass.org/live/BTN/sd",
-          "status": "offline",
-          "reason": "dns lookup failed",
-          "source": "github:judy-gotv/iptv/TVPass.m3u",
-          "segment_ok": null,
-          "elapsed": 0.061
-        },
-        {
-          "name": "Big Ten Network HD",
-          "url": "https://tvpass.org/live/BTN/hd",
-          "status": "offline",
-          "reason": "dns lookup failed",
-          "source": "github:judy-gotv/iptv/TVPass.m3u",
-          "segment_ok": null,
-          "elapsed": 0.066
-        },
-        {
-          "name": "[COLOR black][B]BIG TEN NETWORK (1080)[/B][/COLOR]",
-          "url": "http://reloadednow.com:2086/live/stupid1/stupid1/116.ts",
-          "status": "offline",
-          "reason": "dns lookup failed",
-          "source": "github:raieton/IPTV-Global/USA-IPTV.m3u",
-          "segment_ok": null,
-          "elapsed": 0.066
-        },
-        {
-          "name": "Big Ten Network",
-          "url": "https://iptv.852851.xyz/live/stream-77162e94-6c55-4622-86c8-55d950fff14e/index.m3u8",
-          "status": "offline",
-          "reason": "html page, not a stream",
-          "source": "github:judy-gotv/iptv/ceshi.m3u",
-          "segment_ok": null,
-          "elapsed": 0.803
-        },
-        {
-          "name": "Big Ten Network [COLOR blue]HD[/COLOR]",
-          "url": "http://bigten247.cdnak.bigtenhd.neulion.com/nlds/btn2go/btnnetwork/as/live/btnnetwork_hd_3000.m3u8",
-          "status": "offline",
-          "reason": "dns lookup failed",
-          "source": "github:chwlibre/iptv/list1.m3u",
-          "segment_ok": null,
-          "elapsed": 0.068
+          "elapsed": 0.13
         }
       ]
     },
     {
       "name": "NFL Network",
       "country": "us",
-      "candidates": 38,
+      "candidates": 9,
       "notes": [
-        "tubi-live: GET https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/tubi_all.m3u failed: HTTP Error 404: Not Found"
+        "tubi-live: GET https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/tubi_all.m3u failed: HTTP Error 404: Not Found",
+        "GitHub code search HTTP 429 for 'NFL Network'",
+        "GitHub code search HTTP 429 for 'NFL Network US'"
       ],
-      "working": 7,
+      "working": 5,
       "dropped_temporary": 0,
-      "published": 6,
+      "published": 5,
       "results": [
         {
-          "name": "NFL Network",
-          "url": "http://23.237.104.27:8080/USA_NFL_NETWORK/index.m3u8",
-          "status": "working",
-          "reason": "hls, segment ok (65536 bytes)",
-          "source": "local:PremiumTV_all.m3u",
-          "segment_ok": true,
-          "elapsed": 0.087
-        },
-        {
           "name": "NFL Network (Backup 1)",
-          "url": "http://b3659824.rossteleccom.net/iptv/BCGWTA42BLCZPK/31011/index.m3u8",
-          "status": "working",
-          "reason": "hls, segment ok (65536 bytes)",
-          "source": "local:PremiumTV_all.m3u",
-          "segment_ok": true,
-          "elapsed": 0.436
-        },
-        {
-          "name": "NFL Network (Backup 2)",
           "url": "http://463758a0.ucomist.net/iptv/V4ZVP6G52HVXDE/31011/index.m3u8",
           "status": "working",
           "reason": "hls, segment ok (65536 bytes)",
           "source": "local:PremiumTV_all.m3u",
           "segment_ok": true,
-          "elapsed": 0.467
+          "elapsed": 0.485
+        },
+        {
+          "name": "NFL Network (Backup 2)",
+          "url": "http://b3659824.rossteleccom.net/iptv/BCGWTA42BLCZPK/31011/index.m3u8",
+          "status": "working",
+          "reason": "hls, segment ok (65536 bytes)",
+          "source": "local:PremiumTV_all.m3u",
+          "segment_ok": true,
+          "elapsed": 0.494
         },
         {
           "name": "NFL Network (Backup 3)",
@@ -1149,7 +761,7 @@
           "reason": "hls, segment ok (65536 bytes)",
           "source": "local:PremiumTV_all.m3u",
           "segment_ok": true,
-          "elapsed": 0.526
+          "elapsed": 0.632
         },
         {
           "name": "NFL Network (Backup 4)",
@@ -1158,16 +770,7 @@
           "reason": "hls, segment ok (65536 bytes)",
           "source": "local:PremiumTV_all.m3u",
           "segment_ok": true,
-          "elapsed": 0.611
-        },
-        {
-          "name": "NFL Network US",
-          "url": "http://j.jserv.me:80/live/CodeMonkey/dCheFMNQnF/11154.ts",
-          "status": "offline",
-          "reason": "dns lookup failed",
-          "source": "github:BillOatmanWork/EmbyRefreshLogos/Doc/Emby.m3u",
-          "segment_ok": null,
-          "elapsed": 0.059
+          "elapsed": 0.646
         },
         {
           "name": "NFL Network",
@@ -1176,97 +779,25 @@
           "reason": "HTTP 401 (auth or geo-block)",
           "source": "local:PremiumTV_all.m3u",
           "segment_ok": null,
-          "elapsed": 0.081
-        },
-        {
-          "name": "NFL Network US",
-          "url": "https://tv4.live/api/stream/robert.goldsby50@gmail.com/629662/livetv.epg/nfl.network.us.m3u8",
-          "status": "unreachable",
-          "reason": "RemoteDisconnected",
-          "source": "github:BahyOsama/dinurunn/oo.m3u",
-          "segment_ok": null,
-          "elapsed": 0.17
-        },
-        {
-          "name": "NFL NETWORK",
-          "url": "https://pixelstream-cdn.b-cdn.net/play/pAVJjXWDXadNqa4ml_eoyKC_Xzx6izbNiZpWlFuGfcqb8_OEw9cExJH2XxYQOVzH/158.m3u8",
-          "status": "blocked",
-          "reason": "HTTP 403 (auth or geo-block)",
-          "source": "github:judy-gotv/iptv/Pixelsports.m3u",
-          "segment_ok": null,
-          "elapsed": 0.173
-        },
-        {
-          "name": "NFL Network US",
-          "url": "http://starott.vip:8080/live/HK63Ukja4y36/BXhr8vneDEPs/67640.m3u8",
-          "status": "offline",
-          "reason": "html page, not a stream",
-          "source": "github:myfriendqaz/LiveTVCollector/SpecialLinks/Unknown/Unknown/SpecialLinks5.m3u",
-          "segment_ok": null,
-          "elapsed": 0.25
-        },
-        {
-          "name": "NFL Network US",
-          "url": "http://clientportal.link:80/6yjrsES6RO/iRWHJn390/9077",
-          "status": "unreachable",
-          "reason": "HTTP 514",
-          "source": "github:eklins/FDTV/zz/IPTV20230304 World-6yjrsES6RO.m3u",
-          "segment_ok": null,
-          "elapsed": 0.253
-        },
-        {
-          "name": "NFL NETWORK US",
-          "url": "http://client.nodomain.vip:80/live.ts?channelId=2187&uid=56661&deviceUser=27irenasimic&devicePass=FTvDYXPG38",
-          "status": "blocked",
-          "reason": "HTTP 403 (auth or geo-block)",
-          "source": "github:gambler65/kongresi1908/irena.m3u",
-          "segment_ok": null,
-          "elapsed": 0.442
-        },
-        {
-          "name": "NFL NETWORK US",
-          "url": "http://client.nodomain.vip:80/live.ts?channelId=2187&uid=51265&deviceUser=IvanPiric&devicePass=VZaH9WnFbQ",
-          "status": "blocked",
-          "reason": "HTTP 403 (auth or geo-block)",
-          "source": "github:gambler65/kongresi1908/kafica.m3u",
-          "segment_ok": null,
-          "elapsed": 0.455
-        },
-        {
-          "name": "NFL Network US",
-          "url": "http://starott.vip:8080/HK63Ukja4y36/BXhr8vneDEPs/67640",
-          "status": "offline",
-          "reason": "html page, not a stream",
-          "source": "github:myfriendqaz/LiveTVCollector/SpecialLinks/LOCAL/USA/SpecialLinks.m3u",
-          "segment_ok": null,
-          "elapsed": 0.69
+          "elapsed": 0.123
         },
         {
           "name": "NFL Network",
-          "url": "http://127.0.0.1:18970/stream/nfl-network.ts",
-          "status": "offline",
-          "reason": "connection refused",
-          "source": "github:euzu/tuliprox/plugins/examples/sports-enricher/demo/playlist.m3u",
-          "segment_ok": null,
-          "elapsed": 0.0
-        },
-        {
-          "name": "USA NFL NETWORK 2 Backup NO_1 alliptvlinks.com",
-          "url": "http://cord-cutter.net:8080/k4Svp2/645504/159117?checkedby:alliptvlinks.com",
+          "url": "http://23.237.104.27:8080/USA_NFL_NETWORK/index.m3u8",
           "status": "unreachable",
-          "reason": "HTTP 444",
-          "source": "github:Jovin69PR/jovinpriptv/USA NFL NETWORK 2 Backup NO_1_alliptvlinks_com.m3u",
+          "reason": "TimeoutError",
+          "source": "local:PremiumTV_all.m3u",
           "segment_ok": null,
-          "elapsed": 0.095
+          "elapsed": 12.013
         },
         {
-          "name": "US: NFL Network 1 HD",
-          "url": "http://starott.vip:8080/live/HK63Ukja4y36/BXhr8vneDEPs/135258.m3u8",
-          "status": "offline",
-          "reason": "html page, not a stream",
-          "source": "github:myfriendqaz/LiveTVCollector/SpecialLinks/Unknown/Unknown/SpecialLinks5.m3u",
-          "segment_ok": null,
-          "elapsed": 0.241
+          "name": "NFL Network (Backup 5)",
+          "url": "http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/NYATPQRGKEU6YS4EESFD97EW/6424/index.m3u8",
+          "status": "working",
+          "reason": "hls, segment ok (65536 bytes)",
+          "source": "local:priority-channels.m3u",
+          "segment_ok": true,
+          "elapsed": 0.628
         },
         {
           "name": "[NFL] NFL Network (iSTRMEAST)",
@@ -1275,106 +806,7 @@
           "reason": "HTTP 404",
           "source": "local:doms9-events.m3u",
           "segment_ok": null,
-          "elapsed": 0.49
-        },
-        {
-          "name": "NFL Network HD US",
-          "url": "http://starott.vip:8080/HK63Ukja4y36/BXhr8vneDEPs/67639",
-          "status": "offline",
-          "reason": "html page, not a stream",
-          "source": "github:myfriendqaz/LiveTVCollector/SpecialLinks/LOCAL/USA/SpecialLinks.m3u",
-          "segment_ok": null,
-          "elapsed": 0.649
-        },
-        {
-          "name": "NFL Network FHD US",
-          "url": "http://starott.vip:8080/live/HK63Ukja4y36/BXhr8vneDEPs/67638.m3u8",
-          "status": "offline",
-          "reason": "html page, not a stream",
-          "source": "github:myfriendqaz/LiveTVCollector/SpecialLinks/Unknown/Unknown/SpecialLinks5.m3u",
-          "segment_ok": null,
-          "elapsed": 0.803
-        },
-        {
-          "name": "NFL Network HD US",
-          "url": "http://starott.vip:8080/live/HK63Ukja4y36/BXhr8vneDEPs/67639.m3u8",
-          "status": "offline",
-          "reason": "html page, not a stream",
-          "source": "github:myfriendqaz/LiveTVCollector/SpecialLinks/Unknown/Unknown/SpecialLinks5.m3u",
-          "segment_ok": null,
-          "elapsed": 0.81
-        },
-        {
-          "name": "NFL Network FHD US",
-          "url": "http://starott.vip:8080/HK63Ukja4y36/BXhr8vneDEPs/67638",
-          "status": "offline",
-          "reason": "html page, not a stream",
-          "source": "github:myfriendqaz/LiveTVCollector/SpecialLinks/LOCAL/USA/SpecialLinks.m3u",
-          "segment_ok": null,
-          "elapsed": 0.849
-        },
-        {
-          "name": "NFL Network 1 US",
-          "url": "http://starott.vip:8080/live/HK63Ukja4y36/BXhr8vneDEPs/67637.m3u8",
-          "status": "offline",
-          "reason": "html page, not a stream",
-          "source": "github:myfriendqaz/LiveTVCollector/SpecialLinks/Unknown/Unknown/SpecialLinks5.m3u",
-          "segment_ok": null,
-          "elapsed": 0.853
-        },
-        {
-          "name": "US: NFL Network HD",
-          "url": "http://starott.vip:8080/live/HK63Ukja4y36/BXhr8vneDEPs/135259.m3u8",
-          "status": "offline",
-          "reason": "html page, not a stream",
-          "source": "github:myfriendqaz/LiveTVCollector/SpecialLinks/Unknown/Unknown/SpecialLinks5.m3u",
-          "segment_ok": null,
-          "elapsed": 0.955
-        },
-        {
-          "name": "NFL Network 1 US",
-          "url": "http://starott.vip:8080/HK63Ukja4y36/BXhr8vneDEPs/67637",
-          "status": "offline",
-          "reason": "html page, not a stream",
-          "source": "github:myfriendqaz/LiveTVCollector/SpecialLinks/LOCAL/USA/SpecialLinks.m3u",
-          "segment_ok": null,
-          "elapsed": 0.974
-        },
-        {
-          "name": "NFL Network HD",
-          "url": "https://tvpass.org/live/NFLNetwork/hd",
-          "status": "offline",
-          "reason": "dns lookup failed",
-          "source": "github:judy-gotv/iptv/TVPass.m3u",
-          "segment_ok": null,
-          "elapsed": 0.058
-        },
-        {
-          "name": "NFL Network SD",
-          "url": "https://tvpass.org/live/NFLNetwork/sd",
-          "status": "offline",
-          "reason": "dns lookup failed",
-          "source": "github:judy-gotv/iptv/TVPass.m3u",
-          "segment_ok": null,
-          "elapsed": 0.106
-        },
-        {
-          "name": "NFL Network",
-          "url": "http://iptvcanales.com/xw/cable.php?canal=67&player=playlist.m3u8",
-          "status": "blocked",
-          "reason": "HTTP 403 (auth or geo-block)",
-          "source": "github:chwlibre/iptv/casterlist.m3u",
-          "segment_ok": null,
-          "elapsed": 0.274
-        },
-        {
-          "name": "NFL Network",
-          "url": "https://iptv.852851.xyz/live/stream-f197632d-4d50-4f8e-bd38-f416614719d9/index.m3u8",
-          "status": "offline",
-          "reason": "html page, not a stream",
-          "source": "github:judy-gotv/iptv/ceshi.m3u",
-          "segment_ok": null,
-          "elapsed": 0.639
+          "elapsed": 0.582
         },
         {
           "name": "NFL Network",
@@ -1383,95 +815,95 @@
           "reason": "HTTP 404",
           "source": "local:PremiumTV_all.m3u",
           "segment_ok": null,
-          "elapsed": 0.781
-        },
-        {
-          "name": "NFL Network",
-          "url": "http://q.gs/9830047/todokodi16",
-          "status": "offline",
-          "reason": "html page, not a stream",
-          "source": "github:chwlibre/iptv/abandonadas/todokodi.m3u",
-          "segment_ok": null,
-          "elapsed": 0.929
-        },
-        {
-          "name": "NFL Network HD",
-          "url": "http://listplay4k.live:8080/play/sEqGlXBK924GUbV9yuY_SJAk1DARxgFCRZ8pu6aVoeI/ts",
-          "status": "unreachable",
-          "reason": "TimeoutError",
-          "source": "github:BahyOsama/dinurunn/oo.m3u",
-          "segment_ok": null,
-          "elapsed": 12.16
-        },
-        {
-          "name": "NFL Network",
-          "url": "https://tvsen6.aynaott.com/nfl/index.m3u8?e=1784102521&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=b788fb69852f06155761f8a22c9676c4",
-          "status": "offline",
-          "reason": "HTTP 404",
-          "source": "github:judy-gotv/iptv/BD.m3u",
-          "segment_ok": null,
-          "elapsed": 0.779
-        },
-        {
-          "name": "NFL Network (Backup 5)",
-          "url": "http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/NYATPQRGKEU6YS4EESFD97EW/6424/index.m3u8",
-          "status": "working",
-          "reason": "hls, segment ok (65536 bytes)",
-          "source": "github:hassaney701/n/9.m3u",
-          "segment_ok": true,
-          "elapsed": 0.523
-        },
-        {
-          "name": "NFL Network HD alliptvlinks.com",
-          "url": "http://saveukraine.only4.tv/7927/video.m3u8?token=saveUkrain&checkedby:alliptvlinks.com",
-          "status": "working",
-          "reason": "hls, segment ok (65536 bytes)",
-          "source": "github:Jovin69PR/jovinpriptv/NFL Network HD_alliptvlinks_com.m3u",
-          "segment_ok": true,
-          "elapsed": 1.125
-        },
-        {
-          "name": "NFL Network CA",
-          "url": "https://tv4.live/api/stream/robert.goldsby50@gmail.com/629662/livetv.epg/nfl.network.alt.canadian.ca.m3u8",
-          "status": "unreachable",
-          "reason": "RemoteDisconnected",
-          "source": "github:BahyOsama/dinurunn/oo.m3u",
-          "segment_ok": null,
-          "elapsed": 0.184
-        },
-        {
-          "name": "UK: NFL NETWORK",
-          "url": "http://starott.vip:8080/live/HK63Ukja4y36/BXhr8vneDEPs/129443.m3u8",
-          "status": "offline",
-          "reason": "html page, not a stream",
-          "source": "github:myfriendqaz/LiveTVCollector/SpecialLinks/Unknown/Unknown/SpecialLinks5.m3u",
-          "segment_ok": null,
-          "elapsed": 0.347
-        },
-        {
-          "name": "NFL Network [COLOR blue]HD[/COLOR]",
-          "url": "http://tv-tikilive-hls-live.hls.adaptive.level3.net/hls/72.m3u8",
-          "status": "offline",
-          "reason": "dns lookup failed",
-          "source": "github:chwlibre/iptv/list1.m3u",
-          "segment_ok": null,
-          "elapsed": 0.661
+          "elapsed": 0.721
         }
       ]
     },
     {
       "name": "NFL RedZone",
       "country": "us",
-      "candidates": 0,
+      "candidates": 8,
       "notes": [
         "tubi-live: GET https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/tubi_all.m3u failed: HTTP Error 404: Not Found",
-        "GitHub code search HTTP 429 for 'NFL RedZone'",
-        "GitHub code search HTTP 429 for 'NFL RedZone US'"
+        "GitHub code search HTTP 429 for 'NFL RedZone'"
       ],
       "working": 0,
       "dropped_temporary": 0,
       "published": 0,
-      "results": []
+      "results": [
+        {
+          "name": "NFL REDZONE US",
+          "url": "http://client.nodomain.vip:80/live.ts?channelId=2071&uid=56661&deviceUser=27irenasimic&devicePass=FTvDYXPG38",
+          "status": "blocked",
+          "reason": "HTTP 403 (auth or geo-block)",
+          "source": "github:gambler65/kongresi1908/irena.m3u",
+          "segment_ok": null,
+          "elapsed": 0.307
+        },
+        {
+          "name": "NFL REDZONE US",
+          "url": "http://client.nodomain.vip:80/live.ts?channelId=2071&uid=51265&deviceUser=IvanPiric&devicePass=VZaH9WnFbQ",
+          "status": "blocked",
+          "reason": "HTTP 403 (auth or geo-block)",
+          "source": "github:gambler65/kongresi1908/kafica.m3u",
+          "segment_ok": null,
+          "elapsed": 0.309
+        },
+        {
+          "name": "NFL RedZone US",
+          "url": "https://tv4.live/api/stream/robert.goldsby50@gmail.com/629662/livetv.epg/nfl.red.zone.us.m3u8",
+          "status": "unreachable",
+          "reason": "RemoteDisconnected",
+          "source": "github:BahyOsama/dinurunn/oo.m3u",
+          "segment_ok": null,
+          "elapsed": 0.316
+        },
+        {
+          "name": "NFL REDZONE USA",
+          "url": "http://cutix.click:80/live/Tourobox1-6Je0UzDYEU/XBrIy8xGxa/1130.m3u8",
+          "status": "offline",
+          "reason": "dns lookup failed",
+          "source": "github:batista2169/diversos/JBFTV-LIVE-02-CANAIS.m3u",
+          "segment_ok": null,
+          "elapsed": 0.015
+        },
+        {
+          "name": "NFL REDZONE USA",
+          "url": "http://authxplus-2.xyz:2082/Tourobox1-2PjdkGGaHb/ffhsLleA6G/1130",
+          "status": "offline",
+          "reason": "dns lookup failed",
+          "source": "github:RMplayTV/RM-TVPlay/VENDA.m3u",
+          "segment_ok": null,
+          "elapsed": 0.024
+        },
+        {
+          "name": "NFL RedZone USA (SPRTSBITE)",
+          "url": "https://sportsbite.org/247-embed/cdn/nflredzone.m3u8?cdn=1",
+          "status": "offline",
+          "reason": "HTTP 410",
+          "source": "github:nigelhayes11/temp/bite.m3u",
+          "segment_ok": null,
+          "elapsed": 0.653
+        },
+        {
+          "name": "NFL REDZONE USA",
+          "url": "http://178.162.225.182:2082/Tourobox1-mgMGJKr4sW/aFgRuT8o3H/1130",
+          "status": "unreachable",
+          "reason": "TimeoutError",
+          "source": "github:MatheusAlves7/Canais_IPTV/IPTV.m3u",
+          "segment_ok": null,
+          "elapsed": 12.013
+        },
+        {
+          "name": "NFL REDZONE USA",
+          "url": "http://main.xplus2-main.xyz:2082/Tourobox1-kvZv7KYREg/tI6XJXhY32/1130",
+          "status": "unreachable",
+          "reason": "TimeoutError",
+          "source": "github:renatoft89/ebytr/list3.m3u",
+          "segment_ok": null,
+          "elapsed": 12.035
+        }
+      ]
     }
   ]
 }

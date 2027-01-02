@@ -1,7 +1,7 @@
 # TV guide (EPG) check
 
-- **Run:** nightly guide check (`20270102T075054Z-3871`)
-- **Started:** 2027-01-02T07:50:54Z | **Finished:** 2027-01-02T07:51:09Z | **Duration:** 15.0s
+- **Run:** nightly guide check (`20270102T143140Z-4100`)
+- **Started:** 2027-01-02T14:31:40Z | **Finished:** 2027-01-02T14:32:01Z | **Duration:** 21.0s
 - **Guides checked:** 530 across 178 playlists (177 of them are this repository's own published guides)
 - **Working share of upstream guides:** 100.0%
 
@@ -16,7 +16,7 @@
 
 | Guide | Channels | Programmes sampled | Newest programme | Size read |
 |---|---:|---:|---|---:|
-| `TV.xml` | 199 | 9190 | 2027-01-06 01:00 UTC | 4096 KB |
+| `TV.xml` | 199 | 9160 | 2027-01-07 01:00 UTC | 4096 KB |
 | `guide.xml.gz` | 1401 | 7121 | 2027-01-07 23:30 UTC | 4096 KB |
 | `epg.xml.gz` | 16018 | 5453 | 2027-01-10 00:00 UTC | 4096 KB |
 | `epg-us.xml.gz` | 12564 | 910 | 2027-01-08 21:45 UTC | 4096 KB |
@@ -25,9 +25,9 @@
 | `epg_GB.xml.gz` | 744 | 10922 | 2027-01-05 00:00 UTC | 2369 KB |
 | `epg_AU.xml.gz` | 205 | 10322 | 2027-01-09 00:00 UTC | 753 KB |
 | `epg_IN.xml.gz` | 522 | 10865 | 2027-01-06 00:00 UTC | 649 KB |
-| `us.xml.gz` | 457 | 4882 | 2027-01-03 04:30 UTC | 975 KB |
-| `us.xml.gz` | 126 | 7073 | 2027-01-04 03:00 UTC | 3232 KB |
-| `lg_channels_us.xml` | 206 | 1936 | 2027-01-02 17:00 UTC | 578 KB |
+| `us.xml.gz` | 457 | 4880 | 2027-01-03 11:20 UTC | 967 KB |
+| `us.xml.gz` | 126 | 7062 | 2027-01-04 11:00 UTC | 3228 KB |
+| `lg_channels_us.xml` | 205 | 1917 | 2027-01-02 23:00 UTC | 571 KB |
 | `epg-al.xml.gz` | 195 | 7582 | 2027-01-04 07:00 UTC | 634 KB |
 | `epg-ar.xml.gz` | 139 | 6596 | 2027-01-08 03:00 UTC | 3628 KB |
 | `epg-am.xml.gz` | 67 | 6210 | 2027-01-07 19:50 UTC | 332 KB |
@@ -135,9 +135,9 @@
 | `epg_GB.xml.gz` | ok | 744 | 10922 |
 | `epg_AU.xml.gz` | ok | 205 | 10322 |
 | `epg_IN.xml.gz` | ok | 522 | 10865 |
-| `us.xml.gz` | ok | 457 | 4882 |
-| `us.xml.gz` | ok | 126 | 7073 |
-| `lg_channels_us.xml` | ok | 206 | 1936 |
+| `us.xml.gz` | ok | 457 | 4880 |
+| `us.xml.gz` | ok | 126 | 7062 |
+| `lg_channels_us.xml` | ok | 205 | 1917 |
 | `epg-af.xml.gz` | offline | 0 | 0 |
 | `epg-al.xml.gz` | ok | 195 | 7582 |
 | `epg-dz.xml.gz` | offline | 0 | 0 |
@@ -415,20 +415,20 @@
 
 | Own guide | Status | Reason |
 |---|---|---|
-| `PremiumTV.xml` | ok | 17072 channels, 2403 programmes sampled |
+| `PremiumTV.xml` | ok | 16945 channels, 2369 programmes sampled |
 | `Afghanistan.xml` | ok | 8 channels, 20 programmes sampled |
-| `Albania.xml` | ok | 23 channels, 61 programmes sampled |
+| `Albania.xml` | ok | 23 channels, 88 programmes sampled |
 | `Algeria.xml` | empty | valid XMLTV but no programmes in the sampled window |
 | `Andorra.xml` | empty | valid XMLTV but no programmes in the sampled window |
 | `Angola.xml` | empty | valid XMLTV but no programmes in the sampled window |
 | `Antigua_and_Barbuda.xml` | empty | valid XMLTV but no programmes in the sampled window |
 | `Arab_World.xml` | empty | valid XMLTV but no programmes in the sampled window |
-| `Argentina.xml` | ok | 148 channels, 760 programmes sampled |
-| `Armenia.xml` | ok | 8 channels, 64 programmes sampled |
+| `Argentina.xml` | ok | 145 channels, 744 programmes sampled |
+| `Armenia.xml` | ok | 8 channels, 61 programmes sampled |
 | `Aruba.xml` | ok | 9 channels, 64 programmes sampled |
-| `Australia.xml` | ok | 391 channels, 2656 programmes sampled |
-| `Austria.xml` | ok | 189 channels, 765 programmes sampled |
-| `Azerbaijan.xml` | ok | 28 channels, 71 programmes sampled |
+| `Australia.xml` | ok | 391 channels, 2844 programmes sampled |
+| `Austria.xml` | ok | 189 channels, 761 programmes sampled |
+| `Azerbaijan.xml` | ok | 28 channels, 68 programmes sampled |
 | `Bahamas.xml` | empty | valid XMLTV but no programmes in the sampled window |
 | … 162 more (one per country playlist) | | |
 
