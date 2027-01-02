@@ -1,7 +1,7 @@
 # Playlist and guide verification
 
-- **Generated:** 2027-01-02T14:35:13+00:00 UTC
-- **Playlists checked:** 180 (52748 entries)
+- **Generated:** 2027-01-02T16:44:52+00:00 UTC
+- **Playlists checked:** 180 (52747 entries)
 - **Playlists with problems:** 0
 - **Playlists with guide-coverage notes:** 77
 - **Links published that the deep check called dead:** 0
@@ -15,7 +15,7 @@
 |---|---:|---|---:|---:|---:|---:|---:|---:|
 | `playlists/PremiumTV.m3u` | 23340 | Sports, Lifestyle, Fox Channels, CBS, NBC, NBC Sports Channels, Cartoons, PBS, Game Shows, International, News, Music, Movies, United States, Entertainment, Religious, Documentary, Canada, Kids, Europe, United Kingdom, Australia, Asia, Series, A&E Networks, South America, India, Beachcam, NZ, Education, LᴏᴄᴀʟNᴏᴡ: More Cities, Culture, Comedy, Legislative, North America, Business, Classic TV, BE, Andalucía, Backup, En Español, Local TV, AE, Family, NL, Au, FI, Cataluña, Reality, Africa, C. Valenciana, Drama, Musicales, UK, Crime, Int. América, Aria Web Channels, Online TV, Weather, Indian Bangla, Nz, Canarias, DLTV, IE, Sci-Fi, Int. Europa, Review, Galicia, Religiosos, Infantiles, Int. Otros, Pakistani, C. de Madrid, CREATORS, País Vasco, PH, PT, True Crime, Aria Fast, Cantabria, LU, Relax, Rádios, SA, Season's Greetings, Westerns, 100 ou Mais, Animals & Nature, Castilla-La Mancha, Extremadura, Int. Asia, New, R. de Murcia, Romance, Spanish Language, Sydney, Bonaire, Brisbane, C. Foral de Navarra, Crime Drama, Educational, Fallback, Generalistas, Global TV, HISTORY + DOCS, Int. África, LᴏᴄᴀʟNᴏᴡ: Action, SG, Other | 0 | 0 | 3 | 0 | 16716/16716 (100.0%) | 3337 (20.0%) |
 | `playlists/AE_Channels.m3u` | 353 | Lifestyle, Game Shows, A&E Networks, Reality, Documentary, United States | 0 | 0 | 3 | 0 | 174/174 (100.0%) | 62 (35.6%) |
-| `playlists/Priority_Channels.m3u` | 22 | Sports, Cartoons, Kids, International, United States | 0 | 0 | 3 | 0 | 11/11 (100.0%) | 6 (54.5%) |
+| `playlists/Priority_Channels.m3u` | 21 | Sports, Cartoons, Kids, Entertainment, International, United States, Other | 0 | 0 | 3 | 0 | 12/16 (75.0%) | 5 (31.2%) |
 | `playlists/countries/Afghanistan.m3u` | 8 | International, Education, Movies, Music, Religious | 0 | 0 | 1 | 0 | 8/8 (100.0%) | 1 (12.5%) |
 | `playlists/countries/Albania.m3u` | 23 | International, News, Movies, Music | 0 | 0 | 1 | 0 | 22/22 (100.0%) | 3 (13.6%) |
 | `playlists/countries/Algeria.m3u` | 3 | Africa, Kids, News | 0 | 0 | 1 | 0 | 3/3 (100.0%) | 0 (0.0%) |
