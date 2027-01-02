@@ -104,10 +104,6 @@
     <display-name>Epsilon TV (1080p)</display-name>
     <icon src="https://i.imgur.com/ZiiPNf6.png" />
   </channel>
-  <channel id="premiumtv.greece.ert_1">
-    <display-name>ERT 1</display-name>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/ERT1_logo_2020.svg/250px-ERT1_logo_2020.svg.png" />
-  </channel>
   <channel id="premiumtv.greece.ert_3">
     <display-name>ERT 3</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/ERT3_logo_2020.svg/250px-ERT3_logo_2020.svg.png" />
@@ -220,10 +216,6 @@
   <channel id="SyrosTV1.gr@SD">
     <display-name>Syros TV1 (720p)</display-name>
     <icon src="https://i.imgur.com/arQe5qS.png" />
-  </channel>
-  <channel id="TopChannel.gr@SD">
-    <display-name>Top Channel (720p)</display-name>
-    <icon src="https://i.imgur.com/SfV2gJg.png" />
   </channel>
   <channel id="trttv.gr">
     <display-name>TRT</display-name>
@@ -351,10 +343,6 @@
     <display-name>Baraza TV Relaxing (720p)</display-name>
     <icon src="https://i.imgur.com/TZ1unwF.png" />
   </channel>
-  <channel id="EllinikosFM.gr@SD">
-    <display-name>Ellinikos FM (720p)</display-name>
-    <icon src="https://i.ibb.co/y0ydCNB/unnamed-4.png" />
-  </channel>
   <channel id="NRG91.gr@SD">
     <display-name>NRG 91 (720p) [Not 24/7]</display-name>
     <icon src="https://i.imgur.com/1Zl1OJ5.png" />
@@ -414,20 +402,6 @@
     <display-name>4E (Backup 1)</display-name>
     <icon src="https://i.imgur.com/Na0UCV7.png" />
   </channel>
-  <programme start="20270102000000 +0000" stop="20270102004500 +0000" channel="premiumtv.greece.alpha">
-    <title>MHN Arhizeis Th Mourmoura</title>
-    <date>20270102</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
-  <programme start="20270102004500 +0000" stop="20270102014500 +0000" channel="premiumtv.greece.alpha">
-    <title>Alpha News</title>
-    <date>20270102</date>
-    <audio>
-      <stereo>stereo</stereo>
-    </audio>
-  </programme>
   <programme start="20270102014500 +0000" stop="20270102023000 +0000" channel="premiumtv.greece.alpha">
     <title>Tha Se Do Sto Ploio</title>
     <date>20270102</date>
@@ -738,16 +712,23 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20270102000000 +0000" stop="20270102004500 +0000" channel="AlphaTV.gr@SD">
+  <programme start="20270104040000 +0000" stop="20270104044500 +0000" channel="premiumtv.greece.alpha">
     <title>MHN Arhizeis Th Mourmoura</title>
-    <date>20270102</date>
+    <date>20270104</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20270102004500 +0000" stop="20270102014500 +0000" channel="AlphaTV.gr@SD">
+  <programme start="20270104044500 +0000" stop="20270104070000 +0000" channel="premiumtv.greece.alpha">
+    <title>Ta Neoklasika</title>
+    <date>20270104</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270104070000 +0000" stop="20270104080000 +0000" channel="premiumtv.greece.alpha">
     <title>Alpha News</title>
-    <date>20270102</date>
+    <date>20270104</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
@@ -1062,35 +1043,26 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20270101193000 +0000" stop="20270101223000 +0000" channel="ENAChannel.gr@SD">
-    <title>Πρωτοχρονιά στο VOG</title>
-    <desc>Νυχτερινό λαϊκό πρόγραμμα απο το VOG.</desc>
-    <category lang="el">Show</category>
-    <icon src="https://iptv-epg.org/images/hm-Wg28TqJh6INOqpvvojL7oQHFB8sKYkavljQ2u2tch6jtLz8rH126lvndOjNvwp-f22ZUeXl8GgTGHCb94Zl0Ui93LnP-DvuTo6UPHtMOQbqN_sBxyp8jYmF19x2NjUjGpektX0f6MsviRqtIYmDnESuHUZ4CnkkpHQbE" />
-    <rating>PG
-    
-      <value>PG</value>
-    </rating>
+  <programme start="20270104040000 +0000" stop="20270104044500 +0000" channel="AlphaTV.gr@SD">
+    <title>MHN Arhizeis Th Mourmoura</title>
+    <date>20270104</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20270101223000 +0000" stop="20270101233000 +0000" channel="ENAChannel.gr@SD">
-    <title>Δελτίο Ειδήσεων</title>
-    <desc>Η δημοσιογραφική ομάδα του Ena Channel παρουσιάζει τις τοπικές και περιφερειακές ειδήσεις της Ανατολικής Μακεδονίας και Θράκης με αξιοπιστία και άποψη, με στόχο την πολύπλευρη ενημέρωση του κοινού.</desc>
-    <category lang="el">News</category>
-    <icon src="https://iptv-epg.org/images/Y2JyRppiuXsliK7LadPvaRj2S4itx-yN5VcVtP6F9ILO1f1XirmdAB9Iw8JmH9xFE7FS_w-STZL4eJL99rQcklzK53yuFtSIhFiJbVk2lbsCJkbjzhRLN4CHPv6ASbKG5n5oOWxN5uMoa2eGNAP8C-q5DpmsvBIXzfQ" />
-    <rating>PG
-    
-      <value>PG</value>
-    </rating>
+  <programme start="20270104044500 +0000" stop="20270104070000 +0000" channel="AlphaTV.gr@SD">
+    <title>Ta Neoklasika</title>
+    <date>20270104</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20270101233000 +0000" stop="20270102013000 +0000" channel="ENAChannel.gr@SD">
-    <title>Αναλυτής</title>
-    <desc>Μαγκαζίνο με την επικαιρότητα σε πρώτο πλάνο. Aνοιχτές γραμμές επικοινωνίας με τους τηλεθεατές, συνεντεύξεις στο studio με πρόσωπα της επικαιρότητας που συζητούν, αναλύουν και σχολιάζουν τα επίκαιρα θέματα.</desc>
-    <category lang="el">Show</category>
-    <icon src="https://iptv-epg.org/images/FytjfIyrXxf-XW2rDbokZ7unfobgIqu4w2x6imgu5yQwGIC_g7wO2X7QIURRuPRc2YgvFCh2cu9ifp-Nx__lRJiW1vKpfX4fJ-QSnaK7-OfPe5QR205cwdK-X6hNxgwZBmGsaz393C7GY51FLU4yy05CB21W3vPXjhkb" />
-    <rating>PG
-    
-      <value>PG</value>
-    </rating>
+  <programme start="20270104070000 +0000" stop="20270104080000 +0000" channel="AlphaTV.gr@SD">
+    <title>Alpha News</title>
+    <date>20270104</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
   <programme start="20270102013000 +0000" stop="20270102020000 +0000" channel="ENAChannel.gr@SD">
     <title>Άνθρωποι</title>
@@ -1462,45 +1434,34 @@
       <value>G</value>
     </rating>
   </programme>
-  <programme start="20270101200000 +0000" stop="20270101220000 +0000" channel="ioniantv.gr">
-    <title>Ξένη Ταινία</title>
-    <desc>Δράμα. Επιλεγμένες ταινίες του ξένου κινηματογράφου.</desc>
-    <rating system="GR">8+
+  <programme start="20270104030000 +0000" stop="20270104050000 +0000" channel="ENAChannel.gr@SD">
+    <title>Εξελίξεις</title>
+    <desc>Tο βαρύ πυροβολικό της Πολιτικής Ενημέρωσης. Μια εκπομπή για όσους ενδιαφέρονται για την πολιτική ζωή, τα πολιτικά πρόσωπα, την πολιτική επικαιρότητα και τις Εξελίξεις με άρωμα πολιτισμού.</desc>
+    <category lang="el">Show</category>
+    <icon src="https://iptv-epg.org/images/K0t_rmdfxpbmUeU_x9tFAdPeDmTH_9hJlZ69nKZrElWTADkqfpa7aIoE_QLI9xOpMYjtvm1JSGO_n2m_oaUstXCTlXjg3MC96Wy_px8GP_IbMPqR3XAilLXlhhfz4zUBLrBeuaLj5nwZ0zJsaV3C3HcldO4XGJdhKJc" />
+    <rating>PG
     
-      <value>8+</value>
+      <value>PG</value>
     </rating>
   </programme>
-  <programme start="20270101220000 +0000" stop="20270101230000 +0000" channel="ioniantv.gr">
-    <title>Συναυλία</title>
-    <desc>Μουσικό μαγκαζίνο. Συναυλία της Συμφωνικής Ορχήστρας Νέων Ελλάδος, με τη συμμετοχή ταλαντούχων μουσικών, σε ένα ξεχωριστό μουσικό ταξίδι γεμάτο αρμονία, συναίσθημα και αγαπημένες μελωδίες.</desc>
-    <category lang="el">Μουσική</category>
-  </programme>
-  <programme start="20270101230000 +0000" stop="20270102000000 +0000" channel="ioniantv.gr">
-    <title>Δελτίο Ειδήσεων (Ε)</title>
-    <desc>Ειδήσεις. Ολη η ειδησεογραφία της ημέρας. Περιφερειακή ενημέρωση από την Πελοπόννησο, τα Ιόνια Νησιά και την Στερεά Ελλάδα. Εθνική και διεθνή επικαιρότητα, σχολιασμοί, συνεντεύξεις, έρευνες, ζωντανές συνδέσεις.</desc>
-    <category lang="el">Επικαιρότητα</category>
-    <date>2025</date>
-    <rating system="GR">8+
+  <programme start="20270104050000 +0000" stop="20270104060000 +0000" channel="ENAChannel.gr@SD">
+    <title>Δελτίο Ειδήσεων</title>
+    <desc>Η δημοσιογραφική ομάδα του Ena Channel παρουσιάζει τις τοπικές και περιφερειακές ειδήσεις της Ανατολικής Μακεδονίας και Θράκης με αξιοπιστία και άποψη, με στόχο την πολύπλευρη ενημέρωση του κοινού.</desc>
+    <category lang="el">News</category>
+    <icon src="https://iptv-epg.org/images/tI6I7WUkiYCI6jqxxKreDnVc1bs_msdJG3POEEesuM7yF0p9LWkVaDkSzRvva9on09U9rDeI1mjXK8DTNv7PnggbUiuHYWp6UJ7QOj3NEZZm8MJp2NYb6jRneQxoJER-Kx42zlO7aUd8XfudxVY3n2GjgqUvI0BDbTE" />
+    <rating>PG
     
-      <value>8+</value>
+      <value>PG</value>
     </rating>
   </programme>
-  <programme start="20270102000000 +0000" stop="20270102010000 +0000" channel="ioniantv.gr">
-    <title>Εντός Αρκαδίας</title>
-    <desc>Μαγκαζίνο. Μια εκπομπή με επίκεντρο την όμορφη Αρκαδία με σκοπό να αναδείξει τα επίκαιρα γεγονότα της περιοχής, τις πολιτικές εξελίξεις, τα πολιτιστικά δρώμενα και τις κοινωνικές αναζητήσεις της καθημερινότητας των Αρκάδων.</desc>
-    <category lang="el">Πόλη</category>
-    <rating system="GR">8+
+  <programme start="20270104060000 +0000" stop="20270104080000 +0000" channel="ENAChannel.gr@SD">
+    <title>Smart Shop</title>
+    <desc>Η καθημερινή ζώνη τηλεπωλήσεων, με προϊόντα που συνδυάζουν πρακτικότητα, καινοτομία και έξυπνες λύσεις για το σπίτι και την καθημερινότητα.</desc>
+    <category lang="el">Telemarketing</category>
+    <icon src="https://iptv-epg.org/images/g1qW5UaINLs2nygUGTiMyt10YlSXqW0StGDofxpP0VgedVqce3uCYmV2JCngxzJd9ufkcfEXdo48_cl1VMt6RmwTtx-T-tV68Y2l5_NOkDwM5mXPLkjp10D3qSoyyGaaCMWrWT4kdJibHAYYyGDxl0Lw7T7UNH039A0" />
+    <rating>G
     
-      <value>8+</value>
-    </rating>
-  </programme>
-  <programme start="20270102010000 +0000" stop="20270102013000 +0000" channel="ioniantv.gr">
-    <title>Ιστορίες Γηπέδων</title>
-    <desc>Αθλητική Εκπομπή. Ιστορίες, συνεντεύξεις, αφηγήσεις με ιστορικά πρόσωπα και παλαίμαχους του αθλητισμού. Με τον Βασίλη Δελημάρη.</desc>
-    <category lang="el">Σπορ</category>
-    <rating system="GR">8+
-    
-      <value>8+</value>
+      <value>G</value>
     </rating>
   </programme>
   <programme start="20270102013000 +0000" stop="20270102020000 +0000" channel="ioniantv.gr">
@@ -1854,30 +1815,47 @@
       <value>8+</value>
     </rating>
   </programme>
-  <programme start="20270101200000 +0000" stop="20270101220000 +0000" channel="KontraChannel.gr@SD">
-    <title>Spotlight</title>
-    <desc>Ψυχαγωγική εκπομπή. Μια εκπομπή-vidcast όπου οι καλεσμένοι - από την κοινωνία, τη δημοσιογραφία, την τέχνη και από την πολιτική - αφήνουν για λίγο τις ταμπέλες και μιλούν αληθινά. Η Λουκία, μας κάνει να βλέπουμε αλλιώς αυτούς που νομίζαμε πως ξέραμε.</desc>
-    <category lang="el">Lifestyle</category>
+  <programme start="20270104030000 +0000" stop="20270104040000 +0000" channel="ioniantv.gr">
+    <title>Υγείας Θέματα</title>
+    <desc>Μαγκαζίνο. Η Μαρία Σιορώκου φιλοξενεί γιατρούς όλων των ειδικοτήτων και με την βοήθειά τους ενημερώνει πάνω σε ζητήματα πρόληψης και αντιμετώπισης προβλημάτων υγείας. Εγκυρη ενημέρωση για φλέγοντα ιατρικά θέματα που συναντάμε καθημερινά δίπλα μας.</desc>
+    <category lang="el">Υγεία</category>
     <rating system="GR">8+
     
       <value>8+</value>
     </rating>
   </programme>
-  <programme start="20270101220000 +0000" stop="20270101231500 +0000" channel="KontraChannel.gr@SD">
-    <title>Κόκκινη Ζώνη</title>
-    <desc>Μαγκαζίνο. Ο Πάνος Παναγιωτόπουλος φωτίζει την επικαιρότητα με τη ματιά της εμπειρίας, τη δύναμη της πληροφορίας και την ευθύτητα του πολιτικού λόγου.</desc>
-    <category lang="el">Επικαιρότητα</category>
-    <date>2027</date>
+  <programme start="20270104040000 +0000" stop="20270104050000 +0000" channel="ioniantv.gr">
+    <title>Ντοκιμαντέρ</title>
+    <desc>Σειρά ντοκιμαντέρ. Ντοκιμαντέρ από την ταινιοθήκη του IONIAN.</desc>
+    <category lang="el">Πολιτισμός</category>
     <rating system="GR">8+
     
       <value>8+</value>
     </rating>
   </programme>
-  <programme start="20270101231500 +0000" stop="20270102000000 +0000" channel="KontraChannel.gr@SD">
-    <title>Κεντρικό Δελτίο Ειδήσεων - Kontra News</title>
-    <desc>Ειδήσεις. Παρακολουθήστε καθημερινά τις σημαντικότερες ειδήσεις από την Ελλάδα και τον κόσμο και με αποκλειστικές συνεντεύξεις, με άποψη και σεβασμό προς τον τηλεθεατή.</desc>
+  <programme start="20270104050000 +0000" stop="20270104060000 +0000" channel="ioniantv.gr">
+    <title>Δελτίο Ειδήσεων (Ε)</title>
+    <desc>Ειδήσεις. Ολη η ειδησεογραφία της ημέρας. Περιφερειακή ενημέρωση από την Πελοπόννησο, τα Ιόνια Νησιά και την Στερεά Ελλάδα. Εθνική και διεθνή επικαιρότητα, σχολιασμοί, συνεντεύξεις, έρευνες, ζωντανές συνδέσεις.</desc>
     <category lang="el">Επικαιρότητα</category>
-    <date>2027</date>
+    <date>2025</date>
+    <rating system="GR">8+
+    
+      <value>8+</value>
+    </rating>
+  </programme>
+  <programme start="20270104060000 +0000" stop="20270104070000 +0000" channel="ioniantv.gr">
+    <title>Golden Series</title>
+    <desc>Ψυχαγωγική εκπομπή. Ενα καθημερινό ταξίδι σε παλαιότερες παραγωγές του ΙΟΝΙΑΝ.</desc>
+    <category lang="el">Ψυχαγωγία</category>
+    <rating system="GR">8+
+    
+      <value>8+</value>
+    </rating>
+  </programme>
+  <programme start="20270104070000 +0000" stop="20270104080000 +0000" channel="ioniantv.gr">
+    <title>Status</title>
+    <desc>Ψυχαγωγική εκπομπή. Πρόσωπα της ελληνικής show business συζητούν με τον Κωνσταντίνο Καμέα.</desc>
+    <category lang="el">Κόσμος του Θεάματος</category>
     <rating system="GR">8+
     
       <value>8+</value>
@@ -2097,39 +2075,12 @@
       <value>8+</value>
     </rating>
   </programme>
-  <programme start="20270101200000 +0000" stop="20270101220000 +0000" channel="OneChannel.gr@HD">
-    <title>Γράμματα στον Αγιο Βασίλη</title>
-    <desc>Οικογενειακή ταινία. Ξένη ταινία. Οικογενειακή αμερικάνικης παραγωγής 2023. Κατά τη διάρκεια των γιορτών, δύο νεαρά αδέρφια χρησιμοποιούν ένα μαγικό στυλό που εκπληρώνει ευχές για να φέρουν κοντά τους γονείς τους που είναι σε διάσταση.</desc>
-    <category lang="el">Κωμωδία</category>
-    <credits>Liliane Klein
-    
-      <actor>Katie Leclerc</actor>
-      <actor>Laura Cerón</actor>
-      <actor>Mariana Paola Vicente</actor>
-      <actor>Rafael De La Fuente</actor>
-      <actor>Bates Wilder</actor>
-      <actor>Lonnie Farmer</actor>
-      <actor>Taylor Pezza</actor>
-      <actor>Kellen Raffaelo</actor>
-      <actor>Deanna Tarraza</actor>
-      <actor>Harry Aspinwall</actor>
-      <actor>Mariela Hill</actor>
-      <actor>Liliane Klein</actor>
-    </credits>
-    <date>2023</date>
+  <programme start="20270104040000 +0000" stop="20270104090000 +0000" channel="KontraChannel.gr@SD">
+    <title>Kontra Shopping Zone</title>
+    <desc>Τηλεαγορές. Το Kontra Shopping Zone φέρνει στην οθόνη σου έξυπνες αγορές, μοναδικές προσφορές και χρήσιμα προϊόντα για κάθε ανάγκη. Ανακάλυψε καθημερινά νέες προτάσεις για το σπίτι, την ομορφιά, την υγεία, την τεχνολογία και την καθημερινότητά σου.</desc>
     <rating system="GR">8+
     
       <value>8+</value>
-    </rating>
-  </programme>
-  <programme start="20270101220000 +0000" stop="20270101230000 +0000" channel="OneChannel.gr@HD">
-    <title>Με τον Ρένο</title>
-    <desc>Ψυχαγωγική εκπομπή. Ο ηθοποιός και σκηνοθέτης Ρένος Χαραλαμπίδης συναντά πρόσωπα από τον χώρο του πολιτισμού και των τεχνών και ανοίγει συζητήσεις με βάθος, χιούμορ, ευαισθησία και προσωπικό τόνο.</desc>
-    <category lang="el">Πολιτισμός</category>
-    <date>2027</date>
-    <rating system="GR">16+
-    
-      <value>16+</value>
     </rating>
   </programme>
   <programme start="20270101230000 +0000" stop="20270102030000 +0000" channel="OneChannel.gr@HD">
@@ -2438,6 +2389,61 @@
       <value>8+</value>
     </rating>
   </programme>
+  <programme start="20270104033000 +0000" stop="20270104040000 +0000" channel="OneChannel.gr@HD">
+    <title>Italiana Magazine</title>
+    <desc>Ψυχαγωγική εκπομπή. Ενα τηλεοπτικό πρόγραμμα αφιερωμένο σε ό,τι καλύτερο έχει να προσφέρει η Ιταλία, από τη γαστρονομία και τον τρόπο ζωής μέχρι τον αθλητισμό και το ντιζάιν.</desc>
+    <category lang="el">Χώρα</category>
+    <rating system="GR">8+
+    
+      <value>8+</value>
+    </rating>
+  </programme>
+  <programme start="20270104040000 +0000" stop="20270104050000 +0000" channel="OneChannel.gr@HD">
+    <title>Travel Guide</title>
+    <desc>Ψυχαγωγική εκπομπή. Ταξιδέψτε σε μακρινά και ονειρεμένα μέρη σε όλο τον κόσμο και γνωρίστε διαφορετικούς πολιτισμούς και γεύσεις από μακρινές κουζίνες! Ενα οδοιπορικό σε Ελλάδα και εξωτερικό, σε τόπους που θα ήθελες να ταξιδέψεις.</desc>
+    <category lang="el">Τουρισμός</category>
+    <rating system="GR">8+
+    
+      <value>8+</value>
+    </rating>
+  </programme>
+  <programme start="20270104050000 +0000" stop="20270104053000 +0000" channel="OneChannel.gr@HD">
+    <title>Italiana Magazine</title>
+    <desc>Ψυχαγωγική εκπομπή. Ενα τηλεοπτικό πρόγραμμα αφιερωμένο σε ό,τι καλύτερο έχει να προσφέρει η Ιταλία, από τη γαστρονομία και τον τρόπο ζωής μέχρι τον αθλητισμό και το ντιζάιν.</desc>
+    <category lang="el">Χώρα</category>
+    <rating system="GR">8+
+    
+      <value>8+</value>
+    </rating>
+  </programme>
+  <programme start="20270104053000 +0000" stop="20270104063000 +0000" channel="OneChannel.gr@HD">
+    <title>Dr. Cook</title>
+    <desc>Μαγειρική. Ο αγαπημένος μας σεφ μαγειρεύει έχοντας δίπλα του μαθητευόμενους σεφ. Σε κάθε εκπομπή βλέπουμε τον Γιάννη να βγαίνει από το στούντιο για να ψωνίσει το βασικό του υλικό ή για να βρει τα κατάλληλα εργαλεία για την κουζίνα του.</desc>
+    <category lang="el">Μαγειρική</category>
+    <rating system="GR">8+
+    
+      <value>8+</value>
+    </rating>
+  </programme>
+  <programme start="20270104063000 +0000" stop="20270104073000 +0000" channel="OneChannel.gr@HD">
+    <title>Food and the City</title>
+    <desc>Μαγειρική. Ο βραβευμένος σεφ Βασίλης Καλλίδης μας προσφέρει απολαυστικές γαστρονομικές περιπλανήσεις στις γειτονιές της Αθήνας. Μικρές ιστορίες, αστικοί μύθοι και μνήμες "μαγειρεύονται" με συνταγές που αποκαλύπτουν το προφίλ κάθε γειτονιάς.</desc>
+    <category lang="el">Μαγειρική</category>
+    <rating system="GR">8+
+    
+      <value>8+</value>
+    </rating>
+  </programme>
+  <programme start="20270104073000 +0000" stop="20270104100000 +0000" channel="OneChannel.gr@HD">
+    <title>Morning Point</title>
+    <desc>Μαγκαζίνο. Πρωινή ενημερωτική εκπομπή με τον Ανδρέα Παπαδόπουλο και τη Μαρία Αστερίου.</desc>
+    <category lang="el">Επικαιρότητα</category>
+    <date>2027</date>
+    <rating system="GR">8+
+    
+      <value>8+</value>
+    </rating>
+  </programme>
   <programme start="20270102030000 +0000" stop="20270102070000 +0000" channel="AlertTV.gr@SD">
     <title>Alert</title>
     <date>20270102</date>
@@ -2522,10 +2528,16 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20270102000000 +0000" stop="20270102003000 +0000" channel="TV100.gr@SD">
-    <title>ワンダフルシネマライフ-映画・エンタメ情報便- #25</title>
-    <desc>ミュージック・ジャパンTVがお送りする最新の映画・エンタメ情報便。 www.mjtv.jp</desc>
-    <date>20270102</date>
+  <programme start="20270104030000 +0000" stop="20270104070000 +0000" channel="AlertTV.gr@SD">
+    <title>Alert</title>
+    <date>20270104</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270104070000 +0000" stop="20270104110000 +0000" channel="AlertTV.gr@SD">
+    <title>Alert</title>
+    <date>20270104</date>
     <audio>
       <stereo>stereo</stereo>
     </audio>
@@ -2850,25 +2862,29 @@
       <stereo>stereo</stereo>
     </audio>
   </programme>
-  <programme start="20270101200000 +0000" stop="20270101220000 +0000" channel="PanikTV.gr@SD">
-    <title>Laika Vibes</title>
-    <desc>Όλες οι λαϊκές επιτυχίες που αγαπάς παίζουν δυνατά!</desc>
-    <category lang="el">Music</category>
-    <icon src="https://iptv-epg.org/images/QdRLPClYRJCrOyhu6IBqpskZnYMClI0yvucIsRqVm9Jwcdl_3oZ9An6swdfg5jN2Cb2ViEkPVmQWW2wdFYDgjVMZEY3YI4aZGJ47riHMJXI2QeE4qO-Nz1go62HhyJJf_napL_3QshWNVdhoqx2WUay7M5zjWsxEiw" />
-    <rating>PG
-    
-      <value>PG</value>
-    </rating>
+  <programme start="20270104040000 +0000" stop="20270104050000 +0000" channel="TV100.gr@SD">
+    <title>絶対盛り上がるカラオケソング vol.1-歌詞有〜Mコレ</title>
+    <desc>テーマに沿ったミュージックビデオをオンエア！ www.mjtv.jp</desc>
+    <date>20270104</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
-  <programme start="20270101220000 +0000" stop="20270102010000 +0000" channel="PanikTV.gr@SD">
-    <title>After Hours Hits</title>
-    <desc>Τα μεγαλύτερα hits παίζουν μέχρι το πρωί.</desc>
-    <category lang="el">Music</category>
-    <icon src="https://iptv-epg.org/images/9CgoW-1ASH-cHdM1B9y5LIWHxPD3te_HX8ggwIC8mcyfF1Ug-j21YIdNar8IplbXlv8euizWQm4Uf4gwZEyV8YY5zFkNdwJemqucY5eSXjWJSPXe_3nsSNo3VhD9wFlw5qcjqP9Wq76WnbdfydolCSudNlUukbZqxMk" />
-    <rating>PG
-    
-      <value>PG</value>
-    </rating>
+  <programme start="20270104050000 +0000" stop="20270104060000 +0000" channel="TV100.gr@SD">
+    <title>人気女性アーティスト vol.1-歌詞有〜Mコレ</title>
+    <desc>テーマに沿ったミュージックビデオをオンエア！ www.mjtv.jp</desc>
+    <date>20270104</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+  </programme>
+  <programme start="20270104060000 +0000" stop="20270104100000 +0000" channel="TV100.gr@SD">
+    <title>アニメテーマソング2026〜推しと駆け抜けた日々</title>
+    <desc>2026年を彩ったアニメや劇場版アニメのOP／EDほか関連楽曲を厳選オンエア！ 新たな推し・往年の推しとのかけがえのないひと時を振り返ろう！ www....</desc>
+    <date>20270104</date>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
   </programme>
   <programme start="20270102010000 +0000" stop="20270102040000 +0000" channel="PanikTV.gr@SD">
     <title>After Hours Hits</title>
@@ -3060,72 +3076,14 @@
       <value>PG</value>
     </rating>
   </programme>
-  <programme start="20270101194500 +0000" stop="20270101213000 +0000" channel="Action24.gr@SD">
-    <title>Love's Sweet Recipe</title>
-    <desc>Ρομαντική κομεντί. Η Κόρτνεϊ, σεφ του οικογενειακού εστιατορίου, καθοδηγείται από το "Βιβλίο Κανόνων της Αγάπης" του πατέρα της. Ο Τζέικ τη βοηθά και βρίσκει την αγάπη εκεί που δεν την περίμενε.</desc>
-    <category lang="el">Ρομαντική Κομεντί</category>
-    <credits>Trisha Benjamin
+  <programme start="20270104040000 +0000" stop="20270104080000 +0000" channel="PanikTV.gr@SD">
+    <title>Wake Up Hits</title>
+    <desc>Ξεκίνα δυνατά την ημέρα σου με επιτυχίες back to back!</desc>
+    <category lang="el">Music</category>
+    <icon src="https://iptv-epg.org/images/Pa0yDkT1lVj6AV841R0VPdcVx0Co_N4N30Tmzzmde67rEaip4ZPXsJSqB74DWFjj5qZhIqJMhUHGoFW8l_h7qygncyZ-W8CScYHvyxp_rUbhLczpaxSVaR5NF17-QnkgZUHvuAduKnw2JIbzRzfMqUwPcwkdY_pt7KQ" />
+    <rating>PG
     
-      <actor>Megan Hutchings</actor>
-      <actor>Damon Runyan</actor>
-      <actor>Rosemary Dunsmore</actor>
-      <actor>Michael Copeman</actor>
-      <actor>Lara Amersey</actor>
-      <actor>Michael Brown</actor>
-      <actor>Michael Boisvert</actor>
-      <actor>Kaleb Alexander</actor>
-      <actor>Nora Sheehan</actor>
-      <actor>Graeme Campbell</actor>
-      <actor>Rachel Abramovich</actor>
-      <actor>Trisha Benjamin</actor>
-    </credits>
-    <date>2021</date>
-    <rating system="GR">8+
-    
-      <value>8+</value>
-    </rating>
-  </programme>
-  <programme start="20270101213000 +0000" stop="20270101231500 +0000" channel="Action24.gr@SD">
-    <title>Santa's Squad</title>
-    <desc>Ρομαντική κομεντί. Η Αλι, μια άνεργη δασκάλα τέχνης, αναγκάζεται να δεχτεί μια δουλειά στην Ομάδα του Αγιου Βασίλη για να βοηθήσει τον πλούσιο χήρο Γκόρντον και τις δύο πολύτιμες κόρες του να ανακαλύψουν ξανά τη μαγεία των Χριστουγέννων.</desc>
-    <category lang="el">Ρομαντική</category>
-    <credits>Elisha Ladeza
-    
-      <actor>Aaron Ashmore</actor>
-      <actor>Rebecca Dalton</actor>
-      <actor>Michael Therriault</actor>
-      <actor>Hattie Kragten</actor>
-      <actor>Molly Lewis</actor>
-      <actor>Jayne Eastwood</actor>
-      <actor>Chris Sandiford</actor>
-      <actor>Roger Dunn</actor>
-      <actor>Paniz Zade</actor>
-      <actor>James Kall</actor>
-      <actor>Armando Alera</actor>
-      <actor>Elisha Ladeza</actor>
-    </credits>
-    <date>2020</date>
-    <rating system="GR">8+
-    
-      <value>8+</value>
-    </rating>
-  </programme>
-  <programme start="20270101231500 +0000" stop="20270102001500 +0000" channel="Action24.gr@SD">
-    <title>Action Story</title>
-    <desc>Μαγκαζίνο. Ενα σύγχρονο ντοκιμαντέρ που παρουσιάζει η Ιωάννα Βασσου και γράφει και σκηνοθετεί ο Τίμος Παπαδόπουλος. Το action story φωτίζει άγνωστες πτυχές θεμάτων που συγκλόνισαν την κοινή γνώμη.</desc>
-    <category lang="el">Επικαιρότητα</category>
-    <rating system="GR">8+
-    
-      <value>8+</value>
-    </rating>
-  </programme>
-  <programme start="20270102001500 +0000" stop="20270102010000 +0000" channel="Action24.gr@SD">
-    <title>Εεε Ρε Κόσμε</title>
-    <desc>Ψυχαγωγική εκπομπή. Ταξιδιωτική εκπομπή που θα σε μεταφέρει σε ονειρεμένους τόπους, μέσα από τα μάτια και το μοναδικό ταμπεραμέντο του Χρήστου Ανθόπουλου.</desc>
-    <category lang="el">Ταξιδιώτικη</category>
-    <rating system="GR">8+
-    
-      <value>8+</value>
+      <value>PG</value>
     </rating>
   </programme>
   <programme start="20270102010000 +0000" stop="20270102020000 +0000" channel="Action24.gr@SD">
@@ -3671,5 +3629,21 @@
     
       <value>8+</value>
     </rating>
+  </programme>
+  <programme start="20270104040000 +0000" stop="20270104075000 +0000" channel="Action24.gr@SD">
+    <title>Πρωινή Ζώνη</title>
+    <desc>Μαγκαζίνο. Ο Νίκος Υποφάντης και η Αλεξάνδρα Καϋμένου μάς λένε την πρώτη καλημέρα. Πάντα με αμεσότητα, εγκυρότητα, δυναμισμό και χιούμορ περιγράφουν, αποκαλύπτουν και αναλύουν όλα τα γεγονότα από την Ελλάδα και τον κόσμο.</desc>
+    <category lang="el">Επικαιρότητα</category>
+    <date>2027</date>
+    <rating system="GR">8+
+    
+      <value>8+</value>
+    </rating>
+  </programme>
+  <programme start="20270104075000 +0000" stop="20270104110000 +0000" channel="Action24.gr@SD">
+    <title>Action Τώρα</title>
+    <desc>Μαγκαζίνο. Ο,τι συμβαίνει στην Ελλάδα και τον κόσμο, αυτή την στιγμή. Ζωντανές συνδέσεις - συνεντεύξεις με τα πρόσωπα της επικαιρότητας. Παρουσιαστές: Ντόρα Κουτροκόη - Γιώργος Γρηγοριάδης.</desc>
+    <category lang="el">Επικαιρότητα</category>
+    <date>2027</date>
   </programme>
 </tv>

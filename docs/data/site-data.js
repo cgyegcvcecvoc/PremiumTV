@@ -12,7 +12,7 @@ window.SITE_DATA = {
   "changelog_doc": "https://docs.google.com/document/d/1anjXfhv6qXz9ZsSldHBMqsfDt8d44W8N_ayqYAloeNM/edit?usp=drivesdk"
  },
  "stats": {
-  "confirmed_channels": 23604,
+  "confirmed_channels": 23428,
   "unique_links": 31886,
   "countries": 177,
   "last_run_utc": "2027-01-01 17:08 UTC",
@@ -23,19 +23,19 @@ window.SITE_DATA = {
    "name": "PremiumTV.m3u",
    "description": "Every confirmed-working channel, grouped by category.",
    "url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/PremiumTV.m3u",
-   "count": 23604
+   "count": 23428
   },
   "priority": {
    "name": "Priority_Channels.m3u",
    "description": "Nickelodeon, NickToons, MeTV, MeTV Toons, NFL Network, NFL RedZone - verified links only.",
    "url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/Priority_Channels.m3u",
-   "count": 21
+   "count": 22
   },
   "usa": {
    "name": "categories/USA.m3u",
    "description": "Every US channel in category order.",
    "url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/USA.m3u",
-   "count": 5629
+   "count": 5621
   },
   "ae": {
    "name": "AE_Channels.m3u",
@@ -458,7 +458,7 @@ window.SITE_DATA = {
    "name": "United States",
    "iso2": "US",
    "region": false,
-   "count": 5629,
+   "count": 5621,
    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/live/USA.m3u",
    "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/USA.xml",
    "epg_present": true
@@ -468,7 +468,7 @@ window.SITE_DATA = {
    "name": "India",
    "iso2": "IN",
    "region": false,
-   "count": 1574,
+   "count": 1559,
    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/India.m3u",
    "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/India.xml",
    "epg_present": true
@@ -478,7 +478,7 @@ window.SITE_DATA = {
    "name": "Canada",
    "iso2": "CA",
    "region": false,
-   "count": 909,
+   "count": 908,
    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Canada.m3u",
    "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Canada.xml",
    "epg_present": true
@@ -498,7 +498,7 @@ window.SITE_DATA = {
    "name": "Italy",
    "iso2": "IT",
    "region": false,
-   "count": 741,
+   "count": 727,
    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Italy.m3u",
    "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Italy.xml",
    "epg_present": true
@@ -508,7 +508,7 @@ window.SITE_DATA = {
    "name": "France",
    "iso2": "FR",
    "region": false,
-   "count": 684,
+   "count": 682,
    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/France.m3u",
    "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/France.xml",
    "epg_present": true
@@ -518,7 +518,7 @@ window.SITE_DATA = {
    "name": "Spain",
    "iso2": "ES",
    "region": false,
-   "count": 633,
+   "count": 630,
    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Spain.m3u",
    "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Spain.xml",
    "epg_present": true
@@ -528,7 +528,7 @@ window.SITE_DATA = {
    "name": "Germany",
    "iso2": "DE",
    "region": false,
-   "count": 558,
+   "count": 555,
    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Germany.m3u",
    "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Germany.xml",
    "epg_present": true
@@ -568,7 +568,7 @@ window.SITE_DATA = {
    "name": "Russia",
    "iso2": "RU",
    "region": false,
-   "count": 363,
+   "count": 361,
    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Russia.m3u",
    "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Russia.xml",
    "epg_present": true
@@ -578,7 +578,7 @@ window.SITE_DATA = {
    "name": "Brazil",
    "iso2": "BR",
    "region": false,
-   "count": 324,
+   "count": 322,
    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Brazil.m3u",
    "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Brazil.xml",
    "epg_present": true
@@ -591,16 +591,6 @@ window.SITE_DATA = {
    "count": 250,
    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/South_Korea.m3u",
    "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/South_Korea.xml",
-   "epg_present": true
-  },
-  {
-   "slug": "Dominican_Republic",
-   "name": "Dominican Republic",
-   "iso2": "DO",
-   "region": false,
-   "count": 229,
-   "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Dominican_Republic.m3u",
-   "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Dominican_Republic.xml",
    "epg_present": true
   },
   {
@@ -618,9 +608,19 @@ window.SITE_DATA = {
    "name": "Romania",
    "iso2": "RO",
    "region": false,
-   "count": 221,
+   "count": 218,
    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Romania.m3u",
    "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Romania.xml",
+   "epg_present": true
+  },
+  {
+   "slug": "Dominican_Republic",
+   "name": "Dominican Republic",
+   "iso2": "DO",
+   "region": false,
+   "count": 213,
+   "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Dominican_Republic.m3u",
+   "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Dominican_Republic.xml",
    "epg_present": true
   },
   {
@@ -638,19 +638,9 @@ window.SITE_DATA = {
    "name": "Chile",
    "iso2": "CL",
    "region": false,
-   "count": 191,
+   "count": 188,
    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Chile.m3u",
    "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Chile.xml",
-   "epg_present": true
-  },
-  {
-   "slug": "Peru",
-   "name": "Peru",
-   "iso2": "PE",
-   "region": false,
-   "count": 177,
-   "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Peru.m3u",
-   "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Peru.xml",
    "epg_present": true
   },
   {
@@ -658,9 +648,19 @@ window.SITE_DATA = {
    "name": "Turkey",
    "iso2": "TR",
    "region": false,
-   "count": 173,
+   "count": 170,
    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Turkey.m3u",
    "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Turkey.xml",
+   "epg_present": true
+  },
+  {
+   "slug": "Peru",
+   "name": "Peru",
+   "iso2": "PE",
+   "region": false,
+   "count": 162,
+   "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Peru.m3u",
+   "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Peru.xml",
    "epg_present": true
   },
   {
@@ -668,7 +668,7 @@ window.SITE_DATA = {
    "name": "Argentina",
    "iso2": "AR",
    "region": false,
-   "count": 157,
+   "count": 154,
    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Argentina.m3u",
    "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Argentina.xml",
    "epg_present": true
@@ -728,7 +728,7 @@ window.SITE_DATA = {
    "name": "Colombia",
    "iso2": "CO",
    "region": false,
-   "count": 128,
+   "count": 126,
    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Colombia.m3u",
    "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Colombia.xml",
    "epg_present": true
@@ -738,7 +738,7 @@ window.SITE_DATA = {
    "name": "China",
    "iso2": "CN",
    "region": false,
-   "count": 124,
+   "count": 122,
    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/China.m3u",
    "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/China.xml",
    "epg_present": true
@@ -748,7 +748,7 @@ window.SITE_DATA = {
    "name": "Hungary",
    "iso2": "HU",
    "region": false,
-   "count": 121,
+   "count": 120,
    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Hungary.m3u",
    "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Hungary.xml",
    "epg_present": true
@@ -758,19 +758,9 @@ window.SITE_DATA = {
    "name": "Greece",
    "iso2": "GR",
    "region": false,
-   "count": 106,
+   "count": 103,
    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Greece.m3u",
    "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Greece.xml",
-   "epg_present": true
-  },
-  {
-   "slug": "Indonesia",
-   "name": "Indonesia",
-   "iso2": "ID",
-   "region": false,
-   "count": 100,
-   "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Indonesia.m3u",
-   "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Indonesia.xml",
    "epg_present": true
   },
   {
@@ -781,6 +771,16 @@ window.SITE_DATA = {
    "count": 100,
    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Ukraine.m3u",
    "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Ukraine.xml",
+   "epg_present": true
+  },
+  {
+   "slug": "Indonesia",
+   "name": "Indonesia",
+   "iso2": "ID",
+   "region": false,
+   "count": 99,
+   "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Indonesia.m3u",
+   "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Indonesia.xml",
    "epg_present": true
   },
   {
@@ -818,7 +818,7 @@ window.SITE_DATA = {
    "name": "Iran",
    "iso2": "IR",
    "region": false,
-   "count": 85,
+   "count": 84,
    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Iran.m3u",
    "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Iran.xml",
    "epg_present": true
@@ -831,16 +831,6 @@ window.SITE_DATA = {
    "count": 83,
    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Pakistan.m3u",
    "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Pakistan.xml",
-   "epg_present": true
-  },
-  {
-   "slug": "Bolivia",
-   "name": "Bolivia",
-   "iso2": "BO",
-   "region": false,
-   "count": 78,
-   "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Bolivia.m3u",
-   "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Bolivia.xml",
    "epg_present": true
   },
   {
@@ -858,9 +848,19 @@ window.SITE_DATA = {
    "name": "Portugal",
    "iso2": "PT",
    "region": false,
-   "count": 76,
+   "count": 75,
    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Portugal.m3u",
    "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Portugal.xml",
+   "epg_present": true
+  },
+  {
+   "slug": "Bolivia",
+   "name": "Bolivia",
+   "iso2": "BO",
+   "region": false,
+   "count": 73,
+   "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Bolivia.m3u",
+   "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Bolivia.xml",
    "epg_present": true
   },
   {
@@ -884,26 +884,6 @@ window.SITE_DATA = {
    "epg_present": true
   },
   {
-   "slug": "Costa_Rica",
-   "name": "Costa Rica",
-   "iso2": "CR",
-   "region": false,
-   "count": 67,
-   "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Costa_Rica.m3u",
-   "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Costa_Rica.xml",
-   "epg_present": true
-  },
-  {
-   "slug": "Ecuador",
-   "name": "Ecuador",
-   "iso2": "EC",
-   "region": false,
-   "count": 66,
-   "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Ecuador.m3u",
-   "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Ecuador.xml",
-   "epg_present": true
-  },
-  {
    "slug": "Saudi_Arabia",
    "name": "Saudi Arabia",
    "iso2": "SA",
@@ -924,13 +904,23 @@ window.SITE_DATA = {
    "epg_present": true
   },
   {
-   "slug": "Honduras",
-   "name": "Honduras",
-   "iso2": "HN",
+   "slug": "Costa_Rica",
+   "name": "Costa Rica",
+   "iso2": "CR",
    "region": false,
-   "count": 61,
-   "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Honduras.m3u",
-   "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Honduras.xml",
+   "count": 64,
+   "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Costa_Rica.m3u",
+   "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Costa_Rica.xml",
+   "epg_present": true
+  },
+  {
+   "slug": "Ecuador",
+   "name": "Ecuador",
+   "iso2": "EC",
+   "region": false,
+   "count": 63,
+   "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Ecuador.m3u",
+   "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Ecuador.xml",
    "epg_present": true
   },
   {
@@ -954,11 +944,21 @@ window.SITE_DATA = {
    "epg_present": true
   },
   {
+   "slug": "Honduras",
+   "name": "Honduras",
+   "iso2": "HN",
+   "region": false,
+   "count": 57,
+   "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Honduras.m3u",
+   "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Honduras.xml",
+   "epg_present": true
+  },
+  {
    "slug": "Slovakia",
    "name": "Slovakia",
    "iso2": "SK",
    "region": false,
-   "count": 52,
+   "count": 51,
    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Slovakia.m3u",
    "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Slovakia.xml",
    "epg_present": true
@@ -968,7 +968,7 @@ window.SITE_DATA = {
    "name": "Paraguay",
    "iso2": "PY",
    "region": false,
-   "count": 51,
+   "count": 47,
    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Paraguay.m3u",
    "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Paraguay.xml",
    "epg_present": true
@@ -994,16 +994,6 @@ window.SITE_DATA = {
    "epg_present": true
   },
   {
-   "slug": "Nigeria",
-   "name": "Nigeria",
-   "iso2": "NG",
-   "region": false,
-   "count": 36,
-   "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Nigeria.m3u",
-   "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Nigeria.xml",
-   "epg_present": true
-  },
-  {
    "slug": "Guatemala",
    "name": "Guatemala",
    "iso2": "GT",
@@ -1011,6 +1001,16 @@ window.SITE_DATA = {
    "count": 35,
    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Guatemala.m3u",
    "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Guatemala.xml",
+   "epg_present": true
+  },
+  {
+   "slug": "Nigeria",
+   "name": "Nigeria",
+   "iso2": "NG",
+   "region": false,
+   "count": 35,
+   "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Nigeria.m3u",
+   "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Nigeria.xml",
    "epg_present": true
   },
   {
@@ -1094,16 +1094,6 @@ window.SITE_DATA = {
    "epg_present": true
   },
   {
-   "slug": "El_Salvador",
-   "name": "El Salvador",
-   "iso2": "SV",
-   "region": false,
-   "count": 25,
-   "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/El_Salvador.m3u",
-   "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/El_Salvador.xml",
-   "epg_present": true
-  },
-  {
    "slug": "South_Africa",
    "name": "South Africa",
    "iso2": "ZA",
@@ -1144,6 +1134,16 @@ window.SITE_DATA = {
    "epg_present": true
   },
   {
+   "slug": "El_Salvador",
+   "name": "El Salvador",
+   "iso2": "SV",
+   "region": false,
+   "count": 23,
+   "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/El_Salvador.m3u",
+   "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/El_Salvador.xml",
+   "epg_present": true
+  },
+  {
    "slug": "New_Zealand",
    "name": "New Zealand",
    "iso2": "NZ",
@@ -1154,16 +1154,6 @@ window.SITE_DATA = {
    "epg_present": true
   },
   {
-   "slug": "Palestine",
-   "name": "Palestine",
-   "iso2": "PS",
-   "region": false,
-   "count": 22,
-   "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Palestine.m3u",
-   "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Palestine.xml",
-   "epg_present": true
-  },
-  {
    "slug": "Belarus",
    "name": "Belarus",
    "iso2": "BY",
@@ -1171,6 +1161,16 @@ window.SITE_DATA = {
    "count": 21,
    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Belarus.m3u",
    "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Belarus.xml",
+   "epg_present": true
+  },
+  {
+   "slug": "Palestine",
+   "name": "Palestine",
+   "iso2": "PS",
+   "region": false,
+   "count": 21,
+   "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Palestine.m3u",
+   "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Palestine.xml",
    "epg_present": true
   },
   {
@@ -1188,7 +1188,7 @@ window.SITE_DATA = {
    "name": "Cambodia",
    "iso2": "KH",
    "region": false,
-   "count": 18,
+   "count": 17,
    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Cambodia.m3u",
    "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Cambodia.xml",
    "epg_present": true
@@ -1324,16 +1324,6 @@ window.SITE_DATA = {
    "epg_present": true
   },
   {
-   "slug": "Myanmar",
-   "name": "Myanmar",
-   "iso2": "MM",
-   "region": false,
-   "count": 13,
-   "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Myanmar.m3u",
-   "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Myanmar.xml",
-   "epg_present": true
-  },
-  {
    "slug": "Philippines",
    "name": "Philippines",
    "iso2": "PH",
@@ -1374,6 +1364,16 @@ window.SITE_DATA = {
    "epg_present": true
   },
   {
+   "slug": "Myanmar",
+   "name": "Myanmar",
+   "iso2": "MM",
+   "region": false,
+   "count": 12,
+   "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Myanmar.m3u",
+   "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Myanmar.xml",
+   "epg_present": true
+  },
+  {
    "slug": "North_Macedonia",
    "name": "North Macedonia",
    "iso2": "MK",
@@ -1381,16 +1381,6 @@ window.SITE_DATA = {
    "count": 12,
    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/North_Macedonia.m3u",
    "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/North_Macedonia.xml",
-   "epg_present": true
-  },
-  {
-   "slug": "Guyana",
-   "name": "Guyana",
-   "iso2": "GY",
-   "region": false,
-   "count": 11,
-   "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Guyana.m3u",
-   "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Guyana.xml",
    "epg_present": true
   },
   {
@@ -1504,13 +1494,13 @@ window.SITE_DATA = {
    "epg_present": true
   },
   {
-   "slug": "Kenya",
-   "name": "Kenya",
-   "iso2": "KE",
+   "slug": "Guyana",
+   "name": "Guyana",
+   "iso2": "GY",
    "region": false,
    "count": 8,
-   "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Kenya.m3u",
-   "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Kenya.xml",
+   "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Guyana.m3u",
+   "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Guyana.xml",
    "epg_present": true
   },
   {
@@ -1574,13 +1564,13 @@ window.SITE_DATA = {
    "epg_present": true
   },
   {
-   "slug": "Haiti",
-   "name": "Haiti",
-   "iso2": "HT",
+   "slug": "Kenya",
+   "name": "Kenya",
+   "iso2": "KE",
    "region": false,
    "count": 7,
-   "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Haiti.m3u",
-   "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Haiti.xml",
+   "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Kenya.m3u",
+   "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Kenya.xml",
    "epg_present": true
   },
   {
@@ -1661,6 +1651,16 @@ window.SITE_DATA = {
    "count": 7,
    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Uruguay.m3u",
    "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Uruguay.xml",
+   "epg_present": true
+  },
+  {
+   "slug": "Haiti",
+   "name": "Haiti",
+   "iso2": "HT",
+   "region": false,
+   "count": 6,
+   "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Haiti.m3u",
+   "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Haiti.xml",
    "epg_present": true
   },
   {
@@ -1764,16 +1764,6 @@ window.SITE_DATA = {
    "epg_present": true
   },
   {
-   "slug": "Algeria",
-   "name": "Algeria",
-   "iso2": "DZ",
-   "region": false,
-   "count": 4,
-   "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Algeria.m3u",
-   "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Algeria.xml",
-   "epg_present": true
-  },
-  {
    "slug": "Caribbean_Netherlands",
    "name": "Caribbean Netherlands",
    "iso2": "BQ",
@@ -1834,6 +1824,16 @@ window.SITE_DATA = {
    "epg_present": true
   },
   {
+   "slug": "Algeria",
+   "name": "Algeria",
+   "iso2": "DZ",
+   "region": false,
+   "count": 3,
+   "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Algeria.m3u",
+   "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Algeria.xml",
+   "epg_present": true
+  },
+  {
    "slug": "Angola",
    "name": "Angola",
    "iso2": "AO",
@@ -1874,16 +1874,6 @@ window.SITE_DATA = {
    "epg_present": true
   },
   {
-   "slug": "Tanzania",
-   "name": "Tanzania",
-   "iso2": "TZ",
-   "region": false,
-   "count": 3,
-   "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Tanzania.m3u",
-   "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Tanzania.xml",
-   "epg_present": true
-  },
-  {
    "slug": "Western_Sahara",
    "name": "Western Sahara",
    "iso2": "EH",
@@ -1921,16 +1911,6 @@ window.SITE_DATA = {
    "count": 2,
    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Burundi.m3u",
    "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Burundi.xml",
-   "epg_present": true
-  },
-  {
-   "slug": "Cuba",
-   "name": "Cuba",
-   "iso2": "CU",
-   "region": false,
-   "count": 2,
-   "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Cuba.m3u",
-   "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Cuba.xml",
    "epg_present": true
   },
   {
@@ -2004,6 +1984,16 @@ window.SITE_DATA = {
    "epg_present": true
   },
   {
+   "slug": "Tanzania",
+   "name": "Tanzania",
+   "iso2": "TZ",
+   "region": false,
+   "count": 2,
+   "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Tanzania.m3u",
+   "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Tanzania.xml",
+   "epg_present": true
+  },
+  {
    "slug": "Andorra",
    "name": "Andorra",
    "iso2": "AD",
@@ -2061,6 +2051,16 @@ window.SITE_DATA = {
    "count": 1,
    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Chad.m3u",
    "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Chad.xml",
+   "epg_present": true
+  },
+  {
+   "slug": "Cuba",
+   "name": "Cuba",
+   "iso2": "CU",
+   "region": false,
+   "count": 1,
+   "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/Cuba.m3u",
+   "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Cuba.xml",
    "epg_present": true
   },
   {
@@ -2148,7 +2148,7 @@ window.SITE_DATA = {
    "name": "International",
    "iso2": null,
    "region": true,
-   "count": 4027,
+   "count": 4012,
    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/playlists/countries/International.m3u",
    "epg_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/International.xml",
    "epg_present": true
@@ -2215,23 +2215,23 @@ window.SITE_DATA = {
   }
  ],
  "lineup": {
-  "entries": 23604,
-  "unique_channels": 17228,
-  "backup_feeds": 6376,
-  "channels_with_backups": 2813,
+  "entries": 23428,
+  "unique_channels": 17086,
+  "backup_feeds": 6342,
+  "channels_with_backups": 2794,
   "categories": 109,
   "countries": 177,
   "qualities": {
-   "4k": 6,
-   "1080p": 3062,
-   "720p": 2485,
-   "576p": 624,
-   "480p": 275,
-   "lower": 215,
+   "4k": 5,
+   "1080p": 3029,
+   "720p": 2431,
+   "576p": 605,
+   "480p": 273,
+   "lower": 213,
    "generic_hd_sd": 0,
-   "unlabelled": 10561
+   "unlabelled": 10530
   },
-  "hd_channels": 5553,
+  "hd_channels": 5465,
   "featured": [
    {
     "name": "ESPN",
@@ -2327,8 +2327,8 @@ window.SITE_DATA = {
   "groups": [
    {
     "name": "Sports",
-    "channels": 748,
-    "backups": 405,
+    "channels": 746,
+    "backups": 404,
     "samples": [
      "ESPN",
      "NFL Network",
@@ -2342,8 +2342,8 @@ window.SITE_DATA = {
    },
    {
     "name": "Lifestyle",
-    "channels": 681,
-    "backups": 337,
+    "channels": 677,
+    "backups": 336,
     "samples": [
      "Food Network",
      "HGTV",
@@ -2387,7 +2387,7 @@ window.SITE_DATA = {
    },
    {
     "name": "NBC",
-    "channels": 152,
+    "channels": 151,
     "backups": 46,
     "samples": [
      "CNBC",
@@ -2417,8 +2417,8 @@ window.SITE_DATA = {
    },
    {
     "name": "Cartoons",
-    "channels": 259,
-    "backups": 91,
+    "channels": 258,
+    "backups": 89,
     "samples": [
      "Cartoon Network",
      "Adult Swim",
@@ -2462,8 +2462,8 @@ window.SITE_DATA = {
    },
    {
     "name": "International",
-    "channels": 3971,
-    "backups": 584,
+    "channels": 3920,
+    "backups": 569,
     "samples": [
      "Суспільне Суми Ⓢ",
      "Суспільне Хмельницький Ⓢ",
@@ -2477,8 +2477,8 @@ window.SITE_DATA = {
    },
    {
     "name": "News",
-    "channels": 1226,
-    "backups": 529,
+    "channels": 1216,
+    "backups": 525,
     "samples": [
      "CNN",
      "Sky News",
@@ -2492,8 +2492,8 @@ window.SITE_DATA = {
    },
    {
     "name": "Music",
-    "channels": 1133,
-    "backups": 372,
+    "channels": 1114,
+    "backups": 371,
     "samples": [
      "MTV",
      "הרדיו הטוב 106.4FM (The Best Radio)",
@@ -2507,8 +2507,8 @@ window.SITE_DATA = {
    },
    {
     "name": "Movies",
-    "channels": 1041,
-    "backups": 508,
+    "channels": 1035,
+    "backups": 503,
     "samples": [
      "HBO",
      "AMC",
@@ -2522,7 +2522,7 @@ window.SITE_DATA = {
    },
    {
     "name": "United States",
-    "channels": 1017,
+    "channels": 1016,
     "backups": 568,
     "samples": [
      "10 TAMPA BAY",
@@ -2537,8 +2537,8 @@ window.SITE_DATA = {
    },
    {
     "name": "Entertainment",
-    "channels": 877,
-    "backups": 380,
+    "channels": 870,
+    "backups": 373,
     "samples": [
      "Comedy Central",
      "10 Comedy",
@@ -2552,7 +2552,7 @@ window.SITE_DATA = {
    },
    {
     "name": "Religious",
-    "channels": 668,
+    "channels": 662,
     "backups": 116,
     "samples": [
      "15.1 BPB",
@@ -2582,7 +2582,7 @@ window.SITE_DATA = {
    },
    {
     "name": "Canada",
-    "channels": 353,
+    "channels": 352,
     "backups": 166,
     "samples": [
      "123GO!",
@@ -2612,7 +2612,7 @@ window.SITE_DATA = {
    },
    {
     "name": "Europe",
-    "channels": 316,
+    "channels": 310,
     "backups": 10,
     "samples": [
      "ЕГЭ ТВ",
@@ -2628,7 +2628,7 @@ window.SITE_DATA = {
    {
     "name": "United Kingdom",
     "channels": 275,
-    "backups": 121,
+    "backups": 125,
     "samples": [
      "123GO!",
      "21 Jump Street",
@@ -2639,21 +2639,6 @@ window.SITE_DATA = {
     ],
     "file": "categories/All/United_Kingdom.m3u",
     "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/United_Kingdom.m3u"
-   },
-   {
-    "name": "Asia",
-    "channels": 254,
-    "backups": 3,
-    "samples": [
-     "内蒙古卫视",
-     "余姚姚江文化",
-     "东莞新闻综合",
-     "天才衝衝衝",
-     "中天新聞台",
-     "כאן 11 FHD"
-    ],
-    "file": "categories/All/Asia.m3u",
-    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/Asia.m3u"
    },
    {
     "name": "Australia",
@@ -2669,6 +2654,21 @@ window.SITE_DATA = {
     ],
     "file": "categories/All/Australia.m3u",
     "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/Australia.m3u"
+   },
+   {
+    "name": "Asia",
+    "channels": 253,
+    "backups": 3,
+    "samples": [
+     "内蒙古卫视",
+     "余姚姚江文化",
+     "东莞新闻综合",
+     "天才衝衝衝",
+     "中天新聞台",
+     "כאן 11 FHD"
+    ],
+    "file": "categories/All/Asia.m3u",
+    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/Asia.m3u"
    },
    {
     "name": "Series",
@@ -2687,7 +2687,7 @@ window.SITE_DATA = {
    },
    {
     "name": "South America",
-    "channels": 172,
+    "channels": 167,
     "backups": 3,
     "samples": [
      "5TV Corrientes",
@@ -2717,7 +2717,7 @@ window.SITE_DATA = {
    },
    {
     "name": "Beachcam",
-    "channels": 154,
+    "channels": 153,
     "backups": 0,
     "samples": [
      "Açores - Ribeira Grande",
@@ -2763,7 +2763,7 @@ window.SITE_DATA = {
    {
     "name": "Education",
     "channels": 123,
-    "backups": 15,
+    "backups": 14,
     "samples": [
      "Al Hiwar TV",
      "Animaux",
@@ -2806,21 +2806,6 @@ window.SITE_DATA = {
     "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/Culture.m3u"
    },
    {
-    "name": "North America",
-    "channels": 111,
-    "backups": 3,
-    "samples": [
-     "360 RFTV",
-     "A+ Guate",
-     "Alcarrizos TV",
-     "Ame 47",
-     "Antena 7 HD",
-     "Atabal TV"
-    ],
-    "file": "categories/All/North_America.m3u",
-    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/North_America.m3u"
-   },
-   {
     "name": "Comedy",
     "channels": 109,
     "backups": 81,
@@ -2837,7 +2822,7 @@ window.SITE_DATA = {
    },
    {
     "name": "Legislative",
-    "channels": 108,
+    "channels": 105,
     "backups": 4,
     "samples": [
      "AccessVision Channel 17",
@@ -2849,6 +2834,21 @@ window.SITE_DATA = {
     ],
     "file": "categories/All/Legislative.m3u",
     "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/Legislative.m3u"
+   },
+   {
+    "name": "North America",
+    "channels": 105,
+    "backups": 3,
+    "samples": [
+     "360 RFTV",
+     "A+ Guate",
+     "Ame 47",
+     "Antena 7 HD",
+     "Atabal TV",
+     "Barbe TV"
+    ],
+    "file": "categories/All/North_America.m3u",
+    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/North_America.m3u"
    },
    {
     "name": "Business",
@@ -2897,7 +2897,7 @@ window.SITE_DATA = {
    },
    {
     "name": "Andalucía",
-    "channels": 39,
+    "channels": 37,
     "backups": 4,
     "samples": [
      "101tv Antequera",
@@ -2956,21 +2956,6 @@ window.SITE_DATA = {
     "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/Local_TV.m3u"
    },
    {
-    "name": "Au",
-    "channels": 30,
-    "backups": 8,
-    "samples": [
-     "60 Minutes Australia",
-     "9Crime",
-     "9Mystery&Paranormal",
-     "ABC Weather in 90 Seconds",
-     "Anthony Bourdain: Parts Unknown",
-     "ausbiz"
-    ],
-    "file": "categories/All/Au.m3u",
-    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/Au.m3u"
-   },
-   {
     "name": "AE",
     "channels": 29,
     "backups": 60,
@@ -3014,6 +2999,21 @@ window.SITE_DATA = {
     ],
     "file": "categories/All/NL.m3u",
     "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/NL.m3u"
+   },
+   {
+    "name": "Au",
+    "channels": 27,
+    "backups": 7,
+    "samples": [
+     "60 Minutes Australia",
+     "9Crime",
+     "9Mystery&Paranormal",
+     "ABC Weather in 90 Seconds",
+     "Anthony Bourdain: Parts Unknown",
+     "ausbiz"
+    ],
+    "file": "categories/All/Au.m3u",
+    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/Au.m3u"
    },
    {
     "name": "Cataluña",
@@ -3107,7 +3107,7 @@ window.SITE_DATA = {
    },
    {
     "name": "Musicales",
-    "channels": 15,
+    "channels": 14,
     "backups": 8,
     "samples": [
      "1Muz Bielorrusia SD",
@@ -3242,7 +3242,7 @@ window.SITE_DATA = {
    },
    {
     "name": "Canarias",
-    "channels": 10,
+    "channels": 9,
     "backups": 2,
     "samples": [
      "24h Canarias",
@@ -3406,21 +3406,6 @@ window.SITE_DATA = {
     "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/Pakistani.m3u"
    },
    {
-    "name": "Rádios",
-    "channels": 6,
-    "backups": 0,
-    "samples": [
-     "AVFM",
-     "batida.fm",
-     "Marcoense FM",
-     "RTP Antena 1 Açores",
-     "RTP Antena 1 Madeira",
-     "RTP Antena 3 Madeira"
-    ],
-    "file": "categories/All/R_dios.m3u",
-    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/R_dios.m3u"
-   },
-   {
     "name": "C. de Madrid",
     "channels": 5,
     "backups": 0,
@@ -3531,19 +3516,6 @@ window.SITE_DATA = {
     "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/Cantabria.m3u"
    },
    {
-    "name": "Int. Asia",
-    "channels": 4,
-    "backups": 0,
-    "samples": [
-     "New Delhi TV 24x7 India EN",
-     "Oman TV AR",
-     "Republic World TV India EN",
-     "Teledifusão de Macau"
-    ],
-    "file": "categories/All/Int_Asia.m3u",
-    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/Int_Asia.m3u"
-   },
-   {
     "name": "LU",
     "channels": 4,
     "backups": 0,
@@ -3568,6 +3540,19 @@ window.SITE_DATA = {
     ],
     "file": "categories/All/Relax.m3u",
     "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/Relax.m3u"
+   },
+   {
+    "name": "Rádios",
+    "channels": 4,
+    "backups": 0,
+    "samples": [
+     "AVFM",
+     "batida.fm",
+     "RTP Antena 1 Açores",
+     "RTP Antena 3 Madeira"
+    ],
+    "file": "categories/All/R_dios.m3u",
+    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/R_dios.m3u"
    },
    {
     "name": "SA",
@@ -3654,6 +3639,18 @@ window.SITE_DATA = {
     ],
     "file": "categories/All/Extremadura.m3u",
     "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/Extremadura.m3u"
+   },
+   {
+    "name": "Int. Asia",
+    "channels": 3,
+    "backups": 0,
+    "samples": [
+     "New Delhi TV 24x7 India EN",
+     "Republic World TV India EN",
+     "Teledifusão de Macau"
+    ],
+    "file": "categories/All/Int_Asia.m3u",
+    "playlist_url": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/categories/All/Int_Asia.m3u"
    },
    {
     "name": "New",
@@ -3849,7 +3846,7 @@ window.SITE_DATA = {
    },
    {
     "name": "Other",
-    "channels": 376,
+    "channels": 375,
     "backups": 68,
     "samples": [
      "金川新闻综合",
