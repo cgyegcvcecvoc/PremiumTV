@@ -234,7 +234,8 @@ def build_retry_context(report: dict, summary: dict, retry_data: dict,
     jmp2_statuses = {key: 0 for key in status_fields}
     results = (retry_data.get("results")
                if isinstance(retry_data.get("results"), dict) else {})
-    for url, status in results.items():
+    for url, value in results.items():
+        status = value.get("status") if isinstance(value, dict) else value
         if status in jmp2_statuses and _host_matches(str(url), "jmp2.uk"):
             jmp2_statuses[status] += 1
     if not any(jmp2_statuses.values()):
@@ -246,6 +247,16 @@ def build_retry_context(report: dict, summary: dict, retry_data: dict,
     remaining_keys = ("blocked", "unreachable", "unsupported")
     jmp2_remaining = sum(jmp2_statuses[key] for key in remaining_keys)
     non_jmp2_remaining = sum(non_jmp2_statuses[key] for key in remaining_keys)
+    probed_remaining = sum(statuses[key] for key in remaining_keys)
+    unprobed = max(_int(retry_summary.get("unique_urls_not_probed")), 0)
+    scope_total = _int(retry_summary.get("unique_urls_in_scope"), total + unprobed)
+    if not unprobed and scope_total > total:
+        unprobed = scope_total - total
+    if "unverified_remaining" in retry_summary:
+        remaining = _int(retry_summary.get("unverified_remaining"),
+                         probed_remaining + unprobed)
+    else:
+        remaining = probed_remaining + unprobed
     unverified_entries = [entry for entry in (report.get("unverified") or [])
                           if isinstance(entry, dict)]
     report_jmp2_rows = sum(
@@ -274,7 +285,9 @@ def build_retry_context(report: dict, summary: dict, retry_data: dict,
     if not isinstance(ready, list):
         ready = meta.get("ready_to_restore") if isinstance(meta.get("ready_to_restore"), list) else []
     ready_to_restore = [row for row in ready if isinstance(row, dict)]
-    paced = meta.get("jmp2_paced_reprobe")
+    paced = retry_summary.get("jmp2_paced_reprobe")
+    if not isinstance(paced, dict):
+        paced = meta.get("jmp2_paced_reprobe")
     jmp2_paced_reprobe = dict(paced) if isinstance(paced, dict) else {}
     dead_urls = {str(entry.get("url") or "").strip()
                  for entry in (report.get("dead") or []) if isinstance(entry, dict)}
@@ -292,7 +305,10 @@ def build_retry_context(report: dict, summary: dict, retry_data: dict,
         "status_fields": status_fields,
         "jmp2": {"probed": jmp2_probed, "statuses": jmp2_statuses},
         "non_jmp2": {"probed": non_jmp2_probed, "statuses": non_jmp2_statuses},
-        "remaining": jmp2_remaining + non_jmp2_remaining,
+        "remaining": remaining,
+        "probed_remaining": probed_remaining,
+        "unprobed": unprobed,
+        "scope_total": scope_total,
         "non_jmp2_remaining": non_jmp2_remaining,
         "jmp2_deferred": jmp2_deferred,
         "jmp2_report_rows": report_jmp2_rows or jmp2_probed,
@@ -496,11 +512,20 @@ def render_retry_summary(summary: dict, retry: dict) -> list[str]:
         lines.append(f"- **Checked-run unverified links:** {report_rows:,}.")
     remaining = _int(retry.get("remaining"))
     total = _int(retry.get("unique_urls_probed"))
-    line = (f"- **Unverified remaining after deep retry:** {remaining:,} of {total:,} "
-            f"(issue #210 baseline: {ISSUE_210_UNVERIFIED_BASELINE:,}; "
-            f"{_format_delta(remaining, ISSUE_210_UNVERIFIED_BASELINE)}). "
-            f"Non-jmp2: {_int(retry.get('non_jmp2_remaining')):,} of "
-            f"{_int(non_jmp2.get('probed')):,}.")
+    unprobed = _int(retry.get("unprobed"))
+    if unprobed:
+        scope_total = _int(retry.get("scope_total"), total + unprobed)
+        line = (f"- **Unverified remaining after this retry:** {remaining:,} of "
+                f"{scope_total:,} in scope ({_int(retry.get('probed_remaining')):,} "
+                f"probed but not verified + {unprobed:,} not probed). "
+                f"Non-jmp2: {_int(retry.get('non_jmp2_remaining')):,} of "
+                f"{_int(non_jmp2.get('probed')):,}.")
+    else:
+        line = (f"- **Unverified remaining after deep retry:** {remaining:,} of {total:,} "
+                f"(issue #210 baseline: {ISSUE_210_UNVERIFIED_BASELINE:,}; "
+                f"{_format_delta(remaining, ISSUE_210_UNVERIFIED_BASELINE)}). "
+                f"Non-jmp2: {_int(retry.get('non_jmp2_remaining')):,} of "
+                f"{_int(non_jmp2.get('probed')):,}.")
     paced = retry.get("jmp2_paced_reprobe")
     if isinstance(paced, dict):
         paced_probed = _int(paced.get("probed"))

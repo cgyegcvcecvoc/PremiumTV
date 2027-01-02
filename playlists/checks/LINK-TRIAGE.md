@@ -3924,7 +3924,30 @@ drop stays on record across later runs.
 | Seven | `matthuisman-mjh` | dropped | Dropped: candidate failed deep probe (playlist only, HTTP 403). |
 | 10 Drama | `matthuisman-mjh` | dropped | Dropped: candidate failed deep probe (playlist only, HTTP 403). |
 
-## Drop log — channel, dead URL, reason (run 20270101T163655Z-3101)
+## Link-hygiene summary — run 20270101T163655Z-3101
+
+- **Checked-run dead links:** 2,961 (issue #210 baseline: 2,993; change −32).
+- **Checked-run unverified links:** 11,073, of which 5,827 are `jmp2.uk` links deferred by the scraper's 600-probe per-run pacing budget (reason `HTTP 429 (jmp2.uk per-run probe budget reached; deferred as unverified)`).
+- **Unverified remaining after this retry:** 6,852 of 11,063 in scope (2,227 probed but not verified + 4,625 not probed). Non-jmp2: 2,227 of 5,238. Paced `jmp2.uk` re-probe: 1,200 of the 5,825 `jmp2.uk` links left unreachable after the first deep retry resolved as working or offline; 4,625 `jmp2.uk` links remain unverified (not re-probed in this pass).
+- **Dead URLs still in published playlists:** 0 in `playlists/PremiumTV.m3u`, `playlists/countries/*.m3u` and `playlists/live/*.m3u`. The checked run already removed every confirmed-dead link, so no published entry needed replacement.
+- **Lost stations for this run:** 2202 — dropped: 1764, restored: 2, other: 436.
+- **Deep retry of unverified links:** 6438 unique URLs probed with `link_check.verify_link(..., deep=True)` — 2182 working, 2029 offline, 1328 blocked, 883 unreachable, 16 unsupported, 0 invalid. Compact per-URL statuses: `playlists/checks/link-retry-2027-01-01.json`.
+
+### Unverified retry breakdown
+
+| Outcome | All probed | Non-jmp2 hosts | jmp2.uk |
+|---|---:|---:|---:|
+| working | 2182 | 997 | 1185 |
+| offline | 2029 | 2014 | 15 |
+| blocked | 1328 | 1328 | 0 |
+| unreachable | 883 | 883 | 0 |
+| unsupported | 16 | 16 | 0 |
+| invalid | 0 | 0 | 0 |
+| **total** | **6438** | **5238** | **1200** |
+
+The `jmp2.uk` host answers HTTP 429 after about five requests per ten seconds. A paced deep re-probe (`link_check.verify_link(deep=True)`, 5 requests per 10.6 seconds, 2.12 seconds per slot) tested 1,200 of the 5,825 `jmp2.uk` links left unreachable after the first deep retry (`plu-` 971 and `rok-` 229). 1,200 resolved as working or offline, 0 returned blocked and 0 stayed unreachable; 4,625 `jmp2.uk` links were not re-probed in this pass and stay unverified. The 2,227 remaining non-jmp2 links are 1,328 blocked (401/403 geo/auth), 883 unreachable (timeouts/429/5xx) and 16 unsupported schemes, all kept under the retention grace.
+
+### Drop log — channel, dead URL, reason (run 20270101T163655Z-3101)
 
 Every lost station in this run is listed with the dead URL that failed and the reason the checked run recorded. The decision is the ledger entry: `dropped` means no verified working replacement existed in `playlists/sources/` or the archive, so the station is dropped knowingly; `restored` rows are stations whose ledger decision is restored.
 

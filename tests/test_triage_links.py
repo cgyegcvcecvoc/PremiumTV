@@ -296,6 +296,37 @@ class TriageTest(unittest.TestCase):
         self.assertIn("The report lists 3 `jmp2.uk` unverified links in total.", markdown)
         self.assertNotIn("of which 99", markdown)
 
+    def test_dict_results_and_unprobed_scope_are_counted(self):
+        retry = json.loads(json.dumps(RETRY))
+        retry["results"] = {url: {"status": status}
+                            for url, status in RETRY["results"].items()}
+        retry["summary"].update({
+            "unique_urls_in_scope": 8, "unique_urls_probed": 6,
+            "unique_urls_not_probed": 2, "unverified_remaining": 4,
+            "jmp2_paced_reprobe": {
+                "target_urls": 5, "probed": 3, "working": 2, "offline": 0,
+                "blocked": 0, "unreachable": 1, "unsupported": 0,
+                "unprobed_remaining": 2, "by_prefix": {"plu": {"working": 2}},
+                "pace": {"requests": 5, "window_seconds": 10.6,
+                         "slot_seconds": 2.12},
+                "prefix_order": ["plu"],
+            },
+        })
+        summary = self.summarize()
+        ctx = triage.build_retry_context(
+            REPORT, summary, retry, "checks/link-retry-test.json")
+        self.assertEqual(ctx["jmp2"]["probed"], 3)
+        self.assertEqual(ctx["remaining"], 4)
+        self.assertEqual(ctx["probed_remaining"], 2)
+        self.assertEqual(ctx["unprobed"], 2)
+        self.assertEqual(ctx["scope_total"], 8)
+        self.assertEqual(ctx["jmp2_paced_reprobe"]["probed"], 3)
+        markdown = triage.render_markdown(summary, retry=ctx)
+        self.assertIn("**Unverified remaining after this retry:** 4 of 8 in scope "
+                      "(2 probed but not verified + 2 not probed).", markdown)
+        self.assertIn("A paced deep re-probe", markdown)
+        self.assertNotIn("is the scraper's job", markdown)
+
     def test_cli_renders_matching_retry_ledger_and_skips_another_run(self):
         report_path = self.dir / "report.json"
         report_path.write_text(json.dumps(REPORT), encoding="utf-8")
